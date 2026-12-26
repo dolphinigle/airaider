@@ -2,8 +2,8 @@ location: The hawk cliffs
 enemy: Wolfkin Tribes
 land: Mountains
 rooms:
-- name: Windy cliff path
-  concept: A broad path cut into a sheer grey cliff, with a rope railing along its edge and blue mountains far behind.
+- name: Cliff path of perches
+  concept: A broad path cut into a sheer red cliff, with a row of tall hawk perches along its edge and blue mountains far behind.
   ground: Flat worn rock
   cover: outdoors
   holds: [fight, curio]
@@ -69,7 +69,7 @@ curios:
   concept: A sly grey hawk on a wooden perch, with six stolen purses hanging below it by their strings.
   kind: animal
   skills:
-  - [Animal Handling, swaps every purse for a strip of meat, Work]
+  - [Animal Handling, lets it step onto one arm and takes the purses with the other hand, Work]
   - [Ranged, "shoots through the strings, and all the purses drop", Attack]
   holds: [gold]
   rooms: [Plank gallery, Crane ledge]
@@ -90,7 +90,7 @@ curios:
   - [Cooking, "fries bacon for his glove, and a hawk comes to it at last", Work]
   - [Artistry, whistles like a hawk until one comes down to his glove, Work]
   holds: [recruit]
-  rooms: [Hawk training ledge, Windy cliff path]
+  rooms: [Hawk training ledge, Cliff path of perches]
   after: He beams with pride, a small brown hawk sitting on his glove.
   classic: animal tamer
 - name: Hawk mistress
@@ -103,25 +103,25 @@ curios:
   rooms: ["Hood maker's hut", Wall of hawk nests]
   after: She sits on the stool, blindfolded and gagged with cloth, her hands tied and the tiny hoods in her lap.
   classic: blindfold and cloth gag
-- name: Giant striped feather
-  concept: A striped feather twice as high as a person, its thick quill stuck deep in the crack of a round boulder.
+- name: Giant feather roof
+  concept: A giant hawk's striped feather, as long as a boat, tied across two tall posts as a roof, a small bench under it.
   kind: thing
   skills:
-  - [Athletics, pulls it out with both arms, Work]
-  - [Mining, chips the crack wider and lifts it out, Work]
+  - [Athletics, lifts it down alone and carries it off on one shoulder, Work]
+  - [Crafting, undoes the ties and packs it between two long boards, Work]
   holds: [material]
-  rooms: [Windy cliff path, Streamer arch]
-  after: Only the boulder is left, with an empty crack in its top.
+  rooms: [Cliff path of perches, Streamer arch]
+  after: Only the two posts and the bench are left, without a roof.
   classic: feather of a giant bird
-- name: Rack of game birds
-  concept: A wooden rack hung with fat pheasants, ducks and hares that the hawks have brought home.
+- name: Cart of game birds
+  concept: A handcart heaped with fat pheasants, ducks and hares that the hawks have brought home.
   kind: thing
   skills:
   - [Cooking, plucks the birds and packs them with herbs, Work]
   - [Survival, ties them into bundles and packs them in cool moss, Work]
   holds: [goods]
   rooms: [Feather cave, Plank gallery]
-  after: Only the bare hooks are left on the rack, and a few loose feathers.
+  after: The handcart is empty except for a few loose feathers.
 - name: Cloak of hawk feathers
   concept: A splendid cloak of a thousand hawk feathers with a golden clasp, spread on a wooden stand like two wings.
   kind: thing
@@ -165,7 +165,7 @@ curios:
   - [Magic, turns the whistle into a carrot, Attack]
   - [Roguery, sneaks up and swaps the whistle for a carrot, Walk]
   holds: ["danger: next fight harder"]
-  rooms: [Streamer arch, Windy cliff path]
+  rooms: [Streamer arch, Cliff path of perches]
   after: He sits on the barrel and stares at the carrot in his hand.
 - name: Waking hawk bones
   concept: The standing skeleton of a giant hawk, higher than a person, snapping its beak, with cold blue light in its eyes.
@@ -183,5 +183,5 @@ curios:
   - [Crafting, cuts new rungs and fits them in, Work]
   - [Smithing, forges long nails and nails new rungs on, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Ladder crack, Windy cliff path, Crane ledge]
+  rooms: [Ladder crack, Cliff path of perches, Crane ledge]
   after: The ladder has all its rungs again, from the bottom to the top.

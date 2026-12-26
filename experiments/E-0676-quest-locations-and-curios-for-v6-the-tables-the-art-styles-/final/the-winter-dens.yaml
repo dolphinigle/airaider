@@ -23,8 +23,8 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: underground village
-- name: Ring of fur beds
-  concept: A round cave with deep beds of furs in hollows all along its wall, one above another, in dim red light.
+- name: Warm stove cave
+  concept: A round cave with a clay stove as big as a house at its back, rows of fur beds on its broad warm steps.
   ground: Thick woven mats
   cover: indoors
   holds: [fight, curio]
@@ -64,15 +64,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Clay savings bear
-  concept: A fat clay bear as high as a person's waist, with a slot in its back, so full that gold coins stick out.
+- name: Frozen barrel of gold
+  concept: A block of ice in the shape of a barrel, for the frost has burst its wood off, with gold coins frozen in it.
   kind: thing
   skills:
-  - [Melee, smashes it with one blow, Attack]
-  - [Mining, cracks it open with a small hammer, Work]
+  - [Melee, smashes the ice with one blow, Attack]
+  - [Mining, splits the ice with a pickaxe, Work]
   holds: [gold]
-  rooms: ["Storytellers' cave", Wall of winters]
-  after: Only its four clay feet are left, in a heap of broken pieces.
+  rooms: [Snowy den door, Snow hole cave]
+  after: Only the broken boards of the barrel are left, in a heap of ice splinters.
 - name: Box in the lard
   concept: An open barrel of white lard for the winter, with the corner of a small iron box sticking out of it.
   kind: thing
@@ -105,7 +105,7 @@ curios:
   concept: The huge white pelt of a snow bear over a wooden rack, so cold that snow keeps falling out of its fur.
   kind: thing
   skills:
-  - [Tailoring, sews it into a sack of thick felt, Work]
+  - [Tailoring, "sews it into thick felt, which keeps the cold in", Work]
   - [Survival, beats the snow out and rolls it up tightly, Work]
   holds: [material]
   rooms: [Snowy den door, Snow hole cave]
@@ -127,7 +127,7 @@ curios:
   - [Animal Handling, strokes its spines flat and slips the necklace off, Work]
   - [Smithing, lifts the necklace off with long tongs, Work]
   holds: [valuable item]
-  rooms: [Fur curtain tunnel, Ring of fur beds]
+  rooms: [Fur curtain tunnel, Warm stove cave]
   after: It sleeps on, and there is nothing on its spines but one brown leaf.
 - name: Giant dog basket
   concept: A round wicker basket as big as a cart, full of pillows and soft blankets, like the bed of a giant dog.
@@ -139,15 +139,15 @@ curios:
   rooms: [Village of round doors, "Storytellers' cave"]
   after: The blankets are rumpled, and the pillows are flat.
   classic: soft bed
-- name: Warriors' boots
-  concept: A low bench with ten big fur boots standing on it in a row, their long laces hanging down.
+- name: Warriors' belts
+  concept: A wooden stand hung with the warriors' wide leather belts, which have to hold up their heavy winter trousers.
   kind: thing
   skills:
-  - [Tailoring, ties all the laces together with knots that never come undone, Work]
-  - [Roguery, quickly ties every boot to the next one, Work]
+  - [Tailoring, cuts the stitches of every buckle, Work]
+  - [Roguery, takes off every buckle without one clink, Work]
   holds: [next fight easier]
-  rooms: [Snowy den door, Winter coat cave]
-  after: All the boots on the bench are tied to each other by their laces.
+  rooms: [Warm stove cave, "Weavers' cave"]
+  after: All the belts hang there without a single buckle.
 - name: Smoking clay oven
   concept: A round clay oven full of cracks, with thick black smoke pouring out of every one.
   kind: thing
@@ -155,7 +155,7 @@ curios:
   - [Crafting, closes the cracks with fresh clay, Work]
   - [Magic, closes the cracks with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Weavers' cave", Village of round doors]
+  rooms: [Winter coat cave, Village of round doors]
   after: The oven has no more cracks, and a small clean fire burns behind its door.
 - name: Sleepwalker with pans
   concept: A wolfkin woman in a long nightshirt, standing with closed eyes and an iron pan in each hand, about to bang them together.
@@ -164,17 +164,17 @@ curios:
   - [Leadership, "tells her in a calm voice that it is bedtime, and hands her a pillow", Talk]
   - [Doctor, "knows not to wake her, and swaps the pans for a pillow", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Ring of fur beds, Wall of winters]
+  rooms: [Warm stove cave, Wall of winters]
   after: She stands there asleep and smiling, her arms around a big pillow.
 - name: Woken warrior
-  concept: A huge wolfkin man with tangled hair, sitting up in his blanket and growling with raised fists, for somebody has woken him.
+  concept: A huge wolfkin woman with tangled hair, sitting up in her blanket and growling with raised fists, for somebody has woken her.
   kind: person
   skills:
-  - [Artistry, sings him a soft lullaby, Work]
-  - [Cooking, gives him a cup of hot milk with honey, Work]
+  - [Artistry, sings her a soft lullaby, Work]
+  - [Cooking, gives her a cup of hot milk with honey, Work]
   holds: ["danger: one injury"]
-  rooms: [Ring of fur beds, "Storytellers' cave"]
-  after: He is asleep again, still sitting, with the blanket pulled up to his chin.
+  rooms: [Warm stove cave, "Storytellers' cave"]
+  after: She is asleep again, still sitting, with the blanket pulled up to her chin.
 - name: Man stuck in doorway
   concept: A round doorway of thick logs, with a big wolfkin man stuck fast in it after a very good dinner.
   kind: person

@@ -14,7 +14,7 @@
    ]
   },
   {
-   "name": "Waiting hall",
+   "name": "Cold waiting hall",
    "concept": "A high cold hall with rows of wooden benches, a big stopped clock and a long counter with closed shutters.",
    "ground": "Worn black tiles",
    "cover": "indoors",
@@ -147,23 +147,23 @@
    ],
    "rooms": [
     "Boarded hospital front",
-    "Waiting hall"
+    "Cold waiting hall"
    ],
    "after": "He waves happily with the bill in his hand, and the bag of gold is gone."
   },
   {
-   "name": "Box chained to bed",
-   "concept": "An iron hospital bed with a bare mattress, a small locked box fastened to its frame with a thick chain.",
+   "name": "Doctors' skeleton with box",
+   "concept": "A doctors' teaching skeleton on an iron stand, a small locked box shut up inside its ribs.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "breaks the chain with a hammer and chisel",
+     "snips the wires that hold the ribs together",
      "Work"
     ],
     [
      "Roguery",
-     "picks the padlock on the chain",
+     "finds the little hooks and opens the ribs like a door",
      "Work"
     ]
    ],
@@ -172,9 +172,9 @@
    ],
    "rooms": [
     "Wheelchair corridor",
-    "Broken sun hall"
+    "Old operating room"
    ],
-   "after": "The chain hangs down open from the bed frame, and the box is gone."
+   "after": "The skeleton stands there with its ribs wide open and nothing inside them."
   },
   {
    "name": "Man in plaster",
@@ -203,13 +203,13 @@
    "after": "He stands in a heap of broken plaster, stretching his strong arms and laughing."
   },
   {
-   "name": "Quack with green bottles",
-   "concept": "A grinning man in a stained doctor's coat and top hat, sitting on a crate and corking bottles of green water against zombie bites.",
+   "name": "Quack with ear trumpet",
+   "concept": "A grinning man in a top hat and stained doctor's coat, sitting on a stool, listening to his fat money bag with an ear trumpet.",
    "kind": "person",
    "skills": [
     [
      "Alchemy",
-     "makes him drink his own medicine, and he turns too dizzy to run",
+     "gives him his own green medicine to drink, and he turns too dizzy to run",
      "Work"
     ],
     [
@@ -222,10 +222,10 @@
     "captive"
    ],
    "rooms": [
-    "Waiting hall",
+    "Cold waiting hall",
     "Hospital pharmacy"
    ],
-   "after": "He sits on the crate in a tightly tied straitjacket, his top hat crooked and his face sulky.",
+   "after": "He sits on the stool in a tightly tied straitjacket, his top hat crooked and his face sulky.",
    "classic": "quack doctor; straitjacket"
   },
   {
@@ -299,7 +299,7 @@
    ],
    "rooms": [
     "Boarded hospital front",
-    "Waiting hall"
+    "Cold waiting hall"
    ],
    "after": "The snake lies curled up around the stone foot, and the golden staff is gone."
   },
@@ -389,12 +389,12 @@
    "skills": [
     [
      "Survival",
-     "lays his leg up high on a folded blanket, and it stops throbbing",
+     "lays his leg up high on a rolled-up blanket, and it stops throbbing",
      "Work"
     ],
     [
      "Tailoring",
-     "makes a soft footrest for his leg out of a rolled-up blanket",
+     "sews a blanket into a soft thick roll and puts it under his leg",
      "Work"
     ]
    ],

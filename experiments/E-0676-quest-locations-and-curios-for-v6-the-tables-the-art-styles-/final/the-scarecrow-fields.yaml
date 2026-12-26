@@ -49,10 +49,10 @@ rooms:
   ground: Level bare earth
   cover: outdoors
   holds: [fight, curio]
-- name: Old threshing floor
-  concept: "A round stone floor on a low hill, with tall stacks of straw and a big stone roller at its edge."
-  ground: Worn flat stones
-  cover: outdoors
+- name: Dark farmhouse porch
+  concept: "The long wooden porch of an empty farmhouse, with a broken swing seat and muddy hand prints on its door and shutters."
+  ground: Worn porch boards
+  cover: half covered
   holds: [fight, curio]
 - name: Rotten harvest feast
   concept: "A table for a hundred guests in the middle of the corn, with rotten food, candle stumps and empty chairs."
@@ -75,15 +75,15 @@ curios:
   rooms: [Scarecrow road, "Scarecrow maker's shed", Slatted corn barn]
   after: "The pumpkin grins without a single tooth, its candle still burning."
   classic: "jack-o'-lantern"
-- name: Straw bale with box
-  concept: "A big bale of straw tied with rope, the corner of a small iron box sticking out of its side."
+- name: Box in a mill
+  concept: "A big stone hand mill for corn, a small locked box jammed tight between its two round millstones."
   kind: thing
   skills:
-  - [Melee, cuts the bale open with one blow, Attack]
-  - [Athletics, tears the bale apart with both hands, Work]
+  - [Athletics, lifts the upper millstone off with both arms, Work]
+  - [Smithing, levers the upper millstone off with an iron bar, Work]
   holds: [loot box]
-  rooms: [Dead cornfield, Flattened corn circle, Slatted corn barn]
-  after: "The bale has fallen apart into a loose heap of straw, and the box is gone."
+  rooms: [Slatted corn barn, Dark farmhouse porch]
+  after: "The upper millstone leans against the mill, and the box is gone."
 - name: Unpaid reaper
   concept: "A strong orc woman with a big scythe, sitting on a heap of mown corn and waiting for a farmer who died long ago."
   kind: person
@@ -109,7 +109,7 @@ curios:
   - [Nature, rubs only the ripe grains off the cobs, Work]
   - [Mining, taps the hard red grains loose with a small hammer, Work]
   holds: [material]
-  rooms: [Low corn tunnel, Grave pumpkin patch]
+  rooms: [Grave pumpkin patch, Field of empty graves]
   after: "The plant still stands, but its cobs are pale and bare."
 - name: Rack of rusty scythes
   concept: "A wooden rack with a dozen long scythes, their blades brown with rust."
@@ -118,17 +118,17 @@ curios:
   - [Smithing, grinds off the rust and hammers the blades straight, Work]
   - [Crafting, fits new handles and ties the scythes into bundles, Work]
   holds: [goods]
-  rooms: ["Scarecrow maker's shed", Old threshing floor]
+  rooms: ["Scarecrow maker's shed", Dark farmhouse porch]
   after: The rack is empty except for one broken handle.
-- name: Scarecrow bride
-  concept: "A scarecrow on a post in a torn white wedding dress, with a necklace of real pearls around its straw neck."
-  kind: thing
+- name: Zombie with prize pumpkin
+  concept: "A zombie farmer sitting proudly beside a giant rotten pumpkin, a golden prize medal as big as a plate around his neck."
+  kind: person
   skills:
-  - [Tailoring, snips the threads that hold the pearls to the dress, Work]
-  - [Lore, "whispers the old rhyme that keeps scarecrows asleep, and takes the necklace off", Work]
+  - [Tailoring, "sews him a splendid winner's sash, and he gives the medal for it", Work]
+  - [Lore, "knows the rules of every farm show, and swaps the old medal for a winner's sash", Talk]
   holds: [valuable item]
-  rooms: [Dead cornfield, Grave pumpkin patch]
-  after: The scarecrow bride hangs on her post with a bare straw neck.
+  rooms: [Dead cornfield, Crow tree]
+  after: "He pats his pumpkin proudly, with a red winner's sash across his chest and no medal."
 - name: Roasting corn cobs
   concept: "Golden corn cobs roasting on an iron grate over glowing coals, with a little pot of butter beside them."
   kind: thing
@@ -136,7 +136,7 @@ curios:
   - [Cooking, "turns the cobs until they are done, and butters one for everyone", "Work, then all Rest"]
   - [Survival, roasts the cobs in hot ash and shares them out, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Crow tree, Old threshing floor]
+  rooms: [Scarecrow road, Grave pumpkin patch]
   after: "Only gnawed cobs are left on the grate, and the coals are grey."
 - name: Three straw dummies
   concept: "Three bare straw dummies without faces, standing side by side on a small handcart."
@@ -154,7 +154,7 @@ curios:
   - [Crafting, waits for the right moment and cuts its driving belt, Work]
   - [Ranged, shoots right through its driving belt, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Slatted corn barn, Old threshing floor]
+  rooms: [Slatted corn barn, Flattened corn circle]
   after: "The drum stands still, with its torn belt hanging down."
 - name: Crow on a scarecrow
   concept: "A big black crow with red eyes on a scarecrow's hat, its beak wide open, screaming for the zombies."
@@ -183,5 +183,5 @@ curios:
   - [Nature, "cuts the roots in the right places, and the stalks fall aside", Work]
   - [Melee, mows a way through with a scythe, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Scarecrow road, Flattened corn circle, Field of empty graves]
+  rooms: [Scarecrow road, Grave pumpkin patch, Field of empty graves]
   after: "There is a wide gap in the middle of the wall, with cut black stalks on the ground."

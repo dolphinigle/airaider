@@ -183,12 +183,12 @@
    "skills": [
     [
      "Crafting",
-     "nails thick new soles under his boots",
+     "nails thick new soles under his boots, so that he can leave this street at last",
      "Work"
     ],
     [
      "Tailoring",
-     "patches his boots and sews on new soles",
+     "sews his boots up with thick thread and gives them new soles",
      "Work"
     ]
    ],
@@ -272,13 +272,13 @@
    ],
    "rooms": [
     "Dead butcher's shop",
-    "Green lamp tavern"
+    "Withered street market"
    ],
    "after": "The iron hooks of the stand are bare."
   },
   {
    "name": "Zombie waiting for coach",
-   "concept": "A zombie gentleman with a suitcase on a small bench, staring at his golden pocket watch, a hundred years too early or too late.",
+   "concept": "A zombie gentleman with a suitcase on a small bench, staring at his golden pocket watch and waiting for a coach that never comes.",
    "kind": "person",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Squad's wanted posters",
-   "concept": "A notice board on two posts, covered with wanted posters that show the faces of the squad.",
+   "concept": "A crooked notice board with a wanted poster for every face of the squad, a fat pink brain painted on it as the reward.",
    "kind": "thing",
    "skills": [
     [

@@ -4,8 +4,8 @@
  "land": "Mountains",
  "rooms": [
   {
-   "name": "Windy cliff path",
-   "concept": "A broad path cut into a sheer grey cliff, with a rope railing along its edge and blue mountains far behind.",
+   "name": "Cliff path of perches",
+   "concept": "A broad path cut into a sheer red cliff, with a row of tall hawk perches along its edge and blue mountains far behind.",
    "ground": "Flat worn rock",
    "cover": "outdoors",
    "holds": [
@@ -134,7 +134,7 @@
    "skills": [
     [
      "Animal Handling",
-     "swaps every purse for a strip of meat",
+     "lets it step onto one arm and takes the purses with the other hand",
      "Work"
     ],
     [
@@ -198,7 +198,7 @@
    ],
    "rooms": [
     "Hawk training ledge",
-    "Windy cliff path"
+    "Cliff path of perches"
    ],
    "after": "He beams with pride, a small brown hawk sitting on his glove.",
    "classic": "animal tamer"
@@ -230,18 +230,18 @@
    "classic": "blindfold and cloth gag"
   },
   {
-   "name": "Giant striped feather",
-   "concept": "A striped feather twice as high as a person, its thick quill stuck deep in the crack of a round boulder.",
+   "name": "Giant feather roof",
+   "concept": "A giant hawk's striped feather, as long as a boat, tied across two tall posts as a roof, a small bench under it.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "pulls it out with both arms",
+     "lifts it down alone and carries it off on one shoulder",
      "Work"
     ],
     [
-     "Mining",
-     "chips the crack wider and lifts it out",
+     "Crafting",
+     "undoes the ties and packs it between two long boards",
      "Work"
     ]
    ],
@@ -249,15 +249,15 @@
     "material"
    ],
    "rooms": [
-    "Windy cliff path",
+    "Cliff path of perches",
     "Streamer arch"
    ],
-   "after": "Only the boulder is left, with an empty crack in its top.",
+   "after": "Only the two posts and the bench are left, without a roof.",
    "classic": "feather of a giant bird"
   },
   {
-   "name": "Rack of game birds",
-   "concept": "A wooden rack hung with fat pheasants, ducks and hares that the hawks have brought home.",
+   "name": "Cart of game birds",
+   "concept": "A handcart heaped with fat pheasants, ducks and hares that the hawks have brought home.",
    "kind": "thing",
    "skills": [
     [
@@ -278,7 +278,7 @@
     "Feather cave",
     "Plank gallery"
    ],
-   "after": "Only the bare hooks are left on the rack, and a few loose feathers."
+   "after": "The handcart is empty except for a few loose feathers."
   },
   {
    "name": "Cloak of hawk feathers",
@@ -401,7 +401,7 @@
    ],
    "rooms": [
     "Streamer arch",
-    "Windy cliff path"
+    "Cliff path of perches"
    ],
    "after": "He sits on the barrel and stares at the carrot in his hand."
   },
@@ -451,7 +451,7 @@
    ],
    "rooms": [
     "Ladder crack",
-    "Windy cliff path",
+    "Cliff path of perches",
     "Crane ledge"
    ],
    "after": "The ladder has all its rungs again, from the bottom to the top."

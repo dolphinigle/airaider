@@ -101,15 +101,15 @@ curios:
   rooms: [Boarded-up cottage, Mouldy bakery]
   after: "The cupboard is locked, and his sour face and his roped hands look out through the heart-shaped hole in its door."
   classic: looter; locked in own chest or cupboard
-- name: Hen with iron eggs
-  concept: "A black hen with red eyes, sitting in a straw nest on a heap of heavy, shining iron eggs."
-  kind: animal
+- name: Living bread dough
+  concept: "A baker's wooden trough full of old grey dough that has come alive, reaching over the edge like a fat hand."
+  kind: thing
   skills:
-  - [Animal Handling, lifts her up gently and puts potatoes under her instead, Work]
-  - [Roguery, sneaks up and swaps the eggs for potatoes one by one, Walk]
+  - [Cooking, "kneads it until it is tired, and seals it in a jar", Work]
+  - [Alchemy, "sends it to sleep with a pinch of white powder, and seals it in a jar", Work]
   holds: [material]
   rooms: [Mouldy bakery, "Villagers' hiding cellar"]
-  after: She sits proudly on a heap of potatoes.
+  after: "The trough is scraped empty, with only a little flour on its bottom."
 - name: Stack of new wheels
   concept: "A stack of new wooden cart wheels, higher than a person, with a rope around it."
   kind: thing
@@ -174,7 +174,7 @@ curios:
   rooms: [Slimy duck pond, Rotten water mill]
   after: "The well is quiet, with only two muddy hand prints on its edge."
   classic: foul well
-- name: Overturned wagon
+- name: Wagon on its side
   concept: "A big farm wagon lying on its side right across the way, with barrels, chairs and a stove spilled out of it."
   kind: thing
   skills:

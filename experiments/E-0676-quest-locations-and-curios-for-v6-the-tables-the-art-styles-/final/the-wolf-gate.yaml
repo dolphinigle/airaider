@@ -13,8 +13,8 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: door shaped like a monster's mouth
-- name: Street of birch houses
-  concept: A street of stone houses without roofs, with a tall white birch growing up out of every one of them.
+- name: Street of den houses
+  concept: A street of old stone houses, their doors and windows stuffed with earth and branches, leaving one round den hole in each.
   ground: Grassy cobblestones
   cover: outdoors
   holds: [fight, curio]
@@ -29,7 +29,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Broken wine cellar
-  concept: A long brick cellar with huge dry barrels, its vault broken open in the middle, with sunlight and roots coming in.
+  concept: A long brick cellar with its vault fallen in, sunlight and young trees standing between giant split wine barrels.
   ground: Dusty red bricks
   cover: half covered
   holds: [fight, curio]
@@ -48,8 +48,8 @@ rooms:
   ground: Flat mossy stones
   cover: half covered
   holds: [fight, curio]
-- name: Broken-toothed town wall
-  concept: The top of the old town wall, its battlements broken like bad teeth, with a wide view over dark forests.
+- name: Broken town wall
+  concept: The top of the old town wall, half of its battlements broken off, the two giant stone ears of the wolf gate rising behind it.
   ground: Broad worn stones
   cover: outdoors
   holds: [fight, curio]
@@ -81,7 +81,7 @@ curios:
   - [Alchemy, dissolves the rust with a few drops of acid, Work]
   - [Athletics, braces one foot against it and tears the door open, Work]
   holds: [loot box]
-  rooms: [Street of birch houses, Crooked clock square]
+  rooms: [Street of den houses, Crooked clock square]
   after: The door of the stove hangs open, and there is nothing inside but old ash.
 - name: Archer in an oven
   concept: A catfolk woman with a sooty face, looking out of a round brick oven, where she hides from the wolfkin's noses.
@@ -90,17 +90,17 @@ curios:
   - [Cooking, "rubs her with garlic, so that no nose can smell a cat", Work]
   - [Nature, "rubs her with wild mint, so that no nose can smell a cat", Work]
   holds: [recruit]
-  rooms: [Street of birch houses, Broken wine cellar]
+  rooms: [Street of den houses, Broken wine cellar]
   after: She sits on the edge of the oven, sooty and grinning, a bow over her shoulder.
-- name: Traitor with silver
-  concept: A smiling man in a councillor's velvet coat, sitting on the step of a pillory and counting the silver he got for opening the gate.
+- name: Traitor with town key
+  concept: A smug man in a councillor's velvet coat, sitting on the step of a pillory with the big town key and a fat purse.
   kind: person
   skills:
   - [Intimidation, roars at him in the name of the whole town, Angry]
   - [Lore, "reads him the old town law, page after page, until he gives up", Talk]
   holds: [captive]
   rooms: [Crooked clock square, Hide-hung market hall]
-  after: He stands locked in the pillory by his neck and both wrists, sighing, with his silver just out of reach.
+  after: He stands locked in the pillory by his neck and both wrists, sighing, with the town key just out of reach.
   classic: traitor; pillory
 - name: Fallen wolf's eye
   concept: The stone wolf's missing eye, a ball of yellow amber as high as a person's chest, set in a ring of broken stone.
@@ -120,24 +120,24 @@ curios:
   holds: [goods]
   rooms: [Broken wine cellar, "Tanners' church"]
   after: The shelf is empty, with round marks in its dust.
-- name: Last church window
-  concept: The last whole church window, a silver wolf under a golden moon in coloured glass, standing in a heavy wooden frame.
+- name: Dancing clock figures
+  concept: A little golden king and queen from the town clock, turning around each other in an endless dance on a high iron stand.
   kind: thing
   skills:
-  - [Crafting, takes the panes out one by one and packs them in straw, Work]
-  - [Artistry, "knows how glass painters fit the panes together, and takes them apart", Work]
+  - [Crafting, unscrews them from below and wraps them in a cloth, Work]
+  - [Artistry, learns their dance and lifts them off in the moment when they bow, Work]
   holds: [valuable item]
   rooms: ["Tanners' church", Broken round tower]
-  after: The heavy wooden frame stands there empty.
-- name: Cart with apple tree
-  concept: An old broken cart with a small apple tree grown right up through its floor, full of ripe red apples.
+  after: The iron stand is still turning, with nobody on it.
+- name: Bell full of honey
+  concept: A cracked bronze church bell on two wooden blocks, full of old honeycombs, golden honey running slowly out of its crack.
   kind: thing
   skills:
-  - [Nature, "picks the ripest ones, and everyone eats until they feel strong again", "Work, then all Rest"]
-  - [Spirit, "blesses the apples, and everyone who eats one is healed", "Work, then all Rest"]
+  - [Nature, "knows how well honey closes wounds, and gives some to everyone", "Work, then all Rest"]
+  - [Spirit, "says a blessing over the honey, and everyone who eats it is healed", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Overgrown hill road, Ivy stair lane]
-  after: The tree has only its green leaves left, and the cart is full of apple cores.
+  after: The bell is empty, with only a few crumbs of wax in its crack.
 - name: Ivy-covered weapon rack
   concept: The old town guards' weapon rack, its halberds and round shields all grown over with ivy.
   kind: thing
@@ -145,42 +145,42 @@ curios:
   - [Smithing, grinds off the rust and gives everyone a good weapon, Work]
   - [Melee, tears the best weapons out of the ivy for everyone, Work]
   holds: [next fight easier]
-  rooms: [Stone wolf gate, Broken-toothed town wall]
+  rooms: [Stone wolf gate, Broken town wall]
   after: The rack is empty, with torn ivy hanging from it.
   classic: weapon rack
-- name: Ice-spitting fountain
-  concept: A round fountain with three stone wolf heads, which spit sharp splinters of ice out of their mouths.
-  kind: thing
+- name: Angry stone mayor
+  concept: An angry stone statue of a fat mayor, a cobblestone in each raised hand, for he takes all strangers for wolfkin.
+  kind: person
   skills:
-  - [Mining, hammers a round stone into every mouth, Work]
-  - [Magic, makes three round stones fly into the three mouths, Attack]
+  - [Negotiation, assures him that the squad has come to throw the whole tribe out, Talk]
+  - [Leadership, salutes him and reports for duty as the new town guard, Talk]
   holds: ["danger: everyone is hurt"]
   rooms: [Crooked clock square, Ivy stair lane]
-  after: Every wolf head has a round stone stuck in its mouth, and no more ice comes out.
+  after: He stands there with a gracious smile and folded hands, the two cobblestones at his feet.
 - name: Howling bellows
   concept: Giant leather bellows on a wooden stand, puffed up with air, with a horn at their end that howls like a wolf.
   kind: thing
   skills:
   - [Ranged, "shoots a hole in the leather, and the air hisses out", Attack]
-  - [Tailoring, "cuts one seam open, and the air hisses out", Work]
+  - [Tailoring, "snips a hole in the leather, and the air hisses out", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Stone wolf gate, Broken-toothed town wall]
+  rooms: [Stone wolf gate, Broken town wall]
   after: The bellows hang flat and limp on their stand, with a hole in the leather.
-- name: Statue with loose axe
-  concept: A stone knight holding up a great axe, his raised arm so full of cracks that it will fall on the next person below.
+- name: Whirling clock hand
+  concept: The long iron hand of the town clock, fallen onto a wooden post, whirling round and round in the wind like a scythe.
   kind: thing
   skills:
-  - [Mining, knocks the arm off from behind with a hammer, Work]
-  - [Ranged, "throws a stone at the cracks from far away, and the arm falls", Attack]
+  - [Mining, hammers a stone into its joint from below, Work]
+  - [Ranged, throws a stone into its joint from far away, Attack]
   holds: ["danger: one injury"]
-  rooms: [Street of birch houses, Hide-hung market hall]
-  after: The stone arm and the axe lie at his feet, and he stands there with one arm.
+  rooms: [Street of den houses, Hide-hung market hall]
+  after: The clock hand stands still on its post, a stone stuck fast in its joint.
 - name: Door of stone teeth
   concept: A stone doorway carved like a wolf's mouth, its two rows of long stone teeth shut tight.
   kind: thing
   skills:
   - [Doctor, "presses on the right spot of the jaw, as with any patient, and it opens", Work]
-  - [Lore, says the old password of the gatekeepers, Talk]
+  - [Lore, "has read of the hidden lever under its lip, and pulls it", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Ivy stair lane, Broken-toothed town wall, Broken round tower]
+  rooms: [Ivy stair lane, Broken town wall, Broken round tower]
   after: The wolf's mouth stands wide open, with room to walk through between its teeth.

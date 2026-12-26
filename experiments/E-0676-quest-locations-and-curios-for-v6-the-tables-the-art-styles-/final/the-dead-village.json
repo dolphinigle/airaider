@@ -228,19 +228,19 @@
    "classic": "looter; locked in own chest or cupboard"
   },
   {
-   "name": "Hen with iron eggs",
-   "concept": "A black hen with red eyes, sitting in a straw nest on a heap of heavy, shining iron eggs.",
-   "kind": "animal",
+   "name": "Living bread dough",
+   "concept": "A baker's wooden trough full of old grey dough that has come alive, reaching over the edge like a fat hand.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "lifts her up gently and puts potatoes under her instead",
+     "Cooking",
+     "kneads it until it is tired, and seals it in a jar",
      "Work"
     ],
     [
-     "Roguery",
-     "sneaks up and swaps the eggs for potatoes one by one",
-     "Walk"
+     "Alchemy",
+     "sends it to sleep with a pinch of white powder, and seals it in a jar",
+     "Work"
     ]
    ],
    "holds": [
@@ -250,7 +250,7 @@
     "Mouldy bakery",
     "Villagers' hiding cellar"
    ],
-   "after": "She sits proudly on a heap of potatoes."
+   "after": "The trough is scraped empty, with only a little flour on its bottom."
   },
   {
    "name": "Stack of new wheels",
@@ -430,7 +430,7 @@
    "classic": "foul well"
   },
   {
-   "name": "Overturned wagon",
+   "name": "Wagon on its side",
    "concept": "A big farm wagon lying on its side right across the way, with barrels, chairs and a stove spilled out of it.",
    "kind": "thing",
    "skills": [

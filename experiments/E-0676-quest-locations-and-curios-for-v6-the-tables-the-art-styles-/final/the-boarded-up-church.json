@@ -75,7 +75,7 @@
    ]
   },
   {
-   "name": "Foot of the bell tower",
+   "name": "Bell tower foot",
    "concept": "The bottom of a square tower, with thick ropes hanging down and ladders going up past broken landings.",
    "ground": "Dusty floorboards",
    "cover": "indoors",
@@ -215,7 +215,7 @@
     ],
     [
      "Intimidation",
-     "roars at her until she drops the crowbar and lets herself be tied up",
+     "roars at her until she drops the crowbar, and puts a black hood over her head",
      "Angry"
     ]
    ],
@@ -250,7 +250,7 @@
    ],
    "rooms": [
     "Coloured light chapel",
-    "Foot of the bell tower"
+    "Bell tower foot"
    ],
    "after": "Only a low golden stump with a black wick is left."
   },
@@ -350,7 +350,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Foot of the bell tower",
+    "Bell tower foot",
     "Church roof walk"
    ],
    "after": "The bell hangs still in its frame, and its golden light has faded.",
@@ -458,7 +458,7 @@
    ],
    "rooms": [
     "Priests' dressing room",
-    "Foot of the bell tower",
+    "Bell tower foot",
     "Church roof walk"
    ],
    "after": "The door stands wide open, with the broken planks on the ground."

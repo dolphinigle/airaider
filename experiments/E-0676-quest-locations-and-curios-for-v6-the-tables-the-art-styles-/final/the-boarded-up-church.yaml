@@ -38,7 +38,7 @@ rooms:
   ground: Smooth pale stone
   cover: indoors
   holds: [fight, curio]
-- name: Foot of the bell tower
+- name: Bell tower foot
   concept: "The bottom of a square tower, with thick ropes hanging down and ladders going up past broken landings."
   ground: Dusty floorboards
   cover: indoors
@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up and pulls a black hood over her head, Walk]
-  - [Intimidation, roars at her until she drops the crowbar and lets herself be tied up, Angry]
+  - [Intimidation, "roars at her until she drops the crowbar, and puts a black hood over her head", Angry]
   holds: [captive]
   rooms: [Nailed-up church front, Barricaded church porch]
   after: "She sits on the planks with her hands roped in her lap, her shoulders hanging and a black hood over her head."
@@ -110,7 +110,7 @@ curios:
   - [Alchemy, melts the holy wax down into bars, Work]
   - [Artistry, "cuts the holy wax off in slices with a sculptor's wire", Work]
   holds: [material]
-  rooms: [Coloured light chapel, Foot of the bell tower]
+  rooms: [Coloured light chapel, Bell tower foot]
   after: Only a low golden stump with a black wick is left.
 - name: "Survivors' bean sacks"
   concept: "Six fat sacks of dried beans and peas on a low wooden stand, one of them open."
@@ -146,7 +146,7 @@ curios:
   - [Athletics, "rings it with all strength, and half of the zombies run away", Work]
   - [Spirit, "says the old prayer and rings it, and half of the zombies run away", Work]
   holds: [next fight easier]
-  rooms: [Foot of the bell tower, Church roof walk]
+  rooms: [Bell tower foot, Church roof walk]
   after: "The bell hangs still in its frame, and its golden light has faded."
   classic: bell that drives off the dead
 - name: Bench full of nails
@@ -184,5 +184,5 @@ curios:
   - [Athletics, tears the planks off with both hands, Work]
   - [Melee, smashes the planks with a hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: ["Priests' dressing room", Foot of the bell tower, Church roof walk]
+  rooms: ["Priests' dressing room", Bell tower foot, Church roof walk]
   after: "The door stands wide open, with the broken planks on the ground."

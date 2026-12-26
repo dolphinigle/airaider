@@ -127,19 +127,19 @@
  ],
  "curios": [
   {
-   "name": "Betting woman",
-   "concept": "A grinning orc woman behind a barrel with two bowls of gold on it, taking bets on the next wrestling match.",
-   "kind": "person",
+   "name": "Bear with golden belt",
+   "concept": "A big brown wrestling bear on its hind legs, its arms open for the next match, around its belly a belt of gold coins.",
+   "kind": "animal",
    "skills": [
     [
      "Melee",
-     "bets on the squad and wins the match",
+     "throws it on its back after a long fair fight",
      "Attack"
     ],
     [
      "Lore",
-     "knows the wrestlers of every tribe and bets on the right one",
-     "Talk"
+     "knows the one hold from the old wrestling songs that no bear can stand",
+     "Work"
     ]
    ],
    "holds": [
@@ -149,21 +149,21 @@
     "Wrestling ring",
     "Camp of all tribes"
    ],
-   "after": "She scratches her head behind two empty bowls."
+   "after": "It lies flat on its back with its tongue hanging out, and the golden belt is gone."
   },
   {
-   "name": "Greased pole",
-   "concept": "A smooth wooden pole, twice as high as a person, shining with grease, a small box at its very top as the prize.",
+   "name": "Box in fire ring",
+   "concept": "A small iron box on a flat stone in the middle of a ring of burning logs, the prize for whoever dares to fetch it.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "rubs both hands with sand and climbs up",
+     "fishes it out with a long green branch, which does not burn",
      "Work"
     ],
     [
      "Ranged",
-     "knocks the box down with a blunt arrow",
+     "throws a rope with a hook and pulls it out",
      "Attack"
     ]
    ],
@@ -174,10 +174,10 @@
     "Path of tribe flags",
     "Log-running pond"
    ],
-   "after": "There is nothing left at the top of the pole."
+   "after": "The ring of logs burns on around the bare stone."
   },
   {
-   "name": "Arm-wrestling champion",
+   "name": "Bored arm-wrestling champion",
    "concept": "A wolfkin woman with huge arms, her elbow on a tree stump, yawning, because nobody dares to wrestle her any more.",
    "kind": "person",
    "skills": [
@@ -228,8 +228,8 @@
    "after": "Only her sour face and her roped hands look out of a rolled-up painted tent hide, the false ears over one eye."
   },
   {
-   "name": "Lifting stone",
-   "concept": "A round lump of black star iron with two rope handles, on a low heap of sand, which no wrestler has ever lifted.",
+   "name": "Lump of star iron",
+   "concept": "A black lump of star iron with two thick rope handles, half sunk in a heap of sand, which no wrestler has ever lifted.",
    "kind": "thing",
    "skills": [
     [
@@ -250,7 +250,7 @@
     "Wrestling ring",
     "Axe-throwing lane"
    ],
-   "after": "Only the heap of sand is left, with the two rope handles on it."
+   "after": "Only the heap of sand is left, with a deep hollow and the two rope handles in it."
   },
   {
    "name": "Blanket trader",
@@ -328,8 +328,8 @@
    "after": "She sits on the bench, tired and content, with the empty bucket beside her."
   },
   {
-   "name": "Pots of war paint",
-   "concept": "Three big clay pots of war paint, red, white and black, on a low bench, with thick brushes standing in them.",
+   "name": "War paint board",
+   "concept": "A round wooden board on a tree stump, like a giant painter's palette, its hollows full of red, white, black and blue war paint.",
    "kind": "thing",
    "skills": [
     [
@@ -350,12 +350,12 @@
     "Ring of great drums",
     "Axe-throwing lane"
    ],
-   "after": "The three pots are scraped empty.",
+   "after": "Every hollow in the round board is scraped empty.",
    "classic": "war paint pot"
   },
   {
    "name": "Juggler of burning bones",
-   "concept": "A laughing bare-chested wolfkin man juggling five burning bones, far too drunk, sparks flying in all directions.",
+   "concept": "A laughing wolfkin woman in a short fur vest, juggling five burning bones, far too drunk, sparks flying in all directions.",
    "kind": "person",
    "skills": [
     [
@@ -376,7 +376,7 @@
     "Row of cooking pits",
     "Ring of great drums"
    ],
-   "after": "He bows deeply, and the five bones smoke in a bucket of water beside him."
+   "after": "She bows deeply, and the five bones smoke in a bucket of water beside her."
   },
   {
    "name": "Bard singing of battle",
@@ -416,7 +416,7 @@
     ],
     [
      "Nature",
-     "feeds it sweet clover until it lies down to chew",
+     "drives off the flies that bite it with a smoking bundle of herbs, and it lies down",
      "Work"
     ]
    ],

@@ -95,7 +95,7 @@
   },
   {
    "name": "Birch trunk bridge",
-   "concept": "A narrow gorge with a roaring river, crossed further back by a bridge of whole white birch trunks.",
+   "concept": "A roaring green river between steep rocks, crossed further back by a bridge of white birches with their branches still on.",
    "ground": "A level rock ledge",
    "cover": "outdoors",
    "holds": [
@@ -228,18 +228,18 @@
    "classic": "wrapped in a net"
   },
   {
-   "name": "Black river oak",
-   "concept": "A thick oak trunk on two trestles, as black as coal and as hard as iron after a thousand years in the river.",
+   "name": "Giant fish hook",
+   "concept": "An old steel fish hook, twice as high as a person, made for a river monster, its point stuck in a driftwood stump.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "saws it into boards with a wet saw",
+     "saws the stump open and takes the hook out",
      "Work"
     ],
     [
      "Smithing",
-     "splits it into beams with iron wedges",
+     "drives iron wedges into the stump and takes the hook out",
      "Work"
     ]
    ],
@@ -250,7 +250,7 @@
     "Wolf canoe landing",
     "Driftwood jam"
    ],
-   "after": "Only the two trestles are left, with black splinters between them."
+   "after": "Only the stump is left, split down the middle."
   },
   {
    "name": "Rack of smoked salmon",
@@ -280,7 +280,7 @@
   },
   {
    "name": "Boastful angler",
-   "concept": "A wolfkin man with a golden fish hook on his hat, showing with wide arms how big his last fish was.",
+   "concept": "A wolfkin woman with a golden fish hook on her hat, showing with wide arms how big her last fish was.",
    "kind": "person",
    "skills": [
     [
@@ -290,7 +290,7 @@
     ],
     [
      "Lore",
-     "tells him of the biggest fish ever caught and wins the hook",
+     "tells her of the biggest fish ever caught and wins the hook",
      "Talk"
     ]
    ],
@@ -301,21 +301,21 @@
     "Fishing platforms",
     "Stony river bend"
    ],
-   "after": "He stands there with hanging arms and an open mouth, and the golden hook is gone from his hat."
+   "after": "She stands there with hanging arms and an open mouth, and the golden hook is gone from her hat."
   },
   {
-   "name": "Kettle of willow tea",
-   "concept": "A copper kettle of steaming brown willow tea over a small fire, with strips of bark and wooden cups beside it.",
+   "name": "Basket of healing moss",
+   "concept": "A tall basket of soft green moss, with a bowl of water and a row of clean linen strips beside it.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "gives everyone three cups, for willow bark takes the pain away",
+     "lays the moss on every wound and binds it tightly",
      "Work, then all Rest"
     ],
     [
      "Nature",
-     "sweetens the bitter tea with wild honey and pours it out",
+     "knows that this moss soaks up blood, and binds it on every wound",
      "Work, then all Rest"
     ]
    ],
@@ -326,7 +326,7 @@
     "Net-drying meadow",
     "Birch trunk bridge"
    ],
-   "after": "The kettle hangs empty over cold ashes, and the cups lie beside it."
+   "after": "The basket is empty, the linen is gone and the water in the bowl is brown."
   },
   {
    "name": "War canoe on wheels",
@@ -373,7 +373,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Net-drying meadow",
+    "Inside a smokehouse",
     "Wolf canoe landing"
    ],
    "after": "The barrel stands there quiet and straight, no longer swollen."
@@ -404,8 +404,8 @@
    "after": "The clapper of the bell is wrapped in a thick grey sock."
   },
   {
-   "name": "Pike in a tub",
-   "concept": "A pike as long as a person, bending up out of a wooden water tub and snapping with a hundred teeth.",
+   "name": "Pike in wicker trap",
+   "concept": "A pike as long as a person, its head sticking out of a big wicker fish trap, snapping with a hundred teeth.",
    "kind": "animal",
    "skills": [
     [
@@ -423,10 +423,10 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Inside a smokehouse",
+    "Willow fish fence",
     "Fishing platforms"
    ],
-   "after": "It looks out of the tub, offended, with a short stick standing between its open jaws."
+   "after": "It looks out of the trap, offended, with a short stick standing between its open jaws."
   },
   {
    "name": "Fallen river tree",

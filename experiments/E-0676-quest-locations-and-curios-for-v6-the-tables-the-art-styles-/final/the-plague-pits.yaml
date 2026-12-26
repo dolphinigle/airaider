@@ -91,7 +91,7 @@ curios:
   holds: [recruit]
   rooms: [Long open pit, Field of wooden stakes]
   after: "She stands on the heap of earth with a brave smile, the shovel over her shoulder."
-- name: Gold tooth thief
+- name: Thief with pliers
   concept: "An orc woman with big pliers, sitting on the edge of a wheelbarrow and dropping dead people's gold teeth into a jar."
   kind: person
   skills:
@@ -148,7 +148,7 @@ curios:
   after: The three sacks lie flat and empty on the cart.
   classic: sack of holy salt
 - name: Bursting plague giant
-  concept: "An enormous zombie asleep on the ground, his belly swollen like a balloon and one of its iron hoops about to snap."
+  concept: "An enormous zombie asleep on the ground, his belly swollen as big as a hay cart and one of its iron hoops about to snap."
   kind: person
   skills:
   - [Smithing, bends a spare hoop around him and rivets it shut, Work]

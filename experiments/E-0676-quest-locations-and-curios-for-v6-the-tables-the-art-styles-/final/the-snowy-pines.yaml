@@ -72,8 +72,8 @@ curios:
   holds: [gold]
   rooms: [Frozen brook, Snow-capped stumps]
   after: The trunk stands there with nothing but hundreds of empty holes.
-- name: High little store hut
-  concept: A tiny log hut on one tall post, safe from bears, with a small box in its doorway, too high to reach.
+- name: Tiny store hut
+  concept: A tiny log hut on one tall post, safe from hungry bears, a small locked box in its doorway, too high to reach.
   kind: thing
   skills:
   - [Ranged, shoots an arrow with a line into the box and pulls it down, Attack]
@@ -124,7 +124,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, scratches its forehead and slips the bracelets off, Work]
-  - [Nature, feeds it fresh moss and slips the bracelets off while it eats, Work]
+  - [Nature, rubs its itchy antlers with moss and slips the bracelets off, Work]
   holds: [valuable item]
   rooms: [Sledge clearing, Frozen brook]
   after: It stands there chewing, and its antlers are bare.
@@ -138,15 +138,15 @@ curios:
   rooms: [Sledge clearing, Elk skull lookout]
   after: Only grey ashes are left in the ring of stones, between the empty log seats.
   classic: campfire
-- name: Rack of snowshoes
-  concept: A wooden rack with six pairs of wide snowshoes, woven from birch twigs and strips of leather.
+- name: Snowshoes in the snow
+  concept: Six pairs of wide snowshoes, woven from birch twigs and strips of leather, standing upright in a heap of snow.
   kind: thing
   skills:
   - [Tailoring, "sews on new straps, so that everyone can run over deep snow", Work]
   - [Survival, straps them on everyone and shows how to run on deep snow, Work]
   holds: [next fight easier]
   rooms: [Snowy hide tents, Inside a snow house]
-  after: The rack is empty, with one broken snowshoe leaning against it.
+  after: Only one broken snowshoe is left, sticking out of the heap of snow.
 - name: Bent pine with icicles
   concept: A young pine bent over and tied down by one thin rope, its branches full of icicles as long as swords.
   kind: thing
@@ -175,12 +175,12 @@ curios:
   rooms: [Under the giant fir, Snow-capped stumps]
   after: The jaws of the trap are snapped shut, with a very flat goose between them.
   classic: bear trap
-- name: Giant snowball
-  concept: A snowball twice as high as a person, stuck tight between two pine trunks and blocking the way.
+- name: Giant snow wolf
+  concept: A wolf built of snow, twice as high as a person, sitting between two pine trunks and blocking the whole way.
   kind: thing
   skills:
-  - [Mining, digs a tunnel right through it with a shovel, Work]
-  - [Magic, melts a tunnel right through it with a fire spell, Attack]
+  - [Mining, digs a tunnel right through its belly with a shovel, Work]
+  - [Magic, melts a tunnel right through its belly with a fire spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Snowed-in road, Sledge clearing, Meat drying racks]
-  after: A round tunnel, high enough to walk through, leads right through the middle of the snowball.
+  rooms: [Firewood lane, Sledge clearing, Meat drying racks]
+  after: The snow wolf still sits there, with a round tunnel through its belly, high enough to walk through.

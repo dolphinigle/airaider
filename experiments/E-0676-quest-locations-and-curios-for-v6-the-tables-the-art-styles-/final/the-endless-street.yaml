@@ -86,8 +86,8 @@ curios:
   concept: "A wolfkin man in a postman's blue coat, sitting on his full letter bag, his toes looking out of his worn-out boots."
   kind: person
   skills:
-  - [Crafting, nails thick new soles under his boots, Work]
-  - [Tailoring, patches his boots and sews on new soles, Work]
+  - [Crafting, "nails thick new soles under his boots, so that he can leave this street at last", Work]
+  - [Tailoring, sews his boots up with thick thread and gives them new soles, Work]
   holds: [recruit]
   rooms: [Crooked lamp street, Corridor of front doors]
   after: He sits on the letter bag with a big grin and holds up his mended boots.
@@ -116,10 +116,10 @@ curios:
   - [Cooking, tastes them and packs up everything that is still good, Work]
   - [Survival, "wraps them in cloth with salt, so that they keep", Work]
   holds: [goods]
-  rooms: ["Dead butcher's shop", Green lamp tavern]
+  rooms: ["Dead butcher's shop", Withered street market]
   after: The iron hooks of the stand are bare.
 - name: Zombie waiting for coach
-  concept: "A zombie gentleman with a suitcase on a small bench, staring at his golden pocket watch, a hundred years too early or too late."
+  concept: "A zombie gentleman with a suitcase on a small bench, staring at his golden pocket watch and waiting for a coach that never comes."
   kind: person
   skills:
   - [Artistry, "draws him a beautiful coach ticket, and he pays with the watch", Work]
@@ -156,7 +156,7 @@ curios:
   rooms: [Row of black hearses, Low street tunnel, Withered street market]
   after: The park bench is empty except for a few grey feathers.
 - name: "Squad's wanted posters"
-  concept: "A notice board on two posts, covered with wanted posters that show the faces of the squad."
+  concept: "A crooked notice board with a wanted poster for every face of the squad, a fat pink brain painted on it as the reward."
   kind: thing
   skills:
   - [Artistry, "paints beards and big noses on all the faces, until nobody can recognise them", Work]

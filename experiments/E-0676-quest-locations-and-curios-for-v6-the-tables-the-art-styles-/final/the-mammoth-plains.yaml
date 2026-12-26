@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Mammoth combing stands, Inside a bone tent]
   after: The tub is empty, and the horn cups stand upside down on its edge.
-- name: Rack of throwing ropes
-  concept: A wooden rack hung with throwing ropes, each with three round stones at its ends to trip up running legs.
+- name: Bone with throwing ropes
+  concept: A giant leg bone stuck upright in the ground, hung with throwing ropes, each with three stones at its ends to trip up running legs.
   kind: thing
   skills:
   - [Ranged, "shows everyone how to throw them around a warrior's legs", Work]
   - [Melee, shows everyone how to swing them in a fight, Work]
   holds: [next fight easier]
   rooms: [Road of tusks, Huts on runners]
-  after: The rack is empty, with one round stone lying under it.
+  after: The giant bone stands there bare, with one round stone lying at its foot.
 - name: Stone-throwing rib
   concept: A giant rib bent back on a wooden frame, a basket of sharp stones on its tip, its rope about to snap.
   kind: thing
@@ -178,8 +178,8 @@ curios:
   concept: An enormous old grey mammoth, fast asleep on its side right across the way.
   kind: animal
   skills:
-  - [Animal Handling, tickles it behind the ear until it gets up, Work]
-  - [Nature, "wakes it with a bundle of sweet hay, held up high", Work]
+  - [Animal Handling, "gives it the riders' old command to get up", Work]
+  - [Nature, tickles its trunk with a stalk of pepper grass until it sneezes and gets up, Work]
   holds: ["danger: the quest ends"]
   rooms: [Road of tusks, Bone tent camp, Wall of frozen earth]
   after: It stands there blinking on its four thick legs, and the way leads right under its belly.

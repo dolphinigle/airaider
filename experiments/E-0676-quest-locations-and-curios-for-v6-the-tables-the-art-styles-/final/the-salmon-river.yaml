@@ -48,7 +48,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Birch trunk bridge
-  concept: A narrow gorge with a roaring river, crossed further back by a bridge of whole white birch trunks.
+  concept: A roaring green river between steep rocks, crossed further back by a bridge of white birches with their branches still on.
   ground: A level rock ledge
   cover: outdoors
   holds: [fight, curio]
@@ -101,15 +101,15 @@ curios:
   rooms: [Inside a smokehouse, Willow fish fence]
   after: She sits wrapped tightly in a fishing net, her hands tied and her ears flat, with a heap of salmon beside her.
   classic: wrapped in a net
-- name: Black river oak
-  concept: A thick oak trunk on two trestles, as black as coal and as hard as iron after a thousand years in the river.
+- name: Giant fish hook
+  concept: An old steel fish hook, twice as high as a person, made for a river monster, its point stuck in a driftwood stump.
   kind: thing
   skills:
-  - [Crafting, saws it into boards with a wet saw, Work]
-  - [Smithing, splits it into beams with iron wedges, Work]
+  - [Crafting, saws the stump open and takes the hook out, Work]
+  - [Smithing, drives iron wedges into the stump and takes the hook out, Work]
   holds: [material]
   rooms: [Wolf canoe landing, Driftwood jam]
-  after: Only the two trestles are left, with black splinters between them.
+  after: Only the stump is left, split down the middle.
 - name: Rack of smoked salmon
   concept: A low wooden rack with a row of big golden-red salmon halves, freshly smoked and shining.
   kind: thing
@@ -121,23 +121,23 @@ curios:
   after: The rack is empty except for a few fish tails.
   classic: fish catch
 - name: Boastful angler
-  concept: A wolfkin man with a golden fish hook on his hat, showing with wide arms how big his last fish was.
+  concept: A wolfkin woman with a golden fish hook on her hat, showing with wide arms how big her last fish was.
   kind: person
   skills:
   - [Artistry, acts out a fight with a far bigger fish and wins the hook, Work]
-  - [Lore, tells him of the biggest fish ever caught and wins the hook, Talk]
+  - [Lore, tells her of the biggest fish ever caught and wins the hook, Talk]
   holds: [valuable item]
   rooms: [Fishing platforms, Stony river bend]
-  after: He stands there with hanging arms and an open mouth, and the golden hook is gone from his hat.
-- name: Kettle of willow tea
-  concept: A copper kettle of steaming brown willow tea over a small fire, with strips of bark and wooden cups beside it.
+  after: She stands there with hanging arms and an open mouth, and the golden hook is gone from her hat.
+- name: Basket of healing moss
+  concept: A tall basket of soft green moss, with a bowl of water and a row of clean linen strips beside it.
   kind: thing
   skills:
-  - [Doctor, "gives everyone three cups, for willow bark takes the pain away", "Work, then all Rest"]
-  - [Nature, sweetens the bitter tea with wild honey and pours it out, "Work, then all Rest"]
+  - [Doctor, lays the moss on every wound and binds it tightly, "Work, then all Rest"]
+  - [Nature, "knows that this moss soaks up blood, and binds it on every wound", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Net-drying meadow, Birch trunk bridge]
-  after: The kettle hangs empty over cold ashes, and the cups lie beside it.
+  after: The basket is empty, the linen is gone and the water in the bowl is brown.
 - name: War canoe on wheels
   concept: A long war canoe with painted teeth on a small cart, ready to bring more warriors down the river.
   kind: thing
@@ -154,7 +154,7 @@ curios:
   - [Smithing, lets the gas out and drives tight new hoops on, Work]
   - [Alchemy, "pours in a powder that stops the rot, and the swelling goes down", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Net-drying meadow, Wolf canoe landing]
+  rooms: [Inside a smokehouse, Wolf canoe landing]
   after: The barrel stands there quiet and straight, no longer swollen.
 - name: Fish trap bell
   concept: A bronze bell in a wooden frame, hung with so many strings that the smallest touch will wake the whole camp.
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Willow fish fence, Birch trunk bridge]
   after: The clapper of the bell is wrapped in a thick grey sock.
-- name: Pike in a tub
-  concept: A pike as long as a person, bending up out of a wooden water tub and snapping with a hundred teeth.
+- name: Pike in wicker trap
+  concept: A pike as long as a person, its head sticking out of a big wicker fish trap, snapping with a hundred teeth.
   kind: animal
   skills:
   - [Ranged, "throws a short stick right between its jaws, where it sticks", Attack]
   - [Animal Handling, holds it behind the head and wedges a stick between its jaws, Work]
   holds: ["danger: one injury"]
-  rooms: [Inside a smokehouse, Fishing platforms]
-  after: It looks out of the tub, offended, with a short stick standing between its open jaws.
+  rooms: [Willow fish fence, Fishing platforms]
+  after: It looks out of the trap, offended, with a short stick standing between its open jaws.
 - name: Fallen river tree
   concept: A huge fallen spruce with a smashed canoe caught in its branches, lying right across the way.
   kind: thing

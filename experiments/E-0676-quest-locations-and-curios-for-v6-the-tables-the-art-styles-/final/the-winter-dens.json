@@ -45,8 +45,8 @@
    "classic": "underground village"
   },
   {
-   "name": "Ring of fur beds",
-   "concept": "A round cave with deep beds of furs in hollows all along its wall, one above another, in dim red light.",
+   "name": "Warm stove cave",
+   "concept": "A round cave with a clay stove as big as a house at its back, rows of fur beds on its broad warm steps.",
    "ground": "Thick woven mats",
    "cover": "indoors",
    "holds": [
@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Clay savings bear",
-   "concept": "A fat clay bear as high as a person's waist, with a slot in its back, so full that gold coins stick out.",
+   "name": "Frozen barrel of gold",
+   "concept": "A block of ice in the shape of a barrel, for the frost has burst its wood off, with gold coins frozen in it.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "smashes it with one blow",
+     "smashes the ice with one blow",
      "Attack"
     ],
     [
      "Mining",
-     "cracks it open with a small hammer",
+     "splits the ice with a pickaxe",
      "Work"
     ]
    ],
@@ -146,10 +146,10 @@
     "gold"
    ],
    "rooms": [
-    "Storytellers' cave",
-    "Wall of winters"
+    "Snowy den door",
+    "Snow hole cave"
    ],
-   "after": "Only its four clay feet are left, in a heap of broken pieces."
+   "after": "Only the broken boards of the barrel are left, in a heap of ice splinters."
   },
   {
    "name": "Box in the lard",
@@ -234,7 +234,7 @@
    "skills": [
     [
      "Tailoring",
-     "sews it into a sack of thick felt",
+     "sews it into thick felt, which keeps the cold in",
      "Work"
     ],
     [
@@ -299,7 +299,7 @@
    ],
    "rooms": [
     "Fur curtain tunnel",
-    "Ring of fur beds"
+    "Warm stove cave"
    ],
    "after": "It sleeps on, and there is nothing on its spines but one brown leaf."
   },
@@ -330,18 +330,18 @@
    "classic": "soft bed"
   },
   {
-   "name": "Warriors' boots",
-   "concept": "A low bench with ten big fur boots standing on it in a row, their long laces hanging down.",
+   "name": "Warriors' belts",
+   "concept": "A wooden stand hung with the warriors' wide leather belts, which have to hold up their heavy winter trousers.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "ties all the laces together with knots that never come undone",
+     "cuts the stitches of every buckle",
      "Work"
     ],
     [
      "Roguery",
-     "quickly ties every boot to the next one",
+     "takes off every buckle without one clink",
      "Work"
     ]
    ],
@@ -349,10 +349,10 @@
     "next fight easier"
    ],
    "rooms": [
-    "Snowy den door",
-    "Winter coat cave"
+    "Warm stove cave",
+    "Weavers' cave"
    ],
-   "after": "All the boots on the bench are tied to each other by their laces."
+   "after": "All the belts hang there without a single buckle."
   },
   {
    "name": "Smoking clay oven",
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Weavers' cave",
+    "Winter coat cave",
     "Village of round doors"
    ],
    "after": "The oven has no more cracks, and a small clean fire burns behind its door."
@@ -399,24 +399,24 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Ring of fur beds",
+    "Warm stove cave",
     "Wall of winters"
    ],
    "after": "She stands there asleep and smiling, her arms around a big pillow."
   },
   {
    "name": "Woken warrior",
-   "concept": "A huge wolfkin man with tangled hair, sitting up in his blanket and growling with raised fists, for somebody has woken him.",
+   "concept": "A huge wolfkin woman with tangled hair, sitting up in her blanket and growling with raised fists, for somebody has woken her.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "sings him a soft lullaby",
+     "sings her a soft lullaby",
      "Work"
     ],
     [
      "Cooking",
-     "gives him a cup of hot milk with honey",
+     "gives her a cup of hot milk with honey",
      "Work"
     ]
    ],
@@ -424,10 +424,10 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Ring of fur beds",
+    "Warm stove cave",
     "Storytellers' cave"
    ],
-   "after": "He is asleep again, still sitting, with the blanket pulled up to his chin."
+   "after": "She is asleep again, still sitting, with the blanket pulled up to her chin."
   },
   {
    "name": "Man stuck in doorway",
