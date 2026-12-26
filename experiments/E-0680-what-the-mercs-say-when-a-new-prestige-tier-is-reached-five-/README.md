@@ -25,6 +25,8 @@ The pool `prestige-cheers` in `tools/pools/specs.mts`. From `v5`: `npx tsx ../to
 
 ## Next
 
+0. The keys come from the document's 166 archetypes (16,600 lines), not from v5's 152.
+
 1. The briefs from `docs/design/archetypes.md` once it is accepted (E-0681).
 2. Tell the writer that at most one of a tier's lines says how known they are.
 3. Run all, merge, read, 20 samples to the designer, a row in prompts.md section 6, real lines in E-0662's mock in place of `says.js`.

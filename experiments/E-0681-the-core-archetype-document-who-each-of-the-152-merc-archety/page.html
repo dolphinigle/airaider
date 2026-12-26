@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The archetypes</title>
-<meta name="claude:search" content="A character guide to the 152 merc archetypes and 30 thrall dispositions of a fantasy colony game: who each one is, how they talk, and six sample lines each. Browse by family, search by name or word, or pick one moment and read what all of them say there. Also: voice bible, personality list.">
+<meta name="claude:search" content="A character guide to the 166 merc archetypes and 33 thrall dispositions of a fantasy colony game: who each one is, how they talk, and six sample lines each. Browse by family, search by name or word, or pick one moment and read what all of them say there. Also: voice bible, personality list.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -25,24 +25,23 @@ dt{color:var(--dim);font-size:15px;line-height:1.7}dd{margin:0}
 .one{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:4px 18px;padding:8px 0;border-top:1px solid var(--line)}.one b::first-letter{text-transform:uppercase}.one b{font-family:Alegreya,serif;font-size:18px}
 @media(min-width:761px){.fam{flex-wrap:wrap}}@media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:96px minmax(0,1fr);padding:10px 12px}select{flex:1 1 100%}}
 </style></head><body>
-<header><h1>The archetypes</h1><p>One archetype, one voice. 152 archetypes for mercs, 30 dispositions for thralls: who each one is, how they talk, and what they say at six moments. Every line they say in the game will be written from this.</p></header>
-<nav><div class="row"><div class="tabs" role="group" aria-label="Who"><button id="mercs" aria-pressed="true">Mercs 152</button><button id="thralls" aria-pressed="false">Thralls 30</button><button id="missing" aria-pressed="false">Missing? 44</button></div><input id="find" type="search" placeholder="Find a name or a word" aria-label="Find a name or a word"><select id="moment" aria-label="What to show"><option value="">Everything about each</option></select></div><div class="fam" id="fam"></div></nav>
+<header><h1>The archetypes</h1><p>One archetype, one voice. 166 archetypes for mercs, 33 dispositions for thralls: who each one is, how they talk, and what they say at six moments. Every line they say in the game will be written from this.</p></header>
+<nav><div class="row"><div class="tabs" role="group" aria-label="Who"><button id="mercs" aria-pressed="true">Mercs&nbsp; 166</button><button id="thralls" aria-pressed="false">Thralls&nbsp; 33</button><button id="new" aria-pressed="false">New&nbsp; 17</button></div><input id="find" type="search" placeholder="Find a name or a word" aria-label="Find a name or a word"><select id="moment" aria-label="What to show"><option value="">Everything about each</option></select></div><div class="fam" id="fam"></div></nav>
 <main id="out"></main>
 <script>{
-const G=/*DATA*/,MISS=/*MISS*/;
+const G=/*DATA*/;
 const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),id=s=>'f-'+s.toLowerCase().replace(/[^a-z]+/g,'-');
-let who='mercs';const now=()=>G.filter(g=>g[0].startsWith('Thralls')===(who==='thralls'));
-const miss=a=>`<article><div><h3>${e(a.n)}${a.p?' <mark>I\'d add</mark>':''}</h3><p>${e(a.w)}</p><p class="how">${e(a.k)}</p></div><dl><dt>Talks</dt><dd>${e(a.t)}</dd><dt>Nearest now</dt><dd>${e(a.a)}</dd></dl></article>`;
-function setup(){const M=who==='missing',L=M?MISS:now();$('moment').hidden=M;$('moment').length=1;if(!M)L[0][1][0].s.forEach((x,i)=>$('moment').add(new Option('All of them: '+x[0].toLowerCase(),i)));
- $('fam').innerHTML=L.map(g=>`<a href="#${id(g[0])}">${e(g[0].replace('Thralls: ',''))}</a>`).join('');for(const k of['mercs','thralls','missing'])$(k).setAttribute('aria-pressed',k===who)}
-const full=a=>`<article><div><h3>${e(a.n)}${a.g?` <small>${a.g} only</small>`:''}</h3><p>${e(a.w)}</p><p class="how">${e(a.t)}</p>${a.a?`<p class="apart">${e(a.a)}</p>`:''}</div><dl>${a.s.map(x=>`<dt>${e(x[0])}</dt><dd>${e(x[1])}</dd>`).join('')}</dl></article>`;
+let who='mercs';const now=()=>who==='new'?G.map(g=>[g[0],g[1].filter(a=>a.x)]).filter(g=>g[1].length):G.filter(g=>g[0].startsWith('Thralls')===(who==='thralls'));
+function setup(){const L=now();$('moment').length=1;L[0][1][0].s.forEach((x,i)=>$('moment').add(new Option('All of them: '+x[0].toLowerCase(),i)));
+ $('fam').innerHTML=L.map(g=>`<a href="#${id(g[0])}">${e(g[0].replace('Thralls: ',''))}</a>`).join('');for(const k of['mercs','thralls','new'])$(k).setAttribute('aria-pressed',k===who)}
+const full=a=>`<article><div><h3>${e(a.n)}${a.g?` <small>${a.g} only</small>`:''}${a.x&&who!=='new'?' <mark>New</mark>':''}</h3><p>${e(a.w)}</p><p class="how">${e(a.t)}</p>${a.a?`<p class="apart">${e(a.a)}</p>`:''}</div><dl>${a.s.map(x=>`<dt>${e(x[0])}</dt><dd>${e(x[1])}</dd>`).join('')}</dl></article>`;
 const one=(a,m)=>`<div class="one"><b>${e(a.n)}</b><span>${e(a.s[m][1])}</span></div>`;
-function draw(){const q=$('find').value.trim().toLowerCase(),m=$('moment').value;if(who==='missing'){$('out').innerHTML=MISS.map(g=>`<h2 id="${id(g[0])}">${g[0]}</h2>`+g[1].filter(a=>!q||(a.n+a.w+a.t).toLowerCase().includes(q)).map(miss).join('')).join('');return}
+function draw(){const q=$('find').value.trim().toLowerCase(),m=$('moment').value;
  $('out').innerHTML=now().map(g=>{const L=g[1].filter(a=>!q||(a.n+' '+a.w+' '+a.t+' '+a.s.map(x=>x[1]).join(' ')).toLowerCase().includes(q));
   return L.length?`<h2 id="${id(g[0])}">${e(g[0])}</h2>`+L.map(a=>m===''?full(a):one(a,+m)).join(''):''}).join('')||'<p>Nobody by that word.</p>'}
-for(const k of['mercs','thralls','missing'])$(k).addEventListener('click',()=>{who=k;setup();draw();scrollTo(0,0)});
+for(const k of['mercs','thralls','new'])$(k).addEventListener('click',()=>{who=k;setup();draw();scrollTo(0,0)});
 $('find').addEventListener('input',draw);$('moment').addEventListener('change',draw);
 const hot=window.claude?.hot;hot?.snapshot(()=>({w:who,q:$('find').value,m:$('moment').value}));
-const start=d=>{if(['thralls','missing'].includes(d?.w))who=d.w;else if(/^#f-thralls/.test(location.hash))who='thralls';else if(/^#f-for-/.test(location.hash))who='missing';setup();if(d?.q)$('find').value=d.q;if(d?.m)$('moment').value=d.m;draw();const h=document.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()};
+const start=d=>{if(['thralls','new'].includes(d?.w))who=d.w;else if(/^#f-thralls/.test(location.hash))who='thralls';setup();if(d?.q)$('find').value=d.q;if(d?.m)$('moment').value=d.m;draw();const h=document.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()};
 hot?.ready?hot.ready(start):start(hot?.data);
 }</script></body></html>

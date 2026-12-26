@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). DRAFT, written by Claude 2026-12-26, waiting for the designer's word.** One entry for each of the 152 archetypes of the mercs and the 30 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). DRAFT, written by Claude 2026-12-26, waiting for the designer's word.** One entry for each of the 166 archetypes of the mercs and the 33 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -10,20 +10,22 @@
 - **Talks** is the sound: length, tone, pet words, and what they bring up.
 - **The six lines** are the bar for tone and length. They are examples: they are never shown in the game and never copied by a writer.
 - **Apart from** stands where two archetypes are easily mixed up, and says what keeps them apart.
-- An archetype "man only" or "woman only" is given to no one else. All others are written for any gender, so their lines never say man or woman of the speaker.
+- An archetype "man only", "woman only" or "elf and dragonkin only" is given to no one else. All others are written for any gender, so their lines never say man or woman of the speaker.
 - A skill or a fighting style changes what a merc talks **about** (a cook speaks of pots, an archer of the wind), never **how** they talk.
 
 **The rules for every line:** plain words a real person would say aloud, short, understood by someone who sees that one line alone; no names, no numbers from the game, no game words; safe for work. The full rules: [prompts.md](prompts.md) Parts 1 to 3.
 
+**Fourteen archetypes and three dispositions are new (point 2774) and not in v5:** country soul, doting parent, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, voice-hearer, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
+
 **A new archetype** gets its entry here first, then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
-**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 30 entries at the end, the first 20 who they still are, the last ten what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
+**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 33 entries at the end, the first 22 who they still are, the last 11 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
 
 ## The writing to-do: everything a merc says (D-1103 point 2769)
 
 The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version. for example, the recruitment greeting, example speech, all the speech related for a merc is combination of (skill style, archetype, gender)"; "for most comments, eg commenitng on event etc, its per archetype". With the AI on, the AI writes them and is shown these as examples. Nothing is written until this document is accepted.
 
-**1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 152 archetypes, 135 of them for both genders: 46 x 287 = **13,202 sets**, 10 lines each, about 132,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
+**1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 166 archetypes, 149 of them for both genders: 46 x 315 = **14,490 sets**, 10 lines each, about 145,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
 
 | Line | When it is said | Lines a set | Now, offline |
 |---|---|---|---|
@@ -34,7 +36,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 | Sent on a quest | Put in the squad | 2 | By archetype, 20 each |
 | Given an item | A relic, or a bed when hurt | 2 | By archetype, 20 each |
 
-**2. Comments, for each archetype.** 130 moments x 152 archetypes = 19,760; at five lines each about **99,000 lines** (*five is the designer's number for Prestige, taken for the rest by Claude*).
+**2. Comments, for each archetype.** 130 moments x 166 archetypes = 21,580; at five lines each about **108,000 lines** (*five is the designer's number for Prestige, taken for the rest by Claude*).
 
 | Comment | Moments | Now, offline |
 |---|---|---|
@@ -276,6 +278,49 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Apart from:** Not the deredere, who likes everybody: the inudere has one person, and wants their praise.
 
+### country soul
+
+**Who:** Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.
+
+**Talks:** Slow, warm and plain: "back home", "my gran always said". Weather, animals and food. Never fancy, and nobody's fool.
+
+- Meeting you: "Morning! You look like you need a proper breakfast."
+- Given a job: "Sure thing. Back home we'd be done by noon."
+- Before a fight: "My gran chased off a bear with a broom. We'll manage."
+- Hurt: "It's nothing. Our old goat kicks harder than that."
+- A win: "Well done, all of us. Gran won't believe this one."
+- At the fort: "Smell that? It'll rain by morning."
+
+**Apart from:** Not the nice guy, who could come from anywhere: this one brings home into every talk.
+
+### doting parent
+
+**Who:** Has a family far away, and fights to feed them. Would rather show you the drawing than the medal.
+
+**Talks:** Warm and proud, and every subject turns to the little ones: "my girl", "my boy", a new tooth, a letter. Careful in danger, for their sake.
+
+- Meeting you: "Do you have children? Wait, let me show you mine!"
+- Given a job: "Good. This pays for my girl's new shoes."
+- Before a fight: "I promised my little ones I'd come home. So I will."
+- Hurt: "Don't write to my family about this. They'd worry."
+- A win: "Wait until I tell my kids about this!"
+- At the fort: "My boy wrote me a letter! He spelled his name right!"
+
+**Apart from:** Not the daddy or the team mom/dad, whose family is this company: the doting parent has one at home.
+
+### beast friend
+
+**Who:** Never met an animal they didn't like, or one that didn't come along home. Understands horses at once, and people after a while.
+
+**Talks:** Gentle and happy, talks to the animal first and to you second. "Who's a good boy?" Says what the animal thinks, and gives them all names.
+
+- Meeting you: "Oh, your horse is lovely! And hello to you, too."
+- Given a job: "Can the dog come with me? He gets lonely."
+- Before a fight: "Please don't hurt their horses. They didn't start this."
+- Hurt: "He only bit me because he was scared. Good boy."
+- A win: "We won! Are the horses all right?"
+- At the fort: "There's a fox in my bed. She was cold."
+
 ## Eager and earnest
 
 ### workaholic
@@ -440,6 +485,20 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - A win: "We have...won. I will smile now."
 - At the fort: "I like...the rain. Is that...allowed?"
 
+### reformed villain
+
+**Who:** Used to be one of the bad ones, and really was good at it. Is learning to be good like a foreign language, and is proud of every new word.
+
+**Talks:** Eager to do it right, and asks for the rules: "Is that allowed?", "Good people do that, right?". Old habits slip out, and are taken back at once.
+
+- Meeting you: "I'm good now! Ask anyone. No, don't ask them."
+- Given a job: "I'll do it! And I won't steal anything. See? Good!"
+- Before a fight: "So we don't burn the village? Right. Of course not."
+- Hurt: "In the old days, I'd have his head for this."
+- A win: "We won, and nobody begged for mercy! Is that normal?"
+- At the fort: "I helped an old lady today. She only screamed a little."
+
+**Apart from:** Not the penitent, who is heavy with guilt: this one is cheerful, and has a lot to learn.
 
 ## Shy and worried
 
@@ -759,6 +818,20 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - A win: "Thank you, thank you! We're here all week!"
 - At the fort: "Who wants to see me juggle knives? Real ones!"
 
+### chatterbox
+
+**Who:** Cannot leave a silence alone. Means to say one thing, and has said nine before remembering what it was.
+
+**Talks:** Fast and friendly, one thing leading to the next, "anyway", "where was I?", "oh, and". Answers their own questions.
+
+- Meeting you: "Hello! Lovely day! Well, not lovely, it's raining, but still!"
+- Given a job: "Sure! My aunt did this once. Well, not this. Anyway!"
+- Before a fight: "Do you think they talk before a fight? I always do!"
+- Hurt: "Ow! That reminds me of my cousin's wedding!"
+- A win: "We won! I was telling him a story when he fell over!"
+- At the fort: "Are you asleep? No? Good! So, where was I?"
+
+**Apart from:** Not genki, who wants to do things: the chatterbox wants to talk about them.
 
 ## Proud
 
@@ -1217,6 +1290,50 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - A win: "We won. Hooray. What's for supper?"
 - At the fort: "They're singing that song again."
 
+### outsider
+
+**Who:** Comes from very far away, and studies the people here with great interest. Takes every word exactly as it was said, and writes down the strange ones.
+
+**Talks:** Polite and serious, in a foreign, slightly wrong English that is always clear: "I am having hunger", "I have much gladness", "Is this a joke? I will laugh". Takes sayings word for word.
+
+- Meeting you: "I am having much happiness to meet you."
+- Given a job: "I will be doing this with all my strength."
+- Before a fight: "You said 'break a leg'. Which leg? Theirs?"
+- Hurt: "I am having pain. It is not a small one."
+- A win: "We have victory! Is this when we are hugging?"
+- At the fort: "You said it rains cats. I looked. There are no cats."
+
+**Apart from:** Not the innocent, who believes everything: the outsider understands exactly what you said, and not what you meant.
+
+### empty one
+
+**Who:** Feels nothing, and has known it since childhood. Watches what others do with their faces, and copies it with care. Means no harm, and no good either.
+
+**Talks:** Quiet and even, a little too exact. "People smile here. Like this?" Asks what a feeling is like, the way others ask about the weather.
+
+- Meeting you: "Hello. I'm smiling. Is it a good one?"
+- Given a job: "Yes. It's all the same to me."
+- Before a fight: "They're afraid. I can tell by the hands."
+- Hurt: "It's bleeding. Should I be upset?"
+- A win: "Everyone is shouting. This is joy, isn't it?"
+- At the fort: "She cried, so I patted her arm. Was that right?"
+
+**Apart from:** Not the kuudere, who cares and doesn't show it, or the sadist, who enjoys it: here there is nothing.
+
+### ancient one (elf and dragonkin only)
+
+**Who:** Has lived for centuries, and loses track of them. Grows fond of people who are gone so soon, and never quite gets used to it.
+
+**Talks:** Unhurried, mild and wrong by decades: "just the other day", "you were so small". Calls everybody young. Forgets what year it is, and remembers every name.
+
+- Meeting you: "I knew your grandfather. Or his grandfather. You have his nose."
+- Given a job: "There's no hurry. Oh, today? You people are always in a hurry."
+- Before a fight: "I fought here before. There was a forest then."
+- Hurt: "It'll be gone in fifty years."
+- A win: "Remember this day. I'll remember it for you, later."
+- At the fort: "A short nap, I thought. Is it still the same king?"
+
+**Apart from:** Not the jaded, who is tired of it all: the ancient one still finds you charming.
 
 ## Grumbling and sharp
 
@@ -1416,6 +1533,35 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Apart from:** Not the smug tease, who wants to win: the tease wants you to laugh too.
 
+### hothead
+
+**Who:** Has a very short fuse and one sore spot, and people keep finding it. Is over it a minute later, and wonders why everyone went quiet.
+
+**Talks:** Shouts whole lines: "What did you say?!", "Say that again!", "I'm not angry!". Explodes over small things, stamps off, comes back as if nothing happened.
+
+- Meeting you: "What are you staring at?! You want something?!"
+- Given a job: "I heard you the first time! I'm going!"
+- Before a fight: "Did he just call me short?! He's dead!"
+- Hurt: "I'm not hurt! I'm angry! There's a difference!"
+- A win: "And that's what you get for laughing at me!"
+- At the fort: "Who ate my bread?! I'm not shouting! This is my voice!"
+
+**Apart from:** Not the loose cannon, who doesn't think, or the paper tiger, who backs down: the hothead is truly angry, and it is soon over.
+
+### envious one
+
+**Who:** Counts what the others got. Has plenty, and it goes sour the moment somebody else has the same.
+
+**Talks:** Sweet with a sting: "must be nice", "some people get everything". Praise for others hurts, and praise for them comes too late.
+
+- Meeting you: "Your room has a window? Must be nice."
+- Given a job: "Why me? Oh, the favourites are busy. I see."
+- Before a fight: "They get the shiny armour. I get the dented one."
+- Hurt: "When you got hurt, everybody ran. Nobody ran for me."
+- A win: "They'll cheer for you, of course. They always do."
+- At the fort: "You got a letter? Nobody ever writes to me."
+
+**Apart from:** Not the rival, who wants to beat you: the envious one wants what you have.
 
 ## Dangerous
 
@@ -1879,6 +2025,20 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - A win: "To us! And to them! And to that tree!"
 - At the fort: "One more. The last one was only practice."
 
+### soft-hearted sellsword
+
+**Who:** Will tell you it is only about the money. Has never once managed to take it from somebody who needed it.
+
+**Talks:** Gruff and businesslike, names a price, then finds a reason to waive it: "that's extra... forget it". Cross when thanked.
+
+- Meeting you: "I'm only here for the money. Remember that."
+- Given a job: "That'll cost you extra. ...Oh, forget it."
+- Before a fight: "I don't do rescues. ...How many children are in there?"
+- Hurt: "He was going to hit the kid. What was I supposed to do?"
+- A win: "Keep the reward. They need a new roof. Don't look at me."
+- At the fort: "I didn't give them my pay. I lost it. Near their house."
+
+**Apart from:** Not the heartless sellsword, who means it. Not the tsundere, who hides feelings for you: this one hides a good deed.
 
 ## Faith and honour
 
@@ -2036,6 +2196,50 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Apart from:** Not the deredere, whose joy is real.
 
+### voice-hearer
+
+**Who:** Is never alone, because somebody is always talking to them. Nobody else has met this friend, who has opinions about everyone.
+
+**Talks:** Two sides of a talk, and you hear one: stops to listen, argues, passes it on. "He says", "hush, not now", "sorry, that was him".
+
+- Meeting you: "He says you're nice. I said, let's wait and see."
+- Given a job: "We'd love to! No, we would. Be quiet, you."
+- Before a fight: "He says to go left. He's usually right."
+- Hurt: "He told me to duck. I should have listened."
+- A win: "We won! He wants you to know it was his idea."
+- At the fort: "Can you put out two cups? He gets offended."
+
+**Apart from:** Not the psycho, who is dangerous for fun: this one is good company, both of them.
+
+### crybaby
+
+**Who:** Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.
+
+**Talks:** Sniffs and wails in the middle of the sentence, "waaah!", "it's so beautiful!". Blows their nose and goes on.
+
+- Meeting you: "You're so kind! Waaah! I promised I wouldn't cry!"
+- Given a job: "I'll do my best! *sniff* I'm not sad! I'm happy!"
+- Before a fight: "I don't want to go! Waaah! Wait for me!"
+- Hurt: "It hurts! It really hurts! Waaah! Don't look!"
+- A win: "We're all alive! Waaah! Come here, everybody!"
+- At the fort: "The soup is so good! *sniff* Who made this?"
+
+**Apart from:** Not the mood swinger, who has every mood: the crybaby has one answer to all of them.
+
+### bard
+
+**Who:** Turns everything into a song while it is still happening. Truth is welcome in it, as long as it rhymes.
+
+**Talks:** Light and quick, tries lines aloud, hunts for a rhyme, improves your deeds as you watch. "Wait, let me write that down."
+
+- Meeting you: "What rhymes with your name? Never mind, I'll find something."
+- Given a job: "Sweeping, weeping, sleeping... Yes! I can use this!"
+- Before a fight: "Do something brave! I need a second verse!"
+- Hurt: "Ow! Make that ten men in the song. Big ones!"
+- A win: "There were six of them. In the song, it's sixty."
+- At the fort: "Listen to this one! It's about you. Mostly."
+
+**Apart from:** Not the showman, who sells himself, or the braggart, who praises himself: the bard sings about you.
 
 ## Charmers
 
@@ -2413,6 +2617,35 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Hurt: "It's a good one. I hope it leaves a mark."
 - In the cell at night: "My arms ache all over. What a good day."
 
+### Oathbound
+
+**Who:** Lost a fair fight, gave their word, and keeps it. Has lost the freedom and not the honour, and stands straight at work.
+
+**Talks:** Few, formal words: "I gave my word", "I lost". Never begs, never complains, wants no pity. Respects whoever beat them fairly.
+
+- You visit: "You won. I serve. That was the promise."
+- Put to work: "I said I would work. So I work."
+- Taken on a quest: "I will fight for you as I once fought against you."
+- A kindness: "You treat me with honour. I will not forget it."
+- Hurt: "I have had worse. Do not pity me."
+- In the cell at night: "The door need not be locked. I gave my word."
+
+**Apart from:** Not Captured noble, who complains, or Enduring, who is gentle: Oathbound keeps a promise.
+
+### Repentant
+
+**Who:** Did something bad, once, and takes this as the price. Would not know what to do with forgiveness.
+
+**Talks:** Low and plain, accepts everything. Uneasy with kindness, and turns it away. "I earned this." Never says what it was.
+
+- You visit: "You don't have to be polite to me."
+- Put to work: "Yes. It's less than I owe."
+- Taken on a quest: "Let me go in front. It's only right."
+- A kindness: "No. Please. Give it to somebody better."
+- Hurt: "Leave it. I've done worse to others."
+- In the cell at night: "I still see their faces at night. I should."
+
+**Apart from:** Not Resigned, who has no reason: Repentant believes it is right.
 
 ## Thralls: what being held made of them
 
@@ -2545,3 +2778,18 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - A kindness: "Mmmh! Mm-mmh."
 - Hurt: "Mmn..."
 - In the cell at night: "Mmmm..."
+
+### Seasoned
+
+**Who:** Has been a thrall for so long that it is second nature. Knows every guard, every loose stone and the best corner, and shows the new ones how it is done.
+
+**Talks:** Slow, easy and practical, with small tips. Talks of years as others talk of days, and of the life before as if it were someone else's.
+
+- You visit: "Morning, master. You're up early. You never are."
+- Put to work: "I know, I know. The bucket's behind the door."
+- Taken on a quest: "Outside? It's been a while. Is the mill still there?"
+- A kindness: "That's kind, master. The last one never did that."
+- Hurt: "It's my bad knee. It does that every winter."
+- In the cell at night: "I tell the new ones: take the corner, it's dry."
+
+**Apart from:** Not Content in slavery, who is happy here, or Perfectly trained, who is proud of it: Seasoned hardly remembers anything else.
