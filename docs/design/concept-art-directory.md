@@ -4,18 +4,18 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 60 | 17 | 72 | 8 | 5 | 14 | 176 |
+| 55 | 17 | 72 | 8 | 10 | 14 | 176 |
 
 ## Starting the game
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words | shell.tsx:551 |
-| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO: character creation and scenario selection; Early Access has one scenario (FT-017). v5 has only name and difficulty | shell.tsx:579 |
+| Later | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words. Later (pt 2879) | shell.tsx:551 |
+| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO: character creation and scenario selection; Early Access has one scenario (FT-017). v5 has only name and difficulty. KEY (pt 2879), after its character creation is designed | shell.tsx:579 |
 | **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
 | Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
-| **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip | common.tsx:70 |
-| **To do** | The goals' page | Every path, how far each is, the points it gives for character creation |  | pt 2566; the name is open |  |
+| **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
+| **To do** | The goals' page | Every path, how far each is, the points it gives for character creation |  | pt 2566; the name is open. KEY (pt 2879) |  |
 
 ## The frame round every screen
 
@@ -52,7 +52,7 @@
 | Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
 | Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. Not drawn: the 48 decorations in the fort's style (FT-145); trophies later (FT-062) | Hold.tsx:138, 160 |
 | **Part done** | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Autumn and spring only. Missing: summer, winter, every weather (FT-106), night | hold/Backdrop.tsx:13 |
-| **To do** | The land round the fort | Thirteen kinds of country behind it: forest, desert, coast, tundra... |  | v5 has 52 paintings, in v5's look | hold/art.ts:29 |
+| **To do** | The land round the fort | Thirteen kinds of country behind it: forest, desert, coast, tundra... |  | v5 has 52 paintings, in v5's look. KEY (pt 2879): one country in four seasons and a few others, the rest as instructions | hold/art.ts:29 |
 | **Part done** | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road | hold/Life.tsx:62 |
 | **To do** | A room with an event in it | The room lit up, its people in the scene |  |  | Hold.tsx:116 |
 | **To do** | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  |  | hold/Life.tsx:178 |
@@ -90,7 +90,7 @@
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | **To do** | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn |  | FT-141 |  |
 | Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` |  |  |
-| **To do** | Arsenal | The battle items unlocked, who can carry each, what it takes and does |  |  | Building.tsx:450 |
+| **To do** | Arsenal | The battle items unlocked, who can carry each, what it takes and does |  | KEY, with the battle item for a merc (pt 2879) | Building.tsx:450 |
 | **To do** | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567) | Building.tsx:240, 266 |
 | **Part done** | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169 |
 | **Part done** | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not | Building.tsx:301 |
@@ -106,8 +106,8 @@
 | Done | A week of complications | Conditions, a faction's wish, conflicts, threats | `screens/quest-4-complications.jpg` |  | Board.tsx:140 |
 | **To do** | A week with no quest | The empty board |  |  | Map.tsx:154 |
 | Done | Who to send | The squad, the odds, the summary, the unit list on paper | `screens/quest-2-assignment.jpg` |  | Board.tsx:489 |
-| **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items | Board.tsx:362 |
-| **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641) | Fetch.tsx:63, 224 |
+| **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items. KEY, with the Arsenal (pt 2879) | Board.tsx:362 |
+| **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). Wanted (pt 2879); from the mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
 | **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests |  |  | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
@@ -124,9 +124,9 @@
 | Done | A merc speaks | Bubble over the head | `screens/midquest-7-merc-speaks.jpg` |  |  |
 | Done | A find | The prize rises and flies to the strip | `loot/found-on-a-quest.jpg` |  | stage/beats.ts:50 |
 | **To do** | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  |  | RunFoe.tsx:62 |
-| **To do** | A merc goes down | The fall, the card in the strip, the injury |  |  | Run.tsx:504 |
-| **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  |  | Run.tsx:113, 520 |
-| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389) | Run.tsx:366 |
+| **To do** | A merc goes down | The fall, the card in the strip, the injury |  | One storyboard for the quest moments (pt 2879) | Run.tsx:504 |
+| **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  | One storyboard for the quest moments (pt 2879) | Run.tsx:113, 520 |
+| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389). One storyboard for the quest moments (pt 2879) | Run.tsx:366 |
 | **To do** | Quest log | Everything that happened, line by line |  |  | Run.tsx:540 |
 | **Part done** | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface | stage.ts:263 |
 | Done | A raid on the fort | The fight in one of its rooms | `quest/fort/fort-raid-smithy.jpg` |  | hold/art.ts:38 |
@@ -152,8 +152,8 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Week plan | What needs you before the week ends, a fix button each; who does what |  |  | WeekPlan.tsx:91 |
-| **To do** | End the week? | The last look: quest, idle hands, shortages, gold, Prestige |  |  | EndWeekConfirm.tsx:61 |
+| **To do** | Week plan | What needs you before the week ends, a fix button each; who does what |  | One screen with "End the week?" (pt 2879) | WeekPlan.tsx:91 |
+| **To do** | End the week? | The last look: quest, idle hands, shortages, gold, Prestige |  | KEY, next (pt 2879); takes in the Week plan | EndWeekConfirm.tsx:61 |
 | Done | End of the week | On paper, a company of mercs | `screens/week-1-merc-company.jpg` |  | Report.tsx:629 |
 | **Part done** | End of the week with thralls | Terror, Control, side quests | `screens/week-2-thrall-company.jpg` | Accepted, but in the old dark look; to be drawn on paper | Report.tsx:718 |
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
@@ -184,23 +184,23 @@
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
 | **To do** | Roster | Everybody in one list, by any skill; mercs, thralls, captives |  | Maybe the tray and the unit page are enough: yours to say | Roster.tsx:133 |
-| **To do** | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now | Relations.tsx:41 |
-| **To do** | Memories | One unit's own story, entry by entry |  |  | Chronicle.tsx:27 |
-| **To do** | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | Feelings behind the face (FT-116) | chat.tsx:43 |
+| Later | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41 |
+| Later | Memories | One unit's own story, entry by entry |  | Later, together as one company history (pt 2879) | Chronicle.tsx:27 |
+| **To do** | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | Feelings behind the face (FT-116). KEY (pt 2879) | chat.tsx:43 |
 | Done | The unit card | The small card with its rarity band, everywhere a unit is shown | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` |  | kit/portrait.tsx:101 |
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
 | Needs none | A picture seen whole | A click on a big picture or an event |  | The page and the paper do it | zoom.tsx:14 |
 | **To do** | Raising a skill's star | The choice and the moment it happens |  |  | Merc.tsx:290 |
 | **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  |  | MercArt.tsx:62, 281 |
 | **To do** | New art is ready | Old beside new, every picture; keep one |  |  | MercArt.tsx:247 |
-| **To do** | Chronicle | The company's bigger moments, season by season |  |  | Chronicle.tsx:40 |
-| **To do** | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  |  | Chronicle.tsx:40, Roster.tsx:175 |
+| Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
+| Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
 
 ## Opening the unknown
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Tickets waiting | The unopened recruits, captives and relics, Open, Open all |  | Each says where it comes from: which quest, a lootbox, a Prestige step (point 2685). Where it opens from is still open | Unknowns.tsx:26 |
+| **To do** | Tickets waiting | The unopened recruits, captives and relics, Open, Open all |  | Each says where it comes from: which quest, a lootbox, a Prestige step (point 2685). Where it opens from is still open. KEY (pt 2879) | Unknowns.tsx:26 |
 | Done | The reveal | Up to five together, the big card for 4 and 5 stars | `opening/reveal-1-before.jpg` and 5 more | To add: where each comes from (point 2685) | pull.tsx:155, 276 |
 | Done | Who stays | Hire, dismiss, capture, let go, on paper | `opening/stays-1-recruit.jpg`, `opening/stays-2-captive.jpg`, `opening/stays-3-marked.jpg`, `opening/stays-4-no-bed-free.jpg` | To add: where each comes from (point 2685) | Unknowns.tsx:71 |
 | Done | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | `opening/covers-1.jpg` and 14 more |  |  |
@@ -220,7 +220,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg`, `screens/market-8-tiers-off.jpg` | Accepted (pts 2762, 2856, 2863) | Market.tsx:204 |
+| Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg` | Accepted (pt 2762) | Market.tsx:204 |
 | Done | Market, winter and closing | Closed, closing soon (stock up), winter prices | `screens/market-5-closing.jpg`, `screens/market-6-closed.jpg`, `screens/market-7-winter-stall.jpg` |  | Market.tsx:204 |
 | **To do** | Market not built | Its shop sign |  |  | Market.tsx:188 |
 
