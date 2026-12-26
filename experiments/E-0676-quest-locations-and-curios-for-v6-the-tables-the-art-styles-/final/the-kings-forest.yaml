@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Melee, splits the stump with an axe and pulls the horn out, Attack]
-  - [Crafting, drives wedges into the wood until the stump splits, Work]
+  - [Magic, bursts the stump open with a spell, Attack]
   holds: [material]
   rooms: [Royal riding path, Boar pens]
   after: The stump is split down the middle, and the horn is gone.

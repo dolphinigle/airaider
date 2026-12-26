@@ -16,7 +16,7 @@
   {
    "name": "Tower-high palace gate",
    "concept": "A golden palace gate as high as a tower, made for dragons, with a tiny ordinary door cut into its bottom corner.",
-   "ground": "Wide black marble steps",
+   "ground": "Wide black marble slabs",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -206,7 +206,7 @@
   },
   {
    "name": "Hollow portrait",
-   "concept": "A portrait of a dragonkin lady on a tall golden easel, its thick frame standing a finger's breadth open like a cupboard door.",
+   "concept": "A dragonkin lady's portrait on a golden easel, its thick frame a little open like a door, a small locked box showing behind it.",
    "kind": "thing",
    "skills": [
     [
@@ -432,7 +432,7 @@
   },
   {
    "name": "Door for dragons",
-   "concept": "A closed golden double door in a black stone frame, its big handle twice as high as a person can reach.",
+   "concept": "A closed golden double door in a black stone frame, its big handle higher than a person can reach.",
    "kind": "thing",
    "skills": [
     [
@@ -450,9 +450,9 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Tower-high palace gate",
     "Council chamber",
-    "Black rock road"
+    "Gallery of dragon lords",
+    "Dragons' landing court"
    ],
    "after": "Both golden doors stand wide open, with a rope hanging from the high handle."
   }

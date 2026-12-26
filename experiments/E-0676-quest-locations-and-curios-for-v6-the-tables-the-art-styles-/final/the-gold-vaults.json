@@ -4,7 +4,7 @@
  "land": "Caves",
  "rooms": [
   {
-   "name": "Bronze gate in the rock",
+   "name": "Bronze cave gate",
    "concept": "A high cave whose back wall is one arched bronze gate, covered with round bolts as big as shields.",
    "ground": "Smooth swept rock",
    "cover": "indoors",
@@ -200,7 +200,7 @@
    "rooms": [
     "Coin slide hall",
     "Weighing room",
-    "Bronze gate in the rock"
+    "Bronze cave gate"
    ],
    "after": "Only three scratched bars of grey lead are left on the cart."
   },
@@ -426,7 +426,7 @@
    ],
    "rooms": [
     "Vault with a moat",
-    "Bronze gate in the rock"
+    "Bronze cave gate"
    ],
    "after": "The dragon stands still with its jaws shut and its head hanging, and the key lies on the ground."
   },
@@ -455,7 +455,6 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Bronze gate in the rock",
     "Unfinished vault",
     "Strongbox corridor"
    ],

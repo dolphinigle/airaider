@@ -85,7 +85,7 @@
    ]
   },
   {
-   "name": "Night side of the forge",
+   "name": "Frosty night side",
    "concept": "The back of the floating island, where the sun never shines, with frost on the black walls and stars all around.",
    "ground": "Frosty dark rock",
    "cover": "outdoors",
@@ -115,7 +115,7 @@
    ]
   },
   {
-   "name": "Hearth of the little sun",
+   "name": "Little sun hearth",
    "concept": "A vast round forge hall with a small roaring sun floating in the middle of its hearth, held by three golden rings.",
    "ground": "Gold-splashed black stone",
    "cover": "indoors",
@@ -147,7 +147,7 @@
    ],
    "rooms": [
     "Ore ship landing",
-    "Night side of the forge"
+    "Frosty night side"
    ],
    "after": "He stands grinning with the anvil under one arm and a hammer in his belt, his tail held high.",
    "classic": "blacksmith without a forge"
@@ -324,7 +324,7 @@
    ],
    "rooms": [
     "Steaming water steps",
-    "Night side of the forge"
+    "Frosty night side"
    ],
    "after": "The cloud is small, white and thin on its chain, and the basin is full of clear water."
   },
@@ -349,7 +349,7 @@
    ],
    "rooms": [
     "Gallery of glowing blades",
-    "Night side of the forge"
+    "Frosty night side"
    ],
    "after": "The whetstone is plain dull grey, with deep grooves in its edge, and no more sparks run over it.",
    "classic": "whetstone"
@@ -374,8 +374,8 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Giant bellows",
-    "Forge of flying tools"
+    "Forge of flying tools",
+    "Frosty night side"
    ],
    "after": "The bellows lie flat on the ground with all their air gone, and not one spark comes out."
   },

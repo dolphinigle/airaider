@@ -171,7 +171,7 @@ curios:
   kind: person
   skills:
   - [Intimidation, roars right into the iron mask, Angry]
-  - [Roguery, creeps up from behind and ties the armour to its stand, Walk]
+  - [Roguery, "creeps up from behind, takes the sword away and lifts the mask", Walk]
   holds: ["danger: one injury"]
   rooms: [Stairs inside the wall, Rocket store, Watchtower guardroom]
   after: The mask is open, and a woman looks out with an embarrassed smile, her sword on the ground.

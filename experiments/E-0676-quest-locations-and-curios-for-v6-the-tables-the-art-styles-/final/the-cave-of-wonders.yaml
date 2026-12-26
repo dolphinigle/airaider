@@ -109,7 +109,7 @@ curios:
   - [Mining, taps the crystals off one by one with hammer and chisel, Work]
   - [Smithing, cuts through the crystals with a fine steel saw, Work]
   holds: [material]
-  rooms: [Cave of open geodes, Silver vine tunnel]
+  rooms: [Silver vine tunnel, White stone bridge gorge]
   after: Only short broken stumps of crystal are left on the rock.
   classic: gem cluster
 - name: Bottomless bag
@@ -129,7 +129,7 @@ curios:
   - [Ranged, "shoots through the stem, and the pear falls into waiting hands", Attack]
   - [Nature, bends the branch down gently and twists the pear off, Work]
   holds: [valuable item]
-  rooms: [Jewel orchard, Sunbeam palm pool]
+  rooms: [Liquid silver lake, Sunbeam palm pool]
   after: The silver tree stands there with only its leaves, and the pear is gone from its top.
 - name: Cushions with magic fans
   concept: A heap of silk cushions between two golden stands, whose big feather fans wave by themselves, a bowl of grapes beside it.
@@ -183,5 +183,5 @@ curios:
   - [Cooking, "names every seed in the kitchen, and it opens at sesame", Talk]
   - [Leadership, "orders it to open in the voice of the thieves' chief", Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Hall of giant jars, Silver vine tunnel, Liquid silver lake, Cave of open geodes]
+  rooms: [Hall of giant jars, Liquid silver lake, Cave of open geodes]
   after: The round door has rolled to one side, and the way between the posts is free.

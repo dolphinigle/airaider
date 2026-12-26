@@ -2,7 +2,7 @@ location: The dragon stairs
 enemy: Dragon Throne
 land: Mountains
 rooms:
-- name: Foot of the mountain stairs
+- name: Foot of the stairs
   concept: A stone stair as wide as a street, climbing straight up a snowy mountain into the clouds, between two sitting stone dragons.
   ground: Swept snowy flagstones
   cover: outdoors
@@ -47,7 +47,7 @@ rooms:
   ground: A cracked stone landing
   cover: outdoors
   holds: [fight, curio]
-- name: Foot of the spiral stair
+- name: Spiral stair shaft
   concept: The bottom of a round shaft in the red rock, with a spiral stair winding up around one long hanging chain of lamps.
   ground: A round stone floor
   cover: indoors
@@ -80,7 +80,7 @@ curios:
   - [Roguery, creeps up and pulls the luggage straps tight around him, Walk]
   - [Intimidation, bellows at him to lie down flat on his sledge, Angry]
   holds: [captive]
-  rooms: [Foot of the mountain stairs, First guardhouse]
+  rooms: [Foot of the stairs, First guardhouse]
   after: He lies strapped to his own sledge like a piece of luggage, his wrists tied on top of the blankets, and growls.
 - name: Pay bucket in ice
   concept: A block of clear ice as high as a person's chest, with the guards' pay bucket full of gold coins frozen inside it.
@@ -125,7 +125,7 @@ curios:
   - [Animal Handling, scratches it under the collar until it lifts its chin, Work]
   - [Smithing, holds the clapper still and opens the buckle with small pliers, Work]
   holds: [valuable item]
-  rooms: ["Porters' ledge", Foot of the mountain stairs]
+  rooms: ["Porters' ledge", Foot of the stairs]
   after: The yak chews on, with a bare ring of flattened fur where the collar was.
 - name: Campfire in a shield
   concept: A campfire burning in a guard's big golden shield on three stones, with fat sausages on sticks all around it.
@@ -153,7 +153,7 @@ curios:
   - [Athletics, lifts the barrels down and stands them up one by one, Work]
   - [Survival, holds the stack with a rope and lets the barrels down slowly, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Foot of the spiral stair, Basket lift ledge]
+  rooms: [Spiral stair shaft, Basket lift ledge]
   after: The barrels stand upright side by side, and not one of them can roll any more.
 - name: Dragon with a gong
   concept: A stone dragon holding a big bronze gong in its teeth, with a heavy striker pulled back on a thin cord across the way.
@@ -172,7 +172,7 @@ curios:
   - [Melee, "beats her in a short, fair duel", Attack]
   - [Athletics, "races her to the next turn and back, and wins", Work]
   holds: ["danger: one injury"]
-  rooms: [Banner landing, Foot of the spiral stair]
+  rooms: [Banner landing, Spiral stair shaft]
   after: She sits on the ground out of breath, grinning, and holds up her thumb, the wooden sword across her knees.
 - name: Guard at red door
   concept: A dragonkin man in gilded armour in front of a closed red door in its stone frame, holding out his hand for a pass.
@@ -182,6 +182,6 @@ curios:
   - [Artistry, draws him a splendid pass with a big red seal, Work]
   - [Lore, tells him the paragraph that lets messengers through without a pass, Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Foot of the spiral stair, "Guards' stove room", Foot of the mountain stairs]
+  rooms: [Spiral stair shaft, "Guards' stove room", Foot of the stairs]
   after: The red door stands wide open, and he stands beside it and salutes with a perfectly blank face.
   classic: door guard

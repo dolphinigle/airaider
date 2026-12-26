@@ -55,7 +55,7 @@
   },
   {
    "name": "Palace sweets kitchen",
-   "concept": "A warm kitchen with tables of honey cakes and candied fruit, and a whole little palace built out of sugar.",
+   "concept": "A warm kitchen with round clay ovens and jars of candied fruit, and a whole little palace built out of sugar.",
    "ground": "Flour-dusted tiles",
    "cover": "indoors",
    "holds": [
@@ -149,7 +149,7 @@
     "Palace treasury",
     "Blue water court"
    ],
-   "after": "The bathtub is empty and white, with the plug hanging over its edge on a chain."
+   "after": "The bathtub stands there white and empty, with the back brush and the slippers still beside it."
   },
   {
    "name": "Hand of blue smoke",
@@ -197,7 +197,7 @@
    ],
    "rooms": [
     "Balcony over the dunes",
-    "Blue water court"
+    "Road to the golden domes"
    ],
    "after": "She stands with both feet on the ground beside the pot, laughing and patting her own legs."
   },
@@ -450,9 +450,9 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Silk curtain corridor",
+    "Water pipe room",
     "Flying carpet stable",
-    "Road to the golden domes"
+    "Blue water court"
    ],
    "after": "Both halves are tied tightly to their columns with golden cord, and the way between them is free."
   }

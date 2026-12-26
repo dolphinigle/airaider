@@ -30,7 +30,7 @@ rooms:
   holds: [fight, curio]
   classic: laundry
 - name: Town tailor's shop
-  concept: A tall, narrow shop with cloth rolls up to the ceiling, dress dummies, a long mirror and a cutting table.
+  concept: A tall, narrow shop with cloth rolls up to the ceiling, a long mirror and a cutting table.
   ground: Floorboards with bits of thread
   cover: indoors
   holds: [fight, curio]
@@ -80,7 +80,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, pulls the plug at the bottom and lets the dye run off, Work]
-  - [Alchemy, "drops in a powder that turns the dye to crumbs, and digs the box out", Work]
+  - [Alchemy, "turns the dye to dry crumbs with a powder, and tips them out with the box", Work]
   holds: [loot box]
   rooms: [Blue dye cellar, Field of dye pits]
   after: The tub is empty, its inside stained dark red.
@@ -117,7 +117,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, scratches its forehead until it lets itself be unloaded, Work]
-  - [Alchemy, tests the powders on a wet finger and packs up the pure ones, Work]
+  - [Alchemy, tests the powders on a wet finger and packs them up by colour, Work]
   holds: [goods]
   rooms: [Paint-splashed town gate, Field of dye pits]
   after: The donkey stands there dozing, the two baskets on its back empty except for some coloured dust.
@@ -184,5 +184,5 @@ curios:
   - [Artistry, "presses the colours in the order of the rainbow, and it opens", Work]
   - [Ranged, "hits the seven buttons in the order of the rainbow, and it opens", Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Street of long cloths, Rainbow stairs, Blue dye cellar, Long loom hall]
+  rooms: [Street of long cloths, Rainbow stairs]
   after: The iron gate stands wide open, and all seven buttons are pressed in.

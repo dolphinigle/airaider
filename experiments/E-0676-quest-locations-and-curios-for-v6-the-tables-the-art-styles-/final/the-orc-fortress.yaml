@@ -106,7 +106,7 @@ curios:
   concept: A cloak of long golden griffin feathers on a wooden cross, taken from a beaten general.
   kind: thing
   skills:
-  - [Tailoring, takes the feathers off without bending one, Work]
+  - [Tailoring, takes the cloak down without bending one feather, Work]
   - [Lore, "knows which cloak this is, and folds it by the old rules", Work]
   holds: [material]
   rooms: [War paint room, Weapon tree armoury]
@@ -138,7 +138,7 @@ curios:
   - [Artistry, "cleans and repaints her face, and her light heals everyone", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Raiders' bunk hall", Tribute cellar]
-  after: The saint stands there clean and free of coats, and her glow has faded.
+  after: The saint stands there free of the coats, and her glow has faded.
 - name: Tub of war paint
   concept: A wooden tub full of blood-red war paint with a big brush, ready for the orcs' next battle.
   kind: thing

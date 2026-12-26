@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Roguery, opens its little lock with a hairpin, Work]
-  - [Smithing, knocks the pins out of its hinges, Work]
+  - [Ranged, shoots the little lock to pieces, Attack]
   holds: [gold]
   rooms: ["Suitors' path", Foot of the tower]
   after: The iron heart stands open on its post, and it is empty.
@@ -115,7 +115,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, undoes the knots and folds the silk, Work]
-  - [Crafting, opens the knots with a wooden peg, Work]
+  - [Athletics, pulls the tight knots open with bare hands, Work]
   holds: [goods]
   rooms: [Hair washing room, Foot of the tower]
   after: The basket is empty except for one torn sheet.

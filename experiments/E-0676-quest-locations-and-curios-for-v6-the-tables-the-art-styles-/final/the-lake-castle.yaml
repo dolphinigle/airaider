@@ -153,7 +153,7 @@ curios:
   kind: person
   skills:
   - [Magic, "turns the thundercloud to rain, right over her head", Attack]
-  - [Nature, "makes the cloud rain out too early, right over her head", Work]
+  - [Ranged, "shoots an arrow into the cloud, and it bursts right over her head", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Low arch bridge, Water gate, Royal barge house]
   after: She sits there soaking wet and cross, with one tiny white cloud above her hat.

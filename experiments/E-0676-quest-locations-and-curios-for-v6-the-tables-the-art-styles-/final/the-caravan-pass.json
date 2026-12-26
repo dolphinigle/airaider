@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Bale store",
+    "Rest stop gate",
     "Bend of broken carts"
    ],
    "after": "The bale has burst open into a fluffy heap of white wool, and the box is gone."
@@ -260,12 +260,12 @@
    "skills": [
     [
      "Cooking",
-     "brews a sip from each chest and takes the best ones",
+     "brews a sip of each tea and packs them all",
      "Work"
     ],
     [
      "Nature",
-     "knows good leaves by their smell and takes the best chests",
+     "knows by the smell that the leaves are good and takes them all",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Sooty tea kitchen",
     "Travellers' sleeping hall"
    ],
-   "after": "All ten cups are gone, and a thin purple steam rises from the urn."
+   "after": "All ten cups are gone from the tray, and only a little steam still rises from the urn."
   },
   {
    "name": "Smoking dung fire",

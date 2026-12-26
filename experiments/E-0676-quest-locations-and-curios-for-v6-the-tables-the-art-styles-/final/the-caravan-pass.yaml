@@ -82,7 +82,7 @@ curios:
   - [Crafting, "cuts the ropes in the right order, and the box slides out", Work]
   - [Ranged, "shoots through the ropes, and the bale bursts open", Attack]
   holds: [loot box]
-  rooms: [Bale store, Bend of broken carts]
+  rooms: [Rest stop gate, Bend of broken carts]
   after: The bale has burst open into a fluffy heap of white wool, and the box is gone.
 - name: Overloaded porter
   concept: A strong wolfkin woman on her knees under a tower of bales three times her own size, tied to her back.
@@ -116,8 +116,8 @@ curios:
   concept: A stack of wooden tea chests with painted mountains on them, one lid open and dark tea leaves spilling out.
   kind: thing
   skills:
-  - [Cooking, brews a sip from each chest and takes the best ones, Work]
-  - [Nature, knows good leaves by their smell and takes the best chests, Work]
+  - [Cooking, brews a sip of each tea and packs them all, Work]
+  - [Nature, knows by the smell that the leaves are good and takes them all, Work]
   holds: [goods]
   rooms: [Bale store, Sooty tea kitchen]
   after: Only one chest is left, open and empty except for a few leaves.
@@ -148,7 +148,7 @@ curios:
   - [Cooking, "stirs in a jar of the hottest pepper, for guards never refuse tea", Work]
   holds: [next fight easier]
   rooms: [Sooty tea kitchen, "Travellers' sleeping hall"]
-  after: All ten cups are gone, and a thin purple steam rises from the urn.
+  after: All ten cups are gone from the tray, and only a little steam still rises from the urn.
 - name: Smoking dung fire
   concept: A big heap of wet yak dung in a stone ring, burning badly and pouring out thick, stinging yellow smoke.
   kind: thing

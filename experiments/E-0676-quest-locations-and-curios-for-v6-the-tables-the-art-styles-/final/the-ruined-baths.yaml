@@ -72,7 +72,7 @@ curios:
   - [Smithing, "knocks a neat hole in his belly with a chisel, and the coins pour out", Work]
   - [Mining, "breaks his belly open with a pickaxe, and the coins pour out", Work]
   holds: [gold]
-  rooms: [Headless statue corridor, Low brick pillar cellar, Fallen bath gate]
+  rooms: [Low brick pillar cellar, Fallen bath gate]
   after: The hollow wrestler stands there with a round hole in his belly and nothing inside him.
 - name: Snake in a basket
   concept: A green snake in a wide open basket, coiled tightly around a small locked box and flicking its tongue.
@@ -101,7 +101,7 @@ curios:
   - [Intimidation, "roars at her to drop the brush, and ties her up", Angry]
   holds: [captive]
   rooms: ["Lamp sellers' steam room", Low brick pillar cellar]
-  after: She sits on the cushion, wound in rope from her shoulders to her knees, wrists too, with green paint on her nose and a furious look.
+  after: She sits on the cushion with a furious look, roped from her shoulders to her knees, wrists too, with green paint on her nose.
   classic: assassin; rope from shoulders to knees
 - name: Fish of golden tiles
   concept: A piece of broken wall standing on its edge, higher than a person, with a big fish on it made of tiny golden tiles.
@@ -119,7 +119,7 @@ curios:
   - [Tailoring, checks the knots and takes every carpet without moth holes, Work]
   - [Athletics, takes six rolls on each shoulder and walks off, Work]
   holds: [goods]
-  rooms: [Carpet roll store, Rug-filled bathhouse]
+  rooms: [Sea picture court, Fig tree hall]
   after: The dry fountain is empty except for one small, moth-eaten rug.
   classic: carpets
 - name: Ghost emperor in a bathtub

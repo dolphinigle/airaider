@@ -146,7 +146,7 @@ curios:
   - [Athletics, "pulls it with full force, and all the guards fall over", Work]
   - [Crafting, "oils the joint and pulls it, and all the guards fall over", Work]
   holds: [next fight easier]
-  rooms: ["Drivers' deck", Axle room]
+  rooms: ["Drivers' deck", Bridge between wagons]
   after: The lever is pulled all the way down, and thin smoke rises from its foot.
 - name: Red-hot axle
   concept: An iron axle turning between two thick posts, so fast that it glows red and spits burning grease.

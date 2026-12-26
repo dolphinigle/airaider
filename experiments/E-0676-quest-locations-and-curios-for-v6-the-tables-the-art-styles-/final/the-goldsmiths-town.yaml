@@ -2,7 +2,7 @@ location: The goldsmiths' town
 enemy: Dragon Throne
 land: Settlement
 rooms:
-- name: Gate of the golden key
+- name: Golden key gate
   concept: The gate of a rich hill town, with a golden key as long as a cart hanging over its arch and smoking chimneys behind it.
   ground: Swept red cobbles
   cover: outdoors
@@ -72,7 +72,7 @@ curios:
   - [Tailoring, "mends her torn coat, and she wants to work with people who care", Work]
   - [Leadership, says that the company needs somebody who tells the truth about loot, Talk]
   holds: [recruit]
-  rooms: [Street of glowing doors, "Goldsmiths' tavern", Gate of the golden key]
+  rooms: [Street of glowing doors, "Goldsmiths' tavern", Golden key gate]
   after: She stands beside her trunk in her mended coat with an eyeglass in one eye, almost smiling.
 - name: Forger
   concept: An elf man in a fine waistcoat, sitting on the bench of the town stocks and painting lead coins with gold paint.
@@ -109,7 +109,7 @@ curios:
   - [Mining, knows good grit and brushes the diamond dust into a bag, Work]
   - [Tailoring, "gathers the dust with a piece of velvet, down to the last grain", Work]
   holds: [material]
-  rooms: ["Gem cutters' attic", "Jeweller's shop"]
+  rooms: ["Jeweller's shop", "Engravers' arcade"]
   after: The wheel stands still, and the wide tray is wiped clean.
 - name: Door knocker seller
   concept: A catfolk woman sitting beside a barrow full of brass door knockers shaped like dragons, lions and grumpy old men.
@@ -118,7 +118,7 @@ curios:
   - [Negotiation, buys the whole barrow at a very good price, Talk]
   - [Artistry, plays such a funny tune on the knockers that she gives them all away cheaply, Work]
   holds: [goods]
-  rooms: [Street of glowing doors, Gate of the golden key]
+  rooms: [Street of glowing doors, Golden key gate]
   after: She sits beside her empty barrow and happily shakes a small purse at her ear.
 - name: Ruby necklace
   concept: A black velvet bust on a small round table, a splendid ruby necklace sewn onto it with a hundred tiny stitches.
@@ -164,7 +164,7 @@ curios:
   - [Crafting, reaches under its tail and stops the clockwork, Work]
   - [Spirit, sends the little spirit that drives it to rest, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Gate of the golden key, "Gem cutters' attic"]
+  rooms: [Golden key gate, "Gem cutters' attic"]
   after: The rooster stands on its post with folded wings and a shut beak, and nothing in it ticks.
 - name: Angry glassblower
   concept: A bare-chested orc man in a leather apron, swinging a glowing ball of glass on a long pipe, broken glasses all around his feet.
@@ -183,5 +183,5 @@ curios:
   - [Magic, mends the wheel with a spell and lets the cart roll around, Attack]
   - [Melee, hammers the wheel back onto its axle and shoves the cart around, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Dragon fountain market, "Lockmaker's smithy", Gate of the golden key]
+  rooms: [Street of glowing doors, "Lockmaker's smithy", Golden key gate]
   after: The cart stands on four good wheels, turned lengthwise, and there is plenty of room to walk past.

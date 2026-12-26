@@ -301,7 +301,8 @@
    ],
    "rooms": [
     "Hop loft",
-    "Beer ice cellar"
+    "Beer ice cellar",
+    "Low tavern"
    ],
    "after": "Only the open iron chain lies on the barrel."
   },
@@ -367,7 +368,7 @@
     ],
     [
      "Cooking",
-     "cools the crate with snow, then corks and wires every bottle as brewers do",
+     "cools the crate with a bucket of snow, then corks and wires every bottle as brewers do",
      "Work"
     ]
    ],
@@ -376,7 +377,7 @@
    ],
    "rooms": [
     "Hop loft",
-    "Frozen millstream"
+    "Low tavern"
    ],
    "after": "The bottles stand still in the crate, each with a cork held down by wire."
   },
@@ -454,7 +455,7 @@
     "Frozen millstream",
     "Giant mug square"
    ],
-   "after": "There is a wide gap in the middle of the wall, with a few loose staves beside it."
+   "after": "There is a wide gap in the middle of the wall, big enough to walk through."
   }
  ]
 }

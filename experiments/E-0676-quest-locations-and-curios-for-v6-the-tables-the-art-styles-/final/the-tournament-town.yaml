@@ -23,7 +23,7 @@ rooms:
   ground: Sooty cobblestones
   cover: outdoors
   holds: [fight, curio]
-- name: Squires' practice yard
+- name: Jousters' practice yard
   concept: A fenced yard with wooden horses on wheels, straw knights on posts and iron rings hanging from ropes.
   ground: Soft churned sand
   cover: outdoors
@@ -137,7 +137,7 @@ curios:
   - [Cooking, fries it all crisp again and shares it out, "Work, then all Rest"]
   - [Alchemy, "mixes milk, eggs and honey into a strength drink for everyone", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Striped tent field, Broken Lance tavern, "Squires' practice yard"]
+  rooms: [Striped tent field, Broken Lance tavern, "Jousters' practice yard"]
   after: The plates and the jug are empty, with only eggshells left between them.
 - name: Fine armour on stand
   concept: A suit of polished silver armour with a tall blue plume on a wooden stand, ready for some champion.
@@ -146,7 +146,7 @@ curios:
   - [Smithing, bends it into shape for somebody in the squad, Work]
   - [Tailoring, moves its straps so that it fits somebody in the squad, Work]
   holds: [next fight easier]
-  rooms: [Jousting horse stable, "Squires' practice yard"]
+  rooms: [Jousting horse stable, "Jousters' practice yard"]
   after: The wooden stand is bare, with only one blue feather left at its foot.
   classic: fine armour on a stand
 - name: Toppling lance rack
@@ -156,7 +156,7 @@ curios:
   - [Crafting, ties the lances fast with a thick rope, Work]
   - [Athletics, pushes the whole rack back and ties it up, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Squires' practice yard", Jousting field]
+  rooms: ["Jousters' practice yard", Jousting field]
   after: The rack stands straight, with a thick rope around all the lances.
 - name: Cheering noblewoman
   concept: A noblewoman in yellow silk on a stool, waving a scarf and cheering for the King's knights until they fight twice as hard.

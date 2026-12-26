@@ -4,7 +4,7 @@
  "land": "Settlement",
  "rooms": [
   {
-   "name": "Gate of the golden key",
+   "name": "Golden key gate",
    "concept": "The gate of a rich hill town, with a golden key as long as a cart hanging over its arch and smoking chimneys behind it.",
    "ground": "Swept red cobbles",
    "cover": "outdoors",
@@ -149,7 +149,7 @@
    "rooms": [
     "Street of glowing doors",
     "Goldsmiths' tavern",
-    "Gate of the golden key"
+    "Golden key gate"
    ],
    "after": "She stands beside her trunk in her mended coat with an eyeglass in one eye, almost smiling."
   },
@@ -249,8 +249,8 @@
     "material"
    ],
    "rooms": [
-    "Gem cutters' attic",
-    "Jeweller's shop"
+    "Jeweller's shop",
+    "Engravers' arcade"
    ],
    "after": "The wheel stands still, and the wide tray is wiped clean."
   },
@@ -275,7 +275,7 @@
    ],
    "rooms": [
     "Street of glowing doors",
-    "Gate of the golden key"
+    "Golden key gate"
    ],
    "after": "She sits beside her empty barrow and happily shakes a small purse at her ear."
   },
@@ -401,7 +401,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Gate of the golden key",
+    "Golden key gate",
     "Gem cutters' attic"
    ],
    "after": "The rooster stands on its post with folded wings and a shut beak, and nothing in it ticks."
@@ -456,9 +456,9 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Dragon fountain market",
+    "Street of glowing doors",
     "Lockmaker's smithy",
-    "Gate of the golden key"
+    "Golden key gate"
    ],
    "after": "The cart stands on four good wheels, turned lengthwise, and there is plenty of room to walk past."
   }

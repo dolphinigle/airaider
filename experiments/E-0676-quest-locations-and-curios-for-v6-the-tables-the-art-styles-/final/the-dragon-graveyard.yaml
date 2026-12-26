@@ -58,9 +58,9 @@ rooms:
   ground: Smooth white bone
   cover: indoors
   holds: [fight, boss]
-- name: Tomb of the first dragon
+- name: First dragon's tomb
   concept: A towering unbroken tomb with a sleeping stone dragon on its lid, red banners around it and golden bowls of fire.
-  ground: Wide red marble steps
+  ground: Wide red marble slabs
   cover: outdoors
   holds: [fight, boss]
 curios:

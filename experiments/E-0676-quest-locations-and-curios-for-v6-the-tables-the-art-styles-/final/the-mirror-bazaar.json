@@ -260,12 +260,12 @@
    "skills": [
     [
      "Nature",
-     "knows real flowers by their smell and packs the true ones",
+     "knows every flower by its smell and packs the bottles in order",
      "Work"
     ],
     [
      "Doctor",
-     "knows by the smell which ones are watered down, and packs the others",
+     "knows by the smell which ones calm and which ones wake, and packs them all",
      "Work"
     ]
    ],
@@ -452,7 +452,6 @@
    "rooms": [
     "Snow mirror row",
     "Silver mirror gate",
-    "Jungle mirror row",
     "Sea mirror row"
    ],
    "after": "The mirror door stands wide open in its silver frame."

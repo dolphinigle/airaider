@@ -114,8 +114,8 @@ curios:
   concept: A little striped handcart full of glass jars of boiled sweets in every colour.
   kind: thing
   skills:
-  - [Cooking, tastes them and packs the best kinds, Work]
-  - [Alchemy, tests them for fairy magic and packs the harmless ones, Work]
+  - [Cooking, tastes one of each kind and packs them all, Work]
+  - [Alchemy, takes the fairy magic out of them and packs them, Work]
   holds: [goods]
   rooms: [Well square, Village shop, Road of dropped things]
   after: The jars on the cart are empty, with one red sweet left in the last of them.

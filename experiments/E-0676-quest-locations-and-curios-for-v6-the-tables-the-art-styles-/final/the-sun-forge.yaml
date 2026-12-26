@@ -43,7 +43,7 @@ rooms:
   ground: Dark packed sand
   cover: indoors
   holds: [fight, curio]
-- name: Night side of the forge
+- name: Frosty night side
   concept: The back of the floating island, where the sun never shines, with frost on the black walls and stars all around.
   ground: Frosty dark rock
   cover: outdoors
@@ -58,7 +58,7 @@ rooms:
   ground: Dented iron plates
   cover: outdoors
   holds: [fight, boss]
-- name: Hearth of the little sun
+- name: Little sun hearth
   concept: A vast round forge hall with a small roaring sun floating in the middle of its hearth, held by three golden rings.
   ground: Gold-splashed black stone
   cover: indoors
@@ -71,7 +71,7 @@ curios:
   - [Leadership, "tells him that the company has no smith, but plenty of water buckets", Talk]
   - [Negotiation, offers him his own forge and a leather coat for his fur, Talk]
   holds: [recruit]
-  rooms: [Ore ship landing, Night side of the forge]
+  rooms: [Ore ship landing, Frosty night side]
   after: He stands grinning with the anvil under one arm and a hammer in his belt, his tail held high.
   classic: blacksmith without a forge
 - name: Sunlight thief
@@ -136,7 +136,7 @@ curios:
   - [Nature, "tickles the cloud until it rains, and the cool rain heals everyone's burns", "Work, then all Rest"]
   - [Alchemy, "throws a pinch of silver salt into it, and healing rain pours down on everyone", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Steaming water steps, Night side of the forge]
+  rooms: [Steaming water steps, Frosty night side]
   after: The cloud is small, white and thin on its chain, and the basin is full of clear water.
 - name: Star iron whetstone
   concept: A great round whetstone of black star iron in a wooden frame with a crank, small blue sparks running over it.
@@ -145,7 +145,7 @@ curios:
   - [Smithing, "sharpens everyone's weapons until they cut iron", Work]
   - [Survival, turns the crank and gives every blade and arrow a deadly edge, Work]
   holds: [next fight easier]
-  rooms: [Gallery of glowing blades, Night side of the forge]
+  rooms: [Gallery of glowing blades, Frosty night side]
   after: The whetstone is plain dull grey, with deep grooves in its edge, and no more sparks run over it.
   classic: whetstone
 - name: Wild bellows
@@ -155,7 +155,7 @@ curios:
   - [Melee, "stabs a long slit into the leather, and the air rushes out", Attack]
   - [Crafting, takes out the air valve at the back, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Giant bellows, Forge of flying tools]
+  rooms: [Forge of flying tools, Frosty night side]
   after: The bellows lie flat on the ground with all their air gone, and not one spark comes out.
 - name: Brass watchdog
   concept: A living dog made of brass, as big as a pony, its eyes glowing red and its mouth opening for a bark like a bell.

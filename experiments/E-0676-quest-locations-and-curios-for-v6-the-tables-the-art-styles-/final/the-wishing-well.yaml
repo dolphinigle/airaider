@@ -81,7 +81,7 @@ curios:
   - [Athletics, pushes the crutches apart with both arms and pulls the box out, Work]
   - [Crafting, "takes the crutches out one by one, so that nothing falls down", Work]
   holds: [loot box]
-  rooms: [Ledge of crutches, First stairs down]
+  rooms: [First stairs down, Rim of the giant well]
   after: The crutches lie in two low heaps, with nothing between them.
 - name: Woman who wished for adventure
   concept: A strong orc woman in farm clothes, sitting on her packed travel bag, chin in hand, waiting for her wish to come true.
@@ -109,13 +109,13 @@ curios:
   - [Smithing, knocks the glowing parts off with a hammer and chisel, Work]
   - [Mining, breaks the glowing parts off with a pickaxe, Work]
   holds: [material]
-  rooms: [Dark lower stairs, Ledge of coins]
+  rooms: [Dark lower stairs, Giant bucket landing]
   after: Only a small lump of dull green coins is left, without any glow.
 - name: Stack of gift baskets
   concept: Three big gift baskets stacked on each other, full of wine, ham and honey, with a red ribbon on each.
   kind: thing
   skills:
-  - [Cooking, sorts out what is still good and packs it up, Work]
+  - [Cooking, slices the ham and wraps everything up for the road, Work]
   - [Survival, ties the food into bundles that are easy to carry, Work]
   holds: [goods]
   rooms: [Ledge of crutches, Cave of foolish wishes]

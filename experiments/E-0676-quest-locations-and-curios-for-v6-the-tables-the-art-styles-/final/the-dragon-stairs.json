@@ -4,7 +4,7 @@
  "land": "Mountains",
  "rooms": [
   {
-   "name": "Foot of the mountain stairs",
+   "name": "Foot of the stairs",
    "concept": "A stone stair as wide as a street, climbing straight up a snowy mountain into the clouds, between two sitting stone dragons.",
    "ground": "Swept snowy flagstones",
    "cover": "outdoors",
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "name": "Foot of the spiral stair",
+   "name": "Spiral stair shaft",
    "concept": "The bottom of a round shaft in the red rock, with a spiral stair winding up around one long hanging chain of lamps.",
    "ground": "A round stone floor",
    "cover": "indoors",
@@ -171,7 +171,7 @@
     "captive"
    ],
    "rooms": [
-    "Foot of the mountain stairs",
+    "Foot of the stairs",
     "First guardhouse"
    ],
    "after": "He lies strapped to his own sledge like a piece of luggage, his wrists tied on top of the blankets, and growls."
@@ -297,7 +297,7 @@
    ],
    "rooms": [
     "Porters' ledge",
-    "Foot of the mountain stairs"
+    "Foot of the stairs"
    ],
    "after": "The yak chews on, with a bare ring of flattened fur where the collar was."
   },
@@ -372,7 +372,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Foot of the spiral stair",
+    "Spiral stair shaft",
     "Basket lift ledge"
    ],
    "after": "The barrels stand upright side by side, and not one of them can roll any more."
@@ -424,7 +424,7 @@
    ],
    "rooms": [
     "Banner landing",
-    "Foot of the spiral stair"
+    "Spiral stair shaft"
    ],
    "after": "She sits on the ground out of breath, grinning, and holds up her thumb, the wooden sword across her knees."
   },
@@ -453,9 +453,9 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Foot of the spiral stair",
+    "Spiral stair shaft",
     "Guards' stove room",
-    "Foot of the mountain stairs"
+    "Foot of the stairs"
    ],
    "after": "The red door stands wide open, and he stands beside it and salutes with a perfectly blank face.",
    "classic": "door guard"

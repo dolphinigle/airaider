@@ -81,7 +81,7 @@ curios:
   - [Cooking, sieves the spice from one side to the other until the box is free, Work]
   - [Survival, ties a scarf over nose and mouth and digs the box out, Work]
   holds: [loot box]
-  rooms: [Spice market, Yellow spice mill]
+  rooms: [Yellow spice mill, Spice weighing hall]
   after: The heap has a deep hole in its side, and the box is gone.
 - name: Dock worker with backache
   concept: A muscular dragonkin man bent over double beside a heavy sack, one hand on his sore back, unable to stand up straight.
@@ -90,7 +90,7 @@ curios:
   - [Doctor, sets his back straight with one loud crack, Work]
   - [Alchemy, rubs a hot pepper ointment into his back, Work]
   holds: [recruit]
-  rooms: [Sunny stone quay, Cinnamon warehouse]
+  rooms: [Sunny stone quay, Oil jar yard]
   after: He stands up straight and tall beside the sack, laughing and showing his muscles.
 - name: False pepper seller
   concept: A sly wolfkin woman beside a tall lidded basket, grinding red bricks into powder to sell as pepper.
@@ -115,8 +115,8 @@ curios:
   concept: Five fat open sacks in a row, full of red, orange, brown, green and black spice, with a little shovel in each.
   kind: thing
   skills:
-  - [Alchemy, "tests each spice for brick dust and takes the pure ones", Work]
-  - [Lore, knows what each spice is worth and takes the costly ones, Work]
+  - [Alchemy, "tests each spice for brick dust, finds none and packs them all", Work]
+  - [Lore, knows what each spice is worth and packs each for the right buyer, Work]
   holds: [goods]
   rooms: [Spice market, Cinnamon warehouse]
   after: The sacks lie there flat and empty, with the little shovels on top of them.
@@ -165,7 +165,7 @@ curios:
   - [Crafting, "ties the lids down with thick rope, before anyone can jump out", Work]
   - [Athletics, "sits down hard on one lid after the other, and ties them down", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Oil jar yard, Cinnamon warehouse, Coffee roasting house]
+  rooms: [Under the quay arches, Cinnamon warehouse, Coffee roasting house]
   after: All three lids are shut and tied down with thick rope, and no eyes are looking out.
   classic: oil jars
 - name: Woman with a swordfish

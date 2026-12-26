@@ -18,7 +18,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Drum makers' court
-  concept: A sunny court with half-built drums, hides stretched in giant hoops and hollow tree trunks.
+  concept: A wide court with half-built drums, hides stretched in giant hoops and hollow tree trunks.
   ground: Wood chips on clay
   cover: outdoors
   holds: [fight, curio]
@@ -83,7 +83,7 @@ curios:
   after: The clay orc holds both hands up in the air, and the box is gone.
 - name: Man in a drum
   concept: A big standing drum with a tear in its skin, and the desperate face of a wolfkin man looking out, his hands over his ears.
-  kind: thing
+  kind: person
   skills:
   - [Tailoring, cuts the skin open neatly along the edge, Work]
   - [Crafting, loosens the ropes and lifts the skin off, Work]
@@ -128,14 +128,14 @@ curios:
   rooms: [Sheepskin quiet room, Curved drum corridor]
   after: The small red drum stands silent, and the drumsticks are gone.
 - name: Drum bed
-  concept: A broad low drum covered with sheepskins and pillows, humming so softly that every pain goes away.
+  concept: A broad low drum covered with blue blankets and pillows, humming so softly that every pain goes away.
   kind: thing
   skills:
   - [Artistry, strokes it in a slow beat while everyone rests on it, "Work, then all Rest"]
   - [Doctor, lays everyone down on it and binds their wounds, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Sheepskin quiet room, Red bowl room]
-  after: The drum is silent, and the sheepskins and pillows on it are crumpled.
+  after: The drum is silent, and the blue blankets and pillows on it are crumpled.
 - name: Ring of red stones
   concept: Seven waist-high red stones standing in a small circle, glowing signs on them and red light in the middle.
   kind: thing
@@ -154,7 +154,7 @@ curios:
   - [Alchemy, "washes the blood off with strong lye, and the lightning dies", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Red bowl room, Gorge of stone ears]
-  after: The altar is clean grey stone, and no more lightning jumps between its horns.
+  after: The altar is clean black stone, and no more lightning jumps between its horns.
   classic: blood altar
 - name: Drum that calls
   concept: A black drum on three tusks with a glowing red hand on its skin, beating like a heart to call the horde.
@@ -164,7 +164,7 @@ curios:
   - [Nature, softens the skin with the juice of a fat-leaved plant, Work]
   holds: ["danger: next fight harder"]
   rooms: [Path of little drums, Room of giant horns]
-  after: The skin of the drum hangs down slack and greasy, and the red hand is gone.
+  after: The skin of the drum hangs down slack and shiny, and the red hand is gone.
   classic: drum that calls
 - name: Drummer in a trance
   concept: An orc man with white eyes and a big mallet in each hand, hitting at everything that comes near him.

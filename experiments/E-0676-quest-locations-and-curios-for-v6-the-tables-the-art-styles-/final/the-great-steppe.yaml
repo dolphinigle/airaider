@@ -24,7 +24,7 @@ rooms:
   holds: [fight, curio]
   classic: nomads' tent camp
 - name: Felt makers' meadow
-  concept: A sunny meadow with giant rolls of red and white felt, big wool combs and wide sheets of wet wool on wooden frames.
+  concept: A wide meadow with giant rolls of red and white felt, big wool combs and wide sheets of wet wool on wooden frames.
   ground: Clipped green grass
   cover: outdoors
   holds: [fight, curio]
@@ -127,7 +127,7 @@ curios:
   - [Artistry, puts it on and dances away so lightly that not one bell rings, Work]
   - [Lore, "knows how it is put together, and takes it apart without a sound", Work]
   holds: [valuable item]
-  rooms: [Inside a round tent, Row of stone warriors]
+  rooms: [Inside a round tent, Round tent camp]
   after: The carved wooden head is bare.
 - name: Milk can of mutton
   concept: A tall iron milk can steaming on a small fire, stuffed with mutton, onions and hot stones, with wooden bowls beside it.

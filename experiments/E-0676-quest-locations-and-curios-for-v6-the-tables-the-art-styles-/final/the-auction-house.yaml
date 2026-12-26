@@ -34,7 +34,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Picture menders' workshop
-  concept: A workshop under a slanted skylight, with torn old paintings on easels, a broken marble horse and pots of paint.
+  concept: A workshop under a slanted skylight, with stacks of old picture frames, a broken marble horse and pots of paint.
   ground: Paint-spotted floorboards
   cover: indoors
   holds: [fight, curio]
@@ -102,13 +102,13 @@ curios:
   - [Leadership, "arrests her in the name of all three kings, and she obeys", Talk]
   holds: [captive]
   rooms: ["Secret bidders' balcony", "Guests' weapon cloakroom"]
-  after: She sits there with her nose in the air, her wrists in irons, an iron ball at her ankle and her own number sign around her neck.
+  after: She sits with her nose in the air, her wrists in irons, an iron ball at her ankle and her number sign around her neck.
 - name: Dragon wing on a stand
   concept: The red wing of a dragon, higher than two people, spread out on a wooden stand like a sail.
   kind: thing
   skills:
   - [Survival, cuts the leather off the bones as hunters do, Work]
-  - [Tailoring, cuts along the seams and rolls up the leather, Work]
+  - [Tailoring, cuts the leather off in long clean strips and rolls them up, Work]
   holds: [material]
   rooms: [Viewing room, Walled crane yard]
   after: Only the long bare bones of the wing are left on the stand.
@@ -116,10 +116,10 @@ curios:
   concept: A big open crate with straw and shining brass pots, jugs and pans sticking out, a number tag hanging from it.
   kind: thing
   skills:
-  - [Smithing, knocks the dents out of the best pieces and packs them, Work]
-  - [Cooking, knows a good pan by its bottom and packs the best ones, Work]
+  - [Smithing, knocks out the dents and packs everything without a hole, Work]
+  - [Cooking, knows a good pan by its bottom and packs all but one, Work]
   holds: [goods]
-  rooms: [Packing cellar, Walled crane yard]
+  rooms: [Carved auction house front, Walled crane yard]
   after: There is nothing in the crate but straw and one pot with a hole in it.
 - name: Necklace among bells
   concept: A black velvet bust wearing a diamond necklace, with dozens of red threads and tiny bells stretched around it on four posts.
@@ -183,5 +183,5 @@ curios:
   - [Athletics, pulls the giraffe out by its back legs, Work]
   - [Mining, "breaks out one wing of the door with a pickaxe, and the giraffe comes free", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Carved auction house front, Round corridor of doors, "Picture menders' workshop", Room of counting frames]
+  rooms: [Carved auction house front, Round corridor of doors, Room of counting frames]
   after: The giraffe stands beside the round frame, and the way through the door is free.

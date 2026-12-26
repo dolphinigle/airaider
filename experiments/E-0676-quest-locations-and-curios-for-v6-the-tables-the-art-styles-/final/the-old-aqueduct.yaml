@@ -115,7 +115,7 @@ curios:
   concept: A fat wine barrel on a small two-wheeled cart, with a wreath of vine leaves on its front.
   kind: thing
   skills:
-  - [Cooking, tastes it and fills the best of it into bottles, Work]
+  - [Athletics, lifts the barrel onto one shoulder and carries it off, Work]
   - [Crafting, rolls the barrel down over two planks, Work]
   holds: [goods]
   rooms: [Grape-treading yard, Valley vineyard, Washing place]
@@ -166,7 +166,7 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Valley vineyard, Arches in the meadow, Old water channel]
   after: The wheel stands still, and the little hammers hang down quietly.
-- name: Farmer with a rolling pin
+- name: Farmer with rolling pin
   concept: A broad-shouldered wolfkin woman behind a floury table, her rolling pin raised at anybody who might be a tax collector.
   kind: person
   skills:

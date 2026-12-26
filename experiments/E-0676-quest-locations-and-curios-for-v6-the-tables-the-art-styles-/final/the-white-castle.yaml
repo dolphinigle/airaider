@@ -129,7 +129,7 @@ curios:
   - [Negotiation, swaps the heavy necklaces for one light silk scarf, Talk]
   holds: [valuable item]
   rooms: [Royal wardrobe, Blue carpet stairs]
-  after: She sits up straight with a happy sigh, wearing nothing but a light silk scarf around her neck.
+  after: She sits up straight with a happy sigh, a light silk scarf around her neck in place of the necklaces.
 - name: Rose petal bath
   concept: A white marble bathtub on golden feet, full of steaming water and red rose petals.
   kind: thing
@@ -171,7 +171,7 @@ curios:
   kind: thing
   skills:
   - [Doctor, knows the poison and takes the thorns off with tweezers, Work]
-  - [Tailoring, puts on two thimbles and snips the thorns off, Work]
+  - [Ranged, shoots the thorns off one by one from a safe distance, Attack]
   holds: ["danger: one injury"]
   rooms: [Royal kitchen, "Court mages' study", Castle battlements]
   after: The rose stands there with a smooth green stem, without a single thorn.

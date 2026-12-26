@@ -116,8 +116,8 @@ curios:
   concept: A wooden desk with five rising steps of tiny perfume bottles, like an organ with a hundred pipes, and a stool before it.
   kind: thing
   skills:
-  - [Nature, knows real flowers by their smell and packs the true ones, Work]
-  - [Doctor, "knows by the smell which ones are watered down, and packs the others", Work]
+  - [Nature, knows every flower by its smell and packs the bottles in order, Work]
+  - [Doctor, "knows by the smell which ones calm and which ones wake, and packs them all", Work]
   holds: [goods]
   rooms: [Flower mirror arcade, Market under the mirror roof]
   after: The five steps of the desk are empty except for a few glass stoppers.
@@ -184,5 +184,5 @@ curios:
   - [Survival, closes both eyes and finds the handle by touch, Work]
   - [Lore, "watches a hand in the glass, not on the door, until it finds the handle", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Snow mirror row, Silver mirror gate, Jungle mirror row, Sea mirror row]
+  rooms: [Snow mirror row, Silver mirror gate, Sea mirror row]
   after: The mirror door stands wide open in its silver frame.

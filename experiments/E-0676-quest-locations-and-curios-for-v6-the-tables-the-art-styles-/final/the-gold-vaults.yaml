@@ -2,7 +2,7 @@ location: The gold vaults
 enemy: Dragon Throne
 land: Caves
 rooms:
-- name: Bronze gate in the rock
+- name: Bronze cave gate
   concept: A high cave whose back wall is one arched bronze gate, covered with round bolts as big as shields.
   ground: Smooth swept rock
   cover: indoors
@@ -91,7 +91,7 @@ curios:
   - [Alchemy, tests every bar with a drop of acid and leaves the false ones, Work]
   - [Lore, knows the stamps and picks out the bars of real gold, Work]
   holds: [gold]
-  rooms: [Coin slide hall, Weighing room, Bronze gate in the rock]
+  rooms: [Coin slide hall, Weighing room, Bronze cave gate]
   after: Only three scratched bars of grey lead are left on the cart.
 - name: Chest in a chest
   concept: A big open chest with a smaller open chest inside it, and in that one a little locked box, held by thick crossed chains.
@@ -172,7 +172,7 @@ curios:
   - [Smithing, jams its gears with a chisel and pulls the key out, Work]
   - [Ranged, shoots the turning key right out of its back, Attack]
   holds: ["danger: one injury"]
-  rooms: [Vault with a moat, Bronze gate in the rock]
+  rooms: [Vault with a moat, Bronze cave gate]
   after: The dragon stands still with its jaws shut and its head hanging, and the key lies on the ground.
 - name: Giant padlock
   concept: A round bronze vault door in a heavy stone frame, held shut by a padlock as big as a cow.
@@ -182,6 +182,6 @@ curios:
   - [Mining, drills into the lock with a long rock drill until the bolt breaks, Work]
   - [Magic, turns the bolts inside it with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Bronze gate in the rock, Unfinished vault, Strongbox corridor]
+  rooms: [Unfinished vault, Strongbox corridor]
   after: The giant padlock hangs open, and the round door stands wide open.
   classic: giant padlock

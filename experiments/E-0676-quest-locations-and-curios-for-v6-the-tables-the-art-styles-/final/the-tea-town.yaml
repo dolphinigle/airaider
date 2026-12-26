@@ -176,7 +176,7 @@ curios:
   rooms: [Open teahouse, Lantern loft, Roof terrace]
   after: She bows gracefully with empty hands, and both fans lie on the ground.
 - name: Locked street gate
-  concept: A red wooden gate with a little tiled roof, closed for the night with a big brass lock shaped like a fish.
+  concept: A red wooden gate with a little tiled roof, held shut by a big brass lock shaped like a fish.
   kind: thing
   skills:
   - [Roguery, "picks the lock in the fish's mouth", Work]

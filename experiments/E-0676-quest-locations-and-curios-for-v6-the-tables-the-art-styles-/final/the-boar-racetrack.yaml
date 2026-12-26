@@ -128,7 +128,7 @@ curios:
   - [Lore, "finds the weak link, for the orcs always use the same chain", Work]
   holds: [valuable item]
   rooms: [Hall of famous boars, Steep log stands]
-  after: The three steps of the winners' stand are empty, with a cut chain hanging down.
+  after: The three steps of the winners' stand are empty, with a loose chain hanging down.
   classic: trophy cup
 - name: Boars' honey mash
   concept: A long trough of warm oats, apples and honey, far better food than the orcs themselves get.
@@ -149,7 +149,7 @@ curios:
   rooms: [Flag-lined race road, Hay bale bend]
   after: The gate of the starting box hangs open, and the boar is gone.
 - name: Angry loser
-  concept: An orc man standing among torn betting slips beside a basket of horseshoes, throwing them in all directions.
+  concept: An orc man standing among torn betting slips beside a basket of wooden beer mugs, throwing them in all directions.
   kind: person
   skills:
   - [Negotiation, buys his worthless betting slips from him for a good price, Talk]

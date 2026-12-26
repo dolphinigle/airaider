@@ -39,9 +39,9 @@ rooms:
   ground: Clean white drawing paper
   cover: outdoors
   holds: [fight, curio]
-- name: Three bears' cottage
-  concept: A cosy wooden room with three armchairs and three beds along its wall, one giant, one middling and one tiny.
-  ground: A round woven rug
+- name: Cottage of seven beds
+  concept: A low, cosy cottage room with seven short beds in a row, a red pointed cap hanging above each of them.
+  ground: Painted wooden floorboards
   cover: indoors
   holds: [fight, curio]
 - name: Crumpled paper cave
@@ -96,7 +96,7 @@ curios:
   concept: A beautiful, cold queen in purple with a high paper crown, dipping red apples into a small pot of green poison.
   kind: person
   skills:
-  - [Negotiation, "tells her that this blank page needs the fairest of all, and she lets herself be rolled in", Talk]
+  - [Negotiation, "tells her that only the fairest of all may stand on this page, and rolls her up in it", Talk]
   - [Artistry, "asks her to hold still for a portrait, and rolls her up in the paper", Work]
   holds: [captive]
   rooms: [Pop-up forest, Cardboard village]
@@ -125,19 +125,19 @@ curios:
   kind: thing
   skills:
   - [Roguery, lifts it off without the slightest rustle of paper, Work]
-  - [Crafting, unfolds his paper hands and folds them again, Work]
+  - [Magic, lets it float off the cushion with a spell, Attack]
   holds: [valuable item]
   rooms: [Open first page, Paper hills, Crumpled paper cave]
   after: The paper footman still kneels there, but his cushion is empty.
-- name: Three bowls of porridge
-  concept: A low table with three bowls of porridge, a huge one, a middling one and a tiny one, all steaming.
+- name: Seven bowls of soup
+  concept: A long, low table with seven little bowls of steaming soup and seven wooden spoons in a row.
   kind: thing
   skills:
-  - [Cooking, sweetens all three with honey and shares them out, "Work, then all Rest"]
-  - [Nature, stirs in fresh healing berries and shares it out, "Work, then all Rest"]
+  - [Cooking, seasons the soup and serves it to everyone, "Work, then all Rest"]
+  - [Nature, stirs in fresh healing herbs and serves it to everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Three bears' cottage", Cardboard village]
-  after: All three bowls are scraped clean, with the spoons lying in them.
+  rooms: [Cottage of seven beds, Cardboard village]
+  after: All seven bowls are empty and stacked in a tower, with the spoons beside them.
 - name: Picture of the guards
   concept: A painting on an easel that shows the King's knights with raised swords, its paint still wet.
   kind: thing
@@ -145,7 +145,7 @@ curios:
   - [Artistry, "paints flowers over the swords, and the real knights hold flowers too", Work]
   - [Magic, "turns the painted swords into flowers, and the real ones with them", Attack]
   holds: [next fight easier]
-  rooms: [Half-drawn town, "Three bears' cottage"]
+  rooms: [Half-drawn town, Cottage of seven beds]
   after: The knights in the painting hold up big bunches of flowers instead of swords.
 - name: Burning paper tree
   concept: A big paper tree with flames eating along its branches and burning scraps flying off on all sides.
@@ -173,7 +173,7 @@ curios:
   - [Doctor, knows the poison and cuts the bad half away, Work]
   - [Alchemy, finds the poison with one drop of medicine and cuts it away, Work]
   holds: ["danger: one injury"]
-  rooms: ["Three bears' cottage", Cardboard village]
+  rooms: [Cottage of seven beds, Cardboard village]
   after: Only the good red half of the apple is left on the table.
   classic: poisoned apple
 - name: Locked giant book

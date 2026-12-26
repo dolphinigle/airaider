@@ -117,7 +117,7 @@ curios:
   - [Tailoring, patches the torn ones and folds them all up, Work]
   - [Survival, "rubs them dry with wax, so that they do not go mouldy", Work]
   holds: [goods]
-  rooms: [Dragon post gate, Thunder chariot shed]
+  rooms: [Storm bottle store, Thunder chariot shed]
   after: The coat stand is bare, with a small puddle under it.
 - name: Hammer for the worthy
   concept: A silver war hammer on a block of stone, its handle worn smooth by thousands of hands that could not lift it.
@@ -164,7 +164,7 @@ curios:
   - [Nature, "calms the wind and the clouds, so that nothing answers him", Attack]
   - [Negotiation, asks him whether his god really has time for this today, Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Storm bottle store, Hill of iron rods]
+  rooms: [Dragon post gate, Hill of iron rods]
   after: He looks upwards with a puzzled face and shrugs with empty hands.
 - name: Shield-biting warrior
   concept: A wild warrior in a wolf skin with rolling eyes, biting the edge of his own shield and growling.

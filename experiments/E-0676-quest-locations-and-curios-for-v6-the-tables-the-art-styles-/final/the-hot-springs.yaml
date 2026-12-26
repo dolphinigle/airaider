@@ -147,7 +147,7 @@ curios:
   - [Roguery, "hides every pair, so that half of them stay in the water", Work]
   - [Athletics, "throws them all out into the deep snow, so that half of them stay in the water", Work]
   holds: [next fight easier]
-  rooms: [Axe cloakroom, Great sauna]
+  rooms: [Axe cloakroom, Rest house]
   after: The rail is empty, without a single pair of trousers.
 - name: Red-hot sauna stove
   concept: An iron sauna stove glowing bright red, its lid jumping and scalding steam shooting out on all sides.
@@ -156,7 +156,7 @@ curios:
   - [Crafting, "shuts its air flaps, so that the fire goes out", Work]
   - [Magic, cools it down with a frost spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Axe cloakroom, Rest house]
+  rooms: [Great sauna, Bathhouse]
   after: The stove is black and quiet, with its lid shut and no steam.
 - name: Angry bath keeper
   concept: A stern woman with a big bunch of keys, pointing at everybody's muddy boots and drawing breath to shout for the guards.

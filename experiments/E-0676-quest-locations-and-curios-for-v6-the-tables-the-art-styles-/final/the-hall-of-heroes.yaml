@@ -69,7 +69,7 @@ curios:
   concept: A giant boar lying on its side, comfortable and half asleep, its whole back covered with bristles of real gold.
   kind: animal
   skills:
-  - [Animal Handling, brushes its back until all the loose golden bristles come out, Work]
+  - [Animal Handling, brushes its back until all the golden bristles come out, Work]
   - [Tailoring, "trims the golden bristles with big scissors, as one shears a sheep", Work]
   holds: [gold]
   rooms: [Golden leaf grove, Winged horse stable]
@@ -182,5 +182,5 @@ curios:
   - [Artistry, "acts out a hero's death so well that she wipes away a tear", Work]
   - [Doctor, "declares the whole squad dead, and signs it", Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Foot of the rainbow bridge, Gate of golden spears, Raven tower]
+  rooms: [Foot of the rainbow bridge, Endless cloak hall, Raven tower]
   after: She bows her head and holds the golden gate wide open.

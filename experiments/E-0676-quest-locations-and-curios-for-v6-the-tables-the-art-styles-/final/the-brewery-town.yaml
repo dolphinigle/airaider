@@ -129,7 +129,7 @@ curios:
   - [Smithing, cuts the chain with a chisel, Work]
   - [Roguery, picks the padlock with a bent nail, Work]
   holds: [valuable item]
-  rooms: [Hop loft, Beer ice cellar]
+  rooms: [Hop loft, Beer ice cellar, Low tavern]
   after: Only the open iron chain lies on the barrel.
 - name: Oven of cinnamon buns
   concept: A little iron oven on wheels with its door open, a tray of hot, sticky cinnamon buns inside.
@@ -154,9 +154,9 @@ curios:
   kind: thing
   skills:
   - [Smithing, twists strong wire over every cork, Work]
-  - [Cooking, "cools the crate with snow, then corks and wires every bottle as brewers do", Work]
+  - [Cooking, "cools the crate with a bucket of snow, then corks and wires every bottle as brewers do", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Hop loft, Frozen millstream]
+  rooms: [Hop loft, Low tavern]
   after: The bottles stand still in the crate, each with a cork held down by wire.
 - name: Freezing night watchman
   concept: A thin man in a long coat, shivering from head to foot, a lantern in one hand and an alarm horn in the other.
@@ -184,4 +184,4 @@ curios:
   - [Mining, props up the upper barrels and takes out the middle ones, Work]
   holds: ["danger: the quest ends"]
   rooms: [Barrel gate, Frozen millstream, Giant mug square]
-  after: There is a wide gap in the middle of the wall, with a few loose staves beside it.
+  after: There is a wide gap in the middle of the wall, big enough to walk through.

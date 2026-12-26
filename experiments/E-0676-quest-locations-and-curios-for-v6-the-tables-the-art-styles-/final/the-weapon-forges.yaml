@@ -127,7 +127,7 @@ curios:
   - [Magic, cools it with a breath of frost, Attack]
   - [Alchemy, "cools it in a bath of oil, so that it does not crack", Work]
   holds: [valuable item]
-  rooms: [Ore basket terrace, Rusty quench gully]
+  rooms: [Open smithy ledge, Rusty quench gully]
   after: The iron stand is empty.
 - name: Forge full of pies
   concept: A small round forge with a dozen meat pies baking on its glowing coals.
@@ -180,7 +180,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, breaks the lock with hammer and chisel, Work]
-  - [Alchemy, eats the lock away with acid, Work]
+  - [Alchemy, eats through the lock with acid, Work]
   holds: ["danger: the quest ends"]
   rooms: [Slag road, Armour-hung trees, Ore basket terrace]
   after: The gate stands wide open, with its broken lock on the ground.

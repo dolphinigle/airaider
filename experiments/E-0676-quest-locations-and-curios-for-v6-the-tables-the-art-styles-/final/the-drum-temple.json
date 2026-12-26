@@ -35,7 +35,7 @@
   },
   {
    "name": "Drum makers' court",
-   "concept": "A sunny court with half-built drums, hides stretched in giant hoops and hollow tree trunks.",
+   "concept": "A wide court with half-built drums, hides stretched in giant hoops and hollow tree trunks.",
    "ground": "Wood chips on clay",
    "cover": "outdoors",
    "holds": [
@@ -178,7 +178,7 @@
   {
    "name": "Man in a drum",
    "concept": "A big standing drum with a tear in its skin, and the desperate face of a wolfkin man looking out, his hands over his ears.",
-   "kind": "thing",
+   "kind": "person",
    "skills": [
     [
      "Tailoring",
@@ -303,7 +303,7 @@
   },
   {
    "name": "Drum bed",
-   "concept": "A broad low drum covered with sheepskins and pillows, humming so softly that every pain goes away.",
+   "concept": "A broad low drum covered with blue blankets and pillows, humming so softly that every pain goes away.",
    "kind": "thing",
    "skills": [
     [
@@ -324,7 +324,7 @@
     "Sheepskin quiet room",
     "Red bowl room"
    ],
-   "after": "The drum is silent, and the sheepskins and pillows on it are crumpled."
+   "after": "The drum is silent, and the blue blankets and pillows on it are crumpled."
   },
   {
    "name": "Ring of red stones",
@@ -375,7 +375,7 @@
     "Red bowl room",
     "Gorge of stone ears"
    ],
-   "after": "The altar is clean grey stone, and no more lightning jumps between its horns.",
+   "after": "The altar is clean black stone, and no more lightning jumps between its horns.",
    "classic": "blood altar"
   },
   {
@@ -401,7 +401,7 @@
     "Path of little drums",
     "Room of giant horns"
    ],
-   "after": "The skin of the drum hangs down slack and greasy, and the red hand is gone.",
+   "after": "The skin of the drum hangs down slack and shiny, and the red hand is gone.",
    "classic": "drum that calls"
   },
   {

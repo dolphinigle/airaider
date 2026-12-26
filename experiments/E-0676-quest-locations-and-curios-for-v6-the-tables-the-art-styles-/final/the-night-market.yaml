@@ -108,7 +108,7 @@ curios:
   concept: A small tree in a wooden tub, with round orange fruits that glow from inside like paper lanterns.
   kind: thing
   skills:
-  - [Nature, "twists off the ripe fruits, so that they keep their light", Work]
+  - [Nature, "twists off each fruit with its stalk, so that it keeps its light", Work]
   - [Alchemy, presses the glowing juice out of the fruits into bottles, Work]
   holds: [material]
   rooms: [Shops in the trees, Potion shop]
@@ -117,10 +117,10 @@ curios:
   concept: A two-wheeled merchant's cart with a striped roof, hung all over with pans, brushes, cloth rolls and jugs, one wheel broken.
   kind: thing
   skills:
-  - [Survival, packs the useful things into backpacks as travellers do, Work]
+  - [Survival, packs everything into backpacks as travellers do, Work]
   - [Athletics, loads everything onto broad shoulders and carries it off, Work]
   holds: [goods]
-  rooms: ["Sellers' cart park", Bridge of little shops]
+  rooms: [Path of red lanterns, Bridge of little shops]
   after: The cart leans on its broken wheel, with only empty hooks under its striped roof.
   classic: merchant's cart
 - name: Waving golden cat
@@ -139,7 +139,7 @@ curios:
   - [Cooking, "seasons the soup, boils fresh noodles and serves everyone", "Work, then all Rest"]
   - [Doctor, stirs in ginger and healing roots and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Smoky food street, Bridge of little shops]
+  rooms: [Shadow theatre, Bridge of little shops]
   after: The pot is empty and has stopped steaming, and the bowls stand there used and dirty.
 - name: Pot of catnip
   concept: A big painted pot with a thick, bushy catnip plant, a picture of a very happy cat on its front.

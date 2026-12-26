@@ -9,7 +9,7 @@ rooms:
   holds: [fight, curio]
 - name: Tower-high palace gate
   concept: A golden palace gate as high as a tower, made for dragons, with a tiny ordinary door cut into its bottom corner.
-  ground: Wide black marble steps
+  ground: Wide black marble slabs
   cover: outdoors
   holds: [fight, curio]
 - name: Dragons' landing court
@@ -95,7 +95,7 @@ curios:
   rooms: [Council chamber, Palace hothouse]
   after: He kneels there with his chin in his hands, looking at the one single coin that is left to him.
 - name: Hollow portrait
-  concept: A portrait of a dragonkin lady on a tall golden easel, its thick frame standing a finger's breadth open like a cupboard door.
+  concept: A dragonkin lady's portrait on a golden easel, its thick frame a little open like a door, a small locked box showing behind it.
   kind: thing
   skills:
   - [Artistry, "sees that one painted ring is a button, and presses it", Work]
@@ -177,11 +177,11 @@ curios:
   rooms: [Royal dressing room, Dragon-mouth kitchen]
   after: She looks around in wonder through a pair of round glasses, the giant scissors closed and lying on the chair.
 - name: Door for dragons
-  concept: A closed golden double door in a black stone frame, its big handle twice as high as a person can reach.
+  concept: A closed golden double door in a black stone frame, its big handle higher than a person can reach.
   kind: thing
   skills:
   - [Ranged, shoots an arrow with a rope over the handle and pulls it down, Attack]
   - [Athletics, climbs up the carvings with a rope and swings on the handle, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Tower-high palace gate, Council chamber, Black rock road]
+  rooms: [Council chamber, Gallery of dragon lords, "Dragons' landing court"]
   after: Both golden doors stand wide open, with a rope hanging from the high handle.

@@ -116,7 +116,7 @@ curios:
   concept: A tall palm-leaf basket full of pineapples and coconuts that has rolled out of a much warmer land.
   kind: thing
   skills:
-  - [Nature, picks out the fruits that will ripen on the way, Work]
+  - [Nature, "wraps the fruits in palm leaves, so that they keep on the way", Work]
   - [Cooking, cooks the fruit in sugar and fills it into jars, Work]
   holds: [goods]
   rooms: [Jungle gate, Beach gate]
@@ -147,7 +147,7 @@ curios:
   - [Ranged, "shoots at the guards from behind, and they run for their lives", Attack]
   - [Survival, throws a bundle of smoking wet leaves into the middle of the camp, Work]
   holds: [next fight easier]
-  rooms: [Chamber of seven portals, "Gate carvers' cave"]
+  rooms: [Cave of lost things, "Gate carvers' cave"]
   after: The gate shows the same camp without anybody in it, only overturned stools and lost helmets.
 - name: Gate full of arrows
   concept: A small stone gate with a battle raging inside it, and arrows flying out in all directions.
@@ -156,7 +156,7 @@ curios:
   - [Mining, fills the gate with rocks right up to the top, Work]
   - [Crafting, walls the gate up with loose stones, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Snow gate, Field of broken gates, Path of little gates]
+  rooms: [Snow gate, Field of broken gates, Waterfall gate]
   after: The gate is filled with stones from bottom to top, and only one arrowhead looks out between them.
 - name: Fairy calling her friends
   concept: A fairy lady in a yellow dress beside a small glowing gate, waving to more and more fairies to come through it.

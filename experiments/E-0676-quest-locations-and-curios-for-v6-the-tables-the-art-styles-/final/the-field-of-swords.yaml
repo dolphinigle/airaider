@@ -99,7 +99,7 @@ curios:
   - [Negotiation, "asks if the pillory is for sale too, and he shows how well it fits", Talk]
   holds: [captive]
   rooms: ["Pilgrims' shelter", Gate of crossed swords]
-  after: He stands locked in the pillory by his neck and both wrists, with a price tag hanging from his nose.
+  after: He stands locked in the pillory by his neck and both wrists, with a price tag hanging from one pointed ear.
   classic: pillory
 - name: Giant's sword point
   concept: The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel full of tiny stars.
@@ -176,7 +176,7 @@ curios:
   rooms: ["Knights' graveyard", Helmet crypt]
   after: He sits with his back against the gravestone, smiling, and his sword lies in the grass.
   classic: one who guards a grave
-- name: Stone knight's sword bar
+- name: Kneeling stone knight
   concept: A big living stone knight with glowing eyes, down on one knee, holding his long sword across the way like a barrier.
   kind: person
   skills:

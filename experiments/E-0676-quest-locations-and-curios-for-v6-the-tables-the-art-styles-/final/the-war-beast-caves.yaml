@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Roguery, "creeps up, shackles her hands and locks the door", Walk]
-  - [Smithing, shuts the door and hammers the bolt fast before she is awake, Work]
+  - [Smithing, "hammers the door shut while she naps, then shackles her hands through the bars", Work]
   holds: [captive]
   rooms: [Barred cave mouth, Pit ledge]
   after: She sits in the locked cage with a sour face, her shackled hands sticking out between the bars.
@@ -183,5 +183,5 @@ curios:
   - [Athletics, gets under the trunk and heaves it off, Work]
   - [Crafting, builds a long lever and lifts the trunk off, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Clawed tunnel, Barred cave mouth]
+  rooms: [Clawed tunnel, Trampled training cave]
   after: The gate stands wide open, and the tree trunk lies on the ground in front of it.

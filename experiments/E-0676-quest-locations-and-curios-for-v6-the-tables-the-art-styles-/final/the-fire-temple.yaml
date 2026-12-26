@@ -9,7 +9,7 @@ rooms:
   holds: [fight, curio]
 - name: Black temple front
   concept: A massive temple front of black stone blocks without a single window, its one tall doorway glowing red like an oven.
-  ground: Broad worn steps
+  ground: Broad worn paving
   cover: outdoors
   holds: [fight, curio]
 - name: Hall of small flames
@@ -53,7 +53,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: altar room
-- name: Hall of sitting fire kings
+- name: Hall of fire kings
   concept: A towering hall with a row of giant stone dragonkin on thrones, each with a burning bowl in his lap.
   ground: Mirror-black granite
   cover: indoors

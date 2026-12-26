@@ -45,7 +45,7 @@
    ]
   },
   {
-   "name": "Squires' practice yard",
+   "name": "Jousters' practice yard",
    "concept": "A fenced yard with wooden horses on wheels, straw knights on posts and iron rings hanging from ropes.",
    "ground": "Soft churned sand",
    "cover": "outdoors",
@@ -327,7 +327,7 @@
    "rooms": [
     "Striped tent field",
     "Broken Lance tavern",
-    "Squires' practice yard"
+    "Jousters' practice yard"
    ],
    "after": "The plates and the jug are empty, with only eggshells left between them."
   },
@@ -352,7 +352,7 @@
    ],
    "rooms": [
     "Jousting horse stable",
-    "Squires' practice yard"
+    "Jousters' practice yard"
    ],
    "after": "The wooden stand is bare, with only one blue feather left at its foot.",
    "classic": "fine armour on a stand"
@@ -377,7 +377,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Squires' practice yard",
+    "Jousters' practice yard",
     "Jousting field"
    ],
    "after": "The rack stands straight, with a thick rope around all the lances."

@@ -171,8 +171,8 @@
     "loot box"
    ],
    "rooms": [
-    "Spice market",
-    "Yellow spice mill"
+    "Yellow spice mill",
+    "Spice weighing hall"
    ],
    "after": "The heap has a deep hole in its side, and the box is gone."
   },
@@ -197,7 +197,7 @@
    ],
    "rooms": [
     "Sunny stone quay",
-    "Cinnamon warehouse"
+    "Oil jar yard"
    ],
    "after": "He stands up straight and tall beside the sack, laughing and showing his muscles."
   },
@@ -259,12 +259,12 @@
    "skills": [
     [
      "Alchemy",
-     "tests each spice for brick dust and takes the pure ones",
+     "tests each spice for brick dust, finds none and packs them all",
      "Work"
     ],
     [
      "Lore",
-     "knows what each spice is worth and takes the costly ones",
+     "knows what each spice is worth and packs each for the right buyer",
      "Work"
     ]
    ],
@@ -399,7 +399,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Oil jar yard",
+    "Under the quay arches",
     "Cinnamon warehouse",
     "Coffee roasting house"
    ],

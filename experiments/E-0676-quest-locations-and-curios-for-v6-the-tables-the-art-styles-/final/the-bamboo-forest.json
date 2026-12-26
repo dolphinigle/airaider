@@ -15,7 +15,7 @@
   },
   {
    "name": "Green bamboo path",
-   "concept": "A stone path winding away into a forest of giant bamboo, thin green sunbeams falling between stems as high as towers.",
+   "concept": "A stone path winding away into a forest of giant bamboo, green light falling between stems as high as towers.",
    "ground": "Broad old paving stones",
    "cover": "outdoors",
    "holds": [
@@ -36,7 +36,7 @@
   },
   {
    "name": "Bamboo cutters' yard",
-   "concept": "A sunny clearing with high stacks of cut bamboo poles, an open shed with a straw roof and half-finished fences.",
+   "concept": "A wide clearing with high stacks of cut bamboo poles, an open shed with a straw roof and half-finished fences.",
    "ground": "Earth and bamboo shavings",
    "cover": "outdoors",
    "holds": [
@@ -56,7 +56,7 @@
   },
   {
    "name": "Pandas' hollow",
-   "concept": "A round sunny hollow with chewed bamboo stumps, broad beds of leaves and a smooth rock worn down like a slide.",
+   "concept": "A round grassy hollow with chewed bamboo stumps, broad beds of leaves and a smooth rock worn down like a slide.",
    "ground": "Short soft grass",
    "cover": "outdoors",
    "holds": [
@@ -349,7 +349,6 @@
    ],
    "rooms": [
     "Basket maker's hut",
-    "Bamboo cutters' yard",
     "Bamboo gate road"
    ],
    "after": "The wooden rack is empty."

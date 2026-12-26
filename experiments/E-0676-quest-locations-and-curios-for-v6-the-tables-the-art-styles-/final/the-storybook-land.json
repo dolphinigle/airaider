@@ -76,9 +76,9 @@
    ]
   },
   {
-   "name": "Three bears' cottage",
-   "concept": "A cosy wooden room with three armchairs and three beds along its wall, one giant, one middling and one tiny.",
-   "ground": "A round woven rug",
+   "name": "Cottage of seven beds",
+   "concept": "A low, cosy cottage room with seven short beds in a row, a red pointed cap hanging above each of them.",
+   "ground": "Painted wooden floorboards",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -210,7 +210,7 @@
    "skills": [
     [
      "Negotiation",
-     "tells her that this blank page needs the fairest of all, and she lets herself be rolled in",
+     "tells her that only the fairest of all may stand on this page, and rolls her up in it",
      "Talk"
     ],
     [
@@ -291,9 +291,9 @@
      "Work"
     ],
     [
-     "Crafting",
-     "unfolds his paper hands and folds them again",
-     "Work"
+     "Magic",
+     "lets it float off the cushion with a spell",
+     "Attack"
     ]
    ],
    "holds": [
@@ -307,18 +307,18 @@
    "after": "The paper footman still kneels there, but his cushion is empty."
   },
   {
-   "name": "Three bowls of porridge",
-   "concept": "A low table with three bowls of porridge, a huge one, a middling one and a tiny one, all steaming.",
+   "name": "Seven bowls of soup",
+   "concept": "A long, low table with seven little bowls of steaming soup and seven wooden spoons in a row.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "sweetens all three with honey and shares them out",
+     "seasons the soup and serves it to everyone",
      "Work, then all Rest"
     ],
     [
      "Nature",
-     "stirs in fresh healing berries and shares it out",
+     "stirs in fresh healing herbs and serves it to everyone",
      "Work, then all Rest"
     ]
    ],
@@ -326,10 +326,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Three bears' cottage",
+    "Cottage of seven beds",
     "Cardboard village"
    ],
-   "after": "All three bowls are scraped clean, with the spoons lying in them."
+   "after": "All seven bowls are empty and stacked in a tower, with the spoons beside them."
   },
   {
    "name": "Picture of the guards",
@@ -352,7 +352,7 @@
    ],
    "rooms": [
     "Half-drawn town",
-    "Three bears' cottage"
+    "Cottage of seven beds"
    ],
    "after": "The knights in the painting hold up big bunches of flowers instead of swords."
   },
@@ -428,7 +428,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Three bears' cottage",
+    "Cottage of seven beds",
     "Cardboard village"
    ],
    "after": "Only the good red half of the apple is left on the table.",
