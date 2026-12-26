@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 67 | 19 | 66 | 8 | 5 | 11 | 176 |
+| 66 | 19 | 67 | 8 | 5 | 11 | 176 |
 
 ## Starting the game
 
@@ -48,7 +48,7 @@
 | **To do** | Toggles layer | Each room's switches shown over the fort |  | Open, as above | hold/ToggleCard.tsx:16 |
 | **Part done** | Build layer | The fort bare, a shelf of building signs by family, green places, a room lifted and moved |  | A playable mock, "overall i think its good" (pt 2795); not yet accepted in so many words. https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7 | hold/BuildLayer.tsx:112 |
 | Done | The building tree | All 53 buildings in seven families: colour = built, sepia = can be built, greyscale = locked; vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820. The flag in the middle is a stand-in (FT-143) | BuildMenu.tsx:139 |
-| **To do** | A building goes up | A room being built, and a place added to the fort (what the roof does) |  | To be drawn from scratch: the mock's animation was "bad" (pts 2795, 2796); four storyboards proposed in E-0685 | hold/raise.tsx:43 |
+| Done | The fort's animations | A new place and its roofs, a building moved, a new building, digging underground: four painted storyboards | `screens/build-anim-1-new-place.jpg`, `screens/build-anim-2-move.jpg`, `screens/build-anim-3-new-building.jpg`, `screens/build-anim-4-dig.jpg` | pt 2828; playable in E-0685. To draw for the game: the drape, a pickaxe, the raw hole | hold/raise.tsx:43 |
 | Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
 | **Part done** | Decorating | The fort without people, a room icon at each room's top left, the chest of decorations |  | A playable mock in E-0685 (pt 2794), not yet accepted; 48 decorations in v5; trophies later (FT-062) | Hold.tsx:138, 160 |
 | **Part done** | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Autumn and spring only. Missing: summer, winter, every weather (FT-106), night | hold/Backdrop.tsx:13 |

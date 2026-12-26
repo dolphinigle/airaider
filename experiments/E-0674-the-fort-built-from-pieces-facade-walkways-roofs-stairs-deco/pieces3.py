@@ -121,7 +121,7 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
         a[(uy > FOOT) & ((out < 0) | (uy > FOOT+152-.6*out))] = 0; im = Image.fromarray(a, 'RGBA')
     f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late or s != s0 else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + ('b' if i[-1] == 'b' else '')+snow
     im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4)
-    p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s0}.png' if os.path.exists(f'{H}/raw/plan/{s0}.png') and late != 't2-' or i in ('t2-c-1', 't2-l-2') else f'{H}/raw/plan/{s0}p.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
+    p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s0}.png' if os.path.exists(f'{H}/raw/plan/{s0}.png') else f'{H}/raw/plan/{s0}p.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
     for o in N.find_objects(lab):
         w, h = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x = (o[1].start+o[1].stop)/2
         if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy'])-(98-FOOT if s != s0 else 0), round(max(max(w, h)*.8, 170))])

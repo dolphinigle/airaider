@@ -9,22 +9,22 @@ TAIL = """
 
 The movement is the point: big clear shapes, weight, overshoot and bounce, flying pieces with speed behind them, thick round puffs of cream dust. Whatever is not taking part stays calm and unchanged. The tools and the pieces move by themselves, as if the fort were a toy box come alive: the scene has no people. The picture has no writing, numbers or arrows."""
 B = {
-'roof': """WHAT HAPPENS: a new empty room is added on top of the fort, to the right of the top room, on the same level. The top room's small peaked roof and the low roof beside it both go, and ONE new wide roof comes to span the old top room and the new room together, as in the second attached picture.
+'roof': """WHAT HAPPENS: a new empty room is added on top of the fort, to the right of the top room, on the same level. The top room's small peaked roof and the low roof beside it go, and new roofs come that fit the fort's new shape, as in the second attached picture. Everything moves like rubber in a cartoon: whole roofs and the whole room squash and stretch, nothing breaks into pieces.
 
 Frame 1: the fort before, calm.
-Frame 2: both old roofs, the small peaked one over the top room and the low one to its right, jump up off their walls with a jolt, shaking loose dust and a few shingles; daylight shows in the gap under them.
-Frame 3: both old roofs are high up and break apart into beams, planks and shingles. Below them the new room is half built: its floor lies, its corner posts stand, and its back wall is sliding up from behind.
-Frame 4: the new room stands whole and in plain sight beside the old top room, both open to the sky with no roof, dust squirting from its last joints. All the roof pieces hang in a swarm at the very top of the frame.
-Frame 5: the one new wide roof, whole but for a few shingles still flying in, drops toward the two rooms, tilted a little, a hand's breadth above both of them.
-Frame 6: the new wide roof has landed across both rooms: squashed a little by its weight, a ring of dust bursting outward along its eaves. Its flagpole is bare.""",
-'move': """WHAT HAPPENS: the player picks up the smithy and moves it to the empty place higher up. The whole furnished room moves as one thing, like a drawer out of a chest.
+Frame 2: both old roofs are squashed down flat onto their walls like pressed cushions, much wider and lower than they were, dust squirting out under them.
+Frame 3: the old roofs are gone. The new room springs up out of the floor beside the top room, stretched much too tall and thin by its speed, dust at its foot. Both top rooms are open to the sky.
+Frame 4: the room has settled to its true size. The new roofs plunge from the sky, still well above the walls, stretched tall by their fall.
+Frame 5: the new roofs hit the walls and are squashed low and wide, a thick ring of dust and smoke bursting outward along their eaves, splinters flying.
+Frame 6: the new roofs have sprung back to their true shape, sitting snugly on the walls, the last smoke drifting off. The flagpole is bare.""",
+'move': """WHAT HAPPENS: the smithy moves to the empty place higher up. Nothing flies through the air: a great canvas cloth falls over its old place and another over its new place, and when both are whipped away the building has changed places. The third attached picture shows that same patched canvas cloth and how it behaves: draw the cloths like it.
 
-Frame 1: the fort before: the smithy in its old place, the empty place above and beside it.
-Frame 2: the smithy's whole room, its back wall, floor, forge and tools, pulls forward out of the fort like a drawer, larger and nearer to us, casting a big soft shadow on the fort; its old place behind it is a bare empty room.
-Frame 3: the room swings through the air toward the empty place on a high arc, tilted by its speed, the hanging tools and the lantern swinging behind, sparks and a few coals trailing from the forge.
-Frame 4: the room hangs right in front of the empty place, level again, just before it goes in; the place glows warmly along its posts, waiting for it.
-Frame 5: the room slams into its new place: the posts bend a little, dust shoots out around all four edges, tools and barrels hop off the floor.
-Frame 6: it has settled: the smithy glows in its new place, the forge flares up once, the last dust drifts off, and the old place stands empty.""",
+Frame 1: the fort before: the smithy in its old place, the empty place above and to the right of it.
+Frame 2: two heavy patched canvas cloths drop at the same moment, one over the front of the smithy, one over the front of the empty place, both unrolling with a snap, dust at their feet.
+Frame 3: both cloths hang closed. Lamp light behind each throws the big crisp shadows of flying hammers, a saw and planks on it, and both bulge.
+Frame 4: both cloths are blown out round like full sails, straining at their ropes, dust, sawdust and golden light shooting out from every edge.
+Frame 5: both cloths are whipped away in great sweeping curves, the lower one to the left, the upper one to the right: behind the lower one a bare empty room shows, behind the upper one the smithy.
+Frame 6: the smithy stands in its new place, its forge glowing, the old place is empty, the last dust drifts off.""",
 'build': """WHAT HAPPENS: a new building, the smithy, is made in the empty room in the middle. A great cloth hides the work and is whipped away for the surprise.
 
 Frame 1: the empty room before.
@@ -42,5 +42,5 @@ Frame 4: the dust thins: a raw cave with rough walls is there, soil still trickl
 Frame 5: heavy posts, a beam and floor boards slam into the raw cave from all sides and prop it up, one post still arriving at a slant, dust squirting from the joints.
 Frame 6: the finished empty underground room, clean and lit by its lantern, a last trickle of soil and a few pebbles bouncing on its floor. The room above it has stayed whole all the time.""",
 }
-V = {'roof': 2}  # the latest try of each
+V = {'roof': 4, 'move': 2}  # the latest try of each
 for k, t in B.items(): (P / f'anim-{k}-{V.get(k, 1)}.txt').write_text(HEAD + t + TAIL)

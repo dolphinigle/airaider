@@ -46,6 +46,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | A unit's own page: merc, thrall, captive (6), the woodblock strips beside the portrait (27 pieces, 3 sheets) and the relics' own, for rows in lists (9 pieces, 1 sheet; pt 2544) | `merc/unit-page-1..6-*.jpg`, `merc/strips/` | pts 2486, 2487, 2489 (interface pts 2414, 2415; look pts 2442, 2472, 2473, 2482, 2485) | [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) | [A mercenary's page](https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8): working screens |
 | **Screens: a building stands (1)**, the paper with vivid woodcuts of the company celebrating left and right of the new building. Its title is **"Smithy built!"** (the designer, after the painting: "just reword it, Smithy built!"); the picture still shows the older words | `screens/build-1-it-stands.jpg` | pt 2814 (pt 2808) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-stands-1.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
 | **Screens: the building tree (1)**, all 53 buildings with vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820 (pts 2798 to 2818) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-tree-3.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
+| **The fort's animations (4)**, a painted storyboard of six frames each: a new place on top and its roofs, a building moved, a new building, a place dug underground | `screens/build-anim-1-new-place.jpg`, `build-anim-2-move.jpg`, `build-anim-3-new-building.jpg`, `build-anim-4-dig.jpg` | pt 2828 (pts 2823, 2826) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 13 to 15, `mock/boards.py` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs, playable |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -343,6 +344,24 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **All words are live text** (pt 2804).
 - **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building, the building's own picture stands between them *(Claude's reading)*.
 - **Faults of the painting, not of the design:** Smithy is painted in full colour (it is sepia), Infirmary and Garden keep a little green, and the band between Morale and Prestige has a gap.
+
+### The fort's animations: notes for the v6 implementor
+
+![A new place on top](../img/concept-art/screens/build-anim-1-new-place.jpg)
+![A building moved](../img/concept-art/screens/build-anim-2-move.jpg)
+![A new building](../img/concept-art/screens/build-anim-3-new-building.jpg)
+![A place dug underground](../img/concept-art/screens/build-anim-4-dig.jpg)
+
+The storyboards show the look, the playable versions the movement and its timing ([The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs; numbers in E-0685 `mock/play/game.js`, `ANIM` and `DRAPE`).
+
+- **Squash and stretch the pictures the game already has; draw almost nothing new** (pt 2826). Scale from the foot, overshoot, settle. Godot tweens do it.
+- **Godot adds the rest: particles (smoke, dust, splinters, sawdust, clods, sparks), sound effects and the like** (pt 2828). The mock has only simple puffs and no sound. Each landing, hammer blow, pickaxe blow, burst and whip of the cloth wants its own sound *(Claude's list)*.
+- **A new place on top** (about 1 s): the old roofs squash flat, the new room springs up from its floor, the roofs of the fort's new shape drop on and bounce.
+- **A new building** (about 1.5 s): one drape falls over the empty place, hammers and a saw work behind it as shadows, it is blown out round and whipped away; then "Smithy built!". **The same for every building**, nothing gives away which one it is.
+- **A building moved** (about 1.5 s): the same drape over the old place and over the new one; under them the two change. A room never flies through the air.
+- **A place dug underground** (about 1.5 s): pickaxes swing, the earth cracks and bursts, a raw hole, then the finished place snaps in.
+- **To draw for the game, shared by every room:** the drape, a pickaxe, the raw hole. In the playable versions these are stand-ins made by code.
+- Build hides the people, so nobody is seen; the tools move by themselves.
 
 ### The other building screens (11), the rooms and the cells
 

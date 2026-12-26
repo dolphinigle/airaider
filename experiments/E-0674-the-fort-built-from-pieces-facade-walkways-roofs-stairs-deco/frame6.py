@@ -63,6 +63,13 @@ def six(t, i, seed, above, items, look, first=False, on=False, style=TAIL):   # 
 def first(t): roofpic(t); c = concept.T[t]; six(t, f't{t}-wu-a', 9, True, c['wear'], f'look{t}-roof', True, style=WALL); six(t, f't{t}-wd-a', 13, False, ['plain and sound']*5+['a few small cracks'], f'look{t}-roof', True, style=WALL)
 def outer(t):
     c, u = concept.T[t], P[t]['up']; im, d = new(); xs = ['plain and sound', 'one short crack', 'one knot in the wood', c['things'][3], 'two knots in the wood']
+    if P[t]['kind'] == 'blocks':   # one pier of the tier's stone, big corner stones biting into its courses
+        rr = random.Random(t)
+        for n in range(5):
+            x = E.OX+n*E.OS; y = -rr.randint(0, 60); k = n; d.rectangle((x+8, 0, x+282, 941), fill=u[0])
+            while y < 941:
+                h = rr.randint(84, 104); a = x+(160 if k % 2 else 96)+rr.randint(-8, 8); q = x+286+rr.randint(-6, 4); cuts = [a, q] if q-a < 150 else [a, a+rr.randint(60, q-a-60), q]; d.rounded_rectangle((x+rr.randint(0, 6), y+2, a-3, y+h-2), 8, fill=u[4]); [d.rounded_rectangle((p_+3, y+2, z_-3, y+h-2), 8, fill=rr.choice(u[1:4])) for p_, z_ in zip(cuts, cuts[1:])]; y += h; k += 1
+        save(t, f't{t}-out', im, again(c)+f'Draw the outer wall of this fort, at its far left end, five times, each alone, side by side: {c["outer"]}, that bite into the courses of the wall. Each is one single broad pier of one stone in one tone, built course by course right across, never two walls side by side. All five are the same wall; only this differs, from left to right: '+num(['plain and sound', 'a few small cracks', 'plain, a little worn', c['things'][3], 'a little moss in the joints'])+' Its left and right side are a tiny bit uneven, just as the plan has them. They run off the top and the bottom of the picture.', f'look-t{t}-u', WALL); return
     for n in range(5):
         x = E.OX+n*E.OS; d.rectangle((x+10, 0, x+280, 941), fill=u[2]); d.rectangle((x+10, 0, x+38, 941), fill=u[4]); d.rectangle((x+254, 0, x+280, 941), fill=u[1])
         for y in (40, 690): d.rectangle((x, y, x+290, y+150), fill=u[4]); d.rectangle((x+30, y+26, x+260, y+124), fill=u[1])
@@ -87,7 +94,7 @@ def frame(t):
     if not DRY:
         s = strips(f'{n_}wu-a', 0)[0].crop((46, 0, 240, 941))
         for n in range(5): x = E.OX+n*E.OS; im.paste(s, (x+E.OP, 0)); d.rectangle((x, 0, x+E.OP, 941), fill=p['post'] or p['up'][3])
-    if p['kind'] == 'posts': outer(t)   # one thick beam: the wall with a second one beside it read as two walls (point 2810)
+    if p['kind'] in ('posts', 'blocks'): outer(t)   # one thick beam: the wall with a second one beside it read as two walls (point 2810)
     else: save(t, n_+'out', im, again(c)+f'It shows five times the outer wall of the fort at its far left end. The right part of each is finished: keep it. Its left part is flat colour: finish it as the strong outer edge of that same wall: {c["outer"]}. The two are one piece of building work. All five are the same wall; only this differs, from left to right: '+num(['plain and sound', 'a few small cracks', 'plain, a little worn', c['things'][3], c['things'][0]])+' The walls run off the top and the bottom of the picture; both sides are upright.', lu, WALL)
     r = random.Random(5); im, _ = new()
     for n, gx in enumerate((1500, 4700, 9400, 11600)):
@@ -112,12 +119,12 @@ def frame(t):
         d.line((*Tt(.04, -90), *Tt(1, -90)), fill=I, width=12)
     save(t, n_+'stair', im, head(c)+f'Draw three steep stairs of this fort side by side, none touching another, each seen exactly from the side, climbing from the lower left to the upper right in thirteen level steps: {c["stair"]}. All three have the slope, the height and the width of the plan. The stair simply begins with its lowest step on the floor and ends with its highest, without a pillar or a thick post at either end. The left one is plain, the middle one old and worn, and a thin green vine winds up the handrail of the right one. Magenta shows under each stair, between its steps and between the posts of its handrail.', f'look{t}-down')
     im, d = new(); [d.rectangle((70+n*320, 50, 219+n*320, 347), fill=R.GLASS) for n in range(5)]; [d.rectangle((90+n*250, 470, 209+n*250, 555), fill=I) for n in range(3)]; [d.rectangle((900+n*250, 460, 1051+n*250, 791), fill=p['post'] or p['up'][3]) for n in range(3)]
-    save(t, n_+'parts', im, head(c)+f'Draw these separate small pieces of this fort, each alone, none touching another, each filling its own area of the plan. Top row: five {c["lamp"]}, each hanging from a short chain and a hook at its top, all of one make, each a little different, without any glow round them. Bottom row, left: {c["wrap"]}, wider than high. Bottom row, right: {c["newel"]}, taller than wide.', f'look{t}-side')
+    save(t, n_+'parts', im, roofhead(t)+f'Draw these separate small pieces of this fort, each alone, none touching another, each filling its own area of the plan. Top row: five {c["lamp"]}, each hanging from a short chain and a hook at its top, all of one make, each a little different, without any glow round them. Bottom row, left: {c["wrap"]}, wider than high. Bottom row, right: {c["newel"]}, taller than wide.', f'look{t}-roof', WALL)
     im, d = new(); [d.rectangle(b, fill=q) for b, q in (((50, 60, 816, 429), p['up'][2]), ((900, 60, 1620, 429), p['up'][2]), ((50, 620, 627, 831), I), ((720, 560, 1094, 884), p['tim']), ((1200, 600, 1620, 884), p['tim']))]; y = c['yard']
-    G = 'each alone, none touching another, each filling its own area of the plan, seen straight on, with a little fresh green grass at its foot; there is no snow. '
-    save(t, n_+'yard', im, head(c)+f'Draw five separate things that stand in the yard beside this fort, {G}Top row: {y[0]}; {y[1]}. Bottom row: {y[2]}; {y[3]}; {y[4]}.', f'look{t}-castle')
+    G = 'each alone, none touching another, each filling its own area of the plan, seen straight on, with a little fresh green grass at its foot; there is no snow, no flag and no emblem. '
+    save(t, n_+'yard', im, roofhead(t)+f'Draw five separate things that stand in the yard beside this fort, made by the builders of that roof, {G}Top row: {y[0]}; {y[1]}. Bottom row: {y[2]}; {y[3]}; {y[4]}.', f'look{t}-roof', WALL)
     im, d = new(); [d.rectangle(b, fill=p['up'][1]) for b in ((40, 90, 400, 440), (470, 180, 900, 440), (970, 210, 1230, 440), (1300, 120, 1630, 440), (40, 600, 420, 900), (500, 640, 960, 900), (1050, 560, 1620, 900))]; y = c['more']
-    save(t, n_+'more', im, head(c)+f'Draw seven separate things that stand on the grass beside this fort, {G}Top row: {"; ".join(y[:4])}. Bottom row: {"; ".join(y[4:])}. Pretty and lively.', f'look{t}-castle')
+    save(t, n_+'more', im, roofhead(t)+f'Draw seven separate things that stand on the grass beside this fort, made by the builders of that roof, {G}Top row: {"; ".join(y[:4])}. Bottom row: {"; ".join(y[4:])}. Pretty and lively.', f'look{t}-roof', WALL)
 def foot(t):
     c, p = concept.T[t], P[t]; im, d = new()
     if not DRY:
@@ -145,15 +152,30 @@ def small(t):   # the three one column wide, second design, on one sheet
         R.one_b = lambda P_, q_: (P_(R.SH, (-R.OV, 70), (720-260, -560), (720+260, -560), (R.W+R.OV, 70)), R.base(P_, q_, 1, 1, 1)); R.l1_b = lambda P_, q_: (R.run(P_, q_, 1, -280, 0, 1, 300), R.base(P_, q_, 1, 0, 1)); R.v1_b = lambda P_, q_: (R.run(P_, q_, 1, -280, 0, 0), R.base(P_, q_, 1, 0, 0))
         g = R.small(); im = Image.open(f'{H}/raw/plan/s-1b.png').convert('RGB'); im.save(f'{H}/raw/plan/{n_}s-1b.png'); R.one_b, R.l1_b, R.v1_b = o; open(f'{H}/prompts/s-1b.txt', 'w').write(a); b.save(f'{H}/raw/plan/s-1b.png'); f = f'{H}/raw/kit/crowns.json'; G = json.load(open(f)); G.update({n_+i: dict(v, sheet=n_+'s-1b') for i, v in g.items()}); json.dump(G, open(f, 'w'))
     save(t, f'{n_}s-1bs', im, RH.replace('the two ends and', 'the two ends of each and').replace('this roof is', 'these roofs are').replace('the roof is free', 'the roofs are free')+f'Draw three separate roofs of {c["name"]} side by side, with plain magenta between them, each with {c["foot"]} along its foot, each of {c["cover"]}. The left one, on a slim tower, is {q["c-1b"]}; its deep eaves hang out at both ends. The middle one is {q["l-1b"]}; its left end is one clean straight upright cut, its right end has a deep eave. The right one is {q["v-1b"]}; both its ends are clean straight upright cuts. '+last(c, True), f'look{t}-castle', '')
+GREEN = [('bush', 60, 180, 1.7), ('clump', 800, 330, 1.7)]   # name, left, top, how much bigger than the piece
+def yards(t, only=()):   # what stands in the yard, again in the hand of the tier's own roof (point 2824's second principle)
+    import shutil; c = concept.T[t]; roofpic(t); os.makedirs(f'{H}/raw/pics/old36', exist_ok=True); B.TURF; K = json.load(open(f'{H}/raw/kit/kit3.json'))
+    im, _ = new()
+    for n, x, y, z in GREEN: q = Image.open(f'{H}/raw/page/k/{n}.webp').convert('RGBA'); q = q.resize((round(q.width*z), round(q.height*z)), L); im.paste(q, (x, y), q)
+    leaves = im; G = {'yard': ('five things that stand in the yard beside a fort', c['yard']), 'more': ('seven things that stand on the grass beside a fort', c['more']), 'green': ('a round bush and a clump of flowers', None)}
+    for k, (w, xs) in G.items():
+        i = f't{t}-{k}'; f = f'{H}/raw/pics/{i}.png'; o = f'{H}/raw/pics/old36/{i}.png'
+        if only and k not in only: continue
+        if k != 'green':
+            if os.path.exists(f): shutil.move(f, o)
+            im = Image.open(o).convert('RGB')
+        else: im = leaves
+        build = '' if k == 'green' else f' They are: {"; ".join(xs)}. They were made by the builders of that roof: the same timber with the same squared, bevelled beams, the same carved joint blocks, rope and iron, the same covering on every little roof, in the same colours.'
+        save(t, i, im, f'The first attached picture shows {w}, each alone. The second is the middle of the roof of the same fort. Redraw every one of them in just the same hand as that roof: the same bold dark outlines of the same thickness, the same clean hard-edged shading, the same strong clear colours and the same amount of detail.{build} Each stays in its place and keeps its size, seen straight on, with a little fresh green grass at its foot; none touches another. A shield is plain wood with an iron rim. There is no flag and no emblem.', f'look{t}-roof', WALL)
 def winter(t):   # the finished pictures with snow on them: roofs, yard. The walls and the cellar have none; tier 1 keeps its accepted walkways (cuttier.py keep)
     st = [f't{t}-{i}s' for i in concept.T[t]['roofs'] if i[1:] != '-1b']+[f't{t}-s-1bs']; B.YARD[f'{t}n'] = [(n.replace('t2-', f't{t}-'), x, y) for n, x, y in B.YARD[2]]
     for i in st:
         B.cold(f'{i}w', f'{H}/raw/pics/{i}.png', 'three separate roofs' if 's-1b' in i else 'the roof', ' and warm lit windows', ', about a third of the roof still shows through where the snow has slid off, and a few very short icicles sit along the eaves; nothing hangs lower than the level foot')
         f = f'{H}/prompts/{i}w.txt'; x = open(f).read(); x = x.replace('Its plants are dusted with snow, frosted and still pretty.', 'Any plant already there is dusted with snow. Nothing is added but the snow: no holly, no berries, no ornaments.'); open(f, 'w').write(x[:x.index('Style: ')]+S.SPRITE); QUEUE.append(f'{i}w {i}w')
-    for i, src in ((f't{t}-yardw', B.sheet(f't{t}-yardw', B.YARD[f'{t}n'])), (f't{t}-morew', f'{H}/raw/pics/t{t}-more.png')): B.cold(i, src, 'separate things in the yard', more=', and a low soft drift lies along the foot of each'); QUEUE.append(f'{i} {i}')
+    for i, src in ((f't{t}-yardw', B.sheet(f't{t}-yardw', B.YARD[f'{t}n'])), (f't{t}-morew', f'{H}/raw/pics/t{t}-more.png'), (f't{t}-greenw', f'{H}/raw/pics/t{t}-green.png')): B.cold(i, src, 'a bush and a clump of flowers' if 'green' in i else 'separate things in the yard', more=', and a low soft drift lies along the foot of each'); QUEUE.append(f'{i} {i}')
 if __name__ == '__main__':
     if sys.argv[1] == 'all':
         DRY = True; os.makedirs(H+'/prompts6', exist_ok=True)
         for t in P: TXT.clear(); first.__globals__['looks'] = lambda t: None; [f(t) for f in (first, frame, foot, roofs, small)]; open(f'{H}/prompts6/T{t}.txt', 'w').write('\n\n'.join(f'=== {k}\n{v.strip()}' for k, v in TXT.items())+'\n'); print(t, len(TXT), 'prompts, longest', max(len(v.split()) for v in TXT.values()), 'words')
     else:
-        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
+        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag', 'yards') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
