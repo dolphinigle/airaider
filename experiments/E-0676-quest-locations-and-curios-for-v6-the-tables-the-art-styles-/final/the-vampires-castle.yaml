@@ -1,0 +1,186 @@
+location: The vampire's castle
+enemy: Vampires
+land: Stronghold
+rooms:
+- name: Cliff road
+  concept: A road cut into the side of a high cliff, with the black towers of the castle far above.
+  ground: Flat gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Castle drawbridge
+  concept: A black castle gate shaped like an open mouth with fangs, behind a deep gorge with its drawbridge down.
+  ground: A broad stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black courtyard
+  concept: A square courtyard between high black walls with narrow red windows, and one twisted bare tree.
+  ground: Wet black cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Castle guard room
+  concept: A low stone room with racks of black armour and red shields, and a wall full of iron keys.
+  ground: Rough stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Castle kitchen
+  concept: A big vaulted kitchen with rows of copper pans, three cold ovens and a chopping table as long as a ship.
+  ground: Worn yellow tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Spiral stair tower
+  concept: The bottom of a round tower with a wide stone stair winding up its wall, candles on every step.
+  ground: Round stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Bat tower
+  concept: A high round tower room full of wooden perches and beams for hundreds of bats, with open arches to the wind.
+  ground: Whitewashed boards
+  cover: half covered
+  holds: [fight, curio]
+- name: Red carpet corridor
+  concept: A long high corridor with narrow windows of coloured glass, throwing spots of red, blue and violet on the stone.
+  ground: Long red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Organ room
+  concept: A tall dark room with a black pipe organ filling its whole back wall, its pipes shaped like towers.
+  ground: Black polished wood
+  cover: indoors
+  holds: [fight, curio]
+- name: Fireside drawing room
+  concept: A rich drawing room with a fireplace as big as a gate, its stone carved like a bat with spread wings, and leather sofas.
+  ground: Dark patterned carpet
+  cover: indoors
+  holds: [fight, curio]
+  classic: drawing room with a great fireplace
+- name: Black great hall
+  concept: A huge black hall with a table for a hundred guests, long red banners and dark balconies on three floors.
+  ground: Shining black tiles
+  cover: indoors
+  holds: [fight, boss]
+  classic: great hall
+- name: Count's crypt
+  concept: A vaulted crypt with a great black marble coffin at the top of wide steps, between hundreds of burning candles.
+  ground: Smooth old gravestones
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Black treasure chest
+  concept: A big black treasure chest with golden bands and a silver lock shaped like a bat with a riddle on it.
+  kind: thing
+  skills:
+  - [Roguery, picks the lock, Work]
+  - [Lore, solves the riddle and presses the right wing, Work]
+  holds: [gold]
+  rooms: [Organ room, Spiral stair tower]
+  after: The lid stands open, and there is nothing in the chest but its red lining.
+- name: Armour with a box
+  concept: A black suit of armour standing by itself, red ghost light in its helmet, a small iron box held against its chest.
+  kind: thing
+  skills:
+  - [Spirit, drives the ghost out with holy light, Attack]
+  - [Melee, strikes the box out of its arms and the ghost out of its helmet, Attack]
+  holds: [loot box]
+  rooms: [Castle kitchen, Red carpet corridor]
+  after: The armour stands dark and still with its arms hanging down, and the box is gone.
+- name: Rusted knight
+  concept: A wolfkin woman standing in a full suit of rusty armour, unable to move, her unhappy face looking out of the open helmet.
+  kind: person
+  skills:
+  - [Alchemy, brushes the joints with a drink that eats rust, Work]
+  - [Smithing, taps the joints loose and oils them, Work]
+  holds: [recruit]
+  rooms: [Black courtyard, Cliff road]
+  after: She stretches both arms high above her head and laughs, the joints of her armour shining.
+- name: Castle jailer
+  concept: A broad orc woman with a ring of keys at her belt, sitting on an iron ball and polishing a big iron collar.
+  kind: person
+  skills:
+  - [Leadership, "orders her, like the captain of the guard, to try the collar on herself", Talk]
+  - [Intimidation, roars at her until she puts her own collar on, Angry]
+  holds: [captive]
+  rooms: [Castle guard room, Spiral stair tower]
+  after: She sits on the iron ball and sulks, chained to it by the collar around her neck, her wrists in irons.
+  classic: iron collar and chain
+- name: Vampire dust
+  concept: A high-backed red armchair with a vampire's fine clothes sitting in it, filled with glittering grey dust, a stake through the waistcoat.
+  kind: thing
+  skills:
+  - [Alchemy, sweeps the dust into a jar with a silver spoon, Work]
+  - [Spirit, "blesses the dust so that he cannot come back, and gathers it", Work]
+  holds: [material]
+  rooms: [Fireside drawing room, Organ room]
+  after: The fine clothes lie flat and empty in the armchair, with the stake on top of them.
+  classic: vampire dust
+- name: Full larder
+  concept: A tall open larder cupboard full of hams, cheeses, jars and loaves for the living servants.
+  kind: thing
+  skills:
+  - [Cooking, packs up what is fresh and leaves what is not, Work]
+  - [Survival, picks out what will keep on a long road, Work]
+  holds: [goods]
+  rooms: [Castle kitchen, Castle guard room]
+  after: The larder is empty, with one green old cheese left at the bottom.
+- name: Vain painted countess
+  concept: A living portrait on an easel, a vampire countess who admires herself, with a real pearl necklace hanging out of the frame.
+  kind: person
+  skills:
+  - [Artistry, "paints her nose a little smaller, and she pays with the necklace", Work]
+  - [Negotiation, praises her beauty until she gives the necklace away, Talk]
+  holds: [valuable item]
+  rooms: [Fireside drawing room, Red carpet corridor]
+  after: She smiles out of her frame with delight and a bare neck, and the necklace is gone.
+- name: Soft guest bed
+  concept: A huge soft guest bed with black curtains, red blankets and a mountain of pillows.
+  kind: thing
+  skills:
+  - [Doctor, binds everyone's wounds and sends them all to bed, "Work, then all Rest"]
+  - [Artistry, plays a lullaby until everyone has slept well, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Fireside drawing room, Red carpet corridor]
+  after: The blankets are rumpled, and the flat pillows lie all over the bed.
+- name: Three occupied coffins
+  concept: Three closed black coffins leaning side by side in a wooden rack, with a pair of polished shoes in front of each.
+  kind: thing
+  skills:
+  - [Crafting, nails the lids shut while the vampires sleep, Work]
+  - [Smithing, drives long iron nails through the lids, Work]
+  holds: [next fight easier]
+  rooms: [Organ room, Castle guard room]
+  after: A row of thick iron nails holds each lid shut, and the shoes still stand in front.
+- name: Stone bat with darts
+  concept: A stone bat on a pedestal, as tall as a person, with the points of many darts sticking out of its open mouth.
+  kind: thing
+  skills:
+  - [Ranged, throws a stone that sticks fast in its mouth, Attack]
+  - [Mining, hammers a stone into its mouth from the side, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Castle drawbridge, Spiral stair tower]
+  after: A big stone is stuck in its mouth, and no dart can come out.
+- name: Bat with a letter
+  concept: A bat as big as a goose on a wooden perch, a sealed letter tied to its leg, ready to fly for help.
+  kind: animal
+  skills:
+  - [Animal Handling, feeds it a ripe pear and unties the letter, Work]
+  - [Roguery, sneaks up and swaps the letter for a pear, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Bat tower, Black courtyard]
+  after: It sits on its perch and munches a pear, and the letter is gone from its leg.
+- name: Swinging blade
+  concept: A tall iron frame with a huge curved blade swinging in it like the pendulum of a clock.
+  kind: thing
+  skills:
+  - [Athletics, catches it by the shaft and ties it to the frame, Work]
+  - [Survival, throws a rope loop around it and ties it to the frame, Work]
+  holds: ["danger: one injury"]
+  rooms: [Spiral stair tower, Bat tower]
+  after: The blade hangs still at one side, tied to the frame with thick rope.
+- name: Lowered portcullis
+  concept: A heavy iron portcullis with sharp points, closed between two short towers of black stone.
+  kind: thing
+  skills:
+  - [Athletics, lifts it up and wedges it with a stone, Work]
+  - [Magic, lifts it with a spell until it locks, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Cliff road, Castle drawbridge, Black courtyard]
+  after: The portcullis is all the way up, and the way between the two towers is open.

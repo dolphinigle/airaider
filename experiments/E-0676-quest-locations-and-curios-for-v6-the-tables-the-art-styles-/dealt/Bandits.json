@@ -1,0 +1,103 @@
+{
+ "The robbers' woods": {
+  "rooms": [
+   "tree houses"
+  ],
+  "curios": [
+   "treasure chest",
+   "noble outlaw with a bow",
+   "poacher",
+   "stocks"
+  ]
+ },
+ "The toll pass": {
+  "rooms": [
+   "cliff path"
+  ],
+  "curios": [
+   "toll keeper",
+   "highwayman",
+   "rockslide",
+   "wooden yoke"
+  ]
+ },
+ "The smugglers' caves": {
+  "rooms": [
+   "sea cave with a landing place"
+  ],
+  "curios": [
+   "smuggler's crates",
+   "smuggler",
+   "in a barrel with the head out"
+  ]
+ },
+ "The pirate cove": {
+  "rooms": [
+   "pier",
+   "ship's galley"
+  ],
+  "curios": [
+   "pirate's sea chest",
+   "parrot who knows a secret",
+   "chained to an anchor"
+  ]
+ },
+ "The raiders' oasis": {
+  "rooms": [
+   "oasis pool"
+  ],
+  "curios": [
+   "sleeping guard",
+   "loaded camel or mule",
+   "rolled in a carpet"
+  ]
+ },
+ "The outlaw ruins": {
+  "rooms": [
+   "pawn shop"
+  ],
+  "curios": [
+   "deserter",
+   "clocks",
+   "stolen paintings"
+  ]
+ },
+ "The thieves' quarter": {
+  "rooms": [
+   "thieves' den",
+   "back alley",
+   "slum"
+  ],
+  "curios": [
+   "pickpocket",
+   "locked safe"
+  ]
+ },
+ "The outlaw fort": {
+  "rooms": [],
+  "curios": [
+   "overturned wagon",
+   "gang boss",
+   "weapon rack",
+   "tied to a wagon wheel"
+  ]
+ },
+ "The robbed crypt": {
+  "rooms": [],
+  "curios": [
+   "grave robber",
+   "trapped chest",
+   "in a sack to the neck"
+  ]
+ },
+ "The sky pirates' port": {
+  "rooms": [
+   "airship or cloud dock",
+   "airship deck"
+  ],
+  "curios": [
+   "mutineer",
+   "cannon to turn round"
+  ]
+ }
+}

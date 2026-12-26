@@ -1,0 +1,460 @@
+{
+ "location": "The desert inn",
+ "enemy": "Vampires",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Buried caravan road",
+   "concept": "High moonlit dunes with a line of stone road markers and the wheels of a buried wagon sticking out of the sand.",
+   "ground": "Firm rippled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead palm pond",
+   "concept": "A dried-up pond in the desert, ringed by grey dead palms and broken mud huts.",
+   "ground": "Flat cracked mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Desert inn gate",
+   "concept": "A high mud-brick wall with a huge arched gateway, and small windows that are all bricked up.",
+   "ground": "Trampled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Caravan courtyard",
+   "concept": "A square courtyard with two floors of pointed arches around it and coloured lamps between the pillars.",
+   "ground": "Sandy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Camel stable",
+   "concept": "A long low stable with thick round arches, hay in stone feeding troughs and bright saddles on the walls.",
+   "ground": "Straw and packed earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lost luggage room",
+   "concept": "A storeroom piled to the roof with the trunks, bundles and saddlebags of guests who never left.",
+   "ground": "Bare clay tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Desert taproom",
+   "concept": "A low, smoky taproom with brass lamps, patterned cushions around small tables and a long tiled bar.",
+   "ground": "Worn red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tavern"
+  },
+  {
+   "name": "Steam bath",
+   "concept": "A blue-tiled bath hall under a dome with star-shaped holes, with warm mist over a round pool.",
+   "ground": "Wet blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inn bedroom floor",
+   "concept": "A long upstairs corridor with a row of small wooden doors, each with its big bolt on the outside.",
+   "ground": "A long striped carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "inn bedroom floor"
+  },
+  {
+   "name": "Inn roof",
+   "concept": "A flat roof with striped awnings, rows of drying sheets and a view over endless dunes.",
+   "ground": "Smooth white plaster",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sand cellar",
+   "concept": "A vast cellar of thick carved pillars, half filled with sand, with dozens of coffin lids sticking out of it.",
+   "ground": "Flat raked sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Golden coffin hall",
+   "concept": "A tall domed hall of dark blue tiles, with a golden coffin under a tent of red silk.",
+   "ground": "Rich patterned carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Cracked coin jar",
+   "concept": "A clay jar as tall as a person, with a crack down its side and gold coins shining through it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes it with one blow",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots at the crack, and the jar falls apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Lost luggage room",
+    "Dead palm pond"
+   ],
+   "after": "Only the bottom of the jar stands there, among a heap of broken pieces."
+  },
+  {
+   "name": "Bad-tempered camel",
+   "concept": "A kneeling camel with a small locked box tied to its saddle, showing its yellow teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its neck until it lets the box be untied",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jumps onto its back and pulls the box free",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Camel stable",
+    "Desert inn gate"
+   ],
+   "after": "It kneels there chewing with its nose in the air, and the box is gone from its saddle."
+  },
+  {
+   "name": "Last caravan guard",
+   "concept": "A catfolk man in a guard's blue coat, sitting on a bale and looking sadly at his broken curved sword.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "joins the two halves of his sword again",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "hires him and gives him a new sword",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Buried caravan road",
+    "Caravan courtyard"
+   ],
+   "after": "He sits up on the bale with a wide smile, holding up a whole and shining sword."
+  },
+  {
+   "name": "Sleeping bandit",
+   "concept": "A big orc in bandit leathers, snoring with his head and arms on a camel saddle that stands on a wooden rack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties him to the saddle before he wakes",
+     "Walk"
+    ],
+    [
+     "Leadership",
+     "barks orders like his chief, and half asleep he obeys and is tied up",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Camel stable",
+    "Inn roof"
+   ],
+   "after": "He lies belly down over the saddle, awake and grumpy, his wrists and ankles roped to the rack.",
+   "classic": "bandit asleep; tied over a saddle or barrel"
+  },
+  {
+   "name": "Lightning glass",
+   "concept": "A branching tree of clear glass, as high as a person, standing in the sand where lightning has struck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the glass branches off with a small hammer",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws the branches off and rolls them in cloth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Buried caravan road",
+    "Dead palm pond"
+   ],
+   "after": "Only a short glass stump is left in the sand."
+  },
+  {
+   "name": "Pile of carpets",
+   "concept": "A pile of folded carpets in red, blue and gold, as high as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the moth holes and ties the best ones up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the patterns and picks out the costly ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lost luggage room",
+    "Inn bedroom floor"
+   ],
+   "after": "Only two worn, moth-eaten carpets are left on the floor."
+  },
+  {
+   "name": "Cobra in a basket",
+   "concept": "A black cobra rising out of a round basket, with a golden ring set with jewels around its neck.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "plays the flute until it sways and the ring can be lifted off",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "holds it behind the head and takes the ring off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Desert taproom",
+    "Caravan courtyard",
+    "Steam bath"
+   ],
+   "after": "It looks out over the edge of the basket with sleepy eyes, and the golden ring is gone."
+  },
+  {
+   "name": "Potted date palm",
+   "concept": "A small palm in a big painted pot, heavy with ripe golden dates.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the ripe dates and shares them with everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "knows that dates bring back strength, and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Steam bath",
+    "Caravan courtyard"
+   ],
+   "after": "The palm has no dates left, and a heap of date stones lies in the pot."
+  },
+  {
+   "name": "Mortar of hot pepper",
+   "concept": "A stone mortar as high as a person's waist, full of dried red peppers, with little cloth bags beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "grinds the hottest peppers into bags to throw at eyes and noses",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes the pepper with fire powder and fills the bags",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Desert taproom",
+    "Inn roof"
+   ],
+   "after": "The mortar is empty and dusted with red, and the bags are gone."
+  },
+  {
+   "name": "Poisoned wine",
+   "concept": "A small round table with a jug and six cups of wine, thin green smoke curling up from them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "smells the poison and pours it all away",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "tests the wine with a drop, finds the poison and pours it away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Desert taproom",
+    "Inn bedroom floor"
+   ],
+   "after": "The jug and all six cups are turned upside down on the table, and the smoke is gone.",
+   "classic": "poisoned wine"
+  },
+  {
+   "name": "Innkeeper with a gong",
+   "concept": "A smiling innkeeper with red eyes and fangs, lifting a stick to call the vampires to dinner with a big gong.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "books his best rooms and pays for a week",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to put the stick down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Desert inn gate",
+    "Desert taproom"
+   ],
+   "after": "He bows low beside the silent gong, and the stick lies on the ground."
+  },
+  {
+   "name": "Spiked bed",
+   "concept": "A narrow bed with clean white pillows and a heavy wooden roof on four screws, with iron spikes under it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "jams the screws with two thick beams",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends the screws, and props the roof up with beams",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Inn bedroom floor",
+    "Lost luggage room"
+   ],
+   "after": "Two thick beams hold the spiked roof up, and it can no longer come down."
+  },
+  {
+   "name": "Gate full of sand",
+   "concept": "A stone gateway filled almost to the top with a steep drift of sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs a way through with a shovel",
+     "Work"
+    ],
+    [
+     "Magic",
+     "blows the sand out with a whirlwind",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Desert inn gate",
+    "Buried caravan road",
+    "Dead palm pond"
+   ],
+   "after": "The gateway is free, with only a low heap of sand on each side."
+  }
+ ]
+}

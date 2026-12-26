@@ -1,0 +1,108 @@
+{
+ "Skull island": {
+  "rooms": [
+   "beach"
+  ],
+  "curios": [
+   "giant spider",
+   "person in a cooking pot",
+   "pirate left behind",
+   "wrapped in vines"
+  ]
+ },
+ "The waterfall cliffs": {
+  "rooms": [
+   "cave behind a waterfall",
+   "gorge with a rope bridge behind"
+  ],
+  "curios": [
+   "treasure chest",
+   "fallen tree",
+   "rival adventurer"
+  ]
+ },
+ "The blue grotto": {
+  "rooms": [
+   "underground lake"
+  ],
+  "curios": [
+   "siren singing",
+   "coral",
+   "smuggler"
+  ]
+ },
+ "The great warship": {
+  "rooms": [
+   "ship's deck",
+   "gun deck",
+   "crow's nest or rigging"
+  ],
+  "curios": [
+   "gunpowder barrel with a burning fuse",
+   "mutineer"
+  ]
+ },
+ "Treasure island": {
+  "rooms": [
+   "desert island with one palm"
+  ],
+  "curios": [
+   "buried treasure",
+   "treasure map",
+   "pirate",
+   "buried in sand to the neck"
+  ]
+ },
+ "The jungle temple": {
+  "rooms": [
+   "overgrown temple",
+   "door shaped like a monster's mouth"
+  ],
+  "curios": [
+   "pit under leaves",
+   "golden idol on a stone",
+   "poison dart statue"
+  ]
+ },
+ "The boat town": {
+  "rooms": [
+   "boat market",
+   "map maker's shop"
+  ],
+  "curios": [
+   "rum barrels",
+   "caged songbird",
+   "in a barrel with the head out"
+  ]
+ },
+ "The prince's palace": {
+  "rooms": [
+   "treasury",
+   "fountain court"
+  ],
+  "curios": [
+   "prince in disguise",
+   "carpets",
+   "rolled in a carpet"
+  ]
+ },
+ "The sea god's temple": {
+  "rooms": [],
+  "curios": [
+   "magic trident",
+   "offering bowl",
+   "ship wrecker",
+   "chained to an anchor"
+  ]
+ },
+ "The turtle island": {
+  "rooms": [
+   "back of a giant beast",
+   "star field"
+  ],
+  "curios": [
+   "giant shell",
+   "magic compass"
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "The haunted manor": {
+  "rooms": [
+   "dusty attic",
+   "portrait gallery"
+  ],
+  "curios": [
+   "haunted painting",
+   "music box",
+   "spirit board"
+  ]
+ },
+ "The lost camp": {
+  "rooms": [
+   "abandoned camp",
+   "glacier crevasse"
+  ],
+  "curios": [
+   "lost travelling trunk",
+   "campfire",
+   "rope from shoulders to knees"
+  ]
+ },
+ "The flooded mine": {
+  "rooms": [
+   "flooded hall",
+   "collapsed tunnel"
+  ],
+  "curios": [
+   "cave-in with a hand cart",
+   "person in a pit or well"
+  ]
+ },
+ "The ghost ship": {
+  "rooms": [
+   "captain's cabin",
+   "hammock deck"
+  ],
+  "curios": [
+   "treasure map",
+   "bell that drives off the dead",
+   "tied to a mast"
+  ]
+ },
+ "The ghost town": {
+  "rooms": [
+   "inn bedroom floor"
+  ],
+  "curios": [
+   "skeleton holding something",
+   "gambler in debt",
+   "bounty hunter"
+  ]
+ },
+ "The plague city": {
+  "rooms": [
+   "town gate"
+  ],
+  "curios": [
+   "plague cart",
+   "travelling doctor's wagon",
+   "tied up in a wheelbarrow"
+  ]
+ },
+ "The misty village": {
+  "rooms": [],
+  "curios": [
+   "weeping ghost",
+   "crooked fortune teller",
+   "fresh bread",
+   "in a basket with the lid tied"
+  ]
+ },
+ "The haunted castle": {
+  "rooms": [
+   "table set for a feast",
+   "servants' hall",
+   "hall with a great chandelier"
+  ],
+  "curios": [
+   "haunted suit of armour",
+   "dead king on his throne"
+  ]
+ },
+ "The empty abbey": {
+  "rooms": [
+   "castle chapel"
+  ],
+  "curios": [
+   "kind ghost nurse",
+   "sack of holy salt",
+   "fake priest",
+   "hood over the head"
+  ]
+ },
+ "The land of the dead": {
+  "rooms": [
+   "gate of heaven"
+  ],
+  "curios": [
+   "angry ghost",
+   "banshee",
+   "ghost slime",
+   "soul in a jar"
+  ]
+ }
+}

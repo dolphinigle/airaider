@@ -1,0 +1,106 @@
+{
+ "The witch woods": {
+  "rooms": [
+   "witch's hut"
+  ],
+  "curios": [
+   "witch",
+   "prisoner about to be burned",
+   "witch's curse on a pole",
+   "tied to a post"
+  ]
+ },
+ "The road of shrines": {
+  "rooms": [
+   "roadside shrine"
+  ],
+  "curios": [
+   "prisoner in a cage",
+   "wandering monk"
+  ]
+ },
+ "The dungeons": {
+  "rooms": [
+   "torture chamber (tools and chains with nobody in it)",
+   "prison cells"
+  ],
+  "curios": [
+   "executioner who quit",
+   "shackled hand and foot"
+  ]
+ },
+ "The prison island": {
+  "rooms": [
+   "guardroom",
+   "ferry landing"
+  ],
+  "curios": [
+   "corrupt guard",
+   "escaped convict",
+   "ball and chain"
+  ]
+ },
+ "The crusade camp": {
+  "rooms": [],
+  "curios": [
+   "priest who blesses weapons",
+   "books",
+   "war banner",
+   "hood over the head"
+  ]
+ },
+ "The burned wizards' college": {
+  "rooms": [
+   "wizards' lecture hall",
+   "wizards' duelling hall",
+   "room of the four elements"
+  ],
+  "curios": [
+   "failed wizard",
+   "magic wand"
+  ]
+ },
+ "The town on trial": {
+  "rooms": [
+   "courtroom",
+   "square with stocks"
+  ],
+  "curios": [
+   "person in the stocks",
+   "corrupt judge"
+  ]
+ },
+ "The witch hunters' fort": {
+  "rooms": [
+   "vault of magic things"
+  ],
+  "curios": [
+   "silver weapons",
+   "bounty hunter",
+   "guard dog",
+   "cage"
+  ]
+ },
+ "The white cathedral": {
+  "rooms": [
+   "church"
+  ],
+  "curios": [
+   "holy water font",
+   "donation box",
+   "traitor",
+   "pillory"
+  ]
+ },
+ "The hall of sins": {
+  "rooms": [
+   "hall of doors",
+   "scriptorium"
+  ],
+  "curios": [
+   "clerk with too many forms",
+   "priest who lost the faith",
+   "hollow book"
+  ]
+ }
+}

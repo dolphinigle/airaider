@@ -1,0 +1,101 @@
+{
+ "The burning forest": {
+  "rooms": [
+   "burned forest"
+  ],
+  "curios": [
+   "wall of fire",
+   "arsonist",
+   "phoenix"
+  ]
+ },
+ "The volcano": {
+  "rooms": [
+   "volcano crater",
+   "lava river"
+  ],
+  "curios": [
+   "lava stone",
+   "monster hunter",
+   "chained to a boulder"
+  ]
+ },
+ "The lava caves": {
+  "rooms": [
+   "hall of pillars"
+  ],
+  "curios": [
+   "black obelisk",
+   "ore vein in a rock",
+   "stone block to push"
+  ]
+ },
+ "The boiling lake": {
+  "rooms": [
+   "geysers"
+  ],
+  "curios": [
+   "sulphur crystals",
+   "person chained to a rock",
+   "bubbling tar barrel"
+  ]
+ },
+ "The ash waste": {
+  "rooms": [],
+  "curios": [
+   "rebel leader",
+   "cruel jailer",
+   "tools",
+   "shackled hand and foot"
+  ]
+ },
+ "The cursed city": {
+  "rooms": [],
+  "curios": [
+   "cursed coins",
+   "looter",
+   "cursed throne",
+   "tied to a post"
+  ]
+ },
+ "The possessed town": {
+  "rooms": [],
+  "curios": [
+   "possessed person",
+   "poltergeist's furniture",
+   "exploding rune",
+   "in a sack to the neck"
+  ]
+ },
+ "The black iron keep": {
+  "rooms": [],
+  "curios": [
+   "chained gate",
+   "prisoner in a cage",
+   "torturer off duty",
+   "field forge with an anvil",
+   "ball and chain"
+  ]
+ },
+ "The summoning temple": {
+  "rooms": [
+   "summoning circle",
+   "portal chamber"
+  ],
+  "curios": [
+   "warlock",
+   "magic barrier"
+  ]
+ },
+ "The Abyss": {
+  "rooms": [
+   "floating rocks",
+   "bottomless chasm"
+  ],
+  "curios": [
+   "demon horn",
+   "talking skull",
+   "nightmare black horse"
+  ]
+ }
+}

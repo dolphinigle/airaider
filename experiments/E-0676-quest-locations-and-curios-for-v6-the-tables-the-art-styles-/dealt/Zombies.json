@@ -1,0 +1,109 @@
+{
+ "The scarecrow fields": {
+  "rooms": [
+   "cornfield",
+   "pumpkin patch"
+  ],
+  "curios": [
+   "scarecrow that moves",
+   "jack-o'-lantern",
+   "crow that screams"
+  ]
+ },
+ "The snowed-in inn": {
+  "rooms": [
+   "tavern",
+   "inn bedroom floor"
+  ],
+  "curios": [
+   "campfire",
+   "armchair by a stove",
+   "last survivor behind a barricade"
+  ]
+ },
+ "The cold morgue": {
+  "rooms": [
+   "morgue",
+   "coffin maker's shop"
+  ],
+  "curios": [
+   "stranger who lost all memory",
+   "gravedigger",
+   "wrapped in bandages like a mummy"
+  ]
+ },
+ "The witch's swamp": {
+  "rooms": [
+   "witch's hut"
+  ],
+  "curios": [
+   "hand from the grave",
+   "witch's ingredient jars",
+   "magic cauldron",
+   "witch"
+  ]
+ },
+ "The plague pits": {
+  "rooms": [
+   "bone pit"
+  ],
+  "curios": [
+   "plague cart",
+   "sack of holy salt",
+   "tied up in a wheelbarrow"
+  ]
+ },
+ "The dead village": {
+  "rooms": [
+   "farmyard"
+  ],
+  "curios": [
+   "foul well",
+   "overturned wagon",
+   "looter",
+   "locked in own chest or cupboard"
+  ]
+ },
+ "The old hospital": {
+  "rooms": [
+   "hospital ward"
+  ],
+  "curios": [
+   "medicine chest",
+   "jar of leeches",
+   "quack doctor",
+   "straitjacket"
+  ]
+ },
+ "The necromancer's tower": {
+  "rooms": [
+   "necromancer's workshop",
+   "graveyard"
+  ],
+  "curios": [
+   "talking skull",
+   "necromancer's helper"
+  ]
+ },
+ "The boarded-up church": {
+  "rooms": [
+   "church",
+   "bell tower"
+  ],
+  "curios": [
+   "priest who lost the faith",
+   "bell that drives off the dead",
+   "hood over the head"
+  ]
+ },
+ "The endless street": {
+  "rooms": [
+   "butcher's"
+  ],
+  "curios": [
+   "hungry ghoul at a meal",
+   "black cat",
+   "notice board with wanted posters"
+  ]
+ }
+}

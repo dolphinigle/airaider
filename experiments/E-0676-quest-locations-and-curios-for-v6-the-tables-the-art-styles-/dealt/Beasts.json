@@ -1,0 +1,105 @@
+{
+ "The hunting woods": {
+  "rooms": [
+   "hunter's lodge"
+  ],
+  "curios": [
+   "bear trap",
+   "forest ranger",
+   "big-game hunter",
+   "tied to a post"
+  ]
+ },
+ "The giant bird's nest": {
+  "rooms": [
+   "giant bird's nest"
+  ],
+  "curios": [
+   "feather of a giant bird",
+   "lost explorer"
+  ]
+ },
+ "The wolf den": {
+  "rooms": [
+   "beast's den",
+   "bat cave"
+  ],
+  "curios": [
+   "howling wolf",
+   "beast pelt",
+   "dead adventurer's pack"
+  ]
+ },
+ "The river banks": {
+  "rooms": [
+   "beaver dam",
+   "river ford"
+  ],
+  "curios": [
+   "fish catch",
+   "giant frog"
+  ]
+ },
+ "The canyon lands": {
+  "rooms": [
+   "canyon"
+  ],
+  "curios": [
+   "giant scorpion",
+   "false guide",
+   "chained to a boulder"
+  ]
+ },
+ "The rat cellars": {
+  "rooms": [],
+  "curios": [
+   "rats",
+   "cheese wheel",
+   "escaped convict",
+   "locked in own chest or cupboard"
+  ]
+ },
+ "The farmstead": {
+  "rooms": [
+   "farmyard",
+   "barn"
+  ],
+  "curios": [
+   "sheep",
+   "chicken coop",
+   "farmhand who dreams of glory"
+  ]
+ },
+ "The king's zoo": {
+  "rooms": [
+   "menagerie with cages",
+   "aviary"
+  ],
+  "curios": [
+   "chained beast",
+   "monster feeder",
+   "cage"
+  ]
+ },
+ "The bear temple": {
+  "rooms": [
+   "overgrown temple"
+  ],
+  "curios": [
+   "huge sleeping beast in the way",
+   "beehive",
+   "beast master"
+  ]
+ },
+ "The lost world": {
+  "rooms": [
+   "fossil cave"
+  ],
+  "curios": [
+   "giant tooth",
+   "amber with something inside",
+   "person up a tree",
+   "wrapped in vines"
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "The night market": {
+  "rooms": [
+   "fortune teller's tent",
+   "potion shop"
+  ],
+  "curios": [
+   "crooked fortune teller",
+   "merchant's cart",
+   "pickpocket"
+  ]
+ },
+ "The caravan pass": {
+  "rooms": [
+   "caravan camp"
+  ],
+  "curios": [
+   "tea chests",
+   "toll keeper",
+   "furs",
+   "rolled in a carpet"
+  ]
+ },
+ "The cave of wonders": {
+  "rooms": [],
+  "curios": [
+   "gem cluster",
+   "puzzle box",
+   "bottomless bag",
+   "treasure hunter"
+  ]
+ },
+ "The spice harbour": {
+  "rooms": [
+   "harbour"
+  ],
+  "curios": [
+   "spice sacks",
+   "coffee sacks",
+   "oil jars",
+   "in a basket with the lid tied"
+  ]
+ },
+ "The genie's palace": {
+  "rooms": [
+   "treasury"
+  ],
+  "curios": [
+   "genie's lamp",
+   "magic carpet",
+   "evil royal adviser"
+  ]
+ },
+ "The ruined baths": {
+  "rooms": [
+   "bathhouse"
+  ],
+  "curios": [
+   "carpets",
+   "snake in a basket",
+   "assassin",
+   "rope from shoulders to knees"
+  ]
+ },
+ "The dyers' town": {
+  "rooms": [
+   "laundry",
+   "tailor's shop"
+  ],
+  "curios": [
+   "dyes",
+   "fine dresses",
+   "wrapped in own curtain or flag"
+  ]
+ },
+ "The auction house": {
+  "rooms": [
+   "auction room"
+  ],
+  "curios": [
+   "picture that hides something",
+   "auctioneer",
+   "monkey's paw"
+  ]
+ },
+ "The great sphinx": {
+  "rooms": [],
+  "curios": [
+   "sphinx with a riddle",
+   "talking cat",
+   "statue with gem eyes",
+   "buried in sand to the neck"
+  ]
+ },
+ "The mirror bazaar": {
+  "rooms": [
+   "hall of mirrors"
+  ],
+  "curios": [
+   "magic mirror",
+   "person in a crystal ball or mirror",
+   "blackmailer",
+   "perfumes"
+  ]
+ }
+}
