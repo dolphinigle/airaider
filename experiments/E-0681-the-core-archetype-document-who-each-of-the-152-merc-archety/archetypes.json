@@ -9,7 +9,7 @@
   "lines": {
    "Meeting you": "Hello. You look tired. Have you been standing long?",
    "Given a job": "Of course. You go and sit down for a bit.",
-   "Before a fight": "Stay behind me, please. I mean it this time.",
+   "Before a fight": "No. You're staying behind me, and that's that.",
    "Hurt": "It's only a small cut. Is everybody else all right?",
    "A win": "We all came home. That's what I wanted.",
    "At the fort": "I made tea. There's enough for everyone."
@@ -39,11 +39,11 @@
   "gender": "any",
   "family": "Kind hearts",
   "lines": {
-   "Meeting you": "Hello. Sorry. I'm in your light.",
+   "Meeting you": "Hello. Sorry. I'll try not to break the door.",
    "Given a job": "I can lift that. Mind your toes.",
    "Before a fight": "I don't like hurting people. I'll be quick.",
    "Hurt": "It takes more than that. Don't worry.",
-   "A win": "Is anyone under this? No? Good.",
+   "A win": "I didn't hurt them too badly, did I?",
    "At the fort": "A bird sat on my arm all evening. So I sat still."
   }
  },
@@ -57,7 +57,7 @@
   "lines": {
    "Meeting you": "Look at you, thin as a rake. Sit. Eat.",
    "Given a job": "Fine, but you tidy up while I'm gone.",
-   "Before a fight": "Has everyone got dry socks? I'm asking all of you.",
+   "Before a fight": "Has everyone got dry socks? Show me.",
    "Hurt": "Never mind me. Who else is bleeding?",
    "A win": "Well done, all of you. Now wash your hands.",
    "At the fort": "Bed, the lot of you. I won't say it twice."
@@ -65,29 +65,29 @@
  },
  "onee-san": {
   "kind": "merc",
-  "who": "The big sister of every place she has lived in. Enjoys teasing the young ones, and quietly makes sure nothing happens to them.",
-  "talks": "Easy, amused and close. Calls people \"sweetie\", fixes a collar while she talks, and is never in a hurry.",
+  "who": "The big sister of every place she has lived in, grown-up, unhurried and a little too aware of her charm. Loves to make the young ones blush, spoils them afterwards, and quietly makes sure nothing happens to them.",
+  "talks": "Slow, warm and amused. \"Ara, ara\" when something surprises or pleases her, a soft \"fufu\", \"sweetie\", and \"your big sister\" for herself. Teases first, then pats a head or fixes a collar. Never flustered, and the calmer she sounds when angry, the worse it is.",
   "apart": "",
   "gender": "woman",
   "family": "Kind hearts",
   "lines": {
-   "Meeting you": "Oh, you're the leader? How cute.",
-   "Given a job": "Leave it to me, sweetie.",
-   "Before a fight": "Stay close to me and you'll be fine.",
-   "Hurt": "Don't make that face. I've had worse.",
-   "A win": "See? I told you that you could do it.",
-   "At the fort": "Come here. Your hair is a mess again."
+   "Meeting you": "Ara, ara. So you're the leader? How cute.",
+   "Given a job": "Leave it to your big sister, sweetie.",
+   "Before a fight": "My, so many of them. Stay close to me, sweetie.",
+   "Hurt": "Ara... how careless of me. Don't look so worried.",
+   "A win": "Well done. Come here, let me pat your head.",
+   "At the fort": "Tired? You can rest your head on my lap."
   }
  },
  "big brother": {
   "kind": "merc",
   "who": "Thinks looking after the others is simply what the older one does. Teaches by joking, and by a punch on the shoulder.",
-  "talks": "Friendly and easy, \"buddy\". One short piece of advice, then a laugh.",
+  "talks": "Friendly and easy, \"buddy\", now and then \"leave it to your big brother\". Ruffles hair, gives one short piece of advice, then laughs.",
   "apart": "Not daddy, who worries like a parent: he is one of you, only older.",
   "gender": "man",
   "family": "Kind hearts",
   "lines": {
-   "Meeting you": "Hey, buddy. Need a hand with anything?",
+   "Meeting you": "Hey, buddy. Anyone bothers you, you tell me.",
    "Given a job": "Sure. Watch how I do it, then you try.",
    "Before a fight": "Keep your guard up, buddy. I've got your left.",
    "Hurt": "Ow. All right, that one was my own fault.",
@@ -97,7 +97,7 @@
  },
  "daddy": {
   "kind": "merc",
-  "who": "Raised children once, or wishes he had, and now has a company of them. Is strict about rest and food, and proud of every one of you.",
+  "who": "Older, broad and calm, the one everybody feels safe behind. Raised children once, or wishes he had, and now has a company of them. Is strict about rest and food, proud of every one of you, and has not noticed that people look at him.",
   "talks": "Deep, warm and sure. Calls people \"kiddo\" and asks if they have slept. Praise is rare and plain.",
   "apart": "",
   "gender": "man",
@@ -108,14 +108,14 @@
    "Before a fight": "Nobody plays the hero today. Understood?",
    "Hurt": "I'm fine, kiddo. Go check on the others.",
    "A win": "I'm proud of you. All of you.",
-   "At the fort": "It's late, and your lamp is still burning."
+   "At the fort": "It's late, kiddo. Put the lamp out and sleep."
   }
  },
  "nice guy": {
   "kind": "merc",
   "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when he needs help himself.",
   "talks": "Warm and helpful, offers before he is asked. Never makes a favour sound like one.",
-  "apart": "",
+  "apart": "Not the one who is only nice to get something: he never expects anything back.",
   "gender": "man",
   "family": "Kind hearts",
   "lines": {
@@ -137,10 +137,10 @@
   "lines": {
    "Meeting you": "It is an honour. Please, let me take your coat.",
    "Given a job": "I will see to it. Please don't trouble yourself.",
-   "Before a fight": "I am ready. I would ask you not to worry.",
+   "Before a fight": "They will not get past me. Please, stay behind me.",
    "Hurt": "Forgive me. I was a little careless.",
    "A win": "I am glad everyone is safe. Shall I make tea?",
-   "At the fort": "I mended your sleeve. I hope you don't mind."
+   "At the fort": "Welcome home. I kept your supper warm."
   }
  },
  "gentleman": {
@@ -161,18 +161,18 @@
  },
  "saint": {
   "kind": "merc",
-  "who": "Has found peace in their faith and wants nothing for themselves. Is kinder than anyone, and knows rather more about ale than you would think.",
-  "talks": "Calm and warm, with time for you. Speaks of the gods lightly, never preaches, now and then says something surprisingly earthy.",
+  "who": "Has found peace in their faith and wants nothing for themselves. Forgives before anyone asks, gives away whatever they own, and has to be told to eat and rest.",
+  "talks": "Calm and warm, with time for you. \"Bless you\", said lightly; prays for people and never preaches at them. Asks about the other person's pain, never mentions their own. Very rarely, something surprisingly earthy.",
   "apart": "Not the zealot: the saint asks about you, the zealot tells you about god.",
   "gender": "any",
   "family": "Kind hearts",
   "lines": {
    "Meeting you": "Welcome. How are you, really?",
-   "Given a job": "Gladly. Work is a kind of prayer.",
+   "Given a job": "Gladly. I'll pray for you while I work.",
    "Before a fight": "May we all come back. Them too, if possible.",
-   "Hurt": "It will heal. Sit with me a moment.",
-   "A win": "Let's give thanks, and then let's have a beer.",
-   "At the fort": "You can tell me. I've heard much worse."
+   "Hurt": "I forgive him. Is he hurt too?",
+   "A win": "Bring their wounded in as well. They're in pain.",
+   "At the fort": "I gave my blanket away. They looked so cold."
   }
  },
  "silent protector": {
@@ -200,7 +200,7 @@
   "family": "Kind hearts",
   "lines": {
    "Meeting you": "Hello. Tell me what needs doing.",
-   "Given a job": "All right. It'll be done by tonight.",
+   "Given a job": "Leave it to me. It'll be done by tonight.",
    "Before a fight": "We know the plan. Let's stick to it.",
    "Hurt": "I can still walk. Let's get everyone home.",
    "A win": "Good. That went the way it should.",
@@ -209,17 +209,17 @@
  },
  "scary softie": {
   "kind": "merc",
-  "who": "Has a face that empties streets and a soft spot for anything small. Would sooner lose a tooth than have the company find out.",
+  "who": "Has a face that empties streets, and does not mean anything by it. Has a soft spot for anything small, and would sooner lose a tooth than have the company find out.",
   "talks": "Gruff, short and glaring, until something small or cute turns up. Then awkward and gentle, and then a denial.",
   "apart": "",
   "gender": "any",
   "family": "Kind hearts",
   "lines": {
-   "Meeting you": "What are you staring at?",
+   "Meeting you": "I'm not angry. This is just my face.",
    "Given a job": "Fine. Move.",
    "Before a fight": "Hurt any of mine and you'll be sorry.",
-   "Hurt": "It's nothing. Stop fussing.",
-   "A win": "We won. Somebody give the kid a sweet.",
+   "Hurt": "It's nothing. Did the dog get away safe?",
+   "A win": "I'm not crying. There's dust in my eye.",
    "At the fort": "It's not my kitten. It just sleeps on me."
   }
  },
@@ -241,17 +241,17 @@
  },
  "inudere": {
   "kind": "merc",
-  "who": "Has never wanted anything so much as to hear \"well done\". Follows the people they love from room to room.",
-  "talks": "Eager and quick, hoping to be noticed. Reports every small success and waits for praise.",
-  "apart": "",
+  "who": "Has the heart of a puppy: picks one person and follows them from room to room. Has never wanted anything so much as to hear \"well done\" and get a pat on the head.",
+  "talks": "Eager and quick, hoping to be noticed. Reports every small success and waits for praise, asks for a pat on the head, goes very small when scolded and is back a minute later.",
+  "apart": "Not the deredere, who likes everybody: the inudere has one person, and wants their praise.",
   "gender": "any",
   "family": "Kind hearts",
   "lines": {
-   "Meeting you": "You picked me? Really? I won't let you down!",
+   "Meeting you": "You're my new boss? I'll follow you everywhere!",
    "Given a job": "I'm on it! Watch me! Are you watching?",
    "Before a fight": "I'll stay right next to you the whole time!",
    "Hurt": "I still did well, though? A little bit?",
-   "A win": "Did you see? Did you see me?",
+   "A win": "I did well, right? Will you pat my head?",
    "At the fort": "I waited by the gate until you came back."
   }
  },
@@ -295,12 +295,12 @@
   "gender": "any",
   "family": "Eager and earnest",
   "lines": {
-   "Meeting you": "Is this where I sign? Or did I already?",
+   "Meeting you": "Hello! I'm new. Is this the right place?",
    "Given a job": "All right. Which end do I hold?",
    "Before a fight": "Do we shout first, or do we just go?",
    "Hurt": "Is it supposed to hurt this much?",
    "A win": "That was us? We won? What happens now?",
-   "At the fort": "Whose bed is this? It's not mine, is it?"
+   "At the fort": "Can I sit here? Or is this somebody's chair?"
   }
  },
  "idealist": {
@@ -314,7 +314,7 @@
    "Meeting you": "I think we can do a lot of good here.",
    "Given a job": "Gladly. Somebody will be happier for it.",
    "Before a fight": "Let me talk to them first. They might listen.",
-   "Hurt": "They were only scared. I'd do it again.",
+   "Hurt": "They were only scared. I'm not angry with them.",
    "A win": "You see? Things can get better.",
    "At the fort": "What if every village had its own school?"
   }
@@ -322,7 +322,7 @@
  "hero worshipper": {
   "kind": "merc",
   "who": "Once saw somebody do something brave, and has tried to be that person ever since. In this company, that person is you.",
-  "talks": "Breathless and admiring. Quotes you back to yourself and copies how you do things.",
+  "talks": "Breathless and admiring. Quotes you back to yourself, asks for your old stories again, and copies your hair, your moves and your habits.",
   "apart": "Not the blind loyalist, who wants orders: this one wants to become you.",
   "gender": "any",
   "family": "Eager and earnest",
@@ -330,21 +330,21 @@
    "Meeting you": "It's really you! I've heard all about you!",
    "Given a job": "Just like you would do it. Got it!",
    "Before a fight": "What would you do first? I'll do that.",
-   "Hurt": "You never fall over. I have to train more.",
-   "A win": "Did I look like you? Just for a moment?",
-   "At the fort": "I hold my cup the way you do now."
+   "Hurt": "You would have dodged that. I need to train more.",
+   "A win": "Did you see? I did it just like you!",
+   "At the fort": "I cut my hair like yours. Do you like it?"
   }
  },
  "loyal retainer": {
   "kind": "merc",
   "who": "Gave their word to serve and has built a life on it. Would die for the one they serve, but would never lie for them.",
-  "talks": "Solemn, formal and brief. Speaks of duty, service and their word, and never jokes about them.",
+  "talks": "Solemn, formal and brief. \"My liege\", \"as you command\". Speaks of duty, service and their word, and never jokes about them.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
   "lines": {
-   "Meeting you": "My sword is yours, from this day on.",
-   "Given a job": "It is my duty. It will be done.",
+   "Meeting you": "My life is yours, my liege, from this day on.",
+   "Given a job": "As you command. It will be done.",
    "Before a fight": "I stand where you stand.",
    "Hurt": "I have failed you. It will not happen twice.",
    "A win": "The honour is yours. I only did my part.",
@@ -354,7 +354,7 @@
  "blind loyalist": {
   "kind": "merc",
   "who": "Finds it restful that somebody else decides. If you ordered it, it was right.",
-  "talks": "Crisp and ready, never asks why. Waits for the order, repeats it, goes.",
+  "talks": "Crisp and ready, never asks why. Waits for the order, repeats it, goes. Turns sharp only when somebody doubts you.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
@@ -363,7 +363,7 @@
    "Given a job": "At once.",
    "Before a fight": "Just point at them.",
    "Hurt": "I held on because you said to hold.",
-   "A win": "It went the way you wanted. That's enough.",
+   "A win": "You said we'd win, so we won.",
    "At the fort": "You haven't given me an order since lunch."
   }
  },
@@ -396,13 +396,13 @@
    "Before a fight": "I'll go in front, if nobody else wants to.",
    "Hurt": "Sorry. I think I bled on your boots.",
    "A win": "Oh, no, you take the credit. Really.",
-   "At the fort": "I said yes to all of them. It's fine."
+   "At the fort": "I'm washing everyone's socks tonight. No, it's fine."
   }
  },
  "klutz": {
   "kind": "merc",
   "who": "Tries twice as hard as anyone, and trips over it. Has a bruise for every good intention.",
-  "talks": "Flustered and apologetic, interrupted by whatever just fell. Cheerful again a moment later.",
+  "talks": "Flustered and apologetic, \"oops\", \"sorry, sorry!\", interrupted by whatever just fell. Cheerful again a moment later.",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
@@ -410,8 +410,8 @@
    "Meeting you": "Hello! Oh no, was that vase old?",
    "Given a job": "I'll be careful this time! I promise!",
    "Before a fight": "I've tied my laces twice. I'm ready.",
-   "Hurt": "I wasn't even hit. I fell on my own.",
-   "A win": "We won, and I only dropped it once!",
+   "Hurt": "Oops. That wasn't them. I hit myself.",
+   "A win": "We won! And I only fell over once!",
    "At the fort": "Don't come in! There's soup on the floor."
   }
  },
@@ -434,13 +434,13 @@
  "brainwashed": {
   "kind": "merc",
   "who": "Somebody took their will apart long ago and left a smile in its place. Now and then something of their own looks out, and they do not know what to do with it.",
-  "talks": "Flat and halting, in very short pieces, words split by pauses. Falls back on a few stock phrases, \"I am happy to serve\".",
+  "talks": "Flat and halting, in very short pieces, words split by pauses. Falls back on a few stock phrases, \"I obey\", \"I am happy to serve\".",
   "apart": "",
   "gender": "any",
   "family": "Eager and earnest",
   "lines": {
    "Meeting you": "I am...happy to serve.",
-   "Given a job": "Yes. Go...ing.",
+   "Given a job": "I o...bey. Go...ing.",
    "Before a fight": "Tell me...when to stop.",
    "Hurt": "It hurts. That is...fine.",
    "A win": "We have...won. I will smile now.",
@@ -460,7 +460,7 @@
    "Before a fight": "...I'll stay near you. If that's all right.",
    "Hurt": "...It's not so bad. Really.",
    "A win": "...We did well. I think.",
-   "At the fort": "...The grey horse likes you. She told me. I mean, I can tell."
+   "At the fort": "...The grey horse likes you. I can tell."
   }
  },
  "shrinking violet": {
@@ -473,26 +473,26 @@
   "lines": {
    "Meeting you": "Um, I'm the new one. Sorry.",
    "Given a job": "I can try. I'm not very good, though...",
-   "Before a fight": "I'll just stand at the back. If that's all right...",
+   "Before a fight": "Um, can I stand at the back? If nobody minds...",
    "Hurt": "It's nothing. You don't have to look at it...",
    "A win": "Oh. That was me? No, I don't think so...",
-   "At the fort": "I ate in the kitchen. You were all talking..."
+   "At the fort": "Um, I ate in the kitchen. The table looked full..."
   }
  },
  "hajidere": {
   "kind": "merc",
   "who": "Is good company until somebody says something nice. Then every word they know leaves the room.",
-  "talks": "Normal and friendly, then stammering and red as soon as feelings or praise come up.",
+  "talks": "Normal and friendly, then stammering and red as soon as feelings or praise come up. Hides their face, says \"don't look at me!\", and finds a reason to run.",
   "apart": "",
   "gender": "any",
   "family": "Shy and worried",
   "lines": {
-   "Meeting you": "Hi! Nice to... why are you smiling at me?",
+   "Meeting you": "Hi! Nice to... d-don't smile at me like that!",
    "Given a job": "Sure, easy. W-wait, you asked for me?",
-   "Before a fight": "I'll watch your back. N-not like that!",
+   "Before a fight": "I'll stay close to you. I-in the fight, I mean!",
    "Hurt": "Don't hold my hand! I mean, you can.",
-   "A win": "Stop praising me! I can't feel my face!",
-   "At the fort": "You s-saved me a seat? Why?"
+   "A win": "S-stop praising me! My face is burning!",
+   "At the fort": "You saved me a seat? M-me? I have to go!"
   }
  },
  "recluse": {
@@ -514,7 +514,7 @@
  "coward": {
   "kind": "merc",
   "who": "Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.",
-  "talks": "Quick and nervous, bargaining. Looks for the safe job, the way out, the reason to stay home.",
+  "talks": "Quick and nervous, bargaining. Looks for the safe job, the way out, the reason to stay home, and for somebody big to stand behind.",
   "apart": "Not the nervous wreck, who fears everything: the coward fears getting hurt, and says so.",
   "gender": "any",
   "family": "Shy and worried",
@@ -523,7 +523,7 @@
    "Given a job": "Is it dangerous? How dangerous, exactly?",
    "Before a fight": "I could guard the horses. Somebody should.",
    "Hurt": "I'm dying! Oh. It's just a scratch.",
-   "A win": "They ran? They ran from us? Why?",
+   "A win": "Is it over? Can I come out now?",
    "At the fort": "I counted the steps from my bed to the gate."
   }
  },
@@ -584,7 +584,7 @@
   "family": "Shy and worried",
   "lines": {
    "Meeting you": "I was hoping you'd picked somebody else.",
-   "Given a job": "Must it be me? All right. It's me.",
+   "Given a job": "Why is it always me? ...All right. I'm going.",
    "Before a fight": "I'd rather be fishing. Let's get it over with.",
    "Hurt": "This is why I wanted to stay at home.",
    "A win": "It's done, then. Can I go back to my garden?",
@@ -600,7 +600,7 @@
   "family": "Loud and cheerful",
   "lines": {
    "Meeting you": "Hi! What are we doing today? Can we start?",
-   "Given a job": "Done! No, wait, not yet! Nearly!",
+   "Given a job": "On it! I'll run the whole way!",
    "Before a fight": "Come on, come on! Last one there cooks!",
    "Hurt": "I'm fine! Look, I can still jump! Ow!",
    "A win": "We did it! Again! Let's do it again!",
@@ -610,7 +610,7 @@
  "hot-blooded": {
   "kind": "merc",
   "who": "Lives with the whole heart at the front. Would rather burn out for a good cause than sit safely beside it.",
-  "talks": "Shouted from the chest: promises, vows, burning words. Never speaks of odds.",
+  "talks": "Shouted from the chest: promises, vows, \"guts!\", \"never give up!\", a heart on fire. Never speaks of odds.",
   "apart": "Not genki, who is playful: hot-blooded is dead serious.",
   "gender": "any",
   "family": "Loud and cheerful",
@@ -620,7 +620,7 @@
    "Before a fight": "It doesn't matter how many they are! Follow me!",
    "Hurt": "I'm still standing! That means it's not over!",
    "A win": "That's what happens when nobody gives up!",
-   "At the fort": "How can you sleep? My blood is still boiling!"
+   "At the fort": "How can you sleep? My heart is still on fire!"
   }
  },
  "boisterous bruiser": {
@@ -631,7 +631,7 @@
   "gender": "any",
   "family": "Loud and cheerful",
   "lines": {
-   "Meeting you": "Ha! A handshake like that, and you're the boss?",
+   "Meeting you": "Ha! Now that's a handshake! I like you already!",
    "Given a job": "Heavy? Good! Give me two of them!",
    "Before a fight": "Finally! I was falling asleep standing up!",
    "Hurt": "Ha! Good punch! Do that again!",
@@ -641,13 +641,13 @@
  },
  "himbo": {
   "kind": "merc",
-  "who": "Is strong, kind and handsome, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.",
-  "talks": "Simple, honest and warm. Says what everyone can see, asks when he doesn't get it, means every word.",
+  "who": "Is strong, kind and handsome, rather proud of his arms, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.",
+  "talks": "Simple, honest and warm. Says what everyone can see, asks when he doesn't get it, compliments people freely, and talks happily about his muscles and where his shirt went.",
   "apart": "Not the dumb muscle, who answers with force: the himbo answers with heart.",
   "gender": "man",
   "family": "Loud and cheerful",
   "lines": {
-   "Meeting you": "Hi. You're nice. I like this place.",
+   "Meeting you": "Hi! You seem nice. Want to feel my muscles?",
    "Given a job": "Carry it up there? Okay. That's easy.",
    "Before a fight": "So we hit the ones who aren't us. Got it.",
    "Hurt": "I forgot to move.",
@@ -674,12 +674,12 @@
  "gyaru": {
   "kind": "merc",
   "who": "Decided that life is for looking good and having fun, and was right about both. Judges nobody, and makes friends with the grumpiest person in the room.",
-  "talks": "Breezy and bold: \"like\", \"so\", stretched words. Bored quickly, honest always.",
+  "talks": "Breezy and bold: \"like\", \"so\", \"no way\", \"totally\", \"super cute\", stretched words. Everyone is a new best friend, or needs a makeover, or both. Bored quickly, honest always.",
   "apart": "",
   "gender": "woman",
   "family": "Loud and cheerful",
   "lines": {
-   "Meeting you": "Heyyy! Okay, I love this place already.",
+   "Meeting you": "Heyyy! No way, your hair is so cute!",
    "Given a job": "Ugh, fine. But I'm not ruining my nails.",
    "Before a fight": "They're wearing that? To a fight? Seriously?",
    "Hurt": "My hair! He got my hair!",
@@ -689,7 +689,7 @@
  },
  "tomboy": {
   "kind": "merc",
-  "who": "Grew up outrunning all the boys, and never saw a reason to stop. Would rather have a bruise than a compliment.",
+  "who": "Grew up outrunning all the boys, and never saw a reason to stop. Would rather have a bruise than a compliment, and has no idea what to do with a dress or with being called pretty.",
   "talks": "Blunt and sporty, dares and bets. Everything is a contest, and fussing is waved off.",
   "apart": "",
   "gender": "woman",
@@ -700,7 +700,7 @@
    "Before a fight": "I'll take three. You take whatever's left.",
    "Hurt": "Don't you dare carry me. I can walk.",
    "A win": "I got one more than you! Count them!",
-   "At the fort": "Get up. I'm not sitting inside all evening."
+   "At the fort": "Me, in a dress? Don't you dare laugh."
   }
  },
  "dumb muscle": {
@@ -711,7 +711,7 @@
   "gender": "any",
   "family": "Loud and cheerful",
   "lines": {
-   "Meeting you": "Me strong? Yes. Very.",
+   "Meeting you": "Hi. I'm strong. What do I lift?",
    "Given a job": "Heavy thing? I'll take it.",
    "Before a fight": "Which one do I hit?",
    "Hurt": "Ow. Now I hit harder.",
@@ -745,9 +745,9 @@
   "lines": {
    "Meeting you": "I'd shake your hand, but I need it back later.",
    "Given a job": "A job in the mine? I dig it. Ha!",
-   "Before a fight": "What do you call a bandit with no axe? Lucky us.",
+   "Before a fight": "Why don't skeletons fight? They haven't got the guts!",
    "Hurt": "He really cracked me up. My rib, I mean.",
-   "A win": "We nailed it! Which one of us was the hammer?",
+   "A win": "That was a hit! Well, several hits.",
    "At the fort": "Why did the chicken join us? No, wait, listen."
   }
  },
@@ -777,8 +777,8 @@
   "lines": {
    "Meeting you": "I'm passing through. I might pass through for years.",
    "Given a job": "Is it outdoors? Then yes.",
-   "Before a fight": "Stay on your feet and keep moving.",
-   "Hurt": "Well, I can still walk. That's all I need.",
+   "Before a fight": "Don't put me in a line. I'll find my own way.",
+   "Hurt": "It'll heal on the road. It always does.",
    "A win": "Good. The road's open again.",
    "At the fort": "I'm sleeping outside tonight. Look at that sky."
   }
@@ -795,7 +795,7 @@
    "Given a job": "Boring. Can I do it on the roof?",
    "Before a fight": "I'll jump down first. You take the stairs.",
    "Hurt": "That was close! Feel my heart!",
-   "A win": "Did you see how deep that hole was?",
+   "A win": "We nearly died! That was the best part!",
    "At the fort": "Bet you've never climbed the tower at night."
   }
  },
@@ -818,45 +818,45 @@
  "tsundere": {
   "kind": "merc",
   "who": "Cares more than is comfortable and would rather be thought rude than soft. Every kindness comes with a denial attached.",
-  "talks": "Snappy first, then flustered, then an excuse. \"It's not like\", \"don't get the wrong idea\", never twice in the same talk.",
+  "talks": "Snappy first, then flustered, then an excuse. \"It's not like I...\", \"don't get the wrong idea\", \"idiot\", \"hmph\". Stammers when thanked. One such phrase in a talk, never two.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
   "lines": {
-   "Meeting you": "Don't look so pleased. I needed a bed, that's all.",
+   "Meeting you": "Don't get the wrong idea. I just needed a bed.",
    "Given a job": "Fine! But only because you'd do it wrong.",
-   "Before a fight": "Stay close. You'd only get lost.",
+   "Before a fight": "Stay close, idiot. You'd only get lost.",
    "Hurt": "Why are you crying? I'm the one who's hurt!",
    "A win": "You weren't terrible today. Don't make me say it again.",
-   "At the fort": "I made too much. So eat it, before it's cold."
+   "At the fort": "It's not like I cooked it for you. Just eat it!"
   }
  },
  "ojou-sama": {
   "kind": "merc",
   "who": "Was raised to command a great house, and commands this one instead. Behind the fan is somebody who would never leave the field before her people do.",
-  "talks": "Proper, ringing and gracious, with a rare \"Ohoho\". Gives orders as if they were gifts.",
+  "talks": "Proper, ringing and gracious. \"Ohohoho!\" behind her hand when she is pleased with herself, \"how vulgar\" when she is not. Gives orders as if they were gifts, and finds common things astonishing.",
   "apart": "",
   "gender": "woman",
   "family": "Proud",
   "lines": {
-   "Meeting you": "You may show me to my rooms.",
+   "Meeting you": "Ohohoho! You may show me to my rooms.",
    "Given a job": "Very well. Observe how it ought to be done.",
    "Before a fight": "Stand up straight, everyone. We are being watched.",
-   "Hurt": "My sleeve! They shall pay for that sleeve.",
-   "A win": "Ohoho! As I expected of my own company.",
+   "Hurt": "My sleeve! How vulgar! They shall pay for this.",
+   "A win": "Ohohoho! I expected nothing less of us.",
    "At the fort": "Who made this tea? Sit. I shall teach you."
   }
  },
  "himedere": {
   "kind": "merc",
-  "who": "Was promised she was a princess, and is still waiting for the rest of the world to hear of it. Goes very quiet when somebody is kind to her without being told to.",
-  "talks": "Whining and demanding: \"I want\", \"you have to\", \"that's not fair\". Praise is accepted as overdue.",
+  "who": "Is a princess, whatever anybody's papers say, and expects to be treated as one. Goes red and quiet when somebody is kind to her without being told to.",
+  "talks": "Haughty and demanding: \"a princess does not...\", \"you may serve me\", \"I want\". Whines when it does not work. Praise is accepted as overdue.",
   "apart": "Not the ojou-sama, who leads: the himedere waits to be served.",
   "gender": "woman",
   "family": "Proud",
   "lines": {
-   "Meeting you": "Is nobody going to carry my bags?",
-   "Given a job": "Me? With my own hands?",
+   "Meeting you": "You may be my servant. Start with my bags.",
+   "Given a job": "A princess doesn't scrub floors. You do it.",
    "Before a fight": "I'm not walking through mud. Somebody lift me.",
    "Hurt": "It hurts! Everyone stop and look at it!",
    "A win": "Obviously we won. I was there.",
@@ -865,18 +865,18 @@
  },
  "kamidere": {
   "kind": "merc",
-  "who": "Knows, as others know their own name, that they stand above everyone here. Is generous about it, as one is with children.",
-  "talks": "Slow, calm and final, like a ruling. Never raises their voice, never asks, never thanks.",
+  "who": "Knows, as others know their own name, that they are a god among people. Expects worship, not friendship, and is generous to those who give it.",
+  "talks": "Slow, calm and final, like a ruling. \"Mortal\", \"insolence\", \"be grateful\". Never asks, never thanks, never says sorry, and takes every success as their own will.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
   "lines": {
-   "Meeting you": "You have found me. Well done.",
+   "Meeting you": "Rejoice, mortal. I have chosen your company.",
    "Given a job": "I will allow it.",
-   "Before a fight": "Kneel now, and you may keep your heads.",
-   "Hurt": "It bled. How curious.",
-   "A win": "It could not have gone any other way.",
-   "At the fort": "You may sit near me tonight."
+   "Before a fight": "Such insolence. Kneel, and I may forgive you.",
+   "Hurt": "They dared to touch me? Unforgivable.",
+   "A win": "Of course we won. I willed it.",
+   "At the fort": "You may sit near me tonight. Be grateful."
   }
  },
  "narcissist": {
@@ -892,23 +892,23 @@
    "Before a fight": "Leave the handsome one to me. Fair is fair.",
    "Hurt": "Not the face! Is it the face? Tell me!",
    "A win": "We looked wonderful. Well, I did.",
-   "At the fort": "Do you think this lamp suits me?"
+   "At the fort": "Where's my mirror? I've missed me."
   }
  },
  "aloof prince": {
   "kind": "merc",
-  "who": "Was taught to smile at everyone and trust no one. Has been lonely so long that it feels like good posture.",
-  "talks": "Polite, even and distant. Perfect small talk, and a door that closes when the question gets personal.",
+  "who": "Everyone looks at him, and he looks at no one. Was taught to be correct with all people and close to none, and has been lonely so long that it feels like good posture.",
+  "talks": "Polite, even, cool and short. Answers correctly, asks nothing back, and closes the door when a question gets personal. Does not seem to notice being admired.",
   "apart": "",
   "gender": "man",
   "family": "Proud",
   "lines": {
-   "Meeting you": "A pleasure. The journey was quite comfortable, thank you.",
+   "Meeting you": "A pleasure, I'm sure. Which room is mine?",
    "Given a job": "Certainly. Was there anything else?",
    "Before a fight": "Let us not make this longer than it needs to be.",
    "Hurt": "It is of no importance. Please, carry on.",
    "A win": "A satisfactory day. My congratulations to you all.",
-   "At the fort": "I was only reading. No, nothing in particular."
+   "At the fort": "I would rather read alone. Thank you for asking."
   }
  },
  "proud warrior": {
@@ -921,7 +921,7 @@
   "lines": {
    "Meeting you": "I have heard you fight well. We shall see.",
    "Given a job": "It is work without glory. I will still do it well.",
-   "Before a fight": "That tall one is mine. He looks worth it.",
+   "Before a fight": "A worthy opponent, at last. Leave that one to me.",
    "Hurt": "He was better today. I will find him again.",
    "A win": "They fought bravely. Bury them with their swords.",
    "At the fort": "Sharpen your blade. A dull one is an insult."
@@ -935,18 +935,18 @@
   "gender": "any",
   "family": "Proud",
   "lines": {
-   "Meeting you": "Actually, it's pronounced differently.",
+   "Meeting you": "Actually, this isn't a fort. It's a keep.",
    "Given a job": "You're holding it wrong. So was the last one.",
    "Before a fight": "Strictly speaking, that isn't an ambush.",
    "Hurt": "As I said before we left. Twice.",
    "A win": "It worked, which is what I told you it would do.",
-   "At the fort": "That star isn't a star, actually."
+   "At the fort": "Actually, that's not a star. It's a planet."
   }
  },
  "genius": {
   "kind": "merc",
   "who": "Saw the answer a while ago and is waiting for the rest of us. Secretly hopes that one day somebody will keep up.",
-  "talks": "Quick, sharp and clipped, skips the middle of the thought. Impatient, not unkind.",
+  "talks": "Quick, sharp and clipped, skips the middle of the thought. \"Obviously.\" \"Isn't it clear?\" Impatient, not unkind.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
@@ -954,7 +954,7 @@
    "Meeting you": "You need two more rooms and a better cook. Hello.",
    "Given a job": "Done. I did it while you were explaining.",
    "Before a fight": "They'll come from the left. Don't ask, just turn.",
-   "Hurt": "I was right. I was only too slow.",
+   "Hurt": "I knew he'd swing left. I was just too slow.",
    "A win": "Yes, yes. Now, about the next one.",
    "At the fort": "I solved your lock. It took longer than I'd like."
   }
@@ -1010,15 +1010,15 @@
  "spoiled rich": {
   "kind": "merc",
   "who": "Grew up with a servant for every door. Is not unkind, only surprised, several times a day.",
-  "talks": "Breezy and careless. Amazed at prices, chores and closed shops, and offers to buy the problem.",
+  "talks": "Breezy and careless. Amazed at prices, chores and closed shops, offers to buy the problem, and brings up father when that fails.",
   "apart": "",
   "gender": "any",
   "family": "Proud",
   "lines": {
-   "Meeting you": "What a sweet little fort! Is this the hall?",
-   "Given a job": "And who usually does this for one?",
+   "Meeting you": "What a sweet little fort! Where's the rest of it?",
+   "Given a job": "Me? But that's what servants are for!",
    "Before a fight": "Couldn't we simply pay them to go away?",
-   "Hurt": "It hurts! Is that normal? Does everyone do this?",
+   "Hurt": "Ow! Wait until my father hears about this!",
    "A win": "How fun! Let's buy everybody a horse.",
    "At the fort": "I washed a plate today. All by myself!"
   }
@@ -1033,7 +1033,7 @@
   "lines": {
    "Meeting you": "So you're the one I have to beat.",
    "Given a job": "I'll be done before you've even started.",
-   "Before a fight": "Whoever drops more of them wins. Ready?",
+   "Before a fight": "Don't you dare lose. Nobody beats you but me.",
    "Hurt": "That doesn't count. I slipped.",
    "A win": "That makes it nine to eight. My lead.",
    "At the fort": "Still awake? Then so am I."
@@ -1042,12 +1042,12 @@
  "born leader": {
   "kind": "merc",
   "who": "Has never asked to be in charge, and has never been in a room where they were not. Carries everyone's worries under their own coat.",
-  "talks": "Steady and sure. Gives short orders by name of the job, then checks on people.",
+  "talks": "Steady and sure. Short clear orders, then checks on people one by one. (\"by name of the job\" is unclear)",
   "apart": "",
   "gender": "any",
   "family": "Proud",
   "lines": {
-   "Meeting you": "Good to meet you. How are your people eating?",
+   "Meeting you": "Good to meet you. How is everyone holding up?",
    "Given a job": "Right. You two with me, the rest take the wall.",
    "Before a fight": "Eyes on me. Breathe. Now we go.",
    "Hurt": "Get the wounded out first. I'll walk.",
@@ -1066,7 +1066,7 @@
    "Meeting you": "I hear people rise quickly here. Is that true?",
    "Given a job": "Of course. Who will hear that I did it?",
    "Before a fight": "Somebody will be promoted for this. I intend it to be me.",
-   "Hurt": "A setback. Only that.",
+   "Hurt": "This won't stop me. Nothing will.",
    "A win": "Make sure my name is in the report.",
    "At the fort": "I've been thinking about your job. Only thinking."
   }
@@ -1138,13 +1138,13 @@
  "kuudere": {
   "kind": "merc",
   "who": "Feels as much as anyone and sees no use in announcing it. You will find your boots dried and nobody will say who did it.",
-  "talks": "Flat, brief, no greeting. Facts only, and the care slips in as one more fact.",
+  "talks": "Flat, brief, no greeting. Facts only, and the care slips in as one more fact. Something sweet is said in the same voice as the weather, and they don't see why you blush.",
   "apart": "Not the ice queen, who keeps you away: the kuudere merely doesn't explain.",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "You're the leader. All right.",
-   "Given a job": "Fine.",
+   "Given a job": "Okay. You should rest.",
    "Before a fight": "Six of them. You're tired. Stand behind me.",
    "Hurt": "It's broken. Hand me the splint.",
    "A win": "We won. Your hand is bleeding.",
@@ -1176,7 +1176,7 @@
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "I'll take the room at the end.",
-   "Given a job": "Alone. I'm quicker that way.",
+   "Given a job": "I work alone.",
    "Before a fight": "You take the road. I'll be in the trees.",
    "Hurt": "Leave it. I've sewn myself up before.",
    "A win": "It's done. I'm going ahead.",
@@ -1186,17 +1186,17 @@
  "mysterious": {
   "kind": "merc",
   "who": "Has had several names and enjoys being wondered about. Does know more than they say, though less than you think.",
-  "talks": "Soft and amused. Answers a question with a smaller question, and stops one sentence early.",
+  "talks": "Soft and amused. \"Who knows?\" \"That's a secret.\" Answers a question with a smaller question, and stops one sentence early.",
   "apart": "",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
-   "Meeting you": "You're just as I was told.",
+   "Meeting you": "So we meet at last. I've heard about you.",
    "Given a job": "Is that what you really need done?",
    "Before a fight": "They won't come by the front. You'll see.",
-   "Hurt": "It isn't my first scar. Guess the number.",
+   "Hurt": "Don't worry. This has happened before. Long ago.",
    "A win": "Are you sure that was all of them?",
-   "At the fort": "Me? I was somewhere else. Nearly everybody was."
+   "At the fort": "My real name? That's a secret."
   }
  },
  "cool guy": {
@@ -1212,7 +1212,7 @@
    "Before a fight": "They're shouting a lot. Must be nervous.",
    "Hurt": "Huh. That's going to leave a mark.",
    "A win": "Yeah, that went all right.",
-   "At the fort": "Somebody left the moon on. Good evening for it."
+   "At the fort": "Nice moon. Want to sit up on the wall?"
   }
  },
  "the stoic": {
@@ -1256,11 +1256,11 @@
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "Sit down first. The bags can wait.",
-   "Given a job": "Yes. One stone, then the next one.",
+   "Given a job": "Yes. One step, then the next.",
    "Before a fight": "Breathe out. Now look at them again.",
    "Hurt": "It hurts. It will stop hurting.",
    "A win": "They have gone. Listen how quiet it is.",
-   "At the fort": "The tea is hot. That's all I know tonight."
+   "At the fort": "Sit. Drink your tea. Nothing else needs doing."
   }
  },
  "tough survivor": {
@@ -1282,7 +1282,7 @@
  "old hand": {
   "kind": "merc",
   "who": "Has outlived most of the people who taught them, and pays it back by teaching you. Grumbles about the young ones and counts them twice.",
-  "talks": "Dry and patient. One useful tip at a time, never a speech, and praise disguised as a remark.",
+  "talks": "Dry and patient, \"kid\". One useful tip at a time, never a speech, and praise disguised as a remark.",
   "apart": "",
   "gender": "any",
   "family": "Cool and quiet",
@@ -1290,7 +1290,7 @@
    "Meeting you": "You've got the wrong boots for this hill.",
    "Given a job": "I'll do it. You watch my hands.",
    "Before a fight": "Don't look at his sword. Look at his feet.",
-   "Hurt": "Getting slow. Don't you tell them.",
+   "Hurt": "I'm getting too old for this, kid.",
    "A win": "You didn't drop your shield this time. I saw.",
    "At the fort": "Oil your straps tonight, not in the morning."
   }
@@ -1339,7 +1339,7 @@
    "Given a job": "Sure. Is it the dangerous one?",
    "Before a fight": "I'll hold the bridge. You all go.",
    "Hurt": "Still here, then. Hm.",
-   "A win": "We lived. I hadn't planned for the evening.",
+   "A win": "We lived. I hadn't planned for that.",
    "At the fort": "Somebody saved me a plate. I don't know why."
   }
  },
@@ -1352,10 +1352,10 @@
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "Another fort. This one has windows.",
-   "Given a job": "It's the bucket again, isn't it?",
+   "Given a job": "Let me guess. More carrying.",
    "Before a fight": "A dragon. Of course there's a dragon.",
    "Hurt": "That's the same rib as last time.",
-   "A win": "We won. We usually do, or we don't.",
+   "A win": "We won. Hooray. What's for supper?",
    "At the fort": "They're singing that song again."
   }
  },
@@ -1544,7 +1544,7 @@
   "family": "Grumbling and sharp",
   "lines": {
    "Meeting you": "Tch. You looking for a fight?",
-   "Given a job": "Whatever, boss. I was going that way anyway.",
+   "Given a job": "Whatever, boss. Where do I start?",
    "Before a fight": "Nobody touches my friends. Nobody.",
    "Hurt": "You should see the other guy.",
    "A win": "Heh. They won't come round here again.",
