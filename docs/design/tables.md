@@ -2,6 +2,19 @@
 
 Read this before designing or filling ANY content table (places, curios, units, enemies, rooms, events, relics, icons) or writing its art prompts: **three tables, one after the other: the concept, the art concept, the art prompt.** The concept comes first, one plain sentence a row.
 
+## Before anything is drawn
+
+**STOP. A full draw needs the FULL art concept table (pt 2832: "only do full draws when you have the full table. you can do partial only for piloting").** All four must be true:
+
+1. **Every row of the table has its art concept.** Not only the rows to be drawn first: "draw two rooms of each place now" still means the whole table is written first.
+2. A fresh reader has read them all, against their concepts and side by side.
+3. **The designer has seen the art concept table and said yes to it.** Yes to the concepts, to the price or to a pilot is not yes to this table.
+4. The prompts were made from that table by code.
+
+**A pilot** may be drawn from a part of the table: a few pictures the designer asked for, to try the look or the method. It is called a pilot, and nothing larger follows from it without the four above.
+
+**The scripts hold to it:** every script that draws from a table first calls `node tools/art-gate.mjs <experiment folder> <picture id>` and stops when it fails. It counts the rows and looks up the designer's words in D-1103. Never go around it.
+
 **Accepted (D-1103 point 2665: "ok looks good. pls save it and record so that when you design tables you know to look this up").** The designer asked for it (point 2663: "i think we should create a CORE document for how to write tables") after a locations table with a landmark, colours and signs on every row: "i think you overspecced it? ... i think what you are missing is the CONCEPT?". Drawn from every table made so far; the page the designer read, with more samples: https://claude.ai/artifact/JjHxqKhZD5JQzFfUzC9Epa (source: E-0676 `guide/index.html`). What is particular to one kind is on its own page: [unit-art.md](unit-art.md), [place-art.md](place-art.md), [events.md](events.md), [prompts.md](prompts.md) for texts, [art.md](art.md) for pictures. Where an older page disagrees on how a table is made, this one holds.
 
 **Before a table for something an older version already had, read how that version made it** (pt 2668: "i think you must first look how we generated the room / locations in v5, there are some useful things there too"): its brief, its accepted rows, the designer's points on it.
@@ -50,7 +63,7 @@ Read this before designing or filling ANY content table (places, curios, units, 
 2. **Art concept:** what THIS picture shows, in plain prose. For an event: who, the place, the moment, the light. For a room: what stands in it and what it is made of. For a curio: how it looks before, how it looks after, its size. **It is a table of its own.** Every row is checked against its concept and read beside the others for sameness, and the designer sees the table, **before one prompt is made from it.**
 3. **Art prompt:** the art concept with the shared style and layout lines, joined by code. Nothing new is thought up here.
 
-**The mistake this stops** (E-0676, 2026-12-26): the art concepts of 689 rooms and 1,063 curios were written, called "picture words", joined into prompts and sent to be drawn. Code had checked them, but nobody had read them as a table.
+**The mistake this stops** (E-0676, 2026-12-26): the art concepts of 689 rooms and 1,063 curios were written, called "picture words", joined into prompts and sent to be drawn, while the other 7,200 rows had none. Code had checked them, but nobody had read them as a table. All those pictures were thrown away.
 
 "Details" below are facts some kinds need between the first two; they are not one of the three.
 
@@ -114,9 +127,9 @@ Order: what the picture is and its size; the concept, in the writer's own words;
 | 2 | a few concepts from every group, never one group in full | the sentences only |
 | 3 | all concepts, read for sense and repeats inside each group, then across all | the table |
 | 4 | details and art concepts for a few rows | those rows |
-| 5 | ONE picture; if it is good, three or four very different ones | the pictures |
-| 6 | all the other art concepts, read by a fresh reader against their concepts and side by side for sameness | the art concept table |
-| 7 | the prompts, made by code; then all drawn | a random handful |
+| 5 | the pilot: ONE picture; if it is good, three or four very different ones | the pictures |
+| 6 | the art concepts of ALL other rows, read by a fresh reader against their concepts and side by side for sameness | the art concept table |
+| 7 | the prompts, made by code from the FULL table; then drawn ("Before anything is drawn") | a random handful |
 
 **Checks:** code counts and finds missing or doubled things; a fresh reader who knows nothing of the project checks sense; another looks for rows that would give the same picture; Haiku looks at pictures. A fault is fixed at the step where it began, never by one more rule in the prompt.
 
