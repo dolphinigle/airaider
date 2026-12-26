@@ -390,6 +390,7 @@ Rules:
 - **A lone object comes out as clean cel only when its detail is asked for as shapes.** Clean Cel B's words gave a soft painted render on relics, even with an accepted-style picture attached; two tones, dark ink outlines and "fur, leaves, folds and wood grain are a few big simple drawn shapes, each with one crisp shadow" raised Haiku's score from 3 to 7 of 10 (E-0660)
 - **One writer call for a whole group, shown its neighbours' limits and dealt its own hand of trades and happenings, writes a big table that hardly repeats.** 66 calls of 32 relics gave 2,112 with 7% alike across calls; fresh readers comparing by kind of object found those, and two rounds of rewrites cut the pairs from 154 to 28 (E-0660)
 - **Many small icons on shared sheets: ask for "one single joined piece with a clean outer edge and empty space all around it".** Listing the loose things to keep close (flames, sparks, petals) scattered them round plain axes and saws instead. A thing read as something else is mended by a look that says how it works, not by more ornament (E-0660)
+- **34,226 short texts in ten voices stayed as good as their six samples a voice.** What held it: the length told as the samples' own mean, not a limit (they filled the limit); each voice starting at another place, so it sees what the others wrote there; a running list of its own worn openings and phrases; then a cold reader on every text with planted wrong ones (98% seen). 0.9% had to be written again. (E-0673)
 
 ## Doesn't work
 

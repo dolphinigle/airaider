@@ -26,6 +26,7 @@ img{display:block;max-width:100%}
 #lad div{padding:10px 12px 12px;border-right:1px solid #3a2a17;color:#b9a88a;font-size:15px;line-height:1.3}#lad div:last-child{border:0}
 #lad b{display:block;font-size:24px;line-height:1.2}#lad .got{background:#33401d;color:#f1e6cf}#lad .cost{display:block;margin-top:6px;color:#ff9c86}
 .note{margin-top:10px;color:#cbb994;font-size:16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 26px}.tabs button,#more{padding:10px 20px;border:1px solid #7a5a2e;background:#21180f;font-size:20px}.tabs button[aria-pressed=true]{background:#efe3c6;color:#2a1c08}#more{margin-bottom:20px}section>h2:first-child{margin-top:0}
 .lay{display:grid;gap:44px}.lay img{width:100%}.lay figcaption{font-size:20px;margin:0 0 10px}.lay.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,600px),1fr));gap:26px}.lay b{font-size:26px;margin-right:8px}
 /* the samples */.sam{border-bottom:2px solid currentColor;padding-bottom:12px;margin-bottom:3px}.sam p{font-style:italic}.ask{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:18px}article{padding:16px 20px 18px;display:grid;gap:11px;align-content:start}article h3{display:flex;align-items:center;gap:12px;font-size:25px;margin:0}article h3 img{width:54px}article small{font-size:14px;opacity:.8}article div p{line-height:1.38}
 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
@@ -38,21 +39,31 @@ dialog{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}dialo
 @media(max-width:640px){.scr{grid-template-columns:1fr}#list{grid-template-columns:repeat(3,1fr);border:0}#list button{grid-template-columns:40px 1fr;padding:6px}#list button span{display:none}#list img{width:40px}#lad{grid-template-columns:repeat(2,1fr)}#pap{padding:16px}}
 </style></head><body><main>
 <h1>Factions</h1>
+<div class="tabs" role="tablist"><button data-p="scr" aria-pressed="true">The screen</button><button data-p="txt" aria-pressed="false">Quest texts</button><button data-p="old" aria-pressed="false">What is drawn</button></div>
+<section id="p-scr">
 <p class="lead">Layout B and the Embassy in one screen.</p>
 <div class="lay"><!--NEW--></div>
 <h2>The first four layouts</h2>
 <div class="lay two"><!--LAY--></div>
-<h2>The core samples</h2>
+</section>
+<section id="p-txt" hidden>
+<p class="lead">Ten at random from each voice, out of all 34,226.</p>
+<button id="more">Ten others</button>
+<div class="ask" id="rnd"></div>
+<h2>The core samples they were written from</h2>
 <div class="ask"><!--ASK--></div>
+</section>
+<section id="p-old" hidden>
 <h2>The screen, roughed out</h2><p class="lead">Made of what we have. Pick a faction.</p>
 <div class="scr"><div id="list"></div><div id="art"></div><div id="pap"></div></div>
 <div id="lad"></div>
 <p class="note">Favour, the stars of who comes and the trade war are examples of a company late in the game. The layout is a start, not the look.</p>
 <h2>To draw</h2><ol><!--DRAW--></ol>
 <h2>Already drawn</h2><div class="done"><!--DONE--></div>
+</section>
 </main><dialog id="d"><img alt=""></dialog>
 <script>{
-const D=/*DATA*/,$=i=>document.getElementById(i);let cur=6,tab='a';
+const Q=/*SAMPLE*/,D=/*DATA*/,$=i=>document.getElementById(i);let cur=6,tab='a';
 // v5 params.ts P.factions: the steps, what each gives, the favour each costs a week to keep
 const L=[[10,'Their jobs'],[20,'2–3½★',1],[40,'Gift, like a medium quest’s',19],[80,'3–4★',25],[160,'Gift, like a hard quest’s',38],[320,'3½–4★',52],[640,'Gift, like a nightmare quest’s',81],[1000,'4–4½★ and their last blueprint',100]];
 const sg=n=>n<0?'−'+-n:n,war={tribes:'horde',horde:'tribes'},by=i=>D.find(f=>f.id===i),cap=a=>a.map((s,i)=>i?s:s[0].toUpperCase()+s.slice(1)).join(', ');
@@ -63,8 +74,11 @@ const p=$('pap');p.style.background=f.c.light;p.style.color=f.c.ink;
 p.innerHTML=`<div class="top"><img src="seal-${f.id}.png" alt=""><div><h2>${f.n}</h2>${f.home}</div></div><p>${f.story}</p><p><q>${f.line}</q></p>${war[f.id]?`<div class="war" style="${f.id==='horde'?'border-color:#ff9c86':''}">Trade war with the ${by(war[f.id]).n}, 6 weeks left</div>`:''}
 <dl><dt>Leader</dt><dd>${f.leader}</dd><dt>Envoy</dt><dd>${f.envoy}</dd><dt>Gifts</dt><dd>${cap([f.lean])}, about every 8 weeks</dd><dt>People</dt><dd>${f.who==='Elf'?'An elf':f.who==='Orc'?'An orc':f.who==='Eastern'?'An easterner':'A '+({Northern:'northerner',Western:'westerner',Southern:'southerner'}[f.who]||f.who.toLowerCase())}, ${f.cap?'usually a captive':'usually a recruit'}, about every 12 weeks</dd><dt>Skills</dt><dd>${f.skills.join(', ')}</dd><dt>Goods</dt><dd>${cap(f.goods)}</dd><dt>Blueprints</dt><dd>Choosing their people at the Inn; the best ${f.t5}</dd></dl>`;
 $('lad').innerHTML=L.map(([n,t,c])=>`<div class="${f.fav>=n?'got':''}"><b>${n}</b>${/^\d/.test(t)?(f.cap?'A captive, ':'A recruit, ')+t:t}${n===20?' and a blueprint':''}${c?`<span class="cost">−${c} a week</span>`:''}</div>`).join('');}
+let at=0;const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function rnd(){$('rnd').innerHTML=Object.keys(Q).map(v=>{const f=by(v);return`<article style="background:${f?f.c.light:'#efe3c6'};color:${f?f.c.ink:'#2a1c08'}"><h3>${f?`<img src="seal-${v}.png" alt="">${f.n}`:'No faction'}</h3>${Q[v].slice(at,at+10).map(([p,e,t])=>`<div><small>${D.some(x=>x.n===e)?'War with the ':''}${e}, ${p[0].toLowerCase()+p.slice(1)}</small><p>${esc(t).replace(' / ','<br>')}</p></div>`).join('')}</article>`}).join('')}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.p){for(const x of['scr','txt','old'])$('p-'+x).hidden=x!==b.dataset.p;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));return}if(b.id==='more'){at=(at+10)%60;rnd();return}
 if(b.dataset.i){cur=+b.dataset.i;draw();$('list').children[cur].focus()}else if(b.dataset.t){tab=b.dataset.t;draw();document.querySelector(`[data-t=${tab}]`).focus()}
 else if(b.classList.contains('z')){const i=$('d').firstChild,m=b.querySelector('img');i.src=m.src;i.alt=m.alt;$('d').showModal()}});
-$('d').onclick=()=>$('d').close();draw();
+$('d').onclick=()=>$('d').close();draw();rnd();
 }</script></body></html>
