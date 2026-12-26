@@ -701,6 +701,8 @@ The designer, verbatim: "add todo to v6 for translation" / "(or at least the inf
 
 For v6 from the start: every player-facing string the code writes (labels, tips, rules, the engine's sentences) goes through one string table with keys and plural and number forms (Godot's translation server and its CSV or PO files: D-1232's engine), never built from fragments a translator cannot reorder; numbers, dates and lists formatted by locale; fonts that cover the scripts we may ship. The AI-written text (quest cards, comments, bios) asks the model in the player's language through one setting the prompts read. To settle: the first languages, whether the AI writes in that language or the game translates, and how a translated build is checked (a pseudo-locale that lengthens every string, to catch clipped text).
 
+No text inside images (D-1103 point 2804; ui-language.md principle 15).
+
 ## FT-079 — Plain names for the geeky words (Steam players)
 
 **Status:** final version (v6, the real game) · **Reported:** 2026-12-06 (D-1103 point 1108)
