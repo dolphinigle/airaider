@@ -65,14 +65,14 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Gathering and crafting | The room, its crew, the tiles, the goods | `screens/building-1-farm.jpg`, `screens/building-3-smithy.jpg` | The paper frame of every building (pt 2645) | Building.tsx:474, Tiles.tsx:191 |
+| Done | Gathering and crafting | The room, its crew, the tiles, the goods | `screens/building-1-farm.jpg`, `screens/building-3-smithy.jpg` | On paper, the new interface of the production buildings (pt 2649) | Building.tsx:474, Tiles.tsx:191 |
 | **To do** | Painting the tiles | Pick a good as the brush and paint it on the tiles |  | Asked for in pt 2484 | Tiles.tsx:97 |
 | **To do** | Tiles in winter, and land for sale | Fields under snow, a tile to buy, an empty one |  |  | Tiles.tsx:191 |
 | **To do** | Auto and goods targets | "Keep 30 bread", buy when short, what is made first |  |  | Tiles.tsx:68, 82, 131 |
 | **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
-| Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg` | On paper, for every building (pt 2645) | Research.tsx:193 |
-| **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641); the other buildings: FT-136 | Research.tsx:193 |
+| Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |
+| **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641), the smithy drawn too; the other buildings: FT-136 | Research.tsx:193 |
 | **To do** | A building not built yet | Its page greyed, with Build |  |  | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |

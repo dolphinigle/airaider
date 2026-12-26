@@ -2,10 +2,10 @@
 id: E-0675
 title: "The production building screens on paper: concept art for v6"
 date: 2026-12-26
-status: running
+status: done
 type: lab
 question: "Which paper layout suits the production buildings' screen, for a farm with 12 tiles?"
-verdict:
+verdict: "The room free at the left, the workers on a sheet along the bottom, one great sheet with a faint woodcut at the right: the new interface of the production buildings, held by a farm of 12 tiles and a smithy of 36."
 decisions: [D-1103]
 commit:
 ---
@@ -36,4 +36,10 @@ What the screen shows is settled (E-0642, points 2174 to 2210): the crew, the su
 
 **Round 5, the smithy in the same frame** ("try the smithy too"; `farm.html#smithy`, `#smithy-ups-c-<tier>`; `smithy.py` writes its prompts, `jobs5.txt`, `jobs6.txt`; `node mock/look.cjs smithy`, `mock/ups.cjs smithy`): week 80, tier IV, the accepted smithy of E-0642 with its own data and sum (33 work x 2.9 = 96, every good's change equal to its engine's). 36 tiles in eight columns of 75 px, each with a 34 px icon of its good at the top left (the designer: "can you add small icons to the tiles to indicate what it produces"), the blocked ones red-rimmed with what is missing (a skill of 10, hardwood); three toggles side by side, the strength on one button that steps through; nine goods in three columns, the six inputs under them. its own strip and six tiers, the pilot of an indoor building for FT-136: an open-fronted house on its island.
 
-**Round 6, the workers at the left** (the designer: "ok try this: put the worker faces on the left instead, without background paper (so just floating worker slots). the image just goes all the way to the obtotm"): the cards float in a column at x 24, five of them fill the height; the room is 1156 x 1080, its crop moved right (81%) so that the smithy's bellows and the farm's barrel are whole. Not yet judged; the saved farm pictures still show the row along the bottom.
+**Round 6, the workers at the left** (the designer: "ok try this: put the worker faces on the left instead, without background paper (so just floating worker slots). the image just goes all the way to the obtotm"): the cards float in a column at x 24, five of them fill the height; the room is 1156 x 1080, its crop moved right (81%) so that the smithy's bellows and the farm's barrel are whole. **Turned down: "bottom is better".**
+
+## Verdict
+
+**Accepted as the new interface of the production buildings (point 2649):** the workers along the bottom, as in round 5. Saved with notes for the builder in concept-art.md, "The production buildings on paper". The other kinds of building (Morale, Prestige, prison, Embassy and so on) still have to be set into the frame; the Embassy waits in E-0673.
+
+**Lesson:** a screen of data is best concept-arted as a working page: drawn blank papers, woodcuts and icons with the facts set by code. No number was ever wrong, a layout was changed in minutes, and the second building showed at once where the frame gets tight.

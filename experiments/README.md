@@ -552,5 +552,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0672](E-0672-the-homecoming-with-each-merc-s-xp-concept-art-for-v6/) | "The homecoming with each merc's XP, concept art for v6" | research | done | One screen, accepted: a row of paper XP cards at the top, the prizes under it, the squad evenly apart on the floor. | 2026-12-25 |
 | [E-0673](E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/) | "The Factions screen and the nine factions: concept art for v6" | lab | running |  | 2026-12-25 |
 | [E-0674](E-0674-the-fort-built-from-pieces-facade-walkways-roofs-stairs-deco/) | The fort built from pieces: facade, walkways, roofs, stairs, decorations and how they join, as a playable tier 1 demo | lab | running |  | 2026-12-26 |
-| [E-0675](E-0675-the-production-building-screens-on-paper-concept-art-for-v6/) | "The production building screens on paper: concept art for v6" | lab | running |  | 2026-12-26 |
+| [E-0675](E-0675-the-production-building-screens-on-paper-concept-art-for-v6/) | "The production building screens on paper: concept art for v6" | lab | done | "The room free at the left, the workers on a sheet along the bottom, one great sheet with a faint woodcut at the right: the new interface of the production buildings, held by a farm of 12 tiles and a smithy of 36." | 2026-12-26 |
 <!-- index:end -->
