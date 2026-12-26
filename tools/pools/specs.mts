@@ -488,4 +488,43 @@ const mercReplies: PoolSpec = {
   words: [1, 11], chars: 64, spoken: true, tags: () => Object.keys(REPLY_KINDS),
 };
 
-export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech, captiveBios, themes, QUIRK(true), QUIRK(false), mercReplies];
+// What a merc says in the crowd when the company reaches a new Prestige tier (D-1103 points 2764, 2768; E-0680): five lines an archetype a tier.
+// The offline game shows them; with the AI on the AI writes the lines and is dealt these as examples. Filed under archetype/tier number.
+const E0680 = 'E-0680-what-the-mercs-say-when-a-new-prestige-tier-is-reached-five-';
+/** how known the company is at each tier, by number: the names are the scenario's (P.prestige.standings), so no line says one */
+const FAME: Record<string, string> = { // how known, never an example of it: the pilot's examples ("guards nod to them") came back from every speaker
+  2: 'the very first step: almost nobody knows them yet',
+  3: 'a few people nearby have started to notice them',
+  4: 'their name is said now and then in the nearest village',
+  5: 'the villages around know them by sight',
+  6: 'people a day away recognise them',
+  7: 'the whole district knows them',
+  8: 'they have a good name: people trust them with their business',
+  9: 'they are respected: people take them seriously',
+  10: 'they are popular: people like them and are glad to see them',
+  11: 'they are admired: others want to be like them',
+  12: 'they are important in the region: people of rank deal with them',
+  13: 'every town of the province knows them',
+  14: 'they are famous all over the kingdom',
+  15: 'they are celebrated wherever they go',
+  16: 'the great of the land praise them',
+  17: 'they are the most splendid company of the kingdom',
+  18: 'the whole world knows them',
+  19: 'tales are told about them, half of them untrue',
+  20: 'they are living legends',
+  21: 'greater than any company there ever was',
+};
+const prestigeCheers: PoolSpec = {
+  name: 'prestige-cheers', kind: 'everyday', exp: E0680, out: `${OUT}/prestige-cheers.json`, size: 100, over: 1.3,
+  keys: () => ARCHES.map(a => ({ key: a.name, brief: `The kind of person: ${a.name}: ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}` })),
+  system: [SHIP, 'A mercenary company lives and works together in its own fort. Its good name grows in twenty steps, and at each new step everybody gathers in the hall, where a new painting of their fort is unveiled. A few of them say something out loud, to the others or to nobody in particular. Write what a hired mercenary of the kind given says there, for each step.',
+    `The steps, and how well known the company is when it reaches each:\n${Object.entries(FAME).map(([k, d]) => `${k}: ${d}`).join('\n')}`,
+    SPEAK.replace(' They speak to the leader as "you", or with no address at all, and name nobody.', ' They name nobody.'),
+    'Three to ten words a line, one or two short sentences. What a line is about comes from who the speaker is: something only this kind of person would think of on this day, from their own habits, wants, worries and dealings with the others. Spread the lines of each step over different matters, such as being known now, the work it took, the others in the hall, the painting, their pay, tonight\'s feast, harder quests to come, new people joining, their family hearing of it, or what they still want. Let the step show: early on small and hopeful or doubtful, in the middle proud or used to it, at the end amazed at how far they came. A reader who sees one line alone understands it at once.',
+    'Each line fits any mercenary of that kind and any company: no past event that may not have happened (a won battle, a dead friend), no man or woman said of the speaker, no name of a step and no number. Safe for work.',
+    'Write each line as the number of the step, a bar, then the line: "3 | The baker knew who we were today." Go through the steps in order.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n + n % 20, `lines, ${Math.ceil(n / 20)} for each step from 2 to 21`)}`,
+  words: [2, 12], chars: 66, spoken: true, tags: () => Object.keys(FAME),
+};
+
+export const POOLS: PoolSpec[] = [prestigeCheers, foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech, captiveBios, themes, QUIRK(true), QUIRK(false), mercReplies];
