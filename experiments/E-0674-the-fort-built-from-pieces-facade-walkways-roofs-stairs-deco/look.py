@@ -9,5 +9,6 @@ def one(n):
     im, q = Q.get(n, Q['joins']); s = Image.open(f'{H}/raw/shots/{n}.png')
     try: return n, ask([*im, s], q)
     except Exception as e: return n, repr(e)
-with ThreadPoolExecutor(4) as x:
-    for n, a in x.map(one, sys.argv[1:] or ['fort', 'three', 'edge', 'top', 'deep']): print('=====', n, '\n' + a)
+if __name__ == '__main__':
+    with ThreadPoolExecutor(4) as x:
+        for n, a in x.map(one, sys.argv[1:] or ['fort', 'three', 'edge', 'top', 'deep']): print('=====', n, '\n' + a)

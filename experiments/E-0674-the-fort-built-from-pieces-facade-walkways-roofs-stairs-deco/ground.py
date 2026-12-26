@@ -5,6 +5,7 @@ def top(x): d = np.maximum(np.maximum(-150-x, x-6550), 0); return -(d**.5)*1.5*n
 def noise(h, w, s): n = N.zoom(R.normal(size=(h//s+3, w//s+3)), s, order=1)[:h, :w]; return n/n.std()
 if __name__ == '__main__':
     E = np.asarray(Image.open(C.H + '/raw/pics/earth.png').convert('RGB')).astype(np.float32); k = Z*1.25; E = np.asarray(Image.fromarray(E.astype('uint8')).resize((round(E.shape[1]*k), round(E.shape[0]*k)), Image.LANCZOS)).astype(np.float32)
+    E = np.clip(E-E.mean((0, 1))+[107, 76, 78], 0, 255).astype(np.float32)   # the concept picture's earth: greyish mauve, not orange brown
     w, h = round(WW*Z), round((HH+UP)*Z); g = np.zeros((h, w, 3), np.float32); ph, pw = E.shape[:2]; m0 = 90; yy, xx = np.mgrid[:ph, :pw]; edge = np.minimum(np.minimum(xx, pw-1-xx), np.minimum(yy, ph-1-yy)).astype(np.float32)
     for y in range(-m0, h, ph-2*m0-60):
         for x in range(-int(R.integers(100, 900)), w, pw-2*m0-60):

@@ -14,11 +14,10 @@ def save(j):
     for f, x, y, a, b in s: im.paste(Image.open(f'{O}/{f}').convert('RGBA'), (x, y))
     im.save(f'{D}/{n}.webp', quality=86, method=3)
 if __name__ == '__main__':
-    r = sorted(f'r/{os.path.basename(f)}' for f in glob.glob(O + '/r/*')); p = sorted(f'p/{os.path.basename(f)}' for f in glob.glob(O + '/p/*')); J = [(f's{i}', s) for i, s in enumerate(sheets(r, 3860, 2900) + sheets(p, 4000, 4000))]
+    r = sorted(f'r/{os.path.basename(f)}' for f in glob.glob(O + '/r/*')); p = sorted(f'p/{os.path.basename(f)}' for f in glob.glob(O + '/p/*')); h = open(O + '/index.html').read(); k = sorted({f'k/{n}.webp' for n in json.load(open(B.H + '/raw/kit/kit.json')) if n not in ('ground', 'land', 'earth') and any(t in h for t in (f'"{n}"', n[:-1], n.split('-')[0]+'-')) and not n.startswith(('parts', 'roof', 'grass', 'deck-end', 'post-b', 'brace-b', 'crest', 'banners-1')) and os.path.exists(f'{O}/k/{n}.webp')}, key=lambda f: -Image.open(f'{O}/{f}').height); J = [(f's{i}', s) for i, s in enumerate(sheets(r, 3860, 2900) + sheets([f.replace('r/', 'o/') for f in r], 3860, 2900) + sheets(p, 4000, 4000) + sheets(k, 4000, 4000))]
     with Pool(3) as q: q.map(save, J)
-    h = open(O + '/index.html').read(); k = "layout();setWalk();view('fort');"; assert h.count(k) == 1
+    k = "layout();setWalk();view('fort');"; assert h.count(k) == 1
     h = h.replace(k, 'const SHEETS=' + json.dumps({n: s for n, s in J}, separators=(',', ':')) + ";for(const n in SHEETS){for(const q of SHEETS[n])IM[q[0]]={complete:false};const S=new Image();S.onload=()=>{for(const [u,x,y,w,h] of SHEETS[n]){const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(S,x,y,w,h,0,0,w,h);c.complete=true;c.naturalWidth=w;c.naturalHeight=h;IM[u]=c}};S.src=n+'.webp'}\n" + k)
     open(D + '/index.html', 'w').write(h)
-    for f in glob.glob(O + '/k/*.webp'):
-        if os.path.basename(f)[:-5] not in ('earth', 'grass-a', 'grass-b'): shutil.copy(f, D + '/k')
+    for n in ('ground', 'land', 'concept', 'plan-strips2', 'drawn-strips2'): shutil.copy(f'{O}/k/{n}.webp', D + '/k')
     print(len(J), 'sheets,', sum(len(f) for _, _, f in os.walk(D)), 'files,', sum(os.path.getsize(os.path.join(a, x)) for a, _, f in os.walk(D) for x in f)//2**20, 'MB')

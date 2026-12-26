@@ -29,6 +29,7 @@ def one(i):
     elif i.startswith('kind'):   # three loose ornaments: the side ones shrink onto the posts, the middle one onto the beam, so the room stays open
         q = im.crop((L, 90, R, 830)); c = np.asarray(q)[..., 3].max(0) > 60; run = C.runs(c, 3); lo = max(b for a, b in run if (a+b)/2 < 250); hi = min(a for a, b in run if (a+b)/2 > 1030); out = Image.new('RGBA', (1400, 740)); lo, hi = min(lo, 245), max(hi, 1035)
         for n, (a, b) in (('l', (0, lo)), ('m', (lo+1, hi-1)), ('r', (hi, 1280))):
+            if n != 'm' and i not in ('kind-morale', 'kind-gatherers'): continue   # side ornaments only where they bring colour; the rest is brown on brown
             p = q.crop((a, 0, b, 740)); bb = p.getbbox(); p = p.crop(bb); tall = p.height > 520; z = .5 if i == 'kind-morale' and n == 'm' else .7; p = p.resize((round(p.width*z), p.height if tall and n != 'm' else round(p.height*z)), Image.LANCZOS); y = bb[1] if tall or n == 'm' else round(bb[1]+(bb[3]-bb[1])*(1-z)*.5)
             out.alpha_composite(p, ({'l': 60+12, 'm': 700-p.width//2, 'r': 60+1280-12-p.width}[n], y))
         out.save(f'{O}/{i}.webp', quality=90, method=4); K[i] = [1400, 740, 60, 730]
