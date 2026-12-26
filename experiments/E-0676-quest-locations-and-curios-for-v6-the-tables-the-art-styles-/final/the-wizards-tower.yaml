@@ -130,15 +130,16 @@ curios:
   rooms: [Wizard's study, Parlour of coloured fires]
   after: The wooden hat stand is bare.
   classic: wizard's hat
-- name: Tea machine
-  concept: A round brass machine with five long spouts over five flowered cups, steam rising from its little chimney.
-  kind: thing
+- name: Old wizard at rest
+  concept: An old wizard with a long white beard and a pointed hat, sitting with his bare feet in a steaming tub of glowing blue water.
+  kind: person
   skills:
-  - [Cooking, "brews strong sweet tea with cream for everyone", "Work, then all Rest"]
-  - [Nature, "puts the right healing leaves in and serves everyone a cup", "Work, then all Rest"]
+  - [Cooking, "brings him hot cocoa, and he lets everyone put their feet in the magic water", Work]
+  - [Nature, "adds healing herbs to the magic water, and he lets everyone put their feet in", Work]
   holds: [heals the squad]
-  rooms: [Parlour of coloured fires, Wizard's crooked garden]
-  after: The five cups are empty, and the little chimney no longer steams.
+  rooms: [Parlour of coloured fires, "Wizard's crooked garden"]
+  after: He sits there snoring happily, his feet in woollen slippers and the tub beside him empty.
+  classic: old wizard with a pointed hat
 - name: Glowing spell book
   concept: A thick spell book lying open on a tall reading stand, golden signs floating up from its pages.
   kind: thing

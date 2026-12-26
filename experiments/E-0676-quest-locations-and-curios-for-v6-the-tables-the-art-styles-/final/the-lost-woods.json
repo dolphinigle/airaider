@@ -405,13 +405,13 @@
    "after": "She sits there at ease, with her hands in her lap."
   },
   {
-   "name": "Giant owl",
-   "concept": "A grey owl as tall as a person on a thick fallen branch, its wings spread and its claws lifted to strike.",
+   "name": "Owlbear",
+   "concept": "A huge brown bear with an owl's beak, round eyes and feathers, rearing up on its hind legs with both clawed paws raised.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "scratches its neck until it turns its head round with pleasure",
+     "scratches its feathery neck until it turns its head round with pleasure",
      "Work"
     ],
     [
@@ -428,7 +428,8 @@
     "Split giant tree",
     "Moss-covered tents"
    ],
-   "after": "It sits with folded wings, its head turned all the way round to the back."
+   "after": "It sits peacefully on its bottom, its owl's head turned all the way round to the back.",
+   "classic": "owlbear"
   },
   {
    "name": "Rolled-up path",

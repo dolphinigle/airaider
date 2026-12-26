@@ -146,7 +146,6 @@ curios:
   holds: [next fight easier]
   rooms: [Council elm, Street of longhouses]
   after: The wooden frame is empty, with a few cut cords hanging from it.
-  classic: hides
 - name: Masks blowing ash
   concept: Three grinning wooden masks on a post, blowing clouds of hot ash out of their round mouths.
   kind: thing
@@ -156,7 +155,6 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Painted tree trail, Street of longhouses]
   after: The three round mouths are full of clay, and no ash comes out.
-  classic: masks
 - name: Dancer on a drum
   concept: A woman dancing on a drum as wide as a table, every one of her steps calling the warriors home.
   kind: person

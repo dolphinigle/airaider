@@ -326,7 +326,8 @@
     "Sail loft",
     "Cloud tavern"
    ],
-   "after": "The three hammocks hang empty and crumpled, the pillows and blankets on the ground."
+   "after": "The three hammocks hang empty and crumpled, the pillows and blankets on the ground.",
+   "classic": "hammock"
   },
   {
    "name": "Pirates' cannon",
@@ -405,18 +406,18 @@
    "after": "She smiles from her high chair and waves everyone on, the brass horn hanging from its arm."
   },
   {
-   "name": "Runaway propeller",
-   "concept": "A big wooden propeller on an iron stand, whirling so wildly that the whole stand is hopping.",
-   "kind": "thing",
+   "name": "Gremlin in an engine",
+   "concept": "A skinny old imp with goggles and huge round ears, sitting in an open brass engine and throwing screws in all directions.",
+   "kind": "person",
    "skills": [
     [
      "Melee",
-     "rams a thick beam between its blades",
+     "slams the lid of the engine shut over it with one blow",
      "Attack"
     ],
     [
      "Crafting",
-     "jams its axle with a thick beam from behind",
+     "swings the lid over it and screws it shut",
      "Work"
     ]
    ],
@@ -427,7 +428,8 @@
     "Engine room",
     "Balloon yard"
    ],
-   "after": "The propeller stands still, with a thick beam stuck between its blades."
+   "after": "The lid is shut, and the imp looks out sulkily through its little round window.",
+   "classic": "gremlin in a machine"
   },
   {
    "name": "Raised gangway",

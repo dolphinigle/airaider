@@ -335,7 +335,7 @@
    "skills": [
     [
      "Alchemy",
-     "fills it into little bags that burst in the wardens' eyes",
+     "puts it into little bags that burst in the wardens' eyes",
      "Work"
     ],
     [
@@ -379,8 +379,8 @@
    "after": "The two mossy stones stand alone, with no rainbow and no sparks between them."
   },
   {
-   "name": "Keeper with silver whistle",
-   "concept": "An elf woman in a white apron with a bucket and a brush, lifting a silver whistle to call the wardens.",
+   "name": "Centaur warden",
+   "concept": "A centaur woman with the brown body of a horse and a wreath of leaves, lifting a curved hunting horn to call the other wardens.",
    "kind": "person",
    "skills": [
     [
@@ -390,7 +390,7 @@
     ],
     [
      "Alchemy",
-     "gives her a powder that makes every unicorn coat shine",
+     "gives her an ointment that makes her coat shine like silk",
      "Work"
     ]
    ],
@@ -401,7 +401,8 @@
     "Hollow oak stable",
     "Hoof-print meadow"
    ],
-   "after": "She smiles and nods, and the silver whistle hangs from its cord around her neck."
+   "after": "She smiles and swishes her shining tail, the horn hanging from its cord at her side.",
+   "classic": "centaur"
   },
   {
    "name": "Goat with false horn",

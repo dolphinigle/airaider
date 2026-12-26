@@ -230,8 +230,8 @@
    "after": "The claw stands wide open, and the box is gone."
   },
   {
-   "name": "Ring of crystal teeth",
-   "concept": "The round jaw of a dead sandworm standing in the sand like a ring, full of teeth as clear as crystal.",
+   "name": "Ring of copper teeth",
+   "concept": "The round jaw of a dead giant worm standing in the sand like a ring, full of long teeth that shine like polished copper.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "It stands on all six legs, dry and content, beside the empty bowl."
   },
   {
-   "name": "Thumping machine",
-   "concept": "A wooden machine with a heavy hammer over a big drum, built to lure sandworms away with its thumping.",
+   "name": "Rumbling stone barrel",
+   "concept": "A big barrel full of stones on a wooden stand with a crank, which the worm hunters turn to lure giant worms away.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "winds up the machine and sets it thumping",
+     "greases the crank and sets the barrel turning",
      "Work"
     ],
     [
      "Artistry",
-     "sets the hammer to the beat that worms love best",
+     "turns the crank in the beat that worms love best",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Worm hunters' tower",
     "Worm-tracked dunes"
    ],
-   "after": "The hammer is down on the shaking drum, and the sand on it jumps high into the air."
+   "after": "The barrel spins round and round, and dust shakes out of all its cracks."
   },
   {
    "name": "Fire-spraying beetle",

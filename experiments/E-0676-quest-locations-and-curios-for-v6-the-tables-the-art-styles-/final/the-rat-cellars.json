@@ -430,19 +430,19 @@
    "after": "It sits there dizzily with the saucepan down over its eyes, and the fork lies on the ground."
   },
   {
-   "name": "Iron cellar grate",
-   "concept": "A rusty iron grate with a big lock, standing between two brick posts and blocking the way.",
+   "name": "Cracked brick wall",
+   "concept": "A thin brick wall between two pillars, blocking the way, with a big crack through its middle and daylight shining through it.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "breaks the lock off with hammer and chisel",
+     "Alchemy",
+     "blows the crack open with a small pot of fire powder",
      "Work"
     ],
     [
-     "Melee",
-     "knocks the lock off with one hard blow",
-     "Attack"
+     "Mining",
+     "finds the loosest brick and knocks it out, and the middle falls down",
+     "Work"
     ]
    ],
    "holds": [
@@ -451,9 +451,10 @@
    "rooms": [
     "Fallen house",
     "Old town jail",
-    "Wall of rat holes"
+    "Old sewer"
    ],
-   "after": "The grate stands wide open, its lock broken off."
+   "after": "There is a hole as big as a door in the wall, with broken bricks on both sides.",
+   "classic": "cracked wall to break"
   }
  ]
 }

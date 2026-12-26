@@ -91,15 +91,15 @@ curios:
   holds: [recruit]
   rooms: [Dragon waterfall, Rope bridges]
   after: She sits on the rock laughing, a travel bag on her shoulder and the bird's nest safely beside her.
-- name: Treasure hunter with whip
-  concept: A dashing man in a wide hat and leather jacket, a whip on his belt, kneeling and filling his bag with golden cups.
+- name: Dashing treasure hunter
+  concept: A dashing man in a spotless white suit and a very long yellow scarf, kneeling and filling a picnic basket with golden cups.
   kind: person
   skills:
-  - [Roguery, "creeps up, pulls his hat down and winds his own whip around him", Walk]
+  - [Roguery, creeps up and winds his own scarf around him, Walk]
   - [Lore, "warns him that the cups are cursed, and he holds quite still to be tied up", Talk]
   holds: [captive]
   rooms: [Monster pillar hall, Doors in the bellies]
-  after: He kneels beside his bag with roped hands, his own whip wound tightly around him and his hat down over his eyes.
+  after: He kneels beside his basket with roped hands, his own yellow scarf wound tightly around him from his knees to his nose.
   classic: treasure hunter
 - name: Block of jade
   concept: A big block of shining green jade on a wooden sledge, with a monster's face half carved into it.
@@ -164,7 +164,6 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Laughing cliff face, Crack of claws, Gorge mouth]
   after: All three heads look backwards, and their eyes have gone dark.
-  classic: statues that turn
 - name: Snake around an idol
   concept: A huge green snake wound around a stone idol, its head raised and its fangs bare.
   kind: animal

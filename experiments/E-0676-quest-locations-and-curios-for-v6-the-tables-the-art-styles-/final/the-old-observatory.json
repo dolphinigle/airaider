@@ -279,29 +279,29 @@
    "after": "The barrel is empty except for one torn corner of a map."
   },
   {
-   "name": "Diamond between mirrors",
-   "concept": "Four mirrors on one brass stand, throwing a burning beam of light around and around a big diamond in their middle.",
+   "name": "Mirrors and light beam",
+   "concept": "A bright lamp and three small mirrors on a brass table, their beam of light just missing the glass eye of a locked diamond case.",
    "kind": "thing",
    "skills": [
     [
-     "Ranged",
-     "hits one mirror at its edge, so that it swings away",
-     "Attack"
+     "Crafting",
+     "loosens the screws and turns the mirrors until the beam hits the glass eye",
+     "Work"
     ],
     [
-     "Crafting",
-     "loosens a screw and turns one mirror away",
-     "Work"
+     "Ranged",
+     "taps the last mirror straight with a well-aimed pebble, and the beam hits the glass eye",
+     "Attack"
     ]
    ],
    "holds": [
     "valuable item"
    ],
    "rooms": [
-    "Mirror store",
-    "Telescope roof"
+    "Telescope roof",
+    "Moon clock room"
    ],
-   "after": "One mirror is turned away, and both the beam and the diamond are gone.",
+   "after": "The beam runs from mirror to mirror into the glass eye, and the diamond case stands open and empty.",
    "classic": "light beam with mirrors"
   },
   {

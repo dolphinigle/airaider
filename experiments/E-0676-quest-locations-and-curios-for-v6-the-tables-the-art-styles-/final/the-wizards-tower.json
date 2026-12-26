@@ -305,19 +305,19 @@
    "classic": "wizard's hat"
   },
   {
-   "name": "Tea machine",
-   "concept": "A round brass machine with five long spouts over five flowered cups, steam rising from its little chimney.",
-   "kind": "thing",
+   "name": "Old wizard at rest",
+   "concept": "An old wizard with a long white beard and a pointed hat, sitting with his bare feet in a steaming tub of glowing blue water.",
+   "kind": "person",
    "skills": [
     [
      "Cooking",
-     "brews strong sweet tea with cream for everyone",
-     "Work, then all Rest"
+     "brings him hot cocoa, and he lets everyone put their feet in the magic water",
+     "Work"
     ],
     [
      "Nature",
-     "puts the right healing leaves in and serves everyone a cup",
-     "Work, then all Rest"
+     "adds healing herbs to the magic water, and he lets everyone put their feet in",
+     "Work"
     ]
    ],
    "holds": [
@@ -327,7 +327,8 @@
     "Parlour of coloured fires",
     "Wizard's crooked garden"
    ],
-   "after": "The five cups are empty, and the little chimney no longer steams."
+   "after": "He sits there snoring happily, his feet in woollen slippers and the tub beside him empty.",
+   "classic": "old wizard with a pointed hat"
   },
   {
    "name": "Glowing spell book",

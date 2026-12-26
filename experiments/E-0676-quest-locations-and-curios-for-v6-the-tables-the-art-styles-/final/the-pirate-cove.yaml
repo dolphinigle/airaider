@@ -84,15 +84,16 @@ curios:
   holds: [loot box]
   rooms: [Ship-scraping beach, Cove stairs]
   after: The heap is dug open with an empty hole in it, and the red cross lies beside it.
-- name: Ship's cook
-  concept: A big friendly orc man in an apron, sitting on a stool behind a mountain of potatoes and peeling them with a sigh.
+- name: Sailor on the plank
+  concept: A big orc sailor with roped hands, standing at the end of a plank that sticks out from stacked barrels over a shark's tub.
   kind: person
   skills:
-  - [Leadership, tells him that he is a fighter and no potato peeler, Talk]
-  - [Negotiation, offers him good pay and no potatoes ever again, Talk]
+  - [Leadership, "tells him to jump, and catches him as a good captain does", Talk]
+  - [Athletics, "runs up the plank, throws him over one shoulder and carries him down", Work]
   holds: [recruit]
-  rooms: ["Ship's galley", Tavern in a ship]
-  after: He stands behind the potatoes with a huge grin, an iron frying pan on his shoulder and his apron thrown off.
+  rooms: [Pirate pier, Pirate shipyard, Gun deck]
+  after: He stands grinning beside the tub with free hands, and the shark looks very disappointed.
+  classic: walking the plank
 - name: Pirate on an anchor
   concept: A dragonkin woman with an eyepatch and a red headscarf, sitting on a big iron anchor and drinking rum from the bottle.
   kind: person
@@ -119,7 +120,7 @@ curios:
   - [Cooking, tastes every barrel and pours the best rum into bottles, Work]
   - [Crafting, puts handles on the barrels so that two can carry one, Work]
   holds: [goods]
-  rooms: [Tavern in a ship, Pirate pier]
+  rooms: [Tavern in a ship, Pirate pier, "Ship's galley"]
   after: The sledge is empty except for the tin cup on its chain.
 - name: Shark with golden teeth
   concept: A stuffed shark on a wooden stand, grinning from ear to ear with a full set of golden teeth.

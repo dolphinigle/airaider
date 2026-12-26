@@ -175,12 +175,14 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Tree houses, Hollow oak]
   after: It sits beside its post with a friendly face and claps its paws together.
-- name: Wall of sharp stakes
-  concept: A high wall of logs with sharpened ends, all pointing outwards, set into the ground right across the way.
-  kind: thing
+- name: Staff fighter on log
+  concept: A huge laughing man with a long wooden staff, standing in the middle of a narrow log bridge and letting nobody pass.
+  kind: person
   skills:
-  - [Mining, digs the logs out of the ground with a pickaxe, Work]
-  - [Magic, throws the logs aside with a spell, Attack]
+  - [Melee, "beats him in a friendly fight with staffs, and he falls off the log", Attack]
+  - [Magic, "covers the log with ice, and he slips off", Attack]
+  - [Alchemy, "pours a little bottle of slippery oil along the log, and he slides off", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Muddy cart road, Robbed coach]
-  after: The logs lie in two heaps, with a wide clear path between them.
+  rooms: [Forest stream, Robbed coach, Muddy cart road]
+  after: He sits beside the free log bridge, laughing and rubbing a bump on his head.
+  classic: fighter with a staff on a log bridge

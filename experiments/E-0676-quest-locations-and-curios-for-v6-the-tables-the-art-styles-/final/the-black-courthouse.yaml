@@ -94,6 +94,7 @@ curios:
   holds: [gold]
   rooms: ["Lawyers' wooden booths", "Judges' dining room"]
   after: The giant book stands wide open, and it is hollow and empty.
+  classic: hollow book
 - name: Ball of red tape
   concept: A gigantic ball of red tape, as high as a person, the corner of a small locked box sticking out of it.
   kind: thing

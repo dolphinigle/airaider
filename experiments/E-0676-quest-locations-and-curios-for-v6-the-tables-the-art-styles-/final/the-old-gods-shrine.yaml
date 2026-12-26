@@ -93,15 +93,16 @@ curios:
   rooms: [Foot of the mossy stair, Hidden fox shrine]
   after: Only a few worthless green coins are left at the bottom of the bowl.
   classic: offering bowl
-- name: Stone fox on a box
-  concept: A mossy stone fox, sitting upright with one front paw set firmly on a small locked box.
+- name: Two foxes to turn
+  concept: Two stone foxes on round turning stones, looking away from each other, a small box locked behind bars in the block between them.
   kind: thing
   skills:
-  - [Lore, "says the old greeting for foxes, and it lifts its paw", Work]
-  - [Athletics, heaves the stone paw up and kicks the box out, Work]
+  - [Lore, "reads in the old signs that the two must look at each other, and turns them", Work]
+  - [Athletics, follows the scratches in the stone and turns both heavy foxes round, Work]
   holds: [loot box]
   rooms: [Toppled lantern terrace, Hidden fox shrine]
-  after: The stone fox sits there with one paw in the air and nothing under it.
+  after: The two foxes look each other in the eye, the bars between them stand open, and the box is gone.
+  classic: statues that turn
 - name: Broken gate pillar
   concept: The broken red pillar of a holy gate, standing alone in its stone foot, with golden light glowing in the cracks of its wood.
   kind: thing
@@ -157,16 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Store of broken gods, Old dance stage]
   after: The doll sits there clean and yellow, without smoke, a heap of rusty nails beside it.
-- name: Three turning foxes
-  concept: Three stone foxes in red bibs on one stone block, slowly turning their heads after the squad, their eyes lighting up.
-  kind: thing
+- name: Shouting umbrella ghost
+  concept: An old paper umbrella standing on one bare foot, with one big eye and a long red tongue, about to shout for the other ghosts.
+  kind: person
   skills:
-  - [Tailoring, pulls the red bibs up over their eyes and sews them tight, Work]
-  - [Roguery, "slips behind them and ties their bibs over their eyes, one by one", Work]
+  - [Tailoring, "sews a strap around it and buttons it shut, and it falls asleep", Work]
+  - [Roguery, creeps up and folds it shut before it can shout, Walk]
   holds: ["danger: next fight harder"]
   rooms: [Row of broken gates, Toppled lantern terrace]
-  after: All three foxes sit still, with their red bibs tied over their eyes.
-  classic: statues that turn
+  after: It stands there folded up and fast asleep, its big eye shut and its tongue rolled in.
 - name: Crow man with a staff
   concept: A proud spirit with black wings and a crow's head, in a monk's robe, swinging a heavy wooden staff.
   kind: person

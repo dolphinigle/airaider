@@ -137,6 +137,7 @@ curios:
   holds: [heals the squad]
   rooms: [Silk moth orchard, Silk dye yard]
   after: "The hammock hangs limp from one post, and the jug is empty."
+  classic: hammock
 - name: Post of light threads
   concept: "A stone post with dozens of purple threads of light knotted around it, which hold the thralls of the palace."
   kind: thing

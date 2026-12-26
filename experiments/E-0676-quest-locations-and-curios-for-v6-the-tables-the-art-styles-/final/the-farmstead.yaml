@@ -158,15 +158,16 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Cornfield, Empty sheepfold]
   after: The haystack is wet, with a black hole in its side and no more smoke.
-- name: Goat at the bell
-  concept: A brown goat chewing on the rope of a farm bell that hangs on a post, the bell ringing at every bite.
+- name: Tower of loud animals
+  concept: A donkey with a dog on its back, a cat on the dog and a rooster on top, all about to sing at once.
   kind: animal
   skills:
-  - [Crafting, unscrews the clapper from the bell, Work]
-  - [Roguery, creeps up and unhooks the clapper from the bell, Walk]
+  - [Animal Handling, lifts them down one by one and gives each a treat, Work]
+  - [Ranged, "throws each of them something tasty to eat, and they climb down after it", Work]
   holds: ["danger: next fight harder"]
   rooms: [Farmyard, Pigsties]
-  after: The goat chews on, and the bell hangs silent, with no clapper in it.
+  after: The four sit side by side on the ground and chew in silence.
+  classic: stacked animal musicians
 - name: Giant rooster
   concept: A red rooster taller than a person, its wings spread and the spurs on its feet as long as knives.
   kind: animal

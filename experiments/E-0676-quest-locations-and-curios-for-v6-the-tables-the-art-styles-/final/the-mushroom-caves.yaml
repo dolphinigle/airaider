@@ -175,12 +175,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Cave of glowing rings, Brown cave mouth]
   after: The mushroom stands there round and bald, without a single needle.
-- name: Stuck giant puffball
-  concept: A giant white puffball, as round and soft as a cloud, squeezed so tightly between two rocks that nobody can pass.
-  kind: thing
+- name: Grumpy mushroom people
+  concept: Three stout mushroom people with broad brown caps and wrinkled, grumpy faces, standing hand in hand right across the way.
+  kind: person
   skills:
-  - [Melee, cuts it to pieces with a big blade, Attack]
-  - [Cooking, "cuts it into thick slices, as for frying", Work]
+  - [Leadership, "asks them to form a guard of honour, and they proudly step aside", Talk]
+  - [Cooking, "puts a big frying pan with butter on a fire, and they quickly step aside", Work]
   holds: ["danger: the quest ends"]
   rooms: [Spore mist tunnel, Umbrella mushroom stream, Brown cave mouth]
-  after: The two rocks stand alone, with a few white scraps between them.
+  after: They stand in a neat row beside the free way and bow with their broad caps.
+  classic: mushroom people

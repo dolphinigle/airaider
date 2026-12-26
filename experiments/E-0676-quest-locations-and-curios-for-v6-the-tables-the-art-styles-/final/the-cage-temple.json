@@ -95,7 +95,7 @@
   },
   {
    "name": "Oracle's cave",
-   "concept": "A low cave under the temple with an old three-legged stool, and white steam rising from a crack behind it.",
+   "concept": "A low cave under the temple with painted snakes all over its walls, and white steam rising from a crack at its back.",
    "ground": "Smooth damp rock",
    "cover": "indoors",
    "holds": [
@@ -328,29 +328,30 @@
    "after": "The cage stands wide open, and the stone basin is nearly empty."
   },
   {
-   "name": "Cage winch",
-   "concept": "A big wooden winch wound tight with a dozen ropes, which hold up all the cages of the temple.",
-   "kind": "thing",
+   "name": "Oracle on her stool",
+   "concept": "A priestess in white with closed eyes, sitting on a high three-legged stool, white steam swirling all around her.",
+   "kind": "person",
    "skills": [
     [
-     "Athletics",
-     "knocks the brake off, and the cages fall down over the guards",
-     "Work"
+     "Negotiation",
+     "trades her a jar of honey for a look at the next fight",
+     "Talk"
     ],
     [
-     "Melee",
-     "cuts all the ropes with one blow, and the cages fall down over the guards",
-     "Attack"
+     "Leadership",
+     "promises to drive the slavers out of her cave, and she tells what the guards are planning",
+     "Talk"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Hall of winches",
-    "Caged temple front"
+    "Oracle's cave",
+    "White dove court"
    ],
-   "after": "The winch is bare, with a few rope ends hanging from it."
+   "after": "She sits there with open eyes and a smile, one finger pointing the way.",
+   "classic": "oracle on a three-legged stool"
   },
   {
    "name": "Goddess in chains",

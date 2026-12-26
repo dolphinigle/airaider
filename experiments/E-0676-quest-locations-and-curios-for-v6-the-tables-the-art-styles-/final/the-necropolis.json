@@ -354,18 +354,18 @@
    "after": "Only one cracked stone ball is left on the ground."
   },
   {
-   "name": "Flying skulls",
-   "concept": "An old street lamp with a green light, and skulls with bat wings fluttering around it like moths, snapping their teeth.",
-   "kind": "thing",
+   "name": "Crowned lich",
+   "concept": "A crowned skeleton sorcerer in a torn purple robe, violet fire whirling around him, his soul glowing in a glass ball on his staff.",
+   "kind": "person",
    "skills": [
     [
-     "Ranged",
-     "puts the green lamp out with one shot, and they fly off",
+     "Magic",
+     "cracks the glass ball with a spell, and his soul flies off to rest",
      "Attack"
     ],
     [
-     "Magic",
-     "puts the green light out with a spell, and they fly off",
+     "Spirit",
+     "calls his soul out of the glass ball and sends it to rest",
      "Attack"
     ]
    ],
@@ -377,7 +377,8 @@
     "Veiled lady square",
     "Lane of stone drawers"
    ],
-   "after": "The street lamp is dark, and nothing flutters around it."
+   "after": "The glass ball is dark, and he is only a quiet heap of bones with a robe and a crown on it.",
+   "classic": "lich"
   },
   {
    "name": "Necromancer with a book",

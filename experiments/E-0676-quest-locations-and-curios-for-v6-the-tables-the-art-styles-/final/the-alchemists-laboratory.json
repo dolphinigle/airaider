@@ -178,19 +178,19 @@
    "after": "The glass tank is empty, with a little blue slime running down its walls."
   },
   {
-   "name": "Assistant with big muscles",
-   "concept": "A shy man with glasses and a burst white shirt, staring at the huge muscles that a potion has given him.",
+   "name": "Invisible assistant",
+   "concept": "A white coat, gloves and round glasses sitting upright on a stool, with nobody to be seen inside them.",
    "kind": "person",
    "skills": [
     [
-     "Tailoring",
-     "sews him a shirt that fits out of two old lab coats",
+     "Alchemy",
+     "mixes the right antidote, and he can be seen again",
      "Work"
     ],
     [
-     "Leadership",
-     "gives him the biggest shirt of the company and a place in it",
-     "Talk"
+     "Magic",
+     "makes him visible again with a spell",
+     "Attack"
     ]
    ],
    "holds": [
@@ -200,7 +200,8 @@
     "Wrecked laboratory",
     "Alchemist's study"
    ],
-   "after": "He wears a wide new shirt and shows off his arms with a proud smile."
+   "after": "A freckled, red-haired man sits on the stool in the white coat, beaming at his own hands.",
+   "classic": "invisible man"
   },
   {
    "name": "Poisoner",

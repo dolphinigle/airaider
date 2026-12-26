@@ -138,15 +138,16 @@ curios:
   holds: [heals the squad]
   rooms: [Flying practice glade, Crooked huts]
   after: Only one gingerbread wall is still standing, among a heap of crumbs.
-- name: Bubbling green pot
-  concept: A black pot of bubbling green brew over a small fire, with a rack of little empty bottles beside it.
-  kind: thing
+- name: Three witches cooking
+  concept: Three old witches in pointed hats, their long noses nearly touching, stirring one bubbling green cauldron with three long spoons.
+  kind: person
   skills:
-  - [Alchemy, "finishes the brew and gives everyone a bottle of giant's strength", Work]
-  - [Lore, "knows the witches' recipe for strength and fills a bottle for everyone", Work]
+  - [Alchemy, "hands them the one root that their brew lacks, and they give everyone a bottle of strength", Work]
+  - [Lore, "knows the last line of their rhyme, and they give everyone a bottle of strength", Talk]
   holds: [next fight easier]
   rooms: ["Witch's kitchen", Crooked huts]
-  after: The fire is out, and the pot and the rack are empty.
+  after: The cauldron is empty, and all three wave goodbye with their long spoons.
+  classic: three witches round a cauldron
 - name: Witch's curse on a pole
   concept: A tall pole wound with crow feathers and chicken feet, a green glowing bag on its top spraying stinging sparks.
   kind: thing

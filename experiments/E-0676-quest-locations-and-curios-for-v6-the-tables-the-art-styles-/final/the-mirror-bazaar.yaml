@@ -159,15 +159,16 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: ["Mirror makers' furnace", Corner of broken mirrors]
   after: A thick wet cloth covers the whole mirror, and only a little steam rises from it.
-- name: Guard with a calling mirror
-  concept: A catfolk woman in gold-trimmed armour on a stool, talking to another guard's face in her small hand mirror.
+- name: Guard and her double
+  concept: Two catfolk guard women who look exactly alike, shouting and pointing at each other in front of an empty golden mirror frame.
   kind: person
   skills:
-  - [Intimidation, roars at her to put the mirror away, Angry]
-  - [Leadership, tells her that all is well and that she has been relieved, Talk]
+  - [Intimidation, roars so loudly that the false one jumps back into the mirror, Angry]
+  - [Leadership, "orders both back to their places, and the false one climbs back into the mirror", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Silver mirror gate, Hall of bent mirrors]
-  after: She sits there with her hands folded, and the small mirror lies on the ground, face down.
+  after: One guard stands there silent and relieved, and her double is back behind the glass of the mirror.
+  classic: evil double
 - name: Crocodile in a mirror
   concept: A wide golden mirror with a swamp behind the glass, a huge crocodile sticking halfway out of it with open jaws.
   kind: animal

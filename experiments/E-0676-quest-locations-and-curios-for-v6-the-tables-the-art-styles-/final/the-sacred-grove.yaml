@@ -64,15 +64,16 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Rooted woodcutter
-  concept: A big orc man with an axe on his back, tugging at his own boots, which have grown roots deep into the ground.
+- name: Wizard in a trunk
+  concept: An orc wizard locked in a hollow tree trunk, his head and pointed hat looking out at the top and his boots at the bottom.
   kind: person
   skills:
-  - [Nature, "asks the roots kindly, and they let go of his feet", Work]
-  - [Tailoring, "cuts the seams of the boots open, so that he can step out", Work]
+  - [Nature, "asks the old tree kindly, and it opens its bark like a coat", Work]
+  - [Magic, "speaks the spell that he has forgotten, and the trunk opens", Attack]
   holds: [recruit]
   rooms: [Ribbon birches, Fallen giant tree]
-  after: He stands barefoot and laughing beside the two rooted boots, his axe over his shoulder.
+  after: The trunk stands wide open, and he stands in front of it, laughing and waving his pointed hat.
+  classic: wizard locked in a tree
 - name: Holy wood thief
   concept: A smug woman with a big saw, sitting on a stack of freshly cut branches that still have holy ribbons on them.
   kind: person

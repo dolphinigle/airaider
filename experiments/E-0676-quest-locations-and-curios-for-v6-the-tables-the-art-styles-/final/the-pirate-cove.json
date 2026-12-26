@@ -179,29 +179,31 @@
    "after": "The heap is dug open with an empty hole in it, and the red cross lies beside it."
   },
   {
-   "name": "Ship's cook",
-   "concept": "A big friendly orc man in an apron, sitting on a stool behind a mountain of potatoes and peeling them with a sigh.",
+   "name": "Sailor on the plank",
+   "concept": "A big orc sailor with roped hands, standing at the end of a plank that sticks out from stacked barrels over a shark's tub.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "tells him that he is a fighter and no potato peeler",
+     "tells him to jump, and catches him as a good captain does",
      "Talk"
     ],
     [
-     "Negotiation",
-     "offers him good pay and no potatoes ever again",
-     "Talk"
+     "Athletics",
+     "runs up the plank, throws him over one shoulder and carries him down",
+     "Work"
     ]
    ],
    "holds": [
     "recruit"
    ],
    "rooms": [
-    "Ship's galley",
-    "Tavern in a ship"
+    "Pirate pier",
+    "Pirate shipyard",
+    "Gun deck"
    ],
-   "after": "He stands behind the potatoes with a huge grin, an iron frying pan on his shoulder and his apron thrown off."
+   "after": "He stands grinning beside the tub with free hands, and the shark looks very disappointed.",
+   "classic": "walking the plank"
   },
   {
    "name": "Pirate on an anchor",
@@ -261,7 +263,7 @@
    "skills": [
     [
      "Cooking",
-     "tastes every barrel and fills the best rum into bottles",
+     "tastes every barrel and pours the best rum into bottles",
      "Work"
     ],
     [
@@ -275,7 +277,8 @@
    ],
    "rooms": [
     "Tavern in a ship",
-    "Pirate pier"
+    "Pirate pier",
+    "Ship's galley"
    ],
    "after": "The sledge is empty except for the tin cup on its chain."
   },

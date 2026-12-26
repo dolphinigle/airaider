@@ -147,15 +147,16 @@ curios:
   holds: [next fight easier]
   rooms: ["Weavers' round house", Round stone huts, Wool dyeing place]
   after: The basket is empty.
-- name: Goat on loose stones
-  concept: A big black goat on top of a heap of loose stones, kicking them down at everybody with its hind legs.
-  kind: animal
+- name: Cyclops shepherd
+  concept: An angry giant in a sheepskin, with one big eye in the middle of his forehead, swinging a shepherd's crook as long as a mast.
+  kind: person
   skills:
-  - [Magic, sends it to sleep with a spell, Attack]
-  - [Animal Handling, scratches it behind the horns until it lies down and dozes off, Work]
+  - [Magic, sends him to sleep with a spell, Attack]
+  - [Cooking, "cooks him a whole kettle of cheese soup, and he falls asleep full and happy", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Pass of stone men, Mountain terraces]
-  after: It sleeps on top of the heap, and not one stone moves.
+  after: He sits there snoring, his one big eye shut and the crook across his knees.
+  classic: cyclops
 - name: Whistling herder
   concept: A woman in a striped poncho on a rock, two fingers in her mouth, whistling the alarm across to the next mountain.
   kind: person

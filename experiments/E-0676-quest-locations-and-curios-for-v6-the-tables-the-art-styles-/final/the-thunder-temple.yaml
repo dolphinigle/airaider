@@ -119,7 +119,7 @@ curios:
   holds: [goods]
   rooms: [Storm bottle store, Thunder chariot shed]
   after: The coat stand is bare, with a small puddle under it.
-- name: Hammer for the worthy
+- name: Hammer nobody can lift
   concept: A silver war hammer on a block of stone, its handle worn smooth by thousands of hands that could not lift it.
   kind: thing
   skills:
@@ -128,7 +128,7 @@ curios:
   holds: [valuable item]
   rooms: [Hall of thunder balls, Temple front]
   after: The stone block is bare, with a dent where the hammer lay.
-  classic: hammer that only the worthy can lift
+  classic: hammer that nobody can lift
 - name: Pilgrims' rain shelter
   concept: A little wooden roof on four posts with a bench under it, thick blankets and a steaming jug of milk.
   kind: thing

@@ -176,12 +176,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: ["Peat diggers' pit", Sunken boat creek]
   after: "He has sunk down to his chin with closed eyes, and the axe lies beside him."
-- name: Hole in the bridge
-  concept: "A short wooden bridge on posts, its whole middle broken out, with grey hands waiting below."
-  kind: thing
+- name: Five-headed hydra
+  concept: A green swamp hydra lying right across the way, its five heads on long necks hissing in five directions.
+  kind: animal
   skills:
-  - [Crafting, nails strong new planks across the hole, Work]
-  - [Magic, lifts the lost planks out of the mud and back into their places, Attack]
+  - [Athletics, runs in and out between the heads until the necks are in a knot, Work]
+  - [Magic, sends a small light flying in and out between the heads until the necks are in a knot, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Road of coffin lids, Field of muddy hands, Sunken boat creek]
-  after: "The bridge is whole again, with a row of planks where the hole was."
+  after: Its five necks are tied in one big knot, and it sits sulking beside the free way.
+  classic: hydra

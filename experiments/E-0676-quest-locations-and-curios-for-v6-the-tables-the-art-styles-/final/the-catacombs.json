@@ -254,18 +254,18 @@
    "after": "The trough is dark and empty, with a little grey dust in it."
   },
   {
-   "name": "Coffin of mushrooms",
-   "concept": "An open wooden coffin on two trestles, filled with dark earth and fat white mushrooms.",
-   "kind": "thing",
+   "name": "Skeleton shopkeeper",
+   "concept": "A skeleton in a shopkeeper's apron behind a dusty little counter full of candles, ropes and lamps, waiting for customers.",
+   "kind": "person",
    "skills": [
     [
-     "Cooking",
-     "picks the tasty ones and strings them up to dry",
-     "Work"
+     "Negotiation",
+     "talks him into a big discount for the living",
+     "Talk"
     ],
     [
-     "Nature",
-     "cuts the ripe ones and packs them in moss",
+     "Roguery",
+     "pays him with old buttons, for he has no eyes to see them",
      "Work"
     ]
    ],
@@ -273,10 +273,11 @@
     "goods"
    ],
    "rooms": [
-    "Shelf grave tunnel",
-    "Tunnel of empty robes"
+    "Fallen street",
+    "Crossing of five tunnels"
    ],
-   "after": "Only dark earth with little white stumps is left in the coffin."
+   "after": "He waves goodbye from behind his bare counter.",
+   "classic": "skeleton shopkeeper"
   },
   {
    "name": "Jewelled skeleton",

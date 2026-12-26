@@ -166,15 +166,16 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: ["Archers' lookout trees", "Wardens' root room"]
   after: She sits there at ease, with her hands in her lap.
-- name: Giant owl
-  concept: A grey owl as tall as a person on a thick fallen branch, its wings spread and its claws lifted to strike.
+- name: Owlbear
+  concept: A huge brown bear with an owl's beak, round eyes and feathers, rearing up on its hind legs with both clawed paws raised.
   kind: animal
   skills:
-  - [Animal Handling, scratches its neck until it turns its head round with pleasure, Work]
+  - [Animal Handling, scratches its feathery neck until it turns its head round with pleasure, Work]
   - [Ranged, "shoots a whistling arrow into the dark, and it turns its head after it", Attack]
   holds: ["danger: one injury"]
   rooms: [Trees of lost lanterns, Split giant tree, Moss-covered tents]
-  after: It sits with folded wings, its head turned all the way round to the back.
+  after: It sits peacefully on its bottom, its owl's head turned all the way round to the back.
+  classic: owlbear
 - name: Rolled-up path
   concept: The forest path itself, rolled up like a thick carpet with grass and flowers on it, lying across the gap between two trees.
   kind: thing

@@ -44,10 +44,11 @@ rooms:
   holds: [fight, curio]
   classic: portrait gallery
 - name: Old music room
-  concept: A high round room with a black grand piano, dusty music stands and torn white curtains at its tall windows.
+  concept: A high round room with a giant pipe organ, dusty music stands and torn white curtains at its tall windows.
   ground: Scratched parquet floor
   cover: indoors
   holds: [fight, curio]
+  classic: music room with an organ
 - name: Dusty attic
   concept: A long attic under bare roof beams, crammed with trunks, birdcages and dress dummies, with one round window at its end.
   ground: Rough dusty boards

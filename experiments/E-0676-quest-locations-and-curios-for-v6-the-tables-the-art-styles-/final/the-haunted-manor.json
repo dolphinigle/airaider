@@ -86,13 +86,14 @@
   },
   {
    "name": "Old music room",
-   "concept": "A high round room with a black grand piano, dusty music stands and torn white curtains at its tall windows.",
+   "concept": "A high round room with a giant pipe organ, dusty music stands and torn white curtains at its tall windows.",
    "ground": "Scratched parquet floor",
    "cover": "indoors",
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "classic": "music room with an organ"
   },
   {
    "name": "Dusty attic",

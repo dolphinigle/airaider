@@ -138,6 +138,7 @@ curios:
   holds: [heals the squad]
   rooms: [Sail loft, Cloud tavern]
   after: The three hammocks hang empty and crumpled, the pillows and blankets on the ground.
+  classic: hammock
 - name: Pirates' cannon
   concept: A big bronze cannon on a wooden carriage with wheels, its mouth turned to the left, a heap of cannonballs beside it.
   kind: thing
@@ -166,15 +167,16 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Cloud docks, Cargo cranes]
   after: She smiles from her high chair and waves everyone on, the brass horn hanging from its arm.
-- name: Runaway propeller
-  concept: A big wooden propeller on an iron stand, whirling so wildly that the whole stand is hopping.
-  kind: thing
+- name: Gremlin in an engine
+  concept: A skinny old imp with goggles and huge round ears, sitting in an open brass engine and throwing screws in all directions.
+  kind: person
   skills:
-  - [Melee, rams a thick beam between its blades, Attack]
-  - [Crafting, jams its axle with a thick beam from behind, Work]
+  - [Melee, slams the lid of the engine shut over it with one blow, Attack]
+  - [Crafting, swings the lid over it and screws it shut, Work]
   holds: ["danger: one injury"]
   rooms: [Engine room, Balloon yard]
-  after: The propeller stands still, with a thick beam stuck between its blades.
+  after: The lid is shut, and the imp looks out sulkily through its little round window.
+  classic: gremlin in a machine
 - name: Raised gangway
   concept: A long wooden gangway pulled up on end between two posts, held by two tight ropes and a rusted winch.
   kind: thing

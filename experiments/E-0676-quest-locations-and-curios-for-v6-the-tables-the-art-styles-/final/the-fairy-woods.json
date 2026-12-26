@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Heap of fairy gold",
-   "concept": "A heap of gold coins on the flat cap of a giant mushroom, half of them already turning into dry brown leaves.",
-   "kind": "thing",
+   "name": "Leprechaun with gold",
+   "concept": "A little old man with a red beard, a green coat and a buckled hat, hammering at a shoe beside a pot full of gold.",
+   "kind": "person",
    "skills": [
     [
-     "Magic",
-     "holds the rest of the gold with a spell, before it is all leaves",
-     "Attack"
+     "Lore",
+     "never looks away from him for a moment, and so he must hand over his gold",
+     "Talk"
     ],
     [
-     "Lore",
-     "wears a coat inside out while picking it up, which breaks any fairy trick",
+     "Artistry",
+     "plays him a fast jig, and he dances until he has forgotten his pot",
      "Work"
     ]
    ],
@@ -149,7 +149,8 @@
     "Fairy ring",
     "Bog of wrong signposts"
    ],
-   "after": "Only a few dry brown leaves are left on the mushroom."
+   "after": "He sits there with folded arms and a grumpy face, and the pot beside him is empty.",
+   "classic": "leprechaun"
   },
   {
    "name": "Box tied to a stump",

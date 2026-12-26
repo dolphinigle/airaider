@@ -66,15 +66,16 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Basket of dirty trousers
-  concept: A huge laundry basket heaped with rich people's dirty trousers, gold coins falling out of the pockets.
-  kind: thing
+- name: King without clothes
+  concept: A proud king in nothing but his crown and spotted underpants, admiring himself in a tall mirror, a fat purse on a stool beside him.
+  kind: person
   skills:
-  - [Roguery, goes through every pocket with two quick fingers, Work]
-  - [Athletics, holds each pair upside down and shakes it hard, Work]
+  - [Tailoring, "praises the fine seams that nobody else can see, and he pays for the new clothes", Talk]
+  - [Negotiation, "tells him that only fools cannot see such clothes, and hands him the bill", Talk]
   holds: [gold]
-  rooms: [Foamy washhouse, Rainbow stairs]
-  after: The trousers hang over the edge of the basket with all their pockets turned inside out.
+  rooms: ["Town tailor's shop", Street of long cloths]
+  after: He bows happily to himself in the mirror, and the stool beside him is empty.
+  classic: emperor's new clothes
 - name: Box in red dye
   concept: A low wooden tub of dark red dye, with the top of a small iron-bound box just showing above the surface.
   kind: thing
