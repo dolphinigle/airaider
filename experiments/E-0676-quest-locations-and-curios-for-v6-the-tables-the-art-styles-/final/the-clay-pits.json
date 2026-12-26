@@ -4,7 +4,7 @@
  "land": "Wastes",
  "rooms": [
   {
-   "name": "Edge of the grey pits",
+   "name": "Edge of grey pits",
    "concept": "A bare grey plain with huge stepped pits, and wooden cranes standing at their edges as far as the eye can see.",
    "ground": "Cracked dry clay",
    "cover": "outdoors",
@@ -152,7 +152,7 @@
    "after": "Only a small flat piece of clay is left on the table, without a coin in it."
   },
   {
-   "name": "Box under a clay foot",
+   "name": "Box under clay foot",
    "concept": "A heavy clay golem without a rune, standing with one foot on a small locked box.",
    "kind": "thing",
    "skills": [
@@ -228,7 +228,7 @@
    "after": "He stands beside the clay man and pouts, both hands stuck together in one hard lump of clay."
   },
   {
-   "name": "Broken golem with a core",
+   "name": "Golem with glowing core",
    "concept": "A broken clay golem sitting on the ground, one arm lying beside it, a ball of blue light glowing in the hole in its chest.",
    "kind": "thing",
    "skills": [
@@ -280,7 +280,7 @@
    "classic": "pottery"
   },
   {
-   "name": "Golem with a golden tongue",
+   "name": "Golem with golden tongue",
    "concept": "A kneeling clay golem with its mouth wide open, a small golden plate with runes lying on its tongue.",
    "kind": "thing",
    "skills": [
@@ -299,7 +299,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Edge of the grey pits",
+    "Edge of grey pits",
     "Clay washing channels"
    ],
    "after": "The golem kneels there with its mouth wide open and nothing on its tongue."
@@ -324,7 +324,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Edge of the grey pits",
+    "Edge of grey pits",
     "Clay diggers' huts"
    ],
    "after": "Only broken clay shells and a few bones lie on the cold ashes."
@@ -381,7 +381,7 @@
    "after": "The wheel stands still, and its cut belt lies on the ground."
   },
   {
-   "name": "Wax man on a ladder",
+   "name": "Wax man on ladder",
    "concept": "A knee-high man of wax on top of a small ladder, stretching to press a glowing rune stamp on a clay man's forehead.",
    "kind": "person",
    "skills": [
@@ -450,7 +450,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Edge of the grey pits",
+    "Edge of grey pits",
     "Deep clay pit",
     "Field of clay men"
    ],

@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Hall of the spike pit",
-   "concept": "A dim roofed hall with a wide pit full of iron spikes, crossed further back by three narrow beams.",
+   "name": "Round spike pit hall",
+   "concept": "A dim round hall whose whole middle is a pit of iron spikes, with broken stone pillars standing in it like stepping stones.",
    "ground": "A broad stone ledge",
    "cover": "indoors",
    "holds": [
@@ -107,7 +107,7 @@
   },
   {
    "name": "Minotaur's den",
-   "concept": "A big roofless hall with a bed of straw as large as a barn floor, and a wall hung with broken shields.",
+   "concept": "A hall with half of its roof gone, a bed of straw as large as a barn floor, and walls full of broken shields.",
    "ground": "Straw-strewn stone",
    "cover": "half covered",
    "holds": [
@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Hall of the spike pit",
+    "Round spike pit hall",
     "Wall of bull dancers"
    ],
    "after": "The steel ball lies in the middle of the little maze, the bars are open and the box is gone."
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Hall of the spike pit",
+    "Round spike pit hall",
     "Tunnel of roots"
    ],
    "after": "The skeleton sits there with its bony hands open and empty.",
@@ -375,7 +375,7 @@
    ],
    "rooms": [
     "Narrow maze passage",
-    "Hall of the spike pit"
+    "Round spike pit hall"
    ],
    "after": "The drum stands still between its rails, with a wedge stuck fast under it."
   },

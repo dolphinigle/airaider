@@ -73,7 +73,7 @@ curios:
   holds: [gold]
   rooms: ["Doctor's waiting room", Room of spare parts]
   after: The jar holds only a handful of buttons at its bottom.
-- name: Golem with a square belly
+- name: Golem with square belly
   concept: A big patchwork golem asleep on a chair, the corners of a small box showing under the stitches of his round belly.
   kind: thing
   skills:
@@ -157,7 +157,7 @@ curios:
   rooms: [Copper cable stairs, Open storm gallery]
   after: The coil stands dark and still, and its cable is cut in two.
   classic: lightning coil
-- name: Shouting head in a jar
+- name: Shouting head in jar
   concept: A bald man's head with a big moustache in a glass jar on a small table, shouting for the doctor.
   kind: person
   skills:

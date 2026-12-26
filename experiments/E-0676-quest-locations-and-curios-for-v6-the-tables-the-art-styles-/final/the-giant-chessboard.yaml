@@ -24,7 +24,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Inside the white tower
-  concept: The round inside of a hollow white castle piece, open at the top, with rows of kings and horses carved into its wall.
+  concept: The round inside of a hollow white castle piece, as high as a tower, with rows of kings and horses carved into its wall.
   ground: A white marble floor
   cover: indoors
   holds: [fight, curio]
@@ -74,7 +74,7 @@ curios:
   rooms: [Endless chess squares, Giant chess clock]
   after: It bows its head, its king lies on its side on the board, and the gold is gone.
   classic: chess player
-- name: Pawn with a loose head
+- name: Pawn with loose head
   concept: A white stone pawn, a little higher than a person, its round head sitting crooked and a small box showing in its hollow neck.
   kind: thing
   skills:
@@ -83,7 +83,7 @@ curios:
   holds: [loot box]
   rooms: [Broken floating squares, Green velvet box]
   after: The pawn's round head lies at its foot, and its hollow neck is empty.
-- name: Knight who lost a bet
+- name: Horse-headed knight
   concept: A lady knight in shining armour with a wooden horse's head over her own, standing on a round base like a chess piece.
   kind: person
   skills:
@@ -120,7 +120,7 @@ curios:
   holds: [goods]
   rooms: [Row of white pawns, Broken floating squares]
   after: The handcart is empty except for black and white splashes.
-- name: Pawn with a golden crown
+- name: Pawn with golden crown
   concept: A little stone pawn with a proud face, as high as a person's chest, wearing a golden crown that is far too big.
   kind: person
   skills:
@@ -166,7 +166,7 @@ curios:
   rooms: [Row of white pawns, Inside the white tower]
   after: The four horse heads stand still, with blinkers over their eyes.
   classic: statues that turn
-- name: Bishop of straight rules
+- name: Strict stone bishop
   concept: A stone bishop, twice as high as a person, with his staff raised to strike everybody who does not walk diagonally.
   kind: person
   skills:

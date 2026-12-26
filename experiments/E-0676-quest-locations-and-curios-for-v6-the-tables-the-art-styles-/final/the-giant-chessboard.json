@@ -46,7 +46,7 @@
   },
   {
    "name": "Inside the white tower",
-   "concept": "The round inside of a hollow white castle piece, open at the top like a crown, with rows of little kings and horses carved into its wall.",
+   "concept": "The round inside of a hollow white castle piece, as high as a tower, with rows of kings and horses carved into its wall.",
    "ground": "A white marble floor",
    "cover": "indoors",
    "holds": [
@@ -106,7 +106,7 @@
   },
   {
    "name": "White king's square",
-   "concept": "A white square in front of a white stone king as high as a mountain, with steps as wide as a street leading up to his foot.",
+   "concept": "A white square in front of a white stone king as high as a mountain, a wide stair leading up to his round foot.",
    "ground": "Shining white marble",
    "cover": "outdoors",
    "holds": [
@@ -153,7 +153,7 @@
    "classic": "chess player"
   },
   {
-   "name": "Pawn with a loose head",
+   "name": "Pawn with loose head",
    "concept": "A white stone pawn, a little higher than a person, its round head sitting crooked and a small box showing in its hollow neck.",
    "kind": "thing",
    "skills": [
@@ -178,7 +178,7 @@
    "after": "The pawn's round head lies at its foot, and its hollow neck is empty."
   },
   {
-   "name": "Knight who lost a bet",
+   "name": "Horse-headed knight",
    "concept": "A lady knight in shining armour with a wooden horse's head over her own, standing on a round base like a chess piece.",
    "kind": "person",
    "skills": [
@@ -279,7 +279,7 @@
    "after": "The handcart is empty except for black and white splashes."
   },
   {
-   "name": "Pawn with a golden crown",
+   "name": "Pawn with golden crown",
    "concept": "A little stone pawn with a proud face, as high as a person's chest, wearing a golden crown that is far too big.",
    "kind": "person",
    "skills": [
@@ -405,7 +405,7 @@
    "classic": "statues that turn"
   },
   {
-   "name": "Bishop of straight rules",
+   "name": "Strict stone bishop",
    "concept": "A stone bishop, twice as high as a person, with his staff raised to strike everybody who does not walk diagonally.",
    "kind": "person",
    "skills": [

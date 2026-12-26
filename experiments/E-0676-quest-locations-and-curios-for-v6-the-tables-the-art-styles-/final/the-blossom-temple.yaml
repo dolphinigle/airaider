@@ -65,14 +65,14 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Hungry wandering monk
-  concept: A big orc monk with prayer beads and a long staff, sitting beside his straw hat and looking sadly into his empty bowl.
+  concept: A big orc monk with prayer beads as big as apples, turning his empty rice bowl upside down to look for one last grain.
   kind: person
   skills:
   - [Cooking, fills his bowl with hot rice and vegetables, Work]
-  - [Negotiation, offers him a place in the company with three meals a day, Talk]
+  - [Leadership, promises him three full bowls a day in the company, Talk]
   holds: [recruit]
   rooms: [Stairs under cherry trees, Red bridge pond]
-  after: He sits there beaming, the straw hat on his head and the staff over his shoulder.
+  after: He sits there beaming, the bowl on his head like a cap and a bag on his back.
   classic: wandering monk
 - name: Offering box thief
   concept: A catfolk woman in a temple robe with very long sleeves, kneeling with both arms around a wooden offering box and shaking it.
@@ -102,14 +102,14 @@ curios:
   rooms: [Temple veranda, Weeping cherry graves]
   after: One of the stone bars is broken out, and there is nothing behind them.
 - name: Crystal cherry tree
-  concept: A small cherry tree in a pot, its blossoms made of clear pink crystal.
+  concept: A small crooked cherry tree growing out of a grey rock, its blossoms made of clear pink crystal.
   kind: thing
   skills:
   - [Tailoring, snips the blossoms off with fine scissors, Work]
   - [Smithing, nips the crystal blossoms off with small pliers, Work]
   holds: [material]
-  rooms: [Golden screen room, Hilltop garden pavilion]
-  after: The small tree stands in its pot with bare brown twigs.
+  rooms: [Bird cage walk, Hilltop garden pavilion]
+  after: The small tree stands on its rock with bare brown twigs.
 - name: Stand of painted fans
   concept: A tall wooden stand with rows of open paper fans, painted with fish, flowers and mountains for the temple's visitors.
   kind: thing

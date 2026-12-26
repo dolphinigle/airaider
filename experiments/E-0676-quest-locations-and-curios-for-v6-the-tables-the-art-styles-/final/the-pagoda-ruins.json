@@ -54,8 +54,8 @@
    ]
   },
   {
-   "name": "Room of clay niches",
-   "concept": "A round, dim room whose walls are nothing but small niches, a little clay statue sitting in each.",
+   "name": "Dragon-painted room",
+   "concept": "The dim ground floor of an old pagoda, its eight walls painted with blue dragons and clouds that are peeling off in big pieces.",
    "ground": "Old red tiles",
    "cover": "indoors",
    "holds": [
@@ -223,7 +223,7 @@
    ],
    "rooms": [
     "Dry lotus pond",
-    "Room of clay niches"
+    "Dragon-painted room"
    ],
    "after": "The stone petals stand wide open, with nothing in the middle."
   },
@@ -398,7 +398,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Room of clay niches",
+    "Dragon-painted room",
     "Stone turtle road",
     "Grass cutters' camp"
    ],

@@ -1,0 +1,459 @@
+{
+ "location": "The unicorn grove",
+ "enemy": "Elven Woods",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Horn-shaped stones",
+   "concept": "A grassy path between two tall white stones, carved in a spiral like unicorn horns.",
+   "ground": "A short-grass path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hoof-print meadow",
+   "concept": "A sunny meadow where white flowers have sprung up in every hoof print, in long winding lines.",
+   "ground": "Short meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great oak tunnel",
+   "concept": "A green tunnel under huge old oaks whose branches meet overhead, with spots of sunlight on the trunks.",
+   "ground": "Soft old leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Little moss shrine",
+   "concept": "A small round stone shrine among red poppies, with a roof of moss and a horse's head over its door.",
+   "ground": "Worn mossy slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Unicorns' drinking pool",
+   "concept": "A round pool of clear water over white pebbles, with ferns and blue irises around it.",
+   "ground": "A flat pebble bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow oak stable",
+   "concept": "The inside of a giant hollow oak, with fresh hay, silver feeding troughs and sunlight coming through a split.",
+   "ground": "Golden straw",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Unicorn grooming room",
+   "concept": "A white wooden room with walls full of brushes, combs and ribbons, and one big round window.",
+   "ground": "Scrubbed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen stone unicorn",
+   "concept": "A stone unicorn as big as a house, lying in the grass under a blanket of moss and daisies.",
+   "ground": "Low flowering grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Poachers' ditch",
+   "concept": "A muddy ditch roofed with cut branches, with nets, empty cages and a cold fireplace hidden inside.",
+   "ground": "Trampled mud",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Oak of rusty swords",
+   "concept": "An old oak with dozens of rusty swords stuck in its trunk by knights who swore peace here.",
+   "ground": "Bare earth and roots",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rearing unicorn temple",
+   "concept": "A ring of mossy marble columns under the open sky, around a white stone unicorn as high as a tower.",
+   "ground": "Cracked marble slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Thousand-year oak",
+   "concept": "An oak as wide as a castle in the middle of a flower meadow, with silver ribbons and garlands in all its branches.",
+   "ground": "Thick green clover",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden horseshoes",
+   "concept": "A wooden post with a dozen horseshoes of pure gold nailed to it for luck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the nails out with pincers",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the horseshoes off with a hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Hollow oak stable",
+    "Poachers' ditch"
+   ],
+   "after": "The wooden post is bare and full of nail holes."
+  },
+  {
+   "name": "Licked salt block",
+   "concept": "A white salt block as high as a person's chest, licked so thin by the unicorns that a small box shows inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips a hole into the salt with a pickaxe",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "pours a kettle of boiling water over it until a hole melts",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Hoof-print meadow",
+    "Unicorns' drinking pool"
+   ],
+   "after": "The salt block has a big hole in it, and the box is gone."
+  },
+  {
+   "name": "Dragonkin with daisies",
+   "concept": "A scarred dragonkin man with a huge axe, sitting on a rock and blushing, a wreath of daisies on his horns.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "swears that nobody in the company will ever laugh at him",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "puts on a wreath of daisies too and plays him a cheerful tune",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Fallen stone unicorn",
+    "Oak of rusty swords"
+   ],
+   "after": "He stands there grinning, the axe over his shoulder and the wreath still on his horns."
+  },
+  {
+   "name": "Poacher with a sack",
+   "concept": "A wolfkin woman in a hunter's coat, holding a big sack open behind a carrot and waiting for a unicorn.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and pulls the sack over her from behind",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that she jumps into her own sack",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Poachers' ditch",
+    "Great oak tunnel"
+   ],
+   "after": "She sits in her own sack, which is tied shut around her neck, with a sour face and the carrot beside her.",
+   "classic": "poacher; in a sack to the neck"
+  },
+  {
+   "name": "Unicorn hair bush",
+   "concept": "A hawthorn bush with long silver-white hairs caught in its thorns, shining like moonlight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the hairs onto a spool without breaking one",
+     "Work"
+    ],
+    [
+     "Nature",
+     "bends the thorns aside and gathers the hairs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Great oak tunnel",
+    "Unicorns' drinking pool"
+   ],
+   "after": "The bush has only green leaves and thorns left.",
+   "classic": "unicorn hair on a branch"
+  },
+  {
+   "name": "Stand of sugar cones",
+   "concept": "A wooden stand with a dozen tall white sugar cones in blue paper, the favourite treat of the unicorns.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "breaks off a crumb to taste, and wraps them up against the damp",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "packs them into a crate of straw, so that none breaks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Unicorn grooming room",
+    "Hollow oak stable"
+   ],
+   "after": "The wooden stand is empty, with a few white crumbs on it."
+  },
+  {
+   "name": "Golden bridle",
+   "concept": "An old stone horse's head on a post, wearing a golden bridle set with pearls.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the old knot that holds it and unties it",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the heavy stone head and slips the bridle off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Little moss shrine",
+    "Fallen stone unicorn"
+   ],
+   "after": "The stone head on the post wears no bridle any more."
+  },
+  {
+   "name": "Wounded unicorn",
+   "concept": "A white unicorn lying in the grass with an arrow in its leg and tears in its eyes.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Doctor",
+     "draws the arrow and binds the leg, and its horn heals everyone",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "calms it, draws the arrow and binds the leg, and its horn heals everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Oak of rusty swords",
+    "Horn-shaped stones"
+   ],
+   "after": "It lies there content with a clean white bandage on its leg and a softly glowing horn.",
+   "classic": "wounded unicorn"
+  },
+  {
+   "name": "Tub of unicorn glitter",
+   "concept": "A wooden tub full of sparkling silver dust, brushed out of the unicorns' coats.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "fills it into little bags that burst in the wardens' eyes",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "ties a little bag of it to every arrow, to blind the wardens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Unicorn grooming room",
+    "Hollow oak stable"
+   ],
+   "after": "The tub is empty, with a little silver sparkle left on its edge."
+  },
+  {
+   "name": "Crackling rainbow",
+   "concept": "A small rainbow between two mossy stones, crackling and spraying hot coloured sparks to all sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts it out with a cloud of cold mist",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "calms the holy light with a prayer until it fades",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Horn-shaped stones",
+    "Little moss shrine"
+   ],
+   "after": "The two mossy stones stand alone, with no rainbow and no sparks between them."
+  },
+  {
+   "name": "Keeper with silver whistle",
+   "concept": "An elf woman in a white apron with a bucket and a brush, lifting a silver whistle to call the wardens.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "swears that the squad hunts poachers and no unicorns",
+     "Talk"
+    ],
+    [
+     "Alchemy",
+     "gives her a powder that makes every unicorn coat shine",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hollow oak stable",
+    "Hoof-print meadow"
+   ],
+   "after": "She smiles and nods, and the silver whistle hangs from its cord around her neck."
+  },
+  {
+   "name": "Jealous unicorn",
+   "concept": "A proud white unicorn scraping the ground with one hoof, its head lowered and its long horn pointing at the squad.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "speaks to it softly and holds out an open hand",
+     "Talk"
+    ],
+    [
+     "Survival",
+     "stands quite still and looks at the ground until it calms down",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Unicorns' drinking pool",
+    "Great oak tunnel",
+    "Oak of rusty swords"
+   ],
+   "after": "It stands there calmly with its head high."
+  },
+  {
+   "name": "Gate with spiral lock",
+   "concept": "A white stone double gate between two posts, its keyhole a deep spiral made for a unicorn's horn.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "carves a wooden horn that fits, and turns it in the lock",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "bends a wire into a spiral and picks the lock with it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Horn-shaped stones",
+    "Little moss shrine",
+    "Fallen stone unicorn"
+   ],
+   "after": "Both halves of the gate stand wide open."
+  }
+ ]
+}

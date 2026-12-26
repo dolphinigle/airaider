@@ -15,7 +15,7 @@
   },
   {
    "name": "Green bamboo path",
-   "concept": "A dense forest of green bamboo as high as towers, with a stone path disappearing between the straight stems.",
+   "concept": "A stone path winding away into a forest of giant bamboo, thin green sunbeams falling between stems as high as towers.",
    "ground": "Broad old paving stones",
    "cover": "outdoors",
    "holds": [
@@ -178,18 +178,18 @@
    "after": "She lies rolled up in the mat like a rice roll, tied with string, only her sour face and her bound hands looking out."
   },
   {
-   "name": "Wind chime of coins",
-   "concept": "A wooden frame as tall as a person, hung with long strings of gold coins that tinkle in the wind.",
+   "name": "Umbrella full of coins",
+   "concept": "A big red paper umbrella standing upside down in a bamboo stand, full of gold coins that travellers have thrown in for luck.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "snips the strings over a cloth, without a sound",
+     "snips a hole in the paper and lets the coins run into a bag",
      "Work"
     ],
     [
      "Ranged",
-     "shoots through the strings, one after the other",
+     "shoots a hole through the paper, and all the coins pour out",
      "Attack"
     ]
    ],
@@ -198,9 +198,9 @@
    ],
    "rooms": [
     "Bamboo gate road",
-    "Bamboo water pipes"
+    "Teahouse garden"
    ],
-   "after": "The frame stands there with a few short ends of string and not a single coin."
+   "after": "The umbrella has a big hole in its middle, and there is not one coin left in it."
   },
   {
    "name": "Panda with a box",
@@ -406,18 +406,18 @@
    "after": "He has pushed the basket up from his face and peers into his silent flute with one eye."
   },
   {
-   "name": "Spiked log on bamboo",
-   "concept": "A bamboo bent down like a bow and held by one thin rope, with a log full of spikes tied to its tip.",
+   "name": "Spinning spiked log",
+   "concept": "A log full of long spikes, spinning fast between two posts, driven by a little bamboo water wheel at its end.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "holds the bamboo fast and lets it up slowly, hand over hand",
+     "grabs the wheel and shoves a thick bamboo between its spokes",
      "Work"
     ],
     [
      "Crafting",
-     "ties on a longer rope and lets it up slowly from the side",
+     "jams the wheel with a thick bamboo at the right moment",
      "Work"
     ]
    ],
@@ -425,10 +425,10 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Green bamboo path",
-    "Bamboo gate road"
+    "Bamboo water pipes",
+    "Three-bridge brook"
    ],
-   "after": "The bamboo stands up straight, with the spiked log dangling high at its tip, out of reach.",
+   "after": "The log stands still, with a thick bamboo stuck between the spokes of the wheel.",
    "classic": "spiked log"
   },
   {

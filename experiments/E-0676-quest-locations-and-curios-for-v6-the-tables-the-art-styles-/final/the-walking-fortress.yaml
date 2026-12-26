@@ -7,7 +7,7 @@ rooms:
   ground: Crushed flat earth
   cover: half covered
   holds: [fight, curio]
-- name: Iron stairs up a leg
+- name: Foot of the fortress
   concept: A stone foot as big as a farmhouse, with an iron staircase bolted to the leg above it.
   ground: Dry trampled mud
   cover: outdoors
@@ -43,7 +43,7 @@ rooms:
   ground: Smooth black stone
   cover: indoors
   holds: [fight, curio]
-- name: Deck of the throwing arm
+- name: Throwing arm deck
   concept: A wide open roof with one gigantic stone arm in its middle, built to throw rocks, beside a hill of boulders.
   ground: Bare stone slabs
   cover: outdoors
@@ -71,7 +71,7 @@ curios:
   - [Mining, digs the coins out from under the boards with a pickaxe, Work]
   - [Smithing, bends the crushed iron fittings apart and pulls the money bag out, Work]
   holds: [gold]
-  rooms: [Between the stone legs, Iron stairs up a leg]
+  rooms: [Between the stone legs, Foot of the fortress]
   after: The cart is only splintered boards and one crooked wheel, without a single coin.
 - name: Box between gears
   concept: Two stone gear wheels on an iron stand, stuck fast because a small iron box is jammed between their teeth.
@@ -82,7 +82,7 @@ curios:
   holds: [loot box]
   rooms: [Stone knee joint, Cargo hatch room]
   after: The two gear wheels turn slowly, with nothing between their teeth.
-- name: Inventor with a broken dishwasher
+- name: Dishwasher inventor
   concept: A wolfkin man in goggles, covered in foam, sitting sadly between broken plates beside the dishwashing machine that he has invented.
   kind: person
   skills:
@@ -163,7 +163,7 @@ curios:
   - [Doctor, presses the right spot on his wrist until he feels better, Work]
   - [Alchemy, mixes him a powder for his stomach, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Between the stone legs, Deck of the throwing arm]
+  rooms: [Between the stone legs, Throwing arm deck]
   after: He leans on the upside-down bucket with rosy cheeks, breathing deeply and smiling.
 - name: Kicking stone leg
   concept: A stone leg in an iron frame, twice as high as a person, kicking forwards again and again.
@@ -172,7 +172,7 @@ curios:
   - [Doctor, taps it on just the right spot below the knee, Work]
   - [Melee, knocks the pin out of its hip with one blow, Attack]
   holds: ["danger: one injury"]
-  rooms: [Iron stairs up a leg, Lever and gear room, Deck of the throwing arm]
+  rooms: [Foot of the fortress, Lever and gear room, Throwing arm deck]
   after: The leg hangs straight down in its frame and does not move.
 - name: Glowing rune door
   concept: A heavy stone door in a thick stone frame, covered all over with angry red glowing runes.
@@ -181,6 +181,6 @@ curios:
   - [Lore, touches the runes in the order in which they must be read, Work]
   - [Spirit, drives the anger out of the runes with holy light, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Iron stairs up a leg, Stone knee joint, Cargo hatch room]
+  rooms: [Foot of the fortress, Stone knee joint, Cargo hatch room]
   after: The stone door stands wide open, and its runes glow a calm blue.
   classic: rune door

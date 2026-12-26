@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Stranded poet
-  concept: An elf man in a wet silk robe, sitting on a wine jar and looking for the last line of his poem.
+  concept: An elf man in a wet silk robe, sitting on a wine jar with a scroll and looking for the last line of his poem.
   kind: person
   skills:
   - [Artistry, finds the last line for him, Work]
@@ -83,15 +83,15 @@ curios:
   rooms: [Kitchen boat, "Bird fishers' bank"]
   after: She sits in the basket with its lid tied down, only her sour face and her bound hands looking out.
   classic: pirate; in a basket with the lid tied
-- name: Fishing bird with gold
-  concept: A black cormorant on a wooden perch, its neck swollen with swallowed gold coins, one of them still in its beak.
-  kind: animal
+- name: Rice jar with gold
+  concept: A big open clay jar full of white rice, in which somebody has hidden gold coins that glitter between the grains.
+  kind: thing
   skills:
-  - [Animal Handling, strokes its neck upwards until it has spat out every coin, Work]
-  - [Doctor, tickles its throat with a feather until it coughs up all the coins, Work]
+  - [Mining, "washes the rice in a pan like river sand, until only the gold is left", Work]
+  - [Cooking, pours the rice through a sieve and keeps what does not belong in it, Work]
   holds: [gold]
-  rooms: [Rope ferry landing, "Bird fishers' bank"]
-  after: It sits on the perch with a thin neck and an empty, open beak.
+  rooms: [Kitchen boat, Houses on the cliff, Rope ferry landing]
+  after: The jar is full of plain white rice, without a single coin.
 - name: Dragon head with box
   concept: The carved dragon's head of a racing boat on a wooden stand, a small locked box between its painted teeth.
   kind: thing

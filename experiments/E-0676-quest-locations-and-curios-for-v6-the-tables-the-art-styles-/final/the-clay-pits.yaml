@@ -2,7 +2,7 @@ location: The clay pits
 enemy: Golems
 land: Wastes
 rooms:
-- name: Edge of the grey pits
+- name: Edge of grey pits
   concept: A bare grey plain with huge stepped pits, and wooden cranes standing at their edges as far as the eye can see.
   ground: Cracked dry clay
   cover: outdoors
@@ -73,7 +73,7 @@ curios:
   holds: [gold]
   rooms: [Clay washing channels, "Clay diggers' huts"]
   after: Only a small flat piece of clay is left on the table, without a coin in it.
-- name: Box under a clay foot
+- name: Box under clay foot
   concept: A heavy clay golem without a rune, standing with one foot on a small locked box.
   kind: thing
   skills:
@@ -101,7 +101,7 @@ curios:
   holds: [captive]
   rooms: [Golem workshop, Glaze painting shed]
   after: He stands beside the clay man and pouts, both hands stuck together in one hard lump of clay.
-- name: Broken golem with a core
+- name: Golem with glowing core
   concept: A broken clay golem sitting on the ground, one arm lying beside it, a ball of blue light glowing in the hole in its chest.
   kind: thing
   skills:
@@ -121,14 +121,14 @@ curios:
   rooms: [Snake-shaped kiln, "Clay diggers' huts"]
   after: The pallet is empty except for one cracked bowl.
   classic: pottery
-- name: Golem with a golden tongue
+- name: Golem with golden tongue
   concept: A kneeling clay golem with its mouth wide open, a small golden plate with runes lying on its tongue.
   kind: thing
   skills:
   - [Lore, "says the word that stops it from biting, and takes the plate out", Work]
   - [Roguery, slips the plate out with two quick fingers, Work]
   holds: [valuable item]
-  rooms: [Edge of the grey pits, Clay washing channels]
+  rooms: [Edge of grey pits, Clay washing channels]
   after: The golem kneels there with its mouth wide open and nothing on its tongue.
 - name: Chicken baked in clay
   concept: A small campfire with four big balls of clay in its embers, one broken open with a steaming roast chicken inside.
@@ -137,7 +137,7 @@ curios:
   - [Cooking, seasons the chickens and shares them out, "Work, then all Rest"]
   - [Survival, cracks the clay at the right moment and shares out the meat, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Edge of the grey pits, "Clay diggers' huts"]
+  rooms: [Edge of grey pits, "Clay diggers' huts"]
   after: Only broken clay shells and a few bones lie on the cold ashes.
 - name: Rack of clay tools
   concept: A wooden rack full of big mallets, scrapers and cutting wires for working clay.
@@ -158,7 +158,7 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Golem workshop, Glaze painting shed]
   after: The wheel stands still, and its cut belt lies on the ground.
-- name: Wax man on a ladder
+- name: Wax man on ladder
   concept: A knee-high man of wax on top of a small ladder, stretching to press a glowing rune stamp on a clay man's forehead.
   kind: person
   skills:
@@ -183,5 +183,5 @@ curios:
   - [Mining, digs a way through its mouth with a spade, Work]
   - [Artistry, models its mouth into a big yawn, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Edge of the grey pits, Deep clay pit, Field of clay men]
+  rooms: [Edge of grey pits, Deep clay pit, Field of clay men]
   after: Its mouth stands wide open like a gate, and the way leads right through it.

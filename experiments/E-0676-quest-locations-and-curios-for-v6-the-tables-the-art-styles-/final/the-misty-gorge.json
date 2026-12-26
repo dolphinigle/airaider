@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Stranded poet",
-   "concept": "An elf man in a wet silk robe, sitting on a wine jar and looking for the last line of his poem.",
+   "concept": "An elf man in a wet silk robe, sitting on a wine jar with a scroll and looking for the last line of his poem.",
    "kind": "person",
    "skills": [
     [
@@ -178,18 +178,18 @@
    "classic": "pirate; in a basket with the lid tied"
   },
   {
-   "name": "Fishing bird with gold",
-   "concept": "A black cormorant on a wooden perch, its neck swollen with swallowed gold coins, one of them still in its beak.",
-   "kind": "animal",
+   "name": "Rice jar with gold",
+   "concept": "A big open clay jar full of white rice, in which somebody has hidden gold coins that glitter between the grains.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "strokes its neck upwards until it has spat out every coin",
+     "Mining",
+     "washes the rice in a pan like river sand, until only the gold is left",
      "Work"
     ],
     [
-     "Doctor",
-     "tickles its throat with a feather until it coughs up all the coins",
+     "Cooking",
+     "pours the rice through a sieve and keeps what does not belong in it",
      "Work"
     ]
    ],
@@ -197,10 +197,11 @@
     "gold"
    ],
    "rooms": [
-    "Rope ferry landing",
-    "Bird fishers' bank"
+    "Kitchen boat",
+    "Houses on the cliff",
+    "Rope ferry landing"
    ],
-   "after": "It sits on the perch with a thin neck and an empty, open beak."
+   "after": "The jar is full of plain white rice, without a single coin."
   },
   {
    "name": "Dragon head with box",

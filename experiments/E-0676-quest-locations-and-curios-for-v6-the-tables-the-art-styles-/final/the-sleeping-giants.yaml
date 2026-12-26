@@ -7,7 +7,7 @@ rooms:
   ground: Short meadow grass
   cover: outdoors
   holds: [fight, curio]
-- name: Hut in a stone hand
+- name: Hut in stone hand
   concept: A shepherd's hut with a crooked chimney, standing in the palm of a huge mossy stone hand that lies open in the grass.
   ground: A trodden grass yard
   cover: outdoors
@@ -89,7 +89,7 @@ curios:
   - [Leadership, promises her battles in which she can drum as loudly as she likes, Talk]
   - [Negotiation, offers her good pay to drum far away from sleeping giants, Talk]
   holds: [recruit]
-  rooms: [Hut in a stone hand, Under the stone knee]
+  rooms: [Hut in stone hand, Under the stone knee]
   after: She sits there beaming, both drumsticks raised high and a travel bag on her back.
 - name: Rune painter
   concept: An elf woman in a leather apron full of paint, kneeling at a boulder and painting a glowing red rune on it to wake it.
@@ -116,9 +116,9 @@ curios:
   - [Nature, sorts out the poisonous ones and takes the good ones, Work]
   - [Cooking, "smells which ones make the best soup, and packs them up", Work]
   holds: [goods]
-  rooms: [Hut in a stone hand, Cave under the beard]
+  rooms: [Hut in stone hand, Cave under the beard]
   after: The wooden frame is bare except for one red spotted mushroom.
-- name: Golden chisel in a boulder
+- name: Golden chisel in boulder
   concept: A golden chisel stuck deep in a mossy boulder, with a ring of blue runes glowing around it.
   kind: thing
   skills:
@@ -134,7 +134,7 @@ curios:
   - [Nature, "brings her the one herb she is missing, and she treats everyone", Work]
   - [Doctor, "helps her to rub the ointment on everyone's wounds", Work]
   holds: [heals the squad]
-  rooms: [Hut in a stone hand, Nose waterfall]
+  rooms: [Hut in stone hand, Nose waterfall]
   after: She sits there with a proud smile and green hands, the pot beside her scraped empty.
   classic: herb woman
 - name: Rack of felt slippers
@@ -156,7 +156,7 @@ curios:
   rooms: [Under the stone knee, "Giant's wooded back"]
   after: He sleeps on with a calm face and his mouth shut, and the flowers are gone from his nose.
   classic: sleeping giant
-- name: Wax man with a trumpet
+- name: Wax man with trumpet
   concept: A spiteful little man of yellow wax, no higher than a knee, on a boulder with a trumpet, about to wake the giants.
   kind: person
   skills:

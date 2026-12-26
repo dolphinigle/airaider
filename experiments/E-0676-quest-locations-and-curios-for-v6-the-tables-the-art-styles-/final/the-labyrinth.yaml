@@ -23,7 +23,7 @@ rooms:
   ground: Chalky stone slabs
   cover: outdoors
   holds: [fight, curio]
-- name: Hall of the spike pit
+- name: Round spike pit hall
   concept: A dim round hall whose whole middle is a pit of iron spikes, with broken stone pillars standing in it like stepping stones.
   ground: A broad stone ledge
   cover: indoors
@@ -55,7 +55,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: "Minotaur's den"
-  concept: A big roofless hall with a bed of straw as large as a barn floor, and a wall hung with broken shields.
+  concept: A hall with half of its roof gone, a bed of straw as large as a barn floor, and walls full of broken shields.
   ground: Straw-strewn stone
   cover: half covered
   holds: [fight, boss]
@@ -81,7 +81,7 @@ curios:
   - [Roguery, steers the ball to the middle with a very steady hand, Work]
   - [Crafting, tips the table with wedges until the ball rolls to the middle, Work]
   holds: [loot box]
-  rooms: [Hall of the spike pit, Wall of bull dancers]
+  rooms: [Round spike pit hall, Wall of bull dancers]
   after: The steel ball lies in the middle of the little maze, the bars are open and the box is gone.
 - name: Desperate map maker
   concept: A catfolk man with a pencil behind each ear, sitting in a heap of crumpled maps and tearing at his hair.
@@ -127,7 +127,7 @@ curios:
   - [Spirit, "says a prayer for the lost traveller, and the fingers open", Work]
   - [Tailoring, winds the thread off without breaking it, Work]
   holds: [valuable item]
-  rooms: [Hall of the spike pit, Tunnel of roots]
+  rooms: [Round spike pit hall, Tunnel of roots]
   after: The skeleton sits there with its bony hands open and empty.
   classic: skeleton holding something
 - name: Stack of pancakes
@@ -155,7 +155,7 @@ curios:
   - [Smithing, hammers an iron wedge under it, Work]
   - [Athletics, holds it back with both arms and kicks a wedge under it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Narrow maze passage, Hall of the spike pit]
+  rooms: [Narrow maze passage, Round spike pit hall]
   after: The drum stands still between its rails, with a wedge stuck fast under it.
 - name: Man shouting for help
   concept: An elf man in torn travelling clothes on a stone block, his hands around his mouth, shouting so loudly that every golem will hear.

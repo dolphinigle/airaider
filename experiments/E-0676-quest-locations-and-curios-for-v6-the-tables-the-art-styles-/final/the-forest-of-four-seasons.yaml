@@ -1,0 +1,186 @@
+location: The forest of four seasons
+enemy: Elven Woods
+land: Otherworld
+rooms:
+- name: Edge of four colours
+  concept: The edge of a forest whose treetops are pink, green, red and white, in four great stripes side by side.
+  ground: A grassy field path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blossom slope
+  concept: A gentle slope of cherry trees in full pink blossom, with yellow daffodils below them.
+  ground: Grass and fallen petals
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thawing brook
+  concept: A brook breaking out of thick ice, with deep snow on its far bank and snowdrops along the near one.
+  ground: Wet spring grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunflower clearing
+  concept: A hot clearing ringed by sunflowers as high as houses, under deep green trees.
+  ground: Dry yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Warm forest pool
+  concept: A warm green pool with water lilies, a small wooden jetty and a rope swing on a big lime tree.
+  ground: A flat sandy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red maple road
+  concept: A forest road between tall red maples, with fallen leaves piled up like walls on both sides.
+  ground: Flat red leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Autumn mushroom wood
+  concept: Old golden oaks in thin mist, with brown mushrooms as big as stools between their roots.
+  ground: Damp brown leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Snowed-in fir wood
+  concept: Dark fir trees bent under thick snow, with icicles on every branch and blue shadows between them.
+  ground: Hard flat snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hut with four windows
+  concept: A round log room with four windows, one full of blossom, one of sunshine, one of red leaves and one of snow.
+  ground: Worn floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Half-snowy path
+  concept: A straight path with bare snowy trees all along one side and green flowering trees all along the other.
+  ground: Half snow, half grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tree of four seasons
+  concept: A giant tree with four sides, one in blossom, one in green leaves, one in red leaves and one bare and snowy.
+  ground: Smooth bare earth
+  cover: outdoors
+  holds: [fight, boss]
+- name: Four season thrones
+  concept: A round clearing with four high stone chairs, overgrown with blossom, with wheat, with red leaves and with ice.
+  ground: Flat round paving stones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Sheaf of golden wheat
+  concept: A sheaf of wheat as high as a person, standing upright, with ears of real gold.
+  kind: thing
+  skills:
+  - [Cooking, threshes out the golden grains as a baker would, Work]
+  - [Smithing, snips the golden ears off with shears, Work]
+  holds: [gold]
+  rooms: [Sunflower clearing, Edge of four colours]
+  after: Only a bundle of plain yellow straw is left standing.
+- name: Box in snow globe
+  concept: "A glass ball as high as a person's chest on a wooden foot, with snow falling around a small locked box inside."
+  kind: thing
+  skills:
+  - [Magic, melts a round hole into the glass, Attack]
+  - [Crafting, cuts a round hole into the glass with a diamond, Work]
+  holds: [loot box]
+  rooms: [Hut with four windows, Blossom slope]
+  after: The glass ball has a round hole in it, and only a little heap of snow is left inside.
+- name: Bride in the leaves
+  concept: An orc woman in a white lace wedding dress, hiding up to her waist in a heap of red leaves.
+  kind: person
+  skills:
+  - [Tailoring, "cuts the long dress short, so that she can run and fight in it", Work]
+  - [Leadership, promises her that the company will stand between her and the groom, Talk]
+  holds: [recruit]
+  rooms: [Autumn mushroom wood, Half-snowy path]
+  after: She stands laughing on the scattered leaves with fists on her hips, the dress short and the veil thrown off.
+  classic: runaway bride
+- name: Dancer at ribbon pole
+  concept: An elf sword dancer in green silk with a wooden sword, practising her steps around a tall pole hung with coloured ribbons.
+  kind: person
+  skills:
+  - [Artistry, "dances with her, round and round, until she is wound up in the ribbons", Work]
+  - [Athletics, grabs the ribbons and runs round her faster than she can turn, Work]
+  holds: [captive]
+  rooms: [Blossom slope, Warm forest pool]
+  after: She stands tied to the pole in coloured ribbons from her shoulders to her knees, wrists too, and sulks.
+  classic: tied to a post
+- name: Herb of four seasons
+  concept: A knee-high herb on a small mound of moss, with one white leaf, one pink, one green and one red.
+  kind: thing
+  skills:
+  - [Nature, "cuts it below the lowest leaf, so that it will grow again", Work]
+  - [Doctor, "cuts it and lays it between wet cloths, for doctors dream of this herb", Work]
+  holds: [material]
+  rooms: [Half-snowy path, Thawing brook]
+  after: The small mound has only a short cut stem on it.
+  classic: rare herb
+- name: Coat stand
+  concept: A big wooden coat stand hung with straw hats, raincoats, woollen scarves and fur coats.
+  kind: thing
+  skills:
+  - [Tailoring, picks out the best cloth and folds everything up small, Work]
+  - [Survival, "takes what truly keeps out rain, sun and snow", Work]
+  holds: [goods]
+  rooms: [Hut with four windows, Edge of four colours]
+  after: The coat stand is bare.
+- name: Hourglass of seasons
+  concept: A golden hourglass on a stone post, with petals, leaves and snowflakes trickling through it in place of sand.
+  kind: thing
+  skills:
+  - [Lore, knows the one moment between two seasons when it can be lifted off, Work]
+  - [Spirit, asks the spirits of the four seasons for it with a prayer, Work]
+  holds: [valuable item]
+  rooms: [Hut with four windows, Half-snowy path]
+  after: The stone post is bare, with a few petals and a little snow on it.
+  classic: hourglass
+- name: Tree of all fruits
+  concept: A small tree with cherries, pears, oranges and plums all ripe on it at once.
+  kind: thing
+  skills:
+  - [Cooking, cuts up a big fruit salad for everyone, "Work, then all Rest"]
+  - [Survival, picks the ripest ones and shares them out, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Warm forest pool, Sunflower clearing]
+  after: The tree has only green leaves left, with a heap of peels and stones at its foot.
+- name: Season dial
+  concept: A round stone dial on a post, carved with a blossom, a sun, a leaf and a snowflake, with a heavy bronze arrow.
+  kind: thing
+  skills:
+  - [Athletics, "heaves the arrow round to the sun, and the wardens grow hot and sleepy", Work]
+  - [Lore, "sets the arrow to high summer, and the wardens grow hot and sleepy", Work]
+  holds: [next fight easier]
+  rooms: [Snowed-in fir wood, Thawing brook]
+  after: The arrow points straight at the carved sun, and the whole dial glows with heat.
+- name: Spitting sunflower
+  concept: A sunflower twice as high as a person, turning its angry face to the squad and spitting seeds as hard as stones.
+  kind: thing
+  skills:
+  - [Nature, makes it believe with a small dark cloud that night has come, Attack]
+  - [Ranged, shoots at its stem until it hangs its head, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Blossom slope, Red maple road]
+  after: It hangs its big head, its petals are closed, and it spits no more.
+- name: Druid with ice flute
+  concept: An elf man in white furs on a block of ice, lifting a flute of ice to call a blizzard down on the squad.
+  kind: person
+  skills:
+  - [Intimidation, roars so loudly that the flute cracks in his hands, Angry]
+  - [Artistry, sings one note so high that the flute cracks in his hands, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Snowed-in fir wood, Thawing brook]
+  after: He sits there with a red nose and empty hands, and the ice flute lies in pieces at his feet.
+- name: Giant angry turkey
+  concept: A turkey as tall as a person, its tail spread wide and its head bright red, scraping the ground with sharp claws.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes its neck feathers until it sits down, Work]
+  - [Cooking, "shows it a big roasting pan, and it sits down very politely", Work]
+  holds: ["danger: one injury"]
+  rooms: [Red maple road, Autumn mushroom wood, Sunflower clearing]
+  after: It sits flat on the ground with its tail folded and its head pulled in.
+- name: Snowdrift in blossom
+  concept: A snowdrift twice as high as a person between two blossoming cherry trees, blocking the way.
+  kind: thing
+  skills:
+  - [Mining, digs a way through with a shovel, Work]
+  - [Alchemy, throws salt on it until a way melts through, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Thawing brook, Red maple road, Edge of four colours]
+  after: There is a wide path through the middle of the snow, between the two cherry trees.

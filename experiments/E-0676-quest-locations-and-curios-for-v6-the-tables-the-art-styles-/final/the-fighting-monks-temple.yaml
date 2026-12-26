@@ -19,7 +19,7 @@ rooms:
   holds: [fight, curio]
   classic: training yard with dummies
 - name: Field of posts
-  concept: Dozens of thick wooden posts of all heights, standing close together for fights on top of them, with only clouds behind.
+  concept: Dozens of tall wooden posts rising out of a misty gap in the mountain, their flat tops worn smooth by fighting feet.
   ground: Bare flat rock
   cover: outdoors
   holds: [fight, curio]
@@ -82,7 +82,7 @@ curios:
   - [Leadership, "orders him, just like his abbot, to put the yoke on himself", Talk]
   holds: [captive]
   rooms: [Gate of bronze fists, Long weapon hall]
-  after: He sits there with his neck in the wide yoke and his wrists roped, a steamed bun lying on it, just too far away to bite.
+  after: He sits with his neck in the wide yoke and his wrists roped, a steamed bun on it just too far away to bite.
   classic: wooden yoke
 - name: Pot of hot sand
   concept: An iron pot on a small glowing stove, full of hot sand with gold coins in it, for anybody who dares to reach in.

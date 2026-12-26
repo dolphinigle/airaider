@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Hungry wandering monk",
-   "concept": "A big orc monk with prayer beads and a long staff, sitting beside his straw hat and looking sadly into his empty bowl.",
+   "concept": "A big orc monk with prayer beads as big as apples, turning his empty rice bowl upside down to look for one last grain.",
    "kind": "person",
    "skills": [
     [
@@ -137,8 +137,8 @@
      "Work"
     ],
     [
-     "Negotiation",
-     "offers him a place in the company with three meals a day",
+     "Leadership",
+     "promises him three full bowls a day in the company",
      "Talk"
     ]
    ],
@@ -149,7 +149,7 @@
     "Stairs under cherry trees",
     "Red bridge pond"
    ],
-   "after": "He sits there beaming, the straw hat on his head and the staff over his shoulder.",
+   "after": "He sits there beaming, the bowl on his head like a cap and a bag on his back.",
    "classic": "wandering monk"
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "name": "Crystal cherry tree",
-   "concept": "A small cherry tree in a pot, its blossoms made of clear pink crystal.",
+   "concept": "A small crooked cherry tree growing out of a grey rock, its blossoms made of clear pink crystal.",
    "kind": "thing",
    "skills": [
     [
@@ -247,10 +247,10 @@
     "material"
    ],
    "rooms": [
-    "Golden screen room",
+    "Bird cage walk",
     "Hilltop garden pavilion"
    ],
-   "after": "The small tree stands in its pot with bare brown twigs."
+   "after": "The small tree stands on its rock with bare brown twigs."
   },
   {
    "name": "Stand of painted fans",

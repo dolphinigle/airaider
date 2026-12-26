@@ -253,18 +253,18 @@
    "after": "The boulder is hollow and grey, with only a little red dust inside."
   },
   {
-   "name": "Rack of drying noodles",
-   "concept": "A tall bamboo rack hung with noodles as long as curtains, drying in the air.",
+   "name": "Giant jar of cabbage",
+   "concept": "A brown clay jar as tall as a person, full of pickled cabbage, with a heavy round stone on its lid.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "tests which ones are dry and ties them into bundles",
+     "tastes it, adds some chilli and fills it into small pots",
      "Work"
     ],
     [
      "Survival",
-     "rolls them up in cloth, for they keep for a whole year",
+     "packs it into tight bags, for it keeps the whole winter",
      "Work"
     ]
    ],
@@ -275,7 +275,7 @@
     "Guards' kitchen yard",
     "Watchtower guardroom"
    ],
-   "after": "The tall rack is bare, with a little flour on its poles."
+   "after": "The jar stands open and empty, its lid and its stone on the ground beside it."
   },
   {
    "name": "South-pointing cart",

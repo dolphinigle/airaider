@@ -179,18 +179,18 @@
    "classic": "evil royal adviser; blindfold and cloth gag"
   },
   {
-   "name": "Golden abacus",
-   "concept": "An abacus as tall as a person, standing on its own feet, with heavy beads of solid gold.",
+   "name": "Red envelope tree",
+   "concept": "A little orange tree in a big pot, hung all over with red paper envelopes, gold coins peeping out of them.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "bends the rods out of the frame and slides the beads off",
+     "Nature",
+     "shakes the tree so gently that only the envelopes fall",
      "Work"
     ],
     [
-     "Mining",
-     "knocks the ends of the rods loose with a small hammer, and the beads slide off",
+     "Tailoring",
+     "snips off the red threads, one after the other",
      "Work"
     ]
    ],
@@ -198,10 +198,11 @@
     "gold"
    ],
    "rooms": [
-    "Exam cells",
-    "Water clock tower"
+    "Court ladies' warm room",
+    "Painted lake walkway",
+    "Palace post office"
    ],
-   "after": "The wooden frame stands there with bare rods."
+   "after": "The little tree has only its leaves and oranges left, with a few red threads on its twigs."
   },
   {
    "name": "Post crane",

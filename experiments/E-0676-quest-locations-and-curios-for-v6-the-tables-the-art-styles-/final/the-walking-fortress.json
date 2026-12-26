@@ -14,7 +14,7 @@
    ]
   },
   {
-   "name": "Iron stairs up a leg",
+   "name": "Foot of the fortress",
    "concept": "A stone foot as big as a farmhouse, with an iron staircase bolted to the leg above it.",
    "ground": "Dry trampled mud",
    "cover": "outdoors",
@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Stone thrower deck",
-   "concept": "A wide open roof with a row of huge stone-throwing machines along its battlements, and the clouds close above.",
+   "name": "Throwing arm deck",
+   "concept": "A wide open roof with one gigantic stone arm in its middle, built to throw rocks, beside a hill of boulders.",
    "ground": "Bare stone slabs",
    "cover": "outdoors",
    "holds": [
@@ -147,7 +147,7 @@
    ],
    "rooms": [
     "Between the stone legs",
-    "Iron stairs up a leg"
+    "Foot of the fortress"
    ],
    "after": "The cart is only splintered boards and one crooked wheel, without a single coin."
   },
@@ -177,29 +177,29 @@
    "after": "The two gear wheels turn slowly, with nothing between their teeth."
   },
   {
-   "name": "Inventor with torn wings",
-   "concept": "A wolfkin man with goggles on his head, sitting sadly beside a small flying machine with one torn cloth wing.",
+   "name": "Dishwasher inventor",
+   "concept": "A wolfkin man in goggles, covered in foam, sitting sadly between broken plates beside the dishwashing machine that he has invented.",
    "kind": "person",
    "skills": [
     [
-     "Tailoring",
-     "sews the torn wing with small, tight stitches",
+     "Crafting",
+     "shows him which wheel turns the wrong way and mends it with him",
      "Work"
     ],
     [
-     "Crafting",
-     "patches the wing and straightens its frame",
-     "Work"
+     "Leadership",
+     "tells him that the company needs his ideas, and he mends it at once",
+     "Talk"
     ]
    ],
    "holds": [
     "recruit"
    ],
    "rooms": [
-    "Stone thrower deck",
-    "Windy roof garden"
+    "Swaying courtyard",
+    "Tied-down dining room"
    ],
-   "after": "He sits in his flying machine, whose wings are both whole, with his goggles on and his thumb up.",
+   "after": "He stands proudly beside his humming machine and holds up one clean, whole plate.",
    "classic": "inventor with a broken machine"
   },
   {
@@ -329,7 +329,7 @@
   },
   {
    "name": "Small loaded catapult",
-   "concept": "A small catapult on wheels, its arm pulled down and a heavy round stone in its spoon.",
+   "concept": "A small catapult on wheels, its throwing arm carved like a real arm, pulled down with a round stone in its hand.",
    "kind": "thing",
    "skills": [
     [
@@ -350,7 +350,7 @@
     "Swaying courtyard",
     "Windy roof garden"
    ],
-   "after": "The arm of the catapult stands straight up, and its spoon is empty.",
+   "after": "The carved arm of the catapult stands straight up, and its hand is open and empty.",
    "classic": "catapult"
   },
   {
@@ -399,7 +399,7 @@
    ],
    "rooms": [
     "Between the stone legs",
-    "Stone thrower deck"
+    "Throwing arm deck"
    ],
    "after": "He leans on the upside-down bucket with rosy cheeks, breathing deeply and smiling."
   },
@@ -423,8 +423,9 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Iron stairs up a leg",
-    "Lever and gear room"
+    "Foot of the fortress",
+    "Lever and gear room",
+    "Throwing arm deck"
    ],
    "after": "The leg hangs straight down in its frame and does not move."
   },
@@ -448,7 +449,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Iron stairs up a leg",
+    "Foot of the fortress",
     "Stone knee joint",
     "Cargo hatch room"
    ],

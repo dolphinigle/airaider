@@ -72,7 +72,7 @@ curios:
   holds: [gold]
   rooms: ["Golems' parlour", Stone bread bakery]
   after: It sits at the bare table with its hands neatly folded.
-- name: Box in a giant letterbox
+- name: Box in giant letterbox
   concept: A stone letterbox on a post, twice as high as a person, with a small iron box stuck in its slot.
   kind: thing
   skills:
@@ -81,7 +81,7 @@ curios:
   holds: [loot box]
   rooms: [Gate of flower pots, Street of giant doors]
   after: The slot of the giant letterbox is empty.
-- name: Woman on a giant chair
+- name: Woman on giant chair
   concept: A dragonkin woman in travel armour, sitting on a stone chair that is higher than she is, unable to get down again.
   kind: person
   skills:
@@ -91,7 +91,7 @@ curios:
   rooms: [Street of giant doors, "Golems' parlour"]
   after: She stands in front of the giant chair with her hands on her hips and laughs.
 - name: Rune-binder at rest
-  concept: A wolfkin woman in a silk dressing gown, lying on his back over a cushioned barrel, with slices of cucumber on her eyes.
+  concept: A wolfkin woman in a silk dressing gown, lying on her back over a cushioned barrel, with slices of cucumber on her eyes.
   kind: person
   skills:
   - [Roguery, "creeps up, rolls her over and ties her to the barrel", Walk]
@@ -118,7 +118,7 @@ curios:
   holds: [goods]
   rooms: [Stone bread bakery, Below the giant steps]
   after: The stone stool is empty.
-- name: Golem with a music box
+- name: Golem with music box
   concept: A huge stone golem sitting on the ground, holding a tiny golden music box to its ear with two fingers.
   kind: person
   skills:
@@ -127,7 +127,7 @@ curios:
   holds: [valuable item]
   rooms: ["Rune-binder's workshop", Below the giant steps]
   after: It sits there with its eyes closed, humming the tune, and its hands are empty.
-- name: Golem with a tea tray
+- name: Golem with tea tray
   concept: A stone golem in a small white apron, bowing with a tray of tea and cakes for guests who never came.
   kind: person
   skills:

@@ -38,7 +38,7 @@ rooms:
   ground: A flat rock landing
   cover: half covered
   holds: [fight, curio]
-- name: Stairs in the stone leg
+- name: Inside the stone leg
   concept: The hollow inside of the giant's leg, with a zigzag iron staircase and walls white with salt and barnacles.
   ground: Sandy stone floor
   cover: indoors
@@ -117,7 +117,7 @@ curios:
   - [Roguery, finds the false bottoms and empties them all, Work]
   - [Tailoring, tells the real silk from the cheap cloth and rolls it up, Work]
   holds: [goods]
-  rooms: ["Harbour master's office", Cave under the heel, Stairs in the stone leg]
+  rooms: ["Harbour master's office", Cave under the heel, Inside the stone leg]
   after: All three crates are open, with nothing left but a few dried herrings.
   classic: smuggler's crates
 - name: Golden toe ring
@@ -145,7 +145,7 @@ curios:
   - [Alchemy, "mixes a soap that takes the runes off the golems' foreheads", Work]
   - [Crafting, "ties the brushes to long poles, to scrub the runes off the golems' foreheads", Work]
   holds: [next fight easier]
-  rooms: ["Giants' warehouse", Stairs in the stone leg]
+  rooms: ["Giants' warehouse", Inside the stone leg]
   after: The barrel and the bucket are empty.
 - name: Crate-throwing golem
   concept: A stone golem beside a stack of crates, throwing them one by one to a ship that sailed long ago.

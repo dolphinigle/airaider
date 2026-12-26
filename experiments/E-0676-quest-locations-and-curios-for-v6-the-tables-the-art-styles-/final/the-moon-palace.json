@@ -203,18 +203,18 @@
    "after": "Only crusts and crumbs are left on the low table."
   },
   {
-   "name": "Floating box",
-   "concept": "A small locked box floating in the air like a balloon, tied to a jade post by a long silk ribbon.",
+   "name": "Jade puzzle ball",
+   "concept": "A big hollow ball of carved green jade on a stand, with more balls inside it and a small box in the innermost one.",
    "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "catches it with one huge jump, for everyone is light on the moon",
+     "Crafting",
+     "turns the balls until all their openings stand in line",
      "Work"
     ],
     [
-     "Tailoring",
-     "winds the ribbon in and undoes the knot",
+     "Artistry",
+     "follows the carved pattern and turns the balls into place",
      "Work"
     ]
    ],
@@ -222,10 +222,11 @@
     "loot box"
    ],
    "rooms": [
-    "Green jade road",
-    "White crater plain"
+    "Round jade gate",
+    "Corridor of moon windows",
+    "Elixir kitchen"
    ],
-   "after": "Only the end of the silk ribbon floats above the jade post."
+   "after": "The openings of all the balls stand in line, and there is nothing in the middle."
   },
   {
    "name": "Moon water bowl",

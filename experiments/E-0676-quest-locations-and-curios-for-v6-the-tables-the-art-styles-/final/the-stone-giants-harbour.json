@@ -75,7 +75,7 @@
    ]
   },
   {
-   "name": "Stairs in the stone leg",
+   "name": "Inside the stone leg",
    "concept": "The hollow inside of the giant's leg, with a zigzag iron staircase and walls white with salt and barnacles.",
    "ground": "Sandy stone floor",
    "cover": "indoors",
@@ -274,7 +274,7 @@
    "rooms": [
     "Harbour master's office",
     "Cave under the heel",
-    "Stairs in the stone leg"
+    "Inside the stone leg"
    ],
    "after": "All three crates are open, with nothing left but a few dried herrings.",
    "classic": "smuggler's crates"
@@ -350,7 +350,7 @@
    ],
    "rooms": [
     "Giants' warehouse",
-    "Stairs in the stone leg"
+    "Inside the stone leg"
    ],
    "after": "The barrel and the bucket are empty."
   },

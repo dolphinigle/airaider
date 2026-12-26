@@ -27,8 +27,8 @@ rooms:
   ground: Dusty stone slabs
   cover: half covered
   holds: [fight, curio]
-- name: Room of clay niches
-  concept: A round, dim room whose walls are nothing but small niches, a little clay statue sitting in each.
+- name: Dragon-painted room
+  concept: The dim ground floor of an old pagoda, its eight walls painted with blue dragons and clouds that are peeling off in big pieces.
   ground: Old red tiles
   cover: indoors
   holds: [fight, curio]
@@ -99,7 +99,7 @@ curios:
   - [Lore, "presses the petals in the right order, and the bud opens", Work]
   - [Crafting, finds the little wheel in the stem and turns it until the bud opens, Work]
   holds: [loot box]
-  rooms: [Dry lotus pond, Room of clay niches]
+  rooms: [Dry lotus pond, Dragon-painted room]
   after: The stone petals stand wide open, with nothing in the middle.
 - name: Silver feather grass
   concept: A clump of grass as high as a person, its feathery plumes made of real silver that rings in the wind.
@@ -163,7 +163,7 @@ curios:
   - [Mining, creeps up and slips a lump of magnetic ore under the compass, Walk]
   - [Magic, makes the needle dizzy with a spell, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Room of clay niches, Stone turtle road, "Grass cutters' camp"]
+  rooms: [Dragon-painted room, Stone turtle road, "Grass cutters' camp"]
   after: The needle spins round and round, and he scratches his head.
 - name: Duelist at her tea
   concept: A swordswoman in white, kneeling beside a tea tray with one hand on her sword, politely asking for a duel after this cup.
