@@ -1,4 +1,4 @@
-"""The rooms still to draw, tier by tier; every step skips what is there, so it may stop and start again. <way>: sub (the Codex subscription) or api (paid, $0.11 a picture)
+"""The rooms still to draw, tier by tier; every step skips what is there, so it may stop and start again. <way>: sub (the Codex subscription) or api (paid; needs SIZE=<w>x<h>, a size the designer has agreed)
   python3 bulk.py todo <tier>                 what is missing: rooms, front pieces, finished files
   python3 bulk.py draw <tier> <way> [n|id…]   the measure picture and prompt, then the drawing; n: only the first n; ids: only these
   python3 bulk.py check <tier> [id…]          Haiku's three reads -> raw/check/tier<t>.txt; only rooms not read yet, or the ids named
@@ -6,7 +6,7 @@
   python3 bulk.py front <tier> <way>          the second call for bars, counters and tables; after the rooms are right
   python3 bulk.py finish <tier>               the game's files and the page's pictures"""
 import sys, os, re, subprocess, time; from concurrent.futures import ThreadPoolExecutor; import demo as D
-H, X = D.H, D.F.X; TALL = X + '/raw/pics/tall/'; LANES = 4; has = lambda n: os.path.exists(f'{TALL}{n}.png'); py = [sys.executable]
+H, X = D.H, D.F.X; TALL = X + '/raw/pics/tall/'; LANES = 4; SIZE = os.environ.get('SIZE'); has = lambda n: os.path.exists(f'{TALL}{n}.png'); py = [sys.executable]
 def ids(t): return [i for i, r in D.IDS.items() if r['tier'] == t]
 def fr(i): return i + ('-bars' if D.IDS[i]['b'] == 'Prison' else '-front')
 def rooms(t): return [i for i in ids(t) if not has(i)]
@@ -17,7 +17,9 @@ def each(cmd, L, n=3):
         for r in ex.map(lambda i: subprocess.run([*py, f'{H}/demo.py', cmd, i, *EXTRA], capture_output=True, text=True, cwd=H), L):
             if r.returncode: sys.exit(r.stderr[-800:])
 def draw(J, way):   # [(picture's name, its reference)]
-    if way == 'api': return subprocess.run([*py, 'api.py', 'high', '3072x2048', *[f'{n}:{f}' for n, f in J]], cwd=X, env={**os.environ, 'AT_ONCE': '16'})
+    if way == 'api':
+        if not SIZE: sys.exit('No size agreed. Propose the size to the designer first (why a smaller one will not do, the price each and in all; D-1103 point 2671), then run with SIZE=<w>x<h>; the prompts (rooms.py, prompt.py) and trim.py name 3072 x 2048 and must be changed with it.')
+        return subprocess.run([*py, 'api.py', 'high', SIZE, *[f'{n}:{f}' for n, f in J]], cwd=X, env={**os.environ, 'AT_ONCE': '16'})
     bad = [0]
     def one(j):
         if bad[0] >= 3: return
@@ -38,7 +40,7 @@ if __name__ == '__main__':
     if k == 'todo':
         for n, L in (('rooms to draw', rooms(t)), ('front pieces to draw', fronts(t)), ('to finish', unfinished(t))): print(f'tier {t}: {len(L)} {n}:', *L)
     elif k == 'draw':
-        way = a[1]; assert way in ('sub', 'api'); L = rooms(t); p = a[2:]; L = L[:int(p[0])] if p and p[0].isdigit() else [i for i in L if i in p] if p else L; EXTRA = ['sub'] if way == 'sub' else []
+        way = a[1]; assert way in ('sub', 'api'); way == 'sub' or SIZE or draw([], way); L = rooms(t); p = a[2:]; L = L[:int(p[0])] if p and p[0].isdigit() else [i for i in L if i in p] if p else L; EXTRA = ['sub'] if way == 'sub' else []
         each('ask', L); draw([(i, f'raw/mercs/{i}.png') for i in L], way)
     elif k == 'front':
         L = fronts(t); each('lift', L); draw([(fr(i), f'raw/mercs/{i}-whole.png') for i in L], a[1])
