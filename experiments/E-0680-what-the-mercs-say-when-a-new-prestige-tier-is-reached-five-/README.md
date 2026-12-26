@@ -30,3 +30,4 @@ The pool `prestige-cheers` in `tools/pools/specs.mts`. From `v5`: `npx tsx ../to
 1. Trial 3, the hardest voices: `npx tsx ../tools/pools.mts write prestige-cheers '^(onee-san|outsider|brainwashed|empty one|ancient one|ojou-sama|tsundere|coward)$' --nothink --tag p3`; read it; do the spoken-line filters drop "Ara, ara" or the outsider's English?
 2. All: without `--tag`, in the background, 164 calls, four at once, about 20 minutes; `merge`; read; 20 samples to the designer.
 3. A row in prompts.md section 6; real lines in E-0662's mock in place of `says.js`.
+4. **Thralls too (point 2781):** they stand in the hall and comment. Add the 30 speaking dispositions to the keys (19,400 lines); no pay, no wish to be free in theirs; "hired mercenary" in the prompt becomes "thrall".

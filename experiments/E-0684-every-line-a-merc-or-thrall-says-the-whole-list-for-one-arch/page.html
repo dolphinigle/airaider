@@ -28,7 +28,7 @@ ol{max-width:74ch;padding-left:22px}li{margin:0 0 10px}
 <div id="out"></div>
 <h2 id="curios">Curios on a quest</h2><p id="cp"></p>
 <div class="opt" role="group" aria-label="How to write the curios" id="opt"></div>
-<h2>One chest, nine lines</h2><p>A locked chest. The merc picks the lock. The chance changes how they talk about it.</p>
+<h2>One chest, nine lines</h2><p>A locked chest. The merc picks the lock. The chance changes how they talk.</p>
 <table id="chest"></table>
 <h2 id="ask">For you to decide</h2>
 <ol id="q"></ol>
@@ -41,7 +41,7 @@ const cell=(x,i)=>`<td class="v v${i}">${x==='-'?'<span class="no">not said</spa
 const row=r=>`<tr><td><b>${e(r[0])}</b>${r[2].includes('+')?' <mark>new</mark>':''}${r[1]?`<small>${e(r[1])}</small>`:''}</td>${[3,4,5].map(i=>cell(r[i],i)).join('')}</tr>`;
 const lines=s=>s.k==='own'?2*N.ownM:N.com[s.k][0];
 $('out').innerHTML=S.map(s=>`<h2 id="${s.k}">${e(s.t)}</h2><p>${e(s.d)}</p><table>${HEAD}<tbody>${s.r.map(row).join('')}</tbody></table>`).join('');
-$('links').innerHTML=S.map(s=>`<a href="#${s.k}">${e(s.t.replace(/^(Answers).*/,'$1').replace('Their own lines','Own lines').replace('A new Prestige tier','Prestige').replace('Setting out on a quest','Setting out').replace(/^Arriving.*/,'Arriving').replace(/^Before a fight.*/,'Before a fight').replace('Coming home from a quest','Coming home').replace('The end of the week','The week').replace(/^A comment.*/,'The paper'))}</a>`).join('')+'<a href="#curios">Curios</a><a href="#ask">To decide</a>';
+$('links').innerHTML=S.map(s=>`<a href="#${s.k}">${e(s.t.replace(/^(Answers).*/,'$1').replace('Their own lines','Own lines').replace('A new Prestige tier','Prestige').replace('Setting out on a quest','Setting out').replace(/^Arriving.*/,'Arriving').replace(/^Before a fight.*/,'Before a fight').replace(/^Before the last.*/,'The boss').replace('Coming home from a quest','Coming home').replace('The end of the week','The week').replace(/^A comment.*/,'The paper'))}</a>`).join('')+'<a href="#curios">Curios</a><a href="#ask">To decide</a>';
 const C=[['Before, a small chance','Ara, this lock doesn\'t like me at all.','I can\'t open that. Why are you all looking at me?','I\'ve never opened one of these! Let\'s see!'],
 ['Before, an even chance','Let me see. It may open if I ask nicely.','Maybe. Stand back, in case it\'s a trap.','It could work! It could also not work!'],
 ['Before, a good chance','Such an easy little lock. One moment, sweetie.','I know this kind. My own door had one.','I know this one! Watch my fingers!'],
@@ -52,8 +52,8 @@ const C=[['Before, a small chance','Ara, this lock doesn\'t like me at all.','I 
 ['Failed, an even chance','Stubborn little thing. Leave it, sweetie.','It snapped. I\'ll be over there, by the door.','Oh. The pick broke. We nearly had it!'],
 ['Failed, against the odds','How embarrassing. Don\'t tell anybody.','But that was the easy kind! What is happening?','I always get this one! Always! Not today!']];
 $('chest').innerHTML=HEAD.replace('Moment','')+'<tbody>'+C.map(r=>row([r[0],'','',r[1],r[2],r[3]])).join('')+'</tbody>';
-$('cp').textContent=`A line before, one when it works, one when it fails, each for a small, an even and a good chance. The ${f(N.curios)} curios can be written in three ways:`;
-const O=[['By the skill alone','He picks a lock. The line doesn\'t know what is inside. Two lines each.'],['By the skill and what is at stake','He picks the lock of a chest with gold in it. The line speaks of the gold. My pick.'],['Every curio by itself','He picks the lock of the pirate captain\'s chest. As you first said it.']];
+$('cp').textContent=`A line before, one when it works, one when it fails. The ${f(N.curios)} curios can be written in three ways:`;
+const O=[['By the skill and what is at stake','"The merc picks the lock of a chest with gold in it." Chests with gold share their lines.'],['Every curio its own line before','A line about this very chest when they walk up to it. When it works or fails, chests with gold share the lines. My pick.'],['Every curio by itself, all nine','Everything about this very chest, for each skill and each chance.']];
 function draw(){
  $('opt').innerHTML=O.map((o,i)=>`<button id="o${i}" aria-pressed="${i===c}"><b>${e(o[0])}</b>${e(o[1])}<em>${f(N.opt[i])} lines an archetype. With everything else ${big(N.all[i])} in all, about ${N.hours[i]>=48?Math.round(N.hours[i]/24)+' days':Math.round(N.hours[i])+' hours'} of writing.</em></button>`).join('');
  O.forEach((_,i)=>$('o'+i).onclick=()=>{c=i;draw();$('o'+i).focus()});
@@ -61,8 +61,8 @@ function draw(){
  const L=[...S.map(s=>[s.k,s.t,lines(s)]),['curios','Curios on a quest',N.opt[c]]],m=Math.max(...L.map(x=>x[2]));
  $('bars').innerHTML=L.map(x=>`<a href="#${x[0]}"><span>${e(x[1])}</span><i style="width:${x[2]/m*100}%"></i><b>${f(x[2])}</b></a>`).join('');
 }
-$('onep').textContent='Five lines for each comment. Their own lines are written for each of 46 skills and fighting styles, for a man and a woman.';
-$('q').innerHTML=['Which way for the curios?','Is any moment missing, or should one go? Those marked "new" are mine; v5 has none of them. The biggest are a line for each of the 36 enemies and the ten lands.','Is the number of lines right? Five a comment. Their own: one greeting, three each for looking in, an everyday remark, a job and a quest, two for a relic.','The two gagged thralls only muffle, so they share one small set. Captives say nothing, as in v5. Keep both?'].map(x=>`<li>${e(x)}</li>`).join('');
+$('onep').textContent='Five lines for each comment. Their own lines are written for each of 46 skills and fighting styles, for a man and a woman. Whenever the game gets a new comment, every archetype gets its lines for it.';
+$('q').innerHTML=['Which way for the curios?','The two gagged thralls only muffle, so they share one small set. Captives say nothing, as in v5. Keep both?'].map(x=>`<li>${e(x)}</li>`).join('');
 const v=i=>{document.body.dataset.v=i;for(const k of[3,4,5])$('v'+k).setAttribute('aria-pressed',k===i)};for(const k of[3,4,5])$('v'+k).onclick=()=>v(k);
 const hot=window.claude?.hot;hot?.snapshot(()=>({c,v:+document.body.dataset.v}));const start=d=>{if(d?.c>=0)c=d.c;if(d?.v)v(d.v);draw();document.getElementById(location.hash.slice(1))?.scrollIntoView()};hot?.ready?hot.ready(start):start(hot?.data);
 }</script></body></html>

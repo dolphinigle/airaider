@@ -15,7 +15,7 @@ MAIN,JOB,EACH=17+29,17+4,5 # a main skill or style; a job's skill (17 trades and
 own=lambda v:sum(int(p[2])*(JOB if p[0]=='Put to work' else MAIN) for p in S[0]['r'] if p[v]!='-')
 N=dict(archetypes=len(merc),thralls=len(thrall),sets=sets,moments=sum(len(s['r']) for s in S),ownM=own(3),ownT=own(5),
   com={s['k']:[sum(p[3]!='-' for p in s['r'])*EACH,sum(p[5]!='-' for p in s['r'])*EACH] for s in S[1:]},
-  curios=len(cs),pairs=len(P),opt=[len({p[:2] for p in P})*9*2,len(set(P))*9,len(P)*9],hour=130*0+int(100/28.3*4*3600))
+  curios=len(cs),pairs=len(P),opt=[len(set(P))*9,len(cs)+len(set(P))*6,len(P)*9],hour=int(100/28.3*4*3600))
 cm,ct=(sum(v[i] for v in N['com'].values()) for i in(0,1))
 N['one']=[2*N['ownM']+cm+o for o in N['opt']]; N['all']=[sets*N['ownM']+len(merc)*cm+len(thrall)*(2*N['ownT']+ct)+(len(merc)+len(thrall))*o for o in N['opt']]
 N['hours']=[round(x/N['hour'],1) for x in N['all']]

@@ -19,6 +19,8 @@
 
 **Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
 
+**A new comment in the game** (point 2781) gets its lines for every archetype, the thralls' dispositions too, before it ships: first a row in E-0684 `lines.txt`, then the writing.
+
 **A new archetype** gets its entry here first, then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
 **Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 32 entries at the end, the first 22 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
