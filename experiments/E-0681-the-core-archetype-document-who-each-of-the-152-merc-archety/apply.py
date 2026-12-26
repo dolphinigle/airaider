@@ -2,7 +2,7 @@
 import re,sys,pathlib
 D=pathlib.Path(__file__).resolve().parents[2]/'docs/design/archetypes.md'; s=D.read_text(); n=0; bad=[]
 for b in re.split(r'^### ',open(sys.argv[1]).read(),flags=re.M)[1:]:
-    name=b.split('\n',1)[0].strip().strip('*'); m=re.search(r'^### '+re.escape(name)+r'(?: \((?:man|woman) only\))?\n[\s\S]*?(?=^##|\Z)',s,re.M)
+    name=b.split('\n',1)[0].strip().strip('*'); m=re.search(r'^### '+re.escape(name)+r'(?: \([^)]+ only\))?\n[\s\S]*?(?=^##|\Z)',s,re.M)
     if not m: bad.append('no entry '+name); continue
     e=o=m[0]
     for l in b.splitlines()[1:]:
