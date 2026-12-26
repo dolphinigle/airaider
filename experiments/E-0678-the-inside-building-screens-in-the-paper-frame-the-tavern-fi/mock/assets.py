@@ -103,7 +103,7 @@ hall('torture', {1: C_ + 'torture-room.webp', **{t: f'six/torture-T{t}-empty.jpg
 hall('pit', {1: C_ + 'thrall-exercise-yard.webp'}, 'trainingpit', 'skill', brown, 'rope armaments fine-armaments')
 hall('training', {1: C_ + 'training-hall.webp'}, 'training', 'skill', green, 'practice-weapons books armour')
 hall('warroom', {1: C_ + 'map-room.webp'}, 'warroom', 'quest', green, crew='hesk ilyra grisa lyssi')
-hall('gate', {1: C_ + 'gate.webp'}, 'gate', 'prestige', green)
+hall('gate', {1: C_ + 'gate.webp'}, 'gate', 'prestige', green, 'bricks iron steel glassware machinery hardwood')
 # the other need buildings (inside.html): their goods' keys out of buildings.js; the people of the good's card: the company, or the thralls
 BJ = open('mock/play/buildings.js').read(); CO = 'grisa garrow ilen hesk brannoc sefa corvin kell rurik oda ama wren pavo dagny zorai kesh liss yuna tilda ulf marek nahir ilyra gurda vashti lyssi'.split(); TH_ = 'livia holt dorn torvi sylas rakh jaro imara ursa'.split()
 U |= {k: dict(pic=p, n=k.title()) for k, p in dict(youtab='southerner-woman/alchemy', dagan='wolfkin-man/survival', anselm='westerner-man/doctor', sora='easterner-woman/artistry').items()}

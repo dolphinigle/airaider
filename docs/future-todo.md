@@ -1166,12 +1166,13 @@ The designer: "we can put this as toggles in the fort screen later". The room's 
 
 ## FT-138 — v6: every inside-building screen's concept art redone in the new paper frame, with a wood carving for each building
 
-**Status:** right after the top bar and the Embassy are accepted (D-1103 point 2682) · **Reported:** 2026-12-26
+**Status:** the screens are done and accepted (D-1103 point 2750, E-0678); left: the woodcuts (FT-141), the tier pictures (FT-136), the rooms above tier I · **Reported:** 2026-12-26 (point 2682)
 
 The designer: "after we finalize the top bar and embassy concept arts, we should redo the concept arts for morale buildings, domritory rooms, basically all the inside building concept arts to use the new one). in particular, you have to create the wood carving for every single building."
 
 - **The frame:** points 2649, 2656, 2662 and E-0675: the room's picture at the left, the workers along the bottom, the carved strip in the tier's colour, one great sheet at the right, the game's top bar.
-- **Screens still in the old look** (`docs/img/concept-art/screens/`; the Tavern is done, point 2736): `building-5-warehouse`, `-6-brokers-hall`, `-7-dormitory`, `-8-dormitory-rooms`, `-9-prison`, `-10-museum`, `-11-torture-chamber`, `-12-training-pit`, `-14-war-room`, `-15-gate`, `rooms-1` to `-3`, `cells-1` to `-3`. The Training Hall is not drawn at all.
+- **Done, on paper:** `docs/img/concept-art/screens/building-1` to `-17`, how each works in concept-art.md, clickable: https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh. The other need buildings are the Tavern's screen with their own goods (point 2745; data in E-0678 `buildings.js`).
+- **For v6:** the farm, the smithy and every production building take the one toggle too (concept-art.md, "One toggle"); their pictures still show the old one.
 - **The carved strips:** done for all 53 (point 2736): `docs/img/concept-art/building-strips/`, how: `docs/design/wood-carvings.md`.
 
 ## FT-139 — v6: demolish an empty foundation or an empty dug room
@@ -1184,3 +1185,14 @@ The designer, verbatim: "add note for v6: allow demolishing foundation as long a
 - Claude read "mines" as the dug rooms, not the Mine building.
 - **To settle when it is built:** a slot that holds up another (a foundation or building above it, a dug room reached only through it), and whether any of the gold comes back.
 **FT-140: Dialogue for every curio (D-1103 point 2741).** The designer: "for all curios that requires talking, will have to create 1-2 dialogues per combination of (merc personality, curio)"; "i think each curio should have dialogues no? at least the merc saying things?" **The count, settled:** "so two dialogues per combinaton of (merc personality, curio type, skill for that curio)": two for each merc personality, curio and skill of that curio; a person answers. To settle: whether "curio type" means each single curio or a kind of curio shared by many (it decides how many lines there are). Things too get a line for every personality (the designer: "yes a line per personality. for example, the doctoring one can say "a doctoring bag? how curiosu""). Only a to-do, not to be started yet ("just put it on the todolist so wedont forget"). After the curios are final; read prompts.md first (plain speech, "who says that?").
+
+## FT-141 — v6: a woodcut of its own behind each building's sheet
+
+**Status:** to draw · **Reported:** 2026-12-26 (D-1103 point 2750)
+
+The designer: "pls add todo to draw the woodchips too" (Claude's reading: the woodcuts).
+
+- **What it is:** the engraved drawing behind the facts on a building's great sheet, at 27% (concept-art.md, "The production buildings on paper": "Each building has its own strip and woodcut"). It says what the building does: an ox and plough for the farm, anvil and forge for the smithy, a wagon of gifts for the Embassy.
+- **Have their own:** Farm, Smithy, Embassy. **To draw: the other 50.** Until then the inside-building screens borrow the end-of-week paper's (E-0669 `raw/pics/dr-w-*.png`: store, captives, control, Prestige, quest, skill, mood); which building uses which: E-0678 `mock/assets.py`.
+- **How:** on Codex, the farm's as the reference (E-0675 `raw/pics/wc-farm.png`, prompts `wc-*.txt`); `parts.py` `woodcut()` colours it in three inks and clears the paper. Glow behind the text stays (point 2683).
+- **First:** a table with one plain sentence a building (docs/design/tables.md), then the size, why and price to the designer (point 2673), then one picture, then the rest.
