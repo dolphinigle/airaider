@@ -2,10 +2,10 @@
 id: E-0687
 title: "Jobs for v6, the Jobs layer over the fort and the Jobs screen (concept art)"
 date: 2026-12-26
-status: running
+status: done
 type: lab
 question: What do handing out jobs over the fort and on a screen of its own look like in the v6 interface?
-verdict: "Accepted: the Jobs screen (point 2854) and the Jobs layer over the fort (points 2861, 2864), playable and painted, eight pictures saved"
+verdict: "Accepted: the Jobs screen (point 2854) and the Jobs layer over the fort (points 2861, 2864), playable and painted; the Toggles layer over the fort too (point 2870); nine pictures saved"
 decisions: [D-1103]
 commit:
 ---
@@ -89,3 +89,5 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 - **The row of cards stays** as on the fort, so an empty room gets its worker without leaving the layer. The Jobs and Toggles buttons switch between the two layers.
 
 `node mock/playtog.mjs [url]` plays it (all right). *In the mock only:* the rooms' tiers are raised so that every state shows.
+
+**Accepted, painted and saved (point 2870):** "yes it should remain dark. ok these look good. pls save the concept and record." `page-toggles-1` (Codex, 152 s, from `raw/plan/t1.png` with `page-layer-2` for the finish) had every plate, number and name right but lit the nine rooms without toggles; `page-toggles-2` names the nine and has them dark (brightness 26 to 36 against 90 and more). Haiku against the plan: names, numbers, states and all goods right; two small icons differ (the good for sale in the Museum, the Guild Hall's sign), which the game draws itself. Saved as `docs/img/concept-art/screens/toggles-layer-1.jpg`; tab 31 of the page.

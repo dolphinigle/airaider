@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 64 | 17 | 71 | 8 | 5 | 11 | 176 |
+| 63 | 17 | 72 | 8 | 5 | 11 | 176 |
 
 ## Starting the game
 
@@ -45,7 +45,7 @@
 | **Part done** | Data view | Rooms coloured by how well they run, one number each | `screens/fort-5-data-view.jpg` | Only Work is drawn. Missing: happiness, gold, Prestige, injuries | Hold.tsx:116 |
 | Done | Jobs layer | A plate and the workers' small cards on each room; green, gold or dim while somebody is held | `screens/jobs-layer-1.jpg` | pt 2864; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Hold.tsx:333, jobs/JobCard.tsx:32 |
 | Done | Jobs screen | Every building with its week's net; the list of workplaces and their workers; the fort's row of cards; a building opened | `screens/jobs-1-main.jpg` and 6 more | pts 2854, 2864; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Jobs.tsx:30, jobs/JobsSide.tsx:32 |
-| **To do** | Toggles layer | Each room's switches shown over the fort |  | Open, as above | hold/ToggleCard.tsx:16 |
+| Done | Toggles layer | Each room's Effectiveness and its toggles as small plates: on, off, run out, not bought, locked; the goods they take | `screens/toggles-layer-1.jpg` | pt 2870; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | hold/ToggleCard.tsx:16 |
 | Done | Build layer | The fort bare, a shelf of building signs by family, green places, a room lifted and moved | `screens/build-3-layer.jpg` | pt 2835; playable: https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7 | hold/BuildLayer.tsx:112 |
 | Done | The building tree | All 53 buildings in seven families: colour = built, sepia = can be built, greyscale = locked; vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820. The flag in the middle is a stand-in (FT-143) | BuildMenu.tsx:139 |
 | Done | The fort's animations | A new place and its roofs, a building moved, a new building, digging underground: four painted storyboards | `screens/build-anim-1-new-place.jpg`, `screens/build-anim-2-move.jpg`, `screens/build-anim-3-new-building.jpg`, `screens/build-anim-4-dig.jpg` | pt 2828; playable in E-0685. To draw for the game: the drape, a pickaxe, the raw hole | hold/raise.tsx:43 |

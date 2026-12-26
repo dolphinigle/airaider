@@ -48,6 +48,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: the building tree (1)**, all 53 buildings with vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820 (pts 2798 to 2818) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-tree-3.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
 | **Screens: Jobs (1)**, nothing pressed: every building with its week's net, short ones on red; the list of workplaces with their workers; the fort's row of cards | `screens/jobs-1-main.jpg` | pt 2854 (pts 2846, 2847, 2853) | [E-0687](../../experiments/E-0687-the-jobs-layer-over-the-fort-and-the-jobs-screen-for-v6-con/README.md) rounds 2 to 8, `prompts/page-jobs-1.txt` | [Jobs screen](https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ), playable |
 | **The Jobs layer over the fort (1)**: a plate with its tier and the workers' small cards on each room, the fort's own menus, goods and row of cards round it | `screens/jobs-layer-1.jpg` | pts 2864, 2865 (pts 2859, 2861) | [E-0687](../../experiments/E-0687-the-jobs-layer-over-the-fort-and-the-jobs-screen-for-v6-con/README.md) round 9, `prompts/page-layer-2.txt` | [Jobs](https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ), the "Layer" tabs, playable |
+| **The Toggles layer over the fort (1)**: a plate with its tier and Effectiveness and three toggles on each room, the goods they take at the right | `screens/toggles-layer-1.jpg` | pt 2870 (pt 2869) | [E-0687](../../experiments/E-0687-the-jobs-layer-over-the-fort-and-the-jobs-screen-for-v6-con/README.md) round 10, `prompts/page-toggles-2.txt` | [Jobs](https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ), the "Toggles" tabs, playable |
 | **Screens: Jobs, its other states (6)**: the list opened to three columns, the cards hidden, two rows of cards, somebody picked up, a building pressed, a free place pressed | `screens/jobs-2-list-opened.jpg` to `jobs-7-free-place.jpg` | pt 2864 (pt 2853) | the same, `prompts/page-jobs-2, 3, 4, 6, 7, 8.txt` | the same page |
 | **The fort's animations (4)**, a painted storyboard of six frames each: a new place on top and its roofs, a building moved, a new building, a place dug underground | `screens/build-anim-1-new-place.jpg`, `build-anim-2-move.jpg`, `build-anim-3-new-building.jpg`, `build-anim-4-dig.jpg` | pt 2828 (pts 2823, 2826) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 13 to 15, `mock/boards.py` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs, playable |
 | **Screens: the Build layer and Decorate (2)**, over the bare tier 1 fort: the shelf of signs with a building picked; the chest of decorations with one in hand | `screens/build-3-layer.jpg`, `screens/build-4-decorate.jpg` | pt 2835 (pts 2794, 2795, 2833) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 16 to 18, `prompts/page-build-*.txt`, `page-deco-*.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), playable: Build layer, A building picked, Decorate |
@@ -394,6 +395,20 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **Dragging:** room to room, onto another worker (they swap when both can), to the row (no job), from the row. In hand: green where they help with what they add, gold the best, the rest dark.
 - **A room pressed:** its people and goods stand in the goods column's place, the row shows only who could work there.
 - **View all jobs** opens the Jobs screen.
+
+### The Toggles layer over the fort: notes for the v6 implementor
+
+![The Toggles layer](../img/concept-art/screens/toggles-layer-1.jpg)
+
+**The playable version decides** ([Jobs](https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ), the "Toggles" tabs; pts 952, 1028, 2869, 2870). It is the Jobs layer with toggles in place of workers: the same fort, plates, menus, goods column and row of cards.
+
+- **Each room's plate** ends with its Effectiveness (×1.8).
+- **Its toggles stand on its floor:** the good and its strength. A press on the plate switches it, a press on the % takes the next strength the building's tier allows.
+- **Six looks:** on (green), off (grey), run out (red stripes, and a red edge round the room), nobody at work so it takes nothing (Zz), not bought (dashed, its price), a higher tier needed (dashed, padlock and tier).
+- **Morale rooms stay dark** (pt 2870): their goods are needs, not toggles (pt 1014). So do the rooms without a job (Gate, War Room, Prison).
+- **The goods column** lists only what the bought toggles take, the shortest-lived first; a good pressed lights its rooms.
+- **A room pressed:** its toggles large in the goods column's place, every strength, what each takes a week, what is left; one not bought is bought there.
+- **A card from the row** can be dropped into a room here too.
 
 ### The fort's animations: notes for the v6 implementor
 
