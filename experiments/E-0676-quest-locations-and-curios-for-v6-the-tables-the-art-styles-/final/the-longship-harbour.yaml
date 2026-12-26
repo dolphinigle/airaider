@@ -24,7 +24,7 @@ rooms:
   holds: [fight, curio]
   classic: boathouse
 - name: Shipyard
-  concept: The bare oak ribs of a half-built longship, with ladders and stacks of fresh yellow planks around it.
+  concept: A half-built longship on wooden blocks, its side open to the bare ribs, its high dragon neck still without a head.
   ground: Sand and wood shavings
   cover: outdoors
   holds: [fight, curio]
@@ -33,9 +33,9 @@ rooms:
   ground: Worn floorboards
   cover: indoors
   holds: [fight, curio]
-- name: Sail loft
-  concept: A high bright loft with huge red and white striped sails hanging in folds from its beams.
-  ground: Scrubbed pale boards
+- name: Dragon head workshop
+  concept: A carver's workshop with rows of wooden dragon heads, some as big as a cart, half of them painted and half still bare.
+  ground: Boards with wood shavings
   cover: indoors
   holds: [fight, curio]
 - name: Long black pier
@@ -73,15 +73,15 @@ curios:
   holds: [gold]
   rooms: ["Raiders' loot shed", Longship beach]
   after: The table between them is bare, and they both stare at it and scratch their heads.
-- name: Lobster with a box
-  concept: A round wicker lobster trap with a big blue lobster in it, holding on to a small locked box with both claws.
+- name: Box in the ship's tar
+  concept: An open tub of thick black ship's tar, one corner of a small locked box sticking up out of the middle.
   kind: thing
   skills:
-  - [Survival, "opens the trap and picks the lobster up from behind, as fishermen do", Work]
-  - [Cooking, knows how to grip a lobster without getting pinched, Work]
+  - [Alchemy, thins the tar with oil until it lets go of the box, Work]
+  - [Survival, rubs both arms with fish fat and pulls the box out, Work]
   holds: [loot box]
-  rooms: [Long black pier, Fish drying racks]
-  after: The trap stands open and empty.
+  rooms: [Shipyard, Long black pier]
+  after: The tar lies smooth and black in the tub, and nothing sticks out of it.
 - name: Seasick raider
   concept: A big wolfkin man in a raider's leather, green in the face, sitting on a coil of rope and hugging a bucket.
   kind: person
@@ -101,15 +101,15 @@ curios:
   rooms: [Grass-roofed boathouse, Shipyard]
   after: She stands with her back to the mast, wound up in her own rope from shoulders to knees, looking very annoyed.
   classic: tied to a mast
-- name: Sea serpent skin
-  concept: A big wooden frame with the skin of a sea serpent stretched on it, its blue and green scales shining like glass.
+- name: Sea serpent's jaws
+  concept: The open jaws of a sea serpent, as high as a person, with two rows of teeth shining like blue glass.
   kind: thing
   skills:
-  - [Smithing, pulls the hooks out of the edge and rolls the skin up, Work]
-  - [Alchemy, oils the skin until it is soft enough to be rolled up, Work]
+  - [Smithing, pulls the teeth out with big tongs, Work]
+  - [Alchemy, loosens the teeth with a few drops of acid, Work]
   holds: [material]
   rooms: [Fish drying racks, Shipyard]
-  after: The wooden frame stands empty, with a few loose cords.
+  after: The bare jaws stand there without a single tooth.
 - name: Rolled striped sail
   concept: A new red and white striped sail, rolled up as thick as a barrel and lying across two trestles.
   kind: thing
@@ -126,7 +126,7 @@ curios:
   - [Mining, splits the amber off the rock with one careful blow, Work]
   - [Crafting, saws the amber off the rock with a fine saw, Work]
   holds: [valuable item]
-  rooms: ["Raiders' loot shed", Fjord cliff road]
+  rooms: [Dragon head workshop, "Raiders' loot shed"]
   after: Only the black rock is left, with a clean flat top.
   classic: amber with something inside
 - name: Salmon smoking barrel
@@ -145,7 +145,7 @@ curios:
   - [Artistry, dresses everyone up and teaches them to walk like raiders, Work]
   - [Lore, "dresses everyone up and teaches them the raiders' greeting", Work]
   holds: [next fight easier]
-  rooms: [Sail loft, "Raiders' loot shed"]
+  rooms: [Dragon head workshop, "Raiders' loot shed"]
   after: The stand is bare, without a helmet or a beard.
 - name: Boat on rolling logs
   concept: A heavy boat on round logs, held back by one small wooden wedge that is already splitting.
@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Longship beach, Shipyard]
   after: Four big new wedges hold the boat fast from both sides.
-- name: Net mender with a bell
-  concept: An old woman mending a fishing net on a stool, a string running from her big toe to an alarm bell on a post.
+- name: Net mender with whistle
+  concept: An old woman mending a big fishing net on a stool, a bone whistle between her teeth and one eye on every stranger.
   kind: person
   skills:
   - [Tailoring, helps her mend the last holes in the net, Work]
-  - [Artistry, "sings the old fishermen's songs with her while she finishes the net", Work]
+  - [Artistry, "sings the old fishermen's songs with her, and nobody can sing and whistle", Work]
   holds: ["danger: next fight harder"]
-  rooms: ["Ropemakers' shed", Sail loft]
-  after: She sits there smiling over a finished net, and the string lies loose on the ground.
+  rooms: ["Ropemakers' shed", Fish drying racks]
+  after: She sits there smiling over the finished net, and the whistle hangs from her neck.
 - name: Biting dragon head
   concept: The carved wooden dragon head of a longship on a heavy block, alive, with rolling eyes and snapping teeth.
   kind: thing
@@ -178,7 +178,7 @@ curios:
   concept: The two halves of an old longship standing on end as the wings of a gate, tied together with a giant tarred knot.
   kind: thing
   skills:
-  - [Tailoring, finds the right end and undoes the knot, Work]
+  - [Ranged, burns the tarred knot through with a fire arrow, Attack]
   - [Magic, makes the rope untie itself with a spell, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Fjord cliff road, Long black pier, Harbour chain tower]

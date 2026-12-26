@@ -8,7 +8,7 @@ rooms:
   cover: half covered
   holds: [fight, curio]
 - name: Glacier crevasse
-  concept: The bottom of a deep narrow crack in the glacier, its blue walls rising to a thin strip of sky.
+  concept: The bottom of a crack in the glacier, so deep and narrow that its blue walls leave only a thin strip of sky.
   ground: Packed snow
   cover: half covered
   holds: [fight, curio]
@@ -34,8 +34,8 @@ rooms:
   ground: Straw spread on ice
   cover: indoors
   holds: [fight, curio]
-- name: Forest in the ice
-  concept: A long cave with one clear wall of ice, in which a whole old fir forest stands frozen, still green.
+- name: Forest under the ice
+  concept: A wide cave melted around an old fir forest, the frozen trees holding up its roof of ice like pillars.
   ground: Dark frozen earth
   cover: indoors
   holds: [fight, curio]
@@ -73,9 +73,9 @@ curios:
   - [Alchemy, strews salt on the ice until it melts, Work]
   holds: [gold]
   rooms: [Glacier crevasse, Wavy ice cave]
-  after: The burst sack lies there wet and empty, in a few broken bits of ice.
+  after: The burst sack lies there wet and empty, in a puddle with a few bits of ice.
 - name: Box behind icicles
-  concept: A small locked box on a low block, shut in by a ring of thick icicles that have grown up like the bars of a cage.
+  concept: A small locked box on a low block, shut in by a ring of thick icicles, grown up like the bars of a cage.
   kind: thing
   skills:
   - [Melee, knocks the icicles away with one swing, Attack]
@@ -100,17 +100,17 @@ curios:
   - [Intimidation, "roars at him to lie down on the sledge, and ties him on", Angry]
   - [Roguery, "sneaks up, trips him onto the sledge and pulls the ropes tight", Walk]
   holds: [captive]
-  rooms: [Ice shaft, Forest in the ice]
+  rooms: [Ice shaft, Forest under the ice]
   after: He lies on top of his loot, tied to his own sledge like a parcel, with roped hands and a sour face.
 - name: Frost crystal
-  concept: A cluster of long pale blue crystals, as high as a person, with cold white mist flowing down from it.
+  concept: A single giant snowflake of hard blue crystal, as high as a person, standing upright in a lump of ice.
   kind: thing
   skills:
-  - [Smithing, "breaks the crystals off with long tongs, for they burn the skin with cold", Work]
-  - [Crafting, saws them off and packs them in straw, Work]
+  - [Smithing, "breaks off its arms with long tongs, for they burn the skin with cold", Work]
+  - [Crafting, saws off its arms and packs them in straw, Work]
   holds: [material]
   rooms: [Glacier river, Ice shaft]
-  after: Only short pale stumps are left, and the mist is gone.
+  after: Only a short blue stump is left in the lump of ice.
   classic: frost crystal
 - name: Stack of brown cheeses
   concept: A wooden shelf stand full of big square brown cheeses, each with a white cap of frost.
@@ -121,14 +121,14 @@ curios:
   holds: [goods]
   rooms: ["Raiders' ice larder", "Raiders' ice camp"]
   after: The shelves of the stand are empty except for a few brown crumbs.
-- name: Owl on a helmet
+- name: Owl in a helmet
   concept: A white snow owl sitting in an upturned silver helmet, which it uses as its nest, on a low rock.
   kind: animal
   skills:
   - [Animal Handling, lifts it gently out of the helmet into a nest of wool, Work]
   - [Tailoring, "knits it a softer nest of wool, and it moves house at once", Work]
   holds: [valuable item]
-  rooms: [Glacier mouth, Forest in the ice]
+  rooms: [Glacier mouth, Forest under the ice]
   after: It sits on the rock with half-closed eyes in a soft nest of wool, and the helmet is gone.
 - name: Little snow house
   concept: A small round house of snow blocks, with an oil lamp and a heap of thick furs glowing warm inside.
@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Glacier crevasse, Frost needle cave]
   after: The lamp inside has burned out, and the furs are pressed flat.
-- name: Crate of ice spikes
-  concept: An open crate full of iron spikes with broken straps, made to be tied under boots so that nobody slips.
+- name: Raiders' sword barrel
+  concept: An open barrel full of the raiders' swords, their handles sticking out of it on all sides.
   kind: thing
   skills:
-  - [Smithing, "sharpens the spikes and rivets them under everyone's boots", Work]
-  - [Tailoring, "sews on new straps and ties a pair under everyone's boots", Work]
+  - [Cooking, "fills it up with thin soup, which freezes solid at once", Work]
+  - [Survival, "pours meltwater over the swords, and they freeze together", Work]
   holds: [next fight easier]
   rooms: [Ice shaft, "Raiders' ice camp"]
-  after: The crate is empty except for a few torn straps.
+  after: The barrel is one solid block of ice, with the sword handles frozen fast in it.
 - name: Cracking ice pillar
   concept: A thick pillar of ice full of growing cracks, splinters already jumping off it on all sides.
   kind: thing
@@ -167,14 +167,14 @@ curios:
   rooms: [Icicle hall, "Raiders' ice camp"]
   after: He stands stiff and still, and the rune on his chest is dark.
 - name: Snow bear in armour
-  concept: A white bear in a spiked iron collar and leather armour, sitting upright and roaring, for the Jarl's keepers feed it badly.
+  concept: A white bear in leather armour, sitting upright and roaring, its spiked iron collar much too tight around its thick neck.
   kind: animal
   skills:
-  - [Cooking, "gives it a big salmon, well salted", Work]
-  - [Animal Handling, lays down fish after fish and speaks to it quietly until it lies down, Work]
+  - [Animal Handling, "speaks to it quietly, step by step, and undoes the collar", Work]
+  - [Smithing, cuts the collar through with long pincers, Work]
   holds: ["danger: one injury"]
   rooms: ["Raiders' ice larder", Icicle hall]
-  after: It lies on its belly, licking its nose, with fish bones between its paws.
+  after: It lies on its belly, its chin on its paws and its neck free, the open collar beside it.
 - name: Wall of ice
   concept: A thick wall of clear ice between two rocks, with a dozen broken axes stuck in it from others who tried.
   kind: thing
@@ -182,6 +182,6 @@ curios:
   - [Mining, finds the crack in the ice and splits it with a pickaxe, Work]
   - [Melee, breaks a way through with a great hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Glacier crevasse, Forest in the ice, "Raiders' ice larder"]
+  rooms: [Glacier crevasse, Forest under the ice, "Raiders' ice larder"]
   after: There is a wide gap in the middle of the wall, big enough to walk through.
   classic: wall of ice

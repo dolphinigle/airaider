@@ -1,0 +1,460 @@
+{
+ "location": "The jungle temple",
+ "enemy": "Southern Isles",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Road between the roots",
+   "concept": "An old stone road running between two walls of tree roots that are thicker than a horse and higher than a house.",
+   "ground": "Mossy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Temple under the trees",
+   "concept": "A stepped stone temple with huge trees growing on its roof, their pale roots flowing down over its doors like candle wax.",
+   "ground": "Old stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "overgrown temple"
+  },
+  {
+   "name": "Court of stone monkeys",
+   "concept": "A sunny square court with rows of sitting stone monkeys around it, moss on their heads and flowers in their laps.",
+   "ground": "Worn square slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower with four faces",
+   "concept": "A high stone tower with a giant smiling face on every side, held tightly in the arms of a fig tree.",
+   "ground": "Grass between flat stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Snake mouth door",
+   "concept": "A temple wall with a doorway carved like the wide open mouth of a snake, its stone fangs as long as spears.",
+   "ground": "A flat stone terrace",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "door shaped like a monster's mouth"
+  },
+  {
+   "name": "Wall of small holes",
+   "concept": "A long, narrow corridor with rows of small round holes between the carved snakes on its walls.",
+   "ground": "Dusty square tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round snake pit",
+   "concept": "A round dark hall with a deep pit behind a low stone railing, and a hundred stone snake heads looking down into it.",
+   "ground": "A ring of black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jade mask room",
+   "concept": "A small high room with a hole in its roof, one green sunbeam falling on a huge mask of jade on the wall.",
+   "ground": "Cracked green tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stepped water tank",
+   "concept": "A deep square water tank with stone steps on all four sides, down to dark green water full of white lilies.",
+   "ground": "A broad stone edge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Terrace of stone bells",
+   "concept": "A high open terrace with rows of bell-shaped stone shrines, above a sea of misty jungle treetops.",
+   "ground": "Pale weathered stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great snake hall",
+   "concept": "A vast dark hall with one gigantic stone snake wound around all its pillars, its green glass eyes shining at the back.",
+   "ground": "Shining black slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Altar above the jungle",
+   "concept": "The flat top of the temple, with a golden altar shaped like a coiled snake under the open sky.",
+   "ground": "Sun-bleached stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone snake with gold",
+   "concept": "A thick stone snake with its head raised and a fat round belly, gold coins shining through a crack in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "opens the crack with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks the belly open with one heavy blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Stepped water tank",
+    "Court of stone monkeys"
+   ],
+   "after": "The stone snake has a big hole in its belly, and it is hollow and empty."
+  },
+  {
+   "name": "Monkey with a box",
+   "concept": "A grey temple monkey on a broken pillar, hugging a small locked box and looking for something better.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a ripe mango until it trades",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "juggles with three mangoes until it wants one of them more than the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Terrace of stone bells",
+    "Temple under the trees"
+   ],
+   "after": "It sits on the pillar with both cheeks full, holding a mango, and the box is gone."
+  },
+  {
+   "name": "Explorer on loose tile",
+   "concept": "A sweating elf man in explorer's clothes, standing stiffly on a sunken stone tile and not daring to lift his foot since yesterday.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "rolls a heavy stone onto the tile the moment he jumps off",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a small lever that sets a heavy stone on the tile as he steps off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Wall of small holes",
+    "Jade mask room"
+   ],
+   "after": "A heavy stone lies on the tile, and he stretches his stiff legs beside it with a happy laugh."
+  },
+  {
+   "name": "False snake god",
+   "concept": "A bare-chested man in a huge painted snake mask with a long red cloth tongue, sitting behind a bowl of offerings and hissing.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "asks him a question about the snake god, and he does not know the answer",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars that the real snake god is standing behind him",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Tower with four faces",
+    "Round snake pit"
+   ],
+   "after": "He sits there with a red face, the mask beside him and its long cloth tongue tied around his arms and wrists."
+  },
+  {
+   "name": "Ghost orchid",
+   "concept": "A white orchid, as high as a person's chest and as clear as glass, growing out of a broken stone head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "digs the orchid out with all its roots, so that it stays alive",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts it at the root and packs it in wet moss",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Jade mask room",
+    "Road between the roots"
+   ],
+   "after": "Only the broken stone head is left, with a small hole in its top."
+  },
+  {
+   "name": "Vanilla vine",
+   "concept": "A green vine climbing up an old stone post, hung with bunches of long, dark, sweet-smelling vanilla pods.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the ripe pods and leaves the green vine alive",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "smells at every pod and picks the best for sweet kitchens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Temple under the trees",
+    "Terrace of stone bells"
+   ],
+   "after": "The green vine still climbs up the post, without a single pod."
+  },
+  {
+   "name": "Golden monkey idol",
+   "concept": "A small monkey of solid gold on a round stone plate, which sinks as soon as it is lifted off.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "swaps it for a bag of sand in the blink of an eye",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads its exact weight in the carvings and swaps it for a bag of sand",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Round snake pit",
+    "Stepped water tank"
+   ],
+   "after": "A small bag of sand sits on the stone plate where the monkey was.",
+   "classic": "golden idol on a stone"
+  },
+  {
+   "name": "Stone healer",
+   "concept": "A smiling stone woman with six arms, holding out a small jar of green ointment in every hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "rubs the right ointment on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "tests the six jars and mixes the good ones into a healing drink",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Court of stone monkeys",
+    "Stepped water tank"
+   ],
+   "after": "She still smiles with her six arms held out, but all her hands are empty."
+  },
+  {
+   "name": "Jar of snake venom",
+   "concept": "A wide clay jar full of milky green venom, with a stone snake's head over it dripping one drop at a time.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "warms the blades and coats them with a thin film of venom",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "dips a bundle of arrows and darts for everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Round snake pit",
+    "Jade mask room"
+   ],
+   "after": "The jar is empty, with a dry green ring inside it."
+  },
+  {
+   "name": "God with blowpipes",
+   "concept": "A fat stone god with puffed cheeks and five blowpipes between his lips, each with the point of a poison dart in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stuffs a tight plug of rag into every pipe from the side",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "presses a lump of sticky dough and old cloth into every pipe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Snake mouth door",
+    "Court of stone monkeys"
+   ],
+   "after": "All five blowpipes are plugged with dirty cloth, and his cheeks look fuller than ever.",
+   "classic": "poison dart statue"
+  },
+  {
+   "name": "Snake charmer",
+   "concept": "A woman in green silk with a live python around her shoulders, playing a flute to wake every snake in the temple.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "promises her that nobody will hurt her snakes",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "claps a wrong beat until she loses the tune",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Snake mouth door",
+    "Terrace of stone bells"
+   ],
+   "after": "She has lowered the flute and smiles a little, and the python sleeps around her shoulders."
+  },
+  {
+   "name": "Pit under leaves",
+   "concept": "A low ring of old stones around a pit, badly hidden under palm leaves, with the points of wooden spikes looking through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls the leaves away and builds a small bridge of poles over it",
+     "Work"
+    ],
+    [
+     "Survival",
+     "finds the edge with a stick and lays tied poles across",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Road between the roots",
+    "Temple under the trees"
+   ],
+   "after": "The leaves are gone, and a firm bridge of tied poles lies over the pit.",
+   "classic": "pit under leaves"
+  },
+  {
+   "name": "Shut snake jaws",
+   "concept": "A gateway shaped like a giant stone snake's head, its jaws shut tight and its fangs locked together.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "calls the old snake spirit, and it opens its mouth",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "forces the stone jaws apart with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Wall of small holes",
+    "Tower with four faces",
+    "Road between the roots"
+   ],
+   "after": "The jaws stand wide open, and the way leads straight through the mouth."
+  }
+ ]
+}

@@ -70,19 +70,19 @@ curios:
   kind: person
   skills:
   - [Survival, sits down beside her and simply sweats longer, Work]
-  - [Magic, keeps cool with a secret frost spell and wins, Attack]
+  - [Spirit, sinks into a deep calm and does not even feel the heat, Work]
   holds: [gold]
   rooms: [Great sauna, Bathhouse]
   after: She fans herself with both hands and laughs, and the purse is gone.
-- name: Box in hot stones
-  concept: A heap of glowing hot stones with a small iron box stuck in the middle of it.
+- name: Box in a soap block
+  concept: A block of yellow bath soap as high as a person's waist, a small locked box stuck fast in the middle of it.
   kind: thing
   skills:
-  - [Smithing, lifts the hot box out with long tongs, Work]
-  - [Nature, heaps snow on the stones until they are cold, Work]
+  - [Nature, pours warm spring water over the soap until the box slides out, Work]
+  - [Mining, "hacks the box out with a pickaxe, as out of soft rock", Work]
   holds: [loot box]
-  rooms: [Steaming gully, Row of sweat huts]
-  after: The stones lie there grey and cold, with an empty hollow in their middle.
+  rooms: [Bathhouse, Row of sweat huts]
+  after: The block of soap has a deep square hole in its middle, and it is empty.
 - name: Shivering barbarian
   concept: A huge orc barbarian from a hot country, in nothing but a loincloth and sandals, sitting on a rock and shivering.
   kind: person
@@ -93,7 +93,7 @@ curios:
   rooms: [Cold plunge pond, Steaming gully, Warm stream valley]
   after: He sits on the rock with a huge grin, wrapped up to the chin in a thick warm coat.
   classic: barbarian far from home
-- name: Shieldmaiden's long braid
+- name: Shieldmaiden with long braid
   concept: A shieldmaiden in a leather breastplate, sitting on a wooden bench and combing out hair that reaches down to the ground.
   kind: person
   skills:
@@ -116,9 +116,9 @@ curios:
   kind: thing
   skills:
   - [Tailoring, brushes the skins and folds them so that they do not crease, Work]
-  - [Survival, rubs them with salt and rolls them up tightly, Work]
+  - [Survival, "rolls them up tightly with dry moss, so that they do not rot", Work]
   holds: [goods]
-  rooms: [Cave pool, Warm stream valley]
+  rooms: [Steaming gully, Cave pool]
   after: The wooden rail is bare.
   classic: furs
 - name: Golden bath duck
@@ -130,22 +130,22 @@ curios:
   holds: [valuable item]
   rooms: [Rest house, Cave pool]
   after: The water goes on bubbling in the kettle, and the duck is gone.
-- name: Hot bath tub
-  concept: A big round wooden tub of steaming blue water, with a step, a brush and a pile of clean towels beside it.
+- name: Bath tub in a boat
+  concept: An old rowing boat on two blocks, filled to the edge with steaming blue spring water, clean towels over its side.
   kind: thing
   skills:
   - [Doctor, "washes everyone's wounds in the hot water and wraps them in towels", "Work, then all Rest"]
   - [Nature, stirs in healing herbs and lets everyone soak, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blue hot spring, Row of sweat huts]
-  after: The tub is empty, and wet towels hang over its edge.
+  after: The boat is empty, and wet towels hang over its side.
   classic: hot bath tub
 - name: Bathers' trousers
   concept: A clothes rail with a long row of leather trousers, left here by the raiders who are in the bath.
   kind: thing
   skills:
   - [Roguery, "hides every pair, so that half of them stay in the water", Work]
-  - [Athletics, "throws them all up onto the roof, so that half of them stay in the water", Work]
+  - [Athletics, "throws them all out into the deep snow, so that half of them stay in the water", Work]
   holds: [next fight easier]
   rooms: [Axe cloakroom, Great sauna]
   after: The rail is empty, without a single pair of trousers.
@@ -163,7 +163,7 @@ curios:
   kind: person
   skills:
   - [Leadership, orders everyone to take their boots off at once, Talk]
-  - [Tailoring, "wraps everyone's boots in clean cloth", Work]
+  - [Negotiation, pays the full price for everyone and a good tip, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Axe cloakroom, Bathhouse]
   after: She smiles kindly and holds out a stack of clean towels.
@@ -172,7 +172,7 @@ curios:
   kind: person
   skills:
   - [Melee, throws him into the snow first, Attack]
-  - [Athletics, dodges until he loses his balance and falls into the snow, Work]
+  - [Intimidation, charges at him with such a roar that he slips and sits down in the snow, Angry]
   holds: ["danger: one injury"]
   rooms: [Cold plunge pond, Warm stream valley]
   after: He sits in a heap of snow up to his belly, laughing, with both thumbs up.

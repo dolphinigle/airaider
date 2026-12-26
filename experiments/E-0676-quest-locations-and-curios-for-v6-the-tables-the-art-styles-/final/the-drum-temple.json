@@ -1,0 +1,464 @@
+{
+ "location": "The drum temple",
+ "enemy": "Orc Horde",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Path of little drums",
+   "concept": "A path of red dust between two rows of small clay drums on posts, with bare round hills behind.",
+   "ground": "Soft red dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great hide temple front",
+   "concept": "A huge round temple with a red hide stretched over it like a drum, and leaning tusks as its pillars.",
+   "ground": "Pale stamped clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Curved drum corridor",
+   "concept": "A curved corridor whose outer wall is a row of drums taller than a person, painted with white rings.",
+   "ground": "Smooth clay floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Drum makers' court",
+   "concept": "A sunny court with half-built drums, hides stretched in giant hoops and hollow tree trunks.",
+   "ground": "Wood chips on clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Arcade of tusks",
+   "concept": "A long open walk under pointed arches, each made of two giant tusks, with a red valley behind.",
+   "ground": "Yellow clay tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of giant horns",
+   "concept": "A narrow high room with curved horns and spiral shells on its walls, some of them as long as boats.",
+   "ground": "Dark polished clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sheepskin quiet room",
+   "concept": "A small white room padded all over with thick sheepskins, where the drummers rest their ears.",
+   "ground": "Soft white sheepskins",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red bowl room",
+   "concept": "A round dark room with rows of clay bowls full of red paint, bones on strings and a glowing fire hole.",
+   "ground": "Red-stained clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stamping hall",
+   "concept": "A wide wooden hall with thousands of white foot prints on its walls and a gallery of carved masks.",
+   "ground": "Hollow ringing boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gorge of stone ears",
+   "concept": "A red rock gorge behind the temple, with giant ears carved into both its walls to catch the echo.",
+   "ground": "Flat red rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "House-sized drum",
+   "concept": "A round hall around one standing drum as big as a house, held up in an iron frame as high as the roof.",
+   "ground": "Trembling clay slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of the red roof",
+   "concept": "A vast round hall under a red hide roof that glows from the fires above it, twelve tall drums around a black altar.",
+   "ground": "Black stone rings",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Gold coin tambourine",
+   "concept": "A tambourine as big as a cartwheel on a wooden stand, with real gold coins as its jingles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays it so wildly that all the coins fly off",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "pulls out the pins that hold the coins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Stamping hall",
+    "Great hide temple front"
+   ],
+   "after": "The tambourine stands there without a single coin in its rim."
+  },
+  {
+   "name": "Clay drummer with a box",
+   "concept": "A clay statue of a sitting orc, holding a small locked box between his knees like a drum, both hands on its lid.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "taps the old temple beat on the box, and his arms rise",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the hidden joints and turns his arms up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Path of little drums",
+    "Arcade of tusks"
+   ],
+   "after": "The clay orc holds both hands up in the air, and the box is gone."
+  },
+  {
+   "name": "Man in a drum",
+   "concept": "A big standing drum with a tear in its skin, and the desperate face of a wolfkin man looking out, his hands over his ears.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the skin open neatly along the edge",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "loosens the ropes and lifts the skin off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Drum makers' court",
+    "Great hide temple front"
+   ],
+   "after": "He stands laughing in the open drum with a lute on his back and his arms in the air."
+  },
+  {
+   "name": "Blood-shaman on a drum",
+   "concept": "An orc woman with a crown of bones, sitting on a small drum and painting red signs on her arms, a carrying yoke beside her.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and lays the yoke on her from behind",
+     "Walk"
+    ],
+    [
+     "Spirit",
+     "takes the power out of her signs with holy light, and she gives up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Red bowl room",
+    "Arcade of tusks"
+   ],
+   "after": "She kneels with the yoke across her shoulders and her wrists roped to its ends, a little drum dangling from each side.",
+   "classic": "wooden yoke"
+  },
+  {
+   "name": "Dragon-skin drum",
+   "concept": "A round black drum covered with blue dragon skin that shimmers like water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the stitches and takes the skin off in one piece",
+     "Work"
+    ],
+    [
+     "Survival",
+     "skins the drum like a hunter and rolls the skin up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Room of giant horns",
+    "Sheepskin quiet room"
+   ],
+   "after": "The black drum stands open and hollow, without its skin."
+  },
+  {
+   "name": "Shelf of hand drums",
+   "concept": "A wooden shelf full of small hand drums painted with suns and boars, made for the pilgrims to buy.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "tries them all and takes those with a good sound",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the painted signs, and takes the lucky ones that sell best",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Arcade of tusks",
+    "Great hide temple front"
+   ],
+   "after": "The shelf is empty."
+  },
+  {
+   "name": "Wild golden drumsticks",
+   "concept": "Two golden drumsticks beating a small red drum all by themselves, so fast that they are hard to see.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "stops them in the air with a spell",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "catches both of them in full swing",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sheepskin quiet room",
+    "Curved drum corridor"
+   ],
+   "after": "The small red drum stands silent, and the drumsticks are gone."
+  },
+  {
+   "name": "Drum bed",
+   "concept": "A broad low drum covered with sheepskins and pillows, humming so softly that every pain goes away.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "strokes it in a slow beat while everyone rests on it",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "lays everyone down on it and binds their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Sheepskin quiet room",
+    "Red bowl room"
+   ],
+   "after": "The drum is silent, and the sheepskins and pillows on it are crumpled."
+  },
+  {
+   "name": "Ring of red stones",
+   "concept": "Seven waist-high red stones standing in a small circle, glowing signs on them and red light in the middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "lets everyone step in, and prays the power into their arms",
+     "Work"
+    ],
+    [
+     "Magic",
+     "draws the power of the circle into everyone's weapons",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Gorge of stone ears",
+    "Stamping hall"
+   ],
+   "after": "The seven stones are grey and dark, and the light is gone.",
+   "classic": "magic circle of power"
+  },
+  {
+   "name": "Black blood altar",
+   "concept": "A black stone altar stained dark red, with an iron horn on each corner and red lightning jumping from horn to horn.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "breaks the altar's curse with holy light",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "washes the blood off with strong lye, and the lightning dies",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Red bowl room",
+    "Gorge of stone ears"
+   ],
+   "after": "The altar is clean grey stone, and no more lightning jumps between its horns.",
+   "classic": "blood altar"
+  },
+  {
+   "name": "Drum that calls",
+   "concept": "A black drum on three tusks with a glowing red hand on its skin, beating like a heart to call the horde.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "rubs the skin with lard until it only flops",
+     "Work"
+    ],
+    [
+     "Nature",
+     "softens the skin with the juice of a fat-leaved plant",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Path of little drums",
+    "Room of giant horns"
+   ],
+   "after": "The skin of the drum hangs down slack and greasy, and the red hand is gone.",
+   "classic": "drum that calls"
+  },
+  {
+   "name": "Drummer in a trance",
+   "concept": "An orc man with white eyes and a big mallet in each hand, hitting at everything that comes near him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "wakes him with a terrible roar",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "calls out loudly that the drummers may go home",
+     "Talk"
+    ],
+    [
+     "Melee",
+     "knocks both mallets out of his hands, and he wakes up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Curved drum corridor",
+    "Stamping hall"
+   ],
+   "after": "He stands there blinking and rubs his eyes, and both mallets lie on the ground."
+  },
+  {
+   "name": "War drum in the gateway",
+   "concept": "A painted war drum twice as high as a person, wedged tightly between two gateposts and blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "slashes through both skins",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots a ring of holes into both skins, until the middle falls out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Drum makers' court",
+    "Arcade of tusks"
+   ],
+   "after": "There is a big hole right through the drum, so that everyone can walk through it.",
+   "classic": "war drum"
+  }
+ ]
+}

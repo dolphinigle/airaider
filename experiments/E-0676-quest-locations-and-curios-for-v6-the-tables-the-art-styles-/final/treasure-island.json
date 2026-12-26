@@ -1,0 +1,462 @@
+{
+ "location": "Treasure island",
+ "enemy": "Southern Isles",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Row of beached boats",
+   "concept": "A flat white beach with a dozen rowing boats pulled up side by side, their oars standing upright in the sand.",
+   "ground": "Firm wet sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of holes",
+   "concept": "A bare sandy plain dug full of deep round holes, with a heap of sand and a broken shovel beside every one.",
+   "ground": "Trampled yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shovel shop",
+   "concept": "A crooked open hut built of old doors and driftwood, where hundreds of shovels, picks and buckets hang for sale.",
+   "ground": "Sandy driftwood boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "One-palm island",
+   "concept": "A tiny round island of white sand with a single bent palm tree, and nothing but shallow blue sea around it.",
+   "ground": "Smooth white sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "desert island with one palm"
+  },
+  {
+   "name": "Captains' graves",
+   "concept": "A low dune with a long row of wooden crosses, each one wearing the hat of a dead pirate captain.",
+   "ground": "Dry wind-blown sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Buried ship's cabin",
+   "concept": "The dark cabin of a ship under a dune, with sand pouring in through its broken windows and covering half the furniture.",
+   "ground": "Sand over floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hill of broken chests",
+   "concept": "A hill of old treasure chests as high as a house, all of them broken open and empty.",
+   "ground": "Sand full of splinters",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted rocks",
+   "concept": "A group of tall black rocks covered from top to bottom with arrows, crosses and numbers in every colour of paint.",
+   "ground": "Flat stony ground",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant red cross",
+   "concept": "A long bare slope of sand, with an enormous red cross of painted planks lying on it.",
+   "ground": "Hard flat sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Diggers' sail camp",
+   "concept": "A camp under patched sails that hang between upright oars, with hammocks, barrels and a cold fireplace in their shade.",
+   "ground": "Shady trodden sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great treasure pit",
+   "concept": "The bottom of a gigantic pit, with ladders on its walls of sand and the corners of buried chests sticking out everywhere.",
+   "ground": "Dark damp sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Palm trunk fort",
+   "concept": "An old pirate fort of upright palm trunks, half drowned in sand, with a leaning watchtower and rusty cannons on its wall.",
+   "ground": "A flat sandy yard",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Half-buried treasure",
+   "concept": "A heap of freshly dug sand with half a big treasure chest looking out of it, gold shining under its lid.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the chest out with a few good strokes of the shovel",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "drags the chest out of the sand by its handle",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Field of holes",
+    "Captains' graves",
+    "Giant red cross"
+   ],
+   "after": "The chest stands free on top of the sand, open and empty.",
+   "classic": "buried treasure"
+  },
+  {
+   "name": "Sandcastle with a box",
+   "concept": "A splendid sandcastle as high as a person, with towers and shells, and a small locked box as its front gate.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "carves the sand away around the box without harming one tower",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "props the gate up with a little board and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "One-palm island",
+    "Row of beached boats"
+   ],
+   "after": "The sandcastle still stands, with an open square gateway where the box was."
+  },
+  {
+   "name": "Tired treasure digger",
+   "concept": "A strong catfolk woman with blisters on her hands, sitting on a heap of sand beside her shovel and an empty chest.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "cools and bandages her sore hands",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her pay every week, which no hole has ever given her",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Field of holes",
+    "Giant red cross"
+   ],
+   "after": "She stands on the heap with a big grin and her shovel over her shoulder."
+  },
+  {
+   "name": "Sunbathing pirate",
+   "concept": "A big orc pirate with golden earrings, lying asleep on a heap of warm sand with his hat over his face.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "shovels sand over him, quickly and quietly, until he is stuck",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up, ties his hands and covers him with sand",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "One-palm island",
+    "Diggers' sail camp"
+   ],
+   "after": "Only his furious head and his roped hands look out of the heap of sand, and his hat sits crooked.",
+   "classic": "pirate; buried in sand to the neck"
+  },
+  {
+   "name": "Lump of ambergris",
+   "concept": "A grey, waxy lump from the belly of a whale, as high as a person's waist, with gold-brown patches and sweet smoke around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "melts it down gently into small, sweet-smelling cakes",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts it into blocks and wraps them in wet leaves",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Row of beached boats",
+    "One-palm island"
+   ],
+   "after": "Only a few grey crumbs are left in a hollow in the sand."
+  },
+  {
+   "name": "Trunk of pirate clothes",
+   "concept": "A big open travelling trunk full of pirate hats, striped shirts and boots with silver buckles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the holes and folds everything neatly for sale",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "hammers the bent buckles straight and packs everything up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Buried ship's cabin",
+    "Shovel shop"
+   ],
+   "after": "The trunk is empty except for one striped sock."
+  },
+  {
+   "name": "Torn treasure map",
+   "concept": "A wooden board on two legs with a treasure map torn into nine pieces, pinned up in quite the wrong order.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the coasts and puts the nine pieces in the right order",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "joins the torn edges and sews the map together again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Shovel shop",
+    "Buried ship's cabin",
+    "Painted rocks"
+   ],
+   "after": "The board is bare, with nine pins stuck in it.",
+   "classic": "treasure map"
+  },
+  {
+   "name": "Rain barrel",
+   "concept": "A big barrel of clear rainwater under a small sail that is spread on poles like a funnel, with a tin cup on a string.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "shares the cool water out in small sips",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "stirs in lime and honey and fills the cup for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Diggers' sail camp",
+    "Painted rocks"
+   ],
+   "after": "The barrel is empty down to its bottom, and the cup lies in it."
+  },
+  {
+   "name": "Stones and gold paint",
+   "concept": "A heap of round stones as high as a person's knee, with a bucket of gold paint and a brush beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints the stones so well that every enemy will stop to fight for them",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "turns the stones into false treasure that will keep the enemies busy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Hill of broken chests",
+    "Giant red cross"
+   ],
+   "after": "The stones shine like a heap of gold, and the bucket is empty."
+  },
+  {
+   "name": "Bent palm trap",
+   "concept": "A palm bent down to the ground by a fraying rope, with a net full of heavy coconuts in its crown.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the rope through from far away, and the coconuts fly out to sea",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "cuts the rope from behind with one blow, and the coconuts fly out to sea",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Painted rocks",
+    "Diggers' sail camp"
+   ],
+   "after": "The palm stands up straight with an empty net in its crown and a cut rope hanging down."
+  },
+  {
+   "name": "Skull in captain's hat",
+   "concept": "A talking skull in a captain's hat on top of a wooden post, shouting for its dead crew to get up and fight.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "gives the old captain his peace with a holy light",
+     "Attack"
+    ],
+    [
+     "Leadership",
+     "reports like a first mate that the crew has shore leave today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Captains' graves",
+    "Buried ship's cabin"
+   ],
+   "after": "The skull sits silently on its post with its mouth shut and its hat pulled low."
+  },
+  {
+   "name": "Jealous digger",
+   "concept": "A wild-eyed man with a shovel raised over his head, standing in front of his own little hole and trusting nobody.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "promises in writing that whatever is in the hole belongs to him",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to put the shovel down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hill of broken chests",
+    "Giant red cross",
+    "Field of holes"
+   ],
+   "after": "He sits on the edge of his hole with the shovel across his knees and nods politely."
+  },
+  {
+   "name": "Fence of old chests",
+   "concept": "A high fence of empty treasure chests nailed together between two posts, put up by diggers who want no company.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "blows a gap into the fence with a spell",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "tears the chests out of the middle with both arms",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Shovel shop",
+    "Row of beached boats",
+    "Captains' graves"
+   ],
+   "after": "There is a wide gap in the middle of the fence, with broken boards on both sides."
+  }
+ ]
+}

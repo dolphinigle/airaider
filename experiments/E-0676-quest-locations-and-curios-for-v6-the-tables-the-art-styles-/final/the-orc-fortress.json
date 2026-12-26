@@ -1,0 +1,461 @@
+{
+ "location": "The orc fortress",
+ "enemy": "Orc Horde",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Stake-lined road",
+   "concept": "A straight road between rows of sharpened stakes, knights' dented helmets on them, towards a fortress with smoking towers.",
+   "ground": "Hard black mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tusk gatehouse",
+   "concept": "A gatehouse of logs and rough stone between two tusks as high as towers, its iron portcullis half open like teeth.",
+   "ground": "Rough stone paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "gatehouse with a portcullis"
+  },
+  {
+   "name": "Smoking tower top",
+   "concept": "The flat top of a log tower, with a huge smoking fire bowl, red banners and dark mountains far away.",
+   "ground": "Thick tarred planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yard of red shields",
+   "concept": "A square yard whose high log walls are covered with hundreds of round red shields, like the scales of a fish.",
+   "ground": "Stamped bare dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Weapon tree armoury",
+   "concept": "A high log hall with a whole dead tree in its middle, black axes, maces and helmets hanging from every branch.",
+   "ground": "Oiled dark planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "armoury"
+  },
+  {
+   "name": "Raiders' bunk hall",
+   "concept": "A long smoky hall with bunks of raw logs, four high, stuffed with furs, and boots hanging from every post.",
+   "ground": "Straw-covered planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stolen door dining hall",
+   "concept": "A long smoky hall whose tables are stolen church doors, town gates and castle gates, laid on beer barrels.",
+   "ground": "Greasy stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tribute cellar",
+   "concept": "A deep stone cellar with sacks, goose feathers, copper pots and cartwheels in neat heaps, one for each robbed village.",
+   "ground": "Swept cellar stones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Battering ram shed",
+   "concept": "A wide shed with a row of battering rams on wheels, their iron heads shaped like boars, bulls and rams.",
+   "ground": "Oil-stained gravel",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "War paint room",
+   "concept": "A small room splashed with red from floor to roof, with bowls of paint, big brushes and cracked mirrors.",
+   "ground": "Red-spattered boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Keep of tusks",
+   "concept": "A round black keep in a high yard, with giant tusks standing around it like a crown and fires on its roof.",
+   "ground": "Broad flat bedrock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Warchief's black hall",
+   "concept": "A long black log hall with a throne of melted swords, and a burning trench along the wall behind it.",
+   "ground": "Polished black planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tribute jars",
+   "concept": "A wooden shelf with six clay jars full of coins, a different little house painted on each.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "tips them out one after the other without a clink",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "grabs the whole shelf and shakes every coin out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Tribute cellar",
+    "Raiders' bunk hall"
+   ],
+   "after": "The six jars lie on their sides on the shelf, all empty."
+  },
+  {
+   "name": "Iron fist with a box",
+   "concept": "A giant's iron glove standing on its wrist, as high as a person, its fingers closed tightly around a small box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "loosens the finger joints with a small hammer",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "soaks the rusty joints in oil until the fingers open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Weapon tree armoury",
+    "Battering ram shed"
+   ],
+   "after": "The iron fingers are stretched wide open, and the hand is empty."
+  },
+  {
+   "name": "Woman who pays no more",
+   "concept": "A strong human farm woman sitting on her last sack of grain with folded arms, for the orcs shall not have it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that together they can end the tribute for good",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "buys her grain at a fair price and hires her as well",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Tusk gatehouse",
+    "Tribute cellar"
+   ],
+   "after": "She stands beside the sack with a hayfork in her hand and a fighting smile."
+  },
+  {
+   "name": "Orc captain",
+   "concept": "A big orc man in black iron and a long red cape, bending over a table and moving little wooden soldiers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "barks orders like the Warchief, and he kneels before he looks up",
+     "Talk"
+    ],
+    [
+     "Melee",
+     "beats him in a fair duel, and by orc law he gives himself up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Smoking tower top",
+    "War paint room"
+   ],
+   "after": "He kneels at the table, rolled up in his own red cape with a rope around it, all his little soldiers fallen over.",
+   "classic": "enemy officer"
+  },
+  {
+   "name": "Griffin feather cloak",
+   "concept": "A cloak of long golden griffin feathers on a wooden cross, taken from a beaten general.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "takes the feathers off without bending one",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows which cloak this is, and folds it by the old rules",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "War paint room",
+    "Weapon tree armoury"
+   ],
+   "after": "The wooden cross is bare, with one small feather at its foot."
+  },
+  {
+   "name": "War supply sledge",
+   "concept": "A big sledge stacked with barrels of salt meat, new boots and rolled blankets under a net.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes the meat, and packs up the good barrels with all the rest",
+     "Work"
+    ],
+    [
+     "Survival",
+     "ties everything into bundles that can be carried far",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Stake-lined road",
+    "Battering ram shed"
+   ],
+   "after": "The sledge stands empty, with the net lying flat on it.",
+   "classic": "war supplies"
+  },
+  {
+   "name": "Golden armour full of clubs",
+   "concept": "A king's golden armour standing open at the neck like a vase, stuffed with the orcs' wooden clubs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "loosens the rivets and takes the armour apart",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unbuckles it piece by piece and lets the clubs fall out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Stolen door dining hall",
+    "Yard of red shields"
+   ],
+   "after": "Only a heap of wooden clubs is left."
+  },
+  {
+   "name": "Stolen saint with coats",
+   "concept": "A wooden saint with a soft golden glow, used as a coat stand, dirty orc coats hanging from both her arms.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "takes the coats off and prays with everyone in her light",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "cleans and repaints her face, and her light heals everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Raiders' bunk hall",
+    "Tribute cellar"
+   ],
+   "after": "The saint stands there clean and free of coats, and her glow has faded."
+  },
+  {
+   "name": "Tub of war paint",
+   "concept": "A wooden tub full of blood-red war paint with a big brush, ready for the orcs' next battle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "stirs in white until it is pink, for nobody fears a pink orc",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "adds an itching powder that also turns it pink",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Raiders' bunk hall",
+    "Weapon tree armoury"
+   ],
+   "after": "The paint in the tub is as pink as a piglet."
+  },
+  {
+   "name": "Turning spiked logs",
+   "concept": "Two spiked logs, one above the other in a frame, turning against each other like a giant laundry press.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "drives a thick block of wood between them",
+     "Work"
+    ],
+    [
+     "Mining",
+     "hammers a thick wooden block in, as when propping up a tunnel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Stake-lined road",
+    "Battering ram shed"
+   ],
+   "after": "The two logs stand still, with a thick block of wood stuck between them.",
+   "classic": "spiked log"
+  },
+  {
+   "name": "Orc at the flagpole",
+   "concept": "An orc man hauling a huge red war flag up a tall pole, to call all the raiders together.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through the rope of the flag",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars so terribly that he lets go of the rope",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Yard of red shields",
+    "Smoking tower top"
+   ],
+   "after": "The flag has fallen down over him, and only his feet and his puzzled face look out."
+  },
+  {
+   "name": "Orc with an iron handshake",
+   "concept": "A huge orc man holding out his hand to every guest, crushed iron cups lying around his feet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "shakes hands with him in an iron glove",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "squeezes back even harder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Stolen door dining hall",
+    "Yard of red shields",
+    "Weapon tree armoury"
+   ],
+   "after": "He shakes his own sore hand and grins with respect."
+  },
+  {
+   "name": "Crossed tusks",
+   "concept": "Two giant tusks crossed between two log posts and chained together in the middle, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "breaks the chain with one great blow",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "bursts the chain with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tusk gatehouse",
+    "Stake-lined road",
+    "Battering ram shed"
+   ],
+   "after": "The tusks stand upright beside the posts, the broken chain hangs down, and the way is free."
+  }
+ ]
+}

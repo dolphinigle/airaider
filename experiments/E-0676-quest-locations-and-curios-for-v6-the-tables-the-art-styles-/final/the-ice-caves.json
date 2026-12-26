@@ -15,7 +15,7 @@
   },
   {
    "name": "Glacier crevasse",
-   "concept": "The bottom of a deep narrow crack in the glacier, its blue walls rising to a thin strip of sky.",
+   "concept": "The bottom of a crack in the glacier, so deep and narrow that its blue walls leave only a thin strip of sky.",
    "ground": "Packed snow",
    "cover": "half covered",
    "holds": [
@@ -66,8 +66,8 @@
    ]
   },
   {
-   "name": "Forest in the ice",
-   "concept": "A long cave with one clear wall of ice, in which a whole old fir forest stands frozen, still green.",
+   "name": "Forest under the ice",
+   "concept": "A wide cave melted around an old fir forest, the frozen trees holding up its roof of ice like pillars.",
    "ground": "Dark frozen earth",
    "cover": "indoors",
    "holds": [
@@ -150,11 +150,11 @@
     "Glacier crevasse",
     "Wavy ice cave"
    ],
-   "after": "The burst sack lies there wet and empty, in a few broken bits of ice."
+   "after": "The burst sack lies there wet and empty, in a puddle with a few bits of ice."
   },
   {
    "name": "Box behind icicles",
-   "concept": "A small locked box on a low block, shut in by a ring of thick icicles that have grown up like the bars of a cage.",
+   "concept": "A small locked box on a low block, shut in by a ring of thick icicles, grown up like the bars of a cage.",
    "kind": "thing",
    "skills": [
     [
@@ -224,23 +224,23 @@
    ],
    "rooms": [
     "Ice shaft",
-    "Forest in the ice"
+    "Forest under the ice"
    ],
    "after": "He lies on top of his loot, tied to his own sledge like a parcel, with roped hands and a sour face."
   },
   {
    "name": "Frost crystal",
-   "concept": "A cluster of long pale blue crystals, as high as a person, with cold white mist flowing down from it.",
+   "concept": "A single giant snowflake of hard blue crystal, as high as a person, standing upright in a lump of ice.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "breaks the crystals off with long tongs, for they burn the skin with cold",
+     "breaks off its arms with long tongs, for they burn the skin with cold",
      "Work"
     ],
     [
      "Crafting",
-     "saws them off and packs them in straw",
+     "saws off its arms and packs them in straw",
      "Work"
     ]
    ],
@@ -251,7 +251,7 @@
     "Glacier river",
     "Ice shaft"
    ],
-   "after": "Only short pale stumps are left, and the mist is gone.",
+   "after": "Only a short blue stump is left in the lump of ice.",
    "classic": "frost crystal"
   },
   {
@@ -280,7 +280,7 @@
    "after": "The shelves of the stand are empty except for a few brown crumbs."
   },
   {
-   "name": "Owl on a helmet",
+   "name": "Owl in a helmet",
    "concept": "A white snow owl sitting in an upturned silver helmet, which it uses as its nest, on a low rock.",
    "kind": "animal",
    "skills": [
@@ -300,7 +300,7 @@
    ],
    "rooms": [
     "Glacier mouth",
-    "Forest in the ice"
+    "Forest under the ice"
    ],
    "after": "It sits on the rock with half-closed eyes in a soft nest of wool, and the helmet is gone."
   },
@@ -330,18 +330,18 @@
    "after": "The lamp inside has burned out, and the furs are pressed flat."
   },
   {
-   "name": "Crate of ice spikes",
-   "concept": "An open crate full of iron spikes with broken straps, made to be tied under boots so that nobody slips.",
+   "name": "Raiders' sword barrel",
+   "concept": "An open barrel full of the raiders' swords, their handles sticking out of it on all sides.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "sharpens the spikes and rivets them under everyone's boots",
+     "Cooking",
+     "fills it up with thin soup, which freezes solid at once",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews on new straps and ties a pair under everyone's boots",
+     "Survival",
+     "pours meltwater over the swords, and they freeze together",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Ice shaft",
     "Raiders' ice camp"
    ],
-   "after": "The crate is empty except for a few torn straps."
+   "after": "The barrel is one solid block of ice, with the sword handles frozen fast in it."
   },
   {
    "name": "Cracking ice pillar",
@@ -406,17 +406,17 @@
   },
   {
    "name": "Snow bear in armour",
-   "concept": "A white bear in a spiked iron collar and leather armour, sitting upright and roaring, for the Jarl's keepers feed it badly.",
+   "concept": "A white bear in leather armour, sitting upright and roaring, its spiked iron collar much too tight around its thick neck.",
    "kind": "animal",
    "skills": [
     [
-     "Cooking",
-     "gives it a big salmon, well salted",
+     "Animal Handling",
+     "speaks to it quietly, step by step, and undoes the collar",
      "Work"
     ],
     [
-     "Animal Handling",
-     "lays down fish after fish and speaks to it quietly until it lies down",
+     "Smithing",
+     "cuts the collar through with long pincers",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Raiders' ice larder",
     "Icicle hall"
    ],
-   "after": "It lies on its belly, licking its nose, with fish bones between its paws."
+   "after": "It lies on its belly, its chin on its paws and its neck free, the open collar beside it."
   },
   {
    "name": "Wall of ice",
@@ -450,7 +450,7 @@
    ],
    "rooms": [
     "Glacier crevasse",
-    "Forest in the ice",
+    "Forest under the ice",
     "Raiders' ice larder"
    ],
    "after": "There is a wide gap in the middle of the wall, big enough to walk through.",

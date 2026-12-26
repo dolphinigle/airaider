@@ -1,0 +1,464 @@
+{
+ "location": "The old colosseum",
+ "enemy": "Orc Horde",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Broken outer arches",
+   "concept": "A giant curved wall of stone arches, three floors high, with a third of it fallen and red flags in the gaps.",
+   "ground": "Grassy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grill stalls in arches",
+   "concept": "A row of old arches turned into orcs' food stalls, with smoking grills, red awnings and heaps of clean bones.",
+   "ground": "Greasy cobblestones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Highest stone seats",
+   "concept": "The topmost rows of cracked stone seats, with furs and beer barrels on them, high above a ruined city.",
+   "ground": "A wide stone walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cage cellar",
+   "concept": "A low brick cellar full of rusty iron cages, with sand trickling down in thin streams through the planks above.",
+   "ground": "Bricks under loose sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ramp to the sand",
+   "concept": "A steep vaulted stone ramp leading up to a big wooden trapdoor, with bright light around its edges.",
+   "ground": "Worn stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Spiked fighting pit",
+   "concept": "A deep round pit with walls of spiked logs, a ring of torches along its top edge.",
+   "ground": "Dark stamped sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "fighting pit"
+  },
+  {
+   "name": "Old sea battle pool",
+   "concept": "A flooded stone hall under broken vaults, with two half-sunken old warships in green water.",
+   "ground": "A dry marble edge",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chapel of red hands",
+   "concept": "A narrow dark vault covered with red hand prints, with candles around a battered statue of a war god.",
+   "ground": "Wax-spotted flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Emperors in orc helmets",
+   "concept": "A ruined marble staircase lined with statues of emperors, every one with a rusty orc helmet pushed onto his head.",
+   "ground": "Cracked white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red sand store",
+   "concept": "A vaulted store with high hills of red and yellow sand, shovels and wheelbarrows leaning on them.",
+   "ground": "Raked smooth sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Orcs' arena",
+   "concept": "An oval of red sand ringed with spiked logs and burning iron baskets, below high rows of broken stone seats.",
+   "ground": "Flat red sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "arena"
+  },
+  {
+   "name": "Emperor's broken seat",
+   "concept": "A half-round marble balcony with a cracked golden throne, mended with tusks and hides, under a torn purple sail.",
+   "ground": "Old purple mosaic",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Sieve of arena sand",
+   "concept": "A big wooden sieve on legs over a heap of red sand, gold coins shining in it that people threw to the fighters.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "shovels all the sand through the sieve and picks out the coins",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls a wind that blows the sand off the coins",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Spiked fighting pit",
+    "Ramp to the sand"
+   ],
+   "after": "The sieve is empty, and the sand under it lies smooth, without a single coin."
+  },
+  {
+   "name": "Box in a giant helmet",
+   "concept": "A giant's old gladiator helmet, as high as a person's chest, with a small box locked in behind its barred visor.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the rusty hinges of the visor loose",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "tears the rusty visor open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Broken outer arches",
+    "Red sand store"
+   ],
+   "after": "The visor stands open, and the helmet is empty."
+  },
+  {
+   "name": "Gladiator on a chain",
+   "concept": "An orc man in old gladiator's armour, a withered winner's wreath on his head, sitting on a broken column with one ankle chained to it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock at his ankle",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the iron ring out of the stone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Cage cellar",
+    "Chapel of red hands"
+   ],
+   "after": "He stands on the broken column with both arms in the air, the open chain below him.",
+   "classic": "gladiator"
+  },
+  {
+   "name": "Vain arena champion",
+   "concept": "A muscular human man in gilded armour, flexing his arms in front of a tall polished shield and smiling at himself.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "asks him to hold still for a portrait, and he does",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "sneaks up while he kisses his own arm and shackles him",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Emperors in orc helmets",
+    "Ramp to the sand"
+   ],
+   "after": "He kneels before the shield, his wrists shackled to its two handles, and has to look at his own sour face."
+  },
+  {
+   "name": "Manticore's tail",
+   "concept": "The dried tail of a manticore, as thick as a tree branch, on an iron stand, its violet sting still dripping.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "cuts the sting out with a steady hand",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "seals the drip with wax and takes the sting off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Chapel of red hands",
+    "Old sea battle pool"
+   ],
+   "after": "The dried tail ends in a clean stump, and the sting is gone."
+  },
+  {
+   "name": "Grill of meat skewers",
+   "concept": "A long iron grill on four legs with a hundred meat skewers in neat rows, ready for the hungry crowd.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "finishes them with herbs and wraps them in leaves",
+     "Work"
+    ],
+    [
+     "Survival",
+     "smokes them well, so that they keep for weeks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Highest stone seats",
+    "Broken outer arches"
+   ],
+   "after": "The grill is bare over cold ashes."
+  },
+  {
+   "name": "Trident in a marble lion",
+   "concept": "A lying marble lion with a golden trident stuck deep in its back.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls it out with one mighty heave",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "prays to the old god of the arena, and the stone lets go",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Emperors in orc helmets",
+    "Old sea battle pool"
+   ],
+   "after": "The marble lion has three small holes in its back, and the trident is gone."
+  },
+  {
+   "name": "Fighter's corner",
+   "concept": "A stool with a bucket of clean water, a big sponge and a stack of white towels, for fighters between two rounds.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "washes and closes everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "cuts the towels into bandages and binds everyone's wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Spiked fighting pit",
+    "Cage cellar"
+   ],
+   "after": "The bucket is empty, and the used towels lie over the stool."
+  },
+  {
+   "name": "Keg of strength potion",
+   "concept": "A small keg on a stand with a flexed arm painted on it, red steam curling from its tap, and an iron cup.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "thins it to the right strength and gives everyone a cup",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how much is good for whom, and fills the cup for each",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Ramp to the sand",
+    "Grill stalls in arches"
+   ],
+   "after": "The tap hangs open over the empty cup, and the red steam is gone.",
+   "classic": "potion of strength"
+  },
+  {
+   "name": "Net-throwing machine",
+   "concept": "A wooden machine with two long arms pulled back, a net full of iron hooks spread between them, ready to be thrown.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the net loose from both arms",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots at the trigger from far away, and the net catches nobody",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Ramp to the sand",
+    "Red sand store"
+   ],
+   "after": "The two arms hang down, and the net lies in a heap at the foot of the machine.",
+   "classic": "net trap"
+  },
+  {
+   "name": "Matchmaker with a slate",
+   "concept": "An orc woman at a big slate on an easel, drawing three giants with chalk as the squad's next opponents.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "talks her into much smaller opponents",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "wipes the giants off and draws three chickens, and she likes the joke",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Grill stalls in arches",
+    "Spiked fighting pit"
+   ],
+   "after": "She grins beside her slate, on which there are now three little chickens."
+  },
+  {
+   "name": "Clockwork lion",
+   "concept": "A rusty iron lion on four wheels with a big key in its side, snapping its jaws and swiping with one paw.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "jams its paw, then pulls out the key",
+     "Work"
+    ],
+    [
+     "Magic",
+     "turns the key back with a spell until it flies out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Cage cellar",
+    "Red sand store"
+   ],
+   "after": "It stands still with its paw down and its jaws shut, and the key is gone from its side."
+  },
+  {
+   "name": "Gatekeeper with a scar",
+   "concept": "An orc man on a stool before a barred gate, proudly pointing at the scar on his chest, for only fighters may pass.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "shows him a few hard blows, and he believes it at once",
+     "Attack"
+    ],
+    [
+     "Leadership",
+     "tells him about the company's greatest battle",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "paints on a scar that is even bigger than his",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Broken outer arches",
+    "Highest stone seats"
+   ],
+   "after": "The gate behind him stands wide open, and he salutes from his stool."
+  }
+ ]
+}

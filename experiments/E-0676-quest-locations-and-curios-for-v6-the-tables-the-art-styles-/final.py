@@ -5,7 +5,7 @@ import concepts as C
 GROUPS = {'prize': C.KEYS[:7], 'other': C.KEYS[7:]}
 SKILLS = 'Melee Ranged Magic Spirit Nature Athletics Cooking Crafting Tailoring Mining Artistry Negotiation Leadership Intimidation Lore Smithing Roguery|Animal Handling|Doctor Alchemy Survival'.replace('|Animal Handling|', ' Animal_Handling ').split()
 SKILLS = [s.replace('_', ' ') for s in SKILLS]
-def load(f): return yaml.safe_load(open(f))
+def load(f): return yaml.load(open(f), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))   # the C reader: ten times as fast over 360 files
 def seats(curios, rooms, fights):   # can these curios and that many fights each get a room of their own?
     def go(i, used):
         if i == len(curios): return sum(r['name'] not in used and 'fight' in r['holds'] and 'boss' not in r['holds'] for r in rooms) >= fights

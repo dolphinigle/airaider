@@ -137,7 +137,7 @@
     ],
     [
      "Doctor",
-     "pulls the golden caps off as gently as a good dentist",
+     "pulls the golden caps off like a good dentist, so gently that it does not wake",
      "Work"
     ]
    ],
@@ -250,7 +250,7 @@
     "Walrus island",
     "Iceberg arch"
    ],
-   "after": "Only one short, sawn-off piece of the jaw is left.",
+   "after": "Only one short piece of the jaw is left.",
    "classic": "whale bone"
   },
   {
@@ -286,7 +286,7 @@
    "skills": [
     [
      "Magic",
-     "warms the silver until the ice lets go of it",
+     "calls it out of the ice with a spell",
      "Attack"
     ],
     [
@@ -330,18 +330,18 @@
    "after": "They lie there in their heap, tongues out and tails wagging."
   },
   {
-   "name": "Tub of seal fat",
-   "concept": "A wooden tub full of thick white seal fat, a big flat spoon stuck in it.",
+   "name": "Torn whale net",
+   "concept": "A net of rope as thick as an arm, hung over a driftwood rack, with three big holes in it.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "mixes it with hot pepper into a salve that keeps out frost magic",
+     "Tailoring",
+     "knots the holes shut, so that the net can be thrown over the raiders",
      "Work"
     ],
     [
-     "Doctor",
-     "rubs it thickly on everyone's skin, so that the frost magic bites less",
+     "Alchemy",
+     "rubs it with boiled fish glue, so that whoever is caught sticks to it",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Whale rib hall",
     "Lookout iceberg"
    ],
-   "after": "The tub is scraped clean, and the spoon lies in it."
+   "after": "The driftwood rack is bare."
   },
   {
    "name": "Burning oil kettle",
-   "concept": "A black iron kettle of whale oil on three legs, its oil on fire and spitting burning drops in all directions.",
+   "concept": "A black iron kettle of burning whale oil on three legs, its lid hanging open, spitting fiery drops in all directions.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "puts the lid on, as with any burning pan",
+     "throws the lid shut, as with any burning pan",
      "Work"
     ],
     [
      "Ranged",
-     "knocks the open lid shut with one shot",
+     "knocks the lid shut with one good shot",
      "Attack"
     ]
    ],
@@ -377,7 +377,7 @@
     "Seal hunters' camp",
     "Hide boat shore"
    ],
-   "after": "A heavy lid lies on the kettle, with only a thin thread of smoke coming out."
+   "after": "The lid of the kettle is shut tight, with only a thin thread of smoke coming out."
   },
   {
    "name": "Walrus caller",
@@ -430,18 +430,18 @@
    "after": "It lies flat on its belly with its chin on the ground, snorting peacefully."
   },
   {
-   "name": "Fence of tusks",
-   "concept": "A fence of long walrus tusks tied close together between two driftwood posts, all their points turned outwards.",
+   "name": "Frozen wave",
+   "concept": "A great sea wave, frozen solid while it was curling over, with fish and a broken oar stuck in it, right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "hits a gap into it with a heavy club",
+     "smashes the thin middle with a heavy club",
      "Attack"
     ],
     [
      "Ranged",
-     "shoots through the cords that hold the tusks together",
+     "shoots into the thin middle until it shatters",
      "Attack"
     ]
    ],
@@ -453,7 +453,7 @@
     "Iceberg tunnel",
     "Field of ice slabs"
    ],
-   "after": "There is a wide gap in the middle of the fence, and loose tusks lie in two small heaps."
+   "after": "There is a wide gap in the middle of the wave, with low heaps of broken blue ice beside it."
   }
  ]
 }

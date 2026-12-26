@@ -1,0 +1,457 @@
+{
+ "location": "The great steppe",
+ "enemy": "Orc Horde",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Tall grass trail",
+   "concept": "A narrow trail trampled through yellow grass that stands twice as high as a person on both sides.",
+   "ground": "Flattened dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of stone warriors",
+   "concept": "A low bare hill with a row of old weathered stone warriors, a red cloth tied around every neck.",
+   "ground": "Short dry turf",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boar rope pens",
+   "concept": "Huge round pens of thick ropes and painted posts, with mountains of hay and trees that boars have rubbed smooth.",
+   "ground": "Dusty trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round tent camp",
+   "concept": "Hundreds of round white and red felt tents on an open plain, with thin smoke rising from every roof.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "nomads' tent camp"
+  },
+  {
+   "name": "Felt makers' meadow",
+   "concept": "A sunny meadow with giant rolls of red and white felt, big wool combs and wide sheets of wet wool on wooden frames.",
+   "ground": "Clipped green grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a round tent",
+   "concept": "A cosy round room with red lattice walls, painted chests and heaps of embroidered cushions around an iron stove.",
+   "ground": "Overlapping red carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steppe river bend",
+   "concept": "A shallow silver river winding through endless grass, with wooden water carts standing at its edge.",
+   "ground": "A flat pebble bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Saddle wrestling ring",
+   "concept": "A wide round ring marked by hundreds of old saddles, with tall red flags on poles all around it.",
+   "ground": "Bare stamped earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sour milk tent",
+   "concept": "A long low tent, open at the front, with rows of fat leather milk bags hanging from wooden frames.",
+   "ground": "Straw mats",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burned grassland",
+   "concept": "A black burned plain with thin smoke rising from it, and a wall of tall yellow grass far behind.",
+   "ground": "Black ash and earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hill of a hundred banners",
+   "concept": "A broad hilltop with a bonfire as high as a house, and a hundred black horsetail banners around it.",
+   "ground": "Short trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Warchief's round hall",
+   "concept": "A round tent as big as a church, with a hundred red roof poles and a high seat built of golden saddles.",
+   "ground": "Thick black furs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tribute pole",
+   "concept": "A tall carved pole hung with little purses of coins, one from every village that pays tribute to the orcs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs up and cuts the purses off",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots through the strings one by one",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Round tent camp",
+    "Saddle wrestling ring"
+   ],
+   "after": "Only cut strings hang from the pole, and every purse is gone."
+  },
+  {
+   "name": "Box in a milk bag",
+   "concept": "A fat leather milk bag hanging on a wooden frame, with a square shape bulging out of its side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "opens the seam and takes the box out",
+     "Work"
+    ],
+    [
+     "Survival",
+     "slits the bag with a hunting knife and takes the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Inside a round tent",
+    "Round tent camp"
+   ],
+   "after": "The leather bag hangs on its frame flat and empty, with one side open."
+  },
+  {
+   "name": "Horse tamer without horses",
+   "concept": "A wolfkin woman with a lasso, sitting beside an empty saddle and a cut rope, for the orcs have stolen her horses.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "promises that they will get her horses back together",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay and a horse of her own",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Boar rope pens",
+    "Steppe river bend"
+   ],
+   "after": "She stands there with the saddle over her shoulder, swinging her lasso and grinning.",
+   "classic": "animal tamer"
+  },
+  {
+   "name": "Thirsty tribute collector",
+   "concept": "An orc man in black iron armour, lying belly down over a barrel and sucking sour milk out of it through a straw.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties him to the barrel while he drinks",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to stay exactly where he is",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Sour milk tent",
+    "Saddle wrestling ring"
+   ],
+   "after": "He still lies over the barrel, his wrists and ankles roped together under it and the straw just out of reach.",
+   "classic": "tied over a saddle or barrel"
+  },
+  {
+   "name": "Giant snake's rattle",
+   "concept": "The dried rattle of a giant grass snake, as high as a person, made of thick rings that glow like amber.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the rings apart one by one",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows how the rings have grown, and bends them apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Burned grassland",
+    "Row of stone warriors"
+   ],
+   "after": "Only the last small ring of the rattle is left on the ground."
+  },
+  {
+   "name": "Folded tent on a cart",
+   "concept": "A whole round tent folded up on a two-wheeled cart, red poles sticking out between thick rolls of white felt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the moth holes and rolls the felt up tightly",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knows such tents, and ties it into bundles that can be carried",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Sour milk tent",
+    "Felt makers' meadow"
+   ],
+   "after": "The two-wheeled cart is empty."
+  },
+  {
+   "name": "Bride's silver headdress",
+   "concept": "A bride's tall headdress of silver chains, red coral and a hundred tiny bells, on a carved wooden head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "puts it on and dances away so lightly that not one bell rings",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how it is put together, and takes it apart without a sound",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Inside a round tent",
+    "Row of stone warriors"
+   ],
+   "after": "The carved wooden head is bare."
+  },
+  {
+   "name": "Milk can of mutton",
+   "concept": "A tall iron milk can steaming on a small fire, stuffed with mutton, onions and hot stones, with wooden bowls beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "seasons the meat and fills everyone's bowl",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "binds everyone's wounds and gives them the strong hot broth",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Steppe river bend",
+    "Saddle wrestling ring"
+   ],
+   "after": "The can is empty except for the stones, and the fire is out."
+  },
+  {
+   "name": "Horsetail banner",
+   "concept": "A tall pole with an iron boar's head and nine long black horse tails, the sign that the whole horde follows.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "burns the tails with a fire spell, and the orcs lose heart",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "holds a torch to the tails, and the orcs lose heart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Row of stone warriors",
+    "Burned grassland"
+   ],
+   "after": "The pole is charred black, and all nine tails are burned away."
+  },
+  {
+   "name": "Tent about to fly",
+   "concept": "A small round felt tent blown up like a balloon by the wind, its iron pegs flying loose one after another.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "drives in big new pegs and ties it down",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calms the wind, so that new ropes can be tied to big new pegs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Felt makers' meadow",
+    "Boar rope pens"
+   ],
+   "after": "The tent stands firmly on the ground, with thick new ropes and big pegs all around it."
+  },
+  {
+   "name": "Braying donkey",
+   "concept": "A grey donkey with its mouth wide open, braying at the strangers so loudly that the whole camp will come.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it behind the ears and gives it a handful of oats",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "gives it a biscuit so hard that it has to chew for an hour",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tall grass trail",
+    "Round tent camp"
+   ],
+   "after": "It stands there with half-closed eyes and chews, and its mouth stays shut."
+  },
+  {
+   "name": "Steppe wrestler",
+   "concept": "A giant bare-chested orc man shining with oil, his arms spread wide to crush the next visitor in a hug.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats him in a fair wrestling match",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "ducks under his arms and throws him over one hip",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Saddle wrestling ring",
+    "Round tent camp"
+   ],
+   "after": "He sits on the ground laughing, and holds up one thumb."
+  },
+  {
+   "name": "Wall of giant thistles",
+   "concept": "A thicket of purple thistles, twice as high as a person, between two old stone posts, with thorns like daggers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the stalks low, below the thorns, and rolls the thicket aside",
+     "Work"
+    ],
+    [
+     "Magic",
+     "mows it down with a blade of wind",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tall grass trail",
+    "Steppe river bend"
+   ],
+   "after": "The two stone posts stand alone, with only cut stalks between them."
+  }
+ ]
+}

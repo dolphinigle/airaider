@@ -67,16 +67,16 @@ curios:
   concept: A giant's iron helmet standing upside down, full of gold coins, with blue sparks jumping all over it.
   kind: thing
   skills:
-  - [Crafting, scoops the coins out with a long wooden spoon until the sparks have nothing to jump on, Work]
+  - [Crafting, "scoops the coins out with a long wooden spoon, for sparks do not run through wood", Work]
   - [Smithing, "leads the sparks into the ground with an iron chain, then empties the helmet", Work]
   holds: [gold]
   rooms: [Hill of iron rods, Temple front]
-  after: The helmet stands there empty and dark, without a spark.
+  after: The giant helmet stands there empty and dark.
 - name: Drum with a box
   concept: A big drum on its side with a tear in its hide, a small locked box to be seen inside.
   kind: thing
   skills:
-  - [Tailoring, unlaces the hide and folds it back, Work]
+  - [Crafting, pulls out the pegs that hold the hide and folds it back, Work]
   - [Melee, slits the hide open with one cut, Attack]
   holds: [loot box]
   rooms: [Copper passage, Thunder chariot shed]
@@ -95,7 +95,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up and lays the yoke over her shoulders before she can turn round, Walk]
-  - [Magic, "speaks to her in a voice of thunder, and she kneels down and obeys", Attack]
+  - [Magic, "speaks to her in a voice of thunder, and she obeys and puts the yoke on herself", Attack]
   holds: [captive]
   rooms: [Rain court, Temple front]
   after: She sits there furious, the yoke across her shoulders and both her wrists tied to it, the buckets tipped over.
@@ -130,11 +130,11 @@ curios:
   after: The stone block is bare, with a dent where the hammer lay.
   classic: hammer that only the worthy can lift
 - name: Pilgrims' rain shelter
-  concept: A little wooden roof on four posts with a bench under it, thick blankets and a steaming clay jug.
+  concept: A little wooden roof on four posts with a bench under it, thick blankets and a steaming jug of milk.
   kind: thing
   skills:
   - [Survival, gets everyone dry and warm under the blankets, "Work, then all Rest"]
-  - [Cooking, mixes honey into the hot milk in the jug and pours it out, "Work, then all Rest"]
+  - [Nature, stirs healing herbs into the hot milk in the jug and pours it out, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Lightning-struck wood, Grove of little hammers]
   after: The blankets lie in a heap on the bench, and the jug is upside down.
@@ -165,7 +165,7 @@ curios:
   - [Negotiation, asks him whether his god really has time for this today, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Storm bottle store, Hill of iron rods]
-  after: He looks up at the ceiling of the world, puzzled, and shrugs with empty hands.
+  after: He looks upwards with a puzzled face and shrugs with empty hands.
 - name: Shield-biting warrior
   concept: A wild warrior in a wolf skin with rolling eyes, biting the edge of his own shield and growling.
   kind: person
@@ -180,7 +180,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, lifts the bolt out of its hooks with both arms, Work]
-  - [Mining, sets a pickaxe under the bolt and levers it out, Work]
+  - [Smithing, "knocks the hooks off the door, and the bolt falls down", Work]
   holds: ["danger: the quest ends"]
   rooms: [Copper passage, Rain court, Dragon post gate]
   after: Both doors stand wide open, with the great bolt lying on the ground.

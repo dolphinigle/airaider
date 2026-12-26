@@ -1,0 +1,459 @@
+{
+ "location": "The demon bazaar",
+ "enemy": "Slavers",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Road of horn lamps",
+   "concept": "A black road between two rows of giant horns, each with a red lamp at its tip, under a burning sky.",
+   "ground": "Flat black rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red tent street",
+   "concept": "A crooked street of red tents with golden tips, with smoking lamps and jingling chains over every entrance.",
+   "ground": "Trodden red dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Strange money square",
+   "concept": "A small square where the money changers' tables are heaped with teeth, glass eyes, black pearls and gold.",
+   "ground": "Dark red tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Demon food lane",
+   "concept": "A smoky lane of food stalls with lizards on sticks, purple soups and pots as big as bathtubs.",
+   "ground": "Greasy black cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shop of bottles",
+   "concept": "A high tent full of shelves with glowing bottles, each with a little face, cloud or flame inside.",
+   "ground": "Thick red carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Demon tailor's tent",
+   "concept": "A tent full of strange clothes, such as coats with four sleeves, trousers for tails and hats with holes for horns.",
+   "ground": "Striped purple carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lava fountain",
+   "concept": "A round market square with a fountain of glowing lava in its middle and black iron benches around it.",
+   "ground": "Smooth black stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fire horse stables",
+   "concept": "A long open stable of black iron, with burning hay in its troughs and scorch marks on every post.",
+   "ground": "Scorched bricks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Contract writers' tent",
+   "concept": "A long tent with desks of black bone, burning feather pens and rolls of red paper up to its roof.",
+   "ground": "Black woven mats",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Terrace of golden cages",
+   "concept": "A terrace of black marble with golden cages big enough for people, each with a velvet cushion inside.",
+   "ground": "Polished black marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great auction tent",
+   "concept": "A red tent as big as a circus, with rings of seats for demons, some tiny and some as big as houses.",
+   "ground": "Raked red sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Silk palace above lava",
+   "concept": "A palace of black silk and golden poles, standing on a rock high above a burning sea of lava.",
+   "ground": "Broad black rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Demon's contract",
+   "concept": "An orc woman in old armour at a small table, the pen already in her hand to sign a demon's glowing red contract.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "finds the lie in the small print and reads it out to her",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her honest work that will pay her debts",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Contract writers' tent",
+    "Red tent street"
+   ],
+   "after": "She sits there laughing, with the two halves of the torn contract on the table before her.",
+   "classic": "demon's contract"
+  },
+  {
+   "name": "Warlock with a list",
+   "concept": "A warlock in a purple robe behind a small stand, selling his neighbours to the demons from a long paper list.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "reads his own name out from the list, and it wraps itself around him",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he gives up, and winds him up in his list",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Red tent street",
+    "Strange money square"
+   ],
+   "after": "He stands wrapped in his own paper list from his feet to his chin, his hands bound, with a very sour face.",
+   "classic": "warlock"
+  },
+  {
+   "name": "Purse with teeth",
+   "concept": "A living leather purse as big as a sheep, with four short legs and gold coins shining behind its sharp teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its belly until it burps up all the coins",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "feeds it hot pepper until it sneezes out all the coins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Strange money square",
+    "Demon food lane"
+   ],
+   "after": "It lies flat on its belly, empty and sleepy, with its tongue hanging out."
+  },
+  {
+   "name": "Three little boxes",
+   "concept": "A small black table with three locked boxes on it, two of them growling and showing sharp teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "listens to them and takes the only one that is silent",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "throws a crumb at each, and takes the one that does not bite",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Shop of bottles",
+    "Demon tailor's tent"
+   ],
+   "after": "The two boxes with teeth are left on the table, with an empty place between them."
+  },
+  {
+   "name": "Roll of shadow cloth",
+   "concept": "A thick roll of black cloth on a stand, its loose end drifting in the air like smoke.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "catches the loose end with a needle and sews the roll shut",
+     "Work"
+    ],
+    [
+     "Magic",
+     "binds the shadow with a spell and lifts the roll off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Demon tailor's tent",
+    "Shop of bottles"
+   ],
+   "after": "The stand is bare, with one thin wisp of black smoke above it."
+  },
+  {
+   "name": "Stall of fire peppers",
+   "concept": "A small wooden stall with three baskets of red peppers that glow like hot coals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks them up with tongs and packs them in clay jars",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows that they burn only at the tip, and packs them by the stalk",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Demon food lane",
+    "Road of horn lamps"
+   ],
+   "after": "The three baskets are empty, with black scorch marks inside."
+  },
+  {
+   "name": "Stolen halo",
+   "concept": "An angel's golden halo floating above a black velvet cushion on a stand, tied down with a thin string.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "calls it with a prayer, and the string breaks",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "cuts the string and catches the halo under a coat",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Terrace of golden cages",
+    "Shop of bottles"
+   ],
+   "after": "The black cushion is empty, with a cut string on it."
+  },
+  {
+   "name": "Ice cream cart",
+   "concept": "A little white cart with three tubs of coloured ice cream, already half melted in the heat.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "freezes it again with a breath of frost, and everyone gets three scoops",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "cools everyone's burns with it, and the rest is eaten",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Lava fountain",
+    "Demon food lane"
+   ],
+   "after": "The three tubs are scraped empty, with a wooden spoon in one of them."
+  },
+  {
+   "name": "Imp in a bottle",
+   "concept": "A little red imp in a glass bottle as high as a person's waist, banging on the glass with both fists.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "lets him out for his promise to steal the guards' swords",
+     "Talk"
+    ],
+    [
+     "Athletics",
+     "pulls out the giant cork, and in thanks he will steal the guards' swords",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Shop of bottles",
+    "Contract writers' tent"
+   ],
+   "after": "The bottle is open, and the imp sits on top of it, grinning and rubbing his hands.",
+   "classic": "imp in a bottle"
+  },
+  {
+   "name": "Crate of fire frogs",
+   "concept": "An open crate full of fat red frogs, all of them burping little flames.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "covers them with cool wet moss",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "gives each of them a drop of stomach medicine",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Fire horse stables",
+    "Road of horn lamps"
+   ],
+   "after": "The frogs sit in the crate with closed mouths and closed eyes, and not one flame is left."
+  },
+  {
+   "name": "Crier with three mouths",
+   "concept": "A red demon with three big mouths, taking a deep breath to shout for the guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "fills all three mouths with sticky toffee",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "makes him so proud of his three voices that he saves them for a better day",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Lava fountain",
+    "Road of horn lamps",
+    "Terrace of golden cages"
+   ],
+   "after": "He stands there with all three mouths shut tight and fat cheeks, and nods."
+  },
+  {
+   "name": "Living whip",
+   "concept": "A long black whip coiled on a stand like a snake, its tip raised to strike.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts off its tip with one blow",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "drives the evil spirit out of it with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Fire horse stables",
+    "Terrace of golden cages"
+   ],
+   "after": "The whip hangs down from the stand, limp and dead."
+  },
+  {
+   "name": "Soul toll collector",
+   "concept": "A horned demon woman at a red barrier, holding out an empty glass jar, for the way costs one soul.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "puts a glow-worm in the jar, and she takes it for a soul",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "acts out a soul leaving its body, and slips a glow-worm into the jar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Red tent street",
+    "Fire horse stables",
+    "Contract writers' tent"
+   ],
+   "after": "The barrier is up, and she smiles at the small light in her jar."
+  }
+ ]
+}

@@ -241,7 +241,7 @@
     ],
     [
      "Alchemy",
-     "shakes their glowing golden dust into a jar and takes the cones",
+     "dries the cones over a small flame and seals them in a jar",
      "Work"
     ]
    ],
@@ -256,12 +256,12 @@
   },
   {
    "name": "Ale kegs",
-   "concept": "Six small ale kegs stacked in a pyramid on a low sledge, with a rope around them.",
+   "concept": "Four small ale kegs standing in a heap of snow to keep cool, only their round tops looking out.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "carries them off, one under each arm",
+     "carries them all off, two under each arm",
      "Work"
     ],
     [
@@ -275,24 +275,24 @@
    ],
    "rooms": [
     "Barrel gate",
-    "Barley barn"
+    "Beer sledge shed"
    ],
-   "after": "The low sledge is empty, with the rope lying on it.",
+   "after": "There are only four round holes left in the heap of snow.",
    "classic": "ale kegs"
   },
   {
-   "name": "Keg with a golden tap",
-   "concept": "A big upright keg on a stand, with a tap of pure gold shaped like a dragon.",
+   "name": "Chained golden mug",
+   "concept": "A big mug of pure gold on an upright barrel, the prize of the drinking contest, held by a padlocked iron chain.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "unscrews the tap and hammers in a plug",
+     "cuts the chain with a chisel",
      "Work"
     ],
     [
      "Roguery",
-     "swaps the tap for a wooden plug without spilling a drop",
+     "picks the padlock with a bent nail",
      "Work"
     ]
    ],
@@ -301,9 +301,9 @@
    ],
    "rooms": [
     "Hop loft",
-    "Low tavern"
+    "Beer ice cellar"
    ],
-   "after": "A plain wooden plug sits in the keg where the tap was."
+   "after": "Only the open iron chain lies on the barrel."
   },
   {
    "name": "Oven of cinnamon buns",
@@ -331,18 +331,18 @@
    "after": "The tray in the oven is empty except for some crumbs."
   },
   {
-   "name": "Guards' evening beer",
-   "concept": "A small table with a wooden tray of ten full mugs of beer, set out for the guards.",
+   "name": "Sack of sleepy hops",
+   "concept": "A fat open sack of dried green hops beside a small iron fire basket with a few flames in it.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "stirs a sleeping powder into every mug",
+     "Nature",
+     "knows that burning hops make people sleepy, and lets the smoke drift to the guards",
      "Work"
     ],
     [
-     "Nature",
-     "crushes dream berries into every mug",
+     "Alchemy",
+     "burns the hops with a sleeping powder, and the wind carries the smoke to the guards",
      "Work"
     ]
    ],
@@ -353,22 +353,22 @@
     "Barrel gate",
     "Beer sledge shed"
    ],
-   "after": "All ten mugs have a thick violet foam on top."
+   "after": "The sack lies flat and empty, and thick green smoke rises from the fire basket."
   },
   {
-   "name": "Kettle boiling over",
-   "concept": "A copper kettle on a roaring fire, scalding brown beer foam rising out of it and splashing on all sides.",
+   "name": "Crate of popping bottles",
+   "concept": "A wooden crate of beer bottles that have stood too warm, corks shooting out of them in all directions.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "rakes out the fire and stirs the foam down",
+     "Smithing",
+     "twists strong wire over every cork",
      "Work"
     ],
     [
-     "Magic",
-     "puts out the fire and stills the foam with a cold spell",
-     "Attack"
+     "Cooking",
+     "cools the crate with snow, then corks and wires every bottle as brewers do",
+     "Work"
     ]
    ],
    "holds": [
@@ -378,11 +378,11 @@
     "Hop loft",
     "Frozen millstream"
    ],
-   "after": "The beer lies calm and flat in the kettle, and the fire under it is out."
+   "after": "The bottles stand still in the crate, each with a cork held down by wire."
   },
   {
    "name": "Freezing night watchman",
-   "concept": "A thin man in a long coat, stamping his cold feet in the snow, a lantern in one hand and an alarm horn in the other.",
+   "concept": "A thin man in a long coat, shivering from head to foot, a lantern in one hand and an alarm horn in the other.",
    "kind": "person",
    "skills": [
     [

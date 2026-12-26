@@ -138,9 +138,9 @@
      "Work"
     ],
     [
-     "Magic",
-     "keeps cool with a secret frost spell and wins",
-     "Attack"
+     "Spirit",
+     "sinks into a deep calm and does not even feel the heat",
+     "Work"
     ]
    ],
    "holds": [
@@ -153,18 +153,18 @@
    "after": "She fans herself with both hands and laughs, and the purse is gone."
   },
   {
-   "name": "Box in hot stones",
-   "concept": "A heap of glowing hot stones with a small iron box stuck in the middle of it.",
+   "name": "Box in a soap block",
+   "concept": "A block of yellow bath soap as high as a person's waist, a small locked box stuck fast in the middle of it.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "lifts the hot box out with long tongs",
+     "Nature",
+     "pours warm spring water over the soap until the box slides out",
      "Work"
     ],
     [
-     "Nature",
-     "heaps snow on the stones until they are cold",
+     "Mining",
+     "hacks the box out with a pickaxe, as out of soft rock",
      "Work"
     ]
    ],
@@ -172,10 +172,10 @@
     "loot box"
    ],
    "rooms": [
-    "Steaming gully",
+    "Bathhouse",
     "Row of sweat huts"
    ],
-   "after": "The stones lie there grey and cold, with an empty hollow in their middle."
+   "after": "The block of soap has a deep square hole in its middle, and it is empty."
   },
   {
    "name": "Shivering barbarian",
@@ -205,7 +205,7 @@
    "classic": "barbarian far from home"
   },
   {
-   "name": "Shieldmaiden's long braid",
+   "name": "Shieldmaiden with long braid",
    "concept": "A shieldmaiden in a leather breastplate, sitting on a wooden bench and combing out hair that reaches down to the ground.",
    "kind": "person",
    "skills": [
@@ -266,7 +266,7 @@
     ],
     [
      "Survival",
-     "rubs them with salt and rolls them up tightly",
+     "rolls them up tightly with dry moss, so that they do not rot",
      "Work"
     ]
    ],
@@ -274,8 +274,8 @@
     "goods"
    ],
    "rooms": [
-    "Cave pool",
-    "Warm stream valley"
+    "Steaming gully",
+    "Cave pool"
    ],
    "after": "The wooden rail is bare.",
    "classic": "furs"
@@ -306,8 +306,8 @@
    "after": "The water goes on bubbling in the kettle, and the duck is gone."
   },
   {
-   "name": "Hot bath tub",
-   "concept": "A big round wooden tub of steaming blue water, with a step, a brush and a pile of clean towels beside it.",
+   "name": "Bath tub in a boat",
+   "concept": "An old rowing boat on two blocks, filled to the edge with steaming blue spring water, clean towels over its side.",
    "kind": "thing",
    "skills": [
     [
@@ -328,7 +328,7 @@
     "Blue hot spring",
     "Row of sweat huts"
    ],
-   "after": "The tub is empty, and wet towels hang over its edge.",
+   "after": "The boat is empty, and wet towels hang over its side.",
    "classic": "hot bath tub"
   },
   {
@@ -343,7 +343,7 @@
     ],
     [
      "Athletics",
-     "throws them all up onto the roof, so that half of them stay in the water",
+     "throws them all out into the deep snow, so that half of them stay in the water",
      "Work"
     ]
    ],
@@ -392,9 +392,9 @@
      "Talk"
     ],
     [
-     "Tailoring",
-     "wraps everyone's boots in clean cloth",
-     "Work"
+     "Negotiation",
+     "pays the full price for everyone and a good tip",
+     "Talk"
     ]
    ],
    "holds": [
@@ -417,9 +417,9 @@
      "Attack"
     ],
     [
-     "Athletics",
-     "dodges until he loses his balance and falls into the snow",
-     "Work"
+     "Intimidation",
+     "charges at him with such a roar that he slips and sits down in the snow",
+     "Angry"
     ]
    ],
    "holds": [

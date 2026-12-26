@@ -162,9 +162,9 @@
      "Work"
     ],
     [
-     "Roguery",
-     "creeps up while it chews and lifts the strap off",
-     "Walk"
+     "Ranged",
+     "shoots the strap through, and the box falls into the grass",
+     "Attack"
     ]
    ],
    "holds": [
@@ -177,8 +177,8 @@
    "after": "It stands there and chews on, with nothing hanging from its antlers."
   },
   {
-   "name": "Rune carver's mistake",
-   "concept": "A catfolk man with a chisel, standing on a flat glowing rune stone with both boots frozen fast in a lump of ice.",
+   "name": "Carver with frozen boots",
+   "concept": "A man in an apron, a chisel in his hand, standing on a flat glowing rune stone, both boots frozen fast in ice.",
    "kind": "person",
    "skills": [
     [
@@ -302,18 +302,18 @@
    "after": "The wooden god looks out with a dark, empty eye hole."
   },
   {
-   "name": "Birch with a tap",
-   "concept": "The thick white trunk of a broken birch with a wooden tap in it, clear sap running into a full bucket.",
+   "name": "Warm rune boulder",
+   "concept": "A round boulder with an orange rune glowing on it like embers, as warm as a stove, thick furs spread around it.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "knows that fresh birch sap gives new strength, and shares it out",
+     "Survival",
+     "dries everyone's wet clothes on it and lets them sleep against it",
      "Work, then all Rest"
     ],
     [
      "Doctor",
-     "washes everyone's wounds with the clean sap and gives them the rest to drink",
+     "bandages everyone's wounds and beds them down in its warmth",
      "Work, then all Rest"
     ]
    ],
@@ -324,7 +324,7 @@
     "Road between rune boulders",
     "Black forest lake"
    ],
-   "after": "The tap is dry, and the bucket under it is empty."
+   "after": "The boulder is grey and dark, and the furs around it are pressed flat."
   },
   {
    "name": "Faded rune stone",

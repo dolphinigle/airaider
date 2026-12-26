@@ -68,7 +68,7 @@ curios:
   kind: animal
   skills:
   - [Artistry, sings it to sleep and slips the golden caps off, Work]
-  - [Doctor, pulls the golden caps off as gently as a good dentist, Work]
+  - [Doctor, "pulls the golden caps off like a good dentist, so gently that it does not wake", Work]
   holds: [gold]
   rooms: [Hide boat shore, Walrus island]
   after: It is fast asleep, with two plain white tusks.
@@ -109,7 +109,7 @@ curios:
   - [Mining, splits the bone along its lines with hammer and wedges, Work]
   holds: [material]
   rooms: [Walrus island, Iceberg arch]
-  after: Only one short, sawn-off piece of the jaw is left.
+  after: Only one short piece of the jaw is left.
   classic: whale bone
 - name: Stretched seal hides
   concept: A row of round wooden hoops leaning on a pole, a silver-grey seal hide laced tightly into each.
@@ -125,7 +125,7 @@ curios:
   concept: A silver harpoon with a blue jewel in its shaft, stuck deep in a big block of ice.
   kind: thing
   skills:
-  - [Magic, warms the silver until the ice lets go of it, Attack]
+  - [Magic, calls it out of the ice with a spell, Attack]
   - [Athletics, plants both feet on the block and pulls it out, Work]
   holds: [valuable item]
   rooms: [Iceberg tunnel, Lookout iceberg]
@@ -139,24 +139,24 @@ curios:
   holds: [heals the squad]
   rooms: [Whale rib hall, "Seal hunters' camp"]
   after: They lie there in their heap, tongues out and tails wagging.
-- name: Tub of seal fat
-  concept: A wooden tub full of thick white seal fat, a big flat spoon stuck in it.
+- name: Torn whale net
+  concept: A net of rope as thick as an arm, hung over a driftwood rack, with three big holes in it.
   kind: thing
   skills:
-  - [Alchemy, mixes it with hot pepper into a salve that keeps out frost magic, Work]
-  - [Doctor, "rubs it thickly on everyone's skin, so that the frost magic bites less", Work]
+  - [Tailoring, "knots the holes shut, so that the net can be thrown over the raiders", Work]
+  - [Alchemy, "rubs it with boiled fish glue, so that whoever is caught sticks to it", Work]
   holds: [next fight easier]
   rooms: [Whale rib hall, Lookout iceberg]
-  after: The tub is scraped clean, and the spoon lies in it.
+  after: The driftwood rack is bare.
 - name: Burning oil kettle
-  concept: A black iron kettle of whale oil on three legs, its oil on fire and spitting burning drops in all directions.
+  concept: A black iron kettle of burning whale oil on three legs, its lid hanging open, spitting fiery drops in all directions.
   kind: thing
   skills:
-  - [Cooking, "puts the lid on, as with any burning pan", Work]
-  - [Ranged, knocks the open lid shut with one shot, Attack]
+  - [Cooking, "throws the lid shut, as with any burning pan", Work]
+  - [Ranged, knocks the lid shut with one good shot, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: ["Seal hunters' camp", Hide boat shore]
-  after: A heavy lid lies on the kettle, with only a thin thread of smoke coming out.
+  after: The lid of the kettle is shut tight, with only a thin thread of smoke coming out.
 - name: Walrus caller
   concept: An old man with a white beard down to his belt, kneeling and blowing a long bone flute to call the war walruses.
   kind: person
@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Field of ice slabs, Iceberg arch]
   after: It lies flat on its belly with its chin on the ground, snorting peacefully.
-- name: Fence of tusks
-  concept: A fence of long walrus tusks tied close together between two driftwood posts, all their points turned outwards.
+- name: Frozen wave
+  concept: A great sea wave, frozen solid while it was curling over, with fish and a broken oar stuck in it, right across the way.
   kind: thing
   skills:
-  - [Melee, hits a gap into it with a heavy club, Attack]
-  - [Ranged, shoots through the cords that hold the tusks together, Attack]
+  - [Melee, smashes the thin middle with a heavy club, Attack]
+  - [Ranged, shoots into the thin middle until it shatters, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Walkway between icebergs, Iceberg tunnel, Field of ice slabs]
-  after: There is a wide gap in the middle of the fence, and loose tusks lie in two small heaps.
+  after: There is a wide gap in the middle of the wave, with low heaps of broken blue ice beside it.

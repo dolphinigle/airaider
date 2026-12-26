@@ -132,7 +132,7 @@
    "skills": [
     [
      "Crafting",
-     "scoops the coins out with a long wooden spoon until the sparks have nothing to jump on",
+     "scoops the coins out with a long wooden spoon, for sparks do not run through wood",
      "Work"
     ],
     [
@@ -148,7 +148,7 @@
     "Hill of iron rods",
     "Temple front"
    ],
-   "after": "The helmet stands there empty and dark, without a spark."
+   "after": "The giant helmet stands there empty and dark."
   },
   {
    "name": "Drum with a box",
@@ -156,8 +156,8 @@
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "unlaces the hide and folds it back",
+     "Crafting",
+     "pulls out the pegs that hold the hide and folds it back",
      "Work"
     ],
     [
@@ -212,7 +212,7 @@
     ],
     [
      "Magic",
-     "speaks to her in a voice of thunder, and she kneels down and obeys",
+     "speaks to her in a voice of thunder, and she obeys and puts the yoke on herself",
      "Attack"
     ]
    ],
@@ -305,7 +305,7 @@
   },
   {
    "name": "Pilgrims' rain shelter",
-   "concept": "A little wooden roof on four posts with a bench under it, thick blankets and a steaming clay jug.",
+   "concept": "A little wooden roof on four posts with a bench under it, thick blankets and a steaming jug of milk.",
    "kind": "thing",
    "skills": [
     [
@@ -314,8 +314,8 @@
      "Work, then all Rest"
     ],
     [
-     "Cooking",
-     "mixes honey into the hot milk in the jug and pours it out",
+     "Nature",
+     "stirs healing herbs into the hot milk in the jug and pours it out",
      "Work, then all Rest"
     ]
    ],
@@ -402,7 +402,7 @@
     "Storm bottle store",
     "Hill of iron rods"
    ],
-   "after": "He looks up at the ceiling of the world, puzzled, and shrugs with empty hands."
+   "after": "He looks upwards with a puzzled face and shrugs with empty hands."
   },
   {
    "name": "Shield-biting warrior",
@@ -440,8 +440,8 @@
      "Work"
     ],
     [
-     "Mining",
-     "sets a pickaxe under the bolt and levers it out",
+     "Smithing",
+     "knocks the hooks off the door, and the bolt falls down",
      "Work"
     ]
    ],

@@ -35,7 +35,7 @@
   },
   {
    "name": "Opened burial mound",
-   "concept": "A round green mound cut open to its middle, with a low stone doorway and dark steps leading down.",
+   "concept": "A round green mound cut open like a cake, with the black planks of a longship and a low stone doorway inside.",
    "ground": "Dug brown earth",
    "cover": "outdoors",
    "holds": [
@@ -264,8 +264,8 @@
      "Work"
     ],
     [
-     "Cooking",
-     "knows good pots, and leaves only what is rusted through",
+     "Alchemy",
+     "washes the green off with vinegar, and they shine like new",
      "Work"
     ]
    ],
@@ -291,7 +291,7 @@
     [
      "Lore",
      "calls it by its true name, and it lets itself be pulled out",
-     "Talk"
+     "Work"
     ]
    ],
    "holds": [
@@ -301,7 +301,7 @@
     "Burnt funeral ship",
     "Belly of a buried ship"
    ],
-   "after": "The stump has only a narrow slot in it, and all is quiet.",
+   "after": "The stump stands there with only a narrow slot in its top.",
    "classic": "singing sword"
   },
   {
@@ -416,8 +416,8 @@
      "Attack"
     ],
     [
-     "Ranged",
-     "shoots her knee away, and she falls to pieces",
+     "Spirit",
+     "lets her soul go home, and the bones fall apart",
      "Attack"
     ]
    ],

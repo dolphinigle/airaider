@@ -1,0 +1,186 @@
+location: The weapon forges
+enemy: Orc Horde
+land: Mountains
+rooms:
+- name: Slag road
+  concept: A road between black heaps of slag as high as houses, still glowing red in their cracks.
+  ground: Crushed black slag
+  cover: outdoors
+  holds: [fight, curio]
+- name: Open smithy ledge
+  concept: A rock ledge with a row of glowing forges under a roof of hides and tusks, an anvil in front of each.
+  ground: Sooty flat rock
+  cover: half covered
+  holds: [fight, curio]
+  classic: blacksmith's
+- name: Ore basket terrace
+  concept: A high terrace with wooden hoists, and a long line of ore baskets hanging on ropes across a deep gorge.
+  ground: Worn stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Axe heap yard
+  concept: A yard between black cliffs, where thousands of axe heads are piled up into one shining hill.
+  ground: Iron filings and grit
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rusty quench gully
+  concept: A narrow gully with a steaming, rust-red stream, and iron racks full of long tongs on its far side.
+  ground: Flat rust-red rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Grindstone cave
+  concept: A low cave with a long row of round grindstones as high as people, black scorch marks on the wall behind each.
+  ground: Grey stone dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Handle makers' shed
+  concept: A long bright shed with thousands of axe handles and spear shafts standing in bundles along its walls.
+  ground: Fresh wood shavings
+  cover: half covered
+  holds: [fight, curio]
+- name: Armour-hung trees
+  concept: A row of dead trees on a windy slope, hung with freshly painted red breastplates and helmets.
+  ground: Bare stony ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: Smiths' sleeping cave
+  concept: A warm, low cave with hammocks made of chain mail, and beer mugs hanging from horseshoes on the wall.
+  ground: Swept rock and furs
+  cover: indoors
+  holds: [fight, curio]
+- name: Weapon chutes
+  concept: A tall cliff with three long wooden chutes coming down it, heaps of finished spears and shields at their ends.
+  ground: Hard-packed gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boar-head furnace
+  concept: A furnace as big as a castle, built like a boar's head, with iron tusks and white-hot fire in its mouth.
+  ground: Cracked hot stone
+  cover: outdoors
+  holds: [fight, boss]
+- name: Cave of the giant axe
+  concept: A huge dark cave where an axe as long as a ship hangs on chains above a stream of glowing iron.
+  ground: Black iron plates
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Bellows full of coins
+  concept: A fat old pair of bellows lying on a stand, gold coins shining through a split in its leather belly.
+  kind: thing
+  skills:
+  - [Tailoring, opens the rest of the seam and gathers the coins, Work]
+  - [Athletics, "jumps on the bellows, and all the coins shoot out", Work]
+  holds: [gold]
+  rooms: ["Handle makers' shed", "Smiths' sleeping cave"]
+  after: The bellows lie flat on the stand, split open and empty.
+- name: Box between shields
+  concept: Two round iron shields riveted together like an oyster and set in a stand, a small box stuck between them.
+  kind: thing
+  skills:
+  - [Smithing, knocks the rivets out and opens the shields, Work]
+  - [Crafting, drives in wedges until the shields come apart, Work]
+  holds: [loot box]
+  rooms: [Axe heap yard, Weapon chutes]
+  after: The two shields stand open like an oyster, and the box is gone.
+- name: Travelling blacksmith
+  concept: A muscular dragonkin man in a leather apron, sitting beside a handcart with his anvil on it, looking for a forge.
+  kind: person
+  skills:
+  - [Leadership, tells him that the company has a forge and needs a smith, Talk]
+  - [Doctor, "treats his burned hand, and hears that he needs work", Work]
+  holds: [recruit]
+  rooms: [Rusty quench gully, Slag road]
+  after: He stands between the shafts of the handcart, ready to go, with a wide toothy smile.
+  classic: blacksmith without a forge
+- name: Shackle buyer
+  concept: A rich human woman in a fur collar, sitting at an anvil and testing one iron shackle after another.
+  kind: person
+  skills:
+  - [Negotiation, "asks her to show how well they close, and she puts both hands in", Talk]
+  - [Intimidation, roars at her to put them on herself, Angry]
+  holds: [captive]
+  rooms: [Open smithy ledge, Weapon chutes]
+  after: She sits at the anvil with a sour face, both her wrists locked in shackles that are chained to its foot.
+- name: Red crystal furnace
+  concept: A small old brick furnace, cold for years, with thick red crystals growing out of its door.
+  kind: thing
+  skills:
+  - [Mining, breaks the crystals off at the root with a pickaxe, Work]
+  - [Alchemy, loosens them with a few drops of acid, Work]
+  holds: [material]
+  rooms: [Rusty quench gully, Slag road]
+  after: The door of the furnace is open and empty, with a few red splinters in front of it.
+- name: Rack of new axes
+  concept: An iron rack shaped like a boar's ribs, full of shining new axes with red ribbons on their handles.
+  kind: thing
+  skills:
+  - [Melee, swings each axe and picks out the good ones, Work]
+  - [Lore, "reads the smiths' marks and takes the best makers' axes", Work]
+  holds: [goods]
+  rooms: [Grindstone cave, Open smithy ledge]
+  after: The iron ribs of the rack stand there empty.
+  classic: weapon rack
+- name: Red-hot helmet
+  concept: A grand black helmet with golden tusks on an iron stand, fresh from the forge and still glowing red.
+  kind: thing
+  skills:
+  - [Magic, cools it with a breath of frost, Attack]
+  - [Alchemy, "cools it in a bath of oil, so that it does not crack", Work]
+  holds: [valuable item]
+  rooms: [Ore basket terrace, Rusty quench gully]
+  after: The iron stand is empty.
+- name: Forge full of pies
+  concept: A small round forge with a dozen meat pies baking on its glowing coals.
+  kind: thing
+  skills:
+  - [Cooking, bakes them golden brown and serves everyone, "Work, then all Rest"]
+  - [Survival, "smells when they are done, and shares them out", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Smiths' sleeping cave", "Handle makers' shed"]
+  after: The forge is cold and grey, with only a few crumbs in it.
+- name: Great whetstone
+  concept: A grey whetstone as long as a bed on a sturdy wooden stand, a bucket of water beside it.
+  kind: thing
+  skills:
+  - [Melee, "sharpens everyone's weapons on it", Work]
+  - [Mining, "knows stones, and sharpens every blade on the finest side", Work]
+  holds: [next fight easier]
+  rooms: [Armour-hung trees, Axe heap yard]
+  after: The stone is worn hollow in the middle, and the bucket is empty.
+  classic: whetstone
+- name: Runaway grindstone
+  concept: A big grindstone in a wooden frame, spinning wildly on a long belt and spraying white sparks in all directions.
+  kind: thing
+  skills:
+  - [Crafting, cuts the belt with one quick stroke, Work]
+  - [Ranged, shoots the belt through, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Ore basket terrace, "Handle makers' shed"]
+  after: The grindstone stands still, with the torn belt lying beside it.
+- name: Orc with axe basket
+  concept: A sweating orc man with a huge basket of axes on his back, resting on a stone before he takes them to the guards.
+  kind: person
+  skills:
+  - [Negotiation, "talks him into taking a long rest, for the guards can wait", Talk]
+  - [Artistry, "sings a slow, soft song until his eyes fall shut", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Weapon chutes, Slag road]
+  after: He snores on his stone, and the full basket stands beside him.
+- name: Falling hammer
+  concept: An iron hammer as big as a barrel in a tall wooden frame, rising and crashing down again and again.
+  kind: thing
+  skills:
+  - [Mining, "props it up with a beam, as in a mine", Work]
+  - [Athletics, holds it up at the top and kicks a beam under it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Grindstone cave, Rusty quench gully]
+  after: The hammer stays up at the top of its frame, with a thick beam wedged under it.
+- name: Gate of blades
+  concept: A gate between two iron posts, welded together from hundreds of swords with their edges outwards.
+  kind: thing
+  skills:
+  - [Smithing, breaks the lock with hammer and chisel, Work]
+  - [Alchemy, eats the lock away with acid, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Slag road, Armour-hung trees, Ore basket terrace]
+  after: The gate stands wide open, with its broken lock on the ground.

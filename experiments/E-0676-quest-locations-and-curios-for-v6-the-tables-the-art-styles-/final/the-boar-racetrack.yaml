@@ -1,0 +1,186 @@
+location: The boar racetrack
+enemy: Orc Horde
+land: Wastes
+rooms:
+- name: Flag-lined race road
+  concept: A wide dusty road through red desert, lined with torn coloured flags and boar skulls painted in bright stripes.
+  ground: Dry red dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of betting huts
+  concept: A row of crooked wooden huts with barred windows, a big painted boar on every roof.
+  ground: Trodden dirt and paper scraps
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the log stands
+  concept: The dark slanting space below a huge log stand, with sunlight in stripes and hills of nutshells and bones.
+  ground: Littered dry sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Steep log stands
+  concept: Steep rows of log benches going up like a mountain, with ragged sunshades and forgotten drinking horns.
+  ground: A wide plank walk
+  cover: outdoors
+  holds: [fight, curio]
+- name: Racing boar stables
+  concept: A long low stable with brightly painted doors, a wreath and a golden nail over each of them.
+  ground: Clean yellow straw
+  cover: half covered
+  holds: [fight, curio]
+  classic: stables
+- name: Boar mud bath
+  concept: A big pool of smooth brown mud with wooden ramps, long brushes and rows of buckets.
+  ground: Dried cracked mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Race cart workshop
+  concept: A shed full of light two-wheeled racing carts, some hanging from the beams, some painted with red flames.
+  ground: Planks and wood shavings
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of famous boars
+  concept: A log hall with the stuffed heads of a hundred champion boars, all with garlands around their necks.
+  ground: Red-painted floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Hay bale bend
+  concept: A sharp bend of the racetrack, padded with a high wall of hay bales that is full of boar-shaped holes.
+  ground: Deep wheel tracks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Racers' tent
+  concept: A long striped tent with a row of mirrors, goggles on hooks and leather racing suits on stands.
+  ground: Dusty red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Tusk finish line
+  concept: A broad oval racetrack between high log stands, with an arch of giant tusks over the finish line.
+  ground: Smooth raked dust
+  cover: outdoors
+  holds: [fight, boss]
+  classic: racetrack
+- name: Champion boar's pen
+  concept: A pen of whole tree trunks, deeply gnawed, around a golden trough and a mountain of prize wreaths.
+  ground: Stamped red earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Betting barrel
+  concept: A big iron-bound barrel with a coin slot in its lid, a heavy lock and a painted boar on its side.
+  kind: thing
+  skills:
+  - [Roguery, picks the heavy lock, Work]
+  - [Ranged, shoots the lock off, Attack]
+  holds: [gold]
+  rooms: [Row of betting huts, Under the log stands]
+  after: The lid stands open, and the barrel is empty.
+- name: Greased pig with a box
+  concept: A fat pink pig shining with grease, a small box strapped to its back as the prize for whoever can catch it.
+  kind: animal
+  skills:
+  - [Animal Handling, lures it with an apple and unbuckles the box, Work]
+  - [Athletics, "catches it with a flying leap, and gives it an apple afterwards", Work]
+  holds: [loot box]
+  rooms: [Hay bale bend, Boar mud bath]
+  after: It sits there and chews an apple, and the box is gone from its back.
+- name: Fallen boar racer
+  concept: An elf woman in a dusty red racing suit, sitting on a cartwheel with a hurt knee and cracked goggles.
+  kind: person
+  skills:
+  - [Doctor, sets her knee and bandages it, Work]
+  - [Leadership, "tells her that a fall is no reason to stop, and wraps up her knee", Talk]
+  holds: [recruit]
+  rooms: [Hay bale bend, "Racers' tent"]
+  after: She stands on her bandaged leg with her goggles pushed up, grinning and ready to go.
+- name: Cheating gambler
+  concept: A catfolk man in a flashy striped coat, kneeling at another racer's saddle and stuffing heavy stones into it from a sack.
+  kind: person
+  skills:
+  - [Intimidation, "roars out what orcs do to cheats, and he gives himself up", Angry]
+  - [Negotiation, "bets that he cannot carry all the stones himself, and he hangs the sack around his neck", Talk]
+  holds: [captive]
+  rooms: [Racing boar stables, Race cart workshop]
+  after: He kneels beside the saddle and scowls, his wrists tied with reins and a sack of his own stones around his neck.
+  classic: cheating gambler
+- name: Lightning hooves
+  concept: Four old hooves of a famous racing boar on a wooden block, small blue flashes jumping between them.
+  kind: thing
+  skills:
+  - [Spirit, "sends the old boar's soul to its rest, and the lightning stops", Attack]
+  - [Alchemy, "dips them in wax, so that no spark can jump", Work]
+  holds: [material]
+  rooms: [Hall of famous boars, "Racers' tent"]
+  after: The wooden block is bare, with four burned spots on it.
+- name: Wooden boar in harness
+  concept: A life-size wooden boar wearing fine red leather harness, one piece over the other, with silver bells on every strap.
+  kind: thing
+  skills:
+  - [Tailoring, mends the torn straps and folds the harness up, Work]
+  - [Smithing, bends the buckles straight and takes it all off, Work]
+  holds: [goods]
+  rooms: [Race cart workshop, "Racers' tent"]
+  after: The wooden boar stands there without any harness.
+- name: Boar trophy cup
+  concept: A golden cup with tusks for handles, as big as a bucket, chained to the top of a three-step winners' stand.
+  kind: thing
+  skills:
+  - [Smithing, files through the chain, Work]
+  - [Lore, "finds the weak link, for the orcs always use the same chain", Work]
+  holds: [valuable item]
+  rooms: [Hall of famous boars, Steep log stands]
+  after: The three steps of the winners' stand are empty, with a cut chain hanging down.
+  classic: trophy cup
+- name: Boars' honey mash
+  concept: A long trough of warm oats, apples and honey, far better food than the orcs themselves get.
+  kind: thing
+  skills:
+  - [Cooking, adds a little cinnamon and serves everyone, "Work, then all Rest"]
+  - [Nature, mixes in strengthening herbs and lets everyone eat, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Racing boar stables, Boar mud bath]
+  after: The trough is licked clean.
+- name: Boar in the starting box
+  concept: A snorting racing boar in a narrow wooden starting box, its gate held shut by one rope.
+  kind: animal
+  skills:
+  - [Animal Handling, points it at the orc guards and lets it go, Work]
+  - [Ranged, "shoots through the rope, and it storms off into the orc guards", Attack]
+  holds: [next fight easier]
+  rooms: [Flag-lined race road, Hay bale bend]
+  after: The gate of the starting box hangs open, and the boar is gone.
+- name: Angry loser
+  concept: An orc man standing among torn betting slips beside a basket of horseshoes, throwing them in all directions.
+  kind: person
+  skills:
+  - [Negotiation, buys his worthless betting slips from him for a good price, Talk]
+  - [Artistry, "acts out how his boar lost the race, so well that he has to laugh", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Steep log stands, Row of betting huts]
+  after: He sits on the basket and laughs until tears run down his cheeks.
+- name: Race starter with a flag
+  concept: An orc woman in a black and white checkered coat, a flag raised high, about to send the boar riders off.
+  kind: person
+  skills:
+  - [Leadership, calls out that the race is put off until tomorrow, Talk]
+  - [Lore, "knows the rules, and shows her that no race may start with strangers on the track", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Flag-lined race road, Steep log stands]
+  after: She stands there and yawns, the flag rolled up under her arm.
+- name: Bad-tempered champion boar
+  concept: A huge black boar with a winner's wreath around its neck, baring its tusks at everyone who looks at it.
+  kind: animal
+  skills:
+  - [Survival, "knows boars, and scratches the one spot that they cannot reach", Work]
+  - [Intimidation, roars back until it gives in and lies down, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Boar mud bath, Flag-lined race road]
+  after: It lies on its side with half-closed eyes, its wreath slipped over one ear.
+- name: Pile of crashed carts
+  concept: Five smashed racing carts wedged into each other between two posts, wheels and poles sticking out on all sides.
+  kind: thing
+  skills:
+  - [Crafting, takes the carts apart piece by piece, Work]
+  - [Mining, levers the wreckage apart with an iron bar, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Hay bale bend, Under the log stands]
+  after: The broken carts lie in two neat heaps, with a clear way between them.

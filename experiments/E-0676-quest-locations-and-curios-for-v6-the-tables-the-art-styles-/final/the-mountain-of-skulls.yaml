@@ -1,0 +1,187 @@
+location: The mountain of skulls
+enemy: Orc Horde
+land: Otherworld
+rooms:
+- name: Foot of skull mountain
+  concept: A red plain in front of a mountain of white skulls that rises into a blood-red sky.
+  ground: Dry red dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jawbone arch
+  concept: A road of flat bones leading through the open jaws of a beast as big as a cathedral.
+  ground: Smooth flat bones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wall of horned skulls
+  concept: A wall as high as a tower, built only of skulls with horns, tusks and beaks, red light in their eyes.
+  ground: Trodden bone dust
+  cover: outdoors
+  holds: [fight, curio]
+  classic: wall of skulls
+- name: Slope of loose skulls
+  concept: A steep slope of thousands of loose skulls, a crooked wooden stair climbing up through them.
+  ground: Rough grey planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Helmet lamp hall
+  concept: A dark round hall where hundreds of beaten warriors' helmets hang from the roof, a candle burning inside each.
+  ground: Polished black stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Red waterfall
+  concept: A dark red river falling over a cliff of skulls into a wide pool with a pale mist over it.
+  ground: A flat black shore
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tunnel of glowing eyes
+  concept: A narrow tunnel of skulls, a small red light glowing in every one of their eyes.
+  ground: Packed black earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Terrace of broken weapons
+  concept: A windy terrace with a forest of broken swords, axes and lances, left by everyone who fought the Warchief and lost.
+  ground: Cracked black stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shamans' horn ledge
+  concept: A high ledge with black tents and red smoke, between the two curved horns of a gigantic skull.
+  ground: Pale worn bone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Skull washing cave
+  concept: A bright cave with washtubs, brushes and long shelves of freshly washed white skulls, set out in rows.
+  ground: Wet grey tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Challengers' ring
+  concept: A round flat place high on the mountain, ringed by giant ribs and burning skulls on poles.
+  ground: Scarred black rock
+  cover: outdoors
+  holds: [fight, boss]
+- name: Throne on the summit
+  concept: A stone throne as high as a house on a mountaintop of skulls, with giant bones spread behind it like a fan.
+  ground: A floor of flat skulls
+  cover: outdoors
+  holds: [fight, boss]
+  classic: throne of bones
+curios:
+- name: Giant skull full of gold
+  concept: A giant's skull as high as a person's chest, filled with gold coins up to its eye holes.
+  kind: thing
+  skills:
+  - [Athletics, "tips it over, and the coins pour out", Work]
+  - [Mining, "breaks out its front teeth, tips it and shovels out the coins", Work]
+  holds: [gold]
+  rooms: [Foot of skull mountain, Terrace of broken weapons]
+  after: The giant's skull lies on its side, its mouth open and empty.
+- name: Arm-wrestling skeletons
+  concept: Two orc skeletons at a stone block, still arm-wrestling after a hundred years, a small box between their elbows as the prize.
+  kind: thing
+  skills:
+  - [Spirit, declares a draw and gives them both peace, Work]
+  - [Lore, "knows the old rules, and counts them both out", Work]
+  holds: [loot box]
+  rooms: [Wall of horned skulls, "Shamans' horn ledge"]
+  after: Both bony arms lie flat on the stone block, and the box is gone.
+- name: Scout among the skulls
+  concept: A catfolk woman sitting up to her waist in a heap of skulls, half a skull on her head, playing dead.
+  kind: person
+  skills:
+  - [Leadership, tells her that the orcs are gone and that she is among friends, Talk]
+  - [Survival, digs her out and gives her water and bread, Work]
+  holds: [recruit]
+  rooms: [Slope of loose skulls, Foot of skull mountain]
+  after: She stands on the heap of skulls with the half skull in her hand, laughing.
+- name: Gold tooth thief
+  concept: A wolfkin woman in a leather coat, sitting on a rock with pincers and pulling a gold tooth out of a skull.
+  kind: person
+  skills:
+  - [Doctor, "says that her own tooth looks bad, and she shuts her eyes and holds still", Work]
+  - [Intimidation, "roars like an angry dead man, and she drops the pincers", Angry]
+  holds: [captive]
+  rooms: [Skull washing cave, Slope of loose skulls]
+  after: She sits there with a sour face, her hands and feet locked in shackles on one short chain, the skull in her lap.
+  classic: shackled hand and foot
+- name: Bone tree with red fruits
+  concept: A small white tree made of bones, with shining red fruits like glass hanging from its bony fingers.
+  kind: thing
+  skills:
+  - [Cooking, "picks them like cherries, with their stalks, so that they stay fresh", Work]
+  - [Alchemy, drops each one into a jar of oil before it can crack, Work]
+  holds: [material]
+  rooms: [Red waterfall, Jawbone arch]
+  after: The white bone tree stands there without a single fruit.
+- name: Barrow of bone meal
+  concept: A big wheelbarrow stacked with sacks of ground bone, a shovel stuck between them.
+  kind: thing
+  skills:
+  - [Nature, "knows that nothing makes a field grow better, and takes it all", Work]
+  - [Alchemy, "knows that it boils down to the best glue, and takes it all", Work]
+  holds: [goods]
+  rooms: [Skull washing cave, Foot of skull mountain]
+  after: The wheelbarrow is empty and white with dust.
+- name: Crown on a skull's horn
+  concept: A huge ox skull on the ground, a king's golden crown thrown over one of its long horns, as in a ring game.
+  kind: thing
+  skills:
+  - [Athletics, climbs up the horn and brings the crown down, Work]
+  - [Ranged, shoots the crown off the tip of the horn and catches it, Attack]
+  holds: [valuable item]
+  rooms: [Terrace of broken weapons, Helmet lamp hall]
+  after: Both horns of the ox skull are bare.
+  classic: crown on a skull
+- name: Herb garden in a skull
+  concept: A big horned skull lying upside down like a flower pot, full of fresh green herbs and little white flowers.
+  kind: thing
+  skills:
+  - [Doctor, "lays the right leaves on everyone's wounds", "Work, then all Rest"]
+  - [Nature, picks the herbs and brews a healing tea for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Shamans' horn ledge", Red waterfall]
+  after: Only short cut stems are left in the skull.
+- name: Old Warchief's skull
+  concept: A big orc skull with an iron helmet on a spear stuck in the ground, chattering angrily about the one who beat him.
+  kind: person
+  skills:
+  - [Artistry, "sings of his old victories, and he tells how to beat his orcs", Work]
+  - [Negotiation, "promises him revenge, and he tells how to beat his orcs", Talk]
+  holds: [next fight easier]
+  rooms: [Tunnel of glowing eyes, Helmet lamp hall]
+  after: The skull is silent and grins contentedly, its mouth shut.
+  classic: talking skull
+- name: Fire-breathing skull
+  concept: A beast's skull as high as a person, blowing red flames out of its open jaws.
+  kind: thing
+  skills:
+  - [Magic, forces its jaws shut with a spell, Attack]
+  - [Spirit, "sends the angry soul in it to its rest, and its jaws fall shut", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Tunnel of glowing eyes, Jawbone arch]
+  after: The jaws are shut tight, with a little smoke coming out of the nose.
+- name: Shaman with a bone warrior
+  concept: An orc man with a red painted face, kneeling and putting together a giant warrior out of bones.
+  kind: person
+  skills:
+  - [Doctor, "shows him that the legs are where the arms should be, and he starts again", Talk]
+  - [Lore, "tells him that he has used the bones of an ox, and he takes it all apart", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: ["Shamans' horn ledge", Skull washing cave]
+  after: He sits before a muddled heap of bones and scratches his head.
+- name: Butting ram skull
+  concept: The skull of a giant ram on a long curved backbone that stands in the ground, rearing back to butt.
+  kind: thing
+  skills:
+  - [Melee, ducks and breaks the backbone with one blow, Attack]
+  - [Crafting, throws a rope around the horns and pulls it over, Work]
+  holds: ["danger: one injury"]
+  rooms: [Tunnel of glowing eyes, Slope of loose skulls]
+  after: The skull lies on the ground beside the broken backbone and does not move.
+- name: Gate with a stone ear
+  concept: A gate of tusks with a stone orc face in the middle, one hand behind its ear, waiting for a war cry.
+  kind: person
+  skills:
+  - [Intimidation, roars a war cry that shakes the mountain, Angry]
+  - [Artistry, sings a war song at the top of the voice, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Jawbone arch, Wall of horned skulls, Terrace of broken weapons]
+  after: The gate stands wide open, and the stone face smiles with its eyes shut.

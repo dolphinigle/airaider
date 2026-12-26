@@ -105,7 +105,7 @@
   },
   {
    "name": "Great hall",
-   "concept": "A mighty timber hall with two rows of carved pillars, long fire pits and benches for five hundred warriors.",
+   "concept": "A mighty timber hall with two rows of carved pillars, long fire pits and heavy benches along both sides.",
    "ground": "Boards strewn with rushes",
    "cover": "indoors",
    "holds": [
@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Hound on a gold sack",
-   "concept": "A huge shaggy grey hound asleep on the ground, its head on a fat sack of gold as if it were a pillow.",
-   "kind": "animal",
+   "name": "Wooden jarl with rings",
+   "concept": "A wooden statue of a proud old jarl, gold rings pushed onto both his outstretched arms from wrist to shoulder.",
+   "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "creeps up and swaps the sack for a rolled-up blanket",
-     "Walk"
+     "Cooking",
+     "rubs his arms with butter, and the rings slide right off",
+     "Work"
     ],
     [
-     "Animal Handling",
-     "scratches its ears and slides a blanket under its head instead",
+     "Smithing",
+     "bends the rings open with pincers",
      "Work"
     ]
    ],
@@ -147,9 +147,9 @@
    ],
    "rooms": [
     "Weaving room",
-    "Long fire kitchen"
+    "Meeting ring"
    ],
-   "after": "It sleeps on with its head on a rolled-up blanket, and the sack is gone."
+   "after": "The wooden jarl still holds out both arms, and they are bare."
   },
   {
    "name": "Box pinned by axes",
@@ -251,7 +251,7 @@
     "Snow bear stable",
     "Axe smithy"
    ],
-   "after": "Only a few short sawn-off tips are left on the ground."
+   "after": "Only a few short broken tips are left on the ground."
   },
   {
    "name": "Basket of patterned jumpers",
@@ -274,34 +274,35 @@
    ],
    "rooms": [
     "Shieldmaidens' quarters",
+    "Weaving room",
     "Grass roof lane"
    ],
    "after": "The big basket is empty, with one lost sock on its edge."
   },
   {
-   "name": "Golden tapestry",
-   "concept": "A standing wooden frame with a woven picture of a sea battle on it, stitched all over with threads of gold.",
+   "name": "Golden weather vane",
+   "concept": "A new weather vane shaped like a dragon, covered with gold, on an iron pin in a wooden block.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "cuts it free thread by thread and rolls it up",
+     "Crafting",
+     "takes out the bolt and lifts the dragon off the pin",
      "Work"
     ],
     [
-     "Crafting",
-     "takes the frame apart, slips the cloth off and puts it back together",
-     "Work"
+     "Ranged",
+     "shoots at its wing so hard that it spins off the pin",
+     "Attack"
     ]
    ],
    "holds": [
     "valuable item"
    ],
    "rooms": [
-    "Shieldmaidens' quarters",
-    "Weaving room"
+    "Hall steps",
+    "Axe smithy"
    ],
-   "after": "The wooden frame is empty, with a few cut threads along its edge."
+   "after": "The bare iron pin stands in its wooden block."
   },
   {
    "name": "Feast table",
@@ -335,8 +336,8 @@
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "stuffs every horn with sticky bread dough",
+     "Tailoring",
+     "stuffs every horn with a tight ball of wool",
      "Work"
     ],
     [
@@ -350,7 +351,7 @@
    ],
    "rooms": [
     "Log wall gate",
-    "Axe smithy"
+    "Shieldmaidens' quarters"
    ],
    "after": "The horns still hang on the rack, all of them stuffed shut with something white."
   },
@@ -380,19 +381,19 @@
    "after": "All four sit in a row on the bench, arm in arm, with black eyes and happy faces."
   },
   {
-   "name": "Raven with a message",
-   "concept": "A big black raven on a wooden perch, a rolled note tied to its leg, spreading its wings to warn the Jarl.",
+   "name": "Goat on a grass roof",
+   "concept": "A white goat standing on the grass roof of a little turf hut, bleating so loudly that every guard will hear it.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "calls it by its name, and it holds out its leg",
-     "Talk"
+     "scratches it between the horns until it lies down",
+     "Work"
     ],
     [
-     "Ranged",
-     "shoots the string through, and the note falls off",
-     "Attack"
+     "Nature",
+     "gives it a bunch of the sweetest herbs from the hillside",
+     "Work"
     ]
    ],
    "holds": [
@@ -402,7 +403,7 @@
     "Log wall gate",
     "Meeting ring"
    ],
-   "after": "It sits on its perch with folded wings, and there is no note on its leg."
+   "after": "It lies on the roof with closed eyes, chewing quietly."
   },
   {
    "name": "Arm-wrestling champion",
@@ -416,7 +417,7 @@
     ],
     [
      "Magic",
-     "makes his own arm as heavy as lead",
+     "makes his arm too heavy for him to hold up",
      "Attack"
     ]
    ],
@@ -425,7 +426,7 @@
    ],
    "rooms": [
     "Axe smithy",
-    "Axemen's training yard",
+    "Long fire kitchen",
     "Snow bear stable"
    ],
    "after": "He sits at the table laughing and rubs his sore arm.",

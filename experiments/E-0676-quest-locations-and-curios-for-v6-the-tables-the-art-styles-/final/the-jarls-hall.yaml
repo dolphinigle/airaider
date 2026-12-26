@@ -53,7 +53,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Great hall
-  concept: A mighty timber hall with two rows of carved pillars, long fire pits and benches for five hundred warriors.
+  concept: A mighty timber hall with two rows of carved pillars, long fire pits and heavy benches along both sides.
   ground: Boards strewn with rushes
   cover: indoors
   holds: [fight, boss]
@@ -64,15 +64,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Hound on a gold sack
-  concept: A huge shaggy grey hound asleep on the ground, its head on a fat sack of gold as if it were a pillow.
-  kind: animal
+- name: Wooden jarl with rings
+  concept: A wooden statue of a proud old jarl, gold rings pushed onto both his outstretched arms from wrist to shoulder.
+  kind: thing
   skills:
-  - [Roguery, creeps up and swaps the sack for a rolled-up blanket, Walk]
-  - [Animal Handling, scratches its ears and slides a blanket under its head instead, Work]
+  - [Cooking, "rubs his arms with butter, and the rings slide right off", Work]
+  - [Smithing, bends the rings open with pincers, Work]
   holds: [gold]
-  rooms: [Weaving room, Long fire kitchen]
-  after: It sleeps on with its head on a rolled-up blanket, and the sack is gone.
+  rooms: [Weaving room, Meeting ring]
+  after: The wooden jarl still holds out both arms, and they are bare.
 - name: Box pinned by axes
   concept: A small locked box on a chopping block, held down by two big axes driven crosswise over it into the wood.
   kind: thing
@@ -110,7 +110,7 @@ curios:
   - [Nature, "knows where antlers break by themselves, and snaps them apart there", Work]
   holds: [material]
   rooms: [Snow bear stable, Axe smithy]
-  after: Only a few short sawn-off tips are left on the ground.
+  after: Only a few short broken tips are left on the ground.
 - name: Basket of patterned jumpers
   concept: A basket as high as a person's waist, full of thick woollen jumpers with snowflake and elk patterns.
   kind: thing
@@ -118,17 +118,17 @@ curios:
   - [Tailoring, darns the holes and folds the jumpers, Work]
   - [Artistry, "picks out the finest patterns, which sell best", Work]
   holds: [goods]
-  rooms: ["Shieldmaidens' quarters", Grass roof lane]
+  rooms: ["Shieldmaidens' quarters", Weaving room, Grass roof lane]
   after: The big basket is empty, with one lost sock on its edge.
-- name: Golden tapestry
-  concept: A standing wooden frame with a woven picture of a sea battle on it, stitched all over with threads of gold.
+- name: Golden weather vane
+  concept: A new weather vane shaped like a dragon, covered with gold, on an iron pin in a wooden block.
   kind: thing
   skills:
-  - [Tailoring, cuts it free thread by thread and rolls it up, Work]
-  - [Crafting, "takes the frame apart, slips the cloth off and puts it back together", Work]
+  - [Crafting, takes out the bolt and lifts the dragon off the pin, Work]
+  - [Ranged, shoots at its wing so hard that it spins off the pin, Attack]
   holds: [valuable item]
-  rooms: ["Shieldmaidens' quarters", Weaving room]
-  after: The wooden frame is empty, with a few cut threads along its edge.
+  rooms: [Hall steps, Axe smithy]
+  after: The bare iron pin stands in its wooden block.
 - name: Feast table
   concept: A heavy table loaded with roast goose, a mountain of dumplings, round loaves and jugs of mead.
   kind: thing
@@ -143,10 +143,10 @@ curios:
   concept: A wooden rack with six curved signal horns, with which the guards call each other for help.
   kind: thing
   skills:
-  - [Cooking, stuffs every horn with sticky bread dough, Work]
+  - [Tailoring, stuffs every horn with a tight ball of wool, Work]
   - [Alchemy, pours melted candle wax into every horn, Work]
   holds: [next fight easier]
-  rooms: [Log wall gate, Axe smithy]
+  rooms: [Log wall gate, "Shieldmaidens' quarters"]
   after: The horns still hang on the rack, all of them stuffed shut with something white.
 - name: Feast brawl
   concept: Two men and two women in fur vests in one big tangle of fists, flying mugs and an overturned bench.
@@ -157,23 +157,23 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Hall steps, "Axemen's training yard"]
   after: All four sit in a row on the bench, arm in arm, with black eyes and happy faces.
-- name: Raven with a message
-  concept: A big black raven on a wooden perch, a rolled note tied to its leg, spreading its wings to warn the Jarl.
+- name: Goat on a grass roof
+  concept: A white goat standing on the grass roof of a little turf hut, bleating so loudly that every guard will hear it.
   kind: animal
   skills:
-  - [Animal Handling, "calls it by its name, and it holds out its leg", Talk]
-  - [Ranged, "shoots the string through, and the note falls off", Attack]
+  - [Animal Handling, scratches it between the horns until it lies down, Work]
+  - [Nature, gives it a bunch of the sweetest herbs from the hillside, Work]
   holds: ["danger: next fight harder"]
   rooms: [Log wall gate, Meeting ring]
-  after: It sits on its perch with folded wings, and there is no note on its leg.
+  after: It lies on the roof with closed eyes, chewing quietly.
 - name: Arm-wrestling champion
   concept: A giant bald man with arms like tree trunks at a small table, one elbow up, who lets nobody pass without a match.
   kind: person
   skills:
   - [Athletics, presses his arm down onto the table, Work]
-  - [Magic, makes his own arm as heavy as lead, Attack]
+  - [Magic, makes his arm too heavy for him to hold up, Attack]
   holds: ["danger: one injury"]
-  rooms: [Axe smithy, "Axemen's training yard", Snow bear stable]
+  rooms: [Axe smithy, Long fire kitchen, Snow bear stable]
   after: He sits at the table laughing and rubs his sore arm.
   classic: arm-wrestling champion
 - name: Shieldmaiden at the gate

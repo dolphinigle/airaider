@@ -26,7 +26,7 @@
   },
   {
    "name": "Heroes' battle meadow",
-   "concept": "A wide green meadow with heaps of broken shields and bent swords, where the heroes fight each other every day for fun.",
+   "concept": "A wide green meadow with heaps of broken shields and bent swords, left from the friendly battle that is held here every day.",
    "ground": "Trampled grass",
    "cover": "outdoors",
    "holds": [
@@ -331,7 +331,7 @@
   },
   {
    "name": "Loom of fate",
-   "concept": "A tall loom with glowing threads, its half-woven picture showing the squad in a battle that nobody has won yet.",
+   "concept": "A tall loom with glowing threads, its half-woven picture showing a band of mercenaries in a battle that nobody has won yet.",
    "kind": "thing",
    "skills": [
     [
@@ -352,7 +352,7 @@
     "Raven tower",
     "Heroes' sleeping hall"
    ],
-   "after": "The picture on the loom is finished, and shows the squad cheering."
+   "after": "The picture on the loom is finished, and shows the same mercenaries cheering."
   },
   {
    "name": "Tower of golden shields",
@@ -365,8 +365,8 @@
      "Work"
     ],
     [
-     "Athletics",
-     "pushes the stack straight and sets spears against it",
+     "Mining",
+     "sets three spears against it, like the props in a mine",
      "Work"
     ]
    ],
@@ -380,29 +380,29 @@
    "after": "The stack stands straight, held by three long spears set against it."
   },
   {
-   "name": "Golden rooster",
-   "concept": "A golden rooster as high as a person's chest on a fence post, its chest puffed up to wake a thousand heroes.",
+   "name": "Gossiping squirrel",
+   "concept": "A dog-sized red squirrel on a golden tree stump, its paws at its mouth, ready to tell the news to every hero.",
    "kind": "animal",
    "skills": [
     [
-     "Nature",
-     "pulls a thick cloud over the sun, and it thinks that night has come",
-     "Attack"
+     "Animal Handling",
+     "throws it one nut after the other until its cheeks are full",
+     "Work"
     ],
     [
-     "Magic",
-     "makes it dark around the post, and it thinks that night has come",
-     "Attack"
+     "Cooking",
+     "gives it a honey cake so sticky that its teeth stay together",
+     "Work"
     ]
    ],
    "holds": [
     "danger: next fight harder"
    ],
    "rooms": [
-    "Winged horse stable",
+    "Golden leaf grove",
     "Mead tub court"
    ],
-   "after": "It sleeps on its post with its head under its wing."
+   "after": "It sits on the stump in silence, both cheeks stuffed as round as apples."
   },
   {
    "name": "Horse with eight legs",
@@ -430,7 +430,7 @@
    "after": "It stands still on all eight legs, with eight good horseshoes, and blows softly through its nose."
   },
   {
-   "name": "Maiden at the last door",
+   "name": "Winged gatekeeper",
    "concept": "A tall woman with white wings before a golden gate in its frame, who lets only dead heroes in.",
    "kind": "person",
    "skills": [
