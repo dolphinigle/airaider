@@ -102,7 +102,7 @@ curios:
   rooms: [Room of caged dreams, Hall of beds]
   after: She sits there grumpily with roped hands, tied up in the pillowcase to her waist.
 - name: Melting clock
-  concept: A big silver clock as soft as warm cheese, hanging over a broken marble column and dripping slowly.
+  concept: A big clock of pure, sparkling moon silver, soft as warm cheese, hanging over a broken marble column in long shining drops.
   kind: thing
   skills:
   - [Smithing, cuts the soft silver up with big shears, Work]
@@ -120,11 +120,11 @@ curios:
   rooms: [Hall of giant keyholes, Cloud garden]
   after: The spinning wheel stands empty, without any cloud or yarn.
 - name: Jumping golden sheep
-  concept: A little golden sheep jumping back and forth over a small white fence, and everyone who counts along falls asleep.
+  concept: A little sheep of pure, shining gold, jumping back and forth over a small white fence.
   kind: thing
   skills:
   - [Athletics, catches it with both hands in the middle of its jump, Work]
-  - [Roguery, "looks away, counts nothing and snatches it out of the air", Work]
+  - [Roguery, sneaks behind the fence and snatches it out of the air, Work]
   holds: [valuable item]
   rooms: [Wall of closed eyes, Hall of beds]
   after: The small white fence stands there alone.
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Wall of closed eyes, Hall of counted sheep]
   after: The bed is rumpled, with the dents of several sleepers in it.
-- name: Torn dream catcher
-  concept: A dream catcher as big as a wagon wheel on a wooden stand, its web torn open in the middle.
+- name: Knight in a dream catcher
+  concept: A shining knight of blue light, caught in a huge dream catcher like a fly in a web, shaking his sword at a cult banner.
   kind: thing
   skills:
-  - [Lore, "knows the old pattern and knots it, and it catches the spells of the cultists", Work]
-  - [Survival, "mends the web with snare knots, and it catches the spells of the cultists", Work]
+  - [Lore, knows the old pattern and undoes the one right knot, Work]
+  - [Survival, cuts him out of the web with a hunting knife, Work]
   holds: [next fight easier]
   rooms: [Twisted corridor, Room of caged dreams]
-  after: The web is whole again and shines softly like the moon.
+  after: The web is torn open, and the shining knight stands before it with raised sword, the cult banner in rags at his feet.
 - name: Winged slippers
-  concept: A dozen slippers with little wings, whirling around a tall bedpost and kicking everybody who comes near.
+  concept: A dozen slippers with little wings, swarming from a tall bedpost right across the way and kicking everybody who goes by.
   kind: thing
   skills:
   - [Ranged, throws a net over all of them and ties them to the bedpost, Work]
@@ -156,7 +156,7 @@ curios:
   rooms: [Door in the clouds, Stairs to nowhere, Cloud garden]
   after: All the slippers hang tied to the bedpost, their wings folded.
 - name: Floating eye
-  concept: A giant eye with long feelers reaching down to the ground, staring without a blink.
+  concept: A giant eye with long feelers reaching down to the ground, shining a bright red beam on the squad like a searchlight.
   kind: animal
   skills:
   - [Animal Handling, strokes its eyelid until it falls shut, Work]
@@ -166,7 +166,7 @@ curios:
   after: Its big eyelid is closed, and it is fast asleep.
   classic: floating eye
 - name: Monster under a bed
-  concept: A small white bed with two long furry arms and two glowing eyes reaching out from under it for the next ankle.
+  concept: A small white bed with two glowing eyes under it, two long furry arms shooting out and grabbing every ankle that goes by.
   kind: animal
   skills:
   - [Animal Handling, tickles its furry paws until it giggles and grows sleepy, Work]

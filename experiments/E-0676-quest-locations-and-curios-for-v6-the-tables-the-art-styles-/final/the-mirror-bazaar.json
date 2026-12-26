@@ -131,7 +131,7 @@
  "curios": [
   {
    "name": "Gold behind the glass",
-   "concept": "A round mirror on a stand that shows a big heap of gold in front of it, although nothing is there.",
+   "concept": "A round magic mirror on a stand, a big heap of gold shining behind its glass, the first coins already rolling out of the frame.",
    "kind": "thing",
    "skills": [
     [
@@ -181,7 +181,7 @@
   },
   {
    "name": "Woman in a snow globe",
-   "concept": "A glass ball higher than a person on a golden foot, an elf woman in winter furs sitting inside it in whirling snow.",
+   "concept": "A glass ball higher than a person on a golden foot, an elf woman in winter furs knocking for help from inside the whirling snow.",
    "kind": "person",
    "skills": [
     [
@@ -257,8 +257,8 @@
    "after": "The black pot is empty, with a thin silver rim where the liquid was."
   },
   {
-   "name": "Perfume maker's desk",
-   "concept": "A wooden desk with five rising steps of tiny perfume bottles, like an organ with a hundred pipes, and a stool before it.",
+   "name": "Perfume stand",
+   "concept": "A seller's stand with five steps full of fine glass perfume bottles in every colour, each with a silk ribbon and a price tag.",
    "kind": "thing",
    "skills": [
     [
@@ -279,12 +279,12 @@
     "Flower mirror arcade",
     "Market under the mirror roof"
    ],
-   "after": "The five steps of the desk are empty except for a few glass stoppers.",
+   "after": "The five steps of the stand are empty except for a few glass stoppers.",
    "classic": "perfumes"
   },
   {
    "name": "Vain magic mirror",
-   "concept": "A small golden mirror on a stand with a beautiful, sulking face in its glass, waiting for somebody to admire it.",
+   "concept": "A hand mirror of solid gold, set with big rubies, on a velvet stand, a beautiful face in its glass smiling at itself.",
    "kind": "person",
    "skills": [
     [
@@ -334,18 +334,18 @@
    "after": "The glass is grey and dull, no more water runs, and the tub is empty."
   },
   {
-   "name": "Crate of clockwork mice",
-   "concept": "An open market crate full of grey clockwork mice with little brass keys in their backs.",
-   "kind": "thing",
+   "name": "Angel in a mirror",
+   "concept": "A tall mirror with a bright heaven behind the glass, an angel leaning out of it, golden light streaming from her open hands.",
+   "kind": "person",
    "skills": [
     [
-     "Smithing",
-     "winds them all up and lets them go, and the guards run after them",
-     "Work"
+     "Spirit",
+     "kneels down before her, and she blesses everyone",
+     "Talk"
     ],
     [
-     "Roguery",
-     "lets them go one by one down the wrong lane, and the guards follow",
+     "Smithing",
+     "polishes everyone's weapons and holds them into her light",
      "Work"
     ]
    ],
@@ -356,7 +356,7 @@
     "Market under the mirror roof",
     "Lane of empty frames"
    ],
-   "after": "The crate is empty except for one little brass key."
+   "after": "The angel is gone, and behind the dim glass there are only quiet white clouds."
   },
   {
    "name": "Mirror full of fire",
@@ -391,18 +391,18 @@
    "height": 1.5
   },
   {
-   "name": "Guard and her double",
-   "concept": "Two catfolk guard women who look exactly alike, shouting and pointing at each other in front of an empty golden mirror frame.",
+   "name": "Mirror full of guards",
+   "concept": "A catfolk guard before a golden mirror, two more guards just like her climbing out of the glass with their swords drawn.",
    "kind": "person",
    "skills": [
     [
      "Intimidation",
-     "roars so loudly that the false one jumps back into the mirror",
+     "roars so loudly that both doubles jump back into the mirror",
      "Angry"
     ],
     [
      "Leadership",
-     "orders both back to their places, and the false one climbs back into the mirror",
+     "orders everyone back to her place, and both doubles climb back into the mirror",
      "Talk"
     ]
    ],
@@ -413,12 +413,12 @@
     "Silver mirror gate",
     "Hall of bent mirrors"
    ],
-   "after": "One guard stands there silent and relieved, and her double is back behind the glass of the mirror.",
+   "after": "One guard stands there alone and silent, and her two doubles are back behind the glass of the mirror.",
    "classic": "evil double"
   },
   {
    "name": "Crocodile in a mirror",
-   "concept": "A wide golden mirror with a swamp behind the glass, a huge crocodile sticking halfway out of it with open jaws.",
+   "concept": "A golden mirror with a swamp behind the glass, a huge crocodile leaning halfway out of it and snapping its jaws right across the path.",
    "kind": "animal",
    "skills": [
     [

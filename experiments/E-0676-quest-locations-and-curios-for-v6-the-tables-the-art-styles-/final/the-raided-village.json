@@ -178,7 +178,7 @@
   },
   {
    "name": "Farmer with a pan",
-   "concept": "A broad-shouldered human farmer woman with a frying pan and bruised knuckles, sitting on a knocked-out orc.",
+   "concept": "A broad-shouldered farmer woman with bleeding knuckles, sitting on a knocked-out orc and waving to the squad for help with her frying pan.",
    "kind": "person",
    "skills": [
     [
@@ -228,13 +228,13 @@
    "classic": "tied up in a wheelbarrow"
   },
   {
-   "name": "Ogre's lost club",
-   "concept": "An ogre's club as high as a person, stuck upright in the ground, made of shiny black wood with huge silver nails.",
+   "name": "Ogre's splintered club",
+   "concept": "An ogre's splintered club, as high as a person, stuck in the ground, veins of pure silver glittering all through its night-black wood.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "pulls out the silver nails and splits the rare wood",
+     "splits the rare wood along its silver veins with iron wedges",
      "Work"
     ],
     [
@@ -332,17 +332,17 @@
   },
   {
    "name": "Angry farm dog",
-   "concept": "A big shaggy sheepdog on a chain at its kennel, a torn piece of orc trousers in its teeth, wild to chase the raiders.",
+   "concept": "A big shaggy sheepdog tugging wildly at its chain, an orc guard in torn trousers clinging to the top of its kennel in fear.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "makes friends with it and lets it off the chain to hunt orcs",
+     "makes friends with it and lets it off the chain to chase the orcs",
      "Talk"
     ],
     [
      "Smithing",
-     "breaks the chain, and the dog joins the hunt for orcs",
+     "breaks the chain, and the dog chases the orc away",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Burning barns",
     "Broken village fence"
    ],
-   "after": "The dog stands free beside its broken chain, looking up at the squad with its tail wagging."
+   "after": "The dog stands free beside its broken chain, wagging its tail, a big piece of orc trousers in its teeth and nobody on its kennel."
   },
   {
    "name": "Goblin with torches",
-   "concept": "A giggling goblin with a burning torch in each hand and more in his belt, in front of a barrel of lamp oil.",
+   "concept": "A giggling goblin in front of a barrel of lamp oil, throwing one burning torch after the other right across the path.",
    "kind": "person",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Ogre in a henhouse",
-   "concept": "An angry ogre stuck in a small wooden henhouse, his head and swinging arms sticking out of its roof and walls.",
+   "concept": "An angry ogre stuck in a small wooden henhouse, his long arms bursting out of its walls and his fists swinging right across the path.",
    "kind": "person",
    "skills": [
     [

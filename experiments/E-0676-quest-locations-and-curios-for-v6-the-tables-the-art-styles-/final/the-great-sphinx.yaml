@@ -83,11 +83,11 @@ curios:
   rooms: [Sunny sleeping hall, Hall of milk bowls]
   after: The cat sleeps on, curled up on a thick soft cushion, and the box is gone.
 - name: Man with wool ball
-  concept: An elf man in traveller's clothes, winding up a ball of wool as high as himself for the sphinx, because his answer was wrong.
+  concept: A tired elf man in traveller's clothes, tied by one foot to a ball of wool as high as himself, begging for help.
   kind: person
   skills:
-  - [Lore, "whispers the right answer to him, and he is free", Talk]
-  - [Tailoring, "winds up the last of the wool with him, twice as fast", Work]
+  - [Lore, "whispers the answer to the sphinx's riddle to him, and the knot opens", Talk]
+  - [Tailoring, unpicks the endless knot at his foot, Work]
   holds: [recruit]
   rooms: [Hall of wrong answers, Three doors in the chest]
   after: He sits on top of the giant ball of wool, laughing and swinging his legs.
@@ -120,14 +120,14 @@ curios:
   rooms: [Market between the paws, Avenue of stone cats]
   after: The stand is bare, with one straw cat ear lying in front of it.
 - name: Statue with ruby eyes
-  concept: A black stone guard with a crocodile's head, his arms crossed, two big rubies glowing red in his eyes.
+  concept: A black stone statue of a man with a crocodile's head, sitting on a pedestal, two rubies as big as apples glowing in his eyes.
   kind: thing
   skills:
   - [Crafting, loosens the rubies from their settings with a thin chisel, Work]
   - [Athletics, climbs onto his shoulders and pulls the rubies out, Work]
   holds: [valuable item]
   rooms: [Three doors in the chest, Corridor of painted mice]
-  after: The stone guard stands there with two dark, empty eye holes.
+  after: The statue sits on its pedestal with two dark, empty eye holes.
   classic: statue with gem eyes
 - name: Bowl of milk and honey
   concept: A waist-high stone bowl full of white milk, with golden honey running into it from a comb on its edge.
@@ -139,17 +139,17 @@ curios:
   rooms: [Sunny sleeping hall, Corridor of painted mice]
   after: The bowl is empty and licked clean, with only the dry honeycomb on its edge.
 - name: Talking black cat
-  concept: A big black cat with a gold nose ring on a stone pedestal, smiling like somebody who knows every guard's secret.
+  concept: A big black cat on a pedestal, reading aloud from a thick book to an armed guard, who yawns and is nearly asleep.
   kind: person
   skills:
-  - [Negotiation, "pays her in cream for all the guards' secrets", Talk]
-  - [Leadership, "promises her a post as adviser if she tells the guards' secrets", Talk]
+  - [Negotiation, pays her in cream for one more boring chapter, Talk]
+  - [Leadership, promises her a post as court storyteller if she reads on, Talk]
   holds: [next fight easier]
   rooms: [Corridor of painted mice, "On the giant's back"]
-  after: The cat lies stretched out on her pedestal, licking one paw, very pleased with herself.
+  after: The guard lies snoring on the ground, and the cat licks her paw beside the closed book, very pleased with herself.
   classic: talking cat
 - name: Poison-spitting stone cobra
-  concept: A stone cobra with a wide hood, twice as high as a person, green poison spraying out of its open mouth.
+  concept: A stone cobra with a wide hood, twice as high as a person, spraying green poison out of its mouth right across the path.
   kind: thing
   skills:
   - [Smithing, finds the bronze tap behind its hood and turns it shut, Work]
@@ -157,24 +157,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Three doors in the chest, Hall of wrong answers]
   after: The stone mouth is dry, with one last green drop hanging from a tooth.
-- name: Meowing temple cats
-  concept: Six hungry temple cats around an empty golden fish bowl, all meowing at once, so loudly that the guards will hear it.
+- name: Cats at an alarm bell
+  concept: Four hungry temple cats leaping at a fish that hangs on the rope of a big alarm bell, which is already swinging.
   kind: animal
   skills:
-  - [Cooking, fills the bowl with finely chopped fish, Work]
+  - [Cooking, puts down a bowl of finely chopped fish, Work]
   - [Artistry, dances a feather on a string in front of them until they are tired, Work]
   holds: ["danger: next fight harder"]
   rooms: [Hall of milk bowls, Avenue of stone cats]
-  after: All six cats lie around the bowl in silence, washing their paws.
+  after: The bell hangs still, and the four cats lie below it, washing their paws.
 - name: Striking stone paw
-  concept: A giant stone cat's paw on a short pillar, raised high to strike whoever walks past, like a cat with a mouse.
+  concept: A giant stone cat's paw on a short pillar, slamming down on the path again and again, like a cat hitting a mouse.
   kind: thing
   skills:
-  - [Ranged, "shoots at the trigger stone, and the paw comes down on nobody", Attack]
-  - [Melee, "smashes the stone joint, and the paw drops", Attack]
+  - [Ranged, "shoots the stone wheel out of its joint, and the paw stays down", Attack]
+  - [Melee, "smashes the stone joint, and the paw stays down", Attack]
   holds: ["danger: one injury"]
   rooms: [Ladders on the stone side, "On the giant's back"]
-  after: The paw lies flat on the ground in front of its pillar and does not move any more.
+  after: The paw lies flat beside its pillar and does not move any more.
 - name: Sphinx with a riddle
   concept: A sphinx, a lion with wings and a woman's beautiful face, lying between two pillars and barring the way with her riddle.
   kind: person

@@ -73,7 +73,7 @@ curios:
   rooms: ["Leaf sweepers' hut", White tree road]
   after: Only a low, loose heap of silver leaves is left, without a single coin.
 - name: Angel with a box
-  concept: A marble angel standing proudly with one foot on a small locked box, like a hunter on his prey.
+  concept: A marble statue of an angel, standing proudly with one foot on a small treasure box with a big iron lock.
   kind: thing
   skills:
   - [Athletics, tips the angel back and kicks the box out from under its foot, Work]
@@ -82,7 +82,7 @@ curios:
   rooms: ["Kneeling angels' clearing", Chapel of living trees]
   after: The angel stands there with its foot in the air, and the box is gone.
 - name: Dragonkin behind a tree
-  concept: A huge dragonkin man with an axe, hiding from the angels behind a white tree that is far too thin for him.
+  concept: A huge dragonkin man with an axe, hiding in fear behind a far too thin white tree and waving to the squad for help.
   kind: person
   skills:
   - [Leadership, tells him that nobody in this company has to hide, Talk]
@@ -149,7 +149,7 @@ curios:
   after: The light is gone from its open hands, and its marble face is smiling.
   classic: blessing statue
 - name: Burning white bush
-  concept: A white bush in roaring white flames that never burns up, throwing sparks in every direction.
+  concept: A white bush in roaring white flames that never burns up, long tongues of fire shooting out of it right across the path.
   kind: thing
   skills:
   - [Magic, puts the flames out with a frost spell, Attack]
@@ -158,23 +158,23 @@ curios:
   rooms: [White root cliff, Owl hole trees]
   after: The bush stands there white and whole, without a single flame.
 - name: Drumming winged hare
-  concept: A white hare with little wings on a marble stump, drumming loudly with one hind foot to warn the angels.
+  concept: A white hare with little wings, beating the alarm on a big golden drum with both hind feet.
   kind: animal
   skills:
   - [Animal Handling, scratches it behind the ears until the foot stops, Work]
   - [Artistry, plays along more and more slowly until it falls asleep, Work]
   holds: ["danger: next fight harder"]
   rooms: [Owl hole trees, Grove of swings, "Kneeling angels' clearing"]
-  after: The hare lies flat on the stump with its ears down, sleepy and content.
+  after: The hare lies flat on the golden drum with its ears down, sleepy and content.
 - name: Angry unicorn
-  concept: A snow-white unicorn stamping its hoof, its head down and its long sharp horn pointed at the squad.
+  concept: An angry snow-white unicorn stabbing its long horn right across the path, two pierced wooden shields already stuck on it.
   kind: animal
   skills:
   - [Animal Handling, holds out an open hand and waits until it comes closer, Talk]
   - [Tailoring, combs the burrs out of its mane until it stands still, Work]
   holds: ["danger: one injury"]
   rooms: [Silver brook, Mirror pond]
-  after: It stands there calmly with its head high and its eyes half closed.
+  after: It stands there calmly with its head high and its eyes half closed, the two pierced shields lying at its feet.
 - name: Gate of marble wings
   concept: Two marble wings, twice as high as a person, standing closed across the way like a gate, with a stone bolt between them.
   kind: thing

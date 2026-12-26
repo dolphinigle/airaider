@@ -279,7 +279,7 @@
   },
   {
    "name": "Golden sun armour",
-   "concept": "A suit of golden armour on a wooden stand, shining like the sun, its empty glove raising a sword against anybody who comes near.",
+   "concept": "A suit of golden armour on a wooden stand, shining like the sun, a golden sword in its empty glove.",
    "kind": "thing",
    "skills": [
     [
@@ -356,7 +356,7 @@
   },
   {
    "name": "Wild bellows",
-   "concept": "A leather bellows as big as a cow, pumping by itself and blowing a storm of hot sparks out of its nozzle.",
+   "concept": "A leather bellows as big as a cow, pumping by itself and blowing a storm of nails and iron splinters right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -377,7 +377,7 @@
     "Forge of flying tools",
     "Frosty night side"
    ],
-   "after": "The bellows lie flat on the ground with all their air gone, and not one spark comes out."
+   "after": "The bellows lie flat on the ground with all their air gone, and not one nail flies any more."
   },
   {
    "name": "Brass watchdog",
@@ -406,7 +406,7 @@
   },
   {
    "name": "Kicking anvil",
-   "concept": "An old black anvil that has grown four short iron legs with hooves, kicking at everybody after a thousand years of hammer blows.",
+   "concept": "An old black anvil that has grown four short iron legs with hooves, kicking out at everyone who walks by.",
    "kind": "thing",
    "skills": [
     [
@@ -430,8 +430,8 @@
    "after": "It stands still with its hooves together, its top as shiny as a mirror."
   },
   {
-   "name": "Fence of sunbeams",
-   "concept": "Two tall brass posts set with round lenses, with five white-hot beams of sunlight burning between them like the bars of a gate.",
+   "name": "Wall of sunlight",
+   "concept": "Two tall brass posts set with round lenses, a solid wall of white-hot sunlight burning between them right across the way.",
    "kind": "thing",
    "skills": [
     [

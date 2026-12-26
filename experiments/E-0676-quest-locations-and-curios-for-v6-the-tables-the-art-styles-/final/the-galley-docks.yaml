@@ -139,24 +139,24 @@ curios:
   holds: [heals the squad]
   rooms: [Towers of cages, Harbour chain towers]
   after: Only empty black shells are left in the pot, over cold ashes.
-- name: Galley shields
-  concept: A wooden rail with six big round shields on it, their leather straps all torn.
-  kind: thing
+- name: Drunk slaver guards
+  concept: Three slaver guards asleep in a heap around an empty rum barrel, their swords lying on the ground.
+  kind: person
   skills:
-  - [Tailoring, "sews on new straps, so that everyone gets a shield", Work]
-  - [Melee, picks the hard ones and shows everyone how to fight behind them, Work]
+  - [Tailoring, throws a fishing net over them and sews it shut all around, Work]
+  - [Melee, kicks the swords into the water and pins a fishing net down over them, Work]
   holds: [next fight easier]
   rooms: [Galley rowing deck, Chain hills]
-  after: The rail is empty, with one torn strap hanging from it.
-- name: Creaking ship's rope
-  concept: A frayed rope as thick as an arm, stretched so tightly between two iron posts that it will snap and lash about.
+  after: They snore on under a big fishing net that is closed all around, and the swords are gone.
+- name: Wild ship's winch
+  concept: A ship's winch spinning wildly on its post, its long heavy bars sweeping right across the path.
   kind: thing
   skills:
-  - [Athletics, heaves one end off its post little by little, Work]
-  - [Survival, "knows sailors' knots, and lets one end slip loose turn by turn", Work]
+  - [Athletics, "catches one bar, holds it fast and ties it down with a rope", Work]
+  - [Survival, "throws a sailor's noose over a bar, and the rope winds itself tight", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Long galley quay, Dry dock]
-  after: The rope hangs loose and quiet between its posts.
+  after: The winch stands still, with a thick rope wound tightly around its bars.
 - name: Monkey with a bell
   concept: A little ship's monkey in a red vest, sitting on a barrel and swinging a brass alarm bell over its head.
   kind: animal
@@ -167,14 +167,14 @@ curios:
   rooms: [Towers of cages, Galley cargo hold]
   after: It sits on the barrel and claps its hands, and the bell lies on the ground.
 - name: Spiked boarding bridge
-  concept: A wooden bridge pulled up high on a post, with a long iron spike at its end and only one thin rope to hold it.
+  concept: A wooden boarding bridge on a tall post, slamming its long iron spike down onto the path again and again.
   kind: thing
   skills:
-  - [Ranged, shoots through the rope from a safe distance, Attack]
-  - [Crafting, lets it down slowly on a stronger rope, Work]
+  - [Ranged, "shoots through its rope, and it falls for the last time", Attack]
+  - [Crafting, ties it down with a strong rope while it is low, Work]
   holds: ["danger: one injury"]
   rooms: [Chain hills, Harbour chain towers, Galley rowing deck]
-  after: The bridge has come down, with its spike stuck deep in the ground.
+  after: The bridge lies still beside the path, with its spike stuck deep in the ground.
 - name: Wall of cages
   concept: Iron cages stacked two high and chained together, right across the way.
   kind: thing

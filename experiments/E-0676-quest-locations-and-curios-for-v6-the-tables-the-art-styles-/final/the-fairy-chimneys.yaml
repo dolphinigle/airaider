@@ -74,7 +74,7 @@ curios:
   rooms: [Painted pigeon cliff, Apricot roofs]
   after: The little window is open, and the shelves behind it are bare.
 - name: Box in a chimney
-  concept: A little stone house as high as a person with a small box stuck in its chimney, smoke puffing out of its windows instead.
+  concept: A little stone house as high as a person, a small iron treasure box jammed in its chimney, smoke puffing out of its windows instead.
   kind: thing
   skills:
   - [Athletics, climbs onto the roof and pulls the box out, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: [Little rock vineyard, Street of rock houses]
   after: All ten trays in the rack are empty.
 - name: Stamping boots
-  concept: A pair of tall red boots with golden buckles and nobody in them, stamping angrily up and down on a wooden box.
+  concept: A pair of tall red boots covered with rubies and golden buckles, dancing on a wooden box with nobody in them.
   kind: thing
   skills:
   - [Artistry, plays a slower and slower tune until they stand still, Work]
@@ -130,7 +130,7 @@ curios:
   after: Only the wooden box is left, full of dents from the heels.
   classic: boots
 - name: Fairy in a bottle
-  concept: A tiny grown woman with golden wings, no bigger than a cat, sitting with folded arms in a tall corked bottle.
+  concept: A tiny grown woman with golden wings in a tall corked bottle, warm healing light shining from her hands, smiling and knocking on the glass.
   kind: person
   skills:
   - [Negotiation, lets her out for her promise to heal everyone, Talk]
@@ -139,17 +139,17 @@ curios:
   rooms: [Ladder chimney, Round door tunnels]
   after: She sits smiling on the neck of the open bottle, and golden sparks float around her.
   classic: fairy in a bottle
-- name: Barrel of iron nails
-  concept: An open barrel full to the edge with long iron shoe nails, a hammer lying on top.
-  kind: thing
+- name: Troll in a chimney
+  concept: A huge troll guard in armour, roaring with rage, his head stuck fast in the window of a pointed rock, his spiked club dropped.
+  kind: person
   skills:
-  - [Smithing, "drives them into everyone's clubs and shields as spikes, for iron burns fairies", Work]
-  - [Ranged, "tips everyone's arrows and darts with them, for iron burns fairies", Work]
+  - [Smithing, chains his wrists together behind his back, Work]
+  - [Ranged, shoots a sleeping dart into his fat behind and chains his wrists, Attack]
   holds: [next fight easier]
-  rooms: ["Shoemakers' cave", Round door tunnels]
-  after: The barrel is empty, and the hammer lies on the ground beside it.
+  rooms: [White rock waves, Round door tunnels, Street of rock houses]
+  after: He hangs limply in the rock window, still stuck, his wrists chained behind his back, and his club is gone.
 - name: Rolling stone door
-  concept: A round stone door like a millstone, taller than a person, rolling back and forth by itself and crushing everything in its way.
+  concept: A round stone door like a millstone, taller than a person, rolling to and fro by itself right across the path and crushing everything.
   kind: thing
   skills:
   - [Crafting, pushes a thick wooden wedge under it at the right moment, Work]
@@ -158,7 +158,7 @@ curios:
   rooms: [Street of rock houses, Painted pigeon cliff]
   after: The stone door stands still, with a thick wooden wedge stuck under its edge.
 - name: Pied piper
-  concept: A thin man in a coat that is half red and half yellow, playing a long pipe, with thirty rats sitting around his feet.
+  concept: A thin man in a coat half red, half yellow, playing a long pipe, an army of rats with tiny spears marching up around him.
   kind: person
   skills:
   - [Artistry, "plays a better tune, and all the rats follow it away", Work]
@@ -168,7 +168,7 @@ curios:
   after: He bows with his pipe under his arm, and there is not one rat left.
   classic: pied piper
 - name: Redcap with a sickle
-  concept: An ugly old man no higher than a person's waist, in iron boots and a blood-red cap, sharpening a big sickle on a stone.
+  concept: An ugly old man no higher than a person's waist, in a blood-red cap, slashing a big sickle across the path at everyone's legs.
   kind: person
   skills:
   - [Spirit, "says a holy prayer, which no redcap can bear to hear", Attack]

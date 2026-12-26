@@ -179,12 +179,12 @@
   },
   {
    "name": "Spellbound stone carver",
-   "concept": "A strong dragonkin man with blank purple eyes, hammering on and on at a stone block that he has worn down to a stump.",
+   "concept": "A tired dragonkin man, his hands bound to a hammer by glowing purple threads, hammering at a stone stump and begging the squad for help.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "scratches a silly face into the stump, and he laughs himself awake",
+     "scratches a silly face into the stump, and he laughs himself free",
      "Work"
     ],
     [
@@ -194,7 +194,7 @@
     ],
     [
      "Spirit",
-     "clears his mind with a holy light",
+     "burns the purple threads away with a holy light",
      "Attack"
     ]
    ],
@@ -209,7 +209,7 @@
   },
   {
    "name": "Jailer lifting iron balls",
-   "concept": "A bald, strong man in black leather, lifting two of the thralls' iron balls like weights and counting loudly.",
+   "concept": "A bald, grinning jailer in black leather, cracking a whip with one hand and lifting a thrall's iron ball like a weight with the other.",
    "kind": "person",
    "skills": [
     [
@@ -334,18 +334,18 @@
    "after": "Only green rinds float in the stone trough."
   },
   {
-   "name": "Basket of ear plugs",
-   "concept": "A big basket full of ear plugs of wool and wax, which the stonecutters wear against the noise of the hammers.",
-   "kind": "thing",
+   "name": "Guard in wet plaster",
+   "concept": "A cursing guard in armour, fallen into a sculptor's tub of plaster, already stiff and white up to his chest, his spear out of reach.",
+   "kind": "person",
    "skills": [
     [
-     "Lore",
-     "knows that enchanters rule by their voices, and gives everyone a pair",
+     "Artistry",
+     "covers the rest of him in plaster and smooths him into a fine statue",
      "Work"
     ],
     [
      "Alchemy",
-     "warms the wax, so that the plugs fit every ear and no spell gets in",
+     "stirs in a powder and pours it over him, and it sets at once",
      "Work"
     ]
    ],
@@ -357,21 +357,21 @@
     "Cliff scaffolds",
     "Overseers' terrace"
    ],
-   "after": "The basket is empty."
+   "after": "He stands in the tub as a hard white plaster statue, and only his cross eyes still move."
   },
   {
    "name": "Stone block on crane",
-   "concept": "A wooden crane with a huge stone block hanging high on it, its rope worn down to a few threads.",
+   "concept": "A wooden crane beside the path, its huge stone block swinging right across the way on a long rope and knocking down everyone who passes.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "mends the rope with a thick needle and lets the block down",
+     "catches the block in a big sling of sailcloth and lets it down",
      "Work"
     ],
     [
      "Athletics",
-     "takes the weight on a second rope and lets the block down",
+     "hangs on to the rope until it stops, and lets the block down",
      "Work"
     ]
    ],
@@ -386,7 +386,7 @@
   },
   {
    "name": "Baboon with a hammer",
-   "concept": "A big grey baboon on a stone block, baring its long teeth and beating a stolen stonecutter's hammer on everything near it.",
+   "concept": "A big grey baboon on the path, baring its long teeth and swinging a stonecutter's hammer at everyone who passes.",
    "kind": "animal",
    "skills": [
     [
@@ -408,7 +408,7 @@
     "Field of failed noses",
     "Rock cistern"
    ],
-   "after": "It sits on the block with its empty hands in its lap, and the hammer lies on the ground."
+   "after": "It sits there with its empty hands in its lap, and the hammer lies on the ground."
   },
   {
    "name": "Vain architect",

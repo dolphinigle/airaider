@@ -73,7 +73,7 @@ curios:
   rooms: [Patched wall breach, Ragged wall walk]
   after: The sandbags lie torn and flat around a small heap of sand, without a single coin.
 - name: Box under a portcullis
-  concept: An iron portcullis between two stone posts, its spikes standing on a small dented iron box that keeps it from closing.
+  concept: An iron portcullis between two stone posts, its spikes resting on a small treasure box with a big lock, which keeps it from closing.
   kind: thing
   skills:
   - [Athletics, lifts the portcullis with both arms and kicks the box out, Work]
@@ -136,18 +136,18 @@ curios:
   holds: [heals the squad]
   rooms: [Bedroom in the stables, Patched wall breach]
   after: The coals are grey and cold, and the blankets lie used and crumpled on the bench.
-- name: Orcs' war drum
-  concept: A drum as high as a person on two wheels, with a cowhide skin and a red fist painted on it.
-  kind: thing
+- name: Sleeping war drummer
+  concept: An orc drummer fast asleep against his war drum, which is as high as a person, with a red fist painted on its skin.
+  kind: person
   skills:
-  - [Roguery, "quietly slits the skin, so that no drum calls the orcs together", Work]
-  - [Ranged, "shoots through the skin, so that no drum calls the orcs together", Attack]
+  - [Roguery, quietly slits the skin and tips the drum over his head, Work]
+  - [Ranged, "shoots the wedge away, and the drum tips over right onto him", Attack]
   holds: [next fight easier]
   rooms: [Tent-filled courtyard, Smashed gatehouse]
-  after: The skin of the drum is torn from edge to edge and hangs down in rags.
+  after: The orc is stuck in his own drum down to his knees, his surprised face looking out through the torn skin.
   classic: war drum
 - name: Stove full of boots
-  concept: An iron stove stuffed with burning old boots, pouring out thick black smoke that nobody can breathe.
+  concept: An iron stove stuffed with burning old boots, blowing a thick stream of black smoke and sparks right across the path.
   kind: thing
   skills:
   - [Magic, puts it out with a gush of cold water, Attack]
@@ -165,7 +165,7 @@ curios:
   rooms: [Ragged wall walk, Smashed gatehouse]
   after: He sits on the box and yawns, his hat pulled down and both flags rolled up beside him.
 - name: Head-butting orc
-  concept: A huge orc man in a dented iron helmet, bent forward and scraping his foot like a bull.
+  concept: A huge orc man in a dented iron helmet, charging along the path with his head down like a bull, splintered chairs flying around him.
   kind: person
   skills:
   - [Melee, meets his charge with a shield and knocks him down, Attack]

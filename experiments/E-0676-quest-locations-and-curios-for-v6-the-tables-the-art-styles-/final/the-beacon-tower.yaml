@@ -84,14 +84,14 @@ curios:
   after: She sits on the stool awake and grumpy, stuck in her closed cloak like a sack, only her head and her roped hands looking out.
   classic: sleeping guard
 - name: Ancestor who loves stories
-  concept: A see-through old warrior of blue light, sitting on an open chest of gold with one hand held to his ear.
+  concept: An open chest overflowing with gold coins, a see-through old warrior of blue light sitting on its edge with one hand held to his ear.
   kind: person
   skills:
   - [Artistry, sings him the ballad of a great battle, Work]
   - [Leadership, tells him how bravely the squad has fought today, Talk]
   holds: [gold]
   rooms: [Room of old helmets, "Guards' round room"]
-  after: He sits on the empty chest, laughing and wiping a tear from his eye.
+  after: He sits on the edge of the empty chest, laughing and wiping a tear from his eye.
 - name: Box in the ashes
   concept: A big heap of pale ashes with blue embers still glowing in it, the corner of a small iron box sticking out.
   kind: thing
@@ -101,12 +101,12 @@ curios:
   holds: [loot box]
   rooms: [Sooty loft, Grassy earth walls]
   after: The heap of ashes is grey and cold, with an empty hollow in its side.
-- name: Blue iron fire basket
-  concept: An old iron fire basket on three legs, as high as a person, its bars turned shining blue by years of spirit fire.
+- name: Crystal fire basket
+  concept: An old fire basket on three legs, its bars turned to clear, glittering crystal, with little blue flames frozen inside them.
   kind: thing
   skills:
-  - [Smithing, cuts the blue bars out one by one, Work]
-  - [Melee, knocks the blue bars out with heavy blows, Attack]
+  - [Smithing, cuts the crystal bars out one by one, Work]
+  - [Melee, knocks the crystal bars out with heavy blows, Attack]
   holds: [material]
   rooms: [Sooty loft, Bare beacon hill]
   after: Only the three black legs and the bottom ring of the basket are left.
@@ -120,7 +120,7 @@ curios:
   rooms: ["Guards' round room", Winding wall stairs]
   after: The stool stands there with the two bare needles and one short thread of wool.
 - name: Golden candle snuffer
-  concept: A golden candle snuffer as long as a spear, held on a stand by two iron hooks, made to put out the eternal flame.
+  concept: A candle snuffer of pure gold, as long as a spear and set with blue jewels, held on a stand by two iron hooks.
   kind: thing
   skills:
   - [Smithing, files through the two iron hooks, Work]
@@ -139,17 +139,17 @@ curios:
   after: The flame has gone down to a tiny blue spark in the middle of the bowl.
   classic: eternal flame
 - name: Signal fire
-  concept: A tall stack of dry logs and straw on a stone base, not yet lit, which calls the nearest soldiers to help.
+  concept: A tall stack of dry logs with a small red flame at its foot, two big ghostly blue wolves shrinking back from it in fear.
   kind: thing
   skills:
-  - [Ranged, shoots a burning arrow into the straw, Attack]
-  - [Survival, strikes sparks into the straw with flint and steel, Work]
+  - [Ranged, shoots a burning arrow into the top of the stack, Attack]
+  - [Survival, feeds the small flame with straw until the whole stack burns, Work]
   holds: [next fight easier]
   rooms: [Bare beacon hill, Grassy earth walls]
-  after: The whole stack burns high and bright, with thick white smoke rising from it.
+  after: The whole stack burns high and bright, and the two blue wolves beside it have shrunk to the size of mice.
   classic: signal fire
 - name: Burning moths
-  concept: An iron lantern on a post, with a swarm of big moths whirling around it, blue flames on their wings.
+  concept: An iron lantern on a post, a thick swarm of moths with blue burning wings pouring out of it right across the path.
   kind: thing
   skills:
   - [Nature, "lets a cool damp wind blow, which puts out lantern and wings", Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Low tower door, Firewood hoist]
   after: The flame is small and low in its basket, its eyes and mouth closed.
 - name: Blue fire hound
-  concept: A big hound made of blue flames, its teeth bared and its front legs low, ready to leap.
+  concept: A big hound made of blue flames on the path, snapping with burning teeth at whoever comes along.
   kind: animal
   skills:
   - [Animal Handling, "tells it to sit, and throws it a thick piece of firewood to chew", Work]

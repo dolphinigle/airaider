@@ -205,7 +205,7 @@
   },
   {
    "name": "False sea monster show",
-   "concept": "A dragonkin woman in a striped jacket beside a big barrel, waving two stuffed cloth tentacles out of it on sticks and collecting coins.",
+   "concept": "A sly dragonkin woman beside a big barrel, waving a stuffed sea monster's arm with one hand and hiding stolen purses with the other.",
    "kind": "person",
    "skills": [
     [
@@ -231,7 +231,7 @@
   },
   {
    "name": "Giant crab's shell",
-   "concept": "The empty orange shell of a giant crab on four posts, used as the roof of a small stall, as hard as iron.",
+   "concept": "The empty shell of a giant crab, gleaming like polished red gold, set on four posts as the roof of a small stall.",
    "kind": "thing",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "She stands behind the empty pan with her hands on her hips, looking very pleased."
   },
   {
-   "name": "Mooring post",
-   "concept": "A thick wooden post with a dozen tight ropes around it, which hold the enemy's boats to the town.",
+   "name": "Boat of sleeping sailors",
+   "concept": "Four enemy sailors with cutlasses snoring in a small boat, which is tied to a thick mooring post by one thin rope.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "chops through all the ropes, and half the enemies drift out to sea",
+     "chops through the rope, and the boat drifts far out to sea with all four",
      "Attack"
     ],
     [
      "Survival",
-     "undoes the sailors' knots, and half the enemies drift out to sea",
+     "undoes the sailors' knot, and the boat drifts far out to sea with all four",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Floating town gate",
     "Rope makers' boat"
    ],
-   "after": "The post stands there bare, with a few loose ends of rope at its foot."
+   "after": "The post stands there alone, with a loose end of rope at its foot, and the boat with the sailors is gone."
   },
   {
    "name": "Pufferfish soup",
-   "concept": "A free pot of green soup on a small stove, with a stack of bowls and the round head of a poisonous pufferfish looking out.",
+   "concept": "A pot of pufferfish soup boiling over on a small stove, hot green poison steam blowing out of it right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Giant thrashing tuna",
-   "concept": "A live tuna, longer than a person, on a fish seller's table, lashing out in all directions with its heavy tail.",
+   "concept": "A live tuna, longer than a person, on a fish seller's low table, slapping its heavy tail across the path at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

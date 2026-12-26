@@ -140,15 +140,15 @@ curios:
   rooms: [Massage room, Cold pool]
   after: "The towel is crumpled, the oil bottles are empty, and the stones lie in a cold heap."
   classic: massage bench
-- name: Barrel of soft soap
-  concept: "An open barrel full of slippery yellow soft soap, with bubbles on top and three buckets beside it."
+- name: Nymph with golden water
+  concept: A marble water nymph pouring shining golden water from her jug over a sword at her feet, whose blade glows like the sun.
   kind: thing
   skills:
-  - [Roguery, spreads the soap where the guards will come running, Work]
-  - [Cooking, "melts it on the fire into slippery soup, to tip under the guards' feet", Work]
+  - [Spirit, "asks for her blessing and holds everyone's weapons under the golden water", Work]
+  - [Cooking, "catches the water in a kettle and pours it over everyone's weapons, down to the last drop", Work]
   holds: [next fight easier]
   rooms: [Towel laundry, Boiler cellar]
-  after: "The barrel and the buckets are empty, with only a few bubbles left."
+  after: The jug of the marble nymph is empty, and the golden glow is gone.
 - name: Basket of cracking stones
   concept: An iron basket of red-hot bath stones, cracking and shooting sharp hot splinters to all sides.
   kind: thing
@@ -158,8 +158,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Towel laundry, Steam room]
   after: The stones lie in the basket, grey, cold and quiet.
-- name: Grabbing towels
-  concept: "A wooden towel stand whose white towels reach out like arms, moved by thin purple threads of light."
+- name: Whipping towels
+  concept: A wooden towel stand whose wet towels, alive with purple threads of light, whip out right across the way at everyone who passes.
   kind: thing
   skills:
   - [Tailoring, snips the threads of light with scissors, Work]

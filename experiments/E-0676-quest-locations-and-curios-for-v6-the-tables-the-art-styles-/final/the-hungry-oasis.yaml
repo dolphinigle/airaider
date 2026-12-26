@@ -92,7 +92,7 @@ curios:
   after: The plant lies on its side, and he stands in front of it, dripping wet and grinning.
   classic: person in a pit or well
 - name: Sunbathing plant keeper
-  concept: A dragonkin man dozing on his back in warm sand, slices of cucumber on his eyes and a long feeding fork beside him.
+  concept: A dragonkin man dozing in warm sand between robbed travellers' bags, stolen necklaces around his neck and slices of cucumber on his eyes.
   kind: person
   skills:
   - [Roguery, creeps up and covers him with sand up to his neck, Walk]
@@ -101,8 +101,8 @@ curios:
   rooms: [Dune of lost bags, Blue oasis pool]
   after: Only his angry head sticks out of a firm heap of sand, one slice of cucumber still on his forehead.
   classic: buried in sand to the neck
-- name: Dead flytrap
-  concept: A dried-up giant flytrap on a brown stalk, its dead mouth full of long teeth like ivory.
+- name: Flytrap with diamond teeth
+  concept: A dead, dried-up flytrap on a brown stalk, its open mouth full of long teeth that sparkle like diamonds.
   kind: thing
   skills:
   - [Smithing, pulls the teeth out with big pincers, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: [Eaten caravan, Old caravan inn]
   after: The wooden frame is empty, with only the thin vine curled around it.
 - name: Flytrap with a sword
-  concept: A sleeping flytrap on a thick neck, the golden handle of a sword sticking out between its teeth.
+  concept: A sleeping flytrap on a thick neck, a golden sword handle set with big rubies sticking out between its teeth.
   kind: thing
   skills:
   - [Nature, tickles its throat with a stalk of grass until its mouth opens, Work]
@@ -138,17 +138,17 @@ curios:
   rooms: [Old caravan inn, Eaten caravan]
   after: The saddlebags hang open and empty.
   classic: healing potions
-- name: Giant watering can
-  concept: A copper watering can as high as a person, with a very long spout, from which the keepers water the plants.
+- name: Overfed flytrap
+  concept: A huge walking flytrap slumped on the ground, much too full to move, the shape of a whole wagon wheel in its belly.
   kind: thing
   skills:
-  - [Cooking, "stirs a whole sack of salt into the water, and the plants ahead go limp", Work]
-  - [Alchemy, "mixes a weed killer into the water, and the plants ahead go limp", Work]
+  - [Cooking, "feeds it one last fat ham, and it falls asleep", Work]
+  - [Alchemy, drips a sleeping potion onto its tongue, Work]
   holds: [next fight easier]
   rooms: ["Plant keepers' huts", Blue oasis pool]
-  after: The can lies on its side, empty, with a last drop at its spout.
+  after: It lies flat on its back and snores, its mouth tied shut with a rope.
 - name: Spitting cobra plant
-  concept: A green plant taller than a person, with a hood like a cobra, acid dripping from its lips, about to spit.
+  concept: A green plant taller than a person, with a hood like a cobra, spitting a stream of steaming acid right across the path.
   kind: thing
   skills:
   - [Tailoring, "pulls its hood shut with a strong cord, like a bag", Work]
@@ -157,7 +157,7 @@ curios:
   rooms: [Sticky dew field, Inside a closed leaf, Jug plant grove]
   after: Its hood is tied shut with a thick cord, and nothing drips from it any more.
 - name: Feeding bell
-  concept: A big brass bell on a post, a thin green vine curled around its rope, ready to ring the plants to dinner.
+  concept: A big brass dinner bell swinging on a post, a thin green vine pulling at its rope, three hungry flytraps lifting their heads below it.
   kind: thing
   skills:
   - [Smithing, takes the clapper out of the bell, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: ["Plant keepers' huts", Old caravan inn]
   after: The clapper is gone from the bell, and the vine pulls at the rope in vain.
 - name: Cactus who wants hugs
-  concept: A round cactus with a friendly face, its two thorny arms spread wide for a hug.
+  concept: A round cactus with a friendly face on the path, grabbing everyone who passes and squeezing them in its two thorny arms.
   kind: person
   skills:
   - [Negotiation, talks it into hugging a cushion instead, Talk]

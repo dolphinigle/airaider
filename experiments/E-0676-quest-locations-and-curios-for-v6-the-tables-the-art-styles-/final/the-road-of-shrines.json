@@ -229,7 +229,7 @@
   },
   {
    "name": "Saint with a blue flower",
-   "concept": "A weathered stone saint with a glowing blue flower growing out of its open hands.",
+   "concept": "A weathered stone saint, out of whose open hands grows a rare blue flower with petals that glitter like sapphires.",
    "kind": "thing",
    "skills": [
     [
@@ -304,12 +304,12 @@
   },
   {
    "name": "Wandering monk",
-   "concept": "A cheerful monk with a big bag of medicine, resting on a milestone and rubbing his sore feet.",
+   "concept": "A cheerful monk on a milestone, stirring a steaming pot of healing soup, clean bandages and medicine bottles laid out all around him.",
    "kind": "person",
    "skills": [
     [
      "Cooking",
-     "makes him a hot soup, and he gladly treats everyone's wounds",
+     "puts the last herbs into his soup, and he gladly treats everyone",
      "Work"
     ],
     [
@@ -325,22 +325,22 @@
     "Pilgrims' hut",
     "Chapel bridge"
    ],
-   "after": "He sits on the milestone, waving and content, his medicine bag empty beside him.",
+   "after": "He sits on the milestone, waving and content, the pot and all the bottles empty beside him.",
    "classic": "wandering monk"
   },
   {
-   "name": "Signpost with many arms",
-   "concept": "A crooked wooden signpost with eight arms pointing in all directions.",
-   "kind": "thing",
+   "name": "Knight in a bell",
+   "concept": "An inquisitors' knight in white armour, a big bronze bell stuck over his head and arms, stumbling about blindly, his sword lost on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Roguery",
-     "turns the arms, so that half of the inquisitors march the wrong way",
+     "trips him up with a rope and ties his legs",
      "Work"
     ],
     [
      "Survival",
-     "works out which way the inquisitors will come, and turns the arms to mislead them",
+     "throws a rope snare around his legs and pulls it tight",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Chapel bridge",
     "Slope of little bells"
    ],
-   "after": "All eight arms of the signpost point the same way."
+   "after": "He lies on his back in the bell with his legs tied together, only his iron boots sticking out."
   },
   {
    "name": "Overheated candle shrine",
-   "concept": "An iron shrine like a little house, glowing red from the thousand candles in it, flames and hot wax bursting out of its windows.",
+   "concept": "An iron shrine like a little house, glowing red from its thousand candles, flames and hot wax shooting out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,17 +381,17 @@
   },
   {
    "name": "Guard with a giant horn",
-   "concept": "A mountain guard sitting with puffed cheeks behind a wooden horn as long as a cart, a bowl of dumplings beside him.",
+   "concept": "A mountain guard with puffed red cheeks, his lips already on a wooden alarm horn as long as a cart.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "sneaks up and stuffs a dumpling into the horn",
+     "sneaks up and stuffs a thick woollen sock into the horn",
      "Walk"
     ],
     [
      "Intimidation",
-     "roars at him to stuff the horn with his own dumpling",
+     "roars at him to stuff the horn with his own sock",
      "Angry"
     ]
    ],
@@ -402,11 +402,11 @@
     "Chapel bridge",
     "Penitents' stairs"
    ],
-   "after": "He sits there and shrugs, with a big dumpling stuck in the end of his horn."
+   "after": "He sits there and shrugs, with a thick woollen sock stuck in the end of his horn."
   },
   {
    "name": "Giant raven",
-   "concept": "A black raven as big as a person, perched on a broken iron cage with its sharp beak wide open.",
+   "concept": "A black raven as big as a person on a broken iron cage, hacking with its long sharp beak right across the path.",
    "kind": "animal",
    "skills": [
     [

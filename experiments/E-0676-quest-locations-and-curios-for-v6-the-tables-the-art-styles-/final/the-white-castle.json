@@ -180,7 +180,7 @@
   },
   {
    "name": "Princess with straw knight",
-   "concept": "A princess in a blue ball gown and a knight's helmet, beating a straw knight with a fire poker.",
+   "concept": "A princess in a blue ball gown and a knight's helmet, holding out her broken fire poker and begging the squad for a real sword.",
    "kind": "person",
    "skills": [
     [
@@ -202,7 +202,7 @@
     "Castle battlements",
     "Guards' ready room"
    ],
-   "after": "She laughs with a real sword raised high, and the straw knight has lost its head.",
+   "after": "She laughs with a real sword raised high, and the broken fire poker lies at her feet.",
    "classic": "princess who wants to fight"
   },
   {
@@ -233,7 +233,7 @@
   },
   {
    "name": "Velvet rose tree",
-   "concept": "A little rose tree in a white pot, all its big blue roses made of soft, living velvet.",
+   "concept": "A little rose tree in a white pot, all its big blue roses made of living velvet, glowing softly and shedding golden dust.",
    "kind": "thing",
    "skills": [
     [
@@ -257,18 +257,18 @@
    "after": "The little tree has only its green leaves left."
   },
   {
-   "name": "Rack of feathered hats",
-   "concept": "A tall rack with a dozen courtiers' velvet hats, each with a longer feather than the one below.",
+   "name": "Rack of fine cloaks",
+   "concept": "A tall rack hung full of courtiers' costly cloaks of fur, silk and velvet with golden buttons, a feathered hat on top.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "packs each hat in soft paper, so that no feather bends",
+     "packs each cloak in soft paper, so that nothing creases",
      "Work"
     ],
     [
      "Artistry",
-     "knows the fashion and picks out the finest hats",
+     "knows the fashion and picks out the finest cloaks",
      "Work"
     ]
    ],
@@ -283,7 +283,7 @@
   },
   {
    "name": "Duchess under necklaces",
-   "concept": "A duchess on a chair, bent nearly double under the weight of twenty thick gold and pearl necklaces.",
+   "concept": "A duchess on a chair, bent nearly double under twenty thick gold and pearl necklaces, holding out a glittering handful to be rid of them.",
    "kind": "person",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "The tub is empty, with a few wet petals stuck to its edge."
   },
   {
-   "name": "Rack of guards' helmets",
-   "concept": "A wooden rack with six shiny guards' helmets, all their visors open.",
+   "name": "Guards' strength potion",
+   "concept": "A big pot of glowing red potion on a stove, a bulging strong arm painted on it, the guards' mugs hanging all around.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "bends the hinges, so that the visors fall shut and stay shut",
+     "heats the stove white-hot until the potion is burnt black",
      "Work"
     ],
     [
      "Cooking",
-     "brushes the visors with hot toffee, so that they stick shut",
+     "boils it down until nothing but black crust is left",
      "Work"
     ]
    ],
@@ -352,13 +352,14 @@
    ],
    "rooms": [
     "Guards' ready room",
-    "Castle battlements"
+    "Royal kitchen",
+    "Court mages' study"
    ],
-   "after": "All six visors are shut tight."
+   "after": "The pot is dry and full of black crust, its glow is gone, and the mugs hang there empty."
   },
   {
-   "name": "Leaning king",
-   "concept": "A huge stone statue of the King, cracked at both ankles and leaning far forward, about to fall.",
+   "name": "Crumbling stone king",
+   "concept": "A huge cracked stone statue of the King leaning over the path, big blocks breaking off it and crashing down right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +380,7 @@
     "White courtyard",
     "Castle moat"
    ],
-   "after": "Two strong beams under his chest hold him up."
+   "after": "Two strong beams under his chest hold him up, and nothing falls any more."
   },
   {
    "name": "Royal herald",
@@ -409,12 +410,12 @@
   },
   {
    "name": "Poisoned rose",
-   "concept": "One tall dark red rose in a silver pot, green poison dripping from its long thorns.",
+   "concept": "A dark red rose as high as a person in a silver pot, whipping its poisoned, thorny stem right over the path.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "knows the poison and takes the thorns off with tweezers",
+     "knows the poison, holds the stem fast and takes the thorns off",
      "Work"
     ],
     [
@@ -431,7 +432,7 @@
     "Court mages' study",
     "Castle battlements"
    ],
-   "after": "The rose stands there with a smooth green stem, without a single thorn."
+   "after": "The rose stands there quietly with a smooth green stem, without a single thorn."
   },
   {
    "name": "Stuck round table",

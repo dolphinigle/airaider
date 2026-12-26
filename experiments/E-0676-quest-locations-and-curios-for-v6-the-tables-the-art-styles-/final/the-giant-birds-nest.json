@@ -178,7 +178,7 @@
   },
   {
    "name": "Explorer with a map",
-   "concept": "A man in a thick climbing coat, sitting on his rucksack and frowning at a map that he holds upside down.",
+   "concept": "A man in a thick climbing coat, sitting on his rucksack with a map upside down and looking to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -329,19 +329,19 @@
    "after": "The heap is pressed flat, with a hollow in it for every sleeper."
   },
   {
-   "name": "Broken sky crossbow",
-   "concept": "An old crossbow as big as a cart, on a wooden stand and pointing up at the sky, its thick string snapped.",
-   "kind": "thing",
+   "name": "Giant bird in ropes",
+   "concept": "A giant bird hopelessly tangled up in climbers' ropes and a red tent, only its angry head and one wing sticking out.",
+   "kind": "animal",
    "skills": [
     [
      "Crafting",
-     "puts on a new string and lays a bolt on it",
+     "pulls every rope tight and knots them together",
      "Work"
     ],
     [
      "Ranged",
-     "strings it, loads it and sets its sights on the sky",
-     "Work"
+     "shoots one more rope around its beak and legs",
+     "Attack"
     ]
    ],
    "holds": [
@@ -351,11 +351,11 @@
     "Climbers' camp",
     "Feather snowfield"
    ],
-   "after": "A thick new string is drawn tight, and a long bolt lies ready, pointing at the sky."
+   "after": "It lies there tied up like a parcel, even its beak, with only its eyes still rolling."
   },
   {
    "name": "Lightning bird",
-   "concept": "A dark blue bird as big as a horse, sitting with all its feathers on end and lightning crackling over them.",
+   "concept": "A dark blue bird as big as a horse, all its feathers on end, lightning shooting out of them right across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Giant bird's flea",
-   "concept": "A brown flea as big as a dog, fallen out of the giant bird's feathers, its sharp trunk out and its legs bent to jump.",
+   "concept": "A brown flea as big as a dog on the path, jumping at everyone who passes and stabbing with its sharp trunk.",
    "kind": "animal",
    "skills": [
     [

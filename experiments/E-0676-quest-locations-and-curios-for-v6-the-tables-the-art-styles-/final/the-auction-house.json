@@ -180,7 +180,7 @@
   },
   {
    "name": "Man holding up a vase",
-   "concept": "A big orc man with shaking arms, holding a huge porcelain vase above his head, because nobody told him where to put it.",
+   "concept": "A big orc man with shaking arms and a pleading look, holding a huge porcelain vase above his head and about to drop it.",
    "kind": "person",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Necklace among bells",
-   "concept": "A black velvet bust wearing a diamond necklace, with dozens of red threads and tiny bells stretched around it on four posts.",
+   "concept": "A sparkling diamond necklace on a black velvet bust, with red threads and tiny bells stretched around it on four posts.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The trolley is empty except for a few used cups and a crumpled pillow."
   },
   {
-   "name": "Wishing monkey's paw",
-   "concept": "A dried monkey's paw in a small golden birdcage on a stand, tapping impatiently with three fingers, one for each wish.",
-   "kind": "thing",
+   "name": "Guard with monkey's paw",
+   "concept": "An armed guard stuck fast on legs of solid gold, the work of a bad wish, furiously shaking a dried monkey's paw in his fist.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "wishes in very careful words that the guards' feet fall asleep",
-     "Work"
+     "words his next wish so carefully that he only wishes to sleep",
+     "Talk"
     ],
     [
      "Spirit",
-     "breaks the curse in it with a holy light, and wishes the guards sleepy",
+     "takes the strength out of the cursed paw with a holy light, and he nods off",
      "Attack"
     ]
    ],
@@ -351,12 +351,12 @@
     "Vault with nine locks",
     "Guests' weapon cloakroom"
    ],
-   "after": "The paw lies in its cage as a closed fist and does not move any more.",
+   "after": "He sleeps standing up on his golden legs, his sword and the closed monkey's paw on the ground.",
    "classic": "monkey's paw"
   },
   {
    "name": "Cracked cursed urn",
-   "concept": "A tall black urn with a long crack down its side, purple lightning and smoke shooting out of it.",
+   "concept": "A tall black urn with a crack down its side, howling purple ghosts with sharp teeth streaming out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -377,7 +377,7 @@
     "Picture menders' workshop",
     "Packing cellar"
    ],
-   "after": "The urn stands there quietly, and a thin line of gold runs where the crack was."
+   "after": "The urn stands there quietly, a thin line of gold where the crack was, and not one ghost is left."
   },
   {
    "name": "Usher with a guest list",
@@ -406,7 +406,7 @@
   },
   {
    "name": "Crate with claws",
-   "concept": "A big wooden crate with two holes in its front, two thick, striped, furry arms with long claws reaching out and grabbing.",
+   "concept": "A big wooden crate with two holes in its front, two long, striped, furry arms slashing out of them right across the path.",
    "kind": "animal",
    "skills": [
     [

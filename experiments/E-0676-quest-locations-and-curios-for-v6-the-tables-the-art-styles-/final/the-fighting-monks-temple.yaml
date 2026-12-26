@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Old fist champion
-  concept: A strong old woman with a silver braid and bandaged fists, sitting on a stool with her champion's belt and nobody left to teach.
+  concept: A strong old woman with a silver braid, bandaged fists and a champion's belt, sitting on a stool and waving hopefully to the squad.
   kind: person
   skills:
   - [Athletics, passes her test and stands on one hand until she nods, Work]
@@ -138,18 +138,18 @@ curios:
   holds: [heals the squad]
   rooms: [Iron hand room, "Monks' waterfall"]
   after: The pot is scraped clean, with a red wooden spoon standing in it.
-- name: Training dummy
-  concept: A wooden dummy on a post, with six short arms and red marks on all the spots where a blow hurts most.
+- name: Dummy that hits back
+  concept: A wooden training dummy with six whirling arms, beating up two palace guards who are already seeing stars.
   kind: thing
   skills:
-  - [Melee, "shows everyone the monks' best blows on it", Attack]
-  - [Lore, "explains the red marks, and everyone practises the monks' secret blows", Work]
+  - [Melee, "gives it one hard blow, and its arms whirl twice as fast", Attack]
+  - [Lore, "knows the monks' old trick and pulls the peg that makes it twice as fast", Work]
   holds: [next fight easier]
   rooms: [Room of painted fighters, Wall of fist holes, Field of posts]
-  after: All six arms have been knocked off and lie around the foot of the dummy.
+  after: The dummy stands still, and the two guards lie at its foot in a heap, fast asleep, with their spears broken.
   classic: training dummy
 - name: Shouting monk
-  concept: A huge bare-chested monk sitting with crossed legs, his shout so powerful that the big jar beside him cracks.
+  concept: A huge bare-chested monk sitting on the path, whose thundering shout hurls dust and stones at the squad and cracks the big jar beside him.
   kind: person
   skills:
   - [Cooking, stops his mouth with a big hot dumpling, Work]
@@ -158,7 +158,7 @@ curios:
   rooms: [Field of posts, "Monks' waterfall", Wall of fist holes]
   after: He sits there in silence beside the cracked jar, chewing happily with full cheeks.
 - name: Sleeping gong monk
-  concept: A thin monk asleep on one leg beside a bronze alarm gong on a stand, the stick already lifted in his hand.
+  concept: A thin monk asleep on one leg beside a bronze alarm gong, tipping over, his lifted stick only a finger away from it.
   kind: person
   skills:
   - [Roguery, creeps up and swaps the stick for a white radish, Walk]
@@ -168,7 +168,7 @@ curios:
   after: He is still asleep on one leg beside the gong, a white radish lifted in his hand.
   classic: alarm gong
 - name: Monkey with a staff
-  concept: A big golden monkey in a red waistcoat, squatting on a wooden post and whirling a long staff around its head.
+  concept: A big golden monkey in a red waistcoat, squatting on a post and hitting everyone who passes on the head with a long whirling staff.
   kind: animal
   skills:
   - [Animal Handling, "gives it a trainer's sign, and it throws the staff away", Work]

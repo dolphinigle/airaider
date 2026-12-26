@@ -102,7 +102,7 @@ curios:
   rooms: [Map room, Cellar of chained books]
   after: He stands chained to the desk by both wrists, with a sour face and his empty pockets turned out.
 - name: Paper tree
-  concept: A small white tree growing out of a heap of old books, with yellow pages for leaves.
+  concept: A small white tree growing out of a heap of old books, its leaves golden pages covered with glowing letters.
   kind: thing
   skills:
   - [Nature, picks the ripe pages without hurting the branches, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: ["Bookbinder's workshop", Cellar of chained books]
   after: The wooden rack is bare, with a few scraps of leather at its foot.
 - name: Fluttering spell book
-  concept: A blue spell book flapping its covers like wings just above a reading stand, with golden sparks falling from its pages.
+  concept: A blue spell book with golden corners and jewels on its cover, fluttering like a bird above a reading stand and scattering golden sparks.
   kind: thing
   skills:
   - [Magic, "says the right magic word, and it lands in the open hand", Attack]
@@ -138,18 +138,18 @@ curios:
   holds: [heals the squad]
   rooms: [Green lamp reading room, Upside-down study, Paper garden]
   after: The lamp is out, the pillows are flat, and the blankets lie in a heap.
-- name: Snarling monster book
-  concept: A big book about monsters with green scales on its cover and teeth along its edges, snarling on a low stone stand.
+- name: Guard dog book
+  concept: A big book with green scales, chained like a dog, wagging its bookmark at the squad, a bitten-off monster's tentacle between its teeth.
   kind: animal
   skills:
-  - [Lore, "scratches its back, an old librarians' trick, and reads up on the monsters' weak spots", Work]
-  - [Intimidation, snarls back until it lies still and lets itself be read, Angry]
+  - [Lore, "scratches its back, an old librarians' trick, and takes off its chain, so that it goes for the monsters", Work]
+  - [Intimidation, "snarls back until it obeys, then lets it off the chain against the monsters", Angry]
   holds: [next fight easier]
   rooms: [Cellar of chained books, Bookshelf cliffs]
-  after: It lies open and tame on its stand, showing a picture of a monster with arrows at its weak spots.
+  after: It stands on its stand without a chain, tame and eager, wagging its red bookmark like a tail.
   classic: monster book
 - name: Inkwell with arms
-  concept: A brass inkwell as big as a barrel, with long arms of black ink beating wildly out of it.
+  concept: A brass inkwell as big as a barrel, its long arms of black ink lashing like whips right across the path.
   kind: thing
   skills:
   - [Smithing, hammers the heavy brass lid down on it, Work]
@@ -168,7 +168,7 @@ curios:
   after: The black book lies shut on its stand, without a hand and without a sound.
   classic: cursed book
 - name: Angry librarian
-  concept: A grey woman with four eyes at a high desk, a finger on her lips and a heavy dictionary lifted to throw at anybody noisy.
+  concept: A grey woman with four eyes at a high desk, a finger on her lips, throwing one heavy dictionary after another at everybody who passes.
   kind: person
   skills:
   - [Negotiation, pays the fine for a book that is ninety years late, Talk]

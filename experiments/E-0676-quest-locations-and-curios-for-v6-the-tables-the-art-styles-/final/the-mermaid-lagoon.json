@@ -129,17 +129,17 @@
  "curios": [
   {
    "name": "Vain merman",
-   "concept": "A handsome merman with long golden hair posing beside a tall mirror, with a purse of gold ready for whoever paints him.",
+   "concept": "A handsome merman with long golden hair admiring himself in a tall mirror, a big open bag of gold coins at his feet.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "paints him even more handsome than he is",
+     "paints him even more handsome than he is, and gets the gold for it",
      "Work"
     ],
     [
      "Negotiation",
-     "praises his hair, his chin and his fins until he hands over the purse",
+     "praises his hair, his chin and his fins until he hands over the gold",
      "Talk"
     ]
    ],
@@ -150,7 +150,7 @@
     "Mermaids' hairdressing grotto",
     "Cave behind the waterfall"
    ],
-   "after": "He blows a kiss to his own reflection in the mirror, and the purse is gone."
+   "after": "He blows a kiss to his own reflection in the mirror, and the bag of gold is gone."
   },
   {
    "name": "Palm tree with a box",
@@ -329,18 +329,18 @@
    "after": "Only empty coconut halves with straws in them are left on the bar."
   },
   {
-   "name": "Basket of pufferfish",
-   "concept": "A wide wicker basket full of round, puffed-up fish with spines all over and very insulted faces.",
-   "kind": "thing",
+   "name": "Sharkman in a beach chair",
+   "concept": "A huge sharkman guard asleep in a beach chair on a heap of white sand, cucumber slices on his eyes and his trident beside him.",
+   "kind": "person",
    "skills": [
     [
      "Alchemy",
-     "draws the poison from their spines and coats everyone's weapons with it",
+     "drips a sleeping potion into his mouth and buries him in the sand",
      "Work"
     ],
     [
-     "Cooking",
-     "cuts out the poison as only a master cook can, for everyone's blades",
+     "Survival",
+     "buries him in the sand up to his neck, so gently that he sleeps on",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Pearl beds",
     "Pearl sorting hut"
    ],
-   "after": "The basket is empty, with a few loose spines on its bottom."
+   "after": "Only his snoring head with the cucumber slices looks out of a big heap of sand, and his trident lies broken beside it."
   },
   {
    "name": "Singing siren",
-   "concept": "A beautiful siren with blue hair on a rock full of sharp spikes, singing so sweetly that everyone wants to climb up to her.",
+   "concept": "A beautiful blue-haired siren on a rock, her shrill song rolling right across the way in rings that crack stones and throw people over.",
    "kind": "person",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Lion with a fish tail",
-   "concept": "A golden lion with a long blue fish tail instead of hind legs, lying on a white rock, roaring with one big paw raised.",
+   "concept": "A golden lion with a long blue fish tail on the path, roaring and slashing at everyone who passes with its huge claws.",
    "kind": "animal",
    "skills": [
     [
@@ -427,7 +427,7 @@
     "Smooth white rocks",
     "Siren rocks"
    ],
-   "after": "It lies on its back on the rock and pats the air with its paws like a playful cat."
+   "after": "It lies on its back and pats the air with its paws like a playful cat."
   },
   {
    "name": "Gate of two shells",

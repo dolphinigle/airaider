@@ -129,26 +129,26 @@ curios:
   holds: [valuable item]
   rooms: [Old horse stable, Coach square]
   after: It stands there with a bare back and its head held high.
-- name: Dry water pump
-  concept: A rusty iron water pump with a long handle, an empty wooden bucket under its spout.
+- name: Cold water pump
+  concept: An iron water pump with a long handle, clear cold water running from its spout into a full bucket with tin cups around it.
   kind: thing
   skills:
-  - [Survival, "pours in a last sip of water to get it going, and everyone drinks", "Work, then all Rest"]
-  - [Smithing, "mends the broken handle and pumps, and everyone drinks", "Work, then all Rest"]
+  - [Survival, "pumps slowly until the water comes up ice-cold, and everyone drinks", "Work, then all Rest"]
+  - [Smithing, "mends the loose handle and pumps, and everyone drinks", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Coach square, Cracked mud road]
   after: The bucket is wet and empty, with a last drop hanging from the spout.
-- name: Keg of horseshoes
-  concept: An open keg full of old iron horseshoes, with a hammer lying on them.
+- name: Barrel of holy water
+  concept: An open barrel with a white cross on it, full of holy water that glows like moonlight, a dozen small bottles hanging from its edge.
   kind: thing
   skills:
-  - [Smithing, "bends them into iron knuckles for everyone, for iron hurts ghosts", Work]
-  - [Lore, "knows that ghosts fear iron, and hangs one around everyone's neck", Work]
+  - [Smithing, "dips everyone's blades in it, as in a smith's tub, until they glow", Work]
+  - [Lore, says the right blessing over it and fills a bottle for everyone to throw at ghosts, Work]
   holds: [next fight easier]
   rooms: [Old horse stable, Sand-filled shop]
-  after: The keg is empty except for the hammer.
+  after: The barrel is dark and empty, and no bottle hangs from its edge.
 - name: Ghosts in a duel
-  concept: Two see-through gentlemen standing back to back with drawn swords, about to start a wild duel in the middle of everyone.
+  concept: Two see-through gentlemen in a wild sword duel, leaping about on the path and slashing at everybody around them.
   kind: person
   skills:
   - [Negotiation, "finds out that it is all about a hat, and settles the quarrel", Talk]
@@ -166,7 +166,7 @@ curios:
   rooms: [Gambling saloon, Sandy bedroom floor]
   after: The lid is shut over the keys, and the candles are out.
 - name: Ghost sheriff
-  concept: A see-through sheriff with a star on his chest, slapping a heavy club into his hand, sure that he has found the robbers.
+  concept: An angry see-through sheriff with a star on his chest, swinging a heavy club at everybody who passes.
   kind: person
   skills:
   - [Leadership, reports to him that the squad are his new helpers, Talk]

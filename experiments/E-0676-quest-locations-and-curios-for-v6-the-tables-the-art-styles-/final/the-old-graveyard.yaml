@@ -103,11 +103,11 @@ curios:
   rooms: [Little village church, Corner of the rich, House of painted skulls]
   after: She sits on the bench with a funeral wreath stuck around her arms, her wrists bound with black ribbon and her veil crooked.
 - name: Split yew trunk
-  concept: A thick yew trunk brought down by a storm, split open to show its dark red wood, the best there is for bows.
+  concept: A thick old yew trunk split open by a storm, its blood-red wood glowing and shimmering like silk.
   kind: thing
   skills:
-  - [Melee, splits it into long straight pieces with an axe, Attack]
-  - [Ranged, "picks out the wood that bends best, and saws it off", Work]
+  - [Melee, splits the red wood into long straight pieces with an axe, Attack]
+  - [Ranged, "picks out the red wood that bends best for bows, and saws it off", Work]
   holds: [material]
   rooms: [Giant yew, Sunken graves]
   after: Only the short stump and a heap of bark and splinters are left.
@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Gravedigger's yard", Pumpkin field]
   after: The pumpkin is scraped out to the last drop, and the stones are cold.
-- name: Dog with stolen bones
-  concept: A big shaggy village dog wagging its tail beside a high heap of bones that it has stolen from the skeletons.
+- name: Dog on a skeleton
+  concept: A big shaggy village dog wagging its tail, sitting on a helpless skeleton guard and gnawing happily at its leg bone.
   kind: animal
   skills:
-  - [Animal Handling, "rubs its belly, and it comes along to fetch more bones", Work]
-  - [Survival, "shows it the fresh trail of the skeletons, and it picks up the scent", Work]
+  - [Animal Handling, "praises it loudly, and it pulls the whole skeleton to pieces", Talk]
+  - [Survival, "whistles the hunters' signal, and it pulls the whole skeleton to pieces", Work]
   holds: [next fight easier]
   rooms: [Crooked gravestones, "Gravedigger's yard"]
-  after: It stands beside its heap with pricked ears and a shin bone in its mouth, ready to run.
+  after: It stands beside a heap of loose bones with pricked ears and a shin bone in its mouth, ready to run along.
 - name: Rib-throwing skeleton
   concept: A furious skeleton sitting on a gravestone, pulling out its own ribs and throwing them at everyone.
   kind: person
@@ -157,16 +157,16 @@ curios:
   rooms: [Roofed graveyard gate, Sunken graves]
   after: It sits there with folded arms, all its ribs back in place.
 - name: Grave bell
-  concept: A gravestone in a mound of earth, with a little bell on top whose string is being pulled from below.
+  concept: A gravestone with a little bell ringing wildly on top, bony hands already breaking out of the earth in front of it.
   kind: thing
   skills:
-  - [Crafting, unhooks the string from the bell, Work]
-  - [Spirit, "wishes the dead below a good rest, and the string goes loose", Attack]
+  - [Crafting, "takes the bell's clapper out, and the dead lie down again", Work]
+  - [Spirit, "wishes the dead below a good rest, and they lie down again", Attack]
   holds: ["danger: next fight harder"]
   rooms: [Under the church wall, Giant yew]
-  after: The little bell hangs still, with its string lying loose on the mound.
+  after: The little bell hangs still, and the earth in front of the gravestone is smooth.
 - name: Headless horseman
-  concept: A tall man without a head in a black riding coat and spurs, reaching out for the next head that he can take.
+  concept: A tall man without a head in a black riding coat, standing on the path and swinging his sword at everybody's neck.
   kind: person
   skills:
   - [Cooking, hollows out a pumpkin for him and gives it a friendly face, Work]

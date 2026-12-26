@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Lonely hermit",
-   "concept": "A fit, grey-haired hermit woman in a patched robe, sitting at a small board game and playing both sides herself.",
+   "concept": "A fit, grey-haired hermit woman in a patched robe at a small board game, waving and pointing hopefully at the empty cushion across from her.",
    "kind": "person",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "classic": "tea house table"
   },
   {
-   "name": "Stand of blessed scarves",
-   "concept": "A wooden stand hung with long, softly shining white scarves, such as only friends of the spirits wear.",
-   "kind": "thing",
+   "name": "Sleeping snow lion",
+   "concept": "A white snow lion with a blue mane and a temple guard's golden collar, snoring on its back with all four paws in the air.",
+   "kind": "animal",
    "skills": [
     [
      "Tailoring",
-     "cuts and hems a scarf for everyone",
+     "ties its four paws together with a long white scarf",
      "Work"
     ],
     [
      "Artistry",
-     "paints a friendly spirit sign on each scarf and hands them out",
+     "sings it into an even deeper sleep and ties its four paws together",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Wall of prayer wheels",
     "Flag makers' hut"
    ],
-   "after": "The wooden stand is bare."
+   "after": "It snores on, its four paws tied together with a white scarf in a big neat bow."
   },
   {
    "name": "Frozen prayer flags",
-   "concept": "A wooden frame full of prayer flags, frozen as hard as iron and beating around in the wind like knives.",
+   "concept": "A wooden frame full of prayer flags frozen as hard as iron, the storm whipping them like knives right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Snow eagle",
-   "concept": "A great white eagle made of snow and light, spreading its wings on a rock to fly up and warn the shrine.",
+   "concept": "A great white eagle of snow and light on a rock, its wings spread and its beak wide open, screaming to wake the whole shrine.",
    "kind": "animal",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Shivering yeti",
-   "concept": "A huge white yeti with a bald, shorn belly, shivering with cold and swinging its fists in a temper.",
+   "concept": "A furious white yeti with a bald, shorn belly, blue with cold, stamping on the path and throwing lumps of ice at whoever comes along.",
    "kind": "animal",
    "skills": [
     [

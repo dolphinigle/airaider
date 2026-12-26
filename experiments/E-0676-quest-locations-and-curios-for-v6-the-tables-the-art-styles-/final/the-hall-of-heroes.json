@@ -179,7 +179,7 @@
   },
   {
    "name": "Yawning champion",
-   "concept": "A strong grey-haired woman with an eyepatch and a golden belt, yawning on a bench after three hundred years of feasting.",
+   "concept": "A strong grey-haired woman with an eyepatch, sitting on a bench with her bag packed, bored to tears and waving hopefully at the squad.",
    "kind": "person",
    "skills": [
     [
@@ -200,12 +200,12 @@
     "Heroes' battle meadow",
     "Mead tub court"
    ],
-   "after": "She stands before the bench laughing, her old axe over her shoulder.",
+   "after": "She stands before the bench laughing, her bag on her back and her old axe over her shoulder.",
    "classic": "old champion"
   },
   {
    "name": "False hero",
-   "concept": "A handsome dragonkin man in spotless new armour, holding up a little mirror and painting a big scar on his own cheek.",
+   "concept": "A shifty dragonkin man in spotless new armour, a scar painted on his cheek, stuffing the dead heroes' golden medals into his boots.",
    "kind": "person",
    "skills": [
     [
@@ -226,7 +226,7 @@
     "Gate of golden spears",
     "Endless cloak hall"
    ],
-   "after": "He kneels with roped hands, the painted scar smeared over his face and his helmet jammed on backwards."
+   "after": "He kneels with roped hands, the painted scar smeared over his face, his helmet jammed on backwards and the medals in a heap before him."
   },
   {
    "name": "Piece of the rainbow",
@@ -330,18 +330,18 @@
    "classic": "horn of mead"
   },
   {
-   "name": "Loom of fate",
-   "concept": "A tall loom with glowing threads, its half-woven picture showing a band of mercenaries in a battle that nobody has won yet.",
+   "name": "Half-woven warrior",
+   "concept": "A tall loom with threads of golden light, a mighty warrior half woven on it, who already salutes the squad with his glowing sword.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "weaves a happy ending into it",
+     "weaves the last rows, and he steps down to fight for the squad",
      "Work"
     ],
     [
      "Magic",
-     "makes the threads weave the ending by themselves",
+     "makes the threads weave his legs by themselves, and he steps down to fight for the squad",
      "Attack"
     ]
    ],
@@ -352,11 +352,11 @@
     "Raven tower",
     "Heroes' sleeping hall"
    ],
-   "after": "The picture on the loom is finished, and shows the same mercenaries cheering."
+   "after": "The warrior of golden light stands finished before the empty loom, his glowing sword raised."
   },
   {
    "name": "Tower of golden shields",
-   "concept": "A stack of heavy golden shields, twice as high as a person, leaning so far that it is about to crash down.",
+   "concept": "A leaning tower of heavy golden shields, twice as high as a person, one shield after the other crashing down across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Gossiping squirrel",
-   "concept": "A dog-sized red squirrel on a golden tree stump, its paws at its mouth, ready to tell the news to every hero.",
+   "concept": "A dog-sized red squirrel on a golden tree stump, pointing at the squad and shrieking through its paws to call every dead hero.",
    "kind": "animal",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Horse with eight legs",
-   "concept": "A great grey horse with eight legs, stamping and kicking with all of them, one of its horseshoes hanging loose.",
+   "concept": "A great grey horse on the path, kicking out at everybody who passes with all its eight legs, one of its horseshoes hanging loose.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Winged gatekeeper",
-   "concept": "A tall woman with white wings before a golden gate in its frame, who lets in only heroes about whom songs are sung.",
+   "concept": "A tall woman with great white wings spread wide before a closed golden gate, one hand held up to stop everybody.",
    "kind": "person",
    "skills": [
     [

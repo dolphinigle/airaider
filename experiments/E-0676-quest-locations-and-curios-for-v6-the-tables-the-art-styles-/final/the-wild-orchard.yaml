@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Jam kitchen, Tavern with a tree]
   after: The kettle is scraped clean, and only a crust of the bread is left.
-- name: Orchard sprayer
-  concept: A barrel on two wheels with a pump and a long hose, made to spray fruit trees against vermin.
+- name: Tripped pear tree
+  concept: A walking pear tree with an angry face that has tripped over a broken fence, lying on its back and kicking its roots helplessly.
   kind: thing
   skills:
-  - [Alchemy, fills it with salt and vinegar and sprays the plants ahead, Work]
-  - [Crafting, mends the pump and sprays the plants ahead with weed poison, Work]
+  - [Crafting, nails its roots to the boards of the fence, Work]
+  - [Athletics, holds its roots together and ties them to the fence, Work]
   holds: [next fight easier]
   rooms: [Vineyard hill, Runaway orchard]
-  after: The lid of the barrel is open, the barrel is empty, and one last drop hangs from the hose.
+  after: It lies still on its back, its roots fast to the broken fence and all its pears on the ground.
 - name: Swollen cider barrel
-  concept: A fat cider barrel swollen up like a balloon, hissing, with foam squirting out between its boards.
+  concept: A fat cider barrel swollen up like a balloon, corks and hard jets of foam shooting out of it right across the path.
   kind: thing
   skills:
   - [Smithing, hammers the stuck tap open and lets the pressure out, Work]
@@ -156,7 +156,7 @@ curios:
   rooms: [Tavern with a tree, Lane of rotting fruit]
   after: The barrel is slim and quiet, with a little cider running out of its open tap.
 - name: Dryad planting guards
-  concept: A woman of vines with grapes for hair at a big flower box, out of which little wooden fists with clubs are growing.
+  concept: A woman of vines with grapes for hair, watering wooden guards with clubs, who are already growing waist-high out of a big flower box.
   kind: person
   skills:
   - [Leadership, talks her into growing something peaceful instead, Talk]
@@ -165,7 +165,7 @@ curios:
   rooms: [Apple tree gate, Beehive meadow]
   after: She stands with folded arms beside the box, in which only daisies grow.
 - name: Drunk boar
-  concept: A wild boar that has eaten too many rotten plums, swaying on its legs, with red eyes and lowered tusks.
+  concept: A drunk wild boar with red eyes on the path, swaying and ramming its tusks into everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, leads it around in circles until it falls over, Work]

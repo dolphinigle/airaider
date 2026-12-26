@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "Beer guessing game",
-   "concept": "A stout brewer woman behind three full mugs on a little table, a purse of gold for whoever can name all three beers.",
+   "concept": "A stout brewer woman behind three full mugs on a little table, an open purse full of gold coins in front of them.",
    "kind": "person",
    "skills": [
     [
@@ -179,12 +179,12 @@
   },
   {
    "name": "Drunk mercenary",
-   "concept": "A big dragonkin man in dented armour, snoring with his head on a barrel among nine empty mugs and one very long bill.",
+   "concept": "A big dragonkin man in dented armour behind nine empty mugs on a barrel, holding his aching head and showing everybody a very long bill.",
    "kind": "person",
    "skills": [
     [
      "Doctor",
-     "wakes him with smelling salts and makes him drink a jug of water",
+     "gives him a cure for his headache and makes him drink a jug of water",
      "Work"
     ],
     [
@@ -332,18 +332,18 @@
    "after": "The tray in the oven is empty except for some crumbs."
   },
   {
-   "name": "Sack of sleepy hops",
-   "concept": "A fat open sack of dried green hops beside a small iron fire basket with a few flames in it.",
-   "kind": "thing",
+   "name": "Keg of strength beer",
+   "concept": "A keg of glowing red beer, and a tiny old brewer with arms like tree trunks, holding out a full mug to the squad.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "knows that burning hops make people sleepy, and lets the smoke drift to the guards",
+     "Athletics",
+     "lifts a full keg overhead, as he asks, and wins a mug of the strong beer for everyone",
      "Work"
     ],
     [
      "Alchemy",
-     "burns the hops with a sleeping powder, and the wind carries the smoke to the guards",
+     "mixes the beer with water in the right measure, so that everyone can bear its strength",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Barrel gate",
     "Beer sledge shed"
    ],
-   "after": "The sack lies flat and empty, and thick green smoke rises from the fire basket."
+   "after": "He sits laughing beside the empty keg with his giant arms folded, his mug upside down."
   },
   {
    "name": "Crate of popping bottles",
-   "concept": "A wooden crate of beer bottles that have stood too warm, corks shooting out of them in all directions.",
+   "concept": "A tall wooden crate of beer bottles that have stood too warm, corks and foam shooting out of it like bullets right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -383,7 +383,7 @@
   },
   {
    "name": "Freezing night watchman",
-   "concept": "A thin man in a long coat, shivering from head to foot, a lantern in one hand and an alarm horn in the other.",
+   "concept": "A thin watchman, shivering from head to foot in the snow, a lantern in one hand and the alarm horn already at his blue lips.",
    "kind": "person",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Tipsy axe thrower",
-   "concept": "A merry shieldmaiden swaying beside a wooden target, a mug in one hand and a throwing axe in the other.",
+   "concept": "A drunk, laughing shieldmaiden, a mug in one hand, hurling axe after axe right across the path at a wooden target.",
    "kind": "person",
    "skills": [
     [

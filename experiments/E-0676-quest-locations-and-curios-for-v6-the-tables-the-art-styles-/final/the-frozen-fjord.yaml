@@ -138,35 +138,35 @@ curios:
   rooms: ["Whalers' yard", Path below the snowy cliffs]
   after: Only grey ashes are left in the kettle, and the furs lie rumpled on the log seats.
   classic: campfire
-- name: Basket of hot stones
-  concept: An iron basket of round stones glowing red over a bed of coals, with thick leather gloves hanging from it.
+- name: Rack of ice spears
+  concept: A rack of merfolk spears with long blue blades of ice, standing right beside a burning fire basket and already dripping.
   kind: thing
   skills:
-  - [Tailoring, "sews a pocket for a hot stone into everyone's coat, against the merfolk's frost", Work]
-  - [Survival, "wraps a hot stone in cloth for everyone to carry, against the merfolk's frost", Work]
+  - [Survival, builds up the fire until every blade has melted, Work]
+  - [Tailoring, "hangs thick blankets around the rack and the fire, and every blade melts", Work]
   holds: [next fight easier]
   rooms: ["Whalers' yard", Wooden shore church]
-  after: The basket is empty, and the coals under it are black.
+  after: Only bare wooden sticks are left in the rack, with a puddle under them.
 - name: Boat on an ice pillar
-  concept: A heavy fishing boat lifted high by the frost, balancing on one thin, cracked pillar of ice and about to crash down.
+  concept: A heavy fishing boat balancing on two cracked pillars of ice above the path, oars and big lumps of ice crashing down from it.
   kind: thing
   skills:
   - [Crafting, wedges thick beams under both sides of the boat, Work]
   - [Athletics, holds the boat up with one shoulder and pushes thick beams under it, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Frozen bay, "Whalers' yard"]
-  after: The boat rests safely on thick wooden beams on both sides.
+  after: The boat rests safely on thick wooden beams, and nothing falls from it any more.
 - name: Knocking merwoman
-  concept: A blue-skinned merwoman kneeling at a thick block of ice and knocking signals on it with a stone, to call the others.
+  concept: A blue-skinned merwoman knocking signals with a stone on a thick block of ice, in which the faces of armed mermen already appear.
   kind: person
   skills:
   - [Artistry, knocks along with a jolly beat until her signal is only a dance tune, Work]
   - [Intimidation, roars at her to stop that noise, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Under the frozen bay, "Merfolk's ice huts"]
-  after: She kneels at the block of ice with her hands in her lap, and the stone lies on the ground.
+  after: She kneels at the clear, empty block of ice with her hands in her lap, and the stone lies on the ground.
 - name: Narwhal in an ice heap
-  concept: A narwhal stuck up to its fins in a heap of broken ice, stabbing at everyone with its long sharp horn.
+  concept: A narwhal stuck in a heap of broken ice, stabbing its long sharp horn right across the way at everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, calms it with a wet hand and puts a big cork on its horn, Work]

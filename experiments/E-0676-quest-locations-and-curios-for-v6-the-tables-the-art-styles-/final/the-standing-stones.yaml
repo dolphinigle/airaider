@@ -103,7 +103,7 @@ curios:
   after: She kneels beside the stone, her wrists roped together and her own hood tied down over her face.
   classic: hood over the head
 - name: Peat with swamp lights
-  concept: A waist-high stack of black peat bricks, small blue swamp lights dancing over it like candle flames.
+  concept: A waist-high stack of black peat bricks, small magic swamp lights dancing over it, sparkling like blue diamonds.
   kind: thing
   skills:
   - [Nature, lures the lights into a jar with a piece of rotten wood, Work]
@@ -121,7 +121,7 @@ curios:
   rooms: [Sheepfold, Red tent camp]
   after: The handcart is empty except for a few purple flowers.
 - name: Magic staff
-  concept: A wooden staff with a red crystal on its top, stuck deep in a heap of stones, with red sparks around it.
+  concept: A magic staff of pure gold with a ruby as big as a fist on its top, stuck deep in a heap of stones.
   kind: thing
   skills:
   - [Magic, "speaks a spell, and the stones let go of it", Attack]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Heather path, Sheepfold]
   after: She sits on her stool with shining hands and a satisfied smile, the tub beside her empty.
-- name: Crate of cult candles
-  concept: An open crate full of thick black candles, without which the cultists cannot cast a single spell.
+- name: Cauldron of strong arms
+  concept: A big cauldron of glowing red brew, two cultists drinking from it and swelling up into giants with huge muscles.
   kind: thing
   skills:
-  - [Cooking, melts them all down over a fire into one useless lump, Work]
-  - [Alchemy, "pours a sharp brew over them, and they run together into one lump", Work]
+  - [Cooking, throws in cabbage and salt until it is plain soup, Work]
+  - [Alchemy, pours in a powder that turns its power around, Work]
   holds: [next fight easier]
   rooms: [Red tent camp, "Priests' tent"]
-  after: One big lump of black wax fills the bottom of the crate.
+  after: The brew is grey and dull, and the two cultists stand there as thin as sticks in far too big robes.
 - name: Stamping stones
-  concept: Two short, fat standing stones that hop up and down by magic, so hard that everybody is thrown off their feet.
+  concept: Two short, fat standing stones, stamping up and down in the middle of the way so hard that splinters fly and everybody falls over.
   kind: thing
   skills:
   - [Mining, "digs a hole under each, and they sink in and stay there", Work]
@@ -168,7 +168,7 @@ curios:
   after: All the candles are out, and the skull lies on its stone without any smoke around it.
   classic: ring of candles round a skull
 - name: Angry wicker man
-  concept: A man woven out of willow rods, twice as high as a person, swinging his thick woven arms at everybody who comes near.
+  concept: A man woven out of willow rods, twice as high as a person, swinging his thick woven arms right across the way.
   kind: thing
   skills:
   - [Melee, "chops through his thin wicker legs, and he falls apart", Attack]

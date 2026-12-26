@@ -83,15 +83,15 @@ curios:
   holds: [loot box]
   rooms: [Wavy ice cave, Glacier river]
   after: The icicles are broken off short, and the block in the middle is bare.
-- name: Woman frozen while drinking
-  concept: A dragonkin woman in a raider's fur vest, frozen upright in a block of clear ice, a mug raised and her mouth laughing.
+- name: Woman frozen in ice
+  concept: A dragonkin woman in a traveller's coat, frozen up to her neck in a block of clear ice and calling to the squad for help.
   kind: person
   skills:
   - [Magic, "melts the block with a slow, warm spell", Attack]
   - [Survival, lights small fires all around the block and thaws her gently, Work]
   holds: [recruit]
   rooms: [Icicle hall, Glacier mouth]
-  after: She stands in a puddle, dripping and laughing, with her mug raised high.
+  after: She stands in a puddle, dripping and laughing, both arms stretched up high.
   classic: person frozen in ice
 - name: Looter in sleeping bag
   concept: A slim elf man in white furs, sitting in a thick fur sleeping bag and counting stolen silver cups.
@@ -103,7 +103,7 @@ curios:
   rooms: [Ice shaft, Forest under the ice]
   after: He sits laced up to his chin in his own sleeping bag like a caterpillar, his roped hands sticking out at the top, looking sour.
 - name: Frost crystal
-  concept: A single giant snowflake of hard blue crystal, as high as a person, standing upright in a lump of ice.
+  concept: A single giant snowflake of glowing, glittering blue crystal, as high as a person, standing upright in a lump of ice.
   kind: thing
   skills:
   - [Smithing, "breaks off its arms with long tongs, for they burn the skin with cold", Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Bottom of the crevasse, Frost needle cave]
   after: The lamp inside has burned out, and the furs are pressed flat.
-- name: Bundle of narwhal tusks
-  concept: Six long twisted narwhal tusks, tied together and standing upright on a small sledge, as sharp as spears.
-  kind: thing
+- name: Snow troll in chains
+  concept: A huge white snow troll, chained to a block of ice by the raiders, furiously trampling one of their painted shields to pieces.
+  kind: animal
   skills:
-  - [Survival, "winds leather around them for a good grip, as ice hunters do", Work]
-  - [Crafting, "fits a wooden handle to each, and everyone has a spear", Work]
+  - [Survival, "throws it dried fish until it trusts the squad, and opens the chain", Work]
+  - [Crafting, "saws through the chain, and it storms ahead against the raiders", Work]
   holds: [next fight easier]
   rooms: [Ice shaft, "Raiders' ice camp"]
-  after: The small sledge stands there empty.
+  after: The snow troll stands free with broken chains on its wrists, beating its chest and grinning.
 - name: Cracking ice pillar
-  concept: A thick pillar of ice full of growing cracks, splinters already jumping off it on all sides.
+  concept: A thick pillar of ice full of cracks, bursting piece by piece, its splinters flying like knives right across the path.
   kind: thing
   skills:
   - [Nature, "pours water into the cracks, and it freezes them shut", Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Icicle hall, "Raiders' ice camp"]
   after: He stands stiff and still, and the rune on his chest is dark.
 - name: Snow bear in armour
-  concept: A white bear in leather armour, sitting upright and roaring, its spiked iron collar much too tight around its thick neck.
+  concept: A white bear in leather armour on the path, slashing with its claws at everybody who passes, its spiked iron collar much too tight.
   kind: animal
   skills:
   - [Animal Handling, "speaks to it quietly, step by step, and undoes the collar", Work]

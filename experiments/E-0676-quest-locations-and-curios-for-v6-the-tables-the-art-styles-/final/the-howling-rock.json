@@ -127,7 +127,7 @@
  "curios": [
   {
    "name": "Bone reader with gold",
-   "concept": "A white-haired wolfkin woman at a low table with three bones and a bowl of gold, for anyone who reads the bones better.",
+   "concept": "A white-haired wolfkin fortune teller at a low table, a big heap of gold coins before her, daring the squad to read three painted bones.",
    "kind": "person",
    "skills": [
     [
@@ -148,7 +148,7 @@
     "Bone witches' hut",
     "Ring of lit dens"
    ],
-   "after": "She stares at the three bones with her mouth open, and the bowl beside them is empty."
+   "after": "She stares at the three bones with her mouth open, and all her gold is gone from the table."
   },
   {
    "name": "Heap of buried bones",
@@ -252,18 +252,18 @@
    "after": "The skull has four round holes where its silver fangs were."
   },
   {
-   "name": "Tower of hand drums",
-   "concept": "Painted hand drums of every size, stacked on each other like a tower, ready for the night of the full moon.",
+   "name": "Pilgrims' gifts",
+   "concept": "A low sledge heaped with the gifts of the pilgrims: smoked hams, jars of honey, rolled furs and bright red cloth.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "taps every drum and takes the ones with the best sound",
+     "Cooking",
+     "smells every ham and packs up the best food",
      "Work"
     ],
     [
      "Crafting",
-     "packs them into each other, the small ones into the big ones",
+     "ties everything up into neat bundles to carry",
      "Work"
     ]
    ],
@@ -274,7 +274,7 @@
     "Inside a pilgrims' den",
     "Seven moon stones"
    ],
-   "after": "Only one drum is left, with a torn skin."
+   "after": "The sledge is empty except for one bare ham bone."
   },
   {
    "name": "Silver moon mirror",
@@ -302,18 +302,18 @@
    "after": "Only the three crossed bones are left standing."
   },
   {
-   "name": "Heap of sleeping wolves",
-   "concept": "Five big grey wolves asleep in one warm heap, with just enough room left between them.",
+   "name": "Bed among wolves",
+   "concept": "A wide, soft bed of furs and pillows, five friendly grey wolves lying around it, one of them lifting the blanket with its teeth.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "strokes the biggest one, and everyone may lie down in the warm fur",
+     "strokes the biggest wolf, and everyone may lie down in the warm bed",
      "Work"
     ],
     [
      "Survival",
-     "knows how warm a pack is, and everyone lies down among them",
+     "knows how warm a pack is, and everyone lies down among the wolves",
      "Work"
     ]
    ],
@@ -325,11 +325,11 @@
     "Great hunters' graves",
     "Moonlit cleft"
    ],
-   "after": "The wolves sleep on with content faces, one of them on its back with its paws in the air."
+   "after": "The bed is rumpled, and the five wolves sleep around it, one of them on its back with its paws in the air."
   },
   {
-   "name": "Branch of lucky charms",
-   "concept": "A forked branch in a heap of stones, hung with small charms of bone, feathers and red thread.",
+   "name": "Branch of shield charms",
+   "concept": "A forked branch in a heap of stones, hung with little bone shields on red neck cords, all glowing with a warm golden light.",
    "kind": "thing",
    "skills": [
     [
@@ -354,7 +354,7 @@
   },
   {
    "name": "Cursed pole",
-   "concept": "A crooked black pole with seven raven skulls tied to it, one above another, thick purple smoke pouring out of every beak.",
+   "concept": "A crooked black pole with seven raven skulls tied to it, thick purple smoke pouring out of every beak right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Moon dancer with sickles",
-   "concept": "A wolfkin woman dancing in a dream with closed eyes, a sharp sickle of bone in each hand.",
+   "concept": "A wolfkin woman whirling in a dream with closed eyes, the two bone sickles in her hands slashing right across the way.",
    "kind": "person",
    "skills": [
     [
@@ -433,7 +433,7 @@
   },
   {
    "name": "Web of bone charms",
-   "concept": "Two tall standing stones with a thick web of cords and bone charms between them, blue sparks jumping along the cords.",
+   "concept": "Two tall standing stones, the whole way between them closed by a thick wall of knotted cords and bone charms, blue sparks jumping over it.",
    "kind": "thing",
    "skills": [
     [

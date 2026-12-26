@@ -84,7 +84,7 @@ curios:
   rooms: [Row of smashed tanks, Slime stables]
   after: The glass tank is empty, with a little blue slime running down its walls.
 - name: Invisible assistant
-  concept: A white coat, gloves and round glasses sitting upright on a stool, with nobody to be seen inside them.
+  concept: A white coat, gloves and round glasses with nobody inside them, sitting on a stool and waving to the squad for help.
   kind: person
   skills:
   - [Alchemy, "mixes the right antidote, and he can be seen again", Work]
@@ -113,7 +113,7 @@ curios:
   rooms: ["Alchemist's furnace room", Slime stables]
   after: The iron bowl is empty, with one silver drop on its edge.
 - name: Shelf of hair tonic
-  concept: A small standing shelf of brown bottles, with long red hair growing wherever the hair tonic has dripped.
+  concept: A small shelf of corked tonic bottles with price tags, long red hair growing down from one that has dripped.
   kind: thing
   skills:
   - [Tailoring, cuts the bottles out of the hair with scissors and packs them, Work]
@@ -140,24 +140,24 @@ curios:
   holds: [heals the squad]
   rooms: [Herb loft, Ice room]
   after: All six bottles in the rack are empty.
-- name: Barrel of plaster
-  concept: An open barrel of white plaster powder, with a shovel in it and a stack of paper bags beside it.
-  kind: thing
+- name: Slime in plaster
+  concept: A big green slime, half of it already turned into a hard white statue by the plaster pouring over it from a tipped barrel.
+  kind: animal
   skills:
-  - [Crafting, "fills bags for everyone to throw, for plaster makes slimes hard", Work]
-  - [Artistry, "mixes it as sculptors do, so that it hardens slimes at once", Work]
+  - [Crafting, tips the rest of the plaster over it and lets it harden, Work]
+  - [Artistry, spreads the rest of the plaster over it as sculptors do, Work]
   holds: [next fight easier]
   rooms: ["Alchemist's front yard", Row of smashed tanks]
-  after: The barrel is empty and dusty white, and the paper bags are gone.
+  after: The whole slime is a hard white statue with a surprised face, and the barrel is empty.
 - name: Foaming acid barrel
-  concept: A wooden barrel half eaten away by its own green acid, foaming over and spraying drops all around.
+  concept: A wooden barrel half eaten away by its own green acid, which gushes out right across the path, smoking and hissing.
   kind: thing
   skills:
   - [Mining, shovels in crushed chalk until the foam goes hard, Work]
   - [Survival, shovels in dry sand until the acid is soaked up, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Potion cellar, "Alchemist's front yard"]
-  after: The barrel is full of a hard grey crust, and nothing foams any more.
+  after: The barrel is full of a hard grey crust, and nothing flows out of it any more.
   classic: acid barrel
 - name: Slime machine
   concept: A brass machine with a funnel and a turning wheel, pushing one slime after another out of its pipe.
@@ -169,7 +169,7 @@ curios:
   rooms: [Glass pipe corridor, Row of smashed tanks]
   after: Its wheel has fallen off, and nothing comes out of the pipe.
 - name: Rabbit with wolf's teeth
-  concept: A fluffy white rabbit as big as a pony, with the jaws of a wolf, growling.
+  concept: A fluffy white rabbit as big as a pony, standing on the path and snapping at everyone with the jaws of a wolf.
   kind: animal
   skills:
   - [Animal Handling, scratches it behind the ears until it lies down, Work]
@@ -178,7 +178,7 @@ curios:
   rooms: [Slime stables, "Alchemist's front yard"]
   after: It lies there with its mouth shut and its ears hanging down, fluffy and harmless.
 - name: Door with coloured pipes
-  concept: An iron door in a heavy frame, locked by glass pipes full of red, blue and yellow liquid.
+  concept: An iron door in a heavy frame right across the way, locked by glass pipes full of red, blue and yellow liquid.
   kind: thing
   skills:
   - [Alchemy, "mixes the right colours until the pipes burst and the lock opens", Work]

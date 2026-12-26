@@ -65,7 +65,7 @@ rooms:
   classic: hunter's lodge
 curios:
 - name: Baron in a log
-  concept: A rich baron stuck fast at his belly in the end of a hollow log, waving a fat purse at anybody who gets him out.
+  concept: A rich baron stuck at his belly in the end of a hollow log, gold coins pouring out of the fat purse in his hand.
   kind: person
   skills:
   - [Athletics, pulls him out by both arms, Work]
@@ -74,7 +74,7 @@ curios:
   rooms: [Chestnut grove, "King's oak", Royal riding path]
   after: He sits on the log in his torn velvet, red-faced and relieved, and the purse is gone.
 - name: Box in the stocks
-  concept: A small iron box under arrest in the royal foot stocks, its handle clamped between the boards.
+  concept: A small iron treasure box with a golden lock, clamped by its handle in the royal foot stocks like a thief.
   kind: thing
   skills:
   - [Roguery, picks the lock of the stocks, Work]
@@ -84,7 +84,7 @@ curios:
   after: The boards of the stocks are open, and the box is gone.
   classic: stocks
 - name: Huntress who never shoots
-  concept: A wolfkin woman in a royal hunter's green coat, sitting on her packed bag, a big stag resting its head in her lap.
+  concept: A wolfkin woman in a royal hunter's green coat on her packed bag, one arm around a big stag, waving to the squad.
   kind: person
   skills:
   - [Leadership, tells her that the company only shoots at those who shoot first, Talk]
@@ -103,7 +103,7 @@ curios:
   after: He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.
   classic: poacher
 - name: Horn in a stump
-  concept: The splintered stump of an oak, as high as a person, with the huge black horn of some beast stuck right through it.
+  concept: The splintered stump of an oak, as high as a person, with a beast's huge black horn stuck through it, glittering with veins of gold.
   kind: thing
   skills:
   - [Melee, splits the stump with an axe and pulls the horn out, Attack]
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: [Royal picnic glade, Lodge kitchen]
   after: The dish is empty, with only crumbs and one crust antler left in it.
-- name: Wooden decoy stag
-  concept: A life-size stag of bare wood on four wheels, full of arrow holes, which the royal hunters use for practice.
-  kind: thing
+- name: Bear on a royal chain
+  concept: A huge brown bear in the King's iron collar, sitting on a flattened knight's helmet, holding out its chained paw to the squad for help.
+  kind: animal
   skills:
-  - [Tailoring, "sews it a coat of deerskin, so that the hunters chase the wrong stag", Work]
-  - [Artistry, paints it so well that the hunters will chase the wrong stag, Work]
+  - [Animal Handling, speaks to it calmly and unhooks the chain, Talk]
+  - [Doctor, puts ointment on its sore neck and takes the collar off, Work]
   holds: [next fight easier]
-  rooms: [Deer meadow, Falcon house]
-  after: It looks just like a real brown stag, except for its four wheels.
+  rooms: [Boar pens, Falcon house, Deer meadow]
+  after: The bear stands there free and proud, one paw on the flat helmet, and its collar and chain lie broken behind it.
 - name: Angry squirrels
-  concept: A small, bare tree full of angry red squirrels, each with a hard chestnut raised to throw.
+  concept: A small, bare tree leaning over the path, full of angry red squirrels, who hurl a hail of hard chestnuts right across the way.
   kind: animal
   skills:
   - [Animal Handling, "screams like a hawk, and they all dive into their holes", Work]
@@ -168,7 +168,7 @@ curios:
   rooms: [Royal picnic glade, Forest brook]
   after: She eats her cake with a gracious smile, and the bell lies at her feet.
 - name: Proud white stag
-  concept: A big white stag with a blue royal ribbon around its neck, its head lowered to charge at anybody without manners.
+  concept: A big white stag with a blue royal ribbon around its neck, standing on the path and slashing its huge antlers at whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, "bows low, as its keepers do, and it bows back", Talk]

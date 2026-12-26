@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Betting barrel
-  concept: A big iron-bound barrel with a coin slot in its lid, a heavy lock and a painted boar on its side.
+  concept: A big iron-bound barrel with a heavy lock, so full of bets that gold coins stick out of the slot in its lid.
   kind: thing
   skills:
   - [Roguery, picks the heavy lock, Work]
@@ -111,15 +111,15 @@ curios:
   holds: [material]
   rooms: [Hall of famous boars, "Racers' tent"]
   after: The wooden block is bare, with four burned spots on it.
-- name: Wooden boar in harness
-  concept: A life-size wooden boar wearing fine red leather harness, one piece over the other, with silver bells on every strap.
+- name: Wooden boar with leather goods
+  concept: A life-size wooden boar loaded like a market stall with new red leather boots, belts, bags and saddles.
   kind: thing
   skills:
-  - [Tailoring, mends the torn straps and folds the harness up, Work]
-  - [Smithing, bends the buckles straight and takes it all off, Work]
+  - [Tailoring, sews up the open seams and packs everything into bundles, Work]
+  - [Smithing, bends the buckles straight and packs everything up, Work]
   holds: [goods]
   rooms: [Race cart workshop, "Racers' tent"]
-  after: The wooden boar stands there without any harness.
+  after: The wooden boar stands there bare, with one odd boot on its back.
 - name: Boar trophy cup
   concept: A golden cup with tusks for handles, as big as a bucket, chained to the top of a three-step winners' stand.
   kind: thing
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Racing boar stables, Boar mud bath]
   after: The trough is licked clean.
-- name: Boar in the starting box
-  concept: A snorting racing boar in a narrow wooden starting box, its gate held shut by one rope.
+- name: Boar asleep on its rider
+  concept: A fat racing boar, fast asleep on top of its orc rider in armour, only his angry head and his waving arms sticking out.
   kind: animal
   skills:
-  - [Animal Handling, points it at the orc guards and lets it go, Work]
-  - [Ranged, "shoots through the rope, and it storms off into the orc guards", Attack]
+  - [Animal Handling, "strokes the boar until it sleeps even deeper, then ties his hands with the reins", Work]
+  - [Melee, knocks him on the helmet and ties his hands with the reins, Attack]
   holds: [next fight easier]
   rooms: [Flag-lined race road, Hay bale bend]
-  after: The gate of the starting box hangs open, and the boar is gone.
+  after: The boar snores on contentedly, and the orc under it has given up, his hands tied together with the reins.
 - name: Angry loser
-  concept: An orc man standing among torn betting slips beside a basket of wooden beer mugs, throwing them in all directions.
+  concept: An orc man on the path among torn betting slips, hurling wooden beer mugs out of a big basket at everyone who passes.
   kind: person
   skills:
   - [Negotiation, buys his worthless betting slips from him for a good price, Talk]
@@ -158,16 +158,16 @@ curios:
   rooms: [Steep log stands, Row of betting huts, Under the log stands]
   after: He sits on the basket and laughs until tears run down his cheeks.
 - name: Race starter with a flag
-  concept: An orc woman in a black and white checkered coat, a flag raised high, about to send the boar riders off.
+  concept: An orc woman in a black and white checkered coat, her flag raised high and a horn at her lips, calling the armed boar riders.
   kind: person
   skills:
   - [Leadership, calls out that the race is put off until tomorrow, Talk]
   - [Lore, "knows the rules, and shows her that no race may start with strangers on the track", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Flag-lined race road, Steep log stands]
-  after: She stands there and yawns, the flag rolled up under her arm.
+  after: She stands there and yawns, the flag rolled up under her arm and the horn on her belt.
 - name: Bad-tempered champion boar
-  concept: A huge black boar with a winner's wreath around its neck, baring its tusks at everyone who looks at it.
+  concept: "A huge black boar with a winner's wreath around its neck, standing on the path and ramming its tusks at everyone who passes."
   kind: animal
   skills:
   - [Survival, "knows boars, and scratches the one spot that they cannot reach", Work]

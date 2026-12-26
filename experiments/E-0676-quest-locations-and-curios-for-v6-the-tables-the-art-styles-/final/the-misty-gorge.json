@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Stranded poet",
-   "concept": "An elf man in a wet silk robe, sitting on a wine jar with a scroll and looking for the last line of his poem.",
+   "concept": "An elf man in a wet silk robe, sitting on a wine jar and holding out his half-written scroll to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -230,7 +230,7 @@
   },
   {
    "name": "River dragon's whiskers",
-   "concept": "A wet wooden post with the long blue whiskers of a river dragon wound around it, as thick as ropes and shining like silk.",
+   "concept": "A wooden post with the long whiskers of a river dragon wound around it, as thick as ropes, glowing blue and glittering like sapphires.",
    "kind": "thing",
    "skills": [
     [
@@ -251,7 +251,7 @@
     "River god's cave",
     "Chain bridge narrows"
    ],
-   "after": "The wet wooden post is bare."
+   "after": "The wooden post is bare."
   },
   {
    "name": "Crate of porcelain",
@@ -280,7 +280,7 @@
   },
   {
    "name": "Living river painting",
-   "concept": "A tall painting of the gorge on a wooden stand, on which the tiny boats really sail and the mist drifts.",
+   "concept": "A tall silk painting between golden rods set with jewels, its tiny boats really sailing on a shining silver river.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "She kneels there with a contented smile, her hands folded on the closed case."
   },
   {
-   "name": "Boat of straw soldiers",
-   "concept": "A small boat on two wooden blocks, full of straw soldiers stuck all over with the arrows of the guards.",
-   "kind": "thing",
+   "name": "Guards in a net",
+   "concept": "Three palace guards helplessly tangled up in a big fishing net, their arms, legs and halberds sticking out of it.",
+   "kind": "person",
    "skills": [
     [
      "Ranged",
-     "pulls out the straightest arrows and shares them out",
-     "Work"
+     "shoots the edge of the net fast to the ground",
+     "Attack"
     ],
     [
      "Smithing",
-     "pulls the arrows out and hammers their points sharp for everyone",
+     "nails the edge of the net down with iron pegs",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Dragon boat shed",
     "Bird fishers' bank"
    ],
-   "after": "The straw soldiers sit in the boat full of holes, without a single arrow."
+   "after": "The three sit in the net back to back with sour faces, its edge pinned to the ground and their halberds gone."
   },
   {
    "name": "Wild red sail",
-   "concept": "A ribbed red sail on a short, thick mast, whirling around in the wind with its heavy wooden pole.",
+   "concept": "A ribbed red sail on a short mast, whirling in the storm and beating its heavy wooden pole right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,17 +381,17 @@
   },
   {
    "name": "Court painter",
-   "concept": "A court lady kneeling at a small easel, painting the faces of the squad, so that all the guards will know them.",
+   "concept": "A court lady at a small easel, painting wanted posters with the faces of the squad, a high stack of finished ones beside her.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "helps her with a few strokes, until the faces have turned into a fat duck",
+     "helps her with a few strokes, until every face has turned into a fat duck",
      "Work"
     ],
     [
      "Negotiation",
-     "orders a picture of a fat duck from her instead, for good money",
+     "orders pictures of a fat duck from her instead, for good money",
      "Talk"
     ]
    ],
@@ -402,11 +402,11 @@
     "Houses on the cliff",
     "Boat haulers' path"
    ],
-   "after": "She smiles proudly beside her easel, and the picture shows nothing but a fat duck."
+   "after": "She smiles proudly beside her easel, and every poster shows nothing but a fat duck."
   },
   {
    "name": "Dragon with a fishhook",
-   "concept": "A small green river dragon with long whiskers, snapping at everyone because a big fishhook is stuck in its lip.",
+   "concept": "A small green river dragon on the path, a big fishhook stuck in its lip, thrashing about and biting everyone who passes.",
    "kind": "animal",
    "skills": [
     [

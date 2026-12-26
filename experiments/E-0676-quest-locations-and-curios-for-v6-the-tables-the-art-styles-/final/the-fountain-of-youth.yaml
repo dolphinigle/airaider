@@ -65,16 +65,16 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Rich old lady
-  concept: A very old lady in furs and pearls on a folding chair, an empty cup in her hand and a fat purse in her lap.
+  concept: A very old lady in furs on a folding chair, an empty cup in her hand, a heap of gold coins shining in her lap.
   kind: person
   skills:
   - [Doctor, "loosens her stiff back so that she can fetch her own water, and she pays well", Work]
   - [Athletics, "runs to fetch her a cup of the magic water, and she pays well", Work]
   holds: [gold]
   rooms: ["Old pilgrims' camp", Stair of round pools]
-  after: She sits up straight with rosy cheeks, drinking from the cup, and the purse is gone from her lap.
+  after: She sits up straight with rosy cheeks, drinking from the cup, and the gold is gone from her lap.
 - name: Basin of false teeth
-  concept: A marble basin full of false teeth that nobody needs any more, snapping wildly around a small locked box.
+  concept: A small treasure box with a golden lock in a marble basin, a heap of old people's false teeth snapping all around it.
   kind: thing
   skills:
   - [Smithing, pulls the box out with long tongs, Work]
@@ -139,17 +139,17 @@ curios:
   rooms: [Statues of one life, Curved white colonnade]
   after: The fountain runs on with plain clear water, and its glow is gone.
   classic: healing fountain
-- name: Trough of ageing water
-  concept: A stone trough of grey water that makes everything old, with withered flowers and a rusty sword in it.
-  kind: thing
+- name: Very old guard
+  concept: A very, very old elf guard asleep on his feet in armour far too big for him, his long white beard wound around his spear.
+  kind: person
   skills:
-  - [Ranged, "dips every arrow in it, for whoever is hit feels a hundred years old", Work]
-  - [Survival, fills a bottle for everyone to splash on the wardens and make them tired, Work]
+  - [Ranged, "shoots the spear out of his beard, and he sinks down and snores on", Attack]
+  - [Survival, unwinds the spear from his beard and lays him down softly, Work]
   holds: [next fight easier]
   rooms: [Dried-up fountain, Glowing spring cave]
-  after: The trough is dry, with only the withered flowers and the rusty sword left in it.
+  after: He lies on the ground, snoring under his long white beard like under a blanket, and his spear is gone.
 - name: Whipping rose bush
-  concept: A rose bush that has drunk the magic water, growing wildly, its long thorny shoots whipping through the air.
+  concept: A rose bush that has grown wild on magic water, whipping its long thorny shoots right across the way without a pause.
   kind: thing
   skills:
   - [Nature, prunes the wild shoots as a gardener would, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Curved white colonnade, Bottle filling hall]
   after: He smiles at himself in the mirror, his hair beautifully tied up with a silk ribbon.
 - name: Water woman
-  concept: A woman of glowing water rising out of a marble basin, her long arms stretched out to grab whoever comes near.
+  concept: A woman of glowing water in a marble basin, pounding the path with two giant watery fists whenever somebody walks by.
   kind: person
   skills:
   - [Negotiation, promises her that nobody will take more than one cup, Talk]

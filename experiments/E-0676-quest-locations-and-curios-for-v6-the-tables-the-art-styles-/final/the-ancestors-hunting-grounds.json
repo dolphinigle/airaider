@@ -177,12 +177,12 @@
   },
   {
    "name": "Huntress with a bow",
-   "concept": "A dragonkin huntress on a rock, frowning at a heap of arrows, for they fly right through the ghost animals here.",
+   "concept": "A dragonkin huntress sitting helplessly on a rock, looking around for help, a cheeky ghost hare on her knee with her arrow right through it.",
    "kind": "person",
    "skills": [
     [
      "Spirit",
-     "blesses her arrows, so that they can hit even a ghost",
+     "blesses her arrows, so that they can hit even a ghost, and the hare runs",
      "Work"
     ],
     [
@@ -202,7 +202,7 @@
   },
   {
    "name": "Elegant big-game hunter",
-   "concept": "An elf lady in a white hunting coat and a feathered hat, sitting on a folding stool between two glowing antlers as tall as herself.",
+   "concept": "An elf lady in a white hunting coat and a feathered hat, sawing the tall glowing antlers off a sad ghost stag on a rope.",
    "kind": "person",
    "skills": [
     [
@@ -223,12 +223,12 @@
     "Ancestors' tents",
     "Painted hide gate"
    ],
-   "after": "She sits there and scowls, each of her wrists roped to one of the antlers, her feathered hat hanging on the highest tip.",
+   "after": "She kneels there scowling with roped hands, and beside her stands the ghost stag, free, with her feathered hat on its antlers.",
    "classic": "big-game hunter"
   },
   {
    "name": "Bear made of stars",
-   "concept": "A big dark blue bear lying on its belly, hundreds of little white stars shining in its fur.",
+   "concept": "A big dark blue bear dozing on its belly, its fur full of loose stars that glitter like diamonds, some fallen to the ground.",
    "kind": "animal",
    "skills": [
     [
@@ -278,7 +278,7 @@
   },
   {
    "name": "Ghost with a needle",
-   "concept": "The pale ghost of a kind old woman, a blanket of starlight on her lap, squinting at a needle that she cannot thread.",
+   "concept": "A blanket glittering with a hundred diamonds, held out by the ghost of a kind old woman, a needle without thread in her other hand.",
    "kind": "person",
    "skills": [
     [
@@ -299,7 +299,7 @@
     "Ancestors' tents",
     "Inside a hunter's tent"
    ],
-   "after": "She smiles and holds up the needle with its thread in it, and the blanket is gone from her lap."
+   "after": "She smiles and holds up the needle with its thread in it, and the blanket is gone."
   },
   {
    "name": "Warm buffalo",
@@ -327,18 +327,18 @@
    "after": "It lies asleep, and the fur on its side is pressed flat where everyone has leaned."
   },
   {
-   "name": "Ghost longing for battle",
-   "concept": "The blue ghost of a mighty warrior sitting on a stone, his chin on his fist, longing for one more battle.",
+   "name": "Hero ghost in chains",
+   "concept": "The blue ghost of a mighty hero, chained to a painted war post of the tribe, shaking his axe at it with a furious face.",
    "kind": "person",
    "skills": [
     [
      "Melee",
-     "fights a round with him, and he shows everyone his best blow",
+     "smashes the chains with one blow, and he joins the next battle",
      "Attack"
     ],
     [
      "Lore",
-     "knows his story by heart, and he gladly blesses everyone's weapons",
+     "says the old words that open the chains, and he joins the next battle",
      "Talk"
     ]
    ],
@@ -349,12 +349,12 @@
     "Sleeping buffalo hills",
     "Ancestors' tents"
    ],
-   "after": "He sits up straight on the stone, beaming, with one fist on his heart.",
+   "after": "He stands there free, his glowing axe held high, and the war post lies chopped in two at his feet.",
    "classic": "ghost of a hero"
   },
   {
    "name": "Star thistle",
-   "concept": "A thistle taller than a person, its round heads full of spikes of white light that are about to fly off.",
+   "concept": "A thistle taller than a person, its round heads shooting volleys of white glowing spikes right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Ghost mammoth",
-   "concept": "The pale blue ghost of a mammoth, its long tusks lowered and one foot raised to stamp.",
+   "concept": "The pale blue ghost of a mammoth standing on the path, swinging its long tusks from side to side at whoever comes along.",
    "kind": "animal",
    "skills": [
     [

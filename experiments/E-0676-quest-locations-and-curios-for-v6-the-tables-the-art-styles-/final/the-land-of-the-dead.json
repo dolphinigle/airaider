@@ -204,7 +204,7 @@
   },
   {
    "name": "Soul catcher",
-   "concept": "An elf woman in a dark veil kneeling beside a heap of lantern strings, stuffing small pale lights into glass jars.",
+   "concept": "A grinning elf woman in a dark veil, kneeling beside a heap of lantern strings and stuffing little crying ghosts into glass jars.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Piece of the black sky",
-   "concept": "A jagged piece of black sky standing in the ground like broken glass, small stars glittering inside it.",
+   "concept": "A jagged piece of black night sky, as high as a person's chest, sparkling like a giant gem with hundreds of golden stars.",
    "kind": "thing",
    "skills": [
     [
@@ -304,12 +304,12 @@
   },
   {
    "name": "Fountain of forgetting",
-   "concept": "A small white fountain with silver water, one sip of which makes people forget what hurts.",
+   "concept": "A small white fountain of softly glowing silver water, with cushions around it and drinking cups on its edge.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "knows that only one sip is safe, and gives everyone one",
+     "knows that one sip heals and two make people forget, and gives everyone one",
      "Work, then all Rest"
     ],
     [
@@ -329,7 +329,7 @@
   },
   {
    "name": "Soul in a jar",
-   "concept": "A tall glass jar with a lead seal, a little see-through knight inside it knocking on the glass.",
+   "concept": "A tall glass jar with a lead seal, a little see-through knight inside it, who salutes the squad with a shining sword.",
    "kind": "thing",
    "skills": [
     [
@@ -350,12 +350,12 @@
     "Hall of names",
     "Hill of left things"
    ],
-   "after": "The jar is open and empty, with the broken seal beside it.",
+   "after": "The jar is open, and the see-through knight stands beside it as big as a person, his shining sword raised.",
    "classic": "soul in a jar"
   },
   {
    "name": "Banshee",
-   "concept": "A see-through woman with long white hair sitting on a stone, taking a deep breath for a scream that breaks bones.",
+   "concept": "A see-through woman with long white hair on a stone, screaming so loudly that the stones on the path before her burst.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Angry ghost",
-   "concept": "A see-through warrior with torn chains on his wrists, beating his fists on a big stone and roaring.",
+   "concept": "A roaring see-through warrior before a big stone, lashing out at everybody who passes with the torn chains on his wrists.",
    "kind": "person",
    "skills": [
     [

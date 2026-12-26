@@ -102,7 +102,7 @@ curios:
   after: "She lies tied up in the wheelbarrow with her boots in the air, her wrists roped and her face furious."
   classic: tied up in a wheelbarrow
 - name: "Ghouls' scratching post"
-  concept: "A thick wooden post, scratched to shreds, with dozens of long black ghoul claws stuck in it."
+  concept: "A thick wooden post, scratched to shreds, with dozens of long ghoul claws stuck in it that glow like violet crystal."
   kind: thing
   skills:
   - [Crafting, pulls the claws out one by one with pincers, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: ["Pit diggers' hut", "Lime burners' ovens"]
   after: The rack is bare.
 - name: Offended dead duke
-  concept: "A zombie duke in torn velvet and a heavy gold chain, sitting on a heap of earth with folded arms, offended by his cheap grave."
+  concept: "A zombie duke in torn velvet, sulking on a heap of earth, a chain of gold and fist-sized rubies sparkling down to his knees."
   kind: person
   skills:
   - [Negotiation, sells him a fine gravestone for the chain, Talk]
@@ -147,12 +147,12 @@ curios:
   rooms: [Long open pit, "Lime burners' ovens"]
   after: The three sacks lie flat and empty on the cart.
   classic: sack of holy salt
-- name: Bursting plague giant
-  concept: "An enormous zombie asleep on the ground, his huge swollen belly held in by iron hoops, one of them about to snap."
+- name: "Leaking plague giant"
+  concept: "An enormous snoring zombie, his swollen belly held in by iron hoops, green gas shooting out of its burst seam right across the way."
   kind: person
   skills:
-  - [Smithing, rivets him a broad belt of thick leather, Work]
-  - [Tailoring, sews him a broad belt of thick leather, Work]
+  - [Smithing, "rivets a broad belt of thick leather over the burst seam", Work]
+  - [Tailoring, "sews a broad belt of thick leather over the burst seam", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [White lime hills, Black pyres]
   after: "A broad new leather belt holds his belly tight, and he snores peacefully."
@@ -167,7 +167,7 @@ curios:
   after: "He sits on the edge of the cart with his feet up, the silent bell beside him."
   classic: plague cart
 - name: Zombie pit digger
-  concept: "A big zombie on a heap of earth, swinging a pickaxe at everything that comes near."
+  concept: "A big zombie on a heap of earth, swinging his pickaxe right across the way at everyone who passes."
   kind: person
   skills:
   - [Mining, "tells him, digger to digger, that it is time for a break", Talk]

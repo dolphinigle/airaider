@@ -102,7 +102,7 @@ curios:
   after: He sits tied up in the sack to his neck, hands and all, with a sour face and the purple stones around him.
   classic: in a sack to the neck
 - name: Small fallen star
-  concept: A glowing purple rock with five points, as high as a person's chest, sunk into a ring of burnt earth.
+  concept: A five-pointed star of glowing purple crystal, as high as a person's chest, glittering like a jewel in a ring of burnt earth.
   kind: thing
   skills:
   - [Mining, breaks it into pieces with a pickaxe, Work]
@@ -112,7 +112,7 @@ curios:
   after: Only the ring of burnt earth is left, with a few dark crumbs in it.
   classic: fallen star
 - name: Souvenir stall
-  concept: A small stall with a purple awning, full of tin stars, eye necklaces and purple candles for the pilgrims.
+  concept: A small stall with a purple awning, heaped with shining tin stars, necklaces, coloured lamps and purple candles for the pilgrims.
   kind: thing
   skills:
   - [Artistry, "paints the tin stars until they look like silver, and packs everything up", Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Cult's dining tent", "Pilgrims' tent camp"]
   after: Only a few crumbs are left on the copper table, and the jug is empty.
-- name: Block of candle wax
-  concept: A big yellow block of candle wax on a low wooden table, with a knife stuck in it.
+- name: White stone saint
+  concept: A white stone saint in the burnt sand, a broken-off hand at her feet, clean golden light streaming from the other hand.
   kind: thing
   skills:
-  - [Doctor, "makes earplugs for everyone, so that no monster can whisper to them", Work]
-  - [Crafting, "rolls the wax and some wool into earplugs against the monsters' whispers", Work]
+  - [Crafting, "sets the broken hand back on, and her blessing pours over everyone", Work]
+  - [Doctor, "splints the stone hand as carefully as a living one, and she blesses everyone for it", Work]
   holds: [next fight easier]
-  rooms: ["Cult's dining tent", Melted village]
-  after: Only the knife and a few yellow crumbs are left on the table.
+  rooms: [Scorched desert road, Melted village]
+  after: The stone saint has both hands again, and golden light shines all around her.
 - name: Dark crystal
-  concept: A cluster of black crystals, taller than a person, with burning purple rays flickering out of its points.
+  concept: A cluster of black crystals, taller than a person, burning purple rays sweeping out of its points right across the path.
   kind: thing
   skills:
   - [Spirit, fills it with holy light until the rays die, Attack]
@@ -158,16 +158,16 @@ curios:
   after: The crystals are dull and grey like slate, and the rays are gone.
   classic: dark crystal
 - name: Woman mixing monster feed
-  concept: A strong woman in a purple robe, stirring glowing star dust into a trough of feed that makes the monsters twice as strong.
+  concept: A strong woman in a purple robe at a trough of glowing feed, from which a tentacled monster eats and swells to double its size.
   kind: person
   skills:
   - [Leadership, "tells her, like an overseer, that the feed has gone bad, and she tips it out", Talk]
   - [Intimidation, roars at her until she tips the trough over, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Melted village, "Cult's dining tent", "Diggers' scaffold"]
-  after: She sits on the upturned trough with her arms folded, the feed spilled and dull.
+  after: She sits on the upturned trough with her arms folded, the feed spilled and dull, and the monster beside her is as small as a cat.
 - name: Eight-legged camel
-  concept: A purple camel with eight legs and a mouth full of long, sharp teeth, snapping at everyone who comes near.
+  concept: A purple camel with eight legs on the path, shooting out its long neck and biting at everybody who passes with long, sharp teeth.
   kind: animal
   skills:
   - [Survival, "gives it the sign that desert people teach their camels, and it kneels down", Work]

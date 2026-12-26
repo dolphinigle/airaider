@@ -75,7 +75,7 @@ curios:
   rooms: [Organ room, Spiral stair tower]
   after: The lid stands open, and there is nothing in the chest but its red lining.
 - name: Armour with a box
-  concept: A black suit of armour standing by itself, red ghost light in its helmet, a small iron box held against its chest.
+  concept: A small iron-bound box with a big lock, held out by an empty black suit of armour with red light in its helmet.
   kind: thing
   skills:
   - [Spirit, drives the ghost out with holy light, Attack]
@@ -103,7 +103,7 @@ curios:
   after: She sits on the iron ball and sulks, chained to it by the collar around her neck, her wrists in irons.
   classic: iron collar and chain
 - name: Vampire dust
-  concept: A high-backed red armchair with a vampire's fine clothes sitting in it, filled with glittering grey dust, a stake through the waistcoat.
+  concept: A vampire's fine clothes in a red armchair, a stake through the waistcoat, filled to the collar with silver dust that glitters like stars.
   kind: thing
   skills:
   - [Alchemy, sweeps the dust into a jar with a silver spoon, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Fireside drawing room, Organ room]
   after: The blankets are rumpled, and the flat pillows lie all over the bed.
-- name: Three occupied coffins
-  concept: Three closed black coffins leaning side by side in a wooden rack, with a pair of polished shoes in front of each.
-  kind: thing
+- name: Three sleeping vampires
+  concept: Three vampires in armour fast asleep in three open coffins, side by side in a wooden rack, the lids leaning beside them.
+  kind: person
   skills:
-  - [Crafting, nails the lids shut while the vampires sleep, Work]
-  - [Smithing, drives long iron nails through the lids, Work]
+  - [Crafting, puts the lids on and nails them shut while they sleep, Work]
+  - [Smithing, puts the lids on and drives long iron nails through them, Work]
   holds: [next fight easier]
   rooms: [Organ room, Castle guard room]
-  after: A row of thick iron nails holds each lid shut, and the shoes still stand in front.
+  after: All three coffins are closed, each lid held shut by a row of thick iron nails.
 - name: Stone bat with darts
-  concept: A stone bat on a pedestal, as tall as a person, with the points of many darts sticking out of its open mouth.
+  concept: A stone bat on a pedestal, as tall as a person, spitting a stream of sharp darts out of its mouth right across the path.
   kind: thing
   skills:
   - [Ranged, throws a stone that sticks fast in its mouth, Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Bat tower, Black courtyard]
   after: It sits on its perch and munches a pear, and the letter is gone from its leg.
 - name: Swinging blade
-  concept: A tall iron frame with a huge curved blade swinging in it like the pendulum of a clock.
+  concept: A huge curved blade in a tall iron frame, swinging to and fro right across the path like the pendulum of a clock.
   kind: thing
   skills:
   - [Athletics, catches it by the shaft and ties it to the frame, Work]
@@ -175,8 +175,8 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Spiral stair tower, Bat tower]
   after: The blade hangs still at one side, tied to the frame with thick rope.
-- name: Fence of organ pipes
-  concept: A row of tall silver organ pipes standing close together across the way like a fence, a little keyboard in front of them.
+- name: Wall of organ pipes
+  concept: A wall of tall silver organ pipes standing close together across the whole way, a little keyboard in front of them.
   kind: thing
   skills:
   - [Artistry, "plays the right tune on the keyboard, and the two middle pipes spring out", Work]

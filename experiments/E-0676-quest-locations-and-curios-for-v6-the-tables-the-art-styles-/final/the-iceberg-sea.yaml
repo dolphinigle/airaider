@@ -92,17 +92,17 @@ curios:
   after: She sits on the boat with a big smile and a warm blanket, the oar over her shoulder like a spear.
   classic: stranded sailor
 - name: Raider with dried fish
-  concept: A big bearded raider sitting on an old iron anchor, gnawing with all his might at a dried fish as hard as wood.
+  concept: A big bearded raider on an old iron anchor, guarding a heap of stolen church silver and gnawing at a rock-hard dried fish.
   kind: person
   skills:
   - [Smithing, sneaks up while he gnaws and snaps the chain around his wrists, Walk]
   - [Intimidation, roars at him so suddenly that he holds out both hands, Angry]
   holds: [captive]
   rooms: [Iceberg harbour, Hide boat shore]
-  after: He sits there with cuffed wrists, chained to the anchor, the dried fish still stuck in his mouth.
+  after: He sits there with cuffed wrists, chained to the anchor beside the silver, the dried fish still stuck in his mouth.
   classic: chained to an anchor
 - name: Whale skull
-  concept: The long white skull of a whale, higher than a person, lying with its jaws on the ground.
+  concept: The long skull of a whale beside the path, its bone glittering pink, green and gold like mother-of-pearl.
   kind: thing
   skills:
   - [Crafting, saws the bone into long pieces and ties them up, Work]
@@ -111,18 +111,18 @@ curios:
   rooms: [Walrus island, Iceberg arch]
   after: Only one short piece of the jaw is left.
   classic: whale bone
-- name: Stretched seal hides
-  concept: A row of round wooden hoops leaning on a pole, a silver-grey seal hide laced tightly into each.
+- name: Boat full of furs
+  concept: A small round boat of hide, heaped to the brim with thick, soft, silver-shining seal furs.
   kind: thing
   skills:
-  - [Tailoring, unlaces the hides and stacks them fur to fur, Work]
-  - [Survival, scrapes them clean and rolls them up with salt, Work]
+  - [Tailoring, "sorts the furs, stacks them and ties them into bundles", Work]
+  - [Survival, "rubs the furs with salt, so that they keep, and rolls them up", Work]
   holds: [goods]
   rooms: ["Seal hunters' camp", Iceberg tunnel]
-  after: The wooden hoops lean on the pole, all of them empty.
+  after: The small round boat is empty.
   classic: hides
 - name: Silver harpoon
-  concept: A silver harpoon with a blue jewel in its shaft, stuck deep in a big block of ice.
+  concept: A silver harpoon with big blue jewels all along its shaft, stuck deep in a block of ice.
   kind: thing
   skills:
   - [Magic, calls it out of the ice with a spell, Attack]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Whale rib hall, "Seal hunters' camp"]
   after: The big sleeping bag lies there rumpled, the oar beside it.
-- name: Torn whale net
-  concept: A net of rope as thick as an arm, hung over a driftwood rack, with three big holes in it.
-  kind: thing
+- name: Raiders in a net
+  concept: Two of the Jarl's raiders caught in their own whale net, wriggling helplessly, their axes out of reach beside it.
+  kind: person
   skills:
-  - [Tailoring, "knots the holes shut, so that the net can be thrown over the raiders", Work]
-  - [Alchemy, "rubs it with boiled fish glue, so that whoever is caught sticks to it", Work]
+  - [Tailoring, sews the net up tightly around them with thick cord, Work]
+  - [Alchemy, "pours boiled fish glue over the knots, so that the net stays shut", Work]
   holds: [next fight easier]
   rooms: [Whale rib hall, Lookout iceberg]
-  after: The driftwood rack is bare.
+  after: The two raiders sit back to back in the tight net without moving, sulking, and their axes are gone.
 - name: Burning oil kettle
-  concept: A black iron kettle of burning whale oil on three legs, its lid hanging open, spitting fiery drops in all directions.
+  concept: A black iron kettle of burning whale oil on three legs, boiling over and spitting a rain of fire over the whole path.
   kind: thing
   skills:
   - [Cooking, "throws the lid shut, as with any burning pan", Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Walrus island, Lookout iceberg]
   after: He kneels there with the flute in his lap and a hand behind his ear, hearing nothing.
 - name: Roaring elephant seal
-  concept: A giant elephant seal with a swinging nose like a short trunk, reared up high and roaring.
+  concept: A giant elephant seal with a nose like a short trunk, rearing up on the path and slamming down on everybody who passes.
   kind: animal
   skills:
   - [Animal Handling, "bows low to it, so that it feels like the strongest", Work]

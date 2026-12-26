@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Sweating bather
-  concept: A broad, red-faced woman in a towel on a steaming hot stone, a purse of gold beside her for whoever sweats longer.
+  concept: A broad, red-faced woman in a towel on a steaming hot stone, an open purse full of gold beside her for whoever sweats longer.
   kind: person
   skills:
   - [Survival, sits down beside her and simply sweats longer, Work]
@@ -93,12 +93,12 @@ curios:
   rooms: [Cold plunge pond, Steaming gully, Warm stream valley]
   after: He sits on the rock with a huge grin, wrapped up to the chin in a thick warm coat.
   classic: barbarian far from home
-- name: Shieldmaiden with a jumper
-  concept: A shieldmaiden in a leather breastplate, pulling her huge woollen jumper out of a tub of steaming hot water.
+- name: Thief in a wet jumper
+  concept: A grinning shieldmaiden in a huge, dripping wet woollen jumper, pulling purses and rings out of the bathers' clothes on a bench.
   kind: person
   skills:
-  - [Roguery, creeps up and pulls the shrinking jumper down over her head and arms, Walk]
-  - [Lore, "tells her how fast hot wool shrinks, and she quickly pulls it on and is stuck", Talk]
+  - [Roguery, creeps up and pulls the wet jumper up over her head and arms, Walk]
+  - [Lore, "knows how fast hot wet wool shrinks, and keeps her talking until she is stuck in it", Talk]
   holds: [captive]
   rooms: [Rest house, Blue hot spring]
   after: She stands in the jumper, which has shrunk tightly around her, her arms inside and its sleeves knotted in front of her, fuming.
@@ -140,26 +140,26 @@ curios:
   rooms: [Blue hot spring, Row of sweat huts]
   after: The boat is empty, and wet towels hang over its side.
   classic: hot bath tub
-- name: Bathers' trousers
-  concept: A clothes rail with a long row of leather trousers, left here by the raiders who are in the bath.
-  kind: thing
+- name: Raiders in the tub
+  concept: Two of the Jarl's raiders dozing up to their necks in a steaming tub, their axes, armour and trousers in a heap beside it.
+  kind: person
   skills:
-  - [Roguery, "hides every pair, so that half of them stay in the water", Work]
-  - [Athletics, "throws them all out into the deep snow, so that half of them stay in the water", Work]
+  - [Roguery, "creeps up and carries off their axes, armour and trousers", Walk]
+  - [Athletics, "throws their axes, armour and trousers far out into the deep snow", Work]
   holds: [next fight easier]
-  rooms: [Axe cloakroom, Rest house]
-  after: The rail is empty, without a single pair of trousers.
+  rooms: [Bathhouse, Rest house]
+  after: The two raiders stare helplessly over the edge of the tub, and not one thing of theirs is left beside it.
 - name: Red-hot sauna stove
-  concept: An iron sauna stove glowing bright red, its lid jumping and scalding steam shooting out on all sides.
+  concept: An iron sauna stove glowing bright red, its door burst open and a jet of scalding steam roaring out of it right across the path.
   kind: thing
   skills:
   - [Crafting, "shuts its air flaps, so that the fire goes out", Work]
   - [Magic, cools it down with a frost spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Great sauna, Bathhouse]
-  after: The stove is black and quiet, with its lid shut and no steam.
+  after: The stove is black and quiet, with its door shut and no steam.
 - name: Angry bath keeper
-  concept: A stern woman with a big bunch of keys, pointing at everybody's muddy boots and drawing breath to shout for the guards.
+  concept: A stern woman with a big bunch of keys, pointing at everybody's muddy boots and shouting for the guards with all her might.
   kind: person
   skills:
   - [Leadership, orders everyone to take their boots off at once, Talk]
@@ -168,7 +168,7 @@ curios:
   rooms: [Axe cloakroom, Bathhouse]
   after: She smiles kindly and holds out a stack of clean towels.
 - name: Bather with birch twigs
-  concept: A steaming, red-faced man in a towel, swinging a thick bundle of birch twigs, with which he whips everybody for their health.
+  concept: A steaming, red-faced man in a towel in the middle of the path, whipping everybody who passes with a thick bundle of birch twigs.
   kind: person
   skills:
   - [Doctor, "explains that his own back needs it most, and shows him how gently it is done", Work]

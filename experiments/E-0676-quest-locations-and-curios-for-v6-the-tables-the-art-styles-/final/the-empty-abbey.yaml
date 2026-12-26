@@ -83,7 +83,7 @@ curios:
   rooms: [Frosted choir balcony, Golden robe room]
   after: The biggest pipe is open at the top, and the box is gone.
 - name: Lady with snow knight
-  concept: An orc woman in silver armour, kneeling beside a knight that she has built out of snow, because she is the last of her company.
+  concept: A lonely orc woman in silver armour, kneeling with tears in her eyes beside a knight that she has built out of snow.
   kind: person
   skills:
   - [Leadership, tells her that the company has comrades who do not melt, Talk]
@@ -102,7 +102,7 @@ curios:
   after: He stands there with his shoulders hanging, his hands roped and his hood tied down over his face, the bed sheet at his feet.
   classic: fake priest; hood over the head
 - name: Flame in the ice
-  concept: A clear block of ice as high as a person, with a blue flame burning in its middle.
+  concept: A clear block of ice on a stone foot, a magic flame glittering inside it like a jewel, blue, violet and gold.
   kind: thing
   skills:
   - [Mining, splits the ice with a pickaxe and catches the flame in a lamp, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: [Cold warming room, Frozen wash hall]
   after: The bench is bare and wet.
 - name: Golden hand
-  concept: A golden hand on a marble stand, its finger raised to warn every thief.
+  concept: A closed hand of pure gold on a marble stand, a ring with a big ruby on its finger.
   kind: thing
   skills:
   - [Spirit, prays in front of it until it opens and lets itself be taken, Work]
@@ -139,7 +139,7 @@ curios:
   after: She smiles contentedly, and her tray is empty.
   classic: kind ghost nurse
 - name: Sack of holy salt
-  concept: An open sack of white salt with a silver cross on it and a wooden scoop in the salt.
+  concept: An open sack of holy salt with a silver cross on it, the salt glowing as white as moonlight, a wooden scoop in it.
   kind: thing
   skills:
   - [Cooking, "rubs it on everyone's weapons like on a ham, for it burns ghosts", Work]
@@ -149,7 +149,7 @@ curios:
   after: The sack lies flat and empty, with the scoop on top.
   classic: sack of holy salt
 - name: Storm of window glass
-  concept: A round window frame on a wooden stand, hundreds of sharp splinters of coloured glass whirling around it.
+  concept: A round window frame on a wooden stand, hundreds of sharp splinters of coloured glass whirling out of it right across the path.
   kind: thing
   skills:
   - [Artistry, fits the splinters into the frame until the picture is whole, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: ["Abbot's study", Frozen fish pond, White library]
   after: He sits on the stool with tired brown eyes and rubs his head.
 - name: Ghost monk on skates
-  concept: A see-through fat monk on ice skates, wobbling with wild arms, who cannot stop and runs into everybody.
+  concept: A see-through fat monk on ice skates, racing to and fro over the path with wild arms and knocking everybody down.
   kind: person
   skills:
   - [Athletics, catches him and pushes a chair into his hands, Work]

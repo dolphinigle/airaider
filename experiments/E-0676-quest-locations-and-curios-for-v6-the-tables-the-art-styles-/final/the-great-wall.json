@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Tired wall builder",
-   "concept": "A strong orc woman with a trowel, sitting on a stack of bricks and staring at a building plan that has no end.",
+   "concept": "A strong orc woman sitting worn out on a stack of bricks, holding up an endless building plan to the squad with a pleading look.",
    "kind": "person",
    "skills": [
     [
@@ -203,18 +203,18 @@
    "after": "The stack is full of gaps, and only plain bricks are left."
   },
   {
-   "name": "Mail rocket",
-   "concept": "A red paper rocket as tall as a person on a wooden launching frame, a small iron box tied to it as express mail.",
+   "name": "Crashed mail rocket",
+   "concept": "A burnt-out red paper rocket stuck in the ground nose first, a small locked iron box tied to it with a big bow.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "wets the powder and unties the box",
+     "wets the last of the powder and unties the box",
      "Work"
     ],
     [
      "Tailoring",
-     "undoes the silk knots without shaking the rocket",
+     "undoes the tight silk knots",
      "Work"
     ]
    ],
@@ -225,7 +225,7 @@
     "Endless wall top",
     "Ridge of clay beacons"
    ],
-   "after": "The rocket stands on its frame with a loose red cord around it, and the box is gone."
+   "after": "The burnt-out rocket still sticks in the ground with a loose red cord around it, and the box is gone."
   },
   {
    "name": "Glass from beacon fires",
@@ -328,18 +328,18 @@
    "after": "The copper pot is empty and cold, and only bare sticks are left on the plates."
   },
   {
-   "name": "Crate of birthday fireworks",
-   "concept": "An open crate of red and gold fireworks, left over from the Empress's birthday.",
+   "name": "Cart of firework rockets",
+   "concept": "A cart full of fat red firework rockets, pointing straight at the backs of two palace guards who sit in front of it playing cards.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "ties a rocket to an arrow for everyone, to shoot at the guards",
+     "aims the cart well and lights every fuse",
      "Work"
     ],
     [
      "Magic",
-     "puts a spell on them, so that they go off right between the guards",
+     "lights all the fuses with a single spark",
      "Attack"
     ]
    ],
@@ -350,12 +350,12 @@
     "Stairs inside the wall",
     "Endless wall top"
    ],
-   "after": "The crate is empty except for a few scraps of red paper.",
+   "after": "The cart is empty, and the two guards sit there black with soot, their hair smoking and their spears in splinters.",
    "classic": "fireworks"
   },
   {
    "name": "Kite with knives",
-   "concept": "A big paper dragon kite tied to a thick post, diving up and down in the wind with knives on its tail.",
+   "concept": "A big paper dragon kite tied to a thick post, its long tail of knives slashing right across the path in the wind.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Armour with blinking eyes",
-   "concept": "A suit of red armour on a stand with a sword in its hand, two real eyes blinking behind its iron mask.",
+   "concept": "A suit of red armour standing on the path, two real eyes blinking behind its iron mask, its sword chopping at everyone who passes.",
    "kind": "person",
    "skills": [
     [

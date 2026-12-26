@@ -80,7 +80,7 @@ curios:
   after: The imp lies asleep in the bottle with its cap over its eyes, and the string hangs loose.
   classic: imp in a bottle
 - name: Shaking black box
-  concept: A black box as big as an oven, shaking and rattling on its chains, with red fire blazing out from under its lid.
+  concept: A black box as big as an oven, rattling on its chains, red fire shooting out from under its lid right across the way.
   kind: thing
   skills:
   - [Smithing, nails three iron bands over the lid, Work]
@@ -136,7 +136,7 @@ curios:
   rooms: ["Devils' shopping arcade", Street of iron towers]
   after: The black iron stand is bare, with a few glowing threads on it.
 - name: Stand of horned hats
-  concept: A tall hat stand with fine black top hats, each with two neat holes for the horns.
+  concept: A tall shop stand full of brand-new black silk hats, each with a price tag and two neat holes for the horns.
   kind: thing
   skills:
   - [Tailoring, sews up the holes with two silk flowers each and packs the hats, Work]
@@ -145,7 +145,7 @@ curios:
   rooms: ["Devils' shopping arcade", "Imps' post office"]
   after: The hat stand is bare, and one black hat box lies open at its foot.
 - name: Salamander in a golden bowl
-  concept: A fat orange salamander sitting in a big golden bowl of glowing coals on a low stand, as if in a warm bath.
+  concept: A big golden bowl set with sparkling rubies on a low stand, full of glowing coals, a fat orange salamander bathing in it.
   kind: animal
   skills:
   - [Animal Handling, lifts it gently over into an old iron pan of warm coals, Work]
@@ -154,25 +154,25 @@ curios:
   rooms: [Burning park, Lava café]
   after: The salamander sits blissfully in an old iron pan of glowing coals, and the golden bowl is gone.
 - name: Tub of real meadow
-  concept: An iron tub as big as a bed with real green grass, daisies and a little blue butterfly, very expensive in hell.
+  concept: An iron tub as big as a bed, full of soft green grass and daisies, with two white pillows and a little blue butterfly.
   kind: thing
   skills:
   - [Nature, "lets healing herbs spring up in it, and everyone lies down in the cool grass", "Work, then all Rest"]
   - [Doctor, "takes off everyone's boots and orders an hour in the cool grass", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Lava café, "Servants' lane"]
-  after: The grass is pressed flat, and the little butterfly sits on the last daisy.
-- name: Closing time clock
-  concept: A tall red clock on a post with a bell on top, five minutes before the hour when all devils go home.
+  after: The grass and the pillows are pressed flat, and the little butterfly sits on the last daisy.
+- name: Skull that lights swords
+  concept: A burning red skull on an iron pillar, its flames streaming into a ring of devils' swords and setting them ablaze.
   kind: thing
   skills:
-  - [Ranged, shoots the big hand forward by five minutes, Attack]
-  - [Magic, makes the five minutes pass in a second, Attack]
+  - [Ranged, shoots the skull to pieces from far off, Attack]
+  - [Magic, "puts the skull out with a freezing spell, and it cracks", Attack]
   holds: [next fight easier]
-  rooms: ["Imps' post office", Street of iron towers, Stairs of a hundred devils]
-  after: Both hands stand on the hour, and the bell on top is in full swing.
+  rooms: [Street of iron towers, Stairs of a hundred devils]
+  after: The skull is cracked and dark, and the swords around it are cold and black.
 - name: Pit devil in rolled-up sleeves
-  concept: A huge ugly red devil with goat's legs, rolling up his sleeves and hopping from one hoof to the other, eager for a fight.
+  concept: A huge ugly red devil with goat's legs and rolled-up sleeves in the middle of the way, punching at everybody who passes.
   kind: person
   skills:
   - [Melee, knocks him down with the first punch, Attack]

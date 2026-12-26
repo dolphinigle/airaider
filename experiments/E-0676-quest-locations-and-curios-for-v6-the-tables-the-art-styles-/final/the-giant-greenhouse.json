@@ -229,13 +229,13 @@
    "classic": "tied up in a wheelbarrow"
   },
   {
-   "name": "Purple poison flower",
-   "concept": "A purple bell flower as tall as a person, thick poison dripping from its edge into a glass bowl.",
+   "name": "Glowing bell flower",
+   "concept": "A purple bell flower as tall as a person, glowing drops falling from it into a glass bowl and glittering there like amethysts.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "draws the last poison out and seals it in a bottle",
+     "draws the last drop out and seals them all in a bottle",
      "Work"
     ],
     [
@@ -280,12 +280,12 @@
   },
   {
    "name": "Plant with a golden can",
-   "concept": "A potted plant with leaves like arms, pouring water over its own head from a golden watering can.",
+   "concept": "A potted plant with leaves like arms, proudly hugging a shining golden watering can set with jewels.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "swaps the golden can for a tin one while it shakes itself dry",
+     "swaps the golden can for a tin one while it dozes",
      "Work"
     ],
     [
@@ -301,7 +301,7 @@
     "Seedling shelves",
     "Hanging flower dome"
    ],
-   "after": "It goes on watering itself, out of a grey tin can."
+   "after": "It sits there hugging a plain grey tin can."
   },
   {
    "name": "Orange press",
@@ -329,18 +329,18 @@
    "after": "The basket and the glasses are empty, and a heap of squeezed orange halves lies beside the press."
   },
   {
-   "name": "Greenhouse heating",
-   "concept": "A hot iron boiler as high as a person, with a big red hand wheel and a steaming pipe.",
+   "name": "Monsters on plant food",
+   "concept": "Three plant monsters in pots, swelling with muscles and sucking glowing green plant food out of one big bottle through glass tubes.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "shuts the heating off, for these plants cannot stand the cold",
+     "screws the tap of the bottle shut for good",
      "Work"
     ],
     [
      "Lore",
-     "reads the dials and turns the wheel to cold, which these plants hate",
+     "reads the labels and pours weed killer into the bottle",
      "Work"
     ]
    ],
@@ -348,14 +348,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Tree fern hall",
+    "Seedling shelves",
+    "Plant laboratory",
     "Cactus room"
    ],
-   "after": "The boiler and its red wheel are white with frost."
+   "after": "The bottle is dark, and the three monsters hang withered and tiny over the edges of their pots."
   },
   {
    "name": "Sleeping-gas flower",
-   "concept": "A fat violet flower as tall as a person, breathing out thick pink clouds that make everyone fall down asleep.",
+   "concept": "A fat violet flower as tall as a person, breathing thick pink clouds right across the path, a row of birds fast asleep below it.",
    "kind": "thing",
    "skills": [
     [
@@ -377,7 +378,7 @@
     "Poison garden",
     "Hanging flower dome"
    ],
-   "after": "The petals are tied shut with rope, and the pink clouds are gone.",
+   "after": "The petals are tied shut with rope, the pink clouds are gone, and the birds are awake.",
    "classic": "sleeping-gas flower"
   },
   {
@@ -408,7 +409,7 @@
   },
   {
    "name": "Bush with garden shears",
-   "concept": "A thick green bush holding up a pair of sharp garden shears in each of its two branches.",
+   "concept": "A thick green bush on the path, snapping at everyone who passes with a pair of sharp garden shears in each of its two branches.",
    "kind": "thing",
    "skills": [
     [

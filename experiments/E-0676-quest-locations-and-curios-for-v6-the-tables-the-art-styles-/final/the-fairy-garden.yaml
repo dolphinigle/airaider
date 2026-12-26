@@ -67,7 +67,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Garden gnome
-  concept: A painted clay gnome as tall as a person, a gold coin stuck in the money slot in his pointed red hat.
+  concept: A painted clay gnome as tall as a person, so full that gold coins spill out of the money slot in his pointed red hat.
   kind: thing
   skills:
   - [Roguery, unscrews the hat and empties him out, Work]
@@ -94,7 +94,7 @@ curios:
   rooms: [Tea party lawn, Tulip street]
   after: He sits on the small table as big as anybody else, laughing, the teacup in his hand.
 - name: Butterfly thief
-  concept: A wolfkin woman with a huge butterfly net and big glass jars on her belt, crouching and waiting for a butterfly.
+  concept: A sly wolfkin woman in a black mask, creeping along with a huge butterfly net, big jars on her belt crammed with stolen glowing butterflies.
   kind: person
   skills:
   - [Roguery, sneaks up on her and pulls her own net down over her, Walk]
@@ -103,7 +103,7 @@ curios:
   rooms: [Butterfly stables, Giant daisy meadow]
   after: She stands with her own net pulled over her down to her elbows, her wrists roped to its handle and her ears flat.
 - name: Flower of seven colours
-  concept: A single flower twice as high as a person, its seven big petals each glowing in a different colour.
+  concept: A single flower twice as high as a person, its seven big petals glittering like jewels, each in a different colour.
   kind: thing
   skills:
   - [Alchemy, takes the petals off and seals each one in a jar, Work]
@@ -122,7 +122,7 @@ curios:
   rooms: [Tea party lawn, Tulip street]
   after: Only the green leaves of the strawberry lie in the straw.
 - name: Dormouse in a silver teapot
-  concept: A fat dormouse as big as a dog, asleep in a huge silver teapot on a low table, its head and paws hanging out.
+  concept: A huge, gleaming silver teapot with golden flowers on a low table, a fat dormouse as big as a dog asleep in it.
   kind: animal
   skills:
   - [Animal Handling, lifts it out onto a cushion so gently that it sleeps on, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Giant daisy meadow, Dandelion hill]
   after: The bluebell hangs there empty, with one last drop at its edge.
-- name: Branch of dagger thorns
-  concept: A cut rose branch as thick as a leg lying across a sawhorse, its thorns as long as daggers.
-  kind: thing
+- name: Fairy asleep in a tulip
+  concept: A fairy knight in golden armour, fast asleep in a giant open tulip, snoring, one arm hanging out and his spear fallen to the ground.
+  kind: person
   skills:
-  - [Crafting, saws the thorns off and gives each a wooden handle, Work]
-  - [Ranged, cuts the thorns off and makes arrows and darts of them, Work]
+  - [Crafting, breaks the spear and ties the petals shut around him with a rope, Work]
+  - [Tailoring, breaks the spear and sews the petals shut around him, Work]
   holds: [next fight easier]
   rooms: [Thorn maze, Rose garden]
-  after: The branch on the sawhorse is bare, with a pale spot where each thorn was.
+  after: The tulip is shut tight around him, only his sleeping face looks out at the top, and his spear lies broken below.
 - name: Frightened giant butterfly
-  concept: An orange butterfly as big as a horse tied to a post, beating its wings so wildly that the wind throws everybody down.
+  concept: An orange butterfly as big as a horse tied to a post, its wildly beating wings blowing a storm of thorns right across the path.
   kind: animal
   skills:
   - [Animal Handling, strokes its soft neck and loosens the rope, Work]
@@ -158,16 +158,16 @@ curios:
   rooms: [Butterfly stables, Dandelion hill]
   after: It sits quietly beside the post with folded wings, the rope lying on the ground.
 - name: Fairy croquet player
-  concept: A fairy lady in a huge flowered hat with a croquet hammer and a red ball, who calls the guards if nobody will play.
+  concept: A cross fairy lady in a huge flowered hat, a croquet hammer in one hand, blowing a silver whistle to call the guards.
   kind: person
   skills:
   - [Negotiation, begs her for a lesson and praises every stroke, Talk]
   - [Leadership, declares her the winner and leads three loud cheers for her, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Tea party lawn, Rose garden]
-  after: She beams with joy and hugs her hammer, one foot on the red ball.
+  after: She beams with joy and hugs her hammer, one foot on a red ball, and the whistle hangs around her neck.
 - name: Giant robin
-  concept: A robin as big as an ox with a bright red breast, its sharp beak wide open to peck at everything that moves.
+  concept: A robin as big as an ox with a bright red breast, stabbing its sharp beak down on the path at whoever walks by.
   kind: animal
   skills:
   - [Nature, digs up a fat worm for it, Work]

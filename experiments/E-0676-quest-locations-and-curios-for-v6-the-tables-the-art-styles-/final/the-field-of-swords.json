@@ -181,18 +181,18 @@
    "after": "The little iron door stands open, and there is nothing behind it."
   },
   {
-   "name": "Tired sword polisher",
-   "concept": "A wolfkin man with a cloth and an oil can, holding one shining sword beside a wheelbarrow of rusty ones.",
+   "name": "Buried sword polisher",
+   "concept": "A wolfkin man with an oil can, buried up to his chest under a heap of rusty swords, stretching out one hand for help.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "tells him that a good sword is for fighting, not for polishing",
+     "has everyone lift the swords off him, and he wants to stay with such people",
      "Talk"
     ],
     [
      "Negotiation",
-     "promises him that he will only ever have to polish one sword",
+     "frees him, and promises that he will only ever have to polish one sword",
      "Talk"
     ]
    ],
@@ -203,7 +203,7 @@
     "Cold sword forge",
     "Pilgrims' resting place"
    ],
-   "after": "He grins with the shining sword on his shoulder, and his cloth lies on the rusty ones."
+   "after": "He stands beside the heap of rusty swords and grins, one shining sword on his shoulder."
   },
   {
    "name": "Holy sword seller",
@@ -233,17 +233,17 @@
   },
   {
    "name": "Giant's sword point",
-   "concept": "The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel patterned like running water.",
+   "concept": "The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its steel glittering blue like running water.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts the patterned steel into bars",
+     "cuts the glittering steel into bars",
      "Work"
     ],
     [
      "Mining",
-     "breaks the patterned steel off with a pickaxe",
+     "breaks the glittering steel off with a pickaxe",
      "Work"
     ]
    ],
@@ -336,18 +336,18 @@
    "classic": "blessing statue"
   },
   {
-   "name": "Knights' oath stone",
-   "concept": "A waist-high stone with many handprints worn deep into its top, each of them glowing softly gold.",
+   "name": "Glowing whetstone",
+   "concept": "A great round whetstone glowing red like fire, a ring of the King's knights' swords stuck around it, their blades drinking in its glow.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "lays everyone's hands in the prints and speaks the oath, and their courage grows",
-     "Work"
+     "breaks its magic with a holy light",
+     "Attack"
     ],
     [
      "Lore",
-     "knows the old oath by heart and lets everyone swear it on the stone",
+     "reads the old words on its edge backwards, and it cracks",
      "Work"
     ]
    ],
@@ -357,9 +357,9 @@
    "rooms": [
     "Gate of crossed swords",
     "Graves of the war horses",
-    "Iron glove crypt"
+    "Cold sword forge"
    ],
-   "after": "The handprints in the stone are dark and grey."
+   "after": "The whetstone is grey and cracked through, and the swords around it are brown with rust."
   },
   {
    "name": "Lightning between two banners",
@@ -421,7 +421,7 @@
   },
   {
    "name": "Ghost at a grave",
-   "concept": "The pale blue ghost of a knight, standing guard with a huge sword beside the white gravestone of his friend.",
+   "concept": "The pale blue ghost of a knight at a white gravestone, swinging his huge sword right across the path at whoever walks by.",
    "kind": "person",
    "skills": [
     [

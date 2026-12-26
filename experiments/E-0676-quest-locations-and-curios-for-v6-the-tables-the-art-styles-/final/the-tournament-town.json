@@ -155,7 +155,7 @@
   },
   {
    "name": "Box under an anvil",
-   "concept": "A heavy black anvil standing on a thick block of wood, a small iron box wedged under one end of it.",
+   "concept": "A heavy black anvil on a thick block of wood, a small iron treasure box with a golden lock wedged under one end of it.",
    "kind": "thing",
    "skills": [
     [
@@ -334,7 +334,7 @@
   },
   {
    "name": "Fine armour on stand",
-   "concept": "A suit of polished silver armour with a tall blue plume on a wooden stand, ready for some champion.",
+   "concept": "A suit of silver armour with a tall blue plume on a wooden stand, magic signs of protection glowing all over its breast and shield.",
    "kind": "thing",
    "skills": [
     [
@@ -360,7 +360,7 @@
   },
   {
    "name": "Toppling lance rack",
-   "concept": "A tall rack with thirty heavy striped lances, leaning far forward and held back by one thin string.",
+   "concept": "A tall rack toppling over beside the path, its thirty heavy striped lances crashing down one after the other right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -384,8 +384,8 @@
    "after": "The rack stands straight, with a thick rope around all the lances."
   },
   {
-   "name": "Cheering noblewoman",
-   "concept": "A noblewoman in yellow silk on a stool, waving a scarf and cheering for the King's knights until they fight twice as hard.",
+   "name": "Noblewoman with battle flag",
+   "concept": "A noblewoman in yellow silk on a stool, waving a huge red battle flag and shouting to call the King's knights into the fight.",
    "kind": "person",
    "skills": [
     [
@@ -406,11 +406,11 @@
     "Jousting field",
     "Balcony square"
    ],
-   "after": "She blows a kiss to the squad, and her scarf is tied around her head like a mercenary's."
+   "after": "She blows a kiss to the squad, the red flag tied around her head like a mercenary's scarf."
   },
   {
    "name": "Archer with foggy glasses",
-   "concept": "A cheerful archer in thick, foggy glasses, a bow in his hand and his own arrows stuck in his hat, sleeve and lunch basket.",
+   "concept": "A cheerful archer in thick, foggy glasses, shooting arrow after arrow right across the path, some of them stuck in his own hat.",
    "kind": "person",
    "skills": [
     [

@@ -180,7 +180,7 @@
   },
   {
    "name": "Farmer without a cow",
-   "concept": "A strong woman in farm clothes, sitting on a milking stool with an empty cow's halter in her hands.",
+   "concept": "A strong woman in farm clothes, sitting on a milking stool and sadly holding up an empty cow's halter to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -257,17 +257,17 @@
   },
   {
    "name": "Giant's sock",
-   "concept": "A giant's striped woollen sock, as high as a person and stiff enough to stand, with a hole in its heel.",
+   "concept": "A giant's striped woollen sock as high as a person, stuffed to overflowing with nuts, sausages and loaves of bread.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "unravels it and winds it into balls of good wool",
+     "unpicks the seam, and everything tumbles into the bags",
      "Work"
     ],
     [
      "Crafting",
-     "cuts it up into thick warm blankets",
+     "cuts the seam open and builds a sledge for all the food",
      "Work"
     ]
    ],
@@ -278,7 +278,7 @@
     "Giant's doorstep",
     "White bean blossoms"
    ],
-   "after": "Only the stiff toe of the sock is left, with loose threads hanging from it."
+   "after": "The sock hangs slack and empty, its seam open from top to bottom."
   },
   {
    "name": "Goose with golden eggs",
@@ -333,18 +333,18 @@
    "after": "The thimble is scraped clean, with a stack of empty bowls beside it."
   },
   {
-   "name": "Giant's matchbox",
-   "concept": "A giant's matchbox as long as a bed, half open, full of red-headed matches as long as spears.",
+   "name": "Giant's burning match",
+   "concept": "A giant's burning match, as long as a spear, stuck in its matchbox, and two walking plant monsters cowering away from the flame.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "gives everyone a match, for plants fear fire",
+     "swings the burning match at them, for plants fear fire",
      "Work"
     ],
     [
      "Crafting",
-     "splits the matches into handy torches for everyone",
+     "lights a whole fence of matches around them",
      "Work"
     ]
    ],
@@ -355,11 +355,11 @@
     "Giant's table top",
     "Foot of the beanstalk"
    ],
-   "after": "The matchbox stands wide open, and there is nothing in it."
+   "after": "The matches are burnt black, and the two plant monsters lie there singed and shrivelled, without a single leaf."
   },
   {
    "name": "Bursting bean pod",
-   "concept": "A swollen bean pod as tall as a person on a thick stalk, its seam cracking and hard beans pressing out like cannonballs.",
+   "concept": "A swollen bean pod on a thick stalk, firing hard beans as big as cannonballs out of its burst seam right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -410,7 +410,7 @@
   },
   {
    "name": "Giant mouse",
-   "concept": "A grey mouse as big as a cow, up on its hind legs with its long yellow teeth bared.",
+   "concept": "A grey mouse as big as a cow on the path, snapping at everyone who passes with its long yellow teeth.",
    "kind": "animal",
    "skills": [
     [

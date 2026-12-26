@@ -93,7 +93,7 @@ curios:
   rooms: ["Guests' bedroom", Water wall dining hall]
   after: He sits there beaming, the silk sleeves torn off and his old sword on his knees.
 - name: Druid with a vine
-  concept: An elf woman in a robe of green leaves, coaxing a flowering vine up a tall pole with her fingertips.
+  concept: An elf druid in a robe of leaves, smiling coldly and sending a flowering vine out like a snake to tie up the squad.
   kind: person
   skills:
   - [Nature, makes her own vine grow around her, Attack]
@@ -140,35 +140,35 @@ curios:
   rooms: [Blue flower meadow, Slim white bridge]
   after: He sits there smiling with closed eyes, and all his little jars are empty.
   classic: healer hermit
-- name: Frame of bow strings
-  concept: A wooden frame like a harp, with the wardens' new silver bow strings stretched on it.
+- name: Wardens' frost bows
+  concept: A white frame hung with the wardens' long war bows, their silver strings crackling with blue frost magic.
   kind: thing
   skills:
-  - [Tailoring, "cuts every string half through with fine scissors, so that it snaps at the first shot", Work]
-  - [Athletics, pulls so hard at every string that it will never shoot straight again, Work]
+  - [Tailoring, snips every string through with fine scissors, Work]
+  - [Athletics, pulls every string until it snaps, Work]
   holds: [next fight easier]
   rooms: ["Harp maker's workshop", Street of white houses, Open reading porch]
-  after: All the strings hang from the frame, slack and curly.
-- name: Arch of icicles
-  concept: A white stone arch hung with cracking icicles as long as spears, ready to come down on whoever walks through.
-  kind: thing
+  after: The bows hang there dull and grey, their cut strings slack and curly.
+- name: Goats kicking stones
+  concept: Three white mountain goats on top of a tall rock, kicking a hail of heavy stones down right across the way.
+  kind: animal
   skills:
-  - [Ranged, shoots them down from a safe distance, Attack]
-  - [Magic, brings them all down with one loud clap of thunder, Attack]
+  - [Ranged, shoots a branch full of juicy leaves down to them, Attack]
+  - [Magic, makes sweet grass grow all over the rock, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Crack in the mountain, Slim white bridge]
-  after: The arch is bare, with a heap of broken ice at its feet.
+  after: The three goats lie on top of the rock, chewing on green leaves, and no stone falls any more.
 - name: Elf woman spinning fog
-  concept: An elf woman in a silver robe at a white spinning wheel, spinning thick fog to hide the wardens in it.
+  concept: An elf woman in a silver robe at a white spinning wheel, spinning thick fog, out of which three armed elf warriors are already stepping.
   kind: person
   skills:
   - [Lore, "solves her riddle, and she lets the wheel stand still", Talk]
   - [Spirit, breaks the spell on her wheel with a holy light, Attack]
   holds: ["danger: next fight harder"]
   rooms: ["Harp maker's workshop", "Guests' bedroom", Street of white houses]
-  after: She sits with folded hands and a thin smile, the wheel stands still, and the fog is gone.
+  after: She sits with folded hands and a thin smile, the wheel stands still, and the fog and its warriors are gone.
 - name: Angry elf poet
-  concept: An elf man in blue velvet beside a tall reading desk, throwing heavy inkpots at everybody who does not clap for his poem.
+  concept: An elf man in blue velvet beside a tall reading desk, red with anger, hurling heavy inkpots across the path at whoever walks by.
   kind: person
   skills:
   - [Lore, recites his most famous poem by heart, Talk]

@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Merchant in a pot
-  concept: A rich merchant sitting up to his chest in a big soup pot among carrots and onions, holding his fat purse up high.
+  concept: A rich merchant sitting up to his chest in a big soup pot among carrots, holding out a fat purse that overflows with gold coins.
   kind: person
   skills:
   - [Negotiation, agrees on a fair price for getting him out, Talk]
@@ -104,7 +104,7 @@ curios:
   after: He kneels beside the bananas with a sour face, green vines wound around him from his shoulders to his knees and around his wrists.
   classic: wrapped in vines
 - name: Dripping rubber tree
-  concept: A smooth grey tree trunk with slanting cuts in its bark, thick white rubber milk running down into three wooden cups.
+  concept: A smooth grey tree trunk with slanting cuts in its bark, thick milk that shimmers like liquid pearl running down into three wooden cups.
   kind: thing
   skills:
   - [Crafting, makes a few clean new cuts and fills a bucket, Work]
@@ -113,14 +113,14 @@ curios:
   rooms: [Path of warning signs, Dark fern gully]
   after: The cuts in the bark are dry, and the three cups are empty.
 - name: Rack of wave boards
-  concept: A driftwood rack with five long painted boards for riding the waves, one of them with a huge bite taken out of it.
+  concept: A driftwood rack hung with shell necklaces, woven sun hats and bright painted wave boards, all ready to be sold.
   kind: thing
   skills:
-  - [Crafting, sands the whole boards smooth and ties them into a bundle, Work]
-  - [Artistry, "paints the faded suns on them fresh, so that they sell well", Work]
+  - [Crafting, sands the boards smooth and ties everything into one big bundle, Work]
+  - [Artistry, "paints the faded suns on the boards fresh, so that everything sells well", Work]
   holds: [goods]
   rooms: ["Reef hunters' camp", Beach below the skull]
-  after: Only the bitten board is left in the rack.
+  after: Only one board with a huge bite taken out of it is left in the rack.
 - name: Stone ape's golden banana
   concept: A mossy stone ape as big as a person, hugging a banana of solid gold tightly to its chest.
   kind: thing
@@ -139,24 +139,24 @@ curios:
   holds: [heals the squad]
   rooms: [Beach below the skull, Log drum clearing]
   after: Only bare grey stones are left, with empty leaves and fish bones on them.
-- name: Giant stinking flower
-  concept: A red flower with white spots, as wide as a cart, with a cloud of flies and green stink around it.
-  kind: thing
+- name: Hunter in his own snare
+  concept: A big reef hunter hanging upside down by one foot from a bent palm, caught in his own ape snare, his harpoon out of reach.
+  kind: person
   skills:
-  - [Tailoring, sews its petals into little bags for everyone to throw, Work]
-  - [Nature, cuts it up with a clothes peg on the nose and gives everyone a piece to throw, Work]
+  - [Tailoring, winds a long strip of sailcloth around him from his shoulders to his knees, Work]
+  - [Survival, "ties the snare fast, so that it holds until tomorrow, and wraps him up in sailcloth", Work]
   holds: [next fight easier]
   rooms: [Dark fern gully, Ship in the jungle]
-  after: Only the thick round stump of the flower is left, without petals and without flies.
-- name: Smoking fire pots
-  concept: A big basket of clay fire pots for the ape hunt, one of them cracked, with smoke and sparks already coming out of it.
+  after: He still hangs there upside down, wrapped up in sailcloth like a big caterpillar, his harpoon broken in two.
+- name: Bursting fire pots
+  concept: A big basket of clay fire pots, bursting one after another and throwing burning oil right across the way.
   kind: thing
   skills:
   - [Magic, covers the whole basket with frost, Attack]
   - [Survival, smothers the sparks with wet earth, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Path of warning signs, "Reef hunters' camp"]
-  after: The fire pots stand cold and wet in their basket, without any smoke or sparks.
+  after: The last fire pots stand cold and wet in their basket, without any smoke or sparks.
 - name: Red howler monkey
   concept: A fat red monkey on a tree stump, its cheeks blown up and its mouth wide open to howl for the whole island.
   kind: animal
@@ -167,7 +167,7 @@ curios:
   rooms: [House-high log gate, Giant banana grove]
   after: It sits on the stump with its mouth shut and its eyes half closed, looking happy.
 - name: Giant spider
-  concept: A spider as big as a cow, black with a white skull on its fat back, rearing up with dripping fangs.
+  concept: A spider as big as a cow, a white skull on its black back, striking its dripping fangs across the path at everybody who passes.
   kind: animal
   skills:
   - [Melee, strikes it down before it can bite, Attack]

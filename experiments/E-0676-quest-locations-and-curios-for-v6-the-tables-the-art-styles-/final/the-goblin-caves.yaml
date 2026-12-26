@@ -85,7 +85,7 @@ curios:
   rooms: [Rat racing cave, Grinning cave mouth]
   after: The two sit on the ground facing each other with empty hands, and the box is gone.
 - name: Wriggling sack
-  concept: A big wriggling sack closed with a chain and a padlock, two fine riding boots sticking out of a hole in it.
+  concept: A big wriggling sack closed with a chain and a padlock, two kicking legs in fine riding boots sticking out of a hole in it.
   kind: thing
   skills:
   - [Roguery, picks the padlock, Work]
@@ -95,7 +95,7 @@ curios:
   after: A laughing elf man with messy hair sits in the open sack, his arms stretched out.
   classic: bag that wriggles
 - name: Orc foreman
-  concept: A muscular orc man with a whistle and a whip in his belt, sitting on a heap of rope ladders and counting on his fingers.
+  concept: A muscular orc man on a heap of rope ladders, a whip in his fist, shouting orders and counting on his fingers.
   kind: person
   skills:
   - [Lore, "sets him a hard sum, and wraps him up while he counts", Talk]
@@ -103,8 +103,8 @@ curios:
   holds: [captive]
   rooms: [Crooked goblin mine, Rope bridge shaft]
   after: He sits wrapped in a rope ladder from his shoulders to his knees, his hands tied, still frowning at his fingers.
-- name: Shaggy cave troll
-  concept: A big troll sitting with tangled silver hair down to his feet, unable to see anything through it.
+- name: Troll with silver hair
+  concept: A big troll sitting under a mane of real silver hair, which shines and glitters and hangs down over his face to his feet.
   kind: person
   skills:
   - [Tailoring, cuts off the precious silver hair with big scissors, Work]
@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Underground village, Starry cave lake]
   after: She folds her hands with a proud smile behind three empty pots.
-- name: Goblin stink bombs
-  concept: A wooden crate full of clay balls with corks in them, thin green steam creeping out.
-  kind: thing
+- name: Goblin in giant armour
+  concept: A goblin guard in armour far too big for him, fallen flat on his back and kicking like a beetle, his sword out of reach.
+  kind: person
   skills:
-  - [Alchemy, makes them twice as strong and shares them out to throw, Work]
-  - [Ranged, picks out the best ones and shows everyone how to aim them, Work]
+  - [Alchemy, glues every joint of the armour with quick pitch, Work]
+  - [Ranged, "knocks his visor shut with one good shot, and it jams", Attack]
   holds: [next fight easier]
   rooms: [Crooked goblin mine, Rope bridge shaft]
-  after: The crate is empty, with a last green wisp over it.
+  after: The visor of the big armour is shut, and the goblin lies still inside, only two angry eyes shining through the slit.
 - name: Goblin with bagpipes
   concept: A goblin with fat cheeks playing bagpipes so horribly that stones crack and cups break around him.
   kind: person
@@ -167,7 +167,7 @@ curios:
   rooms: [Goblin soup cave, Wall of sleeping holes]
   after: He sits on one of the lids and slurps soup out of the other.
 - name: Giant badger
-  concept: A badger as big as a bear in a spiked goblin collar, growling with its claws in the ground.
+  concept: A badger as big as a bear in a spiked goblin collar, slashing its long claws right across the path, earth flying everywhere.
   kind: animal
   skills:
   - [Animal Handling, speaks softly to it and feeds it out of the hand, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Smoke hole cave, Grinning cave mouth]
   after: It lies on its side with a full round belly, snoring.
 - name: Door with many knobs
-  concept: A thick round door in a stone frame, covered with thirty different doorknobs, of which only one can be real.
+  concept: A thick round door in a stone frame, shut tight across the whole way and covered with thirty different doorknobs.
   kind: thing
   skills:
   - [Survival, sees which knob is greasy from many hands, Work]

@@ -329,18 +329,18 @@
    "after": "The stone tub is scraped empty, and the towels lie in a muddy heap."
   },
   {
-   "name": "Bubbling tar barrel",
-   "concept": "An open barrel of hot, bubbling black tar with a row of empty clay jars in front of it.",
-   "kind": "thing",
+   "name": "Demon stuck in tar",
+   "concept": "A big horned demon guard who has fallen into a barrel of bubbling black tar, stuck up to his armpits and stretching for his spear.",
+   "kind": "person",
    "skills": [
     [
      "Alchemy",
-     "makes the tar extra sticky and fills jars to throw at the demons' feet",
+     "throws in a powder that turns the tar as hard as stone",
      "Work"
     ],
     [
      "Crafting",
-     "fills the jars and ties them up for throwing, so that demons stick fast",
+     "nails the barrel shut around his neck with thick boards",
      "Work"
     ]
    ],
@@ -351,12 +351,12 @@
     "Soap cellar",
     "Huts on stilts"
    ],
-   "after": "The barrel is empty, with black drips down its side, and the jars are gone.",
+   "after": "Only his sulking horned head looks out of the shut barrel, and his spear lies broken in front of it.",
    "classic": "bubbling tar barrel"
   },
   {
    "name": "Boiling shower",
-   "concept": "A tall copper shower on its own iron foot, boiling water shooting out of its wide head on all sides.",
+   "concept": "A tall copper shower on its own iron foot, its wide head pouring a thick curtain of boiling, steaming water right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Rough bath attendant",
-   "concept": "A huge demon with a boar's head and a towel over his shoulder, cracking his knuckles beside a stone massage bench.",
+   "concept": "A huge demon with a boar's head beside a stone massage bench, cracking a long wet towel like a whip across the path.",
    "kind": "person",
    "skills": [
     [
@@ -428,7 +428,7 @@
     "Steam cave",
     "Bath changing room"
    ],
-   "after": "He sits on the stone bench with a happy grin and his big hands folded in his lap."
+   "after": "He sits on the stone bench with a happy grin, the wet towel folded in his lap."
   },
   {
    "name": "Bath ticket seller",

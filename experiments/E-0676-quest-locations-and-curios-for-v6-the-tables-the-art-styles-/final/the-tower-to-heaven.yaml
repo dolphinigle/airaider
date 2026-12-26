@@ -73,7 +73,7 @@ curios:
   rooms: [Foot of the tower, "Architects' hall"]
   after: The glass tower is empty, and the little door at its bottom is open.
 - name: Box among white bricks
-  concept: A neat stack of white bricks, one of which is really a small locked box, painted white.
+  concept: A neat stack of white bricks, one of which has a lock and hinges, for it is really a small box, painted white.
   kind: thing
   skills:
   - [Mining, taps every brick with a hammer and hears the hollow one, Work]
@@ -91,7 +91,7 @@ curios:
   rooms: [Road of white blocks, Ramp around the tower]
   after: She sits on top of the block, laughing and showing the muscles of one arm.
 - name: False prophet
-  concept: A bearded man with a golden wire halo on a stick behind his head, selling paper tickets to heaven from a wheelbarrow.
+  concept: A bearded man with a golden wire halo on a stick behind his head, selling paper tickets to heaven, his wheelbarrow already full of purses.
   kind: person
   skills:
   - [Negotiation, "asks how one rides to heaven in a wheelbarrow, and he sits down in it to show it", Talk]
@@ -138,23 +138,23 @@ curios:
   rooms: [Brickyard, Crane terrace]
   after: The fan stands still, and the straw mats in front of it are rumpled.
 - name: Crane with a brick net
-  concept: A small wooden crane with a net full of bricks on its long rope, all ready to be dropped on the guards' heads.
+  concept: A small wooden crane with a net full of bricks, hanging right above an angel guard who has fallen asleep on a stool.
   kind: thing
   skills:
-  - [Melee, cuts the rope just when the guards pass below, Attack]
-  - [Ranged, shoots the rope through just when the guards pass below, Attack]
+  - [Melee, cuts the rope through with one blow, Attack]
+  - [Ranged, shoots the rope through, Attack]
   holds: [next fight easier]
   rooms: [Ramp around the tower, Village on the tower]
-  after: The cut end of the rope dangles from the crane, and the net of bricks is gone.
+  after: The cut rope dangles from the crane over a heap of bricks, from which a dizzy angel guard sticks out his head.
 - name: Quarrelling builders
-  concept: An orc man and a catfolk woman on a heap of rubble, throwing bricks because neither understands a word of the other.
+  concept: An orc man and a catfolk woman, shouting in two languages and throwing a hail of bricks at each other right across the whole path.
   kind: person
   skills:
   - [Lore, speaks both languages and clears up the mistake, Talk]
   - [Artistry, acts out with hands and feet what each of them means, Work]
   holds: ["danger: everyone is hurt"]
   rooms: ["Builders' tent town", Hall of arches]
-  after: They sit side by side on the heap of rubble, shaking hands and laughing.
+  after: They stand side by side among the bricks, shaking hands and laughing.
 - name: Foreman with a horn
   concept: A foreman with a halo and blank glowing eyes, a slate in one hand, blowing a horn because he has counted strangers.
   kind: person
@@ -165,7 +165,7 @@ curios:
   rooms: [Hall of arches, Brickyard]
   after: He nods contentedly at his slate, and the horn hangs at his belt.
 - name: Overloaded elephant
-  concept: An angry grey elephant with a mountain of stone blocks tied on its back, swinging its long tusks.
+  concept: An angry grey elephant with stone blocks piled high on its back, sweeping its long tusks from side to side across the whole path.
   kind: animal
   skills:
   - [Animal Handling, speaks softly to it and unties the ropes, Work]
@@ -174,12 +174,12 @@ curios:
   rooms: [Road of white blocks, "Builders' tent town"]
   after: It stands calmly with a bare back and its trunk hanging down, the stone blocks in a heap beside it.
 - name: Broken lift
-  concept: A wooden lift between two tall posts, hanging crooked just above the ground because one of its chains has snapped.
+  concept: A broken wooden lift between two tall posts, its big platform hanging down on edge from one chain and closing the way like a wall.
   kind: thing
   skills:
   - [Smithing, forges a new link and joins the chain again, Work]
   - [Athletics, heaves the platform up and hooks the chain back in, Work]
   holds: ["danger: the quest ends"]
   rooms: [Hall of arches, Village on the tower, Floor in the clouds]
-  after: The lift hangs level on two whole chains, its little gate open.
+  after: The platform hangs level on two whole chains high above the ground, and the way between the posts is free.
   classic: broken lift

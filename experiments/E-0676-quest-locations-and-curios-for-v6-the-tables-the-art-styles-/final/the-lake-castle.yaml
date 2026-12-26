@@ -138,17 +138,17 @@ curios:
   rooms: [Fish kitchen, Low arch bridge]
   after: She leans back with a proud smile, the bandages are used up, and the leeches are still in their jar.
 - name: Lady of the lake
-  concept: A beautiful woman of clear blue water, rising from a round stone basin and holding out her hands for a weapon to bless.
+  concept: A beautiful woman of clear blue water, rising from a round stone basin, golden light of blessing streaming from her open hands.
   kind: person
   skills:
   - [Spirit, kneels down and asks for her blessing, Talk]
   - [Artistry, sings her the old song of the lake, Work]
   holds: [next fight easier]
   rooms: [Water gate, Room below the lake]
-  after: She smiles with her hands folded, and golden light shines from the water of her basin.
+  after: She smiles with her hands folded, and only a last golden glimmer lies on the water of her basin.
   classic: lady of the lake
 - name: Mage with a storm
-  concept: A court mage in blue velvet and a pointed hat on a stool, a black thundercloud full of lightning growing between her hands.
+  concept: A court mage in blue velvet and a pointed hat on a stool, her black thundercloud pelting the whole way with fist-sized hailstones.
   kind: person
   skills:
   - [Magic, "turns the thundercloud to rain, right over her head", Attack]
@@ -156,17 +156,17 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Low arch bridge, Water gate, Royal barge house]
   after: She sits there soaking wet and cross, with one tiny white cloud above her hat.
-- name: Loud wet dog
-  concept: A huge, shaggy, dripping castle dog with a stick in front of its paws, barking loudly for somebody to throw it.
+- name: Dog with signal horn
+  concept: A huge, shaggy, dripping castle dog, blowing with fat cheeks into the big brass signal horn that it has stolen from the guards.
   kind: animal
   skills:
-  - [Athletics, throws the stick far away until the dog is tired, Work]
-  - [Animal Handling, plays with it and teaches it to be quiet, Work]
+  - [Athletics, throws a stick far away until the dog is tired, Work]
+  - [Animal Handling, swaps the horn for a stick and teaches it to be quiet, Work]
   holds: ["danger: next fight harder"]
   rooms: [Blue boat landing, Shore of tall reeds, Island castle yard]
-  after: It lies there happily and silently, with the stick between its teeth.
+  after: It lies there happily and silently with a stick between its teeth, and the horn lies beside it.
 - name: Armour full of crayfish
-  concept: A rusty suit of armour fished out of the lake, big crayfish snapping their claws from its visor, gloves and knees.
+  concept: A rusty suit of armour fished out of the lake, giant crayfish lunging from its visor and gloves, claws snapping right across the path.
   kind: animal
   skills:
   - [Animal Handling, takes each one behind its claws and puts it into a bucket, Work]

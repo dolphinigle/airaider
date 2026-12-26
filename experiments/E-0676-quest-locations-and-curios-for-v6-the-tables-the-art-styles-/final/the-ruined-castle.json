@@ -154,7 +154,7 @@
   },
   {
    "name": "Turning dummy with a box",
-   "concept": "A wooden practice dummy that turns on a post, a shield on one arm and a small iron box hanging from the other.",
+   "concept": "A wooden practice dummy on a post, a shield on one arm, a small locked box with golden bands on its other hand.",
    "kind": "thing",
    "skills": [
     [
@@ -175,7 +175,7 @@
     "Broken gatehouse",
     "Old training ground"
    ],
-   "after": "The dummy holds up its shield, and nothing hangs from its other arm."
+   "after": "The dummy holds up its shield, and its other hand is empty."
   },
   {
    "name": "Wounded knight",
@@ -231,7 +231,7 @@
   },
   {
    "name": "Dragon claw in a wall",
-   "concept": "A block of castle wall as high as a person, with a dragon's huge black claw broken off deep inside it.",
+   "concept": "A dragon's claw as long as a person, gleaming black with veins of glowing gold, stuck in a broken block of castle wall.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Ghost of a hero",
-   "concept": "The pale blue ghost of a knight, kneeling and holding out a shining sword to somebody who is worthy of it.",
+   "concept": "The pale blue ghost of a knight, kneeling and holding out a golden sword set with jewels to somebody who is worthy of it.",
    "kind": "person",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "The bucket lies empty on its side on the edge of the well."
   },
   {
-   "name": "Guard duty board",
-   "concept": "A tall board with a painted castle on it, and little wooden skeletons on pegs that show who stands guard where.",
-   "kind": "thing",
+   "name": "Skeletons playing cards",
+   "concept": "Two skeleton guards at a small card table, both without arms, their own arms and swords heaped in the middle as the stake.",
+   "kind": "person",
    "skills": [
     [
      "Roguery",
-     "secretly hangs them all in the furthest tower, and the guards obey",
+     "sits down with them and wins everything with a card up the sleeve",
      "Work"
     ],
     [
      "Lore",
-     "knows the old rules, and orders all the guards to the furthest tower",
+     "knows this old card game and wins the whole heap",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Broken gatehouse",
     "Knights' bedroom"
    ],
-   "after": "All the little wooden skeletons hang close together in one tower."
+   "after": "The table is bare, and the two skeletons sit there without arms or swords, looking glum."
   },
   {
    "name": "Old siege bomb",
-   "concept": "An iron ball as high as a waist, left over from the last siege, with a red glow and smoke in its cracks.",
+   "concept": "An old iron siege bomb, as high as a waist, fire and red-hot splinters shooting out of its cracks right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Grabbing ivy",
-   "concept": "A broken column wrapped in dark ivy, whose long shoots reach out like fingers and swing a rusty dagger.",
+   "concept": "A broken column wrapped in dark ivy, whose long shoots slash a rusty dagger to and fro across the path.",
    "kind": "thing",
    "skills": [
     [

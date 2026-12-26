@@ -103,7 +103,7 @@ curios:
   after: She stands locked in the pillory by her neck and both wrists, with a sour face and the price tag on her ear.
   classic: pillory
 - name: Table of snake skins
-  concept: A dressing table with a silver mirror, hung all over with thin, shining little snake skins.
+  concept: A dressing table with a silver mirror, hung all over with thin snake skins that glitter like gold and emeralds.
   kind: thing
   skills:
   - [Tailoring, rolls the thin skins up in soft cloth without tearing one, Work]
@@ -139,23 +139,23 @@ curios:
   rooms: [Stone duck pond, Stone fountain park]
   after: The small tree has only green leaves left, with a few pear cores at its foot.
 - name: Rack of mirror shields
-  concept: A wooden rack with four round shields, dusty but as smooth as mirrors under the dust.
+  concept: Four round shields as bright as mirrors on a wooden rack, before them a snake-haired monster, turned to stone by its own reflection.
   kind: thing
   skills:
   - [Smithing, "polishes them until they throw back every evil look, and gives them out", Work]
   - [Melee, gives them out and shows everyone how to fight with a shield like that, Work]
   holds: [next fight easier]
   rooms: [Hall of covered mirrors, "Stone guards' gate"]
-  after: The rack is empty, with a grey polishing cloth hanging from it.
+  after: The wooden rack is empty, and the stone monster still stares at it in horror.
 - name: Cursed grey crystal
-  concept: A tall grey crystal sending out cold grey light, with a ring of little birds around it, all turned to stone.
+  concept: A tall grey crystal, its cold grey light falling right across the way and turning a flock of little birds in it to stone.
   kind: thing
   skills:
   - [Magic, drives a spell into it until it splits, Attack]
   - [Ranged, splits it with one hard shot from outside its light, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Stone fountain park, Stone tree road]
-  after: The crystal is split from top to bottom, and its grey light has gone out.
+  after: The crystal is split from top to bottom, its grey light has gone out, and the little stone birds lie beside it.
 - name: Stone night watchman
   concept: A stone night watchman with one living arm, swinging a loud wooden rattle to wake the whole street.
   kind: person
@@ -166,7 +166,7 @@ curios:
   rooms: [Stone washing street, "Stone guards' gate", Stone tavern]
   after: His arm hangs down quietly, and the wooden rattle lies at his feet.
 - name: Medusa with a veil
-  concept: A beautiful woman in green silk with living snakes for hair, sitting on a stone chair and slowly lifting the veil from her eyes.
+  concept: A beautiful woman with snakes for hair, lifting her veil on a stone chair, a green ray from her eyes shooting right across the way.
   kind: person
   skills:
   - [Artistry, "praises her stone people like a great lover of art, and she lowers the veil", Talk]

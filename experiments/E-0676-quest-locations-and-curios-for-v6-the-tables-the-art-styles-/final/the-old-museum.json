@@ -179,7 +179,7 @@
   },
   {
    "name": "Bone scholar",
-   "concept": "A big orc man with round glasses and a bow tie, kneeling before the skeleton of a big lizard, one bone too many in his hand.",
+   "concept": "A big orc scholar in round glasses before a crooked lizard skeleton, a last bone in his hand, looking helplessly at the squad.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Monster's eye in a jar",
-   "concept": "A huge yellow eye floating in a round glass jar on an iron stand, looking at everybody who passes.",
+   "concept": "A monster's huge eye, golden and sparkling like a jewel, floating in a round glass jar on an iron stand.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Glowing sword in a case",
-   "concept": "A sword glowing bright blue, floating upright in a tall glass case with three locks.",
+   "concept": "A sword with a golden handle full of rubies, glowing bright blue and floating upright in a tall glass case with three locks.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The glass case stands open, and the old pot is scraped clean."
   },
   {
-   "name": "Gargoyle cut in half",
-   "concept": "A stone gargoyle sawn in half from head to foot on a wooden stand, to show visitors what it looks like inside.",
+   "name": "Stone guard in pieces",
+   "concept": "A big stone guard taken apart for repair, its growling head, its arms and its legs lying in a heap around its body.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "finds its heart and shows everyone where to strike",
+     "puts it together again, with every arm and leg in the wrong place",
      "Work"
     ],
     [
      "Mining",
-     "reads the cracks in the stone and shows everyone where to strike",
+     "fixes the pieces with mortar, every one of them in the wrong place",
      "Work"
     ]
    ],
@@ -350,13 +350,14 @@
    ],
    "rooms": [
     "Statue repair workshop",
+    "Cellar of bad copies",
     "Museum front"
    ],
-   "after": "A long wooden pointer sticks in the small dark heart of the half gargoyle."
+   "after": "The stone guard is put together all wrong, with its arms where its legs should be and its head upside down."
   },
   {
    "name": "Poison butterflies",
-   "concept": "A broken glass case on legs, with a cloud of bright purple butterflies fluttering out of it and dropping poison dust.",
+   "concept": "A broken glass case on legs, bright purple butterflies pouring out of it and shaking glowing poison dust right across the way.",
    "kind": "animal",
    "skills": [
     [
@@ -381,7 +382,7 @@
   },
   {
    "name": "Dancing music box",
-   "concept": "A golden music box as big as a chest, its lid open and a little dancer turning in it, its tune waking the statues.",
+   "concept": "A golden music box as big as a chest, a little dancer turning in it, and two stone knights beside it raising their heads.",
    "kind": "thing",
    "skills": [
     [
@@ -403,11 +404,11 @@
     "Armour gallery",
     "Hall of marble heroes"
    ],
-   "after": "The lid of the music box is shut, and it makes no sound."
+   "after": "The lid of the music box is shut, and the two stone knights stand still again with bowed heads."
   },
   {
    "name": "Mummy in a coffin",
-   "concept": "A mummy climbing out of a painted coffin that stands upright, its bandaged arms stretched out to grab.",
+   "concept": "A mummy leaning out of a painted upright coffin, its long bandaged arms grabbing at everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
@@ -432,7 +433,7 @@
   },
   {
    "name": "Stuffed mammoth",
-   "concept": "A huge stuffed mammoth with moth holes and glass eyes, standing right across the way.",
+   "concept": "A huge stuffed mammoth with moth holes and glass eyes, wedged between two marble pillars and filling the whole way.",
    "kind": "thing",
    "skills": [
     [

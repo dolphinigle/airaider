@@ -203,7 +203,7 @@
   },
   {
    "name": "Dancer at ribbon pole",
-   "concept": "An elf sword dancer in green silk with a wooden sword, practising her steps around a tall pole hung with coloured ribbons.",
+   "concept": "An elf sword dancer of the wardens, whirling around a pole of coloured ribbons and slashing a straw mercenary to pieces.",
    "kind": "person",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The tree has only green leaves left, with a heap of peels and stones at its foot."
   },
   {
-   "name": "Season dial",
-   "concept": "A round stone dial on a post, carved with a blossom, a sun, a leaf and a snowflake, with a heavy bronze arrow.",
-   "kind": "thing",
+   "name": "Warden in a snowman",
+   "concept": "An elf warden frozen fast in a snowman up to his chin, cursing at the squad, his bow and arrows hanging on its stick arm.",
+   "kind": "person",
    "skills": [
     [
      "Athletics",
-     "heaves the arrow round to the sun, and the wardens grow hot and sleepy",
+     "rolls a second big snowball around him and takes the bow",
      "Work"
     ],
     [
      "Lore",
-     "sets the arrow to high summer, and the wardens grow hot and sleepy",
+     "says the winter rhyme that turns snow to ice, and takes the bow",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Snowed-in fir wood",
     "Thawing brook"
    ],
-   "after": "The arrow points straight at the carved sun, and the whole dial glows with heat."
+   "after": "He sits twice as deep in thick, icy snow, only his cross eyes and nose looking out, and his bow and arrows are gone."
   },
   {
    "name": "Popping corn plant",
-   "concept": "A tall corn plant in burning summer heat, its cobs bursting one after another and shooting hot popcorn in all directions.",
+   "concept": "A tall corn plant in burning summer heat, its cobs bursting one after another and shooting hot popcorn right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Druid with ice flute",
-   "concept": "An elf man in white furs on a block of ice, lifting a flute of ice to call a blizzard down on the squad.",
+   "concept": "An elf man in white furs on a block of ice, playing a flute of ice, three armed warriors of snow already rising around him.",
    "kind": "person",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Snowed-in fir wood",
     "Thawing brook"
    ],
-   "after": "He sits there with a red nose and empty hands, and the ice flute lies in pieces at his feet."
+   "after": "He sits there with a red nose, the ice flute in pieces at his feet, and his warriors are only three heaps of snow."
   },
   {
    "name": "Giant angry turkey",
-   "concept": "A turkey as tall as a person, its tail spread wide and its head bright red, scraping the ground with sharp claws.",
+   "concept": "A turkey as tall as a person on the path, its head bright red, kicking its sharp claws out at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

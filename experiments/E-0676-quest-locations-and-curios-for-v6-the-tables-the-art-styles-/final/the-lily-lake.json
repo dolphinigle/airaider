@@ -178,7 +178,7 @@
   },
   {
    "name": "Duck in a captain's hat",
-   "concept": "A white duck in a captain's hat that is far too big for it, standing very straight and saluting with one wing.",
+   "concept": "A white duck in a captain's coat and hat far too big for it, weeping fat tears and pleading to the squad with folded wings.",
    "kind": "person",
    "skills": [
     [
@@ -199,7 +199,7 @@
     "Trapped paddle boat",
     "Overgrown canal lock"
    ],
-   "after": "A proud woman in a captain's coat and the same hat stands there saluting, a few white feathers in her hair.",
+   "after": "A proud woman in the same coat and hat stands there saluting, a few white feathers in her hair.",
    "classic": "person cursed into an animal"
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "name": "Giant frog",
-   "concept": "A green frog as big as a cow with a small golden crown on its head, its lips pushed out for a kiss.",
+   "concept": "A green frog as big as a cow, wearing a golden crown full of sparkling jewels.",
    "kind": "animal",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "Only bones, crumbs and flat cushions are left in the boat."
   },
   {
-   "name": "Weed-cutting boat",
-   "concept": "A small flat boat with a crank and two huge rusty scissor blades at its front, made to cut water plants.",
+   "name": "Monster in the scissors",
+   "concept": "A small boat with two huge scissor blades at its front, a wriggling water plant monster caught fast between them.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "grinds the blades sharp, to cut down the plants ahead",
+     "grinds the blades sharp, and they snap shut",
      "Work"
     ],
     [
      "Crafting",
-     "mends the crank and scrapes the blades clean, to cut down the plants ahead",
+     "turns the stiff crank until the blades snap shut",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Overgrown canal lock",
     "Trapped paddle boat"
    ],
-   "after": "The two blades shine, sharp and wide open."
+   "after": "The blades are shut, and the monster lies in front of them as a limp heap of chopped green leaves."
   },
   {
    "name": "Tub of electric eels",
-   "concept": "A wooden tub full of blue eels, with little bolts of lightning jumping out of the water.",
+   "concept": "A wooden tub full of blue eels, thick bolts of lightning leaping out of the water right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Giant heron",
-   "concept": "A grey heron taller than a person, its neck drawn back to stab with a beak like a spear.",
+   "concept": "A grey heron taller than a person on the path, stabbing at everyone who passes with a beak like a spear.",
    "kind": "animal",
    "skills": [
     [
@@ -430,18 +430,18 @@
    "after": "It stands quietly on one leg, its long beak tucked into its feathers."
   },
   {
-   "name": "Broken raft",
-   "concept": "A raft of thick logs, the only way over the lake, its ropes rotten and its logs sliding apart.",
+   "name": "Raft across the way",
+   "concept": "A broken raft, heaved up on its edge right across the path by giant lily stems, pink flowers growing all over its thick logs.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "pushes the logs together and ties them with new rope",
+     "ties the loose logs together and lays the raft down like a bridge",
      "Work"
     ],
     [
      "Survival",
-     "ties the logs together again with ropes of twisted reeds",
+     "mends it with ropes of twisted reeds and lays it down like a bridge",
      "Work"
     ]
    ],
@@ -453,7 +453,7 @@
     "Reed tunnel",
     "Trapped paddle boat"
    ],
-   "after": "The raft is firm and straight, tied with thick new ropes, a long pole lying ready on it.",
+   "after": "The raft lies flat and firm, tied with thick new ropes, and the way over it is open.",
    "classic": "raft to mend"
   }
  ]

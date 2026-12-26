@@ -65,23 +65,23 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Collector of human things
-  concept: A merwoman proudly showing an old boot, a fork and a chamber pot on a table, with a purse of gold to buy more.
+  concept: A merwoman at a table, hugging an old boot and a fork like treasures, with a big heap of gold coins to buy more.
   kind: person
   skills:
-  - [Negotiation, sells her a bent spoon for the whole purse, Talk]
+  - [Negotiation, sells her a bent spoon for the whole heap of gold, Talk]
   - [Lore, "explains to her what a spoon is for, and she buys it at once", Talk]
   holds: [gold]
   rooms: ["Merfolk's shell market", Ship on the roofs]
-  after: She holds a bent spoon up to the light like a jewel, and the purse is gone from the table.
+  after: She holds a bent spoon up to the light like a jewel, and the gold is gone from the table.
 - name: Thinker on a box
-  concept: A marble statue of a bald old thinker with his chin in his hand, sitting on a small iron box.
+  concept: A marble statue of a bald old thinker with his chin in his hand, sitting on a small locked treasure chest with golden bands.
   kind: thing
   skills:
-  - [Athletics, lifts the statue off and pulls the box out, Work]
-  - [Mining, levers the statue up with a pickaxe and pulls the box out, Work]
+  - [Athletics, lifts the statue off and pulls the chest out, Work]
+  - [Mining, levers the statue up with a pickaxe and pulls the chest out, Work]
   holds: [loot box]
   rooms: [Street of drowned columns, Room with a sea wall]
-  after: The marble thinker sits flat on the ground, still thinking, and the box is gone.
+  after: The marble thinker sits flat on the ground, still thinking, and the chest is gone.
 - name: Man in a fish bowl
   concept: An elf man sitting in a giant round glass bowl with sand and a tiny castle, kept as a pet by the merfolk.
   kind: person
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Street of rain, Coral flower beds]
   after: It sits there content, with folded arms, the used towels in a heap and the bottles empty.
-- name: Rack of tridents
-  concept: A marble rack with a row of six sharp bronze tridents, the weapons of the city guard.
-  kind: thing
+- name: Guard caught in clams
+  concept: A sharkman guard in bronze armour, one foot and one hand caught fast in two giant clams, his trident out of reach on the ground.
+  kind: person
   skills:
-  - [Smithing, "bends every prong into a hook, so that the guards cannot fight with them", Work]
-  - [Crafting, "bends the prongs around each other in a vice, so that the guards cannot fight with them", Work]
+  - [Smithing, "bends his trident around both clams, so that they stay shut", Work]
+  - [Crafting, wedges both clams shut with his own bent trident, Work]
   holds: [next fight easier]
   rooms: ["Sea king's stairs", Edge of the great bubble]
-  after: The tridents still stand in the rack, but all their prongs are bent and twisted.
+  after: He sits there sulking, stuck in the two shut clams, with his trident bent around them like a ribbon.
 - name: Cracked sea pipe
-  concept: A thick marble water pipe on two blocks, with a long crack from which the sea shoots out, hard enough to break bones.
+  concept: A thick marble water pipe on two blocks, the sea shooting out of a long crack right across the way, hard enough to break bones.
   kind: thing
   skills:
   - [Smithing, hammers a plate of lead around the crack, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Trident hall, "Sea king's stairs"]
   after: The glass tank is empty, and the hammer hangs down without touching the bell.
 - name: Hungry sharkman
-  concept: A sharkman at a small marble table with a napkin around his neck, a plate of seaweed pushed aside, staring at the squad's legs.
+  concept: A hungry sharkman with a napkin around his neck, leaning over his plate of seaweed and biting at every leg that passes.
   kind: person
   skills:
   - [Cooking, seasons his seaweed until it smells better than legs, Work]

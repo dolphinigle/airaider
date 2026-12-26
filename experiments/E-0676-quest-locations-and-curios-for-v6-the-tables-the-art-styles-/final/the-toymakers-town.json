@@ -255,17 +255,17 @@
   },
   {
    "name": "Cart of toys",
-   "concept": "A small red handcart piled high with wind-up mice, tin soldiers, spinning tops and dolls, some of them scratched.",
+   "concept": "A small red handcart piled high with brand-new wind-up mice, tin soldiers, spinning tops and dolls, each with a price tag.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "bends the broken springs right, so that every toy can be sold",
+     "oils all the springs, so that every toy can be sold",
      "Work"
     ],
     [
      "Artistry",
-     "paints the scratched ones anew, so that every toy can be sold",
+     "paints the last ones, so that every toy can be sold",
      "Work"
     ]
    ],
@@ -331,17 +331,17 @@
   },
   {
    "name": "Sleeping toy soldiers",
-   "concept": "Three wooden soldiers as big as people, sitting in a row on a bench, golden keys turning slowly in their backs.",
+   "concept": "Three big wooden toy soldiers snoring in a row on a bench, their guns on the ground, golden wind-up keys sticking out of their backs.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "knows how the toymakers built them, and turns the keys backwards",
+     "knows how the toymakers built them, and draws the keys out without waking them",
      "Work"
     ],
     [
      "Spirit",
-     "calls the restless little spirits out of the wood",
+     "calls the restless little spirits out of the wood, and the keys drop out",
      "Attack"
     ]
    ],
@@ -352,11 +352,11 @@
     "Toy castle gate",
     "Clockmaker's shop"
    ],
-   "after": "They hang forward on the bench with drooping arms, and their keys stand still."
+   "after": "They hang limp over the bench with drooping arms, and there are no keys in their backs."
   },
   {
    "name": "Spinning top with blades",
-   "concept": "A painted metal top as tall as a person, humming and spinning on its point, with a ring of sharp blades around its middle.",
+   "concept": "A painted metal top as tall as a person, whirling to and fro and slashing at everyone on the way with a ring of blades.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Jack-in-the-box",
-   "concept": "A painted box as high as a person's waist, a grinning clown leaning out on a spring, a boxing glove on each hand.",
+   "concept": "A waist-high painted box, a grinning clown shooting out of it on a spring and punching right across the way with two boxing gloves.",
    "kind": "thing",
    "skills": [
     [

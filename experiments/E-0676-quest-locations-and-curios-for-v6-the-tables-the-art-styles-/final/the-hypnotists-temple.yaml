@@ -73,7 +73,7 @@ curios:
   rooms: ["Pilgrims' porch", Eye gate]
   after: "The funnel stands there empty, with not one coin rolling in it."
 - name: Spinning wheel with a box
-  concept: "A black and white wheel with curved spokes, as high as a person, spinning on a stand, a small box fixed in its middle."
+  concept: A black and white spiral wheel as high as a person, spinning on a stand, a small locked treasure chest fixed in its middle.
   kind: thing
   skills:
   - [Ranged, stops the wheel with an arrow between its spokes, Attack]
@@ -82,14 +82,14 @@ curios:
   rooms: [Candle spiral room, Little pendulum hall]
   after: "The wheel stands still, with an empty hook in its middle."
 - name: Clucking orc
-  concept: "A huge orc man in leather armour, squatting on a nest of straw with his elbows out like wings and spirals in his eyes."
+  concept: A huge orc adventurer with a backpack, sitting on a nest of eggs like a hen under a spell, looking at the squad for help.
   kind: person
   skills:
   - [Doctor, wakes him up with a sharp smelling salt, Work]
   - [Cooking, "shows him a roast chicken, and he wakes up with a scream", Work]
   holds: [recruit]
   rooms: [Spiral hedge garden, Sleepers' hall]
-  after: "He sits in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair."
+  after: He stands in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair.
 - name: Hypnotist
   concept: "A woman with silver hair and a black velvet coat on a high-backed chair, smiling and swinging a golden watch on a chain."
   kind: person
@@ -101,7 +101,7 @@ curios:
   after: "She sits tied to her chair with thick rope, her watch chain around her head and the watch dangling before her crossed eyes."
   classic: hypnotist; tied to a chair
 - name: Giant spiral shell
-  concept: "A spiral sea shell as high as a person, turned to stone and glowing purple from the inside."
+  concept: A spiral sea shell as high as a person, made of glittering purple crystal and glowing from the inside.
   kind: thing
   skills:
   - [Mining, breaks the glowing outer rings off with a pickaxe, Work]
@@ -109,8 +109,8 @@ curios:
   holds: [material]
   rooms: [Spiral hedge garden, Spiral hill path]
   after: "Only the dull stone middle of the shell is left, without any glow."
-- name: Stack of spiral pyjamas
-  concept: A wooden bench with a high stack of fresh pyjamas, all with purple spirals, for visitors who will soon be asleep.
+- name: Stack of silk pyjamas
+  concept: A wooden bench stacked high with new silk pyjamas, soft slippers and warm blankets.
   kind: thing
   skills:
   - [Tailoring, folds them small and ties them into bundles, Work]
@@ -119,11 +119,11 @@ curios:
   rooms: ["Pilgrims' porch", "Sleepers' hall"]
   after: The wooden bench is bare except for one nightcap.
 - name: Crystal ball
-  concept: "A crystal ball as big as a pumpkin on a golden stand, with a purple eye inside that stares at everyone."
+  concept: A crystal ball as big as a pumpkin on a golden stand set with rubies, a tiny starry sky glittering inside it.
   kind: thing
   skills:
-  - [Spirit, "says a prayer until the eye closes, and takes the ball", Work]
-  - [Lore, "knows that it obeys whoever stares longer, and wins", Work]
+  - [Spirit, "says a prayer until the magic in it sleeps, and takes the ball", Work]
+  - [Lore, knows the old word that makes the golden stand let go of it, Work]
   holds: [valuable item]
   rooms: [Candle spiral room, Wavy room]
   after: The golden stand is empty.
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Guards' coffee room", "Pilgrims' porch"]
   after: "The pot is empty over cold coals, and the cups are used."
-- name: Giant metronome
-  concept: "A wooden metronome taller than a person, ticking fast, which sets the pace at which the thralls fight."
-  kind: thing
+- name: Self-hypnotised guard
+  concept: A temple guard in armour before a mirror, hypnotised by his own swinging watch, swaying with spirals in his eyes and his tongue out.
+  kind: person
   skills:
-  - [Artistry, slides the weight up to the slowest beat there is, Work]
-  - [Smithing, knocks the stuck weight loose and pushes it to the top, Work]
+  - [Artistry, purrs into his ear that he is a sleepy little cat, Talk]
+  - [Lore, "says the three words that every hypnotised person obeys: sleep like a cat", Talk]
   holds: [next fight easier]
   rooms: [Little pendulum hall, "Sleepers' hall"]
-  after: "The heavy brass weight sits at the very top of the rod, and it leans to one side, almost still."
+  after: He lies curled up like a cat before the mirror and purrs in his sleep.
 - name: Razor-sharp pendulum
-  concept: A wooden frame twice as high as a person, with a golden pendulum swinging in it, its round edge as sharp as a razor.
+  concept: A tall wooden frame with a golden pendulum, its edge as sharp as a razor, swinging across the way and slashing at everyone who passes.
   kind: thing
   skills:
   - [Athletics, "jumps out of its way, catches the shaft and ties it to the post", Work]
@@ -157,7 +157,7 @@ curios:
   after: The pendulum is tied to one post of its frame with thick rope and hangs still.
   classic: swinging blade
 - name: Spellbound ram
-  concept: "A big white ram with purple spirals in its eyes and huge curled horns, its head lowered to charge."
+  concept: A big white ram with purple spirals in its eyes, standing on the path and ramming its huge curled horns at everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, shades its eyes with a hand until the spirals fade, Work]

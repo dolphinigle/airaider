@@ -82,14 +82,14 @@ curios:
   rooms: [Coral garden, Bare sea bed]
   after: The hatch of the diving bell stands open, and the bench inside is empty.
 - name: Kraken hunter
-  concept: A big orc with a wooden leg and a harpoon across his knees, sitting on a crate and looking gloomy.
+  concept: A gloomy orc with a wooden leg and a harpoon, sitting on his smashed little boat and holding up his thumb for a lift.
   kind: person
   skills:
   - [Leadership, promises him that the company hunts even bigger monsters, Talk]
   - [Negotiation, offers him a good price for every monster he spears, Talk]
   holds: [recruit]
   rooms: [Edge of the whirlpool, Leaning pine shore]
-  after: He sits up on the crate with a wide grin and holds his harpoon high.
+  after: He sits up on his smashed boat with a wide grin and holds his harpoon high.
 - name: Shoe buckle thief
   concept: A dragonkin woman in a long leather coat, leaning on a broken mast and polishing golden shoe buckles that she has stolen from drowned sailors.
   kind: person
@@ -101,7 +101,7 @@ curios:
   after: She stands tied to the mast with thick rope, her wrists bound and her face sour, the golden buckles at her feet.
   classic: tied to a mast
 - name: Kraken ink
-  concept: A dead kraken no longer than a rowing boat, lying over a rock, with thick black ink dripping from it into a wooden tub.
+  concept: A dead kraken no longer than a rowing boat, lying over a rock, ink dripping from it into a tub, shimmering violet and gold.
   kind: thing
   skills:
   - [Alchemy, pours the ink into bottles and seals them with wax, Work]
@@ -111,14 +111,14 @@ curios:
   after: The kraken lies over the rock pale and flat, and the tub is empty.
   classic: kraken ink
 - name: Crate of accordions
-  concept: An open crate with a dozen sailors' accordions in wet straw, wheezing softly with every gust of wind.
+  concept: An open crate full of fine sailors' accordions in straw, with red bellows and shining brass buttons, as good as new.
   kind: thing
   skills:
   - [Artistry, tries them all and takes the ones that are in tune, Work]
-  - [Crafting, mends the wet bellows and packs them up, Work]
+  - [Crafting, oils their bellows against the salt water and packs them up, Work]
   holds: [goods]
   rooms: ["Broken ship's hold", Blue water cave]
-  after: The crate is empty except for wet straw.
+  after: The crate is empty except for straw.
 - name: Captain's silver tureen
   concept: A captain's big silver soup tureen, hung with seaweed, still standing on its little ship's table.
   kind: thing
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Blue water cave, Bare sea bed]
   after: The rock is bare and wet, with only a few pale stars left where they sat.
-- name: Rack of harpoons
-  concept: A wooden rack with six long iron harpoons in it, all of them brown with rust.
-  kind: thing
+- name: Knotted kraken
+  concept: A violet kraken as big as a cow, all its eight arms tied into one hopeless knot around a broken mast, squinting at it helplessly.
+  kind: animal
   skills:
-  - [Smithing, files the points sharp and gives everyone a harpoon, Work]
-  - [Ranged, shares them out and shows everyone how to throw one, Work]
+  - [Tailoring, pulls the knot tight and ties a second one on top, Work]
+  - [Ranged, shoots a harpoon with a rope through the knot and pulls it tight, Attack]
   holds: [next fight easier]
   rooms: [Leaning pine shore, Hanging shipwreck]
-  after: The rack is empty, with brown rust marks where the harpoons stood.
+  after: The knot is so tight that it cannot move one arm, and it has given up with its eyes shut.
 - name: Small waterspout
-  concept: A spinning column of sea water, twice as high as a person, whirling broken planks and nails around.
+  concept: A spinning column of sea water, twice as high as a person, hurling broken planks and nails over the whole path.
   kind: thing
   skills:
   - [Nature, "calms the wind, and the water falls down", Attack]
@@ -156,16 +156,16 @@ curios:
   rooms: [Ledge in the water wall, Edge of the whirlpool, Drowned temple front]
   after: Only a heap of wet planks is left.
 - name: Kraken's cook
-  concept: A beautiful woman with tentacles for hair and a kitchen apron, writing the squad on tonight's menu board for the kraken.
+  concept: A beautiful woman with tentacles for hair and a kitchen apron, ringing a big dinner bell beside a menu board that shows the squad.
   kind: person
   skills:
   - [Cooking, "gives her the recipe for a much better dish, a seaweed pie", Work]
   - [Negotiation, swears that mercenaries taste of old boots, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Drowned temple front, Coral garden]
-  after: She smiles beside the menu board, which is wiped clean.
+  after: She smiles beside the menu board, which is wiped clean, and the bell stands on the ground.
 - name: Kraken's tentacle
-  concept: A thick violet tentacle coming out of a heap of rocks, holding a rusty anchor up high, ready to strike.
+  concept: A thick violet tentacle coming out of a heap of rocks, smashing a rusty anchor down on everybody who passes.
   kind: animal
   skills:
   - [Melee, hits it until it lets go of the anchor, Attack]

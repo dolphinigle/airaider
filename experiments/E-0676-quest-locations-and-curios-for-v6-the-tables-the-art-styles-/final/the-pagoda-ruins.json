@@ -127,7 +127,7 @@
  "curios": [
   {
    "name": "Pagoda counter",
-   "concept": "A dragonkin man on a camp stool with a big abacus, who has lost count of the pagodas for the tenth time.",
+   "concept": "A dragonkin man on a camp stool, tangled up in long lists and a big abacus, looking to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -152,7 +152,7 @@
   },
   {
    "name": "Roof dragon thief",
-   "concept": "An elf woman in black, sitting on the ground and tying a rope around a heavy stone dragon from a pagoda's roof.",
+   "concept": "An elf thief in a black mask, sitting on the ground and tying a rope around a heavy stone dragon stolen from a pagoda's roof.",
    "kind": "person",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Nodding golden monk",
-   "concept": "A small golden monk on a stone block, nodding day and night, so that everyone who looks at him has to nod as well.",
+   "concept": "A fat little monk of solid gold with a long pearl necklace, nodding his head on a red silk cushion on a stone block.",
    "kind": "thing",
    "skills": [
     [
@@ -300,7 +300,7 @@
     "Hollow pagoda",
     "Iron pagoda"
    ],
-   "after": "The stone block is empty."
+   "after": "The red cushion on the stone block is empty."
   },
   {
    "name": "Wild peach tree",
@@ -328,18 +328,18 @@
    "after": "The little tree has only its leaves left, and peach stones lie on the bricks."
   },
   {
-   "name": "Crackling pagoda top",
-   "concept": "The bronze top of a pagoda stuck in the ground, with blue lightning running around its rings.",
+   "name": "Golden spear pagoda",
+   "concept": "A golden pagoda as tall as a person, streaming magic light into six palace guards' spears that stand around it and glow.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "leads the lightning into everyone's weapons, for the Empire's guards fear it",
+     "turns the stream of light around, and everything goes out",
      "Attack"
     ],
     [
      "Smithing",
-     "holds every weapon to the bronze with tongs until it crackles",
+     "knocks its golden top off with a hammer, and the light goes out",
      "Work"
     ]
    ],
@@ -350,11 +350,11 @@
     "Iron pagoda",
     "Fallen pagoda"
    ],
-   "after": "The bronze top is dark and quiet, without a single spark."
+   "after": "The pagoda is dark and has lost its top, and the six spears around it have crumbled into rust."
   },
   {
    "name": "Swaying little pagoda",
-   "concept": "A stone pagoda twice as high as a person, its five loose floors swaying and about to come down.",
+   "concept": "A stone pagoda leaning over from the far side of the path, its loose tiles and bricks raining down right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +379,7 @@
   },
   {
    "name": "Sorcerer with a compass",
-   "concept": "A court sorcerer kneeling at a big bronze compass that finds every intruder, its needle pointing straight at the squad.",
+   "concept": "A court sorcerer kneeling at a big bronze compass, its needle pointing straight at the squad, shouting for the guards and pointing too.",
    "kind": "person",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Duelist at her tea",
-   "concept": "A swordswoman in white, kneeling beside a tea tray with one hand on her sword, politely asking for a duel after this cup.",
+   "concept": "A swordswoman in white, kneeling on the path beside her tea tray, her long sword flashing out at everyone who passes.",
    "kind": "person",
    "skills": [
     [

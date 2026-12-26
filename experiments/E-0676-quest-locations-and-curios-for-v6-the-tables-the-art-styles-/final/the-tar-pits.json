@@ -178,7 +178,7 @@
   },
   {
    "name": "Mammoth hunter",
-   "concept": "A woman in hide armour, sitting on a heap of old bones with a spear on her knees, waiting for a live mammoth.",
+   "concept": "A woman in hide armour, sitting lonely on a heap of mammoth bones with her spear, waving to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Black mammoth tusk",
-   "concept": "A mammoth's skull with one huge curved tusk, which the tar has made as black and shiny as glass.",
+   "concept": "A mammoth's skull with one huge curved tusk, black and shiny as glass, with golden light glowing inside it.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The waffle iron lies open over cold ashes, and the plate is empty."
   },
   {
-   "name": "Cart of goose feathers",
-   "concept": "A wooden cart heaped high with white goose feathers.",
+   "name": "Tar slime in feathers",
+   "concept": "A wooden cart of goose feathers tipping over onto a big black tar slime, which already sticks fast in them.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "sets up a feather trap, so that the sticky slimes clump together",
+     "pulls out the pin of the cart, and all the feathers fall on it",
      "Work"
     ],
     [
      "Ranged",
-     "ties bags of feathers to arrows, to shoot at the sticky slimes",
+     "shoots out the pin of the cart, and all the feathers fall on it",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Edge of the black plain",
     "Bone dealer's shed"
    ],
-   "after": "The cart is empty except for three white feathers."
+   "after": "The cart is empty, and beside it lies a big ball of white feathers with two sad eyes."
   },
   {
    "name": "Burning tar mound",
-   "concept": "A mound of tar as high as a person's chest, burning with yellow flames and throwing off hot drops.",
+   "concept": "A burning mound of tar as high as a person's chest, a rain of flaming drops splashing out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Laughing hyena",
-   "concept": "A spotted hyena on top of a giant skull, laughing so loudly that the whole plain can hear it.",
+   "concept": "A spotted hyena on top of a giant skull, howling with laughter, black tar slimes already creeping up from all sides.",
    "kind": "animal",
    "skills": [
     [
@@ -401,11 +401,11 @@
     "Edge of the black plain",
     "Sunken wooden fort"
    ],
-   "after": "It lies flat on the skull with its mouth shut and its ears back."
+   "after": "It lies flat on the skull with its mouth shut and its ears back, and the tar slimes are gone."
   },
   {
    "name": "Tar barrel with eyes",
-   "concept": "An open barrel of bubbling tar, with two yellow eyes and a long sticky arm coming out of it.",
+   "concept": "An open barrel of bubbling tar with two yellow eyes, its long sticky arm striking out right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Ribs full of tar",
-   "concept": "A row of giant ribs standing upright like a fence, the gaps between them filled with hard black tar.",
+   "concept": "A row of giant ribs standing upright right across the way, the gaps between them filled with hard black tar.",
    "kind": "thing",
    "skills": [
     [

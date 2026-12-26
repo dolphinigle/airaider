@@ -112,11 +112,11 @@ curios:
   rooms: [Paint yard, Doll workshop]
   after: The rocking horse is completely bald, with a bare neck and no tail.
 - name: Cart of toys
-  concept: A small red handcart piled high with wind-up mice, tin soldiers, spinning tops and dolls, some of them scratched.
+  concept: "A small red handcart piled high with brand-new wind-up mice, tin soldiers, spinning tops and dolls, each with a price tag."
   kind: thing
   skills:
-  - [Smithing, "bends the broken springs right, so that every toy can be sold", Work]
-  - [Artistry, "paints the scratched ones anew, so that every toy can be sold", Work]
+  - [Smithing, "oils all the springs, so that every toy can be sold", Work]
+  - [Artistry, "paints the last ones, so that every toy can be sold", Work]
   holds: [goods]
   rooms: [Toy railway square, Toy castle gate]
   after: The red handcart is empty.
@@ -140,16 +140,16 @@ curios:
   rooms: [Little puppet theatre, Kite hill]
   after: Its belly is pressed flat, with the hollows of many sleepers in it.
 - name: Sleeping toy soldiers
-  concept: Three wooden soldiers as big as people, sitting in a row on a bench, golden keys turning slowly in their backs.
+  concept: "Three big wooden toy soldiers snoring in a row on a bench, their guns on the ground, golden wind-up keys sticking out of their backs."
   kind: thing
   skills:
-  - [Lore, "knows how the toymakers built them, and turns the keys backwards", Work]
-  - [Spirit, "calls the restless little spirits out of the wood", Attack]
+  - [Lore, "knows how the toymakers built them, and draws the keys out without waking them", Work]
+  - [Spirit, "calls the restless little spirits out of the wood, and the keys drop out", Attack]
   holds: [next fight easier]
   rooms: [Toy castle gate, "Clockmaker's shop"]
-  after: They hang forward on the bench with drooping arms, and their keys stand still.
+  after: "They hang limp over the bench with drooping arms, and there are no keys in their backs."
 - name: Spinning top with blades
-  concept: A painted metal top as tall as a person, humming and spinning on its point, with a ring of sharp blades around its middle.
+  concept: "A painted metal top as tall as a person, whirling to and fro and slashing at everyone on the way with a ring of blades."
   kind: thing
   skills:
   - [Nature, "sends a hard gust of wind against it, and it falls over", Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: ["Clockmaker's shop", Little puppet theatre, Toy railway square]
   after: Its cymbals are stuck together with a thick brown goo, and it looks at them in surprise.
 - name: Jack-in-the-box
-  concept: A painted box as high as a person's waist, a grinning clown leaning out on a spring, a boxing glove on each hand.
+  concept: "A waist-high painted box, a grinning clown shooting out of it on a spring and punching right across the way with two boxing gloves."
   kind: thing
   skills:
   - [Athletics, "pushes the clown down, shuts the lid and rolls a stone onto it", Work]

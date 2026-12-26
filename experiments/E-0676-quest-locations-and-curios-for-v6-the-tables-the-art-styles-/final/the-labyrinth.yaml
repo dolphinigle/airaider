@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Lost rich merchant
-  concept: A stout man in a fur collar, sitting on a bulging sack of gold and offering it to anybody who knows the way out.
+  concept: An open sack bulging with gold coins, a stout lost man in a fur collar sitting beside it and offering it to the squad.
   kind: person
   skills:
   - [Survival, "finds north by the moss on the walls, and draws him a map", Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Oak tree square, "Lost travellers' camp"]
   after: The stove is cold, with only an empty plate and a clean pan on it.
-- name: Stone bull on wheels
-  concept: A stone bull with lowered horns on four iron wheels, held back by one tight rope on a stone post.
+- name: Golem without his horns
+  concept: A stone golem guard with a bull's head, sitting dizzily before a cracked wall that he has charged, both his horns broken off.
   kind: thing
   skills:
-  - [Melee, "cuts the rope, and the bull thunders off into the next guards", Attack]
-  - [Ranged, "shoots through the rope, and the bull rolls off into the next guards", Attack]
+  - [Melee, knocks him out with one more blow on the head, Attack]
+  - [Ranged, knocks him out with a heavy stone from a sling, Attack]
   holds: [next fight easier]
   rooms: [Horned maze gate, Wall of bull dancers]
-  after: The stone post stands alone with the end of a cut rope, and the bull is gone.
+  after: He lies flat on his back before the cracked wall, and his eyes have gone dark.
 - name: Rolling spike drum
-  concept: A stone drum full of iron spikes, rolling back and forth between two low stone rails.
+  concept: A stone drum full of iron spikes, rolling back and forth between two low stone rails right across the way.
   kind: thing
   skills:
   - [Smithing, hammers an iron wedge under it, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Oak tree square, Flooded maze corner]
   after: He sits on the block with tears of joy in his eyes and both hands pressed over his mouth.
 - name: Harpy on a column
-  concept: "A harpy, a wild-haired woman with brown wings and eagle's claws, crouching on a broken column and scratching at everybody's face."
+  concept: A harpy, a wild-haired woman with brown wings, on a broken column, slashing with her eagle's claws at everybody who passes.
   kind: person
   skills:
   - [Tailoring, combs all the twigs and knots out of her feathers, Work]

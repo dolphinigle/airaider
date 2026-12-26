@@ -233,7 +233,7 @@
   },
   {
    "name": "Ghost ship's wheel",
-   "concept": "The steering wheel of a ghost ship on a wooden post, glowing pale green and turning to and fro by itself.",
+   "concept": "A ghost ship's steering wheel of glowing green crystal, sparkling on a wooden post and turning slowly by itself.",
    "kind": "thing",
    "skills": [
     [
@@ -333,18 +333,18 @@
    "after": "The crate is empty, with a heap of orange and lemon peel beside it."
   },
   {
-   "name": "Parrot with a secret",
-   "concept": "A big red and blue parrot on a wooden perch, covering its beak with one wing as if it must not talk.",
+   "name": "Parrot giving orders",
+   "concept": "A red and blue parrot in a tiny captain's hat, squawking orders from its perch, two puzzled pirates obediently laying down their cutlasses before it.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "feeds it nuts until it tells what the pirates are planning",
+     "feeds it nuts until it sends the two pirates to bed as well",
      "Work"
     ],
     [
      "Artistry",
-     "imitates the captain's voice until it repeats all his orders",
+     "teaches it to say in the captain's voice that everyone must go to bed",
      "Work"
     ]
    ],
@@ -355,12 +355,12 @@
     "Rum fountain square",
     "Tavern in a ship"
    ],
-   "after": "It chatters away with its beak wide open and both wings spread.",
+   "after": "The two pirates are gone, their cutlasses lie under the perch, and the parrot spreads its wings proudly.",
    "classic": "parrot who knows a secret"
   },
   {
    "name": "Snapping crabs",
-   "concept": "A crowd of big red crabs with raised claws, climbing over each other around a tall wicker basket.",
+   "concept": "A crowd of big red crabs swarming right across the path and snapping at every foot, an empty wicker basket among them.",
    "kind": "animal",
    "skills": [
     [
@@ -385,7 +385,7 @@
   },
   {
    "name": "Pirate hiring sailors",
-   "concept": "A broad pirate with a red beard at a small table, with a list and a fat purse, hiring more men for the fight.",
+   "concept": "A broad pirate with a red beard behind a small table, handing gold coins and shining new cutlasses to three grim men.",
    "kind": "person",
    "skills": [
     [
@@ -406,11 +406,11 @@
     "Hull village",
     "Rum fountain square"
    ],
-   "after": "He sits alone behind his empty list, his chin on his fists and the purse shut."
+   "after": "He sits alone at the table, his chin on his fists, the cutlasses lying unused in front of him."
   },
   {
    "name": "Slapping figurehead",
-   "concept": "A ship's figurehead on a wooden block, a carved lady with faded paint, slapping everybody who stares at her.",
+   "concept": "A ship's figurehead on a wooden block, a carved lady with long wooden arms, slapping right and left at everybody who passes.",
    "kind": "person",
    "skills": [
     [

@@ -332,18 +332,18 @@
    "after": "The shelves of the cart are nearly bare, with a few empty bottles lying on them."
   },
   {
-   "name": "Trunk of disguises",
-   "concept": "An open trunk overflowing with false beards, wigs, hats, eyepatches and ragged cloaks.",
+   "name": "Magnet and thief",
+   "concept": "A giant red magnet on a handcart, pulling the sword, daggers and belt off an angry thief, who tries to hold on to them.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "paints and dresses everyone up as thieves",
+     "Smithing",
+     "strokes it with an iron bar until it pulls twice as hard",
      "Work"
     ],
     [
-     "Tailoring",
-     "fits a ragged cloak and a hood to everyone",
+     "Crafting",
+     "turns the cart until the magnet points straight at him",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Thieves' school",
     "Thieves' roofs"
    ],
-   "after": "The trunk is empty except for one false moustache on its edge."
+   "after": "The magnet is thickly covered with daggers and swords, and the thief stands there empty-handed, holding up his trousers."
   },
   {
    "name": "Ball of fighting cats",
-   "concept": "Seven thin alley cats fighting over one fish head in a wild ball of claws and tails, scratching everybody around them.",
+   "concept": "Seven alley cats fighting over a fish head, a wild ball of claws rolling to and fro across the path and scratching everybody.",
    "kind": "animal",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Angry debt collector",
-   "concept": "A huge orc man in a tight waistcoat with a thick book of debts, cracking his knuckles, sure that the squad owes him money.",
+   "concept": "A huge orc man in a tight waistcoat, a thick book of debts under one arm, swinging his fist at everybody who passes.",
    "kind": "person",
    "skills": [
     [

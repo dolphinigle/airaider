@@ -75,7 +75,7 @@ curios:
   rooms: [Mine yard, Silver vein cave]
   after: The iron jaws stand wide open, and the lump of gold is gone.
 - name: Ghost miner at lunch
-  concept: A see-through miner sitting on a small iron box, eating a see-through sandwich.
+  concept: A see-through miner eating a sandwich, sitting on a small locked iron box, which shines right through him.
   kind: person
   skills:
   - [Crafting, builds him a better seat out of an old barrel, Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Hanging clothes room, Great water wheel]
   after: The last drops fall from the tin bucket, and the tank has stopped steaming.
-- name: Rack of miners' helmets
-  concept: A wooden rack with a row of dented iron helmets, each with a stump of candle on its front.
-  kind: thing
+- name: Ghost stuck in rock
+  concept: A ghost guard with a raised pickaxe, stuck up to his hips in a boulder that he wanted to walk through, raging.
+  kind: person
   skills:
-  - [Tailoring, "sews in new padding and straps, and everyone gets a helmet that fits", Work]
-  - [Survival, "puts a new candle on each, so that everyone sees the ghosts coming", Work]
+  - [Magic, makes the rock pull him in up to the neck with a spell, Attack]
+  - [Alchemy, "softens the rock with acid, and he sinks in up to the neck before it sets again", Work]
   holds: [next fight easier]
   rooms: [Hanging clothes room, "Miners' chapel"]
-  after: The rack is empty.
+  after: Only his sulking head looks out of the boulder, and his pickaxe lies on the ground.
 - name: Cracked water gate
-  concept: A high gate of planks between two posts, bulging and cracked, with black water spraying out between the boards.
+  concept: A high gate of planks between two posts, bulging and cracked, black water shooting out between the boards over the whole path.
   kind: thing
   skills:
   - [Mining, "props it up with beams, as miners do", Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Rail tunnel, Ladder shaft, "Miners' chapel"]
   after: A thick cloth covers the whole cage, and no sound comes out of it.
 - name: Ghost with a hammer
-  concept: A see-through miner beside a rock, his great hammer raised, waiting for somebody to hold the chisel for him.
+  concept: A see-through miner swinging his great hammer in wide circles at a chisel in a rock, and hitting everybody who passes instead.
   kind: person
   skills:
   - [Smithing, "holds the chisel with long tongs, as a smith would", Work]

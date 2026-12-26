@@ -178,7 +178,7 @@
   },
   {
    "name": "Pine cone painter",
-   "concept": "A big orc woman in a soldier's shirt, sitting on a bucket before a heap of pine cones and painting them white for the parade.",
+   "concept": "A big orc woman in a soldier's shirt before a mountain of pine cones, a brush of white paint in her hand, looking up pleadingly.",
    "kind": "person",
    "skills": [
     [
@@ -204,7 +204,7 @@
   },
   {
    "name": "Army cook",
-   "concept": "A proud catfolk man in a cook's white apron, leaning on a thick wooden post and tasting his own soup from a ladle.",
+   "concept": "A proud catfolk man in a cook's apron over his blue uniform, leaning on a thick wooden post and tasting his soup from a ladle.",
    "kind": "person",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "classic": "stew pot"
   },
   {
-   "name": "Rack of blue uniforms",
-   "concept": "A rack on wheels with a row of blue soldiers' coats and a shelf of black hats above them.",
-   "kind": "thing",
+   "name": "Bathing soldier",
+   "concept": "A soldier singing with closed eyes in a small tub, up to his neck in foam, his blue uniform and sword on a stool.",
+   "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "alters the coats until the whole squad looks like soldiers",
+     "takes the uniform and alters it for one of the squad, who can now walk among the soldiers",
      "Work"
     ],
     [
      "Artistry",
-     "dresses everyone up and teaches them to march like soldiers",
+     "sings along so loudly that he never hears his uniform and his sword leave",
      "Work"
     ]
    ],
@@ -354,12 +354,12 @@
     "Straight tent street",
     "Supply tent"
    ],
-   "after": "The rack is empty, with only bare hangers on it.",
+   "after": "He looks out of the foam with wide eyes and a red face, and the stool beside him is empty.",
    "classic": "enemy uniforms to wear"
   },
   {
    "name": "Foaming laundry kettle",
-   "concept": "A huge copper laundry kettle over a roaring fire, boiling over with a mountain of hot white foam.",
+   "concept": "A huge copper laundry kettle over a roaring fire, boiling over, a flood of hot white foam pouring from it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -415,7 +415,7 @@
   },
   {
    "name": "Tangled war horse",
-   "concept": "A huge black war horse tangled up in a fallen white tent and its ropes, kicking out wildly on all sides.",
+   "concept": "A huge black war horse on the path, tangled up in a fallen white tent, kicking with its hooves at whoever comes along.",
    "kind": "animal",
    "skills": [
     [

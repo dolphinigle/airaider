@@ -228,7 +228,7 @@
   },
   {
    "name": "Curled mammoth tusk",
-   "concept": "A single white tusk curled like a giant snail shell, higher than a person, stuck in a mound of frozen earth.",
+   "concept": "A rare mammoth tusk, higher than a person, curled like a snail shell and shimmering like a pearl, stuck in a frozen mound of earth.",
    "kind": "thing",
    "skills": [
     [
@@ -328,18 +328,18 @@
    "after": "The tub is empty, and the horn cups stand upside down on its edge."
   },
   {
-   "name": "Bone with throwing ropes",
-   "concept": "A giant leg bone stuck upright in the ground, hung with throwing ropes, each with three stones at its ends to trip up running legs.",
-   "kind": "thing",
+   "name": "Warriors under a tent",
+   "concept": "Three angry wolfkin warriors rolled up in their own fallen hide tent, only their growling heads sticking out, their axes lying out of reach.",
+   "kind": "person",
    "skills": [
     [
      "Ranged",
-     "shows everyone how to throw them around a warrior's legs",
-     "Work"
+     "throws a long rope around the whole tent and takes the axes",
+     "Attack"
     ],
     [
      "Melee",
-     "shows everyone how to swing them in a fight",
+     "hammers in tent pegs with ropes all around them and takes the axes",
      "Work"
     ]
    ],
@@ -347,24 +347,24 @@
     "next fight easier"
    ],
    "rooms": [
-    "Road of tusks",
-    "Huts on runners"
+    "Huts on runners",
+    "Road of tusks"
    ],
-   "after": "The giant bone stands there bare, with one round stone lying at its foot."
+   "after": "The tent is tied down with rope on all sides, three sour wolfkin faces look out of it, and their axes are gone."
   },
   {
    "name": "Stone-throwing rib",
-   "concept": "A giant rib bent back on a wooden frame, a basket of sharp stones on its tip, its rope about to snap.",
+   "concept": "A giant rib springing up and down on a wooden frame, flinging sharp stones out of its basket right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "winds the rope off slowly, turn by turn",
+     "catches its rope and ties the rib down, turn by turn",
      "Work"
     ],
     [
      "Athletics",
-     "holds the rib with both arms and lets it up slowly",
+     "hangs on to the rib with both arms until it stops",
      "Work"
     ]
    ],
@@ -375,11 +375,11 @@
     "Road of tusks",
     "Wall of frozen earth"
    ],
-   "after": "The rib stands up straight on its frame, and the stones lie in a heap at its foot."
+   "after": "The rib stands still on its frame, and the stones lie in a heap at its foot."
   },
   {
    "name": "Sniffing tracker",
-   "concept": "A wolfkin woman on her hands and knees, her nose close to the ground, following the squad's trail to lead the others here.",
+   "concept": "A wolfkin tracker on her knees, her nose at a fresh boot print and a horn already at her lips to call the whole pack.",
    "kind": "person",
    "skills": [
     [
@@ -400,11 +400,11 @@
     "Frozen water hole",
     "Road of tusks"
    ],
-   "after": "She sits there sneezing, with a red nose and watering eyes."
+   "after": "She sits there sneezing, with a red nose and watering eyes, the horn on the ground beside her."
   },
   {
    "name": "Mammoth with long hair",
-   "concept": "An angry brown mammoth that cannot see for the hair over its eyes, stamping and swinging its tusks.",
+   "concept": "An angry brown mammoth, blind under its long hair, sweeping its huge tusks over the path at everybody who goes by.",
    "kind": "animal",
    "skills": [
     [

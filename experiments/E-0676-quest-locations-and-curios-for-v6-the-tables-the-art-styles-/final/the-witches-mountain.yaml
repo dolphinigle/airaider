@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Spitting cauldron
-  concept: A black cauldron with two eyes and a wide mouth in its belly, spitting boiling green drops in all directions.
+  concept: A black cauldron with two eyes and a wide mouth in its belly, spitting boiling green brew right across the way.
   kind: thing
   skills:
   - [Cooking, stirs it the other way round with a pinch of salt until it calms down, Work]
@@ -76,7 +76,7 @@ curios:
   after: Its eyes and its mouth are shut, and the green brew in it is as smooth as glass.
   classic: magic cauldron
 - name: Witch with a toad
-  concept: A witch in a pointed hat, red words glowing on her arm, leaning on a lantern post and stroking a fat toad.
+  concept: A grinning witch in a pointed hat beside a lantern post, a fat toad on her arm, dripping green poison onto a red apple.
   kind: person
   skills:
   - [Magic, sends a rope winding around her and the post with a spell, Attack]
@@ -122,12 +122,12 @@ curios:
   holds: [loot box]
   rooms: ["Witches' dressing hut", Cauldron cave]
   after: The oven door hangs open, and there is nothing in the fire any more.
-- name: Black ram with sparks
-  concept: A big black ram with curled horns, so full of magic that blue sparks crackle in its long thick wool.
+- name: Ram with starry wool
+  concept: A big black ram with curled horns, its long thick wool glittering all over like a night sky full of stars.
   kind: animal
   skills:
-  - [Animal Handling, talks to it softly and combs out all the crackling wool, Talk]
-  - [Tailoring, shears off the crackling wool with silver scissors, Work]
+  - [Animal Handling, talks to it softly and combs out all the glittering wool, Talk]
+  - [Tailoring, shears off the glittering wool with silver scissors, Work]
   holds: [material]
   rooms: ["Witch's hut", Red crack, Goat skull path]
   after: The ram stands there shorn and pink, and looks greatly relieved.
@@ -149,30 +149,30 @@ curios:
   holds: [heals the squad]
   rooms: ["Broom makers' cave", "Witches' dressing hut", "Witch's hut"]
   after: The tub is scraped clean, and only cucumber peel is left on the plate.
-- name: Rope of wind knots
-  concept: A thick rope on a post with three big knots in it, a little whirlwind blowing out of every knot.
-  kind: thing
+- name: Guard turned into a toad
+  concept: A fat red toad with little devil's horns, sitting helplessly in the huge empty armour of a devil guard, his axe beside it.
+  kind: animal
   skills:
-  - [Nature, "unties the knots, and the storm will blow in the next enemies' faces", Work]
-  - [Lore, "knows this old witches' trick, and unties the knots with the wind behind the squad", Work]
+  - [Crafting, claps the helmet down over it and weighs it down with a stone, Work]
+  - [Roguery, "creeps up, claps the helmet down over it and lays a stone on top", Walk]
   holds: [next fight easier]
-  rooms: [Broom landing ledge, Goat skull path]
-  after: The rope hangs down from the post, smooth and without a single knot.
+  rooms: ["Witch's hut", Broom landing ledge]
+  after: The helmet is clapped down over the toad with a stone on top, and only two webbed feet look out from under it.
 - name: Goat-legged fiddler
-  concept: A red devil with goat's legs on a rock, playing his fiddle so wildly that all the witches will come to dance.
+  concept: A red devil with goat's legs, fiddling wildly on a rock, while skeletons with rusty swords climb out of the earth around him.
   kind: person
   skills:
   - [Artistry, dances to it until he is quite out of breath, Work]
   - [Leadership, "orders him to take a break, his first in a hundred years", Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Witches' dance floor", "Witches' feast tables"]
-  after: He leans back with closed eyes, the fiddle and the bow resting on his knees.
+  after: He leans back with closed eyes, the fiddle and the bow on his knees, and around him are only heaps of old bones.
 - name: Winged monkey
-  concept: A grey monkey with bat wings and a tiny pointed hat, holding a heavy stone high over its head.
+  concept: A grey monkey with bat wings and a tiny pointed hat, hurling heavy stones at everybody who passes.
   kind: animal
   skills:
-  - [Animal Handling, talks to it softly until it puts the stone down, Talk]
-  - [Ranged, shoots the stone right out of its paws, Attack]
+  - [Animal Handling, talks to it softly until it puts its stone down, Talk]
+  - [Ranged, shoots the next stone right out of its paws, Attack]
   holds: ["danger: one injury"]
   rooms: [Goat skull path, "Witches' dance floor", Pumpkin lantern stairs]
   after: It sits there with folded wings and empty paws, and the stone lies on the ground.

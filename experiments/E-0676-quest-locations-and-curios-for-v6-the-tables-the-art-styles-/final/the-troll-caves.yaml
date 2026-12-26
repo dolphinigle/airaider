@@ -94,7 +94,7 @@ curios:
   after: The fire is out, and she sits laughing on the edge of the pot, the ladle over her shoulder.
   classic: person in a cooking pot
 - name: Trolls' satyr cook
-  concept: A satyr man with goat legs and a greasy apron, crying over the giant onions he is chopping, an empty potato sack beside him.
+  concept: A grinning satyr cook, chopping onions beside a cookbook picture of a knight in a soup pot, an empty potato sack at his feet.
   kind: person
   skills:
   - [Roguery, creeps up while he wipes his eyes and pulls the sack up over him, Walk]
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: [Stolen parlour, Coat tunnel]
   after: The hay is squashed flat, and the curtain lies in a crumpled heap on it.
-- name: Dirty wardrobe mirror
-  concept: A tall stolen mirror on a wooden stand, so dirty that nothing can be seen in it.
+- name: Troll in the sunbeam
+  concept: A giant troll guard asleep beside a tall stolen mirror, one arm already turned to grey stone where its little sunbeam falls on him.
   kind: thing
   skills:
-  - [Lore, "knows that sunlight turns trolls to stone, wipes the glass and catches the sun in it", Work]
-  - [Spirit, "fills the glass with holy light, which trolls fear like the sun", Attack]
+  - [Lore, "wipes the dirty glass clean, until the sunbeam covers the whole troll", Work]
+  - [Spirit, fills the glass with holy light as bright as the sun, Attack]
   holds: [next fight easier]
   rooms: [Cave of stone trolls, Cave mouth with giant socks]
-  after: The mirror is clean and throws out a bright golden beam of light.
+  after: The mirror shines brightly, and the whole troll beside it is grey stone, still asleep.
 - name: Burst pepper mill
-  concept: A pepper mill as tall as a person, with a crack in its side that blows out clouds of burning hot pepper.
+  concept: A pepper mill as tall as a person, red clouds of burning hot pepper blasting out of its cracked side right across the way.
   kind: thing
   skills:
   - [Doctor, "wraps the crack in plaster bandages, like a broken leg", Work]
@@ -168,7 +168,7 @@ curios:
   rooms: [Skittles cave, "Trolls' river"]
   after: He sits on his boulder with a huge, proud grin.
 - name: Trolls' house cat
-  concept: A shaggy grey cat as big as an ox, arching its back and hissing with all its claws out.
+  concept: A shaggy grey cat as big as an ox, hissing and swiping its long claws over the path at whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, "rolls it a ball of wool, for it is only a house cat", Work]

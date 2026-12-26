@@ -64,7 +64,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Lion with a full mouth
-  concept: "A stone lion's head as high as a person, its mouth full of gold coins and its teeth ready to snap shut."
+  concept: "A stone lion's head as high as a person, its wide open mouth heaped full of shining gold coins."
   kind: thing
   skills:
   - [Crafting, jams a beam between its teeth and takes the coins out, Work]
@@ -138,17 +138,17 @@ curios:
   rooms: [Silk moth orchard, Silk dye yard]
   after: "The hammock hangs limp from one post, and the jug is empty."
   classic: hammock
-- name: Post of light threads
-  concept: "A stone post with dozens of purple threads of light knotted around it, which hold the thralls of the palace."
-  kind: thing
+- name: Guard in a cocoon
+  concept: A cursing palace guard in armour, spun into white silk up to his chin by a fat giant silkworm that still sits on his head.
+  kind: person
   skills:
-  - [Melee, cuts through all the threads with one stroke, Attack]
-  - [Magic, makes the threads fade with a counter spell, Attack]
+  - [Nature, "feeds the silkworm fresh leaves, and it spins on over his head", Work]
+  - [Magic, makes the silk spin on by itself with a spell, Attack]
   holds: [next fight easier]
   rooms: [Silk dye yard, Roofless dance hall]
-  after: "The post is bare, with a few dark ends of thread at its foot."
+  after: Only a big, round white cocoon is left, two cross eyes looking out of it, and the silkworm sleeps on top.
 - name: Jar full of snakes
-  concept: "A wide clay jar with a dozen hissing purple snakes rising out of it, their fangs bare."
+  concept: A wide clay jar, a dozen hissing purple snakes darting out of it right across the way and biting at everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, pushes them gently back with a stick and puts the lid on, Work]
@@ -157,7 +157,7 @@ curios:
   rooms: [Giant reel cellar, Court of marble dancers]
   after: "The jar is closed with a wooden lid, and a heavy stone lies on top."
 - name: Cursed mirror
-  concept: "A tall standing mirror in a black frame, with a grey clawed hand reaching out of its glass."
+  concept: A tall standing mirror in a black frame, a long grey arm with claws slashing out of its glass at everyone who passes.
   kind: thing
   skills:
   - [Spirit, "breaks the curse with a holy light, and the glass cracks", Attack]
@@ -165,7 +165,7 @@ curios:
   - [Ranged, cracks the glass with a shot from a safe distance, Attack]
   holds: ["danger: one injury"]
   rooms: [Blindfolded statues, Giant reel cellar]
-  after: "The glass is full of cracks and dark, and the hand is gone."
+  after: The glass is full of cracks and dark, and the arm is gone.
   classic: cursed mirror
 - name: Half-awake enchanter
   concept: "A handsome man in a purple velvet coat stretching and yawning on a velvet couch, about to wake up and call his guards."

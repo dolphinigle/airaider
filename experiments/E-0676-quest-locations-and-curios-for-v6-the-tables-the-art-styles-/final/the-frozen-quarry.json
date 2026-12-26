@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Rebel with a plan",
-   "concept": "A wolfkin man in a torn fur coat, kneeling at a low stone block and planning a rebellion on it with pebbles.",
+   "concept": "A wolfkin man in a torn fur coat and broken shackles, kneeling at a stone block with a pebble map and waving the squad over.",
    "kind": "person",
    "skills": [
     [
@@ -154,7 +154,7 @@
   },
   {
    "name": "Overseer in a footbath",
-   "concept": "A dragonkin woman in an overseer's white furs, sitting on a stone block with both feet in a tub of hot water.",
+   "concept": "A dragonkin overseer in white furs with a whip in her lap, sitting on a stone block, both feet in a tub of hot water.",
    "kind": "person",
    "skills": [
     [
@@ -307,7 +307,7 @@
   },
   {
    "name": "Sauna barrel",
-   "concept": "A giant barrel lying on its side, with a little door and a stove pipe, steam coming out of its cracks.",
+   "concept": "A giant barrel on its side as a cosy sauna, its round door open on warm benches, white towels and a glowing stove.",
    "kind": "thing",
    "skills": [
     [
@@ -328,21 +328,21 @@
     "Frozen pit lake",
     "Ice slide"
    ],
-   "after": "The little door stands open, the stove pipe is cold and the steam is gone."
+   "after": "The round door is open on empty benches and wet towels, and the stove is cold."
   },
   {
-   "name": "Water barrel sledge",
-   "concept": "A big water barrel with a tap on a small sledge, made for pouring smooth ice on the slides.",
-   "kind": "thing",
+   "name": "Guard frozen fast",
+   "concept": "A huge slaver guard in iron armour, both legs frozen fast in a block of ice, his sword fallen out of his reach.",
+   "kind": "person",
    "skills": [
     [
      "Nature",
-     "lets water freeze to thin black ice on the guards' path, so that they slip",
+     "lets the ice grow up to his belt and takes the sword away",
      "Work"
     ],
     [
      "Athletics",
-     "pulls it along the guards' path with the tap open, so that they slip",
+     "empties a big water barrel over his legs, which freezes at once, and takes the sword away",
      "Work"
     ]
    ],
@@ -353,16 +353,16 @@
     "Sawn ice gorge",
     "Frozen pit lake"
    ],
-   "after": "The barrel is empty, with a tongue of ice hanging out of its open tap."
+   "after": "He stands in ice up to his belt with crossed arms and a sulky face, and the sword is gone."
   },
   {
-   "name": "Block with burning fuses",
-   "concept": "A big stone block with drilled holes full of red powder tubes, their fuses already burning.",
+   "name": "Exploding stone block",
+   "concept": "A big stone block, its powder tubes exploding one after another, sharp stone splinters flying right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the burning ends off, one after the other",
+     "shoots off the fuses that are still burning, one after the other",
      "Attack"
     ],
     [
@@ -378,7 +378,7 @@
     "Snowy stepped pit",
     "Crane row"
    ],
-   "after": "Only short black stubs are left of the fuses, and nothing burns any more."
+   "after": "The block lies there quiet, with only short black stubs left of its fuses."
   },
   {
    "name": "Guard with frozen tongue",
@@ -407,7 +407,7 @@
   },
   {
    "name": "Angry musk ox",
-   "concept": "A huge shaggy musk ox in the harness of a stone sledge, stamping and lowering its horns.",
+   "concept": "A huge shaggy musk ox in a sledge harness, standing on the path and ramming its horns at everyone who walks by.",
    "kind": "animal",
    "skills": [
     [

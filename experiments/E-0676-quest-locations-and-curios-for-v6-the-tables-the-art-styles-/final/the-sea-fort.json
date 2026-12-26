@@ -177,7 +177,7 @@
   },
   {
    "name": "Last guard on watch",
-   "concept": "An orc woman in a soaked uniform, standing guard with her halberd although the fort has fallen, mussels growing on her boots.",
+   "concept": "A soaked orc woman in a soldier's uniform, mussels growing on her boots, leaning tiredly on her halberd and smiling at the squad with hope.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Kraken's beak",
-   "concept": "The huge black beak of a kraken, bitten fast into a broken piece of an oak gate and shining like polished iron.",
+   "concept": "A kraken's huge beak of glittering black pearl, stuck fast in an old wooden post.",
    "kind": "thing",
    "skills": [
     [
@@ -250,7 +250,7 @@
     "Round inner harbour",
     "Shark pool"
    ],
-   "after": "The piece of gate has a big ragged hole in it, and the beak is gone."
+   "after": "The wooden post has a big ragged hole in it, and the beak is gone."
   },
   {
    "name": "Boat full of cabbages",
@@ -304,7 +304,7 @@
   },
   {
    "name": "Sailors' saint",
-   "concept": "A painted wooden saint with a little ship in her arms, a ring of thick white candles burning around her feet.",
+   "concept": "A painted wooden saint with a warm golden halo, soft blankets, fresh bread and a steaming pot of soup laid out at her feet.",
    "kind": "thing",
    "skills": [
     [
@@ -314,7 +314,7 @@
     ],
     [
      "Artistry",
-     "sings the old sailors' hymn, and everyone's pain goes away",
+     "sings the old sailors' hymn while everyone eats and rests",
      "Work, then all Rest"
     ]
    ],
@@ -325,7 +325,7 @@
     "Fort water cistern",
     "Mussel-crusted barracks"
    ],
-   "after": "The candles have burned down to small stumps, and the saint seems to smile."
+   "after": "The pot and the bread plate are empty, the blankets are crumpled, and the saint seems to smile."
   },
   {
    "name": "Cannon on a turntable",
@@ -405,7 +405,7 @@
   },
   {
    "name": "Fencer with a swordfish",
-   "concept": "A merman in a lace collar, bowing and holding a live swordfish by the tail as his sword, waiting for an opponent.",
+   "concept": "A merman in a lace collar in the middle of the path, slashing at everyone who passes with a live swordfish held by its tail.",
    "kind": "person",
    "skills": [
     [

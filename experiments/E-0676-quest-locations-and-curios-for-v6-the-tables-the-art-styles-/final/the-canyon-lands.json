@@ -177,18 +177,18 @@
    "after": "The tower of stones still stands, with a square hole where the box was."
   },
   {
-   "name": "Woman arguing with echo",
-   "concept": "A dragonkin woman in a miner's helmet, shouting angrily through her hands, because the echo always has the last word.",
+   "name": "Miner under fallen rocks",
+   "concept": "A dragonkin woman in a miner's helmet, stuck up to her waist under fallen red rocks and stretching out a hand to the squad.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "tells her kindly that she has been quarrelling with her own echo",
-     "Talk"
+     "Mining",
+     "levers the rocks away with a pickaxe",
+     "Work"
     ],
     [
-     "Negotiation",
-     "offers her good pay, and comrades who say something new",
+     "Leadership",
+     "cheers her on until she bursts out of the rocks herself",
      "Talk"
     ]
    ],
@@ -199,7 +199,7 @@
     "Clawed mine tunnel",
     "Deep red canyon"
    ],
-   "after": "She stands there laughing at herself, her pickaxe over her shoulder and a travel bag on her back."
+   "after": "She stands in front of the rocks, laughing, her pickaxe over her shoulder and a travel bag on her back."
   },
   {
    "name": "False guide",
@@ -229,7 +229,7 @@
   },
   {
    "name": "Heap of singing sand",
-   "concept": "A pointed heap of violet sand, as high as a person's chest, humming softly like a distant choir.",
+   "concept": "A pointed heap of violet sand, as high as a person's chest, humming softly and glittering like crushed amethysts.",
    "kind": "thing",
    "skills": [
     [
@@ -328,18 +328,18 @@
    "after": "The cactus is cut open at the top and quite hollow inside."
   },
   {
-   "name": "Keg of black powder",
-   "concept": "An open keg of black mining powder, with a box of empty paper tubes and fuses beside it.",
+   "name": "Miners' cannon",
+   "concept": "A fat bronze cannon on wheels, loaded and ready, its mouth pointing into a rocky den full of glowing eyes.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "mixes bangers for everyone, for beasts fear loud noise",
+     "adds a pinch of strong powder and lights the fuse",
      "Work"
     ],
     [
      "Crafting",
-     "rolls the powder into bangers for everyone to throw",
+     "mends the wheel, aims well and lights the fuse",
      "Work"
     ]
    ],
@@ -350,11 +350,11 @@
     "Clawed mine tunnel",
     "Rock arch"
    ],
-   "after": "The keg is empty, and so is the box beside it."
+   "after": "The cannon smokes, and the den is only a heap of broken rocks, without a single eye."
   },
   {
    "name": "Rattlesnake rocks",
-   "concept": "A heap of flat red stones with a dozen rattlesnakes lying all over it, their tails raised.",
+   "concept": "A heap of flat red stones with a dozen rattlesnakes darting out of it, right across the path, and biting at everything.",
    "kind": "animal",
    "skills": [
     [
@@ -379,7 +379,7 @@
   },
   {
    "name": "Coyote whisperer",
-   "concept": "A dark-haired elf woman in a cloak of black feathers, whispering into a coyote's ear which way the squad has gone.",
+   "concept": "A dark-haired elf woman in a cloak of black feathers, pointing at the squad and whispering into the ear of a coyote ready to run.",
    "kind": "person",
    "skills": [
     [
@@ -404,7 +404,7 @@
   },
   {
    "name": "Giant scorpion",
-   "concept": "A red scorpion as big as a horse, its claws open and its dripping sting raised over its back.",
+   "concept": "A red scorpion as big as a horse on the path, stabbing its dripping sting down at everyone who passes.",
    "kind": "animal",
    "skills": [
     [

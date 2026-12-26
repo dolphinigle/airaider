@@ -127,17 +127,17 @@
  "curios": [
   {
    "name": "Demon's contract",
-   "concept": "An orc woman in old armour at a small table, the pen already in her hand to sign a demon's glowing red contract.",
+   "concept": "A frightened orc woman at a small table, reaching out for help while a demon's glowing red contract winds itself around her arm.",
    "kind": "person",
    "skills": [
     [
      "Lore",
-     "finds the lie in the small print and reads it out to her",
+     "finds the lie in the small print and reads it out, and the contract lets go",
      "Talk"
     ],
     [
      "Negotiation",
-     "offers her honest work that will pay her debts",
+     "offers to pay her debts for honest work, and the contract lets go",
      "Talk"
     ]
    ],
@@ -153,7 +153,7 @@
   },
   {
    "name": "Warlock with a list",
-   "concept": "A warlock in a purple robe behind a small stand, selling his neighbours to the demons from a long paper list.",
+   "concept": "A grinning warlock in a purple robe behind a small stand, a long paper list of people in one hand, iron shackles in the other.",
    "kind": "person",
    "skills": [
     [
@@ -178,8 +178,8 @@
    "classic": "warlock"
   },
   {
-   "name": "Purse with teeth",
-   "concept": "A living leather purse as big as a sheep, with four short legs and gold coins shining behind its sharp teeth.",
+   "name": "Purse on four legs",
+   "concept": "A fat living purse on four short legs, as big as a sheep, gold coins spilling out of its wide, grinning mouth.",
    "kind": "animal",
    "skills": [
     [
@@ -204,17 +204,17 @@
   },
   {
    "name": "Three little boxes",
-   "concept": "A small black table with three locked boxes on it, two of them growling and showing sharp teeth.",
+   "concept": "A shining locked treasure box on a small black table, between two ugly little boxes that show their teeth.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "listens to them and takes the only one that is silent",
+     "holds the two growling boxes shut with a forked stick and takes the treasure box",
      "Work"
     ],
     [
      "Ranged",
-     "throws a crumb at each, and takes the one that does not bite",
+     "throws a big crumb into each growling mouth and takes the treasure box",
      "Work"
     ]
    ],
@@ -228,18 +228,18 @@
    "after": "The two boxes with teeth are left on the table, with an empty place between them."
   },
   {
-   "name": "Roll of shadow cloth",
-   "concept": "A thick roll of black cloth on a stand, its loose end drifting in the air like smoke.",
+   "name": "Roll of star cloth",
+   "concept": "A thick roll of black cloth on a stand, with real stars glittering in it as if it were cut out of the sky.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "catches the loose end with a needle and sews the roll shut",
+     "pins the loose end down and sews the roll up in linen",
      "Work"
     ],
     [
      "Magic",
-     "binds the shadow with a spell and lifts the roll off",
+     "puts the stars to sleep with a spell and lifts the roll off",
      "Attack"
     ]
    ],
@@ -250,7 +250,7 @@
     "Demon tailor's tent",
     "Shop of bottles"
    ],
-   "after": "The stand is bare, with one thin wisp of black smoke above it."
+   "after": "The stand is bare, with one tiny star left on it."
   },
   {
    "name": "Stall of fire peppers",
@@ -329,17 +329,17 @@
   },
   {
    "name": "Imp in a bottle",
-   "concept": "A little red imp in a glass bottle as high as a person's waist, banging on the glass with both fists.",
+   "concept": "An angry little red imp in a giant corked bottle, punching a straw slaver with a whip to pieces.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "lets him out for his promise to steal the guards' swords",
+     "lets him out for his promise to punch the real slavers too",
      "Talk"
     ],
     [
      "Athletics",
-     "pulls out the giant cork, and in thanks he will steal the guards' swords",
+     "pulls out the giant cork, and he cannot wait to punch the real slavers",
      "Work"
     ]
    ],
@@ -350,12 +350,12 @@
     "Shop of bottles",
     "Contract writers' tent"
    ],
-   "after": "The bottle is open, and the imp sits on top of it, grinning and rubbing his hands.",
+   "after": "The bottle is open, and the imp sits on top of it, grinning, with both fists raised.",
    "classic": "imp in a bottle"
   },
   {
    "name": "Crate of fire frogs",
-   "concept": "An open crate full of fat red frogs, all of them burping little flames.",
+   "concept": "A crate of fat red frogs, all belching together, their flames shooting in a long row right across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Living whip",
-   "concept": "A long black whip coiled on a stand like a snake, its tip raised to strike.",
+   "concept": "A long black whip on a stand, alive like a snake, lashing right across the path at everyone who walks by.",
    "kind": "thing",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Soul toll collector",
-   "concept": "A horned demon woman at a red barrier, holding out an empty glass jar, for the way costs one soul.",
+   "concept": "A horned demon woman before a high red iron gate right across the way, holding out an empty glass jar.",
    "kind": "person",
    "skills": [
     [
@@ -453,7 +453,7 @@
     "Fire horse stables",
     "Contract writers' tent"
    ],
-   "after": "The barrier is up, and she smiles at the small light in her jar."
+   "after": "The gate stands wide open, and she smiles at the small light in her jar."
   }
  ]
 }

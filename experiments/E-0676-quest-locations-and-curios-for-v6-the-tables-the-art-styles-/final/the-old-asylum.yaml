@@ -103,10 +103,10 @@ curios:
   after: He sits on the crate in a tight white straitjacket, his arms strapped around him, sulking, his diplomas scattered on the ground.
   classic: quack doctor; straitjacket
 - name: Pot of purple paint
-  concept: A big open pot of glowing purple paint on a stool, with a round eye that opens and shuts in it.
+  concept: A big open pot of glowing purple paint on a stool, glittering with gold and silver like a sky full of stars.
   kind: thing
   skills:
-  - [Spirit, "blesses the paint until the eye falls asleep, and pours it into a flask", Work]
+  - [Spirit, "blesses the paint until it stops whispering, and pours it into a flask", Work]
   - [Alchemy, stirs salt into the paint and bottles it, Work]
   holds: [material]
   rooms: ["Director's office", Corridor of cells]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Steam laundry, Hospital ward]
   after: The teapot is empty, the cups are used, and only crumbs are left on the plate.
-- name: Locked-up monster hunter
-  concept: A strong grey-haired woman in a patient's shirt, sitting beside a blackboard full of monsters that nobody believes in.
+- name: Sleeping monster guard
+  concept: A huge monster guard with four tentacles for arms, a club in each, fast asleep on his chair beside an empty bottle of sleeping medicine.
   kind: person
   skills:
-  - [Leadership, "tells her that she was right all along, and she explains every weak spot", Talk]
-  - [Artistry, "draws the monsters just as she describes them, with every weak spot", Work]
+  - [Tailoring, takes his clubs and ties his tentacles together behind the chair in a double bow, Walk]
+  - [Artistry, "sings him into an even deeper sleep, takes his clubs and ties his tentacles into a bow", Work]
   holds: [next fight easier]
   rooms: ["Patients' painting room", Big padded room]
-  after: She points proudly at the blackboard, where every monster now has a red cross on its weak spot.
+  after: He snores on in his chair, all four tentacles tied behind it in a big bow, and his clubs are gone.
 - name: Wild laundry press
-  concept: A laundry press with two iron rollers and a big crank, spinning madly by itself and whipping wet bed sheets around.
+  concept: A laundry press, its two iron rollers spinning madly by themselves, long wet bed sheets cracking out of it like whips over the whole path.
   kind: thing
   skills:
   - [Athletics, catches the crank and holds it until the rollers stop, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Corridor of cells, Big padded room, Hospital ward]
   after: She leans back with a happy sigh, her shoes kicked off and the whistle hanging around her neck.
 - name: Chair with iron arms
-  concept: A doctor's chair with six iron arms around it, snapping with pincers, saws and needles.
+  concept: A doctor's chair with six long iron arms, reaching out over the path with pincers, saws and needles and snapping at everybody who passes.
   kind: thing
   skills:
   - [Smithing, takes the bolts out of the arms one after the other, Work]

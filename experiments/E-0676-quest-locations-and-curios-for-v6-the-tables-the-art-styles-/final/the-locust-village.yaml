@@ -139,16 +139,16 @@ curios:
   after: She sits beside the empty pot with her hands folded on her belly and a proud smile.
   classic: old cook with hot soup
 - name: Rack of giant swatters
-  concept: A wooden rack with a row of giant fly swatters, woven from willow, with handles as long as spears.
+  concept: "A wooden rack of giant fly swatters with handles as long as spears, a flattened giant locust still sticking to one of them."
   kind: thing
   skills:
   - [Melee, picks the best ones and shows everyone the right swing, Work]
   - [Crafting, mends the broken ones and gives one to everyone, Work]
   holds: [next fight easier]
   rooms: [Torn net garden, Empty granary]
-  after: The wooden rack is empty.
+  after: "The wooden rack is empty, and only the flattened locust lies in front of it."
 - name: Locusts on a cart
-  concept: A farm cart covered all over with fat locusts, which bite and spit at everything that comes near.
+  concept: "A farm cart black with fat locusts, which shoot off it in a thick swarm right across the way and bite everyone."
   kind: thing
   skills:
   - [Artistry, beats two pans together until the whole swarm flies off, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Peeled orchard, Pond of drowned locusts]
   after: It goes on fiddling with shiny, slippery legs, and looks puzzled that there is no sound.
 - name: Moving scarecrow
-  concept: A scarecrow whose coat is bulging with live locusts, its straw arms swinging a rusty pitchfork.
+  concept: "A scarecrow whose coat is bulging with live locusts, its straw arms swinging a rusty pitchfork right across the way."
   kind: thing
   skills:
   - [Ranged, "shoots the straw hand off, and the swarm leaves its coat in fright", Attack]

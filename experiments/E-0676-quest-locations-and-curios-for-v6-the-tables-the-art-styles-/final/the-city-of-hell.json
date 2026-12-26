@@ -159,7 +159,7 @@
   },
   {
    "name": "Shaking black box",
-   "concept": "A black box as big as an oven, shaking and rattling on its chains, with red fire blazing out from under its lid.",
+   "concept": "A black box as big as an oven, rattling on its chains, red fire shooting out from under its lid right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -311,7 +311,7 @@
   },
   {
    "name": "Stand of horned hats",
-   "concept": "A tall hat stand with fine black top hats, each with two neat holes for the horns.",
+   "concept": "A tall shop stand full of brand-new black silk hats, each with a price tag and two neat holes for the horns.",
    "kind": "thing",
    "skills": [
     [
@@ -336,7 +336,7 @@
   },
   {
    "name": "Salamander in a golden bowl",
-   "concept": "A fat orange salamander sitting in a big golden bowl of glowing coals on a low stand, as if in a warm bath.",
+   "concept": "A big golden bowl set with sparkling rubies on a low stand, full of glowing coals, a fat orange salamander bathing in it.",
    "kind": "animal",
    "skills": [
     [
@@ -361,7 +361,7 @@
   },
   {
    "name": "Tub of real meadow",
-   "concept": "An iron tub as big as a bed with real green grass, daisies and a little blue butterfly, very expensive in hell.",
+   "concept": "An iron tub as big as a bed, full of soft green grass and daisies, with two white pillows and a little blue butterfly.",
    "kind": "thing",
    "skills": [
     [
@@ -382,21 +382,21 @@
     "Lava café",
     "Servants' lane"
    ],
-   "after": "The grass is pressed flat, and the little butterfly sits on the last daisy."
+   "after": "The grass and the pillows are pressed flat, and the little butterfly sits on the last daisy."
   },
   {
-   "name": "Closing time clock",
-   "concept": "A tall red clock on a post with a bell on top, five minutes before the hour when all devils go home.",
+   "name": "Skull that lights swords",
+   "concept": "A burning red skull on an iron pillar, its flames streaming into a ring of devils' swords and setting them ablaze.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the big hand forward by five minutes",
+     "shoots the skull to pieces from far off",
      "Attack"
     ],
     [
      "Magic",
-     "makes the five minutes pass in a second",
+     "puts the skull out with a freezing spell, and it cracks",
      "Attack"
     ]
    ],
@@ -404,15 +404,14 @@
     "next fight easier"
    ],
    "rooms": [
-    "Imps' post office",
     "Street of iron towers",
     "Stairs of a hundred devils"
    ],
-   "after": "Both hands stand on the hour, and the bell on top is in full swing."
+   "after": "The skull is cracked and dark, and the swords around it are cold and black."
   },
   {
    "name": "Pit devil in rolled-up sleeves",
-   "concept": "A huge ugly red devil with goat's legs, rolling up his sleeves and hopping from one hoof to the other, eager for a fight.",
+   "concept": "A huge ugly red devil with goat's legs and rolled-up sleeves in the middle of the way, punching at everybody who passes.",
    "kind": "person",
    "skills": [
     [

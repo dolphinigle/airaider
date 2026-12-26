@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "Judge with open hand",
-   "concept": "A dark elf woman in a judge's robe, writing at a desk, her other hand held out behind her back, full of gold coins.",
+   "concept": "A dark elf judge writing at a desk, one hand held out behind her back, heaped so high with gold coins that they spill over.",
    "kind": "person",
    "skills": [
     [
@@ -179,7 +179,7 @@
   },
   {
    "name": "Dark elf with sunhat",
-   "concept": "A dark elf woman in a deck chair, in a huge straw hat, dreaming over a little picture of the sun.",
+   "concept": "A dark elf woman in a huge straw sunhat on a packed suitcase, holding up a little picture of the sun and beckoning.",
    "kind": "person",
    "skills": [
     [
@@ -200,11 +200,11 @@
     "Road of purple lamps",
     "Street of silver doors"
    ],
-   "after": "She sits up in the deck chair beaming, her hat pushed back and the little picture pressed to her heart."
+   "after": "She stands there beaming with her suitcase, her hat pushed back and the little picture pressed to her heart."
   },
   {
    "name": "Dark elf painting nails",
-   "concept": "A dark elf man in a violet leather coat on a stool, painting his long nails purple, all his daggers in a rack beside him.",
+   "concept": "A dark elf assassin in violet leather on a stool, painting his nails purple beside a board of painted faces, most crossed out in red.",
    "kind": "person",
    "skills": [
     [
@@ -229,8 +229,8 @@
    "classic": "hood over the head"
   },
   {
-   "name": "Glass spider of venom",
-   "concept": "A spider made of clear glass on a black stand, as high as a person's chest, its round belly full of glowing violet venom.",
+   "name": "Spider bottle of venom",
+   "concept": "A tall corked bottle of clear glass, shaped like a spider, on a black stand, full of rare venom that glows like a violet jewel.",
    "kind": "thing",
    "skills": [
     [
@@ -251,7 +251,7 @@
     "Caged poison garden",
     "Poison shop"
    ],
-   "after": "The glass spider is clear and empty.",
+   "after": "The spider bottle is uncorked, clear and empty.",
    "classic": "jar of venom"
   },
   {
@@ -281,7 +281,7 @@
   },
   {
    "name": "Stabbed portrait",
-   "concept": "The painted portrait of a dark elf lord on an easel, a dagger with a jewelled handle stuck right through his nose.",
+   "concept": "The portrait of a dark elf lord on an easel, a golden dagger with big, sparkling rubies stuck right through his nose.",
    "kind": "thing",
    "skills": [
     [
@@ -357,7 +357,7 @@
   },
   {
    "name": "Giant perfume bottle",
-   "concept": "A glass perfume bottle as tall as a person, with pink poison mist creeping out around its loose stopper.",
+   "concept": "A glass perfume bottle as tall as a person, pink poison mist hissing out around its loose stopper right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Spider on a cushion",
-   "concept": "A hairy black spider as big as a dog on a velvet cushion, with a silver collar and its front legs raised to bite.",
+   "concept": "A hairy black spider as big as a dog on a velvet cushion, lunging at whoever walks by with its front legs and dripping fangs.",
    "kind": "animal",
    "skills": [
     [

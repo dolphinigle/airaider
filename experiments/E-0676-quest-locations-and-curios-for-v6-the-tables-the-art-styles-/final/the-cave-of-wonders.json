@@ -204,7 +204,7 @@
   },
   {
    "name": "Jewel tree robber",
-   "concept": "An orc woman with an apron full of jewels, sitting at the trunk of a small jewel tree and biting another emerald off it.",
+   "concept": "A masked orc woman hacking the emeralds off a small golden tree with a crowbar, stolen jewels spilling out of her full apron.",
    "kind": "person",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The cushions are pressed flat, the fans hang still and the bowl is empty."
   },
   {
-   "name": "Barrel-sized diamond",
-   "concept": "A cut diamond as big as a barrel on a turning stone stand, dull and dark because no light falls on it.",
+   "name": "Cat idol charming swords",
+   "concept": "A golden cat idol with blazing eyes, pouring red magic light over six of the guards' swords, which glow brighter and brighter.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "fills it with holy light, which will dazzle the guards",
+     "puts out the fire in its eyes with a holy light",
      "Attack"
     ],
     [
      "Lore",
-     "turns it until it catches the light, which will dazzle the guards",
+     "reads the spell on its foot backwards, and its eyes go out",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Cave of open geodes",
     "White stone bridge gorge"
    ],
-   "after": "The diamond blazes with white light and throws bright beams to all sides."
+   "after": "The eyes of the idol are dark, and the six swords in the rack are rusty and bent."
   },
   {
    "name": "Whirl of sharp jewels",
-   "concept": "Hundreds of loose jewels, sharp as knives, whirling around in the air in a column twice as high as a person.",
+   "concept": "Hundreds of loose jewels, sharp as knives, flying in a wild whirl right across the path, twice as high as a person.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Last of the forty thieves",
-   "concept": "A bored thief with a grey beard and a red turban, sitting on a cushion with a horn to call the other thirty-nine.",
+   "concept": "An old thief with a grey beard and a red turban on a cushion, his cheeks puffed up and a great horn at his lips.",
    "kind": "person",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Lizard with a ruby back",
-   "concept": "A grey lizard as big as a pony with a row of rubies along its back, snapping at everybody who comes near.",
+   "concept": "A grey lizard as big as a pony with rubies along its back, lunging and snapping its teeth at everybody who walks past.",
    "kind": "animal",
    "skills": [
     [

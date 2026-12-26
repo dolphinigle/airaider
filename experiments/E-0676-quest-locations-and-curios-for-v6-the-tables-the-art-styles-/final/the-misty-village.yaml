@@ -101,14 +101,14 @@ curios:
   after: Only her angry face looks out of the basket, over her roped hands, with the lid tied down on top of her head.
   classic: crooked fortune teller; in a basket with the lid tied
 - name: Hive of ghost bees
-  concept: A round straw beehive with see-through white bees on it, and glowing blue honey running out at the bottom.
+  concept: A round straw beehive, thick blue honey running out of it and glowing like liquid jewels, a few see-through bees asleep on top.
   kind: thing
   skills:
   - [Alchemy, draws the glowing honey off into bottles, Work]
   - [Cooking, scrapes the honey into jars with a wooden spoon, Work]
   holds: [material]
   rooms: [Cottage gardens, Street of clean steps]
-  after: The straw hive is dry, and the see-through bees sit on it quietly.
+  after: The straw hive is dry, and the see-through bees sleep on.
 - name: Rack of fresh bread
   concept: A wooden rack full of warm, steaming loaves, which nobody living has baked.
   kind: thing
@@ -120,7 +120,7 @@ curios:
   after: Only crumbs are left on the rack.
   classic: fresh bread
 - name: Weeping ghost
-  concept: A see-through woman weeping on a bench, a torn pearl necklace and its loose pearls in her lap.
+  concept: A torn necklace of big shining pearls in the lap of a see-through woman, who sits weeping on a bench.
   kind: person
   skills:
   - [Tailoring, "threads the pearls again, and she gives the necklace away as thanks", Work]
@@ -139,16 +139,16 @@ curios:
   rooms: [Neat cottage room, Warm bakery]
   after: The stove is cold, with only grey ash behind its little door.
 - name: Rowan tree
-  concept: A small rowan tree thick with bright red berries, which ghosts cannot bear.
+  concept: A small rowan tree thick with glowing red berries, an armed ghost caught in its branches and dissolving into smoke.
   kind: thing
   skills:
-  - [Nature, "cuts the berries off in bunches and pins one to everyone's coat", Work]
-  - [Crafting, "ties the berries into a wreath for everyone's neck", Work]
+  - [Nature, "cuts the berries off in bunches and pins one to everyone's coat against ghosts", Work]
+  - [Crafting, "ties the berries into a wreath against ghosts for everyone's neck", Work]
   holds: [next fight easier]
   rooms: [Misty lane, Painted wagon camp]
-  after: The little tree stands there without a single berry.
+  after: The little tree stands there without a single berry, and only a thread of smoke is left of the ghost.
 - name: Ghost crows
-  concept: A crooked scarecrow in a tin helmet, covered with see-through white crows with red eyes and sharp beaks.
+  concept: A scarecrow in a tin helmet, and a swarm of see-through white crows diving from it at everybody on the path, beaks first.
   kind: animal
   skills:
   - [Animal Handling, "throws corn far across the field, and they all fly after it", Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Street of clean steps, Misty lane]
   after: He leans on his half door with his chin in his hand, smiling to himself.
 - name: Ghost mower
-  concept: A see-through farmer in a patch of high grass, swinging a long scythe and not looking who walks by.
+  concept: A see-through farmer, swinging a long scythe to and fro right across the path without looking who walks by.
   kind: person
   skills:
   - [Athletics, takes a second scythe and mows so fast that he can stop, Work]

@@ -203,7 +203,7 @@
   },
   {
    "name": "Sunbathing plant keeper",
-   "concept": "A dragonkin man dozing on his back in warm sand, slices of cucumber on his eyes and a long feeding fork beside him.",
+   "concept": "A dragonkin man dozing in warm sand between robbed travellers' bags, stolen necklaces around his neck and slices of cucumber on his eyes.",
    "kind": "person",
    "skills": [
     [
@@ -228,8 +228,8 @@
    "classic": "buried in sand to the neck"
   },
   {
-   "name": "Dead flytrap",
-   "concept": "A dried-up giant flytrap on a brown stalk, its dead mouth full of long teeth like ivory.",
+   "name": "Flytrap with diamond teeth",
+   "concept": "A dead, dried-up flytrap on a brown stalk, its open mouth full of long teeth that sparkle like diamonds.",
    "kind": "thing",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Flytrap with a sword",
-   "concept": "A sleeping flytrap on a thick neck, the golden handle of a sword sticking out between its teeth.",
+   "concept": "A sleeping flytrap on a thick neck, a golden sword handle set with big rubies sticking out between its teeth.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "classic": "healing potions"
   },
   {
-   "name": "Giant watering can",
-   "concept": "A copper watering can as high as a person, with a very long spout, from which the keepers water the plants.",
+   "name": "Overfed flytrap",
+   "concept": "A huge walking flytrap slumped on the ground, much too full to move, the shape of a whole wagon wheel in its belly.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "stirs a whole sack of salt into the water, and the plants ahead go limp",
+     "feeds it one last fat ham, and it falls asleep",
      "Work"
     ],
     [
      "Alchemy",
-     "mixes a weed killer into the water, and the plants ahead go limp",
+     "drips a sleeping potion onto its tongue",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Plant keepers' huts",
     "Blue oasis pool"
    ],
-   "after": "The can lies on its side, empty, with a last drop at its spout."
+   "after": "It lies flat on its back and snores, its mouth tied shut with a rope."
   },
   {
    "name": "Spitting cobra plant",
-   "concept": "A green plant taller than a person, with a hood like a cobra, acid dripping from its lips, about to spit.",
+   "concept": "A green plant taller than a person, with a hood like a cobra, spitting a stream of steaming acid right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Feeding bell",
-   "concept": "A big brass bell on a post, a thin green vine curled around its rope, ready to ring the plants to dinner.",
+   "concept": "A big brass dinner bell swinging on a post, a thin green vine pulling at its rope, three hungry flytraps lifting their heads below it.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Cactus who wants hugs",
-   "concept": "A round cactus with a friendly face, its two thorny arms spread wide for a hug.",
+   "concept": "A round cactus with a friendly face on the path, grabbing everyone who passes and squeezing them in its two thorny arms.",
    "kind": "person",
    "skills": [
     [

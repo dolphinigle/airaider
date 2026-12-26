@@ -178,8 +178,8 @@
    "after": "The ring on the post is empty, and the way through its hole is free."
   },
   {
-   "name": "Bored golden god",
-   "concept": "A bored dragonkin man with golden scales on a stone seat, covered in flower chains by a tribe that takes him for a god.",
+   "name": "Unhappy golden god",
+   "concept": "A dragonkin man with golden scales on a stone seat, buried up to his chin in flower chains, stretching out both arms for help.",
    "kind": "person",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Idol on a stone",
-   "concept": "A fat little golden idol on a round stone block, with a row of small dark dart holes below its feet.",
+   "concept": "A fat little idol of pure gold with ruby eyes, shining on a round stone block.",
    "kind": "thing",
    "skills": [
     [
@@ -302,7 +302,7 @@
     "Feather room",
     "Golden sun gate"
    ],
-   "after": "A plain grey stone stands on the block where the idol was, and no dart has flown.",
+   "after": "A plain grey stone stands on the block where the idol was.",
    "classic": "golden idol on a stone"
   },
   {
@@ -331,18 +331,18 @@
    "after": "The pot is scraped clean over cold ashes, and the cups are empty."
   },
   {
-   "name": "Rack of golden spears",
-   "concept": "A rack of long spears for the temple guards, their points made of pure, soft gold.",
-   "kind": "thing",
+   "name": "Guard with bent spear",
+   "concept": "A temple guard staring in dismay at his spear of soft, pure gold, which has bent over like a wilted flower.",
+   "kind": "person",
    "skills": [
     [
      "Smithing",
-     "bends all the soft points over with a hammer",
+     "bends the soft spear around his arms and chest",
      "Work"
     ],
     [
      "Melee",
-     "hits the soft points with a club until they all bend",
+     "knocks the soft spear around his arms and chest with a club",
      "Attack"
     ]
    ],
@@ -353,11 +353,11 @@
     "Golden sun gate",
     "Goldsmiths' hall"
    ],
-   "after": "All the golden points are bent over like hooks."
+   "after": "He stands there with the golden spear wound around his arms and chest like a ribbon around a present."
   },
   {
    "name": "Bowl of burning chillies",
-   "concept": "A stone fire bowl on three legs, heaped with burning red chillies, thick red smoke rising from it that stings the eyes.",
+   "concept": "A stone fire bowl heaped with burning red chillies, long red flames and biting smoke blowing out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +379,7 @@
     "Ball court",
     "Golden jaguar stairs"
    ],
-   "after": "The chillies lie in the bowl wet and black, and the smoke is gone."
+   "after": "The chillies lie in the bowl wet and black, and the flames and the smoke are gone."
   },
   {
    "name": "Guard with a trumpet",
@@ -408,7 +408,7 @@
   },
   {
    "name": "Champion ball player",
-   "concept": "A tall orc woman in leather pads, spinning a heavy rubber ball on one finger, who lets nobody by without a rough game.",
+   "concept": "A tall orc woman in leather pads standing on the path, hurling a heavy rubber ball at whoever comes along.",
    "kind": "person",
    "skills": [
     [

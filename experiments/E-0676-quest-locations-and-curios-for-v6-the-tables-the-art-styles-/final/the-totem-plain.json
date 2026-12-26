@@ -231,7 +231,7 @@
   },
   {
    "name": "Hoop of spirit threads",
-   "concept": "A wooden hoop as tall as a person, on a stand, strung like a spider's web with glowing blue threads.",
+   "concept": "A wooden hoop on a stand, hardly wider than a shield, strung with glowing blue threads that sparkle like strings of diamonds.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The stones in the tent are grey and cold, and the steam is gone."
   },
   {
-   "name": "Rune stone",
-   "concept": "A grey standing stone, taller than a person, carved with glowing pictures of hunters who drive spirits away.",
+   "name": "Spirit wolf in runes",
+   "concept": "A standing stone carved with runes, chains of golden light coming out of it and holding a snarling spirit wolf fast.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "learns from the pictures how the old hunters fought spirits",
+     "reads the runes aloud, and the golden chains pull tight",
      "Work"
     ],
     [
      "Artistry",
-     "paints the glowing signs onto everyone's shields",
+     "paints the faded runes again, and the golden chains pull tight",
      "Work"
     ]
    ],
@@ -352,12 +352,12 @@
     "Fallen old totems",
     "Inside the stone heap"
    ],
-   "after": "The carved pictures on the stone have gone dark.",
+   "after": "The wolf lies flat at the foot of the stone, wrapped in golden light from its nose to its tail, and does not move.",
    "classic": "rune stone"
   },
   {
    "name": "Wobbling stone stack",
-   "concept": "A stack of heavy round stones, twice as high as a person, swaying in the wind and about to come down.",
+   "concept": "A stack of heavy round stones, twice as high as a person, swaying wildly, one stone after the other crashing down across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Smoke signal shaman",
-   "concept": "A bare-chested shaman with feathers in his hair, lifting a wet blanket off a smoking fire to call for help.",
+   "concept": "A shaman with a grim painted face, waving a wet blanket over a fire and sending big black smoke signals up to call the spirits.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Boxing bear totem",
-   "concept": "A living totem carved like a standing bear, hitting out left and right with two heavy wooden paws.",
+   "concept": "A living totem carved like a standing bear on the path, boxing with two heavy wooden paws at whoever comes along.",
    "kind": "thing",
    "skills": [
     [

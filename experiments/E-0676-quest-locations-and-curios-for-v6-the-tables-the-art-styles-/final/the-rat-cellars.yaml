@@ -138,16 +138,16 @@ curios:
   rooms: [Chewed barrel cellar, Cellar stairs]
   after: Only crumbs and one apple core are left under the glass bell.
 - name: Six hungry cats
-  concept: Six thin cats of all colours, sitting close together on a wooden crate and staring hungrily.
+  concept: Six fierce cats of all colours sitting on a giant rat that they have just caught, and purring at the squad.
   kind: animal
   skills:
   - [Animal Handling, makes friends with them and takes them along to hunt the rats, Work]
   - [Cooking, "fries them a pan of fish heads, and they come along to hunt the rats", Work]
   holds: [next fight easier]
   rooms: [Fallen house, Oven cellar]
-  after: The crate is empty, with only a few cat hairs on it, for the cats have joined the hunt.
+  after: Only the giant rat still lies there, flat and beaten, for the cats have joined the hunt.
 - name: Rats on a sofa
-  concept: A big torn sofa with a swarm of black rats climbing all over it.
+  concept: A big torn sofa with a swarm of black rats pouring out of it right across the path, biting at everything.
   kind: animal
   skills:
   - [Magic, conjures up the shadow of a giant cat, Attack]
@@ -157,16 +157,16 @@ curios:
   after: Only the torn sofa is left, without a single rat.
   classic: rats
 - name: Tower of pots
-  concept: A swaying tower of pots, pans and lids, higher than a person, which will wake every rat if it falls.
+  concept: A tower of pots, pans and lids, higher than a person and already tipping over, a sleeping giant rat beside it opening one eye.
   kind: thing
   skills:
   - [Cooking, takes it down pot by pot without a clatter, Work]
   - [Athletics, holds the whole tower in both arms and sets it down softly, Work]
   holds: ["danger: next fight harder"]
   rooms: [Oven cellar, Cellar stairs, Chewed barrel cellar]
-  after: The pots and pans stand in three low, quiet stacks.
+  after: The pots and pans stand in three low, quiet stacks, and the giant rat sleeps on.
 - name: Rat in a saucepan helmet
-  concept: "A rat as tall as a person's chest with a saucepan on its head, on its hind legs, stabbing about with a long roasting fork."
+  concept: A rat as tall as a person's chest with a saucepan on its head, stabbing at everyone who passes with a long roasting fork.
   kind: animal
   skills:
   - [Melee, bangs on the saucepan with the flat of a blade until its ears ring, Attack]

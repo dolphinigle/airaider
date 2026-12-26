@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Stranded poet
-  concept: An elf man in a wet silk robe, sitting on a wine jar with a scroll and looking for the last line of his poem.
+  concept: An elf man in a wet silk robe, sitting on a wine jar and holding out his half-written scroll to the squad for help.
   kind: person
   skills:
   - [Artistry, finds the last line for him, Work]
@@ -102,14 +102,14 @@ curios:
   rooms: [Red sail bay, "River god's cave"]
   after: The dragon's mouth hangs wide open, and the box is gone.
 - name: River dragon's whiskers
-  concept: A wet wooden post with the long blue whiskers of a river dragon wound around it, as thick as ropes and shining like silk.
+  concept: A wooden post with the long whiskers of a river dragon wound around it, as thick as ropes, glowing blue and glittering like sapphires.
   kind: thing
   skills:
   - [Tailoring, winds the whiskers up into a neat ball, Work]
   - [Athletics, runs around the post until the last whisker is off, Work]
   holds: [material]
   rooms: ["River god's cave", Chain bridge narrows]
-  after: The wet wooden post is bare.
+  after: The wooden post is bare.
 - name: Crate of porcelain
   concept: A big open crate from a sunken boat, full of blue and white plates in wet straw.
   kind: thing
@@ -120,7 +120,7 @@ curios:
   rooms: [Rope ferry landing, Red sail bay]
   after: Only wet straw and a few broken plates are left in the crate.
 - name: Living river painting
-  concept: A tall painting of the gorge on a wooden stand, on which the tiny boats really sail and the mist drifts.
+  concept: A tall silk painting between golden rods set with jewels, its tiny boats really sailing on a shining silver river.
   kind: thing
   skills:
   - [Magic, stops the painted river with a spell and rolls the painting up, Attack]
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Kitchen boat, Houses on the cliff]
   after: She kneels there with a contented smile, her hands folded on the closed case.
-- name: Boat of straw soldiers
-  concept: A small boat on two wooden blocks, full of straw soldiers stuck all over with the arrows of the guards.
-  kind: thing
+- name: Guards in a net
+  concept: Three palace guards helplessly tangled up in a big fishing net, their arms, legs and halberds sticking out of it.
+  kind: person
   skills:
-  - [Ranged, pulls out the straightest arrows and shares them out, Work]
-  - [Smithing, pulls the arrows out and hammers their points sharp for everyone, Work]
+  - [Ranged, shoots the edge of the net fast to the ground, Attack]
+  - [Smithing, nails the edge of the net down with iron pegs, Work]
   holds: [next fight easier]
   rooms: [Dragon boat shed, "Bird fishers' bank"]
-  after: The straw soldiers sit in the boat full of holes, without a single arrow.
+  after: The three sit in the net back to back with sour faces, its edge pinned to the ground and their halberds gone.
 - name: Wild red sail
-  concept: A ribbed red sail on a short, thick mast, whirling around in the wind with its heavy wooden pole.
+  concept: A ribbed red sail on a short mast, whirling in the storm and beating its heavy wooden pole right across the path.
   kind: thing
   skills:
   - [Athletics, catches the pole and ties the sail to the mast, Work]
@@ -156,16 +156,16 @@ curios:
   rooms: [Cliff of hanging coffins, Rope ferry landing, Chain bridge narrows]
   after: The sail is wound tightly around the mast and does not move.
 - name: Court painter
-  concept: A court lady kneeling at a small easel, painting the faces of the squad, so that all the guards will know them.
+  concept: A court lady at a small easel, painting wanted posters with the faces of the squad, a high stack of finished ones beside her.
   kind: person
   skills:
-  - [Artistry, "helps her with a few strokes, until the faces have turned into a fat duck", Work]
-  - [Negotiation, "orders a picture of a fat duck from her instead, for good money", Talk]
+  - [Artistry, "helps her with a few strokes, until every face has turned into a fat duck", Work]
+  - [Negotiation, "orders pictures of a fat duck from her instead, for good money", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Houses on the cliff, "Boat haulers' path"]
-  after: She smiles proudly beside her easel, and the picture shows nothing but a fat duck.
+  after: She smiles proudly beside her easel, and every poster shows nothing but a fat duck.
 - name: Dragon with a fishhook
-  concept: A small green river dragon with long whiskers, snapping at everyone because a big fishhook is stuck in its lip.
+  concept: A small green river dragon on the path, a big fishhook stuck in its lip, thrashing about and biting everyone who passes.
   kind: animal
   skills:
   - [Doctor, pulls the hook out with one quick turn, Work]

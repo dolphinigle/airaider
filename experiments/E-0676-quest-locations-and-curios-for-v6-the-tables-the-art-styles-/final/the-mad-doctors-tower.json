@@ -229,7 +229,7 @@
   },
   {
    "name": "Lightning in a bottle",
-   "concept": "A glass bottle as high as a person in an iron stand, with a whole bolt of lightning twisting inside it.",
+   "concept": "A corked glass bottle as high as a person in an iron stand, a golden bolt of lightning floating in it, glittering like a jewel.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "It beams with joy and holds up the empty core of its roll of bandage."
   },
   {
-   "name": "Golem building plan",
-   "concept": "A big drawing of a stitched golem on an easel, with all its seams, screws and cables.",
+   "name": "Golem without his head",
+   "concept": "A huge stitched golem guard on a stool, his head not sewn on yet but sitting asleep in his own lap.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "reads the plan and marks the weak spots for everyone",
+     "reads the doctor's plan upside down and sews the head on back to front",
      "Work"
     ],
     [
-     "Melee",
-     "shows everyone where a blow will hurt it most, and marks the spots",
+     "Roguery",
+     "lifts the head out of his lap and sews it on back to front before he wakes",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Golem stitching room",
     "Doctor's messy bedroom"
    ],
-   "after": "The drawing has four thick red crosses on it."
+   "after": "He sits on the stool with his head on back to front, looking very confused."
   },
   {
    "name": "Sparking copper coil",
-   "concept": "A tall copper coil with a shining ball on top, throwing blue lightning in all directions, a thick cable at its foot.",
+   "concept": "A tall copper coil with a shining ball on top and a thick cable at its foot, throwing blue lightning right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Shouting head in jar",
-   "concept": "A bald man's head with a big moustache in a glass jar on a small table, shouting for the doctor.",
+   "concept": "A bald, angry head with a big moustache in a glass jar on a small table, shouting into a brass horn to call the golems.",
    "kind": "person",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Doctor's waiting room",
     "Copper cable stairs"
    ],
-   "after": "He smiles with his lips shut, and a fine tall hat stands on top of his jar."
+   "after": "He smiles with his lips shut, a fine tall hat on top of his jar and the brass horn lying on its side."
   },
   {
    "name": "Crocodile on chicken legs",
-   "concept": "A crocodile's head and body stitched onto two long chicken legs with small wings, snapping its jaws.",
+   "concept": "A crocodile stitched onto two long chicken legs, standing in the middle of the way and snapping its huge jaws at everybody who passes.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Fence of lightning",
-   "concept": "Two iron posts with copper wires between them, crackling with blue lightning and closing the way.",
+   "concept": "Two iron posts with a thick net of copper wires between them, blue lightning filling the whole way from one post to the other.",
    "kind": "thing",
    "skills": [
     [

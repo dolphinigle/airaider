@@ -104,13 +104,13 @@ curios:
   after: He sits on the bench with a sour face, his ankles and wrists locked in the stocks, the hares beside him.
   classic: poacher; stocks
 - name: Giant truffle
-  concept: A black truffle as big as a barrel, half dug out of the earth, with a smell that makes the whole forest dizzy.
+  concept: A black truffle as big as a barrel, half dug out of the earth, sparkling all over with veins of gold.
   kind: thing
   skills:
   - [Nature, loosens the earth and lifts it out without a scratch, Work]
   - [Cooking, "cuts it into slices and packs them in rice, so that they keep", Work]
   holds: [material]
-  rooms: [Forest stream, Ambush gully]
+  rooms: [Forest stream, Ambush gully, Root cellar]
   after: There is only an empty hole in the earth, with a few black crumbs beside it.
 - name: Meat smoker
   concept: A tall wooden rack of hams, sausages and trout, hanging in the smoke of a small smouldering fire.
@@ -119,7 +119,7 @@ curios:
   - [Cooking, tastes what is ready and packs it in cloth, Work]
   - [Survival, wraps the smoked meat in leaves so that it keeps, Work]
   holds: [goods]
-  rooms: ["Robbers' camp", Tree houses]
+  rooms: ["Robbers' camp", Tree houses, Treetop platform]
   after: The rack is bare, and the fire under it has gone out.
 - name: Straw king
   concept: A straw dummy of the king on a post, full of arrows, with a real golden crown sewn to its head.
@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Muddy cart road, Ambush gully]
   after: The bush has only its green leaves left, without a single berry.
-- name: Barrel of arrows
-  concept: An open barrel packed full of long arrows with goose feathers.
-  kind: thing
+- name: Robber in a snare
+  concept: A robber hanging upside down by one foot from the rope snare of a bent birch tree, his bow and arrows fallen on the ground.
+  kind: person
   skills:
-  - [Ranged, picks out the straight ones and fills everyone's quiver, Work]
-  - [Smithing, gives the arrows new steel points and shares them out, Work]
+  - [Ranged, throws a second rope around him from far away, Attack]
+  - [Survival, "winds the snare around him, as hunters tie up a boar", Work]
   holds: [next fight easier]
-  rooms: [Treetop platform, Shooting glade, Root cellar]
-  after: The barrel is empty except for two broken arrows.
+  rooms: [Shooting glade, Ambush gully, "Robbers' camp"]
+  after: He hangs there wound up in rope like a ham, and his bow lies broken in two below him.
 - name: Leaves full of traps
   concept: A knee-high heap of autumn leaves right across the path, the iron teeth of a dozen foot traps peeping out of it.
   kind: thing
@@ -157,24 +157,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Ambush gully, Muddy cart road]
   after: The leaves are swept aside, and a dozen foot traps lie there, snapped shut.
-- name: Robbers' red lantern
-  concept: A tall post with a big lantern of red glass, whose light tells all the robbers that travellers are coming.
-  kind: thing
+- name: Woman swinging red lantern
+  concept: A robber woman standing on a barrel, swinging a big red lantern high above her head and waving the whole gang closer.
+  kind: person
   skills:
-  - [Tailoring, "puts a cover of green cloth over it, which tells them to stay at home", Work]
-  - [Roguery, "knows the robbers' signs and paints the glass green, which tells them to stay at home", Work]
+  - [Roguery, "gives the robbers' secret sign that all is well", Work]
+  - [Tailoring, "swaps her torn old coat for a warm mended one, if she goes to bed", Work]
   holds: ["danger: next fight harder"]
   rooms: [Tree houses, Treetop platform]
-  after: The lantern shines green.
+  after: She sits yawning on the barrel, wrapped up in her coat, the lantern dark at her feet.
 - name: Dancing bear
-  concept: A big brown bear with a small red hat and a tight collar, chained to a post and growling with its claws raised.
+  concept: A big brown bear with a small red hat and a tight collar, standing on the path and striking its claws at everybody who passes.
   kind: animal
   skills:
   - [Artistry, plays a merry tune until it starts to dance, Work]
   - [Animal Handling, loosens its tight collar with slow and careful hands, Work]
   holds: ["danger: one injury"]
   rooms: [Tree houses, Hollow oak]
-  after: It sits beside its post with a friendly face and claps its paws together.
+  after: It sits there with a friendly face, its collar loose, and claps its paws together.
 - name: Staff fighter on log
   concept: A huge laughing man with a long wooden staff, standing in the middle of a narrow log bridge and letting nobody pass.
   kind: person

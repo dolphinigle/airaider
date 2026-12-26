@@ -230,7 +230,7 @@
   },
   {
    "name": "Ghouls' scratching post",
-   "concept": "A thick wooden post, scratched to shreds, with dozens of long black ghoul claws stuck in it.",
+   "concept": "A thick wooden post, scratched to shreds, with dozens of long ghoul claws stuck in it that glow like violet crystal.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Offended dead duke",
-   "concept": "A zombie duke in torn velvet and a heavy gold chain, sitting on a heap of earth with folded arms, offended by his cheap grave.",
+   "concept": "A zombie duke in torn velvet, sulking on a heap of earth, a chain of gold and fist-sized rubies sparkling down to his knees.",
    "kind": "person",
    "skills": [
     [
@@ -357,18 +357,18 @@
    "classic": "sack of holy salt"
   },
   {
-   "name": "Bursting plague giant",
-   "concept": "An enormous zombie asleep on the ground, his huge swollen belly held in by iron hoops, one of them about to snap.",
+   "name": "Leaking plague giant",
+   "concept": "An enormous snoring zombie, his swollen belly held in by iron hoops, green gas shooting out of its burst seam right across the way.",
    "kind": "person",
    "skills": [
     [
      "Smithing",
-     "rivets him a broad belt of thick leather",
+     "rivets a broad belt of thick leather over the burst seam",
      "Work"
     ],
     [
      "Tailoring",
-     "sews him a broad belt of thick leather",
+     "sews a broad belt of thick leather over the burst seam",
      "Work"
     ]
    ],
@@ -409,7 +409,7 @@
   },
   {
    "name": "Zombie pit digger",
-   "concept": "A big zombie on a heap of earth, swinging a pickaxe at everything that comes near.",
+   "concept": "A big zombie on a heap of earth, swinging his pickaxe right across the way at everyone who passes.",
    "kind": "person",
    "skills": [
     [

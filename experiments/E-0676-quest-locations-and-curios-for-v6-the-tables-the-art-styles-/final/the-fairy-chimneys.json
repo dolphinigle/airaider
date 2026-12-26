@@ -152,7 +152,7 @@
   },
   {
    "name": "Box in a chimney",
-   "concept": "A little stone house as high as a person with a small box stuck in its chimney, smoke puffing out of its windows instead.",
+   "concept": "A little stone house as high as a person, a small iron treasure box jammed in its chimney, smoke puffing out of its windows instead.",
    "kind": "thing",
    "skills": [
     [
@@ -278,7 +278,7 @@
   },
   {
    "name": "Stamping boots",
-   "concept": "A pair of tall red boots with golden buckles and nobody in them, stamping angrily up and down on a wooden box.",
+   "concept": "A pair of tall red boots covered with rubies and golden buckles, dancing on a wooden box with nobody in them.",
    "kind": "thing",
    "skills": [
     [
@@ -304,7 +304,7 @@
   },
   {
    "name": "Fairy in a bottle",
-   "concept": "A tiny grown woman with golden wings, no bigger than a cat, sitting with folded arms in a tall corked bottle.",
+   "concept": "A tiny grown woman with golden wings in a tall corked bottle, warm healing light shining from her hands, smiling and knocking on the glass.",
    "kind": "person",
    "skills": [
     [
@@ -329,33 +329,34 @@
    "classic": "fairy in a bottle"
   },
   {
-   "name": "Barrel of iron nails",
-   "concept": "An open barrel full to the edge with long iron shoe nails, a hammer lying on top.",
-   "kind": "thing",
+   "name": "Troll in a chimney",
+   "concept": "A huge troll guard in armour, roaring with rage, his head stuck fast in the window of a pointed rock, his spiked club dropped.",
+   "kind": "person",
    "skills": [
     [
      "Smithing",
-     "drives them into everyone's clubs and shields as spikes, for iron burns fairies",
+     "chains his wrists together behind his back",
      "Work"
     ],
     [
      "Ranged",
-     "tips everyone's arrows and darts with them, for iron burns fairies",
-     "Work"
+     "shoots a sleeping dart into his fat behind and chains his wrists",
+     "Attack"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Shoemakers' cave",
-    "Round door tunnels"
+    "White rock waves",
+    "Round door tunnels",
+    "Street of rock houses"
    ],
-   "after": "The barrel is empty, and the hammer lies on the ground beside it."
+   "after": "He hangs limply in the rock window, still stuck, his wrists chained behind his back, and his club is gone."
   },
   {
    "name": "Rolling stone door",
-   "concept": "A round stone door like a millstone, taller than a person, rolling back and forth by itself and crushing everything in its way.",
+   "concept": "A round stone door like a millstone, taller than a person, rolling to and fro by itself right across the path and crushing everything.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +381,7 @@
   },
   {
    "name": "Pied piper",
-   "concept": "A thin man in a coat that is half red and half yellow, playing a long pipe, with thirty rats sitting around his feet.",
+   "concept": "A thin man in a coat half red, half yellow, playing a long pipe, an army of rats with tiny spears marching up around him.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +408,7 @@
   },
   {
    "name": "Redcap with a sickle",
-   "concept": "An ugly old man no higher than a person's waist, in iron boots and a blood-red cap, sharpening a big sickle on a stone.",
+   "concept": "An ugly old man no higher than a person's waist, in a blood-red cap, slashing a big sickle across the path at everyone's legs.",
    "kind": "person",
    "skills": [
     [

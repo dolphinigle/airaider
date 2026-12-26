@@ -82,15 +82,15 @@ curios:
   holds: [loot box]
   rooms: [Village fountain square, Fallen arch, Old water channel]
   after: Clear water runs from the jug again, and the box is gone.
-- name: Farmhand with knight book
-  concept: A big orc man in muddy boots on an upturned bucket, reading a book about knights, a barrel lid on his arm for a shield.
+- name: Kneeling farmhand
+  concept: A big orc farmhand in muddy boots on one knee, a barrel lid for his shield, holding out his rake to be knighted.
   kind: person
   skills:
   - [Leadership, knights him with his own rake, Talk]
   - [Melee, teaches him his first real sword strokes, Work]
   holds: [recruit]
   rooms: [Cowshed arch, Valley vineyard]
-  after: He sits up with his chest out and his barrel lid held high, the book tucked into his belt.
+  after: He stands up straight with his chest out, his barrel lid held high and his rake on his shoulder.
   classic: farmhand who dreams of glory
 - name: Crooked tax collector
   concept: A smug woman in a velvet coat beside a grey donkey, which is loaded with the villagers' pots, hams and candlesticks.
@@ -138,35 +138,35 @@ curios:
   holds: [heals the squad]
   rooms: [Village fountain square, Valley vineyard]
   after: Only crumbs, olive stones and a rind of cheese are left on the barrel.
-- name: Chatty washerwoman
-  concept: A merry catfolk woman at a tub full of knights' trousers, waving everybody closer to tell all about their owners.
+- name: Drunk knight
+  concept: A huge knight of the King, dead drunk on a bench among a dozen empty wine jugs, his sword stuck in a big cheese.
   kind: person
   skills:
-  - [Tailoring, "helps her mend the holes, and hears where each knight is weak", Work]
-  - [Doctor, "rubs her sore hands with ointment, and hears where each knight is weak", Work]
+  - [Tailoring, sews his cloak to the bench and takes his sword, Work]
+  - [Doctor, stirs sleeping drops into his last cup and takes his sword, Work]
   holds: [next fight easier]
-  rooms: [Washing place, Cottage kitchen]
-  after: She laughs behind her hand, with the trousers folded in a neat pile in front of her.
+  rooms: [Valley vineyard, Grape-treading yard, Washing place]
+  after: He lies snoring on the bench with a jug over his head, and where his sword was there is only a hole in the cheese.
 - name: Bubbling grape tub
-  concept: A big wooden tub of crushed grapes, foaming over its edge and giving off thick purple fumes.
+  concept: A big wooden tub of crushed grapes, boiling over and shooting jets of scalding purple juice right across the way.
   kind: thing
   skills:
   - [Alchemy, calms it with a spoonful of chalk, Work]
   - [Magic, cools it down with a frost spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Grape-treading yard, Washing place, Cowshed arch]
-  after: The grapes lie still and dark in the tub, without any foam or fumes.
-- name: Clattering bird scarer
-  concept: A tall post with a wind wheel that beats wooden hammers on a tin pan, loud enough for every soldier in the valley.
+  after: The grapes lie still and dark in the tub, without any foam or steam.
+- name: Alarm windmill
+  concept: A tall post with a wind wheel beating hammers on a tin pan, a red alarm flag with the King's crown shooting up it.
   kind: thing
   skills:
   - [Ranged, "shoots an arrow between its spokes, and it jams", Attack]
   - [Crafting, jams the wheel with a wooden wedge, Work]
   holds: ["danger: next fight harder"]
   rooms: [Valley vineyard, Arches in the meadow, Old water channel]
-  after: The wheel stands still, and the little hammers hang down quietly.
+  after: The wheel stands still, the little hammers hang down quietly, and the red flag lies at the foot of the post.
 - name: Farmer with rolling pin
-  concept: A broad-shouldered wolfkin woman behind a floury table, her rolling pin raised at anybody who might be a tax collector.
+  concept: A furious, broad-shouldered wolfkin woman at a floury table, swinging her huge rolling pin right over the path at whoever walks by.
   kind: person
   skills:
   - [Negotiation, swears that the squad hates taxes too, Talk]

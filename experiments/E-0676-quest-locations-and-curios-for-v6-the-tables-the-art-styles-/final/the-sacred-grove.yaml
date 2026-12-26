@@ -139,17 +139,17 @@ curios:
   rooms: [Fern gully, Hollow of lights]
   after: It sleeps with a smile, its light gone out and white daisies open all over its back.
 - name: Spirit drum
-  concept: A drum made of a hollow tree trunk, as high as a person's chest, with glowing paw prints on its skin.
+  concept: A tree trunk drum with glowing paw prints, a big friendly owl of light rising halfway out of its skin with one wing held out.
   kind: thing
   skills:
-  - [Artistry, "beats the old rhythm, and a helpful spirit comes", Work]
-  - [Spirit, "calls a kind forest spirit with a few soft beats, and it comes to help", Work]
+  - [Artistry, "beats the old rhythm, and the owl comes all the way out", Work]
+  - [Spirit, "calls the owl with a few soft beats, and it comes all the way out", Work]
   holds: [next fight easier]
   rooms: ["Druids' moss huts", Forest clearing]
   after: A big owl of green light sits on the drum, ready to fly along with the squad.
   classic: drum that calls
 - name: Angry little lights
-  concept: A little wooden spirit house on a post, its roof broken, with a swarm of angry red lights whirling around it.
+  concept: A little wooden spirit house on a post, its roof broken, angry red lights shooting out of it like burning arrows right across the path.
   kind: thing
   skills:
   - [Crafting, "mends the roof, and the lights go home", Work]
@@ -168,7 +168,7 @@ curios:
   after: She sits there silent and embarrassed, one hand on her forehead and the jug lying empty beside her.
   classic: drunk druid
 - name: Bramble boar
-  concept: A big boar made of thorny brambles, its head down and one hoof scraping the ground.
+  concept: A big boar made of thorny brambles, charging down the path with its head low and its long thorns pointing forward.
   kind: animal
   skills:
   - [Survival, throws a whole heap of acorns in front of its nose, Work]

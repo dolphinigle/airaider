@@ -122,7 +122,7 @@ curios:
   rooms: ["Worm hunters' tower", Swallowed mud village]
   after: The rack is bare except for one tough little strip.
 - name: Snake on a water pipe
-  concept: A sleepy green snake wound around a tall silver water pipe on a small round table, looking just like one of its hoses.
+  concept: "A tall water pipe of gleaming silver, covered with big blue jewels, on a small round table, a sleepy green snake wound around it."
   kind: animal
   skills:
   - [Animal Handling, holds the snake behind its head and lays it gently aside, Work]
@@ -139,35 +139,35 @@ curios:
   holds: [heals the squad]
   rooms: [Cool water cave, Stone beetle porch]
   after: It stands on all six legs, dry and content, beside the empty bowl.
-- name: Rumbling stone barrel
-  concept: A big barrel full of stones on a wooden stand with a crank, which the worm hunters turn to lure giant worms away.
-  kind: thing
-  skills:
-  - [Crafting, greases the crank and sets the barrel turning, Work]
-  - [Artistry, turns the crank in the beat that worms love best, Work]
-  holds: [next fight easier]
-  rooms: ["Worm hunters' tower", Worm-tracked dunes]
-  after: The barrel spins round and round, and dust shakes out of all its cracks.
-- name: Fire-spraying beetle
-  concept: A round blue-black beetle as big as a barrel, its smoking rear end raised and glowing, ready to spray fire.
+- name: "War beetle on its back"
+  concept: "An armoured war beetle as big as a cart, lying on its back, snapping its jaws angrily and kicking its six legs in the air."
   kind: animal
   skills:
-  - [Melee, tips it onto its back with a long pole, Attack]
-  - [Ranged, shoots at the sand under its feet until it falls over backwards, Attack]
+  - [Crafting, "ties its six legs together with a tent rope", Work]
+  - [Athletics, "jumps up onto its belly and ropes its legs like those of a calf", Work]
+  holds: [next fight easier]
+  rooms: ["Worm hunters' tower", Worm-tracked dunes]
+  after: "It lies on its back and sulks, its six legs tied together in one neat bundle."
+- name: Fire-spraying beetle
+  concept: "A round blue-black beetle as big as a barrel, its rear end raised, spraying a hot jet of fire right across the way."
+  kind: animal
+  skills:
+  - [Melee, "claps a big clay jar over its rear end", Attack]
+  - [Ranged, "throws a big clay jar over its rear end from far away", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Rocks full of holes, Swallowed mud village]
-  after: It lies on its back with its six legs in the air, and the smoke is gone.
+  after: "A big clay jar sits tightly on its rear end, and the beetle looks round at it in surprise."
 - name: Camel with bells
-  concept: A caravan camel hung all over with brass bells, which jingle at its every breath and call the worms.
+  concept: "A caravan camel hung all over with jingling brass bells, while the sand beside it already bulges and a worm's mouth rises out of it."
   kind: animal
   skills:
   - [Tailoring, sews a scrap of wool into every single bell, Work]
   - [Cooking, "stuffs the bells with sticky date paste, and the camel gets the rest", Work]
   holds: ["danger: next fight harder"]
   rooms: [Sunken tent camp, "Worm hunters' tower"]
-  after: The camel chews happily, and all its bells are stuffed and silent.
+  after: "The camel chews happily, all its bells stuffed and silent, and the sand beside it is flat."
 - name: Jaws in the sand
-  concept: A low round crater of sand with two giant curved jaws sticking up out of its middle, wide open.
+  concept: "A low round crater of sand, two giant curved jaws shooting up out of its middle and snapping shut right across the way."
   kind: animal
   skills:
   - [Mining, shovels the crater full of stones and sand, Work]

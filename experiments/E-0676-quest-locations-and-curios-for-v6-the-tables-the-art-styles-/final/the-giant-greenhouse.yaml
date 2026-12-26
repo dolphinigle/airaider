@@ -102,11 +102,11 @@ curios:
   rooms: [Poison garden, Orange tree walk]
   after: She sits in the wheelbarrow, wound up in garden twine, her glasses crooked and her mouth tight.
   classic: tied up in a wheelbarrow
-- name: Purple poison flower
-  concept: A purple bell flower as tall as a person, thick poison dripping from its edge into a glass bowl.
+- name: Glowing bell flower
+  concept: A purple bell flower as tall as a person, glowing drops falling from it into a glass bowl and glittering there like amethysts.
   kind: thing
   skills:
-  - [Alchemy, draws the last poison out and seals it in a bottle, Work]
+  - [Alchemy, draws the last drop out and seals them all in a bottle, Work]
   - [Nature, squeezes the stem at the right place until the last drop is out, Work]
   holds: [material]
   rooms: [Poison garden, Plant laboratory]
@@ -121,14 +121,14 @@ curios:
   rooms: [Seedling shelves, Broken glass front]
   after: The cart is empty except for one big cabbage leaf.
 - name: Plant with a golden can
-  concept: A potted plant with leaves like arms, pouring water over its own head from a golden watering can.
+  concept: A potted plant with leaves like arms, proudly hugging a shining golden watering can set with jewels.
   kind: thing
   skills:
-  - [Roguery, swaps the golden can for a tin one while it shakes itself dry, Work]
+  - [Roguery, swaps the golden can for a tin one while it dozes, Work]
   - [Smithing, "hammers it a bigger can out of tin, and it swaps gladly", Work]
   holds: [valuable item]
   rooms: [Seedling shelves, Hanging flower dome]
-  after: It goes on watering itself, out of a grey tin can.
+  after: It sits there hugging a plain grey tin can.
 - name: Orange press
   concept: A tall brass fruit press with a stiff crank, a full basket of oranges and a row of glasses beside it.
   kind: thing
@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Orange tree walk, Glass roof walk]
   after: The basket and the glasses are empty, and a heap of squeezed orange halves lies beside the press.
-- name: Greenhouse heating
-  concept: A hot iron boiler as high as a person, with a big red hand wheel and a steaming pipe.
+- name: Monsters on plant food
+  concept: Three plant monsters in pots, swelling with muscles and sucking glowing green plant food out of one big bottle through glass tubes.
   kind: thing
   skills:
-  - [Smithing, "shuts the heating off, for these plants cannot stand the cold", Work]
-  - [Lore, "reads the dials and turns the wheel to cold, which these plants hate", Work]
+  - [Smithing, screws the tap of the bottle shut for good, Work]
+  - [Lore, reads the labels and pours weed killer into the bottle, Work]
   holds: [next fight easier]
-  rooms: [Tree fern hall, Cactus room]
-  after: The boiler and its red wheel are white with frost.
+  rooms: [Seedling shelves, Plant laboratory, Cactus room]
+  after: The bottle is dark, and the three monsters hang withered and tiny over the edges of their pots.
 - name: Sleeping-gas flower
-  concept: A fat violet flower as tall as a person, breathing out thick pink clouds that make everyone fall down asleep.
+  concept: A fat violet flower as tall as a person, breathing thick pink clouds right across the path, a row of birds fast asleep below it.
   kind: thing
   skills:
   - [Survival, holds the breath and ties the petals shut with rope, Work]
   - [Tailoring, threads a rope through the petals and pulls them shut, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Tree fern hall, Poison garden, Hanging flower dome]
-  after: The petals are tied shut with rope, and the pink clouds are gone.
+  after: The petals are tied shut with rope, the pink clouds are gone, and the birds are awake.
   classic: sleeping-gas flower
 - name: Mandrake in a jar
   concept: A wrinkled old root man with leaves for hair, sitting in an open glass jar and drawing a deep breath to scream.
@@ -168,7 +168,7 @@ curios:
   after: The lid is tight on the jar, and he screams in it without a sound.
   classic: mandrake root
 - name: Bush with garden shears
-  concept: A thick green bush holding up a pair of sharp garden shears in each of its two branches.
+  concept: A thick green bush on the path, snapping at everyone who passes with a pair of sharp garden shears in each of its two branches.
   kind: thing
   skills:
   - [Magic, makes the shears so hot that it drops them, Attack]

@@ -228,7 +228,7 @@
   },
   {
    "name": "Old blue window",
-   "concept": "A tall church window of glowing blue glass, taken out of the wall and standing in a wooden frame.",
+   "concept": "A tall church window of magic blue glass, glowing and sparkling like one huge sapphire, standing in a wooden frame.",
    "kind": "thing",
    "skills": [
     [
@@ -327,18 +327,18 @@
    "after": "The golden hand is closed, and its glow is gone."
   },
   {
-   "name": "Saint without a face",
-   "concept": "A stone statue of a woman in armour holding a sword, with her face cut away.",
+   "name": "Saint under red wax",
+   "concept": "A kind stone saint in armour, one hand raised in blessing, her head covered in red wax, warm golden light streaming from under it.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "carves her a new, kind face, and she blesses the squad",
+     "cuts the wax away with a sculptor's knife, and she blesses the squad",
      "Work"
     ],
     [
      "Mining",
-     "sets fresh stone into the gap and cuts a face, and she blesses the squad",
+     "chips the wax off with a small pickaxe, and she blesses the squad",
      "Work"
     ]
    ],
@@ -349,11 +349,11 @@
     "Cathedral front",
     "Cathedral roof"
    ],
-   "after": "She has a new, kind face, and her stone sword shines."
+   "after": "The wax lies in pieces at her feet, and golden light streams from her kind face and her raised hand."
   },
   {
    "name": "Burning glass eye",
-   "concept": "A round church window in an iron stand, its red glass made into a giant eye that throws a burning red ray.",
+   "concept": "A round church window in an iron stand, its red glass made into an eye that throws a burning ray right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +379,7 @@
   },
   {
    "name": "Saint with sleepy smoke",
-   "concept": "A headless stone saint holding out a golden bowl of glowing incense, thick pink smoke pouring over its edge that makes everybody yawn.",
+   "concept": "A headless stone saint holding out a golden bowl of incense, thick pink smoke pouring right across the way, three cats fast asleep in it.",
    "kind": "thing",
    "skills": [
     [
@@ -400,12 +400,12 @@
     "Carved choir",
     "Great nave"
    ],
-   "after": "The saint holds out a covered bowl, and the smoke is gone.",
+   "after": "The saint holds out a covered bowl, the smoke is gone, and the three cats sit there wide awake.",
    "classic": "sleeping incense"
   },
   {
    "name": "Claw in a confession box",
-   "concept": "A wooden confession box with its curtain half open, and a long red claw beckoning from inside.",
+   "concept": "A wooden confession box, a long red demon's arm shooting out from behind its curtain and clawing at everybody who goes by.",
    "kind": "thing",
    "skills": [
     [

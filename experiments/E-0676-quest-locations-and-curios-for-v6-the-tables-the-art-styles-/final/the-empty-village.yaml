@@ -102,7 +102,7 @@ curios:
   after: She sits tied to the chair with a long tablecloth, her hands behind it, a napkin round her neck and her face sour.
   classic: tied to a chair
 - name: Wooden villager
-  concept: A life-size man carved out of pale fairy wood in a farmer's clothes, left on a stool in place of the real one.
+  concept: A life-size farmer on a stool, carved out of pale fairy wood that glows and glitters like silver from head to foot.
   kind: thing
   skills:
   - [Crafting, "saws him into boards, for fairy wood never rots", Work]
@@ -139,17 +139,17 @@ curios:
   rooms: [Half-mown hay field, Tavern of full mugs]
   after: The table is bare except for a few crumbs and bones, and the sparks are gone.
   classic: table that sets itself
-- name: Rack of frying pans
-  concept: A wooden rack on two feet, hung with a dozen heavy iron frying pans.
-  kind: thing
+- name: Fairy on flypaper
+  concept: A snarling fairy guard stuck by his butterfly wings to a giant sheet of flypaper on a wooden frame, his sword fallen out of reach.
+  kind: person
   skills:
-  - [Smithing, "gives each pan a sharp edge, for iron burns fairies", Work]
-  - [Melee, "hands them out and shows how to hit with them, for iron burns fairies", Work]
+  - [Smithing, breaks his fallen sword and rolls the flypaper around him, Work]
+  - [Melee, knocks the frame over and rolls him up in the flypaper, Attack]
   holds: [next fight easier]
   rooms: [Village shop, Well square]
-  after: The rack is bare.
+  after: He is rolled up in the flypaper from his neck to his boots, glaring, and his sword lies broken on the ground.
 - name: Wild swing boat
-  concept: A red fairground swing boat in its wooden frame, swinging by itself so hard that it knocks everybody down.
+  concept: A red fairground swing boat in its wooden frame, swinging by itself right across the path and knocking down everybody in its way.
   kind: thing
   skills:
   - [Athletics, "jumps in, brings it to a stop and ties it up", Work]
@@ -158,17 +158,17 @@ curios:
   rooms: [Well square, Road of dropped things]
   after: The swing boat hangs still, tied to its frame with a thick rope.
 - name: Fairy at a chessboard
-  concept: A masked fairy lord at a small chess table, its pieces shaped like farmers, bakers and cows, waiting to win the squad as well.
+  concept: A masked fairy lord at a small chess table, lifting a white chess piece that is already growing into a real armed knight.
   kind: person
   skills:
   - [Lore, beats him with a trap from an old chess book, Work]
   - [Roguery, makes his queen vanish up a sleeve, Work]
   holds: ["danger: next fight harder"]
   rooms: [Church of left hats, Pond of fishing rods, Tavern of full mugs]
-  after: He shrugs with open hands, and his king lies on its side on the board.
+  after: He shrugs with open hands, his king lies on its side on the board, and all the pieces are small and wooden again.
   classic: chess player
 - name: Wolf in a nightcap
-  concept: A big grey wolf in a lace nightcap sitting up in a narrow bed, the blanket pulled up to its long teeth.
+  concept: A big grey wolf in a lace nightcap, lunging out of a narrow bed and snapping its long teeth at whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, scolds it like a dog that has been on the bed, Angry]

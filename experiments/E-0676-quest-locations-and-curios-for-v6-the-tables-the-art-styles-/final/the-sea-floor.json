@@ -203,18 +203,18 @@
    "after": "She leans on the bare pole with a big grin, the hat on the back of her head and seaweed around her boots."
   },
   {
-   "name": "Seller of bottled air",
-   "concept": "An orc woman at a little stand with bottles of air and a round diving helmet, asking lost divers for all their gold.",
+   "name": "Air hose cutter",
+   "concept": "A grinning orc woman with a big knife, cutting through a diver's air hose, a heap of stolen diving helmets beside her.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and claps her own diving helmet over her head",
+     "creeps up and claps a diving helmet over her head",
      "Walk"
     ],
     [
      "Negotiation",
-     "asks to see how the diving helmet looks on her, and locks it",
+     "asks to see how one of the helmets looks on her, and locks it",
      "Talk"
     ]
    ],
@@ -225,11 +225,11 @@
     "Tunnel of air",
     "Edge of the deep"
    ],
-   "after": "She stands behind her stand with roped hands, her sour face looking out through the window of the locked diving helmet."
+   "after": "She sits beside the heap with roped hands, her sour face looking out through the window of a locked diving helmet."
   },
   {
    "name": "Rock of rainbow scales",
-   "concept": "A rough rock where a giant fish has rubbed itself, covered with loose scales as big as shields in all the colours of the rainbow.",
+   "concept": "A rough rock where a giant fish has rubbed itself, covered with glittering scales as big as shields in all the colours of the rainbow.",
    "kind": "thing",
    "skills": [
     [
@@ -304,18 +304,18 @@
    "classic": "ship in a bottle"
   },
   {
-   "name": "Fresh air plant",
-   "concept": "A big green water plant with wide cups, each holding a silver bubble of fresh sweet air as large as a head.",
+   "name": "Plant with leaf beds",
+   "concept": "A big green water plant with soft wide leaves like beds, its round cups full of sweet golden juice to drink.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "makes everyone breathe in deeply, one bubble after another",
+     "washes everyone's wounds with the juice and puts them to bed on the leaves",
      "Work, then all Rest"
     ],
     [
      "Nature",
-     "picks the ripest bubbles for everyone to breathe",
+     "picks the ripest cups for everyone to drink",
      "Work, then all Rest"
     ]
    ],
@@ -326,21 +326,21 @@
     "Bubble chimneys",
     "Tunnel of air"
    ],
-   "after": "All its cups hang open and empty, without a single bubble."
+   "after": "All its cups are empty, and its wide leaves are crumpled."
   },
   {
-   "name": "Squid in a pot",
-   "concept": "A sulking violet squid sitting in a wide clay pot, black ink running down over its edge.",
+   "name": "War turtle on its back",
+   "concept": "The merfolk's giant war turtle in spiked armour, fallen on its back, its legs waving in the air and its soft belly in plain reach.",
    "kind": "animal",
    "skills": [
     [
-     "Alchemy",
-     "pours its ink into small bottles to throw at the merfolk's eyes",
+     "Animal Handling",
+     "tickles its belly until it falls asleep, and takes its armour off",
      "Work"
     ],
     [
      "Cooking",
-     "knows how to squeeze a squid gently, and fills bags with ink to throw at eyes",
+     "feeds it jellyfish until it falls asleep, and takes its armour off",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Bubble chimneys",
     "Sunken ship inn"
    ],
-   "after": "The squid sits in its clean pot, pale and much more cheerful, without a drop of ink."
+   "after": "It lies on its back fast asleep with a full, bare belly, its spiked armour in a heap beside it."
   },
   {
    "name": "Pearl-spitting oyster",
@@ -405,7 +405,7 @@
   },
   {
    "name": "Giant crab with a tower",
-   "concept": "A giant red crab, twice as high as a person, with a small coral tower on its back and both claws snapping.",
+   "concept": "A giant red crab with a small coral tower on its back, standing on the path and snapping both claws at everyone who passes.",
    "kind": "animal",
    "skills": [
     [

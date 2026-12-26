@@ -112,7 +112,7 @@ curios:
   rooms: [Great church clock, High church gallery]
   after: The rack is empty except for one small bent pipe.
 - name: Cart of song books
-  concept: A small wooden cart full of thick old song books with golden edges and torn leather backs.
+  concept: A small wooden cart full of costly old song books with golden edges, silver clasps and torn leather backs.
   kind: thing
   skills:
   - [Tailoring, "sews the torn backs together again, so that the books can be sold", Work]
@@ -121,7 +121,7 @@ curios:
   rooms: [Dark church, Church attic]
   after: The cart is empty except for a few loose pages.
 - name: Three holy cups
-  concept: A small stone altar with three cups on it, one of gold, one of silver and one of plain wood, softly glowing.
+  concept: A small stone altar with three precious cups, one of gold with rubies, one of silver with pearls and a plain wooden one, softly glowing.
   kind: thing
   skills:
   - [Lore, "knows the legend, and takes the plain wooden one", Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Star chapel, Coloured window wall]
   after: The tall lamp has gone out, and its glass is dark.
-- name: Pot of wild ivy
-  concept: A big clay pot of wild ivy, already cracked all over by its strong roots, which can split any stone.
+- name: Gargoyle in the ivy
+  concept: A howling stone gargoyle caught in thick green ivy, which is squeezing it so hard that its wings already crack.
   kind: thing
   skills:
-  - [Tailoring, braids the shoots into nets to throw over gargoyles, Work]
-  - [Nature, "wakes the ivy with a word, and it creeps ahead to tie up the gargoyles", Work]
+  - [Tailoring, "braids the ivy tighter and tighter around it, until it breaks", Work]
+  - [Nature, "wakes the ivy with a word, and it squeezes until the stone breaks", Work]
   holds: [next fight easier]
   rooms: ["Devils' doorway", Flying arches]
-  after: Only the cracked pot full of earth is left.
+  after: Only a heap of broken stone lies there, with the green ivy growing quietly over it.
 - name: Glowing incense burner
-  concept: A silver incense burner as big as a barrel, hanging in an iron frame, red-hot coals and sparks bursting out of its holes.
+  concept: A silver incense burner as big as a barrel, swinging wildly in an iron frame, red-hot coals flying out of it right across the way.
   kind: thing
   skills:
   - [Alchemy, throws in a powder that smothers the coals, Work]
@@ -167,7 +167,7 @@ curios:
   after: It sits on the cross in silence, a big lump of toffee sticking its beak together.
   classic: crow that screams
 - name: Waking gargoyle
-  concept: A horned stone gargoyle on its base, the stone cracking off one living claw, its eyes glowing yellow.
+  concept: A horned stone gargoyle on its base, just waking up with glowing yellow eyes, slashing over the path with its first living claw.
   kind: thing
   skills:
   - [Spirit, sends it back to sleep with a holy light, Attack]

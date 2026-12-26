@@ -182,7 +182,7 @@
   },
   {
    "name": "Carnival swindler",
-   "concept": "A loud man in a straw hat, red words glowing on his neck, beside a painted board of a fat ballerina with a face hole.",
+   "concept": "A grinning man in a straw hat, stuffing stolen purses into his jacket beside a painted board of a fat ballerina with a face hole.",
    "kind": "person",
    "skills": [
     [
@@ -257,18 +257,18 @@
    "after": "The wooden horse stands stiff and still on its golden pole, and its saddle is empty."
   },
   {
-   "name": "Glowing wax devil",
-   "concept": "A devil made of dark red wax on a low stand, glowing from the inside like a hot coal.",
+   "name": "Glowing amber block",
+   "concept": "A big block of deep red amber on a low stand, clear as wine and glowing from the inside like a lamp.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "melts the wax off with a little lamp and puts it into jars",
+     "melts the amber off with a little lamp and puts it into jars",
      "Work"
     ],
     [
      "Mining",
-     "knocks the hard wax off in glowing lumps with a small pickaxe",
+     "splits the amber into glowing lumps with a small pickaxe",
      "Work"
     ]
    ],
@@ -279,11 +279,11 @@
     "Tunnel of horrors",
     "Inside a circus wagon"
    ],
-   "after": "Only a figure of bent wire with two wire horns is left on the stand."
+   "after": "The low stand is bare, with a few glowing red crumbs on it."
   },
   {
    "name": "Toffee apple cart",
-   "concept": "A little red cart with rows of shining toffee apples on sticks, a small white skull painted on a few of them.",
+   "concept": "A little red cart heaped with shining red toffee apples on sticks, a small white skull painted on just three of them.",
    "kind": "thing",
    "skills": [
     [
@@ -359,33 +359,33 @@
    "after": "The net sags low in the middle, and the crumpled blankets hang over its edge."
   },
   {
-   "name": "Cream pie table",
-   "concept": "A folding table with six big cream pies, which the clowns throw in each other's faces.",
+   "name": "Guard on a knife wheel",
+   "concept": "A devil guard strapped to a knife thrower's big painted wheel, knives all around him, green in the face, his sword on the ground.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "stirs hot pepper into the cream, for the next devils' eyes",
-     "Work"
+     "Melee",
+     "gives the wheel one mighty blow, and it spins until he faints",
+     "Attack"
     ],
     [
-     "Alchemy",
-     "mixes itching powder into the cream, for the next devils' faces",
-     "Work"
+     "Magic",
+     "spins the wheel faster and faster with a spell until he faints",
+     "Attack"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Inside a circus wagon",
-    "Black circus wagons"
+    "Black circus wagons",
+    "Fairground"
    ],
-   "after": "The table is empty except for a few blobs of cream."
+   "after": "He hangs upside down on the wheel, fast asleep with his tongue out."
   },
   {
    "name": "Poison balloons",
-   "concept": "A bunch of green balloons tied to a post, green poison smoke hissing out of them.",
+   "concept": "A bunch of fat green balloons tied to a post, bursting one after the other and blowing green poison smoke right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -411,7 +411,7 @@
   },
   {
    "name": "Circus ostrich",
-   "concept": "An ostrich with a tall red feather on its head, hissing angrily, one strong leg pulled up for a kick.",
+   "concept": "An ostrich with a tall red feather on its head in the middle of the way, kicking out hard at everybody who passes.",
    "kind": "animal",
    "skills": [
     [

@@ -92,7 +92,7 @@ curios:
   rooms: [Roofless staircase hall, Dry horse fountain]
   after: He sits up proudly on the suitcase, smiling, with the sword over his shoulder.
 - name: Jewel thief
-  concept: A catfolk woman in tight black clothes, kneeling on a red carpet and holding a big diamond up to the light.
+  concept: A masked catfolk woman in tight black clothes, kneeling on a red carpet and stuffing diamond necklaces into a bag.
   kind: person
   skills:
   - [Roguery, sneaks up from behind and rolls her up in the carpet, Walk]
@@ -102,7 +102,7 @@ curios:
   after: She is rolled up tightly in the carpet with a rope around it, only her annoyed face and her feet looking out.
   classic: jewel thief; rolled in a carpet
 - name: Blood rose
-  concept: A black thorny rose bush with a single huge red rose, dark drops falling from its petals.
+  concept: A single huge rose on a black bush, glowing blood-red like a lamp, shining dark drops falling from its petals.
   kind: thing
   skills:
   - [Nature, cuts the rose below the third thorn so that it stays fresh, Work]
@@ -112,7 +112,7 @@ curios:
   after: The rose is gone, and the black bush has only a cut stem at its top.
   classic: blood rose
 - name: Cupboard of fine china
-  concept: A tall cupboard leaning on three legs, full of painted plates, cups and teapots.
+  concept: An open cupboard full of fine painted plates, cups and teapots with golden rims, shining in neat rows.
   kind: thing
   skills:
   - [Artistry, picks out the pieces that a master has painted, Work]
@@ -121,14 +121,14 @@ curios:
   rooms: [Burnt dining room, Broken attic]
   after: The cupboard is empty except for a few cracked cups.
 - name: Locked writing desk
-  concept: A lady's small white writing desk with a cracked mirror on top, old love letters all over it and one locked drawer.
+  concept: A lady's small white writing desk, its locked drawer so full of jewels that pearl necklaces hang out of the gap.
   kind: thing
   skills:
   - [Roguery, picks the lock with a hairpin, Work]
   - [Smithing, takes the little lock apart, Work]
   holds: [valuable item]
   rooms: [Ruined library, Broken attic]
-  after: The drawer hangs open and empty, and the letters lie pushed aside.
+  after: The drawer hangs open and empty, and only a few old love letters lie on the desk.
   classic: writing desk with a locked drawer
 - name: Little herb glasshouse
   concept: A little glasshouse on a stone base, as high as a person's chest, full of fresh green healing herbs.
@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Dead rose garden, Roofless staircase hall]
   after: Its glass door is open, and only short cut stems are left inside.
-- name: Vampire family tree
-  concept: A big painted tree on an easel with little portraits on its branches, many of them with fangs.
-  kind: thing
+- name: Vampire caught by cape
+  concept: A vampire guard hanging by his long black cape from a tall broken railing, kicking his legs, his sword on the ground below.
+  kind: person
   skills:
-  - [Lore, "knows the family's old stories, and marks who fears what", Work]
-  - [Artistry, "studies the painted faces, and marks who hides a bad eye or a stiff arm", Work]
+  - [Tailoring, sews the cape shut around him from top to bottom, Work]
+  - [Artistry, spins him like a dancer until the cape is wound around him, Work]
   holds: [next fight easier]
-  rooms: [Ruined library, Faded pink parlour]
-  after: Every face with fangs has a thick circle of white chalk around it.
+  rooms: [Faded pink parlour, Ruined library]
+  after: He hangs there like a sleeping bat, wrapped tightly in his cape from his chin to his boots.
 - name: Wild rocking horse
   concept: A big painted rocking horse, rocking so wildly by itself that it knocks everybody down with its wooden hooves.
   kind: thing
@@ -167,7 +167,7 @@ curios:
   rooms: [Broken avenue gate, Street of ruined mansions]
   after: The bronze face has its eyes shut and bites quietly on its own ring.
 - name: Black panther
-  concept: A black panther with red eyes and a jewelled collar, lying on a torn velvet bench and showing its teeth.
+  concept: A black panther with red eyes and a jewelled collar, leaping down from a torn velvet bench at everybody who passes, claws out.
   kind: animal
   skills:
   - [Animal Handling, scratches it behind the ears until it purrs, Work]

@@ -94,17 +94,17 @@ curios:
   after: "She sits up straight with a smile, the pendant around her neck and golden light shining from her hands."
   classic: priest who lost the faith
 - name: Traitor with a crowbar
-  concept: "A corpse-caller woman in a black robe, sitting on a heap of planks that she has pulled off the church, a crowbar on her knees."
+  concept: "A grinning corpse-caller woman in a black robe, prying planks off a small barricade with a crowbar, while grey hands already reach through the gaps."
   kind: person
   skills:
-  - [Roguery, creeps up and pulls a black hood over her head, Walk]
-  - [Intimidation, "roars at her until she drops the crowbar, and puts a black hood over her head", Angry]
+  - [Roguery, "creeps up, pulls a black hood over her head and nails the planks back on", Walk]
+  - [Intimidation, "roars at her until she nails the planks back on, and puts a black hood over her head", Angry]
   holds: [captive]
   rooms: [Nailed-up church front, Barricaded church porch]
-  after: "She sits on the planks with her hands roped in her lap, her shoulders hanging and a black hood over her head."
+  after: "She sits in front of the mended barricade with her hands roped in her lap, her shoulders hanging and a black hood over her head."
   classic: hood over the head
 - name: Giant altar candle
-  concept: "A golden wax candle as thick as a tree and twice as high as a person, a small bright flame on its top."
+  concept: "A candle of clear golden wax, twice as high as a person, glowing from inside like amber and glittering with gold dust."
   kind: thing
   skills:
   - [Alchemy, melts the holy wax down into bars, Work]
@@ -122,14 +122,14 @@ curios:
   rooms: ["Survivors' beds", Kitchen in the chapel, Blocked crypt stairs]
   after: The wooden stand is empty except for a handful of beans.
 - name: Zombie bishop
-  concept: "An old zombie bishop in a tall hat on a carved chair, blessing everyone with a golden staff full of jewels."
+  concept: "A vain old zombie bishop on a carved chair, showing off a huge golden staff that glitters with jewels as big as eggs."
   kind: person
   skills:
   - [Lore, "gives the right old answers, is allowed to carry the staff and hands him a broom", Talk]
-  - [Roguery, swaps the staff for a broom while he blesses with closed eyes, Work]
+  - [Roguery, "swaps the staff for a broom while he bows to all sides", Work]
   holds: [valuable item]
   rooms: [Church of piled benches, Blocked crypt stairs]
-  after: He goes on blessing everyone with a broom in his hand.
+  after: "He sits on his chair just as proudly as before, with a broom in his hand."
 - name: Soup in the font
   concept: "A stone church font full of steaming vegetable soup, with a ladle in it and wooden bowls around its foot."
   kind: thing
@@ -140,21 +140,21 @@ curios:
   rooms: ["Survivors' beds", Kitchen in the chapel]
   after: "The font is scraped empty, with used bowls around its foot."
 - name: Holy bell
-  concept: "A bronze bell in a low wooden frame, a soft golden light around it and a rope hanging from it."
+  concept: "A bronze bell in a low wooden frame, golden light streaming from it, and two zombies cowering before it with their hands over their ears."
   kind: thing
   skills:
-  - [Athletics, "rings it with all strength, and half of the zombies run away", Work]
-  - [Spirit, "says the old prayer and rings it, and half of the zombies run away", Work]
+  - [Athletics, "rings it with all strength, and both zombies drop down dead for good", Work]
+  - [Spirit, "says the old prayer and rings it, and both zombies find their peace", Work]
   holds: [next fight easier]
   rooms: [Bell tower foot, Church roof walk]
-  after: "The bell hangs still in its frame, and its golden light has faded."
+  after: "The bell hangs still, and the two zombies lie flat in front of it with closed eyes and folded hands."
   classic: bell that drives off the dead
-- name: Bench full of nails
-  concept: "A church bench spiked with long nails, pulled back on ropes in a high wooden frame, ready to swing down."
+- name: "Swinging bench of nails"
+  concept: "A church bench spiked with long nails, swinging down on ropes from a high wooden frame and sweeping the whole way from side to side."
   kind: thing
   skills:
-  - [Crafting, lets the bench down slowly on its ropes, Work]
-  - [Ranged, shoots the ropes through before anyone comes near it, Attack]
+  - [Crafting, "catches the bench with a long hook and lets it down on its ropes", Work]
+  - [Ranged, "shoots the ropes through", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Barricaded church porch, Blocked crypt stairs, "Survivors' weapon room"]
   after: "The bench lies on the ground under its frame, and the ropes hang loose."
@@ -168,7 +168,7 @@ curios:
   rooms: [Church of piled benches, Coloured light chapel]
   after: "He sits at the organ with closed eyes and his hands in his lap, listening to the silence."
 - name: Zombie crusader
-  concept: "A zombie knight in rusty armour with a long sword, sitting up in his open stone coffin."
+  concept: "A zombie knight in rusty armour, sitting up in his open stone coffin and swinging his long sword right across the way."
   kind: person
   skills:
   - [Melee, "beats him in a short duel, and he lies down again", Attack]

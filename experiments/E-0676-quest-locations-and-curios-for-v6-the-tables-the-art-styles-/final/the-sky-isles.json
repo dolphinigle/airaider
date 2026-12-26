@@ -204,7 +204,7 @@
   },
   {
    "name": "Fake dragon slayer",
-   "concept": "A handsome man in shiny tin armour with a wooden sword, posing with one foot on a painted wooden dragon head.",
+   "concept": "A grinning man in tin armour with a wooden sword, one foot on a painted dragon head, stuffing stolen golden cups into a sack.",
    "kind": "person",
    "skills": [
     [
@@ -225,7 +225,7 @@
     "Green floating island",
     "Cloud catchers' jetties"
    ],
-   "after": "He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the wooden sword beside him.",
+   "after": "He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the sack and the wooden sword beside him.",
    "classic": "fake hero"
   },
   {
@@ -255,7 +255,7 @@
   },
   {
    "name": "Crashed balloon",
-   "concept": "A big wicker basket with the torn red and yellow silk of a balloon hanging over it, tangled in ropes.",
+   "concept": "A crashed balloon's big wicker basket, heaped with shining red and yellow silk and thick coils of good rope.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The burner is cold, and the sticks are bare."
   },
   {
-   "name": "Handcart with a net",
-   "concept": "A cloud catcher's huge net of thick white rope, heaped on a wooden handcart, strong enough to hold a dragon.",
-   "kind": "thing",
+   "name": "Wyvern under a net",
+   "concept": "A green wyvern asleep on the ground, a cloud catcher's huge heavy net spread out right over it on four thin poles.",
+   "kind": "animal",
    "skills": [
     [
      "Crafting",
-     "ties stones to its edge, so that it can be thrown over a dragon",
+     "saws through the poles, and the net comes down",
      "Work"
     ],
     [
      "Lore",
-     "knows that a dragon needs both its wings, and shows everyone where to throw it",
+     "knows which one of the ropes holds the whole net, and pulls it",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Split island",
     "Cloud meadow"
    ],
-   "after": "The handcart stands there empty."
+   "after": "The wyvern lies wrapped up in the heavy net like a fish, and only its angry snout looks out."
   },
   {
    "name": "Tossing sky rock",
-   "concept": "A rock as big as a cow, floating at knee height on one long root, tossing about in the wind and knocking everybody over.",
+   "concept": "A rock as big as a cow on one long root, floating at knee height and swinging wildly to and fro right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Whipping chain",
-   "concept": "A broken bridge chain as thick as an arm, hooked to a stone post and whipping about in the wind like an angry snake.",
+   "concept": "A broken bridge chain as thick as an arm on a stone post, whipping right across the way like an angry snake.",
    "kind": "thing",
    "skills": [
     [

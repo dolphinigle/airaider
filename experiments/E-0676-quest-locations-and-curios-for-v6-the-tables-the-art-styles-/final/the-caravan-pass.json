@@ -154,7 +154,7 @@
   },
   {
    "name": "Box in a wool bale",
-   "concept": "A tightly roped bale of white wool, chest-high, with the corner of a small iron box sticking out of its side.",
+   "concept": "A roped bale of white wool beside the path, a small iron-bound box with a big lock sticking halfway out of it.",
    "kind": "thing",
    "skills": [
     [
@@ -324,23 +324,24 @@
    ],
    "rooms": [
     "Caravan camp",
-    "Rest stop gate"
+    "Rest stop gate",
+    "Travellers' sleeping hall"
    ],
    "after": "She kneels there with a content smile, the tea fire burned down and all seven bowls empty."
   },
   {
-   "name": "Guards' tea urn",
-   "concept": "A big brass tea urn on a small stove, with a tray of ten cups set out for the guards.",
-   "kind": "thing",
+   "name": "Caged yeti",
+   "concept": "A huge white yeti locked in an iron cage, a guard's crushed helmet in one fist, waving the squad closer with the other hand.",
+   "kind": "animal",
    "skills": [
     [
      "Alchemy",
-     "stirs in a sleeping powder, for guards never refuse tea",
+     "melts the lock with a few drops of acid",
      "Work"
     ],
     [
      "Cooking",
-     "stirs in a jar of the hottest pepper, for guards never refuse tea",
+     "gives it a pot of hot dumplings, and it is strong enough to break the door open itself",
      "Work"
     ]
    ],
@@ -348,14 +349,14 @@
     "next fight easier"
    ],
    "rooms": [
-    "Sooty tea kitchen",
-    "Travellers' sleeping hall"
+    "Road between snow walls",
+    "Ledge of frozen waterfalls"
    ],
-   "after": "All ten cups are gone from the tray, and only a little steam still rises from the urn."
+   "after": "The cage stands open, and the yeti stands before it with a cage bar as a club, grinning and ready to fight the guards."
   },
   {
    "name": "Smoking dung fire",
-   "concept": "A big heap of wet yak dung in a stone ring, burning badly and pouring out thick, stinging yellow smoke.",
+   "concept": "A big heap of wet yak dung burning in a stone ring, thick, stinging yellow smoke rolling out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -374,23 +375,24 @@
    ],
    "rooms": [
     "Caravan camp",
-    "Yak stable"
+    "Yak stable",
+    "Sooty tea kitchen"
    ],
    "after": "A small bright fire burns in the stone ring, without any smoke."
   },
   {
-   "name": "Merchant offering a reward",
-   "concept": "A rich catfolk woman in red silk, standing on a wool bale and holding up a fat purse for the guard who catches the squad.",
+   "name": "Woman at signal fire",
+   "concept": "A catfolk woman in red silk holding a burning torch to a tall stack of logs, the signal fire that calls all the guards.",
    "kind": "person",
    "skills": [
     [
      "Intimidation",
-     "growls at her to put the purse away",
+     "growls at her to put the torch out",
      "Angry"
     ],
     [
      "Leadership",
-     "offers her the squad as guards for her own caravan",
+     "tells her in a commanding voice that the alarm is over",
      "Talk"
     ]
    ],
@@ -401,11 +403,11 @@
     "Road of painted stones",
     "Ledge of frozen waterfalls"
    ],
-   "after": "She sits on the bale, and the purse is back on her belt."
+   "after": "She sits in front of the unlit logs with her arms crossed, the torch lying burnt out on the ground."
   },
   {
    "name": "Yak under a carpet",
-   "concept": "A big black yak with a blue carpet fallen over its head and horns, stamping and butting blindly in all directions.",
+   "concept": "A big black yak in the middle of the path, a blue carpet over its eyes, butting its horns at everybody who passes.",
    "kind": "animal",
    "skills": [
     [
@@ -430,8 +432,8 @@
    "after": "It stands there chewing calmly, with the blue carpet over its back like a fine saddle cloth."
   },
   {
-   "name": "Toll keeper at a barrier",
-   "concept": "A broad woman in a fur hat behind a closed red and white barrier between two posts, holding a thick book of rules.",
+   "name": "Toll keeper at a gate",
+   "concept": "A broad woman in a fur hat, standing with folded arms before a closed red and white gate of thick beams that fills the road.",
    "kind": "person",
    "skills": [
     [
@@ -453,7 +455,7 @@
     "Road between snow walls",
     "Bend of broken carts"
    ],
-   "after": "The barrier points straight up, and she waves the way through with her fur hat in her hand.",
+   "after": "The red and white gate stands wide open, and she waves the way through with her fur hat in her hand.",
    "classic": "toll keeper"
   }
  ]

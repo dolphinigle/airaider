@@ -64,7 +64,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Pagoda counter
-  concept: A dragonkin man on a camp stool with a big abacus, who has lost count of the pagodas for the tenth time.
+  concept: A dragonkin man on a camp stool, tangled up in long lists and a big abacus, looking to the squad for help.
   kind: person
   skills:
   - [Lore, tells him the right number out of an old book, Talk]
@@ -73,7 +73,7 @@ curios:
   rooms: [Path through high grass, Field of small pagodas]
   after: He sits there laughing, the abacus under his arm and a packed bag on his back.
 - name: Roof dragon thief
-  concept: An elf woman in black, sitting on the ground and tying a rope around a heavy stone dragon from a pagoda's roof.
+  concept: An elf thief in a black mask, sitting on the ground and tying a rope around a heavy stone dragon stolen from a pagoda's roof.
   kind: person
   skills:
   - [Athletics, sets the stone dragon down in her lap and takes her rope, Work]
@@ -120,14 +120,14 @@ curios:
   rooms: ["Grass cutters' camp", Fallen pagoda]
   after: The sledge is empty except for some loose straw.
 - name: Nodding golden monk
-  concept: A small golden monk on a stone block, nodding day and night, so that everyone who looks at him has to nod as well.
+  concept: A fat little monk of solid gold with a long pearl necklace, nodding his head on a red silk cushion on a stone block.
   kind: thing
   skills:
   - [Artistry, "hums a tune with the wrong beat, until the little head stands still", Work]
   - [Spirit, breaks the spell with a prayer and lifts him down, Work]
   holds: [valuable item]
   rooms: [Hollow pagoda, Iron pagoda]
-  after: The stone block is empty.
+  after: The red cushion on the stone block is empty.
 - name: Wild peach tree
   concept: A small crooked tree growing out of a heap of old bricks, full of fat pink peaches.
   kind: thing
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Leaning pagoda, Field of small pagodas]
   after: The little tree has only its leaves left, and peach stones lie on the bricks.
-- name: Crackling pagoda top
-  concept: The bronze top of a pagoda stuck in the ground, with blue lightning running around its rings.
+- name: Golden spear pagoda
+  concept: A golden pagoda as tall as a person, streaming magic light into six palace guards' spears that stand around it and glow.
   kind: thing
   skills:
-  - [Magic, "leads the lightning into everyone's weapons, for the Empire's guards fear it", Attack]
-  - [Smithing, holds every weapon to the bronze with tongs until it crackles, Work]
+  - [Magic, "turns the stream of light around, and everything goes out", Attack]
+  - [Smithing, "knocks its golden top off with a hammer, and the light goes out", Work]
   holds: [next fight easier]
   rooms: [Iron pagoda, Fallen pagoda]
-  after: The bronze top is dark and quiet, without a single spark.
+  after: The pagoda is dark and has lost its top, and the six spears around it have crumbled into rust.
 - name: Swaying little pagoda
-  concept: A stone pagoda twice as high as a person, its five loose floors swaying and about to come down.
+  concept: A stone pagoda leaning over from the far side of the path, its loose tiles and bricks raining down right across the way.
   kind: thing
   skills:
   - [Mining, drives stone wedges in between the floors, Work]
@@ -156,7 +156,7 @@ curios:
   rooms: [Stone turtle road, Leaning pagoda]
   after: It stands straight and still, with thick wedges between its five floors.
 - name: Sorcerer with a compass
-  concept: A court sorcerer kneeling at a big bronze compass that finds every intruder, its needle pointing straight at the squad.
+  concept: A court sorcerer kneeling at a big bronze compass, its needle pointing straight at the squad, shouting for the guards and pointing too.
   kind: person
   skills:
   - [Mining, creeps up and slips a lump of magnetic ore under the compass, Walk]
@@ -165,7 +165,7 @@ curios:
   rooms: [Dragon-painted room, Stone turtle road, "Grass cutters' camp"]
   after: The needle spins round and round, and he scratches his head.
 - name: Duelist at her tea
-  concept: A swordswoman in white, kneeling beside a tea tray with one hand on her sword, politely asking for a duel after this cup.
+  concept: A swordswoman in white, kneeling on the path beside her tea tray, her long sword flashing out at everyone who passes.
   kind: person
   skills:
   - [Melee, beats her with one quick stroke, Attack]

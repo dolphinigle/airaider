@@ -178,7 +178,7 @@
   },
   {
    "name": "Drummer who cannot stop",
-   "concept": "A dead tired man beating a big war drum, for if he stops, his ancestors will wake up angry.",
+   "concept": "A dead tired man beating a big war drum, looking around for help, while two angry little ancestor ghosts pull at his ears.",
    "kind": "person",
    "skills": [
     [
@@ -199,12 +199,12 @@
     "Drum room",
     "Top of the mound"
    ],
-   "after": "He leans on the silent drum with a blissful smile, the drumsticks on the ground.",
+   "after": "He leans on the silent drum with a blissful smile, the drumsticks on the ground and the little ghosts gone.",
    "classic": "war drum"
   },
   {
    "name": "Thief with twenty necklaces",
-   "concept": "A man in black with twenty necklaces around his neck, kneeling at a big burial jar, a wooden mask beside him.",
+   "concept": "A man in black with twenty necklaces around his neck, pulling one more out of a big burial jar, a wooden mask beside him.",
    "kind": "person",
    "skills": [
     [
@@ -229,18 +229,18 @@
    "classic": "jewel thief"
   },
   {
-   "name": "Pipe of spirit smoke",
-   "concept": "A carved stone pipe as long as a boat on two forked posts, thick blue smoke full of little lights rising from it.",
+   "name": "Pipe of glowing crystals",
+   "concept": "A carved stone pipe as long as a boat on two forked posts, its bowl heaped with glittering blue crystals that glow like embers.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "catches the smoke in glass bottles",
+     "puts the glow out with a powder and picks the crystals out",
      "Work"
     ],
     [
      "Survival",
-     "catches the smoke in a water skin and ties it shut",
+     "rakes the crystals into a wet water skin",
      "Work"
     ]
    ],
@@ -251,7 +251,7 @@
     "Shamans' costume room",
     "Drum room"
    ],
-   "after": "The big pipe has gone out, with only cold grey ashes in it."
+   "after": "The bowl of the big pipe is empty, with only cold grey ashes in it."
   },
   {
    "name": "Ancestor in forty coats",
@@ -280,7 +280,7 @@
   },
   {
    "name": "Magic mask",
-   "concept": "A painted wooden mask on a post, its glowing green eyes following everybody and its lips whispering curses.",
+   "concept": "A golden mask with big emeralds for eyes on a carved post, its lips moving as it grumbles to itself.",
    "kind": "person",
    "skills": [
     [
@@ -301,7 +301,7 @@
     "Shamans' costume room",
     "White spiral passage"
    ],
-   "after": "The post is bare, and nobody whispers any more.",
+   "after": "The post is bare, and nobody grumbles any more.",
    "classic": "magic mask"
   },
   {
@@ -330,18 +330,18 @@
    "after": "The bag hangs flat and empty from the three sticks."
   },
   {
-   "name": "Warrior doll with pins",
-   "concept": "A cloth doll dressed like a warrior of the tribe, with a little mask, sitting on a stone block with long pins in its body.",
-   "kind": "thing",
+   "name": "Warrior and his doll",
+   "concept": "A snarling masked guard of the tribe with limp, hanging arms, beside him a doll just like him with long pins in both arms.",
+   "kind": "person",
    "skills": [
     [
      "Magic",
-     "ties its arms and legs with magic thread, and every warrior here feels it",
+     "ties the doll's arms and legs with magic thread, and his own snap together",
      "Attack"
     ],
     [
      "Tailoring",
-     "sews its arms and legs together, and every warrior here feels it",
+     "sews the doll's arms and legs together, and his own snap together",
      "Work"
     ]
    ],
@@ -352,12 +352,12 @@
     "Room of painted bones",
     "Wall of painted masks"
    ],
-   "after": "The arms and legs of the doll are bound tightly together with red thread.",
+   "after": "He lies on the ground with his arms and legs pressed together, just like the doll, which is tied up with red thread.",
    "classic": "voodoo doll"
   },
   {
    "name": "Giant shaking rattle",
-   "concept": "A giant gourd rattle on a post, shaking by itself so wildly that the stones in it fly out through its cracks.",
+   "concept": "A giant gourd rattle on a post, shaking so wildly by itself that stones shoot out of its cracks right across the path.",
    "kind": "thing",
    "skills": [
     [

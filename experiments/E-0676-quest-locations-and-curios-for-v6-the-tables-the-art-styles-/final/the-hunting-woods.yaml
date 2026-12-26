@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Prince's golden arrows
-  concept: A thick broken birch trunk stuck full of golden arrows, for a rich prince has missed the same deer all day.
+  concept: A broken birch trunk stuck full of heavy, glittering arrows of pure gold, from their points to their feathers.
   kind: thing
   skills:
   - [Ranged, knows how to turn an arrow so that it comes out, Work]
@@ -93,14 +93,14 @@ curios:
   after: She sits there smiling, her ankle neatly splinted, her bow over her shoulder and her bag packed.
   classic: forest ranger
 - name: Big-game hunter
-  concept: A vain man with a big moustache and a checkered hunting jacket, polishing a silver cup beside a tall post hung with horns.
+  concept: A vain man with a big moustache and a hunting jacket, laughing between a post hung with horns and a cage full of frightened rabbits.
   kind: person
   skills:
   - [Negotiation, "asks him to play the stag in his best hunting story, and ties him to the post", Talk]
   - [Intimidation, "roars behind him like a bear, and he clings to the post in fear", Angry]
   holds: [captive]
   rooms: ["Hunter's lodge", "Trappers' camp"]
-  after: He stands roped to his own post from his shoulders to his knees, his hands bound and his moustache drooping.
+  after: He stands roped to his own post from his shoulders to his knees, his moustache drooping, and the cage is open and empty.
   classic: big-game hunter; tied to a post
 - name: Silver antlers
   concept: A pair of huge antlers, shining like silver, stuck deep in a broken birch trunk.
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Wide animal trail, Wild honey trees]
   after: The taps are dry, and the three buckets are empty.
-- name: Leaf cloaks
-  concept: A wooden rack hung with hunters' cloaks that are covered all over with green leaves and fern.
-  kind: thing
+- name: Boar stuck in a tree
+  concept: A giant boar with both its tusks stuck deep in a thick birch trunk, pulling and kicking in vain.
+  kind: animal
   skills:
-  - [Tailoring, "fits a cloak on everyone, so that the beasts see them too late", Work]
-  - [Survival, "dresses everyone and rubs them with moss, so that no beast smells them", Work]
+  - [Tailoring, ties all its legs together with strong cord, Work]
+  - [Crafting, hammers wedges in beside its tusks and ropes its legs, Work]
   holds: [next fight easier]
-  rooms: ["Hunter's lodge", "Squirrels' nut store"]
-  after: The rack is bare, with a few green leaves under it.
+  rooms: [Storm clearing, "Boars' mud hole", Wild honey trees]
+  after: It hangs there quite tamely, its tusks still in the trunk and its four legs tied together.
 - name: Giant skunk
-  concept: A skunk as big as a pony, with its back turned and its striped tail raised high.
+  concept: A skunk as big as a pony with its striped tail raised, spraying a thick green cloud right across the path.
   kind: animal
   skills:
   - [Animal Handling, strokes its back until it curls up and dozes off, Work]
@@ -163,17 +163,17 @@ curios:
   - [Ranged, throws a fir cone right into its open beak, Attack]
   - [Roguery, creeps up and stuffs a fir cone into its beak, Walk]
   holds: ["danger: next fight harder"]
-  rooms: [Storm clearing, Mossy gully]
+  rooms: [Storm clearing, Mossy gully, "Squirrels' nut store"]
   after: It sits on the stump in silence, with a fat fir cone stuck in its beak.
-- name: Bear trap
-  concept: An iron bear trap as wide as a cart wheel, its rusty jaws standing wide open between a few birch leaves.
+- name: Snapping bear trap
+  concept: An iron bear trap as wide as a cart wheel on the path, its rusty jaws snapping by themselves at everyone who passes.
   kind: thing
   skills:
-  - [Melee, "hits the plate in the middle with a long pole, and it snaps shut", Attack]
-  - [Survival, springs the trap with a long stick, Work]
+  - [Melee, rams a thick branch between its jaws, Attack]
+  - [Survival, "holds out a thick branch, and it bites into that for good", Work]
   holds: ["danger: one injury"]
-  rooms: [Wide animal trail, Wild rose hollow]
-  after: The rusty jaws of the trap are snapped shut.
+  rooms: [Wide animal trail, Wild rose hollow, "Hunter's lodge"]
+  after: The rusty jaws are clamped around a thick branch and do not move any more.
   classic: bear trap
 - name: Giant molehill
   concept: A fresh brown molehill, twice as high as a person, pushed up between two birch trunks and blocking the way.

@@ -330,18 +330,18 @@
    "classic": "giant shell"
   },
   {
-   "name": "Wise old turtle",
-   "concept": "A talking turtle as big as a barrel, with a long white beard and glasses, who has seen tomorrow's battles already.",
+   "name": "Turtle on two pirates",
+   "concept": "A huge old turtle with a long white beard and glasses, sitting contentedly on two pirates, only their arms, boots and angry faces sticking out.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "asks it politely how the next fight will go",
+     "asks it politely to stay where it is until tomorrow",
      "Talk"
     ],
     [
      "Cooking",
-     "brings it a fine salad, and it tells how the next fight will go",
+     "brings it such a big salad that it falls asleep on them after its meal",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Moon palm grove",
     "Warm shell cave"
    ],
-   "after": "It has pushed its glasses up and winks, with a battle plan scratched in the ground before it."
+   "after": "It has closed its eyes and snores on the two pirates, and their cutlasses lie broken in front of it."
   },
   {
    "name": "Comet on a chain",
-   "concept": "A small blazing comet chained to a post, racing around it and throwing sparks in all directions.",
+   "concept": "A small blazing comet chained to a post, racing in a wide circle right across the way and showering everything with burning sparks.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Tooting hermit crab",
-   "concept": "A hermit crab as big as a pig, living in a brass ship's horn that toots loudly at its every step.",
+   "concept": "A hermit crab as big as a pig, living in a brass ship's horn and tooting the alarm on it with bulging cheeks.",
    "kind": "animal",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Swordfish in a palm",
-   "concept": "A flying swordfish that has stuck its sword fast in the trunk of a short palm, thrashing wildly with its tail and wings.",
+   "concept": "A flying swordfish, its sword stuck fast in a short palm, furiously whipping its sharp tail and wings across the path.",
    "kind": "animal",
    "skills": [
     [

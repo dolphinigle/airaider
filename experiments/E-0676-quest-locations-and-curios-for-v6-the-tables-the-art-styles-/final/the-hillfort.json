@@ -153,7 +153,7 @@
   },
   {
    "name": "Blocked war horn",
-   "concept": "A curved war horn as long as a person on a forked stand, with a small box stuck in its wide mouth.",
+   "concept": "A small box with shining brass corners and a lock, stuck in the wide mouth of a war horn on a forked stand.",
    "kind": "thing",
    "skills": [
     [
@@ -179,7 +179,7 @@
   },
   {
    "name": "Banned log thrower",
-   "concept": "A strong orc woman, sitting sulkily on a long throwing log, for her last throw went through the chief's roof.",
+   "concept": "A strong orc woman sitting on her long throwing log, a piece of somebody's roof still stuck on it, looking up with big, pleading eyes.",
    "kind": "person",
    "skills": [
     [
@@ -229,8 +229,8 @@
    "classic": "wooden yoke"
   },
   {
-   "name": "Boar with iron bristles",
-   "concept": "A huge war boar dozing on its belly, its back full of loose bristles as hard as iron needles.",
+   "name": "Boar with silver bristles",
+   "concept": "A huge war boar dozing on its belly, its back full of long bristles of pure shining silver, some of them lying loose around it.",
    "kind": "animal",
    "skills": [
     [
@@ -279,18 +279,18 @@
    "after": "Only a low heap of limp green turnip leaves is left."
   },
   {
-   "name": "Warrior with stuck helmet",
-   "concept": "A big warrior on a stool, tugging with both hands at a silver helmet with wings that is stuck on his head.",
-   "kind": "person",
+   "name": "Wooden warrior in helmet",
+   "concept": "A wooden warrior as tall as a person, a magnificent silver helmet with golden wings and rubies jammed down to its nose.",
+   "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "makes a slippery soap for his head, and he gladly gives the helmet away",
+     "rubs in a slippery soap, and the helmet slides off",
      "Work"
     ],
     [
      "Smithing",
-     "widens it with a few careful taps, and he gladly gives it away",
+     "widens the helmet with a few careful taps",
      "Work"
     ]
    ],
@@ -301,21 +301,21 @@
     "Painted shield hut",
     "Straw giant field"
    ],
-   "after": "He sits on the stool bareheaded, rubbing his red ears and smiling."
+   "after": "The wooden warrior stands there with a bare, bald head."
   },
   {
-   "name": "Stone with healing hole",
-   "concept": "A thick standing stone with a round hole, big enough to crawl through, that glows a soft green.",
+   "name": "Stone with healing spring",
+   "concept": "A thick standing stone with a round hole, out of which glowing green water runs into a stone basin with drinking cups around it.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "knows the old custom, and everyone crawls through three times",
+     "knows the old custom, and everyone drinks three times",
      "Work, then all Rest"
     ],
     [
      "Spirit",
-     "wakes the old power of the stone, and everyone crawls through",
+     "wakes the old power of the stone, and everyone drinks",
      "Work, then all Rest"
     ]
    ],
@@ -326,21 +326,21 @@
     "Totem pole forest",
     "Below the green hill"
    ],
-   "after": "The stone is plain and grey, and the glow in its hole is gone."
+   "after": "The stone is plain and grey, and the basin is dry, with the empty cups around it."
   },
   {
-   "name": "Rack of warriors' furs",
-   "concept": "A long wooden rack hung with the thick fur coats that the warriors wear in battle.",
+   "name": "Beetles in axe rack",
+   "concept": "A rack of the tribe's painted war axes, fat beetles gnawing at every handle, two axes already lying in pieces on the ground.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "stuffs fresh stinging nettles into every coat",
+     "whistles for a hundred more beetles, and they finish the handles",
      "Work"
     ],
     [
      "Tailoring",
-     "sews fresh stinging nettles into every coat",
+     "unpicks the leather straps that hold the axe heads on",
      "Work"
     ]
    ],
@@ -351,21 +351,21 @@
     "Painted shield hut",
     "Thatched round houses"
    ],
-   "after": "The fur coats hang on the rack, with green stinging nettles sticking out of every collar and sleeve."
+   "after": "All the axe heads lie in a heap under the rack, and not one of them has a handle any more."
   },
   {
    "name": "Spiked log",
-   "concept": "A heavy log full of long iron spikes on a sloping ramp, held back by one small wooden peg.",
+   "concept": "A steep wooden ramp beside the path, heavy logs full of long iron spikes rolling down it one after the other right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "knocks all the spikes off with a hammer",
+     "knocks the spikes off with a hammer, log after log",
      "Attack"
     ],
     [
      "Smithing",
-     "pulls the spikes out with long pincers",
+     "stops the logs with an iron bar and pulls the spikes out",
      "Work"
     ]
    ],
@@ -376,12 +376,12 @@
     "Ditch of stakes",
     "Bear totem gate"
    ],
-   "after": "The log lies on the ramp without one spike, full of little holes.",
+   "after": "The logs lie still at the foot of the ramp, without one spike and full of little holes.",
    "classic": "spiked log"
   },
   {
    "name": "Messenger with hurt leg",
-   "concept": "A panting wolfkin man with a hurt leg, pulling himself up on a red message stick to go on and warn the chief.",
+   "concept": "A grim wolfkin warrior with a hurt leg, leaning on a red message stick, shouting for the chief and pointing at the strangers.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "War lizard",
-   "concept": "A giant striped lizard with a horn on its nose and a spiked collar, hissing with its jaws open.",
+   "concept": "A giant striped lizard with a horn on its nose and a spiked collar on the path, biting at whoever comes along.",
    "kind": "animal",
    "skills": [
     [

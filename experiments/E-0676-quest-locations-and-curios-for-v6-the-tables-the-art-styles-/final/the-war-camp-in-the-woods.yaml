@@ -64,7 +64,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Orc in love
-  concept: A big blushing orc at a barrel full of crumpled paper, a purse of gold ready for anybody who writes his love letter.
+  concept: A blushing orc at a barrel full of crumpled love letters, holding out an open purse full of gold and an empty sheet of paper.
   kind: person
   skills:
   - [Lore, knows an old poem that would melt a stone, Work]
@@ -82,7 +82,7 @@ curios:
   rooms: [Axe-throwing trees, Road of broken trees]
   after: The chain hangs open from the stump between the broken axes, and the box is gone.
 - name: Beaten orc chief
-  concept: A big orc man with a black eye and a crushed crown of bones, sitting on a log beside his packed bundle.
+  concept: A sad big orc man with a black eye and a crushed crown of bones, sitting on a log and reaching out for help.
   kind: person
   skills:
   - [Leadership, tells him that every good fighter has lost once, Talk]
@@ -91,7 +91,7 @@ curios:
   rooms: [Road of broken trees, Muddy washing stream]
   after: He sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground.
 - name: Camp cook
-  concept: A strong orc woman in a stained apron, leaning on a thick wooden post and plucking a chicken in a cloud of white feathers.
+  concept: A strong orc woman in a war helmet and stained apron, leaning on a post and plucking a chicken beside a sack of stolen hens.
   kind: person
   skills:
   - [Cooking, "asks for her secret recipe, and ties her to the post while she shuts her eyes to remember it", Talk]
@@ -101,7 +101,7 @@ curios:
   after: She stands roped to the post from her shoulders to her knees, her wrists bound, with a sour face and feathers in her hair.
   classic: enemy cook; tied to a post
 - name: Giant boar's head
-  concept: The head of a giant boar on a thick stake, with shining white tusks as long as swords.
+  concept: The head of a giant boar on a thick stake, its eyes shut, its long curved tusks shining and glittering like crystal.
   kind: thing
   skills:
   - [Crafting, saws the tusks off close to the jaw, Work]
@@ -138,24 +138,24 @@ curios:
   after: The helmet hangs scraped clean over cold ashes.
   classic: stew pot
 - name: War banner
-  concept: A tall pole on a heap of stones, with a ragged red banner that shows a white skull with tusks.
+  concept: A ragged red banner with a tusked white skull, whose eyes shine a red light down on the orcs' axes, which begin to glow.
   kind: thing
   skills:
-  - [Artistry, "paints a silly pink pig over the skull, and the orcs lose heart", Work]
-  - [Tailoring, "sews a silly pink pig over the skull, and the orcs lose heart", Work]
+  - [Artistry, paints a silly pink pig over the skull, Work]
+  - [Tailoring, sews a silly pink pig over the skull, Work]
   holds: [next fight easier]
   rooms: [Sharpened log wall, Fighting ring]
-  after: The skull is gone under a big pink pig with a silly smile, right across the banner.
+  after: A big pink pig with a silly smile covers the whole skull, and the axes under the banner are dull and rusty.
   classic: war banner
 - name: Goblin juggling bombs
-  concept: A grinning goblin juggling five black bombs with burning fuses, a bucket of water beside him.
+  concept: A grinning goblin beside a bucket of water, juggling black bombs and dropping one after the other, which explode right across the path.
   kind: person
   skills:
   - [Athletics, catches the bombs one by one and drops them into the bucket, Work]
   - [Magic, makes the bombs float out of the air and into the bucket, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Fighting ring, Loot tent]
-  after: He takes a bow with empty hands, and all five bombs lie wet in the bucket.
+  after: He takes a bow with empty hands, and the last bombs lie wet in the bucket.
 - name: Orc on a barrel
   concept: A shouting orc man standing on a barrel with both fists in the air, calling the whole camp to war.
   kind: person
@@ -166,7 +166,7 @@ curios:
   rooms: ["Orcs' sleeping tent", Rows of hide tents]
   after: He sits on the barrel with his mouth shut and his hands in his lap.
 - name: Overstretched hide
-  concept: A wet hide laced so tightly into a frame of bent poles that the whole frame is creaking and about to snap apart.
+  concept: A wet hide laced far too tightly into a frame of bent poles, its torn laces lashing like whips right across the path.
   kind: thing
   skills:
   - [Tailoring, loosens the laces one after the other, Work]

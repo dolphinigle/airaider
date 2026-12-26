@@ -127,7 +127,7 @@
  "curios": [
   {
    "name": "Demon hiring soldiers",
-   "concept": "A fat demon sergeant with a big drum for a table, offering a heap of gold to anybody who joins the army.",
+   "concept": "A fat demon sergeant behind a big drum heaped with shining gold coins, holding out a handful of them to everybody who passes.",
    "kind": "person",
    "skills": [
     [
@@ -203,7 +203,7 @@
   },
   {
    "name": "Torturer off duty",
-   "concept": "A big man in a leather apron, his black hood pushed up, sitting in an armchair and knitting a pink sock.",
+   "concept": "A big torturer in a black hood and leather apron, knitting a pink sock in his armchair, his whips and red-hot pincers hanging beside him.",
    "kind": "person",
    "skills": [
     [
@@ -229,12 +229,12 @@
   },
   {
    "name": "Basket of blue coals",
-   "concept": "An iron basket on three legs, full of black coals that burn with bright blue flames.",
+   "concept": "An iron basket on three legs, heaped with glassy black coals, a tiny blue star shining inside every one of them.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "seals the burning coals in a clay jar",
+     "seals the glowing coals in a clay jar",
      "Work"
     ],
     [
@@ -253,18 +253,18 @@
    "after": "The iron basket is empty and cold."
   },
   {
-   "name": "Heap of captured armour",
-   "concept": "A high heap of dented helmets, breastplates and shields taken from the knights of many lands.",
+   "name": "Heap of plunder",
+   "concept": "A high heap of plunder from many lands: rolls of bright cloth, fur boots, carpets, copper pots and fat sacks of spices.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "hammers the dents out of the best pieces",
+     "hammers the dents out of the copper pots and packs everything into them",
      "Work"
     ],
     [
-     "Melee",
-     "tests the pieces with a sword and takes those that hold",
+     "Athletics",
+     "ties it all into one giant bundle and lifts it onto one shoulder",
      "Work"
     ]
    ],
@@ -275,7 +275,7 @@
     "Forge yard",
     "Moat of spikes"
    ],
-   "after": "Only one squashed helmet is left."
+   "after": "Only one squashed copper pot is left."
   },
   {
    "name": "Gold chess set",
@@ -329,7 +329,7 @@
   },
   {
    "name": "Field forge",
-   "concept": "A small forge on wheels with glowing coals, an anvil and a grindstone.",
+   "concept": "A small forge on wheels with glowing coals, an anvil, and a grindstone where a sword shines white and razor-sharp, sparks flying from its edge.",
    "kind": "thing",
    "skills": [
     [
@@ -350,22 +350,22 @@
     "War beast stables",
     "Spiked iron wall"
    ],
-   "after": "The coals are grey and cold, and the hammer lies on the anvil.",
+   "after": "The coals are grey and cold, the grindstone stands still, and the sword is gone.",
    "classic": "field forge with an anvil"
   },
   {
    "name": "Crossbow trap",
-   "concept": "An iron rack with twelve loaded crossbows and one thin wire stretched in front of it.",
+   "concept": "An iron rack of twelve crossbows that load and shoot by themselves, a thick hail of bolts flying right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the wire from far away, and the bolts fly past everyone",
+     "shoots through the cord that pulls all twelve triggers",
      "Attack"
     ],
     [
      "Magic",
-     "snaps the wire from far away with a spell",
+     "snaps the cord that pulls all twelve triggers with a spell",
      "Attack"
     ]
    ],
@@ -377,12 +377,12 @@
     "Iron battlements",
     "Spiked iron wall"
    ],
-   "after": "All twelve crossbows are empty, and the thin wire hangs down in two pieces."
+   "after": "All twelve crossbows are empty and still, and their cord hangs down in two pieces."
   },
   {
    "name": "Pot of rage stew",
-   "concept": "A big black pot of bubbling red stew with horns sticking out, which makes the demons twice as wild.",
-   "kind": "thing",
+   "concept": "A big black pot of bubbling red stew, and an imp beside it swelling up into a giant, raging brute with every spoonful.",
+   "kind": "person",
    "skills": [
     [
      "Cooking",
@@ -403,11 +403,11 @@
     "Officers' dining room",
     "Cage yard"
    ],
-   "after": "The stew in the pot is pale green and still, with a few little flowers on top."
+   "after": "The stew is pale green and still, with a few little flowers on top, and a very small imp snores beside the pot."
   },
   {
    "name": "Spiked war snail",
-   "concept": "A grey snail as big as a cart with long iron spikes all over its shell, charging at the squad very, very slowly.",
+   "concept": "A grey snail as big as a cart on the path, thrusting the long iron spikes of its shell out at everybody who goes by.",
    "kind": "animal",
    "skills": [
     [

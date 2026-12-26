@@ -86,14 +86,14 @@ curios:
   rooms: [Blue dye cellar, Field of dye pits]
   after: The tub is empty, its inside stained dark red.
 - name: Strong washerwoman
-  concept: A tall woman with mighty arms and a bored face, wringing out a whole wet carpet as if it were a handkerchief.
+  concept: A tall woman with mighty arms, sunk up to her chest in a mountain of wet washing and stretching out one hand for help.
   kind: person
   skills:
-  - [Athletics, "holds the other end and wrings against her, and she loves it", Work]
-  - [Leadership, tells her that such arms are wasted on carpets, Talk]
+  - [Athletics, pulls her out with one strong heave, Work]
+  - [Leadership, "tells her that such arms are wasted on washing, and she fights her way out", Talk]
   holds: [recruit]
   rooms: [Foamy washhouse, Red fountain square]
-  after: She stands there with a big grin, flexing one arm, the dry carpet rolled up over her other shoulder.
+  after: She stands in front of the washing with a big grin, flexing one arm, a wet sock on her head.
 - name: Vain cloth thief
   concept: A dragonkin man posing with a stolen violet cloth as a cloak, a heap of other stolen cloths at his feet.
   kind: person
@@ -142,17 +142,17 @@ curios:
   holds: [heals the squad]
   rooms: [Red fountain square, Yellow cloth roofs]
   after: The pan is scraped clean, with a lemon peel in it, and the fire is out.
-- name: Giant ball of wool
-  concept: A ball of thick red wool, higher than a person, on a low wooden stand, one loose thread hanging down.
-  kind: thing
+- name: Guard tangled in wool
+  concept: An armed catfolk guard rolling on his back with a giant ball of red wool, both legs and one arm already tangled up in it.
+  kind: person
   skills:
-  - [Artistry, "makes it roll and hop past the guards, and no cat can resist that", Work]
-  - [Nature, "sends it off with a gust of wind, and no cat can resist chasing it", Attack]
+  - [Artistry, makes the ball dance on its thread until he has wound himself up in it, Work]
+  - [Nature, sends the ball around him with a gust of wind until he is wound up in it, Attack]
   holds: [next fight easier]
   rooms: [Long loom hall, "Town tailor's shop"]
-  after: The wooden stand is empty, and one long red thread leads away from it.
+  after: He lies there wrapped in red wool from his neck to his feet and purrs, his sword far out of reach.
 - name: Kettle of boiling dye
-  concept: A big copper kettle of boiling purple dye on three legs, one leg bent, leaning over and slopping onto the ground.
+  concept: A big copper kettle tipping over on one bent leg, boiling purple dye gushing out of it right across the path.
   kind: thing
   skills:
   - [Smithing, hammers the bent leg straight again, Work]
@@ -170,7 +170,7 @@ curios:
   rooms: [Paint-splashed town gate, Red fountain square, Yellow cloth roofs]
   after: It sleeps on its post like a pink ball, its head under its wing.
 - name: Snapping giant scissors
-  concept: A pair of enchanted iron scissors as tall as a person, standing upright on their handles and snapping their blades at everybody.
+  concept: Enchanted iron scissors as tall as a person, standing on their handles and snapping their long blades right across the path.
   kind: thing
   skills:
   - [Smithing, tightens the big screw until they cannot move any more, Work]

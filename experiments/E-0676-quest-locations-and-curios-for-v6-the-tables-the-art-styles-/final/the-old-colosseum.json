@@ -205,7 +205,7 @@
   },
   {
    "name": "Vain arena champion",
-   "concept": "A muscular human man in gilded armour, flexing his arms in front of a tall polished shield and smiling at himself.",
+   "concept": "A muscular human man in gilded armour, smiling at himself in a tall polished shield and secretly dripping green poison onto his sword.",
    "kind": "person",
    "skills": [
     [
@@ -230,7 +230,7 @@
   },
   {
    "name": "Manticore's tail",
-   "concept": "The dried tail of a manticore, as thick as a tree branch, on an iron stand, its violet sting still dripping.",
+   "concept": "The dried tail of a manticore, as thick as a tree branch, on an iron stand, its big sting glowing violet like a jewel.",
    "kind": "thing",
    "skills": [
     [
@@ -240,7 +240,7 @@
     ],
     [
      "Alchemy",
-     "seals the drip with wax and takes the sting off",
+     "seals the poison in with wax and takes the sting off",
      "Work"
     ]
    ],
@@ -356,17 +356,17 @@
   },
   {
    "name": "Net-throwing machine",
-   "concept": "A wooden machine with two long arms pulled back, a net full of iron hooks spread between them, ready to be thrown.",
+   "concept": "A wooden machine with two long arms, flinging one net full of iron hooks after another right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "cuts the net loose from both arms",
+     "cuts the nets loose from both arms",
      "Work"
     ],
     [
      "Ranged",
-     "shoots at the trigger from far away, and the net catches nobody",
+     "shoots its crank off from far away, and both arms drop",
      "Attack"
     ]
    ],
@@ -382,17 +382,17 @@
   },
   {
    "name": "Matchmaker with a slate",
-   "concept": "An orc woman at a big slate on an easel, drawing three giants with chalk as the squad's next opponents.",
+   "concept": "An orc woman with chalk at a big slate, the giant that she has drawn already climbing out of it with a club.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "talks her into much smaller opponents",
+     "talks her into drawing much smaller opponents",
      "Talk"
     ],
     [
      "Artistry",
-     "wipes the giants off and draws three chickens, and she likes the joke",
+     "wipes the giant off and draws three chickens, and she likes the joke",
      "Work"
     ]
    ],
@@ -407,7 +407,7 @@
   },
   {
    "name": "Clockwork lion",
-   "concept": "A rusty iron lion on four wheels with a big key in its side, snapping its jaws and swiping with one paw.",
+   "concept": "A rusty iron lion on four wheels with a big key in its side, lunging and snapping its iron jaws at everyone who passes.",
    "kind": "thing",
    "skills": [
     [

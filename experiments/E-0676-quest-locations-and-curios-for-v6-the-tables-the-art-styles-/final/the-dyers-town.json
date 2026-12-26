@@ -180,17 +180,17 @@
   },
   {
    "name": "Strong washerwoman",
-   "concept": "A tall woman with mighty arms and a bored face, wringing out a whole wet carpet as if it were a handkerchief.",
+   "concept": "A tall woman with mighty arms, sunk up to her chest in a mountain of wet washing and stretching out one hand for help.",
    "kind": "person",
    "skills": [
     [
      "Athletics",
-     "holds the other end and wrings against her, and she loves it",
+     "pulls her out with one strong heave",
      "Work"
     ],
     [
      "Leadership",
-     "tells her that such arms are wasted on carpets",
+     "tells her that such arms are wasted on washing, and she fights her way out",
      "Talk"
     ]
    ],
@@ -201,7 +201,7 @@
     "Foamy washhouse",
     "Red fountain square"
    ],
-   "after": "She stands there with a big grin, flexing one arm, the dry carpet rolled up over her other shoulder."
+   "after": "She stands in front of the washing with a big grin, flexing one arm, a wet sock on her head."
   },
   {
    "name": "Vain cloth thief",
@@ -332,18 +332,18 @@
    "after": "The pan is scraped clean, with a lemon peel in it, and the fire is out."
   },
   {
-   "name": "Giant ball of wool",
-   "concept": "A ball of thick red wool, higher than a person, on a low wooden stand, one loose thread hanging down.",
-   "kind": "thing",
+   "name": "Guard tangled in wool",
+   "concept": "An armed catfolk guard rolling on his back with a giant ball of red wool, both legs and one arm already tangled up in it.",
+   "kind": "person",
    "skills": [
     [
      "Artistry",
-     "makes it roll and hop past the guards, and no cat can resist that",
+     "makes the ball dance on its thread until he has wound himself up in it",
      "Work"
     ],
     [
      "Nature",
-     "sends it off with a gust of wind, and no cat can resist chasing it",
+     "sends the ball around him with a gust of wind until he is wound up in it",
      "Attack"
     ]
    ],
@@ -354,11 +354,11 @@
     "Long loom hall",
     "Town tailor's shop"
    ],
-   "after": "The wooden stand is empty, and one long red thread leads away from it."
+   "after": "He lies there wrapped in red wool from his neck to his feet and purrs, his sword far out of reach."
   },
   {
    "name": "Kettle of boiling dye",
-   "concept": "A big copper kettle of boiling purple dye on three legs, one leg bent, leaning over and slopping onto the ground.",
+   "concept": "A big copper kettle tipping over on one bent leg, boiling purple dye gushing out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -409,7 +409,7 @@
   },
   {
    "name": "Snapping giant scissors",
-   "concept": "A pair of enchanted iron scissors as tall as a person, standing upright on their handles and snapping their blades at everybody.",
+   "concept": "Enchanted iron scissors as tall as a person, standing on their handles and snapping their long blades right across the path.",
    "kind": "thing",
    "skills": [
     [

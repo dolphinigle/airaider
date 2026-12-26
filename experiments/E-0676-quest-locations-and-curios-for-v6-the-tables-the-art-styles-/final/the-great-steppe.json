@@ -153,7 +153,7 @@
   },
   {
    "name": "Box in a milk bag",
-   "concept": "A fat leather milk bag hanging on a wooden frame, with a square shape bulging out of its side.",
+   "concept": "A fat leather milk bag hanging on a wooden frame, the corner of a small locked box poking out of its side.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The can is empty except for the stones, and the fire is out."
   },
   {
-   "name": "Horsetail banner",
-   "concept": "A tall pole with an iron boar's head and nine long black horse tails, the sign that the whole horde follows.",
-   "kind": "thing",
+   "name": "Three sleeping guards",
+   "concept": "Three orc guards with very long plaits asleep in a heap around an empty milk bag, their axes lying in the grass.",
+   "kind": "person",
    "skills": [
     [
-     "Magic",
-     "burns the tails with a fire spell, and the orcs lose heart",
-     "Attack"
+     "Roguery",
+     "ties their long plaits together without waking them",
+     "Work"
     ],
     [
-     "Spirit",
-     "burns the tails with holy fire, and the orcs lose heart",
+     "Magic",
+     "knots their long plaits together with a spell",
      "Attack"
     ]
    ],
@@ -351,11 +351,11 @@
     "Row of stone warriors",
     "Burned grassland"
    ],
-   "after": "The pole is charred black, and all nine tails are burned away."
+   "after": "They sleep on, all three tied together by one huge knot in their plaits, and their axes are gone."
   },
   {
    "name": "Tent about to fly",
-   "concept": "A small round felt tent blown up like a balloon by the wind, its iron pegs flying loose one after another.",
+   "concept": "A small round felt tent, tossed about by a whirlwind, its iron pegs and poles whipping around on their ropes at everyone who passes.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Steppe wrestler",
-   "concept": "A giant bare-chested orc man shining with oil, his arms spread wide to crush the next visitor in a hug.",
+   "concept": "A giant bare-chested orc man shining with oil, standing on the path, grabbing everyone who passes and squeezing them in a crushing hug.",
    "kind": "person",
    "skills": [
     [

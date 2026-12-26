@@ -204,13 +204,13 @@
    "after": "She stands on both legs in front of the stool, laughing out loud, the cannonball under her arm and her pack on her back."
   },
   {
-   "name": "Officer at his portrait",
-   "concept": "A vain man with a huge moustache and a coat full of medals, sitting very still in a golden chair to be painted.",
+   "name": "Officer in golden chair",
+   "concept": "A vain man with a huge moustache and a blue coat full of medals, giving orders from a golden chair with a marshal's staff.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "pretends to paint him, and ties his hands behind the chair for the pose",
+     "offers to paint him, and ties his hands behind the chair for the pose",
      "Work"
     ],
     [
@@ -232,7 +232,7 @@
   },
   {
    "name": "Frost cannonball",
-   "concept": "An enemy mage's cannonball stuck in a broken wooden wheel, so cold that thick blue ice has grown over all the spokes.",
+   "concept": "A mage's cannonball of glittering ice-blue crystal in a broken wooden wheel, sparkling frost flowers growing over all the spokes.",
    "kind": "thing",
    "skills": [
     [
@@ -333,18 +333,18 @@
    "after": "Its lid hangs open, the kettle is empty, and no smoke comes out of the chimney."
   },
   {
-   "name": "Enemy's battle map",
-   "concept": "A big battle map on an easel, stuck full of blue flags joined by red strings.",
-   "kind": "thing",
+   "name": "General asleep on map",
+   "concept": "An enemy general snoring with his face on his battle map table, little blue flags in his hair, an empty wine bottle in his hand.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "understands the plan, and moves the flags so that the soldiers march off the map",
+     "swaps his map for an old one of the sea, and his army will march the wrong way",
      "Work"
     ],
     [
      "Artistry",
-     "paints a new road on it that leads all the soldiers off the map",
+     "swaps his map for a freshly painted one of the sea, and his army will march the wrong way",
      "Work"
     ]
    ],
@@ -356,12 +356,12 @@
     "Fencing hall",
     "Zigzag gateway"
    ],
-   "after": "All the blue flags stand in one long line that leads off the edge of the map.",
+   "after": "He snores on, and under his face lies a map of the blue sea with a big whale on it.",
    "classic": "enemy's battle map"
   },
   {
    "name": "Oven of red-hot cannonballs",
-   "concept": "A small iron oven with its door hanging open, full of red-hot cannonballs that are about to roll out.",
+   "concept": "A small iron oven with its door burst open, spitting out red-hot cannonballs that roll hissing right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -412,7 +412,7 @@
   },
   {
    "name": "Insulted duellist",
-   "concept": "A hot-blooded catfolk man in an officer's coat, one hand on his sword and his white glove thrown down, demanding a duel.",
+   "concept": "A hot-blooded catfolk man in an officer's coat on the path, thrusting his thin sword at whoever comes along, his white glove thrown down.",
    "kind": "person",
    "skills": [
     [

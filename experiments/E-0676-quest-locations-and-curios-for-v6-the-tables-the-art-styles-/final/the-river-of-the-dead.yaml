@@ -101,12 +101,12 @@ curios:
   holds: [captive]
   rooms: [Old ferry pier, Hall of waiting benches]
   after: She kneels at the full bowl, a cork life ring stuck tightly around her arms, her wrists roped and her face sour.
-- name: Basket of glowing eels
-  concept: A wicker basket full of long black eels, whose skin flickers with blue light like a thunderstorm.
+- name: Glowing eel skins
+  concept: A wicker basket heaped with shimmering eel skins that glow bright blue and sparkle like stars.
   kind: thing
   skills:
-  - [Cooking, skins the eels as if for supper and keeps the glowing skins, Work]
-  - [Alchemy, draws the blue light into a bottle and lets the eels go, Work]
+  - [Cooking, scrapes the skins clean with a kitchen knife and rolls them up, Work]
+  - [Alchemy, seals the glowing skins in jars of oil, Work]
   holds: [material]
   rooms: ["Ferrymen's huts", Boat graveyard]
   after: The wicker basket is dark, wet and empty.
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Road of grey dust, Little stone towers]
   after: Only one small golden spark is left in the iron basket.
-- name: Ferrymen's cloaks
-  concept: A wooden rack with a row of long black hooded cloaks and lanterns, left there by the ferrymen.
-  kind: thing
+- name: Skeletons in a net
+  concept: Two skeleton soldiers hopelessly caught in a big fishing net, their arms and legs sticking out on all sides, their swords lying out of reach.
+  kind: person
   skills:
-  - [Lore, "dresses everyone up and teaches them the ferrymen's greeting, which the dead obey", Work]
-  - [Artistry, dresses everyone up and teaches them to glide along like ferrymen, Work]
+  - [Tailoring, sews the net shut with thick thread, Work]
+  - [Survival, "pulls the net tight and knots it, as fishermen do", Work]
   holds: [next fight easier]
   rooms: ["Ferrymen's huts", "Boat builder's cave"]
-  after: The wooden rack is bare.
-- name: Pushing queue
-  concept: Five skeletons with suitcases, pushing and shoving in one thick crowd with sharp elbows, each wanting the first boat.
+  after: The net is one tight bundle, only two sulking skulls look out of it, and the swords are gone.
+- name: Brawl for the first boat
+  concept: Five skeletons in a wild brawl on the path, swinging their suitcases and sharp elbows at everybody who goes by.
   kind: person
   skills:
   - [Leadership, lines them up by the year in which they died, Talk]
@@ -156,16 +156,16 @@ curios:
   rooms: [Road of grey dust, Black river shore, Old ferry pier]
   after: They stand in one neat line, each with a suitcase in its hand.
 - name: Skeleton afraid of water
-  concept: A skeleton clinging to a mooring post with its arms and legs, screaming that it will not get into any boat.
+  concept: A panicking skeleton clinging to a mooring post, screaming for the guards and ringing the big alarm bell on top.
   kind: person
   skills:
   - [Leadership, talks to it calmly until it has found its courage, Talk]
-  - [Doctor, gives it drops against seasickness, Work]
+  - [Doctor, gives it drops against its fear of the river, Work]
   holds: ["danger: next fight harder"]
   rooms: [Boat graveyard, Half a bridge]
-  after: It stands beside the post with its chin up and one bony thumb raised.
+  after: It stands beside the post with its chin up and one bony thumb raised, and the bell hangs still.
 - name: Death at a chessboard
-  concept: Death in a black cloak, sitting at a small chess table and sharpening his scythe until somebody plays against him.
+  concept: Death in a black cloak at a small chess table, swinging his scythe across the path at everybody who does not sit down to play.
   kind: person
   skills:
   - [Lore, beats him with a very old opening, Work]

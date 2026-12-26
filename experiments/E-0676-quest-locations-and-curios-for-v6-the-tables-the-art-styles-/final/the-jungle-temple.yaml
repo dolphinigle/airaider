@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Court of stone monkeys, Stepped water tank]
   after: She still smiles with her six arms held out, but all her hands are empty.
-- name: Jar of snake venom
-  concept: A wide clay jar full of milky green venom, with a stone snake's head over it dripping one drop at a time.
+- name: Shining stone elephant
+  concept: A stone elephant god with its trunk raised, golden light pouring out of it like a shower onto a sword that begins to shine.
   kind: thing
   skills:
-  - [Smithing, warms the blades and coats them with a thin film of venom, Work]
-  - [Ranged, dips a bundle of arrows and darts for everyone, Work]
+  - [Smithing, "holds everyone's blades into the golden light until they shine", Work]
+  - [Ranged, "holds everyone's arrows and darts into the golden light until they shine", Work]
   holds: [next fight easier]
   rooms: [Round snake pit, Jade mask room]
-  after: The jar is empty, with a dry green ring inside it.
+  after: The stone elephant has lowered its trunk, its light is gone, and so is the sword.
 - name: God with blowpipes
-  concept: A fat stone god with puffed cheeks and five blowpipes between his lips, each with the point of a poison dart in it.
+  concept: A fat stone god with puffed cheeks and five blowpipes between his lips, blowing a hail of poison darts right across the way.
   kind: thing
   skills:
   - [Tailoring, stuffs a tight plug of rag into every pipe from the side, Work]
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Snake mouth door, Terrace of stone bells]
   after: She has lowered the flute and smiles a little, and the python sleeps around her shoulders.
-- name: Pit under a mat
-  concept: "A low ring of old stones around a pit, covered with a thin straw mat, a lost explorer's hat lying in its sagging middle."
+- name: Crocodile in a pit
+  concept: A pit in the path under a torn straw mat, a crocodile shooting up out of it and snapping at whoever walks by.
   kind: thing
   skills:
-  - [Crafting, pulls the mat away and builds a small bridge of poles over the pit, Work]
-  - [Survival, "feels the edge with a stick, rolls the mat up and lays tied poles across", Work]
+  - [Crafting, throws a lid of thick poles over the pit and ties it down, Work]
+  - [Survival, "builds a lid of poles, as crocodile hunters do, and ties it down over the pit", Work]
   holds: ["danger: one injury"]
   rooms: [Road between the roots, Temple under the trees]
-  after: The mat lies rolled up beside the pit, and a firm bridge of tied poles leads over it.
+  after: A firm lid of tied poles covers the pit, and two sad yellow eyes look out between them.
   classic: pit under leaves
 - name: Curtain of snakes
   concept: A stone gateway with dozens of long green snakes hanging down in it, side by side like a curtain.

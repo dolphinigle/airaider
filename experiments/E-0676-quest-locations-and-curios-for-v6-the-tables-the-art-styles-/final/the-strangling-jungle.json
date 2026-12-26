@@ -230,7 +230,7 @@
   },
   {
    "name": "Beating vine knot",
-   "concept": "A knot of thick green vines as big as a barrel, beating slowly like a heart.",
+   "concept": "A knot of thick green vines as big as a barrel, a heart of shining emerald beating slowly in its middle.",
    "kind": "thing",
    "skills": [
     [
@@ -251,7 +251,7 @@
     "Vine cutters' camp",
     "Squeezed trees"
    ],
-   "after": "The knot of vines is brown, slack and still."
+   "after": "The knot of vines is brown, slack and still, with a hole in its middle."
   },
   {
    "name": "Cocoa tree",
@@ -330,18 +330,18 @@
    "after": "The split tubes lie empty on the rack, over cold ashes."
   },
   {
-   "name": "Leaf-cutting ants",
-   "concept": "A red ant hill as high as a person, with long rows of big ants carrying pieces of leaf up its sides.",
-   "kind": "animal",
+   "name": "Knotted vine monster",
+   "concept": "A helpless vine monster that has tied all its long arms into one hopeless knot and tumbles about in it.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "leads the ants to the plants ahead with a trail of honey",
+     "Tailoring",
+     "pulls the knot tight with three quick turns",
      "Work"
     ],
     [
-     "Cooking",
-     "boils a sweet syrup and pours a trail of it to the plants ahead",
+     "Athletics",
+     "runs around it with its longest arm until nothing moves",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Squeezed trees",
     "Bent watchtower"
    ],
-   "after": "The ant hill stands empty, with only a few pieces of leaf on it."
+   "after": "It is one tight, round ball of vines with two sulking eyes, and cannot move at all."
   },
   {
    "name": "Monkeys with coconuts",
-   "concept": "A short bent palm with five monkeys in it, each holding up a coconut to throw.",
+   "concept": "A short bent palm with five monkeys in it, hurling a hail of coconuts right across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -382,17 +382,17 @@
   },
   {
    "name": "Listening flowers",
-   "concept": "A bush of pale flowers shaped like ears, all turned towards the squad to hear every step and pass it on.",
+   "concept": "A bush of pale flowers shaped like ears, all turned towards the squad, with one red flower like a trumpet blaring the alarm.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "stops up every ear with cotton",
+     "stops up the ears and the trumpet with cotton",
      "Work"
     ],
     [
      "Tailoring",
-     "rolls little balls of cotton and stuffs every ear",
+     "rolls little balls of cotton and stuffs the ears and the trumpet",
      "Work"
     ]
    ],
@@ -403,21 +403,21 @@
     "Orchid hollow",
     "Vine tunnel"
    ],
-   "after": "A thick white ball of cotton sticks in every ear."
+   "after": "A thick white ball of cotton sticks in every ear and in the trumpet."
   },
   {
    "name": "Rope snare",
-   "concept": "A young tree bent down like a bow and held by a peg, with an open rope loop tied to its top.",
+   "concept": "A young tree whipping up and down over the path, the rope loop at its top snatching everyone who passes by the foot.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "cuts the peg from the side and lets the tree snap up",
+     "ties a heavy log into the loop, and it holds the tree still",
      "Work"
     ],
     [
      "Survival",
-     "springs it with a long stick, as trappers do",
+     "holds out a heavy log on a stick, and the loop snatches that",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Squeezed trees",
     "Bent watchtower"
    ],
-   "after": "The tree stands straight again, with the empty rope loop dangling from its top.",
+   "after": "The tree stands still, and a heavy log dangles in its rope loop.",
    "classic": "rope snare"
   },
   {

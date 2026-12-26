@@ -111,7 +111,7 @@ curios:
   rooms: [Rusty quench gully, Slag road]
   after: The door of the furnace is open and empty, with a few red splinters in front of it.
 - name: Rack of new axes
-  concept: An iron rack shaped like a boar's ribs, full of shining new axes with red ribbons on their handles.
+  concept: An iron rack full of shining new axes, a price tag on every handle, ready to be sold at the market.
   kind: thing
   skills:
   - [Melee, swings each axe and picks out the good ones, Work]
@@ -121,7 +121,7 @@ curios:
   after: The iron ribs of the rack stand there empty.
   classic: weapon rack
 - name: Red-hot helmet
-  concept: A grand black helmet with golden tusks on an iron stand, fresh from the forge and still glowing red.
+  concept: A royal helmet of gold with ruby eyes and ivory tusks, on an iron stand, fresh from the forge and still glowing.
   kind: thing
   skills:
   - [Magic, cools it with a breath of frost, Attack]
@@ -149,7 +149,7 @@ curios:
   after: The stone is worn hollow in the middle, and the bucket is empty.
   classic: whetstone
 - name: Shooting axe chute
-  concept: A steep wooden chute on legs, with new axes sliding down it and flying out of its end one after another.
+  concept: A steep wooden chute on legs, new axes sliding down it and flying out of its end right across the way.
   kind: thing
   skills:
   - [Crafting, nails a thick board across its end, Work]
@@ -157,17 +157,17 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Ore basket terrace, "Handle makers' shed"]
   after: The end of the chute is blocked, and the axes are piled up safely behind it.
-- name: Orc with axe basket
-  concept: A sweating orc man with a huge basket of axes on his back, resting on a stone before he takes them to the guards.
+- name: Orc in three armours
+  concept: A grinning orc guard strapping a third suit of spiked armour over the other two, axes in his belt, his hands and his teeth.
   kind: person
   skills:
-  - [Negotiation, "talks him into taking a long rest, for the guards can wait", Talk]
-  - [Artistry, "sings a slow, soft song until his eyes fall shut", Work]
+  - [Negotiation, praises him until he puts on a fourth one and falls over, Talk]
+  - [Roguery, "secretly buckles all three suits together, and he falls over", Work]
   holds: ["danger: next fight harder"]
   rooms: [Weapon chutes, Slag road]
-  after: He snores on his stone, and the full basket stands beside him.
+  after: He lies on his back like a beetle under all his heavy armour and cannot get up, his axes scattered around him.
 - name: Falling hammer
-  concept: An iron hammer as big as a barrel in a tall wooden frame, rising and crashing down again and again.
+  concept: An iron hammer as big as a barrel in a tall frame across the path, crashing down again and again on everyone who passes.
   kind: thing
   skills:
   - [Mining, "props it up with a beam, as in a mine", Work]

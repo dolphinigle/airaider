@@ -229,18 +229,18 @@
    "after": "She stands in the pepper sack, tied shut under her arms, her wrists bound, her eyes red and her nose wrinkled for a sneeze."
   },
   {
-   "name": "Tub of ogre toenails",
-   "concept": "A wooden washtub full of cut-off ogre toenails, each as big as a sickle and as hard as horn.",
+   "name": "Ogre's ivory tooth",
+   "concept": "A pulled ogre's tooth as high as a person's chest, standing on its three roots, all of gleaming white ivory.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "picks out the thickest ones and saws them into plates of horn",
+     "saws it into fine plates of ivory",
      "Work"
     ],
     [
      "Doctor",
-     "soaks them in warm water, as for bad feet, and scrapes them clean",
+     "knows how a tooth is built, and splits it cleanly between its roots",
      "Work"
     ]
    ],
@@ -249,9 +249,9 @@
    ],
    "rooms": [
     "Ogre bedroom",
-    "Ogre washing place"
+    "Ogres' larder"
    ],
-   "after": "The tub is empty, with only some grey soapy water in it."
+   "after": "Only a small heap of white crumbs is left where the tooth stood."
   },
   {
    "name": "Stranded cloth boat",
@@ -280,7 +280,7 @@
   },
   {
    "name": "Ogre with a toothpick",
-   "concept": "A big ogre sitting on a rock with a swollen cheek, picking his teeth with a golden sword full of jewels.",
+   "concept": "A big ogre sitting on a rock and picking his crooked teeth with a shining golden sword full of jewels.",
    "kind": "person",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The pan stands empty and wiped clean with bread."
   },
   {
-   "name": "Ogres' shared glasses",
-   "concept": "A pair of glasses as wide as a door, set up on a wooden stand, the only pair that all the ogres share.",
-   "kind": "thing",
+   "name": "Sleeping ogre guard",
+   "concept": "A huge ogre guard in rusty armour, fast asleep on his back with his mouth wide open, his club lying loose beside him.",
+   "kind": "person",
    "skills": [
     [
      "Artistry",
-     "paints both lenses black, so that the ogres see nothing",
+     "hums him a soft lullaby while the others tie him up",
      "Work"
     ],
     [
      "Alchemy",
-     "smokes both lenses black over burning pitch, so that the ogres see nothing",
+     "pours sleeping drops into his open mouth and ties him up",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Ogre bedroom",
     "Inside the bridge pillar"
    ],
-   "after": "The glasses sit on their stand with both lenses as black as coal."
+   "after": "He sleeps on, tied up from his neck to his feet with thick ship's ropes, and his club is gone."
   },
   {
    "name": "Rotten fish heap",
-   "concept": "A stinking heap of rotten fish as high as a person, under a thick black cloud of biting flies.",
+   "concept": "A stinking heap of rotten fish as high as a person, a thick cloud of biting flies pouring out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Snapping turtle",
-   "concept": "A river turtle as big as a cart, with moss on its shell and its sharp beak wide open.",
+   "concept": "A river turtle as big as a cart, its long neck shot out over the path, biting a thick oar in two.",
    "kind": "animal",
    "skills": [
     [

@@ -82,17 +82,17 @@ curios:
   holds: [loot box]
   rooms: [Ear full of ferns, "Giant's wooded back"]
   after: The fox sits on the stump chewing a sausage, and the box is gone.
-- name: Drummer who must whisper
-  concept: A catfolk woman sitting on a tree stump with a big drum on her knees, one finger on her lips and a very bored face.
+- name: Drummer with chained drum
+  concept: A sad catfolk woman on a tree stump, a heavy chain and padlock around her big drum, stretching out her hands for help.
   kind: person
   skills:
-  - [Leadership, promises her battles in which she can drum as loudly as she likes, Talk]
-  - [Negotiation, offers her good pay to drum far away from sleeping giants, Talk]
+  - [Leadership, breaks the chain and promises her battles in which she can drum loudly, Talk]
+  - [Negotiation, buys the key from her and offers her good pay to drum, Talk]
   holds: [recruit]
   rooms: [Hut in stone hand, Under the stone knee]
-  after: She sits there beaming, both drumsticks raised high and a travel bag on her back.
+  after: She sits there beaming, both drumsticks raised high over her drum, a travel bag on her back and the chain on the ground.
 - name: Rune painter
-  concept: An elf woman in a leather apron full of paint, kneeling at a boulder and painting a glowing red rune on it, a giant's old belt beside her.
+  concept: A grinning elf woman in a paint-spotted apron, painting an evil eye in glowing red on a boulder, a giant's old belt beside her.
   kind: person
   skills:
   - [Roguery, "creeps up and buckles her to the boulder with the giant's belt", Walk]
@@ -128,29 +128,29 @@ curios:
   rooms: [Nose waterfall, "Rune painters' camp"]
   after: The boulder has a narrow empty slot, and its runes are dark.
 - name: Stone with a giant's breath
-  concept: A mossy stone as high as a person with a round hole in it, a sleeping giant's warm breath coming out like steam.
+  concept: A mossy stone with a round hole, warm steam curling out of it over a heap of soft furs and cushions.
   kind: thing
   skills:
   - [Nature, "hangs healing herbs in the hole, and everyone breathes in deeply", "Work, then all Rest"]
   - [Doctor, warms everyone at the hole and binds their wounds, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Hut in stone hand, Nose waterfall]
-  after: The mossy stone stands there quietly, with only a last thin wisp of mist at its hole.
-- name: Rack of felt slippers
-  concept: A wooden rack full of thick grey felt slippers, worn in this valley so that nobody wakes the giants.
+  after: The furs and cushions lie rumpled, and only a last thin wisp of mist comes out of the hole.
+- name: Stone that feeds golems
+  concept: A tall standing stone with a burning red rune, its red light streaming into the chests of two mossy stone golem guards beside it.
   kind: thing
   skills:
-  - [Tailoring, "sews the slippers to everyone's size, so that nobody hears the squad coming", Work]
-  - [Roguery, gives them out and shows everyone how to sneak in them, Work]
+  - [Mining, splits the stone right through the rune with a pickaxe, Work]
+  - [Melee, strikes the rune off the stone with one heavy blow, Attack]
   holds: [next fight easier]
   rooms: [Between two backs, "Rune painters' camp"]
-  after: The rack is empty except for one single slipper.
-- name: Giant about to sneeze
-  concept: A small stone giant, twice as high as a person, sitting asleep with flowers growing in his nose, just about to sneeze.
+  after: The standing stone is split and dark, and the two golems beside it are only heaps of mossy stones.
+- name: Sneezing stone giant
+  concept: A small stone giant, twice as high as a person, asleep with flowers in his nose, sneezing stones and dust right across the way.
   kind: person
   skills:
   - [Nature, pulls the flowers out gently by their roots, Work]
-  - [Doctor, "holds his nose shut until the sneeze has passed, then picks the flowers out", Work]
+  - [Doctor, "holds his nose shut until the next sneeze has passed, then picks the flowers out", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Under the stone knee, "Giant's wooded back"]
   after: He sleeps on with a calm face and his mouth shut, and the flowers are gone from his nose.
@@ -165,7 +165,7 @@ curios:
   rooms: [Between two backs, Cave under the beard]
   after: He sits on the boulder with folded arms and sulks, his dented trumpet lying on the ground.
 - name: Golem shepherd
-  concept: A mossy stone golem in a straw hat, raising its shepherd's crook against everything that is not a sheep.
+  concept: A mossy stone golem in a straw hat in the middle of the way, swinging its long shepherd's crook at everybody who passes.
   kind: person
   skills:
   - [Artistry, bleats so well that it takes the squad for sheep, Work]

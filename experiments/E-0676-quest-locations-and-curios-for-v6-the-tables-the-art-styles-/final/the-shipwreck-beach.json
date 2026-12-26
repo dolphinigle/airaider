@@ -154,7 +154,7 @@
   },
   {
    "name": "Rowing skeleton",
-   "concept": "A skeleton in a rowing boat on dry sand, rowing as hard as it can, with a small locked box behind it.",
+   "concept": "A locked box with brass bands in the back of a rowing boat on dry sand, a skeleton rowing hard with its back to it.",
    "kind": "person",
    "skills": [
     [
@@ -331,17 +331,17 @@
   },
   {
    "name": "Message in a bottle",
-   "concept": "A green glass bottle as high as a knee, standing in a heap of seaweed, with a rolled-up letter inside.",
-   "kind": "thing",
+   "concept": "A skeleton sailor with his arm stuck in a big green bottle, tugging helplessly at the letter inside, his cutlass dropped in the seaweed.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "reads the old letter, which tells where the skeletons lie buried",
-     "Work"
+     "reads him the letter through the glass, and he never wants to fight again",
+     "Talk"
     ],
     [
      "Magic",
-     "makes the faded ink glow, and the letter tells where the skeletons lie buried",
+     "makes the letter read itself aloud, and he never wants to fight again",
      "Attack"
     ]
    ],
@@ -352,12 +352,12 @@
     "Dunes with masts",
     "Washed-up cargo"
    ],
-   "after": "The bottle is empty, and its cork lies in the seaweed.",
+   "after": "He sits in the seaweed and hugs the letter to his ribs, deeply touched, his cutlass broken beside the empty bottle.",
    "classic": "message in a bottle"
   },
   {
    "name": "Barrel of snapping fish bones",
-   "concept": "An open barrel full of fish skeletons that jump up and snap at everyone with sharp little teeth.",
+   "concept": "An open barrel, fish skeletons leaping out of it in one thick stream and snapping their sharp teeth right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Skeleton digging up friends",
-   "concept": "A skeleton sailor with a shovel, digging his crew out of a heap of sand, two bony arms already waving beside him.",
+   "concept": "A grim skeleton sailor with a shovel, digging up his dead crew, two of them already climbing out of the sand with raised cutlasses.",
    "kind": "person",
    "skills": [
     [
@@ -403,11 +403,11 @@
     "Dunes with masts",
     "Row of broken ships"
    ],
-   "after": "He sits on the smooth heap of sand with the shovel across his knees, and no arms wave any more."
+   "after": "He sits on the smooth heap of sand with the shovel across his knees, and his crew is gone."
   },
   {
    "name": "Crab in a giant skull",
-   "concept": "A huge red crab that lives in a giant's skull, its claws snapping out through both eyes.",
+   "concept": "A huge red crab in a giant's skull, shooting its long claws out through both eyes and snapping across the path at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

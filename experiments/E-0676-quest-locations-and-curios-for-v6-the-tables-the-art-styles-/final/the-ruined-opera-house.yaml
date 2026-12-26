@@ -67,7 +67,7 @@ rooms:
   classic: theatre stage
 curios:
 - name: Biting grand piano
-  concept: A black grand piano on lion's feet, snapping its lid like a mouth, its keys grown into long white teeth.
+  concept: A black grand piano on lion's feet in the middle of the way, snapping its lid full of long white teeth at everybody who passes.
   kind: thing
   skills:
   - [Artistry, "plays it a tune, for nobody has played on it in a hundred years", Work]
@@ -77,24 +77,24 @@ curios:
   after: The grand piano stands quite still with its lid up, and its teeth are flat white keys again.
   classic: haunted piano
 - name: Giant music box
-  concept: A music box as big as a wardrobe, its doors open on a whole orchestra of tiny golden musicians, stuck halfway through a tune.
+  concept: A music box as big as a wardrobe, tiny golden musicians on its roof, its open doors showing a soft bed with white pillows.
   kind: thing
   skills:
-  - [Smithing, "files the rust off its gears, and its gentle melody closes every wound", "Work, then all Rest"]
-  - [Lore, knows it as an old healing music box and winds it up in the right order, "Work, then all Rest"]
+  - [Smithing, "files the rust off its gears, and it plays everyone into a healing sleep", "Work, then all Rest"]
+  - [Lore, "winds it up in the right order, and it plays everyone into a healing sleep", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Star's dressing room", Corridor of golden doors]
-  after: All the tiny golden musicians have stood up and stand in a deep bow.
+  after: The bed in it is rumpled, and all the tiny golden musicians on its roof stand in a deep bow.
   classic: music box
-- name: Vain tenor
-  concept: A dragonkin man with a tall collar, red words glowing on his chest, wearing the old stage curtain as a cloak and bowing to nobody.
+- name: Thieving tenor
+  concept: A dragonkin man with a tall collar, the old red stage curtain around his shoulders as a cloak, hiding stolen golden candlesticks under it.
   kind: person
   skills:
-  - [Roguery, steals up behind him during a bow and rolls him up in his cloak, Walk]
+  - [Roguery, steals up behind him and rolls him up in his cloak, Walk]
   - [Intimidation, boos so terribly that he hides in his cloak and lets himself be tied up, Angry]
   holds: [captive]
   rooms: [Torn velvet rows, Mirror foyer]
-  after: He is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted.
+  after: He is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted, the candlesticks at his feet.
   classic: wrapped in own curtain or flag
 - name: Ballerina with a torn shoe
   concept: A big strong orc woman in a white ballet dress, sitting on a trunk and looking at her torn dancing shoe.
@@ -142,7 +142,7 @@ curios:
   rooms: [Forest of painted scenery, Hall of old costumes]
   after: The small table is empty except for one open tin.
 - name: Lady with opera glasses
-  concept: A skeleton in a silk gown on a velvet chair, still holding golden opera glasses with pearls up to its face.
+  concept: A skeleton in a silk gown on a velvet chair, holding up big golden opera glasses covered with pearls and sparkling diamonds.
   kind: thing
   skills:
   - [Roguery, swaps the opera glasses for two glued bottle necks, Work]
@@ -150,17 +150,17 @@ curios:
   holds: [valuable item]
   rooms: [Corridor of golden doors, Flooded orchestra pit, Torn velvet rows]
   after: The skeleton sits there with its bony hand in the air, and the golden opera glasses are gone.
-- name: Rack of angel wings
-  concept: A clothes rack with white feather wings and golden wire halos from an old play, for devils are afraid of angels.
+- name: Guard in the trapdoor
+  concept: A low wooden stage with an armoured devil guard stuck in its trapdoor up to his chest, his sword lying out of reach.
   kind: thing
   skills:
-  - [Spirit, "blesses the wings until they shine, and everyone gets a pair to wear", Work]
-  - [Lore, "knows how real angels dress, and fits everyone out from halo to hem", Work]
+  - [Ranged, "shoots through the rope of the trapdoor, and it slams shut", Attack]
+  - [Crafting, turns the crank of the trapdoor until it is shut, Work]
   holds: [next fight easier]
   rooms: ["Star's dressing room", Forest of painted scenery]
-  after: The clothes rack is empty, and a few white feathers lie under it.
+  after: The trapdoor is shut tight, and only the tips of his two horns stick out through the boards.
 - name: Runaway storm machine
-  concept: A brass stage machine with a big crank and a funnel, throwing real lightning and hail in all directions.
+  concept: A brass stage machine with a big crank and a funnel, blasting real lightning and hailstones right across the way.
   kind: thing
   skills:
   - [Nature, calms the little storm down until it is only a breeze, Attack]
@@ -169,7 +169,7 @@ curios:
   rooms: [Thunder attic, Opera house front]
   after: The brass funnel droops, and a single drop falls out of it.
 - name: Booing old ghosts
-  concept: Two pale old gentlemen's ghosts with top hats in a golden theatre box on the ground, booing so loudly that everyone can hear.
+  concept: Two pale old gentlemen's ghosts with top hats in a golden theatre box, pointing at the squad and blowing whistles for the guards.
   kind: person
   skills:
   - [Artistry, recites a poem so badly that they have the time of their lives, Work]

@@ -180,7 +180,7 @@
   },
   {
    "name": "Actress in seven costumes",
-   "concept": "A tall woman wearing a crown, a pirate's coat, one fairy wing and one dragon's claw, for she knows every part and is never called.",
+   "concept": "A tall woman in a crown, a pirate's coat and one fairy wing, sitting on her suitcase in tears and waving to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Quarrelling masks",
-   "concept": "A stand with two golden masks, one laughing and one crying, shouting at each other.",
+   "concept": "A stand with two masks of shining gold and rubies, one laughing and one crying, sticking their tongues out at each other.",
    "kind": "person",
    "skills": [
     [
@@ -305,18 +305,18 @@
    "after": "The stand is empty, with only its two bare hooks left."
   },
   {
-   "name": "Sad clown",
-   "concept": "A big orc man in a clown costume with a red nose, sitting on a trunk with a drooping flower in his hand.",
+   "name": "Clown with a soup tray",
+   "concept": "A big orc clown with a red nose on a trunk, holding out a tray of hot soup and cream cakes, bandages in his pocket.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "asks for his best jokes, and everyone laughs their pain away",
+     "sits the whole squad down around him, and he feeds everyone and cheers them up",
      "Talk"
     ],
     [
      "Doctor",
-     "bandages his sore thumb, and he thanks everyone with a cheering show",
+     "bandages everyone together with him, between two jokes",
      "Work"
     ]
    ],
@@ -327,21 +327,21 @@
     "Crowded backstage",
     "Under the stage"
    ],
-   "after": "He sits on the trunk laughing with his head thrown back, and his flower stands up straight again."
+   "after": "He sits on the trunk laughing with his head thrown back, the tray empty and the bandages used up."
   },
   {
-   "name": "Script of the play",
-   "concept": "A thick open book on a stand, in which it is written how tonight's fight will end.",
+   "name": "Tangled puppet guards",
+   "concept": "Two armed wooden puppet guards on a stand, hopelessly tangled up in their own glowing threads and hitting each other on the head.",
    "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "forges the last page, so that the heroes win",
+     "Tailoring",
+     "snips all their threads with sharp scissors",
      "Work"
     ],
     [
-     "Lore",
-     "knows all the old plays, and writes in an ending where the heroes win",
+     "Roguery",
+     "pulls out the one thread that holds them both up",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Orchestra pit",
     "Painted castle stage"
    ],
-   "after": "The book is open at the last page, with thick red lines through it and one big red heart below."
+   "after": "Both puppets lie under the stand in a heap of loose arms, legs and heads."
   },
   {
    "name": "Fire-breathing stage dragon",
-   "concept": "A green dragon of wood and paper on wheels, real fire roaring out of its mouth.",
+   "concept": "A green dragon of wood and paper on wheels, real fire roaring out of its mouth right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Haunted puppet knight",
-   "concept": "A life-size wooden puppet of a knight standing up without any threads, its eyes glowing and a real sword in its hand.",
+   "concept": "A life-size wooden puppet knight without any threads, its eyes glowing, standing on the path and swinging a real sword at everyone who passes.",
    "kind": "thing",
    "skills": [
     [
@@ -412,7 +412,7 @@
   },
   {
    "name": "Angry critic",
-   "concept": "A catfolk woman in evening dress on a red theatre seat with a notebook, a whistle at her lips to stop this terrible show.",
+   "concept": "A catfolk woman in evening dress on a red theatre seat, blowing a whistle and pointing at the squad to call the guards.",
    "kind": "person",
    "skills": [
     [

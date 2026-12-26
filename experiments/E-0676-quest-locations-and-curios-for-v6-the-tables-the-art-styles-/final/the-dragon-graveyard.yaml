@@ -74,7 +74,7 @@ curios:
   rooms: [Half-buried dragon, Rain-filled coffin]
   after: She stands beside the skull with the saddle over her shoulder, wiping her eyes and smiling.
 - name: Dragon tooth thief
-  concept: A human woman in dusty leathers, kneeling with a saw between the open jaws of a dragon skull, which are held apart by a stick.
+  concept: A masked woman kneeling in the propped-open jaws of a dragon skull, sawing out a tooth, a sack of stolen teeth beside her.
   kind: person
   skills:
   - [Athletics, "kicks the stick away, and the jaws fall shut around her", Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Rain-filled coffin, Field of urns, Under the wing bones]
   after: The stone heart is grey and cold, with thin white ash on it.
-- name: Tub of dragon teeth
-  concept: A big wooden tub full of dark earth, with a row of long white dragon teeth stuck in it like onions.
-  kind: thing
+- name: Angry dragon ghost
+  concept: The pale blue ghost of a dragon, holding down a screaming fire priest under one big claw.
+  kind: animal
   skills:
-  - [Lore, says the old words that turn dragon teeth into warriors, Work]
-  - [Nature, waters them and makes them sprout in a minute, Work]
+  - [Lore, "tells it who else has robbed its grave, and it flies ahead to hunt them", Talk]
+  - [Nature, "lays wild flowers on its grave, and in thanks it will hunt the other priests too", Work]
   holds: [next fight easier]
   rooms: [Field of urns, "Bone carvers' huts"]
-  after: Four bony arms with old swords stick up out of the earth in the tub, ready to fight for the squad.
+  after: The dragon's ghost sits there alone, wide awake and looking ahead, the priest's red hat between its teeth.
 - name: Skull with green fire
-  concept: A dragon skull as big as a wagon wheel on a heap of stones, green flames shooting out of its eyes and nose.
+  concept: A dragon skull as big as a wagon wheel on a heap of stones, green flames shooting out of its mouth right across the path.
   kind: thing
   skills:
   - [Magic, blows an icy wind through it until the flames are gone, Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Blue flame terrace, "Bone carvers' huts", Field of urns]
   after: He sits on the heap of quiet bones with the cold bowl in his lap, resting his feet.
 - name: Lashing tail bone
-  concept: A dragon's bony tail growing out of a mound of earth, whipping from side to side with a spiked tip.
+  concept: A dragon's bony tail growing out of a mound of earth, its spiked tip whipping right across the path.
   kind: thing
   skills:
   - [Survival, catches the tip with a rope and ties it down, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Tail bone trench, Half-buried dragon]
   after: The tail is bent into a ring, its spiked tip tied to the mound with a rope, and it cannot move.
 - name: Wall of dragon bones
-  concept: Round bones from a dragon's back, each as big as a barrel, piled up high above a person's head across the way.
+  concept: A high wall of round bones from a dragon's back, each as big as a barrel, piled up right across the way.
   kind: thing
   skills:
   - [Mining, "breaks the lowest ones with a pickaxe, and the middle comes down", Work]

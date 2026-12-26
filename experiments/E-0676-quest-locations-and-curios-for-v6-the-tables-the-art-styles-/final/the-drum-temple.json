@@ -278,7 +278,7 @@
   },
   {
    "name": "Wild golden drumsticks",
-   "concept": "Two golden drumsticks beating a small red drum all by themselves, so fast that they are hard to see.",
+   "concept": "Two thick drumsticks of pure gold, set with rubies, dancing in the air above a small red drum.",
    "kind": "thing",
    "skills": [
     [
@@ -328,7 +328,7 @@
   },
   {
    "name": "Ring of red stones",
-   "concept": "Seven waist-high red stones standing in a small circle, glowing signs on them and red light in the middle.",
+   "concept": "Seven waist-high red stones in a small circle, a shining sword and shield of golden light floating in the bright glow between them.",
    "kind": "thing",
    "skills": [
     [
@@ -338,7 +338,7 @@
     ],
     [
      "Magic",
-     "draws the power of the circle into everyone's weapons",
+     "draws the golden light into everyone's weapons",
      "Attack"
     ]
    ],
@@ -354,7 +354,7 @@
   },
   {
    "name": "Black blood altar",
-   "concept": "A black stone altar stained dark red, with an iron horn on each corner and red lightning jumping from horn to horn.",
+   "concept": "A black stone altar stained dark red, thick red lightning shooting from its iron horns right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -375,12 +375,12 @@
     "Rattle room",
     "Gorge of stone ears"
    ],
-   "after": "The altar is clean black stone, and no more lightning jumps between its horns.",
+   "after": "The altar is clean black stone, and no more lightning shoots from its horns.",
    "classic": "blood altar"
   },
   {
    "name": "Drum that calls",
-   "concept": "A black drum on three tusks with a glowing red hand on its skin, beating like a heart to call the horde.",
+   "concept": "A black drum on three tusks, beaten by a glowing red hand, armed orcs of red smoke rising out of it with every beat.",
    "kind": "thing",
    "skills": [
     [
@@ -401,12 +401,12 @@
     "Path of little drums",
     "Room of giant horns"
    ],
-   "after": "The skin of the drum hangs down slack and shiny, and the red hand is gone.",
+   "after": "The skin of the drum hangs down slack and shiny, and the red hand and the smoke are gone.",
    "classic": "drum that calls"
   },
   {
    "name": "Drummer in a trance",
-   "concept": "An orc man with white eyes and a big mallet in each hand, hitting at everything that comes near him.",
+   "concept": "An orc man with white eyes standing on the path, swinging a big mallet in each hand wildly at everyone who passes.",
    "kind": "person",
    "skills": [
     [

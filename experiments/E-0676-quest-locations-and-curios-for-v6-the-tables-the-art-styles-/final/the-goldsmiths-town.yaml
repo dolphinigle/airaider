@@ -112,7 +112,7 @@ curios:
   rooms: ["Jeweller's shop", "Engravers' arcade"]
   after: The wheel stands still, and the wide tray is wiped clean.
 - name: Door knocker seller
-  concept: A catfolk woman sitting beside a barrow full of brass door knockers shaped like dragons, lions and grumpy old men.
+  concept: A catfolk woman beside a barrow full of shiny brass door knockers with price tags, shaped like dragons, lions and grumpy old men.
   kind: person
   skills:
   - [Negotiation, buys the whole barrow at a very good price, Talk]
@@ -140,7 +140,7 @@ curios:
   rooms: [Dragon fountain market, "Goldsmiths' tavern"]
   after: The shelves of the rack are empty except for crumbs.
 - name: Chained guard drake
-  concept: A lean red drake as big as a pony, chained to an iron post and growling at its own empty bowl.
+  concept: A lean red drake as big as a pony, chained to an iron post, tearing a guard's red cloak and boots to shreds.
   kind: animal
   skills:
   - [Animal Handling, makes friends with it and sets it on the guards who never fed it, Work]
@@ -149,7 +149,7 @@ curios:
   rooms: [Coal yard, "Lockmaker's smithy"]
   after: The drake sits beside the post without its chain, wide awake, looking eagerly towards the next guards.
 - name: Overheated glass furnace
-  concept: A round clay furnace on short legs, white-hot, with cracks all over it and drops of melted glass spitting out.
+  concept: A round clay furnace on short legs, white-hot and full of cracks, spitting melted glass right across the path.
   kind: thing
   skills:
   - [Ranged, "shoots the air flap shut, and the fire goes out", Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Golden key gate, "Gem cutters' attic"]
   after: The rooster stands on its post with folded wings and a shut beak, and nothing in it ticks.
 - name: Angry glassblower
-  concept: A bare-chested orc man in a leather apron, swinging a glowing ball of glass on a long pipe, broken glasses all around his feet.
+  concept: A furious bare-chested orc man in a leather apron, swinging a glowing ball of glass on a long pipe right across the path.
   kind: person
   skills:
   - [Negotiation, orders a hundred new glasses from him and pays half of them now, Talk]

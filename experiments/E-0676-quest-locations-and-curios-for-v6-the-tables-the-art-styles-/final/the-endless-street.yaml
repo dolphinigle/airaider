@@ -92,10 +92,10 @@ curios:
   rooms: [Crooked lamp street, Corridor of front doors]
   after: He sits on the letter bag with a big grin and holds up his mended boots.
 - name: Green lamp lighter
-  concept: "A man in a long black coat on a short ladder, filling a crooked street lamp with green oil that wakes the dead."
+  concept: "A giggling corpse-caller man in a black robe and skull hat, on a short ladder, filling a crooked street lamp with glowing green oil."
   kind: person
   skills:
-  - [Intimidation, roars at him until he climbs down with his hands up, Angry]
+  - [Intimidation, "roars at him until he climbs down with his hands up", Angry]
   - [Ranged, "shoots the oil can out of his hand, and he gives up", Attack]
   holds: [captive]
   rooms: [Leaning house lane, Broken-off street]
@@ -119,7 +119,7 @@ curios:
   rooms: ["Dead butcher's shop", Withered street market]
   after: The iron hooks of the stand are bare.
 - name: Zombie waiting for coach
-  concept: "A zombie gentleman with a suitcase on a small bench, staring at his golden pocket watch and waiting for a coach that never comes."
+  concept: "A zombie gentleman with a suitcase on a small bench, staring at a golden pocket watch as big as a plate, sparkling with jewels."
   kind: person
   skills:
   - [Artistry, "draws him a beautiful coach ticket, and he pays with the watch", Work]
@@ -137,17 +137,17 @@ curios:
   rooms: [Corridor of front doors, Green lamp tavern]
   after: "The cat lies on its back on the cushions, smiling, with all four paws in the air."
   classic: black cat
-- name: Tub of brains
-  concept: "A butcher's wooden tub full of pink brains, with a big fork stuck in it."
-  kind: thing
+- name: "Zombies at a brain tub"
+  concept: "Three zombies kneeling around a butcher's tub of pink brains, their heads deep in it, their axes lying forgotten behind them."
+  kind: person
   skills:
-  - [Cooking, "fries them, and the smell lures half of the zombies away", Work]
-  - [Ranged, "throws them far down the street, and half of the zombies run after them", Attack]
+  - [Cooking, "fries them a second helping, and they eat until they cannot move", Work]
+  - [Ranged, "throws them one brain after the other until they cannot move", Attack]
   holds: [next fight easier]
   rooms: ["Dead butcher's shop", Green lamp tavern]
-  after: "The tub is empty, and only the big fork is left in it."
+  after: "The three zombies lie asleep around the empty tub with fat round bellies."
 - name: Flock of zombie pigeons
-  concept: "A dozen bald grey pigeons with red eyes, crowded together on a park bench and staring hungrily."
+  concept: "A park bench, a dozen bald zombie pigeons with red eyes swooping from it right across the way and pecking at everyone's heads."
   kind: animal
   skills:
   - [Animal Handling, lures them away with a long trail of bread crumbs, Work]
@@ -156,24 +156,24 @@ curios:
   rooms: [Row of black hearses, Low street tunnel, Withered street market]
   after: The park bench is empty except for a few grey feathers.
 - name: "Squad's wanted posters"
-  concept: "A crooked notice board with a wanted poster for every face of the squad, a fat pink brain painted on it as the reward."
+  concept: "A zombie town crier before a notice board with a wanted poster for every face of the squad, already lifting his trumpet to his lips."
   kind: thing
   skills:
   - [Artistry, "paints beards and big noses on all the faces, until nobody can recognise them", Work]
   - [Roguery, "turns everyone into somebody else with black ink, beards and big noses", Work]
   holds: ["danger: next fight harder"]
   rooms: [Crooked lamp street, Office of the dead]
-  after: All the faces on the posters have thick black beards and big noses.
+  after: "All the faces on the posters have thick black beards and big noses, and the town crier scratches his head, his trumpet lowered."
   classic: notice board with wanted posters
 - name: Ghoul at dinner
-  concept: "A thin, hairless ghoul with long claws and a white napkin, sitting at a small table with one bare bone and eyeing the squad hungrily."
+  concept: "A thin, hairless ghoul with a white napkin, leaping up from a small table and clawing right across the way at everyone who passes."
   kind: person
   skills:
-  - [Cooking, roasts a huge joint of meat for him, Work]
-  - [Survival, gives him the smoked ham from the travel bags, Work]
+  - [Melee, "knocks him back into his chair and ties him up in his own napkin", Attack]
+  - [Tailoring, "throws the tablecloth over him and knots it behind the chair", Work]
   holds: ["danger: one injury"]
   rooms: ["Dead butcher's shop", Green lamp tavern]
-  after: "He leans back asleep with a round belly, the napkin over his face and two bare bones on the table."
+  after: "He sits tied to his chair with white cloth, the bare bone from his plate stuck between his teeth."
   classic: hungry ghoul at a meal
 - name: Zombie street guard
   concept: "A broad zombie guard with a halberd, standing behind a heavy chain between two iron posts and letting nobody through."

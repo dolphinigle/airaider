@@ -204,7 +204,7 @@
   },
   {
    "name": "Looter with silver lump",
-   "concept": "A wolfkin woman pulling with all her strength at one big lump of silver candlesticks that have melted together.",
+   "concept": "A grinning wolfkin woman with a full sack of loot on her back, dragging away a big lump of silver candlesticks melted together.",
    "kind": "person",
    "skills": [
     [
@@ -228,18 +228,18 @@
    "after": "She sits beside the lump of silver and sulks, both her wrists chained to one of its candlesticks."
   },
   {
-   "name": "Fire flower bush",
-   "concept": "A black bush growing out of a heap of ash, its flowers made of small orange flames.",
+   "name": "Glass flower bush",
+   "concept": "A black bush growing out of a heap of ash, covered with big flowers of coloured glass that glitter like jewels.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "cuts the flowers so carefully that they go on burning",
+     "cuts the flowers so carefully that not one of them breaks",
      "Work"
     ],
     [
      "Alchemy",
-     "picks the flowers with tongs and seals them in jars",
+     "loosens the flowers with a few drops of acid and packs them in jars",
      "Work"
     ]
    ],
@@ -354,7 +354,7 @@
   },
   {
    "name": "Kobold on a powder barrel",
-   "concept": "A kobold sitting on a barrel of black powder and playing with a burning match.",
+   "concept": "A kobold on a barrel of black powder, a basket of firecrackers on his knees, hurling them burning right across the way.",
    "kind": "person",
    "skills": [
     [
@@ -364,7 +364,7 @@
     ],
     [
      "Ranged",
-     "shoots the burning match out of his fingers",
+     "shoots the burning firecracker out of his fingers",
      "Attack"
     ]
    ],
@@ -375,7 +375,7 @@
     "City sewer",
     "Street of flat houses"
    ],
-   "after": "He sits very still on the barrel with wide eyes, and the match lies dead on the ground."
+   "after": "He sits very still on the barrel with wide eyes, and the last firecracker lies dead on the ground."
   },
   {
    "name": "Drake with a stuck foot",

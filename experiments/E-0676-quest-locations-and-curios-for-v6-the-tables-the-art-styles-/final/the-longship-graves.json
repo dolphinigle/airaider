@@ -180,17 +180,17 @@
   },
   {
    "name": "Rower on dry land",
-   "concept": "A strong orc woman with blank eyes on a rowing bench in the grass, pulling and pulling at a long oar.",
+   "concept": "A tired orc woman on a rowing bench in the grass, blue ghost hands holding hers fast to a long oar, calling for help.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "shouts \"Oars in!\" in the voice of a captain, and she wakes",
+     "shouts \"Oars in!\" in the voice of a captain, and the ghost hands let go",
      "Talk"
     ],
     [
      "Spirit",
-     "frees her from the ghost crew that keeps her rowing",
+     "drives the ghost hands away from her",
      "Attack"
     ]
    ],
@@ -201,11 +201,11 @@
     "Hill of dragon heads",
     "Sunken ship meadow"
    ],
-   "after": "She leans on her oar, wide awake, laughing and wiping her forehead."
+   "after": "She leans on her oar, free, laughing and wiping her forehead."
   },
   {
    "name": "Shield thief",
-   "concept": "A catfolk man on his knees with six old round shields strapped to his back, reaching for a seventh.",
+   "concept": "A grinning catfolk man with six stolen shields strapped to his back, pulling a seventh out of a dead warrior's bony hands.",
    "kind": "person",
    "skills": [
     [
@@ -226,11 +226,11 @@
     "Upturned ship house",
     "Sea chest chamber"
    ],
-   "after": "He lies on his heap of shields like a turtle on its back, with roped hands and feet, looking embarrassed."
+   "after": "He lies on his heap of shields like a turtle on its back, with roped hands and feet, and the dead warrior has his shield again."
   },
   {
    "name": "Ghost sail",
-   "concept": "A see-through, pale blue shining sail on a broken mast, full of wind although the air is still.",
+   "concept": "A torn sail of pale blue light on a broken mast, see-through and glittering as if thousands of tiny stars were woven into it.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Singing sword",
-   "concept": "A shining sword stuck upright in an old stump, a little golden face on its handle, singing at the top of its voice.",
+   "concept": "A golden sword full of jewels, stuck upright in an old stump, a little face on its handle singing at the top of its voice.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "She sits happily beside the scraped-out pot, both hands on her belly."
   },
   {
-   "name": "Bored ghost hero",
-   "concept": "A see-through giant in a winged helmet at a small ghostly table, playing a board game against himself and bored to death.",
+   "name": "Kneeling ghost hero",
+   "concept": "A see-through blue giant in a winged helmet and shining armour, kneeling before the squad and offering them his great axe.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "asks him to come along to one last battle",
+     "accepts his service and calls him to one last battle",
      "Talk"
     ],
     [
      "Lore",
-     "tells all his old deeds, until he wants to do one more",
+     "greets him by his old name and tells his deeds, until he longs for one more",
      "Talk"
     ]
    ],
@@ -352,12 +352,12 @@
     "Hill of dragon heads",
     "Burnt funeral ship"
    ],
-   "after": "He stands at the table and shines bright blue, his axe lifted high.",
+   "after": "He stands upright and shines bright blue, his axe lifted high.",
    "classic": "ghost of a hero"
   },
   {
    "name": "Rowing ghost boat",
-   "concept": "A small half-buried boat with six long oars that beat wildly through the air, as if a crew were rowing it.",
+   "concept": "A small half-buried boat, its six long oars beating wildly over the path at everybody who passes, with no rower to be seen.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Skeleton shieldmaiden",
-   "concept": "A skeleton in a rusty mail shirt, with a long grey braid on her skull, a round shield and a raised axe.",
+   "concept": "A skeleton in rusty mail, with a long grey braid and a round shield, swinging her axe at everybody who comes along the path.",
    "kind": "thing",
    "skills": [
     [
@@ -433,7 +433,7 @@
   },
   {
    "name": "Grave door slab",
-   "concept": "A heavy grey stone slab with a carved ship on it, closing a doorway of three big stones.",
+   "concept": "A heavy grey stone slab with a carved ship on it, closing a doorway of big stones that fills the whole way.",
    "kind": "thing",
    "skills": [
     [

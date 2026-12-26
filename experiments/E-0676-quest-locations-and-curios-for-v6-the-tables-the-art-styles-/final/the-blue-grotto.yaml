@@ -120,12 +120,12 @@ curios:
   holds: [goods]
   rooms: [Cave harbour, Lake with a lighthouse]
   after: Only the empty waterproof covers and the cork floats are left.
-- name: Hidden diamond bowl
-  concept: A stone bowl of clear water on a short column, empty at first sight, but with one bright sparkle deep in the water.
+- name: Bowl with a diamond
+  concept: A stone bowl of clear water on a short column, a diamond as big as a fist sparkling in all colours at its bottom.
   kind: thing
   skills:
-  - [Lore, "knows that a diamond cannot be seen in water, and pours it out", Work]
-  - [Alchemy, "dyes the water until the clear stone shows, then pours it out", Work]
+  - [Lore, "knows how cleverly a diamond hides in water, feels for it and tips the bowl out", Work]
+  - [Alchemy, "dyes the water red until only the clear stone still shows, and tips the bowl out", Work]
   holds: [valuable item]
   rooms: ["Old prince's bath", "Coral carvers' workshop"]
   after: The bowl lies tipped over on its column, empty and dripping.
@@ -138,36 +138,36 @@ curios:
   holds: [heals the squad]
   rooms: [Mirrored dripstones, Dancing light tunnel]
   after: The water in the basin is plain and grey, and a few wet towels hang over its edge.
-- name: Tub of glowing slime
-  concept: A wooden tub full of glowing blue seaweed slime, with a wide paintbrush sticking out of it.
-  kind: thing
+- name: Smuggler caught by a clam
+  concept: A big smuggler with one foot caught fast in a giant clam, pulling at his leg with both hands, his cutlass dropped behind him.
+  kind: person
   skills:
-  - [Artistry, "paints everyone as a drowned ghost, to frighten the smugglers", Work]
-  - [Magic, "makes the glow jump from the slime onto everyone's weapons", Attack]
+  - [Magic, makes the clam grow one size bigger and swallow him up to his belly, Attack]
+  - [Cooking, tickles the clam with pepper until it swallows him up to his belly, Work]
   holds: [next fight easier]
   rooms: ["Coral carvers' workshop", Cave harbour]
-  after: The tub is empty and dark, with the dry brush lying in it.
-- name: Shaking sea urchin
-  concept: A purple sea urchin as high as a person, its hundred long spikes trembling and ready to shoot.
-  kind: thing
+  after: He sits up to his belly in the shut clam with folded arms, sulking, and his cutlass lies broken beside it.
+- name: Ink-squirting squid
+  concept: A fat purple squid on a wet rock, squirting a thick jet of burning black ink right across the way.
+  kind: animal
   skills:
-  - [Ranged, "throws a stone from far away, and it shoots all its spikes at nobody", Attack]
-  - [Smithing, nips the spikes off with long pincers from behind a shield, Work]
+  - [Ranged, "throws a wet sponge from far away, right into its spout", Attack]
+  - [Smithing, holds up a shield against the ink and pushes a sponge into its spout with long tongs, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Spouting cave, Cave beach]
-  after: It is a bare purple ball, with its long spikes lying around it.
+  after: A wet sponge sticks in the squid's spout, and it squints at it in surprise.
 - name: Siren at practice
-  concept: A siren with a silver fish tail on a flat rock, practising her high notes so loudly that every smuggler will wake up.
+  concept: A siren with a silver fish tail on a flat rock, singing so shrilly that the smuggler beside her wakes and reaches for his cutlass.
   kind: person
   skills:
   - [Doctor, gives her honey for her throat and lets her only hum today, Work]
   - [Artistry, teaches her a song that can only be hummed, Work]
   holds: ["danger: next fight harder"]
   rooms: [Singing dome, Lake with a lighthouse]
-  after: She sits on her rock with her lips closed, humming to herself with a happy smile.
+  after: She sits on her rock with her lips closed, humming to herself with a happy smile, and the smuggler snores again.
   classic: siren singing
 - name: Moray eel in jar
-  concept: A tall old clay jar with a spotted moray eel as thick as a leg rising out of it, its needle teeth bared.
+  concept: A spotted moray eel as thick as a leg, shooting out of a tall old clay jar and snapping its needle teeth across the path.
   kind: animal
   skills:
   - [Intimidation, roars into its face until it slides back down, Angry]

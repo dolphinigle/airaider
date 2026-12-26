@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Forgotten statue model
-  concept: A catfolk woman in armour, standing stiffly on a low stand as the model for a clay soldier, sweating and afraid to move.
+  concept: A catfolk woman in armour, standing stiffly on a stand as the model for a clay soldier, sweating and looking to the squad for help.
   kind: person
   skills:
   - [Leadership, tells her like a general that she may stand at ease, Talk]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Green hill door, Clay head workshop]
   after: The kiln is cold, with a heap of potato skins in front of its door.
-- name: Stand of clay armour
-  concept: A wooden stand hung with hollow clay breastplates and clay helmets, just big enough for a person to wear.
+- name: Melting clay general
+  concept: A huge clay general stuck helplessly in a basin of water, his legs melting into brown mud and his sword arm dropping off.
   kind: thing
   skills:
-  - [Artistry, "paints everyone's faces grey to go with the armour, so that the guards take them for statues", Work]
-  - [Crafting, "straps the clay onto everyone, so that the guards take them for statues", Work]
+  - [Artistry, kneads his soft clay into a shapeless lump, Work]
+  - [Crafting, "pokes the drain shut, so that the water rises over him", Work]
   holds: [next fight easier]
-  rooms: [Clay head workshop, Yellow clay ramp]
-  after: The wooden stand is bare, with a few crumbs of clay at its foot.
+  rooms: [Clay head workshop, Yellow clay ramp, Green hill door]
+  after: Only a heap of wet brown mud is left in the basin, with his helmet lying on top.
 - name: Emperor's curse tablet
-  concept: A tall red stone tablet, golden signs crawling over it like beetles and spitting hot sparks.
+  concept: A tall red stone tablet, its golden signs shooting out of it like burning arrows right across the path.
   kind: thing
   skills:
   - [Lore, "reads the curse aloud backwards, sign by sign", Work]
@@ -158,16 +158,16 @@ curios:
   after: The golden signs stand still in neat rows, cold and dull and without a spark.
   classic: tomb curse tablet
 - name: Sorceress with a brush
-  concept: A court sorceress kneeling before a sitting clay soldier and painting eyes on its face, so that it will wake up.
+  concept: A court sorceress painting the eyes on a clay soldier, whose one finished eye already glows and whose hand already lifts his sword.
   kind: person
   skills:
   - [Negotiation, pays her more for a tea break than the court pays for her work, Talk]
   - [Leadership, "praises her work and orders her to rest, just like her master at court", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Trench of clay archers, Kiln cave]
-  after: She leans back with a smile, the brush behind her ear, and the clay soldier has only one eye.
+  after: She leans back with a smile, the brush behind her ear, and the clay soldier sits there stiff, with only one dull eye.
 - name: Waking clay warrior
-  concept: A cracked clay warrior with glowing eyes, lifting his bronze sword while clay crumbles from his arm.
+  concept: A cracked clay warrior with glowing eyes standing on the path, swinging his bronze sword at everyone who passes.
   kind: thing
   skills:
   - [Artistry, paints his eyes shut with two quick strokes, Work]

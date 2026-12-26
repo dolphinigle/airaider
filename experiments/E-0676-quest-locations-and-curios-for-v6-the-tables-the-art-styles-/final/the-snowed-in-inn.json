@@ -154,7 +154,7 @@
   },
   {
    "name": "Zombie bellboy",
-   "concept": "A zombie in a red bellboy's jacket and cap, a small locked box under one arm, holding out his other hand for a tip.",
+   "concept": "A polite zombie bellboy in a red jacket, holding a small locked box out to the squad, his other hand open for a tip.",
    "kind": "person",
    "skills": [
     [
@@ -176,11 +176,11 @@
     "Buried inn front",
     "Guests' corridor"
    ],
-   "after": "He bows politely, and the box is gone from under his arm."
+   "after": "He bows politely, and the box is gone from his hand."
   },
   {
    "name": "Last living guest",
-   "concept": "A wolfkin woman in a bathrobe and fur boots, looking over a barricade of mattresses with a poker in her hand.",
+   "concept": "A wolfkin woman in a bathrobe and fur boots behind a barricade of mattresses, waving a white towel to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -231,7 +231,7 @@
   },
   {
    "name": "Stuffed yeti",
-   "concept": "A huge stuffed yeti on a wooden stand, its arms raised and its long white fur shining like silver.",
+   "concept": "A huge stuffed yeti on a wooden stand, its long silver fur glowing softly blue and glittering like fresh snow in the moonlight.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Zombie bride",
-   "concept": "A zombie bride in a torn white dress, sitting on a chair with a frozen bouquet, a diamond ring on her grey finger.",
+   "concept": "A zombie bride in a torn white dress, sitting on a chair, a diamond ring as big as a walnut on her outstretched hand.",
    "kind": "person",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "classic": "campfire"
   },
   {
-   "name": "Buckets of water",
-   "concept": "Six full buckets of water on a small sledge, with a long brush beside them.",
-   "kind": "thing",
+   "name": "Zombies stuck in snow",
+   "concept": "Three zombies stuck up to their necks in a snowdrift, gnashing their teeth, their axes and clubs lying out of reach.",
+   "kind": "person",
    "skills": [
     [
      "Magic",
-     "turns the water into smooth ice on the way ahead, so that the zombies slip",
+     "packs the snow as hard as stone around them with a cold spell",
      "Attack"
     ],
     [
      "Athletics",
-     "runs ahead and pours the water out, and the zombies slip on the ice",
+     "rolls big snowballs onto them and stamps everything down hard",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Ski room",
     "Tunnel in the snow"
    ],
-   "after": "The buckets stand empty on the sledge, with icicles on their rims."
+   "after": "The snow is packed hard around them right up to their noses, and only three cross pairs of eyes look out."
   },
   {
    "name": "Bulging wardrobe",
-   "concept": "A big painted wardrobe with bulging doors, and a dozen grey zombie arms grabbing out through the crack between them.",
+   "concept": "A big painted wardrobe bursting open, a dozen long grey zombie arms shooting out across the way, scratching and pinching everyone.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Angry roast goose",
-   "concept": "A burnt roast goose standing up on a small table, back from the dead, hissing and snapping at everyone's fingers.",
+   "concept": "A burnt roast goose, back from the dead, standing on a small table and snapping its long neck right across the way at everyone.",
    "kind": "animal",
    "skills": [
     [

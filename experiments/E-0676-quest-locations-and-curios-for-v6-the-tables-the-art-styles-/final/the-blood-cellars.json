@@ -203,7 +203,7 @@
   },
   {
    "name": "Vampires' butler",
-   "concept": "A stiff man in a black tailcoat with bite marks on his neck, sipping wine beside an open, empty barrel.",
+   "concept": "A stiff man in a black tailcoat with a cruel smile, pouring blood into crystal glasses for the vampires, beside an open, empty barrel.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Red cellar mushrooms",
-   "concept": "A heap of rotten wine crates overgrown with fat, shining mushrooms, red as blood.",
+   "concept": "A heap of rotten wine crates overgrown with fat mushrooms, which glow and sparkle like red jewels.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The jug and the plate are empty, and crumbs lie on the soft chair."
   },
   {
-   "name": "Pot of blood soup",
-   "concept": "A silver pot of blood-red soup on a small stove, with a stack of fine bowls ready for the vampires' dinner.",
-   "kind": "thing",
+   "name": "Drunk vampire guard",
+   "concept": "A vampire guard in armour lying drunk under the open tap of a wine barrel, hiccuping, his sword and helmet beside him.",
+   "kind": "person",
    "skills": [
     [
      "Cooking",
-     "stirs in a whole string of garlic, so that the vampires fall ill",
+     "mixes the strongest brandy into his wine",
      "Work"
     ],
     [
      "Alchemy",
-     "stirs in a sleeping powder, so that the vampires grow tired",
+     "mixes a sleeping powder into his wine",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Blood kitchen",
     "Great wine cellar"
    ],
-   "after": "The soup has turned green and bubbles, and thick green steam rises from it."
+   "after": "He lies snoring under the dripping tap, his helmet full of wine beside him."
   },
   {
    "name": "Swarm of rats",
-   "concept": "A heap of big black rats with red eyes, climbing over each other on a huge old cheese.",
+   "concept": "A stream of big black rats with red eyes, pouring out of a huge old cheese right across the path, leaping and biting.",
    "kind": "animal",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Alarm bell guard",
-   "concept": "A tired woman with a collar and bite marks on her neck, sitting beside an alarm bell with its rope in her hand.",
+   "concept": "A grim woman with the vampires' iron collar, pulling with both hands at the rope of a big alarm bell.",
    "kind": "person",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Cellar steps",
     "Bottle vault"
    ],
-   "after": "She sits there smiling with a finger on her lips, and the rope hangs loose."
+   "after": "She sits beside the silent bell, smiling with a finger on her lips, and the rope hangs loose."
   },
   {
    "name": "Coffin with teeth",
-   "concept": "A black coffin standing upright, its lid half open like a mouth full of long sharp teeth.",
+   "concept": "A black coffin standing upright, snapping its lid like a mouth full of long sharp teeth at everybody who passes.",
    "kind": "thing",
    "skills": [
     [

@@ -204,7 +204,7 @@
   },
   {
    "name": "Archer with long hair",
-   "concept": "An elf man in leaf-green leather on a stool, lovingly combing golden hair that reaches down to his feet.",
+   "concept": "An elf archer in leaf-green leather, combing his floor-long golden hair beside a target with a painted mercenary, which he has shot full of arrows.",
    "kind": "person",
    "skills": [
     [
@@ -329,17 +329,17 @@
   },
   {
    "name": "Barrel of elf arrows",
-   "concept": "An open barrel full of the wardens' arrows, with long white feathers on their ends.",
+   "concept": "An open barrel full of the wardens' white-feathered arrows, their points glowing bright green with poison.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "cuts off the feathers, so that the wardens' arrows will fly in circles",
+     "cuts off all the feathers and wipes the poison away",
      "Work"
     ],
     [
      "Alchemy",
-     "dissolves the glue, so that the feathers fall off and the arrows hit nothing",
+     "pours in a brew that eats the glue and the poison",
      "Work"
     ]
    ],
@@ -350,12 +350,12 @@
     "Bow maker's house",
     "Owl post room"
    ],
-   "after": "The barrel is still full of arrows, but their white feathers lie in a heap beside it.",
+   "after": "The barrel is full of bare, dull arrows without any glow, and their white feathers lie in a heap beside it.",
    "classic": "barrel of arrows"
   },
   {
    "name": "Tree of giant chestnuts",
-   "concept": "A small chestnut tree with spiky fruits as big as pumpkins, all about to fall.",
+   "concept": "A chestnut tree leaning over the path, spiky fruits as big as pumpkins crashing down from it right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Elf duellist",
-   "concept": "An elf woman in green silk bowing with a thin sword in her hand, for nobody passes her without a duel.",
+   "concept": "An elf woman in green silk on the path, slashing her thin, lightning-quick sword at whoever walks by.",
    "kind": "person",
    "skills": [
     [

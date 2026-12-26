@@ -128,8 +128,8 @@
  ],
  "curios": [
   {
-   "name": "Contract that writes itself",
-   "concept": "A long glowing contract on a writing desk, with a red pen that is writing down the squad's names all by itself.",
+   "name": "Devil in a contract",
+   "concept": "A glowing contract on a writing desk, a big red devil with a sword already climbing out of the paper, free down to his waist.",
    "kind": "thing",
    "skills": [
     [
@@ -150,12 +150,12 @@
     "Inn taproom",
     "Dusty inn yard"
    ],
-   "after": "The contract lies on the desk, torn in two halves and grey, with the broken pen beside it.",
+   "after": "The contract lies on the desk, torn in two halves and grey, and the devil is gone.",
    "classic": "demon's contract"
   },
   {
    "name": "Knight without trousers",
-   "concept": "A human knight in shining armour above and striped underpants below, sitting on a milestone and blushing deeply.",
+   "concept": "A human knight on a milestone, in shining armour above and striped underpants below, blushing and waving to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -256,18 +256,18 @@
    "after": "The cart stands straight on four wheels, and the box under it is gone."
   },
   {
-   "name": "Stone with a hoofprint",
-   "concept": "A grey boulder with the deep print of a devil's hoof in it, glowing orange like molten iron.",
+   "name": "Hoofprint full of crystals",
+   "concept": "A grey boulder with the deep print of a devil's hoof in it, full of glittering fire-red crystals.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "chisels out the glowing print in one piece",
+     "chisels the crystals out one by one",
      "Work"
     ],
     [
      "Smithing",
-     "scoops out the glowing metal with a long iron ladle",
+     "breaks the crystals out with a pair of strong pliers",
      "Work"
     ]
    ],
@@ -278,7 +278,7 @@
     "Bridge over a dry river",
     "Boarded-up chapel"
    ],
-   "after": "The boulder has a deep dark hole where the hoofprint was."
+   "after": "The boulder has only a deep dark empty hoofprint in it."
   },
   {
    "name": "Corn store on stilts",
@@ -357,18 +357,18 @@
    "after": "The jug is empty, and the quilts lie rumpled over the swing seat."
   },
   {
-   "name": "Sleeping rooster",
-   "concept": "A big red rooster asleep on a fence post; when it crows, all devils must believe that it is morning.",
-   "kind": "animal",
+   "name": "Devil caught by his tail",
+   "concept": "A devil guard in armour, his long tail caught under the wheel of a heavy broken cart, pulling in vain, his axe out of reach.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "wakes it gently and shows it a lamp like a rising sun",
-     "Talk"
+     "Roguery",
+     "sneaks up behind him and ropes him to the wheel",
+     "Walk"
     ],
     [
-     "Artistry",
-     "crows so beautifully that it wakes up and has to answer",
+     "Survival",
+     "throws a rope loop over him and ties him to the wheel",
      "Work"
     ]
    ],
@@ -379,11 +379,11 @@
     "Dusty inn yard",
     "Graveyard of hats"
    ],
-   "after": "It stands upright on the post and crows with a wide open beak."
+   "after": "He is roped to the cartwheel from his horns to his hooves and sulks, and his axe lies there in two pieces."
   },
   {
    "name": "Wild wind wheel",
-   "concept": "A rusty iron wind wheel on a low tower, its loose blades as sharp as axes, the first two already flying off.",
+   "concept": "A rusty iron wind wheel on a low tower, spinning wildly, its blades as sharp as axes flying off right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Rattlesnake in a boot",
-   "concept": "A rattlesnake rising out of an old boot, its mouth wide open and its tail rattling.",
+   "concept": "A big rattlesnake darting out of an old boot on the path, biting at the legs of everybody who passes.",
    "kind": "animal",
    "skills": [
     [

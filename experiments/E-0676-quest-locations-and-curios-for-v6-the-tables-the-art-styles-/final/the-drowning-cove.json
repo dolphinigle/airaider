@@ -280,7 +280,7 @@
   },
   {
    "name": "Statue with a pearl crown",
-   "concept": "A small stone god with the head of a fish, a crown of silver and pearls stuck to its head with sea shells.",
+   "concept": "A small stone god with the head of a fish, wearing a splendid silver crown full of big pearls, stuck on with sea shells.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "Only the bare sticks stand around the cold ashes."
   },
   {
-   "name": "Drying nets",
-   "concept": "A wooden frame with big fishing nets hanging over it to dry.",
-   "kind": "thing",
+   "name": "Crab on a chain",
+   "concept": "A giant blue crab, chained to a ship's anchor, furiously snipping a red cult robe to pieces with its huge claws.",
+   "kind": "animal",
    "skills": [
     [
-     "Tailoring",
-     "mends the holes, so that everyone has a net to throw over an enemy",
-     "Work"
+     "Ranged",
+     "shoots the rusty lock off its chain",
+     "Attack"
     ],
     [
-     "Ranged",
-     "ties weights to the nets and shows everyone how to throw them",
+     "Survival",
+     "knows that crabs hold still in the shade, covers its eyes and unhooks the chain",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Black boathouse",
     "Stilt huts"
    ],
-   "after": "The wooden frame is bare."
+   "after": "The crab stands free beside the anchor, both claws raised for a fight, a red rag still hanging from one of them."
   },
   {
    "name": "Foul water pump",
-   "concept": "A rusty hand pump over a stone trough full of bubbling black water, with stinking yellow fumes rising from it.",
+   "concept": "A rusty hand pump on a stone trough, spurting bubbling black water and stinking yellow fumes right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Sea drummer",
-   "concept": "A tattooed man kneeling at a big drum with both hands raised, ready to call something out of the sea.",
+   "concept": "A tattooed cultist at a big drum, both hands raised, a dark tentacle already rising out of a puddle of sea water beside him.",
    "kind": "person",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Drowned statues",
     "Split ship"
    ],
-   "after": "He sleeps with his head and arms on the drum."
+   "after": "He sleeps with his head and arms on the drum, and the tentacle is gone."
   },
   {
    "name": "Giant puffer fish",
-   "concept": "A puffer fish as big as a cow, stranded and blown up as round as a ball, with all its long spines standing out.",
+   "concept": "A stranded puffer fish as big as a cow, blowing itself up with a bang and stabbing its long spines at everybody who goes by.",
    "kind": "animal",
    "skills": [
     [

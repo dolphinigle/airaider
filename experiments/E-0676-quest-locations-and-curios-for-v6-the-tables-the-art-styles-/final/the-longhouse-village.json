@@ -327,18 +327,18 @@
    "after": "Only crumbs and a few golden drops of syrup are left on the stump."
   },
   {
-   "name": "Painted war plan",
-   "concept": "A deer hide stretched in a wooden frame, painted with little warriors, huts and arrows, the plan of the next battle.",
-   "kind": "thing",
+   "name": "Warrior in a hammock",
+   "concept": "A big warrior of the tribe snoring in a hammock between two painted posts, his war axe on his belly.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "reads the picture signs and takes the hide along",
+     "knows a knot that only gets tighter, and ties the hammock shut with it",
      "Work"
     ],
     [
      "Survival",
-     "knows the ground in the picture, and takes it along to find a safe way round",
+     "laces the hammock shut around him like a snare",
      "Work"
     ]
    ],
@@ -349,11 +349,11 @@
     "Council elm",
     "Street of longhouses"
    ],
-   "after": "The wooden frame is empty, with a few cut cords hanging from it."
+   "after": "The hammock is laced shut around him like a sausage, with only his angry face looking out."
   },
   {
    "name": "Masks blowing ash",
-   "concept": "Three grinning wooden masks on a post, blowing clouds of hot ash out of their round mouths.",
+   "concept": "Three grinning wooden masks on a post, blowing thick jets of hot ash and sparks out of their round mouths right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +378,7 @@
   },
   {
    "name": "Dancer on a drum",
-   "concept": "A woman dancing on a drum as wide as a table, every one of her steps calling the warriors home.",
+   "concept": "A woman in war paint stamping on a drum as wide as a table, both arms waving to call the warriors home.",
    "kind": "person",
    "skills": [
     [
@@ -404,17 +404,17 @@
   },
   {
    "name": "Moose in the washing",
-   "concept": "An angry moose with a torn washing line and three shirts tangled in its huge antlers.",
+   "concept": "An angry moose charging down the path with its head low, a torn washing line and three shirts tangled in its huge antlers.",
    "kind": "animal",
    "skills": [
     [
      "Tailoring",
-     "undoes the tangled line knot by knot",
+     "catches the loose end of the line and pulls the whole tangle open",
      "Work"
     ],
     [
      "Animal Handling",
-     "holds its head still and lifts the washing off",
+     "calms it, holds its head still and lifts the washing off",
      "Work"
     ]
    ],

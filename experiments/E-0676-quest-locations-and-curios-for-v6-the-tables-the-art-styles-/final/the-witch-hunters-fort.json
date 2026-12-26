@@ -230,7 +230,7 @@
   },
   {
    "name": "Bundle of flying brooms",
-   "concept": "A bundle of witches' brooms floating in the air, held down by a chain on a heavy iron weight.",
+   "concept": "A bundle of witches' brooms floating on a chain above an iron weight, their magic wood glowing violet and full of golden sparks.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Magic lamp in chains",
-   "concept": "A little golden oil lamp on an iron stand, wrapped in far too many chains, with blue smoke curling from its spout.",
+   "concept": "A golden magic lamp set with big rubies, wrapped in chains on an iron stand, blue smoke curling from its spout.",
    "kind": "thing",
    "skills": [
     [
@@ -305,7 +305,7 @@
   },
   {
    "name": "Chained unicorn",
-   "concept": "A white unicorn with a golden mane, chained to an iron post and hanging its head.",
+   "concept": "A gentle white unicorn on a chain, warm golden light streaming from its horn onto a bed of soft straw and blankets before it.",
    "kind": "animal",
    "skills": [
     [
@@ -326,21 +326,21 @@
     "Cage hall",
     "Prison wagon shed"
    ],
-   "after": "It stands beside the post without a chain, its head high and its horn shining."
+   "after": "It stands without a chain, its head high and its horn shining, the blankets before it rumpled."
   },
   {
-   "name": "Rack of silver weapons",
-   "concept": "A rack of shining silver swords, axes and spears, freshly made and still without grips.",
+   "name": "Melting silver weapons",
+   "concept": "A big melting pot over a roaring fire, the witch hunters' silver swords and axes sticking out of it, already soft and dripping.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "picks the best blade for everyone and shows how to swing it",
+     "Smithing",
+     "pumps the bellows until every blade has melted",
      "Work"
     ],
     [
      "Crafting",
-     "winds leather around the grips and gives everyone a weapon",
+     "piles up the coals until every blade has melted",
      "Work"
     ]
    ],
@@ -352,12 +352,12 @@
     "Practice yard",
     "Trap store"
    ],
-   "after": "The rack is empty.",
+   "after": "The fire is out, and the pot holds only one smooth, shiny lump of silver.",
    "classic": "silver weapons"
   },
   {
    "name": "Dancing fiddle",
-   "concept": "A red fiddle playing by itself on an iron stand, a ring of worn-out shoes around it, for everyone must dance to it.",
+   "concept": "A red fiddle playing wildly by itself on an iron stand, a crowd of empty iron boots dancing and kicking right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +378,7 @@
     "Witch map room",
     "Great chimney"
    ],
-   "after": "The fiddle hangs silent on its stand, with all its strings broken."
+   "after": "The fiddle hangs silent on its stand with all its strings broken, and the empty boots lie around it."
   },
   {
    "name": "Messenger pigeons",
@@ -407,7 +407,7 @@
   },
   {
    "name": "Huge guard dog",
-   "concept": "A guard dog as big as a pony, with a spiked iron collar and bared teeth, straining at its short chain on a post.",
+   "concept": "A guard dog as big as a pony in a spiked iron collar, a torn boot in its teeth, slashing its claws across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -428,7 +428,7 @@
     "Dark brick front",
     "Trap store"
    ],
-   "after": "It lies at the post with its chin on its paws and its eyes closed.",
+   "after": "It lies on the ground with its chin on its paws and its eyes closed, the torn boot beside it.",
    "classic": "guard dog"
   },
   {

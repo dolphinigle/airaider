@@ -83,7 +83,7 @@ curios:
   rooms: [Deep clay pit, Pond of melted men]
   after: The clay golem stands there a little crooked, with nothing under its foot but a square dent.
 - name: Scout in the clay
-  concept: A woman in a scout's green cloak with a spyglass, stuck up to her knees in a heap of wet clay, her arms folded.
+  concept: A woman in a scout's green cloak, stuck up to her knees in a heap of wet clay and stretching both arms out for help.
   kind: person
   skills:
   - [Mining, digs her out with a spade, Work]
@@ -92,27 +92,27 @@ curios:
   rooms: [Deep clay pit, Pond of melted men]
   after: She stands barefoot beside the heap of clay and laughs, her boots still stuck in it.
   classic: scout up to the knees in mud
-- name: Vain golem sculptor
-  concept: A handsome elf man in a clay-spotted shirt, both hands in a lump of clay, making a clay man with his own face.
+- name: Golem soldier sculptor
+  concept: A wickedly grinning elf man, both hands in the clay, shaping a golem soldier with spiked fists and a cruel face.
   kind: person
   skills:
   - [Magic, bakes the clay around his hands hard with one quick spell, Attack]
   - [Alchemy, throws a powder on the clay that turns it to stone at once, Work]
   holds: [captive]
   rooms: [Golem workshop, Glaze painting shed]
-  after: He stands beside the clay man and pouts, a rope around his arms and both hands stuck in one hard lump of clay.
+  after: He stands beside the golem soldier and pouts, a rope around his arms and both hands stuck in one hard lump of clay.
 - name: Golem with glowing core
-  concept: A broken clay golem sitting on the ground, one arm lying beside it, a ball of blue light glowing in the hole in its chest.
+  concept: A broken clay golem sitting lifeless on the ground, a big blue crystal glittering and glowing in the open hole in its chest.
   kind: thing
   skills:
-  - [Spirit, calms the light until it can be touched, Attack]
-  - [Smithing, lifts the hot core out with long tongs, Work]
+  - [Spirit, calms the glowing crystal until it can be touched, Attack]
+  - [Smithing, lifts the hot crystal out with long tongs, Work]
   holds: [material]
   rooms: [Snake-shaped kiln, Great wheel crane]
   after: The golem sits there with a dark, empty hole in its chest.
   classic: broken golem's core
-- name: Leaning tower of bowls
-  concept: A tower of shiny blue bowls on a wooden pallet, higher than a person and leaning a little.
+- name: Pallet of blue bowls
+  concept: A wooden pallet full of shiny new blue bowls, plates and jugs, neatly stacked and corded up for sale.
   kind: thing
   skills:
   - [Tailoring, wraps every bowl in soft cloth and ties them into bundles, Work]
@@ -139,18 +139,18 @@ curios:
   holds: [heals the squad]
   rooms: [Edge of grey pits, "Clay diggers' huts"]
   after: Only broken clay shells and a few bones lie on the cold ashes.
-- name: Rack of clay tools
-  concept: A wooden rack full of big mallets, scrapers and cutting wires for working clay.
+- name: Half-built golem guard
+  concept: A half-built clay golem guard with a big axe, still soft and without legs, sitting on a potter's table between mallets and cutting wires.
   kind: thing
   skills:
-  - [Mining, "knows how to cut clay, and shows everyone which tool to use", Work]
-  - [Smithing, "sharpens the scrapers and wires, so that they go through clay golems like butter", Work]
+  - [Mining, "cuts it up with the wires, like a block of wet clay", Work]
+  - [Smithing, beats it flat with the biggest mallet, Work]
   holds: [next fight easier]
   rooms: [Golem workshop, Great wheel crane]
-  after: The rack is empty except for one bent scraper.
+  after: Only a heap of flat grey lumps of clay lies between the tools on the table.
   classic: tools
 - name: "Wild potter's wheel"
-  concept: A big potter's wheel with a leather belt, spinning far too fast and throwing lumps of wet clay in all directions.
+  concept: A big potter's wheel with a leather belt, spinning far too fast and hurling lumps of clay as big as heads right across the way.
   kind: thing
   skills:
   - [Ranged, shoots through the leather belt, Attack]
@@ -159,16 +159,16 @@ curios:
   rooms: [Golem workshop, Glaze painting shed]
   after: The wheel stands still, and its cut belt lies on the ground.
 - name: Wax man on ladder
-  concept: A knee-high man of wax on top of a small ladder, stretching to press a glowing rune stamp on a clay man's forehead.
+  concept: A knee-high wax man on a small ladder, pressing a glowing rune stamp on a clay warrior's forehead, the warrior's eyes already lighting up.
   kind: person
   skills:
   - [Intimidation, roars so loudly that he drops the stamp and falls down with the ladder, Angry]
   - [Melee, kicks the ladder away from under him, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Snake-shaped kiln, Great wheel crane]
-  after: He sits beside the fallen ladder and rubs his bent head, the stamp in pieces and the clay man's forehead smooth.
+  after: He sits beside the fallen ladder and rubs his bent head, the stamp in pieces and the clay warrior's eyes dark.
 - name: Clay guard dog
-  concept: A big guard dog of soft wet clay with glowing eyes, snapping with a mouth full of long clay teeth.
+  concept: A big guard dog of soft wet clay with glowing eyes, biting with a mouth full of long clay teeth at everybody who passes.
   kind: animal
   skills:
   - [Artistry, quickly models it a friendly face without teeth, Work]

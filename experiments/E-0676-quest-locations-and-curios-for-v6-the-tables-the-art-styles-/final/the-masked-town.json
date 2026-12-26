@@ -330,19 +330,19 @@
    "after": "The pan holds only empty shells, and the fire is out."
   },
   {
-   "name": "Straw man",
-   "concept": "A straw man without a mask, tied to a post and waiting for the bonfire.",
-   "kind": "thing",
+   "name": "Guards with locked horns",
+   "concept": "Two cult guards in huge horned masks, their horns locked together like two stags', pushing in vain, their spears lying on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Melee",
-     "shows everyone on it where a blow hurts the most",
+     "hits both masks so hard that the horns jam for good, and breaks the spears",
      "Attack"
     ],
     [
      "Ranged",
-     "lets everyone practise on it until every shot hits",
-     "Attack"
+     "throws a rope around all four horns and pulls it tight",
+     "Work"
     ]
    ],
    "holds": [
@@ -352,11 +352,11 @@
     "Yard of broken masks",
     "Graveyard of masks"
    ],
-   "after": "It hangs from its post in rags, with its straw all over the ground."
+   "after": "The two sit on the ground nose to nose, their masks jammed together for good, the spears broken beside them."
   },
   {
    "name": "Fire breather",
-   "concept": "A bare-chested man in a red half-mask with round, full cheeks, a burning torch in one hand and a bottle in the other.",
+   "concept": "A bare-chested man in a red half-mask, a torch in one hand, blowing a stream of fire right across the way.",
    "kind": "person",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Cursed mask",
-   "concept": "A red wooden mask with real teeth on a stand, snapping at every face that comes near.",
+   "concept": "A red wooden mask with real teeth, shooting forward from its stand on a neck of smoke and biting at everybody who goes by.",
    "kind": "thing",
    "skills": [
     [

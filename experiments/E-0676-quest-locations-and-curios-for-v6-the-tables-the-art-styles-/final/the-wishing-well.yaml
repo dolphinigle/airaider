@@ -75,7 +75,7 @@ curios:
   after: The pot stands still and empty, and the rainbow is gone.
   classic: pot of gold
 - name: Box under the crutches
-  concept: A heap of old wooden crutches as high as a person, with a small locked box deep inside it.
+  concept: A heap of old wooden crutches as high as a person, a small locked treasure box shining out from the middle of it.
   kind: thing
   skills:
   - [Athletics, pushes the crutches apart with both arms and pulls the box out, Work]
@@ -93,7 +93,7 @@ curios:
   rooms: [Rim of the giant well, First stairs down]
   after: She stands there with both fists in the air and the bag on her back.
 - name: Lazy wish fairy
-  concept: A fairy woman with pink wings in a soft armchair, filing her nails, with hundreds of unopened wish letters around her feet.
+  concept: A fairy woman with pink wings in a soft armchair, laughing and tearing up wish letters, hundreds of unopened ones around her feet.
   kind: person
   skills:
   - [Intimidation, roars at her until she holds out her hands for the rope, Angry]
@@ -121,7 +121,7 @@ curios:
   rooms: [Ledge of crutches, Cave of foolish wishes]
   after: The three baskets are empty, and their ribbons hang loose.
 - name: Frog with a golden ball
-  concept: A fat green frog as big as a pig, hugging a big golden ball and looking around jealously.
+  concept: A fat, sleepy green frog as big as a pig, hugging a huge, shining ball of pure gold.
   kind: animal
   skills:
   - [Lore, "knows the old fairy tale, and gives it a kiss for the ball", Talk]
@@ -139,17 +139,17 @@ curios:
   rooms: [Fern ledge, Cave of foolish wishes]
   after: The little well is dark and dry, with only the ribbons moving on its roof.
   classic: wishing well
-- name: Letter box for wishes
-  concept: A red letter box on a post for wishes to the fairy of the well, with paper and a pencil on a string.
+- name: Wishing star
+  concept: A golden star on a stone, its light streaming onto an old sword stuck beside it, whose blade already blazes like the sun.
   kind: thing
   skills:
-  - [Lore, "knows the old words that no wish fairy can refuse, and writes them down", Work]
-  - [Artistry, draws such a lovely picture of an easy fight that the fairy grants it, Work]
+  - [Lore, "says the right wish, and the star makes everyone's weapons blaze", Work]
+  - [Artistry, "sings to the star, and it makes everyone's weapons blaze", Work]
   holds: [next fight easier]
   rooms: [Wall of wish letters, Ledge of crutches]
-  after: Soft golden light shines out of the slot of the letter box.
+  after: The star is only a grey stone, and the old sword beside it is dull and rusty.
 - name: Coin-spitting fountain
-  concept: A fountain in the shape of a fat stone fish that spits out coins instead of water, as hard as sling stones.
+  concept: A fountain in the shape of a fat stone fish, shooting a stream of coins as hard as sling stones right across the way.
   kind: thing
   skills:
   - [Ranged, shoots a big cork right into its mouth, Attack]
@@ -159,16 +159,16 @@ curios:
   after: A big cork sits in the mouth of the stone fish, and not one coin comes out.
   classic: coin fountain
 - name: Singer with a giant voice
-  concept: A thin man in a velvet coat, singing at the top of the giant voice that he wished for, so that the whole well trembles.
+  concept: A thin man in a velvet coat, singing with a giant voice, two sleeping fairy guards beside him already blinking and reaching for their swords.
   kind: person
   skills:
   - [Doctor, "looks down his throat, wraps it in a scarf and orders silence", Work]
   - [Negotiation, "begs him to save such a voice for a king, and gives him a scarf", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Dark lower stairs, First stairs down, Fern ledge]
-  after: He smiles with a thick scarf around his neck and a finger on his lips.
+  after: He smiles with a thick scarf around his neck and a finger on his lips, and the two guards beside him sleep on.
 - name: Woman throwing coins
-  concept: A stout woman with a sack of heavy coins, throwing them over her shoulder with all her strength and never looking behind her.
+  concept: A stout woman with a sack of heavy coins, hurling them over her shoulder at everybody on the path without ever looking.
   kind: person
   skills:
   - [Negotiation, tells her that one coin is enough for one wish, Talk]

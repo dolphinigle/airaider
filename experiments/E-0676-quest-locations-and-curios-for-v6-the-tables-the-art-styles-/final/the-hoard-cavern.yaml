@@ -66,7 +66,7 @@ rooms:
   classic: dragon's hoard
 curios:
 - name: Kobold coin counter
-  concept: A kobold with round glasses at a little table, stacking gold coins and writing in a thick book.
+  concept: A little table piled up with high towers of gold coins, a tiny kobold with round glasses writing in a thick book behind them.
   kind: person
   skills:
   - [Lore, "shows him a mistake in his book, and takes the coins while he looks for it", Talk]
@@ -103,7 +103,7 @@ curios:
   after: He kneels there barefoot and sour, a thick golden chain wound around his chest and wrists, the crowns still on his head.
   classic: thief in the act
 - name: Dragon's handkerchief
-  concept: The dragon's handkerchief, as big as a sail, drying on a wooden frame and smoking a little, for its red cloth cannot burn.
+  concept: A dragon's silk handkerchief as big as a sail on a wooden frame, fiery red and glittering all over with gold dust.
   kind: thing
   skills:
   - [Tailoring, takes it down and folds it into a neat parcel, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Dragon's bath", Kobold sorting cave]
   after: The bottles lie flat and cold on the rumpled velvet of the throne.
-- name: Dragon's dinner bowl
-  concept: A golden bowl as big as a bathtub, piled high with raw steaks for the dragon.
-  kind: thing
+- name: Drake in the dinner bowl
+  concept: A fat drake guard fast asleep on its back in a golden bowl as big as a bathtub, its belly round, gnawed bones all around.
+  kind: animal
   skills:
-  - [Cooking, "covers the meat with peppercorns, to give the dragon a bellyache", Work]
-  - [Nature, "covers the meat with poppy seeds, to make the dragon sleepy", Work]
+  - [Cooking, pours poppy syrup into its mouth and ties its snout shut with a napkin, Work]
+  - [Nature, winds sleepy poppies around its horns and ties its snout shut with a napkin, Work]
   holds: [next fight easier]
   rooms: [Scorched cave mouth, "Dragon's bath"]
-  after: The steaks are covered with a thick layer of little black seeds.
+  after: It snores in the golden bowl with poppy red cheeks, its snout tied shut with a big white napkin.
 - name: Dancing swords
-  concept: Five enchanted swords whirling around in a ring on their points, like dancers.
+  concept: Five enchanted swords in a row right across the way, whirling on their points and slashing at everything around them.
   kind: thing
   skills:
   - [Melee, knocks them down one after the other, Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Stolen paintings cave, Hall of statues]
   after: She smiles with her eyes and her mouth closed, and her strings are still.
 - name: Chest that bites
-  concept: A treasure chest with its lid wide open, long sharp teeth along its edge and a thick red tongue hanging out.
+  concept: A treasure chest with long sharp teeth and a thick red tongue, hopping about on the path and biting everybody who passes.
   kind: animal
   skills:
   - [Roguery, throws in a coin and buckles it shut when it snaps, Work]

@@ -120,7 +120,7 @@ curios:
   rooms: [Stairs under cherry trees, Lane of wishes]
   after: The tall stand is empty except for one torn fan.
 - name: Caged songbird
-  concept: A small blue bird in a golden cage on a wooden stand, singing sadly.
+  concept: A shining golden cage set with big rubies on a wooden stand, a small blue bird singing in it.
   kind: animal
   skills:
   - [Animal Handling, coaxes the bird out onto a finger and takes the cage, Work]
@@ -129,46 +129,46 @@ curios:
   rooms: [Temple veranda, Golden screen room]
   after: The bird sits on the bare stand and sings happily, and the golden cage is gone.
   classic: caged songbird
-- name: Kind goddess shrine
-  concept: A small stone shrine with a smiling goddess in it, warm pink light and petals floating around her.
+- name: Healing shrine bath
+  concept: A small stone shrine with a steaming bath of glowing pink water before it, petals floating on it and soft towels on its edge.
   kind: thing
   skills:
-  - [Spirit, "says a prayer, and the pink light closes everyone's wounds", "Work, then all Rest"]
-  - [Nature, "lays a fresh cherry branch before her, and she thanks everyone with new strength", "Work, then all Rest"]
+  - [Spirit, "says a prayer, and the pink water closes everyone's wounds", "Work, then all Rest"]
+  - [Nature, "strews healing herbs into the water, and everyone bathes", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blossom meadow, Weeping cherry graves]
-  after: The goddess still smiles, but the light is gone, and the petals lie at her feet.
+  after: The bath is empty and dull, and wet towels lie over its edge.
   classic: shrine that heals
-- name: Barrel of fortune sticks
-  concept: A wooden tube as big as a barrel, full of long bamboo fortune sticks, a few red ones for good luck among the black.
+- name: Goddess with bright swords
+  concept: A smiling golden goddess statue with many arms, offering a sword of shining white light in every hand, handle first.
   kind: thing
   skills:
-  - [Spirit, says a short prayer and draws a red stick for everyone, Work]
-  - [Magic, draws a red stick for everyone with a small lucky spell, Attack]
+  - [Spirit, "says a prayer, and she gives everyone a sword of light", Work]
+  - [Magic, "draws the light out of the swords into everyone's own weapons", Attack]
   holds: [next fight easier]
-  rooms: [Incense coil hall, Lane of wishes, Bird cage walk]
-  after: Only black sticks are left in the tube.
-- name: Cherry tree on crutches
-  concept: An old, crooked cherry tree leaning on wooden crutches, one of them broken, so that its heavy branches are about to come down.
+  rooms: [Golden screen room, Lane of wishes, Bird cage walk]
+  after: The golden goddess holds out many empty hands, and the light is gone.
+- name: Wounded cherry tree
+  concept: An old cherry tree with an axe stuck in its trunk, hurling pink petals as sharp as razors right across the path.
   kind: thing
   skills:
-  - [Crafting, lifts the branch and mends the broken crutch, Work]
-  - [Doctor, splints the broken crutch like a broken leg, Work]
+  - [Crafting, works the axe out and ties the split trunk together with cloth, Work]
+  - [Doctor, pulls the axe out and bandages the trunk, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Blossom meadow, Red bridge pond]
-  after: The tree leans safely on its crutches, one of them splinted with boards and rope.
+  after: The tree stands calm with a bandage around its trunk, the axe on the ground and the petals in a soft pink heap.
 - name: Sleeping incense
-  concept: A bronze bowl of thick incense sticks, their sweet blue smoke so heavy that a fat temple cat snores at its foot.
-  kind: thing
+  concept: A masked palace guard kneeling at a bowl of incense, fanning thick blue sleeping smoke straight at the squad, a cat already snoring beside him.
+  kind: person
   skills:
   - [Alchemy, throws in a powder that turns the smoke into nothing, Work]
   - [Survival, smothers the sticks with wet sand, Work]
   holds: ["danger: next fight harder"]
   rooms: [Incense coil hall, Golden screen room, Temple veranda]
-  after: The sticks are out, the air is clear, and the cat is awake and stretches.
+  after: The sticks are out and the air is clear, the guard stares into his bowl, and the cat is awake and stretches.
   classic: sleeping incense
 - name: Pushy temple deer
-  concept: A temple stag with a red neckerchief, pushing its sharp antlers at everybody who has not brought any rice crackers.
+  concept: A temple stag with a red neckerchief standing on the path beside an empty cracker bowl, ramming its sharp antlers into everybody who passes.
   kind: animal
   skills:
   - [Cooking, bakes it a pile of rice crackers on a hot stone, Work]

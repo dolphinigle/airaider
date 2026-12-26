@@ -92,11 +92,11 @@ curios:
   rooms: ["Rune carvers' camp", Wall of carved firs]
   after: He stands on the stone laughing, both boots free and dripping, his chisel raised high.
 - name: Rune-caller at a stump
-  concept: A man with blue runes painted on his bare arms, kneeling at a tree stump and cutting glowing signs into it with a knife.
+  concept: A rune-caller with blue painted arms and an evil grin, kneeling at a tree stump and nailing a straw doll of a mercenary to it.
   kind: person
   skills:
   - [Nature, makes the roots of the stump grow around his wrists and ankles, Attack]
-  - [Magic, "turns the power of his own rune against him, and the roots grab him", Attack]
+  - [Magic, "turns his own curse against him, and the roots grab him", Attack]
   holds: [captive]
   rooms: [Fallen giant fir, Rune waterfall]
   after: He kneels at the stump with a sour face, its roots wound tightly around his wrists and ankles.
@@ -136,18 +136,18 @@ curios:
   holds: [heals the squad]
   rooms: [Road between rune boulders, Black forest lake]
   after: The boulder is grey and dark, and the furs around it are pressed flat.
-- name: Faded rune stone
-  concept: A grey standing stone, taller than a person, with a long winding band of runes that have lost their colour.
+- name: Shining rune stone
+  concept: A tall standing stone with a sword and a winding band of runes carved into it, warm golden light streaming from every rune.
   kind: thing
   skills:
-  - [Lore, "reads the battle blessing on it aloud, and the runes wake", Work]
-  - [Artistry, "fills the runes with fresh red paint, and they wake", Work]
+  - [Lore, "reads the battle blessing on it aloud, and its light goes over into everyone's arms", Work]
+  - [Artistry, "copies its runes onto everyone's shields, and the light follows them", Work]
   holds: [next fight easier]
   rooms: [Rune waterfall, Wall of carved firs]
-  after: Every rune on the stone shines bright red.
+  after: The stone stands there grey and plain, and all its runes are dark.
   classic: rune stone
 - name: Exploding rune
-  concept: A dry tree stump with one big red rune on it, burning, crackling and throwing sparks, about to blow up.
+  concept: A dry tree stump with one big red rune on it, exploding again and again and throwing fire and burning wood across the whole path.
   kind: thing
   skills:
   - [Melee, hacks the rune off the wood with one quick blow, Attack]
@@ -167,7 +167,7 @@ curios:
   after: Its bark face smiles with closed eyes, and its mouth is shut.
   classic: talking tree
 - name: Snarling wolverine
-  concept: A shaggy brown wolverine crouching over an old bone, snarling with all its teeth and long claws.
+  concept: A shaggy brown wolverine on the path, leaping over its old bone at everybody who comes along, claws and teeth first.
   kind: animal
   skills:
   - [Intimidation, snarls back twice as loudly, Angry]

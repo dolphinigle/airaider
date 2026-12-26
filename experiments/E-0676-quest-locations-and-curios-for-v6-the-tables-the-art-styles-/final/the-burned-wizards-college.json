@@ -255,18 +255,18 @@
    "after": "The cracked stove is bare except for a few rainbow-coloured drops."
   },
   {
-   "name": "Cabinet of magic ink",
-   "concept": "An open cabinet on four thin legs, full of ink bottles in every colour, some of them glowing.",
+   "name": "Cabinet of star robes",
+   "concept": "An open cabinet full of wizards' silk robes in blue, red and purple, sewn all over with golden stars.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "picks the colours that every painter dreams of",
+     "paints new stars over the scorch marks and packs them all",
      "Work"
     ],
     [
      "Alchemy",
-     "seals the bottles with wax, so that the magic does not dry out",
+     "takes the smell of smoke out with a powder and packs them all",
      "Work"
     ]
    ],
@@ -277,16 +277,16 @@
     "Headmaster's room",
     "Burnt lecture hall"
    ],
-   "after": "The cabinet is empty, with coloured rings on its shelves."
+   "after": "The cabinet is empty except for one burnt sleeve."
   },
   {
    "name": "Wild magic wand",
-   "concept": "A magic wand dancing on its tip on a stone pillar, shooting coloured sparks in all directions.",
+   "concept": "A golden magic wand with a big glowing jewel on its end, dancing on its tip on a stone pillar.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "jumps through the sparks and catches it",
+     "leaps up and catches it",
      "Work"
     ],
     [
@@ -302,7 +302,7 @@
     "Weather classroom",
     "Room of four elements"
    ],
-   "after": "The stone pillar is bare, with a few black scorch marks on its top.",
+   "after": "The stone pillar is bare, with a few last golden stars on its top.",
    "classic": "magic wand"
   },
   {
@@ -332,7 +332,7 @@
   },
   {
    "name": "Cage of angry books",
-   "concept": "An iron cage full of angry books with paper teeth, flapping their covers like wings.",
+   "concept": "An iron cage full of angry books with paper teeth, tearing an inquisitor's tall hat and white coat to shreds.",
    "kind": "animal",
    "skills": [
     [
@@ -353,11 +353,11 @@
     "Floating candle hall",
     "Weather classroom"
    ],
-   "after": "The cage stands open and empty, with a few loose pages on its floor."
+   "after": "The cage stands open and empty, with only a few white shreds of the coat on its floor."
   },
   {
    "name": "Duelling dummy",
-   "concept": "A wooden practice wizard on a post, spinning around with a wand in its hand that throws fire in all directions.",
+   "concept": "A wooden practice wizard on a post, spinning around, the wand in its hand shooting balls of fire right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Angry fire spirit",
-   "concept": "A living flame as high as a person, with glowing eyes and raised fists, in a wide iron bowl.",
+   "concept": "A living flame with glowing eyes in a wide iron bowl, striking out with its long burning fists right across the path.",
    "kind": "person",
    "skills": [
     [

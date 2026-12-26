@@ -153,17 +153,17 @@
   },
   {
    "name": "Box under a hammer",
-   "concept": "A small iron box on an anvil, under a huge raised hammer in a wooden frame that could fall at any moment.",
+   "concept": "A small locked box on a big anvil, a heavy iron hammer lying on top of it like a paperweight.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "pulls the box out with a long hook, and the hammer crashes down",
+     "jerks the box out so fast that the hammer only drops on the anvil",
      "Work"
     ],
     [
      "Athletics",
-     "snatches the box away faster than the hammer can fall",
+     "lifts the hammer with one arm and takes the box",
      "Work"
     ]
    ],
@@ -174,21 +174,21 @@
     "Hall of giant moulds",
     "Ledge of iron pots"
    ],
-   "after": "The big hammer has come down and rests on the bare anvil."
+   "after": "The heavy hammer lies on the bare anvil."
   },
   {
    "name": "Tired stoker",
-   "concept": "A strong orc woman with soot on her face, sitting on a heap of coal with her shovel and fanning herself with a cap.",
+   "concept": "An exhausted orc woman with soot on her face, sitting on a heap of coal and holding out her empty water cup to the squad.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "offers her better pay for work in the fresh air",
+     "fills her cup and offers her better pay for work in the fresh air",
      "Talk"
     ],
     [
      "Nature",
-     "calls a fresh mountain wind down to her, and she wants to get out of here",
+     "fills her cup with clear spring water, and she wants to get out of here",
      "Work"
     ]
    ],
@@ -199,7 +199,7 @@
     "Black coal cave",
     "Boiler room"
    ],
-   "after": "She stands on the heap of coal with the shovel over her shoulder and a wide white grin."
+   "after": "She stands on the heap of coal with a shovel over her shoulder and a wide white grin."
   },
   {
    "name": "Rune smith",
@@ -228,8 +228,8 @@
    "classic": "ball and chain"
   },
   {
-   "name": "Sheep with steel wool",
-   "concept": "A fat sheep with a thick curly fleece of shining steel wool, chewing on a big iron nail.",
+   "name": "Sheep with silver wool",
+   "concept": "A fat sheep with a thick curly fleece of pure shining silver, chewing on a big iron nail.",
    "kind": "animal",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The jugs lie empty in the tub, and the ice has melted."
   },
   {
-   "name": "Golem repair forge",
-   "concept": "A small brick forge with a crooked chimney, glowing coals and an anvil, for mending damaged golems.",
+   "name": "Golem without arms",
+   "concept": "A small forge with an anvil, an iron golem guard sitting asleep beside it without arms, both his arms lying on the anvil.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "hardens everyone's weapons, so that they bite into iron",
+     "hammers both arms as flat as pancakes",
      "Work"
     ],
     [
      "Alchemy",
-     "dips everyone's blades in a sharp acid that eats iron",
+     "softens both arms with acid, until they are as flat as pancakes",
      "Work"
     ]
    ],
@@ -351,12 +351,12 @@
     "Great hammer hall",
     "Foundry workers' corner"
    ],
-   "after": "The forge is dark and cold, with one last curl of smoke over its chimney.",
+   "after": "The two iron arms lie on the anvil as flat as pancakes, and the golem guard stares at them sadly.",
    "classic": "field forge with an anvil"
   },
   {
    "name": "Cracking stone mould",
-   "concept": "A closed stone mould in iron bands, white-hot light shining through its cracks, about to burst.",
+   "concept": "A closed stone mould in iron bands, cracked open, a jet of white-hot iron shooting out of the crack right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Loose iron arm",
-   "concept": "A golem's iron arm without a golem, standing on its elbow and grabbing at everything that comes near.",
+   "concept": "A golem's huge iron arm without a golem, standing on its elbow in the middle of the way and punching everybody who passes.",
    "kind": "thing",
    "skills": [
     [

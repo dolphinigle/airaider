@@ -229,7 +229,7 @@
   },
   {
    "name": "Small fallen star",
-   "concept": "A glowing purple rock with five points, as high as a person's chest, sunk into a ring of burnt earth.",
+   "concept": "A five-pointed star of glowing purple crystal, as high as a person's chest, glittering like a jewel in a ring of burnt earth.",
    "kind": "thing",
    "skills": [
     [
@@ -256,7 +256,7 @@
   },
   {
    "name": "Souvenir stall",
-   "concept": "A small stall with a purple awning, full of tin stars, eye necklaces and purple candles for the pilgrims.",
+   "concept": "A small stall with a purple awning, heaped with shining tin stars, necklaces, coloured lamps and purple candles for the pilgrims.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "Only a few crumbs are left on the copper table, and the jug is empty."
   },
   {
-   "name": "Block of candle wax",
-   "concept": "A big yellow block of candle wax on a low wooden table, with a knife stuck in it.",
+   "name": "White stone saint",
+   "concept": "A white stone saint in the burnt sand, a broken-off hand at her feet, clean golden light streaming from the other hand.",
    "kind": "thing",
    "skills": [
     [
-     "Doctor",
-     "makes earplugs for everyone, so that no monster can whisper to them",
+     "Crafting",
+     "sets the broken hand back on, and her blessing pours over everyone",
      "Work"
     ],
     [
-     "Crafting",
-     "rolls the wax and some wool into earplugs against the monsters' whispers",
+     "Doctor",
+     "splints the stone hand as carefully as a living one, and she blesses everyone for it",
      "Work"
     ]
    ],
@@ -349,14 +349,14 @@
     "next fight easier"
    ],
    "rooms": [
-    "Cult's dining tent",
+    "Scorched desert road",
     "Melted village"
    ],
-   "after": "Only the knife and a few yellow crumbs are left on the table."
+   "after": "The stone saint has both hands again, and golden light shines all around her."
   },
   {
    "name": "Dark crystal",
-   "concept": "A cluster of black crystals, taller than a person, with burning purple rays flickering out of its points.",
+   "concept": "A cluster of black crystals, taller than a person, burning purple rays sweeping out of its points right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Woman mixing monster feed",
-   "concept": "A strong woman in a purple robe, stirring glowing star dust into a trough of feed that makes the monsters twice as strong.",
+   "concept": "A strong woman in a purple robe at a trough of glowing feed, from which a tentacled monster eats and swells to double its size.",
    "kind": "person",
    "skills": [
     [
@@ -404,11 +404,11 @@
     "Cult's dining tent",
     "Diggers' scaffold"
    ],
-   "after": "She sits on the upturned trough with her arms folded, the feed spilled and dull."
+   "after": "She sits on the upturned trough with her arms folded, the feed spilled and dull, and the monster beside her is as small as a cat."
   },
   {
    "name": "Eight-legged camel",
-   "concept": "A purple camel with eight legs and a mouth full of long, sharp teeth, snapping at everyone who comes near.",
+   "concept": "A purple camel with eight legs on the path, shooting out its long neck and biting at everybody who passes with long, sharp teeth.",
    "kind": "animal",
    "skills": [
     [

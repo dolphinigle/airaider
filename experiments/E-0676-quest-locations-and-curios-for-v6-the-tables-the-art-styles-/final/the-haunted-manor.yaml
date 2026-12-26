@@ -85,7 +85,7 @@ curios:
   rooms: [Portrait gallery, Dusty attic]
   after: All the umbrellas are shut and quiet, and the box is gone.
 - name: Watchman under a sheet
-  concept: A big wolfkin man in a watchman's coat, sitting with a white bed sheet over his head and clutching a lantern.
+  concept: A big wolfkin man in a watchman's coat, trembling under a white bed sheet, his frightened face peeping out at the squad.
   kind: person
   skills:
   - [Leadership, "tells him that brave people are afraid too, and go on all the same", Talk]
@@ -103,7 +103,7 @@ curios:
   rooms: [Old music room, Portrait gallery]
   after: She kneels at the table with an offended face, her arms and wrists wound up tightly in her own long pearl necklace.
 - name: Ghost orchid
-  concept: A see-through orchid as tall as a person in a cracked stone pot, its white flowers glowing softly.
+  concept: An orchid as tall as a person in a cracked stone pot, its see-through flowers shining and glittering like silver stars.
   kind: thing
   skills:
   - [Nature, "cuts the flowers at the right joint, so that they keep their glow", Work]
@@ -131,7 +131,7 @@ curios:
   after: The small table is bare, and the dancer is gone.
   classic: music box
 - name: Stool with ghostly hands
-  concept: A round piano stool with two see-through hands floating above it, ready to rub tired shoulders.
+  concept: A soft round piano stool, two friendly see-through hands floating above it with a warm towel and a bottle of oil.
   kind: thing
   skills:
   - [Spirit, "thanks the kind ghost, and the hands rub everyone's pain away", "Work, then all Rest"]
@@ -140,16 +140,16 @@ curios:
   rooms: [Dust sheet parlour, Old music room]
   after: The two see-through hands rest folded on the seat of the stool.
 - name: Great-grandmother's ghost
-  concept: A tiny see-through old lady in a wheeled chair, with a lace cap and a stick, whom every ghost of the family obeys.
+  concept: A tiny ghost lady in a wheeled chair and a lace cap, scolding a huge ghost knight, who kneels before her with drooping head.
   kind: person
   skills:
   - [Negotiation, complains to her about the bad manners of her family, Talk]
   - [Lore, greets her by all her titles and asks her to keep the family in order, Talk]
   holds: [next fight easier]
   rooms: [Family graveyard, Portrait gallery, Manor porch]
-  after: She sits up very straight with a stern face and her stick raised, ready to scold the whole family.
+  after: She sits up very straight with her stick raised, ready to scold the whole family, and the huge knight hides behind her chair.
 - name: Haunted stove
-  concept: A black iron stove with blue ghost fire shooting out of its doors and its pipe.
+  concept: A black iron stove, blue ghost fire roaring out of all its little doors right across the path.
   kind: thing
   skills:
   - [Cooking, "shuts its flaps in the right order, as every cook can, and the fire dies", Work]
@@ -168,7 +168,7 @@ curios:
   after: The glass lies on its side in the middle of the table and does not move.
   classic: spirit board
 - name: Haunted painting
-  concept: A painting of a sneering swordsman on an easel, his see-through sword arm reaching out of the picture.
+  concept: A painting of a sneering swordsman on an easel, his long see-through sword arm reaching out of it and slashing at everybody who passes.
   kind: thing
   skills:
   - [Artistry, paints his sword over with a bunch of flowers, Work]

@@ -255,7 +255,7 @@
   },
   {
    "name": "Flower perfumes",
-   "concept": "A dressing table with a round mirror of dew, crowded with perfume bottles shaped like flowers.",
+   "concept": "An open travelling trunk packed full of glittering perfume bottles shaped like flowers.",
    "kind": "thing",
    "skills": [
     [
@@ -276,7 +276,7 @@
     "Flower ladies' dressing room",
     "Between two petals"
    ],
-   "after": "The table is bare except for one empty bottle lying on its side.",
+   "after": "The trunk is empty except for one bottle without a stopper.",
    "classic": "perfumes"
   },
   {
@@ -330,18 +330,18 @@
    "after": "The buttercup is empty and shines clean inside."
   },
   {
-   "name": "Harp of golden threads",
-   "concept": "A tall green stem bent like a harp, with golden threads for strings and open white flowers on its frame.",
+   "name": "Flowers lulled to sleep",
+   "concept": "A harp of golden threads playing by itself, and in front of it two flower warriors with thorny clubs, already nodding off.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "plays a slow evening tune that makes the flowers ahead tired",
+     "plays along, slower and slower, until they sleep",
      "Work"
     ],
     [
      "Spirit",
-     "plays an evening hymn, and the flowers ahead close for the night",
+     "plays an evening hymn, and they close for the night",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Golden stalk hall",
     "Flower ladies' dressing room"
    ],
-   "after": "The strings are still, and all the white flowers on the frame have closed."
+   "after": "The harp is still, and the two flower warriors lie fast asleep with closed petals, their clubs broken."
   },
   {
    "name": "Sneezing giant flower",
-   "concept": "A giant red flower with a face and a dripping nose, taking a deep breath to sneeze burning pollen over everyone.",
+   "concept": "A giant red flower with a face and a dripping nose, sneezing clouds of burning pollen right across the path.",
    "kind": "person",
    "skills": [
     [
@@ -383,7 +383,7 @@
   },
   {
    "name": "Quarrelling flower sisters",
-   "concept": "Two beautiful women growing out of one yellow flower, pulling at the same hair ribbon and shouting loudly at each other.",
+   "concept": "Two beautiful women growing out of one yellow flower, screaming over a hair ribbon so loudly that a flower guard beside them wakes up.",
    "kind": "person",
    "skills": [
     [
@@ -404,11 +404,11 @@
     "Flower ladies' dressing room",
     "Dewdrop terrace"
    ],
-   "after": "They sit arm in arm and smile, one of them with the ribbon in her hair."
+   "after": "They sit arm in arm and smile, one of them with the ribbon in her hair, and the flower guard sleeps on."
   },
   {
    "name": "Bristly caterpillar",
-   "concept": "A fat striped caterpillar as long as a cart, rearing up with all its long poisonous bristles raised.",
+   "concept": "A fat striped caterpillar as long as a cart on the path, whipping its long poisonous bristles into everyone who passes.",
    "kind": "animal",
    "skills": [
     [

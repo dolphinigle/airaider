@@ -95,7 +95,7 @@ curios:
   rooms: ["On the giant's table", "Giant's window sill"]
   after: She stands laughing in a ring of broken glass and stretches her arms.
 - name: Giant ring thief
-  concept: "A sweating elf man in dark clothes, bending over a giant's golden ring that reaches up to his knees."
+  concept: A sly elf man in a black mask and dark clothes, rolling away a giant's golden ring that reaches up to his knees.
   kind: person
   skills:
   - [Intimidation, roars at him until he climbs into the ring himself, Angry]
@@ -104,16 +104,16 @@ curios:
   rooms: [Mouse tunnel, "Giant's bedroom"]
   after: He stands there with a sour face, the golden ring jammed tight around his arms and chest, his wrists roped.
 - name: "Giant's pearl button"
-  concept: "A giant's coat button of shining mother-of-pearl, as wide as a person is tall, set up on three posts as a table."
+  concept: A giant's coat button of mother-of-pearl, as big as a cartwheel, on a small wooden stand, shimmering in all the colours of the rainbow.
   kind: thing
   skills:
   - [Crafting, saws the button into thin shining plates, Work]
   - [Tailoring, cuts dozens of fine little buttons out of it, Work]
   holds: [material]
   rooms: ["Giant's sewing corner", Boot houses]
-  after: Only the three bare posts of the table stand there.
+  after: Only the small wooden stand is left.
 - name: "Giant's bar of soap"
-  concept: "A giant's bar of pink soap as big as a cart, with a bite taken out of it by somebody who hoped for cake."
+  concept: A giant's bar of pink soap as big as a cart, half of it already cut into neat little bars, stacked up beside it.
   kind: thing
   skills:
   - [Crafting, saws it into handy bars, Work]
@@ -140,17 +140,17 @@ curios:
   rooms: [Huts under the table, "Giant's kitchen"]
   after: The cup is empty, and the fire under it has gone out.
   classic: boiling pot
-- name: "Giant's pincushion"
-  concept: A red velvet pincushion as big as a barrel, stuck full of steel pins as long as spears.
-  kind: thing
+- name: Warrior on a pincushion
+  concept: A snarling masked warrior kicking his legs on a giant's red pincushion, pinned to it by his cloak with steel pins as long as spears.
+  kind: person
   skills:
-  - [Melee, pulls the pins out and shows everyone how to fight with one, Work]
-  - [Tailoring, "knows a good pin, and gives everyone one of the sharpest", Work]
+  - [Melee, drives a few more pins through his cloak with a hammer, Work]
+  - [Tailoring, sews his cloak to the cushion with thick thread, Work]
   holds: [next fight easier]
   rooms: ["Giant's sewing corner", Boot houses]
-  after: The red cushion is full of little holes, with no pin left in it.
+  after: His cloak is fastened to the red cushion all around, and he hangs there with drooping arms and has given up.
 - name: "Leaning giant's candle"
-  concept: "A burning giant's candle, twice as high as a person, leaning far over and dripping hot wax on all sides."
+  concept: A burning giant's candle, twice as high as a person, leaning far over, a curtain of hot wax pouring from it right across the path.
   kind: thing
   skills:
   - [Ranged, shoots the burning wick off, Attack]
@@ -168,15 +168,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: ["Giants' front door", "Giant's kitchen"]
   after: He leans on the frame with folded arms, and the club lies on the ground.
-- name: Clothes peg trap
-  concept: "A giant's clothes peg as long as a person, its jaws held open by one thin stick, with a ham lying between them."
+- name: Snapping clothes peg
+  concept: A giant's wooden clothes peg as long as a person, its jaws snapping open and shut across the path like a crocodile's.
   kind: thing
   skills:
   - [Crafting, builds a thick wedge between the jaws, Work]
   - [Mining, hammers a thick wedge between the jaws, Work]
   holds: ["danger: one injury"]
   rooms: [Mouse tunnel, "Giants' castle steps"]
-  after: A thick wedge holds the jaws open for good, with the ham still lying between them.
+  after: A thick wedge sits between the jaws, and they do not move any more.
 - name: "Giant's cork"
   concept: "A stone archway stopped up with a giant's bottle cork, higher than a person."
   kind: thing

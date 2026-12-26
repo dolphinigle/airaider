@@ -103,14 +103,14 @@ curios:
   after: He hangs over the saddle like wet washing with only one boot on, his wrists and ankles roped to the stand, very grumpy.
   classic: tied over a saddle or barrel
 - name: Frozen lightning
-  concept: A jagged bolt of lightning, twice as high as a person, frozen solid in a heap of snow and glowing bright blue.
+  concept: A bolt of lightning turned to clear blue crystal, twice as high as a person, sparkling like a giant jewel in a heap of snow.
   kind: thing
   skills:
-  - [Mining, breaks it into glowing splinters with a pickaxe, Work]
+  - [Mining, breaks it into sparkling splinters with a pickaxe, Work]
   - [Alchemy, loosens it with hot salt water and packs the pieces in wool, Work]
   holds: [material]
   rooms: [Field of frozen spears, Shield ridge]
-  after: Only a short, dull stump of ice sticks out of the heap of snow.
+  after: Only a short, dull stump sticks out of the heap of snow.
 - name: Frozen army soup
   concept: A huge army kettle lying on its side, its green pea soup slid out in one frozen block with the ladle still in it.
   kind: thing
@@ -121,36 +121,36 @@ curios:
   rooms: [Snow trench, Snowed-in army camp]
   after: The kettle lies there empty, with a few green splinters of ice beside it.
 - name: Frozen trumpeter
-  concept: A frozen skeleton soldier still blowing a golden trumpet, an icicle as long as an arm hanging from its end.
+  concept: A skeleton soldier frozen stiff in clear ice up to its chest, a shining golden trumpet set with jewels in its outstretched hands.
   kind: thing
   skills:
   - [Magic, thaws its stiff fingers with a warm spell, Attack]
-  - [Artistry, "whistles the end of the old signal, and it lets the trumpet go", Work]
+  - [Artistry, "whistles the old signal to lay everything down, and it lets the trumpet go", Work]
   holds: [valuable item]
   rooms: [Shield ridge, Black mountain fort]
-  after: The skeleton stands at attention with empty hands.
+  after: The skeleton stands there in its ice with empty hands.
 - name: Bonfire with a sword
-  concept: An old sword stuck upright in a small heap of ashes, with warm golden flames curling around its blade.
+  concept: A warm golden bonfire around an old upright sword, with thick furs laid out beside it and a steaming kettle in the ashes.
   kind: thing
   skills:
   - [Survival, feeds the fire and lets everyone warm up and sleep, "Work, then all Rest"]
   - [Spirit, "says a prayer, and the fire warms everyone to the bone", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Snow trench, Ice cave of swords]
-  after: The flames have gone out, and the sword stands in cold grey ashes.
+  after: The flames have gone out, the sword stands in cold grey ashes, and the furs lie rumpled around it.
   classic: bonfire with a sword in it
 - name: Great war horn
-  concept: A giant curved war horn on a wooden stand, as long as a person, covered with a thick crust of ice.
+  concept: A giant curved war horn on a wooden stand, the friendly, shining ghosts of knights looking out of its mouth and saluting the squad.
   kind: thing
   skills:
-  - [Artistry, "blows the old tune for going home, and half of the dead soldiers leave", Work]
-  - [Lore, knows the old signal for retreat and blows it, Work]
+  - [Artistry, "blows the old call to attack, and the ghosts of the knights come out", Work]
+  - [Lore, knows the old signal of the knights and blows it, Work]
   holds: [next fight easier]
   rooms: [Field of siege machines, Black mountain fort]
-  after: The horn is bare and shining, and its crust of ice lies in pieces around the stand.
+  after: Three shining ghosts of knights stand beside the horn with drawn swords, ready to fight.
   classic: war horn
 - name: Catapult of rusty swords
-  concept: An old catapult with its basket full of rusty swords, held back by one thin rope that is about to snap.
+  concept: An old catapult that slings rusty swords all by itself, one bundle after another, a rain of blades falling right across the way.
   kind: thing
   skills:
   - [Crafting, winds the throwing arm down and ropes it fast, Work]
@@ -159,16 +159,16 @@ curios:
   rooms: [Field of siege machines, River of wagons]
   after: The throwing arm lies flat, tied down with three thick ropes.
 - name: Skeleton general
-  concept: A skeleton general in a plumed helmet, bending over a map on a big drum and shouting orders to attack.
+  concept: A skeleton general in a plumed helmet, beating a big war drum, while bony hands with swords rise out of the snow around it.
   kind: person
   skills:
   - [Leadership, reports that the war ended three hundred years ago, Talk]
   - [Negotiation, talks him into a peace treaty, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Snow trench, "General's tent"]
-  after: He sits on the drum with his helmet in his lap and a little white flag in his hand.
+  after: He sits on the drum with his helmet in his lap and a little white flag in his hand, and the snow is smooth.
 - name: Skeleton war horse
-  concept: The skeleton of a war horse in rusty horse armour, rearing up and kicking with its iron shoes.
+  concept: The skeleton of a war horse in rusty horse armour, standing across the path and kicking its iron shoes at whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, catches its bridle and speaks to it softly, Talk]
@@ -177,7 +177,7 @@ curios:
   rooms: [Arrow wood, River of wagons]
   after: It stands calmly on all four legs with its head lowered.
 - name: Fallen siege tower
-  concept: A wooden siege tower that has crashed down on its side across the way, its big wheels in the air.
+  concept: A huge wooden siege tower, fallen on its side and closing the whole way like a wall, its big wheels in the air.
   kind: thing
   skills:
   - [Crafting, saws a doorway right through its boards, Work]

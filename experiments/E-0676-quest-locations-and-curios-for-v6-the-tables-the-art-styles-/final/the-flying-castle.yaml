@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Hall of nest beds, Cells of light]
   after: She smiles with her hands on her hips, and the bandages on the table are all used up.
-- name: Rack of lightning bolts
-  concept: A golden rack with six crackling lightning bolts standing in it like spears.
+- name: Lightning cannon
+  concept: A big golden cannon, loaded with a ball of lightning, pointing straight at the angels' golden war chariot right before its mouth.
   kind: thing
   skills:
-  - [Magic, "tames the lightning, so that everyone can throw one", Attack]
-  - [Crafting, "winds dry leather around them, so that everyone can hold one", Work]
+  - [Magic, sets the lightning off with one spark, Attack]
+  - [Crafting, turns the little crank at its back until it fires, Work]
   holds: [next fight easier]
   rooms: ["Angels' armoury", Wall above the clouds]
-  after: The golden rack is empty, with only a few sparks left on it.
+  after: The golden cannon is smoking, and the war chariot before it is only a black, broken heap with one wheel.
 - name: Thunder barrel
-  concept: A fat barrel in which the angels keep their thunder, its lid jumping and lightning flashing through its cracks.
+  concept: A fat barrel in which the angels keep their thunder, its lid jumping and thick lightning shooting out of its cracks right across the path.
   kind: thing
   skills:
   - [Crafting, hammers the hoops tight and nails the lid down, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Great window room, Golden portcullis gate]
   after: Its wings are folded, its light is out and its huge eye is shut.
 - name: Kicking winged horse
-  concept: A white horse, its big wings strapped down with a tight belt, kicking out with its hind legs because it wants to fly.
+  concept: A white horse, its big wings strapped down with a tight belt, kicking out wildly with its hind legs right across the path.
   kind: animal
   skills:
   - [Animal Handling, calms it with a low voice and opens the belt, Work]

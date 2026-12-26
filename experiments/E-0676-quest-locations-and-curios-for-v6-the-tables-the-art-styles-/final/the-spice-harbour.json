@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Captain who loves lies",
-   "concept": "An old catfolk captain sitting on a barrel, holding up a purse of gold for anybody who tells a bigger lie than he can.",
+   "concept": "A jolly old catfolk captain on a barrel, holding out an open purse that overflows with gold coins as the prize for the best story.",
    "kind": "person",
    "skills": [
     [
@@ -153,7 +153,7 @@
   },
   {
    "name": "Heap of yellow spice",
-   "concept": "A pointed heap of bright yellow spice on a low table, as high as a person, with the corner of a small box sticking out.",
+   "concept": "A pointed heap of bright yellow spice on a low table, a small iron box with a big lock sticking halfway out of it.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "classic": "coffee sacks"
   },
   {
-   "name": "Barrel of sardines",
-   "concept": "An open barrel full to the brim with fresh, shining sardines, the kind that no catfolk can walk past.",
+   "name": "Cannon before a tower",
+   "concept": "A big bronze cannon with a heap of cannonballs, pointing straight at the guards' wooden watchtower with the Bazaar's cat flag.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "throws the fish far out over the roofs, and the guards run after them",
+     "takes careful aim and fires at the foot of the tower",
      "Attack"
     ],
     [
-     "Roguery",
-     "lays a trail of fish that leads the guards into an empty cellar",
+     "Survival",
+     "dries the damp powder over a small fire, loads and fires",
      "Work"
     ]
    ],
@@ -349,14 +349,14 @@
     "next fight easier"
    ],
    "rooms": [
-    "Painted boat steps",
-    "Under the quay arches"
+    "Sunny stone quay",
+    "Oil jar yard"
    ],
-   "after": "The barrel is empty except for one sardine tail hanging over its edge."
+   "after": "The cannon smokes, and the watchtower is only a heap of broken planks with the cat flag on top."
   },
   {
    "name": "Pepper-blowing machine",
-   "concept": "A wooden machine with a big fan for cleaning pepper, spinning far too fast and blowing out red, stinging clouds.",
+   "concept": "A wooden pepper machine with a big fan, spinning far too fast and blowing thick red clouds of pepper right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Oil jars with eyes",
-   "concept": "Three oil jars as tall as a person, two yellow cat eyes shining out from under the lifted lid of each one.",
+   "concept": "Three oil jars as tall as a person, their lids rising, yellow cat eyes and hands with daggers coming out from under them.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Man who bit a pepper",
-   "concept": "A red-faced orc man with a half-eaten red pepper in his hand, breathing real flames at everybody who comes near.",
+   "concept": "A red-faced orc man in the middle of the path, a half-eaten red pepper in his hand, spitting real flames at everybody who passes.",
    "kind": "person",
    "skills": [
     [
@@ -433,8 +433,8 @@
    "after": "He sits there with tears of relief on his cheeks and only a little smoke coming out of his mouth."
   },
   {
-   "name": "Carpet of sleeping cats",
-   "concept": "Dozens of fat harbour cats asleep right across the way, so close together that there is no room for a foot.",
+   "name": "Wall of sleeping cats",
+   "concept": "Dozens of fat harbour cats asleep on top of each other, a high furry wall that fills the whole way from side to side.",
    "kind": "animal",
    "skills": [
     [

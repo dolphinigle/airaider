@@ -338,17 +338,17 @@
   },
   {
    "name": "Sailors' sack of storm",
-   "concept": "A huge leather sack tied with three knots, swelling and shaking, with small blue lightning crackling out of its seams.",
+   "concept": "Three spears standing in a leather sack full of storm clouds, blue lightning already crackling along their points.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "opens the knots and sends the storm ahead against the dragonkin",
+     "opens the sack wide, and the lightning fills every weapon",
      "Work"
     ],
     [
      "Spirit",
-     "asks the storm spirit in the sack to ride on everyone's weapons, and sets it free",
+     "asks the storm spirit in the sack to ride on every weapon",
      "Work"
     ]
    ],
@@ -359,21 +359,21 @@
     "Red warship harbour",
     "Tar quay"
    ],
-   "after": "The sack lies flat and empty on the ground, its three knots untied."
+   "after": "The sack lies flat and empty on the ground, and the spears are gone."
   },
   {
    "name": "Leaking oil barrel",
-   "concept": "A big barrel dripping black oil from a crack, the puddle creeping towards an iron basket of burning coals right beside it.",
+   "concept": "A cracked barrel of oil in a basket of glowing coals, burning oil squirting out of all its cracks right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "shovels sand over the coals and the oil, and plugs the crack",
+     "shovels sand over the coals and plugs the cracks",
      "Work"
     ],
     [
      "Survival",
-     "smothers the coals with sand and stops the leak with a rag",
+     "smothers the coals with sand and stops the cracks with rags",
      "Work"
     ]
    ],
@@ -384,7 +384,7 @@
     "Tar quay",
     "Anchor forge"
    ],
-   "after": "A heap of sand covers the coals and the puddle, and a rag is stuffed into the crack of the barrel.",
+   "after": "A heap of sand covers the coals, and rags are stuffed into all the cracks of the barrel.",
    "classic": "barrel of oil"
   },
   {
@@ -414,7 +414,7 @@
   },
   {
    "name": "Wild ship's saw",
-   "concept": "A tall wooden frame with a saw blade as long as a man, racing up and down by itself with nobody near it.",
+   "concept": "A tall wooden frame over the path, its saw blade as long as a man racing up and down right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -435,11 +435,11 @@
     "Plank bending shed",
     "Inside a half-built ship"
    ],
-   "after": "The saw blade stands still in its frame, held tight by a thick iron bar between its teeth."
+   "after": "The saw blade stands still at the top of its frame, held by a thick iron bar, and the way under it is free."
   },
   {
    "name": "Gate of dragon heads",
-   "concept": "A closed wooden gate of two red ship's bows with dragon heads, which touch nose to nose, a big iron pin holding them together.",
+   "concept": "A closed wooden gate of two red ship's bows right across the way, their dragon heads pinned together nose to nose with an iron pin.",
    "kind": "thing",
    "skills": [
     [

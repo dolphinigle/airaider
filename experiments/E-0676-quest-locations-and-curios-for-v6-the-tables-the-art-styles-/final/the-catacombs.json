@@ -203,13 +203,13 @@
    "after": "He sits there free and smiling, with a big neat ball of red thread in his lap."
   },
   {
-   "name": "Necromancer choosing skulls",
-   "concept": "A pale woman in a black robe, sitting beside a basket of skulls and knocking on one of them like on a melon.",
+   "name": "Necromancer stealing skulls",
+   "concept": "A pale woman in a black robe with jewellery of bones, stuffing the stolen skulls of the dead into a basket with a wicked grin.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and pulls a skull bag over her head",
+     "creeps up and pulls a cloth bag over her head",
      "Walk"
     ],
     [
@@ -306,7 +306,7 @@
   },
   {
    "name": "Skeleton doctor",
-   "concept": "A skeleton in a white doctor's coat with a big bag of bandages, delighted to meet patients who still have skin.",
+   "concept": "A friendly skeleton in a white doctor's coat beside a soft bed, holding out clean bandages and a big bottle of red healing potion.",
    "kind": "person",
    "skills": [
     [
@@ -327,21 +327,21 @@
     "Stairs below the city",
     "Catacomb spring"
    ],
-   "after": "He waves happily, and his big bag is empty."
+   "after": "He waves happily beside the rumpled bed, and his hands are empty."
   },
   {
    "name": "Headless skeleton",
-   "concept": "A skeleton without a head, kneeling at a crate of skulls and feeling around in it for its own.",
+   "concept": "A skeleton guard without a head, crawling around helplessly beside its spear, its lost skull grinning in an open crate behind its back.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "knows its skull by the old teeth, and it shows where the others hide",
+     "Smithing",
+     "locks the skull up in the crate with a strong padlock",
      "Work"
     ],
     [
      "Crafting",
-     "fixes its skull on with a peg, and it shows where the others hide",
+     "nails the crate shut over the skull",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Bone sorting room",
     "Fallen street"
    ],
-   "after": "It kneels at the crate with its skull back on and points the way with a big grin."
+   "after": "The crate is shut tight, and the skeleton sits beside it without a head, its spear broken in two."
   },
   {
    "name": "Rats with knotted tails",
-   "concept": "A heap of furious black rats biting in all directions, their long tails tied together in one big knot.",
+   "concept": "A heap of furious black rats, their long tails tied in one big knot, tumbling over the path and biting everybody who goes by.",
    "kind": "animal",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Bone spider",
-   "concept": "A spider as big as a horse, put together from skulls and long arm bones, with its sharp front legs raised.",
+   "concept": "A spider as big as a horse, put together from skulls and long arm bones, stabbing its sharp front legs down on the path.",
    "kind": "thing",
    "skills": [
     [

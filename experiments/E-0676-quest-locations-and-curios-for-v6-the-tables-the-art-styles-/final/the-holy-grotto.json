@@ -229,7 +229,7 @@
   },
   {
    "name": "Bowl of moon water",
-   "concept": "A wide silver bowl on three lion's feet, full of dark water with a small, bright, round moon floating in it.",
+   "concept": "A wide silver bowl on three lion's feet, full of moonlight that sparkles like melted silver, with a small bright moon floating in it.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Silver mirror in stone",
-   "concept": "A round silver mirror on a stone stand, half grown over with white dripstone, its free half shining brightly.",
+   "concept": "A round silver mirror set with big blue jewels on a stone stand, half grown over with white dripstone, its free half sparkling.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "classic": "holy spring in a basin"
   },
   {
-   "name": "Glowing clay jar",
-   "concept": "A closed clay jar with little star-shaped holes, its lid tied down with wire, the blue beams of a caught ghost light shining out.",
+   "name": "Ghost knight in jar",
+   "concept": "A big glass jar with its lid wired shut, in it a little ghost knight of blue light, shaking its sword at a mossy mask.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts the wire, and the thankful light flies ahead to dazzle the enemies",
+     "cuts the wire, and the thankful ghost will fight along",
      "Work"
     ],
     [
      "Lore",
-     "knows the promise that makes a freed light help, and opens the jar",
+     "says the promise that makes a freed ghost help, and opens the jar",
      "Work"
     ]
    ],
@@ -352,12 +352,12 @@
     "Prayer crystal cave",
     "Green moss cave"
    ],
-   "after": "The jar stands open and dark, its lid and the wire beside it.",
+   "after": "The jar stands open, and the ghost knight stands on its lid, as tall as a person now, its shining sword held high.",
    "classic": "ghost light in a jar"
   },
   {
    "name": "Shivering crystal",
-   "concept": "A clear crystal as tall as a person, full of cracks, shaking and humming as if it would burst into splinters.",
+   "concept": "A clear, cracked crystal as tall as a person, shaking and humming, sharp splinters bursting out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Hissing white salamander",
-   "concept": "A white salamander as long as a person, its skin dry and cracked, hissing with wide-open jaws.",
+   "concept": "A white salamander as long as a person on the path, its skin dry and cracked, whipping with its tail at whoever comes along.",
    "kind": "animal",
    "skills": [
     [

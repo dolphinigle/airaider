@@ -179,7 +179,7 @@
   },
   {
    "name": "Knight covered in owls",
-   "concept": "A lady knight in full armour standing stiffly, white owls with halos sitting on her helmet, her shoulders and both arms.",
+   "concept": "A lady knight in full armour, buried under white owls with halos that pull at her hair, stretching out one hand for help.",
    "kind": "person",
    "skills": [
     [
@@ -204,7 +204,7 @@
   },
   {
    "name": "Star globe thief",
-   "concept": "A dragonkin woman leaning far into a globe of brass rings, as high as a person, to grab the golden ball in its middle.",
+   "concept": "A masked dragonkin woman with a sack of loot on her back, leaning far into a globe of brass rings to steal its golden ball.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Fallen star",
-   "concept": "A small white star lying in a cracked stone basin, still hissing and glowing from its fall.",
+   "concept": "A small white star lying in a cracked stone basin, glittering and shining like a diamond as big as a head.",
    "kind": "thing",
    "skills": [
     [
@@ -254,18 +254,18 @@
    "classic": "fallen star"
   },
   {
-   "name": "Barrel of star maps",
-   "concept": "An open barrel full of rolled-up star maps tied with golden ribbons.",
+   "name": "Crate of spyglasses",
+   "concept": "An open wooden crate full of shiny brass spyglasses, packed neatly in straw.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "sorts the maps and takes all that a ship's captain would pay for",
+     "picks out all that a ship's captain would pay for",
      "Work"
     ],
     [
      "Tailoring",
-     "sews the torn maps onto linen and rolls them up again",
+     "sews a soft bag for each of them and packs them all",
      "Work"
     ]
    ],
@@ -276,11 +276,11 @@
     "Star map room",
     "Day sleepers' bedroom"
    ],
-   "after": "The barrel is empty except for one torn corner of a map."
+   "after": "The crate is empty except for some straw and one cracked lens."
   },
   {
    "name": "Mirrors and light beam",
-   "concept": "A bright lamp and three small mirrors on a brass table, their beam of light just missing the glass eye of a locked diamond case.",
+   "concept": "A lamp and three small mirrors on a brass table, their light just missing the glass eye of a locked case with a huge diamond.",
    "kind": "thing",
    "skills": [
     [
@@ -301,12 +301,12 @@
     "Telescope roof",
     "Moon clock room"
    ],
-   "after": "The beam runs from mirror to mirror into the glass eye, and the diamond case stands open and empty.",
+   "after": "The beam runs from mirror to mirror into the glass eye, and the glass case stands open and empty.",
    "classic": "light beam with mirrors"
   },
   {
    "name": "Starlight lens",
-   "concept": "A big round lens on a stand, gathering soft silver light into one warm spot on a cushion below it.",
+   "concept": "A big round lens on a stand, pouring warm silver light down on a soft bed with white pillows.",
    "kind": "thing",
    "skills": [
     [
@@ -327,21 +327,21 @@
     "Day sleepers' bedroom",
     "Telescope roof"
    ],
-   "after": "The lens is dark and cloudy, and the cushion below it is pressed flat."
+   "after": "The lens is dark and cloudy, and the pillows on the bed below it are rumpled."
   },
   {
-   "name": "Star sign wheel",
-   "concept": "A tall upright wheel with twelve painted star beasts, which decides who has luck today.",
-   "kind": "thing",
+   "name": "Great bear in chains",
+   "concept": "A huge black bear chained to a marble post, tearing an angel's white banner to pieces and stamping on a golden helmet.",
+   "kind": "animal",
    "skills": [
     [
      "Magic",
-     "turns the wheel with a spell until the lion of victory is on top",
+     "breaks the chain with a spell",
      "Attack"
     ],
     [
      "Roguery",
-     "spins it and secretly stops it at the lion of victory",
+     "picks the lock of its collar",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Hall of star signs",
     "Giant sundial"
    ],
-   "after": "The golden lion stands at the very top of the wheel, shining brightly."
+   "after": "The bear stands there free, the broken chain behind it and the angel's flat golden helmet in its teeth."
   },
   {
    "name": "Wild planet machine",
-   "concept": "A brass model of the planets on a stand, spinning so fast that its metal balls whistle through the air.",
+   "concept": "A brass model of the planets on a stand, spinning wildly, its long arms whirling heavy metal balls right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Staring telescope",
-   "concept": "A brass telescope on three legs with a living eye in its lens, turning by itself to follow the squad.",
+   "concept": "A brass telescope on three legs with a living eye in its lens, staring at the squad while the alarm bells on it ring wildly.",
    "kind": "thing",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Mirror store",
     "Row of stone planets"
    ],
-   "after": "An old soup pot sits over its eye, and the telescope droops towards the ground."
+   "after": "An old soup pot sits over its eye, the telescope droops towards the ground, and its bells hang still."
   },
   {
    "name": "Bull made of stars",
-   "concept": "A great bull made of white stars joined by thin lines of light, its head down and its horns pointed at the squad.",
+   "concept": "A great bull made of white stars joined by thin lines of light, tossing its long horns from side to side across the whole path.",
    "kind": "animal",
    "skills": [
     [

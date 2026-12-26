@@ -330,33 +330,34 @@
    "after": "She smiles with folded hands, and her bowl stands empty at her feet."
   },
   {
-   "name": "Barrel of trap grease",
-   "concept": "An open barrel full of thick yellow grease for the trap wheels, with a broom stuck in it.",
+   "name": "Row of stone guards",
+   "concept": "Six stone tomb guards with big axes, asleep on their feet in one long row, close behind each other like dominoes.",
    "kind": "thing",
    "skills": [
     [
-     "Crafting",
-     "fills little pots with it for everyone to throw, for on grease stone beasts slip and fall",
-     "Work"
+     "Nature",
+     "blows the last one over with a hard gust of wind, and they all fall",
+     "Attack"
     ],
     [
-     "Artistry",
-     "paints the ground behind the squad with it, so that stone beasts slip and fall",
-     "Work"
+     "Athletics",
+     "kicks the last one in the back, and they all fall",
+     "Attack"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Trap machine room",
-    "Hall of hanging axes"
+    "Spike pit hall",
+    "Hall of hanging axes",
+    "Trap machine room"
    ],
-   "after": "The barrel is scraped empty, and the broom leans against it."
+   "after": "All six stone guards lie on top of each other in a row, broken in pieces."
   },
   {
    "name": "Pillar of four faces",
-   "concept": "A square pillar with four grinning stone faces, the points of green poisoned darts in their open mouths.",
+   "concept": "A square pillar with four grinning stone faces, green poisoned darts flying out of their mouths right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +408,7 @@
   },
   {
    "name": "Stone reaper",
-   "concept": "A hooded stone reaper on a turning plate, swinging a huge steel scythe from side to side.",
+   "concept": "A hooded stone reaper on a turning plate, swinging a huge steel scythe from side to side right across the way.",
    "kind": "thing",
    "skills": [
     [

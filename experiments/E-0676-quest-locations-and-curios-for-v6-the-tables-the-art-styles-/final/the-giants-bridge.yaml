@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Old rope bridge ledge, Hollow pillar]
   after: It lies there happily with its tongue out, the tap of its little barrel open and dripping its last drop.
-- name: Trapdoor lever
-  concept: A big rusty iron lever on a stone base, with a picture of a falling golem carved into it.
+- name: Golem asleep on wall
+  concept: A stone golem guard with a big hammer, asleep on a loose piece of bridge wall, leaning back so far that he almost falls off.
   kind: thing
   skills:
-  - [Athletics, "pulls it down with all their strength, and a trapdoor opens under the next guards", Work]
-  - [Crafting, "oils it and pulls it, and a trapdoor opens under the next guards", Work]
+  - [Athletics, pushes him over backwards with one finger, Work]
+  - [Crafting, levers the loose wall up until he slides off backwards, Work]
   holds: [next fight easier]
-  rooms: [Road of lamp giants, Winch and chain room]
-  after: The lever is pulled all the way down.
+  rooms: [Road of lamp giants, Broken bridge wall]
+  after: The piece of bridge wall is empty, and behind it only two big stone feet stick up.
 - name: Sweeping golem
-  concept: A stone golem with a broom as wide as a wagon, sweeping everybody off the bridge as if they were dust.
+  concept: A stone golem in the middle of the way, swinging a broom as wide as a wagon and knocking everybody over like dust.
   kind: person
   skills:
   - [Melee, chops the head off the broom, Attack]
@@ -156,18 +156,18 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Road of lamp giants, Shops on the bridge]
   after: It stands still and looks at the bare stick in its hands, the head of the broom lying at its feet.
-- name: Sleeping bridge guard
-  concept: A dragonkin woman in a guard's coat, asleep on a stool with her chin on a big alarm horn.
+- name: Waking bridge guard
+  concept: A dragonkin woman in a guard's coat on a stool, just waking up with one eye open, a big alarm horn already at her lips.
   kind: person
   skills:
-  - [Roguery, creeps up and swaps the horn for a rolled-up blanket, Walk]
+  - [Roguery, "creeps up and swaps the horn for a rolled-up blanket, and she dozes off again", Walk]
   - [Alchemy, "holds sleeping drops under her nose, then swaps the horn for a blanket", Work]
   holds: ["danger: next fight harder"]
   rooms: [Winch and chain room, Toll store]
   after: She snores with her chin on a rolled-up blanket, and the horn is gone.
   classic: sleeping guard
 - name: Wax man with mallet
-  concept: A grinning knee-high man of wax, leaning out of a hole in a stone block, a wooden mallet raised to hit the next toes.
+  concept: A grinning knee-high wax man, leaning out of a hole in a stone block and hammering with a mallet at everybody who passes.
   kind: person
   skills:
   - [Magic, warms him with a small flame until he is too soft to hit anything, Attack]

@@ -84,7 +84,7 @@ curios:
   rooms: [Rotten cargo hold, Black gangway]
   after: The chain lies there in loose loops, and the box is gone.
 - name: Stowaway on wrong ship
-  concept: A wolfkin man peeping with wide eyes out of a chest-high coil of thick rope, for he has hidden on the wrong ship.
+  concept: A frightened wolfkin man peeping with wide eyes out of a chest-high coil of thick rope, one hand stretched out to the squad.
   kind: person
   skills:
   - [Leadership, "tells him that the squad is alive, and will take him along", Talk]
@@ -93,14 +93,14 @@ curios:
   rooms: [Seaweed deck, Rotten cargo hold, "Ship doctor's cabin"]
   after: He sits on top of the coil of rope with a relieved grin, his travel bag over his shoulder.
 - name: Looter in a captain's coat
-  concept: A catfolk woman in a dead captain's hat and coat, sitting against the stump of a mast with golden watches all along her arm.
+  concept: A catfolk woman in a dead captain's hat and coat, sitting at the stump of a mast and pulling golden rings off a skeleton's hand.
   kind: person
   skills:
   - [Athletics, pushes her against the mast and ties her fast, Work]
   - [Intimidation, roars at her to put her arms around the mast behind her, Angry]
   holds: [captive]
   rooms: ["Passengers' dining room", Hammock deck]
-  after: She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye.
+  after: She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye, the skeleton beside her.
   classic: tied to a mast
 - name: Moonlight sail
   concept: A torn sail on a broken wooden frame, its cloth as thin as mist and glowing like moonlight.
@@ -140,16 +140,16 @@ curios:
   rooms: ["Passengers' dining room", "Ship doctor's cabin"]
   after: The barrel is empty, and the tin plates are licked clean.
 - name: Ship's bell
-  concept: A big green ship's bell in a wooden frame, its clapper bent and stuck.
+  concept: A big ship's bell in a wooden frame, humming with golden light, and a ghost sailor cowering before it with both hands over his ears.
   kind: thing
   skills:
-  - [Smithing, "straightens the clapper and rings it, for its sound drives off the dead", Work]
-  - [Spirit, "blesses it and rings it, for its sound drives off the dead", Work]
+  - [Smithing, straightens its bent clapper and rings it with full force, Work]
+  - [Spirit, blesses it and rings it with full force, Work]
   holds: [next fight easier]
   rooms: [Bow of the ship, Seaweed deck]
-  after: The bell swings in its frame, bright and golden.
+  after: The bell swings wide in its frame, bright and golden, and the ghost sailor is gone.
 - name: Loose cannon
-  concept: A heavy ship's cannon on four wheels with its ropes torn, about to roll over everyone.
+  concept: A heavy ship's cannon on four wheels, its ropes torn, rolling and crashing to and fro right across the way.
   kind: thing
   skills:
   - [Crafting, hammers wedges under its wheels and ties it down, Work]

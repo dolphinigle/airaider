@@ -209,7 +209,7 @@
   },
   {
    "name": "Lizard worshipper",
-   "concept": "A dragonkin man in a crown of feathers and a green robe, kneeling before a small clay lizard with his hands raised.",
+   "concept": "A dragonkin man in a crown of feathers, kneeling before a clay lizard idol with a curved knife, a frightened chicken tied up beside him.",
    "kind": "person",
    "skills": [
     [
@@ -230,12 +230,12 @@
     "Fossil cave",
     "Valley ledge"
    ],
-   "after": "He kneels there with bound wrists, wrapped in green vines up to his chin, his crown crooked.",
+   "after": "He kneels there wrapped in green vines up to his chin, his wrists bound, and the chicken sits free on his crooked crown.",
    "classic": "wrapped in vines"
   },
   {
    "name": "Giant tooth",
-   "concept": "A curved white tooth as tall as a person, standing upright, stuck in a giant gnawed bone.",
+   "concept": "A curved tooth as tall as a person, turned over the ages to glowing red opal, stuck in a giant gnawed bone.",
    "kind": "thing",
    "skills": [
     [
@@ -336,33 +336,33 @@
    "after": "Only the short stumps of the leaves are left."
   },
   {
-   "name": "Pile of horn plates",
-   "concept": "A pile of thick horn plates from the back of a giant lizard, each as big as a shield.",
-   "kind": "thing",
+   "name": "King lizard in tar",
+   "concept": "A huge meat-eating dinosaur stuck in a lump of black tar up to its belly, roaring and waving its tiny arms in vain.",
+   "kind": "animal",
    "skills": [
     [
-     "Smithing",
-     "rivets a handle on each and makes a shield for everyone",
+     "Alchemy",
+     "throws in a powder that makes the tar as hard as stone",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews straps on them and makes a shield for everyone",
-     "Work"
+     "Magic",
+     "cools the tar with a spell until it is as hard as stone",
+     "Attack"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Black lava field",
-    "Crashed balloon camp"
+    "Tar pits",
+    "Black lava field"
    ],
-   "after": "Only one small broken plate is left."
+   "after": "The tar around it is as hard as stone, and it has given up, its chin on the ground."
   },
   {
    "name": "Small geyser",
-   "concept": "A cone of yellow stone as high as a person's chest, shaking and hissing with steam, about to burst.",
+   "concept": "A cone of yellow stone as high as a person's chest, shooting jets of boiling water right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -387,7 +387,7 @@
   },
   {
    "name": "Giant leg of meat",
-   "concept": "A giant raw leg of meat on a flat rock, with fresh bites in it and a smell that calls every hunter.",
+   "concept": "A giant raw leg of meat on a flat rock, a small sharp-toothed dinosaur standing on it and calling its whole pack to dinner.",
    "kind": "thing",
    "skills": [
     [
@@ -408,11 +408,11 @@
     "Giant footprints",
     "Valley ledge"
    ],
-   "after": "The flat rock is bare and clean."
+   "after": "The flat rock is bare and clean, and the small dinosaur sits beside it with its mouth shut, disappointed."
   },
   {
    "name": "Club-tailed dinosaur",
-   "concept": "A dinosaur covered with thick bony plates, as high as a person, swinging its tail like a hammer.",
+   "concept": "A dinosaur covered with thick bony plates on the path, swinging its tail like a hammer at everyone who passes.",
    "kind": "animal",
    "skills": [
     [

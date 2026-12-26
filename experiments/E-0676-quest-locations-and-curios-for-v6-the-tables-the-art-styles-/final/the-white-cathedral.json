@@ -229,18 +229,18 @@
    "classic": "traitor; pillory"
   },
   {
-   "name": "Cracked silver bell",
-   "concept": "A big bell of pure silver with a long crack in it, standing on two thick wooden beams.",
+   "name": "Broken silver bell",
+   "concept": "A big bell of pure, shining silver, broken into two halves, which lie on thick wooden beams.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts the bell into pieces along its crack",
+     "cuts the two halves into pieces",
      "Work"
     ],
     [
      "Mining",
-     "splits it with wedges and a heavy hammer",
+     "splits the two halves with wedges and a heavy hammer",
      "Work"
     ]
    ],
@@ -280,17 +280,17 @@
   },
   {
    "name": "Golden sun on a pillar",
-   "concept": "A golden sun with long rays on a marble pillar, so bright that nobody can look straight at it.",
+   "concept": "A golden sun as big as a cartwheel on a marble pillar, its long rays set with sparkling jewels.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "dims its light with a spell and takes it down",
+     "makes it float down from its pillar with a spell",
      "Attack"
     ],
     [
      "Crafting",
-     "unscrews it with both eyes shut",
+     "unscrews it from its pillar",
      "Work"
     ]
    ],
@@ -301,7 +301,7 @@
     "Choir practice room",
     "Saint washing room"
    ],
-   "after": "The marble pillar is bare, and the bright light is gone."
+   "after": "The marble pillar is bare, with only one long screw sticking out of its top."
   },
   {
    "name": "Holy water font",
@@ -330,18 +330,18 @@
    "classic": "holy water font"
   },
   {
-   "name": "Sermon book",
-   "concept": "An open sermon book on a tall reading stand, with a pen, ink and a stack of empty pages beside it.",
-   "kind": "thing",
+   "name": "Knight full of cake",
+   "concept": "A fat inquisitors' knight, fast asleep on a golden sofa among empty cake plates, his white armour burst open over his belly.",
+   "kind": "person",
    "skills": [
     [
-     "Lore",
-     "adds a hundred learned pages, so that half of the knights will fall asleep in church",
+     "Cooking",
+     "puts one more cream cake into his mouth, so that he sleeps on while he is tied up",
      "Work"
     ],
     [
      "Artistry",
-     "adds a hundred pages of dull verse, so that half of the knights will fall asleep in church",
+     "hums him a lullaby while the others tie him up",
      "Work"
     ]
    ],
@@ -349,14 +349,15 @@
     "next fight easier"
    ],
    "rooms": [
+    "Bishop's secret parlour",
     "Choir practice room",
     "Ironing room"
    ],
-   "after": "The book is four times as thick, and its new pages hang down to the ground."
+   "after": "He sleeps on with cream on his nose, tied fast to the golden sofa with long white sheets."
   },
   {
    "name": "Saint with burning eyes",
-   "concept": "A white stone saint with hot rays of white light shooting out of both eyes.",
+   "concept": "A white stone saint, two hot, blinding rays of white light shooting out of its eyes right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -380,8 +381,8 @@
    "after": "The saint stands there with a thick black cloth tied over its eyes, and no light comes out."
   },
   {
-   "name": "Praying knight",
-   "concept": "A woman in white armour, kneeling with folded hands, a golden light growing around her with every word she prays.",
+   "name": "Knight with burning sword",
+   "concept": "A grim inquisitors' knight, a woman in white armour, praying with her eyes on the squad while holy fire from above sets her sword alight.",
    "kind": "person",
    "skills": [
     [
@@ -403,11 +404,11 @@
     "White coffin cellar",
     "White cloister"
    ],
-   "after": "She kneels there scratching her head, without any light around her."
+   "after": "She kneels there scratching her head, the sword before her cold and dark."
   },
   {
    "name": "Nun with a ruler",
-   "concept": "A strict nun with a raised wooden ruler, waiting to hit the fingers of anybody who has dirty hands.",
+   "concept": "A strict nun, slapping a wooden ruler as long as a spear to the left and right across the whole path.",
    "kind": "person",
    "skills": [
     [

@@ -330,19 +330,19 @@
    "after": "Only crumbs and strings of cheese are left on the half-burnt table."
   },
   {
-   "name": "Sooty weapon rack",
-   "concept": "A long wooden weapon rack, black with soot, full of axes, spears and longbows.",
+   "name": "Kobolds asleep at weapon rack",
+   "concept": "Two kobold guards in dented helmets, snoring back to back against a sooty weapon rack full of their spears.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "finds everyone the weapon that suits them",
-     "Work"
+     "breaks all their spears with one blow and ties them to the rack",
+     "Attack"
     ],
     [
      "Ranged",
-     "strings the bows anew and gives them out",
-     "Work"
+     "pins their coats to the rack with arrows and breaks their spears",
+     "Attack"
     ]
    ],
    "holds": [
@@ -352,12 +352,12 @@
     "Melted armoury",
     "Burned gatehouse"
    ],
-   "after": "The black rack is empty except for one broken spear.",
+   "after": "The two kobolds are stuck fast to the empty weapon rack, wide awake, with their broken spears at their feet.",
    "classic": "weapon rack"
   },
   {
    "name": "Bursting bread oven",
-   "concept": "A round brick oven with far too much dough in it, swelling out of the door and cracking the hot bricks apart.",
+   "concept": "A round brick oven stuffed with far too much dough, shooting red-hot bricks and burning loaves right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Frightened warhorse",
-   "concept": "A grey warhorse with a burned saddle cloth and wild eyes, rearing up and kicking.",
+   "concept": "A grey warhorse with a burned saddle cloth and wild eyes, rearing up in the middle of the way and kicking everybody who passes.",
    "kind": "animal",
    "skills": [
     [

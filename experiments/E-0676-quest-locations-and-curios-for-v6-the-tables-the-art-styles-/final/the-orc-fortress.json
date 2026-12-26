@@ -281,7 +281,7 @@
   },
   {
    "name": "Golden armour full of clubs",
-   "concept": "A king's golden armour standing open at the neck like a vase, stuffed with the orcs' wooden clubs.",
+   "concept": "A king's armour of pure gold, covered with rubies, used by the orcs as a stand for two dirty wooden clubs.",
    "kind": "thing",
    "skills": [
     [
@@ -302,21 +302,21 @@
     "Stolen door dining hall",
     "Yard of red shields"
    ],
-   "after": "Only a heap of wooden clubs is left."
+   "after": "Only the two dirty wooden clubs are left on the ground."
   },
   {
    "name": "Stolen saint with coats",
-   "concept": "A wooden saint with a soft golden glow, used as a coat stand, dirty orc coats hanging from both her arms.",
+   "concept": "A wooden saint used as a coat stand by the orcs, her warm golden glow falling on a soft bed of furs beside her.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "takes the coats off and prays with everyone in her light",
+     "takes the coats off her and lets everyone rest in her light",
      "Work, then all Rest"
     ],
     [
      "Artistry",
-     "cleans and repaints her face, and her light heals everyone",
+     "cleans and repaints her face, and her light heals everyone on the furs",
      "Work, then all Rest"
     ]
    ],
@@ -327,21 +327,21 @@
     "Raiders' bunk hall",
     "Tribute cellar"
    ],
-   "after": "The saint stands there free of the coats, and her glow has faded."
+   "after": "The saint stands there free of the coats, her glow has faded, and the furs are crumpled."
   },
   {
-   "name": "Tub of war paint",
-   "concept": "A wooden tub full of blood-red war paint with a big brush, ready for the orcs' next battle.",
+   "name": "Cauldron of war brew",
+   "concept": "A black cauldron of boiling red war brew, its red steam streaming into four orc axes that hang above it and glow with its power.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "stirs in white until it is pink, for nobody fears a pink orc",
+     "Cooking",
+     "thickens the brew with flour and milk until it is only porridge",
      "Work"
     ],
     [
      "Alchemy",
-     "adds an itching powder that also turns it pink",
+     "pours in a powder that kills its magic and turns it into pink slime",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Raiders' bunk hall",
     "Weapon tree armoury"
    ],
-   "after": "The paint in the tub is as pink as a pig."
+   "after": "The cauldron is full of cold, thick pink mush, and the four axes above it are dull and rusty."
   },
   {
    "name": "Turning spiked logs",
-   "concept": "Two spiked logs, one above the other in a frame, turning against each other like a giant laundry press.",
+   "concept": "Two spiked logs in a frame that stands across the path, spinning against each other and tearing at everyone who passes between them.",
    "kind": "thing",
    "skills": [
     [
@@ -377,7 +377,7 @@
     "Stake-lined road",
     "Battering ram shed"
    ],
-   "after": "The two logs stand still, with a thick block of wood stuck between them.",
+   "after": "The two logs stand still and wide apart, held by a thick block of wood, and the way between them is free.",
    "classic": "spiked log"
   },
   {
@@ -407,7 +407,7 @@
   },
   {
    "name": "Orc with an iron handshake",
-   "concept": "A huge orc man holding out his hand to every guest, crushed iron cups lying around his feet.",
+   "concept": "A huge grinning orc man on the path, grabbing the hand of everyone who passes and crushing it, crushed iron cups around his feet.",
    "kind": "person",
    "skills": [
     [

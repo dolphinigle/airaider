@@ -204,7 +204,7 @@
   },
   {
    "name": "Blindfolded warden",
-   "concept": "An elf woman in leaf-green leather on guard beside a stone block, her own eyes covered with a cloth against the basilisk.",
+   "concept": "An elf woman in leaf-green leather, standing guard with a spear beside a stone block, her own eyes covered with a cloth.",
    "kind": "person",
    "skills": [
     [
@@ -329,19 +329,19 @@
    "after": "The stone is empty, with a heap of broken eggshells beside it."
   },
   {
-   "name": "Wardens' water barrel",
-   "concept": "The wardens' only water barrel, standing on a wooden trestle in the desert, with a row of cups beside it.",
-   "kind": "thing",
+   "name": "Warden in a hammock",
+   "concept": "An elf warden, red as a lobster from the sun, snoring in a hammock between two poles, his bow and arrows dropped on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Survival",
-     "pulls out the plug, so that the wardens have to fight thirsty",
+     "ties the hammock shut with a hunter's knot and takes the bow",
      "Work"
     ],
     [
-     "Ranged",
-     "shoots a hole in it, so that the wardens have to fight thirsty",
-     "Attack"
+     "Doctor",
+     "drips a sleeping potion into his open mouth, ties him in and takes the bow",
+     "Work"
     ]
    ],
    "holds": [
@@ -351,11 +351,11 @@
     "Green awning camp",
     "Stone log gully"
    ],
-   "after": "The barrel is empty, with one last drop at its bottom and the earth below it dark and wet."
+   "after": "The hammock is tied shut around him like a sausage, only his red, snoring nose looks out, and his bow and arrows are gone."
   },
   {
    "name": "Coughing stone tree",
-   "concept": "An old stone tree with a face, coughing out clouds of sharp stone dust.",
+   "concept": "An old stone tree with a face, coughing thick clouds of sharp stone splinters right across the way.",
    "kind": "person",
    "skills": [
     [
@@ -377,7 +377,7 @@
     "Rainbow logs",
     "Crystal-lined log"
    ],
-   "after": "The stone tree smiles with closed eyes, and no dust comes out of its mouth."
+   "after": "The stone tree smiles with closed eyes, and nothing comes out of its mouth."
   },
   {
    "name": "Warden with ringing stones",
@@ -406,7 +406,7 @@
   },
   {
    "name": "Green basilisk",
-   "concept": "A big green lizard with a red rooster's comb, its yellow eyes wide open and glowing to turn somebody to stone.",
+   "concept": "A big green lizard with a red rooster's comb, a yellow beam shooting from its eyes across the path and turning everything to stone.",
    "kind": "animal",
    "skills": [
     [

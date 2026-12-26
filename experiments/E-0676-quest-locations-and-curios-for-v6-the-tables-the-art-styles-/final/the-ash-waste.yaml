@@ -102,7 +102,7 @@ curios:
   after: He sits on the crate with a sour face, shackled hand and foot, and cannot reach his chicken any more.
   classic: cruel jailer; shackled hand and foot
 - name: Fire cactus
-  concept: A grey cactus as tall as a person, with three big flowers that glow like red coals.
+  concept: A grey cactus as tall as a person, with three big glowing flowers that sparkle like red rubies.
   kind: thing
   skills:
   - [Nature, "cuts the flowers at the right place, so that they keep glowing", Work]
@@ -139,16 +139,16 @@ curios:
   rooms: ["Captives' camp", Ash sieves]
   after: The barrel is empty, and one last drop hangs from the open tap.
 - name: Old catapult
-  concept: An old wooden catapult with its throwing arm down and a heap of big rocks beside it.
+  concept: An old wooden catapult, its arm pulled down and loaded with a big rock, pointing straight at a demon watchtower built of bones.
   kind: thing
   skills:
-  - [Ranged, "aims well and sends the rocks into the demons' camp", Work]
-  - [Mining, "picks the heaviest rocks and sends them into the demons' camp", Work]
+  - [Ranged, aims well and lets the rock fly at the watchtower, Work]
+  - [Mining, swaps the rock for a heavier one and lets it fly at the watchtower, Work]
   holds: [next fight easier]
   rooms: ["Overseers' tower", Ash sieves, Ash dunes]
-  after: The arm of the catapult stands straight up, and the heap of rocks is gone.
+  after: The arm of the catapult stands straight up, and the watchtower is only a heap of bones with a big rock on it.
 - name: Whirl of hot ash
-  concept: A spinning tower of hot grey ash and sparks, twice as high as a person.
+  concept: A roaring whirlwind of hot ash, twice as high as a person, racing to and fro over the path and hurling glowing stones around.
   kind: thing
   skills:
   - [Nature, turns the wind against it until it falls apart, Attack]
@@ -157,7 +157,7 @@ curios:
   rooms: [Glowing cracks, Giant ribs, Ash dunes]
   after: Only a still, round heap of grey ash is left.
 - name: Burning signal basket
-  concept: An iron basket of fire on a tall pole, sending up thick red smoke that calls the demons from far away.
+  concept: An iron basket of fire on a tall pole, its thick red smoke forming a giant hand that points straight down at the squad.
   kind: thing
   skills:
   - [Survival, smothers the fire with a shovel of ash, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: ["Overseers' tower", Ore shed]
   after: The basket on the pole is full of grey ash, without any fire or smoke.
 - name: Fire lizard
-  concept: A grey lizard as big as a horse, its jaws wide open to spit fire and its throat glowing red.
+  concept: A grey lizard as big as a horse, standing on the path and lashing its long burning tongue at whoever walks by.
   kind: animal
   skills:
   - [Roguery, creeps up behind it and ties its jaws shut, Walk]

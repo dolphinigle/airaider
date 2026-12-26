@@ -305,18 +305,18 @@
    "after": "It sits on its rock looking pleased, with eight bare legs."
   },
   {
-   "name": "Frame of clean webs",
-   "concept": "A wooden frame with fresh white webs stretched on it like cloth, and a pot of green ointment in front.",
+   "name": "Silk hammock",
+   "concept": "A wide, soft hammock of white spider silk between two wooden posts, with a fat pillow and a thick warm blanket in it.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "bandages everyone's wounds with clean web, which stops the blood",
+     "binds everyone's wounds and puts them to bed one after the other",
      "Work, then all Rest"
     ],
     [
      "Spirit",
-     "says the old healers' blessing and lays web on everyone's wounds",
+     "says an evening blessing, and everyone sleeps deeply and well",
      "Work, then all Rest"
     ]
    ],
@@ -327,21 +327,21 @@
     "Weavers' glade",
     "Wrapped watchtower"
    ],
-   "after": "The wooden frame is empty, and so is the pot."
+   "after": "The silk hammock hangs crumpled and empty, with the blanket trailing on the ground."
   },
   {
-   "name": "Big wooden fly",
-   "concept": "A giant fly of painted wood with tin wings, standing on a pole, built by hunters to fool the spiders.",
-   "kind": "thing",
+   "name": "Fire drake in webs",
+   "concept": "A lean red drake tied down with spider silk, breathing fire at two giant spiders, which shrink back from it.",
+   "kind": "animal",
    "skills": [
     [
-     "Artistry",
-     "makes it buzz and dance, and the spiders waste their silk on it",
+     "Animal Handling",
+     "calms it with a low voice and pulls the silk off",
      "Work"
     ],
     [
      "Crafting",
-     "winds up its wings, and the spiders waste their silk on it",
+     "saws through the tight silk ropes one after the other",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Sail webs",
     "Silk bridge gully"
    ],
-   "after": "The wooden fly is wrapped from head to tail in thick white silk."
+   "after": "The drake stands proud and free among rags of silk, and the two spiders lie on their backs with smoking legs."
   },
   {
    "name": "Spitting spider",
@@ -406,7 +406,7 @@
   },
   {
    "name": "Praying mantis",
-   "concept": "A green mantis, taller than a person, with both sickle arms raised to strike.",
+   "concept": "A green mantis, taller than a person, slashing both its sickle arms at everyone who passes.",
    "kind": "animal",
    "skills": [
     [

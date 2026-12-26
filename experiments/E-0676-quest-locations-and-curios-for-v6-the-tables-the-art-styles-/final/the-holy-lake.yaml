@@ -121,7 +121,7 @@ curios:
   after: The table is empty except for a few drops of wax.
   classic: candles
 - name: Lady of the lake
-  concept: A beautiful pale woman of water and light, sitting on a flat rock with a shining sword across her knees.
+  concept: A beautiful pale woman of water and light on a flat rock, holding out on both hands a golden sword covered with pearls and jewels.
   kind: person
   skills:
   - [Negotiation, promises her that the sword will only defend the weak, Talk]
@@ -140,16 +140,16 @@ curios:
   rooms: ["Pilgrims' pier", Round bridge]
   after: She kneels smiling beside the empty tub, with the ladle lying across its edge.
 - name: Spirits' lantern boat
-  concept: A small wooden boat on two trestles, carrying a huge unlit paper lantern that lures spirits away.
+  concept: A small boat on two trestles with a huge glowing paper lantern, water spirits flying into it like moths, two of them already caught inside.
   kind: thing
   skills:
-  - [Magic, lights the lantern with a blue spell that spirits cannot resist, Attack]
-  - [Survival, lights the lantern with flint and dry grass, Work]
+  - [Magic, "makes the light so strong that all the others fly in, and shuts the lid", Attack]
+  - [Survival, "feeds the flame with dry grass until all the others fly in, and shuts the lid", Work]
   holds: [next fight easier]
   rooms: ["Pilgrims' pier", Painted boat hall]
-  after: The lantern on the boat glows brightly, and a swarm of small blue spirit lights circles around it.
+  after: The lid of the lantern is shut, and a dozen sulky little spirits stare out of it.
 - name: Fighting cranes
-  concept: Two huge white cranes made of mist, fighting beak to beak, with feathers as sharp as knives flying all around.
+  concept: Two huge white cranes made of mist, fighting beak to beak on the path, a storm of feathers as sharp as knives flying across it.
   kind: animal
   skills:
   - [Animal Handling, steps between them and calms both with slow hands, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Fishing hut on stilts, Round bridge]
   after: He sits there beaming, with a huge fish in both arms and no more glow around his hand.
 - name: Water horse
-  concept: A dark green horse with dripping water weed for a mane, stamping its wet hooves and showing teeth as sharp as a pike's.
+  concept: A dark green horse with dripping water weed for a mane, rearing up on the path and biting with teeth as sharp as a pike's.
   kind: animal
   skills:
   - [Smithing, "touches it with a cold iron horseshoe, which tames every water horse", Work]

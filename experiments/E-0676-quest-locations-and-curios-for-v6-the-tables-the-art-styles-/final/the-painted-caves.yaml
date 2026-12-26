@@ -138,18 +138,18 @@ curios:
   rooms: [Cave mouth of hands, Hide tent cave, Hall of red bulls]
   after: The fire has burned down to ashes, and the spit is bare.
   classic: campfire
-- name: Skull of war paint
-  concept: The upturned skull of a cave bear, full of white war paint, with bone brushes sticking in it.
+- name: Skull of fire paint
+  concept: A cave bear's skull full of glowing red war paint, and leaning on it a club whose painted end burns with bright flames.
   kind: thing
   skills:
-  - [Artistry, paints everyone a face that scares even brave warriors, Work]
-  - [Lore, paints everyone with the signs that this tribe fears, Work]
+  - [Artistry, "paints everyone's weapons with it, so that they burn as well", Work]
+  - [Lore, "draws the old fire sign on everyone's weapons with it, and they burn as well", Work]
   holds: [next fight easier]
   rooms: [Hide tent cave, "Painters' cave"]
-  after: The skull is empty, with white smears in it and the brushes lying in front.
+  after: The skull is empty, with red smears in it, and the club leaning on it is plain dark wood.
   classic: war paint pot
 - name: Painted archers
-  concept: A standing rock with a row of small painted hunters, who shoot real little arrows out of the stone.
+  concept: A standing rock with a row of painted hunters, whose real arrows fly out of the stone in a thick hail right across the path.
   kind: thing
   skills:
   - [Alchemy, washes their painted bows away with vinegar, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Painted dripstones, Cave of bear skulls, "Painters' cave"]
   after: The lion is flat paint again and sleeps with closed eyes, and she has put her brush down.
 - name: Sabre-toothed cat
-  concept: A big sandy cat with two teeth as long as daggers, crouching low and ready to jump.
+  concept: A big sandy cat with two teeth as long as daggers, standing on the path and striking with its claws at whoever comes along.
   kind: animal
   skills:
   - [Tailoring, "stuffs an old hide like a bison, and it pounces on that instead", Work]

@@ -83,7 +83,7 @@ curios:
   rooms: [Cliff wall top, Stone thrower terrace]
   after: There is a square gap between the arrows in the barrel, and the box is gone.
 - name: Last guard at the post
-  concept: A dragonkin man in a faded guard's uniform, saluting stiffly beside a flagpole whose flag has long rotted away.
+  concept: A dragonkin guard in a ragged old uniform beside a flagpole full of scratched day marks, saluting the squad with pleading, tired eyes.
   kind: person
   skills:
   - [Leadership, thanks him for his long service and dismisses him with a proper order, Talk]
@@ -93,7 +93,7 @@ curios:
   after: He leans on the flagpole and laughs with relief, his coat open and his hat waving in his hand.
   classic: last guard at the post
 - name: Pigeon post spy
-  concept: An elf woman in a guard's coat far too big for her, sitting on a wicker cage and tying a letter to a pigeon's leg.
+  concept: An elf spy in a false moustache and a far too big guard's coat, sitting on a cage, tying a map to a pigeon's leg.
   kind: person
   skills:
   - [Intimidation, roars at her to drop the letter and hold out her hands, Angry]
@@ -111,15 +111,15 @@ curios:
   holds: [material]
   rooms: [Ledge below the towers, High stone bridge]
   after: The gargoyle's chest is dark and hollow.
-- name: Stack of board games
-  concept: A wooden bench with a high stack of board games, all carved by bored guards on their long night watches.
+- name: Guards' winter clothes
+  concept: "A wooden bench stacked high with the guards' winter clothes: thick new cloaks, fur hats and leather boots."
   kind: thing
   skills:
-  - [Tailoring, sews a little bag for the pieces of every game, Work]
-  - [Lore, knows the rules of them all and takes the good ones, Work]
+  - [Tailoring, picks the best cloaks and rolls them up tightly, Work]
+  - [Survival, "knows what everybody needs on a cold road, and packs it up", Work]
   holds: [goods]
   rooms: ["Round guards' room", Covered bridge]
-  after: The wooden bench is empty except for one lost die.
+  after: The wooden bench is empty except for one lost glove.
 - name: General with real medals
   concept: A stone general from the waist up, on a stone base, his chest covered with real gold medals.
   kind: thing
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Round guards' room", Stone thrower terrace]
   after: The kettle is empty over grey ashes, and the mugs lie around it.
-- name: Crate of wing chains
-  concept: An open crate of thin iron chains with a weight at each end, made to be thrown around a gargoyle's wings.
+- name: Loaded catapult
+  concept: A big wooden catapult, pulled back and loaded with a boulder, aimed at two stone gargoyles asleep on a piece of wall.
   kind: thing
   skills:
-  - [Smithing, mends the rusty links and gives everyone a chain, Work]
-  - [Ranged, teaches everyone to throw them around a pair of stone wings, Work]
+  - [Smithing, "oils its rusty hook, and the boulder flies", Work]
+  - [Ranged, takes careful aim and lets the boulder fly, Work]
   holds: [next fight easier]
-  rooms: [Arrow store, First watchtower]
-  after: The crate is empty.
+  rooms: [Cliff wall top, First watchtower]
+  after: The arm of the catapult stands up straight, and the two gargoyles are a heap of rubble under the boulder.
 - name: Tiny gargoyles
-  concept: A broken pillar crowded with stone gargoyles no bigger than cats, showing their teeth and ready to jump on everyone.
+  concept: A broken pillar crowded with stone gargoyles no bigger than cats, all pelting everybody who goes by with broken roof tiles.
   kind: animal
   skills:
   - [Artistry, hums a lullaby until the last of them nods off, Work]
@@ -167,14 +167,14 @@ curios:
   after: The stone dog holds only a short end of rope, and the bell hangs still.
   classic: alarm bell
 - name: Hurt griffin
-  concept: A golden griffin on a heap of straw, one wing bleeding, striking with its claws at everybody who comes near.
+  concept: A golden griffin with one bleeding wing, rearing up on the path and striking with its claws at everybody who goes by.
   kind: animal
   skills:
   - [Doctor, "waits until it is tired, then cleans and bandages its wing", Work]
   - [Animal Handling, calms it with a low voice and bandages its wing, Work]
   holds: ["danger: one injury"]
   rooms: [Ledge below the towers, Covered bridge]
-  after: It lies on the straw with a clean bandage around its wing, its beak resting on its claws.
+  after: It lies there quietly with a clean bandage around its wing, its beak resting on its claws.
 - name: Sleeping stone guard
   concept: A huge stone guard sitting fast asleep against a shut door in a stone frame, his helmet over his eyes.
   kind: person

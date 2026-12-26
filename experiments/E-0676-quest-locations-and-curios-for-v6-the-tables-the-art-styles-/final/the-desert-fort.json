@@ -177,7 +177,7 @@
   },
   {
    "name": "Last fort guard",
-   "concept": "An orc man in a faded blue coat, standing stiffly in a striped sentry box, buried in sand up to his knees.",
+   "concept": "An orc man in a faded blue coat in a striped sentry box, buried in sand up to his chest, reaching out for help.",
    "kind": "person",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Noon cannon",
-   "concept": "A little golden cannon on a marble pillar, with a burning glass above it, which fires it every day at noon.",
+   "concept": "A little cannon of pure gold set with blue jewels, on a marble pillar, a burning glass on a silver arm above it.",
    "kind": "thing",
    "skills": [
     [
@@ -333,18 +333,18 @@
    "classic": "campfire"
   },
   {
-   "name": "Telescope with a slate",
-   "concept": "A big brass telescope on three legs, with an empty slate and a piece of chalk hanging from it.",
-   "kind": "thing",
+   "name": "Soldier in a telescope",
+   "concept": "A soldier in a blue coat with his head stuck in the wide end of a big brass telescope, tugging at it in vain.",
+   "kind": "person",
    "skills": [
     [
      "Ranged",
-     "measures how far away every guard stands and marks it on the slate",
-     "Work"
+     "shoots at the telescope, and he faints at the terrible clang",
+     "Attack"
     ],
     [
      "Artistry",
-     "draws every post and every guard on the slate",
+     "paints a roaring lion on the small glass, and he faints with fright",
      "Work"
     ]
    ],
@@ -355,12 +355,12 @@
     "Soldiers' sleeping roof",
     "Mud-brick fort gate"
    ],
-   "after": "The slate is covered with a neat little plan of the whole fort.",
+   "after": "He lies flat on his back in a faint, the telescope still on his head.",
    "classic": "telescope to see the enemy"
   },
   {
    "name": "Boots full of scorpions",
-   "concept": "A wooden boot rack with six army boots on it, black scorpions crawling out of every one.",
+   "concept": "A wooden rack with six army boots on it, black scorpions streaming out of every one like a carpet right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -410,7 +410,7 @@
   },
   {
    "name": "Biting water donkey",
-   "concept": "A grey donkey with two empty water kegs on its back, its ears flat and its big yellow teeth bared at everyone.",
+   "concept": "A grey donkey with two empty water kegs on its back, standing on the path and biting at whoever comes with big yellow teeth.",
    "kind": "animal",
    "skills": [
     [

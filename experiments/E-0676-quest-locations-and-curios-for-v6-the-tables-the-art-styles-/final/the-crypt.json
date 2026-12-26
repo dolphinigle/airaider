@@ -203,7 +203,7 @@
   },
   {
    "name": "Necromancer in a coffin",
-   "concept": "An elf man in a black robe and a nightcap, taking his midday nap in an open coffin with a pillow and a blanket.",
+   "concept": "An elf necromancer in a black robe and a nightcap, napping in an open coffin and hugging his glowing green skull staff.",
    "kind": "person",
    "skills": [
     [
@@ -224,7 +224,7 @@
     "Coffin chamber",
     "Shroud room"
    ],
-   "after": "He is wide awake and very cross, strapped into the coffin over his blanket, with his wrists tied together."
+   "after": "He is wide awake and very cross, strapped into the coffin with his wrists tied together, his skull staff broken in two."
   },
   {
    "name": "Silver cobwebs",
@@ -278,7 +278,7 @@
   },
   {
    "name": "Enchanted armour",
-   "concept": "A suit of silver armour on a wooden stand, blue runes glowing all over it, its gloves closed into fists.",
+   "concept": "A splendid suit of silver armour on a wooden stand, trimmed with gold, blue jewels and runes shining all over it.",
    "kind": "thing",
    "skills": [
     [
@@ -330,17 +330,17 @@
   },
   {
    "name": "Rack of holy maces",
-   "concept": "A wooden rack of heavy iron maces, their heads shaped like little churches.",
+   "concept": "A wooden rack of heavy silver maces shaped like little churches, holy white light streaming out of every one.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "gives everyone a mace and shows how to break bones with it",
+     "gives everyone a shining mace and shows how to break bones with it",
      "Work"
     ],
     [
      "Spirit",
-     "blesses the maces and gives one to everyone",
+     "says a blessing over the shining maces and gives one to everyone",
      "Work"
     ]
    ],
@@ -355,7 +355,7 @@
   },
   {
    "name": "Black funeral lilies",
-   "concept": "A stone vase of giant black lilies, puffing clouds of yellow poison dust out of their open blossoms.",
+   "concept": "A stone vase of giant black lilies, puffing thick yellow clouds of poison dust out of their blossoms right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Angry tomb lion",
-   "concept": "A living stone lion from the foot of a tomb, crouching with bared teeth and one heavy paw lifted.",
+   "concept": "A living stone lion standing on the path with bared teeth, striking out with its heavy paw at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

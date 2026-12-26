@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Moon woodcutter
-  concept: A bare-chested man with an axe, sitting exhausted beside a little golden tree whose cuts close again at once.
+  concept: An exhausted bare-chested man with an axe, looking to the squad for help beside a little golden tree whose cuts close again at once.
   kind: person
   skills:
   - [Nature, "finds the one root that always heals the tree, and cuts it", Work]
@@ -138,18 +138,18 @@ curios:
   holds: [heals the squad]
   rooms: [Elixir kitchen, Golden flower wood]
   after: It stands there contentedly with folded paws, and the mortar is empty.
-- name: Hourglass of slow time
-  concept: An hourglass as tall as a person, its silver moon dust falling so slowly that you can count every grain.
+- name: Guard in an hourglass
+  concept: A giant hourglass with a furious palace guard trapped inside, already up to his chest in the silver moon dust that pours down on him.
   kind: thing
   skills:
-  - [Magic, puts its slow time on the guards with a spell, Attack]
-  - [Lore, "reads the signs on it, and turns it so that time runs slowly for the guards", Work]
+  - [Magic, makes the dust pour down faster with a spell, Attack]
+  - [Lore, "reads the signs on it and turns the right ring, and the dust pours faster", Work]
   holds: [next fight easier]
   rooms: ["Star watchers' terrace", Corridor of moon windows]
-  after: The silver dust hangs quite still in the middle of the glass.
+  after: All the dust has run down, and the guard sleeps peacefully in it, buried up to his chin.
   classic: hourglass
 - name: Whirling moon rocks
-  concept: A jade post with a dozen sharp white rocks whirling around it through the air.
+  concept: A jade post with a dozen sharp white rocks whirling around it through the air, right across the path.
   kind: thing
   skills:
   - [Magic, "gives the rocks their weight back, and they drop", Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Moon silk weaving room, Golden flower wood]
   after: She laughs behind her long sleeve, and the bell lies forgotten on the ground.
 - name: Whirling star globe
-  concept: A star globe of sharp bronze rings on a stand, as high as a person, spinning so fast that it whistles.
+  concept: A star globe higher than a person, its sharp bronze rings spinning so wide that they slice right across the path.
   kind: thing
   skills:
   - [Lore, "turns the pointer to today's date, and the rings stop", Work]

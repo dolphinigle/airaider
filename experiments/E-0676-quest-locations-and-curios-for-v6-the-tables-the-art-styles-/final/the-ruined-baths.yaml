@@ -123,7 +123,7 @@ curios:
   after: The dry fountain is empty except for one small, moth-eaten rug.
   classic: carpets
 - name: Ghost emperor in a bathtub
-  concept: A see-through, pale blue emperor sitting in a dry bathtub with a golden crown on his head, shivering and waiting for hot water.
+  concept: A heavy golden crown set with jewels, held out by a see-through, pale blue emperor who sits shivering in a dry bathtub.
   kind: person
   skills:
   - [Spirit, "fills his tub with warm holy light, and he gives the crown as thanks", Attack]
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Lamp sellers' steam room", Fig tree hall]
   after: The rack is empty and the stove is cold, with a heap of used towels beside it.
-- name: Guards' knife stand
-  concept: A wooden stand with twelve curved knives hanging on it in a row, left there by the guards while they rest.
+- name: Poisoned knives
+  concept: The guards' weapon stand with twelve curved knives and two spiked helmets, fresh green poison dripping from every blade.
   kind: thing
   skills:
-  - [Smithing, files deep notches into every edge, Work]
-  - [Melee, knocks the blades against each other until they are full of notches, Attack]
+  - [Smithing, burns off the poison and files deep notches into every edge, Work]
+  - [Melee, knocks the blades against each other until they are dry and full of notches, Attack]
   holds: [next fight easier]
   rooms: [Carpet roll store, Headless statue corridor]
-  after: The twelve knives hang there blunt and full of notches.
+  after: The twelve knives hang there under the helmets, dry, blunt and full of notches.
 - name: Steaming stone lid
-  concept: A round stone lid full of holes on a low well, scalding steam shooting out of every hole.
+  concept: A low well with a stone lid full of holes, scalding steam hissing out of every hole and right across the path.
   kind: thing
   skills:
   - [Survival, plugs every hole with wet clay, Work]
@@ -159,16 +159,16 @@ curios:
   rooms: ["Lamp sellers' steam room", Carpet roll store, Fig tree hall]
   after: Every hole is closed with a lump of clay, and there is no more steam.
 - name: Shouting carpet seller
-  concept: A catfolk man in a gold waistcoat, a rug over his arm and his mouth wide open, shouting so loudly that every guard will come.
+  concept: A catfolk man in a gold waistcoat, shouting for the guards through a big brass speaking horn and pointing at the squad.
   kind: person
   skills:
   - [Leadership, tells him that the king wants to buy a rug in secret, Talk]
-  - [Cooking, "gives him a toffee so sticky that he cannot open his mouth", Work]
+  - [Cooking, gives him a toffee so sticky that he cannot open his mouth, Work]
   holds: ["danger: next fight harder"]
   rooms: [Broken water bridge, Fallen bath gate]
-  after: He stands there with his mouth closed and a blissful smile, stroking the rug on his arm.
+  after: He stands there with his mouth closed and a blissful smile, the brass horn on the ground at his feet.
 - name: Attacking carpet
-  concept: A striped carpet rearing up like a cobra, ready to roll up the next person who steps near it.
+  concept: A striped carpet rearing up like a cobra in the middle of the path and whipping its fringed end at everybody who passes.
   kind: thing
   skills:
   - [Melee, "beats the dust out of it like at spring cleaning, until it gives up", Attack]

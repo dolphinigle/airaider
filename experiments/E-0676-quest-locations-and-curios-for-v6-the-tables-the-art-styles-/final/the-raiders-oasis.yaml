@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Clay oven kitchen, Oasis pool]
   after: The glasses are empty, the plate has only crumbs on it, and no steam comes from the pot.
-- name: Lion skin on a stand
-  concept: The shaggy skin of a desert lion on a wooden stand, its jaws wide open, for every camel and raider here fears lions.
-  kind: thing
+- name: Raider stuck in a jar
+  concept: An armed raider stuck bottom first in a big clay jar, arms and legs in the air, red with rage, his sabre on the ground.
+  kind: person
   skills:
-  - [Tailoring, sews it into a lion costume that frightens the raiders and their camels, Work]
-  - [Artistry, slips into it and practises the roar and walk of a real lion, Work]
+  - [Tailoring, "sews his sleeves to his trouser legs, so that he cannot climb out", Work]
+  - [Athletics, pushes him in deeper and ties his hands to his boots, Work]
   holds: [next fight easier]
-  rooms: [Loot hill, Striped tents]
-  after: The wooden stand is bare.
+  rooms: [Mud hut lane, Striped tents, Loot hill]
+  after: He sulks deep in the jar, his hands and boots tied together in the air, and the sabre is gone.
 - name: Angry stone sun
-  concept: A stolen stone sun with an angry face on a thick foot, so hot that it burns everyone who passes.
+  concept: A stone sun with an angry face on a thick foot, glowing red-hot and shooting long flames right across the path.
   kind: thing
   skills:
   - [Magic, cools the hot stone down with a spell, Attack]
@@ -157,7 +157,7 @@ curios:
   rooms: [Loot hill, Mud hut lane, Skull post dunes]
   after: The stone sun is grey and cool, and its face has closed its eyes.
 - name: Guard asleep against gong
-  concept: A wolfkin woman in raider's clothes, asleep on a stool with her back against a big bronze gong in a wooden frame.
+  concept: A wolfkin woman in raider's clothes, asleep on a stool that is tipping over backwards, her head almost touching a big bronze gong.
   kind: person
   skills:
   - [Roguery, creeps up and lifts the gong down onto a cushion, Walk]
@@ -167,7 +167,7 @@ curios:
   after: She sleeps on against the empty frame, and the gong lies on a cushion beside her.
   classic: sleeping guard
 - name: Giant scorpion
-  concept: A black scorpion as big as a dog with its sting raised, in front of an empty clay jar lying on its side.
+  concept: A black scorpion as big as a dog, darting out of a fallen clay jar and striking its sting at every leg on the path.
   kind: animal
   skills:
   - [Survival, pushes it into the jar with a long forked stick, Work]

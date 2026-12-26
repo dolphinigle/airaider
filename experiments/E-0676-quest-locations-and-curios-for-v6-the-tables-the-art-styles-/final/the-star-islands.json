@@ -179,7 +179,7 @@
   },
   {
    "name": "Knight from another age",
-   "concept": "A woman in golden armour from another age, sitting on a stone with star dust on her shoulders, still waiting for her king's orders.",
+   "concept": "A lost-looking woman in golden armour from another age, sitting on a stone, thick star dust on her shoulders, one hand raised to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -334,18 +334,18 @@
    "after": "The little moon has closed its eyes and glows only faintly."
   },
   {
-   "name": "Star fire forge",
-   "concept": "An anvil beside a stone bowl of white star fire, with a hammer and tongs leaning against it.",
+   "name": "Star fire swords",
+   "concept": "A stone bowl of white star fire with three swords stuck in it, their blades glowing as bright as the sun.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "hardens everyone's blades in the star fire",
+     "hardens everyone's blades in the star fire and takes the three swords along",
      "Work"
     ],
     [
      "Melee",
-     "draws every weapon through the star fire until it glows",
+     "draws every weapon through the star fire until it glows, and takes the three swords along",
      "Work"
     ]
    ],
@@ -360,7 +360,7 @@
   },
   {
    "name": "Star jellyfish",
-   "concept": "Six glowing pink jellyfish floating around a crooked rock, with long threads that sting.",
+   "concept": "Six glowing pink jellyfish floating out from a crooked rock over the path, their long threads stinging and sparking right across the way.",
    "kind": "animal",
    "skills": [
     [
@@ -411,7 +411,7 @@
   },
   {
    "name": "Little black hole",
-   "concept": "A round black hole as big as a shield, floating above a stone pillar, a boot and a lantern circling around it.",
+   "concept": "A round black hole above a stone pillar, dragging everybody who passes towards it, a boot and a lantern already whirling around it.",
    "kind": "thing",
    "skills": [
     [
@@ -436,7 +436,7 @@
   },
   {
    "name": "Broken portal stone",
-   "concept": "A tall stone ring for travelling between the islands, dark, with three pieces broken out of it and lying at its foot.",
+   "concept": "A tall stone portal across the whole way, its opening shut by a wall of black glass, three pieces broken out of its frame.",
    "kind": "thing",
    "skills": [
     [
@@ -458,7 +458,7 @@
     "Tentacle-bound islands",
     "Blue crystal island"
    ],
-   "after": "The stone ring is whole again, and full of bright blue light.",
+   "after": "The portal is whole again, and the black glass is gone from its wide open middle, which shines bright blue.",
    "classic": "portal stone"
   }
  ]

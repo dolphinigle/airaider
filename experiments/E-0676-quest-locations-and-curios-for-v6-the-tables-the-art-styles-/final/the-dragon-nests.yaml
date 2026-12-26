@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Giant root arch, Fern hollow]
   after: The eggshell is empty, with a dark red ring around its inside.
-- name: Tub of fireproof clay
-  concept: A wooden tub of wet grey clay with a brush in it, and beside it a shield, burned black except where clay covers it.
-  kind: thing
+- name: Drake tangled in ropes
+  concept: A big green drake, hopelessly tangled from head to tail in the ropes of a broken wooden winch, its wings tied to its sides.
+  kind: animal
   skills:
-  - [Survival, "rubs clay on everyone's shields and clothes against the dragons' fire", Work]
-  - [Alchemy, "mixes salts into the clay and paints everyone's shields with it", Work]
+  - [Survival, pulls the ropes tight and ties a last good knot around its snout, Work]
+  - [Alchemy, drips sleeping potion on its nose and ties a last good knot around its snout, Work]
   holds: [next fight easier]
   rooms: [Kobold huts, Rope lifts]
-  after: The tub is scraped empty, with the dry brush lying in it and the burned shield still beside it.
+  after: It lies there like a parcel, its snout tied shut with a big bow, and sleeps.
 - name: Drake with a cold
-  concept: A red drake as big as a horse, with watery eyes and its nose in the air, about to sneeze fire.
+  concept: A red drake as big as a horse, with watery eyes and a swollen nose, sneezing a cloud of fire right across the way.
   kind: animal
   skills:
   - [Doctor, rubs a cooling ointment on its nose, Work]
@@ -166,11 +166,11 @@ curios:
   rooms: [Branch road, Rope lifts]
   after: He sits on his stool with a happy grin, and the rattle lies forgotten on the ground.
 - name: Spiked tree trap
-  concept: A thin tree bent down to the ground by a tight rope, with a board of long spikes tied to its top.
+  concept: A bent young tree beside the way, jerking on a tight rope and slamming a board of long spikes down across it again and again.
   kind: thing
   skills:
   - [Ranged, "shoots through the rope, and the tree whips up", Attack]
-  - [Survival, sets the trap off with a long stick, Work]
+  - [Survival, "cuts the rope with a knife on a long stick, and the tree whips up", Work]
   holds: ["danger: one injury"]
   rooms: [Giant root arch, Shed skin trees]
   after: The tree stands up straight again, with the spikes high in the air and the loose rope hanging down.

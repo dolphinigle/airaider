@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Chest on wheels
-  concept: A crude iron chest on four little wheels, with spikes all over it and a padlock as big as a loaf of bread.
+  concept: A crude iron chest on four little wheels, so full that gold coins stick out under its spiked lid, with a huge padlock.
   kind: thing
   skills:
   - [Roguery, picks the big padlock, Work]
@@ -92,7 +92,7 @@ curios:
   rooms: [Giant wheel yard, Plain of wheel tracks]
   after: She stands with one foot on the broken yoke, grinning and rolling her free shoulders.
 - name: Wheel thief
-  concept: A wolfkin man in dark clothes with a tool belt, his arms around a huge wagon wheel that he wants to roll away.
+  concept: A masked wolfkin man in dark clothes, sneaking away with a huge stolen wagon wheel in both arms.
   kind: person
   skills:
   - [Negotiation, "offers to help him with the wheel, and ties him to it", Talk]
@@ -110,15 +110,15 @@ curios:
   holds: [material]
   rooms: [Lone thorn tree, Beast pens]
   after: The wooden frame is empty, with a few cut cords hanging from it.
-- name: Barrel of brass buttons
-  concept: An open barrel full of shining brass buttons, cut off the coats of everybody whom the goblins have robbed.
+- name: Barrel of boots and belts
+  concept: An open barrel full of good leather boots, gloves and belts with shiny brass buckles, all taken from robbed travellers.
   kind: thing
   skills:
-  - [Tailoring, sorts them into sets and puts them into little bags, Work]
-  - [Smithing, hammers the bent ones flat and puts them all into little bags, Work]
+  - [Tailoring, sorts them into pairs and mends the torn seams, Work]
+  - [Smithing, hammers the bent buckles flat and packs everything up, Work]
   holds: [goods]
   rooms: [Robbed caravan camp, Plain of wheel tracks]
-  after: The barrel is empty except for one wooden button.
+  after: The barrel is empty except for one glove with a big hole.
 - name: Golden chair on wheels
   concept: A golden palace chair with red velvet, nailed onto a dirty handcart as a goblin's driving seat.
   kind: thing
@@ -138,16 +138,16 @@ curios:
   rooms: [Beast feeding place, Inside a war wagon, Kitchen wagon]
   after: The trunk is empty, with one long strip of bandage hanging over its edge.
 - name: Spiked war chariot
-  concept: A small two-wheeled chariot with long blades on its wheels, ready for the next battle.
+  concept: An orcs' war chariot with long blades on its two wheels, its driver fast asleep on the seat, a beer mug in his hand.
   kind: thing
   skills:
   - [Roguery, secretly pulls the pins out of both wheels, Work]
   - [Smithing, "knocks the iron axle through, and the wheels fall off", Work]
   holds: [next fight easier]
   rooms: [Giant wheel yard, Ring of spiked wagons]
-  after: The chariot lies on its belly in the dust, with both wheels fallen off.
+  after: The chariot lies on its belly in the dust with both wheels off, the driver still snoring with his legs in the air.
 - name: Fire ant hill
-  concept: A pointed hill of red earth, twice as high as a person, with glowing red ants as big as hands crawling all over it.
+  concept: A pointed hill of red earth, higher than a person, a wide stream of glowing red ants as big as hands pouring across the path.
   kind: thing
   skills:
   - [Cooking, lays a trail of sugar that leads them far away, Work]
@@ -165,7 +165,7 @@ curios:
   rooms: [Wagon roof walk, Ring of spiked wagons]
   after: He clings to the mast with his eyes shut tight, and the spyglass lies broken on the ground.
 - name: Chained horn beast
-  concept: A shaggy beast like a rhinoceros with three horns, its fur full of thistles, stamping and tearing at its thick chain.
+  concept: A shaggy beast like a rhinoceros with three horns, its fur full of thistles, lunging right across the path on its long chain.
   kind: animal
   skills:
   - [Animal Handling, calms it with a low voice and combs the thistles out, Work]

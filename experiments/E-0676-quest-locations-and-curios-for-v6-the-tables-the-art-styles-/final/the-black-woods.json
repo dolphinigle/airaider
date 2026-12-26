@@ -230,7 +230,7 @@
   },
   {
    "name": "Bleeding pine",
-   "concept": "The broken trunk of a black pine, twice as high as a person, with shining blood-red resin running down it.",
+   "concept": "The broken trunk of a black pine, twice as high as a person, glowing red resin hanging from it in big drops like rubies.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Monster book",
-   "concept": "A fat book with brown fur, yellow eyes and sharp teeth, growling on a wooden reading stand, held by a chain.",
+   "concept": "A fat furry book with yellow eyes, sharp teeth, golden corners and a big ruby on its cover, growling on a chained reading stand.",
    "kind": "animal",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The pot is scraped clean over cold ashes, and the bowls are empty."
   },
   {
-   "name": "Barrel of boar spears",
-   "concept": "An open barrel full of long boar spears with rusty points.",
+   "name": "Holy sword in a stump",
+   "concept": "A silver sword with a cross for its handle, stuck deep in a black tree stump, holy white light streaming from its blade.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "grinds the points sharp and gives everyone a spear",
+     "Melee",
+     "pulls the sword out with one mighty jerk",
      "Work"
     ],
     [
-     "Melee",
-     "picks the best spears and shows everyone how to use one",
+     "Smithing",
+     "splits the stump with iron wedges and takes the sword",
      "Work"
     ]
    ],
@@ -349,14 +349,14 @@
     "next fight easier"
    ],
    "rooms": [
-    "Lodge yard",
-    "Hunters' weapon room"
+    "Woodcutters' clearing",
+    "Lodge yard"
    ],
-   "after": "The barrel is empty except for one broken spear."
+   "after": "The black stump is split down the middle, and the sword and its light are gone."
   },
   {
    "name": "Loose log stack",
-   "concept": "A high stack of heavy logs held back by one frayed rope, about to roll down.",
+   "concept": "Heavy logs rolling off a high stack with a torn rope and tumbling right across the path, one after the other.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Chained werewolf",
-   "concept": "A snarling grey werewolf with red eyes, chained to an iron post, its long claws stretched out.",
+   "concept": "A snarling grey werewolf with red eyes, leaping on a long chain right across the path and slashing with its claws.",
    "kind": "animal",
    "skills": [
     [

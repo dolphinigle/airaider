@@ -338,18 +338,18 @@
    "after": "Only crumbs and the iron file are left on the plate."
   },
   {
-   "name": "Crate of spring shackles",
-   "concept": "An open crate full of shackles with strong springs, which snap shut at a touch.",
-   "kind": "thing",
+   "name": "Giant in a small cage",
+   "concept": "A giant man in prison grey, squeezed into a small iron cage, already bending two of its bars apart with his bare hands.",
+   "kind": "person",
    "skills": [
     [
      "Smithing",
-     "oils the springs and gives everyone a pair for the guards",
+     "breaks the lock, for he cannot wait to meet the guards again",
      "Work"
     ],
     [
      "Roguery",
-     "shows everyone how to snap them on a guard from behind",
+     "picks the lock, for he cannot wait to meet the guards again",
      "Work"
     ]
    ],
@@ -360,7 +360,7 @@
     "Yard of iron posts",
     "Double prison gate"
    ],
-   "after": "The crate is empty except for one pair that has snapped shut."
+   "after": "The cage door is open, and the giant sits before it, stretching his arms and grinning."
   },
   {
    "name": "Cook throwing cabbages",
@@ -389,7 +389,7 @@
   },
   {
    "name": "Wire with bells",
-   "concept": "A thin wire at knee height between two posts, hung with a row of little brass bells.",
+   "concept": "A thin wire at knee height between two posts right across the path, hung with a row of brass alarm bells.",
    "kind": "thing",
    "skills": [
     [
@@ -415,7 +415,7 @@
   },
   {
    "name": "Guard boar",
-   "concept": "A huge black boar in a spiked collar, chained to an iron post and grinding its long tusks.",
+   "concept": "A huge black boar in a spiked collar, chained to an iron post and slashing its long tusks at everyone who walks by.",
    "kind": "animal",
    "skills": [
     [
@@ -440,7 +440,7 @@
   },
   {
    "name": "Corrupt guard",
-   "concept": "A guard leaning on a barred gate between two posts, whistling, with one open hand held out behind his back.",
+   "concept": "A high barred gate right across the way, a whistling guard leaning on it with one open hand held out.",
    "kind": "person",
    "skills": [
     [

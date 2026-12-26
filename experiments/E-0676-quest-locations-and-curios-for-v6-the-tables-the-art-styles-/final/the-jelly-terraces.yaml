@@ -83,7 +83,7 @@ curios:
   rooms: [White stone trees, White stone curtain]
   after: The white stump has a deep square hole where the box was.
 - name: Elf as clothes line
-  concept: A handsome elf man standing with both arms stretched out, hung all over with wet cloths, because the dyers have run out of washing line.
+  concept: A handsome elf man used as a clothes line, wet cloths hanging from both his outstretched arms, looking at the squad for help.
   kind: person
   skills:
   - [Leadership, tells him that he is a swordsman and no clothes line, Talk]
@@ -92,7 +92,7 @@ curios:
   rooms: ["Dyers' splashed hut", "Bathers' pavilion"]
   after: He stands there laughing and rolling his shoulders, a red cloth around his neck, and the other cloths lie in a pile beside him.
 - name: Fake medicine seller
-  concept: A loud man in a top hat and a long scarf, sitting on a trunk and filling coloured jelly into medicine bottles.
+  concept: A sly man in a top hat and a long scarf on a trunk, secretly filling medicine bottles with slime from a dirty bucket.
   kind: person
   skills:
   - [Doctor, "asks him to swallow a big spoonful himself, and he gives up", Talk]
@@ -101,12 +101,12 @@ curios:
   rooms: [Foot of the terraces, "Bathers' pavilion"]
   after: He sits on his trunk with a red face, his hands roped together and his own scarf tied over his mouth.
   classic: snake-oil seller
-- name: Stone lace towel
-  concept: A bather's lace towel on a wooden stand, turned by the dripping water into fine, shining white stone.
+- name: Crystal lace towel
+  concept: A lace towel on a wooden stand, turned by the dripping water into white crystal that sparkles like diamonds.
   kind: thing
   skills:
-  - [Mining, taps the stone lace off in pieces with a small hammer, Work]
-  - [Lore, "knows where such stone breaks, and takes it off in big pieces", Work]
+  - [Mining, taps the crystal lace off in pieces with a small hammer, Work]
+  - [Lore, "knows where such crystal breaks, and takes it off in big pieces", Work]
   holds: [material]
   rooms: [Blue jelly cavern, Cave behind pink jelly]
   after: The wooden stand is bare, with a little white dust on it.
@@ -121,7 +121,7 @@ curios:
   after: The rack is empty, with only coloured rings where the pots stood.
   classic: dyes
 - name: Jelly woman with a ring
-  concept: A beautiful woman of clear violet jelly, looking crossly at a diamond ring that has sunk deep into her soft finger.
+  concept: A beautiful woman of clear violet jelly, holding up a huge sparkling diamond ring that has sunk into her soft finger.
   kind: person
   skills:
   - [Tailoring, winds a silk thread around her finger and draws the ring off, Work]
@@ -139,17 +139,17 @@ curios:
   rooms: ["Bathers' pavilion", Frozen jelly pools]
   after: The kettle is scraped clean over cold coals, and the bandages are gone.
 - name: Hungry giant frog
-  concept: An orange frog as big as a cow, licking its lips with a long tongue, because it loves to eat slimes.
+  concept: An orange frog as big as a cow, slurping up one slime with its long tongue while two others flee from it.
   kind: animal
   skills:
   - [Animal Handling, makes friends with it and ties a red scarf round its neck, Work]
   - [Ranged, shoots flies out of the air for it until it lets a red scarf be tied on, Attack]
   holds: [next fight easier]
   rooms: [Foot of the terraces, Blue jelly cavern]
-  after: It sits up eagerly with a red scarf around its neck, ready to come along.
+  after: It sits up eagerly with a red scarf around its neck, ready to come along, and the slimes are gone.
   classic: giant frog
 - name: Spitting jelly chimney
-  concept: A white stone chimney as high as a person, spitting hot red jelly in all directions.
+  concept: A white stone chimney as high as a person, hurling hot red lumps of jelly like cannonballs right across the path.
   kind: thing
   skills:
   - [Smithing, hammers an old iron pot tightly over its mouth, Work]
@@ -158,16 +158,16 @@ curios:
   rooms: [White stone curtain, White stone trees]
   after: An old iron pot sits upside down on the chimney, and nothing comes out.
 - name: Singing bather
-  concept: A big orc woman wrapped in a towel, standing on a white rock and singing so loudly that every slime on the mountain hears it.
+  concept: A big orc woman in a towel on a white rock, singing loudly and waving a crowd of slimes closer, which come creeping up.
   kind: person
   skills:
   - [Survival, warns her that loud songs bring down the snow, Talk]
   - [Negotiation, promises to listen to the whole song tomorrow, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Bathers' pavilion", Steaming yellow spring]
-  after: She stands on the rock in silence, with a finger on her lips.
+  after: She stands on the rock in silence, with a finger on her lips, and the slimes are gone.
 - name: Bear in a bath
-  concept: A huge wet brown bear sitting in a stone tub of yellow jelly and showing its teeth, for it does not share.
+  concept: A huge wet brown bear in a stone tub of yellow jelly, striking out over the path with both paws at everyone.
   kind: animal
   skills:
   - [Animal Handling, scrubs its back with a long brush until it purrs, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Steaming yellow spring, Frozen jelly pools]
   after: It lies deep in its tub with its mouth shut, only its head and paws looking out.
 - name: Fallen drying frames
-  concept: High wooden drying frames that have fallen into one big tangle with wet coloured cloth, blocking the way.
+  concept: High wooden drying frames that have fallen into one big tangle with wet coloured cloth, right across the way.
   kind: thing
   skills:
   - [Crafting, takes the frames apart and stacks them on both sides, Work]

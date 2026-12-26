@@ -179,7 +179,7 @@
   },
   {
    "name": "Executioner who quit",
-   "concept": "A huge orc woman in an executioner's black leather, sitting on the chopping block, her black hood torn off and thrown away.",
+   "concept": "A huge orc woman in an executioner's black leather, sitting on the chopping block beside her broken axe, crying and reaching out for help.",
    "kind": "person",
    "skills": [
     [
@@ -232,8 +232,8 @@
    "classic": "shackled hand and foot"
   },
   {
-   "name": "Shackles for wizards",
-   "concept": "A wooden stand with a pair of huge shackles made of glowing blue iron, which no magic can break.",
+   "name": "Star iron shackles",
+   "concept": "A wooden stand with a pair of huge shackles of rare star iron, glowing deep blue and glittering like the night sky.",
    "kind": "thing",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "Only clean bones lie on the irons, over cold grey ashes."
   },
   {
-   "name": "Old man with a spoon",
-   "concept": "A prisoner with a beard down to his knees, digging into a high heap of rubble with a bent spoon.",
+   "name": "Jailer stuck in bars",
+   "concept": "An angry inquisitors' knight, his head and one arm stuck fast between the bars of a cell door, his sword and keys out of reach.",
    "kind": "person",
    "skills": [
     [
      "Mining",
-     "digs the last piece with him, and his tunnel comes out behind the guards",
+     "hammers the bars tight around him with a pickaxe",
      "Work"
     ],
     [
      "Magic",
-     "blasts through the last piece, and his tunnel comes out behind the guards",
+     "bends the bars tight around him with a spell",
      "Attack"
     ]
    ],
@@ -351,14 +351,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Scratched cell",
-    "Standing cells"
+    "Row of cells",
+    "Standing cells",
+    "Scratched cell"
    ],
-   "after": "He stands there beaming with his spoon held high, beside a round tunnel right through the rubble."
+   "after": "The iron bars are bent around him like the hoops of a barrel, and only his cross face looks out."
   },
   {
    "name": "Slamming cell door",
-   "concept": "A heavy iron cell door in its own frame, flying open and slamming shut by itself, so hard that stones and rust fly.",
+   "concept": "A heavy iron cell door in its own frame, slamming open and shut by itself, hurling stones and rusty splinters right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +409,7 @@
   },
   {
    "name": "Ogre with a nail",
-   "concept": "A huge ogre with an iron chain on his leg, roaring with raised fists, a long rusty nail in his foot.",
+   "concept": "A huge roaring ogre with a long rusty nail in his foot, swinging the iron ball on his chain right across the path.",
    "kind": "person",
    "skills": [
     [

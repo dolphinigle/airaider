@@ -93,7 +93,7 @@ curios:
   rooms: [Valley of sweets, Candy floss meadow]
   after: He sits up straight with pricked ears and a toothy smile, his axe over his shoulder.
 - name: Candy witch
-  concept: A woman in a witch's hat like a cupcake, dipping apples in sleeping syrup beside a big, half-empty sugar sack.
+  concept: A grinning witch in a hat like a cupcake with a big sugar sack, dipping apples in purple syrup and marking them with little skulls.
   kind: person
   skills:
   - [Roguery, creeps up and pulls the sugar sack over her from below, Walk]
@@ -140,23 +140,23 @@ curios:
   rooms: [Waffle bridge, Valley of sweets]
   after: The bed is half eaten, with a deep hollow in the middle.
 - name: Giant salt shaker
-  concept: A silver salt shaker as tall as a person, the only salt in the whole land of sweets.
+  concept: A silver salt shaker as tall as a person, leaning over a slime that is shrivelling up in a stream of salt.
   kind: thing
   skills:
-  - [Athletics, "tips it over and fills everyone's pouches, for salt dries slimes out", Work]
-  - [Alchemy, "mixes strong salt water for everyone's weapons", Work]
+  - [Athletics, "tips the shaker right over, and all the salt falls on it", Work]
+  - [Alchemy, stirs the salt into strong brine and pours it over the slime, Work]
   holds: [next fight easier]
   rooms: [Waffle bridge, Ice cream mountains]
-  after: The salt shaker lies on its side with its cap off, empty.
-- name: Shaking lemonade bottle
-  concept: A lemonade bottle twice as high as a person, shaking and fizzing, its stopper held by one thin wire.
+  after: The salt shaker lies there empty, and the slime is only a wrinkled little raisin.
+- name: Bursting lemonade bottle
+  concept: A giant lemonade bottle on its side, shooting a roaring jet of lemonade and hard sugar lumps right across the path.
   kind: thing
   skills:
-  - [Smithing, "loosens the wire bit by bit, so that the gas hisses out slowly", Work]
-  - [Ranged, "shoots the wire through from far away, and the stopper flies off", Attack]
+  - [Smithing, "knocks a hole in its bottom, and it runs dry at the back", Work]
+  - [Ranged, "shoots a hole in its bottom from far away, and it runs dry at the back", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Waffle bridge, Giant sweet shop]
-  after: The bottle stands open and still, without one bubble in it.
+  after: The bottle lies there empty and still, without one bubble in it.
 - name: Gingerbread trumpeter
   concept: A gingerbread soldier with icing buttons, lifting a candy trumpet to sound the alarm.
   kind: person
@@ -167,7 +167,7 @@ curios:
   rooms: [Gingerbread village, Cake cliff]
   after: He stands stiffly with his lips pressed together, the trumpet hidden behind his back.
 - name: Red jelly bear
-  concept: A big see-through bear of red jelly on its hind legs, growling with raised paws.
+  concept: A big see-through bear of red jelly on its hind legs, slapping its heavy, wobbling paws down on everyone who walks by.
   kind: animal
   skills:
   - [Animal Handling, tickles its belly until it sits down giggling, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Lollipop forest, Candy floss meadow]
   after: It sits on its bottom with its paws in its lap, still wobbling a little.
 - name: Candy cane gate
-  concept: A high gate of thick red and white candy canes that have grown together, blocking the way.
+  concept: A high gate of thick red and white candy canes that have grown together right across the way.
   kind: thing
   skills:
   - [Magic, melts the middle canes away with a spell, Attack]

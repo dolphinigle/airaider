@@ -155,7 +155,7 @@
   },
   {
    "name": "Sandcastle with a box",
-   "concept": "A splendid sandcastle as high as a person, with towers and shells, and a small locked box as its front gate.",
+   "concept": "A splendid sandcastle with towers and shells, as high as a person's chest, a small locked treasure box standing in its front gate.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Torn treasure map",
-   "concept": "A wooden board on two legs with a treasure map torn into nine pieces, pinned up in quite the wrong order.",
+   "concept": "A golden treasure map in nine pieces on a wooden board with two legs, a red cross and a heap of jewels painted on it.",
    "kind": "thing",
    "skills": [
     [
@@ -332,19 +332,19 @@
    "after": "The barrel is empty down to its bottom, and the cup lies in it."
   },
   {
-   "name": "Stones and gold paint",
-   "concept": "A heap of round stones as high as a person's knee, with a bucket of gold paint and a brush beside it.",
-   "kind": "thing",
+   "name": "Pirates fighting over a chest",
+   "concept": "Two pirate guards pulling each other's hair over an empty treasure chest, their cutlasses thrown away in the sand.",
+   "kind": "person",
    "skills": [
     [
      "Artistry",
-     "paints the stones so well that every enemy will stop to fight for them",
+     "throws a gold-painted stone between them, and they knock each other out over it",
      "Work"
     ],
     [
      "Roguery",
-     "turns the stones into false treasure that will keep the enemies busy",
-     "Work"
+     "whispers to each that the other one has the gold, and they knock each other out",
+     "Talk"
     ]
    ],
    "holds": [
@@ -354,21 +354,21 @@
     "Hill of broken chests",
     "Giant red cross"
    ],
-   "after": "The stones shine like a heap of gold, and the bucket is empty."
+   "after": "Both lie flat on their backs beside the chest with big bumps on their heads, their cutlasses broken."
   },
   {
-   "name": "Bent palm trap",
-   "concept": "A palm bent down to the ground by a fraying rope, with a net full of heavy coconuts in its crown.",
+   "name": "Wild pirate cannon",
+   "concept": "A rusty pirate cannon that fires all by itself, blasting nails, forks and red-hot coins right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the rope through from far away, and the coconuts fly out to sea",
+     "shoots a wet coconut from far away right into its mouth",
      "Attack"
     ],
     [
      "Melee",
-     "cuts the rope from behind with one blow, and the coconuts fly out to sea",
+     "knocks a coconut into its mouth with one great blow",
      "Attack"
     ]
    ],
@@ -379,7 +379,7 @@
     "Painted rocks",
     "Diggers' sail camp"
    ],
-   "after": "The palm stands up straight with an empty net in its crown and a cut rope hanging down."
+   "after": "The cannon stands there cold and silent, with a coconut stuck fast in its mouth."
   },
   {
    "name": "Skull in captain's hat",
@@ -408,7 +408,7 @@
   },
   {
    "name": "Jealous digger",
-   "concept": "A wild-eyed man with a shovel raised over his head, guarding his own little heap of dug-up sand and trusting nobody.",
+   "concept": "A wild-eyed man standing on the path before his little heap of sand, swinging his shovel at everybody who passes.",
    "kind": "person",
    "skills": [
     [

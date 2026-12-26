@@ -204,7 +204,7 @@
   },
   {
    "name": "Tree worshipper",
-   "concept": "An elf woman in a robe of purple leaves, kneeling beside a big open basket and pouring wine over a curled root.",
+   "concept": "A wickedly grinning elf woman in a robe of purple leaves, beside a big open basket, feeding a woodcutter's boots to a root with teeth.",
    "kind": "person",
    "skills": [
     [
@@ -229,17 +229,17 @@
   },
   {
    "name": "Mandrake root",
-   "concept": "A fat root in a mound of earth, shaped like a grumpy old man with leaves for hair, opening its mouth to scream.",
+   "concept": "A fat golden root, shaped like a grumpy old man with leaves for hair, glowing warmly in a mound of earth.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "drips a sleeping potion into its mouth and pulls it out",
+     "drips a sleeping potion on it, so that it does not scream, and pulls it out",
      "Work"
     ],
     [
      "Mining",
-     "plugs both ears and digs it out with a spade",
+     "plugs both ears against its scream and digs it out with a spade",
      "Work"
     ]
    ],
@@ -330,19 +330,19 @@
    "after": "The saw blade is bare and shiny with fat, and the fire under it is out."
   },
   {
-   "name": "Stump full of axes",
-   "concept": "A broad tree stump with seven woodcutters' axes stuck in its top, all of them blunt and spotted with rust.",
+   "name": "Half-sawn tree monster",
+   "concept": "A purple tree monster with an angry face and root feet, a woodcutters' saw stuck deep in its trunk, roaring and unable to move.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "grinds the axes sharp and gives everyone one",
+     "sharpens the saw with a file and saws it through",
      "Work"
     ],
     [
      "Melee",
-     "pulls out the best ones and shows everyone how to swing them",
-     "Work"
+     "cuts through the rest of the trunk with one stroke of an axe",
+     "Attack"
     ]
    ],
    "holds": [
@@ -352,11 +352,11 @@
     "Lost woodcutters' camp",
     "Twisted log cabin"
    ],
-   "after": "Only the stump is left, with seven deep cuts in its top."
+   "after": "Only the stump of the monster stands there, and its trunk lies beside it with its eyes shut."
   },
   {
    "name": "Swollen puffball",
-   "concept": "A round purple mushroom as big as a cart, swollen and about to burst, puffing poisonous yellow dust from its cracks.",
+   "concept": "A round purple mushroom as big as a cart, bursting open and blowing clouds of poisonous yellow dust over the whole path.",
    "kind": "thing",
    "skills": [
     [
@@ -409,7 +409,7 @@
   },
   {
    "name": "Snake with two heads",
-   "concept": "A thick purple snake with a hissing head at each end of its body, the two heads snapping in different directions.",
+   "concept": "A thick purple snake across the path, a hissing head at each end of its body, both of them biting at everybody who passes.",
    "kind": "animal",
    "skills": [
     [

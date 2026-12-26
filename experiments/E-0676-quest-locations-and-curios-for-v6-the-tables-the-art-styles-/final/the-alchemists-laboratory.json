@@ -179,7 +179,7 @@
   },
   {
    "name": "Invisible assistant",
-   "concept": "A white coat, gloves and round glasses sitting upright on a stool, with nobody to be seen inside them.",
+   "concept": "A white coat, gloves and round glasses with nobody inside them, sitting on a stool and waving to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -256,7 +256,7 @@
   },
   {
    "name": "Shelf of hair tonic",
-   "concept": "A small standing shelf of brown bottles, with long red hair growing wherever the hair tonic has dripped.",
+   "concept": "A small shelf of corked tonic bottles with price tags, long red hair growing down from one that has dripped.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "All six bottles in the rack are empty."
   },
   {
-   "name": "Barrel of plaster",
-   "concept": "An open barrel of white plaster powder, with a shovel in it and a stack of paper bags beside it.",
-   "kind": "thing",
+   "name": "Slime in plaster",
+   "concept": "A big green slime, half of it already turned into a hard white statue by the plaster pouring over it from a tipped barrel.",
+   "kind": "animal",
    "skills": [
     [
      "Crafting",
-     "fills bags for everyone to throw, for plaster makes slimes hard",
+     "tips the rest of the plaster over it and lets it harden",
      "Work"
     ],
     [
      "Artistry",
-     "mixes it as sculptors do, so that it hardens slimes at once",
+     "spreads the rest of the plaster over it as sculptors do",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Alchemist's front yard",
     "Row of smashed tanks"
    ],
-   "after": "The barrel is empty and dusty white, and the paper bags are gone."
+   "after": "The whole slime is a hard white statue with a surprised face, and the barrel is empty."
   },
   {
    "name": "Foaming acid barrel",
-   "concept": "A wooden barrel half eaten away by its own green acid, foaming over and spraying drops all around.",
+   "concept": "A wooden barrel half eaten away by its own green acid, which gushes out right across the path, smoking and hissing.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +378,7 @@
     "Potion cellar",
     "Alchemist's front yard"
    ],
-   "after": "The barrel is full of a hard grey crust, and nothing foams any more.",
+   "after": "The barrel is full of a hard grey crust, and nothing flows out of it any more.",
    "classic": "acid barrel"
   },
   {
@@ -408,7 +408,7 @@
   },
   {
    "name": "Rabbit with wolf's teeth",
-   "concept": "A fluffy white rabbit as big as a pony, with the jaws of a wolf, growling.",
+   "concept": "A fluffy white rabbit as big as a pony, standing on the path and snapping at everyone with the jaws of a wolf.",
    "kind": "animal",
    "skills": [
     [
@@ -433,7 +433,7 @@
   },
   {
    "name": "Door with coloured pipes",
-   "concept": "An iron door in a heavy frame, locked by glass pipes full of red, blue and yellow liquid.",
+   "concept": "An iron door in a heavy frame right across the way, locked by glass pipes full of red, blue and yellow liquid.",
    "kind": "thing",
    "skills": [
     [

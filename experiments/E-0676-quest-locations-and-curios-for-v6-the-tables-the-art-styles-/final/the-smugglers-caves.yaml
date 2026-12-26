@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Smugglers' bunks", Secret landing place]
   after: All the swords in the barrel are bent like fish hooks.
-- name: Candle on powder kegs
-  concept: A stack of black powder kegs with a burning candle on top, almost burned down to the powder.
+- name: Fire-spitting powder keg
+  concept: A cracked powder keg on a stack of kegs, a hissing jet of fire and sparks shooting out of it right across the path.
   kind: thing
   skills:
-  - [Ranged, shoots the flame off the candle, Attack]
-  - [Magic, blows the flame out with a puff of cold wind, Attack]
+  - [Ranged, throws a wet sandbag right onto the crack, Attack]
+  - [Magic, freezes the keg with a cold spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Crate tunnel, Rope shaft]
-  after: The candle on the kegs is out, with only a cold black wick.
+  after: The cracked keg sits on the stack wet and black, without one spark.
 - name: Lookout with toothache
   concept: A miserable man with a swollen cheek tied up in a cloth, a big shell horn in his hands to call the others.
   kind: person
@@ -166,7 +166,7 @@ curios:
   rooms: [Seaweed cave mouth, Rope shaft]
   after: He smiles from ear to ear without the cloth, and the shell horn lies forgotten on the ground.
 - name: Stingray in a boat
-  concept: A big flat stingray in a small rowing boat full of water, its long tail with the sting whipping over the edge.
+  concept: A big flat stingray in a small rowing boat full of water, whipping its long tail with the sting right across the path.
   kind: animal
   skills:
   - [Cooking, feeds it opened mussels until it is full, Work]

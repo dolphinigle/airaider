@@ -337,18 +337,18 @@
    "after": "The bear's mouth is dry, and the bowl below it is empty."
   },
   {
-   "name": "Pot of bear paint",
-   "concept": "A stone pot of red war paint with brushes in it, beside a wooden head painted with the face of a bear.",
+   "name": "Blessing bear goddess",
+   "concept": "A stone bear goddess with golden light streaming down from her spread paws like warm rain.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "paints a bear's face on everyone, and the beasts respect it",
+     "dances the old bear dance before her, and the light settles on everyone",
      "Work"
     ],
     [
      "Lore",
-     "paints everyone with the old signs that give a bear's strength",
+     "says the old words, and the light settles on everyone",
      "Work"
     ]
    ],
@@ -359,11 +359,11 @@
     "Bear gate",
     "Winter sleeping hall"
    ],
-   "after": "The pot is empty, and the brushes lie beside the wooden head."
+   "after": "The bear goddess stands there as plain grey stone, and the light is gone from her paws."
   },
   {
    "name": "Beehive in a stump",
-   "concept": "A hollow tree stump with a golden beehive in it, and hundreds of angry bees crawling all over it.",
+   "concept": "A hollow stump with a golden beehive in it, a thick swarm of angry bees streaming out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -415,7 +415,7 @@
   },
   {
    "name": "Bear-man guard",
-   "concept": "A huge man with the head and fur of a brown bear, sitting on a stone block with a club across his knees, growling.",
+   "concept": "A huge man with the head and fur of a brown bear standing on the path, swinging his club at everyone who passes.",
    "kind": "person",
    "skills": [
     [

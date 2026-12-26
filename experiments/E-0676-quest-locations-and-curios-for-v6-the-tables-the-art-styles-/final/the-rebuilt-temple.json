@@ -303,17 +303,17 @@
   },
   {
    "name": "Goddess with a jug",
-   "concept": "A mossy stone goddess holding a jug over a dry basin.",
+   "concept": "A mossy stone goddess, pouring softly glowing blue water from her jug into a basin, a row of silver cups on its edge.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "prays to her, and healing water flows again",
+     "gives thanks to her, and everyone drinks and is healed",
      "Work, then all Rest"
     ],
     [
-     "Mining",
-     "clears the stones out of the pipe, and healing water flows again",
+     "Survival",
+     "washes every wound in the basin and fills a cup for everyone",
      "Work, then all Rest"
     ]
    ],
@@ -324,21 +324,21 @@
     "Tree hall",
     "Goddess wall"
    ],
-   "after": "Clear, shining water runs from her jug into the basin."
+   "after": "Her jug and the basin are empty, and the silver cups stand upside down on its edge."
   },
   {
-   "name": "Model of the temple",
-   "concept": "A table with a wooden model of the finished temple on it, its roof closed.",
+   "name": "Idol on a prop",
+   "concept": "A huge new idol of a horned god, its eyes glowing red, tilted on its base and held up by one thin wooden prop.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "takes it apart and shows everyone the hidden ways in",
+     "knocks the prop away with a mallet",
      "Work"
     ],
     [
      "Lore",
-     "opens it and explains where the guards must be standing",
+     "reads its secret name aloud backwards, and it shakes until it falls",
      "Work"
     ]
    ],
@@ -349,11 +349,11 @@
     "Carpenters' shed",
     "High scaffold"
    ],
-   "after": "Its roof is lifted off, and all its little rooms and secret doors can be seen."
+   "after": "The idol lies on its face beside its base, broken in three pieces, and nothing glows any more."
   },
   {
    "name": "Tub of boiling lime",
-   "concept": "A wide tub of fresh white lime, boiling over by itself and spitting burning drops on all sides.",
+   "concept": "A wide tub of fresh white lime, boiling over by itself and spitting burning drops right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Stonecutter with hiccups",
-   "concept": "A dusty stonecutter at a marble block with loud hiccups, whose heavy mallet flies out of his hand every time.",
+   "concept": "A dusty stonecutter with loud hiccups on a marble block, a heap of mallets beside him, the next one flying right across the way.",
    "kind": "person",
    "skills": [
     [

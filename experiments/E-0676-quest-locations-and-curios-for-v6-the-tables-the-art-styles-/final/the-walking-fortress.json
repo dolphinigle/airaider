@@ -328,18 +328,18 @@
    "after": "The urn is cold, its tap drips for the last time, and the cups hang there empty."
   },
   {
-   "name": "Small loaded catapult",
-   "concept": "A small catapult on wheels, its throwing arm carved like a real arm, pulled down with a round stone in its hand.",
+   "name": "Catapult behind a guard",
+   "concept": "A small catapult with a stone fist on its pulled-back arm, aimed at the broad back of a stone golem guard asleep on his feet.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "aims it at the next guards and lets it go",
+     "aims it well and lets it go",
      "Attack"
     ],
     [
      "Lore",
-     "works out the distance to the next guards and lets it go",
+     "works out the right angle and lets it go",
      "Work"
     ]
    ],
@@ -350,12 +350,12 @@
     "Swaying courtyard",
     "Windy roof garden"
    ],
-   "after": "The carved arm of the catapult stands straight up, and its hand is open and empty.",
+   "after": "The catapult's arm stands straight up, and the golem guard in front of it is only a heap of stones.",
    "classic": "catapult"
   },
   {
    "name": "Rolling knife trolley",
-   "concept": "A kitchen trolley full of long knives, rolling wildly to and fro with every step of the fortress.",
+   "concept": "A kitchen trolley full of long knives, rolling wildly to and fro and flinging its knives right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Seasick guard",
-   "concept": "A big orc guard with a green face, bent over a bucket and groaning so loudly that the others will come to look.",
+   "concept": "A big orc guard with a green face, sitting bent over a bucket and blowing into a big horn to call for help.",
    "kind": "person",
    "skills": [
     [
@@ -401,11 +401,11 @@
     "Between the stone legs",
     "Throwing arm deck"
    ],
-   "after": "He leans on the upside-down bucket with rosy cheeks, breathing deeply and smiling."
+   "after": "He leans on the upside-down bucket with rosy cheeks, breathing deeply and smiling, and the horn lies on the ground."
   },
   {
    "name": "Kicking stone leg",
-   "concept": "A stone leg in an iron frame, twice as high as a person, kicking forwards again and again.",
+   "concept": "A stone leg in an iron frame, twice as high as a person, kicking right across the way again and again.",
    "kind": "thing",
    "skills": [
     [

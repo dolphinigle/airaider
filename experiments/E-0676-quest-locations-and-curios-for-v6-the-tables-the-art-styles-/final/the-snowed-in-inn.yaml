@@ -75,16 +75,16 @@ curios:
   rooms: [Inn reception, Inn stable]
   after: "The cash box stands open and empty, and water drips from the stool."
 - name: Zombie bellboy
-  concept: "A zombie in a red bellboy's jacket and cap, a small locked box under one arm, holding out his other hand for a tip."
+  concept: "A polite zombie bellboy in a red jacket, holding a small locked box out to the squad, his other hand open for a tip."
   kind: person
   skills:
   - [Negotiation, "gives him a good tip, and he hands the luggage over", Talk]
   - [Lore, reads the name on the luggage label and claims it politely, Talk]
   holds: [loot box]
   rooms: [Snowed-in coach yard, Buried inn front, "Guests' corridor"]
-  after: "He bows politely, and the box is gone from under his arm."
+  after: "He bows politely, and the box is gone from his hand."
 - name: Last living guest
-  concept: "A wolfkin woman in a bathrobe and fur boots, looking over a barricade of mattresses with a poker in her hand."
+  concept: "A wolfkin woman in a bathrobe and fur boots behind a barricade of mattresses, waving a white towel to the squad for help."
   kind: person
   skills:
   - [Negotiation, "wishes her a good morning, which no zombie would ever do", Talk]
@@ -103,7 +103,7 @@ curios:
   rooms: [Barricaded taproom, Inn stable]
   after: "She sits scowling in the armchair, rolled up in her quilt with rope, her tied hands sticking out at the top."
 - name: Stuffed yeti
-  concept: "A huge stuffed yeti on a wooden stand, its arms raised and its long white fur shining like silver."
+  concept: "A huge stuffed yeti on a wooden stand, its long silver fur glowing softly blue and glittering like fresh snow in the moonlight."
   kind: thing
   skills:
   - [Tailoring, undoes the seams and takes the fur off in one piece, Work]
@@ -121,7 +121,7 @@ curios:
   rooms: [Barricaded taproom, Cold inn kitchen]
   after: The cabinet is empty except for one broken bottle.
 - name: Zombie bride
-  concept: "A zombie bride in a torn white dress, sitting on a chair with a frozen bouquet, a diamond ring on her grey finger."
+  concept: "A zombie bride in a torn white dress, sitting on a chair, a diamond ring as big as a walnut on her outstretched hand."
   kind: person
   skills:
   - [Artistry, "dances the wedding waltz with her at last, and she gives the ring away", Work]
@@ -139,17 +139,17 @@ curios:
   rooms: [Snowed-in coach yard, Tunnel in the snow]
   after: "Only ashes and one burnt chair leg are left in the ring of stones, beside the rumpled blankets."
   classic: campfire
-- name: Buckets of water
-  concept: "Six full buckets of water on a small sledge, with a long brush beside them."
-  kind: thing
+- name: "Zombies stuck in snow"
+  concept: "Three zombies stuck up to their necks in a snowdrift, gnashing their teeth, their axes and clubs lying out of reach."
+  kind: person
   skills:
-  - [Magic, "turns the water into smooth ice on the way ahead, so that the zombies slip", Attack]
-  - [Athletics, "runs ahead and pours the water out, and the zombies slip on the ice", Work]
+  - [Magic, "packs the snow as hard as stone around them with a cold spell", Attack]
+  - [Athletics, "rolls big snowballs onto them and stamps everything down hard", Work]
   holds: [next fight easier]
   rooms: [Buried inn front, Ski room, Tunnel in the snow]
-  after: "The buckets stand empty on the sledge, with icicles on their rims."
+  after: "The snow is packed hard around them right up to their noses, and only three cross pairs of eyes look out."
 - name: Bulging wardrobe
-  concept: "A big painted wardrobe with bulging doors, and a dozen grey zombie arms grabbing out through the crack between them."
+  concept: "A big painted wardrobe bursting open, a dozen long grey zombie arms shooting out across the way, scratching and pinching everyone."
   kind: thing
   skills:
   - [Athletics, throws the doors shut with one shoulder and nails a board across, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Inn reception, Barricaded taproom]
   after: "He bows behind the desk and holds out a room key, his hand far away from the bell."
 - name: Angry roast goose
-  concept: "A burnt roast goose standing up on a small table, back from the dead, hissing and snapping at everyone's fingers."
+  concept: "A burnt roast goose, back from the dead, standing on a small table and snapping its long neck right across the way at everyone."
   kind: animal
   skills:
   - [Animal Handling, grabs it behind the head and ties it up with an onion in its beak, Work]

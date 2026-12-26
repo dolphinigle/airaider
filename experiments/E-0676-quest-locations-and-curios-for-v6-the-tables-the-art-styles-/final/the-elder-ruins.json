@@ -178,7 +178,7 @@
   },
   {
    "name": "Woman afraid to sleep",
-   "concept": "A dragonkin woman in explorer's clothes, sitting on her pack and propping her eyes open with matches, because the ruins whisper in her dreams.",
+   "concept": "A frightened, worn-out dragonkin woman in explorer's clothes, sitting on her pack and propping her eyes open with two matches.",
    "kind": "person",
    "skills": [
     [
@@ -253,18 +253,18 @@
    "after": "The black stone octopus is dry and dull, without one drop of oil."
   },
   {
-   "name": "Stack of camp chairs",
-   "concept": "A high stack of folded canvas chairs on a wooden pallet, far too many since half of the explorers ran away.",
+   "name": "Pallet of camp gear",
+   "concept": "A wooden pallet stacked high with good camp gear, folded canvas chairs, thick blankets and shining brass lamps.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "mends the torn canvas and ties the chairs into bundles",
+     "mends the torn canvas and ties everything into bundles",
      "Work"
     ],
     [
      "Survival",
-     "picks out the light ones and straps them onto carrying frames",
+     "picks out what is light and useful and straps it onto carrying frames",
      "Work"
     ]
    ],
@@ -329,18 +329,18 @@
    "after": "The candles have burnt down, and the flowers hang their heads."
   },
   {
-   "name": "Crate of blasting powder",
-   "concept": "An open crate of red paper tubes full of blasting powder, with a thick roll of fuse on top.",
-   "kind": "thing",
+   "name": "Horror under a pillar",
+   "concept": "A big horror, all eyes and feelers, squashed flat under a fallen black pillar, dizzy stars around its head, helpless.",
+   "kind": "animal",
    "skills": [
     [
      "Mining",
-     "cuts a short fuse for each tube and shares them out",
+     "levers a second pillar down on top of the first",
      "Work"
     ],
     [
      "Alchemy",
-     "makes the powder twice as strong and gives everyone a tube",
+     "drips a sleeping potion on its feelers and rolls a second pillar onto it",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Explorers' camp",
     "Hall of leaning pillars"
    ],
-   "after": "The crate is empty, with one short end of fuse in it."
+   "after": "It lies still under two black pillars, all its eyes shut and its feelers limp."
   },
   {
    "name": "Giant cave crickets",
-   "concept": "A fallen stone head covered with blind white cave crickets as big as cats, kicking in all directions with their long legs.",
+   "concept": "A fallen stone head, and a swarm of blind white crickets as big as cats, leaping from it right across the path and kicking everybody.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Bewitched explorer",
-   "concept": "A woman in explorer's clothes with glowing green eyes, reading aloud from a stone tablet to call up the monsters.",
+   "concept": "A woman in explorer's clothes with glowing green eyes, reading aloud from a stone tablet, out of which monstrous feelers are already creeping.",
    "kind": "person",
    "skills": [
     [
@@ -402,21 +402,21 @@
     "Hall of round doors",
     "Explorers' camp"
    ],
-   "after": "She stands there rubbing her brown eyes in surprise, and the tablet lies on the ground."
+   "after": "She stands there rubbing her brown eyes in surprise, and the tablet lies on the ground without a feeler."
   },
   {
-   "name": "Hanging stone block",
-   "concept": "A huge black stone block hanging by one rotten rope between two posts, right above the way through.",
+   "name": "Swinging stone block",
+   "concept": "A huge black stone block on ropes between two high posts, swinging like a hammer at everybody who passes between them.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "puts two strong beams under it, as in a mine",
+     "catches it with two strong beams, as in a mine",
      "Work"
     ],
     [
      "Crafting",
-     "builds a stand of two strong beams under it",
+     "builds a stand of two strong beams that catches it",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Giant stairs",
     "Tilted black gate"
    ],
-   "after": "The block rests on two strong beams, and can no longer fall."
+   "after": "The block rests on two strong beams, and does not move any more."
   },
   {
    "name": "Magic seal",

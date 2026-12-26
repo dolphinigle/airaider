@@ -328,18 +328,18 @@
    "after": "The hay in the tub is cold and pressed flat, and no steam rises from it."
   },
   {
-   "name": "Basket of wool slings",
-   "concept": "A basket full of braided wool slings and round stones, which the herders use against wolves.",
-   "kind": "thing",
+   "name": "Warrior tangled in wool",
+   "concept": "A snarling masked warrior tangled up to his chest in red wool, a goat running around him with the yarn in its mouth.",
+   "kind": "person",
    "skills": [
     [
      "Ranged",
-     "shows everyone how to hit a warrior from far away with a sling",
+     "throws apples ahead of the goat, and it runs around him twenty times more",
      "Work"
     ],
     [
      "Nature",
-     "picks the roundest river stones and shows how herders swing a sling",
+     "waves sweet mountain herbs, and the goat runs around him twenty times more",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Round stone huts",
     "Wool dyeing place"
    ],
-   "after": "The basket is empty."
+   "after": "He is wound up from his feet to his nose like a giant ball of red yarn, and the goat lies beside him, chewing."
   },
   {
    "name": "Cyclops shepherd",
-   "concept": "An angry giant in a sheepskin, with one big eye in the middle of his forehead, swinging a shepherd's crook as long as a mast.",
+   "concept": "An angry giant in a sheepskin, with one big eye in his forehead, sweeping a shepherd's crook as long as a mast across the path.",
    "kind": "person",
    "skills": [
     [
@@ -407,17 +407,17 @@
   },
   {
    "name": "Yeti with burrs",
-   "concept": "A huge white yeti growling with raised fists, its shaggy fur full of prickly brown burrs.",
+   "concept": "A huge white yeti, its shaggy fur full of prickly burrs, roaring on the path and hitting out with both fists at whoever comes along.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "picks the burrs out one by one",
+     "calms it with a low voice and picks the burrs out one by one",
      "Work"
     ],
     [
      "Alchemy",
-     "mixes an oil that makes the burrs slide out",
+     "throws an oil over it that makes the burrs slide out",
      "Work"
     ]
    ],

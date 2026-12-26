@@ -205,7 +205,7 @@
   },
   {
    "name": "Army messenger",
-   "concept": "An elf woman in a blue cape with a letter bag, sitting on a small sledge and shaking the snow out of one boot.",
+   "concept": "An elf woman in the army's blue cape on a small sledge, hiding a letter with a big red seal in her empty boot.",
    "kind": "person",
    "skills": [
     [
@@ -232,7 +232,7 @@
   },
   {
    "name": "Giant's arrow",
-   "concept": "The end of a giant's arrow, as thick as a tree, sticking up out of a heap of snow, with three feathers of pure silver.",
+   "concept": "Three huge feathers of pure, shining silver on the end of a giant's arrow, which sticks up out of a heap of snow.",
    "kind": "thing",
    "skills": [
     [
@@ -333,18 +333,18 @@
    "after": "The mouth of the cannon is full of cold ashes, and the tea kettle is empty."
   },
   {
-   "name": "Barrel of frozen arrows",
-   "concept": "An open barrel full of arrows, all frozen together in one big block of ice.",
+   "name": "Barrel of fire arrows",
+   "concept": "An open barrel full of arrows whose points all burn with bright magic flames, melting the snow around it.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "thaws the ice with a red-hot iron and gives everyone a bundle",
+     "sharpens the burning points and gives everyone a bundle",
      "Work"
     ],
     [
      "Survival",
-     "thaws the barrel over a small fire and gives everyone a bundle",
+     "wraps the arrows in wet hides and gives everyone a bundle",
      "Work"
     ]
    ],
@@ -355,12 +355,12 @@
     "Snowy wall top",
     "Cannonball lift"
    ],
-   "after": "The barrel is empty and stands in a puddle of melted ice.",
+   "after": "The barrel is empty and dark, in a puddle of melted snow.",
    "classic": "barrel of arrows"
   },
   {
    "name": "Snow-loaded shelter",
-   "concept": "A little open guards' shelter on four thin posts, its roof bent under a mountain of snow that is about to come down.",
+   "concept": "A little guards' shelter on four thin posts, tilted over, a mountain of snow and ice crashing off its roof right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -412,7 +412,7 @@
   },
   {
    "name": "Cannon on a ramp",
-   "concept": "A heavy black cannon on a steep wooden ramp covered with ice, held back by one fraying rope.",
+   "concept": "A heavy black cannon on an icy wooden ramp that is curved like a bowl, rolling wildly to and fro right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -433,7 +433,7 @@
     "Cannonball lift",
     "Snowy wall top"
    ],
-   "after": "Two thick wedges hold the wheels of the cannon fast on the ramp."
+   "after": "The cannon stands still at the side of the ramp, two thick wedges under its wheels."
   },
   {
    "name": "Wall of suitcases",

@@ -94,7 +94,7 @@ curios:
   after: He sits on the rock with a wide grin and hugs his giant crossbow, which is whole again.
   classic: monster hunter
 - name: Fire worshipper
-  concept: A dragonkin woman in a red robe with flame patterns, kneeling in prayer before a boulder painted with flames.
+  concept: A dragonkin woman in a red robe with flame patterns, burning a straw knight before a boulder painted with a demon's face.
   kind: person
   skills:
   - [Artistry, "hides behind the boulder and speaks as the voice of the mountain, and she surrenders", Work]
@@ -113,17 +113,17 @@ curios:
   rooms: [Lavafall, Lava river]
   after: Only the dark, hollow crust of the stone is left.
   classic: lava stone
-- name: Glass knife bench
-  concept: A rough workbench with a row of shining black glass knives on it, all without handles.
+- name: Black glass dishes
+  concept: A rough workbench covered with shining cups, bowls and tall bottles, all made of black volcano glass.
   kind: thing
   skills:
-  - [Crafting, fits wooden handles and packs the knives up, Work]
-  - [Artistry, carves fine handles for them and packs the knives up, Work]
+  - [Crafting, builds a crate and packs them all in dry grass, Work]
+  - [Artistry, picks out the finest work and wraps it up piece by piece, Work]
   holds: [goods]
   rooms: [Black glass cliff, Black column cliff]
   after: The bench is bare except for a few black splinters.
-- name: Whistling golden kettle
-  concept: A golden kettle on a small round lava vent, boiling and whistling without end.
+- name: Golden kettle
+  concept: A fat kettle of pure gold set with rubies, steaming on a small round lava vent.
   kind: thing
   skills:
   - [Cooking, takes it off with two thick cloths and pours it out, Work]
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: [Bridge gatehouse, Lava river]
   after: The stone is empty, and the basket is full of broken eggshells.
-- name: Rack of fireproof cloaks
-  concept: An iron rack hung with thick silver-grey cloaks, the kind that the bridge guards wear against the heat.
-  kind: thing
+- name: Demon guard with a cold
+  concept: A big demon guard with a terrible cold, wrapped in blankets with his feet in a bowl of lava, sneezing, his spear on the ground.
+  kind: person
   skills:
-  - [Tailoring, "shortens the cloaks to fit everyone, so that demon fire cannot burn them", Work]
-  - [Alchemy, rubs the cloaks with fireproof salve and hands them out, Work]
+  - [Tailoring, tucks him up so tightly and warmly in his blankets that he falls asleep, Work]
+  - [Alchemy, mixes a sleeping powder into his cough syrup, Work]
   holds: [next fight easier]
   rooms: [Bridge gatehouse, Foot of the volcano]
-  after: The iron rack is bare.
+  after: He sleeps deeply, rolled up in his blankets to his red nose, his spear broken beside the bowl.
 - name: Spitting lava cone
-  concept: A cone of black rock, as high as a person, spitting glowing drops of lava out of its top.
+  concept: A cone of black rock, as high as a person, spitting a shower of glowing lava drops down on everybody on the path.
   kind: thing
   skills:
   - [Athletics, heaves a big rock onto the opening, Work]
@@ -159,23 +159,23 @@ curios:
   rooms: [Lava river, Crater rim, Lavafall]
   after: A big rock sits firmly on top of the cone, and nothing comes out any more.
 - name: Demon heating swords
-  concept: A tired demon woman with bat wings, holding a bundle of the guards' swords in a bowl of lava until they glow.
+  concept: A demon woman with bat wings, heating swords in a bowl of lava and handing the first blazing one to a grinning demon guard.
   kind: person
   skills:
   - [Negotiation, pays her a coin for a long break, Talk]
   - [Doctor, looks at her burnt fingers and tells her to rest them, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Winged demons' nests", Black column cliff]
-  after: She sits there with her wings folded, and the swords lie beside her, grey and cold.
+  after: She sits there with her wings folded, the swords lie beside her, grey and cold, and the guard is gone.
 - name: Lava snake
-  concept: A snake of glowing lava as thick as a tree, rising out of a cracked rock with its jaws wide open.
+  concept: A snake of glowing lava, as thick as a tree, shooting out of a cracked rock and snapping its jaws across the path.
   kind: animal
   skills:
   - [Magic, freezes it with an ice spell, Attack]
   - [Nature, calls down a cold rain on it, Attack]
   holds: ["danger: one injury"]
   rooms: [Lavafall, Old lava tunnel, "Winged demons' nests"]
-  after: It has turned to dull grey stone, its jaws still open, and a little steam rises from it.
+  after: It has turned to dull grey stone, curled up on its rock with its jaws still open, and a little steam rises from it.
 - name: Hot rockfall
   concept: A high heap of fallen black rocks with a red glow in its cracks, blocking the way.
   kind: thing

@@ -139,18 +139,18 @@ curios:
   holds: [heals the squad]
   rooms: ["Knights' camp", Castle kitchen]
   after: Only crumbs and strings of cheese are left on the half-burnt table.
-- name: Sooty weapon rack
-  concept: A long wooden weapon rack, black with soot, full of axes, spears and longbows.
+- name: Kobolds asleep at weapon rack
+  concept: Two kobold guards in dented helmets, snoring back to back against a sooty weapon rack full of their spears.
   kind: thing
   skills:
-  - [Melee, finds everyone the weapon that suits them, Work]
-  - [Ranged, strings the bows anew and gives them out, Work]
+  - [Melee, breaks all their spears with one blow and ties them to the rack, Attack]
+  - [Ranged, pins their coats to the rack with arrows and breaks their spears, Attack]
   holds: [next fight easier]
   rooms: [Melted armoury, Burned gatehouse]
-  after: The black rack is empty except for one broken spear.
+  after: The two kobolds are stuck fast to the empty weapon rack, wide awake, with their broken spears at their feet.
   classic: weapon rack
 - name: Bursting bread oven
-  concept: A round brick oven with far too much dough in it, swelling out of the door and cracking the hot bricks apart.
+  concept: A round brick oven stuffed with far too much dough, shooting red-hot bricks and burning loaves right across the way.
   kind: thing
   skills:
   - [Cooking, pricks the dough with a long fork until all the air is out, Work]
@@ -168,7 +168,7 @@ curios:
   rooms: [Castle kitchen, Melted armoury]
   after: The drake stares sadly at its round, blunt claws, and the kobold holds up his file with pride.
 - name: Frightened warhorse
-  concept: A grey warhorse with a burned saddle cloth and wild eyes, rearing up and kicking.
+  concept: A grey warhorse with a burned saddle cloth and wild eyes, rearing up in the middle of the way and kicking everybody who passes.
   kind: animal
   skills:
   - [Animal Handling, takes its reins and calms it with a low voice, Talk]

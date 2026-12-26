@@ -91,8 +91,8 @@ curios:
   holds: [gold]
   rooms: [Hall of eaten tapestries, Wool loft]
   after: The stone bowl is empty, with one last moth sitting on its edge.
-- name: Square cocoon
-  concept: A fat white silk cocoon on a low stone stand, strangely square, with an iron corner sticking out of it.
+- name: "Box in a cocoon"
+  concept: "A fat white silk cocoon on a low stone stand, torn open at the front, a small locked box shining inside it."
   kind: thing
   skills:
   - [Cooking, "softens the silk with hot water, as silk makers do, and winds it off", Work]
@@ -120,7 +120,7 @@ curios:
   after: The wooden sledge is empty, with a few white tufts on it.
   classic: wool
 - name: Altar of candles
-  concept: A small stone altar crowded with burning candles, with a silver moth with ruby eyes standing in the middle of the flames.
+  concept: "A big moth of solid silver with sparkling rubies for eyes, standing among burning candles on a small stone altar."
   kind: thing
   skills:
   - [Smithing, reaches through the flames with long tongs and lifts the silver moth out, Work]
@@ -130,25 +130,25 @@ curios:
   after: The candles still burn on the altar, and the place in their middle is empty.
   classic: altar with candles
 - name: Pot of moonflowers
-  concept: A big stone pot of white moonflowers, their closed buds glowing softly and dripping with healing juice.
+  concept: "A big stone pot of white moonflowers, open like cups and filled to the brim with softly shining nectar."
   kind: thing
   skills:
-  - [Nature, "shades them until they open, and everyone drinks from the cut flowers", "Work, then all Rest"]
-  - [Doctor, "makes a cool ointment from the juice for everyone's wounds", "Work, then all Rest"]
+  - [Nature, "picks the ripest flowers, and everyone drinks from them as from cups", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the cool nectar", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Moth temple front, Hall of painted wings]
   after: The flowers are cut off, and only the green stems are left in the pot.
-- name: Turning lamp
-  concept: A great brass lamp with a round mirror on a rusty turning stand, unlit, its glass grey with dust.
+- name: "Moths around a lamp"
+  concept: "A great glowing brass lamp on a stand, three giant moths whirling around it and banging their heads on its glass."
   kind: thing
   skills:
-  - [Smithing, "frees the rusty stand, lights the lamp and draws the moths away with it", Work]
-  - [Crafting, "polishes the mirror, lights the lamp and draws the moths away with it", Work]
+  - [Smithing, "opens its valve wide, and the moths fly in circles until they drop", Work]
+  - [Crafting, "sets its mirror spinning, and the moths fly after the light until they drop", Work]
   holds: [next fight easier]
   rooms: [Hall of hanging lamps, Lamp workshop]
-  after: The lamp shines far off to one side, with a crowd of small moths in its light.
+  after: "The lamp shines quietly, and the three giant moths lie dizzy on their backs around its foot."
 - name: Spitting oil lamp
-  concept: A person-high brass lamp on three legs, boiling over and spitting burning oil to all sides.
+  concept: "A person-high brass lamp on three legs, boiling over and squirting long jets of burning oil right across the way."
   kind: thing
   skills:
   - [Mining, smothers the fire with a shovelful of sand, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Hall of painted wings, Night flower garden]
   after: She kneels there quietly, with her white wings folded around her like a coat.
 - name: Bloodsucking moth
-  concept: A dark red moth as tall as a person, its long trunk stretched out like a needle and ready to stab.
+  concept: "A dark red moth as tall as a person, stabbing its long trunk like a spear right across the way."
   kind: animal
   skills:
   - [Cooking, "gives it a big bowl of cherry juice, and it drinks until it is full", Work]

@@ -327,18 +327,18 @@
    "after": "The engine has stopped humming, and the blankets hang down from it."
   },
   {
-   "name": "Dripping oil barrel",
-   "concept": "A rusty oil barrel lying on an iron stand, thick black oil dripping from its tap, with a row of tin jugs hanging below.",
+   "name": "Guards slipping on oil",
+   "concept": "A leaking barrel of black oil, and two iron guards with angry red eyes slipping and falling over each other in front of it.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "fills a jug for everyone, to pour under the machines' feet",
+     "opens the tap wide and gives them one little push",
      "Work"
     ],
     [
      "Lore",
-     "knows that too much oil chokes these machines, and fills a jug for everyone",
+     "knows that too much oil chokes these machines, and fills them up to the neck",
      "Work"
     ]
    ],
@@ -349,12 +349,12 @@
     "Engine with a tree",
     "Overgrown driver's cabin"
    ],
-   "after": "The jugs are gone, and the open tap drips no more.",
+   "after": "The barrel is empty, and the two iron guards lie still on their backs, dripping black with oil.",
    "classic": "barrel of oil"
   },
   {
    "name": "Rusted steam valve",
-   "concept": "A round boiler on three legs, bulging and spraying steam from every seam, with a red valve wheel rusted tight on top.",
+   "concept": "A round boiler on three legs, hot steam shooting out of its seams right across the way, a red valve wheel rusted tight on top.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Iron crab",
-   "concept": "A rusty iron crab as big as a cow, with one red eye and two snapping claws as long as swords.",
+   "concept": "A rusty iron crab as big as a cow, with one red eye, snapping right across the way with claws as long as swords.",
    "kind": "thing",
    "skills": [
     [

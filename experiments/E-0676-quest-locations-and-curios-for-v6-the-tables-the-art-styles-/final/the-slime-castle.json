@@ -228,18 +228,18 @@
    "after": "He sits with both feet locked in the stocks, his hands roped together and his own hoop around his neck."
   },
   {
-   "name": "Silver mail in jelly",
-   "concept": "A shirt of fine silver mail, floating in a tall block of hard, clear green jelly.",
+   "name": "Silver bars in jelly",
+   "concept": "A tall block of hard, clear green jelly, with thick bars of pure silver shining inside it.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cracks the jelly with a hammer and shakes the mail free",
+     "cracks the jelly with a hammer and takes the bars out",
      "Work"
     ],
     [
      "Alchemy",
-     "melts the jelly with a hot blue potion and lifts the mail out",
+     "melts the jelly with a hot blue potion and takes the bars out",
      "Work"
     ]
    ],
@@ -250,11 +250,11 @@
     "Rusty armoury",
     "Overfull dungeon"
    ],
-   "after": "Only a low heap of dull green jelly is left, and the silver mail is gone."
+   "after": "Only a low heap of dull green jelly is left, and the silver is gone."
   },
   {
    "name": "Geese on hay cart",
-   "concept": "Six fat white castle geese crowded together on top of a hay cart, afraid of the jelly.",
+   "concept": "A hay cart with six fat white geese and three baskets full of big fresh eggs.",
    "kind": "animal",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Slime on a sceptre",
-   "concept": "A king's golden sceptre standing upright in a velvet footstool, a small green slime stuck on its top like a toffee apple.",
+   "concept": "A king's golden sceptre, sparkling with jewels, standing upright in a velvet footstool, a tiny green slime sitting on its top.",
    "kind": "animal",
    "skills": [
     [
@@ -300,7 +300,7 @@
     "Soggy royal bedroom",
     "Slimy castle wall"
    ],
-   "after": "The small green slime sits on the footstool, and the sceptre is gone."
+   "after": "The tiny green slime sits on the footstool, and the sceptre is gone."
   },
   {
    "name": "Warm healing slime",
@@ -328,18 +328,18 @@
    "after": "It dozes in its bathtub with a contented smile, and its glow has gone out."
   },
   {
-   "name": "Tub of goose fat",
-   "concept": "A wooden tub full of white goose fat, with a big wooden spoon stuck in it.",
+   "name": "Slime stuck in cannon",
+   "concept": "A big slime stuck fast in the barrel of an old castle cannon, only its angry face looking out.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "rubs everyone with it, so that no slime can hold them",
+     "dries the powder, lights the fuse and shoots it far over the hills",
      "Work"
     ],
     [
      "Smithing",
-     "greases every shield and armour, so that slimes slide off",
+     "cleans the rusty lock and shoots it far over the hills",
      "Work"
     ]
    ],
@@ -347,14 +347,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Larder of hanging hams",
-    "Kitchen of copper moulds"
+    "Slimy castle wall",
+    "Bulging castle yard",
+    "Larder of hanging hams"
    ],
-   "after": "The tub is scraped clean, and the spoon lies in it."
+   "after": "The cannon is empty, white smoke curls out of it, and the slime is gone."
   },
   {
    "name": "Swollen suit of armour",
-   "concept": "A suit of armour blown up as round as a ball by the jelly inside it, its rivets about to fly off.",
+   "concept": "A suit of armour blown up as round as a ball by jelly, its iron rivets shooting off right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -379,17 +380,17 @@
   },
   {
    "name": "Helmet-eating beast",
-   "concept": "A fat scaly beast with a snout like a shovel, munching on a heap of helmets and looking greedily at the squad's swords.",
+   "concept": "A fat scaly beast chewing iron helmets into long spikes, three slimes beside it already stuck full of them like hedgehogs.",
    "kind": "animal",
    "skills": [
     [
      "Mining",
-     "gives it a big lump of iron ore to gnaw on",
+     "gives it a lump of iron ore so big that it chews itself to sleep",
      "Work"
     ],
     [
      "Animal Handling",
-     "tosses it old horseshoes until it is full",
+     "scratches its back until it forgets the helmets and dozes away",
      "Work"
     ]
    ],
@@ -400,12 +401,12 @@
     "Dripping gateway",
     "Slimy castle wall"
    ],
-   "after": "It lies there with a round belly and closed eyes, the last helmet between its paws.",
+   "after": "It lies there with closed eyes, the last helmet between its paws, and the slimes are gone.",
    "classic": "beast that eats iron"
   },
   {
    "name": "Well with jelly hand",
-   "concept": "A round stone well with a giant green jelly hand reaching out of it and feeling around for somebody.",
+   "concept": "A round stone well, a giant green jelly hand shooting out of it and grabbing at everyone right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -430,7 +431,7 @@
   },
   {
    "name": "Drawbridge with a winch",
-   "concept": "A small wooden drawbridge pulled up between two stone posts and blocking the way, a rusty winch at its side.",
+   "concept": "A small wooden drawbridge pulled up between two stone posts right across the way, a rusty winch at its side.",
    "kind": "thing",
    "skills": [
     [

@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Bandstand park, Smiling town gate]
   after: "The glass jar is empty, and the cups lie upside down."
-- name: "Townsfolk's clothes line"
-  concept: "A clothes line between two posts, with the same flowery dress and the same blue suit hanging on it over and over."
-  kind: thing
+- name: Two guards on a bench
+  concept: Two smiling town guards in armour, fast asleep side by side on a park bench, their spears leaning beside them.
+  kind: person
   skills:
-  - [Tailoring, "fits the clothes to everyone, so that the squad looks like townsfolk", Work]
-  - [Artistry, dresses everyone up and teaches them the empty smile, Work]
+  - [Tailoring, sews them fast to each other and to the bench, Work]
+  - [Artistry, brushes the bench with fresh paint as sticky as glue, Work]
   holds: [next fight easier]
   rooms: [Behind the house fronts, Tulip gardens]
-  after: "The line is empty, with only the pegs left on it."
+  after: They are awake and tug in vain, stuck fast to the bench and to each other, and their spears are gone.
 - name: Sweet old lady with cakes
-  concept: "A sweet old lady in a rocking chair, holding out a plate of pink cakes with green poison smoke over them."
+  concept: A sweet old lady in a rocking chair with a plate of pink cakes, green poison smoke rolling from them right across the way.
   kind: person
   skills:
   - [Lore, "names the poison aloud, and she throws the cakes away herself", Talk]
@@ -159,7 +159,7 @@ curios:
   after: "She rocks grumpily with an empty plate on her knees, and the pink cakes lie in a waste bucket beside her."
   classic: sweet old lady with poisoned cakes
 - name: Grinning guard dog
-  concept: "A huge grey dog with a silver collar and a grin full of sharp teeth, standing with its legs apart."
+  concept: A huge grey dog with a silver collar and a wide grin, leaping at everyone on the path with snapping teeth.
   kind: animal
   skills:
   - [Animal Handling, teaches it to play with a stick, Work]

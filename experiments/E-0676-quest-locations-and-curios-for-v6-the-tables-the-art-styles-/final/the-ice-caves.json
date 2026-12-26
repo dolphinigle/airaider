@@ -178,8 +178,8 @@
    "after": "The icicles are broken off short, and the block in the middle is bare."
   },
   {
-   "name": "Woman frozen while drinking",
-   "concept": "A dragonkin woman in a raider's fur vest, frozen upright in a block of clear ice, a mug raised and her mouth laughing.",
+   "name": "Woman frozen in ice",
+   "concept": "A dragonkin woman in a traveller's coat, frozen up to her neck in a block of clear ice and calling to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -200,7 +200,7 @@
     "Icicle hall",
     "Glacier mouth"
    ],
-   "after": "She stands in a puddle, dripping and laughing, with her mug raised high.",
+   "after": "She stands in a puddle, dripping and laughing, both arms stretched up high.",
    "classic": "person frozen in ice"
   },
   {
@@ -230,7 +230,7 @@
   },
   {
    "name": "Frost crystal",
-   "concept": "A single giant snowflake of hard blue crystal, as high as a person, standing upright in a lump of ice.",
+   "concept": "A single giant snowflake of glowing, glittering blue crystal, as high as a person, standing upright in a lump of ice.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The lamp inside has burned out, and the furs are pressed flat."
   },
   {
-   "name": "Bundle of narwhal tusks",
-   "concept": "Six long twisted narwhal tusks, tied together and standing upright on a small sledge, as sharp as spears.",
-   "kind": "thing",
+   "name": "Snow troll in chains",
+   "concept": "A huge white snow troll, chained to a block of ice by the raiders, furiously trampling one of their painted shields to pieces.",
+   "kind": "animal",
    "skills": [
     [
      "Survival",
-     "winds leather around them for a good grip, as ice hunters do",
+     "throws it dried fish until it trusts the squad, and opens the chain",
      "Work"
     ],
     [
      "Crafting",
-     "fits a wooden handle to each, and everyone has a spear",
+     "saws through the chain, and it storms ahead against the raiders",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Ice shaft",
     "Raiders' ice camp"
    ],
-   "after": "The small sledge stands there empty."
+   "after": "The snow troll stands free with broken chains on its wrists, beating its chest and grinning."
   },
   {
    "name": "Cracking ice pillar",
-   "concept": "A thick pillar of ice full of growing cracks, splinters already jumping off it on all sides.",
+   "concept": "A thick pillar of ice full of cracks, bursting piece by piece, its splinters flying like knives right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Snow bear in armour",
-   "concept": "A white bear in leather armour, sitting upright and roaring, its spiked iron collar much too tight around its thick neck.",
+   "concept": "A white bear in leather armour on the path, slashing with its claws at everybody who passes, its spiked iron collar much too tight.",
    "kind": "animal",
    "skills": [
     [

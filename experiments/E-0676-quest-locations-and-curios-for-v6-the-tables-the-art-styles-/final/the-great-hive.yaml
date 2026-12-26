@@ -74,7 +74,7 @@ curios:
   after: She stands up straight beside the mead jug, wide awake, one hand at her brow in a salute.
   classic: drunk mercenary
 - name: Honey thief
-  concept: A catfolk man with a bucket and a ladle, leaning into one big open cell in a block of golden wax.
+  concept: "A masked catfolk thief leaning into an open cell in a block of golden wax, a dripping sack of stolen honey on his back."
   kind: person
   skills:
   - [Crafting, pushes him in and closes the cell around him with warm wax, Work]
@@ -140,16 +140,16 @@ curios:
   after: The barrel is scraped clean, and the honey spoon lies across it.
   classic: barrel of healing honey
 - name: Giant bee smoker
-  concept: A waist-high copper can with a spout and leather bellows, which beekeepers use to make bees sleepy with smoke.
+  concept: "A waist-high copper bee smoker with bellows, puffing white smoke at two giant guard bees that yawn and can hardly keep their eyes open."
   kind: thing
   skills:
-  - [Survival, fills it with damp hay and lights it, Work]
-  - [Smithing, mends the bellows and gets the old fire going again, Work]
+  - [Survival, "feeds it with damp hay until both bees fall asleep", Work]
+  - [Smithing, "mends the bellows and pumps until both bees fall asleep", Work]
   holds: [next fight easier]
   rooms: [Hive doorway, Old brown comb]
-  after: Thick white smoke pours out of its spout.
+  after: "Thick white smoke pours out of the spout, and the two giant bees lie on their backs, fast asleep."
 - name: Ball of angry bees
-  concept: A buzzing ball of angry bees, each as big as a fist, clinging to the top of a wax pillar.
+  concept: "A buzzing ball of bees on a wax pillar, angry bees as big as fists shooting out of it right across the way like arrows."
   kind: thing
   skills:
   - [Artistry, "dances the bees' own dance, which tells them of fresh flowers far away", Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Hive doorway, Flower store]
   after: A lump of yellow wax fills the flower, and the bee puffs its cheeks in vain.
 - name: Bee on guard
-  concept: A big stern bee with a black helmet-like head, standing guard with its back turned and its long sting drawn like a sword.
+  concept: "A big stern bee with a black helmet-like head, jabbing its long sting like a sword at everyone who passes."
   kind: animal
   skills:
   - [Alchemy, "sprays everyone with the smell of the hive, and it takes them for bees", Work]

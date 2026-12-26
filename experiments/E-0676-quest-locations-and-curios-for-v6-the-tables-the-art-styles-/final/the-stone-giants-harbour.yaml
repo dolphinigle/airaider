@@ -83,7 +83,7 @@ curios:
   rooms: [Tavern between the toes, Cave under the heel]
   after: The pyramid of barrels still stands, with an empty gap in the middle.
 - name: Docker without work
-  concept: A huge man with a red beard and a striped shirt, sitting on a crate and glaring, because golems do his job now.
+  concept: A huge man with a red beard and a striped shirt, sitting sadly on a crate, his empty pockets turned out, looking up hopefully.
   kind: person
   skills:
   - [Leadership, tells him that no golem has a heart like his, Talk]
@@ -101,15 +101,15 @@ curios:
   rooms: [Path above the harbour, Stone foot quay]
   after: He sits on the anchor, its chain wound around his waist, his wrists in irons and the empty tray upside down on his head.
   classic: chained to an anchor
-- name: Post of blue barnacles
-  concept: A thick old mooring post covered all over with barnacles that glow bright blue.
+- name: Post of blue pearls
+  concept: A thick old mooring post covered all over with open shells, a big shining blue pearl in every one of them.
   kind: thing
   skills:
-  - [Alchemy, loosens them with vinegar and gathers them in a jar, Work]
-  - [Mining, chips them off with a flat chisel, Work]
+  - [Alchemy, loosens the shells with vinegar and gathers the pearls in a jar, Work]
+  - [Mining, chips the pearls out with a flat chisel, Work]
   holds: [material]
   rooms: [Stone foot quay, Cave under the heel]
-  after: The mooring post is bare wood, with small pale rings where the barnacles were.
+  after: The mooring post is bare wood, with small pale rings where the shells were.
 - name: "Smugglers' herring crates"
   concept: A stack of three crates, the top one open, with a thin layer of dried herring over shining rolls of silk.
   kind: thing
@@ -130,25 +130,25 @@ curios:
   rooms: [Stone foot quay, Buoy yard]
   after: The stone post stands alone, with a piece of broken chain hanging from it.
 - name: Sailmaker with a needle
-  concept: A wolfkin woman with a huge needle, sitting under a heap of torn sail, who also stitches up hurt sailors.
+  concept: A friendly wolfkin woman with a huge needle on a heap of torn sail, a big basket of bandages beside her, beckoning to the squad.
   kind: person
   skills:
   - [Tailoring, "sews the sail with her, and she stitches everyone's wounds", Work]
   - [Artistry, "sings her a merry sea song while she stitches everyone's wounds", Work]
   holds: [heals the squad]
   rooms: ["Giants' warehouse", Stone belt walk]
-  after: She sits on the neatly folded sail with a satisfied smile, biting off the last thread.
-- name: Barrel of scrubbing brushes
-  concept: A barrel full of long-handled scrubbing brushes, with a bucket of soft soap beside it.
+  after: She sits on the neatly folded sail with a satisfied smile, biting off the last thread, and her basket is empty.
+- name: Golem on a crane
+  concept: A stone golem guard in a docker's cap, hanging helplessly by his belt from the hook of a small crane, his hammer on the ground.
   kind: thing
   skills:
-  - [Alchemy, "mixes a soap that takes the runes off the golems' foreheads", Work]
-  - [Crafting, "ties the brushes to long poles, to scrub the runes off the golems' foreheads", Work]
+  - [Alchemy, lets acid drip on his belt until it snaps, Work]
+  - [Crafting, winds him up to the very top and lets go of the crank, Work]
   holds: [next fight easier]
   rooms: ["Giants' warehouse", Inside the stone leg]
-  after: The barrel and the bucket are empty.
+  after: The hook of the crane is empty, and under it lies a heap of broken stones with a docker's cap on top.
 - name: Crate-throwing golem
-  concept: A stone golem beside a stack of crates, throwing them one by one to a ship that sailed long ago.
+  concept: A big stone golem beside a high stack of crates, hurling one heavy crate after the other right across the way.
   kind: person
   skills:
   - [Leadership, shouts like a foreman that it is time to rest, Talk]
@@ -166,7 +166,7 @@ curios:
   rooms: [Path above the harbour, Tavern between the toes]
   after: She chews with full cheeks and closed eyes, and says nothing at all.
 - name: Bad-tempered sea lion
-  concept: A huge sea lion in front of a bucket of fish, roaring with its mouth wide open and all its teeth showing.
+  concept: A huge sea lion with a bucket of fish in the middle of the way, biting with all its teeth at everybody who passes.
   kind: animal
   skills:
   - [Animal Handling, teaches it a trick with one of its own fish, Work]

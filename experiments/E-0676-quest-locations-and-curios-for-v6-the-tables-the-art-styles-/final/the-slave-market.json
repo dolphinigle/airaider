@@ -306,8 +306,8 @@
    "after": "The marble table is bare except for the end of the thin chain."
   },
   {
-   "name": "Ashamed doctor",
-   "concept": "A tired woman in a doctor's coat, sitting beside her open bag and ashamed that she checks captives for the slavers.",
+   "name": "Captives' doctor",
+   "concept": "A tired woman in a doctor's coat beside a big open bag of medicine, waving the squad over with a roll of white bandage.",
    "kind": "person",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "She sits there with a proud smile and rolled-up sleeves, and her bag is empty."
   },
   {
-   "name": "Pen door lever",
-   "concept": "A tall rusty iron lever on a stone block, with a bundle of chains that opens all the pens of the market at once.",
-   "kind": "thing",
+   "name": "Thrall breaking swords",
+   "concept": "A grinning orc thrall at a workbench, snapping the slavers' swords in two, a heap of broken blades at her feet.",
+   "kind": "person",
    "skills": [
     [
      "Athletics",
-     "pulls it down, and the guards must run after a hundred freed captives",
+     "helps her to break all the others over one knee",
      "Work"
     ],
     [
      "Alchemy",
-     "dissolves the rust and pulls it, and the guards must run after a hundred freed captives",
+     "brings her an acid that eats through all the others",
      "Work"
     ]
    ],
@@ -350,24 +350,25 @@
     "next fight easier"
    ],
    "rooms": [
+    "Dressing-up room",
     "Barred arcade",
     "Waiting cellar"
    ],
-   "after": "The lever is down, and its chains hang loose."
+   "after": "She sits on her workbench and laughs, and all the swords lie broken in one big heap."
   },
   {
    "name": "Tipping branding stove",
-   "concept": "An iron stove full of glowing branding irons, leaning over on a broken leg and about to fall.",
+   "concept": "An iron stove tipping over on a broken leg, red-hot coals and branding irons pouring out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "levers it up and pushes a flat stone under it",
+     "levers it up, pushes a flat stone under it and shovels the coals away",
      "Work"
     ],
     [
      "Melee",
-     "props it up with a shield and kicks a flat stone under it",
+     "props it up with a shield, kicks a flat stone under it and the coals aside",
      "Work"
     ]
    ],
@@ -378,11 +379,11 @@
     "Loading ramps",
     "Street of lock shops"
    ],
-   "after": "It stands straight and safe, with a thick flat stone under its broken leg."
+   "after": "It stands straight on a thick flat stone, and the path before it is swept clean."
   },
   {
    "name": "Auctioneer",
-   "concept": "A man in a red tailcoat on a small wooden step, his hammer lifted, about to call out a price for the squad.",
+   "concept": "A man in a red tailcoat on a small step, pointing at the squad and swinging his hammer back to strike a big alarm gong.",
    "kind": "person",
    "skills": [
     [
@@ -403,12 +404,12 @@
     "Weighing yard",
     "Scrubbing yard"
    ],
-   "after": "He sits on his step, dizzy and smiling, fanning himself with his list, and the hammer lies on the ground.",
+   "after": "He sits on his step beside the silent gong, dizzy and smiling, fanning himself with his list, and the hammer lies on the ground.",
    "classic": "auctioneer"
   },
   {
    "name": "Tiger for sale",
-   "concept": "A tiger with a price tag on its ear and a thin chain around its neck, hissing with its claws out.",
+   "concept": "A tiger with a price tag on its ear and a thin chain around its neck, slashing its claws across the path at everyone.",
    "kind": "animal",
    "skills": [
     [
@@ -433,7 +434,7 @@
   },
   {
    "name": "Coin slot gate",
-   "concept": "A barred gate between two stone posts, with a slot that takes only one giant gold coin.",
+   "concept": "A high barred gate between two stone posts right across the way, with a slot for one giant gold coin.",
    "kind": "thing",
    "skills": [
     [

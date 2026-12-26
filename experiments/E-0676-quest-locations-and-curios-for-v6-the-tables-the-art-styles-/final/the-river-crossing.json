@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Stone skipper",
-   "concept": "A bored wolfkin man in a blue coat beside a crate with a stack of gold coins, offering a flat stone for a bet.",
+   "concept": "A crate heaped with gold coins, and beside it a bored wolfkin man in a blue coat, holding out a flat stone for a bet.",
    "kind": "person",
    "skills": [
     [
@@ -206,7 +206,7 @@
   },
   {
    "name": "Stuck scout",
-   "concept": "A wolfkin woman with leaves and reeds tied all over her clothes, stuck up to her knees in a thick heap of mud.",
+   "concept": "A scowling wolfkin scout in a blue coat covered with reeds, stuck in mud up to her knees and hiding a spyglass behind her back.",
    "kind": "person",
    "skills": [
     [
@@ -232,7 +232,7 @@
   },
   {
    "name": "Magic cannon shell",
-   "concept": "An enemy mage's cannon shell stuck upright in a crate of sand, purple fire swirling behind its thick glass.",
+   "concept": "A mage's cannon shell of thick glass in a crate of sand, sparkling like a huge purple jewel, soft light swirling inside it.",
    "kind": "thing",
    "skills": [
     [
@@ -309,7 +309,7 @@
   },
   {
    "name": "Ferrywoman with fish soup",
-   "concept": "A cheerful dragonkin woman in a ferry captain's cap, sitting beside a big pot of fish soup and stirring it.",
+   "concept": "A cheerful dragonkin woman in a ferry captain's cap beside a big steaming pot of fish soup, holding out a full bowl to tired people.",
    "kind": "person",
    "skills": [
     [
@@ -334,18 +334,18 @@
    "after": "She sits there content with her hands folded, and the big pot is empty."
   },
   {
-   "name": "Soldiers' dry supplies",
-   "concept": "A neat stack of powder kegs and biscuit boxes on a wooden platform, kept dry under a canvas sheet.",
-   "kind": "thing",
+   "name": "Soldier asleep on powder",
+   "concept": "A soldier in a blue coat snoring on a stack of open powder kegs, the canvas roof above him bulging with rainwater.",
+   "kind": "person",
    "skills": [
     [
      "Nature",
-     "calls down a cloudburst that soaks everything",
+     "calls a cloudburst, and the full canvas comes down on him",
      "Attack"
     ],
     [
      "Magic",
-     "sends a wave of water over all of it with a spell",
+     "tears the canvas open with a spell, and all the water comes down",
      "Attack"
     ]
    ],
@@ -356,12 +356,12 @@
     "Basket wall",
     "Rutted river meadow"
    ],
-   "after": "The canvas hangs down, the biscuits have swollen out of their boxes, and black water runs from the kegs.",
+   "after": "He sits there soaked and sneezing, the canvas around his neck, and black water runs out of the kegs.",
    "classic": "enemy's supplies to spoil"
   },
   {
    "name": "Stranded fire boat",
-   "concept": "An old boat stuck on the ground, full of burning straw and bubbling tar barrels, which was meant to burn the bridge.",
+   "concept": "An old boat stuck on the ground, full of burning straw and tar barrels, burning tar pouring out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -413,7 +413,7 @@
   },
   {
    "name": "Angry water buffalo",
-   "concept": "A huge muddy water buffalo with its wide horns lowered, a torn army flag caught on one of them.",
+   "concept": "A huge muddy water buffalo on the path, tossing its wide horns at whoever comes along, a torn army flag caught on one of them.",
    "kind": "animal",
    "skills": [
     [

@@ -103,7 +103,7 @@ curios:
   rooms: [Bitten lighthouse, "Wreckers' huts"]
   after: The boat has clapped down over her like a shell, only her sour face and her roped hands looking out, the lamp dark.
 - name: Giant serpent tooth
-  concept: A curved white tooth as long as a person, stuck in a broken piece of a ship's side.
+  concept: A serpent's tooth as long as a person, clear as ice and glowing sea-blue, stuck in a small broken piece of a ship's side.
   kind: thing
   skills:
   - [Doctor, works it loose the way one pulls a bad tooth, Work]
@@ -130,33 +130,33 @@ curios:
   holds: [valuable item]
   rooms: [Whale bone beach, "Tilted captain's cabin"]
   after: The crab looks happily out of a little wooden barrel, and the golden jug is gone.
-- name: Rack of healing seaweed
-  concept: A wooden rack hung with broad, dark green leaves of healing seaweed.
+- name: Rowing boat bed
+  concept: A small rowing boat made up as a soft bed, with pillows, a blanket and a heap of broad green healing leaves.
   kind: thing
   skills:
   - [Doctor, "wraps everyone's wounds in the cool leaves", "Work, then all Rest"]
   - [Nature, crushes the leaves into a healing paste for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Wreckers' huts", Upturned ship]
-  after: The rack is bare except for a few short green ends.
-- name: Broken ship's mast
-  concept: A broken ship's mast lying on two wooden trestles, its splintered end as sharp as a giant needle.
-  kind: thing
+  after: The blanket and the pillows in the boat are rumpled, and only a few short green ends of the leaves are left.
+- name: Serpent biting its tail
+  concept: A blue sea serpent lying in a ring, which has bitten into its own tail by mistake and cannot let go, tears in its eyes.
+  kind: animal
   skills:
-  - [Smithing, saws it into long spears against the serpent and gives them iron points, Work]
-  - [Crafting, "splits it into long, sharp spears against the serpent", Work]
+  - [Smithing, rivets an old anchor chain tight around its jaws, Work]
+  - [Crafting, winds an old anchor chain tight around its jaws, Work]
   holds: [next fight easier]
   rooms: [Ship graveyard, "Wreckers' huts", "Serpent's track"]
-  after: The two trestles stand there empty, with a heap of wood chips between them.
-- name: Ghost fire lantern
-  concept: A big ship's lantern on a broken post, with green ghost fire lashing out of it on all sides.
+  after: Its jaws are chained tight around its own tail, and it lies there limp with crossed eyes.
+- name: Haunted ship's cannon
+  concept: A small old ship's cannon on a broken carriage, green ghost fire roaring out of its mouth right across the way.
   kind: thing
   skills:
   - [Spirit, sends the drowned souls in the fire home, Attack]
   - [Magic, drowns the fire in a spell of sea water, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Upturned ship, "Tilted captain's cabin"]
-  after: The lantern stands dark and still on its post.
+  after: The small cannon stands dark and still, with a few drops of water falling from its mouth.
 - name: Screaming parrot
   concept: A red parrot on a broken piece of mast, screaming with its beak wide open to warn the serpent.
   kind: animal
@@ -167,7 +167,7 @@ curios:
   rooms: ["Tilted captain's cabin", Ship graveyard]
   after: It sits there silently with its head sunk into its feathers and its eyes half closed.
 - name: Octopus with four swords
-  concept: A big purple octopus sitting on a barrel, waving a rusty sword in each of four arms.
+  concept: A big purple octopus on a barrel in the middle of the way, slashing with four rusty swords at everybody who passes.
   kind: animal
   skills:
   - [Melee, fights it with one blade and knocks all four swords away, Attack]

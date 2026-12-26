@@ -279,18 +279,18 @@
    "after": "The shelf is empty except for one boot with a hole in it."
   },
   {
-   "name": "Whispering collar",
-   "concept": "A collar of big diamonds on a black velvet bust, with purple smoke curling out of it in the shape of whispering lips.",
+   "name": "Diamond collar",
+   "concept": "A collar of big glittering diamonds on a black velvet bust, sparkling in all the colours of the rainbow.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "prays over it until the curse goes out like a candle",
+     "prays over it until its curse goes out like a candle, and takes it",
      "Work"
     ],
     [
      "Lore",
-     "says the old word that makes it hold its tongue",
+     "says the old word that opens its clasp",
      "Work"
     ]
    ],
@@ -301,7 +301,7 @@
     "Mask store",
     "Chain hall"
    ],
-   "after": "The velvet bust is bare, and the smoke is gone."
+   "after": "The black velvet bust is bare."
   },
   {
    "name": "Dinner trolley",
@@ -329,18 +329,18 @@
    "after": "The silver covers lie beside empty plates and a heap of chicken bones."
   },
   {
-   "name": "Board of collar keys",
-   "concept": "A wooden board on two feet, hung with a hundred tiny silver keys that open the guards' collars.",
-   "kind": "thing",
+   "name": "Guard with a key",
+   "concept": "A huge blank-eyed thrall guard asleep on his feet, the golden key still sticking in the lock of his glowing collar.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "reads the signs on them and gives everyone the guards' keys",
+     "turns the key the right way round, and the spell breaks",
      "Work"
     ],
     [
      "Crafting",
-     "files a few of them into keys that fit every collar",
+     "oils the lock and turns the key, and the spell breaks",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Guards' parlour",
     "Purple lamp corridor"
    ],
-   "after": "The board is bare, with a hundred empty hooks."
+   "after": "He sits on the ground with clear eyes, rubbing his neck and smiling, the open collar beside him."
   },
   {
    "name": "Slapping gloves",
-   "concept": "A tall glove stand with a dozen purple velvet gloves, alive by magic and slapping everybody who comes near.",
+   "concept": "A tall glove stand, a dozen velvet gloves whirling around it by magic right across the way, slapping everyone who passes.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Living chains",
-   "concept": "A thick iron post with five silver chains rearing up around it like snakes, open cuffs for mouths.",
+   "concept": "A thick iron post with five silver chains striking out from it like snakes, their open cuffs snapping at everyone who passes.",
    "kind": "thing",
    "skills": [
     [

@@ -231,7 +231,7 @@
   },
   {
    "name": "Stake that will not burn",
-   "concept": "A smooth red wooden stake, standing tall and unburnt in a high heap of grey ashes.",
+   "concept": "A tall stake of rare red wood, glowing and glittering like a ruby, standing unburnt in a heap of grey ashes.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "Only bare bones, an empty pie dish and an empty bottle are left on the table."
   },
   {
-   "name": "Landlady with a rolling pin",
-   "concept": "An angry landlady in a flour-covered apron, sitting on a barrel with her arms folded around a big rolling pin.",
+   "name": "Landlady and inquisitor",
+   "concept": "An angry landlady with a raised rolling pin, holding a frightened inquisitor by the ear, his sword lying broken on the ground.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "calls on her to lead her neighbours against the inquisitors",
+     "gives her the order to arrest him, and she ties him up with her apron strings",
      "Talk"
     ],
     [
      "Artistry",
-     "sings the town's old song of freedom until she joins in",
+     "sings the town's old song of freedom, and she ties him up with her apron strings",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Wall of iron ears",
     "Betting tavern"
    ],
-   "after": "She stands on the barrel with a cooking pot on her head and the rolling pin held high, ready for battle."
+   "after": "She stands there proudly in his tall black hat, and he sits at her feet, tied up with her apron strings."
   },
   {
    "name": "Trough of hot coals",
-   "concept": "A long iron trough of glowing coals right across the way, over which the accused must walk barefoot.",
+   "concept": "A long iron trough of glowing coals, high flames and red-hot sparks shooting out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Goat on trial",
-   "concept": "A big black goat accused of witchcraft, standing in a small wooden dock with its horns lowered.",
+   "concept": "An angry black goat in a broken wooden dock, ramming its big horns right across the path, splinters flying.",
    "kind": "animal",
    "skills": [
     [
@@ -428,7 +428,7 @@
     "Evidence room",
     "Court corridor"
    ],
-   "after": "It lies in the dock with half-closed eyes, chewing calmly."
+   "after": "It lies in what is left of the dock with half-closed eyes, chewing calmly."
   },
   {
    "name": "Heap of brooms",

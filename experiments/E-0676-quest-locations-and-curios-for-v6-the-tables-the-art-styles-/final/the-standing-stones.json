@@ -231,7 +231,7 @@
   },
   {
    "name": "Peat with swamp lights",
-   "concept": "A waist-high stack of black peat bricks, small blue swamp lights dancing over it like candle flames.",
+   "concept": "A waist-high stack of black peat bricks, small magic swamp lights dancing over it, sparkling like blue diamonds.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Magic staff",
-   "concept": "A wooden staff with a red crystal on its top, stuck deep in a heap of stones, with red sparks around it.",
+   "concept": "A magic staff of pure gold with a ruby as big as a fist on its top, stuck deep in a heap of stones.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "She sits on her stool with shining hands and a satisfied smile, the tub beside her empty."
   },
   {
-   "name": "Crate of cult candles",
-   "concept": "An open crate full of thick black candles, without which the cultists cannot cast a single spell.",
+   "name": "Cauldron of strong arms",
+   "concept": "A big cauldron of glowing red brew, two cultists drinking from it and swelling up into giants with huge muscles.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "melts them all down over a fire into one useless lump",
+     "throws in cabbage and salt until it is plain soup",
      "Work"
     ],
     [
      "Alchemy",
-     "pours a sharp brew over them, and they run together into one lump",
+     "pours in a powder that turns its power around",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Red tent camp",
     "Priests' tent"
    ],
-   "after": "One big lump of black wax fills the bottom of the crate."
+   "after": "The brew is grey and dull, and the two cultists stand there as thin as sticks in far too big robes."
   },
   {
    "name": "Stamping stones",
-   "concept": "Two short, fat standing stones that hop up and down by magic, so hard that everybody is thrown off their feet.",
+   "concept": "Two short, fat standing stones, stamping up and down in the middle of the way so hard that splinters fly and everybody falls over.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Angry wicker man",
-   "concept": "A man woven out of willow rods, twice as high as a person, swinging his thick woven arms at everybody who comes near.",
+   "concept": "A man woven out of willow rods, twice as high as a person, swinging his thick woven arms right across the way.",
    "kind": "thing",
    "skills": [
     [

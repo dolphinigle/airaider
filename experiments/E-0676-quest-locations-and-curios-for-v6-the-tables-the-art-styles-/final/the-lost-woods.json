@@ -204,7 +204,7 @@
   },
   {
    "name": "False forest guide",
-   "concept": "A catfolk man in a big green guide's hat, smiling sweetly and offering his help with a map that he holds upside down.",
+   "concept": "A sly catfolk man in a big green guide's hat, sweetly beckoning to the squad, a rope and an open sack hidden behind his back.",
    "kind": "person",
    "skills": [
     [
@@ -230,7 +230,7 @@
   },
   {
    "name": "Stump with feet",
-   "concept": "A thick tree stump on two big root feet, stiff in the middle of a step, for the trees here walk at night.",
+   "concept": "A thick tree stump on two root feet, stiff in the middle of a step, golden light glowing out of every crack in its wood.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Silver way lantern",
-   "concept": "A mossy stone elf holding up a silver lantern, its white flame bent like a finger that points the way.",
+   "concept": "A mossy stone elf holding up a big silver lantern set with diamonds, which sparkle in its white light.",
    "kind": "thing",
    "skills": [
     [
@@ -330,17 +330,17 @@
   },
   {
    "name": "Long-nosed talking tree",
-   "concept": "A thin, crooked tree with a very long wooden nose and a wrinkled face, sighing with boredom.",
+   "concept": "A crooked talking tree with a long wooden nose, holding two kicking elf wardens tight in its branches and winking at the squad.",
    "kind": "person",
    "skills": [
     [
      "Nature",
-     "picks the beetles out of its bark, and it tells where the wardens hide",
+     "lets its branches grow thicker and tighter around the two",
      "Work"
     ],
     [
      "Negotiation",
-     "listens to its long stories, and it tells where the wardens hide",
+     "talks it into keeping the two until the squad is far away",
      "Talk"
     ]
    ],
@@ -351,12 +351,12 @@
     "Mist-filled hollow",
     "Leaning tree gate"
    ],
-   "after": "It smiles broadly, and one of its branches points out the wardens' hiding place.",
+   "after": "It smiles broadly, the two wardens wrapped up in its branches to their noses, their bows lying broken at its roots.",
    "classic": "talking tree"
   },
   {
-   "name": "Growing ice star",
-   "concept": "A star of blue ice on a grey rock, its spikes crackling and growing longer in every direction.",
+   "name": "Shooting ice star",
+   "concept": "A star of blue ice on a grey rock, shooting its long, sharp spikes one after another right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Owlbear",
-   "concept": "A huge brown bear with an owl's beak, round eyes and feathers, rearing up on its hind legs with both clawed paws raised.",
+   "concept": "A huge brown bear with an owl's beak, round eyes and feathers, standing on the path and striking its claws down on whoever walks by.",
    "kind": "animal",
    "skills": [
     [

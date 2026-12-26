@@ -74,7 +74,7 @@ curios:
   rooms: [Sun steps, Golden washing court, Porch of sandals]
   after: The belly of the bronze urn hangs open, and it is empty.
 - name: Marble judge with scales
-  concept: A blindfolded marble woman holding golden scales, with a small locked box in one pan and a heavy stone in the other.
+  concept: A blindfolded marble woman holding out golden scales, with a small iron-bound treasure box in one pan and a stone in the other.
   kind: thing
   skills:
   - [Roguery, swaps the box for a stone so fast that the scales never move, Work]
@@ -83,16 +83,16 @@ curios:
   rooms: [Hall of pillars, Dark punishment room]
   after: A plain stone lies in each pan of the scales, and the box is gone.
 - name: Warrior with blank eyes
-  concept: A strong woman in a mercenary's worn armour, with a halo and blank glowing eyes, holding up two burning candles like a candle stand.
+  concept: A strong woman in a mercenary's worn armour, one eye blank and glowing, pulling at the halo on her head and reaching out for help.
   kind: person
   skills:
   - [Spirit, calls her own soul back into her, Attack]
   - [Artistry, "sings an old mercenaries' drinking song until she remembers who she is", Work]
   holds: [recruit]
   rooms: [Striped corridor, Hall of pillars]
-  after: Her eyes are clear and brown again, and she grins, the broken halo and two dead candles at her feet.
+  after: Her eyes are clear and brown again, and she grins, the broken halo at her feet.
 - name: Fake priest with sausage
-  concept: A big orc in a priest's robe that is far too small for him, roasting a sausage over a stand of holy candles.
+  concept: A big orc in a priest's robe far too small for him, stolen golden candlesticks under his arm, roasting a sausage over holy candles.
   kind: person
   skills:
   - [Leadership, "orders him to kneel, in the voice of the high priest", Talk]
@@ -120,7 +120,7 @@ curios:
   rooms: [Brass lamp room, Striped corridor]
   after: The sewing frame is empty, with only a few golden threads hanging from it.
 - name: Red-hot holy grail
-  concept: A golden cup on a small marble altar, so hot with holy light that it glows red and the air shimmers.
+  concept: A golden cup set with big jewels on a small marble altar, glowing with heat and shining like a little sun.
   kind: thing
   skills:
   - [Magic, cools it down with a frost spell, Attack]
@@ -139,17 +139,17 @@ curios:
   rooms: [Dark punishment room, Hall of pillars]
   after: The stone step is bare, and the light is gone.
   classic: beam of holy light
-- name: Lamp of darkness
-  concept: A black lamp in an iron cage on a stand, with a dark flame that swallows the light around it.
-  kind: thing
+- name: Angel in the bath
+  concept: An angel guard sitting in a golden bathtub with his eyes full of soap, his sword, shield and golden armour hanging unwatched beside him.
+  kind: person
   skills:
-  - [Alchemy, "fills a jar of darkness for everyone, for angels cannot bear it", Work]
-  - [Crafting, opens the cage and lights a dark torch for everyone, Work]
+  - [Alchemy, dips the sword and armour in acid until they are full of holes, Work]
+  - [Crafting, "takes all the screws and buckles out, and they fall to pieces", Work]
   holds: [next fight easier]
-  rooms: [Dark punishment room, Cellar of sunlight jars]
-  after: The cage stands open, and the black lamp in it has gone out.
-- name: Wicked white doves
-  concept: A stone bird bath crowded with white doves with glowing eyes and beaks as sharp as knives.
+  rooms: [Golden washing court, Sunbathing roof, Cellar of sunlight jars]
+  after: He sits in the bathtub with crossed arms and an angry face beside a small heap of broken golden armour.
+- name: Fire-breathing doves
+  concept: A stone bird bath with a row of white doves with glowing eyes, breathing long jets of white fire right across the path.
   kind: animal
   skills:
   - [Animal Handling, coos to them until they all settle down to sleep, Talk]
@@ -167,7 +167,7 @@ curios:
   rooms: [Sun steps, Sunbathing roof]
   after: She strokes the dove on her arm, and there is no letter on its leg.
 - name: Blindfolded sword dancer
-  concept: A blindfolded woman in white with two curved swords, turning fast towards every sound.
+  concept: A blindfolded woman in white, whirling like a top in the middle of the path, her two curved swords slashing right across it.
   kind: person
   skills:
   - [Melee, parries every stroke until she bows to a better fighter, Attack]

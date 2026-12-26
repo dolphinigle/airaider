@@ -257,8 +257,8 @@
    "after": "Only the round, bare shell is left on the crate, without a single spine."
   },
   {
-   "name": "Post full of mussels",
-   "concept": "A thick wooden post from the old pier, twice as high as a person, covered from top to bottom with blue mussels.",
+   "name": "Baskets of mussels",
+   "concept": "A wooden sledge with three big baskets full to the top with fresh blue mussels, red crabs and silver fish.",
    "kind": "thing",
    "skills": [
     [
@@ -268,7 +268,7 @@
     ],
     [
      "Crafting",
-     "makes a long wooden scraper and scrapes them all into baskets",
+     "nails lids on the baskets, so that nothing can crawl away",
      "Work"
     ]
    ],
@@ -279,11 +279,11 @@
     "Ferry landing",
     "Raft beach"
    ],
-   "after": "The wooden post is bare and wet, without a single mussel."
+   "after": "The sledge is empty except for one very small red crab."
   },
   {
    "name": "Prisoner in a golden mask",
-   "concept": "A nobleman in a worn velvet coat, sitting in an armchair, his whole head locked in a mask of solid gold.",
+   "concept": "A nobleman in a worn velvet coat, sitting in an armchair, his whole head locked in a shining mask of solid gold and rubies.",
    "kind": "person",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "The big basket is empty except for one torn sheet."
   },
   {
-   "name": "Tub of laundry starch",
-   "concept": "A big wooden tub of white starch, with six grey guards' shirts soaking in it.",
-   "kind": "thing",
+   "name": "Octopus in chains",
+   "concept": "A giant red octopus chained to an iron anchor, angrily tying knots into the prison guards' spears and swords.",
+   "kind": "animal",
    "skills": [
     [
-     "Tailoring",
-     "stirs in ten times too much starch, so that the guards can hardly move in their shirts",
+     "Animal Handling",
+     "calms it with a fish and takes the chain off",
      "Work"
     ],
     [
      "Alchemy",
-     "makes the starch so strong that the shirts dry as hard as boards",
+     "eats through the chain with a drop of acid",
      "Work"
     ]
    ],
@@ -351,14 +351,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Prison laundry",
-    "Walking yard"
+    "Tide cells",
+    "Raft beach",
+    "Prison laundry"
    ],
-   "after": "The six shirts stand upright in the dry tub, as stiff as boards."
+   "after": "The octopus sits free on top of the anchor with a guard's cap on its head, a heap of knotted spears beside it."
   },
   {
    "name": "Swinging crane",
-   "concept": "A wooden harbour crane with a net full of heavy stones, swinging wildly from side to side.",
+   "concept": "A wooden harbour crane, a net full of heavy stones swinging from it wildly to and fro right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +409,7 @@
   },
   {
    "name": "Prison cook with dumplings",
-   "concept": "A prison cook in an apron beside a big pot, throwing her stone-hard dumplings at everybody who makes a face.",
+   "concept": "An angry prison cook in an apron beside a big pot, hurling one stone-hard dumpling after the other right across the path.",
    "kind": "person",
    "skills": [
     [
@@ -433,19 +434,19 @@
    "after": "She beams with pride and holds out a full plate of dumplings."
   },
   {
-   "name": "Stubborn ferrywoman",
-   "concept": "A strong woman in a yellow oilskin coat, sitting with folded arms in her small boat, refusing to sail in this storm.",
-   "kind": "person",
+   "name": "Wall of broken rafts",
+   "concept": "Broken home-made rafts, barrels and bed boards, jammed together by the storm into a high wall across the whole way.",
+   "kind": "thing",
    "skills": [
     [
-     "Leadership",
-     "gives her courage and promises that everyone will row",
-     "Talk"
+     "Nature",
+     "calls up a great wave that sweeps the middle of it away",
+     "Attack"
     ],
     [
-     "Nature",
-     "reads the clouds and shows her that the storm is almost over",
-     "Talk"
+     "Melee",
+     "hacks a way through the middle with an axe",
+     "Attack"
     ]
    ],
    "holds": [
@@ -456,7 +457,7 @@
     "Raft beach",
     "Tide cells"
    ],
-   "after": "She stands in the boat with an oar in her hand, waving everybody aboard."
+   "after": "The wall has a wide gap in its middle, with broken boards to the left and right."
   }
  ]
 }

@@ -85,7 +85,7 @@ curios:
   after: The backpack hangs open and flat against the rock, and the box is gone.
   classic: dead adventurer's pack
 - name: Woman raised by wolves
-  concept: A wild-haired woman in wolf furs, crouching on a low rock and gnawing on a raw bone.
+  concept: A lonely wild-haired woman in wolf furs, crouching on a low rock beside a gnawed bone and stretching out a hand to the squad.
   kind: person
   skills:
   - [Leadership, "shows her that the company is a pack too, with a place for her", Talk]
@@ -112,15 +112,15 @@ curios:
   rooms: ["Wolf trainer's camp", Stolen washing cave]
   after: The wooden frame is empty, with a few cut cords hanging from it.
   classic: beast pelt
-- name: Heap of bat dung
-  concept: A pale heap of bat dung as high as a person's chest, with a shovel in it and empty sacks beside it.
+- name: Stolen farm cart
+  concept: A farmer's handcart with bite marks on its handles, piled high with round cheeses, thick woollen blankets and shining copper pots.
   kind: thing
   skills:
-  - [Nature, "fills the sacks, for farmers pay well for the best dung", Work]
-  - [Mining, shovels it all into the sacks in no time, Work]
+  - [Cooking, sorts out the good cheeses and stacks them in the pots, Work]
+  - [Survival, rolls everything up tightly in the blankets for the road, Work]
   holds: [goods]
   rooms: [Bat cave, Rubbing pillars]
-  after: Only the shovel is left, standing in a last small heap.
+  after: The handcart is empty except for one bitten cheese rind.
 - name: Wolf with a sceptre
   concept: A shaggy grey wolf lying on its belly, happily gnawing on a king's golden sceptre as if it were a bone.
   kind: animal
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Wolf trainer's camp", Root cave]
   after: The pot is empty over cold ashes, and the cups are stacked inside it.
-- name: Wolfsbane bush
-  concept: A bush of wolfsbane as high as a person's chest, full of dark blue flowers shaped like little hoods.
+- name: Wolves at the wolfsbane
+  concept: A bush of dark blue wolfsbane, and beside it two huge wolves, sneezing, swaying and holding their paws over their noses.
   kind: thing
   skills:
-  - [Nature, "binds a bunch for everyone, for wolves cannot stand it", Work]
-  - [Alchemy, "boils the flowers down to a poison for everyone's blades", Work]
+  - [Nature, shakes the flowers over them until they drop, Work]
+  - [Alchemy, blows a powder of the flowers into their noses, Work]
   holds: [next fight easier]
   rooms: [Den mouth, Howling rock]
-  after: Only the green stalks are left, all cut short.
+  after: The bush is bare, and the two wolves lie on their backs, quite dizzy and covered with blue petals.
 - name: Bed full of fleas
-  concept: A big heap of old fur and straw, with black fleas as big as mice hopping all over it.
+  concept: A big heap of old fur and straw, a cloud of black fleas as big as mice jumping out of it right across the path.
   kind: thing
   skills:
   - [Alchemy, dusts it with a powder that no flea can stand, Work]
@@ -168,7 +168,7 @@ curios:
   after: It sits on the rock with its mouth shut and its head tilted to one side.
   classic: howling wolf
 - name: Wolf with a thorn
-  concept: A huge brown wolf baring its teeth, one front paw lifted, with a long thorn stuck in it.
+  concept: A huge brown wolf on the path, a long thorn in its lifted paw, snapping at everyone who passes.
   kind: animal
   skills:
   - [Doctor, pulls the thorn out and cleans the paw, Work]

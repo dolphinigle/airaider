@@ -203,7 +203,7 @@
   },
   {
    "name": "Crooked merchant",
-   "concept": "A smiling elf woman in a gaudy coat, selling melons painted as dragon eggs from a small booth with a striped curtain.",
+   "concept": "A sly elf woman in a gaudy coat behind the striped curtain of her booth, painting scales on melons to sell them as dragon eggs.",
    "kind": "person",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Monkey's paw",
-   "concept": "A dried monkey's paw with three raised fingers on a cushion, glowing green under a glass dome on a small table.",
+   "concept": "A dried monkey's paw on a velvet cushion under a glass dome, golden rings with big jewels on its three raised fingers.",
    "kind": "thing",
    "skills": [
     [
@@ -300,7 +300,7 @@
     "Shop of odd things",
     "Room of old coaches"
    ],
-   "after": "The glass dome lies beside the bare cushion, and the green glow is gone.",
+   "after": "The glass dome lies beside the bare velvet cushion.",
    "classic": "monkey's paw"
   },
   {
@@ -329,33 +329,33 @@
    "after": "The sofa sags in the middle, its cushions flat and its blankets crumpled."
   },
   {
-   "name": "Rack of door shields",
-   "concept": "A wooden rack with a row of cupboard doors, each with a leather strap on its back, to be used as shields.",
-   "kind": "thing",
+   "name": "Giant magnet",
+   "concept": "A giant red magnet on a stand, covered with goblin swords and helmets, a goblin guard stuck to it by his breastplate, kicking his legs.",
+   "kind": "person",
    "skills": [
     [
      "Crafting",
-     "nails the straps on tightly and gives everyone a shield",
+     "bends the swords around him with a long lever",
      "Work"
     ],
     [
      "Melee",
-     "shows everyone how to strike from behind such a big shield",
-     "Work"
+     "hammers the swords flat around him, one after the other",
+     "Attack"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Street of old doors",
+    "Valley of junk",
     "Tin workshop"
    ],
-   "after": "The rack is empty, with one loose doorknob lying in it."
+   "after": "The goblin hangs quietly on the magnet with an annoyed face, all the swords bent around him like a cage."
   },
   {
    "name": "Fork-throwing machine",
-   "concept": "A crooked machine of bedsprings on a wooden stand, loaded with rows of forks and knives, with a trip wire in front.",
+   "concept": "A crooked machine of bedsprings on a wooden stand, shooting rows of forks and knives right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -365,7 +365,7 @@
     ],
     [
      "Athletics",
-     "jumps over the wire and pulls out the main spring",
+     "dives under the flying forks and pulls out the main spring",
      "Work"
     ]
    ],
@@ -380,7 +380,7 @@
   },
   {
    "name": "Goblin with alarm machine",
-   "concept": "A goblin with both hands on the crank of a crooked machine, whose belt turns a big wheel of bells and tin trumpets.",
+   "concept": "A goblin turning the crank of a crooked alarm machine, its big wheel of bells and tin trumpets already shaking and blaring.",
    "kind": "person",
    "skills": [
     [
@@ -404,8 +404,8 @@
    "after": "He turns the crank with a red face, but the belt hangs loose and the wheel stands still."
   },
   {
-   "name": "Goblin in a cannon",
-   "concept": "A goblin with a pot on his head in the mouth of a patched cannon, a burning match in his hand, eager to hit somebody.",
+   "name": "Goblin out of a cannon",
+   "concept": "A patched cannon, shooting a goblin with a pot on his head right across the path, a long rope tied to his foot.",
    "kind": "person",
    "skills": [
     [
@@ -426,7 +426,7 @@
     "Ship's bow gate",
     "Bottle yard"
    ],
-   "after": "He stands sadly beside the cannon with the pot under his arm, and the match is out.",
+   "after": "He stands sadly beside the cold cannon with the pot under his arm, the rope still tied to his foot.",
    "classic": "cannon with a goblin"
   },
   {

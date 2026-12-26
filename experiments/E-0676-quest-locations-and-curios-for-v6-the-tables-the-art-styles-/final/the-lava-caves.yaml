@@ -120,7 +120,7 @@ curios:
   rooms: ["Demons' kitchen cave", "Brutes' sleeping cave"]
   after: The rack is empty, with only its bare hooks left.
 - name: Burning sword
-  concept: A fine sword stuck deep in a black rock, bright flames running up and down its blade.
+  concept: A golden sword with big rubies on its handle, stuck deep in a black rock, bright flames running up and down its blade.
   kind: thing
   skills:
   - [Athletics, pulls it out with one mighty jerk, Work]
@@ -128,17 +128,17 @@ curios:
   holds: [valuable item]
   rooms: [Cave of small flames, Chain cave]
   after: Only a thin black slot is left in the rock.
-- name: Rock of cool moss
-  concept: A rock covered with thick, wet green moss and small white flowers, the only green thing in the caves.
+- name: Mossy healing spring
+  concept: A rock covered with soft, wet green moss, clear cool water bubbling out of its top into a row of wooden cups.
   kind: thing
   skills:
-  - [Doctor, "binds the cool moss on everyone's burns and wounds", "Work, then all Rest"]
-  - [Nature, "picks the healing kind of moss and lays it on everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "cools everyone's burns and wounds with the moss and the water", "Work, then all Rest"]
+  - [Nature, crushes the healing kind of moss into the water and fills a cup for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Smoking cave mouth, Cave of small flames]
-  after: The rock is bare and grey, without any moss.
+  after: The rock is bare and grey, and the wooden cups lie empty around it.
 - name: Sleeping bull demon
-  concept: A huge demon with a bull's head and heavy boots, sitting against a rock and snoring with his mouth open.
+  concept: A huge demon guard with a bull's head and heavy boots, snoring against a rock, his great axe fallen from his hand.
   kind: person
   skills:
   - [Roguery, creeps up and ties his boots together, Walk]
@@ -147,14 +147,14 @@ curios:
   rooms: ["Brutes' sleeping cave", Endless stair]
   after: He snores on, and his two boots are fastened tightly together.
 - name: Tipping lava kettle
-  concept: A giant iron kettle hanging in an iron frame, full of lava and slowly tipping forward, its brake lever standing up.
+  concept: A giant iron kettle in an iron frame, tipped far over, pouring a thick stream of glowing lava right across the way.
   kind: thing
   skills:
   - [Smithing, hammers the stuck brake lever down, Work]
   - [Ranged, "shoots at the brake lever, and it snaps down", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Chain cave, Lava stream cave]
-  after: The kettle hangs straight in its frame, the brake lever is down, and not a drop runs over.
+  after: The kettle hangs straight in its frame, its brake lever is down, and not a drop runs over.
 - name: Humming black obelisk
   concept: A black obelisk twice as high as a person, covered with glowing red signs, humming loudly to call the demons.
   kind: thing
@@ -166,14 +166,14 @@ curios:
   after: The obelisk stands dark and silent, without one glowing sign.
   classic: black obelisk
 - name: Burning wheel
-  concept: A big wooden wheel on an iron post, wrapped in flames and spinning by itself, sparks and burning splinters flying off it.
+  concept: A big burning wooden wheel swinging to and fro across the path on a long iron arm, sparks flying off it.
   kind: thing
   skills:
   - [Melee, "stops it with one hard blow, and the flames fly off it", Attack]
   - [Magic, "blows its flames out with a cold wind, and it stops", Attack]
   holds: ["danger: one injury"]
   rooms: [Fire worm tunnels, Deep stairwell]
-  after: The wheel stands still on its post, black and smoking.
+  after: The wheel hangs still on its iron arm beside the path, black and smoking.
 - name: Door with a stone block
   concept: A shut stone door in its frame, a big square stone block standing beside it, and a square stone plate where the block belongs.
   kind: thing

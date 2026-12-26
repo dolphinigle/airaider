@@ -179,8 +179,8 @@
    "after": "It stands there chewing with its head up, and there is only a hole in the oats."
   },
   {
-   "name": "Angry monk",
-   "concept": "A huge wolfkin man in a monk's robe with rolled-up sleeves, sitting on a bench and counting his prayer beads to stay calm.",
+   "name": "Unhappy monk",
+   "concept": "A huge wolfkin monk on a bench, squeezing his prayer beads and looking up for help, the soldiers' dirty washing heaped on his lap.",
    "kind": "person",
    "skills": [
     [
@@ -202,7 +202,7 @@
     "Angel washroom",
     "Monks' bakery"
    ],
-   "after": "He sits there with a wide grin and one fist raised, the beads around his wrist and a travel bag beside him."
+   "after": "He sits there with a wide grin and one fist raised, a travel bag beside him, the washing thrown on the ground."
   },
   {
    "name": "False monk",
@@ -334,18 +334,18 @@
    "classic": "bandaged field hospital cot"
   },
   {
-   "name": "Row of riders' saddles",
-   "concept": "A long wooden rack with four polished army saddles on it, ready for the soldiers' next ride.",
+   "name": "Angel under a flag",
+   "concept": "A stone angel with spread wings, a blue army flag tied around it like a sack, bright golden light streaming out of every gap.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "unpicks the stitches of the straps, so that every rider will fall off",
+     "unpicks the flag, and the holy light falls on everyone",
      "Work"
     ],
     [
      "Roguery",
-     "cuts the straps almost through, so that every rider will fall off",
+     "pulls the flag away with one quick jerk, and the holy light falls on everyone",
      "Work"
     ]
    ],
@@ -354,13 +354,13 @@
    ],
    "rooms": [
     "Cloister stables",
-    "Gate of helmeted saints"
+    "Halberd crypt"
    ],
-   "after": "The four saddles hang crooked on the rack, with their straps dangling."
+   "after": "The angel stands there free and smiling, golden light streaming from its open hands, the flag on the ground."
   },
   {
    "name": "Overloaded bookshelf",
-   "concept": "A high bookshelf full of black cannonballs, its boards bent and cracking, just about to break.",
+   "concept": "A high bookshelf full of black cannonballs, its boards breaking, one ball after the other crashing down and rolling right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -385,7 +385,7 @@
   },
   {
    "name": "Scolding ghost abbot",
-   "concept": "The pale blue ghost of an old abbot, waving his walking stick and scolding so loudly that the whole abbey can hear it.",
+   "concept": "The pale blue ghost of an old abbot, scolding at the top of his voice and beating a soldier's drum with his walking stick.",
    "kind": "person",
    "skills": [
     [
@@ -407,11 +407,11 @@
     "Cannonball library",
     "Sandbagged bell tower"
    ],
-   "after": "He stands there quietly with a pleased smile, both hands on his walking stick."
+   "after": "He stands there quietly beside the drum with a pleased smile, both hands on his walking stick."
   },
   {
    "name": "Eager army dentist",
-   "concept": "An orc woman in a white apron, standing beside an empty dentist's chair with huge pliers and waving the next patient closer.",
+   "concept": "An orc woman in a white apron beside a dentist's chair on the path, snapping with huge pliers at the teeth of whoever comes along.",
    "kind": "person",
    "skills": [
     [

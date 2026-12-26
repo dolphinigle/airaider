@@ -139,16 +139,16 @@ curios:
   rooms: [Street of green houses, Overgrown market hall]
   after: Only the bare, twisted vine is left on the lamp.
 - name: Three hungry goats
-  concept: Three goats tied to a wooden post, with every leaf eaten away as far as their ropes reach.
+  concept: Three goats tied to a post, greedily chewing the leafy arms off a walking bush monster that has come too near.
   kind: animal
   skills:
-  - [Animal Handling, unties them and leads them to the plants ahead, Work]
-  - [Survival, cuts their ropes and drives them at the plants ahead, Work]
+  - [Animal Handling, "gives them longer ropes, and they eat on", Work]
+  - [Survival, "cuts their ropes, and they fall on it from all sides", Work]
   holds: [next fight easier]
   rooms: [Flower bridge, Ivy city gate]
-  after: The post stands alone with three loose ropes, and the goats are gone.
+  after: Only bare twigs are left of the bush monster, and the three goats lie beside them with fat, round bellies.
 - name: Vine slingshot
-  concept: A thick living vine stretched back between two stumps, loaded with a heap of paving stones and about to let go.
+  concept: A thick living vine between two stumps, hurling one paving stone after another right across the path like a slingshot.
   kind: thing
   skills:
   - [Ranged, "shoots through one end of the vine, and it goes slack", Attack]
@@ -166,7 +166,7 @@ curios:
   rooms: [Tree theatre, Flower bridge]
   after: She sits there smiling, with the white dandelion whole in her lap.
 - name: Statue moved by ivy
-  concept: A stone knight with living ivy wound around his arms, which swings his stone sword as if he were a puppet.
+  concept: A stone knight on the path, living ivy wound around his arms like puppet strings, swinging his stone sword at everyone who passes.
   kind: thing
   skills:
   - [Melee, cuts the ivy off his arms with quick strokes, Attack]

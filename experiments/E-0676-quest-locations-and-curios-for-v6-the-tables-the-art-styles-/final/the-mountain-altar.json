@@ -203,7 +203,7 @@
   },
   {
    "name": "Cult champion",
-   "concept": "A huge bare-chested dragonkin man with seals of red wax on his skin, admiring his own muscles.",
+   "concept": "A huge bare-chested dragonkin cult champion, seals of red wax on his skin, one foot on a beaten knight's shield, admiring his own muscles.",
    "kind": "person",
    "skills": [
     [
@@ -228,7 +228,7 @@
   },
   {
    "name": "Heap of red snow",
-   "concept": "A waist-high heap of snow as red as wine, with burning candles stuck in it, and it does not melt.",
+   "concept": "A waist-high heap of magic snow, glittering like crushed rubies, not melting at all under the burning candles stuck in it.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "Nothing steams any more, and the socks hang limp over the edge of the basket."
   },
   {
-   "name": "Signal flag stand",
-   "concept": "A tall wooden stand full of red flags and one white one, with which the guards talk from peak to peak.",
+   "name": "Half-made wax demon",
+   "concept": "A huge demon of red wax, half finished on a wooden frame, already sagging and dripping in the heat of a small brazier.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "knows the flag signals and tells the guards to go home",
+     "knows which seal holds the wax together, and breaks it",
      "Work"
     ],
     [
      "Ranged",
-     "shoots down all the red flags, and the guards believe that the fight is over",
+     "shoots the brazier over, and the flames leap up at the wax",
      "Attack"
     ]
    ],
@@ -349,13 +349,14 @@
    ],
    "rooms": [
     "Rock windows",
-    "Red footprint road"
+    "Red footprint road",
+    "Horn cave"
    ],
-   "after": "A single white flag flies from the stand, and the others lie on the ground."
+   "after": "Only the bare wooden frame stands there, in a heap of red wax with two horns sticking out of it."
   },
   {
    "name": "Four sacred rams",
-   "concept": "Four black rams with red-painted horns side by side, their heads lowered to charge at everybody together.",
+   "concept": "Four black rams with red-painted horns, side by side on the path, butting with lowered heads at everybody who goes by.",
    "kind": "animal",
    "skills": [
     [
@@ -380,7 +381,7 @@
   },
   {
    "name": "Alarm gong",
-   "concept": "A bronze gong as tall as a person in a wooden frame, its heavy hammer swinging on a rope in the wind.",
+   "concept": "A big bronze alarm gong in a wooden frame, its heavy hammer swinging in the wind and ringing it for all the guards.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +408,7 @@
   },
   {
    "name": "Sleepwalking cultist",
-   "concept": "An elf woman in a red nightgown, walking in her sleep and swinging a heavy iron candlestick at everything in her way.",
+   "concept": "An elf woman in a red nightgown, walking in her sleep on the path and swinging a heavy iron candlestick at everybody who goes by.",
    "kind": "person",
    "skills": [
     [

@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: [White painted room, Canyon corn field, "Potters' ledge"]
   after: The turkey stands there and looks down at its bare neck.
-- name: Balanced rock
-  concept: A big red boulder balanced on a narrow stone, with a small box wedged in between the two.
+- name: Box under a boulder
+  concept: A small box with iron bands and a big lock, stuck halfway under a round red boulder.
   kind: thing
   skills:
-  - [Mining, chips at the narrow stone until the boulder rolls off, Work]
-  - [Athletics, pushes the boulder off with one mighty shove, Work]
+  - [Mining, levers the boulder up with a pickaxe, Work]
+  - [Athletics, rolls the boulder aside with one mighty shove, Work]
   holds: [loot box]
   rooms: [Red canyon road, Eagle poles]
-  after: The boulder lies beside the narrow stone, and the box is gone.
+  after: The boulder has rolled a step to the side, and the box is gone.
 - name: Failed rain dancer
   concept: A wolfkin woman in a costume of blue feathers, sitting sadly beside a dry clay bowl with a rattle in her lap.
   kind: person
@@ -131,45 +131,45 @@ curios:
   rooms: [Round meeting room, Eagle poles]
   after: The stone calendar has only a round hole in its middle.
 - name: Bone setter
-  concept: A strong orc woman with bare arms beside a stone bench, cracking her knuckles and waiting for patients.
+  concept: A strong, smiling orc woman with rolled-up sleeves beside a padded stone bench, bandages and steaming tea laid out, waving tired people over.
   kind: person
   skills:
   - [Doctor, "talks to her as one healer to another, and she treats everyone", Talk]
   - [Leadership, "sends everyone to her bench in turn, the bravest first", Talk]
   holds: [heals the squad]
   rooms: [City under the rock, White painted room]
-  after: She sits on the bench with her hands in her lap, tired and pleased with her work.
-- name: Rack of throwing sticks
-  concept: A wooden rack full of curved throwing sticks, painted with red and white bands.
-  kind: thing
+  after: She sits on the bench with her hands in her lap, tired and pleased with her work, the bandages used up.
+- name: Eagle on a rope
+  concept: A giant eagle tied to a post by one leg, tearing a wooden warrior's mask of the tribe to pieces in a rage.
+  kind: animal
   skills:
-  - [Ranged, "shows everyone how to throw them, so that they fly back", Work]
-  - [Melee, shows everyone how to knock a sword away with one, Work]
+  - [Ranged, "shoots through the rope, and it will join the next battle", Attack]
+  - [Melee, "cuts the rope with one blow, and it will join the next battle", Attack]
   holds: [next fight easier]
-  rooms: [Cliff of ladders, Canyon corn field]
-  after: The rack is empty.
+  rooms: [Eagle poles, Cliff of ladders, Canyon corn field]
+  after: It sits free on top of the post with its wings spread wide, the cut rope below it and half a mask in its claws.
 - name: Stinking well
-  concept: A square well under a little roof on posts, a bucket of bubbling green water on its edge, stinking yellow steam rising out.
+  concept: A square well under a little roof on posts, spurting a thick gush of stinking, steaming green water right across the path.
   kind: thing
   skills:
-  - [Alchemy, cleans the water with charcoal and chalk, Work]
-  - [Spirit, blesses the water until it is pure, Attack]
+  - [Alchemy, "throws in charcoal and chalk, until the water is clean and still", Work]
+  - [Spirit, blesses the water until it is pure and still, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [City under the rock, Canyon corn field]
-  after: The bucket on the edge of the well is full of clear blue water, and the steam is gone.
+  after: The well is quiet, and the bucket on its edge is full of clear blue water.
   classic: foul well
 - name: Bell with a tripwire
-  concept: A clay bell as big as a barrel in a wooden frame, a thin cord running from its clapper to a peg at ankle height.
+  concept: A clay bell as big as a barrel in a wooden frame, a fat lizard caught in its tripwire and tugging hard at the clapper.
   kind: thing
   skills:
   - [Tailoring, sews a thick woollen cap around the clapper, Work]
   - [Roguery, wraps the clapper in wool without moving the cord, Work]
   holds: ["danger: next fight harder"]
   rooms: [Stair cleft, Clay corn towers]
-  after: The bell hangs still in its frame, its clapper wrapped thickly in white wool.
+  after: The bell hangs still in its frame, its clapper wrapped thickly in white wool, and the lizard has gone.
   classic: tripwire with bells
 - name: Giant tarantula
-  concept: A hairy black and orange spider as big as a pony, its two front legs raised high.
+  concept: A hairy black and orange spider as big as a pony on the path, stabbing with its two front legs at whoever comes along.
   kind: animal
   skills:
   - [Artistry, "plays a dance faster and faster, until it has danced itself tired", Work]
@@ -177,13 +177,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Clay corn towers, "Potters' ledge"]
   after: It lies flat on its belly, all its eight legs stretched out, and does not get up again.
-- name: Platform without a ladder
-  concept: A wooden platform on four high posts, the only way up to the next ledge, with its ladder pulled up on top.
+- name: Wall without a ladder
+  concept: A high wall of red clay right across the way, its only door high up under the top, with the ladder pulled up beside it.
   kind: thing
   skills:
-  - [Athletics, climbs up a post and lets the ladder down, Work]
+  - [Athletics, climbs up the wall and lets the ladder down, Work]
   - [Ranged, "shoots through the rope that holds the ladder, and it slides down", Attack]
   - [Magic, lets the ladder float down, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Cliff of ladders, City under the rock, Eagle poles]
-  after: The ladder leans on the platform with its feet on the ground.
+  after: The ladder leans on the wall with its feet on the ground, leading up to the open door.

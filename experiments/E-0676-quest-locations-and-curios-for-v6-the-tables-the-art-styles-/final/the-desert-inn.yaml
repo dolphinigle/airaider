@@ -93,7 +93,7 @@ curios:
   rooms: [Buried caravan road, Caravan courtyard]
   after: He sits up on the bale with a wide smile, holding up a whole and shining sword.
 - name: Sleeping bandit
-  concept: A big orc in bandit leathers, snoring with his head and arms on a camel saddle that stands on a wooden rack.
+  concept: A big orc in bandit leathers, snoring over a camel saddle on a wooden rack, stolen purses and necklaces spilling out of his bag.
   kind: person
   skills:
   - [Roguery, creeps up and ties him to the saddle before he wakes, Walk]
@@ -121,7 +121,7 @@ curios:
   rooms: [Lost luggage room, Inn bedroom floor]
   after: Only two worn, moth-eaten carpets are left on the floor.
 - name: Covered silver mirror
-  concept: A tall silver mirror sewn into a thick blanket, one shining corner peeping out, so that no guest notices whom it does not show.
+  concept: A tall mirror of pure shining silver, half unwrapped from a thick grey blanket.
   kind: thing
   skills:
   - [Tailoring, unpicks the seam and sews the blanket up again around the empty frame, Work]
@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Steam bath, Caravan courtyard]
   after: The palm has no dates left, and a heap of date stones lies in the pot.
-- name: Mortar of hot pepper
-  concept: A stone mortar as high as a person's waist, full of dried red peppers, with little cloth bags beside it.
+- name: "Vampire hunter's trunk"
+  concept: A vampire hunter's open trunk, neatly packed with wooden stakes, silver crosses, garlic and shining bottles of holy water.
   kind: thing
   skills:
-  - [Cooking, grinds the hottest peppers into bags to throw at eyes and noses, Work]
-  - [Alchemy, mixes the pepper with fire powder and fills the bags, Work]
+  - [Cooking, "crushes the garlic, rubs it on the stakes and shares everything out", Work]
+  - [Alchemy, "tests the holy water, fills it up and shares everything out", Work]
   holds: [next fight easier]
   rooms: [Desert taproom, Inn roof]
-  after: The mortar is empty and dusted with red, and the bags are gone.
+  after: The trunk is empty except for one clove of garlic.
 - name: Poisoned welcome drinks
-  concept: A brass tray on a folding stand, with six cups of red wine in a neat ring and three dead flies beside them.
+  concept: Six cups of red wine on a brass tray, foaming over with poison, thick green fumes rolling out of them right across the path.
   kind: thing
   skills:
   - [Doctor, smells the poison and pours it all away, Work]
   - [Alchemy, "tests the wine with a drop, finds the poison and pours it away", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Desert taproom, Inn bedroom floor]
-  after: All six cups are turned upside down on the tray.
+  after: All six cups are turned upside down on the tray, and the green fumes are gone.
   classic: poisoned wine
 - name: Innkeeper with a gong
   concept: A smiling innkeeper with red eyes and fangs, lifting a stick to call the vampires to dinner with a big gong.
@@ -167,7 +167,7 @@ curios:
   rooms: [Desert inn gate, Desert taproom]
   after: He bows low beside the silent gong, and the stick lies on the ground.
 - name: Spiked bed
-  concept: A narrow bed with clean white pillows and a heavy wooden roof on four screws, with iron spikes under it.
+  concept: A bed standing right across the path, its heavy wooden roof full of iron spikes crashing down on it again and again.
   kind: thing
   skills:
   - [Crafting, jams the screws with two thick beams, Work]

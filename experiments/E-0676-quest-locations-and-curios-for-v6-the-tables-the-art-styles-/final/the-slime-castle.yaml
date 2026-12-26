@@ -101,17 +101,17 @@ curios:
   holds: [captive]
   rooms: [Jelly moat, Bulging castle yard]
   after: He sits with both feet locked in the stocks, his hands roped together and his own hoop around his neck.
-- name: Silver mail in jelly
-  concept: A shirt of fine silver mail, floating in a tall block of hard, clear green jelly.
+- name: Silver bars in jelly
+  concept: A tall block of hard, clear green jelly, with thick bars of pure silver shining inside it.
   kind: thing
   skills:
-  - [Smithing, cracks the jelly with a hammer and shakes the mail free, Work]
-  - [Alchemy, melts the jelly with a hot blue potion and lifts the mail out, Work]
+  - [Smithing, cracks the jelly with a hammer and takes the bars out, Work]
+  - [Alchemy, melts the jelly with a hot blue potion and takes the bars out, Work]
   holds: [material]
   rooms: [Rusty armoury, Overfull dungeon]
-  after: Only a low heap of dull green jelly is left, and the silver mail is gone.
+  after: Only a low heap of dull green jelly is left, and the silver is gone.
 - name: Geese on hay cart
-  concept: Six fat white castle geese crowded together on top of a hay cart, afraid of the jelly.
+  concept: A hay cart with six fat white geese and three baskets full of big fresh eggs.
   kind: animal
   skills:
   - [Animal Handling, lures them into baskets with a handful of grain, Work]
@@ -120,14 +120,14 @@ curios:
   rooms: [Jelly moat, Slimy castle wall]
   after: Only flat hay and a few white feathers are left on the cart.
 - name: Slime on a sceptre
-  concept: A king's golden sceptre standing upright in a velvet footstool, a small green slime stuck on its top like a toffee apple.
+  concept: A king's golden sceptre, sparkling with jewels, standing upright in a velvet footstool, a tiny green slime sitting on its top.
   kind: animal
   skills:
   - [Artistry, plays such a jolly tune that the slime dances off the sceptre, Work]
   - [Tailoring, winds the slime off with a warm soft cloth, Work]
   holds: [valuable item]
   rooms: [Soggy royal bedroom, Slimy castle wall]
-  after: The small green slime sits on the footstool, and the sceptre is gone.
+  after: The tiny green slime sits on the footstool, and the sceptre is gone.
 - name: Warm healing slime
   concept: A big white slime in a copper bathtub, softly glowing, warm and smiling at everybody.
   kind: animal
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Soggy royal bedroom, Row of castle toilets]
   after: It dozes in its bathtub with a contented smile, and its glow has gone out.
-- name: Tub of goose fat
-  concept: A wooden tub full of white goose fat, with a big wooden spoon stuck in it.
+- name: Slime stuck in cannon
+  concept: A big slime stuck fast in the barrel of an old castle cannon, only its angry face looking out.
   kind: thing
   skills:
-  - [Survival, "rubs everyone with it, so that no slime can hold them", Work]
-  - [Smithing, "greases every shield and armour, so that slimes slide off", Work]
+  - [Survival, "dries the powder, lights the fuse and shoots it far over the hills", Work]
+  - [Smithing, cleans the rusty lock and shoots it far over the hills, Work]
   holds: [next fight easier]
-  rooms: [Larder of hanging hams, Kitchen of copper moulds]
-  after: The tub is scraped clean, and the spoon lies in it.
+  rooms: [Slimy castle wall, Bulging castle yard, Larder of hanging hams]
+  after: The cannon is empty, white smoke curls out of it, and the slime is gone.
 - name: Swollen suit of armour
-  concept: A suit of armour blown up as round as a ball by the jelly inside it, its rivets about to fly off.
+  concept: A suit of armour blown up as round as a ball by jelly, its iron rivets shooting off right across the path.
   kind: thing
   skills:
   - [Tailoring, "cuts the straps one by one, so that the jelly runs out slowly", Work]
@@ -156,17 +156,17 @@ curios:
   rooms: [Rusty armoury, Dripping gateway]
   after: The empty armour sits in a heap of green jelly, its helmet beside it.
 - name: Helmet-eating beast
-  concept: A fat scaly beast with a snout like a shovel, munching on a heap of helmets and looking greedily at the squad's swords.
+  concept: A fat scaly beast chewing iron helmets into long spikes, three slimes beside it already stuck full of them like hedgehogs.
   kind: animal
   skills:
-  - [Mining, gives it a big lump of iron ore to gnaw on, Work]
-  - [Animal Handling, tosses it old horseshoes until it is full, Work]
+  - [Mining, gives it a lump of iron ore so big that it chews itself to sleep, Work]
+  - [Animal Handling, scratches its back until it forgets the helmets and dozes away, Work]
   holds: ["danger: next fight harder"]
   rooms: [Dripping gateway, Slimy castle wall]
-  after: It lies there with a round belly and closed eyes, the last helmet between its paws.
+  after: It lies there with closed eyes, the last helmet between its paws, and the slimes are gone.
   classic: beast that eats iron
 - name: Well with jelly hand
-  concept: A round stone well with a giant green jelly hand reaching out of it and feeling around for somebody.
+  concept: A round stone well, a giant green jelly hand shooting out of it and grabbing at everyone right across the path.
   kind: thing
   skills:
   - [Spirit, drives the hand down with holy light and shuts the lid, Attack]
@@ -175,7 +175,7 @@ curios:
   rooms: [Bulging castle yard, Overfull dungeon]
   after: A heavy wooden lid lies on the well, with a big stone on top.
 - name: Drawbridge with a winch
-  concept: A small wooden drawbridge pulled up between two stone posts and blocking the way, a rusty winch at its side.
+  concept: A small wooden drawbridge pulled up between two stone posts right across the way, a rusty winch at its side.
   kind: thing
   skills:
   - [Crafting, mends the winch and lets the bridge down, Work]

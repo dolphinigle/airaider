@@ -204,17 +204,17 @@
   },
   {
    "name": "Necromancer's helper",
-   "concept": "A big orc woman in a patched black robe, sitting on a crate of arm bones and eating a very large sandwich.",
+   "concept": "A big orc woman in a patched black robe on a crate of bones, screwing an arm onto a skeleton, a sandwich between her teeth.",
    "kind": "person",
    "skills": [
     [
      "Cooking",
-     "puts a hot pie into her hands, and shackles her while she eats",
+     "holds out a hot pie, and shackles her when she reaches for it",
      "Work"
     ],
     [
      "Intimidation",
-     "roars at her until she drops the sandwich and gives up",
+     "roars at her until she drops everything and gives up",
      "Angry"
     ]
    ],
@@ -225,7 +225,7 @@
     "Street of tombs",
     "Tower of urns"
    ],
-   "after": "She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face.",
+   "after": "She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face, the skeleton in pieces beside her.",
    "classic": "necromancer's helper; shackled hand and foot"
   },
   {
@@ -329,19 +329,19 @@
    "after": "Only bare earth and short cut stems are left on the grave."
   },
   {
-   "name": "Heap of stone balls",
-   "concept": "A pyramid of round stone balls, as big as heads, from the broken gateposts of old tombs.",
-   "kind": "thing",
+   "name": "Skeletons like skittles",
+   "concept": "Three skeleton guards asleep on their feet, standing close together like skittles, a big round stone ball lying in front of them.",
+   "kind": "person",
    "skills": [
     [
      "Athletics",
-     "gives everyone a ball to bowl, for skeletons fall like skittles",
+     "bowls the heavy stone ball right into the middle of them",
      "Work"
     ],
     [
      "Ranged",
-     "hands out the balls and shows everyone how to aim at bony legs",
-     "Work"
+     "aims carefully and rolls the ball at the first one's shins",
+     "Attack"
     ]
    ],
    "holds": [
@@ -351,11 +351,11 @@
     "Gate of the dead city",
     "Yard of angels"
    ],
-   "after": "Only one cracked stone ball is left on the ground."
+   "after": "All three lie in one heap of loose bones, with the stone ball on top."
   },
   {
    "name": "Crowned lich",
-   "concept": "A crowned skeleton sorcerer in a torn purple robe, violet fire whirling around him, his soul glowing in a glass ball on his staff.",
+   "concept": "A crowned skeleton sorcerer in a torn purple robe on the path, hurling violet fire at everyone, his soul glowing in his staff's glass ball.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Skeleton executioner",
-   "concept": "A skeleton in a red hood with a great axe, politely pointing at its chopping block.",
+   "concept": "A skeleton in a red hood beside its chopping block, swinging its great axe in wide circles across the path.",
    "kind": "person",
    "skills": [
     [

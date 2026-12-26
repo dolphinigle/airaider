@@ -85,7 +85,7 @@ curios:
   rooms: ["Zombies' dining hall", Black winding stairs]
   after: "The pyramid still stands, with an empty hole in its middle."
 - name: False zombie
-  concept: "A catfolk man with green paint running down his face, his arms stretched out stiffly, pretending to be a zombie."
+  concept: "A handsome catfolk man whose green zombie paint is running off, one arm still stretched out stiffly, the other waving to the squad for help."
   kind: person
   skills:
   - [Negotiation, "whispers that he can stop now, and offers him a better job", Talk]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Black winding stairs, "Necromancer's workshop"]
   after: "The flask is empty, and the flame under it is out."
-- name: "Zombies' boot rack"
-  concept: "A long wooden rack full of muddy zombie boots, set out in neat pairs for the next march."
+- name: "Orb with zombie strings"
+  concept: "A glowing green orb on an iron stand, three zombies hanging on its green rays of light like puppets on strings."
   kind: thing
   skills:
-  - [Tailoring, "sews all the laces together, so that the zombies fall on their noses", Work]
-  - [Survival, "ties all the laces together with hunter's knots, so that the zombies fall over", Work]
+  - [Melee, "smashes the orb with one good blow", Attack]
+  - [Magic, "puts out its light with a counterspell", Attack]
   holds: [next fight easier]
-  rooms: [Room of dirty spades, "Zombies' dining hall"]
-  after: "The boots still stand on the rack, all their laces tied together in one long tangle."
+  rooms: ["Room of dirty spades", "Zombies' dining hall", "Necromancer's workshop"]
+  after: "The orb is dark and cracked, and the three zombies lie around its stand like dropped puppets."
 - name: Cracked green lantern
-  concept: "An iron lantern as tall as a person, hissing green ghost flames out of a crack in its glass."
+  concept: "An iron lantern as tall as a person, long green ghost flames shooting through its cracked glass right across the way."
   kind: thing
   skills:
   - [Spirit, sends the souls in it to their rest, Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Zombie drill yard, Room of dirty spades]
   after: "He salutes with a proud smile, the whistle hanging from a string around his neck."
 - name: Stitched bear
-  concept: "A huge zombie bear sewn together from brown, black and white bears, snarling because one of its seams has burst."
+  concept: "A huge zombie bear sewn together from brown, black and white bears, roaring over a burst seam and striking its claws right across the way."
   kind: animal
   skills:
   - [Tailoring, sews the burst seam up with strong thread, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: ["Zombies' dining hall", Black winding stairs]
   after: "It sits there peacefully with its paws in its lap, the burst seam closed again."
 - name: Door held by arms
-  concept: "A black door in its frame, held shut by six grey zombie arms that grow out of the frame."
+  concept: "A heavy black door closing the whole way, held shut by six grey zombie arms that grow out of its frame."
   kind: thing
   skills:
   - [Roguery, "tickles the arms with a raven's feather until they let go", Work]

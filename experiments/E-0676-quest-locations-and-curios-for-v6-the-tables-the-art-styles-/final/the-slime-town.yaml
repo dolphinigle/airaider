@@ -83,7 +83,7 @@ curios:
   rooms: [Town laundry, "Plumber's workshop"]
   after: The two rollers stand wide apart, with nothing between them.
 - name: Cook with a ladle
-  concept: A big man in a cook's apron, practising sword strokes with a ladle, a pot lid on his arm as a shield.
+  concept: A big man in a cook's apron, a ladle for a sword and a pot lid for a shield, begging the squad on one knee.
   kind: person
   skills:
   - [Melee, "fights a practice round with him, and he does well", Attack]
@@ -112,7 +112,7 @@ curios:
   rooms: [Dripping tavern, Town laundry]
   after: The dry slime on the stove is split open, and the blue core is gone.
 - name: Umbrella seller
-  concept: A cheerful catfolk man beside a barrow full of bright umbrellas, holding an open one over his head.
+  concept: A cheerful catfolk man selling bright umbrellas with price tags from a full barrow, holding an open one over his head.
   kind: person
   skills:
   - [Negotiation, talks him into a good price for the whole barrow, Talk]
@@ -139,17 +139,17 @@ curios:
   rooms: [Street of slime heaps, Lower town gate]
   after: The pillows are flat, and the blankets hang down over the side of the cart.
 - name: Giant cork
-  concept: A thick upright drain pipe with slimes squeezing out of it, and a cork as big as a barrel lying beside it.
+  concept: A thick upright drain pipe pressing out one slime after another, a whole crowd of them already around it, a barrel-sized cork beside it.
   kind: thing
   skills:
   - [Athletics, lifts the cork and presses it into the pipe, Work]
   - [Melee, drives the cork in with a great hammer, Attack]
-  holds: [next fight easier]
+  holds: ["danger: next fight harder"]
   rooms: [Courtyard of gutters, Lower town gate]
-  after: The cork sits tightly in the pipe, and no slime comes out any more.
+  after: The cork sits tightly in the pipe, and all the slimes are gone.
   classic: giant cork or plug
 - name: Wild fire hose
-  concept: A small pump cart with a leather hose that thrashes about like a snake and sprays hot red slime.
+  concept: A small pump cart, its leather hose thrashing about like a snake and spraying boiling red slime right across the path.
   kind: thing
   skills:
   - [Survival, catches the hose with a rope loop and ties a knot in it, Work]
@@ -157,17 +157,17 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Street of slime heaps, Slimy high street]
   after: The hose hangs down from the cart with a thick knot in it, and nothing sprays out.
-- name: Lady feeding slimes
-  concept: A kind lady in a feathered hat, sitting on a bench and throwing cake crumbs to a crowd of hungry slimes.
+- name: Washerwoman scrubbing a slime
+  concept: A strong washerwoman scrubbing a big slime on her washboard, half of it already gone in soap bubbles.
   kind: person
   skills:
-  - [Negotiation, asks her politely to come back tomorrow, Talk]
-  - [Nature, explains to her that cake gives slimes a stomach ache, Talk]
-  holds: ["danger: next fight harder"]
-  rooms: [Three fish fountain, Umbrella lane]
-  after: She sits there with her bag of cake closed on her knees, and all the slimes are gone.
+  - [Negotiation, hires her to wash all the other slimes too, Talk]
+  - [Nature, "gives her soapwort, which foams three times as much", Talk]
+  holds: [next fight easier]
+  rooms: [Three fish fountain, Umbrella lane, Town laundry]
+  after: She laughs, her hands on her hips, and only a few soap bubbles are left on her washboard.
 - name: Dancing drain lid
-  concept: A heavy iron drain lid, spinning and jumping on a jet of purple slime above its stone drain.
+  concept: A heavy iron drain lid, thrown up by a jet of purple slime and slamming down on the path again and again.
   kind: thing
   skills:
   - [Smithing, beats it down and pins it to the drain with iron spikes, Work]

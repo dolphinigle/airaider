@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Tax chest
-  concept: A big red chest with golden nails, a slot for coins in its lid and three heavy padlocks.
+  concept: A big red chest with three heavy padlocks, so full that gold coins stick out of the slot in its lid.
   kind: thing
   skills:
   - [Roguery, picks the three padlocks, Work]
@@ -94,10 +94,10 @@ curios:
   after: She sits on the crate with a wild grin, the ribbon torn off and the sword over her shoulder.
   classic: princess who wants to fight
 - name: Dragon's tax collector
-  concept: A stern woman in a black coat and golden glasses, writing in a thick book beside a money sack as high as her chest.
+  concept: A stern woman in black with golden glasses, shaking the last coins out of a clay pig into a huge money sack.
   kind: person
   skills:
-  - [Lore, finds so many mistakes in her book that she gives herself up, Talk]
+  - [Lore, finds so many mistakes in her tax bills that she gives herself up, Talk]
   - [Intimidation, roars at her until she climbs into the sack, Angry]
   holds: [captive]
   rooms: [Scorched roof street, Tribute counting room]
@@ -113,7 +113,7 @@ curios:
   rooms: [Cattle pens, Straw soldier field]
   after: The heap is dull brown and dug over, without a single crystal, the shovel stuck in its side.
 - name: Silk dragon banners
-  concept: A long wooden rack hung with red silk banners with golden dragons on them, made to greet the dragon.
+  concept: A long wooden rack hung with banners of shining red silk, big dragons embroidered on them in real gold thread.
   kind: thing
   skills:
   - [Tailoring, unpicks the dragons and rolls up the silk, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Roofless tavern, Fire bucket square]
   after: The pot is scraped clean, and the basket is empty.
-- name: Practice dragon
-  concept: A dragon made of straw and old sacks on a wooden frame, with red rings painted on its throat, belly and wing.
+- name: Statue of the dragon slayer
+  concept: A stone knight standing on a slain stone dragon, golden light streaming from his raised sword.
   kind: thing
   skills:
-  - [Melee, shows everyone where and how to strike a dragon, Attack]
-  - [Ranged, shows everyone where a dragon can be hit, Attack]
+  - [Melee, "lifts everyone's blade to his sword, and the light jumps over", Work]
+  - [Spirit, "prays to the old hero, and his light jumps over to all the weapons", Work]
   holds: [next fight easier]
   rooms: [Straw soldier field, Festival dragon yard]
-  after: The straw is bursting out of all three red rings.
+  after: The stone knight has lowered his sword and smiles, and its light is gone.
 - name: Frightened tribute cows
-  concept: Three fat cows with flower wreaths, meant for the dragon, tied to one post and kicking out in panic on all sides.
+  concept: Three fat cows with flower wreaths, tied to one post in the middle of the way, kicking out wildly at everybody who passes.
   kind: animal
   skills:
   - [Magic, calms them with a soft spell, Attack]
@@ -167,14 +167,14 @@ curios:
   rooms: [Welcome gate, Roofless tavern]
   after: He sits on his drum and wipes his forehead, the trumpet in his lap.
 - name: Giant mousetrap
-  concept: A wooden mousetrap as big as a bed, its iron bar pulled back, set for thieves with a big lump of gold as bait.
+  concept: A wooden mousetrap as big as a bed right across the way, its iron bar snapping up and down again and again.
   kind: thing
   skills:
-  - [Crafting, sets it off with a long beam, Work]
-  - [Ranged, "hits the bait with a well-aimed stone, and it snaps shut", Attack]
+  - [Crafting, breaks its iron spring with a long beam, Work]
+  - [Ranged, shoots its iron spring to pieces, Attack]
   holds: ["danger: one injury"]
   rooms: [Tribute wagon yard, Roofless tavern]
-  after: The iron bar of the trap has snapped shut, with the lump of gold still under it.
+  after: The iron bar lies still, and the broken spring lies beside the trap.
 - name: Worried mayoress
   concept: A small round woman with a heavy golden chain, standing with spread arms between the posts of an open wooden gate, for no stranger may annoy the dragon.
   kind: person

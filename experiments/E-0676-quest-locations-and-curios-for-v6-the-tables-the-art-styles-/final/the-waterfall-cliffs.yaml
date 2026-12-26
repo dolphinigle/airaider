@@ -94,7 +94,7 @@ curios:
   rooms: [Hidden boat cave, Cliff of many waterfalls, Green moss tunnel]
   after: He stands there with a huge grin, a travel bag on his back and one foot on the barrel.
 - name: Rival with a flag
-  concept: A dashing elf woman in spotless explorer's clothes, setting up a flag with her own face on it as if she had discovered the place.
+  concept: A smug elf woman in spotless explorer's clothes, planting a flag with her own face on it in a sack of stolen golden idols.
   kind: person
   skills:
   - [Intimidation, "roars that the squad was here first, and she gives up", Angry]
@@ -122,7 +122,7 @@ curios:
   rooms: [Hidden boat cave, Swinging bridge gorge]
   after: The two baskets are empty, with a few white feathers in them.
 - name: Nymph with diamond comb
-  concept: A beautiful water nymph with long wet blue hair, sitting on a stone and tugging at a knot with a diamond comb.
+  concept: A water nymph with long wet blue hair, sitting on a stone and tugging at a knot with a golden comb full of flashing diamonds.
   kind: person
   skills:
   - [Crafting, "carves her a wide wooden comb that does not pull, and she gives hers away", Work]
@@ -139,24 +139,24 @@ curios:
   holds: [heals the squad]
   rooms: ["Divers' boards", Cliff of many waterfalls]
   after: The stove is cold, and its pan is empty.
-- name: Bamboo water cannon
-  concept: A bamboo pipe as thick as a leg on a wooden stand with a pump, built by the pirates to wash visitors off the cliff.
-  kind: thing
+- name: Wobbly pirate lookout
+  concept: Two pirate guards asleep on a high bamboo platform, one of its thin legs already cracked nearly through.
+  kind: person
   skills:
-  - [Ranged, "aims it at the pirates' own path and ties on a cord to fire it from afar", Work]
-  - [Roguery, "turns it around and ties a tripwire to it, so that the pirates wash themselves away", Work]
+  - [Ranged, "shoots the cracked leg through, and the platform comes down with both", Attack]
+  - [Roguery, "sneaks up and pulls the cracked leg away, and the platform comes down with both", Walk]
   holds: [next fight easier]
   rooms: ["Pirates' lookout hut", Swinging bridge gorge]
-  after: The pipe points the other way, with a thin cord tied to its pump handle.
-- name: Net full of boulders
-  concept: A net full of heavy boulders hanging between three strong poles, its cords tearing one after another.
+  after: The platform is one heap of bamboo poles, with two dizzy heads and four boots looking out of it.
+- name: Burst water pipe
+  concept: A thick bamboo water pipe on wooden legs, burst open in the middle, a roaring jet of water and stones shooting right across the way.
   kind: thing
   skills:
-  - [Tailoring, mends the torn net with thick new cord, Work]
-  - [Athletics, holds the boulders up and ties new cords around them, Work]
+  - [Tailoring, sews a tight sleeve of sailcloth around the crack, Work]
+  - [Athletics, presses the crack shut with both arms and ties sailcloth around it, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Bird nest cave, "Pirates' lookout hut"]
-  after: The boulders hang still between the poles, held by many thick new cords.
+  after: A tight sleeve of sailcloth is tied around the pipe, with one last drop hanging from it.
 - name: Signal kite flyer
   concept: A catfolk woman in pirate's trousers, holding up a big red kite, ready to let it fly and warn everybody on the cliffs.
   kind: person
@@ -167,14 +167,14 @@ curios:
   rooms: [Upward waterfall, "Pirates' lookout hut"]
   after: She holds up the red kite with a big white sun painted on it, and smiles.
 - name: Giant blue dragonfly
-  concept: A blue dragonfly as long as a person on a wet rock, its wings whirring and its sharp jaws snapping.
+  concept: A blue dragonfly as long as a person, darting to and fro across the path and snapping its sharp jaws at whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, moves so slowly that it takes everyone for branches, Walk]
   - [Nature, "calls a short shower, for a dragonfly sits still in the rain", Work]
   holds: ["danger: one injury"]
   rooms: [Upward waterfall, Row of water wheels]
-  after: It sits quite still on its rock, its four clear wings spread out flat.
+  after: It sits quite still on a wet rock beside the path, its four clear wings spread out flat.
 - name: Fallen jungle tree
   concept: The trunk of a giant jungle tree lying across the way, thicker than a person is tall and covered with orchids.
   kind: thing

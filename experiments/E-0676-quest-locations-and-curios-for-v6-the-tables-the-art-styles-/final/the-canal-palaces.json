@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "Chest with a devil's face",
-   "concept": "A red treasure chest whose lock is a golden devil's face, holding the key tightly between its teeth.",
+   "concept": "A red treasure chest so full that gold coins squeeze out under its lid, its lock a golden devil's face biting on the key.",
    "kind": "thing",
    "skills": [
     [
@@ -180,18 +180,18 @@
    "classic": "blackmailer"
   },
   {
-   "name": "Two glasses of wine",
-   "concept": "A smiling lady in a black silk gown, holding out two glasses of red wine, green smoke curling out of one of them.",
+   "name": "Lady with poisoned wine",
+   "concept": "A laughing lady in a black silk gown, splashing smoking green wine from a big jug at everybody who passes.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "swaps the two glasses while she looks away",
+     "snatches the jug and hands her a glass of her own wine",
      "Work"
     ],
     [
      "Negotiation",
-     "drinks to her health so politely that she has to empty hers first",
+     "drinks to her health so politely that she has to take a sip too",
      "Talk"
     ]
    ],
@@ -202,7 +202,7 @@
     "Glass room over the canal",
     "Snail stair courtyard"
    ],
-   "after": "She sits on the ground, green in the face and hiccuping, with an empty glass beside her.",
+   "after": "She sits on the ground, green in the face and hiccuping, with the empty jug beside her.",
    "classic": "poisoned wine"
   },
   {
@@ -309,7 +309,7 @@
   },
   {
    "name": "Fat palace lapdog",
-   "concept": "A very fat white lapdog on a little golden chair, growling, with a collar of big diamonds around its neck.",
+   "concept": "A very fat white lapdog on a little golden chair, panting happily, with a collar of big sparkling diamonds around its neck.",
    "kind": "animal",
    "skills": [
     [
@@ -359,18 +359,18 @@
    "after": "There are only crumbs and one single cherry on the silver stand."
   },
   {
-   "name": "Guards' boat",
-   "concept": "A black boat with a red devil's head at its bow, standing on two wooden stands, ready to bring more guards.",
+   "name": "Guard in a sedan chair",
+   "concept": "A golden sedan chair with its door open, a fat devil guard snoring on its silk cushions, his sword leaning outside.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "saws a round hole in its bottom",
+     "shuts the door and bars it with his own sword",
      "Work"
     ],
     [
      "Melee",
-     "chops a big hole in its bottom",
+     "kicks the door shut and rams his own sword through its handles",
      "Attack"
     ]
    ],
@@ -381,16 +381,16 @@
     "Dark canal",
     "Narrow back canal"
    ],
-   "after": "The boat still stands there, with a hole in its bottom big enough for a pig."
+   "after": "The door of the sedan chair is barred with his own sword, and his furious face looks out of the window."
   },
   {
-   "name": "Screaming wine glasses",
-   "concept": "A small round table with a dozen crystal glasses, all trembling and screaming so shrilly that ears bleed.",
+   "name": "Bursting wine glasses",
+   "concept": "A small round table full of screaming crystal glasses that burst one after the other, sharp splinters flying right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots them from a safe distance, one after the other",
+     "shoots the last glasses from a safe distance",
      "Attack"
     ],
     [
@@ -410,7 +410,7 @@
   },
   {
    "name": "Nosy countess",
-   "concept": "An old countess in a huge feathered hat, a spyglass at her eye and a big brass bell in her hand.",
+   "concept": "An old countess in a huge feathered hat, a spyglass at her eye, swinging a big brass bell to call the guards.",
    "kind": "person",
    "skills": [
     [

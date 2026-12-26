@@ -330,19 +330,19 @@
    "after": "The pot is still, with its lid on and dried porridge down its sides."
   },
   {
-   "name": "Sleeping castle guards",
-   "concept": "Three castle guards, two men and a woman, fast asleep on their feet and leaning on their halberds.",
-   "kind": "person",
+   "name": "Dragon tied with thorns",
+   "concept": "A red dragon tied down with thorny vines, looking to the squad for help and burning at the vines with tiny flames.",
+   "kind": "animal",
    "skills": [
     [
-     "Leadership",
-     "wakes them with a loud command, and they will fight too",
-     "Talk"
+     "Melee",
+     "chops the last thick vines through",
+     "Attack"
     ],
     [
-     "Artistry",
-     "wakes them with a trumpet, and they will fight too",
-     "Work"
+     "Nature",
+     "makes the last thick vines wither and let go",
+     "Attack"
     ]
    ],
    "holds": [
@@ -352,11 +352,11 @@
     "Thorn gate",
     "Wall above the thorns"
    ],
-   "after": "The three of them stand up straight and wide awake, their halberds upright beside them."
+   "after": "The vines lie there burnt to ashes, and the dragon sits up free, bows its head to the squad and breathes a big, proud flame."
   },
   {
    "name": "Blackbird pie",
-   "concept": "A pie as big as a cartwheel on a low table, dozens of angry black birds pushing their beaks through its crust.",
+   "concept": "A pie as big as a cartwheel on a low table, dozens of angry blackbirds bursting out of it and pecking everyone on the path.",
    "kind": "animal",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Dryad watering thorns",
-   "concept": "A man of dark, thorny bark with red roses for hair, watering a thorn shoot that grows longer with every drop.",
+   "concept": "A man of dark bark with red roses for hair, watering a thorn monster that has already grown legs, claws and an angry grin.",
    "kind": "person",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Thorn thicket",
     "Wall above the thorns"
    ],
-   "after": "He stands there quietly with his can upside down, and the thorn shoot is small and curled up."
+   "after": "He stands there quietly with his can upside down, and the thorn monster is only a small, curled-up shoot."
   },
   {
    "name": "Cursed spinning wheel",
-   "concept": "A black spinning wheel turning by itself, the tip of its long needle glowing green.",
+   "concept": "A black spinning wheel whirling by itself on the path, its long, glowing needle stabbing at everyone who passes.",
    "kind": "thing",
    "skills": [
     [

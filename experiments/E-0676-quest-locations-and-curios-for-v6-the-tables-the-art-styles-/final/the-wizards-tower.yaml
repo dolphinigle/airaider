@@ -223,7 +223,7 @@ curios:
     before: an old adult man with a kind wrinkled face, round glasses and a white beard down to his belt, in a long wine-red robe pulled up to his knees and a red pointed hat. He sits leaning back in a simple wooden armchair, his bare feet in a low wooden tub of glowing, steaming blue water, his eyes half closed with pleasure.
     after: the same man in the same armchair in the same place, fast asleep, his head sunk to one side, his mouth open in a happy smile and his feet in thick woollen slippers. The same tub stands close beside the chair, empty, with no water, steam or glow.
 - name: Glowing spell book
-  concept: A thick spell book lying open on a tall reading stand, golden signs floating up from its pages.
+  concept: A thick spell book lying open on a tall reading stand, golden shields of light rising from its pages one after the other.
   kind: thing
   skills:
   - [Magic, "casts its shield spell over everyone", Attack]
@@ -231,23 +231,17 @@ curios:
   holds: [next fight easier]
   rooms: [Library of turning shelves, Wizard's study]
   after: The pages of the book are white and blank, and nothing glows.
-  picture: tower-c2-2
   words:
-    before: a very thick old book with a cover of dark red leather and brass corners, lying open on a tall reading stand of carved dark wood, together as high as a person's chest. Golden light streams up from its pages, and the signs in it are only little stars, moons, suns and circles.
-    after: the same book lying open on the same stand in the same place, its two pages white and blank, with no light and no signs.
 - name: Boiling potion
-  concept: A fat glass kettle on three legs over a hot flame, purple potion foaming up in it and cracks running through the glass.
+  concept: A fat glass kettle on three legs over a hot flame, purple potion boiling over and pouring in a smoking stream right across the way.
   kind: thing
   skills:
   - [Cooking, "turns the flame down and stirs, as with milk that boils over", Work]
   - [Survival, "smothers the flame with sand", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Potion kitchen, Workshop of strange inventions]
-  after: The flame is out, and the potion lies flat and still in the cracked kettle.
-  picture: tower-c1-2
+  after: The flame is out, the potion lies still in the cracked kettle, and the way is dry.
   words:
-    before: a fat round glass kettle in an iron ring on three iron legs, as high as a person's waist, over a small copper burner with a tall, hot orange flame. The purple potion in it boils wildly, thick foam runs over the rim, and long white cracks run through the glass.
-    after: the same cracked kettle on the same three legs in the same place, half full of flat, still purple potion with no foam and no bubbles, the copper burner below it without a flame.
 - name: Wizard's parrot
   concept: A big blue parrot in a tiny pointed hat, sitting on its perch with raised feathers and screaming for its master.
   kind: animal
@@ -262,7 +256,7 @@ curios:
     before: a parrot as big as an eagle, bright blue with a yellow breast and a strong black beak, a tiny violet pointed hat on its head. It sits on the crossbar of a wooden perch with a round foot, together as high as a person, its feathers standing on end, its wings half spread and its beak wide open in a scream.
     after: the same parrot sitting on the same perch in the same place, fast asleep, its feathers smooth, its head tucked under one wing and the tiny hat slipped down over its eyes.
 - name: Angry flying broom
-  concept: A broom standing in the air above a tin bucket, its bristles spread like claws, ready to beat anyone who comes near.
+  concept: A flying broom sweeping wildly to and fro across the way above a tin bucket, beating its bristles at everybody who goes by.
   kind: thing
   skills:
   - [Athletics, "holds it fast by its handle until it is worn out", Work]
@@ -271,10 +265,7 @@ curios:
   rooms: [Hall of moving stairs, Hall of pointed hats]
   after: The broom stands quietly in the bucket with drooping bristles.
   classic: flying broom
-  picture: tower-c4-2
   words:
-    before: an old broom with a crooked wooden handle and a thick head of yellow straw, floating upright with its head at the top, as high as a person, only the very end of its handle still dipping into a dented tin bucket below. It leans back to strike, and its stiff bristles are spread wide and curved like claws.
-    after: the same broom standing straight in the same bucket in the same place, its handle deep inside and leaning on the rim, its bristles soft, closed and drooping.
 - name: Riddle door
   concept: A round wooden door in a stone frame, with a big bronze face on it that asks everyone a riddle and stays shut.
   kind: person

@@ -179,7 +179,7 @@
   },
   {
    "name": "Retired assassin",
-   "concept": "A silver-haired woman in worn black leathers, drinking tea in a deck chair, six daggers stuck in the tomato pot beside her.",
+   "concept": "A silver-haired woman in worn black leathers, bored to tears in a deck chair, six daggers in her tomato pot, waving eagerly to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -231,17 +231,17 @@
   },
   {
    "name": "Lightning rod",
-   "concept": "A twisted iron lightning rod on a brick base, still glowing blue from the last storm, with small sparks running along it.",
+   "concept": "A twisted lightning rod on a brick base, turned by a hundred storms from iron into glittering blue crystal.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts the glowing iron off with long pincers and thick gloves",
+     "cuts the crystal off with long pincers and thick gloves",
      "Work"
     ],
     [
      "Magic",
-     "calms the sparks and breaks the glowing iron off",
+     "breaks the crystal off with one clean spell",
      "Attack"
     ]
    ],
@@ -330,18 +330,18 @@
    "after": "The tray has only crumbs on it, and the jug is empty."
   },
   {
-   "name": "Pigeon loft",
-   "concept": "A pigeon house on tall wooden legs, crowded with fat grey pigeons behind its closed wire doors.",
+   "name": "Gargoyle in the tar",
+   "concept": "A stone gargoyle stuck up to its belly in a big tub of soft black roof tar, beating its wings in vain.",
    "kind": "animal",
    "skills": [
     [
-     "Animal Handling",
-     "sends the pigeons out to sit on the gargoyles' heads and cover their eyes",
-     "Work"
+     "Nature",
+     "blows an icy wind over tar and wings until all is as hard as stone",
+     "Attack"
     ],
     [
-     "Artistry",
-     "whistles the pigeon keeper's tune, and they all fly out to bother the gargoyles",
+     "Crafting",
+     "pours a bucket of tar over its wings and lets it dry",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Roof garden",
     "View over the roofs"
    ],
-   "after": "All the little doors stand open, and there is not one pigeon left inside."
+   "after": "The gargoyle stands stiff and black in the hard tar, its wings stuck fast to its back."
   },
   {
    "name": "Cracked water tank",
-   "concept": "A round iron water tank on four legs, with thin jets of water shooting out of its cracks, about to burst.",
+   "concept": "A round iron tank of hot water on four legs, jets of boiling water shooting out of its cracks right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Black cat",
-   "concept": "A black cat with yellow eyes on a low brick wall, its back arched, about to bring bad luck to everybody.",
+   "concept": "A black cat with an arched back on a low brick wall, yowling so loudly that a stone gargoyle beside it opens its eyes.",
    "kind": "animal",
    "skills": [
     [
@@ -404,12 +404,12 @@
     "Weathercock attic",
     "Gap over the street"
    ],
-   "after": "It lies on its back on the wall and purrs, with one paw in the air.",
+   "after": "It lies on its back on the wall and purrs, and the gargoyle beside it has shut its eyes again.",
    "classic": "black cat"
   },
   {
    "name": "Grabbing washing",
-   "concept": "A washing line between two posts, its wet shirts and long underpants alive and grabbing at everybody's neck.",
+   "concept": "A washing line between two posts right across the way, its wet shirts and long underpants alive and grabbing everybody by the neck.",
    "kind": "thing",
    "skills": [
     [

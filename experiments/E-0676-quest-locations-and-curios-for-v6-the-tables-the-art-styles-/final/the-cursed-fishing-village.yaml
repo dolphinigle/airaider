@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Deep one with a bucket
-  concept: A fat deep one with a fish face and green scales, sitting on a crate behind a bucket full of strange gold coins.
+  concept: A fat, smiling deep one with a fish face, holding out a bucket full of strange gold coins and pointing at the squad's boots.
   kind: person
   skills:
   - [Negotiation, sells him one old boot for the whole bucket of gold, Talk]
@@ -93,7 +93,7 @@ curios:
   rooms: ["Fish god's church", "Boat builder's yard"]
   after: He holds up his clean arm and laughs, with a little heap of green scales at his feet.
 - name: Deep ones' helper
-  concept: A woman in a fine wet coat and heavy golden fish jewels, sitting on a heap of nets and counting the deep ones' gold.
+  concept: A grinning woman in a fine wet coat and heavy golden fish jewels, cutting the poor fishermen's nets to pieces with a big knife.
   kind: person
   skills:
   - [Survival, "throws a net over her and pulls it tight, as fishermen do", Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Fishermen's tavern", "Boat builder's yard"]
   after: The stove is cold, the rack is bare, and a heap of wet clothes lies beside it.
-- name: Crate of signal rockets
-  concept: An open wooden crate full of red signal rockets on long sticks.
+- name: Blinding lamp
+  concept: A big ship's lamp on an iron stand, and a deep one cringing in its white beam, both hands over his eyes.
   kind: thing
   skills:
-  - [Ranged, "shares them out and shows how to aim them, for deep ones hate bright light", Work]
-  - [Alchemy, fills them with a brighter powder that will blind the deep ones, Work]
+  - [Ranged, "turns the beam exactly on the deep ones' hiding places", Work]
+  - [Alchemy, strews a powder into the flame that makes it as bright as the sun, Work]
   holds: [next fight easier]
   rooms: [Slimy piers, Tunnel cellar]
-  after: The crate is empty, with a little red paper left in it.
+  after: The lamp blazes like the sun, and the deep one lies flat on his belly with his face in the mud.
 - name: Three-eyed gulls
-  concept: A heap of old fish heads with eight big gulls on it, each with three eyes and a wide open, angry beak.
+  concept: A heap of old fish heads, and eight big three-eyed gulls above it, dropping heavy shells on everybody on the path.
   kind: animal
   skills:
   - [Animal Handling, "throws a fish far out, and they all fly after it", Work]
@@ -157,7 +157,7 @@ curios:
   rooms: [Fish market, Fish drying beach]
   after: Only the heap of fish heads is left, and all the gulls are gone.
 - name: Lookout with a shell
-  concept: A thin deep one sitting on a crate, lifting a big pink sea shell to his mouth to blow the alarm.
+  concept: A thin deep one on a crate, his cheeks blown up like balls, blowing the alarm on a big pink sea shell.
   kind: person
   skills:
   - [Intimidation, roars at him until he drops the shell, Angry]
@@ -166,7 +166,7 @@ curios:
   rooms: [Street into the sea, Fish god's church, Net-hung lane]
   after: He sits there with empty hands and looks down at the shell, which lies on the ground.
 - name: Thing in the water barrel
-  concept: A water barrel with its lid pushed up a little, six yellow eyes and a hooked tentacle looking out from under it.
+  concept: A water barrel with six yellow eyes under its lid, a long hooked tentacle lashing out of it at everybody who passes.
   kind: animal
   skills:
   - [Crafting, presses the lid down and nails it shut, Work]

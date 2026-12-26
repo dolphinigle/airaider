@@ -230,7 +230,7 @@
   },
   {
    "name": "Tooth in a shield",
-   "concept": "A knight's scorched iron shield leaning on a rock, with a dragon's tooth as long as an arm stuck through it.",
+   "concept": "A knight's scorched iron shield leaning on a rock, a dragon's tooth as long as an arm stuck through it, glittering like a red jewel.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Stone prince",
-   "concept": "A kneeling prince who has turned to stone from waiting, a bird's nest on his head and a real diamond ring in his fingers.",
+   "concept": "A kneeling prince who has turned to stone from waiting, a bird's nest on his head and a huge, sparkling diamond ring in his fingers.",
    "kind": "thing",
    "skills": [
     [
@@ -333,18 +333,18 @@
    "classic": "soft bed"
   },
   {
-   "name": "Suitors' sword barrel",
-   "concept": "An old barrel full of splendid swords, which the suitors had to leave behind and nobody has sharpened since.",
-   "kind": "thing",
+   "name": "Muzzled red dragon",
+   "concept": "A red dragon as big as a horse, chained and muzzled, a shredded royal shield under its claw, looking to the squad for help.",
+   "kind": "animal",
    "skills": [
     [
-     "Melee",
-     "picks out the best swords and gives everyone one",
+     "Animal Handling",
+     "strokes its nose until it lets the muzzle be taken off",
      "Work"
     ],
     [
-     "Crafting",
-     "sharpens the swords on a whetstone for everyone",
+     "Smithing",
+     "breaks the lock of its chain and muzzle",
      "Work"
     ]
    ],
@@ -352,24 +352,25 @@
     "next fight easier"
    ],
    "rooms": [
-    "Suitors' camp",
-    "Tower cellar"
+    "Tower cellar",
+    "Tower without a door",
+    "Waterfall ledge"
    ],
-   "after": "The barrel is empty except for one bent sword."
+   "after": "It stands there free and blows a happy little flame, one claw on the shredded shield, its chain and muzzle in pieces."
   },
   {
    "name": "Suitor's giant bouquet",
-   "concept": "A suitor's bouquet in a golden vase, higher than a person, every flower in it puffing out thick clouds of yellow pollen.",
+   "concept": "A suitor's bouquet in a golden vase, higher than a person, its big red roses shooting their thorns like arrows right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "nips the pollen stalks off, one flower after the other",
+     "calms the roses until they close their petals",
      "Work"
     ],
     [
      "Magic",
-     "washes all the pollen off with a small rain spell",
+     "puts the roses to sleep with a spell",
      "Attack"
     ]
    ],
@@ -381,7 +382,7 @@
     "Roofed gorge bridge",
     "Hair washing room"
    ],
-   "after": "The flowers are clean and bright, and the yellow clouds are gone."
+   "after": "The roses hang their heads as if asleep, their petals closed, and not one thorn flies any more."
   },
   {
    "name": "Singing suitor",
@@ -415,8 +416,8 @@
    "after": "He kneels there with his lips pressed together, and the lute hangs on his back."
   },
   {
-   "name": "Wobbly homemade ladder",
-   "concept": "A suitor's homemade stepladder, twice as high as a person, nailed together from broken ladders and held with silk bows.",
+   "name": "Collapsing homemade ladder",
+   "concept": "A suitor's homemade stepladder, twice as high as a person, tottering over the path and dropping its broken rungs on whoever walks by.",
    "kind": "thing",
    "skills": [
     [

@@ -76,14 +76,14 @@ curios:
   after: He stands beside his trunks with one small bag and a sword on his shoulder, and one corner of his mouth is smiling.
   classic: exiled noble
 - name: Royal appraiser
-  concept: A cool dragonkin woman in black silk, sitting on a stool, weighing a big golden ball in her arms and sticking price labels on everything.
+  concept: A cool dragonkin woman in black silk on a stool, sticking price labels on iron shackles, a big iron ball in her lap.
   kind: person
   skills:
   - [Lore, "asks for the exact weight of the ball, and chains her to it while she counts", Talk]
   - [Intimidation, roars at her until she forgets all her numbers and holds out her hands, Angry]
   holds: [captive]
   rooms: [Royal dressing room, Golden coin bedroom]
-  after: She sits with her wrists in irons, the golden ball chained to her ankle, a price label stuck on her own nose.
+  after: She sits with her wrists in irons, the iron ball chained to her ankle, a price label stuck on her own nose.
   classic: ball and chain
 - name: Lord with coin tower
   concept: A bored dragonkin nobleman in silk, kneeling before a tower of gold coins higher than himself and holding his breath.
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: [Palace hothouse, Palace balcony]
   after: She rolls up her price list with a content little nod, and the bandages and bottles on her table are used up.
-- name: Parade Hoardlord on wheels
-  concept: A life-size wooden Hoardlord in a golden robe on wheels, used to practise parades, for every guard must bow to it.
-  kind: thing
+- name: Maid with sleeping drops
+  concept: A grinning kitchen maid tipping a bottle of sleeping drops into the guards' soup kettle, one palace guard already snoring beside it.
+  kind: person
   skills:
-  - [Artistry, paints its face so well and lifts its arm so grandly that every guard will bow low, Work]
-  - [Crafting, "fits a string to its arm, so that it waves the guards out of the way", Work]
+  - [Artistry, plays the dinner tune so well that more guards come running for soup, Work]
+  - [Cooking, spices the soup so well that no guard tastes the drops, Work]
   holds: [next fight easier]
-  rooms: [Palace balcony, "Dragons' landing court"]
-  after: The wooden Hoardlord stands there with one arm raised, as if he were giving an order.
+  rooms: [Dragon-mouth kitchen, Palace balcony, "Dragons' landing court"]
+  after: The soup kettle is empty, and three palace guards snore around the laughing maid.
 - name: Spoiled lap drake
-  concept: A fat old purple drake no bigger than a dog on a velvet cushion, spitting showers of sparks at everybody who comes near.
+  concept: A fat old purple drake on a velvet cushion, sweeping a hail of golden plates, cups and forks right across the path with its tail.
   kind: animal
   skills:
   - [Animal Handling, scratches the itchy place between its wings, Work]
@@ -159,7 +159,7 @@ curios:
   rooms: [Golden coin bedroom, Dragon-mouth kitchen]
   after: The drake lies on its cushion with half-closed eyes, blowing one small white ring of smoke.
 - name: Chamberlain with a staff
-  concept: A stiff human man in gold-trimmed black, lifting a long staff to knock on the ground and announce the visitors loudly.
+  concept: A stiff human man in gold-trimmed black, shouting loudly for the palace guards and knocking a long staff on the ground.
   kind: person
   skills:
   - [Lore, tells him that guests of the ninth rank are never announced, Talk]
@@ -177,7 +177,7 @@ curios:
   rooms: [Royal dressing room, Dragon-mouth kitchen]
   after: She looks around in wonder through a pair of round glasses, the giant scissors closed and lying on the chair.
 - name: Door for dragons
-  concept: A closed golden double door in a black stone frame, its big handle higher than a person can reach.
+  concept: A closed golden double door in a black stone frame right across the way, its big handle higher than a person can reach.
   kind: thing
   skills:
   - [Ranged, shoots an arrow with a rope over the handle and pulls it down, Attack]

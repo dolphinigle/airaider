@@ -178,7 +178,7 @@
   },
   {
    "name": "Elf as clothes line",
-   "concept": "A handsome elf man standing with both arms stretched out, hung all over with wet cloths, because the dyers have run out of washing line.",
+   "concept": "A handsome elf man used as a clothes line, wet cloths hanging from both his outstretched arms, looking at the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -203,7 +203,7 @@
   },
   {
    "name": "Fake medicine seller",
-   "concept": "A loud man in a top hat and a long scarf, sitting on a trunk and filling coloured jelly into medicine bottles.",
+   "concept": "A sly man in a top hat and a long scarf on a trunk, secretly filling medicine bottles with slime from a dirty bucket.",
    "kind": "person",
    "skills": [
     [
@@ -228,18 +228,18 @@
    "classic": "snake-oil seller"
   },
   {
-   "name": "Stone lace towel",
-   "concept": "A bather's lace towel on a wooden stand, turned by the dripping water into fine, shining white stone.",
+   "name": "Crystal lace towel",
+   "concept": "A lace towel on a wooden stand, turned by the dripping water into white crystal that sparkles like diamonds.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "taps the stone lace off in pieces with a small hammer",
+     "taps the crystal lace off in pieces with a small hammer",
      "Work"
     ],
     [
      "Lore",
-     "knows where such stone breaks, and takes it off in big pieces",
+     "knows where such crystal breaks, and takes it off in big pieces",
      "Work"
     ]
    ],
@@ -280,7 +280,7 @@
   },
   {
    "name": "Jelly woman with a ring",
-   "concept": "A beautiful woman of clear violet jelly, looking crossly at a diamond ring that has sunk deep into her soft finger.",
+   "concept": "A beautiful woman of clear violet jelly, holding up a huge sparkling diamond ring that has sunk into her soft finger.",
    "kind": "person",
    "skills": [
     [
@@ -330,7 +330,7 @@
   },
   {
    "name": "Hungry giant frog",
-   "concept": "An orange frog as big as a cow, licking its lips with a long tongue, because it loves to eat slimes.",
+   "concept": "An orange frog as big as a cow, slurping up one slime with its long tongue while two others flee from it.",
    "kind": "animal",
    "skills": [
     [
@@ -351,12 +351,12 @@
     "Foot of the terraces",
     "Blue jelly cavern"
    ],
-   "after": "It sits up eagerly with a red scarf around its neck, ready to come along.",
+   "after": "It sits up eagerly with a red scarf around its neck, ready to come along, and the slimes are gone.",
    "classic": "giant frog"
   },
   {
    "name": "Spitting jelly chimney",
-   "concept": "A white stone chimney as high as a person, spitting hot red jelly in all directions.",
+   "concept": "A white stone chimney as high as a person, hurling hot red lumps of jelly like cannonballs right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Singing bather",
-   "concept": "A big orc woman wrapped in a towel, standing on a white rock and singing so loudly that every slime on the mountain hears it.",
+   "concept": "A big orc woman in a towel on a white rock, singing loudly and waving a crowd of slimes closer, which come creeping up.",
    "kind": "person",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Bathers' pavilion",
     "Steaming yellow spring"
    ],
-   "after": "She stands on the rock in silence, with a finger on her lips."
+   "after": "She stands on the rock in silence, with a finger on her lips, and the slimes are gone."
   },
   {
    "name": "Bear in a bath",
-   "concept": "A huge wet brown bear sitting in a stone tub of yellow jelly and showing its teeth, for it does not share.",
+   "concept": "A huge wet brown bear in a stone tub of yellow jelly, striking out over the path with both paws at everyone.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Fallen drying frames",
-   "concept": "High wooden drying frames that have fallen into one big tangle with wet coloured cloth, blocking the way.",
+   "concept": "High wooden drying frames that have fallen into one big tangle with wet coloured cloth, right across the way.",
    "kind": "thing",
    "skills": [
     [

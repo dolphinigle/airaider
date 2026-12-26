@@ -93,14 +93,14 @@ curios:
   after: He stands beside the gravestone with his shield on his back, smiling and ready to go.
   classic: one who guards a grave
 - name: Necromancer's helper
-  concept: A big orc woman in a patched black robe, sitting on a crate of arm bones and eating a very large sandwich.
+  concept: A big orc woman in a patched black robe on a crate of bones, screwing an arm onto a skeleton, a sandwich between her teeth.
   kind: person
   skills:
-  - [Cooking, "puts a hot pie into her hands, and shackles her while she eats", Work]
-  - [Intimidation, roars at her until she drops the sandwich and gives up, Angry]
+  - [Cooking, "holds out a hot pie, and shackles her when she reaches for it", Work]
+  - [Intimidation, roars at her until she drops everything and gives up, Angry]
   holds: [captive]
   rooms: [Street of tombs, Tower of urns]
-  after: She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face.
+  after: She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face, the skeleton in pieces beside her.
   classic: necromancer's helper; shackled hand and foot
 - name: Angel with moonstone wings
   concept: A grey stone angel on a low base, whose two great wings are made of milky white moonstone and glow softly.
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Veiled lady square, Fallen quarter]
   after: Only bare earth and short cut stems are left on the grave.
-- name: Heap of stone balls
-  concept: A pyramid of round stone balls, as big as heads, from the broken gateposts of old tombs.
-  kind: thing
+- name: Skeletons like skittles
+  concept: Three skeleton guards asleep on their feet, standing close together like skittles, a big round stone ball lying in front of them.
+  kind: person
   skills:
-  - [Athletics, "gives everyone a ball to bowl, for skeletons fall like skittles", Work]
-  - [Ranged, hands out the balls and shows everyone how to aim at bony legs, Work]
+  - [Athletics, bowls the heavy stone ball right into the middle of them, Work]
+  - [Ranged, "aims carefully and rolls the ball at the first one's shins", Attack]
   holds: [next fight easier]
   rooms: [Gate of the dead city, Yard of angels]
-  after: Only one cracked stone ball is left on the ground.
+  after: All three lie in one heap of loose bones, with the stone ball on top.
 - name: Crowned lich
-  concept: A crowned skeleton sorcerer in a torn purple robe, violet fire whirling around him, his soul glowing in a glass ball on his staff.
+  concept: A crowned skeleton sorcerer in a torn purple robe on the path, hurling violet fire at everyone, his soul glowing in his staff's glass ball.
   kind: person
   skills:
   - [Magic, "cracks the glass ball with a spell, and his soul flies off to rest", Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Tower of urns, Fallen quarter]
   after: He stands there pouting with his book shut, and the ground around his feet is dark and still.
 - name: Skeleton executioner
-  concept: A skeleton in a red hood with a great axe, politely pointing at its chopping block.
+  concept: A skeleton in a red hood beside its chopping block, swinging its great axe in wide circles across the path.
   kind: person
   skills:
   - [Leadership, reads out a royal pardon for everybody, Talk]

@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Stone chess player",
-   "concept": "A stone golem at a small chess table with a heap of gold as the prize, waiting for somebody's next move.",
+   "concept": "A small chess table with a big heap of gold coins beside the board, a stone golem behind it waiting for somebody's move.",
    "kind": "person",
    "skills": [
     [
@@ -179,7 +179,7 @@
   },
   {
    "name": "Horse-headed knight",
-   "concept": "A lady knight in shining armour with a wooden horse's head over her own, standing on a round base like a chess piece.",
+   "concept": "A tired lady knight in shining armour, a wooden horse's head over her own, standing on a round chess base and waving for help.",
    "kind": "person",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "Only an empty plate with black and white crumbs is left on the stone table."
   },
   {
-   "name": "Little golem figures",
-   "concept": "A stone pillar with a small chessboard on it, its little figures looking exactly like the next guards.",
+   "name": "Golems in chess box",
+   "concept": "A big wooden chess box lined with green velvet, its lid wide open, two stone golem guards asleep in it like chess pieces.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "tips two of them over, and the real guards fall down too",
+     "slams the lid shut with a spell and locks it",
      "Attack"
     ],
     [
      "Spirit",
-     "takes the strength out of the figures, and out of the real guards",
+     "lays a holy sleep on them and locks the lid",
      "Attack"
     ]
    ],
@@ -351,11 +351,11 @@
     "Inside the white tower",
     "Stone bishop's chapel"
    ],
-   "after": "All the little figures lie on their sides on the board."
+   "after": "The chess box is shut tight and locked, with one stone foot sticking out from under the lid."
   },
   {
    "name": "Fighting stone pawns",
-   "concept": "A black and a white stone pawn, as high as people, hitting each other with stone clubs so that splinters fly everywhere.",
+   "concept": "A black and a white stone pawn, as high as people, hurling heavy stones at each other from both sides of the way.",
    "kind": "person",
    "skills": [
     [
@@ -365,7 +365,7 @@
     ],
     [
      "Intimidation",
-     "roars so loudly that both drop their clubs",
+     "roars so loudly that both drop their stones",
      "Angry"
     ]
    ],
@@ -376,11 +376,11 @@
     "Edge of the board",
     "Stone horse garden"
    ],
-   "after": "The two pawns stand back to back in silence, with their clubs on the ground."
+   "after": "The two pawns have turned their backs on each other in silence, with their stones on the ground."
   },
   {
    "name": "Turning stone horses",
-   "concept": "Four stone horse heads back to back on a round base, turning to follow the squad with red glowing eyes.",
+   "concept": "Four stone horse heads back to back on a round base, their eyes glowing red, whinnying at the squad to wake the guards.",
    "kind": "thing",
    "skills": [
     [
@@ -401,11 +401,11 @@
     "Row of white pawns",
     "Inside the white tower"
    ],
-   "after": "The four horse heads stand still, with blinkers over their eyes."
+   "after": "The four horse heads stand still with their mouths shut, with blinkers over their eyes."
   },
   {
    "name": "Strict stone bishop",
-   "concept": "A stone bishop, twice as high as a person, with his staff raised to strike everybody who does not walk diagonally.",
+   "concept": "A stone bishop, twice as high as a person, in the middle of the way, beating his heavy staff down on whoever walks straight on.",
    "kind": "person",
    "skills": [
     [

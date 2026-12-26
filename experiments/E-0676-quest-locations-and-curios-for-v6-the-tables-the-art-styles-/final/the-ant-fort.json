@@ -178,7 +178,7 @@
   },
   {
    "name": "Buried pay chest",
-   "concept": "The fort's iron pay chest, stuck up to its lock in a hard mound of red ant earth.",
+   "concept": "The fort's iron pay chest, stuck up to its lock in red ant earth, gold coins shining through a crack in its lid.",
    "kind": "thing",
    "skills": [
     [
@@ -228,7 +228,7 @@
   },
   {
    "name": "Shed ant shell",
-   "concept": "The empty shell of a giant ant, standing on its six legs, red and clear as coloured glass.",
+   "concept": "The empty shell of a giant ant on its six legs, clear as red glass, glowing and glittering like one giant ruby.",
    "kind": "thing",
    "skills": [
     [
@@ -279,18 +279,18 @@
    "classic": "fruit crates"
   },
   {
-   "name": "Golden eagle in an anthill",
-   "concept": "A golden eagle on a flagpole, sticking out of a waist-high anthill that swarms with red ants.",
+   "name": "Golden eagle on an anthill",
+   "concept": "A big gleaming eagle of solid gold with spread wings on top of a waist-high anthill, small red ants swarming around its foot.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots a line around the pole and pulls it out from far away",
+     "shoots a line around the eagle and pulls it off from far away",
      "Attack"
     ],
     [
      "Athletics",
-     "leaps over the anthill and pulls the eagle out in the jump",
+     "leaps over the anthill and grabs the eagle in the jump",
      "Work"
     ]
    ],
@@ -330,17 +330,17 @@
   },
   {
    "name": "Oil for fire arrows",
-   "concept": "An open barrel of black oil with a bundle of arrows leaning on it, a rag tied round each point.",
+   "concept": "An open barrel of oil stuck full of brightly burning arrows, and two giant ants cowering before the flames.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "dips the arrows and hands them out, for ants fear fire",
-     "Work"
+     "drives both ants off their feet with the burning arrows",
+     "Attack"
     ],
     [
      "Alchemy",
-     "thickens the oil, so that the arrows burn longer, and dips them",
+     "throws in a powder, and all the arrows shoot off at the ants by themselves",
      "Work"
     ]
    ],
@@ -351,12 +351,12 @@
     "Crumbling wall top",
     "Fort wall full of holes"
    ],
-   "after": "The barrel is empty, and the arrows are gone.",
+   "after": "The barrel is empty, and the two giant ants lie on their backs with smoking feelers.",
    "classic": "barrel of oil"
   },
   {
    "name": "Trough of ant acid",
-   "concept": "A long stone trough full of green ant acid, bubbling and spitting in all directions.",
+   "concept": "A long stone trough full of bubbling green ant acid, which spits in hissing jets right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Ant with open jaws",
-   "concept": "A crouching red soldier ant with long jaws wide open, ready to snap shut like a bear trap.",
+   "concept": "A red soldier ant as big as a horse, snapping its long jaws like a bear trap at everyone's legs, again and again.",
    "kind": "animal",
    "skills": [
     [

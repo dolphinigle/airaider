@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Masterless swordsman
-  concept: A handsome man in a worn blue robe and a wide straw hat, sitting on a stone with two swords and nobody left to serve.
+  concept: A handsome man in a worn robe and wide straw hat, kneeling and holding out his two swords to the squad with a hopeful look.
   kind: person
   skills:
   - [Leadership, gives him a company that is worth serving, Talk]
@@ -138,26 +138,26 @@ curios:
   rooms: [Plain tea room, Teahouse garden]
   after: The bowl is empty with the whisk lying in it, and only crumbs are left on the plate.
   classic: tea house table
-- name: Rack of bamboo poles
-  concept: A wooden rack full of long, straight bamboo poles, freshly cut and still without points.
-  kind: thing
+- name: Caged tiger
+  concept: A huge tiger in a bamboo cage, a palace guard's torn yellow coat under it, stretching one paw out to the squad and begging.
+  kind: animal
   skills:
-  - [Crafting, cuts the poles to sharp points and gives everyone a spear, Work]
-  - [Smithing, fits an iron point on every pole and gives everyone a spear, Work]
+  - [Smithing, "knocks the iron pin out of the door, and it chases the guards away", Work]
+  - [Animal Handling, "calms it, opens the door and sets it on the guards", Work]
   holds: [next fight easier]
-  rooms: ["Basket maker's hut", Bamboo gate road]
-  after: The wooden rack is empty.
+  rooms: ["Bamboo cutters' yard", Bamboo gate road, "Basket maker's hut"]
+  after: The cage stands open, and the tiger sits in front of it, purring, with a guard's helmet between its paws.
 - name: Bamboo dart trap
-  concept: A row of thick bamboo tubes on a wooden stand, full of poisoned darts, with a thin thread stretched in front of it.
+  concept: A stand of thick bamboo tubes, shooting a stream of poisoned darts right across the path into a board full of darts.
   kind: thing
   skills:
-  - [Ranged, "shoots the thread from far away, and the darts fly into the ground", Attack]
-  - [Survival, trips the thread from the side with a long stick, Work]
+  - [Ranged, "shoots an arrow into its works, and it jams", Attack]
+  - [Survival, creeps up from the side and stops the works with a stick, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Low bamboo tunnel, Bamboo water pipes]
-  after: The tubes are empty, and all the darts stick in the ground in front of them.
+  after: Not one dart flies any more, and the old ones stick in the board.
 - name: Spy with a flute
-  concept: A spy in a grey robe with a tall straw basket over his whole head, kneeling and calling the guards with a bamboo flute.
+  concept: A spy with a tall straw basket over his whole head, blowing the alarm on a bamboo flute and waving the guards over.
   kind: person
   skills:
   - [Roguery, creeps up and drops a pea into the flute, Walk]
@@ -166,7 +166,7 @@ curios:
   rooms: [Three-bridge brook, Bamboo water pipes, "Basket maker's hut"]
   after: He has pushed the basket up from his face and peers into his silent flute with one eye.
 - name: Spinning spiked log
-  concept: A log full of long spikes, spinning fast between two posts, driven by a little bamboo water wheel at its end.
+  concept: Two posts with a log full of long spikes between them, whirled across the path by a bamboo water wheel and striking everyone who passes.
   kind: thing
   skills:
   - [Athletics, grabs the wheel and shoves a thick bamboo between its spokes, Work]

@@ -84,7 +84,7 @@ curios:
   rooms: [Treadwheel hall, Coal cellar]
   after: The rack is empty, with its straps hanging down.
 - name: Executioner who quit
-  concept: A huge orc woman in an executioner's black leather, sitting on the chopping block, her black hood torn off and thrown away.
+  concept: A huge orc woman in an executioner's black leather, sitting on the chopping block beside her broken axe, crying and reaching out for help.
   kind: person
   skills:
   - [Leadership, tells her that such strong arms can also protect people, Talk]
@@ -103,8 +103,8 @@ curios:
   rooms: [Visiting room, Row of cells, Rope workshop]
   after: He sits on the stool with a scowl, shackled hand and foot, his notebook on the floor.
   classic: shackled hand and foot
-- name: Shackles for wizards
-  concept: A wooden stand with a pair of huge shackles made of glowing blue iron, which no magic can break.
+- name: Star iron shackles
+  concept: A wooden stand with a pair of huge shackles of rare star iron, glowing deep blue and glittering like the night sky.
   kind: thing
   skills:
   - [Smithing, knocks out the rivets and takes the blue iron down, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Coal cellar, Key room]
   after: Only clean bones lie on the irons, over cold grey ashes.
-- name: Old man with a spoon
-  concept: A prisoner with a beard down to his knees, digging into a high heap of rubble with a bent spoon.
+- name: Jailer stuck in bars
+  concept: An angry inquisitors' knight, his head and one arm stuck fast between the bars of a cell door, his sword and keys out of reach.
   kind: person
   skills:
-  - [Mining, "digs the last piece with him, and his tunnel comes out behind the guards", Work]
-  - [Magic, "blasts through the last piece, and his tunnel comes out behind the guards", Attack]
+  - [Mining, hammers the bars tight around him with a pickaxe, Work]
+  - [Magic, bends the bars tight around him with a spell, Attack]
   holds: [next fight easier]
-  rooms: [Scratched cell, Standing cells]
-  after: He stands there beaming with his spoon held high, beside a round tunnel right through the rubble.
+  rooms: [Row of cells, Standing cells, Scratched cell]
+  after: The iron bars are bent around him like the hoops of a barrel, and only his cross face looks out.
 - name: Slamming cell door
-  concept: A heavy iron cell door in its own frame, flying open and slamming shut by itself, so hard that stones and rust fly.
+  concept: A heavy iron cell door in its own frame, slamming open and shut by itself, hurling stones and rusty splinters right across the path.
   kind: thing
   skills:
   - [Crafting, pushes a thick wooden wedge under it, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Visiting room, Standing cells]
   after: He sits on the crate quiet and smiling, with both bowls in his lap.
 - name: Ogre with a nail
-  concept: A huge ogre with an iron chain on his leg, roaring with raised fists, a long rusty nail in his foot.
+  concept: A huge roaring ogre with a long rusty nail in his foot, swinging the iron ball on his chain right across the path.
   kind: person
   skills:
   - [Doctor, pulls the nail out and treats the sore foot, Work]

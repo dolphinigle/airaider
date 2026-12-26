@@ -64,15 +64,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Unfair scales
-  concept: Golden scales as high as a person, with a small lead devil in the low pan and a small tin knight in the high one.
+- name: Guard asleep on scales
+  concept: Golden scales twice as high as a person, a fat devil guard in armour fast asleep in the low pan, the other pan empty.
   kind: thing
   skills:
-  - [Mining, puts a heavy lump of ore beside the knight, Work]
-  - [Spirit, "blesses the little knight, and he suddenly weighs more than any devil", Attack]
+  - [Mining, rolls a heavy lump of ore into the empty pan, Work]
+  - [Smithing, heaves an anvil into the empty pan, Work]
   holds: [next fight easier]
   rooms: [Room of magnifying glasses, Hall of brass seals, Hall of granted wishes]
-  after: The knight's pan is at the very bottom now, and the lead devil's hangs high in the air.
+  after: The other pan is weighed down to the ground, and the devil guard dangles high up in the air, wide awake and helpless.
   classic: weighing scales
 - name: Paper and ink stand
   concept: A tall stand with thick rolls of cream-coloured paper and rows of ink bottles in black, red and gold.
@@ -139,17 +139,17 @@ curios:
   holds: [valuable item]
   rooms: [Paper-wrapped columns, Hall of life candles]
   after: The golden devil still smiles and holds out its hand, but two fingers and the pen are missing.
-- name: Short life candles
-  concept: A row of life candles on an iron stand, burnt down almost to nothing, and the squad feels at once whose they are.
+- name: Bed between life candles
+  concept: A wide soft bed with white pillows, a tall life candle glowing warmly at each of its four corners.
   kind: thing
   skills:
-  - [Doctor, "builds them up carefully with fresh wax, and all the wounds close", "Work, then all Rest"]
-  - [Spirit, "prays over them, and they grow again like flowers", "Work, then all Rest"]
+  - [Doctor, binds the wounds and tucks everyone in, "Work, then all Rest"]
+  - [Spirit, "prays over the candles, and their light closes every wound", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Room of magnifying glasses, Hall of brass seals]
-  after: The candles on the iron stand are tall and white and burn with big bright flames.
+  after: The bed is rumpled, and the four candles have burned down to short stumps.
 - name: Angry wax seal
-  concept: A round seal of glowing red wax, as high as a person, in an iron ring on a stand, shooting out red lightning.
+  concept: A round seal of glowing red wax, as high as a person, in an iron ring, shooting thick red lightning right across the way.
   kind: thing
   skills:
   - [Alchemy, "brushes a cold paste on the wax, and it cracks right through", Work]
@@ -159,7 +159,7 @@ curios:
   after: The seal is dark and dull, with a deep crack right through its middle.
   classic: magic seal
 - name: Paper lion
-  concept: A lion folded out of old contracts, as big as a real one, roaring and showing teeth of sharp paper.
+  concept: A lion folded out of old contracts, as big as a real one, slashing with sharp paper claws at everybody who passes.
   kind: thing
   skills:
   - [Nature, calls down a cloudburst just over its head, Attack]
@@ -167,15 +167,15 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Paper drying loft, Court of the paper tree, Hall of life candles]
   after: There is only a soggy heap of paper left, with one folded ear on top.
-- name: Devil with a red pen
-  concept: A handsome devil in a red suit with small horns, holding out a pen and a contract and about to call his partners.
+- name: Devil with a trumpet
+  concept: A handsome devil in a red suit with small horns, a contract under his arm, a golden trumpet at his lips to call his partners.
   kind: person
   skills:
   - [Negotiation, haggles over the first word for so long that he loses all patience, Talk]
   - [Leadership, declares that this company signs nothing before breakfast, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Paper-wrapped columns, Hall of granted wishes, Ink cellar]
-  after: He sits on the ground with his head in his hands, the contract crumpled beside him.
+  after: He sits on the ground with his head in his hands, the contract crumpled and the trumpet lying beside him.
 - name: Giant roll of paper
   concept: A roll of paper, thicker than a person is tall, lying right across the way.
   kind: thing

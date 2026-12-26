@@ -84,7 +84,7 @@ curios:
   rooms: [Edge of the smoke, Old poppy battlefield, "Inside a giant's helmet"]
   after: The toe of the boot gapes wide open, and there is nothing in it.
 - name: Deserter with white flag
-  concept: A tired dragonkin woman in a torn blue coat, sitting on her helmet and holding up a white handkerchief on a stick.
+  concept: A tired dragonkin woman in a torn blue coat, sitting on her helmet, waving a white handkerchief on a stick and smiling hopefully.
   kind: person
   skills:
   - [Negotiation, accepts her surrender and offers her paid work, Talk]
@@ -94,7 +94,7 @@ curios:
   after: She sits there grinning, the stick over her shoulder and the handkerchief tied to its end as a travel bundle.
   classic: deserter
 - name: Proud flag bearer
-  concept: A proud woman in a blue coat, sitting on a drum and mending the huge torn flag on her knees.
+  concept: A proud woman in an officer's blue coat, sitting on a drum with a huge army flag in her fist and shouting orders.
   kind: person
   skills:
   - [Intimidation, roars at her to hold still while her flag is wound around her, Angry]
@@ -140,17 +140,17 @@ curios:
   rooms: [Old poppy battlefield, Field of hanging arrows, Flooded craters]
   after: Only goose bones, crumbs and empty glasses are left under the white flag.
 - name: Catapult full of mud
-  concept: A catapult with its arm pulled down and its big basket full of wet brown mud.
+  concept: A big catapult with a ball of wet mud in its basket, aimed at a straw soldier in a blue coat half buried in mud.
   kind: thing
   skills:
-  - [Ranged, takes good aim and covers the next soldiers in mud from head to foot, Work]
-  - [Crafting, mends its cracked arm and lets the mud fly at the next soldiers, Work]
+  - [Ranged, "takes good aim, and the next soldiers are stuck in mud up to their ears", Work]
+  - [Crafting, "winds the arm down further, and the next soldiers are stuck in mud up to their ears", Work]
   holds: [next fight easier]
   rooms: [Forest of siege towers, Edge of the smoke]
-  after: The arm of the catapult stands straight up, and its basket is empty.
+  after: The arm of the catapult stands straight up, its basket is empty, and the straw soldier has disappeared under a hill of mud.
   classic: catapult
 - name: Restless cannon
-  concept: An old cannon that has been firing by itself for a hundred years, its barrel red-hot and black smoke pouring out of its mouth.
+  concept: An old red-hot cannon firing by itself without a pause, flames and burning iron bursting out of its mouth right across the path.
   kind: thing
   skills:
   - [Smithing, hammers an iron plug deep into its mouth, Work]
@@ -168,7 +168,7 @@ curios:
   rooms: [Candlelit dugout, Hill of unread letters, "Inside a giant's helmet"]
   after: He sleeps soundly with his arms and his head on the drum, and the drumsticks lie on the ground.
 - name: Knight in backwards helmet
-  concept: A tired knight in old armour, his helmet stuck on back to front, waving a blunt sword at every sound he hears.
+  concept: A knight in old armour on the path, his helmet stuck on back to front, hitting out blindly all around him with a blunt sword.
   kind: person
   skills:
   - [Smithing, knocks the helmet loose and turns it the right way round, Work]

@@ -102,7 +102,7 @@ curios:
   rooms: [Row of cellars, Pawn shop]
   after: She sits at her desk and pouts, her hands tied with red ribbon and one of her own seals stamped on her forehead.
 - name: Lighthouse lens
-  concept: A huge round lens of thick cut glass in a rusty brass frame, as high as a person, throwing small rainbows.
+  concept: A huge round lens of cut glass in a brass frame, as high as a person, glittering in all rainbow colours like a giant diamond.
   kind: thing
   skills:
   - [Mining, chips the hard salt away until the glass comes loose, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Dry harbour, Flooded market hall]
   after: Only fish bones are left on the grill, over cold grey coals.
-- name: Barrel of fish glue
-  concept: An open barrel of thick brown fish glue with a wide brush in it, once used by the town's boat builders.
-  kind: thing
+- name: Guard stuck in glue
+  concept: An outlaw guard stuck fast in a spilled barrel of thick brown glue, both boots, one hand and his sword glued to it.
+  kind: person
   skills:
-  - [Survival, "pours it into little pots, to throw under the boots of the outlaws", Work]
-  - [Alchemy, "makes it so strong that any boot sticks fast, and fills a pot for everyone", Work]
+  - [Survival, tips the rest of the barrel over him with a long pole, Work]
+  - [Alchemy, throws in a powder that makes the glue as hard as stone, Work]
   holds: [next fight easier]
   rooms: [Dry harbour, Broken lighthouse]
-  after: The barrel is empty, with the brush stuck fast to its bottom.
+  after: He sits there glued to the barrel from his boots to his hat, stiff as a statue, only his angry eyes moving.
 - name: Shaking brandy still
-  concept: A round copper still on a hot fire, shaking and glowing red, with steam shooting out of every seam.
+  concept: A round copper still shaking on a hot fire, jets of scalding steam shooting out of its burst seams right across the path.
   kind: thing
   skills:
   - [Alchemy, puts out the fire and lets the steam off in the right order, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Sailcloth street, Broken town arch]
   after: It lies in front of its kennel with its mouth shut and its head on its paws.
 - name: Cupboard with a fist
-  concept: A tall cupboard with its doors flung open, a big wooden fist on an iron spring shooting out of it.
+  concept: A tall open cupboard, a big wooden fist on an iron spring punching out of it right across the path, again and again.
   kind: thing
   skills:
   - [Melee, chops through the iron spring, Attack]

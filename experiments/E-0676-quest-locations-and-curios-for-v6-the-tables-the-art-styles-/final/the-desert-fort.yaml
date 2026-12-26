@@ -82,7 +82,7 @@ curios:
   rooms: [Cannon ramp yard, Collapsed fort corner]
   after: The axle of the cannon rests on a stack of mud bricks, and the box is gone.
 - name: Last fort guard
-  concept: An orc man in a faded blue coat, standing stiffly in a striped sentry box, buried in sand up to his knees.
+  concept: An orc man in a faded blue coat in a striped sentry box, buried in sand up to his chest, reaching out for help.
   kind: person
   skills:
   - [Leadership, relieves him of his watch with a proper salute, Talk]
@@ -120,7 +120,7 @@ curios:
   rooms: [Storeroom of nets, Cool noon cellar]
   after: The three baskets are empty except for a few date stones.
 - name: Noon cannon
-  concept: A little golden cannon on a marble pillar, with a burning glass above it, which fires it every day at noon.
+  concept: A little cannon of pure gold set with blue jewels, on a marble pillar, a burning glass on a silver arm above it.
   kind: thing
   skills:
   - [Lore, "knows how it works, and turns the glass away before taking it", Work]
@@ -138,18 +138,18 @@ curios:
   rooms: [Helmet-marked dunes, Collapsed fort corner, Hot punishment cells]
   after: Only grey ashes and an empty coffee pot are left between the flattened saddles.
   classic: campfire
-- name: Telescope with a slate
-  concept: A big brass telescope on three legs, with an empty slate and a piece of chalk hanging from it.
-  kind: thing
+- name: Soldier in a telescope
+  concept: A soldier in a blue coat with his head stuck in the wide end of a big brass telescope, tugging at it in vain.
+  kind: person
   skills:
-  - [Ranged, measures how far away every guard stands and marks it on the slate, Work]
-  - [Artistry, draws every post and every guard on the slate, Work]
+  - [Ranged, "shoots at the telescope, and he faints at the terrible clang", Attack]
+  - [Artistry, "paints a roaring lion on the small glass, and he faints with fright", Work]
   holds: [next fight easier]
   rooms: ["Soldiers' sleeping roof", Mud-brick fort gate]
-  after: The slate is covered with a neat little plan of the whole fort.
+  after: He lies flat on his back in a faint, the telescope still on his head.
   classic: telescope to see the enemy
 - name: Boots full of scorpions
-  concept: A wooden boot rack with six army boots on it, black scorpions crawling out of every one.
+  concept: A wooden rack with six army boots on it, black scorpions streaming out of every one like a carpet right across the path.
   kind: thing
   skills:
   - [Alchemy, drives them out with a stinging powder and hangs the boots up again, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Mud-brick fort gate, Cannon ramp yard]
   after: She leans on the flagpole with her eyes closed and a smile, the red flag folded up as her pillow.
 - name: Biting water donkey
-  concept: A grey donkey with two empty water kegs on its back, its ears flat and its big yellow teeth bared at everyone.
+  concept: A grey donkey with two empty water kegs on its back, standing on the path and biting at whoever comes with big yellow teeth.
   kind: animal
   skills:
   - [Nature, cuts it a juicy piece of cactus and takes the heavy kegs off, Work]

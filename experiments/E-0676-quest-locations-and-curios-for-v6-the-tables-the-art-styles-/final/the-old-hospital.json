@@ -178,7 +178,7 @@
   },
   {
    "name": "Man in plaster",
-   "concept": "A man standing stiff in white plaster from his neck to his toes, only his bored face looking out.",
+   "concept": "A man standing stiff in white plaster from his neck to his toes, only his face looking out and begging the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -203,8 +203,8 @@
    "after": "He stands in a heap of broken plaster, stretching his strong arms and laughing."
   },
   {
-   "name": "Quack with ear trumpet",
-   "concept": "A grinning dragonkin man in a top hat and stained doctor's coat, sitting on a stool, listening to his money bag with an ear trumpet.",
+   "name": "Quack with slime bucket",
+   "concept": "A grinning dragonkin man in a top hat and stained doctor's coat, sitting on a stool, filling medicine bottles from a slime bucket.",
    "kind": "person",
    "skills": [
     [
@@ -230,7 +230,7 @@
   },
   {
    "name": "Mould under glass",
-   "concept": "An old loaf of bread under a glass dome on a small table, grown over with thick mould that glows blue.",
+   "concept": "A loaf of bread under a glass dome on a small table, grown over with mould that glows blue and glitters like diamonds.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "classic": "medicine chest"
   },
   {
-   "name": "Hospital bed on wheels",
-   "concept": "A heavy iron hospital bed on four wheels, with a pile of long iron bars on its mattress.",
+   "name": "Bottle of strong medicine",
+   "concept": "A big bottle of glowing red medicine on a small table, and beside it a white mouse with bulging muscles, lifting an iron dumbbell.",
    "kind": "thing",
    "skills": [
     [
-     "Crafting",
-     "ties the bars to its front like spears, to roll it into the zombies",
+     "Doctor",
+     "gives everyone one spoonful, and they feel as strong as bears",
      "Work"
     ],
     [
-     "Smithing",
-     "sharpens the bars and fixes them to its front, to roll it into the zombies",
+     "Spirit",
+     "blesses the bottle and lets everyone take a sip of strength",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Wheelchair corridor",
     "Porridge kitchen"
    ],
-   "after": "The bed has a row of sharp iron spikes on its front, ready to be pushed."
+   "after": "The bottle is empty, and the white mouse sleeps on the table beside its dumbbell."
   },
   {
    "name": "Jar of giant leeches",
-   "concept": "A glass jar as big as a barrel, its lid lifted by a crowd of fat black leeches that are crawling out.",
+   "concept": "A glass jar as big as a barrel, its lid pushed up by fat black leeches that leap right across the way with open mouths.",
    "kind": "thing",
    "skills": [
     [
@@ -409,7 +409,7 @@
   },
   {
    "name": "Nurse with huge needle",
-   "concept": "A zombie nurse in a white cap with a syringe as long as an arm, beckoning her next patient.",
+   "concept": "A zombie nurse in a white cap, stabbing a syringe as long as an arm at everyone who walks past.",
    "kind": "person",
    "skills": [
     [
@@ -435,7 +435,7 @@
   },
   {
    "name": "Quarantine door",
-   "concept": "A heavy iron door in a stone frame, a yellow skull painted on it and three thick beams across it.",
+   "concept": "A heavy iron door in a stone frame, closing the whole way, a yellow skull painted on it and three thick beams across it.",
    "kind": "thing",
    "skills": [
     [

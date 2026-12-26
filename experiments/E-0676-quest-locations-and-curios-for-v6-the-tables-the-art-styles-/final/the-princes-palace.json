@@ -205,7 +205,7 @@
   },
   {
    "name": "Cheating tax collector",
-   "concept": "A woman in a rich green robe, sitting on a blue carpet between towers of coins and slipping every tenth coin into her turban.",
+   "concept": "A sly woman in a rich green robe on a blue carpet, looking over her shoulder while she hides the prince's coins in her turban.",
    "kind": "person",
    "skills": [
     [
@@ -332,17 +332,17 @@
   },
   {
    "name": "Homesick guard",
-   "concept": "A woman in shining golden armour, sitting on her helmet and crying over a letter from her little island.",
+   "concept": "A guard in shining golden armour, crying over a letter from her little island, her helmet, shield and spear thrown away on the ground.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "listens to her troubles, and she tells the squad all about the guards in return",
+     "listens to her troubles and tells her to go home to her family",
      "Talk"
     ],
     [
      "Cooking",
-     "cooks her the fish soup of her island, and she tells everything about the guards",
+     "cooks her the fish soup of her island, and she decides to go home",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Cannon terrace",
     "Golden guard room"
    ],
-   "after": "She smiles with wet cheeks and points out the guards' places on the back of her letter."
+   "after": "She smiles with wet cheeks in a plain travelling cloak, a bag on her back, her golden armour in a heap beside her."
   },
   {
    "name": "Boiling lion fountain",
-   "concept": "A marble lion on a stone block, meant to spout cool water, but spitting jets of boiling water and steam in all directions.",
+   "concept": "A marble lion on a stone block, spitting a thick jet of boiling water and steam right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Goldfish with teeth",
-   "concept": "A marble basin on a foot, full of fat goldfish with far too many teeth, jumping up and snapping at every passing hand.",
+   "concept": "Fat goldfish with far too many teeth, leaping out of a marble basin on a foot and biting at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

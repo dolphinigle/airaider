@@ -205,7 +205,7 @@
   },
   {
    "name": "Drum master",
-   "concept": "A broad-shouldered orc woman in purple and gold, resting her drumsticks on the great drum that sets the pace for the rowers.",
+   "concept": "A broad-shouldered orc woman in purple and gold, beating a great drum and cracking a whip to drive the rowing thralls.",
    "kind": "person",
    "skills": [
     [
@@ -281,17 +281,17 @@
   },
   {
    "name": "Golden clockwork bird",
-   "concept": "A golden clockwork bird with emerald eyes in a tall standing cage, singing a song that makes everybody sleepy.",
+   "concept": "A golden clockwork bird with emerald eyes and ruby feathers, sitting on a perch in a tall standing cage.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "whistles its song backwards until it falls silent",
+     "whistles so sweetly that it hops out onto a finger",
      "Work"
     ],
     [
      "Crafting",
-     "reaches in with a thin tool and stops its little wheels",
+     "opens the cage with a thin tool and stops its little wheels",
      "Work"
     ]
    ],
@@ -331,18 +331,18 @@
    "after": "The cushions in the basin are squashed flat, and some hang over its edge."
   },
   {
-   "name": "Speaking trumpet",
-   "concept": "A brass speaking trumpet as long as a person on a wooden stand, through which the master gives the thralls their orders.",
-   "kind": "thing",
+   "name": "Goat eating armour",
+   "concept": "A fat white goat munching happily on the guards' leather armour and whips, which hang on a wooden stand, half of them already eaten.",
+   "kind": "animal",
    "skills": [
     [
-     "Artistry",
-     "orders all thralls to bed in the master's voice, then plugs it with a boot",
+     "Roguery",
+     "secretly rubs salt into the leather, and the goat eats up all of it",
      "Work"
     ],
     [
-     "Lore",
-     "speaks the words that make thralls tired, then plugs it with a boot",
+     "Animal Handling",
+     "feeds it one piece after another by hand",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Steering deck",
     "Rowing deck"
    ],
-   "after": "The trumpet stands there with an old boot stuffed into its mouth."
+   "after": "The goat lies there with a round belly, and only a few buckles hang on the bare stand."
   },
   {
    "name": "Barrel of mosquitoes",
-   "concept": "A barrel of green, stinking water under a thick cloud of mosquitoes as big as sparrows.",
+   "concept": "A barrel of green, stinking water, a thick cloud of mosquitoes as big as sparrows pouring out of it at everyone on the path.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Pet crocodile",
-   "concept": "A fat crocodile with a silver collar lying on a purple velvet cushion, its long jaws wide open.",
+   "concept": "A fat crocodile with a silver collar on a purple velvet cushion, lunging and snapping its long jaws at everyone who passes.",
    "kind": "animal",
    "skills": [
     [

@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Lonely chair bearer
-  concept: A strong wolfkin woman sitting on the front pole of a red sedan chair and waiting for a partner who has run away.
+  concept: A strong wolfkin woman sitting on the front pole of a red sedan chair, pointing hopefully from the squad to its empty back poles.
   kind: person
   skills:
   - [Athletics, takes the back poles and carries the chair up the hill with her, Work]
@@ -103,7 +103,7 @@ curios:
   rooms: [Open teahouse, Steaming back lane]
   after: He shrugs with empty hands, his cricket lies on its back in the cage, and the box is gone.
 - name: Broken sky-blue vase
-  concept: The big broken half of a porcelain vase on a wooden stand, as blue and bright as the summer sky.
+  concept: The big broken half of a porcelain vase on a wooden stand, glowing as blue as the summer sky, with gold glittering in every crack.
   kind: thing
   skills:
   - [Artistry, "knows this rare blue, and wraps every piece in cloth", Work]
@@ -122,7 +122,7 @@ curios:
   after: All the chests are open, with only a few loose leaves left in them.
   classic: tea chests
 - name: Teapot with a tail
-  concept: A big golden teapot walking on four furry paws, with a bushy tail, for a raccoon dog has crept inside.
+  concept: A big shining golden teapot set with rubies, walking on four furry paws, the bushy tail of a raccoon dog sticking out behind.
   kind: animal
   skills:
   - [Animal Handling, tickles its tail until it crawls out, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Tea roasting room, Tea market]
   after: All the little drawers hang open, and they are empty.
-- name: Paper dragon costume
-  concept: A long festival dragon of red paper on a row of trestles, with golden horns, a huge open mouth and room for many legs.
+- name: Dragon that scares guards
+  concept: A long red paper festival dragon on trestles, with a huge open mouth, and two palace guards trembling on their knees before it.
   kind: thing
   skills:
-  - [Artistry, "teaches everyone the dragon dance, and the guards will run away", Work]
-  - [Tailoring, "mends the torn paper, and everyone slips under it to scare the guards", Work]
+  - [Artistry, "slips under it and dances the dragon dance, until the guards run away", Work]
+  - [Tailoring, "pulls the threads of its jaw, and it snaps until the guards run away", Work]
   holds: [next fight easier]
   rooms: ["Firework makers' workshop", Lantern loft]
-  after: The trestles stand there bare, with a scrap of red paper on one of them.
+  after: The paper dragon stands there alone, and two spears, two helmets and one lost boot lie before it.
 - name: Wild firework wheel
-  concept: A big firework wheel on a post, spinning madly and spitting fire and sparks to all sides.
+  concept: A big firework wheel on a post, spinning madly and spitting fire and sparks right across the path.
   kind: thing
   skills:
   - [Alchemy, throws a powder on it that puts out every flame, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Tea bush terraces, Narrow stair street]
   after: The lantern is dark, and its eyes and mouth are shut.
 - name: Fan dancer
-  concept: A smiling elf woman in red silk, dancing with two open fans that have knives along their edges.
+  concept: A smiling elf woman in red silk dancing on the path, slashing at everyone who passes with two open fans edged with knives.
   kind: person
   skills:
   - [Artistry, dances along so well that she gives up and bows, Work]

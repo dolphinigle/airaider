@@ -205,7 +205,7 @@
   },
   {
    "name": "Orchid thief",
-   "concept": "An elf man in a straw hat, kneeling at a big pot of climbing vines and digging a rare orchid out of it.",
+   "concept": "An elf thief in a straw hat and a black mask, digging a rare orchid out of a big pot of vines, his sack full.",
    "kind": "person",
    "skills": [
     [
@@ -231,7 +231,7 @@
   },
   {
    "name": "Marble roses",
-   "concept": "A rose bush in an old stone pot, with every flower turned to thin white marble.",
+   "concept": "A rose bush in an old stone pot, every flower turned to thin white marble with glittering veins of pure gold.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "The white flowers are pressed flat in the shape of a sleeper."
   },
   {
-   "name": "Garden map",
-   "concept": "A big painted map of the maze on two wooden posts, with a little picture of every statue on it.",
-   "kind": "thing",
+   "name": "Sleeping stone dogs",
+   "concept": "Four stone guard dogs asleep in a heap around an iron post, their open collars and chains hanging ready on it.",
+   "kind": "animal",
    "skills": [
     [
      "Survival",
-     "finds footprints of stone, and marks every statue that has moved",
+     "creeps from dog to dog and closes the collars without a sound",
      "Work"
     ],
     [
-     "Lore",
-     "knows the old garden books, and marks which statues are alive",
+     "Animal Handling",
+     "scratches each one behind its stone ears and puts its collar on",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Round garden door",
     "Stone face maze"
    ],
-   "after": "Thick red crosses are painted over a dozen of the little statues."
+   "after": "The four stone dogs sleep on, each with a thick iron collar on, all of them chained short to the post."
   },
   {
    "name": "Bursting seed pods",
-   "concept": "A tall green bush with fat red seed pods that burst with a bang and shoot hard black seeds in all directions.",
+   "concept": "A tall green bush with fat red seed pods, bursting with a bang and firing hard black seeds right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Marble discus thrower",
-   "concept": "A living marble athlete on a round base, turning on his heel with a heavy stone discus, about to throw it at anybody.",
+   "concept": "A living marble athlete on a round base, a stack of stone discs beside him, hurling one after the other right across the way.",
    "kind": "person",
    "skills": [
     [
@@ -429,7 +429,7 @@
     "Stone audience",
     "Fountain court"
    ],
-   "after": "He stands proudly on his base with the discus under one arm and waves to an audience."
+   "after": "He stands proudly on his base beside his stack, the last discus under one arm, and waves to an audience."
   },
   {
    "name": "Overgrown gate",

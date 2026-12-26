@@ -100,15 +100,15 @@ curios:
   holds: [loot box]
   rooms: [Barred cave, Log pen]
   after: The heavy door has fallen shut, and the cage is empty.
-- name: Knotting vine
-  concept: An old tree stump with a thick green vine around it that moves like a snake and ties itself into knots.
+- name: Emerald vine
+  concept: An old tree stump with a thick vine around it, its leaves shining and glittering like cut emeralds.
   kind: thing
   skills:
   - [Nature, "strokes its root until it lets go, and coils it up", Work]
-  - [Magic, puts it to sleep with a spell and pulls it off, Attack]
+  - [Magic, loosens its grip with a spell and pulls it off, Attack]
   holds: [material]
   rooms: [Snare thicket, Birches with nets]
-  after: The old stump is bare, with a few green leaves at its foot.
+  after: The old stump is bare, with one small shining leaf at its foot.
 - name: Barrel of bird seed
   concept: An open barrel full of sunflower seeds and yellow corn, bait for a hundred bird traps.
   kind: thing
@@ -136,27 +136,27 @@ curios:
   holds: [heals the squad]
   rooms: [False picnic, "Net maker's hut"]
   after: The kettle hangs empty over cold ashes, and the bark is gone.
-- name: Crate of foot traps
-  concept: An open wooden crate heaped with iron foot traps, all of them rusty.
-  kind: thing
+- name: Trappers in their net
+  concept: Three trappers caught in their own big net, hanging from a bent young birch, their spears lying on the ground below.
+  kind: person
   skills:
-  - [Smithing, "oils their springs and sharpens their teeth, to set them for the trappers", Work]
-  - [Survival, hides them under the leaves where the trappers walk, Work]
+  - [Smithing, closes the net with an iron ring and breaks their spears, Work]
+  - [Survival, knots the net shut a second time and takes their spears, Work]
   holds: [next fight easier]
   rooms: [Field of pits, Barred cave]
-  after: The crate is empty except for one broken trap.
+  after: They hang there with sulky faces, the net knotted twice, and the spears are gone.
 - name: Net trap
-  concept: A net full of iron hooks, stretched so tightly between two bent posts that it will snap shut at the first touch.
+  concept: A net full of iron hooks between two bent posts, whipping up and down right across the path.
   kind: thing
   skills:
-  - [Ranged, "shoots through the rope that holds it, and it snaps shut on nothing", Attack]
+  - [Ranged, "shoots through the rope that drives it, and it drops", Attack]
   - [Tailoring, snips its tight ropes in the right order, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [False picnic, Tree of caught things]
-  after: The two posts stand straight, and the net hangs down between them, loose and harmless.
+  after: The two posts stand straight, and the net lies beside the path, loose and harmless.
   classic: net trap
 - name: Bush with boots
-  concept: A bush with two big boots under it, two eyes in its leaves and a signal horn sticking out.
+  concept: A bush with two big boots under it, a face between its leaves and a signal horn already at its lips.
   kind: person
   skills:
   - [Intimidation, swings an axe and shouts that this bush will make good firewood, Angry]
@@ -165,7 +165,7 @@ curios:
   rooms: [Tree of caught things, Funnel of fences]
   after: The horn lies on the ground, and two hands stick up high out of the bush.
 - name: Pit under leaves
-  concept: A low mound of earth with a pit in it, badly hidden under branches and leaves, with sharp stakes showing through a gap.
+  concept: A low mound of earth right across the path, sharp stakes stabbing up through its cover of leaves and branches.
   kind: thing
   skills:
   - [Mining, breaks the stakes and shovels the pit full of earth, Work]
@@ -175,7 +175,7 @@ curios:
   after: The pit is filled up to its edge with earth, and the branches lie in a heap on it.
   classic: pit under leaves
 - name: Willow fence
-  concept: A high fence of living willow branches across the way, woven so tightly that not even a cat could get through.
+  concept: A high fence of living willow branches right across the way, woven so tightly that not even a cat could get through.
   kind: thing
   skills:
   - [Melee, hacks a way through the branches, Attack]

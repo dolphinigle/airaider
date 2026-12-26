@@ -153,7 +153,7 @@
   },
   {
    "name": "Smuggler on a sledge",
-   "concept": "A wolfkin man in white furs, sitting on a long wooden sledge and pushing gold cups under its blankets.",
+   "concept": "A wolfkin man in white furs on a long wooden sledge, looking around nervously and hiding stolen gold cups under his blankets.",
    "kind": "person",
    "skills": [
     [
@@ -328,18 +328,18 @@
    "classic": "campfire"
   },
   {
-   "name": "Crate of boot spikes",
-   "concept": "An open crate full of iron spikes on leather straps, made for walking on ice.",
+   "name": "Cannon at the guardhouse",
+   "concept": "A big loaded cannon, pointing straight at a small red guardhouse with a golden roof and a dragon on it.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "sharpens the spikes and gives everyone a pair, for the guards have none",
+     "cleans its rusty lock, lights the fuse and blows the guardhouse down",
      "Work"
     ],
     [
      "Crafting",
-     "fits a pair to everyone's boots, so that nobody slips in the fight",
+     "wedges its loose wheels, lights the fuse and blows the guardhouse down",
      "Work"
     ]
    ],
@@ -348,23 +348,23 @@
    ],
    "rooms": [
     "First guardhouse",
-    "Lamp-lit stair tunnel"
+    "Banner landing"
    ],
-   "after": "The crate is empty, except for a few leather straps."
+   "after": "The cannon smokes, and the guardhouse is only a heap of red boards."
   },
   {
-   "name": "Leaning beer barrels",
-   "concept": "A pyramid of big beer barrels, held back by one cracked wedge and about to roll.",
+   "name": "Rolling beer barrels",
+   "concept": "Big beer barrels rolling down one after another from a broken stack and crashing right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "lifts the barrels down and stands them up one by one",
+     "catches the barrels and stands them up one by one",
      "Work"
     ],
     [
      "Survival",
-     "holds the stack with a rope and lets the barrels down slowly",
+     "stops them with a rope and stands them up one by one",
      "Work"
     ]
    ],
@@ -405,7 +405,7 @@
   },
   {
    "name": "Porter with a ladder",
-   "concept": "A strong dragonkin woman with a very long ladder on her shoulder, who turns round at every sound and sweeps everybody off their feet.",
+   "concept": "A strong dragonkin woman turning round and round with a very long ladder on her shoulder, sweeping it right across the path.",
    "kind": "person",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Guard at red door",
-   "concept": "A dragonkin man in gilded armour in front of a closed red door in its stone frame, holding out his hand for a pass.",
+   "concept": "A dragonkin guard in gilded armour before a closed red door in its stone frame right across the way, holding out his hand.",
    "kind": "person",
    "skills": [
     [

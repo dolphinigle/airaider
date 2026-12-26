@@ -75,7 +75,7 @@ curios:
   rooms: [Cardboard village, Crumpled paper cave, Pop-up forest]
   after: He sits at his bare wheel with folded arms and a red, furious face, and the gold is gone.
 - name: Paper castle with tabs
-  concept: A waist-high paper castle with many little paper tabs to pull, a small iron box behind its closed paper gate.
+  concept: A waist-high paper castle with many little paper tabs to pull, a small iron treasure box shining behind the paper bars of its gate.
   kind: thing
   skills:
   - [Crafting, works out which paper tab opens the gate, Work]
@@ -103,14 +103,14 @@ curios:
   after: She stands rolled up in a big sheet of paper tied with ribbon, only her furious face and her roped hands looking out.
   classic: wicked queen
 - name: Rainbow pencil
-  concept: A giant pencil, twice as high as a person, standing in a wooden block, its point shining in all colours at once.
+  concept: A giant pencil, twice as high as a person, standing in a wooden block, its point one huge jewel that glitters in all colours.
   kind: thing
   skills:
-  - [Crafting, saws off the shining point, Work]
-  - [Melee, chops off the shining point with one blow, Attack]
+  - [Crafting, saws off the glittering point, Work]
+  - [Melee, chops off the glittering point with one blow, Attack]
   holds: [material]
   rooms: [Torn page edge, Half-drawn town, Inside a painting]
-  after: The giant pencil has a flat top, and its shining point is gone.
+  after: The giant pencil has a flat top, and its glittering point is gone.
 - name: Giant turnip
   concept: A turnip as big as a cart stuck in a mound of earth, only its purple top and its leaves looking out.
   kind: thing
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Cottage of seven beds, Cardboard village]
   after: All seven bowls are empty and stacked in a tower, with the spoons beside them.
-- name: Picture of the guards
-  concept: A painting on an easel that shows the King's knights with raised swords, its paint still wet.
-  kind: thing
+- name: Half-drawn knight
+  concept: A giant ink-drawn knight of the King, only half finished, without legs or sword arm, a big eraser and a wet sponge lying before him.
+  kind: person
   skills:
-  - [Artistry, "paints flowers over the swords, and the real knights hold flowers too", Work]
-  - [Magic, "turns the painted swords into flowers, and the real ones with them", Attack]
+  - [Artistry, rubs him out with the big eraser, Work]
+  - [Magic, washes his ink away with a spell of rain, Attack]
   holds: [next fight easier]
   rooms: [Half-drawn town, Cottage of seven beds]
-  after: The knights in the painting hold up big bunches of flowers instead of swords.
+  after: Only a smudge of grey ink and his empty helmet are left beside the eraser and the sponge.
 - name: Burning paper tree
-  concept: A big paper tree with flames eating along its branches and burning scraps flying off on all sides.
+  concept: A big paper tree in flames, bending over the path, its burning branches and scraps raining down right across the way.
   kind: thing
   skills:
   - [Survival, beats the flames out with a wet blanket, Work]
@@ -166,15 +166,15 @@ curios:
   rooms: [Ink river, Open first page, Torn page edge]
   after: He sits on his box and beams, a shiny medal on his nightshirt and the toy trumpet in his lap.
   classic: mad king
-- name: Poisoned apple
-  concept: A huge, shiny red apple on a little table, smelling so good that nobody can resist it, one half glistening with green poison.
+- name: Biting poisoned apple
+  concept: A huge, shiny red apple on a little table, dripping green poison, its mouth full of sharp teeth snapping at whoever walks by.
   kind: thing
   skills:
-  - [Doctor, knows the poison and cuts the bad half away, Work]
-  - [Alchemy, finds the poison with one drop of medicine and cuts it away, Work]
+  - [Doctor, knows the poison and cuts the bad half away with the teeth, Work]
+  - [Alchemy, splashes a cure into its mouth and cuts the bad half away, Work]
   holds: ["danger: one injury"]
   rooms: [Cottage of seven beds, Cardboard village]
-  after: Only the good red half of the apple is left on the table.
+  after: Only a good red half without teeth or poison is left on the table.
   classic: poisoned apple
 - name: Locked giant book
   concept: A closed book, twice as high as a person, standing upright across the way, with an iron clasp and a keyhole.

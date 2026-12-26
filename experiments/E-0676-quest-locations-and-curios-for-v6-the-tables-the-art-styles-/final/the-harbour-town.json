@@ -205,7 +205,7 @@
   },
   {
    "name": "Smuggler in a wide skirt",
-   "concept": "An elegant elf woman lifting the edge of her enormous round skirt, with bottles, hams and clocks hanging under it.",
+   "concept": "A sly elf woman in an enormous round skirt, looking over her shoulder and stuffing stolen clocks, hams and silver spoons under its hoops.",
    "kind": "person",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "The barrel is empty, and the big spoon has been licked clean."
   },
   {
-   "name": "Town drain wheel",
-   "concept": "A fat iron pipe with a big rusty wheel on it, which drains the flooded streets when it is opened.",
+   "name": "Net full of mermen",
+   "concept": "A big fishing net hanging from a small harbour crane, three armed merman guards wriggling in it and about to cut themselves free.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "knocks the rust off and turns it, so that the merfolk must fight on dry land",
+     "Tailoring",
+     "sews the net shut with thick cord",
      "Work"
     ],
     [
-     "Lore",
-     "knows from the town plans which way it turns, and dries out the merfolk",
+     "Survival",
+     "ties the net shut with sailor's knots",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Plank street",
     "Street turned canal"
    ],
-   "after": "The wheel is turned, and a thick stream of dirty water pours out of the end of the pipe."
+   "after": "The net is tied up tightly with thick rope, their weapons lie on the ground, and three sulking faces look out."
   },
   {
    "name": "Tipping shelf",
-   "concept": "A tall shelf crammed with iron anchors, chains and heavy lamps, leaning forward and about to fall on everyone.",
+   "concept": "A tall shelf behind the path, crammed with iron anchors, chains and heavy lamps that come crashing down on everyone who passes.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Spy with a false moustache",
-   "concept": "A merwoman in a long coat, a hat and a false moustache, watching the squad through two holes in a newspaper.",
+   "concept": "A merwoman in a long coat, a hat and a false moustache, holding a burning match to the fuse of a big red signal rocket.",
    "kind": "person",
    "skills": [
     [
@@ -403,11 +403,11 @@
     "Tattooist's shop",
     "Row of houseboats"
    ],
-   "after": "She looks at the sky and whistles, the newspaper folded under her arm and her moustache hanging down on one side."
+   "after": "She looks at the sky and whistles, the burnt-out match in her hand, the rocket under her arm and her moustache hanging down on one side."
   },
   {
    "name": "Guard shark on a chain",
-   "concept": "A small grey shark on four short legs, with a spiked collar, chained to a post and snapping like a watchdog.",
+   "concept": "A grey shark on four short legs, leaping out on its chain right across the way and snapping at every leg that passes.",
    "kind": "animal",
    "skills": [
     [

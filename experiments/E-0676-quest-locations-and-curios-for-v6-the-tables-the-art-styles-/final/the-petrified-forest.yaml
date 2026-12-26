@@ -93,7 +93,7 @@ curios:
   after: She stands there alive and laughing in a cloud of grey dust, her shield on her back.
   classic: person turned to stone
 - name: Blindfolded warden
-  concept: An elf woman in leaf-green leather on guard beside a stone block, her own eyes covered with a cloth against the basilisk.
+  concept: An elf woman in leaf-green leather, standing guard with a spear beside a stone block, her own eyes covered with a cloth.
   kind: person
   skills:
   - [Roguery, creeps up without a sound and snaps the irons shut, Walk]
@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Striped hills, Rainbow logs]
   after: The stone is empty, with a heap of broken eggshells beside it.
-- name: "Wardens' water barrel"
-  concept: "The wardens' only water barrel, standing on a wooden trestle in the desert, with a row of cups beside it."
-  kind: thing
+- name: Warden in a hammock
+  concept: An elf warden, red as a lobster from the sun, snoring in a hammock between two poles, his bow and arrows dropped on the ground.
+  kind: person
   skills:
-  - [Survival, "pulls out the plug, so that the wardens have to fight thirsty", Work]
-  - [Ranged, "shoots a hole in it, so that the wardens have to fight thirsty", Attack]
+  - [Survival, "ties the hammock shut with a hunter's knot and takes the bow", Work]
+  - [Doctor, "drips a sleeping potion into his open mouth, ties him in and takes the bow", Work]
   holds: [next fight easier]
   rooms: [Green awning camp, Stone log gully]
-  after: The barrel is empty, with one last drop at its bottom and the earth below it dark and wet.
+  after: The hammock is tied shut around him like a sausage, only his red, snoring nose looks out, and his bow and arrows are gone.
 - name: Coughing stone tree
-  concept: An old stone tree with a face, coughing out clouds of sharp stone dust.
+  concept: An old stone tree with a face, coughing thick clouds of sharp stone splinters right across the way.
   kind: person
   skills:
   - [Doctor, gives it a bucket of cough syrup, Work]
   - [Nature, "gives it water, the first in ten thousand years", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Drifts of stone leaves, Rainbow logs, Crystal-lined log]
-  after: The stone tree smiles with closed eyes, and no dust comes out of its mouth.
+  after: The stone tree smiles with closed eyes, and nothing comes out of its mouth.
 - name: Warden with ringing stones
   concept: An elf man in leaf-green leather behind a frame of hanging stone bars, two hammers raised to ring the alarm.
   kind: person
@@ -166,7 +166,7 @@ curios:
   rooms: [Green awning camp, Striped hills]
   after: He stands behind the stones with empty hands, and both hammers lie on the ground.
 - name: Green basilisk
-  concept: "A big green lizard with a red rooster's comb, its yellow eyes wide open and glowing to turn somebody to stone."
+  concept: A big green lizard with a red rooster's comb, a yellow beam shooting from its eyes across the path and turning everything to stone.
   kind: animal
   skills:
   - [Animal Handling, walks up to it backwards and ties a cloth over its eyes, Work]

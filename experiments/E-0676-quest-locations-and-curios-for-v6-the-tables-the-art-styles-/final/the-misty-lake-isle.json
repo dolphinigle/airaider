@@ -330,18 +330,18 @@
    "classic": "armchair by a stove"
   },
   {
-   "name": "Rack of broken oars",
-   "concept": "A wooden rack full of old oars, all of them broken, with long sharp splinters at their ends.",
-   "kind": "thing",
+   "name": "Vampire in a boat",
+   "concept": "A vampire guard fast asleep in a black boat shaped like a coffin, which stands on a steep slipway, held by one thin rope.",
+   "kind": "person",
    "skills": [
     [
      "Crafting",
-     "cuts them into long pointed stakes for everyone, which vampires fear",
+     "oils the slipway and unties the rope, and he sails away asleep",
      "Work"
     ],
     [
      "Smithing",
-     "puts iron bands around them and grinds them into long stakes against vampires",
+     "cuts the ring that holds the rope, and he sails away asleep",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Boathouse",
     "Pale manor front"
    ],
-   "after": "The rack is empty."
+   "after": "The slipway is empty, with only the loose rope hanging down from its post."
   },
   {
    "name": "Swarm of bats",
-   "concept": "A dead tree full of black bats, with more of them fluttering around its top.",
+   "concept": "A swarm of black bats pouring out of a hollow dead tree right across the path, biting and scratching.",
    "kind": "animal",
    "skills": [
     [
@@ -383,7 +383,7 @@
   },
   {
    "name": "Wailing ghost",
-   "concept": "The pale ghost of a woman in a dripping wet gown, wailing so loudly that every vampire will hear it.",
+   "concept": "The pale ghost of a woman in a dripping wet gown, wailing loudly and ringing the big ferry bell with both hands.",
    "kind": "person",
    "skills": [
     [
@@ -405,11 +405,11 @@
     "Pale manor front",
     "Night flower house"
    ],
-   "after": "She stands there quietly with a small smile, drying her eyes with a handkerchief."
+   "after": "The bell hangs still, and she stands beside it with a small smile, drying her eyes with a handkerchief."
   },
   {
    "name": "Grabbing willow",
-   "concept": "A crooked willow with a face in its bark, stretching its long branches out like arms.",
+   "concept": "A crooked willow with an angry face in its bark, whipping its long branches like arms right across the path.",
    "kind": "thing",
    "skills": [
     [

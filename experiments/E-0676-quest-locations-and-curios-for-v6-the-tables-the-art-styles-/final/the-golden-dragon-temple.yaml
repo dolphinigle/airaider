@@ -119,8 +119,8 @@ curios:
   holds: [goods]
   rooms: ["Pilgrims' stairs", Hall of small dragons]
   after: The low red table is empty except for some orange peel.
-- name: Fire-breathing mask
-  concept: A golden dragon mask on a wooden stand, blowing small flames out of its nose.
+- name: Golden dragon mask
+  concept: A golden dragon mask with ruby eyes and pearls for teeth on a wooden stand, two thin threads of smoke rising from its nose.
   kind: thing
   skills:
   - [Spirit, lets the fire spirit in the mask go free, Attack]
@@ -138,16 +138,16 @@ curios:
   rooms: [Dragon kite terrace, Monks' sleeping hall]
   after: The stove is cold, the teapot has its lid off, and all the small cups are empty.
 - name: Golden prayer wheel
-  concept: A golden prayer wheel as tall as a person, standing still in a red wooden frame.
+  concept: A golden prayer wheel as tall as a person in a red wooden frame, holy light streaming from it over the swords laid before it.
   kind: thing
   skills:
-  - [Spirit, "turns it with a prayer that blesses everyone's weapons", Work]
-  - [Athletics, "turns it a hundred times, until its blessing wakes", Work]
+  - [Spirit, turns it with a prayer that blesses all the weapons of the squad, Work]
+  - [Athletics, "turns it a hundred times, until all the weapons of the squad shine", Work]
   holds: [next fight easier]
   rooms: [Great gong pavilion, Stone lantern garden]
-  after: The wheel is turning by itself and shines with a warm golden light.
+  after: The wheel stands still and dark, and the shining swords before it are gone.
 - name: Flame-spitting dragon
-  concept: A bronze dragon statue on a stone base, spitting a long flame out of its open mouth.
+  concept: A bronze dragon statue on a stone base beside the way, spitting a long flame out of its open mouth right across it.
   kind: thing
   skills:
   - [Lore, "knows which tooth to press, and its jaws close", Work]
@@ -157,16 +157,16 @@ curios:
   after: The bronze jaws are shut tight, with a little thin smoke coming out of the nose.
   classic: flame-spitting statue
 - name: Temple drummer
-  concept: A muscular dragonkin man beating a drum as tall as himself, to wake the dragon.
+  concept: A muscular dragonkin man beating a drum as tall as himself, a big red dragon beside him just opening one sleepy eye.
   kind: person
   skills:
   - [Artistry, "drums along, slower and slower, until he stops too", Work]
   - [Negotiation, praises his drumming so much that he takes a break, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Great gong pavilion, Red dragon gate]
-  after: He leans on the silent drum with a smile and wipes his forehead, his sticks lying on the ground.
-- name: Tile-breaking monk
-  concept: A dragonkin woman in a red monk's robe behind a tall stack of stone tiles, her hand raised, challenging every visitor to a fight.
+  after: He leans on the silent drum with a smile, his sticks on the ground, and the dragon is fast asleep again.
+- name: Tile-throwing monk
+  concept: A dragonkin woman in a red monk's robe beside a tall stack of stone tiles, hurling them at everybody who passes.
   kind: person
   skills:
   - [Athletics, "breaks the whole stack with one blow, and she gives up the fight", Work]

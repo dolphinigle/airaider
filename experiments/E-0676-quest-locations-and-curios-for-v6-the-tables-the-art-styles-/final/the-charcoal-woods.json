@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Sleepless charcoal burner",
-   "concept": "A sooty, strong orc woman nodding off on a stool with only one leg, which tips over whenever she falls asleep.",
+   "concept": "A sooty, strong orc woman with dark rings under her eyes, swaying on a one-legged stool and reaching out to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -154,7 +154,7 @@
   },
   {
    "name": "Charcoal weigher",
-   "concept": "A strict dragonkin woman in a gilded coat, sitting in a wheelbarrow of charcoal and weighing each piece on tiny golden scales.",
+   "concept": "A sly dragonkin woman in a gilded coat in a wheelbarrow of charcoal, secretly pressing down her tiny golden scales with one thumb.",
    "kind": "person",
    "skills": [
     [
@@ -164,7 +164,7 @@
     ],
     [
      "Lore",
-     "finds a mistake in her sums, and she is so shocked that she holds out her hands",
+     "proves that her scales are false, and she is so shocked that she holds out her hands",
      "Talk"
     ]
    ],
@@ -330,18 +330,18 @@
    "after": "The tub is scraped clean, and the linen strips are gone."
   },
   {
-   "name": "Barrel of soot",
-   "concept": "An open barrel full of fine black soot, with a big soft brush standing in it.",
-   "kind": "thing",
+   "name": "Guard stuck by horns",
+   "concept": "A dragonkin guard in heavy gilded armour, his horns stuck fast in a pine trunk, pulling in vain, his halberd on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Artistry",
-     "paints everyone's face and armour black, so that they can hardly be seen in the smoke",
+     "paints his eyelids shut with resin, ropes his hands and takes the halberd",
      "Work"
     ],
     [
      "Survival",
-     "rubs everyone with soot, so that no guard can see or smell them",
+     "throws a rope around him and the trunk and takes the halberd",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Charcoal burners' huts",
     "Fire lane"
    ],
-   "after": "The barrel is empty, and the brush lies on the ground in a black smudge."
+   "after": "He is still stuck, now with his hands roped around the trunk, and the halberd is gone."
   },
   {
    "name": "Bursting charcoal mound",
-   "concept": "A small charcoal mound, a little higher than a person, swelling up with red cracks and sparks all over its turf.",
+   "concept": "A small charcoal mound, a little higher than a person, burst open and hurling glowing coals out of its side right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Boar with glowing bristles",
-   "concept": "A big black boar with bristles that glow like hot wire, scraping the ground with one foot.",
+   "concept": "A big black boar with bristles like glowing wire, standing on the path and charging at everyone who comes along.",
    "kind": "animal",
    "skills": [
     [

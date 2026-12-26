@@ -103,7 +103,7 @@ curios:
   after: She stands behind the locked bars with her hands in irons and a sour face, the broom beside her.
   classic: cage
 - name: Bundle of flying brooms
-  concept: A bundle of witches' brooms floating in the air, held down by a chain on a heavy iron weight.
+  concept: A bundle of witches' brooms floating on a chain above an iron weight, their magic wood glowing violet and full of golden sparks.
   kind: thing
   skills:
   - [Nature, "knows which of the brooms are of true flying wood, and takes them down", Work]
@@ -121,7 +121,7 @@ curios:
   rooms: [Practice yard, Prison wagon shed]
   after: The crate is empty except for straw and one cracked ball.
 - name: Magic lamp in chains
-  concept: A little golden oil lamp on an iron stand, wrapped in far too many chains, with blue smoke curling from its spout.
+  concept: A golden magic lamp set with big rubies, wrapped in chains on an iron stand, blue smoke curling from its spout.
   kind: thing
   skills:
   - [Alchemy, eats through the chains with acid, Work]
@@ -130,33 +130,33 @@ curios:
   rooms: [Silver melting room, Witch map room]
   after: The chains lie open on the iron stand, and the lamp is gone.
 - name: Chained unicorn
-  concept: A white unicorn with a golden mane, chained to an iron post and hanging its head.
+  concept: A gentle white unicorn on a chain, warm golden light streaming from its horn onto a bed of soft straw and blankets before it.
   kind: animal
   skills:
   - [Animal Handling, "calms it and takes off the chain, and it heals everyone with its horn", Work]
   - [Smithing, "cuts the chain, and it heals everyone with its horn", Work]
   holds: [heals the squad]
   rooms: [Cage hall, Prison wagon shed]
-  after: It stands beside the post without a chain, its head high and its horn shining.
-- name: Rack of silver weapons
-  concept: A rack of shining silver swords, axes and spears, freshly made and still without grips.
+  after: It stands without a chain, its head high and its horn shining, the blankets before it rumpled.
+- name: Melting silver weapons
+  concept: A big melting pot over a roaring fire, the witch hunters' silver swords and axes sticking out of it, already soft and dripping.
   kind: thing
   skills:
-  - [Melee, picks the best blade for everyone and shows how to swing it, Work]
-  - [Crafting, winds leather around the grips and gives everyone a weapon, Work]
+  - [Smithing, pumps the bellows until every blade has melted, Work]
+  - [Crafting, piles up the coals until every blade has melted, Work]
   holds: [next fight easier]
   rooms: [Silver melting room, Practice yard, Trap store]
-  after: The rack is empty.
+  after: The fire is out, and the pot holds only one smooth, shiny lump of silver.
   classic: silver weapons
 - name: Dancing fiddle
-  concept: A red fiddle playing by itself on an iron stand, a ring of worn-out shoes around it, for everyone must dance to it.
+  concept: A red fiddle playing wildly by itself on an iron stand, a crowd of empty iron boots dancing and kicking right across the path.
   kind: thing
   skills:
   - [Artistry, "sings faster and faster, and it plays along until its strings break", Work]
   - [Ranged, shoots through its strings with one arrow, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Witch map room, Great chimney]
-  after: The fiddle hangs silent on its stand, with all its strings broken.
+  after: The fiddle hangs silent on its stand with all its strings broken, and the empty boots lie around it.
 - name: Messenger pigeons
   concept: A little pigeon house on a post with six white pigeons, ready to fly off with red letters on their legs.
   kind: animal
@@ -167,14 +167,14 @@ curios:
   rooms: [Cross-shaped roof, Dark brick front]
   after: The pigeons sit in a row and coo, without any letters on their legs.
 - name: Huge guard dog
-  concept: A guard dog as big as a pony, with a spiked iron collar and bared teeth, straining at its short chain on a post.
+  concept: A guard dog as big as a pony in a spiked iron collar, a torn boot in its teeth, slashing its claws across the path.
   kind: animal
   skills:
   - [Intimidation, growls back deeper and louder until it lies down, Angry]
   - [Alchemy, gives it a sausage with sleeping powder, Work]
   holds: ["danger: one injury"]
   rooms: [Dark brick front, Trap store]
-  after: It lies at the post with its chin on its paws and its eyes closed.
+  after: It lies on the ground with its chin on its paws and its eyes closed, the torn boot beside it.
   classic: guard dog
 - name: Gate with a giant cross
   concept: A black double gate between two brick posts, held shut by a huge iron bar in the shape of a cross.

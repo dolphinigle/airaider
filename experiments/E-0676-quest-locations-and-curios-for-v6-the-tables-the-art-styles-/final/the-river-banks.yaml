@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Fishermen's huts", Gnawed trees]
   after: The heap of shavings is pressed flat, and the blanket lies rumpled on it.
-- name: Gnawed stakes
-  concept: A knee-high heap of long thin tree trunks, gnawed to sharp points by the beavers.
-  kind: thing
+- name: Crocodile with jammed jaws
+  concept: A giant crocodile with a gnawed log jammed upright in its wide-open jaws, unable to bite and rolling its eyes.
+  kind: animal
   skills:
-  - [Melee, gives everyone one and shows how to hold back a charging beast with it, Work]
-  - [Ranged, shows everyone how to throw them like spears, Work]
+  - [Melee, knocks the log out and ties the jaws shut as they snap together, Attack]
+  - [Ranged, shoots the log out and throws a rope around the closed jaws, Attack]
   holds: [next fight easier]
-  rooms: ["Fishermen's huts", River ford, Clay bank]
-  after: Only a pile of wood chips is left.
+  rooms: [Fish bone beach, River ford, Clay bank]
+  after: It lies there sulking, its jaws tied shut with a thick rope and the log beside it.
 - name: Stone-throwing otters
-  concept: Five brown otters on a heap of river pebbles, laughing and throwing stones at everybody who comes near.
+  concept: Five brown otters on a heap of river pebbles, laughing and hurling a hail of stones right across the path.
   kind: animal
   skills:
   - [Animal Handling, throws them fish after fish until their paws are full, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: ["Beavers' lodge", Gnawed trees, Beaver dam]
   after: It gnaws quietly on a thick willow branch, its tail flat on the ground.
 - name: Giant frog
-  concept: A green frog as big as a cart, its long red tongue hanging far out, ready to snap.
+  concept: A green frog as big as a cart on the path, whipping its long red tongue at everyone who passes.
   kind: animal
   skills:
   - [Athletics, catches its tongue and ties a knot in it, Work]

@@ -178,7 +178,7 @@
   },
   {
    "name": "Exiled elf lady",
-   "concept": "An elf lady in a torn court dress, sitting by a small fire and roasting a mushroom on the end of her silver sceptre.",
+   "concept": "An elf lady in a torn court dress by a small fire, roasting a mushroom on her silver sceptre and waving to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -253,8 +253,8 @@
    "after": "Only a short cut stem sticks out of the log."
   },
   {
-   "name": "Case of leaf books",
-   "concept": "A tall open bookcase full of elven books, their pages made of pressed leaves.",
+   "name": "Case of golden books",
+   "concept": "A tall open bookcase full of precious elven books with golden covers and silver clasps.",
    "kind": "thing",
    "skills": [
     [
@@ -275,7 +275,7 @@
     "Year-ring library",
     "Wall of round beds"
    ],
-   "after": "The bookcase is empty except for a few loose leaves.",
+   "after": "The bookcase is empty except for one loose golden cover.",
    "classic": "books"
   },
   {
@@ -329,18 +329,18 @@
    "after": "The hands of the wooden lady are scraped clean of honey, and a few bees sit quietly on her shoulders."
   },
   {
-   "name": "Barrel of woodworms",
-   "concept": "A barrel full of fat white woodworms, which have already gnawed half of its lid away.",
+   "name": "Woodworms at the bows",
+   "concept": "A rack of the elf wardens' wooden bows, fat white woodworms crawling out of a barrel beside it and gnawing the first bow to crumbs.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "shakes them into the wardens' quivers, so that their bows and arrows crumble",
+     "shakes the whole barrel of worms over the bows",
      "Work"
     ],
     [
      "Alchemy",
-     "makes them ravenous with a syrup and sends them to the wardens' bows",
+     "brushes the bows with a syrup that makes the worms ravenous",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Woodworm tunnel",
     "Rotting trunk end"
    ],
-   "after": "The barrel is empty, its edge gnawed to splinters."
+   "after": "Nothing but crumbs and loose bow strings are left of the bows, and the worms lie there fat and round."
   },
   {
    "name": "Drawers full of centipedes",
-   "concept": "A rotten chest of drawers with long red centipedes hanging out of every drawer.",
+   "concept": "A rotten chest of drawers, long red centipedes pouring out of every drawer right across the way, biting at every boot.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Giant stag beetle",
-   "concept": "A black stag beetle as big as a bull, its great jaws standing open like a pair of antlers.",
+   "concept": "A black stag beetle as big as a bull on the path, snapping its great antler jaws shut on whoever walks by.",
    "kind": "animal",
    "skills": [
     [

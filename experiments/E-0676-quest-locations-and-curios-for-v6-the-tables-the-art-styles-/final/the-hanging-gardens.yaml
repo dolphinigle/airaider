@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Bored rich man
-  concept: A bored man in silk on a marble couch, holding out a fat purse to anyone who can make him laugh.
+  concept: A yawning man in silk on a marble couch, holding out a fat open purse, so full that gold coins are falling out of it.
   kind: person
   skills:
   - [Artistry, plays a drunken angel who cannot find his halo, Work]
@@ -83,15 +83,15 @@ curios:
   holds: [loot box]
   rooms: [Garden waterfall, Blue pool courtyard]
   after: The jet rises from the basin with nothing on top of it.
-- name: Cheeky gardener
-  concept: An elf woman with big garden shears, beside a bush that she has cut into a fat angel with donkey's ears.
+- name: Gardener in chains
+  concept: An elf woman with garden shears, chained to a bush cut into a fat angel with donkey's ears, waving to the squad for help.
   kind: person
   skills:
-  - [Artistry, "praises her as a true artist, the first one ever to do so", Talk]
-  - [Negotiation, offers her good pay in a company where jokes are allowed, Talk]
+  - [Smithing, breaks her chain open with pincers, Work]
+  - [Negotiation, "offers her good pay in a company where jokes are allowed, and she cuts herself free", Talk]
   holds: [recruit]
   rooms: [Street of flower pots, Flower-hung gate]
-  after: She stands beside the bush with a wide grin, the shears over her shoulder and a bag on her back.
+  after: She stands beside the bush with a wide grin, the shears over her shoulder and the broken chain at her feet.
 - name: Tell-tale lady
   concept: A rich lady in white silk on a stone bench with a back, writing her neighbours' sins into a little book for the angels.
   kind: person
@@ -120,14 +120,14 @@ curios:
   rooms: [Flower pot workshop, Cellar under the roots]
   after: The six little trees stand on the cart without a single lemon.
 - name: Snake with golden apple
-  concept: A fat green snake coiled around a small apple tree, guarding its one golden apple.
+  concept: A little apple tree with one big, shining golden apple on it, and a fat green snake asleep around its trunk.
   kind: animal
   skills:
   - [Animal Handling, "lifts the snake off gently, picks the apple and puts it back", Work]
-  - [Roguery, creeps up from behind and picks the apple while it yawns, Walk]
+  - [Roguery, creeps up and picks the apple without waking the snake, Walk]
   holds: [valuable item]
   rooms: [Garden waterfall, High garden balcony]
-  after: The snake stares in surprise at the bare twig where the golden apple was.
+  after: The snake has woken up and stares in surprise at the bare twig where the golden apple was.
   classic: golden apple
 - name: Fruit bowl of the gods
   concept: A golden bowl on lion's feet, as big as a bathtub, piled high with peaches, grapes, figs and melons.
@@ -139,17 +139,17 @@ curios:
   rooms: [Flower market, High garden balcony]
   after: Only stones, skins and bare stalks are left in the golden bowl.
   classic: fruit bowl of the gods
-- name: Stand of bird nets
-  concept: A wooden stand hung with big fine nets, made to keep the birds off the cherries.
+- name: Angel in a cherry net
+  concept: An angel guard caught head over heels in a big bird net between two cherry trees, shaking his fist, his sword on the ground.
   kind: thing
   skills:
-  - [Tailoring, "knots them into nets strong enough for angels' wings", Work]
-  - [Survival, shows everyone how to throw them over a pair of wings, Work]
+  - [Tailoring, sews the net shut all around him, Work]
+  - [Survival, pulls the net tight with a good hunting knot, Work]
   holds: [next fight easier]
   rooms: ["Beekeeper's garden", Flower-hung gate]
-  after: The wooden stand is empty, without a single net.
+  after: The angel hangs in the net between the trees, tied up as tight as a sausage, with only his angry face showing.
 - name: Seed-spitting sunflower
-  concept: A sunflower twice as high as a person in a big clay pot, spitting hard seeds in every direction.
+  concept: A sunflower twice as high as a person in a big clay pot, spitting a hail of hard seeds right across the path.
   kind: thing
   skills:
   - [Melee, holds up a shield until it has spat its last seed, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Flower-hung gate, Flower market]
   after: It lies on its cushion and chews happily on a rag doll.
 - name: Angry angel gardener
-  concept: An angel in a straw hat, shaking his rake in fury at the footprints in the little flower bed before him.
+  concept: An angry angel in a straw hat, sweeping his rake wildly from side to side across the whole path, a trampled flower bed behind him.
   kind: person
   skills:
   - [Nature, plants fresh flowers in every footprint, Work]

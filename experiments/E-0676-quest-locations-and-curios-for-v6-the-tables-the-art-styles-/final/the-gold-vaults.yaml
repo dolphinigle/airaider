@@ -66,7 +66,7 @@ rooms:
   classic: bank vault
 curios:
 - name: Pawned knight
-  concept: A human lady knight in full armour, sitting bored on a low stone shelf with a paper label tied to her wrist.
+  concept: A lady knight in full armour, sitting on a low shelf with a price label on her wrist, reaching out to the squad for help.
   kind: person
   skills:
   - [Negotiation, pays back the few coins that her lord borrowed for her, Talk]
@@ -112,7 +112,7 @@ curios:
   rooms: [Pawn store, "Vault guards' armoury", Unfinished vault]
   after: The strongbox is bare and rusty, with a few golden crumbs of moss in its corners.
 - name: Shelf of pawned violins
-  concept: A wide shelf on wooden feet, full of pawned violins, lutes and flutes with paper labels, some without strings.
+  concept: A wide shelf full of fine polished violins, lutes and flutes, each with a price label.
   kind: thing
   skills:
   - [Artistry, plays a few notes on each and takes the ones that sound well, Work]
@@ -139,16 +139,16 @@ curios:
   rooms: ["Vault guards' armoury", Waiting hall]
   after: The stove is out, and the coins in the tub are cold, with a deep hollow where somebody has lain.
 - name: Unpaid vault guard
-  concept: A dragonkin man in gilded armour, sitting on a pile of old contracts and counting on his fingers when he was last paid.
+  concept: A sulking vault guard in gilded armour, turning his empty purse inside out, his halberd already thrown on the ground.
   kind: person
   skills:
-  - [Leadership, talks him and his friends into laying down their weapons until they are paid, Talk]
+  - [Leadership, talks him and his friends into not fighting until they are paid, Talk]
   - [Negotiation, shows him that without pay his contract does not make him fight, Talk]
   holds: [next fight easier]
   rooms: [Contract archive, Unfinished vault]
-  after: He sits there with folded arms and a stubborn face, his helmet and halberd laid down in front of him.
+  after: He sits there in his shirt with folded arms and a stubborn face, his armour in a heap beside him.
 - name: Chest with green gas
-  concept: A closed treasure chest, hissing, with thick green gas creeping out of its big keyhole.
+  concept: A closed treasure chest, thick green gas shooting out of its big keyhole right across the path.
   kind: thing
   skills:
   - [Alchemy, clears the gas with a white powder and seals the keyhole with clay, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Waiting hall, Contract archive]
   after: She stamps a paper with a deeply satisfied smile, the bell pushed aside.
 - name: Clockwork guard dragon
-  concept: A golden clockwork dragon as big as a horse, with snapping steel jaws and a turning key in its back.
+  concept: A golden clockwork dragon as big as a horse, a key turning in its back, snapping with steel jaws at everyone who walks by.
   kind: thing
   skills:
   - [Smithing, jams its gears with a chisel and pulls the key out, Work]
@@ -175,7 +175,7 @@ curios:
   rooms: [Vault with a moat, Bronze cave gate]
   after: The dragon stands still with its jaws shut and its head hanging, and the key lies on the ground.
 - name: Grumpy giant padlock
-  concept: A round bronze vault door, held shut by a golden padlock as big as a person, with a grumpy living face around its keyhole mouth.
+  concept: A round bronze vault door right across the way, held shut by a person-sized golden padlock with a grumpy face around its keyhole.
   kind: person
   skills:
   - [Roguery, tickles its keyhole with a feather until it bursts out laughing, Work]

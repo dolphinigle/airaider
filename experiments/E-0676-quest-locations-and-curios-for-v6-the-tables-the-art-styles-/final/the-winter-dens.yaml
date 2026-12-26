@@ -93,14 +93,14 @@ curios:
   after: She stands in the open door of the cage with a wide smile, the lute on her back.
   classic: cage
 - name: Sausage thief
-  concept: A big orc man in a stolen fur coat, sitting on a stool with the tribe's whole winter supply of sausages in his lap, chewing.
+  concept: A big orc burglar in a black mask and a stolen fur coat, stuffing long strings of sausages into his sack and into his mouth.
   kind: person
   skills:
   - [Intimidation, "roars at him, and he puts up his greasy hands", Angry]
   - [Cooking, holds out a pot of mustard and ties his hands when he reaches for it, Work]
   holds: [captive]
   rooms: [Winter store cave, Winter coat cave]
-  after: He sits there with roped hands, the long string of sausages wound around him up to his sour face.
+  after: He sits there with roped hands, the long string of sausages wound around him up to his sour face, the sack empty beside him.
 - name: Snow bear pelt
   concept: The huge white pelt of a snow bear over a wooden rack, so cold that snow keeps falling out of its fur.
   kind: thing
@@ -139,17 +139,17 @@ curios:
   rooms: [Village of round doors, "Storytellers' cave"]
   after: The blankets are rumpled, and the pillows are flat.
   classic: soft bed
-- name: Warriors' belts
-  concept: A wooden stand hung with the warriors' wide leather belts, which have to hold up their heavy winter trousers.
-  kind: thing
+- name: Four snoring warriors
+  concept: Four huge wolfkin warriors snoring side by side under one long blanket, their axes leaning in a row at their feet.
+  kind: person
   skills:
-  - [Tailoring, cuts the stitches of every buckle, Work]
-  - [Roguery, takes off every buckle without one clink, Work]
+  - [Tailoring, sews the blanket shut around all four of them, Work]
+  - [Roguery, "pins the blanket shut around all four and takes the axes, without one sound", Walk]
   holds: [next fight easier]
   rooms: [Warm stove cave, "Weavers' cave"]
-  after: All the belts hang there without a single buckle.
+  after: The four snore on, wrapped up to their chins in the blanket like one big sausage, and their axes are gone.
 - name: Smoking clay oven
-  concept: A round clay oven full of cracks, with thick black smoke pouring out of every one.
+  concept: A round clay oven full of cracks, black smoke and red-hot coals shooting out of every one, right across the way.
   kind: thing
   skills:
   - [Crafting, closes the cracks with fresh clay, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Warm stove cave, Wall of winters]
   after: She stands there asleep and smiling, her arms around a big pillow.
 - name: Woken warrior
-  concept: A huge wolfkin woman with tangled hair, sitting up in her blanket and growling with raised fists, for somebody has woken her.
+  concept: A huge wolfkin woman with tangled hair, sitting up in her blanket on the path, furious, and swinging her fists at everybody who goes by.
   kind: person
   skills:
   - [Artistry, sings her a soft lullaby, Work]

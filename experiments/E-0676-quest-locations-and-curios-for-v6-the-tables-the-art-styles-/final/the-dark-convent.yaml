@@ -140,34 +140,34 @@ curios:
   rooms: [Black herb garden, "Nuns' graveyard"]
   after: The hives are scraped clean of honey, with a few bees still sitting on them.
 - name: Holy water basin
-  concept: A stone basin on a short pillar, full to the edge with clear, softly glowing water.
+  concept: A stone font with a golden cross, full of shining holy water, a vampire's burnt glove smoking on its edge.
   kind: thing
   skills:
   - [Spirit, "blesses everyone's weapons with it, for it burns vampires", Work]
   - [Survival, fills a bottle for everyone to throw at the vampires, Work]
   holds: [next fight easier]
   rooms: [Bell tower, "Nuns' dining hall"]
-  after: The basin is dry, and its glow is gone.
+  after: The font is dry and its shine is gone, and only the burnt glove lies on its edge.
 - name: Black candles
-  concept: A tall iron stand with nine black candles, burning with purple flames and giving off thick purple smoke.
+  concept: A tall iron stand with nine black candles, long purple flames shooting out of them right across the path.
   kind: thing
   skills:
   - [Ranged, shoots the burning wicks off one after the other, Attack]
   - [Magic, blows them all out with a gust of wind, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: ["Nuns' writing room", Coffin dormitory]
-  after: All nine candles are out, and the air around them is clear.
+  after: All nine candles are out, and the way in front of them is clear.
 - name: Vampire abbess
-  concept: A pale abbess with fangs, kneeling on a prayer bench and reading loudly from a black book to call up the dead.
+  concept: A pale abbess with fangs, reading loudly from a black book, a dead knight already climbing out of a coffin beside her.
   kind: person
   skills:
   - [Artistry, sings so loudly and badly that she gives up, Work]
   - [Negotiation, promises her that the squad will be gone by evening, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Nuns' writing room", Bell tower]
-  after: She kneels there in silence with her lips pressed together and both hands on the closed book.
+  after: She kneels in silence with both hands on the closed book, and the dead knight lies still in his coffin.
 - name: Grabbing grave
-  concept: A small mound of earth with an iron cross, and a big grey hand reaching out of it for the next ankle.
+  concept: A mound of earth with an iron cross, a long grey dead arm shooting out of it and snatching at every ankle on the path.
   kind: thing
   skills:
   - [Melee, hits the hand until it pulls back, Attack]

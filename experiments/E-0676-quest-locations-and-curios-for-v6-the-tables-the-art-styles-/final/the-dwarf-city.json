@@ -330,18 +330,18 @@
    "after": "The mugs lie empty in front of the barrel, and its tap hangs open and dry."
   },
   {
-   "name": "Rack of dwarf hammers",
-   "concept": "A stone rack with six heavy long-handled war hammers, their square heads made for breaking iron.",
+   "name": "Statue of dwarf god",
+   "concept": "A stone statue of a bearded dwarf god at his anvil, golden light streaming from his raised hammer.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "gives one to everyone and shows them how to crack iron with it",
+     "lifts a weapon to the god's hammer as dwarf warriors do, and the light flows into everyone's weapons",
      "Work"
     ],
     [
      "Smithing",
-     "wedges the loose heads tight and gives one to everyone",
+     "strikes the old smiths' greeting on his anvil, and the light flows into everyone's weapons",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Cold forge hall",
     "Lever and gear room"
    ],
-   "after": "The stone rack is empty."
+   "after": "The stone god stands there grey and plain, and his hammer has no light."
   },
   {
    "name": "Mug-throwing beer machine",
@@ -408,7 +408,7 @@
   },
   {
    "name": "Giant mole",
-   "concept": "A black mole as big as a bear, breaking out of a mound of earth with claws like shovels.",
+   "concept": "A black mole as big as a bear, sticking out of a mound of earth and slashing right across the way with claws like shovels.",
    "kind": "animal",
    "skills": [
     [

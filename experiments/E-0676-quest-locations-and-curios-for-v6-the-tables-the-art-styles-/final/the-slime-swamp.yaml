@@ -103,7 +103,7 @@ curios:
   after: She stands tied to the post with thick rope, her hands bound and her face sour, the planks at her feet.
   classic: tied to a post
 - name: Giant jar of slime
-  concept: A glass jar as high as a person's chest, full of glowing green slime, with a cork in its top.
+  concept: A corked glass jar as high as a person's chest, full of glowing green slime that glitters with golden sparks.
   kind: thing
   skills:
   - [Alchemy, draws the glowing part off into small bottles, Work]
@@ -139,21 +139,21 @@ curios:
   holds: [heals the squad]
   rooms: ["Herb woman's hut", "Frog hunters' hut"]
   after: The herbs in the chair are pressed flat, and the blanket lies on the footstool.
-- name: Rack of stilts
-  concept: A wooden rack with a row of long stilts with leather straps, as the swamp people use them.
+- name: Leaning stone angel
+  concept: An old stone angel leaning over in the mud, golden light streaming from its hands, two slimes fleeing from it.
   kind: thing
   skills:
-  - [Athletics, "teaches everyone to walk on them, high above the slimes", Work]
-  - [Melee, shows everyone how to kick and strike from up there, Work]
+  - [Athletics, "sets it upright, and its light falls on everyone", Work]
+  - [Melee, props it up with a shield and holds every blade into its light, Work]
   holds: [next fight easier]
-  rooms: ["Frog hunters' hut", "Slime collector's camp"]
-  after: The rack is empty, with one torn leather strap hanging from it.
-- name: Swollen gas bubble
-  concept: A slime bubble as big as a cart on an old stump, stretched thin and full of yellow gas.
+  rooms: ["Frog hunters' hut", "Slime collector's camp", Field of giant bubbles]
+  after: The angel stands upright with dark, folded hands, and the slimes are gone.
+- name: Burst gas bubble
+  concept: A big slime bubble on an old stump, burst open, thick yellow poison gas pouring out of it right across the path.
   kind: thing
   skills:
-  - [Ranged, bursts it with an arrow from far away, Attack]
-  - [Magic, lets the gas out high into the air with a spell, Attack]
+  - [Ranged, "shoots a hole in its back, and the gas blows out the other way", Attack]
+  - [Magic, blows the gas high into the air with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Slow slime fall, Slime-filled stumps]
   after: Only a few green rags of slime hang from the stump, and the gas is gone.
@@ -167,7 +167,7 @@ curios:
   rooms: [Sunken wagon road, Slime-hung trees]
   after: He stands there with a calm smile and closed eyes, and his lantern is dark.
 - name: Slime with bear trap
-  concept: A fat green slime with an open bear trap stuck in its top, like a mouth full of iron teeth.
+  concept: A fat green slime on the path with an iron bear trap for a mouth, snapping at every leg that walks by.
   kind: animal
   skills:
   - [Survival, springs the trap with a long stick, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Slime-hung trees, Field of giant bubbles]
   after: The trap has snapped shut on top of the slime, which looks very surprised.
 - name: Curtain of slime
-  concept: A thick curtain of green slime hanging between two dead trees and blocking the way.
+  concept: A thick curtain of green slime hanging between two dead trees right across the way.
   kind: thing
   skills:
   - [Tailoring, parts it in the middle and ties it back like a window curtain, Work]

@@ -206,7 +206,7 @@
   },
   {
    "name": "Rival with a flag",
-   "concept": "A dashing elf woman in spotless explorer's clothes, setting up a flag with her own face on it as if she had discovered the place.",
+   "concept": "A smug elf woman in spotless explorer's clothes, planting a flag with her own face on it in a sack of stolen golden idols.",
    "kind": "person",
    "skills": [
     [
@@ -282,7 +282,7 @@
   },
   {
    "name": "Nymph with diamond comb",
-   "concept": "A beautiful water nymph with long wet blue hair, sitting on a stone and tugging at a knot with a diamond comb.",
+   "concept": "A water nymph with long wet blue hair, sitting on a stone and tugging at a knot with a golden comb full of flashing diamonds.",
    "kind": "person",
    "skills": [
     [
@@ -331,19 +331,19 @@
    "after": "The stove is cold, and its pan is empty."
   },
   {
-   "name": "Bamboo water cannon",
-   "concept": "A bamboo pipe as thick as a leg on a wooden stand with a pump, built by the pirates to wash visitors off the cliff.",
-   "kind": "thing",
+   "name": "Wobbly pirate lookout",
+   "concept": "Two pirate guards asleep on a high bamboo platform, one of its thin legs already cracked nearly through.",
+   "kind": "person",
    "skills": [
     [
      "Ranged",
-     "aims it at the pirates' own path and ties on a cord to fire it from afar",
-     "Work"
+     "shoots the cracked leg through, and the platform comes down with both",
+     "Attack"
     ],
     [
      "Roguery",
-     "turns it around and ties a tripwire to it, so that the pirates wash themselves away",
-     "Work"
+     "sneaks up and pulls the cracked leg away, and the platform comes down with both",
+     "Walk"
     ]
    ],
    "holds": [
@@ -353,21 +353,21 @@
     "Pirates' lookout hut",
     "Swinging bridge gorge"
    ],
-   "after": "The pipe points the other way, with a thin cord tied to its pump handle."
+   "after": "The platform is one heap of bamboo poles, with two dizzy heads and four boots looking out of it."
   },
   {
-   "name": "Net full of boulders",
-   "concept": "A net full of heavy boulders hanging between three strong poles, its cords tearing one after another.",
+   "name": "Burst water pipe",
+   "concept": "A thick bamboo water pipe on wooden legs, burst open in the middle, a roaring jet of water and stones shooting right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "mends the torn net with thick new cord",
+     "sews a tight sleeve of sailcloth around the crack",
      "Work"
     ],
     [
      "Athletics",
-     "holds the boulders up and ties new cords around them",
+     "presses the crack shut with both arms and ties sailcloth around it",
      "Work"
     ]
    ],
@@ -378,7 +378,7 @@
     "Bird nest cave",
     "Pirates' lookout hut"
    ],
-   "after": "The boulders hang still between the poles, held by many thick new cords."
+   "after": "A tight sleeve of sailcloth is tied around the pipe, with one last drop hanging from it."
   },
   {
    "name": "Signal kite flyer",
@@ -407,7 +407,7 @@
   },
   {
    "name": "Giant blue dragonfly",
-   "concept": "A blue dragonfly as long as a person on a wet rock, its wings whirring and its sharp jaws snapping.",
+   "concept": "A blue dragonfly as long as a person, darting to and fro across the path and snapping its sharp jaws at whoever walks by.",
    "kind": "animal",
    "skills": [
     [
@@ -428,7 +428,7 @@
     "Upward waterfall",
     "Row of water wheels"
    ],
-   "after": "It sits quite still on its rock, its four clear wings spread out flat."
+   "after": "It sits quite still on a wet rock beside the path, its four clear wings spread out flat."
   },
   {
    "name": "Fallen jungle tree",

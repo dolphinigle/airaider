@@ -103,11 +103,11 @@ curios:
   rooms: [Scriptorium, Monastery cloister]
   after: He kneels beside the book, blindfolded and gagged with white cloth, his hands tied with the cord of his robe.
   classic: blindfold and cloth gag
-- name: Cloud comb
-  concept: A giant wooden comb standing upright on two feet, with thick tufts of white cloud caught between its long teeth.
+- name: Comb of golden cloud
+  concept: A giant wooden comb standing upright on two feet, thick tufts of golden cloud caught in its teeth, glowing and glittering like spun gold.
   kind: thing
   skills:
-  - [Tailoring, spins the cloud into fine white yarn, Work]
+  - [Tailoring, spins the cloud into fine golden yarn, Work]
   - [Nature, "strokes the cloud off with wet hands, so that it keeps its shape", Work]
   holds: [material]
   rooms: [Thin stone bridge, Monastery winch house]
@@ -141,16 +141,16 @@ curios:
   rooms: [Chimney kitchen, Hall of hanging beds]
   after: The stone tub is empty and wet, and the towels lie used in a heap beside it.
 - name: White prayer bell
-  concept: A white bell in a wooden frame with kneeling angels around its rim, for at its sound every angel must kneel.
+  concept: An angel guard on his knees before a ringing white bell, both hands over his ears, his sword and halo on the ground.
   kind: thing
   skills:
-  - [Lore, "knows how often it has to ring, and pulls the rope", Work]
+  - [Lore, "knows which rhythm angels cannot bear, and pulls the rope", Work]
   - [Melee, hits it so hard with a hammer that it rings for an hour, Attack]
   holds: [next fight easier]
   rooms: [Sundial yard, Stairs out of the clouds]
-  after: The bell hangs tilted in full swing, with a golden glow around its rim.
+  after: The bell glows golden in full swing, and the angel guard lies flat on his face before it, his halo rolled away.
 - name: Sharp paper birds
-  concept: A writing desk with a swarm of folded paper birds whirling up from it, the edges of their wings as sharp as knives.
+  concept: A writing desk from which a swarm of folded paper birds shoots right across the path, the edges of their wings as sharp as knives.
   kind: thing
   skills:
   - [Magic, ends the spell that lets them fly, Attack]
@@ -159,16 +159,16 @@ curios:
   rooms: [Scriptorium, Hall of hanging beds]
   after: The paper birds lie on the desk in a flat, quiet heap.
 - name: Floating abbess
-  concept: An abbess in white robes, floating cross-legged above a cushion with her eyes closed and humming to call the angels.
+  concept: An abbess in white robes floating cross-legged above a cushion, a golden beam shooting up from her raised hands to call the angels down.
   kind: person
   skills:
   - [Intimidation, roars so loudly that she drops onto her cushion, Angry]
   - [Roguery, creeps up and tickles her nose with a feather until she sneezes and drops, Walk]
   holds: ["danger: next fight harder"]
   rooms: [Sundial yard, Cave of stone abbots]
-  after: She sits on the cushion with folded arms and a red face, and hums no more.
+  after: She sits on the cushion with folded arms and a red face, and there is no light any more.
 - name: Monk on a post
-  concept: A lean monk standing on one leg on a chest-high post, hitting everybody who comes near with a long bamboo stick.
+  concept: A lean monk standing on one leg on a chest-high post, hitting right and left across the whole path with a long bamboo stick.
   kind: person
   skills:
   - [Athletics, stands on one leg for longer than he can, Work]

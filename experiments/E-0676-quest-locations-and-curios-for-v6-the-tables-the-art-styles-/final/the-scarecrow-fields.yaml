@@ -85,7 +85,7 @@ curios:
   rooms: [Slatted corn barn, Dark farmhouse porch]
   after: "The scarecrow stands there without a head, its old straw hat on the top of the bare pole."
 - name: Unpaid reaper
-  concept: "A strong orc woman with a big scythe, sitting on a heap of mown corn and waiting for a farmer who died long ago."
+  concept: "A strong, friendly orc woman with a big scythe, sitting on a heap of mown corn and showing the squad her empty purse."
   kind: person
   skills:
   - [Negotiation, offers her better pay than a dead farmer, Talk]
@@ -94,7 +94,7 @@ curios:
   rooms: [Dead cornfield, Crow tree, Flattened corn circle]
   after: "She stands on the heap of corn with a wide grin, the scythe over her shoulder."
 - name: Woman watering a grave
-  concept: "An elf woman in a black apron, watering a small grave from which a grey hand already grows, beside an empty scarecrow post."
+  concept: "A grinning elf witch in a black robe, watering a small grave from which a grey hand grows, beside an empty scarecrow post."
   kind: person
   skills:
   - [Intimidation, roars at her until she drops the can and backs up against the post, Angry]
@@ -111,15 +111,15 @@ curios:
   holds: [material]
   rooms: [Grave pumpkin patch, Field of empty graves]
   after: "The plant still stands, but its cobs are pale and bare."
-- name: Rack of rusty scythes
-  concept: "A wooden rack with a dozen long scythes, their blades brown with rust."
+- name: "Shelf of pumpkin jam"
+  concept: "A wooden shelf full of pumpkin jam, honey and pickled corn in shining jars, each with a chequered cloth on its lid."
   kind: thing
   skills:
-  - [Smithing, grinds off the rust and hammers the blades straight, Work]
-  - [Crafting, fits new handles and ties the scythes into bundles, Work]
+  - [Cooking, "tastes them all and packs up the best jars", Work]
+  - [Crafting, "builds a crate with straw, so that no jar breaks", Work]
   holds: [goods]
   rooms: ["Scarecrow maker's shed", Dark farmhouse porch]
-  after: The rack is empty except for one broken handle.
+  after: "The shelf is empty except for one licked-out jar."
 - name: Zombie with prize pumpkin
   concept: "A zombie farmer sitting proudly beside a giant rotten pumpkin, a golden prize medal as big as a plate around his neck."
   kind: person
@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Scarecrow road, Grave pumpkin patch]
   after: "Only gnawed cobs are left on the grate, and the coals are grey."
-- name: Three straw dummies
-  concept: "Three bare straw dummies without faces, standing side by side on a small handcart."
+- name: "Scarecrow angel"
+  concept: "A white scarecrow with big straw angel's wings on a pole, golden light streaming from its spread hands."
   kind: thing
   skills:
-  - [Tailoring, "dresses them in the squad's sweaty shirts, so that the zombies bite them first", Work]
-  - [Artistry, "makes them up like the squad, shirts and all, so that the zombies bite them first", Work]
+  - [Spirit, "kneels and prays, and the golden light settles on everyone's weapons", Work]
+  - [Artistry, "braids it a crown of corn, and it thanks everyone with its golden light", Work]
   holds: [next fight easier]
   rooms: [Low corn tunnel, Flattened corn circle, Field of empty graves]
-  after: "The three dummies stand on the cart in shirts and hats, and look just like mercenaries."
+  after: "The scarecrow angel hangs on its pole as plain straw, and its light has gone out."
 - name: Wild threshing drum
   concept: "A wooden drum with iron teeth on a cart, spinning wildly by itself and throwing sharp splinters in all directions."
   kind: thing
@@ -167,7 +167,7 @@ curios:
   after: It sits there in silence with a corn cob stuck in its beak.
   classic: crow that screams
 - name: Walking scarecrow
-  concept: "A scarecrow standing in front of its empty post, with burning eyes and a rusty sickle in each straw hand."
+  concept: "A scarecrow with burning eyes in front of its empty post, slashing right across the way with a rusty sickle in each straw hand."
   kind: thing
   skills:
   - [Magic, breaks the spell that moves it and lifts it back onto its post, Attack]

@@ -233,7 +233,7 @@
   },
   {
    "name": "Firework maker's cabinet",
-   "concept": "A tall wooden cabinet with open doors, full of glass jars of glittering red, green and golden firework powder.",
+   "concept": "A tall wooden cabinet with open doors, full of glass jars of powder that glitters like crushed rubies, emeralds and gold.",
    "kind": "thing",
    "skills": [
     [
@@ -284,7 +284,7 @@
   },
   {
    "name": "Theatre king's crown",
-   "concept": "A tailor's dummy in a theatre king's red cloak, wearing a golden crown that sparkles far too brightly for glass.",
+   "concept": "A tailor's dummy in a theatre king's red cloak, wearing a crown of real gold with huge sparkling rubies.",
    "kind": "thing",
    "skills": [
     [
@@ -309,7 +309,7 @@
   },
   {
    "name": "Lady at tea",
-   "concept": "An old elf lady in a fine lace dress, sitting at a small table and pouring tea as if there were no war.",
+   "concept": "An old elf lady in a lace dress at a small table with steaming tea, cakes and empty chairs, smiling and waving tired people over.",
    "kind": "person",
    "skills": [
     [
@@ -331,21 +331,21 @@
     "Homemade catapult roof",
     "Empty bakery"
    ],
-   "after": "She sits there with a contented smile, and the teapot and all the cups are empty."
+   "after": "She sits there with a contented smile, and the teapot, the plates and all the cups are empty."
   },
   {
    "name": "Battering ram",
-   "concept": "A battering ram on four wheels, a tree trunk with an iron ram's head, under a small roof of wet hides.",
+   "concept": "A battering ram on four wheels with an iron ram's head, two soldiers snoring under its little roof, their boots sticking out.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "saws through both axles, so that it will never roll again",
+     "saws through both axles, and the ram comes down over the soldiers",
      "Work"
     ],
     [
      "Smithing",
-     "knocks the pins out, and all four wheels come off",
+     "knocks the pins out, the wheels come off, and the ram comes down over the soldiers",
      "Work"
     ]
    ],
@@ -356,12 +356,12 @@
     "Siege camp",
     "Battered city gate"
    ],
-   "after": "The ram lies flat on the ground between its four loose wheels.",
+   "after": "The ram lies flat on the ground between its four loose wheels, and only the soldiers' wriggling boots stick out.",
    "classic": "battering ram"
   },
   {
    "name": "Catapulted beehive",
-   "concept": "A straw beehive shot over the wall by a catapult, lying cracked in broken roof tiles, angry bees crawling all over it.",
+   "concept": "A straw beehive lying cracked in broken roof tiles, shot there by a catapult, a thick swarm of furious bees pouring right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -386,17 +386,17 @@
   },
   {
    "name": "Huge wooden horse",
-   "concept": "A wooden horse on four wheels, twice as high as a person, with soldiers' eyes peeping out of a little hatch in its belly.",
+   "concept": "A wooden horse on four wheels, twice as high as a person, the hatch in its belly open and the first soldiers climbing out.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "nails the hatch shut with thick boards",
+     "slams the hatch on them and nails it shut with thick boards",
      "Work"
     ],
     [
      "Lore",
-     "knows this trick from an old war story and nails the hatch shut",
+     "knows this trick from an old war story, and nails the hatch shut",
      "Work"
     ]
    ],
@@ -413,7 +413,7 @@
   },
   {
    "name": "Stamping siege engine",
-   "concept": "A crossbow as big as a horse, on four iron legs, without a bolt, stamping its feet like an angry bull.",
+   "concept": "A crossbow as big as a horse on four iron legs, stamping on the path and kicking at whoever comes along like an angry bull.",
    "kind": "thing",
    "skills": [
     [

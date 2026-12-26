@@ -203,7 +203,7 @@
   },
   {
    "name": "Jewel thief",
-   "concept": "A catfolk woman in tight black clothes, kneeling on a red carpet and holding a big diamond up to the light.",
+   "concept": "A masked catfolk woman in tight black clothes, kneeling on a red carpet and stuffing diamond necklaces into a bag.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Blood rose",
-   "concept": "A black thorny rose bush with a single huge red rose, dark drops falling from its petals.",
+   "concept": "A single huge rose on a black bush, glowing blood-red like a lamp, shining dark drops falling from its petals.",
    "kind": "thing",
    "skills": [
     [
@@ -255,7 +255,7 @@
   },
   {
    "name": "Cupboard of fine china",
-   "concept": "A tall cupboard leaning on three legs, full of painted plates, cups and teapots.",
+   "concept": "An open cupboard full of fine painted plates, cups and teapots with golden rims, shining in neat rows.",
    "kind": "thing",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Locked writing desk",
-   "concept": "A lady's small white writing desk with a cracked mirror on top, old love letters all over it and one locked drawer.",
+   "concept": "A lady's small white writing desk, its locked drawer so full of jewels that pearl necklaces hang out of the gap.",
    "kind": "thing",
    "skills": [
     [
@@ -301,7 +301,7 @@
     "Ruined library",
     "Broken attic"
    ],
-   "after": "The drawer hangs open and empty, and the letters lie pushed aside.",
+   "after": "The drawer hangs open and empty, and only a few old love letters lie on the desk.",
    "classic": "writing desk with a locked drawer"
   },
   {
@@ -330,18 +330,18 @@
    "after": "Its glass door is open, and only short cut stems are left inside."
   },
   {
-   "name": "Vampire family tree",
-   "concept": "A big painted tree on an easel with little portraits on its branches, many of them with fangs.",
-   "kind": "thing",
+   "name": "Vampire caught by cape",
+   "concept": "A vampire guard hanging by his long black cape from a tall broken railing, kicking his legs, his sword on the ground below.",
+   "kind": "person",
    "skills": [
     [
-     "Lore",
-     "knows the family's old stories, and marks who fears what",
+     "Tailoring",
+     "sews the cape shut around him from top to bottom",
      "Work"
     ],
     [
      "Artistry",
-     "studies the painted faces, and marks who hides a bad eye or a stiff arm",
+     "spins him like a dancer until the cape is wound around him",
      "Work"
     ]
    ],
@@ -349,10 +349,10 @@
     "next fight easier"
    ],
    "rooms": [
-    "Ruined library",
-    "Faded pink parlour"
+    "Faded pink parlour",
+    "Ruined library"
    ],
-   "after": "Every face with fangs has a thick circle of white chalk around it."
+   "after": "He hangs there like a sleeping bat, wrapped tightly in his cape from his chin to his boots."
   },
   {
    "name": "Wild rocking horse",
@@ -407,7 +407,7 @@
   },
   {
    "name": "Black panther",
-   "concept": "A black panther with red eyes and a jewelled collar, lying on a torn velvet bench and showing its teeth.",
+   "concept": "A black panther with red eyes and a jewelled collar, leaping down from a torn velvet bench at everybody who passes, claws out.",
    "kind": "animal",
    "skills": [
     [

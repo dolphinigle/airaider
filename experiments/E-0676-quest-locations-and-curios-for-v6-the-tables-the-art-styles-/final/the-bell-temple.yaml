@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Man under a bell
-  concept: A big bronze bell standing on the ground, with two big green feet sticking out under its edge and wiggling their toes.
+  concept: A big bronze bell on the ground, a good-natured orc man caught under its edge, his head and one arm out, waving for help.
   kind: person
   skills:
   - [Athletics, tips the bell over with a strong shoulder, Work]
@@ -120,14 +120,14 @@ curios:
   rooms: [Two-storey temple gate, Walkway of bells]
   after: The rack is empty except for one torn umbrella without a handle.
 - name: Seven bell puzzle
-  concept: A carved chest with seven bells of different sizes in a row on top, and a little golden door without handle or lock.
+  concept: A carved chest with seven little bells on top, a ruby as big as a fist sparkling behind the golden bars of its door.
   kind: thing
   skills:
-  - [Artistry, "plays the temple's own song on the bells, and the door springs open", Work]
+  - [Artistry, "plays the temple's own song on the bells, and the bars spring open", Work]
   - [Lore, "knows in which order the seven bells are holy, and rings them so", Work]
   holds: [valuable item]
   rooms: [Silent prayer hall, Bell rope room]
-  after: The little golden door stands open, with an empty velvet hollow behind it.
+  after: The golden bars stand open, with an empty velvet hollow behind them.
   classic: musical puzzle
 - name: Singing bowl
   concept: A brass bowl as big as a bathtub on a red cushion, humming by itself, rings of golden light rising out of it.
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Silent prayer hall, Walkway of bells]
   after: The bowl is silent and its light is gone.
-- name: Basket of hand bells
-  concept: A big open basket full of small bronze hand bells, green with rust, whose clear sound calms angry spirits.
+- name: Guard without its head
+  concept: A red wooden temple guard with a painted snarl, sitting on a stool half repaired, its own head and one arm lying in its lap.
   kind: thing
   skills:
-  - [Smithing, fits new clappers and gives everyone a bell, Work]
-  - [Alchemy, cleans the rust off with vinegar until they ring clearly, Work]
+  - [Smithing, nails the head and the arm fast where they lie, Work]
+  - [Alchemy, boils a strong glue and sticks the head and the arm fast where they lie, Work]
   holds: [next fight easier]
   rooms: [Bell foundry, Temple kitchen]
-  after: The basket is empty except for one bell without a handle.
+  after: The headless guard sits there for good, its head and its arm fast in its lap, the painted face looking very cross.
 - name: Wild bell
-  concept: A heavy green bell swinging wildly by itself in a thick wooden frame, so loud that the air around it trembles.
+  concept: A heavy green bell swinging wildly by itself in a thick wooden frame, hurling rings of blue thunder right across the path.
   kind: thing
   skills:
   - [Athletics, jumps up to hold the clapper and wraps a blanket around it, Work]
@@ -167,7 +167,7 @@ curios:
   after: The wooden monk stands still beside the silent bell, his arm and the hammer lying on the ground.
   classic: alarm bell
 - name: Tiger of red leaves
-  concept: A tiger made of red maple leaves with claws of sharp bark, crouching low and showing its teeth.
+  concept: A tiger made of red maple leaves on the path, slashing with claws of sharp bark at whoever comes along.
   kind: animal
   skills:
   - [Animal Handling, lets it chase a long ribbon until it rolls over and purrs, Work]

@@ -127,7 +127,7 @@
  "curios": [
   {
    "name": "Priest in a cage",
-   "concept": "An elf priest in a white robe, sitting calmly with closed eyes in a round iron cage on a stone foot.",
+   "concept": "An elf priest in a white robe, kneeling in a round iron cage and stretching one hand out to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -153,7 +153,7 @@
   },
   {
    "name": "Kidnapper with a cup",
-   "concept": "A smiling woman in a pilgrim's cloak beside a stone block, offering a cup of wine, with a big empty sack behind her back.",
+   "concept": "A smiling woman in a pilgrim's cloak beside a stone block, offering a cup of wine, hiding a sack and iron shackles behind her back.",
    "kind": "person",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Oracle's golden bowl",
-   "concept": "A golden bowl on three high bronze legs, with hot white steam pouring over its edge.",
+   "concept": "A golden bowl set with big rubies on three high bronze legs, a thin curl of white steam rising from it.",
    "kind": "thing",
    "skills": [
     [
@@ -304,7 +304,7 @@
   },
   {
    "name": "Caged spring",
-   "concept": "A small clear spring bubbling in a stone basin, with an iron cage locked over it so that nobody drinks for free.",
+   "concept": "A clear spring bubbling in a stone basin with silver cups on its edge, an iron cage locked over it.",
    "kind": "thing",
    "skills": [
     [
@@ -325,21 +325,21 @@
     "Olive tree steps",
     "White dove court"
    ],
-   "after": "The cage stands wide open, and the stone basin is nearly empty."
+   "after": "The cage stands wide open, and the silver cups lie in the nearly empty basin."
   },
   {
-   "name": "Oracle on her stool",
-   "concept": "A priestess in white with closed eyes, sitting on a high three-legged stool, white steam swirling all around her.",
+   "name": "Blessing oracle",
+   "concept": "A priestess in white on a high three-legged stool, one hand lifted in blessing, golden light streaming from it.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "trades her a jar of honey for a look at the next fight",
+     "trades her a jar of honey for her blessing on every sword",
      "Talk"
     ],
     [
      "Leadership",
-     "promises to drive the slavers out of her cave, and she tells what the guards are planning",
+     "promises to drive the slavers out of her cave, and she blesses every sword",
      "Talk"
     ]
    ],
@@ -350,12 +350,12 @@
     "Oracle's cave",
     "White dove court"
    ],
-   "after": "She sits there with open eyes and a smile, one finger pointing the way.",
+   "after": "She sits there with a smile and both hands in her lap, and the golden light is gone.",
    "classic": "oracle on a three-legged stool"
   },
   {
    "name": "Goddess in chains",
-   "concept": "A marble goddess, taller than a person, with chains around her and lightning flickering in her angry eyes.",
+   "concept": "A marble goddess, taller than a person, angrily whirling the long broken ends of her iron chains right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -406,17 +406,17 @@
   },
   {
    "name": "Falling cage",
-   "concept": "A heavy iron cage held up on a high wooden frame by one rope, with a small trap plate under it.",
+   "concept": "A heavy iron cage crashing down from a high wooden frame right onto the path, dust and stone chips flying up.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots at the trap plate, and the cage falls on nothing",
+     "shoots the crank off its winch while the cage is up",
      "Attack"
     ],
     [
      "Survival",
-     "sees the trap plate and throws a log on it",
+     "wedges its winch with a log while the cage is up",
      "Work"
     ]
    ],
@@ -428,12 +428,12 @@
     "Cage smith's chapel",
     "Hall of winches"
    ],
-   "after": "The cage has crashed down and stands empty under its frame.",
+   "after": "The cage hangs still, high up in its frame, and the way under it is free.",
    "classic": "falling cage"
   },
   {
    "name": "Heap of broken gods",
-   "concept": "A high heap of broken marble gods, with heads, arms and wings, piled up between two pillars.",
+   "concept": "A high heap of broken marble gods, with heads, arms and wings, piled up between two pillars right across the way.",
    "kind": "thing",
    "skills": [
     [

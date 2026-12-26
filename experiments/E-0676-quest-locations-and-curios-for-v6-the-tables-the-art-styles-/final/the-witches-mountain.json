@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Spitting cauldron",
-   "concept": "A black cauldron with two eyes and a wide mouth in its belly, spitting boiling green drops in all directions.",
+   "concept": "A black cauldron with two eyes and a wide mouth in its belly, spitting boiling green brew right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -154,7 +154,7 @@
   },
   {
    "name": "Witch with a toad",
-   "concept": "A witch in a pointed hat, red words glowing on her arm, leaning on a lantern post and stroking a fat toad.",
+   "concept": "A grinning witch in a pointed hat beside a lantern post, a fat toad on her arm, dripping green poison onto a red apple.",
    "kind": "person",
    "skills": [
     [
@@ -280,18 +280,18 @@
    "after": "The oven door hangs open, and there is nothing in the fire any more."
   },
   {
-   "name": "Black ram with sparks",
-   "concept": "A big black ram with curled horns, so full of magic that blue sparks crackle in its long thick wool.",
+   "name": "Ram with starry wool",
+   "concept": "A big black ram with curled horns, its long thick wool glittering all over like a night sky full of stars.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "talks to it softly and combs out all the crackling wool",
+     "talks to it softly and combs out all the glittering wool",
      "Talk"
     ],
     [
      "Tailoring",
-     "shears off the crackling wool with silver scissors",
+     "shears off the glittering wool with silver scissors",
      "Work"
     ]
    ],
@@ -357,33 +357,33 @@
    "after": "The tub is scraped clean, and only cucumber peel is left on the plate."
   },
   {
-   "name": "Rope of wind knots",
-   "concept": "A thick rope on a post with three big knots in it, a little whirlwind blowing out of every knot.",
-   "kind": "thing",
+   "name": "Guard turned into a toad",
+   "concept": "A fat red toad with little devil's horns, sitting helplessly in the huge empty armour of a devil guard, his axe beside it.",
+   "kind": "animal",
    "skills": [
     [
-     "Nature",
-     "unties the knots, and the storm will blow in the next enemies' faces",
+     "Crafting",
+     "claps the helmet down over it and weighs it down with a stone",
      "Work"
     ],
     [
-     "Lore",
-     "knows this old witches' trick, and unties the knots with the wind behind the squad",
-     "Work"
+     "Roguery",
+     "creeps up, claps the helmet down over it and lays a stone on top",
+     "Walk"
     ]
    ],
    "holds": [
     "next fight easier"
    ],
    "rooms": [
-    "Broom landing ledge",
-    "Goat skull path"
+    "Witch's hut",
+    "Broom landing ledge"
    ],
-   "after": "The rope hangs down from the post, smooth and without a single knot."
+   "after": "The helmet is clapped down over the toad with a stone on top, and only two webbed feet look out from under it."
   },
   {
    "name": "Goat-legged fiddler",
-   "concept": "A red devil with goat's legs on a rock, playing his fiddle so wildly that all the witches will come to dance.",
+   "concept": "A red devil with goat's legs, fiddling wildly on a rock, while skeletons with rusty swords climb out of the earth around him.",
    "kind": "person",
    "skills": [
     [
@@ -404,21 +404,21 @@
     "Witches' dance floor",
     "Witches' feast tables"
    ],
-   "after": "He leans back with closed eyes, the fiddle and the bow resting on his knees."
+   "after": "He leans back with closed eyes, the fiddle and the bow on his knees, and around him are only heaps of old bones."
   },
   {
    "name": "Winged monkey",
-   "concept": "A grey monkey with bat wings and a tiny pointed hat, holding a heavy stone high over its head.",
+   "concept": "A grey monkey with bat wings and a tiny pointed hat, hurling heavy stones at everybody who passes.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "talks to it softly until it puts the stone down",
+     "talks to it softly until it puts its stone down",
      "Talk"
     ],
     [
      "Ranged",
-     "shoots the stone right out of its paws",
+     "shoots the next stone right out of its paws",
      "Attack"
     ]
    ],

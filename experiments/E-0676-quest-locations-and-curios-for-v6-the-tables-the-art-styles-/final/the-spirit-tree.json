@@ -330,18 +330,18 @@
    "classic": "tree of life"
   },
   {
-   "name": "Tub of sticky sap",
-   "concept": "A wooden tub full of thick golden tree sap, long strings of it stretching from a stick that stands in it.",
-   "kind": "thing",
+   "name": "Bark guard in sap",
+   "concept": "A guard spirit made of bark, stuck up to its knees in a tub of golden sap, pulling at its legs with a furious face.",
+   "kind": "person",
    "skills": [
     [
      "Crafting",
-     "spreads it over the way ahead as a trap for heavy feet",
+     "pours a second bucket of sap over it and lets it dry",
      "Work"
     ],
     [
      "Alchemy",
-     "thickens it into a glue that holds even spirits fast",
+     "makes the sap as hard as amber with a powder",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Bark stairway",
     "Hollow trunk hall"
    ],
-   "after": "The tub is scraped clean, with the stick lying across it."
+   "after": "The sap is as hard as golden amber, and the guard stands in it up to its knees with drooping arms."
   },
   {
    "name": "Swollen sap knot",
-   "concept": "A fat knot of wood as high as a person's chest, swollen like a balloon, with boiling sap hissing out of its cracks.",
+   "concept": "A fat knot of wood as high as a person's chest, swollen like a balloon, boiling sap spraying from its cracks right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Giant squirrel",
-   "concept": "A red squirrel as big as a bear, standing up over a heap of nutshells with bared teeth and raised claws.",
+   "concept": "A red squirrel as big as a bear, throwing hard nuts as big as heads from its heap at whoever comes along the path.",
    "kind": "animal",
    "skills": [
     [

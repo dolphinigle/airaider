@@ -178,7 +178,7 @@
   },
   {
    "name": "Prince in boatman's clothes",
-   "concept": "A handsome man with perfect hair in a patched boatman's shirt, leaning on an oar, a small crown sticking out of his pocket.",
+   "concept": "A handsome prince in a patched boatman's shirt, his small crown half hidden in his travel bag, begging the squad to take him along.",
    "kind": "person",
    "skills": [
     [
@@ -280,12 +280,12 @@
   },
   {
    "name": "Satyr with a magic flute",
-   "concept": "A satyr man sitting on a rock and playing a silver flute, his own goat hooves dancing to it against his will.",
+   "concept": "A tired satyr with wildly dancing goat hooves, holding out a glittering silver flute set with jewels to be rid of it.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "beats him in a music contest and wins the flute",
+     "plays it until his hooves stand still, and he gladly gives it away",
      "Work"
     ],
     [
@@ -330,18 +330,18 @@
    "after": "Only crumbs and a little sugar are left on the table."
   },
   {
-   "name": "Candle stand of soft wax",
-   "concept": "A silver candle stand as tall as a person, its many arms thick with soft, dripping wax.",
+   "name": "Magic harp",
+   "concept": "A golden harp playing by itself, magic light streaming from its strings into a row of fairy shields and swords, which shine ever brighter.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "plugs everyone's ears with the wax against the fairies' magic music",
+     "snips its strings one by one like stitches",
      "Work"
     ],
     [
      "Survival",
-     "kneads the wax into earplugs, so that no fairy tune can harm anyone",
+     "cuts its strings, which make good snares",
      "Work"
     ]
    ],
@@ -349,14 +349,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Feather cloak room",
-    "Dancers' practice hall"
+    "Shell stage",
+    "Dancers' practice hall",
+    "Feather cloak room"
    ],
-   "after": "The candle stand is bare, without any candles or wax."
+   "after": "The harp stands there silent and without strings, and the shields and swords beside it are dull and cracked."
   },
   {
    "name": "Angry black swans",
-   "concept": "Five big black swans with red beaks standing in a row, hissing and spreading their wings.",
+   "concept": "Five big black swans in a row right across the path, biting with their red beaks and beating everybody who comes along with their wings.",
    "kind": "animal",
    "skills": [
     [
@@ -408,7 +409,7 @@
   },
   {
    "name": "High-kicking dancer",
-   "concept": "A fairy dancer in a white skirt, practising high kicks without a thought for whoever walks by.",
+   "concept": "A fairy dancer in a white skirt on the path, her eyes closed, kicking her long leg at head height into whoever walks by.",
    "kind": "person",
    "skills": [
     [

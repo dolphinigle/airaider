@@ -332,18 +332,18 @@
    "after": "The camel kneels there looking pleased, its barrels empty and their taps open."
   },
   {
-   "name": "Great light mirror",
-   "concept": "A round polished mirror, taller than a person, in a turning wooden frame, made to throw sunlight down into the mine.",
+   "name": "Mirror blinding a guard",
+   "concept": "A round mirror, taller than a person, its blinding beam falling on a vault guard who covers his eyes, his halberd dropped.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "works out the angle, so that the light blinds the next guards",
+     "works out the angle, and the light blinds him and all his friends",
      "Work"
     ],
     [
      "Ranged",
-     "aims the beam straight at the eyes of the next guards",
+     "aims the beam straight at him and all his friends",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Edge of the ruby pit",
     "Walkway wall"
    ],
-   "after": "The mirror is tilted low, and a blinding beam of light shoots out of it across the ground."
+   "after": "The mirror stands there tilted, and the guard has run away and left his halberd behind."
   },
   {
    "name": "Burst sack of dust",
-   "concept": "A sack of ruby dust as high as a person, torn along its side, with clouds of sharp red dust blowing out.",
+   "concept": "A sack of ruby dust as high as a person, torn open, a storm of sharp red dust blowing out right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Viper in ore bucket",
-   "concept": "A thick yellow viper rearing up out of a tall iron ore bucket, its mouth wide open.",
+   "concept": "A thick yellow viper shooting up out of a tall iron ore bucket and biting right across the path at everyone.",
    "kind": "animal",
    "skills": [
     [
@@ -433,7 +433,7 @@
   },
   {
    "name": "Heap of ore carts",
-   "concept": "A heap of iron mine carts, crashed into each other and tangled up as high as two people, blocking the way.",
+   "concept": "A heap of iron mine carts, crashed into each other and tangled up as high as two people, right across the way.",
    "kind": "thing",
    "skills": [
     [

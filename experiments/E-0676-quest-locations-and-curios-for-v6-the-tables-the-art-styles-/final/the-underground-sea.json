@@ -203,7 +203,7 @@
   },
   {
    "name": "Lying cave guide",
-   "concept": "A smiling woman with a lantern and a rope over her shoulder, in front of a heap of lost travellers' hats and boots.",
+   "concept": "A smiling woman with a lantern, hiding a club behind her back, in front of a heap of robbed travellers' hats, boots and purses.",
    "kind": "person",
    "skills": [
     [
@@ -213,7 +213,7 @@
     ],
     [
      "Roguery",
-     "creeps up behind her and slips her own rope around her wrists",
+     "creeps up behind her and slips a rope around her wrists",
      "Walk"
     ]
    ],
@@ -328,18 +328,18 @@
    "after": "The sand is cold and full of the hollows of tired bodies, and the towels lie in a heap."
   },
   {
-   "name": "Glowing lamp mushrooms",
-   "concept": "A rock as high as a person's waist, crowded with thin mushrooms whose round caps glow like little yellow lamps.",
-   "kind": "thing",
+   "name": "Guard under a mushroom",
+   "concept": "A merman guard in armour nodding off on his feet under a giant glowing mushroom, which sprinkles sparkling blue sleeping dust on him.",
+   "kind": "person",
    "skills": [
     [
      "Nature",
-     "picks the brightest and gives everyone a light for the dark",
+     "shakes the mushroom until all its dust falls on him",
      "Work"
     ],
     [
      "Crafting",
-     "ties them to sticks as lanterns, so that nobody fights in the dark",
+     "bends the mushroom down with a rope and empties all its dust on him",
      "Work"
     ]
    ],
@@ -350,12 +350,12 @@
     "Stairs to the dark sea",
     "Stone shell gallery"
    ],
-   "after": "The rock is dark, with only short pale stumps on it.",
+   "after": "He lies flat on his back and snores, covered all over with blue dust, and the mushroom has stopped glowing.",
    "classic": "glowing mushroom"
   },
   {
    "name": "Basin of needle fish",
-   "concept": "A big stone basin full of thin silver fish with noses like needles, shooting up out of the water in all directions.",
+   "concept": "A big stone basin, a swarm of thin silver fish with noses like needles shooting out of it at everyone on the path.",
    "kind": "thing",
    "skills": [
     [
@@ -379,8 +379,8 @@
    "after": "A flat stone slab lies on the basin like a lid, with a few pointed noses stuck in the gap."
   },
   {
-   "name": "Merwoman with a signal light",
-   "concept": "A merwoman with green hair on a rock, opening and closing a big shell over a glowing jar to send signals across the sea.",
+   "name": "Merwoman calling a kraken",
+   "concept": "A merwoman with green hair on a rock, waving a glowing jar to call a kraken, its first huge tentacles already rising behind her.",
    "kind": "person",
    "skills": [
     [
@@ -390,7 +390,7 @@
     ],
     [
      "Intimidation",
-     "roars at her to shut that shell",
+     "roars at her to put that light out",
      "Angry"
     ]
    ],
@@ -401,11 +401,11 @@
     "Lantern landing",
     "Forest of sea pillars"
    ],
-   "after": "She sits on her rock and shrugs, the shell shut tight in her lap and no light anywhere."
+   "after": "She sits on her rock and shrugs, the dark jar in her lap and no tentacle to be seen."
   },
   {
    "name": "Blind white lobster",
-   "concept": "A white lobster as big as a cow, without any eyes, snapping its huge claws at every sound.",
+   "concept": "A white lobster as big as a cow, without any eyes, standing on the path and snapping its huge claws at everyone who passes.",
    "kind": "animal",
    "skills": [
     [
@@ -430,7 +430,7 @@
   },
   {
    "name": "Ferryman who wants a shell",
-   "concept": "A broad merman ferryman in the way before his flat boat, holding out his hand, his shell necklace with one gap in it.",
+   "concept": "A broad merman ferryman on his flat boat, which lies across the whole way, holding out one hand, his shell necklace with a gap.",
    "kind": "person",
    "skills": [
     [
@@ -452,7 +452,7 @@
     "Black sand shore",
     "Glowing fish bay"
    ],
-   "after": "He wears a full necklace with a new white shell in the middle, and points to his boat with a smile.",
+   "after": "He wears a full necklace with a new white shell in the middle, and has turned his boat lengthwise, and waves everyone past with a smile.",
    "classic": "ferryman who wants a coin"
   }
  ]

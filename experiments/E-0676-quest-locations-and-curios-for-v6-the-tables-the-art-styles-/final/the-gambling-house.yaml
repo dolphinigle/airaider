@@ -85,18 +85,18 @@ curios:
   rooms: [Loan office, Pawn room]
   after: She stands stooped with her head and hands locked in the golden pillory, scowling, and the rings lie at her feet.
   classic: loan shark; pillory
-- name: Three cards of fate
-  concept: Three glowing cards, each as tall as a person, standing face down in a golden rack.
+- name: Guard caught in a card
+  concept: A giant glowing card of fate on a golden stand, a horned devil guard sunk into it up to his chest, stuck and struggling.
   kind: thing
   skills:
-  - [Spirit, prays for a good card and turns the right one round, Work]
-  - [Magic, sees through their backs with a spell and turns the best one round, Work]
+  - [Spirit, "prays until the card shines, and it swallows him whole", Attack]
+  - [Magic, "wakes the magic of the card, and it swallows him whole", Attack]
   holds: [next fight easier]
   rooms: [Private card room, Room of the great wheel]
-  after: The middle card shows a laughing golden sun, and the other two are dark.
+  after: The devil guard is only a flat painted picture on the card now, with a very surprised face.
   classic: cards of fate
 - name: Imp with loaded dice
-  concept: A small red imp behind a table of gold coins, shaking a dice cup and winning every single throw.
+  concept: A small table bending under a huge heap of gold coins, a tiny red imp behind it shaking a dice cup.
   kind: person
   skills:
   - [Roguery, brings even better loaded dice and wins everything, Work]
@@ -114,23 +114,23 @@ curios:
   rooms: [Room of the great wheel, Card garden, Gambling house front]
   after: The drum stands still with its little door open, and the place on its top is empty.
 - name: Dragon bone dice
-  concept: Two old dice of dragon bone, as high as a person's waist, with dots that glow like embers.
+  concept: Two giant dice of white dragon bone, as high as a person's waist, shimmering like pearls in all colours.
   kind: thing
   skills:
   - [Mining, splits them cleanly along the grain into slabs, Work]
-  - [Crafting, saws them into neat glowing slabs, Work]
+  - [Crafting, saws them into neat shimmering slabs, Work]
   holds: [material]
   rooms: [Card garden, Room of the great wheel]
   after: There is only a little heap of white bone dust left.
-- name: Shelf of playing cards
-  concept: A little shelf with new packs of cards in red and gold paper, stacked up like bricks.
+- name: Rail of pawned coats
+  concept: A long clothes rail full of fine fur coats and silk scarves that losers have pawned, a paper tag on every one.
   kind: thing
   skills:
-  - [Artistry, checks the pictures for secret marks and packs up the honest ones, Work]
-  - [Lore, "makes sure that no pack has five aces, and packs them up", Work]
+  - [Artistry, picks out the finest pieces and packs them up, Work]
+  - [Lore, "reads on the tags which ones nobody can claim any more, and packs those up", Work]
   holds: [goods]
   rooms: [Pawn room, Dice hall]
-  after: Only one single joker is left on the empty shelf.
+  after: Only one single hole-ridden sock hangs on the empty rail.
 - name: Bulldog at cards
   concept: A fat bulldog on a chair at a card table, five cards in front of it and a golden watch as its stake.
   kind: animal
@@ -140,17 +140,17 @@ curios:
   holds: [valuable item]
   rooms: [Private card room, Golden bar]
   after: The bulldog lies asleep with its head on the cards, and the golden watch is gone.
-- name: Barmaid with a shaker
-  concept: A catfolk woman behind a little bar on wheels, red words glowing on her arms, shaking a silver cup.
+- name: Barmaid with a tray
+  concept: A smiling catfolk barmaid behind a little bar on wheels, holding out a tray of tall, cool fruit drinks to the tired squad.
   kind: person
   skills:
-  - [Negotiation, "chats with her, and she mixes a free healing drink for everyone", Talk]
-  - [Alchemy, "shows her how to mix a healing drink, and she pours one for everyone", Work]
+  - [Negotiation, "chats with her, and she mixes a healing drink for everyone for free", Talk]
+  - [Alchemy, "stirs a healing powder into the drinks, and she serves them to everyone", Work]
   holds: [heals the squad]
   rooms: [Golden bar, "Losers' sofa room"]
   after: She leans on her little bar with a smile, among a lot of empty glasses.
 - name: Wild roulette wheel
-  concept: A roulette table gone wild, firing iron balls out of its red and black wheel like a cannon.
+  concept: A roulette table gone wild, its red and black wheel firing iron balls like a cannon right across the way.
   kind: thing
   skills:
   - [Athletics, throws both arms around it and brakes it, Work]
@@ -159,7 +159,7 @@ curios:
   rooms: [Dice hall, Golden bar]
   after: The wheel stands still, and its last ball lies quietly on the zero.
 - name: Lady of the house
-  concept: A red-skinned devil lady with golden horns and a red gown, one finger on a golden bell on a stand.
+  concept: A red-skinned devil lady with golden horns and a red gown, her hand just coming down on a golden bell to call her guards.
   kind: person
   skills:
   - [Artistry, "turns three elegant dance steps with her, away from the bell", Work]
@@ -168,7 +168,7 @@ curios:
   rooms: [Golden bar, Gambling house front, Loan office]
   after: She stands beside the bell with a hand on her heart and makes a deep bow.
 - name: Brass card dealer
-  concept: A card dealer made of brass behind a small table, flinging sharp steel cards out of its sleeves.
+  concept: A card dealer made of brass behind a small table, flinging sharp steel cards out of its sleeves at everybody who passes.
   kind: thing
   skills:
   - [Ranged, shoots a bolt right between the gears in its neck, Attack]

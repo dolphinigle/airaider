@@ -83,7 +83,7 @@ curios:
   rooms: [Courtyard of anthills, Ham larder]
   after: She sits on the sugar barrel with bound hands, wound round and round with white kitchen string like a ham, looking sour.
 - name: Buried pay chest
-  concept: The fort's iron pay chest, stuck up to its lock in a hard mound of red ant earth.
+  concept: "The fort's iron pay chest, stuck up to its lock in red ant earth, gold coins shining through a crack in its lid."
   kind: thing
   skills:
   - [Mining, breaks the hard earth and the lock with a pickaxe, Work]
@@ -101,7 +101,7 @@ curios:
   rooms: ["Ants' sorting room", Courtyard of anthills]
   after: The ant stands there happily with a honey cake in its jaws, and the box is gone.
 - name: Shed ant shell
-  concept: The empty shell of a giant ant, standing on its six legs, red and clear as coloured glass.
+  concept: "The empty shell of a giant ant on its six legs, clear as red glass, glowing and glittering like one giant ruby."
   kind: thing
   skills:
   - [Smithing, takes the clear plates off with a small hammer, Work]
@@ -120,15 +120,15 @@ curios:
   rooms: [Ham larder, Green vine cellar]
   after: The crates are empty except for one brown apple.
   classic: fruit crates
-- name: Golden eagle in an anthill
-  concept: A golden eagle on a flagpole, sticking out of a waist-high anthill that swarms with red ants.
+- name: "Golden eagle on an anthill"
+  concept: "A big gleaming eagle of solid gold with spread wings on top of a waist-high anthill, small red ants swarming around its foot."
   kind: thing
   skills:
-  - [Ranged, shoots a line around the pole and pulls it out from far away, Attack]
-  - [Athletics, leaps over the anthill and pulls the eagle out in the jump, Work]
+  - [Ranged, "shoots a line around the eagle and pulls it off from far away", Attack]
+  - [Athletics, "leaps over the anthill and grabs the eagle in the jump", Work]
   holds: [valuable item]
   rooms: [Courtyard of anthills, Crumbling wall top]
-  after: The anthill has a deep hole in its top, and the golden eagle is gone.
+  after: "The anthill has a deep hole in its top, and the golden eagle is gone."
 - name: Ants' milk bug
   concept: A fat, friendly green plant bug as big as a cow, with a stool and a bucket of its sweet milk beside it.
   kind: animal
@@ -139,17 +139,17 @@ curios:
   rooms: [Green vine cellar, Leaf-filled stable]
   after: It chews contentedly on a leaf beside the empty bucket.
 - name: Oil for fire arrows
-  concept: An open barrel of black oil with a bundle of arrows leaning on it, a rag tied round each point.
+  concept: "An open barrel of oil stuck full of brightly burning arrows, and two giant ants cowering before the flames."
   kind: thing
   skills:
-  - [Ranged, "dips the arrows and hands them out, for ants fear fire", Work]
-  - [Alchemy, "thickens the oil, so that the arrows burn longer, and dips them", Work]
+  - [Ranged, "drives both ants off their feet with the burning arrows", Attack]
+  - [Alchemy, "throws in a powder, and all the arrows shoot off at the ants by themselves", Work]
   holds: [next fight easier]
   rooms: [Crumbling wall top, Fort wall full of holes]
-  after: The barrel is empty, and the arrows are gone.
+  after: "The barrel is empty, and the two giant ants lie on their backs with smoking feelers."
   classic: barrel of oil
 - name: Trough of ant acid
-  concept: A long stone trough full of green ant acid, bubbling and spitting in all directions.
+  concept: "A long stone trough full of bubbling green ant acid, which spits in hissing jets right across the way."
   kind: thing
   skills:
   - [Alchemy, throws in chalk until the acid stops bubbling, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Crumbling wall top, Barracks full of tunnels]
   after: He stands at ease with a small smile, the bugle under his arm.
 - name: Ant with open jaws
-  concept: A crouching red soldier ant with long jaws wide open, ready to snap shut like a bear trap.
+  concept: "A red soldier ant as big as a horse, snapping its long jaws like a bear trap at everyone's legs, again and again."
   kind: animal
   skills:
   - [Melee, "holds a thick branch between its jaws, and they snap shut on it", Attack]

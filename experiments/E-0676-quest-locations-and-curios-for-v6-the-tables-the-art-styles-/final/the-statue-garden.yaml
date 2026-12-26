@@ -94,7 +94,7 @@ curios:
   rooms: [Round garden door, Stone face maze]
   after: He leans on the stone lion with a broad grin and wiggles all five fingers of his freed hand.
 - name: Orchid thief
-  concept: An elf man in a straw hat, kneeling at a big pot of climbing vines and digging a rare orchid out of it.
+  concept: An elf thief in a straw hat and a black mask, digging a rare orchid out of a big pot of vines, his sack full.
   kind: person
   skills:
   - [Nature, makes the vines grow around him until he cannot move, Work]
@@ -104,7 +104,7 @@ curios:
   after: He kneels there with bound hands, wrapped in green vines from his knees to his chin, a flower stuck in his hair.
   classic: wrapped in vines
 - name: Marble roses
-  concept: A rose bush in an old stone pot, with every flower turned to thin white marble.
+  concept: A rose bush in an old stone pot, every flower turned to thin white marble with glittering veins of pure gold.
   kind: thing
   skills:
   - [Artistry, "takes the flowers off with a sculptor's finest chisel", Work]
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: [Long green pool, Stone dog walk]
   after: The white flowers are pressed flat in the shape of a sleeper.
-- name: Garden map
-  concept: A big painted map of the maze on two wooden posts, with a little picture of every statue on it.
-  kind: thing
+- name: Sleeping stone dogs
+  concept: Four stone guard dogs asleep in a heap around an iron post, their open collars and chains hanging ready on it.
+  kind: animal
   skills:
-  - [Survival, "finds footprints of stone, and marks every statue that has moved", Work]
-  - [Lore, "knows the old garden books, and marks which statues are alive", Work]
+  - [Survival, creeps from dog to dog and closes the collars without a sound, Work]
+  - [Animal Handling, scratches each one behind its stone ears and puts its collar on, Work]
   holds: [next fight easier]
   rooms: [Round garden door, Stone face maze]
-  after: Thick red crosses are painted over a dozen of the little statues.
+  after: The four stone dogs sleep on, each with a thick iron collar on, all of them chained short to the post.
 - name: Bursting seed pods
-  concept: A tall green bush with fat red seed pods that burst with a bang and shoot hard black seeds in all directions.
+  concept: A tall green bush with fat red seed pods, bursting with a bang and firing hard black seeds right across the way.
   kind: thing
   skills:
   - [Nature, "makes all the pods burst at once, while everybody hides behind a statue", Attack]
@@ -168,14 +168,14 @@ curios:
   rooms: [Lawn of statues, Stone audience, Fountain court]
   after: It sits on the vase without a sound, its beak shut and its head tilted.
 - name: Marble discus thrower
-  concept: A living marble athlete on a round base, turning on his heel with a heavy stone discus, about to throw it at anybody.
+  concept: A living marble athlete on a round base, a stack of stone discs beside him, hurling one after the other right across the way.
   kind: person
   skills:
   - [Athletics, catches the discus and brings it back to him with a bow, Work]
   - [Negotiation, declares him the winner of the games, Talk]
   holds: ["danger: one injury"]
   rooms: [Stone audience, Fountain court]
-  after: He stands proudly on his base with the discus under one arm and waves to an audience.
+  after: He stands proudly on his base beside his stack, the last discus under one arm, and waves to an audience.
 - name: Overgrown gate
   concept: A tall iron garden gate between two stone posts, sewn shut by ivy as thick as an arm.
   kind: thing

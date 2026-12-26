@@ -152,7 +152,7 @@
   },
   {
    "name": "Box among white bricks",
-   "concept": "A neat stack of white bricks, one of which is really a small locked box, painted white.",
+   "concept": "A neat stack of white bricks, one of which has a lock and hinges, for it is really a small box, painted white.",
    "kind": "thing",
    "skills": [
     [
@@ -202,7 +202,7 @@
   },
   {
    "name": "False prophet",
-   "concept": "A bearded man with a golden wire halo on a stick behind his head, selling paper tickets to heaven from a wheelbarrow.",
+   "concept": "A bearded man with a golden wire halo on a stick behind his head, selling paper tickets to heaven, his wheelbarrow already full of purses.",
    "kind": "person",
    "skills": [
     [
@@ -329,17 +329,17 @@
   },
   {
    "name": "Crane with a brick net",
-   "concept": "A small wooden crane with a net full of bricks on its long rope, all ready to be dropped on the guards' heads.",
+   "concept": "A small wooden crane with a net full of bricks, hanging right above an angel guard who has fallen asleep on a stool.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "cuts the rope just when the guards pass below",
+     "cuts the rope through with one blow",
      "Attack"
     ],
     [
      "Ranged",
-     "shoots the rope through just when the guards pass below",
+     "shoots the rope through",
      "Attack"
     ]
    ],
@@ -350,11 +350,11 @@
     "Ramp around the tower",
     "Village on the tower"
    ],
-   "after": "The cut end of the rope dangles from the crane, and the net of bricks is gone."
+   "after": "The cut rope dangles from the crane over a heap of bricks, from which a dizzy angel guard sticks out his head."
   },
   {
    "name": "Quarrelling builders",
-   "concept": "An orc man and a catfolk woman on a heap of rubble, throwing bricks because neither understands a word of the other.",
+   "concept": "An orc man and a catfolk woman, shouting in two languages and throwing a hail of bricks at each other right across the whole path.",
    "kind": "person",
    "skills": [
     [
@@ -375,7 +375,7 @@
     "Builders' tent town",
     "Hall of arches"
    ],
-   "after": "They sit side by side on the heap of rubble, shaking hands and laughing."
+   "after": "They stand side by side among the bricks, shaking hands and laughing."
   },
   {
    "name": "Foreman with a horn",
@@ -404,7 +404,7 @@
   },
   {
    "name": "Overloaded elephant",
-   "concept": "An angry grey elephant with a mountain of stone blocks tied on its back, swinging its long tusks.",
+   "concept": "An angry grey elephant with stone blocks piled high on its back, sweeping its long tusks from side to side across the whole path.",
    "kind": "animal",
    "skills": [
     [
@@ -429,7 +429,7 @@
   },
   {
    "name": "Broken lift",
-   "concept": "A wooden lift between two tall posts, hanging crooked just above the ground because one of its chains has snapped.",
+   "concept": "A broken wooden lift between two tall posts, its big platform hanging down on edge from one chain and closing the way like a wall.",
    "kind": "thing",
    "skills": [
     [
@@ -451,7 +451,7 @@
     "Village on the tower",
     "Floor in the clouds"
    ],
-   "after": "The lift hangs level on two whole chains, its little gate open.",
+   "after": "The platform hangs level on two whole chains high above the ground, and the way between the posts is free.",
    "classic": "broken lift"
   }
  ]

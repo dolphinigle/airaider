@@ -229,7 +229,7 @@
   },
   {
    "name": "Clockwork parts",
-   "concept": "An open iron-bound crate as high as a person's waist, heaped with shining gears, springs and screws.",
+   "concept": "An open iron-bound crate as high as a person's waist, heaped with glittering gears, springs and screws that glow softly blue.",
    "kind": "thing",
    "skills": [
     [
@@ -329,19 +329,19 @@
    "after": "Its brass arms hang down with empty hands, and the lamp is dark."
   },
   {
-   "name": "Barrel of magnets",
-   "concept": "An open barrel full of big red horseshoe magnets, with spoons, nails and a frying pan sticking to its sides.",
+   "name": "Guards on a magnet",
+   "concept": "A red horseshoe magnet taller than a person, two clockwork guards with angry red eyes stuck to it, reaching in vain for their axes.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "knows magnet stone, and picks out the strongest for everyone",
+     "knocks the wind-up keys out of their bellies with a pickaxe",
      "Work"
     ],
     [
      "Ranged",
-     "shows everyone how to throw them into a machine's gears",
-     "Work"
+     "shoots the wind-up keys out of their bellies",
+     "Attack"
     ]
    ],
    "holds": [
@@ -351,11 +351,11 @@
     "Enchanted forge",
     "Spring and screw shop"
    ],
-   "after": "The barrel is empty, and the spoons and nails have fallen to the ground around it."
+   "after": "The two guards hang limp on the magnet with dark eyes, and their wind-up keys lie on the ground."
   },
   {
    "name": "Ticking bomb",
-   "concept": "A round black bomb as high as a person's waist on a small iron stand, with a ticking clock and many coloured wires.",
+   "concept": "A waist-high round black bomb on an iron stand, its clock one tick before twelve, sparks shooting from its wires right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Watching street lamp",
-   "concept": "A brass street lamp, twice as high as a person, with one big red glass eye that looks down at everyone below.",
+   "concept": "A brass street lamp, twice as high as a person, staring down with one big red eye, the alarm bell on its head already swinging.",
    "kind": "thing",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Broken brass gate",
     "Copper leaf park"
    ],
-   "after": "Its glass eye is pitch black, and its head hangs down."
+   "after": "Its glass eye is pitch black, its head hangs down, and the bell is still."
   },
   {
    "name": "Iron-eating beast",
-   "concept": "A scaly brown beast as big as a boar, chewing on a bent sword and looking hungrily at the squad's armour.",
+   "concept": "A scaly brown beast as big as a boar, a bent sword before its feet, snapping at the armour of everyone who passes.",
    "kind": "animal",
    "skills": [
     [

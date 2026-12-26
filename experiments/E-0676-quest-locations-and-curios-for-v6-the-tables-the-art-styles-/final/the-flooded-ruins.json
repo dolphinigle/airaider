@@ -128,12 +128,12 @@
  "curios": [
   {
    "name": "Golden sun mosaic",
-   "concept": "A broken piece of temple wall as high as a person, with a sun of little golden stones on it.",
+   "concept": "A broken piece of temple wall as high as a person, with a great shining sun of thick gold pieces on it.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "chisels the golden stones out one by one",
+     "chisels the gold pieces out one by one",
      "Work"
     ],
     [
@@ -149,11 +149,11 @@
     "Blue fish baths",
     "Drowned city gate"
    ],
-   "after": "The sun on the wall is bare grey mortar, without one golden stone."
+   "after": "The sun on the wall is bare grey mortar, without one piece of gold."
   },
   {
    "name": "Shrine with stone block",
-   "concept": "A flat stone base with a heavy block to push, a raised square plate, and a small shrine with a box behind its bars.",
+   "concept": "A small stone shrine with a shining treasure box behind its bars, a heavy stone block and a raised square plate in front of it.",
    "kind": "thing",
    "skills": [
     [
@@ -179,7 +179,7 @@
   },
   {
    "name": "Archer in two buckets",
-   "concept": "A catfolk woman with a bow on her back, standing with each foot in a wooden bucket, because she hates wet feet.",
+   "concept": "A catfolk woman with a bow on her back, wobbling with each foot in a wooden bucket and waving to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Jelly drinking wine",
-   "concept": "A clear green jelly as high as a person's chest, drinking from a golden goblet, the red wine swirling around in its belly.",
+   "concept": "A clear green jelly as high as a person's chest, holding up a big golden goblet set with rubies, red wine in its belly.",
    "kind": "animal",
    "skills": [
     [
@@ -330,7 +330,7 @@
   },
   {
    "name": "Frosty winter god",
-   "concept": "A white marble statue of the god of winter with real frost on his beard, cold mist flowing from his raised hands.",
+   "concept": "A white marble statue of the god of winter, icy mist streaming from his hands and freezing a slime at his feet.",
    "kind": "thing",
    "skills": [
     [
@@ -351,11 +351,11 @@
     "Jelly-capped columns",
     "Sunken theatre"
    ],
-   "after": "He is a plain white statue now, without frost and mist."
+   "after": "He is a plain white statue now, without mist, the slime a cracked block of ice at his feet."
   },
   {
    "name": "Arch held by jelly",
-   "concept": "A free-standing stone arch with all its blocks loose, held together only by sagging yellow jelly.",
+   "concept": "An old stone arch over the path, its loose blocks crashing down one after another out of sagging yellow jelly.",
    "kind": "thing",
    "skills": [
     [
@@ -380,12 +380,12 @@
   },
   {
    "name": "Jelly double",
-   "concept": "A soldier made of clear blue jelly, who copies every move of the squad to use it in the next fight.",
+   "concept": "A soldier made of clear blue jelly, splitting in two, a second one already climbing out of its back.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "dances so wildly that it loses its shape while copying",
+     "dances so wildly before it that it loses its shape",
      "Work"
     ],
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Statue with jelly arms",
-   "concept": "A marble hero with broken-off arms, who has grown two huge red jelly arms with raised fists.",
+   "concept": "A marble hero with two huge red jelly arms, slamming their fists down onto the path again and again.",
    "kind": "thing",
    "skills": [
     [

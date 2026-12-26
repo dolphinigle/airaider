@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "Biting grand piano",
-   "concept": "A black grand piano on lion's feet, snapping its lid like a mouth, its keys grown into long white teeth.",
+   "concept": "A black grand piano on lion's feet in the middle of the way, snapping its lid full of long white teeth at everybody who passes.",
    "kind": "thing",
    "skills": [
     [
@@ -156,17 +156,17 @@
   },
   {
    "name": "Giant music box",
-   "concept": "A music box as big as a wardrobe, its doors open on a whole orchestra of tiny golden musicians, stuck halfway through a tune.",
+   "concept": "A music box as big as a wardrobe, tiny golden musicians on its roof, its open doors showing a soft bed with white pillows.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "files the rust off its gears, and its gentle melody closes every wound",
+     "files the rust off its gears, and it plays everyone into a healing sleep",
      "Work, then all Rest"
     ],
     [
      "Lore",
-     "knows it as an old healing music box and winds it up in the right order",
+     "winds it up in the right order, and it plays everyone into a healing sleep",
      "Work, then all Rest"
     ]
    ],
@@ -177,17 +177,17 @@
     "Star's dressing room",
     "Corridor of golden doors"
    ],
-   "after": "All the tiny golden musicians have stood up and stand in a deep bow.",
+   "after": "The bed in it is rumpled, and all the tiny golden musicians on its roof stand in a deep bow.",
    "classic": "music box"
   },
   {
-   "name": "Vain tenor",
-   "concept": "A dragonkin man with a tall collar, red words glowing on his chest, wearing the old stage curtain as a cloak and bowing to nobody.",
+   "name": "Thieving tenor",
+   "concept": "A dragonkin man with a tall collar, the old red stage curtain around his shoulders as a cloak, hiding stolen golden candlesticks under it.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "steals up behind him during a bow and rolls him up in his cloak",
+     "steals up behind him and rolls him up in his cloak",
      "Walk"
     ],
     [
@@ -203,7 +203,7 @@
     "Torn velvet rows",
     "Mirror foyer"
    ],
-   "after": "He is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted.",
+   "after": "He is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted, the candlesticks at his feet.",
    "classic": "wrapped in own curtain or flag"
   },
   {
@@ -334,7 +334,7 @@
   },
   {
    "name": "Lady with opera glasses",
-   "concept": "A skeleton in a silk gown on a velvet chair, still holding golden opera glasses with pearls up to its face.",
+   "concept": "A skeleton in a silk gown on a velvet chair, holding up big golden opera glasses covered with pearls and sparkling diamonds.",
    "kind": "thing",
    "skills": [
     [
@@ -359,18 +359,18 @@
    "after": "The skeleton sits there with its bony hand in the air, and the golden opera glasses are gone."
   },
   {
-   "name": "Rack of angel wings",
-   "concept": "A clothes rack with white feather wings and golden wire halos from an old play, for devils are afraid of angels.",
+   "name": "Guard in the trapdoor",
+   "concept": "A low wooden stage with an armoured devil guard stuck in its trapdoor up to his chest, his sword lying out of reach.",
    "kind": "thing",
    "skills": [
     [
-     "Spirit",
-     "blesses the wings until they shine, and everyone gets a pair to wear",
-     "Work"
+     "Ranged",
+     "shoots through the rope of the trapdoor, and it slams shut",
+     "Attack"
     ],
     [
-     "Lore",
-     "knows how real angels dress, and fits everyone out from halo to hem",
+     "Crafting",
+     "turns the crank of the trapdoor until it is shut",
      "Work"
     ]
    ],
@@ -381,11 +381,11 @@
     "Star's dressing room",
     "Forest of painted scenery"
    ],
-   "after": "The clothes rack is empty, and a few white feathers lie under it."
+   "after": "The trapdoor is shut tight, and only the tips of his two horns stick out through the boards."
   },
   {
    "name": "Runaway storm machine",
-   "concept": "A brass stage machine with a big crank and a funnel, throwing real lightning and hail in all directions.",
+   "concept": "A brass stage machine with a big crank and a funnel, blasting real lightning and hailstones right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -410,7 +410,7 @@
   },
   {
    "name": "Booing old ghosts",
-   "concept": "Two pale old gentlemen's ghosts with top hats in a golden theatre box on the ground, booing so loudly that everyone can hear.",
+   "concept": "Two pale old gentlemen's ghosts with top hats in a golden theatre box, pointing at the squad and blowing whistles for the guards.",
    "kind": "person",
    "skills": [
     [

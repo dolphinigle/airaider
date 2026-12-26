@@ -179,7 +179,7 @@
   },
   {
    "name": "Sailor with long beard",
-   "concept": "A strong man in a ragged sailor's shirt, with a beard down to his belt, sitting on a barrel and fishing in a bucket.",
+   "concept": "A strong, ragged sailor with a beard down to his belt, kneeling on an old raft and stretching out both arms to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -200,7 +200,7 @@
     "Driftwood village",
     "Pool of lost ships"
    ],
-   "after": "He sits on the barrel with a big grin and a sea bag over his shoulder, the fishing rod thrown away.",
+   "after": "He stands on the old raft with a big grin, a sea bag over his shoulder.",
    "classic": "stranded sailor"
   },
   {
@@ -229,8 +229,8 @@
    "after": "He sits roped to the wooden mermaid by his chest and wrists, cheek to cheek, with a sour face and a fish in his lap."
   },
   {
-   "name": "Giant loose tooth",
-   "concept": "A yellow tooth as tall as a person, standing crooked in a lump of pink gum.",
+   "name": "Giant pearl tooth",
+   "concept": "A giant tooth as tall as a person, shimmering pink and gold like a pearl, standing crooked in a lump of gum.",
    "kind": "thing",
    "skills": [
     [
@@ -330,17 +330,17 @@
   },
   {
    "name": "Barrel of salt",
-   "concept": "A wide open barrel full of white salt, with a wooden scoop in it and a heap of little cloth bags beside it.",
+   "concept": "A wide open barrel of white salt, and before it three monster leeches, shrivelled up like raisins where the salt has touched them.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "mixes the salt with lime, so that it burns slimy skin, and fills the bags",
+     "mixes the salt with lime, so that it burns slimy skin twice as much, and gives everyone a bag",
      "Work"
     ],
     [
      "Survival",
-     "fills a bag for everyone, for slimy things hate salt",
+     "fills a bag of salt for everyone to throw at slimy monsters",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Driftwood village",
     "Acid pool cave"
    ],
-   "after": "The barrel is empty except for a few white grains, and the bags are gone."
+   "after": "The barrel is empty except for a few white grains, and the three shrivelled leeches lie before it."
   },
   {
    "name": "Acid spout",
-   "concept": "A fat pink lump with a round mouth on its top, spitting drops of green acid on all sides.",
+   "concept": "A fat pink lump with a round mouth on its top, spraying a fountain of green acid down on the whole path.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Beating heart in a box",
-   "concept": "An open iron box on an old barrel, with a big red heart in it that beats so loudly that every monster hears it.",
+   "concept": "An open iron box with a big red heart that thumps like an alarm drum, tentacles around it opening their eyes one by one.",
    "kind": "thing",
    "skills": [
     [
@@ -401,12 +401,12 @@
     "Rib hall",
     "Windy lung cave"
    ],
-   "after": "The heart lies in its open box, small, grey and quiet.",
+   "after": "The heart lies in its open box, small, grey and quiet, and the tentacles around it are asleep.",
    "classic": "beating heart in a box"
   },
   {
    "name": "Giant leech",
-   "concept": "A fat black leech as big as a horse, rearing up and showing a round mouth full of little teeth.",
+   "concept": "A fat black leech as big as a horse, throwing itself across the path at everybody who passes, its round mouth full of teeth.",
    "kind": "animal",
    "skills": [
     [

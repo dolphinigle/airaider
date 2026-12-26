@@ -83,7 +83,7 @@ curios:
   rooms: [Letter-reading office, Secret cellar]
   after: There is an empty place in the middle of the shelf, between the parcels.
 - name: Man in false beard
-  concept: An elf man with a crooked false beard, sitting beside a wooden post with a wanted poster of his own face on it.
+  concept: An elf man with a crooked false beard, crouching behind a post with a wanted poster of his own face, begging for help.
   kind: person
   skills:
   - [Leadership, tells him that a man like him should fight and not hide, Talk]
@@ -138,18 +138,18 @@ curios:
   holds: [heals the squad]
   rooms: ["Soldiers' taproom", Street of sandbags]
   after: The stove is cold, and all seven baskets are empty.
-- name: Board of wanted posters
-  concept: A wooden notice board on two posts, covered all over with wanted posters of different faces.
-  kind: thing
+- name: Soldier stuck to board
+  concept: A soldier in a blue coat stuck by his back to a board of wanted posters, his paste bucket upside down on his head.
+  kind: person
   skills:
-  - [Artistry, "paints over every face, so that the soldiers hunt their own captain", Work]
-  - [Roguery, "swaps them for posters of the soldiers' own captain", Work]
+  - [Artistry, pastes him over with posters as neatly as a wall, Work]
+  - [Roguery, pastes him over with posters before he gets one hand free, Work]
   holds: [next fight easier]
   rooms: [Poster printing shop, Guarded town gate, Street of sandbags]
-  after: Every poster on the board shows the same captain with a huge black moustache.
+  after: He hangs on the board, pasted over with wanted posters from his neck to his boots, and only his cross eyes move.
   classic: notice board with wanted posters
 - name: Runaway printing press
-  concept: A big iron printing press, clattering away by itself and flinging lead letters in all directions.
+  concept: A big iron printing press clattering away by itself, spitting a hail of sharp lead letters right across the path.
   kind: thing
   skills:
   - [Crafting, jams an iron bar into its wheel, Work]

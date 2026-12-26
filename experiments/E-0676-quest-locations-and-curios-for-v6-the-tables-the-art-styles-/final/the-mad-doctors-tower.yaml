@@ -102,7 +102,7 @@ curios:
   after: He stands beside the three-armed dummy in a tight white straitjacket, with an offended face.
   classic: mad inventor; straitjacket
 - name: Lightning in a bottle
-  concept: A glass bottle as high as a person in an iron stand, with a whole bolt of lightning twisting inside it.
+  concept: A corked glass bottle as high as a person in an iron stand, a golden bolt of lightning floating in it, glittering like a jewel.
   kind: thing
   skills:
   - [Alchemy, draws the lightning off into small thick flasks, Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Doctor's waiting room", Ward of odd beds]
   after: It beams with joy and holds up the empty core of its roll of bandage.
-- name: Golem building plan
-  concept: A big drawing of a stitched golem on an easel, with all its seams, screws and cables.
+- name: Golem without his head
+  concept: A huge stitched golem guard on a stool, his head not sewn on yet but sitting asleep in his own lap.
   kind: thing
   skills:
-  - [Lore, reads the plan and marks the weak spots for everyone, Work]
-  - [Melee, "shows everyone where a blow will hurt it most, and marks the spots", Work]
+  - [Lore, "reads the doctor's plan upside down and sews the head on back to front", Work]
+  - [Roguery, lifts the head out of his lap and sews it on back to front before he wakes, Work]
   holds: [next fight easier]
   rooms: [Golem stitching room, "Doctor's messy bedroom"]
-  after: The drawing has four thick red crosses on it.
+  after: He sits on the stool with his head on back to front, looking very confused.
 - name: Sparking copper coil
-  concept: A tall copper coil with a shining ball on top, throwing blue lightning in all directions, a thick cable at its foot.
+  concept: A tall copper coil with a shining ball on top and a thick cable at its foot, throwing blue lightning right across the way.
   kind: thing
   skills:
   - [Ranged, shoots through the cable from a safe distance, Attack]
@@ -158,16 +158,16 @@ curios:
   after: The coil stands dark and still, and its cable is cut in two.
   classic: lightning coil
 - name: Shouting head in jar
-  concept: A bald man's head with a big moustache in a glass jar on a small table, shouting for the doctor.
+  concept: A bald, angry head with a big moustache in a glass jar on a small table, shouting into a brass horn to call the golems.
   kind: person
   skills:
   - [Tailoring, "makes a fine tall hat for him, which he has always missed", Work]
   - [Negotiation, buys his silence with a fine tall hat, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Doctor's waiting room", Copper cable stairs]
-  after: He smiles with his lips shut, and a fine tall hat stands on top of his jar.
+  after: He smiles with his lips shut, a fine tall hat on top of his jar and the brass horn lying on its side.
 - name: Crocodile on chicken legs
-  concept: A crocodile's head and body stitched onto two long chicken legs with small wings, snapping its jaws.
+  concept: A crocodile stitched onto two long chicken legs, standing in the middle of the way and snapping its huge jaws at everybody who passes.
   kind: animal
   skills:
   - [Animal Handling, scratches it under the chin until it settles down like a hen, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Storm hill, Tower door steps]
   after: It sits on the ground like a hen, its long head hidden under one little wing.
 - name: Fence of lightning
-  concept: Two iron posts with copper wires between them, crackling with blue lightning and closing the way.
+  concept: Two iron posts with a thick net of copper wires between them, blue lightning filling the whole way from one post to the other.
   kind: thing
   skills:
   - [Magic, sends the lightning back up into the clouds and snaps the wires, Attack]

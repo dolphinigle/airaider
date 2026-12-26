@@ -122,7 +122,7 @@ curios:
   after: The three dummies stand there bare.
   classic: fine dresses
 - name: Ghostly instruments
-  concept: A golden violin, a flute and a cello on three chairs, playing by themselves in blue ghost light.
+  concept: A violin, a flute and a cello of pure gold, set with jewels, playing by themselves on three velvet chairs in blue ghost light.
   kind: thing
   skills:
   - [Artistry, plays along and brings the endless tune to its end, Work]
@@ -140,44 +140,44 @@ curios:
   holds: [heals the squad]
   rooms: [White flower terrace, "Vampires' game room"]
   after: Only bones, crumbs and empty plates are left on the table.
-- name: Stand of ball masks
-  concept: A golden stand like a small tree, hung with elegant black and red masks.
-  kind: thing
+- name: Chained winged horse
+  concept: A white winged horse chained to a post by the vampires, tearing at its chains and trampling a vampire's top hat and cane.
+  kind: animal
   skills:
-  - [Artistry, "puts masks on everyone and teaches them to walk like vampires", Work]
-  - [Lore, "picks the masks of old families, so that the squad passes for guests", Work]
+  - [Animal Handling, calms it with a low voice and opens its bridle and chains, Work]
+  - [Lore, "speaks the old word that wakes its magic, and it bursts its chains", Talk]
   holds: [next fight easier]
-  rooms: [Ball dressing room, "Guests' cloakroom"]
-  after: The golden stand is bare.
-- name: Cake with a fuse
-  concept: A white cake with five layers, as high as a person, with a thick burning fuse sparkling on its top.
+  rooms: [Carriage drive, Red palace stairs, Bridge between the towers]
+  after: It stands free with spread wings and shining eyes, ready for battle, the broken chains under its hooves.
+- name: Firework cake
+  concept: A white cake with five layers, as high as a person, firework rockets and burning sparks shooting out of its top right across the path.
   kind: thing
   skills:
-  - [Cooking, cuts off the top layer with the fuse in it, Work]
-  - [Melee, slices off the top and the fuse with one stroke, Attack]
+  - [Cooking, cuts off the top layer with all the fireworks in it, Work]
+  - [Melee, slices off the top and the fireworks with one stroke, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Hall of music boxes, Red palace stairs]
-  after: The top of the cake is cut off flat, and there is no fuse and no spark on it.
-- name: Vampire dance partner
-  concept: A pale countess in a black gown with fangs, a black fan in one hand, holding out the other and expecting a dance.
+  after: The top of the cake is cut off flat, and there is no firework and no spark on it.
+- name: Countess with blood jug
+  concept: A pale countess with fangs, pouring glowing red blood from a golden jug for two armed vampire guards, whose eyes begin to burn.
   kind: person
   skills:
-  - [Artistry, dances with her so well that she is content, Work]
-  - [Negotiation, turns her down with so many compliments that she is flattered, Talk]
+  - [Artistry, dances with her so wildly that the jug flies out of her hand, Work]
+  - [Negotiation, pays her such compliments that she forgets the guards and drops the jug, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Hall of music boxes, White flower terrace]
-  after: She smiles contentedly, both hands on her open black fan.
+  after: She smiles behind her black fan, the golden jug lies empty on the ground, and the two guards stand there pale and yawning.
 - name: Clockwork dancer
-  concept: A metal dancer as tall as a person, on one toe, with a skirt of sharp blades and a big key in her back.
+  concept: A metal dancer as tall as a person, spinning on one toe across the path, her skirt of sharp blades whirling around her.
   kind: thing
   skills:
   - [Crafting, waits for the right moment and pulls the key out, Work]
   - [Ranged, shoots the key out of her back, Attack]
   holds: ["danger: one injury"]
   rooms: [Ball dressing room, Little concert hall]
-  after: She stands bent forward with hanging arms, and the key is gone from her back.
-- name: Doorman with a rope
-  concept: A tall pale doorman in a red coat, standing with folded arms behind a velvet rope between two golden posts.
+  after: She stands bent forward with hanging arms, quite still, and there is a small dark keyhole in her back.
+- name: Doorman at golden doors
+  concept: A tall pale doorman in a red coat, standing with folded arms before two closed golden doors that fill the whole way.
   kind: person
   skills:
   - [Roguery, shows him a forged invitation, Work]
@@ -185,4 +185,4 @@ curios:
   - [Leadership, announces the squad as very important guests, Talk]
   holds: ["danger: the quest ends"]
   rooms: [Carriage drive, Red palace stairs, Bridge between the towers]
-  after: He bows and points the way, and the rope hangs open from one post.
+  after: He bows and points the way, and both golden doors stand wide open.

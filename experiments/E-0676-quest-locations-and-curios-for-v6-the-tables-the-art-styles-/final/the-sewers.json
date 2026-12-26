@@ -329,7 +329,7 @@
   },
   {
    "name": "Rusted valve",
-   "concept": "A big hand wheel, red with rust, on a thick upright water pipe with a wide, dry spout.",
+   "concept": "A big rusty hand wheel on a thick water pipe, a thin jet of clean water from its spout already washing a slime away.",
    "kind": "thing",
    "skills": [
     [
@@ -350,22 +350,22 @@
     "Drain below the street",
     "Blue lamp tunnel"
    ],
-   "after": "Clean water shoots out of the spout in a strong jet, to wash the slimes away.",
+   "after": "Clean water shoots out of the spout in a strong jet, and the slime is gone.",
    "classic": "rusted valve"
   },
   {
-   "name": "Bulging pipe",
-   "concept": "A bent iron pipe rising out of the ground, swollen like a sausage, with purple slime spraying from its seams.",
+   "name": "Wild water wheel",
+   "concept": "A sewer water wheel spinning wildly between two posts, flinging broken bottles and rusty nails right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "sews a tight sleeve of waxed cloth around it",
+     "throws a long roll of strong cloth into its spokes, and it winds itself up",
      "Work"
     ],
     [
      "Crafting",
-     "wraps every crack in waxed cloth and rope",
+     "throws a rope and a bale of rags into its spokes, and it winds itself up",
      "Work"
     ]
    ],
@@ -376,7 +376,7 @@
     "Pipe and valve room",
     "Blue lamp tunnel"
    ],
-   "after": "The pipe is wrapped tightly in waxed cloth, and not a drop comes out."
+   "after": "The wheel stands still, wound up tightly in cloth and rope."
   },
   {
    "name": "Tub of sweet rubbish",
@@ -405,7 +405,7 @@
   },
   {
    "name": "Crocodile in a washtub",
-   "concept": "A round wooden washtub overflowing with white soap foam, the wide open jaws of a white crocodile rising out of it.",
+   "concept": "A white crocodile bursting out of a round washtub of soap foam, its wide jaws snapping shut right over the path.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Wall of old fat",
-   "concept": "A high grey lump of old kitchen fat, rags and bones, stuck between two brick pillars and blocking the way.",
+   "concept": "A high grey lump of old kitchen fat, rags and bones, stuck between two brick pillars right across the way.",
    "kind": "thing",
    "skills": [
     [

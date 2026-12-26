@@ -153,7 +153,7 @@
   },
   {
    "name": "Little spirit house",
-   "concept": "A tiny reed house on a post, the home of the village spirits, with incense at its open door and a small box inside.",
+   "concept": "A small locked box filling the open door of a tiny reed spirit house on a post, incense sticks smoking on both sides.",
    "kind": "thing",
    "skills": [
     [
@@ -174,7 +174,7 @@
     "Street on stilts",
     "Lake lookout"
    ],
-   "after": "The incense has burned down, and the little house is empty of its box."
+   "after": "The incense has burned down, and the open door of the little house is empty."
   },
   {
    "name": "Knight who cannot swim",
@@ -330,19 +330,19 @@
    "after": "The log is half empty and muddy, and the little fish at its bottom are fat and round."
   },
   {
-   "name": "Blue poison frog",
-   "concept": "A bright blue frog as big as a cat on a tree stump, shining drops of poison all over its back.",
-   "kind": "animal",
+   "name": "Guard on wobbly stilts",
+   "concept": "A guard of the tribe with a spear on two tall, thin stilts, waving his arms wildly to keep his balance.",
+   "kind": "person",
    "skills": [
     [
      "Alchemy",
-     "wipes the poison into a bottle, for everyone's blades",
+     "pours slippery oil under the stilts, and both slide away",
      "Work"
     ],
     [
      "Ranged",
-     "rolls everyone's arrows gently over its back",
-     "Work"
+     "shoots one of the stilts in two",
+     "Attack"
     ]
    ],
    "holds": [
@@ -352,11 +352,11 @@
     "Zigzag fish fences",
     "Duck village"
    ],
-   "after": "It sits on the stump with a dry back and half-closed eyes."
+   "after": "He sits on the ground with a dazed face and stars before his eyes, the broken stilts and his spear around him."
   },
   {
    "name": "Hut about to fall",
-   "concept": "A tiny reed hut on four stilts, one of them cracked right through, so that it is about to fall over.",
+   "concept": "A tiny reed hut on four cracked stilts, tilted far over, pots, stones and heavy boards raining out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Guard crane",
-   "concept": "A grey crane dozing on one leg above a bronze bowl, a stone in its other foot that will ring loudly if it falls.",
+   "concept": "A startled grey crane on one leg above a bronze bowl, a heavy stone just slipping out of its other foot to ring the alarm.",
    "kind": "animal",
    "skills": [
     [

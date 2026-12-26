@@ -177,8 +177,8 @@
    "after": "Only the round bottle stands there, with its cork in and a little blue smoke inside."
   },
   {
-   "name": "Floating palace guard",
-   "concept": "A catfolk woman in guard's silks, who wished to be as light as a feather, floating feet up and clinging to a heavy brass pot.",
+   "name": "Floating woman",
+   "concept": "A catfolk woman in traveller's clothes, floating feet up in the air, clinging to a heavy brass pot and calling for help.",
    "kind": "person",
    "skills": [
     [
@@ -203,7 +203,7 @@
   },
   {
    "name": "Wicked royal adviser",
-   "concept": "A thin man with a pointed black beard and a very tall turban, smiling on a cushion beside a brass water pipe.",
+   "concept": "A thin man with a pointed black beard and tall turban, at a brass water pipe, dripping poison into the king's golden cup.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Hardened blue smoke",
-   "concept": "A curl of blue smoke from a genie's lamp, twice as high as a person, which has turned as hard and clear as glass.",
+   "concept": "A slender curl of a genie's blue smoke, twice as high as a person, turned as hard and clear as sapphire and sparkling.",
    "kind": "thing",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Shy flying carpet",
-   "concept": "A small red carpet with golden tassels, rearing up like a nervous horse, tied to a brass post by a cord.",
+   "concept": "A small red flying carpet with golden tassels and jewels along its edges, hovering above a brass post to which it is tied.",
    "kind": "thing",
    "skills": [
     [
@@ -305,17 +305,17 @@
   },
   {
    "name": "Genie in a lamp",
-   "concept": "A handsome blue genie rising out of an old brass lamp from the waist up, his arms folded, ready to grant one wish.",
+   "concept": "A handsome blue genie rising out of an old brass lamp, holding out a golden tray of steaming soup, fruit and bandages.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "haggles until one wish is enough to heal the whole squad",
+     "haggles until one wish is enough to feed and heal the whole squad",
      "Talk"
     ],
     [
      "Lore",
-     "words the wish so exactly that nothing can go wrong, and everyone is healed",
+     "words the wish so exactly that everyone is healed",
      "Talk"
     ]
    ],
@@ -326,22 +326,22 @@
     "Palace treasury",
     "Gate of golden genies"
    ],
-   "after": "The genie bows with a satisfied smile, one hand on his heart, golden sparks around his fingers.",
+   "after": "The genie bows with a satisfied smile, one hand on his heart, the golden tray in his other hand empty.",
    "classic": "genie's lamp"
   },
   {
-   "name": "King's writing desk",
-   "concept": "A low golden writing desk with a feather pen, papers and the big royal seal, everything that a royal order needs.",
+   "name": "Statue with magic arms",
+   "concept": "A golden statue of a smiling genie, holding out a flaming sword and a shining silver shield to whoever comes.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "copies the king's writing, and an order sends half the guards to bed",
+     "dances the old genie dance, and the golden hands open",
      "Work"
     ],
     [
      "Roguery",
-     "changes two words in an old order and seals it again, and the guards go to bed",
+     "loosens the golden fingers one after the other",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Silk curtain corridor",
     "Palace treasury"
    ],
-   "after": "The pen lies in a blot of ink, the papers are gone and the seal is red with fresh wax."
+   "after": "The statue still smiles and holds out two empty golden hands."
   },
   {
    "name": "Sandstorm in a bottle",
-   "concept": "A glass bottle as tall as a person with a sandstorm raging inside, its cork half out and hot sand shooting past it.",
+   "concept": "A glass bottle as tall as a person, leaning on a stand, a raging sandstorm blasting out of its neck right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "jumps on the cork until it sits tight",
+     "presses the big cork into its neck with both shoulders",
      "Work"
     ],
     [
      "Survival",
-     "ties a cloth over eyes and mouth, and hammers the cork back in",
+     "ties a cloth over eyes and mouth, and hammers the big cork in",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Road to the golden domes",
     "Balcony over the dunes"
    ],
-   "after": "The cork sits tight in the bottle, and the sand has settled at its bottom."
+   "after": "A big cork sits tight in the neck of the bottle, and the sand has settled at its bottom."
   },
   {
    "name": "Elephant clock",

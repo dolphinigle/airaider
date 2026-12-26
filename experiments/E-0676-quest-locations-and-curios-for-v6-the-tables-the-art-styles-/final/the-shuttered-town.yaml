@@ -111,7 +111,7 @@ curios:
   rooms: [Silver smithy, Garlic market]
   after: The pot is empty with a thin silver edge, and the furnace is cold.
 - name: Butcher's dog
-  concept: A big grey dog with a spiked collar, sitting in front of a wooden rack full of sausages and growling.
+  concept: A wooden rack full of fat sausages and hams, a big grey dog with a spiked collar sitting before it and licking its lips.
   kind: animal
   skills:
   - [Animal Handling, makes friends with it and gives it one sausage, Work]
@@ -166,14 +166,14 @@ curios:
   rooms: [Steep street, Crooked lane]
   after: He stands on his box with a finger on his lips and the bell tucked tightly under his arm.
 - name: Frightened baker
-  concept: A pale woman in a baker's apron behind an overturned table, clutching a wooden stake, sure that the squad are vampires.
+  concept: A frightened woman in a baker's apron in the middle of the path, swinging a long wooden bread shovel at everybody who passes.
   kind: person
   skills:
   - [Cooking, eats a whole clove of garlic in front of her, Work]
   - [Negotiation, asks her calmly to look at their teeth, Talk]
   holds: ["danger: one injury"]
   rooms: [Boarded-up tavern, "Townsfolk's shelter", Silver smithy]
-  after: She leans on the overturned table and laughs with relief, the stake lying on the ground.
+  after: She leans on her bread shovel and laughs with relief.
 - name: Barricade
   concept: A high barricade of carts, doors, chairs and church benches, piled up across the way.
   kind: thing

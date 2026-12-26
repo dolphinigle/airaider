@@ -74,7 +74,7 @@ curios:
   rooms: ["Porters' ledge", Broken stairs]
   after: He stands with one foot on the basket and proudly shows off his strong leg, a small travel bag on his back.
 - name: Smuggler on a sledge
-  concept: A wolfkin man in white furs, sitting on a long wooden sledge and pushing gold cups under its blankets.
+  concept: A wolfkin man in white furs on a long wooden sledge, looking around nervously and hiding stolen gold cups under his blankets.
   kind: person
   skills:
   - [Roguery, creeps up and pulls the luggage straps tight around him, Walk]
@@ -137,21 +137,21 @@ curios:
   rooms: [Banner landing, Broken stairs]
   after: There are only ashes in the golden shield, and the sticks are bare.
   classic: campfire
-- name: Crate of boot spikes
-  concept: An open crate full of iron spikes on leather straps, made for walking on ice.
+- name: Cannon at the guardhouse
+  concept: A big loaded cannon, pointing straight at a small red guardhouse with a golden roof and a dragon on it.
   kind: thing
   skills:
-  - [Smithing, "sharpens the spikes and gives everyone a pair, for the guards have none", Work]
-  - [Crafting, "fits a pair to everyone's boots, so that nobody slips in the fight", Work]
+  - [Smithing, "cleans its rusty lock, lights the fuse and blows the guardhouse down", Work]
+  - [Crafting, "wedges its loose wheels, lights the fuse and blows the guardhouse down", Work]
   holds: [next fight easier]
-  rooms: [First guardhouse, Lamp-lit stair tunnel]
-  after: The crate is empty, except for a few leather straps.
-- name: Leaning beer barrels
-  concept: A pyramid of big beer barrels, held back by one cracked wedge and about to roll.
+  rooms: [First guardhouse, Banner landing]
+  after: The cannon smokes, and the guardhouse is only a heap of red boards.
+- name: Rolling beer barrels
+  concept: Big beer barrels rolling down one after another from a broken stack and crashing right across the path.
   kind: thing
   skills:
-  - [Athletics, lifts the barrels down and stands them up one by one, Work]
-  - [Survival, holds the stack with a rope and lets the barrels down slowly, Work]
+  - [Athletics, catches the barrels and stands them up one by one, Work]
+  - [Survival, stops them with a rope and stands them up one by one, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Spiral stair shaft, "Stonemasons' ledge"]
   after: The barrels stand upright side by side, and not one of them can roll any more.
@@ -166,7 +166,7 @@ curios:
   after: The gong hangs still in the dragon's teeth, and the striker lies on the ground with its cord cut.
   classic: alarm gong
 - name: Porter with a ladder
-  concept: A strong dragonkin woman with a very long ladder on her shoulder, who turns round at every sound and sweeps everybody off their feet.
+  concept: A strong dragonkin woman turning round and round with a very long ladder on her shoulder, sweeping it right across the path.
   kind: person
   skills:
   - [Athletics, "ducks, catches the end of the ladder and stands it upright with her", Work]
@@ -175,7 +175,7 @@ curios:
   rooms: ["Porters' ledge", Banner landing, Spiral stair shaft]
   after: She stands still with a sheepish smile, the ladder upright beside her.
 - name: Guard at red door
-  concept: A dragonkin man in gilded armour in front of a closed red door in its stone frame, holding out his hand for a pass.
+  concept: A dragonkin guard in gilded armour before a closed red door in its stone frame right across the way, holding out his hand.
   kind: person
   skills:
   - [Negotiation, "signs a contract with him about the use of one door, one time", Talk]

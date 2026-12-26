@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: King at cards
-  concept: "A blank-eyed captured king with a crown and a silver collar, playing cards against himself at a small table for a heap of gold."
+  concept: A blank-eyed captured king with a silver collar, playing cards against himself at a small table heaped high with gold coins.
   kind: person
   skills:
   - [Roguery, joins the game with four aces up the sleeve, Work]
@@ -84,7 +84,7 @@ curios:
   rooms: [Purple library, Purple staircase hall]
   after: "The chest of the bust stands open like a cupboard, and there is nothing inside."
 - name: Exiled noble
-  concept: "A proud dragonkin woman in a faded royal coat with torn-off badges, sitting on a stool and polishing a row of black boots."
+  concept: A proud dragonkin woman in a royal coat with torn-off badges on a stool, polishing black boots and looking to the squad for help.
   kind: person
   skills:
   - [Tailoring, sews new badges on her coat, Work]
@@ -94,7 +94,7 @@ curios:
   after: "She sits up as proud as a queen on the stool, shining badges on her coat and the boots kicked over."
   classic: exiled noble
 - name: Queen with a mirror
-  concept: A cold, beautiful queen in black and gold on a stool, asking her hand mirror who is the fairest of all.
+  concept: "A cold, beautiful queen in black and gold on a stool, a mirror in one hand and a glowing thrall's collar ready in the other."
   kind: person
   skills:
   - [Tailoring, measures her for a new gown and ties her hands with the tape, Work]
@@ -104,7 +104,7 @@ curios:
   after: She sits there with a measuring tape wound tightly around her wrists and her crown slipped down over her eyes.
   classic: wicked queen
 - name: Humming tuning fork
-  concept: A silver tuning fork as tall as a person, stuck in a wooden block and humming by itself, purple ripples running up its prongs.
+  concept: A tuning fork as tall as a person, made of glowing white moon silver, stuck upright in a wooden block and humming softly.
   kind: thing
   skills:
   - [Smithing, "grips it with tongs until it falls silent, and pulls it out", Work]
@@ -113,7 +113,7 @@ curios:
   rooms: [Purple staircase hall, Hall of mirrors]
   after: Only the wooden block is left, with a deep hole in it.
 - name: Locked wardrobe
-  concept: "A tall purple wardrobe with a big golden lock, a silk sleeve and the hem of a fur coat caught in its doors."
+  concept: A tall purple wardrobe with a golden lock, so full that silk gowns and fur coats burst out between its bulging doors.
   kind: thing
   skills:
   - [Roguery, picks the golden lock, Work]
@@ -131,26 +131,26 @@ curios:
   holds: [valuable item]
   rooms: [Music salon, Gallery of crowns]
   after: "The tortoise stretches its neck happily, its shell plain and brown again."
-- name: Harpsichord
-  concept: "An elegant golden harpsichord on thin legs, its lid open and two candles burning on it."
+- name: Sofa with hot chocolate
+  concept: A broad velvet sofa with pillows and blankets, a steaming pot of hot chocolate and a plate of cakes on a little table beside it.
   kind: thing
   skills:
-  - [Artistry, plays so gently that everyone rests and forgets the pain, "Work, then all Rest"]
-  - [Spirit, plays a healing hymn for everyone, "Work, then all Rest"]
+  - [Artistry, sings everyone softly to sleep after the hot chocolate, "Work, then all Rest"]
+  - [Spirit, "blesses the hot chocolate, and it heals everyone who drinks it", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Music salon, "Enchanters' card room"]
-  after: "The lid is closed, and the two candles have burnt down."
-- name: "Servants' bells"
-  concept: "A wooden frame with a row of brass bells on wires, with which the enchanters call their guards."
-  kind: thing
+  after: The pot and the plate are empty, and the pillows and blankets on the sofa are crumpled.
+- name: Guard with too many plates
+  concept: A scowling footman guard in armour, trembling under a leaning tower of china plates on both his hands, his spear out of reach.
+  kind: person
   skills:
-  - [Crafting, "crosses the wires, so that the guards run to the wrong rooms", Work]
-  - [Tailoring, "knots all the wires together, so that no bell can ring", Work]
+  - [Roguery, "puts one more plate on top, and the whole tower comes down on him", Work]
+  - [Cooking, "hands him the big soup bowl as well, and the whole tower comes down on him", Work]
   holds: [next fight easier]
   rooms: [Silver tray kitchen, Servants' attic]
-  after: "The wires are tangled into one big knot, and the bells hang crooked."
+  after: He sits dazed in a heap of broken plates up to his chest, a soup bowl over his eyes.
 - name: Staring portrait
-  concept: "A painting of a haughty enchantress on an easel, burning purple rays shooting out of her painted eyes."
+  concept: A painting of a haughty enchantress on an easel, burning purple rays shooting out of her painted eyes right across the way.
   kind: thing
   skills:
   - [Artistry, ducks under the rays and paints over her eyes, Work]
@@ -159,7 +159,7 @@ curios:
   rooms: [Gallery of crowns, Purple library]
   after: "A thick black stripe of paint covers her eyes, and the rays are gone."
 - name: Snapping fox fur
-  concept: A dress stand with a red fox fur around its shoulders, whose head has come alive and snaps at every throat.
+  concept: A dress stand with a red fox fur that has come alive, its head darting out and biting at everyone who passes.
   kind: thing
   skills:
   - [Melee, "hits it hard on the nose, and the spell flies out of it", Attack]

@@ -92,18 +92,18 @@ curios:
   holds: [recruit]
   rooms: [Cracked salt plain, Jetty over dry land, Whale herd skeletons]
   after: She stands on her mended little ship with her goggles pushed up, laughing and waving a packed travel bag.
-- name: Man selling thimbles of water
-  concept: A man in fine silk robes, sitting in the shade of a boulder beside a barrel and selling stolen water by the thimble.
+- name: Water poisoner
+  concept: A sly man in fine silk robes beside a boulder, tipping a bottle with a skull on it into a barrel of drinking water.
   kind: person
   skills:
   - [Roguery, creeps around the boulder and snaps a chain on him from behind, Walk]
-  - [Negotiation, "orders a hundred thimbles, and chains him while he counts them out", Talk]
+  - [Negotiation, "pretends to buy his poison, and chains him while he counts the coins", Talk]
   holds: [captive]
   rooms: [Yard of water tanks, Camp under a ship]
-  after: He sits chained to the boulder by his waist and both wrists, a thimble stuck on the tip of his nose.
+  after: He sits chained to the boulder by his waist and both wrists, the cork of his bottle stuck on the tip of his nose.
   classic: chained to a boulder
-- name: Giant whale rib
-  concept: A single whale rib standing in the ground, twice as high as a person, curved and as white as ivory.
+- name: Glowing whale rib
+  concept: A single whale rib standing in the ground, twice as high as a person, curved, as smooth as ivory and glowing softly blue.
   kind: thing
   skills:
   - [Mining, digs it out of the hard ground with a pickaxe, Work]
@@ -140,17 +140,17 @@ curios:
   rooms: [White dead reef, Jetty over dry land]
   after: The giant shell is dry and empty.
   classic: giant shell
-- name: Merfolk's water cart
-  concept: A huge barrel on wheels, full of the sea water with which the merfolk keep their gills wet, closed by a thick cork.
-  kind: thing
+- name: Sharkman in a tank
+  concept: A huge sharkman guard in armour, asleep in a glass tank of water on wheels, the chain of its plug hanging down in plain reach.
+  kind: person
   skills:
-  - [Ranged, shoots the cork out from far away, Attack]
-  - [Roguery, pulls the cork out while nobody is looking, Work]
+  - [Ranged, "shoots the plug out from far away, and all his water runs off", Attack]
+  - [Roguery, "pulls the plug while he snores, and all his water runs off", Work]
   holds: [next fight easier]
-  rooms: [Yard of water tanks, Last blue pool]
-  after: The hole where the cork was is open, and the last few drops fall out of the empty barrel.
+  rooms: [Fleet on dry land, Last blue pool]
+  after: The tank is dry, and he sits limp and dizzy on its floor with his tongue hanging out.
 - name: Swollen dead whale
-  concept: A small dead whale lying on its side, blown up as round and tight as a balloon and about to burst.
+  concept: A dead whale behind the path, blown up as round as a balloon, jets of hot green gas shooting from it right across the way.
   kind: thing
   skills:
   - [Doctor, lets the bad air out slowly through a thin pipe, Work]
@@ -168,14 +168,14 @@ curios:
   rooms: [Yard of water tanks, Fleet on dry land]
   after: He lies back in the tub with a happy sigh, his eyes closed, and the rope hangs loose.
 - name: Sunburnt sharkman
-  concept: A huge sharkman burnt as red as a lobster, sitting on a rock with raised fists, angry at everyone who comes near him.
+  concept: A huge sharkman burnt as red as a lobster, standing in the path and punching left and right at everyone who passes.
   kind: person
   skills:
   - [Doctor, rubs a cool ointment on his burnt skin, Work]
   - [Alchemy, mixes him a cooling white cream, Work]
   holds: ["danger: one injury"]
   rooms: [Fleet on dry land, Camp under a ship]
-  after: He sits on his rock, white with cream from his nose to his toes, and smiles with all his teeth.
+  after: He stands there, white with cream from his nose to his toes, and smiles with all his teeth.
 - name: Heap of hooked anchors
   concept: A heap of giant rusty anchors, higher than a person and all hooked into each other, blocking the way.
   kind: thing

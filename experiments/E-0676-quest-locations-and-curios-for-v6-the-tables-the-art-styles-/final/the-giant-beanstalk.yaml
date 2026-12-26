@@ -85,7 +85,7 @@ curios:
   rooms: ["Giant's table top", "Giant's doorstep"]
   after: There is a deep hole in the sugar, and the box is gone.
 - name: Farmer without a cow
-  concept: A strong woman in farm clothes, sitting on a milking stool with an empty cow's halter in her hands.
+  concept: A strong woman in farm clothes, sitting on a milking stool and sadly holding up an empty cow's halter to the squad.
   kind: person
   skills:
   - [Negotiation, offers her pay enough for ten new cows, Talk]
@@ -113,14 +113,14 @@ curios:
   after: The sack lies flat, with three plain brown beans beside it.
   classic: magic beans
 - name: Giant's sock
-  concept: A giant's striped woollen sock, as high as a person and stiff enough to stand, with a hole in its heel.
+  concept: A giant's striped woollen sock as high as a person, stuffed to overflowing with nuts, sausages and loaves of bread.
   kind: thing
   skills:
-  - [Tailoring, unravels it and winds it into balls of good wool, Work]
-  - [Crafting, cuts it up into thick warm blankets, Work]
+  - [Tailoring, "unpicks the seam, and everything tumbles into the bags", Work]
+  - [Crafting, cuts the seam open and builds a sledge for all the food, Work]
   holds: [goods]
   rooms: ["Giant's doorstep", White bean blossoms]
-  after: Only the stiff toe of the sock is left, with loose threads hanging from it.
+  after: The sock hangs slack and empty, its seam open from top to bottom.
 - name: Goose with golden eggs
   concept: A proud white goose sitting in a giant's straw-filled egg cup, with two shining golden eggs beside her.
   kind: animal
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Giant's table top", "Giant's doorstep", Cloud bean field]
   after: The thimble is scraped clean, with a stack of empty bowls beside it.
-- name: Giant's matchbox
-  concept: A giant's matchbox as long as a bed, half open, full of red-headed matches as long as spears.
+- name: Giant's burning match
+  concept: A giant's burning match, as long as a spear, stuck in its matchbox, and two walking plant monsters cowering away from the flame.
   kind: thing
   skills:
-  - [Survival, "gives everyone a match, for plants fear fire", Work]
-  - [Crafting, splits the matches into handy torches for everyone, Work]
+  - [Survival, "swings the burning match at them, for plants fear fire", Work]
+  - [Crafting, lights a whole fence of matches around them, Work]
   holds: [next fight easier]
   rooms: ["Giant's table top", Foot of the beanstalk]
-  after: The matchbox stands wide open, and there is nothing in it.
+  after: The matches are burnt black, and the two plant monsters lie there singed and shrivelled, without a single leaf.
 - name: Bursting bean pod
-  concept: A swollen bean pod as tall as a person on a thick stalk, its seam cracking and hard beans pressing out like cannonballs.
+  concept: A swollen bean pod on a thick stalk, firing hard beans as big as cannonballs out of its burst seam right across the path.
   kind: thing
   skills:
   - [Nature, "cuts into its stalk, so that it goes slack and the beans drop out", Work]
@@ -168,7 +168,7 @@ curios:
   rooms: ["Giant's doorstep", "Giant's table top"]
   after: The two bells stand there silent, and the little hammer between them is gone.
 - name: Giant mouse
-  concept: A grey mouse as big as a cow, up on its hind legs with its long yellow teeth bared.
+  concept: A grey mouse as big as a cow on the path, snapping at everyone who passes with its long yellow teeth.
   kind: animal
   skills:
   - [Animal Handling, calms it with a low voice and slow hands, Talk]

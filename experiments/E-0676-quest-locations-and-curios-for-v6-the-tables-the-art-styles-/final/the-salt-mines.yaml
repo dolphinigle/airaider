@@ -85,14 +85,14 @@ curios:
   after: He sits roped to the prop by his chest and wrists, looking up at the roof with a very worried face.
   classic: saboteur
 - name: Pony with money bags
-  concept: A shaggy white mine pony with two fat money bags on its saddle, showing its teeth to anybody who comes near.
+  concept: A shaggy white mine pony with two saddlebags, so full that gold coins stick out of them.
   kind: animal
   skills:
   - [Animal Handling, brushes the salt out of its coat until it closes its eyes, Work]
   - [Tailoring, snips the bags off so softly that it does not notice, Work]
   holds: [gold]
   rooms: [White mine mouth, Salt cart tunnel]
-  after: It stands there with closed eyes and a happy face, and the money bags are gone.
+  after: It stands there with closed eyes and a happy face, and the saddlebags are gone.
 - name: Box in salt crystals
   concept: A thick cluster of white salt crystals, waist-high, that has grown around a small locked box.
   kind: thing
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Salt boiling hall, Pickaxe room]
   after: The little lamps have burned out, and the bench of salt is dark and cold.
-- name: Thralls' forewoman
-  concept: A strong, grey-haired orc woman sitting on an upturned mine cart with a pickaxe on her knees, tired of taking orders.
+- name: Rebel thralls' leader
+  concept: A strong, grey-haired orc woman with a broken shackle on her wrist, trampling the slavers' flag and lifting her pickaxe for battle.
   kind: person
   skills:
-  - [Leadership, "talks her into calling all the thralls to stop work, and the guards have their hands full", Talk]
-  - [Negotiation, promises her an open mine gate if the thralls keep the guards busy, Talk]
+  - [Leadership, talks her into calling all the thralls to fight now, Talk]
+  - [Negotiation, promises her an open mine gate if all the thralls fight now, Talk]
   holds: [next fight easier]
   rooms: [White stair shaft, Salt pillar hall]
-  after: She stands before the cart laughing, her fist raised and her pickaxe broken in two on the ground.
+  after: She stands on an upturned mine cart, shouting and laughing, a torn piece of the slavers' flag in her raised fist.
 - name: Wild salt mill
-  concept: A big wooden salt mill whose crank spins by itself, shooting sharp lumps of salt in every direction.
+  concept: A big wooden salt mill whose crank spins by itself, shooting sharp lumps of salt in a thick stream right across the path.
   kind: thing
   skills:
   - [Athletics, "grabs the crank, holds it still and pushes an iron bar through it", Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Salt pillar hall, Salt mountain hall]
   after: He clings to the seat with both arms, and the whistle lies on the ground below him.
 - name: Miner mad with thirst
-  concept: A ragged miner with cracked lips and wild eyes, holding up his pickaxe to guard an empty water cup.
+  concept: A ragged miner with cracked lips and wild eyes, standing on the path and swinging his pickaxe at everyone who walks by.
   kind: person
   skills:
   - [Doctor, gives him fresh water in small sips, Work]

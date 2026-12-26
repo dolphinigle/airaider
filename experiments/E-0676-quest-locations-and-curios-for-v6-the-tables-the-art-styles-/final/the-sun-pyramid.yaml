@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Sphinx on her gold
-  concept: "A sphinx with a woman's face and a lion's body, lying on a heap of gold coins with a clever smile."
+  concept: A sphinx with a woman's face and a lion's body, lying beside the path on a huge heap of gold coins, with a clever smile.
   kind: person
   skills:
   - [Lore, knows the answer to her riddle, Talk]
@@ -84,7 +84,7 @@ curios:
   rooms: ["Mummy makers' room", Sun boat room]
   after: Its jaws stand wide open, and the box is gone.
 - name: Happy sacrifice
-  concept: A wolfkin man covered in flower garlands, smiling dreamily on a painted chair with a golden cup in his hand.
+  concept: A dazed wolfkin man with a golden cup, tied to a painted chair with flower garlands, a big sacrifice knife lying ready beside him.
   kind: person
   skills:
   - [Doctor, gives him bitter drops against the drink that made him so happy, Work]
@@ -121,7 +121,7 @@ curios:
   rooms: [Mud-brick village, Sand hall]
   after: The three jars are empty.
 - name: Hot golden sun disc
-  concept: A round disc of gold on a wooden pole, hot from the sun all day and glowing like an oven plate.
+  concept: A round sun disc of pure gold, set with orange jewels, on a wooden pole, shimmering in the heat.
   kind: thing
   skills:
   - [Survival, throws a wet blanket over it and lifts it down, Work]
@@ -139,17 +139,17 @@ curios:
   rooms: [Sacrifice well, Mud-brick village]
   after: The table is bare except for a few empty jars.
 - name: Old stone tablet
-  concept: A stone tablet as tall as a person, covered with old writing and carved pictures of falling warriors.
+  concept: A tall stone tablet with old writing, golden light streaming from its carved picture of a hero who strikes down hooded cultists.
   kind: thing
   skills:
-  - [Lore, reads aloud how the temple guards can be beaten, Work]
-  - [Spirit, "calls the ghost of its writer, who reads it to everyone", Attack]
+  - [Lore, "reads the old blessing aloud, and it comes over the squad", Work]
+  - [Spirit, "calls the hero of the picture, and he blesses everyone", Attack]
   holds: [next fight easier]
   rooms: [Pyramid stairs, Painted passage]
-  after: The old writing on the tablet glows bright gold.
+  after: The golden light is gone from the tablet, and its old writing is only grey scratches.
   classic: stone tablet with old writing
 - name: Jar of beetles
-  concept: A big clay jar with hundreds of shiny black beetles crawling out of it and down its sides.
+  concept: A big clay jar with a wide stream of biting black beetles pouring out of it right across the way.
   kind: animal
   skills:
   - [Animal Handling, herds them back in with two small brooms, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Pyramid terrace, Pyramid stairs]
   after: The mirror is black all over and flashes no more.
 - name: Sneezing stone king
-  concept: A sitting stone king whose nose is full of sand, sneezing so hard that sand and stones fly at everybody.
+  concept: A sitting stone king whose nose is full of sand, sneezing so hard that sand and stones fly right across the way.
   kind: thing
   skills:
   - [Mining, digs the sand out of his nose with a small shovel, Work]

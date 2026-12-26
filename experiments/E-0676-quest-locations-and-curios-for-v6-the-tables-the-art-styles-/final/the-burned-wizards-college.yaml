@@ -112,24 +112,24 @@ curios:
   holds: [material]
   rooms: [Potion classroom, Room of four elements]
   after: The cracked stove is bare except for a few rainbow-coloured drops.
-- name: Cabinet of magic ink
-  concept: An open cabinet on four thin legs, full of ink bottles in every colour, some of them glowing.
+- name: Cabinet of star robes
+  concept: An open cabinet full of wizards' silk robes in blue, red and purple, sewn all over with golden stars.
   kind: thing
   skills:
-  - [Artistry, picks the colours that every painter dreams of, Work]
-  - [Alchemy, "seals the bottles with wax, so that the magic does not dry out", Work]
+  - [Artistry, paints new stars over the scorch marks and packs them all, Work]
+  - [Alchemy, takes the smell of smoke out with a powder and packs them all, Work]
   holds: [goods]
   rooms: ["Headmaster's room", Burnt lecture hall]
-  after: The cabinet is empty, with coloured rings on its shelves.
+  after: The cabinet is empty except for one burnt sleeve.
 - name: Wild magic wand
-  concept: A magic wand dancing on its tip on a stone pillar, shooting coloured sparks in all directions.
+  concept: A golden magic wand with a big glowing jewel on its end, dancing on its tip on a stone pillar.
   kind: thing
   skills:
-  - [Athletics, jumps through the sparks and catches it, Work]
+  - [Athletics, leaps up and catches it, Work]
   - [Spirit, soothes its frightened spirit until it lies still, Work]
   holds: [valuable item]
   rooms: [Weather classroom, Room of four elements]
-  after: The stone pillar is bare, with a few black scorch marks on its top.
+  after: The stone pillar is bare, with a few last golden stars on its top.
   classic: magic wand
 - name: Floating ball of water
   concept: A big ball of clear, softly glowing water floating above a wide stone bowl.
@@ -141,16 +141,16 @@ curios:
   rooms: [Room of four elements, Broken glasshouse]
   after: The stone bowl is dry, and nothing floats above it any more.
 - name: Cage of angry books
-  concept: An iron cage full of angry books with paper teeth, flapping their covers like wings.
+  concept: An iron cage full of angry books with paper teeth, tearing an inquisitor's tall hat and white coat to shreds.
   kind: animal
   skills:
   - [Animal Handling, "lets them sniff an inquisitor's glove, and sends them off to bite the inquisitors", Work]
   - [Roguery, "picks the lock, and they fly off to bite the inquisitors who burned their friends", Work]
   holds: [next fight easier]
   rooms: [Floating candle hall, Weather classroom]
-  after: The cage stands open and empty, with a few loose pages on its floor.
+  after: The cage stands open and empty, with only a few white shreds of the coat on its floor.
 - name: Duelling dummy
-  concept: A wooden practice wizard on a post, spinning around with a wand in its hand that throws fire in all directions.
+  concept: A wooden practice wizard on a post, spinning around, the wand in its hand shooting balls of fire right across the path.
   kind: thing
   skills:
   - [Ranged, shoots the wand out of its wooden hand, Attack]
@@ -168,7 +168,7 @@ curios:
   rooms: [Burnt college gate, College courtyard, Broken glasshouse]
   after: The crystal lies in grey pieces around its socket, without any light.
 - name: Angry fire spirit
-  concept: A living flame as high as a person, with glowing eyes and raised fists, in a wide iron bowl.
+  concept: A living flame with glowing eyes in a wide iron bowl, striking out with its long burning fists right across the path.
   kind: person
   skills:
   - [Nature, calls a light rain that cools its temper, Attack]

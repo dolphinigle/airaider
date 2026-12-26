@@ -67,7 +67,7 @@ rooms:
   classic: table set for a feast
 curios:
 - name: Drinking ghost
-  concept: A broad see-through knight at a small table with two giant mugs and a purse of gold, waiting for somebody to drink against.
+  concept: A broad see-through knight at a small table with two giant mugs and an open purse full of gold, daring everybody to drink against him.
   kind: person
   skills:
   - [Alchemy, swallows a powder against drunkenness first and wins, Work]
@@ -112,7 +112,7 @@ curios:
   rooms: [Tapestry stairs, "Queen's grey bedroom"]
   after: The tapestry shows its garden with a bare hole in the shape of a unicorn.
 - name: Tower of copper pots
-  concept: A tower of dusty copper pots and pans, stacked up higher than a person.
+  concept: A tower of fine copper pots and pans, stacked up higher than a person and shining warmly under a little dust.
   kind: thing
   skills:
   - [Smithing, knocks out the dents and stacks the pots inside each other, Work]
@@ -139,16 +139,16 @@ curios:
   rooms: ["King's bath", "Queen's grey bedroom"]
   after: The foot bath is empty, and wet towels hang over the armchair.
 - name: Torn royal banner
-  concept: A big torn banner on a stand, so faded that its golden lion can hardly be seen.
+  concept: A torn royal banner with a golden lion on a stand, and two armed ghost guards already kneeling before it.
   kind: thing
   skills:
-  - [Tailoring, "mends it with golden thread, for the king's ghosts bow to it", Work]
-  - [Artistry, "paints the lion anew, for the king's ghosts bow to it", Work]
+  - [Tailoring, "mends it with golden thread, and the king's ghosts throw themselves down before it", Work]
+  - [Artistry, "paints the lion anew, and the king's ghosts throw themselves down before it", Work]
   holds: [next fight easier]
   rooms: [Blue candle gatehouse, Armour corridor]
-  after: The banner hangs there whole and bright, a golden lion on red.
+  after: The banner hangs there whole and bright, and the two ghost guards lie before it with their faces on the ground.
 - name: Flying knives and forks
-  concept: A small table laid for dinner, with all its knives and forks hovering in the air above it, points forward.
+  concept: A small table laid for dinner, all its knives and forks shooting from it through the air, right across the path.
   kind: thing
   skills:
   - [Magic, "breaks the spell, and they all drop", Attack]
@@ -167,7 +167,7 @@ curios:
   after: He leans back on his throne with half-closed eyes, his hand resting in his lap.
   classic: dead king on his throne
 - name: Headless suit of armour
-  concept: A suit of armour with its helmet under one arm, lifting a great axe with the other.
+  concept: A suit of armour with its helmet under one arm, chopping with a great axe at everybody who passes.
   kind: thing
   skills:
   - [Melee, "knocks its legs away, and it falls to pieces", Attack]

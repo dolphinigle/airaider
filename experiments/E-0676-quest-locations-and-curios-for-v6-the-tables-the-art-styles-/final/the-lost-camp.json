@@ -230,7 +230,7 @@
   },
   {
    "name": "Mammoth in the ice",
-   "concept": "The shaggy head of a mammoth with two long curved tusks, looking out of a huge block of ice.",
+   "concept": "The shaggy head of a mammoth, looking out of a huge block of ice, with two long curved tusks of gleaming white ivory.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Ghost map maker",
-   "concept": "A see-through woman bent over a map on a small table, a golden compass in her hand, unable to find the way home.",
+   "concept": "A big golden compass set with rubies on a small table, and a see-through woman scratching her head over a map beside it.",
    "kind": "person",
    "skills": [
     [
@@ -330,19 +330,19 @@
    "after": "The samovar is cold, and the sugar bowl beside it is empty."
   },
   {
-   "name": "Dinner triangle",
-   "concept": "An iron dinner triangle hanging in a wooden frame, to whose sound the dead explorers still come running.",
-   "kind": "thing",
+   "name": "Hungry ghost guards",
+   "concept": "Three ghost guards at a camp table, banging their spoons on empty tin plates, their ice axes thrown down behind them.",
+   "kind": "person",
    "skills": [
     [
      "Cooking",
-     "rings it as a camp cook does, and half the ghosts run off to dinner",
+     "cooks them the first hot dinner in a hundred years, and they forget to fight",
      "Work"
     ],
     [
-     "Ranged",
-     "rings it from afar with a stone, and half the ghosts run off to dinner",
-     "Attack"
+     "Survival",
+     "melts snow for a big pot of dried meat soup, and they forget to fight",
+     "Work"
     ]
    ],
    "holds": [
@@ -352,11 +352,11 @@
     "Frozen lodge front",
     "Sledge dogs' huts"
    ],
-   "after": "The triangle still swings in its frame."
+   "after": "The three ghosts eat from steaming plates with full cheeks and look at nobody, and their ice axes are gone."
   },
   {
    "name": "Ghost sledge dogs",
-   "concept": "Four see-through sledge dogs harnessed to an empty sledge, growling with bared teeth.",
+   "concept": "Four see-through sledge dogs with an empty sledge, tearing to and fro over the path and biting at everybody's legs.",
    "kind": "animal",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Captain giving a speech",
-   "concept": "A see-through captain in a fur coat on a supply crate, giving such a stirring speech that every ghost wants to march again.",
+   "concept": "A see-through captain in a fur coat on a supply crate, shouting a stirring speech, three ghosts before him already raising their ice axes.",
    "kind": "person",
    "skills": [
     [
@@ -403,11 +403,11 @@
     "Explorers' map room",
     "Frozen lodge front"
    ],
-   "after": "He stands on the crate and bows with a happy smile, one hand on his heart."
+   "after": "He stands on the crate and bows with a happy smile, and the three ghosts before him clap with empty hands."
   },
   {
    "name": "Snowman with claws",
-   "concept": "A big snowman in a dead explorer's fur hat, with glowing blue eyes and long icicles for claws.",
+   "concept": "A big snowman in a dead explorer's fur hat, slashing at everybody who passes with claws of long icicles.",
    "kind": "thing",
    "skills": [
     [

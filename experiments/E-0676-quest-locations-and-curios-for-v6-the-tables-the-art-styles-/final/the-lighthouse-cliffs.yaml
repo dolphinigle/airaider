@@ -102,7 +102,7 @@ curios:
   after: She sits there wrapped tightly in the old net up to her chin, her roped hands sticking out and a cork float on her head.
   classic: ship wrecker; wrapped in a net
 - name: Narwhal skull
-  concept: The white skull of a narwhal on a driftwood stand, with its long twisted horn pointing up.
+  concept: The white skull of a narwhal on a driftwood stand, its long twisted horn glittering in all colours like mother-of-pearl.
   kind: thing
   skills:
   - [Smithing, cuts the horn off with a fine steel saw, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: [Lamp oil cellar, Lifeboat shed]
   after: The barrel is empty, with a little salt and one fish tail on its edge.
 - name: Golden weather house
-  concept: A little golden house on a pole, a silver lady in one door for sunshine and a silver man in the other for storms.
+  concept: A little house of pure gold with a ruby roof on a pole, a silver lady and a silver man in its two doors.
   kind: thing
   skills:
   - [Crafting, unscrews the little house from its pole, Work]
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Lighthouse stairs, Seabird cliff]
   after: The chest is empty except for one wet blanket hanging over its edge.
-- name: Storm kite
-  concept: A big kite of patched sailcloth with an iron wire, tied to a heavy wooden winch.
+- name: Kite over two gargoyles
+  concept: A storm kite on an iron wire, blue lightning running down it into two sleeping stone gargoyles, whose eyes begin to glow.
   kind: thing
   skills:
-  - [Nature, "flies it into a thundercloud and lets the lightning run into everyone's weapons", Work]
-  - [Magic, "calls the lightning down into the kite and leads it into everyone's weapons", Attack]
+  - [Nature, "calls one huge bolt down into the kite, and the stone cracks", Attack]
+  - [Magic, "sends far too much lightning down the wire, and the stone cracks", Attack]
   holds: [next fight easier]
   rooms: [Windy cliff top, Great fog horn]
-  after: The kite is burnt black, and the winch still smokes.
+  after: The kite lies burnt over the two gargoyles, which are grey and cracked all over, their eyes dark.
 - name: Rock of jellyfish
-  concept: A low rock covered with glowing blue jellyfish that the storm has thrown up, their long stinging threads blowing in the wind.
+  concept: A low rock covered with glowing blue jellyfish, their long stinging threads whipping in the wind right across the way.
   kind: thing
   skills:
   - [Doctor, "washes them off with vinegar, which takes away their sting", Work]
@@ -156,17 +156,17 @@ curios:
   rooms: [Wreck rocks, Sea arch]
   after: The rock is wet and bare, without a single jellyfish.
 - name: Green signal fire
-  concept: A tall iron basket full of green flames, lit to call all the stone beasts home to the lighthouse.
+  concept: A tall iron basket full of green signal flames, and beside it a stone gargoyle whose eyes light up in the same green.
   kind: thing
   skills:
   - [Survival, smothers the flames with a wet sailcloth, Work]
   - [Mining, shovels wet sand over the flames until they are out, Work]
   holds: ["danger: next fight harder"]
   rooms: [Old lighthouse, Windy cliff top]
-  after: The iron basket is black and cold, with one thin thread of smoke.
+  after: The iron basket is black and cold with one thin thread of smoke, and the gargoyle beside it is plain dark stone.
   classic: signal fire
 - name: Giant gull
-  concept: A white gull as big as a horse, sitting on a rock with its sharp beak wide open.
+  concept: A white gull as big as a horse, hacking with its sharp beak at everybody who goes by, a torn hat under its foot.
   kind: animal
   skills:
   - [Cooking, "throws it a whole big fish, fried in butter", Work]

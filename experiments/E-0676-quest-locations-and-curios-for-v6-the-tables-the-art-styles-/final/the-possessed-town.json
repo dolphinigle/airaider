@@ -177,7 +177,7 @@
   },
   {
    "name": "Possessed blacksmith",
-   "concept": "A strong woman in a leather apron, floating a little above her chair, with glowing red eyes and her hair standing on end.",
+   "concept": "A frightened blacksmith in a leather apron, floating above her chair, a ghostly red demon riding on her back, stretching out her hands for help.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Churn of ghost slime",
-   "concept": "A wooden butter churn, as high as a person's waist, overflowing with glowing green ghost slime.",
+   "concept": "A wooden butter churn, as high as a person's waist, filled to the brim with ghost slime that glows and glitters like melted emeralds.",
    "kind": "thing",
    "skills": [
     [
@@ -254,7 +254,7 @@
   },
   {
    "name": "Wild beer barrel",
-   "concept": "A full beer barrel hopping and kicking like a wild horse, with empty jugs beside it.",
+   "concept": "A full beer barrel hopping about on the spot like a drunk, golden beer foaming out of its lid into a ring of jugs.",
    "kind": "thing",
    "skills": [
     [
@@ -329,17 +329,17 @@
   },
   {
    "name": "Exorcist's bag",
-   "concept": "An open black leather bag full of little bells, pouches of salt, candles and a thick old book.",
+   "concept": "An open black leather bag full of glowing bottles of holy water, silver bells, white candles and a thick old prayer book.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "reads up in the book what demons hate, and gives everyone salt and bells",
+     "reads up in the book what demons hate, and gives everyone holy water and bells",
      "Work"
     ],
     [
      "Spirit",
-     "blesses the salt and gives everyone a pouch to throw",
+     "blesses the holy water once more and gives everyone a bottle to throw",
      "Work"
     ]
    ],
@@ -350,11 +350,11 @@
     "Flying church tower",
     "Gate with red signs"
    ],
-   "after": "The bag stands open and empty, with a little white salt around it."
+   "after": "The bag stands open and empty, with only a burnt-down white candle beside it."
   },
   {
    "name": "Ghost throwing furniture",
-   "concept": "A grinning blue ghost with chairs, pots and plates flying in a circle around it.",
+   "concept": "A grinning blue ghost in the middle of the path, hurling chairs, pots and plates at everybody who goes by.",
    "kind": "person",
    "skills": [
     [
@@ -381,7 +381,7 @@
   },
   {
    "name": "Red-eyed rooster",
-   "concept": "A black rooster with glowing red eyes on a fence post, crowing to wake every demon in town.",
+   "concept": "A black rooster with glowing red eyes crowing on a fence post, a demon's clawed arms already pushing up out of the earth below it.",
    "kind": "animal",
    "skills": [
     [
@@ -402,21 +402,21 @@
     "Road to the town",
     "Washing green"
    ],
-   "after": "It sits silently on the fence post with its head under its wing."
+   "after": "It sits silently on the fence post with its head under its wing, and the earth below is closed again."
   },
   {
-   "name": "Exploding wardrobe",
-   "concept": "A big wooden wardrobe with a red sign on its doors that glows brighter and brighter, about to explode.",
+   "name": "Wardrobe with an arm",
+   "concept": "A big wooden wardrobe, a long red demon arm shooting out between its doors and swiping its claws across the path.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "washes the sign off with vinegar",
+     "throws a stink bomb inside, and the arm quickly pulls both doors shut",
      "Work"
     ],
     [
      "Magic",
-     "wipes the sign away with a spell",
+     "drives the arm back and shuts the doors with a spell",
      "Attack"
     ]
    ],
@@ -427,11 +427,11 @@
     "Burning street",
     "Haunted bedroom"
    ],
-   "after": "The wardrobe stands there quietly, with only a pale red smear where the sign was."
+   "after": "The wardrobe stands there quietly, both its doors shut tight."
   },
   {
-   "name": "Snapping gate",
-   "concept": "A wooden double gate between two posts, its two halves slamming open and shut like jaws.",
+   "name": "Gate with teeth",
+   "concept": "A wooden double gate across the whole way, shut tight and gnashing two rows of long wooden teeth.",
    "kind": "thing",
    "skills": [
     [

@@ -254,7 +254,7 @@
   },
   {
    "name": "Butcher's dog",
-   "concept": "A big grey dog with a spiked collar, sitting in front of a wooden rack full of sausages and growling.",
+   "concept": "A wooden rack full of fat sausages and hams, a big grey dog with a spiked collar sitting before it and licking its lips.",
    "kind": "animal",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Frightened baker",
-   "concept": "A pale woman in a baker's apron behind an overturned table, clutching a wooden stake, sure that the squad are vampires.",
+   "concept": "A frightened woman in a baker's apron in the middle of the path, swinging a long wooden bread shovel at everybody who passes.",
    "kind": "person",
    "skills": [
     [
@@ -427,7 +427,7 @@
     "Townsfolk's shelter",
     "Silver smithy"
    ],
-   "after": "She leans on the overturned table and laughs with relief, the stake lying on the ground."
+   "after": "She leans on her bread shovel and laughs with relief."
   },
   {
    "name": "Barricade",

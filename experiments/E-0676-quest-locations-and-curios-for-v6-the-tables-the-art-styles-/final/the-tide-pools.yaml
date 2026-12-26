@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Bathing huts, Shell hills]
   after: The jug is empty, and one of the chairs has fallen over.
-- name: Rack of giant sponges
-  concept: A wooden drying rack with six yellow sea sponges, each as big as a pillow.
+- name: Sponge drinking a slime
+  concept: A huge blue slime struggling helplessly, half of it already soaked up by a giant yellow sea sponge.
   kind: thing
   skills:
-  - [Tailoring, "sews a strap on each, so that everyone can soak up slimes", Work]
-  - [Melee, shows everyone how to press a slime dry with one, Work]
+  - [Tailoring, ties the sponge tightly around the slime until it is all soaked up, Work]
+  - [Melee, pushes the slime deep into the sponge with a shield, Work]
   holds: [next fight easier]
   rooms: [Fishing boat cove, Bathing huts]
-  after: The drying rack is empty, with a few drops of water under it.
+  after: The sponge is thick, round and dark blue, and the slime is gone.
 - name: Slime full of urchins
-  concept: A big green slime that has swallowed a heap of black sea urchins, shaking and shooting their spines all around.
+  concept: A big green slime full of black sea urchins, their long spines shooting out of it right across the path.
   kind: animal
   skills:
   - [Nature, "lures the urchins out with fresh seaweed, which they love", Work]
@@ -167,7 +167,7 @@ curios:
   after: It sits behind its barrel with thick rags around both claws, and not a sound can be heard.
   classic: giant crab
 - name: Boxing shrimp
-  concept: A bright green and red shrimp as big as a person, with its two hard fists raised for a boxing match.
+  concept: A bright green and red shrimp as big as a person, punching with two hard fists at everyone who walks by.
   kind: animal
   skills:
   - [Animal Handling, lets it punch a soft sea sponge with each fist until they stick fast, Work]
@@ -176,7 +176,7 @@ curios:
   rooms: [Blowing rocks, Cave of glowing pools]
   after: It looks in surprise at the two big yellow sponges on its fists.
 - name: Stranded jellyfish
-  concept: A giant violet jellyfish, higher than a person, stranded between two rocks and blocking the way.
+  concept: A giant violet jellyfish, higher than a person, stranded between two rocks right across the way.
   kind: animal
   skills:
   - [Athletics, rolls it back into the sea, Work]

@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "Punished scribe",
-   "concept": "A woman in a grey scribe's robe, kneeling at a low desk between high piles of paper, writing the same sentence for the thousandth time.",
+   "concept": "A woman in a grey scribe's robe, kneeling at a low desk between towering piles of paper and looking up at the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -232,7 +232,7 @@
   },
   {
    "name": "Vase of phoenix feathers",
-   "concept": "A tall golden vase with five long feathers of red fire, which burn and never burn up.",
+   "concept": "A tall golden vase with five long phoenix feathers, glowing red and gold and glittering like rubies.",
    "kind": "thing",
    "skills": [
     [
@@ -282,7 +282,7 @@
   },
   {
    "name": "Robe with living dragon",
-   "concept": "A yellow silk robe on a stand, its embroidered golden dragon crawling over the cloth and snapping.",
+   "concept": "A yellow silk robe on a stand, covered with pearls, its embroidered golden dragon crawling happily over the cloth.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "The fire is out, and the quilts lie in an untidy heap."
   },
   {
-   "name": "Empress's great seal",
-   "concept": "A low table with a stack of blank orders and a jade seal as big as a head, red ink on its foot.",
-   "kind": "thing",
+   "name": "Frozen palace guards",
+   "concept": "Four palace guards with raised swords, frozen up to their chests in one long block of ice, glaring at the squad.",
+   "kind": "person",
    "skills": [
     [
      "Roguery",
-     "stamps a false order that sends half of the guards home",
+     "takes the swords out of their stiff hands, and pulls their helmets over their eyes",
      "Work"
     ],
     [
      "Artistry",
-     "copies the Empress's handwriting and orders the guards to count snowflakes",
+     "polishes the ice, plays with their helmets and takes their swords for the show",
      "Work"
     ]
    ],
@@ -350,14 +350,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Palace post office",
-    "Hall of dragon robes"
+    "Wide snowy courtyard",
+    "Red plum garden",
+    "Five white bridges"
    ],
-   "after": "The orders are gone, and the seal lies on its side in a red ink spot."
+   "after": "The four still stand in the ice, their helmets pulled down over their eyes and their swords gone."
   },
   {
    "name": "Fan that blows snow",
-   "concept": "A fan of white feathers as tall as a person, waving by itself on a golden stand and blowing a snowstorm.",
+   "concept": "A fan of white feathers as tall as a person on a stand, waving by itself and blowing sharp ice splinters right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +409,7 @@
   },
   {
    "name": "Lion without its ball",
-   "concept": "A living stone lion with snow on its mane, growling, one paw lifted, its stone ball frozen into a lump of ice beside it.",
+   "concept": "A living stone lion on the path, clawing at everyone who passes, its stone ball frozen into a lump of ice beside it.",
    "kind": "animal",
    "skills": [
     [

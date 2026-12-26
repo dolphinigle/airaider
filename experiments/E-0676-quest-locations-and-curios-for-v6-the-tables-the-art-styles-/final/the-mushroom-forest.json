@@ -337,18 +337,18 @@
    "after": "The mushroom is shrivelled and dry, and the bowl is empty."
   },
   {
-   "name": "Rack of blowpipes",
-   "concept": "A wooden rack with a row of long goblin blowpipes, a pot of poisoned darts beside them.",
-   "kind": "thing",
+   "name": "Giggling goblin guards",
+   "concept": "Two goblin guards sitting around a bowl of spotted mushrooms, giggling with crossed eyes and full mouths, their spears lying broken on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Crafting",
-     "plugs every pipe with clay that dries as hard as stone",
+     "carves them a silly rattle each, and they laugh until they fall over",
      "Work"
     ],
     [
      "Roguery",
-     "quietly stops up every pipe with clay",
+     "slips the sleepiest mushrooms into their bowl",
      "Work"
     ]
    ],
@@ -359,11 +359,11 @@
     "Hollow stalk house",
     "Village on the caps"
    ],
-   "after": "Every blowpipe on the rack has a fat plug of clay in its end."
+   "after": "The two lie on top of each other beside the empty bowl, fast asleep, with silly smiles."
   },
   {
    "name": "Poison mushrooms",
-   "concept": "Three tall purple mushrooms grown from one root, with spots like skulls, hissing green poison dripping from their caps.",
+   "concept": "Three tall purple mushrooms grown from one root, with spots like skulls, puffing thick clouds of green poison right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -384,7 +384,7 @@
     "Giant mushroom forest",
     "Field of puffballs"
    ],
-   "after": "All three hang their brown wrinkled caps, dry and without a drop of poison.",
+   "after": "All three hang their brown wrinkled caps, dry and without a puff of poison.",
    "classic": "poison mushrooms"
   },
   {
@@ -415,7 +415,7 @@
   },
   {
    "name": "Springy mushroom",
-   "concept": "A flat red mushroom as wide as a cart and as tight as a drum, throwing a lost boot high into the air.",
+   "concept": "A flat red mushroom as wide as the path and as tight as a drum, flinging a screaming goblin high into the air.",
    "kind": "thing",
    "skills": [
     [
@@ -436,7 +436,7 @@
     "Goblin brewery",
     "Field of puffballs"
    ],
-   "after": "Its cap hangs down soft and wrinkled like an old hat, with the lost boot lying on it."
+   "after": "Its cap hangs down soft and wrinkled like an old hat, with a dizzy goblin sitting on it."
   },
   {
    "name": "Wall of mushrooms",

@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Iron roof walk, Axle room]
   after: The stovepipe is cold, and the sheepskins and pillows are flat and crumpled.
-- name: Town brake lever
-  concept: An iron lever twice as high as a person with a red handle, the brake for the whole rolling town.
+- name: Guard wagon on a ramp
+  concept: A small iron wagon with three snoring orc guards in it, standing on a steep ramp, held only by one wooden wedge under its wheel.
   kind: thing
   skills:
-  - [Athletics, "pulls it with full force, and all the guards fall over", Work]
-  - [Crafting, "oils the joint and pulls it, and all the guards fall over", Work]
+  - [Crafting, "knocks the wedge out with a hammer, and the wagon rolls down and tips over", Work]
+  - [Ranged, "shoots the wedge away, and the wagon rolls down and tips over", Attack]
   holds: [next fight easier]
   rooms: ["Drivers' deck", Bridge between wagons]
-  after: The lever is pulled all the way down, and thin smoke rises from its foot.
+  after: The wagon lies on its side at the foot of the ramp, three dazed orc guards sitting in a heap on top of it.
 - name: Red-hot axle
-  concept: An iron axle turning between two thick posts, so fast that it glows red and spits burning grease.
+  concept: An iron axle spinning between two thick posts, so fast that it glows red and flings burning grease all over the path.
   kind: thing
   skills:
   - [Alchemy, mixes a cool oil that does not burn and pours it on, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Rattling iron street, Bathtub turnip garden]
   after: She leans against the pipe and smiles, her mouth shut tight and one finger on her lips.
 - name: Kicking draft beast
-  concept: A woolly beast as big as a cart in a wooden yoke, showing its back and kicking out with both hind legs.
+  concept: A woolly beast as big as a cart in a wooden yoke, kicking out with both hind legs at everyone who passes.
   kind: animal
   skills:
   - [Nature, brings it the sweet grass that it has been longing for, Work]

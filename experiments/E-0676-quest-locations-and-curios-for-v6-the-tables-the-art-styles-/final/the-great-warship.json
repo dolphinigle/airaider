@@ -231,12 +231,12 @@
   },
   {
    "name": "Blue mast fire",
-   "concept": "The broken top of a mast stuck in a heap of rope, with blue flames dancing on it that burn nothing.",
+   "concept": "The broken top of a mast in a heap of rope, magic blue flames on it, frozen hard and sparkling like crystal.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "catches the blue flames in a bottle",
+     "loosens the hard flames with a few drops and packs them in wool",
      "Work"
     ],
     [
@@ -330,18 +330,18 @@
    "after": "He stands behind his empty table with rolled-up sleeves and a happy smile."
   },
   {
-   "name": "Rack of pistols",
-   "concept": "A wooden rack with a row of pistols, all loaded with powder and shot, ready for the whole crew.",
+   "name": "Pistols getting wet",
+   "concept": "A rack with the enemy crew's pistols, a leaking water barrel standing on top of it, the first pistols already dripping wet.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "wets the powder in every barrel, so that no shot will go off",
-     "Work"
+     "shoots a big hole into the barrel, and every pistol is soaked",
+     "Attack"
     ],
     [
      "Alchemy",
-     "drops something into every barrel that turns the powder to paste",
+     "stirs a powder into the water, which turns to paste in every pistol, and pulls out the plug",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Fire pot store",
     "Officers' corridor"
    ],
-   "after": "The pistols stand there useless, with wet grey paste dripping out of every barrel."
+   "after": "The barrel on top is empty, and wet grey paste drips out of every pistol."
   },
   {
    "name": "Gunpowder barrel",
-   "concept": "A red gunpowder barrel with a flame painted on it, a long fuse wound twice around it and already burning at its end.",
+   "concept": "A red gunpowder barrel with a burning fuse, long jets of fire and sparks already shooting out between its boards right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Fencing teacher",
-   "concept": "An elegant catfolk man with a thin moustache and a wooden sword, practising a deadly new trick to teach to the whole crew.",
+   "concept": "A shouting catfolk officer drilling two enemy sailors, whose flashing cutlasses hack a straw dummy in adventurer's clothes to pieces.",
    "kind": "person",
    "skills": [
     [
@@ -403,11 +403,11 @@
     "Rope forest",
     "Orange tree deck"
    ],
-   "after": "He sits on the ground, the wooden sword across his knees, thinking hard."
+   "after": "He sits on the ground, his sword across his knees, thinking hard, beside the straw dummy, and the two sailors have walked off."
   },
   {
    "name": "Shark in a barrel",
-   "concept": "A big open water barrel with the head of a grey shark sticking out of it, snapping at everyone who comes near.",
+   "concept": "A grey shark lunging out of a big open water barrel, its jaws snapping across the path at whoever walks by.",
    "kind": "animal",
    "skills": [
     [
@@ -432,12 +432,12 @@
   },
   {
    "name": "Sailor with a mop",
-   "concept": "A stern dragonkin woman with a mop and a bucket, letting nobody with dirty boots walk over her freshly scrubbed deck.",
+   "concept": "A stern dragonkin woman with a mop on top of a high wall of benches, tubs and buckets, piled across the whole way.",
    "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "sews soft cloth slippers for everybody's boots",
+     "sews soft cloth slippers for everybody's dirty boots",
      "Work"
     ],
     [
@@ -454,7 +454,7 @@
     "Anchor winch deck",
     "Officers' corridor"
    ],
-   "after": "She steps aside with the mop over her shoulder and waves everybody past."
+   "after": "There is a wide gap in the middle of the wall, and she stands beside it and waves everybody through."
   }
  ]
 }

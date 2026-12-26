@@ -178,7 +178,7 @@
   },
   {
    "name": "Hired mourner",
-   "concept": "A broad-shouldered man in black mourning clothes, hired to weep at the graves, kneeling with half an onion held to his dry eyes.",
+   "concept": "A broad-shouldered man in black mourning clothes, kneeling with half an onion and dry eyes, shrugging helplessly at the squad because he cannot weep.",
    "kind": "person",
    "skills": [
     [
@@ -330,17 +330,17 @@
   },
   {
    "name": "Bronze sun on wheels",
-   "concept": "A bronze sun as big as a wagon wheel on a small bronze cart, green and dull with age.",
+   "concept": "A big bronze sun on a small cart, one half of it blazing with golden light, in which a skeleton warrior is crumbling to dust.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "fills it with real sunlight, which no skeleton can bear",
+     "fills the dull half with real sunlight too",
      "Attack"
     ],
     [
      "Smithing",
-     "polishes it until it shines like the real sun, which no skeleton can bear",
+     "polishes the dull half until it shines like the real sun",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Path of carved posts",
     "Ship of stones"
    ],
-   "after": "The bronze sun shines as bright and golden as the real one."
+   "after": "The whole sun blazes as bright and golden as the real one, and of the skeleton only a little heap of dust is left."
   },
   {
    "name": "Blue ghost flames",
-   "concept": "A mossy stone with old runes on it, and a dozen blue ghost flames dancing around it like angry wasps.",
+   "concept": "A mossy stone with old runes on it, a swarm of blue ghost flames shooting out of it like angry wasps, right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Bones that get up again",
-   "concept": "A heap of old bones putting itself together into a warrior, finished down to the waist, with an axe in one hand.",
+   "concept": "Old bones flying up out of a heap and putting themselves together into three skeleton warriors, the first of them almost finished.",
    "kind": "thing",
    "skills": [
     [
@@ -401,12 +401,12 @@
     "Slab passage",
     "Wagon tomb"
    ],
-   "after": "The bones lie in a low, quiet heap with the axe on top.",
+   "after": "All the bones lie in one low, quiet heap.",
    "classic": "bones that get up again"
   },
   {
    "name": "Skeleton bear",
-   "concept": "The skeleton of a giant bear with moss on its bones, standing on its hind legs with its claws spread.",
+   "concept": "The skeleton of a giant bear with moss on its bones, standing on the path and swinging its long claws at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

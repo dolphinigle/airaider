@@ -227,8 +227,8 @@
    "after": "The heavy door has fallen shut, and the cage is empty."
   },
   {
-   "name": "Knotting vine",
-   "concept": "An old tree stump with a thick green vine around it that moves like a snake and ties itself into knots.",
+   "name": "Emerald vine",
+   "concept": "An old tree stump with a thick vine around it, its leaves shining and glittering like cut emeralds.",
    "kind": "thing",
    "skills": [
     [
@@ -238,7 +238,7 @@
     ],
     [
      "Magic",
-     "puts it to sleep with a spell and pulls it off",
+     "loosens its grip with a spell and pulls it off",
      "Attack"
     ]
    ],
@@ -249,7 +249,7 @@
     "Snare thicket",
     "Birches with nets"
    ],
-   "after": "The old stump is bare, with a few green leaves at its foot."
+   "after": "The old stump is bare, with one small shining leaf at its foot."
   },
   {
    "name": "Barrel of bird seed",
@@ -327,18 +327,18 @@
    "after": "The kettle hangs empty over cold ashes, and the bark is gone."
   },
   {
-   "name": "Crate of foot traps",
-   "concept": "An open wooden crate heaped with iron foot traps, all of them rusty.",
-   "kind": "thing",
+   "name": "Trappers in their net",
+   "concept": "Three trappers caught in their own big net, hanging from a bent young birch, their spears lying on the ground below.",
+   "kind": "person",
    "skills": [
     [
      "Smithing",
-     "oils their springs and sharpens their teeth, to set them for the trappers",
+     "closes the net with an iron ring and breaks their spears",
      "Work"
     ],
     [
      "Survival",
-     "hides them under the leaves where the trappers walk",
+     "knots the net shut a second time and takes their spears",
      "Work"
     ]
    ],
@@ -349,16 +349,16 @@
     "Field of pits",
     "Barred cave"
    ],
-   "after": "The crate is empty except for one broken trap."
+   "after": "They hang there with sulky faces, the net knotted twice, and the spears are gone."
   },
   {
    "name": "Net trap",
-   "concept": "A net full of iron hooks, stretched so tightly between two bent posts that it will snap shut at the first touch.",
+   "concept": "A net full of iron hooks between two bent posts, whipping up and down right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots through the rope that holds it, and it snaps shut on nothing",
+     "shoots through the rope that drives it, and it drops",
      "Attack"
     ],
     [
@@ -374,12 +374,12 @@
     "False picnic",
     "Tree of caught things"
    ],
-   "after": "The two posts stand straight, and the net hangs down between them, loose and harmless.",
+   "after": "The two posts stand straight, and the net lies beside the path, loose and harmless.",
    "classic": "net trap"
   },
   {
    "name": "Bush with boots",
-   "concept": "A bush with two big boots under it, two eyes in its leaves and a signal horn sticking out.",
+   "concept": "A bush with two big boots under it, a face between its leaves and a signal horn already at its lips.",
    "kind": "person",
    "skills": [
     [
@@ -404,7 +404,7 @@
   },
   {
    "name": "Pit under leaves",
-   "concept": "A low mound of earth with a pit in it, badly hidden under branches and leaves, with sharp stakes showing through a gap.",
+   "concept": "A low mound of earth right across the path, sharp stakes stabbing up through its cover of leaves and branches.",
    "kind": "thing",
    "skills": [
     [
@@ -430,7 +430,7 @@
   },
   {
    "name": "Willow fence",
-   "concept": "A high fence of living willow branches across the way, woven so tightly that not even a cat could get through.",
+   "concept": "A high fence of living willow branches right across the way, woven so tightly that not even a cat could get through.",
    "kind": "thing",
    "skills": [
     [

@@ -83,7 +83,7 @@ curios:
   rooms: ["Druids' moss beds", Shelf mushroom cave]
   after: The tiny door stands open, and the box is gone from behind the window.
 - name: Lost cook
-  concept: A catfolk woman in a white cook's hat, sitting on a full mushroom basket and staring at a burnt-down candle.
+  concept: A catfolk woman in a white cook's hat, sitting on a full mushroom basket and holding up a burnt-out candle to the squad for help.
   kind: person
   skills:
   - [Cooking, "fries her mushrooms with her, and she wants to cook for the company", Work]
@@ -91,12 +91,12 @@ curios:
   holds: [recruit]
   rooms: [Spore mist tunnel, Umbrella mushroom stream]
   after: She sits on her basket beaming, her cook's hat straight and a big ladle held high.
-- name: Weeping drunk druid
-  concept: A drunk druid with a mushroom cap for a hat, hugging the stalk of a big mushroom and telling it his troubles.
+- name: Drunk druid thief
+  concept: A drunk druid with a mushroom cap for a hat, hugging a big mushroom and grinning over a heap of stolen purses and wine jugs.
   kind: person
   skills:
   - [Intimidation, roars at him to keep his arms right where they are, Angry]
-  - [Artistry, sings a sad song with him and ties his hands meanwhile, Work]
+  - [Artistry, sings a drinking song with him and ties his hands meanwhile, Work]
   holds: [captive]
   rooms: [Old mushroom farm, Mouldy wine cellar]
   after: He still hugs the mushroom, sober and sour now, his hands roped together around its stalk.
@@ -112,7 +112,7 @@ curios:
   after: The mushroom is grey and dark, and its cap hangs down.
   classic: glowing mushroom
 - name: Truffle pig
-  concept: A fat pink pig sitting beside a basket full of black truffles, guarding everything it has dug up.
+  concept: A big basket overflowing with precious black truffles, a fat pink pig sitting contentedly behind it with one more between its teeth.
   kind: animal
   skills:
   - [Animal Handling, scratches its belly until it rolls over with joy, Work]
@@ -138,27 +138,27 @@ curios:
   holds: [heals the squad]
   rooms: ["Druids' moss beds", Mushroom drying cave]
   after: The three mushrooms are pressed flat in the middle, and the blanket lies crumpled over them.
-- name: Torn bellows
-  concept: A miner's bellows as big as a cart on a wooden stand, its leather torn open.
+- name: Pot of mushroom strength
+  concept: Three mushroom warriors drinking from a cauldron of glowing red brew, two of them already swollen with enormous muscles.
   kind: thing
   skills:
-  - [Tailoring, "sews a patch on, to blow the spores back at the enemy", Work]
-  - [Smithing, "rivets a patch on, to blow the spores back at the enemy", Work]
+  - [Smithing, "knocks out the pins that hold it, and it tips over", Work]
+  - [Melee, tips it over with one hard kick, Attack]
   holds: [next fight easier]
-  rooms: [Mushroom drying cave, Spore mist tunnel]
-  after: The bellows stand there full of air, with a thick patch over the tear.
-- name: Smoking poison mushrooms
-  concept: A rotten log covered with red mushrooms, thick green smoke puffing out from under their caps.
+  rooms: [Mushroom drying cave, Spore mist tunnel, "Druids' moss beds"]
+  after: The cauldron lies on its side, empty, and three tiny mushrooms sit sadly in front of it.
+- name: Popping poison mushrooms
+  concept: A rotten log covered with red mushrooms, popping one after another and shooting burning green powder right across the path.
   kind: thing
   skills:
   - [Nature, throws salt over them until they shrivel up, Work]
   - [Magic, makes them wither with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Brown cave mouth, Rotten root cave]
-  after: The mushrooms hang shrivelled and brown on the log, and the smoke is gone.
+  after: The mushrooms hang shrivelled and brown on the log, and the green powder is gone.
   classic: poison mushrooms
 - name: Miner with a mushroom
-  concept: A miner with empty eyes and a big pale mushroom growing on his head, banging a spoon on a pan.
+  concept: A miner with empty eyes and a big pale mushroom growing on his head, beating the alarm on a pan and pointing at the squad.
   kind: person
   skills:
   - [Doctor, cuts the mushroom off with a small knife, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Mushroom drying cave, Cave of glowing rings]
   after: He scratches his bald head and looks puzzled, the mushroom, the spoon and the pan lying at his feet.
 - name: Needle mushroom
-  concept: A round mushroom as high as a person's chest, covered with long trembling needles that are about to fly off.
+  concept: A round mushroom as high as a person's chest on the path, shooting its long needles at everyone who passes.
   kind: thing
   skills:
   - [Smithing, snips off every needle with iron cutters, Work]

@@ -103,7 +103,7 @@ curios:
   rooms: [Bison skull ring, Painted red rocks]
   after: The burrow is open and dark, and the box is gone.
 - name: Hoop of spirit threads
-  concept: A wooden hoop as tall as a person, on a stand, strung like a spider's web with glowing blue threads.
+  concept: A wooden hoop on a stand, hardly wider than a shield, strung with glowing blue threads that sparkle like strings of diamonds.
   kind: thing
   skills:
   - [Tailoring, unpicks the glowing threads and winds them on a spool, Work]
@@ -138,18 +138,18 @@ curios:
   holds: [heals the squad]
   rooms: [Painted tent camp, Stone spiral]
   after: The stones in the tent are grey and cold, and the steam is gone.
-- name: Rune stone
-  concept: A grey standing stone, taller than a person, carved with glowing pictures of hunters who drive spirits away.
+- name: Spirit wolf in runes
+  concept: A standing stone carved with runes, chains of golden light coming out of it and holding a snarling spirit wolf fast.
   kind: thing
   skills:
-  - [Lore, learns from the pictures how the old hunters fought spirits, Work]
-  - [Artistry, paints the glowing signs onto everyone's shields, Work]
+  - [Lore, "reads the runes aloud, and the golden chains pull tight", Work]
+  - [Artistry, "paints the faded runes again, and the golden chains pull tight", Work]
   holds: [next fight easier]
   rooms: [Fallen old totems, Inside the stone heap]
-  after: The carved pictures on the stone have gone dark.
+  after: The wolf lies flat at the foot of the stone, wrapped in golden light from its nose to its tail, and does not move.
   classic: rune stone
 - name: Wobbling stone stack
-  concept: A stack of heavy round stones, twice as high as a person, swaying in the wind and about to come down.
+  concept: A stack of heavy round stones, twice as high as a person, swaying wildly, one stone after the other crashing down across the path.
   kind: thing
   skills:
   - [Mining, knocks small stone wedges in where they are needed, Work]
@@ -158,7 +158,7 @@ curios:
   rooms: [Stone spiral, Painted red rocks]
   after: The stack stands straight and still, with thick wedges between its stones.
 - name: Smoke signal shaman
-  concept: A bare-chested shaman with feathers in his hair, lifting a wet blanket off a smoking fire to call for help.
+  concept: A shaman with a grim painted face, waving a wet blanket over a fire and sending big black smoke signals up to call the spirits.
   kind: person
   skills:
   - [Nature, calls a short shower of rain down on his fire, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Painted red rocks, Bison skull ring]
   after: He sits with folded arms beside the wet black ashes, the soaked blanket lying on them.
 - name: Boxing bear totem
-  concept: A living totem carved like a standing bear, hitting out left and right with two heavy wooden paws.
+  concept: A living totem carved like a standing bear on the path, boxing with two heavy wooden paws at whoever comes along.
   kind: thing
   skills:
   - [Melee, chops both wooden paws off, Attack]

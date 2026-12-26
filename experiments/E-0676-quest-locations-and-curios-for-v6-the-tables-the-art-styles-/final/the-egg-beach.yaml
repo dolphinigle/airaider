@@ -84,7 +84,7 @@ curios:
   after: She sits in the herring barrel, with only her sour face and her roped hands looking out, and a herring on her head.
   classic: in a barrel with the head out
 - name: Egg-crusted sea chest
-  concept: An old sea chest whose lid is glued shut by a thick crust of little white eggs.
+  concept: "An old sea chest, its lid glued shut by a crust of little white eggs, gold coins trickling out of a hole in its side."
   kind: thing
   skills:
   - [Mining, chips off the crust with a small pickaxe, Work]
@@ -103,7 +103,7 @@ curios:
   rooms: [Dunes full of holes, Wet sand tunnel]
   after: The heap of eggs is as high as before, with a square hole in it.
 - name: Giant dragonfly wings
-  concept: A dead dragonfly as long as a boat, its four wings standing up from the sand, clear as glass.
+  concept: "A dead dragonfly as long as a boat, its four standing wings sparkling like cut glass in every colour of the rainbow."
   kind: thing
   skills:
   - [Tailoring, cuts the wings off along their seams and rolls them in cloth, Work]
@@ -112,7 +112,7 @@ curios:
   rooms: [Quiet egg bay, White sea pillars]
   after: Only the long blue body of the dragonfly is left, without its wings.
 - name: Tub of black caviar
-  concept: A wooden tub full of tiny, shining black eggs, with a silver spoon standing in it.
+  concept: "A wooden tub full of tiny, shining black eggs, a silver spoon standing in it and slices of buttered bread along its edge."
   kind: thing
   skills:
   - [Cooking, salts the eggs just right and puts them into jars, Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Dunes full of holes, Egg-hung pier]
   after: The lantern is out, and the blankets lie in a heap under the boat.
-- name: Driftwood bonfire
-  concept: A high heap of dry driftwood ready to be lit, with a bundle of torches leaning on it.
+- name: "Cannon before a nest"
+  concept: "An old ship's cannon on wheels, pointing straight at a big nest of giant insect eggs that are just beginning to crack."
   kind: thing
   skills:
-  - [Magic, lights it with a fire spell and gives everyone a burning torch, Attack]
-  - [Ranged, lights it with a fire arrow and gives everyone a burning torch, Attack]
+  - [Magic, "lights the fuse with a spark of magic", Attack]
+  - [Ranged, "aims at the very middle of the nest and fires", Attack]
   holds: [next fight easier]
-  rooms: [Dunes full of holes, White sea pillars]
-  after: The heap of driftwood burns high and bright, and the torches are gone.
+  rooms: ["Dunes full of holes", "White sea pillars"]
+  after: "The cannon is smoking, and only a black heap of broken eggshells lies before it."
 - name: Giant sand fleas
-  concept: A heap of rotten seaweed with biting sand fleas as big as frogs hopping all over it.
+  concept: "A heap of rotten seaweed, sand fleas as big as frogs leaping out of it in a cloud right across the way and biting everyone."
   kind: thing
   skills:
   - [Nature, calls a cold wave that washes the fleas away, Attack]
@@ -157,16 +157,16 @@ curios:
   rooms: [Quiet egg bay, Egg-crusted wreck]
   after: Only the wet heap of seaweed is left, without a single flea.
 - name: Man sitting on egg
-  concept: A pale man with two long insect feelers on his forehead, sitting on a giant egg like a hen, and the egg is already cracking.
+  concept: "A pale man with insect feelers sitting on a giant egg like a hen, while a huge clawed leg already breaks out of its shell."
   kind: person
   skills:
   - [Negotiation, persuades him that the egg needs fresh cool air, Talk]
   - [Spirit, frees him from the voice of the insects in his head, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Glowing egg cave, Field of eggs]
-  after: He stands beside the egg and stretches his back, and the egg is cold and still.
+  after: "He stands beside the egg and stretches his back, and the clawed leg hangs out of the shell, limp and still."
 - name: Crab in a boat
-  concept: A giant crab wearing an old rowing boat as its shell, one huge claw snapping in front of it.
+  concept: "A giant crab wearing an old rowing boat as its shell, one huge claw snapping right across the way at everyone's legs."
   kind: animal
   skills:
   - [Intimidation, stamps and roars until it hides in its boat, Angry]

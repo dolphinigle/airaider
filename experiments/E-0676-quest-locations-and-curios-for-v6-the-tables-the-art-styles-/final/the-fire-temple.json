@@ -304,7 +304,7 @@
   },
   {
    "name": "Weeping phoenix",
-   "concept": "A red and golden phoenix on a black stone perch, with softly burning wings and big shining tears in its eyes.",
+   "concept": "A friendly red and golden phoenix on a black stone perch, its shining tears filling a silver bowl with softly glowing healing water.",
    "kind": "animal",
    "skills": [
     [
@@ -325,22 +325,22 @@
     "Raked ash garden",
     "Room of dead fires"
    ],
-   "after": "The phoenix sits on its perch with folded wings and dry, bright eyes, and looks very pleased.",
+   "after": "The phoenix sits on its perch with folded wings and dry, bright eyes, very pleased, and the silver bowl is empty.",
    "classic": "phoenix"
   },
   {
    "name": "Dancing dragon flame",
-   "concept": "A white-golden flame in the shape of a small dancing dragon, burning without any wood on a bare black stone block.",
+   "concept": "A white-golden flame on a black stone block, shaped like a small dancing dragon, two swords lying in it and shining like the sun.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "asks the flame for its blessing, and everyone's weapons begin to shine",
+     "asks the flame for its blessing, and all weapons shine like the two swords",
      "Work"
     ],
     [
      "Smithing",
-     "hardens everyone's blades in it until they cut through dragon scales",
+     "hardens all blades in it like the two swords, until they cut through dragon scales",
      "Work"
     ]
    ],
@@ -351,12 +351,12 @@
     "Black temple front",
     "Hall of small flames"
    ],
-   "after": "The dragon is gone, and only a tiny golden flame, no bigger than a finger, burns on the stone block.",
+   "after": "Only a tiny golden flame, no bigger than a finger, burns on the stone block, and the swords are gone.",
    "classic": "eternal flame"
   },
   {
    "name": "Bowl of fire snakes",
-   "concept": "A stone bowl on a thick foot, three long snakes made of fire rising out of it and hissing in all directions.",
+   "concept": "A stone bowl on a thick foot, three long snakes made of fire shooting out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Statue with burning swords",
-   "concept": "A bronze dragonkin statue with four arms, a burning sword in every hand, swinging them around in turn.",
+   "concept": "A bronze dragonkin statue with four arms, swinging four burning swords in turn right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -432,7 +432,7 @@
   },
   {
    "name": "Dragon mouth door",
-   "concept": "A door like a giant black stone dragon head, its jaws closed tightly and a red glow between its teeth.",
+   "concept": "A door like a giant black stone dragon head right across the way, its jaws closed tightly, a red glow between its teeth.",
    "kind": "thing",
    "skills": [
     [

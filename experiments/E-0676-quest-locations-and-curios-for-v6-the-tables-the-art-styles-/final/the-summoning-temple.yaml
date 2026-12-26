@@ -75,7 +75,7 @@ curios:
   rooms: [Black wax hall, Broken side chapel]
   after: The black wax is full of small round dents, without a single coin.
 - name: Imp on a box
-  concept: A fat little imp with folded arms, sitting on a small locked box and guarding it.
+  concept: A locked treasure box with golden bands, a fat little imp sitting on its lid and hugging it tightly.
   kind: person
   skills:
   - [Athletics, "shows it a headstand, and it has to try one too", Work]
@@ -104,7 +104,7 @@ curios:
   rooms: [Summoning circle, Black wax hall]
   after: He kneels in the smudged circle, his hands roped behind him and his tall hat pulled down to his sour mouth.
 - name: Hourglass of purple sand
-  concept: An hourglass as tall as a person in an iron frame, full of glowing purple sand.
+  concept: An hourglass as tall as a person in an iron frame, full of purple sand that glows and glitters like crushed jewels.
   kind: thing
   skills:
   - [Alchemy, drains the sand into a jar through a thin pipe, Work]
@@ -131,25 +131,25 @@ curios:
   rooms: [Burnt scroll room, Robing room]
   after: The stone reading stand is empty, and the flames are gone.
 - name: White angel statue
-  concept: A white marble angel with one broken wing, holding out a bowl of softly glowing water.
+  concept: A white marble angel with one broken wing, golden light shining from its raised hand, two demon guards cowering before it and covering their eyes.
   kind: thing
   skills:
-  - [Spirit, "says a prayer, and everyone drinks from the bowl", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds with the water and binds them", "Work, then all Rest"]
-  holds: [heals the squad]
-  rooms: [Broken side chapel, Painted court]
-  after: The angel's bowl is empty, and the glow is gone.
-- name: Half-painted magic circle
-  concept: A tall stone slab with a half-finished magic circle on it, pots of paint and brushes at its foot.
-  kind: thing
-  skills:
-  - [Artistry, "paints a sun into the middle, and every demon it calls arrives weak", Work]
-  - [Lore, "adds the sign of the sun, which makes every demon weak", Work]
+  - [Spirit, "says a prayer, and the light flares up and turns the demons to stone", Work]
+  - [Artistry, "sings the old hymn of the angels, and the light flares up and turns the demons to stone", Work]
   holds: [next fight easier]
-  rooms: [Burnt temple front, Burnt scroll room]
-  after: A big yellow sun is painted in the middle of the circle.
+  rooms: [Broken side chapel, Painted court]
+  after: The angel's light has gone out, and before it crouch two demons of dull grey stone.
+- name: Warlocks' hot supper
+  concept: A low round table laid for the warlocks, with a steaming pot of dumplings, fresh bread, warm milk and soft purple cushions around it.
+  kind: thing
+  skills:
+  - [Doctor, "binds everyone's wounds and prescribes three dumplings each", "Work, then all Rest"]
+  - [Lore, "knows the warlocks' table spell, which fills every bowl by itself", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Burnt temple front, Burnt scroll room, Robing room]
+  after: The pot and the jug are empty, and the cushions lie flat among the crumbs.
 - name: Shelf of bursting flasks
-  concept: A low shelf full of the warlocks' failed potions, foaming in every colour and bursting one after another with a bang.
+  concept: A shelf of the warlocks' failed potions, bursting one after another and spraying glass and burning, foaming drops right across the way.
   kind: thing
   skills:
   - [Alchemy, drops a pinch of chalk into every flask, Work]
@@ -158,7 +158,7 @@ curios:
   rooms: ["Warlocks' workroom", Burnt temple front, Robing room]
   after: The flasks that are left stand there in a row, clear and quiet.
 - name: Half-summoned demon
-  concept: A horned demon stuck up to his belly in a low stone ring full of purple light, pulling himself out.
+  concept: A huge horned demon pulling himself out of a stone ring full of purple light, the claws of many more demons reaching up behind him.
   kind: person
   skills:
   - [Melee, knocks him back down with one blow, Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Purple grass garden, Summoning circle, Painted court]
   after: The low stone ring is empty and dark.
 - name: Dancing dagger
-  concept: A curved dagger dancing in the air above a small wooden altar, its point turning towards everybody who comes near.
+  concept: A curved dagger dancing in the air in front of a small wooden altar, slashing wildly to and fro across the path.
   kind: thing
   skills:
   - [Melee, "strikes it down, and it sticks fast in the wood", Attack]

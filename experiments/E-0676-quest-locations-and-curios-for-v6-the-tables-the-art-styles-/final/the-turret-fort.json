@@ -201,8 +201,8 @@
    "after": "She stands tall with a fearless laugh, the battered shield on her arm and her sword raised."
   },
   {
-   "name": "Vain fort commander",
-   "concept": "A proud dragonkin woman in a splendid suit of plate armour, sitting on a stool and admiring herself in a hand mirror.",
+   "name": "Shouting fort commander",
+   "concept": "A proud dragonkin woman in splendid plate armour, sitting on a stool and shouting orders through a brass speaking trumpet at a small walking cannon.",
    "kind": "person",
    "skills": [
     [
@@ -223,7 +223,7 @@
     "Hall of empty armour",
     "Unused barracks"
    ],
-   "after": "She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious.",
+   "after": "She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious, the little cannon asleep beside her.",
    "classic": "stuck in a suit of armour"
   },
   {
@@ -278,7 +278,7 @@
   },
   {
    "name": "Old war horse",
-   "concept": "A grey war horse in battered armour, a silver mask with a ruby on its face, its ears back and its teeth bared.",
+   "concept": "A sad old grey war horse in battered armour, its head hanging, wearing a gleaming silver mask with a ruby as big as a fist.",
    "kind": "animal",
    "skills": [
     [
@@ -303,7 +303,7 @@
   },
   {
    "name": "Perfectly made bed",
-   "concept": "A soldier's bed, made so perfectly that nobody has ever dared to lie in it, its blanket as flat as a table.",
+   "concept": "A soldier's bed with a fat white pillow and a thick warm blanket, made so perfectly that nobody has ever dared to use it.",
    "kind": "thing",
    "skills": [
     [
@@ -328,17 +328,17 @@
   },
   {
    "name": "Box of bombs",
-   "concept": "An open wooden box full of straw and round black bombs as big as apples, each with a short fuse.",
+   "concept": "A walking cannon fast asleep on top of an open box full of round black bombs, their fuses hanging out over the edge.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "fills them with fresh powder and gives three to everyone",
+     "lays a thin line of powder to the fuses and lights it from far away",
      "Work"
     ],
     [
      "Roguery",
-     "cuts the fuses short for quick throwing and gives three to everyone",
+     "creeps up, lights the longest fuse and runs",
      "Work"
     ]
    ],
@@ -349,7 +349,7 @@
     "Powder cellar",
     "Cannonball store"
    ],
-   "after": "There is nothing but straw left in the box.",
+   "after": "Only four bent iron legs stick out of the black, smoking box.",
    "classic": "box of bombs"
   },
   {
@@ -405,17 +405,17 @@
   },
   {
    "name": "Giant crossbow",
-   "concept": "A crossbow as big as a cart on a wooden stand, loaded with a bolt like a spear, a thin tripwire on its trigger.",
+   "concept": "A crossbow as big as a cart on a wooden stand, shooting one bolt after another, as long as spears, right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "snips the thick bowstring with big scissors, and the bolt drops out",
+     "snips the thick bowstring with big scissors between two shots",
      "Work"
     ],
     [
      "Ranged",
-     "cuts the bowstring with one well-aimed shot, and the bolt drops out",
+     "cuts the bowstring with one well-aimed shot",
      "Attack"
     ]
    ],
@@ -426,7 +426,7 @@
     "Target yard",
     "Powder cellar"
    ],
-   "after": "Its cut string hangs down on both sides, and the long bolt lies on the ground in front of it.",
+   "after": "Its cut string hangs down on both sides, and one last long bolt lies on the ground in front of it.",
    "classic": "giant crossbow"
   },
   {

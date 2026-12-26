@@ -111,15 +111,15 @@ curios:
   rooms: [Bare hilltop, Hollow giant oak]
   after: It sits on the trunk with folded wings and closed eyes, and one of its long tail feathers is gone.
   classic: phoenix
-- name: Charcoal mound
-  concept: A round mound of earth as high as a person, with smoke holes, and fresh black charcoal showing in its open side.
+- name: Split bee tree
+  concept: A thick hollow tree trunk, split open by the heat, packed from top to bottom with golden honeycombs dripping with honey.
   kind: thing
   skills:
-  - [Crafting, opens the mound and puts the charcoal into sacks, Work]
-  - [Mining, digs the charcoal out with a shovel, Work]
+  - [Crafting, cuts the honeycombs out and packs them into neat boxes, Work]
+  - [Mining, "breaks the hard old wax loose with a pickaxe, comb by comb", Work]
   holds: [goods]
   rooms: ["Forester's house", Burned forest]
-  after: The mound is broken open and empty, and no smoke comes out of it.
+  after: The split trunk is empty, with a few last drops of honey running down its bark.
 - name: Burning forest shrine
   concept: A little wooden shrine on a post, all in flames, with a silver figure of a saint inside.
   kind: thing
@@ -138,35 +138,35 @@ curios:
   holds: [heals the squad]
   rooms: ["Forester's house", Burned forest]
   after: The tree is bare, and a heap of apple cores lies at its foot.
-- name: Stand of fire brooms
-  concept: A wooden stand with a row of long birch brooms, with which foresters beat out fires.
-  kind: thing
+- name: Chained tree giant
+  concept: A living oak with an angry face in its bark, chained to a rock by the demons, shaking its wooden fist at their burning banner.
+  kind: person
   skills:
-  - [Tailoring, "ties wet cloth round every broom, to beat out burning demons", Work]
-  - [Crafting, "binds fresh wet twigs to every broom, to beat out burning demons", Work]
+  - [Tailoring, "wraps its burnt branches in wet cloth, and it is strong enough to burst the chains", Work]
+  - [Crafting, saws through the lock of the chains, Work]
   holds: [next fight easier]
   rooms: ["Forester's house", Burning watchtower, Edge of the fire]
-  after: The wooden stand is empty.
-- name: Leaning burning tree
-  concept: A burning tree trunk, twice as high as a person, leaning so far over that it will fall at the next step.
+  after: The living oak stands free with a grim smile, the broken chains and the trampled demon banner at its roots.
+- name: Pine with exploding cones
+  concept: A burning pine tree, its big cones exploding one after another like fireworks and shooting fire right across the way.
   kind: thing
   skills:
   - [Melee, fells it to the other side with two blows of an axe, Attack]
   - [Athletics, throws a rope around it and pulls it down to the other side, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Dry stream bed, "Forester's house"]
-  after: The trunk lies on the ground beside its stump, black and smoking, with no flames left.
+  after: The pine lies on the ground beside its stump, black and smoking, without flames or cones.
 - name: Imp with bellows
-  concept: A small red imp sitting beside a fire and pumping it up with big bellows, so that the flames grow higher and higher.
+  concept: A small red imp pumping a fire with big bellows, a giant fire demon growing out of the flames, already there down to its waist.
   kind: person
   skills:
   - [Roguery, creeps up and cuts a hole into the bellows, Walk]
   - [Intimidation, roars at it until it drops the bellows, Angry]
   holds: ["danger: next fight harder"]
   rooms: ["Imps' stump village", Hollow giant oak]
-  after: The imp sits there sulking with folded arms, the bellows lie flat, and the fire is only a few embers.
+  after: The imp sits there sulking with folded arms, the bellows lie flat, and of the fire and its demon only a few embers are left.
 - name: Bear with burnt paws
-  concept: A huge brown bear with smoking paws, standing on its hind legs and roaring with pain.
+  concept: A huge brown bear with smoking paws, standing on the path, roaring with pain and lashing out to both sides with its claws.
   kind: animal
   skills:
   - [Doctor, puts ointment on its paws and bandages them, Work]

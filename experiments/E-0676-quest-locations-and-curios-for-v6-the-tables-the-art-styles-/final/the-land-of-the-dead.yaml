@@ -93,7 +93,7 @@ curios:
   rooms: [Ticket hall, Hall of names]
   after: She sits there laughing with her arms wide open, the torn ticket at her feet.
 - name: Soul catcher
-  concept: An elf woman in a dark veil kneeling beside a heap of lantern strings, stuffing small pale lights into glass jars.
+  concept: A grinning elf woman in a dark veil, kneeling beside a heap of lantern strings and stuffing little crying ghosts into glass jars.
   kind: person
   skills:
   - [Magic, makes the lantern strings wind themselves around her, Attack]
@@ -102,7 +102,7 @@ curios:
   rooms: [Lantern road, Cave of soul jars]
   after: She kneels there sulking, her arms and wrists bound by a string of shining lanterns, and the jars are open and empty.
 - name: Piece of the black sky
-  concept: A jagged piece of black sky standing in the ground like broken glass, small stars glittering inside it.
+  concept: A jagged piece of black night sky, as high as a person's chest, sparkling like a giant gem with hundreds of golden stars.
   kind: thing
   skills:
   - [Mining, breaks it into pieces with a pickaxe, Work]
@@ -129,26 +129,26 @@ curios:
   rooms: [Black fruit orchard, White flower meadow]
   after: The tree stands there with all its thorns, and the apple is gone.
 - name: Fountain of forgetting
-  concept: A small white fountain with silver water, one sip of which makes people forget what hurts.
+  concept: A small white fountain of softly glowing silver water, with cushions around it and drinking cups on its edge.
   kind: thing
   skills:
-  - [Lore, "knows that only one sip is safe, and gives everyone one", "Work, then all Rest"]
+  - [Lore, "knows that one sip heals and two make people forget, and gives everyone one", "Work, then all Rest"]
   - [Alchemy, "thins the water, so that everyone can drink and forget only the pain", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Moon pool, Ticket hall]
   after: The fountain is dry.
 - name: Soul in a jar
-  concept: A tall glass jar with a lead seal, a little see-through knight inside it knocking on the glass.
+  concept: A tall glass jar with a lead seal, a little see-through knight inside it, who salutes the squad with a shining sword.
   kind: thing
   skills:
   - [Smithing, "cuts the lead seal, and the knight joins the next fight", Work]
   - [Spirit, "breaks the seal with a blessing, and the knight joins the next fight", Attack]
   holds: [next fight easier]
   rooms: [Hall of names, Hill of left things]
-  after: The jar is open and empty, with the broken seal beside it.
+  after: The jar is open, and the see-through knight stands beside it as big as a person, his shining sword raised.
   classic: soul in a jar
 - name: Banshee
-  concept: A see-through woman with long white hair sitting on a stone, taking a deep breath for a scream that breaks bones.
+  concept: A see-through woman with long white hair on a stone, screaming so loudly that the stones on the path before her burst.
   kind: person
   skills:
   - [Artistry, "sings with her, softer and softer, until her scream is a song", Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Lantern road, Ticket hall, White flower meadow]
   after: The trumpet is stuffed full of white flowers, and the angel looks surprised.
 - name: Angry ghost
-  concept: A see-through warrior with torn chains on his wrists, beating his fists on a big stone and roaring.
+  concept: A roaring see-through warrior before a big stone, lashing out at everybody who passes with the torn chains on his wrists.
   kind: person
   skills:
   - [Melee, fights him with bare fists until all his anger is gone, Attack]

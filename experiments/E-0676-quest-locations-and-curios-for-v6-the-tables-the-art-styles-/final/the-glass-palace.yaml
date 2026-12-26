@@ -75,7 +75,7 @@ curios:
   rooms: [Court of coloured light, Rainbow staircase]
   after: Only her two glass feet stand there, in a heap of splinters without a coin.
 - name: Box in a glass vase
-  concept: A tall glass vase with a small box at its bottom, far too big to come out through the narrow neck.
+  concept: A small treasure box with a golden lock at the bottom of a tall glass vase, far too big for the narrow neck.
   kind: thing
   skills:
   - [Crafting, saws a round hole into its side with wire and wet sand, Work]
@@ -111,25 +111,25 @@ curios:
   holds: [material]
   rooms: ["Glassblowers' workshop", Shattered wing]
   after: Only a low grey stump of glass is left, without any colour.
-- name: Cabinet of glass animals
-  concept: A tall cabinet with hundreds of little animals of coloured glass on its shelves.
+- name: Cabinet of fine glass
+  concept: A tall cabinet full of sparkling goblets, jugs and bowls of costly coloured glass with golden rims.
   kind: thing
   skills:
-  - [Tailoring, wraps every single one in soft cloth, Work]
-  - [Lore, "knows which animals bring luck in which country, and packs them to sell there", Work]
+  - [Tailoring, wraps every single piece in soft cloth, Work]
+  - [Lore, knows the famous workshops and picks out the costliest pieces, Work]
   holds: [goods]
   rooms: [Wing wardrobe, Green bottle cellar, Court of coloured light]
-  after: The cabinet is empty except for one glass horse with three legs.
+  after: The cabinet is empty except for one cracked jug.
   classic: glassware
 - name: Man with a cursed crown
-  concept: A palace servant with a golden crown on his head that will not come off, his hair and his ears already turned to glass.
+  concept: A palace servant pulling with both hands at a big golden crown full of rubies stuck on his head, his ears already turned to glass.
   kind: person
   skills:
   - [Spirit, "breaks the curse with a holy light, and he gladly gives the crown away", Attack]
   - [Doctor, loosens the crown with warm oil and rubs the life back into his ears, Work]
   holds: [valuable item]
   rooms: [Rainbow staircase, Petal bedroom]
-  after: He stands there without the crown, rubbing his soft brown hair and laughing.
+  after: He stands there without the crown, rubbing his soft pink ears and laughing.
   classic: cursed crown
 - name: Bowl of strawberries and cream
   concept: A crystal bowl as wide as a cartwheel on a glass foot, full of strawberries and cream.
@@ -140,17 +140,17 @@ curios:
   holds: [heals the squad]
   rooms: [Glass apple trees, Court of coloured light]
   after: The crystal bowl is empty, with only pink streaks of cream in it.
-- name: Rack of glass swords
-  concept: A golden rack with a row of sharp glass swords, ready for the palace guards.
+- name: Half-melted glass knight
+  concept: A giant glass palace guard shaking his sword at the squad, but his legs are still red-hot and soft as honey and bend under him.
   kind: thing
   skills:
-  - [Smithing, "gives each blade a tiny knock, so that it will break at the first blow", Work]
-  - [Roguery, "scratches each blade with a diamond, so that it will break at the first blow", Work]
+  - [Smithing, pushes him over with long tongs while he is soft, Work]
+  - [Roguery, trips him up with a rope around his soft legs, Work]
   holds: [next fight easier]
   rooms: [Butterfly gate, "Glassblowers' workshop"]
-  after: All the swords still stand in the rack, each with a long fine crack in its blade.
+  after: He is only a flat, cold lump of glass, his empty helmet and his bent sword sticking out of it.
 - name: Razor-winged butterflies
-  concept: A flower bush covered with blue glass butterflies, their open wings as sharp as razors.
+  concept: A flower bush from which a swarm of blue glass butterflies whirls right across the way, their wings as sharp as razors.
   kind: thing
   skills:
   - [Magic, puts them all to sleep with a spell, Attack]
@@ -168,7 +168,7 @@ curios:
   rooms: [Rainbow staircase, Court of coloured light, Shattered wing]
   after: The tower of glasses stands safely on the ground, and she wipes her forehead with a smile.
 - name: Fairy with glass marbles
-  concept: "A laughing fairy man in a red coat, kneeling behind a heap of glass marbles that he rolls under everybody's feet."
+  concept: A laughing fairy man in a red coat, kneeling on the path and rolling heaps of glass marbles under the feet of whoever walks by.
   kind: person
   skills:
   - [Artistry, slips and stumbles so funnily that he laughs himself tired, Work]

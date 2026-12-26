@@ -94,17 +94,17 @@ curios:
   after: She leans against the foot of the palm trunk with a sheepish grin, her bag over her shoulder, and the lizard is gone.
   classic: person up a tree
 - name: Lizard worshipper
-  concept: A dragonkin man in a crown of feathers and a green robe, kneeling before a small clay lizard with his hands raised.
+  concept: A dragonkin man in a crown of feathers, kneeling before a clay lizard idol with a curved knife, a frightened chicken tied up beside him.
   kind: person
   skills:
   - [Nature, makes vines grow up around him while he prays, Attack]
   - [Artistry, "orders him, in the great lizard's voice, to let himself be wrapped in holy vines", Work]
   holds: [captive]
   rooms: [Fossil cave, Valley ledge]
-  after: He kneels there with bound wrists, wrapped in green vines up to his chin, his crown crooked.
+  after: He kneels there wrapped in green vines up to his chin, his wrists bound, and the chicken sits free on his crooked crown.
   classic: wrapped in vines
 - name: Giant tooth
-  concept: A curved white tooth as tall as a person, standing upright, stuck in a giant gnawed bone.
+  concept: A curved tooth as tall as a person, turned over the ages to glowing red opal, stuck in a giant gnawed bone.
   kind: thing
   skills:
   - [Mining, chips the bone away around the tooth, Work]
@@ -141,17 +141,17 @@ curios:
   holds: [heals the squad]
   rooms: [Giant cone grove, Steaming pools]
   after: Only the short stumps of the leaves are left.
-- name: Pile of horn plates
-  concept: A pile of thick horn plates from the back of a giant lizard, each as big as a shield.
-  kind: thing
+- name: King lizard in tar
+  concept: A huge meat-eating dinosaur stuck in a lump of black tar up to its belly, roaring and waving its tiny arms in vain.
+  kind: animal
   skills:
-  - [Smithing, rivets a handle on each and makes a shield for everyone, Work]
-  - [Tailoring, sews straps on them and makes a shield for everyone, Work]
+  - [Alchemy, throws in a powder that makes the tar as hard as stone, Work]
+  - [Magic, cools the tar with a spell until it is as hard as stone, Attack]
   holds: [next fight easier]
-  rooms: [Black lava field, Crashed balloon camp]
-  after: Only one small broken plate is left.
+  rooms: [Tar pits, Black lava field]
+  after: The tar around it is as hard as stone, and it has given up, its chin on the ground.
 - name: Small geyser
-  concept: A cone of yellow stone as high as a person's chest, shaking and hissing with steam, about to burst.
+  concept: A cone of yellow stone as high as a person's chest, shooting jets of boiling water right across the path.
   kind: thing
   skills:
   - [Mining, "knocks a small hole in its foot, so that the steam comes out slowly", Work]
@@ -160,16 +160,16 @@ curios:
   rooms: [Steaming pools, Black lava field]
   after: The cone stands still, and only a thin thread of steam comes out of it.
 - name: Giant leg of meat
-  concept: A giant raw leg of meat on a flat rock, with fresh bites in it and a smell that calls every hunter.
+  concept: A giant raw leg of meat on a flat rock, a small sharp-toothed dinosaur standing on it and calling its whole pack to dinner.
   kind: thing
   skills:
   - [Cooking, "cuts it up, salts it and packs it away", Work]
   - [Survival, wraps it in wet leaves and buries it deep, Work]
   holds: ["danger: next fight harder"]
   rooms: [Giant footprints, Valley ledge]
-  after: The flat rock is bare and clean.
+  after: The flat rock is bare and clean, and the small dinosaur sits beside it with its mouth shut, disappointed.
 - name: Club-tailed dinosaur
-  concept: A dinosaur covered with thick bony plates, as high as a person, swinging its tail like a hammer.
+  concept: A dinosaur covered with thick bony plates on the path, swinging its tail like a hammer at everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, "scratches it between its plates, where it cannot reach", Work]

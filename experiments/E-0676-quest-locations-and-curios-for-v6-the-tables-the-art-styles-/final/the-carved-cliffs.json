@@ -178,18 +178,18 @@
   },
   {
    "name": "Patient monk",
-   "concept": "An orc woman in an orange monk's robe, sitting cross-legged on a flat rock, with a bird's nest on her head.",
+   "concept": "An orc woman in an orange monk's robe on a flat rock, grown fast in vines up to her chest, asking the squad for help.",
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "tells her that the company is the sign she has been waiting for",
-     "Talk"
+     "Nature",
+     "talks kindly to the vines until they let go of her",
+     "Work"
     ],
     [
-     "Nature",
-     "moves the nest to the rock without waking the birds, so that she can go",
-     "Work"
+     "Leadership",
+     "has the whole squad pull at once, and the vines tear",
+     "Talk"
     ]
    ],
    "holds": [
@@ -199,11 +199,11 @@
     "Dragon waterfall",
     "Rope bridges"
    ],
-   "after": "She sits on the rock laughing, a travel bag on her shoulder and the bird's nest safely beside her."
+   "after": "She sits on the rock laughing and stretching both arms, a travel bag on her shoulder and the loose vines around her."
   },
   {
    "name": "Dashing treasure hunter",
-   "concept": "A dashing man in a spotless white suit and a very long yellow scarf, kneeling and filling a picnic basket with golden cups.",
+   "concept": "A dashing thief in a spotless white suit and a very long yellow scarf, kneeling and stuffing stolen golden cups into a picnic basket.",
    "kind": "person",
    "skills": [
     [
@@ -253,18 +253,18 @@
    "after": "Only a few dull green splinters are left on the sledge."
   },
   {
-   "name": "Cart of little monsters",
-   "concept": "A handcart full of little carved stone monsters, made to be sold to visitors.",
+   "name": "Cart of stonecutters' tools",
+   "concept": "A handcart full of good steel tools: shining hammers, saws and chisels, tied up in bundles for the stonecutters.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "wraps every monster in cloth, so that no horn breaks",
+     "rolls the tools up in thick cloth, so that nothing gets blunt",
      "Work"
     ],
     [
      "Crafting",
-     "builds boxes from old boards and packs the monsters in straw",
+     "tests every tool and packs up the best ones",
      "Work"
     ]
    ],
@@ -275,7 +275,7 @@
     "Unfinished monster",
     "Gorge mouth"
    ],
-   "after": "The handcart is empty except for one broken stone horn."
+   "after": "The handcart is empty except for one broken hammer."
   },
   {
    "name": "Bull with a nose ring",
@@ -328,18 +328,18 @@
    "after": "The blankets in the stone lap are rumpled, and the pillows are pressed flat."
   },
   {
-   "name": "Basket of iron wedges",
-   "concept": "A big basket full of iron wedges, with which the old carvers split the cliffs.",
+   "name": "Half-carved stone warrior",
+   "concept": "A roaring stone warrior, only half carved out of its block, waving one arm in vain, a row of iron wedges already splitting its chest.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "knows where a statue breaks most easily, and shows everyone where to drive them in",
+     "sets the chisel where a statue breaks most easily, and it splits",
      "Work"
     ],
     [
      "Athletics",
-     "shows everyone how to drive a wedge into a stone monster with one blow",
+     "drives the wedges in with one mighty swing of a sledgehammer",
      "Work"
     ]
    ],
@@ -350,11 +350,11 @@
     "Gorge mouth",
     "Rope bridges"
    ],
-   "after": "The basket is empty."
+   "after": "The block and the stone warrior in it lie on the ground in two clean halves."
   },
   {
    "name": "Acid-spitting toad",
-   "concept": "A stone toad as big as a cow, green acid bubbling and spraying out of its wide mouth.",
+   "concept": "A stone toad as big as a cow, a jet of green acid spraying out of its wide mouth right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +379,7 @@
   },
   {
    "name": "Turning stone heads",
-   "concept": "Three stone heads stacked on each other like a pillar, turning after the squad with red glowing eyes.",
+   "concept": "Three stone heads stacked on each other like a pillar, turning after the squad with red glowing eyes and shouting for the guards.",
    "kind": "thing",
    "skills": [
     [
@@ -401,11 +401,11 @@
     "Crack of claws",
     "Gorge mouth"
    ],
-   "after": "All three heads look backwards, and their eyes have gone dark."
+   "after": "All three heads look backwards, their mouths are shut, and their eyes have gone dark."
   },
   {
    "name": "Snake around an idol",
-   "concept": "A huge green snake wound around a stone idol, its head raised and its fangs bare.",
+   "concept": "A huge green snake wound around a stone idol, striking out over the path with bare fangs at everybody who goes by.",
    "kind": "animal",
    "skills": [
     [

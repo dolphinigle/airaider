@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "Crooked fortune teller",
-   "concept": "A sly dragonkin woman with golden rings on her horns, behind a small table with a crystal ball, cards and a bowl of gold.",
+   "concept": "A big bowl heaped with gold coins on a small table, a sly dragonkin fortune teller behind it, holding out cards for a game.",
    "kind": "person",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "The pot is empty and has stopped steaming, and the bowls stand there used and dirty."
   },
   {
-   "name": "Pot of catnip",
-   "concept": "A big painted pot with a thick, bushy catnip plant, a picture of a very happy cat on its front.",
-   "kind": "thing",
+   "name": "Guard in the catnip",
+   "concept": "A catfolk guard hugging a huge pot of catnip with a blissful grin and crossed eyes, his spear and helmet forgotten on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Nature",
-     "picks the strongest leaves to throw at the guards, who are all cats",
-     "Work"
+     "makes the catnip bloom, and its smell is too much for him",
+     "Attack"
     ],
     [
      "Alchemy",
-     "boils the leaves down to a spray that makes catfolk silly",
+     "crushes a handful of leaves into a strong oil and rubs it under his nose",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Potion shop",
     "Shops in the trees"
    ],
-   "after": "Only a few bare stalks stick out of the painted pot."
+   "after": "He lies snoring beside the pot with a leaf on his nose, his spear and helmet still on the ground."
   },
   {
    "name": "Burning paper dragon",
-   "concept": "A long paper dragon on four poles, its whole back in flames and throwing sparks in every direction.",
+   "concept": "A long paper dragon on poles, stretching right across the path, its whole back in flames and raining fire and sparks.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +379,7 @@
     "Lantern maker's tent",
     "Shadow theatre"
    ],
-   "after": "Only the dragon's black wire frame is left on its four poles, without a spark."
+   "after": "Only the dragon's black wire frame is left, high on its poles, without a spark, and the way below it is free."
   },
   {
    "name": "Lookout on stilts",
@@ -408,7 +408,7 @@
   },
   {
    "name": "Hissing guard lynx",
-   "concept": "A big lynx with a red collar, chained to a wooden post, hissing with flat ears and all its claws out.",
+   "concept": "A big lynx with a red collar, leaping out on its long chain right across the path and slashing with all its claws.",
    "kind": "animal",
    "skills": [
     [

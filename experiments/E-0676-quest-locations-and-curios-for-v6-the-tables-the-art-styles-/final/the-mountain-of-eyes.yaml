@@ -82,8 +82,8 @@ curios:
   holds: [loot box]
   rooms: [Wall of little eyes, Empty eye cave]
   after: The boulder's big grey eye is open and a little wet, and the box is gone.
-- name: Man in staring contest
-  concept: A catfolk man in a thick climber's coat, sitting before a boulder with one big open eye, both staring hard, for whoever blinks first loses.
+- name: Man caught by an eye
+  concept: A catfolk man in a thick climber's coat, held fast in the glowing stare of a boulder with one big eye, calling for help.
   kind: person
   skills:
   - [Cooking, cuts an onion in front of the big eye until it blinks, Work]
@@ -92,14 +92,14 @@ curios:
   rooms: [Sleeping cliff eye, Wall of little eyes]
   after: The big eye is shut and watering, and he stands beside the boulder with both arms in the air.
 - name: Mad astronomer
-  concept: A wild-haired woman in a starry robe and a very long scarf, sitting in a swivel chair and signalling to monsters with a purple lamp.
+  concept: A grinning woman in a starry robe and a very long scarf, in a swivel chair like a villain, stroking a little eyeball monster.
   kind: person
   skills:
   - [Lore, "asks about her theory, and she is still explaining it when she is tied up", Talk]
   - [Tailoring, "winds her own scarf around her and the chair, and knots it well", Work]
   holds: [captive]
   rooms: [Star map hall, "Lens grinder's workshop"]
-  after: She sits tied to her chair with her own long scarf, her wrists roped together and her face offended.
+  after: She sits tied to her chair with her own long scarf, her wrists roped together and her face offended, the little monster asleep under it.
 - name: Silver goat
   concept: A mountain goat with six eyes and a thick fleece that shines like pure silver.
   kind: animal
@@ -136,17 +136,17 @@ curios:
   holds: [heals the squad]
   rooms: [Huts without windows, Blindfold hut]
   after: The blindfolds lie cold and flat in a heap beside the basket.
-- name: Crate of mirrors
-  concept: An open crate with straw and small round telescope mirrors in it, all shining brightly.
+- name: Mirror and stone monster
+  concept: A big telescope mirror on a stand, and before it a many-eyed monster that its own stare has turned to stone.
   kind: thing
   skills:
-  - [Smithing, "rivets a mirror to every shield, to dazzle the monsters' many eyes", Work]
-  - [Crafting, "straps a mirror to everyone's arm, to dazzle the monsters' many eyes", Work]
+  - [Smithing, "cuts the mirror up and rivets a piece to every shield, against the monsters' stares", Work]
+  - [Crafting, "saws the mirror up and straps a piece to everyone's arm, against the monsters' stares", Work]
   holds: [next fight easier]
   rooms: [Blindfold hut, "Lens grinder's workshop"]
-  after: There is nothing left in the crate but straw.
+  after: The stand is empty, and the stone monster stares at nothing.
 - name: Evil eye
-  concept: A stone pillar with a huge red living eye on top, shooting a thin, burning red ray.
+  concept: A stone pillar with a huge red living eye on top, its burning red ray sweeping to and fro over the path.
   kind: thing
   skills:
   - [Melee, catches the ray on a polished shield and throws it back, Attack]
@@ -156,7 +156,7 @@ curios:
   after: The eye is squeezed shut with one big tear under it, and the ray is gone.
   classic: evil eye
 - name: Prophet at a stone eye
-  concept: A thin man with three eyes, kneeling at a big closed stone eye and knocking on its lid to wake it.
+  concept: A thin man with three eyes and a mad grin, kneeling and knocking at a big stone eye, whose lid opens, red light shining out.
   kind: person
   skills:
   - [Negotiation, asks about his visions and listens to every single one, Talk]
@@ -164,15 +164,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Huts without windows, Sleeping cliff eye, Crooked mountain path]
   after: He sits there smiling with his hands in his lap, his back turned to the closed stone eye.
-- name: Loose boulder
-  concept: A round boulder, twice as high as a person, kept from rolling by one small, cracked wooden wedge.
+- name: Rolling boulder
+  concept: A round boulder with one angry eye, twice as high as a person, rolling to and fro over the path after everybody who passes.
   kind: thing
   skills:
-  - [Mining, levers big stones under it with an iron bar, Work]
-  - [Athletics, leans against the boulder and kicks big stones under it, Work]
+  - [Mining, stops it with an iron bar and levers big stones under it, Work]
+  - [Athletics, leans against it with all might and kicks big stones under it, Work]
   holds: ["danger: one injury"]
   rooms: [Crooked mountain path, Wall of little eyes, Blindfold hut]
-  after: Four big stones are jammed under the boulder, and it stands firmly.
+  after: Four big stones are jammed under the boulder, and it stands still and sulks.
 - name: Gate with an eye
   concept: A closed stone gate with a big living eye above its two doors, red, sore and in a very bad mood.
   kind: thing

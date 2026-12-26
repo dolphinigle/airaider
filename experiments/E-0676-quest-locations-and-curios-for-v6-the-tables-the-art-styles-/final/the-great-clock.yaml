@@ -84,7 +84,7 @@ curios:
   rooms: ["Clock keeper's room", Pendulum gorge]
   after: It is fast asleep with its chin on its paws, and the box is gone.
 - name: Man dressed as cuckoo
-  concept: A strong man in a homemade cuckoo costume, sitting hoarse and tired on a stool, for he shouts every hour since the wooden cuckoo broke.
+  concept: "A strong man in a homemade cuckoo costume, tired, on a stool, one hand on his sore throat, the other waving for help."
   kind: person
   skills:
   - [Negotiation, "offers him good pay, and nights without a single cuckoo call", Talk]
@@ -94,17 +94,17 @@ curios:
   rooms: [Giant clock face, Golden star dial]
   after: He stands there laughing in shirt and trousers, the feather costume in a heap beside the stool.
 - name: Stern clock keeper
-  concept: A stern man with a pointed grey beard in a black tailcoat, sitting on a high-backed chair and comparing two pocket watches.
+  concept: "A stern man with a pointed grey beard and a black tailcoat on a high-backed chair, winding up a clockwork soldier with a key."
   kind: person
   skills:
   - [Lore, "asks him for the exact time, and ties him up while he works it out", Talk]
   - [Intimidation, "growls in his ear that his time is up", Angry]
   holds: [captive]
   rooms: ["Clock keeper's room", Inside the clockwork]
-  after: He sits tied to the chair with thick rope, his hands behind its back, looking sourly at the watches in his lap.
+  after: "He sits tied to the chair with thick rope, his hands behind its back, looking sourly at the switched-off soldier beside him."
   classic: tied to a chair
 - name: Fallen silver moon
-  concept: A round silver moon with a sleeping face, as tall as a person, held upright by its broken iron arm.
+  concept: "A round moon of pure silver as tall as a person, with a sleeping face, standing on a short iron foot and glowing softly white."
   kind: thing
   skills:
   - [Smithing, "cuts the silver off in thin plates", Work]
@@ -128,33 +128,33 @@ curios:
   - [Nature, "calls like a real cuckoo until it opens its beak to answer", Work]
   - [Crafting, "frees the jammed wheel, and the cuckoo opens its beak to call", Work]
   holds: [valuable item]
-  rooms: ["Cuckoo's wooden house", Hall of giant hourglasses]
+  rooms: ["Cuckoo's wooden house", "Hall of giant hourglasses", "Time-stopped tea room"]
   after: The wooden cuckoo leans out with its beak wide open, and the golden egg is gone.
   classic: stopped clock
-- name: Backwards clock
-  concept: A round blue clock on a silver post, its hands running backwards, with dead flowers blooming again around its foot.
+- name: "Tea at five o'clock"
+  concept: "A small round table laid with a steaming teapot, warm cakes and cups, a little blue clock in the middle standing at five."
   kind: thing
   skills:
-  - [Magic, "turns time back to before everyone was hurt", "Work, then all Rest"]
-  - [Doctor, "lets each wound run backwards until it is closed", "Work, then all Rest"]
+  - [Magic, "holds the clock at five until everyone has eaten and rested", "Work, then all Rest"]
+  - [Doctor, "stirs healing herbs into the tea and pours everyone a cup", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Time-stopped tea room, Hall of giant hourglasses]
-  after: Its hands hang down, and the flowers around its foot are dry and brown.
-- name: Snail and hare lever
-  concept: A tall iron lever on a brass box, a snail painted at one end and a hare at the other, pushed to the hare.
+  rooms: ["Clock keeper's room", "Hall of giant hourglasses"]
+  after: "The teapot is empty, only crumbs are left on the plates, and the little clock stands at six."
+- name: "Two duelling clock knights"
+  concept: "Two clockwork knights on a turning stand, knocking big dents into each other with their hammers and taking no notice of anybody else."
   kind: thing
   skills:
-  - [Lore, "knows that this slows down every machine in the clock, and sets it to the snail", Work]
-  - [Crafting, "oils the rusty lever and pushes it over to the snail", Work]
+  - [Lore, "sets the stand to twelve, and each strikes the other twelve times", Work]
+  - [Crafting, "oils their arms, so that they hit twice as hard", Work]
   holds: [next fight easier]
   rooms: [Hall of springs, Inside the clockwork]
-  after: The lever is pushed all the way over to the snail.
-- name: Overwound spring
-  concept: A coil of blue steel as tall as a person, wound far too tight in an iron frame, trembling, its frame already cracking.
+  after: "Both knights lie on the stand in one heap of gears, springs and dented armour."
+- name: "Whipping clock spring"
+  concept: "A broken coil of blue steel in a person-high iron frame, its loose end whipping right across the way again and again."
   kind: thing
   skills:
-  - [Smithing, "heats the steel until it is soft and gives way", Work]
-  - [Athletics, "holds the crank fast and lets the spring out slowly", Work]
+  - [Smithing, "heats the steel until it is soft and hangs still", Work]
+  - [Athletics, "catches the loose end and holds it until the spring is worn out", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Inside the clockwork, Island of gears]
   after: The coil hangs wide and loose in its cracked frame.
@@ -168,7 +168,7 @@ curios:
   rooms: [Golden star dial, Pendulum gorge]
   after: The top of the hourglass is full of red sand again, and the bells are still.
 - name: Clockwork spider
-  concept: A brass spider as big as a table, with eight sharp legs, red glass eyes and a ticking key in its back.
+  concept: "A brass spider as big as a table, a ticking key in its back, stabbing its sharp front legs right across the way."
   kind: thing
   skills:
   - [Spirit, "drives the evil spirit out of it with holy light", Attack]

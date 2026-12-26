@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Stone skipper
-  concept: A bored wolfkin man in a blue coat beside a crate with a stack of gold coins, offering a flat stone for a bet.
+  concept: A crate heaped with gold coins, and beside it a bored wolfkin man in a blue coat, holding out a flat stone for a bet.
   kind: person
   skills:
   - [Athletics, skips a stone twelve times over the water and wins, Work]
@@ -93,7 +93,7 @@ curios:
   after: He sits up straight against the wheel, grinning and saluting, with a clean white bandage around his leg.
   classic: wounded enemy
 - name: Stuck scout
-  concept: A wolfkin woman with leaves and reeds tied all over her clothes, stuck up to her knees in a thick heap of mud.
+  concept: A scowling wolfkin scout in a blue coat covered with reeds, stuck in mud up to her knees and hiding a spyglass behind her back.
   kind: person
   skills:
   - [Negotiation, offers her a pair of dry socks if she gives herself up, Talk]
@@ -103,7 +103,7 @@ curios:
   after: She stands there with a sour face, still up to her knees in the mud, her hands roped together and a frog on her head.
   classic: scout up to the knees in mud
 - name: Magic cannon shell
-  concept: An enemy mage's cannon shell stuck upright in a crate of sand, purple fire swirling behind its thick glass.
+  concept: A mage's cannon shell of thick glass in a crate of sand, sparkling like a huge purple jewel, soft light swirling inside it.
   kind: thing
   skills:
   - [Crafting, unscrews the lid and pours the fire into a jar, Work]
@@ -130,7 +130,7 @@ curios:
   rooms: [Gravel island, Blown-up bridge]
   after: His stone hand is open and empty, and the trident is gone.
 - name: Ferrywoman with fish soup
-  concept: A cheerful dragonkin woman in a ferry captain's cap, sitting beside a big pot of fish soup and stirring it.
+  concept: A cheerful dragonkin woman in a ferry captain's cap beside a big steaming pot of fish soup, holding out a full bowl to tired people.
   kind: person
   skills:
   - [Negotiation, "buys a bowl for everyone, and she adds her strongest herbs", Talk]
@@ -138,18 +138,18 @@ curios:
   holds: [heals the squad]
   rooms: [Ferry inn, Gravel island, Row of fishing rods]
   after: She sits there content with her hands folded, and the big pot is empty.
-- name: Soldiers' dry supplies
-  concept: A neat stack of powder kegs and biscuit boxes on a wooden platform, kept dry under a canvas sheet.
-  kind: thing
+- name: Soldier asleep on powder
+  concept: A soldier in a blue coat snoring on a stack of open powder kegs, the canvas roof above him bulging with rainwater.
+  kind: person
   skills:
-  - [Nature, calls down a cloudburst that soaks everything, Attack]
-  - [Magic, sends a wave of water over all of it with a spell, Attack]
+  - [Nature, "calls a cloudburst, and the full canvas comes down on him", Attack]
+  - [Magic, "tears the canvas open with a spell, and all the water comes down", Attack]
   holds: [next fight easier]
   rooms: [Basket wall, Rutted river meadow]
-  after: The canvas hangs down, the biscuits have swollen out of their boxes, and black water runs from the kegs.
+  after: He sits there soaked and sneezing, the canvas around his neck, and black water runs out of the kegs.
   classic: enemy's supplies to spoil
 - name: Stranded fire boat
-  concept: An old boat stuck on the ground, full of burning straw and bubbling tar barrels, which was meant to burn the bridge.
+  concept: An old boat stuck on the ground, full of burning straw and tar barrels, burning tar pouring out of it right across the path.
   kind: thing
   skills:
   - [Survival, smothers the fire with wet sand, Work]
@@ -167,7 +167,7 @@ curios:
   rooms: [Rope and anchor shed, Basket wall, Flagged river ford]
   after: He sits there with a sleepy smile, and the rattle lies in his lap.
 - name: Angry water buffalo
-  concept: A huge muddy water buffalo with its wide horns lowered, a torn army flag caught on one of them.
+  concept: A huge muddy water buffalo on the path, tossing its wide horns at whoever comes along, a torn army flag caught on one of them.
   kind: animal
   skills:
   - [Animal Handling, scratches its wet nose and gently takes the flag off, Work]

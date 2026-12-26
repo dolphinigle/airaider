@@ -154,7 +154,7 @@
   },
   {
    "name": "Armour with a box",
-   "concept": "A black suit of armour standing by itself, red ghost light in its helmet, a small iron box held against its chest.",
+   "concept": "A small iron-bound box with a big lock, held out by an empty black suit of armour with red light in its helmet.",
    "kind": "thing",
    "skills": [
     [
@@ -232,7 +232,7 @@
   },
   {
    "name": "Vampire dust",
-   "concept": "A high-backed red armchair with a vampire's fine clothes sitting in it, filled with glittering grey dust, a stake through the waistcoat.",
+   "concept": "A vampire's fine clothes in a red armchair, a stake through the waistcoat, filled to the collar with silver dust that glitters like stars.",
    "kind": "thing",
    "skills": [
     [
@@ -332,18 +332,18 @@
    "after": "The blankets are rumpled, and the flat pillows lie all over the bed."
   },
   {
-   "name": "Three occupied coffins",
-   "concept": "Three closed black coffins leaning side by side in a wooden rack, with a pair of polished shoes in front of each.",
-   "kind": "thing",
+   "name": "Three sleeping vampires",
+   "concept": "Three vampires in armour fast asleep in three open coffins, side by side in a wooden rack, the lids leaning beside them.",
+   "kind": "person",
    "skills": [
     [
      "Crafting",
-     "nails the lids shut while the vampires sleep",
+     "puts the lids on and nails them shut while they sleep",
      "Work"
     ],
     [
      "Smithing",
-     "drives long iron nails through the lids",
+     "puts the lids on and drives long iron nails through them",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Organ room",
     "Castle guard room"
    ],
-   "after": "A row of thick iron nails holds each lid shut, and the shoes still stand in front."
+   "after": "All three coffins are closed, each lid held shut by a row of thick iron nails."
   },
   {
    "name": "Stone bat with darts",
-   "concept": "A stone bat on a pedestal, as tall as a person, with the points of many darts sticking out of its open mouth.",
+   "concept": "A stone bat on a pedestal, as tall as a person, spitting a stream of sharp darts out of its mouth right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -409,7 +409,7 @@
   },
   {
    "name": "Swinging blade",
-   "concept": "A tall iron frame with a huge curved blade swinging in it like the pendulum of a clock.",
+   "concept": "A huge curved blade in a tall iron frame, swinging to and fro right across the path like the pendulum of a clock.",
    "kind": "thing",
    "skills": [
     [
@@ -433,8 +433,8 @@
    "after": "The blade hangs still at one side, tied to the frame with thick rope."
   },
   {
-   "name": "Fence of organ pipes",
-   "concept": "A row of tall silver organ pipes standing close together across the way like a fence, a little keyboard in front of them.",
+   "name": "Wall of organ pipes",
+   "concept": "A wall of tall silver organ pipes standing close together across the whole way, a little keyboard in front of them.",
    "kind": "thing",
    "skills": [
     [

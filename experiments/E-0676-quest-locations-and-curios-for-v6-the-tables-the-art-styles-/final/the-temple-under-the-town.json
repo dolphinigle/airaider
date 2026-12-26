@@ -180,7 +180,7 @@
   },
   {
    "name": "Angry cellar owner",
-   "concept": "A cross catfolk woman in an apron, a frying pan in her hand and cotton in her ears against the chanting.",
+   "concept": "A cross catfolk woman in an apron, a frying pan in one hand, holding one ear shut and waving to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -231,7 +231,7 @@
   },
   {
    "name": "Horned demon skull",
-   "concept": "A huge black demon skull on an iron stand, with two long curved horns as red as fire.",
+   "concept": "A huge black demon skull on an iron stand, its two long curved horns made of glittering red ruby.",
    "kind": "thing",
    "skills": [
     [
@@ -331,19 +331,19 @@
    "after": "The huge bowl is empty, with a stack of used plates beside it."
   },
   {
-   "name": "Basket of red robes",
-   "concept": "A big laundry basket full of red hooded robes.",
-   "kind": "thing",
+   "name": "Locked-in guards",
+   "concept": "Three cult guards who have locked themselves in a narrow barred cage, stretching their arms in vain for the key on the ground outside.",
+   "kind": "person",
    "skills": [
     [
-     "Tailoring",
-     "shortens the robes, so that everyone has a disguise that fits",
+     "Smithing",
+     "breaks the key off in the lock, so that nobody gets out",
      "Work"
     ],
     [
      "Lore",
-     "picks the robes of high priests, so that no guard asks questions",
-     "Work"
+     "reads them the rules of the cult, by which nobody may leave a post, and takes the key",
+     "Talk"
     ]
    ],
    "holds": [
@@ -353,11 +353,11 @@
     "Sewer canal",
     "Joined cellars"
    ],
-   "after": "The laundry basket is empty."
+   "after": "The three guards sit in the locked cage with long faces, and the key is gone."
   },
   {
    "name": "Idol with six knives",
-   "concept": "A red stone idol as tall as a person, whirling a curved knife around itself in each of its six arms.",
+   "concept": "A red stone idol as tall as a person, whirling a long curved knife in each of its six arms, right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,12 +382,12 @@
   },
   {
    "name": "Blood altar",
-   "concept": "A small stone altar with a bowl of boiling blood, out of which a big red claw is rising.",
+   "concept": "A small stone altar with a bowl of boiling blood, a horned red demon already climbing out of it with its head and both arms.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "holds a holy sign over the bowl until the claw sinks back",
+     "holds a holy sign over the bowl until the demon sinks back",
      "Attack"
     ],
     [
@@ -403,12 +403,12 @@
     "Hidden shrine",
     "Barred arches"
    ],
-   "after": "The bowl is dry and empty, and the claw is gone.",
+   "after": "The bowl is dry and empty, and the demon is gone.",
    "classic": "blood altar"
   },
   {
    "name": "Branding woman",
-   "concept": "A strong woman in a leather apron beside a bucket of water, a glowing branding iron in her hand for every new member.",
+   "concept": "A strong cult woman in a leather apron beside a bucket of water, jabbing her glowing branding iron at everybody who goes by.",
    "kind": "person",
    "skills": [
     [

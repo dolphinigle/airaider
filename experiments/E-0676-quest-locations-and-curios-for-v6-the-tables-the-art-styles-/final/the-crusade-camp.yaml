@@ -64,7 +64,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: War map table
-  concept: A big table with a painted map of the desert, and an army of little golden knights glued onto it.
+  concept: A big table crowded with an army of little knights of solid gold, glued onto a painted map of the desert.
   kind: thing
   skills:
   - [Smithing, breaks the golden knights off one by one with pincers, Work]
@@ -82,7 +82,7 @@ curios:
   rooms: [Chapels on wheels, Banner road]
   after: The litter is empty, with loose white ribbons hanging down from it.
 - name: Reading knight
-  concept: A woman in white armour and round glasses, hiding behind her propped-up shield to read a half-burned book.
+  concept: A frightened woman in white armour and round glasses, hiding behind her shield with a half-burned book and waving to the squad for help.
   kind: person
   skills:
   - [Lore, knows the book and tells her how the burned chapters end, Talk]
@@ -109,15 +109,15 @@ curios:
   holds: [material]
   rooms: [Row of book carts, Field kitchen]
   after: Only a low, flat heap of plain grey ash is left.
-- name: Stack of hard bread
-  concept: A stack of the crusaders' dry brown loaves, hard as stone and piled up like a wall of bricks.
+- name: Table of hard bread
+  concept: A baker's table stacked high with the crusaders' big round loaves of brown bread.
   kind: thing
   skills:
   - [Cooking, "knows how to make them soft again with steam, and packs them up", Work]
   - [Melee, chops the stack into pieces that can be carried, Attack]
   holds: [goods]
   rooms: [Field kitchen, White tent street]
-  after: Only a few broken crusts are left on the ground.
+  after: Only a few broken crusts are left on the table.
 - name: Basket of banned books
   concept: A big wicker basket of old books for the fire, a golden one with jewels shining among them.
   kind: thing
@@ -148,7 +148,7 @@ curios:
   after: He stands there with a friendly smile, his brush dry and his bowl empty.
   classic: priest who blesses weapons
 - name: Man with a whip
-  concept: A bare-backed man in a grey hood, swinging a long knotted whip around himself so wildly that nobody can pass.
+  concept: A bare-backed man in a grey hood, cracking a long knotted whip wildly to the left and right over the whole path.
   kind: person
   skills:
   - [Doctor, calls to him kindly and puts a cool ointment on his sore back, Work]
@@ -157,17 +157,17 @@ curios:
   rooms: [Shield gate, Banner road]
   after: He sits on the ground with closed eyes and a relieved smile, the whip lying beside him.
 - name: Great war banner
-  concept: A white banner twice as high as a person, its golden flame shining so brightly that all crusaders fight harder.
+  concept: A tall white banner with a golden flame, its fire streaming down into two empty suits of crusaders' armour, which already lift their swords.
   kind: thing
   skills:
   - [Ranged, "shoots through the cords, and the banner falls", Attack]
   - [Athletics, climbs up the pole and pulls the banner down, Work]
   holds: ["danger: next fight harder"]
   rooms: [Shield gate, Lance yard]
-  after: Only the bare pole is left standing in its stone foot.
+  after: Only the bare pole is left in its stone foot, with the two suits of armour lying in pieces around it.
   classic: war banner
 - name: Crusaders' white lion
-  concept: A white lion in a small crusader's cape, crouching with bared teeth.
+  concept: A white lion in a small crusader's cape, leaping down the path with open jaws and all its claws out.
   kind: animal
   skills:
   - [Animal Handling, rubs its belly until it rolls over and falls asleep, Work]

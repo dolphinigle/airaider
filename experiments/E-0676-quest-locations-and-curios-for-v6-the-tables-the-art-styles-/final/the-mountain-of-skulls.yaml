@@ -84,16 +84,16 @@ curios:
   rooms: [Wall of horned skulls, "Shamans' horn ledge"]
   after: Both bony arms lie flat on the stone block, and the box is gone.
 - name: Scout among the skulls
-  concept: A catfolk woman sitting up to her waist in a heap of skulls, half a skull on her head, playing dead.
+  concept: "A catfolk woman in scout's clothes, stuck up to her waist in a heap of skulls, stretching out both hands to the squad for help."
   kind: person
   skills:
-  - [Leadership, tells her that the orcs are gone and that she is among friends, Talk]
+  - [Leadership, "tells her that she is among friends now, and has the whole squad pull her out", Talk]
   - [Survival, digs her out and gives her water and bread, Work]
   holds: [recruit]
   rooms: [Slope of loose skulls, Foot of skull mountain]
-  after: She stands on the heap of skulls with the half skull in her hand, laughing.
+  after: She stands on top of the heap of skulls with her hands on her hips, laughing.
 - name: Horned helmet thief
-  concept: A wolfkin woman in a leather coat, sitting on a rock and trying on a dead chief's horned helmet, five more beside her.
+  concept: "A wolfkin woman in a leather coat, trying on a dead chief's horned helmet and stuffing five more of them into her sack."
   kind: person
   skills:
   - [Smithing, "offers to make the helmet fit, and jams it down over her eyes", Work]
@@ -140,17 +140,17 @@ curios:
   rooms: ["Shamans' horn ledge", Blood lake]
   after: Only short cut stems are left in the skull.
 - name: Old Warchief's skull
-  concept: A big orc skull with an iron helmet on a spear stuck in the ground, chattering angrily about the one who beat him.
+  concept: The shouting skull of an old Warchief on a spear, two armed orc guards kneeling before it and trembling with fear.
   kind: person
   skills:
-  - [Artistry, "sings of his old victories, and he tells how to beat his orcs", Work]
-  - [Negotiation, "promises him revenge, and he tells how to beat his orcs", Talk]
+  - [Artistry, "sings of his old victories, and in his joy he orders both guards to lie down", Work]
+  - [Negotiation, "promises him revenge on the orc who beat him, and he orders both guards to lie down", Talk]
   holds: [next fight easier]
   rooms: [Tunnel of glowing eyes, Hall of cut beards]
-  after: The skull is silent and grins contentedly, its mouth shut.
+  after: The skull grins contentedly, and both guards lie flat on their bellies with their hands over their heads, their axes thrown away.
   classic: talking skull
 - name: Crying beast skull
-  concept: A beast's skull as high as a person, crying so hard that green, smoking poison runs from its eye holes.
+  concept: "A beast's skull as high as a person, crying so hard that green, smoking poison gushes from its eye holes right across the way."
   kind: thing
   skills:
   - [Spirit, comforts the sad soul in it until it stops crying, Work]
@@ -158,17 +158,17 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Tunnel of glowing eyes, Jawbone arch]
   after: Its eye holes are dry, with two green stripes below them.
-- name: Shaman reading bones
-  concept: An orc man with a red painted face, bending over a heap of thrown bones in which he reads what the squad will do next.
+- name: Shaman waking bones
+  concept: An orc man with a red painted face, waking a giant skeleton boar by magic, its eyes already glowing red, only one leg still missing.
   kind: person
   skills:
-  - [Doctor, explains which of the bones are only from his lunch, Talk]
-  - [Lore, tells him that he is reading them upside down, Talk]
+  - [Doctor, explains to him that he has put all the legs on the wrong way round, Talk]
+  - [Lore, tells him that he is saying the spell backwards, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Shamans' horn ledge", Skull washing cave]
   after: He sits before a muddled heap of bones and scratches his head.
 - name: Butting ram skull
-  concept: The skull of a giant ram on a long curved backbone that stands in the ground, rearing back to butt.
+  concept: The skull of a giant ram on a long curved backbone that stands in the ground, ramming its horns at everyone who passes.
   kind: thing
   skills:
   - [Melee, ducks and breaks the backbone with one blow, Attack]

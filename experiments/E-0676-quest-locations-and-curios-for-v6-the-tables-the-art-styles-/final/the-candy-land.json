@@ -204,7 +204,7 @@
   },
   {
    "name": "Candy witch",
-   "concept": "A woman in a witch's hat like a cupcake, dipping apples in sleeping syrup beside a big, half-empty sugar sack.",
+   "concept": "A grinning witch in a hat like a cupcake with a big sugar sack, dipping apples in purple syrup and marking them with little skulls.",
    "kind": "person",
    "skills": [
     [
@@ -331,17 +331,17 @@
   },
   {
    "name": "Giant salt shaker",
-   "concept": "A silver salt shaker as tall as a person, the only salt in the whole land of sweets.",
+   "concept": "A silver salt shaker as tall as a person, leaning over a slime that is shrivelling up in a stream of salt.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "tips it over and fills everyone's pouches, for salt dries slimes out",
+     "tips the shaker right over, and all the salt falls on it",
      "Work"
     ],
     [
      "Alchemy",
-     "mixes strong salt water for everyone's weapons",
+     "stirs the salt into strong brine and pours it over the slime",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Waffle bridge",
     "Ice cream mountains"
    ],
-   "after": "The salt shaker lies on its side with its cap off, empty."
+   "after": "The salt shaker lies there empty, and the slime is only a wrinkled little raisin."
   },
   {
-   "name": "Shaking lemonade bottle",
-   "concept": "A lemonade bottle twice as high as a person, shaking and fizzing, its stopper held by one thin wire.",
+   "name": "Bursting lemonade bottle",
+   "concept": "A giant lemonade bottle on its side, shooting a roaring jet of lemonade and hard sugar lumps right across the path.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "loosens the wire bit by bit, so that the gas hisses out slowly",
+     "knocks a hole in its bottom, and it runs dry at the back",
      "Work"
     ],
     [
      "Ranged",
-     "shoots the wire through from far away, and the stopper flies off",
+     "shoots a hole in its bottom from far away, and it runs dry at the back",
      "Attack"
     ]
    ],
@@ -377,7 +377,7 @@
     "Waffle bridge",
     "Giant sweet shop"
    ],
-   "after": "The bottle stands open and still, without one bubble in it."
+   "after": "The bottle lies there empty and still, without one bubble in it."
   },
   {
    "name": "Gingerbread trumpeter",
@@ -406,7 +406,7 @@
   },
   {
    "name": "Red jelly bear",
-   "concept": "A big see-through bear of red jelly on its hind legs, growling with raised paws.",
+   "concept": "A big see-through bear of red jelly on its hind legs, slapping its heavy, wobbling paws down on everyone who walks by.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Candy cane gate",
-   "concept": "A high gate of thick red and white candy canes that have grown together, blocking the way.",
+   "concept": "A high gate of thick red and white candy canes that have grown together right across the way.",
    "kind": "thing",
    "skills": [
     [

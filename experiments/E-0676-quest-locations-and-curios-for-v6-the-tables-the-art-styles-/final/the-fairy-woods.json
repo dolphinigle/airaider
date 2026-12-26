@@ -154,7 +154,7 @@
   },
   {
    "name": "Box tied to a stump",
-   "concept": "A small iron box on a flat tree stump, tied down with hundreds of silver threads and tiny pegs like a captured giant.",
+   "concept": "A small iron treasure box with a golden lock on a flat tree stump, tied down with hundreds of silver threads and tiny pegs.",
    "kind": "thing",
    "skills": [
     [
@@ -230,7 +230,7 @@
   },
   {
    "name": "Mushroom with golden dust",
-   "concept": "A pale mushroom as tall as a person, with glittering golden fairy dust trickling from under its cap.",
+   "concept": "A beautiful mushroom as tall as a person, its cap thick with glittering gold dust, a little heap of gold already under it.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "classic": "healing fairy"
   },
   {
-   "name": "Fairy eye ointment",
-   "concept": "A knee-high stone pot full of glittering green ointment, with a big open eye painted on its front.",
-   "kind": "thing",
+   "name": "Wolf in a silver net",
+   "concept": "A huge grey wolf caught in the fairies' silver net, a torn fairy helmet between its paws, looking to the squad for help.",
+   "kind": "animal",
    "skills": [
     [
      "Doctor",
-     "dabs it on everyone's eyelids, so that they see every hidden fairy",
+     "cuts it free and bandages its sore paw, and it stays to fight the fairies",
      "Work"
     ],
     [
-     "Alchemy",
-     "thins it so that it is enough for everyone's eyes, and no fairy can hide",
+     "Survival",
+     "undoes the net like any hunter, and the wolf stays to fight the fairies",
      "Work"
     ]
    ],
@@ -349,14 +349,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Tavern under the roots",
-    "Hollow tree of keys"
+    "Sunken lane",
+    "Hollow tree of keys",
+    "Tavern under the roots"
    ],
-   "after": "The pot is scraped clean, with a wooden spoon lying in it."
+   "after": "The wolf stands free and proud with one paw on the torn helmet, and the silver net lies in shreds behind it."
   },
   {
    "name": "Bog light",
-   "concept": "A blue flame with a sly little face on the tip of a crooked dead branch, waving travellers off the safe path.",
+   "concept": "A crooked dead branch with a sly little face of blue flame on its tip, spitting balls of blue fire right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +383,7 @@
   },
   {
    "name": "Fairy with a name book",
-   "concept": "A stern fairy man at a high desk with a giant open book, who gains power over everybody whose name he writes in it.",
+   "concept": "A stern fairy man at a high desk with a giant open guest book, one hand already pulling the rope of a silver alarm bell.",
    "kind": "person",
    "skills": [
     [
@@ -404,11 +405,11 @@
     "Fairy ring",
     "Tavern under the roots"
    ],
-   "after": "He leans on the closed book with folded hands and a satisfied smile."
+   "after": "He leans on the closed book with folded hands and a satisfied smile, and the silver bell hangs still."
   },
   {
    "name": "Boxing hare",
-   "concept": "A brown hare as tall as a person, standing on its hind legs with both front paws raised to box.",
+   "concept": "A brown hare as tall as a person, standing on the path on its hind legs and punching whoever walks by with both front paws.",
    "kind": "animal",
    "skills": [
     [

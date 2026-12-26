@@ -281,7 +281,7 @@
   },
   {
    "name": "Snake on a water pipe",
-   "concept": "A sleepy green snake wound around a tall silver water pipe on a small round table, looking just like one of its hoses.",
+   "concept": "A tall water pipe of gleaming silver, covered with big blue jewels, on a small round table, a sleepy green snake wound around it.",
    "kind": "animal",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "It stands on all six legs, dry and content, beside the empty bowl."
   },
   {
-   "name": "Rumbling stone barrel",
-   "concept": "A big barrel full of stones on a wooden stand with a crank, which the worm hunters turn to lure giant worms away.",
-   "kind": "thing",
+   "name": "War beetle on its back",
+   "concept": "An armoured war beetle as big as a cart, lying on its back, snapping its jaws angrily and kicking its six legs in the air.",
+   "kind": "animal",
    "skills": [
     [
      "Crafting",
-     "greases the crank and sets the barrel turning",
+     "ties its six legs together with a tent rope",
      "Work"
     ],
     [
-     "Artistry",
-     "turns the crank in the beat that worms love best",
+     "Athletics",
+     "jumps up onto its belly and ropes its legs like those of a calf",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Worm hunters' tower",
     "Worm-tracked dunes"
    ],
-   "after": "The barrel spins round and round, and dust shakes out of all its cracks."
+   "after": "It lies on its back and sulks, its six legs tied together in one neat bundle."
   },
   {
    "name": "Fire-spraying beetle",
-   "concept": "A round blue-black beetle as big as a barrel, its smoking rear end raised and glowing, ready to spray fire.",
+   "concept": "A round blue-black beetle as big as a barrel, its rear end raised, spraying a hot jet of fire right across the way.",
    "kind": "animal",
    "skills": [
     [
      "Melee",
-     "tips it onto its back with a long pole",
+     "claps a big clay jar over its rear end",
      "Attack"
     ],
     [
      "Ranged",
-     "shoots at the sand under its feet until it falls over backwards",
+     "throws a big clay jar over its rear end from far away",
      "Attack"
     ]
    ],
@@ -377,11 +377,11 @@
     "Rocks full of holes",
     "Swallowed mud village"
    ],
-   "after": "It lies on its back with its six legs in the air, and the smoke is gone."
+   "after": "A big clay jar sits tightly on its rear end, and the beetle looks round at it in surprise."
   },
   {
    "name": "Camel with bells",
-   "concept": "A caravan camel hung all over with brass bells, which jingle at its every breath and call the worms.",
+   "concept": "A caravan camel hung all over with jingling brass bells, while the sand beside it already bulges and a worm's mouth rises out of it.",
    "kind": "animal",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Sunken tent camp",
     "Worm hunters' tower"
    ],
-   "after": "The camel chews happily, and all its bells are stuffed and silent."
+   "after": "The camel chews happily, all its bells stuffed and silent, and the sand beside it is flat."
   },
   {
    "name": "Jaws in the sand",
-   "concept": "A low round crater of sand with two giant curved jaws sticking up out of its middle, wide open.",
+   "concept": "A low round crater of sand, two giant curved jaws shooting up out of its middle and snapping shut right across the way.",
    "kind": "animal",
    "skills": [
     [

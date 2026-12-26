@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Donation box with a hand
-  concept: An iron donation box on a stone pillar, with an iron hand on top of it that is held out for more.
+  concept: An iron donation box on a pillar, so full that gold coins stick out of its slot, an iron hand on top held out.
   kind: thing
   skills:
   - [Roguery, picks the little lock on its front, Work]
@@ -84,7 +84,7 @@ curios:
   rooms: ["Monks' dining hall", Abbey harbour]
   after: The mouth of the wooden whale is wide open, and the box is gone.
 - name: Woman counting sand
-  concept: A catfolk woman sitting at a heap of sand with tweezers and a jar, counting the grains because the angels ordered it.
+  concept: A tired catfolk woman at a heap of sand, counting the grains into a jar with tweezers and looking up at the squad for help.
   kind: person
   skills:
   - [Leadership, "tells her that her punishment is over, as of now", Talk]
@@ -139,18 +139,18 @@ curios:
   holds: [heals the squad]
   rooms: [Egg kitchen, "Pilgrims' inn street"]
   after: The copper bowl is empty, with a little yellow foam on its edge.
-- name: Saint in a silver shell
-  concept: A giant silver shell standing open on a pedestal, with the bones of a saint kneeling in it in a torn old robe.
+- name: Rising saint
+  concept: The bones of a saint in a torn old robe, climbing out of a giant silver shell with a sword and a burning halo.
   kind: thing
   skills:
-  - [Spirit, calls the saint to stand by the squad in the coming fight, Attack]
-  - [Tailoring, "mends the old robe with golden thread, and the grateful saint blesses the squad", Work]
-  holds: [next fight easier]
+  - [Spirit, "says the evening prayer with the saint, who kneels down again", Work]
+  - [Tailoring, "mends the old robe with golden thread, and the grateful saint kneels down again", Work]
+  holds: ["danger: next fight harder"]
   rooms: [Starry chapel, Abbey treasure room]
-  after: The kneeling bones in the silver shell shine with a warm golden light.
+  after: The bones kneel quietly in the silver shell with folded hands, and the halo has gone out.
   classic: saint's bones
 - name: Tipping fire basket
-  concept: A tall iron pole with a basket of fire on top, a light for ships, bent so far that burning coals drop out.
+  concept: A tall iron pole with a basket of fire on top, bent over the path, burning coals raining down across the whole way.
   kind: thing
   skills:
   - [Smithing, hammers the pole straight again, Work]
@@ -158,17 +158,17 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Gull terrace, Sand road at low tide]
   after: The pole stands straight, and the fire burns quietly in its basket.
-- name: Stand of glowing halos
-  concept: A golden stand hung with glowing halos, ready for the abbey's guards, who fight twice as hard under them.
+- name: Guards' burning swords
+  concept: A golden stand with the angel guards' swords and shields, burning with white holy light under three glowing halos.
   kind: thing
   skills:
-  - [Artistry, paints them over with thick grey paint, Work]
-  - [Magic, puts out their light with a spell, Attack]
-  holds: ["danger: next fight harder"]
+  - [Artistry, "paints the halos over with thick grey paint, and all the light goes out", Work]
+  - [Magic, puts out the light with a spell, Attack]
+  holds: [next fight easier]
   rooms: [Starry chapel, "Monks' dining hall"]
-  after: The halos hang on the stand, as dull and grey as old plates.
+  after: The halos hang there as grey as old plates, and the swords and shields under them are dull and rusty.
 - name: Lobster in a font
-  concept: A giant blue lobster sitting in a marble baptism font, snapping its claws over the edge.
+  concept: A blue lobster as big as a horse in a marble baptism font, its long claws snapping shut right across the path.
   kind: animal
   skills:
   - [Animal Handling, "strokes its head until it holds still, and slips a woollen mitten over each claw", Work]

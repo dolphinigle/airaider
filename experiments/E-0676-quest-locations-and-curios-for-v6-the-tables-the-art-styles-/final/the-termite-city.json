@@ -230,7 +230,7 @@
   },
   {
    "name": "Black ironwood post",
-   "concept": "A thick post of black ironwood, the only wood that termites cannot eat, with their broken jaws stuck all over it.",
+   "concept": "A thick post of black magic wood with glowing silver veins, the broken jaws of termites stuck all over it.",
    "kind": "thing",
    "skills": [
     [
@@ -279,8 +279,8 @@
    "after": "The stone block is bare except for two cracked tiles."
   },
   {
-   "name": "Golden face in clay",
-   "concept": "A lump of red termite clay on a marble pillar, with half of a golden face looking out of it.",
+   "name": "Golden mask in clay",
+   "concept": "A lump of red termite clay on a marble pillar, half of a golden mask covered with jewels looking out of it.",
    "kind": "thing",
    "skills": [
     [
@@ -304,18 +304,18 @@
    "after": "The marble pillar is bare, with crumbs of red clay around its foot."
   },
   {
-   "name": "Termite mushrooms",
-   "concept": "A round clay mound covered with white mushrooms as big as plates.",
+   "name": "Pan of termite mushrooms",
+   "concept": "A wide iron pan on glowing coals, white mushrooms as big as plates sizzling in it, with a stack of clay plates beside it.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "fries them in butter with a little salt for everyone",
+     "turns them in butter with a little salt and serves everyone",
      "Work, then all Rest"
     ],
     [
      "Doctor",
-     "lays cool slices of them on everyone's wounds",
+     "adds the right herbs, serves everyone and binds their wounds",
      "Work, then all Rest"
     ]
    ],
@@ -326,21 +326,21 @@
     "Chewed townhouse",
     "Inside a termite tower"
    ],
-   "after": "Only small white stumps are left on the clay mound."
+   "after": "The pan is empty, the coals are grey, and dirty clay plates lie around it."
   },
   {
    "name": "Hungry anteater",
-   "concept": "A shaggy giant anteater, thin and sad, its long tongue hanging down to the ground.",
+   "concept": "A shaggy giant anteater on a chain, its long sticky tongue just too short to reach a heap of swarming termites.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "leads it to the next termite tower for a very big meal",
+     "unhooks its chain, and it licks up every single termite",
      "Work"
     ],
     [
      "Nature",
-     "breaks open the richest tower for it, and it eats half of the termites",
+     "draws the termites closer with sweet sap, and it licks up every single one",
      "Work"
     ]
    ],
@@ -351,21 +351,21 @@
     "Street of clay towers",
     "Termite aqueduct"
    ],
-   "after": "It sits there with a round, full belly and licks its nose."
+   "after": "It sits there with a round, full belly and licks its nose, and not one termite is left."
   },
   {
-   "name": "Bell on chewed legs",
-   "concept": "A huge bronze bell in a high wooden frame, whose legs termites have chewed as thin as fingers.",
+   "name": "Wildly swinging bell",
+   "concept": "A huge bronze bell in a high, half-chewed wooden frame, swinging wildly right across the way and knocking everyone over.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "lets the bell float gently down to the ground",
+     "stops the bell in the air with a spell and lets it float to the ground",
      "Attack"
     ],
     [
      "Athletics",
-     "lets the bell down slowly on a thick rope",
+     "catches its rope and lets it down slowly",
      "Work"
     ]
    ],
@@ -376,7 +376,7 @@
     "Clay-covered market",
     "Clay-tower gate"
    ],
-   "after": "The bronze bell stands safely on the ground under its thin wooden frame."
+   "after": "The bronze bell stands still on the ground under its chewed wooden frame."
   },
   {
    "name": "Drumming termite",
@@ -405,7 +405,7 @@
   },
   {
    "name": "Giant earwig",
-   "concept": "A brown earwig as long as a boat, lying around a broken column, the big pincers at its tail wide open.",
+   "concept": "A brown earwig as long as a boat, lying around a broken column, the big pincers at its tail snapping right across the way.",
    "kind": "animal",
    "skills": [
     [

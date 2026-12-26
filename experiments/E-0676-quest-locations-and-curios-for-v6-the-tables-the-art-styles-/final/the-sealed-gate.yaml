@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Stubborn pack goat
-  concept: A shaggy white mountain goat with lowered horns, two fat purses on its back with gold coins peeping out.
+  concept: "A shaggy white mountain goat, two fat purses on its back, so full that gold coins stick out at the top."
   kind: animal
   skills:
   - [Animal Handling, "scratches it between the horns until it lets the purses be untied", Work]
@@ -94,7 +94,7 @@ curios:
   after: He stands in a puddle with a few bits of ice around his boots, dripping wet, laughing and waving with both hands.
   classic: person frozen in ice
 - name: Climber with a chisel
-  concept: An elf man in climbing gear, a coil of rope over his shoulder, kneeling at a carved stone block and chiselling out its silver stars.
+  concept: "An elf man with a coil of rope and a bulging sack, glancing around guiltily, chiselling the silver stars out of a stone block."
   kind: person
   skills:
   - [Tailoring, "sneaks up and winds him into his own rope, like thread on a bobbin", Walk]
@@ -120,12 +120,12 @@ curios:
   holds: [goods]
   rooms: ["Explorers' dig", Road of stone guards]
   after: The crate is empty except for one tin with tooth marks in it.
-- name: Golden doorbell
-  concept: A golden bell on a stone post, with a little golden hammer on a chain, as if anybody would open.
+- name: "Golden door knocker"
+  concept: "A lion's head of solid gold as big as a shield, with emerald eyes and a ring in its mouth, on a stone post."
   kind: thing
   skills:
-  - [Athletics, wrenches the bell off its hook with both hands, Work]
-  - [Crafting, "stuffs it with cloth, so that it does not ring, and unscrews it", Work]
+  - [Athletics, "wrenches the lion's head off its hook with both hands", Work]
+  - [Crafting, "unscrews the lion's head without a scratch", Work]
   holds: [valuable item]
   rooms: [Great sealed door, Hall of empty niches]
   after: The stone post stands there with a bare iron hook.
@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: ["Explorers' dig", Machine ice cave]
   after: The tent has sunk in, the lantern has gone out, and the sleeping bags lie rumpled in front of it.
-- name: Opened iron guard
-  concept: A broken iron guard sitting on a stone block, its chest open like a cupboard, full of gears and wires.
+- name: "Iron guard in a snare"
+  concept: "An iron guard with angry red eyes, hanging head down by one foot from a chain on a wooden tripod, swinging its axe in vain."
   kind: thing
   skills:
-  - [Lore, "studies its works and marks for everyone where to hit", Work]
-  - [Crafting, "finds the one gear that everything hangs on, and marks it", Work]
+  - [Lore, "reads the word of power on its back, and its eyes go out", Work]
+  - [Crafting, "opens the flap in its back and takes out the spring", Work]
   holds: [next fight easier]
   rooms: [Hall of empty niches, Dripping pipe hall, Iron bridge shaft]
-  after: A thick circle of red chalk is drawn around one gear in its open chest.
+  after: "The iron guard hangs still from its chain with dangling arms and dark eyes, its axe on the ground."
 - name: Giant snowball
-  concept: A snowball twice as high as a person, full of sharp rocks, held back by one thin wooden stick.
+  concept: "A snowball twice as high as a person, full of sharp rocks, rolling right across the way and throwing stones to all sides."
   kind: thing
   skills:
   - [Mining, "breaks it up from the side with a pickaxe", Work]
   - [Alchemy, "throws salt on it until it falls apart", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Road of stone guards, Chained pass]
-  after: Only a low heap of wet snow and rocks is left behind the thin stick.
+  after: "Only a low heap of wet snow and rocks is left."
 - name: Thawing iron guard
   concept: An iron guard with a horn in its fist, the last ice dripping off its armour, its eyes just beginning to glow red.
   kind: thing
@@ -166,14 +166,14 @@ curios:
   rooms: [Machine ice cave, Dripping pipe hall]
   after: It is stuck in a thick coat of ice up to its helmet, and its eyes are dark.
 - name: Stone hammer guard
-  concept: A stone guard holding a huge hammer high above a square stone plate, ready to strike whoever steps on it.
+  concept: "A stone guard, beating a huge hammer down right across the way again and again on a stone plate that is already cracked."
   kind: thing
   skills:
-  - [Ranged, "throws a heavy stone onto the plate, and the hammer comes down", Attack]
-  - [Roguery, "taps the plate with one toe and jumps back in time", Work]
+  - [Ranged, "throws an iron wedge into its elbow just as the hammer comes down", Attack]
+  - [Roguery, "slips in between two blows and jams its elbow with a wedge", Work]
   holds: ["danger: one injury"]
   rooms: [Hall of empty niches, Bronze map room]
-  after: The hammer has come down and lies on the cracked plate, and the stone guard leans on it.
+  after: "The hammer lies on the cracked plate, and the stone guard leans on it without moving."
 - name: Gate with four levers
   concept: A thick stone gate, shut between two posts, with a machine of four big iron levers built onto its side.
   kind: thing

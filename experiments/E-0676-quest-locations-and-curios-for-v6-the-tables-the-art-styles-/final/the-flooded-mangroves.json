@@ -228,8 +228,8 @@
    "after": "He sits on the ground with a muddy, sour face, his wrists roped together and his ankles tied to his own two stilts."
   },
   {
-   "name": "Firefly bush",
-   "concept": "A round leafy bush as high as a person's chest, covered all over with hundreds of glowing golden fireflies.",
+   "name": "Bush of golden beetles",
+   "concept": "A round leafy bush as high as a person's chest, covered all over with big beetles whose wings are shining pure gold.",
    "kind": "thing",
    "skills": [
     [
@@ -250,7 +250,7 @@
     "Dark lily creek",
     "Arched root tunnel"
    ],
-   "after": "The bush is plain and dark, without a single firefly on it."
+   "after": "The bush is plain and green, without a single beetle on it."
   },
   {
    "name": "Mango boat",
@@ -329,18 +329,18 @@
    "classic": "herb woman"
   },
   {
-   "name": "Trough of fish poison",
-   "concept": "A wooden trough full of milky white root juice, with three stunned fish floating in it belly up.",
-   "kind": "thing",
+   "name": "Caged giant heron",
+   "concept": "A furious white heron, twice as high as a person, locked in a wicker cage, a merman's crushed helmet and broken trident under its feet.",
+   "kind": "animal",
    "skills": [
     [
-     "Alchemy",
-     "boils it down and coats everyone's weapons with it, for it makes merfolk sleepy too",
+     "Animal Handling",
+     "calms it, opens the cage and points it at the merfolk",
      "Work"
     ],
     [
-     "Lore",
-     "knows the fishermen's recipe and fills a throwing jar for everyone, for it stuns merfolk too",
+     "Smithing",
+     "knocks the lock off the cage and lets it out",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Crab basket yard",
     "Palm weavers' platform"
    ],
-   "after": "The trough is empty and dry, with only the three fish lying in it."
+   "after": "It stands free in front of the open cage with spread wings, a merman's helmet in its beak."
   },
   {
    "name": "Burning milk tree",
-   "concept": "A crooked little tree with cuts in its bark, dripping white milk that hisses and smokes wherever it falls.",
+   "concept": "A crooked tree behind the path, hissing white acid milk spurting from the cuts in its bark right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -405,17 +405,17 @@
   },
   {
    "name": "Quicksand sign",
-   "concept": "A crooked warning sign with a picture of a sinking man, in a low heap of bubbling grey mud, one lost boot beside it.",
+   "concept": "A crooked warning sign with a sinking man, beside bubbling mud that fills the whole way, muddy hands grabbing out of it at everyone.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "feels for the firm spots with a stick and lays planks over them",
+     "throws planks across, and hurries over them before the hands can hold on",
      "Work"
     ],
     [
      "Crafting",
-     "nails planks together and lays them across the mud",
+     "nails planks together and lays them right over the hands",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Crooked plank paths",
     "Edge of the mangroves"
    ],
-   "after": "A row of firm planks lies across the mud beside the sign.",
+   "after": "A row of firm planks lies across the mud beside the sign, and no hand looks out any more.",
    "classic": "quicksand sign"
   },
   {

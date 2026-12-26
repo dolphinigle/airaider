@@ -64,7 +64,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Trapped chest
-  concept: A stone chest, its lid a little open over shining gold, with a row of poisoned darts looking out of small holes.
+  concept: A heap of shining gold in a half-open stone chest, a row of poisoned darts looking out of small holes under its lid.
   kind: thing
   skills:
   - [Survival, lifts the lid with a long stick from the side, Work]
@@ -83,7 +83,7 @@ curios:
   rooms: [Hole in the crypt, Dug-up graveyard]
   after: The three poles stand there with only a loose end of rope hanging from the pulley.
 - name: Knight who overslept
-  concept: An elf woman in old silver armour, sitting up in an open stone coffin, yawning, cobwebs in her long hair.
+  concept: An elf woman in old silver armour, sitting in a stone coffin, cobwebs in her hair, looking lost and stretching out a hand for help.
   kind: person
   skills:
   - [Lore, tells her gently that three hundred years have passed, Talk]
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: ["Robbers' chapel camp", Hall of stone coffins]
   after: The basin is dry, and the shine is gone from the marble.
-- name: Robbers' ladder
-  concept: A tall double ladder standing on its own, the only way for more robbers to climb down.
+- name: Angel blessing a sword
+  concept: A white marble angel with spread wings, golden light streaming from her open hands onto a great sword, which shines like the sun.
   kind: thing
   skills:
-  - [Crafting, takes out the pegs so that it falls to pieces, Work]
-  - [Melee, chops its legs off with an axe, Attack]
+  - [Spirit, "kneels down with a prayer, and the light flows into everyone's weapons", Work]
+  - [Artistry, "sings an old hymn, and the light flows into everyone's weapons", Work]
   holds: [next fight easier]
   rooms: [Hole in the crypt, "Robbers' tunnel", "Robbers' chapel camp"]
-  after: The ladder lies on the ground in a heap of broken legs and rungs.
+  after: The marble angel stands there with folded hands, her light gone out, and the sword before her is plain grey stone.
 - name: Coffin full of gas
-  concept: A stone coffin with a broken lid, thick yellow gas pouring out of the crack.
+  concept: A stone coffin with a broken lid, thick yellow gas pouring out of the crack and right across the path.
   kind: thing
   skills:
   - [Alchemy, throws in a powder that turns the gas into harmless dust, Work]
@@ -156,16 +156,16 @@ curios:
   rooms: [Passage of coffin lids, Hall of stone coffins]
   after: The air around the coffin is clear, and only a little yellow dust lies on its broken lid.
 - name: Robbed ghost lady
-  concept: The pale blue ghost of a noble lady, pointing at her empty jewel box and screaming for the thieves to be caught.
+  concept: The pale blue ghost of a noble lady screaming over her empty jewel box, armed skeletons climbing out of the ground around her.
   kind: person
   skills:
   - [Leadership, swears on the company's honour that her jewels will come back, Talk]
   - [Spirit, calms her with a prayer for the dead, Work]
   holds: ["danger: next fight harder"]
   rooms: [Passage of coffin lids, Painted tomb]
-  after: She stands there silent and dignified, her hands folded over the closed jewel box.
+  after: She stands there silent and dignified, her hands folded over the closed jewel box, and only old bones lie around her.
 - name: Tomb with spears
-  concept: A low stone tomb with a row of iron spears shooting up out of its lid and sinking back again.
+  concept: A low stone tomb right across the path, a row of iron spears shooting up out of its lid again and again.
   kind: thing
   skills:
   - [Mining, knocks the spears off with a pickaxe as they come up, Work]

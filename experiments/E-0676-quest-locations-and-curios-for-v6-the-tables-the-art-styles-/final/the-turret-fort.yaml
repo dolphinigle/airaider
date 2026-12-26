@@ -90,15 +90,15 @@ curios:
   holds: [recruit]
   rooms: [Field of craters, Ditch of iron jaws]
   after: She stands tall with a fearless laugh, the battered shield on her arm and her sword raised.
-- name: Vain fort commander
-  concept: A proud dragonkin woman in a splendid suit of plate armour, sitting on a stool and admiring herself in a hand mirror.
+- name: "Shouting fort commander"
+  concept: "A proud dragonkin woman in splendid plate armour, sitting on a stool and shouting orders through a brass speaking trumpet at a small walking cannon."
   kind: person
   skills:
   - [Negotiation, "praises her armour, and asks to see how all of it locks", Talk]
   - [Intimidation, "roars at her to lock herself up in her own armour", Angry]
   holds: [captive]
   rooms: [Hall of empty armour, Unused barracks]
-  after: She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious.
+  after: "She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious, the little cannon asleep beside her."
   classic: stuck in a suit of armour
 - name: Armour with copper ivy
   concept: An empty suit of armour on a stand, completely overgrown with magic ivy whose leaves are real shining copper.
@@ -119,7 +119,7 @@ curios:
   rooms: [Unused barracks, Hall of empty armour]
   after: Its four arms stand still over a bare table.
 - name: Old war horse
-  concept: A grey war horse in battered armour, a silver mask with a ruby on its face, its ears back and its teeth bared.
+  concept: "A sad old grey war horse in battered armour, its head hanging, wearing a gleaming silver mask with a ruby as big as a fist."
   kind: animal
   skills:
   - [Animal Handling, "talks to it softly and slips the mask off", Talk]
@@ -128,7 +128,7 @@ curios:
   rooms: [Field of craters, Target yard]
   after: It stands calmly with a bare face and soft eyes, its ears pricked up.
 - name: Perfectly made bed
-  concept: A soldier's bed, made so perfectly that nobody has ever dared to lie in it, its blanket as flat as a table.
+  concept: "A soldier's bed with a fat white pillow and a thick warm blanket, made so perfectly that nobody has ever dared to use it."
   kind: thing
   skills:
   - [Doctor, "binds everyone's wounds and orders them all to bed", "Work, then all Rest"]
@@ -137,14 +137,14 @@ curios:
   rooms: [Hall of empty armour, Cannonball store]
   after: The bed is thoroughly rumpled for the very first time.
 - name: Box of bombs
-  concept: An open wooden box full of straw and round black bombs as big as apples, each with a short fuse.
+  concept: "A walking cannon fast asleep on top of an open box full of round black bombs, their fuses hanging out over the edge."
   kind: thing
   skills:
-  - [Alchemy, "fills them with fresh powder and gives three to everyone", Work]
-  - [Roguery, "cuts the fuses short for quick throwing and gives three to everyone", Work]
+  - [Alchemy, "lays a thin line of powder to the fuses and lights it from far away", Work]
+  - [Roguery, "creeps up, lights the longest fuse and runs", Work]
   holds: [next fight easier]
   rooms: [Powder cellar, Cannonball store]
-  after: There is nothing but straw left in the box.
+  after: "Only four bent iron legs stick out of the black, smoking box."
   classic: box of bombs
 - name: Wild rivet machine
   concept: An iron machine with a long snout for building towers, spitting red-hot rivets in all directions by itself.
@@ -166,14 +166,14 @@ curios:
   after: The armour lies in a heap of loose pieces under the silent bell.
   classic: alarm bell
 - name: Giant crossbow
-  concept: A crossbow as big as a cart on a wooden stand, loaded with a bolt like a spear, a thin tripwire on its trigger.
+  concept: "A crossbow as big as a cart on a wooden stand, shooting one bolt after another, as long as spears, right across the way."
   kind: thing
   skills:
-  - [Tailoring, "snips the thick bowstring with big scissors, and the bolt drops out", Work]
-  - [Ranged, "cuts the bowstring with one well-aimed shot, and the bolt drops out", Attack]
+  - [Tailoring, "snips the thick bowstring with big scissors between two shots", Work]
+  - [Ranged, "cuts the bowstring with one well-aimed shot", Attack]
   holds: ["danger: one injury"]
   rooms: [Target yard, Powder cellar]
-  after: Its cut string hangs down on both sides, and the long bolt lies on the ground in front of it.
+  after: "Its cut string hangs down on both sides, and one last long bolt lies on the ground in front of it."
   classic: giant crossbow
 - name: Spiked turnstile
   concept: An iron turnstile twice as high as a person between two posts, its many spiked arms closing the whole way.

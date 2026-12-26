@@ -82,15 +82,15 @@ curios:
   holds: [loot box]
   rooms: [Deep red canyon, Canyon rim]
   after: The tower of stones still stands, with a square hole where the box was.
-- name: Woman arguing with echo
-  concept: A dragonkin woman in a miner's helmet, shouting angrily through her hands, because the echo always has the last word.
+- name: Miner under fallen rocks
+  concept: A dragonkin woman in a miner's helmet, stuck up to her waist under fallen red rocks and stretching out a hand to the squad.
   kind: person
   skills:
-  - [Lore, tells her kindly that she has been quarrelling with her own echo, Talk]
-  - [Negotiation, "offers her good pay, and comrades who say something new", Talk]
+  - [Mining, levers the rocks away with a pickaxe, Work]
+  - [Leadership, cheers her on until she bursts out of the rocks herself, Talk]
   holds: [recruit]
   rooms: [Clawed mine tunnel, Deep red canyon]
-  after: She stands there laughing at herself, her pickaxe over her shoulder and a travel bag on her back.
+  after: She stands in front of the rocks, laughing, her pickaxe over her shoulder and a travel bag on her back.
 - name: False guide
   concept: A smiling catfolk man in a guide's blue scarf, sitting against a boulder and drawing false maps to sell.
   kind: person
@@ -102,7 +102,7 @@ curios:
   after: He sits chained to the boulder by his waist and both wrists, his false maps out of reach and his smile gone.
   classic: false guide; chained to a boulder
 - name: Heap of singing sand
-  concept: A pointed heap of violet sand, as high as a person's chest, humming softly like a distant choir.
+  concept: A pointed heap of violet sand, as high as a person's chest, humming softly and glittering like crushed amethysts.
   kind: thing
   skills:
   - [Mining, shovels it into sacks before the wind can take it, Work]
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Canyon rim, Vulture tree]
   after: The cactus is cut open at the top and quite hollow inside.
-- name: Keg of black powder
-  concept: An open keg of black mining powder, with a box of empty paper tubes and fuses beside it.
+- name: Miners' cannon
+  concept: A fat bronze cannon on wheels, loaded and ready, its mouth pointing into a rocky den full of glowing eyes.
   kind: thing
   skills:
-  - [Alchemy, "mixes bangers for everyone, for beasts fear loud noise", Work]
-  - [Crafting, rolls the powder into bangers for everyone to throw, Work]
+  - [Alchemy, adds a pinch of strong powder and lights the fuse, Work]
+  - [Crafting, "mends the wheel, aims well and lights the fuse", Work]
   holds: [next fight easier]
   rooms: [Clawed mine tunnel, Rock arch]
-  after: The keg is empty, and so is the box beside it.
+  after: The cannon smokes, and the den is only a heap of broken rocks, without a single eye.
 - name: Rattlesnake rocks
-  concept: A heap of flat red stones with a dozen rattlesnakes lying all over it, their tails raised.
+  concept: A heap of flat red stones with a dozen rattlesnakes darting out of it, right across the path, and biting at everything.
   kind: animal
   skills:
   - [Survival, "beats the ground with a stick until they slip away, as snakes hate shaking", Work]
@@ -156,7 +156,7 @@ curios:
   rooms: [Dry riverbed, Canyon rim]
   after: The heap of stones is bare, without a single snake.
 - name: Coyote whisperer
-  concept: A dark-haired elf woman in a cloak of black feathers, whispering into a coyote's ear which way the squad has gone.
+  concept: A dark-haired elf woman in a cloak of black feathers, pointing at the squad and whispering into the ear of a coyote ready to run.
   kind: person
   skills:
   - [Negotiation, pays her a little more than the beasts do, Talk]
@@ -165,7 +165,7 @@ curios:
   rooms: [Vulture tree, Deep red canyon]
   after: The coyote lies on its back, and she scratches its belly with a small smile.
 - name: Giant scorpion
-  concept: A red scorpion as big as a horse, its claws open and its dripping sting raised over its back.
+  concept: A red scorpion as big as a horse on the path, stabbing its dripping sting down at everyone who passes.
   kind: animal
   skills:
   - [Tailoring, throws a leather bag over its sting and laces it tight, Work]

@@ -255,8 +255,8 @@
    "classic": "jar of venom"
   },
   {
-   "name": "Old paper nest",
-   "concept": "An empty old wasp nest as big as a cart, peeling open in layers of fine white and grey paper.",
+   "name": "Stack of wasp paper",
+   "concept": "A big stack of fine white paper, cut and tied up in neat bundles, on the round brown core of an old wasp nest.",
    "kind": "thing",
    "skills": [
     [
@@ -266,7 +266,7 @@
     ],
     [
      "Lore",
-     "knows that wasp paper lasts a thousand years, and cuts it into sheets for books",
+     "knows that wasp paper lasts a thousand years, and packs it up for the bookmakers",
      "Work"
     ]
    ],
@@ -305,18 +305,18 @@
    "after": "There is not one wasp on the table, and the golden teapot is gone from between the cakes."
   },
   {
-   "name": "Crate of onions",
-   "concept": "A crate full of big onions, with a chopping board and a knife on top.",
+   "name": "Kettle of onion soup",
+   "concept": "A steaming kettle of onion soup over a small fire, with wooden bowls and a heap of cut onions beside it.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "rubs cut onions on everyone's stings, which takes the pain away",
+     "rubs cut onions on everyone's stings and gives them hot soup",
      "Work, then all Rest"
     ],
     [
      "Cooking",
-     "boils a strong onion soup for everyone",
+     "puts melted cheese on the soup and serves everyone",
      "Work, then all Rest"
     ]
    ],
@@ -327,21 +327,21 @@
     "Swallowed mountain hut",
     "Wasp keepers' hut"
    ],
-   "after": "Only dry onion skins are left in the crate."
+   "after": "The kettle is empty, the fire is out, and used bowls lie among dry onion skins."
   },
   {
-   "name": "Rack of padded suits",
-   "concept": "A wooden rack with thick padded suits and veiled hats, as wasp keepers wear them.",
+   "name": "Wasps on sticky paper",
+   "concept": "A high wooden frame with a strip of yellow sticky paper, four giant wasps glued to it by their wings and buzzing helplessly.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "takes the suits in, so that no sting can get through",
+     "rolls the paper up around the wasps and sews it shut",
      "Work"
     ],
     [
      "Survival",
-     "stuffs the suits with dry grass, so that no sting can get through",
+     "rolls the wasps up in the paper with a long stick",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Wasp keepers' hut",
     "Climbers' ladders"
    ],
-   "after": "The wooden rack is bare."
+   "after": "The sticky paper is rolled up tightly around the wasps, with only a few feelers looking out."
   },
   {
    "name": "Wasps in a guard box",
-   "concept": "A narrow wooden guard's box stuffed full with a grey paper nest, wasps as big as cats crawling out of its door.",
+   "concept": "A narrow wooden guard's box stuffed with a grey paper nest, wasps as big as cats shooting out of its door right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Giant centipede",
-   "concept": "A giant red centipede wound around a tall stone, its poison jaws wide open.",
+   "concept": "A giant red centipede wound around a tall stone, darting its poison jaws right across the way at everyone who passes.",
    "kind": "animal",
    "skills": [
     [

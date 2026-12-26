@@ -93,7 +93,7 @@ curios:
   after: "She stands up in the basket with a bare neck and a cheeky grin, holding the lid like a shield."
   classic: runaway thrall
 - name: Drum master
-  concept: "A broad-shouldered orc woman in purple and gold, resting her drumsticks on the great drum that sets the pace for the rowers."
+  concept: A broad-shouldered orc woman in purple and gold, beating a great drum and cracking a whip to drive the rowing thralls.
   kind: person
   skills:
   - [Athletics, "drops the drum over her, so that she is stuck, and ropes her hands", Work]
@@ -121,11 +121,11 @@ curios:
   after: Only a loose cord and one scrap of silk are left where the bales stood.
   classic: silk bales
 - name: Golden clockwork bird
-  concept: "A golden clockwork bird with emerald eyes in a tall standing cage, singing a song that makes everybody sleepy."
+  concept: A golden clockwork bird with emerald eyes and ruby feathers, sitting on a perch in a tall standing cage.
   kind: thing
   skills:
-  - [Artistry, whistles its song backwards until it falls silent, Work]
-  - [Crafting, reaches in with a thin tool and stops its little wheels, Work]
+  - [Artistry, whistles so sweetly that it hops out onto a finger, Work]
+  - [Crafting, opens the cage with a thin tool and stops its little wheels, Work]
   holds: [valuable item]
   rooms: [Silk cabin, Floating garden, Steering deck]
   after: "The cage door is open, and the perch inside is empty."
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Silk cabin, Floating garden]
   after: The cushions in the basin are squashed flat, and some hang over its edge.
-- name: Speaking trumpet
-  concept: "A brass speaking trumpet as long as a person on a wooden stand, through which the master gives the thralls their orders."
-  kind: thing
+- name: Goat eating armour
+  concept: "A fat white goat munching happily on the guards' leather armour and whips, which hang on a wooden stand, half of them already eaten."
+  kind: animal
   skills:
-  - [Artistry, "orders all thralls to bed in the master's voice, then plugs it with a boot", Work]
-  - [Lore, "speaks the words that make thralls tired, then plugs it with a boot", Work]
+  - [Roguery, "secretly rubs salt into the leather, and the goat eats up all of it", Work]
+  - [Animal Handling, feeds it one piece after another by hand, Work]
   holds: [next fight easier]
   rooms: [Steering deck, Rowing deck]
-  after: The trumpet stands there with an old boot stuffed into its mouth.
+  after: The goat lies there with a round belly, and only a few buckles hang on the bare stand.
 - name: Barrel of mosquitoes
-  concept: "A barrel of green, stinking water under a thick cloud of mosquitoes as big as sparrows."
+  concept: A barrel of green, stinking water, a thick cloud of mosquitoes as big as sparrows pouring out of it at everyone on the path.
   kind: thing
   skills:
   - [Nature, drives them away with the smoke of bitter herbs, Work]
@@ -157,7 +157,7 @@ curios:
   rooms: ["Thralls' sleeping hold", Towpath]
   after: The barrel of green water stands there with not one mosquito over it.
 - name: Pet crocodile
-  concept: "A fat crocodile with a silver collar lying on a purple velvet cushion, its long jaws wide open."
+  concept: A fat crocodile with a silver collar on a purple velvet cushion, lunging and snapping its long jaws at everyone who passes.
   kind: animal
   skills:
   - [Survival, "throws a rope around its jaws and ties them shut, as hunters do", Work]

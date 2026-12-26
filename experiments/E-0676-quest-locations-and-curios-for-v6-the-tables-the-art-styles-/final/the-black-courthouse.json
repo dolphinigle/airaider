@@ -230,18 +230,18 @@
    "after": "There is only a big loose heap of red tape left, with a hollow in its middle."
   },
   {
-   "name": "Glowing law stone",
-   "concept": "A tall stone tablet full of carved laws, every letter filled with glowing red fire.",
+   "name": "Ruby law stone",
+   "concept": "A tall stone tablet full of carved laws, every single letter of them a big glittering ruby.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "chips the glowing letters out one by one",
+     "chips the ruby letters out one by one",
      "Work"
     ],
     [
      "Alchemy",
-     "draws the fire out of the letters into a flask",
+     "loosens the ruby letters with a few drops of acid",
      "Work"
     ]
    ],
@@ -253,7 +253,7 @@
     "Jury room",
     "Black courthouse front"
    ],
-   "after": "The stone tablet stands there grey and dark, and nobody can read its laws any more."
+   "after": "The stone tablet stands there grey and dull, and every letter in it is only an empty groove."
   },
   {
    "name": "Cart of seized cider",
@@ -282,7 +282,7 @@
   },
   {
    "name": "Owl in a wig",
-   "concept": "A fat brown owl in a small white judge's wig on a perch, with a heavy golden chain of office around its neck.",
+   "concept": "A fat brown owl in a small white wig on a perch, a thick golden chain with rubies as big as eggs around its neck.",
    "kind": "animal",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "There is only a puddle of yellow sauce left on the silver dish."
   },
   {
-   "name": "Desk of arrest papers",
-   "concept": "A small desk with a big arrest paper, still without a name, beside a candle and a stick of red wax.",
-   "kind": "thing",
+   "name": "Two handcuffed guards",
+   "concept": "Two devil guards, handcuffed to each other by mistake around a thick stone post, tugging in opposite directions, their axes on the ground.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "fills in the names of the next guards and seals it",
-     "Work"
+     "reads them the law that whoever wears handcuffs is under arrest, and they lock their other hands together too",
+     "Talk"
     ],
     [
      "Crafting",
-     "writes in the next guards and stamps it with a seal cut from a potato",
+     "snaps a second pair of handcuffs on their free hands, around the post",
      "Work"
     ]
    ],
@@ -350,14 +350,14 @@
     "next fight easier"
    ],
    "rooms": [
-    "Lawyers' wooden booths",
-    "Hall of the broken clock"
+    "Hall of the broken clock",
+    "Lawyers' wooden booths"
    ],
-   "after": "The arrest paper is filled in and has a fat, shiny red seal, ready for the next guards."
+   "after": "They hug the stone post from both sides, all four hands locked together, and sulk."
   },
   {
-   "name": "Basket of burning files",
-   "concept": "An iron basket full of burning files, hissing and throwing red sparks and glowing scraps far around it.",
+   "name": "Cabinet of burning files",
+   "concept": "A tall iron filing cabinet, its drawers flying open, a stream of burning files and red sparks shooting out right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -378,11 +378,11 @@
     "Black courthouse front",
     "Stone hammer square"
    ],
-   "after": "The iron basket is full of wet black ashes, and a thin thread of smoke rises from it."
+   "after": "The drawers of the iron cabinet hang open, full of wet black ashes, with a thin thread of smoke above them."
   },
   {
    "name": "Devil lawyer",
-   "concept": "A thin red devil in a black gown with a long list of charges, one finger raised to call for more guards.",
+   "concept": "A thin red devil in a black gown, a long list of charges in his hand, blowing a silver whistle with puffed cheeks.",
    "kind": "person",
    "skills": [
     [
@@ -404,11 +404,11 @@
     "Jury room",
     "Hall of the accused"
    ],
-   "after": "He holds a finger to his lips and has rolled up his long list."
+   "after": "He holds a finger to his lips and has rolled up his long list, and the silver whistle lies on the ground."
   },
   {
    "name": "Blindfolded stone lady",
-   "concept": "A living stone statue of a blindfolded woman, swinging a real sword wildly around her and hitting everything but the guilty.",
+   "concept": "A living stone statue of a blindfolded woman in the middle of the way, swinging a long sword at everybody who passes.",
    "kind": "thing",
    "skills": [
     [

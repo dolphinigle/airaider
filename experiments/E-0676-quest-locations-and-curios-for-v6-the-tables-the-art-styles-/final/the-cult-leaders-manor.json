@@ -231,7 +231,7 @@
   },
   {
    "name": "Dragon scale screen",
-   "concept": "A folding screen as tall as a person, covered all over with shining green dragon scales.",
+   "concept": "A folding screen as tall as a person, covered all over with real dragon scales that glitter like green emeralds.",
    "kind": "thing",
    "skills": [
     [
@@ -306,7 +306,7 @@
   },
   {
    "name": "Leader's pudding",
-   "concept": "A tall, trembling red pudding on a silver dish, shaped like the cult leader himself, with a cherry for a nose.",
+   "concept": "A tall strawberry pudding shaped like the bearded cult leader, with whipped cream, a cherry for a nose and six spoons beside it.",
    "kind": "thing",
    "skills": [
     [
@@ -330,19 +330,19 @@
    "after": "Only the two feet of the pudding are left on the silver dish."
   },
   {
-   "name": "Talking parrot",
-   "concept": "A big red parrot on a golden perch, a tiny cult hood on its head and its beak wide open.",
-   "kind": "animal",
+   "name": "Drunk cult guards",
+   "concept": "Three drunk cult guards in red robes, snoring arm in arm against a big wine barrel, their swords in a heap beside them.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "scratches its neck until it tells all the passwords",
+     "Survival",
+     "ties their sleeves together with hunting knots and takes the swords",
      "Work"
     ],
     [
      "Artistry",
-     "copies the leader's voice, and it repeats all his secrets",
-     "Talk"
+     "hums a lullaby while knotting their sleeves together, and takes the swords",
+     "Work"
     ]
    ],
    "holds": [
@@ -350,23 +350,24 @@
    ],
    "rooms": [
     "Orchid house",
-    "Entrance hall"
+    "Entrance hall",
+    "Lily pond"
    ],
-   "after": "It sleeps on its perch, tired out from talking."
+   "after": "The three snore on with their sleeves knotted together, and their swords are gone."
   },
   {
    "name": "Poisoned wine",
-   "concept": "A small golden table with a crystal jug of dark wine, the roses in a vase beside it black and dead.",
+   "concept": "A small golden table with a crystal jug of poisoned wine boiling over, its thick green fumes pouring right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "knows the poison by its smell and pours the wine away",
+     "holds a wet cloth to the nose and pours the wine away",
      "Work"
     ],
     [
      "Alchemy",
-     "tests a drop, finds the poison and pours the wine away",
+     "makes the poison harmless with a white powder and pours the wine away",
      "Work"
     ]
    ],
@@ -378,7 +379,7 @@
     "Blue salon",
     "Lily pond"
    ],
-   "after": "The crystal jug lies on its side on the table, empty.",
+   "after": "The crystal jug lies on its side on the table, empty, and the fumes are gone.",
    "classic": "poisoned wine"
   },
   {
@@ -408,7 +409,7 @@
   },
   {
    "name": "Meat-eating plant",
-   "concept": "A huge plant in a painted pot, as high as a person, with a red mouth full of teeth.",
+   "concept": "A huge plant in a painted pot, its red mouth full of teeth snapping over the path at everybody who goes by.",
    "kind": "thing",
    "skills": [
     [

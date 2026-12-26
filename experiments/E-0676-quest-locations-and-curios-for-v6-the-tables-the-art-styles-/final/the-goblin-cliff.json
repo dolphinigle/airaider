@@ -222,14 +222,15 @@
    ],
    "rooms": [
     "Bathtub lifts",
-    "Huts on the cliff"
+    "Huts on the cliff",
+    "Stove pipe cave"
    ],
    "after": "He sits in the basket under its tied-down lid, with only his sour face and his bound hands looking out.",
    "classic": "in a basket with the lid tied"
   },
   {
-   "name": "Ice on a fire",
-   "concept": "A big block of deep blue ice on an iron grill over a roaring fire, not melting at all.",
+   "name": "Ice that never melts",
+   "concept": "A big block of glowing blue ice, sparkling like a giant sapphire, on an iron grill over a roaring fire, without melting at all.",
    "kind": "thing",
    "skills": [
     [
@@ -328,13 +329,13 @@
    "after": "The goat chews happily on a bundle of hay beside the empty bucket."
   },
   {
-   "name": "Goblins' snow boots",
-   "concept": "A long row of small fur boots drying on a wooden rack, with their laces hanging down.",
-   "kind": "thing",
+   "name": "Goblins stuck in snow",
+   "concept": "Two goblin guards stuck head first in a heap of snow, only their kicking legs in fur boots sticking out, their spears beside them.",
+   "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "ties all the laces together with a knot that nobody can undo",
+     "ties all their bootlaces together with a knot that nobody can undo",
      "Work"
     ],
     [
@@ -347,14 +348,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Stove pipe cave",
+    "Sledge shed",
+    "Icicle ledge",
     "Rope maker's hut"
    ],
-   "after": "All the laces of the boots are tied together in one enormous knot."
+   "after": "The four legs stick out of the snow without kicking, all the boots tied together in one enormous knot."
   },
   {
    "name": "Snowball goblins",
-   "concept": "Three grinning goblins behind a low wall of snow, with a big pile of snowballs that have stones in them.",
+   "concept": "Three grinning goblins behind a low wall of snow, throwing a hail of snowballs with stones in them right across the path.",
    "kind": "person",
    "skills": [
     [
@@ -378,8 +380,8 @@
    "after": "The three sit there covered in snow up to their noses, holding up a white handkerchief."
   },
   {
-   "name": "Strings of cowbells",
-   "concept": "A wide web of red strings between two snowy posts, as high as a person, with cowbells hanging in it everywhere.",
+   "name": "String of cowbells",
+   "concept": "A red trip wire between two snowy posts, hung with big cowbells that are already swinging and ringing wildly in the wind.",
    "kind": "thing",
    "skills": [
     [
@@ -401,12 +403,12 @@
     "Icicle ledge",
     "Carved log wall"
    ],
-   "after": "Every bell in the web of strings is stuffed full of snow.",
+   "after": "Every bell on the red wire is stuffed full of snow and hangs still.",
    "classic": "tripwire with bells"
   },
   {
    "name": "Snow leopard",
-   "concept": "A white snow leopard with grey spots, crouching over a chewed goblin hat and showing its teeth.",
+   "concept": "A white snow leopard with grey spots, a torn goblin hat in its teeth, striking out with its claws right across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +433,7 @@
   },
   {
    "name": "Broken bathtub lift",
-   "concept": "A bathtub used as a lift, hanging crookedly by one last rope under a tall wooden frame, its other three ropes torn.",
+   "concept": "A huge bathtub used as a lift, crashed down on its side between the two posts of its frame and closing the whole way.",
    "kind": "thing",
    "skills": [
     [
@@ -453,7 +455,7 @@
     "Forest of ladders",
     "Huts on the cliff"
    ],
-   "after": "The bathtub hangs level under its frame on four tight ropes, ready to go up.",
+   "after": "The bathtub hangs level on four tight ropes high up under its frame, and the way below it is free.",
    "classic": "broken lift"
   }
  ]

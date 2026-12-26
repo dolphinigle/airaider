@@ -92,14 +92,14 @@ curios:
   rooms: [Stair under the altar, Shroud room]
   after: He stands tall with his holy book raised, one hand on his heart and a relieved smile.
 - name: Necromancer in a coffin
-  concept: An elf man in a black robe and a nightcap, taking his midday nap in an open coffin with a pillow and a blanket.
+  concept: An elf necromancer in a black robe and a nightcap, napping in an open coffin and hugging his glowing green skull staff.
   kind: person
   skills:
   - [Roguery, creeps up and buckles three straps around him and his coffin, Walk]
   - [Alchemy, lets him sniff sleeping drops and straps him into his coffin, Work]
   holds: [captive]
   rooms: [Coffin chamber, Shroud room]
-  after: He is wide awake and very cross, strapped into the coffin over his blanket, with his wrists tied together.
+  after: He is wide awake and very cross, strapped into the coffin with his wrists tied together, his skull staff broken in two.
 - name: Silver cobwebs
   concept: A tall candle stand wrapped in old cobwebs of pure silver thread that shine like moonlight.
   kind: thing
@@ -119,7 +119,7 @@ curios:
   rooms: [Coffin chamber, "Saints' treasure room"]
   after: The cupboard stands open and empty except for a few hooks.
 - name: Enchanted armour
-  concept: A suit of silver armour on a wooden stand, blue runes glowing all over it, its gloves closed into fists.
+  concept: A splendid suit of silver armour on a wooden stand, trimmed with gold, blue jewels and runes shining all over it.
   kind: thing
   skills:
   - [Magic, puts the runes out one after the other, Attack]
@@ -139,16 +139,16 @@ curios:
   after: The bones lie white and still in the glass shrine, and the glow is gone.
   classic: saint's bones
 - name: Rack of holy maces
-  concept: A wooden rack of heavy iron maces, their heads shaped like little churches.
+  concept: A wooden rack of heavy silver maces shaped like little churches, holy white light streaming out of every one.
   kind: thing
   skills:
-  - [Melee, gives everyone a mace and shows how to break bones with it, Work]
-  - [Spirit, blesses the maces and gives one to everyone, Work]
+  - [Melee, gives everyone a shining mace and shows how to break bones with it, Work]
+  - [Spirit, says a blessing over the shining maces and gives one to everyone, Work]
   holds: [next fight easier]
   rooms: [Passage of old banners, Dome of hanging swords]
   after: The wooden rack is empty.
 - name: Black funeral lilies
-  concept: A stone vase of giant black lilies, puffing clouds of yellow poison dust out of their open blossoms.
+  concept: A stone vase of giant black lilies, puffing thick yellow clouds of poison dust out of their blossoms right across the way.
   kind: thing
   skills:
   - [Nature, "strokes the stems upwards, and the blossoms fold shut", Work]
@@ -167,7 +167,7 @@ curios:
   after: The stone lid is shut tight, with no fingers in sight.
   classic: sarcophagus
 - name: Angry tomb lion
-  concept: A living stone lion from the foot of a tomb, crouching with bared teeth and one heavy paw lifted.
+  concept: A living stone lion standing on the path with bared teeth, striking out with its heavy paw at whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, scratches its stone mane until it purrs like a millstone, Work]

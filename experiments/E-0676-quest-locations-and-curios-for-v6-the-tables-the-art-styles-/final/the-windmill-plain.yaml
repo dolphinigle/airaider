@@ -102,11 +102,11 @@ curios:
   after: He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the cheese tooth on the ground.
   classic: fake hero; tied to a wagon wheel
 - name: Starry millstone
-  concept: An old millstone standing upright in a wooden frame, black as the night, with glowing blue stars in it.
+  concept: An old millstone standing upright in a wooden frame, black as the night, full of big blue jewels that glitter like stars.
   kind: thing
   skills:
-  - [Mining, breaks the starry stone out with a pickaxe, Work]
-  - [Melee, smashes the stone with a heavy hammer, Attack]
+  - [Mining, breaks the starry jewels out with a pickaxe, Work]
+  - [Melee, "smashes the stone with a heavy hammer, and the jewels fall out", Attack]
   holds: [material]
   rooms: [Millstone room, Dried mill pond]
   after: Only a jagged black rim is left in the wooden frame.
@@ -130,25 +130,25 @@ curios:
   rooms: ["Miller's yard", Flour loft]
   after: It sits on the barrel with bare paws and licks one of them contentedly.
 - name: Little wind pump
-  concept: A small wind pump on wooden legs above a dry stone trough, its little cloth sails torn to rags.
+  concept: A small wind pump on wooden legs, pouring cool, clear water into a stone trough, full cups and soft towels waiting beside it.
   kind: thing
   skills:
-  - [Tailoring, "mends the sails, and cool fresh water flows for everyone", "Work, then all Rest"]
-  - [Crafting, "puts on new sails, and cool fresh water flows for everyone", "Work, then all Rest"]
+  - [Tailoring, "wraps everyone's wounds in cool, wet cloths", "Work, then all Rest"]
+  - [Crafting, makes the pump sprinkle cool water over everyone like a shower, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Dried mill pond, Yellow grass road, Dry sunflower field]
-  after: Its little sails are whole, and the trough is full of clear water.
-- name: Flour sack and bellows
-  concept: An open sack of fine white flour, as high as a person's waist, with a big pair of bellows stuck in it.
-  kind: thing
+  after: The sails stand still, the trough and the cups are empty, and the towels hang wet over its edge.
+- name: Knight in a flour barrel
+  concept: A big knight of the King stuck head first in a flour barrel, his iron legs kicking in the air, his sword out of reach.
+  kind: person
   skills:
-  - [Cooking, "sifts the finest flour into the bellows, to blow through the knights' visors", Work]
-  - [Alchemy, "mixes in a powder, so that the bellows will blow a thick white cloud", Work]
+  - [Cooking, "pours in water, and the flour turns to stiff dough around him", Work]
+  - [Alchemy, mixes in a powder that makes the flour as hard as plaster, Work]
   holds: [next fight easier]
   rooms: [Millstone room, Stone grain huts]
-  after: The sack lies there flat and empty in white dust, and the bellows are gone.
+  after: He is baked fast in hard white dough, his iron legs hang down limply, and his sword is gone.
 - name: Lantern in flour dust
-  concept: A burning lantern on a post in the middle of a thick cloud of flour, one spark away from a huge bang.
+  concept: A burning lantern on a post in a thick cloud of flour, balls of fire bursting out of the dust right across the way.
   kind: thing
   skills:
   - [Ranged, puts the flame out with one wet ball of dough, Attack]
@@ -157,16 +157,16 @@ curios:
   rooms: [Flour loft, "Miller's yard", Stone grain huts]
   after: The lantern is out, and the flour lies around the post like snow.
 - name: Haystack with halberds
-  concept: A round haystack with halberds and soldiers' boots sticking out on all sides, for an ambush is waiting in it.
+  concept: A round haystack with halberds and soldiers' boots sticking out on all sides, a soldier's head on top with a signal horn at his lips.
   kind: thing
   skills:
   - [Survival, smokes the soldiers out with wet straw, Work]
   - [Nature, "lets a nest of ants loose in the hay, and the soldiers run", Work]
   holds: ["danger: next fight harder"]
   rooms: [Dry sunflower field, Yellow grass road, Row of windmills]
-  after: There is a big hole in the haystack where the soldiers ran out, and their halberds lie in front of it.
+  after: There is a big hole in the haystack where the soldiers ran out, and their halberds and the horn lie in front of it.
 - name: Goat in a helmet
-  concept: A stubborn billy goat with a knight's plumed helmet stuck on its horns, its head lowered to ram everybody.
+  concept: A stubborn billy goat with a knight's plumed helmet stuck on its horns, standing on the path and ramming whoever walks by.
   kind: animal
   skills:
   - [Animal Handling, talks to it calmly and lifts the helmet off, Work]

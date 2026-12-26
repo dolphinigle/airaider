@@ -204,7 +204,7 @@
   },
   {
    "name": "Monster feeder",
-   "concept": "A strong woman in a stained apron, sitting beside an open cage and stirring a bucket of old meat.",
+   "concept": "A grinning woman in a stained apron beside an open cage, stirring a traveller's boots and hat into a bucket of monster food.",
    "kind": "person",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "Only crumbs and banana skins are left on the low table."
   },
   {
-   "name": "Cabinet of sleeping darts",
-   "concept": "A white cabinet with open doors, full of little feathered darts and bottles of sleeping medicine.",
-   "kind": "thing",
+   "name": "Lion with sleeping darts",
+   "concept": "A huge lion with three feathered sleeping darts in its bottom, yawning widely and hardly able to stay on its feet.",
+   "kind": "animal",
    "skills": [
     [
      "Doctor",
-     "knows the right dose for every beast and dips darts for everyone",
+     "knows the right dose and gives it one more dart",
      "Work"
     ],
     [
      "Alchemy",
-     "makes the medicine stronger and dips darts for everyone",
+     "holds a bottle of sleeping medicine under its nose",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Elephant house",
     "Unicorn stable"
    ],
-   "after": "The shelves of the cabinet are empty except for two empty bottles."
+   "after": "It lies on its back and snores, with all four paws in the air."
   },
   {
    "name": "Giant porcupine",
-   "concept": "A porcupine as big as an ox, with all its long quills standing on end, ready to fly.",
+   "concept": "A porcupine as big as an ox, shooting its long quills right across the path, one volley after another.",
    "kind": "animal",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Chained ape",
-   "concept": "A huge black ape chained to an iron post by a collar that is far too tight, beating its chest in anger.",
+   "concept": "A huge black ape on the path, chained to an iron post by its tight collar, punching everyone who passes with its long arms.",
    "kind": "animal",
    "skills": [
     [

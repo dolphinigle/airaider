@@ -102,7 +102,7 @@ curios:
   after: He sits chained to the anchor by his waist and both wrists, the drill at his feet and the lowest hat down over his eyes.
   classic: ship wrecker; chained to an anchor
 - name: Blue bronze hand
-  concept: A bronze hand taller than a person, broken off an older statue, its metal turned a deep, shining blue by the sea.
+  concept: A giant bronze hand, taller than a person, its magic metal shining deep blue like a polished sapphire, with golden sparks in it.
   kind: thing
   skills:
   - [Smithing, cuts the blue fingers off with hammer and chisel, Work]
@@ -120,7 +120,7 @@ curios:
   rooms: [Hall of thank-you oars, Glass float cave]
   after: The white table is empty except for one fish head on a leaf.
 - name: Golden starfish
-  concept: A living starfish of shining gold, clinging with all five arms to the top of a white column.
+  concept: A living starfish of shining gold, a big ruby on each of its five arms, clinging to the top of a white column.
   kind: animal
   skills:
   - [Animal Handling, tickles it under one arm until it lets go, Work]
@@ -147,7 +147,7 @@ curios:
   rooms: [Shell horn gallery, Silver scale corridor]
   after: The crate is empty, with six round hollows in the straw.
 - name: Wave on dry land
-  concept: A green wave as high as a person, standing all by itself on dry ground, full of sharp shells and about to break.
+  concept: A green wave, higher than a person, breaking on dry land again and again, full of sharp shells, right across the way.
   kind: thing
   skills:
   - [Nature, sends it back to sleep with the word that turns the tide, Attack]
@@ -156,16 +156,16 @@ curios:
   rooms: [Silver scale corridor, White cliff stairs]
   after: Only a wet heap of shells and green seaweed is left.
 - name: Witch with stormy hair
-  concept: A sea witch on a stool, combing her long black hair, which turns into dark clouds and lightning with every stroke.
+  concept: A grinning sea witch on a stool, combing blue lightning out of her long black hair into the cutlasses of two waiting sailors.
   kind: person
   skills:
   - [Tailoring, plaits her hair so tightly that no storm can get out, Work]
   - [Negotiation, "trades her a pretty ribbon for calm weather, and she ties her hair up", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Wind sack room, Terrace of wind heads]
-  after: She sits smiling with her hair in one thick, neat plait with a ribbon, and there is not a cloud around her.
+  after: She sits smiling with her hair in one thick, neat plait with a ribbon, and the two sailors look sadly at their dull cutlasses.
 - name: Giant sea anemone
-  concept: A fat red sea anemone in a low stone basin, as high as a person, swinging a hundred long stinging arms.
+  concept: A fat red sea anemone in a low stone basin, as high as a person, whipping its long stinging arms across the path.
   kind: animal
   skills:
   - [Animal Handling, touches it very gently at the foot until it pulls its arms in, Work]

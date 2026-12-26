@@ -204,7 +204,7 @@
   },
   {
    "name": "Sausage thief",
-   "concept": "A big orc man in a stolen fur coat, sitting on a stool with the tribe's whole winter supply of sausages in his lap, chewing.",
+   "concept": "A big orc burglar in a black mask and a stolen fur coat, stuffing long strings of sausages into his sack and into his mouth.",
    "kind": "person",
    "skills": [
     [
@@ -225,7 +225,7 @@
     "Winter store cave",
     "Winter coat cave"
    ],
-   "after": "He sits there with roped hands, the long string of sausages wound around him up to his sour face."
+   "after": "He sits there with roped hands, the long string of sausages wound around him up to his sour face, the sack empty beside him."
   },
   {
    "name": "Snow bear pelt",
@@ -330,19 +330,19 @@
    "classic": "soft bed"
   },
   {
-   "name": "Warriors' belts",
-   "concept": "A wooden stand hung with the warriors' wide leather belts, which have to hold up their heavy winter trousers.",
-   "kind": "thing",
+   "name": "Four snoring warriors",
+   "concept": "Four huge wolfkin warriors snoring side by side under one long blanket, their axes leaning in a row at their feet.",
+   "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "cuts the stitches of every buckle",
+     "sews the blanket shut around all four of them",
      "Work"
     ],
     [
      "Roguery",
-     "takes off every buckle without one clink",
-     "Work"
+     "pins the blanket shut around all four and takes the axes, without one sound",
+     "Walk"
     ]
    ],
    "holds": [
@@ -352,11 +352,11 @@
     "Warm stove cave",
     "Weavers' cave"
    ],
-   "after": "All the belts hang there without a single buckle."
+   "after": "The four snore on, wrapped up to their chins in the blanket like one big sausage, and their axes are gone."
   },
   {
    "name": "Smoking clay oven",
-   "concept": "A round clay oven full of cracks, with thick black smoke pouring out of every one.",
+   "concept": "A round clay oven full of cracks, black smoke and red-hot coals shooting out of every one, right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Woken warrior",
-   "concept": "A huge wolfkin woman with tangled hair, sitting up in her blanket and growling with raised fists, for somebody has woken her.",
+   "concept": "A huge wolfkin woman with tangled hair, sitting up in her blanket on the path, furious, and swinging her fists at everybody who goes by.",
    "kind": "person",
    "skills": [
     [

@@ -231,7 +231,7 @@
   },
   {
    "name": "Angel's feather",
-   "concept": "An angel's long white feather, as hard as steel, stuck upright and deep in a block of marble.",
+   "concept": "An angel's long white feather, glowing with golden light, stuck upright and deep in a block of marble.",
    "kind": "thing",
    "skills": [
     [
@@ -256,18 +256,18 @@
    "classic": "angel's feather"
   },
   {
-   "name": "Rack of judges' wigs",
-   "concept": "A rack with eight wooden heads, each of them wearing a long, curly white judge's wig.",
+   "name": "Cart of red velvet",
+   "concept": "A wooden cart piled high with thick rolls of red velvet and white fur, meant for the judges' robes.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "combs the wigs and packs each into a box of its own",
+     "picks out the best cloth and rolls it up tightly",
      "Work"
     ],
     [
      "Artistry",
-     "knows which theatres pay well for wigs, and packs them all",
+     "knows which theatres pay well for red velvet, and packs it all",
      "Work"
     ]
    ],
@@ -278,7 +278,7 @@
     "White courtroom",
     "Harp room"
    ],
-   "after": "Eight bare wooden heads stand in a row on the rack."
+   "after": "The wooden cart is empty, with only one scrap of red velvet left on it."
   },
   {
    "name": "Crown of stars",
@@ -331,18 +331,18 @@
    "after": "The golden fountain is dry, with the walking sticks and spectacles still on its edge."
   },
   {
-   "name": "Lonely defence lawyer",
-   "concept": "A thin man in a dusty black gown behind a desk of law books, waiting for the first client of his life.",
+   "name": "Drunk angel guard",
+   "concept": "An angel guard in golden armour, dead drunk, hugging a wine barrel, his halo hanging over one ear and his sword lying on the ground.",
    "kind": "person",
    "skills": [
     [
-     "Negotiation",
-     "hires him to defend the squad before the angels",
-     "Talk"
+     "Cooking",
+     "mixes him one last strong cup, and he falls over",
+     "Work"
     ],
     [
-     "Lore",
-     "finds an old law with him that says angels must go easy on guests",
+     "Alchemy",
+     "tips a few sleeping drops into his cup",
      "Work"
     ]
    ],
@@ -350,14 +350,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "White courtroom",
-    "Endless columns"
+    "Angels' dining terrace",
+    "Endless columns",
+    "White courtroom"
    ],
-   "after": "He stands behind his desk with shining eyes, a thick law book open and one finger raised."
+   "after": "He lies snoring on his back beside the barrel, his halo over his nose, and his sword is gone."
   },
   {
    "name": "Giant judge's hammer",
-   "concept": "A golden judge's hammer as big as a barrel, striking a wooden block by itself so hard that the ground shakes.",
+   "concept": "A golden judge's hammer as big as a barrel, pounding a marble block by itself, sharp splinters of marble flying right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -381,18 +382,18 @@
    "after": "The golden hammer lies on its block and does not move."
   },
   {
-   "name": "Angel with a long list",
-   "concept": "A stern angel woman reading out the squad's sins from a paper so long that it lies in heaps at her feet.",
+   "name": "Angel at the alarm bell",
+   "concept": "A stern angel woman with a long list of the squad's sins in one hand, the other already pulling the rope of an alarm bell.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and snips off all but the first line",
+     "creeps up and snips off the bell rope and all but the first line of the list",
      "Walk"
     ],
     [
      "Lore",
-     "proves to her that all but one of the sins are out of date, and she tears them off",
+     "proves to her that all but one of the sins are out of date, and she tears them off and lets go of the rope",
      "Talk"
     ]
    ],
@@ -403,21 +404,21 @@
     "Gate of heaven",
     "Angels' dining terrace"
    ],
-   "after": "She holds one tiny scrap of paper in her hand and scratches her head."
+   "after": "She holds one tiny scrap of paper in her hand and scratches her head, and the bell hangs still."
   },
   {
-   "name": "Sword on a hair",
-   "concept": "A golden frame with a heavy sword hanging from its top by a single hair, right above a soft white chair.",
+   "name": "Sword without a hand",
+   "concept": "A golden sword without a hand, fencing furiously in the air by itself right across the path, its empty sheath on a marble pillar.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "replaces the hair with a thick silk cord",
+     "wraps it up in a thick velvet cloth and ties it into its sheath",
      "Work"
     ],
     [
      "Survival",
-     "ties the sword up with a good climbing knot",
+     "catches it with a rope snare and ties it into its sheath",
      "Work"
     ]
    ],
@@ -428,7 +429,7 @@
     "Halo smithy",
     "Angels' dining terrace"
    ],
-   "after": "The sword hangs fast from the golden frame on a thick cord."
+   "after": "The sword sits quietly in its sheath on the marble pillar, tied down with a cord."
   },
   {
    "name": "Angel with burning sword",

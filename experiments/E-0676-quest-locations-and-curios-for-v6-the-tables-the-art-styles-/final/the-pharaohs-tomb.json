@@ -280,7 +280,7 @@
   },
   {
    "name": "Sleepy mummy",
-   "concept": "A yawning mummy sitting up in its painted coffin, hugging a golden mask like a pillow.",
+   "concept": "A drowsy mummy in its painted coffin, its eyes nearly shut, a big shining mask of gold and blue jewels slipping out of its arms.",
    "kind": "person",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The chest stands open with only empty white pots in it."
   },
   {
-   "name": "Pharaoh's crown and beard",
-   "concept": "A wooden head on a stand, wearing a striped headcloth, a tall crown and a long false beard.",
-   "kind": "thing",
+   "name": "Mummy coming undone",
+   "concept": "A helpless mummy guard, its bandage caught in a stone crocodile's teeth, unwound from head to chest with nothing inside, its spear lying before it.",
+   "kind": "person",
    "skills": [
     [
-     "Artistry",
-     "puts it all on and plays the king so well that the guards bow",
+     "Athletics",
+     "grabs the loose end and runs until the whole mummy is unwound",
      "Work"
     ],
     [
-     "Lore",
-     "puts it all on and speaks the king's old words, and the guards obey",
+     "Artistry",
+     "whirls it around like a dancing partner until it is all unwound",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Painted tomb hall",
     "Hall of animal gods"
    ],
-   "after": "The wooden head stands there bald and without a beard."
+   "after": "Only a high heap of loose bandages is left beside the stone crocodile, with the spear on top."
   },
   {
    "name": "Curse tablet",
-   "concept": "A black stone tablet as high as a person, its carved signs glowing red and smoke creeping out of them.",
+   "concept": "A black stone tablet, as high as a person, green smoke full of screaming faces pouring out of its carved signs across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Crying cat mummy",
-   "concept": "The mummy of a cat as big as a wolf, sitting with its head thrown back and crying loudly for its supper.",
+   "concept": "The mummy of a cat as big as a wolf, crying so loudly that a skeleton soldier is climbing out of the coffin beside it.",
    "kind": "animal",
    "skills": [
     [
@@ -403,11 +403,11 @@
     "Cat mummy room",
     "Hall of animal gods"
    ],
-   "after": "It lies curled up with closed eyes and purrs."
+   "after": "It lies curled up with closed eyes and purrs, and the coffin beside it is shut."
   },
   {
    "name": "Skeleton camel",
-   "concept": "The skeleton of a camel with a rotten saddle, stretching out its long neck to bite whoever comes near.",
+   "concept": "The skeleton of a camel with a rotten saddle, standing on the path and biting at whoever walks by with its long neck.",
    "kind": "animal",
    "skills": [
     [

@@ -228,7 +228,7 @@
   },
   {
    "name": "Dragon skull",
-   "concept": "A huge white dragon skull on a wooden post, with long shining teeth like daggers.",
+   "concept": "A huge white dragon skull on a wooden post, all its long teeth made of glittering blue crystal.",
    "kind": "thing",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Outlaw with a golden lute",
-   "concept": "An old outlaw with a long grey beard, plucking a golden lute so badly that he has stuffed wool into his own ears.",
+   "concept": "A lute of pure gold with ruby pegs, badly plucked by an old outlaw with a grey beard and wool stuffed into his ears.",
    "kind": "person",
    "skills": [
     [
@@ -328,18 +328,18 @@
    "after": "The mouth of the oven is dark and empty, with a few crumbs on its edge."
   },
   {
-   "name": "Weapon rack",
-   "concept": "A long wooden rack full of swords, axes and spears, all of them stolen and a little rusty.",
-   "kind": "thing",
+   "name": "Guard asleep at weapons",
+   "concept": "A fat outlaw guard fast asleep against a weapon rack full of the gang's swords, axes and spears, a bottle in his lap.",
+   "kind": "person",
    "skills": [
     [
-     "Spirit",
-     "blesses the best weapons and hands them out",
-     "Work"
+     "Roguery",
+     "creeps up and loosens every blade from its handle",
+     "Walk"
     ],
     [
      "Crafting",
-     "fits new handles to the best weapons and hands them out",
+     "saws through every handle without a sound",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Training yard",
     "Patched gatehouse"
    ],
-   "after": "The rack is empty except for one bent sword.",
+   "after": "The guard snores on, and every weapon in the rack behind him is broken in two.",
    "classic": "weapon rack"
   },
   {
@@ -405,7 +405,7 @@
   },
   {
    "name": "Angry stolen bull",
-   "concept": "A huge black bull with steam at its nose, scraping the ground, tied to a post by a rope that is about to snap.",
+   "concept": "A huge black bull with a torn rope around its neck, charging to and fro on the path with lowered horns.",
    "kind": "animal",
    "skills": [
     [
@@ -426,7 +426,7 @@
     "Training yard",
     "Wheel shed"
    ],
-   "after": "It stands calmly at its post with a soft cloth over its eyes."
+   "after": "It stands there calmly with a soft cloth over its eyes."
   },
   {
    "name": "Stolen town gate",

@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Woman paid with leaves",
-   "concept": "An elf woman in travelling clothes, sitting on a stone and shaking dry leaves out of her purse, the false coins of a fox.",
+   "concept": "An unhappy elf woman in travelling clothes on a stone, holding out her open purse for help, nothing but dry leaves falling out of it.",
    "kind": "person",
    "skills": [
     [
@@ -231,7 +231,7 @@
   },
   {
    "name": "Broken gate pillar",
-   "concept": "The broken red pillar of a holy gate, standing alone in its stone foot, with golden light glowing in the cracks of its wood.",
+   "concept": "The broken red pillar of a holy gate in its stone foot, split open, its wood inside glowing and glittering like gold.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "classic": "shrine that heals"
   },
   {
-   "name": "Table of paper charms",
-   "concept": "A low writing table with an ink stone, a thick brush and a stack of yellow paper charms against spirits.",
-   "kind": "thing",
+   "name": "Guard under a charm",
+   "concept": "A spirit guard with a fox's head, frozen stiff with his spear raised, a yellow paper charm stuck on his forehead.",
+   "kind": "person",
    "skills": [
     [
      "Lore",
-     "picks out the right charm for everyone's weapon",
+     "writes the same charm ten more times and sticks them all on him",
      "Work"
     ],
     [
      "Magic",
-     "wakes the old power in the charms with a spell",
+     "wakes the full power of the charm, and it covers him with more of them",
      "Attack"
     ]
    ],
@@ -353,11 +353,11 @@
     "Torn paper house",
     "Old dance stage"
    ],
-   "after": "The brush and the ink stone lie on the table, and all the paper charms are gone."
+   "after": "He stands there as stiff as a post, covered with yellow paper charms from his ears to his feet, his spear on the ground."
   },
   {
    "name": "Straw doll with nails",
-   "concept": "A straw doll as big as a person, sitting against a post, full of rusty nails, with dark red smoke creeping out of it.",
+   "concept": "A straw doll as big as a person, tied to a post, shooting long rusty nails out of its belly right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +378,7 @@
     "Store of broken gods",
     "Old dance stage"
    ],
-   "after": "The doll sits there clean and yellow, without smoke, a heap of rusty nails beside it."
+   "after": "The doll sits against its post, clean and yellow, without one nail, a heap of rusty nails beside it."
   },
   {
    "name": "Shouting umbrella ghost",
@@ -407,7 +407,7 @@
   },
   {
    "name": "Crow man with a staff",
-   "concept": "A proud spirit with black wings and a crow's head, in a monk's robe, swinging a heavy wooden staff.",
+   "concept": "A proud spirit with black wings and a crow's head on the path, striking with a heavy wooden staff at whoever comes along.",
    "kind": "person",
    "skills": [
     [

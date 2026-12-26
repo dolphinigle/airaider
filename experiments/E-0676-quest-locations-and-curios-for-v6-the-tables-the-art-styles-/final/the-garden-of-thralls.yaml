@@ -75,7 +75,7 @@ curios:
   rooms: [Purple rose beds, Fountain steps]
   after: "The magpie admires a big glass bead between its feet, and the urn is empty."
 - name: Thrall watering a box
-  concept: "A blank-eyed man in a green apron and a silver collar, carefully watering a small locked box as if it were a flower."
+  concept: A blank-eyed gardener in a green apron and a silver collar, watering a small locked treasure chest as if it were a flower.
   kind: person
   skills:
   - [Nature, puts a real flower in front of him instead, Work]
@@ -93,8 +93,8 @@ curios:
   rooms: [Avenue of pedestals, Hedge dancer lawn]
   after: "She stands on the pedestal grinning and showing her muscles, her eyes clear and the broken collar at her feet."
   classic: mind-controlled fighter
-- name: Enchantress with shears
-  concept: "A vain elf woman in black velvet, snipping with golden shears at the roses that climb up a tall wooden pole."
+- name: Enchantress at a rose pole
+  concept: "A vain elf woman in black velvet with glowing purple eyes, hanging glowing thralls' collars on a tall rose pole like ripe fruit."
   kind: person
   skills:
   - [Survival, creeps up and throws a loop of garden string around her and the pole, Walk]
@@ -103,7 +103,7 @@ curios:
   rooms: [Rose tunnel, Garden pavilion]
   after: "She stands tied to the pole like a climbing rose, green garden string wound around her from her shoulders to her knees, and pouts."
 - name: Giant dream poppy
-  concept: "A purple poppy taller than a person in a clay pot, with glittering, sleepy dust trickling out of its round seed head."
+  concept: A purple poppy taller than a person in a clay pot, its round seed head bursting with glittering dust that shines like gold.
   kind: thing
   skills:
   - [Alchemy, ties a wet cloth over the nose and taps the dust into a jar, Work]
@@ -112,11 +112,11 @@ curios:
   rooms: [Garden pavilion, Potting shed]
   after: "The seed head hangs down empty and grey, and there is no glitter left."
 - name: Flower baskets
-  concept: "A wooden stand with three rows of baskets, all full of fresh purple roses."
+  concept: A wooden stand with three rows of baskets, heaped with ripe red strawberries and fresh purple roses.
   kind: thing
   skills:
-  - [Nature, "cuts the stems again and packs the roses in wet moss, so that they stay fresh", Work]
-  - [Artistry, ties the roses into bouquets that will sell for twice as much, Work]
+  - [Nature, "packs the roses and the berries in wet moss, so that they stay fresh", Work]
+  - [Artistry, packs the berries and ties the roses into bouquets that will sell for twice as much, Work]
   holds: [goods]
   rooms: [Golden garden gate, Potting shed]
   after: "The stand is empty, with a few purple petals on its shelves."
@@ -140,16 +140,16 @@ curios:
   rooms: [Garden pavilion, Hedge dancer lawn]
   after: "The teapot lies on its side, and there are only crumbs on the stand."
 - name: Purple mist fountain
-  concept: "A stone fountain with a big purple crystal in its basin, breathing out the purple mist that keeps the thralls obedient."
+  concept: A stone fountain with a big purple crystal, its purple mist flowing into the glowing collars of two blank-eyed guards beside it.
   kind: thing
   skills:
   - [Mining, breaks the crystal out of the basin with a pickaxe, Work]
   - [Alchemy, pours in a powder that dissolves the crystal, Work]
   holds: [next fight easier]
   rooms: [Avenue of pedestals, Purple rose beds]
-  after: "The fountain runs with clear water, and there is no crystal and no mist in it."
+  after: The fountain runs with clear water, the crystal is gone, and both guards sit on its edge with dark, open collars, yawning.
 - name: Hedge hedgehog
-  concept: "A hedge clipped into a giant hedgehog, its back bristling with long thorns that are about to fly in all directions."
+  concept: A hedge clipped into a giant hedgehog, shooting long green thorns from its bristling back right across the way.
   kind: thing
   skills:
   - [Nature, "clips off the thorns in the right order, as a gardener would", Work]
@@ -158,7 +158,7 @@ curios:
   rooms: [Hedge dancer lawn, Lantern hedge maze]
   after: "It is a round, smooth green hedgehog without a single thorn."
 - name: Razor peacock
-  concept: "A purple peacock as tall as a person, its open tail made of long steel blades."
+  concept: A purple peacock as tall as a person, standing on the path and slashing at everyone who passes with its tail of steel blades.
   kind: animal
   skills:
   - [Artistry, spreads a coat and struts so grandly that the peacock feels beaten, Work]

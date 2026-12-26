@@ -227,18 +227,18 @@
    "after": "She sits there under six heavy backpacks, strapped to her front and her back, her wrists roped and her face sour."
   },
   {
-   "name": "Pine with glowing cones",
-   "concept": "A small burned black pine, higher than a person, its cones still glowing like embers years after the dragon's fire.",
+   "name": "Pine with ruby cones",
+   "concept": "A small burned black pine, higher than a person, hung all over with cones that sparkle like big rubies.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "picks the hot cones with long tongs",
+     "snips the hard cones off with strong pincers",
      "Work"
     ],
     [
      "Alchemy",
-     "cools the cones with salts and picks them",
+     "loosens the cones with a few drops from a bottle and picks them",
      "Work"
     ]
    ],
@@ -330,7 +330,7 @@
   },
   {
    "name": "Dragon-slaying lance",
-   "concept": "A long silver lance with a faded red flag, standing upright in a heap of stones.",
+   "concept": "A long silver lance shining with holy light, stuck upright through the skull of a dead dragon, a red flag at its shaft.",
    "kind": "thing",
    "skills": [
     [
@@ -351,12 +351,12 @@
     "Climbers' graves",
     "Black mountain lake"
    ],
-   "after": "Only the heap of stones is left, with the faded flag lying on it.",
+   "after": "Only the dragon's skull is left, with a round hole in it and the red flag lying on top.",
    "classic": "dragon-slaying lance"
   },
   {
    "name": "Poison smoke rock",
-   "concept": "A low black rock with a crack in its top, thick yellow smoke pouring out of it.",
+   "concept": "A low black rock, split open, thick yellow poison smoke shooting out of the crack right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +406,7 @@
   },
   {
    "name": "Angry mountain ram",
-   "concept": "A big white ram with huge curled horns, its head lowered and one hoof scraping the ground.",
+   "concept": "A big white ram with huge curled horns in the middle of the way, butting everybody who passes with its lowered head.",
    "kind": "animal",
    "skills": [
     [

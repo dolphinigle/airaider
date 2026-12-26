@@ -230,7 +230,7 @@
   },
   {
    "name": "Rainbow stone slab",
-   "concept": "A curved slab of stone as high as a person, knocked out of an old boiler, with shining stripes in every colour of the rainbow.",
+   "concept": "A curved slab of stone from an old boiler, as high as a person, glowing and glittering like jewels in all the rainbow's colours.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The stove is cold, and only fish bones are left in the pan."
   },
   {
-   "name": "Rubber boots and gloves",
-   "concept": "A wooden rack with a row of thick black rubber boots below and long rubber gloves above.",
+   "name": "Rusty guards in a tub",
+   "concept": "Two iron guards with angry red eyes in a big tub of water, so rusty that one axe arm has already fallen off.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "takes the big gloves in, so that they fit everyone",
-     "Work"
+     "Nature",
+     "calls a warm salty rain, and they rust to pieces",
+     "Attack"
     ],
     [
      "Lore",
-     "knows that a machine's lightning cannot pass them, and gives them to everyone",
+     "knows how salt feeds rust, and pours a sackful into the tub",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Pump hall",
     "Tunnel in the dam"
    ],
-   "after": "The wooden rack is empty."
+   "after": "Only two heaps of red rust and two old helmets are left in the tub."
   },
   {
    "name": "Leaking gas pipe",
-   "concept": "A thick iron pipe coming out of the ground and bending back into it, green gas hissing out of a crack at its top.",
+   "concept": "A thick iron pipe coming out of the ground and bending back into it, green gas shooting out of a crack right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Angry giant beaver",
-   "concept": "A beaver as big as a bear, sitting on a gnawed wooden beam and baring orange teeth that have grown far too long.",
+   "concept": "A beaver as big as a bear on a gnawed beam, snapping its far too long orange teeth at everyone's legs.",
    "kind": "animal",
    "skills": [
     [
@@ -432,7 +432,7 @@
   },
   {
    "name": "Workers' turnstile",
-   "concept": "An iron turnstile between two posts, joined to a big brass time clock, which lets through only those with a stamped worker's card.",
+   "concept": "An iron turnstile closing the whole way between two posts, joined to a big brass time clock with a red lamp on top.",
    "kind": "thing",
    "skills": [
     [
@@ -454,7 +454,7 @@
     "Sluice gates",
     "Pump hall"
    ],
-   "after": "The green lamp on the clock is lit, and the arms of the turnstile are folded down."
+   "after": "The lamp on the clock is green, and the arms of the turnstile are folded down."
   }
  ]
 }

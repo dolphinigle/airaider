@@ -93,7 +93,7 @@ curios:
   after: He sits on top of the heap of stones, laughing and showing off his strong arms.
   classic: person under rubble
 - name: Looter with silver lump
-  concept: A wolfkin woman pulling with all her strength at one big lump of silver candlesticks that have melted together.
+  concept: A grinning wolfkin woman with a full sack of loot on her back, dragging away a big lump of silver candlesticks melted together.
   kind: person
   skills:
   - [Leadership, arrests her in the name of the city, Talk]
@@ -101,12 +101,12 @@ curios:
   holds: [captive]
   rooms: [Broken bank, Melted church]
   after: She sits beside the lump of silver and sulks, both her wrists chained to one of its candlesticks.
-- name: Fire flower bush
-  concept: A black bush growing out of a heap of ash, its flowers made of small orange flames.
+- name: Glass flower bush
+  concept: A black bush growing out of a heap of ash, covered with big flowers of coloured glass that glitter like jewels.
   kind: thing
   skills:
-  - [Nature, cuts the flowers so carefully that they go on burning, Work]
-  - [Alchemy, picks the flowers with tongs and seals them in jars, Work]
+  - [Nature, cuts the flowers so carefully that not one of them breaks, Work]
+  - [Alchemy, loosens the flowers with a few drops of acid and packs them in jars, Work]
   holds: [material]
   rooms: [Ash park, Sagging bridge]
   after: The black bush stands in the ash without a single flower.
@@ -147,14 +147,14 @@ curios:
   rooms: [Wilted lamp square, Sagging gate towers]
   after: The pump handle is straight, the red paint shines, and water drips from the end of the hose.
 - name: Kobold on a powder barrel
-  concept: A kobold sitting on a barrel of black powder and playing with a burning match.
+  concept: A kobold on a barrel of black powder, a basket of firecrackers on his knees, hurling them burning right across the way.
   kind: person
   skills:
   - [Negotiation, asks him to think about what he is sitting on, Talk]
-  - [Ranged, shoots the burning match out of his fingers, Attack]
+  - [Ranged, shoots the burning firecracker out of his fingers, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [City sewer, Street of flat houses]
-  after: He sits very still on the barrel with wide eyes, and the match lies dead on the ground.
+  after: He sits very still on the barrel with wide eyes, and the last firecracker lies dead on the ground.
 - name: Drake with a stuck foot
   concept: A brown drake as big as a horse, one foot stuck in a lump of melted stone, roaring for the other drakes.
   kind: animal

@@ -180,7 +180,7 @@
   },
   {
    "name": "Farmhand with pot helmet",
-   "concept": "A strong man in farm clothes with a cooking pot on his head, standing guard with a pitchfork like a knight.",
+   "concept": "A strong man in farm clothes with a cooking pot for a helmet, saluting the squad with a pitchfork and a hopeful grin.",
    "kind": "person",
    "skills": [
     [
@@ -230,8 +230,8 @@
    "after": "She sits beside her bundle and glares, the horse collar jammed down over her arms and her wrists roped together."
   },
   {
-   "name": "Fence with boar bristles",
-   "concept": "A broken piece of fence with a giant boar's bristles stuck in its boards, black and shining like iron needles.",
+   "name": "Fence with golden bristles",
+   "concept": "A broken piece of fence with long tufts of a giant boar's bristles caught in its boards, shining like pure gold.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "after": "The plates are empty, and the jug lies on its side."
   },
   {
-   "name": "Scarecrow without a face",
-   "concept": "A big scarecrow on a pole, with a straw hat, wide arms and a blank white sack for a head.",
-   "kind": "thing",
+   "name": "Chained giant sheepdog",
+   "concept": "A shaggy sheepdog as big as a pony on a chain, a torn-off wolf's tail in its mouth, wagging happily at the squad.",
+   "kind": "animal",
    "skills": [
     [
-     "Artistry",
-     "paints it a face that frightens every beast",
+     "Smithing",
+     "cuts through the chain with pincers, and it runs ahead to hunt",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews it a face of red cloth and long teeth",
+     "Survival",
+     "gives it a bone and unhooks the chain, and it joins the hunt",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Vegetable garden",
     "Cornfield"
    ],
-   "after": "It has a terrible face now, with red eyes and long teeth, that any beast would run from."
+   "after": "It stands there free beside its broken chain, its chest out and its teeth bared at the beasts ahead."
   },
   {
    "name": "Burning haystack",
-   "concept": "A round haystack higher than a person, with flames and thick smoke coming out of its side.",
+   "concept": "A blazing haystack, higher than a person, burning straw and sparks flying out of it right across the path.",
    "kind": "thing",
    "skills": [
     [
@@ -408,7 +408,7 @@
   },
   {
    "name": "Giant rooster",
-   "concept": "A red rooster taller than a person, its wings spread and the spurs on its feet as long as knives.",
+   "concept": "A red rooster taller than a person on the path, kicking at everyone who passes with spurs as long as knives.",
    "kind": "animal",
    "skills": [
     [

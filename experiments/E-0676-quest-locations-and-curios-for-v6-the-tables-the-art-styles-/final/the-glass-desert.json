@@ -229,7 +229,7 @@
   },
   {
    "name": "Silver mirror shards",
-   "concept": "A tall slab of silver glass as bright as a mirror, cracked into long shining shards, standing in the sand.",
+   "concept": "A tall slab of silver mirror glass in the sand, cracked into long pieces that sparkle like diamonds in all colours.",
    "kind": "thing",
    "skills": [
     [
@@ -330,18 +330,18 @@
    "after": "The glass bathtub is empty except for a few pink petals."
   },
   {
-   "name": "Glass goat",
-   "concept": "A life-size goat of thick brown glass, made by the glassblowers and hard enough to break a dragon's teeth.",
+   "name": "Drake in a bottle",
+   "concept": "An angry yellow drake squeezed into a giant glass bottle, its teeth bared behind the glass, a cork as big as a barrel beside it.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "sews it a coat of old goatskins as bait for the dragon",
+     "Athletics",
+     "rams the big cork into the neck of the bottle",
      "Work"
     ],
     [
      "Artistry",
-     "glues old goatskins on it and paints its face, until every dragon wants to bite it",
+     "rolls the cork up to a jolly tune and drives it into the neck of the bottle",
      "Work"
     ]
    ],
@@ -352,11 +352,11 @@
     "Glassblowers' camp",
     "Palm pond"
    ],
-   "after": "The goat wears a shaggy brown coat and looks quite real."
+   "after": "The big cork sits tight in the neck of the bottle, and the drake sulks behind the glass."
   },
   {
    "name": "Swelling glass bubble",
-   "concept": "A glowing bubble of hot glass, as big as a cow, on a long blowpipe between two iron forks, still growing and about to burst.",
+   "concept": "A huge glowing bubble of hot glass on a long blowpipe between two iron forks, bursting and spraying glass right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Frilled lizard",
-   "concept": "A sand-coloured lizard as big as a dog, its mouth wide open and a huge red frill spread around its neck.",
+   "concept": "A sand-coloured lizard as big as a dog, its huge red frill spread, snapping at the legs of everybody who passes.",
    "kind": "animal",
    "skills": [
     [

@@ -120,7 +120,7 @@ curios:
   rooms: [Ore ship landing, Hall of sun lenses]
   after: The crate is empty except for one grey, cold stone.
 - name: Golden sun armour
-  concept: A suit of golden armour on a wooden stand, shining like the sun, its empty glove raising a sword against anybody who comes near.
+  concept: A suit of golden armour on a wooden stand, shining like the sun, a golden sword in its empty glove.
   kind: thing
   skills:
   - [Melee, "beats it in an honest duel, and it lets itself be taken", Attack]
@@ -149,14 +149,14 @@ curios:
   after: The whetstone is plain dull grey, with deep grooves in its edge, and no more sparks run over it.
   classic: whetstone
 - name: Wild bellows
-  concept: A leather bellows as big as a cow, pumping by itself and blowing a storm of hot sparks out of its nozzle.
+  concept: A leather bellows as big as a cow, pumping by itself and blowing a storm of nails and iron splinters right across the path.
   kind: thing
   skills:
   - [Melee, "stabs a long slit into the leather, and the air rushes out", Attack]
   - [Crafting, takes out the air valve at the back, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Forge of flying tools, Frosty night side]
-  after: The bellows lie flat on the ground with all their air gone, and not one spark comes out.
+  after: The bellows lie flat on the ground with all their air gone, and not one nail flies any more.
 - name: Brass watchdog
   concept: A living dog made of brass, as big as a pony, its eyes glowing red and its mouth opening for a bark like a bell.
   kind: animal
@@ -167,7 +167,7 @@ curios:
   rooms: [Chain bridge ledge, Ore ship landing]
   after: The brass dog lies with its chin on its paws, its eyes a soft gold and a little smoke at its nose.
 - name: Kicking anvil
-  concept: An old black anvil that has grown four short iron legs with hooves, kicking at everybody after a thousand years of hammer blows.
+  concept: An old black anvil that has grown four short iron legs with hooves, kicking out at everyone who walks by.
   kind: thing
   skills:
   - [Smithing, "files all the old dents out of it, and it holds still", Work]
@@ -175,8 +175,8 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Giant bellows, Chain bridge ledge]
   after: It stands still with its hooves together, its top as shiny as a mirror.
-- name: Fence of sunbeams
-  concept: Two tall brass posts set with round lenses, with five white-hot beams of sunlight burning between them like the bars of a gate.
+- name: Wall of sunlight
+  concept: Two tall brass posts set with round lenses, a solid wall of white-hot sunlight burning between them right across the way.
   kind: thing
   skills:
   - [Lore, "finds the little levers that close the lenses, one after the other", Work]

@@ -101,7 +101,7 @@ curios:
   after: He sits tied to the foot of the mast, his wrists roped, wearing his own map as a paper hat.
   classic: tied to a mast
 - name: Giant catfish head
-  concept: The dried head of a giant catfish on a post, with silver whiskers as long as whips.
+  concept: The dried head of a giant catfish on a post, its whiskers as long as whips and of pure, glittering silver.
   kind: thing
   skills:
   - [Doctor, "draws them out by the root, like splinters", Work]
@@ -109,15 +109,15 @@ curios:
   holds: [material]
   rooms: [Raft of lift nets, Muddy raft landing]
   after: The dried head is still on its post, without a single whisker.
-- name: Stack of hide boats
-  concept: Five small round boats of hide and willow, stacked into each other like bowls.
+- name: Boat full of cloaks
+  concept: A small round boat of hide and willow, piled high with new fur cloaks, warm boots and rolled blankets.
   kind: thing
   skills:
-  - [Crafting, mends the frames and packs the boats up, Work]
-  - [Tailoring, sews up the leaks and ties the boats together, Work]
+  - [Crafting, ties everything into bundles that are easy to carry, Work]
+  - [Tailoring, mends the torn cloaks and folds everything up, Work]
   holds: [goods]
   rooms: [Raft of empty cages, "Raft builders' beach"]
-  after: Only one broken willow frame is left on the ground.
+  after: The small round boat is empty except for one odd sock.
 - name: Golden lady as an anchor
   concept: A golden statue of a river goddess, wrapped in thick muddy rope, because the orcs use her as an anchor.
   kind: thing
@@ -136,18 +136,18 @@ curios:
   holds: [heals the squad]
   rooms: [Raft of lift nets, "Raft builders' beach"]
   after: Eight bare arrows stand around the cold grey bowl.
-- name: Rack of fire pots
-  concept: A wooden rack with rows of clay pots full of oil, a rag in each neck, ready for the orcs' catapults.
+- name: Orc weapons by the fire
+  concept: "The orcs' big stack of bows, arrows and wooden shields, right beside a campfire whose flames are already licking at it."
   kind: thing
   skills:
-  - [Alchemy, swaps the oil for water with a little colour in it, Work]
-  - [Roguery, secretly pours the oil away and fills them up with river water, Work]
+  - [Alchemy, "pours a cup of lamp oil over the stack, and all of it burns", Work]
+  - [Roguery, "quietly pushes the campfire under the stack, and all of it burns", Work]
   holds: [next fight easier]
   rooms: [Catapult raft, Dark below the deck]
-  after: The pots stand in the rack without their rags, and only water drips from them.
+  after: Only a heap of black ashes is left, with a few burnt iron arrow heads in it.
   classic: enemy's supplies to spoil
 - name: Burning catapult
-  concept: A loaded catapult with a ball of fire in its spoon, its rope already burning through.
+  concept: A burning catapult behind the path, flinging one ball of fire after another right across the way.
   kind: thing
   skills:
   - [Magic, puts the fire out with a wave of cold water, Attack]
@@ -157,16 +157,16 @@ curios:
   after: The fire is out, and a wet black ball lies in the spoon of the catapult.
   classic: catapult
 - name: Orc at the winch
-  concept: An orc woman turning a big wooden winch, pulling another raft full of raiders closer on a thick rope.
+  concept: An orc woman turning a big wooden winch, hauling in a raft full of raiders on a thick rope, who already wave their axes.
   kind: person
   skills:
   - [Leadership, shouts like a captain that her shift is over, Talk]
   - [Intimidation, roars at her to let go of the crank and sit down, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Catapult raft, "Raft builders' beach", Chained rafts]
-  after: She sits against the winch and wipes her face, and the rope hangs down loose.
+  after: She sits against the winch and wipes her face, the rope hangs down loose, and the raft with the raiders is gone.
 - name: Seasick war boar
-  concept: A big black war boar with a green snout, swaying on its legs and kicking out in all directions.
+  concept: A big black war boar with a green snout, reeling about on the path and kicking out at everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, holds its head still and strokes it until it lies down, Work]
@@ -174,13 +174,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Tent raft, Dark below the deck]
   after: It lies there quietly with its chin on the ground and its eyes closed.
-- name: Raft with a hole
-  concept: A log raft on two rollers, the only way across, with a hole in its middle as big as a door.
+- name: Tipped-up raft
+  concept: A broken raft of thick logs, tipped up on its side right across the whole way like a high wall.
   kind: thing
   skills:
-  - [Crafting, cuts new logs to size and fits them into the hole, Work]
-  - [Survival, fells three thin trees and binds them in with bark rope, Work]
+  - [Crafting, cuts new logs for the broken ones and lets the raft down flat, Work]
+  - [Survival, binds the loose logs with bark rope and lets the raft down flat, Work]
   holds: ["danger: the quest ends"]
   rooms: [Roofless river village, Muddy raft landing, "Raft builders' beach"]
-  after: The hole is closed with three fresh pale logs, and a long pole lies on the raft.
+  after: The mended raft lies flat on the ground, and the way leads right over it.
   classic: raft to mend

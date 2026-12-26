@@ -203,8 +203,8 @@
    "after": "She sits on the wall with a big smile, her helmet under her arm and a travel bag on her back."
   },
   {
-   "name": "Fishing warlock",
-   "concept": "A woman in a dark robe with black veins on her arms, sitting on a crate and fishing for lost treasure with a long rod.",
+   "name": "Warlock fishing for ghosts",
+   "concept": "A grinning woman in a dark robe, black veins on her arms, fishing in the deep, three crying ghosts caught in her net.",
    "kind": "person",
    "skills": [
     [
@@ -225,7 +225,7 @@
     "Edge of the Abyss",
     "Broken bridge"
    ],
-   "after": "She sits on the crate and sulks, wound up tightly in her own fishing line, her wrists tied to the rod."
+   "after": "She sits and sulks beside the empty net, wound up tightly in her own fishing line, her wrists tied to the rod."
   },
   {
    "name": "Giant demon horn",
@@ -329,18 +329,18 @@
    "after": "The pillows are flat, and the blankets lie rumpled all over the bed."
   },
   {
-   "name": "Talking skull",
-   "concept": "A horned skull on a stone post with blue flames in its eyes, chattering without a pause.",
+   "name": "Skull telling jokes",
+   "concept": "A huge winged demon guard helpless with laughter, holding his belly and his spear dropped, beside a chattering horned skull on a stone post.",
    "kind": "person",
    "skills": [
     [
      "Lore",
-     "asks it the right questions about the demons' weak spots",
+     "tells the skull the oldest joke in the world, and it passes it on",
      "Talk"
     ],
     [
      "Spirit",
-     "promises it peace, and it tells all it knows about the demons",
+     "asks the ghost in the skull for its very best joke",
      "Talk"
     ]
    ],
@@ -351,12 +351,12 @@
     "Giant chain",
     "Winged demons' cliff"
    ],
-   "after": "The skull is silent, its jaw shut and the blue flames gone.",
+   "after": "The demon lies flat on his back, knocked out by laughing, his spear broken under him, and the skull grins proudly on its post.",
    "classic": "talking skull"
   },
   {
    "name": "Howling church organ",
-   "concept": "A broken church organ, twice as high as a person, blowing hot red steam out of all its pipes.",
+   "concept": "A broken church organ, twice as high as a person, its bent pipes blasting red-hot steam right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -380,8 +380,8 @@
    "after": "Every pipe is stuffed shut, and not a breath of steam comes out."
   },
   {
-   "name": "Whispering demon lady",
-   "concept": "A beautiful demon woman with horns, bat wings and a red gown on a black sofa, whispering into a big shell to call her lord.",
+   "name": "Demon lady with a horn",
+   "concept": "A beautiful demon woman with horns, bat wings and a red gown on a black sofa, blowing the alarm on a giant shell.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Black nightmare horse",
-   "concept": "A huge black horse with a burning mane and glowing red eyes, rearing up on its hind legs.",
+   "concept": "A huge black horse with a burning mane and glowing red eyes, standing on the path and striking out with its burning front hooves.",
    "kind": "animal",
    "skills": [
     [

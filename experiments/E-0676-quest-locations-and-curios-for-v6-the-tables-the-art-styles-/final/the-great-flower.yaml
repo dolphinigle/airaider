@@ -111,14 +111,14 @@ curios:
   after: Only the heap of pollen is left, with a small hole in its top.
   classic: rare herb
 - name: Flower perfumes
-  concept: A dressing table with a round mirror of dew, crowded with perfume bottles shaped like flowers.
+  concept: An open travelling trunk packed full of glittering perfume bottles shaped like flowers.
   kind: thing
   skills:
   - [Alchemy, seals every bottle with wax and packs them up, Work]
   - [Lore, knows the famous scents by their bottles and packs them up, Work]
   holds: [goods]
   rooms: ["Flower ladies' dressing room", Between two petals]
-  after: The table is bare except for one empty bottle lying on its side.
+  after: The trunk is empty except for one bottle without a stopper.
   classic: perfumes
 - name: Crown in a dewdrop
   concept: A drop of dew as high as a person, round and clear, with a small silver crown floating in its middle.
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Field of giant flowers, Nectar pool]
   after: The buttercup is empty and shines clean inside.
-- name: Harp of golden threads
-  concept: A tall green stem bent like a harp, with golden threads for strings and open white flowers on its frame.
+- name: Flowers lulled to sleep
+  concept: A harp of golden threads playing by itself, and in front of it two flower warriors with thorny clubs, already nodding off.
   kind: thing
   skills:
-  - [Artistry, plays a slow evening tune that makes the flowers ahead tired, Work]
-  - [Spirit, "plays an evening hymn, and the flowers ahead close for the night", Work]
+  - [Artistry, "plays along, slower and slower, until they sleep", Work]
+  - [Spirit, "plays an evening hymn, and they close for the night", Work]
   holds: [next fight easier]
   rooms: [Golden stalk hall, "Flower ladies' dressing room"]
-  after: The strings are still, and all the white flowers on the frame have closed.
+  after: The harp is still, and the two flower warriors lie fast asleep with closed petals, their clubs broken.
 - name: Sneezing giant flower
-  concept: A giant red flower with a face and a dripping nose, taking a deep breath to sneeze burning pollen over everyone.
+  concept: A giant red flower with a face and a dripping nose, sneezing clouds of burning pollen right across the path.
   kind: person
   skills:
   - [Doctor, gives it nose drops and a bed sheet for a handkerchief, Work]
@@ -158,16 +158,16 @@ curios:
   after: It smiles with a dry nose, a huge white handkerchief tucked between its leaves.
   classic: giant flower
 - name: Quarrelling flower sisters
-  concept: Two beautiful women growing out of one yellow flower, pulling at the same hair ribbon and shouting loudly at each other.
+  concept: Two beautiful women growing out of one yellow flower, screaming over a hair ribbon so loudly that a flower guard beside them wakes up.
   kind: person
   skills:
   - [Negotiation, talks them into wearing it in turns, Talk]
   - [Leadership, decides like a judge who may wear it today, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Flower ladies' dressing room", Dewdrop terrace]
-  after: They sit arm in arm and smile, one of them with the ribbon in her hair.
+  after: They sit arm in arm and smile, one of them with the ribbon in her hair, and the flower guard sleeps on.
 - name: Bristly caterpillar
-  concept: A fat striped caterpillar as long as a cart, rearing up with all its long poisonous bristles raised.
+  concept: A fat striped caterpillar as long as a cart on the path, whipping its long poisonous bristles into everyone who passes.
   kind: animal
   skills:
   - [Intimidation, roars at it until it rolls itself up, Angry]

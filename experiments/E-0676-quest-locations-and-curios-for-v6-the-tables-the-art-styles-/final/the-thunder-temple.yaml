@@ -90,15 +90,15 @@ curios:
   holds: [recruit]
   rooms: [Lightning-struck wood, Hill of iron rods]
   after: She sits there with a wild grin and one fist up, her hair still standing on end.
-- name: Thunder priestess at rest
-  concept: A priestess with lightning painted on her face, sitting on a stool beside her wooden yoke and two full buckets of rainwater.
+- name: Priestess with a knife
+  concept: A grim priestess with lightning painted on her face, sharpening a crooked sacrifice knife beside her wooden yoke and two buckets.
   kind: person
   skills:
   - [Roguery, creeps up and lays the yoke over her shoulders before she can turn round, Walk]
   - [Magic, "speaks to her in a voice of thunder, and she obeys and puts the yoke on herself", Attack]
   holds: [captive]
   rooms: [Rain court, Temple front]
-  after: She sits there furious, the yoke across her shoulders and both her wrists tied to it, the buckets tipped over.
+  after: She sits there furious, the yoke across her shoulders and both her wrists tied to it, the buckets tipped over and the knife gone.
   classic: wooden yoke
 - name: Crate of bottled lightning
   concept: A wooden crate full of straw and a dozen small green bottles, a tiny bolt of lightning flickering in every one.
@@ -120,7 +120,7 @@ curios:
   rooms: [Storm bottle store, Thunder chariot shed]
   after: The coat stand is bare, with a small puddle under it.
 - name: Hammer nobody can lift
-  concept: A silver war hammer on a block of stone, its handle worn smooth by thousands of hands that could not lift it.
+  concept: A silver war hammer with a golden handle and big blue jewels, lying on a block of stone that has cracked under its weight.
   kind: thing
   skills:
   - [Spirit, "kneels down with a pure heart, and it is suddenly light", Work]
@@ -139,17 +139,17 @@ curios:
   rooms: [Lightning-struck wood, Grove of little hammers]
   after: The blankets lie in a heap on the bench, and the jug is upside down.
 - name: Great bronze war horn
-  concept: A curved bronze war horn, taller than a person, standing in a stone foot, its mouth shaped like a dragon's head.
+  concept: A bronze war horn as big as a cannon, on two wheels, pointing at the temple guards, a ball of lightning crackling in its mouth.
   kind: thing
   skills:
-  - [Artistry, plays an old battle song on it that gives everyone courage, Work]
-  - [Athletics, "has enough breath to blow it, and everyone feels its strength", Work]
+  - [Artistry, "blows one deep note, and the lightning flies among the guards", Work]
+  - [Athletics, "has enough breath to blow it, and the lightning flies among the guards", Work]
   holds: [next fight easier]
   rooms: [Dragon post gate, Hall of thunder balls]
-  after: The dragon's mouth of the horn glows gold, and its eyes are lit.
+  after: The mouth of the horn is black and empty, with a little smoke curling out of it.
   classic: war horn
 - name: Goat with sparking horns
-  concept: A bronze goat as big as a horse, lightning jumping between its long horns and out to all sides.
+  concept: A bronze goat as big as a horse, one bolt of lightning after the other shooting from its long horns at everybody on the path.
   kind: thing
   skills:
   - [Smithing, hooks a copper wire to its horns with long tongs, Work]
@@ -158,7 +158,7 @@ curios:
   rooms: [Grove of little hammers, Thunder chariot shed]
   after: A copper wire leads from its horns down into the ground, and there is not one spark left.
 - name: Storm-calling priest
-  concept: An old priest with a wild grey beard, both arms stretched up to the sky, sparks on all his fingertips.
+  concept: An old priest with raised arms, a giant of black storm cloud rising behind him and just opening its glowing eyes.
   kind: person
   skills:
   - [Nature, "calms the wind and the clouds, so that nothing answers him", Attack]
@@ -167,7 +167,7 @@ curios:
   rooms: [Dragon post gate, Hill of iron rods]
   after: He looks upwards with a puzzled face and shrugs with empty hands.
 - name: Shield-biting warrior
-  concept: A wild warrior in a wolf skin with rolling eyes, biting the edge of his own shield and growling.
+  concept: A wild warrior in a wolf skin on the path, biting the edge of his shield and swinging his fist at everybody who passes.
   kind: person
   skills:
   - [Cooking, "gives him a ham, which is much nicer to bite", Work]

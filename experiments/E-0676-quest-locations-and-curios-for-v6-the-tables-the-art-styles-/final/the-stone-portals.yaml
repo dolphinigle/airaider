@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Half a golden lion
-  concept: The front half of a golden lion on a stone base, cut off as smooth as cheese, because its gate closed too soon.
+  concept: The front half of a lion of solid, shining gold on a stone base, its back half cut off as smooth as cheese.
   kind: thing
   skills:
   - [Mining, breaks the gold up into lumps with a pickaxe, Work]
@@ -84,7 +84,7 @@ curios:
   rooms: [Jungle gate, Beach gate, Cave of lost things]
   after: It stands there and looks down into its empty pouch in surprise.
 - name: Warrior from the stone age
-  concept: A strong woman in furs and a breastplate of mammoth bones, a stone axe in her belt, poking a burning lantern with one finger.
+  concept: A strong woman in furs and mammoth bones, a stone axe in her belt, holding a lantern upside down and beckoning to the squad.
   kind: person
   skills:
   - [Survival, "talks to her in hunters' signs and invites her to the hunt", Talk]
@@ -94,7 +94,7 @@ curios:
   after: She stands there with a broad grin, holding the lantern up high like a treasure.
   classic: knight from another age
 - name: Fairy playing hide-and-seek
-  concept: A fairy lord with blue butterfly wings, his face in his arms against a standing stone, counting loudly to a hundred.
+  concept: A fairy lord with a dozen stolen purses on his belt, playing hide-and-seek, his face in his arms against a standing stone.
   kind: person
   skills:
   - [Roguery, creeps up and ties him to the stone before he gets to a hundred, Walk]
@@ -103,11 +103,11 @@ curios:
   rooms: [Field of broken gates, Path of little gates]
   after: He sits at the foot of the stone, tied to it with a rope around his chest and wrists, and rolls his eyes.
 - name: Portal stone
-  concept: The last piece of a broken gate, a black stone as high as a person, with blue signs glowing on it.
+  concept: The last piece of a broken gate, a black stone as high as a person, set with big signs of glittering blue crystal.
   kind: thing
   skills:
-  - [Smithing, breaks the glowing signs off with a hammer and chisel, Work]
-  - [Magic, lifts the glowing signs off the stone with a spell, Attack]
+  - [Smithing, breaks the crystal signs off with a hammer and chisel, Work]
+  - [Magic, lifts the crystal signs off the stone with a spell, Attack]
   holds: [material]
   rooms: ["Gate carvers' cave", Field of broken gates]
   after: Only a dull grey stone with a rough front is left, without any signs.
@@ -122,7 +122,7 @@ curios:
   rooms: [Jungle gate, Beach gate]
   after: The basket is empty except for one green pineapple top.
 - name: Cloak of invisibility
-  concept: A wooden coat stand whose whole middle cannot be seen, with only the edge of a shimmering hood showing at its top.
+  concept: A glittering silver cloak on a wooden coat stand, half of the stand already invisible under it, so that its top floats in the air.
   kind: thing
   skills:
   - [Tailoring, feels for the hem and folds the cloak up inside out, Work]
@@ -132,7 +132,7 @@ curios:
   after: The whole coat stand can be seen again, and it is bare.
   classic: cloak of invisibility
 - name: Healer from far away
-  concept: A dragonkin man in a long silk robe, kneeling at a low tray of little jars and looking around for the way home.
+  concept: A dragonkin healer in a long silk robe, kneeling at a low tray of little jars and white bandages, beckoning everybody to sit down.
   kind: person
   skills:
   - [Doctor, "shows him the squad's wounds, and the two healers treat them together", Work]
@@ -141,7 +141,7 @@ curios:
   rooms: [Chamber of seven portals, "Gatekeepers' hut"]
   after: He kneels there with a friendly smile and his palms together, the little jars on his tray empty.
 - name: Gate behind the guards
-  concept: A small stone gate with a view into a fairy camp, where the guards sit at dinner with their backs turned.
+  concept: A small stone gate that opens right behind the fairy guards' camp, where they sit at dinner, unarmed, with their backs turned.
   kind: thing
   skills:
   - [Ranged, "shoots at the guards from behind, and they run for their lives", Attack]
@@ -150,7 +150,7 @@ curios:
   rooms: [Cave of lost things, "Gate carvers' cave"]
   after: The gate shows the same camp without anybody in it, only overturned stools and lost helmets.
 - name: Gate full of arrows
-  concept: A small stone gate with a battle raging inside it, and arrows flying out in all directions.
+  concept: A small stone gate with a battle raging inside it, a thick hail of arrows flying out of it right across the way.
   kind: thing
   skills:
   - [Mining, fills the gate with rocks right up to the top, Work]
@@ -168,7 +168,7 @@ curios:
   rooms: [Waterfall gate, Chamber of seven portals]
   after: The gate beside her is dark and empty, and she stands there pouting with folded arms.
 - name: Bad-tempered rhinoceros
-  concept: A grey rhinoceros that has come out of one of the gates by mistake, its head lowered and its long horn pointing forward.
+  concept: A furious grey rhinoceros, fresh out of one of the gates, standing on the path and thrusting its long horn at whoever walks by.
   kind: animal
   skills:
   - [Athletics, "jumps out of its way again and again, until it is too tired to charge", Work]

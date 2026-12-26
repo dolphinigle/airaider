@@ -128,26 +128,26 @@ curios:
   holds: [valuable item]
   rooms: [Wheelbarrow beds, Broken castle larder]
   after: Only a ring of old wax is left on top of the barrel.
-- name: Fresh air bellows
-  concept: Giant leather bellows in a wooden frame, as long as a cart, blowing fresh air out of a wide pipe.
+- name: Bed in an earth cart
+  concept: A digger's cart made into a soft bed, with thick pillows, a red quilt and a steaming mug of cocoa on a box beside it.
   kind: thing
   skills:
-  - [Athletics, pumps until everyone has had enough good fresh air, "Work, then all Rest"]
-  - [Doctor, lets everyone breathe deeply at the pipe and cleans their wounds, "Work, then all Rest"]
+  - [Athletics, rocks the cart gently until everyone has slept well, "Work, then all Rest"]
+  - [Doctor, lays everyone down in turn and cleans their wounds, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Bucket chain shaft, Timbered tunnel]
-  after: The bellows lie flat in their frame, and no air comes out of the pipe.
-- name: Barrel of stinking feathers
-  concept: A barrel with holes in its sides, stuffed with chicken feathers and yellow sulphur, and a small pair of bellows leaning on it.
-  kind: thing
+  after: The pillows are pressed flat, the quilt hangs out of the cart, and the mug is empty.
+- name: Giant mole in harness
+  concept: A giant mole in an army harness, chained to a post, tearing a soldier's blue coat to pieces with furious claws.
+  kind: animal
   skills:
-  - [Alchemy, lights it and blows the terrible smoke towards the soldiers, Work]
-  - [Survival, lights it where the draught carries the smoke to the soldiers, Work]
+  - [Alchemy, "eats through the chain with acid, and it will join the next battle", Work]
+  - [Survival, "digs out the post, and it will join the next battle", Work]
   holds: [next fight easier]
   rooms: [Tunnel through the graves, Caved-in tunnel, Tunnel mouth]
-  after: The barrel is burnt black and empty, with one last thin thread of smoke.
+  after: The mole sits there free, the harness and the chain on the ground, a soldier's hat on its head.
 - name: Burning fuse on reel
-  concept: A big wooden reel of fuse beside a small powder keg, its end already burning and only a hand's width long.
+  concept: A powder keg and a big reel of burning fuse, which whips around by itself and throws showers of fire right across the path.
   kind: thing
   skills:
   - [Tailoring, snips the burning end off with scissors, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Listening room, Tunnel through the graves]
   after: She kneels there and shakes the drum beside her ear, and hears nothing at all.
 - name: Wild digging machine
-  concept: An iron digging machine on four wheels, as high as a person, with six sharp shovels whirling around at its front.
+  concept: An iron digging machine as high as a person, rolling to and fro on the path with six sharp shovels whirling at its front.
   kind: thing
   skills:
   - [Crafting, pushes an iron bolt between its cogs, Work]

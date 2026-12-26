@@ -83,7 +83,7 @@ curios:
   rooms: [Street of fire cracks, Broken treasury]
   after: The stone thief still runs, but there is nothing under his arm.
 - name: Scholar at a tablet
-  concept: A catfolk man with round glasses and rolled-up sleeves, sitting before a stone tablet with old signs and scratching his head.
+  concept: A catfolk man with round glasses before a stone tablet with old signs, scratching his head and waving the squad over to help him.
   kind: person
   skills:
   - [Lore, reads the last line for him, Work]
@@ -92,7 +92,7 @@ curios:
   rooms: [Stone tablet library, Split city gate]
   after: He sits beside the tablet and beams, holding his full notebook high in the air.
 - name: Looter with a sack
-  concept: An elf woman in dusty leathers, kneeling at an old wooden signpost and stuffing golden door handles into a fat sack.
+  concept: A masked elf woman kneeling at an old signpost, looking guiltily over her shoulder while she stuffs stolen golden door handles into a fat sack.
   kind: person
   skills:
   - [Ranged, "shoots a door handle out of her hand, and she gives up", Attack]
@@ -102,7 +102,7 @@ curios:
   after: She stands tied to the signpost with a rope wound around her many times, with a sour face, the sack lying at her feet.
   classic: looter; tied to a post
 - name: Lamp of black fire
-  concept: A tall crooked street lamp with a flame in it that is as black as ink.
+  concept: A tall crooked street lamp, its black flame hard as crystal and sparkling like a thousand diamonds.
   kind: thing
   skills:
   - [Alchemy, catches the black flame in a jar, Work]
@@ -110,15 +110,15 @@ curios:
   holds: [material]
   rooms: [Burning canal, Three crooked towers]
   after: The street lamp is empty, and its glass is clear.
-- name: Perfume stall
-  concept: A small scorched market stall with rows of coloured glass perfume bottles on it, not one of them broken.
+- name: Stall of painted plates
+  concept: A small scorched market stall, stacked high with painted plates and golden teacups, not one of them broken.
   kind: thing
   skills:
-  - [Tailoring, wraps every bottle in soft cloth, Work]
-  - [Artistry, picks out the finest painted bottles and packs them up, Work]
+  - [Tailoring, wraps every plate and cup in soft cloth, Work]
+  - [Artistry, picks out the finest painted pieces and packs them up, Work]
   holds: [goods]
   rooms: [Burnt market hall, Split city gate]
-  after: The stall is empty except for a few plain corks.
+  after: The stall is empty except for one chipped saucer.
 - name: Cursed throne
   concept: A black throne with stone hands on its arms, wide open to grab, and a golden crown lying on its red seat.
   kind: thing
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Stone tablet library, Street of fire cracks]
   after: All the little drawers hang open and empty.
-- name: Ice seller's cart
-  concept: An ice seller's cart in the middle of the heat, big blocks of ice dripping under thick straw.
-  kind: thing
+- name: Demon stuck to the ice
+  concept: A big horned demon guard beside an ice seller's cart, his long tongue frozen fast to a block of ice, waving his arms helplessly.
+  kind: person
   skills:
-  - [Survival, "wraps a piece in cloth for everyone, against the heat of the demons", Work]
-  - [Spirit, blesses the ice and gives everyone a holy piece to throw at demons, Work]
+  - [Survival, "pours cold water over his tongue, which freezes thicker still, and ties his hands to the cart", Work]
+  - [Spirit, "blesses the ice, and his strength leaves him while his hands are tied to the cart", Work]
   holds: [next fight easier]
   rooms: [Sunken houses, Split city gate]
-  after: The cart is empty except for some wet straw.
+  after: His tongue still sticks to the ice, his hands are tied to the cart, and his axe lies broken on the ground.
 - name: Fire-spitting fountain
-  concept: A round stone fountain with three demon heads that spit fire instead of water.
+  concept: A round stone fountain with three demon heads, each spitting a long jet of fire right across the way.
   kind: thing
   skills:
   - [Nature, calls the old spring back up from the ground, Work]
@@ -166,7 +166,7 @@ curios:
   rooms: [Three crooked towers, Black thorn garden, Burning canal]
   after: He eats with his eyes closed and a napkin under his chin, and the bell stands far away from him.
 - name: Stone guard
-  concept: A stone guard twice as high as a person, his heavy axe lifted over everybody who passes.
+  concept: A stone guard twice as high as a person, chopping his heavy axe down across the path at everybody who passes.
   kind: person
   skills:
   - [Lore, says the old greeting of the city guards, Talk]

@@ -331,18 +331,18 @@
    "after": "Only the empty pot and one tiny splint are left on the table."
   },
   {
-   "name": "Hawks' feeding tub",
-   "concept": "A big wooden tub full of chopped red meat for the hawks' dinner, with a wooden shovel stuck in it.",
-   "kind": "thing",
+   "name": "Eagle in a cage",
+   "concept": "A proud golden eagle as big as a horse, locked in a cage, bowing to the squad, a torn straw wolfkin warrior under its claws.",
+   "kind": "animal",
    "skills": [
     [
-     "Alchemy",
-     "sprinkles it with a white sleeping powder for the hawks",
+     "Nature",
+     "whispers to it like the wind over the peaks, and opens the cage",
      "Work"
     ],
     [
-     "Nature",
-     "sprinkles it with white poppy seeds, so that the hawks doze off",
+     "Alchemy",
+     "melts the lock with a few drops of acid",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Wall of hawk nests",
     "Crane ledge"
    ],
-   "after": "The meat in the tub is sprinkled all over with white."
+   "after": "The cage stands open, and the eagle sits free on its roof, eager to fight, with the torn straw warrior in its claws."
   },
   {
    "name": "Three wild hawks",
-   "concept": "Three big hawks side by side on a long wooden perch, screaming, their wings spread and their claws out.",
+   "concept": "Three big screaming hawks side by side on a low perch, beating a storm of sharp stones right across the way with their wings.",
    "kind": "animal",
    "skills": [
     [
@@ -382,7 +382,7 @@
   },
   {
    "name": "Man with a whistle",
-   "concept": "A wolfkin man with a hawk glove, sitting on a barrel and watching the sky, a bone whistle in his hand to call the hawks.",
+   "concept": "A wolfkin hawk-master on a barrel, his cheeks full of air, a big bone whistle at his lips to call all his hawks.",
    "kind": "person",
    "skills": [
     [
@@ -392,7 +392,7 @@
     ],
     [
      "Roguery",
-     "sneaks up and swaps the whistle for a carrot while he watches the sky",
+     "sneaks up and swaps the whistle for a carrot while he takes a deep breath",
      "Walk"
     ]
    ],
@@ -407,7 +407,7 @@
   },
   {
    "name": "Waking hawk bones",
-   "concept": "The standing skeleton of a giant hawk, higher than a person, snapping its beak, with cold blue light in its eyes.",
+   "concept": "The standing skeleton of a giant hawk, cold blue light in its eyes, striking down with its huge beak at everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
@@ -431,18 +431,18 @@
    "after": "The skeleton stands still with its head hanging, and its eyes are dark."
   },
   {
-   "name": "Ladder without rungs",
-   "concept": "A tall ladder between two thick posts, the only way up, with nearly all of its rungs broken out.",
+   "name": "Giant nest",
+   "concept": "A giant hawk's nest of whole branches, higher than a person, wedged between two rocks and filling the whole way.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "cuts new rungs and fits them in",
+     "finds the branch that holds all the others and pulls it out",
      "Work"
     ],
     [
      "Smithing",
-     "forges long nails and nails new rungs on",
+     "cuts through the thickest branches with a big pair of iron shears",
      "Work"
     ]
    ],
@@ -454,7 +454,7 @@
     "Cliff path of perches",
     "Crane ledge"
    ],
-   "after": "The ladder has all its rungs again, from the bottom to the top."
+   "after": "The nest is pulled apart into two heaps of branches, one at each rock, and the way between them is free."
   }
  ]
 }

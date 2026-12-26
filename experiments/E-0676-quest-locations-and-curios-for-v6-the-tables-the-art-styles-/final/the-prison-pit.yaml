@@ -67,7 +67,7 @@ rooms:
   classic: frozen hell
 curios:
 - name: Three-headed dog
-  concept: A huge black dog with three growling heads in spiked collars, pulling at the chain that holds it to an iron block.
+  concept: A huge black dog with three heads in spiked collars, chained to an iron block, lunging and snapping right across the way.
   kind: animal
   skills:
   - [Artistry, hums a lullaby for three voices until the last head nods off, Work]
@@ -150,17 +150,17 @@ curios:
   holds: [heals the squad]
   rooms: [Howling gallery, Mud cells, Tunnel of spoons]
   after: Only brown paper, string and crumbs are left on the crate.
-- name: Rack of devils' forks
-  concept: An iron rack with six long three-pointed forks, ready for the pit devils' next fight.
-  kind: thing
+- name: Griffin in a cage
+  concept: A proud white griffin in an iron cage, two bitten devils' helmets under its claws, looking at the lock and then at the squad.
+  kind: animal
   skills:
-  - [Smithing, "hammers all the points over, so that nobody can stab with them", Work]
-  - [Athletics, bends all the points over with bare hands, Work]
+  - [Smithing, "knocks the lock off, for it hates the devils even more than the squad does", Work]
+  - [Athletics, "bends the bars apart, and it steps out to join the fight", Work]
   holds: [next fight easier]
   rooms: [Red-hot cells, Chain bridge, Rim of the pit]
-  after: The six forks still stand in the rack, with all their points bent over like wilted flowers.
+  after: The griffin stands in front of the open cage with its wings spread and a devil's helmet in its beak, eager for the fight.
 - name: Cage of angry imps
-  concept: A big iron birdcage with five little red imps in it, throwing burning coals out through the bars.
+  concept: A big iron birdcage with five little red imps in it, hurling burning coals out through the bars right across the way.
   kind: person
   skills:
   - [Intimidation, roars at them to put out their coals and sit down, Angry]
@@ -169,20 +169,20 @@ curios:
   rooms: [Red-hot cells, Howling gallery]
   after: The imps sit side by side on their perch and sulk, and the coals in the cage are black and cold.
 - name: Crying pit devil
-  concept: An ugly red pit devil as big as an ox, sitting on a stone and howling, for an ear has come off his cloth rabbit.
+  concept: An ugly red pit devil as big as an ox, howling over his torn cloth rabbit and ringing a big alarm bell for help.
   kind: person
   skills:
   - [Tailoring, sews the ear back on with tiny stitches, Work]
   - [Doctor, operates on the rabbit as seriously as on a king, Work]
   holds: ["danger: next fight harder"]
   rooms: ["Pit devils' canteen", Chain bridge, Broken-open cells]
-  after: He hugs his cloth rabbit with two ears and smiles blissfully, without a sound.
+  after: He hugs his mended cloth rabbit and smiles blissfully, and the big bell hangs still.
 - name: Imp with a calendar
-  concept: A little imp beside a closed red barrier, pointing at a big calendar on a stand, for visiting day is still far away.
+  concept: A closed gate of thick red bars right across the way, a little imp in front of it pointing at a big calendar.
   kind: person
   skills:
   - [Roguery, "turns the pages to visiting day behind the imp's back", Work]
   - [Lore, counts all the leap years and proves that visiting day is today, Talk]
   holds: ["danger: the quest ends"]
   rooms: [Rim of the pit, Wall of cell doors, Chain bridge]
-  after: The barrier points straight up, and the imp waves the squad through with its cap.
+  after: The red gate stands wide open, and the imp waves the squad through with its cap.

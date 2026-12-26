@@ -103,7 +103,7 @@ curios:
   after: She sits in the locked cage with a sour face, her shackled hands sticking out between the bars.
   classic: cage
 - name: Half-filed beast horn
-  concept: A giant beast's black horn, as long as a person, clamped upright in an iron frame, a big file still stuck in its blunted tip.
+  concept: "A giant beast's horn, as long as a person, glittering like black crystal, clamped upright in an iron frame with a big file."
   kind: thing
   skills:
   - [Mining, knocks the clamps open with a pickaxe, Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Beast washing cave, Row of beast gates]
   after: It lies there smiling with its long blue tongue rolled in, pleased with itself.
-- name: Tub of beast grease
-  concept: An open wooden tub full of stinking brown grease, with a big brush sticking in it.
-  kind: thing
+- name: Beast afraid of mice
+  concept: "The orcs' giant war beast in spiked armour, trembling with fear on a tiny stool because of one small white mouse."
+  kind: animal
   skills:
-  - [Survival, "rubs everyone with it, so that the war beasts take them for friends", Work]
-  - [Nature, "knows whose smell the beasts fear, mixes it in and rubs everyone", Work]
+  - [Survival, "strews crumbs around the stool, and many more mice come", Work]
+  - [Nature, calls all the mice of the cave with a soft squeak, Work]
   holds: [next fight easier]
   rooms: [Beast armour cave, Dung cave]
-  after: The tub is scraped empty, and the brush lies beside it.
+  after: The beast lies flat on its belly with both paws over its eyes, and white mice sit all over its armour.
 - name: Cage of razor bats
-  concept: A standing iron cage crammed with big grey bats with wings like razors, its door shaking on a thin string.
+  concept: An iron cage with its door torn open, big grey bats with wings like razors streaming out of it right across the way.
   kind: thing
   skills:
   - [Magic, "makes it as bright as noon until they fall asleep, and chains the door", Attack]
@@ -158,16 +158,16 @@ curios:
   rooms: [Dung cave, Pit ledge]
   after: The bats hang asleep in rows in the cage, and its door is closed with a thick chain.
 - name: Keeper at the gate lever
-  concept: A scarred orc man with both hands on a tall iron lever that opens all the beasts' gates at once.
+  concept: "A scarred orc man hauling down a tall iron lever, a monster's huge claws already pushing up the gate beside him."
   kind: person
   skills:
   - [Negotiation, asks him who will have to catch all the beasts again afterwards, Talk]
   - [Intimidation, roars at him to take his hands off, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Row of beast gates, Beast armour cave]
-  after: He sits against the foot of the lever with his arms folded, shaking his head.
+  after: He sits against the foot of the lever with his arms folded, shaking his head, and the gate beside him is shut.
 - name: Chained cave beast
-  concept: A scaly green beast as big as a bull with an iron collar, pulling at its chain and snapping at everyone.
+  concept: A scaly green beast as big as a bull, leaping out on its long chain and snapping at everyone who passes.
   kind: animal
   skills:
   - [Animal Handling, talks to it calmly and rolls it a huge bone, Work]

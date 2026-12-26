@@ -202,7 +202,7 @@
   },
   {
    "name": "Messenger with sore feet",
-   "concept": "A wolfkin woman with a red message stick in her belt, leaning on a thick wooden post, her boots off, rubbing one foot.",
+   "concept": "A wolfkin army messenger, a war flag on her back and a red message stick in her belt, resting barefoot against a thick wooden post.",
    "kind": "person",
    "skills": [
     [
@@ -327,18 +327,18 @@
    "after": "The water in the skull is grey and cold, and the wet towels hang over the tusk."
   },
   {
-   "name": "Rack of bone armour",
-   "concept": "A wooden rack with six breastplates made of flat mammoth bones, laced together with red leather.",
+   "name": "Idol over the axes",
+   "concept": "A wolf's head idol of black stone, red light streaming from its eyes onto a ring of war axes, which glow like fire.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "laces a breastplate on everyone so that it fits",
+     "sews a thick blindfold and ties it over its eyes",
      "Work"
     ],
     [
      "Spirit",
-     "blesses the old bones, so that they guard whoever wears them",
+     "blesses a cloth and ties it over its eyes, and its power is gone",
      "Work"
     ]
    ],
@@ -349,11 +349,11 @@
     "Gate of ribs",
     "Behind the tusk points"
    ],
-   "after": "The rack is empty, with one red leather lace hanging from it."
+   "after": "The idol's eyes are hidden behind a thick blindfold, and the axes around it are grey and full of rust."
   },
   {
    "name": "Kettle of frost",
-   "concept": "A black kettle on three legs without any fire, blue frost boiling over its edge and creeping down its sides.",
+   "concept": "A black kettle on three legs without any fire, a storm of blue frost and sharp ice blowing out of it right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +378,7 @@
   },
   {
    "name": "Witch with waking bones",
-   "concept": "A wolfkin man in a bone witch's feathered cloak, kneeling before a heap of bones that is slowly growing into a warrior.",
+   "concept": "A wolfkin man in a bone witch's feathered cloak, kneeling before a heap of bones that is rising as a warrior with a raised axe.",
    "kind": "person",
    "skills": [
     [
@@ -403,7 +403,7 @@
   },
   {
    "name": "Dog in skull hut",
-   "concept": "A huge shaggy guard dog with a collar of boar's tusks, growling in front of its hut, a mammoth's skull.",
+   "concept": "A huge shaggy guard dog with a collar of boar's tusks, lunging out of a mammoth's skull and snapping at everybody who goes by.",
    "kind": "animal",
    "skills": [
     [

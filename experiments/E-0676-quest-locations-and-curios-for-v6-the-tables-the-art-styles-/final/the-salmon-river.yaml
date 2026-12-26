@@ -82,7 +82,7 @@ curios:
   rooms: [Driftwood jam, Birch trunk bridge]
   after: The bear sits there happily with the tail of a salmon sticking out of its mouth.
 - name: Lonely river hermit
-  concept: A muscular man with a long beard and a cloak of fish skins, sitting on a stone and telling a smoked salmon about his day.
+  concept: A muscular hermit with a long beard and a cloak of fish skins, kneeling beside his packed bundle, begging the squad to take him along.
   kind: person
   skills:
   - [Negotiation, "listens to all of it, and offers him good pay and better listeners", Talk]
@@ -102,7 +102,7 @@ curios:
   after: She sits wrapped tightly in a fishing net, her hands tied and her ears flat, with a heap of salmon beside her.
   classic: wrapped in a net
 - name: Giant fish hook
-  concept: An old steel fish hook, twice as high as a person, made for a river monster, its point stuck in a driftwood stump.
+  concept: An ancient fish hook, twice as high as a person, carved out of one glittering blue crystal, its point stuck in a driftwood stump.
   kind: thing
   skills:
   - [Crafting, saws the stump open and takes the hook out, Work]
@@ -121,7 +121,7 @@ curios:
   after: The rack is empty except for a few fish tails.
   classic: fish catch
 - name: Boastful angler
-  concept: "A wolfkin woman showing with wide arms how big her last fish was, on her hat a golden hook, the prize for a bigger one."
+  concept: A wolfkin woman showing with wide arms how big her last fish was, on her hat a big golden hook, sparkling with jewels.
   kind: person
   skills:
   - [Artistry, acts out a fight with a far bigger fish and wins the hook, Work]
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Net-drying meadow, Birch trunk bridge]
   after: The basket is empty, the linen is gone and the water in the bowl is brown.
-- name: War canoe on wheels
-  concept: A long war canoe with painted teeth on a small cart, ready to bring more warriors down the river.
-  kind: thing
+- name: Warriors in a bathtub
+  concept: Three wolfkin warriors singing in a big wooden bathtub, their backs turned, with all their axes and armour in a heap beside it.
+  kind: person
   skills:
-  - [Crafting, saws a round hole in its side, Work]
-  - [Melee, knocks a hole in its side with one blow, Attack]
+  - [Roguery, creeps up and carries off the whole heap while they sing, Walk]
+  - [Athletics, snatches up the whole heap and is gone in three jumps, Work]
   holds: [next fight easier]
-  rooms: [Willow fish fence, Row of smokehouses]
-  after: The canoe has a hole in its side, big enough for a head to look out.
+  rooms: [Wolf canoe landing, Row of smokehouses]
+  after: The three sit in the bathtub with open mouths, and there is nothing beside it but one wet sock.
 - name: Swollen herring barrel
-  concept: A barrel of very old herring, swollen as round as a ball and hissing at its seams, about to burst.
+  concept: A swollen barrel of very old herring, bursting at its seams, jets of stinking hot juice and fish bones shooting right across the way.
   kind: thing
   skills:
   - [Smithing, lets the gas out and drives tight new hoops on, Work]
@@ -156,17 +156,17 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Inside a smokehouse, Wolf canoe landing]
   after: The barrel stands there quiet and straight, no longer swollen.
-- name: Fish trap bell
-  concept: A bronze bell in a wooden frame, hung with so many strings that the smallest touch will wake the whole camp.
+- name: Otter on the bell rope
+  concept: A bronze alarm bell in a wooden frame, a wet otter swinging on its rope and ringing it wildly for the whole camp to hear.
   kind: thing
   skills:
   - [Tailoring, sews a thick woollen sock around its clapper, Work]
   - [Roguery, slips a woollen sock over its clapper without one sound, Work]
   holds: ["danger: next fight harder"]
   rooms: [Willow fish fence, Birch trunk bridge]
-  after: The clapper of the bell is wrapped in a thick grey sock.
+  after: The otter still swings on the rope, but the clapper of the bell is wrapped in a thick grey sock.
 - name: Pike in wicker trap
-  concept: A pike as long as a person, its head sticking out of a big wicker fish trap, snapping with a hundred teeth.
+  concept: A pike as long as a person, shooting halfway out of a wicker fish trap and snapping at every leg that goes by.
   kind: animal
   skills:
   - [Ranged, "throws a short stick right between its jaws, where it sticks", Attack]

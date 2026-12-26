@@ -203,7 +203,7 @@
   },
   {
    "name": "Bronze thief",
-   "concept": "A muscular wolfkin man squatting beside a stack of bronze nuts as big as horse collars, tying them together with rope.",
+   "concept": "A masked wolfkin thief roping up a stack of bronze nuts as big as horse collars and glancing guiltily over his shoulder.",
    "kind": "person",
    "skills": [
     [
@@ -303,18 +303,18 @@
    "after": "The skeleton sits in its chair with a bare skull, and the golden helmet is gone."
   },
   {
-   "name": "Old water tank",
-   "concept": "A round copper tank on four legs, cloudy water dripping from its tap, with tin cups hanging around it.",
+   "name": "Cool water tank",
+   "concept": "A round copper tank on four legs, clear cold water running from its tap into a row of tin cups below.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "cleans the water with a powder, and everyone drinks",
+     "stirs a strengthening powder into the water, and everyone drinks",
      "Work, then all Rest"
     ],
     [
      "Nature",
-     "clears the water with crushed tree seeds, and everyone drinks",
+     "adds crushed mint to the water, and everyone drinks",
      "Work, then all Rest"
     ]
    ],
@@ -328,18 +328,18 @@
    "after": "The tap is open and dry, and the tin cups lie empty under it."
   },
   {
-   "name": "Red button",
-   "concept": "A big, brightly glowing red button on top of a thick bronze post.",
+   "name": "Guard with red button",
+   "concept": "A huge bronze guard with an axe, standing with its back turned, a big glowing red button between its shoulders.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "reads the old signs, learns that it slows the giant's guards, and presses it",
+     "knows how such guards are switched off, creeps up and presses the button",
      "Work"
     ],
     [
      "Melee",
-     "hits it with one fist before anybody can argue, and the guards nearby slow down",
+     "hits the button with one fist before the guard can turn round",
      "Attack"
     ]
    ],
@@ -350,12 +350,12 @@
     "Belly furnace",
     "Arm tunnel"
    ],
-   "after": "The button is pressed flat into the post, and its glow has gone out.",
+   "after": "The bronze guard hangs forward with drooping arms, the button pressed flat and its glow gone out.",
    "classic": "red button"
   },
   {
    "name": "Burning mirror",
-   "concept": "A round bronze mirror taller than a person on an iron stand, throwing the sunlight forward in one white, burning beam.",
+   "concept": "A round bronze mirror taller than a person on an iron stand, throwing the sunlight right across the way in one white, burning beam.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Scrubbing machine",
-   "concept": "A bronze machine as big as a cow, with three fast spinning wire brushes that would scrub the skin off anybody near it.",
+   "concept": "A bronze machine as big as a cow, thrusting three fast spinning wire brushes right across the way at everyone who passes.",
    "kind": "thing",
    "skills": [
     [

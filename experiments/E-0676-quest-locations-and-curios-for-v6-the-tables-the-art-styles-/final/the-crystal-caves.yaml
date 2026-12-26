@@ -139,42 +139,42 @@ curios:
   rooms: [Needle roof cave, Crystal cave]
   after: The crystal is pale and cold, and its glow is gone.
   classic: healing crystal
-- name: Rack of dark glasses
-  concept: A wooden rack full of spectacles with black glass, which the miners wear against the blinding light.
+- name: Stuck wheel with an eye
+  concept: An angel guard, a golden wheel with wings and one huge angry eye, jammed fast between two thick crystals, all its spokes bent.
   kind: thing
   skills:
-  - [Crafting, "fits a pair to everyone, so that no angel can blind them", Work]
-  - [Smithing, bends the wire frames until everyone has a pair that fits, Work]
+  - [Crafting, "pulls the pins out of its hub, and the spokes fall off", Work]
+  - [Smithing, knocks its bent spokes out one by one with a hammer, Work]
   holds: [next fight easier]
   rooms: [Shining cave mouth, "Crystal miners' tracks"]
-  after: The rack is empty, with only one broken pair left on it.
+  after: The bare rim hangs between the two crystals, its eye shut, its wings limp and all its golden spokes on the ground.
 - name: Shrill singer
-  concept: A woman in white with a halo and blank eyes, singing so shrilly that the crystals around her feet burst.
+  concept: A woman in white with a halo and blank eyes, screaming so shrilly that crystals burst and splinters fly right across the path.
   kind: person
   skills:
   - [Artistry, sings along so low that her high note breaks, Work]
   - [Cooking, pops a sticky toffee into her open mouth, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Crystal organ cave, Crystal cave]
-  after: She stands there silently, her lips closed and her hands folded.
-- name: Ringing crystal cups
-  concept: A crystal jug on a tall stand, dripping into a ring of crystal cups, which ring so brightly that every angel hears it.
+  after: She stands there silently among the broken crystals, her lips closed and her hands folded.
+- name: Angel waking in a crystal
+  concept: A tall clear crystal with a grim angel guard inside, just opening his glowing eyes, cracks running through it and his sword already sticking out.
   kind: thing
   skills:
-  - [Alchemy, "stirs a powder into the jug, and the water turns to jelly", Work]
-  - [Magic, freezes the last drop at the spout, Attack]
+  - [Alchemy, pours on a potion that makes the crystal grow shut again, Work]
+  - [Magic, freezes the cracks shut with a spell, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Shining cave mouth, Turquoise crystal lake]
-  after: One thick drop hangs still at the spout of the jug, and the cups are silent.
+  after: The crystal is whole and thick again, and the angel sleeps deep inside it, sword and all, with his eyes shut.
 - name: Stone with crystal teeth
-  concept: A round hollow stone, as high as a person's chest, snapping open and shut like a mouth full of long crystal teeth.
+  concept: A hollow stone lying across the path like a huge open mouth, its long crystal teeth snapping shut over the way again and again.
   kind: thing
   skills:
   - [Melee, rams a thick beam between its jaws, Attack]
   - [Athletics, holds the jaws apart and wedges a beam between them, Work]
   holds: ["danger: one injury"]
   rooms: [Rainbow tunnel, Needle roof cave]
-  after: A thick beam stands between the stone jaws, and they cannot close any more.
+  after: A thick beam stands between the stone jaws, which cannot close any more, and the way through them is free.
 - name: Crossed giant crystals
   concept: Four clear crystals as thick as tree trunks, fallen across each other and blocking the way.
   kind: thing

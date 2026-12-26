@@ -203,7 +203,7 @@
   },
   {
    "name": "Fairy knight getting dressed",
-   "concept": "A handsome fairy knight half dressed in silver armour, tugging at a leg plate that he has strapped onto his arm.",
+   "concept": "An angry fairy knight of the castle guard, half in his silver armour, a leg plate on his arm, shaking his fist at the squad.",
    "kind": "person",
    "skills": [
     [
@@ -254,7 +254,7 @@
   },
   {
    "name": "Heap of velvet curtains",
-   "concept": "A heap of red velvet curtains with golden cords, as high as a person's chest, that fell down when the castle turned over.",
+   "concept": "A chest-high heap of costly red velvet curtains, full of golden cords, tassels and embroidery, still on their curtain rod.",
    "kind": "thing",
    "skills": [
     [
@@ -329,33 +329,33 @@
   },
   {
    "name": "Talking king's head",
-   "concept": "A marble bust of a bearded king standing on its head, shouting that somebody must turn it over at once.",
+   "concept": "A marble bust of a bearded king standing on its head, furiously roaring for the guards, an alarm bell swinging in its stone beard.",
    "kind": "person",
    "skills": [
     [
      "Athletics",
-     "turns it over, and in thanks it tells where the fairies are hiding",
+     "turns it over, and it is content and silent",
      "Work"
     ],
     [
      "Crafting",
-     "levers it over with a beam, and in thanks it tells the fairies' plans",
+     "levers it over with a beam, and it is content and silent",
      "Work"
     ]
    ],
    "holds": [
-    "next fight easier"
+    "danger: next fight harder"
    ],
    "rooms": [
     "Wrong-way portrait corridor",
     "Upside-down chapel"
    ],
-   "after": "The bust stands the right way up and smiles with dignity.",
+   "after": "The bust stands the right way up with its mouth closed and smiles with dignity.",
    "classic": "talking head or bust"
   },
   {
    "name": "Fireplace on its head",
-   "concept": "A stone fireplace standing upside down, its flames shooting downwards and far out over the ground.",
+   "concept": "A stone fireplace standing upside down, a roaring stream of flames shooting out of it right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -380,33 +380,33 @@
   },
   {
    "name": "Magic mirror",
-   "concept": "A tall standing mirror out of which a man of silver glass is climbing, one leg already outside and another man behind him.",
+   "concept": "A snarling fairy guard trapped inside a tall standing mirror, shaking his fist behind the glass, his sword lying outside on the ground.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "smashes the mirror before they are out",
+     "breaks his sword and wedges the pieces into the frame, so that he stays inside",
      "Attack"
     ],
     [
      "Ranged",
-     "shoots the glass to pieces from a safe distance",
+     "breaks his sword with one shot, and he gives up",
      "Attack"
     ]
    ],
    "holds": [
-    "danger: next fight harder"
+    "next fight easier"
    ],
    "rooms": [
     "Upside-down bedroom",
     "Wrong-way portrait corridor"
    ],
-   "after": "The frame of the mirror is empty, with a heap of silver splinters in front of it.",
+   "after": "He sits behind the glass with folded arms and sulks, and his sword lies in pieces in front of the mirror.",
    "classic": "magic mirror"
   },
   {
    "name": "Wicked jester",
-   "concept": "A fairy jester with bells on his cap and a nasty grin, standing on his hands and juggling five sharp knives with his feet.",
+   "concept": "A fairy jester with a nasty grin and bells on his cap, standing on his hands, his feet hurling knives right across the path.",
    "kind": "person",
    "skills": [
     [
@@ -427,7 +427,7 @@
     "Hall of standing chandeliers",
     "Castle on its towers"
    ],
-   "after": "He sits on the ground with an open mouth, his five knives lying around him.",
+   "after": "He sits on the ground with an open mouth, his knives lying around him.",
    "classic": "wicked jester"
   },
   {

@@ -177,7 +177,7 @@
   },
   {
    "name": "Dragonkin with daisies",
-   "concept": "A scarred dragonkin man with a huge axe, sitting on a rock and blushing, a wreath of daisies on his horns.",
+   "concept": "A scarred dragonkin man with a huge axe, sitting on his travel bag, a wreath of daisies on his horns, shyly waving to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -304,7 +304,7 @@
   },
   {
    "name": "Wounded unicorn",
-   "concept": "A white unicorn lying in the grass with an arrow in its leg and tears in its eyes.",
+   "concept": "A white unicorn lying in the grass with an arrow in its leg, warm healing light shining from its horn.",
    "kind": "animal",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "classic": "wounded unicorn"
   },
   {
-   "name": "Tub of unicorn glitter",
-   "concept": "A wooden tub full of sparkling silver dust, brushed out of the unicorns' coats.",
+   "name": "Blessing stone unicorn",
+   "concept": "An ancient white stone unicorn rearing up on a mossy rock, golden light of blessing streaming down from its raised horn.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "puts it into little bags that burst in the wardens' eyes",
+     "catches the light in little bottles for everyone's weapons",
      "Work"
     ],
     [
      "Ranged",
-     "ties a little bag of it to every arrow, to blind the wardens",
+     "holds everyone's arrows and blades into the light until they shine",
      "Work"
     ]
    ],
@@ -348,14 +348,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Unicorn grooming room",
-    "Poachers' ditch"
+    "Little moss shrine",
+    "Poachers' ditch",
+    "Unicorn grooming room"
    ],
-   "after": "The tub is empty, with a little silver sparkle left on its edge."
+   "after": "The stone unicorn still stands there, but its horn is grey, and the golden light is gone."
   },
   {
    "name": "Crackling rainbow",
-   "concept": "A small rainbow between two mossy stones, crackling and spraying hot coloured sparks to all sides.",
+   "concept": "A small, crackling rainbow between two mossy stones, spraying a rain of hot coloured sparks right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -406,7 +407,7 @@
   },
   {
    "name": "Goat with false horn",
-   "concept": "A white billy goat with a carved wooden horn tied to its forehead, its head lowered to charge.",
+   "concept": "A vain white billy goat on the path, stabbing like a fencer at whoever walks by with the carved wooden horn on its forehead.",
    "kind": "animal",
    "skills": [
     [

@@ -178,12 +178,12 @@
   },
   {
    "name": "Thrown-out bard",
-   "concept": "An elf man with a lute, sitting on his travel bag with porridge in his hair, thrown out for a rude song about the Jarl.",
+   "concept": "A sad elf man sitting on his travel bag, a lute on his knees and porridge in his hair, looking up at the squad.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "sings the rude song with him and wipes the porridge off",
+     "sings his rude song about the Jarl with him and wipes the porridge off",
      "Work"
     ],
     [
@@ -230,7 +230,7 @@
   },
   {
    "name": "Giant elk antlers",
-   "concept": "A pair of shed elk antlers, wider than a cart, standing on their points and grey as silver.",
+   "concept": "A pair of shed elk antlers, wider than a cart, shining from end to end like polished silver.",
    "kind": "thing",
    "skills": [
     [
@@ -281,7 +281,7 @@
   },
   {
    "name": "Muddy golden boot scraper",
-   "concept": "A heavy boot scraper on a block of stone, so thick with mud that only one corner shows that it is pure gold.",
+   "concept": "A heavy boot scraper of pure gold on a block of stone, shining brightly through the mud of a thousand boots.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "classic": "feast table"
   },
   {
-   "name": "Rack of signal horns",
-   "concept": "A wooden rack with six curved signal horns, with which the guards call each other for help.",
-   "kind": "thing",
+   "name": "Three snoring axemen",
+   "concept": "Three of the Jarl's axemen snoring in a row against a big barrel, mugs in their hands and their long beards on their bellies.",
+   "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "stuffs every horn with a tight ball of wool",
-     "Work"
+     "creeps up and braids their three beards together into one thick knot",
+     "Walk"
     ],
     [
      "Alchemy",
-     "pours melted candle wax into every horn",
+     "sticks their three beards together with warm pine tar",
      "Work"
     ]
    ],
@@ -353,11 +353,11 @@
     "Log wall gate",
     "Shieldmaidens' quarters"
    ],
-   "after": "The horns still hang on the rack, all of them stuffed shut with something white."
+   "after": "All three snore on, their beards tied together in one thick knot."
   },
   {
    "name": "Feast brawl",
-   "concept": "Two men and two women in fur vests in one big tangle of fists, flying mugs and an overturned bench.",
+   "concept": "Two men and two women in fur vests, brawling right across the path, mugs, plates and stools flying from them in all directions.",
    "kind": "person",
    "skills": [
     [
@@ -407,7 +407,7 @@
   },
   {
    "name": "Arm-wrestling champion",
-   "concept": "A giant bald man with arms like tree trunks at a small table, one elbow up, who lets nobody pass without a match.",
+   "concept": "A giant bald man at a small table on the path, grabbing everybody who passes by the arm and slamming it down with a crash.",
    "kind": "person",
    "skills": [
     [
@@ -434,7 +434,7 @@
   },
   {
    "name": "Shieldmaiden at the gate",
-   "concept": "A tall shieldmaiden with folded arms before a low log gate, who lets nobody through without a duel or an oath.",
+   "concept": "A tall shieldmaiden with folded arms before a closed log gate that reaches from one side of the way to the other.",
    "kind": "person",
    "skills": [
     [

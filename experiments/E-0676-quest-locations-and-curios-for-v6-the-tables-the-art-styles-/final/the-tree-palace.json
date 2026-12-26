@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Unopened gift chest",
-   "concept": "A grand red chest with golden lions, the gift of a human king, used by the elves as a stand for a potted fern.",
+   "concept": "A grand red chest with golden lions, so full that gold coins push up its lid, a potted fern standing on top of it.",
    "kind": "thing",
    "skills": [
     [
@@ -178,7 +178,7 @@
   },
   {
    "name": "Duellist with many gloves",
-   "concept": "An elf man in a white duelling shirt beside a heap of gloves, for nobody at court will take up his challenge any more.",
+   "concept": "An elf man in a white duelling shirt beside a heap of gloves, sadly holding one out to the squad and begging for a duel.",
    "kind": "person",
    "skills": [
     [
@@ -229,7 +229,7 @@
   },
   {
    "name": "Blooming antlers",
-   "concept": "A pair of huge shed antlers on a mossy rock, with white flowers growing on every tip.",
+   "concept": "A pair of huge antlers on a mossy rock, glittering like pure silver, with glowing white flowers on every tip.",
    "kind": "thing",
    "skills": [
     [
@@ -279,7 +279,7 @@
   },
   {
    "name": "Magic bow",
-   "concept": "A white bow glowing like the moon, held fast by two wooden hands that grow out of a tree stump.",
+   "concept": "A precious white bow covered with gold and moonstones, held fast by two wooden hands that grow out of a tree stump.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The cabbage bowl is scraped clean, and the small bowls are empty."
   },
   {
-   "name": "Drinking palace root",
-   "concept": "A thick living root of the palace with its end in a big silver tub, drinking the water in long gulps.",
-   "kind": "thing",
+   "name": "Boar in a root cage",
+   "concept": "A giant black boar in a cage of living roots, ripping an elf warden's green cloak to shreds with its tusks.",
+   "kind": "animal",
    "skills": [
     [
      "Alchemy",
-     "stirs a sleeping potion into the water, so that the palace will not help the wardens",
+     "dissolves the root bars with acid and lets it loose on the wardens",
      "Work"
     ],
     [
      "Cooking",
-     "pours strong wine into the water, so that the palace will not help the wardens",
+     "makes friends with it over a pan of roast chestnuts and opens the cage",
      "Work"
     ]
    ],
@@ -351,11 +351,11 @@
     "Root cells",
     "Kitchen in the roots"
    ],
-   "after": "The tub is empty, and the root lies curled up beside it, fast asleep."
+   "after": "The cage of roots is open, and the boar stands proudly in front of it, the shreds of the green cloak on its tusks."
   },
   {
    "name": "Tree of knife leaves",
-   "concept": "A small tree with leaves of thin sharp steel, rattling and ready to throw them at whoever comes near.",
+   "concept": "A small tree with leaves of thin, sharp steel, shaking them off in a whirling storm right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +380,7 @@
   },
   {
    "name": "Prophet of doom",
-   "concept": "A pale elf woman in a white veil, pointing at the squad and telling in old verses how they will all fall.",
+   "concept": "A pale elf woman in a white veil, singing dark verses over a bundle of the wardens' arrows, which glow brighter with every word.",
    "kind": "person",
    "skills": [
     [
@@ -401,11 +401,11 @@
     "Root cells",
     "Garden of growing bows"
    ],
-   "after": "Her finger is lowered, and she hides an embarrassed smile behind her other hand."
+   "after": "She hides an embarrassed smile behind her hand, and the arrows beside her are plain wood again."
   },
   {
    "name": "White palace wolf",
-   "concept": "The Elder's white wolf on a big moss cushion, with a silver collar, its teeth bared and its fur on end.",
+   "concept": "A white wolf with a silver collar, leaping up from a big moss cushion and snapping its teeth at whoever walks by.",
    "kind": "animal",
    "skills": [
     [

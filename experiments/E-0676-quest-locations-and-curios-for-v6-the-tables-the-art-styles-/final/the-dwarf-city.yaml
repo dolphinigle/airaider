@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Old dwarf tavern, Street of stone houses]
   after: The mugs lie empty in front of the barrel, and its tap hangs open and dry.
-- name: Rack of dwarf hammers
-  concept: A stone rack with six heavy long-handled war hammers, their square heads made for breaking iron.
+- name: "Statue of dwarf god"
+  concept: "A stone statue of a bearded dwarf god at his anvil, golden light streaming from his raised hammer."
   kind: thing
   skills:
-  - [Melee, "gives one to everyone and shows them how to crack iron with it", Work]
-  - [Smithing, "wedges the loose heads tight and gives one to everyone", Work]
+  - [Melee, "lifts a weapon to the god's hammer as dwarf warriors do, and the light flows into everyone's weapons", Work]
+  - [Smithing, "strikes the old smiths' greeting on his anvil, and the light flows into everyone's weapons", Work]
   holds: [next fight easier]
   rooms: [Cold forge hall, Lever and gear room]
-  after: The stone rack is empty.
+  after: "The stone god stands there grey and plain, and his hammer has no light."
 - name: Mug-throwing beer machine
   concept: A brass tavern machine of the dwarves that fills stone mugs with beer and hurls them in all directions.
   kind: thing
@@ -167,7 +167,7 @@ curios:
   rooms: [Dwarf city gate, Chasm of bridges, Old dwarf tavern]
   after: He stands at ease with a friendly smile and a hand on his heart, and the horn hangs at his belt.
 - name: Giant mole
-  concept: A black mole as big as a bear, breaking out of a mound of earth with claws like shovels.
+  concept: "A black mole as big as a bear, sticking out of a mound of earth and slashing right across the way with claws like shovels."
   kind: animal
   skills:
   - [Animal Handling, "taps on the ground like another mole, and it digs away to look for it", Work]

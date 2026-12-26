@@ -82,16 +82,16 @@ curios:
   rooms: [Moon-scraped treetops, Ledge over the fog]
   after: The silver threads hang down loosely from the stump, and the box is gone.
 - name: Guard waiting for sunrise
-  concept: A yawning orc man in a night watchman's cloak, leaning on his long spear, for his watch ends only when the sun comes up.
+  concept: A worn-out orc night watchman, covered in cobwebs from his endless watch, clinging to his long spear and stretching one hand out for help.
   kind: person
   skills:
   - [Leadership, "relieves him of his watch in a captain's voice", Talk]
   - [Negotiation, offers him a job in a land where the sun comes up every day, Talk]
   holds: [recruit]
   rooms: [Edge of the night, Scratched cottage]
-  after: He stands up straight with a happy grin, the spear over his shoulder and a bundle on its end.
+  after: He stands up straight with a happy grin and without a single cobweb, the spear over his shoulder and a bundle on its end.
 - name: Werewolf trophy hunter
-  concept: A vain man in a white hunting suit, sitting beside a big round trophy board with a hole in it, meant for a werewolf's head.
+  concept: A vain man in a white hunting suit, nailing stolen wolf tails around the hole in a round trophy board made for a werewolf's head.
   kind: person
   skills:
   - [Intimidation, "howls behind him like a werewolf, and he gives up at once", Angry]
@@ -138,17 +138,17 @@ curios:
   after: The stone bowl is dry and dark.
   classic: moon water bowl
 - name: Ghost light under glass
-  concept: A big closed glass jar on a tree stump, with a cheeky blue ghost light pressing its face against the glass.
+  concept: An angry blue ghost light in a big glass jar on a tree stump, baring its teeth at a wolfkin war flag beside it.
   kind: thing
   skills:
-  - [Spirit, "sets it free, and it flies ahead to blind the enemies", Work]
-  - [Magic, opens the jar with a spell and sends it ahead to blind the enemies, Attack]
+  - [Spirit, "sets it free, and it flies ahead to fall on the enemies", Work]
+  - [Magic, opens the jar with a spell and sends it ahead to fall on the enemies, Attack]
   holds: [next fight easier]
   rooms: [Edge of the night, Stream of moonlight]
-  after: The jar stands open on the stump, empty and dark.
+  after: The jar stands open and empty on the stump, and the war flag beside it is burning with blue fire.
   classic: ghost light in a jar
 - name: Stump with wolf shadows
-  concept: An old tree stump whose shadow stands up in the shape of three black snarling wolves with white eyes.
+  concept: An old tree stump with three black shadow wolves leaping out of it, snapping at everybody right across the way.
   kind: thing
   skills:
   - [Spirit, drives the wolves away with a holy light, Attack]
@@ -166,7 +166,7 @@ curios:
   rooms: [Ledge over the fog, Moon-facing flowers]
   after: It sits on its post in the dark, a woollen cap pulled down over both its eyes.
 - name: Werewolf in torn suit
-  concept: A huge werewolf in the rags of a fine suit, baring his teeth and tearing at the chains between two stone posts.
+  concept: A huge werewolf in the rags of a fine suit, chained between two stone posts, slashing with his long claws at everybody who goes by.
   kind: person
   skills:
   - [Magic, "pulls a dark cloud over his head, and without the moon he turns back", Attack]

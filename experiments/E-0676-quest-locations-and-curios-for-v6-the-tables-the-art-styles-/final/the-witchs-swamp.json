@@ -203,7 +203,7 @@
   },
   {
    "name": "Witch with giant stocking",
-   "concept": "A witch in a pointed hat, sitting on a stool and knitting a huge striped stocking for her hut's chicken leg.",
+   "concept": "A cackling witch in a pointed hat on a stool, knitting a huge striped stocking, while a grey zombie hand holds the wool for her.",
    "kind": "person",
    "skills": [
     [
@@ -224,7 +224,7 @@
     "Skull lamp garden",
     "Witch's crooked room"
    ],
-   "after": "She sits on the stool stuck in the stocking up to her chest, her hands tied with wool and her hat over one eye.",
+   "after": "She sits on the stool stuck in the stocking up to her chest, her hands tied with wool and her hat over one eye, and the zombie hand is gone.",
    "classic": "witch"
   },
   {
@@ -307,7 +307,7 @@
   },
   {
    "name": "Magic cauldron",
-   "concept": "A black cauldron on three iron chicken feet, full of a bright pink brew that bubbles and glitters.",
+   "concept": "A black cauldron on three iron chicken feet, full of steaming pink soup that glitters, with a ladle in it and wooden bowls around it.",
    "kind": "thing",
    "skills": [
     [
@@ -328,23 +328,23 @@
     "Skull lamp garden",
     "Witch's crooked room"
    ],
-   "after": "The cauldron is empty, with a pink rim and a few pink splashes on its side.",
+   "after": "The cauldron is empty, with a pink rim and used wooden bowls around it.",
    "classic": "magic cauldron"
   },
   {
-   "name": "Tub of stinking mud",
-   "concept": "A wooden tub full of thick green mud, with a ladle in it and a cloud of flies above it.",
-   "kind": "thing",
+   "name": "Caged knight's ghost",
+   "concept": "The shining white ghost of a knight in an iron cage, shaking his sword through the bars at two zombies who duck away from him.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "adds a rotten marsh lily and smears everyone, for zombies hunt by smell",
+     "Smithing",
+     "cuts through the bars, and he falls on the zombies at once",
      "Work"
     ],
     [
-     "Survival",
-     "smears everyone with it, so that the zombies cannot smell them",
-     "Work"
+     "Spirit",
+     "breaks the curse on the cage, and he falls on the zombies at once",
+     "Attack"
     ]
    ],
    "holds": [
@@ -355,11 +355,11 @@
     "Field of muddy hands",
     "Peat diggers' pit"
    ],
-   "after": "The tub is scraped empty, with green hand prints all over its side."
+   "after": "The cage stands open, and the ghost leans on his sword in front of it, one foot on the two beaten zombies."
   },
   {
    "name": "Swollen toads",
-   "concept": "Six green toads on a mossy log, blown up like balloons and about to burst with poison.",
+   "concept": "Six green toads on a mossy log, blown up like balloons and spitting long jets of poison right across the way.",
    "kind": "animal",
    "skills": [
     [
@@ -385,7 +385,7 @@
   },
   {
    "name": "Drowned bagpiper",
-   "concept": "A zombie hung with waterweed, standing there with fat round cheeks and blowing up his bagpipes to wake the others.",
+   "concept": "A zombie hung with waterweed, blowing his bagpipes with fat round cheeks, while muddy hands already rise out of the ground around him.",
    "kind": "person",
    "skills": [
     [
@@ -406,11 +406,11 @@
     "Field of muddy hands",
     "Drowned farm roofs"
    ],
-   "after": "He looks down sadly at the flat, empty bagpipes in his arms."
+   "after": "He looks down sadly at the flat, empty bagpipes in his arms, and the hands are gone."
   },
   {
    "name": "Bog man with axe",
-   "concept": "A leathery brown zombie sunk in a mound of peat up to his hips, swinging a bronze axe around him.",
+   "concept": "A leathery brown zombie sunk in a mound of peat up to his hips, swinging his bronze axe right across the way.",
    "kind": "person",
    "skills": [
     [

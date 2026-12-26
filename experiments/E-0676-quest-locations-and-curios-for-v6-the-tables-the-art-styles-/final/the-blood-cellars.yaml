@@ -92,7 +92,7 @@ curios:
   rooms: [Wine press room, Buried street]
   after: He stands laughing and dusty in a low ring of loose bricks, his arms stretched out.
 - name: Vampires' butler
-  concept: A stiff man in a black tailcoat with bite marks on his neck, sipping wine beside an open, empty barrel.
+  concept: A stiff man in a black tailcoat with a cruel smile, pouring blood into crystal glasses for the vampires, beside an open, empty barrel.
   kind: person
   skills:
   - [Leadership, "orders him into the barrel, and out of habit he obeys", Talk]
@@ -102,7 +102,7 @@ curios:
   after: He stands in the barrel, with only his sour face and his roped hands looking out over its edge.
   classic: vampire's servant; in a barrel with the head out
 - name: Red cellar mushrooms
-  concept: A heap of rotten wine crates overgrown with fat, shining mushrooms, red as blood.
+  concept: A heap of rotten wine crates overgrown with fat mushrooms, which glow and sparkle like red jewels.
   kind: thing
   skills:
   - [Nature, "cuts them close to the root, so that they stay fresh", Work]
@@ -139,17 +139,17 @@ curios:
   holds: [heals the squad]
   rooms: [Blood kitchen, Coffin racks]
   after: The jug and the plate are empty, and crumbs lie on the soft chair.
-- name: Pot of blood soup
-  concept: A silver pot of blood-red soup on a small stove, with a stack of fine bowls ready for the vampires' dinner.
-  kind: thing
+- name: Drunk vampire guard
+  concept: A vampire guard in armour lying drunk under the open tap of a wine barrel, hiccuping, his sword and helmet beside him.
+  kind: person
   skills:
-  - [Cooking, "stirs in a whole string of garlic, so that the vampires fall ill", Work]
-  - [Alchemy, "stirs in a sleeping powder, so that the vampires grow tired", Work]
+  - [Cooking, mixes the strongest brandy into his wine, Work]
+  - [Alchemy, mixes a sleeping powder into his wine, Work]
   holds: [next fight easier]
   rooms: [Blood kitchen, Great wine cellar]
-  after: The soup has turned green and bubbles, and thick green steam rises from it.
+  after: He lies snoring under the dripping tap, his helmet full of wine beside him.
 - name: Swarm of rats
-  concept: A heap of big black rats with red eyes, climbing over each other on a huge old cheese.
+  concept: A stream of big black rats with red eyes, pouring out of a huge old cheese right across the path, leaping and biting.
   kind: animal
   skills:
   - [Animal Handling, lures them away with a trail of bacon, Work]
@@ -158,16 +158,16 @@ curios:
   rooms: [Cellar steps, Barrel lift shaft]
   after: Only the gnawed cheese is left, without a single rat.
 - name: Alarm bell guard
-  concept: A tired woman with a collar and bite marks on her neck, sitting beside an alarm bell with its rope in her hand.
+  concept: A grim woman with the vampires' iron collar, pulling with both hands at the rope of a big alarm bell.
   kind: person
   skills:
   - [Leadership, tells her that the vampires will be gone by tonight, Talk]
   - [Doctor, puts a cool ointment on her sore neck, Work]
   holds: ["danger: next fight harder"]
   rooms: [Cellar steps, Bottle vault]
-  after: She sits there smiling with a finger on her lips, and the rope hangs loose.
+  after: She sits beside the silent bell, smiling with a finger on her lips, and the rope hangs loose.
 - name: Coffin with teeth
-  concept: A black coffin standing upright, its lid half open like a mouth full of long sharp teeth.
+  concept: A black coffin standing upright, snapping its lid like a mouth full of long sharp teeth at everybody who passes.
   kind: thing
   skills:
   - [Melee, knocks its teeth out with one blow, Attack]

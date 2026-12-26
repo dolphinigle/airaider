@@ -179,7 +179,7 @@
   },
   {
    "name": "Stowaway on wrong ship",
-   "concept": "A wolfkin man peeping with wide eyes out of a chest-high coil of thick rope, for he has hidden on the wrong ship.",
+   "concept": "A frightened wolfkin man peeping with wide eyes out of a chest-high coil of thick rope, one hand stretched out to the squad.",
    "kind": "person",
    "skills": [
     [
@@ -205,7 +205,7 @@
   },
   {
    "name": "Looter in a captain's coat",
-   "concept": "A catfolk woman in a dead captain's hat and coat, sitting against the stump of a mast with golden watches all along her arm.",
+   "concept": "A catfolk woman in a dead captain's hat and coat, sitting at the stump of a mast and pulling golden rings off a skeleton's hand.",
    "kind": "person",
    "skills": [
     [
@@ -226,7 +226,7 @@
     "Passengers' dining room",
     "Hammock deck"
    ],
-   "after": "She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye.",
+   "after": "She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye, the skeleton beside her.",
    "classic": "tied to a mast"
   },
   {
@@ -333,17 +333,17 @@
   },
   {
    "name": "Ship's bell",
-   "concept": "A big green ship's bell in a wooden frame, its clapper bent and stuck.",
+   "concept": "A big ship's bell in a wooden frame, humming with golden light, and a ghost sailor cowering before it with both hands over his ears.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "straightens the clapper and rings it, for its sound drives off the dead",
+     "straightens its bent clapper and rings it with full force",
      "Work"
     ],
     [
      "Spirit",
-     "blesses it and rings it, for its sound drives off the dead",
+     "blesses it and rings it with full force",
      "Work"
     ]
    ],
@@ -354,11 +354,11 @@
     "Bow of the ship",
     "Seaweed deck"
    ],
-   "after": "The bell swings in its frame, bright and golden."
+   "after": "The bell swings wide in its frame, bright and golden, and the ghost sailor is gone."
   },
   {
    "name": "Loose cannon",
-   "concept": "A heavy ship's cannon on four wheels with its ropes torn, about to roll over everyone.",
+   "concept": "A heavy ship's cannon on four wheels, its ropes torn, rolling and crashing to and fro right across the way.",
    "kind": "thing",
    "skills": [
     [

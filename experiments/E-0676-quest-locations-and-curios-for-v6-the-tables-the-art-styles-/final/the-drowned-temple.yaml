@@ -91,21 +91,21 @@ curios:
   holds: [recruit]
   rooms: [Coral-grown temple front, Sunlit broken dome]
   after: He stands on the stone block with his arms in the air, laughing, the broken chain at his feet and his tie undone.
-- name: Wine thief at a barrel
-  concept: A catfolk man bent deep into a big barrel of temple wine, with only his back, his legs and his happy tail to be seen.
+- name: Temple thief at a barrel
+  concept: A sneaky catfolk man beside a big barrel of temple wine, stuffing golden cups and silver candlesticks into his sack.
   kind: person
   skills:
   - [Roguery, creeps up behind him and tips him right in, Walk]
-  - [Athletics, takes him by the feet and drops him into the barrel, Work]
+  - [Athletics, picks him up by the belt and drops him into the barrel, Work]
   holds: [captive]
   rooms: [Fish offering kitchen, Stairs out of the sea]
-  after: Only his sour face, his wet ears and his roped hands look out of the barrel, with red wine dripping from his nose.
+  after: Only his sour face, his wet ears and his roped hands look out of the barrel, and his sack lies empty beside it.
   classic: in a barrel with the head out
-- name: Wave of blue glass
-  concept: A sea wave as high as a person that has turned to blue glass just as it was breaking, foam and all.
+- name: Wave of sapphire
+  concept: A sea wave as high as a person that has turned to glittering blue sapphire just as it was breaking, foam and all.
   kind: thing
   skills:
-  - [Mining, knocks the blue glass off piece by piece with a small hammer, Work]
+  - [Mining, knocks the sapphire off piece by piece with a small hammer, Work]
   - [Crafting, saws the wave into pieces and packs them in cloth, Work]
   holds: [material]
   rooms: [Waterfall stairwell, Sunlit broken dome]
@@ -120,14 +120,14 @@ curios:
   rooms: [Fish offering kitchen, Chapel of model ships]
   after: The tall basket is empty except for crumbs and one bread fin.
 - name: Trident in a water ring
-  concept: A silver trident floating upright above a small marble altar, in a fast spinning ring of water and lightning.
+  concept: A golden trident set with big blue jewels, floating upright above a small marble altar in a ring of sparkling water.
   kind: thing
   skills:
   - [Magic, stops the spinning ring with a spell and takes the trident, Attack]
   - [Spirit, "shows the sea god a pure heart, and the ring falls apart", Work]
   holds: [valuable item]
   rooms: [Fish mosaic passage, Shell tombs]
-  after: The small altar is bare and wet, without the trident, the water or the lightning.
+  after: The small altar is bare and wet, without the trident or the ring of water.
   classic: magic trident
 - name: Merwoman with a healing bowl
   concept: A gentle merwoman in white robes, kneeling beside a bowl of softly glowing water, with bandages of seaweed on her arm.
@@ -138,17 +138,17 @@ curios:
   holds: [heals the squad]
   rooms: [Waterfall stairwell, Murmuring shell room]
   after: She kneels there smiling with folded hands, the bowl empty and the bandages used up.
-- name: Moon dial
-  concept: A round marble dial on a pillar, with a silver moon as its pointer, standing at high tide over blue painted waves.
+- name: Idol with lightning eyes
+  concept: A grinning stone shark idol, blue lightning streaming from its eyes into six merfolk spears in front of it, which glow with its power.
   kind: thing
   skills:
-  - [Lore, "reads the old signs and turns the moon, so that the sea leaves the merfolk on dry ground", Work]
-  - [Survival, "knows the tides like an old sailor and turns the moon, and the merfolk lose their water", Work]
+  - [Lore, "reads the signs on its belly backwards, and its power goes out", Work]
+  - [Spirit, drives the power out of it with a holy light, Attack]
   holds: [next fight easier]
   rooms: [Tide-washed pillar hall, Sunlit broken dome]
-  after: The silver moon points straight down, to the painted sand and shells of low tide.
+  after: "The idol's eyes are black and empty, and all six spears are dull and cracked."
 - name: Storm in a bowl
-  concept: A wide marble bowl on a pillar with a tiny black storm raging in it, throwing out lightning and hailstones.
+  concept: A marble bowl on a pillar behind the path, a tiny black storm in it hurling hailstones as big as fists at everyone who passes.
   kind: thing
   skills:
   - [Nature, talks the little storm to sleep, Attack]
@@ -157,7 +157,7 @@ curios:
   rooms: [Fish mosaic passage, Waterfall stairwell]
   after: The water in the bowl is as smooth and clear as a mirror.
 - name: Priest calling a water spirit
-  concept: A merman priest in fish-scale robes, singing over a basin of water, out of which a giant hand of water is already rising.
+  concept: A merman priest with raised arms beside a basin, a giant water monster with angry eyes already rising out of it to serve him.
   kind: person
   skills:
   - [Intimidation, roars so loudly that he forgets his words, Angry]

@@ -153,17 +153,17 @@
   },
   {
    "name": "Zombie dog with box",
-   "concept": "A grey zombie dog growling in front of its wooden kennel, a small locked box among the bones inside.",
+   "concept": "A grey zombie dog in front of its kennel, holding a small locked box in its mouth like a stick and wagging its bony tail.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "speaks softly to it until it lies down",
+     "speaks softly to it until it lets go and lies down",
      "Talk"
     ],
     [
      "Intimidation",
-     "growls back even louder until it gives in",
+     "growls louder than any dog until it lets go and lies down",
      "Angry"
     ]
    ],
@@ -174,11 +174,11 @@
     "Dead farmyard",
     "Rotten water mill"
    ],
-   "after": "It lies flat with its chin on its paws, and the box is gone from the kennel."
+   "after": "It lies flat with its chin on its paws, and the box is gone."
   },
   {
    "name": "Stinking pig farmer",
-   "concept": "A big orc farmer sitting in a wooden trough full of dung, all alone, because even the zombies cannot stand his smell.",
+   "concept": "A big orc farmer stuck in a wooden trough of dung, flies all around him, holding his nose and waving to the squad for help.",
    "kind": "person",
    "skills": [
     [
@@ -228,18 +228,18 @@
    "classic": "looter; locked in own chest or cupboard"
   },
   {
-   "name": "Living bread dough",
-   "concept": "A baker's wooden trough full of old grey dough that has come alive, reaching over the edge like a fat hand.",
+   "name": "Glowing bread dough",
+   "concept": "A baker's wooden trough brimming with magic bread dough, which glows softly golden and sparkles as if it were full of stars.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "kneads it until it is tired, and seals it in a jar",
+     "kneads it until it stops rising, and seals it in jars",
      "Work"
     ],
     [
      "Alchemy",
-     "sends it to sleep with a pinch of white powder, and seals it in a jar",
+     "keeps it fresh with a pinch of white powder, and seals it in jars",
      "Work"
     ]
    ],
@@ -328,18 +328,18 @@
    "after": "She chews contentedly on a flower, and the milk bucket is empty."
   },
   {
-   "name": "Barrel of rakes",
-   "concept": "An open barrel full of old garden rakes with long iron teeth.",
-   "kind": "thing",
+   "name": "Bull that hates zombies",
+   "concept": "A mighty brown bull tied to a post, one flattened zombie already under its hooves, pulling at its rope to get at the next.",
+   "kind": "animal",
    "skills": [
     [
-     "Survival",
-     "lays them in the grass with the teeth up, for zombies never look down",
+     "Animal Handling",
+     "calms it with a scratch behind the horns and unties it",
      "Work"
     ],
     [
-     "Roguery",
-     "hides them where the zombies will walk, so that each one hits itself on the nose",
+     "Survival",
+     "offers it salt from a flat hand and cuts the rope",
      "Work"
     ]
    ],
@@ -350,11 +350,11 @@
     "Black cabbage field",
     "Burst graves"
    ],
-   "after": "The barrel is empty."
+   "after": "The bull stands proudly on the flat zombie, a bit of cut rope around its neck, its horns lowered for the next one."
   },
   {
    "name": "Smoking dung heap",
-   "concept": "A dung heap as high as a person, swollen with gas, little blue flames shooting out of its cracks.",
+   "concept": "A dung heap as high as a person, swollen with gas, long blue flames shooting out of its cracks right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -379,7 +379,7 @@
   },
   {
    "name": "Squeaking gate",
-   "concept": "A crooked garden gate swinging between its two posts, squeaking so loudly that all the dead will hear it.",
+   "concept": "A crooked garden gate, swinging and squeaking loudly between its two posts, and two dead men already pushing their heads out of the earth below.",
    "kind": "thing",
    "skills": [
     [
@@ -401,11 +401,11 @@
     "Slimy duck pond",
     "Burst graves"
    ],
-   "after": "The gate stands straight and still, its hinges shining with oil."
+   "after": "The gate stands straight and still, its hinges shining with oil, and the earth below it is smooth."
   },
   {
    "name": "Zombie in the well",
-   "concept": "An old stone well covered in green slime, a dripping zombie climbing out of it and grabbing for the nearest leg.",
+   "concept": "An old stone well covered in green slime, a dripping zombie climbing out of it and clawing right across the way at everyone's legs.",
    "kind": "person",
    "skills": [
     [

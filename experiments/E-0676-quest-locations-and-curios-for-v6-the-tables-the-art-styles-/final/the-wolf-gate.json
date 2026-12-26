@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Chewed treasure chest",
-   "concept": "A big iron-bound treasure chest with deep tooth marks all over it, for the wolfkin have tried everything to open it.",
+   "concept": "A big iron-bound treasure chest with deep tooth marks all over it, gold coins shining through a hole bitten in its side.",
    "kind": "thing",
    "skills": [
     [
@@ -254,8 +254,8 @@
    "after": "Only the ring of broken stone is left, with a few yellow crumbs in it."
   },
   {
-   "name": "Shelf of stinking cheese",
-   "concept": "A tall wooden shelf of forgotten round cheeses, green with age, smelling so strong that no wolfkin will go near them.",
+   "name": "Shelf of old cheese",
+   "concept": "A tall wooden shelf full of huge round cheeses, one of them cut open and golden yellow under its green rind.",
    "kind": "thing",
    "skills": [
     [
@@ -265,7 +265,7 @@
     ],
     [
      "Survival",
-     "wraps every cheese in wet clay to keep the smell in",
+     "wraps every cheese in wet clay, so that it keeps for months",
      "Work"
     ]
    ],
@@ -280,7 +280,7 @@
   },
   {
    "name": "Dancing clock figures",
-   "concept": "A little golden king and queen from the town clock, turning around each other in an endless dance on a high iron stand.",
+   "concept": "A king and a queen of pure gold with ruby crowns, taken from the town clock, turning in a dance on a high iron stand.",
    "kind": "thing",
    "skills": [
     [
@@ -329,18 +329,18 @@
    "after": "The bell is empty, with only a few crumbs of wax in its crack."
   },
   {
-   "name": "Ivy-covered weapon rack",
-   "concept": "The old town guards' weapon rack, its halberds and round shields all grown over with ivy.",
+   "name": "Rack of silver swords",
+   "concept": "The old town guards' weapon rack in thick ivy, its silver swords glowing white, a slain wolf painted on the board above them.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "grinds off the rust and gives everyone a good weapon",
+     "grinds the silver blades sharp and gives one to everyone",
      "Work"
     ],
     [
      "Melee",
-     "tears the best weapons out of the ivy for everyone",
+     "tears the swords out of the ivy for everyone",
      "Work"
     ]
    ],
@@ -351,12 +351,12 @@
     "Stone wolf gate",
     "Broken town wall"
    ],
-   "after": "The rack is empty, with torn ivy hanging from it.",
+   "after": "The rack is empty under its painted board, with torn ivy hanging from it.",
    "classic": "weapon rack"
   },
   {
    "name": "Angry stone mayor",
-   "concept": "An angry stone statue of a fat mayor, a cobblestone in each raised hand, for he takes all strangers for wolfkin.",
+   "concept": "An angry stone statue of a fat mayor, hurling cobblestones from a big heap beside him at everybody who goes by.",
    "kind": "person",
    "skills": [
     [
@@ -377,7 +377,7 @@
     "Crooked clock square",
     "Ivy stair lane"
    ],
-   "after": "He stands there with a gracious smile and folded hands, the two cobblestones at his feet."
+   "after": "He stands there with a gracious smile and folded hands, the heap of cobblestones untouched beside him."
   },
   {
    "name": "Howling bellows",
@@ -406,7 +406,7 @@
   },
   {
    "name": "Whirling clock hand",
-   "concept": "The long iron hand of the town clock, fallen onto a wooden post, whirling round and round in the wind like a scythe.",
+   "concept": "The long iron hand of the town clock, fallen onto a wooden post, whirling round and round like a scythe, right across the way.",
    "kind": "thing",
    "skills": [
     [

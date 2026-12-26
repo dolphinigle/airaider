@@ -154,7 +154,7 @@
   },
   {
    "name": "Marble judge with scales",
-   "concept": "A blindfolded marble woman holding golden scales, with a small locked box in one pan and a heavy stone in the other.",
+   "concept": "A blindfolded marble woman holding out golden scales, with a small iron-bound treasure box in one pan and a stone in the other.",
    "kind": "thing",
    "skills": [
     [
@@ -179,7 +179,7 @@
   },
   {
    "name": "Warrior with blank eyes",
-   "concept": "A strong woman in a mercenary's worn armour, with a halo and blank glowing eyes, holding up two burning candles like a candle stand.",
+   "concept": "A strong woman in a mercenary's worn armour, one eye blank and glowing, pulling at the halo on her head and reaching out for help.",
    "kind": "person",
    "skills": [
     [
@@ -200,11 +200,11 @@
     "Striped corridor",
     "Hall of pillars"
    ],
-   "after": "Her eyes are clear and brown again, and she grins, the broken halo and two dead candles at her feet."
+   "after": "Her eyes are clear and brown again, and she grins, the broken halo at her feet."
   },
   {
    "name": "Fake priest with sausage",
-   "concept": "A big orc in a priest's robe that is far too small for him, roasting a sausage over a stand of holy candles.",
+   "concept": "A big orc in a priest's robe far too small for him, stolen golden candlesticks under his arm, roasting a sausage over holy candles.",
    "kind": "person",
    "skills": [
     [
@@ -280,7 +280,7 @@
   },
   {
    "name": "Red-hot holy grail",
-   "concept": "A golden cup on a small marble altar, so hot with holy light that it glows red and the air shimmers.",
+   "concept": "A golden cup set with big jewels on a small marble altar, glowing with heat and shining like a little sun.",
    "kind": "thing",
    "skills": [
     [
@@ -331,18 +331,18 @@
    "classic": "beam of holy light"
   },
   {
-   "name": "Lamp of darkness",
-   "concept": "A black lamp in an iron cage on a stand, with a dark flame that swallows the light around it.",
-   "kind": "thing",
+   "name": "Angel in the bath",
+   "concept": "An angel guard sitting in a golden bathtub with his eyes full of soap, his sword, shield and golden armour hanging unwatched beside him.",
+   "kind": "person",
    "skills": [
     [
      "Alchemy",
-     "fills a jar of darkness for everyone, for angels cannot bear it",
+     "dips the sword and armour in acid until they are full of holes",
      "Work"
     ],
     [
      "Crafting",
-     "opens the cage and lights a dark torch for everyone",
+     "takes all the screws and buckles out, and they fall to pieces",
      "Work"
     ]
    ],
@@ -350,14 +350,15 @@
     "next fight easier"
    ],
    "rooms": [
-    "Dark punishment room",
+    "Golden washing court",
+    "Sunbathing roof",
     "Cellar of sunlight jars"
    ],
-   "after": "The cage stands open, and the black lamp in it has gone out."
+   "after": "He sits in the bathtub with crossed arms and an angry face beside a small heap of broken golden armour."
   },
   {
-   "name": "Wicked white doves",
-   "concept": "A stone bird bath crowded with white doves with glowing eyes and beaks as sharp as knives.",
+   "name": "Fire-breathing doves",
+   "concept": "A stone bird bath with a row of white doves with glowing eyes, breathing long jets of white fire right across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -407,7 +408,7 @@
   },
   {
    "name": "Blindfolded sword dancer",
-   "concept": "A blindfolded woman in white with two curved swords, turning fast towards every sound.",
+   "concept": "A blindfolded woman in white, whirling like a top in the middle of the path, her two curved swords slashing right across it.",
    "kind": "person",
    "skills": [
     [

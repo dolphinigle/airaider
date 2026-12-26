@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Quarrelling raiders
-  concept: A bearded raider and a red-haired raider woman nose to nose across a small table with a heap of gold, shouting about shares.
+  concept: A small table with a great glittering heap of gold coins, a bearded raider and a red-haired raider woman shouting nose to nose above it.
   kind: person
   skills:
   - [Leadership, "judges the quarrel, and takes the whole heap as the judge's pay", Talk]
@@ -92,24 +92,24 @@ curios:
   rooms: [Long black pier, Fjord cliff road]
   after: He sits up with rosy cheeks and a wide grin, the bucket upside down beside him.
 - name: Raider with a rope
-  concept: A raider woman with red braids, leaning against a short mast in a wooden block and tying clever knots in a long rope.
+  concept: A raider woman with red braids at a short mast in a wooden block, tying up a stolen golden church bell with a long rope.
   kind: person
   skills:
   - [Roguery, creeps up behind the mast and winds the rope around her, Walk]
   - [Negotiation, bets that she cannot get out of her own best knot, Talk]
   holds: [captive]
   rooms: [Grass-roofed boathouse, Shipyard]
-  after: She stands with her back to the mast, wound up in her own rope from shoulders to knees, looking very annoyed.
+  after: She stands with her back to the mast, wound up in her own rope from shoulders to knees, very annoyed, the bell at her feet.
   classic: tied to a mast
-- name: Sea serpent's jaws
-  concept: The open jaws of a sea serpent, as high as a person, with two rows of teeth shining like blue glass.
+- name: Sea serpent's teeth
+  concept: The old bare jaw bones of a sea serpent, as high as a person, their two rows of teeth glowing like blue jewels.
   kind: thing
   skills:
   - [Smithing, pulls the teeth out with big tongs, Work]
   - [Alchemy, loosens the teeth with a few drops of acid, Work]
   holds: [material]
   rooms: [Fish drying racks, Shipyard]
-  after: The bare jaws stand there without a single tooth.
+  after: The bare jaw bones stand there without a single tooth.
 - name: Rolled striped sail
   concept: A new red and white striped sail, rolled up as thick as a barrel and lying across two trestles.
   kind: thing
@@ -137,17 +137,17 @@ curios:
   holds: [heals the squad]
   rooms: [Fish drying racks, Longship beach]
   after: The little door stands open, and only empty hooks hang inside.
-- name: Stand of false beards
-  concept: A wooden stand with horned helmets, and under each of them a long braided false beard.
-  kind: thing
+- name: Sea priestess
+  concept: A smiling sea priestess in a cloak of silver scales, holding out a big shell to the squad, holy golden light streaming from it.
+  kind: person
   skills:
-  - [Artistry, dresses everyone up and teaches them to walk like raiders, Work]
-  - [Lore, "dresses everyone up and teaches them the raiders' greeting", Work]
+  - [Artistry, "sings her old sea hymn with her, and the light goes over into everyone", Work]
+  - [Lore, "knows the words of the sailors' blessing and says them with her", Talk]
   holds: [next fight easier]
   rooms: ["Ship's nail smithy", "Raiders' loot shed"]
-  after: The stand is bare, without a helmet or a beard.
+  after: She lifts both hands in blessing, golden light around them, and the shell lies empty at her feet.
 - name: Walrus with toothache
-  concept: A huge walrus with a swollen cheek, roaring and beating everything around it with its flippers.
+  concept: A huge walrus with a swollen cheek on the path, bellowing with pain and hurling stones at everybody with its flippers.
   kind: animal
   skills:
   - [Doctor, pulls the bad tooth out with one quick tug, Work]
@@ -156,7 +156,7 @@ curios:
   rooms: [Longship beach, Shipyard]
   after: The walrus lies there smiling, a bad tooth on the ground in front of it.
 - name: Net mender with whistle
-  concept: An old woman mending a big fishing net on a stool, a bone whistle between her teeth and one eye on every stranger.
+  concept: An old woman with a big fishing net on her knees, pointing at the squad and blowing a bone whistle to call the raiders.
   kind: person
   skills:
   - [Tailoring, helps her mend the last holes in the net, Work]
@@ -165,7 +165,7 @@ curios:
   rooms: ["Ropemakers' shed", Fish drying racks]
   after: She sits there smiling over the finished net, and the whistle hangs from her neck.
 - name: Biting dragon head
-  concept: The carved wooden dragon head of a longship on a heavy block, alive, with rolling eyes and snapping teeth.
+  concept: The wooden dragon head of a longship, alive on its long neck, lunging out over the path and snapping its teeth at everybody who passes.
   kind: thing
   skills:
   - [Melee, rams an oar between its jaws, Attack]

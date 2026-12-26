@@ -168,7 +168,7 @@ curios:
     before: a lean, strong adult man with a hard, handsome face and a short black beard, in a tall black hat with a silver buckle, a long black leather coat, a white collar and high boots. He stands before a thick wooden post that rises well above his hat, and swings a hammer at the nail that holds up a sheet of paper with nothing on it but a drawing of a witch's face in a pointed hat.
     after: the same man, now a prisoner, standing with his back against the same post in the same place, thick brown rope wound many times round his chest, waist and legs and round the post, his wrists tied together with rope in front of him. His tall hat has slipped down over one eye, and he grits his teeth. The sheet of paper still hangs on the post above him.
 - name: Bush with eyes
-  concept: A dark thorny bush whose white flowers are blinking eyes, all looking in different directions.
+  concept: A dark thorny bush whose flowers are blinking eyes, shining like green, blue and golden jewels.
   kind: thing
   skills:
   - [Nature, "cuts each flower just when it blinks, so that it stays fresh", Work]
@@ -176,10 +176,7 @@ curios:
   holds: [material]
   rooms: [Charm wood, Flying practice glade]
   after: Only the dark thorny bush is left, without a single eye.
-  picture: witch-c1-2
   words:
-    before: a round, dark green bush, as high as a person's waist, with twisted black stems, long thorns and small leaves. Ten white flowers are open on it, and in the middle of each is one round, living eye, blue, green or golden, some wide open and some half closed.
-    after: the same dark thorny bush in the same place, only leaves, stems and thorns, a few of the stems cut short, with no flowers and no eyes.
 - name: Rack of dried herbs
   concept: A wooden rack hung with thick bunches of dried herbs, garlic and red peppers.
   kind: thing
@@ -221,22 +218,18 @@ curios:
     before: a little house of thick brown gingerbread with a door, a pointed roof covered with white sugar icing and round red and green sweets, windows of clear yellow and pink sweets, and red and white sugar sticks at its corners.
     after: one single wall of the same house still standing in the same place, with its window of yellow sweets and a bitten edge, among a low heap of gingerbread crumbs, broken icing and a few sweets. The roof, the door and the other walls are gone.
 - name: Three witches cooking
-  concept: Three old witches in pointed hats, their long noses nearly touching, stirring one bubbling green cauldron with three long spoons.
+  concept: Three old witches in pointed hats stirring a bubbling green cauldron, two fat toads in witch hunters' tall black hats sitting beside them.
   kind: person
   skills:
-  - [Alchemy, "hands them the one root that their brew lacks, and they give everyone a bottle of strength", Work]
-  - [Lore, "knows the last line of their rhyme, and they give everyone a bottle of strength", Talk]
+  - [Alchemy, "hands them the one root that their brew lacks, and they turn more witch hunters into toads", Work]
+  - [Lore, "knows the last line of their rhyme, and they turn more witch hunters into toads", Talk]
   holds: [next fight easier]
   rooms: ["Witch's kitchen", Crooked huts]
-  after: The cauldron is empty, and all three wave goodbye with their long spoons.
+  after: The cauldron is empty, and seven fat toads in tall black hats sit around the three laughing witches.
   classic: three witches round a cauldron
-  picture: witch-w1
   words:
-    title: Three old witches cooking together at one cauldron.
-    before: three old adult women with long noses, warts, grey hair and pointed black hats, one tall and thin in a violet dress, one round and fat in a dark red dress, one short and bent in a moss-green dress. They stand close around a big black iron cauldron on three short feet, as high as their waists, their noses nearly touching over it, and stir its bubbling, glowing green brew with three long wooden spoons.
-    after: the same three witches in the same places around the same cauldron, turned towards the left with wide, friendly, gap-toothed smiles, all three waving goodbye with their long spoons held up. The cauldron is empty, with no brew, no bubbles and no glow.
 - name: Witch's curse on a pole
-  concept: A tall pole wound with crow feathers and chicken feet, a green glowing bag on its top spraying stinging sparks.
+  concept: A tall pole wound with crow feathers and chicken feet, a green glowing bag on its top shooting stinging sparks right across the way.
   kind: thing
   skills:
   - [Spirit, breaks the curse with a holy light, Attack]
@@ -245,10 +238,7 @@ curios:
   rooms: [Ducking pond, Pumpkin garden]
   after: The bag on the pole hangs down empty and grey, without a single spark.
   classic: witch's curse on a pole
-  picture: witch-c2-2
   words:
-    before: a rough wooden pole twice as high as a person, its foot wedged in a small heap of grey stones, wound from top to bottom with cord, black crow feathers and yellow chicken feet. A fat cloth bag is tied to its top, glowing a sickly green from within, with sharp green sparks spraying out of it.
-    after: the same pole with its feathers and chicken feet in the same heap of stones, the same bag hanging down from its top, limp, empty and grey, with no glow and no sparks.
 - name: Shouting preacher
   concept: A priest in a white robe, standing on a tree stump and shouting a fiery sermon to call the witch hunters together.
   kind: person
@@ -263,7 +253,7 @@ curios:
     before: a lean adult man with a shaved head, a short grey beard and burning eyes, in a long white robe with a wide golden sash and golden hems. He stands on a broad old tree stump as high as a person's knee, one fist raised high and the other hand spread out, his mouth wide open and his face red with shouting.
     after: the same man sitting on the same stump in the same place, his mouth shut tight, his arms folded and his eyebrows drawn together, sulking.
 - name: Witch with a doll
-  concept: An angry witch in a pointed hat, sitting on a stool and holding a long needle over a little doll of a mercenary.
+  concept: An angry witch on a stool in the middle of the way, jabbing a long needle again and again into a little doll of a mercenary.
   kind: person
   skills:
   - [Negotiation, swears that the squad is no friend of the witch hunters, Talk]
@@ -272,10 +262,7 @@ curios:
   rooms: ["Witch's kitchen", "Broom maker's tree"]
   after: She sits there smiling, with the needle put away and the doll on her knee.
   classic: witch
-  picture: witch-c4-2
   words:
-    before: an adult woman, curvy, with wild black hair, green eyes and a sharp, beautiful face, in a wide pointed black hat, a deep-cut violet dress and striped stockings. She sits on a three-legged wooden stool, bent forward with an angry stare, a little cloth doll in toy armour in one hand and a needle as long as a knife raised over it in the other.
-    after: the same woman sitting on the same stool in the same place, leaning back with a warm smile, the doll sitting unhurt on her knee with her hand around it, her other hand resting empty in her lap, the needle gone.
 - name: Curtain of horseshoes
   concept: Thousands of old horseshoes, hooked into each other between two trees like a heavy iron curtain, to keep witches out.
   kind: thing

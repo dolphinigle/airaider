@@ -153,7 +153,7 @@
   },
   {
    "name": "Water seller",
-   "concept": "A sly man with gold rings on all his fingers, standing beside a water jar as high as his chest, holding out one tiny cup.",
+   "concept": "A sly slaver with a whip and shackles on his belt, selling one tiny cup of water from a jar as high as his chest.",
    "kind": "person",
    "skills": [
     [
@@ -327,18 +327,18 @@
    "after": "The iron dome is cold and bare, and the honey bowl is licked clean."
   },
   {
-   "name": "Stand of whips",
-   "concept": "A wooden stand with a dozen long leather whips hanging from it.",
-   "kind": "thing",
+   "name": "Chained elephant",
+   "concept": "A grey elephant with a chain on one foot, trampling a heap of the slavers' whips and shields.",
+   "kind": "animal",
    "skills": [
     [
      "Magic",
-     "burns every whip down to a harmless stub",
+     "melts the chain with a spell, for it cannot wait to chase the slavers",
      "Attack"
     ],
     [
      "Melee",
-     "chops all the whips off with one blow",
+     "cuts the chain with one blow, for it cannot wait to chase the slavers",
      "Attack"
     ]
    ],
@@ -349,11 +349,11 @@
     "Shackle smithy",
     "Yard of mud pens"
    ],
-   "after": "Only the handles hang on the stand, each with a short stub."
+   "after": "The elephant stands there without its chain, its trunk raised, the whips and shields flat under its feet."
   },
   {
    "name": "Spitting camels",
-   "concept": "Three camels standing side by side with fat cheeks, looking straight at the squad and about to spit.",
+   "concept": "Three camels standing side by side, spitting thick, burning green slime right across the path.",
    "kind": "animal",
    "skills": [
     [
@@ -378,7 +378,7 @@
   },
   {
    "name": "Guard with toe string",
-   "concept": "A guard snoring on a rope bed, with a string from his big toe to an alarm bell on a post.",
+   "concept": "A guard stretching in his sleep on a rope bed, the string on his big toe already pulling at an alarm bell on a post.",
    "kind": "person",
    "skills": [
     [
@@ -405,7 +405,7 @@
   },
   {
    "name": "Guard dog",
-   "concept": "A huge sand-coloured guard dog under a little striped sunshade of its own, showing all its teeth.",
+   "concept": "A huge sand-coloured guard dog under its own little striped sunshade, lunging and snapping at everyone who walks by.",
    "kind": "animal",
    "skills": [
     [
@@ -431,7 +431,7 @@
   },
   {
    "name": "Palm wood door",
-   "concept": "A heavy palm-wood door in its mud-brick frame, with a wooden lock as long as an arm.",
+   "concept": "A heavy palm-wood door in its mud-brick frame right across the way, with a wooden lock as long as an arm.",
    "kind": "thing",
    "skills": [
     [
