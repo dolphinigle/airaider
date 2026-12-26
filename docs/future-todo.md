@@ -1143,3 +1143,13 @@ The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) tho
 **Status:** open, v6, after the concept art · **Reported:** 2026-12-26 (D-1103 point 2602)
 
 The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash and sprites, correct? in that case, we want two for each faction, one male one female". Each faction's envoy (title, race, look and voice in `v5/src/engine/data/factions.ts`: a shieldbearer, a knight of the court, a court scribe, a trade captain, a warrior, a fence, an emissary, an appraiser, a slave trader) as a man and as a woman, a splash and sprites by [unit-art.md](design/unit-art.md). The scene: `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg`. The nine homes (one line each: `v5/src/engine/data/worldmap.json` landmarks) are places for the world map and the quests that events open, drawn as any place.
+
+## FT-136 — v6: a grander picture for each building's "increase tier" step
+
+**Status:** postponed, the designer is having it concept-arted first · **Reported:** 2026-12-26 (D-1103 point 2636)
+
+The upgrade menu's step to the next tier gets a grand picture, not an icon, for each building; only tiers 1 to 4 for now (53 buildings).
+
+- **Where it goes:** the head card of a tier's column. In the accepted menu (`docs/img/concept-art/screens/building-2-farm-upgrades.jpg`) it is about 160 x 125 px with a building picture of about 110 x 50; in the paper farm (E-0675 `mock/play/farm.html#ups`) a tier step looks like any other upgrade, 142 x 132 px, with one stand-in icon (`step`).
+- **What each tier is:** names and what stands in it, E-0648 `tiers.txt`; the rooms in words, `rooms.txt`; tier 1's rooms are painted (`raw/final`), tiers 2 to 4 wait.
+- **The icons without a sign and the empty signs** (E-0670 `rest.py` `PLAIN`, `raw/cut/sign-*.webp`) are there to build on.

@@ -72,6 +72,7 @@
 | **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
 | Done | Upgrades | Four columns, bought, ready, locked | `screens/building-2-farm-upgrades.jpg` |  | Research.tsx:193 |
+| **To do** | The "increase tier" picture | A grander picture for each building, tiers 1 to 4 |  | Postponed until its concept art (pt 2636, FT-136) | Research.tsx:193 |
 | **To do** | A building not built yet | Its page greyed, with Build |  |  | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
