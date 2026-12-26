@@ -73,6 +73,8 @@ Each fill reaches 3:1 against `--sunk`. The `-l` variant is for dark surfaces (3
 Star tiers keep icons.css's five colours (bronze, green, blue, purple, gold). The portrait frame reads the same tier colour.
 **A building's or a good's tier is a numeral on a small hanging banner, coloured by its tier** (the designer, D-1103 point 2208: "banner looks best. rmb to color code it though by its tier"): in the rarity colours, **I warm grey-brown (Common), II green, III blue, IV purple, V gold, VI crimson red (Mythic)** (D-1103 point 2643), as the carved strips have them: `#6e6152 #475c2c #315a7f #754068 #a06406 #8c1e26`. The carved strip of a building's screen has its ground in the colour of the building's tier (point 2642). On a good's icon a small tag of the same colour. It replaces the step Pips for tiers in v6; "Tier N" and "T1" stay never shown.
 
+**A faction's colour, final (D-1103 point 2692), cloth and the mark on it:** Northern Jarldom snow blue `#9ec7dc` / `#1c3452`; Western Kingdom royal blue `#233468` / `#efe2c0`; Eastern Empire crimson `#af3328` / `#f3dfb4`; Southern Isles saffron `#f3a310` / `#3a2410`; Wolfkin Tribes brown `#775441` / `#f0e2c4`; Catfolk Bazaar violet `#704063` / `#f0dcb0`; Elven Woods light green `#b2d67e` / `#22461e`; Dragon Throne black `#2c2828` / `#e8a83a`; Orc Horde dark green `#1e4a2c` / `#e8d6aa`. Everything of a faction takes them: pennant, emblem, wagon.
+
 ### Rarity: one look for everything with a rarity (D-1103 pts 2094, 2099)
 
 Unit cards, items, lootboxes and anything else with a rarity wear the same look (accepted concept art: `docs/img/concept-art/rarity/`):
