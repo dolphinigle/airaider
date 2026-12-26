@@ -1,30 +1,26 @@
-"""The local removal and the WebP step, on made-up files with a stand-in bucket: python3 -m unittest tools/art-archive/test_cold.py"""
+"""The local removal and the WebP step, on made-up files with a stand-in Drive: python3 -m unittest tools/art-archive/test_cold.py"""
 import json, os, subprocess, sys, tempfile, unittest
 from argparse import Namespace
 from pathlib import Path
 from PIL import Image
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
-import cold  # noqa: E402
-
-
-class Bucket:
-    def __init__(self, parts): self.parts = parts
-    def keys(self, prefix): return [f'{cold.BASE}parts/{p}.tar' for p in self.parts]
+import cold, drive  # noqa: E402
 
 
 class Free(unittest.TestCase):
     def setUp(self):
         self.t = tempfile.TemporaryDirectory(); self.root = Path(self.t.name, 'data'); self.pics = self.root / 'experiments/E-0001-x/raw'; self.pics.mkdir(parents=True)
         cold.STATE = Path(self.t.name, 'state'); files = []
-        for i, part in enumerate(['p1', 'p1', 'p2', 'p1']):
-            f = self.pics / f'{i}.png'; Image.effect_noise((64, 64), 60).convert('RGB').save(f); files.append([str(f.relative_to(self.root)), cold.digest(f), f.stat().st_size, part])
+        for i in range(4):
+            f = self.pics / f'{i}.png'; Image.effect_noise((64, 64), 60).convert('RGB').save(f); files.append([str(f.relative_to(self.root)), cold.digest(f), f.stat().st_size])
         (self.pics / 'note.txt').write_text('stays'); (self.pics / 'new.png').write_bytes(b'not in the set')
-        cold.save(cold.STATE / 'sets/s.json', {'name': 's', 'from': str(self.root), 'files': files})
+        cold.save(cold.STATE / 'sets/s.json', {'name': 's', 'on': 'drive', 'from': str(self.root), 'files': files})
+        drive.listing = lambda name: {p: (sha, z) for p, sha, z in files if not p.endswith('2.png')}
         (self.pics / '1.png').write_bytes(b'changed')
 
     def tearDown(self): self.t.cleanup()
     def left(self): return sorted(p.name for p in self.pics.iterdir())
-    def free(self, **k): cold.cmd_free(Namespace(**{'name': 's', 'under': None, 'if_webp': False, 'go': True, **k}), Bucket(['p1']))
+    def free(self, **k): cold.cmd_free(Namespace(**{'name': 's', 'under': None, 'if_webp': False, 'go': True, **k}))
 
     def test_counts_only_without_go(self):
         before = self.left(); self.free(go=False); self.assertEqual(self.left(), before)

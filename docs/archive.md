@@ -1,6 +1,8 @@
-# What is in Backblaze
+# The archive: what is in Google Drive
 
-Pictures, sounds and packs of finished work, moved off this machine (D-1103 point 2305); private bucket `airaider`, prefix `airaider-art/v1/cold/`. Texts, tables and scripts stay in their folders. Get files back with `python3 tools/art-archive/cold.py restore <set> --to <new folder> [--only <text in the path>]`; `show <set>` lists what is in one. How it works: [tools/art-archive](../tools/art-archive/README.md). How to add to it: the [cleanup](../.claude/skills/cleanup/SKILL.md) and [to-webp](../.claude/skills/to-webp/SKILL.md) skills.
+Pictures, sounds and packs of finished work, moved off this machine (D-1103 points 2305, 2644). They are plain files in the designer's Google Drive (dolphinigle@gmail.com), **`Archives/airaider/<set>/`**, under the same paths they had here. Texts, tables and scripts stay in their folders. Get files back with `python3 tools/art-archive/cold.py restore <set> --to <new folder> [--only <text in the path>]`; `show <set>` lists what is in one, `list` says where each set is. To add to it: the [cleanup](../.claude/skills/cleanup/SKILL.md) and [to-webp](../.claude/skills/to-webp/SKILL.md) skills. How it works: [tools/art-archive](../tools/art-archive/README.md).
+
+**Moving from Backblaze (since 2026-12-26):** the sets below went to the private bucket `airaider` first and move to Drive one after another; `restore` finds a set wherever it is.
 
 | Set | What it holds | Was in | Local copy |
 |---|---|---|---|

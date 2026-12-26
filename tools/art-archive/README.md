@@ -1,5 +1,7 @@
 # Offline art archive
 
+> **Since 2026-12-26 the archive is Google Drive: see [below](#the-archive-in-google-drive-coldpy-drivepy-2026-12-26).** The rest of this page is about the older unit-art originals in Backblaze, until they have moved.
+
 [D-1269](../../docs/decisions/D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) keeps exact, uncut source PNGs recoverable outside the game. The game reads published WebPs in `airaider-assets`. Building and playing require no cloud credentials. A completed run can include holds. Archiving an image does not approve it for play.
 
 ## Access from any current checkout on this PC
@@ -33,24 +35,15 @@ If the grant has expired, the file is absent on a new machine, or access is deni
 
 Use Python 3.10+ on Linux and AWS CLI v2. The tool runs the CLI against the B2 S3 endpoint with isolated credentials. Never use the default AWS profile, change global settings or use a generic sync command. Stay under `airaider-art/v1/`. There is no remote delete operation. Use a single archive writer across hosts. The installed CLI checks existence before writing and cannot atomically exclude a competing writer.
 
-## Cold storage of finished work (`cold.py`, 2026-12-24)
+## The archive in Google Drive (`cold.py`, `drive.py`; 2026-12-26)
 
-The designer moved the media of finished experiments to Backblaze (D-1103 point 2305). `cold.py` does it for any folder: only pictures, sounds and packs go (texts, tables and code stay), each file once by its SHA-256, in tar parts of about 500 MB under `airaider-art/v1/cold/`. A part counts only after it was downloaded again and compared. The whole routine, with who to ask and what must stay, is the [cleanup skill](../../.claude/skills/cleanup/SKILL.md). Only `free <set> --go` removes local files, and only those whose bytes are the stored ones. What is stored: [docs/archive.md](../../docs/archive.md).
+**New archives go to the designer's Google Drive, `Archives/airaider`, never to Backblaze** (D-1103 point 2644). The routine, with who to ask and what must stay, is the [cleanup skill](../../.claude/skills/cleanup/SKILL.md); PNG sets that stay: [to-webp](../../.claude/skills/to-webp/SKILL.md). What is stored: [docs/archive.md](../../docs/archive.md).
 
-```bash
-python3 tools/art-archive/cold.py plan <folder>             # how much would go
-python3 tools/art-archive/cold.py store <set> <folder> --note "what it is"
-python3 tools/art-archive/cold.py store <set> <folder> --under dirs.txt   # only the folders named in a text file, one a line
-python3 tools/art-archive/cold.py list                      # the sets
-python3 tools/art-archive/cold.py show <set>                # its files
-python3 tools/art-archive/cold.py restore <set> --to <new folder> --only <text in the path>
-python3 tools/art-archive/cold.py free <set>                # what of it could be removed here; --go removes it
-python3 -m unittest tools/art-archive/test_cold.py          # after changing cold.py or to_webp.py
-```
-
-`to_webp.py` turns finished PNGs into WebP beside them ([to-webp skill](../../.claude/skills/to-webp/SKILL.md)); `free <set> --if-webp` then removes the stored PNGs.
-
-An interrupted `store` carries on where it stopped when run again. The rules below about source receipts are for the game's unit-art cohorts (`archive.py`), not for this.
+- **`cold.py`** stores a folder's pictures, sounds and packs (texts, tables and code stay) as plain files under `Archives/airaider/<set>/`, compares every file's SHA-256 with Google's, lists, restores, and frees the local copies (`free <set>` counts, `--go` removes). A set's list is in `~/airaider-data/art-archive/cold/sets/` and in `Archives/airaider/_lists/`.
+- **`drive.py`** is the way in: rclone (`~/.local/bin/rclone`) with a one-hour token from a gcloud sign-in of its own (`~/.config/airaider/gcloud-drive`, never the machine's normal gcloud, which is the company's), tied to the `Archives` folder (`~/.config/airaider/drive.json`). Calls count on the Google project `airaider-archive-78960`. Signed out: it prints the line the designer runs. Never print a token.
+- **`move_b2.py`** moves everything in Backblaze to Drive, unpacked; `status` shows how far. It removes nothing in Backblaze; that waits for the designer's word after the last comparison. Then `b2.py`, `archive.py`, `move_b2.py` and the rest of this page can go.
+- **`to_webp.py`** writes a checked WebP beside each finished PNG; `free <set> --if-webp` then removes the stored PNGs.
+- After a change: `python3 -m unittest tools/art-archive/test_cold.py`.
 
 ## Each art handoff
 
