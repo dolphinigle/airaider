@@ -118,7 +118,7 @@ curios:
   - [Survival, springs them one by one with a stick and packs them up, Work]
   - [Smithing, "loosens their springs, folds them up and packs them", Work]
   holds: [goods]
-  rooms: [Trap store, Prison wagon shed]
+  rooms: [Practice yard, Prison wagon shed]
   after: The crate is empty.
 - name: Magic lamp in chains
   concept: A little golden oil lamp on an iron stand, wrapped in far too many chains, with blue smoke curling from its spout.
@@ -145,7 +145,7 @@ curios:
   - [Melee, picks the best blade for everyone and shows how to swing it, Work]
   - [Crafting, winds leather around the grips and gives everyone a weapon, Work]
   holds: [next fight easier]
-  rooms: [Silver melting room, Practice yard]
+  rooms: [Silver melting room, Practice yard, Trap store]
   after: The rack is empty.
   classic: silver weapons
 - name: Dancing fiddle

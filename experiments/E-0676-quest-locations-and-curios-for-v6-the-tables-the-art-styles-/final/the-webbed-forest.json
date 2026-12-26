@@ -35,7 +35,7 @@
   },
   {
    "name": "Webbed forest pond",
-   "concept": "A small round forest pond, its reeds and low alder trees tied together by webs full of shining dewdrops.",
+   "concept": "A small round forest pond, its reeds and low alder trees tied together by webs full of shining drops of water.",
    "ground": "A flat mossy bank",
    "cover": "outdoors",
    "holds": [
@@ -65,7 +65,7 @@
   },
   {
    "name": "Weavers' glade",
-   "concept": "A sunny glade with tall wooden looms, and long silk cloths in many colours hanging between the trees.",
+   "concept": "A wide glade with tall wooden looms, and long silk cloths in many colours hanging between the trees.",
    "ground": "Soft short grass",
    "cover": "outdoors",
    "holds": [
@@ -198,7 +198,7 @@
     "gold"
    ],
    "rooms": [
-    "Sail webs",
+    "Cocoon tree",
     "Bank of burrows"
    ],
    "after": "The web hangs there torn, without a single coin in it."

@@ -28,7 +28,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Glass dunes
-  concept: High dunes of desert sand that the heat has melted into smooth waves of green glass.
+  concept: High sand dunes whose tops the heat has melted into smooth black glass, hanging down like icing on a cake.
   ground: Flat dull glass
   cover: outdoors
   holds: [fight, curio]
@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Coins in glass
-  concept: A steaming lump of green glass, melted from the desert sand, with hundreds of gold coins stuck inside.
+- name: Melted gold coins
+  concept: A stone market table with a heap of gold coins on it, melted together by the heat into one shining lump.
   kind: thing
   skills:
-  - [Mining, splits the glass with a hammer and chisel, Work]
-  - [Nature, "calls cold rain down on the hot glass, and it cracks apart", Attack]
+  - [Mining, splits the lump off the table with hammer and chisel, Work]
+  - [Alchemy, "loosens the lump from the stone with a few drops of acid, and lifts it off", Work]
   holds: [gold]
-  rooms: [Glass dunes, Melted village]
-  after: The glass lies there in cold, broken pieces, and the coins are gone.
+  rooms: [Melted village, Scorched desert road]
+  after: The stone table is bare, with a black burn mark where the gold was.
 - name: Magnetic rock
   concept: A black rock as tall as a person, with swords, pots, horseshoes and a small iron box stuck to it.
   kind: thing
@@ -79,7 +79,7 @@ curios:
   - [Athletics, puts both feet against the rock and tears the box off, Work]
   - [Smithing, "knows magnets, and slides the box off sideways", Work]
   holds: [loot box]
-  rooms: [Crystal spikes, Scorched desert road]
+  rooms: [Crystal spikes, Bent cactus field]
   after: The box is gone, while the swords, pots and horseshoes still stick to the rock.
 - name: Cultist who wants out
   concept: An elf woman in a purple cult robe, sitting on a packed suitcase and rubbing at the eye painted on her forehead.
@@ -108,7 +108,7 @@ curios:
   - [Mining, breaks it into pieces with a pickaxe, Work]
   - [Smithing, "splits it with hammer and wedges, like a block of hot iron", Work]
   holds: [material]
-  rooms: [Crater edge, Burnt tunnel]
+  rooms: [Crater edge, Burnt tunnel, Glass dunes]
   after: Only the ring of burnt earth is left, with a few dark crumbs in it.
   classic: fallen star
 - name: Souvenir stall
@@ -129,15 +129,15 @@ curios:
   holds: [valuable item]
   rooms: ["Pilgrims' tent camp", Crater edge]
   after: The pole stands there with only its ribbons, and nothing on its top.
-- name: Fat cactus
-  concept: A round green cactus, taller than a person and as fat as a barrel, with ripe red fruits on its top.
+- name: Star-shaped honey cakes
+  concept: A high stack of golden honey cakes, all shaped like stars, on a round copper table with a big jug of milk.
   kind: thing
   skills:
-  - [Survival, taps it for its cool water and shares out the fruits, "Work, then all Rest"]
-  - [Nature, "knows that its juice and fruits heal, and shares them out", "Work, then all Rest"]
+  - [Cooking, "warms the milk, pours honey over the cakes and serves everyone", "Work, then all Rest"]
+  - [Nature, "stirs healing desert herbs into the milk, and serves everyone", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Bent cactus field, Scorched desert road]
-  after: The cactus is thin and wrinkled, and its red fruits are gone.
+  rooms: ["Cult's dining tent", "Pilgrims' tent camp"]
+  after: Only a few crumbs are left on the copper table, and the jug is empty.
 - name: Block of candle wax
   concept: A big yellow block of candle wax on a low wooden table, with a knife stuck in it.
   kind: thing
@@ -154,7 +154,7 @@ curios:
   - [Spirit, fills it with holy light until the rays die, Attack]
   - [Magic, turns its rays back with a spell until it is burnt out, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Crystal spikes, Burnt tunnel]
+  rooms: [Burnt tunnel, Crater edge]
   after: The crystals are dull and grey like slate, and the rays are gone.
   classic: dark crystal
 - name: Cult drummer
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Melted village, "Cult's dining tent", "Diggers' scaffold"]
   after: She leans back against the silent drum, and the sticks lie on the ground.
-- name: Purple scorpion
-  concept: A purple scorpion as big as a cow, its long tail raised and poison dripping from the sting.
+- name: Eight-legged camel
+  concept: A purple camel with eight legs and a mouth full of long, sharp teeth, snapping at everyone who comes near.
   kind: animal
   skills:
-  - [Survival, holds the tail down with a forked stick and puts a cork on the sting, Work]
-  - [Animal Handling, strokes it between the eyes and slips a cork onto the sting, Work]
+  - [Survival, "gives it the sign that desert people teach their camels, and it kneels down", Work]
+  - [Animal Handling, "scratches its neck and clicks softly, until it kneels down", Work]
   holds: ["danger: one injury"]
   rooms: [Bent cactus field, Glass dunes]
-  after: It sits there puzzled, with a big cork stuck on its sting.
+  after: It kneels on the ground with all eight legs folded under it, chewing calmly, its mouth shut.
 - name: Bone gate
   concept: A high double gate made of giant bones, between two posts with skulls on top, tied shut with dozens of leather straps.
   kind: thing

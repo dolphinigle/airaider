@@ -117,7 +117,7 @@ curios:
   - [Cooking, tastes a drop of each and takes the ones that are still good, Work]
   - [Lore, reads the old seals and takes the famous years, Work]
   holds: [goods]
-  rooms: [Jar cellar, Silk tent room]
+  rooms: [Silk tent room, Silk-roofed street]
   after: "The rack is empty, and a broken seal lies in front of it."
 - name: Lamp holder
   concept: "A huge orc man with blank eyes and a silver collar, kneeling and holding up a dainty golden lamp set with jewels."
@@ -163,7 +163,7 @@ curios:
   - [Melee, hits the glass so hard that it cracks from edge to edge, Attack]
   - [Ranged, cracks the glass with a shot from a safe distance, Attack]
   holds: ["danger: one injury"]
-  rooms: [Roofless dance hall, Blindfolded statues]
+  rooms: [Blindfolded statues, Jar cellar]
   after: "The glass is full of cracks and dark, and the hand is gone."
   classic: cursed mirror
 - name: Half-awake enchanter

@@ -46,7 +46,7 @@
   },
   {
    "name": "Glassblowers' camp",
-   "concept": "A camp of patched tents and round clay ovens, with racks of coloured bottles between them.",
+   "concept": "A camp of patched tents and round clay ovens, with long blowing pipes and sacks of white sand between them.",
    "ground": "Trampled sand",
    "cover": "outdoors",
    "holds": [
@@ -202,7 +202,7 @@
    "after": "She sits up straight on her pack, laughing, and holds up a full water bag."
   },
   {
-   "name": "Man in a sand hole",
+   "name": "Thief in a sand heap",
    "concept": "A catfolk man standing up to his waist in a heap of sand, burying a sack of stolen silver.",
    "kind": "person",
    "skills": [
@@ -375,7 +375,7 @@
    ],
    "rooms": [
     "Mirror cliff",
-    "Green glass waves"
+    "Glass needles"
    ],
    "after": "The round glass is black all over, and no light comes through it."
   },
@@ -449,7 +449,6 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Glass needles",
     "Deep glass crack",
     "Green glass waves"
    ],

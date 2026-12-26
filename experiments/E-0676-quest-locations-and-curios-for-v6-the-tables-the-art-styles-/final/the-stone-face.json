@@ -172,8 +172,8 @@
     "loot box"
    ],
    "rooms": [
-    "Field of failed noses",
-    "Cliff scaffolds"
+    "Stonecutters' yard",
+    "Stepped quarry"
    ],
    "after": "The giant nose stands there with two empty nostrils."
   },
@@ -228,7 +228,7 @@
    ],
    "rooms": [
     "Thrall tents",
-    "Stepped quarry"
+    "Tool cave"
    ],
    "after": "He sits on the heap with a sour face, his wrists in irons and one of his own iron balls chained to his ankle.",
    "classic": "cruel jailer; ball and chain"
@@ -254,7 +254,7 @@
    ],
    "rooms": [
     "Road of stone heads",
-    "Stonecutters' yard"
+    "Field of failed noses"
    ],
    "after": "Only a hollow grey shell of stone is left of the trunk."
   },
@@ -278,8 +278,8 @@
     "goods"
    ],
    "rooms": [
-    "Tool cave",
-    "Cliff scaffolds"
+    "Cliff scaffolds",
+    "Stonecutters' yard"
    ],
    "after": "The handcart is empty except for one broken shovel.",
    "classic": "tools"
@@ -405,7 +405,8 @@
    ],
    "rooms": [
     "Tool cave",
-    "Thrall tents"
+    "Field of failed noses",
+    "Rock cistern"
    ],
    "after": "A big basket is turned over the scorpion with a stone on top, and only the tip of its tail looks out."
   },
@@ -454,9 +455,9 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Field of failed noses",
     "Stepped quarry",
-    "Rock cistern"
+    "Cliff scaffolds",
+    "Road of stone heads"
    ],
    "after": "There is a hole as big as a door through the middle of the ear, and the way goes through it."
   }

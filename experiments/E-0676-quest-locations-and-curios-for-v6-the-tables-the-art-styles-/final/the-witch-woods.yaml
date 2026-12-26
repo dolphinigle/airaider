@@ -80,7 +80,7 @@ curios:
   - [Melee, knocks all its teeth out with one blow, Attack]
   - [Artistry, carves its mouth wider until the box fits through, Work]
   holds: [loot box]
-  rooms: [Pumpkin garden, Crooked huts]
+  rooms: ["Witch's kitchen", Crooked huts]
   after: The pumpkin grins with a wide, toothless mouth, and the box is gone.
 - name: Woman at the stake
   concept: A wolfkin woman in a herb seller's green dress, tied to a wooden stake on a heap of firewood that is not burning yet.
@@ -118,7 +118,7 @@ curios:
   - [Cooking, sorts out all the good kitchen herbs and packs them up, Work]
   - [Doctor, knows which herbs are medicine and ties them into bundles, Work]
   holds: [goods]
-  rooms: ["Witch's kitchen", Crooked huts]
+  rooms: [Pumpkin garden, Crooked huts]
   after: The rack is bare except for a few dry leaves.
 - name: Little charm tree
   concept: A small dead tree hung with bones, feathers and tiny bells, and one big blue jewel shining among them.
@@ -127,7 +127,7 @@ curios:
   - [Lore, "knows the witches' knots and which of them is safe to untie", Work]
   - [Tailoring, snips the thread of the jewel without moving a single bell, Work]
   holds: [valuable item]
-  rooms: [Charm wood, "Broom maker's tree"]
+  rooms: [Cauldron clearing, "Broom maker's tree"]
   after: The charms still hang there quietly, but the blue jewel is gone.
 - name: Gingerbread house
   concept: A little gingerbread house, as high as a person, with a sugar roof and windows of coloured sweets.
@@ -145,7 +145,7 @@ curios:
   - [Alchemy, "finishes the brew and gives everyone a bottle of giant's strength", Work]
   - [Lore, "knows the witches' recipe for strength and fills a bottle for everyone", Work]
   holds: [next fight easier]
-  rooms: [Cauldron clearing, "Witch's kitchen"]
+  rooms: ["Witch's kitchen", Crooked huts]
   after: The fire is out, and the pot and the rack are empty.
 - name: Witch's curse on a pole
   concept: A horse's skull on a tall pole with black rags, its eyes glowing green and green smoke pouring from its mouth.
@@ -171,7 +171,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, swears that the squad is no friend of the witch hunters, Talk]
-  - [Tailoring, sews the doll such a pretty coat that she cannot bear to prick it, Work]
+  - [Tailoring, darns the hole in her sock so nicely that she puts the needle away, Work]
   holds: ["danger: one injury"]
   rooms: ["Witch's kitchen", "Broom maker's tree"]
   after: She sits there smiling, with the needle put away and the doll on her knee.

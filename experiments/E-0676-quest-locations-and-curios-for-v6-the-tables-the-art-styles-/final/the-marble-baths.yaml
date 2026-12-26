@@ -40,7 +40,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Massage room
-  concept: "A quiet room of pink marble with a row of stone benches, folding screens of purple silk and shelves of oil bottles."
+  concept: "A quiet room of pink marble with folding screens of purple silk, round paper lamps and shelves of oil bottles."
   ground: Warm pink marble
   cover: indoors
   holds: [fight, curio]
@@ -99,7 +99,7 @@ curios:
   - [Tailoring, "creeps up, winds the curtain around him and ties it shut", Walk]
   - [Intimidation, "roars so suddenly that he tangles himself up in the curtain, then ties it shut", Angry]
   holds: [captive]
-  rooms: [Massage room, Changing hall]
+  rooms: [Massage room, Perfume store]
   after: "He stands before the bare stand, rolled up in the curtain like a sausage and tied with golden cord, only his annoyed face looking out."
   classic: wrapped in own curtain or flag
 - name: Purple salt chimney
@@ -118,7 +118,7 @@ curios:
   - [Alchemy, smells which ones are real and leaves the coloured water, Work]
   - [Crafting, "packs the bottles in straw, so that none of them breaks", Work]
   holds: [goods]
-  rooms: [Perfume store, Massage room]
+  rooms: [Massage room, Changing hall]
   after: "The shelves of the cart are empty, with one silk bow left on them."
   classic: perfumes
 - name: Golden swan tap
@@ -137,7 +137,7 @@ curios:
   - [Doctor, "loosens everyone's stiff backs and binds their wounds", "Work, then all Rest"]
   - [Survival, "lays the hot stones on everyone's sore muscles, as mountain folk do", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Massage room, Steam room]
+  rooms: [Massage room, Cold pool]
   after: "The towel is crumpled, the oil bottles are empty, and the stones lie in a cold heap."
   classic: massage bench
 - name: Barrel of soft soap
@@ -156,7 +156,7 @@ curios:
   - [Smithing, knocks the stuck valve loose and lets the steam off, Work]
   - [Magic, cools it down with an ice spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Boiler cellar, Steam room]
+  rooms: [Towel laundry, Steam room]
   after: "It stands there still and cool, and no steam comes out of it."
 - name: Grabbing towels
   concept: "A wooden towel stand whose white towels reach out like arms, moved by thin purple threads of light."
@@ -166,7 +166,7 @@ curios:
   - [Melee, cuts through all the threads with one stroke, Attack]
   - [Spirit, drives the spell out of the towels with a holy light, Attack]
   holds: ["danger: one injury"]
-  rooms: [Towel laundry, Cold pool]
+  rooms: [Cold pool, Changing hall]
   after: "The towels hang there limp and neat, and the threads of light are gone."
 - name: Singing enchantress
   concept: "A red-haired woman in purple velvet on a marble stool, singing loudly with one hand raised, purple light streaming from her mouth."

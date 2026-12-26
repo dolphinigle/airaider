@@ -82,7 +82,7 @@ curios:
   - [Athletics, snatches the box and jumps back before the slabs clap together, Work]
   - [Survival, pulls the box out with a hook on a long stick, Work]
   holds: [loot box]
-  rooms: [Room with closing walls, Corridor of arrows]
+  rooms: [Corridor of arrows, Falling sand room]
   after: The two spiked slabs have clapped together, and the box is gone.
 - name: Woman on a trap plate
   concept: A catfolk woman standing stiffly on a stone plate that has sunk under her foot, not daring to move a whisker.
@@ -173,7 +173,7 @@ curios:
   - [Melee, waits for the right moment and knocks the blade off its handle, Attack]
   - [Smithing, "knocks out the rivet, and the blade falls off", Work]
   holds: ["danger: one injury"]
-  rooms: [Hall of hanging axes, Boulder passage]
+  rooms: [Boulder passage, Room with closing walls]
   after: The reaper stands still with an empty wooden handle, and the blade lies at his feet.
   classic: swinging blade
 - name: Door with scales

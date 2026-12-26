@@ -124,7 +124,7 @@ curios:
   concept: "A collar of big diamonds on a black velvet bust, with purple smoke curling out of it in the shape of whispering lips."
   kind: thing
   skills:
-  - [Spirit, prays over it until the curse goes out like a candle, Attack]
+  - [Spirit, prays over it until the curse goes out like a candle, Work]
   - [Lore, says the old word that makes it hold its tongue, Work]
   holds: [valuable item]
   rooms: [Mask store, Chain hall]
@@ -163,7 +163,7 @@ curios:
   - [Athletics, dodges around the post until the chains have knotted themselves up, Work]
   - [Artistry, "plays a wild dance, and the chains knot themselves up dancing", Work]
   holds: ["danger: one injury"]
-  rooms: [Deep pit cell, Chain hall]
+  rooms: [Deep pit cell, Golden cells]
   after: The chains lie around the post in one big harmless knot.
 - name: Tell-tale prisoner
   concept: "An elf woman in a tall golden cage, her hands at her mouth to call the guards for an extra dinner."

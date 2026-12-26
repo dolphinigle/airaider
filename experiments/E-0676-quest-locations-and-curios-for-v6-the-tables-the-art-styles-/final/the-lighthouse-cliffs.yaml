@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Athletics, pulls the net up from under her and ties it shut, Work]
-  - [Intimidation, "roars at her to hold still, and winds her into the net", Angry]
+  - [Roguery, "rolls a gold ring into the net, and pulls it shut when she crawls in after it", Work]
   holds: [captive]
   rooms: [Great fog horn, Windy cliff top]
   after: She sits there wrapped tightly in the old net up to her chin, her roped hands sticking out and a cork float on her head.
@@ -181,5 +181,5 @@ curios:
   - [Artistry, "plays it a sea song, and it waddles out to clap along", Work]
   - [Intimidation, "roars deeper than any walrus, and it moves aside", Angry]
   holds: ["danger: the quest ends"]
-  rooms: [Great fog horn, Old lighthouse, Lamp oil cellar]
+  rooms: [Great fog horn, Old lighthouse, Windy cliff top]
   after: The gateway is free, and the walrus lies beside it with its flippers folded on its belly.

@@ -25,7 +25,7 @@
   },
   {
    "name": "Town bakery",
-   "concept": "A warm bakery with a big brick oven, and shelves of buns and cakes that all have smiling faces.",
+   "concept": "A warm bakery with a big brick oven like a smiling mouth, long kneading tables and stacked sacks of flour.",
    "ground": "Floury red tiles",
    "cover": "indoors",
    "holds": [
@@ -213,9 +213,9 @@
      "Work"
     ],
     [
-     "Intimidation",
-     "roars at him to pull his own cart, and ties him to it",
-     "Angry"
+     "Negotiation",
+     "buys the whole cart if he will pull it home himself, and ties him to it",
+     "Talk"
     ]
    ],
    "holds": [

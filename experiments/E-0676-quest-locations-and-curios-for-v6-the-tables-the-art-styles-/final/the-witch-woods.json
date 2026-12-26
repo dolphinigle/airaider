@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Pumpkin garden",
+    "Witch's kitchen",
     "Crooked huts"
    ],
    "after": "The pumpkin grins with a wide, toothless mouth, and the box is gone."
@@ -275,7 +275,7 @@
     "goods"
    ],
    "rooms": [
-    "Witch's kitchen",
+    "Pumpkin garden",
     "Crooked huts"
    ],
    "after": "The rack is bare except for a few dry leaves."
@@ -300,7 +300,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Charm wood",
+    "Cauldron clearing",
     "Broom maker's tree"
    ],
    "after": "The charms still hang there quietly, but the blue jewel is gone."
@@ -350,8 +350,8 @@
     "next fight easier"
    ],
    "rooms": [
-    "Cauldron clearing",
-    "Witch's kitchen"
+    "Witch's kitchen",
+    "Crooked huts"
    ],
    "after": "The fire is out, and the pot and the rack are empty."
   },
@@ -419,7 +419,7 @@
     ],
     [
      "Tailoring",
-     "sews the doll such a pretty coat that she cannot bear to prick it",
+     "darns the hole in her sock so nicely that she puts the needle away",
      "Work"
     ]
    ],

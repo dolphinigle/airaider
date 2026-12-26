@@ -256,7 +256,7 @@
   },
   {
    "name": "Rack of worm meat",
-   "concept": "A wooden rack hung with long strips of sandworm meat, drying in the sun.",
+   "concept": "A wooden rack hung with long strips of sandworm meat, left to dry.",
    "kind": "thing",
    "skills": [
     [
@@ -453,7 +453,7 @@
     "Shed worm skin",
     "Giant worm tunnel"
    ],
-   "after": "The worm is gone, and only a wide smooth track is left where it lay.",
+   "after": "The worm is gone, and the way is open between the two heaps of sand where its ends were.",
    "classic": "giant worm"
   }
  ]

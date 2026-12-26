@@ -118,7 +118,7 @@ curios:
   - [Crafting, saws them into fine boards for furniture, Work]
   - [Survival, splits them into dry firewood and bundles it up, Work]
   holds: [goods]
-  rooms: ["Lost woodcutters' camp", Purple forest edge]
+  rooms: [Purple forest edge, Twisted log cabin]
   after: The sledge is empty, with a few purple chips lying on it.
 - name: Root hand with a ring
   concept: A root growing out of the ground like a giant hand, with a golden ruby ring on one of its fingers.
@@ -182,5 +182,5 @@ curios:
   - [Tailoring, finds the right loop and undoes the knot like a tangled thread, Work]
   - [Magic, "makes the trunks as soft as rope with a spell, and they come apart", Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Purple forest edge, Knotted tree path, Chapel in a tree]
+  rooms: [Purple forest edge, Chapel in a tree]
   after: The two trees stand side by side, with a gap between them that is wide enough to walk through.

@@ -77,7 +77,7 @@ curios:
   concept: An iron chandelier as wide as a cart, fallen to the ground, with a small locked box caught under it.
   kind: thing
   skills:
-  - [Athletics, heaves up one side and pulls the box out, Work]
+  - [Athletics, "heaves one side up until it bends, and pulls the box out", Work]
   - [Smithing, bends the iron arms up and pulls the box out, Work]
   holds: [loot box]
   rooms: [Castle chapel, Split stair tower]

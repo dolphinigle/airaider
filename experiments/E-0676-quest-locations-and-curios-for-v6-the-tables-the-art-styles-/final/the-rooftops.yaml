@@ -146,7 +146,7 @@ curios:
   - [Animal Handling, "sends the pigeons out to sit on the gargoyles' heads and cover their eyes", Work]
   - [Artistry, "whistles the pigeon keeper's tune, and they all fly out to bother the gargoyles", Work]
   holds: [next fight easier]
-  rooms: [Pigeon attic, Roof garden]
+  rooms: [Roof garden, View over the roofs]
   after: All the little doors stand open, and there is not one pigeon left inside.
 - name: Cracked water tank
   concept: A round iron water tank on four legs, with thin jets of water shooting out of its cracks, about to burst.
@@ -155,7 +155,7 @@ curios:
   - [Alchemy, seals the cracks with patches of hot pitch, Work]
   - [Smithing, rivets iron patches over the cracks, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Glass market roof, Washing line roof]
+  rooms: [Glass market roof, Washing line roof, Pigeon attic]
   after: Thick patches cover all the cracks, and not a drop comes out of the tank.
 - name: Black cat
   concept: A black cat with yellow eyes on a low brick wall, its back arched, about to bring bad luck to everybody.
@@ -174,7 +174,7 @@ curios:
   - [Spirit, drives the restless ghosts out of the washing, Attack]
   - [Tailoring, pegs every sleeve and leg to the line until nothing can move, Work]
   holds: ["danger: one injury"]
-  rooms: [Washing line roof, View over the roofs]
+  rooms: [Roof garden, View over the roofs]
   after: The shirts and underpants hang still on the line, dripping quietly.
 - name: Angry landlady
   concept: A broad orc woman in hair curlers and a flowered apron, holding her broom across a narrow roof gate.

@@ -81,7 +81,7 @@ curios:
   - [Doctor, "pulls the box out with long tongs, as if it were a pea", Work]
   - [Crafting, hooks the box with a bent wire and pulls it out, Work]
   holds: [loot box]
-  rooms: [Field of failed noses, Cliff scaffolds]
+  rooms: ["Stonecutters' yard", Stepped quarry]
   after: The giant nose stands there with two empty nostrils.
 - name: Spellbound stone carver
   concept: "A strong dragonkin man with blank purple eyes, hammering on and on at a stone block that he has worn down to a stump."
@@ -100,7 +100,7 @@ curios:
   - [Smithing, closes his own irons on him with two quick hammer blows, Work]
   - [Intimidation, roars at him until he puts on his own irons, Angry]
   holds: [captive]
-  rooms: [Thrall tents, Stepped quarry]
+  rooms: [Thrall tents, Tool cave]
   after: "He sits on the heap with a sour face, his wrists in irons and one of his own iron balls chained to his ankle."
   classic: cruel jailer; ball and chain
 - name: Opal tree trunk
@@ -110,7 +110,7 @@ curios:
   - [Mining, breaks the opal out of the trunk piece by piece, Work]
   - [Crafting, saws the trunk into slices and takes the opal out, Work]
   holds: [material]
-  rooms: [Road of stone heads, "Stonecutters' yard"]
+  rooms: [Road of stone heads, Field of failed noses]
   after: Only a hollow grey shell of stone is left of the trunk.
 - name: Cart of tools
   concept: "A handcart full of good hammers, chisels, saws and shovels."
@@ -119,7 +119,7 @@ curios:
   - [Smithing, picks out the good steel and grinds the edges sharp, Work]
   - [Mining, "knows good tools, and ties the best ones into bundles", Work]
   holds: [goods]
-  rooms: [Tool cave, Cliff scaffolds]
+  rooms: [Cliff scaffolds, "Stonecutters' yard"]
   after: The handcart is empty except for one broken shovel.
   classic: tools
 - name: Golden model head
@@ -165,7 +165,7 @@ curios:
   - [Animal Handling, keeps it busy with a stick and claps a basket over it, Work]
   - [Melee, knocks it on its back with a staff and claps a basket over it, Attack]
   holds: ["danger: one injury"]
-  rooms: [Tool cave, Thrall tents]
+  rooms: [Tool cave, Field of failed noses, Rock cistern]
   after: "A big basket is turned over the scorpion with a stone on top, and only the tip of its tail looks out."
 - name: Vain architect
   concept: "An annoyed elf man in a purple coat at a table with a drawing of the giant face, lifting a bell to call the guards."
@@ -183,5 +183,5 @@ curios:
   - [Magic, blasts a way through the ear hole with a spell, Attack]
   - [Melee, breaks the ear hole open with a great hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Field of failed noses, Stepped quarry, Rock cistern]
+  rooms: [Stepped quarry, Cliff scaffolds, Road of stone heads]
   after: "There is a hole as big as a door through the middle of the ear, and the way goes through it."

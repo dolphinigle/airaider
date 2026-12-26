@@ -3,7 +3,7 @@ enemy: Insects
 land: Stronghold
 rooms:
 - name: Fort wall full of holes
-  concept: A high grey fort wall with so many round ant tunnels in it that daylight shines through.
+  concept: A high grey fort wall with so many round ant tunnels in it that you can see right through.
   ground: Trodden bare earth
   cover: outdoors
   holds: [fight, curio]

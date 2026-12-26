@@ -80,7 +80,7 @@ curios:
   - [Roguery, fishes the box out between the points with a bent wire, Work]
   - [Crafting, saws a hole into the back of the barrel and takes the box out from below, Work]
   holds: [loot box]
-  rooms: [Arrow store, Cliff wall top]
+  rooms: [Cliff wall top, Stone thrower terrace]
   after: There is a square gap between the arrows in the barrel, and the box is gone.
 - name: Last guard at the post
   concept: A dragonkin man in a faded guard's uniform, saluting stiffly beside a flagpole whose flag has long rotted away.
@@ -90,7 +90,7 @@ curios:
   - [Lore, "tells him which king rules now, and that the old war is long won", Talk]
   holds: [recruit]
   rooms: [First watchtower, Signal flag tower]
-  after: He leans on the flagpole and laughs with relief, his coat open and his hat thrown in the air.
+  after: He leans on the flagpole and laughs with relief, his coat open and his hat waving in his hand.
   classic: last guard at the post
 - name: Pigeon post spy
   concept: An elf woman in a guard's coat far too big for her, sitting on a wicker cage and tying a letter to a pigeon's leg.
@@ -176,7 +176,7 @@ curios:
   rooms: [Ledge below the towers, Covered bridge]
   after: It lies on the straw with a clean bandage around its wing, its beak resting on its claws.
 - name: Sleeping stone guard
-  concept: A huge stone guard sitting fast asleep against a closed tower door, his helmet over his eyes.
+  concept: A huge stone guard sitting fast asleep against a shut door in a stone frame, his helmet over his eyes.
   kind: person
   skills:
   - [Leadership, "shouts like a commander on inspection, and he jumps to his feet", Talk]

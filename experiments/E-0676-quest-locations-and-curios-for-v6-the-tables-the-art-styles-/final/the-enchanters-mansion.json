@@ -198,7 +198,8 @@
    ],
    "rooms": [
     "Mansion drive",
-    "Servants' attic"
+    "Servants' attic",
+    "Copper kitchen"
    ],
    "after": "She sits up as proud as a queen on the stool, shining badges on her coat and the boots kicked over.",
    "classic": "exiled noble"
@@ -214,9 +215,9 @@
      "Work"
     ],
     [
-     "Intimidation",
-     "roars at her to hold out her hands, and ties them with a measuring tape",
-     "Angry"
+     "Doctor",
+     "says that she looks pale, feels the pulse in both her wrists and ties them with a measuring tape",
+     "Work"
     ]
    ],
    "holds": [
@@ -425,8 +426,8 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Hall of mirrors",
-    "Enchanters' card room"
+    "Enchanters' card room",
+    "Purple library"
    ],
    "after": "The face in the glass smiles with closed eyes and red cheeks, and says nothing."
   },
@@ -452,7 +453,7 @@
    "rooms": [
     "Mansion drive",
     "Purple staircase hall",
-    "Copper kitchen"
+    "Gallery of crowns"
    ],
    "after": "The two guards stand there with empty hands, and their spears lie in pieces on the ground."
   }

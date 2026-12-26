@@ -69,7 +69,7 @@ curios:
   concept: A kobold with round glasses at a little table, stacking gold coins and writing in a thick book.
   kind: person
   skills:
-  - [Lore, "shows him a mistake in his book, and he starts all over", Talk]
+  - [Lore, "shows him a mistake in his book, and takes the coins while he looks for it", Talk]
   - [Roguery, sneaks up and sweeps the coins into a sack, Walk]
   holds: [gold]
   rooms: [Kobold sorting cave, Heap of thrones]
@@ -81,7 +81,7 @@ curios:
   - [Mining, breaks the stone fingers off with a pickaxe, Work]
   - [Artistry, carves the box free with a fine chisel, Work]
   holds: [loot box]
-  rooms: [Hall of statues, Stolen paintings cave]
+  rooms: [Heap of thrones, Stolen paintings cave]
   after: The stone king holds out two hands without fingers, and the box is gone.
 - name: Man turned to gold
   concept: A wolfkin warrior turned into solid gold, with only one hand still alive and waving for help.
@@ -164,7 +164,7 @@ curios:
   - [Artistry, plays such a lovely tune on her that she falls silent, Work]
   - [Tailoring, "strings her with soft new silk, and she is happy at last", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Stolen paintings cave, Heap of thrones]
+  rooms: [Stolen paintings cave, Hall of statues]
   after: She smiles with her eyes and her mouth closed, and her strings are still.
 - name: Chest that bites
   concept: A treasure chest with its lid wide open, long sharp teeth along its edge and a thick red tongue hanging out.

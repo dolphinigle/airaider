@@ -171,8 +171,8 @@
     "loot box"
    ],
    "rooms": [
-    "Arrow store",
-    "Cliff wall top"
+    "Cliff wall top",
+    "Stone thrower terrace"
    ],
    "after": "There is a square gap between the arrows in the barrel, and the box is gone."
   },
@@ -199,7 +199,7 @@
     "First watchtower",
     "Signal flag tower"
    ],
-   "after": "He leans on the flagpole and laughs with relief, his coat open and his hat thrown in the air.",
+   "after": "He leans on the flagpole and laughs with relief, his coat open and his hat waving in his hand.",
    "classic": "last guard at the post"
   },
   {
@@ -432,7 +432,7 @@
   },
   {
    "name": "Sleeping stone guard",
-   "concept": "A huge stone guard sitting fast asleep against a closed tower door, his helmet over his eyes.",
+   "concept": "A huge stone guard sitting fast asleep against a shut door in a stone frame, his helmet over his eyes.",
    "kind": "person",
    "skills": [
     [

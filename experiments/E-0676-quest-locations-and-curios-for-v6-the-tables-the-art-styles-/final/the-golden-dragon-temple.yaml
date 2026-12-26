@@ -181,5 +181,5 @@ curios:
   - [Crafting, carves a claw that fits the keyhole, Work]
   - [Smithing, hammers a piece of iron into a claw that fits, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Red dragon gate, Gold leaf workshop, "Pilgrims' stairs"]
+  rooms: [Gold leaf workshop, "Pilgrims' stairs"]
   after: Both doors stand wide open, with a claw sticking in the keyhole.
