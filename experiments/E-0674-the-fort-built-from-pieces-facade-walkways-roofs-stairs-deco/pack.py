@@ -22,6 +22,4 @@ if __name__ == '__main__':
     h = h.replace(k, 'const SHEETS=' + json.dumps({n: s for n, s in J}, separators=(',', ':')) + ";for(const n in SHEETS){for(const q of SHEETS[n])IM[q[0]]={complete:false};const S=new Image();S.onload=()=>{for(const [u,x,y,w,h] of SHEETS[n]){const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(S,x,y,w,h,0,0,w,h);c.complete=true;c.naturalWidth=w;c.naturalHeight=h;IM[u]=c}};S.src=n+'.webp'}\n" + k)
     open(D + '/index.html', 'w').write(h)
     for n in ('ground', 'land', 'concept', 'plan-strips2', 'drawn-strips2'): shutil.copy(f'{O}/k/{n}.webp', D + '/k')
-    if six:
-        for f in glob.glob(O + '/k/shape-*.webp'): shutil.copy(f, D + '/k')
     print(len(J), 'sheets,', sum(len(f) for _, _, f in os.walk(D)), 'files,', sum(os.path.getsize(os.path.join(a, x)) for a, _, f in os.walk(D) for x in f)//2**20, 'MB')

@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The fort, built from pieces</title>
-<meta name="claude:search" content="A wooden fort in cross-section with five columns of rooms, put together in the page from separate drawn pieces. Move and zoom, hide layers, pull it apart, switch between two and five workers a room, and read how the pieces are made and joined.">
+<meta name="claude:search" content="A wooden fort in cross-section with five columns of rooms, put together in the page from separate drawn pieces. Move and zoom, hide layers, pull it apart, switch between one, two and five workers a room, and read how the pieces are made and joined.">
 <style>
 :root{color-scheme:light dark;--ink:light-dark(#1d2430,#e9edf4);--soft:light-dark(#4d5a6c,#aab6c8);--line:light-dark(#c9d2de,#3a4658);--paper:light-dark(#ffffff,#151b25);--card:light-dark(#f3f6fa,#1e2734);--go:#2f5597}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -14,20 +14,20 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}img{max-width:100%}.pic{border-radius:8px;border:1px solid var(--line);display:block;width:100%}.kit figure{margin:0;background:#8b8f94;border-radius:8px;padding:10px;color:#fff;font-size:14px;display:flex;flex-direction:column;justify-content:space-between}.kit canvas{width:100%;height:130px;object-fit:contain}.kit figcaption{margin-top:6px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
-<h1>The fort, built from pieces</h1><p class="small">Tier 1, 19 rooms in the picked look: big and bold, in two shapes: 9:5 and 6:3. Six pictures are used over and over, every second copy mirrored.</p>
-<nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="side">Side by side</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
+<h1>The fort, built from pieces</h1><p class="small">Tier 1, 19 rooms in the picked look: big and bold, 6:3. Six pictures are used over and over, every second copy mirrored.</p>
+<nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
 <div class="bar"><button data-v="fort">Whole fort</button><button data-v="three">Four rooms</button><button data-v="one">One room</button><span class="small">Drag to move, wheel to zoom.</span><button id="hold">Hold to see the concept art</button></div>
 <div id="wrap"><canvas id="c"></canvas><img id="ref" src="k/concept.webp" alt="The accepted tier 1 concept picture"></div>
-<div class="bar"><b>Workers</b><button id="crew2" class="on">Two (usual)</button><button id="crew5">Five (rare)</button><b>Room shape</b><button id="h800" class="on">9:5</button><button id="h720">6:3</button><b>Look</b><button id="seams">Show the joins</button><button id="depth" class="on">Depth</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
+<div class="bar"><b>Workers a room</b><button id="crew1">1</button><button id="crew2" class="on">2</button><button id="crew5">5</button><b>Look</b><button id="seams">Show the joins</button><button id="depth" class="on">Depth</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
 <div class="bar" id="layers"><b>Layers</b></div>
 </section>
 <section id="side" hidden><!--SIDE--></section>
 <section id="how" hidden><!--HOW--></section>
 <section id="kit" hidden><!--KIT--></section>
 </main><script>
-const D=/*DATA*/null,K=D.kit,P=D.people,N=5,COLS=[0,1,2,3,4];let set='bold',W=1440,crew=2,vw='fort',RH=800,S=RH+64;const TOPS=/^(brace|gable|wing|lid|kind)/,LONG=/^(post|corner)/;   // RH: the room's height; pieces were drawn for 720
+const D=/*DATA*/null,K=D.kit,P=D.people,N=5,COLS=[0,1,2,3,4];let set='bold',W=1440,crew=2,vw='fort',RH=720,S=RH+64;const TOPS=/^(brace|gable|wing|lid|kind)/,LONG=/^(post|corner)/;   // RH: the room's height; pieces were drawn for 720
    // set: how the rooms are drawn; 'before' is the old shape
 const IM={};function im(u){let i=IM[u];if(!i){i=IM[u]=new Image();i.onload=()=>{dirty=true};i.src=u}return i}
 const cv=document.getElementById('c'),g=cv.getContext('2d'),wrap=document.getElementById('wrap');let dirty=true,Z=.2,X=0,Y=0,T0=performance.now();
@@ -47,7 +47,7 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
  for(const f of fs){const F=-f*S,dn=f<0;
   for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W;
    items.push({l:'rooms',u:r?roomPic(r):'k/'+(dn?'empty-down':'empty-up')+'.webp',x,y:F-RH,w:W,h:RH,cell:[c,f],mir:D.cells[c+','+f].mir});
-   if(r){for(const q of [...(crew===2?D.cells[c+','+f].who:D.wide[r].map(q=>D.cells[c+','+f].mir?[q[0],100-q[1],q[2],q[3],1-q[4]]:q))].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:x+(50+(q[1]-50)*Math.max(1,2*RH/W))*W/100,fy:F-RH+q[3]*RH/100,hh:q[2],left:q[4],cell:[c,f]});}
+   if(r){for(const q of [...(crew===1?D.cells[c+','+f].one:crew===2?D.cells[c+','+f].who:D.wide[r].map(q=>D.cells[c+','+f].mir?[q[0],100-q[1],q[2],q[3],1-q[4]]:q))].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:x+(50+(q[1]-50)*Math.max(1,2*RH/W))*W/100,fy:F-RH+q[3]*RH/100,hh:q[2],left:q[4],cell:[c,f]});}
    piece('facade','brace-'+(dn?'deep':'a'),x,F,{full:1});
    if(r&&KIND[r])piece('kind','kind-'+KIND[r],x,F,{full:1});
    if(f===top_(c)&&f>=0){const [n,l,r2]=ROOF(c,f);piece('roof',n,n.startsWith('lid')?x:x+W/2,F,{full:1,x:{clip:[l,r2]}})}}
@@ -140,8 +140,7 @@ const lb=document.getElementById('layers');for(const [k,n] of LAY){const l=docum
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));for(const s of ['demo','side','how','kit'])document.getElementById(s).hidden=s!==b.dataset.t;if(b.dataset.t==='kit')for(const c of document.querySelectorAll('[data-k]')){const i=im('k/'+c.dataset.k+'.webp'),d=()=>{c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0)};if(i.naturalWidth)d();else if(i.addEventListener)i.addEventListener('load',d,{once:true})}});
 const SETS=/*SETS*/[],sb=document.getElementById('sets');function use(k){const old=W;set=k;W=k==='before'?1280:1440;const q=X/old;layout();setWalk();X=q*W;for(const b of sb.querySelectorAll('button'))b.classList.toggle('on',b.dataset.s===k);document.getElementById('note').textContent=SETS.find(s=>s[0]===k)[2]}
 for(const [k,n] of SETS){const b=document.createElement('button');b.dataset.s=k;b.textContent=n;b.onclick=()=>use(k);sb.append(b)}
-const shape=n=>{RH=n;S=RH+64;for(const m of [800,720])document.getElementById('h'+m).classList.toggle('on',m===n);for(const k in CELL)delete CELL[k];for(const k in CS)delete CS[k];layout();setWalk();view(vw)};for(const n of [800,720])document.getElementById('h'+n).onclick=()=>shape(n);
-for(const n of [2,5])document.getElementById('crew'+n).onclick=()=>{crew=n;for(const m of [2,5])document.getElementById('crew'+m).classList.toggle('on',m===n);layout()};
+const shape=n=>{RH=n;S=RH+64;for(const k in CELL)delete CELL[k];for(const k in CS)delete CS[k];layout();setWalk();view(vw)};for(const n of [1,2,5])document.getElementById('crew'+n).onclick=()=>{crew=n;for(const m of [1,2,5])document.getElementById('crew'+m).classList.toggle('on',m===n);layout()};
 layout();setWalk();view('fort');use('bold');view('fort');window.FORTDEMO={view,use,shape,set:(z,x,y)=>{Z=z;X=x;Y=y},ready:()=>Object.values(IM).every(i=>i.complete),apart:v=>{apart=v},depth:v=>{depth=v;layout()},bad:()=>Object.entries(IM).filter(([u,i])=>i.complete&&!i.naturalWidth).map(x=>x[0])};
 let last=0;(function loop(t){if(t-last>32&&!document.getElementById('demo').hidden){last=t;draw(t)}requestAnimationFrame(loop)})(performance.now());
 </script></body></html>

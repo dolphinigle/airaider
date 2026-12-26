@@ -10,7 +10,7 @@ decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
-**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light: "this works" (point 2655). Now the fort's shape is settled before any room is drawn: 9:5 beside 6:3 is on the page and waits for their pick.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
+**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light: "this works" (point 2655). The shape is settled: 6:3 (point 2657); the page has 1, 2 or 5 workers a room and waits for their word on the fort.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
 
 ## Setup
 
@@ -88,4 +88,4 @@ Two buttons on the same fort and a "Side by side" tab. `page3.html` `RH` is the 
 
 ## Next
 
-**The fort first, the rooms after (point 2655).** The designer picks the shape. Then the fort's pieces are finished at that shape (details by kind, decorations, palisade outside, ivy are still round 1's rougher ones), and only then the 101 tier 1 rooms are drawn big and bold in it (`styles.py wide()` has the words; each room needs its wall colour, two people as the usual crew, room for five). Then the method goes into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.
+**The fort first, the rooms after (point 2655).** The shape is picked: 6:3, "far better" (point 2657); 9:5 is off the page (`RH` 800 in `page3.html` still draws it). Workers a room: 1, 2 or 5, nothing between; one alone stands on open floor beside the main thing (`cells()` in `build3.py`). Next the fort's pieces are finished at that shape (details by kind, decorations, palisade outside, ivy are still round 1's rougher ones), and only then the 101 tier 1 rooms are drawn big and bold in it (`styles.py wide()` has the words; each room needs its wall colour, two people as the usual crew, and right with one and five). Then the method goes into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.
