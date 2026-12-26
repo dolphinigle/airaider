@@ -54,4 +54,6 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 
 `shots.mjs`: nothing out of place in nine tabs; `playtest.mjs`: every building opens, press, choose, drag, take off, sort, filter, paint and toggle work. Haiku found the four red buildings and the best place at a look; the bottom row's numbers touched the divider, mended.
 
+**Round 5 (point 2853): the fort's row of cards.** The row "No job" was useless and is gone. Nothing pressed: the buildings over the whole width, the number and the dots beside the icon, and below them the merc row of the fort's screen (`screens/fort-4-one-row.jpg`): dark, round gold-ringed filters in two columns, sort and count over the cards, the wheel or an arrow runs along it, a button hides it. A building pressed: as in round 4. *Claude's:* the row stays dark on this paper screen, as the fort's own does, so it is the same row in both places; its filters are the five of the unit selector; Take off stands beside the count while somebody with a job is in hand (or drag them down to the row).
+
 **Next, on the designer's word:** the layout refined, painted whole; then the Jobs layer.
