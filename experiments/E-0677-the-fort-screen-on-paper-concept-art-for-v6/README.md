@@ -23,3 +23,5 @@ The designer: "save and record then, and update the fort screen" (D-1103 point 2
 **The bar is 48 high now, 60 before (point 2723):** E-0673 `join7.py`, `join6.py`; the screens' sheets begin under it.
 
 Accepted: "look good." (point 2723); saved as `screens/fort-1` to `fort-6`.
+
+**End Week off the bar (point 2729), waits for the designer:** `mock/column.py` moves the goods column down under the hanging board, then `mock/bar.cjs OUT`; the board is `sign()` in E-0675 `mock/bar.py`, its red carving `sign-ew.png` by E-0673 `join5.py`. Haiku: one board, chains whole, first goods row whole, board 8/10. Not saved to `screens/` yet, nor the Embassy, farm and smithy pages renewed.

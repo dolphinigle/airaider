@@ -52,15 +52,15 @@ def bar(v, out, js=None, size=0): # a full bar takes all its numbers one size do
           (row(icon('Company numbers / Control', 40), 4, num(str(K[0])), 7, against(*K), 7, num(str(K[1]), col=INK if hold else RED), 4, icon('Company numbers / Defiance', 40)), f"Control {K[0]} against the thralls' Defiance {K[1]}: {'held' if hold else 'not held'}")],
          [(row(J.ic(1053, 1105, 615, 677, 38), 4, num(v['injured'])), f"{v['injured']} injured"), (row(J.ic(1152, 1204, 611, 674, 40), 4, num(v['leaving'])), f"{v['leaving']} will leave soon")], [(J.ic(1246, 1297, 608, 677, 38), 'Settings')]]
     T = [[i for i in g if not i[1].startswith(v.get('hide', '-'))] for g in T]; T = [g for g in T if g] # what the company does not have yet is left out
-    n = sum(map(len, T)); free = W - B - 2 * E - sum(k.shape[1] for g in T for k, _ in g); w = free / (n - len(T) + 2 * (len(T) - 1)); print(out, 'size', size, 'things', n, 'free', free, 'gap', round(w, 1))
-    wide = w > 34; w = min(w, 34) # few things stand together at the left, only the settings at the right end
+    n = sum(map(len, T)); free = W - B - 2 * E - sum(k.shape[1] for g in T for k, _ in g); w = (free + E - 12) / (n - len(T) + 2 * (len(T) - 1)); print(out, 'size', size, 'things', n, 'free', free, 'gap', round(w, 1))
+    w = min(w, 42) # few things stand together at the left
     if w < 9 and size < 2: return bar(v, out, js, size + 1)
     O = np.asarray(Image.open('raw/look/bar-paper.png').convert('RGB').resize((W, HT), Image.LANCZOS)).astype(float).copy(); x = E; pos = []
     for i, g in enumerate(T):
-        if wide and i == len(T) - 1: x = W - B - E - sum(k.shape[1] for k, _ in g) - w * .5
+        if i == len(T) - 1: x = W - 12 - sum(k.shape[1] for k, _ in g) # the settings: always in the top right corner
         for j, (k, t) in enumerate(g): a = round(x); O[:, a:a + k.shape[1]] *= k; pos.append((a, a + k.shape[1], t)); x += k.shape[1] + (w if j < len(g) - 1 else 0)
         if i < len(T) - 1: c = round(x + w); O[10:HT - 11, c:c + 2] = O[10:HT - 11, c:c + 2] * .45 + np.array([110, 80, 48]) * .55; x += 2 * w
-    O[:, W - B:] = np.asarray(button(B, HT)); Image.fromarray(O.clip(0, 255).astype('u1')).save(f'raw/look/{out}.png'); print([(a, b) for a, b, _ in pos])
+    Image.fromarray(O.clip(0, 255).astype('u1')).save(f'raw/look/{out}.png'); print([(a, b) for a, b, _ in pos])
     if js: json.dump(pos, open(f'raw/look/{js}.json', 'w'))
 if __name__ == '__main__':
     bar(dict(week='14', tier='3', gold='1,240', free='46', dfree='+6', next=(6, 139, 150, 120), grace='2/3', morale='7.5', dmorale='+0.3', manpower='16/18', terror='5.6', dterror='-0.2', captives='3/4', control=12, defiance=9, raid='2', injured='2', leaving='1'), 'w-bar-p', 'w-at')

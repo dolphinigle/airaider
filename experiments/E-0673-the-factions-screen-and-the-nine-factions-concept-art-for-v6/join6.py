@@ -3,7 +3,7 @@ import glob, json, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 from join5 import button, PP, Q
-W, HT, E, B, DH, SH = 1920, 48, 20, 196, 25, 17 # 48 high since D-1103 point 2723 (60 before)
+W, HT, E, B, DH, SH = 1920, 48, 26, 0, 25, 17 # 48 high since D-1103 point 2723 (60 before); no End Week at its end any more: it hangs under the bar on the fort's screen only
 A = dict(p=np.asarray(PP).astype(float), q=np.asarray(Q).astype(float)); PAP = {k: np.median(v[250:370, 700:706].reshape(-1, 3), 0) if k == 'p' else np.median(v[440:470, 1236:1244].reshape(-1, 3), 0) for k, v in A.items()}
 def piece(s, x0, x1, y0, y1, h, dy=0, keep=None): # an ink box brought to h px high -> (factor picture HT high)
     q = A[s][y0 - 2:y1 + 2, x0 - 2:x1 + 2]; k = np.clip(q / PAP[s] / .95, 0, 1); k = k if keep is None else keep(q, k); z = h / (y1 - y0); w, g = max(1, round(k.shape[1] * z)), round(k.shape[0] * z); k = np.stack([np.asarray(Image.fromarray(k[..., i].astype('f4')).resize((w, g), Image.LANCZOS)) for i in range(3)], 2).clip(0, 1); o = np.ones((HT, w, 3)); t = (HT - 3 - g) // 2 + dy; a, b = max(t, 0), min(t + g, HT); o[a:b] = k[a - t:b - t]; return o
