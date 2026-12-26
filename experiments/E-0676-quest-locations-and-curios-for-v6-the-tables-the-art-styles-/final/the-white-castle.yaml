@@ -72,7 +72,7 @@ curios:
   - [Roguery, slides the coins into a sack without one clink, Walk]
   - [Artistry, hums a lullaby while the coins slide into a sack, Work]
   holds: [gold]
-  rooms: ["King's breakfast room", Royal kitchen]
+  rooms: ["King's breakfast room", "Guards' ready room"]
   after: He sleeps on with a smile, his cheek on the bare table.
 - name: Stone lion with box
   concept: A white stone lion sitting upright, one heavy paw resting on a small iron box.
@@ -101,7 +101,7 @@ curios:
   - [Intimidation, "roars out her crimes for the whole castle to hear, and she gives up", Angry]
   holds: [captive]
   rooms: ["Court mages' study", "King's breakfast room"]
-  after: She sits at her desk with a sour face, tied to her chair with red ribbon, with a big wax seal on the knot.
+  after: She sits sourly at her desk, her hands and waist tied to the chair with red ribbon, a big wax seal on the knot.
   classic: evil royal adviser
 - name: Velvet rose tree
   concept: A little rose tree in a white pot, all its big blue roses made of soft, living velvet.
@@ -125,7 +125,7 @@ curios:
   concept: A duchess on a chair, bent nearly double under the weight of twenty thick gold and pearl necklaces.
   kind: person
   skills:
-  - [Doctor, orders her to take the weight off her poor neck at once, Talk]
+  - [Doctor, orders her to wear only a light silk scarf on her poor neck, Talk]
   - [Negotiation, swaps the heavy necklaces for one light silk scarf, Talk]
   holds: [valuable item]
   rooms: [Royal wardrobe, Blue carpet stairs]
@@ -158,14 +158,14 @@ curios:
   rooms: [White courtyard, Castle moat]
   after: Two strong beams under his chest hold him up.
 - name: Royal herald
-  concept: A herald in a blue and gold tabard, his trumpet at his lips, ready to announce the squad to the whole castle.
+  concept: A herald in a blue and gold tabard with an endless scroll, taking a deep breath to announce the squad to the whole castle.
   kind: person
   skills:
   - [Lore, "tells him the squad's full title, and he has to write down all forty names", Talk]
   - [Leadership, "orders him to announce the squad tomorrow, and in writing", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Castle moat, Castle battlements, Blue carpet stairs]
-  after: He writes busily on a long scroll, with his trumpet hanging on his back.
+  after: He sits on the ground with his lips closed and writes busily on his endless scroll.
 - name: Poisoned rose
   concept: One tall dark red rose in a silver pot, green poison dripping from its long thorns.
   kind: thing

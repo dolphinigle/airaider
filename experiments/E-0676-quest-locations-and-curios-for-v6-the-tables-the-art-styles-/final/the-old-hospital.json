@@ -1,0 +1,463 @@
+{
+ "location": "The old hospital",
+ "enemy": "Zombies",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Boarded hospital front",
+   "concept": "A long grey stone hospital with planks over all its windows, wide steps and a row of dead rose bushes.",
+   "ground": "Weedy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Waiting hall",
+   "concept": "A high cold hall with rows of wooden benches, a big stopped clock and a long counter with closed shutters.",
+   "ground": "Worn black tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of iron beds",
+   "concept": "A very long hall with two rows of iron beds and torn white curtains, thin daylight falling through the boarded windows.",
+   "ground": "Scrubbed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hospital ward"
+  },
+  {
+   "name": "Wheelchair corridor",
+   "concept": "A wide green corridor with a long row of old wheelchairs and stretchers parked along its wall.",
+   "ground": "Checkered floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hospital pharmacy",
+   "concept": "A round room with white porcelain jars on its shelves up to the ceiling, and a brass ladder on rails.",
+   "ground": "Black and white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old operating room",
+   "concept": "A white-tiled room with a leather table, trays of saws and a ring of mirrors around one big lamp.",
+   "ground": "White floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Plaster room",
+   "concept": "A bright room with hundreds of white plaster legs, arms and heads on its shelves and hooks.",
+   "ground": "Dusty white boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Porridge kitchen",
+   "concept": "A hospital kitchen with three giant porridge pots, towers of tin bowls and a row of serving hatches.",
+   "ground": "Greasy red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken sun hall",
+   "concept": "A long glass hall with broken panes, a row of deck chairs and brown dead palms in pots.",
+   "ground": "Cracked yellow tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barricaded staircase",
+   "concept": "A grand stone staircase stuffed from top to bottom with beds, cupboards and mattresses.",
+   "ground": "Cold marble slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of the healer",
+   "concept": "A high domed hall with a giant stone healer holding out her hands, and broken beds piled around her feet.",
+   "ground": "Pale marble floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sealed fever ward",
+   "concept": "A vast dark ward behind a torn-open iron gate, its yellow curtains and hundred beds covered in green mould.",
+   "ground": "Stained stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Patient with his bill",
+   "concept": "A zombie in a nightshirt, sitting in a wheelchair with a bag of gold on his knees, still waiting to pay for his treatment.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "writes him a proper bill and thanks him for his patience",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "examines him, tells him that he is cured and hands him the bill",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Boarded hospital front",
+    "Waiting hall"
+   ],
+   "after": "He waves happily with the bill in his hand, and the bag of gold is gone."
+  },
+  {
+   "name": "Box chained to bed",
+   "concept": "An iron hospital bed with a bare mattress, a small locked box fastened to its frame with a thick chain.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "breaks the chain with a hammer and chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the padlock on the chain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wheelchair corridor",
+    "Broken sun hall"
+   ],
+   "after": "The chain hangs down open from the bed frame, and the box is gone."
+  },
+  {
+   "name": "Man in plaster",
+   "concept": "A man standing stiff in white plaster from his neck to his toes, only his bored face looking out.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "cracks the plaster all over with a small hammer",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "chisels him free like a sculptor with a statue",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hall of iron beds",
+    "Old operating room",
+    "Broken sun hall"
+   ],
+   "after": "He stands in a heap of broken plaster, stretching his strong arms and laughing."
+  },
+  {
+   "name": "Quack with green bottles",
+   "concept": "A grinning man in a stained doctor's coat and top hat, sitting on a crate and corking bottles of green water against zombie bites.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "makes him drink his own medicine, and he turns too dizzy to run",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "holds out a straitjacket for him like a fine new coat, and he slips into it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Waiting hall",
+    "Hospital pharmacy"
+   ],
+   "after": "He sits on the crate in a tightly tied straitjacket, his top hat crooked and his face sulky.",
+   "classic": "quack doctor; straitjacket"
+  },
+  {
+   "name": "Mould under glass",
+   "concept": "An old loaf of bread under a glass dome on a small table, grown over with thick mould that glows blue.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "scrapes the glowing mould into a jar with a silver spoon",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows that this mould cures fevers, and lifts it off in one piece",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Hospital pharmacy",
+    "Porridge kitchen"
+   ],
+   "after": "Only a dry grey crust is left under the glass dome."
+  },
+  {
+   "name": "Cart of bandages",
+   "concept": "A white cart piled high with rolled bandages and folded linen.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks out the good linen and rolls it up neatly",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "boils everything clean in a big pot, so that it can be sold",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Hall of iron beds",
+    "Wheelchair corridor"
+   ],
+   "after": "The cart is empty except for one loose end of bandage."
+  },
+  {
+   "name": "Snake on golden staff",
+   "concept": "A green snake coiled tightly around a healer's golden staff, which stands upright in a heavy stone foot.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds it behind the head and unwinds it from the staff",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lays a warm stone beside it, and the snake moves over",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Boarded hospital front",
+    "Waiting hall"
+   ],
+   "after": "The snake lies curled up around the stone foot, and the golden staff is gone."
+  },
+  {
+   "name": "Medicine chest",
+   "concept": "A tall white chest with open doors and a painted red heart, full of bottles, ointments and bandages.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "cleans and bandages everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Lore",
+     "reads the old labels and finds the right medicine for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hall of iron beds",
+    "Old operating room"
+   ],
+   "after": "The doors stand open, and only a few empty bottles are left inside.",
+   "classic": "medicine chest"
+  },
+  {
+   "name": "Hospital bed on wheels",
+   "concept": "A heavy iron hospital bed on four wheels, with a pile of long iron bars on its mattress.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "ties the bars to its front like spears, to roll it into the zombies",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "sharpens the bars and fixes them to its front, to roll it into the zombies",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Boarded hospital front",
+    "Wheelchair corridor",
+    "Porridge kitchen"
+   ],
+   "after": "The bed has a row of sharp iron spikes on its front, ready to be pushed."
+  },
+  {
+   "name": "Jar of giant leeches",
+   "concept": "A glass jar as big as a barrel, its lid lifted by a crowd of fat black leeches that are crawling out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "drives them back with a handful of salt and ties the lid down",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "sits down on the lid with full weight and ties it shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Hospital pharmacy",
+    "Old operating room",
+    "Barricaded staircase"
+   ],
+   "after": "The lid is tied down tightly with rope, and all the leeches are back in the jar.",
+   "classic": "jar of leeches"
+  },
+  {
+   "name": "Howling zombie patient",
+   "concept": "A zombie in a nightshirt on a stool, one leg in thick plaster, howling so loudly that the whole hospital can hear him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "lays his leg up high on a folded blanket, and it stops throbbing",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "makes a soft footrest for his leg out of a rolled-up blanket",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Plaster room",
+    "Broken sun hall"
+   ],
+   "after": "His leg rests high on a rolled-up blanket, and he smiles in silence."
+  },
+  {
+   "name": "Nurse with huge needle",
+   "concept": "A zombie nurse in a white cap with a syringe as long as an arm, beckoning her next patient.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "does twenty press-ups to prove that nobody here is ill",
+     "Work"
+    ],
+    [
+     "Lore",
+     "shows her that nobody from the squad is on her list",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hall of iron beds",
+    "Porridge kitchen",
+    "Barricaded staircase"
+   ],
+   "after": "She nods contentedly, the syringe lowered and a cork on its needle."
+  },
+  {
+   "name": "Quarantine door",
+   "concept": "A heavy iron door in a stone frame, a yellow skull painted on it and three thick beams across it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops through the three beams with an axe",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "breaks the beams with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Wheelchair corridor",
+    "Plaster room",
+    "Barricaded staircase"
+   ],
+   "after": "The door stands wide open, with the broken beams on the ground in front of it."
+  }
+ ]
+}

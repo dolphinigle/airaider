@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Covered bridge",
-   "concept": "A deep green gorge with a narrow wooden bridge crossing it further back, under a long roof of shingles.",
+   "name": "Roofed gorge bridge",
+   "concept": "A wooden bridge with walls, little windows and a long shingle roof, crossing a deep green gorge further back.",
    "ground": "A broad grassy ledge",
    "cover": "outdoors",
    "holds": [
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "name": "Foot of the tower",
+   "name": "Tower without a door",
    "concept": "The bottom of a huge round tower without any door, with broken ladders of every length leaning against it.",
    "ground": "Flat stony ground",
    "cover": "outdoors",
@@ -54,8 +54,8 @@
    ]
   },
   {
-   "name": "Rose tunnel",
-   "concept": "A dim tunnel through rose stems as thick as arms, with pink roses glowing wherever the sun comes in.",
+   "name": "Thorny rose tunnel",
+   "concept": "A dim tunnel through rose stems as thick as arms, with pink roses glowing all along its walls.",
    "ground": "Soft fallen petals",
    "cover": "half covered",
    "holds": [
@@ -114,7 +114,7 @@
    ]
   },
   {
-   "name": "Tower top",
+   "name": "Princess's tower top",
    "concept": "The round top of the tower, with white battlements full of climbing roses and snowy mountains far below on every side.",
    "ground": "Pale round flagstones",
    "cover": "outdoors",
@@ -147,7 +147,7 @@
    ],
    "rooms": [
     "Suitors' path",
-    "Foot of the tower"
+    "Tower without a door"
    ],
    "after": "The iron heart stands open on its post, and it is empty."
   },
@@ -248,9 +248,9 @@
     "material"
    ],
    "rooms": [
-    "Covered bridge",
+    "Roofed gorge bridge",
     "Waterfall ledge",
-    "Rose tunnel"
+    "Thorny rose tunnel"
    ],
    "after": "The shield has a big round hole in its middle, and the tooth is gone."
   },
@@ -275,7 +275,7 @@
    ],
    "rooms": [
     "Hair washing room",
-    "Foot of the tower"
+    "Tower without a door"
    ],
    "after": "The basket is empty except for one torn sheet."
   },
@@ -301,7 +301,7 @@
    "rooms": [
     "Suitors' path",
     "Waterfall ledge",
-    "Rose tunnel"
+    "Thorny rose tunnel"
    ],
    "after": "He still kneels there with his bird's nest, but his fingers are empty."
   },
@@ -358,8 +358,8 @@
    "after": "The barrel is empty except for one bent sword."
   },
   {
-   "name": "Giant lily bouquet",
-   "concept": "A suitor's giant bouquet of white lilies in a vase, higher than a person, puffing out thick clouds of yellow pollen.",
+   "name": "Suitor's giant bouquet",
+   "concept": "A suitor's bouquet in a golden vase, higher than a person, every flower in it puffing out thick clouds of yellow pollen.",
    "kind": "thing",
    "skills": [
     [
@@ -378,10 +378,10 @@
    ],
    "rooms": [
     "Suitors' path",
-    "Covered bridge",
+    "Roofed gorge bridge",
     "Hair washing room"
    ],
-   "after": "The lilies are clean and white, and the yellow clouds are gone."
+   "after": "The flowers are clean and bright, and the yellow clouds are gone."
   },
   {
    "name": "Singing suitor",
@@ -408,25 +408,25 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Foot of the tower",
+    "Tower without a door",
     "Waterfall ledge",
-    "Covered bridge"
+    "Roofed gorge bridge"
    ],
    "after": "He kneels there with his lips pressed together, and the lute hangs on his back."
   },
   {
-   "name": "Worn basket lift",
-   "concept": "A wooden crane with a big basket for visitors, hanging from a rope that is worn down to its last threads.",
+   "name": "Wobbly homemade ladder",
+   "concept": "A suitor's homemade stepladder, twice as high as a person, nailed together from broken ladders and held with silk bows.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "puts in a strong new rope",
+     "ties every joint tight with strong rope",
      "Work"
     ],
     [
      "Survival",
-     "ties on a climbing rope with a good knot",
+     "ties every joint with a climber's knots",
      "Work"
     ]
    ],
@@ -434,10 +434,10 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Foot of the tower",
-    "Covered bridge"
+    "Tower without a door",
+    "Suitors' camp"
    ],
-   "after": "The basket hangs from a thick new rope."
+   "after": "The stepladder stands firm and straight, with thick rope around every joint."
   },
   {
    "name": "Black knight",
@@ -459,7 +459,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Rose tunnel",
+    "Thorny rose tunnel",
     "Tower cellar",
     "Winding stair hall"
    ],

@@ -29,7 +29,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Inside a painting
-  concept: A sunny field and round trees made of thick swirling brush strokes, with a giant golden picture frame around them.
+  concept: A yellow field and round trees made of thick swirling brush strokes, with a giant golden picture frame around them.
   ground: Smooth dried paint
   cover: outdoors
   holds: [fight, curio]
@@ -40,7 +40,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Cottage of seven beds
-  concept: A low, cosy cottage room with seven short beds in a row, a red pointed cap hanging above each of them.
+  concept: A low, cosy cottage with seven short, broad beds in a row, a pickaxe and a red cap hanging above each.
   ground: Painted wooden floorboards
   cover: indoors
   holds: [fight, curio]
@@ -96,8 +96,8 @@ curios:
   concept: A beautiful, cold queen in purple with a high paper crown, dipping red apples into a small pot of green poison.
   kind: person
   skills:
-  - [Negotiation, "tells her that only the fairest of all may stand on this page, and rolls her up in it", Talk]
-  - [Artistry, "asks her to hold still for a portrait, and rolls her up in the paper", Work]
+  - [Negotiation, "unrolls a big sheet that is only for the fairest of all, and rolls her up in it", Talk]
+  - [Artistry, "unrolls a big sheet for her portrait, and rolls her up in it", Work]
   holds: [captive]
   rooms: [Pop-up forest, Cardboard village]
   after: She stands rolled up in a big sheet of paper tied with ribbon, only her furious face and her roped hands looking out.

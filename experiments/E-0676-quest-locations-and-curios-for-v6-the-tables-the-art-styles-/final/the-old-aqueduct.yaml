@@ -13,7 +13,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Valley vineyard
-  concept: A sunny slope with straight rows of green vines, climbing up to a broken stone arch.
+  concept: A slope with straight rows of green vines, climbing up to a broken stone arch.
   ground: Dry stony earth
   cover: outdoors
   holds: [fight, curio]
@@ -100,8 +100,7 @@ curios:
   - [Leadership, "calls the villagers together against her, and she gives up", Talk]
   holds: [captive]
   rooms: [Cottages under the arches, Village fountain square]
-  after: She sits backwards on the donkey with her hands roped together, and the villagers' things are gone from its back.
-  classic: sitting backwards on a donkey
+  after: She stands facing the donkey's tail, roped to its empty saddle by her waist and wrists, and the villagers' things are gone.
 - name: Glowing grapevine
   concept: An ancient, crooked grapevine on a wooden post, its heavy grapes glowing purple like little lamps.
   kind: thing
@@ -125,20 +124,20 @@ curios:
   concept: An ancient golden helmet on a block of stone, used by some farmer as a pot for red geraniums.
   kind: thing
   skills:
-  - [Lore, "knows a hero's helmet when it holds flowers, and swaps it for a clay pot", Work]
+  - [Lore, "knows the old hero's helmet at once and swaps it for a clay pot", Work]
   - [Nature, "moves the geraniums into a clay pot, roots and all", Work]
   holds: [valuable item]
   rooms: [Cottages under the arches, Village fountain square, Old water channel]
   after: The red geraniums stand on the block of stone in a plain clay pot.
-- name: Village bread oven
-  concept: A round clay oven on a stone base, with golden loaves inside and a long wooden shovel leaning on it.
+- name: Grape pickers' lunch
+  concept: An upturned barrel as a table, with fresh bread, a wheel of cheese, olives and sausages for the grape pickers.
   kind: thing
   skills:
-  - [Cooking, takes the loaves out at the right moment and shares them with honey, "Work, then all Rest"]
-  - [Survival, rakes the embers aside and bakes bread for everyone, "Work, then all Rest"]
+  - [Cooking, makes a fat sandwich for everyone, "Work, then all Rest"]
+  - [Survival, adds wild herbs from the meadow and shares it all out, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Village fountain square, Cottages under the arches]
-  after: The oven is dark and empty, with a few crumbs on the wooden shovel.
+  rooms: [Village fountain square, Valley vineyard]
+  after: Only crumbs, olive stones and a rind of cheese are left on the barrel.
 - name: Chatty washerwoman
   concept: A merry catfolk woman at a tub full of knights' trousers, waving everybody closer to tell all about their owners.
   kind: person

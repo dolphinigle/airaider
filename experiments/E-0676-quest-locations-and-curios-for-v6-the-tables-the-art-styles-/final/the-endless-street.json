@@ -1,0 +1,461 @@
+{
+ "location": "The endless street",
+ "enemy": "Zombies",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Crooked lamp street",
+   "concept": "A straight street of broken houses and crooked green lamp posts that runs on until it is too small to see.",
+   "ground": "Cracked cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Leaning house lane",
+   "concept": "A narrow lane of tall thin houses that lean over so far that their chimneys touch.",
+   "ground": "Flat grey cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead butcher's shop",
+   "concept": "A shop tiled in red and white, with rows of empty iron hooks, a giant chopping block and a broken window.",
+   "ground": "Sawdust on tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "butcher's"
+  },
+  {
+   "name": "Row of black hearses",
+   "concept": "A row of black hearses with glass sides and dusty feather plumes, waiting without horses in front of dark houses.",
+   "ground": "Wet black cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low street tunnel",
+   "concept": "A long brick tunnel where the street runs on under the houses, with a green lamp every few steps.",
+   "ground": "Damp cobbles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Corridor of front doors",
+   "concept": "An endless corridor with nothing but front doors, each with its own doorstep, doorbell and letterbox.",
+   "ground": "A dusty green carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Office of the dead",
+   "concept": "A huge gloomy office with rows of desks, towers of yellow paper and ropes for a very long queue.",
+   "ground": "Ink-stained tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green lamp tavern",
+   "concept": "A crooked tavern with green lamps over its bar, dusty bottles and seven clocks that all show another time.",
+   "ground": "Sticky floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken-off street",
+   "concept": "A place where the street breaks off, its cobbles, lamp posts and half a house floating away into the green sky.",
+   "ground": "The last firm cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Withered street market",
+   "concept": "A row of crooked market stalls with torn awnings, grey cabbages and dead flowers.",
+   "ground": "Flat worn paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great green lamp",
+   "concept": "A round square with a lamp post as high as a tower, its green light shining on hundreds of empty windows.",
+   "ground": "Wide round paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Street in the sky",
+   "concept": "A place where the street bends up like a wave and runs on overhead, its houses hanging upside down.",
+   "ground": "Smooth level cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Zombie street fiddler",
+   "concept": "A zombie in a patched coat scratching terribly on his fiddle, a hat full of gold coins at his feet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays a duet with him, and he gives the whole hat away",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "takes the coins as pay for listening to the very end",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Crooked lamp street",
+    "Low street tunnel"
+   ],
+   "after": "He bows happily with his fiddle under his arm, and the hat is empty."
+  },
+  {
+   "name": "Zombie in a dustbin",
+   "concept": "A grumpy zombie looking out of a round dustbin, the lid on his head and a small locked box in his arms.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "swaps the box for a very old fish",
+     "Talk"
+    ],
+    [
+     "Athletics",
+     "pulls the box out of his arms and gives him an old fish for it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Leaning house lane",
+    "Withered street market"
+   ],
+   "after": "He sits in his dustbin and hugs an old fish."
+  },
+  {
+   "name": "Postman with worn boots",
+   "concept": "A wolfkin man in a postman's blue coat, sitting on his full letter bag, his toes looking out of his worn-out boots.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "nails thick new soles under his boots",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "patches his boots and sews on new soles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Crooked lamp street",
+    "Corridor of front doors"
+   ],
+   "after": "He sits on the letter bag with a big grin and holds up his mended boots."
+  },
+  {
+   "name": "Green lamp lighter",
+   "concept": "A man in a long black coat on a short ladder, filling a crooked street lamp with green oil that wakes the dead.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he climbs down with his hands up",
+     "Angry"
+    ],
+    [
+     "Ranged",
+     "shoots the oil can out of his hand, and he gives up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Leaning house lane",
+    "Broken-off street"
+   ],
+   "after": "He stands tied to his own lamp post with rope, his wrists bound and the oil can on his head like a hat."
+  },
+  {
+   "name": "Fallen green lamp",
+   "concept": "The big iron head of a street lamp lying on a heap of cobbles, its thick glass still glowing green.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends the iron frame open and takes out the glowing glass",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts the glowing glass out of its frame with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Row of black hearses",
+    "Broken-off street"
+   ],
+   "after": "Only the dark, empty iron frame is left on the heap of cobbles."
+  },
+  {
+   "name": "Butcher's ham stand",
+   "concept": "An iron stand with hooks, hung all over with smoked hams and long strings of sausages.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes them and packs up everything that is still good",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps them in cloth with salt, so that they keep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Dead butcher's shop",
+    "Green lamp tavern"
+   ],
+   "after": "The iron hooks of the stand are bare."
+  },
+  {
+   "name": "Zombie waiting for coach",
+   "concept": "A zombie gentleman with a suitcase on a small bench, staring at his golden pocket watch, a hundred years too early or too late.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "draws him a beautiful coach ticket, and he pays with the watch",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how the old coach tickets looked and writes him one for the watch",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Row of black hearses",
+    "Office of the dead",
+    "Withered street market"
+   ],
+   "after": "He sits on the bench smiling, a coach ticket in his hand and no watch."
+  },
+  {
+   "name": "Fat black cat",
+   "concept": "A black cat as big as a sofa, curled up on a heap of cushions and purring.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its chin, and everyone rests against its warm fur",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "knows that purring heals, and lets everyone lie down against it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Corridor of front doors",
+    "Green lamp tavern"
+   ],
+   "after": "The cat lies on its back on the cushions, smiling, with all four paws in the air.",
+   "classic": "black cat"
+  },
+  {
+   "name": "Tub of brains",
+   "concept": "A butcher's wooden tub full of pink brains, with a big fork stuck in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fries them, and the smell lures half of the zombies away",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "throws them far down the street, and half of the zombies run after them",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Dead butcher's shop",
+    "Green lamp tavern"
+   ],
+   "after": "The tub is empty, and only the big fork is left in it."
+  },
+  {
+   "name": "Flock of zombie pigeons",
+   "concept": "A dozen bald grey pigeons with red eyes, crowded together on a park bench and staring hungrily.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lures them away with a long trail of bread crumbs",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "claps and roars until they all fly off",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Row of black hearses",
+    "Low street tunnel",
+    "Withered street market"
+   ],
+   "after": "The park bench is empty except for a few grey feathers."
+  },
+  {
+   "name": "Squad's wanted posters",
+   "concept": "A notice board on two posts, covered with wanted posters that show the faces of the squad.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints beards and big noses on all the faces, until nobody can recognise them",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "turns everyone into somebody else with black ink, beards and big noses",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Crooked lamp street",
+    "Office of the dead"
+   ],
+   "after": "All the faces on the posters have thick black beards and big noses.",
+   "classic": "notice board with wanted posters"
+  },
+  {
+   "name": "Ghoul at dinner",
+   "concept": "A thin, hairless ghoul with long claws and a white napkin, sitting at a small table with one bare bone and eyeing the squad hungrily.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "roasts a huge joint of meat for him",
+     "Work"
+    ],
+    [
+     "Survival",
+     "gives him the smoked ham from the travel bags",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Dead butcher's shop",
+    "Green lamp tavern"
+   ],
+   "after": "He leans back asleep with a round belly, the napkin over his face and two bare bones on the table.",
+   "classic": "hungry ghoul at a meal"
+  },
+  {
+   "name": "Zombie street guard",
+   "concept": "A broad zombie guard with a halberd, standing behind a heavy chain between two iron posts and letting nobody through.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "relieves him of his duty in the voice of a captain",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "blesses him for his long watch and tells him that he may rest",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Crooked lamp street",
+    "Corridor of front doors",
+    "Broken-off street"
+   ],
+   "after": "The chain hangs open, and he sleeps leaning against one of the posts."
+  }
+ ]
+}

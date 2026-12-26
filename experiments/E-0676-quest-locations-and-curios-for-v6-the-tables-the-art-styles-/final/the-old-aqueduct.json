@@ -25,7 +25,7 @@
   },
   {
    "name": "Valley vineyard",
-   "concept": "A sunny slope with straight rows of green vines, climbing up to a broken stone arch.",
+   "concept": "A slope with straight rows of green vines, climbing up to a broken stone arch.",
    "ground": "Dry stony earth",
    "cover": "outdoors",
    "holds": [
@@ -227,8 +227,7 @@
     "Cottages under the arches",
     "Village fountain square"
    ],
-   "after": "She sits backwards on the donkey with her hands roped together, and the villagers' things are gone from its back.",
-   "classic": "sitting backwards on a donkey"
+   "after": "She stands facing the donkey's tail, roped to its empty saddle by her waist and wrists, and the villagers' things are gone."
   },
   {
    "name": "Glowing grapevine",
@@ -290,7 +289,7 @@
    "skills": [
     [
      "Lore",
-     "knows a hero's helmet when it holds flowers, and swaps it for a clay pot",
+     "knows the old hero's helmet at once and swaps it for a clay pot",
      "Work"
     ],
     [
@@ -310,18 +309,18 @@
    "after": "The red geraniums stand on the block of stone in a plain clay pot."
   },
   {
-   "name": "Village bread oven",
-   "concept": "A round clay oven on a stone base, with golden loaves inside and a long wooden shovel leaning on it.",
+   "name": "Grape pickers' lunch",
+   "concept": "An upturned barrel as a table, with fresh bread, a wheel of cheese, olives and sausages for the grape pickers.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "takes the loaves out at the right moment and shares them with honey",
+     "makes a fat sandwich for everyone",
      "Work, then all Rest"
     ],
     [
      "Survival",
-     "rakes the embers aside and bakes bread for everyone",
+     "adds wild herbs from the meadow and shares it all out",
      "Work, then all Rest"
     ]
    ],
@@ -330,9 +329,9 @@
    ],
    "rooms": [
     "Village fountain square",
-    "Cottages under the arches"
+    "Valley vineyard"
    ],
-   "after": "The oven is dark and empty, with a few crumbs on the wooden shovel."
+   "after": "Only crumbs, olive stones and a rind of cheese are left on the barrel."
   },
   {
    "name": "Chatty washerwoman",

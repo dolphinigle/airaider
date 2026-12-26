@@ -128,18 +128,18 @@
  ],
  "curios": [
   {
-   "name": "Greased pole",
-   "concept": "A smooth wooden pole, twice as high as a person and shiny with grease, with a purse of gold and a ham at its top.",
+   "name": "Straw dragon with purse",
+   "concept": "A big straw dragon on wheels with a fat purse of gold in its open jaws, for the knights to hit with their lances.",
    "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "rubs both hands with sand and climbs up",
-     "Work"
+     "Melee",
+     "runs at it with a lance and knocks the purse out",
+     "Attack"
     ],
     [
      "Ranged",
-     "shoots through the string of the purse",
+     "shoots the purse out of its jaws",
      "Attack"
     ]
    ],
@@ -147,14 +147,15 @@
     "gold"
    ],
    "rooms": [
-    "Balcony square",
-    "Archery range"
+    "Jousters' practice yard",
+    "Archery range",
+    "Jousting field"
    ],
-   "after": "The purse is gone, and only the ham still hangs at the top of the pole."
+   "after": "The straw dragon's jaws are empty, with loose straw sticking out of its nose."
   },
   {
    "name": "Box under an anvil",
-   "concept": "A heavy black anvil standing on a thick block of wood, a small iron box squeezed flat under one end of it.",
+   "concept": "A heavy black anvil standing on a thick block of wood, a small iron box wedged under one end of it.",
    "kind": "thing",
    "skills": [
     [
@@ -214,7 +215,7 @@
     ],
     [
      "Smithing",
-     "offers to fit his armour, and rivets his iron gloves together",
+     "offers to fit his armour, and chains his iron gloves together",
      "Work"
     ]
    ],
@@ -409,7 +410,7 @@
   },
   {
    "name": "Archer with foggy glasses",
-   "concept": "A cheerful archer in thick, foggy glasses, his bow in his hand and his own arrows stuck in his hat, boot and lunch basket.",
+   "concept": "A cheerful archer in thick, foggy glasses, a bow in his hand and his own arrows stuck in his hat, sleeve and lunch basket.",
    "kind": "person",
    "skills": [
     [

@@ -24,12 +24,12 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Giant banana grove
-  concept: A sunny grove of banana plants with leaves as big as sails, and hills of empty banana skins between them.
+  concept: A grove of banana plants with leaves as big as sails, and hills of empty banana skins between them.
   ground: Soft brown earth
   cover: outdoors
   holds: [fight, curio]
 - name: Dark fern gully
-  concept: A deep, narrow gully with ferns like umbrellas on its walls, and only a thin strip of light far above.
+  concept: A deep, narrow gully with ferns like umbrellas on its walls, and only a thin strip of sky far above.
   ground: Damp black earth
   cover: outdoors
   holds: [fight, curio]
@@ -88,7 +88,7 @@ curios:
   kind: person
   skills:
   - [Leadership, offers her a crew that can talk back, Talk]
-  - [Roguery, wins her at cards from the coconut, Work]
+  - [Roguery, "beats even the coconut at cards, and she joins the winner", Work]
   holds: [recruit]
   rooms: [Beach below the skull, Ship in the jungle]
   after: She stands there grinning, with her bag over her shoulder and the coconut under her arm.
@@ -170,7 +170,7 @@ curios:
   concept: A spider as big as a cow, black with a white skull on its fat back, rearing up with dripping fangs.
   kind: animal
   skills:
-  - [Melee, hits its front legs until it gives up, Attack]
+  - [Melee, strikes it down before it can bite, Attack]
   - [Ranged, shoots it between the eyes from a safe distance, Attack]
   holds: ["danger: one injury"]
   rooms: ["Skull's nose cave", Dark fern gully]

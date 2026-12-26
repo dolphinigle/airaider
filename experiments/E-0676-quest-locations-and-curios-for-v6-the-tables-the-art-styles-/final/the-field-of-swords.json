@@ -45,7 +45,7 @@
    ]
   },
   {
-   "name": "Shield oak",
+   "name": "Oak of shields",
    "concept": "One huge old oak standing all alone, with a hundred painted shields hanging in its branches.",
    "ground": "Flat bare earth",
    "cover": "outdoors",
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "name": "Pilgrims' shelter",
+   "name": "Pilgrims' resting place",
    "concept": "A long open shed with stone benches, a row of walking sticks, and little wax swords hanging from its beams.",
    "ground": "Swept stone slabs",
    "cover": "half covered",
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Shield oak",
+    "Oak of shields",
     "Cold sword forge",
     "Road of stone knights"
    ],
@@ -198,7 +198,7 @@
    ],
    "rooms": [
     "Cold sword forge",
-    "Pilgrims' shelter"
+    "Pilgrims' resting place"
    ],
    "after": "He grins with the shining sword on his shoulder, and his cloth lies on the rusty ones."
   },
@@ -222,7 +222,7 @@
     "captive"
    ],
    "rooms": [
-    "Pilgrims' shelter",
+    "Pilgrims' resting place",
     "Gate of crossed swords"
    ],
    "after": "He stands locked in the pillory by his neck and both wrists, with a price tag hanging from one pointed ear.",
@@ -273,7 +273,7 @@
     "goods"
    ],
    "rooms": [
-    "Pilgrims' shelter",
+    "Pilgrims' resting place",
     "White hill chapel"
    ],
    "after": "The rack is bare, with a few green herbs left on its boards."
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Shield oak",
+    "Oak of shields",
     "White hill chapel",
     "Gate of crossed swords"
    ],
@@ -307,17 +307,17 @@
   },
   {
    "name": "Blessing stone lady",
-   "concept": "A white stone lady on a low pedestal, holding out both hands, with warm golden light dripping from her fingers.",
+   "concept": "A white stone lady in armour, holding out her upturned shield like a bowl, full to the edge with warm golden light.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "kneels down with everyone under her hands and prays",
+     "kneels down with everyone and prays, and the light flows over them",
      "Work, then all Rest"
     ],
     [
      "Doctor",
-     "holds everyone's wounds under the golden light",
+     "washes everyone's wounds in the golden light",
      "Work, then all Rest"
     ]
    ],
@@ -329,7 +329,7 @@
     "Knights' graveyard",
     "Pond of swords"
    ],
-   "after": "She stands there with a small smile, and the light on her hands has gone out.",
+   "after": "She holds out her shield with a small smile, and it is empty and dark.",
    "classic": "blessing statue"
   },
   {
@@ -353,24 +353,24 @@
    ],
    "rooms": [
     "Gate of crossed swords",
-    "Shield oak",
+    "Oak of shields",
     "Helmet crypt"
    ],
    "after": "The handprints in the stone are dark and grey."
   },
   {
-   "name": "Lightning sword",
-   "concept": "A tall black sword stuck in a heap of stones, lightning jumping from its hilt to the ground on all sides.",
+   "name": "Banner full of lightning",
+   "concept": "An old war banner of thin iron on a tall pole in a heap of stones, lightning jumping from it to all sides.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "hangs an iron chain on the hilt, which leads the lightning into the ground",
+     "hangs an iron chain on it, which leads the lightning into the ground",
      "Work"
     ],
     [
      "Alchemy",
-     "knows that iron leads lightning away, and hangs a chain on the hilt",
+     "knows that iron leads lightning away, and hangs a chain on it",
      "Work"
     ]
    ],
@@ -382,7 +382,7 @@
     "Pond of swords",
     "Gate of crossed swords"
    ],
-   "after": "An iron chain hangs from the hilt down to the ground, and the lightning is gone."
+   "after": "An iron chain hangs from the banner down to the ground, and the lightning is gone."
   },
   {
    "name": "Ravens on a helmet",
@@ -432,7 +432,7 @@
     "Knights' graveyard",
     "Helmet crypt"
    ],
-   "after": "He sits with his back against the gravestone, smiling, and his sword lies in the grass.",
+   "after": "He sits with his back against the gravestone, smiling, and his sword lies on the ground beside him.",
    "classic": "one who guards a grave"
   },
   {

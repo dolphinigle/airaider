@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Stag gate",
-   "concept": "Two tall white gateposts with a bronze stag on each, and a sunny beech forest behind them.",
+   "concept": "Two tall white gateposts with a bronze stag on each, and a tall beech forest behind them.",
    "ground": "Raked yellow sand",
    "cover": "outdoors",
    "holds": [
@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Fern hollow",
-   "concept": "A narrow hollow full of ferns as high as a person, with a few thin sunbeams falling through thick leaves.",
+   "name": "Sunken lane",
+   "concept": "A sunken lane between steep banks of roots, moss and ferns, the treetops closed above it like a green roof.",
    "ground": "Soft brown leaves",
    "cover": "outdoors",
    "holds": [
@@ -75,7 +75,7 @@
   },
   {
    "name": "Royal picnic glade",
-   "concept": "A sunny clearing with a blue silk pavilion and a very long table laid with white linen, silver and candlesticks.",
+   "concept": "A wide clearing with a blue silk pavilion and a very long table laid with white linen, silver and candlesticks.",
    "ground": "Soft mown grass",
    "cover": "outdoors",
    "holds": [
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Fern hollow",
+    "Sunken lane",
     "King's oak",
     "Royal riding path"
    ],
@@ -223,7 +223,7 @@
     "captive"
    ],
    "rooms": [
-    "Fern hollow",
+    "Sunken lane",
     "Forest brook"
    ],
    "after": "He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.",
@@ -276,7 +276,7 @@
    ],
    "rooms": [
     "Lodge kitchen",
-    "King's oak"
+    "Royal picnic glade"
    ],
    "after": "The frame is bare, with only its iron hooks left.",
    "classic": "hanging hams"
@@ -376,7 +376,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Fern hollow",
+    "Sunken lane",
     "Royal riding path",
     "Stag gate"
    ],

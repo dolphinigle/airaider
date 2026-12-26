@@ -23,7 +23,7 @@ rooms:
   ground: Mown green grass
   cover: outdoors
   holds: [fight, curio]
-- name: Shield oak
+- name: Oak of shields
   concept: One huge old oak standing all alone, with a hundred painted shields hanging in its branches.
   ground: Flat bare earth
   cover: outdoors
@@ -33,7 +33,7 @@ rooms:
   ground: A flat mossy bank
   cover: outdoors
   holds: [fight, curio]
-- name: Pilgrims' shelter
+- name: Pilgrims' resting place
   concept: A long open shed with stone benches, a row of walking sticks, and little wax swords hanging from its beams.
   ground: Swept stone slabs
   cover: half covered
@@ -71,7 +71,7 @@ curios:
   - [Smithing, heats the blade until it slides out of the lid, Work]
   - [Melee, knocks the sword out with one heavy blow, Attack]
   holds: [gold]
-  rooms: [Shield oak, Cold sword forge, Road of stone knights]
+  rooms: [Oak of shields, Cold sword forge, Road of stone knights]
   after: The lid is open with a long slit in it, and the chest is empty.
 - name: Cross with a door
   concept: A thick stone cross with a small barred iron door in its foot, a little box behind the bars.
@@ -89,7 +89,7 @@ curios:
   - [Leadership, "tells him that a good sword is for fighting, not for polishing", Talk]
   - [Negotiation, promises him that he will only ever have to polish one sword, Talk]
   holds: [recruit]
-  rooms: [Cold sword forge, "Pilgrims' shelter"]
+  rooms: [Cold sword forge, "Pilgrims' resting place"]
   after: He grins with the shining sword on his shoulder, and his cloth lies on the rusty ones.
 - name: Holy sword seller
   concept: A grinning elf man beside an old wooden pillory, which he has hung full of stolen holy swords with price tags.
@@ -98,7 +98,7 @@ curios:
   - [Roguery, creeps up and shuts the pillory over his neck and hands, Walk]
   - [Negotiation, "asks if the pillory is for sale too, and he shows how well it fits", Talk]
   holds: [captive]
-  rooms: ["Pilgrims' shelter", Gate of crossed swords]
+  rooms: ["Pilgrims' resting place", Gate of crossed swords]
   after: He stands locked in the pillory by his neck and both wrists, with a price tag hanging from one pointed ear.
   classic: pillory
 - name: Giant's sword point
@@ -117,7 +117,7 @@ curios:
   - [Cooking, taps the cheeses and wraps up the ripe ones, Work]
   - [Survival, packs them in cool wet leaves for the road, Work]
   holds: [goods]
-  rooms: ["Pilgrims' shelter", White hill chapel]
+  rooms: ["Pilgrims' resting place", White hill chapel]
   after: The rack is bare, with a few green herbs left on its boards.
 - name: Sword in the stone
   concept: A shining sword stuck in a white stone up to its hilt, with dozens of torn gloves lying around it.
@@ -126,18 +126,18 @@ curios:
   - [Lore, reads the worn words on the stone and turns the sword instead of pulling, Work]
   - [Athletics, pulls and pulls until it gives, Work]
   holds: [valuable item]
-  rooms: [Shield oak, White hill chapel, Gate of crossed swords]
+  rooms: [Oak of shields, White hill chapel, Gate of crossed swords]
   after: Only a narrow empty slot is left in the stone, with the torn gloves around it.
   classic: sword in the stone
 - name: Blessing stone lady
-  concept: A white stone lady on a low pedestal, holding out both hands, with warm golden light dripping from her fingers.
+  concept: A white stone lady in armour, holding out her upturned shield like a bowl, full to the edge with warm golden light.
   kind: thing
   skills:
-  - [Spirit, kneels down with everyone under her hands and prays, "Work, then all Rest"]
-  - [Doctor, "holds everyone's wounds under the golden light", "Work, then all Rest"]
+  - [Spirit, "kneels down with everyone and prays, and the light flows over them", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds in the golden light", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [White hill chapel, "Knights' graveyard", Pond of swords]
-  after: She stands there with a small smile, and the light on her hands has gone out.
+  after: She holds out her shield with a small smile, and it is empty and dark.
   classic: blessing statue
 - name: Knights' oath stone
   concept: A waist-high stone with many handprints worn deep into its top, each of them glowing softly gold.
@@ -146,17 +146,17 @@ curios:
   - [Spirit, "lays everyone's hands in the prints and speaks the oath, and their courage grows", Work]
   - [Lore, knows the old oath by heart and lets everyone swear it on the stone, Work]
   holds: [next fight easier]
-  rooms: [Gate of crossed swords, Shield oak, Helmet crypt]
+  rooms: [Gate of crossed swords, Oak of shields, Helmet crypt]
   after: The handprints in the stone are dark and grey.
-- name: Lightning sword
-  concept: A tall black sword stuck in a heap of stones, lightning jumping from its hilt to the ground on all sides.
+- name: Banner full of lightning
+  concept: An old war banner of thin iron on a tall pole in a heap of stones, lightning jumping from it to all sides.
   kind: thing
   skills:
-  - [Smithing, "hangs an iron chain on the hilt, which leads the lightning into the ground", Work]
-  - [Alchemy, "knows that iron leads lightning away, and hangs a chain on the hilt", Work]
+  - [Smithing, "hangs an iron chain on it, which leads the lightning into the ground", Work]
+  - [Alchemy, "knows that iron leads lightning away, and hangs a chain on it", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Field of old swords, Pond of swords, Gate of crossed swords]
-  after: An iron chain hangs from the hilt down to the ground, and the lightning is gone.
+  after: An iron chain hangs from the banner down to the ground, and the lightning is gone.
 - name: Ravens on a helmet
   concept: Three big ravens on an old helmet on a post, croaking so loudly that the whole hill can hear them.
   kind: animal
@@ -174,7 +174,7 @@ curios:
   - [Lore, reads the gravestone and greets his friend by name, Talk]
   holds: ["danger: one injury"]
   rooms: ["Knights' graveyard", Helmet crypt]
-  after: He sits with his back against the gravestone, smiling, and his sword lies in the grass.
+  after: He sits with his back against the gravestone, smiling, and his sword lies on the ground beside him.
   classic: one who guards a grave
 - name: Kneeling stone knight
   concept: A big living stone knight with glowing eyes, down on one knee, holding his long sword across the way like a barrier.

@@ -2,7 +2,7 @@ location: The lake castle
 enemy: Western Kingdom
 land: Waterside
 rooms:
-- name: Reed shore
+- name: Shore of tall reeds
   concept: A shore of tall green reeds, with a small grey castle on its island far out in the clear lake.
   ground: Firm pale sand
   cover: outdoors
@@ -18,7 +18,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Water lily bay
-  concept: A still bay covered with white water lilies, with the round towers of the castle mirrored between them.
+  concept: A still bay full of white water lilies, with a little blue bathing hut on stilts in the middle.
   ground: Flat shore rocks
   cover: outdoors
   holds: [fight, curio]
@@ -47,7 +47,7 @@ rooms:
   ground: Dark blue tiles
   cover: indoors
   holds: [fight, curio]
-- name: Castle chapel
+- name: Blue lake chapel
   concept: A small grey chapel with tall windows of plain blue glass, full of moving light from the lake.
   ground: Smooth pale flagstones
   cover: indoors
@@ -71,7 +71,7 @@ curios:
   - [Cooking, trades him a bucket of good bread bait for the gold, Work]
   - [Negotiation, talks him into swapping his bucket for one full of bread bait, Talk]
   holds: [gold]
-  rooms: [Blue boat landing, Water lily bay, Reed shore]
+  rooms: [Blue boat landing, Water lily bay, Shore of tall reeds]
   after: He fishes on happily, with a bucket of bread balls beside him.
 - name: Stone couple with box
   concept: A stone knight and his lady on a stone bench, holding a small iron box together on their knees.
@@ -80,7 +80,7 @@ curios:
   - [Spirit, "blesses the two, and their stone hands let go of the box", Attack]
   - [Mining, chips the box free with a small hammer, Work]
   holds: [loot box]
-  rooms: [Castle chapel, Island castle yard]
+  rooms: [Blue lake chapel, Island castle yard]
   after: They sit there hand in hand, and the box is gone.
 - name: Man with swan's wing
   concept: A handsome man in a white shirt sitting on a rock, one of his arms still a big white swan's wing.
@@ -89,7 +89,7 @@ curios:
   - [Magic, lifts the last piece of the spell, Attack]
   - [Tailoring, "sews him a shirt of nettles, which breaks swan spells", Work]
   holds: [recruit]
-  rooms: [Water lily bay, Island castle yard, Reed shore]
+  rooms: [Water lily bay, Island castle yard, Shore of tall reeds]
   after: He sits laughing on the rock and looks at his two good hands, with white feathers all around him.
 - name: Royal swan counter
   concept: A stiff man in white velvet and a hat like a swan, with a spyglass and a long list, counting the King's swans.
@@ -98,18 +98,18 @@ curios:
   - [Roguery, "creeps up from behind, pulls the hat over his eyes and ropes his hands", Walk]
   - [Leadership, "orders him in the King's name to hold out his hands", Talk]
   holds: [captive]
-  rooms: [Low arch bridge, Reed shore, Water gate]
+  rooms: [Low arch bridge, Shore of tall reeds, Water gate]
   after: He stands there stiff and offended, his hands roped together and the swan hat pulled down over his eyes.
   classic: roped hands
-- name: Standing water
-  concept: A pillar of clear lake water, higher than a person, standing upright all by itself with little silver fish in it.
+- name: Crystal-covered anchor
+  concept: An old iron anchor standing in a heap of lake stones, overgrown with clear blue crystals as long as fingers.
   kind: thing
   skills:
-  - [Alchemy, draws the magic water off into bottles, Work]
-  - [Magic, freezes the upper part and breaks it off, Attack]
+  - [Alchemy, loosens the crystals with a few drops of vinegar, Work]
+  - [Mining, taps the crystals off with a small hammer, Work]
   holds: [material]
-  rooms: [Room below the lake, Royal barge house, Castle chapel]
-  after: Only a knee-high piece of the pillar is left, with the little fish swimming in it.
+  rooms: [Royal barge house, Shore of tall reeds, Room below the lake]
+  after: Only the bare, rusty anchor is left, without a single crystal.
 - name: Sacks of swan down
   concept: A handcart with three fat sacks, so full of white swan down that it bursts out at every seam.
   kind: thing
@@ -126,7 +126,7 @@ curios:
   - [Roguery, opens the three small locks one by one, Work]
   - [Smithing, unscrews the iron lid and lifts the sword out, Work]
   holds: [valuable item]
-  rooms: [Room below the lake, Castle chapel]
+  rooms: [Room below the lake, Blue lake chapel]
   after: The lid of the case is open, and nothing but water is in it.
   classic: magic sword in a case
 - name: Doctor with leeches
@@ -164,17 +164,17 @@ curios:
   - [Athletics, throws the stick far away until the dog is tired, Work]
   - [Animal Handling, plays with it and teaches it to be quiet, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Blue boat landing, Reed shore, Island castle yard]
+  rooms: [Blue boat landing, Shore of tall reeds, Island castle yard]
   after: It lies there happily and silently, with the stick between its teeth.
-- name: Giant pike in tub
-  concept: A wooden tub with a giant pike in it, its open jaws full of teeth snapping over the edge.
+- name: Armour full of crayfish
+  concept: A rusty suit of armour fished out of the lake, big crayfish snapping their claws from its visor, gloves and knees.
   kind: animal
   skills:
-  - [Animal Handling, "tickles its belly until it holds still, and ties its jaws", Work]
-  - [Survival, throws a loop of fishing line around its jaws, Work]
+  - [Animal Handling, takes each one behind its claws and puts it into a bucket, Work]
+  - [Survival, "puts down a bucket with a fish head in it, and they all crawl in", Work]
   holds: ["danger: one injury"]
   rooms: [Fish kitchen, Blue boat landing]
-  after: It looks out of its tub, offended, with its jaws tied shut with string.
+  after: The rusty armour stands there empty, with a bucket full of crayfish beside it.
 - name: Wall of rowing boats
   concept: Six rowing boats piled up and chained together between two stone posts, blocking the way.
   kind: thing

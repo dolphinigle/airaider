@@ -65,17 +65,17 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Greased pole
-  concept: A smooth wooden pole, twice as high as a person and shiny with grease, with a purse of gold and a ham at its top.
+- name: Straw dragon with purse
+  concept: A big straw dragon on wheels with a fat purse of gold in its open jaws, for the knights to hit with their lances.
   kind: thing
   skills:
-  - [Athletics, rubs both hands with sand and climbs up, Work]
-  - [Ranged, shoots through the string of the purse, Attack]
+  - [Melee, runs at it with a lance and knocks the purse out, Attack]
+  - [Ranged, shoots the purse out of its jaws, Attack]
   holds: [gold]
-  rooms: [Balcony square, Archery range]
-  after: The purse is gone, and only the ham still hangs at the top of the pole.
+  rooms: ["Jousters' practice yard", Archery range, Jousting field]
+  after: The straw dragon's jaws are empty, with loose straw sticking out of its nose.
 - name: Box under an anvil
-  concept: A heavy black anvil standing on a thick block of wood, a small iron box squeezed flat under one end of it.
+  concept: A heavy black anvil standing on a thick block of wood, a small iron box wedged under one end of it.
   kind: thing
   skills:
   - [Mining, levers the anvil up with a pickaxe, Work]
@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Lore, "asks him for the name of his noble house, and he cannot think of one", Talk]
-  - [Smithing, "offers to fit his armour, and rivets his iron gloves together", Work]
+  - [Smithing, "offers to fit his armour, and chains his iron gloves together", Work]
   holds: [captive]
   rooms: [Striped tent field, "Armourers' street", Balcony square]
   after: He stands there sourly with his iron gloves chained together, a ball and chain at his foot and his moustache on the ground.
@@ -168,7 +168,7 @@ curios:
   rooms: [Jousting field, Balcony square]
   after: She blows a kiss to the squad, and her scarf is tied around her head like a mercenary's.
 - name: Archer with foggy glasses
-  concept: A cheerful archer in thick, foggy glasses, his bow in his hand and his own arrows stuck in his hat, boot and lunch basket.
+  concept: A cheerful archer in thick, foggy glasses, a bow in his hand and his own arrows stuck in his hat, sleeve and lunch basket.
   kind: person
   skills:
   - [Doctor, cleans his glasses and bends them straight, Work]

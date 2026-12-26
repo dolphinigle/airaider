@@ -3,7 +3,7 @@ enemy: Western Kingdom
 land: Wilderness
 rooms:
 - name: Stag gate
-  concept: Two tall white gateposts with a bronze stag on each, and a sunny beech forest behind them.
+  concept: Two tall white gateposts with a bronze stag on each, and a tall beech forest behind them.
   ground: Raked yellow sand
   cover: outdoors
   holds: [fight, curio]
@@ -12,8 +12,8 @@ rooms:
   ground: Smooth packed sand
   cover: outdoors
   holds: [fight, curio]
-- name: Fern hollow
-  concept: A narrow hollow full of ferns as high as a person, with a few thin sunbeams falling through thick leaves.
+- name: Sunken lane
+  concept: A sunken lane between steep banks of roots, moss and ferns, the treetops closed above it like a green roof.
   ground: Soft brown leaves
   cover: outdoors
   holds: [fight, curio]
@@ -38,7 +38,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Royal picnic glade
-  concept: A sunny clearing with a blue silk pavilion and a very long table laid with white linen, silver and candlesticks.
+  concept: A wide clearing with a blue silk pavilion and a very long table laid with white linen, silver and candlesticks.
   ground: Soft mown grass
   cover: outdoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Athletics, pulls him out by both arms, Work]
   - [Cooking, butters the edge of the log until he slips out, Work]
   holds: [gold]
-  rooms: [Fern hollow, "King's oak", Royal riding path]
+  rooms: [Sunken lane, "King's oak", Royal riding path]
   after: He sits on the log in his torn velvet, red-faced and relieved, and the purse is gone.
 - name: Box in the stocks
   concept: A small iron box under arrest in the royal foot stocks, its handle clamped between the boards.
@@ -99,7 +99,7 @@ curios:
   - [Roguery, creeps up behind the stump and ropes his arms around it, Walk]
   - [Intimidation, roars at him like an angry gamekeeper until he gives up, Angry]
   holds: [captive]
-  rooms: [Fern hollow, Forest brook]
+  rooms: [Sunken lane, Forest brook]
   after: He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.
   classic: poacher
 - name: Horn in a stump
@@ -119,7 +119,7 @@ curios:
   - [Cooking, taps each ham and packs the ripe ones in cloth, Work]
   - [Survival, "rubs them with salt and packs them, so that they keep", Work]
   holds: [goods]
-  rooms: [Lodge kitchen, "King's oak"]
+  rooms: [Lodge kitchen, Royal picnic glade]
   after: The frame is bare, with only its iron hooks left.
   classic: hanging hams
 - name: Stone huntress
@@ -156,7 +156,7 @@ curios:
   - [Animal Handling, "screams like a hawk, and they all dive into their holes", Work]
   - [Ranged, "shoots a chestnut out of a paw, and they all dive into their holes", Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Fern hollow, Royal riding path, Stag gate]
+  rooms: [Sunken lane, Royal riding path, Stag gate]
   after: Not one squirrel can be seen, only a few red tails sticking out of the holes in the tree.
 - name: Picnic lady
   concept: An elegant lady on a folding chair with a plate of cake, lifting a golden bell to call the guards.

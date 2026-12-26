@@ -1,0 +1,460 @@
+{
+ "location": "The dead village",
+ "enemy": "Zombies",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Muddy village road",
+   "concept": "A road between rotting cottages with boarded windows, a trail of muddy footprints leading out of every open door.",
+   "ground": "Flat brown mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead farmyard",
+   "concept": "A square farmyard between a sagging barn, a crooked henhouse and a row of empty pigsties.",
+   "ground": "Trodden mud and straw",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "farmyard"
+  },
+  {
+   "name": "Slimy duck pond",
+   "concept": "A round village pond thick with green slime, with a sunken rowing boat and a dead willow.",
+   "ground": "A flat muddy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boarded-up cottage",
+   "concept": "A low cottage room with planks over its windows, an overturned table and a cold open fireplace.",
+   "ground": "Dirty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mouldy bakery",
+   "concept": "A village bakery with a big brick oven, its shelves full of loaves covered in thick green and blue mould.",
+   "ground": "Dusty red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wheelmaker's yard",
+   "concept": "An open workshop with wooden wheels of every size hanging under its roof and leaning on its back wall.",
+   "ground": "Flat wood shavings",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black cabbage field",
+   "concept": "Long straight rows of black, rotten cabbages behind a broken fence, with a plough left standing among them.",
+   "ground": "Flat wet earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rotten water mill",
+   "concept": "A crooked wooden mill beside a dry stream, its huge wheel fallen from its axle.",
+   "ground": "Level gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burst graves",
+   "concept": "A small village graveyard where every grave has burst open from below, with split coffins between the leaning crosses.",
+   "ground": "Short wild grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Villagers' hiding cellar",
+   "concept": "A round brick cellar with straw beds along its wall, burnt-down candles and a ladder up to a trapdoor.",
+   "ground": "Swept brick floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow village oak",
+   "concept": "A giant dead oak in the village square, a round bench at its hollow trunk and hundreds of dark lanterns in its branches.",
+   "ground": "Worn cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Barn of footprints",
+   "concept": "A huge dark barn with thousands of muddy footprints all over its walls, its beams and even its roof.",
+   "ground": "Wide muddy floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Zombie granny knitting",
+   "concept": "A zombie granny in a rocking chair, knitting a very long sock that is stuffed full of gold coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "untangles all her wool, and she pays with the whole sock",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "plays her the dance of her youth, and she pays with the whole sock",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Muddy village road",
+    "Boarded-up cottage"
+   ],
+   "after": "She rocks happily with a ball of wool in her lap, and the long sock is gone."
+  },
+  {
+   "name": "Zombie dog with box",
+   "concept": "A grey zombie dog growling in front of its wooden kennel, a small locked box among the bones inside.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "speaks softly to it until it lies down",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "growls back even louder until it gives in",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Dead farmyard",
+    "Rotten water mill"
+   ],
+   "after": "It lies flat with its chin on its paws, and the box is gone from the kennel."
+  },
+  {
+   "name": "Stinking pig farmer",
+   "concept": "A big orc farmer sitting in a wooden trough full of dung, all alone, because even the zombies cannot stand his smell.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes a soap that is even stronger than his smell",
+     "Work"
+    ],
+    [
+     "Nature",
+     "scrubs him with wild mint and pine needles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dead farmyard",
+    "Black cabbage field"
+   ],
+   "after": "He sits in the trough in clean soapy water, shining and laughing, with a towel around his neck."
+  },
+  {
+   "name": "Looter at a cupboard",
+   "concept": "A catfolk man with a full sack, leaning deep into a tall kitchen cupboard to take the last silver spoon.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up, pushes him in and turns the key",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "bets that he does not fit into the cupboard, and he climbs in to prove it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Boarded-up cottage",
+    "Mouldy bakery"
+   ],
+   "after": "The cupboard is locked, and his sour face and his roped hands look out through the heart-shaped hole in its door.",
+   "classic": "looter; locked in own chest or cupboard"
+  },
+  {
+   "name": "Hen with iron eggs",
+   "concept": "A black hen with red eyes, sitting in a straw nest on a heap of heavy, shining iron eggs.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts her up gently and puts potatoes under her instead",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "sneaks up and swaps the eggs for potatoes one by one",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Mouldy bakery",
+    "Villagers' hiding cellar"
+   ],
+   "after": "She sits proudly on a heap of potatoes."
+  },
+  {
+   "name": "Stack of new wheels",
+   "concept": "A stack of new wooden cart wheels, higher than a person, with a rope around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "picks out the wheels that run true and ties them in pairs",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "puts iron rims on them, so that they sell for more",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Muddy village road",
+    "Rotten water mill"
+   ],
+   "after": "Only one cracked wheel and the loose rope are left."
+  },
+  {
+   "name": "Painted wedding chest",
+   "concept": "A wooden chest painted with flowers and birds, a string of pearls caught in its closed lid.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows these old wedding chests, and presses the bird that hides the catch",
+     "Work"
+    ],
+    [
+     "Magic",
+     "opens the hidden lock with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Boarded-up cottage",
+    "Villagers' hiding cellar"
+   ],
+   "after": "The lid stands open, and there is only a dry bunch of lavender inside."
+  },
+  {
+   "name": "Last living cow",
+   "concept": "A healthy brown cow lying in clean straw with a full udder, a wooden milk bucket beside her.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "milks her, and everyone drinks the warm milk",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "boils her milk with honey and gives everyone a mug",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Wheelmaker's yard",
+    "Black cabbage field"
+   ],
+   "after": "She chews contentedly on a flower, and the milk bucket is empty."
+  },
+  {
+   "name": "Barrel of rakes",
+   "concept": "An open barrel full of old garden rakes with long iron teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "lays them in the grass with the teeth up, for zombies never look down",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "hides them where the zombies will walk, so that each one hits itself on the nose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Black cabbage field",
+    "Burst graves"
+   ],
+   "after": "The barrel is empty."
+  },
+  {
+   "name": "Smoking dung heap",
+   "concept": "A dung heap as high as a person, swollen with gas, little blue flames shooting out of its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "loosens it with a fork, so that the gas gets out slowly",
+     "Work"
+    ],
+    [
+     "Mining",
+     "digs air holes deep into its sides",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Dead farmyard",
+    "Wheelmaker's yard"
+   ],
+   "after": "The dung heap has sunk down and lies there cold, without a single flame."
+  },
+  {
+   "name": "Squeaking gate",
+   "concept": "A crooked garden gate swinging between its two posts, squeaking so loudly that all the dead will hear it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "straightens its hinges and greases them",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "drips an oil on its hinges that eats the rust away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Muddy village road",
+    "Slimy duck pond",
+    "Burst graves"
+   ],
+   "after": "The gate stands straight and still, its hinges shining with oil."
+  },
+  {
+   "name": "Zombie in the well",
+   "concept": "An old stone well with green fumes, a dripping zombie climbing out of it and grabbing for the nearest leg.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "knocks him back down with one blow",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "gives him peace with a holy light, and he sinks back down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Slimy duck pond",
+    "Rotten water mill"
+   ],
+   "after": "The well is quiet, with only two muddy hand prints on its edge.",
+   "classic": "foul well"
+  },
+  {
+   "name": "Overturned wagon",
+   "concept": "A big farm wagon lying on its side right across the way, with barrels, chairs and a stove spilled out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "heaves it back onto its wheels and pushes it aside",
+     "Work"
+    ],
+    [
+     "Magic",
+     "sets it back on its wheels with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Muddy village road",
+    "Slimy duck pond",
+    "Rotten water mill"
+   ],
+   "after": "The wagon stands on its wheels again, turned to the side, with a free path beside it.",
+   "classic": "overturned wagon"
+  }
+ ]
+}

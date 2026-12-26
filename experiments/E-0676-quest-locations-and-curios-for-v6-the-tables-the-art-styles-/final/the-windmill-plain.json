@@ -15,7 +15,7 @@
   },
   {
    "name": "Row of windmills",
-   "concept": "A long row of old white windmills on a low ridge, their patched sails all turned different ways.",
+   "concept": "A long row of old white windmills on a yellow ridge, standing there like giants with four raised arms.",
    "ground": "Short dry grass",
    "cover": "outdoors",
    "holds": [
@@ -75,7 +75,7 @@
   },
   {
    "name": "Millstone room",
-   "concept": "The round room inside a windmill, with great wooden cogwheels overhead and a millstone as wide as a cart.",
+   "concept": "The inside of a windmill like a giant wooden clock, with pegged wheels from the floor to the roof and ladders between them.",
    "ground": "Round floor of planks",
    "cover": "indoors",
    "holds": [
@@ -96,7 +96,7 @@
   },
   {
    "name": "Dried mill pond",
-   "concept": "A wide, dried-up pond of cracked mud, with a stranded rowing boat and a broken water wheel on its far bank.",
+   "concept": "A wide pond without a drop of water, with a crooked jetty and an old watermill, its wheel hanging still.",
    "ground": "Hard cracked mud",
    "cover": "outdoors",
    "holds": [
@@ -189,7 +189,7 @@
     ],
     [
      "Doctor",
-     "bandages the bump on her head, and she wants to try again",
+     "cools the bump on her head, and she wants to try again",
      "Work"
     ]
    ],
@@ -333,18 +333,18 @@
    "after": "Its little sails are whole, and the trough is full of clear water."
   },
   {
-   "name": "Barrel of flour",
-   "concept": "An open barrel of fine white flour, with a stack of small paper bags beside it.",
+   "name": "Flour sack and bellows",
+   "concept": "An open sack of fine white flour, as high as a person's waist, with a big pair of bellows stuck in it.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "fills the bags with the finest flour, to throw into the knights' visors",
+     "sifts the finest flour into the bellows, to blow through the knights' visors",
      "Work"
     ],
     [
      "Alchemy",
-     "mixes in a pinch of powder, so that the bags burst into white clouds",
+     "mixes in a powder, so that the bellows will blow a thick white cloud",
      "Work"
     ]
    ],
@@ -355,7 +355,7 @@
     "Millstone room",
     "Stone grain huts"
    ],
-   "after": "The barrel is empty, the bags are gone, and there is white dust all around."
+   "after": "The sack lies there flat and empty in white dust, and the bellows are gone."
   },
   {
    "name": "Wild threshing machine",

@@ -1,0 +1,461 @@
+{
+ "location": "The cold morgue",
+ "enemy": "Zombies",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Body slide cellar",
+   "concept": "A whitewashed cellar with a smooth stone slide coming down from a hatch in the street, and a row of stretchers.",
+   "ground": "Clean stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Morgue office",
+   "concept": "A small whitewashed room with a high writing desk, a wall of little drawers and hundreds of name tags on hooks.",
+   "ground": "Grey stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Long morgue hall",
+   "concept": "A long, low whitewashed vault with two rows of stone tables, a white sheet over the shape on each one.",
+   "ground": "Cold flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "morgue"
+  },
+  {
+   "name": "White washing room",
+   "concept": "A bright white-tiled room with big stone basins, copper taps and shelves of sponges and soap.",
+   "ground": "Wet white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of body drawers",
+   "concept": "A high, narrow room with iron drawers up to its ceiling, many of them pulled out and empty.",
+   "ground": "Smooth dark stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of shoes",
+   "concept": "A vaulted room with thousands of dead people's shoes on its shelves, each pair with a little tag.",
+   "ground": "Swept brick floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Funeral flower cellar",
+   "concept": "A damp cellar full of white lilies, green wreaths and black ribbons, in rows of tin buckets.",
+   "ground": "Damp red bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coffin maker's shop",
+   "concept": "A big cellar workshop with half-built coffins on wooden stands, stacks of boards and a wall full of saws.",
+   "ground": "Boards covered in sawdust",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "coffin maker's shop"
+  },
+  {
+   "name": "Coffin boat canal",
+   "concept": "A dark brick canal under the city, with flat black boats that carry coffins, and iron doors along its far side.",
+   "ground": "A wide brick landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Farewell chapel",
+   "concept": "A small vaulted chapel with black velvet curtains, tall white candles and rows of empty chairs.",
+   "ground": "Dark polished tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round doctors' hall",
+   "concept": "A deep round hall with steep rings of wooden benches rising behind one white marble table.",
+   "ground": "Pale stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Dome of empty tables",
+   "concept": "A huge white dome with rings of empty stone tables, their sheets thrown off, around a black statue of Death.",
+   "ground": "Cold white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "False body",
+   "concept": "A white sheet over a lumpy shape on a trolley, gold coins trickling out where the feet should be.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the name tag and knows that nobody of that name ever lived",
+     "Work"
+    ],
+    [
+     "Survival",
+     "smells no trace of death and pulls the sheet away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Body slide cellar",
+    "Wall of body drawers"
+   ],
+   "after": "The sheet lies flat on the trolley, and the gold is gone."
+  },
+  {
+   "name": "Jammed body drawer",
+   "concept": "An iron cabinet with three body drawers, the middle one jammed half open with a small locked box inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls with both feet against the cabinet until the drawer flies open",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "hammers the bent rails of the drawer straight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Morgue office",
+    "White washing room"
+   ],
+   "after": "The middle drawer stands wide open and empty."
+  },
+  {
+   "name": "Woman with toe tag",
+   "concept": "An elf woman in travelling clothes, sitting barefoot on a stone table and puzzling over the name tag on her own toe.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "treats the bump on her head, and she remembers who she is",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the tag and tells her what a famous fighter she is",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "White washing room",
+    "Farewell chapel"
+   ],
+   "after": "She sits on the table with her boots on, laughing and waving the name tag.",
+   "classic": "stranger who lost all memory"
+  },
+  {
+   "name": "Gravedigger with price tags",
+   "concept": "A sly gravedigger sitting on a coffin with two grey feet sticking out of it, tying a price tag to one big toe.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind him with a roll of bandage and winds it around him",
+     "Walk"
+    ],
+    [
+     "Doctor",
+     "tells him that he looks very ill, and bandages him until he cannot move",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Coffin maker's shop",
+    "Coffin boat canal"
+   ],
+   "after": "He sits on the coffin wrapped in bandages like a mummy, arms and all, with only his sour face showing.",
+   "classic": "gravedigger; wrapped in bandages like a mummy"
+  },
+  {
+   "name": "Vat of blue fluid",
+   "concept": "A tall glass vat on iron feet, full of a glowing blue fluid that keeps the dead fresh for years.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "draws the fluid off into bottles and seals them",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "fits a tap to the vat and fills a row of jugs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "White washing room",
+    "Wall of body drawers"
+   ],
+   "after": "The glass vat is empty, with a blue rim at the bottom."
+  },
+  {
+   "name": "Rail of funeral suits",
+   "concept": "A rail of fine black funeral suits on hangers, every one of them cut open at the back.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews up the backs, so that the living can wear them",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "washes the smell of the dead out with strong spirits",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Morgue office",
+    "Room of shoes"
+   ],
+   "after": "Only the empty hangers are left on the rail."
+  },
+  {
+   "name": "Vain zombie lady",
+   "concept": "An elegant zombie lady with diamond earrings, sitting on a stool and looking sadly at her grey face in a hand mirror.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "paints her face rosy again, and she pays with the earrings",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes a cream that makes her cheeks rosy, and she pays with the earrings",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Room of shoes",
+    "Funeral flower cellar",
+    "Farewell chapel"
+   ],
+   "after": "She smiles into the mirror with rosy cheeks, and the earrings are gone."
+  },
+  {
+   "name": "Cushioned show coffin",
+   "concept": "A splendid open coffin on a low stand, lined with white silk and filled with thick soft cushions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stuffs the cushions with fresh feathers, and everyone takes a nap",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "lays fresh lavender on the cushions, and everyone takes a nap",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Funeral flower cellar",
+    "Farewell chapel"
+   ],
+   "after": "The cushions are flat and rumpled, with a few boot prints on the white silk."
+  },
+  {
+   "name": "Twitching bodies",
+   "concept": "Three covered bodies side by side on a wide trolley with loose leather straps, their grey feet beginning to twitch.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses them, so that they sleep on, and buckles the straps",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls the straps so tight that nobody can get up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Body slide cellar",
+    "Wall of body drawers"
+   ],
+   "after": "The straps are buckled tightly over the white sheets, and all six feet are still."
+  },
+  {
+   "name": "Crawling hands",
+   "concept": "A laundry basket with its lid propped open by a stick, full of grey hands crawling out on their fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks them all back in and slams the lid",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots the stick away, and the lid falls shut",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Long morgue hall",
+    "White washing room",
+    "Room of shoes"
+   ],
+   "after": "The lid is shut tight, with one grey fingertip looking out."
+  },
+  {
+   "name": "Zombie with name list",
+   "concept": "A zombie clerk at a small standing desk, reading a long list aloud, because every name wakes one of the dead.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders him, like his old master, to read to himself",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars for silence, much louder than he can read",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Morgue office",
+    "Long morgue hall"
+   ],
+   "after": "He reads on without a sound, one finger on his lips."
+  },
+  {
+   "name": "Zombie coffin maker",
+   "concept": "A big zombie carpenter with a hammer and long nails, pointing at an open coffin that is just the squad's size.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "shows him that one board is crooked, and he has to start again",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "orders ten coffins from him, all for next year",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Coffin maker's shop",
+    "Coffin boat canal"
+   ],
+   "after": "He sits on the edge of the coffin and planes a board, and he has forgotten the squad."
+  },
+  {
+   "name": "Wall of coffins",
+   "concept": "Heavy black coffins stacked twice as high as a person, right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops a way through with an axe",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "breaks a passage through the middle with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Body slide cellar",
+    "Long morgue hall",
+    "Coffin boat canal"
+   ],
+   "after": "There is a wide gap in the middle of the stack, with broken boards on both sides."
+  }
+ ]
+}
