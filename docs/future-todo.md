@@ -1146,10 +1146,14 @@ The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash a
 
 ## FT-136 — v6: a grander picture for each building's "increase tier" step
 
-**Status:** postponed, the designer is having it concept-arted first · **Reported:** 2026-12-26 (D-1103 point 2636)
+**Status:** concept picked (D-1103 point 2641); to be drawn for all 53 buildings · **Reported:** 2026-12-26 (D-1103 point 2636)
 
 The upgrade menu's step to the next tier gets a grand picture, not an icon, for each building; only tiers 1 to 4 for now (53 buildings).
 
 - **Where it goes:** the head card of a tier's column. In the accepted menu (`docs/img/concept-art/screens/building-2-farm-upgrades.jpg`) it is about 160 x 125 px with a building picture of about 110 x 50; in the paper farm (E-0675 `mock/play/farm.html#ups`) a tier step looks like any other upgrade, 142 x 132 px, with one stand-in icon (`step`).
 - **What each tier is:** names and what stands in it, E-0648 `tiers.txt`; the rooms in words, `rooms.txt`; tier 1's rooms are painted (`raw/final`), tiers 2 to 4 wait.
 - **The icons without a sign and the empty signs** (E-0670 `rest.py` `PLAIN`, `raw/cut/sign-*.webp`) are there to build on.
+- **The look, picked: the whole building with its ground as one small island of land, cut out, no frame, seen from above at an angle, a colour woodcut.** The pattern is the farm's: E-0675 `prompts/tu-c-2.txt` (written by `tiers.py`, kind `c`), result `raw/pics/tu-c-2.png`, with E-0670 `raw/pics/c4-farm1.png` as the style reference. One sheet a building keeps its tiers alike and each step grander: the farm's has six (2 rows of 3, 1536 x 1024); tiers 1 to 4 are wanted now, so 2 rows of 2.
+- **Words to fill in a tier:** the material from place-art.md "The six tiers", the two to four big things from `tiers.txt`.
+- **Cutting out:** E-0675 `mock/assets.py`, the block "the grand tier pictures" (cuts along the emptiest lines, clears the paper outside each island). Shown up to 352 px square for the next tier, about 110 to 180 px for the others, so each needs about 500 px.
+- **Pilot first:** one building that is a room indoors (the Library or the Smithy); an island suits a farm by itself, a room has to show as its own little house or a cut-open cellar.

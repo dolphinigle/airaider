@@ -71,7 +71,7 @@ Each fill reaches 3:1 against `--sunk`. The `-l` variant is for dark surfaces (3
 | XP ✦ | `--xp` | `#8a6a1f` | `--xp-l #e8c25a` |
 
 Star tiers keep icons.css's five colours (bronze, green, blue, purple, gold). The portrait frame reads the same tier colour.
-**A building's or a good's tier is a numeral on a small hanging banner, coloured by its tier** (the designer, D-1103 point 2208: "banner looks best. rmb to color code it though by its tier"): I bronze, II green, III blue, IV purple, the star tiers' own colours; on a good's icon a small tag of the same colour. It replaces the step Pips for tiers in v6; "Tier N" and "T1" stay never shown.
+**A building's or a good's tier is a numeral on a small hanging banner, coloured by its tier** (the designer, D-1103 point 2208: "banner looks best. rmb to color code it though by its tier"): in the rarity colours, **I warm grey-brown (Common), II green, III blue, IV purple, V gold, VI crimson red (Mythic)** (D-1103 point 2643), as the carved strips have them: `#6e6152 #475c2c #315a7f #754068 #a06406 #8c1e26`. The carved strip of a building's screen has its ground in the colour of the building's tier (point 2642). On a good's icon a small tag of the same colour. It replaces the step Pips for tiers in v6; "Tier N" and "T1" stay never shown.
 
 ### Rarity: one look for everything with a rarity (D-1103 pts 2094, 2099)
 

@@ -149,14 +149,16 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 
 **Accepted** (pts 2405, 2408): one picture of the whole fort at each tier, [`hold/tiers/fort-T1.jpg` to `fort-T6.jpg`](../img/concept-art/hold/tiers/). They set the look of every building at that tier, its single rooms too. Made in E-0659 (`scratch.py`, round 18).
 
-| Tier | The place | Above the ground | Basements | Season in the picture |
-|---|---|---|---|---|
-| 1 | the first home: handmade, humble, cosy | logs and planks | bare dug earth, timber props | spring |
-| 2 | a small, plain castle, sturdy and cheap | rough brown stone, timber, clay tile roofs | rough brown fieldstone, timber | summer |
-| 3 | a proud medieval castle | neat grey stone blocks, leaded glass, dark slate roofs | a dungeon of dark blue-grey stone | winter |
-| 4 | a rich, luxurious castle | white-ish brick, dark polished hardwood for frames, doors and railings, red carpets, tapestries, blue slate roofs | whitewashed vaults, tiled floors | autumn |
-| 5 | a royal palace | white marble and above all gold, a few accents of black granite | black marble edged with gold | late spring |
-| 6 | a legendary palace | pale stone with emerald-green marble and mithril as accents, on pillars, arches and roofs | grey stone, mithril-blue pillars and arches | winter |
+| Tier | Colour | The place | Above the ground | Basements | Season in the picture |
+|---|---|---|---|---|---|
+| 1 | brown | the first home: handmade, humble, cosy | logs and planks | bare dug earth, timber props | spring |
+| 2 | green | a small, plain castle, sturdy and cheap | rough brown stone, timber, clay tile roofs | rough brown fieldstone, timber | summer |
+| 3 | blue | a proud medieval castle | neat grey stone blocks, leaded glass, dark slate roofs | a dungeon of dark blue-grey stone | winter |
+| 4 | purple | a rich, luxurious castle | white-ish brick, dark polished hardwood for frames, doors and railings, red carpets, tapestries, blue slate roofs | whitewashed vaults, tiled floors | autumn |
+| 5 | gold | a royal palace | white marble and above all gold, a few accents of black granite | black marble edged with gold | late spring |
+| 6 | red | a legendary palace | pale stone with emerald-green marble and mithril as accents, on pillars, arches and roofs | grey stone, mithril-blue pillars and arches | winter |
+
+**The colour** is the tier's own on every screen (banner, carved strip), the same as the six rarities' (D-1103 points 2642, 2643; values in [ui-language.md](ui-language.md)). It is not the building's paint: tier 6's marble stays emerald.
 
 The table is what the brief names; the pictures lean on it freely.
 
