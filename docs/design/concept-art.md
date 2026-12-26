@@ -379,6 +379,17 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **Dragging works between all three places** (pt 2853): the row, the list, the buildings. Where somebody helps turns green with what they would add, gold for the best. Dropped on a worker the two swap when both can do it; dropped on the row, no job.
 - **No "End week" here** (pt 2846).
 
+### The Jobs layer over the fort: notes for the v6 implementor
+
+**The playable version decides** ([Jobs](https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ), the "Layer" tabs; pts 2846, 2859, 2861; painting to come). It does what the Jobs screen does for people, not for tiles, toggles and upgrades: those are one press away, under Look inside.
+
+- **Each room has one plate** at its top left: icon, name, the Jobs screen's number, red when it falls short.
+- **Its workers stand on the floor as small versions of the accepted cards**, a dashed gold card is a free place. The people themselves are hidden meanwhile.
+- **Round it the fort screen's own** menus, layer switch, goods column and row of cards; no End week. With two rows of cards the fort steps back, so no room is covered.
+- **Dragging:** room to room, onto another worker (they swap when both can), to the row (no job), from the row. In hand: green where they help with what they add, gold the best, the rest dark.
+- **A room pressed:** its people and goods stand in the goods column's place, the row shows only who could work there.
+- **View all jobs** opens the Jobs screen.
+
 ### The fort's animations: notes for the v6 implementor
 
 ![A new place on top](../img/concept-art/screens/build-anim-1-new-place.jpg)
