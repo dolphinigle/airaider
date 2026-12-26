@@ -6,7 +6,7 @@ P = {   # plan colours and the crops of the concept picture (2016 x 1533) to loo
  1: dict(crop={'wall': (640, 440, 1360, 740), 'down': (560, 740, 1240, 1240), 'side': (40, 440, 830, 760)}, kind='posts', up=[(110, 68, 40), (182, 128, 78), (194, 138, 84), (204, 148, 92), (212, 156, 98)], post=(204, 150, 94), dn=[(76, 48, 48), (112, 74, 70), (122, 82, 76), (134, 92, 84), (150, 106, 96)], pier=(170, 112, 68), pale=(222, 178, 124), front=(150, 96, 58), iron=(214, 184, 134), roof=(140, 96, 72), coping=(196, 146, 92), tim=(150, 98, 60), chim=(140, 132, 128)),
  2: dict(crop={'wall': (780, 620, 1230, 880), 'down': (560, 850, 1240, 1240), 'side': (50, 620, 830, 880)}, kind='blocks', up=[(92, 62, 52), (158, 116, 96), (172, 128, 106), (184, 140, 116), (196, 152, 126)], post=None, dn=[(58, 38, 34), (112, 78, 62), (124, 88, 70), (136, 98, 78), (148, 108, 86)], pier=(104, 66, 46), pale=(200, 160, 132), front=(104, 66, 46), iron=(104, 66, 46), roof=(186, 92, 76), coping=(110, 72, 50), tim=(120, 78, 52), chim=(150, 112, 96)),
  3: dict(crop={'wall': (790, 560, 1230, 835), 'down': (60, 830, 960, 1290), 'side': (60, 400, 820, 835)}, kind='blocks', post=None, chim=(182, 170, 181), **{k: S.C[3][k] for k in ('up', 'pale', 'front', 'iron', 'roof', 'coping', 'tim')}, pier=(118, 112, 130), dn=[(44, 42, 52), (96, 91, 106), (103, 98, 114), (110, 105, 121), (118, 112, 130)]),
- 4: dict(crop={'wall': (770, 630, 1250, 850), 'down': (440, 840, 1240, 1290), 'side': (60, 640, 800, 860)}, kind='blocks', up=[(150, 132, 140), (214, 198, 200), (224, 210, 210), (232, 220, 218), (240, 230, 226)], post=None, dn=[(140, 118, 118), (196, 172, 166), (206, 182, 174), (214, 192, 184), (222, 202, 192)], pier=(226, 212, 206), pale=(238, 228, 224), front=(214, 198, 200), iron=(96, 54, 46), roof=(62, 90, 166), coping=(236, 226, 224), tim=(96, 54, 46), chim=(224, 210, 210)),
+ 4: dict(up_h=(112, 146), dn_h=(92, 118), crop={'wall': (770, 630, 1250, 850), 'down': (440, 840, 1240, 1290), 'side': (60, 640, 800, 860)}, kind='blocks', up=[(150, 132, 140), (214, 198, 200), (224, 210, 210), (232, 220, 218), (240, 230, 226)], post=None, dn=[(150, 118, 114), (208, 174, 166), (216, 182, 174), (224, 190, 182), (230, 198, 190)], pier=(226, 192, 184), pale=(238, 228, 224), front=(214, 198, 200), iron=(96, 54, 46), roof=(62, 90, 166), coping=(236, 226, 224), tim=(96, 54, 46), chim=(224, 210, 210)),
  5: dict(crop={'wall': (790, 680, 1240, 920), 'down': (420, 900, 1250, 1270), 'side': (60, 690, 800, 920)}, kind='pillar', up=[(150, 140, 146), (232, 226, 224), (240, 234, 230), (246, 240, 236), (250, 246, 242)], post=(222, 170, 70), dn=[(30, 28, 36), (54, 50, 62), (60, 56, 70), (68, 62, 76), (76, 70, 84)], pier=(214, 164, 70), pale=(246, 240, 236), front=(228, 220, 218), iron=(222, 170, 70), roof=(66, 62, 78), coping=(222, 170, 70), tim=(236, 230, 226), chim=(240, 234, 230)),
  6: dict(crop={'wall': (780, 440, 1250, 860), 'down': (500, 860, 1250, 1290), 'side': (100, 650, 800, 870)}, kind='pillar', up=[(16, 70, 62), (24, 116, 94), (28, 128, 104), (34, 140, 112), (40, 150, 120)], post=(206, 204, 214), dn=[(84, 82, 96), (130, 126, 140), (140, 136, 150), (150, 146, 160), (160, 156, 170)], pier=(120, 160, 206), pale=(222, 220, 228), front=(28, 128, 104), iron=(150, 180, 214), roof=(136, 184, 220), coping=(206, 204, 214), tim=(206, 204, 214), chim=(206, 204, 214))}
 TAIL = S.P.TAIL2
@@ -35,7 +35,7 @@ def cellar(t):   # an accepted cellar drawn again in the roof's hand: the finish
         im = Image.open(f'{H}/raw/pics/old34/t{t}-{k}.png').convert('RGB').resize((1672, 941), L)
         save(t, f't{t}-{k}', im, f'The first attached picture shows {"four pieces of the far left end of a fort cellar: rock beside a timber prop" if k == "rock" else "six strips of a fort cellar wall: "+c["cellar"]+", between two props"}. The second is the middle of the roof of the same fort. Redraw the first picture in just the same hand as that roof: the props become the same squared beams as in the roof, of the same wood and colours, with the same straight bevelled edges, square carved joint blocks and lashings; the {"rock" if k == "rock" else "earth, its stones"} and every thing on it stay the same and stay in their places, with the same bold dark outlines and the same clean shading as the roof. Every piece keeps its place, its width and its height, and runs off the top and the bottom of the picture.', f'look{t}-roof', WALL)
 def upplan(p, r):
-    if p['kind'] == 'blocks': return S.strip(r, p['up'], 74, 88)
+    if p['kind'] == 'blocks': return S.strip(r, p['up'], *p.get('up_h', (74, 88)))   # up_h, dn_h: how high the tier's blocks are; tier 4's concept picture has bigger ones than the others
     im = Image.new('RGB', (268, 941), M); d = ImageDraw.Draw(im)
     if p['kind'] == 'boards':
         d.rectangle((40, 0, 228, 941), fill=p['up'][0]); x = 62
@@ -48,7 +48,7 @@ def upplan(p, r):
         return im
     d.rectangle((30, 0, 238, 941), fill=p['post']); d.rectangle((52, 0, 216, 941), fill=p['up'][2]); [d.rectangle((14, y, 254, y+60), fill=p['post']) for y in (20, 800)]; return im
 def dnplan(p, r, n):
-    if p['kind'] == 'blocks': return S.strip(r, p['dn'], *S.SZ['BMSXMB'[n]], pier=p['pier'])
+    if p['kind'] == 'blocks': return S.strip(r, p['dn'], *p['dn_h']) if 'dn_h' in p else S.strip(r, p['dn'], *S.SZ['BMSXMB'[n]], pier=p['pier'])
     im = Image.new('RGB', (268, 941), M); d = ImageDraw.Draw(im); d.rectangle((40, 0, 228, 941), fill=p['dn'][1])
     if p['kind'] in ('boards', 'posts'):
         for _ in range((16, 30, 22, 12, 34, 24)[n]): w = r.randint(16, (70, 34, 52, 80, 32, 46)[n]); x, y = r.randint(52, 210), r.randint(-20, 940); d.ellipse((x-w/2, y, x+w/2, y+w*.72), fill=r.choice(p['dn'][2:]))
@@ -58,14 +58,19 @@ def end(p): return ' Every beam is as wide as in the plan and its sides are stra
 RUN = ' The strips run off the top and the bottom of the picture.'
 def six(t, i, seed, above, items, look, first=False, on=False, style=TAIL):   # six strips of the wall between two rooms
     c, p = concept.T[t], P[t]; r = random.Random(seed); im, d = new(); [im.paste(upplan(p, r) if above else dnplan(p, r, (n+seed) % 6), (X0+n*STEP-14, 0)) for n in range(6)]
-    what = c['wall'] if above else f'{c["cellar"]}, between {c["prop"]}'
+    what = c['wall'] if above else c['cellar']+(f', between {c["prop"]}' if c['prop'] else '')
     save(t, i, im, (roofhead(t) if first else again(c))+f'Draw six narrow upright strips of the wall between two rooms of this fort, {"above the ground" if above else "in its cellar"}, each alone, side by side: {what}. {"Bright daylight" if above else "Warm lamplight"} falls on them, so they are clear and easy to see. All six are the same wall, but no two are quite the same in their pattern. '+('Each carries one thing on its front, in its upper half, f' if on else 'F')+'rom left to right: '+num(items)+end(p)+RUN, look, style)
 def first(t): roofpic(t); c = concept.T[t]; six(t, f't{t}-wu-a', 9, True, c['wear'], f'look{t}-roof', True, style=WALL); six(t, f't{t}-wd-a', 13, False, ['plain and sound']*5+['a few small cracks'], f'look{t}-roof', True, style=WALL)
-def cellarlook(t, boxes):   # left the tier's roof, for the hand; right the cellar of its concept picture, for the stone, its colours and how it is built
+def cellarlook(t, boxes, name='cellar'):   # left the tier's roof, for the hand; right the cellar of its concept picture, for the stone, its colours and how it is built
     roofpic(t); a = Image.open(f'{H}/raw/plan/look{t}-roof.png').convert('RGB'); c = Image.open(f'{H}/../../docs/img/concept-art/hold/tiers/fort-T{t}.jpg').convert('RGB'); im = Image.new('RGB', (1700, a.height*700//a.width), 'white'); im.paste(a.resize((700, im.height), L), (0, 0)); x = 720
     for b in boxes: q = c.crop(b); q = q.resize((round(q.width*im.height/q.height), im.height), L); im.paste(q, (x, 0)); x += q.width+12
-    im.crop((0, 0, min(x, 1700), im.height)).save(f'{H}/raw/plan/look{t}-cellar.png')
-CELLAR = {3: ((1580, 1257, 1621, 1500), (0, 850, 118, 1040), (1264, 850, 1398, 955))}   # places in the concept picture where the cellar's stone shows plainly
+    im.crop((0, 0, min(x, 1700), im.height)).save(f'{H}/raw/plan/look{t}-{name}.png')
+CELLAR = {3: ((1580, 1257, 1621, 1500), (0, 850, 118, 1040), (1264, 850, 1398, 955)), 4: ((806, 880, 860, 1062), (1478, 925, 1545, 1055), (0, 860, 130, 1062), (995, 1290, 1035, 1490))}   # places in the concept picture where the cellar's stone shows plainly
+UPPER = {4: ((85, 250, 150, 440), (425, 225, 465, 440), (1895, 235, 1950, 440), (400, 665, 480, 840))}   # the same for the walls above the ground
+def upper(t):   # the walls above the ground: the hand from the roof, the stone and its make from the concept picture's own walls
+    c = concept.T[t]; cellarlook(t, UPPER[t], 'upper'); W = ' The second attached picture shows at its left the roof of the same fort: draw in just that hand, with those outlines and that shading. At its right it shows walls of the fort in its concept picture: the stone, its colours and the way it is built come from there. The whole wall is one stone in one tone.'
+    for k, seed, xs, on in (('wu-a', 9, c['wear'], False), ('wu-b', 27, c['things'], True)):
+        i = f't{t}-{k}'; six(t, i, seed, True, xs, f'look{t}-upper', True, on=on, style=WALL); f = f'{H}/prompts/{i}.txt'; x = open(f).read(); p = x.index('Draw six narrow'); open(f, 'w').write('The first attached picture is a rough plan in flat colours: it gives the place and the size of every part.'+W+' '+x[p:])
 def dungeon(t):   # a stone cellar: its own stone from the concept picture, the hand from the roof
     c = concept.T[t]; cellarlook(t, CELLAR[t]); W = f' The second attached picture shows at its left the roof of the same fort: draw in just that hand, with those outlines and that shading. At its right it shows the cellar of the fort in its concept picture: the stone, its quiet colours and its way of building come from there, and nothing from the roof. The whole wall is one stone in one tone.'
     for k, seed, xs, on in (('wd-a', 13, ['plain and sound']*5+['a few small cracks'], True), ('wd-b', 37, ['plain and sound', 'small cracks', 'plain and sound', 'a little moss', 'one long crack', 'plain and sound'], False), ('wd-c', 71, c['below'], True)):
@@ -98,6 +103,13 @@ OPEN = {'c-1s': f'the tiled roof inside the battlements is gone, and so is the i
         'c-5s': f'the tiled roof inside the battlements of the high middle tower is gone. {BACK}. The bare flagpoles stay, and so do all the other roofs',
         'l-3bs': 'the ring of battlements round the top of the round tower is gone. The tower\'s plain round wall goes straight up under the wide eave of its pointed tiled cap'}
 OPEN['t3-c-1s'] = f'the slate cap inside the battlements of the tower is gone. {BACK}. The bare flagpole stands on the middle of the back wall, joined to its stone'
+FRONT = 'A low row of battlements of the same brown stone stands along the front edge of the tower\'s floor, half as high as the back battlements, so nobody can step off. It hides only the front part of the floor: behind it, above it and through its gaps the floor of pale stone slabs stays plain to see, up to the foot of the back battlements'
+FLOOR = 'The top of the tower gets a floor to stand on. Behind the front battlements lies a broad flat floor of worn stone slabs, paler than the walls, seen a little from above, with its joints running towards the back; a guard could walk about on it. It reaches from one side of the tower to the other and ends at the foot of the back battlements. The front battlements stand low along its front edge and hide only its front part: above them and through their gaps the floor is plain to see. Nothing else stands on it'
+LOOKOUT = 'The open lookout under the little roof gets a floor to stand on: a broad flat floor of golden-brown planks, seen a little from above, reaching from the left posts to the right posts and from the ring of stakes in front to the back rail of the lookout. It is plain to see behind and between the stakes, so no background shows there. Above the floor, between the posts, the lookout stays open'
+def floor(t, ids):   # a battlement tower with a floor between its two rows of battlements (the designer: "it still doesnt have ground to stand on"); raw/plan/<id>-floor.png is the picture to change
+    for i in ids:
+        p = f't{t}-{i}'; k = 'front' if os.path.exists(f'{H}/raw/plan/{p}-front.png') else 'floor'; one = LOOKOUT if t == 1 else FRONT if k == 'front' else FLOOR
+        open(f'{H}/prompts/{p}.txt', 'w').write(f'The first attached picture is a finished roof of a fort. The second shows the hand it is drawn in. Draw the first picture again exactly as it is, every part in its place, its size, its colours and its outline, with one change. {one}. Everything else stays as it is. There is no flag anywhere.'+WALL); QUEUE.append(f'{p} {p}-{k} look{t}-roof')
 def openup(t, ids):   # a battlement has no roof on it: a finished picture again, changed only there
     import shutil; o = f'{H}/raw/pics/old37'; os.makedirs(o, exist_ok=True)
     for i in ids:
@@ -200,4 +212,4 @@ if __name__ == '__main__':
         DRY = True; os.makedirs(H+'/prompts6', exist_ok=True)
         for t in P: TXT.clear(); first.__globals__['looks'] = lambda t: None; [f(t) for f in (first, frame, foot, roofs, small)]; open(f'{H}/prompts6/T{t}.txt', 'w').write('\n\n'.join(f'=== {k}\n{v.strip()}' for k, v in TXT.items())+'\n'); print(t, len(TXT), 'prompts, longest', max(len(v.split()) for v in TXT.values()), 'words')
     else:
-        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag', 'yards', 'openup') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
+        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag', 'yards', 'openup', 'floor') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
