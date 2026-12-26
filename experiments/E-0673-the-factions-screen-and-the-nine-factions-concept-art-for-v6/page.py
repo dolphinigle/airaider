@@ -55,5 +55,9 @@ LAY = [('a', 'A. Nine banners', 'All nine at once; the picked one’s sheet alon
        ('c', 'C. The map', 'Each at home on the land, wars drawn between them.'), ('d', 'D. The envoys in the hall', 'Nine faces; how they look at you is how much they like you.')]
 lay = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/raw/pics/f1-{k}.png", f"f1-{k}", 2048, 90), t)}</figure>' for k, t, x in LAY)
 new = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/raw/pics/f2-{k}.png", f"f2-{k}", 2048, 90), t)}</figure>' for k, t, x in NEW)
-page = open(H + '/page.html').read().replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*SAMPLE*/', open(H + '/raw/quests/sample.json').read().replace('</', '<\\/')).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
+F3 = [('embassy', 'Painted: the embassy'), ('jarldom', 'Painted: a faction picked')]; PICK = json.load(open(H + '/pick.json')) if os.path.exists(H + '/pick.json') else {}
+f3 = ''.join(f'<figure><figcaption><b>{t}</b></figcaption>{pic(jpg(H + f"/raw/pics/{PICK[k]}.png", f"f3-{k}", 2048, 90), t)}</figure>' for k, t in F3 if k in PICK)
+import shutil
+for x in ('embassy.html', 'art.js', 'spectral.woff2'): shutil.copy(H + '/mock/play/' + x, O)
+page = open(H + '/page.html').read().replace('<!--F3-->', f3).replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*SAMPLE*/', open(H + '/raw/quests/sample.json').read().replace('</', '<\\/')).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')

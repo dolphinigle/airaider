@@ -76,7 +76,7 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 9. **The page:** `icons.py page` writes one file a star, which is too big for all 2,112 (a file may be 32 MB, an update 64 MB). Write one file an effect at about 300 px instead, and let the table tab load the picked effect's file; the Icons tab keeps the first of each eight. Artifact slug `4bef5c0f-4db3-43f0-bc08-46337d4f0889`; check with `nice -n 19 node check.cjs`.
 10. **Records:** this README, `docs/now/`, concept-art.md "The relic page" (v6 then uses all eight), the assets README.
 
-**Also left for relics:** their share of the economy on paper (R72), and building them into v6 (concept-art.md, "The relic page: notes for the v6 implementor").
+**After that relics are done** (point 2626: no economy check, no build; v6 is only being designed).
 
 **THE 265 ICONS ARE DRAWN AND ACCEPTED (point 2615, "looks fine"; 2026-12-26):** the page's first tab. One for each effect at 2, 3, 4 and 5★ (the first of each eight), and the 2★ Painting (`arena-2-5`). For the game: `v6/relics/EFFECT-STAR-N.webp` in the assets repo; the PNG masters are in `raw/icons/final/`, the sheets in `raw/pics/ic-*.png`. 72 sheets with redraws, about $5.55; nine come from the demo.
 - **How:** `icons.py plan` (deals four to a sheet, no two alike in effect, kind or word; `icons.json`), `api.py jobs-icons.txt`, `icons.py cut` (code checks: edge, reaching over, loose parts), `icons.py look` (Haiku names each blind, then compares it with its look), `icons.py page`.
@@ -92,6 +92,6 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Which of the eight is drawn:** `pick.py` puts it first: the most typical, moved in some 55 places so the 264 hold every kind the 136 gift events ask for at every star. One is missing: a Painting at 2★ is only the Arena's poster (not first): draw it as one more, or let that one event give another star's painting.
 - **Icons:** writing is drawn as plain wavy lines; no numbers in a look.
 - **Demos:** twelve before the table (`demo.py`), approved ("yes looks good"); twelve from the table (`demo2.py`), on the page's Demo tab.
-- Then the relic share (R72) again on paper. `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
+- `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
 
 **The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Effects for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.

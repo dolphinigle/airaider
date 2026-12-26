@@ -45,6 +45,18 @@ The number in each cell is how strongly that enemy leans toward the location typ
 | Wolfkin Tribes | **Draft · 3** | **Draft · 3** | **Draft · 2** | **Draft · 2** | **Draft · 2** | **Draft · 1** | **Draft · 1** | **Draft · 1** | **Draft · 2** | **Draft · 1** |
 | Zombies | **Draft · 2** | **Draft · 1** | **Draft · 2** | **Draft · 2** | **Draft · 2** | **Draft · 3** | **Draft · 3** | **Draft · 1** | **Draft · 1** | **Draft · 2** |
 
+## Variety review for v6 (2026-12-26, Claude's; read before changing the list)
+
+Read from all 360 looks in [places.json](places.json) and v5's `locations.json`, for the designer's "check if there are any changes youd like to make to them. in particular, variety". Nothing is changed yet.
+
+1. **The 230 older places have good, plain names, but one set of things and one lair an enemy type:** 230 places have 23 lairs. All ten Greenskin places have hide tents, skull totems, a spiked palisade and torn red banners; all ten Gargoyle places a statue-crowned tower; all ten Slaver places cage wagons, a collar rack and manacles. Proposal: keep the names, give each place its own peak and only one or two signs of its enemy.
+2. **The 130 newer places (13 enemy types) each have their own lair, but the names are riddles** (The red frost lien, The hornbeam surety, The mule flintcut), against the rule for building names (D-1103 points 2413, 2424), and one idea fills all ten: Devils are ten debt offices, the Dragon Throne mostly kilns, Golems moulds, the Bazaar scales and auctions, Zombies burial places. Proposal: plain names and ten different kinds of place for each.
+3. **The same place more than once:** five mines (two named The thrall mines), about six quarries, two desert digs, four cathedrals, about twelve dead cities. Several Otherworld places are an ordinary place under a strange sky (The endless war, The demon bazaar).
+4. **The land:** 49 forest places, 6 jungle; Wastes are desert in 26 of 36.
+5. **What a change costs in the quest texts** (E-0673 `quest-texts.jsonl`, 34,226, about 95 a place): the texts of the 130 newer places say the name itself in only 139 of 10,972, but they do mention the place's things (the scale court, the maple hamlet). So a new name is nearly free, a new kind of place needs its texts written again.
+6. **How much to draw:** 4,364 rooms and 4,571 curios, two pictures a curio, are about 13,500 pictures, some 63 hours at the 215 an hour the unit splashes ran at. A quest uses three to five rooms and a company sends at most one quest a week, so a place's twelve rooms are rarely all seen: fewer rooms a place is worth asking the designer.
+7. All curios are to be written anew for v6 (point 2119).
+
 ## Variety and deal
 
 - The existing 230 cells contain 2,804 rooms and 3,076 curios across 13 biomes. Every existing enemy has one founded LOCATION in each of the ten location types.
