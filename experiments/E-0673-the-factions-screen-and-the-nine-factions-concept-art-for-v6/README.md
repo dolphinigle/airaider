@@ -83,6 +83,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 14 (point 2692):** the nine colours final (`ui-language.md`); the marks to be redrawn by the icon maker: `emblems-job.md`. Bar 2 without its tug of war: `join7.py` (uses `join6.py`'s cutting) makes every number from the drawing's own digits, so any value can be set (`bar(dict(...), OUT)`), and draws an ordinary week and the longest numbers.
 
+**Round 15 (point 2695):** in `join7.py`: the raid's weeks beside the week, 46 +6 on one line, grace as a small hourglass and one number.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
