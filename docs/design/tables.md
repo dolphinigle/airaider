@@ -4,6 +4,8 @@ Read this before designing or filling ANY content table (places, curios, units, 
 
 **Accepted (D-1103 point 2665: "ok looks good. pls save it and record so that when you design tables you know to look this up").** The designer asked for it (point 2663: "i think we should create a CORE document for how to write tables") after a locations table with a landmark, colours and signs on every row: "i think you overspecced it? ... i think what you are missing is the CONCEPT?". Drawn from every table made so far; the page the designer read, with more samples: https://claude.ai/artifact/JjHxqKhZD5JQzFfUzC9Epa (source: E-0676 `guide/index.html`). What is particular to one kind is on its own page: [unit-art.md](unit-art.md), [place-art.md](place-art.md), [events.md](events.md), [prompts.md](prompts.md) for texts, [art.md](art.md) for pictures. Where an older page disagrees on how a table is made, this one holds.
 
+**Before a table for something an older version already had, read how that version made it** (pt 2668: "i think you must first look how we generated the room / locations in v5, there are some useful things there too"): its brief, its accepted rows, the designer's points on it.
+
 ## The eight rules
 
 1. **Start with the concept.** One plain sentence that says what the thing is. Everything else in the row comes from it.
@@ -44,7 +46,8 @@ Read this before designing or filling ANY content table (places, curios, units, 
 |---|---|---|---|---|
 | Units | who, with a rough body and outfit idea | face, clothes, gear, personality | pose and place, then each sprite | code adds the shared lines |
 | Enemies | who, what it wears | look, clothes, weapon | pose and place, then each sprite | the same |
-| Rooms | the space, then what it looks like | mood in a few words, four of its things | where people stand; the art text in the writer's own words | the same |
+| Fort rooms | the space, then what it looks like | mood in a few words, four of its things | where people stand; the art text in the writer's own words | the same |
+| Quest rooms (pt 2668) | what it looks like | what the squad stands on, outdoors or indoors, what it can hold (fight, curio, boss); never a mood or a list of things: it is a combat place | the art text | the same |
 | Events | what happens and why, trigger, effect | title and story | who, place, mood, hour, view | the same |
 | Relics | object, name, story, look | | | only the look is sent |
 | Icons | what is drawn | | | the same |
@@ -53,7 +56,7 @@ A small thing needs a short chain. What the game needs (trigger, stars, skill, r
 
 ## Columns
 
-Ask of every column: **would every row have a natural answer?** Tried and dropped: a colour for each room (pt 1877), a keepsake for each thrall (pt 1745: "having a forced keepsake always is weird"), "one thing you recognise them by" for enemies (pt 2265), an object kind for each relic (pts 2587, 2588), visible upgrades in a room (pt 2467), a landmark, colours and signs for each location (pt 2663). Fine on only some rows: a piece in front of people, background guests, a special place to stand.
+Ask of every column: **would every row have a natural answer?** Tried and dropped: a colour for each room (pt 1877), a keepsake for each thrall (pt 1745: "having a forced keepsake always is weird"), "one thing you recognise them by" for enemies (pt 2265), an object kind for each relic (pts 2587, 2588), visible upgrades in a room (pt 2467), a mood and a list of things for a quest room (pt 2668), a landmark, colours and signs for each location (pt 2663). Fine on only some rows: a piece in front of people, background guests, a special place to stand.
 
 ## Variety
 
@@ -91,4 +94,4 @@ Order: what the picture is and its size; the concept, in the writer's own words;
 
 ## The next table: quest locations and curios (step 2)
 
-The slots are enemy and land; the writer adds only a **name** and a **concept**. The designer accepted these as the right kind (point 2665): **The hunting woods** (Beasts, wilderness): "A bright birch forest with fallen trunks, ferns and wide animal trails." **The snowed-in inn** (Zombies, mountains): "A big wooden mountain inn, buried in snow up to its windows, with its front door broken in." Once the locations are agreed, their rooms follow in the fort rooms' columns (space, concept, mood, some of its things), then the curios (concept, with skill and reward beside it). State: [E-0676](../../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md).
+The slots are enemy and land; the writer adds only a **name** and a **concept**. The designer accepted these as the right kind (point 2665): **The hunting woods** (Beasts, wilderness): "A bright birch forest with fallen trunks, ferns and wide animal trails." **The snowed-in inn** (Zombies, mountains): "A big wooden mountain inn, buried in snow up to its windows, with its front door broken in." Once the locations are agreed, their rooms follow as combat places (pt 2668; the quest rooms' line in [the chain](#the-chain)), then the curios (concept, with its 1 to 4 skills, what it holds and its two rooms beside it; v5's rules for them: E-0398 `curios/BRIEF.md`). State: [E-0676](../../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md).

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""E-0676 round 3: the tables by docs/design/tables.md, with example rows. All rows Claude's draft. `python3 concepts.py` checks them."""
+"""E-0676 rounds 3 and 4: the tables by docs/design/tables.md, with example rows. All rows Claude's draft. `python3 concepts.py` checks them."""
 LANDS = ['Wilderness', 'Mountains', 'Caves', 'Waterside', 'Wastes', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Otherworld']
 NEW = ['Catfolk Bazaar', 'Celestials', 'Devils', 'Dragon Throne', 'Eastern Empire', 'Elven Woods', 'Golems', 'Northern Jarldom', 'Orc Horde', 'Southern Isles', 'Western Kingdom', 'Wolfkin Tribes', 'Zombies']
 # enemy | land | name | concept. The 13 newer enemies get new places; the other 23 keep the name (was: = a new one)
@@ -90,40 +90,62 @@ Unknown | Settlement | The empty village | A village of thatched cottages with e
 Vampires | Caves | The blood cellars | Old brick wine cellars under a city, with coffins lying between the huge barrels.
 Vampires | Stronghold | The dark castle | A tall black castle on a cliff, with long red-carpeted halls and narrow coloured windows.
 '''
-# name | space | concept | mood | a few of its things. The last one is the boss's
+# Round 4: rooms as v5's (E-0398 curios/BRIEF.md), a combat stage: name | concept | what the squad stands on | sky | holds. No mood, no list of things (the designer)
 ROOMS = {"The robbers' woods": '''
-Cart road | a road | A muddy road between huge oaks, blocked by a felled tree. | Too quiet | wheel ruts, ferns, a mossy milestone, a lost boot
-Lookout oak | the foot of one giant tree | A giant old oak with a ladder up its trunk and a lookout platform in its branches. | Being watched | a coil of rope, a hunting horn, crows, acorns
-Hidden spring | a rocky hollow | A small clear pool under mossy rocks, with ferns all around it. | Peaceful | wooden buckets, washing on a line, mushrooms, dragonflies
-Camp kitchen | a round clearing | A trampled clearing with a deer roasting over a long fire and logs for seats. | Loud and cheerful | ale barrels, tin plates, onions on a string, a fiddle
-Practice glade | long and narrow | A long glade with straw targets at the far end and arrows stuck in every tree. | Cocky | a bow rack, a pumpkin with an arrow in it, wooden swords, hay bales
-Tree huts | platforms high in the trees | A ring of plank huts high in the oaks, joined by rope bridges. | Cosy | hammocks, lanterns, a pulley basket, patched blankets
-Loot cave | a low cave | A low dry cave behind a curtain of ivy, stacked with stolen chests and barrels. | Greedy | rolled carpets, candlesticks, a church bell, sacks of flour
-Chief's oak | inside a hollow tree | The inside of a giant hollow oak, with a big carved chair and stolen carpets on the floor. | Proud | a stag's antlers, a wine barrel, crossed swords, a fur-covered bed''',
+Cart road | A muddy cart road between huge old oaks. | Rutted mud | outdoors | fight or curio
+Toll bridge | A broad plank bridge over a deep, misty gully, with a gate of rough branches at its end. | Planks | outdoors | fight or curio
+Lookout oak | A giant oak with a ladder up its trunk to a lookout platform. | Earth and roots | outdoors | fight or curio
+Hidden spring | A small clear pool under mossy rocks, with ferns all around it. | Moss | outdoors | fight or curio
+Charcoal clearing | A burnt clearing with smoking charcoal mounds and a small turf hut. | Grey ash | outdoors | fight or curio
+Thorn tunnel | A path through a tunnel of thorn bushes as high as a house. | Dirt | half covered | fight or curio
+Practice glade | A long glade with straw targets and arrows stuck in every tree. | Short grass | outdoors | fight or curio
+Robbers' camp | A ring of patched tents and lean-tos around a big cooking fire. | Trampled earth | outdoors | fight or curio
+Tree huts | A ring of plank huts high in the oaks, joined by rope bridges. | Planks | half covered | fight or curio
+Loot cave | A low dry cave stacked with stolen chests and barrels. | Sand | indoors | fight or curio
+Sunken road | A deep road between steep banks full of roots, with an overturned coach against one side. | Rutted mud | outdoors | fight or boss
+Hollow oak | The inside of a giant hollow oak, with a carved wooden throne at the back. | Stolen carpets | indoors | fight or boss''',
 'The snowed-in inn': '''
-Front yard | an open yard | A deep snowy yard with a narrow path dug to the broken front door. | Cold and still | a shovel, an iced-over well, icicles, a lost mitten
-Stables | a long row of stalls | A long wooden stable with empty stalls and snow blown in through its open doors. | Uneasy | horse blankets, hay, a lantern, a broken sledge
-Taproom | a wide, low room | A low-beamed taproom with tables piled against its windows. | Desperate | beer mugs, a stuffed trout, a wood basket, candle stubs
-Kitchen | a stone room around a hearth | A big stone kitchen with a cold hearth, hanging pans and old dough on the table. | As if the cook just left | strings of garlic, a cleaver, a flour sack, a butter churn
-Guest corridor | a narrow corridor | A long crooked corridor of guest doors, some nailed shut and some broken open. | Frightening | a worn red carpet, boots outside a door, a dropped candle, scratch marks
-Wine cellar | a cellar with a round ceiling | A stone cellar with huge barrels and shelves of dusty bottles. | Cramped | cobwebs, a ladder, wheels of cheese, a rat trap
-Attic | a low room under the roof | A long attic under the roof beams, with old trunks and beds made up on the floor. | Sad | quilts, a rocking chair, a birdcage, a small round window
-Dining hall | one tall, wide hall | A tall timber dining hall with a huge fireplace, and snow falling through a hole in its roof. | Grand and ruined | a long table, antler lamps, torn curtains, a fallen beam'''}
-# room | name | concept | skill | what the player gets
+Mountain road | A mountain road deep in snow, with the dark inn on the slope above it. | Packed snow | outdoors | fight or curio
+Front yard | A snowy yard in front of the inn's broken front door. | Trodden snow | outdoors | fight or curio
+Stables | A long wooden stable with rows of empty stalls. | Straw | indoors | fight or curio
+Taproom | A low-beamed taproom with its windows boarded up from the inside. | Floorboards | indoors | fight or curio
+Kitchen | A big stone kitchen with a cold hearth and rows of hanging pans. | Stone tiles | indoors | fight or curio
+Wine cellar | A stone cellar with a round ceiling, lined with huge barrels. | Packed earth | indoors | fight or curio
+Guest corridor | A long crooked corridor of bedroom doors, some nailed shut and some broken open. | Worn red carpet | indoors | fight or curio
+Attic | A long attic under the roof beams, with beds made up on the floor. | Bare boards | indoors | fight or curio
+Balcony | A covered wooden balcony looking out over white mountain peaks. | Snowy planks | half covered | fight or curio
+Bathhouse | A small log bathhouse with a round pool frozen solid. | Stone tiles | indoors | fight or curio
+Graveyard | A walled mountain graveyard with open graves and snow on its crooked headstones. | Trodden snow | outdoors | fight or boss
+Dining hall | A tall timber dining hall with a huge fireplace, and snow falling through a hole in its roof. | Floorboards | indoors | fight or boss'''}
+# name | concept | skills | what it can hold | the rooms it can stand in. v5's rules: one thing standing by itself, no wall, ceiling or ground needed; all 13 prizes and dangers covered; two rooms each
+KEYS = ['gold', 'loot box', 'recruit', 'captive', 'material', 'goods', 'valuable item', 'heals the squad', 'next fight easier', 'danger: everyone is hurt', 'danger: next fight harder', 'danger: one injury', 'danger: the quest ends']
 CURIOS = {"The robbers' woods": '''
-Cart road | Plunder cart | A covered cart full of stolen barrels, stuck in the mud with one wheel off. | Crafting | goods
-Lookout oak | Beehive in an oak | A split oak trunk dripping with honey, with bees all around it. | Nature | goods
-Camp kitchen | Pot of deer stew | A big black pot of stew bubbling over a fire, with bowls beside it. | Cooking | the squad heals
-Practice glade | Sleeping guard dog | A huge brown dog asleep on its chain, right across the path. | Animal Handling | if it fails, one merc is injured
-Tree huts | Snoring lookout | A big bearded robber fast asleep in a hammock, his crossbow on the floor. | Roguery | a captive
-Loot cave | Prisoner in a cage | A cage of thick logs with an angry red-haired fighter inside, holding the bars. | Crafting | a recruit''',
+Toll chest | An iron-bound chest with a coin slot in its lid, chained to a post. | Roguery, Smithing, Melee | gold | Toll bridge, Cart road
+Box in a stump | A locked box hidden in a hollow tree stump, half covered with leaves. | Survival, Nature | loot box, valuable item | Lookout oak, Hidden spring
+Plunder cart | A covered cart full of stolen barrels, with one wheel off. | Crafting, Athletics | goods | Cart road, Robbers' camp
+Poacher's trophy | A stag's skull with enormous antlers, fixed to a wooden post. | Crafting, Survival | material | Practice glade, Tree huts
+Prisoner in a cage | A cage of thick logs with an angry red-haired woman inside, holding the bars. | Crafting, Roguery | recruit | Robbers' camp, Loot cave
+Snoring lookout | A big bare-chested robber asleep against a crate, a horn in his lap. | Roguery, Intimidation | captive | Lookout oak, Tree huts
+Pot of deer stew | A big black pot of stew bubbling over a small fire. | Cooking, Survival | heals the squad | Robbers' camp, Charcoal clearing
+Grindstone | A big round grindstone on a wooden frame, with a bucket of water beside it. | Smithing, Melee | next fight easier | Practice glade, Robbers' camp
+Loose log pile | A high pile of tree trunks held back by one small wedge. | Athletics, Crafting | danger: everyone is hurt | Charcoal clearing, Cart road
+Mushroom log | A rotten log covered in fat purple mushrooms, puffing out spores. | Nature, Alchemy | danger: next fight harder | Hidden spring, Thorn tunnel
+Sleeping guard dog | A huge brown dog asleep on its chain. | Animal Handling | danger: one injury | Loot cave, Practice glade
+Barricade | A wall of felled trunks and thorn branches across the way. | Melee, Crafting | danger: the quest ends | Thorn tunnel, Toll bridge''',
 'The snowed-in inn': '''
-Front yard | Buried coach | A fine travelling coach sunk in the snow up to its windows, with trunks tied on its roof. | Athletics | a loot box
-Stables | Lonely donkey | A shaggy donkey in the last stall, still carrying full saddlebags. | Animal Handling | goods
-Taproom | Cold fireplace | A big stone fireplace with no fire in it and dry logs stacked beside it. | Survival | the squad heals
-Guest corridor | Nailed-up door | A bedroom door covered in planks, with a hand waving through the gap. | Crafting | a recruit
-Wine cellar | Locked brandy cage | A small barrel of old brandy behind an iron grille with a big padlock. | Roguery | gold
-Attic | Body under a sheet | A body on a bed under a white sheet, one grey foot sticking out, with prayer candles around it. | Spirit | if it fails, one merc is injured'''}
+Innkeeper's strongbox | A heavy iron strongbox with three padlocks. | Roguery, Smithing | gold | Taproom, Wine cellar
+Buried coach | A fine travelling coach sunk in the snow up to its windows, with trunks tied on its roof. | Athletics, Crafting | loot box, goods | Mountain road, Front yard
+Lonely donkey | A shaggy donkey still carrying full saddlebags. | Animal Handling, Nature | goods | Stables, Front yard
+Stuffed snow bear | A huge stuffed white bear standing on its hind legs, with long claws. | Tailoring, Crafting | material | Taproom, Guest corridor
+Doctor's bag | A leather doctor's bag standing open on a stool, full of little bottles. | Doctor, Alchemy | valuable item | Attic, Guest corridor
+Woman in a wardrobe | A big wardrobe with a frightened woman peeking out between its doors. | Negotiation, Leadership | recruit | Attic, Guest corridor
+Corpse-caller | A pale man in black robes kneeling over a covered body, a small bell in his hand. | Intimidation, Roguery | captive | Bathhouse, Wine cellar
+Cold stove | A big iron stove with firewood stacked beside it and no fire. | Survival, Cooking | heals the squad | Kitchen, Taproom
+Barrel of torches | A barrel full of unlit torches, with a pot of pitch beside it. | Survival, Alchemy | next fight easier | Stables, Kitchen
+Tower of furniture | A tall, leaning tower of beds, tables and chairs. | Athletics, Crafting | danger: everyone is hurt | Taproom, Attic
+Rotten feast | A serving table of food covered in green mould and flies. | Cooking, Doctor | danger: next fight harder | Kitchen, Wine cellar
+Body under a sheet | A body on a bed under a white sheet, with one grey foot sticking out. | Spirit, Melee | danger: one injury | Attic, Bathhouse
+Wall of snow | A high wall of hard snow and broken beams across the way. | Mining, Athletics | danger: the quest ends | Mountain road, Balcony'''}
 def rows(s): return [[c.strip() for c in l.split('|')] for l in s.strip().splitlines()]
 if __name__ == '__main__':
     import json, collections, re
@@ -138,4 +160,7 @@ if __name__ == '__main__':
         if len(p[3].split()) > 24: print('long', p[2], len(p[3].split()))
     print('names twice', [k for k, n in C(p[2] for p in P).items() if n > 1]); w = [len(p[3].split()) for p in P]; print('words', min(w), sum(w) / len(w), max(w))
     print('giant/huge/big', sum(bool(re.search('giant|huge|great|big', p[3], re.I)) for p in P))
-    for k in ROOMS: R = rows(ROOMS[k]); Q = rows(CURIOS[k]); print(k, len(R), {len(r) for r in R}, len(Q), {len(r) for r in Q}, [q[0] for q in Q if q[0] not in [r[0] for r in R]])
+    for k in ROOMS:
+        R = rows(ROOMS[k]); Q = rows(CURIOS[k]); free = [r[0] for r in R if 'curio' in r[4]]; held = C(h.strip() for q in Q for h in q[3].split(','))
+        print(k, len(R), 'rooms', len(Q), 'curios', 'columns', {len(r) for r in R} | {len(q) for q in Q}); print('  not held', [x for x in KEYS if x not in held], 'unknown', [x for x in held if x not in KEYS])
+        at = C(r.strip() for q in Q for r in q[4].split(',')); print('  rooms unknown', [r for r in at if r not in free], 'without a curio', [r for r in free if r not in at], 'skills', len({x.strip() for q in Q for x in q[2].split(',')}))
