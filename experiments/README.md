@@ -563,4 +563,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0683](E-0683-the-quest-texts-again-for-v6-s-final-places-and-enemies/) | The quest texts again, for v6's final places and enemies | lab | done | "yes: 7,740 texts, every one read by a cold reader, 65 (0.8%) written again; accepted (point 2780)" | 2026-12-26 |
 | [E-0684](E-0684-every-line-a-merc-or-thrall-says-the-whole-list-for-one-arch/) | Every line a merc or thrall says: the whole list for one archetype | research | running | proposed, 301 moments and the curios; the moments answered, the curios wait for the designer | 2026-12-26 |
 | [E-0685](E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/) | "The building screens for v6, the Build layer, the tree, a building going up, one not built yet (concept art)" | lab | running |  | 2026-12-26 |
+| [E-0686](E-0686-the-company-flag-a-placeholder-test-flag-flying-and-hanging/) | The company flag: a placeholder test flag, flying and hanging | lab | done | Yes. One picture and flag.py make a waving flag, a hanging banner, stills and flat cloths; they fly on the fort's page. | 2026-12-26 |
 <!-- index:end -->

@@ -396,6 +396,7 @@ Rules:
 - **A blind name finds icons that read as another thing: a cheap reader names each picture without being told, a second model compares names with what was ordered.** 195 of 1,848 failed; a new look with the thing at work (a whetstone with a knife on it) and a side-by-side pick of old or new left 67 (E-0660)
 - **Pick a font on the real screens, not on a sample sheet: the working mock pages with only the font swapped, one press each, settled it in one look.** Check the licence file, the embedding flag and the missing characters by code first; scale each font to the same letter height, or the widest looks best only because it is bigger. (E-0682)
 - **The quest texts written again for v6's 360 places kept their quality with the same writer, samples and checks: 7,740 in under an hour, 0.8% written again.** A word filter needs a look at the place names first ("school" and The gladiator school ran in circles), and the writer must be told why a text was refused. (E-0683)
+- **Draw only an emblem and let code make the cloth: one picture gives the waving flag, the hanging banner and every still, and a lopsided emblem shows a mirrored or stretched flag at once** (E-0686)
 
 ## Doesn't work
 

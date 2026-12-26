@@ -19,6 +19,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 | Enemies, what differs from mercs and thralls | [unit-art.md section 13](unit-art.md#13-enemies-what-differs) (pt 2276); v5's sheets and wiring: [enemy-art.md](enemy-art.md) | as units: splash illustration, sheet sprite |
 | Placeable hold decorations and quest curios | [scene-art.md](scene-art.md#quest-curios) | shared sprite settings on transparent cut-outs (pts 233, 1804, E-0398) |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
+| The company's flag, and the test flag that stands in for it | [flag-art.md](flag-art.md) | emblem drawn, cloth made by code |
 | World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | illustration (section 10) |
 | The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
 | Particles and effects | [presentation.md](presentation.md) "Effects" | code, never painted |
