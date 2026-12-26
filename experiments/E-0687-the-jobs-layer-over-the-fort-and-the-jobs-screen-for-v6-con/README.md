@@ -2,7 +2,7 @@
 id: E-0687
 title: "Jobs for v6, the Jobs layer over the fort and the Jobs screen (concept art)"
 date: 2026-12-26
-status: done
+status: running
 type: lab
 question: What do handing out jobs over the fort and on a screen of its own look like in the v6 interface?
 verdict: "Accepted: the Jobs screen (point 2854) and the Jobs layer over the fort (points 2861, 2864), playable and painted, eight pictures saved"
@@ -81,3 +81,11 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 **The tier on each plate (point 2865):** the same small banner as on the Jobs screen, first on the plate; long names wrap sooner. Painted again as `page-layer-2` (from `raw/plan/l2.png`, with `page-layer-1` for the finish), which also gets back the red edges and the free bed. Haiku against the plan: all 22 banners, names, numbers, levels and goods right.
 
 **Accepted and saved (points 2864, 2865):** the layer's painting as `jobs-layer-1.jpg`, the screen's other six as `jobs-2` to `jobs-7` in `docs/img/concept-art/screens/`. Open: should a building turn red when one single good runs out while its total is fine?
+
+**Round 10 (point 2869): the Toggles layer over the fort, new** (tabs "Toggles: ..." 27-30 of the same page; waiting for the designer). The Jobs layer's fort, menus, plates, goods column and row of cards; v5's rulings (points 952, 1014, 1028):
+- **Each room:** its plate ends with its Effectiveness (x1.8). On its floor its three toggles as small paper plates: green on, grey off, red stripes = on but none left, Zz = nobody works there so it takes nothing, dashed with a gold price = not bought, dashed with a padlock and the tier = later. Press the plate to switch, press the % for the next strength. A red edge round a room with one that has run out. Rooms without toggles are dark: Morale buildings too, as food and drinks are needs, not toggles (point 1014).
+- **The goods column** lists only what the bought toggles take, the shortest-lived first; a good pressed lights the rooms that use it.
+- **A room pressed:** its toggles large, with every strength, what each takes a week and what is left; one for sale is bought there; Look inside.
+- **The row of cards stays** as on the fort, so an empty room gets its worker without leaving the layer. The Jobs and Toggles buttons switch between the two layers.
+
+`node mock/playtog.mjs [url]` plays it (all right). *In the mock only:* the rooms' tiers are raised so that every state shows.
