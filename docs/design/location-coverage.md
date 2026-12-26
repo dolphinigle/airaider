@@ -57,6 +57,8 @@ Read from all 360 looks in [places.json](places.json) and v5's `locations.json`,
 6. **How much to draw:** 4,364 rooms and 4,571 curios, two pictures a curio, are about 13,500 pictures, some 63 hours at the 215 an hour the unit splashes ran at. A quest uses three to five rooms and a company sends at most one quest a week, so a place's twelve rooms are rarely all seen: fewer rooms a place is worth asking the designer.
 7. All curios are to be written anew for v6 (point 2119).
 
+**Taken up in [E-0676](../../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md) (D-1103 point 2654), waiting for the designer.**
+
 ## Variety and deal
 
 - The existing 230 cells contain 2,804 rooms and 3,076 curios across 13 biomes. Every existing enemy has one founded LOCATION in each of the ten location types.
