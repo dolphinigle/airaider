@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 72 | 18 | 63 | 8 | 5 | 10 | 176 |
+| 67 | 19 | 66 | 8 | 5 | 11 | 176 |
 
 ## Starting the game
 
@@ -46,11 +46,11 @@
 | **To do** | Jobs layer | Job cards in the rooms: seats, faces, goods; green, gold or dim while a unit is held |  | Open since pt 2217: where it goes beside the data view | Hold.tsx:333, jobs/JobCard.tsx:32 |
 | **To do** | Jobs screen | Every workplace as a card, in groups; "Works here", "Who fits", "Where this one fits" |  | Maybe one with the Jobs layer | Jobs.tsx:30, jobs/JobsSide.tsx:32 |
 | **To do** | Toggles layer | Each room's switches shown over the fort |  | Open, as above | hold/ToggleCard.tsx:16 |
-| **To do** | Build layer | Dig a slot, frame it, build here, drag a room to move or swap it |  |  | hold/BuildLayer.tsx:112 |
-| **To do** | Build menu | All 53 buildings as a tree in six coloured parts: built, ready, short of something, locked; the picked one's cost and Build |  |  | BuildMenu.tsx:139 |
-| **To do** | A building goes up | Digging, scaffold, hammers, "Built!", a new tier |  |  | hold/raise.tsx:43 |
-| **To do** | A new building stands | Full screen for a moment: "Your Smithy stands!" |  |  | Research.tsx:259 |
-| **To do** | Decorating | The corridors with free places and the chest of decorations |  | 48 decorations in v5; trophies later (FT-062) | Hold.tsx:138, 160 |
+| **Part done** | Build layer | The fort bare, a shelf of building signs by family, green places, a room lifted and moved |  | A playable mock, "overall i think its good" (pt 2795); not yet accepted in so many words. https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7 | hold/BuildLayer.tsx:112 |
+| Done | The building tree | All 53 buildings in seven families: colour = built, sepia = can be built, greyscale = locked; vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820. The flag in the middle is a stand-in (FT-143) | BuildMenu.tsx:139 |
+| **To do** | A building goes up | A room being built, and a place added to the fort (what the roof does) |  | To be drawn from scratch: the mock's animation was "bad" (pts 2795, 2796); four storyboards proposed in E-0685 | hold/raise.tsx:43 |
+| Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
+| **Part done** | Decorating | The fort without people, a room icon at each room's top left, the chest of decorations |  | A playable mock in E-0685 (pt 2794), not yet accepted; 48 decorations in v5; trophies later (FT-062) | Hold.tsx:138, 160 |
 | **Part done** | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Autumn and spring only. Missing: summer, winter, every weather (FT-106), night | hold/Backdrop.tsx:13 |
 | **To do** | The land round the fort | Thirteen kinds of country behind it: forest, desert, coast, tundra... |  | v5 has 52 paintings, in v5's look | hold/art.ts:29 |
 | **Part done** | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road | hold/Life.tsx:62 |
@@ -73,7 +73,7 @@
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
 | Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |
 | **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641), the smithy drawn too; the other buildings: FT-136 | Research.tsx:193 |
-| **To do** | A building not built yet | Its page greyed, with Build |  |  | Research.tsx:166 |
+| Needs none | A building not built yet | Its page greyed, with Build |  | Dropped: the shelf and the tree show it (pt 2795) | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
 | Done | Prison and pens | Thralls in their cells, captives in the pens | `screens/building-9-prison.jpg`, `screens/cells-1.jpg`, `screens/cells-2.jpg`, `screens/cells-3.jpg` |  | Pens.tsx:157 |
@@ -229,7 +229,7 @@
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | Done | Factions | One screen with the Embassy (point 2619): the nine with favour and its change; one people's facts | `screens/building-13-embassy-faction.jpg` | One screen with the Embassy (pt 2715) |  |
-| **Part done** | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | The icon maker draws the nine in full colour (pts 2709, 2713) | Embassy.tsx:20, boardBits.tsx:24 |
+| Done | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | The nine marks in full colour are accepted (pt 2714) | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
 | Later | Envoys | A man and a woman for each faction, who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Eighteen units, splash and sprites, after the concept art (FT-135) | factions.ts |

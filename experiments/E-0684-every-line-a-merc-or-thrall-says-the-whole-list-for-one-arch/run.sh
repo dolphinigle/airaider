@@ -6,5 +6,5 @@ V=${VOICES:-onee-san;outsider;brainwashed;empty one;ancient one;tsundere;coward;
 O=(); [ "$V" = all ] || O+=(--voices "$V"); [ "$K" = all ] || O+=(--skills "$K"); [ -f raw/$T/run.log ] && cat raw/$T/run.log >> raw/$T/runs.log
 W() { python3 -u write.py run $T --model $M --group $G "${O[@]}"; }
 mkdir -p raw/$T; { echo "== $(date +%T) write"; W
-for i in 1 2 3 4 5 6; do echo "== $(date +%T) read $i"; python3 -u read.py read $T; N=$(python3 read.py drop $T); echo "$N"; [ "$N" = "0 put out" ] && break; echo "== $(date +%T) again $i"; W; done
+for i in 1 2 3 4 5 6 7 8; do echo "== $(date +%T) read $i"; python3 -u read.py read $T; N=$(python3 read.py drop $T); echo "$N"; [ "$N" = "0 put out" ] && break; echo "== $(date +%T) again $i"; W; done
 echo "== $(date +%T) checks"; python3 checks.py $T "${O[@]}" --group $G,orders,curio; echo "== $(date +%T) done"; } > raw/$T/run.log 2>&1

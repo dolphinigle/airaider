@@ -10,13 +10,13 @@ for l in t.splitlines():
         if m:=re.match(r'\*\*(Who|Talks|Apart from):\*\* (.+)',l): cur[{'Who':'w','Talks':'t','Apart from':'a'}[m[1]]]=m[2]
         elif m:=re.match(r'- ([^:]+): "(.+)"$',l): cur['s'].append([m[1],m[2]])
 G=[g for g in G if g[1]]
-n=sum(len(g[1]) for g in G); assert n==196 and all(len(a['s'])==6 and a['w'] and a['t'] for g in G for a in g[1]),n
+n=sum(len(g[1]) for g in G); assert n==197 and all(len(a['s'])==6 and a['w'] and a['t'] for g in G for a in g[1]),n
 (R/'tools/pools/archetypes.json').write_text(json.dumps({('thrall: ' if g[0].startswith('Thralls') else '')+a['n']:dict(kind='thrall' if g[0].startswith('Thralls') else 'merc',who=a['w'],talks=a['t'],apart=a.get('a',''),gender=a['g'] or 'any',family=g[0],lines=dict(a['s'])) for g in G for a in g[1]},ensure_ascii=False,indent=1))
 # the third button: the newest ones, for the designer's look (points 2774, 2776)
-NEW={'country soul','beast friend','reformed villain','chatterbox','hothead','envious one','soft-hearted sellsword','outsider','empty one','ancient one','crybaby','bard','Oathbound','Repentant','Seasoned'}
+NEW={'country soul','beast friend','reformed villain','chatterbox','hothead','envious one','soft-hearted sellsword','outsider','empty one','ancient one','crybaby','bard','bimbo','Oathbound','Repentant','Seasoned'}
 for g in G:
     for a in g[1]: a['x']=a['n'] in NEW
-assert sum(a['x'] for g in G for a in g[1])==15
+assert sum(a['x'] for g in G for a in g[1])==16
 # the fourth button: the proposed changes, each beside the text as it is now
 AT={('thrall: ' if g[0].startswith('Thralls') else '')+a['n']:a for g in G for a in g[1]}; PROP=[]
 for l in t[t.index('## Proposed changes'):].splitlines() if '## Proposed changes' in t else []:

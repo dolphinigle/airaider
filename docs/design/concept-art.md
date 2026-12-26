@@ -45,6 +45,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The Prestige screens: the menu (4), a tier's painting by the AI (2), a small step on its tier's paper (4), the twenty papers empty, a major tier (2), and four art pieces | `prestige/*.jpg` (12), `prestige/papers/` (20), `prestige/pieces/` | pts 2403, 2509, 2550 (pts 2391, 2393, 2394, 2399, 2400) | [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) rounds 2 to 5 | [Prestige screens](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) |
 | A unit's own page: merc, thrall, captive (6), the woodblock strips beside the portrait (27 pieces, 3 sheets) and the relics' own, for rows in lists (9 pieces, 1 sheet; pt 2544) | `merc/unit-page-1..6-*.jpg`, `merc/strips/` | pts 2486, 2487, 2489 (interface pts 2414, 2415; look pts 2442, 2472, 2473, 2482, 2485) | [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) | [A mercenary's page](https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8): working screens |
 | **Screens: a building stands (1)**, the paper with vivid woodcuts of the company celebrating left and right of the new building. Its title is **"Smithy built!"** (the designer, after the painting: "just reword it, Smithy built!"); the picture still shows the older words | `screens/build-1-it-stands.jpg` | pt 2814 (pt 2808) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-stands-1.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
+| **Screens: the building tree (1)**, all 53 buildings with vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820 (pts 2798 to 2818) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-tree-3.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -327,6 +328,21 @@ Of 1920 x 1080:
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
 - **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks are the icon maker's, accepted (point 2714).
+
+### The building tree and a building finished: notes for the v6 implementor
+
+![The building tree](../img/concept-art/screens/build-2-building-tree.jpg)
+
+Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), tabs "Building tree" and "Built" (E-0685 `mock/play/`: places, lines and labels in `game.js` `TREE`, `LINES`, `LABEL`; what opens what in `data.js`, corrected from v5 by points 2798 and 2802).
+
+- **The sign's colour is its state** (pt 2818): built = full colour with its tier in a round seal (big Roman numeral, the tier's colour); can be built = sepia, pale like an old photograph; locked behind another building = greyscale with a padlock. A building the player can have several of (Dormitory, Prison) is in colour once one stands. The game tints one picture; no other marks, no legend (pt 2813).
+- **The picked sign** lies on a small raised paper card and its panel is open at the right; it is no fourth state.
+- **Vivid woodcuts fill the blank paper and divide the families** (pts 2799, 2808): signs, names and lines stand on clean paper, never on a picture; no boxes or tinted panels.
+- **A line never runs through a building it does not belong to** (pt 2802; `mock/lines.mjs` checks it).
+- **The middle is the company's flag**, standing free, no circle (pt 2812); the red one is a stand-in (FT-143).
+- **All words are live text** (pt 2804).
+- **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building, the building's own picture stands between them *(Claude's reading)*.
+- **Faults of the painting, not of the design:** Smithy is painted in full colour (it is sepia), Infirmary and Garden keep a little green, and the band between Morale and Prestige has a gap.
 
 ### The other building screens (11), the rooms and the cells
 

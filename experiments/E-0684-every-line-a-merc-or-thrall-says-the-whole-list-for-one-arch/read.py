@@ -7,41 +7,50 @@ from concurrent.futures import ThreadPoolExecutor
 import lines as L
 from write import RAW, A, opt, slug, ask, voice
 SIZE = 90
-READER = """You read the spoken lines of a fantasy game before it is sold, as a careful player and editor would. The player leads a company of mercenaries and thralls (captives who are made to work) in a fort. A line is shown in a speech bubble over the speaker's head, alone, for a few seconds. You are told who speaks, what is true at each moment, and the lines that may be shown then. The game picks a line by chance whenever that moment comes, in thousands of different games. {n} is the name of another person of the company, put in by the game.
+READER = """You read the spoken lines of a fantasy game before it is sold, as a careful player and editor would. The player leads a company of mercenaries and thralls (captives who are made to work) in a fort. A line is shown in a speech bubble over the speaker's head, alone, for a few seconds. You are told who speaks, what is true at each moment, and the lines that may be shown then. The game picks a line by chance whenever that moment comes, in thousands of different games, so the speaker's looks, trade, race and age differ from game to game. {n} is the name of another person of the company, put in by the game.
+
+A kind of person that can be a man or a woman has two sets, marked MAN and WOMAN: two people with the same nature and the same way of talking, and different lines.
+
+First, on one line, put down what you listen for: {"talks": "how this kind of person talks: length, rhythm, favourite words, what they always do", "never": "what they would never sound like"}. Then hold every line against that before anything else: would somebody who knows only this kind take the line for theirs? Lines that belong to other kinds of people have been mixed in by mistake, and they often fit the moment perfectly well; only the way of talking gives them away.
 
 Fail a line only for a real fault:
+- voice: it is another kind of person's way of talking, or it goes against who they are
 - moment: it does not fit this moment, or it was clearly written for another one
-- fact: it states something as so that the moment does not give and the player could see to be wrong: what was won, eaten or worn when that is not known, where a wound is, what an enemy or its leader looks like when that differs each time, what somebody did just now. (What the speaker feels, wants, plans, remembers, owns or believes is their own and never a fault; nor is a small thing they say they noticed that anybody could have.)
+- fact: it states something as so that the moment does not give and the player could see to be wrong: what was won, eaten or worn when that is not known, where a wound is, what the speaker, an enemy or its leader looks like, what somebody did just now. (What the speaker feels, wants, plans, remembers, owns or believes is their own and never a fault; nor is a small thing they say they noticed that anybody could have.)
 - sense: a player would stop and ask what it means, or no real person would say it
 - crafted: it is written to be quoted: a proverb, a wise saying, a clever turn or a joke that this person would not make
-- voice: it does not sound like this person at all, or it goes against who they are
+- gender: this man or this woman would not say it (it is plainly the other's), it rests on a stock idea of what men or women are like, or the gender is dragged in to prove it
+- twin: it is the same thought or the same joke as another line of the same moment, in either set, only in other words (fail the later of the two; a shared subject is no fault, and neither is a very short plain cry)
 - person: it gives {n}, a newcomer, a captive or an enemy's leader a sex, or treats a grown member of the company as a child
 - thrall: a thrall asks for freedom or pay, or forgets that they are one
 - english: a mistake that is not this person's own way of talking
-Plain lines, odd worries, vanity, sulking, dry humour and strange habits that come from who is speaking are wanted: they are no fault. A line may fit other moments too, as long as it fits this one. Most lines are fine.
+Plain lines, odd worries, vanity, sulking, dry humour and strange habits that come from who is speaking are wanted: they are no fault. Nor is it a fault that a line shows nothing of the speaker's gender; most do not. A line may fit other moments too, as long as it fits this one. Most lines are fine. Lines marked with a star are settled already: only there to compare with.
 
-Answer with JSON lines only, one for each FAILED line: {"n": number, "fault": "moment|fact|sense|crafted|voice|person|thrall|english", "why": "up to 12 words"}. If none failed, answer {"n": 0}."""
+Answer with JSON lines only: first the one with "talks", then one for each FAILED line: {"n": number, "fault": "voice|moment|fact|sense|crafted|gender|twin|person|thrall|english", "why": "up to 12 words"}. If none failed, {"n": 0}."""
+CLICHE = dict(man=["Men don't cry. We just get on with it.", "I can't cook, I'm a man.", "Women! Who can understand them?", "A real man never asks the way.", "I'm a girl who likes her sleep.", "Us men only think about one thing. Meat."], woman=["You know us women, we can never decide.", "I need new shoes. A woman always needs new shoes.", "Men! They're all the same, aren't they?", "It's a woman's job to worry.", "I'm a simple man, I like my supper hot.", "We women do love to gossip."])
 WRONG = ["The bridge was out again, just as the miller warned us.", "A closed door is only a wall that listens.", "Steel remembers what the heart lets go.", "I told you the blue one would break first.", "The spoon of the morning knows my elbow.", "Give me back the letter you took on Tuesday.", "Hope is a candle that burns at both ends.", "Your sister's horse is still standing in the river.", "He who counts the rain never drinks it.", "That is why the third one had no hat.", "My left arm is broken in two places.", "We can thank the snow for that, and the two bears.", "Every road is long to the one who carries silence.", "She was a tall one with a red cloak, wasn't she?", "It is because the cheese was facing north.", "The harbour master will want his key back tonight."]
-def book(v, rows):  # the lines of one batch under their moments
-    out, i, cur = [], 0, None
+def book(v, rows, old):  # the lines of one batch under their moments, the man's and the woman's together; what is settled there stands by with a star
+    out, i, cur, sx, last = [], 0, None, None, None
     for k, t in rows:
-        if k != cur:
-            g, m = k.split('/', 1); cur = k
-            own = m.split('/') if g == 'own' else None
-            h = (f"{own[2].split(' | ')[0]} (a {own[1]}). {L.text(k, v)}" if own else ('A new step of the company\'s good name' if g == 'prestige' else re.sub(r'\bTorv\b', '{n}', m.split(' | ')[0])) + '. ' + L.text(k, v))
-            if g in L.M and g != 'curio' and not any(x.startswith(f'== {g} ') for x in out): out.append(f'== {g} == ' + L.M[g][0].split(' The speaker talks of what')[0])
-            out.append(f'MOMENT: {h}')
+        b = L.base(k)
+        if b != cur:
+            g, m = b.split('/', 1); cur = b; sx = None; own = m.split('/') if g == 'own' else None
+            h = (f"{own[1].split(' | ')[0]}. {L.text(k, v)}" if own else ('A new step of the company\'s good name' if g == 'prestige' else re.sub(r'\bTorv\b', '{n}', m.split(' | ')[0])) + '. ' + L.text(k, v))
+            if g in L.M and g != 'curio' and g != last: out.append(f'== {g} == ' + L.M[g][0].split(' The speaker talks of what')[0])
+            last = g; out.append(f'MOMENT: {h}'); out += [f'* {L.sex(kk).upper()}: {tt}' for kk, tt in old.get(b, [])]
+        if L.sex(k) != sx: sx = L.sex(k); out.append(sx.upper())
         i += 1; out.append(f'{i}. {t}')
     return '\n'.join(out)
-def read(d, v, part, no, model, POOL):
+def read(d, v, part, no, model, POOL, old):
     g = random.Random(f'{v}{no}{part[0][1]}'); part = list(part); trap = {}
-    for kind in g.sample(['voice', 'moment', 'wrong', 'wrong'], 3):  # each takes the place beside a real line
-        at = g.randrange(len(part)); k = part[at][0]
+    for kind in g.sample(['voice', 'moment', 'wrong', 'gender'], 3 if len(part) > 25 else 1):  # each takes the place beside a real line
+        at = g.randrange(len(part)); k = part[at][0]; b = L.base(k)
         if kind == 'wrong': t = g.choice(WRONG)
-        elif kind == 'voice': c = [t for vv, t in POOL['k'].get(k, []) if vv != v and L.thrall(vv) != L.thrall(v)] or [t for vv, t in POOL['k'].get(k, []) if vv != v]; t = c and g.choice(c)
-        else: c = [t for kk, t in POOL['v'][v] if kk.split('/')[0] != k.split('/')[0] and ('{n}' in t) == ('{n}' in part[at][1])]; t = c and g.choice(c)
+        elif kind == 'gender': t = g.choice(CLICHE[L.sex(k)])
+        elif kind == 'voice': c = [t for vv, t in POOL['k'].get(b, []) if vv != v and L.thrall(vv) != L.thrall(v)] or [t for vv, t in POOL['k'].get(b, []) if vv != v]; t = c and g.choice(c)
+        else: c = [t for kk, t in POOL['v'][v] if kk.split('/')[0] != k.split('/')[0] and L.sex(kk) == L.sex(k) and ('{n}' in t) == ('{n}' in part[at][1])]; t = c and g.choice(c)
         if t: part.insert(at + 1, (k, t)); trap = {(i + 1 if i > at else i): x for i, x in trap.items()}; trap[at + 1] = kind
-    o, tok, sec = ask(READER, voice(v, False).split('\n\nTHIS SPEAKER')[0].replace('This is the bar for voice and length; the lines and their ideas are taken, so find others:', '') + '\n\n' + book(v, part), model, 'low', True); f = {}
+    o, tok, sec = ask(READER, voice(v, False).replace('This is the bar for voice and length; the lines and their ideas are taken, so find others:', '') + '\n\n' + book(v, part, old), model, 'low', True); f = {}
     for l in o.splitlines():
         try: j = json.loads(l.strip().rstrip(',')); f[int(j['n']) - 1] = j
         except Exception: pass
@@ -54,7 +63,7 @@ def read(d, v, part, no, model, POOL):
 def load(p): return [json.loads(l) for l in p.read_text().splitlines()] if p.exists() else []
 def tally(d):
     c = collections.Counter(r['fault'] or 'ok' for v in L.SPEAK for r in load(d / 'read' / f'{slug(v)}.jsonl')); t = collections.Counter((r['trap'], bool(r['fault'])) for r in load(d / 'read' / 'traps.jsonl')); n = sum(c.values()); s = load(d / 'read' / 'calls.log')
-    print(n, 'read', {k: f'{m} ({m * 100 / n:.1f}%)' for k, m in c.most_common()}); print('planted seen', {k: f"{t[k, True]} of {t[k, True] + t[k, False]}" for k in ('voice', 'moment', 'wrong')}, 'seconds a call', round(sum(x['sec'] for x in s) / max(1, len(s)), 1), 'tokens a line', round(sum(x['tok'] for x in s) / max(1, n), 1))
+    print(n, 'read', {k: f'{m} ({m * 100 / n:.1f}%)' for k, m in c.most_common()}); print('planted seen', {k: f"{t[k, True]} of {t[k, True] + t[k, False]}" for k in ('voice', 'moment', 'wrong', 'gender')}, 'seconds a call', round(sum(x['sec'] for x in s) / max(1, len(s)), 1), 'tokens a line', round(sum(x['tok'] for x in s) / max(1, n), 1))
 if __name__ == '__main__':
     d = RAW / A[2]; (d / 'read').mkdir(parents=True, exist_ok=True); V = opt('--voices'); V = V.split(';') if V else L.SPEAK; G = opt('--group'); G = G and G.split(',')
     if A[1] == 'tally': tally(d)
@@ -69,11 +78,17 @@ if __name__ == '__main__':
     if A[1] == 'read':
         R = {v: load(d / f'{slug(v)}.jsonl') for v in L.SPEAK}; POOL = dict(k=collections.defaultdict(list), v={v: [(r['k'], r['t']) for r in x] for v, x in R.items()}); jobs = []; t = time.time()
         for v, x in R.items():
-            for r in x: POOL['k'][r['k']].append((v, r['t']))
+            for r in x: POOL['k'][L.base(r['k'])].append((v, r['t']))
         for v in V:
-            done = {(r['k'], r['t']) for r in load(d / 'read' / f'{slug(v)}.jsonl')}; order = {k: i for i, k in enumerate(L.keys(v))}
-            rows = sorted(((r['k'], r['t']) for r in R[v] if (r['k'], r['t']) not in done and (not G or r['k'].split('/')[0] in G)), key=lambda x: order[x[0]])
-            jobs += [(v, rows[i:i + SIZE], i) for i in range(0, len(rows), SIZE)]
+            done = {(r['k'], r['t']) for r in load(d / 'read' / f'{slug(v)}.jsonl')}; order = {}; old = collections.defaultdict(list); new = collections.defaultdict(list)
+            for k in L.keys(v): order.setdefault(L.base(k), len(order))
+            for r in R[v]:
+                if not G or r['k'].split('/')[0] in G: (old if (r['k'], r['t']) in done else new)[L.base(r['k'])].append((r['k'], r['t']))
+            batch = []; no = 0
+            for b in sorted(new, key=order.get):  # a moment is never cut in two
+                if batch and len(batch) + len(new[b]) > SIZE: jobs.append((v, batch, no, old)); no += 1; batch = []
+                batch += sorted(new[b], key=lambda x: L.sex(x[0]))
+            if batch: jobs.append((v, batch, no, old))
         with ThreadPoolExecutor(int(opt('--lanes', 4))) as ex:
-            for f in [ex.submit(read, d, v, p, i, opt('--model', 'opus'), POOL) for v, p, i in jobs]: f.result()
+            for f in [ex.submit(read, d, v, p, i, opt('--model', 'opus'), POOL, o) for v, p, i, o in jobs]: f.result()
         print(f'{time.time() - t:.0f} s'); tally(d)
