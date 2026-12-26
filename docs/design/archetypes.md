@@ -437,7 +437,7 @@ One or two a week. By what the event does.
 
 ### nice guy/girl
 
-**Who:** Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when he needs help himself.
+**Who:** Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when they need help themselves.
 
 **Talks:** Warm and helpful, offers before anyone asks. Never makes a favour sound like one.
 
