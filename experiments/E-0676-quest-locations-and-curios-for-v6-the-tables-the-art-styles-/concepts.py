@@ -121,7 +121,7 @@ Dining hall | A tall timber dining hall with a huge fireplace, and snow falling 
 # v5's rules: one thing standing by itself, no wall, ceiling or ground needed; all 13 prizes and dangers covered; two rooms each. Its size is not written: Haiku scales the drawn curio against a merc (the designer)
 KEYS = ['gold', 'loot box', 'recruit', 'captive', 'material', 'goods', 'valuable item', 'heals the squad', 'next fight easier', 'danger: everyone is hurt', 'danger: next fight harder', 'danger: one injury', 'danger: the quest ends']
 # the sprites' poses (unit-art.md section 8), and what each may be used on
-POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing', 'person'), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
+POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing', 'person', 'animal'), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
 ONLY = {'Negotiation': ('person',), 'Leadership': ('person',), 'Intimidation': ('person', 'animal'), 'Animal Handling': ('animal',)}   # never a merc talking to a box
 # a Work picture with a second person drawn in it (Roguery, Doctor) is fine at a curio: "as long as player believes in their head" (the designer). Rogues pick locks
 CURIOS = {"The robbers' woods": '''
@@ -164,6 +164,16 @@ PILOT_CURIOS = '''
 Man in a cocoon | A worried man sitting on the ground, wrapped in white spider silk from his feet up to his chest. | person | Tailoring: snips the silk open with scissors (Work); Survival: cuts him loose with a hunting knife (Work) | recruit | Webbed entrance, Cocoon hall | He sits there free and smiling, with torn silk all around him.
 Webbed treasure chest | An old iron-bound treasure chest wrapped in thick white webs. | thing | Roguery: picks the lock (Work); Melee: chops off the webs and the lock (Attack) | gold, valuable item | Cocoon hall, Egg chamber | The lid is open, the webs hang in rags and the chest is empty.
 Wall of web | A thick white spider web stretched between two tall rocks, blocking the way. | thing | Magic: burns the web with a fire spell (Attack); Melee: hacks a way through (Attack); Survival: burns it away with a torch (Work) | danger: the quest ends | Webbed entrance, Egg chamber | The two rocks stand alone, with a few rags of web hanging from them.'''
+# Round 11, the second pilot: curios about talking (the designer: "this time that has curios about talking etc. probalby like village")
+PILOT2 = 'The festival village'
+PILOT2_ROOMS = '''
+Maypole green | A round village green with a tall maypole wrapped in flowers and long coloured ribbons, and thatched cottages behind it. | Short grass | outdoors | fight or curio
+Street of gifts | A village street where every doorstep is covered with gifts for the spirits, such as bowls of fruit, bread, candles and flowers. | Cobblestones | outdoors | fight or curio
+Feast barn | A big timber barn made ready for the feast, with long tables, hay bales and strings of lanterns under the roof. | Swept floorboards | indoors | fight or curio'''
+PILOT2_CURIOS = '''
+Village wrestler | A big bare-chested man with a crown of flowers and his arms folded, waiting for somebody worth fighting. | person | Negotiation: offers him good pay to come along (Talk); Leadership: tells him about the company's battles until he wants to join (Talk) | recruit | Maypole green, Feast barn | He stands there grinning, with a packed travel bag over his shoulder.
+Chanting shaman | A shaman in a cloak of moss and a headdress of antlers, shaking a rattle to call the spirits against the squad. | person | Intimidation: roars at her to stop (Angry); Negotiation: promises that the squad will leave the holy things alone (Talk) | danger: next fight harder | Street of gifts, Maypole green | She stands quietly, the rattle lowered and one hand on her heart.
+Spirit stag | A great stag made of moss, leaves and light, with its head down and its antlers pointed at the squad. | animal | Animal Handling: calms it with soft words (Talk); Nature: offers it a branch of fresh leaves (Work) | danger: one injury | Street of gifts, Feast barn | It stands calm with its head high, and white flowers have opened along its antlers.'''
 def rows(s): return [[c.strip() for c in l.split('|')] for l in s.strip().splitlines()]
 if __name__ == '__main__':
     import json, collections, re
@@ -184,4 +194,4 @@ if __name__ == '__main__':
         at = C(r.strip() for q in Q for r in q[5].split(',')); print('  rooms unknown', [r for r in at if r not in free], 'without a curio', [r for r in free if r not in at])
         W = [(q, w) for q in Q for w in ways(q)]; print('  skills', dict(C(w[0] for _, w in W))); print('  poses', dict(C(w[2] for _, w in W)))
         print('  WRONG:', [(q[0], w[0], w[2]) for q, w in W if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],))])
-    R = rows(PILOT_ROOMS); Q = rows(PILOT_CURIOS); names = {r[0] for r in R}; print('pilot', len(R), len(Q), {len(r) for r in R}, {len(q) for q in Q}, 'WRONG', [(q[0], w) for q in Q for w in ways(q) if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],))] + [q[0] for q in Q if not {x.strip() for x in q[5].split(',')} <= names or len(q[5].split(',')) < 2 or any(h.strip() not in KEYS for h in q[4].split(','))])
+    for R, Q in ((rows(PILOT_ROOMS), rows(PILOT_CURIOS)), (rows(PILOT2_ROOMS), rows(PILOT2_CURIOS))): names = {r[0] for r in R}; print('pilot', len(R), len(Q), {len(r) for r in R}, {len(q) for q in Q}, 'WRONG', [(q[0], w) for q in Q for w in ways(q) if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],))] + [q[0] for q in Q if not {x.strip() for x in q[5].split(',')} <= names or len(q[5].split(',')) < 2 or any(h.strip() not in KEYS for h in q[4].split(','))])
