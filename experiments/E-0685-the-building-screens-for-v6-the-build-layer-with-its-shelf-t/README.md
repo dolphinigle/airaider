@@ -27,10 +27,12 @@ Again: `mock/data.mts`, `mock/fort.mjs`, `mock/assets.py`, `mock/front.py`; `moc
 1. **The Build layer**, dark and see-through over the fort (point 2722): "+" on empty rooms, Dig / Add with the price where a place can still be opened, and a shelf along the bottom with one family of buildings on their signs, where the unit cards stand otherwise.
 2. **A building picked:** its fitting places turn green, others say why not; a panel with what it does, makes at each tier and costs.
 3. **An empty place picked:** the other way round, the shelf shows what can stand there.
-4. **The whole tree** on paper (points 778, 796, 797): six families spreading from the company's fort in the middle; built, can build, too dear, later.
+4. **The whole tree** on paper (points 778, 796, 797): seven families (point 2792) spreading from the company's fort in the middle; built, can build, too dear, later.
 5. **Going up:** three hammer blows, the room rises behind a plank, the sign drops in; five seconds.
 6. **"Your Smithy stands!":** what it makes and who could work there.
 7. **Not built yet:** the building's own page with its room as a pale drawing, "Build" as the first step.
 8. **Moving a room:** press to lift, green ones swap.
+
+**Round 2 (points 2792, 2793):** Quests is the Map Room, the Contracts Office and the Arsenal; Others, new, the Market, the Envoy's Office, the Inn, the Training Hall, the Relic Room and the Warehouse; no build costs Prestige.
 
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
