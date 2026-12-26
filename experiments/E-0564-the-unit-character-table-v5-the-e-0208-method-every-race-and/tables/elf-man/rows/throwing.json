@@ -147,5 +147,42 @@
   "kit": "a set of flat bronze throwing rings with dark poison-stained edges, and a small sealed poison flask",
   "variant": "poisoned throwing rings",
   "work": "Negotiation: brokers bulk trade deals for the company at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-5",
+  "name": "Elf praying dart thrower",
+  "archetypeFamily": "dandere",
+  "twist": "A shy, devout former pass guide who whispers a prayer over every dart, then throws it without a miss.",
+  "personality": "timid, devout, soft-spoken, stubborn in his faith",
+  "expression": "shyly resolute, lips closed",
+  "face": "fair warm-toned skin, pointed ears, a handsome oval adult face with a fine nose, light brown hair with loose bangs, tied in a low tail at the nape, kind green eyes, a thin pale scar down the left cheek",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, strong shoulders, firm chest, narrow waist, all covered by his clothes, fair warm-toned skin",
+  "mark": "face scar: thin pale scar down the left cheek",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collared guide's shirt with a woven sash",
+  "clothes": "fitted steel-navy shirt buttoned to a high standing collar, long sleeves, his chest showing firm through the cloth, a broad straw-yellow woven sash tied at the waist with long fringed ends, a dark brown leather belt, loose warm-grey trousers narrow at the ankle, tall brown leather boots with buckled straps, a string of brown prayer beads with a tassel round one wrist",
+  "palette": [
+   [
+    "steel navy",
+    "#2c3f63"
+   ],
+   [
+    "straw",
+    "#e2c25f"
+   ],
+   [
+    "warm grey",
+    "#8d8880"
+   ]
+  ],
+  "kit": "barbed throwing darts, one in the hand and a handful in a leather quiver at the hip",
+  "variant": "barbed darts",
+  "work": "Tailoring: embroiders and mends clothes in the tailor's shop"
  }
 ]
