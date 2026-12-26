@@ -49,4 +49,6 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Round 11 (point 2816):** the ink lines "look weird": out. Three colour looks in the mock (`S.look` a, b, c): built on a gold ground; unbuilt as a blue blueprint; green against cream name plates. The designer picks, then the page is painted.
 
+**Round 12 (point 2818):** the three looks "terrible": out. **Built = the sign in colour (a little richer) with its tier; can be built = sepia, pale like an old photo; locked = greyscale with a padlock.** Mock only; the painting waits for the designer's word.
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
