@@ -16,7 +16,9 @@ The designer, verbatim: "your next task is to design locations and curios. pls c
 
 **WHERE IT STANDS (point 2665): START HERE.** The core guide is accepted: [docs/design/tables.md](../../docs/design/tables.md) (page https://claude.ai/artifact/JjHxqKhZD5JQzFfUzC9Epa, source `guide/index.html`). Rounds 1 and 2 below (`places.py`, `table.py`; page https://claude.ai/artifact/HKJerZxoKLMWabwHxcFNET) are refused as overspecified and without a concept: read them only for ideas and the drawn samples.
 
-**Round 5 (point 2672), with the designer on the same page:** rooms and curios are designed together, one writer a location, after the 360 location concepts; each room's row shows its curios. Never plan the rooms as a pass of their own.
+**Round 6 (point 2677), with the designer on the same page:** the rooms' table is fine; every curio skill now says what the merc does and the pose (`concepts.py` `POSES`, `ONLY`, `SECOND` refuse a merc talking to a thing, or Work for the four skills whose Work picture holds a second person). A fresh reader checked every way for sense: nine faults mended. **When the curios are drawn:** Haiku sees each beside a merc sprite and gives its height in mercs, by the person in it if there is one; code scales it. Waiting: do the curios make sense; the locations; the first test room's size.
+
+**Round 5 (point 2672):** rooms and curios are designed together, one writer a location, after the 360 location concepts; each room's row shows its curios. Never plan the rooms as a pass of their own.
 
 **Round 4 (point 2668):** the rooms table without mood and things, on v5's frame; both sample locations complete with 12 rooms and 12 or 13 curios (`concepts.py` checks the 13 keys, the rooms and the columns). **Read v5's brief before writing rooms or curios:** `git show HEAD:experiments/E-0398-quest-locations-the-system-and-a-demo-of-how-the-images-are-/curios/BRIEF.md` (the folder is not in the sparse checkout), and points 200 to 242 of D-1103. Waiting: are the columns right, are the locations the right kind.
 

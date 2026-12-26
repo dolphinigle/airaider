@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""E-0676 rounds 3 and 4: the tables by docs/design/tables.md, with example rows. All rows Claude's draft. `python3 concepts.py` checks them."""
+"""E-0676 rounds 3 to 6: the tables by docs/design/tables.md, with example rows. All rows Claude's draft. `python3 concepts.py` checks them."""
 LANDS = ['Wilderness', 'Mountains', 'Caves', 'Waterside', 'Wastes', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Otherworld']
 NEW = ['Catfolk Bazaar', 'Celestials', 'Devils', 'Dragon Throne', 'Eastern Empire', 'Elven Woods', 'Golems', 'Northern Jarldom', 'Orc Horde', 'Southern Isles', 'Western Kingdom', 'Wolfkin Tribes', 'Zombies']
 # enemy | land | name | concept. The 13 newer enemies get new places; the other 23 keep the name (was: = a new one)
@@ -117,35 +117,43 @@ Balcony | A covered wooden balcony looking out over white mountain peaks. | Snow
 Bathhouse | A small log bathhouse with a round pool frozen solid. | Stone tiles | indoors | fight or curio
 Graveyard | A walled mountain graveyard with open graves and snow on its crooked headstones. | Trodden snow | outdoors | fight or boss
 Dining hall | A tall timber dining hall with a huge fireplace, and snow falling through a hole in its roof. | Floorboards | indoors | fight or boss'''}
-# name | concept | skills | what it can hold | the rooms it can stand in. v5's rules: one thing standing by itself, no wall, ceiling or ground needed; all 13 prizes and dangers covered; two rooms each
+# name | concept | thing, person or animal | ways, each "Skill: what the merc does (Pose)" | what it can hold | the rooms it can stand in.
+# v5's rules: one thing standing by itself, no wall, ceiling or ground needed; all 13 prizes and dangers covered; two rooms each. Its size is not written: Haiku scales the drawn curio against a merc (the designer)
 KEYS = ['gold', 'loot box', 'recruit', 'captive', 'material', 'goods', 'valuable item', 'heals the squad', 'next fight easier', 'danger: everyone is hurt', 'danger: next fight harder', 'danger: one injury', 'danger: the quest ends']
+# the sprites' poses (unit-art.md section 8), and what each may be used on
+POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing',), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
+ONLY = {'Negotiation': ('person',), 'Leadership': ('person',), 'Intimidation': ('person', 'animal'), 'Animal Handling': ('animal',)}   # never a merc talking to a box
+SECOND = ('Roguery', 'Negotiation', 'Intimidation', 'Doctor')   # their Work picture has a second person drawn in it, so Work never plays at a curio
 CURIOS = {"The robbers' woods": '''
-Toll chest | An iron-bound chest with a coin slot in its lid, chained to a post. | Roguery, Smithing, Melee | gold | Toll bridge, Cart road
-Box in a stump | A locked box hidden in a hollow tree stump, half covered with leaves. | Survival, Nature | loot box, valuable item | Lookout oak, Hidden spring
-Plunder cart | A covered cart full of stolen barrels, with one wheel off. | Crafting, Athletics | goods | Cart road, Robbers' camp
-Poacher's trophy | A stag's skull with enormous antlers, fixed to a wooden post. | Crafting, Survival | material | Practice glade, Tree huts
-Prisoner in a cage | A cage of thick logs with an angry red-haired woman inside, holding the bars. | Crafting, Roguery | recruit | Robbers' camp, Loot cave
-Snoring lookout | A big bare-chested robber asleep against a crate, a horn in his lap. | Roguery, Intimidation | captive | Lookout oak, Tree huts
-Pot of deer stew | A big black pot of stew bubbling over a small fire. | Cooking, Survival | heals the squad | Robbers' camp, Charcoal clearing
-Grindstone | A big round grindstone on a wooden frame, with a bucket of water beside it. | Smithing, Melee | next fight easier | Practice glade, Robbers' camp
-Loose log pile | A high pile of tree trunks held back by one small wedge. | Athletics, Crafting | danger: everyone is hurt | Charcoal clearing, Cart road
-Mushroom log | A rotten log covered in fat purple mushrooms, puffing out spores. | Nature, Alchemy | danger: next fight harder | Hidden spring, Thorn tunnel
-Sleeping guard dog | A huge brown dog asleep on its chain. | Animal Handling | danger: one injury | Loot cave, Practice glade
-Barricade | A wall of felled trunks and thorn branches across the way. | Melee, Crafting | danger: the quest ends | Thorn tunnel, Toll bridge''',
+Toll keeper | A cocky robber woman sitting on a chest of coins, holding out her open hand. | person | Intimidation: scares her off the chest (Angry); Roguery: pretends to be sent by the chief to collect the coins (Talk) | gold | Toll bridge, Cart road
+Box in a stump | A locked box wedged deep in a split tree stump. | thing | Melee: splits the stump (Attack); Athletics: hauls the box out (Work) | loot box, valuable item | Lookout oak, Hidden spring
+Plunder cart | A covered cart full of stolen barrels, with one wheel off. | thing | Crafting: puts the wheel back on (Work) | goods | Cart road, Robbers' camp
+Giant antlers | A stag's skull with enormous antlers, fixed to a wooden post. | thing | Crafting: saws the antlers off (Work); Melee: chops them off (Attack) | material | Practice glade, Tree huts
+Prisoner in a cage | A locked cage of thick logs with an angry red-haired woman inside, holding the bars. | thing | Smithing: hammers the lock off (Work); Athletics: heaves the door off its hinges (Work) | recruit | Robbers' camp, Loot cave
+Snoring lookout | A big bare-chested robber asleep against a crate, a horn in his lap. | person | Roguery: creeps up and takes his horn and weapon, so he gives up (Walk); Intimidation: wakes him with a roar, and he gives up (Angry) | captive | Lookout oak, Tree huts
+Half-cooked stew | A big black pot of deer stew over a small fire, with raw onions and carrots beside it. | thing | Cooking: finishes the stew for everyone (Work, then all Rest) | heals the squad | Robbers' camp, Charcoal clearing
+Grindstone | A big round grindstone on a wooden frame, with a bucket of water beside it. | thing | Smithing: sharpens everyone's weapons (Work) | next fight easier | Practice glade, Robbers' camp
+Loose log pile | A high pile of tree trunks held back by one small wedge. | thing | Crafting: hammers in more wedges (Work); Athletics: holds the pile while the others pass (Work) | danger: everyone is hurt | Charcoal clearing, Cart road
+Mushroom log | A rotten log covered in fat purple mushrooms, puffing out spores. | thing | Nature: cuts the mushrooms off safely (Work) | danger: next fight harder | Hidden spring, Thorn tunnel
+Growling guard dog | A huge brown dog on a chain, growling with bared teeth. | animal | Animal Handling: calms it with soft words (Talk); Intimidation: stares it down until it backs off (Angry) | danger: one injury | Loot cave, Practice glade
+Barricade | A wall of felled trunks and thorn branches across the way. | thing | Melee: chops a way through (Attack); Athletics: drags the trunks aside (Work) | danger: the quest ends | Thorn tunnel, Toll bridge''',
 'The snowed-in inn': '''
-Innkeeper's strongbox | A heavy iron strongbox with three padlocks. | Roguery, Smithing | gold | Taproom, Wine cellar
-Buried coach | A fine travelling coach sunk in the snow up to its windows, with trunks tied on its roof. | Athletics, Crafting | loot box, goods | Mountain road, Front yard
-Lonely donkey | A shaggy donkey still carrying full saddlebags. | Animal Handling, Nature | goods | Stables, Front yard
-Stuffed snow bear | A huge stuffed white bear standing on its hind legs, with long claws. | Tailoring, Crafting | material | Taproom, Guest corridor
-Doctor's bag | A leather doctor's bag standing open on a stool, full of little bottles. | Doctor, Alchemy | valuable item | Attic, Guest corridor
-Woman in a wardrobe | A big wardrobe with a frightened woman peeking out between its doors. | Negotiation, Leadership | recruit | Attic, Guest corridor
-Corpse-caller | A pale man in black robes kneeling over a covered body, a small bell in his hand. | Intimidation, Roguery | captive | Bathhouse, Wine cellar
-Cold stove | A big iron stove with firewood stacked beside it and no fire. | Survival, Cooking | heals the squad | Kitchen, Taproom
-Barrel of torches | A barrel full of unlit torches, with a pot of pitch beside it. | Survival, Alchemy | next fight easier | Stables, Kitchen
-Tower of furniture | A tall, leaning tower of beds, tables and chairs. | Athletics, Crafting | danger: everyone is hurt | Taproom, Attic
-Rotten feast | A serving table of food covered in green mould and flies. | Cooking, Doctor | danger: next fight harder | Kitchen, Wine cellar
-Body under a sheet | A body on a bed under a white sheet, with one grey foot sticking out. | Spirit, Melee | danger: one injury | Attic, Bathhouse
-Wall of snow | A high wall of hard snow and broken beams across the way. | Mining, Athletics | danger: the quest ends | Mountain road, Balcony'''}
+Innkeeper's strongbox | An old oak strongbox with iron bands and three big padlocks. | thing | Smithing: hammers the padlocks off (Work); Melee: smashes the lid in (Attack) | gold | Taproom, Wine cellar
+Buried coach | A fine travelling coach sunk in the snow up to its windows, with trunks tied on its roof. | thing | Athletics: hauls the trunks down (Work); Mining: digs the coach door free (Work) | loot box, goods | Mountain road, Front yard
+Frightened donkey | A shaggy donkey with full saddlebags, its ears flat and its eyes wide. | animal | Animal Handling: calms it with soft words (Talk) | goods | Stables, Front yard
+Stuffed snow bear | A huge stuffed white bear standing on its hind legs, with long claws. | thing | Tailoring: cuts off the thick fur (Work); Melee: chops off the claws (Attack) | material | Taproom, Guest corridor
+Doctor's bag | A leather doctor's bag standing open on a stool, with little bottles and a worn notebook inside. | thing | Alchemy: tests which bottle is still good (Work); Lore: reads the notebook to find the right bottle (Work) | valuable item | Attic, Guest corridor
+Woman in a wardrobe | A big wardrobe with a frightened woman peeking out between its doors. | person | Negotiation: promises to bring her home safely (Talk); Leadership: gives her the courage to come out and fight (Talk) | recruit | Attic, Guest corridor
+Corpse-caller | A pale man in black robes kneeling over a covered body, a small bell in his hand. | person | Intimidation: orders him to drop the bell (Angry); Spirit: breaks his spell with holy light (Attack) | captive | Bathhouse, Wine cellar
+Cold stove | A big iron stove with no fire, and dry firewood stacked beside it. | thing | Survival: lights the stove for everyone (Work, then all Rest) | heals the squad | Kitchen, Taproom
+Barrel of torches | A barrel full of unlit torches, with an open pot of pitch beside it. | thing | Alchemy: mixes pitch that burns the dead (Work) | next fight easier | Stables, Kitchen
+Tower of furniture | A tall, leaning tower of beds, tables and chairs. | thing | Crafting: nails it together so that it holds (Work); Magic: blasts it down from far away (Attack) | danger: everyone is hurt | Taproom, Attic
+Rotten feast | A serving table of food covered in green mould and black slime. | thing | Magic: burns it from far away (Attack); Cooking: scrubs the rot away with vinegar (Work) | danger: next fight harder | Kitchen, Wine cellar
+Body under a sheet | A body on a bed under a white sheet, with one grey foot sticking out. | person | Spirit: puts it to rest (Attack); Ranged: shoots it before it can get up (Attack) | danger: one injury | Attic, Guest corridor
+Wall of snow | A high wall of hard snow and broken beams across the way. | thing | Mining: digs a tunnel (Work); Magic: melts a way through (Attack) | danger: the quest ends | Mountain road, Balcony'''}
+def ways(c):
+    import re
+    return [re.fullmatch(r'([A-Z][A-Za-z ]+): (.+) \(([^()]+)\)', w.strip()).groups() for w in c[3].split(';')]
 def rows(s): return [[c.strip() for c in l.split('|')] for l in s.strip().splitlines()]
 if __name__ == '__main__':
     import json, collections, re
@@ -161,6 +169,8 @@ if __name__ == '__main__':
     print('names twice', [k for k, n in C(p[2] for p in P).items() if n > 1]); w = [len(p[3].split()) for p in P]; print('words', min(w), sum(w) / len(w), max(w))
     print('giant/huge/big', sum(bool(re.search('giant|huge|great|big', p[3], re.I)) for p in P))
     for k in ROOMS:
-        R = rows(ROOMS[k]); Q = rows(CURIOS[k]); free = [r[0] for r in R if 'curio' in r[4]]; held = C(h.strip() for q in Q for h in q[3].split(','))
-        print(k, len(R), 'rooms', len(Q), 'curios', 'columns', {len(r) for r in R} | {len(q) for q in Q}); print('  not held', [x for x in KEYS if x not in held], 'unknown', [x for x in held if x not in KEYS])
-        at = C(r.strip() for q in Q for r in q[4].split(',')); print('  rooms unknown', [r for r in at if r not in free], 'without a curio', [r for r in free if r not in at], 'skills', len({x.strip() for q in Q for x in q[2].split(',')}))
+        R = rows(ROOMS[k]); Q = rows(CURIOS[k]); free = [r[0] for r in R if 'curio' in r[4]]; held = C(h.strip() for q in Q for h in q[4].split(','))
+        print(k, len(R), 'rooms', len(Q), 'curios', 'columns', {len(r) for r in R}, {len(q) for q in Q}); print('  not held', [x for x in KEYS if x not in held], 'unknown', [x for x in held if x not in KEYS])
+        at = C(r.strip() for q in Q for r in q[5].split(',')); print('  rooms unknown', [r for r in at if r not in free], 'without a curio', [r for r in free if r not in at])
+        W = [(q, w) for q in Q for w in ways(q)]; print('  skills', dict(C(w[0] for _, w in W))); print('  poses', dict(C(w[2] for _, w in W)))
+        print('  WRONG:', [(q[0], w[0], w[2]) for q, w in W if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],)) or (w[0] in SECOND and w[2].startswith('Work'))])
