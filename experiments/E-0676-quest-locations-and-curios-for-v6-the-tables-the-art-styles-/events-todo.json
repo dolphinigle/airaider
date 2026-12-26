@@ -747,7 +747,7 @@
 "place": "renamed",
 "was": "The dreaming god",
 "name": "The dream temple",
-"concept": "A temple floating in pink clouds, with stairs that lead nowhere and huge closed eyes in its walls.",
+"concept": "A temple floating in pink clouds, with stairs that lead nowhere, giant candles and huge closed eyes in its walls.",
 "stories": {
 "1": "name",
 "2": "name",
@@ -1127,7 +1127,7 @@
 "place": "kept",
 "was": "The sky isles",
 "name": "The sky isles",
-"concept": "Green islands floating in the sky, joined by chain bridges.",
+"concept": "Green islands floating in the sky, joined by chain bridges, with burned black peaks where dragons land.",
 "stories": {
 "1": "ok",
 "2": "ok",
@@ -1335,8 +1335,8 @@
 "land": "Wilderness",
 "place": "new",
 "was": "The logging camp",
-"name": "The scarecrow fields",
-"concept": "Endless fields of tall corn watched by hundreds of scarecrows, with one lonely farmhouse.",
+"name": "The garden of thralls",
+"concept": "A walled garden of clipped hedges and purple roses, where thralls in collars stand as still as statues.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -1354,8 +1354,8 @@
 "land": "Mountains",
 "place": "new",
 "was": "The pilgrim road",
-"name": "The healing baths",
-"concept": "A spotless white bathhouse on a green mountainside, where rows of smiling patients lie in steaming tubs.",
+"name": "The marble baths",
+"concept": "A grand marble bathhouse on a snowy mountainside, with steaming purple pools and blank-eyed servants waiting beside them.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -1373,8 +1373,8 @@
 "land": "Caves",
 "place": "new",
 "was": "The thrall mines",
-"name": "The sleepers' cave",
-"concept": "Long quiet caves lined with beds, where hundreds of people sleep and never wake.",
+"name": "The velvet dungeon",
+"concept": "A rich dungeon under a great house, with velvet curtains, silver chains and purple lamps.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -1390,17 +1390,17 @@
 "id": "e3060",
 "enemy": "Ensorcelled thralls",
 "land": "Waterside",
-"place": "new",
+"place": "kept",
 "was": "The river barges",
-"name": "The lotus lake",
-"concept": "A warm lake of giant pink flowers, with white pavilions where dreamy people lie on cushions.",
+"name": "The river barges",
+"concept": "Long golden barges on a slow river, with silk-curtained cabins and rows of blank-eyed thralls at the oars.",
 "stories": {
-"1": "rewrite",
-"2": "rewrite",
-"3": "rewrite",
-"4": "rewrite"
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
 },
-"why": "another place now",
+"why": "",
 "picture": [
 "4"
 ]
@@ -1412,7 +1412,7 @@
 "place": "renamed",
 "was": "The quarry",
 "name": "The stone face",
-"concept": "A desert quarry where hundreds of thralls are carving one smiling face out of a cliff.",
+"concept": "A desert quarry where hundreds of thralls are carving the enormous face of their mistress out of a cliff.",
 "stories": {
 "1": "name",
 "2": "name",
@@ -1428,17 +1428,17 @@
 "id": "e5268",
 "enemy": "Ensorcelled thralls",
 "land": "Ruins",
-"place": "kept",
+"place": "new",
 "was": "The dig site",
-"name": "The dig site",
-"concept": "A dusty ruin where silent thralls dig, with deep trenches, tents and freshly brushed mosaic floors.",
+"name": "The silk ruins",
+"concept": "A fallen marble palace hung with purple silk, where thralls in collars hold lamps around a velvet couch.",
 "stories": {
-"1": "ok",
-"2": "ok",
-"3": "ok",
-"4": "ok"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "",
+"why": "another place now",
 "picture": [
 "3"
 ]
@@ -1450,7 +1450,7 @@
 "place": "kept",
 "was": "The smiling town",
 "name": "The smiling town",
-"concept": "A spotless little town of painted houses and flower boxes, every house exactly the same.",
+"concept": "A spotless little town of identical painted houses, where everybody wears a collar and the same empty smile.",
 "stories": {
 "1": "ok",
 "2": "ok",
@@ -1468,8 +1468,8 @@
 "land": "Stronghold",
 "place": "new",
 "was": "The puppet castle",
-"name": "The dollmaker's mansion",
-"concept": "A grand old mansion full of life-size dolls, painted faces and half-finished arms and legs.",
+"name": "The enchantress's mansion",
+"concept": "A grand mansion of purple carpets and tall mirrors, with captured queens, knights and dancers lined up along its halls.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -1488,7 +1488,7 @@
 "place": "renamed",
 "was": "The mesmerist's temple",
 "name": "The hypnotist's temple",
-"concept": "A round hilltop temple with violet spirals on every wall, floor and ceiling.",
+"concept": "A round hilltop temple with purple spirals on every wall, where thralls stare at a giant swinging pendulum.",
 "stories": {
 "1": "name",
 "2": "name",
@@ -1507,7 +1507,7 @@
 "place": "kept",
 "was": "The puppet stage",
 "name": "The puppet stage",
-"concept": "A giant theatre with painted streets and forests for scenery, and long strings hanging from above.",
+"concept": "A giant theatre with red velvet curtains and painted scenery, where blank-eyed thralls dance on long threads of light.",
 "stories": {
 "1": "ok",
 "2": "ok",
@@ -1811,7 +1811,7 @@
 "place": "kept",
 "was": "The plague city",
 "name": "The plague city",
-"concept": "A dead walled city with its gates chained shut and red crosses painted on the doors.",
+"concept": "A dead walled city with chained gates and red crosses on its doors, where pale lights move behind the windows.",
 "stories": {
 "1": "ok",
 "2": "ok",
@@ -2549,17 +2549,17 @@
 "id": "e2934",
 "enemy": "Mermen",
 "land": "Wastes",
-"place": "renamed",
+"place": "new",
 "was": "The dead oasis",
-"name": "The dried-up sea",
-"concept": "A cracked sea bed without a drop of water, with stranded ships and whale bones.",
+"name": "The whale bone coast",
+"concept": "Pale desert dunes running down to the sea, with huts built from whale ribs along the sand.",
 "stories": {
-"1": "name",
-"2": "name",
-"3": "name",
-"4": "name"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "all: \"the dead oasis\" -> \"the dried-up sea\"; 4 also: \"the tide grotto\" -> \"an old sea cave\"",
+"why": "another place now",
 "picture": [
 "4"
 ]
@@ -2834,17 +2834,17 @@
 "id": "e2471",
 "enemy": "Plants",
 "land": "Otherworld",
-"place": "renamed",
+"place": "new",
 "was": "The fey garden",
-"name": "The fairy garden",
-"concept": "A garden of flowers as tall as houses, with a rose maze and tiny drifting lights.",
+"name": "The giant meadow",
+"concept": "A meadow where every blade of grass is as tall as a tree, with dewdrops as big as barrels.",
 "stories": {
-"1": "name",
-"2": "name",
-"3": "name",
-"4": "name"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "all: \"the fey garden\" -> \"the fairy garden\"; 1 also: \"The fey\" -> \"The fairies\"",
+"why": "another place now",
 "picture": [
 "3"
 ]
@@ -2913,7 +2913,7 @@
 "place": "renamed",
 "was": "The wreck shore",
 "name": "The shipwreck beach",
-"concept": "A long grey beach with the broken hulls of many ships.",
+"concept": "A long grey beach with the broken hulls of many ships, and the bones of their crews half buried in the sand.",
 "stories": {
 "1": "name",
 "2": "name",
@@ -2929,17 +2929,17 @@
 "id": "e0932",
 "enemy": "Skeletons",
 "land": "Wastes",
-"place": "kept",
+"place": "new",
 "was": "The bone flats",
-"name": "The bone flats",
-"concept": "A flat white desert with the skeletons of giant beasts and half-buried armies standing out of the sand.",
+"name": "The pharaoh's tomb",
+"concept": "A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms.",
 "stories": {
-"1": "ok",
-"2": "ok",
-"3": "ok",
-"4": "ok"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "",
+"why": "another place now",
 "picture": [
 "4"
 ]
@@ -3217,7 +3217,7 @@
 "place": "kept",
 "was": "The demon bazaar",
 "name": "The demon bazaar",
-"concept": "A market of red tents under a burning sky, where demons bargain for people.",
+"concept": "A market of red tents under a burning sky, where slavers sell chained people to demons.",
 "stories": {
 "1": "ok",
 "2": "ok",
@@ -3730,7 +3730,7 @@
 "place": "kept",
 "was": "The festival village",
 "name": "The festival village",
-"concept": "A village in the middle of its yearly festival, with a maypole, bonfires and food stalls.",
+"concept": "A village in the middle of its yearly festival, with a maypole, bonfires and gifts for the spirits at every door.",
 "stories": {
 "1": "ok",
 "2": "ok",
@@ -3917,17 +3917,17 @@
 "id": "e3296",
 "enemy": "Tribesmen",
 "land": "Settlement",
-"place": "renamed",
+"place": "new",
 "was": "The frontier post",
-"name": "The trading post",
-"concept": "A log-walled trading post with one muddy street, fur shops and horse corrals.",
+"name": "The longhouse village",
+"concept": "A forest village of long bark houses, with painted door posts, drying hides and a wide dancing ground.",
 "stories": {
-"1": "name",
-"2": "name",
-"3": "name",
-"4": "name"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "all: \"the frontier post\" -> \"the trading post\"",
+"why": "another place now",
 "picture": [
 "3"
 ]
@@ -3991,26 +3991,26 @@
 },
 {
 "id": "e4591",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Wilderness",
-"place": "kept",
+"place": "new",
 "was": "The silent woods",
-"name": "The silent woods",
-"concept": "A dark pine wood, bare and still, with an abandoned camp in every clearing.",
+"name": "The fairy woods",
+"concept": "A mossy old wood with rings of red mushrooms, tiny lanterns and little doors in the tree trunks.",
 "stories": {
-"1": "ok",
-"2": "ok",
-"3": "ok",
-"4": "ok"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "",
+"why": "another place now",
 "picture": [
 "4"
 ]
 },
 {
 "id": "e4005",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Mountains",
 "place": "new",
 "was": "The empty pass",
@@ -4030,69 +4030,69 @@
 },
 {
 "id": "e1944",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Caves",
-"place": "renamed",
+"place": "new",
 "was": "The empty mine",
-"name": "The abandoned mine",
-"concept": "An abandoned mine with lamps still burning and tools dropped along the rails.",
+"name": "The troll caves",
+"concept": "Big smoky caves with giant cooking pots, stolen furniture and beds made of whole haystacks.",
 "stories": {
-"1": "name",
-"2": "name",
-"3": "name",
-"4": "name"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "all: \"the empty mine\" -> \"the abandoned mine\"",
+"why": "another place now",
 "picture": [
 "4"
 ]
 },
 {
 "id": "e4912",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Waterside",
-"place": "kept",
+"place": "new",
 "was": "The fog shore",
-"name": "The fog shore",
-"concept": "A long grey beach in thick fog, with an old jetty, dark huts and one empty rowing boat.",
+"name": "The swan lake",
+"concept": "A moonlit lake full of white swans, with silver boats and a marble dance floor on the water.",
 "stories": {
-"1": "ok",
-"2": "ok",
-"3": "ok",
-"4": "ok"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "",
+"why": "another place now",
 "picture": [
 "3"
 ]
 },
 {
 "id": "e4841",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Wastes",
-"place": "renamed",
+"place": "new",
 "was": "Footprints in the sand",
-"name": "The lost caravan",
-"concept": "A long line of wagons half covered by a sand dune, with nobody near them.",
+"name": "The fairy chimneys",
+"concept": "A dry valley of tall, thin rocks with pointed caps, and little doors and windows cut into them.",
 "stories": {
-"1": "name",
-"2": "name",
-"3": "name",
-"4": "ok"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "1: \"the footprints\", 2: title \"Footprints in the Sand\" and \"The footprints in the sand\", 3: \"the footprints\" are the old place name -> \"a trail of footprints from the lost caravan\" or similar, and a new title for 2",
+"why": "another place now",
 "picture": [
 "4"
 ]
 },
 {
 "id": "e4874",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Ruins",
 "place": "new",
 "was": "The silent ruins",
-"name": "The bricked-up city",
-"concept": "A dead stone city where every door and window has been walled up from the outside.",
+"name": "The upside-down castle",
+"concept": "A ruined castle turned upside down, standing on the points of its towers, with stairs across its ceilings.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -4106,7 +4106,7 @@
 },
 {
 "id": "e0642",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Settlement",
 "place": "kept",
 "was": "The empty village",
@@ -4125,31 +4125,31 @@
 },
 {
 "id": "e3868",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Stronghold",
-"place": "kept",
+"place": "new",
 "was": "The abandoned fort",
-"name": "The abandoned fort",
-"concept": "An old border fort with its gate wide open and long claw marks down its walls.",
+"name": "The glass palace",
+"concept": "A palace of thin coloured glass, as bright as butterfly wings, in the middle of a flower meadow.",
 "stories": {
-"1": "ok",
-"2": "ok",
-"3": "ok",
-"4": "ok"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "",
+"why": "another place now",
 "picture": [
 "3"
 ]
 },
 {
 "id": "e3723",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Sanctum",
 "place": "new",
 "was": "The empty chapel",
-"name": "The faceless temple",
-"concept": "A grey old temple full of statues with smooth, blank faces, and fresh flowers at their feet.",
+"name": "The wishing well",
+"concept": "A stone well as wide as a house, with stairs winding down inside it past ledges heaped with coins and gifts.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -4163,19 +4163,19 @@
 },
 {
 "id": "e1923",
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Otherworld",
-"place": "renamed",
+"place": "new",
 "was": "The blank",
-"name": "The unfinished village",
-"concept": "A village that is only half there: half a house, half a bridge, then white nothing.",
+"name": "The fairy garden",
+"concept": "A garden of flowers as tall as houses, with a thorny rose maze and butterflies as big as horses.",
 "stories": {
-"1": "name",
-"2": "name",
-"3": "name",
-"4": "name"
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
 },
-"why": "all: \"the half-drawn village\" -> \"the unfinished village\"; 3 also: \"on the empty plain\" -> \"in the white nothing\"",
+"why": "another place now",
 "picture": [
 "4"
 ]
@@ -4452,8 +4452,8 @@
 "land": "Wastes",
 "place": "new",
 "was": "The mirage weighbacks",
-"name": "The great sphinx",
-"concept": "A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest.",
+"name": "The genie's palace",
+"concept": "A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -4528,8 +4528,8 @@
 "land": "Sanctum",
 "place": "new",
 "was": "The oath of the last weight",
-"name": "The lucky cat temple",
-"concept": "A golden temple of many little halls, crowded with cat statues that each hold up one paw.",
+"name": "The great sphinx",
+"concept": "A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -4947,8 +4947,8 @@
 "land": "Wilderness",
 "place": "new",
 "was": "The cedar charcoal road",
-"name": "The dragon stables",
-"concept": "A dry red pine forest around huge stone stables, where dragons are bred for riding.",
+"name": "The charcoal woods",
+"concept": "A dry red pine forest full of smoking charcoal mounds, with small stone fire shrines along its paths.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -5899,7 +5899,7 @@
 "place": "new",
 "was": "The split tusk run",
 "name": "The great steppe",
-"concept": "A sea of tall grass with hundreds of round felt tents and herds of riding boars.",
+"concept": "A sea of tall grass with hundreds of round felt tents and herds of giant boars.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -6012,8 +6012,8 @@
 "land": "Settlement",
 "place": "new",
 "was": "The smoke drovers' end",
-"name": "The orc town",
-"concept": "A loud town of round iron-plated huts, tusk gates and roasting pits.",
+"name": "The rolling town",
+"concept": "A whole town of iron-plated huts on giant wheels, pulled across the plain by teams of war beasts.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -6164,8 +6164,8 @@
 "land": "Wastes",
 "place": "new",
 "was": "The stranded scrimshaw pans",
-"name": "The genie's palace",
-"concept": "A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps.",
+"name": "Treasure island",
+"concept": "A bare sandy island full of dug-up holes, with broken chests, old shovels and a few bent palm trees.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -6297,8 +6297,8 @@
 "land": "Mountains",
 "place": "new",
 "was": "The bent stag hostel",
-"name": "The burrow village",
-"concept": "A village of cosy homes with round doors, dug into steep green hills.",
+"name": "The mountain vineyards",
+"concept": "Steep green hillsides covered in rows of vines, with stone walls, wine presses and a small castle above.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -6582,8 +6582,8 @@
 "land": "Settlement",
 "place": "new",
 "was": "The blackwing rooftops",
-"name": "The sled dog village",
-"concept": "A snowy village of log cabins and kennels, with sleds and barking dogs in every yard.",
+"name": "The tribes' gathering",
+"concept": "A wide forest meadow where all the tribes camp together, with painted tents, wrestling rings and big fires.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",
@@ -6734,8 +6734,8 @@
 "land": "Wastes",
 "place": "new",
 "was": "The sunstamp necropolis",
-"name": "The pharaoh's tomb",
-"concept": "A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms.",
+"name": "The plague pits",
+"concept": "A bare grey plain of long open burial pits, with broken carts and heaps of white lime.",
 "stories": {
 "1": "rewrite",
 "2": "rewrite",

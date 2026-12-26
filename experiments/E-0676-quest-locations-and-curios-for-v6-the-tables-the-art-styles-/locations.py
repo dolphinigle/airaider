@@ -3,7 +3,7 @@
 import json, os, re, collections as c
 H = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(H + '/../../v5/src/engine/data/locations.json'))['locations']
 LANDS = ['Wilderness', 'Mountains', 'Caves', 'Waterside', 'Wastes', 'Ruins', 'Settlement', 'Stronghold', 'Sanctum', 'Otherworld']; MARK = {'K': 'kept', 'R': 'renamed', 'N': 'new'}
-old = {(l['enemy'], l['type'].split(' /')[0]): l['name'] for l in D}
+old = {('Fae' if l['enemy'] == 'Unknown' else l['enemy'], l['type'].split(' /')[0]): l['name'] for l in D}  # the Fae took Unknown's place (D-1103 point 2697)
 def load():
     out, e = [], None
     for l in open(H + '/locations.txt').read().split('\n'):

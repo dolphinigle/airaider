@@ -42,7 +42,7 @@ Ruins | R | The rebuilt temple | A fallen temple half built up again, covered in
 Settlement | K | The masked town | A quiet town where everybody wears a painted mask and bonfires burn in the squares.
 Stronghold | R | The cult leader's manor | A rich country manor with animal-shaped hedges, fine salons and a secret altar room.
 Sanctum | R | The red cathedral | An old cathedral hung with red banners, the faces of its saints cut away.
-Otherworld | R | The dream temple | A temple floating in pink clouds, with stairs that lead nowhere and huge closed eyes in its walls.
+Otherworld | R | The dream temple | A temple floating in pink clouds, with stairs that lead nowhere, giant candles and huge closed eyes in its walls.
 ## Demons
 Wilderness | K | The burning forest | A forest that never stops burning, with black trunks and glowing ash underfoot.
 Mountains | K | The volcano | A black volcano with rivers of lava and iron bridges across them.
@@ -64,7 +64,7 @@ Ruins | R | The melted city | A ruined city whose towers have melted in dragon f
 Settlement | N | The tribute town | A hill town with scorched roofs, and gold heaped in its square for the dragon.
 Stronghold | R | The dragon's castle | A great scorched castle with no roof, and a dragon's nest in its main hall.
 Sanctum | R | The golden dragon temple | A rich temple on the slope of a volcano, around a golden dragon statue as big as a house.
-Otherworld | K | The sky isles | Green islands floating in the sky, joined by chain bridges.
+Otherworld | K | The sky isles | Green islands floating in the sky, joined by chain bridges, with burned black peaks where dragons land.
 ## Eldritch
 Wilderness | R | The twisted forest | A purple forest of trees twisted into knots, with roots that curl up like tentacles.
 Mountains | R | The mountain of eyes | A crooked mountain with huge living eyes in its cliffs and an old observatory on top.
@@ -77,16 +77,16 @@ Stronghold | R | The old asylum | A grim walled asylum, with long corridors of l
 Sanctum | K | The forbidden library | A dark, endless library whose stairs and bookshelves bend in impossible directions.
 Otherworld | R | The star islands | Broken islands of rock floating in space, among bright stars and reaching tentacles.
 ## Ensorcelled thralls
-Wilderness | N | The scarecrow fields | Endless fields of tall corn watched by hundreds of scarecrows, with one lonely farmhouse.
-Mountains | N | The healing baths | A spotless white bathhouse on a green mountainside, where rows of smiling patients lie in steaming tubs.
-Caves | N | The sleepers' cave | Long quiet caves lined with beds, where hundreds of people sleep and never wake.
-Waterside | N | The lotus lake | A warm lake of giant pink flowers, with white pavilions where dreamy people lie on cushions.
-Wastes | R | The stone face | A desert quarry where hundreds of thralls are carving one smiling face out of a cliff.
-Ruins | K | The dig site | A dusty ruin where silent thralls dig, with deep trenches, tents and freshly brushed mosaic floors.
-Settlement | K | The smiling town | A spotless little town of painted houses and flower boxes, every house exactly the same.
-Stronghold | N | The dollmaker's mansion | A grand old mansion full of life-size dolls, painted faces and half-finished arms and legs.
-Sanctum | R | The hypnotist's temple | A round hilltop temple with violet spirals on every wall, floor and ceiling.
-Otherworld | K | The puppet stage | A giant theatre with painted streets and forests for scenery, and long strings hanging from above.
+Wilderness | N | The garden of thralls | A walled garden of clipped hedges and purple roses, where thralls in collars stand as still as statues.
+Mountains | N | The marble baths | A grand marble bathhouse on a snowy mountainside, with steaming purple pools and blank-eyed servants waiting beside them.
+Caves | N | The velvet dungeon | A rich dungeon under a great house, with velvet curtains, silver chains and purple lamps.
+Waterside | K | The river barges | Long golden barges on a slow river, with silk-curtained cabins and rows of blank-eyed thralls at the oars.
+Wastes | R | The stone face | A desert quarry where hundreds of thralls are carving the enormous face of their mistress out of a cliff.
+Ruins | N | The silk ruins | A fallen marble palace hung with purple silk, where thralls in collars hold lamps around a velvet couch.
+Settlement | K | The smiling town | A spotless little town of identical painted houses, where everybody wears a collar and the same empty smile.
+Stronghold | N | The enchantress's mansion | A grand mansion of purple carpets and tall mirrors, with captured queens, knights and dancers lined up along its halls.
+Sanctum | R | The hypnotist's temple | A round hilltop temple with purple spirals on every wall, where thralls stare at a giant swinging pendulum.
+Otherworld | K | The puppet stage | A giant theatre with red velvet curtains and painted scenery, where blank-eyed thralls dance on long threads of light.
 ## Gargoyles
 Wilderness | K | The statue garden | An overgrown garden maze with dry fountains and mossy statues at every corner.
 Mountains | K | The carved cliffs | A deep green gorge with rows of stone monsters cut into both walls.
@@ -104,7 +104,7 @@ Mountains | K | The lost camp | An explorers' camp frozen into the ice, with fur
 Caves | K | The flooded mine | An old mine half full of black water, with rotten ladders and small rowing boats.
 Waterside | K | The ghost ship | A huge old sailing ship with torn sails and seaweed on its decks, tied up in a foggy, dead harbour.
 Wastes | N | The ghost town | A dried-up desert town with creaking doors, an empty inn and sand in every house.
-Ruins | K | The plague city | A dead walled city with its gates chained shut and red crosses painted on the doors.
+Ruins | K | The plague city | A dead walled city with chained gates and red crosses on its doors, where pale lights move behind the windows.
 Settlement | R | The misty village | A village in thick mist where pale, see-through people still sweep their steps and ring the church bell.
 Stronghold | R | The haunted castle | A dusty castle lit by blue candles, where every table is still set for a feast.
 Sanctum | K | The empty abbey | A cold old abbey white with frost, its chapel full of candles that nobody lit.
@@ -147,7 +147,7 @@ Wilderness | K | The flooded mangroves | A warm swamp of mangrove trees, with hu
 Mountains | K | The frozen fjord | A narrow, half-frozen bay between steep snowy mountains, with boats stuck in the ice.
 Caves | K | The underground sea | A dark sea inside an endless cave, with black beaches, old wrecks and glowing fish.
 Waterside | N | The mermaid lagoon | A warm blue lagoon with a waterfall, smooth white rocks and beds of pearls.
-Wastes | R | The dried-up sea | A cracked sea bed without a drop of water, with stranded ships and whale bones.
+Wastes | N | The whale bone coast | Pale desert dunes running down to the sea, with huts built from whale ribs along the sand.
 Ruins | K | The sunken city | A marble city at the bottom of the sea, under one enormous bubble of air.
 Settlement | K | The harbour town | A busy port town with half its streets under water, where people walk on planks and row from door to door.
 Stronghold | K | The sea fort | A round stone fort on the rocks just off the shore, with the sea crashing through its gates.
@@ -163,13 +163,13 @@ Ruins | K | The overgrown city | A fallen stone city covered in flowering vines,
 Settlement | K | The wild orchard | A fruit-growing village where the trees have broken into the houses and fruit rots in the lanes.
 Stronghold | K | The thorn castle | A sleeping castle behind a wall of thorns as thick as a man's leg.
 Sanctum | R | The giant greenhouse | A glass hall as big as a palace, whose plants have broken the panes and grown over every path.
-Otherworld | R | The fairy garden | A garden of flowers as tall as houses, with a rose maze and tiny drifting lights.
+Otherworld | N | The giant meadow | A meadow where every blade of grass is as tall as a tree, with dewdrops as big as barrels.
 ## Skeletons
 Wilderness | R | The burial mounds | A dark old forest full of grassy burial mounds, their stone doors standing open.
 Mountains | K | The frozen battlefield | An old battlefield under snow and ice, with spears, banners and frozen soldiers sticking out.
 Caves | K | The catacombs | Narrow tunnels under a city, their walls stacked from floor to roof with skulls and bones.
-Waterside | R | The shipwreck beach | A long grey beach with the broken hulls of many ships.
-Wastes | K | The bone flats | A flat white desert with the skeletons of giant beasts and half-buried armies standing out of the sand.
+Waterside | R | The shipwreck beach | A long grey beach with the broken hulls of many ships, and the bones of their crews half buried in the sand.
+Wastes | N | The pharaoh's tomb | A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms.
 Ruins | K | The necropolis | A whole city of grey stone tombs, with paved streets and squares like a real town.
 Settlement | R | The old graveyard | A crowded village graveyard with crooked stones, an old church and every grave dug open.
 Stronghold | R | The ruined castle | A crumbling castle on a hill, with fallen towers and ivy over its broken walls.
@@ -185,7 +185,7 @@ Ruins | N | The gladiator school | A crumbling old school for gladiators, with a
 Settlement | N | The slave market | A town square with a wooden stage in the middle and barred pens on every side.
 Stronghold | K | The thrall prison | A grey prison castle, with floor upon floor of barred cells around one deep yard.
 Sanctum | R | The cage temple | A white hilltop temple turned into a prison, with iron cages hung between its pillars.
-Otherworld | K | The demon bazaar | A market of red tents under a burning sky, where demons bargain for people.
+Otherworld | K | The demon bazaar | A market of red tents under a burning sky, where slavers sell chained people to demons.
 ## Slimes
 Wilderness | R | The slime swamp | A bubbling green swamp with rotten trees and narrow plank paths.
 Mountains | K | The ice crevasse | A deep blue crack in a glacier, with snow bridges and slime frozen in its walls.
@@ -215,7 +215,7 @@ Caves | K | The holy grotto | A chain of mossy caves with clear springs, and lit
 Waterside | K | The holy lake | A still lake with hundreds of tiny candle boats, and a wooden shrine on an island.
 Wastes | R | The totem plain | A bare windy plain with stacks of stones and tall carved poles.
 Ruins | K | The old gods' shrine | An overgrown hillside shrine, with broken gates, stone foxes and a long mossy stair.
-Settlement | K | The festival village | A village in the middle of its yearly festival, with a maypole, bonfires and food stalls.
+Settlement | K | The festival village | A village in the middle of its yearly festival, with a maypole, bonfires and gifts for the spirits at every door.
 Stronghold | R | The haunted hillfort | The grassy rings of an ancient hillfort, where ghostly fires still burn at night.
 Sanctum | K | The bell temple | A wooden hill temple with bells of every size hanging from its roofs and trees.
 Otherworld | K | The spirit tree | A tree as tall as a mountain, with paths and shrines all along its branches.
@@ -226,21 +226,21 @@ Caves | K | The painted caves | Big dry caves with every wall covered in paintin
 Waterside | K | The stilt village | A village of reed huts on tall stilts in a lake, with canoes tied below.
 Wastes | N | The cliff city | A city of houses and temples cut into red canyon walls, joined by ladders.
 Ruins | R | The giants' castle | The ruined castle of giants, with tables as high as houses and hide huts on the floor below.
-Settlement | R | The trading post | A log-walled trading post with one muddy street, fur shops and horse corrals.
+Settlement | N | The longhouse village | A forest village of long bark houses, with painted door posts, drying hides and a wide dancing ground.
 Stronghold | K | The hillfort | A steep green hill ringed with log walls, with painted totem poles at each gate.
 Sanctum | K | The ancestor mound | A huge earth mound with carved posts on top and a stone doorway into rooms of drums, bones and painted masks.
 Otherworld | K | The ancestors' hunting grounds | Endless golden grassland under a night sky, where herds of glowing animals run.
-## Unknown
-Wilderness | K | The silent woods | A dark pine wood, bare and still, with an abandoned camp in every clearing.
+## Fae
+Wilderness | N | The fairy woods | A mossy old wood with rings of red mushrooms, tiny lanterns and little doors in the tree trunks.
 Mountains | N | The stone portals | A grassy mountain ledge with a ring of tall stone gates, each showing a different place inside it.
-Caves | R | The abandoned mine | An abandoned mine with lamps still burning and tools dropped along the rails.
-Waterside | K | The fog shore | A long grey beach in thick fog, with an old jetty, dark huts and one empty rowing boat.
-Wastes | R | The lost caravan | A long line of wagons half covered by a sand dune, with nobody near them.
-Ruins | N | The bricked-up city | A dead stone city where every door and window has been walled up from the outside.
+Caves | N | The troll caves | Big smoky caves with giant cooking pots, stolen furniture and beds made of whole haystacks.
+Waterside | N | The swan lake | A moonlit lake full of white swans, with silver boats and a marble dance floor on the water.
+Wastes | N | The fairy chimneys | A dry valley of tall, thin rocks with pointed caps, and little doors and windows cut into them.
+Ruins | N | The upside-down castle | A ruined castle turned upside down, standing on the points of its towers, with stairs across its ceilings.
 Settlement | K | The empty village | A village of thatched cottages with every door open, dinner still on the tables and nobody there.
-Stronghold | K | The abandoned fort | An old border fort with its gate wide open and long claw marks down its walls.
-Sanctum | N | The faceless temple | A grey old temple full of statues with smooth, blank faces, and fresh flowers at their feet.
-Otherworld | R | The unfinished village | A village that is only half there: half a house, half a bridge, then white nothing.
+Stronghold | N | The glass palace | A palace of thin coloured glass, as bright as butterfly wings, in the middle of a flower meadow.
+Sanctum | N | The wishing well | A stone well as wide as a house, with stairs winding down inside it past ledges heaped with coins and gifts.
+Otherworld | N | The fairy garden | A garden of flowers as tall as houses, with a thorny rose maze and butterflies as big as horses.
 ## Vampires
 Wilderness | K | The black woods | A forest of black pines around an old hunting lodge full of trophies.
 Mountains | K | The ice palace | A glittering palace of blue ice, with frozen banners, a high throne and coffins sealed in the walls.
@@ -257,11 +257,11 @@ Wilderness | N | The night market | A crowded market of silk tents between old t
 Mountains | N | The caravan pass | A high windy pass with a walled rest stop for traders, full of yaks, bales and tea fires.
 Caves | N | The hidden market | A secret market in an old underground water hall, between hundreds of stone pillars.
 Waterside | N | The spice harbour | A sunny stone quay where striped awnings shade heaps of bright spice.
-Wastes | N | The great sphinx | A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest.
+Wastes | N | The genie's palace | A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps.
 Ruins | N | The ruined baths | A ruined marble bathhouse, its empty pools now full of rugs, lamps and cushions.
 Settlement | N | The dyers' town | A steep town of stairs and balconies, with long coloured cloths drying across every street.
 Stronghold | N | The auction house | A rich round hall with rows of velvet seats around a small stage, and locked storerooms below it.
-Sanctum | N | The lucky cat temple | A golden temple of many little halls, crowded with cat statues that each hold up one paw.
+Sanctum | N | The great sphinx | A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest.
 Otherworld | N | The mirror bazaar | An endless hall of tall mirrors, with a market stall in front of each one and a different land behind the glass.
 ## Celestials
 Wilderness | N | The silver forest | A silent forest of white trees and silver leaves, with marble angels standing among them.
@@ -286,7 +286,7 @@ Stronghold | N | The black courthouse | A stern courthouse of black stone, with 
 Sanctum | N | The temple of contracts | A rich dark temple with signed contracts all over its walls and giant golden scales on its altar.
 Otherworld | N | The city of hell | A proud red city under a burning sky, with iron towers, wide stairs and fountains of fire.
 ## Dragon Throne
-Wilderness | N | The dragon stables | A dry red pine forest around huge stone stables, where dragons are bred for riding.
+Wilderness | N | The charcoal woods | A dry red pine forest full of smoking charcoal mounds, with small stone fire shrines along its paths.
 Mountains | N | The dragon stairs | A stone stair of a thousand steps up a snowy mountain, with a guardhouse at every turn.
 Caves | N | The gold vaults | Long polished halls cut into the rock, with arched bronze doors and rows of open gold chests.
 Waterside | N | The iron shipyard | A smoky shipyard where red warships with dragon heads stand half built.
@@ -341,13 +341,13 @@ Stronghold | N | The jarl's hall | A great timber hall on a hill, standing over 
 Sanctum | N | The thunder temple | A tall black wooden temple with dragon heads on its roofs and a great iron hammer inside.
 Otherworld | N | The hall of heroes | A golden feast hall without end, roofed with shields and full of long tables.
 ## Orc Horde
-Wilderness | N | The great steppe | A sea of tall grass with hundreds of round felt tents and herds of riding boars.
+Wilderness | N | The great steppe | A sea of tall grass with hundreds of round felt tents and herds of giant boars.
 Mountains | N | The weapon forges | Smoky open forges on the ledges of a black mountain, with heaps of axes and armour.
 Caves | N | The war beast caves | Big stinking caves closed with iron gates, where the orcs keep their war beasts.
 Waterside | N | The war rafts | A wide brown river crowded with log rafts as big as villages, carrying tents and catapults.
 Wastes | N | The boar racetrack | A dusty round track with log stands, and pens of giant boars behind it.
 Ruins | N | The old colosseum | A broken old stone arena where orcs hold fights again, with cages under the sand.
-Settlement | N | The orc town | A loud town of round iron-plated huts, tusk gates and roasting pits.
+Settlement | N | The rolling town | A whole town of iron-plated huts on giant wheels, pulled across the plain by teams of war beasts.
 Stronghold | N | The siege yard | A muddy walled yard full of half-built catapults, battering rams and siege towers.
 Sanctum | N | The drum temple | A round temple of hides and tusks, with drums taller than a man along its walls.
 Otherworld | N | The mountain of skulls | A mountain made of skulls under a red sky, with a stone throne on top.
@@ -356,7 +356,7 @@ Wilderness | N | Skull island | A jungle island under a mountain shaped like a s
 Mountains | N | The waterfall cliffs | Steep green cliffs full of waterfalls, with rope bridges in front and caves behind the water.
 Caves | N | The blue grotto | Sea caves full of glowing blue water, big enough to sail into.
 Waterside | N | The great warship | A huge sailing ship out at sea, with golden carvings, three cannon decks and a forest of ropes and masts.
-Wastes | N | The genie's palace | A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps.
+Wastes | N | Treasure island | A bare sandy island full of dug-up holes, with broken chests, old shovels and a few bent palm trees.
 Ruins | N | The jungle temple | A lost stone temple deep in the jungle, with doors like snake mouths, monkeys and thick roots.
 Settlement | N | The boat town | A town of boats and rafts tied together, joined by planks and shaded by colourful sails.
 Stronghold | N | The prince's palace | An open palace of white stone and blue tiles on a cliff above the sea, full of fountains.
@@ -364,7 +364,7 @@ Sanctum | N | The sea god's temple | A white temple on a rock in the surf, with 
 Otherworld | N | The turtle island | A green island on the back of a giant sea turtle, swimming through a sea of stars.
 ## Western Kingdom
 Wilderness | N | The king's forest | A sunny royal forest with wide riding paths, deer and a timbered hunting lodge.
-Mountains | N | The burrow village | A village of cosy homes with round doors, dug into steep green hills.
+Mountains | N | The mountain vineyards | Steep green hillsides covered in rows of vines, with stone walls, wine presses and a small castle above.
 Caves | N | The secret passages | Secret tunnels under a great palace, with brick arches, hidden doors and peepholes.
 Waterside | N | The lake castle | A small grey castle on an island in a clear lake, where a hand holds a sword up out of the water.
 Wastes | N | The windmill plain | A dry plain of yellow grass, with a long row of old windmills.
@@ -380,7 +380,7 @@ Caves | N | The winter dens | Warm round caves lined with furs, joined by low tu
 Waterside | N | The salmon river | A fast, cold river full of leaping salmon, with wooden fish traps and smokehouses.
 Wastes | N | The mammoth plains | A frozen yellow plain with herds of mammoths, and tents held up by their bones.
 Ruins | N | The wolf gate | A ruined hill town whose only gate is a huge stone wolf's head with open jaws.
-Settlement | N | The sled dog village | A snowy village of log cabins and kennels, with sleds and barking dogs in every yard.
+Settlement | N | The tribes' gathering | A wide forest meadow where all the tribes camp together, with painted tents, wrestling rings and big fires.
 Stronghold | N | The tusk fort | A round hillfort with walls of mammoth tusks and bones.
 Sanctum | N | The howling rock | A flat rock on a bare hilltop under the full moon, with bone charms on poles and a ring of dens below.
 Otherworld | N | The moonlit forest | An endless night forest under a moon so big that it touches the trees.
@@ -389,7 +389,7 @@ Wilderness | N | The old sawmill | A mossy sawmill beside a forest stream, with 
 Mountains | N | The snowed-in inn | A big wooden mountain inn, buried in snow up to its windows, with its front door broken in.
 Caves | N | The cold morgue | Whitewashed cellars under a city, where covered bodies lie on rows of stone tables.
 Waterside | N | The witch's swamp | A black swamp with hands reaching out of the mud, around a witch's hut on two giant chicken legs.
-Wastes | N | The pharaoh's tomb | A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms.
+Wastes | N | The plague pits | A bare grey plain of long open burial pits, with broken carts and heaps of white lime.
 Ruins | N | The old market hall | A huge covered market in a ruined city, its shops looted and its gates barred from inside.
 Settlement | N | The old hospital | An old stone hospital with boarded-up windows, its long halls still full of beds.
 Stronghold | N | The necromancer's tower | A black tower with green light in its windows, above a field of open graves.

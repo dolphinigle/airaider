@@ -317,7 +317,7 @@
 "mark": "renamed",
 "was": "The dreaming god",
 "name": "The dream temple",
-"concept": "A temple floating in pink clouds, with stairs that lead nowhere and huge closed eyes in its walls."
+"concept": "A temple floating in pink clouds, with stairs that lead nowhere, giant candles and huge closed eyes in its walls."
 },
 {
 "enemy": "Demons",
@@ -477,7 +477,7 @@
 "mark": "kept",
 "was": "The sky isles",
 "name": "The sky isles",
-"concept": "Green islands floating in the sky, joined by chain bridges."
+"concept": "Green islands floating in the sky, joined by chain bridges, with burned black peaks where dragons land."
 },
 {
 "enemy": "Eldritch",
@@ -564,32 +564,32 @@
 "land": "Wilderness",
 "mark": "new",
 "was": "The logging camp",
-"name": "The scarecrow fields",
-"concept": "Endless fields of tall corn watched by hundreds of scarecrows, with one lonely farmhouse."
+"name": "The garden of thralls",
+"concept": "A walled garden of clipped hedges and purple roses, where thralls in collars stand as still as statues."
 },
 {
 "enemy": "Ensorcelled thralls",
 "land": "Mountains",
 "mark": "new",
 "was": "The pilgrim road",
-"name": "The healing baths",
-"concept": "A spotless white bathhouse on a green mountainside, where rows of smiling patients lie in steaming tubs."
+"name": "The marble baths",
+"concept": "A grand marble bathhouse on a snowy mountainside, with steaming purple pools and blank-eyed servants waiting beside them."
 },
 {
 "enemy": "Ensorcelled thralls",
 "land": "Caves",
 "mark": "new",
 "was": "The thrall mines",
-"name": "The sleepers' cave",
-"concept": "Long quiet caves lined with beds, where hundreds of people sleep and never wake."
+"name": "The velvet dungeon",
+"concept": "A rich dungeon under a great house, with velvet curtains, silver chains and purple lamps."
 },
 {
 "enemy": "Ensorcelled thralls",
 "land": "Waterside",
-"mark": "new",
+"mark": "kept",
 "was": "The river barges",
-"name": "The lotus lake",
-"concept": "A warm lake of giant pink flowers, with white pavilions where dreamy people lie on cushions."
+"name": "The river barges",
+"concept": "Long golden barges on a slow river, with silk-curtained cabins and rows of blank-eyed thralls at the oars."
 },
 {
 "enemy": "Ensorcelled thralls",
@@ -597,15 +597,15 @@
 "mark": "renamed",
 "was": "The quarry",
 "name": "The stone face",
-"concept": "A desert quarry where hundreds of thralls are carving one smiling face out of a cliff."
+"concept": "A desert quarry where hundreds of thralls are carving the enormous face of their mistress out of a cliff."
 },
 {
 "enemy": "Ensorcelled thralls",
 "land": "Ruins",
-"mark": "kept",
+"mark": "new",
 "was": "The dig site",
-"name": "The dig site",
-"concept": "A dusty ruin where silent thralls dig, with deep trenches, tents and freshly brushed mosaic floors."
+"name": "The silk ruins",
+"concept": "A fallen marble palace hung with purple silk, where thralls in collars hold lamps around a velvet couch."
 },
 {
 "enemy": "Ensorcelled thralls",
@@ -613,15 +613,15 @@
 "mark": "kept",
 "was": "The smiling town",
 "name": "The smiling town",
-"concept": "A spotless little town of painted houses and flower boxes, every house exactly the same."
+"concept": "A spotless little town of identical painted houses, where everybody wears a collar and the same empty smile."
 },
 {
 "enemy": "Ensorcelled thralls",
 "land": "Stronghold",
 "mark": "new",
 "was": "The puppet castle",
-"name": "The dollmaker's mansion",
-"concept": "A grand old mansion full of life-size dolls, painted faces and half-finished arms and legs."
+"name": "The enchantress's mansion",
+"concept": "A grand mansion of purple carpets and tall mirrors, with captured queens, knights and dancers lined up along its halls."
 },
 {
 "enemy": "Ensorcelled thralls",
@@ -629,7 +629,7 @@
 "mark": "renamed",
 "was": "The mesmerist's temple",
 "name": "The hypnotist's temple",
-"concept": "A round hilltop temple with violet spirals on every wall, floor and ceiling."
+"concept": "A round hilltop temple with purple spirals on every wall, where thralls stare at a giant swinging pendulum."
 },
 {
 "enemy": "Ensorcelled thralls",
@@ -637,7 +637,7 @@
 "mark": "kept",
 "was": "The puppet stage",
 "name": "The puppet stage",
-"concept": "A giant theatre with painted streets and forests for scenery, and long strings hanging from above."
+"concept": "A giant theatre with red velvet curtains and painted scenery, where blank-eyed thralls dance on long threads of light."
 },
 {
 "enemy": "Gargoyles",
@@ -765,7 +765,7 @@
 "mark": "kept",
 "was": "The plague city",
 "name": "The plague city",
-"concept": "A dead walled city with its gates chained shut and red crosses painted on the doors."
+"concept": "A dead walled city with chained gates and red crosses on its doors, where pale lights move behind the windows."
 },
 {
 "enemy": "Ghosts",
@@ -1074,10 +1074,10 @@
 {
 "enemy": "Mermen",
 "land": "Wastes",
-"mark": "renamed",
+"mark": "new",
 "was": "The dead oasis",
-"name": "The dried-up sea",
-"concept": "A cracked sea bed without a drop of water, with stranded ships and whale bones."
+"name": "The whale bone coast",
+"concept": "Pale desert dunes running down to the sea, with huts built from whale ribs along the sand."
 },
 {
 "enemy": "Mermen",
@@ -1194,10 +1194,10 @@
 {
 "enemy": "Plants",
 "land": "Otherworld",
-"mark": "renamed",
+"mark": "new",
 "was": "The fey garden",
-"name": "The fairy garden",
-"concept": "A garden of flowers as tall as houses, with a rose maze and tiny drifting lights."
+"name": "The giant meadow",
+"concept": "A meadow where every blade of grass is as tall as a tree, with dewdrops as big as barrels."
 },
 {
 "enemy": "Skeletons",
@@ -1229,15 +1229,15 @@
 "mark": "renamed",
 "was": "The wreck shore",
 "name": "The shipwreck beach",
-"concept": "A long grey beach with the broken hulls of many ships."
+"concept": "A long grey beach with the broken hulls of many ships, and the bones of their crews half buried in the sand."
 },
 {
 "enemy": "Skeletons",
 "land": "Wastes",
-"mark": "kept",
+"mark": "new",
 "was": "The bone flats",
-"name": "The bone flats",
-"concept": "A flat white desert with the skeletons of giant beasts and half-buried armies standing out of the sand."
+"name": "The pharaoh's tomb",
+"concept": "A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms."
 },
 {
 "enemy": "Skeletons",
@@ -1357,7 +1357,7 @@
 "mark": "kept",
 "was": "The demon bazaar",
 "name": "The demon bazaar",
-"concept": "A market of red tents under a burning sky, where demons bargain for people."
+"concept": "A market of red tents under a burning sky, where slavers sell chained people to demons."
 },
 {
 "enemy": "Slimes",
@@ -1573,7 +1573,7 @@
 "mark": "kept",
 "was": "The festival village",
 "name": "The festival village",
-"concept": "A village in the middle of its yearly festival, with a maypole, bonfires and food stalls."
+"concept": "A village in the middle of its yearly festival, with a maypole, bonfires and gifts for the spirits at every door."
 },
 {
 "enemy": "Spirits",
@@ -1650,10 +1650,10 @@
 {
 "enemy": "Tribesmen",
 "land": "Settlement",
-"mark": "renamed",
+"mark": "new",
 "was": "The frontier post",
-"name": "The trading post",
-"concept": "A log-walled trading post with one muddy street, fur shops and horse corrals."
+"name": "The longhouse village",
+"concept": "A forest village of long bark houses, with painted door posts, drying hides and a wide dancing ground."
 },
 {
 "enemy": "Tribesmen",
@@ -1680,15 +1680,15 @@
 "concept": "Endless golden grassland under a night sky, where herds of glowing animals run."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Wilderness",
-"mark": "kept",
+"mark": "new",
 "was": "The silent woods",
-"name": "The silent woods",
-"concept": "A dark pine wood, bare and still, with an abandoned camp in every clearing."
+"name": "The fairy woods",
+"concept": "A mossy old wood with rings of red mushrooms, tiny lanterns and little doors in the tree trunks."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Mountains",
 "mark": "new",
 "was": "The empty pass",
@@ -1696,39 +1696,39 @@
 "concept": "A grassy mountain ledge with a ring of tall stone gates, each showing a different place inside it."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Caves",
-"mark": "renamed",
+"mark": "new",
 "was": "The empty mine",
-"name": "The abandoned mine",
-"concept": "An abandoned mine with lamps still burning and tools dropped along the rails."
+"name": "The troll caves",
+"concept": "Big smoky caves with giant cooking pots, stolen furniture and beds made of whole haystacks."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Waterside",
-"mark": "kept",
+"mark": "new",
 "was": "The fog shore",
-"name": "The fog shore",
-"concept": "A long grey beach in thick fog, with an old jetty, dark huts and one empty rowing boat."
+"name": "The swan lake",
+"concept": "A moonlit lake full of white swans, with silver boats and a marble dance floor on the water."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Wastes",
-"mark": "renamed",
+"mark": "new",
 "was": "Footprints in the sand",
-"name": "The lost caravan",
-"concept": "A long line of wagons half covered by a sand dune, with nobody near them."
+"name": "The fairy chimneys",
+"concept": "A dry valley of tall, thin rocks with pointed caps, and little doors and windows cut into them."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Ruins",
 "mark": "new",
 "was": "The silent ruins",
-"name": "The bricked-up city",
-"concept": "A dead stone city where every door and window has been walled up from the outside."
+"name": "The upside-down castle",
+"concept": "A ruined castle turned upside down, standing on the points of its towers, with stairs across its ceilings."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Settlement",
 "mark": "kept",
 "was": "The empty village",
@@ -1736,28 +1736,28 @@
 "concept": "A village of thatched cottages with every door open, dinner still on the tables and nobody there."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Stronghold",
-"mark": "kept",
+"mark": "new",
 "was": "The abandoned fort",
-"name": "The abandoned fort",
-"concept": "An old border fort with its gate wide open and long claw marks down its walls."
+"name": "The glass palace",
+"concept": "A palace of thin coloured glass, as bright as butterfly wings, in the middle of a flower meadow."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Sanctum",
 "mark": "new",
 "was": "The empty chapel",
-"name": "The faceless temple",
-"concept": "A grey old temple full of statues with smooth, blank faces, and fresh flowers at their feet."
+"name": "The wishing well",
+"concept": "A stone well as wide as a house, with stairs winding down inside it past ledges heaped with coins and gifts."
 },
 {
-"enemy": "Unknown",
+"enemy": "Fae",
 "land": "Otherworld",
-"mark": "renamed",
+"mark": "new",
 "was": "The blank",
-"name": "The unfinished village",
-"concept": "A village that is only half there: half a house, half a bridge, then white nothing."
+"name": "The fairy garden",
+"concept": "A garden of flowers as tall as houses, with a thorny rose maze and butterflies as big as horses."
 },
 {
 "enemy": "Vampires",
@@ -1876,8 +1876,8 @@
 "land": "Wastes",
 "mark": "new",
 "was": "The mirage weighbacks",
-"name": "The great sphinx",
-"concept": "A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest."
+"name": "The genie's palace",
+"concept": "A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps."
 },
 {
 "enemy": "Catfolk Bazaar",
@@ -1908,8 +1908,8 @@
 "land": "Sanctum",
 "mark": "new",
 "was": "The oath of the last weight",
-"name": "The lucky cat temple",
-"concept": "A golden temple of many little halls, crowded with cat statues that each hold up one paw."
+"name": "The great sphinx",
+"concept": "A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest."
 },
 {
 "enemy": "Catfolk Bazaar",
@@ -2084,8 +2084,8 @@
 "land": "Wilderness",
 "mark": "new",
 "was": "The cedar charcoal road",
-"name": "The dragon stables",
-"concept": "A dry red pine forest around huge stone stables, where dragons are bred for riding."
+"name": "The charcoal woods",
+"concept": "A dry red pine forest full of smoking charcoal mounds, with small stone fire shrines along its paths."
 },
 {
 "enemy": "Dragon Throne",
@@ -2485,7 +2485,7 @@
 "mark": "new",
 "was": "The split tusk run",
 "name": "The great steppe",
-"concept": "A sea of tall grass with hundreds of round felt tents and herds of riding boars."
+"concept": "A sea of tall grass with hundreds of round felt tents and herds of giant boars."
 },
 {
 "enemy": "Orc Horde",
@@ -2532,8 +2532,8 @@
 "land": "Settlement",
 "mark": "new",
 "was": "The smoke drovers' end",
-"name": "The orc town",
-"concept": "A loud town of round iron-plated huts, tusk gates and roasting pits."
+"name": "The rolling town",
+"concept": "A whole town of iron-plated huts on giant wheels, pulled across the plain by teams of war beasts."
 },
 {
 "enemy": "Orc Horde",
@@ -2596,8 +2596,8 @@
 "land": "Wastes",
 "mark": "new",
 "was": "The stranded scrimshaw pans",
-"name": "The genie's palace",
-"concept": "A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps."
+"name": "Treasure island",
+"concept": "A bare sandy island full of dug-up holes, with broken chests, old shovels and a few bent palm trees."
 },
 {
 "enemy": "Southern Isles",
@@ -2652,8 +2652,8 @@
 "land": "Mountains",
 "mark": "new",
 "was": "The bent stag hostel",
-"name": "The burrow village",
-"concept": "A village of cosy homes with round doors, dug into steep green hills."
+"name": "The mountain vineyards",
+"concept": "Steep green hillsides covered in rows of vines, with stone walls, wine presses and a small castle above."
 },
 {
 "enemy": "Western Kingdom",
@@ -2772,8 +2772,8 @@
 "land": "Settlement",
 "mark": "new",
 "was": "The blackwing rooftops",
-"name": "The sled dog village",
-"concept": "A snowy village of log cabins and kennels, with sleds and barking dogs in every yard."
+"name": "The tribes' gathering",
+"concept": "A wide forest meadow where all the tribes camp together, with painted tents, wrestling rings and big fires."
 },
 {
 "enemy": "Wolfkin Tribes",
@@ -2836,8 +2836,8 @@
 "land": "Wastes",
 "mark": "new",
 "was": "The sunstamp necropolis",
-"name": "The pharaoh's tomb",
-"concept": "A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms."
+"name": "The plague pits",
+"concept": "A bare grey plain of long open burial pits, with broken carts and heaps of white lime."
 },
 {
 "enemy": "Zombies",
