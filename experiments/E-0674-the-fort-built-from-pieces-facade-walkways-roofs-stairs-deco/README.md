@@ -105,6 +105,10 @@ Looked at close up, the concept picture's edges are handsome because everything 
 ## Next
 
 
+### NOW: the dramatic roofs of tiers 5 and 6 (point 2878)
+
+The first roofs (low domes) were too tame; they are in `raw/pics/old56`, their pieces in `raw/page/old-56`, lists in `raw/kit/*-before-irithyl.json`. The new rows are in `concept.py`, prompts and plans made. Drawn: `c-5`, `c-1` of both. On the designer's yes: `./queue.sh` with `raw/queue-t5-roofs.txt`, `raw/queue-t5-small.txt` and the same of tier 6 (it skips what exists), check with `drama.py`, `purple.py`, cut (`cuttier.py <t> roofs`, `tone`, `overhang.py`, `flags.py`: new places of the poles: t5 c-4 near its right end, t6 c-3b and c-5b near their left ends), build, corners. Tier 4's winter is drawn and cut (`wincheck.py`), to go on the page with the next build.
+
 ### Tiers 5 and 6: done in spring (point 2873); what was new
 
 Both wait for the designer's look; then their winters (`frame6.py 5 winter`, draw, `cuttier.py 5 roofs winter`, the tuple in `flags.py`, sheets come by themselves). Tier 4's winter is being drawn (`raw/w4.txt`).
