@@ -79,7 +79,7 @@ curios:
   - [Animal Handling, "throws a stick for it, and it drops the box and runs to fetch", Work]
   - [Intimidation, roars at it until it drops the box, Angry]
   holds: [loot box]
-  rooms: [Ash dunes, Stranded ship]
+  rooms: [Ash dunes, Stranded ship, "Jailers' hut"]
   after: The hyena sits there with its tongue hanging out, and there is no box in its mouth.
 - name: Rebel leader
   concept: A strong orc woman in torn clothes and a red headband, sitting on a heap of rocks, her wrists chained but her fists clenched.
@@ -136,7 +136,7 @@ curios:
   - [Survival, "gives everyone small sips, as desert folk do", "Work, then all Rest"]
   - [Cooking, mixes the water with salt and honey for everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Captives' camp", "Jailers' hut", Quarry pit]
+  rooms: ["Captives' camp", Quarry pit]
   after: The barrel is empty, and one last drop hangs from the open tap.
 - name: Old catapult
   concept: An old wooden catapult with its throwing arm down and a heap of big rocks beside it.

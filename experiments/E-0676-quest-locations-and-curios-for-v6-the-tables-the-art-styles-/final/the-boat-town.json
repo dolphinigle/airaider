@@ -86,9 +86,9 @@
    ]
   },
   {
-   "name": "Washing line masts",
-   "concept": "A forest of old masts with hundreds of coloured shirts, trousers and bed sheets fluttering on lines between them.",
-   "ground": "A dry wooden deck",
+   "name": "Lighthouse ship",
+   "concept": "The flat deck of a fat red ship, with a light tower in red and white stripes rising from its middle.",
+   "ground": "Red painted planks",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -116,7 +116,7 @@
    ]
   },
   {
-   "name": "Ship that holds the town",
+   "name": "Giant town ship",
    "concept": "One gigantic old ship with a hundred windows, shops and stairs in its side, and the ropes of the whole town tied to it.",
    "ground": "A long floating quay",
    "cover": "outdoors",
@@ -129,7 +129,7 @@
  "curios": [
   {
    "name": "One-man band",
-   "concept": "A merry man with a guitar, a drum on his back and bells on his knees, a hat full of gold before him for whoever beats him.",
+   "concept": "A merry man with a guitar, a drum on his back and a hat full of gold before him, for whoever can beat him.",
    "kind": "person",
    "skills": [
     [
@@ -188,8 +188,8 @@
      "Work"
     ],
     [
-     "Negotiation",
-     "pays for the missing half, if he comes along",
+     "Leadership",
+     "welcomes him to the company, which pays for the missing half at once",
      "Talk"
     ]
    ],
@@ -198,7 +198,8 @@
    ],
    "rooms": [
     "Map maker's shop",
-    "Barrel tavern"
+    "Barrel tavern",
+    "Between the hulls"
    ],
    "after": "He stands there with a whole sea monster across his chest, flexing his arms and beaming."
   },
@@ -229,18 +230,18 @@
    "classic": "in a barrel with the head out"
   },
   {
-   "name": "Sea serpent's skin",
-   "concept": "The blue scaly skin of a sea serpent stretched in a high wooden frame, shining like wet metal.",
+   "name": "Giant crab's shell",
+   "concept": "The empty orange shell of a giant crab on four posts, used as the roof of a small stall, as hard as iron.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "cuts it out of the frame in one piece without a wrinkle",
+     "Smithing",
+     "knocks the shell apart along its seams with a hammer",
      "Work"
     ],
     [
-     "Smithing",
-     "takes the hard scales off one by one with pincers",
+     "Mining",
+     "breaks the shell into plates with a pickaxe",
      "Work"
     ]
    ],
@@ -248,10 +249,10 @@
     "material"
    ],
    "rooms": [
-    "Rope makers' boat",
+    "Between the hulls",
     "Smoky fish raft"
    ],
-   "after": "The wooden frame is empty, with a few rags of skin on its hooks."
+   "after": "Only the four posts of the stall are left, with nothing on top."
   },
   {
    "name": "Boat full of rum",
@@ -300,7 +301,7 @@
    ],
    "rooms": [
     "Map maker's shop",
-    "Washing line masts"
+    "Lighthouse ship"
    ],
    "after": "The little door of the silver cage stands open, and there is only a yellow feather inside.",
    "classic": "caged songbird"
@@ -381,19 +382,19 @@
    "after": "The pot stands upside down on the cold stove."
   },
   {
-   "name": "Watchman with a rattle",
-   "concept": "A tall wolfkin man with a lantern at his belt, lifting a big wooden rattle to wake the whole floating town.",
-   "kind": "person",
+   "name": "Sea lion with horns",
+   "concept": "A sea lion on a painted tub, its nose at a row of five brass horns, trained to honk as soon as strangers come.",
+   "kind": "animal",
    "skills": [
     [
-     "Roguery",
-     "sneaks up and stuffs a rag into the rattle",
-     "Walk"
+     "Animal Handling",
+     "trades it a red ball for the horns",
+     "Work"
     ],
     [
-     "Leadership",
-     "thanks him for his long years of watching and sends him home to bed",
-     "Talk"
+     "Roguery",
+     "sneaks up and swaps the horns for a red ball",
+     "Walk"
     ]
    ],
    "holds": [
@@ -401,9 +402,9 @@
    ],
    "rooms": [
     "Street under the sails",
-    "Between the hulls"
+    "Floating town gate"
    ],
-   "after": "He yawns with one hand before his mouth, and the silent rattle hangs at his side."
+   "after": "It sits on its tub and proudly balances a red ball on its nose, and the horns are gone."
   },
   {
    "name": "Giant thrashing tuna",
@@ -431,18 +432,18 @@
    "after": "It lies quite still on the table with its tail hanging down."
   },
   {
-   "name": "Wall of fishing nets",
-   "concept": "A dozen heavy fishing nets hung between two tall posts and tangled into one thick wall across the way.",
+   "name": "Gate of oars",
+   "concept": "A high gate made of crossed oars between two posts, held shut by a rusty chain and a great brass padlock.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "finds the right thread and pulls the whole tangle open",
+     "Crafting",
+     "takes the pins out of the hinges and swings the gate open",
      "Work"
     ],
     [
-     "Crafting",
-     "takes the pegs out on one side and rolls the nets up",
+     "Smithing",
+     "breaks the padlock with hammer and chisel",
      "Work"
     ]
    ],
@@ -452,9 +453,9 @@
    "rooms": [
     "Street under the sails",
     "Rope makers' boat",
-    "Washing line masts"
+    "Lighthouse ship"
    ],
-   "after": "The nets are drawn to one side like a curtain, and the way between the posts is free."
+   "after": "The gate stands wide open, with its chain and padlock on the ground."
   }
  ]
 }

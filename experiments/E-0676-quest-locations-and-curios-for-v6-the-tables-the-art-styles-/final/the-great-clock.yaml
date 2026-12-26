@@ -138,7 +138,7 @@ curios:
   - [Magic, "turns time back to before everyone was hurt", "Work, then all Rest"]
   - [Doctor, "lets each wound run backwards until it is closed", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Time-stopped tea room, Golden star dial]
+  rooms: [Time-stopped tea room, Hall of giant hourglasses]
   after: Its hands hang down, and the flowers around its foot are dry and brown.
 - name: Snail and hare lever
   concept: A tall iron lever on a brass box, a snail painted at one end and a hare at the other, pushed to the hare.
@@ -156,7 +156,7 @@ curios:
   - [Smithing, "heats the steel until it is soft and gives way", Work]
   - [Athletics, "holds the crank fast and lets the spring out slowly", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Hall of springs, Island of gears]
+  rooms: [Inside the clockwork, Island of gears]
   after: The coil hangs wide and loose in its cracked frame.
 - name: Nearly empty hourglass
   concept: An hourglass twice as high as a person, its last red sand running out, with small alarm bells all over its brass frame.
@@ -165,7 +165,7 @@ curios:
   - [Survival, "turns it upside down with a long pole and a rope", Work]
   - [Magic, "makes the red sand run back up", Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Hall of giant hourglasses, Time-stopped tea room]
+  rooms: [Golden star dial, Pendulum gorge]
   after: The top of the hourglass is full of red sand again, and the bells are still.
 - name: Clockwork spider
   concept: A brass spider as big as a table, with eight sharp legs, red glass eyes and a ticking key in its back.

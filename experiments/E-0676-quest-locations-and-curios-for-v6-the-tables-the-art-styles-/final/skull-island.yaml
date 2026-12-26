@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Dark fern gully, Ship in the jungle]
   after: Only the thick round stump of the flower is left, without petals and without flies.
-- name: Barrel of giant mosquitoes
-  concept: An old barrel of green rainwater, with a cloud of mosquitoes as big as sparrows hanging over it.
+- name: Smoking fire pots
+  concept: A big basket of clay fire pots for the ape hunt, one of them cracked, with smoke and sparks already coming out of it.
   kind: thing
   skills:
-  - [Magic, blows the whole cloud away with a gust of wind, Attack]
-  - [Survival, smokes them out with a bundle of damp burning leaves, Work]
+  - [Magic, covers the whole basket with frost, Attack]
+  - [Survival, smothers the sparks with wet earth, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Path of warning signs, Ship in the jungle]
-  after: The barrel stands there with its green water still, and not one mosquito over it.
+  rooms: [Path of warning signs, "Reef hunters' camp"]
+  after: The fire pots stand cold and wet in their basket, without any smoke or sparks.
 - name: Red howler monkey
   concept: A fat red monkey on a tree stump, its cheeks blown up and its mouth wide open to howl for the whole island.
   kind: animal
@@ -167,7 +167,7 @@ curios:
   rooms: [House-high log gate, Giant banana grove]
   after: It sits on the stump with its mouth shut and its eyes half closed, looking happy.
 - name: Giant spider
-  concept: A hairy black spider as big as a cow, with its front legs raised and its long fangs dripping.
+  concept: A spider as big as a cow, black with a white skull on its fat back, rearing up with dripping fangs.
   kind: animal
   skills:
   - [Melee, hits its front legs until it gives up, Attack]

@@ -120,7 +120,7 @@ curios:
   rooms: ["Star fishers' village", Shell plate fields]
   after: The handcart is empty except for one dark, dry coconut.
 - name: Magic compass
-  concept: A silver compass as wide as a wagon wheel on a driftwood stand, with a tiny real ship sailing around in it instead of a needle.
+  concept: A silver compass as wide as a wagon wheel on a driftwood stand, a tiny real ship sailing around in it instead of a needle.
   kind: thing
   skills:
   - [Lore, "calls the little ship into harbour by its old name, and the clasp opens", Work]
@@ -130,7 +130,7 @@ curios:
   after: The driftwood stand is empty.
   classic: magic compass
 - name: Giant shell
-  concept: A pink snail shell as big as a coach, lined with soft moss and pillows, with the quiet sound of the sea coming out of it.
+  concept: A pink snail shell as big as a coach, lined with moss and pillows, the quiet sound of the sea coming out of it.
   kind: thing
   skills:
   - [Doctor, puts everyone to bed in it with fresh bandages, "Work, then all Rest"]

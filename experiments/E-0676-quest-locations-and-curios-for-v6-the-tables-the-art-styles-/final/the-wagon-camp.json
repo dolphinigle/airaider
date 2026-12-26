@@ -300,7 +300,7 @@
    ],
    "rooms": [
     "Wagon roof walk",
-    "Kitchen wagon"
+    "Robbed caravan camp"
    ],
    "after": "The dirty handcart stands there with four holes in its boards, and the chair is gone."
   },
@@ -325,7 +325,8 @@
    ],
    "rooms": [
     "Beast feeding place",
-    "Inside a war wagon"
+    "Inside a war wagon",
+    "Kitchen wagon"
    ],
    "after": "The trunk is empty, with one long strip of bandage hanging over its edge."
   },
@@ -381,7 +382,7 @@
   },
   {
    "name": "Lookout on a mast",
-   "concept": "A goblin in a barrel on top of a ship's mast on wheels, looking out over the camp with a long spyglass.",
+   "concept": "A goblin in a barrel on top of a short ship's mast on wheels, looking out over the camp with a long spyglass.",
    "kind": "person",
    "skills": [
     [

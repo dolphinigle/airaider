@@ -79,7 +79,7 @@ curios:
   - [Mining, chops the box out with a pickaxe, Work]
   - [Alchemy, softens the mortar with strong vinegar and pulls the box out, Work]
   holds: [loot box]
-  rooms: [Lime kiln, "Stonecutters' yard", Digging pit]
+  rooms: [Lime kiln, Digging pit]
   after: The block has a square, empty hole in it.
 - name: Unpaid stonemason
   concept: A strong woman in dusty work clothes, sitting on a marble block and turning her empty purse upside down.
@@ -116,7 +116,7 @@ curios:
   - [Crafting, saws the beams into planks and ties them into bundles, Work]
   - [Survival, "ties the beams together, so that they can be dragged through the woods", Work]
   holds: [goods]
-  rooms: ["Carpenters' shed", Lime kiln]
+  rooms: ["Builders' camp", Lime kiln]
   after: Only one short, crooked beam is left on two blocks of wood.
   classic: timber stack
 - name: Golden roof bird
@@ -153,7 +153,7 @@ curios:
   - [Crafting, nails a thick new leg to it, Work]
   - [Athletics, holds it up on one shoulder until a new leg is in place, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Stonecutters' yard", Temple front, Goddess wall]
+  rooms: ["Stonecutters' yard", Goddess wall]
   after: The scaffold stands straight on a thick new leg.
 - name: Forewoman with a whistle
   concept: A strict catfolk woman sitting on a crate, a building plan under her arm and a whistle at her lips.

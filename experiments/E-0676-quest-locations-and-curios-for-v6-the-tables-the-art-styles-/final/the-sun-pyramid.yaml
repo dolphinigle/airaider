@@ -137,7 +137,7 @@ curios:
   - [Tailoring, cuts the linen into good bandages for everyone, "Work, then all Rest"]
   - [Doctor, "cleans everyone's wounds with the oil and bandages them", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Mummy makers' room", Mud-brick village]
+  rooms: [Sacrifice well, Mud-brick village]
   after: The table is bare except for a few empty jars.
 - name: Old stone tablet
   concept: A stone tablet as tall as a person, covered with old writing and carved pictures of falling warriors.

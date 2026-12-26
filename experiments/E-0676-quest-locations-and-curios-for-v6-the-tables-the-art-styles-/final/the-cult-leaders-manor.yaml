@@ -64,6 +64,7 @@ rooms:
   ground: Polished black marble
   cover: indoors
   holds: [fight, boss]
+  classic: altar room
 curios:
 - name: Bust with a locked door
   concept: A big bronze bust of a bearded man on a column, a gold coin stuck in the little locked door in its chest.
@@ -78,11 +79,11 @@ curios:
   concept: A tall wooden clock, with a small locked box behind the glass where its pendulum should hang.
   kind: thing
   skills:
-  - [Crafting, takes the glass door off its hinges, Work]
-  - [Smithing, files a key for the little door, Work]
+  - [Crafting, unscrews the lock of the glass door, Work]
+  - [Smithing, files a key for the glass door, Work]
   holds: [loot box]
   rooms: [Entrance hall, Blue salon]
-  after: The glass door is off, and the case behind it is empty.
+  after: The glass door stands open, and the case behind it is empty.
 - name: Tired gardener
   concept: A catfolk man with huge hedge shears, sitting worn out on a heap of cut leaves.
   kind: person
@@ -93,7 +94,7 @@ curios:
   rooms: [Hedge animal garden, Manor drive]
   after: He sits there laughing, a travel bag on his back and the shears stuck in the heap of leaves.
 - name: Rich noble
-  concept: A man in velvet and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen.
+  concept: A man in a curled wig, velvet and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen.
   kind: person
   skills:
   - [Negotiation, talks him into signing a confession instead, Talk]
@@ -127,7 +128,7 @@ curios:
   - [Lore, knows her favourite trick from an old book and beats her, Work]
   - [Leadership, leads the pieces like a real army and beats her, Work]
   holds: [valuable item]
-  rooms: [Secret library door, Lily pond]
+  rooms: [Secret library door, Lily pond, Hedge animal garden]
   after: She claps her hands with a smile, her king lying on the board and the necklace gone.
 - name: Tea trolley
   concept: A silver trolley with a steaming teapot, cups and plates of little cakes.
@@ -182,5 +183,5 @@ curios:
   - [Melee, hacks a way right through its belly, Attack]
   - [Magic, "speaks a spell, and its leaves and branches part", Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Manor drive, Manor front, Hedge animal garden]
+  rooms: [Manor drive, Manor front]
   after: There is a round archway through the middle of its belly, big enough to walk through.

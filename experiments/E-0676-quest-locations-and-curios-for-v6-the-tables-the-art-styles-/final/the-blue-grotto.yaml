@@ -101,15 +101,15 @@ curios:
   rooms: [Cave harbour, Low sea arch]
   after: He kneels there with both hands glued into one coconut and his arms roped to his sides, his ears flat.
   classic: smuggler
-- name: Glowing coral tree
-  concept: A branching coral as tall as a person, standing on a wet rock, red at its foot and glowing blue at its tips.
+- name: Violet coral fan
+  concept: A violet coral shaped like an open peacock's tail, wider than a person's stretched arms, its edge glowing in the dark.
   kind: thing
   skills:
-  - [Nature, "cuts only the glowing tips, so that they will grow again", Work]
-  - [Mining, taps the glowing tips off with a small hammer, Work]
+  - [Nature, "cuts the fan above its foot, so that it will grow again", Work]
+  - [Mining, taps the fan off its rock with a small hammer, Work]
   holds: [material]
   rooms: [Lake with a lighthouse, Spouting cave]
-  after: The coral stands there dull red, all its glowing tips cut off.
+  after: Only a wet rock with a short violet stump is left.
   classic: coral
 - name: Bales with cork floats
   concept: Three waterproof bales tied to big round cork floats, with red silk looking out of a tear in one of them.
@@ -147,7 +147,7 @@ curios:
   holds: [next fight easier]
   rooms: ["Coral carvers' workshop", Cave harbour]
   after: The tub is empty and dark, with the dry brush lying in it.
-- name: Giant sea urchin
+- name: Shaking sea urchin
   concept: A purple sea urchin as high as a person, its hundred long spikes trembling and ready to shoot.
   kind: thing
   skills:

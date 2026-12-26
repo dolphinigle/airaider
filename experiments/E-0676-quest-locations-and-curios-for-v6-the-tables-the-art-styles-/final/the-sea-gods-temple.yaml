@@ -42,8 +42,8 @@ rooms:
   ground: Smooth silver-grey stone
   cover: indoors
   holds: [fight, curio]
-- name: Candle cave
-  concept: A low sea cave below the temple, with hundreds of blue candles on its ledges and the surf glittering outside its barred mouth.
+- name: Glass float cave
+  concept: A low sea cave below the temple, its roof hung with hundreds of blue and green glass floats, daylight glittering in its barred mouth.
   ground: Hard ribbed sand
   cover: indoors
   holds: [fight, curio]
@@ -83,7 +83,7 @@ curios:
   rooms: [Tide pool court, Stairs in the surf]
   after: The dolphin still leaps out of its wave, with nothing on its nose.
 - name: Woman with rain cloud
-  concept: A soaking wet wolfkin woman with drooping ears and a small grey cloud above her head, raining on her alone, for she insulted the sea god.
+  concept: A soaking wet wolfkin woman with a small grey cloud raining on her alone, because she once called the sea god a big fish.
   kind: person
   skills:
   - [Magic, blows the little cloud apart with a warm wind, Attack]
@@ -91,15 +91,15 @@ curios:
   holds: [recruit]
   rooms: [Terrace of wind heads, Dolphin landing]
   after: She stands laughing under a clear sky and wrings the water out of her long hair.
-- name: Ship wrecker
-  concept: A wolfkin man in a priest's blue robe, sitting on an anchor with six dead captains' hats on his head and a false signal lamp.
+- name: Ship driller
+  concept: A wolfkin man in a priest's robe, sitting on an anchor holding a ship's drill, six drowned captains' hats on his head.
   kind: person
   skills:
-  - [Intimidation, roars at him to put the lamp out and hold out his hands, Angry]
+  - [Intimidation, roars at him to drop the drill and hold out his hands, Angry]
   - [Smithing, throws the anchor chain around him and hammers the last link shut, Work]
   holds: [captive]
-  rooms: [Dolphin landing, Candle cave]
-  after: He sits chained to the anchor by his waist and both wrists, the lamp dark and the last hat down over his eyes.
+  rooms: [Dolphin landing, Glass float cave]
+  after: He sits chained to the anchor by his waist and both wrists, the drill at his feet and the lowest hat down over his eyes.
   classic: ship wrecker; chained to an anchor
 - name: Blue bronze hand
   concept: A bronze hand taller than a person, broken off an older statue, its metal turned a deep, shining blue by the sea.
@@ -117,7 +117,7 @@ curios:
   - [Cooking, cleans the fish and packs them in salt, Work]
   - [Survival, "wraps every fish in wet seaweed, so that it stays fresh", Work]
   holds: [goods]
-  rooms: [Hall of thank-you oars, Candle cave]
+  rooms: [Hall of thank-you oars, Glass float cave]
   after: The white table is empty except for one fish head on a leaf.
 - name: Magic trident
   concept: A golden trident stuck deep in a block of white stone, with blue lightning jumping between its three points.
@@ -137,7 +137,7 @@ curios:
   - [Tailoring, "turns the blankets into warm cloaks, and everyone rests in one", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Dolphin landing, Hall of thank-you oars]
-  after: The bench is empty except for the open copper can and one folded corner of blanket.
+  after: The bench is empty except for the open copper can and one forgotten woollen sock.
 - name: Crate of storm jars
   concept: An open wooden crate with six glass jars packed in straw, a tiny black storm flashing in each of them.
   kind: thing
@@ -172,7 +172,7 @@ curios:
   - [Animal Handling, touches it very gently at the foot until it pulls its arms in, Work]
   - [Melee, slaps its arms with the flat of a blade until it pulls them in, Attack]
   holds: ["danger: one injury"]
-  rooms: [Tide pool court, Candle cave]
+  rooms: [Tide pool court, Glass float cave]
   after: It has closed into a smooth red ball, with all its arms inside.
 - name: Sea horse gate
   concept: A bronze gate made of two giant sea horses with their tails knotted together, and an empty shell bowl between them.

@@ -144,7 +144,7 @@ curios:
   - [Smithing, "cuts the lead seal, and the knight joins the next fight", Work]
   - [Spirit, "breaks the seal with a blessing, and the knight joins the next fight", Attack]
   holds: [next fight easier]
-  rooms: [Cave of soul jars, Hall of names, Hill of left things]
+  rooms: [Hall of names, Hill of left things]
   after: The jar is open and empty, with the broken seal beside it.
   classic: soul in a jar
 - name: Banshee

@@ -128,18 +128,18 @@
  ],
  "curios": [
   {
-   "name": "Stone snake with gold",
-   "concept": "A thick stone snake with its head raised and a fat round belly, gold coins shining through a crack in it.",
+   "name": "Three stone monkeys",
+   "concept": "Three stone monkeys side by side, covering their eyes, ears and mouth, gold coins sticking out between the last one's fingers.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "opens the crack with hammer and chisel",
+     "loosens the hands of the last monkey with a chisel",
      "Work"
     ],
     [
      "Melee",
-     "breaks the belly open with one heavy blow",
+     "knocks the hands of the last monkey off with one blow",
      "Attack"
     ]
    ],
@@ -148,9 +148,9 @@
    ],
    "rooms": [
     "Stepped water tank",
-    "Court of stone monkeys"
+    "Terrace of stone bells"
    ],
-   "after": "The stone snake has a big hole in its belly, and it is hollow and empty."
+   "after": "The last monkey has lost both its hands, and its wide mouth is empty."
   },
   {
    "name": "Monkey with a box",
@@ -228,18 +228,18 @@
    "after": "He sits there with a red face, the mask beside him and its long cloth tongue tied around his arms and wrists."
   },
   {
-   "name": "Ghost orchid",
-   "concept": "A white orchid, as high as a person's chest and as clear as glass, growing out of a broken stone head.",
+   "name": "Beetle wing shrine",
+   "concept": "A small wooden shrine on four legs, its roof covered with thousands of shining green and gold beetle wings.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "digs the orchid out with all its roots, so that it stays alive",
+     "Tailoring",
+     "undoes the fine threads that hold the wings and gathers them",
      "Work"
     ],
     [
      "Survival",
-     "cuts it at the root and packs it in wet moss",
+     "lifts the wings off in rows with a thin knife",
      "Work"
     ]
    ],
@@ -250,7 +250,7 @@
     "Jade mask room",
     "Road between the roots"
    ],
-   "after": "Only the broken stone head is left, with a small hole in its top."
+   "after": "The little shrine has a roof of plain brown wood."
   },
   {
    "name": "Vanilla vine",
@@ -278,8 +278,8 @@
    "after": "The green vine still climbs up the post, without a single pod."
   },
   {
-   "name": "Golden monkey idol",
-   "concept": "A small monkey of solid gold on a loose stone plate, with four stone snakes around it that wait for the plate to move.",
+   "name": "Golden snake idol",
+   "concept": "A coiled snake of solid gold on a loose stone plate, with four stone monkeys around it that wait for the plate to move.",
    "kind": "thing",
    "skills": [
     [
@@ -300,7 +300,7 @@
     "Round snake pit",
     "Stepped water tank"
    ],
-   "after": "A small bag of sand sits on the stone plate where the monkey was.",
+   "after": "A small bag of sand sits on the stone plate where the golden snake was.",
    "classic": "golden idol on a stone"
   },
   {
@@ -405,7 +405,7 @@
    "after": "She has lowered the flute and smiles a little, and the python sleeps around her shoulders."
   },
   {
-   "name": "Pit under leaves",
+   "name": "Spike pit under leaves",
    "concept": "A low ring of old stones around a pit, badly hidden under palm leaves, with the points of wooden spikes looking through.",
    "kind": "thing",
    "skills": [

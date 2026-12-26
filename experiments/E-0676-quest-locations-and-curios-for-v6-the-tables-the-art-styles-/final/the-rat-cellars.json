@@ -271,7 +271,7 @@
     "goods"
    ],
    "rooms": [
-    "Cheese cellar",
+    "Chewed barrel cellar",
     "Oven cellar"
    ],
    "after": "The cage is empty except for a few yellow crumbs.",
@@ -411,7 +411,7 @@
    "skills": [
     [
      "Crafting",
-     "presses the lid down and nails it shut",
+     "presses the lid down and nails an iron band over it",
      "Work"
     ],
     [
@@ -425,7 +425,7 @@
    ],
    "rooms": [
     "Old sewer",
-    "Chewed barrel cellar"
+    "Cheese cellar"
    ],
    "after": "The lid is shut, with a thick iron band nailed across it."
   },

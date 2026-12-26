@@ -178,7 +178,7 @@
   },
   {
    "name": "Man at a crank",
-   "concept": "A muscular orc man, dripping with sweat, leaning tiredly on a brass crank as tall as himself.",
+   "concept": "A muscular orc man, dripping with sweat, leaning tiredly on the crank of a brass machine as tall as himself.",
    "kind": "person",
    "skills": [
     [
@@ -247,7 +247,7 @@
     "material"
    ],
    "rooms": [
-    "Spring and screw shop",
+    "Hall under the streets",
     "Inventor's loft"
    ],
    "after": "Only a few rusty screws are left at the bottom of the crate.",
@@ -374,7 +374,7 @@
    ],
    "rooms": [
     "Fallen clock tower",
-    "Hall under the streets"
+    "Spring and screw shop"
    ],
    "after": "One wire hangs down in two pieces, and the hands of the clock stand still.",
    "classic": "ticking bomb"

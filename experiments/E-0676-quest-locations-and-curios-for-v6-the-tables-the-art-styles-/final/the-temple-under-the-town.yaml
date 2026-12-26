@@ -72,7 +72,7 @@ curios:
   - [Negotiation, "asks for an unhappy member's money back, with interest", Talk]
   - [Intimidation, bangs on the desk and roars for the gold, Angry]
   holds: [gold]
-  rooms: [Secret meeting room, Robe room]
+  rooms: [Secret meeting room, Robe room, Candle store]
   after: He sits at the bare desk with his head in his hands.
 - name: Knitting lady
   concept: A silver-haired lady knitting in a rocking chair, her feet up on a small locked box.
@@ -118,7 +118,7 @@ curios:
   - [Crafting, cuts them down and packs them into boxes, Work]
   - [Tailoring, ties them into neat bundles by their wicks, Work]
   holds: [goods]
-  rooms: [Candle store, Robe room]
+  rooms: [Robe room, Joined cellars]
   after: The frame is empty, with a few cut wicks hanging from it.
   classic: candles
 - name: Dagger under glass
@@ -146,7 +146,7 @@ curios:
   - [Tailoring, "shortens the robes, so that everyone has a disguise that fits", Work]
   - [Lore, "picks the robes of high priests, so that no guard asks questions", Work]
   holds: [next fight easier]
-  rooms: [Robe room, Sewer canal]
+  rooms: [Sewer canal, Joined cellars]
   after: The laundry basket is empty.
 - name: Kettle of boiling wax
   concept: A big iron kettle of boiling red wax, hanging crooked over a fire from a chain that is about to break.

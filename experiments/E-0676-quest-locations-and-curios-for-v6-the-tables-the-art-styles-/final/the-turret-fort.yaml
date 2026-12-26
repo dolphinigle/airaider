@@ -70,7 +70,7 @@ curios:
   - [Athletics, "lifts its back end until all the coins slide out", Work]
   - [Alchemy, "fires it with one tiny pinch of powder, and it rains gold", Work]
   holds: [gold]
-  rooms: [Cannon gallery, Target yard]
+  rooms: [Cannonball store, Target yard]
   after: The mouth of the cannon is black and empty, and one last coin lies below it.
 - name: Pile of cannonballs
   concept: A neat pile of black cannonballs as high as a person's chest, with a small locked box stuck deep in its middle.
@@ -79,7 +79,7 @@ curios:
   - [Mining, "takes the balls away in the right order, as with loose rock", Work]
   - [Magic, "lifts the upper balls with a spell and lets the box slide out", Attack]
   holds: [loot box]
-  rooms: [Cannonball store, Iron wall top]
+  rooms: [Cannon gallery, Iron wall top]
   after: The pile has a deep hole in its middle, and the box is gone.
 - name: Knight behind a shield
   concept: An elf woman in battered armour, crouching behind a big round shield full of dents and holes, her eyes shut tight.

@@ -84,8 +84,8 @@
    ]
   },
   {
-   "name": "Candle cave",
-   "concept": "A low sea cave below the temple, with hundreds of blue candles on its ledges and the surf glittering outside its barred mouth.",
+   "name": "Glass float cave",
+   "concept": "A low sea cave below the temple, its roof hung with hundreds of blue and green glass floats, daylight glittering in its barred mouth.",
    "ground": "Hard ribbed sand",
    "cover": "indoors",
    "holds": [
@@ -178,7 +178,7 @@
   },
   {
    "name": "Woman with rain cloud",
-   "concept": "A soaking wet wolfkin woman with drooping ears and a small grey cloud above her head, raining on her alone, for she insulted the sea god.",
+   "concept": "A soaking wet wolfkin woman with a small grey cloud raining on her alone, because she once called the sea god a big fish.",
    "kind": "person",
    "skills": [
     [
@@ -202,13 +202,13 @@
    "after": "She stands laughing under a clear sky and wrings the water out of her long hair."
   },
   {
-   "name": "Ship wrecker",
-   "concept": "A wolfkin man in a priest's blue robe, sitting on an anchor with six dead captains' hats on his head and a false signal lamp.",
+   "name": "Ship driller",
+   "concept": "A wolfkin man in a priest's robe, sitting on an anchor holding a ship's drill, six drowned captains' hats on his head.",
    "kind": "person",
    "skills": [
     [
      "Intimidation",
-     "roars at him to put the lamp out and hold out his hands",
+     "roars at him to drop the drill and hold out his hands",
      "Angry"
     ],
     [
@@ -222,9 +222,9 @@
    ],
    "rooms": [
     "Dolphin landing",
-    "Candle cave"
+    "Glass float cave"
    ],
-   "after": "He sits chained to the anchor by his waist and both wrists, the lamp dark and the last hat down over his eyes.",
+   "after": "He sits chained to the anchor by his waist and both wrists, the drill at his feet and the lowest hat down over his eyes.",
    "classic": "ship wrecker; chained to an anchor"
   },
   {
@@ -273,7 +273,7 @@
    ],
    "rooms": [
     "Hall of thank-you oars",
-    "Candle cave"
+    "Glass float cave"
    ],
    "after": "The white table is empty except for one fish head on a leaf."
   },
@@ -326,7 +326,7 @@
     "Dolphin landing",
     "Hall of thank-you oars"
    ],
-   "after": "The bench is empty except for the open copper can and one folded corner of blanket."
+   "after": "The bench is empty except for the open copper can and one forgotten woollen sock."
   },
   {
    "name": "Crate of storm jars",
@@ -424,7 +424,7 @@
    ],
    "rooms": [
     "Tide pool court",
-    "Candle cave"
+    "Glass float cave"
    ],
    "after": "It has closed into a smooth red ball, with all its arms inside."
   },

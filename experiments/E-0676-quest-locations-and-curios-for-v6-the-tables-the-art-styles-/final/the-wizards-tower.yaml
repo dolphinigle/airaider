@@ -127,7 +127,7 @@ curios:
   - [Negotiation, "promises it a much cleverer head to sit on, and it comes along", Talk]
   - [Tailoring, "mends its torn brim, and it comes along gladly", Work]
   holds: [valuable item]
-  rooms: [Hall of pointed hats, Upside-down parlour]
+  rooms: ["Wizard's study", Upside-down parlour]
   after: The wooden hat stand is bare.
   classic: wizard's hat
 - name: Tea machine
@@ -170,7 +170,7 @@ curios:
   concept: A broom standing in the air above a tin bucket, its bristles spread like claws, ready to beat anyone who comes near.
   kind: thing
   skills:
-  - [Athletics, "jumps on and rides it until it is worn out", Work]
+  - [Athletics, "holds it fast by its handle until it is worn out", Work]
   - [Melee, "fences with it until it gives up", Attack]
   holds: ["danger: one injury"]
   rooms: [Hall of moving stairs, Hall of pointed hats]

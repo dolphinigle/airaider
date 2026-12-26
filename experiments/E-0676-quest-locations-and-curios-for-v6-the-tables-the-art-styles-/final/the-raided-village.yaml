@@ -99,7 +99,7 @@ curios:
   - [Spirit, speaks to his conscience until he holds out his hands, Talk]
   holds: [captive]
   rooms: [Broken village fence, Cider cellar]
-  after: He lies in the wheelbarrow with his knees up, tied to its handles with his own scarf, looking ashamed.
+  after: He lies in the wheelbarrow with his knees up, his wrists bound to its handles with his own scarf, looking ashamed.
   classic: tied up in a wheelbarrow
 - name: Ogre's lost club
   concept: An ogre's club as high as a person, stuck upright in the ground, made of shiny black wood with huge silver nails.
@@ -158,15 +158,15 @@ curios:
   rooms: [Boarded-up church, Street of kicked-in doors]
   after: He stands dripping wet beside the barrel with two smoking black sticks in his hands.
   classic: arsonist
-- name: Goblin riding a pig
-  concept: A saddled brown pig with a goblin messenger on its back, about to gallop off and fetch more raiders.
+- name: Goblin saddling a pig
+  concept: A big brown pig and a goblin messenger beside it, pulling its saddle tight to go and fetch more raiders.
   kind: animal
   skills:
-  - [Animal Handling, scratches its belly until it rolls over into the mud, Work]
-  - [Nature, "turns the ground under it into the finest mud, and it lies down", Attack]
+  - [Animal Handling, strokes its belly until it lies down and falls asleep, Work]
+  - [Nature, "feeds it herbs that make pigs sleepy, and it lies down", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Red apple orchard, Street of kicked-in doors]
-  after: The pig lies happily in a mud puddle, and the goblin sits behind it covered in mud.
+  rooms: [Red apple orchard, Burning barns]
+  after: The pig lies fast asleep with its saddle on, and the goblin sits beside it with his head in his hands.
 - name: Ogre in a henhouse
   concept: An angry ogre stuck in a small wooden henhouse, his head and swinging arms sticking out of its roof and walls.
   kind: person

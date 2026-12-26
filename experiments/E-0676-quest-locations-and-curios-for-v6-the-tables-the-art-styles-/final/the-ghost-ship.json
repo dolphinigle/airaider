@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Anchor chain room",
+    "Rotten cargo hold",
     "Black gangway"
    ],
    "after": "The chain lies there in loose loops, and the box is gone."
@@ -225,7 +225,7 @@
     "Passengers' dining room",
     "Hammock deck"
    ],
-   "after": "She sits there furious, tied to the stump of the mast by her chest and her wrists, the hat down over one eye.",
+   "after": "She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye.",
    "classic": "tied to a mast"
   },
   {
@@ -299,7 +299,8 @@
    ],
    "rooms": [
     "Dead captain's cabin",
-    "Hammock deck"
+    "Hammock deck",
+    "Anchor chain room"
    ],
    "after": "Only a deep dagger hole is left in the top of the barrel.",
    "classic": "treasure map"

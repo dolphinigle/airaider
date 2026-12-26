@@ -25,7 +25,7 @@
   },
   {
    "name": "Swinging bridge gorge",
-   "concept": "A deep green gorge full of white spray, with one long rope bridge sagging across it further back.",
+   "concept": "A deep green gorge, with a rope bridge hung with coloured pirate flags swinging in the spray between two waterfalls.",
    "ground": "A broad rock ledge",
    "cover": "outdoors",
    "holds": [
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "name": "Boat cave behind the falls",
+   "name": "Hidden boat cave",
    "concept": "A tall cave whose open side is a bright curtain of falling water, with sailing boats hidden at a wooden landing.",
    "ground": "Damp planks",
    "cover": "indoors",
@@ -116,7 +116,7 @@
    ]
   },
   {
-   "name": "Feast cave behind the water",
+   "name": "Waterfall feast cave",
    "concept": "A great cave with long feast tables, ship's flags and hammocks, its tall rock windows closed by blue falling water.",
    "ground": "Swept stone slabs",
    "cover": "indoors",
@@ -147,7 +147,7 @@
     "gold"
    ],
    "rooms": [
-    "Boat cave behind the falls",
+    "Bird nest cave",
     "Dry waterfall"
    ],
    "after": "The mossy lid stands open, and the chest is empty.",
@@ -198,11 +198,11 @@
     "recruit"
    ],
    "rooms": [
-    "Boat cave behind the falls",
+    "Hidden boat cave",
     "Cliff of many waterfalls",
     "Green moss tunnel"
    ],
-   "after": "He stands there smiling with one hand behind his ear and a travel bag on his back."
+   "after": "He stands there beaming with a travel bag on his back and both thumbs up."
   },
   {
    "name": "Rival with a flag",
@@ -231,18 +231,18 @@
    "classic": "rival adventurer"
   },
   {
-   "name": "Blue crystal boulder",
-   "concept": "A round grey boulder, as high as a person's chest, cracked wide open and full of deep blue crystals.",
+   "name": "Silver thread creeper",
+   "concept": "A thick green creeper wound around a dead tree stump, its torn end full of fine threads like silver wire, stronger than steel.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "breaks the crystals out with a small pickaxe",
+     "Tailoring",
+     "combs the silver threads out and winds them on a spool",
      "Work"
     ],
     [
      "Smithing",
-     "splits the boulder with a wedge and knocks the crystals off",
+     "pulls the silver threads out with pincers",
      "Work"
     ]
    ],
@@ -253,7 +253,7 @@
     "Dry waterfall",
     "Green moss tunnel"
    ],
-   "after": "The boulder is an empty grey shell without a single crystal."
+   "after": "The creeper hangs limp around the stump, without a single silver thread."
   },
   {
    "name": "Baskets of soup nests",
@@ -275,7 +275,7 @@
     "goods"
    ],
    "rooms": [
-    "Bird nest cave",
+    "Hidden boat cave",
     "Swinging bridge gorge"
    ],
    "after": "The two baskets are empty, with a few white feathers in them."
@@ -306,18 +306,18 @@
    "after": "She sits there humming and pulls a plain wooden comb through her smooth hair."
   },
   {
-   "name": "Bamboo healing spring",
-   "concept": "A stone basin on a mossy block, with clear, softly shining spring water running into it from a bamboo pipe.",
+   "name": "Stone of healing moss",
+   "concept": "A round stone as high as a person's waist, under a thick cushion of silver-green moss, which stops bleeding and cools every wound.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "washes everyone's wounds with the clean water",
+     "presses the cool moss onto everyone's wounds and bandages it",
      "Work, then all Rest"
     ],
     [
-     "Spirit",
-     "wakes the kind spirit of the spring, and everyone drinks",
+     "Nature",
+     "knows this moss and ties it onto everyone's wounds with long grass",
      "Work, then all Rest"
     ]
    ],
@@ -325,10 +325,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Green moss tunnel",
-    "Row of water wheels"
+    "Row of water wheels",
+    "Cliff of many waterfalls"
    ],
-   "after": "The basin is empty, and one last drop hangs from the pipe."
+   "after": "The stone is bare and grey, with only a few green threads left on it."
   },
   {
    "name": "Bamboo water cannon",
@@ -375,24 +375,24 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Swinging bridge gorge",
+    "Bird nest cave",
     "Pirates' lookout hut"
    ],
    "after": "The boulders hang still between the poles, held by many thick new cords."
   },
   {
-   "name": "Echo spirit",
-   "concept": "A see-through woman of white mist, both hands at her mouth, shouting back every word ten times as loud.",
+   "name": "Signal kite flyer",
+   "concept": "A catfolk woman in pirate's trousers, holding up a big red kite, ready to let it fly and warn everybody on the cliffs.",
    "kind": "person",
    "skills": [
     [
      "Lore",
-     "knows that an echo must obey the last word, and whispers \"hush\"",
-     "Talk"
+     "knows the pirates' signals and paints the sun for \"all is well\" on it",
+     "Work"
     ],
     [
      "Artistry",
-     "sings to her more and more softly, and she follows",
+     "paints such a pretty sun on her kite that she forgets the alarm",
      "Work"
     ]
    ],
@@ -400,19 +400,19 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Bird nest cave",
-    "Dry waterfall"
+    "Upward waterfall",
+    "Pirates' lookout hut"
    ],
-   "after": "She floats there quietly with one finger on her smiling lips."
+   "after": "She holds up the red kite with a big white sun painted on it, and smiles."
   },
   {
-   "name": "Water horse",
+   "name": "Horse of white foam",
    "concept": "A wild horse made of foaming white water, rearing up and striking out with its hooves.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "takes hold of its wet mane and talks to it softly",
+     "strokes its wet neck and talks to it softly",
      "Work"
     ],
     [

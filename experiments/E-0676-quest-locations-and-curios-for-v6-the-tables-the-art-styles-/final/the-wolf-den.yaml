@@ -13,7 +13,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Bat cave
-  concept: A narrow cave as high as a tower, with thousands of small roosting holes in its walls and pale heaps of droppings below.
+  concept: A narrow cave as high as a tower, with thousands of small roosting holes in its walls and long pale streaks below them.
   ground: Dry grey dust
   cover: indoors
   holds: [fight, curio]
@@ -146,7 +146,7 @@ curios:
   - [Nature, "binds a bunch for everyone, for wolves cannot stand it", Work]
   - [Alchemy, "boils the flowers down to a poison for everyone's blades", Work]
   holds: [next fight easier]
-  rooms: [Den mouth, Howling rock, Root cave]
+  rooms: [Den mouth, Howling rock]
   after: Only the green stalks are left, all cut short.
 - name: Bed full of fleas
   concept: A big heap of old fur and straw, with black fleas as big as mice hopping all over it.

@@ -65,15 +65,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Stone snake with gold
-  concept: A thick stone snake with its head raised and a fat round belly, gold coins shining through a crack in it.
+- name: Three stone monkeys
+  concept: Three stone monkeys side by side, covering their eyes, ears and mouth, gold coins sticking out between the last one's fingers.
   kind: thing
   skills:
-  - [Mining, opens the crack with hammer and chisel, Work]
-  - [Melee, breaks the belly open with one heavy blow, Attack]
+  - [Mining, loosens the hands of the last monkey with a chisel, Work]
+  - [Melee, knocks the hands of the last monkey off with one blow, Attack]
   holds: [gold]
-  rooms: [Stepped water tank, Court of stone monkeys]
-  after: The stone snake has a big hole in its belly, and it is hollow and empty.
+  rooms: [Stepped water tank, Terrace of stone bells]
+  after: The last monkey has lost both its hands, and its wide mouth is empty.
 - name: Monkey with a box
   concept: A grey temple monkey on a broken pillar, hugging a small locked box and looking for something better.
   kind: animal
@@ -101,15 +101,15 @@ curios:
   holds: [captive]
   rooms: [Tower with four faces, Round snake pit]
   after: He sits there with a red face, the mask beside him and its long cloth tongue tied around his arms and wrists.
-- name: Ghost orchid
-  concept: A white orchid, as high as a person's chest and as clear as glass, growing out of a broken stone head.
+- name: Beetle wing shrine
+  concept: A small wooden shrine on four legs, its roof covered with thousands of shining green and gold beetle wings.
   kind: thing
   skills:
-  - [Nature, "digs the orchid out with all its roots, so that it stays alive", Work]
-  - [Survival, cuts it at the root and packs it in wet moss, Work]
+  - [Tailoring, undoes the fine threads that hold the wings and gathers them, Work]
+  - [Survival, lifts the wings off in rows with a thin knife, Work]
   holds: [material]
   rooms: [Jade mask room, Road between the roots]
-  after: Only the broken stone head is left, with a small hole in its top.
+  after: The little shrine has a roof of plain brown wood.
 - name: Vanilla vine
   concept: A green vine climbing up an old stone post, hung with bunches of long, dark, sweet-smelling vanilla pods.
   kind: thing
@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: [Temple under the trees, Terrace of stone bells]
   after: The green vine still climbs up the post, without a single pod.
-- name: Golden monkey idol
-  concept: A small monkey of solid gold on a loose stone plate, with four stone snakes around it that wait for the plate to move.
+- name: Golden snake idol
+  concept: A coiled snake of solid gold on a loose stone plate, with four stone monkeys around it that wait for the plate to move.
   kind: thing
   skills:
   - [Roguery, swaps it for a bag of sand in the blink of an eye, Work]
   - [Lore, reads its exact weight in the carvings and swaps it for a bag of sand, Work]
   holds: [valuable item]
   rooms: [Round snake pit, Stepped water tank]
-  after: A small bag of sand sits on the stone plate where the monkey was.
+  after: A small bag of sand sits on the stone plate where the golden snake was.
   classic: golden idol on a stone
 - name: Stone healer
   concept: A smiling stone woman with six arms, holding out a small jar of green ointment in every hand.
@@ -166,7 +166,7 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Snake mouth door, Terrace of stone bells]
   after: She has lowered the flute and smiles a little, and the python sleeps around her shoulders.
-- name: Pit under leaves
+- name: Spike pit under leaves
   concept: A low ring of old stones around a pit, badly hidden under palm leaves, with the points of wooden spikes looking through.
   kind: thing
   skills:

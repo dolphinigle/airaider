@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: [Hall of islands, Golden guard room]
   after: The dummy wears a plain blue silk coat with loose threads all over it.
-- name: Pillar with loose tile
-  concept: A thick pillar covered with blue tiles, one of them sticking out a little, with the corner of a small box behind it.
+- name: Ice swan with box
+  concept: A big swan carved out of clear ice on a silver table, slowly melting, with a small locked box frozen inside it.
   kind: thing
   skills:
-  - [Lore, reads the story on the tiles and presses the one that is wrong, Work]
-  - [Mining, taps out the loose tile with a small chisel, Work]
+  - [Mining, chips the ice away around the box with light taps, Work]
+  - [Alchemy, "sprinkles salt on it, so that the ice melts right where the box is", Work]
   holds: [loot box]
-  rooms: [Blue tile gate, Stair of running water]
-  after: There is a square empty hole in the pillar, and the tile lies at its foot.
+  rooms: [Feast kitchen, Sea breeze pavilion]
+  after: The ice swan still stands on its table, with a square hole in its side.
 - name: Prince in disguise
   concept: A handsome man in a gardener's apron and golden slippers, his crown bulging under his straw hat, who wants to see the world.
   kind: person

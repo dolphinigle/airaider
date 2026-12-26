@@ -71,7 +71,7 @@ curios:
   - [Melee, slashes the bags open one after the other, Attack]
   holds: [gold]
   rooms: [Patched wall breach, Ragged wall walk]
-  after: The sandbags lie slashed and flat around a small heap of sand, without a single coin.
+  after: The sandbags lie torn and flat around a small heap of sand, without a single coin.
 - name: Box under a portcullis
   concept: An iron portcullis between two stone posts, its spikes standing on a small dented iron box that keeps it from closing.
   kind: thing
@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Leadership, "holds a solemn ceremony, and she holds out both hands for a medal", Talk]
-  - [Tailoring, "offers to sew the ribbons on properly, and sews her wrists together", Work]
+  - [Tailoring, "offers to sew the ribbons on properly, and ties her up with them", Work]
   holds: [captive]
   rooms: ["Commander's ruined office", Tent-filled courtyard]
   after: She sits on the drum with a sour face, her wrists and ankles tied together with the long coloured ribbons of her medals.

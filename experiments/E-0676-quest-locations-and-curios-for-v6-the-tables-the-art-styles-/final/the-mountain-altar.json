@@ -121,8 +121,7 @@
    "holds": [
     "fight",
     "boss"
-   ],
-   "classic": "altar room"
+   ]
   }
  ],
  "curios": [
@@ -330,7 +329,7 @@
   },
   {
    "name": "Signal flag stand",
-   "concept": "A tall wooden stand full of red and black flags, with which the guards talk from peak to peak.",
+   "concept": "A tall wooden stand full of red flags and one white one, with which the guards talk from peak to peak.",
    "kind": "thing",
    "skills": [
     [
@@ -340,8 +339,8 @@
     ],
     [
      "Ranged",
-     "signals to the guards that the enemy is on the next peak",
-     "Work"
+     "shoots down all the red flags, and the guards believe that the fight is over",
+     "Attack"
     ]
    ],
    "holds": [

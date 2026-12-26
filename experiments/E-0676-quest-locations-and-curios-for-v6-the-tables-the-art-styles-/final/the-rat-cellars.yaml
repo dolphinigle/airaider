@@ -116,7 +116,7 @@ curios:
   - [Cooking, "slices the cheese through the bars, piece by piece", Work]
   - [Roguery, picks the lock of the cage, Work]
   holds: [goods]
-  rooms: [Cheese cellar, Oven cellar]
+  rooms: [Chewed barrel cellar, Oven cellar]
   after: The cage is empty except for a few yellow crumbs.
   classic: cheese wheel
 - name: Rat with a bracelet
@@ -169,10 +169,10 @@ curios:
   concept: An upright barrel with its lid lifted a little, and the red eyes, yellow teeth and claws of a giant rat looking out.
   kind: animal
   skills:
-  - [Crafting, presses the lid down and nails it shut, Work]
+  - [Crafting, presses the lid down and nails an iron band over it, Work]
   - [Smithing, hammers an iron band across the lid, Work]
   holds: ["danger: one injury"]
-  rooms: [Old sewer, Chewed barrel cellar]
+  rooms: [Old sewer, Cheese cellar]
   after: The lid is shut, with a thick iron band nailed across it.
 - name: Iron cellar grate
   concept: A rusty iron grate with a big lock, standing between two brick posts and blocking the way.

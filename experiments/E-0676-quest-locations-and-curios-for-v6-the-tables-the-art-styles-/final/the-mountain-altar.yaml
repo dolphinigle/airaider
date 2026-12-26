@@ -62,7 +62,6 @@ rooms:
   ground: Bare flat rock
   cover: outdoors
   holds: [fight, boss]
-  classic: altar room
 curios:
 - name: Gold on a pillar
   concept: A stone pillar twice as high as a person, with a bowl full of gold coins on its top.
@@ -138,11 +137,11 @@ curios:
   rooms: ["Pilgrims' shelter", Sleeping niches]
   after: The jar is scraped clean, with the spoon lying across its top.
 - name: Signal flag stand
-  concept: A tall wooden stand full of red and black flags, with which the guards talk from peak to peak.
+  concept: A tall wooden stand full of red flags and one white one, with which the guards talk from peak to peak.
   kind: thing
   skills:
   - [Lore, knows the flag signals and tells the guards to go home, Work]
-  - [Ranged, signals to the guards that the enemy is on the next peak, Work]
+  - [Ranged, "shoots down all the red flags, and the guards believe that the fight is over", Attack]
   holds: [next fight easier]
   rooms: [Rock windows, Cliff path]
   after: A single white flag flies from the stand, and the others lie on the ground.

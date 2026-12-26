@@ -155,7 +155,7 @@ curios:
   - [Smithing, turns the stuck valve open with a big wrench, Work]
   - [Ranged, shoots the stuck valve open, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Boiler cellar, Bath changing room, Demon bath house]
+  rooms: [Bath changing room, Demon bath house]
   after: The boiler stands quiet and dull, its valve open, without any steam.
 - name: Horned guard goose
   concept: A big red goose with two small horns, its neck stretched out and its beak wide open, honking the alarm.

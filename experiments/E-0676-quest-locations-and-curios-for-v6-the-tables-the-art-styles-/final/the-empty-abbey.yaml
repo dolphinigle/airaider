@@ -118,7 +118,7 @@ curios:
   - [Nature, thaws and dries them with a warm wind, Attack]
   holds: [goods]
   rooms: [Cold warming room, Frozen wash hall]
-  after: The bench is bare, with small bits of ice on it.
+  after: The bench is bare and wet.
 - name: Golden hand
   concept: A golden hand on a marble stand, its finger raised to warn every thief.
   kind: thing
@@ -180,7 +180,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, "sings the next line, as beautifully as they do", Work]
-  - [Smithing, takes the hinges apart and swings the gate open, Work]
+  - [Smithing, takes the lock apart and swings the gate open, Work]
   holds: ["danger: the quest ends"]
   rooms: [Frosted abbey gate, Frozen fish pond, Frost cloister]
   after: The gate stands wide open, and the little angels have their mouths shut.

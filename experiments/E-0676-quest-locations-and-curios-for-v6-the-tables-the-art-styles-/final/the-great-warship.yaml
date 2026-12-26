@@ -19,7 +19,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Golden lion gun deck
-  concept: A long red gun deck with a row of bronze cannons shaped like roaring lions, each looking out of an open hatch.
+  concept: A long red hall below deck, where two dozen bronze lions with cannon mouths stare out through square windows at the sea.
   ground: Red painted planks
   cover: indoors
   holds: [fight, curio]
@@ -75,15 +75,15 @@ curios:
   holds: [gold]
   rooms: [Main deck, Anchor winch deck]
   after: The piece of mast stands there with nothing but small holes all over it.
-- name: Cannon with a box
-  concept: A stubby bronze cannon on a wooden carriage, with a small locked box stuck fast in its mouth.
+- name: Fish cannon with box
+  concept: A stubby cannon shaped like a fat bronze fish, with a small locked box stuck fast in its wide open mouth.
   kind: thing
   skills:
   - [Ranged, shoots the box out with a tiny pinch of powder, Attack]
   - [Athletics, pulls the box out with one foot against the cannon, Work]
   holds: [loot box]
   rooms: [Bottom of the ship, Anchor winch deck]
-  after: The mouth of the cannon is empty.
+  after: The bronze fish gapes with an empty mouth.
 - name: Hungry mutineer
   concept: A broad-shouldered orc woman sitting with her ankles in irons on a long bar, for asking for biscuits without worms.
   kind: person
@@ -135,7 +135,7 @@ curios:
   kind: person
   skills:
   - [Doctor, "tells of some difficult wounds, and he treats everyone with delight", Talk]
-  - [Negotiation, "asks him politely for his help, and he jumps at the chance", Talk]
+  - [Leadership, "asks him to be the squad's own doctor for an hour, and he jumps at the chance", Talk]
   holds: [heals the squad]
   rooms: [Golden lion gun deck, Swinging table deck]
   after: He stands behind his empty table with rolled-up sleeves and a happy smile.
@@ -149,14 +149,14 @@ curios:
   rooms: [Fire pot store, "Officers' corridor"]
   after: The pistols stand there useless, with wet grey paste dripping out of every barrel.
 - name: Gunpowder barrel
-  concept: A fat barrel of gunpowder with a burning fuse in its lid, hissing and throwing sparks.
+  concept: A red gunpowder barrel with a flame painted on it, a long fuse wound twice around it and already burning at its end.
   kind: thing
   skills:
   - [Cooking, "pours the crew's soup over the fuse", Work]
   - [Melee, cuts the burning end off with one quick stroke, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Main deck, Fire pot store]
-  after: The barrel stands there quietly with a short black stump in its lid.
+  after: The barrel stands there quietly, and the end of its fuse is black and dead.
   classic: gunpowder barrel with a burning fuse
 - name: Lookout with a telescope
   concept: A catfolk man on a tall stool, peering through a long telescope with a whistle between his teeth, ready to give the alarm.

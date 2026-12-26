@@ -155,7 +155,7 @@ curios:
   - [Mining, knocks the glowing sign off with a pickaxe, Work]
   - [Magic, draws the lightning out of it until the sign is gone, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Stone avenue, Hill of poles, Mound chamber]
+  rooms: [Hill of poles, Mound chamber]
   after: The stone is plain and grey, and the lightning is gone.
 - name: Skull among candles
   concept: A horned skull on a flat stone in a ring of black candles, their smoke taking the shape of a demon.

@@ -109,7 +109,7 @@ curios:
   - [Tailoring, unpicks the glowing feathers without breaking one, Work]
   - [Lore, "knows a real firebird's feathers and picks them out", Work]
   holds: [material]
-  rooms: [Little theatre, Costume lane]
+  rooms: [Little theatre, "Painter's studio"]
   after: Only a plain cloth coat and the beaked mask are left on the stand.
 - name: Mask seller
   concept: A cheerful man holding a tall pole that is hung all over with painted masks for sale.
@@ -118,7 +118,7 @@ curios:
   - [Negotiation, bargains until he sells them all for half the price, Talk]
   - [Leadership, "orders masks for a whole company, at a company's price", Talk]
   holds: [goods]
-  rooms: [Mask gate, Market square]
+  rooms: [Mask gate, Masked fountain]
   after: He stands there happily with a bare pole.
 - name: Doll with a necklace
   concept: A wooden doll as big as a person in a blue gown and a white mask, with a pearl necklace round its neck.
@@ -172,7 +172,7 @@ curios:
   - [Spirit, frees the angry soul that is caught in it, Attack]
   - [Artistry, "paints a friendly face over it, and it becomes what it shows", Work]
   holds: ["danger: one injury"]
-  rooms: [Yard of broken masks, "Painter's studio"]
+  rooms: [Yard of broken masks, Little theatre]
   after: The mask hangs still on its stand, with a friendly face and a closed mouth.
   classic: cursed mask
 - name: Guard at the barrier
