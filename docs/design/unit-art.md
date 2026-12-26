@@ -714,7 +714,7 @@ Everything above holds for enemies except as the table "Who follows what" and th
 
 **Status (2026-12-24):** the guide is agreed and the pilot of 20 approved ("they look fine", pt 2273; [E-0653](../../experiments/E-0653-enemy-pilot-twenty-enemies-through-the-four-tables-drawn/README.md), page https://claude.ai/artifact/WMjX3VJcUUASykoSrh7cBu). **The concept table is written** (pt 2289): 35 factions of 96 in [E-0654](../../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/README.md) `table/`, 98 drawn (20 of them the splash only) and accepted by the designer (pts 2314, 2331; https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Samples are drawn to be kept (pt 2296): `drawn.json` there lists them, the pictures are in `/mnt/work/airaider-enemies-v6/`. **Table 2, the splashes, is written for all** (pt 2326, E-0654 `splash/`) and accepted (pt 2331). **Tables 3 and 4 for all are next, on their word (pt 2331);** bulk drawing still waits for it.
 
-**To come (D-1103 points 2697, 2701):** the Fae, a 36th faction in Unknown's place, have no rows yet.
+**Who each faction is:** [enemy-types.md](enemy-types.md) (locked, pt 2703). The Fae, a 36th faction in Unknown's place (pt 2697), have no rows here yet.
 
 **The set.** 35 factions × 16 archetypes × 3 ranks (normal, elite, boss), every combination, with two versions each: a man and a woman where it fits, otherwise two distinct ones (pt 1693). That is 96 a faction, 3,360 in all.
 
