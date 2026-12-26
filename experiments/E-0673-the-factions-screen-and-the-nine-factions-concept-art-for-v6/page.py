@@ -58,6 +58,10 @@ lay = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/r
 new = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/raw/pics/f2-{k}.png", f"f2-{k}", 2048, 90), t)}</figure>' for k, t, x in NEW)
 F3 = [('embassy', 'Painted: the embassy'), ('jarldom', 'Painted: a faction picked')]; PICK = json.load(open(H + '/pick.json')) if os.path.exists(H + '/pick.json') else {}
 f3 = ''.join(f'<figure><figcaption><b>{t}</b></figcaption>{pic(jpg(H + f"/raw/pics/{PICK[k]}.png", f"f3-{k}", 2048, 90), t)}</figure>' for k, t in F3 if k in PICK)
+from PIL import ImageDraw, ImageFont
+B = Image.new('RGB', (1920, 3 * 150), '#17110b'); G = ImageDraw.Draw(B)
+for i, k in enumerate('abc'): B.paste(Image.open(H + f'/raw/look/e-bar-{k}.png').convert('RGB').crop((0, 0, 1920, 110)), (0, i * 150 + 34)); G.text((10, i * 150 + 2), k.upper(), fill='#fbf0d8', font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 26))
+B.save(O + '/bars.jpg', quality=94)
 import shutil
 for x in ('embassy.html', 'art.js', 'spectral.woff2'): shutil.copy(H + '/mock/play/' + x, O)
 page = open(H + '/page.html').read().replace('<!--F3-->', f3).replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*SAMPLE*/', open(H + '/raw/quests/sample.json').read().replace('</', '<\\/')).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)

@@ -34,9 +34,15 @@ def tiers(put, f, key):
             c = im.crop((X3[i], t, X3[i + 1], b)); m = ink[t:b, X3[i]:X3[i + 1]]; m = np.pad(nd.binary_closing(np.pad(m, 8), iterations=4), 1); L, _ = nd.label(~m); m = (L != L[0, 0])[1:-1, 1:-1][8:-8, 8:-8]; L, _ = nd.label(m); z = np.bincount(L.ravel()); z[0] = 0; m = np.isin(L, np.flatnonzero(z > 900)); ys, xs = np.nonzero(m); bx = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)
             c.putalpha(Image.fromarray((nd.gaussian_filter(nd.binary_erosion(m).astype(float), .8) * 255).astype('u1'))); put(f'{key}{r * 3 + i + 1}', c.crop(bx), 90)
 
-def topbar(put, icon, sheet): # the game's top bar (D-1103 point 2656): one long paper strip whose lower edge is torn, and its woodcut icons; sheet is the workers' sheet, a picture with its edges cut free
-    a = np.asarray(sheet.convert('RGBA')).astype(float); a = a[-150:, 60:-60]; n = 90; w = np.linspace(0, 1, n)[None, :, None]; r = a
-    for k in range(1, 3):
-        b = a[:, ::-1] if k % 2 else a; r = np.concatenate([r[:, :-n], r[:, -n:] * (1 - w) + b[:, :n] * w, b[:, n:]], 1)
-    put('bar', Image.fromarray(r[:, :1960].clip(0, 255).astype('u1')), 92)
-    for k, n in dict(spring='Time / Spring', summer='Time / Summer', autumn='Time / Autumn', winter='Time / Winter', raid='Quest and route / Raid', hour='Time / Weeks left', morale='Company numbers / Morale', people='Company numbers / Manpower', terror='Company numbers / Terror', control='Company numbers / Control', held='Company numbers / Captives held', hurt='Company numbers / Injuries', sad='Company numbers / Bad mood', endw='Time / End week', cog='Menus and layers / Settings').items(): icon('b-' + k, n, 96)
+def topbar(put, icon, f, H=72): # the game's top bar (D-1103 point 2656), three to choose from: a paper with printed lines, b dark wood block, c paper between two carved bands. f has the three drawn one above another; the ends stay as drawn, the plain middle is laid on in mirrored pieces up to 1,920
+    im = Image.open(f).convert('RGB'); a = np.asarray(im).astype(int); L, _ = nd.label(nd.binary_closing((255 - a.min(2)) > 12, iterations=4)); B = sorted((s for s in nd.find_objects(L) if s[1].stop - s[1].start > 900), key=lambda s: s[0].start)
+    for k, s in zip('abc', B):
+        c = im.crop((s[1].start + 3, s[0].start + 3, s[1].stop - 3, s[0].stop - 3)); c = c.resize((round(c.width * H / c.height), H), Image.LANCZOS); a = np.asarray(c).astype(float); e = 260; m = a[:, e:-e]; n = 24; w = np.linspace(0, 1, n)[None, :, None]; r = a[:, :e + n]
+        def add(r, b): return np.concatenate([r[:, :-n], r[:, -n:] * (1 - w) + b[:, :n] * w, b[:, n:]], 1)
+        r = a[:, :c.width - e]; j = 1
+        while r.shape[1] < 1920 - e: r = add(r, m[:, ::-1] if j % 2 else m); j += 1
+        r = add(r[:, :1920 - e], a[:, -e - n:]); put('bar-' + k, Image.fromarray(r[:, :1920].clip(0, 255).astype('u1')), 94)
+    for k, n in dict(spring='Time / Spring', summer='Time / Summer', autumn='Time / Autumn', winter='Time / Winter', raid='Quest and route / Raid', hour='Time / Weeks left', gold='Company numbers / Gold', gem='Company numbers / Prestige', morale='Company numbers / Morale', people='Company numbers / Manpower', terror='Company numbers / Terror', control='Company numbers / Control', held='Company numbers / Captives held', hurt='Company numbers / Injuries', sad='Company numbers / Bad mood', endw='Time / End week', cog='Menus and layers / Settings').items(): icon('b-' + k, n, 96); icon('c-' + k, n, 96, '-r')
+
+def clean(put, ground, k, w, h, x=0, y=0): # a sheet cut straight from the great paper: its edge a hair uneven, a thin darker rim, no torn fibres
+    c = ground.crop((x, y, x + w, y + h)).convert('RGB'); a = np.asarray(c).astype(float); yy, xx = np.mgrid[:h, :w]; d = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)); a *= (1 - .16 * np.exp(-d / 5.))[..., None]; put(k, Image.fromarray(a.clip(0, 255).astype('u1')), 92)

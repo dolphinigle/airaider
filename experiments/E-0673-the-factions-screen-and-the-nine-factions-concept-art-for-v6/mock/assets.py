@@ -4,7 +4,7 @@ import numpy as np
 from scipy import ndimage as nd
 from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); IC = '../E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/'; W = json.load(open(IC + 'where.json')); ART = {}
-FR = glob.glob('../E-0675-*')[0] + '/'; sys.path.insert(0, FR + 'mock'); from parts import cards, strips, woodcut, tiers, topbar
+FR = glob.glob('../E-0675-*')[0] + '/'; sys.path.insert(0, FR + 'mock'); from parts import cards, strips, woodcut, tiers, topbar, clean
 def put(k, im, q=86): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_quality=85, method=4); ART[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 def icon(k, name, z=128, rim=''): put(k, Image.open(f'{IC}raw/cut/{W[name]}{rim}.webp').convert('RGBA').resize((z, z), Image.LANCZOS))
 F = json.load(open('raw/factions.json')); SH = dict(jarldom='Jarldom', kingdom='Kingdom', empire='Empire', isles='Isles', tribes='Tribes', bazaar='Bazaar', woods='Woods', throne='Throne', horde='Horde')
@@ -27,11 +27,8 @@ for k in ['embassy'] + [f['id'] for f in F]:
     if os.path.exists(p): im = Image.open(p).convert('RGB'); im.thumbnail((1600, 1600)); put('h-' + k, im, 84)
     else: print('not drawn', p)
 cards(put, IC + 'raw/paper/'); css = open(glob.glob('../E-0669-*')[0] + '/mock/play/paper-ground.css').read(); g = Image.open(io.BytesIO(base64.b64decode(re.search(r'--ground:url\(data:image/\w+;base64,([^)]+)\)', css)[1]))).convert('RGB'); put('page', g.crop((1150, 0, 1920, 1080)), 92)
-def sheet(k, big): # a sheet of E-0675's plate: the wide one at the bottom left, or the tall one at the right
-    im = Image.open(FR + 'raw/pics/pl-main-2.png').convert('RGB'); L, _ = nd.label(nd.binary_opening(np.asarray(im).astype(int).max(2) > 70, iterations=3)); B = nd.find_objects(L)
-    s = max(B, key=lambda x: x[0].stop - x[0].start) if big else max((x for x in B if x[0].start > 500), key=lambda x: x[1].stop - x[1].start)
-    c = im.crop((s[1].start, s[0].start, s[1].stop, s[0].stop)); m = nd.binary_fill_holes(np.asarray(c).max(2) > 70); m = nd.gaussian_filter(nd.binary_erosion(m, iterations=2).astype(float), .8); c.putalpha(Image.fromarray((m * 255).astype('u1'))); c = c.resize((round(c.width * 1920 / 1672), round(c.height * 1920 / 1672)), Image.LANCZOS); put(k, c, 93); big or topbar(put, icon, c)
-sheet('sheet', 0); sheet('tall', 1); put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
+clean(put, g, 'sheet', 1156, 234, 0, 846); clean(put, g, 'narrow', 110, 682, 300, 100); clean(put, g, 'line', 492, 74, 500, 300); topbar(put, icon, 'raw/pics/tb-1.png')
+put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
 if os.path.exists('raw/pics/st-embassy.png'): strips(put, 'raw/pics/st-embassy.png')
 if os.path.exists('raw/pics/wc-embassy.png'): woodcut(put, 'raw/pics/wc-embassy.png')
 if os.path.exists('raw/pics/tu-embassy-1.png'): tiers(put, 'raw/pics/tu-embassy-1.png', 'w-c')

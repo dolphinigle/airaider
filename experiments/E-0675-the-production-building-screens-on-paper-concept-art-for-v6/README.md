@@ -45,3 +45,5 @@ What the screen shows is settled (E-0642, points 2174 to 2210): the crew, the su
 **Lesson:** a screen of data is best concept-arted as a working page: drawn blank papers, woodcuts and icons with the facts set by code. No number was ever wrong, a layout was changed in minutes, and the second building showed at once where the frame gets tight.
 
 **After the verdict (point 2656):** gold and Prestige taken off the sheet; the game's top bar on paper above (68 px), the close button at the end of the tabs. Pictures saved again. Page version `1798260498-f087`.
+
+**Clean-cut paper and new top bars (point 2662):** the workers' sheet is cut straight with a printed double line; the torn top bar was turned down, three new ones wait in E-0673. The saved pictures still show the torn paper: save them again once a bar is picked.

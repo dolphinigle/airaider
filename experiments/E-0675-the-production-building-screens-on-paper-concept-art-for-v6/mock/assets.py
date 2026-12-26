@@ -3,7 +3,7 @@ import base64, glob, io, json, os, re, shutil, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; IC = X('0670'); W = json.load(open(IC + 'where.json')); ART = {}
-from parts import cards, strips, woodcut, tiers, topbar
+from parts import cards, strips, woodcut, tiers, topbar, clean
 def put(k, im, q=88): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_quality=88, method=4); ART[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 def icon(k, name, z=144, rim=''): put(k, Image.open(f'{IC}raw/cut/{W[name]}{rim}.webp').convert('RGBA').resize((z, z), Image.LANCZOS))
 for g in 'vegetables grain flax fruit flowers smokeleaf mandrake'.split(): icon('t-' + g, 'Goods tiles / Farm: ' + g.capitalize(), 330); icon('g-' + g, 'Goods / ' + g.capitalize())
@@ -15,8 +15,7 @@ cards(put, IC + 'raw/paper/')
 U = json.load(open(X('0642') + 'mock/units.json'))
 for u in ('ama', 'garrow', 'ursa'): put('u-' + u, Image.open(f"../../v5/public/img/units/{U[u]['pic']}-face.webp").convert('RGBA').resize((420, 420), Image.LANCZOS), 90)
 css = open(X('0669') + 'mock/play/paper-ground.css').read(); g = Image.open(io.BytesIO(base64.b64decode(re.search(r'--ground:url\(data:image/\w+;base64,([^)]+)\)', css)[1]))).convert('RGB'); put('page', g.crop((1150, 0, 1920, 1080)), 92)
-im = Image.open('raw/pics/pl-main-2.png').convert('RGB'); a = np.asarray(im).astype(int).max(2); L, _ = nd.label(nd.binary_opening(a > 70, iterations=3)); s = max((x for x in nd.find_objects(L) if x[0].start > 500), key=lambda x: x[1].stop - x[1].start)
-c = im.crop((s[1].start, s[0].start, s[1].stop, s[0].stop)); m = nd.binary_fill_holes(np.asarray(c).max(2) > 70); m = nd.gaussian_filter(nd.binary_erosion(m, iterations=2).astype(float), .8); c.putalpha(Image.fromarray((m * 255).astype('u1'))); c = c.resize((round(c.width * 1920 / 1672), round(c.height * 1920 / 1672)), Image.LANCZOS); put('sheet', c, 93); topbar(put, icon, c)
+clean(put, g, 'sheet', 1156, 234, 0, 846); topbar(put, icon, glob.glob('../E-0673-*')[0] + '/raw/pics/tb-1.png')
 strips(put, 'raw/pics/st-farm.png')
 woodcut(put, 'raw/pics/wc-farm.png'); put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
 tiers(put, 'raw/pics/tu-c-2.png', 'w-c')
