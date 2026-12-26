@@ -62,4 +62,16 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 
 **Round 8 (point 2854): accepted, and the main screen's painting saved.** `page-jobs-1` (Codex, 147 s). The designer saw "checkboxes" on some icons: tier III's banner and the toggle plate shared the class `.t3`, so sixteen banners were empty teal squares in the mock since round 4 and in the painting. The plate is `.tgl` now, `shots.mjs` checks every banner. `page-jobs-1b` is the repaint; `mock/banners.py` lays only its sixteen banners into the accepted painting -> `page-jobs-1c` -> `docs/img/concept-art/screens/jobs-1-main.jpg`. The other states (`page-jobs-2, 3, 4, 6, 7, 8` = the mock's tabs) take 1c for the finish.
 
-**Next, on the designer's word:** the layout refined, painted whole; then the Jobs layer.
+**The other six paintings** (`page-jobs-2, 3, 4, 6, 7, 8`, about 150 s each, Codex): on the page as painted tabs, waiting for the designer. Haiku against the plans: they match; painting 4 misspells three names on the cards (Ulla, Tariq, Osric), which the game writes itself.
+
+**Round 9 (point 2859): the Jobs layer over the fort, new** (tabs "Layer: ..." of the same page; round 1's is in `mock/round1/`). `mock/fort.mjs` renders the fort with nobody in it, near and far. *All Claude's, to be judged:*
+
+- **On each room one plate** at its top left (icon, name, the Jobs screen's number, red when short) and **its workers as small cards standing on the floor**, the accepted cards in small with their level; a dashed gold card = a free place. The people themselves are hidden, their cards stand in for them.
+- **Round it the fort's own:** the twelve menus at the left, the layer switch, the goods column at the right (it moves as people move), the row of cards with its filters (none, one or two rows; with two the fort steps back so no room is covered). No End week.
+- **Somebody in hand:** green rooms with what they would add, gold the best, the rest dark. Drags go room to room, onto another worker (they swap when both can), to the row (no job), from the row.
+- **A room or a free place pressed:** the goods column gives way to that room (picture, work, big cards, its goods); the row below shows only who could work there, those without a job first, then the most added; a press puts them to work and the room stays open.
+- **Left out on purpose** ("less efficient is fine"): tiles, toggles and upgrades, one press away under Look inside (the accepted page); buildings outside the view need the fort moved. "View all jobs" opens the Jobs screen.
+
+`node mock/playlayer.mjs [url]` plays it (17 checks); `shots.mjs 14,15,16,17,18` finds nothing out of place (it lists cards cut by the row's edge, which are not seen). *In the mock only:* the menus and the other layers do nothing; the fort cannot be moved.
+
+**Next, on the designer's word:** the layer refined, then painted whole.

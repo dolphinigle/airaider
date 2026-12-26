@@ -17,6 +17,6 @@ load = ("const URLS=window.URLS={},PIC=/i\\/([\\w,-]+)\\.webp/g,fix=s=>s.replace
  "const G=document.getElementById('g'),set=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');Object.defineProperty(G,'innerHTML',{set(v){set.set.call(G,fix(v))},get(){return set.get.call(G)}});G.insertAdjacentHTML=(w,v)=>Element.prototype.insertAdjacentHTML.call(G,w,fix(v));"
  "const pack=async i=>{const d=await(await fetch('p'+i+'.json')).json();for(const k in d){const s=atob(d[k]),a=new Uint8Array(s.length);for(let j=0;j<s.length;j++)a[j]=s.charCodeAt(j);URLS[k]=URL.createObjectURL(new Blob([a],{type:'image/webp'}))}css.textContent=fix(CSS)};"
  "const go=async()=>{let n=0;const say=document.getElementById('say');say.textContent='Loading the pictures…';await Promise.all(Array.from({length:need},(_,i)=>pack(i).then(()=>{say.textContent=`Loading the pictures… ${++n} of ${need}`})));start();for(let i=need;i<all;i++)await pack(i);draw()};")
-js = ''.join(T(f) + '\n' for f in ('data.js', 'game.js'))
+js = ''.join(T(f) + '\n' for f in ('data.js', 'fort.js', 'game.js'))
 open(O + '/index.html', 'w').write(body + '<script>' + js + load + 'function start(){' + run + '}\ngo().catch(e=>{document.getElementById("say").textContent="The pictures did not load: "+e.message});</script></body></html>')
 print(need, 'of', len(packs), 'first;', [len(p) for p in packs], [os.path.getsize(f'{O}/p{i}.json') >> 20 for i in range(len(packs))], 'MB; page', os.path.getsize(O + '/index.html') >> 10, 'KB')
