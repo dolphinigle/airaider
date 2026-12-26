@@ -162,8 +162,8 @@
 | **Part done** | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn |  |
 | **Part done** | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own | Paper.tsx:236 |
 | **To do** | Calendar | The year in seasons and weeks, what is known to come |  | The paper has twelve weeks as a strip | Paper.tsx:267 |
-| Done | Morale | Every good of every need, who is held back | `screens/mood-1-morale.jpg` |  | Needs.tsx:420 |
-| Done | Terror | The same for thralls, Control against Defiance | `screens/mood-2-terror.jpg` |  | Needs.tsx:422 |
+| Done | Morale | Every good of every need, who is held back | `screens/mood-1-morale.jpg`, `screens/mood-3-morale-tier-vi.jpg` |  | Needs.tsx:420 |
+| Done | Terror | The same for thralls, Control against Defiance | `screens/mood-2-terror.jpg`, `screens/mood-4-terror-tier-vi.jpg` |  | Needs.tsx:422 |
 
 ## Prestige
 
