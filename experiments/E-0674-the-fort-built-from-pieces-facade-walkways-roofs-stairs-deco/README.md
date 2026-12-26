@@ -92,12 +92,22 @@ The room style is accepted. "Dark" on the page: Borders only (opens with it), Wh
 
 **The designer: "whole room is better" (point 2660)**, so the page opens with it; the choice becomes a toggle in the game's fort screen later (FT-137).
 
+### Round 7 (point 2669): roofs by their neighbours, joins, ends, ground
+
+Looked at close up, the concept picture's edges are handsome because everything overlaps: eaves hang past the posts, beam ends are lashed, walkways stick out on a bracket, grass hangs over the rock, boulders stand in front of the lowest floor. 18 new sheets on the subscription, about a minute each, one try each but the wide gable (its first came back 3:1; the prompt now names the plan's shape). They agree with their plans over 93 to 99.9% of the picture (six measured).
+
+- **The pieces:** `roofs.py` (plans and prompts), `round7.sh <id> ...` (draws), `fitcheck.py`, `pieces3.py [roofs|side|ground|loose]` (cuts, `raw/kit/kit3.json`, in the page's own size), `ground3.py` (the long ground picture).
+- **The rules:** `page4.html` `roofs()`, `end()`, `earth()`, `stairsNow()`, `banners()`: every roof, end and edge follows from which rooms are built. The tables are in `how4.html`. `build4.py` has the room for every place and the six outlines.
+- **Wide roofs** are drawn a column at a time and joined at an upright on the seam; wide gables use their left side mirrored.
+- **Checks:** `gaps.mjs` (magenta sky, solid rooms: closed-in magenta is a gap): it found magenta flecks in the rock and a sliver of sky between the double posts, both fixed; what is left is true openings between stakes, fence rails and banner cords, read from their places, not looked at. `try4.mjs` on the packed copy: all shapes, 40 random adds and removals, phone widths, no errors. `near4.mjs` and `asknear.py`: twelve joins, one narrow question each to Haiku, 5 to 7 of 10. It still names the straight cut of a walkway's end and rock against posts. Wide shots are useless to it.
+- **Not done:** details by kind and decorations are still round 1's rougher drawings; five workers not moved per picture; speed not measured again.
+
 ## Next
 
-**START HERE: make the whole fort look nicer, "the details like roofs, joins, etc" (point 2660).** The rooms' style is done with: big and bold, 6:3, rim light, whole room darkened. No room is drawn until the fort's look is accepted (point 2655).
+**START HERE: the designer's look at round 7** (https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z). No room is drawn until the fort's look is accepted (point 2655). The rooms' style is settled: big and bold, 6:3, rim light, whole room darkened.
 
-1. Set the fort beside the concept pictures (concept-art.md; `raw/page/k/concept.webp` is on the page) and list what is less handsome: roofs, the joins of post, beam, roof and walkway, ends, ground line. Show the designer that list with ONE improved piece, not a full set.
-2. The rougher pieces from round 1 still to redraw in the clean line: details by kind, decorations, palisade outside, ivy.
-3. Then the 101 tier 1 rooms (`styles.py wide()` has the words; each room needs its own dark wall colour; right with 1, 2 and 5 workers, two the usual), then the method into scene-art.md and place-art.md, then tiers 2 to 6 of the frame (17 sheets each).
+1. What the designer names in the roofs, joins, ends and ground.
+2. The details by kind and the decorations redrawn in the clean line, one sheet first.
+3. **The rooms' size (point 2674): the designer wants about 2048 x 1024.** Codex gives 1774 x 887 at 6:3 and cannot be told a size; the paid API can. Ask which before drawing. Then the 101 tier 1 rooms (`styles.py wide()` has the words; each room needs its own dark wall colour; right with 1, 2 and 5 workers, two the usual), then the method into scene-art.md and place-art.md, then tiers 2 to 6 of the frame (about 22 sheets each).
 
-How to build and look: `python3 build3.py` (from `page3.html`; the fort, stairs and hangings are lists at its top), `python3 pack.py <out> bold`, `shots2.mjs`, `dark.mjs`, `try2.mjs`, `crew.mjs`. The pieces: `plan.py` (flat plans), `draw.sh` (Codex subscription), `cut.py`, `pieces.py` then `pieces2.py` (never at once). `raw/page/k/pennon.webp` was recoloured by hand: `pieces2.py` would undo it.
+How to build and look: `python3 build4.py`, `python3 pack4.py <out>`, then `gaps.mjs`, `shots4.mjs`, `near4.mjs`, `try4.mjs` (about a minute alone, not beside another browser). Older pieces: `plan.py`, `pieces.py` then `pieces2.py` (never at once). `raw/page/k/pennon.webp` was recoloured by hand: `pieces2.py` would undo it.

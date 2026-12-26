@@ -1,0 +1,97 @@
+# Tables: how content tables and art prompts are written (the core document)
+
+Read this before designing or filling ANY content table (places, curios, units, enemies, rooms, events, relics, icons) or writing its art prompts: the concept comes first, one plain sentence a row.
+
+**Accepted (D-1103 point 2665: "ok looks good. pls save it and record so that when you design tables you know to look this up").** The designer asked for it (point 2663: "i think we should create a CORE document for how to write tables") after a locations table with a landmark, colours and signs on every row: "i think you overspecced it? ... i think what you are missing is the CONCEPT?". Drawn from every table made so far; the page the designer read, with more samples: https://claude.ai/artifact/JjHxqKhZD5JQzFfUzC9Epa (source: E-0676 `guide/index.html`). What is particular to one kind is on its own page: [unit-art.md](unit-art.md), [place-art.md](place-art.md), [events.md](events.md), [prompts.md](prompts.md) for texts, [art.md](art.md) for pictures. Where an older page disagrees on how a table is made, this one holds.
+
+**Before a table for something an older version already had, read how that version made it** (pt 2668: "i think you must first look how we generated the room / locations in v5, there are some useful things there too"): its brief, its accepted rows, the designer's points on it.
+
+## The eight rules
+
+1. **Start with the concept.** One plain sentence that says what the thing is. Everything else in the row comes from it.
+2. **Agree on the concepts alone** (pt 1750). No details, numbers or picture words until the concept table is accepted.
+3. **One table answers one question.** What is it? Then: what is in it? Then: how is it painted? Never all in one pass.
+4. **No column that forces an answer.** If some rows have no natural answer, the column is optional or gone.
+5. **It makes sense before it is different** (pts 1733, 1735). Nothing odd is added to be interesting or unique.
+6. **One writer, side by side** (pts 1749, 1751). An AI plans a whole group together. Code never picks or joins the words; it only counts.
+7. **Plain names** (pt 2413). Somebody who hears only the name knows what it is.
+8. **Short prompts** (pts 1764, 2401, 2471). Say what the thing is, then let the painter do the rest.
+
+## What a concept is
+
+| Table | The concept answers | An accepted one |
+|---|---|---|
+| Units | Who is this person? | A composed elf engraver who cuts silver patterns into armour without one wasted stroke. |
+| Enemies | Who is this enemy? | Mistress of the war beasts, who commands a colossal pale elk with bronze-tipped antlers. |
+| Rooms, places | What does this place look like? The shape of the space first | A grey stone hall with a small raised stage for musicians, round tables facing it, and an iron-trimmed bar at one side. |
+| Events | What happens, and why? | {A} was about to give all her savings to a wandering holy man, and {B}, who trusts nobody, pulled off his false beard. |
+| Relics | What object is it? | Stuffed Bear: a small, floppy brown cloth bear with round ears, one black button eye and one big red one, a worn cream belly and a neat patch on its knee. |
+| Icons | What one thing is drawn? | Deceitful: a green snake, coiled, its tongue out. |
+| Curios | What do I see, and what would I do with it? | *Sample shown with this guide:* a cage of thick logs with an angry red-haired fighter inside, holding the bars. |
+
+**Not a concept:**
+
+| Mistake | What was written | The designer | What replaced it |
+|---|---|---|---|
+| A form to fill in | Library: life there; the one thing only this building has; the shape; five things people do | "that looks terrible. dont most do this by setting the concepts first" (pt 2462) | one sentence on what it looks like |
+| A story | "They are digging a way out with a spoon" | "we are designing building images, not events" (pt 2465) | A big cage of tied logs in a dug-out cellar, with straw beds around a small fire. |
+| A list of parts | "Dark blue-grey stone behind iron bars. Chains on the wall, iron bunks, a heavy lock." | "why is the prison so lackluster" (pt 2456) | A grey stone cell with four iron bunks behind iron bars, and through the barred gate at its back a long corridor of more cells. |
+| A sign to work out | Patient: a grey heron | "looksl ike slow" (pt 2600) | an hourglass |
+| Odd, to be interesting | bookbinders stitch a thrall into a harness | "interesting should instead means its RELATED to who they are and MAKES SENSE" (pt 1735) | an idea from who the person is |
+| A required special feature | a landmark on every place | "like forests dont have it?" (pt 2663) | nothing: if a place has one, its concept says so |
+
+## The chain
+
+| | 1. Concept | 2. Details | 3. Picture | 4. Prompt |
+|---|---|---|---|---|
+| Units | who, with a rough body and outfit idea | face, clothes, gear, personality | pose and place, then each sprite | code adds the shared lines |
+| Enemies | who, what it wears | look, clothes, weapon | pose and place, then each sprite | the same |
+| Fort rooms | the space, then what it looks like | mood in a few words, four of its things | where people stand; the art text in the writer's own words | the same |
+| Quest rooms (pt 2668) | what it looks like | what the squad stands on, outdoors or indoors, what it can hold (fight, curio, boss); never a mood or a list of things: it is a combat place | the art text | the same |
+| Events | what happens and why, trigger, effect | title and story | who, place, mood, hour, view | the same |
+| Relics | object, name, story, look | | | only the look is sent |
+| Icons | what is drawn | | | the same |
+
+A small thing needs a short chain. What the game needs (trigger, stars, skill, reward) are facts: every row has them, and they never replace the concept.
+
+## Columns
+
+Ask of every column: **would every row have a natural answer?** Tried and dropped: a colour for each room (pt 1877), a keepsake for each thrall (pt 1745: "having a forced keepsake always is weird"), "one thing you recognise them by" for enemies (pt 2265), an object kind for each relic (pts 2587, 2588), visible upgrades in a room (pt 2467), a mood and a list of things for a quest room (pt 2668), a landmark, colours and signs for each location (pt 2663). Fine on only some rows: a piece in front of people, background guests, a special place to stand.
+
+## Variety
+
+- **Plan the group together:** a repeat found in the plan costs one line.
+- **Shares are a guide** (pt 1757: "should be close ish to that but not necessarily exact"). The right idea beats an exact count.
+- **A common thing may come back** (pt 2601: "its fine for an object to come up in more as long as no TWO of them are similar"). Ten chests are fine if they are ten different chests.
+- **Never demand that everything is unique.** v5's newest 130 places were checked only for being different, never for making sense ("The red frost lien"), and code joined prefix, thing and material into more than half of their curios ("Shieldrealm cobbler rash wheel").
+- **Then read across all groups:** each enemy faction looked fine alone, and 10% of the enemies stood in two (E-0654).
+
+## Names
+
+Common words; no metaphors, made-up or rare words, no formula word on most of them ("all is just too much", pt 2419). Read each name without its description, by eye: an AI reader is too kind and once passed the poetic names too.
+
+## Art prompts
+
+Order: what the picture is and its size; the concept, in the writer's own words; "make it richly detailed, the things named are only a few of them"; people, if any; the shared style lines word for word; technical lines last. An accepted room prompt whole: E-0648 `raw/concepts/prompts2/minstrels-taproom.txt` (its own part about 65 words, the whole about 285).
+
+- An AI writes the words about the thing; code only adds the shared lines (pt 2467).
+- Say it once. Name the material, never design it (pt 2401). Never say where things go, unless that is the idea itself (pt 2471).
+- Say what a creature is made of, or it comes out as a person in a costume (pt 2309).
+- No example picture attached for a place, except a plain grey one for people's size (pt 1877).
+
+## The order of work
+
+| Step | What is made | What the designer sees |
+|---|---|---|
+| 1 | what the tables are, with a few worked rows | the plan |
+| 2 | a few concepts from every group, never one group in full | the sentences only |
+| 3 | all concepts, read for sense and repeats inside each group, then across all | the table |
+| 4 | details and picture words for a few rows | those rows |
+| 5 | ONE picture; if it is good, three or four very different ones | the pictures |
+| 6 | the rest written, then drawn | a random handful |
+
+**Checks:** code counts and finds missing or doubled things; a fresh reader who knows nothing of the project checks sense; another looks for rows that would give the same picture; Haiku looks at pictures. A fault is fixed at the step where it began, never by one more rule in the prompt.
+
+## The next table: quest locations and curios (step 2)
+
+The slots are enemy and land; the writer adds only a **name** and a **concept**. The designer accepted these as the right kind (point 2665): **The hunting woods** (Beasts, wilderness): "A bright birch forest with fallen trunks, ferns and wide animal trails." **The snowed-in inn** (Zombies, mountains): "A big wooden mountain inn, buried in snow up to its windows, with its front door broken in." Once the locations are agreed, their rooms follow as combat places (pt 2668; the quest rooms' line in [the chain](#the-chain)), **and their curios are designed with them, in one go by one writer, since the two are interlocked** (pts 206, 2672): a curio's row is its concept, with its 1 to 4 skills, what it holds and its two rooms beside it, and each room shows the curios that can stand in it (v5's rules for both: E-0398 `curios/BRIEF.md`). State: [E-0676](../../experiments/E-0676-quest-locations-and-curios-for-v6-the-tables-the-art-styles-/README.md).

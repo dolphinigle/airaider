@@ -1,0 +1,97 @@
+"""Round 7's kit: roofs for one to three columns, the fort's ends, the ground.  python3 pieces3.py [part ...] -> raw/page/k/<piece>.webp, raw/kit/kit3.json: [width, height, ax, ay] in the page's own size (a column is 1440), (ax, ay) = the point that sits on its place"""
+import sys, os, json, numpy as np; from PIL import Image; from scipy import ndimage as N; from multiprocessing import Pool
+import cut as C, roofs as RF; from magenta_key import key as KEY
+H, O, W = C.H, C.H + '/raw/page/k', 1440; R = np.random.default_rng(5)
+def load(i):   # the sheet without its magenta, at its plan's size
+    a = np.asarray(Image.open(f'{H}/raw/pics/{i}.png').convert('RGB')); r = KEY(a); r = np.asarray(r[0] if isinstance(r, tuple) else r).copy(); r[..., 3][r[..., 3] < 12] = 0
+    return Image.fromarray(r.astype('uint8'), 'RGBA').resize(Image.open(f'{H}/raw/plan/{i}.png').size, Image.LANCZOS)
+def med(im, box=None): a = np.asarray(im.crop(box) if box else im).astype(float); s = a[..., 3] > 200; return np.median(a[s][:, :3], 0)
+def like(im, have, want): a = np.asarray(im).astype(float).copy(); a[..., :3] = np.clip(a[..., :3]*np.clip(want/have, .72, 1.3), 0, 255); return Image.fromarray(a.astype('uint8'), 'RGBA')
+def save(im, n, ax, ay, K, q=92): im.save(f'{O}/{n}.webp', quality=q, method=4); K[n] = [im.width, im.height, round(ax, 1), round(ay, 1)]
+def noise(h, w, s): n = N.zoom(R.normal(size=(h//s+3, w//s+3)), s, order=1)[:h, :w]; return n/n.std()
+def melt(im, l=0, t=0, r=0, b=0):   # rock melts into rock along a ragged line
+    a = np.asarray(im).astype(float).copy(); h, w = a.shape[:2]; y, x = np.mgrid[:h, :w].astype(float); q = np.full((h, w), 9.)
+    for v, n in ((x, l), (w-1-x, r), (y, t), (h-1-y, b)):
+        if n: q = np.minimum(q, v/n)
+    a[..., 3] *= np.clip((q-.45+.16*noise(h, w, 34)+.05*noise(h, w, 9))*3.2, 0, 1); return Image.fromarray(a.astype('uint8'), 'RGBA')
+TIMBER = lambda: med(Image.open(O + '/brace-a.webp').convert('RGBA'), (300, 8, 980, 44))
+def roofs():
+    T = json.load(open(H + '/raw/kit/roofs.json')); K = {}; bay = {}; want = TIMBER()
+    for s, parts in T.items():
+        if not os.path.exists(f'{H}/raw/pics/{s}.png'): print('no', s); continue
+        im = load(s); have = np.mean([med(im, (300, y+8, 1370, y+38)) for *_, y in parts], 0); im = like(im, have, want); print(s, 'beam', have.round(), '->', want.round()); a = np.asarray(im)[..., 3] > 100; ys = sorted(y for *_, y in parts)
+        for r, c, ox, y in parts:
+            up = max([v for v in ys if v < y], default=-200)+90 if len(parts) > 1 else 0; lo = y+(96 if r[0] != 'f' else 60); q = a[y-26:y+80, 300:1370].mean(1) > .9; e = np.flatnonzero(q); foot = y-26+e[-1] if len(e) else y+46; bay[r, c] = (im.crop((0, max(0, up), 1672, min(941, lo))), ox, foot-46-max(0, up))
+    for r in sorted({k[0] for k in bay}):
+        n = int(r[-1]); half = r == 'gable-2'; got = [c for c in range(n) if (r, c) in bay]
+        P = {c: bay[r, c] for c in got}
+        if r in ('gable-2', 'gable-3') and 0 in P: g, ox, y = P[0]; P[n-1] = (g.transpose(Image.FLIP_LEFT_RIGHT), 1672-ox-W, y)
+        if len(P) < n: print('part', r, sorted(P)); continue
+        X0, Y0, w, h = 190, 800, n*W+380, 900; out = np.zeros((h, w, 4)); 
+        for c in range(n):
+            g, ox, y = P[c]; a = np.asarray(g).astype(float); m = np.ones(a.shape[1]); x = np.arange(a.shape[1])-ox
+            if c > 0: m *= np.clip((x+16)/32, 0, 1)
+            if c < n-1: m *= np.clip((W+16-x)/32, 0, 1)
+            if r[0] in 'lf' and c == 0: m *= x >= 0
+            if r[0] == 'f' and c == n-1: m *= x < W
+            px, py = X0+c*W-ox, Y0-y; sx = max(0, -px); a, m = a[:, sx:], m[sx:]; px = max(px, 0); a, m = a[:, :w-px], m[:w-px]; t = max(0, -py); a = a[t:]; py = max(py, 0)
+            z = out[py:py+a.shape[0], px:px+a.shape[1]]; al = a[..., 3:]*m[None, :, None]/255; z[..., :3] = np.where(z[..., 3:]+al > 0, (z[..., :3]*z[..., 3:]+a[..., :3]*al)/np.maximum(z[..., 3:]+al, 1e-6), 0); z[..., 3:] = z[..., 3:]+al
+        for c in range(1, n):   # how far the two sheets' roof edges lie apart on the seam
+            t = [np.flatnonzero(np.asarray(P[k][0])[:, P[k][1]+x, 3] > 128) for k, x in ((c-1, W-60), (c, 60))]; print(r, 'seam', c, 'roof tops', [int(v[0]-P[k][2]) if len(v) else None for v, k in zip(t, (c-1, c))])
+        out[..., 3] = np.clip(out[..., 3], 0, 1)*255; x = np.arange(w)-X0
+        if r[0] in 'lf': out[..., :3] *= (1-.5*np.clip(1-(x-30)/330, 0, 1)**1.6)[None, :, None]   # the taller wall's shade on the roof beside it
+        if r[0] == 'f': out[..., :3] *= (1-.4*np.clip(1-(n*W-30-x)/260, 0, 1)**1.6)[None, :, None]
+        if r[0] == 'l':   # nothing sticks up over the roof beside the wall
+            yy = np.arange(h)-Y0; ln = np.array([RF.y_at(r, max(0, min(n*W+140, v))) for v in x]); out[..., 3] = np.where((yy[:, None] < ln[None]-12) & (x[None] < 170), 0, out[..., 3])
+        im = Image.fromarray(out.astype('uint8'), 'RGBA'); b = im.getbbox(); save(im.crop(b), 'r-'+r, X0-b[0], Y0-b[1], K)
+    return K
+def side():
+    im = load('side'); K = {}; want = med(Image.open(O + '/post-a1.webp').convert('RGBA'), (40, 200, 84, 700)); have = med(im, (616, 980, 664, 1180)); print('side', have.round(), '->', want.round()); im = like(im, have, want); a = np.asarray(im).copy(); z = a[150:1420, 560:620]; k = z[..., 3:]/255.; z[:] = np.concatenate([z[..., :3]*k+np.array([58, 34, 32])*(1-k), np.full(k.shape, 255.)], -1).astype('uint8'); im = Image.fromarray(a, 'RGBA')   # no sky between the two posts
+    c = im.crop((420, 40, 941, 400)); save(c, 'side-top', 640-420, 330-40, K)
+    j = a.copy(); j[886:, 688:] = 0; j[:760, 688:] = 0; j = Image.fromarray(j, 'RGBA').crop((420, 740, 720, 1000)); jj = np.asarray(j).astype(float).copy(); jj[..., 3] *= np.clip((300-np.arange(300))/24, 0, 1)[None]*np.clip((260-np.arange(260))/30, 0, 1)[:, None]*np.clip(np.arange(260)/12, 0, 1)[:, None]; save(Image.fromarray(jj.astype('uint8'), 'RGBA'), 'side-joint', 220, 799-740, K)
+    f = a.copy(); f[:, 716:] = 0; f = np.asarray(Image.fromarray(f, 'RGBA').crop((470, 1240, 720, 1606))).astype(float).copy(); f[..., 3] *= np.clip(np.arange(366)/30, 0, 1)[:, None]; save(Image.fromarray(f.astype('uint8'), 'RGBA'), 'side-foot', 170, 1590-1240, K)
+    p1 = np.asarray(im.crop((500, 400, 692, 770))).astype(float); p2 = np.asarray(im.crop((500, 975, 692, 1410))).astype(float); h = 735; o = np.zeros((h, 192, 4)); o[:370] = p1; m = np.clip(np.arange(435)/70, 0, 1)[:, None, None]; q = o[h-435:]; q[:] = np.where(np.arange(435)[:, None, None] < 70, q*(1-m)+p2*m, p2); o[:, 184:] = 0; save(Image.fromarray(o.astype('uint8'), 'RGBA'), 'side-post', 140, h-20, K)
+    for n, box, ax, ay in (('finial', (90, 45, 210, 335), None, 330), ('stub', (70, 540, 292, 850), 330-38, 599), ('newel', (85, 1245, 255, 1600), None, 1590)):
+        c = im.crop(box); b = c.getbbox(); c = c.crop(b); save(c, n, c.width/2 if ax is None else ax-box[0]-b[0], ay-box[1]-b[1], K)
+    return K
+def ends(n, src, w, K):   # the last bit of a walkway, with its cut face
+    im = Image.open(f'{O}/{src}.webp').convert('RGBA').crop((300, 0, 300+w, 400)); im = im.crop(im.getbbox()); a = np.asarray(im).astype(float).copy(); x = np.arange(a.shape[1]); a[..., :3] *= np.where(x < 5, .3, np.where(x < 22, .78, 1))[None, :, None]; return Image.fromarray(a.astype('uint8'), 'RGBA')
+def solid(im):
+    a = np.asarray(im).astype(float).copy(); m = a[..., 3] > 128; h = N.binary_fill_holes(m); t = h & (a[..., 3] < 255); k = a[..., 3:]/255; b = a[..., :3]*k+np.array([44, 26, 36])*(1-k); a[t, :3] = b[t]; a[t, 3] = 255; return Image.fromarray(a.astype('uint8'), 'RGBA')
+def crevice(im, lip=0):   # dark where the rock meets the timber, and under the turf's overhang
+    a = np.asarray(im).astype(float).copy(); x = np.arange(a.shape[1]); y = np.arange(a.shape[0]); m = 1-.42*np.clip((x-470)/150, 0, 1)[None, :]*np.ones((len(y), 1))
+    if lip: m = np.where(y[:, None] < 250, 1, m); m *= 1-.4*np.exp(-((y-330)/70.)**2)[:, None]*(y > 262)[:, None]
+    g = a[..., 1] > a[..., 0]*1.02; m = np.where(g, 1, m); a[..., :3] *= m[..., None]; return Image.fromarray(a.astype('uint8'), 'RGBA')
+def ground():
+    K = {}; want = np.array([112, 82, 86.])
+    rock = lambda im, box: like(im, med(im, box), want)
+    r1 = solid(load('g-rim1')); lip = np.asarray(r1).astype(float); q = np.asarray(rock(r1, (0, 700, 560, 1600))).astype(float); t = np.clip((np.arange(1672)-330)/120, 0, 1)[:, None, None]; r1 = Image.fromarray((lip*(1-t)+q*t).astype('uint8'), 'RGBA'); save(melt(crevice(r1.crop((0, 0, 760, 1672)), 1), b=220), 'rim-1', 640, 125, K, 88)
+    if os.path.exists(H+'/raw/pics/g-rim2.png'): save(melt(crevice(rock(solid(load('g-rim2')), (0, 200, 560, 1500)).crop((0, 0, 760, 1672))), l=240, t=170, b=200), 'rim-2', 640, 0, K, 88)
+    a = np.asarray(Image.open(f'{O}/rim-1.webp').convert('RGBA')).astype(float).copy(); m = np.asarray(melt(Image.new('RGBA', (760, 1672), (0, 0, 0, 255)), l=240))[..., 3]/255.; k = np.clip((np.arange(1672)-300)/160, 0, 1)[:, None]; a[..., 3] *= m; Image.fromarray(a.astype('uint8'), 'RGBA').save(f'{O}/rim-1.webp', quality=88, method=4)
+    f = rock(solid(load('g-floor')), (0, 380, 1672, 900)); save(melt(f, l=100, r=100, b=260), 'floor', 116, 272, K, 88); save(melt(f.crop((300, 0, 1100, 941)), l=420, r=90, b=260), 'floor-end', 690, 272, K, 88)
+    s = load('g-strips'); A = np.asarray(s)[..., 3] > 100; g = [q for q in C.runs(A.mean(1) > .6) if q[1]-q[0] > 50]; print('strips', g)
+    for n, (y0, y1) in zip('ab', g[:2]): c = s.crop((100, y0, 100+W, y1+1)).resize((W, 112), Image.LANCZOS); c = like(c, med(c), np.array([184, 180, 186.])); save(c, f'curb-{n}', 0, 37, K)
+    for n, (y0, y1) in zip('ab', g[2:]): c = s.crop((0, y0-60, 1672, y1+40)); c = c.resize((1672, round(c.height*1.4)), Image.LANCZOS) if 0 else c.resize((round(1672*1.4), round(c.height*1.4)), Image.LANCZOS).crop((300, 0, 1972, round(c.height*1.4))); a = np.asarray(c).astype(float).copy(); a[..., 3] *= np.clip(np.minimum(np.arange(1672), 1671-np.arange(1672))/90, 0, 1)[None]; save(Image.fromarray(a.astype('uint8'), 'RGBA'), f'turf-{n}', 116, round(78*1.4), K)
+    c = ends('curb-end', 'curb-a', 200, K); save(c, 'curb-end', 200, 37, K); c = ends('deck-end', 'deck-a', 84, K); save(c, 'deck-end', 84, 37, K)
+    return K
+def loose():
+    K = {}; import plan
+    for i, N_ in (('g-out', ('pal-wide', 'bush', 'pal-slim', 'clump', 'woodpile', 'fence')), ('g-ban', ('banner', 'flag', 'shield', 'lookout', 'chimney', 'cock'))):
+        if not os.path.exists(f'{H}/raw/pics/{i}.png'): print('no', i); continue
+        im = load(i); B = {'g-out': ((60, 90, 800, 440), (900, 140, 1260, 440), (1360, 130, 1610, 440), (60, 640, 520, 880), (620, 560, 960, 880), (1060, 620, 1610, 880)), 'g-ban': ((60, 60, 500, 880), (560, 60, 800, 880), (900, 80, 1160, 470), (1260, 100, 1600, 420), (900, 560, 1230, 880), (1320, 520, 1560, 880))}[i]; u = {}
+        for q in C.boxes(np.asarray(im)[..., 3], 120):
+            m = ((q[0]+q[2])/2, (q[1]+q[3])/2); d = [max(s[0]-m[0], m[0]-s[2], 0)+max(s[1]-m[1], m[1]-s[3], 0) for s in B]; k = d.index(min(d)); o = u.get(k, q); u[k] = (min(o[0], q[0]), min(o[1], q[1]), max(o[2], q[2]), max(o[3], q[3]))
+        print(i, {N_[k]: b for k, b in sorted(u.items())})
+        for k, b in u.items():
+            c = im.crop(b); save(c, N_[k], c.width/2, c.height, K)
+            if N_[k] == 'clump': t = c.crop((0, 0, c.width//2, c.height)); a = np.asarray(t).astype(float).copy(); a[..., 3] *= np.clip((t.width-np.arange(t.width))/50, 0, 1)[None]; t = Image.fromarray(a.astype('uint8'), 'RGBA').resize((t.width*2//3, t.height*2//3), Image.LANCZOS); save(t, 'tuft', t.width/2, t.height, K)
+            if N_[k] == 'banner':   # the same cloth without its long poles, to hang on a wall
+                a = np.asarray(c).copy(); al = a[..., 3] > 100; y = c.height*2//3+90; x0, x1 = [r for r in C.runs(al[y])][0][1], [r for r in C.runs(al[y])][-1][0]; a[130:, :x0+4] = 0; a[130:, x1-4:] = 0; c = Image.fromarray(a, 'RGBA'); b2 = c.getbbox(); c = c.crop(b2); save(c, 'cloth', c.width/2, 60, K)
+                u = np.asarray(im.crop(b)).copy(); u[:, x0+3:x1-3] = 0; u[320:] = 0; u = Image.fromarray(u, 'RGBA').crop(b2); u = u.crop((0, 0, u.width, 320)); save(u, 'poles', u.width/2, 60, K)
+    return K
+PARTS = {'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
+def run(n): return PARTS[n]()
+if __name__ == '__main__':
+    f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)
+    with Pool(3) as p: [K.update(k) for k in p.imap_unordered(run, a)]
+    json.dump(K, open(f, 'w')); print(K)

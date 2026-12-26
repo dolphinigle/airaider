@@ -2,13 +2,13 @@
 
 **The rule for drawing a place: a plain place in the prompt** ("a big castle kitchen"), never the specific look written on this page (pt 1762, the designer: "C with location is best. i think in general the plain location should be the rule for drawing locations, even when we draw buildings / rooms laster"). See "How a picture uses a place", step 2.
 
-Every picture with a place in it deals its place from this list: unit splashes (mercs, thralls, enemies) and event pictures alike (D-1103 points 1693, 1703). The designer: "the places for events and splashes i think should use the same pool, and its not limited to that pool? we want VARIETY" and "first create list of places... starting point: each of the combat locations, plus each building, plus some like 'outside fort', etc. base them on the text concepts."
+Every picture with a place in it takes its place from this list, chosen by its writer to fit the person or the story (pts 1741, 1742): unit splashes (mercs, thralls, enemies) and event pictures alike (D-1103 points 1693, 1703). The designer: "the places for events and splashes i think should use the same pool, and its not limited to that pool? we want VARIETY" and "first create list of places... starting point: each of the combat locations, plus each building, plus some like 'outside fort', etc. base them on the text concepts."
 
 **960 places**: the fort 323, around the fort and the wild near it 164, town and road 58, the world 9, battle locations 360, battle land, by location type 46. The machine list is [places.json](places.json); this page is built from it. Samples drawn at these places: the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page, "Places" (E-0561).
 
 ## How a picture uses a place
 
-1. **Deal it.** A script deals each picture a place id, apart from the job or role (pt 1649): a gladiator can fight in a jungle or rest in a cell.
+1. **Pick it.** The writer picks the place after the person or the story, to fit it (pts 1741, 1742; a script dealing it first bent the stories).
    - Each place's `family` is its key for the variety checker ([art.md section 4](art.md#4-variety-rules-for-every-art-set)); a set caps repeats.
    - An event uses a fort building only when its trigger names that building (pt 1688). A splash may use any place.
    - The list is inspiration, never a limit (pt 1693): a writer may set a picture somewhere new when the story needs it, and a good new place is added here.

@@ -2,6 +2,8 @@
 
 **Start every art task with [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting).**
 
+**How a table and its prompts are written, concept first: [tables.md](tables.md).**
+
 Read [the four principles in §2](#before-changing-or-testing-a-style) before working on prompts or images. Then use the relevant page below (pt 1801).
 
 Every picture in the game follows this page: the finishes, the rules for every picture, the general variety rules, and how art is made and checked. Each kind of art has its own page for what is particular to it (table below). To change this page, see [section 11](#11-updating-this-document). Older pages, sections and records point here (D-1103 point 1689, 2026-12-17: "One is the general artstyle document, that links to how to design unit splashes/sprites, event images, room images, icons, etc").
@@ -132,21 +134,22 @@ For each permitted input, give its number and say exactly what to take from it (
 - **Layout lines separate, never surround**; they run edge to edge; a template is copied literally (D-1210, pts 850, 851).
 - **State the pixel size and aspect ratio in every Codex prompt**, then check the returned size in code (E-0547). Never change an image's size unasked (pt 1600).
 - **Where figures stand, the floor runs to the bottom edge**; drops, water and walls go behind it (pts 806, 808, E-0425).
-- **Full resolution**: the game ships on Steam; never shrink art for load size (D-0355).
+- **The lowest resolution that works, proposed first** (pt 2671; the designer: "use the lowest possible resolution that works", "PROPOSE the resolution to the human first before doing it"). Before drawing a new kind of picture, or an old kind at a new size, tell the designer the size, why a smaller one would not do, the price each and in all, and wait for their word. **The same on Codex and on the paid API** (pt 2673; the designer: "it doesnt matter if its codex or paid no?"): one spends the subscription's limit, the other money. *Claude's:* trial pictures count too, and a trial's size never passes into a bulk run without being proposed; if the Codex tool offers no size setting, say so and name the size it returns; what works is judged at the largest size the game shows it; start from the smaller size and go up only when it looks soft there.
+- **Never shrink a finished picture for load size** (D-0355): the game ships on Steam.
 
 ## 4. Variety: rules for every art set
 
 - **Variety is the core rule of every table** (pt 1718): every dealt or written part has a target and a check, at the group, the table and the whole set; the unit table's targets are [unit-art section 9](unit-art.md#9-variety-the-core-rule), a model for the other sets.
 - **Every tabled art set has a variety checker** (pt 1693), sprite poses included, run before anything is drawn (pts 1645, 1649): count how often each place, pose, expression, light, framing and story shape repeats; cap them; then a separate reader looks for what counts miss ("would these look like the same picture when flipping through?", E-0555).
 - **Places are counted by family**: the same arena with other props and light is one place (AGENTS.md, E-0552). Name each place's own look and materials (pt 1647).
-- **The place is chosen apart from the job or role**: a gladiator can fight in a jungle or rest in a cell (pt 1649).
+- **The place comes after the person or the story, chosen by the writer to fit it** (pts 1741, 1742, over pt 1649's place apart from the job); within that, vary it.
 - **Show the act**: the most physical instant or its plain result, never people standing, pointing or watching (pt 1658); an attack is one readable instant (pt 1687).
 - **Rich is finish, not a crowd**: texture, light and depth; vary the headcount (pt 1512).
 - **Vary place, hour, weather, framing, mood and peoples**; the nine races come up evenly, men and women (pts 1486, 1655).
 - **Plan each picture on its own, then compare across the set** by job or kind; parallel writers converge (E-0555, E-0213).
 - **Colours offered are spread**, never the same ten (pt 956).
 - **A pool is inspiration, never a limit** (pt 1693): a writer may go past it, and small pools are grown (today about 15 pose ideas a slot, 12 to 14 face ideas).
-- **One place list for every picture: [places.md](places.md)** (pts 1693, 1703). Unit splashes and event pictures alike deal from it: every combat location, every building and its rooms, the fort and what lies around it, town and road, the faction homes. Each place is counted as its own family.
+- **One place list for every picture: [places.md](places.md)** (pts 1693, 1703). The writers of unit splashes and event pictures pick from it: every combat location, every building and its rooms, the fort and what lies around it, town and road, the faction homes. Each place is counted as its own family.
 - Each kind's own variety rules are on its page.
 
 ## 5. Writing an image prompt: what makes a picture look good
@@ -156,7 +159,7 @@ Use section 2’s illustration block for splashes, portraits and scenes, Shaded 
 | # | Line | What it says | Source |
 |---|---|---|---|
 | 1 | Frame | the picture's kind and use, the exact pixel size and aspect ratio | E-0547, E-0559 |
-| 2 | Scene | 60 to 130 words: the hour and a plain place ("a big castle kitchen": what it is in a few common words, never its specific look; [places.md](places.md), pt 1762); each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
+| 2 | Scene | 40 to 80 words (pt 1734; a unit splash's setting at most 30, pt 1736): the hour and a plain place ("a big castle kitchen": what it is in a few common words, never its specific look; [places.md](places.md), pt 1762); each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
 | 3 | People | only the people described; striking attractive adults; dressed for the weather and the work; every face shows what that person feels now | scene-art rule 1 |
 | 4 | Mood | the mood of the place and light; a dark story adds the dark-fantasy staging (bold dynamic pose, deep shadows, one hard light, real danger) | E-0559, E-0560 |
 | 5 | Style | the shared block in section 2, word for word | pts 1654, 1667, 1801 |
@@ -175,7 +178,7 @@ Use section 2’s illustration block for splashes, portraits and scenes, Shaded 
 - **Beastfolk in words**: "a furry wolfman, fur all over", never "a wolf's head" (drawn as a mask; pt 1696), and "a snout", never "with a muzzle" (drawn as a strapped-on one; pt 2073).
 - **Read for contradictions before drawing.** Check the final text after each renderer has applied its own substitutions (E-0581). A reader with no context reads the full rendered prompt: E-0559's caught a hood hiding the face the prompt asked to show, a bare chest in a blizzard and "held gear" with nothing held (D-1214).
 - **In a table, the characters are designed by the AI, never rolled by code** (pts 1749, 1751, 1752): the writer gets the slots, the target distribution and the archetype pool, plans all the looks of its batch side by side, and chooses each one's archetype, body, outfit and colours from who the person is; code only counts the result. Rolled fields gave characters patched together around their inputs, half of them teal. **The game's own redraw is a different job** ([unit-redraw.md](unit-redraw.md), pt 1752): there the unit already exists, so the engine hands the writer its facts and suggestions, and one call draws that one unit. Never carry one method into the other.
-- **Elsewhere variety comes from the dealt inputs** (event pictures: place, people, body, archetype, framing, light, beat), never from wording (E-0552, E-0555).
+- **Event pictures the same way:** the writer plans the cast, places, moods and views of a whole table side by side, to shares given as an aim ([tables.md](tables.md), pts 1742, 2098). Dealt inputs stay for the game's own live texts and sample pools ([prompts.md](prompts.md)).
 
 ### Pools that feed pictures
 
