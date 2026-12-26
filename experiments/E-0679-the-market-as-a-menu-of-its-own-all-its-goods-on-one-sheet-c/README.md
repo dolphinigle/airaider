@@ -26,7 +26,7 @@ Page: https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg (slug `215cf9cd-5c0b-434
 
 `node mock/look.cjs <hash ...>`: nothing runs out of its box or over another on 12 views; `node mock/buy.cjs`: all shortages, more, less, buy, 4 weeks' stock, closed, the way to the building and back, every view of the page; all 121 goods at once fit (tiles 90 x 60, pictures 53; the goods list's are 46). Haiku, first look: 6 to 7 of 10, goods and prices told apart, basket clear; mended after it: tier I stood in one column, the Closed board hid goods, "4" did not say weeks. Known: the lower half is empty at tier I (an engraving there).
 
-**Round 2 (point 2758):** "the shortage menu is bad. very unclear", "it also wont fit, i have so much i need at endgame". The top row's small marks are gone; "Short this week" is a tab of the great sheet, a card a good in words, 2 to 5 columns as they grow in number: `#4` has 35 short, 75 at once still fit, three-digit numbers whole. Goods that last a week or two are not in it: they have an hourglass on their tile under "All goods" (`#3-all`, `#4-all`). Past 14 goods the basket shows three small ones in a line, a press takes one out.
+**Round 2 (point 2758):** "the shortage menu is bad. very unclear", "it also wont fit, i have so much i need at endgame". The top row's small marks are gone; "Short this week" is a tab of the great sheet, a card a good in words, 2 to 5 columns as they grow in number: `#4` has 31 short, 75 at once still fit, three-digit numbers whole. Goods that last a week or two are not in it: they have an hourglass on their tile under "All goods" (`#3-all`, `#4-all`). Past 14 goods the basket shows three small ones in a line, a press takes one out.
 
 ## Next
 
