@@ -35,4 +35,6 @@ Again: `mock/data.mts`, `mock/fort.mjs`, `mock/assets.py`, `mock/front.py`; `moc
 
 **Round 2 (points 2792, 2793):** Quests is the Map Room, the Contracts Office and the Arsenal; Others, new, the Market, the Envoy's Office, the Inn, the Training Hall, the Relic Room and the Warehouse; no build costs Prestige.
 
+The Build layer shows a bare fort, nobody and no decorations in it; a ninth state, **Decorate**: nobody at home, each room's icon at its top left, a chest of the player's decorations (v5's pictures), pressed onto a walkway and off again. Behind each family of the tree lies a field of its colour. In v5 stairs slide on this layer too (point 1226); the mock cannot.
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.

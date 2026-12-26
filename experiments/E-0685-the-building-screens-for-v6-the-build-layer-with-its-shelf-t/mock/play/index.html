@@ -8,7 +8,8 @@ const T=[['Build layer',()=>show('layer',{fam:'industry'}),'The fort with every 
 ['Going up',()=>show('up',{pick:'smithy',cell:'2,2',hold:0}),'Three hammer blows, then the sign drops in. It takes five seconds and leads into the next picture. Press the tab to see it again.'],
 ['It stands',()=>show('stands',{pick:'smithy',cell:'2,2'}),'What it makes and who could work there, so the new room starts with someone in it.'],
 ['Not built yet',()=>show('page',{page:'smithy'}),"The building's own page before you own it: its room is only a drawing, and the first step is to build it."],
-['Moving a room',()=>show('layer',{lift:'3,0'}),'Press a room to lift it. Green rooms swap with it, and a place it cannot stand in says why.']];
+['Moving a room',()=>show('layer',{lift:'3,0'}),'Press a room to lift it. Green rooms swap with it, and a place it cannot stand in says why.'],
+['Decorate',()=>show('deco'),'Nobody is home while you decorate, and each room wears its icon. Pick a decoration from the chest, then a place on a walkway. Press one that stands to pick it up again.']];
 const N=document.querySelector('nav.tabs'),say=document.getElementById('say');T.forEach(([n,f,t],i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{reset();f();say.textContent=t;for(const q of N.children)q.setAttribute('aria-pressed',q===b);history.replaceState(null,'','#'+(i+1))};N.append(b)});
 const fit=()=>{const w=document.documentElement.clientWidth,z=Math.min(w/1920,Math.max(.3,(innerHeight-N.offsetHeight-6)/1080));g.style.transform=`scale(${z})`;g.style.left=Math.max(0,(w-1920*z)/2)+'px';document.getElementById('box').style.height=1080*z+'px'};addEventListener('resize',fit);N.children[Math.min(T.length,Math.max(1,+location.hash.slice(1)||1))-1].click();fit();document.fonts.ready.then(fit);
 </script><script src="glow.js"></script></body></html>

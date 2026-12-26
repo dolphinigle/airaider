@@ -6,6 +6,7 @@ def put(k, im, q=88): im.save(f'{O}{k}.webp', quality=q, alpha_quality=88, metho
 def fit(f, w, h): im = Image.open(f).convert('RGB'); z = max(w / im.width, h / im.height); im = im.resize((round(im.width * z), round(im.height * z)), Image.LANCZOS); x, y = (im.width - w) // 2, (im.height - h) // 2; return im.crop((x, y, x + w, y + h))
 def rnd(im, r=16): m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle((2, 2, im.width - 3, im.height - 3), r, fill=255); im = im.convert('RGBA'); im.putalpha(m); ImageDraw.Draw(im).rounded_rectangle((2, 2, im.width - 3, im.height - 3), r, outline=(58, 42, 28, 255), width=5); return im
 SIGN = {'hunter-s-lodge': 'hunters-lodge', 'broker-s-hall': 'captive-classroom'}; STR = {'alchemy-lab': 'alchemy', 'hunter-s-lodge': 'hunter', 'broker-s-hall': 'broker', 'mess-hall': 'messhall', 'common-room': 'commonroom', 'work-yard': 'workyard', 'mage-tower': 'magetower', 'guild-hall': 'guildhall', 'tournament-grounds': 'tournament', 'war-room': 'warroom', 'training-ground': 'training', 'contracts-office': 'contracts', 'training-pit': 'trainingpit', 'torture-chamber': 'torture', 'captive-yard': 'captiveyard', 'thrall-mess': 'thrallmess', 'discipline-yard': 'discipline', 'pillory-hall': 'pillory', 'captive-market': 'captivemarket'}
+NM = lambda k: {'hunter-s-lodge': "Hunter's Lodge", 'broker-s-hall': 'Captive Classroom'}.get(k, B[k]['b'])
 def one(k):
     x = B[k]; r = re.sub('[^a-z]+', '-', x['n'].lower()).strip('-'); f = R + r + '.webp'; f = f if os.path.exists(f) else R + r + '-below.webp'; put('r-' + k, fit(f, 1156, 650), 80); put('c-' + k, fit(f, 540, 270), 82)
     if os.path.exists(R + r + '-below.webp'): put('d-' + k, fit(R + r + '-below.webp', 540, 270), 82)
@@ -32,6 +33,8 @@ if __name__ == '__main__':
         if n not in W: miss.append(n); continue
         put(k, Image.open(f'{IC}raw/cut/{W[n]}.webp').convert('RGBA').resize((144, 144), Image.LANCZOS)); r = f'{IC}raw/cut/{W[n]}-r.webp'
         if not k.startswith(('x-', 'k-')) and os.path.exists(r): put('o-' + k, Image.open(r).convert('RGBA').resize((144, 144), Image.LANCZOS))
+    for k in B: put('b-' + k, Image.open(f"{IC}raw/cut/{W['Buildings / ' + NM(k)]}-r.webp").convert('RGBA').resize((112, 112), Image.LANCZOS)) # the room's icon, on the Decorate layer
+    for n in range(1, 13): put(f'deco-{n}', Image.open(f'../../v5/public/img/hold/decor/decor-{n}.webp').convert('RGBA'), 90)
     U = '../../v5/public/img/units/'
     for k, u in dict(liss='westerner-woman/smithing', rurik='wolfkin-man/smithing', kesh='southerner-man/smithing').items(): put('f-' + k, Image.open(U + u + '-face.webp').convert('RGBA').resize((260, 260), Image.LANCZOS))
     from fontTools.ttLib import TTFont; from fontTools import subset; from fontTools.varLib import instancer
