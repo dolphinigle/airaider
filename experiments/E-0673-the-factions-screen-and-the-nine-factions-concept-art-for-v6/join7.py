@@ -50,10 +50,13 @@ def bar(v, out, js=None, size=0): # a full bar takes all its numbers one size do
          [(row(J.ic(9, 87, 596, 686, 42), 4, num(v['terror']), 3, sg(v['dterror'])), f"The thralls' average Terror: {v['terror']}, {v['dterror'][1:]} less after this week"), (row(J.ic(221, 305, 600, 692, 44), 4, num(v['captives'])), 'Captives: %s, in %s cells' % tuple(v['captives'].split('/'))),
           (row(icon('Company numbers / Control', 40), 4, num(str(K[0])), 7, against(*K), 7, num(str(K[1]), col=INK if hold else RED), 4, icon('Company numbers / Defiance', 40)), f"Control {K[0]} against the thralls' Defiance {K[1]}: {'held' if hold else 'not held'}")],
          [(row(J.ic(1053, 1105, 615, 677, 38), 4, num(v['injured'])), f"{v['injured']} injured"), (row(J.ic(1152, 1204, 611, 674, 40), 4, num(v['leaving'])), f"{v['leaving']} will leave soon")], [(J.ic(1246, 1297, 608, 677, 38), 'Settings')]]
+    T = [[i for i in g if not i[1].startswith(v.get('hide', '-'))] for g in T]; T = [g for g in T if g] # what the company does not have yet is left out
     n = sum(map(len, T)); free = W - B - 2 * E - sum(k.shape[1] for g in T for k, _ in g); w = free / (n - len(T) + 2 * (len(T) - 1)); print(out, 'size', size, 'things', n, 'free', free, 'gap', round(w, 1))
+    wide = w > 34; w = min(w, 34) # few things stand together at the left, only the settings at the right end
     if w < 9 and size < 2: return bar(v, out, js, size + 1)
     O = np.asarray(Image.open('raw/look/bar-paper.png').convert('RGB').resize((W, HT), Image.LANCZOS)).astype(float).copy(); x = E; pos = []
     for i, g in enumerate(T):
+        if wide and i == len(T) - 1: x = W - B - E - sum(k.shape[1] for k, _ in g) - w * .5
         for j, (k, t) in enumerate(g): a = round(x); O[:, a:a + k.shape[1]] *= k; pos.append((a, a + k.shape[1], t)); x += k.shape[1] + (w if j < len(g) - 1 else 0)
         if i < len(T) - 1: c = round(x + w); O[13:HT - 14, c:c + 2] = O[13:HT - 14, c:c + 2] * .45 + np.array([110, 80, 48]) * .55; x += 2 * w
     O[:, W - B:] = np.asarray(button(B, HT)); Image.fromarray(O.clip(0, 255).astype('u1')).save(f'raw/look/{out}.png'); print([(a, b) for a, b, _ in pos])
@@ -61,3 +64,4 @@ def bar(v, out, js=None, size=0): # a full bar takes all its numbers one size do
 if __name__ == '__main__':
     bar(dict(week='14', tier='3', gold='1,240', free='46', dfree='+6', next=(6, 139, 150, 120), grace='2/3', morale='7.5', dmorale='+0.3', manpower='16/18', terror='5.6', dterror='-0.2', captives='3/4', control=12, defiance=9, raid='2', injured='2', leaving='1'), 'w-bar-p', 'w-at')
     bar(dict(week='500', tier='20', gold='100,000', free='9,000', dfree='+150', next=(150, 9210, 9500, 9000), grace='2/3', morale='85.7', dmorale='+5.5', manpower='40.5/50', terror='80.5', dterror='-22.5', captives='20/24', control=311, defiance=277, raid='12', injured='12', leaving='3'), 'w-bar-full') # the designer's busy week
+    bar(dict(week='2', tier='1', gold='85', free='3', dfree='+2', next=(2, 13, 20, 10), grace='3/3', morale='6.1', dmorale='+0.2', manpower='4/8', terror='0', dterror='-0', captives='0/0', control=0, defiance=0, raid='9', injured='0', leaving='0', hide=("The thralls'", 'Captives', 'Control', '0 ')), 'w-bar-early', 'w-early') # the second week

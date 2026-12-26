@@ -320,7 +320,7 @@ Of 1920 x 1080:
 - **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's, with Back.
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
-- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). *The marks on these pictures are stand-ins:* the icon maker draws them (points 2709, 2713), then the pictures are saved again.
+- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks are the icon maker's, accepted (point 2714).
 
 ### The other building screens (11), the rooms and the cells
 

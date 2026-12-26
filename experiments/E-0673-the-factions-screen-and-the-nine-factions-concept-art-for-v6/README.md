@@ -2,10 +2,10 @@
 id: E-0673
 title: "The Factions screen and the nine factions: concept art for v6"
 date: 2026-12-25
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What does the Factions screen look like in v6, and what else of the factions needs drawing?
-verdict:                  # one line, filled in when done: the answer
+verdict: "works: the factions and the Embassy are one screen in the buildings' paper frame; the top bar is a drawn strip whose numbers are set from its own digits; both accepted (point 2715)" # one line, filled in when done: the answer
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -107,4 +107,4 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 The core samples are accepted (point 2594) and all 34,226 quest texts are written and checked; the screen is in work. **Lesson:** a mass of short texts keeps its quality to the last when each writer is told the samples' own mean length, starts at another place than the others, sees what the other voices already said there, and gets a list of its own worn phrases; then a cold reader on every text costs little and leaves under 1% to write again.
 
-**Accepted (point 2715):** the top bar and the Embassy, saved in concept-art.md ("The top bar, on every screen", "The Embassy, with the factions"). Still running for the nine flags: when the icon maker's marks are in E-0670 `where.json`, change `MARKS` in `mock/assets.py`, build, and save the three Embassy pictures again.
+**Accepted (point 2715):** the top bar and the Embassy, saved in concept-art.md ("The top bar, on every screen", "The Embassy, with the factions"). The icon maker's nine marks (point 2714) are on the flags and seals (`marks.py`), the pictures saved again.
