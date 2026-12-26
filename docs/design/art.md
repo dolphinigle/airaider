@@ -134,7 +134,8 @@ For each permitted input, give its number and say exactly what to take from it (
 - **Layout lines separate, never surround**; they run edge to edge; a template is copied literally (D-1210, pts 850, 851).
 - **State the pixel size and aspect ratio in every Codex prompt**, then check the returned size in code (E-0547). Never change an image's size unasked (pt 1600).
 - **Where figures stand, the floor runs to the bottom edge**; drops, water and walls go behind it (pts 806, 808, E-0425).
-- **Full resolution**: the game ships on Steam; never shrink art for load size (D-0355).
+- **The lowest resolution that works, proposed first** (pt 2671; the designer: "use the lowest possible resolution that works", "PROPOSE the resolution to the human first before doing it"). Before drawing a new kind of picture, or an old kind at a new size, tell the designer the size, why a smaller one would not do, the price each and in all, and wait for their word. *Claude's:* what works is judged at the largest size the game shows it; start from the smaller size and go up only when it looks soft there.
+- **Never shrink a finished picture for load size** (D-0355): the game ships on Steam.
 
 ## 4. Variety: rules for every art set
 
