@@ -1,4 +1,4 @@
-"""The factions' marks drawn in full colour (D-1103 points 2707, 2709; job: E-0673 emblems-job.md). python3 marks_full.py prompts | cut
+"""The factions' marks drawn in full colour (D-1103 points 2707, 2709; job: E-0673 emblems-job.md). python3 marks_full.py prompts | cut | final (into the icon set: raw/cut/fac-{mark,emblem}-KEY-full.webp, 384 px)
 A sheet holds four marks, transparent; code only crops them and lays the same mark on a disc of the cloth colour. The Orc Horde waits for the designer's idea."""
 import os, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -20,13 +20,23 @@ Each is a small colour woodcut: one bold carved dark brown outline all round, a 
 {' '.join(f'{a}: {what}.' for a, (_, what, _c) in zip(w, L))}
 
 Each emblem is alone on nothing. The background is fully transparent. No letters."""
+# the designer's three ideas for the orcs (point 2709 and after): one becomes the ninth mark
+ORC = {'boar': ('mc-orc-0', "a boar's head seen from the side, facing left, black-brown with two white tusks", '#1e4a2c'), 'skull': ('mc-orc-1', 'one ivory skull stuck on a black iron spike', '#1e4a2c'), 'tusk': ('mc-orc-2', 'one big handsome curved ivory boar tusk with a plain black iron band at its root, its point up', '#1e4a2c'), 'tusks': ('mc-orc-3', 'a pair of curved ivory tusks side by side, points up and outwards, tied at the root with one red band', '#1e4a2c')}
+# redrawn after the designer's look: the lantern was red over red; the first leaf and key were better, so the first style's words and pictures (f-0, f-1) are the reference
+ALT = {'Eastern Empire gold': ('mc-2-0', 'one black paper lantern with a tassel, like the lantern in the first attached picture, but bright golden yellow light glows in broad panels between its black ribs', '#af3328'), 'Eastern Empire cream': ('mc-2-1', 'one round cream paper lantern with a black cap, a black foot, thin black ribs and a black tassel', '#af3328'),
+ 'Elven Woods first': ('mc-2-2', 'the same green leaf as in the second attached picture, a deep dark green', '#b2d67e'), 'Catfolk Bazaar first': ('mc-2-3', 'the same golden key as in the second attached picture', '#704063')}
+def prompt2(L):
+    s = open('prompts/f-1.txt').read().split('\n\n'); w = ['Top left', 'Top right', 'Bottom left', 'Bottom right']
+    s[1] += ' Drawn in exactly the style of the attached pictures.'; s[2] = ' '.join(f'{a}: {x[1]}.' for a, x in zip(w, L)); s[3] = s[3].replace('no badges,', 'no badges, no round discs behind the objects,'); return '\n\n'.join(s)
+# accepted (D-1103 point 2714): which drawing each faction flies
+FINAL = {n: n for n in M} | {'Eastern Empire': 'Eastern Empire gold', 'Elven Woods': 'Elven Woods first', 'Catfolk Bazaar': 'Catfolk Bazaar first', 'Orc Horde': 'tusk'}
 INK = (42, 28, 20)
 def rgb(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
 def cut(name):
     import numpy as np
     from PIL import Image, ImageDraw, ImageFilter
     from scipy import ndimage as nd
-    at, _, cloth = M[name]; s, n = at.rsplit('-', 1); n = int(n); f = f'raw/pics/{s}.png'
+    at, _, cloth = (M | ORC | ALT)[name]; s, n = at.rsplit('-', 1); n = int(n); f = f'raw/pics/{s}.png'
     if not os.path.exists(f): return None
     p = np.asarray(Image.open(f).convert('RGBA')).copy(); A = p[..., 3] / 255; H, W = A.shape; lab, m = nd.label(nd.binary_dilation(A > .3, iterations=6)); own = np.zeros(m + 1, bool)
     for j, (y, x) in enumerate(nd.center_of_mass(A > .3, lab, range(1, m + 1)), 1): own[j] = (int(y * 2 / H) * 2 + int(x * 2 / W) == n) and (A[lab == j] > .3).sum() > 60
@@ -37,5 +47,13 @@ def cut(name):
     return key, b.size
 if __name__ == '__main__':
     V = list(M.values())
-    if sys.argv[1] == 'prompts': [open(f'prompts/mc-{i}.txt', 'w').write(prompt(V[i*4:i*4+4])) for i in range(2)]
-    else: os.makedirs('raw/marks', exist_ok=True); [print(n, cut(n)) for n in M]
+    if sys.argv[1] == 'prompts': open('prompts/mc-2.txt', 'w').write(prompt2(list(ALT.values()))); open('prompts/mc-orc.txt', 'w').write(prompt(list(ORC.values())).replace('Bold and simple,', 'One plain object with almost no lines inside it, bold and simple,')); [open(f'prompts/mc-{i}.txt', 'w').write(prompt(V[i*4:i*4+4])) for i in range(2)]
+    elif sys.argv[1] == 'final':
+        from PIL import Image, ImageFilter
+        k = lambda n: n.lower().replace(' ', '-')
+        for n, m in FINAL.items():
+            for w in ('mark', 'emblem'):
+                q = Image.open(f'raw/marks/full-{w}-{k(m)}.webp').convert('RGBA').resize((384, 384), Image.LANCZOS); f = f'raw/cut/fac-{w}-{k(n)}-full'; q.save(f + '.webp', quality=95)
+                al = q.split()[3].point(lambda v: 255 if v > 90 else 0).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(1.5)); r = Image.new('RGBA', q.size, (243, 233, 211, 0)); r.putalpha(al); r.alpha_composite(q); r.save(f + '-r.webp', quality=92)  # with a paper rim
+        print(len(FINAL))
+    else: os.makedirs('raw/marks', exist_ok=True); [print(n, cut(n)) for n in M | ORC | ALT]
