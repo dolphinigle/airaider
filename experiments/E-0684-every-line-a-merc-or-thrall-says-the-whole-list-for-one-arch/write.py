@@ -149,6 +149,18 @@ class Run:
         s.log('calls.jsonl', dict(v=v, g=part[0].split('/')[0], x='/'.join(xs), usd=usd, top=bool(any(lone0[k] for k in part)), keys=len(part), raw=raw, kept=kept, drop=drop, tok=tok, sec=round(sec, 1), model=model, at=round(time.time())))
         print(time.strftime('%H:%M:%S'), v, '/'.join(xs), part[0].split('/')[0], f'{kept} of {raw}, {tok} tokens, {sec:.0f} s', dict(drop), flush=True)
         return [k for k in part if lone[k] < L.wants(k)]
+    def back(s, keys, cap=14, dry=False):
+        """before anything is written again: a line refused only because eight voices had its idea comes back where one is short, up to 14 voices; the reader sees it next"""
+        s.jokes.CAP = cap; n = 0
+        for v, ks in keys.items():
+            c = collections.Counter(r['k'] for r in s.rows[v])
+            for k in ks:
+                for r in s.out.get((v, k), []):
+                    if c[k] >= L.wants(k): break
+                    if not r['why'].startswith('everybody says') or s.jokes.full(r['t'], k, v) or s.near.add(r['t'], k, v): continue
+                    s.jokes.add(r['t'], k, v); q = dict(k=k, t=r['t']); s.rows[v].append(q); c[k] += 1; n += 1
+                    if not dry: s.log(f'{slug(v)}.jsonl', q)
+        print('back', n, flush=True)
     def job(s, v, part, model):
         if late(): return
         with s.busy[v]:
@@ -172,6 +184,7 @@ if __name__ == '__main__':
     if A[1] == 'prompt': p = parts(A[2], [A[3]], K)[0]; print(SYSTEM, '\n\n=====\n\n' + voice(A[2], True, L.sex(p[0])) + '\n\n' + who(A[2], L.sex(p[0])) + '\n\n' + group_text(A[2], p, [], [])[0]); sys.exit()
     r = Run(A[2]); model = opt('--model', 'opus'); jobs = []
     P = {v: parts(v, G, K) for v in V}
+    if '--top' in A: r.back({v: [k for p in P[v] for k in p] for v in V})
     if '--top' in A:  # what is still short: all of a voice's moments of the run in one call (cut only above 60 moments)
         for v in V: c = collections.Counter(x['k'] for x in r.rows[v]); k = [k for p in P[v] for k in p if c[k] < L.wants(k)]; P[v] = [k[i:i + 60] for i in range(0, len(k), 60)]; jobs += [(v, p) for p in P[v]]
         P = {v: [] for v in V}
