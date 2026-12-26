@@ -70,11 +70,12 @@ def read(i):
         if z['id'] in DR[i] and z.get('like') in own and z['like'] not in DR[i]: z['id'] = z['like']
     F.save(s + k, f'notes/sprite-{i}.json'); print(i, 'sense', len(s), 'alike', len(k), '; written again', mend(i, s + k, i + ' mend'), flush=True)
 words = lambda s: frozenset(stem(w) for w in re.findall('[a-z]+', s.lower()) if w not in STOP or w == 'fist')
+LAST = '~'   # the faction written later than the others: of a pair it is the one that changes (fae.py)
 def doubles(T):
     out = []; W = {}
     for k in I:
         ix = collections.defaultdict(list)
-        for key in sorted(T, key=lambda s: (s.split('/')[1] not in DR[s.split('/')[0]], random.Random(s).random())):
+        for key in sorted(T, key=lambda s: (s.startswith(LAST), s.split('/')[1] not in DR[s.split('/')[0]], random.Random(s).random())):
             w = words(T[key][k]); seen = collections.Counter(o for x in w for o in ix[x]); hit = next((o for o, c in seen.most_common(8) if c >= 2 and c / len(w | W[k, o]) >= .6), None)
             if hit: out.append({'id': key, 'pose': k, 'like': hit, 'why': f'nearly the same words as another faction\'s "{T[hit][k]}"'}); continue
             W[k, key] = w; [ix[x].append(key) for x in w]

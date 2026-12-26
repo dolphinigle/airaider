@@ -1,0 +1,23 @@
+{
+ "data": {
+  "id": "fae", "name": "Fae", "new": true, "faction": null, "resist": "Spirit", "weak": "Physical",
+  "about": "The fairy folk, who live in a hidden world beside ours. Mostly fae lords, ladies and knights, beautiful and strange, with butterfly or dragonfly wings, masks and bright clothes, and small, spiteful pixies. With them are satyrs, who have goat legs and play music, some redcaps, which are ugly old killers no taller than your waist, in hats dyed with blood, a few huge trolls, and a few people they have lured away. They love games, bargains and pretty things. They steal people who break their rules, and find it all very funny.",
+  "members": [
+   ["fae lords, ladies and knights", "main", "the beautiful, strange fairy folk, as tall as people, every one with butterfly or dragonfly wings; the lords and ladies cast, bargain and play cruel games, the knights fight"],
+   ["pixies", "main", "small, spiteful winged folk who come to your knee"],
+   ["satyrs", "some", "men and women with goat legs, hooves and horns, who play music, drink and dance"],
+   ["redcaps", "some", "ugly old killers no taller than your waist, in hats dyed with blood"],
+   ["trolls", "minor", "huge, shaggy and slow"],
+   ["the lured away", "minor", "people the fae lured into their world, dressed up in fae finery, who now dance and fight for them and do not want to go home"]
+  ],
+  "palette": [["foxglove pink", "#d8609a"], ["peacock blue", "#1f7f96"], ["moon silver", "#cfd6e0"], ["marigold", "#eaa52c"], ["moss green", "#55803a"]],
+  "rows": []
+ },
+ "mix": {
+  "name": "Fae", "race": false, "people": 43,
+  "members": [["fae lords, ladies and knights", "main"], ["pixies", "main"], ["satyrs", "some"], ["redcaps", "some"], ["trolls", "minor"], ["the lured away", "minor"]],
+  "cols": ["#d8609a", "#1f7f96", "#cfd6e0", "#eaa52c", "#55803a"],
+  "wear": "Bright court clothes as for a masked ball, cut short and open, with masks, ribbons and jewels. Light, shining armour on the knights. Very little on the satyrs.",
+  "feel": "Beautiful, playful and cruel. The small ones are spiteful and funny."
+ }
+}

@@ -714,9 +714,9 @@ Everything above holds for enemies except as the table "Who follows what" and th
 
 **Status (2026-12-24):** the guide is agreed and the pilot of 20 approved ("they look fine", pt 2273; [E-0653](../../experiments/E-0653-enemy-pilot-twenty-enemies-through-the-four-tables-drawn/README.md), page https://claude.ai/artifact/WMjX3VJcUUASykoSrh7cBu). **The concept table is written** (pt 2289): 35 factions of 96 in [E-0654](../../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/README.md) `table/`, 98 drawn (20 of them the splash only) and accepted by the designer (pts 2314, 2331; https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Samples are drawn to be kept (pt 2296): `drawn.json` there lists them, the pictures are in `/mnt/work/airaider-enemies-v6/`. **Table 2, the splashes, is written for all** (pt 2326, E-0654 `splash/`) and accepted (pt 2331). **Tables 3 and 4 for all are next, on their word (pt 2331);** bulk drawing still waits for it.
 
-**Who each faction is:** [enemy-types.md](enemy-types.md) (locked, pt 2703). The Fae, a 36th faction in Unknown's place (pt 2697), have no rows here yet.
+**Who each faction is:** [enemy-types.md](enemy-types.md) (locked, pt 2703). The Fae, the 36th faction, in Unknown's place (pts 2697, 2704), are written the same way (E-0654 `fae.py`); a pilot of three goes to the designer first.
 
-**The set.** 35 factions × 16 archetypes × 3 ranks (normal, elite, boss), every combination, with two versions each: a man and a woman where it fits, otherwise two distinct ones (pt 1693). That is 96 a faction, 3,360 in all.
+**The set.** 36 factions × 16 archetypes × 3 ranks (normal, elite, boss), every combination, with two versions each: a man and a woman where it fits, otherwise two distinct ones (pt 1693). That is 96 a faction, 3,456 in all.
 
 ### Who an enemy is
 
@@ -775,6 +775,7 @@ Everything above holds for enemies except as the table "Who follows what" and th
 | Dragons | drakes and wyverns, kobolds, dragonkin, dragons (bosses only) | Cool and majestic. Kobolds can be cute. | Scale and bronze on the dragonkin, scavenged bits on the kobolds. |
 | Gargoyles | gargoyles, living statues | Cool and still, then suddenly scary. | Carved stone drapery and carved stone armour. |
 | Plants | walking plants, dryads and alraune, druids (few) | Beautiful dryads and scary, hungry plants. | Petals, leaves, vines and bark. Simple woven robes on the druids. |
+| Fae (pts 2697, 2704) | fae lords, ladies and knights, pixies, satyrs (some), redcaps (some), trolls (few), the lured away (few) | Beautiful, playful and cruel. The small ones are spiteful and funny. | Bright court clothes as for a masked ball, cut short and open, with masks, ribbons and jewels. Light, shining armour on the knights. *Claude's:* they cannot bear iron, so silver, bronze, glass, horn, thorn and bone. |
 | Spirits | nature spirits, ancestor spirits, shamans and druids (few) | Beautiful and strange, the small ones cute. | Old ceremonial dress of their people, thin and drifting. |
 | Slimes | slimes and oozes (most), slime-ridden hosts, slime-bodied people (few: about one in eight, pt 2326) | Often cute, sometimes eerie. Slime people are playful. | Their own slime shaped like clothes, or things they have swallowed. |
 | Insects | giant insects and spiders; spider women (about one in six) | Sleek and scary. The spider women are seductive. | Shell and spun silk. |

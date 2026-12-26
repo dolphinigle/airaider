@@ -7,14 +7,14 @@ import collections, glob, json, os, queue, random, re, sys, threading
 HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{HERE}/../E-0{n}-*')[0]; sys.path.insert(0, X(646)); import table as T
 P, S, Q = T.P, T.S, T.Q; W = '/mnt/work/airaider-splash/pages/enemy1'; J = lambda f: json.load(open(f)); read = lambda f: open(f'{HERE}/{f}').read(); n = lambda s: len(s.split()); dot = Q.dot
 TAB = lambda k: J(f'{HERE}/table/{k}.json'); os.makedirs(HERE + '/table', exist_ok=True); os.makedirs(HERE + '/prompts', exist_ok=True)
-ARCH = {}; src = open(X(652) + '/archetypes.py').read(); exec(src[src.index('ARCH = '):src.index('SHORT = ')], ARCH); ARCH = ARCH['ARCH']; MIX = J(X(652) + '/mix.json'); DATA = J(HERE + '/../../docs/design/enemy-concepts-data.json')['types']; slug = lambda s: re.sub(r'[^a-z]+', '-', s.lower()).strip('-')
+ARCH = {}; src = open(X(652) + '/archetypes.py').read(); exec(src[src.index('ARCH = '):src.index('SHORT = ')], ARCH); ARCH = ARCH['ARCH']; MIX = J(X(652) + '/mix.json'); DATA = J(HERE + '/../../docs/design/enemy-concepts-data.json')['types']; FAE = J(X(654) + '/fae.json'); DATA.append(FAE['data']); MIX['types'].append(FAE['mix']); slug = lambda s: re.sub(r'[^a-z]+', '-', s.lower()).strip('-')
 C = ['faction', 'archetype', 'rank', 'who', 'member', 'sex', 'body', 'look', 'expression', 'clothes', 'weapon', 'colours']; SP = ['pose', 'movement', 'place']; I = ['idle', 'hurt', 'debuffed', 'cry', 'blow', 'defeated']; A = ['who', 'idle', 'hurt', 'torn', 'debuffed', 'cry', 'windup', 'attack', 'defeated', 'grip']; LINES = ['idle', 'hurt', 'debuffed', 'cry', 'windup', 'attack', 'defeated']
 GRIP = T.GRIP | {'body': 'the same part of the body strikes'}; YOUNG = re.compile(r'\b(child|children|kids?|bab(y|ies)|boys?|girls?|teen\w*|young\w*|petite|doll-like)\b', re.I); BAD = re.compile(r'crotch|bulge|genital|nipple|naked|nude|\bbleed', re.I)
 def factions():
     D = {t['name']: t for t in DATA}; Z = [x for f in sorted(glob.glob(X(652) + '/ideas/spark-*.json')) for x in J(f)]; r = random.Random(653); o = ''
     for t in MIX['types']:
         d = D[t['name']]; z = [x['idea'] for x in Z if d['id'] in x['types']]
-        o += f"\n\n## {t['name']}" + (f" (all {d['faction']})" if d['faction'] else '') + f"\nFeel: {t['feel']}\nWear: {t['wear']}\nMembers: " + '; '.join(f"{m[0]} ({'bosses only' if m[1] == 'bossonly' else 'few' if m[1] == 'minor' else 'most'}): {m[2]}" for m in d['members']) + '\nColours: ' + ', '.join(p[0] for p in d['palette']) + '\nSeen in other games: ' + ' / '.join(r.sample(z, min(3, len(z))))
+        o += f"\n\n## {t['name']}" + (f" (all {d['faction']})" if d['faction'] else '') + f"\nFeel: {t['feel']}\nWear: {t['wear']}\nMembers: " + '; '.join(f"{m[0]} ({'bosses only' if m[1] == 'bossonly' else 'few' if m[1] == 'minor' else 'some' if m[1] == 'some' else 'most'}): {m[2]}" for m in d['members']) + '\nColours: ' + ', '.join(p[0] for p in d['palette']) + '\nSeen in other games: ' + ' / '.join(r.sample(z, min(3, len(z))))
     return o
 def ask(system, rows, ids, keys, name, ok, effort='low', plan=''):
     msg = '\n'.join(rows) + f'\n\n{plan}Reply with one JSON object per enemy, in this order, each on ONE line: {{"id", ' + ', '.join(f'"{k}"' for k in keys) + '}.'

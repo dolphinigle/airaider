@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Heavyweight",
+   "Fae fight light and quick; the few trolls serve better as walls"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "A masked court on the wing hauls no great engines"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Fae magic is games and glamour, not one plain bolt"
+  ],
+  "Spirit": [
+   "Paladin",
+   "Fae have no faith or holy duty to fight for"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Blue dragonfly-winged gate knight who holds the front behind a tall silver shield",
+   "wears": "open silver breastplate, short blue hip-cloth",
+   "colours": [
+    "moon silver",
+    "peacock blue",
+    "white"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "athletic",
+   "enemy": "Pink butterfly-winged spearwoman who dazzles attackers with her round shield of mirror glass",
+   "wears": "silver bust-plate, pink petal skirt, tall greaves",
+   "colours": [
+    "foxglove pink",
+    "moon silver",
+    "pale green"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "troll",
+   "sex": "man",
+   "people": "troll",
+   "body": "bear",
+   "enemy": "Huge shaggy bridge troll who blocks the way and swats with an oak mooring post",
+   "wears": "moss-green loincloth, rope belt of toll coins",
+   "colours": [
+    "moss green",
+    "bark brown",
+    "bronze"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "enemy": "Green-winged keeper of the rose maze whose living briar shield grows thorns around attackers",
+   "wears": "bronze corset armour, rose-leaf skirt, thorn circlet",
+   "colours": [
+    "moss green",
+    "rose red",
+    "bronze"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "bara",
+   "enemy": "Unbeaten white moth-winged knight of the ford who bars the crossing with shield and mace",
+   "wears": "shining full silver armour, moth-plumed helm",
+   "colours": [
+    "moon silver",
+    "white",
+    "river blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "troll",
+   "sex": "woman",
+   "people": "troll",
+   "body": "thick",
+   "enemy": "Hill-sized grandmother of the bridge trolls who fills the road and swings a bronze bell",
+   "wears": "patchwork moss wrap, flower garlands, bronze bangles",
+   "colours": [
+    "moss green",
+    "marigold",
+    "bronze"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "lean",
+   "enemy": "Orange-winged pixie who steals bootlaces, then stabs ankles with a long blackthorn needle",
+   "wears": "ragged leaf breeches, belt of stolen laces",
+   "colours": [
+    "marigold",
+    "moss green",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "slender",
+   "enemy": "Dragonfly-winged pixie barber who snips hair, straps and tendons with big bronze shears",
+   "wears": "pink ribbon bodice, short striped bloomers",
+   "colours": [
+    "foxglove pink",
+    "bronze",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Black butterfly-winged courtier who waltzes past guards and stabs with two glass stilettos",
+   "wears": "black half-mask, open violet tailcoat, tight breeches",
+   "colours": [
+    "black",
+    "violet",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "curvy",
+   "enemy": "Goat-legged cup thief who leaps in, slashes with a horn knife and bounds away",
+   "wears": "marigold scarf top, sash of stolen goblets",
+   "colours": [
+    "marigold",
+    "chestnut brown",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "mature",
+   "enemy": "Scarred, hawkmoth-winged pixie prince of thieves who fights with two stolen silver letter openers",
+   "wears": "coat of stolen buttons, signet-ring crown",
+   "colours": [
+    "peacock blue",
+    "gold",
+    "dusty brown"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Notorious eyespot-winged mask thief who changes faces between quick strokes of her silver daggers",
+   "wears": "white cat mask, blue bodysuit, belt of masks",
+   "colours": [
+    "peacock blue",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Marigold butterfly-winged knight of the court who fights with a plain silver longsword",
+   "wears": "silver shoulder plates, bare chest, marigold sash",
+   "colours": [
+    "marigold",
+    "moon silver",
+    "cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "lured away",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Happy freckled milkmaid turned fae dancer who fights with a silver sword and buckler",
+   "wears": "short pink petal gown, flowers in hair",
+   "colours": [
+    "foxglove pink",
+    "cream",
+    "moss green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "bara",
+   "enemy": "Curl-horned satyr wedding guard who fights with a vine-wound bronze spear and hard hoof kicks",
+   "wears": "ivy garland, bronze belt, short green loincloth",
+   "colours": [
+    "moss green",
+    "bronze",
+    "russet"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Red dragonfly-winged duelist who answers every small insult with a long glass rapier",
+   "wears": "crimson half-cape, silver bodice, thigh boots",
+   "colours": [
+    "crimson",
+    "moon silver",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "bara",
+   "enemy": "Green swallowtail-winged champion of the midsummer tourney who fights with a great bronze axe",
+   "wears": "open green-enamelled armour, oak-leaf crown",
+   "colours": [
+    "moss green",
+    "bronze",
+    "gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "athletic",
+   "enemy": "Clear-winged commander of the winter knights who cuts and thrusts with a silver halberd",
+   "wears": "white-and-silver plate leotard, white fur mantle",
+   "colours": [
+    "white",
+    "moon silver",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "lean",
+   "enemy": "Waist-high old killer who charges shrieking with a bronze hatchet to redden his hat",
+   "wears": "dripping red cap, ragged kilt, bronze-shod boots",
+   "colours": [
+    "blood red",
+    "dirty grey",
+    "bronze"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "curvy",
+   "enemy": "Wine-drunk goat-legged dancer who whirls into the fight swinging two bronze cleavers",
+   "wears": "grape-leaf bikini, loose purple veil",
+   "colours": [
+    "wine purple",
+    "moss green",
+    "bronze"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "bara",
+   "enemy": "Ram-horned black-furred satyr who headbutts shields apart and swings a barrel-headed maul",
+   "wears": "tiny leather loincloth, painted chest",
+   "colours": [
+    "black",
+    "wine red",
+    "marigold"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "redcap",
+   "sex": "woman",
+   "people": "redcap",
+   "body": "thick",
+   "enemy": "Squat redcap harvest-wife who spins with a bronze scythe twice as tall as herself",
+   "wears": "wide red bonnet, short stained apron-dress",
+   "colours": [
+    "blood red",
+    "straw yellow",
+    "bronze"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "troll",
+   "sex": "man",
+   "people": "troll",
+   "body": "bara",
+   "enemy": "Moon-mad, red-furred giant troll who breaks loose every midsummer and flails with his snapped bronze chains",
+   "wears": "torn moss loincloth, trampled flower garlands, bronze shackles",
+   "colours": [
+    "rust red",
+    "bronze",
+    "marigold"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Tattered scarlet-winged dancer who whirls faster and wilder with two curved silver sabres",
+   "wears": "scarlet ribbons, jewelled bikini, bare feet",
+   "colours": [
+    "scarlet",
+    "moon silver",
+    "gold"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "lured away",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Contented poacher turned fae huntsman who kneels far back and fires a long bronze fowling gun",
+   "wears": "open marigold silk waistcoat, green breeches, poppy crown",
+   "colours": [
+    "marigold",
+    "moss green",
+    "bronze"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "slender",
+   "enemy": "Squinting blue-winged pixie who aims a wooden crossbow longer than she is tall",
+   "wears": "acorn-cap helmet, blue petal tunic",
+   "colours": [
+    "peacock blue",
+    "acorn brown",
+    "marigold"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "mature",
+   "enemy": "Ruined-tower redcap who picks off travellers with a heavy bronze crossbow and bone bolts",
+   "wears": "long red hood, patched grey coat, spyglass",
+   "colours": [
+    "blood red",
+    "stone grey",
+    "bronze"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Pale luna moth-winged night huntress who draws single arrows of moonlight on a silver bow",
+   "wears": "sheer mint halter dress, silver arm-guards",
+   "colours": [
+    "mint green",
+    "moon silver",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Autumn-winged lord who hunts travellers for sport with a man-high bow of antler",
+   "wears": "gold stag mask, open russet hunting coat",
+   "colours": [
+    "russet",
+    "marigold",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "enemy": "One-eyed purple-winged markswoman who fires falling stars from a long gun of silver and glass",
+   "wears": "jewelled eyepatch, purple tailcoat, silk corset",
+   "colours": [
+    "royal purple",
+    "moon silver",
+    "starlight white"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "lean",
+   "enemy": "Puff-cheeked, yellow-winged pixie who spits thorn darts from a reed blowpipe without pause",
+   "wears": "foxglove-bell hat, green shorts, dart bandolier",
+   "colours": [
+    "foxglove pink",
+    "moss green",
+    "yellow"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "athletic",
+   "enemy": "Turquoise dragonfly-winged archer who darts sideways loosing quick arrows from a short bow",
+   "wears": "turquoise halter, silver bracers, short split skirt",
+   "colours": [
+    "turquoise",
+    "moon silver",
+    "coral"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "hunk",
+   "enemy": "Goat-legged festival archer who stamps a dance and shoots a horn bow on every beat",
+   "wears": "ankle bells, marigold hip scarf, quiver",
+   "colours": [
+    "marigold",
+    "honey brown",
+    "teal"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "athletic",
+   "enemy": "Wasp-striped, clear-winged pixie who empties two tiny bronze hand crossbows from the air",
+   "wears": "black-and-yellow corset, goggles, striped stockings",
+   "colours": [
+    "yellow",
+    "black",
+    "bronze"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "lured away",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Famous tourney archer, now the court's darling, who shoots three silver arrows a breath",
+   "wears": "open peacock-blue doublet, flower crown, hose",
+   "colours": [
+    "peacock blue",
+    "gold",
+    "foxglove pink"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Rose-winged matchmaker who rains golden arrows that turn stricken enemies against their friends",
+   "wears": "rose silk bustier, gold heart-shaped mask",
+   "colours": [
+    "rose pink",
+    "gold",
+    "white"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "bear",
+   "enemy": "Stocky ruin-dwelling redcap who hurls jagged cobblestones from a sack at close range",
+   "wears": "flat red cap, leather vest, short trousers",
+   "colours": [
+    "blood red",
+    "stone grey",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "thick",
+   "enemy": "Furious white-winged house pixie who hurls stolen teacups, plates and forks at faces",
+   "wears": "lace doily dress, thimble hat",
+   "colours": [
+    "white",
+    "china blue",
+    "foxglove pink"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "troll",
+   "sex": "man",
+   "people": "troll",
+   "body": "musclegut",
+   "enemy": "Towering grey-furred quarry troll who slowly lobs boulders from a net on his shoulder",
+   "wears": "hide kilt, great rope net",
+   "colours": [
+    "stone grey",
+    "moss green",
+    "rust"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "athletic",
+   "enemy": "Goat-legged fairground juggler who keeps six bronze knives spinning and flings them in turn",
+   "wears": "diamond-patterned halter, ruffled collar, ribboned horns",
+   "colours": [
+    "foxglove pink",
+    "teal",
+    "bronze"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "bara",
+   "enemy": "Golden-winged champion of the court games who hurls long glass javelins that shatter",
+   "wears": "gold laurel, white hip-wrap, one silver pauldron",
+   "colours": [
+    "gold",
+    "white",
+    "clear blue"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "redcap",
+   "sex": "woman",
+   "people": "redcap",
+   "body": "slender",
+   "enemy": "Wiry much-widowed redcap outlaw who throws bronze sickles that curve back to her hand",
+   "wears": "black widow's dress, tall red hat",
+   "colours": [
+    "black",
+    "blood red",
+    "bronze"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "musclegut",
+   "enemy": "Round-bellied satyr vintner who throws bursting wineskins that leave soldiers reeling drunk",
+   "wears": "stained purple apron, grapes on horns",
+   "colours": [
+    "wine purple",
+    "tan",
+    "moss green"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "curvy",
+   "enemy": "Brown moth-winged pixie mushroom picker who flings puffballs that burst into choking spores",
+   "wears": "red spotted toadstool hat, moss smock",
+   "colours": [
+    "toadstool red",
+    "moss green",
+    "cream"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Lilac-winged court perfumer who throws glass flasks of scent that choke or bring sleep",
+   "wears": "lilac open robe, nose mask, vial belt",
+   "colours": [
+    "lilac",
+    "gold",
+    "pale pink"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "lured away",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Contented island apothecary who brews burning fae nectar and flings it from a silver ladle",
+   "wears": "orange petal wrap, hibiscus crown, flask garland",
+   "colours": [
+    "marigold",
+    "hibiscus red",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "mature",
+   "enemy": "Master dyer of all redcap hats who flings scalding dye from a copper back-tank",
+   "wears": "red-soaked apron, stacked red hats",
+   "colours": [
+    "blood red",
+    "copper",
+    "soot black"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "enemy": "Plum-winged hostess of the poison banquet who tosses deadly goblets and sugared fruit bombs",
+   "wears": "plum gown slit high, sugared-fruit headdress",
+   "colours": [
+    "plum",
+    "gold",
+    "sugar pink"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "slender",
+   "enemy": "Grey moth-winged pixie who ties magic knots that tangle hair, fingers and feet",
+   "wears": "coat of tangled coloured threads",
+   "colours": [
+    "ash grey",
+    "foxglove pink",
+    "peacock blue"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Pearl-winged lady whose silver hand mirror shows soldiers themselves old, and weakens them",
+   "wears": "pearl mask, backless ivory mini-gown",
+   "colours": [
+    "ivory",
+    "moon silver",
+    "pale lilac"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "mature",
+   "enemy": "Bronze-winged bargain maker whose glowing contracts sign away a fighter's strength and speed",
+   "wears": "marigold waistcoat, bare arms, scroll case",
+   "colours": [
+    "marigold",
+    "ink black",
+    "bronze"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "thick",
+   "enemy": "Goat-legged hurdy-gurdy player whose low droning tune turns every listener's legs heavy",
+   "wears": "green velvet bolero, coin skirt, horn ribbons",
+   "colours": [
+    "moss green",
+    "copper",
+    "plum"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Midnight-winged name thief who traps names in glass bells, leaving their owners helpless",
+   "wears": "star-embroidered open robe, blank silver mask",
+   "colours": [
+    "midnight blue",
+    "moon silver",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "The one fairy queen, vast rainbow butterfly wings, whose soft commands make champions kneel",
+   "wears": "crown of glass flowers, open jewelled gown",
+   "colours": [
+    "foxglove pink",
+    "peacock blue",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "lean",
+   "enemy": "Cherry-pink-winged lord who sends storms of razor-edged petals through the whole squad",
+   "wears": "blossom-pink open shirt, white breeches, domino mask",
+   "colours": [
+    "cherry pink",
+    "white",
+    "moss green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Aqua dragonfly-winged lady who spins her parasol and flings cutting dewdrops at everyone",
+   "wears": "aqua ruffled minidress, lace gloves",
+   "colours": [
+    "aqua",
+    "white",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "bear",
+   "enemy": "Smoky-winged pixie weather thief who opens a stolen sack and lets the thunderstorm out",
+   "wears": "oversized rain hat, blue oilskin cape",
+   "colours": [
+    "storm grey",
+    "peacock blue",
+    "lightning yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Ice-winged lady of the frozen garden who breathes killing frost over the whole field",
+   "wears": "frost-lace bodice, icicle tiara, sheer train",
+   "colours": [
+    "ice blue",
+    "white",
+    "pale violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "bara",
+   "enemy": "Giant great-horned satyr, oldest of pipers, whose blast on the pipes flattens whole companies",
+   "wears": "ivy crown, leaf loincloth, gold horn rings",
+   "colours": [
+    "moss green",
+    "gold",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "enemy": "Flame-winged midsummer lady who raises rings of bonfire around everyone who faces her",
+   "wears": "gold sunburst crown, marigold silk strips",
+   "colours": [
+    "marigold",
+    "flame orange",
+    "gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Glowing teal moth-winged marsh knight who fights with a bronze blade of cold foxfire",
+   "wears": "bronze half-armour, reed kilt",
+   "colours": [
+    "teal",
+    "bronze",
+    "marsh green"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "athletic",
+   "enemy": "Blue-green damselfly-winged brook knight who slashes with a sword of rushing water",
+   "wears": "silver scale top, wet blue silk skirt",
+   "colours": [
+    "river blue",
+    "moon silver",
+    "reed green"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "hunk",
+   "enemy": "Red-furred goat-legged bonfire dancer who leaps in with two blazing blades of horn",
+   "wears": "ember-orange loincloth, ash body paint",
+   "colours": [
+    "ember orange",
+    "ash grey",
+    "red"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "athletic",
+   "enemy": "Frosty-winged pixie who duels knees with an icicle sword that freezes joints solid",
+   "wears": "snowdrop skirt, white fluff collar",
+   "colours": [
+    "ice blue",
+    "white",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "lured away",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Lost northern hero, happy at court, who swings the queen's greatsword of burning moonlight",
+   "wears": "silver harness, blue silk kilt, braided flowers",
+   "colours": [
+    "moon silver",
+    "peacock blue",
+    "blond gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Peacock-winged storm knight, feared at every court, who strikes with a glass sword of lightning",
+   "wears": "blue-enamelled bikini plate, feathered helm",
+   "colours": [
+    "peacock blue",
+    "electric white",
+    "gold"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "mature",
+   "enemy": "Bog pixie with dull green wings who swings a lantern and calls burning wisps",
+   "wears": "muddy green hood, rush cape",
+   "colours": [
+    "bog green",
+    "wisp blue",
+    "mud brown"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Wine-red-winged lady who calls up empty ball gowns that dance forward and stab",
+   "wears": "wine-red corset, open hoop skirt, fan",
+   "colours": [
+    "wine red",
+    "black",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Chequer-winged gambler whose tossed silver chessmen grow man-high and fight for him",
+   "wears": "black-and-white open coat, chequered mask",
+   "colours": [
+    "black",
+    "white",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "voluptuous",
+   "enemy": "Goat-legged priestess of the vine who pours out wine that rises as snarling leopards",
+   "wears": "sheer violet drapes, gold grape-leaf crown",
+   "colours": [
+    "violet",
+    "gold",
+    "wine red"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "bara",
+   "enemy": "The one fairy king, dark emperor-moth wings, whose horn calls up ghostly huntsmen and stags",
+   "wears": "antler crown, black fur cloak, bare chest",
+   "colours": [
+    "midnight green",
+    "moon silver",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Painted-winged mistress of the toy theatre who raises life-sized wooden puppets with bronze swords",
+   "wears": "harlequin leotard, ruff, glowing finger-strings",
+   "colours": [
+    "foxglove pink",
+    "marigold",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "slender",
+   "enemy": "Goat-legged piper whose quick reed tunes speed his friends and close small wounds",
+   "wears": "daisy chain, pale blue hip scarf",
+   "colours": [
+    "sky blue",
+    "daisy white",
+    "fawn"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "curvy",
+   "enemy": "Grey-haired, lace-winged pixie seamstress who stitches up her side's wounds with glowing cobweb thread",
+   "wears": "patchwork pinafore, pincushion hat",
+   "colours": [
+    "moon silver",
+    "marigold",
+    "dusty rose"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "lured away",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Celebrated minstrel who stayed for the music and strengthens the dancers with lute songs",
+   "wears": "open green velvet doublet, rose garland",
+   "colours": [
+    "emerald green",
+    "rose pink",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Ribbon-tailed butterfly-winged lady whose silk favours tied on knights turn aside blows",
+   "wears": "dress of wound coloured ribbons",
+   "colours": [
+    "foxglove pink",
+    "marigold",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Silver-winged royal cupbearer who pours liquid moonlight that shields and refreshes the whole court",
+   "wears": "white silk hip-wrap, silver collar, circlet",
+   "colours": [
+    "moon silver",
+    "white",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "enemy": "Grand violet-winged fairy godmother who wishes glass armour and new strength onto her favourites",
+   "wears": "low violet gown, star wand, glass slippers",
+   "colours": [
+    "violet",
+    "glass blue",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "slender",
+   "enemy": "Bent redcap curse-maker who throws glowing red handprints that mark victims for death",
+   "wears": "limp red cap, bone beads, grey rags",
+   "colours": [
+    "blood red",
+    "bone white",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "slender",
+   "enemy": "Black-and-pink-winged pixie who jabs hot pins into wax dolls to burn their likenesses",
+   "wears": "black petal dress, crown of pins",
+   "colours": [
+    "black",
+    "foxglove pink",
+    "wax yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "lean",
+   "enemy": "White-furred, crook-horned satyr seer who shakes a bone rattle and calls down fevers",
+   "wears": "goat-skull mask, foxglove garland, hide loincloth",
+   "colours": [
+    "bone white",
+    "foxglove pink",
+    "dark green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "troll",
+   "sex": "woman",
+   "people": "troll",
+   "body": "voluptuous",
+   "enemy": "Huge shaggy swamp troll who stirs curses in her cauldron and ladles out green fire",
+   "wears": "lily-pad wrap, necklace of charms",
+   "colours": [
+    "swamp green",
+    "copper",
+    "lily white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Singed moth-winged candle lord who lights each enemy's candle and burns them down with it",
+   "wears": "crown of lit candles, long open black robe",
+   "colours": [
+    "black",
+    "candle gold",
+    "wax white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Black swallowtail-winged guest nobody invited, whose silver spindle lays slow and deadly curses",
+   "wears": "black thorn-lace gown, veil, tall horned headdress",
+   "colours": [
+    "black",
+    "poison green",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "lean",
+   "enemy": "Amber dragonfly-winged pixie drover who switches a snapping stag beetle bigger than himself into battle",
+   "wears": "beetle-shell shoulder cape, bark breeches",
+   "colours": [
+    "amber",
+    "beetle black",
+    "moss green"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Emerald-winged garden lady who sets two screaming, sharp-clawed peacocks on her guests",
+   "wears": "peacock-feather skirt, emerald halter, plumed mask",
+   "colours": [
+    "emerald green",
+    "peacock blue",
+    "gold"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "bear",
+   "enemy": "Broad redcap badger-keeper who goads a huge scarred badger down enemy legs",
+   "wears": "red fur-trimmed cap, thick leather gloves, breeches",
+   "colours": [
+    "blood red",
+    "badger grey",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "athletic",
+   "enemy": "Goat-legged goatherd whose monstrous black billy goat butts down whatever her crook points at",
+   "wears": "wool bandeau, short yellow kilt, cowbell belt",
+   "colours": [
+    "sun yellow",
+    "black",
+    "wool white"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "enemy": "Brown owl-moth-winged falconer lord who sends down an owl as big as a bear",
+   "wears": "feathered shoulder cape, long glove, tight breeches",
+   "colours": [
+    "tawny brown",
+    "cream",
+    "amber"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "enemy": "Opal-winged lady of the silver wood whose savage white unicorn gores whoever approaches her",
+   "wears": "white silk drapes, opal girdle, silver bridle-rope",
+   "colours": [
+    "white",
+    "opal pink",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "musclegut",
+   "enemy": "Broken-nosed redcap pit brawler who punches low, bites and shrugs off his bruises",
+   "wears": "small red cap, hand wraps, short breeches",
+   "colours": [
+    "blood red",
+    "dirty cream",
+    "brown"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "athletic",
+   "enemy": "Bumblebee-winged pixie scrapper who zips about punching noses and kicking shins",
+   "wears": "moss-green wrap top, puffed shorts, bandaged knuckles",
+   "colours": [
+    "moss green",
+    "honey yellow",
+    "brown"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "lured away",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Joyful travelling acrobat who joined the endless dance and fights with flips and palm strikes",
+   "wears": "open pink silk vest, loose trousers, peonies",
+   "colours": [
+    "peony pink",
+    "jade green",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "curvy",
+   "enemy": "Goat-legged tavern dancer who spins on her hands and breaks jaws with bronze-ringed hooves",
+   "wears": "fringed teal bikini, bracelets, hoof bells",
+   "colours": [
+    "teal",
+    "bronze",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "bara",
+   "enemy": "Broken-horned satyr wrestling champion of every midsummer fair who throws armoured men bare-handed",
+   "wears": "wide gold champion's belt, short white loincloth",
+   "colours": [
+    "gold",
+    "white",
+    "chestnut brown"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "enemy": "Ghost-white-winged lady of the last dance who kills partners with graceful open-handed blows",
+   "wears": "white feather mask, backless silver dance dress",
+   "colours": [
+    "ghost white",
+    "moon silver",
+    "foxglove pink"
+   ]
+  }
+ ],
+ "read": true
+}

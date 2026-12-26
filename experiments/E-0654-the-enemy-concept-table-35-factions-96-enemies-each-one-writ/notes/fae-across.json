@@ -1,0 +1,872 @@
+[
+ {
+  "id": "eldritch/guardian-elite-a",
+  "like": "ghosts/guardian-boss-b",
+  "wrong": "Crawling wall of merged soldiers, sunken helmets and torn surcoats, shoving forward",
+  "instead": "Giant barrel-bodied sea anemone that roots itself in the way and smothers blows in thick tentacles"
+ },
+ {
+  "id": "soldiers/guardian-normal-a",
+  "like": "western-kingdom/guardian-normal-a",
+  "wrong": "Western man in steel helmet and blue tabard, stabbing around a tall planted shield",
+  "instead": "Trench sapper in rolled shirtsleeves who shoves an earth-filled wicker gabion ahead and swings a spade"
+ },
+ {
+  "id": "vampires/guardian-elite-b",
+  "like": "western-kingdom/guardian-boss-b",
+  "wrong": "Castellan lady in steel bodice and split skirts, barred gate-like shield, heavy blunt weapon",
+  "instead": "Vampire lady of the dressing chamber who blocks with a tall silver-framed mirror that shows no reflection of her"
+ },
+ {
+  "id": "elven-woods/guardian-elite-b",
+  "like": "fae/guardian-elite-b",
+  "wrong": "Hedge-keeping woman in corset armour, green and red, catching attackers on a thorny shield",
+  "instead": "Elf river boatwright who shelters behind an upturned swan-prowed canoe and strikes with a long paddle"
+ },
+ {
+  "id": "cultists/heavyweight-boss-a",
+  "like": "western-kingdom/heavyweight-elite-a",
+  "wrong": "Bare-chested Western executioner in black, face covered, killing with one huge axe stroke",
+  "instead": "Bloated high priest who swings the cult's bronze sacrificial basin by its rim"
+ },
+ {
+  "id": "skeletons/heavyweight-elite-a",
+  "like": "western-kingdom/heavyweight-elite-a",
+  "wrong": "Black-hooded executioner making one slow, terrible chop with a broad axe",
+  "instead": "Skeleton gravekeeper who heaves a carved tombstone still fixed to its broken iron post"
+ },
+ {
+  "id": "golems/heavyweight-elite-b",
+  "like": "western-kingdom/heavyweight-elite-a",
+  "wrong": "Another black-hooded executioner bringing down a huge axe",
+  "instead": "Stitched laboratory porter with one monstrous green orc arm, swinging a riveted iron operating table"
+ },
+ {
+  "id": "dragons/heavyweight-elite-b",
+  "like": "dragon-throne/heavyweight-elite-a",
+  "wrong": "Dragonkin executioner in black and crimson, one stroke of an enormous blade",
+  "instead": "Dragonkin feeder of the brood who swings a whole frozen ox haunch on a meat hook"
+ },
+ {
+  "id": "dragons/heavyweight-normal-b",
+  "like": "dragon-throne/heavyweight-normal-a",
+  "wrong": "Crocodile dragonkin man underground, swinging a two-handed maul at intruders, bronze belt",
+  "instead": "Horned dragonkin egg-warmer who swings a long iron fire-rake heaped with glowing coals"
+ },
+ {
+  "id": "bandits/heavyweight-elite-b",
+  "like": "dragon-throne/heavyweight-elite-b",
+  "wrong": "Dragonkin woman in brief leathers swinging a heavy strongbox-trade weight on a chain",
+  "instead": "Ogre woman wagon-wrecker who swings a torn-off cart axle with one wheel still attached"
+ },
+ {
+  "id": "eldritch/heavyweight-normal-b",
+  "like": "mermen/heavyweight-normal-a",
+  "wrong": "Grey hammerhead shark-man with rope-wrapped hips; his anchor also repeats mermen/heavyweight-normal-b",
+  "instead": "Bloated anglerfish deep one who swings a barnacled stone altar slab in both hands"
+ },
+ {
+  "id": "eldritch/heavyweight-boss-b",
+  "like": "zombies/heavyweight-boss-a",
+  "wrong": "Giant undead-looking bell-ringer in ruined sexton's clothes, swinging a church bell",
+  "instead": "Lighthouse keeper grown giant, swinging the great lamp fused to his arm, an eye burning inside"
+ },
+ {
+  "id": "ensorcelled-thralls/heavyweight-boss-b",
+  "like": "northern-jarldom/heavyweight-elite-a",
+  "wrong": "Northern seafarer draped in rusty ship chain, smashing lines with a ship's anchor",
+  "instead": "Spellbound giantess queen, violet mist streaming, who swings her own uprooted stone throne"
+ },
+ {
+  "id": "elven-woods/heavyweight-elite-b",
+  "like": "eastern-empire/heavyweight-elite-b",
+  "wrong": "Woman guarding the alarm bell, crushing intruders with its long bronze striker, green and cream",
+  "instead": "Elf sluice-keeper who swings the long carved oak lever of the forest's water gates"
+ },
+ {
+  "id": "slimes/heavyweight-boss-a",
+  "like": "skeletons/heavyweight-boss-b",
+  "wrong": "Walking mammoth skeleton that tramples ranks and sweeps them aside with its tusks",
+  "instead": "Vast amber slime filling a ruined watchtower, which it lifts and slams down on whole ranks"
+ },
+ {
+  "id": "golems/heavyweight-elite-a",
+  "like": "constructs/heavyweight-normal-a",
+  "wrong": "Iron pile-driver machine-creature that raises a heavy ram and drops it on foes",
+  "instead": "Iron furnace-tender golem that swings a huge ladle of cooling slag"
+ },
+ {
+  "id": "zombies/rogue-elite-a",
+  "like": "vampires/rogue-elite-a",
+  "wrong": "Barber slashing throats with razors, open waistcoat on bare chest, towel over him",
+  "instead": "Dead gravedigger's boy, still in burial shirt, who lunges from open graves with a broken coffin-plate shard"
+ },
+ {
+  "id": "cultists/rogue-elite-b",
+  "like": "demons/rogue-elite-b",
+  "wrong": "Eyeless dark winged horror that swoops, rakes with hooked claws and flits away",
+  "instead": "Skinless sacrificial goat raised by the cult, bounding from the altar and slashing with ritual blades tied to its horns"
+ },
+ {
+  "id": "fae/rogue-boss-a",
+  "like": "devils/rogue-normal-a",
+  "wrong": "Tiny winged rogue stabbing with two stolen silver letter openers",
+  "instead": "Scarred hawkmoth-winged pixie duellist in thistledown ruff, riding-booted, fencing with a long wasp-sting rapier"
+ },
+ {
+  "id": "dragons/rogue-normal-a",
+  "like": "greenskins/rogue-normal-a",
+  "wrong": "Small patched-hooded cutpurse who stabs at legs with two blades, then scurries off",
+  "instead": "Kobold egg-warden in eggshell cap and nest-straw wrap, darting out to slash with a broken dragon-claw"
+ },
+ {
+  "id": "ghosts/rogue-elite-b",
+  "like": "fae/rogue-elite-a",
+  "wrong": "Black half-masked violet ball guest who waltzes past guards and stabs with stiletto",
+  "instead": "Drowned ghost skater in frosted winter furs, gliding through the line and slashing with her ice skates"
+ },
+ {
+  "id": "bandits/rogue-elite-a",
+  "like": "eastern-empire/rogue-elite-a",
+  "wrong": "Rope-harnessed climber who drops from above and stabs with iron climbing gear",
+  "instead": "Elf poacher in patched deerskins who bursts from roadside bracken and slashes with a skinning knife"
+ },
+ {
+  "id": "spirits/balanced-fighter-normal-a",
+  "like": "zombies/balanced-fighter-normal-a",
+  "wrong": "Dead countryman in open shirtwear, hacking steadily with a long hedging billhook.",
+  "instead": "Ancestral village miller of green light, striking and blocking with a long oak quarterstaff, flour sacks at his belt."
+ },
+ {
+  "id": "ghosts/balanced-fighter-elite-a",
+  "like": "spirits/balanced-fighter-elite-a",
+  "wrong": "Dead elf man in pale silver, turning graceful sweeps with a bladed polearm.",
+  "instead": "Ghostly castle night watchman who fights with a halberd and a cold blue lantern."
+ },
+ {
+  "id": "northern-jarldom/balanced-fighter-boss-b",
+  "like": "southern-isles/balanced-fighter-boss-b",
+  "wrong": "Famous pirate captain woman, open long red coat, low bodice, ship's blade and parrying off-hand.",
+  "instead": "Jarl's widowed mother ruling the hall, in bearskin and gilded mail, fighting with a broad heirloom sword and shield."
+ },
+ {
+  "id": "soldiers/balanced-fighter-elite-b",
+  "like": "inquisitors/balanced-fighter-elite-b",
+  "wrong": "Eastern woman knight in lacquered armour and white, controlling ground with a sweeping glaive.",
+  "instead": "Company colour-bearer, a Southern woman who fights with a spear-tipped banner pole and short sword."
+ },
+ {
+  "id": "soldiers/balanced-fighter-boss-b",
+  "like": "western-kingdom/balanced-fighter-boss-b",
+  "wrong": "Champion duellist woman in fitted full plate, fighting with a bastard sword.",
+  "instead": "Grizzled regimental sergeant-major, a Northern woman in buff coat and sash, fighting with a sergeant's half-pike."
+ },
+ {
+  "id": "tribesmen/berserker-normal-a",
+  "like": "orc-horde/berserker-normal-a",
+  "wrong": "Howling near-naked orc man charging ahead of the line, paired chopping weapons, bone necklace",
+  "instead": "Human initiate in white clay and a tall grass mask, swinging a heavy carved ironwood paddle-club"
+ },
+ {
+  "id": "fae/berserker-boss-b",
+  "like": "southern-isles/berserker-elite-b",
+  "wrong": "Whirling dancer in gold bikini and red-gold cloth with two curved swords",
+  "instead": "Antlered fae huntress gone feral, wearing torn leaves and moonlit body paint, stabbing with a broken silver stag-spear"
+ },
+ {
+  "id": "skeletons/berserker-boss-a",
+  "like": "ghosts/berserker-boss-a",
+  "wrong": "Undead arena champion in open bronze crested helmet, single armour piece, arena red",
+  "instead": "Skeleton of a barrow king's champion, gold torc and rotted cloak, swinging a huge corroded bronze sword"
+ },
+ {
+  "id": "inquisitors/berserker-elite-a",
+  "like": "orc-horde/berserker-elite-a",
+  "wrong": "Bare-chested orc man in loincloth and forearm irons, flailing chains",
+  "instead": "Branded human penitent, a heavy wooden yoke locked across his shoulders, battering foes with its iron-capped ends"
+ },
+ {
+  "id": "cultists/berserker-boss-b",
+  "like": "beasts/berserker-boss-b",
+  "wrong": "Gigantic blood-red boar goring madly through the ranks",
+  "instead": "Towering many-armed idol of bone and clotted blood, lurching from its altar to pound worshippers and foes alike"
+ },
+ {
+  "id": "bandits/berserker-boss-b",
+  "like": "northern-jarldom/berserker-boss-b",
+  "wrong": "Red-haired Northern woman leader, nearly bare in pale fur chest band, rushing in unguarded",
+  "instead": "Grey-braided smuggler matriarch in rolled shirtsleeves and torn petticoat, swinging a tavern anchor-chain"
+ },
+ {
+  "id": "bandits/sniper-normal-a",
+  "like": "ghosts/sniper-normal-a",
+  "wrong": "Marsh wildfowler in open waxed coat, bare chest, firing one enormous duck gun",
+  "instead": "Crooked toll-keeper who shoots a heavy crossbow from behind his stolen toll-gate bar"
+ },
+ {
+  "id": "demons/sniper-normal-b",
+  "like": "beasts/sniper-elite-b",
+  "wrong": "Large chameleon waiting motionless far back, then shooting its tongue like a harpoon",
+  "instead": "Bloated furnace-bellied fiend that slowly swells, then belches one white-hot iron slug through a shield"
+ },
+ {
+  "id": "vampires/sniper-boss-a",
+  "like": "fae/sniper-boss-a",
+  "wrong": "Antlered half-mask, hunting coat on bare chest, lordly man-hunter with giant antler weapon",
+  "instead": "Ancient vampire castellan in black plate who shoots iron stakes from a coffin-shaped arbalest"
+ },
+ {
+  "id": "soldiers/sniper-elite-a",
+  "like": "slavers/sniper-boss-b",
+  "wrong": "Wolfkin in open oxblood coat firing a huge wall gun from forked iron rest",
+  "instead": "Stout human siege engineer in royal blue who sights a small wheeled bolt-thrower with brass instruments"
+ },
+ {
+  "id": "slavers/sniper-elite-a",
+  "like": "southern-isles/sniper-elite-b",
+  "wrong": "Southern seafaring woman harpooner skewering one target with a heavy harpoon gun",
+  "instead": "Slave-ship lookout woman who drops runaways with drugged darts from a long brass air rifle"
+ },
+ {
+  "id": "slavers/sniper-elite-b",
+  "like": "ensorcelled-thralls/sniper-normal-a",
+  "wrong": "Captive elf man in steel restraints and faded green, forced to shoot heavy arrows",
+  "instead": "Hired human tracker with a caged hawk and heavy crossbow, paid per runaway"
+ },
+ {
+  "id": "celestials/sniper-elite-a",
+  "like": "elven-woods/sniper-boss-a",
+  "wrong": "Elf woman in white and silver-gold whose white bow never wastes an arrow",
+  "instead": "Many-eyed wheel of golden rings that slowly aligns, then fires one piercing sunbeam"
+ },
+ {
+  "id": "northern-jarldom/shooter-elite-a",
+  "like": "southern-isles/shooter-boss-a",
+  "wrong": "Sea raider emptying many pistols from black belts crossed on a bare chest",
+  "instead": "Bare-armed whaler in a sealskin vest who hurls short bone harpoons one after another from a back basket"
+ },
+ {
+  "id": "wolfkin-tribes/shooter-elite-b",
+  "like": "bandits/shooter-elite-b",
+  "wrong": "Female road robber firing many belted pistols in turn, dark red and brass",
+  "instead": "Wolfkin fowler in a grey heron-feather cape who whips bone-tipped throwing darts from a notched throwing stick"
+ },
+ {
+  "id": "greenskins/shooter-elite-b",
+  "like": "orc-horde/shooter-elite-b",
+  "wrong": "Orc woman slinger in halter and short hide skirt with bulging shot pouch",
+  "instead": "Goblin woman beekeeper in a woven straw veil who flicks angry hornets from a row of clay pots"
+ },
+ {
+  "id": "slavers/shooter-elite-b",
+  "like": "orc-horde/shooter-elite-b",
+  "wrong": "Orc woman slinger in red halter whipping metal shot from belt pouches",
+  "instead": "Northern woman caravan tallykeeper in a grey fur-collared coat, firing numbered brass tags from a spring-loaded tube"
+ },
+ {
+  "id": "skeletons/shooter-elite-a",
+  "like": "ghosts/shooter-elite-a",
+  "wrong": "Undead eastern guard in old plated armour pumping a repeating crossbow",
+  "instead": "Skeleton temple drummer in faded violet rags who flicks bronze cymbal discs from a stack on its arm"
+ },
+ {
+  "id": "ghosts/shooter-normal-b",
+  "like": "tribesmen/shooter-normal-b",
+  "wrong": "Southern herder woman whirling a sling, in cropped top and short red skirt",
+  "instead": "Ghostly theatre knife-thrower in a tattered sequinned gown, flinging pale glowing knives that return to her hands"
+ },
+ {
+  "id": "slavers/thrower-elite-b",
+  "like": "dragon-throne/thrower-elite-a",
+  "wrong": "Dragonkin man, a smith in soot black and ember orange, hurling red-hot iron",
+  "instead": "A burly human slave-brander who hurls cold iron shackle-weights from a studded belt"
+ },
+ {
+  "id": "dragons/thrower-boss-b",
+  "like": "dragon-throne/thrower-boss-a",
+  "wrong": "Dragonkin wrapped in bronze chain, casting chained harpoons that drag foes in",
+  "instead": "A dragonkin egg-warden matriarch who hurls huge shed dragon fangs from a back rack"
+ },
+ {
+  "id": "zombies/thrower-elite-b",
+  "like": "ghosts/thrower-normal-b",
+  "wrong": "Drowned undead fisherwoman in wet clothes throwing barbed fish spears",
+  "instead": "A dead washerwoman who hurls heavy wet stones from a rotten laundry basket"
+ },
+ {
+  "id": "soldiers/thrower-elite-b",
+  "like": "southern-isles/thrower-elite-b",
+  "wrong": "Southern human woman, bare-waisted grenade expert, sending fused round grenades to burst overhead",
+  "instead": "A Southern human pioneer sergeant who hurls sharpened entrenching spades from a back rack"
+ },
+ {
+  "id": "slavers/alchemist-normal-b",
+  "like": "greenskins/alchemist-normal-b",
+  "wrong": "Goblin mushroom picker lobbing fat puffballs that burst into choking spores.",
+  "instead": "A shackled human tar-boiler from the slave ship, flinging hot caulking pitch from a long-handled bucket."
+ },
+ {
+  "id": "fae/alchemist-normal-b",
+  "like": "greenskins/alchemist-normal-b",
+  "wrong": "Small mushroom-gathering woman in a mushroom-themed hat, flinging choking puffballs.",
+  "instead": "A moth-winged pixie dust-gatherer who shakes blinding, itching wing-scales from a silk sieve."
+ },
+ {
+  "id": "slavers/alchemist-elite-a",
+  "like": "inquisitors/alchemist-elite-a",
+  "wrong": "Masked, bare-chested man smoking people out of hiding with sulphur pots.",
+  "instead": "A branding-yard smith who flings hissing quench-oil and hot coals from an iron brazier pan."
+ },
+ {
+  "id": "vampires/alchemist-elite-a",
+  "like": "western-kingdom/alchemist-elite-a",
+  "wrong": "Court physician in an open robe or coat, attacking with a brass syringe.",
+  "instead": "A vampire blood-taster who hurls crystal decanters of spoiled, burning blood vintages."
+ },
+ {
+  "id": "inquisitors/alchemist-boss-b",
+  "like": "western-kingdom/alchemist-boss-b",
+  "wrong": "Elegant woman in low-cut, slit black gown splashing poison from a decanter.",
+  "instead": "The tribunal's relic-keeper, an elf in white vestments who shatters reliquaries of burning holy oil."
+ },
+ {
+  "id": "dragons/alchemist-boss-b",
+  "like": "cultists/alchemist-normal-b",
+  "wrong": "Cupbearer in a wine-coloured gown and gold, flinging poisoned wine.",
+  "instead": "The dragon's scale-polisher, a dragonkin who hurls urns of blazing gold-cleaning acid and oil."
+ },
+ {
+  "id": "ensorcelled-thralls/alchemist-normal-b",
+  "like": "cultists/alchemist-normal-b",
+  "wrong": "Bare-shouldered cupbearer in wine and gold, flinging harmful wine.",
+  "instead": "A spellbound lamp-lighter, sleepwalking through the mistress's halls and flinging burning lamp oil."
+ },
+ {
+  "id": "ensorcelled-thralls/alchemist-normal-a",
+  "like": "fae/alchemist-elite-a",
+  "wrong": "Male perfumer in violet tones, throwing glass vials of overpowering scent.",
+  "instead": "A spellbound apothecary's apprentice who endlessly grinds and flings the mistress's stupefying love powder from a mortar."
+ },
+ {
+  "id": "ensorcelled-thralls/alchemist-boss-a",
+  "like": "western-kingdom/alchemist-elite-b",
+  "wrong": "Renowned perfumer swinging a censer that drowns foes in scented smoke.",
+  "instead": "A famous elven glassmaker, now hollow-eyed, who shatters great glass orbs of liquid enchantment."
+ },
+ {
+  "id": "elven-woods/alchemist-boss-b",
+  "like": "vampires/alchemist-boss-b",
+  "wrong": "Poison-garden mistress in a low-cut, slit floral gown, throwing glass-held flower poison.",
+  "instead": "The elven moon-well keeper, who casts arcs of burning silver water from a crescent basin."
+ },
+ {
+  "id": "eastern-empire/artillerist-boss-a",
+  "like": "dragon-throne/artillerist-boss-a",
+  "wrong": "Master gunner firing a huge dragon-mouthed cannon, in gold-trimmed gear",
+  "instead": "Imperial bell-warden who rams a giant temple bell with a swinging log, its toll striking everyone"
+ },
+ {
+  "id": "eastern-empire/artillerist-elite-a",
+  "like": "southern-isles/artillerist-elite-a",
+  "wrong": "Bare-chested strongman firing a bronze mounted gun full of shot from the hip",
+  "instead": "Palace wall guard who whirls a long-chained iron brazier, scattering burning coals over everyone"
+ },
+ {
+  "id": "dragon-throne/artillerist-elite-b",
+  "like": "eastern-empire/artillerist-elite-b",
+  "wrong": "Festival fireworks woman launching bursting fireworks over the squad in bright silk",
+  "instead": "Dragonkin foundry-mistress who tips a huge crucible of molten gold across the whole line"
+ },
+ {
+  "id": "western-kingdom/artillerist-boss-b",
+  "like": "celestials/artillerist-elite-b",
+  "wrong": "Woman in white and gold gown sweeping burning sunlight from a great glass",
+  "instead": "Duchess of the siege train in heraldic half-plate, commanding a towering counterweight trebuchet"
+ },
+ {
+  "id": "soldiers/artillerist-normal-a",
+  "like": "southern-isles/artillerist-boss-a",
+  "wrong": "Bare-chested Southern man spraying burning oil from a metal tank and siphon",
+  "instead": "Stocky grenadier in a steel cap who hurls a bundled sheaf of lit grenades over everyone"
+ },
+ {
+  "id": "soldiers/artillerist-normal-b",
+  "like": "southern-isles/artillerist-normal-b",
+  "wrong": "Young woman rocketeer firing a fan of rockets from a hand-carried rack",
+  "instead": "Camp gunner in a quilted coat who fires a small leather-bound field gun on wheels"
+ },
+ {
+  "id": "soldiers/artillerist-elite-a",
+  "like": "constructs/artillerist-boss-a",
+  "wrong": "Living bronze gun walking on metal legs, bombarding everyone",
+  "instead": "Armoured draught ox with a crewed swivel gun on its back, raking the line"
+ },
+ {
+  "id": "zombies/artillerist-normal-b",
+  "like": "inquisitors/artillerist-normal-b",
+  "wrong": "Woman in sleeveless leather coat firing scrap from a hand-held swivel gun",
+  "instead": "Dead plague-cart woman who slings rotting, bursting corpse-sacks over the whole squad"
+ },
+ {
+  "id": "inquisitors/artillerist-boss-a",
+  "like": "western-kingdom/artillerist-boss-a",
+  "wrong": "Bare-chested Master of Ordnance hauling a giant bronze cannon by hand",
+  "instead": "High exorcist who swings a huge iron-framed tribunal bell, its toll felling everyone"
+ },
+ {
+  "id": "vampires/hexer-elite-b",
+  "like": "fae/hexer-normal-b",
+  "wrong": "Elegant pale lady in silver-white silk weakening foes with a silver hand mirror",
+  "instead": "Vampire perfumer whose crystal atomiser breathes a heavy rose scent that leaves fighters faint and slow"
+ },
+ {
+  "id": "bandits/hexer-elite-b",
+  "like": "eastern-empire/hexer-normal-b",
+  "wrong": "Human woman in a green-blue gown trapping fighters' reflections in a mirror to weaken them",
+  "instead": "Crooked tavern brewer who flings drugged ale from a cracked jug, leaving guards reeling and slow"
+ },
+ {
+  "id": "inquisitors/hexer-boss-b",
+  "like": "slavers/hexer-elite-b",
+  "wrong": "Beast-blooded woman jailer in tight leather, locking foes with a great glowing key",
+  "instead": "Catfolk mistress of penance who lowers a huge glowing iron scold's mask over the squad, silencing and slowing them"
+ },
+ {
+  "id": "ghosts/area-damage-wizard-elite-b",
+  "like": "eastern-empire/area-damage-wizard-elite-b",
+  "wrong": "Eastern woman in red silk floating paper lanterns that burst into fire over everyone",
+  "instead": "Dead Eastern shrine bell-maiden whose tolling handbells send out freezing rings"
+ },
+ {
+  "id": "catfolk-bazaar/area-damage-wizard-elite-a",
+  "like": "eastern-empire/area-damage-wizard-elite-b",
+  "wrong": "Floats paper lanterns over foes and bursts them into flame",
+  "instead": "A Bengal spice-seller who hurls open sacks of enchanted pepper in burning red clouds"
+ },
+ {
+  "id": "demons/area-damage-wizard-boss-a",
+  "like": "cultists/area-damage-wizard-boss-b",
+  "wrong": "Dark ruler hanging a floating black sun overhead that scorches everyone",
+  "instead": "Demon lord of the forges who cracks a colossal anvil, bursting molten iron over all"
+ },
+ {
+  "id": "bandits/area-damage-wizard-boss-a",
+  "like": "dragon-throne/area-damage-wizard-boss-b",
+  "wrong": "Rich hoarder whirling own hoard's coins into a storm over everyone",
+  "instead": "Outlawed court wizard, now robber chief, who hurls lightning from a stolen royal sceptre"
+ },
+ {
+  "id": "bandits/area-damage-wizard-elite-b",
+  "like": "tribesmen/area-damage-wizard-elite-b",
+  "wrong": "Wolfkin woman in leather halter whipping up a scouring storm of grit",
+  "instead": "A wolfkin poacher-witch who throws smoking herb bundles that burst into choking green fog"
+ },
+ {
+  "id": "dragon-throne/area-damage-wizard-elite-b",
+  "like": "tribesmen/area-damage-wizard-boss-b",
+  "wrong": "Sun-rayed woman turning a polished metal disc to scorch everyone with sunlight",
+  "instead": "Dragonkin incense priestess who swings a great gilt censer, spilling burning smoke over all"
+ },
+ {
+  "id": "southern-isles/area-damage-wizard-elite-b",
+  "like": "celestials/area-damage-wizard-elite-b",
+  "wrong": "Storm singer whose one high note calls lightning down on everyone",
+  "instead": "Celebrated wave-dancer whose sweeping arms bring great breakers crashing along the whole line"
+ },
+ {
+  "id": "elven-woods/area-damage-wizard-boss-b",
+  "like": "fae/area-damage-wizard-elite-b",
+  "wrong": "Pale winter lady in ice-blue and white frost lace, freezing the whole field",
+  "instead": "Elf keeper of the ancient grove who wakes giant roots to heave up the whole field"
+ },
+ {
+  "id": "eldritch/area-damage-wizard-elite-a",
+  "like": "gargoyles/area-damage-wizard-boss-b",
+  "wrong": "Monstrous peacock fanning its spread tail to blast everyone",
+  "instead": "Palace harp overgrown with flesh, its sinew strings playing one mind-breaking chord"
+ },
+ {
+  "id": "inquisitors/area-damage-wizard-elite-a",
+  "like": "bandits/area-damage-wizard-normal-a",
+  "wrong": "Bare-chested, soot-dark man shovelling burning coals over the whole squad",
+  "instead": "An orc penitent preacher whose roared sermon bursts out in waves of white fire"
+ },
+ {
+  "id": "bandits/single-target-wizard-boss-b",
+  "like": "soldiers/single-target-wizard-elite-b",
+  "wrong": "Woman in white and brass burning one target with sunlight through a great lens.",
+  "instead": "Masked highwaywoman mage who fires one huge blast from an enchanted, looted coach-horn."
+ },
+ {
+  "id": "vampires/single-target-wizard-elite-b",
+  "like": "western-kingdom/single-target-wizard-boss-b",
+  "wrong": "Jewelled woman firing one burning red beam through a huge ruby.",
+  "instead": "Enthralled opera singer whose single piercing high note strikes one victim like a crystal dart."
+ },
+ {
+  "id": "vampires/single-target-wizard-normal-a",
+  "like": "ghosts/single-target-wizard-normal-a",
+  "wrong": "Undead scholar, gown open on bare lean chest, casting one bolt from his book.",
+  "instead": "Vampire wine steward who uncorks a dusty bottle and shoots its enchanted vintage as one crimson bolt."
+ },
+ {
+  "id": "ghosts/single-target-wizard-boss-a",
+  "like": "inquisitors/single-target-wizard-boss-a",
+  "wrong": "Robed, chained judge passes sentence and a giant spectral weapon drops on one person.",
+  "instead": "Drowned admiral's wraith who fires one spectral cannonball from a ghostly ship's gun beside him."
+ },
+ {
+  "id": "eldritch/single-target-wizard-boss-a",
+  "like": "ghosts/single-target-wizard-boss-a",
+  "wrong": "Dreadful undead-looking judge in black judge's robe, condemning and striking down one victim.",
+  "instead": "Tower-tall drowned bell-ringer whose cracked bell-head opens and tolls one crushing magenta bolt."
+ },
+ {
+  "id": "dragon-throne/single-target-wizard-elite-b",
+  "like": "dragons/single-target-wizard-elite-b",
+  "wrong": "Blue-clad dragonkin storm caster hurling one lightning bolt from a metal rod.",
+  "instead": "Throne herald who strikes a great bronze gong, sending one visible shockwave through a single foe."
+ },
+ {
+  "id": "eastern-empire/single-target-wizard-boss-b",
+  "like": "wolfkin-tribes/single-target-wizard-boss-b",
+  "wrong": "Crescent-marked moon sorceress in silver and midnight blue, hurling one moonlight lance.",
+  "instead": "Phoenix Empress Dowager who looses one blazing phoenix from her long golden hairpin."
+ },
+ {
+  "id": "vampires/frontline-mage-elite-a",
+  "like": "catfolk-bazaar/frontline-mage-elite-a",
+  "wrong": "bare-chested glassmaker in heavy leather apron swinging a greatsword of molten glass",
+  "instead": "Bitten castle bell-ringer in chains, swinging a heavy blade that hums with shattering sound"
+ },
+ {
+  "id": "orc-horde/frontline-mage-elite-a",
+  "like": "vampires/frontline-mage-normal-a",
+  "wrong": "bare-chested swordsman duelling with a hardened glowing blood blade drawn from his palm",
+  "instead": "Orc bone-shaman whose jagged bone cleaver burns with the green ghost-fire of slain foes"
+ },
+ {
+  "id": "dragons/frontline-mage-elite-b",
+  "like": "dragon-throne/frontline-mage-elite-a",
+  "wrong": "bare-chested dragonkin man shaping molten matter from his forearms into blades",
+  "instead": "Dragonkin hoard-guard wielding a shed dragon claw as a greatsword, dripping its dragon's green acid"
+ },
+ {
+  "id": "dragons/frontline-mage-normal-a",
+  "like": "catfolk-bazaar/frontline-mage-normal-b",
+  "wrong": "dancing woman in scarlet and gold hip finery, whirling in with burning blade",
+  "instead": "Dragonkin egg-warden in pale hide wraps, stabbing with a dragon-fang short sword crackling with lightning"
+ },
+ {
+  "id": "demons/frontline-mage-boss-b",
+  "like": "devils/frontline-mage-boss-b",
+  "wrong": "both are a Storm Countess of hell, in torn purple finery, cutting through ranks",
+  "instead": "Towering mantis-limbed plague demon who reaps ranks with scythe arms dripping black venom"
+ },
+ {
+  "id": "greenskins/summoner-normal-b",
+  "like": "fae/summoner-normal-a",
+  "wrong": "Small hooded bog guide in rushes, lantern releasing blue will-o'-wisps",
+  "instead": "Goblin frog-wife who thumps a hollow log and calls fat, biting marsh toads"
+ },
+ {
+  "id": "greenskins/summoner-elite-a",
+  "like": "wolfkin-tribes/summoner-normal-a",
+  "wrong": "Burly hide-caped man raises a horned beast skull, sending charging ghost beasts",
+  "instead": "Orc pit-beater who bangs a slop trough and calls hungry cave lizards from their burrows"
+ },
+ {
+  "id": "fae/summoner-elite-a",
+  "like": "devils/summoner-boss-a",
+  "wrong": "Gambler in black-and-chequered open coat whose chessmen grow large and fight",
+  "instead": "Fae card-sharp in moth-grey silks whose thrown playing cards unfold into thin paper knaves"
+ },
+ {
+  "id": "fae/summoner-boss-b",
+  "like": "ensorcelled-thralls/summoner-boss-a",
+  "wrong": "Theatrical puppet-master boss fighting through armed, life-sized puppets",
+  "instead": "Fairy mistress of the midnight carousel, whose painted horses and hares break loose and charge"
+ },
+ {
+  "id": "catfolk-bazaar/summoner-elite-b",
+  "like": "ensorcelled-thralls/summoner-boss-b",
+  "wrong": "Mirror woman in silver, mirror-sewn dress calling glassy copies of people",
+  "instead": "Catfolk spice-seller who flings coloured powders that swirl up into snarling spice-dust jackals"
+ },
+ {
+  "id": "vampires/summoner-normal-b",
+  "like": "catfolk-bazaar/summoner-elite-a",
+  "wrong": "Furred clothes-handler whose empty fine garments rise and fight",
+  "instead": "Wolfkin kennel-mistress who whistles up the castle's gaunt, red-eyed blood hounds"
+ },
+ {
+  "id": "vampires/summoner-elite-a",
+  "like": "ghosts/summoner-normal-b",
+  "wrong": "Hooded grave keeper with iron keys, moss green, waking shades of the buried",
+  "instead": "Orc cellarman who breaches old casks, letting crawling blood-thralls spill out to fight"
+ },
+ {
+  "id": "western-kingdom/summoner-boss-b",
+  "like": "celestials/summoner-normal-b",
+  "wrong": "Star-reader in silver-starred deep blue calling down constellation beasts",
+  "instead": "Royal Clockmistress whose great cathedral clock sends out its gilded knights and saints to fight"
+ },
+ {
+  "id": "southern-isles/summoner-normal-b",
+  "like": "elven-woods/summoner-boss-b",
+  "wrong": "Water witch in wet, clinging blue raising a serpent of living water",
+  "instead": "Crab-caller who drums on an upturned coconut bowl, bringing armoured coconut crabs up the beach"
+ },
+ {
+  "id": "greenskins/support-mage-normal-a",
+  "like": "orc-horde/support-mage-normal-a",
+  "wrong": "Paint-splattered greenskin man with paint pots slapping glowing red ward marks onto allies",
+  "instead": "Goblin junk-tinker who straps glowing pot lids and scrap plates onto allies as charmed armour"
+ },
+ {
+  "id": "greenskins/support-mage-elite-b",
+  "like": "orc-horde/support-mage-normal-b",
+  "wrong": "Greenskin camp cook in stained apron ladling glowing broth that mends and emboldens",
+  "instead": "Goblin mushroom-keeper who pumps glowing healing spores over allies from a patched leather bellows"
+ },
+ {
+  "id": "fae/support-mage-elite-a",
+  "like": "western-kingdom/support-mage-elite-a",
+  "wrong": "Western human minstrel in open velvet doublet and tight hose, strengthening allies by lute",
+  "instead": "Mortal storyteller who never went home, reading glowing tales from a storybook that make listeners brave"
+ },
+ {
+  "id": "western-kingdom/support-mage-boss-a",
+  "like": "catfolk-bazaar/support-mage-boss-a",
+  "wrong": "Rich man in open luxurious coat tossing enchanted gold coins that shield his guards",
+  "instead": "The King-of-Arms, grand old herald whose painted coats of arms become glowing shields before the knights"
+ },
+ {
+  "id": "dragon-throne/support-mage-normal-b",
+  "like": "vampires/support-mage-normal-b",
+  "wrong": "Cupbearer woman in draped red gown, corded under the bust, pouring healing red drink",
+  "instead": "Shrine ember-keeper who lifts glowing coals with long gold tongs, their warmth closing guards' wounds"
+ },
+ {
+  "id": "western-kingdom/support-mage-normal-b",
+  "like": "soldiers/support-mage-normal-a",
+  "wrong": "Western human army medic in apron stitching soldiers' wounds with needle and glowing thread",
+  "instead": "Royal herb-gardener who tosses bundles of glowing lavender that soothe and close knights' wounds"
+ },
+ {
+  "id": "celestials/support-mage-elite-b",
+  "like": "wolfkin-tribes/support-mage-elite-b",
+  "wrong": "Wolfkin singer whose sacred howl magically strengthens and protects allies",
+  "instead": "Angel gatekeeper whose great glowing keys lock shields of light around the host"
+ },
+ {
+  "id": "ghosts/witch-shaman-normal-b",
+  "like": "catfolk-bazaar/witch-shaman-normal-b",
+  "wrong": "Shawled fortune-teller in tight bodice whose cards burn foes with violet flame",
+  "instead": "Dead widow in mourning dress who rings a cracked handbell, each toll searing the one she names"
+ },
+ {
+  "id": "greenskins/witch-shaman-elite-b",
+  "like": "orc-horde/witch-shaman-boss-b",
+  "wrong": "Orc tattoo-witch in black hide wrap whose glowing ink burns distant foes",
+  "instead": "Orc hornet-keeper who shakes a smoking nest on a pole, her hornets leaving burning welts"
+ },
+ {
+  "id": "greenskins/witch-shaman-boss-b",
+  "like": "orc-horde/witch-shaman-normal-b",
+  "wrong": "Orc woman blowing cursed embers or ash that cling and keep burning",
+  "instead": "Huge orc brew-witch who hurls ladles of boiling green curse-broth from a cauldron on her back"
+ },
+ {
+  "id": "greenskins/witch-shaman-normal-a",
+  "like": "zombies/witch-shaman-normal-a",
+  "wrong": "Cowhide-clad cattleman whose glowing branding iron marks distant foes",
+  "instead": "Orc boar-caller shaman in a bristly boar pelt who smears foes with burning red tusk-marks"
+ },
+ {
+  "id": "dragon-throne/witch-shaman-normal-a",
+  "like": "inquisitors/witch-shaman-normal-a",
+  "wrong": "Bare-chested official in leather apron marking foes with a glowing iron",
+  "instead": "Dragonkin censer-bearer in crimson temple silks who swings burning incense that settles as curse-marks"
+ },
+ {
+  "id": "dragons/witch-shaman-boss-b",
+  "like": "dragon-throne/witch-shaman-boss-b",
+  "wrong": "Dragonkin woman in loose black silk shaping burning curses from smoke",
+  "instead": "Dragonkin egg-warden matriarch in eggshell armour who curses nest-robbers with glowing cracks across their skin"
+ },
+ {
+  "id": "dragons/witch-shaman-elite-b",
+  "like": "greenskins/witch-shaman-elite-a",
+  "wrong": "Small shaggy-cloaked doll-burner lighting dolls so his victims burn too",
+  "instead": "Withered kobold tooth-keeper who hammers shed dragon fangs into the ground, opening burning bites on foes"
+ },
+ {
+  "id": "slavers/witch-shaman-elite-a",
+  "like": "ensorcelled-thralls/witch-shaman-elite-a",
+  "wrong": "Chained, collared Eastern man writing burning curses in black ink",
+  "instead": "Smug Eastern debt-broker in sulphur silk whose clicking abacus beads burn sums into debtors' skin"
+ },
+ {
+  "id": "slavers/witch-shaman-boss-a",
+  "like": "orc-horde/witch-shaman-normal-a",
+  "wrong": "Orc curser leaving burning red handprints on distant foes",
+  "instead": "Orc shackle-witch who snaps brass manacles shut in the air, closing red-hot cuffs on foes"
+ },
+ {
+  "id": "fae/witch-shaman-normal-a",
+  "like": "orc-horde/witch-shaman-normal-a",
+  "wrong": "Bone-strung curse-maker throwing glowing red handprints that mark victims",
+  "instead": "Bent redcap who wrings his dripping cap over foes' stolen boots, making their every footprint burn"
+ },
+ {
+  "id": "northern-jarldom/witch-shaman-normal-a",
+  "like": "wolfkin-tribes/witch-shaman-normal-a",
+  "wrong": "Hide-clad hunt shaman marking prey with burning ochre-red handprints",
+  "instead": "Drum shaman in reindeer hide who beats a painted drum, its red figures burning onto foes"
+ },
+ {
+  "id": "catfolk-bazaar/witch-shaman-elite-a",
+  "like": "slavers/witch-shaman-elite-b",
+  "wrong": "Candle-maker wearing a wooden yoke of lit candles, burning foes through them",
+  "instead": "Hairless catfolk perfume-seller who dabs foes with cursed scent that ignites on skin"
+ },
+ {
+  "id": "ensorcelled-thralls/witch-shaman-normal-b",
+  "like": "bandits/witch-shaman-normal-b",
+  "wrong": "Hedge witch in crooked pointed hat burning victims through small effigies",
+  "instead": "Spellbound village bell-girl, jerked by glowing threads, whose collar bells brand whoever hears them"
+ },
+ {
+  "id": "devils/witch-shaman-boss-b",
+  "like": "fae/witch-shaman-boss-b",
+  "wrong": "Wicked fairy-tale godmother in dark gown cursing victims with a precious spindle",
+  "instead": "Archdevil opera diva in violet and gold whose sustained high note sets one chosen listener alight"
+ },
+ {
+  "id": "bandits/witch-shaman-boss-a",
+  "like": "inquisitors/witch-shaman-boss-a",
+  "wrong": "Black-hatted, long-coated, bare-chested man cursing foes with burning wanted papers",
+  "instead": "Gallows-cheating outlaw warlock with a noose scar who burns foes by knotting his own cut rope"
+ },
+ {
+  "id": "eastern-empire/witch-shaman-elite-b",
+  "like": "northern-jarldom/witch-shaman-elite-b",
+  "wrong": "Dark-gowned witch whose lantern releases clinging blue flames",
+  "instead": "Court witch who snaps open a painted fan, sending burning paper moths onto her chosen victim"
+ },
+ {
+  "id": "cultists/paladin-elite-b",
+  "like": "western-kingdom/paladin-normal-b",
+  "wrong": "Western woman knight in fitted breastplate, fighting by sword and healing with a shining lantern",
+  "instead": "Masked idol-keeper who blocks with a carved idol slab, its weeping eyes healing the faithful, and swings a sickle"
+ },
+ {
+  "id": "soldiers/paladin-boss-a",
+  "like": "western-kingdom/paladin-elite-a",
+  "wrong": "Knight-banneret in steel plate whose standard lifts and mends the whole line",
+  "instead": "Huge old drum-major knight whose war drum's beat mends the company, fighting with an iron-shod drum mallet"
+ },
+ {
+  "id": "ensorcelled-thralls/animal-master-normal-b",
+  "like": "fae/animal-master-normal-b",
+  "wrong": "Elegant lady in peacock blue and gold setting clawing peacocks on foes.",
+  "instead": "Spellbound shepherdess moving in one trance with her blank-eyed flock, which tramples and butts together."
+ },
+ {
+  "id": "ensorcelled-thralls/animal-master-elite-a",
+  "like": "bandits/animal-master-elite-a",
+  "wrong": "Northern showman type whose chained dancing bear fights for him.",
+  "instead": "Spellbound reindeer herder yoked beside his entranced bull reindeer, both lowering their heads and charging in step."
+ },
+ {
+  "id": "elven-woods/animal-master-elite-b",
+  "like": "northern-jarldom/animal-master-boss-a",
+  "wrong": "Bare-chested man in harness and kilt, shoulder to shoulder with huge armoured bear.",
+  "instead": "Elf glade-warden whose giant red squirrel leaps from trunk to trunk and drops on soldiers."
+ },
+ {
+  "id": "elven-woods/animal-master-normal-b",
+  "like": "northern-jarldom/animal-master-normal-b",
+  "wrong": "Boar-keeper woman in brown bodice and short skirt sending a tusked boar charging.",
+  "instead": "Elf fox-friend whose three red foxes dart in to nip hamstrings while she circles with a knife."
+ },
+ {
+  "id": "northern-jarldom/animal-master-boss-b",
+  "like": "elven-woods/animal-master-boss-a",
+  "wrong": "Lady in antler circlet commanding a giant pale antlered beast.",
+  "instead": "Famed walrus-mistress of the ice shore whose colossal bronze-tusked bull walrus crushes shield walls."
+ },
+ {
+  "id": "soldiers/animal-master-elite-a",
+  "like": "fae/animal-master-elite-a",
+  "wrong": "Burly man in red and thick leather gloves sending a giant badger at legs.",
+  "instead": "Supply sergeant whose armoured, foul-tempered pack mule kicks and bites through the enemy line."
+ },
+ {
+  "id": "soldiers/animal-master-normal-b",
+  "like": "northern-jarldom/animal-master-elite-b",
+  "wrong": "Woman in black feathers whistling a raven flock at enemy faces.",
+  "instead": "Camp sentry who looses two regimental guard dogs in spiked steel collars and blue coats."
+ },
+ {
+  "id": "cultists/animal-master-normal-a",
+  "like": "catfolk-bazaar/animal-master-normal-a",
+  "wrong": "Ragged, open-chested rat-keeper piping a swarm of rats over foes.",
+  "instead": "Crypt bat-keeper who swings a smoking censer to drive shrieking tomb bats at foes."
+ },
+ {
+  "id": "vampires/animal-master-normal-b",
+  "like": "elven-woods/animal-master-elite-a",
+  "wrong": "Elegant lady in slit dress casting great white owls from a long glove.",
+  "instead": "Vampire kennel lady who slips two lean, pale, red-eyed sighthounds from a velvet leash."
+ },
+ {
+  "id": "slavers/animal-master-normal-a",
+  "like": "tribesmen/animal-master-normal-a",
+  "wrong": "Southern tracker slipping a spotted big cat from its leash to chase people.",
+  "instead": "Slave-catcher who follows a leashed, heavy-jawed bloodhound and sets it on runaways."
+ },
+ {
+  "id": "elven-woods/animal-master-boss-b",
+  "like": "tribesmen/animal-master-elite-a",
+  "wrong": "Bare-chested man in green and coiled gold, sending a giant snake to crush.",
+  "instead": "Elf lord of the old wood whose moss-backed giant wood bison breaks whole ranks."
+ },
+ {
+  "id": "fae/animal-master-elite-b",
+  "like": "greenskins/animal-master-elite-a",
+  "wrong": "Small toad-keeper whose cow-sized toad snatches foes with its tongue.",
+  "instead": "Pixie snail-rider's groom in a ball gown, steering a cart-sized garden snail that flattens soldiers."
+ },
+ {
+  "id": "tribesmen/monk-boss-a",
+  "like": "dragon-throne/monk-elite-a",
+  "wrong": "Bare-chested crocodile dragonkin wrestler in a broad belt, beating men down bare-handed",
+  "instead": "A huge clay-painted human elder of the wrestling pit, crowned with cattle horns, who throws challengers by the belt"
+ },
+ {
+  "id": "slavers/monk-elite-b",
+  "like": "greenskins/monk-boss-b",
+  "wrong": "Orc woman pit bruiser who charges and fells foes with headbutts",
+  "instead": "A captive ogre woman in heavy ankle chains who stamps and shoulder-barges fighters flat"
+ },
+ {
+  "id": "zombies/monk-normal-b",
+  "like": "ghosts/monk-normal-a",
+  "wrong": "Dead fairground rope-walker with quick barefoot kicks, in faded, ragged show clothes",
+  "instead": "A drowned washerwoman, sleeves rolled, who slaps and wrings foes with swollen hands while bog moss fills her cuts"
+ },
+ {
+  "id": "ghosts/monk-elite-b",
+  "like": "zombies/monk-elite-b",
+  "wrong": "Dead woman wrestler in chest band and broad leather belt, draining those she crushes",
+  "instead": "A dead temple bath attendant, veiled in steam, whose pressing hands pass through armour and draw out warmth"
+ },
+ {
+  "id": "soldiers/monk-elite-a",
+  "like": "catfolk-bazaar/monk-elite-a",
+  "wrong": "Bare-chested catfolk prizefighter with white-wrapped fists throwing rapid punches",
+  "instead": "A burly human army farrier in a scorched leather apron who fells brawlers with hammer-hard bare fists"
+ }
+]
