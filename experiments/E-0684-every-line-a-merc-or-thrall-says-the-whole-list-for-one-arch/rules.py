@@ -10,7 +10,7 @@ SPELL = re.compile(r"\b(\w*(?:colou?r(?<!colour)|honor(?!ar)|armor|harbor|neighb
 PRON = re.compile(r"\b(he|him|his|himself|she|her|hers|herself|he's|she's|he'd|she'd|he'll|she'll)\b", re.I)
 ANTE = re.compile(r"\b(mother|father|mum|dad|grandmother|grandfather|gran|granny|grandma|grandpa|aunt|uncle|sister|brother|son|daughter|wife|husband|king|queen|lord|lady|prince|princess|duke|duchess|baker|miller|innkeeper|man|woman|boy|girl|neighbour|goddess|god|cat|dog|mare|horse|goat|cow|hen|bull|jarl|empress|farmer|trader|widow|baron|nan|nana|papa|mama|teacher|sergeant|captain|pedlar|priest|nurse|cousin|tortoise|a friend)\b", re.I)
 SEXED = re.compile(r"\b(husband|wife|bride|groom|bridegroom|boyfriend|girlfriend|sister|brother|bro|sis|son|daughter|mother|father|aunt|uncle|niece|nephew|lad|lass|boy|girl|man|woman|gentleman|gentlewoman|sir|madam|mister|missus|king|queen|prince|princess|lord|lady|handsome fellow)\b", re.I)
-CROWD = re.compile(r"\b(boys|girls|lads|lasses|ladies|gentlemen|gents|guys|fellas|men|sisters|brothers|brethren)\b", re.I)
+CROWD = re.compile(r"(?:^|[,.!?] ?|\b(?:you|my|our|right|come on|on|well done|all) )(boys|girls|lads|lasses|ladies|gentlemen|gents|guys|fellas|men|sisters|brothers|brethren)(?=[,.!?]|$)|\b(?:our|these|the) (boys|girls|lads|lasses|men)\b", re.I)  # the squad spoken to; "girls at the market" are somebody else
 SELF = re.compile(r"\b(i'm|i am|i was|as|like) an? (?:\w+ ){0,2}(man|woman|girl|boy|lady|gentleman|lad|lass|wife|husband|mother|father)\b|\b(this|a) (old )?(girl|lady|gentleman) (needs|has|likes|knows|can)\b", re.I)
 FIG = re.compile(r"\b(rope|cold|wind|frost|silence|night|snow|winter|air|hunger|steel|sword|blade|arrow)s? (that )?(bites?|howls?|whispers?|sings?|screams?|stings?|groans?)\b|\bkicked the bucket\b|\bcalling my name\b", re.I)
 TITLES = r"(my lord|my lady|milord|milady|ma'am|madam|captain|commander|boss|sir|chief|guv|mistress)"
@@ -32,14 +32,16 @@ def bad(t, k, v):
     if ('{n}' in t) != (k in TWO): return 'no {n}' if k in TWO else 'stray {n}'
     if (x := GAME.search(t)) and x[0].lower() not in e: return 'game word'
     if SPELL.search(t): return 'spelling'
-    if PRON.search(t) and not ANTE.search(t): return 'he or she'
+    if (x := PRON.search(t)) and not ANTE.search(t) and (g in ('foes', 'boss') or k in TWO or OTHERS.search(k) or not re.search(r"\b(?:an?|my|our|one)(?: [a-z']+){1,3}", t[:x.start()], re.I)): return 'he or she'  # "my old master... he" is the speaker's own past
     if k in TWO and (PRON.search(t) and not re.search(r'\bmy (mother|father|sister|brother|gran\w*|mum|dad|aunt|uncle)\b', t) or SEXED.search(KIN.sub('', t))): return '{n} given a sex'
     if g == 'boss' and SEXED.search(re.sub(r'\b(kings?|queens?|jarls?)\b', '', KIN.sub('', t))): return 'leader given a sex'
-    if not own and (x := CROWD.search(KIN.sub('', t))) and x[0].lower() not in e: return 'crowd given a sex'
+    if not own and (x := CROWD.search(KIN.sub('', t))) and (x[1] or x[2]).lower() not in e: return 'crowd given a sex'
     if (x := SELF.search(t)) and re.search(WRONGSEX[me], x[0], re.I): return 'speaker given the other sex'
     if re.search(rf"\b(?:your|a) (?:big|older|little|old) {'sister' if me == 'man' else 'brother'}(?:'s)? (?:is|has|will|loves|wants|needs|says|here)\b|\bas an? (?:{WRONGSEX[me][3:-3]})\b", t, re.I): return 'speaker given the other sex'
     if re.search(r",? children(?=[.!?,])|(?:^|, )child(?=[.!?,])", t, re.I) or (x := KIDS.search(t)) and x[0].lower() not in e and not (g in ('foes', 'boss') and x[0].lower() == 'little ones'): return 'a grown person as a child, or given a sex'
     if FIG.search(t): return 'figure of speech'
+    if re.search(r"\b(?:two|three|four|five|six|seven|eight|nine|ten) (?:\w+ )?(?:brothers|sisters|aunts|uncles)\b|\bonly child\b", t, re.I): return 'counts the family'
+    if re.search(r"\bmy (?:freckles|beard|tail|wings|horns)\b|got freckles", t, re.I): return 'looks not known'
     if re.search(r"\bmy (?:\w+ )?(?:wife|husband|sons?|daughters?|children|kids|twins|babies)\b|\bi bore\b|\bmy \w+ (?:marriage|wedding)\b", t, re.I) and '{n}' not in t and not any(x in e for x in ('my wife', 'my husband', 'my son', 'my daughter')): return 'own family not known'
     if (x := ADDRESS.search(t)) and x[0].lower().strip(' ,.!?') not in e and g != 'boss': return 'address'
     if th and GEAR.search(t): return 'gear on a thrall'
