@@ -25,7 +25,7 @@ The pool `prestige-cheers` in `tools/pools/specs.mts`. From `v5`: `npx tsx ../to
 
 ## Next
 
-**START HERE. Waiting for the designer's word to go on (point 2777: "no save these first ... then compact").** The archetype document is accepted and the writer already reads it (`voiceOf` in `specs.mts`, 164 keys, 16,400 lines) with the two fixes: at most one line a step on how known they are, signature words in about one line in three. Not yet run.
+**Now part of E-0684 `BRIEF.md`, which comes first.** Earlier: **Waiting for the designer's word to go on (point 2777: "no save these first ... then compact").** The archetype document is accepted and the writer already reads it (`voiceOf` in `specs.mts`, 164 keys, 16,400 lines) with the two fixes: at most one line a step on how known they are, signature words in about one line in three. Not yet run.
 
 1. Trial 3, the hardest voices: `npx tsx ../tools/pools.mts write prestige-cheers '^(onee-san|outsider|brainwashed|empty one|ancient one|ojou-sama|tsundere|coward)$' --nothink --tag p3`; read it; do the spoken-line filters drop "Ara, ara" or the outsider's English?
 2. All: without `--tag`, in the background, 164 calls, four at once, about 20 minutes; `merge`; read; 20 samples to the designer.
