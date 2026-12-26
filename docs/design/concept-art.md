@@ -285,7 +285,7 @@ Of 1920 x 1080:
 - **Between: an upright carved strip, 56 wide,** its ornament the building's (wheat and sickle for the farm), **its ground in the tier's colour**, recoloured by code.
 - **Right, 716 wide: one great sheet**, the unit page's paper. Top: the tabs with how many upgrades can be bought, Auto, close. Then the sum in one line, the toggles with their strength, what is in stock and what they take, the tiles (four a row up to twelve), the goods with stock, what a tile gives and the week's change.
 - **A full building** (the smithy): from thirteen tiles on eight a row, 75 px, each still with its good's icon (34 px, top left; 48 px on large tiles); a blocked one has a red rim and what it lacks at the bottom right, a skill's level or a good. Three toggles stand side by side with the strength on one button that steps through; the goods in three columns; the materials it uses in a row under them, 0 in red.
-- **Each building has its own strip and woodcut:** flames and hammers, anvil and forge for the smithy (`smithy.py`).
+- **Each building has its own strip and woodcut:** flames and hammers, anvil and forge for the smithy (`smithy.py`). **All 53 buildings' strips (accepted, point 2736): `docs/img/concept-art/building-strips/<building>.webp`**, 672 wide: the six tier colours side by side, I to VI, 112 each, repeating downward without a seam. Making more: [wood-carvings.md](wood-carvings.md).
 - **Tried and turned down:** the workers in a floating column at the left with the room to the bottom (point 2649).
 - **The woodcut** (an ox and plough) stands behind the sheet's facts at 27%, the crew's landscape at 20%, "toned down a bit" from 42% and 30%.
 - **Upgrades: a row a tier, I at the top.** The tier to reach next is the big row with its grand picture (352 px), name and one price button; the others are small. V shows from IV, VI from V (point 2638). The grand picture is the whole building as a small island of land (point 2641); all buildings: FT-136.
@@ -341,7 +341,7 @@ What the other buildings add:
 
 | File | Shows |
 |---|---|
-| `screens/building-4-tavern.jpg` | Morale: ten drinks as plates, on, off, run out, for sale and locked. |
+| `screens/building-4-tavern.jpg`, `building-4-tavern-upgrades.jpg` | **On paper (accepted, points 2728, 2736; E-0678, https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh), the pattern for the other Morale buildings.** In the frame of "The production buildings on paper". The sheet: a row a tier, a plate a drink with its switch on it: on, off, none left, for sale, locked; a press on a plate opens who drinks it. From tier IV on, when V and VI show, the plates lie flat. *In the pictures only:* the drinks of V and VI; the upgrades show the rooms where the grand islands will stand (FT-136). |
 | `screens/building-5-warehouse.jpg` | No workers: what spoils and how fast, the gold lost, the relic combinator. |
 | `screens/building-6-brokers-hall.jpg` | The captives in their training order, two requests as notes. Off: Bjarn has 5 stars for 4, Tarek 3 for 4; a boot over the tray, a woman cut off at the right edge of the room. |
 | `screens/building-7-dormitory.jpg` | Morale: seven comforts as plates. |

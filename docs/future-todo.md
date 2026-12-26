@@ -1171,8 +1171,8 @@ The designer: "we can put this as toggles in the fort screen later". The room's 
 The designer: "after we finalize the top bar and embassy concept arts, we should redo the concept arts for morale buildings, domritory rooms, basically all the inside building concept arts to use the new one). in particular, you have to create the wood carving for every single building."
 
 - **The frame:** points 2649, 2656, 2662 and E-0675: the room's picture at the left, the workers along the bottom, the carved strip in the tier's colour, one great sheet at the right, the game's top bar.
-- **Screens still in the old look** (`docs/img/concept-art/screens/`): `building-4-tavern`, `-5-warehouse`, `-6-brokers-hall`, `-7-dormitory`, `-8-dormitory-rooms`, `-9-prison`, `-10-museum`, `-11-torture-chamber`, `-12-training-pit`, `-14-war-room`, `-15-gate`, `rooms-1` to `-3`, `cells-1` to `-3`. The Training Hall is not drawn at all.
-- **The carved strips:** the farm, the smithy and the Embassy have one (E-0675 `raw/pics/st-*.png`, E-0673 `st-embassy.png`; prompts beside them); every other building needs its own. One drawing a building, the six tier colours come by code (`strips` in E-0675 `mock/parts.py`). Propose the size to the designer first (point 2671).
+- **Screens still in the old look** (`docs/img/concept-art/screens/`; the Tavern is done, point 2736): `building-5-warehouse`, `-6-brokers-hall`, `-7-dormitory`, `-8-dormitory-rooms`, `-9-prison`, `-10-museum`, `-11-torture-chamber`, `-12-training-pit`, `-14-war-room`, `-15-gate`, `rooms-1` to `-3`, `cells-1` to `-3`. The Training Hall is not drawn at all.
+- **The carved strips:** done for all 53 (point 2736): `docs/img/concept-art/building-strips/`, how: `docs/design/wood-carvings.md`.
 
 ## FT-139 — v6: demolish an empty foundation or an empty dug room
 

@@ -81,8 +81,8 @@ describe('D-1158: XP faster far under the skill\'s level cap', () => {
     expect(m.level).toBe(5);
     const ev: GameEvent[] = [];
     weeklyXp(s, work(m, 'Mining'), false, ev);
-    // was organicXp(5) = 0.82 a week (and a quest's split over two skills: 0.4); now the Lv 1 bar's week, x4 through Lv 4 (2 under the cap)
-    expect(mining(m).level).toBe(4);
+    // was organicXp(5) = 0.82 a week (and a quest's split over two skills: 0.4); now the Lv 1 bar's week, x4 through Lv 4 (2 under the cap): 24 XP, the bars of Lv 1 and 2 (6 + 9; D-1103 point 2734)
+    expect(mining(m).level).toBe(3);
     expect(gained(ev, 'Mining')).toBeCloseTo(4 * organicXp(1), 6);
   });
 

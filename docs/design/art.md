@@ -30,7 +30,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 **The game's interface feels like paper and ink** (pts 2496, 2524, 2547). Reports, lists, cards, notices and a unit's page are light handmade sheets with ink on them. The painted pictures (splashes, rooms, events, the map) keep the three styles below and lie on that paper or fill the screen behind it.
 
-- **What is drawn for the interface looks drawn or printed on paper:** icons and small art are colour woodcuts (section 8), the drawing behind the facts always a woodcut ([art-on-paper.md](art-on-paper.md)), the strips between a picture and its facts from a carved woodblock. Never glossy badges, metal, glass or flat symbols.
+- **What is drawn for the interface looks drawn or printed on paper:** icons and small art are colour woodcuts (section 8), the drawing behind the facts always a woodcut ([art-on-paper.md](art-on-paper.md)), the strips between a picture and its facts from a carved woodblock. Never glossy badges, metal, glass or flat symbols. Carved strips: [wood-carvings.md](wood-carvings.md).
 - **A screen may be otherwise where that suits it better:** the Prestige menu and a new Prestige tier keep their dark, grand look (pt 2497); where the picture is the point (the fort, a building's room, a quest under way) the panels are dark and see-through so the place shows.
 - Which screen is which, and the rules of the sheets: [ui-language.md](ui-language.md), principles 12 and 13. The accepted pictures: [concept-art.md](concept-art.md).
 

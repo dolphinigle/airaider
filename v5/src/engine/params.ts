@@ -40,10 +40,10 @@ export const P = {
   // and the Training Pit (a captive or a thrall): a Trainer and one trainee, a second Trainer place at the tier-3 upgrade ("Trainer slot")
   training: {
     xpPerWp: 10,             // D-1094 point 30 (captives.md section 1): r, skill XP a point of a Trainer's output (a unit choice: at 10 gold a WP, 1 skill XP = 1 gold); was 7 (balance-numbers.md "misc"), the Pit's the same
-    // D-1096 points 42, 43: a lesson's weeks w(L) = low + lowPerLevel x (L - 1) below Lv `at`, then high + highPerLevel x (L - at): 1 to 1.5 weeks
-    // below Lv 11 (one Trainer runs an easy request's two lessons back to back), 3 to 4 from Lv 11 (two Trainers side by side). The skill XP
-    // table: XP to reach skill level L = w(L) x xpPerWp x (WP(L) - WP(1)), WP the key table's Merc WP (P.roster.mercWp): Lv 6 36, 11 240, 16 620, 21 1,456
-    lessonWeeks: { low: 1, lowPerLevel: 0.05, at: 11, high: 3, highPerLevel: 0.1 },
+    // D-1096 points 42, 43: a lesson's weeks w(L) = low + lowPerLevel x (L - 1) below Lv `at`, then high + highPerLevel x (L - at): 1 to 3 weeks
+    // below Lv 11 (D-1103 point 2734), 3 to 4 from Lv 11. The skill XP
+    // table: XP to reach skill level L = w(L) x xpPerWp x (WP(L) - WP(1)), WP the key table's Merc WP (P.roster.mercWp): Lv 6 57, 11 240, 16 604, 20 1,279
+    lessonWeeks: { low: 1, lowPerLevel: 0.2, at: 11, high: 3, highPerLevel: 0.1 }, // point 2734: one line from 1 at Lv 1 to 3 at Lv 11 (was 0.05, a jump from 1.45 to 3 that made Lv 10 -> 11 143 XP between 19 and 52)
     previewWeeks: 99,        // sketch: the program preview counts weeks up to this, then shows "99+"
   },
 
