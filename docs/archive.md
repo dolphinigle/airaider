@@ -1,6 +1,6 @@
 # What is in Backblaze
 
-Pictures, sounds and packs of finished work, moved off this machine (D-1103 point 2305); private bucket `airaider`, prefix `airaider-art/v1/cold/`. Texts, tables and scripts stay in their folders. Get files back with `python3 tools/art-archive/cold.py restore <set> --to <new folder> [--only <text in the path>]`; `show <set>` lists what is in one. How it works: [tools/art-archive](../tools/art-archive/README.md).
+Pictures, sounds and packs of finished work, moved off this machine (D-1103 point 2305); private bucket `airaider`, prefix `airaider-art/v1/cold/`. Texts, tables and scripts stay in their folders. Get files back with `python3 tools/art-archive/cold.py restore <set> --to <new folder> [--only <text in the path>]`; `show <set>` lists what is in one. How it works: [tools/art-archive](../tools/art-archive/README.md). How to add to it: the [cleanup](../.claude/skills/cleanup/SKILL.md) and [to-webp](../.claude/skills/to-webp/SKILL.md) skills.
 
 | Set | What it holds | Was in | Local copy |
 |---|---|---|---|

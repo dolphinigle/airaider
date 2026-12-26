@@ -35,7 +35,7 @@ Use Python 3.10+ on Linux and AWS CLI v2. The tool runs the CLI against the B2 S
 
 ## Cold storage of finished work (`cold.py`, 2026-12-24)
 
-The designer moved the media of finished experiments to Backblaze (D-1103 point 2305). `cold.py` does it for any folder: only pictures, sounds and packs go (texts, tables and code stay), each file once by its SHA-256, in tar parts of about 500 MB under `airaider-art/v1/cold/`. A part counts only after it was downloaded again and compared. The tool never deletes anything local. What is stored: [docs/archive.md](../../docs/archive.md).
+The designer moved the media of finished experiments to Backblaze (D-1103 point 2305). `cold.py` does it for any folder: only pictures, sounds and packs go (texts, tables and code stay), each file once by its SHA-256, in tar parts of about 500 MB under `airaider-art/v1/cold/`. A part counts only after it was downloaded again and compared. The whole routine, with who to ask and what must stay, is the [cleanup skill](../../.claude/skills/cleanup/SKILL.md). Only `free <set> --go` removes local files, and only those whose bytes are the stored ones. What is stored: [docs/archive.md](../../docs/archive.md).
 
 ```bash
 python3 tools/art-archive/cold.py plan <folder>             # how much would go
@@ -44,7 +44,11 @@ python3 tools/art-archive/cold.py store <set> <folder> --under dirs.txt   # only
 python3 tools/art-archive/cold.py list                      # the sets
 python3 tools/art-archive/cold.py show <set>                # its files
 python3 tools/art-archive/cold.py restore <set> --to <new folder> --only <text in the path>
+python3 tools/art-archive/cold.py free <set>                # what of it could be removed here; --go removes it
+python3 -m unittest tools/art-archive/test_cold.py          # after changing cold.py or to_webp.py
 ```
+
+`to_webp.py` turns finished PNGs into WebP beside them ([to-webp skill](../../.claude/skills/to-webp/SKILL.md)); `free <set> --if-webp` then removes the stored PNGs.
 
 An interrupted `store` carries on where it stopped when run again. The rules below about source receipts are for the game's unit-art cohorts (`archive.py`), not for this.
 

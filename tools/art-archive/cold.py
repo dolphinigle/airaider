@@ -6,8 +6,11 @@
   cold.py list                                the sets stored from this machine
   cold.py show <name>                         the files in a set (fetches its list from Backblaze if it is not here)
   cold.py restore <name> --to <new folder> [--only <text in the path>]
+  cold.py free <name> [--under dirs.txt] [--if-webp] [--go]   remove the local copies of a stored set; without --go it only counts
 
-Only media (MEDIA below) goes; texts, tables and code stay where they are. Nothing local is ever deleted by this tool.
+Only media (MEDIA below) goes; texts, tables and code stay where they are. Only `free --go` deletes anything local, and only a file
+whose bytes are the stored ones, whose part is still in the bucket, and (--if-webp) that has its WebP from to_webp.py beside it.
+A list for --under names folders inside the root, one a line; a line that starts with "-" names a folder to leave out.
 Files are kept by their SHA-256, so the same picture in ten places is sent once. Parts are plain tar files of about 500 MB,
 `airaider-art/v1/cold/parts/<sha256>.tar`; a set's list is `airaider-art/v1/cold/sets/<name>.json` (path, sha256, size, part).
 State: ~/airaider-data/art-archive/cold (index.json, sets/). An interrupted `store` carries on where it stopped.
@@ -32,15 +35,17 @@ def digest(path):
     return h.hexdigest()
 
 
-def media(root, under=None):
-    """The media files of a folder; under: a text file naming the only folders inside it to take, one a line."""
-    tops = [Path(root, l.strip()) for l in open(under) if l.strip()] if under else [root]
-    if missing := [str(t) for t in tops if not Path(t).is_dir()]: sys.exit(f'No such folder: {missing[:3]}')
+def media(root, under=None, ext=None):
+    """The media files of a folder; under: a text file naming the only folders inside it to take (and "-folder" to leave out)."""
+    lines = [l.strip() for l in Path(under).read_text().splitlines() if l.strip()] if under else ['.']
+    tops, out = [Path(root, l) for l in lines if l[0] != '-'], {Path(root, l[1:].strip()) for l in lines if l[0] == '-'}
+    if missing := [str(t) for t in [*tops, *out] if not t.is_dir()]: sys.exit(f'No such folder: {missing[:3]}')
+    kinds, seen = {'.' + e.strip('.').lower() for e in ext.split(',')} if ext else MEDIA, set()
     for here, dirs, files in (w for t in tops for w in os.walk(t)):
-        dirs[:] = sorted(d for d in dirs if d != '.git')
+        dirs[:] = sorted(d for d in dirs if d != '.git' and Path(here, d) not in out)
         for f in sorted(files):
             p = Path(here, f)
-            if p.suffix.lower() in MEDIA and p.is_file() and not p.is_symlink(): yield p
+            if p.suffix.lower() in kinds and p not in seen and p.is_file() and not p.is_symlink(): seen.add(p); yield p
 
 
 def save(path, data):
@@ -90,7 +95,7 @@ def cmd_store(a):
         def close():
             nonlocal tar, members
             if tar: tar.close(); jobs.append(pool.submit(ship, Path(tar.name), members)); tar, members = None, {}
-        for p in media(root, a.under):
+        for p in media(root, a.under, a.ext):
             size = p.stat().st_size
             if size > PART: sha, data = digest(p), None
             else: data = p.read_bytes(); sha, size = hashlib.sha256(data).hexdigest(), len(data)
@@ -143,20 +148,59 @@ def cmd_restore(a):
     print(f'{n} files restored to {to}')
 
 
+def has_webp(p):
+    """to_webp.py gives the WebP the PNG's own time, so an equal time means: made from this very PNG."""
+    w = p.with_suffix('.webp')
+    return w != p and w.is_file() and w.stat().st_size > 0 and w.stat().st_mtime_ns == p.stat().st_mtime_ns
+
+
+def cmd_free(a, store=None):
+    d = load(a.name); root = Path(d['from']); store = store or Store()
+    if not root.is_dir(): sys.exit(f'{root} is not here.')
+    there = set(store.keys(BASE + 'parts/'))
+    allowed = {str(p.relative_to(root)) for p in media(root, a.under)} if a.under else None
+    why, go = {}, []
+
+    def keep(reason, path): why.setdefault(reason, []).append(path)
+    for path, sha, size, part in d['files']:
+        p = root / path
+        if allowed is not None and path not in allowed: continue
+        if p.is_symlink() or not p.is_file(): keep('already gone', path)
+        elif f'{BASE}parts/{part}.tar' not in there: keep('its part is not in the bucket', path)
+        elif a.if_webp and not has_webp(p): keep('no WebP made from it', path)
+        elif p.stat().st_size != size or digest(p) != sha: keep('changed since it was stored', path)
+        else: go.append((path, p, size, p.stat().st_nlink))
+    linked = [g for g in go if g[3] > 1]
+    print(f"{d['name']} in {root}: {len(go)} files, {sum(g[2] for g in go) / 1e9:.2f} GB {'removed' if a.go else 'can go (nothing removed; add --go)'}")
+    if linked: print(f'  {len(linked)} of them ({sum(g[2] for g in linked) / 1e9:.2f} GB) have a second name elsewhere: their space stays taken until that goes too')
+    for reason, l in why.items(): print(f'  kept, {reason}: {len(l)}, e.g. {l[0]}')
+    if not a.go: return
+    notes = {}
+    for path, p, size, _ in go:
+        p.unlink(); m = re.match(r'experiments/E-[^/]+', path); n = notes.setdefault(m[0] if m else '.', [0, 0]); n[0] += 1; n[1] += size
+    for top, (n, z) in notes.items():
+        only = '' if top == '.' else f' --only {top}/'
+        with open(root / top / 'ARCHIVED.md', 'a') as f:
+            f.write(f"# Pictures and sounds of this folder are in Backblaze ({time.strftime('%Y-%m-%d')}, set `{d['name']}`)\n\n{n} files, {z / 1e9:.2f} GB. {'Their WebP copies are' if a.if_webp else 'The texts, tables and scripts are'} still here. In any working folder:\n\n"
+                    f"    python3 tools/art-archive/cold.py restore {d['name']} --to <new folder>{only}\n\nWhat is archived: `docs/archive.md`.\n\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='cmd', required=True)
-    p = sub.add_parser('plan'); p.add_argument('folder'); p.add_argument('--under')
-    p = sub.add_parser('store'); p.add_argument('name'); p.add_argument('folder'); p.add_argument('--note', default=''); p.add_argument('--work', default=None); p.add_argument('--under', help='a text file: the only folders inside it to take, one a line')
+    p = sub.add_parser('plan'); p.add_argument('folder'); p.add_argument('--under'); p.add_argument('--ext', help='only these kinds, e.g. png')
+    p = sub.add_parser('store'); p.add_argument('name'); p.add_argument('folder'); p.add_argument('--note', default=''); p.add_argument('--work', default=None); p.add_argument('--under', help='a text file: the only folders inside it to take, one a line'); p.add_argument('--ext', help='only these kinds, e.g. png')
     sub.add_parser('list'); p = sub.add_parser('show'); p.add_argument('name')
     p = sub.add_parser('restore'); p.add_argument('name'); p.add_argument('--to', required=True); p.add_argument('--only')
+    p = sub.add_parser('free'); p.add_argument('name'); p.add_argument('--under'); p.add_argument('--if-webp', action='store_true'); p.add_argument('--go', action='store_true')
     a = ap.parse_args()
-    if a.cmd == 'plan': z = [p.stat().st_size for p in media(a.folder, a.under)]; print(f'{len(z)} files, {sum(z) / 1e9:.2f} GB')
+    if a.cmd == 'plan': z = [p.stat().st_size for p in media(Path(a.folder).resolve(), a.under, a.ext)]; print(f'{len(z)} files, {sum(z) / 1e9:.2f} GB')
     if a.cmd == 'store': cmd_store(a)
     if a.cmd == 'list':
         for p in sorted((STATE / 'sets').glob('*.json')): d = json.loads(p.read_text()); print(d['name'], d['date'], len(d['files']), 'files', f"{sum(f[2] for f in d['files']) / 1e9:.2f} GB", d['note'])
     if a.cmd == 'show':
         for f in load(a.name)['files']: print(f[2], f[0])
     if a.cmd == 'restore': cmd_restore(a)
+    if a.cmd == 'free': cmd_free(a)
 
 
 if __name__ == '__main__': main()
