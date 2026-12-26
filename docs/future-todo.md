@@ -1209,3 +1209,9 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 
 - **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
 - **To settle with the designer:** what is on it, and whether the player chooses or changes it.
+
+**Asked for the fort too, the same day (D-1103 point 2817).** "can you make it so it shows the company flag once we get to making it? so just make it a flagpole or something"; "and add this to v6 todo: company flag".
+
+- **What:** each company has its own flag, and the fort flies it. How the player gets or makes it is open (the New company screen is the natural place).
+- **Ready for it:** the fort's pieces are drawn with bare flagpoles and bare rods instead of a painted flag (E-0674 `concept.py`); where each pole's top is stands in E-0674 `raw/kit/flags.json`, so the game sets the flag there. The old concept pictures still show a blue flag with a white stag.
+- **Left:** the flag's design and its maker, its place in the New company screen, and the flag drawn moving on a pole and hanging from a rod.

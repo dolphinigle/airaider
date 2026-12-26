@@ -61,6 +61,22 @@ def six(t, i, seed, above, items, look, first=False, on=False, style=TAIL):   # 
     what = c['wall'] if above else f'{c["cellar"]}, between {c["prop"]}'
     save(t, i, im, (roofhead(t) if first else again(c))+f'Draw six narrow upright strips of the wall between two rooms of this fort, {"above the ground" if above else "in its cellar"}, each alone, side by side: {what}. {"Bright daylight" if above else "Warm lamplight"} falls on them, so they are clear and easy to see. All six are the same wall, but no two are quite the same in their pattern. '+('Each carries one thing on its front, in its upper half, f' if on else 'F')+'rom left to right: '+num(items)+end(p)+RUN, look, style)
 def first(t): roofpic(t); c = concept.T[t]; six(t, f't{t}-wu-a', 9, True, c['wear'], f'look{t}-roof', True, style=WALL); six(t, f't{t}-wd-a', 13, False, ['plain and sound']*5+['a few small cracks'], f'look{t}-roof', True, style=WALL)
+def outer(t):
+    c, u = concept.T[t], P[t]['up']; im, d = new(); xs = ['plain and sound', 'one short crack', 'one knot in the wood', c['things'][3], 'two knots in the wood']
+    for n in range(5):
+        x = E.OX+n*E.OS; d.rectangle((x+10, 0, x+280, 941), fill=u[2]); d.rectangle((x+10, 0, x+38, 941), fill=u[4]); d.rectangle((x+254, 0, x+280, 941), fill=u[1])
+        for y in (40, 690): d.rectangle((x, y, x+290, y+150), fill=u[4]); d.rectangle((x+30, y+26, x+260, y+124), fill=u[1])
+    save(t, f't{t}-out', im, again(c)+f'Draw the corner post of this fort five times, each alone, side by side: {c["outer"]}. Each is one single beam cut from one great tree: one broad flat face from its left edge to its right edge, with one bevel at each side and one wide carved joint block across it at the top and one near the bottom. All five are the same post; only this differs, from left to right: '+num(xs)+' Every beam is as wide as in the plan and its sides are straight. They run off the top and the bottom of the picture.', f'look-t{t}-u', WALL)
+def unflag(t, ids):   # a finished picture again with bare flagpoles for the company's own flag (FT-143): the picture itself is the plan
+    import shutil; os.makedirs(f'{H}/raw/pics/old35', exist_ok=True)
+    for i in ids:
+        q = f'{H}/raw/pics/t{t}-{i}.png'; k = f'{H}/raw/pics/old35/t{t}-{i}.png'
+        if os.path.exists(q): shutil.move(q, k)
+        im = Image.open(k).convert('RGB'); roof = i[1] == '-'
+        what = 'Take away every blue banner together with the frame of poles it hangs on, and put one tall bare upright flagpole in the place of each: a slim straight pole of the same timber with a small round wooden knob on its top, rising clear above the roof, with no flag and no rope on it' if roof else 'Two things change. The blue shield with the stag becomes a round shield of plain wood with an iron rim and an iron boss. The blue banner with the stag goes away, and in its place is only a bare level wooden rod, nearly as wide as the beam, held by two short pegs, high on the beam, with nothing hanging from it'
+        pid = f't{t}-{i}'
+        shutil.copy(f'{H}/raw/plan/{pid}.png', f'{H}/raw/plan/{pid}-plan.png'); TXT[pid] = f'The first attached picture is finished: {"a roof" if roof else "six strips of the wall"} of a fort. The second shows the hand it is drawn in. Draw the first picture again exactly as it is, every part in its place, its size, its colours and its outline. {what}. Everything else stays as it is. There is no flag, no banner and no stag anywhere.'+WALL
+        im.save(f'{H}/raw/plan/{pid}-flag.png'); open(f'{H}/prompts/{pid}.txt', 'w').write(TXT[pid]); QUEUE.append(f'{pid} {pid}-flag look{t}-roof')
 def frame(t):
     c, p, n_ = concept.T[t], P[t], f't{t}-'; lu, ld = f'look-t{t}-u', f'look-t{t}-d'
     if not DRY:
@@ -71,7 +87,8 @@ def frame(t):
     if not DRY:
         s = strips(f'{n_}wu-a', 0)[0].crop((46, 0, 240, 941))
         for n in range(5): x = E.OX+n*E.OS; im.paste(s, (x+E.OP, 0)); d.rectangle((x, 0, x+E.OP, 941), fill=p['post'] or p['up'][3])
-    save(t, n_+'out', im, again(c)+f'It shows five times the outer wall of the fort at its far left end. The right part of each is finished: keep it. Its left part is flat colour: finish it as the strong outer edge of that same wall: {c["outer"]}. The two are one piece of building work. All five are the same wall; only this differs, from left to right: '+num(['plain and sound', 'a few small cracks', 'plain, a little worn', c['things'][3], c['things'][0]])+' The walls run off the top and the bottom of the picture; both sides are upright.', lu, WALL)
+    if p['kind'] == 'posts': outer(t)   # one thick beam: the wall with a second one beside it read as two walls (point 2810)
+    else: save(t, n_+'out', im, again(c)+f'It shows five times the outer wall of the fort at its far left end. The right part of each is finished: keep it. Its left part is flat colour: finish it as the strong outer edge of that same wall: {c["outer"]}. The two are one piece of building work. All five are the same wall; only this differs, from left to right: '+num(['plain and sound', 'a few small cracks', 'plain, a little worn', c['things'][3], c['things'][0]])+' The walls run off the top and the bottom of the picture; both sides are upright.', lu, WALL)
     r = random.Random(5); im, _ = new()
     for n, gx in enumerate((1500, 4700, 9400, 11600)):
         x = E.DX+n*E.DS; g = E.rock(gx, E.DW); a = g.copy(); d = ImageDraw.Draw(a); d.rectangle((E.DW-78, 0, E.DW-1, 941), fill=p['pier']); m = Image.new('L', g.size, 0); e = ImageDraw.Draw(m); y = -40+n*31
@@ -133,4 +150,4 @@ if __name__ == '__main__':
         DRY = True; os.makedirs(H+'/prompts6', exist_ok=True)
         for t in P: TXT.clear(); first.__globals__['looks'] = lambda t: None; [f(t) for f in (first, frame, foot, roofs, small)]; open(f'{H}/prompts6/T{t}.txt', 'w').write('\n\n'.join(f'=== {k}\n{v.strip()}' for k, v in TXT.items())+'\n'); print(t, len(TXT), 'prompts, longest', max(len(v.split()) for v in TXT.values()), 'words')
     else:
-        t, s = int(sys.argv[1]), sys.argv[2]; roofs(t, sys.argv[3:]) if s == 'roofs' else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
+        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
