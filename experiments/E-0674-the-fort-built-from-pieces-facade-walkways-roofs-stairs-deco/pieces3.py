@@ -98,12 +98,18 @@ def crowns():   # round 8: a roof of its own design for each width, one picture 
     return K
 def walls():   # round 10: the wall between two rooms, the same everywhere, twelve dressings above the ground and six below (walls2.py); the sheet's full height, 852 = the floor
     K = {}; n0 = {'u': 0, 'd': 0}; [os.remove(f'{O}/{f}') for f in os.listdir(O) if f.startswith('wall-')]
-    for s in ('x-up-a', 'x-up-b', 'x-down'):
-        im = Image.open(f'{H}/raw/pics/{s}.png').convert('RGB'); q = np.asarray(im).astype(int); a = ~((q[..., 0] > 170) & (q[..., 2] > 170) & (q[..., 1] < 110)); e = np.flatnonzero(np.diff(np.r_[0, a[660:920].mean(0) > .5, 0].astype(int))); R = [(p, q) for p, q in zip(e[::2], e[1::2]) if q-p > 150]; assert len(R) == 6, R; t = s[2]
-        for p, q in R:
+    for s in ('x-up-a', 'x-up-b', 'x-down', 'y-crack2'):
+        im = Image.open(f'{H}/raw/pics/{s}.png').convert('RGB'); q = np.asarray(im).astype(int); a = ~((q[..., 0] > 170) & (q[..., 2] > 170) & (q[..., 1] < 110)); e = np.flatnonzero(np.diff(np.r_[0, a[660:920].mean(0) > .5, 0].astype(int))); R = [(p, q) for p, q in zip(e[::2], e[1::2]) if q-p > 150]; assert len(R) == 6, R; 
+        for m, (p, q) in enumerate(R):
+            t = s[2] if s[0] == 'x' else 'uuuddd'[m]
             g = a[:, p+4:q-4]; y = np.flatnonzero(g.mean(1) > .98); c = im.crop((p+4, int(y[0]), q-4, int(y[-1])+1)).resize((240, 941), Image.LANCZOS); print(s, p, q, 'magenta left', round(100*(1-g[:, [0, 1, -2, -1]].mean()), 1), '%'); n = f'wall-{t}{n0[t]}'; n0[t] += 1; c.save(f'{O}/{n}.webp', quality=92, method=4); K[n] = [240, 941, 120, 852]
     print(list(K)); return K
-PARTS = {'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
+def stairs3():   # round 11: three steep stairs (stairs.py), each held by its plan's middle and its foot
+    import stairs as T; im = load('y-stair'); a = np.asarray(im)[..., 3] > 100; K = {}
+    for n, c in enumerate(T.CX):
+        x0, x1 = max(0, c-275), min(1672, c+275); q = im.crop((x0, 0, x1, 941)); b = q.getbbox(); g = q.crop(b); z = T.Z; g.resize((round(g.width/z), round(g.height/z)), Image.LANCZOS).save(f'{O}/stair-{n}.webp', quality=94, method=4); K[f'stair-{n}'] = [round(g.width/z), round(g.height/z), round((c-x0-b[0])/z, 1), round((T.FOOT-b[1])/z, 1)]
+    print(K); return K
+PARTS = {'stairs3': stairs3, 'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
 def run(n): return PARTS[n]()
 if __name__ == '__main__':
     f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)

@@ -7,13 +7,14 @@ FORT = {f'{x},{y}': r for y, R in ROWS.items() for x, r in enumerate(R) if r}
 STAIRS = [[0, 1.0, 0], [0, 4.0, 1], [1, 2.0, 0], [2, 2.9, 1], [-1, 3.0, 1], [-2, 2.0, 0]]   # storey it starts on, its middle (in rooms), climbs to the left
 DECOR = [[0, 0, .12, .6], [7, 0, 1.9, .55], [1, 0, 3.12, .6], [4, 0, 4.88, .6], [6, 1, .1, .6], [3, 1, 1.12, .55], [5, 1, 2.9, .6], [0, 1, 4.88, .6], [4, 2, 1.12, .6], [6, 2, 3.88, .6], [7, -1, 1.12, .55], [3, -1, 2.12, .5], [5, -2, 1.1, .6]]
 HANG = [['stake-0', 2, 1.38, -40, 'land', 1.05], ['stake-1', 2, 1.62, -40, 'land', 1.05], ['stake-0', 2, 3.38, -40, 'land', 1.05], ['stake-1', 2, 3.62, -40, 'land', 1.05], ['banners-0', 2, 1.5, 110, 'hang', .92], ['banners-0', 2, 3.5, 110, 'hang', .92], ['pennon', 0, 2, 60, 'hang', .7], ['pennon', 0, 3, 60, 'hang', .7], ['banners-3', 1, .08, 300], ['banners-3', 1, 4.93, 300], ['banners-2', 2, 3.96, 760]] + [['banners-6' if k % 3 else 'banners-5', 0, x, 752, 'land', .95] for q in (0, 1) for k, x in enumerate((-.15, -.38, -.64, -.88, -1.12, -1.36) if not q else (5.15, 5.38, 5.64, 5.88, 6.12, 6.36))] + [['banners-4', 0, 5.12, 757, 'land', .6], ['banners-4', 0, -.75, 757, 'land', .7]]
+HALF = .36   # half a stair, in rooms
 def cells(style='bold'):
     P = B.J('people')['rooms']; seen, O = {}, {}
     for y in sorted(ROWS):
         for x, r in enumerate(ROWS[y]):
             if not r: continue
             n = seen[r] = seen.get(r, -1)+1; mir = n % 2; R = json.load(open(f'{B.H}/raw/check/two-{style}-{r}.json')); R = [{'open': [[100-b, 100-a] for a, b in q['open']], 'main': 100-q['main']} for q in R] if mir else R
-            bad = [((mid-x-.36)*100, (mid-x+.36)*100) for fl, mid, _ in STAIRS if fl == y]; hid = lambda v: sum(max(0, min(b, v+8)-max(a, v-8)) for a, b in bad)/16
+            bad = [((mid-x-HALF)*100, (mid-x+HALF)*100) for fl, mid, _ in STAIRS if fl == y]; hid = lambda v: sum(max(0, min(b, v+8)-max(a, v-8)) for a, b in bad)/16
             free = lambda v: min(1, sum(sum(max(0, min(b, v+7)-max(a, v-7)) for a, b in q['open'])/14 for q in R)/len(R)); mm = sum(q['main'] for q in R)/len(R)
             a, d = max(((a, d) for a in range(13, 60, 2) for d in range(a+28, 88, 2)), key=lambda p: free(p[0])+free(p[1])-1.6*(hid(p[0])+hid(p[1]))-.02*sum(max(0, 10-abs(v-mm)) for v in p)-.004*max(0, p[1]-p[0]-50))
             e = max(range(16, 85, 2), key=lambda v: free(v)-1.6*hid(v)-.02*max(0, 12-abs(v-mm))-.012*max(0, abs(v-mm)-18)-.004*abs(v-50))   # one alone: open floor, beside the main thing
