@@ -161,9 +161,9 @@ T | Chronicle | The company's bigger moments, season by season | | | Chronicle.t
 T | Memorial | Everyone who is gone: who they were, how they went, how long they stayed | | | Chronicle.tsx:40, Roster.tsx:175
 
 ## Opening the unknown
-T | Tickets waiting | The unopened recruits, captives and relics, Open, Open all | | Where it opens from is still open | Unknowns.tsx:26
-D | The reveal | Up to five together, the big card for 4 and 5 stars | opening/reveal-*.jpg | | pull.tsx:155, 276
-D | Who stays | Hire, dismiss, capture, let go, on paper | opening/stays-*.jpg | | Unknowns.tsx:71
+T | Tickets waiting | The unopened recruits, captives and relics, Open, Open all | | Each says where it comes from: which quest, a lootbox, a Prestige step (point 2685). Where it opens from is still open | Unknowns.tsx:26
+D | The reveal | Up to five together, the big card for 4 and 5 stars | opening/reveal-*.jpg | To add: where each comes from (point 2685) | pull.tsx:155, 276
+D | Who stays | Hire, dismiss, capture, let go, on paper | opening/stays-*.jpg | To add: where each comes from (point 2685) | Unknowns.tsx:71
 D | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | opening/covers-*.jpg, opening/sitting-*.jpg, opening/tiers-*.jpg, opening/captives.jpg, opening/relics.jpg, opening/foyer-T*.jpg | |
 D | Lootbox | From landing to the best find | lootbox/open-*.jpg | | BoxReveal.tsx:80
 

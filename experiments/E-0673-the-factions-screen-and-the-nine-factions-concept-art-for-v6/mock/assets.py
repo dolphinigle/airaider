@@ -27,7 +27,7 @@ for k in ['embassy'] + [f['id'] for f in F]:
     if os.path.exists(p): im = Image.open(p).convert('RGB'); im.thumbnail((1600, 1600)); put('h-' + k, im, 84)
     else: print('not drawn', p)
 cards(put, IC + 'raw/paper/'); css = open(glob.glob('../E-0669-*')[0] + '/mock/play/paper-ground.css').read(); g = Image.open(io.BytesIO(base64.b64decode(re.search(r'--ground:url\(data:image/\w+;base64,([^)]+)\)', css)[1]))).convert('RGB'); put('page', g.crop((1150, 0, 1920, 1080)), 92)
-clean(put, g, 'sheet', 1156, 234, 0, 846); BARJS = bar(put, icon); PEN = pennants(put, 'raw/pics/pen-closed.png', 'raw/pics/pen-open.png', [f['id'] for f in F], dyes=dict(jarldom=((158, 199, 220), (28, 52, 82)), woods=((150, 190, 98), (30, 62, 26)), horde=((30, 74, 44), (232, 214, 170))))
+clean(put, g, 'sheet', 1156, 234, 0, 846); BARJS = bar(put, icon); PEN = pennants(put, 'raw/pics/pen-closed.png', 'raw/pics/pen-open.png', [f['id'] for f in F], dyes=dict(jarldom=((158, 199, 220), (28, 52, 82)), woods=((178, 214, 126), (34, 70, 30)), horde=((30, 74, 44), (232, 214, 170))))
 put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
 if os.path.exists('raw/pics/st-embassy.png'): strips(put, 'raw/pics/st-embassy.png')
 if os.path.exists('raw/pics/wc-embassy.png'): woodcut(put, 'raw/pics/wc-embassy.png')

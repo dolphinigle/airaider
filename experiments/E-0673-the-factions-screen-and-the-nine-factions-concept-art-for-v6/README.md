@@ -79,6 +79,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 12 (point 2681):** `concept3.py`, `run-concept3.sh`: the whole bar as concept art, two drawings (1536 x 1024 on Codex, agreed): `bar-p` on plain paper, `bar-q` on a pale landscape, both with the tug of war after E-0667's `band.png`. They came 95 and 86 px high at true size, so `join5.py` sets `bar-p`'s things slim (60 px) with `bar-q`'s larger tug of war -> bar 2; it also makes the End Week button (`bar-q`'s carved frame, stretched; words as text). Working screen: `#bar-1`, `#bar-2` (E-0675 `mock/bar.py`).
 
+**Round 13 (point 2688):** bar 2 is picked, "close". `join6.py` (replaces `join5.py`'s bar; its button is used): icons and numbers scaled apart, the grace weeks added, the tug of war smaller. The page's `colours.jpg` (made in `page.py`, `COL`) shows the nine colours to settle. Then: the nine colours into the factions' data (`raw/factions.json` has the old ones) and to the icon maker (E-0670), marks crisp, about 400 px each. The text glow is a script now: E-0675 `mock/glow.py` writes `glow.js` into seven working screens.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
