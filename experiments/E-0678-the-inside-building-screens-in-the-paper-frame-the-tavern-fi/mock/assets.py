@@ -1,4 +1,4 @@
-"""Pictures of the inside-building screens -> mock/play/{art.js, art-<building>.js, frame.css} (git-ignored). The frame, its cards, top bar and glow are E-0675's; rooms: E-0648; icons: E-0670; the people of the good's card: E-0667. python3 mock/assets.py [frame] [tavern] [dormitory]: only those (all, without a name)"""
+"""Pictures of the inside-building screens -> mock/play/{art.js, art-<building>.js, frame.css} (git-ignored). The frame, its cards, top bar and glow are E-0675's; rooms: E-0648; icons: E-0670; the people of the good's card: E-0667. python3 mock/assets.py [frame] [tavern] [dormitory] [halls] [warehouse broker prison museum torture pit training warroom gate] [messhall bathhouse laundry infirmary commonroom thrallmess discipline captiveyard]: only those (all, without a name)"""
 import base64, glob, io, json, os, re, shutil, sys, numpy as np
 from PIL import Image, ImageDraw
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; sys.path.insert(0, X('0675') + 'mock'); IC = X('0670'); W = json.load(open(IC + 'where.json')); ART = {}; want = lambda n: len(sys.argv) < 2 or n in sys.argv[1:]
@@ -57,3 +57,66 @@ if want('dormitory'):
         im = Image.open(V + U[k]['pic'] + '-leisure.webp').convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((400, 400), Image.LANCZOS); put('l-' + k, im, 88); put('f-' + k, Image.open(V + U[k]['pic'] + '-face.webp').convert('RGBA').resize((130, 130), Image.LANCZOS), 88)
         lv = max(U[k]['lv'].values()); need = M['morale'][lv + 1]; L.append([k, U[k]['n'], U[k]['pic'].split('/')[0], lv, round(need * MO[k]), need, REL.get(k)])
     out('art-dormitory.js', ';window.PEOPLE=' + json.dumps(L) + ';window.WISH=' + json.dumps({k: [Q[t][(i * 7 + t) % len(Q[t])] for t in (2, 3, 4)] for i, k in enumerate(O)}) + ';window.IN=new Set(' + json.dumps(HAS) + ');\n')
+# the other buildings (hall.html): what they share, then each its room, strip, woodcut and own things. Rooms: tier I of each is accepted (point 2603), the Prison I to IV; the Torture Room's others are E-0648's older set; where a tier has no room its first stands in
+SK = 'smithing mining athletics lore cooking leadership melee ranged tailoring negotiation intimidation nature spirit'.split(); G_ = lambda n: 'Goods / ' + n.replace('-', ' ').capitalize()
+PPL = dict(ilyra=('elf-woman/bow', dict(ranged=10, nature=4), 3), gurda=('orc-woman/cooking', dict(cooking=6, leadership=3), 2), vashti=('dragonkin-woman/intimidation', dict(intimidation=8, melee=7), 3), lyssi=('catkin-woman/holy', dict(spirit=7), 2))
+for k, (p, l, r) in PPL.items(): U[k] = dict(pic=p, n=k.title(), lv=l, r=r)
+for k, l in dict(oda=dict(athletics=10), grisa=dict(intimidation=10, melee=9), brannoc=dict(smithing=13, tailoring=7), ama=dict(nature=9, mining=3, leadership=8), wren=dict(nature=6, ranged=5), garrow=dict(nature=7, athletics=5), sefa=dict(negotiation=6, cooking=3), holt=dict(smithing=9, athletics=4), jaro=dict(cooking=5), ulf=dict(intimidation=7, mining=2)).items(): U[k]['lv'] = l
+if want('halls'):
+    for k, n in dict(prestige='Company numbers / Prestige', effect='Company numbers / Effectiveness', spoil='Company numbers / Spoilage', goods='Menus and layers / Goods', goldloss='Company numbers / Gold lost', open='Buttons / Open a box', boxes='Menus and layers / Lootboxes', obey='Company numbers / Obedience', held='Company numbers / Captives held', asked='What a unit is or does / Wanted by a side quest', weeks='Time / Weeks left', endweek='Time / End week', first='Buttons / Train first', sell='Buttons / Train then sell', hold='Buttons / Keep, no training', thrall='What a unit is or does / Thrall', merc='What a unit is or does / Merc', trained='What a unit is or does / Trained captive', cell='Buildings / Prison', relics='Backgrounds / Mercenary', control='Company numbers / Control', defy='Company numbers / Defiance', terror='Company numbers / Terror', teach='What a unit is or does / Teaching', quests='Menus and layers / Quests', diff='Quest and route / Difficulty', target='Upgrades of their own / Reward targeting', drop='Upgrades of their own / Do not drop', medium='Upgrades of their own / Medium quests', hard='Upgrades of their own / Hard quests', night='Upgrades of their own / Nightmare quests', strong='Upgrades of their own / Strong lean', super='Upgrades of their own / Super lean', sup3='Upgrades of their own / Fine supplies', sup4='Upgrades of their own / Lavish supplies', locks='Upgrades of their own / Iron Locks', vault='Upgrades of their own / Guild Vaults', squad='What a unit is or does / In the squad').items(): icon(k, n)
+    for k, n in dict(gold='Company numbers / Gold', recruit='Prizes and items / Recruit', captive='Prizes and items / Captive', goods='Prizes and items / Goods as a prize').items(): icon('k-' + k, n)
+    rel_ = lambda k, r: put(k, Image.open(f'../../v6/relics/{r}.webp').convert('RGBA').resize((144, 144), Image.LANCZOS), 88)
+    rel_('k-relic', 'charisma-5-1'); rel_('relics', 'strength-4-1'); rel_('bench', 'hp-3-2')
+    icon('b-yard', 'Buildings / Pillory Hall'); icon('b-post', 'Buildings / Watchtower')
+    for k in SK: icon('s-' + k, 'Skills and attributes / ' + k.capitalize())
+    for k in U: put('f-' + k, Image.open(f"../../v5/public/img/units/{U[k]['pic']}-face.webp").convert('RGBA').resize((200, 200), Image.LANCZOS), 88)
+    out('art-halls.js', ';window.UN=' + json.dumps({k: dict(n=x['n'], r=x['r'], th=int('/thrall' in x['pic']), rg=x['pic'].split('/')[0], lv=x['lv']) for k, x in U.items()}) + ';window.TERROR=' + json.dumps(M['terror']) + ";window.DEFY=[0,1,1.52,2.05,2.6,3.18,3.85,4.63,5.52,6.54,7.7,9,10.42,11.96,13.71,15.77];window.PRICE={1:5,2:50,3:300,4:2000,5:15000};window.MIX=[[1,[1,1,1,1]],[2,[1,1,1,2]],[2,[1,1,2,2]],[3,[1,1,2,3]],[3,[1,2,2,3]],[4,[1,2,2,3,4]],[4,[1,2,3,3,4]]];window.KIND=[['gold','Gold'],['recruit','Recruits'],['captive','Captives'],['relic','Relics'],['goods','Goods']];\n") # v5's own numbers: Terror a level, Defiance a level, a captive's price by star (point 1830), the War Room's mixes (point 1839)
+def hall(b, rooms, strip, cut, inks, goods='', crew='', relics='', islands=1):
+    if not want(b): return
+    for t, r in rooms.items(): put(f'room{t}', Image.open(T + r).convert('RGB').resize((1920, 1080), Image.LANCZOS), 88)
+    if islands and len(rooms) > 1:
+        for t, r in rooms.items():
+            im = Image.open(T + r).convert('RGB'); h = im.height; w = round(h * 1.12); im = im.crop(((im.width - w) // 2, 0, (im.width + w) // 2, h)).resize((540, 482), Image.LANCZOS).convert('RGBA'); m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle((3, 3, 536, 478), 26, fill=255); im.putalpha(m); ImageDraw.Draw(im).rounded_rectangle((3, 3, 536, 478), 26, outline=(58, 42, 28, 255), width=7); put(f'w-c{t}', im, 84)
+    band(strip); woodcut(put, X('0669') + f'raw/pics/dr-w-{cut}.png', inks)
+    for g_ in goods.split(): icon('g-' + g_, G_(g_), 144)
+    for c in crew.split(): face(c)
+    for r in relics.split(): put('x-' + r, Image.open(f'../../v6/relics/{r}.webp').convert('RGBA').resize((144, 144), Image.LANCZOS), 88)
+    if b == 'warehouse':
+        for k in ('4-1', '2-2', '1-3'): im = Image.open(f'../../docs/img/concept-art/lootbox/boxes/box-{k}-closed.webp').convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((460, 430), Image.LANCZOS); put('box-' + k, im, 90)
+    if b == 'gate':
+        for t in range(1, 7): im = Image.open(f'../../docs/img/concept-art/opening/foyer-T{t}.jpg').convert('RGB'); im.thumbnail((640, 640), Image.LANCZOS); put(f'gate{t}', im, 88)
+    if b == 'prison':
+        V = '../../v5/public/img/units/'; RC = 'northerner westerner easterner southerner elf orc wolfkin catkin dragonkin'.split(); H_ = 'livia holt dorn torvi sylas rakh jaro imara ursa'.split(); need = {U[k]['pic'].split('/')[0] for k in H_}
+        for n, s in enumerate('abc'):
+            im = Image.open(X('0642') + f'raw/pics/r14-cell-{s}.png').convert('RGB'); w, h = im.width / 3, im.height / 2
+            for i in range(6):
+                x, y = i % 3 * w, i // 3 * h; k = f"{RC[n * 3 + i // 2]}-{('man', 'woman')[i % 2]}"
+                if k in need: put('c-' + k, im.crop((round(x + 10), round(y + 10), round(x + w - 10), round(y + h - 10))).resize((264, 402), Image.LANCZOS), 86)
+        for k in H_: im = Image.open(V + U[k]['pic'] + '-leisure.webp').convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((400, 400), Image.LANCZOS); put('l-' + k, im, 88)
+    out(f'art-{b}.js')
+C_ = 'concepts/t/'; brown, red, green = ((122, 74, 30), (150, 98, 26), (104, 58, 30)), ((110, 40, 30), (122, 74, 30), (70, 50, 40)), ((74, 98, 44), (150, 98, 26), (104, 58, 30)); HJ = open('mock/play/halls.js').read(); rl = lambda b: ' '.join(sorted(set(re.findall(r"'([a-z-]+-\d-\d)'", HJ[HJ.index('\n' + b + ':'):].split('\n\n')[0].split('\nups:')[0]))))
+hall('warehouse', {1: C_ + 'warehouse.webp'}, 'warehouse', 'store', brown, 'grain meat vegetables bread fruit beer fish cheese milk wood stone planks hides flax iron-tools rope leather chains herbs', relics=rl('warehouse'))
+hall('broker', {1: C_ + 'obedience-classroom.webp'}, 'broker', 'captives', brown, 'chains cages opium', 'grisa ulf')
+hall('prison', {1: C_ + 'prison.webp', 2: C_ + 'stone-prison.webp', 3: C_ + 'iron-prison.webp', 4: C_ + 'dungeon.webp'}, 'prison', 'captives', brown, relics=rl('prison'))
+hall('museum', {1: C_ + 'exhibit-room.webp'}, 'museum', 'prestige', green, 'art runestones fine-art', 'kell', rl('museum'))
+hall('torture', {1: C_ + 'torture-room.webp', **{t: f'six/torture-T{t}-empty.jpg' for t in range(2, 7)}}, 'torture', 'control', red, 'leather acid lightning-essence', 'grisa ulf')
+hall('pit', {1: C_ + 'thrall-exercise-yard.webp'}, 'trainingpit', 'skill', brown, 'rope armaments fine-armaments')
+hall('training', {1: C_ + 'training-hall.webp'}, 'training', 'skill', green, 'practice-weapons books armour')
+hall('warroom', {1: C_ + 'map-room.webp'}, 'warroom', 'quest', green, crew='hesk ilyra grisa lyssi')
+hall('gate', {1: C_ + 'gate.webp'}, 'gate', 'prestige', green)
+# the other need buildings (inside.html): their goods' keys out of buildings.js; the people of the good's card: the company, or the thralls
+BJ = open('mock/play/buildings.js').read(); CO = 'grisa garrow ilen hesk brannoc sefa corvin kell rurik oda ama wren pavo dagny zorai kesh liss yuna tilda ulf marek nahir ilyra gurda vashti lyssi'.split(); TH_ = 'livia holt dorn torvi sylas rakh jaro imara ursa'.split()
+U |= {k: dict(pic=p, n=k.title()) for k, p in dict(youtab='southerner-woman/alchemy', dagan='wolfkin-man/survival', anselm='westerner-man/doctor', sora='easterner-woman/artistry').items()}
+def need(b, rooms, skill='', who='', cut='mood'):
+    if not want(b): return
+    for t, r in rooms.items(): put(f'room{t}', Image.open(T + 'concepts/t/' + r + '.webp').convert('RGB').resize((1920, 1080), Image.LANCZOS), 88)
+    j = BJ[BJ.index('\n' + b + ':need('):].split('\n')[1]
+    for k in dict.fromkeys(re.findall(r'([a-z-]+):[A-Z]', j)): icon('g-' + k, G_({'fragrance': 'fragrance'}.get(k, k)), 210)
+    band(b); woodcut(put, X('0669') + f'raw/pics/dr-w-{cut}.png', ((122, 74, 30), (150, 98, 26), (104, 58, 30)))
+    if skill: icon('skill', 'Skills and attributes / ' + skill); face(who)
+    else: icon('terror', 'Company numbers / Terror')
+    P = CO if skill else TH_
+    for k in P: put('f-' + k, Image.open(f"../../v5/public/img/units/{U[k]['pic']}-face.webp").convert('RGBA').resize((130, 130), Image.LANCZOS), 88)
+    out(f'art-{b}.js', ';window.PEOPLE=' + json.dumps([[k, U[k]['n']] for k in P]) + ';\n')
+need('messhall', {1: 'mess-hall'}, 'Cooking', 'gurda'); need('bathhouse', {1: 'wash-house', 3: 'tiled-wash-house'}, 'Alchemy', 'youtab'); need('laundry', {1: 'laundry'}, 'Survival', 'dagan'); need('infirmary', {1: 'infirmary'}, 'Doctor', 'anselm'); need('commonroom', {1: 'common-room'}, 'Artistry', 'sora')
+need('thrallmess', {1: 'thrall-mess'}, cut='captives'); need('discipline', {1: 'discipline-yard'}, cut='control'); need('captiveyard', {1: 'captive-yard', 3: 'comfortable-captive-yard'}, cut='captives')
