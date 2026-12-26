@@ -6,12 +6,12 @@ const T=[['Build layer',()=>show('layer',{fam:'industry'}),'The fort with every 
 ['An empty place picked',()=>show('layer',{fam:'farmland',at:'2,2'}),'The other way round: press a plus first, and the shelf shows what can stand there.'],
 ['Building tree',()=>show('tree',{pick:'smithy'}),'In colour: built, with its tier. Sepia: you can build it. Greyscale with a padlock: another building comes first.'],
 ["Built",()=>show('stands',{pick:'smithy',cell:'2,2'}),'What it makes and who could work there, so the new room starts with someone in it.'],
-['Moving a room',()=>show('layer',{lift:'3,0'}),'Press a room to lift it. Press a green one and watch the two trade places. A place it cannot stand in says why.'],
+['Moving a room',()=>show('layer',{lift:'3,0'}),'Press a room to lift it. Press a green one and both places are draped while the two trade. A place it cannot stand in says why.'],
 ['Decorate',()=>show('deco'),'Nobody is home while you decorate, and each room wears its icon. Pick a decoration from the chest, then a place on a walkway. Press one that stands to pick it up again.'],
 ['Concept: building tree',()=>show('paint',{paint:'tree'}),'A painting of the whole page. The woodcuts fill the blank paper and keep the seven families apart.'],
 ['Concept: Smithy built!',()=>show('paint',{paint:'stands'}),'A painting of the whole page. Accepted. The company celebrates in woodcuts on both sides of the new smithy. The title is now "Smithy built!"; the game writes it, so the painting keeps its old words.'],
 ['Animation: a new place',()=>show('anim',{anim:'roof'}),"The old roofs squash flat, the new room springs up, the new roofs drop on and bounce. Only pieces the fort already has, stretched, and dust made by code.",1],
-['Animation: moving a building',()=>show('anim',{anim:'move'}),'The room slides out like a drawer, stretches as it flies over, slams in flat and springs back. Only the picture the room already has.',1],
+['Animation: moving a building',()=>show('anim',{anim:'move'}),"The new building's drape falls over the old place and the new one. When both are whipped away, the building has changed places. The drape is a stand-in made by code.",1],
 ['Animation: a new building',()=>show('anim',{anim:'build'}),'The same for every building: one canvas drops, hammers and a saw work behind it as shadows, and it is whipped away. The canvas here is a stand-in made by code.',1],
 ['Animation: digging',()=>show('anim',{anim:'dig'}),'The same for every place: pickaxes swing, the earth cracks and bursts, a raw hole, then the finished room. The pickaxes and the hole are stand-ins made by code.',1]];
 const N=document.querySelector('nav.tabs'),say=document.getElementById('say');T.forEach(([n,f,t,o],i)=>{const b=document.createElement('button');b.textContent=n;if(o)b.style.order=-1;b.onclick=()=>{reset();f();say.textContent=t;for(const q of N.children)q.setAttribute('aria-pressed',q===b);history.replaceState(null,'','#'+(i+1))};N.append(b)});
