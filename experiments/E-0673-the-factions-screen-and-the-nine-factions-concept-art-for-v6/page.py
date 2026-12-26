@@ -58,11 +58,8 @@ lay = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/r
 new = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/raw/pics/f2-{k}.png", f"f2-{k}", 2048, 90), t)}</figure>' for k, t, x in NEW)
 F3 = [('embassy', 'Painted: the embassy'), ('jarldom', 'Painted: a faction picked')]; PICK = json.load(open(H + '/pick.json')) if os.path.exists(H + '/pick.json') else {}
 f3 = ''.join(f'<figure><figcaption><b>{t}</b></figcaption>{pic(jpg(H + f"/raw/pics/{PICK[k]}.png", f"f3-{k}", 2048, 90), t)}</figure>' for k, t in F3 if k in PICK)
-from PIL import ImageDraw, ImageFont
-B = Image.new('RGB', (1920, 3 * 150), '#17110b'); G = ImageDraw.Draw(B)
-for i, k in enumerate('abc'): B.paste(Image.open(H + f'/raw/look/e-bar-{k}.png').convert('RGB').crop((0, 0, 1920, 110)), (0, i * 150 + 34)); G.text((10, i * 150 + 2), k.upper(), fill='#fbf0d8', font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 26))
-B.save(O + '/bars.jpg', quality=94)
+r7 = '<h2>The top bar</h2><div class="lay">' + ''.join(f'<figure><figcaption><b>{k.upper()}</b></figcaption>{pic(jpg(H + f"/raw/look/j-screen-{k}.jpg", f"j-screen-{k}", 1920, 93), "Top bar " + k.upper())}</figure>' for k in 'abc') + '</div><h2>The nine at the left</h2><div class="cols">' + ''.join(f'<figure><figcaption><b>{i + 1}</b></figcaption>{pic(jpg(H + f"/raw/pics/col-{k}.png", f"col-{k}", 1536, 92), "Column " + str(i + 1))}</figure>' for i, k in enumerate('abc')) + '</div><h2>The screen</h2>'
 import shutil
 for x in ('embassy.html', 'art.js', 'spectral.woff2'): shutil.copy(H + '/mock/play/' + x, O)
-page = open(H + '/page.html').read().replace('<!--F3-->', f3).replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*SAMPLE*/', open(H + '/raw/quests/sample.json').read().replace('</', '<\\/')).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
+page = open(H + '/page.html').read().replace('<!--F3-->', f3).replace('<!--R7-->', r7).replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*SAMPLE*/', open(H + '/raw/quests/sample.json').read().replace('</', '<\\/')).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')

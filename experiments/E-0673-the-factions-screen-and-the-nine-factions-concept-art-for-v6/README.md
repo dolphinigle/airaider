@@ -67,6 +67,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 6 (point 2662):** round 5's slip was a misreading, "you did it wrong". The nine: 110 px wide, icons with two numbers on them; the pressed one opens sideways with its name, bar, favour and change; its facts at the bottom right again. Torn paper gone here and in E-0675 (`parts.py` `clean`). Three top bars, `#bar-a|b|c`, from one drawing (`prompts/tb-1.txt`, `raw/pics/tb-1.png`, `parts.py` `topbar`); Haiku: A 8, C 6, B 4 of 10. `look.cjs` clean in all states (`bars` is a new part). Waiting for the designer.
 
+**Round 7 (point 2664):** `concept.py`, `run-concept.sh` (Codex): three top bars after the fort's (`bar-a` coloured shapes on paper, `bar-b` paper labels on dark wood, `bar-c` big woodcuts on paper), each drawn as two halves at twice its size and joined by `join.py`; three columns (`col-a` pennants, `col-b` medallions, `col-c` cards). The working screen: no numbers beside toggles, a pressed faction's facts in three rows. Waiting for the designer's pick; then the picked bar and column are cut into the working screen, here and in E-0675.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
