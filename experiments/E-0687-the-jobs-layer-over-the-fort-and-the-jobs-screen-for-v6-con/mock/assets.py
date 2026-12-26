@@ -54,3 +54,7 @@ def face(i): put('f-' + i, Image.open(f"{V}{U[i]['pic']}-face.webp").convert('RG
 with TP(3) as p: list(p.map(face, U))
 open('mock/play/data.js', 'w').write('window.B=' + json.dumps(B) + ';window.SEC=' + json.dumps(SEC) + ';window.U=' + json.dumps(U) + ';window.CO=' + json.dumps(CO) + ';window.REC=' + open('mock/recipes.json').read() + ';window.PICS=' + json.dumps([f[:-5] for f in os.listdir(O) if f[:2] in ('x-', 't-') or f[:4] in ('isl-', 'own-')]) + ';\n')
 print(len(U), 'people', len(CO['mid']['seats']), len(CO['late']['seats']), 'workplaces', sum(os.path.getsize(O + f) for f in os.listdir(O)) >> 20, 'MB', len(os.listdir(O)), 'files')
+
+for n in range(1, 9):  # the painted pages; the first with its banners mended (banners.py)
+    f = f"raw/pics/page-jobs-{'1c' if n == 1 else n}.png"
+    if os.path.exists(f): put(f'paint-{n}', Image.open(f).convert('RGB').resize((1672, 941)), 92)

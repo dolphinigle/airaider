@@ -66,3 +66,5 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 **START HERE (2026-12-26, point 2835).** Accepted and saved: the building tree, "Smithy built!", the four animations, the Build layer, Decorate (`docs/img/concept-art/screens/build-*`; notes in concept-art.md). Left, each on the designer's word: the drape, a pickaxe and the raw hole drawn for the game; the 48 decorations (FT-145); then the other building pictures (Jobs and Toggles layers, tiles, winter, land for sale).
 
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
+
+**After round 18 (point 2855): demolish.** A pressed building or an empty place has a small button beside the question at the top right, asked twice; no animation. The mock's own foundations at the start cannot be taken down there (the painted fort stands behind them), only opened ones.
