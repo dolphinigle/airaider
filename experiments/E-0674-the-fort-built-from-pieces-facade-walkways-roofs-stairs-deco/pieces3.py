@@ -95,7 +95,7 @@ CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780]
 CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]
 FOOT = 50
 def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
-    i, g, want, snow = q; s0 = g.get('sheet', i); s = s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
+    i, g, want, snow = q; s0 = g.get('sheet', i); bold = not snow and os.path.exists(f'{H}/raw/pics/{s0}q.png'); s = s0+'q' if bold else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
     if 'at' in g: a = np.asarray(im).copy(); a[:, :max(0, g['at'][0])] = 0; a[:, g['at'][1]:] = 0; im = Image.fromarray(a, 'RGBA')

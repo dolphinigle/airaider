@@ -14,7 +14,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}img{max-width:100%}.pic{border-radius:8px;border:1px solid var(--line);display:block;width:100%}.kit figure{margin:0;background:#8b8f94;border-radius:8px;padding:10px;color:#fff;font-size:14px;display:flex;flex-direction:column;justify-content:space-between}.kit canvas{width:100%;height:130px;object-fit:contain}.kit figcaption{margin-top:6px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
-<h1>The fort, built from pieces</h1><p class="small">Tiers 1 and 2, spring and winter. New: no ceiling beams, people an eighth taller, every railing on the front edge of its walkway. Rooms and people are still tier 1's and always spring. To try your own room pictures, drop one on a room, or press "Put pictures in rooms" and tap the rooms.</p>
+<h1>The fort, built from pieces</h1><p class="small">Tiers 1 and 2, spring and winter. New: tier 1's walkways are deeper and lighter, and no pillars stand at the stairs. <b>To compare the roofs, press "Three on top":</b> the big roof there is redrawn in the rooms' own style (thick outlines, flat colours); every other roof is still the old drawing. Rooms and people are still tier 1's and always spring. To try your own room pictures, drop one on a room, or press "Put pictures in rooms" and tap the rooms.</p>
 <nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="art">Concept art</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
@@ -45,7 +45,7 @@ const at=(c,f)=>FORT[c+','+f],has=(c,f)=>at(c,f)!==undefined,rnd=(a,b,n)=>{let h
 const top_=c=>{let f=-1;for(let k=0;k<9;k++)if(has(c,k))f=k;else break;return f},bot=c=>{let f=0;for(let k=-1;k>-9;k--)if(has(c,k))f=k;return f};
 let items=[];const UNK=new Set();
 // a later tier has its own pieces under its own name; one it has no copy of (a wall dressing not drawn yet) falls back to a common one, and what all tiers share stays tier 1's
-let tier=1,WR=n=>n<.5?'a':n<.68?'c':n<.84?'d':'e',RP=n=>'r'+(n<.45?0:n<.65?1:n<.8?4:n<.9?2:3),winter=false,below=false,beams=false,RO=f=>tier>1?(f?12:31):f?4:0;const tk0=k=>{if(tier<2)return k;const q='t'+tier+'-';if(K[q+k])return q+k;const m=/^wall-([ud])(\d+)$/.exec(k);if(m)return q+'wall-'+m[1]+(+m[2])%6;return k},
+let tier=1,WR=n=>n<.5?'a':n<.68?'c':n<.84?'d':'e',RP=n=>'r'+(n<.45?0:n<.65?1:n<.8?4:n<.9?2:3),winter=false,below=false,beams=false,RO=f=>tier>1?(f?12:31):f?17:23;const tk0=k=>{if(tier<2)return k;const q='t'+tier+'-';if(K[q+k])return q+k;const m=/^wall-([ud])(\d+)$/.exec(k);if(m)return q+'wall-'+m[1]+(+m[2])%6;return k},
 // winter: a piece's snowy twin is its name + 'w'; worn or mended floors and rails all wear the first one's snow
  tk=k=>{const n=tk0(k);if(!winter||below)return n;if(K[n+'w'])return n+'w';const m=/^(.*(?:deck|curb)-|.*rail-r)[a-e0-9]$/.exec(n),b=m&&m[1]+(/rail/.test(n)?'0':'a')+'w';return b&&K[b]?b:n};
 function piece(l,k,x,y,o={}){const p=K[tk(k)];if(!p){UNK.add(k);return}const G=S/784,tall=/^stair/.test(k)?G:1,s=(o.s||1)*tall,z=o.full===2?RW/1280:o.full?W/1280:o.q||1,w=p[0]*s*z,up=RH-720,long=LONG.test(k)?up*(o.s||1):0,h=p[1]*s*(o.t||1)*(k==='pit-l'||k==='pit-r'?G:1)+long;if(TOPS.test(k))y-=up;y-=long;items.push({l,u:'k/'+tk(k)+'.webp',x:x-(o.flip?w-p[2]*s*z:p[2]*s*z),y:y-p[3]*s*(o.t||1),w,h,flip:o.flip,long,...o.x})}
@@ -61,7 +61,7 @@ const gtop=c=>top_(c),roofs=()=>{const o=[];for(let a=0;a<N;){const f=gtop(a);if
   // two designs for every roof: by its place, and never the same one twice while the other is free
   const n={};for(const r of o.sort((a,b)=>a.c-b.c)){const k=r.k+'-'+r.m;if(!K[(tier>1?'t'+tier+'-':'')+k+'b'])continue;let v=roofKind==='mix'?(r.c+r.f+r.m)%2:roofKind;const u=n[k]||(n[k]=[0,0]);if(roofKind==='mix'&&u[v]>u[1-v])v=1-v;u[v]++;r.v=v?'b':''}return o};
 const WU=[[0,12,4,5,13,0],[13,2,0,12,3,14],[0,12,10,0,11,13],[14,0,7,13,0,1]],WD=[[0,1,12,4,7,3],[5,8,2,15,9,6],[10,13,11,0,16,14]],WU2=[[0,1,8,2,0,3],[2,3,0,6,2,1],[4,11,2,1,4,0],[1,0,3,10,1,5]],WP=[[0,1,5,4,7,3],[5,8,2,10,9,6],[10,8,11,0,3,1]];   // below, no two walls of the fort show the same stones: 0-11 bare or a little cracked, 12-17 rare; WP: the bare one behind a stair   // one wall everywhere: 0 bare and 12-14 (below 6-8) a few cracks are common, two in three; the dressed ones are rare; bare behind a stair
-function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a),ST=stairsNow(fs),CL=cloths(),plain=(c,f)=>ST.some(q=>q[0]===f&&q[1]===c)||CL.some(q=>q[1]===f&&q[0]===c);
+function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a),ST=stairsNow(fs),CL=cloths(),plain=(c,f)=>ST.some(q=>q[0]===f&&q[1]===c)||CL.some(q=>q[1]===f&&q[0]===c);STN=ST;
  for(const f of fs){const F=-f*S,dn=f<0;below=dn;
   for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W,xr=x+GP/2,dc=(T?D.tall:D).cells[c+','+f];
    items.push({l:'rooms',u:MY[c+','+f]||roomPic(r),my:!!MY[c+','+f],x:xr,y:F-RH,w:RW,h:RH,cell:[c,f],mir:dc.mir&&!MY[c+','+f]});
@@ -81,7 +81,7 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
  RS.sort((a,b)=>a.f-b.f||rank[a.k]-rank[b.k]);for(const r of RS)piece('roof',(NEW(r)?'':'r-')+`${r.k}-${r.m}${r.v||''}`,(r.c+(r.fl?r.m:0))*W+(r.k==='lean'?(r.fl?26:-26):0),-r.f*S-RH,{s:q0,flip:r.fl,x:{clip:[r.l?r.c*W+(NEW(r)?GP/2-8:36):-1e5,r.r?(r.c+r.m)*W-(NEW(r)?GP/2-8:36):1e5],meet:NEW(r)?[r.l?r.c*W+GP/2-8:0,r.r?(r.c+r.m)*W-GP/2+8:0]:0}});
  for(const r of RS){if(NEW(r))continue;if(r.l)lash(r.c*W,r);if(r.r)lash((r.c+r.m)*W,r);if(r.k!=='flat')for(const [q,x] of [[r.l,r.c*W],[r.r,(r.c+r.m)*W]])if(!q)piece('ends','wrap-1',x,-r.f*S-RH+34,{s:1.15})}
  earth();
- for(const [f,x,fl] of ST)piece('stairs','stair-'+(tier>1?[0,1,2,0][Math.floor(rnd(Math.round(x*4),f,7)*4)]:[1,1,3,4,5][Math.floor(rnd(Math.round(x*4),f,7)*5)]),x*W,-f*S-14,{flip:fl,x:{drag:'s'}}),piece('rail','newel',x*W+(fl?-1:1)*222*S/784,-(f+1)*S-2+RO(f+1),{s:tier>1?.36:.5});
+ for(const [f,x,fl] of ST)piece('stairs','stair-'+(tier>1?[0,1,2,0][Math.floor(rnd(Math.round(x*4),f,7)*4)]:[1,1,3,4,5][Math.floor(rnd(Math.round(x*4),f,7)*5)]),x*W,-f*S-14,{flip:fl,x:{drag:'s'}});
  decor.forEach((d,i)=>{if(has(Math.floor(d[2]),d[1]))piece('decor','decor-'+d[0],d[2]*W,-d[1]*S-2,{s:d[3]*1.2,x:{dec:i}})});
  lamps=[];for(const k of Object.keys(FORT)){const [c,f]=k.split(',').map(Number),x=(c+((c+f+20)%2?.2:.8))*W,y=-f*S-RH+(beams?34:f===top_(c)?40:-8);piece('hang','lamp-'+Math.floor(rnd(c,f,11)*5),x,y,{s:.52});lamps.push([x,y+100])}
  banners();alive(RS);outside();stamp++;dirty=true}
@@ -102,7 +102,7 @@ function outer(x,c,f,F,s,last){const dn=f<0,k=dn?'edge-d'+ED[(-f-1)%3][s>0?1:0]:
 // one end of a storey: the walkway and its rail run on across the outer wall; beside a lower roof they stop at the wall's face
 function end(x,f,F,s,nt,last){const fl=s>0,z=W/1280,face=f<0||nt>=0&&f<=nt+1,cut=v=>({flip:fl,q:z,x:{clip:s<0?[x-v,1e5]:[-1e5,x+v]}}),one=f>=0,o=face?cut(one?172*WS:112):{flip:fl,q:z},ra=one?cut(124*WS):o;   // above the ground at tier 1 the floor ends just past the corner post and the rail stops on it, as in the accepted picture
  if(f>0&&!face&&!one)piece('walk','walk-end'+(f%3),x,F,{flip:fl});else piece('walk',f?'edge-deck':'edge-curb',tier>1&&!face?x-s*(f?46:58):x,F,f?o:{...o,q:q0});
- if(f<0)piece('ends','heap-'+(-f-1+(s>0?1:0))%3,x+s*215,F+120,{flip:fl,x:{rock:4000}});piece('rail','edge-rail-r'+(f+20)%2,x,F+RO(f),ra);piece('rail','newel',x+s*(one?124*WS:face?88:222),F-2+RO(f),{s:tier>1?.36:.56});
+ if(f<0)piece('ends','heap-'+(-f-1+(s>0?1:0))%3,x+s*215,F+120,{flip:fl,x:{rock:4000}});piece('rail','edge-rail-r'+(f+20)%2,x,F+RO(f),ra);if(!STN.some(([g,X])=>(g===f||g===f-1)&&Math.abs(X*W-x-s*(one?124*WS:face?88:222))<560))piece('rail','newel',x+s*(one?124*WS:face?88:222),F-2+RO(f),{s:tier>1?.36:.56});
  if(!f&&nt<0){piece('yard','tuft',x+s*330,F+4,{flip:!fl,s:1.2})}}
 function earth(){const E=[];
  for(let c=0;c<=N;c++)for(const s of [-1,1]){const me=s<0?c:c-1,nb=s<0?c-1:c;let hi=null;
@@ -161,7 +161,7 @@ function draw(t){const dp=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.
  if(seams){g.lineWidth=3/Z;for(const [c,f] of Object.keys(FORT).map(k=>k.split(',').map(Number))){g.strokeStyle='#ff2d55';g.strokeRect(c*W,-f*S-RH,W,S)}}
  if(build)for(const b of spots()){g.fillStyle=b.add?'rgba(47,85,151,.92)':'rgba(160,45,35,.92)';g.beginPath();g.arc(b.x,b.y,30/Z,0,7);g.fill();g.fillStyle='#fff';g.font=`bold ${38/Z}px system-ui`;g.textAlign='center';g.textBaseline='middle';g.fillText(b.add?'+':'−',b.x,b.y+2/Z)}
  g.restore()}
-let TEST=false;let lamps=[];const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
+let TEST=false;let STN=[];let lamps=[];const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
 // a picture halved again and again, so a small view is drawn from a small copy and its edges stay smooth
 function mip(i,need){let c=i,w=i.naturalWidth||i.width,h=i.naturalHeight||i.height;const M=i.mips||(i.mips=[]);for(let k=0;w/2>=need&&w>8;k++){w/=2;h/=2;if(!M[k]){M[k]=canvas(w,h);const q=M[k].getContext('2d');q.imageSmoothingQuality='high';q.drawImage(c,0,0,M[k].width,M[k].height)}c=M[k]}return c}
 let GL;function pool(q,x,y,R,A){if(!GL){GL=canvas(256,256);const k=GL.getContext('2d'),G=k.createRadialGradient(128,128,4,128,128,128);G.addColorStop(0,'rgba(255,190,96,1)');G.addColorStop(.3,'rgba(240,150,64,.45)');G.addColorStop(1,'rgba(220,120,40,0)');k.fillStyle=G;k.fillRect(0,0,256,256)}q.globalAlpha=A;q.drawImage(GL,x-R,y-R,2*R,2*R);q.globalAlpha=1}
