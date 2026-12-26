@@ -107,6 +107,8 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 - `fae_raids.py`: `f54` (ten events of four stories: e5357 to e5366) and `o20` (three moments, five stories: n0860 to n0862), added at the end of each list, so no id changed.
 - Result: 724 stories in p01 to p03, 21 left with a small flag after two passes; I read all of them and mended ten by hand. `finalize.py`: 980 stories at the v6 places, no other event changed, no title twice that was not twice before.
 - The picture plans: `place_art.py deal`, then `RUN=1 python3 place_art.py write 4` -> `table/art/places/x01` to `x08` (782 stories, about 98 a table, each table with a note on its places and enemies). They go before the older plans.
+- `place_fix.py` (crocodiles' builds and colours, peoples behind without kinds) runs after every `write`; `place_art.py nine` -> `x09`, new plans for the nine below.
+- **PILOT OF FOUR, WAITS FOR THE DESIGNER (nothing else is drawn before their word):** e1548-4 (the crocodile), e5363-4, e5364-4, e0215-4, `prompts/PL-*`, `raw/pics/PL-*`, `pilot_page.py`, https://claude.ai/artifact/NbDMaEHsxuQF3vb5yrrDXS. Drawn in 87 s, four at once. Haiku: no wrong limb; the moon palace has a full moon in its own sky.
 - The pictures: 185 of the drawn ones show a story that is gone; nine more of the kept ones show a place that looks different now (e1618-3, e2366-3, e5020-3, e3674-4, e1749-3, e0123-4, e1916-4, e2929-4, e1535-4); the 13 new events have none.
 
 **START HERE: ALL THE TEXT IS WRITTEN (2026-12-23, points 2062, 2069).** 23,678 stories, the one list is **`table/final/`** (made by `finalize.py` from the tables; never edit it by hand, mend the tables and run it again):
