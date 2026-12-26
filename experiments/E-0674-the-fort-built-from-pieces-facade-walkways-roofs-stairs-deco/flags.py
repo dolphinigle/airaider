@@ -1,6 +1,6 @@
 """Where the company's flag flies (FT-143): python3 flags.py -> raw/kit/flags.json {piece: [[x, y of the pole's tip, x of the pole], ...] or [[x0, x1, y of the rod]]}, in the piece's own units (kit3.json)."""
 import json, numpy as np; from PIL import Image
-K = json.load(open('raw/kit/kit3.json')); POLES = {'t1-crown-2b': 1, 't1-crown-5': 2, 't1-slope-3': 1, 't1-vale-2b': 1, 't2-crown-3': 2, 't2-crown-5': 4, 't2-vale-3b': 1, 't3-crown-1': 1, 't3-crown-2b': 1, 't3-crown-4': [513, 3257], 't3-crown-5': 1, 't3-slope-2': 2, 't3-slope-4b': 1}; F = {}
+K = json.load(open('raw/kit/kit3.json')); POLES = {'t1-crown-2b': 1, 't1-crown-5': 2, 't1-slope-3': 1, 't1-vale-2b': 1, 't2-crown-3': 2, 't2-crown-5': 4, 't2-vale-3b': 1, 't3-crown-1': 1, 't3-crown-2b': 1, 't3-crown-4': [513, 3257], 't3-crown-5': 1, 't3-slope-2': 2, 't3-slope-4b': 1, 't4-crown-1': 1, 't4-crown-2b': 2, 't4-crown-3': [2481], 't4-crown-4': 1, 't4-crown-5': 1, 't4-vale-2b': 1}; F = {}
 POLES |= {n+'w': k for n, k in POLES.items() if n+'w' in K and n[:2] in ('t1', 't2', 't3')}   # a tier joins once its new winter is drawn
 for n, want in POLES.items():
     im = Image.open(f'raw/page/k/{n}.webp'); s = im.width/K[n][0]; a = np.asarray(im.convert('RGBA'))[..., 3] > 128; top = np.where(a.any(0), a.argmax(0), a.shape[0]); q = round(130*s); C = []
@@ -13,5 +13,5 @@ for n, want in POLES.items():
 json.dump(F, open('raw/kit/flags.json', 'w'))
 for n, want in POLES.items():   # a snowy twin whose poles hide among the snow: from its summer picture, which stands in the same place
     if n[-1] == 'w' and len(F[n]) < (want if isinstance(want, int) else len(want)): m = n[:-1]; F[n] = [[round(x-K[m][2]+K[n][2], 1), round(y-K[m][3]+K[n][3]-14), h] for x, y, h in F[m]]; print(n, 'from', m, F[n])
-F['t1-wall-u7'] = {'rod': [20, 256, 202]}; F['t2-wall-u7'] = {'rod': [30, 246, 292]}; F['t3-wall-u7'] = {'rod': [30, 246, 302]}   # read off the sheet by eye of the reader, about 5 either way: x from, x to, y
+F['t1-wall-u7'] = {'rod': [20, 256, 202]}; F['t2-wall-u7'] = {'rod': [30, 246, 292]}; F['t3-wall-u7'] = {'rod': [30, 246, 302]}; F['t4-wall-u7'] = {'rod': [21, 250, 329]}   # read off the sheet by eye of the reader, about 5 either way: x from, x to, y
 json.dump(F, open('raw/kit/flags.json', 'w'))
