@@ -26179,5 +26179,365 @@
   },
   "sprite": {},
   "art": {}
+ },
+ "fae-guardian-elite-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-guardian-elite-b",
+   "faction": "Fae",
+   "archetype": "Guardian",
+   "rank": "elite",
+   "who": "A fae gatekeeper who shuts her silver-plated wings like doors and hammers whoever knocks.",
+   "member": "fae knight",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "look": "Huge marigold butterfly wings plated with overlapping silver scales, dark brown skin, full lips, thick black hair in a crown braid, amber eyes",
+   "expression": "haughty, unwelcoming gaze",
+   "clothes": "Low-cut silver breastplate, bare midriff, short teal silk skirt under silver hip plates, silver thigh-high leg armour, marigold ribbon choker",
+   "weapon": "armoured wings and a long-handled silver warhammer",
+   "colours": [
+    "marigold",
+    "moon silver",
+    "teal"
+   ]
+  },
+  "splash": {
+   "pose": "She flings her silver-plated wings wide open and brings her long warhammer down at the viewer, her gaze haughty and unwelcoming.",
+   "movement": true,
+   "place": "sunset, light mist, a tall marble archway in a garden wall"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-rogue-normal-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-rogue-normal-b",
+   "faction": "Fae",
+   "archetype": "Rogue",
+   "rank": "normal",
+   "who": "A dragonfly-winged pixie barber who snips hair, straps and tendons with big bronze shears.",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "slender",
+   "look": "Knee-high, sky-blue dragonfly wings, foxglove-pink skin speckled darker down the throat, elegant sharp-chinned adult face, crooked bob of pink petals, solid violet eyes",
+   "expression": "fussy, critical frown",
+   "clothes": "Bodice of wound pink ribbon, short blue-and-white striped bloomers, comb tucked in her belt, locks of cut hair hanging from it",
+   "weapon": "bronze shears as long as her body",
+   "colours": [
+    "foxglove pink",
+    "bronze",
+    "sky blue"
+   ]
+  },
+  "splash": {
+   "pose": "She darts past sideways, hugging her huge bronze shears as they snap shut, frowning critically at the viewer.",
+   "movement": true,
+   "place": "mid-morning, a barber's washstand beside a big water jug and brass basin"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-balanced-fighter-boss-a": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-balanced-fighter-boss-a",
+   "faction": "Fae",
+   "archetype": "Balanced Fighter",
+   "rank": "boss",
+   "who": "A swallowtail-winged fae tourney champion who fights with a great bronze axe.",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "bara",
+   "look": "Immense green swallowtail wings with gold bands, sun-browned skin, long dark brown hair, short beard, gold eyes, oak leaves tattooed over his chest",
+   "expression": "fierce, regal challenge",
+   "clothes": "Green-enamelled armour on shoulders, arms and legs, chest left bare, golden oak-leaf crown, short green war-kilt with bronze studs",
+   "weapon": "great two-handed bronze axe with leaf-shaped blades",
+   "colours": [
+    "moss green",
+    "bronze",
+    "gold"
+   ]
+  },
+  "splash": {
+   "pose": "He raises his great bronze axe high above his crowned head, wings spread, roaring a fierce, regal challenge at the viewer.",
+   "movement": true,
+   "place": "high noon, sunny, a grassy tourney ground with wooden stands"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-sniper-elite-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-sniper-elite-b",
+   "faction": "Fae",
+   "archetype": "Sniper",
+   "rank": "elite",
+   "who": "A luna moth-winged fae huntress who draws single arrows of moonlight on a silver bow.",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "slender",
+   "look": "Long-tailed mint-green luna moth wings, moon-pale skin, flowing midnight-blue hair, bright silver eyes",
+   "expression": "serene, distant gaze",
+   "clothes": "Clinging mint halter dress with sheer slit skirt, opaque over chest and hips, silver arm-guards, midnight-blue sash, bare feet",
+   "weapon": "tall silver bow with a glowing moonlight arrow",
+   "colours": [
+    "mint green",
+    "moon silver",
+    "midnight blue"
+   ]
+  },
+  "splash": {
+   "pose": "She pulls a glowing moonlight arrow down out of the air above her, silver bow lowered, gazing serenely past the viewer.",
+   "movement": false,
+   "place": "deep night, full moon, a terraced garden of tall white lilies"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-shooter-boss-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-shooter-boss-b",
+   "faction": "Fae",
+   "archetype": "Shooter",
+   "rank": "boss",
+   "who": "A rose-winged fae matchmaker who rains golden arrows that turn stricken enemies against their friends.",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "look": "Lush rose-pink butterfly wings with heart-shaped gold spots, peach skin, full red lips, long rose-gold ringlets, deep pink eyes",
+   "expression": "sultry, scheming look",
+   "clothes": "Rose silk bustier with gold lacing, short white ruffled skirt, gold heart-shaped mask, white stockings, gold quiver on her hip",
+   "weapon": "small golden bow with heart-headed arrows",
+   "colours": [
+    "rose pink",
+    "gold",
+    "white"
+   ]
+  },
+  "splash": {
+   "pose": "She turns her back and aims her small golden bow over her shoulder at the viewer, her look sultry and scheming.",
+   "movement": false,
+   "place": "rosy sunset, clear sky, a rose arbour with a stone bench"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-thrower-normal-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-thrower-normal-b",
+   "faction": "Fae",
+   "archetype": "Thrower",
+   "rank": "normal",
+   "who": "A furious white-winged house pixie who hurls stolen teacups, plates and forks at faces.",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "thick",
+   "look": "Knee-high, stubby white moth wings, radish-red skin fading to white at hands and feet, double chin, faded blue hair in curling rags, bulging solid-blue eyes",
+   "expression": "red-faced, screaming outrage",
+   "clothes": "Short dress of white lace doilies, foxglove-pink apron bow, silver thimble hat, one china-blue stocking fallen down",
+   "weapon": "stolen blue-and-white teacups, plates and silver forks",
+   "colours": [
+    "white",
+    "china blue",
+    "foxglove pink"
+   ]
+  },
+  "splash": {
+   "pose": "She hurls plates and teacups at the viewer from both hands, a fork spinning past, red-faced and screaming with outrage.",
+   "movement": true,
+   "place": "teatime, a farmhouse pantry shelf beside a giant round blue-and-white teapot"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-alchemist-elite-a": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-alchemist-elite-a",
+   "faction": "Fae",
+   "archetype": "Alchemist",
+   "rank": "elite",
+   "who": "A fae fireworks master who tosses hissing paper bombs that burst into blinding coloured sparks.",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "slender",
+   "look": "Smoke-grey butterfly wings patterned with pink and gold starbursts, light brown skin, soot-smudged delicate jaw, short swept-up silver hair, bright pink eyes",
+   "expression": "eager, breathless anticipation",
+   "clothes": "Gold sunburst half-mask, foxglove-pink tailcoat with singed cuffs open on his bare chest, tight grey breeches, belt of paper rockets",
+   "weapon": "round paper firework bombs with sparkling fuses",
+   "colours": [
+    "foxglove pink",
+    "smoke grey",
+    "gold"
+   ]
+  },
+  "splash": {
+   "pose": "He holds out one hissing paper bomb toward the viewer, another behind him, his face lit with breathless anticipation.",
+   "movement": false,
+   "place": "festival night, clear sky, a wide castle terrace"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-hexer-boss-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-hexer-boss-b",
+   "faction": "Fae",
+   "archetype": "Hexer",
+   "rank": "boss",
+   "who": "The one fairy queen, rainbow-winged and radiant, whose soft commands make champions kneel",
+   "member": "fae queen",
+   "sex": "woman",
+   "people": "fae",
+   "body": "curvy",
+   "look": "Enormous rainbow butterfly wings, luminous rosy skin, regal heart-shaped face, floor-length rose-gold hair in loose waves, eyes shifting pink to blue",
+   "expression": "serene, absolute command",
+   "clothes": "Tall crown of glass flowers, foxglove-pink gown open down the front over a jewelled bodice and short silk skirt, peacock-blue train, silver sandals",
+   "weapon": "Slender silver sceptre tipped with a glass foxglove",
+   "colours": [
+    "foxglove pink",
+    "peacock blue",
+    "moon silver"
+   ]
+  },
+  "splash": {
+   "pose": "She hovers in radiance and lowers her glass-tipped sceptre toward the viewer as if ordering them to kneel, serene and absolute.",
+   "movement": false,
+   "place": "golden dawn, a vast throne hall of living trees and glass"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-area-damage-wizard-normal-a": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-area-damage-wizard-normal-a",
+   "faction": "Fae",
+   "archetype": "Area Damage Wizard",
+   "rank": "normal",
+   "who": "Cherry-pink-winged lord who sends storms of razor-edged petals through the whole squad",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "lean",
+   "look": "Cherry-pink butterfly wings with white edges, fair skin, sharp chin, tousled short white hair, bright moss-green eyes, beauty spot",
+   "expression": "playful, cruel focus",
+   "clothes": "White domino mask, blossom-pink silk shirt open to the waist, tight white breeches, moss-green sash, white stockings and buckled shoes",
+   "weapon": "Swirling razor-edged petals around both raised hands",
+   "colours": [
+    "cherry pink",
+    "white",
+    "moss green"
+   ]
+  },
+  "splash": {
+   "pose": "He throws both hands up as razor-edged petals whirl around him toward the viewer, his eyes playful, cruel and focused.",
+   "movement": true,
+   "place": "spring morning, breezy, a lane of blossoming cherry trees"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-frontline-mage-normal-a": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-frontline-mage-normal-a",
+   "faction": "Fae",
+   "archetype": "Frontline Mage",
+   "rank": "normal",
+   "who": "Glowing teal moth-winged marsh knight who fights with a bronze blade of cold foxfire",
+   "member": "fae knight",
+   "sex": "man",
+   "people": "fae",
+   "body": "hunk",
+   "look": "Softly glowing teal moth wings, tawny skin, square stubbled jaw, wet dark green hair to the shoulders, luminous teal eyes",
+   "expression": "grim, steady stare",
+   "clothes": "Bronze breastplate covering one side of the chest, single bronze pauldron, short kilt of green reeds, bronze greaves, muddy bare thighs",
+   "weapon": "Broad bronze sword burning with teal foxfire",
+   "colours": [
+    "teal",
+    "bronze",
+    "marsh green"
+   ]
+  },
+  "splash": {
+   "pose": "He strides heavily toward the viewer, broad bronze sword held low and burning with teal foxfire, his stare grim and steady.",
+   "movement": true,
+   "place": "after nightfall, thick mist, a black marsh with dead trees"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-summoner-boss-a": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-summoner-boss-a",
+   "faction": "Fae",
+   "archetype": "Summoner",
+   "rank": "boss",
+   "who": "The one fairy king, dark emperor-moth-winged, whose horn calls up ghostly huntsmen and stags",
+   "member": "fae king",
+   "sex": "man",
+   "people": "fae",
+   "body": "bara",
+   "look": "Immense dark green emperor-moth wings with silver eyespots, moon-pale skin, stern noble face, short black beard, long black hair, silver eyes",
+   "expression": "cold, kingly menace",
+   "clothes": "Towering crown of silver-tipped antlers, heavy black fur cloak, broad bare chest, midnight-green leather breeches, wide silver belt, tall black boots",
+   "weapon": "Great silver-bound hunting horn, ghostly stag and huntsman",
+   "colours": [
+    "midnight green",
+    "moon silver",
+    "black"
+   ]
+  },
+  "splash": {
+   "pose": "He lifts his great silver-bound horn to his lips, ghostly stag and huntsman gathering behind him, eyeing the viewer with kingly menace.",
+   "movement": false,
+   "place": "winter midnight, light snow, a broad clearing in a pine forest"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-monk-elite-a": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "fae-monk-elite-a",
+   "faction": "Fae",
+   "archetype": "Monk",
+   "rank": "elite",
+   "who": "Joyful travelling acrobat who joined the endless dance and fights with flips and palm strikes",
+   "member": "lured away",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "look": "Light golden skin, handsome angular face, long black hair in a high tail with pink peonies, lively dark eyes, wiry muscles",
+   "expression": "exhilarated, sparkling eyes",
+   "clothes": "Open sleeveless peony-pink silk vest over a bare chest, loose jade-green trousers tied at the ankle, gold sash, soft slippers",
+   "weapon": "Bare open palms and flying kicks",
+   "colours": [
+    "peony pink",
+    "jade green",
+    "gold"
+   ]
+  },
+  "splash": {
+   "pose": "He flips through the air, body curled, one open palm striking toward the viewer, his eyes sparkling with exhilaration.",
+   "movement": true,
+   "place": "early evening, clear sky, a lantern-lit wooden bridge over a stream"
+  },
+  "sprite": {},
+  "art": {}
  }
 }

@@ -2,7 +2,7 @@
 
 **Only when the designer says so: it waits for the final phase (D-1103 point 2402).** All texts are finished; what is left is drawing, and nothing has to be written or decided first. The rules for how enemies look: [unit-art.md](../../docs/design/unit-art.md) section 13.
 
-**State 2026-12-26:** 3,456 enemies (36 factions, the Fae since then, 16 archetypes, normal / elite / boss, two versions a and b), all four tables written. 812 splashes and 101 sprite sheets are drawn and accepted, in `/mnt/work/airaider-enemies-v6/{splash,sheet}/<faction>-<id>.png`; `drawn.json` lists them.
+**State 2026-12-26:** 3,456 enemies (36 factions, the Fae since then, 16 archetypes, normal / elite / boss, two versions a and b), all four tables written. 824 splashes and 101 sprite sheets are drawn and accepted, in `/mnt/work/airaider-enemies-v6/{splash,sheet}/<faction>-<id>.png`; `drawn.json` lists them.
 
 | Left | Pictures | On the API |
 |---|---|---|
