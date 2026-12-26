@@ -13,7 +13,7 @@ for i, p in enumerate(packs): json.dump(p, open(f'{O}/p{i}.json', 'w'))
 h = T('index.html'); font = 'data:font/woff2;base64,' + base64.b64encode(open('mw.woff2', 'rb').read()).decode(); css = T('style.css').replace('mw.woff2', font)
 h = h.replace('<link rel="stylesheet" href="style.css">', '<style id="css"></style>'); h = re.sub(r'<script src="([\w-]+\.js)"></script>', '', h)
 i = h.index('<script>') ; body, run = h[:i], h[i + 8:h.rindex('</script>')]
-load = ("const URLS={},PIC=/i\\/([\\w,-]+)\\.webp/g,fix=s=>s.replace(PIC,(m,n)=>URLS[n]||m),css=document.getElementById('css'),CSS=" + json.dumps(css) + ",need=%d,all=%d;" % (need, len(packs)) +
+load = ("const URLS=window.URLS={},PIC=/i\\/([\\w,-]+)\\.webp/g,fix=s=>s.replace(PIC,(m,n)=>URLS[n]||m),css=document.getElementById('css'),CSS=" + json.dumps(css) + ",need=%d,all=%d;" % (need, len(packs)) +
  "const G=document.getElementById('g'),set=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');Object.defineProperty(G,'innerHTML',{set(v){set.set.call(G,fix(v))},get(){return set.get.call(G)}});G.insertAdjacentHTML=(w,v)=>Element.prototype.insertAdjacentHTML.call(G,w,fix(v));"
  "const pack=async i=>{const d=await(await fetch('p'+i+'.json')).json();for(const k in d){const s=atob(d[k]),a=new Uint8Array(s.length);for(let j=0;j<s.length;j++)a[j]=s.charCodeAt(j);URLS[k]=URL.createObjectURL(new Blob([a],{type:'image/webp'}))}css.textContent=fix(CSS)};"
  "const go=async()=>{let n=0;const say=document.getElementById('say');say.textContent='Loading the pictures…';await Promise.all(Array.from({length:need},(_,i)=>pack(i).then(()=>{say.textContent=`Loading the pictures… ${++n} of ${need}`})));start();for(let i=need;i<all;i++)await pack(i);if(VIEW!=='up')show(VIEW)};")
