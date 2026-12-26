@@ -103,7 +103,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "p10-r8",
+   "words": "The broad top of a prison's outer wall, built of heavy dark grey stone. A high parapet with long iron spikes runs along the back, small lookout huts with pointed roofs stand on it at even distances, torn grey flags fly from their tips, and bare grey hills roll away behind the wall.",
+   "light": "cold grey daylight, wind pulling at the flags"
   },
   {
    "name": "Hall of failed escapes",
@@ -150,7 +153,14 @@
     "Yard of iron posts",
     "Windy wall walk"
    ],
-   "after": "She stands there beaming, both wings whole and spread wide, a small travel bag on her back."
+   "after": "She stands there beaming, both wings whole and spread wide, a small travel bag on her back.",
+   "picture": "p10-w3",
+   "words": {
+    "title": "A woman with homemade wings, wider than she is high because of them.",
+    "before": "A grown human woman of about forty, tall, broad-shouldered and curvy, with a strong jaw, laughter lines, and short, untidy black hair with a grey streak, in a plain prison suit of grey linen, a shirt and long trousers. Big wings made of white bed sheets sewn over broomsticks are strapped to her arms. Her right wing is spread wide, the left one hangs down torn, its broomstick broken in the middle, and she looks at it in dismay.",
+    "after": "The same woman in the same clothes, beaming with joy, both wings whole and spread wide, a neat patch and a splint on the mended one, a small brown travel bag on her back."
+   },
+   "height": 0.939
   },
   {
    "name": "Prison warden",

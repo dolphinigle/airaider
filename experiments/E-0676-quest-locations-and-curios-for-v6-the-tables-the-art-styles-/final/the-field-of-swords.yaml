@@ -12,6 +12,9 @@ rooms:
   ground: Worn white flagstones
   cover: outdoors
   holds: [fight, curio]
+  picture: p10-r3
+  words: "Two giant stone swords, each as tall as a tower, crossed high above a path to make a gate. Their blades are grey and mossy, their hilts carved with lions, and their points stand deep in the ground. Behind them rises a round green hill with a path winding up it, and hundreds of old swords stick out of its grass."
+  light: "clear daylight, the undersides of the great blades in cool shadow"
 - name: Field of old swords
   concept: A wide green hillside where hundreds of old swords stand in the grass, some rusty and some overgrown with flowers.
   ground: Thick mossy turf
@@ -157,6 +160,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Field of old swords, Pond of swords, Gate of crossed swords]
   after: An iron chain hangs from the banner down to the ground, and the lightning is gone.
+  picture: p10-c2-1
+  words: {before: "A tall iron pole standing in a waist-high heap of grey stones. A ragged war banner of thin beaten iron, dark blue and rusty, hangs from it, and bright white and yellow lightning jumps from its edges to all sides in sharp, jagged bolts.", after: "The same pole and iron banner in the same heap of stones, quiet and without any lightning. A thick iron chain hangs from the banner's corner down to the foot of the stones."}
 - name: Ravens on a helmet
   concept: Three big ravens on an old helmet on a post, croaking so loudly that the whole hill can hear them.
   kind: animal

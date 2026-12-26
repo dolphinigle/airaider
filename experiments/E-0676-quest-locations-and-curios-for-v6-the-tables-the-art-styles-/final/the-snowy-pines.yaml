@@ -22,6 +22,9 @@ rooms:
   ground: Packed snow
   cover: outdoors
   holds: [fight, curio]
+  picture: p10-r5
+  words: "The camp of northern hunters among snowy pines. A long row of high wooden racks stands there, tied together from pine poles and hung with hundreds of strips of dark red meat, frozen stiff and white with frost. A small smoke hut, stacked firewood and tall dark pines heavy with snow stand behind them."
+  light: "cold, clear daylight on the snow, blue shadows under the pines"
 - name: Frozen brook
   concept: A forest brook frozen on its way down, like a stair of blue glass between round snowy boulders.
   ground: A flat snowy bank
@@ -156,6 +159,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Snowed-in road, Meat drying racks]
   after: The pine is still bent over, without a single icicle, and splinters of ice lie under it.
+  picture: p10-w2
+  words: {title: "A bent pine tree as a trap, wider than it is high, about as high as a grown person.", before: "A slim pine tree with dark green needles, growing out of a small mound of its own bare roots. Its trunk is bent over in a high arch towards the left, and its top is tied down to a wooden peg by one thin, tight rope. A dense row of clear blue icicles as long as swords hangs from its branches, points down.", after: "The same pine, bent over in the same arch and tied to the same peg, without a single icicle on its branches. A low heap of broken ice splinters lies beneath the arch."}
 - name: Lookout with frozen horn
   concept: A shivering wolfkin woman in white furs, sitting on a log and knocking the ice out of her horn to blow the alarm.
   kind: person

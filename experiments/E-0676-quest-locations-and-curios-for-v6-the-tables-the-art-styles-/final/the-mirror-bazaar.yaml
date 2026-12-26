@@ -39,6 +39,9 @@ rooms:
   ground: Scorched stone slabs
   cover: indoors
   holds: [fight, curio]
+  picture: p10-r6
+  words: "A hot workshop where mirrors are made. A great round brick furnace glows in its middle, with a dozen little openings full of melted glass, a stone tank of shining liquid silver stands beside it, and new mirrors of every shape, in golden and wooden frames, cool in tall wooden racks along the walls."
+  light: "a dim room lit by the orange glow of the furnace, which flashes back from every mirror"
 - name: Corner of broken mirrors
   concept: A dark corner of the hall with cracked black mirrors and glittering heaps of broken glass as high as hills.
   ground: A swept stone path
@@ -159,6 +162,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: ["Mirror makers' furnace", Corner of broken mirrors]
   after: A thick wet cloth covers the whole mirror, and only a little steam rises from it.
+  picture: p10-c3-1
+  words: {before: "A tall mirror in a heavy golden frame on two clawed feet, higher than a person. Behind its glass a black volcano throws out red lava, and sparks and small burning stones fly out of the frame.", after: "The same tall mirror, wholly covered by a thick, dripping wet blanket of dark blue wool, only the clawed feet and the golden top of the frame showing, a little white steam rising from it."}
 - name: Guard and her double
   concept: Two catfolk guard women who look exactly alike, shouting and pointing at each other in front of an empty golden mirror frame.
   kind: person

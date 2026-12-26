@@ -81,7 +81,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "p10-r7",
+   "words": "The workshop of a craftsman who carves golems. Rows of chisels, hammers and brushes hang on the wall, large chalk drawings of golems cover the dark boards between them, and a stone couple, a man and a woman twice as tall as a person, stands side by side at the back, finished down to the buttons of their clothes, their faces still smooth and blank.",
+   "light": "warm light from hanging oil lamps, dusty and golden, the corners in shadow"
   },
   {
    "name": "Below the giant steps",
@@ -349,7 +352,13 @@
     "Giant well square",
     "Rune-binder's workshop"
    ],
-   "after": "The slate shows only one picture, a golem asleep in a bed."
+   "after": "The slate shows only one picture, a golem asleep in a bed.",
+   "picture": "p10-c3-2",
+   "words": {
+    "before": "A big dark slate in a wooden frame on a sturdy three-legged easel, as high as a grown person. On it are simple white chalk pictures: a square stone golem standing guard before a gate, and the same golem lifting its fists over a small frightened stick figure.",
+    "after": "The same slate on the same easel, wiped clean but for one new chalk picture: the square stone golem lying in a bed under a blanket, fast asleep."
+   },
+   "height": 1.15
   },
   {
    "name": "Carpet-beating golem",

@@ -72,7 +72,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "p10-r6",
+   "words": "A hot workshop where mirrors are made. A great round brick furnace glows in its middle, with a dozen little openings full of melted glass, a stone tank of shining liquid silver stands beside it, and new mirrors of every shape, in golden and wooden frames, cool in tall wooden racks along the walls.",
+   "light": "a dim room lit by the orange glow of the furnace, which flashes back from every mirror"
   },
   {
    "name": "Corner of broken mirrors",
@@ -378,7 +381,13 @@
     "Mirror makers' furnace",
     "Corner of broken mirrors"
    ],
-   "after": "A thick wet cloth covers the whole mirror, and only a little steam rises from it."
+   "after": "A thick wet cloth covers the whole mirror, and only a little steam rises from it.",
+   "picture": "p10-c3-1",
+   "words": {
+    "before": "A tall mirror in a heavy golden frame on two clawed feet, higher than a person. Behind its glass a black volcano throws out red lava, and sparks and small burning stones fly out of the frame.",
+    "after": "The same tall mirror, wholly covered by a thick, dripping wet blanket of dark blue wool, only the clawed feet and the golden top of the frame showing, a little white steam rising from it."
+   },
+   "height": 1.3
   },
   {
    "name": "Guard and her double",
