@@ -4,7 +4,7 @@ R = {
 "Petal ramp": "A pink petal as wide as a road, leaning down like a ramp from the rim of a flower as big as a palace. Green leaves, fine petal veins and drops of dew.",
 "Dewdrop terrace": "The broad edge of a pale pink petal under the open sky, with drops of dew as big as houses shining like glass balls. Curled petal rims and grains of golden pollen.",
 "Between two petals": ("A tall narrow gap between two giant red petals, with light glowing through them as through curtains. Velvety folds, fine veins and drops of nectar.", "a red glow through the petals"),
-"Honeycomb wall": ("A high wall of golden honeycomb built in between giant pink petals, with honey shining in it. Wax ledges, dripping honey and round honey pots.", "the golden glow of the honey"),
+"Honeycomb wall": ("A high wall of golden honeycomb built in between giant pink petals, with honey shining in it. Yellow pollen, dewdrops and curled green tendrils.", "the golden glow of the honey"),
 "Golden stalk hall": "A wide hall of pink petals with golden stalks standing in it like pillars, each with a fluffy golden ball on top. Drifting golden dust and curved petal walls.",
 "Fallen golden stalk": "One of the golden stalks of a giant flower, lying broken like a fallen tower, golden dust pouring out of its burst ball. Pink petal walls and heaps of pollen.",
 "Nectar pool": ("A round pool of golden nectar inside a giant flower, with slow drops falling into it from the petals far above. Sugar crystals, pale green stalks and pink petal walls.", "a warm glow out of the nectar"),

@@ -5,7 +5,7 @@ R = {
 "Street of wandering doors": "A narrow street of crooked timbered houses whose front doors have wandered up the walls, some of them already on the roofs. Hanging shop boards and flower boxes.",
 "Floating market": "A market square where wooden stalls, baskets and cabbages hang in the air at all heights. Striped awnings, tumbling apples and timbered houses with red signs on their doors.",
 "Upside-down tavern": ("A tavern of dark wood where the tables, the chairs and even the burning candles stand on the ceiling. Barrels, mugs and a bar, all upside down.", "the candles burning on the ceiling"),
-"Possessed bakery": ("A bakery with loaves of bread floating under its beams, and a mountain of dough swelling up out of its trough. A brick oven, flour sacks and wooden shovels.", "the fire in the brick oven"),
+"Possessed bakery": ("A bakery with loaves of bread floating under its beams, and a mountain of dough swelling up out of its trough. A brick oven, flying rolling pins and clouds of flour.", "the fire in the brick oven"),
 "Washing green": "A green behind timbered houses where white sheets and shirts dance in the air above their washing lines. Wooden tubs, baskets and clothes pegs.",
 "Burning street": "A row of tall timbered houses with purple flames pouring down out of every window like waterfalls. Red signs on the doors, broken furniture and smoke.",
 "Flying church tower": "A small white church whose bell tower has torn itself loose and floats high above the roof. Falling bricks, a dangling bell rope and crooked gravestones.",

@@ -8,7 +8,7 @@ R = {
 "Ball and chain store": ("A dusty stone storeroom with hundreds of iron balls on chains, lined up on long wooden shelves by size like loaves of bread. Heaps of loose chain and a handcart.", "a lantern on a shelf"),
 "Rope workshop": ("A very long brick vault where wooden cranks twist hundreds of thin cords together into one rope as thick as a tree trunk. Bales of hemp and big wooden wheels.", "oil lamps on iron hooks"),
 "Standing cells": ("A curved stone wall with three floors of narrow barred niches, each just big enough for one person. Iron ladders, padlocks and hanging chains.", "coals glowing in hanging iron bowls"),
-"Coal cellar": ("A black brick cellar with hills of coal up to its roof and a big iron furnace. Shovels, wheelbarrows and a coal chute.", "the glowing iron furnace"),
+"Coal cellar": ("A black brick cellar with hills of coal up to its roof and a big iron furnace. Long iron pokers, ash buckets and sooty chains.", "the glowing iron furnace"),
 "Scratched cell": ("A bare stone cell, its walls covered from top to bottom in scratched counting lines and little drawings. A straw bed, a tin cup and an iron door.", "one candle stub on the floor"),
 "Torture chamber": ("A big vaulted stone hall with a stretching rack, a spiked chair, a great wooden wheel and iron baskets of glowing coals. Tongs, branding irons and chains.", "baskets of glowing coals"),
 "Secret court": ("A round hall of black stone with five high seats in a row, all looking down on one small stool in a ray of light. Black curtains and iron candle stands.", "one ray of light on the stool"),

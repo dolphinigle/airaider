@@ -8,7 +8,7 @@ R = {
 "Mine lift shaft": ("A square shaft in the rock with an iron lift cage hanging in it, on chains as thick as a leg. Big winding wheels, iron buckets and wooden props.", "miners' lamps on the walls"),
 "Glittering gem tunnel": ("A low mine tunnel held up by wooden beams, with rails along its wall and red and green gems glittering in the rock. Pickaxes and an ore cart.", "a miner's lamp on a beam"),
 "Lever and gear room": ("A cramped room whose back wall is one mass of iron gears, with a long row of levers in front of them. Oil cans, chains and brass dials.", "a red lamp above the levers"),
-"Cold forge hall": ("A hall of sooty black stone with a long row of cold forges, each with leather bellows as big as a boat. Anvils, tongs and unfinished axes.", "blue crystal lamps on iron chains"),
+"Cold forge hall": ("A hall of sooty black stone with a long row of cold forges, each with leather bellows as big as a boat. Stone water troughs, chains and unfinished axes.", "blue crystal lamps on iron chains"),
 "Dwarf counting house": ("A tidy high room of green stone with golden scales as tall as a person, and stone shelves full of empty money trays up to the roof. Iron ladders and stools.", "square golden lamps"),
 "Great dwarf hall": ("A gigantic hall of square black stone pillars, as high as towers, fading away row behind row into the dark. Carved dwarf faces and bronze shields.", "fire bowls between the pillars"),
 "Stone king's throne": ("A golden hall with a stone dwarf king as high as a castle sitting at its end, slow gears turning in his open chest. Square golden pillars and giant axes.", "golden light glowing in the king's chest"),

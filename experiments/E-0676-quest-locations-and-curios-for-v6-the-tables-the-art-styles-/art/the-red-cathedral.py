@@ -2,7 +2,7 @@
 R = {
 "Cathedral front": "The huge front of an old grey stone cathedral with two towers, long red banners hanging down from the top. A round window, pointed doorways and wide steps.",
 "Row of headless saints": "A high old church wall with a long row of stone saints along it, all without their heads. Pointed windows, buttresses and ivy.",
-"Great nave": ("A very long and high church hall with rows of grey stone pillars, a red banner on each of them. Pointed arches, wooden benches and iron candle stands.", "red candles in tall iron stands"),
+"Great nave": ("A very long and high church hall with rows of grey stone pillars, a red banner on each of them. Pointed arches, red carpets and iron candle stands.", "red candles in tall iron stands"),
 "Barred side chapels": ("A row of small stone side chapels behind iron bars. Red candles burn in them before marble saints without faces. Dripped wax, dry flowers and little altars.", "the red candles in the chapels"),
 "Organ loft": ("A wide wooden church balcony with a giant organ, its pipes painted red all the way up to the roof. Carved railings, an organ bench and stone arches.", "candles on the organ"),
 "Carved choir": ("Three rising rows of dark carved wooden seats, with pointed wooden roofs over them like little towers. Tall reading desks and red cushions.", "small candles along the rows of seats"),

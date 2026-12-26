@@ -7,7 +7,7 @@ R = {
 "Stilt huts": "Crooked fishermen's huts of grey driftwood on high stilts over the water. Rope ladders, hanging nets and lamps shaped like fish.",
 "Row of ship's bells": "A row of driftwood frames on a sandbank beside the sea, an old green ship's bell hanging in each. Knotted ropes, barnacles and stranded weed.",
 "Black boathouse": ("A long wooden boathouse where black boats stand upright on their ends like a row of hooded monks, a white eye painted on each. Oars, tar barrels and coiled ropes.", "green lanterns on the roof beams"),
-"Seaweed cave": ("A low sea cave with long curtains of brown and green seaweed hanging from its roof. Wet boulders, shells and small pools.", "green lanterns among the seaweed"),
+"Seaweed cave": ("A low sea cave with long curtains of brown and green seaweed hanging from its roof. Slippery stone ledges, starfish and small pools.", "green lanterns among the seaweed"),
 "Cave of fish masks": ("A wide sea cave with hundreds of painted wooden fish masks on its rough walls, above a channel of dark water. Iron mooring rings and a small black boat.", "rows of candles under the masks"),
 "Drowned statues": "A row of tall robed stone statues standing in the sea up to their waists, their faces washed away. Green weed, barnacles and white foam.",
 "Dripping altars": ("A high dark cave with stone altars on a giant stair of rock, water dripping from each one to the next. Shells, black candles and long wet stalactites.", "green lanterns beside the altars"),

@@ -6,7 +6,7 @@ R = {
 "The only well": "A round stone well with a tall wooden wheel, in the middle of a bare white yard between mud-brick walls. Leather buckets, ropes and a dry trough.",
 "Patchwork shade": "A narrow lane between mud-brick walls under dozens of patched cloths in faded colours, narrow strips of open sky between them. Ropes, poles, cushions and clay jugs.",
 "Cool jar house": ("A round dark mud house where clay water jars as tall as people stand half sunk in damp sand. Wooden lids, ladles and a roof of palm beams.", "a small clay lamp"),
-"Shackle smithy": "An open mud-brick smithy with a glowing forge and hundreds of new iron shackles hanging from its beams. An anvil, leather bellows and tongs.",
+"Shackle smithy": "An open mud-brick smithy with a glowing forge and hundreds of new iron shackles hanging from its beams. An anvil, a water barrel and coils of new chain.",
 "Grain tower": ("The inside of a tall mud tower shaped like a beehive, with ladders, grain sacks and wooden ledges winding up its wall. Clay jars, baskets and spilled grain.", "one beam of light from the top"),
 "Long chain line": "A line of square stone pillars running out into the desert, one endless iron chain through a ring on each. Rippled dunes and sun-bleached bones.",
 "Palm trunk lookout": "A lookout platform of palm trunks on top of a high dune, with a ladder, a ragged sunshade and endless desert behind it. A signal horn, a straw mat and waterskins.",

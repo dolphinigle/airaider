@@ -8,7 +8,7 @@ R = {
 "Walking yard": "A small square yard deep between four high grey stone walls, a perfect circle worn into its stones. Barred windows, iron rings and a dripping pipe.",
 "Prison laundry": ("A steamy brick vault with big wooden washtubs, striped prison shirts hanging in rows from wall to wall. Copper kettles, washboards and baskets.", "small fires under the copper kettles"),
 "Tide cells": "A row of caves with rusty iron bars at the foot of a cliff, half filled by the grey sea. Seaweed, barnacles and hanging chains.",
-"Escape tunnel": ("A low, crooked tunnel dug through grey clay, held up by bed boards. Spoons, a bucket on a string and sacks of earth.", "candle ends on tin plates"),
+"Escape tunnel": ("A low, crooked tunnel dug through grey clay, held up by bed boards. A stolen oil lamp, a bucket on a string and sacks of earth.", "candle ends on tin plates"),
 "Windy graveyard": "A little graveyard of plain, leaning wooden crosses on a bare cliff top, high above a stormy grey sea. A low stone wall and wind-bent thorn bushes.",
 "Watchtower platform": "The open top of a high stone watchtower, with a giant lamp in an iron cage and the wild sea far below. Battlements, a brass alarm bell and a spyglass on a stand.",
 "Round cell hall": ("A gigantic round stone hall with ring above ring of iron cell doors up to its roof, all around one tall guard tower. Iron walkways, stairs and hanging chains.", "the big lamp on the guard tower"),

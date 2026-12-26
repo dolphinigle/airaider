@@ -7,7 +7,7 @@ R = {
 "Lake landing": "A timber landing on a wide lake, with a small crane, moored flat barges and wooded hills behind. Stacked timber, fishing rods and a small boathouse.",
 "Sluice gates": "A row of huge iron sluice gates in stone frames under a long roof, with white water foaming through below them. Big hand wheels, chains and iron railings.",
 "Pump hall": ("A long hall of white tiles, with a row of brass pumps as big as wagons under tall arched windows. Pressure dials, copper pipes and iron stairs.", "white globe lamps"),
-"Dam boiler room": ("A low brick cellar with three round black iron boilers and heaps of coal beside them. Shovels, valves and thick pipes.", "the boilers' little fire doors glowing red"),
+"Dam boiler room": ("A low brick cellar with three round black iron boilers and heaps of coal beside them. Round pressure gauges, valves and thick pipes.", "the boilers' little fire doors glowing red"),
 "Tunnel in the dam": ("A narrow arched stone tunnel, with water trickling down its mossy walls. Iron pipes, small puddles and a rusty ladder.", "small lamps in iron cages"),
 "Workers' break room": ("A plain little room with a long wooden table and a row of lockers, and one thick round window looking out under a lake. Tin mugs, coats and a teapot.", "a lamp over the table"),
 "Giant wheel shaft": ("A stone shaft as high as a church, with one gigantic iron water wheel turning in it under a roaring waterfall. Flying spray, chains and iron walkways.", "big lamps in iron cages"),

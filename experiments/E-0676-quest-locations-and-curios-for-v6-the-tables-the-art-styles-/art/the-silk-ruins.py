@@ -3,7 +3,7 @@ R = {
 "Fallen palace gate": "A broken gateway of white marble with fallen columns around it, one long torn banner of purple silk hanging from its top. Carved blocks, ivy and tall grass.",
 "Silk-roofed street": "A ruined street between two rows of white marble columns, with sheets of purple silk stretched across as a roof. Broken walls, empty doorways and big clay pots.",
 "Court of marble dancers": "A ruined court ringed by white marble dancers, long purple silk ribbons tied from hand to hand between them. Broken arches and a dry stone basin.",
-"Staircase of lamps": "A great broken marble staircase that ends in the empty air, with hundreds of small clay oil lamps burning on its steps. Cracked railings, oil jars and spilled oil.",
+"Staircase of lamps": "A great broken marble staircase that ends in the empty air, with hundreds of small clay oil lamps burning on its steps. Cracked railings, torn purple silks and fallen marble blocks.",
 "Silk dye yard": "A yard of round stone basins full of purple dye, with long wet silks drying on high poles. Stirring paddles, clay jars and stained broken walls.",
 "Silk moth orchard": "Old mulberry trees growing between fallen marble columns, every branch white with silk cocoons. White moths' webs, baskets and wooden ladders.",
 "Roofless dance hall": "A grand marble hall open to the sky, with cracked mirrors between its columns and purple silk ribbons hanging from the last beams. Broken chandeliers and gilded plaster.",

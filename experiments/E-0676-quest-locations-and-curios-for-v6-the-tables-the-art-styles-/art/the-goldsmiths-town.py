@@ -7,7 +7,7 @@ R = {
 "Jeweller's shop": ("A small elegant shop with black velvet walls, tall mirrors and glass cases full of rings and chains. Velvet stools, golden trim and jewelled crowns.", "small crystal lamps"),
 "Engravers' arcade": "A covered stone walk along a street, with a workbench under every arch and golden plates with fine dragon pictures hanging above them. Little hammers, stools and lanterns.",
 "Gem cutters' attic": ("A long wooden attic with a row of cutting wheels under slanted windows, and glass balls that throw rainbow spots on the walls. Trays of gems and high stools.", "bright lamps behind the glass balls"),
-"Coal yard": "A back courtyard with hills of coal between high brick walls, and iron coal chutes leading down into the cellars. Shovels, handcarts and a wooden crane.",
+"Coal yard": "A back courtyard with hills of coal between high brick walls, and iron coal chutes leading down into the cellars. Handcarts, coal sacks and a wooden crane.",
 "Dragon fountain market": "A town market square with a golden dragon fountain, and rows of stalls with red and gold awnings. Trays of jewels, golden pots and tall narrow houses.",
 "Goldsmiths' tavern": ("A warm oak-panelled tavern with golden mugs hanging in rows over the bar, each locked to its hook with a tiny lock. Beer barrels, round tables and a stone hearth.", "the fire in the hearth"),
 "Goldsmiths' guild hall": ("A high hall with carved golden beams, coloured banners and a round table with a giant golden ring laid into it. High-backed chairs and cases of golden cups.", "a great golden ring of candles"),

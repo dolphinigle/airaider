@@ -4,7 +4,7 @@ R = {
 "Dead farmyard": "A square farmyard between a sagging wooden barn, a crooked henhouse and a row of empty pigsties. A broken cart, a rusty pump and rotten hay.",
 "Slimy duck pond": "A round village pond thick with green slime, with a sunken rowing boat and a dead willow. Rotten reeds, a little duck house and a broken jetty.",
 "Boarded-up cottage": ("A low cottage room with planks over its windows, an overturned table and a cold open fireplace. Broken plates, a cupboard pushed against the door and torn curtains.", "one candle on the mantelpiece"),
-"Mouldy bakery": ("A village bakery with a big brick oven, its shelves full of loaves covered in thick green and blue mould. Flour sacks, bread shovels and cobwebs.", "a last glow in the oven"),
+"Mouldy bakery": ("A village bakery with a big brick oven, its shelves full of loaves covered in thick green and blue mould. Torn flour sacks, a broken counter and cobwebs.", "a last glow in the oven"),
 "Wheelmaker's yard": "An open timber workshop with wooden wheels of every size hanging under its roof and leaning on its walls. Half-made spokes, saws and an iron tyre ring.",
 "Black cabbage field": "Long straight rows of black, rotten cabbages behind a broken fence, with a rusty plough left standing among them. Baskets, a hoe and a torn scarecrow.",
 "Rotten water mill": "A crooked wooden mill beside a dry stream, its huge wheel fallen from its axle. Mossy planks, a broken water channel and split flour sacks.",

@@ -6,7 +6,7 @@ R = {
 "Field of hide frames": "A forest clearing full of deer and bear hides, stretched in wooden frames as high as doors. Bone scrapers, tubs and smoking racks.",
 "Street of longhouses": "Two rows of long bark houses with round roofs and painted door posts, smoke rising from each. Drying corn, wooden racks and tall forest trees.",
 "Canoe builder's shelter": "An open shelter with the wooden ribs of a half-built canoe and big rolls of white birch bark. Pots of tar, carved paddles and bundles of roots.",
-"Corn house": ("A tall house of wooden slats, its walls stacked with red, yellow and blue corn. Woven baskets, ladders and hanging braids of cobs.", "the sun shining in in stripes"),
+"Corn house": ("A tall house of wooden slats, its walls stacked with red, yellow and blue corn. Clay jars, grinding stones and hanging braids of cobs.", "the sun shining in in stripes"),
 "Inside a longhouse": ("A long dim bark hall with sleeping platforms full of furs on both sides. Hanging corn braids, snowshoes, painted baskets and clay pots.", "a row of small fires"),
 "Healer's herb hut": ("A small round hut with so many bundles of herbs hanging in it that its roof cannot be seen. Clay pots, a grinding stone and bark boxes.", "a small clay hearth"),
 "Council elm": "An enormous old elm, a half circle of carved log seats under its branches. Painted hides and bead belts hanging from them, and a cold ring of stones.",
