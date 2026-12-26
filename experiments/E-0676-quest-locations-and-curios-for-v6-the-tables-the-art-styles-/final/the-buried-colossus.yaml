@@ -7,6 +7,9 @@ rooms:
   ground: Trampled yellow sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q025-r1
+  words: "A single gigantic bronze foot, as high as a house, green and brown with age, stands in the sand at the back, broken off above the ankle, a sandal strap with big studs across it. Treasure hunters have pitched their camp around it: blue and white and orange striped tents, long ladders leaning against the big toe, ropes with buckets hanging over it, and wooden tables with brushes, picks and clay shards."
+  light: "soft, even desert daylight, warm reflections on the bronze"
 - name: Bronze knee
   concept: High golden dunes with one giant bronze knee sticking out of them like a hill, a long ladder leaning on it.
   ground: Firm smooth sand
@@ -62,6 +65,9 @@ rooms:
   ground: Dark red metal tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q025-r12
+  words: "A wide room inside a giant metal head. Two enormous round windows, the giant's eyes, sit side by side in the curved back wall like two big ship's portholes, and show yellow dunes far below and a wide sky. Between them runs a thick bronze ridge, the inside of his nose. Walls of tall brass levers, pull chains and copper tubes stand at both sides, and two dusty leather driver's chairs face the windows."
+  light: "soft daylight through the two round windows, dark red shade along the walls, a few small amber lamps"
 curios:
 - name: Giant gold tooth
   concept: A giant bronze jaw as high as a person's chest, standing on the ground, with one huge tooth of solid gold.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: ["Treasure hunters' tents", Bronze knee]
   after: The wide funnel of the oil can is empty.
+  picture: q025-c1-1
+  words: {title: "A giant oil can, as high as a grown person.", before: "a giant's oil can of dull bronze, as tall as a person: a fat, round, cone-shaped body with a big curved handle at one side, a long thin spout at the other and a wide open funnel for filling on its top. A small locked iron box is stuck crookedly in the funnel, its upper half sticking out.", after: "the same bronze oil can in the same place with the same handle and spout, the wide funnel on its top open and empty, a thin streak of dark oil running down from its rim."}
 - name: Inventor with broken machine
   concept: A catfolk woman with goggles on her head, kneeling in despair before a two-legged riding machine that has lost one leg.
   kind: person
@@ -91,6 +99,8 @@ curios:
   rooms: ["Treasure hunters' tents", Hip joint room]
   after: The machine stands on both legs, and she stands beside it with both arms in the air.
   classic: inventor with a broken machine
+  picture: q025-c1-2
+  words: {title: "A catkin woman with a two-legged riding machine.", before: "a grown, slim catkin woman with a woman's face, white cat ears, a white tail and short curly brown hair, brass goggles pushed up on her head, in an oil-stained yellow shirt and leather overalls. She kneels and holds her head in both hands in despair, before a brass riding machine like a big bird: a saddle on a round body with one long jointed leg. It has toppled over and lies on its side, and its other leg lies loose beside it.", after: "the same woman with the same face, ears, hair and clothes, standing and throwing both arms up in the air with a jubilant laugh. The same brass riding machine stands upright beside her on both its long jointed legs, its saddle as high as her head."}
 - name: Bronze thief
   concept: "A masked wolfkin thief roping up a stack of bronze nuts as big as horse collars and glancing guiltily over his shoulder."
   kind: person
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Arm tunnel, Bronze shoulder, Trench along the giant]
   after: Two of the fingers lie on the ground, and the gap between the others is wide enough to walk through.
+  picture: q025-w1
+  words: {title: "A giant bronze hand standing on its fingertips, one and a half times as high as a grown person.", before: "One giant hand of old greenish bronze, broken off at the wrist, standing on the tips of its five spread fingers like a huge spider, its flat back high above the ground like a roof. The fingers, jointed with big round pins, come down in one long row, the thumb at the near end and the little finger at the far end, so close to each other that they bar the way like thick bars.", after: "The same bronze hand in the same place, still standing on its thumb at the near end and on its two last fingers at the far end. The two fingers in the middle have been knocked off at their joints and lie on the ground beside it, and under the palm there is a gap, wide and high enough for a person to walk through."}

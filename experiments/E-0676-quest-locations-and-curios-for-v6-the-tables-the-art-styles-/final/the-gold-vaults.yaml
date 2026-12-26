@@ -27,6 +27,9 @@ rooms:
   ground: A narrow red carpet
   cover: indoors
   holds: [fight, curio]
+  picture: q263-r5
+  words: "A low, wide corridor under a vaulted brick ceiling whose long back wall is made of thousands of little square bronze doors, row above row, each with a round knob and a small keyhole, polished in the middle and dark at the corners. A few doors stand open and show dark little boxes. A rolling wooden ladder leans on a rail along the wall, brass lamps with green glass shades hang from the vault, and a tall arch opens onto more such walls behind."
+  light: "low, warm light from brass lamps, small golden gleams on the rows of bronze doors"
 - name: Coin slide hall
   concept: A tall hall where gold coins slide down a maze of stone channels and drop into round basins, sorted by size.
   ground: Flat worn granite
@@ -64,6 +67,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: bank vault
+  picture: q263-r12
+  words: "A giant round vault door of steel and brass, thicker than a wagon is long, standing wide open at one side of the back, with rows of thick round bolts around its rim and a big spoked wheel on its front. Behind the round opening in the rock lies a glowing room, stacked to its roof with gold bars in neat blocks like walls. Pillars of riveted steel, hanging iron chains and big brass scales stand to both sides."
+  light: "warm golden light streaming out of the open vault, cool grey shade on the steel"
 curios:
 - name: Pawned knight
   concept: A lady knight in full armour, sitting on a low shelf with a price label on her wrist, reaching out to the squad for help.
@@ -84,6 +90,8 @@ curios:
   rooms: [Strongbox corridor, Coin slide hall]
   after: The chest is chained nearly shut, and her sour face, flat ears and roped hands look out from under the lid.
   classic: cat burglar; locked in own chest or cupboard
+  picture: q263-c1-1
+  words: {title: "A catkin woman in a big treasure chest.", before: "a grown catkin woman with a cunning human face, grey cat ears, short dark grey hair and a long grey striped tail, in a close black jacket and trousers with an iron climbing hook on her belt, kneeling inside a huge open wooden chest, both arms in shining gold coins up to her elbows. A short stick props up the heavy lid behind her.", after: "the same huge chest, its lid down on her back and nearly shut, a thick iron chain wound around chest and lid. The same woman with the same face and hair looks out from under the lid with a sour face and flat ears, her two hands, tied together with rope, sticking out over the edge beside her chin."}
 - name: Cart of gold bars
   concept: A low iron cart on four wheels, neatly stacked with shining gold bars, some of them scratched and grey underneath.
   kind: thing
@@ -102,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: [Strongbox corridor, Vault with a moat]
   after: The two open chests stand one inside the other, with cut chains hanging over their edges and no box.
+  picture: q263-c1-2
+  words: {title: "Three chests one inside the other, chest-high to a grown person with the open lids.", before: "a big open wooden chest with iron bands, its lid leaning back, and inside it, filling it, a smaller open red chest, whose lid leans back too, and in the middle of that one a little locked black iron box. Two thick iron chains are stretched crosswise from rim to rim of the big chest, over the little box, and hold it down.", after: "the same big open chest with the same smaller open red chest inside it, which is now empty, with a dark red lining. The two iron chains are cut, and their loose ends hang down over the edges of the big chest."}
 - name: Strongbox with golden moss
   concept: An old iron strongbox as high as a person's chest, completely overgrown with thick, softly shining moss of pure gold.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Unfinished vault, Strongbox corridor]
   after: The padlock hangs wide open, looking very surprised, and the round door stands open behind it.
   classic: giant padlock
+  picture: q263-w1
+  words: {title: "A round bronze vault door in a stone frame, locked by a giant golden padlock with a face, twice as high as a grown person.", before: "A round vault door of dark bronze with thick rivets, shut in a square stone frame with one thick post at the far end and one at the near end. On its front, through two iron rings, hangs a golden padlock as big as a person, whole and upright, facing the heroes. It is alive: around its keyhole, which is its mouth, it has a grumpy face with small angry eyes and thick golden eyebrows.", after: "The same stone frame with the round bronze door swung wide open against the far post, so that one can walk through. The same golden padlock hangs from an iron ring on the near post, its thick bow sprung open, its eyebrows raised high and its keyhole mouth round with surprise."}

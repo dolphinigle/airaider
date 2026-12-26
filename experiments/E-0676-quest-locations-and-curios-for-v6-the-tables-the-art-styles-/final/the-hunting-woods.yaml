@@ -27,6 +27,9 @@ rooms:
   ground: A dry earth bank
   cover: outdoors
   holds: [fight, curio]
+  picture: q011-r5
+  words: "A wide, shallow hollow in the forest, full of thick, churned, shiny brown mud with deep hoof prints and round wallowing places. Torn-up roots, overturned mossy stones and split logs lie all around its rim. Behind it stand big beeches, their bark rubbed smooth and smeared with mud up to the height of a man's chest, with bracken and brambles between them. A dry earth bank lies in front of the hollow."
+  light: "soft green-grey daylight under the leaves, dull gleams on the wet mud"
 - name: Blueberry hillside
   concept: An open hillside covered with blueberry bushes, round grey boulders and a few single birches.
   ground: Short dry grass
@@ -63,6 +66,9 @@ rooms:
   ground: Hard trampled earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q011-r12
+  words: "A fallen giant tree has torn its whole plate of roots out of the ground: a towering round wall of twisted brown roots, clay and hanging stones fills the back of the picture, as high as a tower. Under it gapes one huge, dark, low den, its edge polished by bristly backs. Tufts of brown bristles hang from the roots, gnawed bones lie heaped at both sides of the hole, and dark firs stand close behind."
+  light: "soft, dim forest daylight, the inside of the den in deep brown shade"
 curios:
 - name: Prince's golden arrows
   concept: A broken birch trunk stuck full of heavy, glittering arrows of pure gold, from their points to their feathers.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: ["Boars' mud hole", Wild rose hollow]
   after: It snores on with its head on the bare ground, and the box is gone.
+  picture: q011-c1-1
+  words: {title: "A sleeping boar with its head on a box, waist-high to a grown person.", before: "a huge, heavy grown brown boar with a bristly back and curved tusks, lying on its belly fast asleep, its eyes shut. Its big head rests on a small iron box as if on a pillow, the box standing plainly under its chin, a little pressed into its fat cheek.", after: "the same brown boar lying in the same place, still fast asleep, its chin and tusks now flat on the ground, its mouth a little open in a snore, and no box anywhere."}
 - name: Hurt forest ranger
   concept: An elf woman in a green ranger's cloak, sitting against a mossy log with one boot off and a badly swollen ankle.
   kind: person
@@ -129,6 +137,8 @@ curios:
   holds: [valuable item]
   rooms: [Blueberry hillside, Wild rose hollow]
   after: She stands there calmly with her head lowered and her neck bare.
+  picture: q011-c1-2
+  words: {title: "A white doe, her head as high as that of a grown person.", before: "a slender, grown, snow-white doe without antlers, standing on all four thin legs, her head raised high, her ears pricked, one front hoof lifted, ready to run. Around her neck lies a wide golden collar set with big red and blue jewels.", after: "the same snow-white doe in the same place, standing calmly with all four hooves on the ground, her head lowered as if to graze, her ears relaxed, her neck white and quite bare."}
 - name: Buckets of birch sap
   concept: A thick birch trunk with three wooden taps in its bark and a full bucket of clear sap under each one.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Mossy gully, "Boars' mud hole", Wide animal trail]
   after: A clear path leads through the middle of the brown earth.
+  picture: q011-w1
+  words: {title: "A giant molehill between two birch trunks, twice as high as a grown person.", before: "Two thick, white, cut-off birch trunks, one at the far end and one at the near end, and between them a gigantic round molehill of fresh, crumbly dark brown earth, heaped up as steep as a haystack and pressed against both trunks, with small stones and torn grass roots in it. It fills the whole way between the trunks.", after: "The same two birch trunks. The brown earth now lies in two steep heaps, one against the far trunk and one against the near trunk, and between them a clean, flat, open way goes through the middle, wide enough for a person."}

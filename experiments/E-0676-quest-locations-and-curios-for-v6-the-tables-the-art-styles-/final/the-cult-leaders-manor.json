@@ -72,7 +72,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q038-r7",
+   "words": "An elegant salon with pale blue walls and thin white and golden mouldings. In the middle of the back stands a piano, its open lid painted with shepherds' meadows and clouds. Tall mirrors in golden frames hang on both sides of it, reflecting candlelight, and golden sofas with pale blue silk seats stand below them. A glass cabinet with white porcelain, a vase of white lilies and long silk curtains fill the corners.",
+   "light": "soft, warm light from a crystal chandelier and wall candles, cool blue shade in the curtains' folds"
   },
   {
    "name": "Candlelit dining room",
@@ -124,7 +127,10 @@
     "fight",
     "boss"
    ],
-   "classic": "altar room"
+   "classic": "altar room",
+   "picture": "q038-r12",
+   "words": "A round room without any window, its walls and pillars of polished black marble with thin white veins. Heavy dark red velvet curtains hang between the pillars from the ceiling to the ground. In the middle of the back, on one round black step, stands a golden altar with a carved serpent around its edge, a golden cup on it, and a ring of red candles as tall as men burns on both sides.",
+   "light": "dim red-golden light from the tall candles, their flames mirrored in the black marble"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Entrance hall",
     "Blue salon"
    ],
-   "after": "The glass door stands open, and the case behind it is empty."
+   "after": "The glass door stands open, and the case behind it is empty.",
+   "picture": "q038-c1-1",
+   "words": {
+    "title": "A tall wooden clock, a third higher than a grown person.",
+    "before": "a tall, narrow grandfather clock of polished red-brown wood with a carved top and a round white clock face without figures, both hands standing still. Its long body has a locked glass door, and behind the glass, where the pendulum should hang, stands a small locked iron box on the bottom.",
+    "after": "the same grandfather clock in the same place, its long glass door swung open to the side, the wooden case behind it dark and quite empty."
+   },
+   "height": 1.35
   },
   {
    "name": "Tired gardener",
@@ -252,7 +265,14 @@
     "Leader's dressing room",
     "Blue salon"
    ],
-   "after": "Only the bare cloth of the screen is left in its wooden frame."
+   "after": "Only the bare cloth of the screen is left in its wooden frame.",
+   "picture": "q038-c1-2",
+   "words": {
+    "title": "A folding screen of dragon scales, as high as a grown person.",
+    "before": "a folding screen of three tall panels in dark carved wooden frames, standing in a zigzag, every panel covered from top to bottom with overlapping, pointed dragon scales as big as a hand, glittering deep green like emeralds.",
+    "after": "the same folding screen in the same place with the same three dark frames, only plain, pale, greyish cloth stretched in them, dotted with rows of tiny holes, not one scale left."
+   },
+   "height": 1.05
   },
   {
    "name": "Silver cabinet",
@@ -456,7 +476,14 @@
     "Manor drive",
     "Manor front"
    ],
-   "after": "There is a round archway through the middle of its belly, big enough to walk through."
+   "after": "There is a round archway through the middle of its belly, big enough to walk through.",
+   "picture": "q038-w1",
+   "words": {
+    "title": "A giant bear cut from a hedge, twice as high as a grown person.",
+    "before": "A piece of high, thick, dark green garden hedge, trimmed square, one end of it at the far end and one at the near end, and growing out of its middle a gigantic bear of the same dense clipped leaves, standing up on its hind legs, both arms spread along the hedge, with leafy round ears, muzzle and claws of twigs. Bear and hedge are one single thick wall of leaves without a gap.",
+    "after": "The same hedge with the same leafy bear in the same place. A round archway with clean leafy edges now goes through the middle of the bear's belly, reaching down to the ground and higher than a person, and one looks through it to the other side. A few cut leaves lie on the ground."
+   },
+   "height": 2.0
   }
  ]
 }

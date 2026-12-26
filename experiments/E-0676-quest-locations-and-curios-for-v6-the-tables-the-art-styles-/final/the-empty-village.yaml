@@ -8,6 +8,9 @@ rooms:
   ground: A packed dirt lane
   cover: outdoors
   holds: [fight, curio]
+  picture: q217-r1
+  words: "A quiet village lane between whitewashed cottages with thick thatched roofs, crooked chimneys and roses climbing up their walls. Every single front door, red, blue and green, stands wide open, and through each one sees a small hall with a burning oil lamp on a hook, an umbrella stand and a row of coats. A pushcart with cabbages, a tipped-over bucket and a pair of wooden clogs were left standing along the walls, as if everybody had just gone."
+  light: "mild, even daylight, warm lamp glow inside the open doors"
 - name: Cottage with dinner ready
   concept: A cosy cottage room with a long table, the plates still full and steaming, and all the chairs pushed back.
   ground: Scrubbed floorboards
@@ -63,6 +66,9 @@ rooms:
   ground: Flat meadow grass
   cover: outdoors
   holds: [fight, boss]
+  picture: q217-r12
+  words: "A round, smooth green hill in a meadow, and its whole front stands open like two great curved doors of grass and earth, higher than a house. Inside, a wide stair of white stone leads down and back between golden pillars with flowers of glass, into a deep, warm golden light. A ring of white mushrooms and old standing stones runs around the foot of the hill, and hawthorn trees full of white blossom stand on both sides of the open doors."
+  light: "soft, even daylight on the meadow, a deep golden glow out of the open hill"
 curios:
 - name: Hollow firewood log
   concept: A thick hollow log standing on a chopping block, with somebody's hidden gold coins shining out through a crack.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Loft of turned-down beds, Cottage with dinner ready]
   after: The rocking chair stands still, and there is nothing on its seat.
+  picture: q217-c1-1
+  words: {title: "An empty wooden rocking chair, chest-high to a grown person.", before: "an empty old wooden rocking chair with a high back of thin round bars and a red knitted cushion, tilted far back on its two curved runners as if somebody unseen were rocking in it, two small curved lines of motion painted behind its back. A small wooden box with a lock stands on the cushion.", after: "the same rocking chair standing straight and still on the same two runners in the same place, the red knitted cushion on its seat empty, a little dent in it, without any lines of motion and without a box."}
 - name: Half-deaf bell ringer
   concept: A strong wolfkin woman in a bell ringer's leather gloves, wax in both ears, wondering where everybody has gone.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Church of left hats, Lane of open doors]
   after: She stands there with a determined smile, her sleeves rolled up and a travel bag on her back.
+  picture: q217-c1-2
+  words: {title: "A strong wolfkin woman with wax in her ears.", before: "a strong, broad-shouldered grown wolfkin woman with a woman's face, light skin, brown wolf ears, a bushy brown tail and short brown hair, in a linen shirt, a brown waistcoat, a long skirt and thick leather gloves, a coil of bell rope at her belt. Thick lumps of yellow wax fill both her ears; she scratches her head and looks around, puzzled.", after: "the same woman with the same face, ears, tail and clothes, her ears clean and pricked up, standing firmly with a determined smile, the sleeves of her shirt rolled up over strong arms, the gloves tucked in her belt and a full travel bag on her back."}
 - name: Uninvited dinner guest
   concept: A woman with golden curls and a full thief's sack, sitting at a little table and eating up somebody else's dinner.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Lane of open doors, Road of dropped things, Half-mown hay field]
   after: The two posts stand free, with three fat balls of wool beside them.
+  picture: q217-w1
+  words: {title: "Two wooden gateposts with wool wound between them, nearly one and a half times as high as a grown person.", before: "Two thick round wooden gateposts, one at the far end and one at the near end. Hundreds of threads of thick knitting wool in red, blue and yellow are wound tightly from post to post, around and around, crossing each other and full of knots, from the ground up to the tops of the posts, one thick, fluffy, colourful wall without a hole.", after: "The same two wooden gateposts, bare, with the whole way between them empty and free. Three fat, round balls of wool, one red, one blue, one yellow, each knee-high, lie close together against the foot of the near post."}

@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q022-r3",
+   "words": "A narrow mountain pass between two sheer, dark grey rock walls that rise out of the picture. High above the ground, three rusty iron chains, each link as thick as a tree trunk, are stretched across from wall to wall at different heights, long icicles hanging from them. Iron rings as big as cartwheels hold them in the rock, snow lies on every ledge, and far behind the pass stands one single white peak.",
+   "light": "soft, cold, even daylight, blue shade between the walls"
   },
   {
    "name": "Fallen stone guard",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q022-r12",
+   "words": "An immense, empty black hall. At its far end sits one sleeping machine as high as a tower, a broad mountain of black iron blocks, pipes and closed shutters, covered from top to bottom with hundreds of small round blue lamps like stars. Two rows of plain, square black pillars lead back towards it, thin silver cables run down from the ceiling into its shoulders, and frost lies white on its feet.",
+   "light": "dim, cold blue light from the hundreds of small lamps, mirrored softly in the black stone, everything else dark"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Road of stone guards",
     "Chained pass"
    ],
-   "after": "It stands there chewing with its eyes half closed, and there is nothing on its back."
+   "after": "It stands there chewing with its eyes half closed, and there is nothing on its back.",
+   "picture": "q022-c1-1",
+   "words": {
+    "title": "A shaggy white goat with two purses, almost as high as a grown person.",
+    "before": "a grown, shaggy white mountain goat with a long beard and two curved grey horns, standing with stiff legs and lowered head, ready to butt. Two fat brown leather purses, tied together with a strap, hang over its back, so full that gold coins stick out at their tops.",
+    "after": "the same shaggy white goat in the same place, standing relaxed with its head raised, its eyes half closed, a stalk of grass in its mouth, and nothing at all on its back but its own wool."
+   },
+   "height": 0.9
   },
   {
    "name": "Frozen sledge",
@@ -175,7 +188,14 @@
     "Explorers' dig",
     "Chained pass"
    ],
-   "after": "The ropes hang loose over the empty sledge."
+   "after": "The ropes hang loose over the empty sledge.",
+   "picture": "q022-c1-2",
+   "words": {
+    "title": "A snowy sledge with a box, knee-high to a grown person.",
+    "before": "a low wooden sledge with curved runners, thickly covered in snow, small icicles along its side. A small locked wooden box with iron corners stands on it, tied down crosswise with stiff, white, ice-crusted ropes.",
+    "after": "the same snowy sledge in the same place, the ropes undone and hanging loose and wet over both its sides, a clean, bare square of wood in the snow on top where the box stood."
+   },
+   "height": 0.5
   },
   {
    "name": "Explorer in the ice",
@@ -454,7 +474,14 @@
     "Dripping pipe hall"
    ],
    "after": "All four levers point down, and the gate stands wide open between its posts.",
-   "classic": "lever machine"
+   "classic": "lever machine",
+   "picture": "q022-w1",
+   "words": {
+    "title": "A thick stone gate with four big levers, almost twice as high as a grown person.",
+    "before": "Two massive, square posts of dark grey stone, one at the far end and one at the near end, with a double gate of two thick, smooth stone slabs between them, shut without a gap. An iron machine is bolted to the side of the near post: a flat box with gears and four long iron levers with round red knobs, two of them pointing up and two pointing down.",
+    "after": "The same two stone posts, each with its own stone slab swung wide open and away from us, the way between them free. On the same iron machine on the near post all four levers with the red knobs now point down."
+   },
+   "height": 1.75
   }
  ]
 }

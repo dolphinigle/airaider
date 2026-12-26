@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q198-r4",
+   "words": "The foot of a huge round tower built of rough, dark grey stones, each as big as a barrel, so wide that its curved wall fills the whole back of the picture. In its middle is one small, low, dark doorway under a single stone as big as a cart. Yellow lichen and tufts of wiry grass grow in the cracks, a string of small white bones and shells hangs over the door, and old standing stones lean on both sides.",
+   "light": "cool, grey daylight, soft dark shade in the low doorway"
   },
   {
    "name": "Passage in the wall",
@@ -122,7 +125,10 @@
     "fight",
     "boss"
    ],
-   "classic": "tower top"
+   "classic": "tower top",
+   "picture": "q198-r12",
+   "words": "The wide, round open top of an old stone tower, closed at the back by a ring of rough, upright stones like broken teeth. In its middle stands a giant round stone bowl on a thick foot, carved with spirals and black with soot, and a tall, steady flame, blue at its heart and pale blue at its tips, as high as a house, rises from it. Bundles of driftwood, clay jars and long iron fire hooks lean on the stones around it.",
+   "light": "soft, cloudy daylight, with a cool blue glow from the great flame on the stones around it"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Guards' round room"
    ],
    "after": "She sits on the stool awake and grumpy, stuck in her closed cloak like a sack, only her head and her roped hands looking out.",
-   "classic": "sleeping guard"
+   "classic": "sleeping guard",
+   "picture": "q198-c1-1",
+   "words": {
+    "title": "An orc woman asleep on a stool.",
+    "before": "a big, broad-shouldered grown orc woman with green skin, short lower tusks and two thick black braids, in a long, heavy dark blue wool cloak that hangs open over leather armour, asleep on a wooden stool, her chin on her chest, her mouth a little open, a long spear leaning in the crook of her arm.",
+    "after": "the same woman with the same face and braids on the same stool, awake, with a grumpy look, her blue cloak now sewn shut from her neck to her ankles like a tight sack, only her head and her two hands looking out at the front, the wrists tied together with rope, the spear lying on the ground beside the stool."
+   },
+   "height": null
   },
   {
    "name": "Ancestor who loves stories",
@@ -226,7 +239,14 @@
     "Sooty loft",
     "Grassy earth walls"
    ],
-   "after": "The heap of ashes is grey and cold, with an empty hollow in its side."
+   "after": "The heap of ashes is grey and cold, with an empty hollow in its side.",
+   "picture": "q198-c1-2",
+   "words": {
+    "title": "A heap of ashes with blue embers, waist-high to a grown person.",
+    "before": "a big, pointed, waist-high heap of pale grey ashes with charred black bits of wood in it, and many small embers glowing a clear blue all over it, with thin blue smoke rising from its top. The corner of a small black iron box with a lock sticks out of its front side.",
+    "after": "the same heap of ashes in the same place, dull grey and cold, without one glowing ember and without smoke, an empty, square hollow in its front side where the box was."
+   },
+   "height": 0.6
   },
   {
    "name": "Crystal fire basket",
@@ -454,7 +474,14 @@
     "Low tower door",
     "Passage in the wall"
    ],
-   "after": "The doorway is open, with a heap of firewood on each side of it."
+   "after": "The doorway is open, with a heap of firewood on each side of it.",
+   "picture": "q198-w1",
+   "words": {
+    "title": "A stone doorway stuffed with firewood, more than one and a half times as high as a grown person.",
+    "before": "A rough stone doorway: two thick stone posts, one at the far end and one at the near end, with one heavy, long stone laid across their tops. The whole opening is stuffed with split logs of firewood, neatly stacked, their round and three-cornered pale ends towards the heroes, tightly packed from the ground up to the stone above.",
+    "after": "The same two stone posts with the same heavy stone across their tops, the doorway between them quite empty and open. The split logs lie in two low heaps, one close beside the far post and one close beside the near post."
+   },
+   "height": 1.6
   }
  ]
 }

@@ -188,7 +188,30 @@
     "before": "a wide, open, round wicker basket, as high as a person's knee, in which a thick bright green snake lies coiled tightly around a small locked brass box. Its head is raised over the rim and flicks a red tongue.",
     "after": "the same basket in the same place with the same green snake, coiled up loosely and asleep, its eyes shut and its head resting on the rim, and no box anywhere."
    },
-   "height": 0.5
+   "height": 0.5,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.12,
+     "y": 0.145,
+     "w": 0.03,
+     "h": 0.03,
+     "color": "#e8f0ff",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Animal Handling",
+     "x": 0.27,
+     "y": 0.1
+    },
+    {
+     "skill": "Nature",
+     "x": 0.19,
+     "y": 0.45
+    }
+   ]
   },
   {
    "name": "Man in a towel",
@@ -271,7 +294,30 @@
     "before": "a thick piece of broken white plaster wall with ragged edges, standing upright by itself, a little higher than a person, with a big leaping fish on it, made of hundreds of tiny shining golden tiles, on a ground of small blue tiles.",
     "after": "the same piece of wall standing in the same place with the same blue tiles, but where the fish was there is only its flat, bare, grey outline in the old mortar, without a single golden tile."
    },
-   "height": 1.15
+   "height": 1.15,
+   "sources": [
+    {
+     "type": "glint",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.5,
+     "h": 0.6,
+     "color": "#ffd84a",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Mining",
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "skill": "Alchemy",
+     "x": 0.3,
+     "y": 0.76
+    }
+   ]
   },
   {
    "name": "Carpets in a fountain",

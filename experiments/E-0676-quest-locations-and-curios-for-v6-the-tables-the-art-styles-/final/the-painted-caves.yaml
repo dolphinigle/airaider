@@ -44,6 +44,9 @@ rooms:
   ground: A firm sandy bank
   cover: indoors
   holds: [fight, curio]
+  picture: q203-r8
+  words: "A wide, low cave with a dark, smooth river flowing through it behind a sandy bank. On the long pale rock wall above the water a great swarm of blue fish is painted, hundreds of them in every size, all swimming the same way in a big curve, with a few red spirals and black hand outlines between them. Small stone lamps with burning fat stand on a rock shelf below the picture, and short dripstones hang from the ceiling."
+  light: "low, warm light from the small stone lamps, dim blue reflections on the dark water"
 - name: Cave of bear skulls
   concept: A small round cave with rows of huge bear skulls in hollows of the rock, a red dot on every brow.
   ground: Old trodden clay
@@ -64,6 +67,9 @@ rooms:
   ground: Dark even stone
   cover: indoors
   holds: [fight, boss]
+  picture: q203-r12
+  words: "A black cave with one huge painting on its back wall, as high as a house: a dancing man in red-brown and black with a deer's great branching antlers on his head, long arms spread wide, round white eyes and an animal's tail. A half circle of flat stone bowls full of fire burns on the ground below him, painted running deer and bison surround him in smaller size, and real antlers and bear skulls are heaped at the foot of the wall."
+  light: "flickering orange firelight from below on the painted figure, the rest of the cave black"
 curios:
 - name: Gold grinding stone
   concept: A flat grinding stone on a block of rock, heaped with gold nuggets that the painters grind into yellow paint.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [River of blue fish, Cave of yellow horses]
   after: The clay bison has a deep hole in its belly, and the box is gone.
+  picture: q203-c1-1
+  words: {title: "A life-size bison of clay, a little higher than a grown person.", before: "a life-size bison made of soft brown clay with finger marks all over it, standing on four thick legs on a low clay base, with a high humped back, short curved horns and a beard scratched in with a stick. The corner of a small wooden box with a lock sticks out of the side of its round belly.", after: "the same clay bison on the same base in the same pose, with a deep, rough, empty hole in the side of its belly, dug-out lumps of clay lying below it, and no box anywhere."}
 - name: Painter without a wall
   concept: An elf woman with paint on her arms and nose, sitting sadly on an upturned pot, for every wall here is full.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [River of blue fish, Cave of yellow horses]
   after: Only a low lump with a white crust is left of it.
+  picture: q203-c1-2
+  words: {title: "A block of black flint as high as a grown person.", before: "an upright, knobbly block of stone, as high as a person, with a chalky white crust. Half of the crust has broken off, and there the stone is deep black and shiny like glass, with sharp edges and smooth, shell-shaped hollows.", after: "only a low, knee-high lump of the same stone in the same place, dull, with its white crust all around it, a few thin black splinters lying at its foot."}
 - name: Baskets of hazelnuts
   concept: "Three tall reed baskets heaped with hazelnuts, the tribe's food for the winter."
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Striped tunnel, River of blue fish, Flint cave]
   after: There is a wide gap in the middle of the fence, with loose bones on both sides.
+  picture: q203-w1
+  words: {title: "A fence of huge bones and tusks between two rocks, more than one and a half times as high as a grown person.", before: "A high fence made of enormous old yellow-white mammoth bones and long curved tusks, standing upright close beside each other and crossed over one another, tied together with thick strips of brown hide. It runs from one tall grey rock at its far end to another tall grey rock at its near end and closes the whole way, with one big mammoth skull in its middle.", after: "The same fence with a wide gap in its middle, down to the ground: upright bones and tusks still tied to the far rock and to the near rock, the big skull and the loose bones from the middle lying in two small heaps close beside them."}

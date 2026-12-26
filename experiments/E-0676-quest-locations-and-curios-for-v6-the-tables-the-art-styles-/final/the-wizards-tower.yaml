@@ -64,10 +64,10 @@ rooms:
   ground: Dark polished wood
   cover: indoors
   holds: [fight, curio]
-  picture: tower-r7
-  words: A deep, round library whose tall bookshelves turn slowly like merry-go-rounds. The curved shelves of dark polished wood stand on round brass rails, one ring inside the other, packed with old leather books in red, green, blue and brown, and through the gaps between them one sees more and more shelves behind.
-  light: a dim library, lit by warm brass lamps, the farthest rings in deep shadow
   tall: the bookshelves are
+  picture: q029-r7
+  words: "A deep, round library in rings: tall, curved bookshelves of dark wood, filled with red, green and golden book spines, stand one ring behind the other like the parts of a merry-go-round, each turned a little further than the last, so that a crooked gap leads through them to a glowing middle. Small brass wheels show under the shelves, ladders on rails lean against them, and loose books float between the upper boards."
+  light: "warm light from small globes of glass over the shelves, a soft golden glow from the middle ring"
 - name: Parlour of coloured fires
   concept: A pretty round parlour with five fireplaces side by side, burning blue, green, pink, violet and white, an armchair before each.
   ground: A soft flowered carpet
@@ -109,10 +109,10 @@ rooms:
   ground: Midnight blue marble
   cover: indoors
   holds: [fight, boss]
-  picture: tower-r12
-  words: The top of a wizard's tower, a wide round hall under a great dome of dark blue glass and brass ribs. A giant brass machine of rings and cogwheels fills it, holding up hundreds of glowing golden stars, big and small, on long thin arms, up to the top of the dome.
-  light: a dark dome, lit by the warm golden glow of the stars, its edges in deep blue shadow
   tall: the dome is
+  picture: q029-r12
+  words: "The round top room of a wizard's tower under a great dome of clear glass, behind which lies the deep blue night sky. In the middle of the back stands a giant brass machine like a tree of rings and gears, and from it reach hundreds of thin, curved arms, each holding up one small glowing white or golden star. A long brass telescope, a desk with star maps and tall blue velvet curtains stand at the sides."
+  light: "soft white and golden light from the hundreds of small stars, deep blue shade below"
 curios:
 - name: Gold-making machine
   concept: A small brass furnace with twisted glass pipes, grey lead bars on one side and a bowl of golden lumps on the other.
@@ -123,10 +123,11 @@ curios:
   holds: [gold]
   rooms: [Workshop of strange inventions, Potion kitchen]
   after: The furnace is dark and cold, and the bowl is empty.
-  picture: tower-c1-1
   words:
     before: a small round furnace of polished brass on short feet, as high as a person's waist, an orange fire glowing behind its little open door and twisted glass pipes full of golden liquid curling out of its top. A neat stack of dull grey lead bars stands close against its one side, and a copper bowl heaped with shining lumps of gold close against its other.
     after: the same furnace in the same place, dark and cold, its glass pipes clear and empty, the copper bowl beside it empty and the lead bars gone.
+  picture: q029-c1-1
+  words: {title: "A small brass furnace with glass pipes, chest-high to a grown person.", before: "a small, round-bellied brass furnace on a long low iron table with four legs, its little door open, an orange fire inside. Twisted glass pipes with yellow glowing liquid lead from its top. On one side of it lies a stack of dull grey lead bars, and on the other side the last pipe ends over a stone bowl heaped with shining golden lumps.", after: "the same furnace on the same iron table with the same twisted glass pipes, all of it dark and cold, no fire behind the little open door, the pipes clear and empty, the lead bars gone, the stone bowl empty."}
 - name: Box in a bubble
   concept: A big shining soap bubble resting on an iron stand, with a small locked box floating inside it.
   kind: thing
@@ -136,10 +137,11 @@ curios:
   holds: [loot box]
   rooms: [Parlour of coloured fires, Library of turning shelves]
   after: Only the iron stand is left, with a few drops of soap on it.
-  picture: tower-c2-1
   words:
     before: a soap bubble as wide as a person's arm is long, clear and shining in all the colours of the rainbow, resting in the ring of a black iron stand with three curved legs, together as high as a person's chest. In the middle of the bubble floats a small closed wooden box with brass corners and a lock.
     after: the same iron stand in the same place with nothing in its ring, only a few drops of soap hanging from it.
+  picture: q029-c1-2
+  words: {title: "A giant soap bubble on an iron stand, almost as high as a grown person.", before: "a slim black iron stand with three curled feet and an open ring on top, and resting in this ring one big, perfectly round soap bubble, as wide as a person's arms can reach, thin and clear, with shimmering streaks of pink, green and blue. A small locked box floats in the very middle of the bubble.", after: "the same black iron stand in the same place, its ring on top empty, a few round drops of soapy water hanging from it and running down its stem, and neither bubble nor box."}
 - name: Man in a mirror
   concept: A tall golden mirror on two feet, with a wolfkin man in travelling clothes inside it, knocking on the glass.
   kind: person
@@ -274,7 +276,8 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Blue tower door, Hall of moving stairs, Library of turning shelves]
   after: The door stands wide open in its frame, and the bronze face looks surprised.
-  picture: tower-c3-2
   words:
     before: a thick round door of dark oak planks with iron bands, closed, in a free-standing ring of grey stone blocks a little taller than a person. The big bronze face of a bearded old man covers the middle of the door, its eyebrows raised, looking down its nose with a clever, mocking smile.
     after: the same stone ring in the same place, open to walk through, with nothing behind it. The same door has swung wide open on its hinges and stands at the side of the ring, the bronze face on it still in full view, its eyes round and its mouth open in surprise.
+  picture: q029-w1
+  words: {title: "A round door with a bronze face in a stone frame, one and a half times as high as a grown person.", before: "A thick, square block of pale carved stone wall standing by itself, one side of it at the far end and one side at the near end, and in it a perfectly round doorway that reaches down to the ground, closed by a round door of dark wooden planks. A big bronze human face with a curly beard and heavy brows covers the middle of the door, one brow raised, its mouth asking a question.", after: "The same stone block in the same place. The same round wooden door has swung wide open on its hinges at the far side, away from us, so that the round doorway is free and one looks through it. The bronze face on the open door is still seen from the side, its eyes and mouth round with surprise."}

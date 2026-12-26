@@ -7,6 +7,9 @@ rooms:
   ground: Trampled earth
   cover: half covered
   holds: [fight, curio]
+  picture: q013-r1
+  words: "A low green hill with one wide, flat cave mouth under it, like a half-open eye, filling the middle of the picture. Its brown stone edges are worn as smooth as soap by thousands of passing wolves, and grey hair sticks to them. Behind the mouth it is quite dark. Torn thorn bushes stand on both sides, long scratches run down the trunk of an old pine beside it, and a few gnawed bones lie against the rock."
+  light: "soft, even daylight outside, the cave behind the mouth in deep shade"
 - name: Bone tunnel
   concept: A long low tunnel with gnawed bones and horns pushed up against its back wall like driftwood.
   ground: Hard packed earth
@@ -64,6 +67,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: beast's den
+  picture: q013-r12
+  words: "A huge, low-domed cave of brown rock. At its back, on a natural step of stone, lies one giant bed of brown and white furs, dry leaves and branches, with a deep hollow in its middle, as big as a cart. White bones, antlers and horned skulls are heaped along the walls on both sides like snowdrifts, and long pale claw marks cover the rock above the bed."
+  light: "dim, cool light falling softly through one crack in the roof, warm brown shade along the walls"
 curios:
 - name: Heap of gnawed sheep collars
   concept: A waist-high heap of gnawed collars from the duke's own sheep, a little golden bell on every one of them.
@@ -84,6 +90,8 @@ curios:
   rooms: [Bone tunnel, Den mouth]
   after: The backpack hangs open and flat against the rock, and the box is gone.
   classic: dead adventurer's pack
+  picture: q013-c1-1
+  words: {title: "An old backpack leaning against a rock, waist-high to a grown person.", before: "a big, fat old leather backpack, green with mould and half rotten at its seams, leaning against a low grey rock. A rusty, dented iron helmet sits on top of it, a rolled grey blanket is strapped under it, and the corner of a small iron-bound box sticks out from under its flap.", after: "the same backpack against the same rock, its seams undone, hanging open, flat, slack and empty like a wilted leaf, the rusty helmet lying on the ground beside it, and no box."}
 - name: Woman raised by wolves
   concept: A lonely wild-haired woman in wolf furs, crouching on a low rock beside a gnawed bone and stretching out a hand to the squad.
   kind: person
@@ -102,6 +110,8 @@ curios:
   holds: [captive]
   rooms: ["Wolf trainer's camp", Den mouth]
   after: He sulks on the bench, both his arms laced up to the elbows in the one padded sleeve, like in a muff.
+  picture: q013-c1-2
+  words: {title: "A broad orc man on a bench.", before: "a broad, grown green-skinned orc man with short tusks, a shaved head and a grey beard, in a long black leather coat full of iron studs, sitting on a plain wooden bench. On his one arm he wears an enormously thick, padded, tooth-marked sleeve of brown leather, as fat as a pillow, and with his other hand he pulls its laces tight, humming contentedly.", after: "the same man with the same face and coat, sitting on the same bench and sulking, both his arms stuck from the two ends into the one thick padded sleeve, like hands in a muff, the laces wound around his wrists and tied in a tight knot."}
 - name: White wolf pelt
   concept: The snow-white pelt of a giant wolf, stretched on a wooden frame higher than a person.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Den mouth, "Wolves' drinking pool", Bone tunnel]
   after: The two wolves lie left and right, each chewing its own half of the hide, and the way between them is free.
+  picture: q013-w1
+  words: {title: "Two big wolves pulling at a cow hide, waist-high to a grown person.", before: "Two big, grown, shaggy grey wolves, one at the far end and one at the near end, both standing braced on all four legs and facing each other. A long brown and white cow hide is stretched tight like a wall between their jaws, hanging down almost to the ground, each wolf biting into its own end, both growling with wrinkled noses. The hide with the two wolves fills the whole way.", after: "The same two grey wolves, one at the far end and one at the near end, each lying down on its belly and chewing peacefully on its own half of the brown and white hide between its front paws. Between the two wolves the ground is empty, a wide open way."}

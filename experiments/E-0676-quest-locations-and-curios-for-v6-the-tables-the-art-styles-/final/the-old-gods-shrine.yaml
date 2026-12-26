@@ -7,6 +7,9 @@ rooms:
   ground: A flat mossy landing
   cover: outdoors
   holds: [fight, curio]
+  picture: q196-r1
+  words: "A long, straight stair of old stone steps, soft and green with moss, climbing up a steep wooded hillside in the middle of the picture until it is lost between the trees. Two weathered stone foxes, each with a faded red cloth around its neck, sit on stone blocks at both sides of its foot. Rows of leaning stone lanterns line the steps, and dark cedars, ferns and tree roots stand close to them on both sides."
+  light: "dim green daylight under the cedars, pale light at the top of the stair"
 - name: Row of broken gates
   concept: A line of old red wooden gates, one behind another up the slope, some leaning, some broken, ivy hanging from their beams.
   ground: Old sunken paving stones
@@ -63,6 +66,9 @@ rooms:
   ground: Dark cracked floorboards
   cover: indoors
   holds: [fight, boss]
+  picture: q196-r12
+  words: "A great, half-ruined wooden hall with thick, dark pillars and holes in its high roof. Three huge statues of sitting gods, carved of wood and as high as houses, fill its back wall side by side: one with a broad smile, one with a long beard, one with a fish in its arms, their paint worn off, their faces cracked. Ferns grow in their laps, small trees between their feet, and rusty bronze lamps and torn silk banners hang from the beams."
+  light: "pale green daylight falling through the holes in the roof, the corners of the hall in brown shade"
 curios:
 - name: Woman paid with leaves
   concept: An unhappy elf woman in travelling clothes on a stone, holding out her open purse for help, nothing but dry leaves falling out of it.
@@ -93,6 +99,8 @@ curios:
   rooms: [Foot of the mossy stair, Hidden fox shrine]
   after: Only a few worthless green coins are left at the bottom of the bowl.
   classic: offering bowl
+  picture: q196-c1-1
+  words: {title: "A wide stone bowl on three stone foxes, waist-high to a grown person.", before: "a wide, shallow bowl of grey stone, resting on the backs of three small sitting stone foxes, waist-high. It is heaped high with coins, dull green old ones and between them many shining gold ones, so that some hang over the rim.", after: "the same stone bowl on the same three stone foxes, nearly empty, so that one sees its wide bare inside over the rim, with only five dull green coins lying in it."}
 - name: Two foxes to turn
   concept: Two stone foxes on round turning stones, looking away from each other, a small box locked behind bars in the block between them.
   kind: thing
@@ -103,6 +111,8 @@ curios:
   rooms: [Toppled lantern terrace, Hidden fox shrine]
   after: The two foxes look each other in the eye, the bars between them stand open, and the box is gone.
   classic: statues that turn
+  picture: q196-c1-2
+  words: {title: "Two stone foxes with a stone block between them, a little higher than a grown person.", before: "a long, low stone base with a square stone block in its middle and a sitting stone fox on a round turning stone at each end. The two foxes sit with their backs to the block and look away from each other. In the front of the block is a small square opening with thick iron bars, and behind the bars one sees a small box with a golden lock.", after: "the same stone base with the same block and the same two foxes, both turned round on their round stones, so that they face each other over the block and look into each other's eyes. The iron bars of the opening are swung open like a little gate, and the opening is empty."}
 - name: Broken gate pillar
   concept: The broken red pillar of a holy gate in its stone foot, split open, its wood inside glowing and glittering like gold.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Foot of the mossy stair, Row of broken gates, Old washing trough]
   after: The stones lie in two heaps, left and right, with a clear path between them.
+  picture: q196-w1
+  words: {title: "The broken pieces of a fallen stone gate, a little higher than a grown person.", before: "A great old stone gate that has fallen down and lies in one long, high tangle from its far end to its near end: four thick pieces of round grey pillars and one heavy, curved stone beam, lying crosswise over each other, propped against one another, with moss and a broken end of straw rope on them. The heap is as high as a person and has no gap.", after: "The same grey stones in two separate heaps, one at the far end with the broken half of the curved beam on it, one at the near end with the pieces of the round pillars. Between the two heaps is a wide, clean, empty gap."}

@@ -93,7 +93,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q330-r9",
+   "words": "A wide, low hollow under the rim of a gigantic turtle's shell. The roof is dark brown horn, made of huge six-sided plates with golden lines, hung with seaweed and white barnacles, and it slopes down towards the back. There the turtle's giant leg stands like a thick tower of grey, wrinkled, scaly skin with claws as big as boats. Beside it one looks out on a strip of quiet sea, and driftwood and big shells lie around the leg.",
+   "light": "cool, dim daylight from under the shell's rim, soft brown shade above"
   },
   {
    "name": "Warm shell cave",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q330-r12",
+   "words": "Golden sailing ships of the islands, with crab claw sails and carved bows, lie at anchor in a deep blue night sky full of large, clear stars, which is painted as a solid part of the picture. They float side by side behind a broad white pavement, tied by silver ropes to tall posts of mother-of-pearl with round lanterns. Small golden star dust swirls around their hulls like water, and a lighthouse shaped like a sea snail stands far behind.",
+   "light": "calm silver starlight, a golden shimmer from ships and lanterns"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Rim of the shell",
     "Under the shell"
    ],
-   "after": "The barnacle stands wide open and empty."
+   "after": "The barnacle stands wide open and empty.",
+   "picture": "q330-c1-1",
+   "words": {
+    "title": "A big grey barnacle with a box in its beak, chest-high to a grown person.",
+    "before": "a giant grey barnacle, a thick, ridged stone cone like a small volcano, as high as a person's chest, standing fast on its wide foot. In the opening at its top a hard, pale, pointed beak of two halves is clamped shut around a small locked iron box, which sticks halfway out.",
+    "after": "the same grey barnacle in the same place, its beak wide open like a tulip, so that one sees into the dark, empty opening, with no box."
+   },
+   "height": 0.9
   },
   {
    "name": "Star catcher",
@@ -301,7 +314,14 @@
     "Barnacle towers"
    ],
    "after": "The driftwood stand is empty.",
-   "classic": "magic compass"
+   "classic": "magic compass",
+   "picture": "q330-c1-2",
+   "words": {
+    "title": "A silver compass as wide as a wagon wheel on a stand, chest-high to a grown person.",
+    "before": "a stand of three twisted, pale driftwood branches, and on it, tilted a little towards us, a round silver compass as wide as a wagon wheel, held by a silver clasp. In place of a needle, a ring of real blue water lies inside its silver rim, on which one tiny wooden ship with white sails is sailing around.",
+    "after": "the same stand of three driftwood branches in the same place, the silver clasp on it open, and nothing on top of it."
+   },
+   "height": 1.0
   },
   {
    "name": "Giant shell",
@@ -453,7 +473,14 @@
     "Shell chime wood",
     "Moon palm grove"
    ],
-   "after": "The two palms stand alone with only a little golden glitter between them."
+   "after": "The two palms stand alone with only a little golden glitter between them.",
+   "picture": "q330-w1",
+   "words": {
+    "title": "A fallen golden star between two palm trunks, twice as high as a grown person.",
+    "before": "A big, thick, five-pointed golden star, twice as high as a person, glowing softly from inside, stands on two of its points, wedged fast between two brown palm trunks, one at its far end and one at its near end. Its side points have dug deep into both trunks, and it fills the whole gap between them. Only the lower trunks of the palms are seen, each ending above the star in a small green crown.",
+    "after": "The same two palm trunks with the same small green crowns, each with a deep notch where the star's point stuck. The star is gone, the way between the trunks is wide open, and only a little golden glitter lies along the ground and joins the feet of the two palms."
+   },
+   "height": 2.4
   }
  ]
 }

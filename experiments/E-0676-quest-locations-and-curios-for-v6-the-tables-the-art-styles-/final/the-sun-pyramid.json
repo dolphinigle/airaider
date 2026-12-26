@@ -81,7 +81,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q035-r8",
+   "words": "A high hall inside a pyramid, held up by two rows of thick round pillars painted in faded red, blue and ochre, their tops shaped like lotus buds. Fine golden sand pours down in thin, steady streams through cracks in the stone roof and has built three high dunes between the pillars, one of them almost burying a stone doorway at the back. The tops of tall painted jars and a stone falcon's head look out of the sand.",
+   "light": "soft, dusty light falling through the cracks in the roof, warm ochre shade between the pillars"
   },
   {
    "name": "Sun boat room",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q035-r12",
+   "words": "The flat top of a great pyramid, with nothing behind it but the sky and far, tiny, sand-coloured dunes. An enormous golden sun disc, wider than a house, stands upright at the back in a stone cradle, with wavy rays around its rim and a calm face in relief. In front of it stands a square stone altar with a shallow bowl, stained dark red with wine, and two slim stone needles rise at its sides.",
+   "light": "soft, even desert daylight, mild golden reflections on the sun disc"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Road of stone lions",
     "Sand hall"
    ],
-   "after": "She lies there thinking hard, one paw at her chin, and the gold is gone."
+   "after": "She lies there thinking hard, one paw at her chin, and the gold is gone.",
+   "picture": "q035-c1-1",
+   "words": {
+    "title": "A sphinx on a heap of gold, a little higher than a grown person.",
+    "before": "a living sphinx: the sand-coloured body, four paws and tufted tail of a big lioness, and the head of a beautiful grown human woman with brown skin, black hair cut straight at her shoulders and a blue and gold striped headcloth, a wide golden collar covering her neck and breast. She lies stretched out like a lion on a huge heap of gold coins and smiles cleverly.",
+    "after": "the same sphinx with the same face, hair, headcloth and collar, lying on the bare ground in the same place, not one coin under or around her, frowning in deep thought, one front paw laid at her chin."
+   },
+   "height": 1.15
   },
   {
    "name": "Crocodile mummy",
@@ -175,7 +188,14 @@
     "Mummy makers' room",
     "Sun boat room"
    ],
-   "after": "Its jaws stand wide open, and the box is gone."
+   "after": "Its jaws stand wide open, and the box is gone.",
+   "picture": "q035-c1-2",
+   "words": {
+    "title": "A crocodile mummy on a stand, waist-high to a grown person.",
+    "before": "a long, dried crocodile, wrapped in old, yellowed, criss-crossed linen bandages with only its brown leathery head free, lying stretched out on a wooden stand with four short legs. Its long jaws are clamped onto a small locked box, held crosswise between its pointed teeth.",
+    "after": "the same crocodile mummy on the same wooden stand, its long jaws standing wide open like a pair of scissors, showing all its teeth, with nothing between them."
+   },
+   "height": 0.65
   },
   {
    "name": "Happy sacrifice",
@@ -454,7 +474,14 @@
     "Pyramid stairs",
     "Sand hall"
    ],
-   "after": "The heavy sack has sunk to the ground, and the slab hangs high up between its posts."
+   "after": "The heavy sack has sunk to the ground, and the slab hangs high up between its posts.",
+   "picture": "q035-w1",
+   "words": {
+    "title": "A stone slab hanging between two posts, with a sand sack as its counterweight, twice as high as a grown person.",
+    "before": "Two tall sandstone posts, one at the far end and one at the near end, with a strong beam across their tops. A heavy slab of stone, as high as a person and a half, stands on the ground between the posts and closes the whole way. A thick rope runs from its top edge up over a wooden wheel under the beam and over a second one at the near post, down to a limp, half-empty sackcloth sack that dangles high above the ground beside that post.",
+    "after": "The same two posts with the same beam and wheels. The same sack beside the near post is now full, fat and heavy and has sunk down to the ground, its rope taut. The same stone slab has been pulled up on the rope and hangs high up close under the beam, and below it the whole way between the posts is free."
+   },
+   "height": 2.3
   }
  ]
 }

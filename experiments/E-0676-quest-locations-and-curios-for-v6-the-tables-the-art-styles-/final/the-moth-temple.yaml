@@ -17,6 +17,9 @@ rooms:
   ground: Dark wooden floorboards
   cover: indoors
   holds: [fight, curio]
+  picture: q129-r3
+  words: "A long, broad hall of dark carved wood. Tall old tapestries hang side by side along its back wall, from the high ceiling almost to the ground, once woven with blue mountains, red flowers and golden moons, now eaten away from below into long hanging threads and holes like lace. Bronze stands with oil lamps stand between them, carved wooden moths spread their wings on the roof beams, and a sliding door with a round window is in the middle."
+  light: "dim, warm light from the oil lamps, the high beams in brown shade"
 - name: Night flower garden
   concept: A walled temple garden of tall white flowers and pale bushes around a round, moon-shaped pond.
   ground: Fine white gravel
@@ -62,6 +65,9 @@ rooms:
   ground: Silver-grey marble
   cover: indoors
   holds: [fight, boss]
+  picture: q129-r12
+  words: "A high temple hall with a colossal golden statue of a calm woman at its back. Four wide moth wings of gold with round blue enamel eyes spread from her shoulders to the walls, and with both raised hands she holds a great white shining ball, the moon, over her head. Slim silver columns stand in two rows at the sides, long pale silk veils hang between them, and hundreds of small white candles burn on the steps at her feet."
+  light: "cool white light from the shining moon ball, small warm candle flames below, the corners in blue shade"
 curios:
 - name: Keeper of the last candle
   concept: A tired elf man in a dark blue guard's cloak, kneeling with both hands around one last tiny candle flame.
@@ -100,6 +106,8 @@ curios:
   holds: [loot box]
   rooms: [Cocoon gallery, Silk spinning room]
   after: Only a heap of loose white silk is left on the stone stand.
+  picture: q129-c1-1
+  words: {title: "A fat silk cocoon on a stone stand, as high as a grown person.", before: "a fat, oval cocoon of thick white silk, standing upright on a low, square, grey stone stand and glued to it with silk threads, together as high as a person. Its front is torn open, and in the hollow a small locked box of shining brass sits held in a net of silk threads.", after: "the same low stone stand in the same place with only a soft, loose heap of white silk threads on it, a few of them hanging down over its edges, and no cocoon and no box."}
 - name: Golden moth feelers
   concept: A tall stone vase holding two feelers of a giant moth, which look like golden feathers as long as a person.
   kind: thing
@@ -119,6 +127,8 @@ curios:
   rooms: [Silk spinning room, Hall of eaten tapestries]
   after: The wooden sledge is empty, with a few white tufts on it.
   classic: wool
+  picture: q129-c1-2
+  words: {title: "Three bales of white wool on a sledge, chest-high to a grown person.", before: "a low sledge of brown wood with two curved runners, and on it three big, soft, square bales of white wool, two side by side and one on top, each tied with cord and fluffy at its edges, with a few small moth holes in them, as high as a person's chest.", after: "the same low wooden sledge in the same place, empty, with its bare boards showing, a piece of cord and a few small white tufts of wool lying on them."}
 - name: Altar of candles
   concept: "A big moth of solid silver with sparkling rubies for eyes, standing among burning candles on a small stone altar."
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Moth temple front, Corridor of silver dust, Hall of eaten tapestries]
   after: All four torches burn, and the round door has rolled aside.
   classic: torches to light in order
+  picture: q129-w1
+  words: {title: "A round stone door in a stone frame, more than one and a half times as high as a grown person.", before: "A thick, heavy frame of pale grey stone, with one square pillar at its far end and one at its near end, and in it a round, flat stone door like a millstone, which closes the opening completely. Four iron torches without fire sit in a row across the door, and below each a different silver moon is carved: a thin sickle, a half moon, a nearly round moon and a full moon.", after: "The same stone frame with the same two pillars. The same round door has rolled aside and leans against the outside of the far pillar, all its four torches burning with yellow flames above the same four silver moons, and the opening in the frame is free."}

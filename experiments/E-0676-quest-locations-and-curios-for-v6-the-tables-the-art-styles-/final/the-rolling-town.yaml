@@ -12,6 +12,9 @@ rooms:
   ground: Grass and wheel tracks
   cover: outdoors
   holds: [fight, curio]
+  picture: q317-r2
+  words: "A gigantic wagon plated with dark iron, as big as a fortress, stands across the whole back on spiked wheels as high as houses. In its middle an open gate glows with firelight, and a wide iron ramp with cross bars is let down from it on two thick chains and rests on the grass at the back. Crooked wooden houses, balconies and a row of smoking chimneys are built on top, and washing hangs between them."
+  light: "soft, slightly smoky daylight, a warm orange glow inside the open gate"
 - name: Rattling iron street
   concept: A crooked street of iron-plated huts on a long wagon, with washing lines, lanterns and leaning stovepipes.
   ground: Riveted iron plates
@@ -63,6 +66,9 @@ rooms:
   ground: Polished iron plates
   cover: indoors
   holds: [fight, boss]
+  picture: q317-r12
+  words: "A round iron hall built inside one gigantic wheel. Its rim curves around the whole back like a huge black ring with rivets as big as shields, and its thick spokes rise from the floor to the hub high above like pillars. In front of the middle spoke stands a throne made of dozens of round painted shields, red, black and yellow. Iron fire baskets hang on chains from the spokes, and war banners between them."
+  light: "red and orange light from the hanging fire baskets, mirrored in the iron"
 curios:
 - name: Rolling barrel of gold
   concept: A barrel lying on its side, rolling to and fro as the town sways, gold coins falling out of a crack.
@@ -83,6 +89,8 @@ curios:
   rooms: [Bathtub turnip garden, Between the giant wheels]
   after: The three pigs lie side by side and munch turnips, and the box is gone.
   classic: pigs
+  picture: q317-c1-1
+  words: {title: "Three pigs asleep in a heap, thigh-high to a grown person.", before: "three fat, grown pigs, one pink, one black and one spotted, fast asleep in one cosy heap, the spotted one lying across the backs of the two others, their eyes shut. At the front, from under their bellies, looks out the corner of a small iron box with a lock.", after: "the same three pigs, pink, black and spotted, lying awake side by side on their bellies, close against each other, each munching a purple and white turnip. Nothing is under them any more and the box is gone."}
 - name: Man in his own bed
   concept: An elf man in a nightshirt, sitting up confused in his own bed, which the rolling town has scooped up in the night.
   kind: person
@@ -121,6 +129,8 @@ curios:
   rooms: [Swaying market square, Lowered iron ramp]
   after: The wooden sledge is empty, with one small scrap of leather on it.
   classic: hides
+  picture: q317-c1-2
+  words: {title: "A sledge with a pile of hides, as high as a grown person.", before: "a flat wooden sledge on two runners with a pile of tanned hides on it as high as a person, one folded hide upon another, brick red, black, brown and yellow with black spots, their wavy edges hanging over each other, held by two crossed ropes.", after: "the same wooden sledge in the same place, flat and empty, with only one small scrap of red leather lying on its boards."}
 - name: Hen in a golden cage
   concept: A fat speckled hen sitting proudly in a golden birdcage with rubies on its bars.
   kind: animal
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Lowered iron ramp, Bridge between wagons, Rattling iron street]
   after: The shutter is rolled up to the top, and a wooden handle sticks in the gear.
+  picture: q317-w1
+  words: {title: "A closed iron shutter gate between two posts, nearly twice as high as a grown person.", before: "An iron shutter of many narrow, level plates, let down to the ground between two thick iron posts, one at its far end and one at its near end, with a long round roller box across their tops. A big toothed wheel sits at chest height on the near post, joined to the roller above by a chain, with an empty square hole in its middle where the crank is missing.", after: "The same two iron posts with the same roller box across their tops. The shutter is wound up into it, only its lowest plate still showing under the box, and the whole way below is free. A wooden axe handle sticks in the square hole of the toothed wheel on the near post, as a crank."}

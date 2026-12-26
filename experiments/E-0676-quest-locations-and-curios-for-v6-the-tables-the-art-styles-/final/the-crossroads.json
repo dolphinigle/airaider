@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q255-r3",
+   "words": "The bed of a dried-up river, seen from its bottom. A big old bridge of brown stone with five round arches stands across the whole back, high above the cracked mud. Under and before its arches lie stranded rowing boats with grey, split planks, some on their sides, with oars and torn nets beside them. Dry reeds stand in clumps at the foot of the pillars, dead trees lean over the banks, and through the arches one sees an empty red plain.",
+   "light": "dry, even, hazy daylight, cool brown shade under the arches"
   },
   {
    "name": "Lonely inn",
@@ -123,7 +126,10 @@
     "fight",
     "boss"
    ],
-   "classic": "crossroads with a signpost"
+   "classic": "crossroads with a signpost",
+   "picture": "q255-r12",
+   "words": "A bare red plain where four dusty tracks meet around a wooden signpost as high as a tower. Its crooked black pole stands on a low heap of stones at the back in the middle, with four long weathered boards near its top, each shaped like a pointing arrow and quite blank. A half ring of tall black candles, thick as posts and dripping with wax, burns around the heap. A dead tree, a broken gallows-like fence and low red hills stand far behind.",
+   "light": "dry, even, dull daylight, small warm flames on the black candles"
   }
  ],
  "curios": [
@@ -253,7 +259,14 @@
     "Dusty inn yard",
     "Bridge over a dry river"
    ],
-   "after": "The cart stands straight on four wheels, and the box under it is gone."
+   "after": "The cart stands straight on four wheels, and the box under it is gone.",
+   "picture": "q255-c1-1",
+   "words": {
+    "title": "An old wooden cart with three wheels and a box under its fourth corner, chest-high to a grown person.",
+    "before": "an old open wooden farm cart with only three wheels. Its fourth corner, at the front, has no wheel, only the bare end of the axle, and rests heavily on a small locked iron box, which stands on its end and holds the cart up. A new, pale wooden wheel lies in the bed of the cart and shows over its side.",
+    "after": "the same old cart in the same place, standing straight and level on four wheels, the new pale one at its front corner, the bed of the cart empty, and no box under it."
+   },
+   "height": 0.95
   },
   {
    "name": "Hoofprint full of crystals",
@@ -278,7 +291,14 @@
     "Bridge over a dry river",
     "Boarded-up chapel"
    ],
-   "after": "The boulder has only a deep dark empty hoofprint in it."
+   "after": "The boulder has only a deep dark empty hoofprint in it.",
+   "picture": "q255-c1-2",
+   "words": {
+    "title": "A grey boulder with a deep hoofprint full of red crystals, chest-high to a grown person.",
+    "before": "a rough grey boulder, as high as a person's chest, with a smooth, slanting front. Deep in its front is the print of one huge cloven hoof, two pointed halves side by side, its edges scorched black, and the whole print is filled to the rim with glittering, fire-red, pointed crystals.",
+    "after": "the same grey boulder in the same place with the same huge cloven hoofprint with its black edges, now deep, dark and empty, without a single crystal."
+   },
+   "height": 0.95
   },
   {
    "name": "Corn store on stilts",
@@ -455,7 +475,14 @@
     "Bridge over a dry river",
     "Graveyard of hats"
    ],
-   "after": "A wide gap is open, with three heaps of straw and three black hats between the last two scarecrows."
+   "after": "A wide gap is open, with three heaps of straw and three black hats between the last two scarecrows.",
+   "picture": "q255-w1",
+   "words": {
+    "title": "A row of five straw scarecrows standing arm in arm, a little higher than a grown person.",
+    "before": "A row of five scarecrows, each on its own wooden pole stuck in the ground, from the far end to the near end, a little higher than a person. They are made of yellow straw in ragged black coats, with sack faces, stitched grins, glowing red eyes and wide black hats, and they stand shoulder to shoulder with their straw arms hooked tightly into each other, so that no gap is open.",
+    "after": "Only the scarecrow at the far end and the one at the near end still stand, each on its own pole, their eyes dull and dark. Between them a wide gap is open, with three low, ankle-high heaps of loose straw on the ground, and a flat black hat on each heap."
+   },
+   "height": 1.2
   }
  ]
 }

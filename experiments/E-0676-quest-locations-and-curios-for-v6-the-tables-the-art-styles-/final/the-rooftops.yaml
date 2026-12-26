@@ -33,6 +33,9 @@ rooms:
   ground: The flat edge of a roof
   cover: outdoors
   holds: [fight, curio]
+  picture: q087-r6
+  words: "Two rows of tall, crooked old houses with steep red and grey roofs face each other high above a town, and between them, behind a broad flat roof, a deep dark gap runs away into the distance. Narrow plank bridges with rope rails cross it at all heights, one above the other, washing lines and thick ropes are stretched between dormer windows, and baskets hang on pulleys. Brick chimneys, weathercocks and small roof gardens in wooden boxes crowd the roofs, and far down in the gap glow a few tiny lanterns."
+  light: "soft, even, cool daylight on the roofs, blue-grey shade down in the gap"
 - name: Green copper dome
   concept: A great dome of green copper with a ring of stone owls around its foot, rising out of the roofs.
   ground: Green copper plates
@@ -64,6 +67,9 @@ rooms:
   ground: Wide weathered flagstones
   cover: outdoors
   holds: [fight, boss]
+  picture: q087-r12
+  words: "The flat top of the highest building of a city. At its two back corners and along its back edge crouch enormous stone monsters, each as big as a house, with ragged wings, long necks and gaping beaks, leaning out over the city with their backs half turned. Between them runs a low stone wall with small pointed towers and a huge green copper weathercock. Far below, behind the wall, the whole city spreads out: hundreds of small roofs, domes and chimneys down to a silver river."
+  light: "soft, clear, even daylight, cool grey shade under the stone wings"
 curios:
 - name: Stocking on a weather vane
   concept: An iron weather vane twice as high as a person, with a miser's long stocking full of coins tied to its top.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Attic window roof, Gap over the street]
   after: The end of the pipe is empty, with one last drop falling out of it.
+  picture: q087-c1-1
+  words: {title: "A bent copper rain pipe on a brick post, one and a half times as high as a grown person.", before: "a square red brick post with a thick green-stained copper rain pipe fixed to it by iron clamps. The pipe comes down along the post from a small funnel at its top and bends forward at the height of a person's chest into a wide open end, in which a small iron-bound box is stuck fast, half of it sticking out.", after: "the same copper rain pipe with the same funnel on the same brick post, its open end round, dark and empty, one last big drop of water hanging from its lower lip."}
 - name: Retired assassin
   concept: A silver-haired woman in worn black leathers, bored to tears in a deck chair, six daggers in her tomato pot, waving eagerly to the squad.
   kind: person
@@ -121,6 +129,8 @@ curios:
   holds: [goods]
   rooms: [Gap over the street, Glass market roof]
   after: Only a few bent copper nails are left on the pallet.
+  picture: q087-c1-2
+  words: {title: "A wooden pallet stacked with new copper, as high as a grown person's chest.", before: "a flat wooden pallet of rough planks, stacked high with shining new red-gold copper: a neat pile of flat square sheets at the bottom, and on top of them five thick rolls of copper sheet tied with cord.", after: "the same wooden pallet in the same place, flat and empty, with only a few bent little copper nails lying on its planks."}
 - name: Gargoyle with a tiara
   concept: A fat little stone gargoyle sitting on a chimney pot, very proud of the diamond tiara on its horns.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Washing line roof, Roof garden, Gap over the street]
   after: She holds the gate wide open with a smile, her broom leaning on the post.
+  picture: q087-w1
+  words: {title: "A narrow roof gate with a broad woman before it, one and a half times as high as a grown person.", before: "Two red brick posts with little tiled caps, one at the far end and one at the near end, and a narrow green wooden gate shut between them. Before the gate stands a broad, strong, grown orc woman with green skin, small tusks and pink hair curlers in her black hair, in a flowered apron over a brown dress. She faces the heroes with an angry frown and holds a long broom crosswise in both hands, its ends reaching from post to post.", after: "The same two brick posts, the green gate swung wide open and folded back against the far post, the way between them free. The same woman with the same curlers and flowered apron stands beside it at the far post with a warm smile, one hand holding the gate open, the other inviting the heroes in. Her broom leans upright against the near post."}

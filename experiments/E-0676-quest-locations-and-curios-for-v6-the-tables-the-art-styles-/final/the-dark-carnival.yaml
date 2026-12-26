@@ -19,6 +19,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: fairground
+  picture: q251-r3
+  words: "A dark carnival in a forest clearing. A row of crooked wooden game stalls with black and purple striped awnings stands across the back, hung with stuffed toys, masks and tin targets. Behind them rises a great wheel of black iron with red swinging seats and small coloured lamps along its rim. Pointed striped tents lean at both sides, chains of paper lanterns are strung from pole to pole, and bare black trees stand all around."
+  light: "dull, even, grey daylight, with the small warm glow of red and yellow lamps"
 - name: Lane of prize stalls
   concept: A narrow lane of stalls hung to the top with stuffed devils, tin trumpets and red paper lamps.
   ground: Wide wooden planks
@@ -65,6 +68,9 @@ rooms:
   ground: Bare black earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q251-r12
+  words: "A carnival organ as big as a house, filling the back of a dark clearing. Rows of golden pipes rise in the middle like a crown, higher at the centre, above a front of red and black carved wood with golden scrolls. Along a ledge in it stands a row of painted wooden devil musicians with drums, bells and trumpets. In the very middle gapes a big round carved mouth with golden teeth, glowing red inside, and black trees close in behind."
+  light: "soft, dull, even daylight, a deep red glow from the mouth of the organ on the golden pipes"
 curios:
 - name: Scary clown
   concept: "A clown with a white face and far too many pointed teeth, pulling one clown with an axe after another out of a small box."
@@ -113,6 +119,8 @@ curios:
   holds: [loot box]
   rooms: [Black circus wagons, "Rope walkers' clearing", Fairground]
   after: The wooden horse stands stiff and still on its golden pole, and its saddle is empty.
+  picture: q251-c1-1
+  words: {title: "A black wooden carousel horse on a golden pole, nearly twice as high as a grown person with its pole.", before: "a black carved wooden carousel horse with a red and gold saddle, stuck on a twisted golden pole that goes down through its body into a heavy round golden foot. It is alive: it rears on its hind legs, tosses its wooden mane, rolls its red glowing eyes and blows steam from its nostrils. A small locked box is tied to its saddle with two leather straps.", after: "the same black wooden horse on the same golden pole and foot, stiff and still in the usual galloping pose, its painted eyes dull, no steam, the saddle empty and two loose leather straps hanging down from it."}
 - name: Glowing amber block
   concept: A big block of deep red amber on a low stand, clear as wine and glowing from the inside like a lamp.
   kind: thing
@@ -131,6 +139,8 @@ curios:
   holds: [goods]
   rooms: [Fairground, Lane of prize stalls, Red lamp archway]
   after: Only the toffee apples with the little skulls are left on the cart.
+  picture: q251-c1-2
+  words: {title: "A little red cart full of toffee apples, chest-high to a grown person.", before: "a little red wooden cart with two yellow wheels and a wooden prop at its front, so that it stands level, as high as a person's chest. Its flat top is heaped with dozens of shining red toffee apples, each on its own wooden stick. On just three of them, at the front, a small white skull is painted.", after: "the same red cart in the same place, its flat top bare but for three shining red toffee apples on sticks, each with a small white skull painted on it."}
 - name: Pig with a golden crown
   concept: A pink circus pig in a white frilled collar, sitting on a painted stand with a crown of real gold on its head.
   kind: animal
@@ -186,3 +196,5 @@ curios:
   rooms: [Red lamp archway, Tunnel of horrors, Slow carousel]
   after: He proudly holds the barbell high above his head, and the way under it is free.
   classic: circus strongman
+  picture: q251-w1
+  words: {title: "A circus strongman with a long barbell between two posts, nearly one and a half times as high as a grown person.", before: "Two thick wooden posts, striped red and white, one at the far end and one at the near end. Between them stands a huge, bald, muscular grown man with a big black curled moustache, in a spotted leopard skin over one shoulder and long dark tights, upright, facing the heroes. He holds a very long iron barbell level in front of his chest, and its two big round iron weights press against the two posts and bar the whole way.", after: "The same two striped posts. The same man with the same moustache and leopard skin stands in the same place, beaming with pride, both arms stretched up, and holds the long barbell high above his head, higher than the posts, so that the way under it on both sides of him is free."}

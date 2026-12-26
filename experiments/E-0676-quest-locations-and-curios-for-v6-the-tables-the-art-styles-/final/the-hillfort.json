@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q208-r4",
+   "words": "A narrow, curving lane between two high walls of thick upright logs with sharpened points. Wooden walkways with railings run along the tops of both walls, held up by crossed beams, and small rope bridges join them high above the lane. Round painted shields, bull skulls and bundles of throwing spears hang on the logs, a heavy log gate with iron spikes stands half open where the lane bends out of sight, and smoke-black fire baskets stand on poles beside it.",
+   "light": "grey, even daylight, deep soft shade at the foot of the log walls"
   },
   {
    "name": "War boar pens",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q208-r12",
+   "words": "The round top of a green hill with one giant, very old oak in its middle, its crooked grey branches spread over the whole width of the picture. Hundreds of shields and helmets of beaten enemies hang on its trunk and branches: round ones, long ones, blue, red and white ones, dented and rusty, with a few torn banners and swords between them. A ring of rough standing stones and a high log fence with skulls of bulls on it close the hilltop behind.",
+   "light": "cloudy, even daylight, dull gleams on the old metal, soft shade under the branches"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Below the green hill"
    ],
    "after": "The horn rests on its stand, and its wide mouth is empty.",
-   "classic": "war horn"
+   "classic": "war horn",
+   "picture": "q208-c1-1",
+   "words": {
+    "title": "A big war horn on a forked stand, chest-high to a grown person.",
+    "before": "a long, curved war horn made of a giant ox horn, cream and dark brown, with bronze rings, resting on a strong forked wooden stand, its thin mouthpiece at the back, its wide, round mouth at the front. A small dark box with shining brass corners and a lock is stuck in the wide mouth and stops it up.",
+    "after": "the same war horn on the same forked stand, its wide, round mouth empty and dark, so that one looks deep into the horn, and no box anywhere."
+   },
+   "height": 0.9
   },
   {
    "name": "Banned log thrower",
@@ -200,7 +213,14 @@
     "Bear totem gate",
     "Lane between the walls"
    ],
-   "after": "She stands there laughing with the long log on her shoulder and one fist raised."
+   "after": "She stands there laughing with the long log on her shoulder and one fist raised.",
+   "picture": "q208-c1-2",
+   "words": {
+    "title": "An orc woman sitting on a long log.",
+    "before": "a tall, very strong grown orc woman with green skin, short lower tusks and a red-brown ponytail, in a sleeveless leather top, a checked wool skirt and boots, sitting on a long, smooth, round throwing log that lies on the ground. A broken piece of a thatched roof with a bit of its beam is stuck on one end of the log. She looks up with big, pleading eyes, her hands folded.",
+    "after": "the same woman with the same face, ponytail and clothes, standing upright and laughing, the same long log, now clean, balanced on her shoulder and held with one arm, her other fist raised high."
+   },
+   "height": null
   },
   {
    "name": "Spy with a yoke",
@@ -455,7 +475,14 @@
     "Totem pole forest",
     "Ditch of stakes"
    ],
-   "after": "The wooden arms hang down, and the gate stands wide open."
+   "after": "The wooden arms hang down, and the gate stands wide open.",
+   "picture": "q208-w1",
+   "words": {
+    "title": "A closed log gate between two totem poles with folded wooden arms, nearly twice as high as a grown person.",
+    "before": "Two thick totem poles, one at the far end and one at the near end, each carved with a stern bear face above and a wolf face below, painted red, white and black. Between them stands a closed gate of upright brown logs, which fills the whole way. Each pole has two very long wooden arms with big carved hands, and all four arms are folded across the front of the gate and hold it shut.",
+    "after": "The same two totem poles with the same carved faces, their long wooden arms hanging straight down at their sides. The two wings of the log gate between them stand wide open, turned back against the poles, and the way through is empty and free."
+   },
+   "height": 1.75
   }
  ]
 }

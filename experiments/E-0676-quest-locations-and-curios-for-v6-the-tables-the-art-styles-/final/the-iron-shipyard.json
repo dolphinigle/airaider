@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q264-r12",
+   "words": "A giant ship on a slipway in a shipyard by the sea, seen from its front and side, filling the back of the picture. Its hull is of dark red planks with black iron plates, almost finished, a few ribs still bare near the stern, and at its bow rises a golden dragon head as high as a tower with open jaws and curved horns. Wooden scaffolding, tall cranes with chains, piles of timber and smoking forge huts stand around it, and grey sea lies beyond its stern.",
+   "light": "cool, even daylight with a little smoke in the air, warm gleams on the golden dragon head"
   }
  ],
  "curios": [
@@ -228,7 +231,14 @@
     "Red warship harbour",
     "Timber pond"
    ],
-   "after": "The front of the crate is off, bent nails lie everywhere, and it is empty."
+   "after": "The front of the crate is off, bent nails lie everywhere, and it is empty.",
+   "picture": "q264-w2",
+   "words": {
+    "title": "A wooden crate bristling with nails, waist-high to a grown person.",
+    "before": "a square wooden crate, as high as a person's waist, into which somebody has hammered hundreds of long iron nails, so that their heads and shafts stick out of every board like the spines of a hedgehog. Between two boards in its front is a gap as wide as a hand, and in it one sees a small iron box with a lock.",
+    "after": "the same crate in the same place with its whole front gone, so that one looks into its dark, empty inside. The front boards lie broken before it with many bent nails scattered over them, and the box is gone."
+   },
+   "height": 0.75
   },
   {
    "name": "Kettle of dragon lacquer",
@@ -466,7 +476,14 @@
     "Plank bending shed",
     "Red warship harbour"
    ],
-   "after": "The two bows stand wide apart like open doors, the dragon heads looking away from each other."
+   "after": "The two bows stand wide apart like open doors, the dragon heads looking away from each other.",
+   "picture": "q264-w1",
+   "words": {
+    "title": "A gate made of two red ship's bows with dragon heads, more than twice as high as a grown person.",
+    "before": "A closed gate made of two red wooden ship's bows, each with curved planks and golden trim, fixed to a thick black wooden post, one at the far end and one at the near end. The two bows meet in the middle without a gap. On top of each rises a carved golden dragon head on a curved neck, and the two heads touch nose to nose, pinned together by one thick iron pin through their snouts.",
+    "after": "The same two posts with the same two red bows, swung wide apart like open doors, each against its own post, the golden dragon heads looking away from each other, and a free way between them. The thick iron pin lies on the ground beside the near post."
+   },
+   "height": 2.2
   }
  ]
 }

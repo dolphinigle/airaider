@@ -42,7 +42,10 @@
     "fight",
     "curio"
    ],
-   "classic": "face carved in a cliff"
+   "classic": "face carved in a cliff",
+   "picture": "q082-r4",
+   "words": "A grey cliff that somebody long ago carved into one enormous laughing face, wide as ten houses. The mouth is thrown open in a roar of laughter, a dark cave with a row of square stone teeth, the cheeks are pushed up, the eyes squeezed to merry slits. Thick green ferns grow as its eyebrows, two crooked little pine trees stick out of its nostrils, moss covers its chin like a beard, and a thin waterfall runs down beside one ear between piles of fallen rock.",
+   "light": "soft, clear, even mountain daylight, cool shade inside the great mouth"
   },
   {
    "name": "Unfinished monster",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q082-r12",
+   "words": "A huge temple cave, cut deep into a mountain. At its end sits a winged monster of dark stone, as high as a cathedral, upright like a guarding dog: a lion's body, a horned, snarling face, its folded wings reaching up into the vault, its two front paws each as big as a cottage. Between the paws a flight of steps leads to an altar slab with fire bowls. Two rows of thick square pillars with smaller carved wings on top run along both sides.",
+   "light": "orange firelight from the bowls on the altar, climbing the monster's chest, its face half in shadow"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Laughing cliff face",
     "Crack of claws"
    ],
-   "after": "The monster's mouth is shut tight, its tongue is back inside, and the box is gone."
+   "after": "The monster's mouth is shut tight, its tongue is back inside, and the box is gone.",
+   "picture": "q082-c1-1",
+   "words": {
+    "title": "A squatting stone monster with its tongue out, as high as a grown person.",
+    "before": "a fat, squatting monster of grey stone with round ears, short horns, small wings and bulging eyes, sitting on its heels on a flat stone base. Its long, thick stone tongue sticks far out of its wide mouth and is curled tightly around a small locked box, which it holds up in front of its chest.",
+    "after": "the same squatting stone monster on the same base, its wide mouth shut tight in a thin, disgusted line, its eyes squeezed, no tongue to be seen and no box."
+   },
+   "height": 1.0
   },
   {
    "name": "Patient monk",
@@ -300,7 +313,14 @@
     "Gorge mouth",
     "Doors in the bellies"
    ],
-   "after": "The stone bull has nothing in its nose but two empty holes."
+   "after": "The stone bull has nothing in its nose but two empty holes.",
+   "picture": "q082-c1-2",
+   "words": {
+    "title": "A giant stone bull's head on a block, a little higher than a grown person.",
+    "before": "a giant bull's head of dark grey stone with two wide horns and a curly forehead, set on a heavy square stone block. Through both its nostrils hangs a thick golden ring as big as a plate, set with red and blue jewels.",
+    "after": "the same stone bull's head on the same block, no ring in its nose, only two empty round holes in its nostrils, a little gold dust on the edges."
+   },
+   "height": 1.25
   },
   {
    "name": "Stone monster's lap",
@@ -453,7 +473,14 @@
     "Laughing cliff face"
    ],
    "after": "The stone door stands wide open in its frame, with the owl handle pulled down.",
-   "classic": "door with a riddle"
+   "classic": "door with a riddle",
+   "picture": "q082-w1",
+   "words": {
+    "title": "A stone door in its frame with four animal handles, almost twice as high as a grown person.",
+    "before": "Two square brown stone posts, one at the far end and one at the near end, with a broad stone beam across their tops, on which a band of small wavy grooves is carved. The stone door between them is shut. Four big stone handles stick out of its middle in a row, each carved as an animal's head: a fish, a lion, an owl and a snake. The owl is worn smooth and shiny, the others are dusty and rough.",
+    "after": "The same two posts with the same beam. The stone door has swung wide open on its hinges and stands folded back against the far post, its four animal handles still on it, the owl pulled down lower than the others. The whole way between the posts is free."
+   },
+   "height": 1.9
   }
  ]
 }

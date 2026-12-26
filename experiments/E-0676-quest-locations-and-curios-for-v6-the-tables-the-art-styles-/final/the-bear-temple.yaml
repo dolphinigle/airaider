@@ -66,6 +66,9 @@ rooms:
   ground: A round stone terrace
   cover: outdoors
   holds: [fight, boss]
+  picture: q019-r12
+  words: "A sitting bear of grey stone, as tall as a tower, fills the middle of the picture, its broad paws on its knees, its worn face looking down calmly. Thick green moss covers its head and belly, ferns grow in the folds of its arms, and tall dark firs crowd around it up to its shoulders. At its feet stand rows of small clay honey pots and two low stone bowls, and a ring of mossy stones edges the terrace."
+  light: "soft green forest daylight, deep cool shade between the firs"
 curios:
 - name: Stone paw with gold
   concept: A giant stone paw broken off a statue, gold coins lying in its palm behind a tangle of long thorns.
@@ -85,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Paw-print road, Bear gate]
   after: The ribbons and bells still hang in the tree, and the box is gone.
+  picture: q019-w2
+  words: {title: "A small dead tree hung with gifts, half again as high as a grown person.", before: "a small, bare, grey dead tree with crooked branches, standing in a ring of small stones, hung all over with red, white and yellow ribbons, little brass bells, wooden bear figures and tiny honey pots. Among them, on a string from one of the lower branches, hangs a small locked iron box.", after: "the same dead tree in the same ring of stones, with the same ribbons, bells, wooden bears and honey pots, and on the lower branch only a short, cut end of string where the box hung."}
 - name: Man covered in honey
   concept: An elf man tied up in a big stone bowl, honey running down his hair and shirt, left as a snack for the bears.
   kind: person
@@ -189,3 +194,5 @@ curios:
   rooms: [Bear gate, Overgrown temple, Roofless pillar hall]
   after: It snores on against one of the pillars, with a wide gap beside it.
   classic: huge sleeping beast in the way
+  picture: q019-w1
+  words: {title: "A giant sleeping bear between two broken pillars, one and a half times as high as a grown person.", before: "Two broken-off grey stone pillars with moss on them, one at the far end and one at the near end. A gigantic, shaggy, grown brown bear, as big as a haystack, lies curled up fast asleep between them, its round furry back as high as the pillars and pressed against both, its big head with shut eyes resting on its front paws, turned towards the heroes. It fills the whole gap.", after: "The same two broken pillars. The same brown bear, just as big, has rolled over to the far pillar and lies asleep against it, its back leaning on the stone and hiding its foot, its paws in the air, with a wide, open, empty gap between the bear and the near pillar."}

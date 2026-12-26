@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q130-r2",
+   "words": "A street between two golden walls as high as towers, built of hundreds of six-sided wax cells, one above the other like the houses of a crowded town. Some cells are closed with pale wax lids, some are open rooms with little curtains of petals, round windows and lamps of honey, and thick drops of honey hang from their edges. Small wax bridges cross high up from wall to wall, and the street bends away into a golden haze.",
+   "light": "warm honey-coloured light shining through the wax walls, deep amber shade in the open cells"
   },
   {
    "name": "Honey lake",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q130-r12",
+   "words": "A splendid golden hall whose walls are made of large six-sided windows of amber. In the middle at the back a huge throne of carved white wax, with a back like two spread bee's wings, stands on top of a high heap of flowers, red poppies, blue cornflowers and yellow daisies. Two tall fountains stand at its sides, thick golden honey running slowly from bowl to bowl, and slender wax pillars rise into a vaulted roof.",
+   "light": "rich golden light through the amber windows, slow glints on the running honey"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Unfinished comb wall",
     "Honeycomb street"
    ],
-   "after": "He is stuck in the wax cell up to his chest, his hands tied in front of him and honey in his hair, looking sour."
+   "after": "He is stuck in the wax cell up to his chest, his hands tied in front of him and honey in his hair, looking sour.",
+   "picture": "q130-c1-1",
+   "words": {
+    "title": "A catfolk man at a block of golden wax.",
+    "before": "a waist-high block of golden honeycomb wax with one big, open, six-sided cell in its top, and a grown, slim catfolk man with a man's face, orange cat ears, an orange tail and a black cloth mask over his eyes, in a dark brown vest and trousers, standing at it and leaning into the cell with one arm. On his back he carries a bulging sack that drips with golden honey.",
+    "after": "the same man with the same face, ears, mask and vest, stuck in the same cell of the same wax block, so that only his chest, arms and head stick out of its top, his wrists tied together in front of him with rope, honey running through his hair, a sour look, the dripping sack lying beside the block."
+   },
+   "height": null
   },
   {
    "name": "Bee with gold baskets",
@@ -224,7 +237,14 @@
     "Honeycomb street",
     "Pollen hills"
    ],
-   "after": "The tulip stands wide open, and there is nothing in it."
+   "after": "The tulip stands wide open, and there is nothing in it.",
+   "picture": "q130-c1-2",
+   "words": {
+    "title": "A giant red tulip, a little higher than a grown person.",
+    "before": "a giant red tulip with a thick, short green stem and two broad green leaves which stand firmly on the ground, a little higher than a person. Its big petals are closed tightly to a pointed bud, and the corner of a small black iron box looks out between two of them.",
+    "after": "the same tulip in the same place on the same stem and leaves, its six red petals spread wide open like a bowl, so that one sees the yellow threads in its middle, and nothing in it."
+   },
+   "height": 1.15
   },
   {
    "name": "Glowing honeycomb",
@@ -453,7 +473,14 @@
     "Honeyfall",
     "Old brown comb"
    ],
-   "after": "The wax door has a wide hole in it, big enough to walk through."
+   "after": "The wax door has a wide hole in it, big enough to walk through.",
+   "picture": "q130-w1",
+   "words": {
+    "title": "A six-sided wax door in its frame, more than one and a half times as high as a grown person.",
+    "before": "A tall six-sided frame of dark brown wax beams, standing on a broad beam, one corner post at its far end and one at its near end. A thick, smooth door of yellow wax fills the whole frame, sealed all the way round with fat, lumpy wax seams, without a handle or a gap.",
+    "after": "The same six-sided frame with the same yellow wax door in it. A wide hole, higher than a person, goes through the middle of the door down to the ground, its soft edges rounded and dripping, a ring of yellow wax still standing around it, and one looks straight through."
+   },
+   "height": 1.75
   }
  ]
 }

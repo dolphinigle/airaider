@@ -12,6 +12,9 @@ rooms:
   ground: Firm black sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q064-r2
+  words: "A high, crooked tower of grey driftwood, tied together with ropes, stands on a black beach, a big iron lantern with a yellow flame hanging at its top to lure ships onto the rocks. Around it stick up what is left of those ships: two broken masts with rags of sail, a row of dark curved ribs, a split hull half sunk in the sand, barrels and a rusty anchor. Behind them grey waves break white over sharp black rocks."
+  light: "soft, grey, even daylight from the sea, one small yellow flame on the tower"
 - name: Edge of the whirlpool
   concept: A flat rock at the edge of a giant whirlpool, where the whole black sea turns slowly around a deep hole.
   ground: Flat wet rock
@@ -62,6 +65,9 @@ rooms:
   ground: Flat black rock
   cover: outdoors
   holds: [fight, boss]
+  picture: q064-r12
+  words: "The deepest bottom of a gigantic whirlpool. A high, wall-like curve of dark green water spins around the whole back of the place, streaked with white foam. In front of it the kraken has piled up dozens of broken ships into one huge round nest, hulls, masts, keels and torn sails woven through each other like twigs, open at the front, with treasure chests, anchors and a golden ship's figure caught in it. Black rocks hung with seaweed stand at both sides."
+  light: "soft, greenish daylight from far above, white glints on the spinning water"
 curios:
 - name: Cannon full of gold
   concept: An old green bronze cannon on its wooden carriage, its mouth stuffed full of gold coins.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Coral garden, Bare sea bed]
   after: The hatch of the diving bell stands open, and the bench inside is empty.
+  picture: q064-c1-1
+  words: {title: "A small bronze diving bell, a little higher than a grown person.", before: "a small, rounded bronze diving bell standing on a flat iron ring, green with age, a thick chain loop on its top. A narrow rounded hatch in its front is shut with big rusty screws and a rusty wheel, and through the round window of thick glass in the hatch one sees a small locked box on a wooden bench inside.", after: "the same bronze diving bell in the same place, its hatch swung wide open on its hinges, so that one looks in at the wooden bench, which is empty."}
 - name: Kraken hunter
   concept: A gloomy orc with a wooden leg and a harpoon, sitting on his smashed little boat and holding up his thumb for a lift.
   kind: person
@@ -110,6 +118,8 @@ curios:
   rooms: [Bare sea bed, "Wreckers' beach"]
   after: The kraken lies over the rock pale and flat, and the tub is empty.
   classic: kraken ink
+  picture: q064-c1-2
+  words: {title: "A small dead kraken over a rock with a tub below it, as high as a grown person's chest.", before: "a plump dark violet kraken, no longer than a rowing boat, lying limp over the top of a round black rock, its eyes shut, its eight arms hanging down over the stone. Shimmering ink, violet with swirls of gold, drips from it into a wooden tub that stands against the foot of the rock and is full to the rim.", after: "the same kraken lying over the same rock, now pale grey and flat like an empty sack, and the same wooden tub against the foot of the rock, clean and empty."}
 - name: Crate of accordions
   concept: An open crate full of fine sailors' accordions in straw, with red bellows and shining brass buttons, as good as new.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Leaning pine shore, "Wreckers' beach", Ledge in the water wall]
   after: There is a big hole in the middle of the ship, and the way leads straight through.
+  picture: q064-w1
+  words: {title: "The broken front half of a small wooden ship, almost twice as high as a grown person.", before: "The broken-off front half of a small wooden ship, its pointed bow with a short stump of bowsprit at its near end, its torn, splintered planks at its far end. It stands upright on its keel, heeled over a little, its dark side planks closed from end to end like a wall and overgrown with white shells, barnacles and green weed.", after: "The same ship's front with the same bow at the near end and the same splintered planks at the far end. In the middle of its side there is now a big rough hole down to the ground, higher than a person, cut clean through both sides of the hull, so that one looks straight through. The broken planks lie in a small heap against the bow."}

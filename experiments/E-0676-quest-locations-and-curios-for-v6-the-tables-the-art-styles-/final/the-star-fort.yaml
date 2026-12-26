@@ -48,6 +48,9 @@ rooms:
   ground: Deep green carpet
   cover: indoors
   holds: [fight, curio]
+  picture: q188-r9
+  words: "A dark, comfortable club room with walls of carved brown wood. A big billiard table with green cloth and ivory balls stands under a low brass lamp in the middle, deep armchairs of red-brown leather around it, and above a wide marble fireplace hangs a row of stuffed deer heads, every one of them wearing an officer's hat with golden braid and feathers. Shelves with crystal bottles and crossed sabres fill the corners."
+  light: "low, warm light from the brass lamp and the fireplace, the wood in deep brown shade"
 - name: Hall of model castles
   concept: A long gallery full of model castles on tables, each as big as a wagon, with tiny walls and towers.
   ground: Pale stone tiles
@@ -64,6 +67,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: war room with a map table
+  picture: q188-r12
+  words: "A round, domed room inside a fortress, its middle taken up by one huge round table. The whole land is built on the table in miniature, with green hills, blue rivers and tiny towers, and hundreds of little red and blue tin soldiers stand in ranks on it. A ring of high-backed black chairs stands around it, a great iron ring of candles hangs above, and tall niches with old suits of armour and faded banners line the round wall."
+  light: "candlelight falling from the iron ring onto the table, the armour in the niches in cool shade"
 curios:
 - name: Chest with seven locks
   concept: An iron war chest on lion's feet, with seven different locks in a row and gold coins stuck in the crack of its lid.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: ["Officers' club", Fencing hall]
   after: The flags hang loose on their poles in the iron holder, and the box is gone.
+  picture: q188-c1-1
+  words: {title: "A bundle of flags in an iron holder, one and a third times as high as a grown person.", before: "a thick bundle of captured flags on long wooden poles with golden tips, standing upright in a heavy round iron holder with three feet. Their cloth, red, green, yellow and white with plain stripes, is wound tightly around the poles and tied up with many turns of thick rope, and one corner of a small iron box with a lock peeps out between the folds in the middle.", after: "the same poles standing in the same iron holder, the rope gone, the red, green, yellow and white flags hanging down loose and open from them side by side, and no box between them."}
 - name: Soldier on one leg
   concept: A wolfkin woman in a blue coat, standing on one leg on a stool with a cannonball on her head, punished for laughing on parade.
   kind: person
@@ -129,6 +137,8 @@ curios:
   holds: [valuable item]
   rooms: [Fencing hall, Hall of model castles, "Officers' club"]
   after: The stuffed horse stands there with a bare head.
+  picture: q188-c1-2
+  words: {title: "A stuffed white horse on a wooden stand, one and a third times as high as a grown person.", before: "a proud white horse, stuffed, with glass eyes and visible seams along its belly, standing stiffly on a long flat wooden stand with small brass wheels. On its head it wears a splendid bridle of gold bands set with big blue jewels, with golden reins that lie over its neck.", after: "the same stuffed white horse in the same pose on the same wooden stand with wheels, its head and neck quite bare, without the bridle and the reins, a few torn threads at its ears."}
 - name: Soup cannon
   concept: An army stove on two big wheels with a round soup kettle and a tall chimney, looking like a small, fat cannon.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Straight dry moat, Zigzag gateway, Cannon repair hall]
   after: The chain lies on the ground, and there is a wide gap where the middle cannon stood.
+  picture: q188-w1
+  words: {title: "Three heavy cannons wheel to wheel, nearly as high as a grown person.", before: "Three heavy black iron cannons on wooden carriages with big spoked wheels, standing side by side in one row, one at the far end, one in the middle, one at the near end, wheel against wheel, their mouths towards the heroes. One thick iron chain runs in a line through all six wheels from the first to the last and is hooked fast at both ends.", after: "The same cannon at the far end and the same cannon at the near end stand in their old places. Between them, where the middle cannon stood, is a gap wide enough for a person. The middle cannon is gone, and the thick chain lies in two loose heaps, one beside each of the two cannons."}

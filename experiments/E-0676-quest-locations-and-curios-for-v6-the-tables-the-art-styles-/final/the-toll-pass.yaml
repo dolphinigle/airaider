@@ -7,6 +7,9 @@ rooms:
   ground: Flat gravel
   cover: outdoors
   holds: [fight, curio]
+  picture: q002-r1
+  words: "Two rounded grey boulders as big as houses, streaked with orange lichen, stand far apart behind a broad flat stretch of gravel, and a stony road climbs up between them in one long bend. A few crooked dark green pines grow out of cracks in the rock, a leaning wooden post with a red rag tied to it marks the bend, and a row of white peaks closes the view."
+  light: "soft, even mountain daylight, cool blue-grey shade under the boulders"
 - name: First log gate
   concept: A gap between two cliffs, closed by a gate of sharpened logs with a lantern and a red flag on top.
   ground: Hard-packed stony earth
@@ -63,6 +66,9 @@ rooms:
   ground: Smooth stone and furs
   cover: indoors
   holds: [fight, boss]
+  picture: q002-r12
+  words: "A high hall hewn out of the grey mountain, its rough walls still full of chisel marks. A fireplace as wide as a barn door roars in the middle of the back wall. Long, heavy oak tables with pewter jugs stand along both sides, and behind them rise whole hills of stolen leather trunks, saddles, rolled carpets and brass-bound chests, up to the blackened roof beams."
+  light: "warm orange light from the great fire, a few torches on the walls, the roof in brown shade"
 curios:
 - name: Toll keeper
   concept: An open chest heaped with gold coins, a broad orc woman in a stolen officer's hat sitting on its edge and holding out her hand.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Mule cave, Boulder road]
   after: It stands on all four legs with an offended face, and the box is gone.
+  picture: q002-c1-1
+  words: {title: "A mule sitting on a box, a little higher than a grown person.", before: "a stubborn grown grey mule with long ears, sitting upright like a dog, its rump firmly on a small black iron box with a big padlock, as if the box were a stool. The box sticks out clearly under it, its front legs are planted straight on the ground, its lips are pressed together.", after: "the same grey mule in the same place, standing on all four legs, its ears laid back and its nose turned up with an offended face, and no box anywhere under it or beside it."}
 - name: Robbed knight
   concept: A cold wolfkin man standing in a wooden barrel with rope straps, for the robbers have left him nothing but his helmet.
   kind: person
@@ -92,6 +100,8 @@ curios:
   holds: [recruit]
   rooms: [Boulder road, Waterfall bend]
   after: He stands beside the empty barrel in a warm red coat, the helmet under his arm, and beams.
+  picture: q002-c1-2
+  words: {title: "A wolfkin man in a barrel.", before: "a grown, broad-shouldered wolfkin man with a man's face, short brown beard, grey wolf ears and a grey tail, standing barefoot inside a big wooden barrel that covers him from his chest to his knees and hangs from his bare shoulders by two rope straps. On his head he wears an open steel helmet with two holes for his ears. He hugs himself, shivering, with a miserable look.", after: "the same man with the same face, beard, ears and tail, standing beside the same barrel, which is now empty, in a long, thick, warm red coat with a fur collar, buttoned up and reaching to his ankles, his steel helmet under one arm, beaming with joy."}
 - name: Highwaywoman
   concept: An elf woman in a black half-mask and a long coat, sitting on a heavy wooden ox yoke and counting stolen rings.
   kind: person
@@ -185,3 +195,5 @@ curios:
   rooms: [Cliff path, Gorge bridge, Boulder road]
   after: A clear path leads through the middle, between two low piles of rock.
   classic: rockslide
+  picture: q002-w1
+  words: {title: "A long pile of fallen rocks, one and a half times as high as a grown person.", before: "One long, high, unbroken pile of fallen grey rocks, from big sharp boulders to rubble, without a gap from its far end to its near end. Two broken pine trunks with green needles stick out of its top, and a crushed wooden cart with one spoked wheel in the air is wedged into its middle.", after: "The same rockslide, cleared away in the middle: one low pile of grey rocks at the far end with the two broken pine trunks on it, one low pile at the near end with the crushed cart on it, and between them a wide, clean, open way."}

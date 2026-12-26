@@ -7,6 +7,9 @@ rooms:
   ground: Flattened wet grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q184-r1
+  words: "A broad, shining river behind a wide green meadow. Dozens of deep brown wheel tracks full of rainwater cut through the grass further back and all run together down to the water. A broken supply wagon without a wheel leans on its axle near the bank, a few wooden posts with tattered blue ribbons mark the ford, and low hills with rows of poplars lie on the other side."
+  light: "soft, cloudy daylight, pale silver gleams on the river"
 - name: Row of fishing rods
   concept: A grassy riverbank with a long, straight row of fishing rods stuck in the ground, a bucket beside each one.
   ground: Short river grass
@@ -63,6 +66,9 @@ rooms:
   ground: Trodden river sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q184-r12
+  words: "A round fort of thick upright logs and heaped brown earth on the bank of a wide river, its wall crowned by a ring of bronze cannons that look out between wicker baskets of earth. High poles with long plain blue and white flags stand all around it, a square wooden watchtower rises from its middle, and behind it a long timber bridge on many posts leads over the grey-green water."
+  light: "clear, even daylight, soft shade along the foot of the log wall"
 curios:
 - name: Stone skipper
   concept: A crate heaped with gold coins, and beside it a bored wolfkin man in a blue coat, holding out a flat stone for a bet.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Ferry inn, Muddy reed bay]
   after: A few loose ropes hang from the anchor, and the box is gone.
+  picture: q184-c1-1
+  words: {title: "A big rusty ship's anchor in a wooden rack, a little higher than a grown person.", before: "a big, rusty iron ship's anchor standing upright in a low, heavy wooden rack that holds its two curved arms. Halfway up its thick shaft a small iron box with a lock is tied against it, wrapped round and round by a thick, dripping wet tangle of brown rope, held together by one rusty iron ring.", after: "the same anchor upright in the same rack, its shaft bare, with only three loose wet ropes hanging down from it to the rack, and no box anywhere."}
 - name: Wounded soldier
   concept: A man in a torn blue coat, left behind by his own army, sitting against a broken wheel with a wounded leg.
   kind: person
@@ -92,6 +100,8 @@ curios:
   rooms: [Rutted river meadow, Basket wall, Blown-up bridge]
   after: He sits up straight against the wheel, grinning and saluting, with a clean white bandage around his leg.
   classic: wounded enemy
+  picture: q184-c1-2
+  words: {title: "A wounded soldier against a broken wheel.", before: "a grown human man with short brown hair, stubble and a tired, pained face, in a torn blue army coat, white trousers and boots, sitting on the ground and leaning back against a big broken wagon wheel that lies tilted on its hub. One trouser leg is torn open at the shin with a dark red scratch on it, and he holds the leg with both hands.", after: "the same man with the same face and the same torn blue coat, sitting up straight against the same wheel with a wide grin, one hand at his brow in a salute, a clean white bandage wound firmly around his shin."}
 - name: Stuck scout
   concept: A scowling wolfkin scout in a blue coat covered with reeds, stuck in mud up to her knees and hiding a spyglass behind her back.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Rutted river meadow, Basket wall, Blown-up bridge]
   after: The middle of the ropes is empty, and there is a wide gap between the coats on both sides.
+  picture: q184-w1
+  words: {title: "Heavy wet coats on ropes between two posts, more than one and a half times as high as a grown person.", before: "Two tall wooden posts, one at the far end and one at the near end, with three thick ropes stretched tightly from post to post, one above the other. Dozens of heavy, soaked dark blue uniform coats hang on the ropes with wooden pegs, sleeve to sleeve and close behind each other, from the top rope down to the ground, water dripping from their hems, a thick wet curtain without a gap.", after: "The same two posts with the same three ropes, the ropes hanging slack and low, down to the ground in the middle. The coats hang only close to the far post and close to the near post now; the whole middle is empty, wide enough to walk through, and a neat pile of folded blue coats lies at the foot of the near post."}

@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q242-r1",
+   "words": "A broad stair of white stone that begins at the back of the open landing and climbs in one long sweep up a steep grey rock to a small white gate tower with a golden roof. Thick, rounded white clouds lie against the lower half of the rock on both sides, like snowdrifts, and hide everything below. Low white walls with stone lanterns run up beside the steps, and a few crooked pines grow out of the cracks of the rock.",
+   "light": "clear, even mountain daylight, soft blue shade on the clouds"
   },
   {
    "name": "Monastery cloister",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q242-r12",
+   "words": "The highest courtyard of a monastery, on the tip of a mountain. At its back a plain ring of polished gold, as big as a house, stands upright in a heavy socket of white marble, and through it one sees only open air. Low white marble walls with round posts close the court behind, strings of small white and yellow flags run down from the ring to the posts, bronze bowls smoke with incense, and snowy peaks rise far behind.",
+   "light": "cool, clear, even daylight, a warm gleam on the golden ring"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Hall of hanging beds",
     "Cave of stone abbots"
    ],
-   "after": "A heap of loose cords lies on the stand, and the box is gone."
+   "after": "A heap of loose cords lies on the stand, and the box is gone.",
+   "picture": "q242-c1-1",
+   "words": {
+    "title": "A small box on a wooden stand, wound in knotted cords, waist-high to a grown person.",
+    "before": "a small wooden box on top of a simple square wooden stand with four legs, together as high as a person's waist. The box is wound around from every side with red, white and yellow cords, tied in hundreds of little knots, so thickly that only one iron corner and its small lock look out.",
+    "after": "the same wooden stand in the same place with only a loose, tangled heap of red, white and yellow cords lying on its top, a few of them hanging down over its edge, and no box."
+   },
+   "height": 0.95
   },
   {
    "name": "Wandering monk",
@@ -202,7 +215,14 @@
     "Cabbage terraces"
    ],
    "after": "He stands there laughing in whole new sandals, his bundle on his back and the staff over his shoulder.",
-   "classic": "wandering monk"
+   "classic": "wandering monk",
+   "picture": "q242-c1-2",
+   "words": {
+    "title": "A strong monk sitting on his bundle.",
+    "before": "a strong, broad-shouldered grown man, a monk with a shaved head under a wide straw hat, in a faded orange robe, sitting on a big tied cloth bundle, a long wooden staff leaning against his shoulder. He holds one worn straw sandal up in front of his face and looks sadly with one eye through the big hole in its sole; the other torn sandal is on his foot.",
+    "after": "the same man with the same face, hat and robe, standing upright and laughing, new, whole brown leather sandals on both feet, the big cloth bundle tied on his back and the long staff over his shoulder."
+   },
+   "height": null
   },
   {
    "name": "Gold letter thief",
@@ -455,7 +475,14 @@
     "Thin stone bridge",
     "Cabbage terraces"
    ],
-   "after": "All seven golden wheels are turning, and the white gate stands wide open."
+   "after": "All seven golden wheels are turning, and the white gate stands wide open.",
+   "picture": "q242-w1",
+   "words": {
+    "title": "A white gate with seven golden prayer wheels above it, twice as high as a grown person.",
+    "before": "A tall wooden gate, painted white, between two thick white posts, one at its far end and one at its near end. Its two wings are shut tight. A white wooden frame on top reaches from post to post over the wings, and in it seven golden prayer wheels stand in one row, round upright drums, each on its own thin axle, all of them still.",
+    "after": "The same two posts with the same frame on top. All seven golden drums are spinning, with thin curved lines of movement around them, and both white wings below them are swung wide open against their posts, so that the way between the posts is free."
+   },
+   "height": 2.1
   }
  ]
 }

@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q008-r1",
+   "words": "One steep crag of layered brown rock rises like a tower over a wide dusty road, slightly off the middle. High on its top sits a square old stone keep, its broken corners patched with raw logs and a thin line of smoke over its roof. Thorny bushes and fallen stones line the foot of the crag, a rough log fence runs along it, and bare yellow hills lie far behind.",
+   "light": "soft, even daylight, dusty ochre shade on the crag"
   },
   {
    "name": "Patched gatehouse",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q008-r12",
+   "words": "The wide roof of an old keep, open to the sky. A giant wooden catapult with a throwing arm like a ship's mast stands in the middle of the back, stones as big as barrels heaped beside it. A row of broken, tooth-shaped battlements closes the far side of the roof, patched with logs and hung with outlaws' round shields, an iron fire basket stands at each corner, and blue mountains stretch away behind.",
+   "light": "soft, even daylight high in the mountains, blue haze over the far ridges"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Wheel shed",
     "Fort smithy"
    ],
-   "after": "The vice on the bench is wide open and empty."
+   "after": "The vice on the bench is wide open and empty.",
+   "picture": "q008-c1-1",
+   "words": {
+    "title": "A workbench with a box in a big iron vice, chest-high to a grown person.",
+    "before": "a short, sturdy wooden workbench on four thick legs, with a big, rusty iron vice bolted onto its top. A small locked iron box is squeezed tightly between the two jaws of the vice, its sides a little dented. Broken chisels, a snapped saw blade and a bent file lie on the bench around it.",
+    "after": "the same workbench in the same place with the same broken tools on it, the two iron jaws of the vice screwed wide apart, with nothing at all between them."
+   },
+   "height": 0.8
   },
   {
    "name": "Chained blacksmith",
@@ -275,7 +288,14 @@
     "Wagon yard"
    ],
    "after": "The wagon lies on its side, empty, with a few squashed apples in front of it.",
-   "classic": "overturned wagon"
+   "classic": "overturned wagon",
+   "picture": "q008-c1-2",
+   "words": {
+    "title": "A merchant's wagon lying on its side, as high as a grown person.",
+    "before": "a wooden merchant's wagon with a torn cream canvas cover, tipped over and lying on its side, one big spoked wheel up in the air. White flour sacks, round yellow cheeses and red apples have spilled out of its open side in a big heap onto the ground in front of it.",
+    "after": "the same wagon lying on its side in the same place with the same wheel in the air, its inside open and empty, the heap in front of it gone, with only three or four squashed red apples on the ground there."
+   },
+   "height": 1.0
   },
   {
    "name": "Outlaw with a golden lute",
@@ -452,7 +472,14 @@
     "Patched gatehouse",
     "Old dungeon"
    ],
-   "after": "Both wings of the white gate stand wide open between the two rough logs."
+   "after": "Both wings of the white gate stand wide open between the two rough logs.",
+   "picture": "q008-w1",
+   "words": {
+    "title": "A white town gate between two rough logs, almost twice as high as a grown person.",
+    "before": "A fine double gate of white-painted wood with carved panels and golden edges, a golden lion's head in relief on each wing, and a big brass lock in the middle where the wings meet, shut. It does not belong here: it hangs on two crude, crooked logs with the bark still on, one at its far end and one at its near end, tied and nailed on roughly.",
+    "after": "The same two crooked logs in the same places, each still carrying its own white wing with its golden lion's head, both wings swung wide open and away from us, so that the whole way between the logs is free."
+   },
+   "height": 1.75
   }
  ]
 }

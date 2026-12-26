@@ -101,7 +101,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q245-r10",
+   "words": "An unfinished floor high up in a giant tower. A long half-built wall of big white stone blocks stands at the back, broken off in steps, with a row of tall empty window holes, and thick white clouds drift in through every one of them and curl around the stones. Wooden scaffolding, a treadwheel crane with a hanging block, ladders and neat piles of new white stones stand in front of the wall, and here and there the open sky shows above it.",
+   "light": "soft, pale, even daylight through the drifting clouds"
   },
   {
    "name": "Hall of a hundred languages",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q245-r12",
+   "words": "The flat, unfinished top of a tower above the clouds. In the middle of the back a shining golden ladder, as wide as a gate, stands on a white stone step and rises straight up out of the top of the picture. A low, half-built wall of white blocks runs behind it from side to side, with idle wooden cranes, ropes and stacked stones, and beyond the wall lies a wide sea of thick, rounded white clouds.",
+   "light": "soft, even daylight above the clouds, a warm golden glow around the ladder"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Foot of the tower",
     "Floor in the clouds"
    ],
-   "after": "The stack of bricks has a dark hole in its middle, and the box is gone."
+   "after": "The stack of bricks has a dark hole in its middle, and the box is gone.",
+   "picture": "q245-c1-1",
+   "words": {
+    "title": "A neat stack of white bricks, waist-high to a grown person.",
+    "before": "a neat, square stack of white bricks, as high as a person's waist. In the middle of its front one of the bricks is really a small box, painted white like the others: it has a little black keyhole, a thin line around its lid and two small iron hinges, and brown wood shows where the paint has chipped.",
+    "after": "the same square stack of white bricks in the same place, with one dark, empty, brick-sized hole in the middle of its front, where the painted box was."
+   },
+   "height": 0.8
   },
   {
    "name": "Proud stone carrier",
@@ -300,7 +313,14 @@
     "Architects' hall",
     "Floor in the clouds"
    ],
-   "after": "She sleeps on over the table with a smile, hugging a soft cushion."
+   "after": "She sleeps on over the table with a smile, hugging a soft cushion.",
+   "picture": "q245-c1-2",
+   "words": {
+    "title": "An elf woman asleep at a drawing table.",
+    "before": "a grown elf woman with long pointed ears and silver-blonde hair in a loose knot with a pencil in it, in a blue coat with ink spots on its sleeves, sitting on a stool and asleep with her cheek on a slanted wooden drawing table covered with plans. She hugs a pair of golden compasses, two long golden legs joined at the top, as long as her arm.",
+    "after": "the same woman with the same face, hair and coat, still asleep at the same table with a smile, hugging a soft, plump red cushion in both arms, and no golden compasses anywhere."
+   },
+   "height": null
   },
   {
    "name": "Builders' big fan",
@@ -452,7 +472,14 @@
     "Floor in the clouds"
    ],
    "after": "The platform hangs level on two whole chains high above the ground, and the way between the posts is free.",
-   "classic": "broken lift"
+   "classic": "broken lift",
+   "picture": "q245-w1",
+   "words": {
+    "title": "A broken wooden builders' lift between two tall posts, more than twice as high as a grown person.",
+    "before": "Two tall, thick wooden posts, one at the far end and one at the near end, joined at the top by a heavy beam. A big square platform of planks with iron edges hangs down from the beam by one iron chain, tipped on its edge like a wall, its lower edge on the ground, and closes the whole way from post to post. The second chain is torn, and only its short end dangles from the beam.",
+    "after": "The same two posts with the same beam. The same platform hangs flat and level high up under the beam, on two whole iron chains, one near each post, far above a person's head, and the way below it between the posts is free."
+   },
+   "height": 2.3
   }
  ]
 }

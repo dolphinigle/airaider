@@ -17,6 +17,9 @@ rooms:
   ground: A wet stone quay
   cover: outdoors
   holds: [fight, curio]
+  picture: q138-r3
+  words: "A round basin of deep green water lies behind a stone quay, inside a sea fort. A ring of high, smooth grey walls curves around it, with rows of small barred windows, rusty iron rings and long green stripes of algae. Three plain grey soldiers' boats with folded oars are tied up at the far wall, a stone stair winds up beside a round watchtower, and a dark arched water gate opens in the middle of the back."
+  light: "cool, even daylight, green reflections of the water on the foot of the walls"
 - name: Fort courtyard
   concept: A small round courtyard with an old fig tree, a line of wet uniforms and three floors of little windows around it.
   ground: Worn cobblestones
@@ -62,6 +65,9 @@ rooms:
   ground: Broken flat stone
   cover: half covered
   holds: [fight, boss]
+  picture: q138-r12
+  words: "A ruined hall of a sea fort, its high back wall torn open from top to bottom by something enormous. The jagged gap is as wide as a ship, and through it one sees the grey-green sea with white waves rolling up against fallen blocks far behind the floor. Five long, deep claw marks run through the stones beside the gap, a cannon hangs half out of a broken upper floor, and torn blue flags still hang on both side walls."
+  light: "cool, grey daylight through the great gap, the corners of the hall in blue shade"
 curios:
 - name: Diving bird with a bucket
   concept: A black cormorant on a wooden perch with its wings spread to dry, guarding a bucket of gold coins that it has dived up.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Round inner harbour, Causeway through the surf]
   after: The lump has fallen apart into a heap of loose mussels, and the box is gone.
+  picture: q138-c1-1
+  words: {title: "A lump of mussels, chest-high to a grown person.", before: "a big round lump of blue-black mussels and grey-white barnacles, grown together as hard as rock, as high as a person's chest, with a few strings of green seaweed on it. The corner of a small rusty iron box looks out of the middle of its front, clasped by shells on all sides.", after: "a low, loose heap of the same blue-black mussels in the same place, only knee-high, many of the shells open and showing their silver-blue insides, and no box anywhere."}
 - name: Last guard on watch
   concept: "A soaked orc woman in a soldier's uniform, mussels growing on her boots, leaning tiredly on her halberd and smiling at the squad with hope."
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Fort courtyard, Round inner harbour]
   after: The boat holds only dark earth with a row of empty holes.
+  picture: q138-c1-2
+  words: {title: "An old rowing boat planted with cabbages, waist-high to a grown person.", before: "an old rowing boat with peeling blue paint, standing level on two square wooden blocks and filled to its rim with dark earth. Two neat rows of fat, round green cabbages grow in it, their big leaves hanging over the boat's side.", after: "the same blue rowing boat on the same two blocks, filled with the same dark earth, now bare, with a row of round empty holes in it and one torn green leaf hanging over the rim."}
 - name: Admiral with a telescope
   concept: A green bronze admiral on a stone block, white with gull droppings, holding a telescope of real gold.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Flooded sea gate, Spiral cannon ramp, Fort water cistern]
   after: The portcullis is pulled up high between its posts, with only its points showing at the top.
   classic: portcullis with a winch
+  picture: q138-w1
+  words: {title: "An iron portcullis between two stone posts, twice as high as a grown person.", before: "Two high, square, wet stone posts, one at the far end and one at the near end, with a stone beam across their tops. A heavy, rusty iron portcullis, a grid of thick crossed bars with points at its bottom, is lowered between them down to the ground, green seaweed hanging from its bars. A rusty winch with a crank is fixed to the near post, a chain running from it up to the beam.", after: "The same two stone posts with the same beam and the same winch, its chain wound up tightly. The portcullis is pulled up behind the beam, only its row of iron points showing just under it, and the way between the posts is free, higher than a person."}

@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q201-r4",
+   "words": "A square of market stalls in the middle of a jungle city, in front of a high stepped temple of white stone with a red-painted top. The stalls have roofs of green palm leaves on crooked poles and are heaped with pineapples, papayas, red peppers, painted clay pots, bundles of blue and scarlet parrot feathers and rolls of patterned cloth. Two tall stone pillars with carved jaguar heads stand between them, and giant fig trees with hanging creepers rise on both sides.",
+   "light": "warm, even daylight, soft shade under the palm-leaf roofs"
   },
   {
    "name": "Ball court",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q201-r12",
+   "words": "A wide, high temple terrace with a throne of solid gold in its middle, shaped like a sitting jaguar with green jade eyes, under a flat roof of golden plates on four white pillars with carved golden snakes. Great golden sun discs hang on the white wall behind the throne, tall fans of green and turquoise feathers stand beside it, stone bowls with small fires burn between the pillars, and far behind, the tops of the jungle and other white temples can be seen.",
+   "light": "warm daylight, a golden shimmer under the roof, small fires in the bowls"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Ball court",
     "Jungle market"
    ],
-   "after": "The ring on the post is empty, and the way through its hole is free."
+   "after": "The ring on the post is empty, and the way through its hole is free.",
+   "picture": "q201-c1-1",
+   "words": {
+    "title": "A stone ring on a tall post, nearly twice as high as a grown person.",
+    "before": "a tall, square post of grey stone with carved snakes on it, standing on a flat stone foot, with a thick, round stone ring fixed upright to its top like a wheel, nearly twice as high as a person in all. A small iron box with a lock is stuck tightly in the hole of the ring and fills it.",
+    "after": "the same stone post on the same foot with the same stone ring, the round hole of the ring empty, so that one looks straight through it, and no box anywhere."
+   },
+   "height": 1.7
   },
   {
    "name": "Unhappy golden god",
@@ -277,7 +290,14 @@
     "Jungle market",
     "Golden snake bridge"
    ],
-   "after": "The heap of fruit is gone, and she proudly holds up a shiny iron spoon."
+   "after": "The heap of fruit is gone, and she proudly holds up a shiny iron spoon.",
+   "picture": "q201-c1-2",
+   "words": {
+    "title": "A market woman behind a heap of fruit.",
+    "before": "a plump grown human woman with brown skin, long black braids and big golden ear discs, in a white dress with a red and green woven border, sitting on a low stool behind a high heap of pineapples and yellow and green melons on a striped blanket. With a bored face she pushes away a clay bowl full of gold coins with one hand.",
+    "after": "the same woman with the same face, braids and dress on the same stool behind the same striped blanket, which is now empty, without any fruit. She smiles proudly and holds up a plain, shiny grey iron spoon in one hand like a treasure."
+   },
+   "height": null
   },
   {
    "name": "Idol on a stone",
@@ -454,7 +474,14 @@
     "Golden sun gate",
     "Goldsmiths' hall"
    ],
-   "after": "Both wings of the golden door stand wide open."
+   "after": "Both wings of the golden door stand wide open.",
+   "picture": "q201-w1",
+   "words": {
+    "title": "A closed double door of solid gold between two stone posts, more than one and a half times as high as a grown person.",
+    "before": "Two thick, square posts of white stone, one at the far end and one at the near end, with a heavy white stone beam across their tops. Between them stands a closed double door of solid, shining gold, very thick, covered with a big hammered sun face and rows of golden knobs, with two heavy golden bolts across its middle, filling the whole way.",
+    "after": "The same two white stone posts with the same stone beam. Both wings of the golden door, each with one half of the sun face, are swung wide open away from the heroes, one against each post, the bolts gone, and one looks through the empty doorway between them."
+   },
+   "height": 1.65
   }
  ]
 }

@@ -12,6 +12,9 @@ rooms:
   ground: Smooth white stone
   cover: indoors
   holds: [fight, curio]
+  picture: q243-r2
+  words: "A narrow tunnel of smooth white stone that winds away from the open floor into the depth, its walls rounded and polished as if by water. Clusters of small clear crystals hang from its roof like drops of ice, and broad stripes of red, orange, yellow, green, blue and violet light fall from them across the white walls. A few larger crystals grow in the corners at the back, and the next bend of the tunnel shines in soft colours."
+  light: "white light from the crystals in the roof, broken into soft stripes of rainbow colours, pale grey shade in the hollows"
 - name: Crystal miners' tracks
   concept: A timbered tunnel with wooden rails and a row of carts full of rough crystals standing against its wall.
   ground: Packed grey gravel
@@ -63,6 +66,9 @@ rooms:
   ground: Shining white rock
   cover: indoors
   holds: [fight, boss]
+  picture: q243-r12
+  words: "A gigantic white cavern with a ball of crystal spikes at its back, as big as a castle, hundreds of long clear points sticking out of it on all sides, with a white and golden fire in its heart. It rests in a nest of giant broken crystals. Tall columns of clear crystal stand along the walls like the pillars of a church, and the roof, far above, is set with thousands of small points that catch its light."
+  light: "strong white and golden light from the heart of the crystal ball, blue shade behind the crystal columns"
 curios:
 - name: Stuck gold bucket
   concept: A wooden winch over a low round well, with a bucket full of gold lumps jammed fast in its mouth.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Crystal cave, Rainbow tunnel]
   after: All eight crystals are clear and empty.
+  picture: q243-c1-1
+  words: {title: "A ring of eight upright crystals, a little higher than a grown person.", before: "eight smooth, clear, upright crystals, grown in a close ring out of one low round white rock, four taller ones behind and four shorter ones in front, so that all eight can be seen, the tallest a little higher than a person. In the middle of every crystal one sees the same small locked wooden box with iron corners, eight times the same picture.", after: "the same eight crystals on the same low white rock in the same places, all of them clear and quite empty, only pale blue glints inside, and no box in any of them."}
 - name: Miner with sore ears
   concept: A wolfkin miner sitting on his toolbox with both hands pressed over his big ears, because the crystals never stop ringing.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: ["Crystal cutters' workshop", Rainbow tunnel]
   after: The wooden stand is bare, without a single bead.
+  picture: q243-c1-2
+  words: {title: "A wooden stand like a small tree, hung with strings of beads, a little higher than a grown person.", before: "a slim stand of dark polished wood, made like a small tree, a straight trunk on a round foot with eight short curved arms, a little higher than a person. From every arm hang long strings of sparkling crystal beads, clear, pink, blue and golden, close beside each other down to the knee, like the branches of a willow.", after: "the same dark wooden stand in the same place, its straight trunk and its eight curved arms bare, without one string and without a single bead."}
 - name: Floating blue crystal
   concept: A blue crystal as long as an arm, floating and turning slowly above a round stone pedestal.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Shining cave mouth, Deep blue shaft, Crystal organ cave]
   after: The broken crystals lie to the left and right, with a clear path between them.
+  picture: q243-w1
+  words: {title: "Four giant fallen crystals, crossed over each other, nearly twice as high as a grown person.", before: "Four clear, pale blue crystals with flat sides and pointed ends, each as thick as a tree trunk and longer than a wagon, fallen across each other like giant logs, from the far end to the near end, piled nearly twice as high as a person. They lean on each other and are wedged so tightly that nobody could squeeze through.", after: "The same giant crystals broken through in the middle. One heap of thick, jagged pieces lies at the far end and one at the near end, on the same line, and between the two heaps there is a clear, empty gap, wide enough to walk through."}

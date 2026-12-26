@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q190-r1",
+   "words": "An endless battlefield under a high wall of thick grey smoke, which stands across the whole back of a flat brown plain like a cliff, billow above billow, with a dull orange glow deep inside it. Torn red and blue flags on crooked poles stick out of its foot, together with broken wagon wheels, the dark shape of a toppled siege tower and lances stuck in the mud. The smoke is solid and thick as wool.",
+   "light": "dull, even grey daylight, a faint orange glow deep inside the smoke"
   },
   {
    "name": "Endless trench",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q190-r12",
+   "words": "Two gigantic iron thrones, as high as castles, stand far back on the two sides of a muddy plain and face each other, one of black iron with ravens on it, one of pale iron with lions, both of them empty. Between them, giant chess pieces as high as towers, black and white, stand scattered in the mud, some leaning, one white knight fallen on its side, with tattered banners and small broken catapults at their feet.",
+   "light": "even, grey daylight, cool gleams on the iron and the polished chess pieces"
   }
  ],
  "curios": [
@@ -177,7 +183,14 @@
     "Old poppy battlefield",
     "Inside a giant's helmet"
    ],
-   "after": "The toe of the boot gapes wide open, and there is nothing in it."
+   "after": "The toe of the boot gapes wide open, and there is nothing in it.",
+   "picture": "q190-c1-1",
+   "words": {
+    "title": "A giant's old leather boot, as high as a grown person.",
+    "before": "a giant's old brown leather boot, as high as a person, with a thick sole, iron nails and a cord as thick as a rope for its lace, standing upright on its sole. Its toe is split by a small ragged hole, and in the hole one sees a small iron box with a lock, stuck fast.",
+    "after": "the same boot standing in the same place, its toe torn wide open like a mouth from one side to the other, the leather hanging down in flaps, dark and empty inside, and no box anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Deserter with white flag",
@@ -231,7 +244,14 @@
     "Forest of siege towers"
    ],
    "after": "She sits on the drum, rolled up in her own flag from her neck to her knees and tied with its cord, red with anger.",
-   "classic": "wrapped in own curtain or flag"
+   "classic": "wrapped in own curtain or flag",
+   "picture": "q190-c1-2",
+   "words": {
+    "title": "A woman officer with a flag, sitting on a drum.",
+    "before": "a proud grown human woman with a long blonde braid and a sharp, haughty face, in an officer's blue coat with golden braid, white trousers and high boots, sitting on a big round army drum. She holds the pole of a huge red and white flag upright in one fist, the cloth hanging down behind her, points forward with the other hand and shouts orders.",
+    "after": "the same woman with the same face and braid, sitting on the same drum, wrapped round and round in her own red and white flag from her neck to her knees like a roll of cloth, tied with its golden cord around her arms, only her head and her boots free, her face red with anger, the bare flagpole lying at the foot of the drum."
+   },
+   "height": null
   },
   {
    "name": "Stopped explosion",
@@ -463,7 +483,14 @@
     "Endless trench",
     "Flooded craters"
    ],
-   "after": "A wide path leads right through the middle of the thicket."
+   "after": "A wide path leads right through the middle of the thicket.",
+   "picture": "q190-w1",
+   "words": {
+    "title": "A hedge of pikes and broken shields, more than one and a half times as high as a grown person.",
+    "before": "Hundreds of long wooden pikes with steel points, stuck in the ground at every angle and crossed through each other as thickly as a thorn hedge, one dense line from its far end to its near end, their points bristling towards the heroes. Broken round and square shields, red and blue, are caught between the shafts and hold them together. There is no gap anywhere.",
+    "after": "The same thicket of pikes with a wide, clear gap through its middle, down to the ground: a dense clump with a few shields at the far end and another at the near end, the pikes along the gap cut off or bent aside, with a few broken shafts lying close against the two clumps."
+   },
+   "height": 1.65
   }
  ]
 }

@@ -92,7 +92,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q315-r9",
+   "words": "A high curved wall of stacked yellow hay bales follows the outside of a sharp bend in a race track and fills the whole back. It is full of holes in the shape of running boars, with ears, snout and legs, some with loose hay hanging out, and one with a broken wooden wheel stuck in it. Red and black chequered flags stand along the top of the wall, and behind it rise a rough wooden grandstand and dry brown hills.",
+   "light": "warm, dusty, even daylight, soft shade at the foot of the bales"
   },
   {
    "name": "Racers' tent",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q315-r12",
+   "words": "The inside of a pen built of whole tree trunks, laid one upon another as high as a house, all of them deeply gnawed and scratched. In the middle of the back stands a long golden trough on carved legs, and beside it rises a mountain of prize wreaths with red ribbons, green leaves and gold paper flowers. A boar's saddle as big as a bed hangs over a rail, and red banners with a painted black tusk hang from the trunks.",
+   "light": "soft daylight from above, warm reddish shade under the trunks"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Hay bale bend",
     "Boar mud bath"
    ],
-   "after": "It sits there and chews an apple, and the box is gone from its back."
+   "after": "It sits there and chews an apple, and the box is gone from its back.",
+   "picture": "q315-c1-1",
+   "words": {
+    "title": "A fat pink pig with a box on its back, waist-high to a grown person.",
+    "before": "a big, fat, pink pig, shining and dripping with yellow grease from its snout to its curly tail, standing on its four short legs with a cheeky look. A small locked wooden box is strapped to the middle of its back with a leather belt that goes around its belly.",
+    "after": "the same shiny pink pig in the same place, sitting on its bottom and happily chewing a red apple that it holds in its mouth, its back quite bare, with no belt and no box."
+   },
+   "height": 0.8
   },
   {
    "name": "Fallen boar racer",
@@ -200,7 +213,14 @@
     "Hay bale bend",
     "Racers' tent"
    ],
-   "after": "She stands on her bandaged leg with her goggles pushed up, grinning and ready to go."
+   "after": "She stands on her bandaged leg with her goggles pushed up, grinning and ready to go.",
+   "picture": "q315-c1-2",
+   "words": {
+    "title": "An elf woman in a racing suit on a cartwheel.",
+    "before": "a slim, athletic grown elf woman with long pointed ears and a short, tousled red ponytail, in a dusty red leather racing suit with high boots, sitting on a wooden cartwheel that lies flat on the ground. She holds her scraped, swollen knee with both hands and pulls a pained face; round racing goggles with a cracked glass sit over her eyes.",
+    "after": "the same woman with the same face, red ponytail and racing suit, standing upright in front of the same cartwheel, a clean white bandage around her knee, the goggles pushed up on her forehead, grinning with one thumb up."
+   },
+   "height": null
   },
   {
    "name": "Cheating gambler",
@@ -453,7 +473,14 @@
     "Hay bale bend",
     "Flag-lined race road"
    ],
-   "after": "The roller stands turned lengthwise, and there is plenty of room to walk past it."
+   "after": "The roller stands turned lengthwise, and there is plenty of room to walk past it.",
+   "picture": "q315-w1",
+   "words": {
+    "title": "A giant stone roller, twice as high as a grown person.",
+    "before": "A giant, thick roller of pale grey stone, twice as high as a person, lying on its round side like a huge barrel, its long axle running from its far end to its near end and closing the whole way. A strong wooden frame holds the axle at both ends, and a long wooden shaft for pulling it leans from the frame. Red mud and flattened grass stick to the stone.",
+    "after": "The same stone roller with its frame and shaft, turned by a quarter, so that it stands in the far half of the place only and shows the heroes its flat round end. The near half, where it lay before, is empty and wide enough to walk past it."
+   },
+   "height": 2.1
   }
  ]
 }

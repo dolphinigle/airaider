@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q040-r1",
+   "words": "A single tall doorway of white stone stands all alone in the middle, without any wall, its wooden door half open, and behind it there is only soft golden mist. Two slender carved columns carry its pointed top, and a stone moon face looks down from it. Huge pink and cream-coloured clouds tower up around it like mountains, small clouds drift past like sheep, and a few white stone steps lie scattered before a wide firm floor of cloud.",
+   "light": "soft, even, dreamy daylight, tender rose and lilac shade in the clouds"
   },
   {
    "name": "Stairs to nowhere",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q040-r12",
+   "words": "A god of pale stone, as big as a mountain, lies asleep on his side across the whole back of the picture, bedded on billowing pink clouds, his bearded head on one arm, his robe falling in long stone folds, small clouds rising from his lips. Two rows of white marble columns, with silver bowls hanging between them, frame him at both sides, and a blanket of darker rose cloud is drawn up to his chest.",
+   "light": "soft, even daylight, pale rose shade in the folds of the stone"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Cloud garden",
     "Door in the clouds"
    ],
-   "after": "The branches of the tree are bare."
+   "after": "The branches of the tree are bare.",
+   "picture": "q040-c1-1",
+   "words": {
+    "title": "A small tree in a pot, as high as a grown person.",
+    "before": "a small round-topped tree with a slim brown trunk in a big white glazed pot, and on all its fine twigs, instead of leaves, hang hundreds of shining round gold coins, so thick that the crown looks like one golden ball.",
+    "after": "the same small tree in the same white pot, its many fine brown twigs quite bare, as in winter, with not a coin on it or under it."
+   },
+   "height": 1.05
   },
   {
    "name": "Box in a candle",
@@ -174,7 +187,14 @@
     "Twisted corridor",
     "Stairs to nowhere"
    ],
-   "after": "The candle has an empty hole in its side."
+   "after": "The candle has an empty hole in its side.",
+   "picture": "q040-c1-2",
+   "words": {
+    "title": "A giant candle, a third higher than a grown person.",
+    "before": "one giant round candle of cream-white wax, thicker than a tree trunk and higher than a person, standing upright on its flat bottom with a small flame on its black wick and long drips down its sides. A small locked iron box is stuck in the wax halfway up, one half of it sticking out.",
+    "after": "the same giant candle in the same place with the same little flame, a deep, square, empty hole in its side halfway up, soft drips of wax hanging from the lower edge of the hole."
+   },
+   "height": 1.35
   },
   {
    "name": "Enchanted sleeper",
@@ -454,7 +474,14 @@
     "Giant candles",
     "Door in the clouds"
    ],
-   "after": "There is a wide gap in the middle of the wall, with white feathers around it."
+   "after": "There is a wide gap in the middle of the wall, with white feathers around it.",
+   "picture": "q040-w1",
+   "words": {
+    "title": "A wall of giant pillows, twice as high as a grown person.",
+    "before": "One long, high wall of giant, plump white pillows, each as big as a bed, with silky piping and small tassels at their corners, piled up on top of each other in five sagging layers, without a gap from the far end to the near end.",
+    "after": "The same white pillows in two separate piles, one at the far end and one at the near end, a little lower and slumped, some torn open at their seams. The way between them is wide and open down to the ground, with white feathers lying around the foot of both piles and a few in the air."
+   },
+   "height": 1.95
   }
  ]
 }

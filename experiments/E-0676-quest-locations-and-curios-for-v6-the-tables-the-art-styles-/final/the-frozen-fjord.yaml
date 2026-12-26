@@ -18,6 +18,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: frozen lake
+  picture: q132-r3
+  words: "A wide, flat bay frozen into blue ice, with a dozen wooden fishing boats caught in it, all leaning different ways, their hulls red, yellow and green, their masts crooked and hung with icicles and stiff nets. White cracks run through the ice between them. Behind the bay steep black mountains with snow stand close together, and a frozen waterfall hangs down between two of them. A small red boathouse stands at the shore."
+  light: "clear, cold, even daylight, pale blue shade on the ice between the boats"
 - name: Ice fishers' huts
   concept: A little village of tiny wooden huts on the open ice, each with a smoking stovepipe, a small flag and a round fishing hole.
   ground: Ice under thin snow
@@ -63,6 +66,9 @@ rooms:
   ground: Dark clear ice
   cover: indoors
   holds: [fight, boss]
+  picture: q132-r12
+  words: "A huge blue ice cave made of great sea waves that froze just as they curled over. Their white, foaming crests meet high above and form the roof, with thousands of icicles like spray, and one looks into the hollow, glassy green-blue walls of the waves. At the back stands a high throne built of long, curved, ivory walrus tusks, covered with a grey seal fur, and tall whale-oil lamps of bone burn on both sides of it."
+  light: "cold blue light glowing through the ice of the waves, small warm flames beside the throne"
 curios:
 - name: Golden dragon bow
   concept: The carved dragon head from the bow of a longship, taller than a person, sticking out of a block of ice and covered with gold.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Frozen bay, "Ice fishers' huts"]
   after: It balances a round snowball on its nose, just as proudly, and the box is gone.
+  picture: q132-c1-1
+  words: {title: "A fat white seal with a box on its nose, as high as a grown person.", before: "a big, fat, old white seal with long whiskers, lying on its belly with its chest raised up on its front flippers and its head stretched up, eyes shut with pride. A small locked box with brass edges balances on the very tip of its nose.", after: "the same white seal in the same place and the same proud pose, a round white snowball as big as a head balancing on the tip of its nose, and no box anywhere."}
 - name: Woman with an ice saw
   concept: A tired, broad-shouldered woman in a fur vest, a long ice saw on her knees, sitting on her little boat in a block of ice.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Frozen bay, Red boathouses]
   after: She stands in front of the frozen boat with a big grin, the saw over her shoulder and a travel bag on her back.
+  picture: q132-c1-2
+  words: {title: "A woman in a small boat in a block of ice.", before: "a grown, broad-shouldered human woman with a round, tired face and thick blond braids, in a brown fur vest, a red wool shirt and heavy boots, sitting on the edge of a small wooden rowing boat that is frozen up to its rim in a low block of blue ice. A long ice saw with big teeth lies across her knees, and her chin rests in one hand.", after: "the same woman with the same face, braids and clothes, standing upright in front of the same frozen boat with a big grin, the long saw over one shoulder and a packed leather travel bag on her back."}
 - name: Bottle post spy
   concept: A dragonkin woman in a fur hat on an upturned bucket, with notes in little bottles tied to her fishing line for the merfolk below.
   kind: person
@@ -184,3 +194,5 @@ curios:
   rooms: [Path below the snowy cliffs, End of the glacier, Under the frozen bay]
   after: The boat lies in front of the wall, and where it stood there is a hole as big as a door.
   classic: wall of ice
+  picture: q132-w1
+  words: {title: "A wall of blue ice with a rowing boat in it, twice as high as a grown person.", before: "A thick, solid wall of clear blue ice with a rough snowy top, twice as high as a person, an ice pillar at its far end and one at its near end. In its middle a wooden rowing boat with red and white stripes is frozen fast, standing upright on its flat back end with its pointed front up, like a door in a wall.", after: "The same wall of ice with the same two pillars. Where the boat stood there is an open hole in the shape of the boat, as big as a door, down to the ground. The same red and white rowing boat lies flat on its bottom close in front of the far part of the wall."}

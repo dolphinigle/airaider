@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q090-r1",
+   "words": "A small wood in which everything has turned to stone. The trees are smooth grey stone from root to twig, every leaf a thin grey stone plate, some broken off and lying in heaps like shards at their feet. Big stone mushrooms, stone ferns and a stone fence with a stone cart beside it stand between the trunks. Through a gap in the middle the wood opens towards a town behind it, with pale round towers, high walls and an open gate, all of the same grey, not one spot of green.",
+   "light": "soft, pale, even daylight, clear grey shade, no colour but the sand-pale earth"
   },
   {
    "name": "Stone guards' gate",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q090-r12",
+   "words": "A round throne room of polished green stone. An empty throne of dark green marble with armrests like coiled snakes stands on three steps in the middle. Above it, filling the whole wall up to the dome, a giant woman's face is carved out of the same stone, stern and beautiful, with wide blank eyes and dozens of thick stone snakes for hair, which writhe out over the walls to both sides. Green glass lamps hang from the snakes' mouths, and slim columns wound with golden bands ring the room.",
+   "light": "cool green light from the glass lamps, golden glints on the columns, dark hollows between the snakes"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Stone tree road",
     "Stone stable"
    ],
-   "after": "The stone donkey has nothing on its back but the pieces of two broken straps."
+   "after": "The stone donkey has nothing on its back but the pieces of two broken straps.",
+   "picture": "q090-c1-1",
+   "words": {
+    "title": "A stone donkey with a small box on its back, as high as a grown person.",
+    "before": "a donkey turned completely to grey stone, standing with stiff front legs, its long ears laid back and its teeth bared in a stubborn face. On its back sits a small iron box, dark and real, held fast by two broad straps around its belly that have turned to the same grey stone.",
+    "after": "the same grey stone donkey in the same stubborn pose, its back empty except for the short broken ends of the two stone straps, a few stone splinters clinging to its side."
+   },
+   "height": 1.05
   },
   {
    "name": "Half-stone man",
@@ -302,7 +315,14 @@
     "Stone wedding",
     "Stone fountain park"
    ],
-   "after": "The stone priest holds out an empty cushion."
+   "after": "The stone priest holds out an empty cushion.",
+   "picture": "q090-c1-2",
+   "words": {
+    "title": "A stone priest holding out a cushion, a little higher than a grown person.",
+    "before": "a grown, kindly, bald priest in a long robe, turned completely to smooth grey stone, holding out a cushion on both hands. The cushion is real, of dark red velvet with golden tassels, and on it lie two golden wedding rings, tied on with a white silk ribbon in a bow.",
+    "after": "the same grey stone priest in the same pose, holding out the same red velvet cushion with its golden tassels, bare and empty, without rings and without ribbon."
+   },
+   "height": 1.1
   },
   {
    "name": "Last green tree",
@@ -455,7 +475,14 @@
     "Stone washing street",
     "Stone duck pond"
    ],
-   "after": "The stone cow in the middle has been moved forward, and there is a wide gap between the other two."
+   "after": "The stone cow in the middle has been moved forward, and there is a wide gap between the other two.",
+   "picture": "q090-w1",
+   "words": {
+    "title": "Three stone cows standing side by side in a row, a little higher than a grown person.",
+    "before": "Three big cows turned completely to grey stone, standing side by side in one row, one at the far end, one in the middle and one at the near end, all with their heads towards the heroes, their horns lowered, their round stone bellies pressed so tightly together that not even a hand fits between them.",
+    "after": "The same three grey stone cows. The one at the far end and the one at the near end still stand in their old places, with a wide free gap between them, as wide as a cow. The middle cow has been moved forward out of the row and stands close in front of the far cow, touching it, out of the way."
+   },
+   "height": 1.2
   }
  ]
 }

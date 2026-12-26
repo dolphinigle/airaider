@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q028-r2",
+   "words": "A sloping wall of dark grey iron plates with rows of rivets and narrow firing slits rises across the whole back of the picture. In front of it runs a wide ditch, and out of the ditch stick giant iron traps as big as wagons, their round toothed jaws standing wide open one behind the other, rusty red at the hinges, with thick chains between them. Splintered wooden stakes and torn banners lean at the far side of the clay bank.",
+   "light": "soft, even, grey daylight, dull steel reflections on the wall"
   },
   {
    "name": "Iron fort gate",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q028-r12",
+   "words": "A dark round room under a low iron dome. An empty iron throne with a high, straight back and thick armrests stands on two steps in the middle. The curved wall behind it is packed with brass speaking tubes like a church organ, small round glass windows that glow greenish, and rows of red signal lamps. Bundles of black cables run from the throne up to the ceiling, and iron map tables stand at both sides.",
+   "light": "dim red light from the signal lamps, a faint greenish glow from the small windows, the corners black"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Cannon gallery",
     "Iron wall top"
    ],
-   "after": "The pile has a deep hole in its middle, and the box is gone."
+   "after": "The pile has a deep hole in its middle, and the box is gone.",
+   "picture": "q028-c1-1",
+   "words": {
+    "title": "A pyramid of cannonballs, chest-high to a grown person.",
+    "before": "a neat, four-sided pyramid of round black iron cannonballs, as high as a person's chest, held together at its foot by a square wooden frame. Deep between the balls in the middle of its front one sees the brass lock and one corner of a small locked box, squeezed in tightly.",
+    "after": "the same pyramid of black cannonballs in the same wooden frame, with a deep, dark, empty hole in the middle of its front, a few cannonballs lying in a row on the ground before it, and no box."
+   },
+   "height": 0.8
   },
   {
    "name": "Knight behind a shield",
@@ -198,7 +211,14 @@
     "Field of craters",
     "Ditch of iron jaws"
    ],
-   "after": "She stands tall with a fearless laugh, the battered shield on her arm and her sword raised."
+   "after": "She stands tall with a fearless laugh, the battered shield on her arm and her sword raised.",
+   "picture": "q028-c1-2",
+   "words": {
+    "title": "An elf woman in armour behind a round shield.",
+    "before": "a grown elf woman with long pointed ears and silver-blond hair in a loose braid, in battered, scratched steel armour over a blue tunic, crouching on the ground behind a big round wooden shield with an iron rim, full of dents and round holes. She holds it up with both hands, her shoulders drawn up, her eyes shut tight, her sword lying beside her.",
+    "after": "the same woman with the same face, ears, braid and armour, standing tall with her feet apart and a fearless laugh, the same battered round shield on one arm, her sword raised high in the other hand."
+   },
+   "height": null
   },
   {
    "name": "Shouting fort commander",
@@ -453,7 +473,14 @@
     "Ditch of iron jaws",
     "Powder cellar"
    ],
-   "after": "All the spiked arms are folded up against one post, and the way beside them is free."
+   "after": "All the spiked arms are folded up against one post, and the way beside them is free.",
+   "picture": "q028-w1",
+   "words": {
+    "title": "A spiked iron turnstile between two posts, twice as high as a grown person.",
+    "before": "Two tall, square iron posts, one at the far end and one at the near end. A turnstile fills the space between them: one thick upright shaft with six rows of long horizontal iron arms one above the other, from the ground up to twice a person's height, every arm set with long, sharp spikes and reaching to both posts, their joints brown with rust.",
+    "after": "The same two iron posts. The shaft with all its spiked arms has been folded up like a closed umbrella against the far post, the arms lying close together, upright, along it. The whole way between that bundle and the near post is empty and free."
+   },
+   "height": 2.0
   }
  ]
 }

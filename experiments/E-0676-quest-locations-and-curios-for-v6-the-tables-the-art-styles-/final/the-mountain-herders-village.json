@@ -186,7 +186,30 @@
     "before": "a big carved wooden goat, painted white with red and blue patterns, standing on a wide flat wooden stand, as high as a person with its horns. Its two big curled wooden horns lean close together, and a small iron-bound box is squeezed in tightly between them.",
     "after": "the same wooden goat on the same stand, its two horns bent wide apart to the left and right, one of them with a crack, and nothing between them."
    },
-   "height": 1.05
+   "height": 1.05,
+   "sources": [
+    {
+     "type": "glint",
+     "x": 0.39,
+     "y": 0.19,
+     "w": 0.23,
+     "h": 0.155,
+     "color": "#ffd966",
+     "strength": 2
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Roguery",
+     "x": 0.375,
+     "y": 0.195
+    },
+    {
+     "skill": "Melee",
+     "x": 0.39,
+     "y": 0.12
+    }
+   ]
   },
   {
    "name": "Unloved horn player",
@@ -243,7 +266,30 @@
     "before": "a grown, brawny wolfkin man with a man's face, grey wolf ears, grey hair and stubble, in a brown leather vest and trousers, squatting on his heels under a white woolly sheepskin that covers the top of his head and his back, chewing on a bundle of hay with an innocent look.",
     "after": "the same man with the same face and clothes, sitting on the ground with a sour face, his wrists tied together in front of him with thick rope and his ankles tied together too, a stalk of hay in his mouth, the white sheepskin slipped down on his shoulders."
    },
-   "height": 0.785
+   "height": 0.785,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.22,
+     "y": 0.43,
+     "w": 0.05,
+     "h": 0.03,
+     "color": "#ffffff",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Cooking",
+     "x": 0.22,
+     "y": 0.43
+    },
+    {
+     "skill": "Intimidation",
+     "x": 0.3,
+     "y": 0.35
+    }
+   ]
   },
   {
    "name": "Bush of yeti hair",
@@ -482,7 +528,30 @@
     "before": "A narrow gateway between two thick, square posts of piled grey stones, one at the far end and one at the near end, each with a short piece of stone wall beside it. A huge, shaggy, long-haired white and brown goat stands stubbornly in the gateway and fills it completely, looking towards the heroes, its two enormous curled horns touching both posts.",
     "after": "The same two stone posts with the same pieces of wall, the gateway between them wide open and empty. The same goat, just as big as before, lies peacefully right in front of the far post and hides its foot, its shaggy side touching the stones, its legs folded under it, chewing on a bunch of grass. The goat, the posts and the walls make one single joined piece."
    },
-   "height": 1.45
+   "height": 1.45,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.385,
+     "y": 0.35,
+     "w": 0.03,
+     "h": 0.03,
+     "color": "#dfe8f0",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Animal Handling",
+     "x": 0.46,
+     "y": 0.2
+    },
+    {
+     "skill": "Athletics",
+     "x": 0.33,
+     "y": 0.15
+    }
+   ]
   }
  ]
 }

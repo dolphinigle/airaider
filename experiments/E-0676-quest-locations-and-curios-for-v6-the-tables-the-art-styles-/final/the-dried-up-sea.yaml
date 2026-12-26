@@ -12,6 +12,9 @@ rooms:
   ground: Dry cracked salt
   cover: outdoors
   holds: [fight, curio]
+  picture: q135-r2
+  words: "An endless flat, white salt plain, cracked into big six-sided plates with raised white edges. A long ridge of salt crystals runs across the middle distance like a frozen wave, and beyond it the dark shapes of stranded ships lean on the plain, with broken masts and torn sails, smaller and smaller towards the far edge. The ribs of one small fishing boat stand nearer at one side, crusted white all over, and a bleached buoy lies beside it."
+  light: "even, pale desert daylight, faint lilac shade in the cracks of the salt"
 - name: Wreck in the salt
   concept: One great sailing ship lying on its side on the dry sea bed, its hull torn open and white salt up to its deck.
   ground: Firm white sand
@@ -64,6 +67,9 @@ rooms:
   ground: Polished blue stone
   cover: indoors
   holds: [fight, boss]
+  picture: q135-r12
+  words: "A dark hall cut into smooth blue-black rock. Its whole back is one high wall of thick glass in a frame of old bronze, and behind the glass stands the last clean sea water, deep and clear blue, with waving green seaweed, red corals and round stones at its bottom. Bronze wheels and pipes are fastened beside the glass, rows of empty clay water jars stand along the side walls, and carved stone waves run around the roof."
+  light: "moving blue light from the water behind the glass, the rock hall in deep, calm shade"
 curios:
 - name: Diving suit full of gold
   concept: A heavy old diving suit standing stiffly in the salt, with gold coins behind the round window of its brass helmet.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Cracked salt plain, Last blue pool]
   after: It looks happily out of its shell, with two loose ropes hanging down and no box on its back.
+  picture: q135-c1-1
+  words: {title: "A big old tortoise with a box on its shell, chest-high to a grown person.", before: "a big old tortoise as large as a table, with a high, brown, cracked shell, standing still on its four thick legs, its head pulled in so far that only two stubborn eyes show in the dark opening. A small locked box is tied on top of its shell with two thick ropes that run down around the shell.", after: "the same old tortoise standing in the same place, its long wrinkled neck and its head stretched out with a happy look, two loose ropes hanging down over the sides of its shell, and no box on its back."}
 - name: Sand sailor
   concept: A wolfkin woman in goggles, sitting on her little ship on wheels, its broken wheel in her hands and its sail hanging down.
   kind: person
@@ -92,6 +100,8 @@ curios:
   holds: [recruit]
   rooms: [Cracked salt plain, Jetty over dry land, Whale herd skeletons]
   after: She stands on her mended little ship with her goggles pushed up, laughing and waving a packed travel bag.
+  picture: q135-c1-2
+  words: {title: "A wolfkin woman on her small ship on wheels.", before: "a grown, athletic wolfkin woman with a woman's face, grey wolf ears, a bushy grey tail and short, wild grey hair, brass goggles over her eyes, in a sand-coloured jacket, baggy trousers and boots, sitting on the edge of a small wooden sailing ship on three wheels. Its fourth wheel lies broken in her hands, the ship leans to that corner, and its white sail hangs down limply. She looks worried.", after: "the same woman with the same face, hair and clothes, her goggles pushed up on her forehead, standing on the same small ship, which stands level on four whole wheels with its white sail pulled up tight. She laughs and waves a packed travel bag over her head."}
 - name: Water poisoner
   concept: A sly man in fine silk robes beside a boulder, tipping a bottle with a skull on it into a barrel of drinking water.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Fleet on dry land, Wreck in the salt, Dry sea trench]
   after: The anchors lie in two heaps, with a wide free way between them.
+  picture: q135-w1
+  words: {title: "A heap of giant anchors, one and a half times as high as a grown person.", before: "A high, long heap of giant rusty iron anchors, higher than a person, from its far end to its near end without a gap. The anchors stand and lie across each other, every curved arm hooked into the ring or the arm of the next, with flakes of dry salt on them and short pieces of thick chain hanging between them.", after: "The same rusty anchors in two heaps on the same line, one heap at the far end and one at the near end, a few cut hooks lying at their feet, and a wide free way between the two heaps."}

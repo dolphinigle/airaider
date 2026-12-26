@@ -67,6 +67,9 @@ rooms:
   ground: A wide marble terrace
   cover: outdoors
   holds: [fight, boss]
+  picture: q081-r12
+  words: "A long, white, two-storeyed summer palace with tall arched windows, half drowned in dark green ivy, which climbs over its columns and hangs from its balconies like curtains. Along the whole edge of its flat roof crouches a row of winged beasts of grey stone, lions, dogs and horned monsters, each with its claws over the edge and its stone face turned down. Clipped hedges that have grown wild, dry marble basins and mossy vases stand at the foot of the palace."
+  light: "soft, even daylight, cool green shade in the ivy"
 curios:
 - name: Stone frog with coins
   concept: A fat stone frog sitting in a round fountain basin, with gold coins shining in the green water around it.
@@ -87,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Lawn of statues, Long green pool]
   after: The drawer in the pillar is pulled all the way out, and it is empty.
+  picture: q081-c1-1
+  words: {title: "A stone sundial on a thick pillar, as high as a grown person.", before: "a round stone sundial with a slanting bronze hand and a ring of carved strokes, lying on top of a thick, eight-sided stone pillar with moss at its foot. In the middle of the pillar's front a square stone drawer stands open by a crack, too narrow for a hand, and the corner of a small box shows in the dark behind it.", after: "the same sundial on the same mossy pillar, the square stone drawer pulled all the way out and sticking far forward, open at the top and empty."}
 - name: Man stuck in a lion
   concept: A big wolfkin man with one arm stuck up to the shoulder in the mouth of a stone lion, trying to look relaxed.
   kind: person
@@ -115,6 +120,8 @@ curios:
   holds: [material]
   rooms: [Stone dog walk, Shell grotto]
   after: The bush has only green leaves and cut stems left.
+  picture: q081-c1-2
+  words: {title: "A rose bush in an old stone pot, as high as a grown person.", before: "a rose bush with fresh green leaves and thorny stems, growing in an old, round, cracked stone pot. Every one of its dozen big flowers has turned to thin, polished white marble, with fine glittering veins of pure gold running through the petals.", after: "the same green rose bush in the same cracked stone pot, without a single flower, its leaves still green, a dozen short, cleanly cut stems standing up between them."}
 - name: Rack of lavender
   concept: A tall wooden rack hung with fat bundles of purple lavender, drying in the air.
   kind: thing

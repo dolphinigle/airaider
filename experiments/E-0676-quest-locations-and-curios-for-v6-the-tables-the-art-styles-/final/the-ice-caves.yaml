@@ -39,6 +39,9 @@ rooms:
   ground: Dark frozen earth
   cover: indoors
   holds: [fight, curio]
+  picture: q303-r7
+  words: "A wide cave that has melted out around an old fir forest. Dozens of tall, dead, frozen fir trunks, their branches white with frost, stand one behind another and hold up a thick, pale blue roof of ice like the pillars of a church. The ice has closed around their tops, and dark shapes of branches show inside it. Long icicles hang from the roof, and snow lies piled at the foot of the far trunks."
+  light: "cool, blue-green light that comes softly through the ice of the roof"
 - name: Glacier river
   concept: A round tunnel with a fast grey river rushing along its far side, and pebbles frozen into its walls.
   ground: A flat gravel bank
@@ -64,6 +67,9 @@ rooms:
   ground: A flat icy shore
   cover: indoors
   holds: [fight, boss]
+  picture: q303-r12
+  words: "A vast ice cave around a still, black lake, as smooth as a mirror, which lies behind a broad, flat shore and reaches back into the dark. The curved walls are ribbed blue ice, like the inside of a whale. In the middle of the roof the ice is as thin as glass, and pale blue light falls through it onto the water. A few jagged white floes and tall spikes of ice stand far out in the lake."
+  light: "pale blue light falling from the thin ice onto the black water, the far walls in deep shade"
 curios:
 - name: Frozen sack of gold
   concept: A burst sack in a lump of ice, a whole stream of gold coins frozen just as they were pouring out.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Wavy ice cave, Glacier river]
   after: The icicles are broken off short, and the block in the middle is bare.
+  picture: q303-c1-1
+  words: {title: "A small box in a cage of icicles, chest-high to a grown person.", before: "a low, round block of white ice with a small locked iron box on top of it. Thick, pointed icicles have grown up out of the rim of the block all around the box, side by side like the bars of a cage, taller than the box and as high as a person's chest, with gaps too narrow for a hand.", after: "the same low block of white ice in the same place, its top bare. Around its rim there are only short, broken stumps of icicles, and a few broken pieces lean against its foot."}
 - name: Woman frozen in ice
   concept: A dragonkin woman in a traveller's coat, frozen up to her neck in a block of clear ice and calling to the squad for help.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: [Glacier mouth, Forest under the ice]
   after: He knits happily on at a sock of soft grey wool.
+  picture: q303-c1-2
+  words: {title: "A big bearded raider on a block of ice, knitting.", before: "a big, broad grown man with a long red beard, a horned iron helmet and a brown fur cloak, sitting on a low block of blue ice and knitting with two wooden needles, very carefully, the tip of his tongue between his teeth. A half-finished sock of shining gold thread hangs from the needles, and a ball of gold thread lies in his lap.", after: "the same man with the same face, beard, helmet and cloak, sitting on the same block of ice and knitting with a happy smile. Now a half-finished sock of soft grey wool hangs from his needles and a ball of grey wool lies in his lap, with no gold anywhere."}
 - name: Little snow house
   concept: A small round house of snow blocks, with an oil lamp and a heap of thick furs glowing warm inside.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Bottom of the crevasse, Forest under the ice, "Raiders' ice larder"]
   after: There is a wide gap in the middle of the wall, big enough to walk through.
   classic: wall of ice
+  picture: q303-w1
+  words: {title: "A wall of clear ice between two rocks, nearly twice as high as a grown person.", before: "A thick, high wall of clear, pale blue ice, frozen fast between two dark, snow-topped rocks, one at its far end and one at its near end, without any gap. A dozen old battle axes stick in its front at different heights, their wooden handles poking out, with white cracks around the blades.", after: "The same two dark rocks, each still with a jagged piece of the ice wall and a few of the axes frozen to it. The whole middle of the wall is broken out, a gap wide and high enough to walk through, with low heaps of broken ice close against both pieces."}

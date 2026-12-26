@@ -38,6 +38,9 @@ rooms:
   ground: Swept planks
   cover: indoors
   holds: [fight, curio]
+  picture: q207-r7
+  words: "The inside of a tall storehouse with walls of thin wooden slats. Corn cobs in red, yellow, white and dark blue are stacked in high, neat walls on both sides and at the back, up to the roof beams, and thick plaited bundles of them hang from the beams like curtains. Big round clay jars with zigzag patterns and flat winnowing baskets stand in front of the stacks, with a notched log for a ladder and a painted raven mask over the back door."
+  light: "warm daylight falling through the slats in thin, even stripes, soft brown shade above"
 - name: Inside a longhouse
   concept: A long dim hall with sleeping platforms on both sides and a row of small fires down its middle.
   ground: Trodden earth
@@ -63,6 +66,9 @@ rooms:
   ground: Thick bear furs
   cover: indoors
   holds: [fight, boss]
+  picture: q207-r12
+  words: "A huge hall under a round roof of bark, with a great fire of long logs in its middle and a square smoke hole above it. The thick house posts along both sides are carved from top to bottom as bears and ravens and painted red, black and green, with round shell eyes. At the back a painted wooden wall shows one great bear's face around the chief's seat, copper shields and cedar boxes stand along it, and dried salmon hang in rows from the beams."
+  light: "glowing firelight from the long fire, smoke drifting up into the pale smoke hole, dark corners"
 curios:
 - name: Salmon with gold scales
   concept: A big wooden salmon on a painted post, gold coins nailed all over it for scales.
@@ -73,6 +79,8 @@ curios:
   holds: [gold]
   rooms: [Canoe creek, "Canoe builder's shelter"]
   after: The wooden salmon is bare, with hundreds of little nail holes in it.
+  picture: q207-c1-1
+  words: {title: "A wooden salmon on a post, one and a third times as high as a grown person.", before: "a big carved wooden salmon with a hooked jaw and a red-painted head, lying level on the top of a short, thick post painted with black and red stripes, which stands on a flat wooden foot. Its whole body is covered with shining gold coins, nailed on over each other like scales, each with a small nail in it.", after: "the same wooden salmon on the same painted post, its body now bare, pale brown wood, covered all over with hundreds of tiny dark nail holes, with not one coin on it."}
 - name: Corn doll with box
   concept: A doll of plaited corn leaves as big as a person, both arms plaited tightly around a small box.
   kind: thing
@@ -82,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Corn house, Inside a longhouse]
   after: The big doll stands there with its arms wide open, and the box is gone.
+  picture: q207-c1-2
+  words: {title: "A corn-leaf doll as big as a grown person.", before: "a doll as big as a person, plaited from dry golden corn leaves, with a round, faceless head, a plume of corn silk for hair, a wide bell-shaped leaf skirt on which it stands, and a red belt. Its two thick plaited arms are wound tightly around a small wooden box with a lock, which it presses to its chest.", after: "the same corn-leaf doll with the same silk hair, skirt and red belt in the same place, its two arms spread wide open to both sides, nothing in them, and no box anywhere."}
 - name: Sneezing warrior
   concept: A catfolk man on a log with a huge feather headdress and a red nose, sneezing into a cloth.
   kind: person
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Painted tree trail, Street of longhouses, Corn house]
   after: The pumpkins lie in two heaps, with a clear path between them.
+  picture: q207-w1
+  words: {title: "A hill of pumpkins, nearly one and a half times as high as a grown person.", before: "A long, high hill of big orange pumpkins with green stalks, heaped up tightly on each other from its far end to its near end, higher than a person all along, with a few yellow and green ones and some big leaves between them. There is no gap in it.", after: "The same pumpkins in two separate round heaps, one at the far end and one at the near end, with a wide, clean, empty gap between them down to the ground."}

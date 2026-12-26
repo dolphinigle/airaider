@@ -91,7 +91,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q314-r9",
+   "words": "A row of low clay and stone cottages behind a grassy bank, every one without its roof, its door and its shutters, so that one sees bare walls, empty window holes and the open sky above the rooms. Stoves, beds and shelves with pots stand inside, open to the weather. Only the holes of the fence posts are left in front of the gardens with cabbages and sunflowers, and behind the houses a broad brown river flows past low green hills.",
+   "light": "clear, soft daylight falling into the open houses, gentle shade along the walls"
   },
   {
    "name": "Raft stern",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q314-r12",
+   "words": "A palace of red tents on an enormous raft, all its poles wound with ropes and tipped with gold. The biggest tent in the middle has an entrance between two giant curved white tusks, and huge red sails with black stripes rise behind it on masts made of whole trees. A long fire pit edged with stones glows in front of the tents. Drums, shields and barrels are lashed down between them, and the far green river bank passes behind.",
+   "light": "even daylight softened by the red sails, a low orange glow from the fire pit"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Chained rafts",
     "Roofless river village"
    ],
-   "after": "The log is split from end to end, and the box is gone."
+   "after": "The log is split from end to end, and the box is gone.",
+   "picture": "q314-c1-1",
+   "words": {
+    "title": "A hollow log on two blocks, waist-high to a grown person.",
+    "before": "a thick, short, hollow log with rough brown bark, lying level on two wooden blocks, its open round end turned towards us. Deep inside the dark hollow a small locked iron box is jammed fast, its front and its lock just to be seen.",
+    "after": "the same log on the same two blocks, split lengthwise from end to end into two halves that lie side by side like two empty troughs, their pale hollow insides open, with no box."
+   },
+   "height": 0.75
   },
   {
    "name": "River guide at the oar",
@@ -198,7 +211,14 @@
     "Raft stern",
     "Chained rafts"
    ],
-   "after": "She stands beside the oar, free and smiling, with the ropes at her feet and a travel bag on her back."
+   "after": "She stands beside the oar, free and smiling, with the ropes at her feet and a travel bag on her back.",
+   "picture": "q314-c1-2",
+   "words": {
+    "title": "A strong woman tied to a steering oar.",
+    "before": "a strong, tanned grown human woman with short dark curls, a sleeveless blue shirt, rolled-up brown trousers and bare feet, standing with an angry, tired look against a long wooden steering oar, which stands upright in a heavy wooden stand. Thick wet ropes with many tangled knots are wound around her waist and her wrists and tie her to the oar.",
+    "after": "the same woman with the same face, curls and clothes, standing free beside the same oar in its stand with a warm smile, a brown travel bag on her back, one hand on the oar, the ropes lying in a loose heap at her feet."
+   },
+   "height": null
   },
   {
    "name": "Village traitor",
@@ -454,7 +474,14 @@
     "Raft builders' beach"
    ],
    "after": "The mended raft lies flat on the ground, and the way leads right over it.",
-   "classic": "raft to mend"
+   "classic": "raft to mend",
+   "picture": "q314-w1",
+   "words": {
+    "title": "A raft of thick logs standing on its side, nearly twice as high as a grown person.",
+    "before": "A big raft of thick brown logs tied side by side with ropes, tipped up so that it stands on its long side like a high wall, from its far end to its near end without a gap. Two of its logs are cracked and splintered, and torn ropes hang down. Two short beams lean against it at the back and keep it from falling over.",
+    "after": "The same raft lying flat on the ground in the same slanting place like a low wooden floor, no higher than a person's ankle, all its logs whole and side by side, two of them new and pale, tied with fresh ropes. One can simply walk over it."
+   },
+   "height": 1.8
   }
  ]
 }

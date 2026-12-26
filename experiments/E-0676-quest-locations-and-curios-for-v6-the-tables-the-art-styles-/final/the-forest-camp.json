@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q181-r2",
+   "words": "A soldiers' training course in a wide clearing, all its obstacles standing in one straight line from side to side: a high climbing wall of stacked round logs with knotted ropes hanging down it, a tall timber frame with a wide brown rope net, a row of long balance beams on crossed posts, and a tower of planks with a small plain blue flag. Dark green pines stand close together behind it.",
+   "light": "even, cool daylight over the clearing, soft green shade under the pines"
   },
   {
    "name": "Row of toilet huts",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q181-r12",
+   "words": "The inside of an army tent as big as a church, its high roof of blue and gold striped cloth held up by tall gilded poles. A carved desk with golden feet stands in the middle under a brass chandelier, a grand camp bed with heavy blue velvet curtains to one side of it, and the whole back wall is covered with rows of blue, white and gold army flags with plain stripes, lions and crowns.",
+   "light": "warm light from the brass chandelier and a few standing lamps, the blue cloth of the roof in soft shade"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Striped barrier road",
     "Obstacle course"
    ],
-   "after": "The door of the hut stands open, and there is nothing on the seat."
+   "after": "The door of the hut stands open, and there is nothing on the seat.",
+   "picture": "q181-c1-1",
+   "words": {
+    "title": "A narrow wooden toilet hut, one and a third times as high as a grown person.",
+    "before": "a narrow little hut of grey boards with a slanting shingle roof and a heart-shaped hole in its door, standing alone, a wooden step in front of it. Its door hangs half open, and inside one sees a wooden toilet seat with a round hole and a small locked iron box standing on the seat beside the hole. A pale green stink curls out of the door, and fat black flies sit on the boards.",
+    "after": "the same hut in the same place, its door now swung wide open, so that one sees the whole wooden seat with its round hole and nothing on it, and the green stink is gone."
+   },
+   "height": 1.35
   },
   {
    "name": "Pine cone painter",
@@ -252,7 +265,14 @@
     "Obstacle course",
     "Shirt-drying pines"
    ],
-   "after": "The cracks of the stump are dark and empty, without any amber."
+   "after": "The cracks of the stump are dark and empty, without any amber.",
+   "picture": "q181-c1-2",
+   "words": {
+    "title": "The wide stump of an old pine, waist-high to a grown person.",
+    "before": "the very wide, waist-high stump of an old pine with rough reddish bark, thick roots and a flat top with many rings. Deep cracks run down its front and across its top, and big, clear, shining golden lumps of amber, each as big as a fist, sit in them, with golden drips running down the bark.",
+    "after": "the same stump in the same place with the same deep cracks, now dark, dry and empty, a few fresh pale chips of wood along their edges, and no amber anywhere."
+   },
+   "height": 0.6
   },
   {
    "name": "Cart of rolled-up tents",
@@ -468,7 +488,14 @@
     "Obstacle course",
     "Uniform tent"
    ],
-   "after": "She salutes with a straight back beside the wide open gate."
+   "after": "She salutes with a straight back beside the wide open gate.",
+   "picture": "q181-w1",
+   "words": {
+    "title": "A closed wooden camp gate with a dragonkin woman before it, the gate more than one and a half times as high as a grown person.",
+    "before": "A high gate of upright pointed logs, closed, between two thick log posts, one at its far end and one at its near end, filling the whole way. In front of its middle, upright and whole, stands a huge, muscular grown dragonkin woman with a woman's stern face, two curved black horns, a thick scaled red tail and a tight black bun, in a long blue army coat with brass buttons, white trousers and high black boots, both hands on her hips, shouting at the heroes.",
+    "after": "The same two log posts with both wings of the gate swung wide open, the way between the posts empty and free. The same woman with the same face, horns, tail and coat stands with a perfectly straight back close beside the far post, one hand raised to her brow in a salute."
+   },
+   "height": 1.7
   }
  ]
 }

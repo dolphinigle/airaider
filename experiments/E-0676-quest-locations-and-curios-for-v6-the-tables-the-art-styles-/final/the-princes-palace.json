@@ -103,7 +103,10 @@
     "fight",
     "curio"
    ],
-   "classic": "treasury"
+   "classic": "treasury",
+   "picture": "q328-r10",
+   "words": "A white vault with round arches and slim columns, and between them two long rows of big, open sea chests on low marble steps. Each one is heaped with another treasure: gold coins, white pearls, red corals, green jade, silver cups, blue jewels. Behind each chest hangs a silk flag in its own colours, with a fish, a shell, a palm or a crab on it. A high door of golden lattice closes the back.",
+   "light": "soft lamplight on white walls, golden and coloured glints from the chests"
   },
   {
    "name": "Golden ship throne",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q328-r12",
+   "words": "A vast round hall under one great dome, deep blue and scattered with golden stars. Slim white columns with pointed arches carry it, and through the back arch one sees a raised golden seat under a silk canopy. Rings of low round tables with silver plates, fruit and tall jugs stand at the back among silk cushions in red, orange and violet. Hundreds of small glass lamps hang down on long chains like a second sky of stars.",
+   "light": "warm, soft light of the many hanging glass lamps, the blue dome in gentle shade"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Feast kitchen",
     "Sea breeze pavilion"
    ],
-   "after": "The ice swan still stands on its table, with a square hole in its side."
+   "after": "The ice swan still stands on its table, with a square hole in its side.",
+   "picture": "q328-c1-1",
+   "words": {
+    "title": "A swan of ice on a silver table, higher than a grown person.",
+    "before": "a small round silver table on one carved leg, with a big swan with raised wings on it, carved out of clear, bluish ice, so that both together are higher than a person. The ice is melting a little, drops hang from its beak and wings, and inside its clear body one sees a small dark locked box, frozen in.",
+    "after": "the same ice swan on the same silver table, its neck and wings whole. In the side of its clear body is a square, empty hole, from which a few drops run down, and the box is gone."
+   },
+   "height": 1.35
   },
   {
    "name": "Prince in disguise",
@@ -252,7 +265,14 @@
     "Treasury of the islands",
     "Sea breeze pavilion"
    ],
-   "after": "The carver's stand is empty, with a little shining dust on it."
+   "after": "The carver's stand is empty, with a little shining dust on it.",
+   "picture": "q328-c1-2",
+   "words": {
+    "title": "A giant pearl on a carver's stand, waist-high to a grown person.",
+    "before": "a sturdy wooden carver's stand with three legs and a round padded ring on top, in which lies a perfectly round white pearl as big as a pumpkin. It shimmers in soft pink and green, and one thin, dark, jagged crack runs down its middle.",
+    "after": "the same three-legged stand with the same padded ring in the same place, empty, with only a little shining, pearly white dust left on the ring."
+   },
+   "height": 0.8
   },
   {
    "name": "Frame of blue carpets",
@@ -455,7 +475,14 @@
     "Treasury of the islands",
     "Cannon terrace"
    ],
-   "after": "Both halves of the door stand wide open, with one half of a perfect blue ship on each."
+   "after": "Both halves of the door stand wide open, with one half of a perfect blue ship on each.",
+   "picture": "q328-w1",
+   "words": {
+    "title": "A high double door covered with blue tiles, nearly twice as high as a grown person.",
+    "before": "A high, closed double door between two white posts, one at its far end and one at its near end, covered all over with big square blue and white tiles. The tiles belong to the picture of a sailing ship but are all mixed up: a piece of sail at the bottom, half a mast lying sideways, waves at the top, a bow in a corner, nothing joins.",
+    "after": "The same two white posts with both halves of the door swung wide open away from the heroes, each still hanging on its own post, the way between them free. Now the blue tiles are in order: the front half of a sailing ship is on one half of the door, the back half on the other."
+   },
+   "height": 1.85
   }
  ]
 }

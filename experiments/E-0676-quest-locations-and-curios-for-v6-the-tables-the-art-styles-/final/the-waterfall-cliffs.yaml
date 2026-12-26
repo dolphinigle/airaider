@@ -7,6 +7,9 @@ rooms:
   ground: Flat wet stone
   cover: outdoors
   holds: [fight, curio]
+  picture: q322-r1
+  words: "A steep, high, dark green cliff, overgrown with ferns and hanging creepers, fills the whole back, and a dozen thin white waterfalls come down it side by side, each as straight as a ribbon. They fall into a long, narrow, turquoise pool at its foot, with white spray drifting over round black stones. Pink and orange jungle flowers grow on ledges between the falls, and a few tall palms lean out from the sides."
+  light: "soft, moist daylight, cool green shade, pale mist over the pool"
 - name: Row of water wheels
   concept: A steep stream with small bamboo water wheels turning in it, one below the other, all the way up the slope.
   ground: Short wet grass
@@ -64,6 +67,9 @@ rooms:
   ground: Swept stone slabs
   cover: indoors
   holds: [fight, boss]
+  picture: q322-r12
+  words: "A great cave with three tall, arched rock windows in its back wall, each closed from top to bottom by a sheet of falling blue water that glows from the daylight outside. Long wooden feast tables with benches, silver cups, candlesticks and bowls of fruit stand in front of them. Colourful flags from many captured ships hang from the rock roof, striped hammocks between the pillars, and barrels are stacked at the sides."
+  light: "blue, trembling light through the falling water, warm yellow lamps on the tables"
 curios:
 - name: Mossy treasure chest
   concept: A big treasure chest under a thick coat of wet moss, with little ferns growing out of its keyhole.
@@ -84,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Cliff of many waterfalls, Dry waterfall]
   after: The wheel stands free in its frame, with nothing between its spokes.
+  picture: q322-c1-1
+  words: {title: "A bamboo water wheel in a wooden frame, as high as a grown person.", before: "a round water wheel of yellow bamboo with small scoops around its rim, turning on an axle in a strong wooden frame with four legs, as high as a person. A small locked iron box is jammed crookedly between two of its spokes and the frame, so that the wheel is stuck.", after: "the same bamboo wheel in the same wooden frame, all its spokes whole and nothing but air between them, small drops of water flying from its scoops, and no box anywhere."}
 - name: Nervous barrel rider
   concept: A strong, bearded wolfkin man, sitting on the padded barrel in which he wants to ride down a waterfall, and biting his nails.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: [Cliff of many waterfalls, Upward waterfall]
   after: She sits there humming and pulls a plain wooden comb through her smooth hair.
+  picture: q322-c1-2
+  words: {title: "A water nymph combing her hair on a stone.", before: "a slender grown water nymph with pale blue skin and very long, wet, dark blue hair, in a flowing sea-green dress with small white water lilies, sitting on a smooth grey stone. With a cross face she tugs at a thick knot in her hair with a golden comb whose back is set with big flashing diamonds.", after: "the same woman with the same face, blue hair and dress, sitting on the same stone, humming happily with her eyes half shut and drawing a plain, wide, brown wooden comb through her smooth, shining hair, with no golden comb anywhere."}
 - name: Stove with fried bananas
   concept: A small clay stove with a wide pan of golden fried bananas sizzling on it, the pirates' snack after every dive.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Row of water wheels, "Divers' boards", Swinging bridge gorge]
   after: A hole like a doorway goes right through the middle of the trunk.
   classic: fallen tree
+  picture: q322-w1
+  words: {title: "A giant fallen tree trunk, nearly twice as high as a grown person.", before: "The fallen trunk of a giant jungle tree, much thicker than a person is tall, lying on the ground from its far end, where its torn roots stick up, to its near end, where it is broken off and shows its yellow rings. Its brown bark is covered with green moss, ferns and dozens of pink and white orchids. It lies like a round wall without a gap.", after: "The same trunk with the same roots, moss and orchids in the same slanting place. A tall hole like a doorway has been cut through its middle, from the ground up, higher than a person, with pale fresh wood at its edges, and one looks through it to the other side."}

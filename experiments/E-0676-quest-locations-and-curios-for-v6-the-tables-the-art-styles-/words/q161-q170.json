@@ -1,0 +1,304 @@
+{
+ "q161": {
+  "rooms": {
+   "Cage wagon road": {
+    "words": "A long row of heavy wagons stands one behind the other along a forest road, each one a big wooden cage of thick poles on four tall wheels, with a flat plank roof and its barred door hanging open. Straw sticks out between the bars, iron chains and water buckets hang on the wagons' sides, and a torn leather cover flaps on the first one. Behind them a dark mixed wood of pines and oaks rises, with felled trunks and a signal horn on a post.",
+    "light": "dull, even daylight, brownish-green shade under the trees behind the wagons"
+   },
+   "Lodge on wheels": {
+    "words": "A timber lodge two floors high stands on ten giant wagon wheels in a forest clearing and fills the back, with a steep shingled roof, a stone chimney, carved wolf heads of wood on its gables and a covered porch reached by a wide stair. Rows of yellow lanterns, long iron chains and empty wooden cages hang from its beams. Two enormous shafts for draught animals rest on blocks in front of its one side, and stacked firewood and tall firs stand around it.",
+    "light": "soft, even daylight, small yellow glows in the lanterns and windows"
+   }
+  },
+  "curios": {
+   "Baited cage": {
+    "title": "A big wooden cage with its door pulled up, one and a half times as high as a grown person.",
+    "before": "a big square cage of thick, rough wooden poles with a flat pole roof, a little higher than a person. Its heavy front door of poles is pulled up above the opening in two wooden grooves and hangs from a tight rope that runs over the roof to a peg at the back. Inside, in the middle of the floor, stands a small locked box as bait.",
+    "after": "the same wooden cage in the same place, its heavy front door fallen down and shut to the ground, the rope lying slack over the roof, and between the poles one sees that the cage is quite empty, no box anywhere.",
+    "height": 1.6
+   },
+   "Hound with a slipper": {
+    "title": "A big spotted hound, knee-high to a grown person.",
+    "before": "a big, strong hound with short white fur, large black spots, hanging ears and a leather collar, lying on its belly and holding a lady's slipper between its front paws. The slipper is pale blue silk and covered all over with sparkling diamonds, and the hound chews on its heel.",
+    "after": "the same spotted hound with the same collar in the same place, happily chewing on a big, thick bone between its front paws, its tail raised, and no slipper anywhere.",
+    "height": 0.65
+   },
+   "Willow fence": {
+    "title": "A high fence of living willow branches, nearly twice as high as a grown person.",
+    "before": "A high fence woven out of living willow branches, long, thin and green-brown, over and under each other as tightly as a basket, with fresh narrow leaves sprouting all over it. Thick willow posts with tufts of twigs on top stand in it, one at its far end, one in its middle and one at its near end. There is no gap in it, not even for a cat.",
+    "after": "The same willow fence with the same posts at its far end and at its near end. Its middle is gone from the ground to the top, a wide gap with bent and cut branch ends at both edges, and a small pile of loose branches lies at the foot of the far part.",
+    "height": 1.8
+   }
+  }
+ },
+ "q162": {
+  "rooms": {
+   "Crane row": {
+    "words": "A row of five tall wooden cranes, white with frost, stands along the back of a stone quarry. Each has a big tread wheel at its foot, a long slanting arm and a thick rope, on which a huge square block of grey stone hangs still, with icicles along its lower edge. Behind them the quarry wall climbs up in giant steps with snow on every step, and iron-shod sledges, stacks of cut stone and a small guard hut with a smoking chimney stand between the cranes.",
+    "light": "cold, even winter daylight, bluish shade under the hanging blocks"
+   },
+   "Great stone block": {
+    "words": "One perfect, smooth block of pale grey stone, as big as a house, stands on a bed of round log rollers at the bottom of a deep quarry. A hundred thick ropes are tied around it and run out from it to both sides, over wooden posts and winches with long bars. Behind it the walls of the quarry rise in high, straight steps, with ladders, frozen waterfalls and little wooden watch huts on them, and a row of cold iron fire baskets stands beside the block.",
+    "light": "pale, even winter daylight, the lower quarry walls in soft blue shade"
+   }
+  },
+  "curios": {
+   "Box in a boulder": {
+    "title": "A round boulder with a box in its crack, chest-high to a grown person.",
+    "before": "a round grey boulder, as high as a person's chest, sitting firmly on its flattened bottom, with a deep, jagged crack from its top down through its middle, as wide as a hand. A small locked box with bronze corners is stuck fast in the crack halfway down, squeezed by the stone on both sides.",
+    "after": "the same boulder in the same place, split into two halves that have fallen apart and lie side by side with their rough, pale inner faces upwards, their edges touching, nothing between them and no box anywhere.",
+    "height": 0.95
+   },
+   "Hollow stone block": {
+    "title": "A square stone block with a plug, chest-high to a grown person.",
+    "before": "a big square block of grey stone with neat chisel marks, as high as a person's chest. In the middle of its front sits a square stone plug, slightly crooked, and gold coins glitter in the dark crack all around it, a few pushing out.",
+    "after": "the same square stone block in the same place, a deep, square, dark, empty hole in the middle of its front, the square stone plug lying on the ground right against the block's foot, and not one coin left.",
+    "height": 0.95
+   },
+   "Fallen crane": {
+    "title": "A fallen wooden crane, one and a half times as high as a grown person.",
+    "before": "A big wooden crane has fallen over and lies there like a wall, its broken tread wheel at the far end and the tip of its long arm at the near end. Between them thick frosty beams stand and lie crossed in a high tangle, tied up in loops of rope, with iron hooks and pulleys hanging in it, higher than a person and without a gap.",
+    "after": "The same fallen crane in two parts on the same line, the part with the broken tread wheel at the far end and the tip of the arm with its hook at the near end, a small stack of beams and coiled rope against the far part, and a wide gap between them.",
+    "height": 1.55
+   }
+  }
+ },
+ "q163": {
+  "rooms": {
+   "White stair shaft": {
+    "words": "A deep square shaft cut into gleaming white salt. Behind a broad floor a wide staircase, carved out of the white wall itself, climbs along the back and turns up and up around the corners, with a rope for a handrail held by iron rings. Flat salt pictures of miners with pickaxes are carved in the walls, small arched doorways open beside the stairs, and lanterns hang on long chains down the middle of the shaft at different heights, with stacked salt barrels below.",
+    "light": "lantern light glowing amber through the edges of the white salt, blue-grey shade higher up"
+   },
+   "Great lift shaft": {
+    "words": "A round shaft as wide as a market square, cut through white and rose-coloured salt. A wooden wheel as high as a house stands upright at its back in a tall frame of beams, with thick chains running over it and up into the dark. Cage lifts of black iron hang on the chains at different heights, one waiting level with the floor, its door open. Salt sacks, barrels and big weights with rings stand along the round wall, and galleries with wooden railings run above.",
+    "light": "orange torchlight on the salt walls, the top of the shaft black"
+   }
+  },
+  "curios": {
+   "Box in salt crystals": {
+    "title": "A cluster of salt crystals, waist-high to a grown person.",
+    "before": "a thick cluster of white and clear salt crystals, sharp-edged square and pointed blocks growing out of one flat salty foot in all directions, as high as a person's waist. In its middle a small locked wooden box is grown in, only its front with the lock still showing between the crystals.",
+    "after": "the same cluster of salt crystals in the same place, a clean, deep, square hole in its middle, broken crystal edges around the hole, and no box anywhere.",
+    "height": 0.75
+   },
+   "Runaway in the salt": {
+    "title": "A mine cart of salt with somebody hiding in it.",
+    "before": "a small wooden mine cart with iron bands on four little iron wheels, waist-high, heaped with coarse white salt. Out of the top of the heap look only two grey cat ears, a forehead with dark grey hair and two wide, frightened green eyes of a grown catfolk woman, the rest of her hidden in the salt.",
+    "after": "the same mine cart in the same place, half full of salt, and in it stands a grown, slim catfolk woman with a woman's face, the same grey cat ears, dark grey hair and green eyes, in a plain brown work dress. She smiles widely and shakes the white salt out of her hair with both hands."
+   },
+   "Wall of salt blocks": {
+    "title": "A wall of salt blocks between two props, nearly twice as high as a grown person.",
+    "before": "Two thick, round wooden mine props, one at the far end and one at the near end. Between them big square blocks of white salt are stacked on each other like bricks, up to the tops of the props, closed and solid, with pale pink veins in the salt and saw marks on its faces.",
+    "after": "The same two wooden props with the same wall of white salt blocks between them. A hole with uneven edges, higher than a person, leads straight through the middle of the wall at the ground, a few broken blocks lie at the foot of the far part, and one looks through to the other side.",
+    "height": 1.85
+   }
+  }
+ },
+ "q164": {
+  "rooms": {
+   "Long galley quay": {
+    "words": "A row of five big wooden rowing ships lies side by side behind a stone quay, their high curved bows with painted eyes and bronze rams turned towards it. All their oars are pulled up and stand upright like a leafless forest. Folded striped sails hang on slanting yards, thick ropes run down to iron bollards, and wooden gangways lean on the bows. A round harbour tower and long brick warehouses stand at one side, with stacks of spare oars against them.",
+    "light": "plain, even seaside daylight, cool shade between the ships' hulls"
+   },
+   "Black flagship deck": {
+    "words": "The wide deck of a black galley, and at its end the raised stern with a golden throne under a curved black canopy like a scorpion's tail. Two masts with huge folded red sails rise behind the open deck, and lanterns shaped like little iron cages hang in rows from the ropes. Rowing benches with chains line both sides behind carved black railings, a great drum with two sticks stands beside the throne, and black flags with golden fringes hang at the stern.",
+    "light": "even, muted daylight, small red glows inside the cage lanterns"
+   }
+  },
+  "curios": {
+   "Heap of wood shavings": {
+    "title": "A heap of wood shavings, as high as a grown person.",
+    "before": "a tall, round heap of pale yellow, curly wood shavings, thin ribbons of wood rolled up like locks of hair, as high as a person. The corner of a small locked box with iron edges sticks out of the heap near the bottom.",
+    "after": "the same curly wood shavings in the same place, spread out into one wide, flat layer, only ankle-high to knee-high, with nothing in it and no box anywhere.",
+    "height": 1.0
+   },
+   "Slave trader": {
+    "title": "A wolfkin woman on a small cage.",
+    "before": "a grown, elegant wolfkin woman with a woman's face, black wolf ears, a black tail and long, smooth black hair, in a rich dark fur coat over a red dress and heavy gold chains, sitting with crossed legs on a low, empty iron cage. With a cold smile she ticks off lines on a very long paper list with a red feather pen.",
+    "after": "the same woman with the same face, ears, hair and fur coat, sitting on the same low cage with a sour face, iron shackles with a short chain around her wrists and another pair around her ankles, a blank paper price tag hanging on a string around her neck."
+   },
+   "Wall of cages": {
+    "title": "A wall of iron cages stacked two high, twice as high as a grown person.",
+    "before": "Six big, square, empty iron cages, each as high as a person, stand in one closed wall, three side by side below and three on top of them, from the far end to the near end. Thick iron chains with padlocks run crosswise over all of them and hold them together. The doors of all the cages are shut.",
+    "after": "The same wall of six iron cages with the same chains. The lowest cage in the middle has both its doors wide open, one towards the heroes and one at the back, so that one sees straight through it to the other side, as through a doorway higher than a person, and all the other cages stay shut.",
+    "height": 1.9
+   }
+  }
+ },
+ "q165": {
+  "rooms": {
+   "Low mud gate": {
+    "words": "A high wall of sun-baked, yellow-brown mud bricks runs across the back, with rows of wooden beam ends sticking out of it. In its middle is one low, heavy gate of dark planks and iron studs, much too small for so big a wall, and at both sides of it stands a crumbling square tower with little window holes and a torn awning. Sharpened poles lean against the wall, a dry stone trough and coils of rope lie at its foot, and red desert cliffs rise far behind.",
+    "light": "hot, even daylight, a thin line of soft shade at the foot of the wall"
+   },
+   "Sunken prison": {
+    "words": "The bottom of a huge round pit, dug deep into red earth. Its curved wall rises all around the back in three floors, and in every floor is a row of dark holes with iron bars, like the cells of a wasps' nest. Narrow wooden galleries with ladders run along each floor, long chains hang down from beams at the top, and a big wooden winch with a basket lift stands against the wall. High above, the rim of the pit is only a ring of open sky.",
+    "light": "weak, even daylight from the open top, reddish-brown shade in the barred holes"
+   }
+  },
+  "curios": {
+   "Box in mud bricks": {
+    "title": "A stack of mud bricks, chest-high to a grown person.",
+    "before": "a neat stack of big, rough, yellow-brown mud bricks with bits of straw in them, laid crosswise on each other in six rows, as high as a person's chest. One thick brick in the middle of its front has the corner of a small locked iron box sticking out of it, baked in tightly.",
+    "after": "the same stack of mud bricks in the same place, the one thick brick in the middle of its front broken open and hollow like an empty shell, crumbs of dry mud at the foot of the stack, and no box anywhere.",
+    "height": 0.95
+   },
+   "Giant desert rose": {
+    "title": "A flower of sand crystals, chest-high to a grown person.",
+    "before": "a stone flower as big as a cartwheel, made of dozens of thin, flat, golden-brown sand crystals that cross each other like the petals of a rose, sparkling along their edges. It stands upright on a thick, round stone stump in a small heap of yellow sand.",
+    "after": "the same small heap of yellow sand in the same place with only the thick, round, golden-brown stone stump sticking out of it, knee-high, with short broken edges where the petals sat, and no petals anywhere.",
+    "height": 0.95
+   },
+   "Palm wood door": {
+    "title": "A palm-wood door in a mud-brick frame, nearly twice as high as a grown person.",
+    "before": "A thick frame of yellow-brown mud bricks with one square pillar at its far end and one at its near end and a beam across the top. In it hangs a heavy door of rough, fibrous palm-wood planks, shut, and across its middle sits a big wooden lock, a carved bar as long as an arm in a wooden case, which reaches into the frame.",
+    "after": "The same mud-brick frame with the same two pillars. The same palm-wood door has swung wide open on its hinges and stands folded back against the far pillar, the long wooden lock lying on the ground at its foot, and the way through the frame is free.",
+    "height": 1.8
+   }
+  }
+ },
+ "q166": {
+  "rooms": {
+   "Fighters' small cells": {
+    "words": "A long, low, dark brick vault with a row of eight tiny stone cells along its back wall. Each has a low arched opening with an iron grating pushed up, and in each there is just room for a narrow bed of yellow straw, a clay jug and a nail in the wall, on which a dented bronze helmet or a wooden sword hangs. Scratched pictures of fighters and lions cover the stone between the cells, and thick grey arches hold up the vault.",
+    "light": "two small torches between the cells, the ends of the vault in deep brown shade"
+   },
+   "Crumbling arena": {
+    "words": "A round arena of old yellow stone. Behind the sand a high, smooth wall with faded red paint curves around, with one big barred gate in its middle, and above it broken rows of stone seats rise like stairs, tier upon tier, up to a ring of half-fallen arches against the sky. Grass, poppies and small fig trees grow between the seats, a stone emperor without a head stands in the box of honour, and a rusty chariot leans at the wall.",
+    "light": "even, mild daylight, soft shade under the ring of arches"
+   }
+  },
+  "curios": {
+   "Old arena lion": {
+    "title": "An old lion lying down, waist-high to a grown person.",
+    "before": "a big old lion with a shaggy, grey mane, a few scars and tired golden eyes, lying on its belly like a statue, its head raised. Between its two heavy front paws it guards a small treasure box of polished gold.",
+    "after": "the same old grey-maned lion in the same place, its chin resting on its crossed front paws, its eyes closed in comfort, purring with a small smile, and no golden box anywhere.",
+    "height": 0.75
+   },
+   "Tired gladiator": {
+    "title": "A dragonkin woman on a bench.",
+    "before": "a grown, muscular dragonkin woman with a woman's face, two short red horns, dark red scales on her arms, a scaled red tail and short copper hair, in a gladiator's brown leather armour with a skirt of straps and high sandals, sitting on a low stone bench. A white bandage is wound around one shoulder, a bronze helmet with a red crest lies in her lap, and she looks up tiredly, asking for help.",
+    "after": "the same woman with the same face, horns, scales and armour, standing upright in front of the same bench with a broad smile, the bronze helmet under one arm, a short sword held high in her other hand, no bandage on her shoulder."
+   },
+   "Wall of old shields": {
+    "title": "A wall of rusty shields between two pillars, nearly twice as high as a grown person.",
+    "before": "Two round, worn stone pillars, one at the far end and one at the near end. Between them a high wall is made of dozens of old, rusty, dented shields, round ones and square ones, overlapping like scales and nailed together with big iron nails, up to the tops of the pillars, without a gap.",
+    "after": "The same two stone pillars with the same rusty shields still fixed to each of them, one part of the wall at the far end and one at the near end. The middle shields have fallen and lie in a flat pile at the foot of the far part, and a wide gap down to the ground is open between the two parts.",
+    "height": 1.85
+   }
+  }
+ },
+ "q167": {
+  "rooms": {
+   "Grand auction room": {
+    "words": "A grand, high hall with a stage at its back between heavy golden curtains tied back with thick cords. Above the stage a giant golden hammer hangs from the ceiling on two chains, as long as a wagon. In front of the stage, still far behind the open floor, stand rows of chairs with red velvet seats and golden backs, and a high carved wooden desk. Boxes with red curtains and little lamps run along the side walls, and crystal chandeliers sparkle under a painted ceiling.",
+    "light": "rich warm light from the crystal chandeliers, the boxes at the sides in red shade"
+   }
+  },
+  "curios": {
+   "Barrel organ": {
+    "title": "A painted barrel organ on wheels, a little higher than a grown person.",
+    "before": "a barrel organ in a carved wooden case, painted red, blue and gold with flower garlands, with a row of brass pipes and a big crank at its side, standing on two tall wheels and one wooden leg, a little higher than a person. In the middle of its front is a little closed glass door, and behind it stands a small locked box.",
+    "after": "the same painted barrel organ in the same place on the same wheels, the little glass door in the middle of its front standing wide open, and the small compartment behind it dark and empty, no box anywhere.",
+    "height": 1.2
+   },
+   "Weighing chair": {
+    "title": "A big scale with an iron chair and a pan of gold, more than one and a half times as high as a grown person.",
+    "before": "a big scale: a thick iron post on a wide, heavy foot with a long iron beam across its top. From one end of the beam an empty, heavy iron chair with a high back hangs on four chains, down on the ground. From the other end a round brass pan heaped with gold coins hangs on three chains, high in the air.",
+    "after": "the same scale in the same place with the same iron chair hanging from the one end of the beam and standing on the ground again, and the same brass pan hanging high in the air from the other end, tilted a little, quite empty, with not one coin.",
+    "height": 1.7
+   },
+   "Coin slot gate": {
+    "title": "A barred gate with a big coin slot, twice as high as a grown person.",
+    "before": "Two square stone posts with golden caps, one at the far end and one at the near end, and between them a high, closed gate of thick black iron bars. In the middle of the gate sits a square brass lock box as big as a cupboard door, with one long, wide, empty slot in it, and above the slot a round relief of a coin as big as a plate shows what belongs in it.",
+    "after": "The same two stone posts with the same golden caps. The same barred gate with its brass lock box has swung wide open and stands folded back against the far post, and the whole way between the posts is free.",
+    "height": 1.95
+   }
+  }
+ },
+ "q168": {
+  "rooms": {
+   "Giant's cell": {
+    "words": "A prison cell as big as a church, built of huge, rough, dark stone blocks. A row of iron bars as thick as tree trunks stands across one side at the back, with a barred door as high as a tower. On the back wall two giant iron shackles hang open on chains whose links are as big as cartwheels, and deep scratches run through the stones beside them. A stone bench like a wall, a wooden bowl as large as a pond and a small barred window high up complete it.",
+    "light": "thin grey light from the high window, one fire basket beside the bars, deep blue-grey shade"
+   }
+  },
+  "curios": {
+   "Hollow iron ball": {
+    "title": "A big iron ball with a crack, waist-high to a grown person.",
+    "before": "a prisoner's black iron ball, as big as a barrel, with a thick iron ring on its top and a few links of heavy chain hanging from the ring to the ground. A wide, jagged crack runs all around its middle, and in the widest place one sees that it is hollow and that a small brass box is hidden inside.",
+    "after": "the same iron ball in the same place, split into two hollow half balls that lie side by side and touch, open upwards like two bowls, one still with the ring and the chain, both empty, and no box anywhere.",
+    "height": 0.7
+   },
+   "Corrupt guard": {
+    "title": "A barred gate with a guard leaning on it, twice as high as a grown person.",
+    "before": "A high, closed gate of thick iron bars between two square stone posts, one at the far end and one at the near end. In front of its middle a grown, plump, upright human man with a round face and a thin black moustache, in a dark blue guard's uniform with a peaked cap and a big ring of keys on his belt, leans on the bars with one shoulder, facing the heroes. He whistles innocently and holds one open hand out for money.",
+    "after": "The same two stone posts. The same gate has swung wide open and is folded back against the far post. The same man with the same face and clothes stands close beside the near post, his hands behind his back, and looks up into the air, away from the free way, as if he saw nobody.",
+    "height": 1.95
+   }
+  }
+ },
+ "q169": {
+  "rooms": {
+   "Olive tree steps": {
+    "words": "Broad white marble steps climb a green hill at the back, between two rows of old olive trees with twisted grey trunks and silver leaves, up to the white columns of a round temple. Beside the foot of the steps stand three empty carts with wooden cages on them, their doors open, and a stone basin with water. White statues of robed women with bird cages in their hands stand on low walls along the steps, and lavender grows between the stones.",
+    "light": "clear, even southern daylight, silvery shade under the olive trees"
+   },
+   "Goddess behind bars": {
+    "words": "A golden statue of a seated goddess, as high as a house, with a calm face, a crown of keys and one hand open on her knee, sits inside a giant round iron cage that reaches up to a dome of white and gold marble. Through a round opening in the dome a wide, soft light falls on her from above and lays the shine of her gold on the bars. White columns with golden bands stand around the cage, and hundreds of little empty bird cages hang between them on chains.",
+    "light": "soft light falling from the opening in the dome onto the gold, calm shade behind the columns"
+   }
+  },
+  "curios": {
+   "Cage in a cage": {
+    "title": "Three iron cages inside each other, a little higher than a grown person.",
+    "before": "three square iron cages, one inside the other: a big one of thick black bars, a little higher than a person, in it a middle one of silver-grey bars, and in that a small one of golden bars. All three doors are at the front and shut, each with its own padlock, and in the smallest cage sits a small locked box.",
+    "after": "the same three cages one inside the other in the same place, their three doors at the front all standing wide open one behind the other, so that one looks into the smallest golden cage, which is empty, and no box anywhere.",
+    "height": 1.2
+   },
+   "Silver dove house": {
+    "title": "A little dove house on a pole, nearly twice as high as a grown person.",
+    "before": "a little white-painted wooden dove house with a pointed blue roof and one wide, arched opening, on top of a thick white pole that stands in a wooden cross on the ground, together nearly twice as high as a person. In the opening lies a round straw nest heaped full of long feathers of shining pure silver, some hanging out over the edge.",
+    "after": "the same white dove house on the same pole in the same place, only the round nest of plain yellow straw lying in its arched opening, and not one silver feather left.",
+    "height": 1.75
+   },
+   "Heap of broken gods": {
+    "title": "A heap of broken marble statues between two pillars, nearly twice as high as a grown person.",
+    "before": "Two white marble pillars, one at the far end and one at the near end. Between them broken statues of gods are piled up to a high, closed heap: big bearded marble heads, bent marble arms, a folded wing, a hand with a lyre, pieces of robes, all of clean white stone, wedged into each other from pillar to pillar.",
+    "after": "The same two white pillars in the same places. The broken white marble pieces are stacked neatly, one stack of heads and robes leaning against the far pillar and one stack of arms and wings against the near pillar, and the wide way between the two stacks is free.",
+    "height": 1.8
+   }
+  }
+ },
+ "q170": {
+  "rooms": {
+   "Red tent street": {
+    "words": "A crooked street of tall red tents, close beside each other, with pointed roofs and golden tips like flames. Over every entrance hang small black oil lamps with thin smoke and strings of jingling silver chains, and behind the half-open curtains one sees carpets, glass jars with coloured lights and heaps of masks. A black stone fountain with horned stone faces stands where the street bends, and the points of more tents and dark, jagged rocks rise far behind.",
+    "light": "dull, even reddish daylight, small lamp flames in the dark entrances"
+   },
+   "Silk palace above lava": {
+    "words": "A palace made of black silk stretched over tall golden poles, with many pointed roofs, long flying banners and a wide entrance held open by golden cords, stands on a high rock at the back. Below and behind that rock a burning sea of orange lava spreads to the far edge, with black crags in it. A stair of dark glassy stone leads up to the palace between iron fire bowls, golden cages hang from curved poles beside it, and the silk glimmers red along its folds.",
+    "light": "an even red-orange glow from the lava sea, the black silk in deep violet shade"
+   }
+  },
+  "curios": {
+   "Three little boxes": {
+    "title": "Three boxes on a small table, chest-high to a grown person.",
+    "before": "a small black wooden table with four curved legs, and on it three little boxes in a row. The middle one is a beautiful golden treasure box with a red jewel and a lock. The two beside it are ugly, warty brown wooden boxes with small angry yellow eyes, their lids half open, showing rows of pointed teeth.",
+    "after": "the same black table in the same place with only the same two ugly brown boxes with teeth on it, one at each side, their lids shut and a crumb between their teeth, and an empty place between them, no golden box anywhere.",
+    "height": 0.95
+   },
+   "Demon's contract": {
+    "title": "An orc woman at a table with a living contract.",
+    "before": "a grown, sturdy orc woman with green skin, small tusks and a dark braid, in a simple blue dress with a brown apron, sitting on a stool at a small wooden table. A long, glowing red sheet of parchment has wound itself around one of her arms from the wrist to the shoulder like a snake and pulls at it. Frightened, she stretches out her other hand for help.",
+    "after": "the same woman with the same face, braid and clothes, sitting on the same stool at the same table and laughing, both her arms free, the red parchment lying before her on the table, dull and torn into two halves."
+   },
+   "Soul toll collector": {
+    "title": "A demon woman before a red iron gate, twice as high as a grown person.",
+    "before": "A high gate of red-painted iron bars with flame-shaped points hangs closed between two black stone posts, one at the far end and one at the near end. Before its middle stands a grown, slender, upright demon woman with a woman's face, violet skin, two long curved black horns and black hair, in a strict, high-collared dark red uniform coat, facing the heroes. She holds out an empty glass jar with one hand and waits.",
+    "after": "The same two black posts. The same red gate has swung wide open and is folded back against the far post. The same woman with the same face, horns and coat stands close beside the near post and smiles tenderly at a small, glowing green light in the glass jar, which she holds up in both hands, and the way through is free.",
+    "height": 1.95
+   }
+  }
+ }
+}

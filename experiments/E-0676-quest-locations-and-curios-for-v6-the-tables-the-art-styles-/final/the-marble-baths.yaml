@@ -7,6 +7,9 @@ rooms:
   ground: Hard packed snow
   cover: outdoors
   holds: [fight, curio]
+  picture: q072-r1
+  words: "A mountain slope deep in snow, with a wide road climbing away up it in one long curve between drifts as high as houses. White marble pillars stand along both sides of the road in pairs, each carrying a wide bowl with a purple flame, and long icicles hang from their edges. High above, at the end of the curve, a big white marble dome with thin columns sits on a cliff, steam rising from it, and behind it stand sharp blue and white peaks."
+  light: "soft, even, cool daylight on the snow, small purple glows around the fire bowls"
 - name: Bathhouse front
   concept: "The front of a grand marble bathhouse with golden domes, steam rising from its roof and long icicles on its columns."
   ground: Cleared marble paving
@@ -64,6 +67,9 @@ rooms:
   ground: Wet white marble
   cover: outdoors
   holds: [fight, boss]
+  picture: q072-r12
+  words: "White marble baths high in the mountains. Round pools of steaming turquoise water rise one above the other at the back like a great staircase of bowls, thin sheets of water falling from each into the next. Slim white columns with purple silk between them stand around the highest one, and marble statues of swans sit on the rims. Behind the pools stretches a wide white sea of clouds, with snowy peaks standing out of it like islands."
+  light: "clear, soft, even mountain daylight, pearly shade in the steam"
 curios:
 - name: Thrall with a coin bowl
   concept: "A blank-eyed elf man in a white tunic and a silver collar, sitting behind a small table with a big bowl of gold coins."
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Hot spring, Snowy bath road]
   after: "It leans back in the tub with closed eyes and its arms over the edge, and the box is gone."
+  picture: q072-c1-1
+  words: {title: "A white monkey in a steaming wooden tub, as high as a grown person's chest.", before: "a round wooden bath tub with two iron hoops, full of steaming water, and in it, up to its chest, a big white long-haired monkey with a red face. With both hands it holds a small locked wooden box firmly on top of its wet head, looking very pleased with itself.", after: "the same white monkey with the same red face in the same steaming tub, leaning back with closed eyes and a blissful look, both arms hanging over the rim, nothing on its head and no box anywhere."}
 - name: Half-frozen climber
   concept: "A wolfkin woman with a rope and an ice axe, white with frost and shivering on a rock, who came to free her brother."
   kind: person
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Hot spring, Snowy bath road]
   after: "It is a bare grey stump of rock, with no crystals and no steam."
+  picture: q072-c1-2
+  words: {title: "A chimney of rock as high as a grown person.", before: "a narrow, upright chimney of rough rock, as high as a person, with a hole at its top out of which a small white cloud of steam rises. It is covered from its foot to its rim with thick shining purple salt crystals, pointed and many-sided, like a coat of jewels.", after: "the same chimney of rock in the same place, now a bare, rough, grey stump with pale scars all over it, no crystal and no steam."}
 - name: Perfume cart
   concept: "A small golden cart with two shelves of perfume bottles in every colour, each with a silk bow around its neck."
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Bathhouse front, Boiler cellar, Cold pool]
   after: The bronze door stands wide open in its marble frame.
+  picture: q072-w1
+  words: {title: "A round-topped bronze door in a marble frame, almost twice as high as a grown person.", before: "Two thick white marble posts, one at the far end and one at the near end, joined at the top by a round marble arch. The heavy bronze door between them is shut, green at its edges and set with big rivets. Three bronze wheels with spokes, like the wheels of a boiler, sit one above the other on its middle, joined by thick bolts that reach into the marble on both sides.", after: "The same two marble posts with the same round arch. The bronze door with its three wheels stands wide open, swung back on its hinges against the far post, its bolts drawn in, and the whole way between the posts is free."}

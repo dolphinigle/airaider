@@ -2,8 +2,9 @@
 """E-0676: THE FIRST SET (the designer: two rooms, one of them the boss's, and three curios for each location). DRAWING.md says how to use it, for this set and for everything else.
 first.py pick               which five things of each location are drawn first -> first.json (kept once written; a drawn picture is always preferred)
 first.py show q017 ..       what a writer of picture words needs to know about these places
+first.py check FILE.json ..  what is wrong with them
 first.py put FILE.json ..   the written words into final/*.yaml and the prompts into prompts/ (words/*.json: {"q017": {"rooms": {name: {words, light}}, "curios": {name: {title, before, after, [height: of the whole left picture, in grown persons; a person curio needs none], [people, slant]}}}})
-first.py draw N q017 ..     draws what is not drawn yet, N at once (on the ChatGPT subscription); stops by itself when three in a row bring nothing
+first.py draw N q017 q018-w1 ..     draws what is not drawn yet, N at once (on the ChatGPT subscription); stops by itself when three in a row bring nothing
 first.py look q017 ..       cuts the sheets and lets Haiku look at every picture; first.py left: how many are still to draw"""
 import json, sys, re, os, glob, collections, subprocess, threading, time, final as F
 from concurrent.futures import ThreadPoolExecutor
@@ -38,6 +39,32 @@ def show(ids):
         for (p, x, pic), what in zip(T, ('ROOM', 'BOSS ROOM', 'LOOT BOX', 'PRIZE', 'BARRIER')):
             if drawn(x): continue
             print(f"- {what} {x['name']}: {x['concept']}" + (f" [ground: {x['ground']}; {x['cover']}]" if p == 'rooms' else f" ({x['kind']}; {', '.join(x['holds'])}; {'; '.join(s[0] + ' ' + s[1] for s in x['skills'])}) AFTER: {x['after']}"))
+def check(fs):   # a writer's file against the rows and the rules; prints only what is wrong
+    bad = 0
+    for w in fs:
+        W = json.load(open(w))
+        for c, v in W.items():
+            f, d, T = rows(c); B = []; want = {(p, x['name']) for p, x, _ in T if not drawn(x)}; have = {(p, n) for p in ('rooms', 'curios') for n in v.get(p, {})}; B += [f'missing {n}' for n in want - have] + [f'not asked for {n}' for n in have - {(p, x['name']) for p, x, _ in T}]
+            for i, (p, x, pic) in enumerate(T):
+                t = v.get(p, {}).get(x['name'])
+                if not t or drawn(x): continue
+                n = lambda k: len(str(t.get(k, '')).split()); say = lambda m: B.append(f"{x['name']}: {m}"); all_ = ' '.join(str(z) for z in t.values())
+                if p == 'rooms':
+                    if set(t) != {'words', 'light'}: say('fields'); continue
+                    if not 35 <= n('words') <= 95: say(f"{n('words')} words")
+                    if not 4 <= n('light') <= 28: say('light: a phrase of 4 to 28 words')
+                    if re.search(r'\b(bright|brilliant|dazzling)\b', t['light']): say('light: not "bright"')
+                    if x['cover'] == 'outdoors' and re.search(r'\b(sunbeams?|beams?|shafts?|sunset|sunrise|dawn|dusk|moonlight|noon)\b', t['light']): say('light: outdoors no beams and no hour')
+                    if re.search(r'(seen|viewed|view) from (a|the) [\w ]{0,20}(ledge|balcony|edge)', t['words']): say('never "seen from a ledge"')
+                else:
+                    if set(t) - {'title', 'before', 'after', 'height', 'people', 'slant'} or not all(t.get(k) for k in ('title', 'before', 'after')): say('fields'); continue
+                    if not 18 <= n('before') <= 95 or not 10 <= n('after') <= 80: say(f"before {n('before')}, after {n('after')} words")
+                    if 'height' in t and not .2 <= t['height'] <= 3 or 'height' not in t and (i == 4 or x['kind'] != 'person'): say('height')
+                    if i == 4 and re.search(r'\b(left|right|road|path)\b', (t['before'] + ' ' + t['after']).lower()): say('barrier: no left, right, road or path; say far end and near end')
+                if re.search(r'\b(child|children|kid|baby|babies|boy|girl|cub|puppy|kitten|chick|toddler)s?\b', all_.lower()): say('no children, no animals\' young')
+                if '\u2014' in all_: say('no long dash')
+            if B: bad += len(B); print(c, d['location'], '|', '; '.join(B))
+    print(sum(len(json.load(open(w))) for w in fs), 'places,', bad, 'faults')
 def put(fs):
     import trial; js = lambda t: json.dumps(t, ensure_ascii=False); n = 0; HT = json.load(open('final/heights.json'))
     for w in fs:
@@ -53,7 +80,7 @@ def put(fs):
     json.dump(HT, open('final/heights.json', 'w'), indent=1); print(n, 'rows have their words')
 sheets = lambda c: list(dict.fromkeys(sheet_of(pic) for _, x, pic in rows(c)[2]))
 def draw(n, ids):
-    todo = [s for c in ids for s in sheets(c) if os.path.exists(f'prompts/{s}.txt') and not os.path.exists(f'raw/pics/{s}.png')]; bad = [0]; lock = threading.Lock(); t0 = time.time(); print(len(todo), 'to draw', flush=True)
+    todo = [s for c in ids for s in ([c] if '-' in c else sheets(c)) if os.path.exists(f'prompts/{s}.txt') and not os.path.exists(f'raw/pics/{s}.png')]; bad = [0]; lock = threading.Lock(); t0 = time.time(); print(len(todo), 'to draw', flush=True)
     def go(s):
         if bad[0] >= 3: return
         o = subprocess.run(['bash', 'draw.sh', s], capture_output=True, text=True).stdout.strip()
@@ -83,4 +110,4 @@ def left():
         for s in {sheet_of(pic) for (_, x, pic), k in zip(T, done) if not k}: n['rooms' if '-r' in s else 'curio sheets'] += 1
     print(dict(n), 'in all', sum(n.values()), '| places without all their words', w)
 if __name__ == '__main__':
-    a = sys.argv[1:]; {'pick': pick, 'left': left}[a[0]]() if len(a) == 1 else draw(int(a[1]), a[2:]) if a[0] == 'draw' else {'show': show, 'put': put, 'look': look}[a[0]](a[1:])
+    a = sys.argv[1:]; {'pick': pick, 'left': left}[a[0]]() if len(a) == 1 else draw(int(a[1]), a[2:]) if a[0] == 'draw' else {'show': show, 'check': check, 'put': put, 'look': look}[a[0]](a[1:])

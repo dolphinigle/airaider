@@ -32,7 +32,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q209-r3",
+   "words": "A long, low passage inside a burial mound, between two rows of rough grey stone slabs that lean towards each other and carry flat roof stones. On every slab one huge spiral is painted in white, each a little different, like a row of big sleepy eyes, growing smaller and smaller into the depth. Small clay lamps, white deer skulls and bowls of dried flowers stand at the foot of the slabs, and thin roots hang down between the roof stones.",
+   "light": "faint light from the small clay lamps, the white spirals pale in the dark"
   },
   {
    "name": "Drum room",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q209-r12",
+   "words": "A high, round chamber with a giant face of red-brown clay filling its back wall from the ground to the roof: a broad old man's face with closed, heavy eyelids, a wide nose and rows of white dots painted on its cheeks and brow. Its mouth is wide open like a cave, and a tall blue fire burns inside it. Tall clay jars with lids stand in niches all around the wall, and long strings of shells, beads and feathers hang from the roof.",
+   "light": "cold blue firelight from the open mouth, the high roof and the niches in black shade"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Room of painted bones",
     "White spiral passage"
    ],
-   "after": "The painted hide lies open like a blanket, and there is nothing in it."
+   "after": "The painted hide lies open like a blanket, and there is nothing in it.",
+   "picture": "q209-c1-1",
+   "words": {
+    "title": "A fat bundle of painted hide, higher than a grown person's knee.",
+    "before": "a fat, round bundle of thick brown buffalo hide, painted on the outside with red horses, white hands and blue zigzags, laced up tightly with many crossed leather cords. Between two of the cords the corner of a small wooden box with a lock sticks out at the front.",
+    "after": "the same painted hide spread out open on the ground like a wide blanket, a little wavy, its edges curled up, with the red horses, white hands and blue zigzags on it, the loose cords lying across it, and nothing in it."
+   },
+   "height": 0.65
   },
   {
    "name": "Drummer who cannot stop",
@@ -302,7 +315,14 @@
     "White spiral passage"
    ],
    "after": "The post is bare, and nobody grumbles any more.",
-   "classic": "magic mask"
+   "classic": "magic mask",
+   "picture": "q209-c1-2",
+   "words": {
+    "title": "A golden mask on a carved post, a little higher than a grown person.",
+    "before": "a thick, carved wooden post on a flat foot, painted with red and black rings. On its top sits a big, living golden mask of a frowning man's face, with a crown of golden rays, thick golden brows and two big shining green emeralds for eyes. Its golden lips are pushed out and open, as if it grumbled to itself.",
+    "after": "the same carved wooden post on the same foot with the same red and black rings, bare, with only a short wooden peg on its top, and no mask anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Shaman's medicine bag",
@@ -454,7 +474,14 @@
     "White spiral passage",
     "Under the mound tree"
    ],
-   "after": "The doorway is free, and he stands beside it with a friendly smile, pointing in."
+   "after": "The doorway is free, and he stands beside it with a friendly smile, pointing in.",
+   "picture": "q209-w1",
+   "words": {
+    "title": "A stone doorway filled by the ghost of an old chief, more than one and a half times as high as a grown person.",
+    "before": "A heavy doorway of two rough upright stones, one at the far end and one at the near end, with a long flat stone across their tops. The ghost of a broad old grown human man, a chief, stands upright and whole in it and fills it from side to side: see-through, pale blue and softly glowing, with a stern wide face, long white braids, a crown of feathers and a fringed robe down to his feet, his arms crossed, facing the heroes.",
+    "after": "The same stone doorway, dark, empty and free to walk through. The same ghost with the same face, white braids, feather crown and robe stands close beside the far stone, just as tall as before, with a friendly smile, one hand pointing into the doorway."
+   },
+   "height": 1.7
   }
  ]
 }

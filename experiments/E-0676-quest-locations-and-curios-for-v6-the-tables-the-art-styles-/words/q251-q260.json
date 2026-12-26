@@ -1,0 +1,310 @@
+{
+ "q251": {
+  "rooms": {
+   "Fairground": {
+    "words": "A dark carnival in a forest clearing. A row of crooked wooden game stalls with black and purple striped awnings stands across the back, hung with stuffed toys, masks and tin targets. Behind them rises a great wheel of black iron with red swinging seats and small coloured lamps along its rim. Pointed striped tents lean at both sides, chains of paper lanterns are strung from pole to pole, and bare black trees stand all around.",
+    "light": "dull, even, grey daylight, with the small warm glow of red and yellow lamps"
+   },
+   "Giant carnival organ": {
+    "words": "A carnival organ as big as a house, filling the back of a dark clearing. Rows of golden pipes rise in the middle like a crown, higher at the centre, above a front of red and black carved wood with golden scrolls. Along a ledge in it stands a row of painted wooden devil musicians with drums, bells and trumpets. In the very middle gapes a big round carved mouth with golden teeth, glowing red inside, and black trees close in behind.",
+    "light": "soft, dull, even daylight, a deep red glow from the mouth of the organ on the golden pipes"
+   }
+  },
+  "curios": {
+   "Carousel horse with a box": {
+    "title": "A black wooden carousel horse on a golden pole, nearly twice as high as a grown person with its pole.",
+    "before": "a black carved wooden carousel horse with a red and gold saddle, stuck on a twisted golden pole that goes down through its body into a heavy round golden foot. It is alive: it rears on its hind legs, tosses its wooden mane, rolls its red glowing eyes and blows steam from its nostrils. A small locked box is tied to its saddle with two leather straps.",
+    "after": "the same black wooden horse on the same golden pole and foot, stiff and still in the usual galloping pose, its painted eyes dull, no steam, the saddle empty and two loose leather straps hanging down from it.",
+    "height": 1.75
+   },
+   "Toffee apple cart": {
+    "title": "A little red cart full of toffee apples, chest-high to a grown person.",
+    "before": "a little red wooden cart with two yellow wheels and a wooden prop at its front, so that it stands level, as high as a person's chest. Its flat top is heaped with dozens of shining red toffee apples, each on its own wooden stick. On just three of them, at the front, a small white skull is painted.",
+    "after": "the same red cart in the same place, its flat top bare but for three shining red toffee apples on sticks, each with a small white skull painted on it.",
+    "height": 0.95
+   },
+   "Circus strongman": {
+    "title": "A circus strongman with a long barbell between two posts, nearly one and a half times as high as a grown person.",
+    "before": "Two thick wooden posts, striped red and white, one at the far end and one at the near end. Between them stands a huge, bald, muscular grown man with a big black curled moustache, in a spotted leopard skin over one shoulder and long dark tights, upright, facing the heroes. He holds a very long iron barbell level in front of his chest, and its two big round iron weights press against the two posts and bar the whole way.",
+    "after": "The same two striped posts. The same man with the same moustache and leopard skin stands in the same place, beaming with pride, both arms stretched up, and holds the long barbell high above his head, higher than the posts, so that the way under it on both sides of him is free.",
+    "height": 1.4
+   }
+  }
+ },
+ "q252": {
+  "rooms": {
+   "Cauldron cave": {
+    "words": "A round cave of black, sooty rock with seven big iron cauldrons in a half circle at its back, each hanging on a thick chain over its own crackling green fire. Pale green steam rises from all of them and gathers into one thick, slow cloud under the roof. Crooked wooden shelves with jars, dried roots and stone bowls are fixed to the walls, bundles of herbs hang from iron hooks, and long wooden ladles lean against the rock.",
+    "light": "flickering green light from the seven fires, the walls in soft black and brown shade"
+   },
+   "Black stone throne": {
+    "words": "The bald top of a mountain. A throne of rough black stone as high as a tower stands at the back in the middle, its back split at the top into two points like horns, with worn steps leading up to its seat. Tall bonfires of whole tree trunks roar in a wide half ring around it, sparks flying up. Jagged black rocks and a few dead, wind-bent trees stand behind them, and dark, empty mountain ridges lie beyond.",
+    "light": "dull, even daylight, the warm orange glow of the bonfires on the black stone"
+   }
+  },
+  "curios": {
+   "Box in the oven": {
+    "title": "A black iron oven with a box in its fire, as high as a grown person with its pipe.",
+    "before": "a fat black iron oven on four curved feet, with a short stovepipe on top, together as high as a person. Its big round-topped door stands open, and in the orange fire inside sits one small locked iron box, glowing red-hot all over, in the middle of the flames like a loaf of bread.",
+    "after": "the same black iron oven in the same place with its door hanging open, only burning logs and orange flames inside, and no box.",
+    "height": 1.1
+   },
+   "Flying broom": {
+    "title": "A flying broom tied to a big stone, one and a half times as high as a grown person.",
+    "before": "a witch's broom with a shining silver handle and a thick bundle of brown twigs, bucking wildly in the air like a horse, its handle pointing steeply up, its twigs spread and flying. A tight rope is knotted around the middle of the handle and runs straight down to a big, round, grey, knee-high stone, around which it is tied twice.",
+    "after": "the same big grey stone in the same place, with the loose rope lying over its top and trailing on the ground beside it, and no broom.",
+    "height": 1.45
+   },
+   "Witch at the gate": {
+    "title": "A gate of black thorns with an old witch in front of it, nearly twice as high as a grown person.",
+    "before": "A tall gate woven of thick black thorn branches with long spikes, shut tight between two black, twisted thorn trunks, one at the far end and one at the near end. In front of it, close to the near trunk, an old woman with a long nose, long white hair, a black dress and a tall pointed black hat sits upright on a three-legged stool, facing the heroes with a strict look, one hand held up to stop them, the other pointing at her own pointed hat.",
+    "after": "The same two thorn trunks, the two halves of the thorn gate swung wide open against them, and a free way between them. The same old woman with the same face, dress and pointed hat sits on the same stool beside the near trunk and waves the heroes through with a wide grin.",
+    "height": 1.8
+   }
+  }
+ },
+ "q253": {
+  "rooms": {
+   "Wall of cell doors": {
+    "words": "A straight, towering wall of dark red rock at the back of a prison pit, with iron cell doors in five long rows, one above the other, each with a small barred window. Crooked wooden ladders, narrow iron galleries and zigzag iron stairs join the rows, long chains hang down from winches at the top, and small lanterns burn beside some of the doors. Far above the wall ends, and a strip of open sky shows.",
+    "light": "pale, even daylight from far above, small warm spots from the lanterns"
+   },
+   "Frozen hell": {
+    "words": "The bottom of a gigantic pit, a cavern of blue ice. Its back wall is one towering frozen wave, and in the clear blue ice are stuck black iron chains with links as big as wagons, broken iron doors and rows of huge curved horns. Pillars of ice rise like frozen waterfalls at both sides, long icicles hang from the dark, and at the foot of the wall the frozen ground is heaped with blue broken blocks.",
+    "light": "cold blue light shining out of the depth of the ice, black shade under the roof"
+   }
+  },
+  "curios": {
+   "Box with an iron ball": {
+    "title": "A small box on a stool, chained to an iron ball, hip-high to a grown person.",
+    "before": "a small locked wooden box sitting on a rough three-legged wooden stool, together as high as a person's hip. An iron shackle is closed tightly around the middle of the box, and a short thick chain runs from it down to a round black iron ball, as big as a pumpkin, which lies on the ground right in front of the stool.",
+    "after": "the same stool in the same place, quite empty, and the same black iron ball lying in front of it with its thick chain loose beside it, the open shackle at the chain's end.",
+    "height": 0.75
+   },
+   "Seller of false keys": {
+    "title": "A sly wolfkin man with keys in his coat.",
+    "before": "a grown, lean wolfkin man with a sly human face, brown wolf ears, shaggy brown hair, a short beard and a bushy wolf tail, in a long, worn, dark green coat. He holds the coat wide open with both hands and winks, and on its red lining hang rows and rows of iron and brass keys, about fifty, on little hooks.",
+    "after": "the same man with the same face, hair and coat, standing with a sour face, his wrists in iron shackles in front of him and his ankles in iron shackles joined by a short chain, a key still in his fingers, and dozens of keys scattered on the ground around his feet."
+   },
+   "Imp with a calendar": {
+    "title": "A closed gate of red bars with a little imp in front of it, twice as high as a grown person.",
+    "before": "A tall gate of thick red iron bars, shut tight between two square black stone posts, one at the far end and one at the near end. In front of it stands a little old red imp, only as high as a person's waist, with small horns, a grey goatee, a thin tail and a black jailer's cap and jacket, upright, facing the heroes. He points sternly at a big paper calendar hung on the bars, a sheet with rows of small empty squares and one red ring.",
+    "after": "The same two stone posts, both halves of the red gate swung wide open against them, the calendar hanging on one of the halves, and a free way between them. The same little imp stands beside the near post, smiles politely and waves the heroes through with his black cap.",
+    "height": 2.0
+   }
+  }
+ },
+ "q254": {
+  "rooms": {
+   "Bedroom with a boat bed": {
+    "words": "A rich palace bedroom with a golden bed at its back, shaped like a boat, with a high curled bow and stern and a mast in its middle, from which blue silk curtains swell like sails. White pillows are heaped in it like foam. Blue and silver waves are painted all around the walls, with golden fish and mermaids among them, a round window with coloured glass sits above the bed, and shell-shaped golden chairs and tall mirrors stand at both sides.",
+    "light": "warm light from golden wall candles, soft blue shade in the silk curtains"
+   },
+   "Boat throne hall": {
+    "words": "A vast palace hall of dark red marble. Behind the open floor a straight canal of black, still water runs away into the depth between two rows of black columns, and at its far end lies a huge black boat with a high iron prow like a crooked claw. On its deck stands a devil's throne of black and gold with two curved horns, under a canopy of red velvet. Long red banners and golden chandeliers hang from the painted ceiling.",
+    "light": "dim golden light from hundreds of candles, long red and golden reflections on the black water"
+   }
+  },
+  "curios": {
+   "Giant powdered wig": {
+    "title": "A giant white wig on a wooden stand, half as high again as a grown person.",
+    "before": "a giant wig of white powdered hair, by itself as tall as a person, piled up in rows of thick round curls with two pale blue ribbons and long ringlets at its sides, sitting on a plain round-headed wooden wig stand with a flat foot. High up between the curls the corner of a small locked iron box peeps out.",
+    "after": "the same giant white wig on the same wooden stand, with a big, dark, round hole in the middle of its curls, a few loose curls hanging down around the hole, and no box in it.",
+    "height": 1.45
+   },
+   "Golden lace pillow": {
+    "title": "A round lace pillow on a wooden stand, chest-high to a grown person.",
+    "before": "a thick, round pillow of dark blue velvet, tilted forward on a slim wooden stand with three legs, as high as a person's chest. On it lies a half-finished, delicate, wide piece of lace made of shining gold thread, held with many small pins, and from its lower edge dozens of gold threads run to little wooden bobbins that hang over the front of the pillow.",
+    "after": "the same blue velvet pillow on the same wooden stand, bare, with only five or six small pins sticking in it, and no lace, no thread and no bobbins.",
+    "height": 0.95
+   },
+   "Giant golden sofa": {
+    "title": "A gigantic golden sofa wedged between two marble pillars, twice as high as a grown person.",
+    "before": "Two round pillars of dark red marble, one at the far end and one at the near end, twice as high as a person. A gigantic sofa with a carved golden frame, curled golden arms and fat red velvet cushions, its back higher than a person's head, is wedged in between them, one arm squeezed against each pillar, so that it closes the whole way like a wall.",
+    "after": "The same two marble pillars. The same golden sofa stands upright on one of its ends like a tower, close against the pillar at the far end, its red cushions towards the heroes, and the rest of the way to the near pillar is free and wide enough to walk through.",
+    "height": 2.0
+   }
+  }
+ },
+ "q255": {
+  "rooms": {
+   "Bridge over a dry river": {
+    "words": "The bed of a dried-up river, seen from its bottom. A big old bridge of brown stone with five round arches stands across the whole back, high above the cracked mud. Under and before its arches lie stranded rowing boats with grey, split planks, some on their sides, with oars and torn nets beside them. Dry reeds stand in clumps at the foot of the pillars, dead trees lean over the banks, and through the arches one sees an empty red plain.",
+    "light": "dry, even, hazy daylight, cool brown shade under the arches"
+   },
+   "Old crossroads": {
+    "words": "A bare red plain where four dusty tracks meet around a wooden signpost as high as a tower. Its crooked black pole stands on a low heap of stones at the back in the middle, with four long weathered boards near its top, each shaped like a pointing arrow and quite blank. A half ring of tall black candles, thick as posts and dripping with wax, burns around the heap. A dead tree, a broken wooden fence and low red hills stand far behind.",
+    "light": "dry, even, dull daylight, small warm flames on the black candles"
+   }
+  },
+  "curios": {
+   "Cart with three wheels": {
+    "title": "An old wooden cart with three wheels and a box under its fourth corner, chest-high to a grown person.",
+    "before": "an old open wooden farm cart with only three wheels. Its fourth corner, at the front, has no wheel, only the bare end of the axle, and rests heavily on a small locked iron box, which stands on its end and holds the cart up. A new, pale wooden wheel lies in the bed of the cart and shows over its side.",
+    "after": "the same old cart in the same place, standing straight and level on four wheels, the new pale one at its front corner, the bed of the cart empty, and no box under it.",
+    "height": 0.95
+   },
+   "Hoofprint full of crystals": {
+    "title": "A grey boulder with a deep hoofprint full of red crystals, chest-high to a grown person.",
+    "before": "a rough grey boulder, as high as a person's chest, with a smooth, slanting front. Deep in its front is the print of one huge cloven hoof, two pointed halves side by side, its edges scorched black, and the whole print is filled to the rim with glittering, fire-red, pointed crystals.",
+    "after": "the same grey boulder in the same place with the same huge cloven hoofprint with its black edges, now deep, dark and empty, without a single crystal.",
+    "height": 0.95
+   },
+   "Scarecrows arm in arm": {
+    "title": "A row of five straw scarecrows standing arm in arm, a little higher than a grown person.",
+    "before": "A row of five scarecrows, each on its own wooden pole stuck in the ground, from the far end to the near end, a little higher than a person. They are made of yellow straw in ragged black coats, with sack faces, stitched grins, glowing red eyes and wide black hats, and they stand shoulder to shoulder with their straw arms hooked tightly into each other, so that no gap is open.",
+    "after": "Only the scarecrow at the far end and the one at the near end still stand, each on its own pole, their eyes dull and dark. Between them a wide gap is open, with three low, ankle-high heaps of loose straw on the ground, and a flat black hat on each heap.",
+    "height": 1.2
+   }
+  }
+ },
+ "q256": {
+  "rooms": {
+   "Flooded orchestra pit": {
+    "words": "The inside of a ruined opera house. Behind the open wooden floor lies the sunken half circle of the orchestra, filled to its rim with still, black rainwater, and in it drift a golden harp, two copper kettledrums, a double bass and a few music stands, like boats in a harbour. Behind the water rises the front of a stage with a torn red curtain, and tiers of golden boxes with red velvet curve around the sides under a roof with a big hole.",
+    "light": "soft, grey, even daylight through the hole in the roof, dark red shade in the boxes"
+   },
+   "Opera stage": {
+    "words": "An enormous opera stage set as a burning hell. Row behind row, flat pieces of painted wood stand on it: red and orange flames with jagged edges, black mountains, a wooden devil's castle with glowing red paper windows, and wooden waves on rollers. A torn, heavy red curtain with golden tassels hangs in rags at both sides, ropes, sandbags and painted clouds dangle from above, and through the broken roof beams one sees the sky.",
+    "light": "soft, even daylight through the broken roof, warm red light behind the painted flames"
+   }
+  },
+  "curios": {
+   "Paper rock": {
+    "title": "A stage rock made of painted paper, as high as a grown person.",
+    "before": "a big, round stage rock, as high as a person, made of thick crumpled paper glued over a frame and painted grey with a few clumsy cracks, its paper edges curling at the bottom. In its front is one long tear with ragged white paper edges, and in the tear one sees thin wooden slats and the corner of a small locked iron box.",
+    "after": "the same grey paper rock in the same place, torn open from top to bottom, its ragged white paper edges folded back to both sides, with nothing inside but the frame of thin crossed wooden slats.",
+    "height": 1.05
+   },
+   "Lady with opera glasses": {
+    "title": "A skeleton in a silk gown on a velvet chair, a little lower than a standing grown person.",
+    "before": "a clean white skeleton in a faded violet silk gown and a feathered hat, sitting upright and elegant on a high-backed chair of red velvet and gold. With one raised bony hand it holds a big pair of golden opera glasses on a golden handle, thickly set with white pearls and sparkling diamonds, in front of its empty eyes, the other hand in its lap.",
+    "after": "the same skeleton in the same gown and hat on the same velvet chair in the same pose, its bony hand still raised in the air with curled fingers, but empty, and no opera glasses.",
+    "height": 0.95
+   },
+   "Iron stage curtain": {
+    "title": "A heavy iron stage curtain in a tall iron frame, more than twice as high as a grown person.",
+    "before": "A tall iron frame, with one thick iron post at its far end, one at its near end and a heavy iron beam with a big chain wheel across the top. A curtain of riveted grey iron plates, ribbed like a rolling shutter, fills the frame completely from the beam down to the ground, rusty at its edges, without any gap or door.",
+    "after": "The same iron frame. The iron curtain is pulled up and hangs folded in one thick, narrow band close under the beam, a tight chain running up to the wheel, and the whole way below it from post to post is open, far higher than a person.",
+    "height": 2.3
+   }
+  }
+ },
+ "q257": {
+  "rooms": {
+   "Gambling house front": {
+    "words": "A grand white house with tall columns, golden balconies and rows of high windows with red curtains. A wide flight of white steps leads up to its double door, with a red carpet running down over them. At the foot of the steps, one at each side, lies a golden die as big as a wagon with round black dots. Clipped dark green trees in golden pots, iron lamps with red glass and a white marble fountain with stone fish stand before the walls.",
+    "light": "soft, even daylight on the white walls, a warm red glow in the lamps and windows"
+   },
+   "Giant board game": {
+    "words": "A gigantic hall that is one huge board game. Painted squares in red, black, gold and green wind over the floor and up a slope at the back like a snake. On them stand round-headed wooden playing pieces as high as houses, red, blue and yellow, some tipped against each other. A staircase built of red dice with white dots climbs up one side to a golden gate, and dark red curtains with golden cords cover the walls.",
+    "light": "warm light from giant golden chandeliers, deep red shade in the corners"
+   }
+  },
+  "curios": {
+   "Raffle drum": {
+    "title": "A round glass raffle drum on a stand, half as high again as a grown person with the box on top.",
+    "before": "a big, round, clear glass drum with golden rims and a golden crank at its side, held between the two golden posts of a red wooden stand. White folded paper slips tumble around inside it. A golden bar runs over the drum from post to post, and on the middle of the bar, on a red cushion, sits a small locked box with a golden bow.",
+    "after": "the same glass drum on the same red stand, standing still, its little round glass door open and the white slips lying quietly at its bottom. The red cushion on the bar above it is empty.",
+    "height": 1.45
+   },
+   "Imp with loaded dice": {
+    "title": "A tiny red imp behind a table with a heap of gold, as high as a grown person's chest.",
+    "before": "a small round wooden table with a green cloth, its thin legs bending under a huge heap of gold coins. Behind it, on a high stool, sits a tiny old red imp with little horns, a pointed grey beard and a black waistcoat, grinning slyly and shaking a leather dice cup high over his shoulder with one hand.",
+    "after": "the same table with straight legs and the green cloth bare, without a single coin. The same tiny imp with the same beard and waistcoat sits behind it, his chin in both hands, sulking, and the leather dice cup lies empty on its side before him.",
+    "height": 0.95
+   },
+   "Door with three dice": {
+    "title": "A red double door in a golden frame with three big dice above it, twice as high as a grown person.",
+    "before": "A tall golden door frame, one thick golden post at its far end and one at its near end, with a broad golden panel across its top. A red double door is shut tight in it, without handles. In the panel above the door three big white dice sit side by side in square holes, and their faces show one dot, two dots and three dots.",
+    "after": "The same golden frame with the same three white dice in their holes, each of them now showing six dots in two rows of three. Both wings of the red door are swung wide open against the posts, and the way between the posts is free.",
+    "height": 2.1
+   }
+  }
+ },
+ "q258": {
+  "rooms": {
+   "Black courthouse front": {
+    "words": "A huge courthouse of black stone that fills the whole back of the picture. A stair of a hundred steep, narrow steps climbs up to a row of twelve thick black columns, each wider than a house, and between them the tall iron doors look as tiny as mouse holes. A stone eye is carved in the pointed gable above. Black iron fences with spear points and two stone devils holding scales stand at the foot of the stair.",
+    "light": "cold, even, grey daylight, deep black shade between the columns"
+   },
+   "Hall of stone judges": {
+    "words": "A hall as high as a mountain. Three gigantic judges carved of dark grey stone sit side by side at its back behind one endless stone bench, in heavy carved robes, their stone hands as big as wagons folded before them. Their curved horns and stern faces are half lost in the darkness under the roof. Towers of dusty paper bundles tied with red tape are stacked against the bench, and tall iron candle stands burn along the walls.",
+    "light": "dim yellow light from iron candle stands below, the heads of the judges in half darkness"
+   }
+  },
+  "curios": {
+   "Ball of red tape": {
+    "title": "A gigantic ball of red tape, a little higher than a grown person.",
+    "before": "a gigantic round ball, a little higher than a person, wound of flat, narrow, dark red cloth tape in thousands of crossing layers, one loose end trailing on the ground before it. High up in its front the corner of a small locked iron box sticks out between the layers.",
+    "after": "a big, loose, sunken heap of the same red tape in the same place, waist-high, with a deep empty hollow in its middle, long loops and curls of tape hanging over it, and no box.",
+    "height": 1.1
+   },
+   "Cart of seized cider": {
+    "title": "A wooden handcart with six small barrels, chest-high to a grown person.",
+    "before": "a flat wooden handcart with two wheels, two long handles and a wooden prop, so that it stands level. Six small, fat oak barrels are stacked on it, three below, two on them and one on top, each with a wooden tap and one big round seal of black wax with a red ribbon on its lid.",
+    "after": "the same handcart in the same place with only one small barrel lying on it, golden cider dripping out through a crack in its side over the edge of the cart, and the other five barrels gone.",
+    "height": 1.0
+   },
+   "Fallen stone hammer": {
+    "title": "A judge's hammer of black stone, fallen on its side, half as high again as a grown person.",
+    "before": "A gigantic judge's hammer of polished black stone, lying on the ground from the far end to the near end. At its far end is its thick round head, shaped like a barrel with two grooved rings, half as high again as a person. Its round handle, as thick as a grown person is tall, runs from the head all the way to the near end, and a thin crack goes around its middle.",
+    "after": "The same black stone hammer in two halves. The head with a short, jagged stump of the handle lies at the far end, the other piece of the handle lies at the near end, both on the same line, and between the two jagged breaks there is a wide open gap.",
+    "height": 1.5
+   }
+  }
+ },
+ "q259": {
+  "rooms": {
+   "Avenue of golden pens": {
+    "words": "An avenue that runs from the open ground straight back to a small golden temple in the distance. On both sides, in place of trees, stand golden writing pens as tall as trees, their sharp split points stuck deep in the dark earth, their slim shafts topped with giant black and white feathers that lean gently inwards. Small pools of black ink lie around the points, low hedges clipped in curls stand between them, and marble bowls with quills mark the way.",
+    "light": "soft, even daylight, warm gleams on the golden pens, grey shade under the feathers"
+   },
+   "Altar of the handshake": {
+    "words": "A vast temple hall whose walls are covered from floor to roof with thousands of pale paper contracts, each with a red wax seal and only faint grey lines on it. Above a black altar at the back two giant golden hands reach out of the walls and clasp each other in a handshake, one a man's hand, the other with pointed claws. Golden columns wound with paper ribbons stand at both sides, and black candles burn on the altar steps.",
+    "light": "warm golden light from many black candles, soft brown shade high up on the walls"
+   }
+  },
+  "curios": {
+   "Box in the inkpot": {
+    "title": "A brass inkpot as big as a bathtub, waist-high to a grown person.",
+    "before": "a wide, round-bellied brass inkpot with a thick rim, as big as a bathtub and as high as a person's waist, full to the rim with shining black ink that runs down its side in a few drops. The corner of a small locked iron box sticks out of the middle of the ink, dripping black.",
+    "after": "the same big brass inkpot lying on its side in the same place, its wide mouth towards us, empty and black inside, with a flat black puddle of ink spread out in front of it, and no box.",
+    "height": 0.8
+   },
+   "Paper and ink stand": {
+    "title": "A tall wooden stand with rolls of paper and ink bottles, half as high again as a grown person.",
+    "before": "a tall, narrow, dark wooden stand with a carved top, half as high again as a person. Its upper shelves are packed with thick rolls of cream-coloured paper tied with red ribbon, and its two lower shelves hold rows of small glass ink bottles, black, red and gold, side by side, with corks. A thin curl of purple smoke comes out of one little bottle.",
+    "after": "the same tall wooden stand in the same place, all its shelves empty, except for one little black bottle on the lowest shelf with a thin curl of purple smoke coming out of it.",
+    "height": 1.5
+   },
+   "Giant roll of paper": {
+    "title": "A giant roll of cream-coloured paper lying on its side, a quarter higher than a grown person.",
+    "before": "A giant roll of thick, cream-coloured paper, thicker than a person is tall, lying on its side like a fallen column from the far end to the near end. Its round near end shows the paper wound up in many thin rings like a snail shell, a broad red ribbon is tied around it near each end, and one loose corner of the paper lies on the ground.",
+    "after": "The same giant roll cut through in the middle into two shorter rolls. One lies at the far end and one at the near end, on the same line, each with its red ribbon, the clean cut faces showing thin paper rings, and between them there is a wide open gap.",
+    "height": 1.25
+   }
+  }
+ },
+ "q260": {
+  "rooms": {
+   "Devil lord's throne": {
+    "words": "A gigantic throne of black iron and gold at the back of an open hall, its back as high as a tower and spread like two huge jagged wings, with golden spikes and a red cushioned seat at the top of steep black steps. On each side of it a roaring waterfall of orange fire pours down from high black walls into a glowing channel behind the floor. Black columns stand at both sides, and behind the throne lies a burning sky of dark red and orange clouds.",
+    "light": "strong orange light from the two falls of fire, deep red shade on the black iron"
+   }
+  },
+  "curios": {
+   "Shoe-shining chair": {
+    "title": "A tall red leather chair with a box as its footrest, nearly one and a half times as high as a grown person.",
+    "before": "a tall, high-backed chair of buttoned red leather with black wooden arms and gold nails, on a high black wooden base with a brush and a tin of polish on its side. On the front of the base, below the seat, a small locked iron box is screwed on as a footrest, a black hoofprint of polish on its lid.",
+    "after": "the same tall red leather chair on the same base in the same place, but the front of the base is bare black wood with four little screw holes in a square, and there is no box and no footrest.",
+    "height": 1.4
+   },
+   "Soul banker": {
+    "title": "An elf man in a top hat beside a post with a chain.",
+    "before": "a grown, slim elf man with a cool face, long pointed ears and smooth silver hair, in a black top hat and a fine black tailcoat with a red waistcoat, standing beside a thick iron post, from which an open iron collar hangs on a chain. He holds a small glass bottle with a pale blue glowing wisp up to his eye, and a rack with a dozen more such bottles hangs on his arm.",
+    "after": "the same man with the same face, hair and tailcoat, standing against the same iron post with a very bored look, the iron collar closed around his neck and its chain fixed to the post, his wrists bound together in front of him with rope, his top hat crushed flat on his head, the rack of bottles gone."
+   }
+  }
+ }
+}

@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q033-r2",
+   "words": "A row of small, low house cellars, one behind another, the walls between them roughly knocked through, so that one looks through three ragged holes in brick and plaster, each smaller and further away. Every cellar still keeps its own things: wine barrels in the first, shelves of jam jars and hanging onions in the second, a heap of potatoes and an old cradle-shaped trough in the third. Red hooded robes hang on nails beside the first hole.",
+   "light": "warm light from a candle lantern in each cellar, one glow behind another, brown shade between them"
   },
   {
    "name": "Secret stairs",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q033-r12",
+   "words": "A gigantic round temple deep in the black rock. Behind the wide floor stands a long black altar with a tall red banner rising above it, and around it the stone seats climb in many rings like a great theatre, up into the darkness. Thick natural rock pillars carry the vault, bowls of red coals stand on the lowest ring, and a round opening, closed by an iron grating, sits in the top of the dome.",
+   "light": "dim red glow from the bowls of coals, small candle flames along the lower rings, the dome above dark"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Cellar with a hole",
     "Joined cellars"
    ],
-   "after": "She knits on with a smile, her feet up on a soft cushion."
+   "after": "She knits on with a smile, her feet up on a soft cushion.",
+   "picture": "q033-c1-1",
+   "words": {
+    "title": "A silver-haired lady in a rocking chair.",
+    "before": "a plump, friendly, grown human lady of about seventy, her silver hair in a bun, small round glasses on her nose, in a dark red dress with a white lace collar, sitting in a wooden rocking chair and knitting a long red scarf. Her feet in grey woollen slippers rest on a small locked iron box as on a footstool.",
+    "after": "the same lady with the same face, hair, glasses and dress, knitting the same red scarf in the same rocking chair with a happy smile, her slippered feet now resting on a fat, soft, blue cushion, and no box anywhere."
+   },
+   "height": null
   },
   {
    "name": "Angry cellar owner",
@@ -278,7 +291,14 @@
     "Joined cellars"
    ],
    "after": "The frame is empty, with a few cut wicks hanging from it.",
-   "classic": "candles"
+   "classic": "candles",
+   "picture": "q033-c1-2",
+   "words": {
+    "title": "A wooden frame hung with red candles, as high as a grown person.",
+    "before": "a wooden drying frame with four thin crossbars, standing on two broad feet, and on every bar a close row of long, slim, fresh red candles, hanging upside down side by side by their white wicks, their wax still shiny.",
+    "after": "the same wooden frame in the same place, its four thin crossbars empty, with only a few short, cut ends of white wick tied to them."
+   },
+   "height": 1.05
   },
   {
    "name": "Golden dagger in a cheese",
@@ -456,7 +476,14 @@
     "Joined cellars",
     "Secret stairs"
    ],
-   "after": "The stove stands beside the archway, and the way through is free."
+   "after": "The stove stands beside the archway, and the way through is free.",
+   "picture": "q033-w1",
+   "words": {
+    "title": "A brick archway with a black iron stove in it, one and a half times as high as a grown person.",
+    "before": "A round archway of old red bricks standing by itself, with one thick pier at its far end and one at its near end. A big black iron kitchen stove, as high as a person, with a fire door, an oven door, brass rails and a short bent stovepipe, has been pushed into the archway and fills it from pier to pier, a copper kettle still standing on it.",
+    "after": "The same brick archway with its opening quite free, so that one looks through it. The same black stove with its bent pipe and copper kettle stands in front of the far pier, close against the bricks."
+   },
+   "height": 1.5
   }
  ]
 }

@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q034-r12",
+   "words": "At the back of a wide stone platform broad steps go down into dark, calm, green-black water, the lower ones shining under the surface. Two giant statues of black stone stand in the water at both sides of the steps, with the broad bodies of robed men and the heads of deep-sea fish, round eyes and thorny jaws, white salt and barnacles on them. Heavy chains hang from their hands, seaweed lies along the top step, and steep black cliffs close the cove.",
+   "light": "soft, even, grey daylight, a thin sea mist between the statues"
   }
  ],
  "curios": [
@@ -177,7 +180,14 @@
     "Stilt huts",
     "Split ship"
    ],
-   "after": "The octopus sits in its tub with its arms hanging over the edge, and the box is gone."
+   "after": "The octopus sits in its tub with its arms hanging over the edge, and the box is gone.",
+   "picture": "q034-w2",
+   "words": {
+    "title": "An octopus in a wooden tub, waist-high to a grown person.",
+    "before": "a big red octopus with a round soft head and golden eyes, sitting in a low round wooden tub full of water. It has wrapped all its eight arms with their pale suckers around a small iron box and presses it against its head over the tub's rim, so that only the lock and two corners of the box show.",
+    "after": "the same red octopus sitting in the same tub, its eight arms hanging limply out over the rim on all sides, their curled tips touching the ground, and no box anywhere."
+   },
+   "height": 0.65
   },
   {
    "name": "Man chained to a rock",
@@ -464,7 +474,14 @@
     "Drowned statues",
     "Cave of fish masks"
    ],
-   "after": "The chains lie on the ground in pieces, and the way between the two posts is free."
+   "after": "The chains lie on the ground in pieces, and the way between the two posts is free.",
+   "picture": "q034-w1",
+   "words": {
+    "title": "A wall of rusty ship chains between two stone posts, one and a half times as high as a grown person.",
+    "before": "Two thick, square posts of black stone with green weed at their feet, one at the far end and one at the near end. Eight heavy, rusty ship chains, their links as big as a person's head, are stretched tightly from post to post, one close above the other, from ankle height up to the tops of the posts, each held at both ends by an iron ring.",
+    "after": "The same two stone posts with their iron rings, a few short ends of chain hanging from them. All the chains lie broken in short pieces in low rusty heaps, one at the foot of the far post and one at the foot of the near post, with a free way between."
+   },
+   "height": 1.5
   }
  ]
 }

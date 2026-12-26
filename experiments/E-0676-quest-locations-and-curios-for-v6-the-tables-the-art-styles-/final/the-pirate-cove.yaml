@@ -67,6 +67,9 @@ rooms:
   ground: Red carpet on planks
   cover: indoors
   holds: [fight, boss]
+  picture: q004-r12
+  words: "A splendid ship's cabin of dark polished wood, its whole back one long, gently curved wall of small-paned stern windows over the open blue sea. A golden globe as high as a man stands on a carved foot before the windows. At one side a table is covered with sea maps and brass compasses, at the other side treasure is heaped up in open chests: gold coins, pearls and jewelled cups. Two silver lanterns hang from the painted ceiling."
+  light: "warm light from the hanging lanterns and soft daylight through the stern windows, golden gleams on the treasure"
 curios:
 - name: Pirate's sea chest
   concept: A black sea chest with a grinning brass skull on its lid, green jewels for eyes and a heavy chain around it.
@@ -78,6 +81,8 @@ curios:
   rooms: [Gun deck, Ship-scraping beach]
   after: The lid with the skull stands open, the chain lies on the ground, and the chest is empty.
   classic: pirate's sea chest
+  picture: q004-c1-1
+  words: {title: "A black sea chest, waist-high to a grown person.", before: "a big black wooden sea chest with a rounded lid and brass corners. A grinning brass skull with two green jewels for eyes sits on the front of the lid, and one heavy iron chain is wound around the whole chest and holds it shut.", after: "the same black sea chest in the same place, its lid with the brass skull thrown open to the back, so that one looks into its empty, dark wooden inside. The iron chain lies broken on the ground in front of it."}
 - name: Buried box
   concept: A heap of fresh sand with a red cross of two boards on top, the corner of a small box sticking out of its side.
   kind: thing
@@ -87,6 +92,8 @@ curios:
   holds: [loot box]
   rooms: [Ship-scraping beach, Cove stairs]
   after: The heap is dug open with an empty hole in it, and the red cross lies beside it.
+  picture: q004-c1-2
+  words: {title: "A heap of sand with a cross of boards on it, almost as high as a grown person.", before: "a round heap of fresh yellow sand, as high as a person's waist, with a cross of two red-painted boards, nailed over each other slantwise on a short post, standing on its top. The corner of a small iron-bound wooden box sticks out of the side of the sand.", after: "the same heap of sand in the same place, dug open in front, with a deep, empty, box-shaped hole in its side and loose sand spilled around it. The red cross of boards lies flat on the ground at its foot, and there is no box."}
 - name: Sailor on the plank
   concept: A big orc sailor with roped hands, standing at the end of a plank that sticks out from stacked barrels over a shark's tub.
   kind: person
@@ -191,3 +198,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Hull village, Pirate shipyard, Cove stairs]
   after: The gate stands wide open between the whale jaws, the chain hanging down.
+  picture: q004-w1
+  words: {title: "A plank gate between two whale jaw bones, twice as high as a grown person.", before: "Two gigantic curved white whale jaw bones stand upright in the ground like tusks, one at the far end and one at the near end, their tips bent towards each other. A double gate of thick, dark, tarred planks fills the whole space between them, shut, with a heavy rusty chain across both wings and a round iron padlock as big as a person's head in the middle.", after: "The same two whale jaw bones standing in the same places. Each wing of the plank gate still hangs on its own bone and is swung wide open, away from us, the way between the bones free. The rusty chain with the open padlock hangs down from the near wing."}

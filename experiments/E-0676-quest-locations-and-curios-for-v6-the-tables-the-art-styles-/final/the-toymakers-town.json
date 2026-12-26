@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q027-r1",
+   "words": "A town gate that looks like a giant's toy castle: two round towers with pointed roofs and a wall with square battlements, all of wood painted in glossy red and yellow, an open round archway in the middle. On each side of it stands a carved wooden soldier as high as the towers, in a blue painted coat with a black hat, red round cheeks and a wooden rifle. Small gabled houses in candy colours look through the arch.",
+   "light": "soft, even, cheerful daylight, light shade under the arch"
   },
   {
    "name": "Street of wind-up houses",
@@ -124,7 +127,10 @@
     "fight",
     "boss"
    ],
-   "classic": "giant's playroom of huge toys"
+   "classic": "giant's playroom of huge toys",
+   "picture": "q027-r12",
+   "words": "The playroom of a giant. Building blocks as high as houses, red, blue and green, are piled into a crooked tower at the back, a striped ball as big as a barn rests against it, and a wooden rocking horse and a pull-along duck on wheels stand like monuments at both sides. The far wall is painted deep blue with large yellow stars, and a window high up shows only night-blue curtains.",
+   "light": "soft, warm light from a giant paper lantern overhead, long gentle shade between the toys"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Paint yard",
     "Street of wind-up houses"
    ],
-   "after": "The little train stands still on its rails, and its last wagon is empty."
+   "after": "The little train stands still on its rails, and its last wagon is empty.",
+   "picture": "q027-c1-1",
+   "words": {
+    "title": "A high round table with a toy train on it, chest-high to a grown person.",
+    "before": "a high round wooden table on one turned leg with three feet, and on its top a circle of little toy rails. A small wooden clockwork train, a green engine with a brass key in its side and three little red wagons, races around on it, tiny puffs of steam behind it, a small locked box standing on its last wagon.",
+    "after": "the same table with the same circle of rails, the little green engine and its three red wagons standing still on it, no steam, the last wagon empty."
+   },
+   "height": 0.85
   },
   {
    "name": "Tangled puppeteer",
@@ -277,7 +290,14 @@
     "Toy castle gate"
    ],
    "after": "The red handcart is empty.",
-   "classic": "toys"
+   "classic": "toys",
+   "picture": "q027-c1-2",
+   "words": {
+    "title": "A small red handcart full of toys, waist-high to a grown person.",
+    "before": "a small bright red wooden handcart with two yellow wheels and a long handle, piled high with brand-new toys: grey wind-up mice with keys in their backs, tin soldiers, striped spinning tops and dolls in frilly dresses, a small blank paper tag on a string on each of them.",
+    "after": "the same small red handcart with the same yellow wheels in the same place, completely empty, so that one sees its bare wooden bottom."
+   },
+   "height": 0.7
   },
   {
    "name": "Golden dolls' house",
@@ -456,7 +476,14 @@
     "Kite hill",
     "Toy railway square"
    ],
-   "after": "There is a gap in the middle of the wall, wide enough to walk through, with some blocks lying beside it."
+   "after": "There is a gap in the middle of the wall, wide enough to walk through, with some blocks lying beside it.",
+   "picture": "q027-w1",
+   "words": {
+    "title": "A wall of giant coloured building blocks, one and a half times as high as a grown person.",
+    "before": "One long, closed wall of wooden building blocks, each as big as a barrel, painted plain red, blue, yellow and green with worn edges, laid in four rows on top of each other like bricks, unbroken from its far end to its near end, with two or three triangular blocks on its top like little roofs.",
+    "after": "The same wall of the same coloured blocks with a gap in its middle, open from the top down to the ground and wide enough for a person: one half of the wall stands at the far end, one half at the near end, their inner sides stepped like stairs, and four or five loose blocks lie beside the near half."
+   },
+   "height": 1.5
   }
  ]
 }

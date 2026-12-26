@@ -7,6 +7,9 @@ rooms:
   ground: Purple carpet on stone
   cover: indoors
   holds: [fight, curio]
+  picture: q073-r1
+  words: "The foot of a narrow winding stair in a dungeon. The stone steps come down in a tight curl around a thick pillar in the middle of the back wall, a deep purple carpet with golden edges running over them like a stream. At their top one sees the back of a wooden bookcase, standing ajar as a secret door, a thin strip of warm lamplight beside it. Below, purple velvet covers half the rough grey walls, silver chains hang from hooks, and golden wall lamps burn at both sides."
+  light: "warm, low light from the golden wall lamps, a thin strip of light from the secret door above"
 - name: Purple lamp corridor
   concept: "A long low corridor with velvet curtains on golden rods in front of every cell, and purple lamps between them."
   ground: A long dark carpet
@@ -63,6 +66,9 @@ rooms:
   ground: Black and purple marble
   cover: indoors
   holds: [fight, boss]
+  picture: q073-r12
+  words: "A wide underground hall hung from its ceiling to its floor with heavy folds of purple velvet. On three black steps at the back stands a high, narrow black throne with a pointed back, and from every side, from the walls, the roof and the pillars, dozens of long silver chains run together at it, stretched like the threads of a web, thin violet light sliding along them. Tall silver candle stands burn beside the steps, and big silver mirrors gleam between the curtains."
+  light: "low candlelight, violet gleams along the silver chains, deep shade in the folds of velvet"
 curios:
 - name: Ransom chest
   concept: "A black chest with crossed silver chains around it, so full of ransom gold that its lid does not close."
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Bookcase stairs, "Guards' parlour"]
   after: The curtain hangs straight down again, full of creases, and the box is gone.
+  picture: q073-c1-1
+  words: {title: "A purple velvet curtain on a golden stand, one and a half times as high as a grown person.", before: "a golden stand made of two upright poles on round feet and a rod across their tops, with a heavy purple velvet curtain hanging from the rod by golden rings. The curtain is twisted together and tied into one enormous knot in its middle, as thick as a barrel, and one corner of a small locked box looks out of the folds of the knot.", after: "the same purple curtain on the same golden stand, hanging straight down again from all its rings, flat and full of creases, with no knot and no box."}
 - name: Man in an iron mask
   concept: "A man in a torn fine shirt sitting on a stool, his whole head locked into an iron mask with two eye holes."
   kind: person
@@ -129,6 +137,8 @@ curios:
   holds: [valuable item]
   rooms: [Mask store, Chain hall]
   after: The black velvet bust is bare.
+  picture: q073-c1-2
+  words: {title: "A collar on a black velvet bust, knee-high to a grown person.", before: "a bust of black velvet, only a smooth neck and shoulders without a head, on a small round golden foot. Around its neck lies a broad collar of big cut diamonds, three rows of them, sparkling with small points of red, green, blue and yellow light.", after: "the same black velvet bust on the same golden foot, its neck and shoulders completely bare, only a faint pressed line in the velvet where the collar lay."}
 - name: Dinner trolley
   concept: "A golden trolley with a roast chicken, soup and pudding under silver covers, meant for the richest prisoner."
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Bookcase stairs, Purple lamp corridor, Broken wall cave]
   after: "The iron grate is raised high between its posts, and the way under it is free."
   classic: portcullis with a winch
+  picture: q073-w1
+  words: {title: "A heavy iron grate between two stone posts, twice as high as a grown person.", before: "Two high, thick, square grey stone posts, one at the far end and one at the near end, with a strong stone beam across their tops. A heavy grate of thick black iron bars with spikes along its lower edge is let down between them, its spikes standing on the ground, so that nobody can pass. A big rusty winch with a crank sits on the front of the near post, and its chain runs up over the beam to the grate.", after: "The same two posts with the same beam and the same rusty winch, its chain wound up tightly. The iron grate is pulled up high and hangs close under the beam, only its lower half with the spikes still showing, and below it the way between the posts is free, higher than a person."}

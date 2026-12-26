@@ -28,6 +28,9 @@ rooms:
   ground: Firm trodden earth
   cover: outdoors
   holds: [fight, curio]
+  picture: q261-r5
+  words: "A steep, dark green pine hillside with a long wooden chute for logs running down it in one gentle curve from the ridge to the bottom, built of smooth split trunks on crossed timber legs. At its foot, behind the open ground, lies a big heap of stripped pine trunks, tumbled over each other. Tree stumps dot the slope, thin grey smoke rises from two round charcoal mounds higher up, and a small woodcutters' hut stands beside the chute."
+  light: "soft, even, slightly smoky daylight, dark green shade between the pines"
 - name: Half-built mound
   concept: A giant dome of upright logs around a tall pole, one half of it already covered with turf, with ladders leaning on it.
   ground: Bare raked earth
@@ -63,6 +66,9 @@ rooms:
   ground: Broad scorched slabs
   cover: outdoors
   holds: [fight, boss]
+  picture: q261-r12
+  words: "A giant dragon of old grey stone, crouching between the oldest and tallest pines of a forest, its neck stretched out and its huge mouth wide open at the back of the clearing. A great fire of whole logs burns in the mouth between its stone teeth, and a flight of broad black steps leads up to them. Its stone wings are folded and grown over with moss, its horns are blackened with soot, and stacks of cut logs stand at both sides."
+  light: "soft, even daylight under the pines, a strong warm glow from the fire in the dragon's mouth"
 curios:
 - name: Sleepless charcoal burner
   concept: A sooty, strong orc woman with dark rings under her eyes, swaying on a one-legged stool and reaching out to the squad for help.
@@ -102,6 +108,8 @@ curios:
   rooms: [Charcoal barn, Valley of smoke]
   after: The cart is empty, the charcoal lies in a heap behind it, and the box is gone.
   classic: coal cart
+  picture: q261-c1-1
+  words: {title: "A two-wheeled cart heaped with charcoal, as high as a grown person.", before: "a sturdy two-wheeled wooden cart with high board sides and a wooden prop at its front, so that it stands level, heaped high with black lumps of charcoal, as high as a person. The rusty corner of a small iron box with half of its lock sticks out of the side of the black heap.", after: "the same two-wheeled cart in the same place, quite empty, a little black dust on its boards, the charcoal lying in a big heap on the ground right behind its wheels, and no box."}
 - name: Stump full of diamonds
   concept: A tree stump burned to pure charcoal, as high as a person's chest, with little clear diamonds sparkling in its cracks.
   kind: thing
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Half-built mound, Log slide]
   after: The black stump is split open and full of holes, without a single sparkle.
+  picture: q261-c1-2
+  words: {title: "A tree stump burned to charcoal with diamonds in its cracks, chest-high to a grown person.", before: "a thick tree stump with short spreading roots, as high as a person's chest, burned all through to matt black charcoal, its surface broken into small square blocks by deep cracks. In the cracks everywhere sit little clear diamonds, dozens of them, sparkling white against the black.", after: "the same black stump in the same place, split wide open down its middle and full of small dark empty holes, a few broken lumps of charcoal at its foot, and not one diamond left."}
 - name: Baskets of pine mushrooms
   concept: Three tall baskets on a wooden bench, full of fat orange pine mushrooms, some of them with suspicious white spots.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Log slide, Fire lane, Crossroads shrine]
   after: The black, burnt-out logs have fallen apart in the middle, and there is a wide gap to walk through.
   classic: wall of fire
+  picture: q261-w1
+  words: {title: "A burning stack of red logs, nearly twice as high as a grown person.", before: "A high, long stack of thick red pine logs, piled up lengthwise on each other from the far end to the near end, nearly twice as high as a person. A short, thick wooden stake holds the stack at the far end and another at the near end. The whole stack burns along its full length, roaring orange and yellow flames shooting up from every gap.", after: "The same stack burnt out and fallen apart in the middle, without any flame. One low heap of black, charred logs lies at the far end beside its stake and one at the near end beside its stake, a little grey smoke rising from them, and between the two heaps there is a wide open gap."}

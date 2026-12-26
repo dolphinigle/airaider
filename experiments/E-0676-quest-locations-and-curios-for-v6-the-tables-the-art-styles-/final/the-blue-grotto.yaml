@@ -17,6 +17,9 @@ rooms:
   ground: Dry rock path
   cover: indoors
   holds: [fight, curio]
+  picture: q323-r3
+  words: "A long, smooth tunnel of pale stone, polished round by the sea, running from side to side. A narrow canal of clear, glowing turquoise water flows along the back wall behind the dry rock, and moving nets of blue light play over the roof and the walls above it. A few white dripstones hang over the water, small shells sit in the cracks, and a low arch at the back opens on another blue, shining cave."
+  light: "rippling blue light thrown up from the shining water, soft violet shade above"
 - name: Lake with a lighthouse
   concept: A vast dark cave over a still lake that glows bright blue, with a little white lighthouse on a rock in its middle.
   ground: Fine pale gravel
@@ -63,6 +66,9 @@ rooms:
   ground: Shells pressed in sand
   cover: indoors
   holds: [fight, boss]
+  picture: q323-r12
+  words: "A round, dark blue cave with a high throne of twisted, silver-grey driftwood at its back, its branches spread out like antlers and hung with nets, pearls and green glass balls. Behind it a slow whirlpool of glowing, blue-green water turns in a wide round pool. A ring of blue candles as tall as people stands around the throne on heaps of shells, their wax run down like dripstones, and dried starfish hang from strings."
+  light: "cold blue candlelight, a green shimmer from the turning water on the roof"
 curios:
 - name: Double-bottomed boat
   concept: A small rowing boat propped up on two wooden stands, with gold coins shining through a crack in its thick bottom.
@@ -73,6 +79,8 @@ curios:
   holds: [gold]
   rooms: [Cave beach, Low sea arch]
   after: The boat stands on its two wooden stands with an open gap in its bottom and nothing inside.
+  picture: q323-c1-1
+  words: {title: "A small rowing boat on two wooden stands, waist-high to a grown person.", before: "a small blue rowing boat with peeling paint, propped up level on two wooden stands. Its bottom is strangely thick, and through a long crack between the lowest boards shine many gold coins, one of them just slipping out.", after: "the same small blue boat on the same two wooden stands. The lowest boards are off and lean against one of the stands, and an open, dark, empty gap runs along the boat's bottom, without a coin."}
 - name: Box in a dripstone
   concept: A fat white dripstone as high as a person's chest, grown halfway around a small locked iron box.
   kind: thing
@@ -82,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Dancing light tunnel, "Old prince's bath"]
   after: The dripstone has a square empty hole in its side.
+  picture: q323-c1-2
+  words: {title: "A fat white dripstone with a box grown into it, chest-high to a grown person.", before: "a fat, white, upright dripstone, wide at its foot and round at its top, wet and shining, as high as a person's chest. The stone has flowed halfway around a small locked iron box, so that one half of the box sticks out of its side at the middle, brown rust running down from it.", after: "the same fat white dripstone in the same place, with a clean, square, empty hole in its side where the box sat, a faint brown streak of rust still running down below it."}
 - name: Bright blue man
   concept: A muscular man in bathing trunks, sitting on a stone and looking sadly at his arms, for the glowing water has dyed him bright blue.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Dancing light tunnel, Spouting cave, Singing dome]
   after: The archway is free, and the octopus looks happily out of the clay jar.
+  picture: q323-w1
+  words: {title: "A stone archway with a huge orange octopus in it, nearly twice as high as a grown person.", before: "A rough stone archway with one pillar at its far end and one at its near end, joined by a round arch. A huge, soft, orange octopus with big golden eyes fills the whole opening, its head in the middle and its eight thick arms with pale suckers stretched to both pillars and the arch like the threads of a web. An empty, big-bellied brown clay jar stands at the foot of the near pillar.", after: "The same stone archway, its whole opening empty and free. The same orange octopus has squeezed itself into the same clay jar at the foot of the near pillar; only its golden eyes, the top of its head and two curled arm tips look happily out over the jar's rim."}

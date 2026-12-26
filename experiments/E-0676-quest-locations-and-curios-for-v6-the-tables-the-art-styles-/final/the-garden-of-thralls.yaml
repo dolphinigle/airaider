@@ -39,6 +39,9 @@ rooms:
   ground: Boards dusted with soil
   cover: indoors
   holds: [fight, curio]
+  picture: q071-r7
+  words: "The inside of a long, low wooden shed. A row of identical green aprons hangs on pegs along the middle of the back wall, all at the same height, all perfectly clean. Shelves above and beside them are packed with red clay flowerpots, seedlings and glass jars of seeds, rakes, spades and watering cans hang in neat rows, and a heavy potting table with heaps of black soil and young purple roses stands under a wide, dusty window with small panes."
+  light: "mild daylight through the dusty window, warm brown shade under the low roof"
 - name: Fountain steps
   concept: "Wide marble steps going up a hillside with water running down them, and a row of small fountains on each side."
   ground: A wet marble terrace
@@ -64,6 +67,9 @@ rooms:
   ground: Flat white marble
   cover: outdoors
   holds: [fight, boss]
+  picture: q071-r12
+  words: "One gigantic rose tree, as high as a tower, stands in the middle of a garden, its trunk made of many thick stems twisted together, its crown one huge cloud of purple roses. Its roots rise out of the ground and are grown into a high-backed throne with thorny armrests. Dozens of thin violet threads of light run from its branches in long curves out to all sides. Clipped hedges, white stone vases and rows of rose bushes frame it, and purple petals lie at its foot."
+  light: "soft, even daylight, a faint violet shine from the threads"
 curios:
 - name: Magpie on an urn
   concept: A black and white magpie sitting on a tall stone urn that is stuffed to the brim with stolen gold coins.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Potting shed, Purple rose beds]
   after: "He waters a red flower in a pot with the same empty smile, and the box is gone."
+  picture: q071-c1-1
+  words: {title: "A gardener in a green apron watering what stands before him.", before: "a grown man with short blond hair and a plain, tired face, in a green gardener's apron over a white shirt, a smooth silver collar around his neck, his eyes blank and pale, with an empty smile. He bends forward and pours water from a tin watering can over a small locked treasure chest on the ground before him, as if it were a flower.", after: "the same man with the same face, clothes, silver collar and empty smile, in the same pose with the same watering can, now watering a big red flower in a clay pot on the ground before him. There is no treasure chest."}
 - name: Spellbound fighter
   concept: "A strong orc woman in armour standing on a stone pedestal as stiff as a statue, with blank purple eyes and a glowing collar."
   kind: person
@@ -121,6 +129,8 @@ curios:
   rooms: [Golden garden gate, Potting shed]
   after: "The stand is empty, with a few purple petals on its shelves."
   classic: flower baskets
+  picture: q071-c1-2
+  words: {title: "A wooden stand with three rows of baskets, a little higher than a grown person.", before: "a wooden market stand with three slanting shelves, one above the other, on four sturdy legs. Round wicker baskets stand close together on every shelf, some heaped with ripe red strawberries, the others with bunches of fresh purple roses.", after: "the same wooden stand in the same place, its three shelves bare, without a single basket, only a few purple rose petals lying on the boards."}
 - name: Biting flower
   concept: "A fat purple flower with a mouth full of thorny teeth, a ruby necklace caught between them."
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Golden garden gate, Rose tunnel, Lantern hedge maze]
   after: "Both wings of the gate stand wide open, with cut rose stems hanging from them."
+  picture: q071-w1
+  words: {title: "An iron double gate overgrown with roses, almost twice as high as a grown person.", before: "Two square pale stone posts with stone vases on top, one at the far end and one at the near end, and between them a high double gate of black iron bars, shut. Thick green rose stems with long thorns are woven through all its bars and around both posts, covered with big purple roses, so dense that the gate is one single thorny hedge.", after: "The same two stone posts with the same vases. Both wings of the iron gate stand wide open, each folded back against its own post, with short cut rose stems and a few purple roses still hanging from the bars. The whole way between the posts is free."}

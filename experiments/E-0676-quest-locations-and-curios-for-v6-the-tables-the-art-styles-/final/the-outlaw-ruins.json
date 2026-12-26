@@ -52,7 +52,10 @@
     "fight",
     "curio"
    ],
-   "classic": "pawn shop"
+   "classic": "pawn shop",
+   "picture": "q006-r5",
+   "words": "A narrow, crammed little shop, cut across the back by a worn wooden counter with thin iron bars up to the ceiling. Behind the bars and up both side walls everything stolen in town is piled and hung: brass lamps, fiddles, dented helmets, clocks without hands, brown and white fur coats and a stuffed owl. Strings of silver spoons hang from the ceiling beams, and a small green curtain covers a back door.",
+   "light": "warm light from one oil lamp on the counter and two small wall lamps, dusty brown shade between the shelves"
   },
   {
    "name": "Church without a roof",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q006-r12",
+   "words": "The drowned half of an old town, rising out of a calm grey-green sea: three church towers with green copper tops, one of them crooked, and the red tiled roofs of many houses, with water up to their attic windows. In front of the sea lies a broad, wide terrace, closed at its far side by a low, broken stone wall. Weathered stone urns stand on the wall, and climbing white roses grow over it at both sides.",
+   "light": "soft, even daylight by the sea, a thin pale mist around the far towers"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Pawn shop",
     "Half a house"
    ],
-   "after": "The front of the piano stands open, and there are only loose strings inside."
+   "after": "The front of the piano stands open, and there are only loose strings inside.",
+   "picture": "q006-c1-1",
+   "words": {
+    "title": "An old upright piano, chest-high to a grown person.",
+    "before": "an old upright piano of dark brown wood on four short legs, with several keys missing like lost teeth. Its upper front panel is split by a wide jagged hole, through which one sees the metal strings and, stuck fast between them, a small locked iron box.",
+    "after": "the same piano in the same place with the same missing keys, its upper front panel folded up and open, so that one looks right in at the strings, some of them loose and curled, with a dark empty gap in their middle and no box."
+   },
+   "height": 0.8
   },
   {
    "name": "Deserter",
@@ -225,7 +238,14 @@
     "Row of cellars",
     "Pawn shop"
    ],
-   "after": "She sits at her desk and pouts, her hands tied with red ribbon and one of her own seals stamped on her forehead."
+   "after": "She sits at her desk and pouts, her hands tied with red ribbon and one of her own seals stamped on her forehead.",
+   "picture": "q006-c1-2",
+   "words": {
+    "title": "A woman at a small writing desk.",
+    "before": "a neat, slim grown human woman with black hair in a tight bun, a white blouse, a grey waistcoat and a long dark skirt, her fingers black with ink, sitting on a stool behind a small wooden desk. She smiles slyly and presses a red wax seal with a long red ribbon onto a thick sheet of cream paper covered with fine wavy lines. Ink pots and quills stand beside it.",
+    "after": "the same woman with the same face, hair and clothes, sitting at the same desk, pouting, both her wrists tied together in front of her with the long red ribbon in a big bow, a round red wax seal stuck to the middle of her forehead."
+   },
+   "height": null
   },
   {
    "name": "Lighthouse lens",
@@ -452,7 +472,14 @@
     "Sailcloth street",
     "Broken town arch"
    ],
-   "after": "The sail hangs open in the middle like the door of a tent, wide enough to walk through."
+   "after": "The sail hangs open in the middle like the door of a tent, wide enough to walk through.",
+   "picture": "q006-w1",
+   "words": {
+    "title": "A patched sail between two ship's masts, twice as high as a grown person.",
+    "before": "Two thick, tall ship's masts with iron bands stand upright, one at the far end and one at the near end. A huge old cream-coloured sail with brown, red and grey patches is stretched tightly between them, roped to both masts at every height, from the top down to the ground, a wall of cloth without any opening. One long seam runs down its middle.",
+    "after": "The same two masts with the same patched sail still roped to them, but parted in its middle from top to bottom: its two halves are folded back to the far and to the near mast like the flaps of a tent door, with a tall, wide opening between them."
+   },
+   "height": 1.9
   }
  ]
 }

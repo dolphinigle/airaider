@@ -1,0 +1,312 @@
+{
+ "q281": {
+  "rooms": {
+   "Ring of arrow stones": {
+    "words": "A round clearing in a misty old forest, with a wide half ring of nine tall white standing stones at its back. A big, simple arrow is cut deep into each stone, and every arrow points to the next stone, so that they lead round and round. Thin moss grows in the grooves. Behind the stones stand huge grey beeches with twisted roots, their trunks fading one behind the other into pale mist, with dark ferns between them.",
+    "light": "soft, dim, even daylight in the mist, grey-green shade under the trees"
+   },
+   "Loom of mist": {
+    "words": "A wooden loom as high as a house, standing between two giant grey trees at the back of a clearing, its beams dark and worn smooth, with carved leaves at the corners. Hundreds of fine silver threads are stretched in it, and out of them comes a long, wide sheet of white mist, which flows down over the front beam, lifts off and drifts away between the trees at both sides like slow silk. Baskets with balls of mist stand beside its feet.",
+    "light": "soft, pale, even daylight, a faint silver shimmer on the threads"
+   }
+  },
+  "curios": {
+   "Tree around a box": {
+    "title": "A crooked little tree grown around a box, half as high again as a grown person.",
+    "before": "a crooked little tree with a thick, knotty brown trunk, spreading roots and a small round crown of green leaves, half as high again as a person. At chest height its trunk has split and grown tightly around a small locked iron-bound box, like two wooden hands, so that only the front of the box with its lock looks out.",
+    "after": "the same crooked little tree with the same crown in the same place, its trunk spread open at chest height around one empty, dark, square hollow with splintered edges, and no box.",
+    "height": 1.5
+   },
+   "Stump with feet": {
+    "title": "A walking tree stump, chest-high to a grown person.",
+    "before": "a thick, round tree stump with grey bark, as high as a person's chest, standing on two big gnarled feet made of roots, one foot lifted in front of the other, frozen stiff in the middle of a step. Warm golden light glows out of every crack in its bark and out of the rings on its flat top.",
+    "after": "only the two gnarled root feet standing in the same place, one in front of the other, cut off flat and clean just above the ankles, showing pale wood rings, and nothing on top of them.",
+    "height": 0.85
+   },
+   "Rolled-up path": {
+    "title": "A giant roll of turf like a rolled-up carpet between two trees, half as high again as a grown person.",
+    "before": "Two old grey tree trunks, one at the far end and one at the near end. Between them lies a strip of the forest ground itself, rolled up like a giant carpet into one thick roll, half as high again as a person, which fills the gap from trunk to trunk. One sees the round layers at its near end, brown earth and green turf by turns, and grass, small roots and blue and yellow flowers stick out all over it.",
+    "after": "The same two tree trunks. The roll is gone: it has been rolled out and lies flat on the ground between the two trunks as one long, thin, even strip of trodden brown earth, with green grass and blue and yellow flowers along both its edges, and the gap between the trunks is open.",
+    "height": 1.9
+   }
+  }
+ },
+ "q282": {
+  "rooms": {
+   "Crack in the mountain": {
+    "words": "A narrow, towering gap between two sheer grey cliffs with snow on their ledges, which rise at both sides up out of the picture. Through the gap one looks far into a hidden green valley: round meadows, a silver river with three small waterfalls, white elven houses with pointed roofs and dark fir woods. Long icicles hang at the edges of the cliffs, and two slim white stone pillars with carved leaves stand at the gap's foot, one on each side.",
+    "light": "cool, even, shadowless daylight, warm soft green in the valley behind"
+   },
+   "Hall of star windows": {
+    "words": "A high white hall whose columns are carved like slender trees, their stone twigs meeting in the pointed vault. Between them at the back stand seven tall, narrow windows of deep blue glass, each filled with hundreds of small silver stars and one large one at its top. A plain white stone chair stands on two steps under the middle window, silver bowls with clear water stand beside it, and white flowers climb up some of the columns.",
+    "light": "cool blue light from the star windows, small silver gleams on the white columns"
+   }
+  },
+  "curios": {
+   "Fat sleeping marmot": {
+    "title": "A very fat marmot asleep on a box, thigh-high to a grown person.",
+    "before": "a small locked wooden box with iron corners, standing flat on the ground, and on top of it a very fat, big, old brown marmot, asleep sitting up with its back a little bent, its eyes shut, its two front paws folded on its round, pale belly, which hangs down over the edges of the box.",
+    "after": "the same very fat marmot lying asleep on its back flat on the ground in the same place, its eyes shut, its two front paws still folded on its round belly, and no box anywhere.",
+    "height": 0.7
+   },
+   "Silver edelweiss": {
+    "title": "A grey rock with silver flowers, waist-high to a grown person.",
+    "before": "a rough grey mountain rock, as high as a person's waist, its whole top covered by a thick cushion of edelweiss, dozens of star-shaped flowers with pointed petals, all of them shining like polished silver, on short silver-grey stems.",
+    "after": "the same rough grey rock in the same place, its top quite bare, with small scraped spots and a few tiny silver specks on it, and not one flower.",
+    "height": 0.75
+   },
+   "Swan gate": {
+    "title": "A gate made of two white stone swans, more than twice as high as a grown person.",
+    "before": "Two giant swans of smooth white stone, more than twice as high as a person, each sitting on its own low stone base, one at the far end and one at the near end, facing each other. Their folded wings touch in the middle and close the way like a wall, and above that their long necks are wound tightly around each other, twice, like a rope.",
+    "after": "The same two white stone swans, each still on its own base, now standing apart, one at the far end and one at the near end, their necks free and held up straight and proud, looking away from each other, and between them there is a wide open way.",
+    "height": 2.2
+   }
+  }
+ },
+ "q283": {
+  "rooms": {
+   "Black velvet salon": {
+    "words": "A low, elegant room cut into black rock, with a long curved sofa of black velvet at its back, full of violet and silver cushions. Heavy purple curtains with silver cords hang on the walls and are drawn aside before a round window, through which one sees the lit towers of an underground city. Tall silver candlesticks with violet candles stand between low black tables with silver goblets, and a silver chandelier shaped like a spider hangs from the ceiling.",
+    "light": "dim violet candlelight, soft silver gleams, deep black shade in the velvet"
+   },
+   "Silver spider temple": {
+    "words": "A vast temple of black stone. A gigantic spider of polished silver stands at its back, bending over a black altar, its round body high under the vault and its eight long jointed legs planted like columns, four on each side. Eight violet gems glow as its eyes. Fine silver threads run from its body to all the corners of the vault like a net, and tall black pillars with silver flames burning on top of them stand along the walls.",
+    "light": "cold violet and silver light from the pillars' flames, long black shade under the vault"
+   }
+  },
+  "curios": {
+   "Armchair full of needles": {
+    "title": "A black velvet armchair full of needles, a little higher than a grown person.",
+    "before": "a high-backed armchair of black velvet with a carved silver frame, a little higher than a person. Hundreds of long, thin, shining steel needles stand straight up out of its seat, close together with their points upwards like a bed of nails, and in the middle of them sits a small locked silver box.",
+    "after": "the same black velvet armchair in the same place, its seat smooth, soft and whole, without a single needle, and no box on it.",
+    "height": 1.15
+   },
+   "Dark elf painting nails": {
+    "title": "A dark elf man on a stool, painting his nails.",
+    "before": "a grown, slender dark elf man with grey-violet skin, long pointed ears and long smooth white hair, in tight violet leather with silver buckles, sitting with crossed legs on a black stool. With a tiny brush he paints the nails of one hand purple and looks at them with great care. Beside him stands a wooden board with six small painted portraits, four of them crossed out with red paint.",
+    "after": "the same man with the same violet leather and grey-violet hands, sitting on the same stool beside the same board, a black cloth hood pulled over his whole head, his wrists tied together with rope before his chest, all ten purple nails spread out carefully to dry."
+   },
+   "Iron web gate": {
+    "title": "A black iron gate forged like a spider web, twice as high as a grown person.",
+    "before": "Two square black iron posts, one at the far end and one at the near end. Between them stands a closed double gate forged of black iron bars in the shape of one giant spider web, with rings and spokes, so narrow that not even an arm fits through. A thick round iron lock sits in the very centre of the web, where a spider would sit.",
+    "after": "The same two iron posts, both halves of the iron web swung wide open against them, and a free way between them. In the inner edge of each half, where the lock was, there is a rough, broken, half-round hole.",
+    "height": 2.0
+   }
+  }
+ },
+ "q284": {
+  "rooms": {
+   "Quiet birch road": {
+    "words": "A light wood of tall white birches with small, pale green leaves, at the back of a wide gravel walk that runs from side to side. A row of white marble benches with curved arms stands along its far edge, one every few steps, with a soft blue cushion on each. Lily of the valley and white violets grow between the trunks, a small stone fountain like a shell trickles between two benches, and faint blue mist hangs deeper in the wood.",
+    "light": "soft, light, even daylight through the thin birch leaves"
+   },
+   "Round water temple": {
+    "words": "A round temple of twelve slender white columns under a low silver dome, rising out of the middle of a wide, calm pool at the back. Between the columns fall thin curtains of glowing, pale blue water, and behind them one sees the shimmer of a tall fountain. Round white stepping stones lead to it over the water between floating white lilies, and silver willows stand around the pool and trail their twigs in it.",
+    "light": "soft, even daylight, a gentle pale blue glow from the curtains of water"
+   }
+  },
+  "curios": {
+   "Basin of false teeth": {
+    "title": "A marble basin full of false teeth with a box, chest-high to a grown person.",
+    "before": "a wide, shallow white marble basin on a short round marble foot, as high as a person's chest. A small treasure box with a golden lock stands in its middle, and all around it, heaped to the rim, are dozens of sets of false teeth, white teeth in pink gums, all wide open and snapping, a few of them leaping up like fish.",
+    "after": "the same marble basin on the same foot. The same false teeth lie still and flat in it, all shut, some stuck together with strings of golden toffee, with an empty round spot in their middle, and no box.",
+    "height": 0.9
+   },
+   "Vase of walking sticks": {
+    "title": "A tall marble vase full of walking sticks, a little higher than a grown person.",
+    "before": "a tall, slim white marble vase with carved ivy around its rim, as high as a person's chest, packed full of about twenty fine walking sticks of dark, red and light wood, their silver knobs and curved silver handles sticking out at the top on all sides like a bunch of flowers.",
+    "after": "the same white marble vase in the same place with only one single walking stick in it, an old one, snapped in its middle, its upper half hanging down over the rim.",
+    "height": 1.15
+   },
+   "Rolled marble bowl": {
+    "title": "A giant marble fountain bowl standing on its edge between two birch trunks, twice as high as a grown person.",
+    "before": "Two thick white birch trunks with black marks, one at the far end and one at the near end, cut off high above. Between them a giant round fountain bowl of white marble stands upright on its rim like a wheel, nearly twice as high as a person, squeezed in from trunk to trunk, its hollow inside turned towards the heroes, green with old water stains.",
+    "after": "The same two birch trunks with the way between them wide open and empty. The same giant marble bowl leans on its edge against the outer side of the trunk at the far end, behind it, and does not reach into the way.",
+    "height": 2.0
+   }
+  }
+ },
+ "q285": {
+  "rooms": {
+   "Last standing stone trees": {
+    "words": "A small grove of nine tall trees turned wholly to grey stone, standing upright in a pale desert. Their stone bark shows every furrow, their stone boughs still carry thousands of thin stone leaves, and a stone bird's nest sits in a fork. Around them broken stone trunks lie half sunk in low dunes, their round broken ends striped in red, yellow and violet like agate, and flat, layered hills of pale rose rock stand far behind.",
+    "light": "dry, clear, even daylight, cool grey shade under the stone leaves"
+   },
+   "Temple in the log": {
+    "words": "The inside of a long temple, cut into one gigantic hollow log of stone, so that its walls and roof form one round tunnel. The walls are polished so thin that they glow like stained glass, in wide wavy stripes of red, orange, violet and blue, with the rings of the old tree in them. Two rows of slim stone pillars, carved as saplings, run back to a round altar of clear yellow agate, and stone benches stand along the walls.",
+    "light": "daylight glowing through the thin stone walls in red, orange and blue, soft violet shade between the pillars"
+   }
+  },
+  "curios": {
+   "Stone bear with box": {
+    "title": "A bear turned to stone with a box in its arms, one and a half times as high as a grown person.",
+    "before": "a big bear, turned all over to rough grey stone, every hair of its fur a stone groove, standing upright on its hind legs, one and a half times as high as a person. With both front paws and long stone claws it hugs a small locked wooden box with brass corners to its chest, and looks guiltily over its shoulder.",
+    "after": "the same grey stone bear in the same place in the same pose, its front paws still bent as if in a hug, a few claws filed short, with nothing but empty air between them and its chest.",
+    "height": 1.5
+   },
+   "Blindfolded warden": {
+    "title": "A blindfolded elf woman on guard beside a stone block.",
+    "before": "a grown, slim elf woman with long pointed ears and a long copper-red braid, in leaf-green leather armour and high boots, standing very straight beside a knee-high square block of grey stone, a long spear upright in her hand. A dark green cloth is tied over her eyes, and she holds her head a little tilted, listening.",
+    "after": "the same woman with the same braid and green armour, the same cloth still over her eyes, sitting on the ground with her back against the same stone block, her mouth annoyed, her wrists in iron shackles in her lap, an iron ring around one ankle with a short chain to the block, the spear gone."
+   },
+   "Stone thorn hedge": {
+    "title": "A thorn hedge turned to grey stone, nearly twice as high as a grown person.",
+    "before": "A thick, dense hedge of twisted thorn branches, all turned to pale grey stone, with stone leaves and spikes as long as fingers, nearly twice as high as a person. It stands between two broad stumps of stone trees, one at the far end and one at the near end, and fills the whole way between them without a hole.",
+    "after": "The same stone hedge between the same two stumps with its middle broken out down to the ground. Its far part still stands beside the far stump and its near part beside the near stump, with pale, jagged broken edges, a few stone thorns and twigs on the ground, and a wide open gap between the two parts.",
+    "height": 1.75
+   }
+  }
+ },
+ "q286": {
+  "rooms": {
+   "Hollow tree street": {
+    "words": "A street inside a gigantic hollow tree trunk that lies on its side, its curved brown walls meeting high above like the roof of a tunnel. Old elven house fronts are carved out of the wood, three storeys high, with round doors, little balconies, spiral columns and dark windows, some of them cracked and crooked. Ferns and pale mushrooms grow on the ledges, a dry carved fountain stands before one house, and round knotholes open high in the wall.",
+    "light": "soft beams of pale sun falling through the knotholes, warm brown shade along the houses"
+   },
+   "Fallen crown": {
+    "words": "The crown of a gigantic fallen tree, a wide square of old bark closed in on all sides by its bare branches, as thick as towers, which rise around it and bend together high above like the bars of a giant cage. Ruined elven platforms, broken stairs and little houses still hang crookedly on the branches, with torn rope bridges between them. Long grey moss trails down, and a few new green shoots grow out of the wood at the back.",
+    "light": "soft, even daylight, light grey shade between the giant branches"
+   }
+  },
+  "curios": {
+   "Model of the tree": {
+    "title": "A wooden model of a great tree with a tiny city on it, a third higher than a grown person.",
+    "before": "a finely carved wooden model of a gigantic tree on a round wooden stand, a third higher than a person, its trunk covered with tiny windows, stairs, bridges and little houses, its crown made of small carved green leaves. At the foot of the trunk is a little pointed gate of golden bars, shut with a tiny lock, and behind it a small locked box.",
+    "after": "the same wooden model of the tree on the same stand, the little golden gate at the foot of its trunk swung wide open, and behind it only a small, dark, empty room.",
+    "height": 1.35
+   },
+   "Clock with gold cones": {
+    "title": "A tall wooden clock with two golden fir cones as its weights, half as high again as a grown person.",
+    "before": "a tall, narrow clock of carved dark wood on two feet, half as high again as a person, shaped like a little elven house with a pointed roof. Its round face has two still hands and small painted leaves instead of hours. Below the face, in its open middle, two weights in the shape of fir cones, made of solid shining gold, hang on two long thin chains.",
+    "after": "the same tall wooden clock in the same place with the same face and the same still hands. The two long thin chains hang down in its open middle with nothing on their ends.",
+    "height": 1.5
+   },
+   "Door with wooden owl": {
+    "title": "A green door in its own frame with a big carved owl on top, more than twice as high as a grown person.",
+    "before": "A round-topped green wooden door, shut tight in a thick frame of brown wood, one post at the far end and one at the near end. On top of the frame, in the middle, sits a big owl carved of brown wood, as big as half a person, whole and upright, facing the heroes. It is alive: its round yellow eyes look down sternly, its beak is open as it speaks, and one wooden wing is raised like a teacher's finger.",
+    "after": "The same frame, the green door swung wide open, and one can walk through between the two posts. The same wooden owl still sits on top in the middle of the frame, its wings folded, its beak shut, its head turned far away from the heroes, quite offended.",
+    "height": 2.3
+   }
+  }
+ },
+ "q287": {
+  "rooms": {
+   "Rope ladder trunks": {
+    "words": "Five gigantic brown tree trunks, each as wide as a house, standing in a row at the back and rising out of the top of the picture. Long rope ladders with wooden steps hang down along them to the ground, with a basket lift on a rope beside one. High up between the lowest boughs one sees the undersides of round wooden houses, hanging bridges and small lanterns. Ferns, giant mushrooms and coiled ropes on wooden pegs stand at the foot of the trunks.",
+    "light": "soft, even, green daylight from high above, brown shade between the trunks"
+   },
+   "Elder's round hall": {
+    "words": "A high round hall built around the trunk of an ancient tree, which stands in the middle of the back like a giant pillar and goes up through the roof. Three rings of wooden balconies with carved railings run around the curved walls, one above the other. Tall windows between them are filled with real leaves in red, gold and green behind glass. A chair grown out of the living bark stands at the foot of the trunk, with woven rugs hung beside it.",
+    "light": "soft red, golden and green light through the leaf windows, warm glow of small lanterns on the balconies"
+   }
+  },
+  "curios": {
+   "Sloth with a box": {
+    "title": "A sloth in the fork of a wooden post with a box, one and a half times as high as a grown person.",
+    "before": "a thick round wooden post with a wide fork at its top, set in a heavy wooden foot, together one and a half times as high as a person. In the fork sits a big, shaggy, grey-brown sloth, fast asleep with a blissful smile, hugging a small locked wooden box with both long arms against its chest.",
+    "after": "the same sloth in the same fork of the same post, still fast asleep with the same smile, hugging a thick bunch of fresh green leaves with both long arms, and no box.",
+    "height": 1.5
+   },
+   "Catfolk woman in tree": {
+    "title": "A catkin woman at the top of a small tree.",
+    "before": "a small, thin tree with a few green leaves, a little higher than a person. To its very top clings a grown, slim catkin woman with a human face, black cat ears, a black bob of hair and a black cat tail, in a yellow silk vest and wide trousers, her arms and legs wrapped around the thin trunk, her tail fluffed up like a bottle brush, looking down with wide, frightened eyes.",
+    "after": "the same woman with the same face, ears, hair and clothes, standing on the ground beside the same small tree, one hand on her hip, her nose in the air, smiling coolly, her tail smooth again."
+   },
+   "Fallen rope bridge": {
+    "title": "A fallen rope bridge caught between two posts, nearly twice as high as a grown person.",
+    "before": "Two thick, round wooden posts, one at the far end and one at the near end. Between them hangs the wreck of a rope bridge, caught on both posts from their tops down to the ground: thick brown ropes knotted into a dense, tangled net, with dozens of broken planks stuck in it crosswise, a wall without any hole big enough for a person.",
+    "after": "The same two wooden posts, now bare. The ropes and the broken planks lie in two low heaps on the ground, one close at the foot of the far post and one close at the foot of the near post, and the whole way between the posts is open.",
+    "height": 1.8
+   }
+  }
+ },
+ "q288": {
+  "rooms": {
+   "Moss courtyard": {
+    "words": "A round courtyard, closed in by a ring of silver-grey tree trunks grown side by side like the walls of a palace. Stairs of living branches, twisted together and set with small leaves, wind up around the trunks to pointed doors and leafy balconies high above. A ring of white mushrooms and a mossy stone bowl with clear water stand in front of the trunks, and long green curtains of leaves hang down between the balconies like banners.",
+    "light": "soft, even, green daylight from above, cool shade between the trunks"
+   },
+   "Golden sap chamber": {
+    "words": "A round room deep inside an ancient tree, its curved walls of dark red wood ribbed with thick veins, in which golden sap glows and slowly runs down like honey. Well behind the open floor stands a round well with a high rim of living wood, filled to the top with shining golden sap. Drops as big as lamps hang from the ceiling, amber stones with leaves inside sit in the walls, and root-like arches frame two dark passages at the sides.",
+    "light": "warm golden light from the sap in the walls and the well, dark red shade between the veins"
+   }
+  },
+  "curios": {
+   "Box in sap bowl": {
+    "title": "A wide wooden bowl of golden sap on a root foot, chest-high to a grown person.",
+    "before": "a wide, round bowl of dark red wood on a foot of three twisted roots, as high as a person's chest, full to the rim with thick golden tree sap that hangs over its edge in slow drops. In the middle the curved lid and the little iron lock of a small box just stick out of the sap, half swallowed by it.",
+    "after": "the same wooden bowl on the same root foot, full to the rim with thick golden sap, its surface smooth and shining like a mirror, and nothing in it.",
+    "height": 0.9
+   },
+   "Duellist with many gloves": {
+    "title": "An elf man beside a heap of gloves.",
+    "before": "a grown, slim elf man with a handsome, sad face, long pointed ears and long black hair tied back, in a wide white duelling shirt, tight black trousers and high boots, a thin sword at his belt. He stands beside a knee-high heap of single white, brown and red gloves, leans forward and holds one white glove out with both hands, begging.",
+    "after": "the same man with the same face, hair and white shirt, standing in the same place beside the same heap of gloves and beaming, his thin sword over his shoulder, his other hand on his hip, one white glove stuck in his belt."
+   },
+   "Harp between two trees": {
+    "title": "Two silver trees with tight silver strings between them, more than twice as high as a grown person.",
+    "before": "Two slim trees with smooth silver bark and a few silver leaves at their tops, one at the far end and one at the near end, leaning a little towards each other. Dozens of thin, tight, shining silver strings are stretched level from trunk to trunk, one close above the other from the ground to high above a person's head, like the strings of a giant harp, too close to slip through.",
+    "after": "The same two silver trees, standing straight, with nothing at all between them, so that the way is free. All the silver strings lie wound up in one neat, thick, shining coil on the ground at the foot of the tree at the far end.",
+    "height": 2.2
+   }
+  }
+ },
+ "q289": {
+  "rooms": {
+   "Thousand-year oak": {
+    "words": "One enormous old oak, its trunk as wide as a castle, standing alone at the back of a flower meadow and filling the picture with its round crown. Hundreds of silver ribbons and long garlands of white and blue flowers hang from all its branches, with small silver bells among them. White, violet and yellow flowers grow thick around its roots, three smooth white stones stand under it like seats, and slim birches ring the meadow far behind.",
+    "light": "soft, clear, even daylight, light green shade under the great crown"
+   }
+  },
+  "curios": {
+   "Licked salt block": {
+    "title": "A white salt block, licked thin, chest-high to a grown person.",
+    "before": "a big block of white, half clear salt, as high as a person's chest, its sides licked smooth, hollow and wavy as if by many tongues, thick at its foot and quite thin in the middle, on a low wooden stand. Through the thin, milky salt in its middle one sees the dark shape of a small iron-bound box with a lock.",
+    "after": "the same white salt block on the same wooden stand, a big, rough, round hole broken into its middle, through which one sees that it is hollow and empty, some white crumbs at its foot, and no box.",
+    "height": 0.9
+   },
+   "Poacher with a sack": {
+    "title": "A wolfkin woman with a big sack and a carrot.",
+    "before": "a grown, sturdy wolfkin woman with a human face, brown wolf ears, wild brown hair and a bushy brown tail, in a long, worn green hunter's coat and high boots, bent forward with a sly grin. She holds a very big, brown, open sack in both hands before her, and in front of its opening one long orange carrot hangs from a string on a short stick.",
+    "after": "the same woman with the same face, ears and hair, sitting on the ground inside her own big brown sack, which is tied shut with rope around her neck, so that only her head looks out, with a very sour face, the orange carrot lying beside her."
+   },
+   "Gate with spiral lock": {
+    "title": "A white stone double gate with a spiral keyhole, twice as high as a grown person.",
+    "before": "A double gate of smooth white stone with carved leaves along its edges, shut tight between two round white stone posts, one at the far end and one at the near end. In its middle, over the crack between the two halves, sits a round silver plate as big as a shield with a deep, dark hole in it, twisted like the inside of a snail shell.",
+    "after": "The same two white posts, both halves of the white stone gate swung wide open against them, the round silver plate with its twisted hole on the edge of the half at the near end, and a wide, free way between the posts.",
+    "height": 2.0
+   }
+  }
+ },
+ "q290": {
+  "rooms": {
+   "Blossom slope": {
+    "words": "A gentle green hillside with dozens of cherry trees in full pink blossom, their dark trunks leaning a little and their crowns touching like one big pink cloud. Yellow daffodils grow in thick bands below them, a small clear brook runs down between mossy stones, and loose petals drift through the air. High on the slope the colours change: beyond the pink trees one sees the first golden autumn crowns and, further off, snow-covered firs.",
+    "light": "soft, mild, even spring daylight, light pink shade under the trees"
+   },
+   "Four season thrones": {
+    "words": "A round clearing with four high-backed stone chairs standing side by side in a shallow curve at its back. The first is overgrown with pink blossom and fresh green, the second with golden wheat and red poppies, the third with red and orange maple leaves and small pumpkins, the fourth with thick blue ice and snow. Behind each chair stands one great tree of the same season, pink, deep green, flaming red and bare white.",
+    "light": "soft, even, clear daylight, a cool blue shimmer around the chair of ice"
+   }
+  },
+  "curios": {
+   "Box in snow globe": {
+    "title": "A big glass snow globe on a wooden foot, chest-high to a grown person.",
+    "before": "a big, clear, perfectly round ball of glass on a round, dark wooden foot, as high as a person's chest. Inside it white snowflakes whirl around, and on a small heap of snow at its bottom stands a small locked red box with golden corners.",
+    "after": "the same glass ball on the same wooden foot in the same place, a round hole with a smooth edge cut into its front, only a little heap of white snow left at its bottom, no flakes in the air and no box.",
+    "height": 0.9
+   },
+   "Dancer at ribbon pole": {
+    "title": "An elf woman dancing at a pole with coloured ribbons.",
+    "before": "a grown, athletic elf woman with long pointed ears and long honey-blonde hair flying behind her, in a short green jacket, a wide red sash and white trousers, whirling with a thin curved sword around a tall wooden pole, from whose top many long red, yellow, blue and green ribbons fly out. Beside the pole stands a mercenary made of straw with an iron helmet on a stick, slashed into pieces.",
+    "after": "the same woman with the same face, hair and clothes, standing upright with her back against the same pole, wound tightly in the red, yellow, blue and green ribbons from her shoulders to her knees, her wrists tied before her with ribbons too, sulking. The curved sword lies on the ground beside the slashed straw man."
+   },
+   "Snowdrift in blossom": {
+    "title": "A high snowdrift between two blossoming cherry trees, twice as high as a grown person.",
+    "before": "Two cherry trees with dark trunks and small pink blossoming crowns, one at the far end and one at the near end. Between them a huge drift of clean white snow is piled up like a wall, twice as high as a person, closed from trunk to trunk, its top curled over like a wave, a few pink petals lying on it.",
+    "after": "The same two blossoming cherry trees. The snow is cut through in the middle down to the ground: one steep white heap still stands against the far trunk and one against the near trunk, with smooth cut sides, and between them there is a clear gap, wide enough to walk through.",
+    "height": 2.4
+   }
+  }
+ }
+}

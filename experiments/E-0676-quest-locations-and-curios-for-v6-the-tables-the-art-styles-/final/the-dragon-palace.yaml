@@ -23,6 +23,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: portrait gallery
+  picture: q268-r4
+  words: "A long, high palace gallery with four portraits as big as houses on its back wall, in heavy golden frames. Each shows a proud dragonkin lord with a horned dragon's head and a rich robe beside his own heap of gold: a red one, a black one, a white one and a green one. Black columns with golden dragons wound around them stand between the pictures, with tall golden vases at their feet, and a painted red ceiling arches far above."
+  light: "warm light from golden candle stands under the portraits, dark red shade under the ceiling"
 - name: Royal dressing room
   concept: A round room of tall golden mirrors, with silk robes, stands of horn rings and round brushes for polishing scales.
   ground: Thick white fur rugs
@@ -64,6 +67,9 @@ rooms:
   ground: Polished black stone
   cover: indoors
   holds: [fight, boss]
+  picture: q268-r12
+  words: "A black hall with a hill of gold coins, crowns, cups and jewels at its back, as high as a house. On its top stands a massive golden throne with a back shaped like a rearing dragon with spread wings. From one round window high in the black wall a single wide ray of pale light falls onto the throne and makes the hill glitter. Black columns stand in the half dark on both sides, with long dark red banners between them."
+  light: "one pale ray from the round window on the gold, everything around it in warm half darkness"
 curios:
 - name: Penniless noble
   concept: A handsome dragonkin man in red velvet, sitting with an empty face on a pile of packed trunks, his golden chain broken.
@@ -75,6 +81,8 @@ curios:
   rooms: [Black rock road, Gallery of dragon lords]
   after: He stands beside his trunks with one small bag and a sword on his shoulder, and one corner of his mouth is smiling.
   classic: exiled noble
+  picture: q268-c1-1
+  words: {title: "A handsome dragonkin man on a pile of trunks.", before: "a handsome, tall grown dragonkin man with a horned dragon's head, dark red scales and a long tail, in a fine coat of red velvet with a white lace collar, sitting on a pile of three packed leather trunks, his shoulders low and his face empty. The two ends of a broken golden chain hang from his collar.", after: "the same man with the same face, scales and red velvet coat, standing upright beside the same three trunks, one small bag in his hand and a sword on his shoulder, one corner of his mouth smiling, the broken chain gone."}
 - name: Royal appraiser
   concept: A cool dragonkin woman in black silk on a stool, sticking price labels on iron shackles, a big iron ball in her lap.
   kind: person
@@ -103,6 +111,8 @@ curios:
   holds: [loot box]
   rooms: [Gallery of dragon lords, Golden coin bedroom]
   after: Both sleeves of the silk robe hang loose and light.
+  picture: q268-c1-2
+  words: {title: "A red silk robe on a golden stand, a little higher than a grown person.", before: "a wide robe of red silk with golden dragons on it, spread out on a golden stand, a post on a round foot with a long crossbar through both its wide sleeves, a little higher than a person. One sleeve hangs light and loose. The other is pulled straight down by something heavy: the square shape of a small locked box bulges in its bottom, and one iron corner looks out of the opening.", after: "the same red silk robe on the same golden stand, both wide sleeves hanging loose, light and quite flat, at the same height, and no box."}
 - name: Basket of golden scales
   concept: A tall basket full of shed golden dragonkin scales, with a broom and a long-handled brush leaning on it.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Council chamber, Gallery of dragon lords, "Dragons' landing court"]
   after: Both golden doors stand wide open, with a rope hanging from the high handle.
+  picture: q268-w1
+  words: {title: "A golden double door in a black stone frame, two and a half times as high as a grown person.", before: "A huge double door of gold with carved dragons and clouds, shut tight in a black stone frame, one thick post at its far end and one at its near end, two and a half times as high as a person. Its single big golden handle, a ring in a dragon's mouth, sits very high up, far above a person's head, where nobody can reach it.", after: "The same black stone frame, both golden doors swung wide open against their posts and a free way between them. A long rope hangs down from the high golden ring of one of the doors to the ground."}

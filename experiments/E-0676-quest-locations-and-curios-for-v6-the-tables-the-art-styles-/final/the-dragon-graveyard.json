@@ -52,7 +52,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q266-r5",
+   "words": "A deep trench in brown and yellow layered rock, its long straight wall filling the back of the picture. Along this wall winds the tail of a buried dragon, half dug out of the stone: dozens of pale bones as big as barrels, one behind the other, with long spikes on top, growing thinner towards the end. Wooden ladders and planks lean on the wall, baskets of earth and small brushes stand beneath it, and strings with red flags mark the bones.",
+   "light": "soft, even daylight from above, brown shade at the foot of the trench wall"
   },
   {
    "name": "Bone carvers' huts",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q266-r12",
+   "words": "A towering tomb of dark red marble that stands whole among ruins, like a giant stone chest on five wide steps. On its lid lies a sleeping dragon carved of black stone, as long as a ship, its head on its claws and its tail hanging down over one corner. Long red banners with golden borders hang from tall poles around it, big golden bowls with burning fires stand on the steps, and giant pale ribs rise out of the ground far behind.",
+   "light": "soft, even daylight, the warm glow of the fire bowls on the red marble"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Under the wing bones"
    ],
    "after": "The jaws are shut, and her furious face and her roped hands look out between the big teeth.",
-   "classic": "grave robber"
+   "classic": "grave robber",
+   "picture": "q266-c1-1",
+   "words": {
+    "title": "A masked woman in the jaws of a dragon skull.",
+    "before": "a grown, slim human woman with a black cloth mask over her mouth and nose, dark brown hair in a braid and a brown leather suit, kneeling inside the wide-open jaws of a huge pale dragon skull, whose upper jaw is propped up by a thick stick. She saws at one of its long teeth with a small saw, and a sack full of big teeth stands beside the skull.",
+    "after": "the same skull with its jaws shut, the thick stick lying in front of it. Between the big front teeth the same woman looks out, the mask slipped down to her chin, with a furious face, and her two hands, tied together with rope, stick out between the teeth beside her. The sack still stands beside the skull."
+   },
+   "height": null
   },
   {
    "name": "Drake bones on gold",
@@ -226,7 +239,14 @@
     "Tail bone trench",
     "Rain-filled coffin"
    ],
-   "after": "The bony claw stands wide open, and there is nothing in it."
+   "after": "The bony claw stands wide open, and there is nothing in it.",
+   "picture": "q266-c1-2",
+   "words": {
+    "title": "A dragon's bony claw holding a box, a little higher than a grown person.",
+    "before": "the claw of a dead dragon, all of pale old bone, a little higher than a person, rising on its thick wrist bone out of a low heap of grey stones. Its four long fingers with curved black talons are closed like a cage around a small locked iron box, and small wooden pegs hold the finger joints together.",
+    "after": "the same bony claw rising out of the same heap of stones, its four long fingers with the black talons spread wide open like a flower, and nothing between them."
+   },
+   "height": 1.15
   },
   {
    "name": "Giant bone",
@@ -461,7 +481,14 @@
     "Road of broken lids",
     "Tail bone trench"
    ],
-   "after": "There is a wide gap through the middle of the wall, with the giant bones lying to its left and right."
+   "after": "There is a wide gap through the middle of the wall, with the giant bones lying to its left and right.",
+   "picture": "q266-w1",
+   "words": {
+    "title": "A high wall of round dragon bones, nearly twice as high as a grown person.",
+    "before": "A thick, high wall piled up of round bones from a dragon's back, pale yellow and as big as barrels, each with a hole through its middle and three blunt spurs, stacked close on top of each other from the far end to the near end, nearly twice as high as a person, without a gap.",
+    "after": "The same bone wall with its middle broken out. The part at the far end and the part at the near end still stand on the same line, as high as before, their inner sides sloping down in steps of loose bones, and between them there is an empty gap, wide enough to walk through."
+   },
+   "height": 1.8
   }
  ]
 }

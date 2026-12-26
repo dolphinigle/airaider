@@ -1,0 +1,315 @@
+{
+ "q171": {
+  "rooms": {
+   "Fallen tree bridge": {
+    "words": "A giant fallen tree lies from side to side over a broad, slow, green stream like a bridge, its trunk thicker than a house is high, flat and worn on top, with a rope railing on short poles. Long grey-green beards of moss hang down from it almost to the water. The stream behind the grassy bank is thick and shiny as syrup, with round bubbles on it, and swamp trees with swollen feet, yellow marsh flowers and tall reeds stand on the other shore.",
+    "light": "muted, even daylight, green reflections from the stream under the great trunk"
+   },
+   "Great slime tree": {
+    "words": "A gigantic dead tree without leaves, its bleached grey trunk as wide as a castle, stands at the back with crooked branches like antlers. It is hollow and full of glowing yellow-green slime, which shines through every crack and runs out of every knot hole in thick, slow streams, over its bark and its roots into a round pool. Slime hangs from its branches in long drops like lanterns, and small dead trees, wrapped in slime up to their middle, stand around it.",
+    "light": "dull, even daylight, a yellow-green glow from the cracks of the tree"
+   }
+  },
+  "curios": {
+   "Slime under a box": {
+    "title": "A small pink slime with a box on its back, knee-high to a grown person.",
+    "before": "a small, round, shiny pink slime, a soft blob like a drop of jelly with two big dark friendly eyes and a tiny mouth, flat on the ground. It carries a locked black iron box on its back, half sunk into it, like a snail carries its shell, and looks a little tired under the weight.",
+    "after": "the same pink slime with the same big eyes in the same place, wearing an old wooden bucket upside down on its back like a snail's shell, smiling with great pride, and no iron box anywhere.",
+    "height": 0.65
+   },
+   "Boxes of snails": {
+    "title": "A stack of flat boxes full of snails, waist-high to a grown person.",
+    "before": "five flat, open wooden boxes, stacked crosswise on each other with gaps between them, as high as a person's waist, full of fat brown snails with striped, curled shells and long feelers. A few snails are slowly crawling over the rims and down the outside of the boxes.",
+    "after": "the same five flat wooden boxes stacked in the same way in the same place, all empty, with silver, shiny snail trails winding over their boards, and not one snail left.",
+    "height": 0.8
+   },
+   "Curtain of slime": {
+    "title": "A curtain of slime between two dead trees, nearly twice as high as a grown person.",
+    "before": "Two bare, dead grey trees, one at the far end and one at the near end, with a thick branch that reaches from one to the other high above. From this branch a thick curtain of shining green slime hangs down to the ground in heavy, wavy folds and sticks to both trunks, closed from tree to tree, with bubbles inside it.",
+    "after": "The same two dead trees with the same branch between them. The green slime curtain is parted in the middle into two halves, each drawn aside like a window curtain and tied to its own tree with a thick brown rope, one at the far end and one at the near end, and the wide way between them is free.",
+    "height": 1.85
+   }
+  }
+ },
+ "q172": {
+  "rooms": {
+   "White stone curtain": {
+    "words": "A high cliff of smooth white stone fills the whole back and hangs down in deep, round folds like an enormous curtain. Thin, shining ribbons of red jelly run slowly down between the folds and gather in small, round, white stone basins at its foot, one below the other like stairs. White stone cones as tall as houses, built up by the dripping water, stand beside them, and wooden poles with red and pink wet cloths lean in a row at one side.",
+    "light": "soft, even daylight, pale rosy shade in the folds of the stone"
+   },
+   "Jelly summit": {
+    "words": "The top of a white mountain, shaped like one huge, shallow stone bowl with a wavy rim. In it sits a hill of clear, shining jelly, higher than a house, pale gold with streaks of rose and green, so transparent that one sees round stones, a small wooden hut and air bubbles deep inside. Jelly drips over the rim in long, thick tongues. Tall white stone needles stand around the bowl, and far lower mountain tops lie behind.",
+    "light": "clean, even mountain daylight, soft coloured glints inside the clear jelly"
+   }
+  },
+  "curios": {
+   "Box in white stone": {
+    "title": "A stump of white stone with a box, waist-high to a grown person.",
+    "before": "a thick, round stump of smooth white dripstone, with folds and small drips like a burnt-down candle, as high as a person's waist. A small locked box with brass corners has grown halfway into its top, the white stone running up over its sides like icing, its lock and lid still showing.",
+    "after": "the same white stone stump in the same place, a deep square hole with rough, chipped edges in its top where the box was, a few white splinters at its foot, and no box anywhere.",
+    "height": 0.75
+   },
+   "Jelly woman with a ring": {
+    "title": "A woman of violet jelly with a diamond ring.",
+    "before": "a beautiful grown woman made entirely of clear, shining violet jelly, with a woman's face, long wavy jelly hair and a long, flowing jelly gown that spreads out into a round puddle on the ground. Troubled, she holds up one hand, on which a golden ring with a huge sparkling diamond has sunk deep into her soft finger.",
+    "after": "the same woman of clear violet jelly with the same face, hair and gown in the same place, holding up the same hand with spread, bare, smooth fingers and smiling with relief, and no ring anywhere."
+   },
+   "Fallen drying frames": {
+    "title": "A tangle of fallen drying frames and wet cloth, one and a half times as high as a grown person.",
+    "before": "High drying frames of long, thin wooden poles have fallen over each other and stand and lie in one big, crossed tangle from the far end to the near end, higher than a person. Long wet cloths in red, yellow, blue and violet hang twisted over and between the poles, dripping, and close every gap.",
+    "after": "The same poles and the same coloured cloths in two tidy heaps on the same line, one at the far end and one at the near end, the poles stacked below and the wet cloths folded over them, and a wide clear way between the two heaps.",
+    "height": 1.5
+   }
+  }
+ },
+ "q173": {
+  "rooms": {
+   "Great slime cistern": {
+    "words": "A vast underground hall with hundreds of old brick columns, row behind row, standing in a lake of glowing green slime behind the platform and mirrored in it. Towards the back the slime climbs up the columns higher and higher, until it reaches the vaulted roof and hangs down in thick curtains. Round pipe mouths in the side walls drip, a rusty iron walkway lies half sunk between two columns, and big slow bubbles swell on the surface.",
+    "light": "an eerie green glow from below, the brick vaults in black-green shade"
+   }
+  },
+  "curios": {
+   "Rubbish basket": {
+    "title": "A tall iron basket full of rubbish, a little higher than a grown person.",
+    "before": "a tall, narrow basket of rusty iron bars on three short iron feet, a little higher than a person, full to the top with wet rubbish: old boots, grey rags, a broken umbrella, a cracked wooden spoon. The front of a small locked box shows in the middle between the bars and the boots, its lock shining.",
+    "after": "the same iron basket in the same place with the same boots, rags and umbrella, a dark hole in the middle of the rubbish where the box was, one boot hanging out over the top, and no box anywhere.",
+    "height": 1.35
+   },
+   "Pipe with crystals": {
+    "title": "A broken iron pipe with crystals, a little higher than a grown person.",
+    "before": "a thick, rusty, broken iron pipe with a bolted round flange as its foot, standing upright on the ground, as high as a person's chest. Out of its wide open mouth grows a big bunch of long, pointed crystals in all the colours of the rainbow, red, yellow, green, blue and violet, up to over a person's head.",
+    "after": "the same rusty iron pipe standing in the same place, its jagged round mouth open and bare, with only brown rust along its rim, and no crystals anywhere.",
+    "height": 1.15
+   },
+   "Wall of old fat": {
+    "title": "A lump of old fat between two brick pillars, nearly twice as high as a grown person.",
+    "before": "Two square red brick pillars, one at the far end and one at the near end. Between them a huge, lumpy, grey-white mass of hard old kitchen fat is stuck like a plug, smooth and greasy, higher than a person and touching both pillars, with old rags, chicken bones and a bent ladle frozen into it. There is no gap.",
+    "after": "The same two brick pillars with the same grey lump of fat between them. A round hole, higher than a person, leads straight through its middle at the ground like a short tunnel, its walls smooth and shiny, a few lumps of fat lying at the foot of the far part, and one sees out at the other side.",
+    "height": 1.75
+   }
+  }
+ },
+ "q174": {
+  "rooms": {
+   "Fishing boat cove": {
+    "words": "A row of wooden fishing boats, painted red, turquoise, yellow and white, lies pulled up side by side on a pebble beach, with painted eyes on their bows and nets hung over their sides. Low green cliffs with pink sea flowers curve around behind them, and a wooden stair climbs up to a few white cottages. Between the boats and the cliffs lie small rock pools with a glimmer of blue jelly in them, and lobster baskets and striped floats are stacked against a rock.",
+    "light": "friendly, even seaside daylight, light shade under the boats' round sides"
+   },
+   "Ship in the jelly": {
+    "words": "A hill of clear blue jelly rises on the bare sea bed at the back, smooth and round like an enormous drop. A whole sailing ship is stuck inside it, tilted a little to one side, with its three masts, its white sails still full and its golden lanterns, as if it were sailing through glass. Strings of air bubbles and a floating anchor hang around it in the blue. Black rocks with orange starfish shapes of coral, wet ribbed sand and shallow pools lie at the foot of the hill.",
+    "light": "soft, even daylight, pale blue light shining through the clear jelly"
+   }
+  },
+  "curios": {
+   "Slime in diving helmet": {
+    "title": "A brass diving helmet with a slime in it, on a small box, waist-high to a grown person.",
+    "before": "an old, round, dented brass diving helmet with bolts around its collar and one big round window in front, standing on top of a small locked wooden box with iron bands. A yellow slime is stuck inside the helmet and fills it, its two big worried eyes and small mouth pressed against the round glass.",
+    "after": "the same brass diving helmet standing on the ground in the same place, empty, its round window open on its hinge, and close beside it, touching it, a round yellow slime with the same two big eyes, smiling happily, and no box anywhere.",
+    "height": 0.85
+   },
+   "Sledge of oysters": {
+    "title": "A sledge with four baskets of oysters, waist-high to a grown person.",
+    "before": "a low, long wooden sledge with two runners and a pulling rope, and on it four big round wicker baskets in two rows, heaped full of grey, rough, wet oyster shells, a few strips of green seaweed between them, together as high as a person's waist.",
+    "after": "the same wooden sledge in the same place with the same four wicker baskets, all empty, so that one looks at their woven insides, and one open oyster shell, silver-white inside, lying on the front of the sledge.",
+    "height": 0.75
+   },
+   "Stranded jellyfish": {
+    "title": "A giant jellyfish between two rocks, more than one and a half times as high as a grown person.",
+    "before": "Two dark, wet rocks with small shells on them, one at the far end and one at the near end. Between them lies a stranded giant jellyfish, a high, round, clear violet dome like a tent, higher than a person, pressed tightly against both rocks, with a paler flower pattern inside it and its long frilly tentacles spread in front of it on the ground.",
+    "after": "The same two dark, wet rocks in the same places, dripping, a thin film of violet slime on their inner sides and a shallow puddle on the ground that joins them, the wide way between them free, and no jellyfish anywhere.",
+    "height": 1.65
+   }
+  }
+ },
+ "q175": {
+  "rooms": {
+   "Dripping tar cave": {
+    "words": "A low, wide cave of black and brown rock. Long, thin, shining threads of black tar hang from its whole roof like a curtain of strings, some reaching down to round, thick tar cones that have grown up beneath them. Clusters of sharp yellow sulphur crystals cover the back wall like frost and glitter, two old wooden buckets hang on an iron chain between them, and an opening at the back leads into a second cave with a dark, slowly bubbling tar pool.",
+    "light": "a faint yellow glow from the crystals, one oil lantern on a hook, thick brown darkness behind"
+   },
+   "Giant tar bubble": {
+    "words": "A deep, round crater with steep walls of cracked grey rock. In the middle at the back it is filled with boiling black tar, and out of the tar swells one gigantic round bubble as high as a house, black and mirror-smooth, with rainbow colours swimming over its skin like oil on water. Smaller bubbles rise around it, thick tar ropes stretch from its foot to the rocks, and the giant white tusks and ribs of long-dead beasts stick out of the crater's edge.",
+    "light": "hazy, even daylight, dull rainbow gleams on the black tar"
+   }
+  },
+  "curios": {
+   "Tar puppet with box": {
+    "title": "A tar puppet with a box on its knees, chest-high to a grown person.",
+    "before": "a clumsy puppet as big as a person, made of crossed sticks and lumps of shining black tar, with a round tar head, two white shells for eyes and a straw hat, sitting on the ground with its stick legs stretched out. A small wooden box with a lock is stuck on its sticky black knees, thin threads of tar running up its sides.",
+    "after": "the same tar puppet with the same shell eyes and the same straw hat, sitting in the same place, its two stick hands lying on its empty knees, a few short black threads of tar standing up from them, and no box anywhere.",
+    "height": 0.95
+   },
+   "Tar-covered idol": {
+    "title": "A black idol on a stone pedestal, a little higher than a grown person.",
+    "before": "a square, sand-coloured stone pedestal with a carved edge, as high as a person's waist, and on it a small, squat idol with a big round face and folded arms, completely covered with thick, shining black tar that drips down over the edge. One long scratch across its belly shows pure, gleaming gold under the black.",
+    "after": "the same stone pedestal in the same place, empty on top, with a ring of black tar drops around its upper edge and a few black runs down its front, and no idol anywhere.",
+    "height": 1.35
+   },
+   "Ribs full of tar": {
+    "title": "A row of giant ribs with tar between them, nearly twice as high as a grown person.",
+    "before": "Six giant, curved, yellow-white ribs of a long-dead beast stand upright in one row from the far end to the near end, nearly twice as high as a person, their feet in one long, low hump of tar. The gaps between them are filled up to the tips with hard, black, shining tar like the panes of a dark window.",
+    "after": "The same row of giant ribs with the same black tar between them on the same line. Between the two ribs in the middle the tar is broken out from the ground up, a wide hole with jagged black edges, higher than a person, and a few black lumps lie at the foot of the far ribs.",
+    "height": 1.85
+   }
+  }
+ },
+ "q176": {
+  "rooms": {
+   "Green window corridor": {
+    "words": "A long corridor of pale marble with a row of tall, round-topped windows along its back wall. Thick, clear green jelly presses against all of them from outside like deep water, with leaves, air bubbles and a drowned lantern caught in it, and at one cracked pane a fat green drop bulges in. White marble busts of forgotten nobles stand on columns between the windows, a faded golden pattern runs along the ceiling, and a carved door stands half open at the end.",
+    "light": "wavering green light through the jelly in the windows, cool grey shade between them"
+   },
+   "Swallowed temple": {
+    "words": "A giant dome of clear green jelly rises in the middle of a ruined square, higher than the towers around it. Inside it, whole and clean as on its first day, stands a white temple with a row of columns, a triangular front and a golden statue on its roof, slightly wavy as if seen through water. Broken grey towers with empty windows stand in a half circle around the dome, green jelly running down between their stones, and fallen columns lie at its foot.",
+    "light": "mild, even daylight, pale green light spreading from the clear dome"
+   }
+  },
+  "curios": {
+   "Shrine with stone block": {
+    "title": "A small stone shrine with a stone block in front of it, a little higher than a grown person.",
+    "before": "a small grey stone shrine like a little house with a pointed roof, a little higher than a person, its opening closed by a row of thick iron bars that stand up out of the sill, and behind them a shining golden treasure box. From the shrine a flat stone slab runs out to the front, with a square stone plate raised a hand's width above it, and beside the plate a heavy square stone block with a ring, knee-high.",
+    "after": "the same small shrine on the same stone slab in the same place, the stone block standing on top of the square plate and pressing it down flat, the iron bars sunk out of sight into the sill, the opening of the shrine free, dark and empty, and no treasure box anywhere.",
+    "height": 1.35
+   },
+   "Golden sun mosaic": {
+    "title": "A piece of temple wall with a golden sun, as high as a grown person.",
+    "before": "a thick, broken piece of white temple wall with ragged edges, standing upright by itself, as high as a person. On it a great round sun with wavy rays is laid out of hundreds of thick, shining, square gold pieces, on a ground of small dark blue stones.",
+    "after": "the same piece of wall standing in the same place with the same dark blue stones, the shape of the round sun with its rays now only rough, bare, grey mortar with small square dents, and not one piece of gold left.",
+    "height": 1.1
+   },
+   "Giant jelly cube": {
+    "title": "A giant cube of jelly between two columns, twice as high as a grown person.",
+    "before": "Two broken white marble columns, one at the far end and one at the near end. Between them stands a huge, clear green cube of jelly with smooth sides and rounded edges, twice as high as a person, and presses tightly against both columns. An old, dented iron helmet and a few air bubbles float in the middle of it.",
+    "after": "The same two marble columns in the same places. The green jelly lies cut into thick, clear slices and lumps, one low pile at the foot of the far column and one at the foot of the near column, the old iron helmet on top of the far pile, and the wide way between them is clear.",
+    "height": 1.95
+   }
+  }
+ },
+ "q177": {
+  "rooms": {
+   "Slimy high street": {
+    "words": "A steep street of wide stone steps climbs up at the back between tall, crooked, half-timbered houses that lean their gables together. Three shining streams of slime, one pink, one yellow and one turquoise, run side by side down the steps, over the edges like little waterfalls, and into an iron drain at their foot. Slime drips from the shop awnings and window boxes, painted wooden signs in the shape of a boot, a loaf and a key hang over the doors, and buckets and mops lean at the walls.",
+    "light": "light, even daylight, coloured glints from the wet slime on the house walls"
+   },
+   "Great drain square": {
+    "words": "The highest square of a town, with a round iron drain as big as a pond in its middle, behind the open paving. Its heavy grating has burst, and slime in pink, blue, yellow and green boils up out of it like a fountain, as high as the houses, and folds over itself in thick, glossy waves. Tall, narrow houses with stepped gables and a town hall with a crooked clock tower without hands stand around it, coloured slime hanging from their roofs like icing.",
+    "light": "clear, even daylight, shiny coloured reflections on the house fronts"
+   }
+  },
+  "curios": {
+   "Laundry press with box": {
+    "title": "A laundry press with a box between its rollers, a little higher than a grown person.",
+    "before": "a big laundry press: a heavy, dark wooden frame on four feet, a little higher than a person, with two thick, pale wooden rollers lying one above the other, big iron screws at both ends and a large iron crank wheel at its side. A small, flat, locked box is jammed tightly between the two rollers, a little bent.",
+    "after": "the same laundry press with the same crank wheel in the same place, its upper roller lifted high in the frame, a wide empty space between the two rollers, and no box anywhere.",
+    "height": 1.25
+   },
+   "Street sweeper's barrel": {
+    "title": "A street sweeper's barrel on wheels with a broom, a little higher than a grown person with the broom.",
+    "before": "an open wooden barrel, as high as a person's waist, fixed upright on a small iron cart with two wheels, a leg and a handle, with a long twig broom standing in it. It is full to the brim with thick, clear pink slime, some running down its side, and dozens of gold coins shine inside the slime at the top.",
+    "after": "the same barrel on the same cart in the same place with the same broom standing in it, one of its front boards broken low, so that one sees only a little thin pink water at its bottom, and not one coin left.",
+    "height": 1.45
+   },
+   "Giant slime bubble": {
+    "title": "A giant slime bubble between two street lamps, twice as high as a grown person.",
+    "before": "Two old black iron street lamps with glass lanterns, one at the far end and one at the near end. Between them sits a huge, round, shining green bubble of slime, thin-skinned and see-through like a soap bubble, twice as high as a person, blown up so tightly that it bulges around both lamp posts and rests on the ground.",
+    "after": "The same two iron street lamps in the same places, green drops of slime running down their posts and hanging from their lanterns, a thin, flat green puddle on the ground from one lamp to the other, and the way between them free.",
+    "height": 1.95
+   }
+  }
+ },
+ "q178": {
+  "rooms": {
+   "Bulging castle yard": {
+    "words": "The square yard of a grey castle, with walls of three floors around the back. Out of every window, arrow slit and door thick, clear green jelly swells in fat, round bulges like dough out of a bowl, pushing the shutters aside and carrying a wooden chair, a kettle and a striped mattress with it. A round corner tower wears a cap of jelly on its pointed roof. A stone well, a wooden stable with a sagging roof and a rack of practice swords stand along the walls.",
+    "light": "even daylight, soft green gleams under the bulging windows"
+   },
+   "Throne in the jelly": {
+    "words": "A high throne hall whose whole back is one wall of glowing, clear blue-green jelly, from the ground up to the vault. Deep inside it one sees a golden throne on three steps, tilted a little, two long red banners, a suit of armour and a crown, all floating quite still like flies in amber. Rounded lumps of jelly push forward between black marble columns, tall iron candle stands lean at both sides, and a torn red carpet disappears into the jelly.",
+    "light": "a calm blue-green glow from the jelly wall, the columns in front of it dark"
+   }
+  },
+  "curios": {
+   "Jelly castle with box": {
+    "title": "A dessert jelly shaped like a castle, chest-high to a grown person.",
+    "before": "a giant red dessert jelly in the shape of a castle with four round towers and battlements, clear and shining like glass, as high as a person's chest, standing on a wide, flat silver plate. In its middle one sees the dark shape of a small locked box through the red.",
+    "after": "the same red jelly castle on the same silver plate in the same place, cut cleanly from top to bottom into two halves that have slid a little apart, an empty square hollow in the cut faces, and no box anywhere.",
+    "height": 0.85
+   },
+   "Slime trainer": {
+    "title": "An orc man behind a pair of stocks.",
+    "before": "a grown, stout orc man with green skin, short tusks and a curled black moustache, in a red circus coat with golden braid, white trousers and black boots, sitting on a low stool behind wooden foot stocks: two thick boards with two half-round holes, held by two short posts, the upper board swung up. His feet rest comfortably in the open notches of the lower board, and he grins and holds up a hoop wound with red ribbon.",
+    "after": "the same man with the same face, moustache and clothes, sitting on the same stool, both boards of the same stocks shut and locked around his ankles, his wrists tied together in front of him with rope, his own ribboned hoop hanging around his neck, looking glum."
+   },
+   "Drawbridge with a winch": {
+    "title": "A small drawbridge pulled up between two stone posts, nearly twice as high as a grown person.",
+    "before": "Two thick square stone posts, one at the far end and one at the near end. Between them a small drawbridge of heavy brown planks with iron bands is pulled up and stands upright like a closed door, higher than a person, held by two chains from its top corners to the tops of the posts. A rusty iron winch with a crank is fixed to the near post.",
+    "after": "The same two stone posts with the same winch. The same small bridge of brown planks is let down and lies flat on the ground between the two posts, its two chains hanging loosely from the tops of the posts to its front corners, and the way over it is free.",
+    "height": 1.8
+   }
+  }
+ },
+ "q179": {
+  "rooms": {
+   "Wrecked laboratory": {
+    "words": "A large vaulted laboratory. Long, heavy tables stand along the back, crowded with glass flasks, copper stills, twisted tubes and small burners, but one half of the room is smashed: shelves hang crooked, a table is broken in two, and slime in orange and violet drips from the vault, over the bottles and down the walls. A stuffed crocodile made of cloth hangs from the ceiling, a round furnace glows in a corner, and tall round windows are splashed with colours.",
+    "light": "small blue burner flames and an orange furnace glow, the vault in brown shade"
+   },
+   "Burst giant tank": {
+    "words": "A round hall with riveted iron walls. In the middle at the back stands one enormous glass tank as high as a tower, held by iron rings, its whole front burst open in jagged pieces, and a mountain of glossy slime, turquoise, pink and yellow in thick swirls, has poured out of it and lies in a high heap at its foot. Copper pipes as thick as barrels run from the tank to the walls, with round gauges and hand wheels, and an iron gallery runs around the hall above.",
+    "light": "coloured light glowing out of the slime, small red warning lamps, the iron walls dark"
+   }
+  },
+  "curios": {
+   "Box in slime tank": {
+    "title": "A glass tank of blue slime on an iron stand, a little higher than a grown person.",
+    "before": "a round glass tank with a brass rim and a small brass tap at its bottom, on an iron stand with four legs, together a little higher than a person. It is full of thick, clear, dark blue slime with a few bubbles, and at its bottom one sees a small locked box with silver edges.",
+    "after": "the same round glass tank on the same iron stand in the same place, clear and empty, only a few thin runs of blue slime on the inside of its glass and one drop hanging from the open tap, and no box anywhere.",
+    "height": 1.25
+   },
+   "Invisible assistant": {
+    "title": "An invisible man in a white coat on a stool.",
+    "before": "the clothes of an invisible grown man, sitting upright on a round wooden stool as if somebody wore them: a buttoned long white coat, grey trousers, brown shoes and white gloves, all filled out, and above the empty collar a pair of round glasses floating where his eyes must be, with nothing else, no head and no hair. One glove waves for help.",
+    "after": "the same white coat, grey trousers, brown shoes and round glasses, now worn by a grown, slim human man with freckles and untidy red hair, sitting on the same stool, who has taken the gloves off into his lap and beams at his own two bare hands."
+   },
+   "Door with coloured pipes": {
+    "title": "An iron door locked by glass pipes, nearly twice as high as a grown person.",
+    "before": "A heavy frame of dark iron with one thick post at its far end and one at its near end and a beam across the top, and in it a closed door of riveted grey iron. Thick glass pipes, bent like a maze, run all over the door and into the frame on both sides, full of shining red, blue and yellow liquid, and meet in a round lock in its middle.",
+    "after": "The same iron frame with the same two posts. The same iron door has swung wide open and stands folded back against the far post, the glass pipes on it broken off short, clear and empty, a few splinters of glass at its foot, and the way through the frame is free.",
+    "height": 1.8
+   }
+  }
+ },
+ "q180": {
+  "rooms": {
+   "Lollipop forest": {
+    "words": "A dense forest of giant lollipops as high as trees. Their thin white sticks stand close together like trunks, and their round, flat, shining heads are striped in spirals, red and white, orange and yellow, violet and mint green, one in front of the other up to the top of the picture. Bushes of pink sugar crystals and mushrooms of meringue grow between the sticks, a small stream of dark chocolate shines behind them, and pale blue sugar hills lie far off.",
+    "light": "cheerful, soft, even daylight, light mint-coloured shade between the sticks"
+   },
+   "Jelly palace": {
+    "words": "A huge palace hall built completely of clear red jelly. Round, slightly wobbling pillars as thick as towers stand in two rows and hold a vault that shines like dark red glass, with air bubbles and whole cherries inside it. At the back, on five steps of white sugar, rises a high throne of jelly with a thick cushion of whipped cream and a crown of candied fruit on its back. Curtains of pink sugar threads and tall lamps of barley sugar stand beside it.",
+    "light": "warm ruby light glowing through the jelly walls, honey-yellow light from the sugar lamps"
+   }
+  },
+  "curios": {
+   "Chocolate hare with box": {
+    "title": "A giant chocolate hare, nearly one and a half times as high as a grown person.",
+    "before": "a giant hollow hare of shining brown chocolate, sitting upright with long raised ears and a big yellow sugar ribbon around its neck, taller than a person. A wide, jagged crack runs down its round belly, and through it one sees a small locked box with golden edges inside.",
+    "after": "the same chocolate hare with the same ears and ribbon in the same place, a big open hole in its belly, so that one sees its hollow, empty inside and how thin the chocolate is, a few pieces of chocolate lying at its feet, and no box anywhere.",
+    "height": 1.45
+   },
+   "Candy floss bush": {
+    "title": "A bush of candy floss, as high as a grown person.",
+    "before": "a round bush as high as a person on a short brown trunk with a few roots, its whole crown made of soft, fluffy candy floss, silver at the outside and pink deeper in, fine threads like silk shining all over it, with a few thin brown twigs looking out.",
+    "after": "the same bush in the same place on the same short trunk, nothing left but its bare, thin, brown, branching twigs, with one tiny pink tuft on the highest of them.",
+    "height": 1.1
+   },
+   "Candy cane gate": {
+    "title": "A gate of candy canes, twice as high as a grown person.",
+    "before": "A high gate of thick candy canes, striped red and white, each as thick as a leg and bent into a hook at its top. They stand upright close beside each other in one row from the far end to the near end, and have grown together at the top and in the middle with lumps of clear sugar, like the bars of a prison.",
+    "after": "The same row of red and white candy canes on the same line, two of them still standing at the far end and two at the near end, joined to each other in pairs. The middle canes are gone except for short, melted stumps at the ground, and a wide gap is open between the two pairs.",
+    "height": 1.9
+   }
+  }
+ }
+}

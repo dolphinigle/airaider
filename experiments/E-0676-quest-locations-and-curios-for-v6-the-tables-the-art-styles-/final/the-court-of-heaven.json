@@ -83,7 +83,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q250-r8",
+   "words": "A wide plain of thick, smooth white cloud with a big round hole in it, lying well behind the open ground. A golden railing with curled posts runs all around the hole, and deep down inside it one sees the green world, tiny and far away: forests like moss, a silver thread of a river and a town as small as a crumb. Rounded towers and hills of cloud rise behind, with a slim golden signal bell and white marble benches between them.",
+   "light": "soft, even, pearly daylight, faint pink and blue shade in the folds of the clouds"
   },
   {
    "name": "Angels' dining terrace",
@@ -124,7 +127,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q250-r12",
+   "words": "A huge open court on top of the clouds, with seven tall thrones of white marble standing in a half circle at its back on three broad steps. Each throne has a high back shaped like two raised wings, edged with gold, and the middle one is twice as high as the others. Slim white columns that carry nothing but golden globes stand between them, and thick, rounded banks of white cloud pile up behind the whole court.",
+   "light": "soft, even, pale golden daylight, light blue shade on the marble"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Clouds to walk on",
     "Hole in the clouds"
    ],
-   "after": "The little cloud floats beside its post with nothing on top of it."
+   "after": "The little cloud floats beside its post with nothing on top of it.",
+   "picture": "q250-c1-1",
+   "words": {
+    "title": "A small white cloud tied to a golden post, half as high again as a grown person with the box on it.",
+    "before": "a fat, round, fluffy little white cloud, as big as a sheep, floating at the height of a person's chest right against a thin golden post on a round golden foot, to which it is tied with a short red cord around its middle, like a dog on a leash. A small black iron box with a lock sits on top of the cloud and presses a hollow into it.",
+    "after": "the same little white cloud, tied with the same red cord to the same golden post, plump and round at its top, with nothing on it."
+   },
+   "height": 1.5
   },
   {
    "name": "Fallen angel",
@@ -202,7 +215,14 @@
     "Hole in the clouds"
    ],
    "after": "He sits up straight on the broken column and grins, a crooked halo above his head.",
-   "classic": "fallen angel"
+   "classic": "fallen angel",
+   "picture": "q250-c1-2",
+   "words": {
+    "title": "A handsome angel on a broken column.",
+    "before": "a handsome, slender grown man with wavy chestnut hair and big, ragged grey feathered wings with missing feathers, in a worn white tunic with a golden belt, sitting bent forward on a short, broken marble column. He holds the two halves of a broken golden halo, a thin ring, in his hands and looks at them sadly.",
+    "after": "the same man with the same face, hair, wings and tunic, sitting up straight on the same broken column and grinning, his hands on his knees, the golden halo whole again, with a crooked bend, hovering at a slant just above his head."
+   },
+   "height": null
   },
   {
    "name": "Halo thief",
@@ -455,7 +475,14 @@
     "Thunder cellar",
     "Hole in the clouds"
    ],
-   "after": "He bows beside one of the posts, his sword only smoking, and the way between them is free."
+   "after": "He bows beside one of the posts, his sword only smoking, and the way between them is free.",
+   "picture": "q250-w1",
+   "words": {
+    "title": "A tall angel with a burning sword between two white posts, nearly twice as high as a grown person.",
+    "before": "Two slim white marble posts, one at the far end and one at the near end. Between them stands a tall, strong grown man with short golden hair and big spread white wings, in white and golden armour, upright, whole and natural, facing the heroes with a stern look. He holds a long sword crosswise before his chest, and its orange flames blaze out to both sides like a wall and reach from one post to the other.",
+    "after": "The same two marble posts with nothing between them. The same man with the same face, wings and armour stands close beside the near post and bows politely, one hand on his heart, his sword lowered, dark, with a thin curl of smoke, and no flame anywhere."
+   },
+   "height": 1.7
   }
  ]
 }

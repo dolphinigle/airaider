@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q262-r1",
+   "words": "The bottom of a stone stair as wide as a street, which climbs straight up the middle of a snowy mountain, smaller and smaller, until it vanishes in white clouds high above. On each side of its first step sits a stone dragon as big as a house, upright like a guard dog, with snow on its head and folded wings. Red banners on tall poles line the stair, and snow-covered pines and grey cliffs stand to both sides.",
+   "light": "cold, clear, even daylight, light blue shade on the snow"
   },
   {
    "name": "First guardhouse",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q262-r12",
+   "words": "A giant double gate of dark bronze on the very top of a mountain, covered with rows of round knobs and a big coiled dragon in relief, set between two stone dragons as high as towers, which stand upright on their hind legs and hold up the beam of the gate with their claws. Nothing stands behind it but open air. Low walls of icy marble run to both sides, golden fire bowls stand on them, and icicles hang from the dragons' jaws.",
+   "light": "icy, clear, even daylight, a dull warm gleam on the bronze"
   }
  ],
  "curios": [
@@ -224,7 +230,14 @@
     "Porters' ledge",
     "Lamp-lit stair tunnel"
    ],
-   "after": "The frame stands there with its blankets and pots, and there is an empty gap in the middle."
+   "after": "The frame stands there with its blankets and pots, and there is an empty gap in the middle.",
+   "picture": "q262-c1-1",
+   "words": {
+    "title": "A porter's wooden carrying frame, stacked half as high again as a grown person.",
+    "before": "a porter's tall wooden carrying frame with two shoulder straps, standing upright on its own four short legs, stacked half as high again as a person with rolled blankets in red, blue and brown, copper pots, a kettle and a coil of rope, all tied on with leather straps. In the very middle of the stack a small locked iron box is strapped in between two blanket rolls.",
+    "after": "the same carrying frame in the same place with the same blankets, pots, kettle and rope tied on it in the same order, and in the very middle of the stack one square empty gap, through which one can look, where the box was."
+   },
+   "height": 1.5
   },
   {
    "name": "Silver snow flowers",
@@ -299,7 +312,14 @@
     "Porters' ledge",
     "Foot of the stairs"
    ],
-   "after": "The red parcel has sunk in, still tied with its hundred knots."
+   "after": "The red parcel has sunk in, still tied with its hundred knots.",
+   "picture": "q262-c1-2",
+   "words": {
+    "title": "A tall parcel in red cloth with a golden vase in it, a little higher than a grown person.",
+    "before": "a tall, narrow parcel, a little higher than a person, wrapped tightly in shining red cloth and tied all over with a net of thin golden cord with about a hundred little knots. The neck and the wide curled rim of a golden vase with engraved dragons look out of the cloth at its top.",
+    "after": "the same red parcel in the same place, still tied with the same net of golden cord and all its knots, but empty, sunken in and crumpled to waist height, its open top drooping to one side, and no vase in it."
+   },
+   "height": 1.15
   },
   {
    "name": "Campfire in a shield",
@@ -459,7 +479,14 @@
     "Foot of the stairs"
    ],
    "after": "The red door stands wide open, and he stands beside it and salutes with a perfectly blank face.",
-   "classic": "door guard"
+   "classic": "door guard",
+   "picture": "q262-w1",
+   "words": {
+    "title": "A closed red door in a stone frame with an armoured dragonkin guard, twice as high as a grown person.",
+    "before": "A big red door with golden studs, shut tight in a heavy grey stone frame, with one thick stone post at the far end and one at the near end. In front of the middle of the door stands a tall grown dragonkin man with a horned dragon's head, green scales and a thick tail, in gilded plate armour, upright, facing the heroes with a stern, blank face, one empty hand held out for a paper, a long spear in the other.",
+    "after": "The same stone frame, the red door swung wide open, and one can walk through between the posts. The same guard with the same face and gilded armour stands beside the near post, straight as a rod, and salutes with one hand at his brow and a perfectly blank face, the spear at his side."
+   },
+   "height": 2.0
   }
  ]
 }

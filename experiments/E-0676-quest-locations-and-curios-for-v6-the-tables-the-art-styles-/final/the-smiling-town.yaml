@@ -12,6 +12,9 @@ rooms:
   ground: Washed cobblestones
   cover: outdoors
   holds: [fight, curio]
+  picture: q077-r2
+  words: "A spotless street of small, narrow houses standing wall to wall across the whole picture, in pink, pale yellow and sky blue, again and again in the same order. Each has exactly the same white door with a brass knocker, the same two windows with lace curtains, the same red flower box, the same green bench and the same round clipped little tree beside it. Their pointed roofs make one even row of teeth, and thin brass pipes run up every chimney."
+  light: "soft, mild, even daylight, hardly any shade"
 - name: Town bakery
   concept: "A warm bakery with a big brick oven like a smiling mouth, long kneading tables and stacked sacks of flour."
   ground: Floury red tiles
@@ -63,6 +66,9 @@ rooms:
   ground: Riveted iron plates
   cover: indoors
   holds: [fight, boss]
+  picture: q077-r12
+  words: "A huge vaulted cellar filled at the back by a brass machine as big as a castle: a round belly with a wide row of polished white keys that looks like a grinning mouth, two great round glass windows above it like eyes, and towers of boilers, wheels and pistons at both sides. Dozens of brass pipes rise from its top and spread over the whole vault, thin violet threads of light running up inside them through little glass pieces. Levers and dials stand along its foot."
+  light: "violet light from the glass windows and pipes, warm gleams on brass, dark brick corners"
 curios:
 - name: Giant piggy bank
   concept: "A pink china pig as big as a cow with a big painted smile, gold coins sticking out of the slot in its back."
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Identical houses, Tulip gardens]
   after: Its mouth hangs wide open and empty.
+  picture: q077-c1-1
+  words: {title: "A red letterbox on a post, as high as a grown person.", before: "a round-topped red metal letterbox on a black iron post with a round foot. Its slot is a wide mouth with two rows of pointed white teeth, and it bites down hard on a small locked wooden box, half in its mouth and half sticking out, like a dog with a bone.", after: "the same red letterbox on the same post, its lower jaw dropped down, its toothy mouth hanging wide open, dark and empty."}
 - name: Man with a false smile
   concept: "A wolfkin man in a flowery apron with worried eyes, holding a painted wooden smile on a stick in front of his mouth."
   kind: person
@@ -92,6 +100,8 @@ curios:
   holds: [recruit]
   rooms: [Identical houses, Behind the house fronts]
   after: "He grins with all his real teeth, and the wooden smile lies broken in two at his feet."
+  picture: q077-c1-2
+  words: {title: "A wolfkin man in a flowery apron.", before: "a grown wolfkin man with a man's face, brown wolf ears, brown hair and a short beard, a bushy tail behind him, in a white shirt and a pink apron with a pattern of flowers. He holds a flat painted wooden mouth, a wide red smile with white teeth, on a little stick in front of his own mouth. Above it his eyes are wide, wet and worried.", after: "the same man with the same face, ears, beard and flowery apron, standing with his fists on his hips and grinning broadly with his own real teeth, his eyes happy, the painted wooden smile lying broken in two at his feet."}
 - name: Lucky necklace seller
   concept: "A slick man in a checked coat between the shafts of a handcart, selling glowing silver collars from it as lucky necklaces."
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Smiling town gate, Identical houses, Smile practice hall]
   after: "The gate stands wide open, and he salutes beside it with an empty smile."
+  picture: q077-w1
+  words: {people: "1", title: "A white gate with a big man before it, one and a half times as high as a grown person.", before: "Two white wooden posts, one at the far end and one at the near end, with a high white picket gate shut between them that closes the whole way. In front of its middle stands a big, broad, grown dragonkin man with a dragon's face, green scales and two dark horns, in a neat white uniform with golden buttons and a silver collar, smiling a perfect, stiff smile and pointing with one finger at his shining teeth.", after: "The same two white posts, the picket gate swung wide open and folded back against the far post, the whole way free. The same dragonkin man with the same scales, white uniform and silver collar stands beside the near post, upright, one hand at his brow in a salute, smiling the same empty smile."}

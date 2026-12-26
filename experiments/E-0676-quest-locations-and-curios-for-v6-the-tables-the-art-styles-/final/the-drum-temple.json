@@ -51,7 +51,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q319-r5",
+   "words": "A long open walk runs from side to side behind the clay floor, under a row of high pointed arches, each made of two giant white tusks that meet at the tip and are bound with red cord and brass rings. A light roof of red-brown clay tiles lies over them, and small painted drums hang from the points. Through the arches one sees a wide valley of red rock with flat-topped hills and a few thorn trees.",
+   "light": "warm, soft daylight between the arches, reddish shade under the roof"
   },
   {
    "name": "Room of giant horns",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q319-r12",
+   "words": "A vast round hall under a roof of stretched red hides, which glow like lanterns because fires burn above them, with the dark lines of the seams and poles showing through. Twelve tall drums, each as high as a house, painted with black and white rings, stand in a half circle at the back. In front of them, on two round steps, rises a square black altar with a bronze bowl and two crossed drumsticks of bone.",
+   "light": "deep red light coming down through the hides, black shade between the drums"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Path of little drums",
     "Arcade of tusks"
    ],
-   "after": "The clay orc holds both hands up in the air, and the box is gone."
+   "after": "The clay orc holds both hands up in the air, and the box is gone.",
+   "picture": "q319-c1-1",
+   "words": {
+    "title": "A clay statue of a sitting orc, as high as a grown person's chest.",
+    "before": "a statue of a sitting orc made of smooth red-brown clay, with small tusks and painted white rings on his chest, sitting cross-legged on a flat round clay foot, as high as a person's chest. Between his knees he holds a small locked box like a drum, both clay hands lying flat on its lid. Thin lines at his shoulders show hidden joints.",
+    "after": "the same clay statue on the same round foot with the same painted rings, both arms raised high in the air, the palms open, and nothing between his knees."
+   },
+   "height": 0.9
   },
   {
    "name": "Man in a drum",
@@ -224,7 +237,14 @@
     "Arcade of tusks"
    ],
    "after": "She kneels with the yoke across her shoulders and her wrists roped to its ends, a little drum dangling from each side.",
-   "classic": "wooden yoke"
+   "classic": "wooden yoke",
+   "picture": "q319-c1-2",
+   "words": {
+    "title": "An orc woman with a crown of bones on a drum.",
+    "before": "a grown, athletic orc woman with green skin, small tusks, long black hair and a crown of small white bones, in a dark red wrapped dress with bone beads, sitting on a small round drum and painting red signs of rings and lines on her forearm with one finger, with a dark smile. A wooden carrying yoke with a little drum on a cord at each end leans against the drum beside her.",
+    "after": "the same woman with the same face, hair, bone crown and dress, kneeling with a furious look in front of the same drum. The wooden yoke lies across her shoulders, her wrists are tied to its two ends with rope, and a little drum dangles from each end."
+   },
+   "height": null
   },
   {
    "name": "Dragon-skin drum",
@@ -458,7 +478,14 @@
     "Arcade of tusks"
    ],
    "after": "There is a big hole right through the drum, so that everyone can walk through it.",
-   "classic": "war drum"
+   "classic": "war drum",
+   "picture": "q319-w1",
+   "words": {
+    "title": "A giant war drum wedged between two gateposts, twice as high as a grown person.",
+    "before": "A giant round war drum, twice as high as a person, standing on its edge and wedged tightly between two thick red-painted gateposts, one at its far end and one at its near end. Its stretched pale skin, painted with a big black and red spiral, faces the heroes and closes the whole way; thick ropes and iron nails run around its wooden rim.",
+    "after": "The same drum between the same two gateposts, its wooden rim whole. The middle of its skin is cut out in one big hole that reaches down to the ground, only a ragged painted edge left around it, and one looks through the hollow drum and out at its back."
+   },
+   "height": 2.1
   }
  ]
 }

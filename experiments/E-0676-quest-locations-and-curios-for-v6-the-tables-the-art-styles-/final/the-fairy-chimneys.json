@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q215-r6",
+   "words": "Rows of low, crooked old vines with fresh green leaves and small blue grapes, each tied to a short stake, running back between tall, pointed cones of pale yellow rock like giant wizards' hats. Dozens of tiny wooden ladders, none longer than an arm, lean on the vines and on little round doors in the rocks. An old round stone wine press with a wooden screw stands between the rows, with clay jars and tiny baskets of grapes around it.",
+   "light": "warm, dry daylight, soft shade behind the pointed rocks"
   },
   {
    "name": "Ladder chimney",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q215-r12",
+   "words": "One enormous, pointed cone of pale pink and cream rock, as high as a mountain, standing behind a wide, open square. A hundred small lit windows with painted frames are cut into it all the way up, with carved balconies, little doves' houses, winding outside stairs and washing lines between them, and on its very tip sits a round, shining golden cap like a mushroom. Smaller pointed rocks with round doors and thin chimney smoke crowd around its foot on both sides.",
+   "light": "soft, even daylight on the pale rock, a warm glow in the many small windows"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Apricot roofs",
     "Little rock vineyard"
    ],
-   "after": "The smoke rises straight up out of the free chimney, and the box is gone."
+   "after": "The smoke rises straight up out of the free chimney, and the box is gone.",
+   "picture": "q215-c1-1",
+   "words": {
+    "title": "A little stone house as high as a grown person, with a box stuck in its chimney.",
+    "before": "a little round-cornered house of pale yellow stone, only as high as a person, with a small wooden door, two small windows and a flat stone roof, on which stands one fat round chimney. A small iron treasure box with a lock is jammed in the top of the chimney and sticks out of it. Grey smoke puffs out of both windows and curls up around the house.",
+    "after": "the same little stone house with the same chimney, open and free at its top, a straight, thin column of grey smoke rising from it. The two windows are clear, without smoke, and no box is anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Orc sewing tiny shoes",
@@ -274,7 +287,14 @@
     "Little rock vineyard",
     "Street of rock houses"
    ],
-   "after": "All ten trays in the rack are empty."
+   "after": "All ten trays in the rack are empty.",
+   "picture": "q215-c1-2",
+   "words": {
+    "title": "A wooden rack with ten trays, a little higher than a grown person.",
+    "before": "a wooden rack, a little higher than a person, with two tall side frames and ten flat, shallow wooden trays slid into it, one above the other in two columns of five, each tilted a little to the front. Every tray is covered closely with round, wrinkled, orange dried apricots.",
+    "after": "the same wooden rack with the same ten trays in the same places, every tray empty, so that one sees the bare woven bottoms, with a few small orange stains on them."
+   },
+   "height": 1.1
   },
   {
    "name": "Stamping boots",
@@ -455,7 +475,14 @@
     "Painted pigeon cliff",
     "Little rock vineyard"
    ],
-   "after": "There is a gap as wide as a door between the two rocks."
+   "after": "There is a gap as wide as a door between the two rocks.",
+   "picture": "q215-w1",
+   "words": {
+    "title": "Two fat pointed rocks close together, more than one and a half times as high as a grown person.",
+    "before": "Two fat, tall, pointed cones of smooth pale yellow rock, one at the far end and one at the near end, leaning against each other at their feet and bellies so closely that only a crooked slit as wide as a hand is open between them, from the ground to their tops. A torn scrap of blue cloth is caught in the slit.",
+    "after": "The same two pointed rocks in the same places. The rock between them has been cut away into a gap as wide and as high as a door, with fresh, paler, rough walls, down to the ground, and a low heap of yellow rubble lies close at the foot of the near rock."
+   },
+   "height": 1.7
   }
  ]
 }

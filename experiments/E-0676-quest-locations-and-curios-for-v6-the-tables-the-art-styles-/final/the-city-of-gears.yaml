@@ -7,6 +7,9 @@ rooms:
   ground: Cracked paving stones
   cover: outdoors
   holds: [fight, curio]
+  picture: q026-r1
+  words: "A ruined city gate in the shape of half a giant gear: a huge brass arch with thick square teeth around its outer edge, dull gold and green with age, one part broken out of its top. Behind it lie the streets of a dead city, bent brass towers with stopped weather vanes, tall chimneys and empty round windows. Thistles, tall yellow weeds and small trees grow through the ruins, and loose gears lean against the foot of the arch."
+  light: "soft, even, slightly hazy daylight, dull golden reflections on the brass"
 - name: Street of turning gears
   concept: A street of crooked brass houses with their fronts torn open, showing big gears still turning inside them.
   ground: Dented brass plates
@@ -63,6 +66,9 @@ rooms:
   ground: Heavy brass floor plates
   cover: indoors
   holds: [fight, boss]
+  picture: q026-r12
+  words: "A dark round hall around one engine as high as a cathedral. A tower of riveted black boilers with round fire doors stands in the middle, tall chimneys crowd above it like organ pipes, and four great brass arms with polished joints reach out from its sides, caught in the middle of their stroke. White steam curls from its valves and hides the ceiling, and iron stairs and walkways cling to the walls around it."
+  light: "red-orange glow from the fire doors, warm gleams on the brass arms, the steam lit from below, the walls dark"
 curios:
 - name: Gambling machine
   concept: A tall brass gambling machine with three painted wheels, one long arm, and a glass belly full of gold coins.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Street of turning gears, Broken brass gate]
   after: It stands there with both hands open and empty.
+  picture: q026-c1-1
+  words: {title: "A metal postman with a box, as high as a grown person.", before: "a rusty metal man made of riveted plates, with two round glass eyes and a slot for a mouth, his postman's cap and coat only painted on in flaking blue with yellow buttons, a metal letter bag at his side. He stands stiffly upright on two flat feet and clutches a small locked box against his chest with both jointed hands.", after: "the same metal postman standing in the same place, both his jointed hands held out in front of him, palms up, open and empty, and no box anywhere."}
 - name: Man at a crank
   concept: A muscular orc man, dripping with sweat, leaning tiredly on the crank of a brass machine as tall as himself.
   kind: person
@@ -129,6 +137,8 @@ curios:
   holds: [valuable item]
   rooms: [Copper leaf park, Ruined glass arcade]
   after: She stands still on her base in a deep bow, and her neck is bare.
+  picture: q026-c1-2
+  words: {title: "A metal dancer on a round base, a quarter higher than a grown person.", before: "a graceful metal lady, a life-size clockwork figure of polished silver with visible joints at her shoulders and elbows and a stiff, wide silver ballet skirt, standing on the tip of one toe on a round brass base, her other leg stretched out behind her, both arms raised in a curve. Around her silver neck lies a sparkling necklace of big diamonds.", after: "the same metal lady on the same round brass base, now standing still on both feet in a deep bow, one arm spread to the side and one hand on her chest, her silver neck quite bare."}
 - name: Doctor machine
   concept: A padded chair with six thin brass arms around it, holding bandages, spoons and little bottles, and a white lamp on top.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Canal of folding bridges, Broken brass gate, Hall under the streets]
   after: The gears stand still with a thick root stuck between them, and there is room to walk through below it.
+  picture: q026-w1
+  words: {title: "Two giant gears between two brass posts, twice as high as a grown person.", before: "Two thick brass posts, one at the far end and one at the near end, with a brass beam across their tops. Two gigantic bronze gears with big square teeth hang one above the other in this frame, their teeth biting into each other in the middle, small sparks flying there. The lower one almost touches the ground, and together they fill the whole space from post to post.", after: "The same two brass posts with the same beam. A thick, gnarled brown tree root is jammed between the teeth of the two gears, which stand still, pushed up high under the beam, one overlapping the other. Below them, from post to post, the way is open and higher than a person."}

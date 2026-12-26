@@ -27,6 +27,9 @@ rooms:
   ground: Hard dark earth
   cover: outdoors
   holds: [fight, curio]
+  picture: q020-r5
+  words: "Three wide pits of black, shining tar lie behind one another on a flat, dark plain, with slow round bubbles standing on them. The huge curved ribs of a sunken beast rise out of the middle pit like the frame of a ship, and two long yellowish tusks and a horned skull stick out of the others. Giant horsetails and tree ferns grow in clumps between them, and a smoking volcano stands far behind."
+  light: "soft, even, hazy daylight, dull reflections on the black tar"
 - name: Fossil cave
   concept: A pale cave with giant shells, fish and the bones of long-necked beasts set in its stone wall.
   ground: Chalky white stone
@@ -63,6 +66,9 @@ rooms:
   ground: Smooth yellow stone
   cover: indoors
   holds: [fight, boss]
+  picture: q020-r12
+  words: "A huge cave whose walls and pillars are clear golden amber, smooth and rounded like frozen honey. Whole giant ferns, tree trunks with scaly bark, seed cones as big as barrels and strings of small air bubbles are shut up inside it, dark and perfectly preserved. One enormous upright fern leaf in the amber fills the middle of the back wall, and drops of amber as long as a man hang from the roof."
+  light: "a warm, deep golden glow coming through the amber walls, brown shade in the corners"
 curios:
 - name: Golden lizard bones
   concept: The skeleton of a lizard as tall as a person, turned over the ages not to stone but to pure gold, standing on a rock.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Tar pits, Black lava field]
   after: The fern has unrolled into a tall green leaf, and the box is gone.
+  picture: q020-c1-1
+  words: {title: "A rolled-up giant fern leaf, a third higher than a grown person.", before: "one thick, hairy, light green fern stem growing out of a small clump of moss, taller than a person, its top still rolled up tightly into one big round spiral like a snail shell. A small iron box is caught in the middle of the spiral, held fast by the curled leaf.", after: "the same fern on the same clump of moss, now unrolled into one tall, wide, feathery green leaf that bends gently at its tip, with nothing caught in it."}
 - name: Woman up a tree
   concept: A big orc woman in explorer's clothes, sitting in the top of a short palm, because a lizard no bigger than a cat waits at its foot.
   kind: person
@@ -113,6 +121,8 @@ curios:
   rooms: [Giant footprints, Tar pits]
   after: The giant gnawed bone lies there with a deep hole in it.
   classic: giant tooth
+  picture: q020-c1-2
+  words: {title: "A giant red opal tooth in a bone, a little higher than a grown person.", before: "a huge, thick, gnawed, yellowish-white thigh bone lying on the ground, knotty at both ends and covered with bite marks. One curved, pointed tooth, as tall as a person, stands upright in it, sunk deep into its middle; the tooth is glassy red opal, glowing with orange and green fire inside.", after: "the same gnawed bone lying in the same place, with one deep, dark, round hole in the top of its middle and a few cracks around it, and no tooth."}
 - name: Giant bananas
   concept: A broken banana tree as high as a person, with a bunch of bananas on it, each as long as an arm.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Valley ledge, Tar pits, Giant fern forest]
   after: It holds its long neck high up in the air, and the way between the two rocks is free.
+  picture: q020-w1
+  words: {title: "The neck of a giant dinosaur between two rocks, a third higher than a grown person.", before: "Two dark, rounded rocks, one at the far end and one at the near end. The neck of a gigantic, gentle, long-necked plant-eating dinosaur, smooth, green-grey with darker stripes and as thick as a person is tall, lies along the ground between them like a fallen tree and fills the whole gap. Its small natural head rests in front of the near rock and looks lazily at the heroes; its big round back shows behind the far rock.", after: "The same two rocks with the gap between them free and empty. The same dinosaur still lies behind the far rock and shows its round back there; from it the same long striped neck now rises straight up into the air, in one piece, high above both rocks, with the small head at its top looking down kindly."}

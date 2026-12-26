@@ -8,6 +8,9 @@ rooms:
   ground: Bare brown earth
   cover: outdoors
   holds: [fight, curio]
+  picture: q220-r1
+  words: "A lawn that has grown as high as a forest. Hundreds of green blades, each as wide as a tree and as tall as a tower, rise behind the bare earth, bending over at their tips and crossing each other. Dewdrops as big as barrels hang on them and mirror the green around them. Three giant white daisies stand like towers between the blades, clover leaves as big as roofs grow at their feet, and an empty, striped snail shell lies there like a round house."
+  light: "soft green daylight through the blades, clear glints in the dewdrops"
 - name: Giant daisy meadow
   concept: A meadow of white daisies as tall as trees, their flowers making a bright roof with the sky between them.
   ground: Soft flat turf
@@ -65,6 +68,9 @@ rooms:
   ground: Dark earth and petals
   cover: outdoors
   holds: [fight, boss]
+  picture: q220-r12
+  words: "A round court closed in by high, dark walls of thorns, with stems as thick as tree trunks and thorns as long as swords twisted over each other. In the middle of the back one single red rose, as big as a castle, grows out of the thorns, wide open, its countless velvet petals curled one over the other like walls and towers, with a warm red glow deep in its heart. Rusty helmets, shields and torn banners hang caught in the thorns on both sides."
+  light: "dim, even daylight between the walls of thorns, a deep red glow from the heart of the rose"
 curios:
 - name: Garden gnome
   concept: A painted clay gnome as tall as a person, so full that gold coins spill out of the money slot in his pointed red hat.
@@ -84,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Grass forest, Seed cellar, Giant daisy meadow]
   after: It lies there stretched out at full length, and the box is gone.
+  picture: q220-c1-1
+  words: {title: "A fat green caterpillar as long as a rowing boat, waist-high to a grown person.", before: "a very fat, light green caterpillar with yellow dots, soft folds, many stubby feet and a round, friendly face with two short feelers, as long as a rowing boat, lying curled up in a tight ring. In the middle of the ring, held fast by its body, stands a small wooden box with a lock, its upper half showing.", after: "the same green caterpillar with the same yellow dots and the same face, lying stretched out in one long, straight line, happily munching on a piece of cabbage leaf, and no box anywhere."}
 - name: Man in a teacup
   concept: A tiny man in adventurer's clothes, no bigger than a hand, sitting crossly in a teacup on a small table.
   kind: person
@@ -112,6 +120,8 @@ curios:
   rooms: [Dandelion hill, Grass forest, Thorn maze]
   after: Only the green stalk with the bare round middle of the flower is left.
   classic: giant flower
+  picture: q220-c1-2
+  words: {title: "A single flower twice as high as a grown person.", before: "a single giant flower, twice as high as a person, on one strong, straight green stalk with two big leaves at its foot, on which it stands. Around its round yellow middle are seven big, pointed petals that glitter like cut jewels, each in another colour: red, orange, yellow, green, light blue, dark blue and violet.", after: "the same tall green stalk with the same two leaves and the same round yellow middle at its top, bare, with seven short green stumps around it, and not one petal anywhere."}
 - name: Giant strawberry
   concept: A ripe red strawberry as high as a person's chest, sitting in a nest of straw.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Rose garden, Tulip street, Grass forest]
   after: The hedge stands still, with a gap in its middle that is wide enough to walk through.
   classic: wall of thorns
+  picture: q220-w1
+  words: {title: "A hedge of thorny roses on legs of roots, more than one and a half times as high as a grown person.", before: "A high, dense hedge of dark green thorny stems with long thorns and many red roses, one closed wall from its far end to its near end. It stands on a row of thick brown roots that are bent like the legs of a spider, two of them lifted in the middle of a step, and it leans towards the heroes as if it had just stepped in front of them.", after: "The same hedge standing straight and still, all its root legs on the ground, with a wide gap in its middle, down to the ground: one thick piece with red roses at the far end and one at the near end, a few cut stems lying close at their feet."}

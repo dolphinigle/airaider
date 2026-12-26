@@ -66,6 +66,9 @@ rooms:
   ground: Cracked marble
   cover: half covered
   holds: [fight, boss]
+  picture: q186-r12
+  words: "The inside of a great grey cathedral in a city under siege. High up in its back wall a gigantic round catapult stone sits stuck in the big round window, with the broken stone tracery and splinters of red and blue glass all around it. Half of the vault above has fallen in and shows the open sky; rows of tall pillars stand at both sides, toppled wooden benches and a dusty golden altar between them."
+  light: "pale daylight through the broken roof, coloured glints from the last window glass, cool shade between the pillars"
 curios:
 - name: Quilt full of coins
   concept: A thick patchwork quilt hanging over a wooden drying rack, gold coins shining through its torn seams.
@@ -85,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Square of stone balls, Homemade catapult roof]
   after: The stone ball lies there alone, with a dark gap under it where the box was.
+  picture: q186-c1-1
+  words: {title: "A round catapult stone on a small iron box, chest-high to a grown person.", before: "a rough, round ball of grey stone, as high as a person's chest, covered with chips and scratches. It has rolled onto a small, very strong iron box with a lock and leans on it, tilted, with one side on the ground and the other side on the box, whose front half looks out from under it.", after: "the same stone ball lying in the same place, with fresh scratches at its lower edge, a dark, empty, box-shaped gap under it, held open by a few small stones, and no box anywhere."}
 - name: Last defender
   concept: A catfolk woman in a dented helmet, sitting behind a low wall of chairs and flour sacks, thin and tired but unbeaten.
   kind: person
@@ -113,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Lane of mattresses, Broken-through parlours]
   after: The cabinet is empty, with a little coloured dust on its shelves.
+  picture: q186-c1-2
+  words: {title: "A tall wooden cabinet full of glass jars, one and a third times as high as a grown person.", before: "a tall, narrow cabinet of dark wood with both doors wide open and five shelves, on which big round glass jars with cork stoppers stand close together, full of powder that glitters like crushed jewels: ruby red, emerald green, sapphire blue, violet and gold. A few paper rockets with sticks are painted on the inside of its doors.", after: "the same cabinet with both doors open in the same place, its five shelves quite empty, with only thin smudges of red, green, blue and gold dust on the boards where the jars stood."}
 - name: Cloth full of arrows
   concept: Rolls of good cloth stacked on a wooden sledge as a shield, with arrows sticking out of them on all sides.
   kind: thing

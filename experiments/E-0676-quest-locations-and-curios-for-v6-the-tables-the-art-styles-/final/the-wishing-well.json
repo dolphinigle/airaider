@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q219-r6",
+   "words": "A round, dark shaft of mossy stone blocks, as wide as a town square, with one gigantic wooden bucket, as big as a cottage, hanging in its middle on a chain whose links are as thick as barrels. The bucket has iron hoops, a small door cut into its side and a lantern on its rim. The chain goes up to a far, small, round spot of daylight; ferns, wet roots and rows of tiny lamps line the curved wall behind it.",
+   "light": "pale light from far above, the warm glow of small lamps, dark, damp shade in the depth of the shaft"
   },
   {
    "name": "Fern ledge",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q219-r12",
+   "words": "A round white temple in a cave, half hidden behind a thin, shining curtain of falling water at the back. In its middle stands a giant white stone statue of a smiling grown lady with four long butterfly wings, in a flowing robe, holding out a wide bowl in both hands, heaped so high with gold coins that some hang over its rim. Slim white columns with golden tops stand around her, blue lamps float in low marble basins, and white water lilies grow there.",
+   "light": "soft blue light through the falling water, a warm golden shimmer from the bowl"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "First stairs down",
     "Rim of the giant well"
    ],
-   "after": "The crutches lie in two low heaps, with nothing between them."
+   "after": "The crutches lie in two low heaps, with nothing between them.",
+   "picture": "q219-c1-1",
+   "words": {
+    "title": "A heap of old wooden crutches as high as a grown person.",
+    "before": "a big, pointed heap of old wooden crutches, as high as a person, dozens of them, leaning and lying crosswise over each other, with worn cloth pads and dried flower garlands on some. Between them, in the middle of the heap, a small treasure box with a golden lock shines out, held fast in the tangle.",
+    "after": "the same crutches in two low heaps lying close side by side, touching at their feet, with a hollow between them in which one sees nothing at all, and no box anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Woman who wished for adventure",
@@ -250,7 +263,14 @@
     "Dark lower stairs",
     "Giant bucket landing"
    ],
-   "after": "Only a small lump of dull green coins is left, without any glow."
+   "after": "Only a small lump of dull green coins is left, without any glow.",
+   "picture": "q219-c1-2",
+   "words": {
+    "title": "A lump of old coins grown together, chest-high to a grown person.",
+    "before": "a big, rough, rounded lump, as high as a person's chest, made of thousands of old copper coins, grown together at all angles like a coral, green with age. Thick veins and whole patches of it shine a strong, clear, magical blue, and small blue sparks rise from it.",
+    "after": "only a small, knee-high lump of the same dull green old coins, grown together, in the same place, with fresh broken edges, without any blue and without any glow."
+   },
+   "height": 0.85
   },
   {
    "name": "Stack of gift baskets",
@@ -455,7 +475,14 @@
     "Wall of wish letters",
     "Dark lower stairs"
    ],
-   "after": "The stone coin has a big hole in its middle, high enough to walk through."
+   "after": "The stone coin has a big hole in its middle, high enough to walk through.",
+   "picture": "q219-w1",
+   "words": {
+    "title": "A giant round stone coin upright between two posts, twice as high as a grown person.",
+    "before": "A giant coin carved of pale grey stone, round and thick as an arm is long, twice as high as a person, standing upright on its edge between two strong wooden posts, one at the far end and one at the near end, which hold it tightly in deep grooves. On its face is a big carved crowned fairy's head, with a ring of small stars around the edge. It fills the whole way.",
+    "after": "The same giant stone coin upright between the same two posts, with its ring of stars, a big, round-topped hole cut straight through its middle down to the ground, higher and wider than a person, so that one looks and walks through it. A small heap of pale stone pieces lies close at the foot of the near post."
+   },
+   "height": 1.95
   }
  ]
 }

@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q009-r1",
+   "words": "An old graveyard on a gentle slope, half of it dug up. At the middle of the back stands a wooden crane with a rope and hook over a square dark grave, high heaps of fresh brown earth beside it. Mossy grey gravestones without any writing lean this way and that, a stone angel with a broken wing looks down from its pillar, and bare black trees and a rusty iron fence close the back.",
+   "light": "soft, pale daylight under a thin mist, cool grey-green shade between the stones"
   },
   {
    "name": "Hole in the crypt",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q009-r12",
+   "words": "A high round burial hall under a dome of golden mosaic with dark blue stars. An enormous grey stone king with a long beard and a crown sits on his stone throne at the back, his hands on his knees, his head almost in the dome. At his feet stands a big open stone coffin, its lid pushed aside, silver cups and strings of pearls hanging over its rim. Porphyry columns curve around both sides.",
+   "light": "dim and golden, from two bronze oil lamps at the king's feet, soft gleams running over the mosaic"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Hole in the crypt",
     "Dug-up graveyard"
    ],
-   "after": "The three poles stand there with only a loose end of rope hanging from the pulley."
+   "after": "The three poles stand there with only a loose end of rope hanging from the pulley.",
+   "picture": "q009-c1-1",
+   "words": {
+    "title": "Three poles tied together with a box hanging from them, one and a half times as high as a grown person.",
+    "before": "three long wooden poles, standing with their feet wide apart and tied together at the top with thick rope. A wooden pulley hangs from the knot, its rope jammed crookedly beside the wheel, and on the short end of that rope, high up under the pulley, hangs a small locked iron box.",
+    "after": "the same three poles in the same place with the same pulley, and only a loose, frayed end of rope hanging down from it, with no box."
+   },
+   "height": 1.6
   },
   {
    "name": "Knight who overslept",
@@ -225,7 +238,14 @@
     "Sack chamber"
    ],
    "after": "She sits in the sack, which is tied tightly around her neck, only her furious face and her ears looking out.",
-   "classic": "grave robber; in a sack to the neck"
+   "classic": "grave robber; in a sack to the neck",
+   "picture": "q009-c1-2",
+   "words": {
+    "title": "A wolfkin woman with a sack.",
+    "before": "a grown, wiry wolfkin woman with a woman's face, brown wolf ears, a brown tail and a messy brown braid, in a patched dark green coat and trousers, a shovel strapped to her back. She kneels beside a huge open brown sack, as high as her chest, and with a greedy grin stuffs silver candlesticks into it.",
+    "after": "the same woman with the same face, braid and ears, sitting inside the same huge brown sack, which is pulled up and tied with a thick rope around her neck like a collar, so that only her head looks out at the top, with a furious face. The shovel lies on the ground beside the sack."
+   },
+   "height": null
   },
   {
    "name": "Wreath that never withers",
@@ -452,7 +472,14 @@
     "Urn room",
     "Passage of coffin lids"
    ],
-   "after": "The stone coffin stands beside one of the pillars, and the way between them is open."
+   "after": "The stone coffin stands beside one of the pillars, and the way between them is open.",
+   "picture": "q009-w1",
+   "words": {
+    "title": "A stone coffin standing on end between two pillars, one and a half times as high as a grown person.",
+    "before": "Two thick, round, cracked grey pillars, broken off at the top, one at the far end and one at the near end. A huge, broad stone coffin is wedged on its end between them, tilted a little and scraping both pillars, so that not even a hand fits past it. A bearded king with a crown and folded hands is carved in flat relief on its lid.",
+    "after": "The same two pillars in the same places, with a wide open way between them. The same stone coffin with the carved king stands upright behind the far pillar and leans against it, half hidden by it."
+   },
+   "height": 1.6
   }
  ]
 }

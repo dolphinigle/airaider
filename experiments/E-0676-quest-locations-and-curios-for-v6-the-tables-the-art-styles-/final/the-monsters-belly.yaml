@@ -12,6 +12,9 @@ rooms:
   ground: Firm ribbed flesh
   cover: indoors
   holds: [fight, curio]
+  picture: q063-r2
+  words: "A long, narrow tunnel that runs straight away into the depth, made of thick, smooth, dark red rings of muscle, one behind another, like the inside of a giant hose, each ring a little smaller and darker than the one before. Swallowed things are caught in the folds at the sides: a broken oar, a ship's lantern still burning, a tangle of fishing net with cork floats, a cracked barrel. At the far end glows a faint pink light."
+  light: "dim, warm red light from the depth of the tunnel and a small yellow glow from the swallowed lantern"
 - name: Rib hall
   concept: A long, high red hall held up by two rows of white ribs, like the arches of a church.
   ground: Firm red flesh
@@ -64,6 +67,9 @@ rooms:
   ground: Hard dark red flesh
   cover: indoors
   holds: [fight, boss]
+  picture: q063-r12
+  words: "A vast, dark, vaulted cave inside a monster. In its middle hangs the monster's giant heart, as big as a house, smooth and dark red, glowing from within like a coal. Veins as thick as towers grow from it up into the roof and down behind the floor, a slow red light running through them. High pale ribs curve up along the walls like the pillars of a hall, and in the shade between them hang thin curtains of skin."
+  light: "a deep red glow from the great heart and its veins, the ribs edged with red, the corners nearly black"
 curios:
 - name: Tuna full of gold
   concept: A dead tuna as big as a cart, with a fat round belly and gold coins spilling out of its open mouth.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Fish bone hill, Acid pool cave]
   after: The giant's fork stands there with nothing on its prongs.
+  picture: q063-c1-1
+  words: {title: "A giant's iron fork, stuck upright in a huge round cheese, twice as high as a grown person.", before: "a giant's plain iron table fork, its handle stuck deep and upright in a huge half-eaten round yellow cheese, its four long prongs pointing straight up. A small iron box is spiked on the tip of one prong and sits up there crooked, the point sticking out through it.", after: "the same iron fork standing upright in the same half-eaten yellow cheese, its four long prongs empty from top to bottom, one of them a little bent."}
 - name: Sailor with long beard
   concept: A strong, ragged sailor with a beard down to his belt, kneeling on an old raft and stretching out both arms to the squad.
   kind: person
@@ -102,6 +110,8 @@ curios:
   holds: [captive]
   rooms: [Rib hall, Throat tunnel]
   after: He sits roped to the wooden mermaid by his chest and wrists, cheek to cheek, with a sour face and a fish in his lap.
+  picture: q063-c1-2
+  words: {title: "A catkin man in a red robe beside a wooden mermaid.", before: "a grown, thin catkin man with a cat's face, short grey fur and long whiskers, in a wet, slimy dark red priest's robe, sitting beside a ship's carved wooden mermaid with yellow painted hair, which stands upright on its broken base. A wooden bucket of fish stands between his knees, and he tosses a silver fish into the air with a loving, dreamy smile.", after: "the same man with the same cat's face, grey fur and red robe, sitting tied to the same wooden mermaid, thick rope wound around his chest and hers, his wrists bound in front of him, his cheek pressed against her wooden cheek, with a sour look and one fish lying in his lap. The bucket stands beside him."}
 - name: Giant pearl tooth
   concept: A giant tooth as tall as a person, shimmering pink and gold like a pearl, standing crooked in a lump of gum.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Throat tunnel, Winding gut, Windy lung cave]
   after: The ring stands wide open, held apart by two strong beams.
+  picture: q063-w1
+  words: {title: "A thick ring of red muscle between two giant ribs, one and a half times as high as a grown person.", before: "Two pale, thick, curved giant ribs standing upright, one at the far end and one at the near end. Between them stretches a thick, smooth, dark red wall of muscle, drawn together in the middle into one tight round pucker with deep folds running out from it on all sides, exactly like the neck of a sack pulled shut with a string. It reaches from rib to rib and from the ground to their tops.", after: "The same two ribs with the same red muscle, now stretched wide open into one big round ring, higher than a person, through which one looks straight. Two strong wooden beams stand upright inside the ring and hold its top edge up."}

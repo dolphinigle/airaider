@@ -8,6 +8,9 @@ rooms:
   ground: Pink glass tiles
   cover: outdoors
   holds: [fight, curio]
+  picture: q218-r1
+  words: "Wide fields of red poppies behind a floor of pink glass, and far back in the middle a palace of clear and coloured glass on a low hill, with dozens of slim, pointed towers, green, blue, violet and gold, which glitter like cut jewels. A road of pink glass tiles runs to it between the flowers, tall lamp posts of twisted glass with round lamps like soap bubbles stand along it, and a few round trees with leaves of green glass grow in the fields."
+  light: "clear, soft daylight, many small coloured gleams on the glass towers"
 - name: Butterfly gate
   concept: A palace gate whose two doors of blue and orange glass are shaped like the wings of a giant butterfly.
   ground: Clear glass blocks
@@ -64,6 +67,9 @@ rooms:
   ground: Deep blue glass
   cover: indoors
   holds: [fight, boss]
+  picture: q218-r12
+  words: "A tall, narrow hall of dark blue glass. Behind a small, delicate golden throne on three glass steps rise two gigantic butterfly wings of stained glass, as high as a tower, which fill the whole back wall with panes of every colour there is, orange, turquoise, violet, green and rose, held by thin golden lines. Slim pillars of clear glass with golden vines stand at both sides, and crystal lamps in the shape of closed buds hang between them."
+  light: "light glowing through the coloured wings, spots of many colours on the dark blue glass, deep blue shade above"
 curios:
 - name: Glass lady full of gold
   concept: A hollow glass statue of a dancing lady, filled with gold coins right up to her neck.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Wing wardrobe, Petal bedroom]
   after: The vase has a big round hole in its side, and the box is gone.
+  picture: q218-c1-1
+  words: {title: "A tall glass vase as high as a grown person, with a box inside.", before: "a tall vase of thick, clear, pale green glass, as high as a person, with a wide, round belly, a flat foot and a very narrow, long neck. At the bottom of its belly, seen clearly through the glass, stands a small wooden treasure box with a golden lock, much wider than the neck.", after: "the same tall glass vase in the same place, a big, clean, round hole in the front of its belly, wide enough for the box, the round piece of glass leaning against its foot, the belly empty, and no box anywhere."}
 - name: Woman with one glass slipper
   concept: A woman in a patched grey dress sitting on a big pumpkin, one foot in a glass slipper and the other one bare.
   kind: person
@@ -93,6 +101,8 @@ curios:
   rooms: [Poppy road, Rainbow staircase]
   after: She sits on the pumpkin with a big grin, in sturdy boots, and holds the glass slipper up like a trophy.
   classic: glass slipper
+  picture: q218-c1-2
+  words: {title: "A woman on a big pumpkin with one glass slipper.", before: "a grown human woman with freckles and messy blonde hair pinned up under a scarf, in a grey dress with many patches, a little soot on her cheek, sitting on a big, round orange pumpkin with a doubtful look. She stretches out both feet: on one she wears a sparkling slipper of clear glass, the other one is bare.", after: "the same woman with the same face, hair and patched grey dress on the same pumpkin, with a big grin, both feet in sturdy brown leather boots, holding the glass slipper up high in one hand like a trophy."}
 - name: Cruel glassblower
   concept: A fairy man with wasp wings and a long iron pipe, blowing a glass bubble that is big enough to lock somebody up in.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Butterfly gate, Poppy road, Shattered wing]
   after: There is an opening as high as a person in the glass, and the broken pieces lie below it.
+  picture: q218-w1
+  words: {title: "A clear glass wall between two golden posts, more than one and a half times as high as a grown person.", before: "Two slim golden posts with round knobs, one at the far end and one at the near end, joined along the ground and along the top by a thin golden rail. Between them stands one huge pane of perfectly clear glass, closed from post to post, seen only by a few thin white slanting gleams and by many whitish smudged prints of hands and noses at the height of a person's face.", after: "The same two golden posts with the same golden rails and the same clear pane, now with a big opening in its middle, from the ground up, higher than a person, its jagged glass edges shining pale green. The hand prints are still on the glass beside it, and the broken pieces lie in a small heap close to the near post."}

@@ -12,6 +12,9 @@ rooms:
   ground: Short grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q031-r2
+  words: "Two long rows of rough grey standing stones, each about as high as a man, lead away from us across an open heath like the houses of a street, growing smaller towards a low round hill. Yellow and grey lichen covers the stones, and thin strips of red cloth are tied around a few of them. Purple heather, low gorse bushes with yellow flowers and scattered boulders spread on both sides."
+  light: "soft, even daylight over the open heath, pale grey haze far off"
 - name: Peat field
   concept: A flat black field where blocks of peat are stacked up to dry in round towers, like a village of dark beehives.
   ground: Flat black peat
@@ -63,6 +66,9 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
   classic: stone circle
+  picture: q031-r12
+  words: "A huge ring of old standing stones, each three times as high as a man, joined across their tops by heavy level slabs, curves around the back of a wide grassy place. Through the gaps between them one sees dark moorland. At the far side, in front of the tallest pair, lies a long black altar stone with melted red candles on it, and red signs of circles and spirals are painted on the stones beside it."
+  light: "soft, even, slightly overcast daylight, cool shade under the slabs"
 curios:
 - name: Barrel of bog butter
   concept: An ancient oak barrel of yellow butter, dug up out of the bog, the old priests' gold coins sticking out of it all over.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Stone avenue, Hill of poles, Burial mound]
   after: The slab lies on its two stones, with nothing but a dark gap under it.
+  picture: q031-c1-1
+  words: {title: "A stone slab on two upright stones, waist-high to a grown person.", before: "a thick, flat, rough grey stone slab lying across two short upright stones like a low table, a little moss on its edges. In the low space under it a small locked iron box is wedged tightly between the ground and the underside of the slab, its front with the lock showing.", after: "the same slab on the same two upright stones in the same place, with only an empty, dark gap under it."}
 - name: Cultist who wants out
   concept: A nervous man in a red robe, sitting on a packed suitcase and biting his nails.
   kind: person
@@ -102,6 +110,8 @@ curios:
   rooms: [Stone avenue, Peat field]
   after: She kneels beside the stone, her wrists roped together and her own hood tied down over her face.
   classic: hood over the head
+  picture: q031-c1-2
+  words: {title: "A wolfkin woman painting a stone.", before: "a grown wolfkin woman with a woman's face, black wolf ears, a bushy black tail and long black hair, in a long dark red robe with its hood thrown back, kneeling before a rough grey standing stone as high as her waist when she stands. With a thick brush she paints a wet red spiral on it, her tongue at the corner of her mouth in concentration, a small wooden bucket of red paint beside her.", after: "the same woman with the same black hair and red robe, kneeling beside the same stone with its red spiral, her wrists tied together in front of her with rope, the hood of her robe pulled down over her eyes and nose and tied with a cord, only her angry mouth and chin showing. The brush lies on the ground."}
 - name: Peat with swamp lights
   concept: A waist-high stack of black peat bricks, small magic swamp lights dancing over it, sparkling like blue diamonds.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Burial mound, Stone avenue, Red tent camp]
   after: The wood lies in two heaps, with a wide path between them.
+  picture: q031-w1
+  words: {title: "A long stack of logs and brushwood, twice as high as a grown person.", before: "One long, steep, unlit stack of wood, twice as high as a person, unbroken from its far end to its near end: thick brown logs laid crosswise like the walls of a log hut, stuffed in between with dry brushwood and straw, a few long poles leaning against it and a red rag on a stick on its top. Nothing burns yet.", after: "The same wood in two separate heaps, one at the far end and one at the near end, each lower than before, logs and brushwood tumbled over each other, the red rag on its stick lying on the near heap. Between them the ground is swept free, a wide open way."}

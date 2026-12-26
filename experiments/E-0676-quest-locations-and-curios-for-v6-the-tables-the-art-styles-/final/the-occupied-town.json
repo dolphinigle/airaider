@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q187-r2",
+   "words": "A street of pretty old shops with pointed gables, pink, yellow and pale green, all of them hidden behind high walls of stacked brown sandbags that reach up to their upper windows. Only the painted wooden shop signs stick out above the bags: a golden pretzel, a red boot, a pair of scissors, a big teapot. Flower boxes hang at the top windows, and a blue striped barrier pole leans on the bags.",
+   "light": "mild, even daylight, soft shade under the gables"
   },
   {
    "name": "Yard of taken bells",
@@ -122,7 +125,10 @@
     "fight",
     "boss"
    ],
-   "classic": "town hall"
+   "classic": "town hall",
+   "picture": "q187-r12",
+   "words": "A high old town hall with heavy ceiling beams painted with red and green flowers. One huge blue army flag with a plain golden eagle hangs down the whole back wall over the mayor's tall carved seat. Long oak tables covered with spread-out maps, brass compasses and candle stumps stand before it on both sides, portraits of stout mayors in golden frames have been turned to the wall, and rifles lean in racks between the leaded windows.",
+   "light": "warm candlelight on the tables, grey daylight through the small leaded windows, the beams in brown shade"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Letter-reading office",
     "Secret cellar"
    ],
-   "after": "There is an empty place in the middle of the shelf, between the parcels."
+   "after": "There is an empty place in the middle of the shelf, between the parcels.",
+   "picture": "q187-c1-1",
+   "words": {
+    "title": "A high wooden shelf full of parcels, one and a third times as high as a grown person.",
+    "before": "a high wooden shelf with four boards, packed full of parcels of all sizes in brown paper. One single long white string runs from parcel to parcel, around each one and over all the boards, with many knots, and ties them all together. In the very middle, between the parcels and tied up in the same string, sits a small iron box with a lock.",
+    "after": "the same shelf in the same place with the same brown parcels, all still standing in order, the white string hanging loose down one side, and in the very middle a clear, dark, empty space where the box was."
+   },
+   "height": 1.35
   },
   {
    "name": "Man in false beard",
@@ -228,7 +241,14 @@
     "Canal checkpoint"
    ],
    "after": "He sits with both ankles locked in the stocks, his hands roped together, his loaf under his arm and a sour face.",
-   "classic": "spy; stocks"
+   "classic": "spy; stocks",
+   "picture": "q187-c1-2",
+   "words": {
+    "title": "A man with a spyglass in a loaf of bread, sitting in open stocks.",
+    "before": "a slim grown human man with a thin black moustache and a wide grey hat, in a long grey coat with the collar turned up, sitting on a wooden bench. Before the bench stand low wooden foot stocks, their upper plank lifted open. He holds a long brown loaf of bread to one eye with both hands; the round glass lens of a spyglass looks out of the end of the loaf.",
+    "after": "the same man with the same face, moustache, hat and coat on the same bench with a sour face, both his ankles locked in the holes of the closed wooden stocks, his wrists tied together with rope, the loaf with the spyglass clamped under his arm."
+   },
+   "height": null
   },
   {
    "name": "Case of silver letters",
@@ -459,7 +479,14 @@
     "Dug-up park",
     "Guarded town gate"
    ],
-   "after": "A clear path leads through the middle, between two heaps of paving stones."
+   "after": "A clear path leads through the middle, between two heaps of paving stones.",
+   "picture": "q187-w1",
+   "words": {
+    "title": "A barricade of paving stones and shop signs, one and a half times as high as a grown person.",
+    "before": "A high, long barricade of torn-up square grey paving stones, heaped tightly from its far end to its near end, with painted wooden shop signs, a golden pretzel and a big red boot, stuck in between them. A black iron street lamp with a broken glass lies along its top from end to end, wedged fast between the stones. There is no way through.",
+    "after": "The same barricade with a wide, clear gap cut down to the ground through its middle: one heap of paving stones with the red boot sign at the far end, one heap with the golden pretzel at the near end, the iron street lamp broken in two, one half lying on each heap."
+   },
+   "height": 1.55
   }
  ]
 }

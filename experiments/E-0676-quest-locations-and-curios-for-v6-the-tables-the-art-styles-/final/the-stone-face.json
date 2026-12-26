@@ -22,7 +22,10 @@
     "fight",
     "curio"
    ],
-   "classic": "quarry"
+   "classic": "quarry",
+   "picture": "q075-r2",
+   "words": "A huge pit cut down into yellow rock, its walls going up at the back like the stairs of a giant, step above step, each higher than a house. Wooden ramps zigzag from one step to the next, thick ropes hang from cranes on the edges, and three big wooden lifts with pulleys stand against the rock on the right. Half-cut stone blocks, wedges and sledges stand on the steps, and one enormous finished stone hand lies on the left among them.",
+   "light": "clear, soft, even daylight, warm on the yellow rock, soft shade under each step"
   },
   {
    "name": "Thralls' hat wall",
@@ -123,7 +126,10 @@
     "fight",
     "boss"
    ],
-   "classic": "face carved in a cliff"
+   "classic": "face carved in a cliff",
+   "picture": "q075-r12",
+   "words": "A whole yellow cliff, higher than a castle, carved into one enormous proud face that looks straight out over the square: a high forehead with a narrow crown, half-closed eyes, a long nose, a thin, smug smile. Dozens of thin violet threads of light come out of its two eyes and run down and away to all sides. Wooden scaffolds and ladders still cling to one cheek, piles of chips lie at the chin, and a row of tall stone lamps stands before it.",
+   "light": "soft, even daylight on yellow stone, a violet glow in the hollows of the eyes"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Stepped quarry",
     "Road of stone heads"
    ],
-   "after": "The stone eyeball has only a round, empty hole in its middle."
+   "after": "The stone eyeball has only a round, empty hole in its middle.",
+   "picture": "q075-c1-1",
+   "words": {
+    "title": "A giant stone eyeball, as high as a grown person's chest.",
+    "before": "a smooth, round eyeball of white stone, as high as a person's chest, resting in a low cradle of rough yellow rock. In the middle of its front sits its iris, a thick round plate of pure shining gold with fine rays engraved in it and a small black stone as its pupil.",
+    "after": "the same white stone eyeball in the same cradle of yellow rock, with only a wide, round, empty hole in the middle of its front where the golden plate was, a few chisel marks around the edge."
+   },
+   "height": 0.8
   },
   {
    "name": "Nose with a box",
@@ -175,7 +188,14 @@
     "Yard of sawn blocks",
     "Stepped quarry"
    ],
-   "after": "The giant nose stands there with two empty nostrils."
+   "after": "The giant nose stands there with two empty nostrils.",
+   "picture": "q075-c1-2",
+   "words": {
+    "title": "A giant stone nose standing on the ground, a little higher than a grown person.",
+    "before": "a giant human nose carved out of yellow stone, broken off from a statue, standing upright on its wide base, with a long straight bridge and two big dark nostrils in front. In one of the nostrils, high up, a small iron box is stuck fast, its square front with the lock looking out.",
+    "after": "the same giant stone nose in the same place, both its nostrils round, dark and empty, with a few scratches at the edge of one."
+   },
+   "height": 1.3
   },
   {
    "name": "Spellbound stone carver",
@@ -459,7 +479,14 @@
     "Cliff scaffolds",
     "Road of stone heads"
    ],
-   "after": "There is a hole as big as a door through the middle of the ear, and the way goes through it."
+   "after": "There is a hole as big as a door through the middle of the ear, and the way goes through it.",
+   "picture": "q075-w1",
+   "words": {
+    "title": "A giant stone ear standing on its edge, twice as high as a grown person.",
+    "before": "One giant human ear carved out of yellow stone, twice as high as a person, broken off from a colossal statue and standing upright on its edge like a wall. The round upper curve is at its far end, the thick lobe at its near end, its big carved folds and its shallow, closed ear hole in the middle, solid stone from end to end.",
+    "after": "The same giant stone ear standing on the same line, its curve at the far end and its lobe at the near end. A hole as big as a door has been broken through its middle down to the ground, and one looks straight through it. The broken lumps of yellow stone lie close against its foot beside the lobe."
+   },
+   "height": 2.0
   }
  ]
 }

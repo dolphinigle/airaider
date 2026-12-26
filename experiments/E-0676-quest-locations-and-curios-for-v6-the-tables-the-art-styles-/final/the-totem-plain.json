@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q195-r4",
+   "words": "A silent camp on a wide plain of yellow-green grass: a half circle of tall, pointed tents of pale hide, their crossed poles sticking out at the top. The hides are painted with galloping red horses, blue zigzag lightning, black suns and rows of white handprints. In front of them lies a cold fire pit in a ring of round stones with a blackened cooking pot on three sticks, and racks of dried herbs and long feathered lances stand between the tents.",
+   "light": "wide, even daylight, light shade inside the open tent flaps"
   },
   {
    "name": "Totem carvers' yard",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q195-r12",
+   "words": "A gigantic wooden totem on the back of a bare, low hill, higher than any tree: a painted eagle on a thick pole of carved, grinning faces. Its spread wings of red, white, black and turquoise painted planks are as wide as a ship is long and reach from one side of the picture to the other, its hooked yellow beak points down, and long bundles of feathers and strips of red cloth hang from the wings. Low hills of grass lie far behind.",
+   "light": "clear, even daylight, soft shade under the spread wings"
   }
  ],
  "curios": [
@@ -227,7 +233,14 @@
     "Bison skull ring",
     "Painted red rocks"
    ],
-   "after": "The burrow is open and dark, and the box is gone."
+   "after": "The burrow is open and dark, and the box is gone.",
+   "picture": "q195-c1-1",
+   "words": {
+    "title": "A mound of earth with a box stuck in its burrow, waist-high to a grown person.",
+    "before": "a big, round, waist-high mound of brown earth with tufts of grass on its top and one round burrow in its front, as wide as a bucket. A small iron-bound box with a lock is stuck in the hole, tightly, like a cork in a bottle, half of it sticking out, with fresh claw marks in the earth around it.",
+    "after": "the same mound of earth with the same tufts of grass in the same place, its round burrow open, deep and dark, a little loose earth lying below the hole, and no box anywhere."
+   },
+   "height": 0.8
   },
   {
    "name": "Hoop of spirit threads",
@@ -277,7 +290,14 @@
     "Painted tent camp",
     "Chief's round tent"
    ],
-   "after": "The two bare poles rest on the trestle, with loose straps between them."
+   "after": "The two bare poles rest on the trestle, with loose straps between them.",
+   "picture": "q195-c1-2",
+   "words": {
+    "title": "A sledge of two poles loaded with blankets, waist-high to a grown person.",
+    "before": "a simple sledge made of two long wooden poles tied together with leather straps, one end lying on the ground, the other end propped up on a low wooden trestle. A high, soft pile of folded wool blankets with stripes and zigzags in red, turquoise, yellow and black is strapped onto it.",
+    "after": "the same two poles, one end on the ground and the other on the same trestle, bare, with a few leather straps hanging loosely between them, and no blanket anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Raven with a golden sun",
@@ -454,7 +474,14 @@
     "Totem carvers' yard",
     "Painted tent camp"
    ],
-   "after": "Two totems stand on the left and two on the right, with a wide gap between them."
+   "after": "Two totems stand on the left and two on the right, with a wide gap between them.",
+   "picture": "q195-w1",
+   "words": {
+    "title": "Four living totem poles shoulder to shoulder, more than one and a half times as high as a grown person.",
+    "before": "Four thick wooden totem figures, each one carved from a single tree trunk, standing upright on short, thick wooden feet in one closed row from the far end to the near end, shoulder against shoulder without a gap: a bear, a raven, a beaver and an owl, painted red, black, white and turquoise. They are alive and look at the heroes with grumpy, frowning painted faces, their stubby wooden arms folded.",
+    "after": "The same four totems with the same colours, still standing upright: the bear and the raven close together at the far end, the beaver and the owl close together at the near end, their faces a little friendlier. Between the two pairs is a wide, empty gap to walk through."
+   },
+   "height": 1.7
   }
  ]
 }

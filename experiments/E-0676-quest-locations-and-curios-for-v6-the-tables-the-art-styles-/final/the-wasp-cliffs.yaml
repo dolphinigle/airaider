@@ -8,6 +8,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: cliff path
+  picture: q122-r1
+  words: "A bare cliff of warm grey rock fills the whole back and leans forward at its top like a roof. Dozens of round paper nests, each as big as a hut, hang under the overhang like giant lanterns, some high, some low, striped in fine swirls of pale and dark grey, each with one round black hole near its bottom. Rough steps are cut into the foot of the cliff, old climbing ropes hang from iron hooks, and dry yellow grass grows in the cracks."
+  light: "clear, cool mountain daylight, soft blue shade under the overhang"
 - name: Gnawed pine slope
   concept: A mountainside of pines gnawed white by wasps, some of them eaten halfway through.
   ground: Grass and sawdust
@@ -63,6 +66,9 @@ rooms:
   ground: Wind-swept flat rock
   cover: outdoors
   holds: [fight, boss]
+  picture: q122-r12
+  words: "The pointed top of a bare mountain, wrapped all around in one gigantic paper nest as big as a castle. It bulges out in round towers and shelves, with wavy bands of cream, brown and grey paper like the grain of wood, and many round doors of all sizes with an amber glow deep inside. The naked dark peak breaks through at the very top, torn paper flags flutter from the edges, and jagged grey rocks stand at both sides."
+  light: "even, pale mountain daylight, a warm amber glow inside the round doors"
 curios:
 - name: Man in a rope snare
   concept: A catfolk man in climbing clothes, hanging head down by one foot from a rope snare on a bent pine, his arms folded.
@@ -93,6 +99,8 @@ curios:
   holds: [gold]
   rooms: [Path under the nests, Thistle meadow]
   after: The stone saint stands free among strips of grey paper, and her bowl is empty.
+  picture: q122-c1-1
+  words: {title: "A stone statue of a saint, one and a half times as high as a grown person.", before: "a grey stone statue of a kind, veiled woman on a low round stone foot, one and a half times as high as a person, wrapped from her head to her feet in thick, striped grey wasp paper, so that only her stone face looks out. A long tear in the paper in front of her shows her two stone hands holding a wide stone bowl full of shining gold coins.", after: "the same stone saint on the same foot, standing free and clean in her carved stone robe, the wide stone bowl in her hands quite empty, and long torn strips of grey wasp paper lying around her foot."}
 - name: Chewed travel trunk
   concept: A big wooden trunk with one side chewed away by wasps, and a small iron box stuck between its boards.
   kind: thing
@@ -102,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: ["Climbers' ladders", Swallowed mountain hut]
   after: The trunk stands there with its whole side open, and the iron box is gone.
+  picture: q122-c1-2
+  words: {title: "A big travel trunk with a chewed side, waist-high to a grown person.", before: "a big wooden travel trunk with a rounded lid and iron bands, as high as a person's waist, one of its long sides chewed away into ragged, paper-thin edges. In the hole a small iron box with a lock is squeezed fast between the last two boards.", after: "the same trunk standing in the same place with its lid shut, the whole long side now open, the last two boards lying at its foot, and nothing inside but its empty dark wooden bottom."}
 - name: Jar of wasp venom
   concept: A glass jar as big as a barrel in an iron stand, full of glowing green wasp venom.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Path under the nests, Gorge of nests, Broken giant nest]
   after: The dead hornet lies in two halves, with a wide path between them.
+  picture: q122-w1
+  words: {title: "A dead hornet as big as a wagon, one and a half times as high as a grown person.", before: "A dead giant hornet as big as a wagon lies on its belly like a wall, its big head with dull black eyes at the near end, its pointed, yellow and black striped tail at the far end. Its stiff, bent legs stick up and out at its sides, and its broken, clouded wings hang over its back. Its shell is hard, dry and dusty.", after: "The same dead hornet in two halves on the same line, the striped tail half at the far end and the half with the head and the legs at the near end, both dry and hollow inside like an empty nutshell, with a wide open gap between them."}

@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q308-r2",
+   "words": "A row of low, dark timber houses stands along the back of a village lane, all their roofs covered in thick, long green grass with small white flowers. Against every roof leans a wooden ladder with a scythe beside it, and one roof is mown short and smooth while the next still hangs over its door like a fringe. Carved beam ends shaped like horse heads cross on the gables, and a grey mountain rises behind.",
+   "light": "mild, even daylight, soft shade under the deep grassy eaves"
   },
   {
    "name": "Axemen's training yard",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q308-r12",
+   "words": "A tall, dark room of black oak, and in the middle of its back wall a throne built from the whole bow of a ship: its carved dragon neck rises high above the seat, and its planks spread out like wings at both sides. The skin of a giant white bear with its head and claws is stretched on the wall behind and over it. Long iron candle racks, red woven hangings and crossed spears line the walls.",
+   "light": "low, warm light of many candles on polished wood, dark corners"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Axemen's training yard",
     "Grass roof lane"
    ],
-   "after": "The two axes lean against the block, and nothing is left on it but two deep cuts."
+   "after": "The two axes lean against the block, and nothing is left on it but two deep cuts.",
+   "picture": "q308-c1-1",
+   "words": {
+    "title": "A chopping block with a box held down by two axes, chest-high to a grown person.",
+    "before": "a thick, round wooden chopping block with a small locked iron box on top. Two big, long-handled axes are driven deep into the wood close beside the box, crossing each other right over its lid like an X, so that they hold it down fast, their handles pointing up.",
+    "after": "the same chopping block in the same place, with nothing on its top but two deep, pale cuts. The same two axes stand on their heads and lean against the sides of the block."
+   },
+   "height": 0.9
   },
   {
    "name": "Thrown-out bard",
@@ -277,7 +290,14 @@
     "Weaving room",
     "Grass roof lane"
    ],
-   "after": "The big basket is empty, with one lost sock on its edge."
+   "after": "The big basket is empty, with one lost sock on its edge.",
+   "picture": "q308-c1-2",
+   "words": {
+    "title": "A big basket of woollen jumpers, waist-high to a grown person.",
+    "before": "a big, square basket of thick brown willow with two rope handles, as high as a person's waist, heaped over its rim with thick folded woollen jumpers in red, blue, white and green, knitted with white snowflakes and rows of little elks, one sleeve hanging over the edge.",
+    "after": "the same basket in the same place, empty down to its woven bottom, with one single striped woollen sock hanging over its rim."
+   },
+   "height": 0.65
   },
   {
    "name": "Muddy golden boot scraper",
@@ -461,7 +481,14 @@
     "Snow bear stable",
     "Long fire kitchen"
    ],
-   "after": "She holds the log gate wide open and nods with respect."
+   "after": "She holds the log gate wide open and nods with respect.",
+   "picture": "q308-w1",
+   "words": {
+    "title": "A tall shieldmaiden in front of a closed log gate, the gate nearly twice as high as a grown person.",
+    "before": "A closed gate of thick upright logs between two carved posts, one at its far end and one at its near end, filling the whole way. In front of its middle stands a tall, strong, upright grown woman with long blonde plaits, in a ring mail shirt, a fur collar and blue trousers, a round blue shield on her back, facing the heroes with folded arms and a stern look.",
+    "after": "The same two carved posts with the gate swung wide open away from the heroes, its wing still hanging on the far post, the way between the posts free. The same woman with the same face, plaits and clothes stands upright close beside the far post, holds the open wing with one hand and bows her head with a respectful smile."
+   },
+   "height": 1.8
   }
  ]
 }

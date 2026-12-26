@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q269-r4",
+   "words": "A high wooden storehouse whose back wall is one giant stack of split firewood, piled up to the roof beams in a neat pattern of red, white and black wood that shows zigzags and one big flame. Thick round red pillars carry the beams, and more stacks with other patterns stand between them at both sides. A tall ladder leans on the wood, bundles of kindling tied with white cord hang from hooks, and small bronze bells dangle under the roof.",
+   "light": "soft warm light from two bronze lamps, a little pale daylight between the roof boards"
   },
   {
    "name": "Coal carriers' corridor",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q269-r12",
+   "words": "A vast round hall under a black dome with a gigantic shallow bowl of black stone in its middle, standing well behind the open floor, full of roaring orange and golden fire as high as a house. Rings of broad red stone steps rise around it like an amphitheatre. Black columns shaped like upright dragons stand along the wall and carry the dome with their heads, and long red cloths with golden borders hang between them.",
+   "light": "strong, dancing orange light from the great fire, warm reflections on the black dome"
   }
  ],
  "curios": [
@@ -225,7 +231,14 @@
     "Coal carriers' corridor",
     "Priests' warm beds"
    ],
-   "after": "The coals in the basket have been pushed apart, and there is a dark, empty hollow in the middle."
+   "after": "The coals in the basket have been pushed apart, and there is a dark, empty hollow in the middle.",
+   "picture": "q269-c1-1",
+   "words": {
+    "title": "A wide iron fire basket on three legs with a box in the coals, waist-high to a grown person.",
+    "before": "a wide, round, black iron basket on three tall iron legs, as high as a person's waist, heaped with orange glowing coals with small blue flames. In the very middle of the coals lies a small iron box with a lock, half sunk in, its edges beginning to glow.",
+    "after": "the same iron basket on the same three legs, its glowing coals pushed apart to the rim on all sides, with a dark, empty hollow in the middle, and no box."
+   },
+   "height": 0.8
   },
   {
    "name": "Salamander shedding its skin",
@@ -275,7 +288,14 @@
     "Holy firewood store",
     "Raked ash garden"
    ],
-   "after": "The frame is bare, with one little red chilli lying under it."
+   "after": "The frame is bare, with one little red chilli lying under it.",
+   "picture": "q269-c1-2",
+   "words": {
+    "title": "A wooden frame hung with strings of dried chillies, half as high again as a grown person.",
+    "before": "a simple frame of two wooden posts on flat crossed feet with a bar across the top, half as high again as a person. From the bar hang a dozen thick, long strings of dried, shining, dark red chillies, one beside the other like a heavy red curtain, down to the height of a person's knee.",
+    "after": "the same wooden frame in the same place, its bar quite bare, without any string, and one single little red chilli lying on the ground below it."
+   },
+   "height": 1.5
   },
   {
    "name": "Bronze hand with ruby",
@@ -459,7 +479,14 @@
     "Holy firewood store",
     "Room of dead fires"
    ],
-   "after": "The stone jaws stand wide open like a doorway, and the way leads through between the teeth."
+   "after": "The stone jaws stand wide open like a doorway, and the way leads through between the teeth.",
+   "picture": "q269-w1",
+   "words": {
+    "title": "A door shaped like a giant black stone dragon head, more than twice as high as a grown person.",
+    "before": "A gigantic dragon's head of black stone standing upright on its lower jaw, more than twice as high as a person and as wide as a gateway, with one cheek at the far end and one at the near end. Its snout faces the heroes, with round nostrils, carved scales and golden eyes. Its huge jaws are shut tight, tooth against tooth, and a red glow shines out between the teeth.",
+    "after": "The same black stone dragon head in the same place with its jaws wide open like a tall doorway, the upper jaw raised far above a person's head and the lower jaw flat on the ground. One looks through the mouth between the long side teeth, and the way through it is free, with a soft red glow inside."
+   },
+   "height": 2.3
   }
  ]
 }

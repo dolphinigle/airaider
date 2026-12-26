@@ -81,7 +81,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q003-r8",
+   "words": "A low, wide sea cave of dark wet rock, from which the tide has gone out. Five small black rowing boats lie tilted on the pale sand in a row across the back, their ropes hung with green seaweed and tied to iron rings in the wall. Barnacles and a white salt line mark how high the water stands at other times, and shallow pools shine around the boats' keels.",
+   "light": "cool grey-green daylight from the distant cave mouth, two small yellow lanterns on the wall"
   },
   {
    "name": "Seaweed cave mouth",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q003-r12",
+   "words": "A cave made into a rich parlour. In the middle of its rough stone back wall sits one huge round window with a brass frame, looking out over the green sea. Purple and gold silk sofas with fat cushions stand under it, two crystal lamps hang on chains from the bare rock above, and at both sides stand carved black cupboards full of blue porcelain, silver jugs and rolls of silk.",
+   "light": "warm, golden light from the crystal lamps, a little cool sea light through the round window"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Seaweed cave mouth",
     "Low-tide boat cave"
    ],
-   "after": "It sits in the open trap with empty claws and looks insulted."
+   "after": "It sits in the open trap with empty claws and looks insulted.",
+   "picture": "q003-c1-1",
+   "words": {
+    "title": "A blue lobster in a wicker trap, a little higher than a grown person's knee.",
+    "before": "a huge deep blue lobster, as big as a large dog, sitting in a low, wide wicker trap with a round lid and very widely spaced bars, so that one sees the whole animal inside. It hugs a small black iron box tightly against itself with both big claws, its long feelers sticking out between the bars.",
+    "after": "the same blue lobster in the same wicker trap, the round lid now folded open at the back, both big claws held out wide open and empty, its feelers drooping, looking insulted, and no box anywhere."
+   },
+   "height": 0.6
   },
   {
    "name": "Tied customs officer",
@@ -250,7 +263,14 @@
     "Low-tide boat cave",
     "Dripping cave"
    ],
-   "after": "Only short red stumps are left on the black rock."
+   "after": "Only short red stumps are left on the black rock.",
+   "picture": "q003-c1-2",
+   "words": {
+    "title": "A branching red coral on a rock, as high as a grown person.",
+    "before": "a glowing red coral like a small leafless tree, with one thick stem and dozens of smooth, forked, finger-thick branches spreading like a fan, growing out of the top of a low, wet, shiny black rock.",
+    "after": "the same wet black rock in the same place, with only five or six short, blunt red stumps of coral left on its top, cut off cleanly, and no branches anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Smugglers' crates",
@@ -453,7 +473,14 @@
     "Low-tide boat cave",
     "Seaweed cave mouth"
    ],
-   "after": "The painted cloth lies on the ground, and the way leads right through the empty wooden frame."
+   "after": "The painted cloth lies on the ground, and the way leads right through the empty wooden frame.",
+   "picture": "q003-w1",
+   "words": {
+    "title": "A false rock of painted cloth between two real rocks, one and a half times as high as a grown person.",
+    "before": "Two real, solid dark grey rocks, one at the far end and one at the near end, and between them, filling the whole gap, a false rock: grey painted canvas stretched tightly over a wooden frame. One sees that it is cloth by a long row of coarse black stitches, a square brown patch sewn onto its middle, and a corner that has come loose and shows the wooden slats behind it.",
+    "after": "The same two real rocks with the same wooden frame of thin slats between them, now quite bare, one big empty doorway through which one looks and can walk. The painted grey canvas with its brown patch lies crumpled on the ground at the foot of the far rock."
+   },
+   "height": 1.5
   }
  ]
 }

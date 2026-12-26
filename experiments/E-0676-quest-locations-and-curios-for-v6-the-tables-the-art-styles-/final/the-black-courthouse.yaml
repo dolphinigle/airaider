@@ -13,6 +13,9 @@ rooms:
   ground: A flat stone forecourt
   cover: outdoors
   holds: [fight, curio]
+  picture: q258-r2
+  words: "A huge courthouse of black stone that fills the whole back of the picture. A stair of a hundred steep, narrow steps climbs up to a row of twelve thick black columns, each wider than a house, and between them the tall iron doors look as tiny as mouse holes. A stone eye is carved in the pointed gable above. Black iron fences with spear points and two stone devils holding scales stand at the foot of the stair."
+  light: "cold, even, grey daylight, deep black shade between the columns"
 - name: Hall of the broken clock
   concept: A tall entrance hall with a giant clock that has no hands, over rows of waiting benches thick with dust.
   ground: Shiny black tiles
@@ -64,6 +67,9 @@ rooms:
   ground: Smooth black marble
   cover: indoors
   holds: [fight, boss]
+  picture: q258-r12
+  words: "A hall as high as a mountain. Three gigantic judges carved of dark grey stone sit side by side at its back behind one endless stone bench, in heavy carved robes, their stone hands as big as wagons folded before them. Their curved horns and stern faces are half lost in the darkness under the roof. Towers of dusty paper bundles tied with red tape are stacked against the bench, and tall iron candle stands burn along the walls."
+  light: "dim yellow light from iron candle stands below, the heads of the judges in half darkness"
 curios:
 - name: Judge with two purses
   concept: A human lady judge in a black gown and a white wig, weighing two fat purses in her hands beside an open iron cage.
@@ -104,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: [Hall of the broken clock, "Lawyers' wooden booths"]
   after: There is only a big loose heap of red tape left, with a hollow in its middle.
+  picture: q258-c1-1
+  words: {title: "A gigantic ball of red tape, a little higher than a grown person.", before: "a gigantic round ball, a little higher than a person, wound of flat, narrow, dark red cloth tape in thousands of crossing layers, one loose end trailing on the ground before it. High up in its front the corner of a small locked iron box sticks out between the layers.", after: "a big, loose, sunken heap of the same red tape in the same place, waist-high, with a deep empty hollow in its middle, long loops and curls of tape hanging over it, and no box."}
 - name: Ruby law stone
   concept: A tall stone tablet full of carved laws, every single letter of them a big glittering ruby.
   kind: thing
@@ -122,6 +130,8 @@ curios:
   holds: [goods]
   rooms: [Cage lift cellar, Black courthouse front]
   after: There is only one leaking barrel left on the handcart.
+  picture: q258-c1-2
+  words: {title: "A wooden handcart with six small barrels, chest-high to a grown person.", before: "a flat wooden handcart with two wheels, two long handles and a wooden prop, so that it stands level. Six small, fat oak barrels are stacked on it, three below, two on them and one on top, each with a wooden tap and one big round seal of black wax with a red ribbon on its lid.", after: "the same handcart in the same place with only one small barrel lying on it, golden cider dripping out through a crack in its side over the edge of the cart, and the other five barrels gone."}
 - name: Owl in a wig
   concept: A fat brown owl in a small white wig on a perch, a thick golden chain with rubies as big as eggs around its neck.
   kind: animal
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Cage lift cellar, Hall of the accused, Black courthouse front]
   after: The hammer lies there in two halves, with a wide gap between them.
+  picture: q258-w1
+  words: {title: "A judge's hammer of black stone, fallen on its side, half as high again as a grown person.", before: "A gigantic judge's hammer of polished black stone, lying on the ground from the far end to the near end. At its far end is its thick round head, shaped like a barrel with two grooved rings, half as high again as a person. Its round handle, as thick as a grown person is tall, runs from the head all the way to the near end, and a thin crack goes around its middle.", after: "The same black stone hammer in two halves. The head with a short, jagged stump of the handle lies at the far end, the other piece of the handle lies at the near end, both on the same line, and between the two jagged breaks there is a wide open gap."}

@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q270-r1",
+   "words": "Seven huge black rocks in the shape of blacksmith's anvils, each with one pointed horn and a flat top, floating at different heights behind the open ground. The nearest are as big as houses, the furthest tiny. Their flat tops still glow orange from hammer blows, and a few sparks fall from their edges. Thick broken chains hang from some of them. Behind them lies a burning sky, deep orange with long bands of red and gold cloud.",
+   "light": "even, warm orange light from the burning sky, black shade under the floating rocks"
   },
   {
    "name": "Ore ship landing",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q270-r12",
+   "words": "A vast round forge hall of black stone with splashes of gold on its walls. At its back stands a hearth as big as a house, and in its middle floats a small roaring sun, a ball of white and orange fire with curling flames. Three huge golden rings, tilted against each other, hold it in the air on golden arms fixed to the hearth. Giant hammers, tongs and golden shields hang on the walls, and a black anvil stands beside the hearth.",
+   "light": "strong white and golden light from the little sun, long black shade behind the hammers"
   }
  ],
  "curios": [
@@ -225,7 +231,14 @@
     "Floating anvil rocks",
     "Giant grindstones"
    ],
-   "after": "The tongs lie open on the anvil, and the box is gone."
+   "after": "The tongs lie open on the anvil, and the box is gone.",
+   "picture": "q270-c1-1",
+   "words": {
+    "title": "A pair of flying iron tongs over an anvil, holding a box, half as high again as a grown person.",
+    "before": "a black iron anvil on a thick wooden block, as high as a person's waist. A pair of long iron blacksmith's tongs, two crossed arms joined by a rivet, hovers upright just above it, its handles pointing up and glowing faintly orange, its jaws gripping a small locked iron box, whose bottom just touches the top of the anvil.",
+    "after": "the same anvil on the same wooden block. The same iron tongs lie flat on top of the anvil, their two arms wide open, no longer glowing, and no box."
+   },
+   "height": 1.45
   },
   {
    "name": "Splinter of the sun",
@@ -250,7 +263,14 @@
     "Hall of sun lenses",
     "Floating anvil rocks"
    ],
-   "after": "The iron block has a deep dark hole in its top, and nothing in it glows."
+   "after": "The iron block has a deep dark hole in its top, and nothing in it glows.",
+   "picture": "q270-c1-2",
+   "words": {
+    "title": "A white-hot splinter stuck in a block of black iron, half as high again as a grown person.",
+    "before": "a heavy, square block of black iron, as high as a person's waist, with a long, thin, sharp splinter of pure white and golden light stuck deep and upright in its top, like a giant needle of glass, together half as high again as a person. The iron around it glows orange and has run a little.",
+    "after": "the same square block of black iron in the same place, dark and cold, with one deep, narrow, dark hole in the middle of its top, and no splinter and no glow anywhere."
+   },
+   "height": 1.5
   },
   {
    "name": "Crate of sun stones",
@@ -458,7 +478,14 @@
     "Floating anvil rocks",
     "Giant grindstones"
    ],
-   "after": "The two brass posts stand there dark, with nothing at all between them."
+   "after": "The two brass posts stand there dark, with nothing at all between them.",
+   "picture": "q270-w1",
+   "words": {
+    "title": "Two brass posts with a wall of burning light between them, twice as high as a grown person.",
+    "before": "Two tall, round brass posts, one at the far end and one at the near end, each on a heavy foot, with a row of six round glass lenses one above the other down its inner side. From lens to lens burns a solid wall of white-hot golden light, dense and even from the ground up to the tops of the posts, with small flames licking along its edges.",
+    "after": "The same two brass posts on the same feet, their round glass lenses dark and dull, with nothing at all between them, only empty air, so that the way is free."
+   },
+   "height": 2.0
   }
  ]
 }

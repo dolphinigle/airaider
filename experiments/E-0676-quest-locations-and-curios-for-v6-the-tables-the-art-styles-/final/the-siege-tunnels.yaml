@@ -17,6 +17,9 @@ rooms:
   ground: Dry packed earth
   cover: indoors
   holds: [fight, curio]
+  picture: q183-r3
+  words: "The bottom of a square mine shaft in a wide dug-out cave, its walls held by thick timber frames. In its middle an endless chain of big wooden buckets heaped with brown earth climbs up around a great wooden wheel, higher and higher, towards one small, pale square of daylight far above. Heaps of dug earth, leaning shovels, a wheelbarrow and the dark mouths of two propped tunnels are on both sides."
+  light: "pale daylight falling weakly from far above, two oil lamps on the timber frames, brown shade in the tunnels"
 - name: Wheelbarrow beds
   concept: A low clay cave with two rows of wheelbarrows made up as beds, each with a blanket, a pillow and a pair of muddy boots.
   ground: Flattened clay
@@ -63,6 +66,9 @@ rooms:
   ground: Levelled yellow clay
   cover: indoors
   holds: [fight, boss]
+  picture: q183-r12
+  words: "A vast cave dug out right under a castle. The bottoms of its towers and walls, enormous blocks of grey stone as big as houses, hang down through the roof of the cave and rest on hundreds of thin wooden props, which stand close together like a forest and bend a little under the weight. Straw bundles and barrels of pitch are piled around the props, and ladders lean between them."
+  light: "dim light from small lanterns hung on the props, the great stones above in deep shade"
 curios:
 - name: Broken wishing well
   concept: The round stone bottom of the castle's wishing well, standing there like a barrel, gold coins shining through a crack in its side.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Wheelbarrow beds, Bucket chain shaft]
   after: One place in the row of lunch boxes is empty.
+  picture: q183-c1-1
+  words: {title: "A low wooden shelf with seven tin boxes on it, a little higher than a grown person's knee.", before: "a low, long wooden bench-like shelf on four short legs with seven small tin lunch boxes in a neat row on it, all with the same rounded lid and the same thin handle. The third box has a heavy little brass lock on its front; the six others have none, and the end of a sausage peeps out of one of them.", after: "the same shelf in the same place with six tin lunch boxes on it, every one without a lock, and a clear empty place in the row where the third box stood."}
 - name: Embarrassed engineer
   concept: An elf woman in an engineer's leather coat, sitting on a crate and blushing over a plan, for her tunnel runs in a circle.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Tunnel mouth, Timbered tunnel, Bucket chain shaft]
   after: The long rack is bare.
+  picture: q183-c1-2
+  words: {title: "A long wooden rack with new shovels, as high as a grown person.", before: "a long, heavy wooden rack on two broad feet, as high as a person, with a row of eight brand-new tools leaning upright in it side by side: shovels with clean shining steel blades and pickaxes with sharp points, all with smooth pale wooden handles, the blades at the top.", after: "the same wooden rack in the same place, quite bare, with nothing but its two rows of empty notches where the tools leaned."}
 - name: Golden candlestick
   concept: A tall candlestick of pure gold with five arms, standing on a barrel as the diggers' lamp, dripping with cheap wax.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Tunnel through the graves, Tunnel under the moat, Gunpowder cave]
   after: The pony and its cart stand at the side of the way, the pony munching a carrot, and the way is free.
+  picture: q183-w1
+  words: {title: "A shaggy pony harnessed to a cart of earth, as high as a grown person.", before: "A sturdy, shaggy brown pony with a thick blond mane over its eyes, harnessed with leather straps between the two shafts of a low wooden cart that is heaped high with brown earth. The cart stands at the far end and the pony at the near end, one long line that blocks the whole way. The pony's four legs are planted stiffly on the ground, its ears laid back, its chin up with a stubborn look.", after: "The same pony, still harnessed to the same cart of earth, both now turned lengthwise and standing close together at the far end only, the pony calmly munching an orange carrot with its ears up. The near part of the line is empty and free."}

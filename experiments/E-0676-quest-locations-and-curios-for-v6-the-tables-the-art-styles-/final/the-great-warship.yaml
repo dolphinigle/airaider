@@ -44,6 +44,9 @@ rooms:
   ground: Rough scraped planks
   cover: indoors
   holds: [fight, curio]
+  picture: q324-r8
+  words: "A half-dark deck deep in a great warship, with low, heavy beams overhead. In the middle of the back stands a giant upright winch like a thick wooden drum, with twelve long wooden bars sticking out of it like the spokes of a wheel. An anchor chain, its iron links as big as a person, is wound around it and runs through a round hole in the ship's side. Coils of rope, cannonballs in racks and swinging lanterns fill the sides."
+  light: "yellow light of a few hanging lanterns, a little grey daylight through the chain hole"
 - name: Orange tree deck
   concept: A small deck at the back of the ship, with orange trees in white tubs and a golden railing above the sea.
   ground: Polished brown planks
@@ -65,6 +68,9 @@ rooms:
   ground: Broad white planks
   cover: outdoors
   holds: [fight, boss]
+  picture: q324-r12
+  words: "The front deck of a huge white warship. At its back rises the ship's figurehead, seen from behind: a rearing golden sea horse as big as a house, with a curled mane, a ridged back and fins like fans, leaning out over the bow. White carved railings with golden shells run towards it from both sides, thick ropes climb up to a mast outside the picture, and brass lamps stand on posts. Only sky is behind it."
+  light: "clear, soft sea daylight, golden reflections on the white wood"
 curios:
 - name: Mast with gold coins
   concept: A thick piece of old mast standing upright, with a dozen gold coins nailed all over it as prizes for brave sailors.
@@ -75,6 +81,8 @@ curios:
   holds: [gold]
   rooms: [Main deck, Anchor winch deck]
   after: The piece of mast stands there with nothing but small holes all over it.
+  picture: q324-c1-1
+  words: {title: "A piece of an old mast standing upright, higher than a grown person.", before: "a thick, round piece of an old, weathered ship's mast, standing upright on its broad sawn end, higher than a person, with a torn end of rope around its top. A dozen big gold coins are nailed all over it at different heights, each with one iron nail through its middle.", after: "the same piece of mast with the same end of rope in the same place, its grey wood bare, with nothing but a dozen small dark nail holes all over it."}
 - name: Fish cannon with box
   concept: A stubby cannon shaped like a fat bronze fish, with a small locked box stuck fast in its wide open mouth.
   kind: thing
@@ -84,6 +92,8 @@ curios:
   holds: [loot box]
   rooms: [Bottom of the ship, Anchor winch deck]
   after: The bronze fish gapes with an empty mouth.
+  picture: q324-c1-2
+  words: {title: "A cannon shaped like a bronze fish, waist-high to a grown person.", before: "a short, fat bronze cannon shaped like a fish, with scales, fins and round eyes, its tail curled up at the back, lying on a wooden gun carriage with four small wheels. Its thick-lipped mouth is the opening of the cannon, wide open, and a small locked iron box is stuck fast in it, half inside, half outside.", after: "the same bronze fish on the same four-wheeled carriage, its round mouth gaping wide, dark and quite empty, with no box."}
 - name: Hungry mutineer
   concept: A broad-shouldered orc woman sitting with her ankles in irons on a long bar, for asking for biscuits without worms.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Main deck, Anchor winch deck, "Officers' corridor"]
   after: There is a wide gap in the middle of the wall, and she stands beside it and waves everybody through.
+  picture: q324-w1
+  words: {title: "A dragonkin woman with a mop on a high wall of benches and tubs, her head twice as high as a grown person.", before: "A long wall of wooden benches, wash tubs, stools and buckets, piled tightly upon each other as high as a person's shoulders, from its far end to its near end without a gap. On top of its middle stands, upright and whole, a stern grown dragonkin woman with a human face, two curved red horns, a red tail and black hair in a bun, in a white sailor's shirt and blue trousers. She faces the heroes and holds a wet mop in front of her like a spear.", after: "The same wall with a wide gap in its middle, from the ground up; its far part and its near part still stand, the benches and tubs of the middle stacked on them. The same woman with the same face, horns and clothes stands upright on the ground close against the far part, her mop on her shoulder, and waves everybody through with a small smile."}

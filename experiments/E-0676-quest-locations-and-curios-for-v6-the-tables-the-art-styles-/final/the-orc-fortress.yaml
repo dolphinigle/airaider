@@ -7,6 +7,9 @@ rooms:
   ground: Hard black mud
   cover: outdoors
   holds: [fight, curio]
+  picture: q318-r1
+  words: "A huge black fortress of tree trunks and iron closes the back, with four crooked towers from which dark smoke rises and red banners with a painted white tusk. A straight muddy way runs towards its spiked gate between two long rows of sharpened stakes, each with a knight's dented steel helmet on its tip, some with torn blue and yellow feathers. Broken cartwheels and bare thorn bushes stand further out on the dark plain."
+  light: "heavy, grey, even daylight, a dull red glow from the fortress towers"
 - name: Tusk gatehouse
   concept: A gatehouse of logs and rough stone between two tusks as high as towers, its iron portcullis half open like teeth.
   ground: Rough stone paving
@@ -64,6 +67,9 @@ rooms:
   ground: Polished black planks
   cover: indoors
   holds: [fight, boss]
+  picture: q318-r12
+  words: "A long hall of black, tarred logs with a roof as high as a barn's. Along the whole back wall runs a trench in which a low fire burns from end to end, and in front of its middle, on three steps, stands a broad throne built of iron-rimmed wagon wheels and giant white boar tusks. Captured banners of many colours hang torn from the beams, and heavy chains and axes on the pillars."
+  light: "red firelight from the trench behind the throne, long dark shade under the roof"
 curios:
 - name: Tribute jars
   concept: A wooden shelf with six clay jars full of coins, a different little house painted on each.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Stolen door dining hall, "Raiders' bunk hall"]
   after: The big glass mug is empty except for some foam, and the box is gone.
+  picture: q318-c1-1
+  words: {title: "A giant glass beer mug, chest-high to a grown person.", before: "a giant's thick glass beer mug with a big round handle, as high as a person's chest, full to the brim with clear golden beer, with rising bubbles and a cap of white foam. Through the glass one sees a small dark iron box with a lock lying at the bottom of the beer.", after: "the same giant glass mug in the same place, empty and clear, so that one sees through it, with only a little white foam sliding down its inside, and no beer and no box."}
 - name: Woman who pays no more
   concept: A strong human farm woman sitting on her last sack of grain with folded arms, for the orcs shall not have it.
   kind: person
@@ -121,6 +129,8 @@ curios:
   rooms: [Stake-lined road, Battering ram shed]
   after: The sledge stands empty, with the net lying flat on it.
   classic: war supplies
+  picture: q318-c1-2
+  words: {title: "A sledge full of supplies under a net, as high as a grown person.", before: "a big wooden sledge on two curved runners, stacked as high as a person with small barrels, rows of new brown leather boots and rolled grey and red blankets, all held down by a wide net of thick rope that is tied to the runners.", after: "the same big sledge in the same place, all its boards bare, the net of thick rope spread out flat and empty on them."}
 - name: Golden armour full of clubs
   concept: "A king's armour of pure gold, covered with rubies, used by the orcs as a stand for two dirty wooden clubs."
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Tusk gatehouse, Stake-lined road, Battering ram shed]
   after: The tusks stand upright beside the posts, the broken chain hangs down, and the way is free.
+  picture: q318-w1
+  words: {title: "Two giant crossed tusks between two log posts, nearly twice as high as a grown person.", before: "Two giant, curved, yellow-white tusks, each longer than a person is tall, crossed like a big X between two thick log posts, one at the far end and one at the near end. The foot of each tusk is fixed to the foot of one post with an iron ring, and where the tusks cross in the middle a heavy black chain is wound tightly around them. They leave no gap to slip through.", after: "The same two log posts, and close beside each of them its tusk, standing upright and leaning against it, still in its iron ring. The broken halves of the black chain hang down from the tusks, and the wide way between the posts is free."}

@@ -91,7 +91,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q012-r9",
+   "words": "A mountain peak, wrapped high up in one gigantic nest: a wall of whole grey tree trunks, woven into each other like twigs, rises from the ground across the whole back of the picture and bulges out like a huge basket, as high as a fortress. Broken trunks, a crushed wooden cart wheel and white bird feathers as long as rowing boats stick out of it, and bare grey rock shows at both sides.",
+   "light": "soft, even mountain daylight, cool grey shade in the gaps between the trunks"
   },
   {
    "name": "Tunnel through the nest",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q012-r12",
+   "words": "The very top of the mountain. One huge dead tree stands on it like a perch, silver-grey, without bark, its long level main branch polished as smooth as ivory and scored by giant claws. Behind it there is only the open sky and a wide, flat sea of white clouds with two far peaks looking out of it. Brown striped feathers as tall as a man are stuck in the cracks of low rocks at both sides.",
+   "light": "soft, clear, even daylight high above the clouds"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Bird's dinner ledge",
     "Road of dropped trees"
    ],
-   "after": "The needle of rock stands there with a bare tip."
+   "after": "The needle of rock stands there with a bare tip.",
+   "picture": "q012-c1-1",
+   "words": {
+    "title": "A needle of rock with a box on its tip, twice as high as a grown person.",
+    "before": "a thin, tall, natural needle of pale grey rock, as wide as a person at its foot and hardly wider than a hand at its top, with small ledges and a tuft of grass in a crack. A small iron box lies on its very tip, a little tilted, sticking out over it on all sides.",
+    "after": "the same needle of rock in the same place with the same ledges and the same tuft of grass, its thin tip bare."
+   },
+   "height": 2.05
   },
   {
    "name": "Explorer with a map",
@@ -225,7 +238,14 @@
     "Foot of the nest",
     "Feather snowfield"
    ],
-   "after": "She sits in the basket up to her shoulders, feathers in her hair, her roped hands hanging out over its edge."
+   "after": "She sits in the basket up to her shoulders, feathers in her hair, her roped hands hanging out over its edge.",
+   "picture": "q012-c1-2",
+   "words": {
+    "title": "An elf woman with a tall basket of giant feathers.",
+    "before": "a slim grown elf woman with short black hair and long pointed ears, in a tight-buttoned grey climbing suit with a coil of rope at her belt and grey boots. She kneels on one knee beside a tall, round wicker carrying basket with shoulder straps, as high as her chest, and stuffs brown and white striped feathers as long as her arm into it, looking over her shoulder with a sly smile.",
+    "after": "the same woman with the same face, hair and grey suit, sitting inside the same tall basket up to her shoulders, with a sour look, small feathers in her hair, her two hands hanging out over the basket's edge, tied together at the wrists with rope."
+   },
+   "height": null
   },
   {
    "name": "Giant bird's feather",
@@ -453,7 +473,14 @@
     "Crushed mountain hut",
     "Climbers' camp"
    ],
-   "after": "A hole as big as a door leads right through the shell, with a few white pieces in front of it."
+   "after": "A hole as big as a door leads right through the shell, with a few white pieces in front of it.",
+   "picture": "q012-w1",
+   "words": {
+    "title": "A giant eggshell between two rocks, twice as high as a grown person.",
+    "before": "Two jagged brown rocks, one at the far end and one at the near end, and jammed tightly between them the shell of one gigantic egg, standing upright, white with small grey-blue speckles, its broken, zigzag top edge open to the sky, so that one sees that it is empty and thin. Its round side fills the whole gap between the rocks.",
+    "after": "The same two rocks with the same speckled white eggshell between them. A hole with jagged edges, as big as a door and reaching down to the ground, now leads straight through both sides of the shell, so that one looks through it to the other side. A few white pieces of shell lie beside the hole."
+   },
+   "height": 1.95
   }
  ]
 }

@@ -44,7 +44,7 @@
     "curio"
    ],
    "picture": "q030-r4",
-   "words": "The inside of a giant clock: a dark, bottomless gorge between two sheer walls of old brass, covered all over with wheels, rivets, rods and rows of tiny lit windows. One gigantic golden pendulum hangs down into the gorge on a rod as thick as a tower; its round polished disc is bigger than a house, fills the middle third of the picture and nearly reaches from the top to the ledge, caught in the middle of its slow swing. Everything is seen from a brass ledge along the front; behind the ledge's sharp edge there is only the black depth, with the walls going down into it.",
+   "words": "The inside of a giant clock: a dark, bottomless gorge between two sheer walls of old brass, covered all over with wheels, rivets, rods and rows of tiny lit windows. One gigantic golden pendulum hangs down into the gorge on a rod as thick as a tower; its round polished disc is bigger than a house, fills the middle third of the picture and nearly reaches from the top to the ledge, caught in the middle of its slow swing. In front of it lies a broad, solid floor of riveted brass plates; far back, behind its low brass railing, there is only the black depth, with the walls going down into it.",
    "light": "dim, warm light from the small windows, a bright golden gleam on the pendulum, the depths dark"
   },
   {
@@ -163,7 +163,30 @@
     "before": "a thick, round brass clock weight with a hook at its top, as tall as a person, standing upright on its flat bottom, with a long jagged crack down its front, out of which gold coins shine and a few have dropped to its foot.",
     "after": "the same brass weight standing in the same place, split wide open from top to bottom into two halves that lean apart, hollow and empty inside, with not one coin left."
    },
-   "height": 1.05
+   "height": 1.05,
+   "sources": [
+    {
+     "type": "glint",
+     "x": 0.44,
+     "y": 0.7,
+     "w": 0.3,
+     "h": 0.55,
+     "color": "#ffd966",
+     "strength": 2
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Mining",
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "skill": "Alchemy",
+     "x": 0.57,
+     "y": 0.36
+    }
+   ]
   },
   {
    "name": "Giant clock cat",
@@ -195,7 +218,30 @@
     "before": "a huge grey and black striped cat, as big as a cow, lying curled up on its belly around a small locked brass box, its front paws laid over the box, its head up and one round yellow eye open, the other eye shut. It wears a collar with a small golden clock face without numbers.",
     "after": "the same cat in the same place with the same collar, fast asleep, both eyes shut, its chin on its crossed paws, and no box anywhere."
    },
-   "height": 1.1
+   "height": 1.1,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.13,
+     "y": 0.39,
+     "w": 0.03,
+     "h": 0.03,
+     "color": "#d8ecff",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Animal Handling",
+     "x": 0.1,
+     "y": 0.34
+    },
+    {
+     "skill": "Cooking",
+     "x": 0.15,
+     "y": 0.42
+    }
+   ]
   },
   {
    "name": "Man dressed as cuckoo",

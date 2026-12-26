@@ -32,6 +32,9 @@ rooms:
   ground: Flat wet sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q194-r6
+  words: "A tall gate of red-brown weathered wood, two round posts with two curved beams across their tops, standing all alone in the shallow water of a wide, still lake behind the sand. A thick twisted straw rope with tassels hangs from its lower beam, the posts are green with weed at their feet, and the whole gate is mirrored in the water. Reeds and a few round stones stand along the shore, and blue wooded hills lie behind."
+  light: "soft, misty daylight, silver gleams on the still water"
 - name: Round bridge
   concept: A high, round wooden bridge over a narrow arm of the lake, making a full circle with its own reflection.
   ground: A mown grassy bank
@@ -62,6 +65,9 @@ rooms:
   ground: A wide wooden landing
   cover: outdoors
   holds: [fight, boss]
+  picture: q194-r12
+  words: "A large old wooden shrine built on dozens of round posts over a lake, with a great curved roof of dark bark shingles and golden tips. Wide wooden steps lead up to its open front hall, where red pillars and a white curtain stand, and rows of glowing paper lanterns hang along all its eaves and on tall posts on both sides. Dark green cedars rise behind it, with calm water between the posts."
+  light: "soft, cloudy daylight, a warm glow of the lanterns under the eaves"
 curios:
 - name: Woman on a broken raft
   concept: A wolfkin woman sitting on a small raft with torn ropes and loose logs, a long pole across her knees.
@@ -73,6 +79,8 @@ curios:
   rooms: [Candle boat shore, Gate in the lake]
   after: She stands laughing on the raft with the pole in her hand, its logs straight and tightly roped.
   classic: raft to mend
+  picture: q194-c1-1
+  words: {title: "A wolfkin woman on a small, broken raft.", before: "a grown, athletic wolfkin woman with a woman's face, tanned human skin, grey wolf ears, a bushy grey tail and long dark hair, in a short blue jacket, wide trousers and a sash, sitting with a worried look on a small raft of six logs. The logs have drifted apart at odd angles, held only by a few torn ropes, and a long bamboo pole lies across her knees.", after: "the same woman with the same face, ears, tail and clothes, standing upright on the same raft with a happy laugh, the long pole held upright in one hand, the six logs now lying straight side by side, bound tightly together with new yellow rope."}
 - name: Candle boat robber
   concept: A sly woman with wet trousers, kneeling at a heap of stranded candle boats and picking the silver coins out of them.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [loot box]
   rooms: [Painted boat hall, Fishing hut on stilts]
   after: The paper of the lantern is torn open at the front, with nothing but its candle inside.
+  picture: q194-c1-2
+  words: {title: "A big paper lantern on a wooden stand, a little higher than a grown person.", before: "a big, round lantern of thin, pale yellow paper with bamboo ribs, set on a low wooden stand with four legs, together a little higher than a person. It glows warmly from within, and the sharp black shadow of a small square box with a lock shows on its paper, in the middle of the glow.", after: "the same round lantern on the same wooden stand, the paper at its front torn open in one long slit with curled edges, so that one looks inside and sees only a thick white candle with a small flame, and no box and no shadow."}
 - name: Giant carp bones
   concept: The skeleton of a carp as big as a cart, propped up on stones, its back still covered with shining golden scales.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Lantern boardwalk, Round bridge, Gate in the lake]
   after: The two carved posts stand there dripping, and the way between them is open.
+  picture: q194-w1
+  words: {title: "A standing wall of clear water between two carved posts, one and a half times as high as a grown person.", before: "Two thick wooden posts, carved all over with waves and fish, one at the far end and one at the near end. Between them a smooth wall of clear blue-green water stands upright from the ground to the tops of the posts, as thick as an arm is long, touching both, with ripples on its surface, white foam along its top and a few red and golden carp swimming in it.", after: "The same two carved posts, dark and dripping wet, with drops running down the carved waves. The way between them is empty and open, with only a small puddle at the foot of each post."}

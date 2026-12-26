@@ -12,6 +12,9 @@ rooms:
   ground: Short wet grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q021-r2
+  words: "A giant iron crane stands crooked in a still green pond, one foot sunk deep, its long latticed arm reaching slantwise across the whole upper half of the picture. Long beards of pale green moss hang from the arm, and from its end a rusty hook on a chain dips into the water. Water lilies cover the pond, reeds grow through the broken window of the crane's cabin, and misty willows stand behind."
+  light: "soft, even, greenish daylight, thin mist over the water"
 - name: Engine with a tree
   concept: A rusty engine as big as a house, stuck in the mud, with a whole oak tree growing out through its roof.
   ground: Packed dark mud
@@ -62,6 +65,9 @@ rooms:
   ground: A flat gravel shore
   cover: outdoors
   holds: [fight, boss]
+  picture: q021-r12
+  words: "A gigantic digging wheel of rusty orange-brown iron, as high as a castle, stands upright in a black lake, sunk in it almost up to its axle. A ring of iron buckets with long teeth sits around its rim, water weeds hanging out of them, and small birches have taken root in the upper ones. The broken steel arm that once carried it lies in the water behind, with bare wooded hills beyond."
+  light: "soft, even, slightly grey daylight, dark mirror images on the lake"
 curios:
 - name: Pump with a golden gear
   concept: A rusty iron pump as high as a person, with one big gear in it still shining, for it is gold and never rusts.
@@ -72,6 +78,8 @@ curios:
   holds: [gold]
   rooms: [Sunken crane, Flooded engine hall]
   after: There is a round gap in the rusty pump where the golden gear was.
+  picture: q021-c1-1
+  words: {title: "A rusty pump with a golden gear, as high as a grown person.", before: "an old water pump of rough, dark rusty iron on a square iron foot, with a long handle, a spout and an open gear case in its front. Three gears sit in the case: two are brown with rust, and the third, as big as a dinner plate, is of pure gold and shines clean and yellow.", after: "the same rusty pump on the same foot, with the two brown gears still in its open case, and between them an empty round gap with a bare hole for the axle where the golden gear was."}
 - name: Crane claw
   concept: A rusty crane claw as high as a person, standing on the ground, with a small locked box held tight between its iron fingers.
   kind: thing
@@ -81,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Sunken crane, Field of iron legs]
   after: The iron fingers are spread wide open, and the box is gone.
+  picture: q021-c1-2
+  words: {title: "A rusty crane claw, as high as a grown person.", before: "a big, rusty crane claw, broken off its chain, standing on the ground on the tips of its four curved, pointed iron fingers, which come together at the top in a thick round joint with a big pin and a ring. The fingers are closed tightly around a small locked iron box, which one sees between them.", after: "the same rusty claw in the same place with the same joint and ring, its four iron fingers spread wide apart like the legs of a spider, with nothing between them."}
 - name: Trapped scrap collector
   concept: A wolfkin woman in patched work clothes, sitting on the ground, one boot caught between the teeth of two rusty gears.
   kind: person
@@ -184,3 +194,5 @@ curios:
   rooms: [Iron plate road, Fallen chimneys, Sunken crane]
   after: The bridge lies flat on the ground between its two posts, and the way across is open.
   classic: broken bridge machine
+  picture: q021-w1
+  words: {title: "An iron drawbridge standing on end between two posts, twice as high as a grown person.", before: "Two tall, square, rusty iron posts, one at the far end and one at the near end, and between them a drawbridge of riveted iron plates, standing straight up on its end like a closed iron wall and filling the whole space. A thick chain runs from its top edge over a wheel on the near post down to a big crank with gears, all of them choked with twisted brown roots.", after: "The same two iron posts, nothing standing between them. The same bridge of riveted iron plates lies flat on the ground, low and level like a floor, starting between the posts and leading away from us through them. The chain hangs slack beside the crank on the near post, with a few loose roots at its foot."}

@@ -33,6 +33,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: mine lift shaft
+  picture: q023-r6
+  words: "A square shaft in grey rock behind a broad stone landing, and in it, level with the landing, an iron lift cage with an open folding gate, hanging on four chains as thick as a leg that run straight up into the dark. A great iron winding wheel with a brake lever stands beside the shaft, and a low iron railing closes the shaft off. Carved dwarf faces of stone look down from the corners, and ore buckets are stacked along the wall."
+  light: "dim, warm light from miners' lamps on iron hooks, the shaft above and below in darkness"
 - name: Glittering gem tunnel
   concept: A low mine tunnel held up by wooden beams, with rails along its wall and red and green gems glittering in the rock.
   ground: Flat crushed stone
@@ -65,6 +68,9 @@ rooms:
   ground: Gold-lined stone tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q023-r12
+  words: "A golden hall of enormous size. At its end sits a stone dwarf king as high as a castle on a stone throne, with a square crown and a plaited beard that falls to his knees. His chest stands open like a cupboard, and big bronze and golden gears turn slowly in it, glowing faintly from inside. Eight-sided golden pillars line both sides, and stone axes as tall as trees lean between them."
+  light: "warm, dim golden light from fire bowls between the pillars, an amber glow out of the king's open chest"
 curios:
 - name: Old coin press
   concept: A heavy iron press with a big screw on top, a tray of gold coins jammed under its stamp.
@@ -84,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Dwarf city gate, Dwarf counting house]
   after: The seven bolts are pulled out, and the hollow behind them is empty.
+  picture: q023-c1-1
+  words: {title: "A square stone block with a hollow, chest-high to a grown person.", before: "a square block of smooth grey stone with a carved zigzag border. In its front is a deep square hollow, closed like a cage by seven thick, round stone bolts that run across it from side to side, one above the other. Between the bolts one sees a small locked brass box inside.", after: "the same stone block in the same place, the seven round stone bolts pulled out and lying in a neat row on the ground in front of it, the square hollow open, dark and empty."}
 - name: Smith without a forge
   concept: A strong orc woman in a smith's leather apron, sitting sadly on a cold anvil with her hammer in her lap.
   kind: person
@@ -121,6 +129,8 @@ curios:
   holds: [goods]
   rooms: [Mine lift shaft, Lever and gear room]
   after: The iron shelf is bare.
+  picture: q023-c1-2
+  words: {title: "An iron shelf full of brass lamps, as high as a grown person.", before: "an open shelf of black iron rods with four boards, standing on two broad iron feet, and on every board a close row of small round brass miners' lamps with wire handles and thick glass, some dented, a few still burning with a little yellow flame.", after: "the same black iron shelf on the same two feet, its four boards quite bare, with one looking straight through it."}
 - name: Golden beard
   concept: The stone head of a dwarf king on a pedestal, with a long braided beard of real gold thread.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Chasm of bridges, Mine lift shaft, Street of stone houses]
   after: The giant padlock lies open on the ground, and both wings of the gate stand wide open.
   classic: giant padlock
+  picture: q023-w1
+  words: {title: "An iron gate with a padlock as big as a person, almost twice as high as a grown person.", before: "Two thick, square stone posts, one at the far end and one at the near end, with a shut double gate of heavy crossed iron bars between them. One gigantic round brass padlock, as big as a grown person, with a thick iron shackle and a keyhole so large that an arm fits in, hangs through both wings in the middle and holds them together.", after: "The same two stone posts, each with its own iron wing swung wide open and away from us, and a free way between them. The same giant brass padlock lies on the ground in front of the near post, its shackle sprung open."}
