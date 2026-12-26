@@ -78,7 +78,7 @@ T | Inn and Captive Market | Whom the notices look for: a skill, a race, a gende
 P | Contracts Office | Its notices and their state | screens/quest-1-selection.jpg | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169
 P | Reliquary | The relics | relics/relic-page-1-relic-picked.jpg | The relic page is done; the building's own room and upgrades are not | Building.tsx:301
 D | Infirmary's patients | Who lies in a bed, who treats them, the fee | screens/building-17-infirmary.jpg, screens/building-17-infirmary-bed.jpg | Its goods follow the Tavern | JobSlots.tsx:165
-T | Market | The building's own room and its stall | | See Market below | Market.tsx:204
+D | Market | The building's own room and its upgrades | screens/building-18-market.jpg | The goods: see Market below | Market.tsx:204
 
 ## Before a quest
 D | Quest board | The week's quests as notices, side quests, the map | screens/quest-1-selection.jpg | | Board.tsx:593
@@ -176,8 +176,8 @@ T | An orb on a relic | The slots spin, a bonus changes | | | Relics.tsx:65, 487
 D | A prize from anywhere | One card over the screen | loot/any-other-prize.jpg | | RewardPopup.tsx:47
 
 ## Market
-T | Market | The stall by building, what runs short, the order and its price | | | Market.tsx:204
-T | Market, winter and closing | Closed, closing soon (stock up), winter prices | | | Market.tsx:204
+D | Market | A menu of its own: what is short this week, all goods, the basket | screens/market-1-short.jpg, screens/market-2-basket.jpg, screens/market-3-all-goods.jpg, screens/market-4-tier-iii.jpg | Accepted (pt 2762) | Market.tsx:204
+D | Market, winter and closing | Closed, closing soon (stock up), winter prices | screens/market-5-closing.jpg, screens/market-6-closed.jpg, screens/market-7-winter-stall.jpg | | Market.tsx:204
 T | Market not built | Its shop sign | | | Market.tsx:188
 
 ## Factions

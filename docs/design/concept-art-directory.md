@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 75 | 18 | 60 | 8 | 5 | 10 | 176 |
+| 72 | 18 | 63 | 8 | 5 | 10 | 176 |
 
 ## Starting the game
 
@@ -95,7 +95,7 @@
 | **Part done** | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169 |
 | **Part done** | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not | Building.tsx:301 |
 | Done | Infirmary's patients | Who lies in a bed, who treats them, the fee | `screens/building-17-infirmary.jpg`, `screens/building-17-infirmary-bed.jpg` | Its goods follow the Tavern | JobSlots.tsx:165 |
-| **To do** | Market | The building's own room and its stall |  | See Market below | Market.tsx:204 |
+| Done | Market | The building's own room and its upgrades | `screens/building-18-market.jpg` | The goods: see Market below | Market.tsx:204 |
 
 ## Before a quest
 
@@ -220,8 +220,8 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Market | The stall by building, what runs short, the order and its price |  |  | Market.tsx:204 |
-| **To do** | Market, winter and closing | Closed, closing soon (stock up), winter prices |  |  | Market.tsx:204 |
+| Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg` | Accepted (pt 2762) | Market.tsx:204 |
+| Done | Market, winter and closing | Closed, closing soon (stock up), winter prices | `screens/market-5-closing.jpg`, `screens/market-6-closed.jpg`, `screens/market-7-winter-stall.jpg` |  | Market.tsx:204 |
 | **To do** | Market not built | Its shop sign |  |  | Market.tsx:188 |
 
 ## Factions

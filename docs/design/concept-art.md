@@ -32,6 +32,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: a building on paper, the new interface of the production buildings (5)** | `screens/building-1-farm.jpg`, `building-2-farm-upgrades*.jpg`, `building-3-smithy*.jpg` | pts 2649, 2656 (pts 2633-2643) | [E-0675](../../experiments/E-0675-the-production-building-screens-on-paper-concept-art-for-v6/README.md) | [Production buildings on paper](https://claude.ai/artifact/CMWHd7V4Efbg74k4gDsgqP) |
 | **Screens: the top bar of every screen; the Embassy with the factions, on paper (4)** | `screens/top-bar.jpg`, `building-13-embassy*.jpg` | pt 2715 (pts 2619, 2656-2711) | [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) | Factions concept art https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx |
 | **Screens: the inside of every other building, on paper (18). THE CORE CONCEPT ART for the inside of buildings,** with the production buildings and the Embassy above | `screens/building-4..12-*.jpg`, `-14..17-*.jpg` | pts 2736, 2743, 2750 (pts 2728, 2745, 2746, 2749) | [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md); the contents: [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) | [Inside the buildings](https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh), clickable |
+| **Screens: the Market, a menu of its own (8)** | `screens/market-1..7-*.jpg`, `building-18-market.jpg` | pt 2762 (pts 2756-2761) | [E-0679](../../experiments/E-0679-the-market-as-a-menu-of-its-own-all-its-goods-on-one-sheet-c/README.md) | [The Market menu](https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg) |
 | The units' rooms and cells, one a race and gender (6 sheets) | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pt 2204) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) round 14 | used in the Dormitory and the Prison |
 | Rooms painted empty, with the sprites set in by their feet points: the Library, the Tavern, the Torture Chamber, the Handlers' Hall | `rooms/room-*.jpg` (4) | the Library pt 2322; the other three pt 2337, "ESPECIALLY the torture chamber" | [E-0651](../../experiments/E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/README.md) rounds 24, 27, 28; the way of drawing: [place-art.md](place-art.md) | Room samples: https://claude.ai/artifact/PKphysBF8zMGtkn2DPH1HQ |
 | v6 rooms from the new one-sentence concepts, each empty and with its people. Tier 3: the Minstrels' Taproom, the Well-Run Contracts Office, the Master Mage's Study, the Comfortable Captive Yard (a balcony), the Iron Prison (behind its bars). Underground: the Stone Dock (tier 2), the Captive Grounds (tier 4) | `rooms/t3-{minstrels-taproom,contracts-office,mage-tower,captive-yard,prison}-{empty,people}.jpg`, `rooms/t2-dock-underground-*`, `rooms/t4-captive-yard-underground-*` (14) | pt 2488, "all of them look good"; the study pt 2492; the last four pt 2532, "rooms are very rich now, very good" | [E-0648](../../experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/README.md) | [Room concept samples](https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD) |
@@ -367,6 +368,28 @@ What the other buildings add:
 | `screens/building-16-training-hall.jpg` | The Exercise Yard's layout for mercs. |
 | `screens/building-17-infirmary.jpg`, `building-17-infirmary-bed.jpg` | The Tavern's screen with two groups of places, Doctors and Patients (pt 2746). A patient's card: the injury that heals this week large, the next small, the fee. A press on a free bed lists the injured. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
+
+### The Market: notes for the v6 implementor
+
+**A full-screen menu, not a building's sheet** (pt 2757: "theres way too many goods"). Accepted (pt 2762); open [the page](https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg) and click; the code to look at is `mock/play/menu.html` in [E-0679](../../experiments/E-0679-the-market-as-a-menu-of-its-own-all-its-goods-on-one-sheet-c/README.md). The rules are v5's (`Market.tsx`); only the screen is new.
+
+| Picture | Shows |
+|---|---|
+| ![short this week](../img/concept-art/screens/market-1-short.jpg) `screens/market-1-short.jpg` | Endgame, 31 goods short: the tab "Short this week" |
+| `market-2-basket.jpg` | The same with everything added; a long basket |
+| ![all goods](../img/concept-art/screens/market-3-all-goods.jpg) `market-3-all-goods.jpg` | The tab "All goods" |
+| `market-4-tier-iii.jpg` | Few goods short, a short basket |
+| `market-5-closing.jpg`, `market-6-closed.jpg`, `market-7-winter-stall.jpg` | Two weeks before winter; closed; open at twice the price |
+| `building-18-market.jpg` | The Market's building: its room, its upgrades, a button to the menu |
+
+- **Short this week** (pt 2758: "very unclear", "i have so much i need at endgame"): a card a good in words, "have 0, need 12", the button "+12" with its gold; "Add all" on top. 2 to 5 columns as the list grows; 75 at once fit without scrolling. It opens first when something is short, else All goods does.
+- **All goods:** every good for sale, in blocks after the **plain icon of the building that makes it, no sign, no square behind it** (pt 2761). On a tile the stock and the price. Pictures grow when there are few goods.
+- **A good that has been picked** has, on its card and on its line in the basket: trash can, −, number, +, **+1wk** (one more week's use; none on a good nothing uses) (pt 2762).
+- **The card wears the rarity colour of the good's tier, on every screen with goods; the good's picture is not tinted** (pt 2762; [ui-language.md](ui-language.md), "Rarity"). So the border never tells the stock: short = the number on red, a week or two left = an hourglass with the weeks, in the basket = a green +N.
+- **Basket:** its total is the buy button, gold now and after under it. Past 14 goods it turns into small tiles; the one pressed has its line with the controls on top.
+- **Winter:** "Closes in 2 weeks" with one button for 4 weeks' stock; then the Closed board on chains; with the Winter Stall open at twice the price.
+- *Claude's, not ruled on by itself:* the Market's building keeps its own screen, and the menu opens from a button there (whether a press on the building should open the menu at once was asked, not answered).
+- **In the pictures only:** the stocks and uses are one example; standing in: the tier I room, the storehouse engraving (FT-141), the strips (FT-136); the top bar's gold and season do not follow the example.
 
 ### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (25)
 
