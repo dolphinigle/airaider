@@ -10,7 +10,7 @@ decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
-**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light: "this works" (point 2655). The shape is settled: 6:3 (point 2657); the page has 1, 2 or 5 workers a room and waits for their word on the fort.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
+**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light: "this works" (point 2655). The rooms' look is accepted: big and bold, 6:3, the whole room darkened (points 2657, 2660). Next: a nicer fort, see Next.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
 
 ## Setup
 
@@ -90,6 +90,14 @@ Two buttons on the same fort and a "Side by side" tab. `page3.html` `RH` is the 
 
 The room style is accepted. "Dark" on the page: Borders only (opens with it), Whole room (round 4's), Off. `cellOf` in `page3.html`: a soft band of about 150 px along the beam and the posts and 75 px on the floor, small dark corners, no dimming of the whole room. Measured by `dark.mjs` as a share of the light with it off: the middle 101 to 103% (was 87 to 89%), the sides 50 to 58%, under the beam 41 to 53%. The stairs' and frame's own shadows stay. The first try had a steeper edge that Haiku read as a picture frame; the smoother one reads as natural shadow.
 
+**The designer: "whole room is better" (point 2660)**, so the page opens with it; the choice becomes a toggle in the game's fort screen later (FT-137).
+
 ## Next
 
-**The fort first, the rooms after (point 2655).** The shape is picked: 6:3, "far better" (point 2657); 9:5 is off the page (`RH` 800 in `page3.html` still draws it). Workers a room: 1, 2 or 5, nothing between; one alone stands on open floor beside the main thing (`cells()` in `build3.py`). Next the fort's pieces are finished at that shape (details by kind, decorations, palisade outside, ivy are still round 1's rougher ones), and only then the 101 tier 1 rooms are drawn big and bold in it (`styles.py wide()` has the words; each room needs its wall colour, two people as the usual crew, and right with one and five). Then the method goes into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.
+**START HERE: make the whole fort look nicer, "the details like roofs, joins, etc" (point 2660).** The rooms' style is done with: big and bold, 6:3, rim light, whole room darkened. No room is drawn until the fort's look is accepted (point 2655).
+
+1. Set the fort beside the concept pictures (concept-art.md; `raw/page/k/concept.webp` is on the page) and list what is less handsome: roofs, the joins of post, beam, roof and walkway, ends, ground line. Show the designer that list with ONE improved piece, not a full set.
+2. The rougher pieces from round 1 still to redraw in the clean line: details by kind, decorations, palisade outside, ivy.
+3. Then the 101 tier 1 rooms (`styles.py wide()` has the words; each room needs its own dark wall colour; right with 1, 2 and 5 workers, two the usual), then the method into scene-art.md and place-art.md, then tiers 2 to 6 of the frame (17 sheets each).
+
+How to build and look: `python3 build3.py` (from `page3.html`; the fort, stairs and hangings are lists at its top), `python3 pack.py <out> bold`, `shots2.mjs`, `dark.mjs`, `try2.mjs`, `crew.mjs`. The pieces: `plan.py` (flat plans), `draw.sh` (Codex subscription), `cut.py`, `pieces.py` then `pieces2.py` (never at once). `raw/page/k/pennon.webp` was recoloured by hand: `pieces2.py` would undo it.

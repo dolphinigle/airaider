@@ -20,7 +20,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 <div id="sets" hidden></div><p id="note" hidden></p>
 <div class="bar"><button data-v="fort">Whole fort</button><button data-v="three">Four rooms</button><button data-v="one">One room</button><span class="small">Drag to move, wheel to zoom.</span><button id="hold">Hold to see the concept art</button></div>
 <div id="wrap"><canvas id="c"></canvas><img id="ref" src="k/concept.webp" alt="The accepted tier 1 concept picture"></div>
-<div class="bar"><b>Workers a room</b><button id="crew1">1</button><button id="crew2" class="on">2</button><button id="crew5">5</button><b>Dark</b><button id="depth1" class="on">Borders only</button><button id="depth2">Whole room</button><button id="depth0">Off</button><b>Look</b><button id="seams">Show the joins</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
+<div class="bar"><b>Workers a room</b><button id="crew1">1</button><button id="crew2" class="on">2</button><button id="crew5">5</button><b>Dark</b><button id="depth2" class="on">Whole room</button><button id="depth1">Borders only</button><button id="depth0">Off</button><b>Look</b><button id="seams">Show the joins</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
 <div class="bar" id="layers"><b>Layers</b></div>
 </section>
 <section id="side" hidden><!--SIDE--></section>
@@ -110,7 +110,7 @@ let lamps=[];const canvas=(w,h)=>{const c=document.createElement('canvas');c.wid
 function mip(i,need){let c=i,w=i.naturalWidth||i.width,h=i.naturalHeight||i.height;const M=i.mips||(i.mips=[]);for(let k=0;w/2>=need&&w>8;k++){w/=2;h/=2;if(!M[k]){M[k]=canvas(w,h);const q=M[k].getContext('2d');q.imageSmoothingQuality='high';q.drawImage(c,0,0,M[k].width,M[k].height)}c=M[k]}return c}
 let GL;function pool(q,x,y,R,A){if(!GL){GL=canvas(256,256);const k=GL.getContext('2d'),G=k.createRadialGradient(128,128,4,128,128,128);G.addColorStop(0,'rgba(255,190,96,1)');G.addColorStop(.3,'rgba(240,150,64,.45)');G.addColorStop(1,'rgba(220,120,40,0)');k.fillStyle=G;k.fillRect(0,0,256,256)}q.globalAlpha=A;q.drawImage(GL,x-R,y-R,2*R,2*R);q.globalAlpha=1}
 function glow(R,A){g.save();g.globalCompositeOperation='screen';for(const [x,y] of lamps)pool(g,x,y,R,A);g.restore()}
-let depth=1,stamp=0;const CS={},CELL={};
+let depth=2,stamp=0;const CS={},CELL={};
 function cast(o,i){let c=CS[o.u];if(!c){const z=.25,p=20;c=CS[o.u]=canvas(o.w*z+2*p,o.h*z+2*p);const q=c.getContext('2d');q.shadowColor='rgba(22,10,30,1)';q.shadowBlur=9;q.shadowOffsetX=4000;q.drawImage(i,p-4000,p,o.w*z,o.h*z)}return c}
 const THROW={facade:[26,34],kind:[20,26],stairs:[44,40],walk:[0,46],roof:[0,30]};
 // one room as it stands behind the frame: the shaded picture, the lantern's pool on it, and the frame's soft shadow; made once, until the fort changes

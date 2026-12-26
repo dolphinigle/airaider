@@ -1157,3 +1157,9 @@ The upgrade menu's step to the next tier gets a grand picture, not an icon, for 
 - **Words to fill in a tier:** the material from place-art.md "The six tiers", the two to four big things from `tiers.txt`.
 - **Cutting out:** E-0675 `mock/assets.py`, the block "the grand tier pictures" (cuts along the emptiest lines, clears the paper outside each island). Shown up to 352 px square for the next tier, about 110 to 180 px for the others, so each needs about 500 px.
 - **An indoor building is an open-fronted house on its island** (the smithy, the pilot: E-0675 `smithy.py`, `prompts/tu-smithy-1.txt`, shown with the accepted smithy, point 2649); a room under the ground still needs its own try.
+
+## FT-137 — Toggles for the rooms' shading in the fort screen
+
+**Status:** for v6's fort screen, later (D-1103 point 2660) · **Reported:** 2026-12-26
+
+The designer: "we can put this as toggles in the fort screen later". The room's dark: whole room (the default), borders only, off; shown on E-0674's page, code in its `page3.html` (`cellOf`).
