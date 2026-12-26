@@ -23,9 +23,14 @@ def one(i):   # a picture of the pilot, with its art concept
 def section(k, t, ids, p): G = [one(i) for i in ids]; RR = [x for a, x in G if a == 'r']; return f'<section id="{k}"><div class="w"><h2>{t}</h2><p>{p} Press a picture to enlarge it.</p>' + ''.join(two(*(RR[n:n + 2] + [''])[:2]) for n in range(0, len(RR), 2)) + ''.join(x for a, x in G if a == 'c') + '</div></section>'
 PI = json.load(open(H + '/pilots.json'))['pilots']; WHY = ['Five rooms and five sheets of curios, picked by chance from all 360 places. The blue sky is only a stand-in: the game paints its own.', 'The hard ones on purpose. The door, the spoon thief and the howling rock are drawn again.']
 pil = ''.join(section(f'pilot{n or ""}', t, ids, WHY[n]) for n, (t, ids) in enumerate(PI))
+import set1
+def place(q):
+    W = list(set1.ids(q).items()); L = set1.LOC[q]; A = runpy.run_path(f'{H}/art/{L}.py'); w = lambda n: E.escape(v if isinstance(v := A['R'][n], str) else v[0]); c = lambda n: '<br>'.join(f'<b>{x}.</b> {E.escape(A["C"][x][0])}' for x in n.split(' + '))
+    return f"<h3>{set1.PK[q]['location']}</h3>" + two(*(shot(i, n, f'<b>{n}</b>{" (boss)" if k else ""}. {w(n)}') for k, (i, n) in enumerate(W[:2]))) + two(*(shot(i, n, c(n)) for i, n in W[2:]))
+SL = json.load(open(H + '/set1-look.json')); pil = f'<section id="set1"><div class="w"><h2>The first set: 20 pictures by chance</h2><p>Five places of those already drawn, picked by chance, with all four pictures of each. On a curio sheet the left is before and the right is after. Press a picture to enlarge it.</p>{"".join(map(place, SL))}</div></section>' + pil
 s = s.replace('<main>', '<main>' + pil, 1)
-s = re.sub(r'<div class="toc">.*?</div>', '<div class="toc"><a href="#pilot">Pilot: ten by chance</a><a href="#pilot1">The pilot before</a><a href="#art">Art concepts: The pirate cove</a>' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in re.findall(r'<section id="(\w+)"><div class="w"><h2>(.*?)</h2>', s) if i not in ('art', 'pilot', 'pilot1')) + '</div>', s, count=1, flags=re.S)
-s = re.sub(r'(<h1>.*?</h1><p>).*?</p>', r'\1All 360 locations, each with 12 rooms and 13 curios. The concepts are done; the art concepts are being written.</p>', s, count=1, flags=re.S)
+s = re.sub(r'<div class="toc">.*?</div>', '<div class="toc"><a href="#set1">The first set: 20 pictures</a><a href="#pilot">Pilot: ten by chance</a><a href="#pilot1">The pilot before</a><a href="#art">Art concepts: The pirate cove</a>' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in re.findall(r'<section id="(\w+)"><div class="w"><h2>(.*?)</h2>', s) if i not in ('art', 'pilot', 'pilot1', 'set1')) + '</div>', s, count=1, flags=re.S)
+s = re.sub(r'(<h1>.*?</h1><p>).*?</p>', r'\1All 360 locations, each with 12 rooms and 13 curios. The concepts are done; the art concepts too, and the first pictures are being drawn.</p>', s, count=1, flags=re.S)
 s = re.sub(r'(name="claude:search" content=").*?"', r'\1The 360 quest locations of a fantasy game, ten for each of 36 enemies, each with a table of 12 rooms and 13 curios. Pick an enemy and a place, or search. The art concepts of one location, the pirate cove, are on top."', s, count=1)
 import json, tables_page as TP
 old = open(H + '/raw/round3/tables-old.js').read(); assert s.count(old) == 1; s = s.replace(old, open(H + '/tables.js').read())   # the viewer now shows the art concepts too
