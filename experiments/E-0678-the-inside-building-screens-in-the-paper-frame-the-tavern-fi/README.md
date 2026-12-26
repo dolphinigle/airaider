@@ -58,6 +58,8 @@ Checks: `look2.cjs` (hall.html) and `look.cjs` clean but for the known 5 x 9 px 
 
 **Accepted (point 2750):** "looks fine now. pls add todo to draw the woodchips too". All pictures saved, `screens/building-5` to `-17`.
 
+**Upgrades with their materials, a demo on the Tavern (waiting for the designer's word).** "yes upgrade should show materials no??? it didnt?"; "can you demo one first". `BLD.tavern.cost` in `buildings.js`: v5's own (nodeCost and materialUnits, rounded up). An upgrade not yet bought stands taller: its icon, the gold, then each material with how many, red when the stock is short; the next tier's materials stand under its button. Bought ones stay small. A press takes the goods too. If accepted: the same for every building's menu, the farm, smithy and Embassy too, and the price on a plate for sale.
+
 ## Next
 
 Nothing here. Drawing left: the buildings' woodcuts (FT-141), the tier islands (FT-136), rooms above tier I.
