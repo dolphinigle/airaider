@@ -39,4 +39,6 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Round 4 (points 2795, 2796):** the shelf sorted by when a building is meant to be built; a moved room flies to its new place, the other to its own (0.6 s); the states "Going up" and "Not built yet" are out. **Next: the two animations drawn from scratch**, a room being built and a place added to the fort (what the roof does). Tier islands exist for the farm, smithy, tavern and embassy only (FT-136); the others show their room.
 
+**Round 5 (points 2798, 2799):** Build hides the stairs; the tree's links corrected in `mock/data.mts`. The tree's backdrop is ready to draw, waiting for the designer's word: `mock/plan.mjs` makes the plan (`raw/plan/tree.png`), then `./draw.sh tree-1 1536x1088 raw/plan/tree.png ../E-0675*/raw/pics/tu-c-2.png`.
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
