@@ -1,4 +1,4 @@
-"""python3 show.py TAG N SEED [--group a,b] [--voices "a;b"]   N lines at random by code, spread over voices and moments;  --all VOICE GROUP: every line of a group;  --book: the whole tag, to read"""
+"""python3 show.py TAG N SEED [--group a,b] [--voices "a;b"]   N lines at random by code, spread over voices and moments;  --all VOICE GROUP: every line of a group;  --book: the whole tag, to read;  --pairs N SEED: a man's five beside a woman's five, voice and moment picked by code"""
 import sys, json, random, collections
 import lines as L
 from write import RAW, slug, opt
@@ -20,6 +20,11 @@ if __name__ == '__main__':
         for r in sorted((r for r in rows(a[1])[a[i + 1]] if r['k'].split('/')[0] == a[i + 2]), key=lambda r: L.keys(a[i + 1]).index(r['k'])):
             if r['k'] != cur: cur = r['k']; print('#', cur.split('/', 1)[1])
             print('  ', r['t'])
+    elif '--pairs' in a:
+        i = a.index('--pairs'); g = random.Random(int(a[i + 2])); R = rows(a[1]); V = [v for v in R if len(L.genders(v)) == 2]
+        for v in g.sample(V, min(len(V), int(a[i + 1]))):
+            by = collections.defaultdict(lambda: collections.defaultdict(list)); [by[L.base(r['k'])][L.sex(r['k'])].append(r['t']) for r in R[v]]
+            k = g.choice(sorted(k for k in by if len(by[k]['man']) == 5 == len(by[k]['woman']))); print(f'\n{v} | {k}'); [print(f'  {x}: ' + ' / '.join(by[k][x])) for x in ('man', 'woman')]
     elif '--book' in a:
         for v, r in rows(a[1]).items():
             print(f'\n\n######## {v} ({len(r)} lines)'); by = collections.defaultdict(list); [by[x['k']].append(x['t']) for x in r]
@@ -27,4 +32,4 @@ if __name__ == '__main__':
                 if k in by: print(f'\n[{k}]' + (' (placeholder)' if k.startswith('curio') else '')); print('\n'.join(by[k]))
     else:
         G = opt('--group'); V = opt('--voices')
-        for v, k, t in spread(a[1], int(a[2]), int(a[3]), G and G.split(','), V and V.split(';')): print(f'{v} | {k} | {t}')
+        for v, k, t in spread(a[1], int(a[2]), int(a[3]), G and G.split(','), V and V.split(';')): print(f'{v} ({L.sex(k)}) | {L.base(k)} | {t}')
