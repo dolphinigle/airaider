@@ -42,5 +42,5 @@ if __name__ == '__main__':
     print('missing', miss, len(os.listdir(O)), 'files', sum(os.path.getsize(O + f) for f in os.listdir(O)) // 2**20, 'MB')
 
 # the painted pages
-for k in ('tree', 'stands'):
-    if os.path.exists(f'raw/pics/page-{k}-1.png'): Image.open(f'raw/pics/page-{k}-1.png').convert('RGB').save(f'{O}paint-{k}.webp', quality=93, method=4)
+for k, n in (('tree', 3), ('stands', 1)):
+    if os.path.exists(f'raw/pics/page-{k}-{n}.png'): Image.open(f'raw/pics/page-{k}-{n}.png').convert('RGB').save(f'{O}paint-{k}.webp', quality=93, method=4)
