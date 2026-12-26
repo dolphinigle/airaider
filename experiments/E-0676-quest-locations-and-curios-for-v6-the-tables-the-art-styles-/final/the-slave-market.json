@@ -1,0 +1,461 @@
+{
+ "location": "The slave market",
+ "enemy": "Slavers",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Street of drawn curtains",
+   "concept": "A neat town street with flower boxes, where every curtain is drawn and every door is closed.",
+   "ground": "Clean cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Buyers' coffee garden",
+   "concept": "A garden with small round tables, red parasols and a shining brass coffee machine as big as an oven.",
+   "ground": "Fine white gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of lock shops",
+   "concept": "A narrow shopping street with shackles, collars and padlocks of every size hanging outside the shops.",
+   "ground": "Dark paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Weighing yard",
+   "concept": "A yard with a wooden scale as high as a house, big enough to weigh a horse and cart.",
+   "ground": "Packed brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barred arcade",
+   "concept": "A long row of stone arches, each one closed with iron bars to make a pen.",
+   "ground": "Straw on flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scrubbing yard",
+   "concept": "A wet yard with long stone troughs, hand pumps and brushes, where captives are washed before the sale.",
+   "ground": "Wet grey slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dressing-up room",
+   "concept": "A long room with racks of princes' robes, cooks' hats and warriors' helmets, to make captives look worth more.",
+   "ground": "Painted floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sale papers office",
+   "concept": "A dusty office with rolled papers in pigeonholes up to the ceiling, and a row of desks with giant stamps.",
+   "ground": "Creaky dark boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Waiting cellar",
+   "concept": "A low cellar with long benches along its walls, and a narrow stair up to a hatch full of bright light.",
+   "ground": "Cold bare stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Loading ramps",
+   "concept": "A back yard with wooden ramps and a row of high barred wagons behind them.",
+   "ground": "Dirt with wheel tracks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Market stage",
+   "concept": "A big town square with a high wooden stage in its middle, and barred pens and rich balconies around it.",
+   "ground": "Broad paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "slave market stage"
+  },
+  {
+   "name": "Grand auction room",
+   "concept": "A grand hall with rows of red velvet chairs, golden curtains and a giant golden hammer above its stage.",
+   "ground": "Shining parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "auction room"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Man in a paper crown",
+   "concept": "A catfolk man in a prince's costume and a paper crown, sitting on a crate with a price tag around his neck.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "buys him for the price of a coffee and sets him free",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "teaches him to play a prince so well that he can walk out with the squad",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dressing-up room",
+    "Waiting cellar",
+    "Sale papers office"
+   ],
+   "after": "He stands on the crate with a proud smile, and the price tag lies torn on the ground."
+  },
+  {
+   "name": "Pillory seller",
+   "concept": "An elf woman in a merchant's apron, proudly showing off a brand-new wooden pillory.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks her to show how well it fits, and closes it",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "creeps up while she looks through the big hole, and shuts it",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Street of lock shops",
+    "Weighing yard"
+   ],
+   "after": "She stands locked in her own pillory by her neck and both wrists, with a very sour face.",
+   "classic": "pillory"
+  },
+  {
+   "name": "Weighing chair",
+   "concept": "A big scale with a heavy iron chair on one side and a pan of gold high in the air on the other.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the iron chair until the pan of gold comes down",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unhooks the iron chair, and the pan of gold comes down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Weighing yard",
+    "Barred arcade"
+   ],
+   "after": "The chair is up, the pan is down on the ground, and the gold is gone."
+  },
+  {
+   "name": "Barrel organ",
+   "concept": "A painted barrel organ on two wheels, with a small locked box behind its little glass door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays its tune to the very end, and the little door springs open",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unscrews the little glass door",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Buyers' coffee garden",
+    "Street of drawn curtains"
+   ],
+   "after": "The little glass door stands open, with nothing behind it."
+  },
+  {
+   "name": "Dragon bone cage",
+   "concept": "An empty cage on a wooden floor, its bars made of white dragon bones and tied with wire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the wires and takes the bones down one by one",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows dragon bones, and finds the one that holds all the others",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Barred arcade",
+    "Loading ramps"
+   ],
+   "after": "Only the wooden floor of the cage is left, with a few bits of wire on it."
+  },
+  {
+   "name": "Merchant's hat cart",
+   "concept": "A merchant's two-wheeled cart with a whole tower of hats on wooden pegs, in every colour and shape.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "brushes the hats, mends them and packs them into boxes",
+     "Work"
+    ],
+    [
+     "Survival",
+     "stacks them into each other and ties an oilcloth around them against the rain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Street of drawn curtains",
+    "Buyers' coffee garden"
+   ],
+   "after": "The cart stands there with nothing but bare wooden pegs.",
+   "classic": "merchant's cart"
+  },
+  {
+   "name": "Golden auction hammer",
+   "concept": "A golden auction hammer lying on a small marble table, held by a thin steel chain.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the tiny lock of the chain",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the chain so cold with a spell that it snaps",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sale papers office",
+    "Dressing-up room"
+   ],
+   "after": "The marble table is bare except for the end of the thin chain."
+  },
+  {
+   "name": "Ashamed doctor",
+   "concept": "A tired woman in a doctor's coat, sitting beside her open bag and ashamed that she checks captives for the slavers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "reminds her why she became a doctor, and she treats everyone",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "works beside her until everyone is bandaged",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Waiting cellar",
+    "Scrubbing yard"
+   ],
+   "after": "She sits there with a proud smile and rolled-up sleeves, and her bag is empty."
+  },
+  {
+   "name": "Pen door lever",
+   "concept": "A tall rusty iron lever on a stone block, with a bundle of chains that opens all the pens of the market at once.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls it down, and the guards must run after a hundred freed captives",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dissolves the rust and pulls it, and the guards must run after a hundred freed captives",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Barred arcade",
+    "Waiting cellar"
+   ],
+   "after": "The lever is down, and its chains hang loose."
+  },
+  {
+   "name": "Tipping branding stove",
+   "concept": "An iron stove full of glowing branding irons, leaning over on a broken leg and about to fall.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "levers it up and pushes a flat stone under it",
+     "Work"
+    ],
+    [
+     "Melee",
+     "props it up with a shield and kicks a flat stone under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Loading ramps",
+    "Street of lock shops"
+   ],
+   "after": "It stands straight and safe, with a thick flat stone under its broken leg."
+  },
+  {
+   "name": "Auctioneer",
+   "concept": "A man in a red tailcoat on a small wooden step, his hammer lifted, about to call out a price for the squad.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "whispers such a huge price in his ear that he must sit down",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "plays the richest prince in the world until he is dizzy with joy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Weighing yard",
+    "Scrubbing yard"
+   ],
+   "after": "He sits on his step, dizzy and smiling, fanning himself with his list, and the hammer lies on the ground.",
+   "classic": "auctioneer"
+  },
+  {
+   "name": "Tiger for sale",
+   "concept": "A tiger with a price tag on its ear and a thin chain around its neck, hissing with its claws out.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds still and talks to it softly until it lies down",
+     "Talk"
+    ],
+    [
+     "Nature",
+     "throws it a big bunch of catnip",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Scrubbing yard",
+    "Buyers' coffee garden"
+   ],
+   "after": "It lies there with crossed paws and dreamy eyes, chewing on its own price tag."
+  },
+  {
+   "name": "Gate with a coin slot",
+   "concept": "A barred gate between two stone posts, with a slot that takes only one giant gold coin.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers a false coin out of a tin plate",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "drops a coin in on a string and pulls it up again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street of drawn curtains",
+    "Street of lock shops",
+    "Loading ramps"
+   ],
+   "after": "The gate stands wide open."
+  }
+ ]
+}

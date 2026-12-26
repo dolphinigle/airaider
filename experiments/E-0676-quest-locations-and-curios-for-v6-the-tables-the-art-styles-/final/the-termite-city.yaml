@@ -1,0 +1,185 @@
+location: The termite city
+enemy: Insects
+land: Ruins
+rooms:
+- name: Clay-tower gate
+  concept: A broken city gate, its two stone towers swallowed by even taller termite towers of red clay.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of clay towers
+  concept: A broad street of ruined houses, with red termite towers growing out through their roofs.
+  ground: Dusty old cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chewed market hall
+  concept: An open market hall whose great roof beams have been chewed as thin as twigs, daylight falling through everywhere.
+  ground: Worn stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Potters' yard
+  concept: A walled yard with round brick kilns and long stone shelves full of painted pots.
+  ground: Baked yellow clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Eaten library
+  concept: A tall library where the books and shelves are eaten, with only iron ladders and high heaps of grey dust left.
+  ground: Dusty marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Termite aqueduct
+  concept: A high stone aqueduct crossing the dead city, with clay towers climbing up its arches.
+  ground: Dry yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chewed townhouse
+  concept: A town house split open from roof to cellar, its wooden floors and stairs chewed into lace.
+  ground: Bare stone floor
+  cover: half covered
+  holds: [fight, curio]
+- name: Termites' mushroom cellar
+  concept: A long vaulted cellar with beds of pale mushrooms growing on round clay combs.
+  ground: Damp swept clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Inside a termite tower
+  concept: The inside of a termite tower, a narrow round shaft going up out of sight, with ledges and small bright holes.
+  ground: Hard red clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Mosaic court
+  concept: A sunken court with a wall-high mosaic of a golden sun and blue birds, red clay creeping over its edges.
+  ground: Small coloured stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Clay cathedral
+  concept: A gigantic hall that termites have built of red clay, with ribs and pillars as fine as a cathedral's.
+  ground: Smooth polished clay
+  cover: indoors
+  holds: [fight, boss]
+- name: Termite queen's throne
+  concept: A ruined palace hall with an enormous clay mound grown around the golden throne at its end.
+  ground: Cracked white marble
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Scholar under a lion
+  concept: A dragonkin woman sitting among broken bricks with a fallen stone lion across her legs, calmly drawing it in her sketchbook.
+  kind: person
+  skills:
+  - [Mining, levers the lion up with an iron bar, Work]
+  - [Athletics, lifts the lion just long enough, Work]
+  holds: [recruit]
+  rooms: [Termite aqueduct, Mosaic court]
+  after: She stands beside the stone lion with a big smile, dusty, the sketchbook under her arm.
+  classic: person under rubble
+- name: Jewel thief with an eyeglass
+  concept: An elegant elf man in a velvet coat, an eyeglass in one eye, prising the big ruby out of a fallen stone king's crown.
+  kind: person
+  skills:
+  - [Survival, catches him with a lasso and winds the rest of the rope round him, Work]
+  - [Intimidation, roars at him to put the ruby back and hold still, Angry]
+  holds: [captive]
+  rooms: [Mosaic court, Street of clay towers]
+  after: He sits against the stone head, roped tightly from his shoulders to his knees, the ruby back in the crown.
+  classic: jewel thief; rope from shoulders to knees
+- name: Wooden merchant
+  concept: A wooden statue of a fat merchant, chewed full of holes by termites, with gold coins shining inside.
+  kind: thing
+  skills:
+  - [Lore, "knows where rich merchants hid their gold, and finds the flap in his belly", Work]
+  - [Crafting, saws a neat flap into his belly, Work]
+  holds: [gold]
+  rooms: [Chewed market hall, Chewed townhouse]
+  after: A flap in his wooden belly hangs open, and he is hollow and empty.
+- name: Stack of clay pots
+  concept: A high stack of painted clay pots, the corner of a small iron box showing in a cracked one.
+  kind: thing
+  skills:
+  - [Melee, smashes pot after pot with a club, Attack]
+  - [Ranged, shoots the pots to pieces from a safe distance, Attack]
+  holds: [loot box]
+  rooms: ["Potters' yard", "Termites' mushroom cellar"]
+  after: Only a heap of broken pots is left, and the iron box is gone.
+  classic: clay pots to smash
+- name: Black ironwood post
+  concept: A thick post of black ironwood, the only wood that termites cannot eat, with their broken jaws stuck all over it.
+  kind: thing
+  skills:
+  - [Crafting, "saws it through, patiently, with a wet saw", Work]
+  - [Smithing, cuts it through with a red-hot blade, Work]
+  holds: [material]
+  rooms: [Chewed townhouse, Inside a termite tower]
+  after: Only a short black stump is left, with a few broken jaws around it.
+- name: Stack of blue tiles
+  concept: A waist-high stack of shining blue tiles on a stone block, each painted with a golden fish.
+  kind: thing
+  skills:
+  - [Artistry, picks out the most beautiful ones, Work]
+  - [Tailoring, "wraps every tile in soft cloth, so that none of them breaks", Work]
+  holds: [goods]
+  rooms: ["Potters' yard", Mosaic court]
+  after: The stone block is bare except for two cracked tiles.
+- name: Golden face in clay
+  concept: A lump of red termite clay on a marble pillar, with half of a golden face looking out of it.
+  kind: thing
+  skills:
+  - [Mining, chips the clay off with a small hammer, Work]
+  - [Alchemy, softens the clay with a few drops until it falls off, Work]
+  holds: [valuable item]
+  rooms: [Eaten library, Inside a termite tower]
+  after: The marble pillar is bare, with crumbs of red clay around its foot.
+- name: Termite mushrooms
+  concept: A round clay mound covered with white mushrooms as big as plates.
+  kind: thing
+  skills:
+  - [Cooking, fries them in butter with a little salt for everyone, "Work, then all Rest"]
+  - [Doctor, "lays cool slices of them on everyone's wounds", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Termites' mushroom cellar", Inside a termite tower]
+  after: Only small white stumps are left on the clay mound.
+- name: Hungry anteater
+  concept: A shaggy giant anteater, thin and sad, its long tongue hanging down to the ground.
+  kind: animal
+  skills:
+  - [Animal Handling, leads it to the next termite tower for a very big meal, Work]
+  - [Nature, "breaks open the richest tower for it, and it eats half of the termites", Work]
+  holds: [next fight easier]
+  rooms: [Street of clay towers, Termite aqueduct]
+  after: It sits there with a round, full belly and licks its nose.
+- name: Bell on chewed legs
+  concept: A huge bronze bell in a high wooden frame, whose legs termites have chewed as thin as fingers.
+  kind: thing
+  skills:
+  - [Magic, lets the bell float gently down to the ground, Attack]
+  - [Athletics, lets the bell down slowly on a thick rope, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Chewed market hall, Clay-tower gate]
+  after: The bronze bell stands safely on the ground under its thin wooden frame.
+- name: Drumming termite
+  concept: A pale termite as big as a pig, banging its huge head on a hollow beam to raise the alarm.
+  kind: animal
+  skills:
+  - [Tailoring, ties a fat pillow to its forehead, Work]
+  - [Roguery, sneaks up and slips a fat pillow in front of its head, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: ["Termites' mushroom cellar", Chewed townhouse]
+  after: It bangs its head on a fat pillow, without making a sound.
+- name: Giant earwig
+  concept: A brown earwig as long as a boat, lying around a broken column, the big pincers at its tail wide open.
+  kind: animal
+  skills:
+  - [Smithing, bends an iron ring around the pincers, Work]
+  - [Roguery, creeps up from behind and slips an iron ring over the pincers, Walk]
+  holds: ["danger: one injury"]
+  rooms: [Eaten library, Termite aqueduct]
+  after: An iron ring holds the pincers shut, and the earwig looks round at it in surprise.
+- name: Arch full of clay
+  concept: A stone street arch, walled up to its top with hard red termite clay.
+  kind: thing
+  skills:
+  - [Mining, cuts a way through with a pickaxe, Work]
+  - [Nature, softens the clay with a heavy shower until it slides apart, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Clay-tower gate, Street of clay towers, "Potters' yard"]
+  after: The way through the arch is open, with a heap of red clay on each side.

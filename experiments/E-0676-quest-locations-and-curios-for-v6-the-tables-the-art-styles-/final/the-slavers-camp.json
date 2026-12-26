@@ -1,0 +1,460 @@
+{
+ "location": "The slavers' camp",
+ "enemy": "Slavers",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Camel posts",
+   "concept": "A long row of palm-wood posts and feeding troughs along a mud-brick wall, with saddles and bells hung up on them.",
+   "ground": "Trampled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low mud gate",
+   "concept": "A high wall of sun-baked mud bricks with one low, heavy gate and two crumbling towers.",
+   "ground": "Cracked dry mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yard of mud pens",
+   "concept": "A wide yard with rows of low mud-walled pens, each covered with a lattice of branches.",
+   "ground": "Dusty brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "The only well",
+   "concept": "A round stone well with a tall wooden wheel, in the middle of a bare, sun-white yard.",
+   "ground": "Pale hard clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Patchwork shade",
+   "concept": "A narrow lane under dozens of patched cloths in faded colours, with bars of bright sun between them.",
+   "ground": "Striped straw mats",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cool jar house",
+   "concept": "A round dark mud house where water jars as tall as people stand half sunk in damp sand.",
+   "ground": "Cool damp sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shackle smithy",
+   "concept": "An open mud-brick smithy with a glowing forge and hundreds of new shackles hanging from its beams.",
+   "ground": "Sooty hard earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grain tower",
+   "concept": "The inside of a mud tower shaped like a beehive, with ladders, grain sacks and one beam of light from the top.",
+   "ground": "Swept clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Long chain line",
+   "concept": "A line of square stone pillars running out into the desert, with one endless chain through an iron ring on each.",
+   "ground": "Firm yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palm trunk lookout",
+   "concept": "A lookout platform of palm trunks on top of a high dune, with a ladder, a sunshade and endless desert behind it.",
+   "ground": "Wind-packed sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slave master's court",
+   "concept": "A cool court hidden between the mud walls, with blue tiles, a small pool, potted palms and carved balconies.",
+   "ground": "Blue and white tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sunken prison",
+   "concept": "A huge round pit deep in the ground, with three floors of barred holes in its walls and a ring of sky above.",
+   "ground": "Flat red clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Man in a dry well",
+   "concept": "A low round well without water, the slavers' punishment hole, with a dusty man looking out over its edge.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pulls him up by both arms",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "knots a rope ladder and lets it down to him",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Yard of mud pens",
+    "Long chain line"
+   ],
+   "after": "He sits on the edge of the well, dusty and laughing, his arms stretched out to the sky.",
+   "classic": "person in a pit or well"
+  },
+  {
+   "name": "Water seller",
+   "concept": "A sly man with gold rings on all his fingers, standing beside a donkey with water jars and holding out one tiny cup.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he gives up",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "creeps up and pulls his turban down over his eyes",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Camel posts",
+    "The only well"
+   ],
+   "after": "He sits backwards on the donkey with a sour face, his hands bound and his feet roped together under its belly.",
+   "classic": "sitting backwards on a donkey"
+  },
+  {
+   "name": "Beetle with a gold ball",
+   "concept": "A shiny black beetle as big as a dog, pushing a ball made of gold coins with its back legs.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "knows what such beetles love best, and swaps the gold for a ball of camel dung",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rolls a fresher ball of camel dung for it and takes the gold one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Camel posts",
+    "Long chain line"
+   ],
+   "after": "It hugs a round ball of camel dung and looks very happy."
+  },
+  {
+   "name": "Box in mud bricks",
+   "concept": "A high stack of drying mud bricks, with the corner of a small locked box sticking out of one.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the brick open with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "softens the brick with vinegar until the box comes out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Yard of mud pens",
+    "Low mud gate"
+   ],
+   "after": "One brick in the stack is broken open, and the box is gone."
+  },
+  {
+   "name": "Giant desert rose",
+   "concept": "A stone flower as big as a cartwheel, made of golden sand crystals, standing upright in the sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "takes its petals off one by one with a small chisel",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows where such desert crystals break, and taps the petals loose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Long chain line",
+    "Palm trunk lookout"
+   ],
+   "after": "Only the thick round stump of the flower is left in the sand."
+  },
+  {
+   "name": "Rack of waterskins",
+   "concept": "A wooden rack with a row of fat leather waterskins, all of them full.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews up the leaking seams and ties the skins shut",
+     "Work"
+    ],
+    [
+     "Survival",
+     "closes them with wax, so that the water stays fresh",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Cool jar house",
+    "The only well"
+   ],
+   "after": "The rack is empty over a few wet spots."
+  },
+  {
+   "name": "Golden parasol",
+   "concept": "A big red silk parasol with a handle of solid gold, standing in a heavy stone foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "loosens the rusty clamp in the foot",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls it out of its stone foot with one heave",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Patchwork shade",
+    "The only well"
+   ],
+   "after": "Only the heavy stone foot stands there, with a hole in its middle."
+  },
+  {
+   "name": "Bread on hot iron",
+   "concept": "A round iron dome over glowing coals with flat breads baking on it, and a bowl of honey beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "bakes them golden brown and spreads honey on them for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "puts honey on everyone's wounds and gives everyone warm bread",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Grain tower",
+    "Patchwork shade"
+   ],
+   "after": "The iron dome is cold and bare, and the honey bowl is licked clean."
+  },
+  {
+   "name": "Stand of whips",
+   "concept": "A wooden stand with a dozen long leather whips hanging from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts every whip down to a harmless stub",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops all the whips off with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Shackle smithy",
+    "Yard of mud pens"
+   ],
+   "after": "Only the handles hang on the stand, each with a short stub."
+  },
+  {
+   "name": "Spitting camels",
+   "concept": "Three camels standing side by side with fat cheeks, looking straight at the squad and about to spit.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches them under their chins until they swallow",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "hums an old caravan song until they swallow and listen",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Camel posts",
+    "Low mud gate"
+   ],
+   "after": "They kneel side by side with thin cheeks and half-closed eyes, chewing peacefully."
+  },
+  {
+   "name": "Sleeping guard",
+   "concept": "A guard snoring on a rope bed, with a string from his big toe to an alarm bell on a post.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "snips the string without a sound",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up and slips the string off his toe",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Cool jar house",
+    "Palm trunk lookout",
+    "Patchwork shade"
+   ],
+   "after": "He snores on, and the string hangs down loosely from the bell.",
+   "classic": "sleeping guard"
+  },
+  {
+   "name": "Guard dog",
+   "concept": "A sand-coloured dog as big as a pony, chained to a stone post and showing all its teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "speaks to it softly until it lets its neck be scratched",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "growls back and stares it down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Low mud gate",
+    "The only well"
+   ],
+   "after": "It lies on its back beside the post, with all four paws in the air.",
+   "classic": "guard dog"
+  },
+  {
+   "name": "Door with a wooden lock",
+   "concept": "A heavy palm-wood door in its mud-brick frame, with a wooden lock as long as an arm.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "splits the wooden lock with one blow",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "knows these old desert locks, and lifts their wooden pins with a comb",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Grain tower",
+    "Low mud gate",
+    "Shackle smithy"
+   ],
+   "after": "The door stands wide open, and the wooden lock lies on the ground."
+  }
+ ]
+}

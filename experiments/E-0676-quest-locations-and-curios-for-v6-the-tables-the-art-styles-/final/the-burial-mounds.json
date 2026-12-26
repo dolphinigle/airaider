@@ -1,0 +1,459 @@
+{
+ "location": "The burial mounds",
+ "enemy": "Skeletons",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Path of carved posts",
+   "concept": "A straight forest path lined with tall wooden posts, each carved with the stern, bearded face of a dead warrior.",
+   "ground": "Damp forest earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of mounds",
+   "concept": "A wide clearing full of round, grassy burial mounds, the low stone doorway of each one standing open and black.",
+   "ground": "Short wet grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "burial mound"
+  },
+  {
+   "name": "Drowned ship pond",
+   "concept": "A still black forest pond, with the carved dragon head of a sunken burial ship rising out of the water.",
+   "ground": "A flat mossy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tree on a tomb",
+   "concept": "A gigantic old beech growing on top of a stone tomb, its roots hanging over the open door like thick hair.",
+   "ground": "Dry fallen leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ship of stones",
+   "concept": "Tall grey standing stones set up in the outline of a great ship, in the middle of a ferny glade.",
+   "ground": "Low purple heather",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Robbed mound",
+   "concept": "A burial mound cut open like a cake, with ladders, a wooden crane, patched tents and high heaps of dug-up earth.",
+   "ground": "Trampled yellow clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slab passage",
+   "concept": "A long, low passage of huge rough stone slabs, with a little daylight falling in at one end.",
+   "ground": "Worn stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wagon tomb",
+   "concept": "A long pit with earthen walls, half roofed with logs, where rotten wagons and chariots stand in a row.",
+   "ground": "Hard packed earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shield chamber",
+   "concept": "A round stone chamber with hundreds of painted wooden shields hanging all the way up its walls.",
+   "ground": "Flat round flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Buried ship",
+   "concept": "A high underground chamber of black timber with a whole dragon-headed ship in it, its oars still out.",
+   "ground": "Clean white sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great mound",
+   "concept": "A burial mound as high as a church tower, with broad stone steps and a giant doorway full of green light.",
+   "ground": "A wide paved forecourt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Old king's hall",
+   "concept": "A great round hall under the earth, with bronze cauldrons, heaps of grave gold and a high stone throne.",
+   "ground": "Smooth dark stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone heap with coins",
+   "concept": "A heap of round stones as high as a person, with gold coins shining in all the gaps between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "pulls out the right stones with a pickaxe, and the heap slides apart",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "rolls the heavy stones aside one by one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Path of carved posts",
+    "Ship of stones"
+   ],
+   "after": "The stones lie in a low, flat heap, and not one coin is left between them."
+  },
+  {
+   "name": "Skeleton dog with a box",
+   "concept": "The skeleton of a big hunting dog in a studded collar, lying down with a small locked box between its front paws.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its skull and swaps the box for a bone",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "roasts it a big bone with some meat on it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Field of mounds",
+    "Buried ship"
+   ],
+   "after": "It lies there chewing happily on a big bone, and the box is gone."
+  },
+  {
+   "name": "Man stuck in a mound",
+   "concept": "A small grassy mound with a narrow stone opening, and a broad-shouldered man in explorer's clothes stuck in it up to his chest.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "rubs the stones with butter until he slips out",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "calms him down, makes him breathe out and calls for one big pull",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Field of mounds",
+    "Tree on a tomb"
+   ],
+   "after": "He sits in front of the empty opening, dirty and laughing, with both arms in the air."
+  },
+  {
+   "name": "Grave robber",
+   "concept": "A dragonkin man with a candle on his hat, bending over a huge bronze cauldron and scraping the silver off its rim.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars out of the dark like a dead king, and he hides in the cauldron",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "tips him head over heels into the cauldron and ties his hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Robbed mound",
+    "Shield chamber"
+   ],
+   "after": "He sits in the cauldron, only his sour face and his roped hands looking out over its rim, the candle out.",
+   "classic": "grave robber"
+  },
+  {
+   "name": "Silver mistletoe",
+   "concept": "A broken oak trunk, twice as high as a person, with a thick ball of mistletoe on it that shines like silver.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts it off with a sickle, as the druids do",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "cuts through its stem with one arrow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Path of carved posts",
+    "Drowned ship pond"
+   ],
+   "after": "The oak trunk stands bare, with only a short cut stem on it."
+  },
+  {
+   "name": "Wagon of furs",
+   "concept": "A small carved wagon with four wooden wheels, loaded high with bear furs and thick woollen cloaks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "shakes out the moths and folds up everything that is still good",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "ties it all into bundles with the old harness straps",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Wagon tomb",
+    "Buried ship"
+   ],
+   "after": "The little wagon stands there empty, with a few moth-eaten rags in it."
+  },
+  {
+   "name": "Ring in a casket",
+   "concept": "A small open stone casket on a block of stone, with a golden ring floating above it in green fire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts out the green fire with a counter spell",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "hooks the ring out of the fire with a bent wire",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Slab passage",
+    "Shield chamber"
+   ],
+   "after": "The casket is empty, and the green fire has gone out.",
+   "classic": "magic ring in a casket"
+  },
+  {
+   "name": "Food for the dead",
+   "concept": "A flat stone table with fresh bread, honey, cheese and a steaming jug of milk, set out for the dead by the villagers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "asks the dead for leave, and they are glad to share",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "stirs healing herbs into the hot milk for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Field of mounds",
+    "Tree on a tomb"
+   ],
+   "after": "Only crumbs, an empty jug and a licked-out honey pot are left on the stone."
+  },
+  {
+   "name": "Crackling oak stump",
+   "concept": "An oak stump split by lightning, as high as a person, with blue sparks still running up and down its black wood.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "leads the lightning into everyone's weapons, for skeletons fear it",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "holds every weapon in the sparks with long tongs until it crackles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Path of carved posts",
+    "Ship of stones"
+   ],
+   "after": "The stump is black and cold, without a single spark."
+  },
+  {
+   "name": "Blue ghost flames",
+   "concept": "A mossy stone with old runes on it, and a dozen blue ghost flames dancing around it like angry wasps.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "throws a handful of powder that smothers them",
+     "Attack"
+    ],
+    [
+     "Nature",
+     "lays wet moss over the runes, and the flames go out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Drowned ship pond",
+    "Tree on a tomb"
+   ],
+   "after": "The mossy stone is dark and quiet, and not one flame dances around it."
+  },
+  {
+   "name": "Bones that get up again",
+   "concept": "A heap of old bones putting itself together into a warrior, finished down to the waist, with an axe in one hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks it apart before it is finished",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "says a prayer that lets the dead warrior lie down again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Slab passage",
+    "Wagon tomb"
+   ],
+   "after": "The bones lie in a low, quiet heap with the axe on top.",
+   "classic": "bones that get up again"
+  },
+  {
+   "name": "Skeleton bear",
+   "concept": "The skeleton of a giant bear with moss on its bones, standing on its hind legs with its claws spread.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Survival",
+     "lies down and plays dead until it loses interest",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "calms it with a low voice and a piece of honeycomb",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Drowned ship pond",
+    "Robbed mound"
+   ],
+   "after": "It lies curled up like a heap of mossy bones, its skull on its paws."
+  },
+  {
+   "name": "Shield wall",
+   "concept": "Three skeleton warriors standing shoulder to shoulder across the way, their big round shields locked into one wall.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "shouts the old command to open the ranks, and they obey",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "speaks the name of the king they served, and they make way",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Slab passage",
+    "Shield chamber",
+    "Buried ship"
+   ],
+   "after": "They stand aside with lowered shields, with a wide gap between them."
+  }
+ ]
+}

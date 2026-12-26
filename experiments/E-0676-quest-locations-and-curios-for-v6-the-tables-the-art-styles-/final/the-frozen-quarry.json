@@ -1,0 +1,459 @@
+{
+ "location": "The frozen quarry",
+ "enemy": "Slavers",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Snowy stepped pit",
+   "concept": "A deep snowy quarry pit cut into giant steps, with ropes and ladders running down its far side.",
+   "ground": "Trampled flat snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "quarry"
+  },
+  {
+   "name": "Crane row",
+   "concept": "A row of tall wooden cranes white with frost, each with a big grey stone block hanging from its rope.",
+   "ground": "Frozen gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ice slide",
+   "concept": "A long steep slide of smooth ice between two log walls, with heavy stone sledges waiting at its foot.",
+   "ground": "Packed snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lane of stone blocks",
+   "concept": "A narrow lane between high walls of stacked grey stone blocks, with thick snow on top of them.",
+   "ground": "Hard frozen earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone saw shed",
+   "concept": "A long open shed with saws as long as boats, white stone slabs and a frozen water wheel.",
+   "ground": "Stone dust and chips",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Snow hole row",
+   "concept": "A high snowdrift with a row of small sleeping holes dug into it, each with a rag for a door.",
+   "ground": "Trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Overseers' warm cabin",
+   "concept": "A cosy log cabin with a glowing iron stove, thick furs on the benches and wet boots hung up to dry.",
+   "ground": "Warm floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sawn ice gorge",
+   "concept": "A narrow gorge with straight walls of sawn blue ice, so clear that the light shines through them.",
+   "ground": "Smooth sawn ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen pit lake",
+   "concept": "A frozen lake at the bottom of the quarry, with a sunken wooden crane sticking crookedly out of the ice.",
+   "ground": "A flat snowy shore",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Icicle cave",
+   "concept": "A high cave that the quarry has broken into, with icicles as long as ships' masts hanging from its roof.",
+   "ground": "Flat frosted rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Quarry master's hall",
+   "concept": "A tall hall cut into white rock, with square stone pillars, bear furs, red banners and a long fire pit.",
+   "ground": "Smooth white stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great stone block",
+   "concept": "The bottom of the quarry, with one perfect stone block as big as a house standing on log rollers, with a hundred ropes around it.",
+   "ground": "Hard swept snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Rebel leader",
+   "concept": "A wolfkin man in a torn fur coat, kneeling at a low stone block and planning a rebellion on it with pebbles.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "promises him a whole company that will fight beside him",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him good pay, and help for his people later",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Snow hole row",
+    "Lane of stone blocks"
+   ],
+   "after": "He stands behind the block with a fierce grin and a pickaxe over his shoulder.",
+   "classic": "rebel leader"
+  },
+  {
+   "name": "Overseer with a foot bath",
+   "concept": "A dragonkin woman in an overseer's white furs, sitting on a stone block with both feet in a tub of hot water.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind her and throws a loop of rope over her",
+     "Walk"
+    ],
+    [
+     "Athletics",
+     "runs around her with a long rope until she is wound up like a spool",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Overseers' warm cabin",
+    "Stone saw shed"
+   ],
+   "after": "She sits there furious, wound up in rope from her shoulders to her knees, her hands tied, her feet still in the tub.",
+   "classic": "rope from shoulders to knees"
+  },
+  {
+   "name": "Hollow stone block",
+   "concept": "A grey stone block with a square plug in its front, and gold coins glittering in the crack around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "drives a chisel into the crack and levers the plug out",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how smugglers hollow out stones, and pushes the plug at the right corner",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Crane row",
+    "Lane of stone blocks"
+   ],
+   "after": "The plug lies on the ground, and the square hole in the block is empty."
+  },
+  {
+   "name": "Box in a cracked boulder",
+   "concept": "A round boulder with a deep crack down its middle, and a small locked box stuck fast in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "drives iron wedges into the crack until the boulder splits",
+     "Work"
+    ],
+    [
+     "Magic",
+     "fills the crack with magic ice until the boulder bursts",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Snowy stepped pit",
+    "Icicle cave"
+   ],
+   "after": "The boulder has fallen into two halves, with nothing between them."
+  },
+  {
+   "name": "Silver fish in stone",
+   "concept": "A standing slab of grey stone with an ancient fish in it, its bones shining like pure silver.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the silver bones out with a small hammer",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows where such old stones split, and lifts the bones out whole",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Stone saw shed",
+    "Icicle cave"
+   ],
+   "after": "Only the hollow shape of a fish is left in the slab."
+  },
+  {
+   "name": "Sledge of ice blocks",
+   "concept": "A long sledge loaded with clear ice blocks in straw, ready to be sold in hot cities.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the blocks to a handy size and packs them in sawdust",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "knows what cooks in hot cities pay for ice, and packs up the clearest blocks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Ice slide",
+    "Sawn ice gorge"
+   ],
+   "after": "The sledge is empty, with only wet straw on it.",
+   "classic": "ice blocks"
+  },
+  {
+   "name": "Little marble dancer",
+   "concept": "A dancer as long as an arm, finely carved out of white marble, her feet still joined to a rough stone block.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "carves her feet free without a scratch",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws her off the block with a thin wire",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Stone saw shed",
+    "Snow hole row"
+   ],
+   "after": "The rough block is bare on top, with two little footprints in the stone."
+  },
+  {
+   "name": "Sauna barrel",
+   "concept": "A giant barrel lying on its side, with a little door and a stove pipe, steam coming out of its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "heats the stones and pours water on them until everyone's pain is sweated away",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "puts pine twigs and healing herbs on the hot stones for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Frozen pit lake",
+    "Ice slide"
+   ],
+   "after": "The little door stands open, the stove pipe is cold and the steam is gone."
+  },
+  {
+   "name": "Path icer's barrel",
+   "concept": "A big water barrel with a tap on a small sledge, made for pouring smooth ice on the slides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "pours thin black ice over the guards' path, so that they slip",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls it along the guards' path with the tap open, so that they slip",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Sawn ice gorge",
+    "Frozen pit lake"
+   ],
+   "after": "The barrel is empty, with a tongue of ice hanging out of its open tap."
+  },
+  {
+   "name": "Block with burning fuses",
+   "concept": "A big stone block with drilled holes full of red powder tubes, their fuses already burning.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the burning ends off, one after the other",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "pours a thick foam over the block that chokes every fuse",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Snowy stepped pit",
+    "Crane row"
+   ],
+   "after": "Only short black stubs are left of the fuses, and nothing burns any more."
+  },
+  {
+   "name": "Guard stuck to a bell",
+   "concept": "An orc guard whose tongue has frozen to the alarm bell on its post, about to pull so hard that it rings.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "loosens his tongue with a little warm water",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "holds a bowl of hot soup under his tongue until it comes loose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Lane of stone blocks",
+    "Ice slide"
+   ],
+   "after": "He sits beside the silent bell with his tongue out and a grateful smile."
+  },
+  {
+   "name": "Angry musk ox",
+   "concept": "A huge shaggy musk ox in the harness of a stone sledge, stamping and lowering its horns.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "talks to it softly and takes the heavy harness off",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "cuts through the straps that rub its shoulders sore",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ice slide",
+    "Snowy stepped pit"
+   ],
+   "after": "It stands there calmly and chews, with the harness on the ground."
+  },
+  {
+   "name": "Fallen crane",
+   "concept": "A wooden crane that has fallen across the way, a high tangle of beams, hooks and ropes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes the beams in the middle",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "takes the middle apart beam by beam",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Crane row",
+    "Lane of stone blocks",
+    "Frozen pit lake"
+   ],
+   "after": "The crane lies there in two halves, with a wide gap between them."
+  }
+ ]
+}

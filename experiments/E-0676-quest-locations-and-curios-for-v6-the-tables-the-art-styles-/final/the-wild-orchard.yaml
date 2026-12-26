@@ -1,0 +1,186 @@
+location: The wild orchard
+enemy: Plants
+land: Settlement
+rooms:
+- name: Apple tree gate
+  concept: Two old apple trees grown together into a gate over the village road, heavy with red apples.
+  ground: A packed dirt road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of burst houses
+  concept: A village street of small white houses, with fruit trees growing out of their roofs, doors and windows.
+  ground: Cobbles and fallen leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lane of rotting fruit
+  concept: A narrow lane between garden walls, with brown plums and pears heaped up as high as the walls.
+  ground: Dark sticky dirt
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fruit market square
+  concept: A village square with a giant pair of fruit scales and empty stalls under yellow awnings.
+  ground: Swept paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jam kitchen
+  concept: A big kitchen with copper jam pots, shelves of jars up to the ceiling, and plum branches growing in through the window.
+  ground: Red clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Fruit loft
+  concept: A long attic with apples on wooden racks and nets of dried pears hanging from its beams.
+  ground: Smooth floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Tavern with a tree
+  concept: A village taproom split by a huge plum tree, with chairs and mugs caught up in its branches.
+  ground: Cracked floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Beehive meadow
+  concept: A sunny meadow with rows of beehives painted in bright colours, like a tiny town.
+  ground: Mown meadow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Runaway orchard
+  concept: An orchard of old pear trees, some of which have walked out of their rows and over the broken fence.
+  ground: Short orchard grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: orchard
+- name: Vineyard hill
+  concept: A steep hill of grape vines that have torn down their poles and swallowed a small stone watch hut.
+  ground: Dry chalky earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Apple tree church
+  concept: A village church with apple trees standing in rows instead of benches, and a mountain of apples at the altar.
+  ground: Cracked church tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Oldest apple tree
+  concept: An apple tree as big as a castle, with whole village houses lifted up in its branches.
+  ground: Bare trodden earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Unwatched fruit stall
+  concept: A small fruit stall with nobody at it, and a big glass jar of gold coins held shut by a padlock.
+  kind: thing
+  skills:
+  - [Roguery, picks the little padlock, Work]
+  - [Smithing, snips through the little padlock, Work]
+  holds: [gold]
+  rooms: [Fruit market square, Apple tree gate]
+  after: The fruit still lies on the stall, but the jar stands open and empty.
+- name: Giant apple
+  concept: A red apple as high as a person, with a small locked box showing deep inside a worm hole.
+  kind: thing
+  skills:
+  - [Melee, chops a big piece out of it with an axe, Attack]
+  - [Mining, digs the box out with a pickaxe, Work]
+  holds: [loot box]
+  rooms: [Runaway orchard, Fruit loft]
+  after: A big piece has been hacked out of the apple, and the box is gone.
+- name: Stung beekeeper
+  concept: A wolfkin man in a beekeeper's hat, sitting on an upturned crate and holding his fat, swollen nose.
+  kind: person
+  skills:
+  - [Doctor, pulls the stings out and cools his nose, Work]
+  - [Negotiation, offers him good pay and work without bees, Talk]
+  holds: [recruit]
+  rooms: [Beehive meadow, Lane of rotting fruit]
+  after: He sits there laughing, his beekeeper's hat pushed back and both thumbs up.
+- name: Pear thief
+  concept: An elf man in a patched coat, sitting on top of a stepladder and eating a pear, a basket of stolen fruit beside him.
+  kind: person
+  skills:
+  - [Intimidation, roars at him until he climbs down with his hands up, Angry]
+  - [Ranged, "shoots the pear out of his hand, and he gives up", Attack]
+  holds: [captive]
+  rooms: [Runaway orchard, Vineyard hill]
+  after: He stands tied to the stepladder with his hands bound, the empty basket pushed down over his ears.
+- name: Rainbow fruit tree
+  concept: A small tree with glowing magic fruits, each one shining in another colour.
+  kind: thing
+  skills:
+  - [Alchemy, picks them and seals their juice in jars, Work]
+  - [Lore, "knows from an old song which one to pick first, so that none goes out", Work]
+  holds: [material]
+  rooms: [Street of burst houses, Vineyard hill]
+  after: The little tree has only green leaves left, and its glow is gone.
+  classic: magic fruit tree
+- name: Fruit crates
+  concept: A high stack of wooden crates full of apples, pears and plums, brown juice dripping from the lowest one.
+  kind: thing
+  skills:
+  - [Athletics, lifts the good crates off and carries them away, Work]
+  - [Cooking, sorts the good fruit from the rotten and packs it up, Work]
+  holds: [goods]
+  rooms: [Fruit loft, Jam kitchen, Fruit market square]
+  after: Only the lowest crate is left, full of brown fruit.
+  classic: fruit crates
+- name: Proud prize pear
+  concept: A pear as tall as a person with a proud face and a winner's ribbon, hugging a silver cup.
+  kind: person
+  skills:
+  - [Tailoring, "sews it a splendid sash, and it trades the cup for it", Work]
+  - [Negotiation, swaps the cup for a splendid sash, Talk]
+  holds: [valuable item]
+  rooms: [Fruit market square, Tavern with a tree]
+  after: It stands there prouder than ever in a wide golden sash, and the cup is gone.
+- name: Kettle of plum jam
+  concept: A copper kettle of warm plum jam on a small stove, with a fresh loaf of bread and a knife beside it.
+  kind: thing
+  skills:
+  - [Cooking, spreads thick slices of bread and jam for everyone, "Work, then all Rest"]
+  - [Nature, stirs in healing herbs and spreads a slice for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Jam kitchen, Tavern with a tree]
+  after: The kettle is scraped clean, and only a crust of the bread is left.
+- name: Orchard sprayer
+  concept: A barrel on two wheels with a pump and a long hose, made to spray fruit trees against vermin.
+  kind: thing
+  skills:
+  - [Alchemy, fills it with salt and vinegar and sprays the plants ahead, Work]
+  - [Crafting, mends the pump and sprays the plants ahead with weed poison, Work]
+  holds: [next fight easier]
+  rooms: [Vineyard hill, Runaway orchard]
+  after: The lid of the barrel is open, the barrel is empty, and one last drop hangs from the hose.
+- name: Swollen cider barrel
+  concept: A fat cider barrel swollen up like a balloon, hissing, with foam squirting out between its boards.
+  kind: thing
+  skills:
+  - [Smithing, hammers the stuck tap open and lets the pressure out, Work]
+  - [Athletics, turns the stuck tap open with both hands, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Tavern with a tree, Lane of rotting fruit]
+  after: The barrel is slim and quiet, with a little cider running out of its open tap.
+- name: Shouting apple tree
+  concept: An apple tree with a face in its trunk, its mouth wide open, shouting for the other trees.
+  kind: person
+  skills:
+  - [Leadership, "orders it to be quiet like a captain, and it obeys", Talk]
+  - [Intimidation, shouts back even louder than the tree, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Apple tree gate, Beehive meadow]
+  after: It presses its lips together and looks at the ground, ashamed.
+- name: Drunk boar
+  concept: A wild boar that has eaten too many rotten plums, swaying on its legs, with red eyes and lowered tusks.
+  kind: animal
+  skills:
+  - [Animal Handling, leads it around in circles until it falls over, Work]
+  - [Artistry, sings it a lullaby until it falls over, Work]
+  holds: ["danger: one injury"]
+  rooms: [Lane of rotting fruit, Beehive meadow]
+  after: It lies on its back and snores, with all four legs in the air.
+- name: Giant pumpkin
+  concept: An orange pumpkin twice as high as a person, grown so tightly between two gateposts that nobody can pass.
+  kind: thing
+  skills:
+  - [Crafting, saws a doorway through it, Work]
+  - [Magic, burns a doorway through it with a jet of fire, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Apple tree gate, Street of burst houses, Lane of rotting fruit]
+  after: A neat doorway leads straight through the pumpkin and out at the other side.
+  classic: pumpkins

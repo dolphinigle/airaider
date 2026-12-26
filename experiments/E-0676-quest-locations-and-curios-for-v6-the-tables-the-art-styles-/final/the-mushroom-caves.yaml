@@ -1,0 +1,186 @@
+location: The mushroom caves
+enemy: Plants
+land: Caves
+rooms:
+- name: Brown cave mouth
+  concept: A low cave mouth with brown mushrooms growing above it like roof tiles, and warm mist rolling out.
+  ground: Wet leaves and earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Shelf mushroom cave
+  concept: A wide cave whose walls are covered from the floor to the roof with fat brown mushrooms like shelves.
+  ground: Damp brown earth
+  cover: indoors
+  holds: [fight, curio]
+  classic: mushroom cave
+- name: Spore mist tunnel
+  concept: A narrow tunnel full of golden floating spores, with round white puffballs crowded along its walls.
+  ground: Rock under yellow dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Old mushroom farm
+  concept: A long cave with rows of wooden beds full of small white mushrooms, and old shovels and baskets left between them.
+  ground: Raked black earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Rotten root cave
+  concept: A cave under a forest, with huge rotten roots coming down through its roof, all overgrown with orange mushrooms.
+  ground: Crumbly leaf mould
+  cover: indoors
+  holds: [fight, curio]
+- name: Umbrella mushroom stream
+  concept: An underground stream with flat mushrooms standing in it like open umbrellas.
+  ground: A smooth clay bank
+  cover: indoors
+  holds: [fight, curio]
+- name: Druids' moss beds
+  concept: A low warm cave with round sleeping hollows full of moss in its walls, and a small lamp in each.
+  ground: Thick dry moss
+  cover: indoors
+  holds: [fight, curio]
+- name: Mushroom drying cave
+  concept: A high cave hung with hundreds of long strings of drying mushrooms above pans of glowing coals.
+  ground: Swept dry clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave of glowing rings
+  concept: A black cave with tiny glowing green mushrooms growing in hundreds of rings all over its walls.
+  ground: Flat black rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Mouldy wine cellar
+  concept: An old brick wine cellar that has broken through into the caves, its barrels and shelves covered with white fluff.
+  ground: Cracked old bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Mushroom pillar hall
+  concept: A huge cave with mushroom stalks like church pillars, their caps grown together into one brown roof.
+  ground: Pale trodden earth
+  cover: indoors
+  holds: [fight, boss]
+- name: Mother mushroom
+  concept: A round cave filled by one mushroom as big as a castle, with hundreds of small ones growing on its cap.
+  ground: Bare damp earth
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Mouldy barrel of gold
+  concept: An open barrel of gold coins, with thick blue poisonous mould growing over them like fur.
+  kind: thing
+  skills:
+  - [Doctor, ties a cloth over nose and mouth and shovels the coins out, Work]
+  - [Alchemy, dissolves the mould with vinegar and takes the coins, Work]
+  holds: [gold]
+  rooms: [Mouldy wine cellar, Rotten root cave]
+  after: The barrel is empty, with only a ring of blue fluff left around its edge.
+- name: Mushroom with a door
+  concept: A fat mushroom as high as a person, with a tiny locked door and a small box showing through its round window.
+  kind: thing
+  skills:
+  - [Roguery, picks the tiny lock, Work]
+  - [Crafting, unscrews the tiny lock, Work]
+  holds: [loot box]
+  rooms: ["Druids' moss beds", Shelf mushroom cave]
+  after: The tiny door stands open, and the box is gone from behind the window.
+- name: Lost cook
+  concept: A catfolk woman in a white cook's hat, sitting on a full mushroom basket and staring at a burnt-down candle.
+  kind: person
+  skills:
+  - [Cooking, "fries her mushrooms with her, and she wants to cook for the company", Work]
+  - [Negotiation, offers her good pay and a kitchen of her own, Talk]
+  holds: [recruit]
+  rooms: [Spore mist tunnel, Umbrella mushroom stream]
+  after: She sits on her basket beaming, her cook's hat straight and a big ladle held high.
+- name: Drunk druid
+  concept: A drunk druid with a mushroom cap for a hat, hugging the stalk of a big mushroom and telling it his troubles.
+  kind: person
+  skills:
+  - [Intimidation, roars at him to keep his arms right where they are, Angry]
+  - [Artistry, sings a sad song with him and ties his hands meanwhile, Work]
+  holds: [captive]
+  rooms: [Old mushroom farm, Mouldy wine cellar]
+  after: He still hugs the mushroom, sober and sour now, his hands roped together around its stalk.
+  classic: drunk druid; roped hands
+- name: Glowing mushroom
+  concept: A blue mushroom as tall as a person, with drops of blue light running down from its cap.
+  kind: thing
+  skills:
+  - [Alchemy, catches the glowing drops in jars until it is dry, Work]
+  - [Spirit, calls the light out of it into a crystal, Attack]
+  holds: [material]
+  rooms: [Cave of glowing rings, Umbrella mushroom stream]
+  after: The mushroom is grey and dark, and its cap hangs down.
+  classic: glowing mushroom
+- name: Truffle pig
+  concept: A fat pink pig sitting beside a basket full of black truffles, guarding everything it has dug up.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its belly until it rolls over with joy, Work]
+  - [Survival, rubs it with cool mud until it sighs and lies down, Work]
+  holds: [goods]
+  rooms: [Rotten root cave, Old mushroom farm]
+  after: It lies on its side, fast asleep and smiling, beside the empty basket.
+- name: Golden sickle
+  concept: A druid's golden sickle stuck up to its handle in a big mushroom that is as hard as wood.
+  kind: thing
+  skills:
+  - [Athletics, braces one foot against it and pulls the sickle out, Work]
+  - [Mining, loosens the sickle with light taps of a pickaxe, Work]
+  holds: [valuable item]
+  rooms: [Shelf mushroom cave, "Druids' moss beds"]
+  after: The sickle is gone, and only a deep cut is left in the mushroom.
+- name: Mushroom armchairs
+  concept: Three fat soft mushrooms shaped like armchairs, with a folded blanket on one of them.
+  kind: thing
+  skills:
+  - [Tailoring, "sews the blanket into warm covers, and everyone takes a nap", "Work, then all Rest"]
+  - [Lore, "knows from old books that they draw out pain, and everyone sits down", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Druids' moss beds", Mushroom drying cave]
+  after: The three mushrooms are pressed flat in the middle, and the blanket lies crumpled over them.
+- name: Torn bellows
+  concept: A miner's bellows as big as a cart on a wooden stand, its leather torn open.
+  kind: thing
+  skills:
+  - [Tailoring, "sews a patch on, to blow the spores back at the enemy", Work]
+  - [Smithing, "rivets a patch on, to blow the spores back at the enemy", Work]
+  holds: [next fight easier]
+  rooms: [Mushroom drying cave, Spore mist tunnel]
+  after: The bellows stand there full of air, with a thick patch over the tear.
+- name: Smoking poison mushrooms
+  concept: A rotten log covered with red mushrooms, thick green smoke puffing out from under their caps.
+  kind: thing
+  skills:
+  - [Nature, throws salt over them until they shrivel up, Work]
+  - [Magic, makes them wither with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Brown cave mouth, Rotten root cave]
+  after: The mushrooms hang shrivelled and brown on the log, and the smoke is gone.
+  classic: poison mushrooms
+- name: Miner with a mushroom
+  concept: A miner with empty eyes and a big pale mushroom growing on his head, banging a spoon on a pan.
+  kind: person
+  skills:
+  - [Doctor, cuts the mushroom off with a small knife, Work]
+  - [Spirit, drives the strange will out of him with holy light, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Mushroom drying cave, Cave of glowing rings]
+  after: He scratches his bald head and looks puzzled, the mushroom, the spoon and the pan lying at his feet.
+- name: Needle mushroom
+  concept: A round mushroom as high as a person's chest, covered with long trembling needles that are about to fly off.
+  kind: thing
+  skills:
+  - [Smithing, snips off every needle with iron cutters, Work]
+  - [Ranged, "hits it with a stone from far away, and all the needles fly off", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Cave of glowing rings, Brown cave mouth]
+  after: The mushroom stands there round and bald, without a single needle.
+- name: Stuck giant puffball
+  concept: A giant white puffball, as round and soft as a cloud, squeezed so tightly between two rocks that nobody can pass.
+  kind: thing
+  skills:
+  - [Melee, cuts it to pieces with a big blade, Attack]
+  - [Cooking, "cuts it into thick slices, as for frying", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Spore mist tunnel, Umbrella mushroom stream, Brown cave mouth]
+  after: The two rocks stand alone, with a few white scraps between them.

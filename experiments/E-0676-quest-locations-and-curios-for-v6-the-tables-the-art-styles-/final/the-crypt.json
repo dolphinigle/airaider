@@ -1,0 +1,461 @@
+{
+ "location": "The crypt",
+ "enemy": "Skeletons",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Chapel on the rock",
+   "concept": "A tall, narrow black chapel standing on a rock, with worn steps and a high pointed door.",
+   "ground": "Flat bare rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tall dark chapel",
+   "concept": "A very high, narrow chapel with black pillars, and one thin blue window far up in the dark.",
+   "ground": "Cold black slate",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stair under the altar",
+   "concept": "A stone altar pushed aside from a wide stairway into the dark, with tall candles burning on both sides.",
+   "ground": "Smooth chapel stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sleeping stone knights",
+   "concept": "A long vault with a row of high tombs, on each of them a stone knight lying with folded hands.",
+   "ground": "Long grey flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Passage of old banners",
+   "concept": "A high passage with the faded, torn banners of dead knights hanging in a long row.",
+   "ground": "A threadbare red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coffin chamber",
+   "concept": "A low, round-arched chamber with old oak coffins stacked on stone shelves up to the roof.",
+   "ground": "Dry sandy bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "burial chamber with coffins"
+  },
+  {
+   "name": "Shroud room",
+   "concept": "A white room where long burial sheets hang in rows from the ceiling like washing on a line.",
+   "ground": "Scrubbed white stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dome of hanging swords",
+   "concept": "A small round room under a dome from which a hundred swords hang down on chains.",
+   "ground": "A round mosaic floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Root vault",
+   "concept": "The oldest vault of all, with rough, squat pillars and thick tree roots that have broken in through the roof.",
+   "ground": "Bare dark earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Saints' treasure room",
+   "concept": "A small room full of silver busts, golden candlesticks and glass cases, shining behind a golden grille.",
+   "ground": "Black and gold tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant stone knight",
+   "concept": "A deep hall with a stone knight as long as a ship, lying on his tomb between four huge pillars.",
+   "ground": "Dark polished granite",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Altar of open coffins",
+   "concept": "A black altar under a red lamp, with a half circle of tall coffins standing open around it.",
+   "ground": "Worn black marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Skeleton with collection bag",
+   "concept": "A skeleton in a priest's robe, holding out a red velvet bag full of gold coins on a long pole.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "explains that the squad are the poor for whom it collects",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "drops in a button and takes out everything else",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Tall dark chapel",
+    "Saints' treasure room"
+   ],
+   "after": "It stands there with its velvet bag hanging down flat and empty."
+  },
+  {
+   "name": "Knight on a box pillow",
+   "concept": "A stone knight lying on his low tomb, his stone head resting on a small iron box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a cushion of just the same height and swaps the two",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the stone head and pushes a cushion under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Sleeping stone knights",
+    "Root vault"
+   ],
+   "after": "The stone knight's head rests on a soft red cushion, and the box is gone."
+  },
+  {
+   "name": "Priest with hiccups",
+   "concept": "A strong dragonkin man in a white robe with a holy book, who gets the hiccups in the middle of every prayer.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "cures the hiccups with one sudden, terrible roar",
+     "Angry"
+    ],
+    [
+     "Cooking",
+     "gives him a spoonful of sugar with vinegar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Stair under the altar",
+    "Shroud room"
+   ],
+   "after": "He stands tall with his holy book raised, one hand on his heart and a relieved smile."
+  },
+  {
+   "name": "Necromancer in a coffin",
+   "concept": "An elf man in a black robe and a nightcap, taking his midday nap in an open coffin with a pillow and a blanket.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and buckles three straps around him and his coffin",
+     "Walk"
+    ],
+    [
+     "Alchemy",
+     "lets him sniff sleeping drops and straps him into his coffin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Coffin chamber",
+    "Shroud room"
+   ],
+   "after": "He is wide awake and very cross, strapped into the coffin over his blanket, with his wrists tied together."
+  },
+  {
+   "name": "Silver cobwebs",
+   "concept": "A tall candle stand wrapped in old cobwebs of pure silver thread that shine like moonlight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the silver thread onto a spool",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "lifts the webs off with two thin sticks, one after the other",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Stair under the altar",
+    "Dome of hanging swords"
+   ],
+   "after": "The candle stand stands there bare, without a single thread."
+  },
+  {
+   "name": "Cupboard of secret hams",
+   "concept": "A carved church cupboard standing open, with the priest's hams, sausages and cheeses inside instead of holy books.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the best ones by their smell",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps everything in salted cloth so that it keeps",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Coffin chamber",
+    "Saints' treasure room"
+   ],
+   "after": "The cupboard stands open and empty except for a few hooks."
+  },
+  {
+   "name": "Enchanted armour",
+   "concept": "A suit of silver armour on a wooden stand, blue runes glowing all over it, its gloves closed into fists.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts the runes out one after the other",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "opens its hidden clasps in the right order",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sleeping stone knights",
+    "Dome of hanging swords"
+   ],
+   "after": "The wooden stand is bare, and the blue glow is gone.",
+   "classic": "enchanted armour on a stand"
+  },
+  {
+   "name": "Saint's glowing bones",
+   "concept": "A glass shrine on four golden feet with a saint's white bones in it, glowing like warm sunlight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "prays to the saint, and the warm light heals everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "sings the saint's old hymn, and the warm light heals everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Stair under the altar",
+    "Saints' treasure room"
+   ],
+   "after": "The bones lie white and still in the glass shrine, and the glow is gone.",
+   "classic": "saint's bones"
+  },
+  {
+   "name": "Rack of holy maces",
+   "concept": "A wooden rack of heavy iron maces, their heads shaped like little churches.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "gives everyone a mace and shows how to break bones with it",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "blesses the maces and gives one to everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Passage of old banners",
+    "Dome of hanging swords"
+   ],
+   "after": "The wooden rack is empty."
+  },
+  {
+   "name": "Black funeral lilies",
+   "concept": "A stone vase of giant black lilies, puffing clouds of yellow poison dust out of their open blossoms.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "strokes the stems upwards, and the blossoms fold shut",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "sprinkles them with bitter drops, and the blossoms fold shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Chapel on the rock",
+    "Tall dark chapel",
+    "Shroud room"
+   ],
+   "after": "All the black lilies are tightly shut, and the air around them is clear."
+  },
+  {
+   "name": "Opening stone coffin",
+   "concept": "A heavy stone coffin with a king carved on its lid, which bony fingers are pushing open from inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps onto the lid and sits there until it shuts",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the lid back with a pickaxe until it falls shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Coffin chamber",
+    "Root vault"
+   ],
+   "after": "The stone lid is shut tight, with no fingers in sight.",
+   "classic": "sarcophagus"
+  },
+  {
+   "name": "Angry tomb lion",
+   "concept": "A living stone lion from the foot of a tomb, crouching with bared teeth and one heavy paw lifted.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its stone mane until it purrs like a millstone",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the sharp splinter out of its paw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Chapel on the rock",
+    "Sleeping stone knights",
+    "Passage of old banners"
+   ],
+   "after": "It lies there with its head on its paws and its eyes shut."
+  },
+  {
+   "name": "Gate with seven candles",
+   "concept": "A black iron gate between two posts, with no keyhole at all and seven unlit candles along its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "lights all seven candles with a torch",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "lights the candles with fire arrows, one after the other",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tall dark chapel",
+    "Passage of old banners",
+    "Root vault"
+   ],
+   "after": "All seven candles are burning, and the gate stands wide open."
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "location": "The shipwreck beach",
+ "enemy": "Skeletons",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Dunes with masts",
+   "concept": "High pale dunes with long grass on them, and the tips of three broken masts showing behind.",
+   "ground": "Firm pale sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grey beach",
+   "concept": "A long grey beach with slow dark waves, and ribs and skulls half buried in the sand along the water.",
+   "ground": "Wet grey sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "beach"
+  },
+  {
+   "name": "Row of broken ships",
+   "concept": "Three great sailing ships lying broken on the sand side by side, their bare ribs open like cages.",
+   "ground": "Hard rippled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "shipwreck"
+  },
+  {
+   "name": "Line of figureheads",
+   "concept": "A long row of wooden ladies, lions and sea gods from the bows of lost ships, standing upright in the sand.",
+   "ground": "Smooth yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Washed-up cargo",
+   "concept": "A small round bay piled high with the barrels, crates, bales and sea chests of many lost ships.",
+   "ground": "Small round pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of anchors",
+   "concept": "A flat, wet shore where dozens of giant rusty anchors stand crooked in the sand, hung with seaweed.",
+   "ground": "Shining wet sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ship in the cliff",
+   "concept": "A dark gap between two cliffs, with a whole ship stuck fast high up between them.",
+   "ground": "Flat black rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a broken ship",
+   "concept": "The belly of a wrecked ship, its curved ribs like a long hall, with daylight falling through the holes in its planks.",
+   "ground": "Sandy old planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forest of masts",
+   "concept": "Dozens of masts standing close together in the sand like a bare forest, with ropes and torn sails between them.",
+   "ground": "Dry white sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Captain's house",
+   "concept": "The high carved stern of a great ship, standing alone on the beach like a house with rows of windows.",
+   "ground": "Boards laid on sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stranded flagship",
+   "concept": "The broad deck of the biggest wreck of all, with three broken masts and a skull carved over its cabin door.",
+   "ground": "Wide grey deck planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sea serpent's bones",
+   "concept": "The giant skeleton of a sea serpent stretched along the whole beach, with three crushed ships in its coils.",
+   "ground": "Firm black sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Cracked wooden mermaid",
+   "concept": "A painted wooden mermaid from the bow of a ship, standing upright in the sand, gold coins shining through a crack in her belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pries the crack open board by board",
+     "Work"
+    ],
+    [
+     "Melee",
+     "splits her belly open with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Row of broken ships",
+    "Line of figureheads"
+   ],
+   "after": "There is a big hole in her belly, and the coins are gone."
+  },
+  {
+   "name": "Rowing skeleton",
+   "concept": "A skeleton in a rowing boat on dry sand, rowing as hard as it can, with a small locked box behind it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "calls out that the boat has arrived, and helps with the luggage",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "sneaks up and lifts the box out behind its back",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Grey beach",
+    "Field of anchors"
+   ],
+   "after": "It sits in the boat with resting oars and scratches its skull, and the box is gone."
+  },
+  {
+   "name": "Stranded pirate",
+   "concept": "A dragonkin woman in a pirate's hat and striped shirt, sitting on a keg and looking sadly at her broken wooden leg.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "carves her a new wooden leg out of driftwood",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "mends the leg with two iron bands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Washed-up cargo",
+    "Forest of masts"
+   ],
+   "after": "She sits on the keg with a sound wooden leg stretched out, a wide grin and her hat in the air.",
+   "classic": "pirate"
+  },
+  {
+   "name": "Wreck looter",
+   "concept": "An elf woman with a drowned man's gold watches on her arms, kneeling beside an upright iron anchor and counting stolen rings.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "bets that she cannot lift the anchor, and chains her to it while she tries",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to drop the rings and put her arms around the anchor",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Field of anchors",
+    "Ship in the cliff"
+   ],
+   "after": "She kneels there hugging the anchor, her wrists chained together around it, and pouts.",
+   "classic": "chained to an anchor"
+  },
+  {
+   "name": "Purple sea snails",
+   "concept": "A waist-high rock covered with fat sea snails, with shining purple dye running down its sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "soaks up the dye with wool, for kings' robes are coloured with it",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "fills the dye into bottles drop by drop",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Grey beach",
+    "Ship in the cliff"
+   ],
+   "after": "The snails sit on a clean grey rock, and the purple dye is gone."
+  },
+  {
+   "name": "Mast full of mussels",
+   "concept": "The stump of a mast standing in the sand, covered from top to bottom with fat blue mussels.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks the ones that are tightly shut, for only those are good",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "climbs up and scrapes them all into a sack",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Grey beach",
+    "Forest of masts"
+   ],
+   "after": "The mast stands there bare, with a few broken shells at its foot."
+  },
+  {
+   "name": "Skeleton parrot",
+   "concept": "The skeleton of a parrot sitting on an upright oar, with three red feathers left and a big diamond in its beak.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a biscuit, and it opens its beak",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "whistles a sailors' song until it squawks along",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Row of broken ships",
+    "Captain's house"
+   ],
+   "after": "It sits on the oar with its beak wide open, and the diamond is gone."
+  },
+  {
+   "name": "Captain's washed-up bed",
+   "concept": "A ship captain's carved bed with red curtains, washed ashore in one piece, with thick soft pillows.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the torn blankets and tucks everyone in for an hour",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "dries the blankets at a small fire and lets everyone sleep",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Washed-up cargo",
+    "Captain's house"
+   ],
+   "after": "The pillows are flat, and the blankets lie in one untidy heap."
+  },
+  {
+   "name": "Message in a bottle",
+   "concept": "A green glass bottle as high as a knee, standing in a heap of seaweed, with a rolled-up letter inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the old letter, which tells where the skeletons lie buried",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the faded ink glow, and the letter tells where the skeletons lie buried",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Dunes with masts",
+    "Washed-up cargo"
+   ],
+   "after": "The bottle is empty, and its cork lies in the seaweed.",
+   "classic": "message in a bottle"
+  },
+  {
+   "name": "Barrel of snapping fish bones",
+   "concept": "An open barrel full of fish skeletons that jump up and snap at everyone with sharp little teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "pours boiling water over them, and they go limp",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sends the little souls of the fish back to the sea",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Washed-up cargo",
+    "Inside a broken ship"
+   ],
+   "after": "The fish bones lie still in the barrel with closed mouths."
+  },
+  {
+   "name": "Skeleton digging up friends",
+   "concept": "A skeleton sailor with a shovel, digging his crew out of a heap of sand, two bony arms already waving beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings the old song about going home until he puts the shovel down",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "says the sailors' prayer, and the whole crew may rest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dunes with masts",
+    "Row of broken ships"
+   ],
+   "after": "He sits on the smooth heap of sand with the shovel across his knees, and no arms wave any more."
+  },
+  {
+   "name": "Crab in a giant skull",
+   "concept": "A huge red crab that lives in a giant's skull, its claws snapping out through both eyes.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "feeds it fish on a long stick until it is full",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots at the claws until it pulls them in",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ship in the cliff",
+    "Inside a broken ship"
+   ],
+   "after": "Its claws are pulled in, and the skull looks out of two dark, empty eyes."
+  },
+  {
+   "name": "Wall of driftwood",
+   "concept": "A wall of beams, broken planks and tangled ropes, twice as high as a person, piled up across the way by the storms.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls one great wave that washes a gap into it",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "drags the biggest beams aside",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Line of figureheads",
+    "Field of anchors",
+    "Forest of masts"
+   ],
+   "after": "There is a wide gap in the middle of the wall, big enough to walk through."
+  }
+ ]
+}

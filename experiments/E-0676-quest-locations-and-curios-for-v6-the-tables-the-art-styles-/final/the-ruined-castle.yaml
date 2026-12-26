@@ -1,0 +1,187 @@
+location: The ruined castle
+enemy: Skeletons
+land: Stronghold
+rooms:
+- name: Castle hill
+  concept: A grassy hill with a winding cart track, and the jagged towers of a ruined castle on its top.
+  ground: A dry cart track
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken gatehouse
+  concept: A castle gate between two towers, one of them still standing, the other lying in pieces in the dry moat.
+  ground: Mossy cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ivy courtyard
+  concept: A wide castle courtyard with ivy up to its battlements, crooked stairs and one old chestnut tree.
+  ground: Overgrown paving stones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: courtyard
+- name: Split tower
+  concept: A round tower split open from top to bottom, its winding stairs and fireplaces hanging in the open air.
+  ground: Dusty stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ruined castle kitchen
+  concept: A high kitchen with three fireplaces as big as gates, daylight falling down through the broken chimneys.
+  ground: Sooty flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Old training ground
+  concept: A walled yard with rotten straw dummies, broken lances and a small wooden stand with torn flags.
+  ground: Trodden sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Castle orchard
+  concept: A walled garden of wild old apple trees, with a broken tower looking over the wall.
+  ground: Short orchard grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Knights' bedroom
+  concept: A long room with a row of broken beds, and a faded shield on the wall above each one.
+  ground: Worn oak boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Ivy chapel
+  concept: A small chapel with tall empty windows full of ivy, the daylight shining green through the leaves.
+  ground: Mossy floor tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Tower top
+  concept: The flat top of a high round tower with broken battlements, far above the hills and woods.
+  ground: Weathered round paving
+  cover: outdoors
+  holds: [fight, curio]
+  classic: tower top
+- name: Roofless great hall
+  concept: A huge hall without a roof, with two rows of pointed arches and a long stone table on a platform.
+  ground: Cracked black flagstones
+  cover: outdoors
+  holds: [fight, boss]
+- name: Throne in the oak
+  concept: A throne room without a back wall, where a mighty oak has grown up under the throne and lifted it high.
+  ground: Wide marble floor
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Coin soup
+  concept: A black kettle bubbling over a fire, full of broth and gold coins, cooked by skeletons who have forgotten what soup is.
+  kind: thing
+  skills:
+  - [Cooking, "fishes the coins out with a skimmer, like dumplings", Work]
+  - [Smithing, lifts the hot coins out with tongs, Work]
+  holds: [gold]
+  rooms: [Ivy courtyard, Ruined castle kitchen]
+  after: Only thin brown broth is left in the kettle, without a single coin.
+- name: Turning dummy with a box
+  concept: A wooden practice dummy that turns on a post, a shield on one arm and a small iron box hanging from the other.
+  kind: thing
+  skills:
+  - [Melee, strikes the shield so hard that the dummy spins and the box flies off, Attack]
+  - [Athletics, ducks under the swinging arm and pulls the box off, Work]
+  holds: [loot box]
+  rooms: [Broken gatehouse, Old training ground]
+  after: The dummy holds up its shield, and nothing hangs from its other arm.
+- name: Wounded knight
+  concept: A red-haired knight woman sitting against a broken column in badly dented armour, too weak to stand up.
+  kind: person
+  skills:
+  - [Doctor, cleans her wounds and gives her something for the pain, Work]
+  - [Smithing, "hammers her armour straight, so that she can breathe and move again", Work]
+  holds: [recruit]
+  rooms: [Broken gatehouse, Split tower]
+  after: She kneels on one knee before the column with her sword held upright, smiling and ready.
+  classic: wounded knight
+- name: False king
+  concept: A smug man in a curtain for a cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes.
+  kind: person
+  skills:
+  - [Leadership, arrests him in the name of the real king, Talk]
+  - [Intimidation, roars at him to put his own hands and feet into the stocks, Angry]
+  holds: [captive]
+  rooms: [Castle hill, Ivy courtyard]
+  after: He sits on the bench, wrists and ankles locked in the stocks, the paper crown down over one eye.
+  classic: stocks
+- name: Dragon claw in a wall
+  concept: A block of castle wall as high as a person, with a dragon's huge black claw broken off deep inside it.
+  kind: thing
+  skills:
+  - [Mining, breaks the stone away around the claw, Work]
+  - [Alchemy, softens the mortar with acid and pulls the claw out, Work]
+  holds: [material]
+  rooms: [Split tower, Tower top]
+  after: The block of wall has a deep, dark hole in it, and the claw is gone.
+- name: Apple tree in a wagon
+  concept: An apple tree that has grown right through an old wagon, full of ripe red apples.
+  kind: thing
+  skills:
+  - [Nature, picks the ripe ones and packs them in straw, Work]
+  - [Ranged, "brings the highest apples down, one shot after the other", Attack]
+  holds: [goods]
+  rooms: [Ivy courtyard, Castle orchard]
+  after: The tree still grows out of the wagon, without a single apple.
+- name: Ghost of a hero
+  concept: The pale blue ghost of a knight, kneeling and holding out a shining sword to somebody who is worthy of it.
+  kind: person
+  skills:
+  - [Spirit, swears by the light to use the sword only for good, Talk]
+  - [Lore, "tells him his own great deeds, which nobody has told for centuries", Talk]
+  holds: [valuable item]
+  rooms: ["Knights' bedroom", Ivy chapel, Tower top]
+  after: He kneels there with empty hands and a happy smile.
+  classic: ghost of a hero
+- name: Old castle well
+  concept: An old round well with a little roof, with a bucket of sparkling clear water standing on its edge.
+  kind: thing
+  skills:
+  - [Doctor, "washes everyone's wounds with the clean water", "Work, then all Rest"]
+  - [Survival, draws bucket after bucket until everyone has drunk and washed, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Ruined castle kitchen, Castle orchard]
+  after: The bucket lies empty on its side on the edge of the well.
+- name: Guard duty board
+  concept: A tall board with a painted castle on it, and little wooden skeletons on pegs that show who stands guard where.
+  kind: thing
+  skills:
+  - [Roguery, "secretly hangs them all in the furthest tower, and the guards obey", Work]
+  - [Lore, "knows the old rules, and orders all the guards to the furthest tower", Work]
+  holds: [next fight easier]
+  rooms: [Broken gatehouse, "Knights' bedroom"]
+  after: All the little wooden skeletons hang close together in one tower.
+- name: Old siege bomb
+  concept: An iron ball as high as a waist, left over from the last siege, with a red glow and smoke in its cracks.
+  kind: thing
+  skills:
+  - [Alchemy, pours in a powder that kills the fire, Work]
+  - [Magic, freezes it with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Castle hill, Old training ground]
+  after: The iron ball is grey and cold, without any glow or smoke.
+- name: Skeleton asking for a password
+  concept: A skeleton guard in rusty chain mail, holding up a lantern and an alarm rattle, and waiting for the password.
+  kind: person
+  skills:
+  - [Leadership, relieves him of his watch after three hundred years, Talk]
+  - [Negotiation, chats with him until he says the password himself, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: ["Knights' bedroom", Tower top]
+  after: He stands aside and salutes, with the lantern and the rattle at his feet.
+- name: Grabbing ivy
+  concept: A broken column wrapped in dark ivy, whose long shoots reach out like fingers and swing a rusty dagger.
+  kind: thing
+  skills:
+  - [Nature, "winds the shoots back around the column, as a gardener would", Work]
+  - [Tailoring, plaits the shoots tightly together around the column, Work]
+  holds: ["danger: one injury"]
+  rooms: [Ivy courtyard, Ivy chapel]
+  after: The ivy lies tightly around its column, and the dagger lies on the ground.
+- name: Fallen turret
+  concept: The round top of a castle turret, fallen down in one piece and lying across the way.
+  kind: thing
+  skills:
+  - [Mining, knocks a doorway through both its walls, Work]
+  - [Crafting, takes the stones out around a window until it is as big as a door, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Castle hill, Split tower, Ivy chapel]
+  after: An opening as big as a door leads right through the turret.

@@ -1,0 +1,462 @@
+{
+ "location": "The strangling jungle",
+ "enemy": "Plants",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Jungle edge",
+   "concept": "A wall of giant trees with one dark opening in it, thick vines hanging across it like ropes.",
+   "ground": "Trampled red earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wagons in the trees",
+   "concept": "A forest road with three merchants' wagons hanging high above it, lifted up into the trees by thick vines.",
+   "ground": "Rutted red mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Vine cutters' camp",
+   "concept": "A round clearing with hammocks on poles, a long workbench and heaps of chopped vines as high as houses.",
+   "ground": "Bare stamped earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Brown jungle river",
+   "concept": "A wide brown river with a rope bridge that vines have pulled down into the water.",
+   "ground": "A flat mud bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bent watchtower",
+   "concept": "A tall wooden watchtower that vines have bent over until its roof nearly touches the ground.",
+   "ground": "Short wet grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Twisted trees",
+   "concept": "Giant tree trunks squeezed so hard by vines that they are twisted like screws.",
+   "ground": "Damp dead leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Vine tunnel",
+   "concept": "A long low tunnel woven out of living vines, with green light falling through the gaps.",
+   "ground": "Soft black earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Orchid hollow",
+   "concept": "A hollow between mossy rocks where thousands of orchids hang down in purple, white and yellow curtains.",
+   "ground": "Thick green moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Strangled stone god",
+   "concept": "A stone god as high as a house, sitting in the jungle with vines around his neck, arms and belly.",
+   "ground": "Cracked stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Warm waterfall",
+   "concept": "A steaming waterfall dropping between giant ferns into a round green pool.",
+   "ground": "Flat wet rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pulled-down giant tree",
+   "concept": "The biggest tree of the jungle lying on its side, its torn-up roots standing like a castle wall.",
+   "ground": "Bare torn-up earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart of the vines",
+   "concept": "A deep round hollow where all the vines of the jungle run together into one green trunk, as thick as a tower.",
+   "ground": "Packed dark earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Squeezed pay wagon",
+   "concept": "A small iron pay wagon squeezed by thick vines until its side has cracked, gold coins sticking out of the crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the crack wide open with a pickaxe",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "bends the cracked iron apart with bare hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wagons in the trees",
+    "Bent watchtower"
+   ],
+   "after": "The side of the wagon gapes wide open, and not one coin is left in it."
+  },
+  {
+   "name": "Vine fist",
+   "concept": "Thick vines growing out of the ground like a giant green arm, with a small iron box held tight in its fist.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the one root that feeds it, and the vines go limp",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots through the knot that holds the fist together",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Twisted trees",
+    "Strangled stone god"
+   ],
+   "after": "The vines hang open like an empty hand, and the box is gone."
+  },
+  {
+   "name": "Man wrapped in vines",
+   "concept": "A big orc in woodcutter's clothes, standing wrapped in green vines from his boots up to his chin, very annoyed.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "chops the vines through with a few careful blows",
+     "Attack"
+    ],
+    [
+     "Leadership",
+     "cheers him on until he bursts the vines himself",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Jungle edge",
+    "Vine tunnel",
+    "Vine cutters' camp"
+   ],
+   "after": "He stands there free and laughing with both fists in the air, the torn vines lying around his boots.",
+   "classic": "person wrapped in vines"
+  },
+  {
+   "name": "Druid with stolen saws",
+   "concept": "A wild elf druid in a dress of leaves, sneakily taking the vine cutters' saws off the hooks of a tall wooden post.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties her to the post",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "politely asks her to hold a rope for a moment, and walks around the post with it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Vine cutters' camp",
+    "Jungle edge"
+   ],
+   "after": "She stands tied to the post with thick rope, her hands behind it, and sulks under the saws.",
+   "classic": "tied to a post"
+  },
+  {
+   "name": "Ironwood log",
+   "concept": "A thick black log that shines like iron, with a broken saw and two blunt axes stuck in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits it with iron wedges and a heavy hammer",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts it up with a saw made for iron",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Vine cutters' camp",
+    "Twisted trees"
+   ],
+   "after": "Only the broken saw and the two blunt axes are left, lying between a few black splinters."
+  },
+  {
+   "name": "Cocoa tree",
+   "concept": "A small tree with fat red and yellow cocoa pods growing straight out of its trunk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts off the ripe pods without hurting the tree",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the ripe pods by their colour and picks them all",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Orchid hollow",
+    "Warm waterfall"
+   ],
+   "after": "The trunk is bare except for two small green pods."
+  },
+  {
+   "name": "Snake in a picnic basket",
+   "concept": "A fat green snake lying curled up in an open picnic basket, around a silver teapot.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "gives it a warm stone to curl around and lifts the teapot out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "sneaks up and swaps the teapot for a warm stone",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Wagons in the trees",
+    "Warm waterfall"
+   ],
+   "after": "It lies in the basket curled up around a warm round stone, and the teapot is gone.",
+   "classic": "snake in a basket"
+  },
+  {
+   "name": "Rice in bamboo",
+   "concept": "A row of fat bamboo tubes full of rice and chicken, steaming on an iron rack over a small fire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "seasons the rice and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "splits the hot tubes open and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Vine cutters' camp",
+    "Brown jungle river"
+   ],
+   "after": "The split tubes lie empty on the rack, over cold ashes."
+  },
+  {
+   "name": "Leaf-cutting ants",
+   "concept": "A red ant hill as high as a person, with long rows of big ants carrying pieces of leaf up its sides.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "leads the ants to the plants ahead with a trail of honey",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "boils a sweet syrup and pours a trail of it to the plants ahead",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Twisted trees",
+    "Bent watchtower"
+   ],
+   "after": "The ant hill stands empty, with only a few pieces of leaf on it."
+  },
+  {
+   "name": "Monkeys with coconuts",
+   "concept": "A short bent palm with five monkeys in it, each holding up a coconut to throw.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "juggles for them until they drop the nuts and clap",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars like a jaguar until they drop the nuts",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Jungle edge",
+    "Warm waterfall",
+    "Brown jungle river"
+   ],
+   "after": "The monkeys sit in the palm with empty hands, and the coconuts lie in a heap at its foot."
+  },
+  {
+   "name": "Listening flowers",
+   "concept": "A bush of pale flowers shaped like ears, all turned towards the squad to hear every step and pass it on.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "stops up every ear with cotton",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "rolls little balls of cotton and stuffs every ear",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Orchid hollow",
+    "Vine tunnel"
+   ],
+   "after": "A thick white ball of cotton sticks in every ear."
+  },
+  {
+   "name": "Rope snare",
+   "concept": "A young tree bent down like a bow and held by a peg, with an open rope loop tied to its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "cuts the peg from the side and lets the tree snap up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "springs it with a long stick, as trappers do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Vine tunnel",
+    "Twisted trees",
+    "Bent watchtower"
+   ],
+   "after": "The tree stands straight again, with the empty rope loop dangling from its top.",
+   "classic": "rope snare"
+  },
+  {
+   "name": "Wall of vines",
+   "concept": "Thick green vines woven tightly between two leaning trees, blocking the way and slowly twisting.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "burns a hole through them with a stream of fire",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "hacks a way through faster than they can grow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Strangled stone god",
+    "Vine tunnel",
+    "Orchid hollow"
+   ],
+   "after": "There is a wide hole in the middle of the vines, and their short ends hang limp."
+  }
+ ]
+}

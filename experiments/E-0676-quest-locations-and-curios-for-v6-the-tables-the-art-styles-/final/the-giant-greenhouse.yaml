@@ -1,0 +1,187 @@
+location: The giant greenhouse
+enemy: Plants
+land: Sanctum
+rooms:
+- name: Broken glass front
+  concept: The front of a glass hall as big as a palace, with branches bursting out through its broken panes.
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Orange tree walk
+  concept: A long glass hall with two rows of orange trees, their roots cracking the big white tubs they stand in.
+  ground: Green and white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Tree fern hall
+  concept: A steamy glass hall of ferns as high as towers, with an iron spiral staircase lost among them.
+  ground: Damp brick paving
+  cover: indoors
+  holds: [fight, curio]
+- name: Cactus room
+  concept: A dry, hot glass room with cactuses as high as houses growing out of raked sand.
+  ground: Warm yellow sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Poison garden
+  concept: A glass room of black and purple flowers in fenced iron beds, each bed with a skull on its sign.
+  ground: Black slate tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: poison garden
+- name: Seedling shelves
+  concept: A bright hall with shelves of small clay pots right up to the glass roof, a green shoot in every one.
+  ground: Earth-stained planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Seed room
+  concept: A dark wooden room whose walls are thousands of little seed drawers, with tall ladders on rails.
+  ground: Polished floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Plant laboratory
+  concept: A white-tiled workroom with long glass tubes, jars of floating roots and a plant tied down on a table.
+  ground: Clean white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hanging flower dome
+  concept: A round glass dome with hundreds of flower baskets hanging down into it on long chains.
+  ground: A round mosaic floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Glass roof walk
+  concept: An iron walkway on top of the glass roofs, with treetops breaking through them on all sides.
+  ground: A broad iron walkway
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great glass hall
+  concept: The main hall of the greenhouse, as high as a cathedral, with a giant tree pushing its roof open.
+  ground: Cracked white paving
+  cover: indoors
+  holds: [fight, boss]
+  classic: greenhouse
+- name: Green glass chapel
+  concept: A round chapel of green glass, with a golden flower bed like an altar and one huge closed bud on it.
+  ground: Smooth green marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Flower pot of gold
+  concept: A big clay pot with a small palm in it, gold coins heaped around its trunk instead of earth.
+  kind: thing
+  skills:
+  - [Nature, shakes the coins out of the roots and plants the palm in earth, Work]
+  - [Mining, shovels the coins out and fills the pot up with earth, Work]
+  holds: [gold]
+  rooms: [Orange tree walk, Hanging flower dome]
+  after: The little palm stands in plain brown earth, without a single coin.
+- name: Box in a bell jar
+  concept: A small locked box under a glass bell as tall as a person, on a round wooden foot.
+  kind: thing
+  skills:
+  - [Artistry, sings a note so high that the glass bursts, Work]
+  - [Ranged, shoots the glass to pieces, Attack]
+  holds: [loot box]
+  rooms: [Plant laboratory, Seed room]
+  after: Only broken glass is left on the wooden foot.
+- name: Man under a flower pot
+  concept: A frightened man in gardener's clothes, crouching under a giant flower pot and lifting its edge to peep out.
+  kind: person
+  skills:
+  - [Leadership, tells him that in the company nobody has to be afraid alone, Talk]
+  - [Negotiation, offers him good pay and work without any plants, Talk]
+  holds: [recruit]
+  rooms: [Seedling shelves, Cactus room]
+  after: He stands in front of the pot with a spade over his shoulder and a brave grin.
+- name: Head gardener
+  concept: A stern woman in a green apron and round glasses, sitting on a wheelbarrow and feeding a sausage to a potted plant.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she falls backwards into the wheelbarrow, Angry]
+  - [Tailoring, sneaks up and winds garden twine around her, Walk]
+  holds: [captive]
+  rooms: [Poison garden, Orange tree walk]
+  after: She sits in the wheelbarrow, wound up in garden twine, her glasses crooked and her mouth tight.
+  classic: tied up in a wheelbarrow
+- name: Purple poison flower
+  concept: A purple bell flower as tall as a person, thick poison dripping from its edge into a glass bowl.
+  kind: thing
+  skills:
+  - [Alchemy, draws the last poison out and seals it in a bottle, Work]
+  - [Nature, squeezes the stem at the right place until the last drop is out, Work]
+  holds: [material]
+  rooms: [Poison garden, Plant laboratory]
+  after: The flower hangs there pale and dry, and the bowl below it is empty.
+- name: Cart of giant vegetables
+  concept: A cart with a carrot, a leek and a cabbage on it, each as big as a person.
+  kind: thing
+  skills:
+  - [Cooking, cuts them into pieces and packs them in salt, Work]
+  - [Athletics, heaves them down and carries them off one by one, Work]
+  holds: [goods]
+  rooms: [Seedling shelves, Broken glass front]
+  after: The cart is empty except for one big cabbage leaf.
+- name: Plant with a golden can
+  concept: A potted plant with leaves like arms, pouring water over its own head from a golden watering can.
+  kind: thing
+  skills:
+  - [Roguery, swaps the golden can for a tin one while it shakes itself dry, Work]
+  - [Smithing, "hammers it a bigger can out of tin, and it swaps gladly", Work]
+  holds: [valuable item]
+  rooms: [Seedling shelves, Hanging flower dome]
+  after: It goes on watering itself, out of a grey tin can.
+- name: Orange press
+  concept: A tall brass fruit press with a stiff crank, a full basket of oranges and a row of glasses beside it.
+  kind: thing
+  skills:
+  - [Athletics, turns the stiff crank and presses juice for everyone, "Work, then all Rest"]
+  - [Doctor, gives everyone fresh juice and a short rest, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Orange tree walk, Glass roof walk]
+  after: The basket and the glasses are empty, and a heap of squeezed orange halves lies beside the press.
+- name: Greenhouse heating
+  concept: A hot iron boiler as high as a person, with a big red hand wheel and a steaming pipe.
+  kind: thing
+  skills:
+  - [Smithing, "shuts the heating off, for these plants cannot stand the cold", Work]
+  - [Lore, "reads the dials and turns the wheel to cold, which these plants hate", Work]
+  holds: [next fight easier]
+  rooms: [Tree fern hall, Cactus room]
+  after: The boiler and its red wheel are white with frost.
+- name: Sleeping-gas flower
+  concept: A fat violet flower as tall as a person, breathing out thick pink clouds that make everyone fall down asleep.
+  kind: thing
+  skills:
+  - [Survival, holds the breath and ties the petals shut with rope, Work]
+  - [Tailoring, pulls the petals together with a strong drawstring, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Tree fern hall, Poison garden, Hanging flower dome]
+  after: The petals are tied shut with rope, and the pink clouds are gone.
+  classic: sleeping-gas flower
+- name: Mandrake in a jar
+  concept: A wrinkled old root man with leaves for hair, sitting in an open glass jar and drawing a deep breath to scream.
+  kind: person
+  skills:
+  - [Crafting, screws the lid onto the jar just in time, Work]
+  - [Alchemy, seals the jar with a lid and hot wax just in time, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Seed room, Plant laboratory]
+  after: The lid is tight on the jar, and he screams in it without a sound.
+  classic: mandrake root
+- name: Bush with garden shears
+  concept: A thick green bush holding up a pair of sharp garden shears in each of its two branches.
+  kind: thing
+  skills:
+  - [Magic, makes the shears so hot that it drops them, Attack]
+  - [Ranged, shoots the shears out of its branches, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Broken glass front, Glass roof walk]
+  after: Both pairs of shears lie on the ground, and the bush lets its branches hang.
+- name: Door held by roots
+  concept: A tall glass double door in its iron frame, a thick root wound through both handles like a chain.
+  kind: thing
+  skills:
+  - [Melee, chops the root through with an axe, Attack]
+  - [Crafting, saws the root through and pulls it out, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Broken glass front, Tree fern hall, Seed room]
+  after: Both glass doors stand wide open, with pieces of the root lying in front of them.

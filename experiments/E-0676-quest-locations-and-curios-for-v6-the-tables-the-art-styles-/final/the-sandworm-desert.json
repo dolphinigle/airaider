@@ -1,0 +1,460 @@
+{
+ "location": "The sandworm desert",
+ "enemy": "Insects",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Worm-tracked dunes",
+   "concept": "Great red dunes with the tracks of giant worms winding over them, each as wide as a road.",
+   "ground": "Firm red sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "dunes"
+  },
+  {
+   "name": "Plain of funnels",
+   "concept": "A flat yellow plain with dozens of deep round funnels in the sand, old camel bones lying at their edges.",
+   "ground": "Hard flat sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunken tent camp",
+   "concept": "A caravan's camp of bright striped tents, half of them pulled down into the sand up to their tops.",
+   "ground": "Trampled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rocks full of holes",
+   "concept": "Tall red rocks bored through by worms, with so many round holes that they look like cheese.",
+   "ground": "Bare red stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shed worm skin",
+   "concept": "The inside of a dry worm skin as long as a street, like a hall of thin yellow leather with the light shining through.",
+   "ground": "Sand under dry skin",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant worm tunnel",
+   "concept": "A round tunnel as high as a church, with smooth grooves running around its walls like rings.",
+   "ground": "Hard pressed sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "giant worm tunnel"
+  },
+  {
+   "name": "Worm hunters' tower",
+   "concept": "One very high wooden tower with a huge harpoon on its top, a yard of coiled ropes and long worm bones below it.",
+   "ground": "Sand and old planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swallowed mud village",
+   "concept": "A small village of mud-brick huts around a huge round hole, where its square has fallen in.",
+   "ground": "Cracked dry clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cool water cave",
+   "concept": "A cool blue cave under the sand, with a clear still pool and white roots hanging from its roof.",
+   "ground": "Smooth damp rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone beetle porch",
+   "concept": "The porch of a buried temple, with a row of giant stone beetles between thick sandstone pillars.",
+   "ground": "Sandy stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great worm pit",
+   "concept": "A gigantic round pit with sheer walls of red sand, dark worm tunnels opening all the way up to its rim.",
+   "ground": "Flat trodden sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Dead worm's mouth",
+   "concept": "The open mouth of a dead giant worm, as big as a castle gate, with ring behind ring of long teeth.",
+   "ground": "Bone-white sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Guide in quicksand",
+   "concept": "A woman in a blue desert headscarf, sunk up to her waist in wet quicksand and waiting patiently under a small sunshade.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "lays tent poles flat over the sand, so that she can crawl out",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "calls out to her how to lie back and swim, and she works herself free",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Worm-tracked dunes",
+    "Swallowed mud village"
+   ],
+   "after": "She stands on firm sand beside the wet patch, muddy up to her waist and laughing, the sunshade over her shoulder.",
+   "classic": "person in quicksand"
+  },
+  {
+   "name": "Robber in cool sand",
+   "concept": "A lazy robber lying under a big straw hat, covered up to his belly with cool sand, a sack of loot beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and quietly heaps the rest of the sand over him",
+     "Walk"
+    ],
+    [
+     "Magic",
+     "makes the sand rise around him and turn as hard as stone",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Sunken tent camp",
+    "Stone beetle porch"
+   ],
+   "after": "Only his sour face under the straw hat looks out of a hard heap of sand, the sack still beside him.",
+   "classic": "buried in sand to the neck"
+  },
+  {
+   "name": "Worm's spat-out ball",
+   "concept": "A chest-high ball of sand, bones and gold coins, pressed together and spat out by a sandworm.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the ball up with a pickaxe and picks out the coins",
+     "Work"
+    ],
+    [
+     "Melee",
+     "smashes the ball with a hammer and picks out the coins",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Shed worm skin",
+    "Giant worm tunnel"
+   ],
+   "after": "Only a low heap of sand and bones is left, without one coin."
+  },
+  {
+   "name": "Scorpion with a box",
+   "concept": "The dry, dead shell of a giant scorpion, still holding a small locked box in one of its claws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "forces the claw open with long tongs",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "bends the claw open with both hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Rocks full of holes",
+    "Cool water cave"
+   ],
+   "after": "The claw stands wide open, and the box is gone."
+  },
+  {
+   "name": "Ring of crystal teeth",
+   "concept": "The round jaw of a dead sandworm standing in the sand like a ring, full of teeth as clear as crystal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "pulls the teeth one by one with pincers",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "knocks the teeth loose with a wooden mallet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Giant worm tunnel",
+    "Rocks full of holes"
+   ],
+   "after": "The round jawbone stands there bare, without a single tooth."
+  },
+  {
+   "name": "Rack of worm meat",
+   "concept": "A wooden rack hung with long strips of sandworm meat, drying in the sun.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "rubs the strips with salt and pepper and packs them up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the tenderest part of the worm and picks out those strips",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Worm hunters' tower",
+    "Swallowed mud village"
+   ],
+   "after": "The rack is bare except for one tough little strip."
+  },
+  {
+   "name": "Snake on a water pipe",
+   "concept": "A sleepy green snake wound around a tall silver water pipe on a small round table, looking just like one of its hoses.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds the snake behind its head and lays it gently aside",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "slips the pipe out of the snake's coils without waking it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sunken tent camp",
+    "Stone beetle porch"
+   ],
+   "after": "Only the snake is left on the little table, curled up asleep."
+  },
+  {
+   "name": "Dew beetle",
+   "concept": "A black beetle as big as a pony standing on its head, clear cool water running down its back into a bowl.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "knows how these beetles catch the dew, and fills a cup for everyone",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "strokes its back until the last drop runs down, and gives everyone a drink",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Cool water cave",
+    "Stone beetle porch"
+   ],
+   "after": "It stands on all six legs, dry and content, beside the empty bowl."
+  },
+  {
+   "name": "Thumping machine",
+   "concept": "A wooden machine with a heavy hammer over a big drum, built to lure sandworms away with its thumping.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "winds up the machine and sets it thumping",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "sets the hammer to the beat that worms love best",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Worm hunters' tower",
+    "Worm-tracked dunes"
+   ],
+   "after": "The hammer is down on the shaking drum, and the sand on it jumps high into the air."
+  },
+  {
+   "name": "Fire-spraying beetle",
+   "concept": "A round blue-black beetle as big as a barrel, its smoking rear end raised and glowing, ready to spray fire.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Melee",
+     "tips it onto its back with a long pole",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots at the sand under its feet until it falls over backwards",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Rocks full of holes",
+    "Swallowed mud village"
+   ],
+   "after": "It lies on its back with its six legs in the air, and the smoke is gone."
+  },
+  {
+   "name": "Camel with bells",
+   "concept": "A caravan camel hung all over with brass bells, which jingle at its every breath and call the worms.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a scrap of wool into every single bell",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "stuffs the bells with sticky date paste, and the camel gets the rest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Sunken tent camp",
+    "Worm hunters' tower"
+   ],
+   "after": "The camel chews happily, and all its bells are stuffed and silent."
+  },
+  {
+   "name": "Jaws in the sand",
+   "concept": "A low round crater of sand with two giant curved jaws sticking up out of its middle, wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Mining",
+     "shovels the crater full of stones and sand",
+     "Work"
+    ],
+    [
+     "Magic",
+     "buries the jaws under a wave of sand",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Plain of funnels",
+    "Worm-tracked dunes"
+   ],
+   "after": "The crater is filled up to its rim with sand, and the jaws are gone."
+  },
+  {
+   "name": "Sandworm across the way",
+   "concept": "The thick ringed body of a giant sandworm lying across the way like a wall, both its ends deep in the sand.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "drums a slow beat further off until the worm crawls after it",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that sandworms hate water, and pours out a flask",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Plain of funnels",
+    "Shed worm skin",
+    "Giant worm tunnel"
+   ],
+   "after": "The worm is gone, and only a wide smooth track is left where it lay.",
+   "classic": "giant worm"
+  }
+ ]
+}

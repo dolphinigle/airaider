@@ -1,0 +1,186 @@
+location: The galley docks
+enemy: Slavers
+land: Waterside
+rooms:
+- name: Long galley quay
+  concept: A long stone quay with a row of big rowing ships behind it, their oars standing up like a forest.
+  ground: Worn stone blocks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Towers of cages
+  concept: Iron and wooden cages stacked into crooked towers as high as houses beside the water, waiting to be loaded.
+  ground: Tarred planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chain hills
+  concept: A harbour yard with hills of rusty chain as high as houses, and iron hooks on cranes above them.
+  ground: Rust-brown cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Harbour chain towers
+  concept: The mouth of the harbour, with two fat round towers and a giant chain stretched between them over the water.
+  ground: A broad stone pier
+  cover: outdoors
+  holds: [fight, curio]
+- name: Oar maker's shed
+  concept: A long shed with hundreds of oars leaning on its walls, and tree trunks half shaved into new ones.
+  ground: Planks under wood shavings
+  cover: indoors
+  holds: [fight, curio]
+- name: Dry dock
+  concept: A deep empty stone basin with a whole galley standing in it on wooden props, its belly green with weed.
+  ground: Wet stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Traders' counting house
+  concept: A tall room with a row of high writing desks, shelves of ship models and a sea map as big as a sail.
+  ground: Polished floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Galley rowing deck
+  concept: A long low deck with two rows of rowing benches, oars as thick as trees and a big drum at its end.
+  ground: Scrubbed deck planks
+  cover: half covered
+  holds: [fight, curio]
+  classic: rowing deck
+- name: Galley cargo hold
+  concept: The dark belly of a galley, its curved ribs like a whale's, packed with crates, jars and sacks.
+  ground: Damp planks
+  cover: indoors
+  holds: [fight, curio]
+  classic: cargo hold
+- name: Ship's prison
+  concept: A low ship's hold divided by iron bars, with shackles on every beam and light falling through a grating above.
+  ground: Straw on planks
+  cover: indoors
+  holds: [fight, curio]
+  classic: ship's prison
+- name: Great ship hall
+  concept: A stone hall as high as a cathedral, with a new galley standing in it on a ramp down to the water.
+  ground: Wide stone paving
+  cover: indoors
+  holds: [fight, boss]
+- name: Black flagship deck
+  concept: The broad deck of a black galley with red sails, a golden throne at its stern and lanterns shaped like cages.
+  ground: Black polished planks
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Galley rower
+  concept: A huge orc man with enormous arms, sitting on a rowing bench with one foot chained to it.
+  kind: person
+  skills:
+  - [Smithing, cuts the chain with hammer and chisel, Work]
+  - [Leadership, "tells him that he is strong enough to break that chain, and he does", Talk]
+  holds: [recruit]
+  rooms: [Galley rowing deck, "Ship's prison"]
+  after: He stands beside the bench with a wide grin, the broken chain on the ground and an oar over his shoulder.
+- name: Slave trader
+  concept: A wolfkin woman in rich furs and gold chains, sitting on a small cage and ticking off a long list of people.
+  kind: person
+  skills:
+  - [Intimidation, roars at her to put her hands out, Angry]
+  - [Leadership, "barks like a harbour captain that her papers are false, and she holds out her hands", Talk]
+  holds: [captive]
+  rooms: [Long galley quay, "Traders' counting house", "Ship's prison"]
+  after: She sits on the cage with a sour face, shackled hand and foot, one of her own price tags around her neck.
+  classic: slave trader; shackled hand and foot
+- name: Hollow mooring post
+  concept: A fat iron mooring post with its cap screwed on crookedly, and gold coins shining in the gap.
+  kind: thing
+  skills:
+  - [Athletics, turns the heavy cap off with bare hands, Work]
+  - [Roguery, "knows what sailors hide in such posts, and finds the trick of the cap", Work]
+  holds: [gold]
+  rooms: [Long galley quay, Harbour chain towers]
+  after: The cap lies beside the post, and the post is hollow and empty.
+- name: Mermaid with a box
+  concept: A painted wooden mermaid from the front of a ship, standing on a block and hugging a small locked box.
+  kind: thing
+  skills:
+  - [Crafting, takes out the pegs that hold her arms, Work]
+  - [Artistry, finds the seams under the paint and opens her arms, Work]
+  holds: [loot box]
+  rooms: ["Oar maker's shed", Dry dock]
+  after: Her wooden arms stand open, and the box is gone.
+- name: Jewel starfish
+  concept: A dried giant starfish with knobs like red and blue jewels, stuck fast to an old upright anchor.
+  kind: thing
+  skills:
+  - [Nature, softens it with sea water until it comes off whole, Work]
+  - [Alchemy, loosens it from the iron with a few drops of vinegar, Work]
+  holds: [material]
+  rooms: [Dry dock, Harbour chain towers]
+  after: The old anchor is bare, with a pale star-shaped mark on it.
+- name: Rolls of sailcloth
+  concept: A wooden rack with thick rolls of red and white sailcloth.
+  kind: thing
+  skills:
+  - [Tailoring, patches the holes and rolls the cloth up neatly, Work]
+  - [Survival, rubs the cloth with wax against the rain and ties it up, Work]
+  holds: [goods]
+  rooms: ["Oar maker's shed", Galley cargo hold]
+  after: The rack is bare, with one long red thread hanging from it.
+- name: Golden ship's compass
+  concept: A golden compass as big as a soup plate, set into the top of a carved wooden stand.
+  kind: thing
+  skills:
+  - [Lore, "knows how such compasses are locked in, and turns it to the north", Work]
+  - [Smithing, bends the small golden clamps back, Work]
+  holds: [valuable item]
+  rooms: ["Traders' counting house", Galley rowing deck]
+  after: The wooden stand has a round empty hole in its top.
+- name: Pot of mussels
+  concept: A big black pot of mussels steaming over a driftwood fire, with a loaf of bread beside it.
+  kind: thing
+  skills:
+  - [Cooking, adds garlic and wine and serves everyone, "Work, then all Rest"]
+  - [Doctor, picks out the bad ones and gives everyone the strengthening broth, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Towers of cages, Harbour chain towers]
+  after: Only empty black shells are left in the pot, over cold ashes.
+- name: Galley shields
+  concept: A wooden rail with six big round shields on it, their leather straps all torn.
+  kind: thing
+  skills:
+  - [Tailoring, "sews on new straps, so that everyone gets a shield", Work]
+  - [Melee, picks the hard ones and shows everyone how to fight behind them, Work]
+  holds: [next fight easier]
+  rooms: [Galley rowing deck, Chain hills]
+  after: The rail is empty, with one torn strap hanging from it.
+- name: Creaking ship's rope
+  concept: A frayed rope as thick as an arm, stretched so tightly between two iron posts that it will snap and lash about.
+  kind: thing
+  skills:
+  - [Athletics, heaves one end off its post little by little, Work]
+  - [Spirit, calms the angry sea ghost that pulls at it with a prayer, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Long galley quay, Dry dock]
+  after: The rope hangs loose and quiet between its posts.
+- name: Monkey with a bell
+  concept: A little ship's monkey in a red vest, sitting on a barrel and swinging a brass alarm bell over its head.
+  kind: animal
+  skills:
+  - [Animal Handling, claps with it until it drops the bell to clap back, Work]
+  - [Artistry, juggles for it until it drops the bell and claps, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Towers of cages, Galley cargo hold]
+  after: It sits on the barrel and claps its hands, and the bell lies on the ground.
+- name: Spiked boarding bridge
+  concept: A wooden bridge pulled up high on a post, with a long iron spike at its end and only one thin rope to hold it.
+  kind: thing
+  skills:
+  - [Ranged, shoots through the rope from a safe distance, Attack]
+  - [Crafting, lets it down slowly on a stronger rope, Work]
+  holds: ["danger: one injury"]
+  rooms: [Chain hills, Harbour chain towers, Galley rowing deck]
+  after: The bridge has come down, with its spike stuck deep in the ground.
+- name: Wall of cages
+  concept: Iron cages stacked three high and chained together, right across the way.
+  kind: thing
+  skills:
+  - [Roguery, "picks the locks of the lowest cage in the middle, in front and at the back", Work]
+  - [Magic, springs the locks of the lowest cage in the middle with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Towers of cages, Chain hills, "Ship's prison"]
+  after: Both doors of the lowest cage in the middle stand open, and the way leads straight through it.

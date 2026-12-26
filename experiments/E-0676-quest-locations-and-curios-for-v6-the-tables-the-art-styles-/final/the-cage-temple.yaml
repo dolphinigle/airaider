@@ -1,0 +1,185 @@
+location: The cage temple
+enemy: Slavers
+land: Sanctum
+rooms:
+- name: Olive tree steps
+  concept: Broad white steps leading up a green hill between old olive trees, with empty cage carts beside them.
+  ground: Pale flat flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Caged temple front
+  concept: A white temple front with tall pillars, and an iron cage hanging in every space between them.
+  ground: White marble paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Court of caged gods
+  concept: A square court with a row of marble gods, each of them locked in an iron cage of its own.
+  ground: Cracked marble slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: White dove court
+  concept: A small white court whose walls are full of round nest holes for doves, all of them empty.
+  ground: Stone strewn with feathers
+  cover: outdoors
+  holds: [fight, curio]
+- name: Clay offerings room
+  concept: A narrow room with thousands of little clay hands, feet and hearts on its shelves, left by people who prayed for healing.
+  ground: Old red tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Slavers' painted bedroom
+  concept: A hall with wonderful old paintings of gods and feasts, and a row of dirty hammocks nailed right through them.
+  ground: Dusty mosaic
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of winches
+  concept: A high bare hall full of wooden winches and pulleys, with chains that run up into the dark roof.
+  ground: Oil-stained marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Cage smith's chapel
+  concept: A round chapel with a forge burning on its altar, and half-finished cages standing around like giant birdcages.
+  ground: Soot-black marble
+  cover: indoors
+  holds: [fight, curio]
+- name: White temple roof
+  concept: A flat marble roof with golden statues on its corners, and green hills and the sea far below.
+  ground: Smooth roof slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Oracle's cave
+  concept: A low cave under the temple with an old three-legged stool, and white steam rising from a crack behind it.
+  ground: Smooth damp rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of a hundred cages
+  concept: A vast white hall where iron cages hang at every height between two rows of giant pillars.
+  ground: Mirror-smooth marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Goddess behind bars
+  concept: A golden goddess as high as a house, sitting in a giant iron cage, with light falling on her from above.
+  ground: White and gold marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Priest in a cage
+  concept: An elf priest in a white robe, sitting calmly with closed eyes in a round iron cage on a stone foot.
+  kind: person
+  skills:
+  - [Spirit, prays with him until the lock falls open, Talk]
+  - [Smithing, saws through the lock of the cage, Work]
+  holds: [recruit]
+  rooms: [Court of caged gods, "Slavers' painted bedroom"]
+  after: He stands in the open door of the cage with a thankful smile and a walking staff in his hand.
+  classic: prisoner in a cage
+- name: Kidnapper with a cup
+  concept: A smiling woman in a pilgrim's cloak beside a stone block, offering a cup of wine, with a big empty sack behind her back.
+  kind: person
+  skills:
+  - [Doctor, "smells the sleeping drops in the wine, and makes her drink it herself", Talk]
+  - [Roguery, swaps her cup for the other one while she blinks, Work]
+  holds: [captive]
+  rooms: [Olive tree steps, Clay offerings room]
+  after: She sits yawning and cross against the block, chained to it by an iron collar, her wrists bound with her own rope.
+  classic: kidnapper; iron collar and chain
+- name: Giant marble foot
+  concept: A giant marble foot, broken off a statue, with pilgrims' gold coins stuck between its toes.
+  kind: thing
+  skills:
+  - [Crafting, fishes the coins out with a bent wire, Work]
+  - [Cooking, pours olive oil between the toes until the coins slide out, Work]
+  holds: [gold]
+  rooms: [Court of caged gods, White temple roof]
+  after: The spaces between the toes are empty, without a single coin.
+- name: Cage in a cage
+  concept: Three iron cages, one inside the other, with a small locked box in the smallest.
+  kind: thing
+  skills:
+  - [Roguery, "picks three locks, one after the other", Work]
+  - [Lore, "sees that one key turns all three, and finds it hidden in the frame", Work]
+  holds: [loot box]
+  rooms: [Hall of winches, "Cage smith's chapel"]
+  after: The doors of all three cages stand open, and the box is gone.
+- name: Silver dove house
+  concept: A little white dove house on a pole, its nest full of feathers of pure silver.
+  kind: thing
+  skills:
+  - [Nature, "waits until the last dove has flown, and gathers the feathers", Work]
+  - [Tailoring, picks out the feathers and sews them into a soft bag, Work]
+  holds: [material]
+  rooms: [White dove court, Olive tree steps]
+  after: The little dove house is empty, with nothing in its nest but straw.
+- name: Chest of incense
+  concept: An open chest full of golden lumps of incense, with a small smoking dish on its lid.
+  kind: thing
+  skills:
+  - [Alchemy, sorts out the pure lumps and packs them in jars, Work]
+  - [Spirit, "knows which incense the temples love, and packs it in cloth", Work]
+  holds: [goods]
+  rooms: [Clay offerings room, "Slavers' painted bedroom"]
+  after: The chest is empty, and the small dish has stopped smoking.
+- name: Oracle's golden bowl
+  concept: A golden bowl on three high bronze legs, with hot white steam pouring over its edge.
+  kind: thing
+  skills:
+  - [Magic, cools it with a breath of frost and lifts it off, Attack]
+  - [Cooking, "knows how to handle hot pots, and lifts it off with wet cloths", Work]
+  holds: [valuable item]
+  rooms: ["Oracle's cave", White dove court]
+  after: Only the three bronze legs stand there, without bowl or steam.
+- name: White temple cow
+  concept: A gentle white cow with flowers around its neck, standing beside an empty wooden pail.
+  kind: animal
+  skills:
+  - [Animal Handling, "milks it, and everyone drinks fresh warm milk", Work]
+  - [Doctor, milks it and gives everyone warm milk with healing herbs, Work]
+  holds: [heals the squad]
+  rooms: [Olive tree steps, White dove court]
+  after: It stands there content with half-closed eyes, a last drop of milk in the pail.
+- name: Cage winch
+  concept: A big wooden winch wound with a dozen ropes, each of them holding up a cage somewhere in the temple.
+  kind: thing
+  skills:
+  - [Athletics, "knocks the brake off, and the cages fall down over the guards", Work]
+  - [Melee, "cuts all the ropes with one blow, and the cages fall down over the guards", Attack]
+  holds: [next fight easier]
+  rooms: [Hall of winches, Caged temple front]
+  after: The winch is bare, with a few rope ends hanging from it.
+- name: Goddess in chains
+  concept: A marble goddess, half as high again as a person, with chains around her and lightning flickering in her angry eyes.
+  kind: thing
+  skills:
+  - [Spirit, "asks her pardon, and the chains fall off by themselves", Attack]
+  - [Mining, breaks the chains off her with a pickaxe, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Court of caged gods, White temple roof]
+  after: The chains lie at her feet, and her white stone face is smiling.
+- name: Listening guard
+  concept: A blind wolfkin guard with pricked ears, sitting on a stool with one hand on an alarm bell and listening to every step.
+  kind: person
+  skills:
+  - [Artistry, "coos like a dove, and he thinks that nobody is there", Work]
+  - [Magic, swallows every sound with a spell, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: ["Slavers' painted bedroom", "Oracle's cave", Caged temple front]
+  after: He leans back with drooping ears and a smile, both hands behind his head.
+- name: Falling cage
+  concept: A heavy iron cage held up on a high wooden frame by one rope, with a small trap plate under it.
+  kind: thing
+  skills:
+  - [Ranged, "shoots at the trap plate, and the cage falls on nothing", Attack]
+  - [Survival, sees the trap plate and throws a log on it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Caged temple front, "Cage smith's chapel", Hall of winches]
+  after: The cage has crashed down and stands empty under its frame.
+  classic: falling cage
+- name: Heap of broken gods
+  concept: A high heap of broken marble gods, with heads, arms and wings, piled up between two pillars.
+  kind: thing
+  skills:
+  - [Mining, breaks up the big pieces and clears the way, Work]
+  - [Artistry, "puts the gods together again, one beside each pillar", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Olive tree steps, "Oracle's cave", White temple roof]
+  after: The way between the two pillars is free, with the marble stacked beside them.

@@ -1,0 +1,459 @@
+{
+ "location": "The overgrown city",
+ "enemy": "Plants",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Ivy city gate",
+   "concept": "A tall stone city gate with ivy and blue flowers hanging through it like a curtain.",
+   "ground": "Mossy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of green houses",
+   "concept": "A wide street of roofless stone houses, with a tall tree growing up out of each one.",
+   "ground": "Cobbles and short grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Root stairway",
+   "concept": "A wide stone stairway split apart by roots as thick as barrels, with ferns on every step.",
+   "ground": "A flat stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Overgrown market hall",
+   "concept": "A long market hall of stone arches, its empty stalls buried under purple hanging flowers.",
+   "ground": "Cracked stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tree theatre",
+   "concept": "A half-round stone theatre with a young tree standing in every seat, like an audience.",
+   "ground": "An old marble stage",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mossy library",
+   "concept": "A high library with a broken roof, green moss on all its books and ferns growing out of the shelves.",
+   "ground": "Soft deep moss",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "House with a tree",
+   "concept": "A dining room with its table still set, and a thick tree trunk growing up through floor and ceiling.",
+   "ground": "Warped floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Square of mossy kings",
+   "concept": "A round square with a ring of stone kings, all wearing coats of moss and birds' nests for crowns.",
+   "ground": "Worn round cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rooftop meadow",
+   "concept": "A row of flat roofs grown together into one meadow of wild flowers, high above the green city.",
+   "ground": "Flowery meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Overgrown aqueduct",
+   "concept": "A row of stone arches as high as towers, with vines hanging down from it like a green waterfall.",
+   "ground": "Short dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flowering palace hall",
+   "concept": "A roofless palace hall with flowering trees between its pillars and roses all over its throne.",
+   "ground": "Marble under fallen petals",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tree on the temple",
+   "concept": "A giant tree standing on top of a stone temple, its roots wrapped around it like fingers.",
+   "ground": "Broken temple paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Theatre ticket booth",
+   "concept": "A small round ticket booth covered with ivy, heaps of gold coins behind the iron bars of its little window.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "fishes the coins out and unlocks the bars with a bent wire",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes the iron bars off with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Tree theatre",
+    "Ivy city gate"
+   ],
+   "after": "The little window stands open without its bars, and the booth is empty."
+  },
+  {
+   "name": "Bed full of flowers",
+   "concept": "An old iron bed with daisies growing thickly out of it, a small locked box peeping out between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the box out with a short shovel",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lifts the daisies out by their roots and takes the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "House with a tree",
+    "Rooftop meadow"
+   ],
+   "after": "There is a square hole in the middle of the daisies, and the box is gone."
+  },
+  {
+   "name": "Treasure hunter",
+   "concept": "A dragonkin woman with a rope and a shovel on her back, sitting on a broken column, her treasure map upside down.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "turns the map around and shows her where she is",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her a fair share of every treasure",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Root stairway",
+    "Mossy library"
+   ],
+   "after": "She sits there grinning, the map rolled up under her arm and the shovel over her shoulder.",
+   "classic": "treasure hunter"
+  },
+  {
+   "name": "Statue head thief",
+   "concept": "A wolfkin woman bending deep into a big wicker basket, hiding the marble heads of statues in it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up, tips her in and shuts the lid",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars behind her, and she jumps into the basket to hide",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Overgrown market hall",
+    "House with a tree"
+   ],
+   "after": "The lid of the basket is tied down with thick rope, and her two angry eyes look out from under it.",
+   "classic": "in a basket with the lid tied"
+  },
+  {
+   "name": "Silver birch",
+   "concept": "A young birch growing out of a broken marble tub, its bark of real silver peeling off in rolls.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the silver bark off in long, even strips",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "taps the silver loose and rolls it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Street of green houses",
+    "Rooftop meadow"
+   ],
+   "after": "The birch stands there bare and brown, without any silver on it."
+  },
+  {
+   "name": "Flower seller's cart",
+   "concept": "A small green handcart full of flower baskets, overflowing with fresh wild flowers in every colour.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "ties them into splendid bouquets",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "sprinkles them with drops that keep them fresh for weeks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Overgrown market hall",
+    "Street of green houses"
+   ],
+   "after": "The cart is empty except for a few petals.",
+   "classic": "flower baskets"
+  },
+  {
+   "name": "Stag with a chandelier",
+   "concept": "A big stag with a golden chandelier tangled up in its antlers, its crystals tinkling.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with a low voice and lifts the chandelier off",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "takes the chandelier apart piece by piece",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Square of mossy kings",
+    "Overgrown aqueduct"
+   ],
+   "after": "It stands there at ease, its head high and its antlers bare."
+  },
+  {
+   "name": "Grapes on a street lamp",
+   "concept": "An old iron street lamp wrapped in a vine, with heavy blue grapes hanging down all around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "presses the grapes into sweet juice for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "feeds everyone grapes and lays cool vine leaves on their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Street of green houses",
+    "Overgrown market hall"
+   ],
+   "after": "Only the bare, twisted vine is left on the lamp."
+  },
+  {
+   "name": "Three hungry goats",
+   "concept": "Three goats tied to a wooden post, with every leaf eaten away as far as their ropes reach.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "unties them and leads them to the plants ahead",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts their ropes and drives them at the plants ahead",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Overgrown aqueduct",
+    "Ivy city gate"
+   ],
+   "after": "The post stands alone with three loose ropes, and the goats are gone."
+  },
+  {
+   "name": "Vine slingshot",
+   "concept": "A thick living vine stretched back between two stumps, loaded with a heap of paving stones and about to let go.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through one end of the vine, and it goes slack",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "makes the vine wither with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Root stairway",
+    "Square of mossy kings"
+   ],
+   "after": "The vine hangs limp from its stump, and the paving stones lie in a heap below."
+  },
+  {
+   "name": "Dryad with a dandelion",
+   "concept": "A woman of bark and leaves on a stone bench, about to blow a giant dandelion and send a warning with its seeds.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "promises her that not one tree will be cut down",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "blesses the trees of the city, and she is touched",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tree theatre",
+    "Overgrown aqueduct"
+   ],
+   "after": "She sits there smiling, with the white dandelion whole in her lap."
+  },
+  {
+   "name": "Statue moved by ivy",
+   "concept": "A stone knight with living ivy wound around his arms, which swings his stone sword as if he were a puppet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts the ivy off his arms with quick strokes",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "drives the evil life out of the ivy with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Mossy library",
+    "Root stairway"
+   ],
+   "after": "He stands still with his sword lowered, and the ivy lies in a heap at his feet."
+  },
+  {
+   "name": "Fallen street tree",
+   "concept": "A huge fallen tree lying across the way, with half a balcony and a garden bench caught in its branches.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws a wide piece out of the trunk",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "swings an axe for an hour and drags the pieces away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street of green houses",
+    "Ivy city gate",
+    "Root stairway"
+   ],
+   "after": "There is a wide gap in the middle of the trunk, with a neat stack of logs beside it.",
+   "classic": "fallen tree"
+  }
+ ]
+}

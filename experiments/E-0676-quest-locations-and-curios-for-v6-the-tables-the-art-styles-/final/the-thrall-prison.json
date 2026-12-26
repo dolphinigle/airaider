@@ -1,0 +1,459 @@
+{
+ "location": "The thrall prison",
+ "enemy": "Slavers",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Grey outer wall",
+   "concept": "A grey wall as high as a cliff, with rows of tiny barred windows and a rope of bed sheets hanging from one.",
+   "ground": "Bare grey gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Double prison gate",
+   "concept": "A dark passage between two huge iron gates, with thick chains and arrow slits in its walls.",
+   "ground": "Worn black cobbles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yard of iron posts",
+   "concept": "A wide bare yard full of iron posts with rings, set in straight rows like trees in an orchard.",
+   "ground": "Hard dusty earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Long cell hall",
+   "concept": "A long grey hall with three floors of barred cells, iron walkways and a dirty skylight.",
+   "ground": "Swept grey flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "prison cells"
+  },
+  {
+   "name": "Guards' messy room",
+   "concept": "A cosy, messy guardroom with a round stove, a card table, half-eaten pies and socks on a string.",
+   "ground": "Crumbs on floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "guardroom"
+  },
+  {
+   "name": "Cabbage kitchen",
+   "concept": "A steamy vaulted kitchen with a hill of cabbages, soup kettles as big as bathtubs and stacks of tin plates.",
+   "ground": "Damp bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Prison sewing room",
+   "concept": "A long bare room with rows of tiny sewing tables and grey cloth, under one high barred window.",
+   "ground": "Grey floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shackle store",
+   "concept": "A narrow store whose walls are covered with shackles, from thin ones for elves to giant ones as thick as trees.",
+   "ground": "Rust-stained stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chained chapel",
+   "concept": "A small plain chapel where every bench has a row of foot chains, under one round coloured window.",
+   "ground": "Old stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windy wall walk",
+   "concept": "The top of the prison wall, with iron spikes along its edge, small lookout huts and grey hills far behind.",
+   "ground": "A broad stone walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of failed escapes",
+   "concept": "A high hall where the warden shows off failed escapes, with bent spoons, rope ladders, homemade wings and a patched balloon.",
+   "ground": "Polished dark stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant's cell",
+   "concept": "A cell as big as a church, with bars as thick as trees and giant shackles hanging on its back wall.",
+   "ground": "Straw over stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Prisoner with wings",
+   "concept": "A woman in prison grey with big homemade wings of bed sheets and broomsticks on her arms, one of them torn and broken.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the torn wing together, and she wants to fly along",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "splints the broken broomstick, and she wants to fly along",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Yard of iron posts",
+    "Windy wall walk"
+   ],
+   "after": "She stands there beaming, both wings whole and spread wide, a small travel bag on her back."
+  },
+  {
+   "name": "Prison warden",
+   "concept": "A stiff man with a huge moustache and many keys, sitting on a stool and counting the knots in a long rope of bed sheets.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he drops his keys and gives up",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "plays the strict inspector and orders him to test the rope on himself",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Long cell hall",
+    "Prison sewing room"
+   ],
+   "after": "He sits on the stool wound up in bed sheets to his moustache, his hands tied and his keys on the ground."
+  },
+  {
+   "name": "Guards' swear jar",
+   "concept": "A glass jar as big as a barrel with a rusty screw lid, full of the gold that guards must pay for swearing.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "twists off the lid that no guard could move",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the rusty lid with a few drops of oil",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Guards' messy room",
+    "Cabbage kitchen"
+   ],
+   "after": "The lid lies beside the jar, and the jar is empty."
+  },
+  {
+   "name": "Hollow iron ball",
+   "concept": "A prisoner's iron ball as big as a barrel with a crack around its middle, a small box showing inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "splits it along the crack with a chisel",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hits the crack so hard that the ball falls apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Shackle store",
+    "Yard of iron posts"
+   ],
+   "after": "The ball lies there in two hollow halves, and the box is gone."
+  },
+  {
+   "name": "Giant's tears",
+   "concept": "A wooden tub under a giant's sad portrait, full of hard blue crystal drops as big as fists, his tears.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "says a prayer for him, and takes the drops that begin to shine",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "knows that only the clear ones hold magic, and picks them out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Chained chapel",
+    "Long cell hall"
+   ],
+   "after": "Only a few cloudy grey drops are left in the tub."
+  },
+  {
+   "name": "Tower of willow baskets",
+   "concept": "A high stack of fine willow baskets, woven by the prisoners.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "mends their loose handles and packs them into each other",
+     "Work"
+    ],
+    [
+     "Nature",
+     "wets the dry willow, so that it bends, and packs them flat",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Prison sewing room",
+    "Cabbage kitchen"
+   ],
+   "after": "Only one crooked basket is left on the ground."
+  },
+  {
+   "name": "Prisoner's velvet coat",
+   "concept": "A worn velvet coat on a wooden stand, with red jewels sparkling through a tear in its lining.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the lining stitch by stitch",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "knows every hiding place in a coat, and empties them all",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Shackle store",
+    "Prison sewing room"
+   ],
+   "after": "The lining hangs out of the coat, and nothing sparkles in it any more."
+  },
+  {
+   "name": "Cake with a file",
+   "concept": "A tall cream cake on a small table, with the end of an iron file sticking out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts it up around the file, so that everyone gets a big piece",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "says grace, and everyone eats and finds new heart",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Guards' messy room",
+    "Double prison gate"
+   ],
+   "after": "Only crumbs and the iron file are left on the plate."
+  },
+  {
+   "name": "Crate of spring shackles",
+   "concept": "An open crate full of shackles with strong springs, which snap shut at a touch.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "oils the springs and gives everyone a pair for the guards",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "shows everyone how to snap them on a guard from behind",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Shackle store",
+    "Yard of iron posts"
+   ],
+   "after": "The crate is empty except for one pair that has snapped shut."
+  },
+  {
+   "name": "Bulging cabbage barrel",
+   "concept": "A barrel of old cabbage with a bulging lid, hissing green steam at every crack and about to burst.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "lets the gas out slowly and takes the lid off",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots off the peg of the lid from a safe distance",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Cabbage kitchen",
+    "Guards' messy room"
+   ],
+   "after": "The lid is off, the steam is gone, and the cabbage has sunk down in the barrel."
+  },
+  {
+   "name": "Wire with bells",
+   "concept": "A thin wire at knee height between two posts, hung with a row of little brass bells.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stuffs every bell with a bit of wool",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "fills every bell with cold, sticky porridge",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Long cell hall",
+    "Windy wall walk"
+   ],
+   "after": "The bells hang there silent, each one stuffed full.",
+   "classic": "tripwire with bells"
+  },
+  {
+   "name": "Guard boar",
+   "concept": "A huge black boar in a spiked collar, chained to an iron post and grinding its long tusks.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its back with a broom until it drops down",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes it heavy and sleepy with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Yard of iron posts",
+    "Grey outer wall"
+   ],
+   "after": "It lies on its side at the post with its eyes closed, grunting happily."
+  },
+  {
+   "name": "Corrupt guard",
+   "concept": "A guard leaning on a barred gate between two posts, whistling, with one open hand held out behind his back.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "puts a few coins into the open hand",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "asks him loudly what the warden will say about that hand",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Double prison gate",
+    "Chained chapel",
+    "Grey outer wall"
+   ],
+   "after": "The gate stands wide open, and he looks up at the sky as if he saw nobody.",
+   "classic": "corrupt guard"
+  }
+ ]
+}

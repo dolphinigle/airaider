@@ -1,0 +1,186 @@
+location: The old graveyard
+enemy: Skeletons
+land: Settlement
+rooms:
+- name: Roofed graveyard gate
+  concept: A small wooden gate with a thatched roof in a low mossy wall, with a lantern burning under it.
+  ground: A muddy village path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crooked gravestones
+  concept: A crowded field of crooked gravestones, with a heap of earth beside every open grave and an old church behind.
+  ground: Trampled grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: graveyard
+- name: Giant yew
+  concept: An enormous old yew tree that has grown around a dozen gravestones and holds them in its trunk and roots.
+  ground: Dry brown needles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gravedigger's yard
+  concept: A long open shed with rows of spades, ladders and ropes, and plain new coffins stacked up beside it.
+  ground: Churned dark earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Under the church wall
+  concept: The long side of an old stone church, with a row of worn gravestones leaning against its wall.
+  ground: A narrow gravel path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Little village church
+  concept: A small whitewashed church with blue painted benches, a wooden balcony and one round window.
+  ground: Creaking floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: House of painted skulls
+  concept: A low stone room with shelves full of old skulls, each of them painted with flowers and green leaves.
+  ground: Cool stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Corner of the rich
+  concept: A quiet corner with iron fences and small, fine family tombs under weeping willows.
+  ground: Soft green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken graves
+  concept: The lowest end of the graveyard, where gravestones and crosses lean in still black water.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pumpkin field
+  concept: A field of fat orange pumpkins behind the graveyard wall, with bare trees and a crooked scarecrow.
+  ground: Flat trodden soil
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great open grave
+  concept: A huge hole where half of the graveyard has fallen in, with coffins sticking out of its earthen sides.
+  ground: A wide grassy edge
+  cover: outdoors
+  holds: [fight, boss]
+- name: Broken-winged angel
+  concept: A giant stone angel with broken wings on a low hill, a wide ring of open graves around its feet.
+  ground: Level grey gravel
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Miser's skeleton
+  concept: A skeleton sitting against its own gravestone, its whole rib cage stuffed full of gold coins.
+  kind: thing
+  skills:
+  - [Doctor, opens the ribs like a little door and takes the coins out, Work]
+  - [Roguery, fishes the coins out between the ribs with a bent wire, Work]
+  holds: [gold]
+  rooms: [Crooked gravestones, Corner of the rich]
+  after: It sits against its gravestone with a clean, empty rib cage.
+- name: Hands with a box
+  concept: A small mound of grave earth with two bony hands reaching out of it, holding on tightly to a little iron box.
+  kind: thing
+  skills:
+  - [Artistry, tickles the palms with a feather until the fingers open, Work]
+  - [Athletics, wins the box in a tug of war, Work]
+  holds: [loot box]
+  rooms: [Crooked gravestones, Under the church wall]
+  after: The two bony hands stick out of the earth, open and empty.
+  classic: hand from the grave
+- name: Tired gravedigger
+  concept: A broad-shouldered man with a spade, sitting on a heap of earth, tired of burying the same dead every single evening.
+  kind: person
+  skills:
+  - [Negotiation, offers him better pay and dead who stay in their graves, Talk]
+  - [Leadership, tells him that together they will put an end to it, Talk]
+  holds: [recruit]
+  rooms: [Giant yew, "Gravedigger's yard"]
+  after: He stands on the heap of earth with the spade over his shoulder and a broad grin.
+  classic: gravedigger
+- name: False widow
+  concept: A catfolk woman in a black veil, sobbing loudly on a bench while she fills her handbag with silver grave candlesticks.
+  kind: person
+  skills:
+  - [Artistry, "plays the voice of her dead husband, and she gives up in horror", Work]
+  - [Roguery, creeps up and drops a big funeral wreath over her arms, Walk]
+  holds: [captive]
+  rooms: [Little village church, Corner of the rich]
+  after: She sits on the bench with a funeral wreath stuck around her arms, her wrists bound with black ribbon and her veil crooked.
+- name: Split yew trunk
+  concept: A thick yew trunk brought down by a storm, split open to show its dark red wood, the best there is for bows.
+  kind: thing
+  skills:
+  - [Melee, splits it into long straight pieces with an axe, Attack]
+  - [Ranged, "picks out the wood that bends best, and saws it off", Work]
+  holds: [material]
+  rooms: [Giant yew, Sunken graves]
+  after: Only the short stump and a heap of bark and splinters are left.
+- name: Barrow of grave flowers
+  concept: A wooden flower barrow full of white lilies, red roses and green wreaths for the graves.
+  kind: thing
+  skills:
+  - [Nature, cuts the stems fresh and packs the flowers in wet moss, Work]
+  - [Tailoring, binds the flowers into fine wreaths with silk ribbon, Work]
+  holds: [goods]
+  rooms: [Roofed graveyard gate, Under the church wall]
+  after: The barrow is empty except for a few loose petals.
+- name: Angel with a golden harp
+  concept: A stone angel sitting on a block of marble and playing a small harp of real gold.
+  kind: thing
+  skills:
+  - [Artistry, plays so sweetly on the harp that the stone fingers let it go, Work]
+  - [Smithing, loosens the four little screws that hold the harp, Work]
+  holds: [valuable item]
+  rooms: [Little village church, Corner of the rich]
+  after: The stone angel sits there with empty hands.
+- name: Pumpkin full of soup
+  concept: A giant hollow pumpkin standing on hot stones, full of steaming orange soup, with wooden spoons on its rim.
+  kind: thing
+  skills:
+  - [Cooking, seasons the soup with nutmeg and serves everyone, "Work, then all Rest"]
+  - [Nature, stirs in fresh healing herbs from the hedge, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Gravedigger's yard", Pumpkin field]
+  after: The pumpkin is scraped out to the last drop, and the stones are cold.
+- name: Dog with stolen bones
+  concept: A big shaggy village dog wagging its tail beside a high heap of bones that it has stolen from the skeletons.
+  kind: animal
+  skills:
+  - [Animal Handling, "rubs its belly, and it comes along to fetch more bones", Work]
+  - [Survival, "shows it the fresh trail of the skeletons, and it picks up the scent", Work]
+  holds: [next fight easier]
+  rooms: [Crooked gravestones, House of painted skulls]
+  after: It stands beside its heap with pricked ears and a shin bone in its mouth, ready to run.
+- name: Rib-throwing skeleton
+  concept: A furious skeleton sitting on a gravestone, pulling out its own ribs and throwing them at everyone.
+  kind: person
+  skills:
+  - [Doctor, puts every rib back in its place and tells it to keep still, Work]
+  - [Intimidation, roars at it to put its ribs back in at once, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Roofed graveyard gate, Sunken graves]
+  after: It sits there with folded arms, all its ribs back in place.
+- name: Alarm clock on a grave
+  concept: A brass alarm clock as big as a barrel, standing on a gravestone, about to ring all the dead awake.
+  kind: thing
+  skills:
+  - [Crafting, opens its back and takes the spring out, Work]
+  - [Magic, stops time inside the clock, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Under the church wall, House of painted skulls]
+  after: The clock has stopped, and both its hands hang straight down.
+- name: Headless horseman
+  concept: A tall man without a head in a black riding coat and spurs, reaching out for the next head that he can take.
+  kind: person
+  skills:
+  - [Cooking, hollows out a pumpkin for him and gives it a friendly face, Work]
+  - [Crafting, carves him a fine new head out of a pumpkin, Work]
+  holds: ["danger: one injury"]
+  rooms: [Roofed graveyard gate, Giant yew, Pumpkin field]
+  after: He bows politely, with a grinning pumpkin for a head.
+  classic: headless horseman
+- name: Rusty iron gate
+  concept: A high iron gate between two stone posts, rusted shut and closed with a rusty chain.
+  kind: thing
+  skills:
+  - [Smithing, breaks the chain and hammers the hinges loose, Work]
+  - [Alchemy, eats the rust away with a few drops of acid, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Crooked gravestones, House of painted skulls, Sunken graves]
+  after: Both wings of the gate stand wide open, and the chain lies on the ground.

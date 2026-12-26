@@ -1,0 +1,460 @@
+{
+ "location": "The salt mines",
+ "enemy": "Slavers",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "White mine mouth",
+   "concept": "A square tunnel mouth in a snow-white hillside, with a timber frame around it and rails leading out.",
+   "ground": "Hard white gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Salt cart tunnel",
+   "concept": "A long white tunnel with rails along its back wall, a row of carts heaped with salt and lanterns on wooden props.",
+   "ground": "Packed salt dust",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "mine with rails and carts"
+  },
+  {
+   "name": "White stair shaft",
+   "concept": "A deep square shaft with a wide staircase cut out of its white walls, turning down and down.",
+   "ground": "A broad salt landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pickaxe room",
+   "concept": "A narrow room with hundreds of pickaxes chained up in rows on its walls, behind a barred window.",
+   "ground": "Swept bare rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Salt pillar hall",
+   "concept": "A low, very wide hall where square pillars of salt as thick as houses hold up the roof.",
+   "ground": "Smooth grey salt",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Salt boiling hall",
+   "concept": "A smoky hall with huge flat iron pans steaming over fires, and long wooden rakes beside them.",
+   "ground": "Wet dark bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Homesick carvings",
+   "concept": "A quiet side tunnel where thralls have carved their homes into the white wall, with little houses, trees and smiling faces.",
+   "ground": "Dusty white rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green salt lake",
+   "concept": "A still green lake in a white cave, with salt crystals all over its shore and a small sunken boat.",
+   "ground": "A flat salt shore",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pink crystal cave",
+   "concept": "A round cave lined with pink salt crystals as big as people, glowing in the light of one lamp.",
+   "ground": "Flat pink salt",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Salt mountain hall",
+   "concept": "A high round hall with a mountain of loose salt in it, and daylight falling through a hole in the roof.",
+   "ground": "Trodden white salt",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great salt church",
+   "concept": "An underground church that thralls have carved out of pure salt, with salt saints, salt stairs and glittering salt chandeliers.",
+   "ground": "Polished salt tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great lift shaft",
+   "concept": "A round shaft as wide as a market square, with a wooden wheel as high as a house and cage lifts on chains.",
+   "ground": "Thick old planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Runaway in a salt cart",
+   "concept": "A small mine cart heaped with salt, with two cat ears and two frightened eyes looking out of the top.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "shovels the salt away until she can climb out",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "whispers that she is safe with the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Salt cart tunnel",
+    "White mine mouth"
+   ],
+   "after": "A catfolk woman stands in the cart with a wide smile, shaking the salt out of her hair and ears.",
+   "classic": "runaway thrall"
+  },
+  {
+   "name": "Saboteur",
+   "concept": "An elf man in black, kneeling at a thick wooden roof prop and sawing it through for a rival mine owner.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties him to the prop",
+     "Walk"
+    ],
+    [
+     "Mining",
+     "throws a little salt on his head, and he thinks the roof is falling and begs for help",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Salt cart tunnel",
+    "Salt pillar hall"
+   ],
+   "after": "He sits roped to the prop by his chest and wrists, looking up at the roof with a very worried face.",
+   "classic": "saboteur"
+  },
+  {
+   "name": "Pony with money bags",
+   "concept": "A shaggy white mine pony with two fat money bags on its saddle, showing its teeth to anybody who comes near.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "brushes the salt out of its coat until it closes its eyes",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "snips the bags off so softly that it does not notice",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "White mine mouth",
+    "Salt cart tunnel"
+   ],
+   "after": "It stands there with closed eyes and a happy face, and the money bags are gone."
+  },
+  {
+   "name": "Box in salt crystals",
+   "concept": "A thick cluster of white salt crystals, waist-high, that has grown around a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "melts the salt away around the box with a hot mixture",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws the box free crystal by crystal",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Green salt lake",
+    "White stair shaft",
+    "Pink crystal cave"
+   ],
+   "after": "There is a square hole in the middle of the crystals, and the box is gone."
+  },
+  {
+   "name": "Blue star salt",
+   "concept": "A white boulder with star-shaped blue crystals growing out of it, each as big as a hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the stars off with a fine chisel",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the boulder hum with a spell until the stars drop off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Pink crystal cave",
+    "Green salt lake"
+   ],
+   "after": "The boulder is bare and white, with small holes where the stars were."
+  },
+  {
+   "name": "Trough of salted hams",
+   "concept": "A long wooden trough on four legs, full of white salt, with big hams sticking out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks the ripe hams, rubs them clean and wraps them in cloth",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs them in dry salt, so that they keep for a year",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Salt boiling hall",
+    "Salt mountain hall"
+   ],
+   "after": "Only salt is left in the trough, with holes in the shape of hams."
+  },
+  {
+   "name": "Rude salt statue",
+   "concept": "A salt statue of the fat mine master with a huge nose, carved by thralls, with his real golden chain around its neck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "carves the neck thinner and lifts the chain off over the head",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "melts the neck thinner with hot water and lifts the chain off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Homesick carvings",
+    "Salt pillar hall"
+   ],
+   "after": "The statue's neck is as thin as a carrot, and the golden chain is gone."
+  },
+  {
+   "name": "Potatoes in hot salt",
+   "concept": "A wide iron pan of hot salt on a low stove, with potatoes baking in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "digs out the soft ones and serves them to everyone with butter",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "tests them with a knife and shares them out when they are done",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Salt boiling hall",
+    "Pickaxe room"
+   ],
+   "after": "Only cold salt and a few potato skins are left in the pan."
+  },
+  {
+   "name": "Thralls' forewoman",
+   "concept": "A strong, grey-haired orc woman sitting on an upturned mine cart with a pickaxe on her knees, tired of taking orders.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "talks her into calling all the thralls to stop work, and the guards have their hands full",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "promises her an open mine gate if the thralls keep the guards busy",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "White stair shaft",
+    "Salt pillar hall"
+   ],
+   "after": "She stands before the cart laughing, her fist raised and her pickaxe broken in two on the ground."
+  },
+  {
+   "name": "Wild salt mill",
+   "concept": "A big wooden salt mill whose crank spins by itself, shooting sharp lumps of salt in every direction.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "grabs the crank, holds it still and pushes an iron bar through it",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "jams its gears with an iron bar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Salt mountain hall",
+    "Salt boiling hall"
+   ],
+   "after": "The mill stands still, with an iron bar stuck through it."
+  },
+  {
+   "name": "Overseer on a high chair",
+   "concept": "An overseer sitting on a chair with legs as long as ladders, a silver whistle already at his lips.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "shakes the legs of the chair and roars until the whistle falls",
+     "Angry"
+    ],
+    [
+     "Magic",
+     "makes the chair dance with a spell until the whistle falls",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Salt pillar hall",
+    "Salt mountain hall"
+   ],
+   "after": "He clings to the seat with both arms, and the whistle lies on the ground far below him."
+  },
+  {
+   "name": "Miner mad with thirst",
+   "concept": "A ragged miner with cracked lips and wild eyes, holding up his pickaxe to guard an empty water cup.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives him fresh water in small sips",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calms his mind with a prayer and fills his cup",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Green salt lake",
+    "Homesick carvings"
+   ],
+   "after": "He sits on the ground with a peaceful smile, a full cup in his hands and the pickaxe beside him."
+  },
+  {
+   "name": "Wall of salt blocks",
+   "concept": "A high wall of big white salt blocks, stacked between two wooden props right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks through it with a pickaxe",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lets water run over the blocks until the middle melts away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "White stair shaft",
+    "Pickaxe room",
+    "Homesick carvings"
+   ],
+   "after": "There is a hole in the middle of the wall, big enough to walk through.",
+   "classic": "salt blocks"
+  }
+ ]
+}

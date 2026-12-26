@@ -1,0 +1,459 @@
+{
+ "location": "The moth temple",
+ "enemy": "Insects",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Moth temple front",
+   "concept": "The front of a tall grey temple, with two huge stone moths spreading their wings on both sides of its doorway.",
+   "ground": "A broad stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of hanging lamps",
+   "concept": "A very high dark hall with bright brass lamps hanging down on long chains, one above another.",
+   "ground": "Smooth grey flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of eaten tapestries",
+   "concept": "A broad hall with tall old tapestries along its walls, eaten away into long hanging threads.",
+   "ground": "Dark wooden floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Night flower garden",
+   "concept": "A walled temple garden of tall white flowers and pale bushes around a round, moon-shaped pond.",
+   "ground": "Fine white gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk spinning room",
+   "concept": "A bright room with spinning wheels along the wall, baskets of white cocoons and hanks of silk on poles.",
+   "ground": "Pale scrubbed boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lamp workshop",
+   "concept": "A crowded workshop full of unfinished brass lamps, coloured glass, coils of chain and tall oil jugs.",
+   "ground": "Oil-stained bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Corridor of small candles",
+   "concept": "A long, almost black corridor, with hundreds of tiny candles in small hollows along its wall.",
+   "ground": "Black polished stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cocoon gallery",
+   "concept": "A long stone gallery with brown cocoons as big as barrels standing in arched niches, two rows high.",
+   "ground": "Dusty stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of painted wings",
+   "concept": "A round hall whose walls are painted with giant moth wings, blue and gold, with a great eye on each.",
+   "ground": "Blue and white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wool loft",
+   "concept": "A wide loft under the temple roof, stacked with bales of white wool, with big skylights standing open.",
+   "ground": "Woolly old planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great lamp dome",
+   "concept": "A vast dark dome with one lamp as big as a house shining in its middle, rings of dusty stone benches below it.",
+   "ground": "Round grey paving",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Moth goddess hall",
+   "concept": "A high hall with a golden statue of a woman with four moth wings, holding up a shining white moon.",
+   "ground": "Silver-grey marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Keeper of the last candle",
+   "concept": "A tired elf man in a dark blue guard's cloak, kneeling with both hands around one last tiny candle flame.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the flame, so that it can never go out",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "feeds the flame with a spell, so that it can never go out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Corridor of small candles",
+    "Hall of hanging lamps"
+   ],
+   "after": "He stands there stretching his back and smiling, the candle burning tall and bright in front of him."
+  },
+  {
+   "name": "Priest with a silk spool",
+   "concept": "A handsome priest with false feelers and a big fur collar, winding white spider silk onto a wooden spool as high as his waist.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the silk around him instead of around the spool",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "spins him like a top until all the silk is wound around him",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Silk spinning room",
+    "Cocoon gallery"
+   ],
+   "after": "He stands beside the empty spool with bound hands, wrapped in white silk from his ankles to his chin, looking sour.",
+   "classic": "wrapped in spider silk"
+  },
+  {
+   "name": "Moth-eaten cloak",
+   "concept": "A rich red cloak on a wooden stand, eaten full of holes, with gold coins shining in its lining.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the hem and lets the coins roll out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "feels along the seams and finds every single coin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Hall of eaten tapestries",
+    "Wool loft"
+   ],
+   "after": "The cloak hangs in rags on its stand, its lining open and empty."
+  },
+  {
+   "name": "Square cocoon",
+   "concept": "A fat white silk cocoon on a low stone stand, strangely square, with an iron corner sticking out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "softens the silk with hot water, as silk makers do, and winds it off",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a quick reel and winds the silk off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Cocoon gallery",
+    "Silk spinning room"
+   ],
+   "after": "Only a heap of loose white silk is left on the stone stand."
+  },
+  {
+   "name": "Golden moth feelers",
+   "concept": "A tall stone vase holding two feelers of a giant moth, which look like golden feathers as long as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows that they are shed only once in a hundred years, and packs them like treasures",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "wraps them in thin paper without bending one golden hair",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Hall of painted wings",
+    "Moth temple front"
+   ],
+   "after": "The tall stone vase is empty."
+  },
+  {
+   "name": "Bales of wool",
+   "concept": "Three big bales of soft white wool stacked on a low wooden sledge, with only a few moth holes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "beats the moths out and ties the bales up tightly",
+     "Work"
+    ],
+    [
+     "Nature",
+     "packs the wool up with lavender, which moths cannot stand",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Wool loft",
+    "Hall of eaten tapestries"
+   ],
+   "after": "The wooden sledge is empty, with a few white tufts on it.",
+   "classic": "wool"
+  },
+  {
+   "name": "Altar of candles",
+   "concept": "A small stone altar crowded with burning candles, with a silver moth with ruby eyes standing in the middle of the flames.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "reaches through the flames with long tongs and lifts the silver moth out",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "rubs one hand with fireproof ointment and takes the silver moth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Corridor of small candles",
+    "Hall of painted wings"
+   ],
+   "after": "The candles still burn on the altar, and the place in their middle is empty.",
+   "classic": "altar with candles"
+  },
+  {
+   "name": "Pot of moonflowers",
+   "concept": "A big stone pot of white moonflowers, their closed buds glowing softly and dripping with healing juice.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "shades them until they open, and everyone drinks from the cut flowers",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "makes a cool ointment from the juice for everyone's wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Night flower garden",
+    "Moth temple front"
+   ],
+   "after": "The flowers are cut off, and only the green stems are left in the pot."
+  },
+  {
+   "name": "Turning lamp",
+   "concept": "A great brass lamp with a round mirror on a rusty turning stand, unlit, its glass grey with dust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "frees the rusty stand, lights the lamp and draws the moths away with it",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "polishes the mirror, lights the lamp and draws the moths away with it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Hall of hanging lamps",
+    "Lamp workshop"
+   ],
+   "after": "The lamp shines far off to one side, with a crowd of small moths in its light."
+  },
+  {
+   "name": "Spitting oil lamp",
+   "concept": "A person-high brass lamp on three legs, boiling over and spitting burning oil to all sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "smothers the fire with a shovelful of sand",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks its heavy lid shut with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Lamp workshop",
+    "Moth temple front"
+   ],
+   "after": "The lamp is out and quiet, with only a thin thread of smoke above it."
+  },
+  {
+   "name": "Woman with moth wings",
+   "concept": "A pale woman with big white moth wings, kneeling with her arms raised and calling the moths with a long hum.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "claps loudly and growls until she falls silent",
+     "Angry"
+    ],
+    [
+     "Negotiation",
+     "promises her that the lamps will be left burning",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hall of painted wings",
+    "Night flower garden"
+   ],
+   "after": "She kneels there quietly, with her white wings folded around her like a coat."
+  },
+  {
+   "name": "Bloodsucking moth",
+   "concept": "A dark red moth as tall as a person, its long trunk stretched out like a needle and ready to stab.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Cooking",
+     "gives it a big bowl of cherry juice, and it drinks until it is full",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "strokes its furry neck until it grows sleepy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Night flower garden",
+    "Cocoon gallery"
+   ],
+   "after": "It sits there sleepily with folded wings, its trunk rolled up like a snail shell."
+  },
+  {
+   "name": "Door with four torches",
+   "concept": "A round stone door in its frame, with four unlit torches on it, each below a different picture of the moon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "lights the torches in the order of the moon, from new to full",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots fire arrows into the torches, from the new moon to the full moon",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Moth temple front",
+    "Corridor of small candles",
+    "Hall of eaten tapestries"
+   ],
+   "after": "All four torches burn, and the round door has rolled aside.",
+   "classic": "torches to light in order"
+  }
+ ]
+}

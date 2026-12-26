@@ -1,0 +1,187 @@
+location: The thorn castle
+enemy: Plants
+land: Stronghold
+rooms:
+- name: Thorn thicket
+  concept: A dark thicket of thorn branches as high as houses, with torn banners and lost shields hanging in it.
+  ground: Dry bare earth
+  cover: outdoors
+  holds: [fight, curio]
+  classic: thorn thicket
+- name: Thorn gate
+  concept: A closed castle gate with thorn branches as thick as a man's leg growing out of its towers and windows.
+  ground: Cracked old paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sleeping courtyard
+  concept: A courtyard where the wash tubs, a half-loaded hay wagon and a ladder still stand, grey with dust.
+  ground: Dusty cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rose-grown stable
+  concept: A long stable with red roses climbing over its empty stalls and golden saddles.
+  ground: Flat old straw
+  cover: half covered
+  holds: [fight, curio]
+- name: Dusty royal kitchen
+  concept: A wide kitchen with plucked geese, dough and pots standing ready, all under a hundred years of dust.
+  ground: Grey stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Rose corridor
+  concept: A long castle corridor whose tall windows have been broken by thorn branches full of red roses.
+  ground: A faded blue carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Queen's sewing room
+  concept: A bright round room with rolls of cloth, embroidery frames and half-made dresses, wrapped in thin thorns.
+  ground: Pale floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Dusty birthday hall
+  concept: A banquet hall dressed for a birthday, with paper garlands and wrapped presents, all under thick cobwebs.
+  ground: Checkered marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall above the thorns
+  concept: The top of a castle wall, with a sea of black thorns reaching up to it on the other side.
+  ground: Flat stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thorn stair tower
+  concept: A round tower with one enormous thorn trunk twisting up its middle, where the winding stairs used to be.
+  ground: A cracked stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Throne in the thorns
+  concept: A throne hall with a giant thorn tree breaking through its floor and holding the throne up under the roof.
+  ground: Split marble tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Royal bedroom
+  concept: A huge dim bedroom with a bed like a small house, its posts and curtains covered with white roses.
+  ground: A thick dark red carpet
+  cover: indoors
+  holds: [fight, boss]
+  classic: royal bedroom
+curios:
+- name: Hundred-year birthday cake
+  concept: A grey birthday cake with four layers, as hard as stone, gold coins baked into it and shining through the cracks.
+  kind: thing
+  skills:
+  - [Mining, breaks it up with a pickaxe, Work]
+  - [Smithing, cracks it open with hammer and chisel, Work]
+  holds: [gold]
+  rooms: [Dusty birthday hall, Dusty royal kitchen]
+  after: The cake is a heap of hard grey lumps, without a single coin.
+- name: Sleeping castle hound
+  concept: A big grey hound, fast asleep under a layer of dust, its chin on a small locked box.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its ear and slides a cushion in for the box, Work]
+  - [Roguery, creeps up and swaps the box for a cushion, Walk]
+  holds: [loot box]
+  rooms: [Sleeping courtyard, Rose corridor, Rose-grown stable]
+  after: It sleeps on, with its chin on a red cushion.
+- name: Sleeping princess
+  concept: An elf princess in shining armour, asleep in a tall chair with her sword on her knees, roses growing around her feet.
+  kind: person
+  skills:
+  - [Spirit, breaks the sleeping curse with holy light, Attack]
+  - [Alchemy, holds a bottle of strong smelling salts under her nose, Work]
+  holds: [recruit]
+  rooms: ["Queen's sewing room", Thorn stair tower]
+  after: She sits there wide awake with a huge grin, her sword raised high.
+  classic: enchanted sleeper
+- name: Thief in slippers
+  concept: An orc thief in soft felt slippers, sitting on a full sack and trying on a king's long nightcap.
+  kind: person
+  skills:
+  - [Roguery, creeps up and pulls the nightcap down over his eyes, Walk]
+  - [Leadership, "calls out like the king himself, and he gives up in fright", Talk]
+  holds: [captive]
+  rooms: [Rose corridor, Dusty birthday hall]
+  after: He sits on the sack and pouts, the nightcap pulled down over his eyes and his wrists tied with a curtain cord.
+- name: Straw turned to gold
+  concept: A bale of straw as high as a person's waist, half of its stalks turned into shining golden thread.
+  kind: thing
+  skills:
+  - [Tailoring, winds the golden thread off without a single knot, Work]
+  - [Lore, knows the old tale and pulls out all the golden stalks, Work]
+  holds: [material]
+  rooms: ["Queen's sewing room", Thorn stair tower]
+  after: Only plain yellow straw is left in the bale.
+- name: Tower of mattresses
+  concept: A bed with twelve mattresses piled up on it, higher than a person, with a small ladder beside it.
+  kind: thing
+  skills:
+  - [Athletics, pulls them down and carries them off one by one, Work]
+  - [Survival, rolls them up tightly and ties them with straps, Work]
+  holds: [goods]
+  rooms: [Sleeping courtyard, Rose corridor]
+  after: Only the bare bedstead is left, with a single green pea on it.
+- name: Rose under glass
+  concept: A small round table with a glowing red rose under a glass dome, thorn branches gripping it like fingers.
+  kind: thing
+  skills:
+  - [Nature, "cuts the branches at the joints, and they let go", Work]
+  - [Crafting, snips the branches off with pliers, Work]
+  holds: [valuable item]
+  rooms: [Rose-grown stable, Thorn stair tower]
+  after: The table is bare, with cut thorn branches hanging down around it.
+- name: Pot of sweet porridge
+  concept: A black pot on three legs, sweet porridge rising out of it and running over its edge without end.
+  kind: thing
+  skills:
+  - [Cooking, "serves everyone until they are full, then puts the lid on", "Work, then all Rest"]
+  - [Magic, "serves everyone, then says the word that makes the pot stop", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Dusty royal kitchen, Sleeping courtyard]
+  after: The pot is still, with its lid on and dried porridge down its sides.
+- name: Sleeping castle guards
+  concept: Three castle guards, two men and a woman, fast asleep on their feet and leaning on their halberds.
+  kind: person
+  skills:
+  - [Leadership, "wakes them with a loud command, and they will fight too", Talk]
+  - [Artistry, "wakes them with a trumpet, and they will fight too", Work]
+  holds: [next fight easier]
+  rooms: [Thorn gate, Wall above the thorns]
+  after: The three of them stand up straight and wide awake, their halberds upright beside them.
+- name: Blackbird pie
+  concept: A pie as big as a cartwheel on a low table, dozens of angry black birds pushing their beaks through its crust.
+  kind: animal
+  skills:
+  - [Animal Handling, opens the crust gently and lets the birds out one by one, Work]
+  - [Artistry, whistles until the birds sing along and fly off in a good mood, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Dusty royal kitchen, Dusty birthday hall]
+  after: The crust is open, and there is nothing in the pie but a few black feathers.
+- name: Rose dryad
+  concept: A man of dark, thorny bark with red roses for hair, lifting a silver bell to call the thorns.
+  kind: person
+  skills:
+  - [Negotiation, promises him that nobody will pick his roses, Talk]
+  - [Intimidation, roars that ringing it will cost him his roses, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Thorn thicket, Wall above the thorns]
+  after: He stands there quietly, the bell lowered and its clapper held between two fingers.
+- name: Cursed spinning wheel
+  concept: A black spinning wheel turning by itself, the tip of its long needle glowing green.
+  kind: thing
+  skills:
+  - [Tailoring, stops the wheel and slips a thimble over the needle, Work]
+  - [Smithing, jams the wheel and hammers a thimble onto the needle, Work]
+  holds: ["danger: one injury"]
+  rooms: ["Queen's sewing room", Thorn stair tower]
+  after: The wheel stands still, with a silver thimble on the tip of its needle.
+  classic: spinning wheel
+- name: Wall of thorns
+  concept: A wall of black thorn branches, twice as high as a person, stuck full of the rusty swords of those who tried before.
+  kind: thing
+  skills:
+  - [Melee, chops a way through with an axe, Attack]
+  - [Spirit, "blesses the thorns, and the old curse makes way", Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Thorn thicket, Thorn gate, Wall above the thorns]
+  after: There is a wide gap in the middle of the thorns, with rusty swords still hanging on both sides.
+  classic: wall of thorns

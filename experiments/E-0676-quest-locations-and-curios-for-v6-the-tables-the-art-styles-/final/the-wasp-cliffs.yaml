@@ -1,0 +1,187 @@
+location: The wasp cliffs
+enemy: Insects
+land: Mountains
+rooms:
+- name: Path under the nests
+  concept: A path cut into a bare cliff, with round grey paper nests hanging above it like giant lanterns.
+  ground: Flat bare rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: cliff path
+- name: Gnawed pine slope
+  concept: A mountainside of pines gnawed white by wasps, some of them eaten halfway through.
+  ground: Grass and sawdust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gorge of nests
+  concept: A deep gorge with hundreds of grey nests stuck to both its walls, like the houses of a town.
+  ground: A wide rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Swallowed mountain hut
+  concept: A small stone hut half swallowed by a grey paper nest that is far bigger than the hut itself.
+  ground: Trodden gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thistle meadow
+  concept: A bright green meadow of tall purple thistles in a bowl between white cliffs.
+  ground: Short mountain grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken giant nest
+  concept: A giant nest that has fallen and burst open, showing floor above floor of empty six-sided rooms.
+  ground: Stony ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: Paper corridor
+  concept: A curving corridor inside a nest, its walls of striped grey paper glowing with the daylight behind them.
+  ground: Hard layered paper
+  cover: indoors
+  holds: [fight, curio]
+- name: Wasp keepers' hut
+  concept: A small plank hut with veiled hats and nets on its walls and shelves full of yellow jars.
+  ground: Worn floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Clay nest ledge
+  concept: A cliff wall covered with round clay nests like rows of big jars, each with a neat black hole.
+  ground: Dry clay ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: Climbers' ladders
+  concept: A sheer cliff with old wooden ladders zigzagging up it from ledge to ledge.
+  ground: A broad stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great paper hall
+  concept: A vast round hall inside a nest, with ring upon ring of paper galleries rising to a small bright hole.
+  ground: Smooth grey paper floor
+  cover: indoors
+  holds: [fight, boss]
+- name: Hornet queen's nest
+  concept: A bare mountain peak wrapped in the largest nest of all, as big as a castle, with many round doors.
+  ground: Wind-swept flat rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Man in a rope snare
+  concept: A catfolk man in climbing clothes, hanging head down by one foot from a rope snare on a bent pine, his arms folded.
+  kind: person
+  skills:
+  - [Ranged, "shoots through the rope, and he lands on his feet like a cat", Attack]
+  - [Survival, "knows such snares, and lets him down without a bump", Work]
+  holds: [recruit]
+  rooms: [Gnawed pine slope, "Climbers' ladders"]
+  after: He stands under the straightened pine with a wide grin, a bit of rope still round his ankle.
+  classic: rope snare
+- name: Wasp tamer
+  concept: A proud orc woman in padded leather, sitting on a crate and polishing a riding saddle for a giant wasp.
+  kind: person
+  skills:
+  - [Negotiation, "asks her to show how the saddle fits, and she straps herself in", Talk]
+  - [Athletics, throws the saddle over her and pulls all the straps tight, Work]
+  holds: [captive]
+  rooms: ["Wasp keepers' hut", Clay nest ledge]
+  after: She sits on the crate with a sour face, her wrists strapped together and the wasp saddle buckled to her own back.
+  classic: animal tamer
+- name: Paper-wrapped saint
+  concept: A stone saint covered in grey wasp paper, gold coins shining through a tear in front of her offering bowl.
+  kind: thing
+  skills:
+  - [Spirit, "asks the saint for her help, and a holy light opens the paper", Attack]
+  - [Artistry, peels off the paper in long strips without scratching her, Work]
+  holds: [gold]
+  rooms: [Path under the nests, Thistle meadow]
+  after: The stone saint stands free among strips of grey paper, and her bowl is empty.
+- name: Chewed travel trunk
+  concept: A big wooden trunk with one side chewed away by wasps, and a small iron box stuck between its boards.
+  kind: thing
+  skills:
+  - [Crafting, takes the last boards apart and lifts the box out, Work]
+  - [Smithing, bends the iron bands of the trunk open and pulls the box out, Work]
+  holds: [loot box]
+  rooms: ["Climbers' ladders", Swallowed mountain hut]
+  after: The trunk stands there with its whole side open, and the iron box is gone.
+- name: Jar of wasp venom
+  concept: A glass jar as big as a barrel in an iron stand, full of glowing green wasp venom.
+  kind: thing
+  skills:
+  - [Alchemy, seals the venom into small bottles without spilling a drop, Work]
+  - [Doctor, draws the venom off with a big syringe, Work]
+  holds: [material]
+  rooms: ["Wasp keepers' hut", Paper corridor]
+  after: The big jar is empty, with one green drop on its bottom.
+  classic: jar of venom
+- name: Old paper nest
+  concept: An empty old wasp nest as big as a cart, peeling open in layers of fine white and grey paper.
+  kind: thing
+  skills:
+  - [Artistry, picks out the smooth sheets that painters pay well for, Work]
+  - [Lore, "knows that wasp paper lasts a thousand years, and cuts it into sheets for books", Work]
+  holds: [goods]
+  rooms: [Broken giant nest, Gorge of nests]
+  after: Only the brown core of the nest is left, full of empty six-sided holes.
+- name: Picnic full of wasps
+  concept: A folding table laid with jam, cakes and a golden teapot, with wasps as big as sparrows sitting on everything.
+  kind: thing
+  skills:
+  - [Cooking, lures the wasps away with a bowl of warm sugar water, Work]
+  - [Magic, "makes a big glowing flower appear further off, and all the wasps fly to it", Attack]
+  holds: [valuable item]
+  rooms: [Thistle meadow, Swallowed mountain hut]
+  after: There is not one wasp on the table, and the golden teapot is gone from between the cakes.
+- name: Crate of onions
+  concept: A crate full of big onions, with a chopping board and a knife on top.
+  kind: thing
+  skills:
+  - [Doctor, "rubs cut onions on everyone's stings, which takes the pain away", "Work, then all Rest"]
+  - [Cooking, boils a strong onion soup for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Swallowed mountain hut, "Wasp keepers' hut"]
+  after: Only dry onion skins are left in the crate.
+- name: Rack of padded suits
+  concept: A wooden rack with thick padded suits and veiled hats, as wasp keepers wear them.
+  kind: thing
+  skills:
+  - [Tailoring, "takes the suits in, so that no sting can get through", Work]
+  - [Survival, "stuffs the suits with dry grass, so that no sting can get through", Work]
+  holds: [next fight easier]
+  rooms: ["Wasp keepers' hut", "Climbers' ladders"]
+  after: The wooden rack is bare.
+- name: Wasps in a guard box
+  concept: A narrow wooden guard's box stuffed full with a grey paper nest, wasps as big as cats crawling out of its door.
+  kind: thing
+  skills:
+  - [Alchemy, drives them out with stinking yellow smoke, Work]
+  - [Nature, "hangs up fresh mint and cloves, whose smell wasps cannot stand", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Path under the nests, Gnawed pine slope]
+  after: The grey nest in the guard's box is quiet, without a single wasp.
+  classic: wasp nest
+- name: Hornet scout
+  concept: A red hornet as big as a dog on a flat rock, buzzing its wings loudly to call the whole nest.
+  kind: animal
+  skills:
+  - [Roguery, sneaks up and claps a big glass jar over it, Walk]
+  - [Athletics, jumps and brings a big glass jar down over it, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Gorge of nests, Broken giant nest]
+  after: The hornet sits on its rock under a big glass jar and sulks.
+- name: Giant centipede
+  concept: A giant red centipede wound around a tall stone, its poison jaws wide open.
+  kind: animal
+  skills:
+  - [Intimidation, "roars right into its face, and it rolls up in fear", Angry]
+  - [Mining, "hits the stone with a pickaxe until it shakes, and it rolls up in fear", Work]
+  holds: ["danger: one injury"]
+  rooms: [Clay nest ledge, Paper corridor]
+  after: It lies at the foot of the stone, rolled up like a wheel, with its jaws hidden.
+- name: Dead giant hornet
+  concept: A dead hornet as big as a wagon, lying right across the way with stiff legs and broken wings.
+  kind: thing
+  skills:
+  - [Smithing, cuts its hard shell in two with an iron saw, Work]
+  - [Mining, breaks its hard shell in two with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Path under the nests, Gorge of nests, Broken giant nest]
+  after: The dead hornet lies in two halves, with a wide path between them.

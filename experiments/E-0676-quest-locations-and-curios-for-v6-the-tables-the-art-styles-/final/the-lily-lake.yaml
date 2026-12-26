@@ -1,0 +1,186 @@
+location: The lily lake
+enemy: Plants
+land: Waterside
+rooms:
+- name: Old bathing pier
+  concept: A long wooden pier with a row of striped bathing huts, sinking under green leaves and pink flowers.
+  ground: Wide dry planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Reed tunnel
+  concept: A path through reeds as high as houses, their tops bent together into a green roof.
+  ground: Trampled reeds
+  cover: half covered
+  holds: [fight, curio]
+- name: Pink lily pond
+  concept: A round pond where pink water lilies grow so thickly that they have lifted a small red bridge into the air.
+  ground: Short green grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: lily pond
+- name: Stone frog shore
+  concept: A row of mossy stone frogs, each as big as a hut, looking out over the green lake.
+  ground: Flat grey stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Overgrown canal lock
+  concept: An old canal lock, its wooden gates burst open by thick green stems and yellow flowers.
+  ground: Worn stone paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Trapped paddle boat
+  concept: A white paddle boat held fast in the lake by water plants, with flowers growing out of its windows.
+  ground: A long stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant lily pads
+  concept: Lily pads as big as market squares lying on the still green lake, their edges turned up like plates.
+  ground: A giant lily pad
+  cover: outdoors
+  holds: [fight, curio]
+- name: Druids' reed huts
+  concept: Round reed huts standing on lily pads, joined by rope bridges and hung with lanterns.
+  ground: Woven reed mats
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the lily pads
+  concept: A dry sandbank under a roof of giant leaves, their stalks standing around it like trees in green light.
+  ground: Firm wet sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Glowing lily bay
+  concept: A still bay under dark overhanging cliffs, full of white water lilies that glow like lamps.
+  ground: A flat rock shelf
+  cover: half covered
+  holds: [fight, curio]
+- name: Reed palace
+  concept: A tall hall woven out of living reeds, open to the lake, with a high throne of green leaves.
+  ground: Smooth woven reeds
+  cover: half covered
+  holds: [fight, boss]
+- name: Giant lotus
+  concept: One enormous pink lotus standing open in the middle of the lake, its petals as high as ships' sails.
+  ground: A huge flat leaf
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Coin-filled water lily
+  concept: A water lily as big as a bath tub on a thick stem, its cup full of gold coins thrown in for luck.
+  kind: thing
+  skills:
+  - [Athletics, tips the heavy flower over and shakes the coins out, Work]
+  - [Roguery, empties it with quick fingers before the petals can snap shut, Work]
+  holds: [gold]
+  rooms: [Pink lily pond, Stone frog shore]
+  after: The flower hangs its head, and there is not one coin left in it.
+- name: Tower of turtles
+  concept: Four green turtles sitting one on top of the other, the lowest one on a small locked box.
+  kind: animal
+  skills:
+  - [Animal Handling, tickles their shells until they climb down one by one, Work]
+  - [Athletics, "lifts them down carefully, one by one", Work]
+  holds: [loot box]
+  rooms: [Giant lily pads, Glowing lily bay]
+  after: The four turtles sit side by side in a row, and the box is gone.
+- name: Duck in a captain's hat
+  concept: A white duck in a captain's hat that is far too big for it, standing very straight and saluting with one wing.
+  kind: person
+  skills:
+  - [Spirit, breaks the curse on it with holy light, Attack]
+  - [Alchemy, mixes a cure for the curse and soaks some bread in it, Work]
+  holds: [recruit]
+  rooms: [Trapped paddle boat, Overgrown canal lock]
+  after: A proud woman in a captain's coat and the same hat stands there saluting, a few white feathers in her hair.
+  classic: person cursed into an animal
+- name: Boat-sinking druid
+  concept: A wild orc woman with flowers in her hair, kneeling on a big lily leaf and drilling a hole into a small boat.
+  kind: person
+  skills:
+  - [Roguery, creeps up and rolls her up in the lily leaf, Walk]
+  - [Leadership, tells her like a captain that she is under arrest, Talk]
+  holds: [captive]
+  rooms: [Old bathing pier, "Druids' reed huts"]
+  after: She lies rolled up in the lily leaf with reeds tied around it, only her sour face and her feet looking out.
+- name: Glass reeds
+  concept: A clump of reeds as high as a person, clear and shining like green glass.
+  kind: thing
+  skills:
+  - [Mining, taps them off at the bottom with a small hammer, Work]
+  - [Nature, "cuts them just below the lowest knot, where they do not break", Work]
+  holds: [material]
+  rooms: [Reed tunnel, Under the lily pads]
+  after: Only a ring of short green stubs is left.
+- name: Bathing hut
+  concept: A small striped bathing hut with its door open, stuffed full of towels, parasols and bathing suits.
+  kind: thing
+  skills:
+  - [Tailoring, shakes everything out and folds it into neat bundles, Work]
+  - [Survival, takes along all that keeps off sun and rain, Work]
+  holds: [goods]
+  rooms: [Old bathing pier, Pink lily pond]
+  after: The hut is empty, with one straw hat left on its hook.
+- name: Giant frog
+  concept: A green frog as big as a cow with a small golden crown on its head, its lips pushed out for a kiss.
+  kind: animal
+  skills:
+  - [Animal Handling, kisses it on the nose and takes the crown off its head, Work]
+  - [Cooking, feeds it sugared flies and takes the crown off its head, Work]
+  holds: [valuable item]
+  rooms: [Stone frog shore, Giant lily pads]
+  after: It sits there with closed eyes and a dreamy smile, and the crown is gone.
+  classic: giant frog
+- name: Picnic in a boat
+  concept: A rowing boat pulled up onto the shore, with soft cushions, a roast chicken and a jug of lemonade in it.
+  kind: thing
+  skills:
+  - [Cooking, carves the chicken and serves everyone, "Work, then all Rest"]
+  - [Doctor, bandages everyone while they rest on the cushions and eat, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Overgrown canal lock, Glowing lily bay]
+  after: Only bones, crumbs and flat cushions are left in the boat.
+- name: Weed-cutting boat
+  concept: A small flat boat with a crank and two huge rusty scissor blades at its front, made to cut water plants.
+  kind: thing
+  skills:
+  - [Smithing, "grinds the blades sharp, to cut down the plants ahead", Work]
+  - [Crafting, "mends the crank and scrapes the blades clean, to cut down the plants ahead", Work]
+  holds: [next fight easier]
+  rooms: [Overgrown canal lock, Trapped paddle boat]
+  after: The two blades shine, sharp and wide open.
+- name: Tub of electric eels
+  concept: A wooden tub full of blue eels, with little bolts of lightning jumping out of the water.
+  kind: thing
+  skills:
+  - [Smithing, "hammers an iron rod in, which leads the lightning into the ground", Work]
+  - [Lore, "knows that iron leads lightning away, and sets up a rod", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Druids' reed huts", Under the lily pads]
+  after: An iron rod stands in the tub, and the water is dark and still.
+- name: Alraune with a flute
+  concept: A beautiful woman growing out of a big pink water lily, playing a reed flute to call the plants of the lake.
+  kind: person
+  skills:
+  - [Artistry, sings along so well that she forgets to call them, Work]
+  - [Negotiation, promises her that nobody will pick a single flower, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Giant lily pads, Glowing lily bay, "Druids' reed huts"]
+  after: She smiles with her chin on one hand, and the flute lies in her lap.
+- name: Giant heron
+  concept: A grey heron taller than a person, its neck drawn back to stab with a beak like a spear.
+  kind: animal
+  skills:
+  - [Intimidation, spreads both arms and screeches like a much bigger bird, Angry]
+  - [Nature, stands as still as a reed until it loses interest, Work]
+  holds: ["danger: one injury"]
+  rooms: [Reed tunnel, Stone frog shore]
+  after: It stands quietly on one leg, its long beak tucked into its feathers.
+- name: Broken raft
+  concept: A raft of thick logs, the only way over the lake, its ropes rotten and its logs sliding apart.
+  kind: thing
+  skills:
+  - [Crafting, pushes the logs together and ties them with new rope, Work]
+  - [Survival, ties the logs together again with ropes of twisted reeds, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Old bathing pier, Reed tunnel, Trapped paddle boat]
+  after: The raft is firm and straight, tied with thick new ropes, a long pole lying ready on it.
+  classic: raft to mend

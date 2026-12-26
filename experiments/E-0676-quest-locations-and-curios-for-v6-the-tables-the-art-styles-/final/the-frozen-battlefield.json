@@ -1,0 +1,460 @@
+{
+ "location": "The frozen battlefield",
+ "enemy": "Skeletons",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Field of frozen spears",
+   "concept": "A wide white field with hundreds of spears, torn banners and helmets sticking out of the snow.",
+   "ground": "Hard trampled snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "old battlefield"
+  },
+  {
+   "name": "Arrow wood",
+   "concept": "A small pine wood with so many arrows stuck in its trunks that every tree looks like a hedgehog.",
+   "ground": "Frozen pine needles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Snow trench",
+   "concept": "A deep trench dug into the snow, its walls held up by planks, with short ladders and long icicles.",
+   "ground": "Icy wooden boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Snowed-in army camp",
+   "concept": "Long rows of pointed army tents, stiff with ice and half buried in the snow.",
+   "ground": "Flat packed snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of siege machines",
+   "concept": "A line of broken catapults, battering rams and long ladders, white with frost, below grey cliffs.",
+   "ground": "Frozen brown mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "River of wagons",
+   "concept": "A wide frozen river with supply wagons and a wooden bridge locked fast in its ice.",
+   "ground": "A flat snowy riverbank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shield ridge",
+   "concept": "A steep snowy ridge with hundreds of frozen shields lying over each other on it like the scales of a dragon.",
+   "ground": "Bare frozen rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black mountain fort",
+   "concept": "A small fort of black stone, snowed in up to its windows, with a smashed gate and a frozen flag.",
+   "ground": "Icy cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "General's tent",
+   "concept": "The inside of a great round tent with a long map table, fur rugs and stiff frozen war flags under its roof.",
+   "ground": "Frosty old carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ice cave of swords",
+   "concept": "A blue ice cave with swords, helmets and armour shining deep inside its clear walls.",
+   "ground": "Smooth clear ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hill of swords",
+   "concept": "A snow hill stuck full of the swords of a whole army from its foot to its top, with one torn banner above them.",
+   "ground": "Wind-swept ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Fallen war giant",
+   "concept": "The skeleton of a war giant kneeling in the ice, as high as a castle, with siege ladders still leaning on its ribs.",
+   "ground": "Flat lake ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Skeleton paymaster",
+   "concept": "A skeleton officer behind a folding table with neat stacks of gold coins, still waiting for his soldiers to fetch their pay.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "salutes and collects the pay for the whole army",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "signs the pay list with the names of the dead soldiers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Snowed-in army camp",
+    "General's tent"
+   ],
+   "after": "The table is bare, and he leans back with his hands behind his skull, finished at last."
+  },
+  {
+   "name": "Dome of frozen shields",
+   "concept": "Big shields frozen together into a dome like the shell of a tortoise, a small iron box showing through a gap between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "melts one shield loose with a red-hot iron",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls one shield out and drags the box through the hole",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Shield ridge",
+    "Ice cave of swords"
+   ],
+   "after": "One shield lies beside the dome, and the hole where it was is dark and empty."
+  },
+  {
+   "name": "Wounded messenger",
+   "concept": "A catfolk woman in a messenger's red cloak, sitting on a saddlebag with a hurt leg and a sealed letter in her hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "sets her leg, so that she can walk again",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "promises to deliver the letter together with her",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Arrow wood",
+    "River of wagons"
+   ],
+   "after": "She sits up straight on the saddlebag with a bright smile, the letter tucked into her belt.",
+   "classic": "wounded messenger"
+  },
+  {
+   "name": "Boot thief",
+   "concept": "A big orc man sitting on an army saddle on a wooden stand, pulling on the fur boots of a dead soldier.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ropes him to the saddle before he can jump up",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him like his old sergeant until he gives up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Field of siege machines",
+    "Black mountain fort"
+   ],
+   "after": "He hangs belly down over the saddle with only one boot on, his wrists and ankles roped to the stand, very grumpy.",
+   "classic": "tied over a saddle or barrel"
+  },
+  {
+   "name": "Frozen lightning",
+   "concept": "A jagged bolt of lightning, twice as high as a person, frozen solid in a heap of snow and glowing bright blue.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks it into glowing splinters with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens it with hot salt water and packs the pieces in wool",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Field of frozen spears",
+    "Shield ridge"
+   ],
+   "after": "Only a short, dull stump of ice sticks out of the heap of snow."
+  },
+  {
+   "name": "Frozen army soup",
+   "concept": "A huge army kettle lying on its side, its green pea soup slid out in one frozen block with the ladle still in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts it into slices, each good for one hot bowl",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops the block into pieces with an axe",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Snow trench",
+    "Snowed-in army camp"
+   ],
+   "after": "The kettle lies there empty, with a few green splinters of ice beside it."
+  },
+  {
+   "name": "Golden army eagle",
+   "concept": "A tall army pole stuck in a lump of ice, with a golden eagle with spread wings on its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the pin out, and the eagle drops down",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "lifts the eagle off its pole with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Field of frozen spears",
+    "Black mountain fort"
+   ],
+   "after": "The pole stands in its lump of ice with a bare wooden tip."
+  },
+  {
+   "name": "Bonfire with a sword",
+   "concept": "An old sword stuck upright in a small heap of ashes, with warm golden flames curling around its blade.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "feeds the fire and lets everyone warm up and sleep",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "says a prayer, and the fire warms everyone to the bone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Snow trench",
+    "Ice cave of swords"
+   ],
+   "after": "The flames have gone out, and the sword stands in cold grey ashes.",
+   "classic": "bonfire with a sword in it"
+  },
+  {
+   "name": "Great war horn",
+   "concept": "A giant curved war horn on a wooden stand, as long as a person, covered with a thick crust of ice.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "blows the old tune for going home, and half of the dead soldiers leave",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the old signal for retreat and blows it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Field of siege machines",
+    "Black mountain fort"
+   ],
+   "after": "The horn is bare and shining, and its crust of ice lies in pieces around the stand.",
+   "classic": "war horn"
+  },
+  {
+   "name": "Catapult of rusty swords",
+   "concept": "An old catapult with its basket full of rusty swords, held back by one thin rope that is about to snap.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "winds the throwing arm down and ropes it fast",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "twists strong ropes out of old tents and ties it down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Field of siege machines",
+    "River of wagons"
+   ],
+   "after": "The throwing arm lies flat, tied down with three thick ropes."
+  },
+  {
+   "name": "Skeleton general",
+   "concept": "A skeleton general in a plumed helmet, bending over a map on a big drum and shouting orders to attack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "reports that the war ended three hundred years ago",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "talks him into a peace treaty",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Snow trench",
+    "General's tent"
+   ],
+   "after": "He sits on the drum with his helmet in his lap and a little white flag in his hand."
+  },
+  {
+   "name": "Skeleton war horse",
+   "concept": "The skeleton of a war horse in rusty horse armour, rearing up and kicking with its iron shoes.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "catches its bridle and speaks to it softly",
+     "Talk"
+    ],
+    [
+     "Smithing",
+     "pulls the crooked nail out of its horseshoe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Arrow wood",
+    "River of wagons"
+   ],
+   "after": "It stands calmly on all four legs with its head lowered."
+  },
+  {
+   "name": "Fallen siege tower",
+   "concept": "A wooden siege tower that has crashed down on its side across the way, its big wheels in the air.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws a doorway right through its boards",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hacks a way through its boards with an axe",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Field of frozen spears",
+    "Field of siege machines",
+    "River of wagons"
+   ],
+   "after": "A hole as big as a door leads right through the fallen tower."
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "location": "The great flower",
+ "enemy": "Plants",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Field of giant flowers",
+   "concept": "A meadow of daisies and poppies as high as towers, with one far bigger pink flower rising behind them.",
+   "ground": "Soft short moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "land of giant flowers"
+  },
+  {
+   "name": "Petal ramp",
+   "concept": "A pink petal as wide as a road, leaning down like a ramp from the rim of a flower as big as a palace.",
+   "ground": "A smooth green leaf",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dewdrop terrace",
+   "concept": "The broad edge of a petal under the open sky, with drops of dew as big as houses shining like glass balls.",
+   "ground": "Silky pale pink petal",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Between two petals",
+   "concept": "A tall narrow gap between two red petals, with light glowing through them as through curtains.",
+   "ground": "Velvety dark red petal",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Honeycomb wall",
+   "concept": "A high wall of golden honeycomb built in between pink petals, with honey shining in it.",
+   "ground": "Smooth yellow wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden stalk hall",
+   "concept": "A wide pink hall with golden stalks standing in it like pillars, each with a fluffy golden ball on top.",
+   "ground": "Firm pink petal",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen golden stalk",
+   "concept": "One of the flower's golden stalks lying broken like a fallen tower, golden dust pouring out of its burst ball.",
+   "ground": "Petal under golden dust",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Nectar pool",
+   "concept": "A round pool of golden nectar, with slow drops falling into it from the petals far above.",
+   "ground": "Hard golden sugar",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flower ladies' dressing room",
+   "concept": "A small room with lilac petal curtains, round mirrors of dew and seats shaped like buds.",
+   "ground": "Soft lilac petal",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wilted corner",
+   "concept": "A dim corner of the flower where the petals have turned brown and hang down like torn old curtains.",
+   "ground": "Dry brown petals",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flower queen's hall",
+   "concept": "A round hall of white petals, folded at the back into a throne as high as a house.",
+   "ground": "Smooth white petal",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart of the flower",
+   "concept": "The deep middle of the flower, where a green pillar like a tower carries a glowing golden crown.",
+   "ground": "Pale green velvety ground",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Ball of gold dust",
+   "concept": "A fluffy golden ball, as high as a person, on a short stalk, with grains of real gold on every hair.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "combs the gold out with a fine comb",
+     "Work"
+    ],
+    [
+     "Mining",
+     "beats the gold out and washes it clean in a pan",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Golden stalk hall",
+    "Honeycomb wall"
+   ],
+   "after": "The ball is pale and thin, without a single grain of gold."
+  },
+  {
+   "name": "Box in a giant nut",
+   "concept": "A brown nut as high as a person's chest, with a small locked box showing through a crack in its shell.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cracks the shell with a heavy hammer and an iron wedge",
+     "Work"
+    ],
+    [
+     "Survival",
+     "pushes a branch into the crack and levers the shell open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Fallen golden stalk",
+    "Wilted corner"
+   ],
+   "after": "The nut lies open in two halves, and there is nothing in it."
+  },
+  {
+   "name": "Man stuck in nectar",
+   "concept": "A handsome elf in travelling clothes, stuck up to his hips in a big golden lump of sticky nectar.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pulls him out with a rope and both feet braced",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "thins the nectar with hot water and a pinch of soda",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Nectar pool",
+    "Between two petals"
+   ],
+   "after": "He stands free beside a low golden heap, licking his fingers and laughing."
+  },
+  {
+   "name": "Flower robber",
+   "concept": "A catfolk woman in dark clothes, standing up to her waist in a big open flower and stuffing its golden threads into her bag.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars so loudly that the frightened flower snaps shut around her",
+     "Angry"
+    ],
+    [
+     "Magic",
+     "makes the flower close around her with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Field of giant flowers",
+    "Between two petals"
+   ],
+   "after": "The flower is shut tightly around her, only her sour face and her roped hands looking out."
+  },
+  {
+   "name": "Silver herb",
+   "concept": "A herb with silver leaves that shine like moonlight, growing alone on a waist-high heap of golden pollen.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "loosens its roots with careful fingers and lifts it out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "digs it out with a small spade, roots and all",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Fallen golden stalk",
+    "Wilted corner"
+   ],
+   "after": "Only the heap of pollen is left, with a small hole in its top.",
+   "classic": "rare herb"
+  },
+  {
+   "name": "Flower perfumes",
+   "concept": "A dressing table with a round mirror of dew, crowded with perfume bottles shaped like flowers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "seals every bottle with wax and packs them up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the famous scents by their bottles and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Flower ladies' dressing room",
+    "Between two petals"
+   ],
+   "after": "The table is bare except for one empty bottle lying on its side.",
+   "classic": "perfumes"
+  },
+  {
+   "name": "Crown in a dewdrop",
+   "concept": "A drop of dew as high as a person, round and clear, with a small silver crown floating in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "reaches in up to the shoulder and pulls the crown out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "fishes the crown out with a bent wire",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Dewdrop terrace",
+    "Petal ramp"
+   ],
+   "after": "The drop stands there round and clear, with nothing in it."
+  },
+  {
+   "name": "Buttercup of nectar",
+   "concept": "A yellow buttercup as high as a person's chest, filled to the brim with warm nectar.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "thins it with water and fills a cup for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "gives everyone a spoonful and spreads the rest on their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Field of giant flowers",
+    "Nectar pool"
+   ],
+   "after": "The buttercup is empty and shines clean inside."
+  },
+  {
+   "name": "Harp of golden threads",
+   "concept": "A tall green stem bent like a harp, with golden threads for strings and open white flowers on its frame.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays a slow evening tune that makes the flowers ahead tired",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "plays an evening hymn, and the flowers ahead close for the night",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Golden stalk hall",
+    "Flower ladies' dressing room"
+   ],
+   "after": "The strings are still, and all the white flowers on the frame have closed."
+  },
+  {
+   "name": "Sneezing giant flower",
+   "concept": "A giant red flower with a face and a dripping nose, taking a deep breath to sneeze burning pollen over everyone.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives it nose drops and wipes its nose",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews it a handkerchief as big as a sheet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Field of giant flowers",
+    "Petal ramp",
+    "Wilted corner"
+   ],
+   "after": "It smiles with a dry nose, a huge white handkerchief tucked between its leaves.",
+   "classic": "giant flower"
+  },
+  {
+   "name": "Quarrelling flower sisters",
+   "concept": "Two beautiful women growing out of one yellow flower, pulling at the same hair ribbon and shouting loudly at each other.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "talks them into wearing it in turns",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "decides like a judge who may wear it today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Flower ladies' dressing room",
+    "Dewdrop terrace"
+   ],
+   "after": "They sit arm in arm and smile, one of them with the ribbon in her hair."
+  },
+  {
+   "name": "Bristly caterpillar",
+   "concept": "A fat striped caterpillar as long as a cart, rearing up with all its long poisonous bristles raised.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at it until it rolls itself up",
+     "Angry"
+    ],
+    [
+     "Animal Handling",
+     "moves very slowly until it loses its fear and rolls itself up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Between two petals",
+    "Wilted corner"
+   ],
+   "after": "It lies rolled up in a ball, its bristles smooth and flat."
+  },
+  {
+   "name": "Closed petals",
+   "concept": "Two thick pink petals, twice as high as a person, grown tightly together like a closed door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts them apart along the seam",
+     "Attack"
+    ],
+    [
+     "Nature",
+     "waters their roots until they unfold",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Petal ramp",
+    "Honeycomb wall",
+    "Dewdrop terrace"
+   ],
+   "after": "The two petals stand wide apart, with an open way between them."
+  }
+ ]
+}

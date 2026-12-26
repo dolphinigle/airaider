@@ -1,0 +1,187 @@
+location: The webbed forest
+enemy: Insects
+land: Wilderness
+rooms:
+- name: Silk-covered path
+  concept: A forest path between tall dark firs, every branch wrapped in white silk as if snow had fallen.
+  ground: Fallen needles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sail webs
+  concept: Huge old oaks with round webs as big as ships' sails stretched from trunk to trunk.
+  ground: Dry brown leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cocoon tree
+  concept: A clearing around one giant bare tree, with white cocoons hanging from its branches like fruit.
+  ground: Short grey grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Webbed forest pond
+  concept: A small round forest pond, its reeds and low alder trees tied together by webs full of shining dewdrops.
+  ground: A flat mossy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Low branch tunnel
+  concept: A long low tunnel of bent hazel branches, woven shut with grey silk on both sides and overhead.
+  ground: Trodden dark earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Webbed log huts
+  concept: Three woodcutters' log huts wrapped in white webs from their chimneys down to their doors.
+  ground: Short grass and wood chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Weavers' glade
+  concept: A sunny glade with tall wooden looms, and long silk cloths in many colours hanging between the trees.
+  ground: Soft short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bank of burrows
+  concept: A steep bank of brown earth full of round holes, each closed with a little door of silk.
+  ground: Packed bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wrapped watchtower
+  concept: A ruined stone watchtower among the firs, wound in so much white silk that it looks like a giant cocoon.
+  ground: Cracked mossy flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Silk bridge gully
+  concept: A deep green gully in the forest, spanned from edge to edge by walkways of white silk as wide as roads.
+  ground: A broad earth ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great spider nest
+  concept: A gigantic funnel of white silk between the oldest trees, leading down into one round black hole.
+  ground: Ground under tight silk
+  cover: outdoors
+  holds: [fight, boss]
+  classic: spider nest
+- name: Hall under the webs
+  concept: A ring of giant trunks like a round hall, under a roof of webs so thick that only grey light comes through.
+  ground: Bare trampled earth
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Huntress in a cocoon
+  concept: A white cocoon standing upright like a huge egg, the angry face of an elf woman in a green hunter's hat looking out.
+  kind: person
+  skills:
+  - [Alchemy, softens the sticky silk with strong spirits and peels it off, Work]
+  - [Athletics, tears the cocoon open with both hands, Work]
+  holds: [recruit]
+  rooms: [Cocoon tree, Webbed log huts]
+  after: She stands laughing in the torn halves of the cocoon, her bow over her shoulder.
+  classic: person in a cocoon
+- name: Signpost swindler
+  concept: A sly catfolk woman in a white silk cape, turning a wooden signpost so that travellers will walk into the webs.
+  kind: person
+  skills:
+  - [Roguery, "asks her the way, and ties her to the post while she points", Talk]
+  - [Leadership, "orders her like a captain to hold the post steady, and ties her hands around it", Talk]
+  holds: [captive]
+  rooms: [Silk-covered path, Wrapped watchtower]
+  after: She hugs the signpost with both arms, her wrists roped together on its other side and her cheek against the wood, looking sour.
+  classic: tied to a post
+- name: Coins in a web
+  concept: A round web between two thin dead trees, with dozens of gold coins sticking in it like flies.
+  kind: thing
+  skills:
+  - [Nature, shakes the web with a strong gust of wind until the coins rain down, Attack]
+  - [Athletics, shakes both trees until all the coins fall down, Work]
+  holds: [gold]
+  rooms: [Sail webs, Bank of burrows]
+  after: The web hangs there torn, without a single coin in it.
+- name: Webbed luggage
+  concept: A pile of suitcases and hat boxes under thick white webs, with a small iron box in the middle.
+  kind: thing
+  skills:
+  - [Survival, cuts the webs open with a hunting knife and digs the box out, Work]
+  - [Melee, splits the webs with one stroke and pulls the box out, Attack]
+  holds: [loot box]
+  rooms: [Silk-covered path, Webbed log huts]
+  after: The webs are slit open, the suitcases lie apart, and the iron box is gone.
+- name: Ball of spider silk
+  concept: A ball of shining silver spider silk, as high as a person's chest, on a broad tree stump.
+  kind: thing
+  skills:
+  - [Tailoring, winds the silk onto spools without one knot, Work]
+  - [Lore, "knows how the old weavers found the end of the thread, and winds it off", Work]
+  holds: [material]
+  rooms: ["Weavers' glade", Sail webs]
+  after: The tree stump is bare, with one silver thread left on it.
+  classic: spider silk
+- name: Handcart of chestnuts
+  concept: A small handcart piled high with shining brown chestnuts, left behind by somebody who ran.
+  kind: thing
+  skills:
+  - [Cooking, roasts them and packs them into bags, Work]
+  - [Nature, sorts out the wormy ones and packs up the rest, Work]
+  holds: [goods]
+  rooms: [Low branch tunnel, Webbed log huts]
+  after: The handcart is empty except for a few prickly shells.
+- name: Spider with gold rings
+  concept: A fat, fluffy spider sitting on a mossy rock, with a golden ring on each of its eight legs.
+  kind: animal
+  skills:
+  - [Artistry, "plays a wild dance, and it kicks off one ring after another", Work]
+  - [Animal Handling, tickles its belly until it lets the rings be pulled off, Work]
+  holds: [valuable item]
+  rooms: [Webbed forest pond, "Weavers' glade"]
+  after: It sits on its rock looking pleased, with eight bare legs.
+- name: Frame of clean webs
+  concept: A wooden frame with fresh white webs stretched on it like cloth, and a pot of green ointment in front.
+  kind: thing
+  skills:
+  - [Doctor, "bandages everyone's wounds with clean web, which stops the blood", "Work, then all Rest"]
+  - [Spirit, "says the old healers' blessing and lays web on everyone's wounds", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Weavers' glade", Wrapped watchtower]
+  after: The wooden frame is empty, and so is the pot.
+- name: Big wooden fly
+  concept: A giant fly of painted wood with tin wings, standing on a pole, built by hunters to fool the spiders.
+  kind: thing
+  skills:
+  - [Artistry, "makes it buzz and dance, and the spiders waste their silk on it", Work]
+  - [Crafting, "winds up its wings, and the spiders waste their silk on it", Work]
+  holds: [next fight easier]
+  rooms: [Sail webs, Silk bridge gully]
+  after: The wooden fly is wrapped from head to tail in thick white silk.
+- name: Spitting spider
+  concept: A round yellow spider as big as a barrel, spraying green poison to all sides from its jaws.
+  kind: animal
+  skills:
+  - [Roguery, creeps up from behind and ties its jaws shut with silk, Walk]
+  - [Tailoring, throws a loop of thread round its jaws and pulls it tight, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Low branch tunnel, Silk bridge gully]
+  after: Its jaws are tied shut with white silk and a neat bow.
+- name: Spider at signal threads
+  concept: A grey spider in a small web between two posts, its feet on long tight threads that call all the others.
+  kind: animal
+  skills:
+  - [Ranged, shoots through the long threads one by one, Attack]
+  - [Tailoring, snips the threads so gently that nothing shakes, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Bank of burrows, Webbed forest pond]
+  after: The long threads hang down loose, and the spider looks puzzled.
+- name: Praying mantis
+  concept: A green mantis, taller than a person, with both sickle arms raised to strike.
+  kind: animal
+  skills:
+  - [Intimidation, spreads both arms wide and roars until it backs down, Angry]
+  - [Melee, knocks its sickle arms down with a heavy blow, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Cocoon tree, Webbed forest pond]
+  after: It stands there with its arms folded and its head bowed, as if praying.
+- name: Webbed forest gate
+  concept: A wooden forest gate between its two posts, held shut under layers of web as thick as blankets.
+  kind: thing
+  skills:
+  - [Magic, freezes the webs until they break like glass, Attack]
+  - [Smithing, cuts through the webs with a red-hot iron, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Silk-covered path, Low branch tunnel, Silk bridge gully]
+  after: The gate stands wide open, with a few rags of web on its posts.
+  classic: wall of web

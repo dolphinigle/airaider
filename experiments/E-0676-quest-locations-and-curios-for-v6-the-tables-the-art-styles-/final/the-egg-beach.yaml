@@ -1,0 +1,187 @@
+location: The egg beach
+enemy: Insects
+land: Waterside
+rooms:
+- name: Field of eggs
+  concept: A wide grey beach with thousands of pale eggs lying in neat rows down to the water.
+  ground: Firm grey sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: beach
+- name: Egg-crusted wreck
+  concept: A big wooden ship lying on its side, its hull covered with white eggs like barnacles.
+  ground: Wet flat sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dunes full of holes
+  concept: High dunes with long yellow grass, and round burrows in them big enough for an ox.
+  ground: Dry pale sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Quiet egg bay
+  concept: A small calm bay where round rafts of shining black eggs float close to the shore.
+  ground: Smooth grey pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Eggshell huts
+  concept: A few round huts made out of giant eggshells, with driftwood doors and crooked stovepipes.
+  ground: Trodden sand and shells
+  cover: outdoors
+  holds: [fight, curio]
+- name: Egg-hung pier
+  concept: A long old fishing pier with strings of clear jelly eggs hanging from its posts like garlands.
+  ground: A broad plank landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: White sea pillars
+  concept: Tall white chalk pillars standing in the shallow sea, with clusters of eggs on their tops like caps.
+  ground: Flat white chalk
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wet sand tunnel
+  concept: A wide round tunnel dug through dark wet sand, held up by ribs of driftwood.
+  ground: Hard wet sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Shell burrow
+  concept: A round burrow whose walls and roof are covered with thousands of pink and white seashells.
+  ground: Fine crushed shells
+  cover: indoors
+  holds: [fight, curio]
+- name: Glowing egg cave
+  concept: A low sea cave around a green pool, with eggs shining like lamps under the water.
+  ground: A smooth stone shelf
+  cover: half covered
+  holds: [fight, curio]
+- name: Great egg chamber
+  concept: A huge dome of damp sand with eggs in a spiral all the way up its walls, and one egg as big as a house.
+  ground: Packed damp sand
+  cover: indoors
+  holds: [fight, boss]
+  classic: egg chamber
+- name: Giant sand nest
+  concept: A ring of sand as high as a castle wall around a hollow full of blue eggs, open to the sea at one side.
+  ground: Smooth swept sand
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Cook in an egg
+  concept: A huge orc man in a cook's apron, stuck up to his chest in a giant cracked egg, with yolk in his hair.
+  kind: person
+  skills:
+  - [Melee, breaks the shell with one good blow, Attack]
+  - [Athletics, pulls him out by both arms with a loud pop, Work]
+  holds: [recruit]
+  rooms: [Field of eggs, Eggshell huts]
+  after: He stands laughing among the broken shells, wiping the yolk out of his hair.
+- name: Egg thief
+  concept: A sly woman in a yellow fisherman's coat, polishing a stolen blue egg beside a big open herring barrel.
+  kind: person
+  skills:
+  - [Artistry, "screeches like an angry giant wasp, and she hides in the barrel and is caught", Work]
+  - [Roguery, "creeps up, tips her into the barrel and ties her hands", Walk]
+  holds: [captive]
+  rooms: [Egg-hung pier, Eggshell huts]
+  after: She sits in the herring barrel, with only her sour face and her roped hands looking out, and a herring on her head.
+  classic: in a barrel with the head out
+- name: Egg-crusted sea chest
+  concept: An old sea chest whose lid is glued shut by a thick crust of little white eggs.
+  kind: thing
+  skills:
+  - [Mining, chips off the crust with a small pickaxe, Work]
+  - [Alchemy, loosens the crust with strong vinegar, Work]
+  holds: [gold]
+  rooms: [Egg-crusted wreck, Shell burrow]
+  after: The lid stands open, the crust is broken, and the sea chest is empty.
+  classic: treasure chest
+- name: Box among the eggs
+  concept: A waist-high heap of round speckled eggs, with a small iron box lying among them.
+  kind: thing
+  skills:
+  - [Roguery, draws the box out without one egg rolling away, Work]
+  - [Crafting, props the eggs up with driftwood and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Field of eggs, Wet sand tunnel]
+  after: The heap of eggs is as high as before, with a square hole in it.
+- name: Giant dragonfly wings
+  concept: A dead dragonfly as long as a boat, its four wings standing up from the sand, clear as glass.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the wings off along their seams and rolls them in cloth, Work]
+  - [Doctor, cuts the wings off cleanly at the joints, Work]
+  holds: [material]
+  rooms: [Quiet egg bay, White sea pillars]
+  after: Only the long blue body of the dragonfly is left, without its wings.
+- name: Tub of black caviar
+  concept: A wooden tub full of tiny, shining black eggs, with a silver spoon standing in it.
+  kind: thing
+  skills:
+  - [Cooking, salts the eggs just right and fills them into jars, Work]
+  - [Lore, "knows the finest kind, and picks it out for rich buyers", Work]
+  holds: [goods]
+  rooms: [Eggshell huts, Egg-hung pier]
+  after: The tub is empty except for a few black eggs on the spoon.
+- name: Mermaid figurehead
+  concept: A ship's wooden figurehead standing in a heap of stones, a mermaid holding a golden trident.
+  kind: thing
+  skills:
+  - [Spirit, "says a sailors' prayer, and her wooden fingers open", Attack]
+  - [Smithing, files through the iron ring that holds the trident, Work]
+  holds: [valuable item]
+  rooms: [Egg-crusted wreck, White sea pillars]
+  after: The wooden mermaid stands there with empty hands.
+- name: Boat shelter
+  concept: A small boat tipped on its side as a shelter, with dry blankets and a lit lantern under it.
+  kind: thing
+  skills:
+  - [Survival, "lights a driftwood fire and dries everyone's clothes", "Work, then all Rest"]
+  - [Tailoring, wraps everyone in blankets and mends their torn clothes, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Dunes full of holes, Egg-hung pier]
+  after: The lantern is out, and the blankets lie in a heap under the boat.
+- name: Driftwood bonfire
+  concept: A high heap of dry driftwood ready to be lit, with a bundle of torches leaning on it.
+  kind: thing
+  skills:
+  - [Magic, lights it with a fire spell and gives everyone a burning torch, Attack]
+  - [Ranged, lights it with a fire arrow and gives everyone a burning torch, Attack]
+  holds: [next fight easier]
+  rooms: [Dunes full of holes, White sea pillars]
+  after: The heap of driftwood burns high and bright, and the torches are gone.
+- name: Giant sand fleas
+  concept: A heap of rotten seaweed with biting sand fleas as big as frogs hopping all over it.
+  kind: thing
+  skills:
+  - [Nature, calls a cold wave that washes the fleas away, Attack]
+  - [Survival, smokes the fleas out with a smouldering torch, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Quiet egg bay, Egg-crusted wreck]
+  after: Only the wet heap of seaweed is left, without a single flea.
+- name: Egg watcher
+  concept: A pale man with two long insect feelers on his forehead, sitting on a stool with a big rattle to wake the eggs.
+  kind: person
+  skills:
+  - [Negotiation, promises him that nobody will touch a single egg, Talk]
+  - [Spirit, frees him from the voice of the insects in his head, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Glowing egg cave, Wet sand tunnel]
+  after: He sits there with a relieved smile, the rattle lying in his lap.
+- name: Crab in a boat
+  concept: A giant crab wearing an old rowing boat as its shell, one huge claw snapping in front of it.
+  kind: animal
+  skills:
+  - [Intimidation, stamps and roars until it hides in its boat, Angry]
+  - [Animal Handling, "knocks on the boat as crabs do, and it creeps inside", Work]
+  holds: ["danger: one injury"]
+  rooms: [Dunes full of holes, Glowing egg cave, Quiet egg bay]
+  after: The boat sits flat on the ground, with only the tips of the crab's legs showing.
+  classic: giant crab
+- name: Wall of eggs
+  concept: Grey eggs as big as barrels, piled up between two tall rocks and blocking the way.
+  kind: thing
+  skills:
+  - [Magic, lets the eggs float aside one after another, Attack]
+  - [Athletics, rolls one heavy egg after another aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Wet sand tunnel, Shell burrow, Field of eggs]
+  after: The eggs lie in two neat heaps at the rocks, with a wide path between them.

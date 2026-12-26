@@ -1,0 +1,187 @@
+location: The giant beanstalk
+enemy: Plants
+land: Mountains
+rooms:
+- name: Lifted cottage
+  concept: A small farm cottage hanging crooked in the air, lifted off its garden by a bean shoot as thick as an oak.
+  ground: Trodden garden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Foot of the beanstalk
+  concept: The foot of a beanstalk as thick as a castle tower, its green roots gripping the cliffs on both sides.
+  ground: Short mountain grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tendril bridge
+  concept: A bridge of twisted green tendrils, hanging above a deep valley between a green cliff and the beanstalk.
+  ground: A wide grassy ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Leaf stairs
+  concept: Giant round leaves growing one above the other around the green stalk, like a winding staircase in the sky.
+  ground: A broad flat leaf
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow stalk
+  concept: The inside of the stalk, round and high like a tower, its ribbed green walls glowing with sunlight.
+  ground: Soft pale fibres
+  cover: indoors
+  holds: [fight, curio]
+- name: Inside a bean pod
+  concept: A long curved room inside a giant bean pod, with a row of green beans as big as boulders.
+  ground: Smooth pale green skin
+  cover: indoors
+  holds: [fight, curio]
+- name: White bean blossoms
+  concept: White bean flowers as big as ships' sails, opening along the stalk high above the valley.
+  ground: A platform of woven stems
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cloud bean field
+  concept: White clouds as firm as snow, with long rows of bean poles as high as ships' masts growing out of them.
+  ground: Firm white cloud
+  cover: outdoors
+  holds: [fight, curio]
+  classic: clouds to walk on
+- name: Giant's doorstep
+  concept: A wooden door as high as a cliff, with a pair of muddy boots as big as houses standing beside it.
+  ground: One huge flat doorstone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant's table top
+  concept: The top of a giant's table, with a loaf like a hill, a jug like a tower and a candle as thick as a tree.
+  ground: Scrubbed wooden boards
+  cover: indoors
+  holds: [fight, curio]
+  classic: giant's table top
+- name: Giant's overgrown kitchen
+  concept: A kitchen as high as a mountain, with green bean shoots bursting in through the window and climbing over stove and shelves.
+  ground: Giant grey floor tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Crown of the beanstalk
+  concept: The very top of the beanstalk, a ring of giant leaves and white flowers with nothing but sky behind it.
+  ground: Tightly woven green shoots
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Giant's purse
+  concept: A giant's red purse as big as a bed, its brass clasp snapped shut on a gold coin as big as a plate.
+  kind: thing
+  skills:
+  - [Athletics, forces the clasp open with both arms, Work]
+  - [Mining, levers the clasp open with a pickaxe, Work]
+  holds: [gold]
+  rooms: ["Giant's table top", "Giant's doorstep"]
+  after: The brass clasp gapes wide open, and there is not one coin left in the purse.
+  classic: giant's purse
+- name: Giant's sugar bowl
+  concept: A giant's sugar bowl as high as a person's chest, with a small locked box stuck deep in the hard white sugar.
+  kind: thing
+  skills:
+  - [Mining, breaks up the hard sugar with a pickaxe, Work]
+  - [Alchemy, dissolves the sugar with a few drops from a bottle, Work]
+  holds: [loot box]
+  rooms: ["Giant's table top", "Giant's doorstep"]
+  after: There is a deep hole in the sugar, and the box is gone.
+- name: Farmer without a cow
+  concept: A strong woman in farm clothes, sitting on a milking stool with an empty cow's halter in her hands.
+  kind: person
+  skills:
+  - [Negotiation, offers her pay enough for ten new cows, Talk]
+  - [Leadership, tells her that the company needs strong arms like hers, Talk]
+  holds: [recruit]
+  rooms: [Lifted cottage, Foot of the beanstalk]
+  after: She sits there with a wide grin, her sleeves rolled up and the halter thrown over her shoulder.
+- name: Magic bean seller
+  concept: A sly catfolk man in a checked coat, sitting on a giant's ball of red yarn and counting a farmer's coins.
+  kind: person
+  skills:
+  - [Intimidation, roars at him until he holds still and is wound up in yarn, Angry]
+  - [Roguery, sneaks around him with the loose end of the yarn, Walk]
+  holds: [captive]
+  rooms: ["Giant's table top", Cloud bean field, Lifted cottage]
+  after: He sits on the ball with a sour face, wound up in red yarn from his shoulders to his knees.
+- name: Sack of magic beans
+  concept: An open sack of big beans in red, blue and gold, glowing, with a few of them hopping out.
+  kind: thing
+  skills:
+  - [Magic, calms the beans with a spell and pockets the magic ones, Work]
+  - [Lore, knows the magic beans from the painted ones and takes them, Work]
+  holds: [material]
+  rooms: [Lifted cottage, Inside a bean pod, Hollow stalk]
+  after: The sack lies flat, with three plain brown beans beside it.
+  classic: magic beans
+- name: Giant's sock
+  concept: A giant's striped woollen sock, as high as a person and stiff enough to stand, with a hole in its heel.
+  kind: thing
+  skills:
+  - [Tailoring, unravels it and winds it into balls of good wool, Work]
+  - [Crafting, cuts it up into thick warm blankets, Work]
+  holds: [goods]
+  rooms: ["Giant's doorstep", White bean blossoms]
+  after: Only the stiff toe of the sock is left, with loose threads hanging from it.
+- name: Goose with golden eggs
+  concept: A proud white goose sitting in a giant's straw-filled egg cup, with two shining golden eggs beside her.
+  kind: animal
+  skills:
+  - [Animal Handling, "strokes her neck until she dozes off, and takes the eggs", Work]
+  - [Cooking, "feeds her warm bread until she dozes off, and takes the eggs", Work]
+  holds: [valuable item]
+  rooms: [Cloud bean field, "Giant's table top"]
+  after: She sleeps in the egg cup with her head under her wing, and the golden eggs are gone.
+  classic: goose that lays golden eggs
+- name: Thimble of bean soup
+  concept: A giant's silver thimble as big as a wash tub, full to the edge with steaming bean soup.
+  kind: thing
+  skills:
+  - [Cooking, seasons the soup and fills a bowl for everyone, "Work, then all Rest"]
+  - [Doctor, stirs in strengthening herbs and feeds everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Giant's table top", "Giant's doorstep"]
+  after: The thimble is scraped clean, with a stack of empty bowls beside it.
+- name: Giant's matchbox
+  concept: A giant's matchbox as long as a bed, half open, full of red-headed matches as long as spears.
+  kind: thing
+  skills:
+  - [Survival, "gives everyone a match, for plants fear fire", Work]
+  - [Crafting, splits the matches into handy torches for everyone, Work]
+  holds: [next fight easier]
+  rooms: ["Giant's table top", Foot of the beanstalk]
+  after: The matchbox stands wide open, and there is nothing in it.
+- name: Bursting bean pod
+  concept: A swollen bean pod as tall as a person on a thick stalk, its seam cracking and hard beans pressing out like cannonballs.
+  kind: thing
+  skills:
+  - [Nature, "cuts into its stalk, so that it goes slack", Work]
+  - [Melee, "slits it open from top to bottom, and the beans just roll out", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Leaf stairs, White bean blossoms, Tendril bridge]
+  after: The pod hangs open and slack, and the beans lie in a heap at its foot.
+- name: Giant's alarm clock
+  concept: A giant's brass alarm clock, twice as high as a person, its little hammer already trembling between the two bells on top.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and breaks the little hammer off, Work]
+  - [Ranged, shoots the little hammer off, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: ["Giant's doorstep", "Giant's table top"]
+  after: The two bells stand there silent, and the little hammer between them is gone.
+- name: Giant mouse
+  concept: A grey mouse as big as a cow, up on its hind legs with its long yellow teeth bared.
+  kind: animal
+  skills:
+  - [Animal Handling, calms it with a low voice and slow hands, Talk]
+  - [Artistry, meows like a giant cat until it makes itself very small, Work]
+  holds: ["danger: one injury"]
+  rooms: [Inside a bean pod, Hollow stalk, Leaf stairs]
+  after: It sits there making itself very small, its paws folded and its teeth hidden.
+- name: Giant's garden gate
+  concept: A closed wooden garden gate between two posts, twice as high as a person, with its latch at the very top.
+  kind: thing
+  skills:
+  - [Ranged, shoots a rope over the latch and pulls it down, Attack]
+  - [Magic, lifts the latch with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Cloud bean field, Tendril bridge, Foot of the beanstalk]
+  after: The gate stands wide open between its two posts.

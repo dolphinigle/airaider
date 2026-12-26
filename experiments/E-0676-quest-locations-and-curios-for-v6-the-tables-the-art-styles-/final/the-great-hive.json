@@ -1,0 +1,459 @@
+{
+ "location": "The great hive",
+ "enemy": "Insects",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Hive doorway",
+   "concept": "A gigantic round doorway in a golden wax wall, with a wide landing ledge above an endless sea of clouds.",
+   "ground": "Broad golden wax ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Honeycomb street",
+   "concept": "A street between two golden walls as high as towers, made of hundreds of six-sided rooms.",
+   "ground": "Flat yellow wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Honey lake",
+   "concept": "A wide still lake of clear golden honey between smooth wax banks, with six-sided pillars rising out of it.",
+   "ground": "A firm wax bank",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Honeyfall",
+   "concept": "A slow, thick fall of shining honey pouring from high above into a round basin of wax.",
+   "ground": "Smooth amber-coloured wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flower store",
+   "concept": "A tall hall filled with heaps of giant fresh flowers in every colour, tulips, roses and sunflowers.",
+   "ground": "Wax under fallen petals",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pollen hills",
+   "concept": "A bright high hall with hills of soft yellow and orange pollen, like dunes under a golden roof.",
+   "ground": "Firmly packed pollen",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Unfinished comb wall",
+   "concept": "A half-built wall of fresh white wax, thin six-sided frames climbing up into the empty space above.",
+   "ground": "Clean white wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bees' bedroom",
+   "concept": "A low quiet hall with rows of six-sided beds in the walls, each filled with pink petals and soft down.",
+   "ground": "Soft felted down",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mead cellar",
+   "concept": "A dim round cellar with big wax barrels of mead in two rows, and small amber lamps between them.",
+   "ground": "Dark sticky wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old brown comb",
+   "concept": "A dark, forgotten part of the hive, with cracked brown comb, dusty empty cells and pale daylight in the cracks.",
+   "ground": "Brittle brown wax",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bees' dance hall",
+   "concept": "An enormous round dance floor under a golden dome, with ring upon ring of six-sided balconies around it.",
+   "ground": "Shining patterned wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Queen bee's hall",
+   "concept": "A splendid golden hall with a huge white wax throne on a heap of flowers, between tall fountains of honey.",
+   "ground": "Golden polished wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Singing drunk mercenary",
+   "concept": "A wolfkin woman in dented armour, sitting on the ground with a huge mead jug in her arms and singing to it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives her a spoonful of very bitter medicine",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "calls her to attention, and the old soldier in her wakes up",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Mead cellar",
+    "Honey lake"
+   ],
+   "after": "She stands up straight beside the mead jug, wide awake, one hand at her brow in a salute.",
+   "classic": "drunk mercenary"
+  },
+  {
+   "name": "Honey thief",
+   "concept": "A catfolk man with a bucket and a ladle, leaning into one big open cell in a block of golden wax.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "pushes him in and closes the cell around him with warm wax",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars like a bear, and he jumps into the cell and sticks fast",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Unfinished comb wall",
+    "Honeycomb street"
+   ],
+   "after": "He is stuck in the wax cell up to his chest, his hands tied in front of him and honey in his hair, looking sour."
+  },
+  {
+   "name": "Bee with gold baskets",
+   "concept": "A fat, furry bee as big as a sofa, dozing, the pollen baskets on its hind legs filled with gold coins.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "brushes its legs with a soft brush until all the coins fall out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up and empties both baskets with two fingers",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Pollen hills",
+    "Bees' bedroom"
+   ],
+   "after": "It dozes on with a smile, and both its leg baskets are empty."
+  },
+  {
+   "name": "Box in a tulip",
+   "concept": "A closed red tulip as tall as a person, with the corner of a small iron box looking out between its petals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "warms the tulip with a ray of sunlight until it opens",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "opens the petals one by one without tearing them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Flower store",
+    "Pollen hills"
+   ],
+   "after": "The tulip stands wide open, and there is nothing in it."
+  },
+  {
+   "name": "Glowing honeycomb",
+   "concept": "A block of honeycomb taller than a person, its pure wax glowing like a golden lamp.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "cuts it into square blocks, like fine stone",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "cuts the glowing pieces out whole, as a sculptor would",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Unfinished comb wall",
+    "Old brown comb"
+   ],
+   "after": "Only a low, crumbled foot of dull wax is left.",
+   "classic": "honeycomb"
+  },
+  {
+   "name": "Shelf of honey pots",
+   "concept": "A wooden shelf full of fat little honey pots shaped like beehives, each closed with a red cloth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes the honey and packs up the best pots",
+     "Work"
+    ],
+    [
+     "Lore",
+     "tells by its colour which flowers it came from, and packs up the finest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Mead cellar",
+    "Honeyfall"
+   ],
+   "after": "The shelf is empty, with only sticky rings where the pots stood.",
+   "classic": "beehive honey pots"
+  },
+  {
+   "name": "Sword in honey",
+   "concept": "A knight's sword with a jewelled handle, stuck deep in a block of old honey as hard and clear as amber.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls until the sword comes out with a loud smack",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "softens the honey with a few drops of strong spirits",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Honey lake",
+    "Old brown comb"
+   ],
+   "after": "The block of honey stands there with a narrow slit in its top, and the sword is gone."
+  },
+  {
+   "name": "Barrel of healing honey",
+   "concept": "An open barrel full of softly shining healing honey, with a long wooden honey spoon in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "spreads the honey on everyone's wounds and bandages them",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "stirs it into hot milk and gives everyone a cup",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Honeyfall",
+    "Mead cellar"
+   ],
+   "after": "The barrel is scraped clean, and the honey spoon lies across it.",
+   "classic": "barrel of healing honey"
+  },
+  {
+   "name": "Giant bee smoker",
+   "concept": "A waist-high copper can with a spout and leather bellows, which beekeepers use to make bees sleepy with smoke.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "fills it with damp hay and lights it",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "mends the bellows and gets the old fire going again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Hive doorway",
+    "Old brown comb"
+   ],
+   "after": "Thick white smoke pours out of its spout."
+  },
+  {
+   "name": "Ball of angry bees",
+   "concept": "A buzzing ball of angry bees, each as big as a fist, clinging to the top of a wax pillar.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "dances the bees' own dance, which tells them of fresh flowers far away",
+     "Work"
+    ],
+    [
+     "Nature",
+     "throws a bunch of sweet clover far away, and they all fly after it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Honeycomb street",
+    "Flower store"
+   ],
+   "after": "The wax pillar stands there bare, without a single bee."
+  },
+  {
+   "name": "Bee with a trumpet flower",
+   "concept": "A round bee holding a big white trumpet flower to its mouth, ready to blow the alarm.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Ranged",
+     "shoots a lump of wax right into the flower",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "sneaks up and stuffs a lump of wax into the flower",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hive doorway",
+    "Flower store"
+   ],
+   "after": "A lump of yellow wax fills the flower, and the bee puffs its cheeks in vain."
+  },
+  {
+   "name": "Bee on guard",
+   "concept": "A big stern bee with a black helmet-like head, standing guard with its back turned and its long sting drawn like a sword.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Alchemy",
+     "sprays everyone with the smell of the hive, and it takes them for bees",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "hums the greeting of the bees, and it lets friends pass",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Bees' bedroom",
+    "Hive doorway"
+   ],
+   "after": "It stands politely aside, its sting pulled in and one leg raised in a greeting."
+  },
+  {
+   "name": "Sealed wax door",
+   "concept": "A six-sided door of thick yellow wax in its frame, sealed shut all the way round.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "melts a wide hole through it with a warm flame",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "breaks a wide hole through it with a hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Honeycomb street",
+    "Honeyfall",
+    "Old brown comb"
+   ],
+   "after": "The wax door has a wide hole in it, big enough to walk through."
+  }
+ ]
+}

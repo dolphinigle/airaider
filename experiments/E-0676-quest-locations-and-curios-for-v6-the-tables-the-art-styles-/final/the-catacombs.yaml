@@ -1,0 +1,186 @@
+location: The catacombs
+enemy: Skeletons
+land: Caves
+rooms:
+- name: Stairs below the city
+  concept: The foot of a narrow winding stair in a low stone room, with an iron gate and small lamps in the wall.
+  ground: Damp flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of skulls
+  concept: A long tunnel whose wall is nothing but skulls, stacked in neat rows from the ground to the roof.
+  ground: Beaten grey clay
+  cover: indoors
+  holds: [fight, curio]
+  classic: wall of skulls
+- name: Shelf grave tunnel
+  concept: A high, narrow tunnel in brown rock, with row above row of long empty graves cut into it like shelves.
+  ground: Dusty brown rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Crossing of five tunnels
+  concept: A round vault where five dark tunnels meet, the mouth of each framed with a different pattern of bones.
+  ground: Worn round paving
+  cover: indoors
+  holds: [fight, curio]
+- name: Bone sorting room
+  concept: A brick workroom with big bins of sorted bones, skulls here and ribs there, and ladders against the high shelves.
+  ground: Swept red bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Mushroom tunnel
+  concept: A long tunnel with beds of white mushrooms in neat rows, between low walls of stacked thigh bones.
+  ground: Dark garden soil
+  cover: indoors
+  holds: [fight, curio]
+- name: Fallen street
+  concept: A big hole in the roof where a street has fallen in, with a bent lamp post and daylight pouring down.
+  ground: Cracked paving stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Old stone quarry
+  concept: A wide, low quarry under the city, its roof held up by thick pillars of rough yellow stone.
+  ground: Pale stone dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Catacomb spring
+  concept: A square pool of clear green water under low arches, with steps leading down to it and little oil lamps.
+  ground: Wet limestone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Bone garland gallery
+  concept: A pretty vaulted gallery decorated as if for a feast, but every garland, star and lamp in it is made of bones.
+  ground: White stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Dome of candle skulls
+  concept: A round domed hall covered with skulls to the very top, with a small candle burning in every one of them.
+  ground: Smooth grey stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Bone organ hall
+  concept: A very high vault with a giant organ built of bones, its pipes rising up into the dark.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Skulls with coin eyes
+  concept: A pillar of stacked skulls, higher than a person, with a gold coin in every eye.
+  kind: thing
+  skills:
+  - [Spirit, "asks the dead for a gift, and the coins drop out one by one", Work]
+  - [Roguery, plucks the coins out so gently that nobody wakes, Work]
+  holds: [gold]
+  rooms: [Crossing of five tunnels, Bone garland gallery]
+  after: All the skulls look out of dark, empty eyes.
+- name: Giant skull with a keyhole
+  concept: The skull of a giant, as high as a person, with an iron keyhole in its forehead and a small box behind its teeth.
+  kind: thing
+  skills:
+  - [Smithing, files a key that fits, Work]
+  - [Crafting, finds the hidden hinges of the jaw and unscrews them, Work]
+  holds: [loot box]
+  rooms: [Shelf grave tunnel, Old stone quarry]
+  after: The giant jaw hangs open, and there is nothing behind the teeth.
+  classic: keyhole in a giant skull
+- name: Man in a red tangle
+  concept: An elf man in traveller's clothes, sitting hopelessly tangled up in the long red thread that should have led him out.
+  kind: person
+  skills:
+  - [Tailoring, finds the end of the thread and winds it all up, Work]
+  - [Athletics, runs around him with the end of the thread until he is free, Work]
+  holds: [recruit]
+  rooms: [Crossing of five tunnels, Old stone quarry]
+  after: He sits there free and smiling, with a big neat ball of red thread in his lap.
+- name: Necromancer choosing skulls
+  concept: A pale woman in a black robe, sitting beside a basket of skulls and knocking on one of them like on a melon.
+  kind: person
+  skills:
+  - [Roguery, creeps up and pulls her own skull bag over her head, Walk]
+  - [Magic, "makes the skull in her hands say hello, and ties her up in her fright", Attack]
+  holds: [captive]
+  rooms: [Wall of skulls, Bone sorting room]
+  after: She sits beside the basket with a cloth bag tied over her head and her roped hands in her lap.
+  classic: hood over the head
+- name: Glowing green bones
+  concept: A stone trough full of old bones that glow bright green in the dark.
+  kind: thing
+  skills:
+  - [Alchemy, grinds them into glowing powder and seals it in jars, Work]
+  - [Mining, crushes them with a hammer and sifts out the glowing grains, Work]
+  holds: [material]
+  rooms: [Bone sorting room, Catacomb spring]
+  after: The trough is dark and empty, with a little grey dust in it.
+- name: Coffin of mushrooms
+  concept: An open wooden coffin on two trestles, filled with dark earth and fat white mushrooms.
+  kind: thing
+  skills:
+  - [Cooking, picks the tasty ones and strings them up to dry, Work]
+  - [Nature, cuts the ripe ones and packs them in moss, Work]
+  holds: [goods]
+  rooms: [Shelf grave tunnel, Mushroom tunnel]
+  after: Only dark earth with little white stumps is left in the coffin.
+- name: Jewelled skeleton
+  concept: The skeleton of a very rich lady on a stone chair, covered from head to foot with golden lace, pearls and rubies.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the golden lace stitch by stitch, Work]
+  - [Lore, knows how such ladies were dressed for the grave and undoes the right clasps, Work]
+  holds: [valuable item]
+  rooms: [Wall of skulls, Bone garland gallery]
+  after: She sits on the stone chair in a plain grey dress, without a single jewel.
+- name: Skeleton doctor
+  concept: A skeleton in a white doctor's coat with a big bag of bandages, delighted to meet patients who still have skin.
+  kind: person
+  skills:
+  - [Doctor, "bandages everyone together with him, as one doctor with another", Work]
+  - [Negotiation, "lets him count everyone's bones, and he treats them for free", Talk]
+  holds: [heals the squad]
+  rooms: [Stairs below the city, Catacomb spring]
+  after: He waves happily, and his big bag is empty.
+- name: Headless skeleton
+  concept: A skeleton without a head, kneeling at a crate of skulls and feeling around in it for its own.
+  kind: person
+  skills:
+  - [Lore, "knows its skull by the old teeth, and it shows where the others hide", Work]
+  - [Crafting, "fixes its skull on with a peg, and it shows where the others hide", Work]
+  holds: [next fight easier]
+  rooms: [Bone sorting room, Fallen street]
+  after: It kneels at the crate with its skull back on and points the way with a big grin.
+- name: Rats with knotted tails
+  concept: A heap of furious black rats biting in all directions, their long tails tied together in one big knot.
+  kind: animal
+  skills:
+  - [Tailoring, undoes the knot with two knitting needles, Work]
+  - [Animal Handling, calms them one by one and pulls tail after tail free, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Stairs below the city, Mushroom tunnel]
+  after: The rats sit side by side with free tails, quietly cleaning their whiskers.
+  classic: rats
+- name: Shouting skulls
+  concept: A wooden shelf on four legs with nine skulls on it, all shouting at once that somebody is here.
+  kind: person
+  skills:
+  - [Cooking, glues their teeth together with hot toffee, Work]
+  - [Intimidation, roars until they do not dare to say another word, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Wall of skulls, Shelf grave tunnel]
+  after: All nine skulls are silent, with their jaws pressed tightly together.
+- name: Bone spider
+  concept: A spider as big as a horse, put together from skulls and long arm bones, with its sharp front legs raised.
+  kind: thing
+  skills:
+  - [Ranged, shoots out the skull in the middle that holds it together, Attack]
+  - [Melee, knocks its legs away from under it, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Fallen street, Old stone quarry]
+  after: It has fallen apart into a still heap of bones.
+- name: Heap of fallen skulls
+  concept: A high heap of skulls and bones that has slid down across the way.
+  kind: thing
+  skills:
+  - [Mining, digs a path through the middle and piles the bones up on both sides, Work]
+  - [Artistry, "stacks the skulls into two pretty walls, as the old monks did", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Crossing of five tunnels, Mushroom tunnel, Catacomb spring]
+  after: The skulls stand in two neat walls with a clear path between them.

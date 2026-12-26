@@ -1,0 +1,466 @@
+{
+ "location": "The pharaoh's tomb",
+ "enemy": "Skeletons",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Door in the red cliff",
+   "concept": "A square stone doorway cut into a red desert cliff, with wide steps half buried in drifted sand.",
+   "ground": "Firm golden sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Court of flower pillars",
+   "concept": "A roofless court with thick pillars shaped like bundles of flowers, and sand piled up between them.",
+   "ground": "Sandy limestone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted tomb hall",
+   "concept": "A long hall whose walls are painted all over with bright pictures of gods, boats and harvests.",
+   "ground": "Smooth pale stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "painted tomb hall"
+  },
+  {
+   "name": "Cat mummy room",
+   "concept": "A narrow room with hundreds of little cat mummies standing on stone shelves up to the ceiling.",
+   "ground": "Dusty yellow tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of animal gods",
+   "concept": "A high dark hall with a row of giant stone gods with the heads of a falcon, a jackal, a cat and a ram.",
+   "ground": "Polished black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Starry ceiling room",
+   "concept": "A wide, low room with a deep blue ceiling full of golden stars, held up by slim painted pillars.",
+   "ground": "Blue glazed tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Royal furniture room",
+   "concept": "A storeroom stacked to the ceiling with golden beds, chairs, feather fans and chariot wheels.",
+   "ground": "Rough swept rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel of giant coffins",
+   "concept": "A long tunnel with a row of side rooms, each holding one black stone coffin as big as a wagon.",
+   "ground": "Packed brown sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water steps",
+   "concept": "A square pool deep inside the rock, with steps leading down into blue water between carved stone reeds.",
+   "ground": "Wet sandstone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sand-filled stairway",
+   "concept": "A grand stairway half drowned in sand, with sunlight falling on it through a hole high above.",
+   "ground": "Smooth drifted sand",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hidden treasure chamber",
+   "concept": "A secret chamber heaped with golden statues, chests, necklaces and a whole golden boat.",
+   "ground": "Pale stone dusted gold",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pharaoh's burial chamber",
+   "concept": "A golden chamber with a giant coffin shaped like a sleeping king, between four golden goddesses with spread wings.",
+   "ground": "Shining golden tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Wooden tomb servants",
+   "concept": "Three painted wooden servants, each half as tall as a person, holding up plates heaped with gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "takes out the pegs that would make them move, and then the coins",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "slides the coins off so softly that the figures do not wake",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Painted tomb hall",
+    "Royal furniture room"
+   ],
+   "after": "They still stand there, and their plates are empty."
+  },
+  {
+   "name": "Stone beetle with a box",
+   "concept": "A big beetle of blue stone, as high as a waist, holding a small locked box tightly between its front legs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "drives wedges between its legs until they spread",
+     "Work"
+    ],
+    [
+     "Magic",
+     "commands the stone legs to open",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Court of flower pillars",
+    "Hall of animal gods"
+   ],
+   "after": "Its front legs are spread wide, and the box is gone."
+  },
+  {
+   "name": "Woman under a pillar",
+   "concept": "A big, strong orc woman bent under a fallen stone pillar, holding it up on her shoulders with her last strength.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "takes half of the weight, and they throw it off together",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "sets a strong beam under it, so that she can step out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Court of flower pillars",
+    "Sand-filled stairway"
+   ],
+   "after": "The pillar lies on the ground, and she stands behind it, laughing and showing her muscles."
+  },
+  {
+   "name": "Mummy maker",
+   "concept": "A bald man in a leopard skin, sitting on a stool with a heap of bandages and measuring the squad with his eyes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "asks to be shown how to wrap a mummy, and practises on him",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at him to sit still, and wraps him up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Cat mummy room",
+    "Starry ceiling room"
+   ],
+   "after": "He sits on the stool wrapped in his own bandages from his neck to his toes, only his sour face looking out.",
+   "classic": "wrapped in bandages like a mummy"
+  },
+  {
+   "name": "Mummy jars",
+   "concept": "Four stone jars with the heads of a man, a jackal, a baboon and a falcon, golden resin oozing out under the lids.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "warms the rare resin and pours it into flasks",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "knows what else is in such jars, and takes out only the resin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Cat mummy room",
+    "Tunnel of giant coffins"
+   ],
+   "after": "The four jars stand open and empty, with their animal heads beside them.",
+   "classic": "canopic jars"
+  },
+  {
+   "name": "Pharaoh's hundred sandals",
+   "concept": "A long wooden rack with a hundred pairs of fine sandals, for a king who never wanted to go barefoot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the straps and ties the sandals together in pairs",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "fixes the loose golden buckles and packs them all up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Starry ceiling room",
+    "Royal furniture room"
+   ],
+   "after": "The long rack is empty except for one old sandal."
+  },
+  {
+   "name": "Sleepy mummy",
+   "concept": "A yawning mummy sitting up in its painted coffin, hugging a golden mask like a pillow.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "hums a lullaby that is as old as the mummy",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "gives it a cup of hot milk with honey",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Starry ceiling room",
+    "Tunnel of giant coffins"
+   ],
+   "after": "It sits in the coffin fast asleep, its chin on its chest and its arms empty.",
+   "classic": "mummy's coffin"
+  },
+  {
+   "name": "Pharaoh's ointments",
+   "concept": "A small chest on carved lion feet, standing open, full of white stone pots of sweet-smelling ointment.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "rubs the right ointment on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "mixes the old pots into one strong healing cream for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Royal furniture room",
+    "Water steps"
+   ],
+   "after": "The chest stands open with only empty white pots in it."
+  },
+  {
+   "name": "Pharaoh's crown and beard",
+   "concept": "A wooden head on a stand, wearing a striped headcloth, a tall crown and a long false beard.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "puts it all on and plays the king so well that the guards bow",
+     "Work"
+    ],
+    [
+     "Lore",
+     "puts it all on and speaks the king's old words, and the guards obey",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Painted tomb hall",
+    "Hall of animal gods"
+   ],
+   "after": "The wooden head stands there bald and without a beard."
+  },
+  {
+   "name": "Curse tablet",
+   "concept": "A black stone tablet as high as a person, its carved signs glowing red and smoke creeping out of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the curse aloud backwards, and it is undone",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "breaks the curse with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Door in the red cliff",
+    "Painted tomb hall"
+   ],
+   "after": "The carved signs are dull and grey, and the smoke is gone.",
+   "classic": "tomb curse tablet"
+  },
+  {
+   "name": "Crying cat mummy",
+   "concept": "The mummy of a cat as big as a wolf, sitting with its head thrown back and crying loudly for its supper.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its bandaged ears until it purrs",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "fries it a whole pan of fish",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Cat mummy room",
+    "Hall of animal gods"
+   ],
+   "after": "It lies curled up with closed eyes and purrs."
+  },
+  {
+   "name": "Skeleton camel",
+   "concept": "The skeleton of a camel with a rotten saddle, stretching out its long neck to bite whoever comes near.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "holds out a fresh thorn branch, and it kneels down to chew",
+     "Work"
+    ],
+    [
+     "Survival",
+     "takes its halter and makes it kneel, as caravan guides do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Door in the red cliff",
+    "Court of flower pillars",
+    "Sand-filled stairway"
+   ],
+   "after": "It kneels on the ground with its neck down, chewing in peace."
+  },
+  {
+   "name": "Golden door with a knot",
+   "concept": "A golden double door in its own frame, the handles tied together with thick rope in one enormous knot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the right loop and undoes the knot",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts the knot in two with one stroke",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "cuts the rope with a sharp arrow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tunnel of giant coffins",
+    "Water steps",
+    "Sand-filled stairway"
+   ],
+   "after": "Both golden doors stand wide open, with the loose rope on the ground."
+  }
+ ]
+}

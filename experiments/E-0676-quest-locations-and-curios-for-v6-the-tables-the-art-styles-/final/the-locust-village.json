@@ -1,0 +1,459 @@
+{
+ "location": "The locust village",
+ "enemy": "Insects",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Road of bare trees",
+   "concept": "A village road between two rows of leafless trees, with drifts of dead locusts along the fences.",
+   "ground": "Packed dry dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Eaten cornfield",
+   "concept": "A wide field of bare corn stalks, thousands of thin sticks without one leaf or cob.",
+   "ground": "Dry brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "cornfield"
+  },
+  {
+   "name": "Roofless village square",
+   "concept": "A village square with a stone well, among cottages whose thatched roofs are eaten down to the beams.",
+   "ground": "Flat grey cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pond of drowned locusts",
+   "concept": "A round village pond covered from edge to edge with drowned locusts, among willows without a single leaf.",
+   "ground": "A dry muddy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Empty granary",
+   "concept": "A high wooden granary with its bins all empty, thin sunbeams falling through hundreds of small holes.",
+   "ground": "Swept bare boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pickle cellar",
+   "concept": "A low stone cellar with shelves full of jars, lit by one lamp, the cracks of its hatch stuffed with rags.",
+   "ground": "Cool stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Peeled orchard",
+   "concept": "Rows of apple trees eaten so bare that even their bark is gone, standing there as white as bones.",
+   "ground": "Bare grey soil",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Church without benches",
+   "concept": "A small whitewashed church with a coloured window, where only the iron feet of the benches are left.",
+   "ground": "Plain stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Torn net garden",
+   "concept": "A large vegetable garden under nets on poles, all of them bitten into rags.",
+   "ground": "Raked empty soil",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Farmhouse without walls",
+   "concept": "A farmhouse with its plank walls eaten away, so that the stove, the beds and the stairs stand in the open.",
+   "ground": "Clay kitchen tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barn of dead locusts",
+   "concept": "A gigantic barn with dead locusts piled against its walls up to the hayloft, golden dust in the air.",
+   "ground": "Threshing floor of clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Locusts' feeding hill",
+   "concept": "A bare hill with a mountain of chewed carts, doors, fences and church benches piled up on its top.",
+   "ground": "Bare stony earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Farmer in a harness",
+   "concept": "A huge wolfkin farmer sitting in the harness of his own plough, staring sadly at his empty hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that he can fight the locusts instead of feeding them",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him good pay until his land is green again",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Torn net garden",
+    "Eaten cornfield"
+   ],
+   "after": "He stands beside the plough with a broad smile, the harness thrown over his shoulder and his sleeves rolled up."
+  },
+  {
+   "name": "Greedy seed dealer",
+   "concept": "A smug woman in a fine green coat, sitting on a wheelbarrow full of seed sacks and biting on a gold coin.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "reads her account book aloud, and she cannot talk her way out",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to sit still while she is tied up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Empty granary",
+    "Roofless village square"
+   ],
+   "after": "She sits in the wheelbarrow, stuffed up to her neck into one of her own sacks and roped to the handles.",
+   "classic": "tied up in a wheelbarrow"
+  },
+  {
+   "name": "Mayor buying locusts",
+   "concept": "A tired mayor at a small table with a heap of gold coins, a big empty basket for dead locusts beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "fills the whole basket in no time",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots enough locusts out of the air to fill the basket",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Roofless village square",
+    "Road of bare trees"
+   ],
+   "after": "He smiles at a basket full of dead locusts, and his table is bare."
+  },
+  {
+   "name": "Bed without a mattress",
+   "concept": "A brass bed eaten down to its bare metal springs, with the small iron box that was hidden in the mattress stuck between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through a few springs with strong pincers",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fishes the box out from between the springs with a bent hook",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Farmhouse without walls",
+    "Roofless village square"
+   ],
+   "after": "Only the bare brass bed with its springs is left, and the box is gone."
+  },
+  {
+   "name": "Dead giant locust",
+   "concept": "A dead locust as big as a horse lying on its belly, its long jumping legs as hard and shiny as steel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the steely legs off with an iron saw",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "cuts the steely legs off cleanly at the joints",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Pond of drowned locusts",
+    "Peeled orchard"
+   ],
+   "after": "The dead locust lies there without its two long jumping legs."
+  },
+  {
+   "name": "Barrel of pickles",
+   "concept": "An open barrel full of sour green pickles, the only food that the locusts did not want.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes the pickles and fills the good ones into jars",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours on fresh vinegar, so that they keep, and fills them into jars",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Pickle cellar",
+    "Farmhouse without walls"
+   ],
+   "after": "The barrel holds only green water and one last pickle."
+  },
+  {
+   "name": "Eaten painting",
+   "concept": "A heavy, carved golden frame on an easel, with only a few rags of its painting left.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "knows the famous carver, and takes the frame apart without a scratch",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "takes out the hidden pins and folds the frame together",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Farmhouse without walls",
+    "Church without benches"
+   ],
+   "after": "The easel is bare, with a few painted rags at its foot."
+  },
+  {
+   "name": "Old cook with soup",
+   "concept": "An old woman in a white apron, sitting beside a big steaming pot of turnip soup with a ladle in her hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "helps her to season the soup, and she fills a bowl for everyone",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "praises the smell so nicely that she fills a bowl for everyone",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Pickle cellar",
+    "Church without benches"
+   ],
+   "after": "She sits beside the empty pot with her hands folded on her belly and a proud smile.",
+   "classic": "old cook with hot soup"
+  },
+  {
+   "name": "Rack of giant swatters",
+   "concept": "A wooden rack with a row of giant fly swatters, woven from willow, with handles as long as spears.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "picks the best ones and shows everyone the right swing",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "mends the broken ones and gives one to everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Torn net garden",
+    "Empty granary"
+   ],
+   "after": "The wooden rack is empty."
+  },
+  {
+   "name": "Locusts on a cart",
+   "concept": "A farm cart covered all over with fat locusts, which bite and spit at everything that comes near.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "beats two pans together until the whole swarm flies off",
+     "Work"
+    ],
+    [
+     "Nature",
+     "rubs the cart with bitter wormwood until they all leave",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Road of bare trees",
+    "Pond of drowned locusts"
+   ],
+   "after": "The cart stands there chewed and bare, without a single locust."
+  },
+  {
+   "name": "Fiddling grasshopper",
+   "concept": "A green grasshopper as tall as a person, rubbing its long legs like a fiddle to call the swarm.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Cooking",
+     "smears its legs with butter",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "paints its legs with slippery oil",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Peeled orchard",
+    "Pond of drowned locusts"
+   ],
+   "after": "It goes on fiddling with shiny, slippery legs, and looks puzzled that there is no sound."
+  },
+  {
+   "name": "Moving scarecrow",
+   "concept": "A scarecrow whose coat is bulging with live locusts, its straw arm swinging a rusty sickle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the straw hand off, and the swarm leaves its coat in fright",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "makes a loud bang, and the swarm leaves its coat in fright",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Eaten cornfield",
+    "Torn net garden"
+   ],
+   "after": "The scarecrow hangs limp and thin on its pole, the sickle on the ground.",
+   "classic": "scarecrow that moves"
+  },
+  {
+   "name": "Drift of dead locusts",
+   "concept": "A drift of dead locusts, higher than a person, blocking the way between two stone gateposts.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "shovels a path through them",
+     "Work"
+    ],
+    [
+     "Magic",
+     "blows them aside with a whirlwind",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Road of bare trees",
+    "Torn net garden",
+    "Roofless village square"
+   ],
+   "after": "The two gateposts stand free, with a clear path between two heaps of dead locusts."
+  }
+ ]
+}

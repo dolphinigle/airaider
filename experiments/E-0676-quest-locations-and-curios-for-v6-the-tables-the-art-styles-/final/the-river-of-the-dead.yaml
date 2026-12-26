@@ -1,0 +1,186 @@
+location: The river of the dead
+enemy: Skeletons
+land: Otherworld
+rooms:
+- name: Road of grey dust
+  concept: A wide road across an empty grey plain, lined with crooked iron lanterns, with a black river at its end.
+  ground: Soft grey dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black river shore
+  concept: A wide black river without a single wave, its far shore lost in mist under a grey sky.
+  ground: Small grey pebbles
+  cover: outdoors
+  holds: [fight, curio]
+  classic: river of the dead
+- name: Old ferry pier
+  concept: A long stone pier with steps down to the water, and rows of empty black boats tied up along it.
+  ground: Worn pier stones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: ferry landing
+- name: Little stone towers
+  concept: A flat shore covered with thousands of small towers of stacked stones, left there by the dead.
+  ground: Flat grey slate
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ferrymen's huts
+  concept: Crooked black huts on stilts at the water's edge, hung with lanterns, nets and long oars.
+  ground: Tarred wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of waiting benches
+  concept: A long open hall of grey pillars with endless rows of benches, for everyone who waits for a boat.
+  ground: Dusty grey tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: White willow wood
+  concept: A wood of white leafless willows, with grey ribbons and scarves tied to all their hanging branches.
+  ground: Pale dry grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boat graveyard
+  concept: Old ferry boats piled up as high as houses, grey and broken, with lanterns still hanging from some of them.
+  ground: Grey river sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Half a bridge
+  concept: A gigantic stone bridge that runs out over the black river and ends in the air halfway across.
+  ground: Smooth black rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boat builder's cave
+  concept: A dark cave with half-built black boats on wooden frames, lit by pots of glowing coals.
+  ground: Black wood shavings
+  cover: indoors
+  holds: [fight, curio]
+- name: Skull cliff
+  concept: A cliff shaped like a giant skull, with the black river pouring out between its teeth.
+  ground: Flat wet rock
+  cover: outdoors
+  holds: [fight, boss]
+- name: Great black ferry
+  concept: The deck of a giant black ferry with a hundred lanterns, tall racks of oars and a throne of bones at its end.
+  ground: Broad black planks
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Freezing diver
+  concept: A skeleton in a striped bathing suit, shivering beside a bucket of gold coins that it has dived out of the river.
+  kind: person
+  skills:
+  - [Tailoring, "sews it a thick blanket with sleeves, and it pays with the coins", Work]
+  - [Negotiation, trades it a woolly blanket for the whole bucket, Talk]
+  holds: [gold]
+  rooms: [Black river shore, Half a bridge]
+  after: It stands wrapped in a thick blanket beside its empty bucket.
+- name: Fishing rod with a box
+  concept: A long fishing rod in an iron stand, bent deeply under a small locked box that hangs dripping on its hook.
+  kind: thing
+  skills:
+  - [Survival, "winds the line in slowly, so that it does not break", Work]
+  - [Athletics, jumps up and pulls the box off the hook, Work]
+  holds: [loot box]
+  rooms: [Old ferry pier, "Ferrymen's huts"]
+  after: The fishing rod stands straight, with nothing on its hook.
+- name: Harper with broken strings
+  concept: An elf woman in a green dress, who came to sing a friend back to life, sitting on a stone with a broken harp.
+  kind: person
+  skills:
+  - [Crafting, puts new strings on the harp and tightens the pegs, Work]
+  - [Artistry, strings the harp again and tunes it for her, Work]
+  holds: [recruit]
+  rooms: [Hall of waiting benches, White willow wood]
+  after: She sits on the stone and plays the mended harp with closed eyes and a smile.
+- name: Coin thief
+  concept: A wolfkin woman with wet sleeves, kneeling at a big stone bowl and stealing the ferry coins of the dead.
+  kind: person
+  skills:
+  - [Ranged, throws an old cork ring over her arms from ten steps away, Attack]
+  - [Roguery, creeps up and pushes an old cork ring down over her arms, Walk]
+  holds: [captive]
+  rooms: [Old ferry pier, Hall of waiting benches]
+  after: She kneels at the full bowl, a cork life ring stuck tightly around her arms, her wrists roped and her face sour.
+- name: Basket of glowing eels
+  concept: A wicker basket full of long black eels, whose skin flickers with blue light like a thunderstorm.
+  kind: thing
+  skills:
+  - [Cooking, skins the eels as if for supper and keeps the glowing skins, Work]
+  - [Alchemy, draws the blue light out of them into a bottle, Work]
+  holds: [material]
+  rooms: ["Ferrymen's huts", Boat graveyard]
+  after: The wicker basket is dark, wet and empty.
+- name: Half-built ferry boat
+  concept: A small black boat on a wooden frame, only half built, full of good planks, copper nails and tools.
+  kind: thing
+  skills:
+  - [Crafting, picks out the good planks and ties them up, Work]
+  - [Smithing, straightens the copper nails and packs up the tools, Work]
+  holds: [goods]
+  rooms: [Boat graveyard, "Boat builder's cave"]
+  after: Only the bare ribs of the boat are left on the frame.
+- name: Queen who will not go
+  concept: A skeleton queen in rags of silk, sitting on her travel trunk and clutching her golden crown, which may not come along.
+  kind: person
+  skills:
+  - [Nature, "weaves her a crown of white flowers, which may come along", Work]
+  - [Tailoring, "sews her a crown of white silk flowers, which may come along", Work]
+  holds: [valuable item]
+  rooms: [Road of grey dust, Black river shore, Hall of waiting benches]
+  after: She sits on her trunk with her hands in her lap, proudly wearing a crown of white flowers.
+- name: Basket of sunlight
+  concept: An iron basket on a post with a ball of warm golden sunlight in it, the only sunshine on this shore.
+  kind: thing
+  skills:
+  - [Magic, makes it shine like a summer day while everyone rests, "Work, then all Rest"]
+  - [Spirit, "spreads its warm light over everyone's wounds", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Road of grey dust, Little stone towers]
+  after: Only one small golden spark is left in the iron basket.
+- name: Ferrymen's cloaks
+  concept: A wooden rack with a row of long black hooded cloaks and lanterns, left there by the ferrymen.
+  kind: thing
+  skills:
+  - [Lore, "dresses everyone up and teaches them the ferrymen's greeting, which the dead obey", Work]
+  - [Artistry, dresses everyone up and teaches them to glide along like ferrymen, Work]
+  holds: [next fight easier]
+  rooms: ["Ferrymen's huts", "Boat builder's cave"]
+  after: The wooden rack is bare.
+- name: Pushing queue
+  concept: Five skeletons with suitcases, pushing and shoving in one thick crowd with sharp elbows, each wanting the first boat.
+  kind: person
+  skills:
+  - [Leadership, lines them up by the year in which they died, Talk]
+  - [Intimidation, roars until nobody dares to push any more, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Road of grey dust, Black river shore, Old ferry pier]
+  after: They stand in one neat line, each with a suitcase in its hand.
+- name: Skeleton afraid of water
+  concept: A skeleton clinging to a mooring post with its arms and legs, screaming that it will not get into any boat.
+  kind: person
+  skills:
+  - [Leadership, talks to it calmly until it has found its courage, Talk]
+  - [Doctor, gives it drops against seasickness, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Boat graveyard, Half a bridge]
+  after: It stands beside the post with its chin up and one bony thumb raised.
+- name: Death at a chessboard
+  concept: Death in a black cloak, sitting at a small chess table and sharpening his scythe until somebody plays against him.
+  kind: person
+  skills:
+  - [Lore, beats him with a very old opening, Work]
+  - [Negotiation, talks him into calling it a draw, Talk]
+  holds: ["danger: one injury"]
+  rooms: [Little stone towers, White willow wood]
+  after: He sits at the chess table scratching his skull, with the scythe lying on the ground.
+  classic: Death at a chessboard
+- name: Ferryman who wants a coin
+  concept: A tall hooded ferryman barring the way with a long oar, one bony hand held out for a coin.
+  kind: person
+  skills:
+  - [Smithing, hammers a brass button into a shining coin for him, Work]
+  - [Roguery, pulls a coin out of his own hood and pays him with it, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Old ferry pier, White willow wood, Half a bridge]
+  after: He stands aside with his oar upright, his bony hand closed around a coin.
+  classic: ferryman who wants a coin

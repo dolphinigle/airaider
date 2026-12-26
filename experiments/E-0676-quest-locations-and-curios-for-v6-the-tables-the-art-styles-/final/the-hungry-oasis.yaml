@@ -1,0 +1,186 @@
+location: The hungry oasis
+enemy: Plants
+land: Wastes
+rooms:
+- name: Dune of lost bags
+  concept: A high yellow dune with a trail of dropped bags, boots and hats leading down to a green thicket.
+  ground: Firm yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Flytrap hedge
+  concept: A long hedge of giant flytraps growing out of the sand, their red mouths wide open.
+  ground: Flat hot sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jug plant grove
+  concept: Meat-eating plants like huge green jugs with lids, each as high as a house.
+  ground: Sand and dry leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sticky dew field
+  concept: A wide field of red stalks with sticky drops that sparkle in the sun like glass beads.
+  ground: Cracked dry clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Eaten caravan
+  concept: A caravan of wagons and tents stuck halfway inside huge closed leaves.
+  ground: Trampled sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Spat-out heap
+  concept: A hill of armour, saddles, boots and cooking pots that the plants could not digest.
+  ground: Bare stony ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: Plant keepers' huts
+  concept: Round mud huts with a row of big feeding tubs, long forks and meat hooks in front of their walls.
+  ground: Swept red clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Old caravan inn
+  concept: The ruin of a caravan inn, the arches of its courtyard full of creepers with small red mouths.
+  ground: Worn stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Inside a closed leaf
+  concept: The inside of a giant trap, with two glowing red walls and long thorns crossed like bars overhead.
+  ground: A firm red leaf
+  cover: indoors
+  holds: [fight, curio]
+- name: Blue oasis pool
+  concept: A clear blue pool with palms and bright flowers around it, much too pretty to be safe.
+  ground: Fine white sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Feeding arena
+  concept: A round sandy pit with giant flytraps standing all around it, like the crowd of an arena.
+  ground: Raked yellow sand
+  cover: outdoors
+  holds: [fight, boss]
+- name: Mother plant
+  concept: A plant as big as a castle in the middle of a green pool, its red mouth open to the sky.
+  ground: A broad sandy shore
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Plant with stomach ache
+  concept: A fat jug-shaped plant, green in the face and bent with stomach ache, gold coins dribbling out of its mouth.
+  kind: thing
+  skills:
+  - [Doctor, "gives it stomach drops, and it spits out all the coins", Work]
+  - [Athletics, squeezes its round belly until the last coin is out, Work]
+  holds: [gold]
+  rooms: [Jug plant grove, Eaten caravan]
+  after: The plant stands slim and upright with a happy face, and not one coin is left in its mouth.
+- name: Box on a sticky plant
+  concept: A red plant with long sticky arms, a small iron box stuck fast in its glittering drops.
+  kind: thing
+  skills:
+  - [Alchemy, dissolves the glue with a splash of strong spirits, Work]
+  - [Survival, throws sand on the drops until nothing sticks any more, Work]
+  holds: [loot box]
+  rooms: [Sticky dew field, Flytrap hedge]
+  after: The long arms hang down dull and dry, and the box is gone.
+- name: Man in a jug plant
+  concept: A giant plant shaped like a jug with a wet, worried man in it, only his head and arms above its edge.
+  kind: person
+  skills:
+  - [Melee, knocks the plant over with one blow, Attack]
+  - [Leadership, tells him how to rock the plant until it tips over, Talk]
+  holds: [recruit]
+  rooms: [Jug plant grove, Old caravan inn]
+  after: The plant lies on its side, and he stands in front of it, dripping wet and grinning.
+  classic: person in a pit or well
+- name: Sunbathing plant keeper
+  concept: A dragonkin man dozing on his back in warm sand, slices of cucumber on his eyes and a long feeding fork beside him.
+  kind: person
+  skills:
+  - [Roguery, creeps up and covers him with sand up to his neck, Walk]
+  - [Mining, shovels a whole hill of sand over him before he can get up, Work]
+  holds: [captive]
+  rooms: [Dune of lost bags, Blue oasis pool]
+  after: Only his angry head sticks out of a firm heap of sand, one slice of cucumber still on his forehead.
+  classic: buried in sand to the neck
+- name: Dead flytrap
+  concept: A dried-up giant flytrap on a brown stalk, its dead mouth full of long teeth like ivory.
+  kind: thing
+  skills:
+  - [Smithing, pulls the teeth out with big pincers, Work]
+  - [Crafting, saws the teeth off one by one, Work]
+  holds: [material]
+  rooms: [Flytrap hedge, Spat-out heap]
+  after: The brown mouth hangs open without a single tooth.
+- name: Jars of olives
+  concept: Three big clay jars full of green olives in a wooden frame, one of them already gripped by a thin green vine.
+  kind: thing
+  skills:
+  - [Cooking, tastes the olives and packs up all three jars, Work]
+  - [Crafting, "builds a crate around the jars, so that they can be carried", Work]
+  holds: [goods]
+  rooms: [Eaten caravan, Old caravan inn]
+  after: The wooden frame is empty, with only the thin vine curled around it.
+- name: Flytrap with a sword
+  concept: A sleeping flytrap on a thick neck, the golden handle of a sword sticking out between its teeth.
+  kind: thing
+  skills:
+  - [Nature, tickles its throat with a stalk of grass until its mouth opens, Work]
+  - [Artistry, yawns so well that it has to yawn too, Work]
+  holds: [valuable item]
+  rooms: [Flytrap hedge, Spat-out heap]
+  after: It sleeps on with its mouth shut, and the sword is gone.
+- name: Saddlebags of potions
+  concept: A camel's saddle on a wooden stand, its bags full of small red bottles of healing potion.
+  kind: thing
+  skills:
+  - [Alchemy, knows the fresh ones by their colour and gives everyone one, "Work, then all Rest"]
+  - [Doctor, gives everyone the right number of drops, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Old caravan inn, Eaten caravan]
+  after: The saddlebags hang open and empty.
+  classic: healing potions
+- name: Tub of plant food
+  concept: A wooden tub full of raw meat and big bones, with a long feeding fork stuck in it.
+  kind: thing
+  skills:
+  - [Cooking, peppers it so hotly that the plants ahead burn their mouths, Work]
+  - [Survival, "lays it out as bait, so that the plants ahead look the wrong way", Work]
+  holds: [next fight easier]
+  rooms: ["Plant keepers' huts", Blue oasis pool]
+  after: The tub is empty, with only the long fork standing in it.
+- name: Spitting cobra plant
+  concept: A green plant taller than a person, with a hood like a cobra, acid dripping from its lips, about to spit.
+  kind: thing
+  skills:
+  - [Tailoring, "pulls its hood shut with a strong cord, like a bag", Work]
+  - [Athletics, jumps onto its neck and ties its hood shut, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Sticky dew field, Inside a closed leaf, Jug plant grove]
+  after: Its hood is tied shut with a thick cord, and nothing drips from it any more.
+- name: Feeding bell
+  concept: A big brass bell on a post, a thin green vine curled around its rope, ready to ring the plants to dinner.
+  kind: thing
+  skills:
+  - [Smithing, takes the clapper out of the bell, Work]
+  - [Ranged, shoots the clapper off, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: ["Plant keepers' huts", Old caravan inn]
+  after: The clapper is gone from the bell, and the vine pulls at the rope in vain.
+- name: Cactus who wants hugs
+  concept: A round cactus with a friendly face, its two thorny arms spread wide for a hug.
+  kind: person
+  skills:
+  - [Negotiation, talks it into hugging a cushion instead, Talk]
+  - [Tailoring, sews it a fat cushion to hug, Work]
+  holds: ["danger: one injury"]
+  rooms: [Dune of lost bags, Sticky dew field]
+  after: It hugs a fat red cushion with its eyes closed, and smiles.
+- name: Two-headed meat eater
+  concept: A meat-eating plant with two necks, its two huge open mouths meeting in the middle and blocking the way.
+  kind: thing
+  skills:
+  - [Ranged, shoots a stone down each of its throats, Attack]
+  - [Magic, burns both its tongues with a small flame, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Inside a closed leaf, Flytrap hedge, Blue oasis pool]
+  after: Both mouths are shut tight, and the two necks lean far apart, with a wide gap between them.
+  classic: meat-eating plant

@@ -1,0 +1,185 @@
+location: The necropolis
+enemy: Skeletons
+land: Ruins
+rooms:
+- name: Gate of the dead city
+  concept: A high grey city gate between two hooded stone giants, with rows of tomb roofs behind it.
+  ground: Straight grey paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of tombs
+  concept: A straight street of grey stone tombs like town houses, each with its own steps, door and pointed roof.
+  ground: Worn grey cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Veiled lady square
+  concept: A small town square with a dry round fountain, a stone woman under a long veil standing in the middle of it.
+  ground: Round grey paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lane of stone drawers
+  concept: A narrow lane below a high wall of small square graves, one above the other like the drawers of a cupboard.
+  ground: Damp narrow pavement
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black cypress avenue
+  concept: A broad avenue of tall black cypress trees, with a stone urn on a pillar between every two of them.
+  ground: Raked white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Yard of angels
+  concept: A stonecutter's yard crowded with grey stone angels of every size, some still without a face, some without wings.
+  ground: Pale stone dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Marble parlour
+  concept: The inside of a rich man's tomb, made like a living room, with sofas, a fireplace and a piano all cut from marble.
+  ground: Polished white marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Tower of urns
+  concept: The inside of a round tower, its wall full of little niches up to the roof, with an urn in every one.
+  ground: Smooth slate slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Fallen quarter
+  concept: A street of collapsed tombs overgrown with black ivy, old coffins sliding out of their broken walls.
+  ground: Cracked paving slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Terraces of the rich
+  concept: A steep hillside of tombs like little temples, terrace above terrace, with stone stairs between them.
+  ground: A broad stone terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black needle square
+  concept: A huge round square with a black stone needle as high as a tower, green light running from it to every tomb.
+  ground: Black and grey slabs
+  cover: outdoors
+  holds: [fight, boss]
+- name: Palace of the first king
+  concept: A tomb as big as a palace, with a hundred grey columns and giant bronze doors standing open.
+  ground: A wide stone forecourt
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Overfull burial urn
+  concept: A huge stone urn on a square base, so full of gold coins that its lid no longer shuts.
+  kind: thing
+  skills:
+  - [Athletics, heaves the heavy lid off and tips the urn out, Work]
+  - [Melee, knocks the lid off with one blow, Attack]
+  holds: [gold]
+  rooms: [Black cypress avenue, Marble parlour, Tower of urns]
+  after: The urn stands open and empty, with its lid leaning against the base.
+  classic: burial urn
+- name: Little cat tomb
+  concept: A stone tomb no higher than a waist, with a sleeping stone cat on its roof and a small box behind its tiny barred door.
+  kind: thing
+  skills:
+  - [Smithing, lifts the tiny door off its rusty hinges, Work]
+  - [Roguery, picks the tiny lock with a hairpin, Work]
+  holds: [loot box]
+  rooms: [Street of tombs, Lane of stone drawers]
+  after: The tiny door is open, and there is nothing behind it.
+- name: Loyal grave guard
+  concept: A strong wolfkin man in an old cloak, sitting with his shield before his lord's gravestone, where he has kept watch for years.
+  kind: person
+  skills:
+  - [Leadership, tells him that he has kept his word and may go now, Talk]
+  - [Spirit, "calls his lord's spirit, which thanks him and sets him free", Attack]
+  holds: [recruit]
+  rooms: [Black cypress avenue, Terraces of the rich]
+  after: He stands beside the gravestone with his shield on his back, smiling and ready to go.
+  classic: one who guards a grave
+- name: Necromancer's helper
+  concept: A big orc woman in a patched black robe, sitting on a crate of arm bones and eating a very large sandwich.
+  kind: person
+  skills:
+  - [Cooking, "puts a hot pie into her hands, and shackles her while she eats", Work]
+  - [Intimidation, roars at her until she drops the sandwich and gives up, Angry]
+  holds: [captive]
+  rooms: [Street of tombs, Fallen quarter]
+  after: She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face.
+  classic: necromancer's helper; shackled hand and foot
+- name: Angel with moonstone wings
+  concept: A grey stone angel on a low base, whose two great wings are made of milky white moonstone and glow softly.
+  kind: thing
+  skills:
+  - [Mining, splits the wings off along the grain of the stone, Work]
+  - [Artistry, "cuts the wings off cleanly with a fine chisel, as a sculptor would", Work]
+  holds: [material]
+  rooms: [Veiled lady square, Yard of angels]
+  after: The grey angel stands there without wings, two square holes in its back.
+- name: Black hearse
+  concept: A black funeral carriage without horses, hung all over with thick velvet curtains, silver tassels and silk ribbons.
+  kind: thing
+  skills:
+  - [Tailoring, takes the curtains down and folds up the velvet, Work]
+  - [Crafting, unhooks the whole decoration piece by piece, Work]
+  holds: [goods]
+  rooms: [Gate of the dead city, Street of tombs]
+  after: The carriage stands there bare, a plain black frame on four wheels.
+- name: Princess in a glass coffin
+  concept: A skeleton princess in a ball gown, asleep in a glass coffin on a stand, with a golden rose in her hands.
+  kind: person
+  skills:
+  - [Artistry, "plays the prince she has waited for, and she hands over the rose", Work]
+  - [Roguery, "creeps up, lifts the lid and slips the rose out of her fingers", Walk]
+  holds: [valuable item]
+  rooms: [Marble parlour, Terraces of the rich]
+  after: The glass lid stands open, and she sleeps on with empty hands.
+- name: Grave full of herbs
+  concept: An old raised stone grave overgrown with sage, thyme and white healing flowers.
+  kind: thing
+  skills:
+  - [Nature, picks the herbs and brews a strong tea for everyone, "Work, then all Rest"]
+  - [Doctor, "presses the fresh leaves on everyone's wounds and binds them", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Veiled lady square, Fallen quarter]
+  after: Only bare earth and short cut stems are left on the grave.
+- name: Heap of stone balls
+  concept: A pyramid of round stone balls, as big as heads, from the broken gateposts of old tombs.
+  kind: thing
+  skills:
+  - [Athletics, "gives everyone a ball to bowl, for skeletons fall like skittles", Work]
+  - [Ranged, hands out the balls and shows everyone how to aim at bony legs, Work]
+  holds: [next fight easier]
+  rooms: [Gate of the dead city, Yard of angels]
+  after: Only one cracked stone ball is left on the ground.
+- name: Flying skulls
+  concept: An old street lamp with a green light, and skulls with bat wings fluttering around it like moths, snapping their teeth.
+  kind: thing
+  skills:
+  - [Ranged, "puts the green lamp out with one shot, and they fly off", Attack]
+  - [Magic, "puts the green light out with a spell, and they fly off", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Street of tombs, Veiled lady square, Lane of stone drawers]
+  after: The street lamp is dark, and nothing flutters around it.
+- name: Necromancer with a book
+  concept: A pale man in a black robe reading aloud from a thick book, with green light and bony fingers rising around his feet.
+  kind: person
+  skills:
+  - [Lore, corrects his reading until he has lost his place for good, Talk]
+  - [Alchemy, blows sneezing powder at him until he cannot read a word, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Tower of urns, Fallen quarter]
+  after: He stands there pouting with his book shut, and the ground around his feet is dark and still.
+- name: Skeleton executioner
+  concept: A skeleton in a red hood with a great axe, politely pointing at its chopping block.
+  kind: person
+  skills:
+  - [Leadership, reads out a royal pardon for everybody, Talk]
+  - [Smithing, shows it that the axe is far too blunt for work today, Work]
+  holds: ["danger: one injury"]
+  rooms: [Veiled lady square, Terraces of the rich]
+  after: It sits on its chopping block with its chin in its hands, the axe lying at its feet.
+- name: Skeleton gatekeeper
+  concept: A skeleton gatekeeper in an old blue uniform, shaking its head behind a lowered pole, for only the dead may pass.
+  kind: person
+  skills:
+  - [Doctor, writes a death certificate for everyone, Work]
+  - [Cooking, powders everyone with flour until they look dead enough, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Gate of the dead city, Lane of stone drawers, Yard of angels]
+  after: The pole is up, and the gatekeeper waves everyone through.

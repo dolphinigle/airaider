@@ -1,0 +1,186 @@
+location: The trappers' woods
+enemy: Slavers
+land: Wilderness
+rooms:
+- name: Cage wagon road
+  concept: A muddy forest road with a long row of wagons along it, each one a big wooden cage on wheels with its door open.
+  ground: Rutted dry mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Birches with nets
+  concept: White birches standing close together, with rope nets as big as sails stretched from trunk to trunk.
+  ground: Moss and fallen leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of pits
+  concept: A flat clearing with a dozen deep square pits dug in rows, and ladders, spades and heaps of fresh earth between them.
+  ground: A broad strip of firm earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Snare thicket
+  concept: A dark thicket of bent hazel trees, with a loop of rope dangling from every one of them.
+  ground: Dry brown leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Funnel of fences
+  concept: Two long woven fences running through high ferns, closer and closer together, to one small dark opening.
+  ground: Flattened ferns
+  cover: outdoors
+  holds: [fight, curio]
+- name: False picnic
+  concept: A sunny glade with a laid table, soft cushions and lanterns, and a net as big as a house hidden in the branches above.
+  ground: Short soft grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tree of caught things
+  concept: A huge old beech with bulging nets in its crown, full of hats, backpacks, a lute and even a handcart.
+  ground: Smooth bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Barred cave
+  concept: A wide dry cave with five smaller caves in its back wall, each one closed with thick wooden bars.
+  ground: Flat dry rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Net maker's hut
+  concept: A low round hut hung all over with half-knotted nets, wooden needles and balls of cord.
+  ground: Trodden clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Log pen
+  concept: A round pen of sharpened logs as high as a house, with an iron ring on every log and one heavy gate.
+  ground: Trampled mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant pit
+  concept: A clearing around a pit as big as a house, with a wooden crane above it and an iron cage on its rope.
+  ground: Stamped-down earth
+  cover: outdoors
+  holds: [fight, boss]
+- name: Lodge on wheels
+  concept: A timber lodge two floors high, standing on ten giant wagon wheels and hung with lanterns, chains and empty cages.
+  ground: Flattened grass
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Ranger in a snare
+  concept: An elf woman in ranger's green, hanging upside down by one foot from a bent young tree, her arms folded and her face annoyed.
+  kind: person
+  skills:
+  - [Athletics, "climbs the tree, cuts the rope and lets her down gently", Work]
+  - [Melee, cuts the rope with one blow and catches her, Attack]
+  holds: [recruit]
+  rooms: [Snare thicket, Birches with nets]
+  after: She stands beside the straight young tree with a wide smile, the cut rope over her shoulder.
+  classic: forest ranger
+- name: Trapper with bird whistles
+  concept: A catfolk man in trapper's leathers, sitting on a tree stump and trying out a row of wooden bird whistles.
+  kind: person
+  skills:
+  - [Intimidation, roars behind him like a bear until he gives up, Angry]
+  - [Nature, "answers with bird calls from all sides, and while he looks for the birds he is tied up", Work]
+  holds: [captive]
+  rooms: [Funnel of fences, "Net maker's hut"]
+  after: He sits tied to the stump with his own snare ropes, hands and feet, a wooden whistle stuck in his sour mouth.
+- name: Straw traveller
+  concept: A straw figure in a fine cloak and hat, sitting on a log as bait, with a fat purse of gold in its hand.
+  kind: thing
+  skills:
+  - [Ranged, shoots the purse out of its hand from a safe distance, Attack]
+  - [Roguery, "finds the hidden trap rope, steps over it and takes the purse", Work]
+  holds: [gold]
+  rooms: [Cage wagon road, False picnic]
+  after: The straw figure sits there with an empty hand and a crooked hat.
+- name: Baited cage
+  concept: A big wooden cage with its heavy door pulled up on a rope, and a small locked box inside as bait.
+  kind: thing
+  skills:
+  - [Athletics, holds the falling door up with one arm and pulls the box out, Work]
+  - [Crafting, props the door up with a beam until the box is out, Work]
+  holds: [loot box]
+  rooms: [Barred cave, Log pen]
+  after: The heavy door has fallen shut, and the cage is empty.
+  classic: cage
+- name: Knotting vine
+  concept: An old tree stump with a thick green vine around it that moves like a snake and ties itself into knots.
+  kind: thing
+  skills:
+  - [Nature, "strokes its root until it lets go, and coils it up", Work]
+  - [Magic, puts it to sleep with a spell and pulls it off, Attack]
+  holds: [material]
+  rooms: [Snare thicket, Birches with nets]
+  after: The old stump is bare, with a few green leaves at its foot.
+- name: Pedlar's cart in a net
+  concept: A pedlar's handcart full of pans, lamps, brushes and ribbons, with a big net thrown over it.
+  kind: thing
+  skills:
+  - [Tailoring, "unpicks the net knot by knot, so that nothing falls out and breaks", Work]
+  - [Survival, cuts the net away and ties the goods into bundles for the road, Work]
+  holds: [goods]
+  rooms: [Tree of caught things, Funnel of fences]
+  after: The handcart stands empty, with the cut net hanging from its side.
+- name: Hound with a slipper
+  concept: A big spotted hound lying down and chewing on a lady's slipper covered with diamonds.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its ears and swaps the slipper for a bone, Work]
+  - [Cooking, roasts a bone that smells so good that it drops the slipper, Work]
+  holds: [valuable item]
+  rooms: [Log pen, Cage wagon road]
+  after: It lies there and happily chews on a big bone, and the slipper is gone.
+- name: Kettle of willow tea
+  concept: A black kettle hanging from three poles over a small fire, with a bundle of willow bark beside it.
+  kind: thing
+  skills:
+  - [Doctor, "boils the bark into a tea that takes everyone's pain away", "Work, then all Rest"]
+  - [Alchemy, draws the healing juice out of the bark and pours everyone a cup, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [False picnic, "Net maker's hut"]
+  after: The kettle hangs empty over cold ashes, and the bark is gone.
+- name: Crate of foot traps
+  concept: An open wooden crate heaped with iron foot traps, all of them rusty.
+  kind: thing
+  skills:
+  - [Smithing, "oils their springs and sharpens their teeth, to set them for the trappers", Work]
+  - [Survival, hides them under the leaves where the trappers walk, Work]
+  holds: [next fight easier]
+  rooms: [Field of pits, Cage wagon road]
+  after: The crate is empty except for one broken trap.
+- name: Net trap
+  concept: A net full of iron hooks, stretched so tightly between two bent posts that it will snap shut at the first touch.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the rope that holds it, and it snaps shut on nothing", Attack]
+  - [Tailoring, snips its tight ropes in the right order, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Birches with nets, False picnic, Tree of caught things]
+  after: The two posts stand straight, and the net hangs down between them, loose and harmless.
+  classic: net trap
+- name: Bush with boots
+  concept: A bush with two big boots under it, two eyes in its leaves and a signal horn sticking out.
+  kind: person
+  skills:
+  - [Intimidation, swings an axe and shouts that this bush will make good firewood, Angry]
+  - [Negotiation, promises the man in it that he may go home if he puts the horn down, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Tree of caught things, Funnel of fences]
+  after: The horn lies on the ground, and two hands stick up high out of the bush.
+- name: Pit under leaves
+  concept: A low mound of earth with a pit in it, badly hidden under branches and leaves, with sharp stakes showing through a gap.
+  kind: thing
+  skills:
+  - [Mining, breaks the stakes and shovels the pit full of earth, Work]
+  - [Lore, "knows how trappers mark their pits, finds its edges and fills it with earth", Work]
+  holds: ["danger: one injury"]
+  rooms: [Field of pits, Snare thicket]
+  after: The pit is filled up to its edge with earth, and the branches lie in a heap on it.
+  classic: pit under leaves
+- name: Willow fence
+  concept: A high fence of living willow branches across the way, woven so tightly that not even a cat could get through.
+  kind: thing
+  skills:
+  - [Melee, hacks a way through the branches, Attack]
+  - [Tailoring, follows the weave and pulls the right branches out, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Cage wagon road, Field of pits, Funnel of fences]
+  after: There is a wide gap in the middle of the fence, with loose branches on the ground.

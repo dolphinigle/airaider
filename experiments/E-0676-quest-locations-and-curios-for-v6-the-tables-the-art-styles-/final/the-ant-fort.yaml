@@ -1,0 +1,186 @@
+location: The ant fort
+enemy: Insects
+land: Stronghold
+rooms:
+- name: Fort wall full of holes
+  concept: A high grey fort wall with so many round ant tunnels in it that daylight shines through.
+  ground: Trodden bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dry moat
+  concept: A deep dry moat below the fort, with a wide ramp of red earth built up to a hole in the wall.
+  ground: Flat stony ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: Courtyard of anthills
+  concept: A fort courtyard with pointed red anthills standing higher than the roofs of the stables.
+  ground: Red dusty flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Leaf-filled stable
+  concept: An old stable where every stall is packed up to the roof with fresh green leaves.
+  ground: Straw-covered bricks
+  cover: half covered
+  holds: [fight, curio]
+- name: Ham larder
+  concept: A cool vaulted larder with hundreds of hams, sausages and cheeses hanging in perfectly straight rows.
+  ground: Clean stone tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: larder with hanging hams
+- name: Barracks full of tunnels
+  concept: A long barracks room of neat bunks, with a round tunnel dug through the wall behind every single bed.
+  ground: Earthy floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Crumbling wall top
+  concept: The top of the fort wall, with half its stone teeth missing and red earth pipes running along it.
+  ground: Loose flat stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ants' main road
+  concept: A wide earth tunnel polished by thousands of feet, with side tunnels in neat rows on two levels.
+  ground: Smooth brown earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Green vine cellar
+  concept: A round cellar with a hole in its vault, where thick green vines climb up into a shaft of sunlight.
+  ground: Soft dark soil
+  cover: half covered
+  holds: [fight, curio]
+- name: Ants' sorting room
+  concept: A big storeroom where helmets, boots, spoons and candles have been sorted into perfect separate heaps.
+  ground: Swept flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Anthill in the great hall
+  concept: The fort's great hall with a gigantic red anthill grown up through its floor to the old flags under the roof.
+  ground: Broken stone slabs
+  cover: indoors
+  holds: [fight, boss]
+- name: Ant queen's chamber
+  concept: A huge oval chamber of smooth red earth deep under the fort, with white eggs stacked in high pyramids.
+  ground: Polished red earth
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Soldier dressed as an ant
+  concept: A tired man in a homemade ant costume with wire feelers and pot lids on his back, sitting on a crate.
+  kind: person
+  skills:
+  - [Leadership, tells him that he has hidden among the ants for long enough, Talk]
+  - [Negotiation, offers him good pay and a bed above the ground, Talk]
+  holds: [recruit]
+  rooms: [Barracks full of tunnels, Leaf-filled stable]
+  after: He sits there in his soldier's shirt and laughs, the head of the costume under his arm.
+- name: Ants' sugar woman
+  concept: A sly dragonkin woman with false feelers on her headband, sitting on a barrel of sugar and stirring syrup for the ants.
+  kind: person
+  skills:
+  - [Cooking, "ties her up with kitchen string, as cooks tie up a roast", Work]
+  - [Intimidation, growls like a hungry bear until she holds still, Angry]
+  holds: [captive]
+  rooms: [Courtyard of anthills, Ham larder]
+  after: She sits on the sugar barrel with bound hands, wound round and round with white kitchen string like a ham, looking sour.
+- name: Buried pay chest
+  concept: The fort's iron pay chest, stuck up to its lock in a hard mound of red ant earth.
+  kind: thing
+  skills:
+  - [Mining, breaks the hard earth and the lock with a pickaxe, Work]
+  - [Roguery, picks the lock, Work]
+  holds: [gold]
+  rooms: ["Ants' main road", "Ants' sorting room"]
+  after: The lid of the pay chest stands open, and there is nothing in it.
+- name: Ant with a box
+  concept: A red ant as big as a donkey standing still, a small locked box held in its jaws.
+  kind: animal
+  skills:
+  - [Animal Handling, "taps its feelers politely, and it swaps the box for a honey cake", Work]
+  - [Cooking, "offers it a fresh honey cake, and it drops the box", Work]
+  holds: [loot box]
+  rooms: ["Ants' sorting room", Courtyard of anthills]
+  after: The ant stands there happily with a honey cake in its jaws, and the box is gone.
+- name: Shed ant shell
+  concept: The empty shell of a giant ant, standing on its six legs, red and clear as coloured glass.
+  kind: thing
+  skills:
+  - [Smithing, takes the clear plates off with a small hammer, Work]
+  - [Artistry, "knows how to cut coloured glass, and takes the plates off whole", Work]
+  holds: [material]
+  rooms: [Leaf-filled stable, Dry moat]
+  after: Only the six thin legs still stand there, without the shell.
+  classic: insect shell
+- name: Stack of fruit crates
+  concept: Five wooden crates of apples, pears and grapes in a very neat stack, carried together by the ants.
+  kind: thing
+  skills:
+  - [Nature, picks out the ripe fruit and leaves the rotten, Work]
+  - [Survival, "packs the fruit in straw, so that it keeps for weeks", Work]
+  holds: [goods]
+  rooms: [Ham larder, Green vine cellar]
+  after: The crates are empty except for one brown apple.
+  classic: fruit crates
+- name: Golden eagle in an anthill
+  concept: A golden eagle on a flagpole, sticking out of a waist-high anthill that swarms with red ants.
+  kind: thing
+  skills:
+  - [Ranged, shoots a line around the pole and pulls it out from far away, Attack]
+  - [Athletics, leaps over the anthill and pulls the eagle out in the jump, Work]
+  holds: [valuable item]
+  rooms: [Courtyard of anthills, Crumbling wall top]
+  after: The anthill has a deep hole in its top, and the golden eagle is gone.
+- name: Ants' milk bug
+  concept: A fat, friendly green plant bug as big as a cow, with a stool and a bucket of its sweet milk beside it.
+  kind: animal
+  skills:
+  - [Animal Handling, "milks it as the ants do, and gives everyone a cup", Work]
+  - [Doctor, warms the milk for everyone and washes their wounds with the rest, Work]
+  holds: [heals the squad]
+  rooms: [Green vine cellar, Leaf-filled stable]
+  after: It chews contentedly on a leaf beside the empty bucket.
+- name: Oil for fire arrows
+  concept: An open barrel of black oil with a bundle of arrows leaning on it, a rag tied round each point.
+  kind: thing
+  skills:
+  - [Ranged, "dips the arrows and hands them out, for ants fear fire", Work]
+  - [Alchemy, "thickens the oil, so that the arrows burn longer, and dips them", Work]
+  holds: [next fight easier]
+  rooms: [Crumbling wall top, Fort wall full of holes]
+  after: The barrel is empty, and the arrows are gone.
+  classic: barrel of oil
+- name: Trough of ant acid
+  concept: A long stone trough full of green ant acid, bubbling and spitting in all directions.
+  kind: thing
+  skills:
+  - [Alchemy, throws in chalk until the acid stops bubbling, Work]
+  - [Mining, shovels the trough full of crushed limestone, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Dry moat, "Ants' main road"]
+  after: The trough is full of dry white crumbs, and nothing bubbles any more.
+- name: Ghost with a bugle
+  concept: The pale blue ghost of an old soldier, lifting a bugle to his lips to wake the whole fort.
+  kind: person
+  skills:
+  - [Spirit, "tells him that his war is over, and gives him peace", Talk]
+  - [Leadership, orders him to stand at ease, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Crumbling wall top, Barracks full of tunnels]
+  after: He stands at ease with a small smile, the bugle under his arm.
+- name: Ant with open jaws
+  concept: A crouching red soldier ant with long jaws wide open, ready to snap shut like a bear trap.
+  kind: animal
+  skills:
+  - [Melee, "holds a thick branch between its jaws, and they snap shut on it", Attack]
+  - [Survival, "springs its jaws with a thick branch, as with any trap", Work]
+  holds: ["danger: one injury"]
+  rooms: [Fort wall full of holes, Barracks full of tunnels]
+  after: Its jaws are shut tight around a thick branch, and it cannot let go.
+- name: Ant with a door head
+  concept: A giant ant with a flat round head like a shield, plugging the round doorway in a wall of earth.
+  kind: animal
+  skills:
+  - [Artistry, "drums the ants' secret knock on its forehead", Work]
+  - [Spirit, "asks the ant kindly, soul to soul, to let friends pass", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: ["Ants' main road", Dry moat, Green vine cellar]
+  after: The round doorway is open, and the ant looks out politely from behind its edge.

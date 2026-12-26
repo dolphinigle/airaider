@@ -1,0 +1,186 @@
+location: The gladiator school
+enemy: Slavers
+land: Ruins
+rooms:
+- name: Gate of stone fighters
+  concept: A broken stone gateway with a huge stone gladiator on each side, one of them without a head, and ivy over everything.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Scratched colonnade
+  concept: A long covered walk of old columns, its back wall full of scratched little pictures of famous fights.
+  ground: Worn mosaic
+  cover: half covered
+  holds: [fight, curio]
+- name: Yard of wooden dummies
+  concept: A wide sand yard with rows of battered wooden dummies, and broken columns all around it.
+  ground: Raked yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: training yard with dummies
+- name: Practice weapon room
+  concept: A barred stone room full of wooden swords, nets, tridents and dented old helmets on hooks.
+  ground: Gritty stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Fighters' small cells
+  concept: A long dark vault with a row of tiny stone cells, each just big enough for a straw bed.
+  ground: Bare flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Barley kitchen
+  concept: A sooty kitchen with four giant porridge pots, sacks of barley and hundreds of wooden bowls.
+  ground: Old red bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Cracked cold bath
+  concept: A round marble bath of green water with a crack through its middle, under a broken dome.
+  ground: Wet marble tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Fighters' sickroom
+  concept: A bright white room with stone beds, shelves of ointment jars and a painted god of healing on its wall.
+  ground: Scrubbed white stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Avenue of champions
+  concept: A ruined avenue with a long row of marble champions, most of them without arms or noses.
+  ground: Grassy paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Beast lift tunnel
+  concept: A wide brick tunnel under the arena, with empty beast cages and a wooden lift on four thick ropes.
+  ground: Sandy bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Arena boss's box
+  concept: A rich painted room with red curtains and golden couches, open at the back to the stone seats of the arena.
+  ground: Red marble
+  cover: half covered
+  holds: [fight, boss]
+- name: Crumbling arena
+  concept: A round sand arena with broken rows of stone seats rising behind it, grass and small trees growing between them.
+  ground: Flat arena sand
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Tired gladiator
+  concept: A dragonkin woman in gladiator's leather, sitting on a bench with her helmet in her lap, sick of fighting for a crowd.
+  kind: person
+  skills:
+  - [Leadership, asks her to fight for friends instead, Talk]
+  - [Doctor, "treats the old wound in her shoulder, so that she can lift a sword again", Work]
+  holds: [recruit]
+  rooms: ["Fighters' small cells", "Fighters' sickroom"]
+  after: She stands before the bench with her helmet under her arm, a broad smile and her sword held high.
+  classic: gladiator
+- name: Arena boss
+  concept: A big orc woman in a gold-trimmed toga, sitting on a stone block and polishing the iron balls for her fighters' feet.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she drops her cloth and gives up, Angry]
+  - [Negotiation, "bets her that she cannot lift the biggest ball, and chains her to it", Talk]
+  holds: [captive]
+  rooms: [Practice weapon room, Scratched colonnade]
+  after: She sits there red with anger, her arms chained tightly around the biggest iron ball in her lap.
+  classic: arena boss; ball and chain
+- name: Stone money chest
+  concept: A stone chest with a lid as thick as a wall, and gold coins shining in the narrow gap under it.
+  kind: thing
+  skills:
+  - [Athletics, "heaves the lid off, and it breaks on the ground", Work]
+  - [Mining, splits the lid with a pickaxe, Work]
+  holds: [gold]
+  rooms: [Avenue of champions, "Fighters' small cells"]
+  after: The lid lies on the ground in two pieces, and the chest is empty.
+- name: Old arena lion
+  concept: An old lion with a grey mane and one swollen cheek, lying down with a small locked box between its paws.
+  kind: animal
+  skills:
+  - [Doctor, pulls out its bad tooth, Work]
+  - [Animal Handling, strokes its mane and cools its sore cheek, Work]
+  holds: [loot box]
+  rooms: [Beast lift tunnel, Cracked cold bath]
+  after: It lies there purring with its chin on its paws, and the box is gone.
+- name: Iron thorn bush
+  concept: A thick bush with thorns of real iron, grown right through an old gladiator's helmet.
+  kind: thing
+  skills:
+  - [Nature, cuts the thorns off without hurting the bush, Work]
+  - [Smithing, nips the thorns off with long pincers, Work]
+  holds: [material]
+  rooms: [Avenue of champions, Gate of stone fighters]
+  after: The bush has only green leaves left, and not one thorn.
+- name: Jars of olive oil
+  concept: A wooden rack with three tall clay jars of golden olive oil.
+  kind: thing
+  skills:
+  - [Cooking, tastes the oil and pours the best of it into bottles, Work]
+  - [Crafting, closes the jars with cork and wax and packs them in straw, Work]
+  holds: [goods]
+  rooms: [Barley kitchen, Cracked cold bath]
+  after: The rack is empty, with a few golden drops on its wood.
+- name: Champion's golden belt
+  concept: A marble body without head or arms, wearing a champion's wide golden belt, laced up tight.
+  kind: thing
+  skills:
+  - [Tailoring, works the stiff old laces loose, Work]
+  - [Roguery, cuts the laces and catches the belt before it clangs, Work]
+  holds: [valuable item]
+  rooms: [Avenue of champions, Scratched colonnade]
+  after: The marble body stands there without its belt, with the old laces at its foot.
+- name: Pot of barley porridge
+  concept: A big copper pot of thick barley porridge on a low stove, with a jar of honey beside it.
+  kind: thing
+  skills:
+  - [Cooking, "stirs it smooth with honey and fills everyone's bowl", "Work, then all Rest"]
+  - [Lore, "knows the old gladiators' strength recipe, and mixes it for everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Barley kitchen, "Fighters' small cells"]
+  after: The copper pot is scraped clean, and the stove is cold.
+- name: Old fighting teacher
+  concept: An old man with one eye and a wooden sword, standing in guard and waiting for somebody worth teaching.
+  kind: person
+  skills:
+  - [Melee, "beats him in a short bout, and he shows everyone his best trick", Attack]
+  - [Negotiation, pays him for a quick lesson for everyone, Talk]
+  holds: [next fight easier]
+  rooms: [Yard of wooden dummies, Practice weapon room]
+  after: He bows with a satisfied smile, and his wooden sword is lowered.
+- name: Swinging spiked sandbags
+  concept: A high wooden frame with four heavy sandbags swinging to and fro on it, all full of iron spikes.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through their ropes, one after the other", Attack]
+  - [Melee, cuts each bag down as it swings by, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Yard of wooden dummies, Beast lift tunnel]
+  after: The four sandbags lie still on the ground under the frame.
+- name: Arena herald
+  concept: An elf man in a feathered hat with a long trumpet at his lips, about to announce the squad to the whole arena.
+  kind: person
+  skills:
+  - [Cooking, "cuts open a sour lemon before his eyes, and his lips draw together", Work]
+  - [Nature, "offers him an unripe berry, and his lips draw together", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Gate of stone fighters, Scratched colonnade]
+  after: He stands there with tightly puckered lips, and the trumpet hangs down at his side.
+- name: Spinning training dummy
+  concept: A wooden dummy spinning wildly on its post, with an iron ball on a chain at the end of each arm.
+  kind: thing
+  skills:
+  - [Crafting, jams its post with a wooden wedge, Work]
+  - [Magic, slows it down with a spell until it stops, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Yard of wooden dummies, Practice weapon room]
+  after: The dummy stands still, with its two iron balls hanging straight down.
+  classic: training dummy
+- name: Wall of old shields
+  concept: A high wall of rusty old shields, nailed together between two stone pillars right across the way.
+  kind: thing
+  skills:
+  - [Smithing, knocks the nails out of the middle shields, Work]
+  - [Athletics, throws a whole shoulder against it until the middle gives way, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Gate of stone fighters, "Fighters' small cells", "Fighters' sickroom"]
+  after: The middle shields lie on the ground, and there is a wide gap in the wall.
