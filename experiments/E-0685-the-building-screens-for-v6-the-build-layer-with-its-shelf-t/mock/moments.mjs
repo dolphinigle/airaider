@@ -1,0 +1,8 @@
+// Stops the four animations at moments: node mock/moments.mjs [ids] -> raw/moments/<id>-<1..8>.png; then python3 mock/moments.py
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; const H = path.dirname(fileURLToPath(import.meta.url)), X = path.join(H, '../..'), { chromium } = await import(path.join(X, fs.readdirSync(X).find(d => d.startsWith('E-0674-'))) + '/browser.mjs'), O = path.join(H, '../raw/moments'); fs.mkdirSync(O, { recursive: true });
+const AT = { roof: [600, 800, 1000, 1230, 1340, 1440, 1560, 3400], move: [600, 780, 930, 1080, 1210, 1310, 1410, 3400], build: [600, 800, 1000, 1250, 1500, 1780, 1950, 3400], dig: [600, 850, 1080, 1300, 1440, 1600, 1850, 3400] };
+const b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), p = await b.newPage({ viewport: { width: 1920, height: 1180 } }); p.on('pageerror', e => console.log('ERR', e.message)); p.on('requestfailed', r => console.log('MISSING', r.url().slice(-50)));
+await p.goto(`file://${H}/play/index.html#4`); await p.waitForTimeout(500);
+for (const id of process.argv.length > 2 ? process.argv.slice(2) : Object.keys(AT)) { await p.evaluate(id => { reset(); window.HOLD = 1; show('anim', { anim: id }); g.style.transform = 'none'; g.style.left = 0; document.querySelector('.anb').style.visibility = 'hidden' }, id); await p.waitForTimeout(500);
+  for (const [i, t] of AT[id].entries()) { await p.evaluate(t => { for (const a of TS) { a.pause(); a.currentTime = t } }, t); await p.waitForTimeout(60); await (await p.$('#g')).screenshot({ path: `${O}/${id}-${i + 1}.png` }) } }
+await b.close();
