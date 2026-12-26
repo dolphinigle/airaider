@@ -8,6 +8,8 @@ for f in sorted(glob.glob('table/art/places/x0?.jsonl')):
     for r in R:
         for p in r['people']:
             if p[4].startswith('crocodile'): p[4] = SCALES[n % len(SCALES)]; n += 1; p[3] = p[3] if p[3] in ('bara', 'musclegut') else 'bara'; print(r['id'], p)
+            if 'pixie' in p[0].lower() and 'grown' not in p[0]:  # a tiny slender pixie came out childlike (e4874-4, D-1103 point 2759)
+                p[0] = p[0].replace('tiny', f'a tiny grown {p[2]} in {"her" if p[2] == "woman" else "his"} thirties') if 'tiny' in p[0] else p[0] + f', a grown {p[2]} in {"her" if p[2] == "woman" else "his"} thirties'; p[3] = {'slender': 'voluptuous' if p[2] == 'woman' else 'muscular', 'lean': 'curvy' if p[2] == 'woman' else 'muscular'}.get(p[3], p[3]); print(r['id'], p)
             p[4] = re.sub(r'\bclub\b', 'spiked', p[4])
         o = []
         for x in r['others']:
