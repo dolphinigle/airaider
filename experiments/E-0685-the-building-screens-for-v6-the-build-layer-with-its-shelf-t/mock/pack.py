@@ -1,6 +1,6 @@
 """The mock as an artifact: OUT/index.html and the pictures in a few files, the ones the first screens need first. python3 mock/pack.py OUT"""
 import base64, json, os, re, sys; os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/play'); O = sys.argv[1]; os.makedirs(O, exist_ok=True); T = lambda f: open(f).read(); F = sorted(os.listdir('i'))
-first = lambda f: not re.match(r'(r|d|c|strip|near)-', f) or f in ('c-smithy.webp', 'r-smithy.webp', 'strip-smithy.webp', 'strip-workshop.webp', 'near-2,2.webp', 'near-2,2-f.webp'); G = [[f for f in F if first(f)], [f for f in F if not first(f)]]; packs = []
+first = lambda f: not re.match(r'(r|d|c|strip|near)-', f) or f in ('c-smithy.webp', 'r-smithy.webp', 'strip-smithy.webp', 'strip-workshop.webp'); G = [[f for f in F if first(f)], [f for f in F if not first(f)]]; packs = []
 for g in G:
     cur, n = {}, 0
     for f in g:

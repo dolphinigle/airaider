@@ -1,0 +1,309 @@
+# What each moment of lines.txt means, for the writer and the cold reader: what is true then, and what is not known. Same sections, same titles, same order as lines.txt (lines.py checks it).
+# title [| sub] :: what is true. {n} is the other person's name.
+## orders | Said to the leader, right after the leader did it. The speaker's trade and fighting style are not known.
+Hired | Kept in Who stays :: The leader has just decided to keep them: from now on they belong to the company, with a bed and pay.
+Put to bed hurt | A bed in the Infirmary :: They came home wounded, and the leader sends them to a sickbed to heal. What the wound is, is not known.
+## prestige | The company's good name grows in twenty steps. At each new step everybody gathers in the hall, where a new painting of the fort is unveiled, and a few of them say something aloud, to the others or to nobody. The speaker talks of what this kind of person would think of on this day: their own habits, wants, worries, their dealings with the others, the hall, the painting, supper, the work it took. In at most one of the lines for a step do they say how well known the company is. Early on it is small and hopeful or doubtful, in the middle proud or used to it, at the end amazed at how far they came.
+Tier 2 | Almost nobody knows them yet :: The very first step. Almost nobody knows them yet; the fort is small and poor.
+Tier 3 | A few people nearby notice them :: A few people nearby have started to notice them.
+Tier 4 | Their name is said in the nearest village :: Their name is said now and then in the nearest village.
+Tier 5 | The villages around know them by sight :: The villages around know them by sight.
+Tier 6 | People a day away recognise them :: People a day away recognise them.
+Tier 7 | The whole district knows them :: The whole district knows them.
+Tier 8 | A good name: people trust them :: They have a good name: people trust them with their business.
+Tier 9 | Respected :: They are respected: people take them seriously.
+Tier 10 | Popular :: They are popular: people like them and are glad to see them.
+Tier 11 | Admired: others want to be like them :: They are admired: others want to be like them.
+Tier 12 | People of rank deal with them :: They matter in this part of the land: people of rank deal with them.
+Tier 13 | Every town of the province knows them :: Every town of the province knows them.
+Tier 14 | Famous all over the kingdom :: They are famous all over the kingdom.
+Tier 15 | Celebrated wherever they go :: They are celebrated wherever they go.
+Tier 16 | The great of the land praise them :: The great of the land praise them.
+Tier 17 | The most splendid company of the kingdom :: They are the most splendid company of the kingdom, and the fort looks it.
+Tier 18 | The whole world knows them :: The whole world knows them.
+Tier 19 | Tales are told about them, half untrue :: Tales are told about them, half of them untrue.
+Tier 20 | Living legends :: They are living legends.
+Tier 21 | Greater than any company there ever was :: Greater than any company there ever was: the very top, and there is nothing above it.
+## out | The squad sets out from the fort on a job: a journey, and enemies at the end of it. Said to the squad or to nobody. Which enemy, which place and which client are not known unless the moment says so, nor what the speaker's trade or weapon is.
+A plain job :: Nothing special about this one.
+Answering the first one | The second voice :: Somebody of the squad has just said something as they set out (it could be anything: glad, scared, grumbling, bossy). The speaker says the second thing. It must work after any remark.
+The leader's shout | The front one, as they march :: The speaker walks in front and calls the others to march.
+It could get rough | Some risk of getting hurt :: Somebody may well get hurt on this one.
+Somebody will likely get hurt :: More likely than not, one of the squad gets hurt on this one.
+Somebody will surely get hurt :: One of the squad will almost surely get hurt on this one. Everybody knows it.
+It suits me | They're good against this :: Word is that this job is just right for the speaker: their way of fighting, or something they know, is what it needs.
+It worries me | They're bad against this :: Word is that this job is wrong for the speaker: these enemies shrug off their way of fighting, or it is hard for somebody like them.
+The client wants my skill | An odd job, just right for them :: An odd job: the client wants it done in one particular way, and that way is what the speaker does best.
+The client wants my people :: An odd job: the client wants only people of the speaker's own race or homeland for it.
+The client wants a skill I lack :: An odd job: the client wants it done in one particular way, and the speaker cannot do that, but goes along.
+The client wants other people :: An odd job: the client asked for people of another race or homeland than the speaker's, and the speaker goes along anyway.
+I'm no fighter :: The speaker has never learned to fight, only a trade, and is on the way to a fight.
+A job for my own people :: The client is the speaker's own people: the land or tribe they come from.
+A job for my people's enemies :: The client is a land that is in conflict with the speaker's own people.
+Taking a side in a conflict :: Two lands are in conflict, and this job helps one of them against the other. The speaker belongs to neither.
+A strange time to go | Blood moon, fog, a region in danger :: Something is wrong out there this week: a bad sky, a bad fog or a danger over the whole land. Which of them is not known.
+The enemies are very tough :: Word is that the enemies there are far tougher than usual. In what way is not known.
+Standing in the wrong place | An archer in front, a fighter at the back :: The leader has put the speaker in a place in the marching line that does not suit how they fight: too far in front, or too far back. Which of the two is not known.
+I packed something | Carries a battle item :: The speaker has packed one useful thing for this job. What it is is not known (a rope, a map, a healing drink, something that burns).
+The fort is attacked | A raid at home :: Enemies are attacking the company's own fort, now, and the squad goes to meet them. Nobody is setting out. Who the enemies are is not known.
+## lands | The squad arrives in this kind of land on a job. The speaker says something about where they are. The weather, the season, the hour and the enemy are not known.
+Wilderness :: Woods, swamps, wild hills: no road and no houses.
+Mountains :: High, steep mountains.
+Caves :: Under the ground: caves, tunnels, mines or cellars. Dark.
+Waterside :: At the water: a lake, a river, a beach or a harbour.
+Wastes :: Dry, empty land: sand, ash, stones, hardly anything alive.
+Ruins :: An old broken city or temple where nobody has lived for a long time.
+A town :: A town or village with houses and streets. Something is wrong in it, or the squad would not be here.
+A stronghold :: A castle, keep or fort that belongs to somebody else, with thick walls.
+A holy place :: A temple, an abbey, a shrine or a crypt.
+Another world :: A place that is not in this world at all: nothing there is the way it should be. What it looks like is not known.
+## curio | The one line this kind of person says every time they step up to something on the way.
+Stepping up to a curio | Whatever it is: a chest, a person, an animal :: On the way the squad comes to something: a locked chest, a stranger, an animal, a broken bridge, an altar, anything. The speaker is the one who steps up and deals with it. The same line is said every time, hundreds of times in a game, so it is the plainest of all: it fits a thing, a person and an animal alike, any trade and any chance, and says nothing of how it will go.
+## foes | The squad stands before these enemies, and the fight is about to start. Said to the squad, to the enemies or to nobody. There are several of them. Two fights are never alike: what is told here is what is always there, "may be" is only sometimes there. What they wear, hold or do just now, how big they are, and what the speaker wears and fights with is not known.
+Bandits :: Outlaws who rob people on the road: a rough mix of men and women.
+Beasts :: Wild animals: a pack or herd. They may be wolves, bears, boars or others.
+Celestials :: Stern winged beings of light from heaven, armed and hostile. They think they are in the right.
+Constructs :: Clockwork machines of metal that move and fight on their own. Nobody is inside.
+Cultists :: Robed fanatics of a dark faith.
+Demons :: Horned, muscular brutes from below, made for violence.
+Devils :: Horned tricksters from below, polite and false, fond of bargains and contracts.
+Dragons :: Dragons, drakes and their scaly small servants. Some are huge; they breathe fire.
+Eldritch :: Tentacled things with too many eyes, from somewhere beyond the world. Looking at them hurts the mind.
+Ensorcelled thralls :: Men and women whose minds are held by an enchanter, made to fight against their will.
+Fae :: Beautiful, cruel little and large folk of the fairy court, who love tricks and games.
+Gargoyles :: Statues and stone monsters that have come alive.
+Ghosts :: The restless dead: pale, half see-through, wailing.
+Golems :: Huge figures of clay, stone or iron, made by somebody with runes, that obey and never tire.
+Greenskins :: A loud crowd of orcs and goblins who enjoy a fight.
+Inquisitors :: Zealous holy witch hunters, sure that everybody but them is guilty.
+Insects :: Insects and spiders as big as people or bigger.
+Mermen :: Fighting folk of the sea, with fins and scales.
+Plants :: Plants that walk, grab and bite: thorns, vines, flowers with teeth.
+Skeletons :: Dead soldiers, nothing left but bones, still fighting.
+Slavers :: People who catch other people to sell them.
+Slimes :: Blobs of living slime that swallow things and burn what they touch.
+Soldiers :: A drilled company of soldiers in rank and file. Whose they are is not known.
+Spirits :: Old spirits of nature and of ancestors, some in the shape of animals.
+Tribesmen :: Warriors of a wild tribe, defending what they think is theirs.
+Vampires :: Pale, elegant drinkers of blood, very old and very quick.
+Zombies :: Rotting dead that shamble on. Slow, and they smell.
+Northern Jarldom :: Warriors of the Northern Jarldom, a proud cold land of longships, axes and round shields.
+Western Kingdom :: Knights, archers and foot soldiers of the Western Kingdom, a land of castles, honour and ranks.
+Eastern Empire :: The guard of the Eastern Empire: calm, disciplined, perfectly drilled.
+Southern Isles :: Sailors and raiders of the Southern Isles: warm, loud, with curved swords and harpoons.
+Wolfkin Tribes :: Hunters of the Wolfkin Tribes: people with wolf ears and tails who fight as a pack.
+Catfolk Bazaar :: Knives of the Catfolk Bazaar: quick, sly people with cat ears and tails, for whom everything has a price.
+Elven Woods :: Wardens of the Elven Woods: silent, graceful archers and druids, very old and very proud.
+Dragon Throne :: Guards of the Dragon Throne: big dragonkin with horns and scales, who serve a lord sitting on a hoard.
+Orc Horde :: Warriors of the Orc Horde: big, loud, strong, who take what they want.
+## boss | The last fight of the job: the one who leads these enemies steps out. Said to the squad, to that leader or to nobody. The leader is another one each time, a man, a woman or a creature, and never the same: how that one looks (big, furry, hatted, armed), what they carry, and whether they have said, done or roared anything yet is not known, and nobody has been touched yet. Only what is told here is always so. The line speaks to them ("you") or calls them "that one", "their leader" or something as open, and never "he", "she", "king" or "queen".
+Bandits :: The leader of the outlaws, the worst of them, whom the others are afraid to cross.
+Beasts :: The leader of the wild animals, far bigger or wilder than the others.
+Celestials :: The highest of the winged beings here, terribly bright and sure of being right.
+Constructs :: The greatest of the machines, or the one who built them. Far more dangerous than the others.
+Cultists :: The head of the cult, who believes every word of it.
+Demons :: The demon the other demons obey.
+Devils :: The master of the devils, very polite, who wants something from everybody.
+Dragons :: The one the dragons obey: a great dragon, or somebody who commands them.
+Eldritch :: The worst of the things from beyond. The mind does not want to look at it.
+Ensorcelled thralls :: The strongest of the ensorcelled, or the enchanter who holds their minds.
+Fae :: The highest of the fairy court here: beautiful, bored and cruel.
+Gargoyles :: The greatest of the living statues, old and huge.
+Ghosts :: The oldest and angriest of the ghosts, who will not rest.
+Golems :: The greatest of the golems, or the one who makes them.
+Greenskins :: The chief of the orcs and goblins: whoever is strongest and loudest.
+Inquisitors :: The highest of the witch hunters, who has already judged everybody here.
+Insects :: The one the whole swarm obeys, bigger than all the others.
+Mermen :: The one the sea folk obey.
+Plants :: The one all the plants here grow from or obey.
+Skeletons :: The one who leads the dead soldiers, dead too or their master.
+Slavers :: The head of the slavers, who looks at people and sees money.
+Slimes :: The greatest of the slimes, which has swallowed a great deal.
+Soldiers :: The commander of the soldiers, who has planned this fight.
+Spirits :: The oldest of the spirits here, which was here long before people were.
+Tribesmen :: The one the tribe follows, the best warrior or the wisest of them.
+Vampires :: The master of the vampires, centuries old.
+Zombies :: The worst of the rotting dead, or the one who raised them.
+Northern Jarldom :: One of the Jarl's best, sent to win.
+Western Kingdom :: A noble or champion of the King, very sure of their rank.
+Eastern Empire :: One of the Empress's best, calm and in no hurry.
+Southern Isles :: The one who leads the raiders of the Isles, and enjoys this.
+Wolfkin Tribes :: The one the pack follows.
+Catfolk Bazaar :: One of the Bazaar's masters, who has a price for everything and everybody.
+Elven Woods :: One of the Elder's best, hundreds of years old and not impressed.
+Dragon Throne :: A champion of the Dragon Throne, who guards a hoard and despises thieves.
+Orc Horde :: One of the Horde's champions, who fought their way up to that place.
+## after | A fight on a job is just over, and the squad stands where it was fought. Said to the squad, to {n} or to nobody. {n} is somebody of the squad. The enemy, the place, the speaker's weapon, and which part of the body was hit are not known.
+Won | Nothing special happened :: They won. Nothing special happened, and there may be more fights ahead.
+Nobody was hurt :: They won without a scratch on anybody.
+Over quickly :: They won almost at once.
+It took very long :: They won, after a very long and tiring fight.
+Somebody is down | To the one who fell :: {n} was knocked down badly wounded in that fight, but lives. The speaker is with {n} now and talks to {n}.
+I got hurt :: The speaker was wounded and knocked down in that fight, and is up again.
+It was very close | Nearly fell :: The speaker came very close to going down.
+Barely standing | On their last strength :: The speaker stands on their last strength: one more blow would have been enough.
+I felled the boss :: The speaker struck the last blow against the enemies' leader. The job is done.
+Torv did most of it :: {n} did most of the fighting. Another of the squad says it, to {n} or about {n}.
+Torv felled one after another :: {n} brought down one enemy after another. Another of the squad says it, to {n} or about {n}.
+I felled several at once :: The speaker brought down several enemies in one go.
+I hit them all :: The speaker hit all of the enemies at once; they were not all brought down by it.
+A perfect hit | It felled the enemy :: The speaker made one perfect hit, and that enemy fell.
+A perfect hit | It did not fell :: The speaker made one perfect hit. That enemy stayed on its feet for a while longer.
+Worn down at last | Poison, fire or bleeding did it :: Something the speaker did to an enemy earlier (poison, a burn or a wound, which of them is not known) went on working, until that enemy fell by itself.
+I felled the last one | Out of strength :: The speaker brought down the last enemy, and has no strength left.
+An enemy's perfect hit :: An enemy made one perfect hit on the speaker, and it hurt.
+I took a huge blow :: The speaker took one huge blow and stayed on their feet.
+Torv shielded me :: {n} stopped a blow that was meant for the speaker. The speaker says it to {n}.
+Torv healed me :: {n} healed the speaker in the fight, just in time. The speaker says it to {n}.
+What I packed helped :: The one thing the speaker had packed for this job has just been of use. What it is is not known.
+We ran | Beaten, or it could not be won :: The fight is lost or cannot be won, and the squad runs, now.
+## home | The squad comes home from a job, and each of them says one thing about how it went. Said to the leader, to the others or to nobody. {n} is somebody of the squad. The enemy, the place, the client, the speaker's weapon, and which part of anybody's body is hurt are not known.
+A good quest :: They won, and nobody was badly hurt.
+We won, but it cost us :: They won, and at least one of them came home wounded.
+It failed :: They lost: the job is not done.
+We turned back in time :: They turned back before the end, alive. The job is not done.
+The boss fell easily | I did it :: The speaker brought down the enemies' leader, and it was easy.
+The boss fell easily | Torv did it :: {n} brought down the enemies' leader, and made it look easy.
+The boss was hard | I did it :: The speaker brought down the enemies' leader at last, after a very hard fight.
+The boss was hard | Torv did it :: {n} brought down the enemies' leader at last, after a very hard fight.
+The boss beat us :: The enemies' leader was too strong for them. They lost.
+Torv did most of the fighting :: {n} did most of the fighting on this job.
+Torv took the blows for us :: {n} stood in front and took the blows meant for the others.
+What a moment Torv had :: {n} did something astonishing in one of the fights. What it was is not known.
+I'm hurt :: The speaker comes home wounded and needs a healer.
+Torv is hurt :: {n} comes home wounded and needs a healer.
+I nearly died :: The speaker nearly died out there, and is not badly hurt now.
+Torv nearly died :: {n} nearly died out there, and is not badly hurt now.
+All the pay :: The company got the whole pay the client promised.
+Part of the pay :: The company got only a part of the pay the client promised.
+No pay :: The company got no pay at all.
+We found something :: They bring something home that they found on the way. It may be an old treasure, goods, a prisoner or somebody who wants to join: which is not known.
+What I packed was worth it :: The one thing the speaker had packed was of use on this job. What it is is not known.
+I never needed what I packed :: The speaker carried the one thing they had packed the whole way and never needed it. What it is is not known.
+Packed it and got hurt anyway :: The speaker had packed something against getting hurt, and got hurt anyway. What it is is not known.
+I did well on the way | At a curio :: On the way the speaker managed something tricky that was not a fight. What it was is not known.
+Torv did well on the way :: On the way {n} managed something tricky that was not a fight. What it was is not known.
+I failed on the way :: On the way the speaker tried something tricky that was not a fight, and it went wrong. What it was is not known.
+Torv failed on the way :: On the way {n} tried something tricky that was not a fight, and it went wrong. What it was is not known.
+## week | The week is over, and a few people in the fort say something about it. The thing that happened is shown beside the line, so the line does not have to explain it, only to fit it. The speaker's trade is not known. {n} is somebody else of the company.
+I went up a level :: The speaker has become clearly stronger and better at what they do.
+I could, but my heart isn't in it | Morale too low to level :: The speaker is ready to become stronger, but is too unhappy for it.
+I got worse | Morale fell :: The speaker is so unhappy that they have become worse at everything they do.
+I got better at my skill :: The speaker got better at one thing they do. What it is is not known.
+My training is done :: The speaker has finished a course of lessons. In what is not known.
+A week of lessons :: The speaker spent the week taking lessons from somebody. In what is not known.
+I taught somebody :: The speaker spent the week teaching somebody of the company, or a captive. In what, and how it went, is not known.
+A week of work :: The speaker worked at the fort all week. At what is not known.
+A week without a job :: The speaker had nothing to do all week.
+A week in bed :: The speaker spent the week in a sickbed, healing.
+Came home hurt :: The speaker came home from a job this week with a wound. What it is is not known.
+Healed :: The speaker's wound has healed. What it was is not known.
+Back from working for a client :: The leader lent the speaker to a client for a week, and they are back. At what they worked, and how it was, is up to the speaker, as long as no trade is named.
+Raised spirits :: The speaker is much happier than last week. Why is not known.
+Low spirits :: The speaker is much unhappier than last week. Why is not known.
+A better mood | A thrall's fear went down :: The thrall is less afraid of the leader and the guards than last week.
+A worse mood | A thrall's fear went up :: The thrall is more afraid of the leader and the guards than last week.
+Too little food :: The speaker did not get enough to eat this week.
+Nothing to drink :: The speaker did not get enough to drink this week.
+No way to wash :: The speaker had nothing to wash with this week.
+No proper clothes :: The speaker did not get the clothes they need this week.
+No medicine :: There was no medicine for the speaker this week. They are not ill, as far as anybody knows.
+Nothing to do for fun :: There was nothing to do for fun in the fort this week.
+A bad place to sleep :: The speaker's room or bed is poor.
+Nothing for their wellbeing | The goods ran out :: The small comforts the thralls get (something warm, something clean, something for a sore back) ran out this week. Which of them is not known.
+Nothing for their discipline | The goods ran out :: The hard work and the punishments that keep the thralls in line stopped this week.
+Something new to eat | The first time :: For the first time the speaker gets a kind of food they never had here before. What it is is not known.
+Something new to drink :: For the first time the speaker gets a drink they never had here before. What it is is not known.
+Something new to wash with :: For the first time there is something new for washing or smelling good. What it is is not known.
+New clothes :: For the first time the speaker gets a new kind of thing to wear. What it is is not known.
+New medicine :: For the first time the fort has a new kind of medicine. What it is is not known.
+Something new for fun :: For the first time there is something new to do for fun in the evening. What it is is not known.
+A better room :: The speaker's room got something new that makes it better. What it is is not known.
+Something new for their wellbeing | A rug, soap, a cloak :: For the first time the thralls get a new small comfort. What it is is not known.
+Something new for their discipline | Harder work, more guards :: For the first time there is a new, harder way of keeping the thralls in line. What it is is not known.
+Enjoyed something this week | Any need :: The speaker had something this week that they really enjoyed. What it is is not known (a meal, a bath, a drink, a game).
+We ran out of something :: The fort ran out of something it uses every week. What it is is not known.
+Something is running low :: Something the fort uses every week will soon run out. What it is is not known.
+A new building :: The fort has a whole new building. What it is for is not known.
+A building got better :: One of the fort's buildings was made bigger and better. Which one is not known.
+We made something new | The one who made it :: The speaker has made something the fort never made before. What it is is not known.
+We finished somebody's order :: The company has delivered what a client had ordered. What it was is not known.
+We found a recruit | A new person waits at the door :: Somebody was found who may join the company. Nothing is known of them yet.
+We took a captive :: The company has a new captive in a cage. Nothing is known of them yet.
+We found a relic :: The company has found a relic: something old and remarkable. What it is is not known.
+A rare recruit :: Somebody quite exceptional was found who may join the company.
+A rare captive :: The company has a new captive in a cage who is quite exceptional and worth a fortune.
+A rare relic :: The company has found a relic that is quite exceptional. What it is is not known.
+I'm new here | My first week :: The speaker's first week in the company is over.
+I'm new here | A thrall's first week :: The speaker's first week as the company's thrall is over. Before that they were a captive.
+Somebody joined us :: Somebody new joined the company this week.
+Somebody became a thrall :: A captive was made a thrall of the company this week.
+Somebody left us :: Somebody of the company walked out for good this week, because they had had enough.
+You sent somebody away :: The leader sent somebody of the company away for good this week. Why is not known.
+Somebody was sold | A thrall or captive :: The leader sold one of the thralls or captives this week.
+Somebody escaped :: One of the thralls or captives escaped this week and got away for good.
+Torv and I are friends :: The speaker and {n} have become friends.
+Torv is my best friend :: {n} is now the speaker's best friend.
+Torv is my rival :: The speaker and {n} have become rivals: each wants to be better than the other.
+Torv is my enemy :: The speaker and {n} cannot stand each other any more.
+Torv and I drifted apart :: The speaker and {n} were close, and no longer are. Nothing happened, it just faded.
+Torv and I made peace :: The speaker and {n} had fallen out, and have made it up.
+Torv and I are in love :: The speaker and {n} have become a couple.
+Torv and I are engaged :: The speaker and {n} are going to marry. Who asked whom is not known.
+Torv and I got married :: The speaker and {n} got married this week.
+Torv and I are in trouble | A couple who quarrel :: The speaker and {n} are a couple, and quarrel a lot lately.
+Torv and I broke up :: The speaker and {n} were a couple, not married, and have parted.
+Torv and I are divorced :: The speaker and {n} were married, and have parted.
+Torv and I are together again :: The speaker and {n} had parted, and are a couple again.
+Torv is my family | They find out :: The speaker has found out that {n} is a relative. How they are related is not known.
+My family is in our cage | Kin taken captive :: A relative of the speaker is one of the company's captives now, in a cage. How they are related is not known.
+The week's news | An event :: Something out of the ordinary happened to the fort this week, good or bad. What it was is not known.
+A long event is over :: Something that went on for weeks is over at last. It may have been a good time or a hard one.
+Spring comes :: Spring has begun.
+Summer comes :: Summer has begun.
+Autumn comes :: Autumn has begun.
+Winter comes :: Winter has begun.
+## paper | The company's own weekly paper is out. Each piece of news has one comment printed under it, by somebody of the company. The reader has just read the news itself, a small story, so the comment only answers it. What the story was is not known, only what comes of it, told here. The speaker says what they think, feel or will do about it.
+Goods came in :: The company got goods for nothing. What they are is not known.
+Goods stolen or spoiled :: The company lost some goods: stolen, spoiled or broken. Which is not known.
+Gold came in :: The company got some gold it had not worked for.
+Gold stolen :: The company lost some gold: stolen, cheated away or wasted. Which is not known.
+A building does well :: One of the fort's workplaces will make more than usual this week.
+A building does badly :: One of the fort's workplaces will make less than usual this week.
+Somebody works better :: One person of the company works better than usual this week.
+Somebody works worse :: One person of the company works worse than usual this week.
+A whole group works better :: Many people of the company work better than usual this week.
+A whole group works worse :: Many people of the company work worse than usual this week.
+Something is free this week | A need costs nothing :: One thing everybody needs (food, drink, a bath, medicine or the like) costs the company nothing this week.
+We use less this week :: The company uses up less of its stores than usual this week.
+We use more this week :: The company uses up more of its stores than usual this week.
+Quests pay better :: Jobs pay better than usual this week.
+Quests pay worse :: Jobs pay worse than usual this week.
+Harder enemies, richer loot :: The enemies out there are tougher this week, and there is more to win.
+The squad starts out weak | Fog, bad air, no sleep :: Whoever goes out on a job this week is worn out before it starts.
+A useful gift | A potion or something to learn from :: The company was given something useful. What it is is not known.
+Somebody learned a lot :: One person of the company learned a great deal at once.
+A lesson went faster :: Somebody's lessons are going faster than planned.
+A stranger at the gate | A recruit :: Somebody came to the gate who wants to join.
+New captives :: The company has one or more new captives.
+An old thing turned up | A relic :: The company came by a relic: something old and remarkable. What it is is not known.
+A box turned up | A lootbox :: The company came by a closed box. What is in it is not known.
+People came to join us :: Several people came to the gate who want to join.
+A captive may escape :: One of the captives is getting ready to escape.
+Captives obey better :: The captives make less trouble than usual this week.
+Captives obey worse :: The captives make more trouble than usual this week.
+A faction likes us more :: One of the great lands around thinks better of the company now.
+A faction likes us less :: One of the great lands around thinks worse of the company now.
+Factions at war :: Two of the great lands around are at war with each other.
+Everybody is in a good mood :: Everybody in the company is happier this week.
+Everybody is in a bad mood :: Everybody in the company is unhappier this week.
+The thralls are afraid :: The company's thralls are more afraid than usual this week.
+The thralls are calm :: The company's thralls are less afraid than usual this week.
+Two became close :: Two people of the company have become close: friends, or more. The speaker is neither of them.
+Two are quarrelling :: Two people of the company have fallen out. The speaker is neither of them.
+A wedding :: Two people of the company got married. The speaker is neither of them.
+An extra quest :: One more job than usual was offered to the company this week.
+Good news about me | It happened to them :: The story is about the speaker, and it is good news. What it was is not known.
+Bad news about me | It happened to them :: The story is about the speaker, and it is bad news. What it was is not known.
+Good news | Anything else :: Some other good news for the company.
+Bad news | Anything else :: Some other bad news for the company.

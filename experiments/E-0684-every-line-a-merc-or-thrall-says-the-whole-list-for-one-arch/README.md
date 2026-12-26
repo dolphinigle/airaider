@@ -27,4 +27,12 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 
 ## Next
 
-**START HERE.** The list is settled; curios get one placeholder line an archetype (point 2787), their real lines wait (FT-140); it is written into archetypes.md by `todo.py`. The designer will ask for one subagent responsible for all the writing: give it `BRIEF.md` (its own words need no retelling). Not started. Its trial comes back to the designer before the bulk.
+**START HERE.** The trial (`BRIEF.md` steps 1, 2 and 5) is done on 2026-12-26 and waits for the designer's look; the bulk is NOT started. All its lines, to read: [trial.txt](trial.txt) (16,925: eleven voices, every moment, own lines for Cooking, Roguery, Intimidation, Unorthodox and Blood). After the designer's word: change what they ask in `moments.txt`, `skills.txt` or the prompt in `write.py`, then the bulk, one group after another: `VOICES=all SKILLS=all ./run.sh bulk opus prestige`, then own, "week,paper", out, lands, foes, boss, after, home. Still to write for the bulk: `final.py` (raw to `final/<archetype>.json`, the curio line marked `placeholder`) and the one shared set of muffles for the two gagged thralls.
+
+**The scripts.** `lines.py` keys, texts and counts (485,493 lines, equal to `counts.json`); `moments.txt` and `skills.txt` what is true and what is not known at each moment and for each skill; `write.py` the writer; `rules.py` the code checks of one line and the near-copy index; `read.py` the cold reader with planted wrong lines; `checks.py` the checks over a whole run; `run.sh` all of it until nothing fails (resumes); `show.py` random lines, or a whole group. Raw in `raw/t1`.
+
+**The trial's numbers.**
+- Writer: Opus, low. Against Sonnet on the same 1,615 lines the cold reader failed 0.8% of Opus's and 2.4% of Sonnet's, and in a blind side-by-side of 32 sets Claude picked Opus 20 times, Sonnet 8 (4 ties). Opus takes 1.4 times as long.
+- 18,708 lines came back; the code checks dropped 4.3% (2.6% too like another line); the reader then failed 0.7% (a fact the moment does not give, mostly at bosses). All were written again until nothing failed.
+- Planted wrong lines seen by the reader: made-up wrong ones 335 of 335, lines from another moment 117 of 155, another voice's lines 105 of 173 (a sample of the missed ones, read by hand, mostly fits where it was put).
+- Speed at four calls: about 41,600 lines an hour written, 190,000 read. The bulk: 13.5 hours of writing at the trial's speed of each group, about 15 with the near-copies that 194 voices will add (an estimate), 2.6 of reading, if the subscription's limit allows; about 16 million tokens written.

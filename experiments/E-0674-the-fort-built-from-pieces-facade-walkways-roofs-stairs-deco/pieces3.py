@@ -94,7 +94,7 @@ def loose():
 CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780], 'l-4': [1580], 'v-2': [1440], 'v-3': [3180], 'c-3b': [2645], 'c-4b': [1645, 4115], 'c-5b': [2650], 'l-3b': [2060], 'l-4b': [2880]}   # where the plan stands a chimney; tier 2's free roofs are mirrored
 CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]; CHIM |= {f't{t}-'+k: v for t in (3, 4, 5, 6) for k, v in list(CHIM.items()) if k[0] != 't'}
 FOOT = 50
-NEW = {f't{t}-'+i: w for t, d in __import__('roofs3').D.items() for i, (_, w) in d.items()}
+NEW = {f't{t}-'+i: w for t, d in __import__('concept').T.items() for i, (_, w) in d['roofs'].items()}; CHIM |= {f't{t}-'+k: v for t in (1, 2) for k, v in list(CHIM.items()) if k[0] != 't'}
 def own(im, at):   # of a sheet with three roofs only this one: what reaches in from a neighbour's place is wiped
     a = np.asarray(im).copy(); lab, k = N.label(a[..., 3] > 40); x0, x1 = max(0, at[0]), min(a.shape[1], at[1]); inn = np.bincount(lab[:, x0:x1].ravel(), minlength=k+1); al = np.bincount(lab.ravel(), minlength=k+1); keep = inn > .5*al; keep[0] = False; a[~keep[lab]] = 0; a[:, :x0-60 if x0 > 60 else 0] = 0; return Image.fromarray(a, 'RGBA')
 def lit(a, z, g):   # tier 3 on: the lit windows found in the picture itself, for its plan no longer draws them (roofs3.py)
@@ -125,7 +125,7 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
     for o in N.find_objects(lab):
         w, h = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x = (o[1].start+o[1].stop)/2
         if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy'])-(98-FOOT if s != s0 else 0), round(max(max(w, h)*.8, 170))])
-    if late in ('t3-', 't4-', 't5-', 't6-'): W_ = lit(a, z, g)
+    if late: W_ = lit(a, z, g)
     al = p[..., 3] > 128; C_ = []
     for x in (CHIM.get(i, []) if 'himney' in NEW.get(i, 'chimney') else []):   # the chimney's flat top: the highest level stretch near its planned place
         t = [(int(np.argmax(al[:, round(f(X, 0)[0])]))/z-g['oy'], X) for X in range(x-420, x+421, 20)]; ch = [(y, X) for (y, X), (y2, _), (y3, _) in zip(t[1:], t[2:], t[3:]) if max(abs(y-y2), abs(y-y3)) < 16 and y < -480]; C_.append([X_[len(X_)//2] if (X_ := [X for y, X in ch if y-min(ch)[0] < 24]) else x, round(min(ch)[0]) if ch else -600])

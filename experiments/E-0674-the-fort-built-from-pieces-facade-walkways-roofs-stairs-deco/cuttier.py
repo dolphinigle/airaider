@@ -1,16 +1,16 @@
 """A tier's sheets (tiers.py) cut to tier 1's sizes and foot points: python3 cuttier.py <tier> [walls edges floors rails stairs parts yard more roofs winter] -> raw/page/k/t<tier>-*.webp, raw/kit/kit3.json"""
-import sys, os, json, numpy as np; from PIL import Image
-import pieces3 as Q, cut2 as C, tiers as T, edges2 as E, bulk as B; H, O, L = Q.H, Q.O, Image.LANCZOS; DARK = np.array([44, 26, 24])
-LIFT = {3: (1., 1.28)}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
+import sys, os, json, shutil, numpy as np; from PIL import Image
+import pieces3 as Q, cut2 as C, tiers as T, frame6 as F6, edges2 as E, bulk as B; H, O, L = Q.H, Q.O, Image.LANCZOS; DARK = np.array([44, 26, 24])
+LIFT = {1: (1., 1.), 3: (1., 1.28)}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
 def solidmid(c, ax, half=108):   # no sky between the stones inside the wall
     g = np.asarray(c).copy(); u = g[:, ax-half:ax+half].astype(float); al = u[..., 3:]/255; u[..., :3] = u[..., :3]*al+DARK*(1-al); u[..., 3] = 255; g[:, ax-half:ax+half] = u.astype('uint8'); return Image.fromarray(g, 'RGBA')
 def walls(t, K):
     p = f't{t}-'; want = {}; k = dict(u=0, d=0)
     for s in ('wu-a', 'wu-b', 'wd-a', 'wd-b', 'wd-c'):
-        im = Q.load(p+s); v = s[1]; whole = Q.med(im)
+        im = Q.load(p+s); v = s[1]; whole = Q.med(im); at = F6.found(np.asarray(im))
         want.setdefault(v, whole)
         for n in range(6):
-            cx = T.X0+n*T.STEP+120; c = im.crop((cx-138, 0, cx+138, 941)); m = np.asarray(c)[..., 3] > 128; cov = m.mean(0); c = solidmid(Q.like(c, whole, want[v]), 138, 108); a = np.asarray(c); s0 = np.flatnonzero(cov > .5); print(p+f'wall-{v}{k[v]}', 'sides', s0[0]-138, s0[-1]-138, 'sky inside %.1f%%' % (100*(1-m[:, 30:246].mean())))
+            u, w = at[n]; g = round(18*(w-u)/240); c = im.crop((u-g, 0, w+g, 941)).resize((276, 941), L); m = np.asarray(c)[..., 3] > 128; cov = m.mean(0); c = solidmid(Q.like(c, whole, want[v]), 138, 108); a = np.asarray(c); s0 = np.flatnonzero(cov > .5); print(p+f'wall-{v}{k[v]}', 'sides', s0[0]-138, s0[-1]-138, 'sky inside %.1f%%' % (100*(1-m[:, 30:246].mean())))
             Q.save(C.lift(c, LIFT[t][v == 'd']), p+f'wall-{v}{k[v]}', 138, 852, K); k[v] += 1
 def edges(t, K):
     p = f't{t}-'; wu, wd = (Image.open(f'{H}/raw/plan/look-t{t}-{x}.png').convert('RGBA') for x in 'ud'); w0 = Q.med(wu, (30, 60, 220, 600)); up, dn = LIFT[t]
@@ -33,6 +33,10 @@ def rails(t, K):
     for k in range(5):
         y = 46+k*184; r = np.flatnonzero(a[max(0, y-40):y+130].mean(1) > .05)+max(0, y-40); print('rail', k, 'planned', y-6, y+93, 'drawn', r[0], r[-1]); y1 = min(int(r[-1])+1, y+100); c = im.crop((196, y1-98, 1476, y1))
         Q.save(c, p+f'rail-r{k}', 0, 96, K); Q.save(c.crop((960, 0, 1280, 98)).resize((185, 98), L), p+f'edge-rail-r{k}', 185, 96, K)
+def keep(t, K):   # tier 1's walkways, rope railing and stairs stay the accepted ones (points 2748, 2775), under the new name
+    J = json.load(open(H+'/raw/kit/kit3.json')); N0 = {**json.load(open(H+'/raw/kit/kit.json')), **J}; M_ = {f'{k}-{s}{w}': f'{k}-{s}{w}' for k in ('deck', 'curb') for s in 'acde' for w in ('', 'w')} | {f'{e}rail-r{n}{w}': f'{e}rail-r{n}{w}' for e in ('', 'edge-') for n in range(5) for w in ('', 'w')} | {f'edge-{k}{w}': f'edge-{k}{w}' for k in ('deck', 'curb') for w in ('', 'w')} | {'stair-0': 'stair-1', 'stair-1': 'stair-3', 'stair-2': 'stair-5'}
+    for a, b in M_.items():
+        if b in N0 and os.path.exists(f'{O}/{b}.webp'): shutil.copy(f'{O}/{b}.webp', f'{O}/t{t}-{a}.webp'); K[f't{t}-{a}'] = N0[b]
 def two(fn, t, K, **kw):   # tier 2's own cutters, on this tier's sheet
     C.T_ = f't{t}-'; g = Q.load; Q.load = lambda i: g(f't{t}-'+i[3:] if i[:3] == 't2-' else i)
     try: K.update(fn())

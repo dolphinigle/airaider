@@ -14,10 +14,10 @@ def one(k):
     shutil.copy(f'{X("0678")}raw/strips/{STR.get(k, k)}-t1.webp', f'{O}strip-{k}.webp')
 if __name__ == '__main__':
     with TP(3) as p: list(p.map(one, B))
-    for n in ('fort', 'near-2,2', 'near-4,0', 'near-3,-1'): put(n, Image.open(f'raw/fort/{n}.png').convert('RGB'), 88)
-    for u in ('up', 'down'): put('empty-' + u, fit(X('0674') + f'raw/page/k/empty-{u}.webp', 540, 270), 84); put('big-' + u, fit(X('0674') + f'raw/page/k/empty-{u}.webp', 1156, 650), 84)
+    for n in ('fort',): put(n, Image.open(f'raw/fort/{n}.png').convert('RGB'), 88)
+    for u in ('up', 'down'): put('empty-' + u, fit(X('0674') + f'raw/page/k/empty-{u}.webp', 540, 270), 84)
     im = Image.open('raw/fort/fort.png').convert('RGB'); put('emblem', im.crop((330, 50, 1100, 820)).resize((440, 440), Image.LANCZOS), 86) # the company's own fort, in the middle of the tree
-    tiers(put, X('0675') + 'raw/pics/tu-smithy-1.png', 'w-smithy'); tiers(put, X('0675') + 'raw/pics/tu-c-2.png', 'w-farm'); tiers(put, X('0678') + 'raw/pics/tu-tavern.png', 'w-tavern')
+    tiers(put, X('0675') + 'raw/pics/tu-smithy-1.png', 'w-smithy'); tiers(put, X('0675') + 'raw/pics/tu-c-2.png', 'w-farm'); tiers(put, X('0678') + 'raw/pics/tu-tavern.png', 'w-tavern'); tiers(put, X('0673') + 'raw/pics/tu-embassy-1.png', 'w-embassy')
     g = Image.open(io.BytesIO(base64.b64decode(re.search(r'--ground:url\(data:image/\w+;base64,([^)]+)\)', open(five + '/mock/play/paper-ground.css').read())[1]))).convert('RGB'); put('ground', g, 90); clean(put, g, 'sheet', 1156, 234, 0, 846)
     woodcut(put, X('0669') + 'raw/pics/dr-w-ups.png'); shutil.move(O + 'cut.webp', O + 'cut-ups.webp'); woodcut(put, X('0669') + 'raw/pics/dr-w-store.png', ((122, 74, 30), (150, 98, 26), (104, 58, 30)))
     put('bar', Image.open(L + 'w-bar-early.png').convert('RGB'), 94); put('sign-ew', Image.open(L + 'sign-ew.png').convert('RGBA'), 94); open('mock/play/ew.js', 'w').write('window.EW=' + json.dumps(sign('i/sign-ew.webp')) + ';\n')

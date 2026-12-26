@@ -34,7 +34,7 @@ MORE = ((40, 90, 400, 440), (470, 180, 900, 440), (970, 210, 1230, 440), (1300, 
 def things(sheet, t, K, w=''):
     if not has(sheet): return
     im = Q.load(sheet); bx = [(a, b, c-a, d-b) for a, b, c, d in MORE]
-    for k in range(7): c = iso(im, bx, k); b = c.getbbox(); c = c.crop(b); Q.save(c, f"{f't{t}-' if t > 1 else ''}yard-{k}{w}", c.width/2, c.height-6, K)
+    for k in range(7): c = iso(im, bx, k); b = c.getbbox(); c = c.crop(b); Q.save(c, f"{f't{t}-' if t > 1 or sheet[:3] == 't1-' else ''}yard-{k}{w}", c.width/2, c.height-6, K)
 def more():
     K = {}; med = Q.med
     for t in (1, 2): things(f'more{t}', t, K)

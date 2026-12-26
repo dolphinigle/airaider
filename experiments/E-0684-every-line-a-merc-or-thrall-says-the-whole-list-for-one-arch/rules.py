@@ -1,0 +1,63 @@
+"""What code can see wrong in one spoken line, and lines too like each other. bad(line, key, voice) -> why, or None. Used by write.py as the lines come in and by checks.py on all of them."""
+import re, collections, threading
+import lines as L
+W = lambda t: re.findall(r"[a-z{}]+(?:'[a-z]+)?", t.lower().replace('’', "'"))
+words = lambda t: len(re.sub(r"\.\.\.", ' ', re.sub(r"\b(?![iIaA]\b)([a-zA-Z])\.\.\.(?=\1)", '', t)).split())  # "I...climb" is two words, "m...maybe" one
+ENTRY = {v: ' '.join([e['who'], e['talks'], *e['lines'].values()]).lower() for v, e in L.VOICES.items()}
+LOW = {v: min(3, min(words(x) for x in e['lines'].values())) for v, e in L.VOICES.items()}  # a voice whose own samples are shorter may be shorter
+GAME = re.compile(r"\b(quests?|mercs?|morale|prestige|tiers?|levels?|levelled|leveled|xp|hp|stats?|npcs?|buffs?|debuffs?|cooldown|respawn|the player|curios?|loot ?box|bonus|recruits? card|the game)\b", re.I)
+SPELL = re.compile(r"\b(\w*(?:colou?r(?<!colour)|honor(?!ar)|armor|harbor|neighbor|favor|humor|rumor|labor(?!at|er|io)|behavior|flavor)\w*|gray|center|theater|mom(?:my|s)?|realiz\w*|recogniz\w*|apologiz\w*|organiz\w*|traveling|traveled|jewelry|pajamas|plow|gotten|mustache|defense|offense|cozy|ax|y'all|gonna|wanna|okay\?ok|fall comes)\b", re.I)
+PRON = re.compile(r"\b(he|him|his|himself|she|her|hers|herself|he's|she's|he'd|she'd|he'll|she'll)\b", re.I)
+ANTE = re.compile(r"\b(mother|father|mum|dad|grandmother|grandfather|gran|granny|grandma|grandpa|aunt|uncle|sister|brother|son|daughter|wife|husband|king|queen|lord|lady|prince|princess|duke|duchess|baker|miller|innkeeper|man|woman|boy|girl|neighbour|goddess|god|cat|dog|mare|horse|goat|cow|hen|bull|jarl|empress|farmer|trader|widow|baron|nan|nana|papa|mama|teacher|sergeant|captain|pedlar|priest|nurse|cousin|tortoise|a friend)\b", re.I)
+SEXED = re.compile(r"\b(husband|wife|bride|groom|bridegroom|boyfriend|girlfriend|sister|brother|bro|sis|son|daughter|mother|father|aunt|uncle|niece|nephew|lad|lass|boy|girl|man|woman|gentleman|gentlewoman|sir|madam|mister|missus|king|queen|prince|princess|lord|lady|handsome fellow)\b", re.I)
+CROWD = re.compile(r"\b(boys|girls|lads|lasses|ladies|gentlemen|gents|guys|fellas|men|sisters|brothers|brethren)\b", re.I)
+SELF = re.compile(r"\b(i'm|i am|i was|as|like) an? (?:\w+ ){0,2}(man|woman|girl|boy|lady|gentleman|lad|lass|wife|husband|mother|father)\b|\b(this|a) (old )?(girl|lady|gentleman) (needs|has|likes|knows|can)\b", re.I)
+FIG = re.compile(r"\b(rope|cold|wind|frost|silence|night|snow|winter|air|hunger|steel|sword|blade|arrow)s? (that )?(bites?|howls?|whispers?|sings?|screams?|stings?|groans?)\b|\bkicked the bucket\b|\bcalling my name\b", re.I)
+TITLES = r"(my lord|my lady|milord|milady|ma'am|madam|captain|commander|boss|sir|chief|guv|mistress)"
+ADDRESS = re.compile(rf"(?:^|[,.!?] ?){TITLES}(?=[,.!?]|$)|\b(?:the boss|called me (?:sir|madam))\b", re.I)  # said TO the leader; "my old captain" is somebody else
+GEAR = re.compile(r"\b(chains?|chained|unchain\w*|untie|collars?|leash\w*|shackles?|shackled|manacles?|cuffs?|cuffed|irons|fetters|gag|gagged|hobble\w*)\b", re.I)
+FREE = re.compile(r"\b(let me (?:go|out)(?: home| free)?(?=[.!?,]|$)|set me free|free me|release me|buy my freedom|my (?:pay|wages?)|a raise|pay me|i(?:'m| am) paid|run away with me|earn my freedom|when i'm free)\b", re.I)
+BODY = re.compile(r"\bmy (?:left |right |poor |good |bad )?(arm|leg|knee|shoulder|ribs?|hand|foot|head|back|ankle|wrist|thumb|toes?|fingers?|nose|jaw|eye|hip|elbow|ear|chest|side|tooth|teeth|tail)\b", re.I)
+HURT = {'orders/Put to bed hurt | A bed in the Infirmary', 'after/I got hurt', "home/I'm hurt", 'home/Torv is hurt', 'week/Came home hurt', 'week/Healed', "after/An enemy's perfect hit", 'week/A week in bed'}
+TWO = {k for k in (f'{g}/{t}' for g in L.M for t in L.M[g][1]) if '{n}' in L.text(k, 'sweetheart')}  # the moments about {n}
+OTHERS = re.compile(r'recruit|captive|joined|left us|sent somebody|was sold|escaped|became a thrall|My family|taught|stranger|Somebody|Two |wedding', re.I)
+KIDS = re.compile(r"\b(little ones|(?:my|you|such|good|these|all|well done|careful|dear|come on|hush|now|along),? (?:\w+ )?(?:children|kids|child)|(?:my|our) (?:babies|baby)|(?:the|poor) child|the (?:new )?(?:lad|lass|girl|boy)|laddie|lassie)\b", re.I)
+KIN = re.compile(r"\b(?:my|your|our|many|old|big|great-) ?(?:\w+ )?(?:mother|father|sister|brother|aunt|uncle|son|daughter|niece|nephew)s?\b|\bhusband,? (?:and|or|-and-|wife).{0,6}|\bwife,? husband\b", re.I)  # the speaker's own, or anybody's: nobody present is given a sex
+def bad(t, k, v):
+    g, m = k.split('/', 1); n = words(t); e = ENTRY[v]; th = L.thrall(v); own = g == 'own'; sexed = L.VOICES[v]['gender'] in ('man', 'woman') or own
+    if n > 14 or len(t) > 92 or n < LOW[v]: return 'length'
+    if re.search(r'[\d<>*_`\\[\]|#"“”()]', re.sub(r'\*(sniff|hic|yawn|cough|sob)s?\*', '', t)): return 'marks or digits'
+    if re.search(r'\{(?!n\})|(?<!\{)n\}', t) or 'Torv' in t: return 'slot'
+    if ('{n}' in t) != (k in TWO): return 'no {n}' if k in TWO else 'stray {n}'
+    if (x := GAME.search(t)) and x[0].lower() not in e: return 'game word'
+    if SPELL.search(t): return 'spelling'
+    if PRON.search(t) and not ANTE.search(t): return 'he or she'
+    if k in TWO and (PRON.search(t) and not re.search(r'\bmy (mother|father|sister|brother|gran\w*|mum|dad|aunt|uncle)\b', t) or SEXED.search(KIN.sub('', t))): return '{n} given a sex'
+    if g == 'boss' and SEXED.search(re.sub(r'\b(kings?|queens?|jarls?)\b', '', KIN.sub('', t))): return 'leader given a sex'
+    if not own and (x := CROWD.search(KIN.sub('', t))) and x[0].lower() not in e: return 'crowd given a sex'
+    if not sexed and SELF.search(t): return 'speaker given a sex'
+    if re.search(r",? children(?=[.!?,])|(?:^|, )child(?=[.!?,])", t, re.I) or (x := KIDS.search(t)) and x[0].lower() not in e and not (g in ('foes', 'boss') and x[0].lower() == 'little ones'): return 'a grown person as a child, or given a sex'
+    if FIG.search(t): return 'figure of speech'
+    if (x := ADDRESS.search(t)) and x[0].lower().strip(' ,.!?') not in e and g != 'boss': return 'address'
+    if th and GEAR.search(t): return 'gear on a thrall'
+    if th and FREE.search(t): return 'thrall asks'
+    if k in HURT and BODY.search(re.sub(r'(?:hold|held|holding|squeeze|take) my hand', '', t, flags=re.I)): return 'names the wound'
+    if k.startswith('after/Somebody is down') and re.search(r"\byour (?:left |right |poor )?(arm|leg|knee|shoulder|ribs?|head|back|chest|side|belly)\b", t, re.I): return 'names the wound'
+    if t in L.SAMPLES or t in L.VOICES[v]['lines'].values(): return 'a sample'
+FILL = set("ara fufu sweetie master hmph um uh oh ah well hehe haha ha the a an and is it's its it that's that i i'm to of so but".split())
+def grams(t, n=3): w = [x for x in W(t) if x not in ('ara', 'fufu', 'sweetie', 'master', 'hmph', 'um', 'oh', 'ah', 'well')]; return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
+class Near:  # every line kept so far; add() refuses one too like another
+    def __init__(s): s.at = collections.defaultdict(list); s.all = []; s.full = collections.defaultdict(set); s.lock = threading.Lock()
+    def like(s, t, k, v):
+        g = grams(t); f = ' '.join(W(t)); short = len(W(t)) < 4
+        if short: return next((x for x in s.full.get(f, ()) if x[0] == v and (x[1] == k or LOW[v] == 3) or x[1] == k), None)  # a very short line may come back in a voice of few words, at another moment
+        if f in s.full: return next(iter(s.full[f]))
+        c = collections.Counter(j for x in g for j in s.at.get(x, ()))
+        for j, m in c.most_common(3):
+            h, vv, kk, tt = s.all[j]
+            if m >= max(2, (.5 if vv == v else .6) * min(len(g), h) ) and m >= .4 * max(len(g), h): return (vv, kk, tt)
+    def add(s, t, k, v, force=False):
+        with s.lock:
+            if not force and (x := s.like(t, k, v)): return x
+            g = grams(t); i = len(s.all); s.all.append((len(g), v, k, t)); s.full[' '.join(W(t))].add((v, k, t))
+            for x in g: s.at[x].append(i)
