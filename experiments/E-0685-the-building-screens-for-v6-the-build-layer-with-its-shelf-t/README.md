@@ -51,4 +51,6 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Round 12 (point 2818):** the three looks "terrible": out. **Built = the sign in colour (a little richer) with its tier; can be built = sepia, pale like an old photo; locked = greyscale with a padlock.** "yup its good and clear". The page is painted after it: `prompts/page-tree-3.txt` from `page-tree-1.png` and the new `raw/plan/page.png`.
 
+**START HERE (2026-12-26, point 2820).** Accepted: the building tree (`page-tree-3`) and "Smithy built!" (`page-stands-1`), filed in concept-art.md. **Next, the rest of the building menus:** the Build layer and Decorate are liked playable mocks, not painted and not accepted in so many words; then the two animations (a room being built: the canvas or the crew; a place added to the fort: the roof lifts or is rebuilt), storyboards proposed, waiting for the designer's word. How the designer wants it: the mock first, then the artist paints the whole page (points 2808, 2814).
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
