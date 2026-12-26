@@ -5222,3 +5222,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2620. **Building signs: a pale face, the family's colour in the border (2026-12-26, the designer; E-0670).** Verbatim: "pls fix the banner colors so the icons are easier to see. the workshops is fine, but the rest has too strong color its making it hard to see i think. maybe just the border color?"; "but do put it side by side with this so i can compare". The pick between the two is open.
 
 2621. **Drawing is on the Codex subscription again (2026-12-26, the designer).** Verbatim: "btw codex sub has been reset pls use codex for drawing agn". Ends the paid-API spell of points 2358 and 2359; the API again only on the designer's word.
+
+2624. **The icons are accepted, pale signs included (2026-12-26, the designer; E-0670).** Verbatim: "yes looks good. ok icon work is done?", on the pale signs beside the coloured ones. So the pale faces with a coloured border stay (point 2620), and idea A stays for the nine icons with other ideas. *Not drawn yet, each waiting for its design:* moodlets, weather, settings; relic icons are folder 1's (E-0660).
