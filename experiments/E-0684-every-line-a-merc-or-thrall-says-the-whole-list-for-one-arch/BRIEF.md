@@ -41,4 +41,4 @@ The samples in `lines.txt` are Claude's and show the shape. They are not lines f
 - Work only in `/mnt/work/airaider/5`, in this folder; other files only as named here. No messages to other sessions.
 - Commit at each finished step (AGENTS.md; `node tools/rec.mjs index` and `check` first), keep this folder's README "START HERE" true so another can take over, one lesson line in findings.md at the end.
 
-About 738,000 lines (point 2801): 2,010 for each gender of a merc archetype, 1,884 for a thrall's. The time: from the trial's own speed.
+About 746,000 lines (points 2801, 2806): 2,010 for each gender of a merc archetype, 1,884 for a thrall's. The time: from the trial's own speed.

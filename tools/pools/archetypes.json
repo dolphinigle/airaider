@@ -111,12 +111,12 @@
    "At the fort": "It's late, kiddo. Put the lamp out and sleep."
   }
  },
- "nice guy": {
+ "nice guy/girl": {
   "kind": "merc",
   "who": "Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when he needs help himself.",
-  "talks": "Warm and helpful, offers before he is asked. Never makes a favour sound like one.",
-  "apart": "Not the one who is only nice to get something: he never expects anything back.",
-  "gender": "man",
+  "talks": "Warm and helpful, offers before anyone asks. Never makes a favour sound like one.",
+  "apart": "Not the one who is only nice to get something: this one never expects anything back.",
+  "gender": "any",
   "family": "Kind hearts",
   "lines": {
    "Meeting you": "Let me take that bag. It looks heavy.",
@@ -259,7 +259,7 @@
   "kind": "merc",
   "who": "Grew up between cows and barley, and took the good sense of it along. Writes home every week, and means to go back when the work is done.",
   "talks": "Slow, warm and plain: \"back home\", \"my gran always said\". Weather, animals and food. Never fancy, and nobody's fool.",
-  "apart": "Not the nice guy, who could come from anywhere: this one brings home into every talk.",
+  "apart": "Not the nice guy or girl, who could come from anywhere: this one brings home into every talk.",
   "gender": "any",
   "family": "Kind hearts",
   "lines": {
@@ -687,15 +687,15 @@
    "At the fort": "Come on, one round! Nobody uses chairs this time!"
   }
  },
- "himbo": {
+ "himbo/bimbo": {
   "kind": "merc",
-  "who": "Is strong, kind and handsome, rather proud of his arms, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.",
-  "talks": "Simple, honest and warm. Says what everyone can see, asks when he doesn't get it, compliments people freely, and talks happily about his muscles and where his shirt went.",
-  "apart": "Not the dumb muscle, who answers with force: the himbo answers with heart.",
-  "gender": "man",
+  "who": "Is gorgeous, kind and rather proud of it, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.",
+  "talks": "Simple, honest and warm. Says what everyone can see, asks when they don't get it, compliments people freely, and talks happily about their own looks: he about his muscles and where his shirt went, she about her hair, her dress and why everybody holds the door for her.",
+  "apart": "Not the dumb muscle, who answers with force: this one answers with heart. Not the airhead, who drifts off: this one listens hard and still doesn't get it.",
+  "gender": "any",
   "family": "Loud and cheerful",
   "lines": {
-   "Meeting you": "Hi! You seem nice. Want to feel my muscles?",
+   "Meeting you": "Hi! You seem nice. I'm the pretty one.",
    "Given a job": "Carry it up there? Okay. That's easy.",
    "Before a fight": "So we hit the ones who aren't us. Got it.",
    "Hurt": "I forgot to move.",
@@ -1203,7 +1203,7 @@
   "kind": "merc",
   "who": "Feels as much as anyone and sees no use in announcing it. You will find your boots dried and nobody will say who did it.",
   "talks": "Flat, brief, no greeting. Facts only, and the care slips in as one more fact. Something sweet is said in the same voice as the weather, and they don't see why you blush.",
-  "apart": "Not the ice queen, who keeps you away: the kuudere merely doesn't explain.",
+  "apart": "Not the ice queen or king, who keeps you away: the kuudere merely doesn't explain.",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
@@ -1215,12 +1215,12 @@
    "At the fort": "Your fire was out. I lit it."
   }
  },
- "ice queen": {
+ "ice queen/king": {
   "kind": "merc",
   "who": "Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.",
   "talks": "Cold, clipped and complete. \"I see.\" Ends conversations with a full stop.",
-  "apart": "",
-  "gender": "woman",
+  "apart": "Not the aloof prince, who is polite to everyone and lonely: this one chose the distance, and means it.",
+  "gender": "any",
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "I see. You are smaller than I expected.",
@@ -1263,12 +1263,12 @@
    "At the fort": "My real name? That's a secret."
   }
  },
- "cool guy": {
+ "cool guy/girl": {
   "kind": "merc",
   "who": "Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.",
-  "talks": "Few words and a shrug: \"sure\", \"no big deal\". Never surprised, never loud, and never explains how he did it.",
+  "talks": "Few words and a shrug: \"sure\", \"no big deal\". Never surprised, never loud, and never explains how it was done.",
   "apart": "",
-  "gender": "man",
+  "gender": "any",
   "family": "Cool and quiet",
   "lines": {
    "Meeting you": "Hey. Nice place.",

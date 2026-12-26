@@ -17,6 +17,8 @@
 
 **Twelve archetypes and three dispositions are new (points 2774, 2776) and not in v5:** country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
 
+**Now for both genders** (point 2806): ice queen/king, nice guy/girl, cool guy/girl, himbo/bimbo. v5 still has the first name of each, for one gender; v6 needs a voice set for the other.
+
 **Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
 
 **A new comment in the game** (point 2781) gets its lines for every archetype, the thralls' dispositions too, before it ships: first a row in E-0684 `lines.txt`, then the writing.
@@ -27,9 +29,9 @@
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,010 lines for each gender of an archetype, about 738,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,010 lines for each gender of an archetype, about 746,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
-**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** 9 for women (onee-san, yamato nadeshiko, gyaru, tomboy, ojou-sama, himedere, queen bee, ice queen, femme fatale); 8 for men (big brother, daddy, nice guy, gentleman, himbo, aloof prince, cool guy, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
+**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** 8 for women (onee-san, yamato nadeshiko, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 5 for men (big brother, daddy, gentleman, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
@@ -433,11 +435,11 @@ One or two a week. By what the event does.
 - A win: "I'm proud of you. All of you."
 - At the fort: "It's late, kiddo. Put the lamp out and sleep."
 
-### nice guy (man only)
+### nice guy/girl
 
 **Who:** Cannot pass a broken chair or a sad face without doing something about it. Finds it hard to say when he needs help himself.
 
-**Talks:** Warm and helpful, offers before he is asked. Never makes a favour sound like one.
+**Talks:** Warm and helpful, offers before anyone asks. Never makes a favour sound like one.
 
 - Meeting you: "Let me take that bag. It looks heavy."
 - Given a job: "Happy to. I was going that way anyway."
@@ -446,7 +448,7 @@ One or two a week. By what the event does.
 - A win: "Great work, everyone. I'll carry the packs home."
 - At the fort: "You two, stop fighting. You're both a bit right."
 
-**Apart from:** Not the one who is only nice to get something: he never expects anything back.
+**Apart from:** Not the one who is only nice to get something: this one never expects anything back.
 
 ### yamato nadeshiko (woman only)
 
@@ -573,7 +575,7 @@ One or two a week. By what the event does.
 - A win: "Well done, all of us. Gran won't believe this one."
 - At the fort: "Smell that? It'll rain by morning."
 
-**Apart from:** Not the nice guy, who could come from anywhere: this one brings home into every talk.
+**Apart from:** Not the nice guy or girl, who could come from anywhere: this one brings home into every talk.
 
 ### beast friend
 
@@ -936,20 +938,20 @@ One or two a week. By what the event does.
 - A win: "Drinks for everyone! For them as well!"
 - At the fort: "Come on, one round! Nobody uses chairs this time!"
 
-### himbo (man only)
+### himbo/bimbo
 
-**Who:** Is strong, kind and handsome, rather proud of his arms, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.
+**Who:** Is gorgeous, kind and rather proud of it, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.
 
-**Talks:** Simple, honest and warm. Says what everyone can see, asks when he doesn't get it, compliments people freely, and talks happily about his muscles and where his shirt went.
+**Talks:** Simple, honest and warm. Says what everyone can see, asks when they don't get it, compliments people freely, and talks happily about their own looks: he about his muscles and where his shirt went, she about her hair, her dress and why everybody holds the door for her.
 
-- Meeting you: "Hi! You seem nice. Want to feel my muscles?"
+- Meeting you: "Hi! You seem nice. I'm the pretty one."
 - Given a job: "Carry it up there? Okay. That's easy."
 - Before a fight: "So we hit the ones who aren't us. Got it."
 - Hurt: "I forgot to move."
 - A win: "We won! I didn't follow all of it, but we won!"
 - At the fort: "You looked sad, so I brought you a pie."
 
-**Apart from:** Not the dumb muscle, who answers with force: the himbo answers with heart.
+**Apart from:** Not the dumb muscle, who answers with force: this one answers with heart. Not the airhead, who drifts off: this one listens hard and still doesn't get it.
 
 ### airhead
 
@@ -1382,9 +1384,9 @@ One or two a week. By what the event does.
 - A win: "We won. Your hand is bleeding."
 - At the fort: "Your fire was out. I lit it."
 
-**Apart from:** Not the ice queen, who keeps you away: the kuudere merely doesn't explain.
+**Apart from:** Not the ice queen or king, who keeps you away: the kuudere merely doesn't explain.
 
-### ice queen (woman only)
+### ice queen/king
 
 **Who:** Let somebody close once, and decided against a second time. Is proud of the distance, and measures it daily.
 
@@ -1396,6 +1398,8 @@ One or two a week. By what the event does.
 - Hurt: "Take your hand off me. I can stand."
 - A win: "It is over. You may stop cheering."
 - At the fort: "The chair is taken. All of them are."
+
+**Apart from:** Not the aloof prince, who is polite to everyone and lonely: this one chose the distance, and means it.
 
 ### lone wolf
 
@@ -1423,11 +1427,11 @@ One or two a week. By what the event does.
 - A win: "Where did I learn that? Oh, here and there."
 - At the fort: "My real name? That's a secret."
 
-### cool guy (man only)
+### cool guy/girl
 
 **Who:** Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.
 
-**Talks:** Few words and a shrug: "sure", "no big deal". Never surprised, never loud, and never explains how he did it.
+**Talks:** Few words and a shrug: "sure", "no big deal". Never surprised, never loud, and never explains how it was done.
 
 - Meeting you: "Hey. Nice place."
 - Given a job: "Sure. After my coffee."
