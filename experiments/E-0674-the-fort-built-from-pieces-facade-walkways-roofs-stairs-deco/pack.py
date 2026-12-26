@@ -1,6 +1,6 @@
 """Rooms and people into a few sheets, the page made to read them, all copied to a folder for the artifact.  python3 pack.py <out> [bold]"""
 import sys, os, glob, json, shutil; from PIL import Image; from multiprocessing import Pool; import build as B
-O, D = B.O, sys.argv[1]; shutil.rmtree(D, ignore_errors=True); os.makedirs(D + '/k')
+O, D = B.O, sys.argv[1]; shutil.rmtree(D, ignore_errors=True); os.makedirs(D + "/k")
 def sheets(fs, w, h):
     S, x, y, row = [[]], 0, 0, 0
     for f in fs:
