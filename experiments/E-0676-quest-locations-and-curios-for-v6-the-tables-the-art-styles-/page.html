@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Locations and curios</title>
-<meta name="claude:search" content="The proposal for a fantasy game's quest locations and curios: the tables to write, the art styles, three sample places written in full with drawn rooms and curios, and all the quest concept art so far. Pictures enlarge on a click, and a button shows each curio before and after. A design document with tabs.">
+<meta name="claude:search" content="The proposal for a fantasy game's quest locations and curios: how the tables are made, 30 sample places, the changes to the older ones, curio ideas, the art styles, three sample places written in full with drawn rooms and curios, and all the quest concept art so far. Pictures enlarge on a click, and a button shows each curio before and after. A design document with tabs.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#14191a);--ink:light-dark(#1b2022,#eceae4);--mute:light-dark(#5b6467,#a6adab);--line:light-dark(#d9dcd8,#333b3c);--deep:#123c3a;--hot:#f28c28;--wash:light-dark(#eef2ee,#1c2526)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -25,45 +25,33 @@ details{border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:
 @media(max-width:760px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;600;700&display=swap"></head><body>
-<header><div class="w in"><h1>Quest locations and curios</h1><p>Keep all 360 places. Give every place its own landmark, 8 rooms and 12 curios you can read at a glance. Below: the tables, the art styles, three places written and partly drawn, and all the concept art.</p></div></header>
+<header><div class="w in"><h1>Quest locations and curios</h1><p>How the new tables are made: plain places that are all different, and curios you know at a glance. With 30 places filled in, 26 changes to the older ones and 24 curio ideas.</p></div></header>
 <nav><div class="w" role="tablist" id="tabs"></div></nav>
 <main id="proposal">
-<section><div class="w"><h2>How a place is used</h2><p>A quest plays at one place. The squad walks through 2 to 6 of its rooms. In a room there is a fight, or a curio: one thing or person that one merc deals with, by one skill.</p>
-<div class="num"><div><b>360</b><span>places: 36 enemies in 10 kinds of land</span></div><div><b>2 to 6</b><span>rooms a quest</span></div><div><b>1 to 3</b><span>curios a quest, one of them the prize</span></div><div><b>13</b><span>things a curio can be: 7 prizes, 6 dangers or helps</span></div></div>
+<section><div class="w"><h2>Three tables, filled in this order</h2><p>A quest plays at one place. The squad walks through 2 to 6 of its rooms. In a room there is a fight, or a curio: one thing or person that one merc deals with, by one skill.</p>
+<div class="num"><div><b>360</b><span>places: 36 enemies in 10 kinds of land. You read this one first</span></div><div><b>240</b><span>curio ideas, 20 for each thing a curio can give</span></div><div><b>8</b><span>rooms a place: 6 with curios, 1 for fights, 1 for the boss</span></div><div><b>12</b><span>curios a place, each an idea dressed for that place</span></div></div>
 <div class="g" id="use"></div></div></section>
-<section><div class="w"><h2>What is wrong with today's list</h2><ul>
-<li><b>The 230 older places have good, plain names</b> (The necropolis, The pass stockade), but each enemy has one set of things. All ten Greenskin places have the same tents, skull poles and red banners.</li>
-<li><b>The 130 newer ones have riddles for names</b>: The mule flintcut, The red frost lien. Their rooms are called "Bisque crossing" and "Tall jigger", their curios "Dentil sealed thimble" and "Pottery rotating gap drum". Nobody can tell what those are.</li>
-<li><b>Many curios are small or vague.</b> The concept art works because you see at once what the thing is and what the merc is doing to it.</li>
-<li><b>The quest texts are finished (34,226) and hold for all 360 places</b>, so each place stays what it is. They almost never say a place's name, so new names are free.</li></ul></div></section>
-<section><div class="w"><h2>The three tables</h2><h3>1. Places, 360 rows</h3><div class="scroll"><table class="stack"><thead><tr><th>Column</th><th>What it says</th><th>Example</th></tr></thead><tbody>
-<tr><td>Name</td><td>Plain: you know what it is</td><td>The red kilns (was: The red potters' row)</td></tr>
-<tr><td>Look</td><td>One plain sentence</td><td>A potters' town of round red kilns on black rock.</td></tr>
-<tr><td>Landmark</td><td>One big thing seen from every outdoor room; the last fight is in it or at it. No two alike in 360</td><td>One giant round kiln, taller than a church, smoking in the middle of the town</td></tr>
-<tr><td>Signs</td><td>Two marks of who holds it, shown in a few rooms only, because other enemies live here too</td><td>Crimson banners, gilded dragon heads</td></tr>
-<tr><td>Who, land, weather</td><td>As now</td><td>Dragon Throne, Constructs, Golems; Settlement</td></tr></tbody></table></div>
-<h3>2. Rooms, 8 a place</h3><div class="scroll"><table class="stack"><thead><tr><th>Column</th><th>What it says</th><th>Example</th></tr></thead><tbody>
-<tr><td>Name</td><td>Plain</td><td>Drying yard</td></tr>
-<tr><td>Look</td><td>One plain sentence, the shape of the space first. Eight different spaces, never one box refurnished</td><td>A tiled roof on tall posts over long rows of pots drying on planks.</td></tr>
-<tr><td>Things</td><td>Four, no more; the painter adds the rest</td><td>Plain pots, plank shelves, bamboo blinds, a cat asleep in a bowl</td></tr>
-<tr><td>Mood</td><td>A few words</td><td>Calm</td></tr><tr><td>Roof</td><td>Open, roofed or indoors: decides rain and sky</td><td>Roofed</td></tr>
-<tr><td>Curios</td><td>Its own two: one prize, one danger or help</td><td>Giant money pig; Potters' tea stove</td></tr></tbody></table></div>
-<p>Six rooms have curios, one is only for fights, one is for the boss. Any room can hold a normal fight. That always fills the longest quest: three fights and three curios.</p>
-<h3>3. Curios, 12 a place</h3><div class="scroll"><table class="stack"><thead><tr><th>Column</th><th>What it says</th><th>Example</th></tr></thead><tbody>
-<tr><td>Name</td><td>Plain</td><td>Giant money pig</td></tr><tr><td>Gives</td><td>Which of the 13; each is covered in every place</td><td>Gold, or an item</td></tr>
-<tr><td>Before, after</td><td>What you see, and what has changed when the merc succeeds. Two pictures</td><td>A fat clay pig as tall as a man; the same pig smashed, coins pouring out</td></tr>
-<tr><td>Skills</td><td>One to three, each with what the merc does</td><td>Melee: smash it. Roguery: fish the coins out</td></tr>
-<tr><td>Pose</td><td>One the sprites already have: attack, work, serious, or everyone rests</td><td>Attack</td></tr>
-<tr><td>Size</td><td>Knee-high, a person, or bigger</td><td>Bigger</td></tr></tbody></table></div>
-<p>Its rules: big and known at a glance; one thing standing on the ground; the skill is obvious from the picture; it belongs to its own room. A curio that is a person comes as a man and as a woman, so the picture can match who you really get.</p></div></section>
+<section><div class="w"><h2>Table 1: the places</h2><p>Each row is a name, one plain sentence and one landmark. These rules keep the list plain and varied:</p><ul>
+<li><b>Name:</b> somebody who reads only the name knows what is there. I tested the new names in this document on a reader who saw nothing else, and changed the ones that were unclear or sounded alike.</li>
+<li><b>Kind of place:</b> one word, like harbour, mine or inn. An enemy's ten places are ten different kinds, and no kind comes more than six times in all 360.</li>
+<li><b>Landmark:</b> one big thing you see from every outdoor room. The boss waits in it or at it. No two are alike in the whole list.</li>
+<li><b>Colours:</b> an enemy's ten places do not all share the same colours.</li>
+<li><b>Signs of the enemy:</b> each enemy has four or five, and a place shows only two of them, in a few rooms.</li></ul>
+<div id="places"></div></div></section>
+<section><div class="w"><h2>The older 230: 26 I would change</h2><p>I read all 230. Most names are good and stay, with a new landmark each. These are vague, are not a place, or are the same as another one.</p><div class="scroll"><table class="stack"><thead><tr><th>Today</th><th>New</th><th>Look</th><th>Why</th></tr></thead><tbody id="changes"></tbody></table></div></div></section>
+<section><div class="w"><h2>Table 2: the curio ideas</h2><p><b>Why today's curios are so bad:</b> all 4,571 have a different name. To keep finding new ones, the writer ended up with "Dentil sealed thimble" and "Unyear seated runner".</p>
+<p><b>The change:</b> write only 240 good ideas that anybody knows at a glance, then dress them for each place. An idea comes back about 18 times in all 360 places, always looking different, and never twice with the same enemy. Players learn what a thing does: a fuming pot is always bad air.</p>
+<p>Two ideas of the 20 for each kind:</p><div class="scroll"><table class="stack"><thead><tr><th>Gives</th><th>Idea</th><th>Skills</th><th>Pose</th><th>Dressed for three places</th></tr></thead><tbody id="ideas"></tbody></table></div>
+<h3>Rules for a curio</h3><ul><li>Big, standing on the ground, and known at a glance.</li><li>You can tell the skill from the picture.</li><li>It has a before and an after picture.</li><li>It uses a pose the sprites already have: attack, work, serious, or everyone rests.</li><li>A person is drawn as a man and as a woman, to match who you really get.</li><li>All 21 skills are asked about equally often. A script counts this.</li></ul></div></section>
+<section><div class="w"><h2>Table 3: the rooms, with their curios</h2><p>Eight rooms a place, and the shape of the space comes first in the text. The three sample places in the next tab are filled in like this.</p><div class="scroll"><table class="stack"><thead><tr><th>Column</th><th>What it says</th><th>Example</th></tr></thead><tbody>
+<tr><td>Name</td><td>Plain</td><td>Drying yard</td></tr><tr><td>Look</td><td>One plain sentence. Eight different spaces, never one box with new furniture</td><td>A tiled roof on tall posts over long rows of pots drying on planks.</td></tr>
+<tr><td>Things</td><td>Four; the painter adds the rest</td><td>Plain pots, plank shelves, bamboo blinds, a cat asleep in a bowl</td></tr><tr><td>Mood, roof</td><td>A few words; open, roofed or indoors</td><td>Calm; roofed</td></tr>
+<tr><td>Its two curios</td><td>One prize, one danger or help: the idea, how it looks here, before and after, the skills</td><td>Giant money pot, here a clay pig as tall as a man; cold campfire, here the potters' tea stove</td></tr></tbody></table></div></div></section>
 <section><div class="w"><h2>The art styles</h2><div class="two"><div><h3>Rooms: Clean Cel</h3><p>The illustration style of the accepted quest pictures. Painted empty, seen from the side, open level ground across the front. The sky is left out, so the game adds the hour and the weather.</p><figure><img data-i="necropolis-r2" alt="An empty street of tombs"><figcaption>Tomb street as drawn; the pale blue is the game's own sky</figcaption></figure></div>
 <div><h3>Curios: Shaded Mini G</h3><p>The sprites' style: bold dark outline, bright flat colour. Four on a sheet with no background: two curios, before and after. They face left, towards the squad.</p><figure><img class="cur" data-i="kilns-c4" alt="A clay money pig and a tea stove, each before and after"><figcaption>One sheet: the money pig and the tea stove</figcaption></figure></div></div>
-<p style="margin-top:16px">A merc stands nearly half the picture high, as in the accepted pictures. The fort's rooms are being tried in other styles in another session; if you pick a new one there, tell me whether the locations follow.</p>
-<details><summary>The full text sent for a room and for a curio sheet</summary><pre id="pr"></pre></details></div></section>
-<section><div class="w"><h2>How many</h2><div class="scroll"><table><thead><tr><th></th><th>Today's list</th><th>Proposed</th></tr></thead><tbody><tr><td>Places</td><td>360</td><td>360</td></tr><tr><td>Rooms</td><td>4,364 (12 or more a place)</td><td>2,880 (8 a place)</td></tr><tr><td>Curios</td><td>4,571</td><td>4,320 (12 a place)</td></tr><tr><td>Pictures to draw</td><td></td><td>about 5,400: 2,880 rooms, 2,520 sheets</td></tr></tbody></table></div>
-<p style="margin-top:14px">On the Codex subscription at the relics' pace that is about 12 hours of drawing, at no extra cost, if the limit holds. Why fewer rooms: a company sends at most one quest a week and there are 360 places, so it rarely sees the same place twice. Eight strong rooms beat twelve thin ones.</p>
-<h3>The steps</h3><ol><li>You approve this page.</li><li>The names and landmarks of all 360 places, for you to read.</li><li>All rooms and curios. One writer does one enemy's ten places together, so that they differ. A second reader checks sense and doubles.</li><li>One place of each kind of land drawn, ten in all, for you to look at.</li><li>All the rest.</li></ol></div></section>
-<section><div class="w ask"><h2>Your call</h2><ol><li>8 rooms and 12 curios a place: right number?</li><li>New plain names for the 130 newer places, and new rooms and curios for all 360: go?</li><li>The two art styles as shown?</li></ol></div></section>
+<p style="margin-top:16px">A merc stands nearly half the picture high, as in the accepted concept art. You settled the curios' style. The rooms' style is my proposal, from the same concept art.</p><details><summary>The full text sent for a room and for a curio sheet</summary><pre id="pr"></pre></details></div></section>
+<section><div class="w"><h2>The steps</h2><ol><li>You approve the tables' design.</li><li><b>All 360 places</b> written, all together, so that nothing repeats. You read them.</li><li><b>The 240 curio ideas.</b> You read them.</li><li><b>Rooms and curios.</b> One writer does one enemy's ten places together, and a second reader checks sense and doubles.</li><li>Ten places drawn, one for each kind of land. You look.</li><li>The rest drawn: about 5,400 pictures in all.</li><li>The quest texts and the 360 "On the quest" events written again wherever a place changed.</li></ol></div></section>
+<section><div class="w ask"><h2>Your call</h2><ol><li>Are the 30 sample places in table 1 the right kind: names, looks, landmarks?</li><li>240 curio ideas dressed for each place, instead of 4,320 different ones?</li><li>8 rooms and 12 curios a place?</li></ol></div></section>
 </main>
 <main id="samples" hidden></main>
 <main id="concept-art" hidden></main>
@@ -71,11 +59,14 @@ details{border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:
 <script>
 {
 const D=/*DATA*/null,$=s=>document.querySelector(s),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const T=[['proposal','Proposal'],['samples','Three sample places'],['concept-art','Concept art']];
+const T=[['proposal','The tables'],['samples','Three sample places'],['concept-art','Concept art']];
 $('#tabs').innerHTML=T.map(t=>`<button role="tab" data-t="${t[0]}">${t[1]}</button>`).join('');
 const show=k=>{if(!T.some(t=>t[0]===k))k='proposal';T.forEach(t=>{document.getElementById(t[0]).hidden=t[0]!==k});document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===k));load(k)};
 $('#tabs').onclick=v=>{const t=v.target.dataset.t;if(t){history.replaceState(null,'','#'+t);show(t);scrollTo(0,0)}};addEventListener('hashchange',()=>show(location.hash.slice(1)));
 const im=(f,a,c='')=>`<img ${c} data-i="${f}" width="1600" height="${c.includes('cur')?1600:900}" alt="${e(a)}">`,fig=(f,b,t)=>`<figure>${im(f,b)}<figcaption><b>${e(b)}</b>${t?'. '+e(t):''}</figcaption></figure>`;
+$('#places').innerHTML=Object.entries(D.enemies).map(([n,v])=>`<h3>${e(n)}</h3><p>${e(v[0])} <span style="color:var(--mute)">Signs to pick from: ${e(v[1].join('; '))}.</span></p><div class="scroll"><table class="stack"><thead><tr><th>Land</th><th>Name</th><th>Today</th><th>Kind</th><th>Look</th><th>Landmark</th><th>Colours</th></tr></thead><tbody>${v[2].map((p,i)=>`<tr><td>${D.lands[i]}</td><td><b>${e(p[0])}</b></td><td>${p[1]?e(p[1]):'the same'}</td>${p.slice(2).map(x=>`<td>${e(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join('');
+$('#changes').innerHTML=D.changes.map(c=>`<tr><td>${e(c[0])}</td><td><b>${e(c[1])}</b></td><td>${e(c[2])}</td><td>${e(c[3])}</td></tr>`).join('');
+$('#ideas').innerHTML=D.ideas.map(c=>`<tr><td>${e(c[0])}</td><td><b>${e(c[1])}</b></td><td>${Object.entries(c[2]).map(w=>`<b>${w[0]}</b>: ${e(w[1])}`).join('<br>')}</td><td>${e(c[3])}</td><td>${c[4].map(x=>`<b>${e(x[0])}</b>: ${e(x[1])}`).join('<br>')}</td></tr>`).join('');
 $('#use').innerHTML=D.use.map(u=>fig(...u)).join('');$('#pr').textContent=D.prompts;
 const G={gold:'gold',item:'an item',lootbox:'a loot box',recruit:'a recruit',captive:'a captive',material:'a material',goods:'goods',healing:'heals the squad',strengthen:'squad stronger in the next fight',injure:'fail: everyone is hurt',weaken:'fail: weaker in the next fight',gate:'fail: the quest ends',wound:'fail: one merc is injured'};
 const both=s=>s.replace(/\{(\w+)\|(\w+)\}/g,'$1 or $2');

@@ -40,7 +40,8 @@ if __name__ == '__main__':
         list(ex.map(webp, J))
     b = stage.sky(1600, 853).convert('RGBA'); r = Image.open('raw/pics/necropolis-r2.png').convert('RGBA').resize((1600, 853), Image.LANCZOS); b.alpha_composite(r); b.convert('RGB').save(O + 'necropolis-r2.webp', quality=84)
     P = [dict(p, stages=[dict(a=f"{p['id']}-s{n}a", b=f"{p['id']}-s{n}b" if s[1] else '', t=s[5], c=s[6] + '.') for n, s in enumerate(S[p['id']])], sheets=SH[p['id']]) for p in PLACES]
-    D = dict(places=P, art=[(t, d, [(os.path.basename(f), b, c) for f, b, c in g]) for t, d, g in A], prompts=open('prompts/necropolis-r2.txt').read() + '\n\n\n' + '- ' * 20 + '\n\n\n' + open('prompts/kilns-c4.txt').read(),
+    import table
+    D = dict(places=P, lands=table.LANDS, enemies=table.ENEMIES, changes=table.CHANGES, ideas=table.IDEAS, art=[(t, d, [(os.path.basename(f), b, c) for f, b, c in g]) for t, d, g in A], prompts=open('prompts/necropolis-r2.txt').read() + '\n\n\n' + '- ' * 20 + '\n\n\n' + open('prompts/kilns-c4.txt').read(),
       use=[('robbers-woods-4-fight-melee', 'A fight', "The robbers' woods, accepted concept art"), ('robbers-woods-2-curio-work-crafting', 'A curio', "Crafting on the plunder cart's wheel"), ('crypt-8-boss', 'The boss', "In the place's own peak, the great tomb")])
     open('raw/page/index.html', 'w').write(open('page.html').read().replace('/*DATA*/null', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')))
     import base64
