@@ -101,7 +101,7 @@ curios:
   - [Leadership, "scolds him like a strict teacher until he hangs his head", Talk]
   holds: [captive]
   rooms: [Toy shop, Doll workshop]
-  after: He sits on the sack with a sour face, tied up like a present with wide pink ribbon, his wrists too, and a big bow on his chest.
+  after: He sits sour-faced on the sack, tied up like a present with wide pink ribbon, his wrists too, a big bow on his chest.
 - name: Unicorn hair rocking horse
   concept: A white rocking horse as big as a pony, with a long mane and tail of real, shimmering unicorn hair.
   kind: thing
@@ -109,7 +109,7 @@ curios:
   - [Tailoring, "cuts the hair and braids it, so that not one thread is lost", Work]
   - [Roguery, "shaves it off with a razor, as quick as a barber", Work]
   holds: [material]
-  rooms: [Paint yard, Carousel square]
+  rooms: [Paint yard, Doll workshop]
   after: The rocking horse is completely bald, with a bare neck and no tail.
 - name: Cart of toys
   concept: A small red handcart piled high with wind-up mice, tin soldiers, spinning tops and dolls, some of them scratched.

@@ -72,7 +72,7 @@ curios:
   - [Mining, "knows the weight of every stone, and swaps the gold for exactly as many", Work]
   - [Roguery, swaps the gold for stones so fast that the scales do not notice, Work]
   holds: [gold]
-  rooms: [Weighing room, Red wax room]
+  rooms: [Hall of sealed doors, Red wax room]
   after: A heap of grey stones lies in the pan where the gold was, and the scales are still level.
 - name: Hollow pile of books
   concept: A pile of fat black books as high as a person, the middle ones glued together, with the corner of a box looking out.
@@ -81,7 +81,7 @@ curios:
   - [Lore, "knows that no such books were ever written, and lifts the false covers", Work]
   - [Crafting, finds the tiny hinges between the covers and opens them, Work]
   holds: [loot box]
-  rooms: [Canyon of black books, Endless writing room]
+  rooms: [Wall of drawers, Endless writing room]
   after: The middle books stand open like a little cupboard door, with an empty hollow behind them.
   classic: hollow book
 - name: Priest with an empty cup
@@ -110,7 +110,7 @@ curios:
   - [Alchemy, draws the smoke off into small bottles, Work]
   - [Spirit, calls the little spirits one by one into a holy lantern, Work]
   holds: [material]
-  rooms: [Cellar of lost files, Red wax room]
+  rooms: [Cellar of lost files, Weighing room]
   after: The big jar is clear and empty, with its lid beside it.
 - name: Paper trolley
   concept: A trolley loaded with bales of snow-white paper and bundles of new feather pens.
@@ -146,7 +146,7 @@ curios:
   - [Lore, finds the files of the next knights and reads out what each of them fears, Work]
   - [Smithing, "breaks the lock of a drawer, and everyone reads what the next knights fear", Work]
   holds: [next fight easier]
-  rooms: [Wall of drawers, Red wax room]
+  rooms: [Canyon of black books, Red wax room]
   after: One drawer hangs open and empty.
 - name: Whirl of forms
   concept: A whirlwind of sharp-edged white paper forms, twice as high as a person, spinning on the spot.

@@ -88,7 +88,7 @@ curios:
   kind: person
   skills:
   - [Magic, "melts the ice with a gentle flame", Attack]
-  - [Cooking, "pours one kettle of boiling soup after another over the ice", Work]
+  - [Cooking, "pours one kettle of hot soup after another over the ice", Work]
   holds: [recruit]
   rooms: [Machine ice cave, Chained pass]
   after: He stands in a puddle with a few bits of ice around his boots, dripping wet, laughing and waving with both hands.
@@ -101,7 +101,7 @@ curios:
   - [Leadership, "tells him so calmly that he is surrounded that he believes it", Talk]
   holds: [captive]
   rooms: [Fallen stone guard, Great sealed door]
-  after: He sits beside the stone block, arms and all wound into his own rope from his shoulders to his knees, looking at the sky with a sour face.
+  after: He sits beside the stone block, sour-faced, arms and all wound into his own rope from his shoulders to his knees.
 - name: Iron from the sky
   concept: A black lump of iron fallen from the sky, as high as a person's waist, with glowing blue veins, lying on cracked stones.
   kind: thing
@@ -115,7 +115,7 @@ curios:
   concept: A small round snow hut with an open front, packed with frozen hams, fish and big cheeses.
   kind: thing
   skills:
-  - [Cooking, "chops the frozen food apart and takes the best pieces", Work]
+  - [Cooking, "chops the frozen food apart and packs it up", Work]
   - [Tailoring, "sews thick sacks that keep the food frozen on the way", Work]
   holds: [goods]
   rooms: ["Explorers' snow camp", Road of stone guards]

@@ -1,0 +1,461 @@
+{
+ "location": "The clay army tomb",
+ "enemy": "Eastern Empire",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Green hill door",
+   "concept": "A grassy hill shaped like a pyramid, with a dark stone doorway between two weathered stone warriors.",
+   "ground": "Short dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yellow clay ramp",
+   "concept": "A broad ramp coming down from a bright doorway far above, between high walls of yellow clay with bronze lamps on them.",
+   "ground": "Level yellow clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Animal tile floor",
+   "concept": "A wide hall behind a stone edge, its floor made of painted animal tiles, some of them fallen into black depths.",
+   "ground": "A solid stone ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tile floor puzzle"
+  },
+  {
+   "name": "Clay head workshop",
+   "concept": "A long workshop with a row of unfinished clay soldiers without heads, and shelves of clay heads, each with a different face.",
+   "ground": "Swept clay floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Clay horse stable",
+   "concept": "A vaulted stable with a long row of painted clay horses looking out over the doors of their stalls.",
+   "ground": "Smooth grey bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trench of clay archers",
+   "concept": "A deep, narrow trench with three rows of kneeling clay archers, green and red paint still on their coats.",
+   "ground": "Stamped earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bronze chariot room",
+   "concept": "A high, narrow room with four bronze horses in front of a covered bronze chariot, all of it green with age.",
+   "ground": "Dark stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Quicksilver rivers",
+   "concept": "A wide dark cave with a model of the whole empire, small stone mountains and cities between shining rivers of quicksilver.",
+   "ground": "A flat stone bank",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Clay musicians' hall",
+   "concept": "A round painted hall where clay musicians, dancers and cooks stand around a long stone dinner table.",
+   "ground": "Red floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kiln cave",
+   "concept": "A warm cave with a row of brick kilns like giant beehives, fire glowing behind their small doors.",
+   "ground": "Ash-grey bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of clay soldiers",
+   "concept": "A vast hall whose end is lost in the dark, with painted clay soldiers standing in row after row after row.",
+   "ground": "Level grey bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "hall of statues"
+  },
+  {
+   "name": "Emperor's pearl tomb",
+   "concept": "A huge bronze dome set with pearls like stars, above a golden coffin on the back of a stone dragon.",
+   "ground": "Smooth black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Forgotten statue model",
+   "concept": "A catfolk woman in armour, standing stiffly on a low stand as the model for a clay soldier, sweating and afraid to move.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her like a general that she may stand at ease",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "rubs her stiff legs until she can move them again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Clay head workshop",
+    "Clay horse stable"
+   ],
+   "after": "She sits on the edge of the stand, laughing and stretching out her legs."
+  },
+  {
+   "name": "Clay head forger",
+   "concept": "A sly dragonkin man kneeling at a tub of wet clay, making false heads so that he can steal the real ones.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "stirs a powder into the tub, and the clay sets hard around his hands",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at him to keep his hands in the clay until it is hard",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Clay head workshop",
+    "Kiln cave"
+   ],
+   "after": "He kneels at the tub with a sour face, a rope around his arms and both hands stuck in the hard clay."
+  },
+  {
+   "name": "Cracked clay horse",
+   "concept": "A painted clay war horse with a crack in its round belly, gold coins trickling out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes the belly open with one blow",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "widens the crack with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Trench of clay archers",
+    "Yellow clay ramp"
+   ],
+   "after": "The horse has a big hole in its belly, and there is nothing inside."
+  },
+  {
+   "name": "Burial urn",
+   "concept": "A tall green burial urn with dragon handles, so cracked that the corner of a small box looks out of its side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "lifts out a cracked piece and fishes for the box without a sound",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the cracked piece out with a small hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Clay musicians' hall",
+    "Quicksilver rivers"
+   ],
+   "after": "The urn has a square hole in its side, and the box is gone.",
+   "classic": "burial urn"
+  },
+  {
+   "name": "Bronze tree",
+   "concept": "A bronze tree twice as high as a person, with bronze birds on its branches and leaves of green jade.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "takes the birds and leaves off with pliers",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the little pins and pulls them out, leaf by leaf",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Quicksilver rivers",
+    "Animal tile floor"
+   ],
+   "after": "The bronze tree stands there bare, without a single bird or leaf."
+  },
+  {
+   "name": "Rack of burial silk",
+   "concept": "A lacquered rack with thick rolls of red, gold and green silk, meant for the emperor's next life.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts off the moth-eaten ends and rolls up the rest",
+     "Work"
+    ],
+    [
+     "Survival",
+     "feels which rolls have stayed dry, and packs those",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Bronze chariot room",
+    "Animal tile floor"
+   ],
+   "after": "The rack is empty except for a few moth-eaten scraps."
+  },
+  {
+   "name": "Suit of jade",
+   "concept": "A burial suit made of small jade plates and gold thread, sitting upright and empty on a stone chair.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the gold threads and folds the suit together",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the dead emperor for it with a prayer, and the suit lets go of the chair",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bronze chariot room",
+    "Clay musicians' hall"
+   ],
+   "after": "The stone chair is bare."
+  },
+  {
+   "name": "Kiln with sweet potatoes",
+   "concept": "A small round brick kiln, still hot, with a row of sweet potatoes baking in its open door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "bakes them until they are soft and salts them for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "turns them in the ashes, and everyone eats and warms up at the bricks",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Green hill door",
+    "Clay head workshop"
+   ],
+   "after": "The kiln is cold, with a heap of potato skins in front of its door."
+  },
+  {
+   "name": "Stand of clay armour",
+   "concept": "A wooden stand hung with hollow clay breastplates and clay helmets, just big enough for a person to wear.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints everyone's faces grey to go with the armour, so that the guards take them for statues",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "straps the clay onto everyone, so that the guards take them for statues",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Clay head workshop",
+    "Yellow clay ramp"
+   ],
+   "after": "The wooden stand is bare, with a few crumbs of clay at its foot."
+  },
+  {
+   "name": "Emperor's curse tablet",
+   "concept": "A tall red stone tablet, golden signs crawling over it like beetles and spitting hot sparks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the curse aloud backwards, sign by sign",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "breaks the curse with a holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Green hill door",
+    "Animal tile floor"
+   ],
+   "after": "The golden signs stand still in neat rows, cold and dull and without a spark.",
+   "classic": "tomb curse tablet"
+  },
+  {
+   "name": "Sorceress with a brush",
+   "concept": "A court sorceress kneeling before a sitting clay soldier and painting eyes on its face, so that it will wake up.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays her more for a tea break than the court pays for her work",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "praises her work and orders her to rest, just like her master at court",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Trench of clay archers",
+    "Kiln cave"
+   ],
+   "after": "She leans back with a smile, the brush behind her ear, and the clay soldier has only one eye."
+  },
+  {
+   "name": "Waking clay warrior",
+   "concept": "A cracked clay warrior with glowing eyes, lifting his bronze sword while clay crumbles from his arm.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints his eyes shut with two quick strokes",
+     "Work"
+    ],
+    [
+     "Magic",
+     "sends him back to sleep with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Yellow clay ramp",
+    "Kiln cave",
+    "Bronze chariot room"
+   ],
+   "after": "He stands stiff and still, his eyes shut and his sword lowered.",
+   "classic": "living statue"
+  },
+  {
+   "name": "Heap of broken soldiers",
+   "concept": "A high heap of broken clay soldiers, all arms, legs and heads, filling the whole way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "glues the soldiers together and stands them out of the way",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "puts all the arms and legs back on, as with real soldiers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Kiln cave",
+    "Clay horse stable",
+    "Yellow clay ramp"
+   ],
+   "after": "Patched clay soldiers stand in line on the left and on the right, and the way between them is open."
+  }
+ ]
+}

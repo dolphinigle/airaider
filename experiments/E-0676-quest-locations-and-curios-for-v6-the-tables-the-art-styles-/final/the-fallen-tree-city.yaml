@@ -1,0 +1,186 @@
+location: The fallen tree city
+enemy: Elven Woods
+land: Ruins
+rooms:
+- name: Broken giant stump
+  concept: A tree stump as wide as a castle, its splinters standing up like towers, with the fallen trunk stretching away behind it.
+  ground: Trampled wild grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Root gate
+  concept: The torn-up roots of the fallen tree, as high as a hill, with a carved city gate in the middle of them.
+  ground: Bare dark earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow tree street
+  concept: A street inside the giant hollow trunk, with carved house fronts on both sides and sunbeams falling through knotholes.
+  ground: Smooth worn wood
+  cover: indoors
+  holds: [fight, curio]
+  classic: giant hollow tree
+- name: Knothole square
+  concept: A round square under a huge open knothole, with a dry wooden fountain and small balconies all around it.
+  ground: Old boards and moss
+  cover: half covered
+  holds: [fight, curio]
+- name: Mossy trunk top
+  concept: The top of the fallen trunk, a long green ridge of moss with little chimneys and round windows sticking out of it.
+  ground: Thick green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Woodworm tunnel
+  concept: A round tunnel gnawed right through the walls of old carved rooms by some enormous woodworm.
+  ground: Fine wood dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Year-ring library
+  concept: A round library whose empty shelves run in circles, one inside the other, like the rings of a tree.
+  ground: Polished brown wood
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of round beds
+  concept: A long bedroom with hundreds of round beds carved into its wall like a honeycomb, with old leaf blankets inside.
+  ground: Dusty wooden floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Broken branch houses
+  concept: A broken-off branch as thick as a street, its little houses split open so that all their rooms can be seen.
+  ground: Grass and wood splinters
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rotting trunk end
+  concept: The wet end of the trunk, where carved houses crumble to brown rot and shelf mushrooms grow as big as tables.
+  ground: Soft brown wood
+  cover: half covered
+  holds: [fight, curio]
+- name: Red heartwood hall
+  concept: A vast hall cut into the dark red heart of the tree, with columns carved like dancing elves.
+  ground: Polished red wood
+  cover: indoors
+  holds: [fight, boss]
+- name: Fallen crown
+  concept: The crown of the fallen tree, with bare branches as thick as towers rising around a square like a giant cage.
+  ground: Flat old bark
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Clock with gold cones
+  concept: A tall wooden clock, long stopped, its two weights shaped like fir cones and made of solid gold.
+  kind: thing
+  skills:
+  - [Smithing, snips the golden cones off their chains with pincers, Work]
+  - [Crafting, opens the clockwork and unhooks the golden cones, Work]
+  holds: [gold]
+  rooms: [Knothole square, Hollow tree street]
+  after: The two chains hang down from the wooden clock with nothing on them.
+- name: Model of the tree
+  concept: A wooden model of the great tree as it once stood, taller than a person, with a small box locked behind its gate.
+  kind: thing
+  skills:
+  - [Lore, "knows the old city, and presses the right little window to open the gate", Work]
+  - [Roguery, picks the tiny lock of the gate, Work]
+  holds: [loot box]
+  rooms: [Year-ring library, Hollow tree street]
+  after: The little gate in the model stands open, with nothing behind it.
+- name: Exiled elf lady
+  concept: An elf lady in a torn court dress, sitting by a small fire and roasting a mushroom on the end of her silver sceptre.
+  kind: person
+  skills:
+  - [Cooking, cooks her the first proper dinner since she was banished, Work]
+  - [Leadership, tells her that the company does not care what she was banished for, Talk]
+  holds: [recruit]
+  rooms: [Broken branch houses, Rotting trunk end]
+  after: She sits by the fire with a big smile, the sceptre over her shoulder and a packed bag beside her.
+  classic: exiled noble
+- name: Bark picture thief
+  concept: A dragonkin woman in dark leathers, peeling a sheet of old painted bark as big as a carpet off a carved post.
+  kind: person
+  skills:
+  - [Athletics, grabs the other end of the bark and rolls her up in it, Work]
+  - [Roguery, sneaks up from behind and rolls her up in the bark, Walk]
+  holds: [captive]
+  rooms: [Knothole square, Wall of round beds]
+  after: She stands there rolled up in the painted bark with a rope around it, only her cross face and her boots showing.
+- name: Giant leaf of silver
+  concept: A dry leaf as tall as a person, stuck in the crack of a log, only its fine silver veins left, like lace.
+  kind: thing
+  skills:
+  - [Tailoring, rolls it up between two soft cloths, Work]
+  - [Smithing, snips the silver veins off one by one with fine pincers, Work]
+  holds: [material]
+  rooms: [Mossy trunk top, Broken branch houses]
+  after: Only a short cut stem sticks out of the log.
+- name: Case of leaf books
+  concept: A tall open bookcase full of elven books, their pages made of pressed leaves.
+  kind: thing
+  skills:
+  - [Lore, reads the titles and takes the ones that every sage would pay for, Work]
+  - [Artistry, picks out the ones with the finest painted pictures, Work]
+  holds: [goods]
+  rooms: [Year-ring library, Wall of round beds]
+  after: The bookcase is empty except for a few loose leaves.
+  classic: books
+- name: Pigeon in a crown
+  concept: A fat wood pigeon nesting in an upturned golden crown on top of a broken wooden column.
+  kind: animal
+  skills:
+  - [Animal Handling, coaxes it over into a nest of twigs with a few grains of corn, Work]
+  - [Crafting, "weaves it a better nest out of twigs, and it moves in at once", Work]
+  holds: [valuable item]
+  rooms: [Knothole square, Broken branch houses]
+  after: The pigeon sits on the column in a neat nest of twigs, and the crown is gone.
+- name: Wooden honey lady
+  concept: A carved wooden elf lady with wild bees living in her, golden honey running out of her open hands.
+  kind: thing
+  skills:
+  - [Nature, "calms the bees with smoke, and everyone eats their fill of honey", "Work, then all Rest"]
+  - [Doctor, "mixes the honey with herbs and spreads it on everyone's wounds", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Root gate, Mossy trunk top]
+  after: The hands of the wooden lady are scraped clean of honey, and a few bees sit quietly on her shoulders.
+- name: Barrel of woodworms
+  concept: A barrel full of fat white woodworms, which have already gnawed half of its lid away.
+  kind: thing
+  skills:
+  - [Roguery, "shakes them into the wardens' quivers, so that their bows and arrows crumble", Work]
+  - [Alchemy, "makes them ravenous with a syrup and sends them to the wardens' bows", Work]
+  holds: [next fight easier]
+  rooms: [Woodworm tunnel, Rotting trunk end]
+  after: The barrel is empty, its edge gnawed to splinters.
+- name: Drawers full of centipedes
+  concept: A rotten chest of drawers with long red centipedes hanging out of every drawer.
+  kind: thing
+  skills:
+  - [Survival, smokes them back inside with a wet torch and shuts the drawers, Work]
+  - [Magic, slams all the drawers shut at once with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Wall of round beds, Rotting trunk end]
+  after: All the drawers are shut tight, and not one centipede can be seen.
+- name: Ghost of the tree
+  concept: The pale green ghost of a woman with leaves for hair, crying so loudly that every warden in the woods will come.
+  kind: person
+  skills:
+  - [Spirit, says a prayer with her for the fallen tree and plants an acorn, Work]
+  - [Nature, plants an acorn of her tree in front of her, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Broken giant stump, Mossy trunk top]
+  after: She kneels there smiling, her hands held around one small green shoot.
+- name: Giant stag beetle
+  concept: A black stag beetle as big as a bull, its great jaws standing open like a pair of antlers.
+  kind: animal
+  skills:
+  - [Melee, hits it between the jaws with the flat of a blade until it gives up, Attack]
+  - [Intimidation, stamps and roars until it backs down, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Woodworm tunnel, Broken giant stump]
+  after: It crouches flat on the ground with its jaws shut and its feelers hanging down.
+- name: Door with wooden owl
+  concept: A shut green door in its own frame, with a big carved owl on top that asks everybody a riddle.
+  kind: person
+  skills:
+  - [Lore, knows the answer, Talk]
+  - [Negotiation, asks so nicely for one more hint that the answer slips out, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Root gate, Hollow tree street, Year-ring library]
+  after: The green door stands wide open, and the wooden owl looks away, offended.
+  classic: door with a riddle

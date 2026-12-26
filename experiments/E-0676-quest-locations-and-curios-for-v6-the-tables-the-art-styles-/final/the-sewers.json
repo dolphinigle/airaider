@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Sewer mouth",
-    "Hill of lost things"
+    "Meeting of four tunnels"
    ],
    "after": "The basket is still full of boots and rags, with a hole where the box was."
   },
@@ -203,7 +203,7 @@
   },
   {
    "name": "Catfolk burglar",
-   "concept": "A catfolk woman in tight black clothes, sitting on a sack of stolen silver and coiling up her long climbing rope.",
+   "concept": "A catfolk woman in black clothes, sitting on a sack of stolen silver and coiling up her long climbing rope.",
    "kind": "person",
    "skills": [
     [
@@ -264,7 +264,7 @@
     ],
     [
      "Lore",
-     "reads the smugglers' secret marks and takes the best goods",
+     "reads the smugglers' secret marks, so that no good thing is left behind",
      "Work"
     ]
    ],
@@ -304,7 +304,7 @@
   },
   {
    "name": "Clean washstand",
-   "concept": "A white washstand with a jug of clean water, soap, fresh towels and a box of bandages.",
+   "concept": "A white washstand with a bowl and a jug of clean water, soap, fresh towels and a box of bandages.",
    "kind": "thing",
    "skills": [
     [
@@ -347,7 +347,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Pipe and valve room",
+    "Drain below the street",
     "Blue lamp tunnel"
    ],
    "after": "Clean water shoots out of the spout in a strong jet, to wash the slimes away.",

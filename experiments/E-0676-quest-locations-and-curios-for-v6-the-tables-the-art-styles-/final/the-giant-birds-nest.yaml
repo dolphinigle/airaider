@@ -80,7 +80,7 @@ curios:
   - [Athletics, climbs up and brings the box down, Work]
   - [Ranged, knocks the box down with a well-aimed shot, Attack]
   holds: [loot box]
-  rooms: [Rock needles, Narrow cliff path]
+  rooms: ["Bird's dinner ledge", Narrow cliff path]
   after: The needle of rock stands there with a bare tip.
 - name: Lost explorer
   concept: A man in a thick climbing coat, sitting on his rucksack and frowning at a map that he holds upside down.
@@ -108,7 +108,7 @@ curios:
   - [Mining, widens the crack with a pickaxe until the quill comes free, Work]
   - [Magic, splits the crack open with a spell and floats the feather out, Attack]
   holds: [material]
-  rooms: [Feather snowfield, Foot of the nest]
+  rooms: [Rock needles, Foot of the nest]
   after: Only the rock is left, with a wide crack in its top.
   classic: feather of a giant bird
 - name: Carried-off wagon
@@ -118,7 +118,7 @@ curios:
   - [Cooking, picks out all the food that is still good and packs it up, Work]
   - [Survival, picks out the food that keeps on a long road, Work]
   holds: [goods]
-  rooms: ["Bird's dinner ledge", High flower meadow]
+  rooms: [Foot of the nest, High flower meadow]
   after: The wagon is empty except for one burst sack of flour.
 - name: Heap of shiny things
   concept: A waist-high heap of tin pots, spoons and broken mirrors, with one golden goblet full of rubies shining among them.

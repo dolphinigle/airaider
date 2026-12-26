@@ -109,7 +109,7 @@ curios:
   - [Alchemy, takes the petals off and seals each one in a jar, Work]
   - [Tailoring, cuts the petals off and folds them like silk, Work]
   holds: [material]
-  rooms: [Dandelion hill, Grass forest]
+  rooms: [Dandelion hill, Grass forest, Thorn maze]
   after: Only the green stalk with the bare round middle of the flower is left.
   classic: giant flower
 - name: Giant strawberry
@@ -182,6 +182,6 @@ curios:
   - [Magic, makes it stand still and part in the middle with a spell, Attack]
   - [Melee, cuts a way through its middle with a sword, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Thorn maze, Tulip street, Grass forest]
+  rooms: [Rose garden, Tulip street, Grass forest]
   after: The hedge stands still, with a gap in its middle that is wide enough to walk through.
   classic: wall of thorns

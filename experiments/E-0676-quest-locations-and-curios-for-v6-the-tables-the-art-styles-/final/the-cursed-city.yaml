@@ -80,7 +80,7 @@ curios:
   - [Mining, chips the box free with a small hammer, Work]
   - [Melee, knocks the box out from under his arm with one hard blow, Attack]
   holds: [loot box]
-  rooms: [Square of stone people, Street of fire cracks]
+  rooms: [Street of fire cracks, Broken treasury]
   after: The stone thief still runs, but there is nothing under his arm.
 - name: Scholar at a tablet
   concept: A catfolk man with round glasses and rolled-up sleeves, sitting before a stone tablet with old signs and scratching his head.
@@ -98,7 +98,7 @@ curios:
   - [Ranged, "shoots a candlestick out of her hand, and she gives up", Attack]
   - [Intimidation, roars at her to let the sack go, Angry]
   holds: [captive]
-  rooms: [Street of fire cracks, Burnt market hall]
+  rooms: [Street of fire cracks, Square of stone people]
   after: She stands tied to the signpost with a rope wound around her many times, with a sour face, the sack lying at her feet.
   classic: looter; tied to a post
 - name: Lamp of black fire

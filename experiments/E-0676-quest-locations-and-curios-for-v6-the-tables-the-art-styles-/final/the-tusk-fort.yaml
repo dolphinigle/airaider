@@ -1,0 +1,185 @@
+location: The tusk fort
+enemy: Wolfkin Tribes
+land: Stronghold
+rooms:
+- name: Below the tusk wall
+  concept: A bare round hill with a ring of thousands of white tusks around its top, like a giant crown.
+  ground: Short windblown grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ditch of antlers
+  concept: A deep ditch filled to its edge with sharp old antlers, with a wide log bridge across it further back.
+  ground: A bare earth bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gate of ribs
+  concept: A long gateway under a row of giant ribs that meet overhead, with skull lamps hanging between them.
+  ground: Flat trodden stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Curved wall lane
+  concept: A lane curving between the high wall of tusks and a row of low houses with grass on their roofs.
+  ground: Hard bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tower of thigh bones
+  concept: A square watchtower built of giant thigh bones tied with leather, standing in a small yard full of firewood.
+  ground: Straw-covered earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Yard of hide mammoths
+  concept: A training yard with three life-size mammoths made of poles and hides, with spears sticking out of them.
+  ground: Dry stamped earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tusk store
+  concept: A long dim shed with hundreds of white tusks stacked along its walls like firewood.
+  ground: Swept dark earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Skull smithy
+  concept: A smithy whose furnace is a giant mammoth skull, with fire glowing out of its eyes and its mouth.
+  ground: Black stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Round turf house
+  concept: A round house sunk into the earth, with bunks in a ring, shields on its posts and light from a smoke hole.
+  ground: Rushes on earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Behind the tusk points
+  concept: The walkway on top of the wall, behind a row of sharp white tusk points, above an endless pale plain.
+  ground: Thick split logs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Skull throne hall
+  concept: A high round log hall with a giant mammoth skull as a throne, its tusks curving around the seat like arms.
+  ground: Polished dark wood
+  cover: indoors
+  holds: [fight, boss]
+- name: Great bone mammoth
+  concept: The inner court of the fort, with the bones of an enormous mammoth tied upright with red cords, blue fires around its feet.
+  ground: Large flat stones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Tusk full of gold
+  concept: A thick hollow tusk standing upright in a wooden foot, with gold coins shining through a long crack in its side.
+  kind: thing
+  skills:
+  - [Roguery, fishes the coins out through the crack with a bent wire, Work]
+  - [Mining, "widens the crack with a pickaxe, and the coins pour out", Work]
+  holds: [gold]
+  rooms: [Round turf house, Curved wall lane]
+  after: The tusk stands there empty, and nothing shines in its crack.
+- name: Straw target with box
+  concept: A round straw target as tall as a person on three wooden legs, the corner of a small box sticking out of its middle.
+  kind: thing
+  skills:
+  - [Ranged, shoots all around the box until it drops out, Attack]
+  - [Melee, cuts the straw open with one stroke, Attack]
+  holds: [loot box]
+  rooms: [Yard of hide mammoths, Below the tusk wall]
+  after: There is a big square hole in the middle of the target.
+- name: Chained tusk carver
+  concept: An elf man with strong arms and a chisel, white with bone dust, chained by one ankle to a half-carved tusk.
+  kind: person
+  skills:
+  - [Smithing, cuts the chain with a cold chisel, Work]
+  - [Magic, freezes the chain until it breaks like glass, Attack]
+  holds: [recruit]
+  rooms: [Tusk store, Curved wall lane]
+  after: He stands there with a wide smile, one foot on the broken chain and the chisel over his shoulder.
+- name: Messenger with sore feet
+  concept: A wolfkin woman with a red message stick in her belt, leaning on a thick wooden post, her boots off, rubbing one foot.
+  kind: person
+  skills:
+  - [Intimidation, roars so suddenly that she clings to the post in fright, Angry]
+  - [Doctor, "offers to bandage her feet, and ties her to the post while she sits still", Work]
+  holds: [captive]
+  rooms: [Behind the tusk points, Gate of ribs]
+  after: She stands tied to the post with thick rope, her hands behind it, barefoot and furious, the red stick at her feet.
+  classic: enemy messenger; tied to a post
+- name: Anvil of blue ice
+  concept: An anvil made of dark blue ice that never melts, white cold rolling down its sides, on a thick wooden block.
+  kind: thing
+  skills:
+  - [Smithing, strikes it with a red-hot hammer until it breaks into blocks, Work]
+  - [Mining, splits it into blocks with a pickaxe, Work]
+  holds: [material]
+  rooms: [Skull smithy, Tower of thigh bones]
+  after: Only the wooden block is left, white with frost.
+- name: Rib cage larder
+  concept: The rib cage of a mammoth standing upright, with hams, sausages and smoked geese hanging from all its ribs.
+  kind: thing
+  skills:
+  - [Cooking, smells every ham and packs up the best ones, Work]
+  - [Athletics, climbs up the ribs and throws everything down, Work]
+  holds: [goods]
+  rooms: [Round turf house, Tower of thigh bones]
+  after: Only the bare ribs are left, with a few strings hanging from them.
+- name: Frozen silver helmet
+  concept: A silver helmet shaped like a wolf's head, frozen fast to a wooden stand under a thick layer of blue ice.
+  kind: thing
+  skills:
+  - [Lore, "reads the magic signs in the ice aloud, and it melts", Work]
+  - [Alchemy, melts the ice with a strong salt, Work]
+  holds: [valuable item]
+  rooms: [Skull smithy, Round turf house]
+  after: The wooden stand is bare and dripping wet.
+- name: Skull bathtub
+  concept: A mammoth's skull turned upside down and filled with steaming hot water, with a brush and towels hanging on its tusk.
+  kind: thing
+  skills:
+  - [Nature, "throws in fresh pine needles, and everyone takes a bath", "Work, then all Rest"]
+  - [Alchemy, "stirs in healing salts, and everyone takes a bath", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Curved wall lane, Yard of hide mammoths]
+  after: The water in the skull is grey and cold, and the wet towels hang over the tusk.
+- name: Rack of bone armour
+  concept: A wooden rack with six breastplates made of flat mammoth bones, laced together with red leather.
+  kind: thing
+  skills:
+  - [Tailoring, laces a breastplate on everyone so that it fits, Work]
+  - [Spirit, "blesses the old bones, so that they guard whoever wears them", Work]
+  holds: [next fight easier]
+  rooms: [Gate of ribs, Behind the tusk points]
+  after: The rack is empty, with one red leather lace hanging from it.
+- name: Kettle of frost
+  concept: A black kettle on three legs without any fire, blue frost boiling over its edge and creeping down its sides.
+  kind: thing
+  skills:
+  - [Survival, throws in glowing coals until the frost is gone, Work]
+  - [Magic, breaks the frost with a burst of fire, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Ditch of antlers, Tusk store]
+  after: The kettle is full of plain clear water, and its sides are dripping wet.
+- name: Witch with waking bones
+  concept: A wolfkin man in a bone witch's feathered cloak, kneeling before a heap of bones that is slowly growing into a warrior.
+  kind: person
+  skills:
+  - [Spirit, "gives the bones their rest, and they fall apart", Attack]
+  - [Doctor, "offers to help him, and puts every bone in the wrong place", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Tusk store, Ditch of antlers]
+  after: He kneels there with both hands in his hair, before a useless heap of bones.
+- name: Dog in skull hut
+  concept: A huge shaggy guard dog with a collar of boar's tusks, growling in front of its hut, a mammoth's skull.
+  kind: animal
+  skills:
+  - [Animal Handling, lets it sniff a hand and talks to it softly, Work]
+  - [Intimidation, growls back even deeper until it creeps into its hut, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Below the tusk wall, Gate of ribs]
+  after: It lies in its skull hut with its nose on its paws.
+  classic: guard dog
+- name: Gate with giant bone
+  concept: A closed gate of tied tusks between two posts, barred with a thigh bone as long as a wagon.
+  kind: thing
+  skills:
+  - [Athletics, lifts the giant bone out on one shoulder, Work]
+  - [Crafting, levers the giant bone out with a long pole, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Ditch of antlers, Below the tusk wall, Curved wall lane]
+  after: The gate stands wide open, and the giant bone leans against one of its posts.
+  classic: giant bone

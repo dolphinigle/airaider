@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Lane of stoves, Valley of junk]
   after: The bedsprings hang out limp, and all the forks and knives lie in a heap in front.
-- name: Goblin on alarm bicycle
-  concept: A goblin on a fixed bicycle whose pedals turn a wheel of bells and tin trumpets, just starting to ride.
+- name: Goblin with alarm machine
+  concept: A goblin with both hands on the crank of a crooked machine, whose belt turns a big wheel of bells and tin trumpets.
   kind: person
   skills:
   - [Roguery, creeps up and slips the belt off its wheel, Walk]
   - [Cooking, "pours hot cooking fat over the belt, so that it slides off", Work]
   holds: ["danger: next fight harder"]
   rooms: [Tower of carts, "Ship's bow gate"]
-  after: He pedals with a red face, but the belt hangs loose and nothing turns.
+  after: He turns the crank with a red face, but the belt hangs loose and the wheel stands still.
 - name: Goblin in a cannon
   concept: A goblin with a pot on his head in the mouth of a patched cannon, a burning match in his hand, eager to hit somebody.
   kind: person

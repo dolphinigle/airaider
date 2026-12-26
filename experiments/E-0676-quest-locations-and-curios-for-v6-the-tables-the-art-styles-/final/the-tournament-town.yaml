@@ -1,0 +1,187 @@
+location: The tournament town
+enemy: Western Kingdom
+land: Settlement
+rooms:
+- name: Flag gate
+  concept: A round-towered town gate hung from top to bottom with bright flags of lions, boars and eagles.
+  ground: Swept cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Striped tent field
+  concept: Rows of striped tents in every colour below the town wall, each with a painted shield at its door.
+  ground: Trampled green grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jousting field
+  concept: A long sandy track with a painted wooden fence down its middle, in front of high stands full of flags.
+  ground: Raked yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: jousting field
+- name: Armourers' street
+  concept: A narrow street of open workshops with glowing forges, shining helmets hanging in rows over every door.
+  ground: Sooty cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jousters' practice yard
+  concept: A fenced yard with wooden horses on wheels, straw knights on posts and iron rings hanging from ropes.
+  ground: Soft churned sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Archery range
+  concept: A long, narrow lawn between clipped hedges, with a row of round straw targets far away at its end.
+  ground: Short striped lawn
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jousting horse stable
+  concept: A high, bright stable with painted stalls, in each a horse's chequered coat and a helmet with feathers.
+  ground: Clean golden straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Adventurers' guild hall
+  concept: A timbered hall with long tables, a dragon skull over the fireplace and a notice board covering a whole wall.
+  ground: Scratched old floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: adventurers' guild hall with a notice board
+- name: Balcony square
+  concept: A small square of tall painted houses, with garlands, carpets and silk ribbons hanging from every balcony.
+  ground: Petal-strewn paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken Lance tavern
+  concept: A low cellar tavern with barrels for tables, broken lances along its walls and painted shields on its vault.
+  ground: Worn red bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: King's stand
+  concept: A towering wooden stand with a blue velvet roof and a giant golden crown, high above a round sandy arena.
+  ground: Smooth arena sand
+  cover: outdoors
+  holds: [fight, boss]
+- name: Hall of champions
+  concept: A long, high hall with a row of empty suits of armour on wooden horses, their lances raised under old flags.
+  ground: Polished chequered tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Straw dragon with purse
+  concept: A big straw dragon on wheels with a fat purse of gold in its open jaws, for the knights to hit with their lances.
+  kind: thing
+  skills:
+  - [Melee, runs at it with a lance and knocks the purse out, Attack]
+  - [Ranged, shoots the purse out of its jaws, Attack]
+  holds: [gold]
+  rooms: ["Jousters' practice yard", Archery range, Jousting field]
+  after: The straw dragon's jaws are empty, with loose straw sticking out of its nose.
+- name: Box under an anvil
+  concept: A heavy black anvil standing on a thick block of wood, a small iron box wedged under one end of it.
+  kind: thing
+  skills:
+  - [Mining, levers the anvil up with a pickaxe, Work]
+  - [Magic, lifts the anvil for a moment with a spell, Attack]
+  holds: [loot box]
+  rooms: ["Armourers' street", Jousting horse stable]
+  after: The anvil stands flat on its block, with nothing under it.
+- name: Adventurer nobody picked
+  concept: A huge, shy dragonkin man with a packed rucksack, sitting all alone in the middle of a bench made for five.
+  kind: person
+  skills:
+  - [Leadership, points at him and picks him first of all, Talk]
+  - [Negotiation, offers him a place and a fair share of the gold, Talk]
+  holds: [recruit]
+  rooms: ["Adventurers' guild hall", Broken Lance tavern]
+  after: He sits there beaming with both thumbs up, the rucksack already on his back.
+- name: Impostor knight
+  concept: An orc man with a crooked false moustache, squeezed into a knight's armour far too small for him, practising an elegant bow.
+  kind: person
+  skills:
+  - [Lore, "asks him for the name of his noble house, and he cannot think of one", Talk]
+  - [Smithing, "offers to fit his armour, and chains his iron gloves together", Work]
+  holds: [captive]
+  rooms: [Striped tent field, "Armourers' street", Balcony square]
+  after: He stands there sourly with his iron gloves chained together, a ball and chain at his foot and his moustache on the ground.
+  classic: impostor knight
+- name: Dragon's foot stand
+  concept: A real dragon's foot with long golden claws, cut off flat at the top and used as a stand for wet umbrellas.
+  kind: thing
+  skills:
+  - [Smithing, pulls the golden claws out with pliers, Work]
+  - [Doctor, "takes the claws off cleanly, like a surgeon", Work]
+  holds: [material]
+  rooms: ["Adventurers' guild hall", Broken Lance tavern]
+  after: The umbrellas still stand in the dragon's foot, but all its claws are gone.
+- name: Flag maker's cart
+  concept: A small cart full of thick rolls of bright flag cloth, with golden tassels hanging from its roof.
+  kind: thing
+  skills:
+  - [Tailoring, chooses the best cloth and rolls it up without a crease, Work]
+  - [Survival, "packs the rolls in waxed cloth, so that they stay dry", Work]
+  holds: [goods]
+  rooms: [Flag gate, Striped tent field]
+  after: The cart is empty, with only its golden tassels left.
+- name: Champion with trophy cup
+  concept: A mighty woman with a laurel wreath on a stool, hugging a golden trophy cup as big as a bucket.
+  kind: person
+  skills:
+  - [Melee, "beats her in a friendly bout, with the cup as the prize", Attack]
+  - [Artistry, "sings a song about her victory, and she gives the cup for it", Work]
+  holds: [valuable item]
+  rooms: [Broken Lance tavern, Jousting field]
+  after: She sits there laughing with her wreath on her head and shows the muscles of her empty arms.
+  classic: trophy cup
+- name: Champion's breakfast
+  concept: A sturdy table with a hill of fried eggs, sausages and bacon and a jug of milk, all laid for one champion.
+  kind: thing
+  skills:
+  - [Cooking, fries it all crisp again and shares it out, "Work, then all Rest"]
+  - [Alchemy, "mixes milk, eggs and honey into a strength drink for everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Striped tent field, Broken Lance tavern, "Jousters' practice yard"]
+  after: The plates and the jug are empty, with only eggshells left between them.
+- name: Fine armour on stand
+  concept: A suit of polished silver armour with a tall blue plume on a wooden stand, ready for some champion.
+  kind: thing
+  skills:
+  - [Smithing, bends it into shape for somebody in the squad, Work]
+  - [Tailoring, moves its straps so that it fits somebody in the squad, Work]
+  holds: [next fight easier]
+  rooms: [Jousting horse stable, "Jousters' practice yard"]
+  after: The wooden stand is bare, with only one blue feather left at its foot.
+  classic: fine armour on a stand
+- name: Toppling lance rack
+  concept: A tall rack with thirty heavy striped lances, leaning far forward and held back by one thin string.
+  kind: thing
+  skills:
+  - [Crafting, ties the lances fast with a thick rope, Work]
+  - [Athletics, pushes the whole rack back and ties it up, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Jousters' practice yard", Jousting field]
+  after: The rack stands straight, with a thick rope around all the lances.
+- name: Cheering noblewoman
+  concept: A noblewoman in yellow silk on a stool, waving a scarf and cheering for the King's knights until they fight twice as hard.
+  kind: person
+  skills:
+  - [Artistry, "recites a poem about her eyes, and she changes sides", Work]
+  - [Negotiation, convinces her that it is nobler to cheer for the weaker side, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Jousting field, Balcony square]
+  after: She blows a kiss to the squad, and her scarf is tied around her head like a mercenary's.
+- name: Archer with foggy glasses
+  concept: A cheerful archer in thick, foggy glasses, a bow in his hand and his own arrows stuck in his hat, sleeve and lunch basket.
+  kind: person
+  skills:
+  - [Doctor, cleans his glasses and bends them straight, Work]
+  - [Ranged, shows him where the targets are and how to aim, Work]
+  holds: ["danger: one injury"]
+  rooms: [Archery range, Flag gate]
+  after: He laughs with clear, shining glasses, his bow on his back and all his arrows in their quiver.
+- name: Two polite knights
+  concept: Two knights stuck in a narrow gate between two posts, bowing deeply, each insisting that the other must go first.
+  kind: person
+  skills:
+  - [Leadership, orders both of them to take one step back, Talk]
+  - [Intimidation, roars at them until both jump aside, Angry]
+  holds: ["danger: the quest ends"]
+  rooms: [Flag gate, Archery range, Jousting horse stable]
+  after: They stand on the left and the right of the gate, still bowing to each other, and the way between them is free.

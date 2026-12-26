@@ -181,7 +181,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, files through the padlock, Work]
-  - [Athletics, climbs over the top and pushes it open from inside, Work]
+  - [Athletics, snaps the chain with a long iron bar and pushes the gate open, Work]
   holds: ["danger: the quest ends"]
   rooms: [Hull village, Pirate shipyard, Cove stairs]
   after: The gate stands wide open between the whale jaws, the chain hanging down.

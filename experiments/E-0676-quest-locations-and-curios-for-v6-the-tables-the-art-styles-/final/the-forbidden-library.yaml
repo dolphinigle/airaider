@@ -72,7 +72,7 @@ curios:
   - [Animal Handling, pats its back until it burps up all the coins, Work]
   - [Cooking, "brews it peppermint tea, and it burps up all the coins", Work]
   holds: [gold]
-  rooms: [Bookshelf cliffs, Green lamp reading room]
+  rooms: [Bookshelf cliffs, Paper garden]
   after: It lies there thin and relieved, with no gold in its belly.
 - name: Cabinet of little drawers
   concept: A tall cabinet with a hundred little drawers, and a small locked iron box sitting tightly where one of them should be.
@@ -108,7 +108,7 @@ curios:
   - [Nature, picks the ripe pages without hurting the branches, Work]
   - [Crafting, cuts the pages off neatly and presses them flat, Work]
   holds: [material]
-  rooms: [Paper garden, "Bookbinder's workshop"]
+  rooms: ["Bookbinder's workshop", Bookshelf cliffs]
   after: The little tree stands there with bare white branches.
 - name: Rack of fine leather
   concept: A wooden rack with rolls of fine leather for book covers, in red, green, blue and gold.
@@ -126,7 +126,7 @@ curios:
   - [Magic, "says the right magic word, and it lands in the open hand", Attack]
   - [Athletics, jumps up and claps it shut with both hands, Work]
   holds: [valuable item]
-  rooms: [Tower of floating books, Crossing stairs]
+  rooms: [Crossing stairs, Green lamp reading room]
   after: The reading stand is empty, with a few golden sparks left on it.
   classic: spell book
 - name: Reading sofa

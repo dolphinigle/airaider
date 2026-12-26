@@ -1,0 +1,464 @@
+{
+ "location": "The ruined opera house",
+ "enemy": "Devils",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Opera house front",
+   "concept": "The front of an opera house as round as a drum, its roof fallen in, and three stone singers with open mouths above its doors.",
+   "ground": "Cracked marble paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mirror foyer",
+   "concept": "A long foyer of tall cracked mirrors in golden frames, with a dusty bar full of empty bottles at its end.",
+   "ground": "Dusty checkered marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Corridor of golden doors",
+   "concept": "A curved red corridor with dozens of small golden doors, some hanging open on tiny dark balconies.",
+   "ground": "A threadbare red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Torn velvet rows",
+   "concept": "Hundreds of torn red velvet seats in curved rows under an open roof, with slim birch trees growing between them.",
+   "ground": "The broad middle aisle",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Star's dressing room",
+   "concept": "A dressing room with a cracked mirror ringed with candles, and hundreds of dried bouquets heaped up to the ceiling.",
+   "ground": "A faded pink rug",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of old costumes",
+   "concept": "A high hall with long rails of moth-eaten costumes, from golden kings to feathered birds, in three storeys one above the other.",
+   "ground": "Bare grey boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forest of painted scenery",
+   "concept": "A tall storeroom where painted forests, castles and stormy seas lean one behind the other like the pages of a book.",
+   "ground": "Paint-spotted boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of dancing shoes",
+   "concept": "A white room with a long mirror, and thousands of worn-out pink dancing shoes hanging from its beams by their ribbons.",
+   "ground": "Pale scratched planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Thunder attic",
+   "concept": "An attic over the stage with giant drums, sheets of tin and wooden wind wheels for making storms, among hundreds of ropes.",
+   "ground": "A wide plank floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flooded orchestra pit",
+   "concept": "A sunken half circle full of black rainwater, with harps, drums and a double bass drifting in it like boats.",
+   "ground": "A raised wooden ledge",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of the fallen chandelier",
+   "concept": "A round hall with a gigantic crystal chandelier lying smashed in its middle, some of its hundred candles still burning.",
+   "ground": "Marble dusted with glass",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "hall with a great chandelier"
+  },
+  {
+   "name": "Opera stage",
+   "concept": "An enormous stage set as a burning hell of painted wood, under a torn red curtain and a broken roof.",
+   "ground": "Wide black stage boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "theatre stage"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Biting grand piano",
+   "concept": "A black grand piano on lion's feet, snapping its lid like a mouth, its keys grown into long white teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays it a tune, for nobody has played on it in a hundred years",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sends the angry ghost out of it with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Mirror foyer",
+    "Room of dancing shoes",
+    "Thunder attic"
+   ],
+   "after": "The grand piano stands quite still with its lid up, and its teeth are flat white keys again.",
+   "classic": "haunted piano"
+  },
+  {
+   "name": "Giant music box",
+   "concept": "A music box as big as a wardrobe, its doors open on a whole orchestra of tiny golden musicians, stuck halfway through a tune.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "files the rust off its gears, and its gentle melody closes every wound",
+     "Work, then all Rest"
+    ],
+    [
+     "Lore",
+     "knows it as an old healing music box and winds it up in the right order",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Star's dressing room",
+    "Corridor of golden doors"
+   ],
+   "after": "All the tiny golden musicians have stood up and stand in a deep bow.",
+   "classic": "music box"
+  },
+  {
+   "name": "Vain tenor",
+   "concept": "A dragonkin man with a tall collar, red words glowing on his chest, wearing the old stage curtain as a cloak and bowing to nobody.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "steals up behind him during a bow and rolls him up in his cloak",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "boos so terribly that he hides in his cloak and lets himself be tied up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Torn velvet rows",
+    "Mirror foyer"
+   ],
+   "after": "He is rolled up in the red curtain to the chin with a golden cord around it, looking deeply insulted.",
+   "classic": "wrapped in own curtain or flag"
+  },
+  {
+   "name": "Ballerina with a torn shoe",
+   "concept": "A big strong orc woman in a white ballet dress, sitting on a trunk and looking at her torn dancing shoe.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the shoe up with thread that would hold a horse",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells her that the company needs someone who can jump like that",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Room of dancing shoes",
+    "Hall of old costumes"
+   ],
+   "after": "She stands on the tips of her toes beside the trunk, arms in a circle over her head, beaming."
+  },
+  {
+   "name": "Seats full of coins",
+   "concept": "Three torn red velvet seats side by side, with a hundred years of lost coins gleaming in every crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "turns them over like a hungry bear and searches them from below",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the seats and shakes them until nothing falls out any more",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Corridor of golden doors",
+    "Mirror foyer"
+   ],
+   "after": "The three seats lie tipped over with their stuffing hanging out, and not one coin is left."
+  },
+  {
+   "name": "Paper rock",
+   "concept": "A big grey stage rock made of paper and glue, the corner of a small locked box showing through a tear.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "splits the terrible rock with one blow",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "knows at a tap that it is hollow, and opens it with one finger",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Thunder attic",
+    "Flooded orchestra pit",
+    "Opera house front"
+   ],
+   "after": "The paper rock is torn open from top to bottom, and there is nothing inside but wooden slats."
+  },
+  {
+   "name": "Stolen voice",
+   "concept": "A glass bell on a small column, with a singing golden light floating in it, the voice some singer once sold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "draws the singing light into a bottle with a spell",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "lets the singing light flow into a bottle through a little tube",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Star's dressing room",
+    "Flooded orchestra pit"
+   ],
+   "after": "The glass bell stands on its column, dark, empty and silent."
+  },
+  {
+   "name": "Bale of red velvet",
+   "concept": "A thick roll of new red velvet for a curtain, standing upright and as tall as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the good velvet into pieces and folds them up",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls it onto two poles so that it can be carried",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Forest of painted scenery",
+    "Hall of old costumes"
+   ],
+   "after": "Only the long bare wooden roller is left, with some red fluff on it."
+  },
+  {
+   "name": "Lady with opera glasses",
+   "concept": "A skeleton in a silk gown on a velvet chair, still holding golden opera glasses with pearls up to its face.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "swaps the opera glasses for two glued bottle necks",
+     "Work"
+    ],
+    [
+     "Magic",
+     "floats the opera glasses out of the bony fingers without a rattle",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Corridor of golden doors",
+    "Flooded orchestra pit",
+    "Torn velvet rows"
+   ],
+   "after": "The skeleton sits there with its bony hand in the air, and the golden opera glasses are gone."
+  },
+  {
+   "name": "Rack of angel wings",
+   "concept": "A clothes rack with white feather wings and golden wire halos from an old play, for devils are afraid of angels.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the wings until they shine, and everyone gets a pair to wear",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how real angels dress, and fits everyone out from halo to hem",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Star's dressing room",
+    "Forest of painted scenery"
+   ],
+   "after": "The clothes rack is empty, and a few white feathers lie under it."
+  },
+  {
+   "name": "Runaway storm machine",
+   "concept": "A brass stage machine with a big crank and a funnel, throwing real lightning and hail in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calms the little storm down until it is only a breeze",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "pulls the crank out, and the machine rattles to a stop",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Thunder attic",
+    "Opera house front"
+   ],
+   "after": "The brass funnel droops, and a single drop falls out of it."
+  },
+  {
+   "name": "Booing old ghosts",
+   "concept": "Two pale old gentlemen's ghosts with top hats in a golden theatre box on the ground, booing so loudly that everyone can hear.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "recites a poem so badly that they have the time of their lives",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "agrees with them that everything was better in the old days",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Opera house front",
+    "Torn velvet rows",
+    "Mirror foyer"
+   ],
+   "after": "The two ghosts sit contentedly side by side in their golden box and clap without a sound."
+  },
+  {
+   "name": "Iron stage curtain",
+   "concept": "A heavy iron stage curtain in a tall iron frame, let down to the ground right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "oils its rusty chain and winds it up",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "heaves it up and wedges it open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Opera house front",
+    "Flooded orchestra pit",
+    "Room of dancing shoes"
+   ],
+   "after": "The iron curtain hangs at the top of its frame, and the way under it is open."
+  }
+ ]
+}

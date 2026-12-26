@@ -1,0 +1,465 @@
+{
+ "location": "The dark carnival",
+ "enemy": "Devils",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Red lamp archway",
+   "concept": "An iron archway with hundreds of little red lamps between two dead trees, and the tips of black and red tents behind it.",
+   "ground": "Trampled dead leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black circus wagons",
+   "concept": "A half circle of black wooden wagons with golden wheels and crooked chimneys, under dead oaks hung with striped washing.",
+   "ground": "Flat muddy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fairground",
+   "concept": "A wide open place between crooked striped game stalls, with a great wheel of swinging seats turning slowly behind them.",
+   "ground": "Trodden sawdust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "fairground"
+  },
+  {
+   "name": "Lane of prize stalls",
+   "concept": "A narrow lane of stalls hung to the top with stuffed devils, tin trumpets and red paper lamps.",
+   "ground": "Wide wooden planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slow carousel",
+   "concept": "A big old carousel with black horses, bats and snakes to ride on, turning slowly under a red roof like a giant umbrella.",
+   "ground": "Flat trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wax museum",
+   "concept": "A long dim hall with wax kings, brides and robbers in red niches, a burning candle on each of their heads.",
+   "ground": "Worn red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "wax museum"
+  },
+  {
+   "name": "Circus stable tent",
+   "concept": "A long striped tent with heaps of straw, water tubs and big painted hoops for the circus animals.",
+   "ground": "Straw on packed earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel of horrors",
+   "concept": "The front of a painted wooden castle, with little carts on rails and a giant wooden hand reaching over its dark entrance.",
+   "ground": "Packed gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a circus wagon",
+   "concept": "The inside of a long narrow wagon, with folding beds, bright costumes on hooks and a mirror ringed with little lamps.",
+   "ground": "Creaking floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rope walkers' clearing",
+   "concept": "A clearing where ropes and ladders run from one dead tree to the next, with little wooden platforms high up in the branches.",
+   "ground": "Soft yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great circus tent",
+   "concept": "An enormous round circus tent, striped black and red, with a high swing and a giant golden devil's mouth for the performers' entrance.",
+   "ground": "Raked sawdust",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant carnival organ",
+   "concept": "A carnival organ as big as a house, with golden pipes, a row of wooden devil musicians and a glowing red mouth in its middle.",
+   "ground": "Bare black earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Scary clown",
+   "concept": "A clown with a white face and far too many pointed teeth, lifting a big brass horn to call the others.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "pulls a face that is even scarier than his",
+     "Angry"
+    ],
+    [
+     "Negotiation",
+     "asks him for his best joke and laughs at it heartily",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Fairground",
+    "Inside a circus wagon",
+    "Wax museum"
+   ],
+   "after": "He smiles shyly with his mouth shut, and the horn stands at his feet.",
+   "classic": "scary clown"
+  },
+  {
+   "name": "Acrobat on chairs",
+   "concept": "A catfolk woman in an acrobat's silver suit, sitting on top of three stacked chairs and not daring to look down.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "holds the chairs steady, so that she can climb down",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "counts to three with her, and she jumps",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Rope walkers' clearing",
+    "Circus stable tent"
+   ],
+   "after": "She stands beside the three stacked chairs with both arms thrown up and a beaming smile.",
+   "classic": "acrobat"
+  },
+  {
+   "name": "Carnival swindler",
+   "concept": "A loud man in a straw hat, red words glowing on his neck, beside a painted board of a fat ballerina with a face hole.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up, pushes his head through the hole and ties his wrists to the board",
+     "Walk"
+    ],
+    [
+     "Athletics",
+     "chases him round the board until he gets stuck in the hole, and ties his wrists",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Fairground",
+    "Lane of prize stalls"
+   ],
+   "after": "His sour face is stuck in the hole above the fat ballerina's body, and his wrists are roped to the edges of the board."
+  },
+  {
+   "name": "Fortune-telling machine",
+   "concept": "A red cabinet with a wooden devil behind glass, who tells fortunes for a coin, gold heaped up to his chest.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "dips a coin in and out on a thread until the machine has paid out everything",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes the little iron door at the bottom off its hinges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Lane of prize stalls",
+    "Wax museum"
+   ],
+   "after": "The wooden devil stares out with an open mouth, and not one coin is left around him."
+  },
+  {
+   "name": "Carousel horse with a box",
+   "concept": "A black wooden carousel horse that has come alive on its golden pole, stamping and snorting, a small locked box strapped to its saddle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "turns the golden pole until it jams, and the horse is only wood again",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds on to its neck until it is tired out, and unstraps the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Black circus wagons",
+    "Rope walkers' clearing",
+    "Fairground"
+   ],
+   "after": "The wooden horse stands stiff and still on its golden pole, and its saddle is empty."
+  },
+  {
+   "name": "Glowing wax devil",
+   "concept": "A devil made of dark red wax on a low stand, glowing from the inside like a hot coal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "melts the wax off with a little lamp and fills it into jars",
+     "Work"
+    ],
+    [
+     "Mining",
+     "knocks the hard wax off in glowing lumps with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Tunnel of horrors",
+    "Inside a circus wagon"
+   ],
+   "after": "Only a figure of bent wire with two wire horns is left on the stand."
+  },
+  {
+   "name": "Toffee apple cart",
+   "concept": "A little red cart with rows of shining toffee apples on sticks, a small white skull painted on a few of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sniffs at every apple and packs up the good ones",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows which red comes from poison berries, and packs up the rest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Fairground",
+    "Lane of prize stalls",
+    "Red lamp archway"
+   ],
+   "after": "Only the toffee apples with the little skulls are left on the cart."
+  },
+  {
+   "name": "Pig with a golden crown",
+   "concept": "A pink circus pig in a white frilled collar, sitting on a painted stand with a crown of real gold on its head.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "swaps the crown for a big turnip",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "plays the closing tune, and the pig bows so low that the crown falls off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Circus stable tent",
+    "Slow carousel"
+   ],
+   "after": "The pig sits on its painted stand and grins, and the crown is gone."
+  },
+  {
+   "name": "Acrobats' safety net",
+   "concept": "A wide rope net on four short posts, like a giant hammock, with a heap of soft blankets in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stitches the blankets into one big warm bed, and everyone takes a nap in the net",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "binds everyone's wounds and sends them all to sleep in the net",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Rope walkers' clearing",
+    "Black circus wagons",
+    "Circus stable tent"
+   ],
+   "after": "The net sags low in the middle, and the crumpled blankets hang over its edge."
+  },
+  {
+   "name": "Cream pie table",
+   "concept": "A folding table with six big cream pies, which the clowns throw in each other's faces.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "stirs hot pepper into the cream, for the next devils' eyes",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes itching powder into the cream, for the next devils' faces",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Inside a circus wagon",
+    "Black circus wagons"
+   ],
+   "after": "The table is empty except for a few blobs of cream."
+  },
+  {
+   "name": "Poison balloons",
+   "concept": "A bunch of green balloons tied to a post, green poison smoke hissing out of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls a gust of wind that tears them off and carries them far away",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots through the strings from far off, and they fly away",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Red lamp archway",
+    "Lane of prize stalls",
+    "Black circus wagons"
+   ],
+   "after": "Only a few torn strings hang from the post, and the air is clear."
+  },
+  {
+   "name": "Circus ostrich",
+   "concept": "An ostrich with a tall red feather on its head, hissing angrily, one strong leg pulled up for a kick.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Survival",
+     "throws a striped sock over its head from behind, as ostrich hunters do",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "strokes its long neck and slips a striped sock over its eyes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Circus stable tent",
+    "Fairground"
+   ],
+   "after": "It stands calmly on both legs with a striped sock over its head."
+  },
+  {
+   "name": "Circus strongman",
+   "concept": "A huge man with a curled moustache in a leopard skin, holding an iron barbell across the way between two posts.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks him whether he can also lift it over his head",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "plays him a fanfare, and he has to show off his strength",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Red lamp archway",
+    "Tunnel of horrors",
+    "Slow carousel"
+   ],
+   "after": "He proudly holds the barbell high above his head, and the way under it is free.",
+   "classic": "circus strongman"
+  }
+ ]
+}

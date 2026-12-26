@@ -39,8 +39,8 @@ rooms:
   ground: Smooth rolled clay
   cover: indoors
   holds: [fight, curio]
-- name: Trolls' river bridge
-  concept: A black river rushing through a deep cave, with a crooked bridge of giant stone blocks further back.
+- name: Trolls' river
+  concept: A black river rushing through a deep cave, with two giant stone bridge posts in the water and no bridge on them.
   ground: A broad gravel bank
   cover: indoors
   holds: [fight, curio]
@@ -110,7 +110,7 @@ curios:
   - [Mining, breaks the crystals out with a pickaxe, Work]
   - [Alchemy, loosens the crystals from the stone with a little acid, Work]
   holds: [material]
-  rooms: [Cave of stone trolls, "Trolls' river bridge"]
+  rooms: [Cave of stone trolls, "Trolls' river"]
   after: The big stone arm is grey and hollow, without one crystal in it.
 - name: Giant sausage
   concept: A smoked sausage as thick as a tree trunk, lying on a huge chopping block.
@@ -165,7 +165,7 @@ curios:
   - [Athletics, plays one round with him and lets him win, Work]
   - [Artistry, makes up a song about his greatest throws, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Skittles cave, "Trolls' river bridge"]
+  rooms: [Skittles cave, "Trolls' river"]
   after: He sits on his boulder with a huge, proud grin.
 - name: Trolls' house cat
   concept: A shaggy grey cat as big as an ox, arching its back and hissing with all its claws out.
@@ -183,6 +183,6 @@ curios:
   - [Negotiation, tells him that a much fatter traveller is coming right behind them, Talk]
   - [Cooking, pays the toll with a hot goat cheese pie, Work]
   holds: ["danger: the quest ends"]
-  rooms: ["Trolls' river bridge", Cave mouth with giant socks, "Trolls' bath cave"]
+  rooms: ["Trolls' river", "Trolls' bath cave"]
   after: The little bridge stands on the ground again, and he sits beside it and waves everybody across.
   classic: bridge troll

@@ -1,0 +1,187 @@
+location: The court of heaven
+enemy: Celestials
+land: Otherworld
+rooms:
+- name: Clouds to walk on
+  concept: A wide field of firm white clouds, piled up at the back like snowy hills.
+  ground: Firm white cloud
+  cover: outdoors
+  holds: [fight, curio]
+  classic: clouds to walk on
+- name: Gate of heaven
+  concept: An enormous gate of gold and pearl standing alone on the clouds, its two halves wide open.
+  ground: Pearl-white paving
+  cover: outdoors
+  holds: [fight, curio]
+  classic: gate of heaven
+- name: Rainbow bridge
+  concept: A broad bridge made of rainbow light, arching from one bank of clouds to the next.
+  ground: A flat cloud bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Halo smithy
+  concept: A white forge open to the sky, with golden halos hanging in rows and a fire of pure sunlight.
+  ground: Warm white stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Harp room
+  concept: A high round room full of golden harps, some as small as a hand and some as big as a ship.
+  ground: Pale blue silk carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Endless columns
+  concept: White columns standing on the clouds in long straight rows, as far as the eye can see.
+  ground: Veined white marble
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thunder cellar
+  concept: A dark cave of grey storm clouds, with lightning flickering in its walls and big iron rings to tie up the thunder.
+  ground: Hard dark cloud
+  cover: indoors
+  holds: [fight, curio]
+- name: Hole in the clouds
+  concept: A round hole in the clouds with a golden railing around it, showing the green world tiny and far below.
+  ground: Smooth pale cloud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Angels' dining terrace
+  concept: A marble terrace with one endless table set with golden plates, above a sea of pink clouds.
+  ground: Polished rose marble
+  cover: outdoors
+  holds: [fight, curio]
+- name: White courtroom
+  concept: A round white courtroom with a judge's desk as high as a tower and a small golden cage for the accused.
+  ground: Black and white marble
+  cover: indoors
+  holds: [fight, curio]
+  classic: courtroom
+- name: Stairs into the light
+  concept: A giant marble stair between two kneeling stone angels, leading up into blinding white light.
+  ground: A broad marble landing
+  cover: outdoors
+  holds: [fight, boss]
+- name: Court of thrones
+  concept: A huge open court of white marble on top of the clouds, with tall winged thrones standing in a half circle.
+  ground: Shining white marble
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Golden bull
+  concept: A small golden bull on a low cart with a big paper label tied to its horn, brought here as evidence.
+  kind: thing
+  skills:
+  - [Smithing, saws it into pieces that can be carried, Work]
+  - [Mining, breaks it up with a pickaxe, Work]
+  holds: [gold]
+  rooms: [White courtroom, Gate of heaven]
+  after: Only the paper label lies on the empty cart.
+- name: Cloud on a leash
+  concept: A fat little cloud tied to a golden post with a cord, with a small iron box sitting on top of it.
+  kind: thing
+  skills:
+  - [Nature, whistles up a breeze that tips the box off, Attack]
+  - [Athletics, pulls the cloud down by its cord and grabs the box, Work]
+  holds: [loot box]
+  rooms: [Clouds to walk on, Hole in the clouds]
+  after: The little cloud floats beside its post with nothing on top of it.
+- name: Fallen angel
+  concept: A handsome angel with ragged grey wings, sitting on a broken column with his halo in two pieces in his hands.
+  kind: person
+  skills:
+  - [Leadership, tells him that a crooked halo is good enough for this company, Talk]
+  - [Smithing, joins the two halves of his halo again, Work]
+  holds: [recruit]
+  rooms: [Endless columns, Hole in the clouds]
+  after: He sits up straight on the broken column and grins, a crooked halo above his head.
+  classic: fallen angel
+- name: Halo thief
+  concept: A catfolk man in black with a whole stack of stolen golden halos over each arm, standing on tiptoe.
+  kind: person
+  skills:
+  - [Ranged, "throws halos over him, like rings at a fair", Attack]
+  - [Intimidation, roars at him to stand still and hold out his hands, Angry]
+  holds: [captive]
+  rooms: [Halo smithy, Harp room]
+  after: He stands there with his hands roped, three halos pushed down over his arms like barrel hoops, and his ears flat.
+- name: Angel's feather
+  concept: An angel's long white feather, as hard as steel, stuck upright and deep in a block of marble.
+  kind: thing
+  skills:
+  - [Athletics, pulls it out with one mighty jerk, Work]
+  - [Mining, widens the crack with a chisel and draws it out, Work]
+  holds: [material]
+  rooms: [Endless columns, Clouds to walk on]
+  after: The block of marble has a deep, narrow crack in its top, and the feather is gone.
+  classic: angel's feather
+- name: Rack of judges' wigs
+  concept: A rack with eight wooden heads, each of them wearing a long, curly white judge's wig.
+  kind: thing
+  skills:
+  - [Tailoring, combs the wigs and packs each into a box of its own, Work]
+  - [Artistry, "knows which theatres pay well for wigs, and packs them all", Work]
+  holds: [goods]
+  rooms: [White courtroom, Harp room]
+  after: Eight bare wooden heads stand in a row on the rack.
+- name: Crown of stars
+  concept: A ring of seven small bright stars, turning slowly in the air above a velvet cushion on a pillar.
+  kind: thing
+  skills:
+  - [Magic, "calls the stars down, one after the other", Attack]
+  - [Tailoring, threads the stars on a string as they come past, Work]
+  holds: [valuable item]
+  rooms: [Harp room, Gate of heaven]
+  after: The velvet cushion lies on its pillar with nothing above it.
+- name: Fountain of youth
+  concept: A golden fountain with sparkling rose-red water, with walking sticks and spectacles left lying all around its edge.
+  kind: thing
+  skills:
+  - [Cooking, brews a hot tea with the water and gives everyone a cup, "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the water, and they close", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Angels' dining terrace", Rainbow bridge]
+  after: The golden fountain is dry, with the walking sticks and spectacles still on its edge.
+- name: Lonely defence lawyer
+  concept: A thin man in a dusty black gown behind a desk of law books, waiting for the first client of his life.
+  kind: person
+  skills:
+  - [Negotiation, hires him to defend the squad before the angels, Talk]
+  - [Lore, finds an old law with him that says angels must go easy on guests, Work]
+  holds: [next fight easier]
+  rooms: [White courtroom, Endless columns]
+  after: He stands behind his desk with shining eyes, a thick law book open and one finger raised.
+- name: Giant judge's hammer
+  concept: A golden judge's hammer as big as a barrel, striking a wooden block by itself so hard that the ground shakes.
+  kind: thing
+  skills:
+  - [Melee, beats it down onto its block with one harder blow, Attack]
+  - [Magic, binds it fast to its block with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [White courtroom, Thunder cellar]
+  after: The golden hammer lies on its block and does not move.
+- name: Angel with a long list
+  concept: A stern angel woman reading out the squad's sins from a paper so long that it lies in heaps at her feet.
+  kind: person
+  skills:
+  - [Roguery, creeps up and snips off all but the first line, Walk]
+  - [Lore, "proves to her that all but one of the sins are out of date, and she tears them off", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Gate of heaven, "Angels' dining terrace"]
+  after: She holds one tiny scrap of paper in her hand and scratches her head.
+- name: Sword on a hair
+  concept: A golden frame with a heavy sword hanging from its top by a single hair, right above a soft white chair.
+  kind: thing
+  skills:
+  - [Tailoring, replaces the hair with a thick silk cord, Work]
+  - [Survival, ties the sword up with a good climbing knot, Work]
+  holds: ["danger: one injury"]
+  rooms: [Halo smithy, "Angels' dining terrace"]
+  after: The sword hangs fast from the golden frame on a thick cord.
+- name: Angel with burning sword
+  concept: A tall angel with a burning sword held upright, standing in the way between two white posts.
+  kind: person
+  skills:
+  - [Negotiation, "convinces him that the judges have sent for the squad, and he puts out his sword", Talk]
+  - [Alchemy, "puts the sword out with a flask of foam, and he gives way", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Rainbow bridge, Thunder cellar, Hole in the clouds]
+  after: He bows beside one of the posts, his sword only smoking, and the way between them is free.

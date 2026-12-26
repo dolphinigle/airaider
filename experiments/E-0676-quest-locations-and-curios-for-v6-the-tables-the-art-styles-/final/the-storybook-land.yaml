@@ -1,0 +1,187 @@
+location: The storybook land
+enemy: Western Kingdom
+land: Otherworld
+rooms:
+- name: Open first page
+  concept: A gigantic open book lying in the grass like two white hills, with a paper road coming out between its pages.
+  ground: Smooth cream paper
+  cover: outdoors
+  holds: [fight, curio]
+- name: Paper hills
+  concept: Round hills cut out of green and yellow paper, one layer behind the other, with a folded white castle far away.
+  ground: Green card
+  cover: outdoors
+  holds: [fight, curio]
+  classic: paper land
+- name: Pop-up forest
+  concept: Rows of flat paper trees and red paper toadstools, standing up out of long folds in the ground.
+  ground: Folded brown card
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ink river
+  concept: A broad river of shiny black ink, with folded paper boats on it as big as real ones.
+  ground: A white card bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cardboard village
+  concept: Crooked little houses of painted cardboard, held together with pins and glue, their paper windows folded open.
+  ground: Painted grey card
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside a painting
+  concept: A yellow field and round trees made of thick swirling brush strokes, with a giant golden picture frame around them.
+  ground: Smooth dried paint
+  cover: outdoors
+  holds: [fight, curio]
+  classic: inside of a painting
+- name: Half-drawn town
+  concept: A white, empty place where the houses and trees are only thin pencil lines, some of them half rubbed out.
+  ground: Clean white drawing paper
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cottage of seven beds
+  concept: A low, cosy cottage with seven short, broad beds in a row, a pickaxe and a red cap hanging above each.
+  ground: Painted wooden floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Crumpled paper cave
+  concept: A deep cave of crumpled dark blue paper, with light shining through hundreds of cut-out stars.
+  ground: Flattened blue paper
+  cover: indoors
+  holds: [fight, curio]
+- name: Torn page edge
+  concept: The place where the land ends in one long ragged tear, with paper scraps floating over bright white nothing.
+  ground: Thick yellowed paper
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pop-up castle
+  concept: A giant pop-up castle of white card with golden roofs, standing up from the fold of an open book.
+  ground: A broad printed page
+  cover: outdoors
+  holds: [fight, boss]
+- name: Paper throne hall
+  concept: A high hall folded out of golden paper, with red paper banners and a throne like an open paper fan.
+  ground: Red and gold card
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Man spinning gold
+  concept: A small bearded man at a spinning wheel with heaps of gold thread and coins, betting that nobody knows his name.
+  kind: person
+  skills:
+  - [Lore, knows the old tale and tells him his name, Talk]
+  - [Roguery, "listens until he hums his own name, and says it aloud", Talk]
+  holds: [gold]
+  rooms: [Cardboard village, Crumpled paper cave, Pop-up forest]
+  after: He sits at his bare wheel with folded arms and a red, furious face, and the gold is gone.
+- name: Paper castle with tabs
+  concept: A waist-high paper castle with many little paper tabs to pull, a small iron box behind its closed paper gate.
+  kind: thing
+  skills:
+  - [Crafting, works out which paper tab opens the gate, Work]
+  - [Tailoring, cuts the gate open along its fold with fine scissors, Work]
+  holds: [loot box]
+  rooms: [Paper hills, Open first page]
+  after: The paper gate is folded open, and nothing stands behind it.
+- name: Woman without colours
+  concept: An elf warrior woman, all black and white like an unpainted drawing, sitting sadly beside an open box of paints.
+  kind: person
+  skills:
+  - [Artistry, "paints her in, from her hair down to her boots", Work]
+  - [Magic, gives her all her colours back with a spell, Attack]
+  holds: [recruit]
+  rooms: [Half-drawn town, Inside a painting]
+  after: She sits there laughing in full colour, with red hair, green clothes and rosy cheeks.
+- name: Wicked queen
+  concept: A beautiful, cold queen in purple with a high paper crown, dipping red apples into a small pot of green poison.
+  kind: person
+  skills:
+  - [Negotiation, "unrolls a big sheet that is only for the fairest of all, and rolls her up in it", Talk]
+  - [Artistry, "unrolls a big sheet for her portrait, and rolls her up in it", Work]
+  holds: [captive]
+  rooms: [Pop-up forest, Cardboard village]
+  after: She stands rolled up in a big sheet of paper tied with ribbon, only her furious face and her roped hands looking out.
+  classic: wicked queen
+- name: Rainbow pencil
+  concept: A giant pencil, twice as high as a person, standing in a wooden block, its point shining in all colours at once.
+  kind: thing
+  skills:
+  - [Crafting, saws off the shining point, Work]
+  - [Melee, chops off the shining point with one blow, Attack]
+  holds: [material]
+  rooms: [Torn page edge, Half-drawn town, Inside a painting]
+  after: The giant pencil has a flat top, and its shining point is gone.
+- name: Giant turnip
+  concept: A turnip as big as a cart stuck in a mound of earth, only its purple top and its leaves looking out.
+  kind: thing
+  skills:
+  - [Athletics, pulls it out by its leaves, Work]
+  - [Mining, digs it out with a shovel, Work]
+  holds: [goods]
+  rooms: [Paper hills, Inside a painting]
+  after: The mound of earth has a deep round hole in its middle, and the turnip is gone.
+- name: Glass slipper
+  concept: A sparkling glass slipper on a velvet cushion, held up by a kneeling footman who is folded out of stiff paper.
+  kind: thing
+  skills:
+  - [Roguery, lifts it off without the slightest rustle of paper, Work]
+  - [Magic, lets it float off the cushion with a spell, Attack]
+  holds: [valuable item]
+  rooms: [Open first page, Paper hills, Crumpled paper cave]
+  after: The paper footman still kneels there, but his cushion is empty.
+- name: Seven bowls of soup
+  concept: A long, low table with seven little bowls of steaming soup and seven wooden spoons in a row.
+  kind: thing
+  skills:
+  - [Cooking, seasons the soup and serves it to everyone, "Work, then all Rest"]
+  - [Nature, stirs in fresh healing herbs and serves it to everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Cottage of seven beds, Cardboard village]
+  after: All seven bowls are empty and stacked in a tower, with the spoons beside them.
+- name: Picture of the guards
+  concept: A painting on an easel that shows the King's knights with raised swords, its paint still wet.
+  kind: thing
+  skills:
+  - [Artistry, "paints flowers over the swords, and the real knights hold flowers too", Work]
+  - [Magic, "turns the painted swords into flowers, and the real ones with them", Attack]
+  holds: [next fight easier]
+  rooms: [Half-drawn town, Cottage of seven beds]
+  after: The knights in the painting hold up big bunches of flowers instead of swords.
+- name: Burning paper tree
+  concept: A big paper tree with flames eating along its branches and burning scraps flying off on all sides.
+  kind: thing
+  skills:
+  - [Survival, beats the flames out with a wet blanket, Work]
+  - [Nature, calls a small rain cloud over it, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Pop-up forest, Torn page edge]
+  after: The tree is wet and half its branches are black, but nothing burns.
+- name: Mad king
+  concept: A king in a nightshirt and a crooked paper crown on a wooden box, waking his paper army with a toy trumpet.
+  kind: person
+  skills:
+  - [Leadership, reports to him that the war is over and he has won, Talk]
+  - [Tailoring, sews him a splendid medal for winning the war, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Ink river, Open first page, Torn page edge]
+  after: He sits on his box and beams, a shiny medal on his nightshirt and the toy trumpet in his lap.
+  classic: mad king
+- name: Poisoned apple
+  concept: A huge, shiny red apple on a little table, smelling so good that nobody can resist it, one half glistening with green poison.
+  kind: thing
+  skills:
+  - [Doctor, knows the poison and cuts the bad half away, Work]
+  - [Alchemy, finds the poison with one drop of medicine and cuts it away, Work]
+  holds: ["danger: one injury"]
+  rooms: [Cottage of seven beds, Cardboard village]
+  after: Only the good red half of the apple is left on the table.
+  classic: poisoned apple
+- name: Locked giant book
+  concept: A closed book, twice as high as a person, standing upright across the way, with an iron clasp and a keyhole.
+  kind: thing
+  skills:
+  - [Smithing, breaks the iron clasp open, Work]
+  - [Lore, "reads the riddle on its cover and answers it, and it opens", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Ink river, Crumpled paper cave, Pop-up forest]
+  after: The book stands open, with an archway cut right through its pages.

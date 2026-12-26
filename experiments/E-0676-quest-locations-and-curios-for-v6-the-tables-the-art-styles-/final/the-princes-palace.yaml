@@ -1,0 +1,187 @@
+location: The prince's palace
+enemy: Southern Isles
+land: Stronghold
+rooms:
+- name: Blue tile gate
+  concept: A white gate tower high above the sea, covered with blue tiles painted with waves and ships, its golden doors standing open.
+  ground: White paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Court of twelve fountains
+  concept: A long open court with six small fountains on each side, between slim white arches and walls of blue tiles.
+  ground: White and blue tiles
+  cover: outdoors
+  holds: [fight, curio]
+  classic: fountain court
+- name: Stair of running water
+  concept: The foot of a wide white garden stair, where clear water runs down through the stone railings on both sides.
+  ground: Smooth white slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Golden guard room
+  concept: A round room where the guards' golden armour stands in tall niches, with a ring of golden shields above it.
+  ground: Polished grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of islands
+  concept: A cool, narrow hall whose long back wall is one great tile picture of the sea, with every island, reef and harbour on it.
+  ground: Plain white marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Feast kitchen
+  concept: A big tiled kitchen with a row of open fires, copper pans as wide as carts and strings of peppers and lobsters under the roof.
+  ground: Wet red tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Prince's dressing room
+  concept: A bright room with tall mirrors, hundreds of silk coats in every colour and a whole wall of hats with feathers.
+  ground: Pale blue carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Sea breeze pavilion
+  concept: An open white pavilion at the edge of a cliff, with thin curtains blowing between its pillars and low couches around it.
+  ground: Cool white marble
+  cover: half covered
+  holds: [fight, curio]
+- name: Cannon terrace
+  concept: A broad white terrace with a long row of golden cannons looking down on a harbour full of colourful sails.
+  ground: Smooth white stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Treasury of the islands
+  concept: A white vault with rows of open sea chests, each heaped with treasure from another island and marked with its flag.
+  ground: Dark blue tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: treasury
+- name: Golden ship throne
+  concept: A high white hall open to the sea on one side, with the golden front half of a ship as its throne.
+  ground: Mirror-bright white marble
+  cover: half covered
+  holds: [fight, boss]
+- name: Blue dome feast hall
+  concept: A vast round hall under a blue dome with golden stars, with rings of low tables, silk cushions and hanging lamps.
+  ground: Huge patterned carpets
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Coat of gold coins
+  concept: A tailor's dummy wearing the prince's birthday coat, which is sewn all over with gold coins like the scales of a fish.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the seams and gathers the coins without tearing the silk, Work]
+  - [Smithing, snips the little gold wires that hold the coins, Work]
+  holds: [gold]
+  rooms: [Hall of islands, Golden guard room]
+  after: The dummy wears a plain blue silk coat with loose threads all over it.
+- name: Ice swan with box
+  concept: A big swan carved out of clear ice on a silver table, slowly melting, with a small locked box frozen inside it.
+  kind: thing
+  skills:
+  - [Mining, chips the ice away around the box with light taps, Work]
+  - [Alchemy, "sprinkles salt on it, so that the ice melts right where the box is", Work]
+  holds: [loot box]
+  rooms: [Feast kitchen, Sea breeze pavilion]
+  after: The ice swan still stands on its table, with a square hole in its side.
+- name: Prince in disguise
+  concept: A handsome man in a gardener's apron and golden slippers, his crown bulging under his straw hat, who wants to see the world.
+  kind: person
+  skills:
+  - [Tailoring, sews him a plain travelling coat out of old sailcloth, Work]
+  - [Artistry, "teaches him to dress, walk and spit like a real sailor", Work]
+  holds: [recruit]
+  rooms: [Feast kitchen, Stair of running water]
+  after: He stands grinning in plain sailor's clothes and old boots, with nothing royal left on him.
+  classic: prince in disguise
+- name: Cheating tax collector
+  concept: A woman in a rich green robe, sitting on a blue carpet between towers of coins and slipping every tenth coin into her turban.
+  kind: person
+  skills:
+  - [Roguery, creeps up and rolls her up in her own carpet, Walk]
+  - [Lore, "finds a mistake in her sums, and rolls her up while she counts again", Talk]
+  holds: [captive]
+  rooms: [Treasury of the islands, Hall of islands]
+  after: She stands rolled up in the blue carpet with a cord around it, her roped hands sticking out and her turban over one eye.
+  classic: rolled in a carpet
+- name: Cracked giant pearl
+  concept: A white pearl as big as a pumpkin on a carver's stand, cracked down the middle, shimmering in pink and green.
+  kind: thing
+  skills:
+  - [Artistry, "carves it along the crack into thin, shining plates", Work]
+  - [Mining, splits it along the crack with light taps, Work]
+  holds: [material]
+  rooms: [Treasury of the islands, Sea breeze pavilion]
+  after: The carver's stand is empty, with a little shining dust on it.
+- name: Frame of blue carpets
+  concept: A wooden frame with three splendid blue and gold carpets hung over it to air, a carpet beater leaning beside them.
+  kind: thing
+  skills:
+  - [Athletics, beats the dust out of them and carries them off in tight rolls, Work]
+  - [Magic, "whispers a spell, and the carpets roll themselves up", Attack]
+  holds: [goods]
+  rooms: [Cannon terrace, Court of twelve fountains]
+  after: The wooden frame is bare, with the carpet beater still leaning beside it.
+  classic: carpets
+- name: Globe with ruby ships
+  concept: A silver globe on a tall stand, with a fleet of tiny ships made of rubies sailing over its blue seas.
+  kind: thing
+  skills:
+  - [Smithing, bends the tiny silver claws open that hold the ships, Work]
+  - [Crafting, unscrews the ruby ships one by one, Work]
+  holds: [valuable item]
+  rooms: ["Prince's dressing room", Hall of islands]
+  after: The globe stands there with its blue seas empty, without a single ship.
+- name: Fountain of fruit juice
+  concept: A small silver fountain with three bowls, one above the other, running with cold red fruit juice, slices of orange around its edge.
+  kind: thing
+  skills:
+  - [Cooking, mixes in honey and mint and fills a big cup for everyone, "Work, then all Rest"]
+  - [Nature, adds the juice of strengthening berries and pours for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Sea breeze pavilion, Feast kitchen]
+  after: The three silver bowls are empty, with a few squeezed orange slices in the lowest one.
+- name: Homesick guard
+  concept: A woman in shining golden armour, sitting on her helmet and crying over a letter from her little island.
+  kind: person
+  skills:
+  - [Leadership, "listens to her troubles, and she tells the squad all about the guards in return", Talk]
+  - [Cooking, "cooks her the fish soup of her island, and she tells everything about the guards", Work]
+  holds: [next fight easier]
+  rooms: [Cannon terrace, Golden guard room]
+  after: She smiles with wet cheeks and points out the guards' places on the back of her letter.
+- name: Boiling lion fountain
+  concept: A marble lion on a stone block, meant to spout cool water, but spitting jets of boiling water and steam in all directions.
+  kind: thing
+  skills:
+  - [Smithing, turns the stuck valve behind its ear with a wrench, Work]
+  - [Alchemy, throws a cooling powder into its mouth, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Stair of running water, Blue tile gate]
+  after: One thin stream of clear, cold water runs from the lion's mouth, without any steam.
+- name: Loud court poet
+  concept: A man in a purple cloak with a feather pen and a long scroll, loudly reciting a poem about the squad breaking into the palace.
+  kind: person
+  skills:
+  - [Negotiation, "orders a longer poem from him, to be finished in silence", Talk]
+  - [Intimidation, growls that the next verse had better be a quiet one, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Court of twelve fountains, Sea breeze pavilion, "Prince's dressing room"]
+  after: He writes busily on his scroll with the tip of his tongue between his closed lips.
+- name: Goldfish with teeth
+  concept: A marble basin on a foot, full of fat goldfish with far too many teeth, jumping up and snapping at every passing hand.
+  kind: animal
+  skills:
+  - [Animal Handling, "gets them used to a calm, flat hand", Work]
+  - [Survival, "throws in a big ham, and they gather around it", Work]
+  holds: ["danger: one injury"]
+  rooms: [Court of twelve fountains, Blue tile gate]
+  after: The goldfish swim in slow, peaceful circles with their mouths shut.
+- name: Tile picture door
+  concept: A high double door between two posts, covered with blue tiles whose picture of a ship is all mixed up.
+  kind: thing
+  skills:
+  - [Artistry, sees the picture in the pieces and slides them into place, Work]
+  - [Crafting, works out how the tiles slide and puts them in order, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Golden guard room, Treasury of the islands, Cannon terrace]
+  after: Both halves of the door stand wide open, with one half of a perfect blue ship on each.

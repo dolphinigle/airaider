@@ -151,7 +151,7 @@ curios:
   concept: A cracked black stone, taller than a person, covered with red signs that glow brighter and brighter, about to burst.
   kind: thing
   skills:
-  - [Lore, knows which sign to scratch out, Work]
+  - [Lore, "knows that the biggest sign feeds all the others, and chips it away", Work]
   - [Ranged, shoots the biggest sign to pieces, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Rune hall, Octopus statues]

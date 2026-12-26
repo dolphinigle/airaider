@@ -1,0 +1,187 @@
+# The gambling house (Devils, Settlement). One writer, rooms and curios together. In this house the bank belongs to the devils, and the bank always wins.
+location: The gambling house
+enemy: Devils
+land: Settlement
+rooms:
+- name: Gambling house front
+  concept: A grand white house with a red carpet running down its steps, between two golden dice as big as wagons.
+  ground: Raked white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Card garden
+  concept: A garden with hedges cut into hearts, clubs and diamonds, and white paths lit by round lamps.
+  ground: A wide white path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pawn room
+  concept: A narrow room with a barred counter, and shelves of wedding rings, swords, wooden legs and one stuffed horse behind it.
+  ground: Scuffed brown tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Dice hall
+  concept: A low smoky hall with rows of green dice tables, each under its own red lamp.
+  ground: A dark red carpet
+  cover: indoors
+  holds: [fight, curio]
+  classic: gambling den
+- name: Room of the great wheel
+  concept: A round room with a wheel of fortune as high as a house, painted in red, black and gold.
+  ground: A polished round floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Golden bar
+  concept: A long curved bar of gold with a wall of a thousand glowing bottles behind it, up to the ceiling.
+  ground: Shining black tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Losers' sofa room
+  concept: A quiet pink room full of soft sofas, with a big box of handkerchiefs on every little table.
+  ground: A fluffy pink carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Private card room
+  concept: A small dark green room with one round table and one crystal lamp, and heavy curtains on all sides.
+  ground: A dark green carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Loan office
+  concept: An office with a desk as big as a boat before a wall of iron safe doors, and one tiny low chair for visitors.
+  ground: Cold grey marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Cheaters' cellar
+  concept: A brick cellar with a row of pillories, its walls covered with marked cards, loaded dice and false sleeves.
+  ground: Damp cellar bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Grand gambling hall
+  concept: An immense hall of red and gold under a glass dome full of stars, with three rings of balconies and a waterfall of crystal lamps.
+  ground: A vast red carpet
+  cover: indoors
+  holds: [fight, boss]
+- name: Giant board game
+  concept: A hall whose floor is one huge painted board game, with wooden pieces as high as houses and a staircase of red dice.
+  ground: Big painted squares
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Gambler in debt
+  concept: A catfolk man in a gambler's coat with card suits on it, up to his waist in a heap of unpaid bills.
+  kind: person
+  skills:
+  - [Lore, "reads through the bills, and most of them were paid long ago", Work]
+  - [Negotiation, haggles his debts down to one copper coin and pays it, Talk]
+  holds: [recruit]
+  rooms: ["Losers' sofa room", Loan office, "Cheaters' cellar"]
+  after: He throws a big armful of torn bills into the air like confetti and laughs.
+  classic: gambler in debt
+- name: Loan shark
+  concept: An orc woman in a fur coat, putting her boots up on a golden pillory and counting other people's rings.
+  kind: person
+  skills:
+  - [Roguery, creeps up behind her and claps the pillory shut over her, Walk]
+  - [Intimidation, "demands every ring back with interest, until she lays her neck in the pillory herself", Angry]
+  holds: [captive]
+  rooms: [Loan office, Pawn room]
+  after: She stands stooped with her head and hands locked in the golden pillory, scowling, and the rings lie at her feet.
+  classic: loan shark; pillory
+- name: Three cards of fate
+  concept: Three glowing cards, each as tall as a person, standing face down in a golden rack.
+  kind: thing
+  skills:
+  - [Spirit, prays for a good card and turns the right one round, Work]
+  - [Magic, sees through their backs with a spell and turns the best one round, Work]
+  holds: [next fight easier]
+  rooms: [Private card room, Room of the great wheel]
+  after: The middle card shows a laughing golden sun, and the other two are dark.
+  classic: cards of fate
+- name: Imp with loaded dice
+  concept: A small red imp behind a table of gold coins, shaking a dice cup and winning every single throw.
+  kind: person
+  skills:
+  - [Roguery, brings even better loaded dice and wins everything, Work]
+  - [Mining, "weighs the dice in one hand, finds the lead in them and takes the winnings", Work]
+  holds: [gold]
+  rooms: [Dice hall, Private card room]
+  after: The imp sits behind the bare table with its chin in its hands, the empty cup turned over before it.
+- name: Raffle drum
+  concept: A big glass raffle drum on a stand, with paper slips tumbling in it and a small locked box as first prize on top.
+  kind: thing
+  skills:
+  - [Magic, makes the winning slip float up into the hand, Work]
+  - [Survival, waits with the patience of a hunter until the winning slip lies on top, Work]
+  holds: [loot box]
+  rooms: [Room of the great wheel, Card garden, Gambling house front]
+  after: The drum stands still with its little door open, and the place on its top is empty.
+- name: Dragon bone dice
+  concept: Two old dice of dragon bone, as high as a person's waist, with dots that glow like embers.
+  kind: thing
+  skills:
+  - [Mining, splits them cleanly along the grain into slabs, Work]
+  - [Crafting, saws them into neat glowing slabs, Work]
+  holds: [material]
+  rooms: [Card garden, Room of the great wheel]
+  after: There is only a little heap of white bone dust left.
+- name: Shelf of playing cards
+  concept: A little shelf with new packs of cards in red and gold paper, stacked up like bricks.
+  kind: thing
+  skills:
+  - [Artistry, checks the pictures for secret marks and packs up the honest ones, Work]
+  - [Lore, "makes sure that no pack has five aces, and packs them up", Work]
+  holds: [goods]
+  rooms: [Pawn room, Dice hall]
+  after: Only one single joker is left on the empty shelf.
+- name: Bulldog at cards
+  concept: A fat bulldog on a chair at a card table, five cards in front of it and a golden watch as its stake.
+  kind: animal
+  skills:
+  - [Animal Handling, "watches its tail, which wags at every good card, and wins the watch", Work]
+  - [Cooking, "lays a big sausage on the table as a stake, and it throws its cards away for it", Work]
+  holds: [valuable item]
+  rooms: [Private card room, Golden bar]
+  after: The bulldog lies asleep with its head on the cards, and the golden watch is gone.
+- name: Barmaid with a shaker
+  concept: A catfolk woman behind a little bar on wheels, red words glowing on her arms, shaking a silver cup.
+  kind: person
+  skills:
+  - [Negotiation, "chats with her, and she mixes a free healing drink for everyone", Talk]
+  - [Alchemy, "shows her how to mix a healing drink, and she pours one for everyone", Work]
+  holds: [heals the squad]
+  rooms: [Golden bar, "Losers' sofa room"]
+  after: She leans on her little bar with a smile, among a lot of empty glasses.
+- name: Wild roulette wheel
+  concept: A roulette table gone wild, firing iron balls out of its red and black wheel like a cannon.
+  kind: thing
+  skills:
+  - [Athletics, throws both arms around it and brakes it, Work]
+  - [Smithing, drives a wedge under its axle, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Dice hall, Golden bar]
+  after: The wheel stands still, and its last ball lies quietly on the zero.
+- name: Lady of the house
+  concept: A red-skinned devil lady with golden horns and a red gown, one finger on a golden bell on a stand.
+  kind: person
+  skills:
+  - [Artistry, "turns three elegant dance steps with her, away from the bell", Work]
+  - [Leadership, "complains like a very important guest, until she apologizes", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Golden bar, Gambling house front, Loan office]
+  after: She stands beside the bell with a hand on her heart and makes a deep bow.
+- name: Brass card dealer
+  concept: A card dealer made of brass behind a small table, flinging sharp steel cards out of its sleeves.
+  kind: thing
+  skills:
+  - [Ranged, shoots a bolt right between the gears in its neck, Attack]
+  - [Melee, knocks the cards aside and strikes it hard on the neck, Attack]
+  holds: ["danger: one injury"]
+  rooms: ["Cheaters' cellar", Private card room, Dice hall]
+  after: The brass dealer hangs over its table with a smoking neck, among scattered steel cards.
+- name: Door with three dice
+  concept: A red double door in a golden frame, with three big dice set in it; it opens only for three sixes.
+  kind: thing
+  skills:
+  - [Roguery, turns the dice round in their holes with a bent hairpin, Work]
+  - [Artistry, paints the missing dots on all three dice, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Loan office, Pawn room, Gambling house front]
+  after: All three dice show six, and both wings of the red door stand wide open.

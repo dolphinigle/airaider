@@ -7,7 +7,7 @@ rooms:
   ground: A broad broken wall top
   cover: outdoors
   holds: [fight, curio]
-- name: Street of drowned columns
+- name: Jelly-capped columns
   concept: Two long rows of broken columns leading away through green slime, each with a cap of bright blue jelly.
   ground: Raised paving stones
   cover: outdoors
@@ -90,7 +90,7 @@ curios:
   - [Crafting, "builds her a ladder, so that she can climb down", Work]
   - [Leadership, "promises her dry roads, and she takes heart and jumps", Talk]
   holds: [recruit]
-  rooms: [Street of drowned columns, Dripping aqueduct]
+  rooms: [Jelly-capped columns, Dripping aqueduct]
   after: She stands in front of the column, dry and smiling, her bow on her back and a travel bag in her hand.
 - name: Temple looter
   concept: A sly elf man hammering together a diving barrel with a round glass window, stolen temple silver at his feet.
@@ -145,7 +145,7 @@ curios:
   - [Spirit, "prays to him, and he covers everyone's weapons with frost", Work]
   - [Magic, "calls the frost out of his hands onto everyone's weapons", Attack]
   holds: [next fight easier]
-  rooms: [Street of drowned columns, Sunken theatre]
+  rooms: [Jelly-capped columns, Sunken theatre]
   after: He is a plain white statue now, without frost and mist.
 - name: Arch held by jelly
   concept: A free-standing stone arch with all its blocks loose, held together only by sagging yellow jelly.
@@ -181,6 +181,6 @@ curios:
   - [Cooking, cuts it into slices like a pudding, Work]
   - [Nature, calls an icy wind until it freezes and breaks apart, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Street of drowned columns, Green window corridor, Three leaning towers]
+  rooms: [Jelly-capped columns, Green window corridor, Three leaning towers]
   after: The cube lies in pieces at the foot of both columns, with a clear path between them.
   classic: jelly cube that fills the way

@@ -273,7 +273,7 @@
    ],
    "rooms": [
     "Secret landing place",
-    "Crate tunnel"
+    "Rope shaft"
    ],
    "after": "The fishing net lies over a few open crates with nothing but straw in them.",
    "classic": "smuggler's crates"
@@ -299,7 +299,8 @@
    ],
    "rooms": [
     "Crate tunnel",
-    "Spice store"
+    "Spice store",
+    "Barrel cave"
    ],
    "after": "The pallet is empty except for a few flakes of grey paint."
   },
@@ -373,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Barrel cave",
+    "Crate tunnel",
     "Rope shaft"
    ],
    "after": "The candle on the kegs is out, with only a cold black wick."

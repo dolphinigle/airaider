@@ -1,0 +1,186 @@
+location: The treetop village
+enemy: Elven Woods
+land: Settlement
+rooms:
+- name: Rope ladder trunks
+  concept: Huge tree trunks with long rope ladders hanging down from a village high up in the leaves.
+  ground: Soft forest floor
+  cover: outdoors
+  holds: [fight, curio]
+- name: Basket lift landing
+  concept: A wooden platform halfway up the trees, with a big turning wheel, thick ropes and baskets as large as boats.
+  ground: Broad worn planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Round tree houses
+  concept: A ring of round wooden houses with pointed leaf roofs, built around giant trunks and joined by little stairs.
+  ground: Wide wooden decking
+  cover: outdoors
+  holds: [fight, curio]
+  classic: tree houses
+- name: Long rope bridge
+  concept: A long rope bridge hanging between two giant trees, with lamps along its ropes and only leaves below.
+  ground: A round wooden platform
+  cover: outdoors
+  holds: [fight, curio]
+- name: Treetop market
+  concept: Small stalls under awnings of giant leaves, built in a ring around one thick trunk.
+  ground: Smooth light planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Bow maker's house"
+  concept: A round room with finished bows all over its wall, racks of long wood and bundles of white feathers.
+  ground: Boards with wood shavings
+  cover: indoors
+  holds: [fight, curio]
+- name: Hanging gardens
+  concept: Huge baskets of beans, pumpkins and flowers hanging on ropes between the branches, each as big as a hay cart.
+  ground: A mossy wooden terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Swinging target range
+  concept: A wide gap between the trees where round straw targets of all sizes swing on long ropes.
+  ground: A long wooden platform
+  cover: outdoors
+  holds: [fight, curio]
+- name: Owl post room
+  concept: A high round room whose walls are hundreds of small nest holes, each one stuffed with rolled-up letters.
+  ground: Boards with white feathers
+  cover: indoors
+  holds: [fight, curio]
+- name: Lookout above the leaves
+  concept: A small round platform at the very top of the forest, above a sea of green leaves that reaches to the mountains.
+  ground: Weathered grey planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lantern dance floor
+  concept: A great round dance floor hung between seven giant trees, with hundreds of paper lanterns above it.
+  ground: Polished golden wood
+  cover: outdoors
+  holds: [fight, boss]
+- name: "Elder's round hall"
+  concept: A high round hall built around the oldest trunk, with three rings of balconies and windows of coloured leaves.
+  ground: Honey-coloured floorboards
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Golden counterweight
+  concept: A small lift frame with a rope over its wheel, an empty basket on one end and a net full of gold on the other.
+  kind: thing
+  skills:
+  - [Roguery, swaps the gold for stones so quickly that the basket does not even move, Work]
+  - [Mining, judges the weight and fills the net with just as much stone, Work]
+  holds: [gold]
+  rooms: [Basket lift landing, Lookout above the leaves]
+  after: The net on the rope is full of grey stones, and the gold is gone.
+- name: Sloth with a box
+  concept: A shaggy sloth asleep in the fork of a wooden post, hugging a small locked box with both arms.
+  kind: animal
+  skills:
+  - [Nature, holds a bunch of its favourite leaves under its nose until it swaps, Work]
+  - [Animal Handling, lifts its arms one by one and gives it leaves to hug, Work]
+  holds: [loot box]
+  rooms: [Hanging gardens, Owl post room]
+  after: It sleeps on in the fork of the post, hugging a thick bunch of leaves.
+- name: Catfolk woman in tree
+  concept: A catfolk woman clinging to the top of a small tree with her tail fluffed up, for she cannot get down again.
+  kind: person
+  skills:
+  - [Athletics, climbs up and carries her down, Work]
+  - [Leadership, "talks her down branch by branch, in a calm voice", Talk]
+  holds: [recruit]
+  rooms: [Rope ladder trunks, Hanging gardens]
+  after: She stands beside the small tree with her nose in the air, smiling, as if nothing had happened.
+  classic: person up a tree
+- name: Archer with long hair
+  concept: An elf man in leaf-green leather on a stool, lovingly combing golden hair that reaches down to his feet.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties his hands with his own hair, Walk]
+  - [Tailoring, "offers to braid his hair, and braids his hands into it", Work]
+  holds: [captive]
+  rooms: [Round tree houses, Swinging target range]
+  after: He sits on the stool, furious, his wrists tied together with his own long golden braid and the comb stuck on top.
+- name: Glowing bow wood
+  concept: "A thick branch of white, softly glowing wood, clamped into a bow maker's bench."
+  kind: thing
+  skills:
+  - [Ranged, knows good bow wood and splits off the best pieces, Work]
+  - [Smithing, forces the rusty clamps open and takes the whole branch, Work]
+  holds: [material]
+  rooms: ["Bow maker's house", Swinging target range]
+  after: The clamps on the bench are open and empty, with a few white shavings below them.
+- name: Rail of feather quilts
+  concept: Thick feather quilts with leaf patterns, hung over a wooden rail to air.
+  kind: thing
+  skills:
+  - [Tailoring, sews up the loose seams and rolls the quilts tightly, Work]
+  - [Survival, beats out the air and ties them into light bundles, Work]
+  holds: [goods]
+  rooms: [Round tree houses, Lookout above the leaves]
+  after: The wooden rail is bare, with a few white feathers on the ground.
+- name: Target with a ruby
+  concept: A round straw target on a wooden stand, spinning fast, with a ruby as big as an egg stuck in its centre.
+  kind: thing
+  skills:
+  - [Ranged, shoots the ruby out of the spinning centre, Attack]
+  - [Athletics, stops the target with both hands and pulls the ruby out, Work]
+  holds: [valuable item]
+  rooms: [Swinging target range, "Bow maker's house"]
+  after: The straw target stands still, with a hole in its centre.
+- name: Round nest bed
+  concept: "A round bed like a big bird's nest on four wooden legs, full of soft pillows and blankets."
+  kind: thing
+  skills:
+  - [Doctor, lets everyone lie down and binds their wounds, "Work, then all Rest"]
+  - [Nature, fills it with sweet healing herbs and lets everyone rest in it, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Treetop market, Round tree houses]
+  after: The pillows are pressed flat, and the blankets hang over the edge of the nest.
+- name: Barrel of elf arrows
+  concept: "An open barrel full of the wardens' arrows, with long white feathers on their ends."
+  kind: thing
+  skills:
+  - [Roguery, "cuts off the feathers, so that the wardens' arrows will fly in circles", Work]
+  - [Alchemy, "dissolves the glue, so that the feathers fall off and the arrows hit nothing", Work]
+  holds: [next fight easier]
+  rooms: ["Bow maker's house", Owl post room]
+  after: The barrel is still full of arrows, but their white feathers lie in a heap beside it.
+  classic: barrel of arrows
+- name: Tree of giant chestnuts
+  concept: A small chestnut tree with spiky fruits as big as pumpkins, all about to fall.
+  kind: thing
+  skills:
+  - [Ranged, shoots them down one by one from a safe distance, Attack]
+  - [Magic, lets them all drop at once with a spell before anybody is near, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Rope ladder trunks, Hanging gardens]
+  after: The tree is bare, and the spiky fruits lie burst open around it.
+- name: Lookout with toe cord
+  concept: An elf man in green dozing in a high chair, a cord tied from his big toe to an alarm bell on a post.
+  kind: person
+  skills:
+  - [Artistry, hums a lullaby while untying the cord, Work]
+  - [Survival, creeps up as quietly as a hunter and unties the cord, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Lookout above the leaves, Long rope bridge]
+  after: He sleeps on with a smile, his toe free and the cord lying on the ground.
+- name: Elf duellist
+  concept: An elf woman in green silk bowing with a thin sword in her hand, for nobody passes her without a duel.
+  kind: person
+  skills:
+  - [Melee, beats her in the duel with a quick turn of the blade, Attack]
+  - [Lore, "challenges her to a duel of riddles instead, and wins", Talk]
+  holds: ["danger: one injury"]
+  rooms: [Long rope bridge, Treetop market]
+  after: She bows low with a small smile, and her sword is back in its sheath.
+  classic: duelist
+- name: Fallen rope bridge
+  concept: A fallen rope bridge caught between two posts, a wall of knotted ropes and broken planks that blocks the way.
+  kind: thing
+  skills:
+  - [Melee, cuts the whole tangle down with an axe, Attack]
+  - [Crafting, "undoes the main knots, and the whole tangle comes down", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Long rope bridge, Rope ladder trunks, Basket lift landing]
+  after: The ropes and planks lie in two heaps beside the posts, and the way between them is open.

@@ -1,0 +1,186 @@
+location: The salmon river
+enemy: Wolfkin Tribes
+land: Waterside
+rooms:
+- name: Stony river bend
+  concept: A fast green river bending between dark firs, white water breaking over the stones in it.
+  ground: Flat round pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Willow fish fence
+  concept: A fence of woven willow right across the river, with big basket traps in its gaps and water foaming through.
+  ground: A grey gravel bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fishing platforms
+  concept: Wooden platforms on long thin poles, leaning out over white rapids, each with a big net on a handle.
+  ground: A broad flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of smokehouses
+  concept: A row of tall narrow huts of black planks along the river, blue smoke creeping out through every crack.
+  ground: Trodden grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside a smokehouse
+  concept: A high dark room with hundreds of red salmon halves hanging in rows up to its roof, over a bed of glowing embers.
+  ground: Black sooty earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Wolf canoe landing
+  concept: A beach with a row of long log canoes drawn up on it, a snarling wolf's head carved on every bow.
+  ground: Firm brown sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Net-drying meadow
+  concept: A river meadow where long grey nets hang over rows of poles like curtains, with floats made of bark.
+  ground: Short green grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Driftwood jam
+  concept: Hundreds of pale tree trunks, jammed crosswise between two cliffs by the spring floods, as high as a house.
+  ground: A dry sandbank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hut under a boat
+  concept: A small hut whose roof is a whole upturned boat, with a stone chimney and a heap of old oars.
+  ground: Moss and flat stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Birch trunk bridge
+  concept: A roaring green river between steep rocks, crossed further back by a bridge of white birches with their branches still on.
+  ground: A level rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall over the river
+  concept: A long log hall built across the river, water rushing below its open back, with a giant wooden salmon under its roof.
+  ground: Thick wet planks
+  cover: indoors
+  holds: [fight, boss]
+- name: Great salmon dam
+  concept: A mighty dam of sharpened logs with a wolf's head tower at each end, the whole river bursting through its narrow gaps.
+  ground: A wide log platform
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Sheepskin full of gold
+  concept: A sheepskin on a wooden frame, which has hung in the river until its wool was full of gold dust.
+  kind: thing
+  skills:
+  - [Tailoring, combs the gold dust out of the wool, Work]
+  - [Mining, washes the gold dust out over a pan, Work]
+  holds: [gold]
+  rooms: [Stony river bend, Fishing platforms]
+  after: The wool on the frame is clean, white and dripping wet.
+- name: Bear with a box
+  concept: A wet brown bear sitting on its bottom, trying to crack a small iron box with a stone, as if it were a nut.
+  kind: animal
+  skills:
+  - [Animal Handling, "holds out a salmon, and it gives the box for it", Work]
+  - [Cooking, "fries a salmon in butter, and it drops the box at once", Work]
+  holds: [loot box]
+  rooms: [Driftwood jam, Birch trunk bridge]
+  after: The bear sits there happily with the tail of a salmon sticking out of its mouth.
+- name: Lonely river hermit
+  concept: A muscular man with a long beard and a cloak of fish skins, sitting on a stone and telling a smoked salmon about his day.
+  kind: person
+  skills:
+  - [Negotiation, "listens to all of it, and offers him good pay and better listeners", Talk]
+  - [Leadership, tells him that the company sits around one fire every night, Talk]
+  holds: [recruit]
+  rooms: [Hut under a boat, Stony river bend]
+  after: He sits there beaming, a bundle on a stick over his shoulder and the smoked salmon in his belt.
+  classic: hermit
+- name: Catfolk salmon thief
+  concept: A catfolk woman in a long buttoned coat, trying to look innocent, with silver fish tails sticking out of it everywhere.
+  kind: person
+  skills:
+  - [Cooking, "fries fish in butter, and she follows the smell right into a net", Work]
+  - [Intimidation, "barks like a huge dog, and she jumps right into a net", Angry]
+  holds: [captive]
+  rooms: [Inside a smokehouse, Willow fish fence]
+  after: She sits wrapped tightly in a fishing net, her hands tied and her ears flat, with a heap of salmon beside her.
+  classic: wrapped in a net
+- name: Giant fish hook
+  concept: An old steel fish hook, twice as high as a person, made for a river monster, its point stuck in a driftwood stump.
+  kind: thing
+  skills:
+  - [Crafting, saws the stump open and takes the hook out, Work]
+  - [Smithing, drives iron wedges into the stump and takes the hook out, Work]
+  holds: [material]
+  rooms: [Wolf canoe landing, Driftwood jam]
+  after: Only the stump is left, split down the middle.
+- name: Rack of smoked salmon
+  concept: A low wooden rack with a row of big golden-red salmon halves, freshly smoked and shining.
+  kind: thing
+  skills:
+  - [Cooking, "tastes one, nods and wraps up all the others", Work]
+  - [Survival, "packs them in birch bark, so that they keep for weeks", Work]
+  holds: [goods]
+  rooms: [Row of smokehouses, Net-drying meadow]
+  after: The rack is empty except for a few fish tails.
+  classic: fish catch
+- name: Boastful angler
+  concept: A wolfkin woman with a golden fish hook on her hat, showing with wide arms how big her last fish was.
+  kind: person
+  skills:
+  - [Artistry, acts out a fight with a far bigger fish and wins the hook, Work]
+  - [Lore, tells her of the biggest fish ever caught and wins the hook, Talk]
+  holds: [valuable item]
+  rooms: [Fishing platforms, Stony river bend]
+  after: She stands there with hanging arms and an open mouth, and the golden hook is gone from her hat.
+- name: Basket of healing moss
+  concept: A tall basket of soft green moss, with a bowl of water and a row of clean linen strips beside it.
+  kind: thing
+  skills:
+  - [Doctor, lays the moss on every wound and binds it tightly, "Work, then all Rest"]
+  - [Nature, "knows that this moss soaks up blood, and binds it on every wound", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Net-drying meadow, Birch trunk bridge]
+  after: The basket is empty, the linen is gone and the water in the bowl is brown.
+- name: War canoe on wheels
+  concept: A long war canoe with painted teeth on a small cart, ready to bring more warriors down the river.
+  kind: thing
+  skills:
+  - [Crafting, saws a round hole in its side, Work]
+  - [Melee, knocks a hole in its side with one blow, Attack]
+  holds: [next fight easier]
+  rooms: [Willow fish fence, Row of smokehouses]
+  after: The canoe has a hole in its side, big enough for a head to look out.
+- name: Swollen herring barrel
+  concept: A barrel of very old herring, swollen as round as a ball and hissing at its seams, about to burst.
+  kind: thing
+  skills:
+  - [Smithing, lets the gas out and drives tight new hoops on, Work]
+  - [Alchemy, "pours in a powder that stops the rot, and the swelling goes down", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Inside a smokehouse, Wolf canoe landing]
+  after: The barrel stands there quiet and straight, no longer swollen.
+- name: Fish trap bell
+  concept: A bronze bell in a wooden frame, hung with so many strings that the smallest touch will wake the whole camp.
+  kind: thing
+  skills:
+  - [Tailoring, sews a thick woollen sock around its clapper, Work]
+  - [Roguery, slips a woollen sock over its clapper without one sound, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Willow fish fence, Birch trunk bridge]
+  after: The clapper of the bell is wrapped in a thick grey sock.
+- name: Pike in wicker trap
+  concept: A pike as long as a person, its head sticking out of a big wicker fish trap, snapping with a hundred teeth.
+  kind: animal
+  skills:
+  - [Ranged, "throws a short stick right between its jaws, where it sticks", Attack]
+  - [Animal Handling, holds it behind the head and wedges a stick between its jaws, Work]
+  holds: ["danger: one injury"]
+  rooms: [Willow fish fence, Fishing platforms]
+  after: It looks out of the trap, offended, with a short stick standing between its open jaws.
+- name: Fallen river tree
+  concept: A huge fallen spruce with a smashed canoe caught in its branches, lying right across the way.
+  kind: thing
+  skills:
+  - [Melee, chops a way through with an axe, Attack]
+  - [Magic, burns a way through with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Stony river bend, Hut under a boat, Birch trunk bridge]
+  after: The spruce lies in two pieces, with a gap between them wide enough to walk through.
+  classic: fallen tree

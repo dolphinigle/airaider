@@ -154,7 +154,7 @@ curios:
   - [Mining, breaks blocks from the cliff and wedges them in front of it, Work]
   - [Crafting, builds a stop of heavy blocks in front of it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Rolling-stone ledge, Cliff path]
+  rooms: [Cliff path, Waterfall bend]
   after: Three heavy stone blocks hold the boulder fast on its ramp.
 - name: Signal fire
   concept: A tall stack of burning logs in an iron basket on a post, with thick black smoke rising to warn the robbers.

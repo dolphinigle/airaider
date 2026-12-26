@@ -1,0 +1,186 @@
+location: The giant chessboard
+enemy: Golems
+land: Otherworld
+rooms:
+- name: Edge of the board
+  concept: The place where a flowery meadow suddenly ends, and the first giant black and white squares begin behind it.
+  ground: Short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of white pawns
+  concept: A row of white stone pawns, each as high as a house, standing side by side like a street of towers.
+  ground: One wide black square
+  cover: outdoors
+  holds: [fight, curio]
+- name: Endless chess squares
+  concept: A black and white floor running to the horizon on all sides, with a few lonely chess pieces like far-off castles.
+  ground: Polished black and white squares
+  cover: outdoors
+  holds: [fight, curio]
+  classic: giant chessboard floor
+- name: Black and white camp
+  concept: A soldiers' camp of round tents, half of them black and half white, with a dead straight line between them.
+  ground: Checkered stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside the white tower
+  concept: The round inside of a hollow white castle piece, as high as a tower, with rows of kings and horses carved into its wall.
+  ground: A white marble floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Stone horse garden
+  concept: A park of square hedges, with giant black and white stone horse heads rising behind them.
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Stone bishop's chapel"
+  concept: A tall narrow chapel inside a black bishop, with one slanting slit of light in its dark wall.
+  ground: Smooth black stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant chess clock
+  concept: Two clock faces as big as houses, side by side in a wooden case like a palace front, with brass buttons on top.
+  ground: Shining dark wood
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken floating squares
+  concept: The broken end of the board, where loose black and white squares float away into a sky full of stars.
+  ground: One solid white square
+  cover: outdoors
+  holds: [fight, curio]
+- name: Green velvet box
+  concept: The inside of a gigantic wooden box lined with green velvet, in which taken chess pieces lie like fallen towers.
+  ground: Flat green velvet
+  cover: half covered
+  holds: [fight, curio]
+- name: "White king's square"
+  concept: A white square in front of a white stone king as high as a mountain, a wide stair leading up to his round foot.
+  ground: Shining white marble
+  cover: outdoors
+  holds: [fight, boss]
+- name: "Black queen's court"
+  concept: A black court between two black towers, with a queen of dark stone above them, red light burning in her crown.
+  ground: Mirror-black stone
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Stone chess player
+  concept: A stone golem at a small chess table with a heap of gold as the prize, waiting for somebody's next move.
+  kind: person
+  skills:
+  - [Lore, finds a checkmate in three moves, Work]
+  - [Roguery, moves its queen while it is thinking, Work]
+  holds: [gold]
+  rooms: [Endless chess squares, Giant chess clock]
+  after: It bows its head, its king lies on its side on the board, and the gold is gone.
+  classic: chess player
+- name: Pawn with loose head
+  concept: A white stone pawn, a little higher than a person, its round head sitting crooked and a small box showing in its hollow neck.
+  kind: thing
+  skills:
+  - [Ranged, knocks the head off with a heavy stone from a sling, Attack]
+  - [Smithing, unscrews the head with a giant wrench, Work]
+  holds: [loot box]
+  rooms: [Broken floating squares, Green velvet box]
+  after: The pawn's round head lies at its foot, and its hollow neck is empty.
+- name: Horse-headed knight
+  concept: A lady knight in shining armour with a wooden horse's head over her own, standing on a round base like a chess piece.
+  kind: person
+  skills:
+  - [Negotiation, buys her out of her lost bet, Talk]
+  - [Leadership, tells her that a real knight must not stand around as a chess piece, Talk]
+  holds: [recruit]
+  rooms: [Edge of the board, Giant chess clock]
+  after: She stands on the round base with the wooden horse's head under her arm, laughing, her hair a mess.
+  classic: knight who lost a bet
+- name: Bribed referee
+  concept: An orc woman in a checkered coat with a whistle, sitting on a high stool and counting the coins she got from both sides.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she holds still and is wrapped in a flag, Angry]
+  - [Roguery, creeps up and wraps her in a big checkered flag, Walk]
+  holds: [captive]
+  rooms: [Black and white camp, Giant chess clock]
+  after: She sits on the stool, tied up from her shoulders to her knees in a checkered flag, her own whistle stuck in her mouth.
+- name: Fallen ivory crown
+  concept: The broken tip of a chess king's crown, as high as a person, made of ivory that shines like the moon.
+  kind: thing
+  skills:
+  - [Crafting, saws it into clean pieces, Work]
+  - [Mining, splits it with hammer and wedges, Work]
+  holds: [material]
+  rooms: [Endless chess squares, Broken floating squares]
+  after: Only a rough broken stump of the crown is left.
+- name: Cart of board paint
+  concept: A handcart full of pots of black and white paint, with long brushes for painting the squares fresh.
+  kind: thing
+  skills:
+  - [Alchemy, "thins the dry paint, stirs it and closes the pots well", Work]
+  - [Crafting, knocks the lids on tight and packs the pots into crates, Work]
+  holds: [goods]
+  rooms: [Row of white pawns, Broken floating squares]
+  after: The handcart is empty except for black and white splashes.
+- name: Pawn with golden crown
+  concept: A little stone pawn with a proud face, as high as a person's chest, wearing a golden crown that is far too big.
+  kind: person
+  skills:
+  - [Artistry, folds it a paper crown that fits much better, Work]
+  - [Tailoring, "makes it a paper crown with ribbons, in just the right size", Work]
+  holds: [valuable item]
+  rooms: [Inside the white tower, Green velvet box]
+  after: It stands there prouder than ever with a small paper crown on its head.
+- name: Checkered cake
+  concept: A big square cake on a stone table, made of black and white chocolate squares like a chessboard.
+  kind: thing
+  skills:
+  - [Cooking, cuts it square by square and serves everyone, "Work, then all Rest"]
+  - [Doctor, orders cake and an hour of rest for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Black and white camp, Stone horse garden]
+  after: Only an empty plate with black and white crumbs is left on the stone table.
+- name: Little golem figures
+  concept: A stone pillar with a small chessboard on it, its little figures looking exactly like the next guards.
+  kind: thing
+  skills:
+  - [Magic, "tips two of them over, and the real guards fall down too", Attack]
+  - [Spirit, "takes the strength out of the figures, and out of the real guards", Attack]
+  holds: [next fight easier]
+  rooms: [Inside the white tower, "Stone bishop's chapel"]
+  after: All the little figures lie on their sides on the board.
+- name: Fighting stone pawns
+  concept: A black and a white stone pawn, as high as people, hitting each other with stone clubs so that splinters fly everywhere.
+  kind: person
+  skills:
+  - [Leadership, declares the fight a draw in a loud voice, Talk]
+  - [Intimidation, roars so loudly that both drop their clubs, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Edge of the board, Stone horse garden]
+  after: The two pawns stand back to back in silence, with their clubs on the ground.
+- name: Turning stone horses
+  concept: Four stone horse heads back to back on a round base, turning to follow the squad with red glowing eyes.
+  kind: thing
+  skills:
+  - [Crafting, cuts leather blinkers and buckles them on, Work]
+  - [Tailoring, sews blinkers of thick cloth over their eyes, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Row of white pawns, Inside the white tower]
+  after: The four horse heads stand still, with blinkers over their eyes.
+  classic: statues that turn
+- name: Strict stone bishop
+  concept: A stone bishop, twice as high as a person, with his staff raised to strike everybody who does not walk diagonally.
+  kind: person
+  skills:
+  - [Athletics, hops past him diagonally from square to square, Work]
+  - [Artistry, dances past him diagonally with light steps, Work]
+  holds: ["danger: one injury"]
+  rooms: [Endless chess squares, Green velvet box]
+  after: He nods contentedly, his staff standing on the ground beside him.
+- name: Row of black pawns
+  concept: Five black stone pawns, as high as people, standing shoulder to shoulder across the way.
+  kind: person
+  skills:
+  - [Negotiation, promises the middle one that it can become a queen, Talk]
+  - [Magic, pushes the middle one out of the row with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Black and white camp, "Stone bishop's chapel", Broken floating squares]
+  after: The middle pawn stands in front of the row, and behind it there is a gap wide enough to walk through.

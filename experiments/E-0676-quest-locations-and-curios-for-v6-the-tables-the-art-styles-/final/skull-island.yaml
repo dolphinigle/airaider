@@ -1,0 +1,187 @@
+location: Skull island
+enemy: Southern Isles
+land: Wilderness
+rooms:
+- name: Beach below the skull
+  concept: A wide beach of dark sand in front of thick jungle, with a green mountain shaped like a skull rising far behind it.
+  ground: Firm dark sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: beach
+- name: Path of warning signs
+  concept: A jungle path between crooked ship's planks set up as signs, all of them painted with skulls, crosses and big teeth.
+  ground: Trampled earth and leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Reef hunters' camp
+  concept: A camp of patched sailcloth tents, with the open jaws of giant sharks standing between them like gates.
+  ground: Flattened yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: House-high log gate
+  concept: A wall of whole tree trunks with one enormous gate in it, far too high for people and scratched by huge fingers.
+  ground: Bare stamped earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant banana grove
+  concept: A grove of banana plants with leaves as big as sails, and hills of empty banana skins between them.
+  ground: Soft brown earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dark fern gully
+  concept: A deep, narrow gully with ferns like umbrellas on its walls, and only a thin strip of sky far above.
+  ground: Damp black earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ship in the jungle
+  concept: An old wooden ship standing in the middle of the jungle, with trees growing up through its deck and creepers on its masts.
+  ground: Mossy forest floor
+  cover: outdoors
+  holds: [fight, curio]
+- name: Log drum clearing
+  concept: A round clearing ringed by hollow log drums as big as boats, with a tall wooden platform behind them.
+  ground: Red earth stamped hard
+  cover: outdoors
+  holds: [fight, curio]
+- name: Between the skull's teeth
+  concept: The mouth of the skull mountain, a wide low cave with a row of white rock teeth as high as houses.
+  ground: Smooth pale rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Skull's nose cave
+  concept: A high double cave with two tall slits of daylight at its back, like the nose holes of a skull.
+  ground: Dry stone dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant ape's bed
+  concept: A big cave with a bed of whole palm trees and torn sails, and stolen ship's bells, masts and barrels heaped around it.
+  ground: Flattened palm leaves
+  cover: indoors
+  holds: [fight, boss]
+- name: Inside the skull
+  concept: A gigantic round cave inside the skull, with two beams of sunlight falling through its eyes onto a black stone throne.
+  ground: Polished black rock
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Merchant in a pot
+  concept: A rich merchant sitting up to his chest in a big soup pot among carrots and onions, holding his fat purse up high.
+  kind: person
+  skills:
+  - [Negotiation, agrees on a fair price for getting him out, Talk]
+  - [Athletics, "lifts him out of the pot, and he pays with a sigh of relief", Work]
+  holds: [gold]
+  rooms: ["Reef hunters' camp", Log drum clearing]
+  after: He sits dripping on the edge of the pot with a wide smile, a carrot behind his ear and no purse.
+  classic: person in a cooking pot
+- name: Box in pitcher plant
+  concept: A green plant shaped like a fat jug, as tall as a person, with the edges of a small box showing through its swollen belly.
+  kind: thing
+  skills:
+  - [Nature, tickles the hairs at its rim until it opens and gives the box back, Work]
+  - [Alchemy, "pours in bitter drops, and it spits the box out", Work]
+  holds: [loot box]
+  rooms: [Dark fern gully, Ship in the jungle]
+  after: The plant hangs its lid to one side, and its belly is thin and flat.
+- name: Left-behind pirate
+  concept: A sunburnt woman in a ragged captain's coat, playing cards against a coconut with a painted face, and losing.
+  kind: person
+  skills:
+  - [Leadership, offers her a crew that can talk back, Talk]
+  - [Roguery, "beats even the coconut at cards, and she joins the winner", Work]
+  holds: [recruit]
+  rooms: [Beach below the skull, Ship in the jungle]
+  after: She stands there grinning, with her bag over her shoulder and the coconut under her arm.
+  classic: pirate left behind
+- name: Giant ape hunter
+  concept: A man in a reef hunter's shark leather, kneeling at a heap of bananas and pouring sleeping powder on them to catch the giant ape.
+  kind: person
+  skills:
+  - [Nature, makes the creepers at his feet grow up around him, Work]
+  - [Roguery, creeps up behind him and winds a creeper around his arms, Walk]
+  holds: [captive]
+  rooms: [House-high log gate, Log drum clearing]
+  after: He kneels beside the bananas with a sour face, green vines wound around him from his shoulders to his knees and around his wrists.
+  classic: wrapped in vines
+- name: Dripping rubber tree
+  concept: A smooth grey tree trunk with slanting cuts in its bark, thick white rubber milk running down into three wooden cups.
+  kind: thing
+  skills:
+  - [Crafting, makes a few clean new cuts and fills a bucket, Work]
+  - [Alchemy, thickens the milk with vinegar and rolls it up in sheets, Work]
+  holds: [material]
+  rooms: [Path of warning signs, Dark fern gully]
+  after: The cuts in the bark are dry, and the three cups are empty.
+- name: Rack of smoked shark
+  concept: A rack of driftwood poles hung with long strips of brown smoked shark, over a heap of cold ash.
+  kind: thing
+  skills:
+  - [Cooking, tastes the strips and packs the best ones with pepper, Work]
+  - [Survival, "wraps the strips in leaves, so that they keep for weeks", Work]
+  holds: [goods]
+  rooms: ["Reef hunters' camp", Beach below the skull]
+  after: The rack is bare over its cold ash.
+- name: Stone ape's golden banana
+  concept: A mossy stone ape as big as a person, hugging a banana of solid gold tightly to its chest.
+  kind: thing
+  skills:
+  - [Mining, chisels the stone thumbs away and takes the banana out, Work]
+  - [Spirit, "asks the old ape god for it, and the stone arms open", Attack]
+  holds: [valuable item]
+  rooms: ["Between the skull's teeth", "Skull's nose cave"]
+  after: The stone ape sits there with nothing between its open arms.
+- name: Hot stone oven
+  concept: A low ring of glowing hot stones, with big round breadfruits and fish in green leaves steaming on top.
+  kind: thing
+  skills:
+  - [Cooking, bakes everything until it is soft and shares it out, "Work, then all Rest"]
+  - [Survival, knows such island ovens and opens it at the right moment for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Beach below the skull, Log drum clearing]
+  after: Only bare grey stones are left, with empty leaves and fish bones on them.
+- name: Giant stinking flower
+  concept: A red flower with white spots, as wide as a cart, with a cloud of flies and green stink around it.
+  kind: thing
+  skills:
+  - [Tailoring, sews its petals into little bags for everyone to throw, Work]
+  - [Nature, cuts it up with a clothes peg on the nose and gives everyone a piece to throw, Work]
+  holds: [next fight easier]
+  rooms: [Dark fern gully, Ship in the jungle]
+  after: Only the thick round stump of the flower is left, without petals and without flies.
+- name: Smoking fire pots
+  concept: A big basket of clay fire pots for the ape hunt, one of them cracked, with smoke and sparks already coming out of it.
+  kind: thing
+  skills:
+  - [Magic, covers the whole basket with frost, Attack]
+  - [Survival, smothers the sparks with wet earth, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Path of warning signs, "Reef hunters' camp"]
+  after: The fire pots stand cold and wet in their basket, without any smoke or sparks.
+- name: Red howler monkey
+  concept: A fat red monkey on a tree stump, its cheeks blown up and its mouth wide open to howl for the whole island.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its throat until it forgets to howl, Work]
+  - [Artistry, howls so beautifully that it wants to listen, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [House-high log gate, Giant banana grove]
+  after: It sits on the stump with its mouth shut and its eyes half closed, looking happy.
+- name: Giant spider
+  concept: A spider as big as a cow, black with a white skull on its fat back, rearing up with dripping fangs.
+  kind: animal
+  skills:
+  - [Melee, strikes it down before it can bite, Attack]
+  - [Ranged, shoots it between the eyes from a safe distance, Attack]
+  holds: ["danger: one injury"]
+  rooms: ["Skull's nose cave", Dark fern gully]
+  after: It lies on its back with all its eight legs folded together.
+  classic: giant spider
+- name: Giant ape
+  concept: A black ape twice as high as a person, sitting in the middle of the way with folded arms and a very stubborn face.
+  kind: animal
+  skills:
+  - [Animal Handling, "picks the burrs out of its fur, and it makes room", Work]
+  - [Intimidation, beats a fist on the chest and roars louder than the ape, Angry]
+  holds: ["danger: the quest ends"]
+  rooms: [House-high log gate, Giant banana grove, "Between the skull's teeth"]
+  after: It leans far over to one side and politely points the way with its huge hand.

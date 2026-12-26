@@ -25,7 +25,7 @@
   },
   {
    "name": "Bat cave",
-   "concept": "A narrow cave as high as a tower, with thousands of small roosting holes in its walls and pale heaps of droppings below.",
+   "concept": "A narrow cave as high as a tower, with thousands of small roosting holes in its walls and long pale streaks below them.",
    "ground": "Dry grey dust",
    "cover": "indoors",
    "holds": [
@@ -351,8 +351,7 @@
    ],
    "rooms": [
     "Den mouth",
-    "Howling rock",
-    "Root cave"
+    "Howling rock"
    ],
    "after": "Only the green stalks are left, all cut short."
   },

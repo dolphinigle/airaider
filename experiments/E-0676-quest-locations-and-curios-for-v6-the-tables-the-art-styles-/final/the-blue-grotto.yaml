@@ -1,0 +1,186 @@
+location: The blue grotto
+enemy: Southern Isles
+land: Caves
+rooms:
+- name: Low sea arch
+  concept: A low rock arch in a white sea cliff, just high enough for a sailing boat, with blue light shining out of it.
+  ground: Flat white rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cave harbour
+  concept: A small harbour inside a cave, with stone steps, lanterns and a row of brightly painted boats on glowing water.
+  ground: Smooth stone quay
+  cover: indoors
+  holds: [fight, curio]
+- name: Dancing light tunnel
+  concept: A long, smooth tunnel beside a narrow canal of shining water, with nets of blue light dancing over its roof and walls.
+  ground: Dry rock path
+  cover: indoors
+  holds: [fight, curio]
+- name: Lake with a lighthouse
+  concept: A vast dark cave over a still lake that glows bright blue, with a little white lighthouse on a rock in its middle.
+  ground: Fine pale gravel
+  cover: indoors
+  holds: [fight, curio]
+  classic: underground lake
+- name: Coral carvers' workshop
+  concept: A dry side cave with low benches, small saws and shelves full of red coral branches and carved coral figures.
+  ground: Stone under red dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Mirrored dripstones
+  concept: A forest of thin white dripstones hanging over black water as smooth as glass, which shows every one of them twice.
+  ground: Smooth white limestone
+  cover: indoors
+  holds: [fight, curio]
+- name: Old prince's bath
+  concept: A bath that an old prince built in the cave, with cracked marble columns and statues of sea nymphs standing in blue water.
+  ground: Cracked marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave beach
+  concept: A small white beach inside a cave, with a round hole in the high roof and long green creepers hanging down from it.
+  ground: Soft white sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Singing dome
+  concept: A round cave with smooth, shell-shaped walls that throw every sound back, and rows of stone seats cut into the rock.
+  ground: Polished grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Spouting cave
+  concept: A rough black cave where the sea shoots up through a hole in the rocks as a tall white fountain.
+  ground: Wet black rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Glowing ship cave
+  concept: A gigantic cave with three great sailing ships lying on water so bright and clear that they seem to float in blue light.
+  ground: A long stone quay
+  cover: indoors
+  holds: [fight, boss]
+- name: Sea witches' circle
+  concept: A round cave with a high driftwood throne, a ring of tall blue candles and a slow whirlpool of glowing water behind it.
+  ground: Shells pressed in sand
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Double-bottomed boat
+  concept: A small rowing boat propped up on two wooden stands, with gold coins shining through a crack in its thick bottom.
+  kind: thing
+  skills:
+  - [Crafting, takes the nails out and lifts the false boards, Work]
+  - [Athletics, tears the false boards off with both hands, Work]
+  holds: [gold]
+  rooms: [Cave beach, Low sea arch]
+  after: The boat stands on its two wooden stands with an open gap in its bottom and nothing inside.
+- name: Box in a dripstone
+  concept: A fat white dripstone as high as a person's chest, grown halfway around a small locked iron box.
+  kind: thing
+  skills:
+  - [Mining, "breaks the stone off around it with small, careful blows", Work]
+  - [Alchemy, melts the stone around it with a few drops of acid, Work]
+  holds: [loot box]
+  rooms: [Dancing light tunnel, "Old prince's bath"]
+  after: The dripstone has a square empty hole in its side.
+- name: Bright blue man
+  concept: A muscular man in bathing trunks, sitting on a stone and looking sadly at his arms, for the glowing water has dyed him bright blue.
+  kind: person
+  skills:
+  - [Leadership, tells him that every enemy will run from a blue warrior, Talk]
+  - [Artistry, "draws him as a blue hero, and he finds himself splendid", Work]
+  holds: [recruit]
+  rooms: ["Old prince's bath", Cave beach]
+  after: He stands there as blue as before, showing off his muscles with a proud grin.
+- name: Smuggler with coconuts
+  concept: A catfolk man kneeling between two rows of hollow coconuts, filling them with stolen pearls and gluing them shut.
+  kind: person
+  skills:
+  - [Roguery, creeps up and claps the sticky coconut shut around his hands, Walk]
+  - [Negotiation, "asks him to show how well his glue holds, and his hands are stuck", Talk]
+  holds: [captive]
+  rooms: [Cave harbour, Low sea arch]
+  after: He kneels there with both hands glued into one coconut and his arms roped to his sides, his ears flat.
+  classic: smuggler
+- name: Violet coral fan
+  concept: A violet coral shaped like an open peacock's tail, wider than a person's stretched arms, its edge glowing in the dark.
+  kind: thing
+  skills:
+  - [Nature, "cuts the fan above its foot, so that it will grow again", Work]
+  - [Mining, taps the fan off its rock with a small hammer, Work]
+  holds: [material]
+  rooms: [Lake with a lighthouse, Spouting cave]
+  after: Only a wet rock with a short violet stump is left.
+  classic: coral
+- name: Bales with cork floats
+  concept: Three waterproof bales tied to big round cork floats, with red silk looking out of a tear in one of them.
+  kind: thing
+  skills:
+  - [Tailoring, cuts them open and folds the dry silk into neat rolls, Work]
+  - [Survival, "opens them, throws the wet silk out and packs the dry silk", Work]
+  holds: [goods]
+  rooms: [Cave harbour, Lake with a lighthouse]
+  after: Only the empty waterproof covers and the cork floats are left.
+- name: Hidden diamond bowl
+  concept: A stone bowl of clear water on a short column, empty at first sight, but with one bright sparkle deep in the water.
+  kind: thing
+  skills:
+  - [Lore, "knows that a diamond cannot be seen in water, and pours it out", Work]
+  - [Alchemy, "dyes the water until the clear stone shows, then pours it out", Work]
+  holds: [valuable item]
+  rooms: ["Old prince's bath", "Coral carvers' workshop"]
+  after: The bowl lies tipped over on its column, empty and dripping.
+- name: Warm glowing basin
+  concept: A round rock basin as high as a person's knee, full of warm, glowing blue water with steam curling over it.
+  kind: thing
+  skills:
+  - [Doctor, "bathes everyone's wounds in the warm water", "Work, then all Rest"]
+  - [Spirit, asks the spirits of the grotto to heal everyone who bathes in it, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Mirrored dripstones, Dancing light tunnel]
+  after: The water in the basin is plain and grey, and a few wet towels hang over its edge.
+- name: Tub of glowing slime
+  concept: A wooden tub full of glowing blue seaweed slime, with a wide paintbrush sticking out of it.
+  kind: thing
+  skills:
+  - [Artistry, "paints everyone as a drowned ghost, to frighten the smugglers", Work]
+  - [Magic, "makes the glow jump from the slime onto everyone's weapons", Attack]
+  holds: [next fight easier]
+  rooms: ["Coral carvers' workshop", Cave harbour]
+  after: The tub is empty and dark, with the dry brush lying in it.
+- name: Shaking sea urchin
+  concept: A purple sea urchin as high as a person, its hundred long spikes trembling and ready to shoot.
+  kind: thing
+  skills:
+  - [Ranged, "throws a stone from far away, and it shoots all its spikes at nobody", Attack]
+  - [Smithing, nips the spikes off with long pincers from behind a shield, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Spouting cave, Cave beach]
+  after: It is a bare purple ball, with its long spikes lying around it.
+- name: Siren at practice
+  concept: A siren with a silver fish tail on a flat rock, practising her high notes so loudly that every smuggler will wake up.
+  kind: person
+  skills:
+  - [Doctor, gives her honey for her throat and lets her only hum today, Work]
+  - [Artistry, teaches her a song that can only be hummed, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Singing dome, Lake with a lighthouse]
+  after: She sits on her rock with her lips closed, humming to herself with a happy smile.
+  classic: siren singing
+- name: Moray eel in jar
+  concept: A tall old clay jar with a spotted moray eel as thick as a leg rising out of it, its needle teeth bared.
+  kind: animal
+  skills:
+  - [Intimidation, roars into its face until it slides back down, Angry]
+  - [Animal Handling, strokes its chin until it curls up in its jar, Work]
+  holds: ["danger: one injury"]
+  rooms: [Mirrored dripstones, Singing dome]
+  after: Only its two round eyes look shyly over the edge of the jar.
+- name: Octopus in an archway
+  concept: A huge orange octopus filling a stone archway with its arms, an empty clay jar standing at the foot of the arch.
+  kind: animal
+  skills:
+  - [Cooking, "puts a grilled fish into the jar, and it squeezes in after it", Work]
+  - [Nature, "knows that an octopus loves a dark hole, and fills the jar with fresh sea water", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Dancing light tunnel, Spouting cave, Singing dome]
+  after: The archway is free, and the octopus looks happily out of the clay jar.

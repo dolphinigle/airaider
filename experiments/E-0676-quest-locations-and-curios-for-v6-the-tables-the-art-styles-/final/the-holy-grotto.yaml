@@ -98,7 +98,7 @@ curios:
   - [Athletics, "pulls the box out with one quick jerk, and the tower drops down whole", Work]
   - [Roguery, lifts the tower on a thin board and slips the box out without a clink, Work]
   holds: [loot box]
-  rooms: [Cave of little offerings, "Potter's cave"]
+  rooms: [Cave of little offerings, Three springs]
   after: The tower of bowls stands whole and wobbly on the bare ground, and the box is gone.
 - name: Bowl of moon water
   concept: A wide silver bowl on three lion's feet, full of dark water with a small, bright, round moon floating in it.
@@ -155,7 +155,7 @@ curios:
   - [Artistry, sings one deep note until the crystal swings along and calms down, Work]
   - [Magic, holds it together with a spell until it is still, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Crystal cave, Green moss cave]
+  rooms: [Green moss cave, White curtain cave]
   after: The crystal stands perfectly still and shines with a soft, steady light.
 - name: Echo stone
   concept: A mossy boulder with a wide stone mouth, shouting every footstep back ten times as loud.
@@ -171,7 +171,7 @@ curios:
   kind: animal
   skills:
   - [Nature, pours cool spring water over its sore skin, Work]
-  - [Ranged, "shoots the tip off a dripstone above it, and cool water rains down", Attack]
+  - [Ranged, throws dripping wet moss onto its sore back from a safe distance, Attack]
   holds: ["danger: one injury"]
   rooms: [Crystal cave, Mossy water stairs]
   after: It lies there wet and shining, its mouth closed in a broad, happy smile.
@@ -182,5 +182,5 @@ curios:
   - [Mining, breaks the middle bars out with a pickaxe, Work]
   - [Melee, smashes the middle bars with heavy blows, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Tree in the sunbeam, "Potter's cave", White curtain cave]
+  rooms: [Tree in the sunbeam, "Potter's cave", Mossy water stairs]
   after: The middle bars are broken off, with a gap between the others that is wide enough to walk through.

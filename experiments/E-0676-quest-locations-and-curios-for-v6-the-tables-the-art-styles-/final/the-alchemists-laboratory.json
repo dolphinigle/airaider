@@ -324,7 +324,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Potion cellar",
+    "Herb loft",
     "Ice room"
    ],
    "after": "All six bottles in the rack are empty."
@@ -437,7 +437,7 @@
    "skills": [
     [
      "Alchemy",
-     "lets the colours run together in the right order, and the lock opens",
+     "mixes the right colours until the pipes burst and the lock opens",
      "Work"
     ],
     [

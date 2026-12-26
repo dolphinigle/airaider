@@ -1,0 +1,186 @@
+location: The turtle island
+enemy: Southern Isles
+land: Otherworld
+rooms:
+- name: Rim of the shell
+  concept: The grassy edge of a giant turtle's shell, with the turtle's huge fin rowing slowly through a dark sky full of stars.
+  ground: Short green grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: back of a giant beast
+- name: Beach of stars
+  concept: A pale beach where, instead of water, a dark sea of sky rolls in with thousands of small glittering stars.
+  ground: Glittering white sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: star field
+- name: Moon palm grove
+  concept: A grove of tall dark palms with round glowing coconuts like little moons in their crowns.
+  ground: Blue-green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Star fishers' village
+  concept: A row of round houses made of giant snail shells, with lit windows and long nets for falling stars on poles.
+  ground: Trodden silver sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shell plate fields
+  concept: A slope of big six-sided fields, each one a plate of the turtle's shell with a different crop growing on it.
+  ground: A smooth horn path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shell chime wood
+  concept: A dark wood with thousands of white sea shells hanging from its branches on threads.
+  ground: Dry fallen leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lake with a moon
+  concept: A small round lake among reeds, with a real yellow moon as big as a house floating in it.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Barnacle towers
+  concept: Grey-white barnacles as high as church towers, standing close together, some with little doors and stairs cut into them.
+  ground: Rough grey horn
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the shell
+  concept: A wide low hollow below the rim of the shell, with a roof of dark horn and the turtle's giant wrinkled leg behind.
+  ground: Cool dusty sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Warm shell cave
+  concept: A round cave inside the shell, with walls of clear brown and golden horn that glow and fade slowly, like a heartbeat.
+  ground: Warm polished horn
+  cover: indoors
+  holds: [fight, curio]
+- name: Turtle's neck
+  concept: A broad mossy place on the turtle's neck, behind its enormous wise head, with a bright moon in front.
+  ground: Thick soft moss
+  cover: outdoors
+  holds: [fight, boss]
+- name: Star ships' harbour
+  concept: A long pier reaching out into the starry sky, with golden sailing ships of the islands lying at anchor among the stars.
+  ground: White shell pavement
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Tub of star gold
+  concept: A wooden tub full of gold coins, still red-hot and smoking, for falling stars turn into gold in it.
+  kind: thing
+  skills:
+  - [Smithing, lifts the hot coins out with long tongs, Work]
+  - [Magic, cools the coins with a frost spell, Attack]
+  holds: [gold]
+  rooms: ["Star fishers' village", Beach of stars]
+  after: The tub is empty, with black burnt spots all over its bottom.
+- name: Barnacle with a box
+  concept: A grey barnacle as high as a person's chest, its sharp beak closed around a small locked box.
+  kind: thing
+  skills:
+  - [Mining, breaks its hard beak open with a pickaxe, Work]
+  - [Alchemy, drips vinegar on it until it gapes, Work]
+  holds: [loot box]
+  rooms: [Rim of the shell, Under the shell]
+  after: The barnacle stands wide open and empty.
+- name: Star catcher
+  concept: A dragonkin woman with a long pole, looking crossly through the big burnt hole in her net, for the last star was too hot.
+  kind: person
+  skills:
+  - [Tailoring, knots her a new net out of thread that does not burn, Work]
+  - [Smithing, mends the net with fine iron wire, Work]
+  holds: [recruit]
+  rooms: [Beach of stars, Barnacle towers]
+  after: She proudly holds up the whole net, with a small bright star shining in it.
+- name: Pirate steering the turtle
+  concept: A proud orc woman in a captain's hat, turning a ship's wheel on a post, quite sure that she is steering the turtle.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties her hands to the wheel, Walk]
+  - [Leadership, "takes over as helmsman, and she is tied up before she notices", Talk]
+  holds: [captive]
+  rooms: [Rim of the shell, Shell plate fields]
+  after: She stands with both wrists roped to the wheel and her hat over her eyes, and the turtle swims on as before.
+- name: Loose shell plate
+  concept: A plate of old turtle shell as high as a person, leaning on a stump, clear brown with golden flames and tiny stars in it.
+  kind: thing
+  skills:
+  - [Crafting, saws the plate into sheets that can be carried, Work]
+  - [Mining, splits the plate into thin sheets with a chisel, Work]
+  holds: [material]
+  rooms: [Shell chime wood, Barnacle towers]
+  after: The stump stands alone, with a few brown splinters around it.
+- name: Cart of moon coconuts
+  concept: A wooden handcart heaped with coconuts that glow softly like little moons.
+  kind: thing
+  skills:
+  - [Cooking, taps every nut and packs up the ones full of sweet milk, Work]
+  - [Nature, picks out the ripe ones by their glow and packs them in leaves, Work]
+  holds: [goods]
+  rooms: ["Star fishers' village", Shell plate fields]
+  after: The handcart is empty except for one dark, dry coconut.
+- name: Magic compass
+  concept: A silver compass as wide as a wagon wheel on a driftwood stand, a tiny real ship sailing around in it instead of a needle.
+  kind: thing
+  skills:
+  - [Lore, "calls the little ship into harbour by its old name, and the clasp opens", Work]
+  - [Magic, "calms the tiny wind in it, so that it can be lifted off", Attack]
+  holds: [valuable item]
+  rooms: [Lake with a moon, Barnacle towers]
+  after: The driftwood stand is empty.
+  classic: magic compass
+- name: Giant shell
+  concept: A pink snail shell as big as a coach, lined with moss and pillows, the quiet sound of the sea coming out of it.
+  kind: thing
+  skills:
+  - [Doctor, puts everyone to bed in it with fresh bandages, "Work, then all Rest"]
+  - [Spirit, "wakes the old song in the shell, which heals everyone who sleeps in it", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Lake with a moon, Warm shell cave]
+  after: The moss in the shell is pressed flat, and the pillows lie all over the place.
+  classic: giant shell
+- name: Wise old turtle
+  concept: A talking turtle as big as a barrel, with a long white beard and glasses, who has seen tomorrow's battles already.
+  kind: person
+  skills:
+  - [Negotiation, asks it politely how the next fight will go, Talk]
+  - [Cooking, "brings it a fine salad, and it tells how the next fight will go", Work]
+  holds: [next fight easier]
+  rooms: [Moon palm grove, Warm shell cave]
+  after: It has pushed its glasses up and winks, with a battle plan scratched in the ground before it.
+- name: Comet on a chain
+  concept: A small blazing comet chained to a post, racing around it and throwing sparks in all directions.
+  kind: thing
+  skills:
+  - [Ranged, "hits it with a wet sandbag, and it goes out", Attack]
+  - [Magic, freezes it in the middle of its flight, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Star fishers' village", Rim of the shell]
+  after: A cold grey lump of stone hangs on the chain at the foot of the post.
+- name: Star rooster
+  concept: A rooster made of white starlight on a fence post, taking a deep breath to wake the whole island.
+  kind: animal
+  skills:
+  - [Tailoring, "sews a little hood and slips it over its head, and it thinks that it is night", Work]
+  - [Roguery, sneaks up and drops a little bag over its head, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Shell plate fields, Moon palm grove]
+  after: It sleeps on its post with a little cloth hood over its head.
+- name: Swordfish in a palm
+  concept: A flying swordfish that has stuck its sword fast in the trunk of a short palm, thrashing wildly with its tail and wings.
+  kind: animal
+  skills:
+  - [Athletics, holds it tight and pulls the sword out in one go, Work]
+  - [Animal Handling, "calms it with a hand on its side, then works the sword loose", Work]
+  holds: ["danger: one injury"]
+  rooms: [Beach of stars, Lake with a moon]
+  after: It floats quietly beside the palm, and there is only a narrow slit in the trunk.
+- name: Wall of star seaweed
+  concept: A thick wall of dark seaweed, twice as high as a person, growing across the way with little stars caught in it.
+  kind: thing
+  skills:
+  - [Melee, cuts a path through it with a long blade, Attack]
+  - [Nature, asks the seaweed to lean aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Under the shell, Shell chime wood, Moon palm grove]
+  after: There is an open path through the middle of the seaweed.

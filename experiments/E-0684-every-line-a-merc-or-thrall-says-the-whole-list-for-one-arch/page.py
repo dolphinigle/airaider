@@ -1,0 +1,24 @@
+"""lines.txt -> raw/page/index.html and counts.json. Counts: archetypes.json, v5's skills, E-0676's finished curios."""
+import json,glob,pathlib
+H=pathlib.Path(__file__).resolve().parent; R=H.parents[1]
+S=[]
+for l in (H/'lines.txt').read_text().splitlines():
+    if l.startswith('## '): p=[x.strip() for x in l[3:].split('|')]; S.append(dict(k=p[0],t=p[1],d=p[2] if len(p)>2 else '',r=[])); continue
+    if not l or l[0]=='#': continue
+    p=[x.strip() for x in l.split('|')]; assert len(p)==6,l; S[-1]['r'].append(p)
+A=json.loads((R/'tools/pools/archetypes.json').read_text())
+merc=[a for a in A.values() if a['kind']=='merc']; both=sum(a['gender'] not in('man','woman') for a in merc); sets=both*2+len(merc)-both
+thrall=[k for k in A if k.startswith('thrall: ') and 'Gagged' not in k]
+cs=[c for f in glob.glob(str(R/'experiments/E-0676*/final/*.json')) if 'heights' not in f for c in json.load(open(f))['curios']]
+P=[(c['kind'],s[0],tuple(sorted(c['holds']))) for c in cs for s in c['skills']]
+MAIN,JOB,EACH=17+29,17+4,5 # a main skill or style; a job's skill (17 trades and the 4 fighting skills); lines a comment (the designer's five)
+own=lambda v:sum(int(p[2])*(JOB if p[0]=='Put to work' else MAIN) for p in S[0]['r'] if p[v]!='-')
+N=dict(archetypes=len(merc),thralls=len(thrall),sets=sets,moments=sum(len(s['r']) for s in S),ownM=own(3),ownT=own(5),
+  com={s['k']:[sum(p[3]!='-' for p in s['r'])*EACH,sum(p[5]!='-' for p in s['r'])*EACH] for s in S[1:]},
+  curios=len(cs),pairs=len(P),opt=[len({p[:2] for p in P})*9*2,len(set(P))*9,len(P)*9],hour=130*0+int(100/28.3*4*3600))
+cm,ct=(sum(v[i] for v in N['com'].values()) for i in(0,1))
+N['one']=[2*N['ownM']+cm+o for o in N['opt']]; N['all']=[sets*N['ownM']+len(merc)*cm+len(thrall)*(2*N['ownT']+ct)+(len(merc)+len(thrall))*o for o in N['opt']]
+N['hours']=[round(x/N['hour'],1) for x in N['all']]
+(H/'counts.json').write_text(json.dumps(N,indent=1)); print(json.dumps(N))
+o=H/'raw/page'; o.mkdir(parents=True,exist_ok=True); j=lambda x:json.dumps(x,ensure_ascii=False).replace('</','<\\/')
+(o/'index.html').write_text((H/'page.html').read_text().replace('/*S*/',j(S)).replace('/*N*/',j(N)))

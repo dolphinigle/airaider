@@ -114,10 +114,10 @@ curios:
   concept: A tall wooden rack hung with thick braids of red, yellow and blue corn.
   kind: thing
   skills:
-  - [Cooking, takes the corn that makes the best flour, Work]
-  - [Nature, takes the corn that makes the best seed, Work]
+  - [Cooking, rubs the corn off for flour and fills it into bags, Work]
+  - [Nature, "takes all the braids down and packs them dry, as good seed", Work]
   holds: [goods]
-  rooms: [Corn house, Street of longhouses]
+  rooms: [Street of longhouses, Inside a longhouse]
   after: The rack is bare, with a few dry leaves of corn below it.
 - name: Raccoon washing a necklace
   concept: A fat raccoon washing a silver necklace with blue stones in a wooden bowl of water.
@@ -144,7 +144,7 @@ curios:
   - [Lore, reads the picture signs and takes the hide along, Work]
   - [Survival, "knows the ground in the picture, and takes it along to find a safe way round", Work]
   holds: [next fight easier]
-  rooms: [Field of hide frames, Street of longhouses]
+  rooms: [Council elm, Street of longhouses]
   after: The wooden frame is empty, with a few cut cords hanging from it.
   classic: hides
 - name: Masks blowing ash

@@ -138,7 +138,7 @@ curios:
   - [Cooking, finds the dishes without blood and fills a plate for everyone, "Work, then all Rest"]
   - [Alchemy, "tests every dish for poison, and everyone eats", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Buffet hall, White flower terrace]
+  rooms: [White flower terrace, "Vampires' game room"]
   after: Only bones, crumbs and empty plates are left on the table.
 - name: Stand of ball masks
   concept: A golden stand like a small tree, hung with elegant black and red masks.

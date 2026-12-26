@@ -119,7 +119,7 @@ curios:
   - [Tailoring, "picks the signs off, so that it is good plain silk", Work]
   - [Nature, packs the silk robes up with lavender against moths, Work]
   holds: [goods]
-  rooms: [Robing room, "Warlocks' bedroom"]
+  rooms: ["Warlocks' bedroom", Painted court]
   after: Only empty wooden hangers are left on the rail.
 - name: Burning golden book
   concept: A thick book with golden covers on a stone reading stand, wrapped in purple flames that do not burn it.
@@ -146,7 +146,7 @@ curios:
   - [Artistry, "paints a sun into the middle, and every demon it calls arrives weak", Work]
   - [Lore, "adds the sign of the sun, which makes every demon weak", Work]
   holds: [next fight easier]
-  rooms: [Burnt temple front, Burnt scroll room, Painted court]
+  rooms: [Burnt temple front, Burnt scroll room]
   after: A big yellow sun is painted in the middle of the circle.
 - name: Lightning ball
   concept: A purple glass ball on an iron pillar, shooting small bolts of lightning in all directions.

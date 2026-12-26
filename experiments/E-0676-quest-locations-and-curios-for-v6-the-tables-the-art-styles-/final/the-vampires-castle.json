@@ -172,8 +172,8 @@
     "loot box"
    ],
    "rooms": [
-    "Castle kitchen",
-    "Red carpet corridor"
+    "Red carpet corridor",
+    "Spiral stair tower"
    ],
    "after": "The armour stands dark and still with its arms hanging down, and the box is gone."
   },
@@ -208,8 +208,8 @@
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "orders her, like the captain of the guard, to try the collar on herself",
+     "Negotiation",
+     "doubts that the collar still locks, and she proves it on her own neck",
      "Talk"
     ],
     [
@@ -223,7 +223,8 @@
    ],
    "rooms": [
     "Castle guard room",
-    "Spiral stair tower"
+    "Spiral stair tower",
+    "Castle kitchen"
    ],
    "after": "She sits on the iron ball and sulks, chained to it by the collar around her neck, her wrists in irons.",
    "classic": "iron collar and chain"
@@ -316,7 +317,7 @@
     ],
     [
      "Artistry",
-     "plays a lullaby until everyone has slept well",
+     "reads a very boring story aloud until everyone has slept well",
      "Work, then all Rest"
     ]
    ],
@@ -325,7 +326,7 @@
    ],
    "rooms": [
     "Fireside drawing room",
-    "Red carpet corridor"
+    "Organ room"
    ],
    "after": "The blankets are rumpled, and the flat pillows lie all over the bed."
   },

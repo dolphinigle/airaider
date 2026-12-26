@@ -109,7 +109,7 @@ curios:
   - [Alchemy, draws the glowing part off into small bottles, Work]
   - [Cooking, strains it through a cloth and keeps the glowing part, Work]
   holds: [material]
-  rooms: ["Slime collector's camp", "Herb woman's hut"]
+  rooms: ["Frog hunters' hut", "Herb woman's hut"]
   after: The jar stands open and empty, with a few green drops running down its glass.
   classic: jar of slime
 - name: Boat full of cranberries
@@ -155,7 +155,7 @@ curios:
   - [Ranged, bursts it with an arrow from far away, Attack]
   - [Magic, lets the gas out high into the air with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Field of giant bubbles, Slime-filled stumps]
+  rooms: [Slow slime fall, Slime-filled stumps]
   after: Only a few green rags of slime hang from the stump, and the gas is gone.
 - name: Ghost with a lantern
   concept: The pale ghost of a boatman, swinging a green lantern that calls every slime in the swamp.
@@ -173,7 +173,7 @@ curios:
   - [Survival, springs the trap with a long stick, Work]
   - [Smithing, knocks the spring loose with a long hammer, Work]
   holds: ["danger: one injury"]
-  rooms: [Slime-hung trees, Slow slime fall]
+  rooms: [Slime-hung trees, Field of giant bubbles]
   after: The trap has snapped shut on top of the slime, which looks very surprised.
 - name: Curtain of slime
   concept: A thick curtain of green slime hanging between two dead trees and blocking the way.
@@ -182,5 +182,5 @@ curios:
   - [Tailoring, parts it in the middle and ties it back like a window curtain, Work]
   - [Crafting, pushes it apart with two poles and ropes it to the trees, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Slow slime fall, Slime-hung trees, Sunken wagon road]
+  rooms: [Narrow plank path, Fallen tree bridge, Sunken wagon road]
   after: The curtain hangs in two halves, roped back to the two trees, with a wide way between them.

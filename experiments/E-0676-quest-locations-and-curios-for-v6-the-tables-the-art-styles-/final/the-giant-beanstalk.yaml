@@ -100,7 +100,7 @@ curios:
   - [Intimidation, roars at him until he holds still and is wound up in yarn, Angry]
   - [Roguery, sneaks around him with the loose end of the yarn, Walk]
   holds: [captive]
-  rooms: ["Giant's table top", Cloud bean field, Lifted cottage]
+  rooms: ["Giant's table top", Cloud bean field]
   after: He sits on the ball with a sour face, wound up in red yarn from his shoulders to his knees.
 - name: Sack of magic beans
   concept: An open sack of big beans in red, blue and gold, glowing, with a few of them hopping out.
@@ -138,7 +138,7 @@ curios:
   - [Cooking, seasons the soup and fills a bowl for everyone, "Work, then all Rest"]
   - [Doctor, stirs in strengthening herbs and feeds everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Giant's table top", "Giant's doorstep"]
+  rooms: ["Giant's table top", "Giant's doorstep", Cloud bean field]
   after: The thimble is scraped clean, with a stack of empty bowls beside it.
 - name: Giant's matchbox
   concept: A giant's matchbox as long as a bed, half open, full of red-headed matches as long as spears.
@@ -153,7 +153,7 @@ curios:
   concept: A swollen bean pod as tall as a person on a thick stalk, its seam cracking and hard beans pressing out like cannonballs.
   kind: thing
   skills:
-  - [Nature, "cuts into its stalk, so that it goes slack", Work]
+  - [Nature, "cuts into its stalk, so that it goes slack and the beans drop out", Work]
   - [Melee, "slits it open from top to bottom, and the beans just roll out", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Leaf stairs, White bean blossoms, Tendril bridge]
@@ -176,7 +176,7 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Inside a bean pod, Hollow stalk, Leaf stairs]
   after: It sits there making itself very small, its paws folded and its teeth hidden.
-- name: Giant's garden gate
+- name: High garden gate
   concept: A closed wooden garden gate between two posts, twice as high as a person, with its latch at the very top.
   kind: thing
   skills:

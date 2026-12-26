@@ -1,0 +1,186 @@
+location: The winter dens
+enemy: Wolfkin Tribes
+land: Caves
+rooms:
+- name: Snowy den door
+  concept: A low round door in a snowy hillside, framed with thick logs, with two torches burning beside it.
+  ground: Trodden snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fur curtain tunnel
+  concept: A low tunnel hung with heavy fur curtains, one behind another, all drawn aside.
+  ground: Packed brown earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Winter coat cave
+  concept: A small warm cave where hundreds of heavy winter coats hang on antlers up to the roof, wet and steaming.
+  ground: Damp straw mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Village of round doors
+  concept: A high cave like a village street, with three rows of little round doors in its wall, ladders and lit lanterns.
+  ground: Smooth trodden clay
+  cover: indoors
+  holds: [fight, curio]
+  classic: underground village
+- name: Warm stove cave
+  concept: A round cave with a clay stove as big as a house at its back, rows of fur beds on its broad warm steps.
+  ground: Thick woven mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Winter store cave
+  concept: A cool cave with shelves cut into the rock, full of round cheeses, sacks, strings of onions and dried apples.
+  ground: Dry flat stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Snow hole cave
+  concept: A tall cold cave with a hole far up in its roof, snowflakes drifting down through the daylight onto a white heap.
+  ground: Bare cold rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Weavers' cave
+  concept: A bright cave with a row of tall wooden looms and half-finished blankets that show red running wolves.
+  ground: Smooth wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of winters
+  concept: A long smooth cave wall with one small painted picture for every winter of the tribe, hundreds of them in neat rows.
+  ground: Swept pale sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Storytellers' cave
+  concept: A small round cave with fur cushions in a half circle and one tall carved chair under a lamp.
+  ground: Soft brown hides
+  cover: indoors
+  holds: [fight, curio]
+- name: Great fire hall
+  concept: An enormous round cave with a log fire as high as a house, rings of stone benches and tunnel mouths all around.
+  ground: Warm flat stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Chieftain's den
+  concept: A cave lined with white furs up to its roof, with a giant bed built inside the skull of a cave bear.
+  ground: Deep white furs
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Frozen barrel of gold
+  concept: A block of ice in the shape of a barrel, for the frost has burst its wood off, with gold coins frozen in it.
+  kind: thing
+  skills:
+  - [Melee, smashes the ice with one blow, Attack]
+  - [Mining, splits the ice with a pickaxe, Work]
+  holds: [gold]
+  rooms: [Snowy den door, Snow hole cave]
+  after: Only the broken boards of the barrel are left, in a heap of ice splinters.
+- name: Box in the lard
+  concept: An open barrel of white lard for the winter, with the corner of a small iron box sticking out of it.
+  kind: thing
+  skills:
+  - [Cooking, cuts the lard out neatly around the box and lifts it, Work]
+  - [Athletics, reaches in up to the shoulder and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Fur curtain tunnel, Snow hole cave]
+  after: There is only a deep hole in the white lard.
+- name: Singer in a cage
+  concept: An elf woman with a lute, sitting bored in a cage of tied bones, locked up for singing while the tribe slept.
+  kind: person
+  skills:
+  - [Roguery, picks the bone lock with a hairpin, Work]
+  - [Crafting, unties the cords that hold the door of the cage, Work]
+  holds: [recruit]
+  rooms: ["Storytellers' cave", Village of round doors]
+  after: She stands in the open door of the cage with a wide smile, the lute on her back.
+  classic: cage
+- name: Sausage thief
+  concept: A big orc man in a stolen fur coat, sitting on a stool with the tribe's whole winter supply of sausages in his lap, chewing.
+  kind: person
+  skills:
+  - [Intimidation, "roars at him, and he puts up his greasy hands", Angry]
+  - [Cooking, holds out a pot of mustard and ties his hands when he reaches for it, Work]
+  holds: [captive]
+  rooms: [Winter store cave, Winter coat cave]
+  after: He sits there with roped hands, the long string of sausages wound around him up to his sour face.
+- name: Snow bear pelt
+  concept: The huge white pelt of a snow bear over a wooden rack, so cold that snow keeps falling out of its fur.
+  kind: thing
+  skills:
+  - [Tailoring, "sews it into thick felt, which keeps the cold in", Work]
+  - [Survival, beats the snow out and rolls it up tightly, Work]
+  holds: [material]
+  rooms: [Snowy den door, Snow hole cave]
+  after: The rack is bare, with a small heap of snow under it.
+  classic: beast pelt
+- name: Pots of cloudberry jam
+  concept: A pyramid of clay pots closed with cloth, golden cloudberry jam running down from the top one.
+  kind: thing
+  skills:
+  - [Nature, smells which pots will keep and packs them up, Work]
+  - [Alchemy, "seals every pot with wax, so that the jam keeps for years", Work]
+  holds: [goods]
+  rooms: [Winter store cave, "Weavers' cave"]
+  after: Only one open pot is left, licked clean.
+- name: Giant sleeping hedgehog
+  concept: A hedgehog as big as a sheep, rolled up in its winter sleep, a golden necklace caught on its spines.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes its spines flat and slips the necklace off, Work]
+  - [Smithing, lifts the necklace off with long tongs, Work]
+  holds: [valuable item]
+  rooms: [Fur curtain tunnel, Warm stove cave]
+  after: It sleeps on, and there is nothing on its spines but one brown leaf.
+- name: Giant dog basket
+  concept: A round wicker basket as big as a cart, full of pillows and soft blankets, like the bed of a giant dog.
+  kind: thing
+  skills:
+  - [Doctor, binds the wounds and sends everyone to bed, "Work, then all Rest"]
+  - [Spirit, "says an evening prayer, and everyone sleeps deeply", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Village of round doors, "Storytellers' cave"]
+  after: The blankets are rumpled, and the pillows are flat.
+  classic: soft bed
+- name: Warriors' belts
+  concept: A wooden stand hung with the warriors' wide leather belts, which have to hold up their heavy winter trousers.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the stitches of every buckle, Work]
+  - [Roguery, takes off every buckle without one clink, Work]
+  holds: [next fight easier]
+  rooms: [Warm stove cave, "Weavers' cave"]
+  after: All the belts hang there without a single buckle.
+- name: Smoking clay oven
+  concept: A round clay oven full of cracks, with thick black smoke pouring out of every one.
+  kind: thing
+  skills:
+  - [Crafting, closes the cracks with fresh clay, Work]
+  - [Magic, closes the cracks with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Winter coat cave, Village of round doors]
+  after: The oven has no more cracks, and a small clean fire burns behind its door.
+- name: Sleepwalker with pans
+  concept: A wolfkin woman in a long nightshirt, standing with closed eyes and an iron pan in each hand, about to bang them together.
+  kind: person
+  skills:
+  - [Leadership, "tells her in a calm voice that it is bedtime, and hands her a pillow", Talk]
+  - [Doctor, "knows not to wake her, and swaps the pans for a pillow", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Warm stove cave, Wall of winters]
+  after: She stands there asleep and smiling, her arms around a big pillow.
+- name: Woken warrior
+  concept: A huge wolfkin woman with tangled hair, sitting up in her blanket and growling with raised fists, for somebody has woken her.
+  kind: person
+  skills:
+  - [Artistry, sings her a soft lullaby, Work]
+  - [Cooking, gives her a cup of hot milk with honey, Work]
+  holds: ["danger: one injury"]
+  rooms: [Warm stove cave, "Storytellers' cave"]
+  after: She is asleep again, still sitting, with the blanket pulled up to her chin.
+- name: Man stuck in doorway
+  concept: A round doorway of thick logs, with a big wolfkin man stuck fast in it after a very good dinner.
+  kind: person
+  skills:
+  - [Alchemy, "makes him slippery with soap, and he slides out", Work]
+  - [Athletics, pulls him out by both arms, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Snowy den door, Fur curtain tunnel, Wall of winters]
+  after: He sits beside the doorway and pats his belly, and the way through is free.

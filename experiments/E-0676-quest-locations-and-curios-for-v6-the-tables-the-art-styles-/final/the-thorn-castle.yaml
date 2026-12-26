@@ -109,7 +109,7 @@ curios:
   - [Tailoring, winds the golden thread off without a single knot, Work]
   - [Lore, knows the old tale and pulls out all the golden stalks, Work]
   holds: [material]
-  rooms: ["Queen's sewing room", Thorn stair tower]
+  rooms: [Rose-grown stable, "Queen's sewing room"]
   after: Only plain yellow straw is left in the bale.
 - name: Tower of mattresses
   concept: A bed with twelve mattresses piled up on it, higher than a person, with a small ladder beside it.
@@ -127,7 +127,7 @@ curios:
   - [Nature, "cuts the branches at the joints, and they let go", Work]
   - [Crafting, snips the branches off with pliers, Work]
   holds: [valuable item]
-  rooms: [Rose-grown stable, Thorn stair tower]
+  rooms: ["Queen's sewing room", Thorn stair tower]
   after: The table is bare, with cut thorn branches hanging down around it.
 - name: Pot of sweet porridge
   concept: A black pot on three legs, sweet porridge rising out of it and running over its edge without end.

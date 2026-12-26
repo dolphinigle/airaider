@@ -224,7 +224,7 @@
     "Broken village fence",
     "Cider cellar"
    ],
-   "after": "He lies in the wheelbarrow with his knees up, tied to its handles with his own scarf, looking ashamed.",
+   "after": "He lies in the wheelbarrow with his knees up, his wrists bound to its handles with his own scarf, looking ashamed.",
    "classic": "tied up in a wheelbarrow"
   },
   {
@@ -382,19 +382,19 @@
    "classic": "arsonist"
   },
   {
-   "name": "Goblin riding a pig",
-   "concept": "A saddled brown pig with a goblin messenger on its back, about to gallop off and fetch more raiders.",
+   "name": "Goblin saddling a pig",
+   "concept": "A big brown pig and a goblin messenger beside it, pulling its saddle tight to go and fetch more raiders.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "scratches its belly until it rolls over into the mud",
+     "strokes its belly until it lies down and falls asleep",
      "Work"
     ],
     [
      "Nature",
-     "turns the ground under it into the finest mud, and it lies down",
-     "Attack"
+     "feeds it herbs that make pigs sleepy, and it lies down",
+     "Work"
     ]
    ],
    "holds": [
@@ -402,9 +402,9 @@
    ],
    "rooms": [
     "Red apple orchard",
-    "Street of kicked-in doors"
+    "Burning barns"
    ],
-   "after": "The pig lies happily in a mud puddle, and the goblin sits behind it covered in mud."
+   "after": "The pig lies fast asleep with its saddle on, and the goblin sits beside it with his head in his hands."
   },
   {
    "name": "Ogre in a henhouse",

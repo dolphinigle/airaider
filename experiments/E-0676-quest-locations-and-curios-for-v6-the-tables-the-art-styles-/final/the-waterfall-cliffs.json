@@ -1,0 +1,461 @@
+{
+ "location": "The waterfall cliffs",
+ "enemy": "Southern Isles",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Cliff of many waterfalls",
+   "concept": "The foot of a steep green cliff, with a dozen thin white waterfalls coming down side by side.",
+   "ground": "Flat wet stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of water wheels",
+   "concept": "A steep stream with small bamboo water wheels turning in it, one below the other, all the way up the slope.",
+   "ground": "Short wet grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swinging bridge gorge",
+   "concept": "A deep green gorge, with a rope bridge hung with coloured pirate flags swinging in the spray between two waterfalls.",
+   "ground": "A broad rock ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "gorge with a rope bridge behind"
+  },
+  {
+   "name": "Green moss tunnel",
+   "concept": "A low round tunnel whose walls are one thick green cushion of moss, with drops hanging from it like glass beads.",
+   "ground": "Dark wet rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hidden boat cave",
+   "concept": "A tall cave whose open side is a bright curtain of falling water, with sailing boats hidden at a wooden landing.",
+   "ground": "Damp planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "cave behind a waterfall"
+  },
+  {
+   "name": "Divers' boards",
+   "concept": "A high cliff edge with long wooden boards reaching out over a round blue pool far below.",
+   "ground": "Warm flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bird nest cave",
+   "concept": "A dark cave as high as a church, with thin bamboo ladders going up to thousands of small white nests under its roof.",
+   "ground": "Dry brown earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dry waterfall",
+   "concept": "A tall smooth cliff where a waterfall used to be, over an empty round basin full of white pebbles.",
+   "ground": "Dry flat pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Upward waterfall",
+   "concept": "A cliff top where the strong sea wind blows a thin waterfall back up into the sky like white smoke.",
+   "ground": "Short windswept grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pirates' lookout hut",
+   "concept": "A round hut with a palm-leaf roof at the edge of a cliff, with ropes, signal flags and a view over many islands.",
+   "ground": "Worn wooden boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bowl of waterfalls",
+   "concept": "A huge round bowl of black cliffs, with waterfalls coming down on every side into a boiling white pool.",
+   "ground": "A wide black rock shelf",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Waterfall feast cave",
+   "concept": "A great cave with long feast tables, ship's flags and hammocks, its tall rock windows closed by blue falling water.",
+   "ground": "Swept stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Mossy treasure chest",
+   "concept": "A big treasure chest under a thick coat of wet moss, with little ferns growing out of its keyhole.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "pulls the ferns out of the lock and picks it",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the rusty lock off with a hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Bird nest cave",
+    "Dry waterfall"
+   ],
+   "after": "The mossy lid stands open, and the chest is empty.",
+   "classic": "treasure chest"
+  },
+  {
+   "name": "Water wheel with box",
+   "concept": "A bamboo water wheel in its wooden frame, as high as a person, with a small locked box jammed between its spokes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "takes one spoke out, lifts the box free and puts the spoke back",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "turns the wheel back with both arms until the box falls out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Cliff of many waterfalls",
+    "Dry waterfall"
+   ],
+   "after": "The wheel stands free in its frame, with nothing between its spokes."
+  },
+  {
+   "name": "Half-deaf hermit",
+   "concept": "A strong, bearded wolfkin man shouting a cheerful welcome through his hands, for years beside the waterfalls have made him half deaf.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "washes his ears out with warm oil, and he can hear again",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "waves him along with big, clear signs, and he understands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hidden boat cave",
+    "Cliff of many waterfalls",
+    "Green moss tunnel"
+   ],
+   "after": "He stands there beaming with a travel bag on his back and both thumbs up."
+  },
+  {
+   "name": "Rival with a flag",
+   "concept": "A dashing elf woman in spotless explorer's clothes, setting up a flag with her own face on it as if she had discovered the place.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars that the squad was here first, and she gives up",
+     "Angry"
+    ],
+    [
+     "Artistry",
+     "offers to paint her as a heroine, and ties her up while she poses",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Divers' boards",
+    "Upward waterfall"
+   ],
+   "after": "She stands tied to her own flagpole with her hands behind it, her hat over one eye, and fumes.",
+   "classic": "rival adventurer"
+  },
+  {
+   "name": "Silver thread creeper",
+   "concept": "A thick green creeper wound around a dead tree stump, its torn end full of fine threads like silver wire, stronger than steel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "combs the silver threads out and winds them on a spool",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "pulls the silver threads out with pincers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dry waterfall",
+    "Green moss tunnel"
+   ],
+   "after": "The creeper hangs limp around the stump, without a single silver thread."
+  },
+  {
+   "name": "Baskets of soup nests",
+   "concept": "Two tall baskets on a carrying pole, full of little white bird nests, which rich people love in their soup.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the clean ones that make the best soup",
+     "Work"
+    ],
+    [
+     "Survival",
+     "lays them between dry leaves, so that none of them breaks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Hidden boat cave",
+    "Swinging bridge gorge"
+   ],
+   "after": "The two baskets are empty, with a few white feathers in them."
+  },
+  {
+   "name": "Nymph with diamond comb",
+   "concept": "A beautiful water nymph with long wet blue hair, sitting on a stone and tugging at a knot with a diamond comb.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "carves her a wide wooden comb that does not pull, and she gives hers away",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her a plain wooden comb that does not pull, in exchange",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cliff of many waterfalls",
+    "Upward waterfall"
+   ],
+   "after": "She sits there humming and pulls a plain wooden comb through her smooth hair."
+  },
+  {
+   "name": "Stone of healing moss",
+   "concept": "A round stone as high as a person's waist, under a thick cushion of silver-green moss, which stops bleeding and cools every wound.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "presses the cool moss onto everyone's wounds and bandages it",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "knows this moss and ties it onto everyone's wounds with long grass",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Row of water wheels",
+    "Cliff of many waterfalls"
+   ],
+   "after": "The stone is bare and grey, with only a few green threads left on it."
+  },
+  {
+   "name": "Bamboo water cannon",
+   "concept": "A bamboo pipe as thick as a leg on a wooden stand with a pump, built by the pirates to wash visitors off the cliff.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "aims it at the pirates' own path and ties on a cord to fire it from afar",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "turns it around and ties a tripwire to it, so that the pirates wash themselves away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Pirates' lookout hut",
+    "Swinging bridge gorge"
+   ],
+   "after": "The pipe points the other way, with a thin cord tied to its pump handle."
+  },
+  {
+   "name": "Net full of boulders",
+   "concept": "A net full of heavy boulders hanging between three strong poles, its cords tearing one after another.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the torn net with thick new cord",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds the boulders up and ties new cords around them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Bird nest cave",
+    "Pirates' lookout hut"
+   ],
+   "after": "The boulders hang still between the poles, held by many thick new cords."
+  },
+  {
+   "name": "Signal kite flyer",
+   "concept": "A catfolk woman in pirate's trousers, holding up a big red kite, ready to let it fly and warn everybody on the cliffs.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows the pirates' signals and paints the sun for \"all is well\" on it",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints such a pretty sun on her kite that she forgets the alarm",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Upward waterfall",
+    "Pirates' lookout hut"
+   ],
+   "after": "She holds up the red kite with a big white sun painted on it, and smiles."
+  },
+  {
+   "name": "Horse of white foam",
+   "concept": "A wild horse made of foaming white water, rearing up and striking out with its hooves.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its wet neck and talks to it softly",
+     "Work"
+    ],
+    [
+     "Magic",
+     "calms the water it is made of with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Upward waterfall",
+    "Row of water wheels"
+   ],
+   "after": "It stands still on all four legs, made of clear, smooth blue water."
+  },
+  {
+   "name": "Fallen jungle tree",
+   "concept": "The trunk of a giant jungle tree lying across the way, thicker than a person is tall and covered with orchids.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "hacks a doorway through the trunk with an axe",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "breaks a tunnel through the rotten wood with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Row of water wheels",
+    "Divers' boards",
+    "Swinging bridge gorge"
+   ],
+   "after": "A hole like a doorway goes right through the middle of the trunk.",
+   "classic": "fallen tree"
+  }
+ ]
+}

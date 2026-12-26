@@ -1,0 +1,187 @@
+location: The hawk cliffs
+enemy: Wolfkin Tribes
+land: Mountains
+rooms:
+- name: Cliff path of perches
+  concept: A broad path cut into a sheer red cliff, with a row of tall hawk perches along its edge and blue mountains far behind.
+  ground: Flat worn rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: cliff path
+- name: Ladder crack
+  concept: A narrow crack in the cliff, with one endless ladder going up between its dark walls to a strip of sky.
+  ground: Flat grey gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Plank gallery
+  concept: A long wooden gallery hung on the cliff with beams and chains, with old feathers caught in every gap of its railing.
+  ground: Broad grey planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wall of hawk nests
+  concept: A high cliff wall with dozens of nests as big as carts, each on a wooden shelf of its own.
+  ground: A broad rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Latticed aviary
+  concept: A wide cave with a high lattice of branches across its open side, and perches hanging on ropes at every height.
+  ground: Clean yellow sand
+  cover: half covered
+  holds: [fight, curio]
+  classic: aviary
+- name: Hawk training ledge
+  concept: A round grassy ledge with a ring of tall posts, and straw hares on long lines for the hawks to catch.
+  ground: Short mountain grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hood maker's hut
+  concept: A narrow plank hut, its walls covered with hundreds of small leather hoods, little bells and thick gloves.
+  ground: Worn floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Feather cave
+  concept: A low cave with drifts of plucked feathers along its walls, brown, white and grey, as high as a person.
+  ground: Swept bare rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Streamer arch
+  concept: A natural arch of rock on a high ridge, hung with long red streamers that show the hawk-masters the wind.
+  ground: Smooth windswept stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crane ledge
+  concept: A ledge with three wooden cranes reaching out over the drop, with big wicker baskets on their ropes.
+  ground: Thick wooden beams
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of open windows
+  concept: A long timber hall against the rock, its whole back a row of tall open windows to the sky, a carved hawk above each.
+  ground: Polished pine boards
+  cover: half covered
+  holds: [fight, boss]
+- name: King hawk's perch
+  concept: A whole dead tree standing on the highest ledge as the perch of one giant hawk, with white bones heaped around its roots.
+  ground: A wide flat summit
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Purse-stealing hawk
+  concept: A sly grey hawk on a wooden perch, with six stolen purses hanging below it by their strings.
+  kind: animal
+  skills:
+  - [Animal Handling, lets it step onto one arm and takes the purses with the other hand, Work]
+  - [Ranged, "shoots through the strings, and all the purses drop", Attack]
+  holds: [gold]
+  rooms: [Plank gallery, Crane ledge]
+  after: The hawk sits on its bare perch and looks offended.
+- name: Box in a birdcage
+  concept: A tall iron birdcage on a stand, with a small locked box on the swing where the bird should be.
+  kind: thing
+  skills:
+  - [Smithing, "bends two bars apart with big tongs, and back again", Work]
+  - [Crafting, unscrews the bottom of the cage and lifts the box out, Work]
+  holds: [loot box]
+  rooms: [Latticed aviary, "Hood maker's hut"]
+  after: The swing in the cage is empty.
+- name: Catfolk hawk tamer
+  concept: A catfolk man in a hawk tamer's leather vest, sadly holding up his empty glove, for no hawk will come to a cat.
+  kind: person
+  skills:
+  - [Cooking, "fries bacon for his glove, and a hawk comes to it at last", Work]
+  - [Artistry, whistles like a hawk until one comes down to his glove, Work]
+  holds: [recruit]
+  rooms: [Hawk training ledge, Cliff path of perches]
+  after: He beams with pride, a small brown hawk sitting on his glove.
+  classic: animal tamer
+- name: Hawk mistress
+  concept: A stern wolfkin woman with hawk feathers in her hair, sitting on a stool and sewing tiny leather hoods for her hawks.
+  kind: person
+  skills:
+  - [Roguery, "sneaks up and ties a cloth over her eyes, as she does with her hawks", Walk]
+  - [Negotiation, orders a hood in her own size and asks her to try it on, Talk]
+  holds: [captive]
+  rooms: ["Hood maker's hut", Wall of hawk nests]
+  after: She sits on the stool, blindfolded and gagged with cloth, her hands tied and the tiny hoods in her lap.
+  classic: blindfold and cloth gag
+- name: Giant feather roof
+  concept: A giant hawk's striped feather, as long as a boat, tied across two tall posts as a roof, a small bench under it.
+  kind: thing
+  skills:
+  - [Athletics, lifts it down alone and carries it off on one shoulder, Work]
+  - [Crafting, undoes the ties and packs it between two long boards, Work]
+  holds: [material]
+  rooms: [Cliff path of perches, Streamer arch]
+  after: Only the two posts and the bench are left, without a roof.
+  classic: feather of a giant bird
+- name: Cart of game birds
+  concept: A handcart heaped with fat pheasants, ducks and hares that the hawks have brought home.
+  kind: thing
+  skills:
+  - [Cooking, plucks the birds and packs them with herbs, Work]
+  - [Survival, ties them into bundles and packs them in cool moss, Work]
+  holds: [goods]
+  rooms: [Feather cave, Plank gallery]
+  after: The handcart is empty except for a few loose feathers.
+- name: Cloak of hawk feathers
+  concept: A splendid cloak of a thousand hawk feathers with a golden clasp, spread on a wooden stand like two wings.
+  kind: thing
+  skills:
+  - [Tailoring, takes it down and folds it without bending a feather, Work]
+  - [Lore, knows how the old hawk-masters rolled up such cloaks, Work]
+  holds: [valuable item]
+  rooms: [Latticed aviary, "Hood maker's hut"]
+  after: The wooden stand is bare, with its two arms stretched out.
+- name: Hawk doctor's table
+  concept: A small table with tiny bandages, tiny splints and a pot of ointment, all made for hurt hawks.
+  kind: thing
+  skills:
+  - [Doctor, binds every wound with twenty tiny bandages, "Work, then all Rest"]
+  - [Tailoring, sews the tiny bandages together into big ones for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Hawk training ledge, Feather cave]
+  after: Only the empty pot and one tiny splint are left on the table.
+- name: Hawks' feeding tub
+  concept: A big wooden tub full of chopped red meat for the hawks' dinner, with a wooden shovel stuck in it.
+  kind: thing
+  skills:
+  - [Alchemy, sprinkles it with a white sleeping powder for the hawks, Work]
+  - [Nature, "sprinkles it with white poppy seeds, so that the hawks doze off", Work]
+  holds: [next fight easier]
+  rooms: [Wall of hawk nests, Crane ledge]
+  after: The meat in the tub is sprinkled all over with white.
+- name: Three wild hawks
+  concept: Three big hawks side by side on a long wooden perch, screaming, their wings spread and their claws out.
+  kind: animal
+  skills:
+  - [Intimidation, "screams back like an eagle, which all hawks fear", Angry]
+  - [Animal Handling, "strokes each one with a long feather, as hawk-masters do", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hawk training ledge, Plank gallery]
+  after: The three hawks sit quietly side by side, their wings folded and their beaks shut.
+- name: Man with a whistle
+  concept: A wolfkin man with a thick hawk glove, sitting on a barrel, a bone whistle at his lips to call all the hawks.
+  kind: person
+  skills:
+  - [Magic, turns the whistle into a carrot, Attack]
+  - [Roguery, sneaks up and swaps the whistle for a carrot, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Streamer arch, Cliff path of perches]
+  after: He sits on the barrel and stares at the carrot in his hand.
+- name: Waking hawk bones
+  concept: The standing skeleton of a giant hawk, higher than a person, snapping its beak, with cold blue light in its eyes.
+  kind: thing
+  skills:
+  - [Spirit, sends it back to its rest with a holy light, Attack]
+  - [Melee, strikes its skull so hard that the light goes out, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Ladder crack, Streamer arch]
+  after: The skeleton stands still with its head hanging, and its eyes are dark.
+- name: Ladder without rungs
+  concept: A tall ladder between two thick posts, the only way up, with nearly all of its rungs broken out.
+  kind: thing
+  skills:
+  - [Crafting, cuts new rungs and fits them in, Work]
+  - [Smithing, forges long nails and nails new rungs on, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Ladder crack, Cliff path of perches, Crane ledge]
+  after: The ladder has all its rungs again, from the bottom to the top.

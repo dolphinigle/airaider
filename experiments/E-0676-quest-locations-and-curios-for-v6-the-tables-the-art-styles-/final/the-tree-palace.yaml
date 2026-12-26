@@ -1,0 +1,185 @@
+location: The tree palace
+enemy: Elven Woods
+land: Stronghold
+rooms:
+- name: Avenue of silver trees
+  concept: A wide avenue of tall silver-barked trees, leading to a palace whose towers are living trees.
+  ground: Short soft grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Living palace gate
+  concept: A palace gate grown out of two giant trees, with white flowers along its arch and lamps in its branches.
+  ground: Flat pale stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Moss courtyard
+  concept: A round courtyard of bright green moss, with stairs of living branches winding up the trunks around it.
+  ground: Thick green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Long branch hall
+  concept: A long, high hall between two rows of trees, their branches crossing overhead like the ribs of a church.
+  ground: Smooth trimmed moss
+  cover: indoors
+  holds: [fight, curio]
+- name: Green leaf gallery
+  concept: A narrow gallery whose windows are giant thin leaves, which fill it with soft green light.
+  ground: Pale polished wood
+  cover: indoors
+  holds: [fight, curio]
+- name: Kitchen in the roots
+  concept: A low, warm kitchen between thick roots, with copper pots hanging from them and a round clay hearth.
+  ground: Packed brown earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Leaf dress room
+  concept: A round dressing room where dresses of leaves and petals grow on the branches along the wall.
+  ground: A carpet of petals
+  cover: indoors
+  holds: [fight, curio]
+- name: Garden of growing bows
+  concept: A walled garden with rows of low trees whose branches grow in the shape of bows.
+  ground: Raked pale earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Root cells
+  concept: A dark cellar with a row of small prison cells, whose bars are living roots.
+  ground: Damp dark earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Crown terrace
+  concept: An open terrace on the highest branches of the palace, with carved railings and white blossom around it.
+  ground: Smooth white planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tree throne room
+  concept: A great domed hall where two giant trees grow together into a high throne with a crown of branches.
+  ground: Golden-green moss
+  cover: indoors
+  holds: [fight, boss]
+  classic: throne room
+- name: Golden sap chamber
+  concept: A round room in the heart of the oldest tree, with golden sap glowing in its walls and filling a deep well.
+  ground: Dark red wood
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Unopened gift chest
+  concept: A grand red chest with golden lions, the gift of a human king, used by the elves as a stand for a potted fern.
+  kind: thing
+  skills:
+  - [Roguery, picks the royal lock, Work]
+  - [Smithing, knocks the lock off with a hammer and chisel, Work]
+  holds: [gold]
+  rooms: [Green leaf gallery, Long branch hall]
+  after: The lid stands open, the chest is empty, and the potted fern stands beside it.
+- name: Box in sap bowl
+  concept: A wide wooden bowl on a root foot, full of thick golden sap, with the lid of a small box just sticking out.
+  kind: thing
+  skills:
+  - [Athletics, pulls the box out of the sticky sap with both hands, Work]
+  - [Alchemy, thins the sap with a few drops and lifts the box out, Work]
+  holds: [loot box]
+  rooms: [Moss courtyard, Kitchen in the roots]
+  after: The bowl is full of smooth golden sap with nothing in it.
+- name: Mossy palace guard
+  concept: "An elf man in silver armour who has stood guard so long that moss covers his shoulders and a bird's nest his helmet."
+  kind: person
+  skills:
+  - [Leadership, "gives him the order he has waited years for: at ease", Talk]
+  - [Negotiation, offers him a job in which he may move, Talk]
+  holds: [recruit]
+  rooms: [Living palace gate, Moss courtyard]
+  after: "He stretches both arms with a happy yawn, the moss shaken off and the bird's nest set down beside him."
+- name: Traitor with secret plans
+  concept: "A human nobleman in a red coat at a small table, spreading out his own king's war plans to sell them to the elves."
+  kind: person
+  skills:
+  - [Intimidation, roars his name and his crime so loudly that he gives up, Angry]
+  - [Spirit, "reminds him of his holy oath, and he holds out his hands in shame", Talk]
+  holds: [captive]
+  rooms: [Green leaf gallery, Leaf dress room]
+  after: He stands there glumly with his hands roped in front of him and his own rolled-up plan stuck in his mouth.
+  classic: traitor; roped hands
+- name: Blooming antlers
+  concept: A pair of huge shed antlers on a mossy rock, with white flowers growing on every tip.
+  kind: thing
+  skills:
+  - [Survival, frees them from the moss and ties them up for carrying, Work]
+  - [Crafting, saws them into pieces without shaking off a single flower, Work]
+  holds: [material]
+  rooms: [Avenue of silver trees, Crown terrace]
+  after: The mossy rock is bare, with a few white petals on it.
+- name: Rolls of moss carpet
+  concept: A wooden barrow piled high with rolls of thick green moss carpet, little flowers growing in it.
+  kind: thing
+  skills:
+  - [Artistry, picks out the rolls with the prettiest flower patterns, Work]
+  - [Nature, "waters the rolls, so that they stay green on the way", Work]
+  holds: [goods]
+  rooms: [Long branch hall, Living palace gate]
+  after: The wooden barrow is empty except for a few crumbs of earth.
+- name: Magic bow
+  concept: A white bow glowing like the moon, held fast by two wooden hands that grow out of a tree stump.
+  kind: thing
+  skills:
+  - [Ranged, "draws it in one smooth pull, and the hands let go for a true archer", Work]
+  - [Magic, opens the wooden hands with a spell, Attack]
+  holds: [valuable item]
+  rooms: [Crown terrace, Avenue of silver trees]
+  after: The two wooden hands are open and empty.
+  classic: magic bow
+- name: Cabbage soup bowl
+  concept: A huge green soup bowl shaped like a cabbage, full of steaming soup, with a ladle and small bowls around it.
+  kind: thing
+  skills:
+  - [Cooking, seasons the soup and fills a bowl for everyone, "Work, then all Rest"]
+  - [Doctor, adds strengthening herbs and fills a bowl for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Kitchen in the roots, Long branch hall]
+  after: The cabbage bowl is scraped clean, and the small bowls are empty.
+- name: Drinking palace root
+  concept: A thick living root of the palace with its end in a big silver tub, drinking the water in long gulps.
+  kind: thing
+  skills:
+  - [Alchemy, "stirs a sleeping potion into the water, so that the palace will not help the wardens", Work]
+  - [Cooking, "pours strong wine into the water, so that the palace will not help the wardens", Work]
+  holds: [next fight easier]
+  rooms: [Root cells, Kitchen in the roots]
+  after: The tub is empty, and the root lies curled up beside it, fast asleep.
+- name: Tree of knife leaves
+  concept: A small tree with leaves of thin sharp steel, rattling and ready to throw them at whoever comes near.
+  kind: thing
+  skills:
+  - [Melee, knocks the leaves off from behind a shield, Attack]
+  - [Smithing, cuts the leaves off with long tin shears, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Garden of growing bows, Moss courtyard]
+  after: The tree is bare, and its steel leaves lie in a heap at its foot.
+- name: Prophet of doom
+  concept: A pale elf woman in a white veil, pointing at the squad and telling in old verses how they will all fall.
+  kind: person
+  skills:
+  - [Artistry, makes up a last verse so silly that she has to laugh, Work]
+  - [Lore, "knows the last verse that she left out, in which the squad wins", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Root cells, Garden of growing bows]
+  after: Her finger is lowered, and she hides an embarrassed smile behind her other hand.
+- name: White palace wolf
+  concept: "The Elder's white wolf on a big moss cushion, with a silver collar, its teeth bared and its fur on end."
+  kind: animal
+  skills:
+  - [Animal Handling, "turns away and yawns, until it feels safe and lies down too", Work]
+  - [Intimidation, growls back even deeper until it gives in, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Crown terrace, Living palace gate, Leaf dress room]
+  after: It lies on the moss cushion with its head on its paws.
+- name: Steward and muddy boots
+  concept: "A stern elf man in green silk, barring the way with one arm and pointing down at the squad's muddy boots with the other."
+  kind: person
+  skills:
+  - [Tailoring, "sews soft socks over everyone's boots", Work]
+  - [Negotiation, promises him that everybody will walk on tiptoe, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Moss courtyard, Long branch hall, Leaf dress room]
+  after: He has stepped aside with a small bow, and one hand shows the way.

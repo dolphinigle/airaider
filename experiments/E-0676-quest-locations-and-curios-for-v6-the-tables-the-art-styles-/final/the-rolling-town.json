@@ -1,0 +1,459 @@
+{
+ "location": "The rolling town",
+ "enemy": "Orc Horde",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Between the giant wheels",
+   "concept": "The shadowy space under a rolling town, with iron wheels as high as houses and axles as thick as trees.",
+   "ground": "Flat dusty plain",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lowered iron ramp",
+   "concept": "A wide iron ramp let down from the gate of a huge iron-plated wagon, with smoking chimneys above it.",
+   "ground": "Grass and wheel tracks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rattling iron street",
+   "concept": "A crooked street of iron-plated huts on a long wagon, with washing lines, lanterns and leaning stovepipes.",
+   "ground": "Riveted iron plates",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tannery wagon",
+   "concept": "An open wagon with round vats of brown brew, and rows of wet hides hanging from its beams.",
+   "ground": "Stained wet planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tannery"
+  },
+  {
+   "name": "Drivers' deck",
+   "concept": "The front deck of a giant wagon, with reins as thick as ropes, brass horns and an endless yellow plain ahead.",
+   "ground": "Thick iron-edged boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Axle room",
+   "concept": "A low hot room with a huge wooden axle running through it, between tubs of grease and glowing lamps.",
+   "ground": "Oily iron floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iron roof walk",
+   "concept": "A row of patched iron roofs with smoking chimneys and shaky railings, high above the plain.",
+   "ground": "A flat iron roof",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bathtub turnip garden",
+   "concept": "A green garden on a wagon, with turnips, cabbages and beans growing in old bathtubs, shields and helmets.",
+   "ground": "Mossy wooden deck",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swaying market square",
+   "concept": "A market square on the widest wagon, with iron stalls on chains and a tall pole of lanterns, all hanging at a slant.",
+   "ground": "Broad worn planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bridge between wagons",
+   "concept": "The gap between two giant wagons, with a swinging chain bridge across it and the plain far below.",
+   "ground": "A wagon's broad iron edge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Warchief's iron house",
+   "concept": "An iron castle on twenty wheels, with a giant ox skull as its front and red banners on its chimneys.",
+   "ground": "Dry flattened grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall in the wheel",
+   "concept": "A round iron hall inside a gigantic wheel, its spokes rising like pillars around a throne of shields.",
+   "ground": "Polished iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Rolling barrel of gold",
+   "concept": "A barrel lying on its side, rolling to and fro as the town sways, gold coins falling out of a crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes it as it rolls past",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots its hoops off as it rolls past, and it falls apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Axle room",
+    "Tannery wagon"
+   ],
+   "after": "Only a heap of broken barrel wood and two iron hoops are left."
+  },
+  {
+   "name": "Pigs on a box",
+   "concept": "Three fat pigs asleep in a heap, the corner of a small iron box looking out from under them.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Cooking",
+     "lures them off with a pan of buttered turnips",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "scratches their backs until they roll over, and gives them turnips",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bathtub turnip garden",
+    "Between the giant wheels"
+   ],
+   "after": "The three pigs lie side by side and munch turnips, and the box is gone.",
+   "classic": "pigs"
+  },
+  {
+   "name": "Tired postman",
+   "concept": "An elf man in a dusty postman's coat, rubbing his sore feet, for this town always rolls on before he can deliver his letters.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "rubs an ointment on his sore feet",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers him a horse, so that no address can roll away from him again",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Lowered iron ramp",
+    "Rattling iron street"
+   ],
+   "after": "He stands up straight with a big smile, his old boots hung over his shoulder and his letter bag on his back."
+  },
+  {
+   "name": "Slave-catcher with a net",
+   "concept": "An orc woman in black iron with a net over her shoulder, leaning on a big spare wagon wheel and picking her teeth.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays the helpless runaway, and ties her up when she comes close",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to sit down and stretch out her arms",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Swaying market square",
+    "Bridge between wagons"
+   ],
+   "after": "She sits against the wheel with her own net over her head, her arms spread and her wrists roped to the spokes.",
+   "classic": "tied to a wagon wheel"
+  },
+  {
+   "name": "Giant beast shoe",
+   "concept": "An iron shoe of a war beast, as high as a person, with a thick edge of shining blue star metal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the blue edge off with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the blue metal off with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Drivers' deck",
+    "Between the giant wheels"
+   ],
+   "after": "The shoe is only dull brown iron now, its blue edge gone."
+  },
+  {
+   "name": "Pile of tanned hides",
+   "concept": "A pile of tanned hides on a wooden sledge, red, black and spotted, as high as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks out the soft ones and rolls them up",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lets a fresh wind blow the stink out of them, and rolls them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Swaying market square",
+    "Lowered iron ramp"
+   ],
+   "after": "The wooden sledge is empty, with one small scrap of leather on it.",
+   "classic": "hides"
+  },
+  {
+   "name": "Hen in a golden cage",
+   "concept": "A fat speckled hen sitting proudly in a golden birdcage with rubies on its bars.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lures her out with corn and takes the cage",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "lifts the cage up so softly that she does not notice",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Iron roof walk",
+    "Swaying market square"
+   ],
+   "after": "The hen sits on a bare heap of straw, as proud as before, and the golden cage is gone."
+  },
+  {
+   "name": "Warm chimney bench",
+   "concept": "A fat iron stovepipe coming up through the floor, with a round bench of sheepskins and pillows around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "stokes the fire and lets everyone warm up and sleep",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "binds everyone's wounds and wraps them in warm sheepskins",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Iron roof walk",
+    "Axle room"
+   ],
+   "after": "The stovepipe is cold, and the sheepskins and pillows are flat and crumpled."
+  },
+  {
+   "name": "Town brake lever",
+   "concept": "An iron lever twice as high as a person with a red handle, the brake for the whole rolling town.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls it with full force, and all the guards fall over",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "oils the joint and pulls it, and all the guards fall over",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Drivers' deck",
+    "Bridge between wagons"
+   ],
+   "after": "The lever is pulled all the way down, and thin smoke rises from its foot."
+  },
+  {
+   "name": "Red-hot axle",
+   "concept": "An iron axle turning between two thick posts, so fast that it glows red and spits burning grease.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes a cool oil that does not burn and pours it on",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools it with a frost spell and lets clean oil run over it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Bridge between wagons",
+    "Tannery wagon"
+   ],
+   "after": "The axle turns slowly and quietly, black and shining with clean oil."
+  },
+  {
+   "name": "Orc at a speaking pipe",
+   "concept": "An orc woman bending down to the funnel of a tall brass speaking pipe, about to warn the whole rolling town.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her a share of the loot for her silence",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "gives her a toffee so sticky that she cannot open her mouth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rattling iron street",
+    "Bathtub turnip garden"
+   ],
+   "after": "She leans against the pipe and smiles, her mouth shut tight and one finger on her lips."
+  },
+  {
+   "name": "Kicking draft beast",
+   "concept": "A woolly beast as big as a cart in a wooden yoke, showing its back and kicking out with both hind legs.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "brings it the sweet grass that it has been longing for",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "comes to it from the front with grass and calm words",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Drivers' deck",
+    "Lowered iron ramp"
+   ],
+   "after": "It stands still in its yoke and chews a big bundle of green grass."
+  },
+  {
+   "name": "Gate without a crank",
+   "concept": "An iron shutter gate between two posts, closed to the ground, a square hole in its gear where the crank should be.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "makes a new crank from an axe handle and winds it up",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "hammers an axe handle to fit the gear and winds it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Lowered iron ramp",
+    "Bridge between wagons",
+    "Rattling iron street"
+   ],
+   "after": "The shutter is rolled up to the top, and a wooden handle sticks in the gear."
+  }
+ ]
+}

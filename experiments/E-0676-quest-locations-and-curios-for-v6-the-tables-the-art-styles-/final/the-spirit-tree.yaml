@@ -40,7 +40,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Green leaf tunnel
-  concept: A tunnel of overlapping leaves as big as sails, bright green with the sunlight shining through them.
+  concept: A tunnel of overlapping leaves as big as sails, bright green with the light shining through them.
   ground: Smooth green bark
   cover: half covered
   holds: [fight, curio]
@@ -90,7 +90,7 @@ curios:
   - [Nature, "strokes the stalk until the leaf uncurls and pours the coins out", Work]
   - [Athletics, bends the stalk down and shakes the coins out, Work]
   holds: [gold]
-  rooms: [Broad branch road, Green leaf tunnel]
+  rooms: [Broad branch road, Pool in the fork]
   after: The leaf stands straight up on its stalk, flat and empty.
 - name: Bird on a box
   concept: A fat blue bird as big as a goose, brooding on a small locked box in a nest of straw.
@@ -117,7 +117,7 @@ curios:
   - [Tailoring, picks the seeds out and winds the wool into thick balls, Work]
   - [Survival, stuffs the wool into sacks until not one more flake fits, Work]
   holds: [goods]
-  rooms: [Bridge between branches, White blossom branches]
+  rooms: [Bridge between branches, Green leaf tunnel]
   after: The brown pod stands open and empty, with a few white flakes on its edges.
 - name: Magpie's shiny nest
   concept: A big magpie in a round nest full of spoons, keys and buttons, with a golden crown set with jewels among them.

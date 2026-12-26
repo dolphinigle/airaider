@@ -205,7 +205,7 @@
   },
   {
    "name": "False king",
-   "concept": "A smug man in a curtain for a cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes.",
+   "concept": "A smug man in a curtain cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes.",
    "kind": "person",
    "skills": [
     [
@@ -274,8 +274,8 @@
     "goods"
    ],
    "rooms": [
-    "Ivy courtyard",
-    "Castle orchard"
+    "Castle hill",
+    "Ivy courtyard"
    ],
    "after": "The tree still grows out of the wagon, without a single apple."
   },
@@ -426,7 +426,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Ivy courtyard",
+    "Castle orchard",
     "Ivy chapel"
    ],
    "after": "The ivy lies tightly around its column, and the dagger lies on the ground."

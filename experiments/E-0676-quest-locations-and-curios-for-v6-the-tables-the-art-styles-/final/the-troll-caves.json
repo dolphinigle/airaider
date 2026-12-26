@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Trolls' river bridge",
-   "concept": "A black river rushing through a deep cave, with a crooked bridge of giant stone blocks further back.",
+   "name": "Trolls' river",
+   "concept": "A black river rushing through a deep cave, with two giant stone bridge posts in the water and no bridge on them.",
    "ground": "A broad gravel bank",
    "cover": "indoors",
    "holds": [
@@ -249,7 +249,7 @@
    ],
    "rooms": [
     "Cave of stone trolls",
-    "Trolls' river bridge"
+    "Trolls' river"
    ],
    "after": "The big stone arm is grey and hollow, without one crystal in it."
   },
@@ -400,7 +400,7 @@
    ],
    "rooms": [
     "Skittles cave",
-    "Trolls' river bridge"
+    "Trolls' river"
    ],
    "after": "He sits on his boulder with a huge, proud grin."
   },
@@ -450,8 +450,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Trolls' river bridge",
-    "Cave mouth with giant socks",
+    "Trolls' river",
     "Trolls' bath cave"
    ],
    "after": "The little bridge stands on the ground again, and he sits beside it and waves everybody across.",

@@ -1,0 +1,186 @@
+location: The petrified forest
+enemy: Elven Woods
+land: Wastes
+rooms:
+- name: Field of stone stumps
+  concept: A wide dry plain covered with hundreds of flat grey stone tree stumps, like round tables in an enormous empty inn.
+  ground: Dusty flat earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Last standing stone trees
+  concept: A grove of tall grey stone trees that still stand upright, with every stone leaf in its place.
+  ground: Pale dry sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: petrified forest
+- name: Rainbow logs
+  concept: Huge broken stone logs lying across the plain, their broken ends shining red, blue and yellow.
+  ground: Small coloured gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Striped hills
+  concept: Round bare hills striped in purple, white and red, with a few stone roots sticking out of them.
+  ground: Cracked dry clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone log gully
+  concept: A deep dry gully with a giant stone log lying across it like a bridge.
+  ground: A flat rocky edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crystal-lined log
+  concept: The inside of a hollow stone log as wide as a street, its walls covered with honey-yellow crystals.
+  ground: Smooth coloured stone
+  cover: indoors
+  holds: [fight, curio]
+- name: "Basilisk's hollow"
+  concept: A dusty hollow in front of a dark den, with stone deer, stone wolves and stone birds standing all around.
+  ground: Bare trampled dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Green awning camp
+  concept: "The wardens' desert camp, with leaf-green awnings stretched between stone stumps over low beds and mats."
+  ground: Sand and woven mats
+  cover: half covered
+  holds: [fight, curio]
+- name: Drifts of stone leaves
+  concept: A wide dip with high drifts of thin stone leaves at its edges, red and gold like a frozen autumn.
+  ground: Flat swept rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the stone roots
+  concept: A high hollow under the upturned roots of a fallen stone tree, which spread overhead like a broken roof.
+  ground: Dry red earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Great stone tree
+  concept: A single stone tree as high as a mountain, standing alone on the plain with bare spreading branches.
+  ground: Flat grey rock
+  cover: outdoors
+  holds: [fight, boss]
+- name: Temple in the log
+  concept: A long temple cut into the biggest stone log, with sunlight glowing red and blue through its thin walls.
+  ground: Polished striped stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Stone money bag
+  concept: "A fat money bag, as high as a person's hip, turned to stone, with gold coins shining through a crack."
+  kind: thing
+  skills:
+  - [Melee, smashes it open with a hammer, Attack]
+  - [Mining, splits it along the crack with a pickaxe, Work]
+  holds: [gold]
+  rooms: [Field of stone stumps, Drifts of stone leaves]
+  after: The stone bag lies in two hollow halves, and the gold is gone.
+- name: Stone bear with box
+  concept: A bear turned to stone on its hind legs, hugging the small locked box that it had just stolen.
+  kind: thing
+  skills:
+  - [Smithing, files off its stone claws and slides the box out, Work]
+  - [Crafting, works the box out with wedges and a little oil, Work]
+  holds: [loot box]
+  rooms: [Last standing stone trees, Under the stone roots]
+  after: The stone bear stands there hugging nothing but air.
+- name: Stone wolfkin warrior
+  concept: A wolfkin woman turned to stone, crouching behind her shield with only her curious eyes looking over its edge.
+  kind: person
+  skills:
+  - [Spirit, calls the life back into the stone with a holy light, Attack]
+  - [Doctor, rubs a softening ointment into the stone until it is skin again, Work]
+  holds: [recruit]
+  rooms: ["Basilisk's hollow", Rainbow logs]
+  after: She stands there alive and laughing in a cloud of grey dust, her shield on her back.
+  classic: person turned to stone
+- name: Blindfolded warden
+  concept: An elf woman in leaf-green leather on guard beside a stone block, her own eyes covered with a cloth against the basilisk.
+  kind: person
+  skills:
+  - [Roguery, creeps up without a sound and snaps the irons shut, Walk]
+  - [Leadership, orders her in the voice of her captain to hold out both hands, Talk]
+  holds: [captive]
+  rooms: [Stone log gully, Last standing stone trees]
+  after: She sits against the stone block, the cloth still over her eyes, her wrists in irons and one ankle chained to the block.
+- name: Rainbow stone stump
+  concept: A thick stump of stone wood, its broken top glittering red, blue and gold like a heap of jewels.
+  kind: thing
+  skills:
+  - [Mining, breaks the glittering top off with a pickaxe, Work]
+  - [Crafting, saws the glittering top into thin slices, Work]
+  holds: [material]
+  rooms: [Striped hills, Under the stone roots]
+  after: Only a dull grey stump is left, with a flat top.
+  classic: petrified wood
+- name: Rack of stone plates
+  concept: A wooden rack full of dinner plates cut from stone logs, each with thin rings in all colours.
+  kind: thing
+  skills:
+  - [Tailoring, "wraps every plate in soft cloth, so that none breaks", Work]
+  - [Lore, knows which colours are the rarest and takes those plates, Work]
+  holds: [goods]
+  rooms: [Field of stone stumps, Green awning camp]
+  after: The wooden rack is empty except for one broken plate.
+- name: Stone picnic
+  concept: A folding table with a tablecloth, bread and cheese all turned to stone, and a golden goblet stuck fast among them.
+  kind: thing
+  skills:
+  - [Alchemy, softens the stone around the goblet with hot vinegar, Work]
+  - [Athletics, twists the goblet loose with both hands, Work]
+  holds: [valuable item]
+  rooms: [Stone log gully, Drifts of stone leaves]
+  after: The stone picnic has a round hole where the goblet was.
+- name: Sun-hot frying stone
+  concept: A round slice of stone log on three rocks, so hot from the sun that a dozen eggs are frying on it.
+  kind: thing
+  skills:
+  - [Cooking, seasons the eggs and serves everyone, "Work, then all Rest"]
+  - [Survival, fries strips of dried meat with the eggs for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Striped hills, Rainbow logs]
+  after: The stone is empty, with a heap of broken eggshells beside it.
+- name: "Wardens' water barrel"
+  concept: "The wardens' only water barrel, standing on a wooden trestle in the desert, with a row of cups beside it."
+  kind: thing
+  skills:
+  - [Survival, "pulls out the plug, so that the wardens have to fight thirsty", Work]
+  - [Ranged, "shoots a hole in it, so that the wardens have to fight thirsty", Attack]
+  holds: [next fight easier]
+  rooms: [Green awning camp, Stone log gully]
+  after: The barrel is empty, with one last drop at its bottom and the earth below it dark and wet.
+- name: Angry stone squirrel
+  concept: A living squirrel of grey stone, as big as a dog, throwing stone acorns from a high heap in all directions.
+  kind: animal
+  skills:
+  - [Magic, sends it to sleep with a spell, Attack]
+  - [Artistry, hums a soft song until it falls asleep, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Drifts of stone leaves, Rainbow logs, Crystal-lined log]
+  after: It sleeps curled up on its heap of stone acorns with its tail over its nose.
+- name: Warden with ringing stones
+  concept: An elf man in leaf-green leather behind a frame of hanging stone bars, two hammers raised to ring the alarm.
+  kind: person
+  skills:
+  - [Artistry, plays so much better on the stones that he lays his hammers down, Work]
+  - [Intimidation, roars at him to drop the hammers, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Green awning camp, Striped hills]
+  after: He stands behind the stones with empty hands, and both hammers lie on the ground.
+- name: Green basilisk
+  concept: "A big green lizard with a red rooster's comb, its yellow eyes wide open and glowing to turn somebody to stone."
+  kind: animal
+  skills:
+  - [Animal Handling, walks up to it backwards and ties a cloth over its eyes, Work]
+  - [Tailoring, quickly sews a nightcap and throws it over its eyes, Work]
+  holds: ["danger: one injury"]
+  rooms: ["Basilisk's hollow", Crystal-lined log]
+  after: It lies curled up with a thick cloth over its eyes, fast asleep.
+  classic: basilisk
+- name: Stone thorn hedge
+  concept: A high, thick thorn hedge turned to grey stone, standing between two stone stumps and blocking the way.
+  kind: thing
+  skills:
+  - [Mining, breaks a passage through it with a pickaxe, Work]
+  - [Melee, smashes a passage through it with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Stone log gully, Last standing stone trees, "Basilisk's hollow"]
+  after: There is a wide gap in the middle of the hedge, with a few stone thorns on the ground.

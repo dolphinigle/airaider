@@ -55,7 +55,7 @@
   },
   {
    "name": "False picnic",
-   "concept": "A sunny glade with a laid table, soft cushions and lanterns, and a net as big as a house hidden in the branches above.",
+   "concept": "A small glade with a laid table, soft cushions and lanterns, and a net as big as a house hidden in the branches above.",
    "ground": "Short soft grass",
    "cover": "outdoors",
    "holds": [
@@ -253,7 +253,7 @@
    "after": "The old stump is bare, with a few green leaves at its foot."
   },
   {
-   "name": "Pedlar's cart in a net",
+   "name": "Netted pedlar's cart",
    "concept": "A pedlar's handcart full of pans, lamps, brushes and ribbons, with a big net thrown over it.",
    "kind": "thing",
    "skills": [
@@ -348,7 +348,7 @@
    ],
    "rooms": [
     "Field of pits",
-    "Cage wagon road"
+    "Barred cave"
    ],
    "after": "The crate is empty except for one broken trap."
   },
@@ -372,7 +372,6 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Birches with nets",
     "False picnic",
     "Tree of caught things"
    ],
@@ -451,8 +450,7 @@
    ],
    "rooms": [
     "Cage wagon road",
-    "Field of pits",
-    "Funnel of fences"
+    "Field of pits"
    ],
    "after": "There is a wide gap in the middle of the fence, with loose branches on the ground."
   }

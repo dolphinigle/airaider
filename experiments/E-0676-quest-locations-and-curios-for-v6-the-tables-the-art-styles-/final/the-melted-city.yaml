@@ -77,7 +77,7 @@ curios:
   concept: A brick fireplace with its chimney, standing all alone, a small iron box looking out behind a loose brick.
   kind: thing
   skills:
-  - [Crafting, takes the bricks around the box out one by one, Work]
+  - [Crafting, "knocks the loose brick out with a chisel, and takes the box", Work]
   - [Lore, "knows that people hid their savings there, and finds the right brick", Work]
   holds: [loot box]
   rooms: [Row of open houses, Ash park]

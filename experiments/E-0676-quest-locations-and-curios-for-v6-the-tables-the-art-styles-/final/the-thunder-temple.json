@@ -1,0 +1,459 @@
+{
+ "location": "The thunder temple",
+ "enemy": "Northern Jarldom",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Lightning-struck wood",
+   "concept": "A path through a wood of tall pines, every one of them split and blackened by lightning.",
+   "ground": "Charred earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon post gate",
+   "concept": "A gate of two huge black posts carved as dragons, their heads meeting high above the way.",
+   "ground": "Flat dark slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hill of iron rods",
+   "concept": "A bare hill planted with hundreds of iron rods as tall as masts, small blue sparks on their tips.",
+   "ground": "Short scorched grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grove of little hammers",
+   "concept": "Old oak trees with thousands of little iron hammers hanging from their branches on red cords.",
+   "ground": "Mossy ground",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Temple front",
+   "concept": "A tall black wooden temple with roof upon steep roof, and a dragon head on every gable.",
+   "ground": "Wet black flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rain court",
+   "concept": "A small inner court where rainwater pours from the mouths of wooden dragons into a long stone basin.",
+   "ground": "Worn wet stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Drum hall",
+   "concept": "A wide hall with a row of drums as high as houses, their hides painted with red lightning.",
+   "ground": "Springy pine boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Thunder chariot shed",
+   "concept": "A high shed around the thunder god's giant bronze chariot, with harness for two goats as big as elephants.",
+   "ground": "Earth and straw",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Storm bottle store",
+   "concept": "A narrow room with shelves up to the roof, full of bottles in which small storms flicker blue and violet.",
+   "ground": "Thick cork mats",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Copper passage",
+   "concept": "A long narrow black corridor with bright copper bands along its walls, small sparks running down them.",
+   "ground": "Dry dark planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of the iron hammer",
+   "concept": "A dark hall as high as the temple itself, with an iron hammer as big as a ship standing at its end.",
+   "ground": "Cracked stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Temple roof in the storm",
+   "concept": "A broad platform high between black dragon gables, under a whirl of storm clouds that never stops flashing.",
+   "ground": "Wet tarred boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Sparking helmet of coins",
+   "concept": "A giant's iron helmet standing upside down, full of gold coins, with blue sparks jumping all over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "scoops the coins out with a long wooden spoon, for sparks do not run through wood",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "leads the sparks into the ground with an iron chain, then empties the helmet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Hill of iron rods",
+    "Temple front"
+   ],
+   "after": "The giant helmet stands there empty and dark."
+  },
+  {
+   "name": "Drum with a box",
+   "concept": "A big drum on its side with a tear in its hide, a small locked box to be seen inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls out the pegs that hold the hide and folds it back",
+     "Work"
+    ],
+    [
+     "Melee",
+     "slits the hide open with one cut",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Copper passage",
+    "Thunder chariot shed"
+   ],
+   "after": "The hide hangs from the drum in one loose flap, and the inside is empty."
+  },
+  {
+   "name": "Woman struck by lightning",
+   "concept": "A dazed woman in smoking leather armour, sitting on a stone with every hair standing on end and a bent sword.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "puts a cool ointment on her burns and makes her drink",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "says that somebody so hard to kill belongs in the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Lightning-struck wood",
+    "Hill of iron rods"
+   ],
+   "after": "She sits there with a wild grin and one fist up, her hair still standing on end."
+  },
+  {
+   "name": "Thunder priestess at rest",
+   "concept": "A priestess with lightning painted on her face, sitting on a stool beside her wooden yoke and two full buckets of rainwater.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and lays the yoke over her shoulders before she can turn round",
+     "Walk"
+    ],
+    [
+     "Magic",
+     "speaks to her in a voice of thunder, and she obeys and puts the yoke on herself",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Rain court",
+    "Temple front"
+   ],
+   "after": "She sits there furious, the yoke across her shoulders and both her wrists tied to it, the buckets tipped over.",
+   "classic": "wooden yoke"
+  },
+  {
+   "name": "Lightning in a bottle",
+   "concept": "A fat green bottle as high as a person's waist in a wooden rack, a small bolt of lightning racing round in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "seals the loose cork with thick wax and takes the bottle",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "presses the jumping cork down and carries the bottle off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Rain court",
+    "Copper passage"
+   ],
+   "after": "The wooden rack is empty.",
+   "classic": "lightning in a bottle"
+  },
+  {
+   "name": "Priests' raincoats",
+   "concept": "A wooden coat stand hung with oiled leather raincoats and wide hats, still dripping.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "patches the torn ones and folds them all up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rubs them dry with wax, so that they do not go mouldy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Storm bottle store",
+    "Thunder chariot shed"
+   ],
+   "after": "The coat stand is bare, with a small puddle under it."
+  },
+  {
+   "name": "Hammer for the worthy",
+   "concept": "A silver war hammer on a block of stone, its handle worn smooth by thousands of hands that could not lift it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "kneels down with a pure heart, and it is suddenly light",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the tiny writing on the handle and swears its oath",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Drum hall",
+    "Temple front"
+   ],
+   "after": "The stone block is bare, with a dent where the hammer lay.",
+   "classic": "hammer that only the worthy can lift"
+  },
+  {
+   "name": "Pilgrims' rain shelter",
+   "concept": "A little wooden roof on four posts with a bench under it, thick blankets and a steaming jug of milk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "gets everyone dry and warm under the blankets",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "stirs healing herbs into the hot milk in the jug and pours it out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Lightning-struck wood",
+    "Grove of little hammers"
+   ],
+   "after": "The blankets lie in a heap on the bench, and the jug is upside down."
+  },
+  {
+   "name": "Great bronze war horn",
+   "concept": "A curved bronze war horn, taller than a person, standing in a stone foot, its mouth shaped like a dragon's head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays an old battle song on it that gives everyone courage",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "has enough breath to blow it, and everyone feels its strength",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Dragon post gate",
+    "Drum hall"
+   ],
+   "after": "The dragon's mouth of the horn glows gold, and its eyes are lit.",
+   "classic": "war horn"
+  },
+  {
+   "name": "Goat with sparking horns",
+   "concept": "A bronze goat as big as a horse, lightning jumping between its long horns and out to all sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hooks a copper wire to its horns with long tongs",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots an arrow with a copper wire over its horns and into the ground",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Grove of little hammers",
+    "Thunder chariot shed"
+   ],
+   "after": "A copper wire leads from its horns down into the ground, and there is not one spark left."
+  },
+  {
+   "name": "Storm-calling priest",
+   "concept": "An old priest with a wild grey beard, both arms stretched up to the sky, sparks on all his fingertips.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "calms the wind and the clouds, so that nothing answers him",
+     "Attack"
+    ],
+    [
+     "Negotiation",
+     "asks him whether his god really has time for this today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dragon post gate",
+    "Hill of iron rods"
+   ],
+   "after": "He looks upwards with a puzzled face and shrugs with empty hands."
+  },
+  {
+   "name": "Shield-biting warrior",
+   "concept": "A wild warrior in a wolf skin with rolling eyes, biting the edge of his own shield and growling.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "gives him a ham, which is much nicer to bite",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "bites a shield too, and growls even louder",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Grove of little hammers",
+    "Storm bottle store"
+   ],
+   "after": "He sits there quietly with the chewed shield on his knees, looking a little ashamed."
+  },
+  {
+   "name": "Door with a hammer bolt",
+   "concept": "A black double door in its frame, held shut by an iron bolt shaped like a hammer and as heavy as a horse.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the bolt out of its hooks with both arms",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the hooks off the door, and the bolt falls down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Copper passage",
+    "Rain court",
+    "Dragon post gate"
+   ],
+   "after": "Both doors stand wide open, with the great bolt lying on the ground."
+  }
+ ]
+}

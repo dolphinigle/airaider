@@ -1,0 +1,460 @@
+{
+ "location": "The lost woods",
+ "enemy": "Elven Woods",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Leaning tree gate",
+   "concept": "Two giant grey trees leaning together like a gateway, with white mist and countless trunks just like them behind.",
+   "ground": "A trodden forest path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Signpost crossroads",
+   "concept": "An open crossing of five forest paths, with a tall old signpost whose dozen arms point every way.",
+   "ground": "Trampled bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "crossroads with a signpost"
+  },
+  {
+   "name": "Rows of equal trees",
+   "concept": "Giant trunks standing in long straight rows like the pillars of a church, each exactly like the next, fading into mist.",
+   "ground": "Short dark moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ring of arrow stones",
+   "concept": "A round clearing with a ring of tall white stones, each carved with an arrow that points to the next one.",
+   "ground": "Short grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moss-covered tents",
+   "concept": "A clearing full of tents from many different years, the oldest nearly swallowed by moss and ferns.",
+   "ground": "Soft forest earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mist-filled hollow",
+   "concept": "A wide hollow full of thick white mist, with only the tops of a few old signposts sticking out of it.",
+   "ground": "A flat mossy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Archers' lookout trees",
+   "concept": "Three giant trunks with wooden steps winding around them, up to small archers' platforms with leaf-green roofs.",
+   "ground": "Dry fallen leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trees of lost lanterns",
+   "concept": "A dark part of the forest where hundreds of lost travellers' lanterns hang from low branches, many still burning.",
+   "ground": "Dark bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Split giant tree",
+   "concept": "The inside of a giant tree split open like a high, narrow tent, with a footpath leading out at the back.",
+   "ground": "Dry wood dust",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wardens' root room",
+   "concept": "A low round room under a tree, with roots for a ceiling, green cloaks on hooks and beds of moss.",
+   "ground": "Packed brown earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Meeting place of trees",
+   "concept": "A wide clearing where giant trees stand in a ring on their root feet, leaning towards each other as if they were whispering.",
+   "ground": "Smooth bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Loom of mist",
+   "concept": "A wooden loom as high as a house between two grey trees, weaving white mist into long sheets that drift away into the forest.",
+   "ground": "Flat white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Post with nailed coins",
+   "concept": "An old wooden post covered with gold coins that a rich traveller nailed on, one each time he came past it again.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "levers the coins off with the tip of a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the coins loose with hard hammer blows",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Rows of equal trees",
+    "Split giant tree"
+   ],
+   "after": "The old post is bare and full of small nail holes."
+  },
+  {
+   "name": "Tree around a box",
+   "concept": "A crooked little tree that has grown around a small locked box and holds it tightly in its trunk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "bends the trunk open with both arms and pulls the box out",
+     "Work"
+    ],
+    [
+     "Melee",
+     "splits the trunk with an axe",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Ring of arrow stones",
+    "Mist-filled hollow"
+   ],
+   "after": "The trunk has an open, empty hollow where the box was."
+  },
+  {
+   "name": "Explorer with a string",
+   "concept": "An orc man in explorer's clothes on his backpack, staring at both ends of the string that he laid to find his way.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "shows him how to find north by the moss on the trees",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "promises him that the company never leaves anybody behind",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Rows of equal trees",
+    "Trees of lost lanterns"
+   ],
+   "after": "He sits there laughing, with the string rolled up into a neat ball in his hand.",
+   "classic": "lost explorer"
+  },
+  {
+   "name": "False forest guide",
+   "concept": "A catfolk man in a big green guide's hat, smiling sweetly and offering his help with a map that he holds upside down.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he admits that he sells lost people to the wardens",
+     "Angry"
+    ],
+    [
+     "Negotiation",
+     "offers him a purse, and ties his hands when he holds them out",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Signpost crossroads",
+    "Moss-covered tents"
+   ],
+   "after": "He stands there offended, his wrists roped together and a big cowbell around his neck so that he cannot get lost.",
+   "classic": "false guide"
+  },
+  {
+   "name": "Stump with feet",
+   "concept": "A thick tree stump on two big root feet, stiff in the middle of a step, for the trees here walk at night.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the rare walking wood into blocks",
+     "Work"
+    ],
+    [
+     "Nature",
+     "loosens the living wood from the feet without waking it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Ring of arrow stones",
+    "Mist-filled hollow"
+   ],
+   "after": "Only the two root feet are left standing there."
+  },
+  {
+   "name": "Basket of elf bread",
+   "concept": "A tall basket of flat golden elf breads, each one wrapped in a green leaf.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the fresh ones and packs them so that they stay soft",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the elven signs on the leaves and takes the kinds with nuts and honey",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Wardens' root room",
+    "Archers' lookout trees"
+   ],
+   "after": "The basket is empty except for a few green leaves and crumbs."
+  },
+  {
+   "name": "Silver way lantern",
+   "concept": "A mossy stone elf holding up a silver lantern, its white flame bent like a finger that points the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "sets the little ghost light free, and the stone hand opens",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "unscrews the lantern from the stone hand",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Signpost crossroads",
+    "Mist-filled hollow"
+   ],
+   "after": "The mossy stone elf holds up an empty hand."
+  },
+  {
+   "name": "Blue elf fire",
+   "concept": "A blue fire without smoke in a ring of white stones, with four fat moss cushions around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "warms and rubs everyone's cold hands and feet",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "feeds it with dry birch bark until everyone is warm and rested",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Moss-covered tents",
+    "Archers' lookout trees"
+   ],
+   "after": "Only white ash is left in the ring of stones, and the moss cushions are pressed flat."
+  },
+  {
+   "name": "Long-nosed talking tree",
+   "concept": "A thin, crooked tree with a very long wooden nose and a wrinkled face, sighing with boredom.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "picks the beetles out of its bark, and it tells where the wardens hide",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "listens to its long stories, and it tells where the wardens hide",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Mist-filled hollow",
+    "Leaning tree gate"
+   ],
+   "after": "It smiles broadly, and one of its branches points out the wardens' hiding place.",
+   "classic": "talking tree"
+  },
+  {
+   "name": "Growing ice star",
+   "concept": "A star of blue ice on a grey rock, its spikes crackling and growing longer in every direction.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "melts it with a fire spell",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "knocks the spikes off with a hammer before they reach anybody",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Leaning tree gate",
+    "Split giant tree"
+   ],
+   "after": "Only a wet grey rock is left, with a few small bits of ice around it."
+  },
+  {
+   "name": "Hooting warden",
+   "concept": "An elf woman in leaf-green leather sitting on a log, her hands at her mouth to hoot the alarm like an owl.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "hoots back so well that she takes the squad for wardens",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "greets her like a captain on his round, and she reports that all is well",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Archers' lookout trees",
+    "Wardens' root room"
+   ],
+   "after": "She sits there at ease, with her hands in her lap."
+  },
+  {
+   "name": "Giant owl",
+   "concept": "A grey owl as tall as a person on a thick fallen branch, its wings spread and its claws lifted to strike.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its neck until it turns its head round with pleasure",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a whistling arrow into the dark, and it turns its head after it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Trees of lost lanterns",
+    "Split giant tree",
+    "Moss-covered tents"
+   ],
+   "after": "It sits with folded wings, its head turned all the way round to the back."
+  },
+  {
+   "name": "Trees with folded arms",
+   "concept": "Five slim trees on big root feet, shoulder to shoulder across the path, their branches crossed like folded arms.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "gives them marching orders, two to the left and three to the right",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "shows them an axe and growls",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Leaning tree gate",
+    "Rows of equal trees",
+    "Ring of arrow stones"
+   ],
+   "after": "They stand in two groups, left and right, with a wide open path between them."
+  }
+ ]
+}

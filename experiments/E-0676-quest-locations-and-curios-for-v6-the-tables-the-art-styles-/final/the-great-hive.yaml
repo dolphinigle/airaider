@@ -98,7 +98,7 @@ curios:
   - [Nature, warms the tulip with a ray of sunlight until it opens, Attack]
   - [Tailoring, opens the petals one by one without tearing them, Work]
   holds: [loot box]
-  rooms: [Flower store, Pollen hills]
+  rooms: [Honeycomb street, Pollen hills]
   after: The tulip stands wide open, and there is nothing in it.
 - name: Glowing honeycomb
   concept: A block of honeycomb taller than a person, its pure wax glowing like a golden lamp.
@@ -136,7 +136,7 @@ curios:
   - [Doctor, "spreads the honey on everyone's wounds and bandages them", "Work, then all Rest"]
   - [Cooking, stirs it into hot milk and gives everyone a cup, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Honeyfall, Mead cellar]
+  rooms: [Honeyfall, "Bees' bedroom"]
   after: The barrel is scraped clean, and the honey spoon lies across it.
   classic: barrel of healing honey
 - name: Giant bee smoker

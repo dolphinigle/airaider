@@ -70,7 +70,7 @@ curios:
   - [Spirit, "blesses the flame, so that it can never go out", Attack]
   - [Magic, "feeds the flame with a spell, so that it can never go out", Attack]
   holds: [recruit]
-  rooms: [Corridor of small candles, Hall of hanging lamps]
+  rooms: [Hall of eaten tapestries, Cocoon gallery]
   after: He stands there stretching his back and smiling, the candle burning tall and bright in front of him.
 - name: Priest with a silk spool
   concept: A handsome priest with false feelers and a big fur collar, winding white spider silk onto a wooden spool as high as his waist.
@@ -107,7 +107,7 @@ curios:
   - [Lore, "knows that they are shed only once in a hundred years, and packs them like treasures", Work]
   - [Artistry, wraps them in thin paper without bending one golden hair, Work]
   holds: [material]
-  rooms: [Hall of painted wings, Moth temple front]
+  rooms: [Hall of painted wings, Corridor of small candles]
   after: The tall stone vase is empty.
 - name: Bales of wool
   concept: Three big bales of soft white wool stacked on a low wooden sledge, with only a few moth holes.
@@ -116,7 +116,7 @@ curios:
   - [Survival, beats the moths out and ties the bales up tightly, Work]
   - [Nature, "packs the wool up with lavender, which moths cannot stand", Work]
   holds: [goods]
-  rooms: [Wool loft, Hall of eaten tapestries]
+  rooms: [Silk spinning room, Hall of eaten tapestries]
   after: The wooden sledge is empty, with a few white tufts on it.
   classic: wool
 - name: Altar of candles
@@ -126,7 +126,7 @@ curios:
   - [Smithing, reaches through the flames with long tongs and lifts the silver moth out, Work]
   - [Alchemy, rubs one hand with fireproof ointment and takes the silver moth, Work]
   holds: [valuable item]
-  rooms: [Corridor of small candles, Hall of painted wings]
+  rooms: [Hall of hanging lamps, Hall of painted wings]
   after: The candles still burn on the altar, and the place in their middle is empty.
   classic: altar with candles
 - name: Pot of moonflowers
@@ -136,7 +136,7 @@ curios:
   - [Nature, "shades them until they open, and everyone drinks from the cut flowers", "Work, then all Rest"]
   - [Doctor, "makes a cool ointment from the juice for everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Night flower garden, Moth temple front]
+  rooms: [Moth temple front, Hall of painted wings]
   after: The flowers are cut off, and only the green stems are left in the pot.
 - name: Turning lamp
   concept: A great brass lamp with a round mirror on a rusty turning stand, unlit, its glass grey with dust.
@@ -172,7 +172,7 @@ curios:
   - [Cooking, "gives it a big bowl of cherry juice, and it drinks until it is full", Work]
   - [Animal Handling, strokes its furry neck until it grows sleepy, Work]
   holds: ["danger: one injury"]
-  rooms: [Night flower garden, Cocoon gallery]
+  rooms: [Night flower garden, Wool loft]
   after: It sits there sleepily with folded wings, its trunk rolled up like a snail shell.
 - name: Door with four torches
   concept: A round stone door in its frame, with four unlit torches on it, each below a different picture of the moon.

@@ -1,0 +1,187 @@
+location: The war beast caves
+enemy: Orc Horde
+land: Caves
+rooms:
+- name: Barred cave mouth
+  concept: A giant cave mouth closed with iron bars as thick as trees, only one small gate in them standing open.
+  ground: Bare trampled rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Clawed tunnel
+  concept: A high tunnel with claw marks as deep as a person's arm on both walls, and iron lamps far up.
+  ground: Scratched stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Row of beast gates
+  concept: A long cave with a row of iron gates, the first as small as a door, the last as high as a house.
+  ground: Straw on flat rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant beast's den
+  concept: A round low den with a bed of broken trees, old bones and heaps of shaggy brown fur.
+  ground: Packed dirt and fur
+  cover: indoors
+  holds: [fight, curio]
+  classic: beast's den
+- name: Meat hook cave
+  concept: An icy blue cave where whole oxen hang on hooks from the roof, in front of walls of frost.
+  ground: Frosty flat stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Beast armour cave
+  concept: A dry cave with iron helmets, leg plates and saddles on its walls, each big enough for an elephant.
+  ground: Oily stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Trampled training cave
+  concept: A wide cave with trampled wooden castles and flattened straw soldiers, lit by a hole in its roof.
+  ground: Churned yellow sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Beast washing cave
+  concept: A bright cave with a waterfall splashing into a wide pool, with brushes as big as boats leaning beside it.
+  ground: Wet smooth rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Dung cave
+  concept: A steaming brown cave with hills of dung, shovels stuck in them and pale mushrooms growing all over.
+  ground: Dry straw and dirt
+  cover: indoors
+  holds: [fight, curio]
+- name: Pit ledge
+  concept: A broad ledge over a round black pit, with a dozen huge chains hanging down into the dark.
+  ground: A flat rock ledge
+  cover: indoors
+  holds: [fight, curio]
+- name: Monster gate
+  concept: A cavern with a double iron gate as high as a cathedral, full of dents that were made from the inside.
+  ground: Iron-plated floor
+  cover: indoors
+  holds: [fight, boss]
+- name: Lair of the biggest beast
+  concept: A gigantic cave with a nest made of whole trees, crushed wagons and a church roof, and one broken chain.
+  ground: Flattened earth
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Chewed leather knight
+  concept: A life-size stuffed leather knight, a beast's favourite toy, sitting there chewed to rags with gold coins falling out of his belly.
+  kind: thing
+  skills:
+  - [Tailoring, opens the belly seam and picks the coins out of the stuffing, Work]
+  - [Melee, "slashes the belly open, and all the coins fall out", Attack]
+  holds: [gold]
+  rooms: ["Giant beast's den", Trampled training cave]
+  after: The leather knight sits there flat and floppy, his belly open and empty.
+- name: War hound with a box
+  concept: A shaggy black hound as big as an ox, fast asleep with a small box between its teeth like a bone.
+  kind: animal
+  skills:
+  - [Animal Handling, "tickles its nose until it yawns, and takes the box", Work]
+  - [Roguery, creeps up and slides the box out from between its teeth, Walk]
+  holds: [loot box]
+  rooms: ["Giant beast's den", Meat hook cave]
+  after: It sleeps on with a smile, its mouth empty.
+- name: Bitten beast feeder
+  concept: A handsome human man with torn sleeves and bite marks on his arms, sitting exhausted on an upturned meat bucket.
+  kind: person
+  skills:
+  - [Doctor, cleans and bandages his arms, Work]
+  - [Leadership, promises him comrades who do not bite, Talk]
+  holds: [recruit]
+  rooms: [Meat hook cave, Row of beast gates]
+  after: He stands with one foot on the bucket, bandaged and laughing, his apron thrown away.
+  classic: monster feeder
+- name: Lazy beast keeper
+  concept: An orc woman in a keeper's leather vest, napping in the straw of an open iron cage with a whip on her belly.
+  kind: person
+  skills:
+  - [Roguery, "creeps up, shackles her hands and locks the door", Walk]
+  - [Smithing, "hammers the door shut while she naps, then shackles her hands through the bars", Work]
+  holds: [captive]
+  rooms: [Barred cave mouth, Pit ledge]
+  after: She sits in the locked cage with a sour face, her shackled hands sticking out between the bars.
+  classic: cage
+- name: Horn stuck in a boulder
+  concept: The broken-off horn of a giant beast, black and shining, as long as a person, stuck deep in a boulder.
+  kind: thing
+  skills:
+  - [Mining, chips the stone away around it, Work]
+  - [Athletics, twists it to and fro and pulls it out, Work]
+  holds: [material]
+  rooms: [Clawed tunnel, Trampled training cave]
+  after: The boulder has a deep round hole, and the horn is gone.
+  classic: beast's horn
+- name: Cart of combed fur
+  concept: A wooden cart heaped high with soft clouds of brown and white fur that has been combed out of the war beasts.
+  kind: thing
+  skills:
+  - [Tailoring, twists it into thick yarn and winds it into balls, Work]
+  - [Survival, picks out the warm winter fur and stuffs it into sacks, Work]
+  holds: [goods]
+  rooms: [Beast washing cave, Beast armour cave]
+  after: The cart is empty except for a few loose hairs.
+- name: Warchief's beast saddle
+  concept: A saddle like a throne on a wooden stand, big enough for an elephant, with golden tusks on its sides.
+  kind: thing
+  skills:
+  - [Smithing, takes the golden tusks off with pincers, Work]
+  - [Artistry, works the golden tusks loose with fine carving knives, Work]
+  holds: [valuable item]
+  rooms: [Beast washing cave, Pit ledge]
+  after: The big saddle stands there without its golden tusks, only holes where they were.
+- name: Beast with a healing tongue
+  concept: A fat, friendly, shaggy beast as big as a cow, with a long blue tongue that heals every wound it licks.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches its ears and lets it lick everyone's wounds", Work]
+  - [Doctor, "holds everyone's wounds up to its tongue, one after the other", Work]
+  holds: [heals the squad]
+  rooms: [Beast washing cave, Row of beast gates]
+  after: It lies there smiling with its long blue tongue rolled in, pleased with itself.
+- name: Tub of beast grease
+  concept: An open wooden tub full of stinking brown grease, with a big brush sticking in it.
+  kind: thing
+  skills:
+  - [Survival, "rubs everyone with it, so that the war beasts take them for friends", Work]
+  - [Nature, "knows whose smell the beasts fear, mixes it in and rubs everyone", Work]
+  holds: [next fight easier]
+  rooms: [Beast armour cave, Dung cave]
+  after: The tub is scraped empty, and the brush lies beside it.
+- name: Cage of razor bats
+  concept: A standing iron cage crammed with big grey bats with wings like razors, its door shaking on a thin string.
+  kind: thing
+  skills:
+  - [Magic, "makes it as bright as noon until they fall asleep, and chains the door", Attack]
+  - [Cooking, "feeds them sweet fruit until they fall asleep, and chains the door", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Dung cave, Pit ledge]
+  after: The bats hang asleep in rows in the cage, and its door is closed with a thick chain.
+- name: Keeper at the gate lever
+  concept: A scarred orc man with both hands on a tall iron lever that opens all the beasts' gates at once.
+  kind: person
+  skills:
+  - [Negotiation, asks him who will have to catch all the beasts again afterwards, Talk]
+  - [Intimidation, roars at him to take his hands off, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Row of beast gates, Beast armour cave]
+  after: He sits against the foot of the lever with his arms folded, shaking his head.
+- name: Chained cave beast
+  concept: A scaly green beast as big as a bull with an iron collar, pulling at its chain and snapping at everyone.
+  kind: animal
+  skills:
+  - [Animal Handling, talks to it calmly and rolls it a huge bone, Work]
+  - [Cooking, throws it a big bone with roast meat on it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Barred cave mouth, Dung cave]
+  after: It lies on the ground with a slack chain and gnaws on a huge bone.
+  classic: chained beast
+- name: Gate with a tree bar
+  concept: A rusty iron gate between two rocks, barred with a whole tree trunk that only a war beast can lift.
+  kind: thing
+  skills:
+  - [Athletics, gets under the trunk and heaves it off, Work]
+  - [Crafting, builds a long lever and lifts the trunk off, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Clawed tunnel, Trampled training cave]
+  after: The gate stands wide open, and the tree trunk lies on the ground in front of it.

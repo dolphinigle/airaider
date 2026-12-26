@@ -1,0 +1,462 @@
+{
+ "location": "The snowed-in inn",
+ "enemy": "Zombies",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Snowed-in coach yard",
+   "concept": "A wide inn yard where only the roofs and lamps of the parked coaches look out of the deep snow.",
+   "ground": "Hard trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Buried inn front",
+   "concept": "A big wooden inn, buried in snow up to its windows, its front door broken in and one lantern still burning.",
+   "ground": "Flat packed snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inn reception",
+   "concept": "A small panelled entrance hall with a wall of brass room keys, a row of coat hooks and snow blown up the stairs.",
+   "ground": "Wet floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barricaded taproom",
+   "concept": "A low log tavern with table tops nailed over its windows, a long bar and antlers on every beam.",
+   "ground": "Beer-stained planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tavern"
+  },
+  {
+   "name": "Cold inn kitchen",
+   "concept": "A kitchen with a huge iron stove gone cold, rows of copper pans and a snowdrift coming in through the window.",
+   "ground": "Frosty stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ski room",
+   "concept": "A narrow room with hundreds of wooden skis, snowshoes and small sledges along its walls.",
+   "ground": "Rough damp planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guests' corridor",
+   "concept": "A long upstairs corridor of bedroom doors, all broken open from the inside, with a pair of boots beside each one.",
+   "ground": "A worn red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "inn bedroom floor"
+  },
+  {
+   "name": "Snowy attic",
+   "concept": "A long attic with rows of narrow beds under a steep roof, and snow falling in through a great hole.",
+   "ground": "Bare attic boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel in the snow",
+   "concept": "A round tunnel dug through deep snow, with blue light in its walls and little lanterns in niches.",
+   "ground": "Firm pressed snow",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inn stable",
+   "concept": "A timber stable with empty horse stalls, two painted sleighs and rows of harness bells on the wall.",
+   "ground": "Straw on planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen wedding hall",
+   "concept": "A wooden dance hall hung with frozen garlands, its long tables and tall wedding cake covered in frost.",
+   "ground": "Smooth dance floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Cellar of empty ice",
+   "concept": "A vast ice cellar with rows of tall ice blocks, each with an empty hollow in the shape of a person.",
+   "ground": "Dark wet stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Frozen cash box",
+   "concept": "An iron cash box standing open on a stool, its gold coins frozen into one thick block of ice.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the ice away with a small pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "melts the ice with a red-hot iron",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Inn reception",
+    "Inn stable"
+   ],
+   "after": "The cash box stands open and empty, and water drips from the stool."
+  },
+  {
+   "name": "Zombie bellboy",
+   "concept": "A zombie in a red bellboy's jacket and cap, a small locked box under one arm, holding out his other hand for a tip.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "gives him a good tip, and he hands the luggage over",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "reads the name on the luggage label and claims it politely",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Snowed-in coach yard",
+    "Buried inn front",
+    "Guests' corridor"
+   ],
+   "after": "He bows politely, and the box is gone from under his arm."
+  },
+  {
+   "name": "Last living guest",
+   "concept": "A wolfkin woman in a bathrobe and fur boots, looking over a barricade of mattresses with a poker in her hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "wishes her a good morning, which no zombie would ever do",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings her a merry verse, for zombies cannot sing",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Guests' corridor",
+    "Snowy attic"
+   ],
+   "after": "The mattresses are pushed aside, and she stands there laughing with a packed travel bag.",
+   "classic": "last survivor behind a barricade"
+  },
+  {
+   "name": "Greedy innkeeper",
+   "concept": "A smug woman under a thick quilt in an armchair by a small iron stove, counting the purses of her dead guests.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind the armchair and ties the quilt tightly around her",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she gives up and is tied into her armchair",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Barricaded taproom",
+    "Inn stable"
+   ],
+   "after": "She sits scowling in the armchair, rolled up in her quilt with rope, her tied hands sticking out at the top.",
+   "classic": "armchair by a stove"
+  },
+  {
+   "name": "Stuffed yeti",
+   "concept": "A huge stuffed yeti on a wooden stand, its arms raised and its long white fur shining like silver.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the seams and takes the fur off in one piece",
+     "Work"
+    ],
+    [
+     "Survival",
+     "skins it with a hunting knife, as hunters do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Inn reception",
+    "Ski room"
+   ],
+   "after": "Only a bare figure of straw and wire is left on the stand, its arms still raised."
+  },
+  {
+   "name": "Schnapps cabinet",
+   "concept": "A tall cabinet with open glass doors, full of bottles of mountain schnapps in every colour.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the labels and picks out the best years",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "smells at every bottle and packs up the good ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Barricaded taproom",
+    "Cold inn kitchen"
+   ],
+   "after": "The cabinet is empty except for one broken bottle."
+  },
+  {
+   "name": "Zombie bride",
+   "concept": "A zombie bride in a torn white dress, sitting on a chair with a frozen bouquet, a diamond ring on her grey finger.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "dances the wedding waltz with her at last, and she gives the ring away",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "speaks the wedding blessing for her, and she gives the ring away",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Snowed-in coach yard",
+    "Guests' corridor"
+   ],
+   "after": "She sits on her chair with a happy smile, and the ring is gone from her finger."
+  },
+  {
+   "name": "Campfire of chair legs",
+   "concept": "A crackling campfire of broken chair legs in a ring of stones, with a pile of blankets beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "builds the fire up high until everyone is warm and dry",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "wraps everyone in blankets and rubs their frozen hands warm",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Snowed-in coach yard",
+    "Tunnel in the snow"
+   ],
+   "after": "Only ashes and one burnt chair leg are left in the ring of stones, beside the rumpled blankets.",
+   "classic": "campfire"
+  },
+  {
+   "name": "Buckets of water",
+   "concept": "Six full buckets of water on a small sledge, with a long brush beside them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "turns the water into smooth ice on the way ahead, so that the zombies slip",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "runs ahead and pours the water out, and the zombies slip on the ice",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Buried inn front",
+    "Ski room",
+    "Tunnel in the snow"
+   ],
+   "after": "The buckets stand empty on the sledge, with icicles on their rims."
+  },
+  {
+   "name": "Bulging wardrobe",
+   "concept": "A big painted wardrobe with bulging doors, and a dozen grey zombie arms grabbing out through the crack between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "throws the doors shut with one shoulder and nails a board across",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "nails a board across the doors before the zombies get out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Guests' corridor",
+    "Snowy attic"
+   ],
+   "after": "The doors are shut, with a thick board nailed across them and not one arm to be seen."
+  },
+  {
+   "name": "Zombie receptionist",
+   "concept": "A zombie in a neat black suit behind a small desk, his hand above a brass bell, ready to ring for the others.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "finds a free room in his guest book, and he is satisfied",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "signs the guest book with false names",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Inn reception",
+    "Barricaded taproom"
+   ],
+   "after": "He bows behind the desk and holds out a room key, his hand far away from the bell."
+  },
+  {
+   "name": "Angry roast goose",
+   "concept": "A burnt roast goose standing up on a small table, back from the dead, hissing and snapping at everyone's fingers.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "grabs it behind the head and ties it up with an onion in its beak",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "stuffs an onion into its beak and ties its legs with kitchen string",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Barricaded taproom",
+    "Cold inn kitchen"
+   ],
+   "after": "It lies on the table, tied up with kitchen string and with an onion in its beak."
+  },
+  {
+   "name": "Breakfast queue",
+   "concept": "Six zombies in nightshirts standing shoulder to shoulder right across the way, each holding out an empty plate.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "serves breakfast from two pots, left and right, and two queues form",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "calls out like a head waiter that there are two queues today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Cold inn kitchen",
+    "Guests' corridor",
+    "Inn reception"
+   ],
+   "after": "The zombies stand in two neat queues, with a wide free path between them."
+  }
+ ]
+}

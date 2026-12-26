@@ -1,0 +1,463 @@
+{
+ "location": "The king's forest",
+ "enemy": "Western Kingdom",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Stag gate",
+   "concept": "Two tall white gateposts with a bronze stag on each, and a tall beech forest behind them.",
+   "ground": "Raked yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Royal riding path",
+   "concept": "A broad path running dead straight between two rows of giant beeches, until it is lost in green light.",
+   "ground": "Smooth packed sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunken lane",
+   "concept": "A sunken lane between steep banks of roots, moss and ferns, the treetops closed above it like a green roof.",
+   "ground": "Soft brown leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forest brook",
+   "concept": "A clear brook running over round stones, with a small humpbacked bridge of white stone further back.",
+   "ground": "A flat grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Deer meadow",
+   "concept": "A wide meadow full of flowers at the edge of the forest, with wooden hay racks and white salt stones for the deer.",
+   "ground": "Short meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Falcon house",
+   "concept": "A long wooden gallery, open at its front, with rows of empty perches, leather gloves and little bells on hooks.",
+   "ground": "Clean white sand",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boar pens",
+   "concept": "A double row of strong log pens for the royal boars, with painted coats of arms over their muddy doors.",
+   "ground": "Trodden dry mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Royal picnic glade",
+   "concept": "A wide clearing with a blue silk pavilion and a very long table laid with white linen, silver and candlesticks.",
+   "ground": "Soft mown grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "King's oak",
+   "concept": "An oak as wide as a house, with a wooden stair winding around its trunk up to a platform with blue flags.",
+   "ground": "Flat bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lodge kitchen",
+   "concept": "A big, warm kitchen with a brick hearth, rows of copper pans and a table as thick as a tree trunk.",
+   "ground": "Red floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden stag lawn",
+   "concept": "A round lawn among dark trees, with a golden statue of a leaping stag as high as a house.",
+   "ground": "Smooth royal lawn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "King's hunting hall",
+   "concept": "A high timbered hall with tall sunny windows, green banners and walls of boar spears around the King's carved chair.",
+   "ground": "Polished oak floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "hunter's lodge"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Baron in a log",
+   "concept": "A rich baron stuck fast at his belly in the end of a hollow log, waving a fat purse at anybody who gets him out.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pulls him out by both arms",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "butters the edge of the log until he slips out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Sunken lane",
+    "King's oak",
+    "Royal riding path"
+   ],
+   "after": "He sits on the log in his torn velvet, red-faced and relieved, and the purse is gone."
+  },
+  {
+   "name": "Box in the stocks",
+   "concept": "A small iron box under arrest in the royal foot stocks, its handle clamped between the boards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock of the stocks",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unscrews the hinges and lifts the upper board off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Stag gate",
+    "Boar pens"
+   ],
+   "after": "The boards of the stocks are open, and the box is gone.",
+   "classic": "stocks"
+  },
+  {
+   "name": "Falconer with empty glove",
+   "concept": "A wolfkin woman in a royal falconer's green coat, sitting on a log and looking sadly at her big, empty leather glove.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "whistles the call of a wild falcon, and hers comes back",
+     "Work"
+    ],
+    [
+     "Survival",
+     "swings a piece of meat on a string, and her falcon comes back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Falcon house",
+    "Deer meadow"
+   ],
+   "after": "She sits there laughing, with a brown falcon on her glove and a travel bag on her back."
+  },
+  {
+   "name": "Poacher",
+   "concept": "A sly catfolk man in a ragged green hood, sitting against a tree stump and plucking one of the King's pheasants.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind the stump and ropes his arms around it",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him like an angry gamekeeper until he gives up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Sunken lane",
+    "Forest brook"
+   ],
+   "after": "He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.",
+   "classic": "poacher"
+  },
+  {
+   "name": "Horn in a stump",
+   "concept": "The splintered stump of an oak, as high as a person, with the huge black horn of some beast stuck right through it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "splits the stump with an axe and pulls the horn out",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "bursts the stump open with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Royal riding path",
+    "Boar pens"
+   ],
+   "after": "The stump is split down the middle, and the horn is gone.",
+   "classic": "beast's horn"
+  },
+  {
+   "name": "Hanging hams",
+   "concept": "A sturdy wooden frame hung with two rows of smoked hams, each with a little red royal seal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "taps each ham and packs the ripe ones in cloth",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rubs them with salt and packs them, so that they keep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lodge kitchen",
+    "Royal picnic glade"
+   ],
+   "after": "The frame is bare, with only its iron hooks left.",
+   "classic": "hanging hams"
+  },
+  {
+   "name": "Stone huntress",
+   "concept": "A white marble huntress on a low base, holding a real silver bow set with emeralds.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the bow free from her stone fingers",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "files through the rivets that hold the bow",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Forest brook",
+    "Royal riding path"
+   ],
+   "after": "She stands there with empty stone hands."
+  },
+  {
+   "name": "Giant hunting pie",
+   "concept": "A steaming round pie as wide as a cart wheel on a low table, with a stag of golden crust on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts it into fat slices and serves them with gravy",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "serves it with fresh healing herbs from the forest",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Royal picnic glade",
+    "Lodge kitchen"
+   ],
+   "after": "The dish is empty, with only crumbs and one crust antler left in it."
+  },
+  {
+   "name": "Wooden decoy stag",
+   "concept": "A life-size stag of bare wood on four wheels, full of arrow holes, which the royal hunters use for practice.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews it a coat of deerskin, so that the hunters chase the wrong stag",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints it so well that the hunters will chase the wrong stag",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Deer meadow",
+    "Falcon house"
+   ],
+   "after": "It looks just like a real brown stag, except for its four wheels."
+  },
+  {
+   "name": "Angry squirrels",
+   "concept": "A small, bare tree full of angry red squirrels, each with a hard chestnut raised to throw.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "screams like a hawk, and they all dive into their holes",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a chestnut out of a paw, and they all dive into their holes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Sunken lane",
+    "Royal riding path",
+    "Stag gate"
+   ],
+   "after": "Not one squirrel can be seen, only a few red tails sticking out of the holes in the tree."
+  },
+  {
+   "name": "Picnic lady",
+   "concept": "An elegant lady on a folding chair with a plate of cake, lifting a golden bell to call the guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "praises her hat until she forgets the bell",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "introduces the squad as the King's new hunters",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Royal picnic glade",
+    "Forest brook"
+   ],
+   "after": "She eats her cake with a gracious smile, and the bell lies at her feet."
+  },
+  {
+   "name": "Proud white stag",
+   "concept": "A big white stag with a blue royal ribbon around its neck, its head lowered to charge at anybody without manners.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "bows low, as its keepers do, and it bows back",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "greets it with its full royal title, and it bows",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Deer meadow",
+    "Stag gate",
+    "King's oak"
+   ],
+   "after": "It bows politely, with one front leg bent and its eyes closed."
+  },
+  {
+   "name": "Antler gate",
+   "concept": "A high gate between two stone posts, made of hundreds of antlers locked tightly into one another.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs over it and pulls back the bolt",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws through the antlers that lock it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Royal riding path",
+    "Boar pens",
+    "Forest brook"
+   ],
+   "after": "Both wings of the gate stand wide open."
+  }
+ ]
+}

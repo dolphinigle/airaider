@@ -97,10 +97,10 @@ curios:
   kind: person
   skills:
   - [Leadership, "puts him in front for the attack on the dragon, and he gives up", Talk]
-  - [Melee, "breaks his wooden sword with one blow, and he gives up", Attack]
+  - [Melee, "knocks the wooden sword out of his hand, and he gives up", Attack]
   holds: [captive]
   rooms: [Green floating island, Balloon harbour]
-  after: He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the broken sword beside him.
+  after: He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the wooden sword beside him.
   classic: fake hero
 - name: Giant white feather
   concept: A white feather twice as high as a person, standing upright in a small heap of stones.
@@ -144,7 +144,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, puts in a new string and makes it ready for dragons, Work]
-  - [Lore, knows the old machine and sets its wheels right for dragons, Work]
+  - [Lore, "knows the old machine, winds its string tight and aims it at the sky", Work]
   holds: [next fight easier]
   rooms: [Wind watch tower, Split island]
   after: It points steeply up at the sky, its string tight and a long bolt in its place.

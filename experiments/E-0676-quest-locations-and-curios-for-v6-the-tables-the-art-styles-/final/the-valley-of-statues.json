@@ -152,7 +152,7 @@
   },
   {
    "name": "Box in a stone ear",
-   "concept": "A giant stone ear standing in the sand, with a small locked box stuck deep inside it.",
+   "concept": "A giant stone ear standing upright on its edge, with a small locked box stuck deep inside it.",
    "kind": "thing",
    "skills": [
     [
@@ -347,8 +347,8 @@
     "next fight easier"
    ],
    "rooms": [
-    "Trench of stone soldiers",
-    "Two stone legs"
+    "Two stone legs",
+    "Cave under the cloak"
    ],
    "after": "The hero's raised stone sword shines with a warm golden light.",
    "classic": "statue of a hero"
@@ -398,7 +398,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Field of heads",
+    "Two stone legs",
     "Kings' quarry"
    ],
    "after": "His eyes are shut again, and his mouth hangs a little open, as if he snored."

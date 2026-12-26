@@ -153,7 +153,7 @@
    "classic": "rebel leader"
   },
   {
-   "name": "Overseer with a foot bath",
+   "name": "Overseer in a footbath",
    "concept": "A dragonkin woman in an overseer's white furs, sitting on a stone block with both feet in a tub of hot water.",
    "kind": "person",
    "skills": [
@@ -199,12 +199,12 @@
    ],
    "rooms": [
     "Crane row",
-    "Lane of stone blocks"
+    "Frozen pit lake"
    ],
    "after": "The plug lies on the ground, and the square hole in the block is empty."
   },
   {
-   "name": "Box in a cracked boulder",
+   "name": "Box in a boulder",
    "concept": "A round boulder with a deep crack down its middle, and a small locked box stuck fast in it.",
    "kind": "thing",
    "skills": [
@@ -300,7 +300,8 @@
    ],
    "rooms": [
     "Stone saw shed",
-    "Snow hole row"
+    "Snow hole row",
+    "Overseers' warm cabin"
    ],
    "after": "The rough block is bare on top, with two little footprints in the stone."
   },
@@ -330,13 +331,13 @@
    "after": "The little door stands open, the stove pipe is cold and the steam is gone."
   },
   {
-   "name": "Path icer's barrel",
+   "name": "Water barrel sledge",
    "concept": "A big water barrel with a tap on a small sledge, made for pouring smooth ice on the slides.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "pours thin black ice over the guards' path, so that they slip",
+     "lets water freeze to thin black ice on the guards' path, so that they slip",
      "Work"
     ],
     [
@@ -380,7 +381,7 @@
    "after": "Only short black stubs are left of the fuses, and nothing burns any more."
   },
   {
-   "name": "Guard stuck to a bell",
+   "name": "Guard with frozen tongue",
    "concept": "An orc guard whose tongue has frozen to the alarm bell on its post, about to pull so hard that it rings.",
    "kind": "person",
    "skills": [

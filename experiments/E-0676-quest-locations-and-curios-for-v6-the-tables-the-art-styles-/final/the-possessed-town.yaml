@@ -172,7 +172,7 @@ curios:
   - [Alchemy, washes the sign off with vinegar, Work]
   - [Magic, wipes the sign away with a spell, Attack]
   holds: ["danger: one injury"]
-  rooms: [Burning street, Haunted bedroom, Street of red doors]
+  rooms: [Burning street, Haunted bedroom]
   after: The wardrobe stands there quietly, with only a pale red smear where the sign was.
   classic: exploding rune
 - name: Snapping gate

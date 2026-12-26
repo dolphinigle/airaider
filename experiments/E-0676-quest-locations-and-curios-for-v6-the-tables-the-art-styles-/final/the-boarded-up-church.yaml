@@ -1,0 +1,188 @@
+location: The boarded-up church
+enemy: Zombies
+land: Sanctum
+rooms:
+- name: Nailed-up church front
+  concept: "A big old church with planks nailed over its doors and windows, and long scratches on every one of them."
+  ground: Trampled churchyard grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Barricaded church porch
+  concept: "A deep stone porch with carved saints, half closed by a wall of gravestones and sharpened poles."
+  ground: Worn stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Church of piled benches
+  concept: "A high church with all its benches piled up against the doors, and thin beams of light falling between the planks."
+  ground: Broad grey flagstones
+  cover: indoors
+  holds: [fight, curio]
+  classic: church
+- name: "Survivors' beds"
+  concept: "A side aisle with rows of straw beds between its thick pillars, washing lines and little candles."
+  ground: Swept stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Kitchen in the chapel
+  concept: "A round chapel turned into a kitchen, with onions, pans and hams hanging from its stone angels."
+  ground: Blue and white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: "Priests' dressing room"
+  concept: "A narrow panelled room with tall open cupboards of white and golden robes, and one barred window."
+  ground: Creaking oak boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Coloured light chapel
+  concept: A narrow chapel where light falls through boarded glass windows and paints thin red and blue stripes on the walls.
+  ground: Smooth pale stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Bell tower foot
+  concept: "The bottom of a square tower, with thick ropes hanging down and ladders going up past broken landings."
+  ground: Dusty floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: bell tower
+- name: Church roof walk
+  concept: "A flat walk between the steep church roof and a row of stone saints, with heaps of roof tiles for throwing."
+  ground: Grey lead plates
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blocked crypt stairs
+  concept: "A vaulted landing above dark stairs that are stuffed with coffins, doors and iron fences."
+  ground: A cold stone landing
+  cover: indoors
+  holds: [fight, curio]
+- name: Great open crypt
+  concept: "A low, endless crypt of thick pillars, with all its stone coffins pushed open from the inside."
+  ground: Smooth old gravestones
+  cover: indoors
+  holds: [fight, boss]
+- name: Altar of last candles
+  concept: "A golden altar at the top of wide steps, with hundreds of burning candles and a ring of sharpened benches around it."
+  ground: Broad marble floor
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Nailed-up offering box
+  concept: "A wooden offering box on a thick post, gold shining in its slot, its lid nailed shut with far too many nails."
+  kind: thing
+  skills:
+  - [Crafting, pulls the nails out one after the other, Work]
+  - [Smithing, cuts all the nail heads off with a chisel, Work]
+  holds: [gold]
+  rooms: [Nailed-up church front, Church of piled benches]
+  after: "The lid stands open, the box is empty, and the ground is full of nails."
+- name: Brass eagle with box
+  concept: "A brass reading stand shaped like an eagle with spread wings, a small locked box held tight in its claws."
+  kind: thing
+  skills:
+  - [Smithing, bends the brass claws open with tongs, Work]
+  - [Lore, "knows which feather to press, and the claws open", Work]
+  holds: [loot box]
+  rooms: [Church of piled benches, Coloured light chapel]
+  after: "The brass eagle stands there with open, empty claws."
+- name: Priestess who lost faith
+  concept: "A strong woman in a torn white priest's robe, slumped on a church bench, her golden sun pendant thrown on the ground."
+  kind: person
+  skills:
+  - [Spirit, prays with her until her hands begin to glow again, Talk]
+  - [Leadership, reminds her how many people she has kept alive in here, Talk]
+  holds: [recruit]
+  rooms: ["Survivors' beds", Coloured light chapel]
+  after: "She sits up straight with a smile, the pendant around her neck and golden light shining from her hands."
+  classic: priest who lost the faith
+- name: Traitor with a crowbar
+  concept: "A corpse-caller woman in a black robe, sitting on a heap of planks that she has pulled off the church, a crowbar on her knees."
+  kind: person
+  skills:
+  - [Roguery, creeps up and pulls a black hood over her head, Walk]
+  - [Intimidation, "roars at her until she drops the crowbar, and puts a black hood over her head", Angry]
+  holds: [captive]
+  rooms: [Nailed-up church front, Barricaded church porch]
+  after: "She sits on the planks with her hands roped in her lap, her shoulders hanging and a black hood over her head."
+  classic: hood over the head
+- name: Giant altar candle
+  concept: "A golden wax candle as thick as a tree and twice as high as a person, a small bright flame on its top."
+  kind: thing
+  skills:
+  - [Alchemy, melts the holy wax down into bars, Work]
+  - [Artistry, "cuts the holy wax off in slices with a sculptor's wire", Work]
+  holds: [material]
+  rooms: [Coloured light chapel, Bell tower foot]
+  after: Only a low golden stump with a black wick is left.
+- name: "Survivors' bean sacks"
+  concept: "Six fat sacks of dried beans and peas on a low wooden stand, one of them open."
+  kind: thing
+  skills:
+  - [Cooking, sorts out the good beans and ties the sacks up, Work]
+  - [Survival, "knows how to pack them dry, so that they keep for years", Work]
+  holds: [goods]
+  rooms: ["Survivors' beds", Kitchen in the chapel, Blocked crypt stairs]
+  after: The wooden stand is empty except for a handful of beans.
+- name: Zombie bishop
+  concept: "An old zombie bishop in a tall hat on a carved chair, blessing everyone with a golden staff full of jewels."
+  kind: person
+  skills:
+  - [Lore, "gives the right old answers, is allowed to carry the staff and hands him a broom", Talk]
+  - [Roguery, swaps the staff for a broom while he blesses with closed eyes, Work]
+  holds: [valuable item]
+  rooms: [Church of piled benches, "Priests' dressing room"]
+  after: He goes on blessing everyone with a broom in his hand.
+- name: Soup in the font
+  concept: "A stone church font full of steaming vegetable soup, with a ladle in it and wooden bowls around its foot."
+  kind: thing
+  skills:
+  - [Cooking, seasons the soup and serves everyone a big bowl, "Work, then all Rest"]
+  - [Nature, stirs in fresh healing herbs and serves everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Survivors' beds", Kitchen in the chapel]
+  after: "The font is scraped empty, with used bowls around its foot."
+- name: Holy bell
+  concept: "A bronze bell in a low wooden frame, a soft golden light around it and a rope hanging from it."
+  kind: thing
+  skills:
+  - [Athletics, "rings it with all strength, and half of the zombies run away", Work]
+  - [Spirit, "says the old prayer and rings it, and half of the zombies run away", Work]
+  holds: [next fight easier]
+  rooms: [Bell tower foot, Church roof walk]
+  after: "The bell hangs still in its frame, and its golden light has faded."
+  classic: bell that drives off the dead
+- name: Bench full of nails
+  concept: "A church bench spiked with long nails, pulled back on ropes in a high wooden frame, ready to swing down."
+  kind: thing
+  skills:
+  - [Crafting, lets the bench down slowly on its ropes, Work]
+  - [Ranged, shoots the ropes through before anyone comes near it, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Barricaded church porch, Blocked crypt stairs]
+  after: "The bench lies on the ground under its frame, and the ropes hang loose."
+- name: Zombie organist
+  concept: "A zombie in a black tailcoat at a small pipe organ, both hands raised to play something very loud."
+  kind: person
+  skills:
+  - [Artistry, gives him a sheet of music that has nothing but pauses, Work]
+  - [Tailoring, "stuffs all the pipes with wool, and he enjoys the silence", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Church of piled benches, Coloured light chapel, "Priests' dressing room"]
+  after: "He sits at the organ with closed eyes and his hands in his lap, listening to the silence."
+- name: Zombie crusader
+  concept: "A zombie knight in rusty armour with a long sword, sitting up in his open stone coffin."
+  kind: person
+  skills:
+  - [Melee, "beats him in a short duel, and he lies down again", Attack]
+  - [Magic, sends him back to sleep with a spell, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Barricaded church porch, Blocked crypt stairs]
+  after: "He lies in his coffin with closed eyes, his hands folded on his sword."
+- name: Nailed-up church door
+  concept: "A heavy church door in its stone frame, closed with a dozen thick planks nailed across it."
+  kind: thing
+  skills:
+  - [Mining, breaks the planks off with a pickaxe, Work]
+  - [Athletics, tears the planks off with both hands, Work]
+  - [Melee, smashes the planks with a hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: ["Priests' dressing room", Bell tower foot, Church roof walk]
+  after: "The door stands wide open, with the broken planks on the ground."

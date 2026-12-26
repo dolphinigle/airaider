@@ -248,7 +248,7 @@
     "material"
    ],
    "rooms": [
-    "Slime collector's camp",
+    "Frog hunters' hut",
     "Herb woman's hut"
    ],
    "after": "The jar stands open and empty, with a few green drops running down its glass.",
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Field of giant bubbles",
+    "Slow slime fall",
     "Slime-filled stumps"
    ],
    "after": "Only a few green rags of slime hang from the stump, and the gas is gone."
@@ -425,7 +425,7 @@
    ],
    "rooms": [
     "Slime-hung trees",
-    "Slow slime fall"
+    "Field of giant bubbles"
    ],
    "after": "The trap has snapped shut on top of the slime, which looks very surprised."
   },
@@ -449,8 +449,8 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Slow slime fall",
-    "Slime-hung trees",
+    "Narrow plank path",
+    "Fallen tree bridge",
     "Sunken wagon road"
    ],
    "after": "The curtain hangs in two halves, roped back to the two trees, with a wide way between them."

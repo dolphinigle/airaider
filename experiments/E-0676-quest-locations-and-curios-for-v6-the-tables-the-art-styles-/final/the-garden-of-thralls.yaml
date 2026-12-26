@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Survival, creeps up and throws a loop of garden string around her and the pole, Walk]
-  - [Intimidation, "roars at her to stand against the pole, and ties her to it", Angry]
+  - [Negotiation, "asks her to pose at the pole as the fairest rose of all, and ties her to it", Talk]
   holds: [captive]
   rooms: [Rose tunnel, Garden pavilion]
   after: "She stands tied to the pole like a climbing rose, green garden string wound around her from her shoulders to her knees, and pouts."
@@ -109,7 +109,7 @@ curios:
   - [Alchemy, ties a wet cloth over the nose and taps the dust into a jar, Work]
   - [Cooking, "shakes out dust and seeds, as for a poppy seed cake", Work]
   holds: [material]
-  rooms: [Poppy glasshouse, Garden pavilion]
+  rooms: [Garden pavilion, Potting shed]
   after: "The seed head hangs down empty and grey, and there is no glitter left."
 - name: Flower baskets
   concept: "A wooden stand with three rows of baskets, all full of fresh purple roses."
@@ -146,7 +146,7 @@ curios:
   - [Mining, breaks the crystal out of the basin with a pickaxe, Work]
   - [Alchemy, pours in a powder that dissolves the crystal, Work]
   holds: [next fight easier]
-  rooms: [Fountain steps, Avenue of pedestals]
+  rooms: [Avenue of pedestals, Purple rose beds]
   after: "The fountain runs with clear water, and there is no crystal and no mist in it."
 - name: Hedge hedgehog
   concept: "A hedge clipped into a giant hedgehog, its back bristling with long thorns that are about to fly in all directions."
@@ -173,7 +173,7 @@ curios:
   - [Tailoring, sews the bells shut with quick stitches, Work]
   - [Roguery, ties the bells up one by one without making a sound, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Golden garden gate, Rose tunnel]
+  rooms: [Golden garden gate, Rose tunnel, Poppy glasshouse]
   after: "Every silver bell is tied up tightly with thread, and the bush is quiet."
 - name: Gate full of roses
   concept: "An iron double gate between two stone posts, tangled up so thickly in thorny purple roses that it cannot open."

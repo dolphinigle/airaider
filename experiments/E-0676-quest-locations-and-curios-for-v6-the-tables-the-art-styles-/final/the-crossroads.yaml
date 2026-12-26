@@ -1,0 +1,187 @@
+# The crossroads (Devils, Wastes). One writer, rooms and curios together. Where devils wait at midnight for people who have had enough of being poor.
+location: The crossroads
+enemy: Devils
+land: Wastes
+rooms:
+- name: Hill of broken wheels
+  concept: A hill of broken wagon wheels, higher than a house, beside a dusty road that runs on to the flat horizon.
+  ground: Cracked dry earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Scarecrow field
+  concept: A withered cornfield full of scarecrows, all wearing the same good black hat and pointing the same way.
+  ground: Dry flattened corn
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bridge over a dry river
+  concept: A big stone bridge over a river that has dried up, with stranded rowing boats on the cracked mud under its arches.
+  ground: Baked river mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lonely inn
+  concept: A tall crooked inn alone on the plain, with red light in all its windows and a sign with a smiling devil.
+  ground: Dusty wagon tracks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dusty inn yard
+  concept: A square yard with a dry well, empty stables and wagons without owners, thick with cobwebs.
+  ground: Dusty cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inn taproom
+  concept: A low brown taproom with an inkpot and a pen on every table, and signed papers pinned all over the beams.
+  ground: Old wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Inn attic of boots
+  concept: A long attic under a sloping roof, with twelve neatly made beds and an empty pair of boots before each one.
+  ground: Swept attic boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Graveyard of hats
+  concept: A small graveyard with leaning wooden crosses and a hat on every cross, from straw hats to golden crowns.
+  ground: Dry yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boarded-up chapel
+  concept: A little white chapel with planks nailed over its door and windows, and a rusty bell in its crooked tower.
+  ground: Pale trodden gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hangman's cottage
+  concept: A cosy little cottage with flowered curtains, coils of rope on every shelf and a knitted cover over an axe.
+  ground: Scrubbed wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Gallows hill
+  concept: A bare hill under a colossal dead tree, with old ropes swinging from every one of its hundred branches.
+  ground: Bare hilltop earth
+  cover: outdoors
+  holds: [fight, boss]
+  classic: gallows hill
+- name: Old crossroads
+  concept: Four dusty roads meeting on the bare plain at a signpost as high as a tower, with black candles burning in a ring around it.
+  ground: Hard red dust
+  cover: outdoors
+  holds: [fight, boss]
+  classic: crossroads with a signpost
+curios:
+- name: Contract that writes itself
+  concept: A long glowing contract on a writing desk, with a red pen that is writing down the squad's names all by itself.
+  kind: thing
+  skills:
+  - [Lore, "finds the mistake in the small print, and the contract tears itself up", Work]
+  - [Spirit, "breaks its power with holy light, and it tears from top to bottom", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Inn taproom, Dusty inn yard]
+  after: The contract lies on the desk, torn in two halves and grey, with the broken pen beside it.
+  classic: demon's contract
+- name: Knight without trousers
+  concept: A human knight in shining armour above and striped underpants below, sitting on a milestone and blushing deeply.
+  kind: person
+  skills:
+  - [Tailoring, sews him a fine checked kilt from a blanket, Work]
+  - [Leadership, lends him a checked blanket and tells him that heroes wear kilts, Talk]
+  holds: [recruit]
+  rooms: [Hill of broken wheels, Lonely inn]
+  after: He stands there proudly in his armour and a checked kilt, one hand on his hip.
+  classic: knight who lost a bet
+- name: Soul salesman
+  concept: A smiling man in a loud checked suit beside a huge open trunk full of sample contracts, luring travellers into signing.
+  kind: person
+  skills:
+  - [Negotiation, "asks whether a whole person fits in the trunk, and he climbs in to show it", Talk]
+  - [Intimidation, "cracks every single knuckle, and he hides in his own trunk", Angry]
+  holds: [captive]
+  rooms: [Lonely inn, Hill of broken wheels]
+  after: He is strapped into the upright trunk like a coat, with only his sour face and his tied hands sticking out.
+- name: Purse on a small gallows
+  concept: A small wooden gallows, no taller than a person, with a fat purse dangling from its rope as bait.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the rope from far off, out of reach of the trap", Attack]
+  - [Survival, "knows such traps, props up the noose with a stick and takes the purse", Work]
+  holds: [gold]
+  rooms: ["Hangman's cottage", Graveyard of hats, Scarecrow field]
+  after: The rope hangs from the small gallows, and nothing hangs on it any more.
+- name: Cart with three wheels
+  concept: A broken cart whose fourth corner rests on a small locked box, with a new wheel lying in its bed.
+  kind: thing
+  skills:
+  - [Crafting, "puts on the new wheel, and the box is no longer needed", Work]
+  - [Athletics, lifts the cart with one shoulder and pushes the wheel on, Work]
+  holds: [loot box]
+  rooms: [Dusty inn yard, Bridge over a dry river]
+  after: The cart stands straight on four wheels, and the box under it is gone.
+- name: Stone with a hoofprint
+  concept: A grey boulder with the deep print of a devil's hoof in it, glowing orange like molten iron.
+  kind: thing
+  skills:
+  - [Mining, chisels out the glowing print in one piece, Work]
+  - [Smithing, scoops out the glowing metal with a long iron ladle, Work]
+  holds: [material]
+  rooms: [Bridge over a dry river, Boarded-up chapel]
+  after: The boulder has a deep dark hole where the hoofprint was.
+- name: Corn store on stilts
+  concept: A little wooden corn store on stilts, filled to its roof with fat yellow cobs of corn.
+  kind: thing
+  skills:
+  - [Cooking, tastes a kernel and fills the sacks with the sweetest cobs, Work]
+  - [Nature, shakes the weevils out and fills the sacks with the sound cobs, Work]
+  holds: [goods]
+  rooms: [Scarecrow field, Dusty inn yard]
+  after: The little store is empty, and a few loose yellow kernels lie under it.
+- name: Devil's golden fiddle
+  concept: A golden fiddle on a stand, playing all by itself and daring everybody to play better.
+  kind: thing
+  skills:
+  - [Artistry, plays along on a comb and wins the contest, Work]
+  - [Magic, silences it with a spell and takes it down, Work]
+  holds: [valuable item]
+  rooms: [Graveyard of hats, Inn taproom, Inn attic of boots]
+  after: Only the empty stand is left, with one golden string curled over it.
+- name: Swing seat with quilts
+  concept: A wide wooden swing seat in its own frame, full of patchwork quilts, with a jug of cold lemonade at its feet.
+  kind: thing
+  skills:
+  - [Doctor, "dresses everyone's wounds and rocks them to sleep in the swing", "Work, then all Rest"]
+  - [Tailoring, tucks everyone in under the quilts so well that they fall asleep at once, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Lonely inn, Boarded-up chapel]
+  after: The jug is empty, and the quilts lie rumpled over the swing seat.
+- name: Sleeping rooster
+  concept: A big red rooster asleep on a fence post; when it crows, all devils must believe that it is morning.
+  kind: animal
+  skills:
+  - [Animal Handling, wakes it gently and shows it a lamp like a rising sun, Talk]
+  - [Artistry, crows so beautifully that it wakes up and has to answer, Work]
+  holds: [next fight easier]
+  rooms: [Dusty inn yard, Graveyard of hats]
+  after: It stands upright on the post and crows with a wide open beak.
+- name: Wild wind wheel
+  concept: A rusty iron wind wheel on a low tower, its loose blades as sharp as axes, the first two already flying off.
+  kind: thing
+  skills:
+  - [Ranged, jams its gears with one well-placed shot, Attack]
+  - [Nature, tells the wind to lie down, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Scarecrow field, Bridge over a dry river]
+  after: The wind wheel stands still, with half of its blades missing.
+- name: Rattlesnake in a boot
+  concept: A rattlesnake rising out of an old boot, its mouth wide open and its tail rattling.
+  kind: animal
+  skills:
+  - [Survival, holds it down with a forked stick and laces the boot shut, Work]
+  - [Animal Handling, "sways to and fro until it slides back in sleepily, and laces the boot shut", Work]
+  holds: ["danger: one injury"]
+  rooms: [Inn attic of boots, "Hangman's cottage"]
+  after: The old boot is laced up to the top, and only the tip of a rattle sticks out.
+- name: Scarecrows arm in arm
+  concept: Five straw scarecrows in black hats, standing arm in arm across the whole way with glowing red eyes.
+  kind: thing
+  skills:
+  - [Melee, mows down the three in the middle with one swing, Attack]
+  - [Spirit, "drives the devils out of the straw, and the three in the middle fall down", Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Hill of broken wheels, Bridge over a dry river, Graveyard of hats]
+  after: A wide gap is open, with three heaps of straw and three black hats between the last two scarecrows.

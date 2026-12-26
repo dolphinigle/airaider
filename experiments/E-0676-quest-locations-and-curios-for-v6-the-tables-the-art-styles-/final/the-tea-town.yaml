@@ -1,0 +1,186 @@
+location: The tea town
+enemy: Eastern Empire
+land: Settlement
+rooms:
+- name: Tea bush terraces
+  concept: Rounded rows of green tea bushes climbing a hillside in steps, with the curved roofs of the town above.
+  ground: A level earth path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Narrow stair street
+  concept: A steep, narrow stone stair between old wooden houses, with strings of red lanterns across it.
+  ground: A flat stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tea market
+  concept: A small square with awnings, open baskets of tea leaves in every shade of green and brown, and a giant scale.
+  ground: Flat grey paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Open teahouse
+  concept: A three-storey teahouse, open along its whole front, with carved balconies, red lanterns and low tables on every floor.
+  ground: Polished red floorboards
+  cover: half covered
+  holds: [fight, curio]
+  classic: tea house
+- name: Firework makers' workshop
+  concept: A long workshop with rows of paper tubes, jars of coloured powder and half-built paper stars hanging from the roof.
+  ground: Damp stone floor
+  cover: indoors
+  holds: [fight, curio]
+  classic: fireworks workshop
+- name: Tea roasting room
+  concept: A hot room with a row of wide iron pans set in brick stoves, and flat baskets of drying leaves on the walls.
+  ground: Warm brick floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Lantern loft
+  concept: A big dark loft crammed with glowing paper lanterns in every shape, such as fish, moons and flowers.
+  ground: Bare wide floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Steaming back lane
+  concept: A crooked lane between kitchen doors, with towers of bamboo steamers, hanging roast ducks and clouds of white steam.
+  ground: Wet smooth cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Teapot shop
+  concept: A narrow shop with thousands of small brown teapots on shelves up to its ceiling, and a long ladder on wheels.
+  ground: Pale clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Roof terrace
+  concept: A wooden terrace above the curved roofs, with small trees in pots, washing on poles and the whole town below.
+  ground: Weathered planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Festival stairs
+  concept: The great stair of the town, as wide as a square, with hundreds of red lanterns and a giant paper dragon above it.
+  ground: A broad stone square
+  cover: outdoors
+  holds: [fight, boss]
+- name: Governor's hall
+  concept: A high hall of red pillars with a judge's desk, a wall of letter drawers and a golden teapot as big as a hut.
+  ground: Dark polished stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Lonely chair bearer
+  concept: A strong wolfkin woman sitting on the front pole of a red sedan chair and waiting for a partner who has run away.
+  kind: person
+  skills:
+  - [Athletics, takes the back poles and carries the chair up the hill with her, Work]
+  - [Negotiation, "offers her a whole company of partners, and better pay", Talk]
+  holds: [recruit]
+  rooms: [Narrow stair street, Tea market]
+  after: She stands beside the sedan chair with a big smile, stretching her arms, a bag on her back.
+- name: Masked assassin
+  concept: A masked man in black, sitting on a stool beside a giant red paper lantern and dripping poison on his needles.
+  kind: person
+  skills:
+  - [Roguery, creeps up and pulls the lantern over him, Walk]
+  - [Intimidation, roars so loudly that he hides in the lantern, Angry]
+  holds: [captive]
+  rooms: [Roof terrace, Steaming back lane]
+  after: He is stuck in the red lantern, his sour face without its mask looking out at the top and his roped hands at the bottom.
+  classic: assassin
+- name: Waving lucky cat
+  concept: A fat white porcelain cat as big as a person, waving one paw, gold coins sticking out of the slot in its belly.
+  kind: thing
+  skills:
+  - [Crafting, opens its back and takes the coins out from between the wheels, Work]
+  - [Smithing, levers off the iron plate in its back, Work]
+  holds: [gold]
+  rooms: [Teapot shop, Tea market]
+  after: Its paw no longer waves, and the slot in its belly is dark and empty.
+- name: Cricket fighter
+  concept: A grinning man at a small table with a fighting cricket in a tiny bamboo cage, and a locked box as the prize.
+  kind: person
+  skills:
+  - [Nature, "finds a much bigger cricket under a stone, and it wins", Work]
+  - [Doctor, "slips a drop of sleeping medicine into his cricket's water", Work]
+  holds: [loot box]
+  rooms: [Open teahouse, Steaming back lane]
+  after: He shrugs with empty hands, his cricket lies on its back in the cage, and the box is gone.
+- name: Broken sky-blue vase
+  concept: The big broken half of a porcelain vase on a wooden stand, as blue and bright as the summer sky.
+  kind: thing
+  skills:
+  - [Artistry, "knows this rare blue, and wraps every piece in cloth", Work]
+  - [Mining, breaks it into neat pieces with a small hammer, Work]
+  holds: [material]
+  rooms: [Teapot shop, Open teahouse]
+  after: The wooden stand is empty except for a little blue dust.
+- name: Stack of tea chests
+  concept: A tall stack of tea chests, painted with flowers and packed for the Empress's court.
+  kind: thing
+  skills:
+  - [Lore, reads the labels and takes the finest kinds, Work]
+  - [Cooking, smells at every chest and fills the best tea into bags, Work]
+  holds: [goods]
+  rooms: [Tea market, Tea roasting room]
+  after: All the chests are open, with only a few loose leaves left in them.
+  classic: tea chests
+- name: Teapot with a tail
+  concept: A big golden teapot walking on four furry paws, with a bushy tail, for a raccoon dog has crept inside.
+  kind: animal
+  skills:
+  - [Animal Handling, tickles its tail until it crawls out, Work]
+  - [Cooking, lures it out with a warm rice cake, Work]
+  holds: [valuable item]
+  rooms: [Open teahouse, Tea bush terraces]
+  after: A sleepy raccoon dog sits there and scratches its ear, and the teapot is gone.
+- name: Cabinet of hundred drawers
+  concept: A tall medicine cabinet with a hundred little drawers, dried roots and herbs sticking out of them.
+  kind: thing
+  skills:
+  - [Doctor, "finds the right herbs for everyone's wounds", "Work, then all Rest"]
+  - [Alchemy, mixes a strong healing drink out of twelve drawers, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Tea roasting room, Tea market]
+  after: All the little drawers hang open, and they are empty.
+- name: Paper dragon costume
+  concept: A long festival dragon of red paper on a row of trestles, with golden horns, a huge open mouth and room for many legs.
+  kind: thing
+  skills:
+  - [Artistry, "teaches everyone the dragon dance, and the guards will run away", Work]
+  - [Tailoring, "mends the torn paper, and everyone slips under it to scare the guards", Work]
+  holds: [next fight easier]
+  rooms: ["Firework makers' workshop", Lantern loft]
+  after: The trestles stand there bare, with a scrap of red paper on one of them.
+- name: Wild firework wheel
+  concept: A big firework wheel on a post, spinning madly and spitting fire and sparks to all sides.
+  kind: thing
+  skills:
+  - [Alchemy, throws a powder on it that puts out every flame, Work]
+  - [Ranged, "shoots the pin out of its middle, and it stops and burns out", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Firework makers' workshop", Roof terrace]
+  after: The wheel stands still, burnt black and without a spark.
+- name: Shouting lantern
+  concept: A round red lantern on a post with an angry living face, its paper mouth wide open to call the guards.
+  kind: thing
+  skills:
+  - [Tailoring, sews its paper mouth shut, Work]
+  - [Spirit, sends the angry little ghost out of it with a prayer, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Tea bush terraces, Narrow stair street]
+  after: The lantern is dark, and its eyes and mouth are shut.
+- name: Fan dancer
+  concept: A smiling elf woman in red silk, dancing with two open fans that have knives along their edges.
+  kind: person
+  skills:
+  - [Artistry, dances along so well that she gives up and bows, Work]
+  - [Melee, knocks both fans out of her hands, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Open teahouse, Lantern loft, Roof terrace]
+  after: She bows gracefully with empty hands, and both fans lie on the ground.
+- name: Locked street gate
+  concept: A red wooden gate with a little tiled roof, held shut by a big brass lock shaped like a fish.
+  kind: thing
+  skills:
+  - [Roguery, "picks the lock in the fish's mouth", Work]
+  - [Smithing, cuts through the brass fish with a file, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Narrow stair street, Steaming back lane, Tea bush terraces]
+  after: Both halves of the gate stand open, and the brass fish hangs loose from one of them.

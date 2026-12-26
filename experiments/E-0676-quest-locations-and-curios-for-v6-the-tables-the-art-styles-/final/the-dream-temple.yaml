@@ -80,7 +80,7 @@ curios:
   - [Magic, melts the wax around it with a small flame, Attack]
   - [Artistry, carves the box out of the wax like a sculptor, Work]
   holds: [loot box]
-  rooms: [Giant candles, Twisted corridor]
+  rooms: [Twisted corridor, Stairs to nowhere]
   after: The candle has an empty hole in its side.
 - name: Enchanted sleeper
   concept: A handsome elf man in a fine white shirt, fast asleep on a stone bed under a veil of pink mist.
@@ -135,7 +135,7 @@ curios:
   - [Artistry, plays soft music while everyone takes a nap, "Work, then all Rest"]
   - [Alchemy, "drips lavender oil on the pillows, and everyone sleeps deeply", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Hall of beds, Cloud garden]
+  rooms: [Wall of closed eyes, Star pool]
   after: The bed is rumpled, with the dents of several sleepers in it.
 - name: Pot of black coffee
   concept: A big coffee pot steaming on a small iron stove, with a row of little cups.

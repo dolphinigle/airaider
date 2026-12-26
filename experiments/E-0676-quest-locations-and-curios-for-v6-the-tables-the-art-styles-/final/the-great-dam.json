@@ -265,7 +265,7 @@
    "skills": [
     [
      "Cooking",
-     "feels which flour is dry and takes only the good sacks",
+     "sifts the damp lumps out of the flour, so that every sack can be used",
      "Work"
     ],
     [
@@ -411,17 +411,17 @@
   },
   {
    "name": "Angry giant beaver",
-   "concept": "A beaver as big as a bear, sitting on a gnawed wooden beam and baring its long orange teeth.",
+   "concept": "A beaver as big as a bear, sitting on a gnawed wooden beam and baring orange teeth that have grown far too long.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "holds out a fresh willow branch and speaks to it quietly",
-     "Talk"
+     "strokes its head until it holds still and files its teeth short",
+     "Work"
     ],
     [
-     "Nature",
-     "cuts it a fresh willow branch, the wood that beavers like best",
+     "Doctor",
+     "files its teeth short, for such long ones hurt",
      "Work"
     ]
    ],
@@ -432,7 +432,7 @@
     "Foot of the dam",
     "Sluice gates"
    ],
-   "after": "It sits on the beam, happily gnawing at a fresh green branch in its paws."
+   "after": "It sits on the beam with short, neat teeth and a contented smile."
   },
   {
    "name": "Broken lift",

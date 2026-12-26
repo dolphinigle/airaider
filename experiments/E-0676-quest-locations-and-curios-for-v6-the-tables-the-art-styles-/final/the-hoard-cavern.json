@@ -134,7 +134,7 @@
    "skills": [
     [
      "Lore",
-     "shows him a mistake in his book, and he starts all over",
+     "shows him a mistake in his book, and takes the coins while he looks for it",
      "Talk"
     ],
     [
@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Hall of statues",
+    "Heap of thrones",
     "Stolen paintings cave"
    ],
    "after": "The stone king holds out two hands without fingers, and the box is gone."
@@ -400,7 +400,7 @@
    ],
    "rooms": [
     "Stolen paintings cave",
-    "Heap of thrones"
+    "Hall of statues"
    ],
    "after": "She smiles with her eyes and her mouth closed, and her strings are still."
   },

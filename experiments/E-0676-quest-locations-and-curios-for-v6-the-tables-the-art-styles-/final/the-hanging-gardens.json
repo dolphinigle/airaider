@@ -1,0 +1,458 @@
+{
+ "location": "The hanging gardens",
+ "enemy": "Celestials",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Flower-hung gate",
+   "concept": "A white city gate with red and pink flowers pouring over its walls like a flood.",
+   "ground": "Smooth white paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of flower pots",
+   "concept": "The foot of a white stair street with flower pots on every step, window sill and wall.",
+   "ground": "Clean pale cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flower market",
+   "concept": "A round square with striped stalls and carts full of cut flowers in every colour.",
+   "ground": "Sunny paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Garden waterfall",
+   "concept": "A bright waterfall dropping past three green terraces into a round stone pool.",
+   "ground": "A wide garden path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "waterfall"
+  },
+  {
+   "name": "Beekeeper's garden",
+   "concept": "A garden with rows of purple lavender and white beehives built like little temples.",
+   "ground": "Short dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "beekeeper's garden"
+  },
+  {
+   "name": "Tower of buckets",
+   "concept": "A tall open tower with two big wheels and an endless chain of buckets that lifts water to the gardens.",
+   "ground": "Wet stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cellar under the roots",
+   "concept": "A cool vaulted cellar below the gardens, with long roots hanging through its roof and rows of big water jars.",
+   "ground": "Damp smooth clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flower pot workshop",
+   "concept": "An open workshop with potters' wheels, a round kiln and shelves of clay pots up to the roof.",
+   "ground": "Clay-dusted boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue pool courtyard",
+   "concept": "The quiet inner court of a rich house, with a long blue pool and white jasmine hanging from its balconies.",
+   "ground": "Blue and white tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "High garden balcony",
+   "concept": "A broad white balcony with stone urns, looking out over all the green terraces of the city.",
+   "ground": "Warm white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Court of winged lions",
+   "concept": "A palace court with two stone lions as big as houses, their spread wings overgrown with white roses.",
+   "ground": "Polished pink marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Temple of living flowers",
+   "concept": "A round white temple at the very top of the city, its high dome woven from living flowers, with light falling through.",
+   "ground": "White marble mosaic",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Bored rich man",
+   "concept": "A bored man in silk on a marble couch, holding out a fat purse to anyone who can make him laugh.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays a drunken angel who cannot find his halo",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "walks past on both hands with a flower pot on one foot",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Blue pool courtyard",
+    "High garden balcony"
+   ],
+   "after": "He lies on the couch and holds his belly with laughter, and the purse is gone."
+  },
+  {
+   "name": "Box on a water jet",
+   "concept": "A marble basin with a strong jet of water, and a small locked box dancing on top of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "knocks the box off the jet with a blunt arrow",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "leaps up and catches the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Garden waterfall",
+    "Blue pool courtyard"
+   ],
+   "after": "The jet rises from the basin with nothing on top of it."
+  },
+  {
+   "name": "Cheeky gardener",
+   "concept": "An elf woman with big garden shears, beside a bush that she has cut into a fat angel with donkey's ears.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "praises her as a true artist, the first one ever to do so",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay in a company where jokes are allowed",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Street of flower pots",
+    "Flower-hung gate"
+   ],
+   "after": "She stands beside the bush with a wide grin, the shears over her shoulder and a bag on her back."
+  },
+  {
+   "name": "Tell-tale lady",
+   "concept": "A rich lady in white silk on a stone bench with a back, writing her neighbours' sins into a little book for the angels.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "makes the ivy grow around her and the bench",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars at her to sit still while she is tied up with ivy",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Street of flower pots",
+    "Garden waterfall"
+   ],
+   "after": "She sits tied to the back of the bench with long green ivy, her hands bound and her lips pressed together."
+  },
+  {
+   "name": "Hundred-year-old honey",
+   "concept": "A cracked old clay jar as high as a person, full of honey so old that it is as golden and hard as amber.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "melts it slowly over a small fire and pours it into jars",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks it out in big golden lumps with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Beekeeper's garden",
+    "Flower market"
+   ],
+   "after": "The cracked old jar is empty, with only a few golden crumbs at its bottom."
+  },
+  {
+   "name": "Cart of lemon trees",
+   "concept": "A flat cart with six small lemon trees in clay pots, heavy with yellow lemons.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks every ripe lemon without hurting the trees",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "presses the lemons and fills the juice into bottles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Flower pot workshop",
+    "Cellar under the roots"
+   ],
+   "after": "The six little trees stand on the cart without a single lemon."
+  },
+  {
+   "name": "Snake with golden apple",
+   "concept": "A fat green snake coiled around a small apple tree, guarding its one golden apple.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts the snake off gently, picks the apple and puts it back",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up from behind and picks the apple while it yawns",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Garden waterfall",
+    "High garden balcony"
+   ],
+   "after": "The snake stares in surprise at the bare twig where the golden apple was.",
+   "classic": "golden apple"
+  },
+  {
+   "name": "Fruit bowl of the gods",
+   "concept": "A golden bowl on lion's feet, as big as a bathtub, piled high with peaches, grapes, figs and melons.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts up a great fruit salad for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "gives everyone the fruits that close wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Flower market",
+    "High garden balcony"
+   ],
+   "after": "Only stones, skins and bare stalks are left in the golden bowl.",
+   "classic": "fruit bowl of the gods"
+  },
+  {
+   "name": "Stand of bird nets",
+   "concept": "A wooden stand hung with big fine nets, made to keep the birds off the cherries.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "knots them into nets strong enough for angels' wings",
+     "Work"
+    ],
+    [
+     "Survival",
+     "shows everyone how to throw them over a pair of wings",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Beekeeper's garden",
+    "Flower-hung gate"
+   ],
+   "after": "The wooden stand is empty, without a single net."
+  },
+  {
+   "name": "Seed-spitting sunflower",
+   "concept": "A sunflower twice as high as a person in a big clay pot, spitting hard seeds in every direction.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "holds up a shield until it has spat its last seed",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a wall of boards and waits until it has no seeds left",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Street of flower pots",
+    "Flower pot workshop"
+   ],
+   "after": "Its big round face is empty, and it lets its head hang."
+  },
+  {
+   "name": "Fluffy lapdog",
+   "concept": "A fluffy white lapdog with a golden bow on a silk cushion, yapping loudly enough for the whole city.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "wins it over with a tug of war for a rag doll",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews it a doll of rags to chew on",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Flower-hung gate",
+    "Flower market"
+   ],
+   "after": "It lies on its cushion and chews happily on a rag doll."
+  },
+  {
+   "name": "Angry angel gardener",
+   "concept": "An angel in a straw hat, shaking his rake in fury at the footprints in the little flower bed before him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "plants fresh flowers in every footprint",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "says sorry like a captain and has the squad put the bed in order",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Beekeeper's garden",
+    "Tower of buckets"
+   ],
+   "after": "He leans on his rake and smiles at a flower bed full of fresh flowers."
+  },
+  {
+   "name": "Gate with falling water",
+   "concept": "A stone gate with a roaring curtain of water falling inside it, and a rusty iron wheel at its side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "frees the rusty wheel and shuts the water off",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks open a drain at the top, and the water runs off behind",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tower of buckets",
+    "Cellar under the roots"
+   ],
+   "after": "Only a few drops fall inside the gate, and the way is open."
+  }
+ ]
+}

@@ -178,7 +178,7 @@
    "classic": "keyhole in a giant skull"
   },
   {
-   "name": "Man in a red tangle",
+   "name": "Man tangled in thread",
    "concept": "An elf man in traveller's clothes, sitting hopelessly tangled up in the long red thread that should have led him out.",
    "kind": "person",
    "skills": [
@@ -209,12 +209,12 @@
    "skills": [
     [
      "Roguery",
-     "creeps up and pulls her own skull bag over her head",
+     "creeps up and pulls a skull bag over her head",
      "Walk"
     ],
     [
      "Magic",
-     "makes the skull in her hands say hello, and ties her up in her fright",
+     "makes the skull in her hands say hello, and pulls a bag over her head in her fright",
      "Attack"
     ]
    ],
@@ -399,7 +399,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Wall of skulls",
+    "Stairs below the city",
     "Shelf grave tunnel"
    ],
    "after": "All nine skulls are silent, with their jaws pressed tightly together."

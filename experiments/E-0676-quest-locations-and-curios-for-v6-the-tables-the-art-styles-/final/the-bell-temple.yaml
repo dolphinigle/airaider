@@ -71,13 +71,13 @@ curios:
   - [Athletics, tips the bell over with a strong shoulder, Work]
   - [Mining, levers the edge up with a pickaxe until the bell tips over, Work]
   holds: [recruit]
-  rooms: [Yard of cracked bells, Bell foundry]
+  rooms: [Walkway of bells, Bell foundry]
   after: The bell lies on its side, and a grinning catfolk man sits in its opening with a finger in his ear.
 - name: Bell metal dealer
   concept: A greedy woman with a fat money belt, kneeling on a rolled-out red carpet and weighing stolen bells on a small scale.
   kind: person
   skills:
-  - [Negotiation, "sells her the carpet, and rolls her up in it while she tries how soft it is", Talk]
+  - [Negotiation, "buys the carpet from her, and rolls it up with her still on it", Talk]
   - [Intimidation, roars so loudly that she rolls herself up in the carpet to hide, Angry]
   holds: [captive]
   rooms: [Walkway of bells, Silent prayer hall]
@@ -97,7 +97,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, "shoots through the string, and the box drops out", Attack]
-  - [Smithing, bends the iron hook open and takes the box down, Work]
+  - [Smithing, "bends open the iron hook that holds the string, and takes the box down", Work]
   holds: [loot box]
   rooms: [Red bell maples, Bell rope room]
   after: The bell hangs in its frame with nothing inside it.
@@ -108,7 +108,7 @@ curios:
   - [Nature, cuts only the ripe stems so that they go on humming, Work]
   - [Melee, takes each stem off with one clean blow, Attack]
   holds: [material]
-  rooms: [Red bell maples, Stair of small bells]
+  rooms: [Red bell maples, Stair of small bells, Yard of cracked bells]
   after: Only short blue stumps are left, silent and dull.
 - name: Rack of paper umbrellas
   concept: A long wooden rack full of bright paper umbrellas in red, yellow and blue, for pilgrims caught in the rain.
@@ -136,10 +136,10 @@ curios:
   - [Spirit, "strokes its edge with a wooden stick, and the holy hum heals everyone", "Work, then all Rest"]
   - [Doctor, lets everyone lean against it until the hum has loosened every pain, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Silent prayer hall, Temple kitchen]
+  rooms: [Silent prayer hall, Walkway of bells]
   after: The bowl is silent and its light is gone.
 - name: Basket of hand bells
-  concept: A big open basket full of small bronze hand bells, green with rust, whose clear sound spirits cannot stand.
+  concept: A big open basket full of small bronze hand bells, green with rust, whose clear sound calms angry spirits.
   kind: thing
   skills:
   - [Smithing, fits new clappers and gives everyone a bell, Work]
@@ -154,7 +154,7 @@ curios:
   - [Athletics, jumps up to hold the clapper and wraps a blanket around it, Work]
   - [Tailoring, catches the clapper in a thick padded bag and sews it shut, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Wooden bell tower, Yard of cracked bells]
+  rooms: [Wooden bell tower, Bell foundry]
   after: The bell hangs still, with thick cloth wrapped around its clapper.
 - name: Monk at the alarm bell
   concept: A living monk made of wood, lifting a big hammer to strike the bronze alarm bell that hangs on a post beside him.
@@ -170,7 +170,7 @@ curios:
   concept: A tiger made of red maple leaves with claws of sharp bark, crouching low and showing its teeth.
   kind: animal
   skills:
-  - [Animal Handling, "scratches it under the chin until it purrs", Work]
+  - [Animal Handling, lets it chase a long ribbon until it rolls over and purrs, Work]
   - [Magic, "puts a spell of good mood on it", Attack]
   holds: ["danger: one injury"]
   rooms: [Red bell maples, Yard of cracked bells]

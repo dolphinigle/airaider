@@ -80,7 +80,7 @@ curios:
   - [Ranged, "shoots through its string, and the box falls", Attack]
   - [Roguery, cuts it down without making a single bell ring, Work]
   holds: [loot box]
-  rooms: [Offering grove, Bear gate]
+  rooms: [Paw-print road, Bear gate]
   after: The ribbons and bells still hang in the tree, and the box is gone.
 - name: Man covered in honey
   concept: An elf man tied up in a big stone bowl, honey running down his hair and shirt, left as a snack for the bears.
@@ -124,9 +124,9 @@ curios:
   kind: thing
   skills:
   - [Lore, "says the old words of thanks, and her hands open", Work]
-  - [Mining, taps on her stone fingers until they open, Work]
+  - [Mining, drives thin wedges under her stone fingers until they open, Work]
   holds: [valuable item]
-  rooms: [Green pool court, Corridor of carvings]
+  rooms: [Green pool court, Offering grove]
   after: Her stone hands are open and empty.
 - name: Bear-head fountain
   concept: A stone pillar with a bear's head, warm clear water running from its mouth into a round bowl.

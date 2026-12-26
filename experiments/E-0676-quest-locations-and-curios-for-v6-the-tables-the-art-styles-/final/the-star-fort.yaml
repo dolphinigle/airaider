@@ -81,7 +81,7 @@ curios:
   - [Animal Handling, "tickles its chin until it rolls over, off the box", Work]
   - [Nature, "holds out a bunch of catnip, and it gets up at once", Work]
   holds: [loot box]
-  rooms: [Hall of model castles, "Officers' club"]
+  rooms: ["Officers' club", Fencing hall]
   after: The cat sits in the castle courtyard and licks its paw, and the box is gone.
 - name: Soldier on one leg
   concept: A wolfkin woman in a blue coat, standing on one leg on a stool with a cannonball on her head, punished for laughing on parade.
@@ -175,7 +175,7 @@ curios:
   - [Ranged, "shoots the feather off his hat, and he bows to such a master", Attack]
   holds: ["danger: one injury"]
   rooms: [Fencing hall, Zigzag gateway, Sharp fort corner]
-  after: He bows deeply with his hat in his hand, and his sword stays in its sheath.
+  after: He bows deeply with his hat in his hand and his sword in its sheath.
 - name: Row of chained cannons
   concept: Three heavy cannons standing wheel to wheel right across the way, held together by one thick chain.
   kind: thing

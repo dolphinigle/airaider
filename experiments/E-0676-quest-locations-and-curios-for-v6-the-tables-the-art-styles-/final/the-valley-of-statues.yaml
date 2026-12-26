@@ -73,7 +73,7 @@ curios:
   rooms: [Stone hands, Field of heads]
   after: The stone finger is bare, with a pale stripe where the ring was.
 - name: Box in a stone ear
-  concept: A giant stone ear standing in the sand, with a small locked box stuck deep inside it.
+  concept: A giant stone ear standing upright on its edge, with a small locked box stuck deep inside it.
   kind: thing
   skills:
   - [Doctor, "draws the box out with long tongs, as any ear doctor would", Work]
@@ -144,7 +144,7 @@ curios:
   - [Spirit, "calls the hero's spirit, and he blesses everyone's weapons", Attack]
   - [Lore, "tells his story aloud, and he answers with his blessing", Work]
   holds: [next fight easier]
-  rooms: [Trench of stone soldiers, Two stone legs]
+  rooms: [Two stone legs, Cave under the cloak]
   after: The hero's raised stone sword shines with a warm golden light.
   classic: statue of a hero
 - name: Giant thorn ball
@@ -163,7 +163,7 @@ curios:
   - [Artistry, hums a lullaby until his eye falls shut, Work]
   - [Leadership, "reports like a herald that the kingdom is well, and he may sleep on", Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Field of heads, "Kings' quarry"]
+  rooms: [Two stone legs, "Kings' quarry"]
   after: His eyes are shut again, and his mouth hangs a little open, as if he snored.
 - name: Stamping stone foot
   concept: A giant stone foot, broken off above the ankle, lifting its toes and stamping at everybody who passes.

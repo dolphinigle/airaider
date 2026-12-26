@@ -152,7 +152,7 @@
   },
   {
    "name": "Spinning wheel with a box",
-   "concept": "A black and white spiral wheel as high as a person spinning on a stand, a small box fixed in its middle.",
+   "concept": "A black and white wheel with curved spokes, as high as a person, spinning on a stand, a small box fixed in its middle.",
    "kind": "thing",
    "skills": [
     [
@@ -170,7 +170,7 @@
     "loot box"
    ],
    "rooms": [
-    "Wavy room",
+    "Candle spiral room",
     "Little pendulum hall"
    ],
    "after": "The wheel stands still, with an empty hook in its middle."
@@ -271,8 +271,8 @@
     "goods"
    ],
    "rooms": [
-    "Candle spiral room",
-    "Pilgrims' porch"
+    "Pilgrims' porch",
+    "Sleepers' hall"
    ],
    "after": "The wooden frame is empty, with a few drops of purple wax on it."
   },

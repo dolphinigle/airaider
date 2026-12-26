@@ -1,0 +1,461 @@
+{
+ "location": "The caravan pass",
+ "enemy": "Catfolk Bazaar",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Road of painted stones",
+   "concept": "A windy mountain road with tall stones beside it, painted red, white and blue, and a narrow gap between white peaks behind.",
+   "ground": "Hard stony dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bend of broken carts",
+   "concept": "A sharp bend of the road above a deep valley, with smashed carts and burst bales lying on the rocks below.",
+   "ground": "Gravel with wheel ruts",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Road between snow walls",
+   "concept": "A road dug through deep snow, with smooth white walls three times as high as a person on both sides.",
+   "ground": "Hard trampled snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rest stop gate",
+   "concept": "A long wall of rough stones in the wind, with a heavy wooden gate and the smoke of many fires rising behind it.",
+   "ground": "Frozen mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Caravan camp",
+   "concept": "A big walled courtyard with round felt tents, stacks of bales and a dozen small tea fires.",
+   "ground": "Flat trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "caravan camp"
+  },
+  {
+   "name": "Yak stable",
+   "concept": "A low, dark stone stable with thick wooden posts, hay in long troughs and red tasselled yak harness on pegs.",
+   "ground": "Straw on flat stones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bale store",
+   "concept": "A stone barn as high as a church, stacked to its roof with bales of wool and tea, with tall ladders between them.",
+   "ground": "Wide dusty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sooty tea kitchen",
+   "concept": "A long black kitchen with a row of copper kettles as big as bathtubs over glowing fires, and shelves of clay cups.",
+   "ground": "Sooty stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Travellers' sleeping hall",
+   "concept": "A low wooden hall with one endless bed along its back wall, rolled blankets lying on it side by side.",
+   "ground": "Smooth old floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ledge of frozen waterfalls",
+   "concept": "A cliff with five frozen waterfalls hanging down it like blue candles, each one as high as a tower.",
+   "ground": "A broad icy rock ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower of yak horns",
+   "concept": "The highest point of the pass between two white peaks, with a tower built of thousands of yak horns and small bells.",
+   "ground": "Bare wind-swept rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Caravan master's hall",
+   "concept": "A high hall of carved wood with carpets on every wall, giant brass tea urns and a throne built of saddles.",
+   "ground": "Thick patterned rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stand of fur coats",
+   "concept": "A wooden stand with three thick fur coats, the biggest one sagging heavily, gold coins shining through its torn lining.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the lining and catches the coins",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "knows where rich travellers hide their gold and empties every seam",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Travellers' sleeping hall",
+    "Bale store"
+   ],
+   "after": "The coats hang light and loose on the stand, the lining of the biggest one turned inside out.",
+   "classic": "furs"
+  },
+  {
+   "name": "Box in a wool bale",
+   "concept": "A tightly roped bale of white wool, chest-high, with the corner of a small iron box sticking out of its side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "cuts the ropes in the right order, and the box slides out",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots through the ropes, and the bale bursts open",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Rest stop gate",
+    "Bend of broken carts"
+   ],
+   "after": "The bale has burst open into a fluffy heap of white wool, and the box is gone."
+  },
+  {
+   "name": "Overloaded porter",
+   "concept": "A strong wolfkin woman on her knees under a tower of bales three times her own size, tied to her back.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the whole tower off her back",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her better pay for carrying less, and unties the load",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Road of painted stones",
+    "Ledge of frozen waterfalls"
+   ],
+   "after": "She kneels there stretching her arms with a happy smile, and the tower of bales stands beside her."
+  },
+  {
+   "name": "Robbers' spy on a carpet",
+   "concept": "A catfolk man lying on his belly on a spread blue carpet, watching the caravans through a brass spyglass and taking notes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up from behind and rolls him up in the carpet",
+     "Walk"
+    ],
+    [
+     "Athletics",
+     "grabs the edge of the carpet and rolls him up with one strong pull",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Caravan camp",
+    "Ledge of frozen waterfalls"
+   ],
+   "after": "He lies rolled up in the blue carpet with a rope around it, only his cross face and his roped hands looking out.",
+   "classic": "rolled in a carpet"
+  },
+  {
+   "name": "Golden stone snail",
+   "concept": "A grey boulder with the coiled shell of an ancient giant snail in it, which has turned to shining golden stone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chisels the golden shell out of the rock",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "splits the boulder with iron wedges and a heavy hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Bend of broken carts",
+    "Ledge of frozen waterfalls"
+   ],
+   "after": "The boulder has a deep round hollow with the pattern of the snail in it, and the shell is gone."
+  },
+  {
+   "name": "Stack of tea chests",
+   "concept": "A stack of wooden tea chests with painted mountains on them, one lid open and dark tea leaves spilling out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "brews a sip of each tea and packs them all",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows by the smell that the leaves are good and takes them all",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Bale store",
+    "Sooty tea kitchen"
+   ],
+   "after": "Only one chest is left, open and empty except for a few leaves.",
+   "classic": "tea chests"
+  },
+  {
+   "name": "White lead yak",
+   "concept": "A huge white yak with combed fur and a proud face, a silver bell set with blue stones hanging from its neck.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "brushes its fur until it bends its neck and gives up the bell",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "ties a much prettier red ribbon round its neck, in exchange for the bell",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Yak stable",
+    "Road between snow walls"
+   ],
+   "after": "It stands there prouder than before, a big red ribbon around its neck instead of the silver bell."
+  },
+  {
+   "name": "Woman with healing tea",
+   "concept": "A gentle elf woman in a thick felt coat, kneeling at a tiny tea fire with seven steaming bowls, waving everybody closer.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "trades her the latest news from the valley for tea for everyone",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "helps her choose the right healing roots for everyone's bowl",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Caravan camp",
+    "Rest stop gate"
+   ],
+   "after": "She kneels there with a content smile, the tea fire burned down and all seven bowls empty."
+  },
+  {
+   "name": "Guards' tea urn",
+   "concept": "A big brass tea urn on a small stove, with a tray of ten cups set out for the guards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "stirs in a sleeping powder, for guards never refuse tea",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "stirs in a jar of the hottest pepper, for guards never refuse tea",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Sooty tea kitchen",
+    "Travellers' sleeping hall"
+   ],
+   "after": "All ten cups are gone from the tray, and only a little steam still rises from the urn."
+  },
+  {
+   "name": "Smoking dung fire",
+   "concept": "A big heap of wet yak dung in a stone ring, burning badly and pouring out thick, stinging yellow smoke.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "rakes out the wet dung and lays on dry wood, so that it burns clean",
+     "Work"
+    ],
+    [
+     "Magic",
+     "dries it with a hot spell until it burns clean",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Caravan camp",
+    "Yak stable"
+   ],
+   "after": "A small bright fire burns in the stone ring, without any smoke."
+  },
+  {
+   "name": "Smoke signaller",
+   "concept": "A catfolk woman kneeling at a small fire with a blanket in her hands, sending round puffs of smoke up to the guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her to put the fire out",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "tells her that her shift is over and that she has earned a rest",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Road of painted stones",
+    "Ledge of frozen waterfalls"
+   ],
+   "after": "She sits beside the dead fire, wrapped in her blanket, and no more smoke goes up."
+  },
+  {
+   "name": "Yak tangled in ropes",
+   "concept": "A big black yak caught in ropes and a torn tent, stamping and swinging its long horns at everybody.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with a low voice and pulls the ropes off",
+     "Talk"
+    ],
+    [
+     "Melee",
+     "cuts the ropes with two quick strokes, and it calms down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Road between snow walls",
+    "Yak stable",
+    "Rest stop gate"
+   ],
+   "after": "It stands there chewing peacefully, with the loose ropes and the tent cloth around its hooves."
+  },
+  {
+   "name": "Toll keeper at a barrier",
+   "concept": "A broad woman in a fur hat behind a closed red and white barrier between two posts, holding a thick book of rules.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "finds the rule in her own book that lets hired fighters pass for nothing",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "plays a rich merchant so well that she hurries to open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Rest stop gate",
+    "Road between snow walls",
+    "Bend of broken carts"
+   ],
+   "after": "The barrier points straight up, and she waves the way through with her fur hat in her hand.",
+   "classic": "toll keeper"
+  }
+ ]
+}

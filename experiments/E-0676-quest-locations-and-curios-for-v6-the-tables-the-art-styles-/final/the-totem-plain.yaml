@@ -91,7 +91,7 @@ curios:
   - [Cooking, "lures the ants away with a trail of syrup, then picks up the gold", Work]
   - [Mining, rakes the nuggets down with a long pickaxe, Work]
   holds: [gold]
-  rooms: [Line of stone stacks, Bison skull ring]
+  rooms: [Line of stone stacks, Bison skull ring, Totem pole field]
   after: The anthill is plain brown earth, with a few ants on it and no gold.
 - name: Box in a burrow
   concept: A big mound of earth with a round burrow in it, and a small box stuck in the hole like a cork in a bottle.
@@ -127,7 +127,7 @@ curios:
   - [Ranged, shoots the golden sun out of its beak, Attack]
   - [Athletics, climbs up the totem and pulls the sun out, Work]
   holds: [valuable item]
-  rooms: [Totem pole field, "Totem carvers' yard"]
+  rooms: [Line of stone stacks, Painted red rocks]
   after: The raven's beak is wide open and empty.
 - name: Sweat tent
   concept: A low round tent of hides with its flap open, a heap of red-hot stones inside and steam rolling out.
@@ -155,7 +155,7 @@ curios:
   - [Mining, knocks small stone wedges in where they are needed, Work]
   - [Smithing, hammers iron wedges in between the stones, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Line of stone stacks, Painted red rocks]
+  rooms: [Stone spiral, Painted red rocks]
   after: The stack stands straight and still, with thick wedges between its stones.
 - name: Smoke signal shaman
   concept: A bare-chested shaman with feathers in his hair, lifting a wet blanket off a smoking fire to call for help.
@@ -182,5 +182,5 @@ curios:
   - [Leadership, "gives orders like an officer, and two step left and two step right", Talk]
   - [Magic, pushes the two in the middle apart with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Fallen old totems, Totem pole field, "Totem carvers' yard"]
+  rooms: [Fallen old totems, "Totem carvers' yard", Painted tent camp]
   after: Two totems stand on the left and two on the right, with a wide gap between them.

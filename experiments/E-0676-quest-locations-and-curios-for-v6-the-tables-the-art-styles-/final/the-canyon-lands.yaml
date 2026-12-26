@@ -89,7 +89,7 @@ curios:
   - [Mining, digs her out with a pickaxe, Work]
   - [Magic, lifts the rocks off her with a spell, Attack]
   holds: [recruit]
-  rooms: [Old mine tunnel, Dry riverbed]
+  rooms: [Old mine tunnel, Deep red canyon]
   after: She sits on top of the heap, dusty and laughing, her pickaxe over her shoulder.
 - name: False guide
   concept: A smiling catfolk man in a guide's blue scarf, sitting against a boulder and drawing false maps to sell.
@@ -160,7 +160,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, pays her a little more than the vultures do, Talk]
-  - [Spirit, drives the greedy vulture spirit out of her with holy light, Attack]
+  - [Artistry, shows her a merry tune on the pipe that no vulture can stand, Work]
   holds: ["danger: next fight harder"]
   rooms: [Vulture tree, Deep red canyon]
   after: She sits on the rock with a small smile, and the bone pipe lies in her lap.

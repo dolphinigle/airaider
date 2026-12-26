@@ -1,0 +1,186 @@
+location: The crystal caves
+enemy: Celestials
+land: Caves
+rooms:
+- name: Shining cave mouth
+  concept: A dark cliff with a wide cave mouth, its edges set with clear crystals and white light shining out of it.
+  ground: Bare flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rainbow tunnel
+  concept: A narrow white tunnel with small crystals in its roof that throw stripes of rainbow light over its walls.
+  ground: Smooth white stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Crystal miners' tracks
+  concept: A timbered tunnel with wooden rails and a row of carts full of rough crystals standing against its wall.
+  ground: Packed grey gravel
+  cover: indoors
+  holds: [fight, curio]
+- name: Crystal cave
+  concept: A high cave full of clear crystals as big as trees, leaning across each other in every direction.
+  ground: Flat pale rock
+  cover: indoors
+  holds: [fight, curio]
+  classic: crystal cave
+- name: Crystal cutters' workshop
+  concept: A cave workshop with big grinding wheels, water troughs and shelves of crystals cut into balls and stars.
+  ground: Wet stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Turquoise crystal lake
+  concept: A still turquoise lake with clear crystals standing in it like icebergs, lit from below.
+  ground: A flat gravel shore
+  cover: indoors
+  holds: [fight, curio]
+- name: Purple hollow
+  concept: A small round cave like the inside of an egg, lined all over with short purple crystals.
+  ground: Smooth dark stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Needle roof cave
+  concept: A wide low cave with thousands of thin crystals hanging from its roof, as fine as needles.
+  ground: Dry white sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Crystal organ cave
+  concept: A tall narrow cave with a row of round crystals along its back, like the pipes of an organ.
+  ground: Polished grey rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Deep blue shaft
+  concept: A bottomless round shaft with blue crystals sticking out of its walls and a small plank bridge crossing it.
+  ground: A broad rock ledge
+  cover: indoors
+  holds: [fight, curio]
+- name: Winged crystal throne
+  concept: A dark domed cave with a throne of white crystal, two huge crystal wings growing out of the rock behind it.
+  ground: Dark polished stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Crystal sun
+  concept: A gigantic cavern with a ball of crystal spikes as big as a castle at its back, blazing like a sun.
+  ground: Shining white rock
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Stuck gold bucket
+  concept: A wooden winch over a low round well, with a bucket full of gold lumps jammed fast in its mouth.
+  kind: thing
+  skills:
+  - [Mining, knocks out the stone that holds the bucket, Work]
+  - [Athletics, turns the crank with full force until the bucket comes free, Work]
+  holds: [gold]
+  rooms: ["Crystal miners' tracks", Deep blue shaft]
+  after: The bucket hangs free on its rope above the well, empty.
+- name: Box seen eight times
+  concept: A ring of eight smooth crystals, each showing the same small locked box, though only one of the boxes is real.
+  kind: thing
+  skills:
+  - [Lore, follows the light and finds the real box, Work]
+  - [Roguery, knows every mirror trick and reaches for the right one, Work]
+  holds: [loot box]
+  rooms: [Crystal cave, Rainbow tunnel]
+  after: All eight crystals are clear and empty.
+- name: Miner with sore ears
+  concept: A wolfkin miner sitting on his toolbox with both hands pressed over his big ears, because the crystals never stop ringing.
+  kind: person
+  skills:
+  - [Tailoring, rolls soft wool into plugs that fit his ears, Work]
+  - [Doctor, soothes his ears with warm oil and plugs them with wool, Work]
+  holds: [recruit]
+  rooms: [Crystal organ cave, "Crystal miners' tracks"]
+  after: He sits on the toolbox with a wide grin, thick wool in both ears and his pickaxe over his shoulder.
+- name: Gem swallower
+  concept: An orc woman in miner's clothes, swallowing gems from a bowl with a big spoon to smuggle them out.
+  kind: person
+  skills:
+  - [Doctor, "tells her how those stones will have to come out, and she gives up", Talk]
+  - [Intimidation, roars at her to put down the spoon, Angry]
+  holds: [captive]
+  rooms: [Purple hollow, "Crystal cutters' workshop"]
+  after: She sits there holding her sore belly, her hands in irons and a heavy iron ball chained to her foot.
+- name: Gem cluster
+  concept: A dark rock as high as a person's chest, with a thick bunch of red, green and blue gems growing out of it.
+  kind: thing
+  skills:
+  - [Mining, breaks the gems out one by one with a pickaxe, Work]
+  - [Smithing, loosens the gems with a fine hammer and chisel, Work]
+  holds: [material]
+  rooms: [Purple hollow, Needle roof cave]
+  after: The dark rock is bare, with only small holes where the gems were.
+  classic: gem cluster
+- name: Tree of crystal beads
+  concept: A wooden stand like a small tree, hung with long strings of sparkling crystal beads.
+  kind: thing
+  skills:
+  - [Crafting, takes the strings down and packs them so that no bead breaks, Work]
+  - [Artistry, "sorts the strings by colour, as rich ladies like them, and packs them", Work]
+  holds: [goods]
+  rooms: ["Crystal cutters' workshop", Rainbow tunnel]
+  after: The wooden stand is bare, without a single bead.
+- name: Floating blue crystal
+  concept: A blue crystal as long as an arm, floating and turning slowly above a round stone pedestal.
+  kind: thing
+  skills:
+  - [Magic, beckons it down from the air with a word, Attack]
+  - [Tailoring, throws a silk cloth over it and pulls it down, Work]
+  holds: [valuable item]
+  rooms: [Turquoise crystal lake, Purple hollow]
+  after: The stone pedestal is bare, and nothing floats above it.
+  classic: floating crystal
+- name: Warm pink crystal
+  concept: A big pink crystal that glows as warm as an oven, with old crutches and bandages left at its foot.
+  kind: thing
+  skills:
+  - [Spirit, wakes its healing light with both hands, "Work, then all Rest"]
+  - [Survival, "spreads blankets around it, so that everyone can sleep in its warmth", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Needle roof cave, Crystal cave]
+  after: The crystal is pale and cold, and its glow is gone.
+  classic: healing crystal
+- name: Rack of dark glasses
+  concept: A wooden rack full of spectacles with black glass, which the miners wear against the blinding light.
+  kind: thing
+  skills:
+  - [Crafting, "fits a pair to everyone, so that no angel can blind them", Work]
+  - [Smithing, bends the wire frames until everyone has a pair that fits, Work]
+  holds: [next fight easier]
+  rooms: [Shining cave mouth, "Crystal miners' tracks"]
+  after: The rack is empty, with only one broken pair left on it.
+- name: Shrill singer
+  concept: A woman in white with a halo and blank eyes, singing so shrilly that the crystals around her feet burst.
+  kind: person
+  skills:
+  - [Artistry, sings along so low that her high note breaks, Work]
+  - [Cooking, pops a sticky toffee into her open mouth, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Crystal organ cave, Crystal cave]
+  after: She stands there silently, her lips closed and her hands folded.
+- name: Waking crystal angel
+  concept: A life-size angel of clear crystal on a low block, a light glowing in its chest and one eye already open.
+  kind: thing
+  skills:
+  - [Spirit, draws the waking light out of it, Attack]
+  - [Alchemy, pours a potion over it that turns the crystal grey and dull, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Shining cave mouth, Turquoise crystal lake]
+  after: The crystal angel stands grey and dull on its block, both eyes closed.
+- name: Stone with crystal teeth
+  concept: A round hollow stone, as high as a person's chest, snapping open and shut like a mouth full of long crystal teeth.
+  kind: thing
+  skills:
+  - [Melee, rams a thick beam between its jaws, Attack]
+  - [Athletics, holds the jaws apart and wedges a beam between them, Work]
+  holds: ["danger: one injury"]
+  rooms: [Rainbow tunnel, Needle roof cave]
+  after: A thick beam stands between the stone jaws, and they cannot close any more.
+- name: Crossed giant crystals
+  concept: Four clear crystals as thick as tree trunks, fallen across each other and blocking the way.
+  kind: thing
+  skills:
+  - [Mining, breaks a way through with a pickaxe, Work]
+  - [Ranged, "hits the one weak spot, and they crack apart", Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Shining cave mouth, Deep blue shaft, Crystal organ cave]
+  after: The broken crystals lie to the left and right, with a clear path between them.

@@ -1,0 +1,466 @@
+{
+ "location": "The windmill plain",
+ "enemy": "Western Kingdom",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Yellow grass road",
+   "concept": "A dusty road running dead straight through dry yellow grass, with tiny windmills along the horizon.",
+   "ground": "Dry packed dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of windmills",
+   "concept": "A long row of old white windmills on a yellow ridge, standing there like giants with four raised arms.",
+   "ground": "Short dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dry sunflower field",
+   "concept": "A field of dried-up sunflowers twice as high as a person, their heavy brown heads all hanging down.",
+   "ground": "Cracked yellow earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen windmill",
+   "concept": "An old windmill lying on its side in the grass, its round wall burst open and its sails broken.",
+   "ground": "Bare hard earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Threshing floor",
+   "concept": "A wide round threshing floor of flat stones in the open field, with golden hills of straw around it.",
+   "ground": "Smooth round paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone grain huts",
+   "concept": "A row of small stone grain huts on legs like mushrooms, too high for any mouse, with little ladders.",
+   "ground": "Dry pale gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Miller's yard",
+   "concept": "A white farmyard with a blue door, a stone well and long strings of red peppers drying on the walls.",
+   "ground": "Swept bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Millstone room",
+   "concept": "The inside of a windmill like a giant wooden clock, with pegged wheels from the floor to the roof and ladders between them.",
+   "ground": "Round floor of planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "windmill"
+  },
+  {
+   "name": "Flour loft",
+   "concept": "A high attic under a pointed roof, everything in it white with flour, with the huge axle of the sails crossing it.",
+   "ground": "Floury white floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dried mill pond",
+   "concept": "A wide pond without a drop of water, with a crooked jetty and an old watermill, its wheel hanging still.",
+   "ground": "Hard cracked mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant windmill",
+   "concept": "A windmill as high as a castle, the King's blue banners sewn together into its four enormous sails.",
+   "ground": "Flat trampled field",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Royal granary",
+   "concept": "A stone granary as big as a church, with golden mountains of grain along both walls and light from high windows.",
+   "ground": "Broad worn floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Miller's false weight",
+   "concept": "A big wooden grain scale with a fat iron weight on it, gold coins shining through a crack in the weight's side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "splits the iron weight open along the crack",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the iron weight open with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Miller's yard",
+    "Flour loft"
+   ],
+   "after": "The iron weight lies on the scale in two hollow halves, and both are empty."
+  },
+  {
+   "name": "Box between millstones",
+   "concept": "Two heavy millstones lying one on top of the other on a wooden stand, a small iron box jammed between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the upper stone just high enough",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "raises the upper stone with a lever",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Fallen windmill",
+    "Threshing floor",
+    "Miller's yard"
+   ],
+   "after": "The two millstones lie flat on each other, with nothing between them."
+  },
+  {
+   "name": "Windmill fighter",
+   "concept": "A tall lady knight in dented armour sitting on the ground with a bent lance, glaring at the windmills that beat her.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that the company fights real giants",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "cools the bump on her head, and she wants to try again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Yellow grass road",
+    "Row of windmills",
+    "Fallen windmill"
+   ],
+   "after": "She sits up straight with shining eyes and salutes with her bent lance."
+  },
+  {
+   "name": "Fake giant slayer",
+   "concept": "A handsome dragonkin man in shiny golden armour, leaning on a tall wagon wheel, one boot on a giant's head made of straw.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars like a real giant, and he begs to be arrested",
+     "Angry"
+    ],
+    [
+     "Lore",
+     "asks him what giants eat, and he does not know",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Yellow grass road",
+    "Threshing floor",
+    "Row of windmills"
+   ],
+   "after": "He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the straw head in front of him.",
+   "classic": "fake hero; tied to a wagon wheel"
+  },
+  {
+   "name": "Starry millstone",
+   "concept": "An old millstone standing upright in a wooden frame, black as the night, with glowing blue stars in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the starry stone out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "smashes the stone with a heavy hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Millstone room",
+    "Dried mill pond"
+   ],
+   "after": "Only a jagged black rim is left in the wooden frame."
+  },
+  {
+   "name": "Cart of grain sacks",
+   "concept": "A two-wheeled cart stacked high with fat grain sacks, each one closed with the King's red seal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sniffs at the sacks and picks out the good grain",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "carries them off, one on each shoulder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Stone grain huts",
+    "Threshing floor"
+   ],
+   "after": "The cart is empty, with a few golden grains on its boards.",
+   "classic": "grain sacks"
+  },
+  {
+   "name": "Cat in golden boots",
+   "concept": "A proud grey cat sitting on a barrel, wearing tiny golden boots with rubies on them.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its chin and slips the boots off",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "trades the boots for a bowl of cream",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Miller's yard",
+    "Flour loft"
+   ],
+   "after": "It sits on the barrel with bare paws and licks one of them contentedly."
+  },
+  {
+   "name": "Little wind pump",
+   "concept": "A small wind pump on wooden legs above a dry stone trough, its little cloth sails torn to rags.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the sails, and cool fresh water flows for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Crafting",
+     "puts on new sails, and cool fresh water flows for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dried mill pond",
+    "Yellow grass road",
+    "Dry sunflower field"
+   ],
+   "after": "Its little sails are whole, and the trough is full of clear water."
+  },
+  {
+   "name": "Flour sack and bellows",
+   "concept": "An open sack of fine white flour, as high as a person's waist, with a big pair of bellows stuck in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sifts the finest flour into the bellows, to blow through the knights' visors",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes in a powder, so that the bellows will blow a thick white cloud",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Millstone room",
+    "Stone grain huts"
+   ],
+   "after": "The sack lies there flat and empty in white dust, and the bellows are gone."
+  },
+  {
+   "name": "Wild threshing machine",
+   "concept": "A wooden threshing machine with a big crank wheel, whirling a dozen heavy flails in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "throws a beam into its cogwheels",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots its leather belt in two",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Threshing floor",
+    "Fallen windmill",
+    "Stone grain huts"
+   ],
+   "after": "The machine stands still, and all its flails hang straight down."
+  },
+  {
+   "name": "Haystack with halberds",
+   "concept": "A round haystack with halberds and soldiers' boots sticking out on all sides, for an ambush is waiting in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "smokes the soldiers out with wet straw",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lets a nest of ants loose in the hay, and the soldiers run",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dry sunflower field",
+    "Yellow grass road",
+    "Row of windmills"
+   ],
+   "after": "There is a big hole in the haystack where the soldiers ran out, and their halberds lie in front of it."
+  },
+  {
+   "name": "Goat in a helmet",
+   "concept": "A stubborn billy goat with a knight's plumed helmet stuck on its horns, its head lowered to ram everybody.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "talks to it calmly and lifts the helmet off",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "grabs it by the horns and pulls the helmet off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Miller's yard",
+    "Fallen windmill",
+    "Dried mill pond"
+   ],
+   "after": "It stands there peacefully, chewing on the red plume of the helmet in front of it.",
+   "classic": "stubborn mule or goat"
+  },
+  {
+   "name": "Windmill across the road",
+   "concept": "A small windmill with the road going right through its foot, its sails whirling so fast across the doorway that nobody gets through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "turns the mill out of the wind by its long tail pole",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the wind stop with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Dry sunflower field",
+    "Yellow grass road",
+    "Dried mill pond"
+   ],
+   "after": "The sails stand still in a cross, and the doorway between them is free."
+  }
+ ]
+}

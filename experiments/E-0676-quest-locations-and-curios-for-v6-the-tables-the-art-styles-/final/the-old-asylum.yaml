@@ -71,7 +71,7 @@ curios:
   - [Tailoring, opens the seam and shakes all the coins out, Work]
   - [Melee, slashes the mattress open from end to end, Attack]
   holds: [gold]
-  rooms: [Hospital ward, Corridor of cells]
+  rooms: [Corridor of cells, Big padded room]
   after: The mattress lies flat on the bed, wide open, with nothing in it but straw.
 - name: Box in a wheelchair
   concept: An old wheelchair with a small locked box in it, strapped in tightly with three leather belts like a patient.
@@ -80,7 +80,7 @@ curios:
   - [Roguery, picks the little locks on the belts, Work]
   - [Smithing, snaps the buckles of the belts with pincers, Work]
   holds: [loot box]
-  rooms: [Asylum entrance hall, Bath hall]
+  rooms: [Asylum entrance hall, Bath hall, Asylum gate]
   after: The belts hang open, and the wheelchair is empty.
 - name: Man without a memory
   concept: A handsome elf man in a grey patient's shirt with a bandaged head, sitting on a stool and puzzling over the sword on his knees.
@@ -181,5 +181,5 @@ curios:
   - [Cooking, rubs them with the hottest pepper sauce until they let go, Work]
   - [Survival, holds a burning torch to them until they let go, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Asylum gate, Exercise yard, Corridor of cells]
+  rooms: [Exercise yard, Corridor of cells]
   after: The gate stands wide open, with no tentacles left on its bars.

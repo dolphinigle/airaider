@@ -1,0 +1,185 @@
+location: The tower to heaven
+enemy: Celestials
+land: Wastes
+rooms:
+- name: Road of white blocks
+  concept: A desert road lined with white stone blocks that nobody has carried on, leading to a tower lost in the clouds.
+  ground: Rutted sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Builders' tent town
+  concept: A crowded town of patched tents, washing lines and cooking places in the huge shadow of the tower.
+  ground: Trampled sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Brickyard
+  concept: Endless rows of white bricks drying in front of round kilns as high as houses.
+  ground: Hard dusty clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Foot of the tower
+  concept: The bottom of a huge curved white wall with a row of arched gates and wooden scaffolds up its side.
+  ground: Broad paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of arches
+  concept: A dim round hall with three rows of white arches one above the other, like the inside of an arena.
+  ground: Dusty white slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Ramp around the tower
+  concept: A broad ramp winding up the outside of the tower, with a low wall and the desert far below.
+  ground: Wheel-worn stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Village on the tower
+  concept: A wide ledge high on the tower with little mud houses, bean beds and washing lines, where the builders live.
+  ground: Swept clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Architects' hall
+  concept: A high bright hall with plans as big as sails on its walls and a row of wooden model towers.
+  ground: Chalk-marked boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Crane terrace
+  concept: A terrace high in the sky with giant wooden cranes, pulley wheels and ropes as thick as arms.
+  ground: Smooth stone blocks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Floor in the clouds
+  concept: An unfinished floor with half-built walls and empty window holes, white clouds drifting through all of them.
+  ground: Rough new stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of a hundred languages
+  concept: A round hall as high as a church, its walls carved from top to bottom with the writing of a hundred peoples.
+  ground: Inlaid white marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Top of the tower
+  concept: The unfinished top of the tower above a sea of clouds, with a golden ladder rising from it into the light.
+  ground: Flat white stone
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Glass money tower
+  concept: A glass model of the tower, as high as a person, half full of gold coins to show how much money is missing.
+  kind: thing
+  skills:
+  - [Roguery, picks the tiny lock of the door at its bottom, Work]
+  - [Crafting, takes the little door at its bottom off its hinges, Work]
+  holds: [gold]
+  rooms: [Foot of the tower, "Architects' hall"]
+  after: The glass tower is empty, and the little door at its bottom is open.
+- name: Box among white bricks
+  concept: A neat stack of white bricks, one of which is really a small locked box, painted white.
+  kind: thing
+  skills:
+  - [Mining, taps every brick with a hammer and hears the hollow one, Work]
+  - [Artistry, sees that one of the bricks has brush strokes on it, Work]
+  holds: [loot box]
+  rooms: [Foot of the tower, Floor in the clouds]
+  after: The stack of bricks has a dark hole in its middle, and the box is gone.
+- name: Proud stone carrier
+  concept: A muscular orc woman with a huge white stone block on her shoulders and trembling knees, too proud to put it down.
+  kind: person
+  skills:
+  - [Leadership, "tells her that she has won, and that nobody will ever carry more", Talk]
+  - [Athletics, takes the other end and sets the block down with her, Work]
+  holds: [recruit]
+  rooms: [Road of white blocks, Ramp around the tower]
+  after: She sits on top of the block, laughing and showing the muscles of one arm.
+- name: False prophet
+  concept: A bearded man with a golden wire halo on a stick behind his head, selling paper tickets to heaven from a wheelbarrow.
+  kind: person
+  skills:
+  - [Negotiation, "asks how one rides to heaven in a wheelbarrow, and he sits down in it to show it", Talk]
+  - [Intimidation, roars at him to climb into the wheelbarrow and hold out his hands, Angry]
+  holds: [captive]
+  rooms: ["Builders' tent town", Village on the tower]
+  after: He sits tied up in the wheelbarrow among his tickets, his hands and feet roped, the wire halo bent down over his nose.
+  classic: false prophet; tied up in a wheelbarrow
+- name: Rope of angels' hair
+  concept: A big wooden drum wound with shining golden rope, braided from the hair of angels, which never breaks.
+  kind: thing
+  skills:
+  - [Tailoring, unbraids the rope and winds the golden hair onto spools, Work]
+  - [Survival, unwinds the rope and coils it up without a single knot, Work]
+  holds: [material]
+  rooms: [Crane terrace, Ramp around the tower]
+  after: The wooden drum is bare, with only one golden hair hanging from it.
+- name: Stack of cedar beams
+  concept: A high stack of long red cedar beams between four posts, each with a golden sun painted on its end.
+  kind: thing
+  skills:
+  - [Crafting, picks out the straight beams and saws them into boards, Work]
+  - [Mining, knows good pit props and picks out the strong ones, Work]
+  holds: [goods]
+  rooms: [Foot of the tower, Road of white blocks]
+  after: Only two crooked beams are left between the four posts.
+  classic: timber stack
+- name: Sleeping architect
+  concept: An elf woman asleep over her drawing table, hugging a pair of golden compasses as long as her arm.
+  kind: person
+  skills:
+  - [Roguery, creeps up and swaps the compasses for a cushion, Walk]
+  - [Tailoring, sews a soft cushion and slips it into her arms instead, Work]
+  holds: [valuable item]
+  rooms: ["Architects' hall", Floor in the clouds]
+  after: She sleeps on over the table with a smile, hugging a soft cushion.
+- name: Builders' sunshade
+  concept: A patched canvas sunshade on four poles, with straw mats and a big jug of cool water under it.
+  kind: thing
+  skills:
+  - [Doctor, "wraps everyone's burns and wounds in cool wet cloths", "Work, then all Rest"]
+  - [Alchemy, "stirs salt and lemon into the water, which brings back strength", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Brickyard, Crane terrace]
+  after: The jug lies empty on its side, and the straw mats under the sunshade are rumpled.
+- name: Crane with a brick net
+  concept: A small wooden crane with a net full of bricks on its long rope, all ready to be dropped on the guards' heads.
+  kind: thing
+  skills:
+  - [Melee, cuts the rope just when the guards pass below, Attack]
+  - [Ranged, shoots the rope through just when the guards pass below, Attack]
+  holds: [next fight easier]
+  rooms: [Ramp around the tower, Village on the tower]
+  after: The cut end of the rope dangles from the crane, and the net of bricks is gone.
+- name: Quarrelling builders
+  concept: An orc man and a catfolk woman on a heap of rubble, throwing bricks because neither understands a word of the other.
+  kind: person
+  skills:
+  - [Lore, speaks both languages and clears up the mistake, Talk]
+  - [Artistry, acts out with hands and feet what each of them means, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Builders' tent town", Hall of arches]
+  after: They sit side by side on the heap of rubble, shaking hands and laughing.
+- name: Foreman with a horn
+  concept: A foreman with a halo and blank glowing eyes, a slate in one hand, blowing a horn because he has counted strangers.
+  kind: person
+  skills:
+  - [Leadership, "marches the squad past him in step, like any gang of workers", Talk]
+  - [Crafting, lays a row of bricks so well that he takes everyone for builders, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Hall of arches, Brickyard]
+  after: He nods contentedly at his slate, and the horn hangs at his belt.
+- name: Overloaded elephant
+  concept: An angry grey elephant with a mountain of stone blocks tied on its back, swinging its long tusks.
+  kind: animal
+  skills:
+  - [Animal Handling, speaks softly to it and unties the ropes, Work]
+  - [Doctor, takes off the load and rubs ointment on its sore back, Work]
+  holds: ["danger: one injury"]
+  rooms: [Road of white blocks, "Builders' tent town"]
+  after: It stands calmly with a bare back and its trunk hanging down, the stone blocks in a heap beside it.
+- name: Broken lift
+  concept: A wooden lift between two tall posts, hanging crooked just above the ground because one of its chains has snapped.
+  kind: thing
+  skills:
+  - [Smithing, forges a new link and joins the chain again, Work]
+  - [Athletics, heaves the platform up and hooks the chain back in, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Hall of arches, Village on the tower, Floor in the clouds]
+  after: The lift hangs level on two whole chains, its little gate open.
+  classic: broken lift

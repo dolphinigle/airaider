@@ -99,7 +99,7 @@ curios:
   - [Melee, smashes pot after pot with a club, Attack]
   - [Ranged, shoots the pots to pieces from a safe distance, Attack]
   holds: [loot box]
-  rooms: ["Potters' yard", "Termites' mushroom cellar"]
+  rooms: [Chewed market hall, "Termites' mushroom cellar"]
   after: Only a heap of broken pots is left, and the iron box is gone.
   classic: clay pots to smash
 - name: Black ironwood post
@@ -136,7 +136,7 @@ curios:
   - [Cooking, fries them in butter with a little salt for everyone, "Work, then all Rest"]
   - [Doctor, "lays cool slices of them on everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Termites' mushroom cellar", Inside a termite tower]
+  rooms: [Chewed townhouse, Inside a termite tower]
   after: Only small white stumps are left on the clay mound.
 - name: Hungry anteater
   concept: A shaggy giant anteater, thin and sad, its long tongue hanging down to the ground.

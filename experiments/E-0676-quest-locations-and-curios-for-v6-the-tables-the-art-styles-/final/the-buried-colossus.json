@@ -198,11 +198,11 @@
     "Treasure hunters' tents",
     "Hip joint room"
    ],
-   "after": "The machine stands on both legs, and she sits in its saddle with both arms in the air.",
+   "after": "The machine stands on both legs, and she stands beside it with both arms in the air.",
    "classic": "inventor with a broken machine"
   },
   {
-   "name": "Giant bolt thief",
+   "name": "Bronze thief",
    "concept": "A muscular wolfkin man squatting beside a stack of bronze nuts as big as horse collars, tying them together with rope.",
    "kind": "person",
    "skills": [
@@ -228,8 +228,8 @@
    "classic": "roped hands"
   },
   {
-   "name": "Giant's red eye",
-   "concept": "A giant eye of glowing red crystal in a round bronze ring, as high as a person, standing on its edge.",
+   "name": "Red crystal lens",
+   "concept": "A round lens of glowing red crystal in a thick bronze ring, as high as a person, standing on its edge.",
    "kind": "thing",
    "skills": [
     [
@@ -259,7 +259,7 @@
    "skills": [
     [
      "Cooking",
-     "tastes them and takes the purest salt",
+     "knows good cooking salt by its taste, and packs it all up",
      "Work"
     ],
     [
@@ -404,19 +404,19 @@
    "after": "The lid of the funnel is shut, and the red lamp is dark."
   },
   {
-   "name": "Giant scorpion",
-   "concept": "A yellow scorpion as big as a cow, with open pincers and a dripping sting raised high over its back.",
-   "kind": "animal",
+   "name": "Scrubbing machine",
+   "concept": "A bronze machine as big as a cow, with three fast spinning wire brushes that would scrub the skin off anybody near it.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "holds its tail behind the sting and presses a cork onto the point",
+     "Survival",
+     "throws a loop of rope into the brushes, and they wind themselves tight",
      "Work"
     ],
     [
-     "Survival",
-     "pins its tail with a forked stick and presses a cork onto the point",
-     "Work"
+     "Ranged",
+     "shoots an arrow with a rope on it into the brushes, and they wind themselves tight",
+     "Attack"
     ]
    ],
    "holds": [
@@ -425,9 +425,9 @@
    "rooms": [
     "Hip joint room",
     "Rib hall",
-    "Trench along the giant"
+    "Giant's tool room"
    ],
-   "after": "It sits there sulking with its pincers shut, a fat cork stuck on its sting."
+   "after": "It stands still, a thick rope wound tightly around all three brushes."
   },
   {
    "name": "Giant bronze hand",

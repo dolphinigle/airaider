@@ -1,0 +1,460 @@
+{
+ "location": "The fountain of youth",
+ "enemy": "Elven Woods",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Quiet birch road",
+   "concept": "A straight light road through white birches, with a marble bench every few steps for tired old legs.",
+   "ground": "Fine pale gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stair of round pools",
+   "concept": "Round marble pools on a gentle slope, the glowing water running over from each one into the next.",
+   "ground": "Short bright grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old pilgrims' camp",
+   "concept": "A clearing full of small tents and rocking chairs with blankets, where old people wait for their turn.",
+   "ground": "Trodden forest grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Statues of one life",
+   "concept": "A half circle of marble statues of the same elf lady, bent and old at one end, tall and beautiful at the other.",
+   "ground": "White paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Birches with mirrors",
+   "concept": "White birches with tall silver mirrors on their trunks, for admiring one's new face.",
+   "ground": "Neatly mown grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "House-high daisies",
+   "concept": "A place where the magic water has run over, with daisies and ferns grown as high as houses.",
+   "ground": "Wet green moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bottle filling hall",
+   "concept": "A cool white hall with a row of silver taps along its wall and thousands of empty glass bottles on shelves.",
+   "ground": "White floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Curved white colonnade",
+   "concept": "A long curved row of white columns under a roof, mirrored in a still round pool behind.",
+   "ground": "Polished marble slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glowing spring cave",
+   "concept": "A low white cave under the fountain, with glowing water running down its walls in hundreds of threads.",
+   "ground": "Smooth wet chalk",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dried-up fountain",
+   "concept": "An older marble fountain, cracked and dry, among grey dead birches.",
+   "ground": "Cracked dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moon-white fountain court",
+   "concept": "A wide round court around the great white fountain, three marble bowls high, its water glowing like the moon.",
+   "ground": "Pale round marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "fountain court"
+  },
+  {
+   "name": "Round water temple",
+   "concept": "A round temple of white columns in the middle of the largest pool, with curtains of glowing water between them.",
+   "ground": "A broad marble landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Rich old lady",
+   "concept": "A very old lady in furs and pearls on a folding chair, an empty cup in her hand and a fat purse in her lap.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "loosens her stiff back so that she can fetch her own water, and she pays well",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "runs to fetch her a cup of the magic water, and she pays well",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Old pilgrims' camp",
+    "Stair of round pools"
+   ],
+   "after": "She sits up straight with rosy cheeks, drinking from the cup, and the purse is gone from her lap."
+  },
+  {
+   "name": "Basin of false teeth",
+   "concept": "A marble basin full of false teeth that nobody needs any more, snapping wildly around a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the box out with long tongs",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "throws them a lump of toffee, and they all stick together",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bottle filling hall",
+    "Birches with mirrors"
+   ],
+   "after": "The teeth lie still, and the box is gone from between them."
+  },
+  {
+   "name": "Old champion",
+   "concept": "A strong old man with a white beard and a golden champion belt, sitting over a full cup and not daring to drink.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "fights a round with him, and he wins without any magic water",
+     "Attack"
+    ],
+    [
+     "Leadership",
+     "tells him that the company needs exactly what he has learned",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Old pilgrims' camp",
+    "Statues of one life"
+   ],
+   "after": "He stands tall and laughs, his hands on his golden belt, and the cup lies empty at his feet.",
+   "classic": "old champion"
+  },
+  {
+   "name": "Man with false beard",
+   "concept": "A sly man in a doctor's coat beside a table of little bottles, his long white false beard hanging half off his chin.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "tastes his cure for old age, and it is only pond water",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he confesses that he sells pond water",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Quiet birch road",
+    "Birches with mirrors"
+   ],
+   "after": "He kneels beside his table with a sour face, his wrists tied together with his own long false beard.",
+   "classic": "quack doctor"
+  },
+  {
+   "name": "Crust of glowing salt",
+   "concept": "A broken marble bowl on a stone foot, thickly crusted with glowing blue salt where the magic water has dried.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chisels the salt off in big pieces",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dissolves the salt and catches it in a jar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dried-up fountain",
+    "Glowing spring cave"
+   ],
+   "after": "The broken bowl is plain white marble, without any glow."
+  },
+  {
+   "name": "Vase of walking sticks",
+   "concept": "A tall marble vase full of fine walking sticks with silver knobs, left behind by people who no longer need them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "picks out the sound ones and ties them into bundles",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the old masters' marks and takes the best ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Quiet birch road",
+    "Statues of one life"
+   ],
+   "after": "The vase is empty except for one broken stick."
+  },
+  {
+   "name": "Chained golden cup",
+   "concept": "A golden drinking cup standing on a marble post, fastened to it with a thick silver chain.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through the chain with a chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "opens the tiny lock of the chain with a bent wire",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Stair of round pools",
+    "Curved white colonnade"
+   ],
+   "after": "The marble post is bare, with the silver chain hanging down from it."
+  },
+  {
+   "name": "Flower-shaped fountain",
+   "concept": "A small marble fountain shaped like an open flower, with glowing water running over its petals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the water, and everyone drinks and washes their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "steeps healing herbs in it, and everyone drinks and washes their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Statues of one life",
+    "Curved white colonnade"
+   ],
+   "after": "The fountain runs on with plain clear water, and its glow is gone.",
+   "classic": "healing fountain"
+  },
+  {
+   "name": "Trough of ageing water",
+   "concept": "A stone trough of grey water that makes everything old, with withered flowers and a rusty sword in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "dips every arrow in it, for whoever is hit feels a hundred years old",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fills a bottle for everyone to splash on the wardens and make them tired",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Dried-up fountain",
+    "Glowing spring cave"
+   ],
+   "after": "The trough is dry, with only the withered flowers and the rusty sword left in it."
+  },
+  {
+   "name": "Whipping rose bush",
+   "concept": "A rose bush that has drunk the magic water, growing wildly, its long thorny shoots whipping through the air.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "prunes the wild shoots as a gardener would",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts the whipping shoots off with quick strokes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "House-high daisies",
+    "Quiet birch road"
+   ],
+   "after": "The rose bush stands still, all its long shoots cut short, with a few red roses left."
+  },
+  {
+   "name": "Lord with grey hair",
+   "concept": "An elf lord in white silk with a hand mirror, his mouth wide open to scream, for he has found one grey hair.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "ties a silk ribbon over the grey hair",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "puts his hair up in a new style, with a silk ribbon in it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Curved white colonnade",
+    "Bottle filling hall"
+   ],
+   "after": "He smiles at himself in the mirror, his hair beautifully tied up with a silk ribbon."
+  },
+  {
+   "name": "Water woman",
+   "concept": "A woman of glowing water rising out of a marble basin, her long arms stretched out to grab whoever comes near.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "promises her that nobody will take more than one cup",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "calms her with a holy blessing",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Stair of round pools",
+    "House-high daisies",
+    "Glowing spring cave"
+   ],
+   "after": "She rests in the basin with her arms on its edge and a gentle smile."
+  },
+  {
+   "name": "Rolled marble bowl",
+   "concept": "A giant marble bowl from an old fountain, standing on its edge between two birch trunks and blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "rolls it aside like a wheel",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "levers it out of the way with a long beam",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Dried-up fountain",
+    "Quiet birch road",
+    "House-high daisies"
+   ],
+   "after": "The bowl leans against the outside of one trunk, and the way between the two trunks is open."
+  }
+ ]
+}

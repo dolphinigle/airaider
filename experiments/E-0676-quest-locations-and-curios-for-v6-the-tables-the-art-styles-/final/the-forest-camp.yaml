@@ -79,7 +79,7 @@ curios:
   - [Athletics, runs in and out on one single breath, Work]
   - [Alchemy, "kills the terrible smell with a scoop of white lime, and takes the box", Work]
   holds: [loot box]
-  rooms: [Row of toilet huts, Striped barrier road, Obstacle course]
+  rooms: [Striped barrier road, Obstacle course]
   after: The door of the hut stands open, and there is nothing on the seat.
 - name: Pine cone painter
   concept: A big orc woman in a soldier's shirt, sitting on a bucket before a heap of pine cones and painting them white for the parade.
@@ -114,7 +114,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, ties the tents into packs that can be carried, Work]
-  - [Survival, picks out the ones that keep the rain off and rolls them up tightly, Work]
+  - [Survival, "rolls them up again in oiled cloth, safe from the rain", Work]
   holds: [goods]
   rooms: [Straight tent street, Supply tent]
   after: The handcart is empty except for one wooden peg.
@@ -125,7 +125,7 @@ curios:
   - [Animal Handling, feeds it a biscuit and unpins the medal, Work]
   - [Roguery, creeps up and unpins the medal while it looks the other way, Walk]
   holds: [valuable item]
-  rooms: [Army saddle shed, Row of toilet huts]
+  rooms: [Row of toilet huts, Kettle row, Uniform tent]
   after: It stands on its box and chews, and the medal is gone from its coat.
 - name: Kettle of bean stew
   concept: A fat black kettle of bean stew hanging from three poles over a low fire, with a stack of tin plates beside it.
@@ -134,7 +134,7 @@ curios:
   - [Cooking, adds bacon and serves everyone twice, "Work, then all Rest"]
   - [Nature, stirs in wild garlic from the woods and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Kettle row, Obstacle course, Straight tent street]
+  rooms: [Obstacle course, Straight tent street]
   after: The kettle is scraped clean over grey ashes, and the plates are dirty.
   classic: stew pot
 - name: Rack of blue uniforms
@@ -144,7 +144,7 @@ curios:
   - [Tailoring, alters the coats until the whole squad looks like soldiers, Work]
   - [Artistry, dresses everyone up and teaches them to march like soldiers, Work]
   holds: [next fight easier]
-  rooms: [Uniform tent, Shirt-drying pines]
+  rooms: [Straight tent street, Supply tent]
   after: The rack is empty, with only bare hangers on it.
   classic: enemy uniforms to wear
 - name: Foaming laundry kettle

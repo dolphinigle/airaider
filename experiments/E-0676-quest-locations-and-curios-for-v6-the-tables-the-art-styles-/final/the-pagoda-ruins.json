@@ -1,0 +1,461 @@
+{
+ "location": "The pagoda ruins",
+ "enemy": "Eastern Empire",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Path through high grass",
+   "concept": "A plain of yellow grass taller than a person, with the broken tops of pagodas rising out of it like masts.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Leaning pagoda",
+   "concept": "A white brick pagoda leaning far over to one side, held up by a row of long beams.",
+   "ground": "Cracked old paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of small pagodas",
+   "concept": "Dozens of old stone grave pagodas, hardly higher than a hut, standing close together in rows.",
+   "ground": "Short mossy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen pagoda",
+   "concept": "A tall brick pagoda lying on its side in the grass, broken into thick slices like a giant loaf.",
+   "ground": "Flattened dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow pagoda",
+   "concept": "The inside of a pagoda whose floors have all fallen in, eight bare walls rising to a small patch of sky.",
+   "ground": "Dusty stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon-painted room",
+   "concept": "The dim ground floor of an old pagoda, its eight walls painted with blue dragons and clouds that are peeling off in big pieces.",
+   "ground": "Old red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dry lotus pond",
+   "concept": "A wide stone pond without water, full of dry brown lotus stalks, with a zigzag stone bridge across it.",
+   "ground": "A broad stone edge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone turtle road",
+   "concept": "An old road lined with huge stone turtles, each carrying a tall stone tablet on its back.",
+   "ground": "Grassy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grass cutters' camp",
+   "concept": "A mown clearing with round haystacks, straw tents and long scythes leaning on a broken pagoda wall.",
+   "ground": "Short grass stubble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iron pagoda",
+   "concept": "A narrow pagoda of dark, rusty iron, streaked with burn marks from lightning, alone in a ring of scorched ground.",
+   "ground": "Bare scorched earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ring of nine pagodas",
+   "concept": "A round square inside a ring of nine broken pagodas, each of a different colour and shape.",
+   "ground": "Wide pale flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Last whole pagoda",
+   "concept": "The only unbroken pagoda of the plain, nine floors high, with red pillars, golden bells and light in every window.",
+   "ground": "Swept stone paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Pagoda counter",
+   "concept": "A dragonkin man on a camp stool with a big abacus, who has lost count of the pagodas for the tenth time.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "tells him the right number out of an old book",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells him that the company needs somebody who counts so carefully",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Path through high grass",
+    "Field of small pagodas"
+   ],
+   "after": "He sits there laughing, the abacus under his arm and a packed bag on his back."
+  },
+  {
+   "name": "Roof dragon thief",
+   "concept": "An elf woman in black, sitting on the ground and tying a rope around a heavy stone dragon from a pagoda's roof.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "sets the stone dragon down in her lap and takes her rope",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to hold out her hands and keep the dragon in her lap",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Fallen pagoda",
+    "Leaning pagoda"
+   ],
+   "after": "She sits there with roped hands and a sour face, the stone dragon in her lap so that she cannot get up.",
+   "classic": "roped hands"
+  },
+  {
+   "name": "Red lacquer chest",
+   "concept": "A big red lacquer chest with a brass lion's face as its lock, gold coins shining through a hole in its rotten side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock in the lion's mouth",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "levers the brass lion off with a chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Hollow pagoda",
+    "Path through high grass"
+   ],
+   "after": "The lid stands open, the brass lion hangs from it by one nail, and the chest is empty.",
+   "classic": "treasure chest"
+  },
+  {
+   "name": "Stone lotus",
+   "concept": "A big stone lotus bud on a stone stem, a small box just visible between its closed petals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "presses the petals in the right order, and the bud opens",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the little wheel in the stem and turns it until the bud opens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Dry lotus pond",
+    "Dragon-painted room"
+   ],
+   "after": "The stone petals stand wide open, with nothing in the middle."
+  },
+  {
+   "name": "Silver feather grass",
+   "concept": "A clump of grass as high as a person, its feathery plumes made of real silver that rings in the wind.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the ripe plumes and leaves the roots",
+     "Work"
+    ],
+    [
+     "Melee",
+     "mows it down with one clean stroke",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dry lotus pond",
+    "Stone turtle road"
+   ],
+   "after": "Only a round patch of short green stubble is left."
+  },
+  {
+   "name": "Sledge of grass mats",
+   "concept": "A wooden sledge loaded with thick rolls of freshly woven grass mats.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews up the loose edges and ties the rolls together",
+     "Work"
+    ],
+    [
+     "Survival",
+     "picks out the dry rolls and packs them for the road",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Grass cutters' camp",
+    "Fallen pagoda"
+   ],
+   "after": "The sledge is empty except for some loose straw."
+  },
+  {
+   "name": "Singing sword",
+   "concept": "A silver sword stuck in a mossy stone, its blade trembling as it sings a sad old song.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "sings the second voice, and the sword slides out by itself",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "comforts the soul in the sword, and it lets itself be drawn",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Hollow pagoda",
+    "Iron pagoda"
+   ],
+   "after": "The mossy stone stands there in silence, with only a narrow slit in its top.",
+   "classic": "singing sword"
+  },
+  {
+   "name": "Wild peach tree",
+   "concept": "A small crooked tree growing out of a heap of old bricks, full of fat pink peaches.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the ripest peaches, which give everyone new strength",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "stews the peaches with honey for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Leaning pagoda",
+    "Field of small pagodas"
+   ],
+   "after": "The little tree has only its leaves left, and peach stones lie on the bricks."
+  },
+  {
+   "name": "Crackling pagoda top",
+   "concept": "The bronze top of a pagoda stuck in the ground, with blue lightning running around its rings.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "leads the lightning into everyone's weapons, for the Empire's guards fear it",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "holds every weapon to the bronze with tongs until it crackles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Iron pagoda",
+    "Fallen pagoda"
+   ],
+   "after": "The bronze top is dark and quiet, without a single spark."
+  },
+  {
+   "name": "Swaying little pagoda",
+   "concept": "A stone pagoda twice as high as a person, its five loose floors swaying and about to come down.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "drives stone wedges in between the floors",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes the floors straight and kicks wedges under them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Stone turtle road",
+    "Leaning pagoda"
+   ],
+   "after": "It stands straight and still, with thick wedges between its five floors."
+  },
+  {
+   "name": "Sorcerer with a compass",
+   "concept": "A court sorcerer kneeling at a big bronze compass that finds every intruder, its needle pointing straight at the squad.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "creeps up and slips a lump of magnetic ore under the compass",
+     "Walk"
+    ],
+    [
+     "Magic",
+     "makes the needle dizzy with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dragon-painted room",
+    "Stone turtle road",
+    "Grass cutters' camp"
+   ],
+   "after": "The needle spins round and round, and he scratches his head."
+  },
+  {
+   "name": "Duelist at her tea",
+   "concept": "A swordswoman in white, kneeling beside a tea tray with one hand on her sword, politely asking for a duel after this cup.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats her with one quick stroke",
+     "Attack"
+    ],
+    [
+     "Negotiation",
+     "puts the duel off until next spring, just as politely",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hollow pagoda",
+    "Iron pagoda",
+    "Path through high grass"
+   ],
+   "after": "She bows low beside her tea tray, and her sword lies in its sheath on the ground.",
+   "classic": "duelist"
+  },
+  {
+   "name": "Turtle across the road",
+   "concept": "A huge living stone turtle with a stone tablet on its back, asleep right across the way.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds a cabbage high above its nose until it gets up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads its tablet aloud, and it stands up proudly",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Path through high grass",
+    "Dry lotus pond",
+    "Grass cutters' camp"
+   ],
+   "after": "It stands up high on its four stone legs, with room to walk through under its belly."
+  }
+ ]
+}

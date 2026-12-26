@@ -1,0 +1,465 @@
+{
+ "location": "The old aqueduct",
+ "enemy": "Western Kingdom",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Arches in the meadow",
+   "concept": "A long line of high old stone arches marching across a green valley, with red poppies at their feet.",
+   "ground": "Short meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cottages under the arches",
+   "concept": "A row of whitewashed cottages, each one built snugly into its own giant stone arch, with smoking chimneys.",
+   "ground": "A packed dirt lane",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Valley vineyard",
+   "concept": "A slope with straight rows of green vines, climbing up to a broken stone arch.",
+   "ground": "Dry stony earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "vineyard"
+  },
+  {
+   "name": "Village fountain square",
+   "concept": "A small village square with a round old fountain, stone benches and one broad shady plane tree.",
+   "ground": "Worn paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen arch",
+   "concept": "A wide gap where one arch has come down, its giant blocks lying in the grass under ivy.",
+   "ground": "Flat trodden grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cowshed arch",
+   "concept": "A deep stone arch used as a cowshed, with hay, milk pails and rows of big cow bells on its walls.",
+   "ground": "Straw over flat stones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old water channel",
+   "concept": "The dry stone channel on top of the aqueduct, with low walls and the whole green valley far below.",
+   "ground": "Smooth dry stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grape-treading yard",
+   "concept": "A walled yard with a wide stone treading tub and high baskets, everything stained purple up to the walls.",
+   "ground": "Purple-stained stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cottage kitchen",
+   "concept": "A low kitchen built around one giant ancient pillar, with an open hearth, strings of onions and blue plates.",
+   "ground": "Red clay tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Washing place",
+   "concept": "A long stone washing basin under a tiled roof, with lines of wet white shirts between ancient pillars.",
+   "ground": "Wet stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old cistern",
+   "concept": "A huge, dim underground hall with rows of ancient pillars standing in still green water, light falling through one round hole.",
+   "ground": "A dry stone landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tower on the arches",
+   "concept": "A square royal tower with blue flags, perched on top of the highest arches, with a stair zigzagging up to it.",
+   "ground": "A flat paved yard",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Hen on gold coins",
+   "concept": "A fat brown hen in a straw basket, sitting on a heap of gold coins that somebody has hidden from the tax collector.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts her gently and takes the coins from under her",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "tempts her off for a moment with boiled corn",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Cowshed arch",
+    "Cottage kitchen",
+    "Cottages under the arches"
+   ],
+   "after": "She sits in her basket on bare straw and looks surprised."
+  },
+  {
+   "name": "Water goddess with jug",
+   "concept": "An old stone water goddess tipping out a big jug, a small iron box stuck in its mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the box loose with a small hammer",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "braces both feet and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Village fountain square",
+    "Fallen arch",
+    "Old water channel"
+   ],
+   "after": "Clear water runs from the jug again, and the box is gone."
+  },
+  {
+   "name": "Farmhand with knight book",
+   "concept": "A big orc man in muddy boots on an upturned bucket, reading a book about knights, a barrel lid on his arm for a shield.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "knights him with his own rake",
+     "Talk"
+    ],
+    [
+     "Melee",
+     "teaches him his first real sword strokes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Cowshed arch",
+    "Valley vineyard"
+   ],
+   "after": "He sits up with his chest out and his barrel lid held high, the book tucked into his belt.",
+   "classic": "farmhand who dreams of glory"
+  },
+  {
+   "name": "Crooked tax collector",
+   "concept": "A smug woman in a velvet coat beside a grey donkey, which is loaded with the villagers' pots, hams and candlesticks.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her until she gives everything back",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "calls the villagers together against her, and she gives up",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Cottages under the arches",
+    "Village fountain square"
+   ],
+   "after": "She stands facing the donkey's tail, roped to its empty saddle by her waist and wrists, and the villagers' things are gone."
+  },
+  {
+   "name": "Glowing grapevine",
+   "concept": "An ancient, crooked grapevine on a wooden post, its heavy grapes glowing purple like little lamps.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the ripe grapes without hurting the vine",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "presses the glowing juice into bottles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Old water channel",
+    "Fallen arch",
+    "Grape-treading yard"
+   ],
+   "after": "The vine has only its green leaves left, and nothing glows."
+  },
+  {
+   "name": "Wine barrel on wheels",
+   "concept": "A fat wine barrel on a small two-wheeled cart, with a wreath of vine leaves on its front.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the barrel onto one shoulder and carries it off",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the barrel down over two planks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Grape-treading yard",
+    "Valley vineyard",
+    "Washing place"
+   ],
+   "after": "The cart is empty, with only the wreath of vine leaves lying on it.",
+   "classic": "wine barrel"
+  },
+  {
+   "name": "Golden helmet flower pot",
+   "concept": "An ancient golden helmet on a block of stone, used by some farmer as a pot for red geraniums.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the old hero's helmet at once and swaps it for a clay pot",
+     "Work"
+    ],
+    [
+     "Nature",
+     "moves the geraniums into a clay pot, roots and all",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cottages under the arches",
+    "Village fountain square",
+    "Old water channel"
+   ],
+   "after": "The red geraniums stand on the block of stone in a plain clay pot."
+  },
+  {
+   "name": "Grape pickers' lunch",
+   "concept": "An upturned barrel as a table, with fresh bread, a wheel of cheese, olives and sausages for the grape pickers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "makes a fat sandwich for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "adds wild herbs from the meadow and shares it all out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Village fountain square",
+    "Valley vineyard"
+   ],
+   "after": "Only crumbs, olive stones and a rind of cheese are left on the barrel."
+  },
+  {
+   "name": "Chatty washerwoman",
+   "concept": "A merry catfolk woman at a tub full of knights' trousers, waving everybody closer to tell all about their owners.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "helps her mend the holes, and hears where each knight is weak",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "rubs her sore hands with ointment, and hears where each knight is weak",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Washing place",
+    "Cottage kitchen"
+   ],
+   "after": "She laughs behind her hand, with the trousers folded in a neat pile in front of her."
+  },
+  {
+   "name": "Bubbling grape tub",
+   "concept": "A big wooden tub of crushed grapes, foaming over its edge and giving off thick purple fumes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "calms it with a spoonful of chalk",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools it down with a frost spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Grape-treading yard",
+    "Washing place",
+    "Cowshed arch"
+   ],
+   "after": "The grapes lie still and dark in the tub, without any foam or fumes."
+  },
+  {
+   "name": "Clattering bird scarer",
+   "concept": "A tall post with a wind wheel that beats wooden hammers on a tin pan, loud enough for every soldier in the valley.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots an arrow between its spokes, and it jams",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "jams the wheel with a wooden wedge",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Valley vineyard",
+    "Arches in the meadow",
+    "Old water channel"
+   ],
+   "after": "The wheel stands still, and the little hammers hang down quietly."
+  },
+  {
+   "name": "Farmer with rolling pin",
+   "concept": "A broad-shouldered wolfkin woman behind a floury table, her rolling pin raised at anybody who might be a tax collector.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "swears that the squad hates taxes too",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "rolls up both sleeves and helps her knead the dough",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Cottage kitchen",
+    "Cottages under the arches"
+   ],
+   "after": "She rolls out her dough with a smile, and a plate of buns stands ready for guests."
+  },
+  {
+   "name": "Walled-up arch",
+   "concept": "A single stone arch, freshly bricked up by royal order, with a red wax seal as big as a plate in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks through the bricks with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks a hole in the bricks with a heavy hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Arches in the meadow",
+    "Fallen arch",
+    "Washing place"
+   ],
+   "after": "There is a hole in the bricks, big enough to walk through, with the broken seal beside it."
+  }
+ ]
+}

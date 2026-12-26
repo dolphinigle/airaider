@@ -145,7 +145,7 @@ curios:
   - [Tailoring, "mends it with golden thread, for the king's ghosts bow to it", Work]
   - [Artistry, "paints the lion anew, for the king's ghosts bow to it", Work]
   holds: [next fight easier]
-  rooms: [Blue candle gatehouse, Courtyard of coaches]
+  rooms: [Blue candle gatehouse, Armour corridor]
   after: The banner hangs there whole and bright, a golden lion on red.
 - name: Flying knives and forks
   concept: A small table laid for dinner, with all its knives and forks hovering in the air above it, points forward.
@@ -163,7 +163,7 @@ curios:
   - [Lore, greets him with the right old words of the court, Talk]
   - [Leadership, presents the squad to him as his new knights, Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Tapestry stairs, Armour corridor]
+  rooms: [Great chandelier hall, "Minstrels' room"]
   after: He leans back on his throne with half-closed eyes, his hand resting in his lap.
   classic: dead king on his throne
 - name: Headless suit of armour

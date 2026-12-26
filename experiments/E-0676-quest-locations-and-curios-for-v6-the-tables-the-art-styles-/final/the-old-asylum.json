@@ -146,8 +146,8 @@
     "gold"
    ],
    "rooms": [
-    "Hospital ward",
-    "Corridor of cells"
+    "Corridor of cells",
+    "Big padded room"
    ],
    "after": "The mattress lies flat on the bed, wide open, with nothing in it but straw."
   },
@@ -172,7 +172,8 @@
    ],
    "rooms": [
     "Asylum entrance hall",
-    "Bath hall"
+    "Bath hall",
+    "Asylum gate"
    ],
    "after": "The belts hang open, and the wheelchair is empty."
   },
@@ -450,7 +451,6 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Asylum gate",
     "Exercise yard",
     "Corridor of cells"
    ],

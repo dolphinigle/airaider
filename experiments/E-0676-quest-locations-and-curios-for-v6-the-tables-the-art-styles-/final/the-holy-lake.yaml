@@ -43,7 +43,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Pine island
-  concept: A small rocky island with bent old pines, stone lanterns between them and mist lying over the lake behind.
+  concept: A small rocky island with bent old pines, stone lanterns between them and the wide lake behind.
   ground: Flat bare rock
   cover: outdoors
   holds: [fight, curio]
@@ -70,7 +70,7 @@ curios:
   - [Crafting, ties the logs together again with new rope, Work]
   - [Athletics, pushes the logs together and pulls the ropes tight, Work]
   holds: [recruit]
-  rooms: [Candle boat shore, "Pilgrims' pier"]
+  rooms: [Candle boat shore, Gate in the lake]
   after: She stands laughing on the raft with the pole in her hand, its logs straight and tightly roped.
   classic: raft to mend
 - name: Candle boat robber
@@ -99,7 +99,7 @@ curios:
   - [Melee, slits the paper with one clean cut, Attack]
   - [Ranged, "shoots the lantern open, and the box tumbles out", Attack]
   holds: [loot box]
-  rooms: [Lantern boardwalk, Painted boat hall]
+  rooms: [Painted boat hall, Fishing hut on stilts]
   after: The paper of the lantern is torn open at the front, with nothing but its candle inside.
 - name: Giant carp bones
   concept: The skeleton of a carp as big as a cart, propped up on stones, its back still covered with shining golden scales.

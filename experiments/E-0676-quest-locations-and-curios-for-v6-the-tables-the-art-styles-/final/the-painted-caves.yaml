@@ -69,7 +69,7 @@ curios:
   concept: A flat grinding stone on a block of rock, heaped with gold nuggets that the painters grind into yellow paint.
   kind: thing
   skills:
-  - [Alchemy, washes the gold out of the paint, Work]
+  - [Alchemy, washes the yellow paint off every nugget, Work]
   - [Mining, knows real gold and picks out every nugget, Work]
   holds: [gold]
   rooms: ["Painters' cave", Flint cave]
@@ -108,7 +108,7 @@ curios:
   - [Mining, splits long pieces off with a pickaxe, Work]
   - [Crafting, "knocks sharp blades off it with a deer horn, as the tribe does", Work]
   holds: [material]
-  rooms: [Flint cave, River of blue fish]
+  rooms: [River of blue fish, Sunbeam cave]
   after: Only a low lump with a white crust is left of it.
 - name: Baskets of hazelnuts
   concept: "Three tall reed baskets heaped with hazelnuts, the tribe's food for the winter."
@@ -126,7 +126,7 @@ curios:
   - [Roguery, loosens the ruby with a thin knife, Work]
   - [Smithing, taps it out with a hammer and a fine chisel, Work]
   holds: [valuable item]
-  rooms: [Hall of red bulls, Striped tunnel]
+  rooms: [Striped tunnel, Painted dripstones]
   after: The painted bull has a small dark hole where its eye was.
 - name: "Hunters' campfire"
   concept: A campfire between two big mammoth bones, with a spit of deer meat lying across them.
@@ -135,7 +135,7 @@ curios:
   - [Cooking, roasts the meat with wild herbs for everyone, "Work, then all Rest"]
   - [Survival, "keeps the fire high until everyone is fed, warm and dry", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Cave mouth of hands, Hide tent cave]
+  rooms: [Cave mouth of hands, Hide tent cave, Hall of red bulls]
   after: The fire has burned down to ashes, and the spit is bare.
   classic: campfire
 - name: Skull of war paint
@@ -145,7 +145,7 @@ curios:
   - [Artistry, paints everyone a face that scares even brave warriors, Work]
   - [Lore, paints everyone with the signs that this tribe fears, Work]
   holds: [next fight easier]
-  rooms: [Cave of bear skulls, "Painters' cave"]
+  rooms: [Hide tent cave, "Painters' cave"]
   after: The skull is empty, with white smears in it and the brushes lying in front.
   classic: war paint pot
 - name: Painted archers

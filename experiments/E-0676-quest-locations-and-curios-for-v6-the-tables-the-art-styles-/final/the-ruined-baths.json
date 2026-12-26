@@ -1,0 +1,460 @@
+{
+ "location": "The ruined baths",
+ "enemy": "Catfolk Bazaar",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Broken water bridge",
+   "concept": "The high broken arches of an old water bridge crossing a dry valley, small lanterns burning on every pillar.",
+   "ground": "Dry grass and flat stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen bath gate",
+   "concept": "Half of a huge marble arch between fallen columns, with a string of coloured lamps hung across the gap.",
+   "ground": "Cracked marble paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Headless statue corridor",
+   "concept": "A long marble corridor of statues without heads, which now wear the scarves, necklaces and hats that are for sale.",
+   "ground": "Worn black and white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rug-filled bathhouse",
+   "concept": "A long bath hall with tall windows, its big square pool empty of water and full of rugs, cushions and low tables.",
+   "ground": "The broad marble edge of the pool",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "bathhouse"
+  },
+  {
+   "name": "Lamp sellers' steam room",
+   "concept": "A small round steam room, dark and warm, with hundreds of coloured glass lamps hanging under its dome.",
+   "ground": "Round red floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sea picture court",
+   "concept": "A sunny open court whose high back wall is one great coloured stone picture of ships, waves and dolphins.",
+   "ground": "Small worn stone tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fig tree hall",
+   "concept": "A roofless hall where big fig trees have broken up through the wall niches, their grey roots hugging the marble.",
+   "ground": "Dry leaves on marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low brick pillar cellar",
+   "concept": "The low, sooty space below the baths, a forest of short brick pillars with smugglers' lamps burning far back.",
+   "ground": "Old soft ash",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Carpet roll store",
+   "concept": "A tall changing room whose hundred clothes niches are now stuffed with rolled carpets up to the roof.",
+   "ground": "Bare grey marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cracked blue dome",
+   "concept": "A round hall under a dome of blue and gold tiles, a big crack letting a bright strip of sky and ivy in.",
+   "ground": "Broken blue tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great empty pool",
+   "concept": "The bottom of a gigantic round pool, with steps rising all around it like an arena and lamps burning on each one.",
+   "ground": "Smooth pale blue stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Marble sea god",
+   "concept": "A colossal marble sea god lying over a dry fountain, silk cushions heaped in his lap as a throne and lamps in his beard.",
+   "ground": "Overlapping red rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Statue full of coins",
+   "concept": "A hollow marble wrestler without a head, used as a money box, with gold coins heaped up in the hole of his neck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks a neat hole in his belly with a chisel, and the coins pour out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks his belly open with a pickaxe, and the coins pour out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Low brick pillar cellar",
+    "Fallen bath gate"
+   ],
+   "after": "The hollow wrestler stands there with a round hole in his belly and nothing inside him."
+  },
+  {
+   "name": "Snake in a basket",
+   "concept": "A green snake in a wide open basket, coiled tightly around a small locked box and flicking its tongue.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds it gently behind the head and draws the box out of its coils",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lays a sun-warmed stone in the basket, and it moves over to that",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Lamp sellers' steam room",
+    "Sea picture court"
+   ],
+   "after": "The snake lies asleep in the basket, and the box is gone.",
+   "classic": "snake in a basket"
+  },
+  {
+   "name": "Man in a towel",
+   "concept": "A muscular wolfkin man with nothing on but a white towel around his hips, very embarrassed, because his clothes were stolen.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews him a coat and trousers out of an old red carpet",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "gets him a coat and trousers of carpet cloth for half the price",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Rug-filled bathhouse",
+    "Headless statue corridor"
+   ],
+   "after": "He stands there beaming in a coat and trousers made of red carpet, the towel over his shoulder."
+  },
+  {
+   "name": "Assassin painting daggers",
+   "concept": "An elf woman in black silk with a cloth over her mouth, sitting on a cushion and painting green poison onto small daggers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "throws a weighted rope from far away, and it winds itself around her",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars at her to drop the brush, and ties her up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Lamp sellers' steam room",
+    "Low brick pillar cellar"
+   ],
+   "after": "She sits on the cushion with a furious look, roped from her shoulders to her knees, wrists too, with green paint on her nose.",
+   "classic": "assassin; rope from shoulders to knees"
+  },
+  {
+   "name": "Fish of golden tiles",
+   "concept": "A piece of broken wall standing on its edge, higher than a person, with a big fish on it made of tiny golden tiles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the golden tiles out of the wall with a small chisel",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "softens the old mortar with vinegar and wipes the golden tiles off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Sea picture court",
+    "Fallen bath gate"
+   ],
+   "after": "Only the grey outline of the fish is left on the piece of wall, without one golden tile."
+  },
+  {
+   "name": "Carpets in a fountain",
+   "concept": "A dry round marble fountain with a dozen rolled carpets standing upright in it like umbrellas in a stand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "checks the knots and takes every carpet without moth holes",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "takes six rolls on each shoulder and walks off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Sea picture court",
+    "Fig tree hall"
+   ],
+   "after": "The dry fountain is empty except for one small, moth-eaten rug.",
+   "classic": "carpets"
+  },
+  {
+   "name": "Ghost emperor in a bathtub",
+   "concept": "A see-through, pale blue emperor sitting in a dry bathtub with a golden crown on his head, shivering and waiting for hot water.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "fills his tub with warm holy light, and he gives the crown as thanks",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "mimes a servant pouring a hot bath, and he pays with his crown",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Rug-filled bathhouse",
+    "Cracked blue dome"
+   ],
+   "after": "He leans back in the tub with closed eyes and a happy smile, and there is no crown on his head."
+  },
+  {
+   "name": "Rack of hot towels",
+   "concept": "A tall brass rack over a small stove, full of rolled white towels that steam and smell of herbs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "lays hot towels on every sore neck and back",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "soaks the towels in hot water with healing herbs for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Lamp sellers' steam room",
+    "Fig tree hall"
+   ],
+   "after": "The rack is empty and the stove is cold, with a heap of used towels beside it."
+  },
+  {
+   "name": "Guards' knife stand",
+   "concept": "A wooden stand with twelve curved knives hanging on it in a row, left there by the guards while they rest.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "files deep notches into every edge",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the blades against each other until they are full of notches",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Carpet roll store",
+    "Headless statue corridor"
+   ],
+   "after": "The twelve knives hang there blunt and full of notches."
+  },
+  {
+   "name": "Cushions full of scorpions",
+   "concept": "A waist-high heap of silk cushions with a dozen black scorpions crawling all over it, their tails raised.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "smokes them out with a burning bundle of herbs",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "sprinkles a strong oil on the silk, and they all flee from the smell",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Carpet roll store",
+    "Fig tree hall"
+   ],
+   "after": "The heap of cushions lies there clean and soft, without one scorpion."
+  },
+  {
+   "name": "Shouting carpet seller",
+   "concept": "A catfolk man in a gold waistcoat, a rug over his arm and his mouth wide open, shouting so loudly that every guard will come.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that the king wants to buy a rug in secret",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "gives him a toffee so sticky that he cannot open his mouth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Broken water bridge",
+    "Fallen bath gate"
+   ],
+   "after": "He stands there with his mouth closed and a blissful smile, stroking the rug on his arm."
+  },
+  {
+   "name": "Attacking carpet",
+   "concept": "A striped carpet rearing up like a cobra, ready to roll up the next person who steps near it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "beats the dust out of it like at spring cleaning, until it gives up",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "breaks the spell on it, and it rolls up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Headless statue corridor",
+    "Cracked blue dome",
+    "Broken water bridge"
+   ],
+   "after": "It stands there as a tight, quiet roll, with a cord tied around it."
+  },
+  {
+   "name": "Fallen marble dolphin",
+   "concept": "A giant marble dolphin, fallen from its fountain, lying right across the way and higher than a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks it in two with a pickaxe",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws it through the middle and rolls one half aside",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Sea picture court",
+    "Broken water bridge",
+    "Cracked blue dome"
+   ],
+   "after": "The dolphin lies there in two halves, with a gap between them wide enough to walk through."
+  }
+ ]
+}

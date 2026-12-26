@@ -104,7 +104,7 @@
    ]
   },
   {
-   "name": "Hall of a hundred cages",
+   "name": "Hall of cages",
    "concept": "A vast white hall where iron cages hang at every height between two rows of giant pillars.",
    "ground": "Mirror-smooth marble",
    "cover": "indoors",
@@ -254,7 +254,7 @@
   },
   {
    "name": "Chest of incense",
-   "concept": "An open chest full of golden lumps of incense, with a small smoking dish on its lid.",
+   "concept": "An open chest full of golden lumps of incense, with a small smoking dish beside it.",
    "kind": "thing",
    "skills": [
     [
@@ -329,7 +329,7 @@
   },
   {
    "name": "Cage winch",
-   "concept": "A big wooden winch wound with a dozen ropes, each of them holding up a cage somewhere in the temple.",
+   "concept": "A big wooden winch wound tight with a dozen ropes, which hold up all the cages of the temple.",
    "kind": "thing",
    "skills": [
     [
@@ -354,7 +354,7 @@
   },
   {
    "name": "Goddess in chains",
-   "concept": "A marble goddess, half as high again as a person, with chains around her and lightning flickering in her angry eyes.",
+   "concept": "A marble goddess, taller than a person, with chains around her and lightning flickering in her angry eyes.",
    "kind": "thing",
    "skills": [
     [
@@ -442,7 +442,7 @@
     ],
     [
      "Artistry",
-     "puts the gods together again, one beside each pillar",
+     "sees which pieces belong together, and stacks them beside the pillars",
      "Work"
     ]
    ],

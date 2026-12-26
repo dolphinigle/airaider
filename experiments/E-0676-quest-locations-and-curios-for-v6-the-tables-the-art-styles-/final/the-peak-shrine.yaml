@@ -91,7 +91,7 @@ curios:
   - [Athletics, spins it so fast that the coins fly out, Work]
   - [Smithing, loosens the rivets of the bottom plate and lets the coins run out, Work]
   holds: [gold]
-  rooms: [Wall of prayer wheels, Painted prayer cave]
+  rooms: [Painted prayer cave, First prayer flags]
   after: The wheel stands still, and only darkness is behind its slits.
 - name: Kite with a box
   concept: A big red paper kite caught in a bare thorn tree, with a small box tied to its long tail.
@@ -100,7 +100,7 @@ curios:
   - [Ranged, "shoots through the tail, and the box drops down", Attack]
   - [Athletics, climbs up and tears the tail off with the box, Work]
   holds: [loot box]
-  rooms: [Windy flag pass, Planks on the cliff]
+  rooms: [Windy flag pass, Stone yak pens]
   after: The kite still hangs in the thorn tree, with only a short torn tail.
 - name: Skull with crystal horns
   concept: The skull of a giant yak on a heap of stones, with two long curved horns of clear blue crystal.

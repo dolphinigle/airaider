@@ -73,13 +73,13 @@ curios:
   rooms: ["Pilgrims' porch", Eye gate]
   after: "The funnel stands there empty, with not one coin rolling in it."
 - name: Spinning wheel with a box
-  concept: "A black and white spiral wheel as high as a person spinning on a stand, a small box fixed in its middle."
+  concept: "A black and white wheel with curved spokes, as high as a person, spinning on a stand, a small box fixed in its middle."
   kind: thing
   skills:
   - [Ranged, stops the wheel with an arrow between its spokes, Attack]
   - [Melee, stops the wheel with a spear between its spokes, Attack]
   holds: [loot box]
-  rooms: [Wavy room, Little pendulum hall]
+  rooms: [Candle spiral room, Little pendulum hall]
   after: "The wheel stands still, with an empty hook in its middle."
 - name: Clucking orc
   concept: "A huge orc man in leather armour, squatting on a nest of straw with his elbows out like wings and spirals in his eyes."
@@ -116,7 +116,7 @@ curios:
   - [Tailoring, snips the wicks and ties the candles into bundles, Work]
   - [Nature, smells which ones are real beeswax and takes those, Work]
   holds: [goods]
-  rooms: [Candle spiral room, "Pilgrims' porch"]
+  rooms: ["Pilgrims' porch", "Sleepers' hall"]
   after: "The wooden frame is empty, with a few drops of purple wax on it."
 - name: Crystal ball
   concept: "A crystal ball as big as a pumpkin on a golden stand, with a purple eye inside that stares at everyone."

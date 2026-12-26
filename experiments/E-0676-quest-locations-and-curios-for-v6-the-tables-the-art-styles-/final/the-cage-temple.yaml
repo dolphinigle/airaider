@@ -52,7 +52,7 @@ rooms:
   ground: Smooth damp rock
   cover: indoors
   holds: [fight, curio]
-- name: Hall of a hundred cages
+- name: Hall of cages
   concept: A vast white hall where iron cages hang at every height between two rows of giant pillars.
   ground: Mirror-smooth marble
   cover: indoors
@@ -111,7 +111,7 @@ curios:
   rooms: [White dove court, Olive tree steps]
   after: The little dove house is empty, with nothing in its nest but straw.
 - name: Chest of incense
-  concept: An open chest full of golden lumps of incense, with a small smoking dish on its lid.
+  concept: An open chest full of golden lumps of incense, with a small smoking dish beside it.
   kind: thing
   skills:
   - [Alchemy, sorts out the pure lumps and packs them in jars, Work]
@@ -138,7 +138,7 @@ curios:
   rooms: [Olive tree steps, White dove court]
   after: It stands there content with half-closed eyes, a last drop of milk in the pail.
 - name: Cage winch
-  concept: A big wooden winch wound with a dozen ropes, each of them holding up a cage somewhere in the temple.
+  concept: A big wooden winch wound tight with a dozen ropes, which hold up all the cages of the temple.
   kind: thing
   skills:
   - [Athletics, "knocks the brake off, and the cages fall down over the guards", Work]
@@ -147,7 +147,7 @@ curios:
   rooms: [Hall of winches, Caged temple front]
   after: The winch is bare, with a few rope ends hanging from it.
 - name: Goddess in chains
-  concept: A marble goddess, half as high again as a person, with chains around her and lightning flickering in her angry eyes.
+  concept: A marble goddess, taller than a person, with chains around her and lightning flickering in her angry eyes.
   kind: thing
   skills:
   - [Spirit, "asks her pardon, and the chains fall off by themselves", Attack]
@@ -179,7 +179,7 @@ curios:
   kind: thing
   skills:
   - [Mining, breaks up the big pieces and clears the way, Work]
-  - [Artistry, "puts the gods together again, one beside each pillar", Work]
+  - [Artistry, "sees which pieces belong together, and stacks them beside the pillars", Work]
   holds: ["danger: the quest ends"]
   rooms: [Olive tree steps, "Oracle's cave", White temple roof]
   after: The way between the two pillars is free, with the marble stacked beside them.

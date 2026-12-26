@@ -1,0 +1,187 @@
+location: "The witch's swamp"
+enemy: Zombies
+land: Waterside
+rooms:
+- name: Skull post shore
+  concept: "The edge of a black swamp, with ox skulls on crooked posts as a warning, and bare white birches in the mist."
+  ground: A firm grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Road of coffin lids
+  concept: "A narrow road of old coffin lids laid across the black mud, with dead reeds on both sides."
+  ground: Wide old coffin lids
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of muddy hands
+  concept: A wide plain of black mud with hundreds of grey hands reaching out of it like plants.
+  ground: A dry sandy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Low willow tunnel
+  concept: "A long green tunnel of old willows, their branches and grey moss hanging down to the black water."
+  ground: Flat damp earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Drowned farm roofs
+  concept: "The thatched roofs and chimneys of a sunken village, looking out of still black water."
+  ground: A broad mossy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Peat diggers' pit"
+  concept: "A wide square pit cut into brown peat, with neat steps in its walls and rows of blocks laid out to dry."
+  ground: Flat brown peat
+  cover: outdoors
+  holds: [fight, curio]
+- name: Green glowing pools
+  concept: "Round pools that glow poison green between dark tufts of grass, with fat slow bubbles on them."
+  ground: Flat springy moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken boat creek
+  concept: "A black creek between twisted dead oaks, with a row of half-sunken rowing boats along its far bank."
+  ground: A trodden muddy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Skull lamp garden
+  concept: "A garden of black and red flowers behind a high fence of bones, with a glowing skull on every post."
+  ground: Raked dark soil
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Witch's crooked room"
+  concept: "A round, crooked room with a black stove, a huge feather bed and bunches of roots and dried toads on every beam."
+  ground: Scratched floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: "witch's hut"
+- name: "Drowned giant's hand"
+  concept: "A grey hand as high as a house, reaching out of a black lake, with willows growing between its fingers."
+  ground: A broad gravel bank
+  cover: outdoors
+  holds: [fight, boss]
+- name: "Witch's sleeping hut"
+  concept: "The witch's crooked hut sitting like a hen on a giant nest of branches, its two huge chicken legs folded under it."
+  ground: A flat grassy island
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Drowned tax collector
+  concept: "A zombie in a wide official's hat, sunk in the mud up to his belt, holding a fat money bag high above his head."
+  kind: person
+  skills:
+  - [Negotiation, explains to him that the squad has paid far too much tax, Talk]
+  - [Leadership, "orders him, as the king's inspector, to hand the money over", Talk]
+  holds: [gold]
+  rooms: [Road of coffin lids, Drowned farm roofs]
+  after: He salutes out of the mud with an empty hand.
+- name: Giant egg with box
+  concept: "A chicken egg as big as a barrel in a nest of straw, a small locked box showing through a hole in its shell."
+  kind: thing
+  skills:
+  - [Cooking, "cracks it neatly in two, as if for an omelette", Work]
+  - [Mining, taps all around the shell with a small hammer until it splits, Work]
+  holds: [loot box]
+  rooms: [Skull lamp garden, "Witch's crooked room"]
+  after: "The two halves of the shell lie in the straw, both of them empty."
+- name: Man held by hands
+  concept: "An elf man in fine riding clothes, sitting on a tree stump, while four muddy hands hold on tightly to his boots."
+  kind: person
+  skills:
+  - [Athletics, pulls him straight out of his boots, Work]
+  - [Roguery, undoes his laces so softly that the hands notice nothing, Work]
+  holds: [recruit]
+  rooms: [Low willow tunnel, Sunken boat creek]
+  after: "He sits on the stump barefoot and laughing, while the muddy hands hold two empty boots."
+- name: Witch with giant stocking
+  concept: "A witch in a pointed hat, sitting on a stool and knitting a huge striped stocking for her hut's chicken leg."
+  kind: person
+  skills:
+  - [Tailoring, pulls the stocking over her and draws the wool tight, Work]
+  - [Intimidation, "roars so loudly that she hides in the stocking, and ties it shut", Angry]
+  holds: [captive]
+  rooms: [Skull lamp garden, "Witch's crooked room"]
+  after: "She sits on the stool stuck in the stocking up to her chest, her hands tied with wool and her hat over one eye."
+  classic: witch
+- name: "Cart of witch's jars"
+  concept: "A handcart with shelves full of jars, with eyes, claws, glowing moss and things that still move."
+  kind: thing
+  skills:
+  - [Alchemy, picks out the rare ones and seals them with wax, Work]
+  - [Lore, "can read the witch's scribbled labels, and takes the best", Work]
+  holds: [material]
+  rooms: [Skull post shore, Green glowing pools]
+  after: The shelves of the cart are empty except for one jar of pickled cucumbers.
+  classic: "witch's ingredient jars"
+- name: Peat sledge
+  concept: A wooden sledge stacked high with dry brown blocks of peat for the fire.
+  kind: thing
+  skills:
+  - [Mining, knows good peat and cuts it into even blocks, Work]
+  - [Survival, "picks out the driest blocks, which burn all night", Work]
+  holds: [goods]
+  rooms: [Skull post shore, Road of coffin lids, Drowned farm roofs]
+  after: The sledge is empty except for a few brown crumbs.
+- name: "Dead lady's hand"
+  concept: "A lady's grey hand reaching out of a small grave mound, a gold ring with a big emerald on its finger."
+  kind: thing
+  skills:
+  - [Artistry, "hums a lullaby until the hand falls asleep, and slips the ring off", Work]
+  - [Spirit, "says a prayer for her, and the hand opens and lets the ring go", Attack]
+  holds: [valuable item]
+  rooms: [Low willow tunnel, "Peat diggers' pit"]
+  after: "The hand rests softly on the mound, with no ring on its finger."
+  classic: hand from the grave
+- name: Magic cauldron
+  concept: "A black cauldron on three iron chicken feet, full of a bright pink brew that bubbles and glitters."
+  kind: thing
+  skills:
+  - [Cooking, "tastes it, adds a pinch of salt and serves everyone a bowl", "Work, then all Rest"]
+  - [Alchemy, turns it into a healing potion with a single drop, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Skull lamp garden, "Witch's crooked room"]
+  after: "The cauldron is empty, with a pink rim and a few pink splashes on its side."
+  classic: magic cauldron
+- name: Tub of stinking mud
+  concept: "A wooden tub full of thick green mud, with a ladle in it and a cloud of flies above it."
+  kind: thing
+  skills:
+  - [Nature, "adds a rotten marsh lily and smears everyone, for zombies hunt by smell", Work]
+  - [Survival, "smears everyone with it, so that the zombies cannot smell them", Work]
+  holds: [next fight easier]
+  rooms: [Skull post shore, Field of muddy hands, "Peat diggers' pit"]
+  after: "The tub is scraped empty, with green hand prints all over its side."
+- name: Swollen toads
+  concept: "Six green toads on a mossy log, blown up like balloons and about to burst with poison."
+  kind: animal
+  skills:
+  - [Animal Handling, strokes their bellies until the air comes out, Work]
+  - [Nature, "feeds them marsh mint, which settles their stomachs", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Low willow tunnel, Green glowing pools, Sunken boat creek]
+  after: Six small flat toads sit on the log and look relieved.
+- name: Drowned bagpiper
+  concept: "A zombie hung with waterweed, standing in a heap of mud and blowing up his bagpipes to wake the others."
+  kind: person
+  skills:
+  - [Ranged, shoots a hole in the bag, Attack]
+  - [Tailoring, pricks the bag with a long needle, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Field of muddy hands, Drowned farm roofs]
+  after: "He looks down sadly at the flat, empty bagpipes in his arms."
+- name: Bog man with axe
+  concept: "A leathery brown zombie sunk in a mound of peat up to his hips, swinging a bronze axe around him."
+  kind: person
+  skills:
+  - [Melee, knocks the axe out of his hand and pushes him back down, Attack]
+  - [Lore, speaks the old burial words that send him back to sleep, Talk]
+  holds: ["danger: one injury"]
+  rooms: ["Peat diggers' pit", Sunken boat creek]
+  after: "He has sunk down to his chin with closed eyes, and the axe lies beside him."
+- name: Hole in the bridge
+  concept: "A short wooden bridge on posts, its whole middle broken out, with grey hands waiting below."
+  kind: thing
+  skills:
+  - [Crafting, nails strong new planks across the hole, Work]
+  - [Magic, lifts the lost planks out of the mud and back into their places, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Road of coffin lids, Field of muddy hands, Sunken boat creek]
+  after: "The bridge is whole again, with a row of planks where the hole was."

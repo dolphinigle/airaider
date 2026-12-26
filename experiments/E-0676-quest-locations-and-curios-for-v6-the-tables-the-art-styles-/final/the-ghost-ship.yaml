@@ -81,7 +81,7 @@ curios:
   - [Smithing, "cuts through one link, and the chain falls apart", Work]
   - [Athletics, lifts the heavy loops off one after the other, Work]
   holds: [loot box]
-  rooms: [Anchor chain room, Black gangway]
+  rooms: [Rotten cargo hold, Black gangway]
   after: The chain lies there in loose loops, and the box is gone.
 - name: Scrubbing sailor
   concept: A tired man with tattooed arms on his knees, scrubbing the planks day and night because the ghosts told him to.
@@ -100,7 +100,7 @@ curios:
   - [Intimidation, roars at her to put her arms around the mast behind her, Angry]
   holds: [captive]
   rooms: ["Passengers' dining room", Hammock deck]
-  after: She sits there furious, tied to the stump of the mast by her chest and her wrists, the hat down over one eye.
+  after: She sits there furious, roped to the stump of the mast by her waist and her wrists, the hat down over one eye.
   classic: tied to a mast
 - name: Moonlight sail
   concept: A torn sail on a broken wooden frame, its cloth as thin as mist and glowing like moonlight.
@@ -127,7 +127,7 @@ curios:
   - [Spirit, "prays for the dead man, and his hand lets go and fades away", Work]
   - [Ranged, shoots the dagger out of the ghost hand, Attack]
   holds: [valuable item]
-  rooms: ["Dead captain's cabin", Hammock deck]
+  rooms: ["Dead captain's cabin", Hammock deck, Anchor chain room]
   after: Only a deep dagger hole is left in the top of the barrel.
   classic: treasure map
 - name: Barrel of sauerkraut

@@ -1,0 +1,186 @@
+location: The snowy pines
+enemy: Wolfkin Tribes
+land: Wilderness
+rooms:
+- name: Snowed-in road
+  concept: A straight forest road between snowdrifts as high as a person, with tall pines bending low under their loads of snow.
+  ground: Hard trodden snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sledge clearing
+  concept: A round clearing with a dozen long sledges standing on end against the pines, their curved runners up in the air.
+  ground: Trampled snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Snowy hide tents
+  concept: Small pointed hide tents between the pines, with snow piled halfway up their sides and a thread of smoke over each.
+  ground: Flat snow and pine needles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Meat drying racks
+  concept: High wooden racks in a long row, hung with red strips of meat that have frozen stiff in the wind.
+  ground: Packed snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frozen brook
+  concept: A forest brook frozen on its way down, like a stair of blue glass between round snowy boulders.
+  ground: A flat snowy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the giant fir
+  concept: A dim round hollow under one giant fir, its lowest branches pressed to the ground by snow like the walls of a tent.
+  ground: Dry brown needles
+  cover: half covered
+  holds: [fight, curio]
+- name: Firewood lane
+  concept: A narrow lane between two long walls of stacked firewood, twice as high as a person, with thick caps of snow.
+  ground: Snow and wood chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Snow-capped stumps
+  concept: An open field of hundreds of tree stumps, each with a round white cap of snow, and dark pines far behind.
+  ground: Firm white snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside a snow house
+  concept: The inside of a round house built of snow blocks, glowing blue, with candles in small niches and furs on a snow bench.
+  ground: Reindeer hides on snow
+  cover: indoors
+  holds: [fight, curio]
+- name: Elk skull lookout
+  concept: A bare rock above a sea of white treetops, with a row of elk skulls on tall poles along its edge.
+  ground: Flat windswept rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tent around a pine
+  concept: A huge hide tent built around a living pine, whose trunk holds it up, with a high seat of antlers at its foot.
+  ground: Thick layers of furs
+  cover: indoors
+  holds: [fight, boss]
+- name: Great hunters' pine
+  concept: One gigantic pine alone in a white field, hung to its top with skulls, furs and small bells in thanks for every hunt.
+  ground: Smooth untouched snow
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Woodpecker's gold tree
+  concept: A broken pine trunk, twice as high as a person, full of woodpecker holes, with a gold coin stuck in every one.
+  kind: thing
+  skills:
+  - [Smithing, pulls the coins out one by one with small pincers, Work]
+  - [Athletics, kicks the trunk so hard that all the coins rain down, Attack]
+  holds: [gold]
+  rooms: [Frozen brook, Snow-capped stumps]
+  after: The trunk stands there with nothing but hundreds of empty holes.
+- name: Tiny store hut
+  concept: A tiny log hut on one tall post, safe from hungry bears, a small locked box in its doorway, too high to reach.
+  kind: thing
+  skills:
+  - [Ranged, shoots an arrow with a line into the box and pulls it down, Attack]
+  - [Crafting, builds a quick ladder from two poles and climbs up, Work]
+  holds: [loot box]
+  rooms: [Snowy hide tents, Meat drying racks]
+  after: The little hut stands on its post with an empty doorway.
+- name: Woman with stuck axe
+  concept: A tall orc woman in a woodcutter's vest, pulling with both hands at an axe that is frozen fast in a thick pine stump.
+  kind: person
+  skills:
+  - [Alchemy, "pours strong spirits over the ice, and the axe comes loose", Work]
+  - [Athletics, grips the axe with her and pulls until it comes loose, Work]
+  holds: [recruit]
+  rooms: [Firewood lane, Snowed-in road]
+  after: She stands beside the stump laughing, the axe over her shoulder and one fist raised.
+- name: Scout in a snowman
+  concept: A snowman with a carrot nose, but with real grey wolf ears and two angry eyes that follow the squad.
+  kind: person
+  skills:
+  - [Intimidation, roars so loudly that all the snow falls off him, Angry]
+  - [Roguery, creeps up from behind and winds a rope around the whole snowman, Walk]
+  holds: [captive]
+  rooms: [Snowed-in road, Snow-capped stumps]
+  after: A wolfkin man sits in a heap of snow, roped from his shoulders to his knees, his hands tied and the carrot behind one ear.
+  classic: rope from shoulders to knees
+- name: Glowing blue lichen
+  concept: A small dead pine, hung all over with long threads of lichen that glow pale blue in the cold.
+  kind: thing
+  skills:
+  - [Nature, combs the threads off the twigs without tearing one, Work]
+  - [Alchemy, "puts it into a jar of spirits, so that it keeps its glow", Work]
+  holds: [material]
+  rooms: [Frozen brook, Under the giant fir]
+  after: The small pine stands there bare and dark.
+- name: Sledge of furs
+  concept: A long sledge loaded high with bundles of silver fox, hare and marten furs, tied down with red rope.
+  kind: thing
+  skills:
+  - [Tailoring, picks out the furs without holes and rolls them up, Work]
+  - [Lore, knows what rich ladies pay for and takes the best bundles, Work]
+  holds: [goods]
+  rooms: [Snowy hide tents, Firewood lane]
+  after: The sledge is empty, with the red rope lying loose on it.
+  classic: furs
+- name: Reindeer with silver bracelets
+  concept: A white reindeer standing still and chewing, with a dozen silver bracelets hung on its antlers.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its forehead and slips the bracelets off, Work]
+  - [Nature, rubs its itchy antlers with moss and slips the bracelets off, Work]
+  holds: [valuable item]
+  rooms: [Sledge clearing, Frozen brook]
+  after: It stands there chewing, and its antlers are bare.
+- name: Campfire in the snow
+  concept: A crackling campfire in a ring of stones, with log seats around it and a low wall of snow against the wind.
+  kind: thing
+  skills:
+  - [Survival, "builds up the fire, dries all the wet boots and binds the cuts", "Work, then all Rest"]
+  - [Cooking, roasts sausages on sticks for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Sledge clearing, Elk skull lookout]
+  after: Only grey ashes are left in the ring of stones, between the empty log seats.
+  classic: campfire
+- name: Snowshoes in the snow
+  concept: Six pairs of wide snowshoes, woven from birch twigs and strips of leather, standing upright in a heap of snow.
+  kind: thing
+  skills:
+  - [Tailoring, "sews on new straps, so that everyone can run over deep snow", Work]
+  - [Survival, straps them on everyone and shows how to run on deep snow, Work]
+  holds: [next fight easier]
+  rooms: [Snowy hide tents, Inside a snow house]
+  after: Only one broken snowshoe is left, sticking out of the heap of snow.
+- name: Bent pine with icicles
+  concept: A young pine bent over and tied down by one thin rope, its branches full of icicles as long as swords.
+  kind: thing
+  skills:
+  - [Melee, knocks all the icicles off with a long pole, Attack]
+  - [Artistry, sings one note so high that all the icicles burst, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Snowed-in road, Meat drying racks]
+  after: The pine is still bent over, without a single icicle, and splinters of ice lie under it.
+- name: Lookout with frozen horn
+  concept: A shivering wolfkin woman in white furs, sitting on a log and knocking the ice out of her horn to blow the alarm.
+  kind: person
+  skills:
+  - [Cooking, "pours hot soup into the horn, and she would rather drink than blow", Work]
+  - [Doctor, pours hot honey syrup into the horn for her sore throat, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Elk skull lookout, Inside a snow house]
+  after: She sits on the log with rosy cheeks and sips happily from her horn.
+- name: Goose in bear trap
+  concept: A big iron bear trap standing wide open, with a golden roast goose lying between its teeth.
+  kind: thing
+  skills:
+  - [Ranged, "shoots at the goose, and the trap snaps shut", Attack]
+  - [Athletics, throws a heavy snowball on the goose from far away, Work]
+  holds: ["danger: one injury"]
+  rooms: [Under the giant fir, Snow-capped stumps]
+  after: The jaws of the trap are snapped shut, with a very flat goose between them.
+  classic: bear trap
+- name: Giant snow wolf
+  concept: A wolf built of snow, twice as high as a person, sitting between two pine trunks and blocking the whole way.
+  kind: thing
+  skills:
+  - [Mining, digs a tunnel right through its belly with a shovel, Work]
+  - [Magic, melts a tunnel right through its belly with a fire spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Firewood lane, Sledge clearing, Meat drying racks]
+  after: The snow wolf still sits there, with a round tunnel through its belly, high enough to walk through.

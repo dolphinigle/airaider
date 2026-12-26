@@ -80,7 +80,7 @@ curios:
   - [Tailoring, undoes the wet knots one after the other, Work]
   - [Smithing, knocks off the rusty ring that holds the ropes together, Work]
   holds: [loot box]
-  rooms: [Rope and anchor shed, Muddy reed bay]
+  rooms: [Ferry inn, Muddy reed bay]
   after: A few loose ropes hang from the anchor, and the box is gone.
 - name: Wounded soldier
   concept: A man in a torn blue coat, left behind by his own army, sitting against a broken wheel with a wounded leg.
@@ -109,7 +109,7 @@ curios:
   - [Crafting, saws the black wood into planks, Work]
   - [Mining, "splits it with iron wedges, as miners split rock", Work]
   holds: [material]
-  rooms: [Rutted river meadow, Rope and anchor shed]
+  rooms: [Rutted river meadow, Rope and anchor shed, Sandbagged mill]
   after: The two trestles are empty, with a few black splinters under them.
 - name: Boat full of onions
   concept: A small rowing boat resting on two wooden blocks, filled to the edge with yellow onions.
@@ -182,5 +182,5 @@ curios:
   - [Crafting, puts on a new wheel and turns the wagon to the side, Work]
   - [Athletics, lifts the wagon by its broken end and turns it to the side, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Rutted river meadow, Sandbagged mill, Blown-up bridge]
+  rooms: [Rutted river meadow, Basket wall, Blown-up bridge]
   after: The wagon stands lengthwise with the boat still on it, and the way beside it is free.

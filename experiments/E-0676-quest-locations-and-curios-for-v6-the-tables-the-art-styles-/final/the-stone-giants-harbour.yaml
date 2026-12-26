@@ -1,0 +1,185 @@
+location: "The stone giant's harbour"
+enemy: Golems
+land: Waterside
+rooms:
+- name: Path above the harbour
+  concept: A cliff path above a busy harbour, with a stone giant as high as a mountain standing over its entrance.
+  ground: Flat dry earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone foot quay
+  concept: A quay around one gigantic stone foot, its toes as high as houses and green with seaweed.
+  ground: Wet stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tavern between the toes
+  concept: A crooked little tavern with yellow windows, squeezed in between two giant stone toes.
+  ground: Cobblestones and fish scales
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crane quay
+  concept: A row of tall wooden cranes with treadwheels, with the masts of many ships standing behind them.
+  ground: Wide wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Giants' warehouse"
+  concept: A dark timber warehouse with shelves as high as houses, full of bales, sacks and crates as big as carts.
+  ground: Rough floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: warehouse
+- name: "Harbour master's office"
+  concept: A panelled room with sea charts, hundreds of pigeonholes, model ships and one big round window over the water.
+  ground: Blue patterned carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave under the heel
+  concept: A low dripping cave under the giant's stone heel, with green sea water and hidden rowing boats at its back.
+  ground: A flat rock landing
+  cover: half covered
+  holds: [fight, curio]
+- name: Inside the stone leg
+  concept: The hollow inside of the giant's leg, with a zigzag iron staircase and walls white with salt and barnacles.
+  ground: Sandy stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Anchor yard
+  concept: A yard full of rusty anchors, leaning against each other in rows, some of them as high as a house.
+  ground: Rust-red gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone belt walk
+  concept: A high walkway along the giant's carved stone belt, with a huge buckle and nothing but sky and sea beyond.
+  ground: Smooth carved stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Harbour mouth wall
+  concept: The end of a long sea wall between the two stone feet, with the giant's body arching high above like a gate.
+  ground: Broad wet stone blocks
+  cover: outdoors
+  holds: [fight, boss]
+- name: "Giant's lantern hand"
+  concept: The palm of the giant's raised stone hand, high above the sea, with a huge iron fire bowl burning between his fingers.
+  ground: Weathered flat stone
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Golem with its wages
+  concept: A big stone golem in a docker's cap, staring in confusion at a heap of gold coins in its open hands.
+  kind: person
+  skills:
+  - [Nature, "gives it a fresh flower, which it likes much better", Work]
+  - [Negotiation, offers it a pretty flower for all of its coins, Talk]
+  holds: [gold]
+  rooms: [Tavern between the toes, Crane quay]
+  after: It gazes happily at a small yellow flower in its hands, and the coins are gone.
+- name: Box between barrels
+  concept: Six fat herring barrels stacked in a pyramid, with a small locked box jammed between them in the middle.
+  kind: thing
+  skills:
+  - [Survival, pulls the box out with a long boat hook, Work]
+  - [Athletics, holds the top barrels up with one arm and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Tavern between the toes, Cave under the heel]
+  after: The pyramid of barrels still stands, with an empty gap in the middle.
+- name: Docker without work
+  concept: A huge man with a red beard and a striped shirt, sitting on a crate and glaring, because golems do his job now.
+  kind: person
+  skills:
+  - [Leadership, tells him that no golem has a heart like his, Talk]
+  - [Athletics, "lifts the crate together with him, and wins his respect", Work]
+  holds: [recruit]
+  rooms: [Crane quay, "Harbour master's office"]
+  after: He stands on the crate, shows the muscles of both arms and laughs.
+- name: "Giant's toenail seller"
+  concept: A sly catfolk man sitting on a small iron anchor, a tray of grey stone chips on his knees that he sells as giant's toenails.
+  kind: person
+  skills:
+  - [Roguery, "creeps up and winds the anchor's chain around him", Walk]
+  - [Negotiation, "offers to buy them all, and closes the irons on his open hands", Talk]
+  holds: [captive]
+  rooms: [Path above the harbour, Stone foot quay]
+  after: He sits on the anchor, its chain wound around his waist, his wrists in irons and the empty tray upside down on his head.
+  classic: chained to an anchor
+- name: Post of blue barnacles
+  concept: A thick old mooring post covered all over with barnacles that glow bright blue.
+  kind: thing
+  skills:
+  - [Alchemy, loosens them with vinegar and gathers them in a jar, Work]
+  - [Mining, chips them off with a flat chisel, Work]
+  holds: [material]
+  rooms: [Stone foot quay, Cave under the heel]
+  after: The mooring post is bare wood, with small pale rings where the barnacles were.
+- name: "Smugglers' herring crates"
+  concept: A stack of three crates, the top one open, with a thin layer of dried herring over shining rolls of silk.
+  kind: thing
+  skills:
+  - [Roguery, finds the false bottoms and empties them all, Work]
+  - [Tailoring, tells the real silk from the cheap cloth and rolls it up, Work]
+  holds: [goods]
+  rooms: ["Harbour master's office", Cave under the heel, Inside the stone leg]
+  after: All three crates are open, with nothing left but a few dried herrings.
+  classic: smuggler's crates
+- name: Golden toe ring
+  concept: A golden ring as big as a cartwheel, made for the giant's toe, chained to a short stone post.
+  kind: thing
+  skills:
+  - [Smithing, cuts the chain and rolls the ring away, Work]
+  - [Magic, turns the chain brittle with frost until it breaks, Attack]
+  holds: [valuable item]
+  rooms: [Stone foot quay, Anchor yard]
+  after: The stone post stands alone, with a piece of broken chain hanging from it.
+- name: Sailmaker with a needle
+  concept: A wolfkin woman with a huge needle, sitting under a heap of torn sail, who also stitches up hurt sailors.
+  kind: person
+  skills:
+  - [Tailoring, "sews the sail with her, and she stitches everyone's wounds", Work]
+  - [Artistry, "sings her a merry sea song while she stitches everyone's wounds", Work]
+  holds: [heals the squad]
+  rooms: ["Giants' warehouse", Stone belt walk]
+  after: She sits on the neatly folded sail with a satisfied smile, biting off the last thread.
+- name: Barrel of scrubbing brushes
+  concept: A barrel full of long-handled scrubbing brushes, with a bucket of soft soap beside it.
+  kind: thing
+  skills:
+  - [Alchemy, "mixes a soap that takes the runes off the golems' foreheads", Work]
+  - [Crafting, "ties the brushes to long poles, to scrub the runes off the golems' foreheads", Work]
+  holds: [next fight easier]
+  rooms: ["Giants' warehouse", Inside the stone leg]
+  after: The barrel and the bucket are empty.
+- name: Crate-throwing golem
+  concept: A stone golem beside a stack of crates, throwing them one by one to a ship that sailed long ago.
+  kind: person
+  skills:
+  - [Leadership, shouts like a foreman that it is time to rest, Talk]
+  - [Spirit, tells the spirit inside it that its work is done, Talk]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Crane quay, Anchor yard]
+  after: It sits on its stack of crates with its hands in its lap.
+- name: Loud fish seller
+  concept: A woman in a wet apron behind a tub of herring, her hands around her mouth, shouting that there are strangers here.
+  kind: person
+  skills:
+  - [Cooking, fries her a herring so good that she can only chew, Work]
+  - [Doctor, gives her a big sticky honey sweet for her sore throat, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Path above the harbour, Tavern between the toes]
+  after: She chews with full cheeks and closed eyes, and says nothing at all.
+- name: Bad-tempered sea lion
+  concept: A huge sea lion in front of a bucket of fish, roaring with its mouth wide open and all its teeth showing.
+  kind: animal
+  skills:
+  - [Animal Handling, teaches it a trick with one of its own fish, Work]
+  - [Artistry, juggles with fish until it wants to play too, Work]
+  holds: ["danger: one injury"]
+  rooms: [Stone foot quay, Cave under the heel]
+  after: It sits up straight with a fish balanced on its nose, clapping its flippers.
+- name: Fallen stone finger
+  concept: A broken-off finger of the stone giant, as thick as a person is tall, stuck fast between two stone posts.
+  kind: thing
+  skills:
+  - [Mining, splits it with wedges and rolls the halves apart, Work]
+  - [Melee, breaks it in two with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Path above the harbour, Crane quay, Stone belt walk]
+  after: The finger lies broken in two halves, with a wide gap between them.

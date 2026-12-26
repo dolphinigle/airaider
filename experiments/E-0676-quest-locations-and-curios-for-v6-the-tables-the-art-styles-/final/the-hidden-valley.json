@@ -1,0 +1,462 @@
+{
+ "location": "The hidden valley",
+ "enemy": "Elven Woods",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Crack in the mountain",
+   "concept": "A narrow gap between two high snowy cliffs, opening onto a sunny green valley far behind.",
+   "ground": "Flat pale rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slim white bridge",
+   "concept": "A thin white bridge curving high over a mountain river, with small waterfalls on both sides of it.",
+   "ground": "A flat grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden pear orchard",
+   "concept": "Terraces of old pear trees between low white walls, heavy with golden pears, with snowy mountains behind.",
+   "ground": "Short orchard grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "orchard"
+  },
+  {
+   "name": "Waterfall pavilion",
+   "concept": "A high waterfall coming down into a clear pool, with a slim white pavilion standing beside it in the spray.",
+   "ground": "Wet white paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "waterfall"
+  },
+  {
+   "name": "Street of white houses",
+   "concept": "Slim white houses with pointed blue roofs, one above the other on a slope, with little streams running between them.",
+   "ground": "Smooth white cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue flower meadow",
+   "concept": "A wide mountain meadow of blue flowers below a glacier, with a row of old white stone benches.",
+   "ground": "Short meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Open reading porch",
+   "concept": "A long open porch with thin white columns and low bookshelves, high above the misty valley.",
+   "ground": "Polished pale wood",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Harp maker's workshop",
+   "concept": "A bright wooden workshop with unfinished harps along its walls, from tiny ones to one as high as the ceiling.",
+   "ground": "Floorboards with wood shavings",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water wall dining hall",
+   "concept": "A white dining hall without a back wall, where a waterfall comes down like a curtain behind the long tables.",
+   "ground": "White marble tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guests' bedroom",
+   "concept": "A narrow white bedroom with a carved bed, silk curtains and one round window full of snowy mountains.",
+   "ground": "A pale blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Elder's terrace",
+   "concept": "A half-round terrace with a ring of tall white chairs, high above the whole green valley and its waterfalls.",
+   "ground": "Smooth white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of star windows",
+   "concept": "A high white hall with columns like slender trees and tall blue windows full of silver stars.",
+   "ground": "Dark blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden wind chime",
+   "concept": "A tall white frame hung with hundreds of gold coins on threads, for the elves only like their sound.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "snips the coins off the threads one by one without a sound",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "plucks the coins off so softly that nothing rings",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Street of white houses",
+    "Open reading porch",
+    "Harp maker's workshop"
+   ],
+   "after": "The white frame is hung with bare threads, without a single coin."
+  },
+  {
+   "name": "Fat sleeping marmot",
+   "concept": "A very fat marmot asleep on top of a small locked box, its paws folded on its belly.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts it off the box so gently that it does not wake",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls the box out from under it so fast that it sleeps on",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Blue flower meadow",
+    "Crack in the mountain"
+   ],
+   "after": "The marmot sleeps on the ground with its paws on its belly, and the box is gone."
+  },
+  {
+   "name": "Bored guest",
+   "concept": "A big warrior man in a flowery silk robe far too small for him, sitting over a tiny teacup and dying of boredom.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "gives him a good friendly fight, his first in ten years",
+     "Attack"
+    ],
+    [
+     "Leadership",
+     "tells him that he has been a guest of the elves for long enough",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Guests' bedroom",
+    "Water wall dining hall"
+   ],
+   "after": "He sits there beaming, the silk sleeves torn off and his old sword on his knees."
+  },
+  {
+   "name": "Druid with a vine",
+   "concept": "An elf woman in a robe of green leaves, coaxing a flowering vine up a tall pole with her fingertips.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "makes her own vine grow around her",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that she loses control of the vine, and it grabs her",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Golden pear orchard",
+    "Waterfall pavilion"
+   ],
+   "after": "She is wrapped in her own flowering vine from her shoulders to her knees, wrists and all, with a very sour face.",
+   "classic": "wrapped in vines"
+  },
+  {
+   "name": "Silver edelweiss",
+   "concept": "A grey rock with a thick cushion of silver edelweiss flowers that shine like polished metal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "cuts the flowers and seals them in glass before they fade",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips them off the rock with their roots",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Crack in the mountain",
+    "Blue flower meadow"
+   ],
+   "after": "The rock is bare, with a few silver specks on it."
+  },
+  {
+   "name": "Rack of pear wine",
+   "concept": "A white rack of slim bottles full of golden pear wine.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes it and picks out the best years",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a padded crate and packs the bottles into it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Golden pear orchard",
+    "Water wall dining hall"
+   ],
+   "after": "The white rack is empty."
+  },
+  {
+   "name": "Golden harp",
+   "concept": "A golden harp as tall as a person on a round stone, playing by itself so sweetly that three birds sleep at its foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays the last notes with it until it is silent",
+     "Work"
+    ],
+    [
+     "Magic",
+     "breaks the spell that makes it play",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Waterfall pavilion",
+    "Open reading porch"
+   ],
+   "after": "The harp is gone, and only the round stone and the three sleeping birds are left.",
+   "classic": "golden harp"
+  },
+  {
+   "name": "Healer hermit",
+   "concept": "A silver-bearded elf in a patched robe on a tree stump, little jars of ointment all around him, waving the squad closer.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks him kindly, and he treats everyone's wounds",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "cooks him a warm meal, and he treats everyone's wounds",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Blue flower meadow",
+    "Slim white bridge"
+   ],
+   "after": "He sits there smiling with closed eyes, and all his little jars are empty.",
+   "classic": "healer hermit"
+  },
+  {
+   "name": "Wardens' alarm horn",
+   "concept": "A white horn as long as a boat on a silver stand, with which the wardens call for help.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stuffs it with rags, so that the wardens cannot call for help",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "rams a rolled blanket into it, so that the wardens cannot call for help",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Street of white houses",
+    "Open reading porch"
+   ],
+   "after": "A thick plug of cloth is stuck in the wide mouth of the horn."
+  },
+  {
+   "name": "Arch of icicles",
+   "concept": "A white stone arch hung with cracking icicles as long as spears, ready to come down on whoever walks through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots them down from a safe distance",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "brings them all down with one loud clap of thunder",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Crack in the mountain",
+    "Slim white bridge"
+   ],
+   "after": "The arch is bare, with a heap of broken ice at its feet."
+  },
+  {
+   "name": "Sage with water mirror",
+   "concept": "An elf woman in a silver robe bending over a bowl of water, in which she can see the squad coming.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "solves her riddle, and she lets the picture in the water go out",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "breaks her spell on the water with a holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Harp maker's workshop",
+    "Guests' bedroom",
+    "Street of white houses"
+   ],
+   "after": "She stands upright with folded hands and a thin smile, and the water in the bowl is dark."
+  },
+  {
+   "name": "Angry elf poet",
+   "concept": "An elf man in blue velvet beside a tall reading desk, throwing heavy inkpots at everybody who does not clap for his poem.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "recites his most famous poem by heart",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sets his poem to a tune and sings it to him",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Open reading porch",
+    "Water wall dining hall"
+   ],
+   "after": "He stands by his desk with one hand on his heart, bowing deeply, and all the inkpots stand in a neat row."
+  },
+  {
+   "name": "Swan gate",
+   "concept": "A high gate made of two white stone swans, their long necks wound tightly around each other.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "finds the elven word of greeting on their wings and reads it out",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the hidden lever under one of the wings",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Crack in the mountain",
+    "Slim white bridge",
+    "Street of white houses"
+   ],
+   "after": "The two swans stand apart with raised heads, and the way between them is open."
+  }
+ ]
+}

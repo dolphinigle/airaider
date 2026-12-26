@@ -258,12 +258,12 @@
    "skills": [
     [
      "Cooking",
-     "takes the corn that makes the best flour",
+     "rubs the corn off for flour and fills it into bags",
      "Work"
     ],
     [
      "Nature",
-     "takes the corn that makes the best seed",
+     "takes all the braids down and packs them dry, as good seed",
      "Work"
     ]
    ],
@@ -271,8 +271,8 @@
     "goods"
    ],
    "rooms": [
-    "Corn house",
-    "Street of longhouses"
+    "Street of longhouses",
+    "Inside a longhouse"
    ],
    "after": "The rack is bare, with a few dry leaves of corn below it."
   },
@@ -346,7 +346,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Field of hide frames",
+    "Council elm",
     "Street of longhouses"
    ],
    "after": "The wooden frame is empty, with a few cut cords hanging from it.",

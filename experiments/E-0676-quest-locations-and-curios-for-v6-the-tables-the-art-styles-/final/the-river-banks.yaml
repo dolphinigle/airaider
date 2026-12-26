@@ -93,7 +93,7 @@ curios:
   rooms: [River ford, Rapids]
   after: He sits on the log with both boots on and a big tusked grin, his sword over his shoulder.
 - name: Fish poacher
-  concept: A wolfkin woman in high waxed boots, kneeling on a heap of net and counting stolen fish into a basket.
+  concept: A wolfkin woman in high waxed boots, kneeling beside a heap of net and counting stolen fish into a basket.
   kind: person
   skills:
   - [Negotiation, "offers to buy all her fish, and ropes her hands while she counts the money", Talk]
@@ -129,15 +129,15 @@ curios:
   holds: [valuable item]
   rooms: [Rapids, Behind the waterfall]
   after: It sits there turning a round grey pebble in its paws, just as happy.
-- name: Trough of healing mud
-  concept: A long wooden trough full of warm, steaming grey mud, with a row of white towels over its edge.
+- name: Smoke box of fish
+  concept: A tall wooden smoke box on short legs, its door open, with rows of golden brown smoked fish hanging inside.
   kind: thing
   skills:
-  - [Doctor, "packs the healing mud on everyone's wounds", "Work, then all Rest"]
-  - [Nature, mixes river herbs into the mud and lets everyone bathe, "Work, then all Rest"]
+  - [Cooking, takes the fish out at the right moment and serves it with hot butter, "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds while they all eat warm smoked fish", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Clay bank, "Fishermen's huts"]
-  after: The trough is empty, and the towels are brown with mud.
+  rooms: ["Fishermen's huts", Gnawed trees]
+  after: The smoke box stands open and empty, with only a little grey ash at its bottom.
 - name: Rack of fish spears
   concept: A wooden rack with six long fish spears in it, their three points red with rust.
   kind: thing

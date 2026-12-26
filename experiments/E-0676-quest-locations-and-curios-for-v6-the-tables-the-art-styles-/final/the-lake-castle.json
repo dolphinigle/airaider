@@ -1,0 +1,465 @@
+{
+ "location": "The lake castle",
+ "enemy": "Western Kingdom",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Shore of tall reeds",
+   "concept": "A shore of tall green reeds, with a small grey castle on its island far out in the clear lake.",
+   "ground": "Firm pale sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue boat landing",
+   "concept": "A long wooden landing with a row of blue rowing boats, each with a carved golden swan at its bow.",
+   "ground": "Broad wooden planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low arch bridge",
+   "concept": "A long, low bridge of nine stone arches over clear water, with a tiny watch house in its middle.",
+   "ground": "A flat grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water lily bay",
+   "concept": "A still bay full of white water lilies, with a little blue bathing hut on stilts in the middle.",
+   "ground": "Flat shore rocks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Royal barge house",
+   "concept": "A dim stone boathouse with a royal barge under a torn golden canopy, light from the water dancing on its vault.",
+   "ground": "A wide stone quay",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water gate",
+   "concept": "A grey castle wall rising straight out of the lake, with a high arched gate standing half under water.",
+   "ground": "A wet stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Island castle yard",
+   "concept": "A small castle yard with a round well, an old apple tree and ivy on its grey walls.",
+   "ground": "Worn round cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish kitchen",
+   "concept": "A low white kitchen with deep stone sinks, nets hung up to dry and rows of silver fish on ice.",
+   "ground": "Wet grey tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room below the lake",
+   "concept": "A round room below the lake, with one huge window full of green water and waving waterweed.",
+   "ground": "Dark blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue lake chapel",
+   "concept": "A small grey chapel with tall windows of plain blue glass, full of moving light from the lake.",
+   "ground": "Smooth pale flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "castle chapel"
+  },
+  {
+   "name": "Sword in the lake",
+   "concept": "A terrace on the open lake, with a pale hand rising out of the misty water and holding up a shining sword.",
+   "ground": "Broad pale stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall over the water",
+   "concept": "A long feast hall with open arches on the lake and blue swan banners hanging down between them.",
+   "ground": "Blue and white tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lord fishing with gold",
+   "concept": "A rich lord in velvet on a golden folding chair, a gold coin for bait on his hook and a bucketful beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "trades him a bucket of good bread bait for the gold",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "talks him into swapping his bucket for one full of bread bait",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Blue boat landing",
+    "Water lily bay",
+    "Shore of tall reeds"
+   ],
+   "after": "He fishes on happily, with a bucket of bread balls beside him."
+  },
+  {
+   "name": "Stone couple with box",
+   "concept": "A stone knight and his lady on a stone bench, holding a small iron box together on their knees.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the two, and their stone hands let go of the box",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "chips the box free with a small hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Blue lake chapel",
+    "Island castle yard"
+   ],
+   "after": "They sit there hand in hand, and the box is gone."
+  },
+  {
+   "name": "Man with swan's wing",
+   "concept": "A handsome man in a white shirt sitting on a rock, one of his arms still a big white swan's wing.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "lifts the last piece of the spell",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "sews him a shirt of nettles, which breaks swan spells",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Water lily bay",
+    "Island castle yard",
+    "Shore of tall reeds"
+   ],
+   "after": "He sits laughing on the rock and looks at his two good hands, with white feathers all around him."
+  },
+  {
+   "name": "Royal swan counter",
+   "concept": "A stiff man in white velvet and a hat like a swan, with a spyglass and a long list, counting the King's swans.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up from behind, pulls the hat over his eyes and ropes his hands",
+     "Walk"
+    ],
+    [
+     "Leadership",
+     "orders him in the King's name to hold out his hands",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Low arch bridge",
+    "Shore of tall reeds",
+    "Water gate"
+   ],
+   "after": "He stands there stiff and offended, his hands roped together and the swan hat pulled down over his eyes.",
+   "classic": "roped hands"
+  },
+  {
+   "name": "Crystal-covered anchor",
+   "concept": "An old iron anchor standing in a heap of lake stones, overgrown with clear blue crystals as long as fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "loosens the crystals with a few drops of vinegar",
+     "Work"
+    ],
+    [
+     "Mining",
+     "taps the crystals off with a small hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Royal barge house",
+    "Shore of tall reeds",
+    "Room below the lake"
+   ],
+   "after": "Only the bare, rusty anchor is left, without a single crystal."
+  },
+  {
+   "name": "Sacks of swan down",
+   "concept": "A handcart with three fat sacks, so full of white swan down that it bursts out at every seam.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the seams shut before more gets lost",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "stamps the down into the sacks and ties them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Royal barge house",
+    "Blue boat landing"
+   ],
+   "after": "The handcart is empty except for a few white feathers."
+  },
+  {
+   "name": "Sword in water case",
+   "concept": "A tall glass case full of clear lake water, with a shining silver sword floating upright in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "opens the three small locks one by one",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "unscrews the iron lid and lifts the sword out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Room below the lake",
+    "Blue lake chapel"
+   ],
+   "after": "The lid of the case is open, and nothing but water is in it.",
+   "classic": "magic sword in a case"
+  },
+  {
+   "name": "Doctor with leeches",
+   "concept": "A cheerful dragonkin woman in a court doctor's velvet robe, behind a small table with bandages and a jar of fat leeches.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "helps her to bandage everyone",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "pays her for bandages and kindly refuses the leeches",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Fish kitchen",
+    "Low arch bridge"
+   ],
+   "after": "She leans back with a proud smile, the bandages are used up, and the leeches are still in their jar."
+  },
+  {
+   "name": "Lady of the lake",
+   "concept": "A beautiful woman of clear blue water, rising from a round stone basin and holding out her hands for a weapon to bless.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "kneels down and asks for her blessing",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings her the old song of the lake",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Water gate",
+    "Room below the lake"
+   ],
+   "after": "She smiles with her hands folded, and golden light shines from the water of her basin.",
+   "classic": "lady of the lake"
+  },
+  {
+   "name": "Mage with a storm",
+   "concept": "A court mage in blue velvet and a pointed hat on a stool, a black thundercloud full of lightning growing between her hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "turns the thundercloud to rain, right over her head",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots an arrow into the cloud, and it bursts right over her head",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Low arch bridge",
+    "Water gate",
+    "Royal barge house"
+   ],
+   "after": "She sits there soaking wet and cross, with one tiny white cloud above her hat."
+  },
+  {
+   "name": "Loud wet dog",
+   "concept": "A huge, shaggy, dripping castle dog with a stick in front of its paws, barking loudly for somebody to throw it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Athletics",
+     "throws the stick far away until the dog is tired",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "plays with it and teaches it to be quiet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Blue boat landing",
+    "Shore of tall reeds",
+    "Island castle yard"
+   ],
+   "after": "It lies there happily and silently, with the stick between its teeth."
+  },
+  {
+   "name": "Armour full of crayfish",
+   "concept": "A rusty suit of armour fished out of the lake, big crayfish snapping their claws from its visor, gloves and knees.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "takes each one behind its claws and puts it into a bucket",
+     "Work"
+    ],
+    [
+     "Survival",
+     "puts down a bucket with a fish head in it, and they all crawl in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Fish kitchen",
+    "Blue boat landing"
+   ],
+   "after": "The rusty armour stands there empty, with a bucket full of crayfish beside it."
+  },
+  {
+   "name": "Wall of rowing boats",
+   "concept": "Six rowing boats piled up and chained together between two stone posts, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the chain, and the pile slides apart",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "takes the pile apart with ropes and rollers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Low arch bridge",
+    "Water gate",
+    "Island castle yard"
+   ],
+   "after": "The boats lie in two heaps beside the posts, with a wide gap between them."
+  }
+ ]
+}

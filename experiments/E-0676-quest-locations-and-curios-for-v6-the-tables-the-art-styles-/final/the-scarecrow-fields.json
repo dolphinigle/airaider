@@ -1,0 +1,463 @@
+{
+ "location": "The scarecrow fields",
+ "enemy": "Zombies",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Scarecrow road",
+   "concept": "A straight dirt road between two long rows of ragged scarecrows on crooked poles, with dark dead corn behind them.",
+   "ground": "Packed dry dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead cornfield",
+   "concept": "A high wall of dry brown corn, twice as tall as a person, with many trampled gaps leading into the dark.",
+   "ground": "Trampled corn stalks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "cornfield"
+  },
+  {
+   "name": "Low corn tunnel",
+   "concept": "A long, low tunnel where the dead corn leans together overhead, with thin stripes of moonlight between the stalks.",
+   "ground": "Soft dry earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grave pumpkin patch",
+   "concept": "A field of fat orange pumpkins that grow on old graves, with crooked wooden crosses between their vines.",
+   "ground": "Flat dark soil",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "pumpkin patch"
+  },
+  {
+   "name": "Crow tree",
+   "concept": "One huge dead tree in the middle of an empty field, its branches black with crows' nests.",
+   "ground": "Short dry stubble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flattened corn circle",
+   "concept": "A wide round clearing in the corn, where hundreds of feet have walked the stalks flat in neat rings.",
+   "ground": "Flat pressed corn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scarecrow maker's shed",
+   "concept": "A narrow shed with half-finished scarecrows along its walls, sacks with painted faces and heaps of straw.",
+   "ground": "Straw on floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slatted corn barn",
+   "concept": "A high barn with walls of wooden slats, filled up to its roof with yellow corn cobs.",
+   "ground": "Dusty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of empty graves",
+   "concept": "A ploughed field with long straight rows of empty graves, as if somebody had harvested the dead.",
+   "ground": "Level bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dark farmhouse porch",
+   "concept": "The long wooden porch of an empty farmhouse, with a broken swing seat and muddy hand prints on its door and shutters.",
+   "ground": "Worn porch boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rotten harvest feast",
+   "concept": "A table for a hundred guests in the middle of the corn, with rotten food, candle stumps and empty chairs.",
+   "ground": "Trodden grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant scarecrow",
+   "concept": "A scarecrow as high as a tower, with a glowing pumpkin for a head, above a ring of scythes stuck in the ground.",
+   "ground": "Bare hard earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Pumpkin with gold teeth",
+   "concept": "A huge carved pumpkin with a candle inside and a wide grin, all its teeth made of gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "pulls its golden teeth one by one, like a dentist",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "cuts around the coins with a small knife and pries them out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Scarecrow road",
+    "Scarecrow maker's shed",
+    "Slatted corn barn"
+   ],
+   "after": "The pumpkin grins without a single tooth, its candle still burning.",
+   "classic": "jack-o'-lantern"
+  },
+  {
+   "name": "Box in a mill",
+   "concept": "A big stone hand mill for corn, a small locked box jammed tight between its two round millstones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the upper millstone off with both arms",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "levers the upper millstone off with an iron bar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Slatted corn barn",
+    "Dark farmhouse porch"
+   ],
+   "after": "The upper millstone leans against the mill, and the box is gone."
+  },
+  {
+   "name": "Unpaid reaper",
+   "concept": "A strong orc woman with a big scythe, sitting on a heap of mown corn and waiting for a farmer who died long ago.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her better pay than a dead farmer",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells her that the harvest is over and the company needs her",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dead cornfield",
+    "Crow tree",
+    "Flattened corn circle"
+   ],
+   "after": "She stands on the heap of corn with a wide grin, the scythe over her shoulder."
+  },
+  {
+   "name": "Woman watering a grave",
+   "concept": "An elf woman in a black apron, watering a small grave from which a grey hand already grows, beside an empty scarecrow post.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her until she drops the can and backs up against the post",
+     "Angry"
+    ],
+    [
+     "Artistry",
+     "hangs on the post like a scarecrow, and grabs her when she turns around",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Field of empty graves",
+    "Crow tree"
+   ],
+   "after": "She stands roped to the scarecrow post with a sour face, her wrists tied and straw sticking out of her sleeves."
+  },
+  {
+   "name": "Ruby corn",
+   "concept": "One tall green corn plant that is still alive, its fat cobs full of dark red grains that shine like rubies.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "rubs only the ripe grains off the cobs",
+     "Work"
+    ],
+    [
+     "Mining",
+     "taps the hard red grains loose with a small hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Grave pumpkin patch",
+    "Field of empty graves"
+   ],
+   "after": "The plant still stands, but its cobs are pale and bare."
+  },
+  {
+   "name": "Rack of rusty scythes",
+   "concept": "A wooden rack with a dozen long scythes, their blades brown with rust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "grinds off the rust and hammers the blades straight",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "fits new handles and ties the scythes into bundles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Scarecrow maker's shed",
+    "Dark farmhouse porch"
+   ],
+   "after": "The rack is empty except for one broken handle."
+  },
+  {
+   "name": "Zombie with prize pumpkin",
+   "concept": "A zombie farmer sitting proudly beside a giant rotten pumpkin, a golden prize medal as big as a plate around his neck.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews him a splendid winner's sash, and he gives the medal for it",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the rules of every farm show, and swaps the old medal for a winner's sash",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Dead cornfield",
+    "Crow tree"
+   ],
+   "after": "He pats his pumpkin proudly, with a red winner's sash across his chest and no medal."
+  },
+  {
+   "name": "Roasting corn cobs",
+   "concept": "Golden corn cobs roasting on an iron grate over glowing coals, with a little pot of butter beside them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "turns the cobs until they are done, and butters one for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "roasts the cobs in hot ash and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Scarecrow road",
+    "Grave pumpkin patch"
+   ],
+   "after": "Only gnawed cobs are left on the grate, and the coals are grey."
+  },
+  {
+   "name": "Three straw dummies",
+   "concept": "Three bare straw dummies without faces, standing side by side on a small handcart.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "dresses them in the squad's sweaty shirts, so that the zombies bite them first",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "makes them up like the squad, shirts and all, so that the zombies bite them first",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Low corn tunnel",
+    "Flattened corn circle",
+    "Field of empty graves"
+   ],
+   "after": "The three dummies stand on the cart in shirts and hats, and look just like mercenaries."
+  },
+  {
+   "name": "Wild threshing drum",
+   "concept": "A wooden drum with iron teeth on a cart, spinning wildly by itself and throwing sharp splinters in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "waits for the right moment and cuts its driving belt",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots right through its driving belt",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Slatted corn barn",
+    "Flattened corn circle"
+   ],
+   "after": "The drum stands still, with its torn belt hanging down."
+  },
+  {
+   "name": "Crow on a scarecrow",
+   "concept": "A big black crow with red eyes on a scarecrow's hat, its beak wide open, screaming for the zombies.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a whole corn cob, and it bites much too hard",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "throws a corn cob right into its open beak",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dead cornfield",
+    "Field of empty graves"
+   ],
+   "after": "It sits there in silence with a corn cob stuck in its beak.",
+   "classic": "crow that screams"
+  },
+  {
+   "name": "Walking scarecrow",
+   "concept": "A scarecrow that has climbed down from its post, with burning eyes and a rusty sickle in each straw hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "breaks the spell that moves it",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "knocks it back onto its post",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Low corn tunnel",
+    "Slatted corn barn"
+   ],
+   "after": "It hangs limp on its post with dark eyes, and the two sickles lie on the ground.",
+   "classic": "scarecrow that moves"
+  },
+  {
+   "name": "Wall of black corn",
+   "concept": "A wall of black corn, its stalks as thick as arms and grown so close together that nobody could squeeze through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the roots in the right places, and the stalks fall aside",
+     "Work"
+    ],
+    [
+     "Melee",
+     "mows a way through with a scythe",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Scarecrow road",
+    "Grave pumpkin patch",
+    "Field of empty graves"
+   ],
+   "after": "There is a wide gap in the middle of the wall, with cut black stalks on the ground."
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+# The auction house (Catfolk Bazaar, Stronghold). One writer for all ten places of the Bazaar.
+location: The auction house
+enemy: Catfolk Bazaar
+land: Stronghold
+rooms:
+- name: Carved auction house front
+  concept: A huge round house of dark carved wood with a wide double door, long red banners and two wooden cats holding hammers.
+  ground: Swept square paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Walled crane yard
+  concept: A yard with very high walls and an iron gate, a wooden crane lifting a giant stone head from a wagon behind.
+  ground: Packed gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Guests' weapon cloakroom
+  concept: A panelled hall with rows of racks, where the guests' swords, axes and staffs hang with little number tags.
+  ground: A long green carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Packing cellar
+  concept: A low cellar full of open crates and hills of straw, with vases, clocks and stone lions half wrapped in paper.
+  ground: Straw on bare boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Round corridor of doors
+  concept: A curved corridor of polished wood that bends out of sight, with a row of small numbered doors and brass lamps.
+  ground: A narrow red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Viewing room
+  concept: A bright high room where golden masks, vases and strange bones stand on pedestals behind thick red ropes.
+  ground: Shining light parquet
+  cover: indoors
+  holds: [fight, curio]
+- name: Picture menders' workshop
+  concept: A workshop under a slanted skylight, with stacks of old picture frames, a broken marble horse and pots of paint.
+  ground: Paint-spotted floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Secret bidders' balcony
+  concept: A dim upper balcony with little booths behind carved wooden screens, warm light falling through their holes in patterns.
+  ground: Dark thick carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Room of counting frames
+  concept: A tall office with giant wooden counting frames on its walls, their beads as big as melons, above rows of desks.
+  ground: Grey stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Vault with nine locks
+  concept: A bare stone room with a round iron vault door at its back, higher than two people and covered with nine different locks.
+  ground: Heavy iron plates
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of unsold things
+  concept: A giant dusty store of everything nobody wanted, with a stuffed whale, a carousel, a whole ship and a stone giant's foot.
+  ground: Dusty bare planks
+  cover: indoors
+  holds: [fight, boss]
+- name: Golden auction stage
+  concept: A great round hall with rings of rugs and low tables rising to the roof around a small golden stage.
+  ground: Rings of rich rugs
+  cover: indoors
+  holds: [fight, boss]
+  classic: auction room
+curios:
+- name: Excited auctioneer
+  concept: A catfolk man with a golden hammer behind a small desk, a heap of gold ready for anybody who brings him a rare old piece.
+  kind: person
+  skills:
+  - [Negotiation, "sells him an old boot as the boot of a famous king", Talk]
+  - [Artistry, "weeps with joy over an old boot, until he must have it", Work]
+  holds: [gold]
+  rooms: [Viewing room, "Secret bidders' balcony"]
+  after: He proudly holds up a dirty old boot with both hands, and the gold on his desk is gone.
+  classic: auctioneer
+- name: Painting with a hiding place
+  concept: A big painting of a fat cat on an easel, one corner of the canvas hanging loose, a small locked box peeping out behind it.
+  kind: thing
+  skills:
+  - [Tailoring, "unpicks the canvas from its frame, thread by thread", Work]
+  - [Roguery, bends open the little hooks that hold the canvas, Work]
+  holds: [loot box]
+  rooms: ["Picture menders' workshop", Round corridor of doors]
+  after: The canvas hangs down from the frame, and the space behind it is empty.
+  classic: picture that hides something
+- name: Man holding up a vase
+  concept: A big orc man with shaking arms, holding a huge porcelain vase above his head, because nobody told him where to put it.
+  kind: person
+  skills:
+  - [Athletics, takes the vase from him and sets it down, Work]
+  - [Crafting, "knocks together a stand of the right size, and he sets it down", Work]
+  holds: [recruit]
+  rooms: [Viewing room, Packing cellar]
+  after: The vase stands safely beside him, and he shakes out his arms with a relieved smile.
+- name: Lady who buys stolen crowns
+  concept: A haughty lady in a huge feathered hat on a velvet stool, a number sign in her hand and three stolen crowns in her lap.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she gives up the crowns, Angry]
+  - [Leadership, "arrests her in the name of all three kings, and she obeys", Talk]
+  holds: [captive]
+  rooms: ["Secret bidders' balcony", "Guests' weapon cloakroom"]
+  after: She sits with her nose in the air, her wrists in irons, an iron ball at her ankle and her number sign around her neck.
+- name: Dragon wing on a stand
+  concept: The red wing of a dragon, higher than two people, spread out on a wooden stand like a sail.
+  kind: thing
+  skills:
+  - [Survival, cuts the leather off the bones as hunters do, Work]
+  - [Tailoring, cuts the leather off in long clean strips and rolls them up, Work]
+  holds: [material]
+  rooms: [Viewing room, Walled crane yard]
+  after: Only the long bare bones of the wing are left on the stand.
+- name: Crate of brass pots
+  concept: A big open crate with straw and shining brass pots, jugs and pans sticking out, a number tag hanging from it.
+  kind: thing
+  skills:
+  - [Smithing, knocks out the dents and packs everything without a hole, Work]
+  - [Cooking, knows a good pan by its bottom and packs all but one, Work]
+  holds: [goods]
+  rooms: [Carved auction house front, Walled crane yard]
+  after: There is nothing in the crate but straw and one pot with a hole in it.
+- name: Necklace among bells
+  concept: A black velvet bust wearing a diamond necklace, with dozens of red threads and tiny bells stretched around it on four posts.
+  kind: thing
+  skills:
+  - [Roguery, reaches in between the threads without moving a single bell, Work]
+  - [Alchemy, "fills the bells with quick glue, so that they cannot ring", Work]
+  holds: [valuable item]
+  rooms: [Vault with nine locks, Round corridor of doors]
+  after: The velvet bust is bare, and the threads and bells still hang around it in perfect silence.
+- name: Trolley for fainting bidders
+  concept: A white trolley with smelling salts, cold drinks, pillows and bandages, for guests who faint when they hear the price.
+  kind: thing
+  skills:
+  - [Doctor, gives everyone what they need from it, "Work, then all Rest"]
+  - [Nature, "picks out the healing herbs among it, and everyone drinks their juice", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Secret bidders' balcony", Room of counting frames]
+  after: The trolley is empty except for a few used cups and a crumpled pillow.
+- name: Wishing monkey's paw
+  concept: A dried monkey's paw in a small golden birdcage on a stand, tapping impatiently with three fingers, one for each wish.
+  kind: thing
+  skills:
+  - [Lore, "wishes in very careful words that the guards' feet fall asleep", Work]
+  - [Spirit, "breaks the curse in it with a holy light, and wishes the guards sleepy", Attack]
+  holds: [next fight easier]
+  rooms: [Vault with nine locks, "Guests' weapon cloakroom"]
+  after: The paw lies in its cage as a closed fist and does not move any more.
+  classic: monkey's paw
+- name: Cracked cursed urn
+  concept: A tall black urn with a long crack down its side, purple lightning and smoke shooting out of it.
+  kind: thing
+  skills:
+  - [Alchemy, mixes a golden glue and fills the crack with it, Work]
+  - [Crafting, presses the crack together and seals it with melted gold, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Picture menders' workshop", Packing cellar]
+  after: The urn stands there quietly, and a thin line of gold runs where the crack was.
+- name: Usher with a guest list
+  concept: A strict catfolk woman in a black tailcoat with a long guest list, one hand already at the little bell that calls the guards.
+  kind: person
+  skills:
+  - [Artistry, acts a guest so rich and so offended that she says sorry, Work]
+  - [Leadership, "gives the name of a famous general, and nobody doubts it", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Carved auction house front, "Guests' weapon cloakroom"]
+  after: She bows deeply, the guest list under her arm and the little bell on the ground.
+- name: Crate with claws
+  concept: A big wooden crate with two holes in its front, two thick, striped, furry arms with long claws reaching out and grabbing.
+  kind: animal
+  skills:
+  - [Animal Handling, "strokes the paws like a cat's, until the beast purrs itself to sleep", Work]
+  - [Ranged, shoots a sleeping dart through one of the holes, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Walled crane yard, Room of counting frames, Packing cellar]
+  after: The two paws hang down limply out of the holes, claws in, and somebody snores inside.
+- name: Stuck revolving door
+  concept: A carved revolving door in a round wooden frame, jammed tight by a stuffed giraffe that somebody tried to bring in.
+  kind: thing
+  skills:
+  - [Athletics, pulls the giraffe out by its back legs, Work]
+  - [Mining, "breaks out one wing of the door with a pickaxe, and the giraffe comes free", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Carved auction house front, Round corridor of doors, Room of counting frames]
+  after: The giraffe stands beside the round frame, and the way through the door is free.

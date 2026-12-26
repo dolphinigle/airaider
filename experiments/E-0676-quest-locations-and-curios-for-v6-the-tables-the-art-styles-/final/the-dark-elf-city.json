@@ -1,0 +1,460 @@
+{
+ "location": "The dark elf city",
+ "enemy": "Elven Woods",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Road of purple lamps",
+   "concept": "A broad road through a huge dark cave, lined with purple lamps on thin posts, the black city glittering far behind.",
+   "ground": "Smooth black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black city gate",
+   "concept": "A narrow, very high gate between two towers as thin as needles, with silver spiders above it.",
+   "ground": "Black paving stones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of silver doors",
+   "concept": "A narrow street of smooth black houses without windows, each of them with one round silver door.",
+   "ground": "Narrow black cobbles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dark elf night market",
+   "concept": "A market square of black silk tents, lit by big bowls of glowing violet mushrooms.",
+   "ground": "Worn grey flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Caged poison garden",
+   "concept": "A terraced garden of pale glowing flowers, every plant locked in an iron cage of its own.",
+   "ground": "Fine black gravel",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "poison garden"
+  },
+  {
+   "name": "Needle bridge",
+   "concept": "A black bridge as thin as a blade between two towers, over a gulf full of purple lights.",
+   "ground": "A broad stone landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Assassins' training hall",
+   "concept": "A high bare hall with ropes hanging from its roof, straw dummies along its wall and hundreds of daggers behind them.",
+   "ground": "Dark straw mats",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black velvet salon",
+   "concept": "A low salon with black velvet sofas, purple curtains and tall silver candlesticks.",
+   "ground": "A thick purple carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hanging towers",
+   "concept": "Towers carved out of giant dripstones that hang from the cave roof, their windows shining high above a black lake.",
+   "ground": "A wide rock balcony",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Poison shop",
+   "concept": "A narrow shop whose walls are thousands of tiny drawers and green bottles, up to a ceiling lost in the dark.",
+   "ground": "Old black floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black council chamber",
+   "concept": "A steep round chamber with a ring of high black chairs around a purple flame, a dagger stuck in every chair.",
+   "ground": "Polished black marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "council chamber"
+  },
+  {
+   "name": "Silver spider temple",
+   "concept": "A vast black temple with a gigantic silver spider bending over an altar, its legs standing like columns.",
+   "ground": "Mirror-smooth black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Judge with open hand",
+   "concept": "A dark elf woman in a judge's robe, writing at a desk, her other hand held out behind her back, full of gold coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "lifts the coins out of her hand so softly that she writes on",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "borrows the coins and promises her twice as much tomorrow",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Black city gate",
+    "Dark elf night market"
+   ],
+   "after": "She writes on with a content smile, and the hand behind her back is empty."
+  },
+  {
+   "name": "Tank of blind fish",
+   "concept": "A tall glass tank of dark water full of pale, blind fish, with a small locked box on its bottom.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "lures the biting fish to one side with crumbs and grabs the box",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fishes the box out with a hook and line",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Black velvet salon",
+    "Poison shop"
+   ],
+   "after": "The pale fish swim over an empty spot on the bottom of the tank."
+  },
+  {
+   "name": "Dark elf with sunhat",
+   "concept": "A dark elf woman on a packed suitcase, in a huge straw hat, dreaming over a little picture of the sun.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a light veil to her hat, against the sunburn",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "promises to show her the sunrise",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Road of purple lamps",
+    "Street of silver doors"
+   ],
+   "after": "She sits on the suitcase beaming, her hat pushed back and the little picture pressed to her heart."
+  },
+  {
+   "name": "Dark elf painting nails",
+   "concept": "A dark elf man in a violet leather coat on a stool, painting his long nails purple, all his daggers in a rack beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up, pulls a hood over his head and ties his hands",
+     "Walk"
+    ],
+    [
+     "Artistry",
+     "paints his other hand for him, then ties both and pulls a hood over him",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Assassins' training hall",
+    "Black velvet salon"
+   ],
+   "after": "He sits with roped wrists and a black hood over his head, all ten purple nails spread out to dry.",
+   "classic": "hood over the head"
+  },
+  {
+   "name": "Glass spider of venom",
+   "concept": "A spider made of clear glass on a black stand, as high as a person's chest, its round belly full of glowing violet venom.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "draws the venom off into small bottles and seals them",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "draws it up with a glass needle, for a drop of it can heal too",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Caged poison garden",
+    "Poison shop"
+   ],
+   "after": "The glass spider is clear and empty.",
+   "classic": "jar of venom"
+  },
+  {
+   "name": "Shelf of silent boots",
+   "concept": "A shelf full of soft black boots that never make a sound.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "checks every seam and ties the best pairs together",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jumps about in every pair and takes the ones that make no sound",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Dark elf night market",
+    "Assassins' training hall"
+   ],
+   "after": "The shelf is empty except for one old boot with a hole in its toe."
+  },
+  {
+   "name": "Stabbed portrait",
+   "concept": "The painted portrait of a dark elf lord on an easel, a dagger with a jewelled handle stuck right through his nose.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the dagger out with both hands",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "loosens the blade with pincers and saves every jewel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Black velvet salon",
+    "Dark elf night market"
+   ],
+   "after": "The painted lord has a hole in his nose, and the dagger is gone."
+  },
+  {
+   "name": "Cabinet of antidotes",
+   "concept": "A black cabinet with open doors and rows of little white bottles, one against every poison in the city.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "gives everyone the right drops and cleans their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "mixes a strengthening drink for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Poison shop",
+    "Caged poison garden"
+   ],
+   "after": "The doors stand open, and all the little bottles are empty."
+  },
+  {
+   "name": "Basin of blade poison",
+   "concept": "A black stone basin full of green poison, with notches around its edge for dipping blades.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "shows everyone how to coat a blade with it",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "dips the points of everyone's arrows and bolts",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Assassins' training hall",
+    "Caged poison garden"
+   ],
+   "after": "The basin is empty, with a dry green ring inside it.",
+   "classic": "poison for blades"
+  },
+  {
+   "name": "Giant perfume bottle",
+   "concept": "A glass perfume bottle as tall as a person, with pink poison mist creeping out around its loose stopper.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls a wind that blows the mist back in and shuts the bottle",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "hammers the stopper in and seals it with wax",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Street of silver doors",
+    "Dark elf night market"
+   ],
+   "after": "The stopper sits tight, and the air around the bottle is clear."
+  },
+  {
+   "name": "Lady with alarm bells",
+   "concept": "A dark elf lady on a velvet couch, one finger on a silver thread that runs to a rack of alarm bells.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "whispers the newest gossip about her worst enemy to her",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "knows an old scandal in her family and promises to keep it quiet",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Needle bridge",
+    "Hanging towers"
+   ],
+   "after": "She leans forward with a wicked smile and a finger on her lips, and the silver thread hangs loose."
+  },
+  {
+   "name": "Spider on a cushion",
+   "concept": "A hairy black spider as big as a dog on a velvet cushion, with a silver collar and its front legs raised to bite.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "rolls a ball of wool to it until it wants to play",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes a ball of wool dance in front of it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Black city gate",
+    "Hanging towers"
+   ],
+   "after": "It sits on its cushion and happily winds up a ball of purple wool."
+  },
+  {
+   "name": "Iron web gate",
+   "concept": "A gate of black iron forged like a giant spider web, locked between its two posts.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "saws the lock out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the lock out with a hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Road of purple lamps",
+    "Black city gate",
+    "Needle bridge"
+   ],
+   "after": "Both halves of the iron web stand wide open, with a hole where the lock was."
+  }
+ ]
+}

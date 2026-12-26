@@ -71,7 +71,7 @@ curios:
   - [Tailoring, combs the gold out with a fine comb, Work]
   - [Mining, beats the gold out and washes it clean in a pan, Work]
   holds: [gold]
-  rooms: [Golden stalk hall, Honeycomb wall]
+  rooms: [Honeycomb wall, Petal ramp]
   after: The ball is pale and thin, without a single grain of gold.
 - name: Box in a giant nut
   concept: A brown nut as high as a person's chest, with a small locked box showing through a crack in its shell.
@@ -107,7 +107,7 @@ curios:
   - [Nature, loosens its roots with careful fingers and lifts it out, Work]
   - [Mining, "digs it out with a small spade, roots and all", Work]
   holds: [material]
-  rooms: [Fallen golden stalk, Wilted corner]
+  rooms: [Fallen golden stalk, Wilted corner, Golden stalk hall]
   after: Only the heap of pollen is left, with a small hole in its top.
   classic: rare herb
 - name: Flower perfumes
@@ -127,7 +127,7 @@ curios:
   - [Athletics, reaches in up to the shoulder and pulls the crown out, Work]
   - [Roguery, fishes the crown out with a bent wire, Work]
   holds: [valuable item]
-  rooms: [Dewdrop terrace, Petal ramp]
+  rooms: [Petal ramp, Field of giant flowers]
   after: The drop stands there round and clear, with nothing in it.
 - name: Buttercup of nectar
   concept: A yellow buttercup as high as a person's chest, filled to the brim with warm nectar.
@@ -151,7 +151,7 @@ curios:
   concept: A giant red flower with a face and a dripping nose, taking a deep breath to sneeze burning pollen over everyone.
   kind: person
   skills:
-  - [Doctor, gives it nose drops and wipes its nose, Work]
+  - [Doctor, gives it nose drops and a bed sheet for a handkerchief, Work]
   - [Tailoring, sews it a handkerchief as big as a sheet, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Field of giant flowers, Petal ramp, Wilted corner]

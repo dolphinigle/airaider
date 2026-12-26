@@ -71,7 +71,7 @@ curios:
   - [Roguery, picks the lock of the little barred window, Work]
   - [Smithing, takes the little bars off with pliers and a file, Work]
   holds: [gold]
-  rooms: [Street of rock houses, Painted pigeon cliff]
+  rooms: [Painted pigeon cliff, Apricot roofs]
   after: The little window is open, and the shelves behind it are bare.
 - name: Box in a chimney
   concept: A little stone house as high as a person with a small box stuck in its chimney, smoke puffing out of its windows instead.
@@ -80,7 +80,7 @@ curios:
   - [Athletics, climbs onto the roof and pulls the box out, Work]
   - [Crafting, pushes the box out from below with a long pole, Work]
   holds: [loot box]
-  rooms: [Apricot roofs, Little rock vineyard, Street of rock houses]
+  rooms: [Apricot roofs, Little rock vineyard]
   after: The smoke rises straight up out of the free chimney, and the box is gone.
 - name: Orc sewing tiny shoes
   concept: A huge orc man at a low bench, sewing a shoe as small as his thumb, with a big heap of them still to do.
@@ -115,7 +115,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, rolls them in sugar and packs them into boxes, Work]
-  - [Survival, "picks out the really dry ones, which will keep all winter", Work]
+  - [Survival, "packs them in dry leaves, so that they keep all winter", Work]
   holds: [goods]
   rooms: [Little rock vineyard, Street of rock houses]
   after: All ten trays in the rack are empty.
@@ -155,7 +155,7 @@ curios:
   - [Crafting, pushes a thick wooden wedge under it at the right moment, Work]
   - [Melee, rams a thick wooden wedge under it with one blow, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Round door tunnels, Street of rock houses]
+  rooms: [Street of rock houses, Painted pigeon cliff]
   after: The stone door stands still, with a thick wooden wedge stuck under its edge.
 - name: Pied piper
   concept: A thin man in a coat that is half red and half yellow, playing a long pipe, with thirty rats sitting around his feet.
@@ -183,5 +183,5 @@ curios:
   - [Mining, makes the gap wider with a pickaxe, Work]
   - [Alchemy, softens the rock with acid and scrapes it away, Work]
   holds: ["danger: the quest ends"]
-  rooms: [White rock waves, Valley of pointed rocks, Little rock vineyard]
+  rooms: [White rock waves, Painted pigeon cliff, Little rock vineyard]
   after: There is a gap as wide as a door between the two rocks.

@@ -101,7 +101,7 @@ curios:
   - [Roguery, draws the box out without one egg rolling away, Work]
   - [Crafting, props the eggs up with driftwood and pulls the box out, Work]
   holds: [loot box]
-  rooms: [Field of eggs, Wet sand tunnel]
+  rooms: [Dunes full of holes, Wet sand tunnel]
   after: The heap of eggs is as high as before, with a square hole in it.
 - name: Giant dragonfly wings
   concept: A dead dragonfly as long as a boat, its four wings standing up from the sand, clear as glass.
@@ -164,7 +164,7 @@ curios:
   - [Negotiation, promises him that nobody will touch a single egg, Talk]
   - [Spirit, frees him from the voice of the insects in his head, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Glowing egg cave, Wet sand tunnel]
+  rooms: [Glowing egg cave, Field of eggs]
   after: He sits there with a relieved smile, the rattle lying in his lap.
 - name: Crab in a boat
   concept: A giant crab wearing an old rowing boat as its shell, one huge claw snapping in front of it.
@@ -183,5 +183,5 @@ curios:
   - [Magic, lets the eggs float aside one after another, Attack]
   - [Athletics, rolls one heavy egg after another aside, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Wet sand tunnel, Shell burrow, Field of eggs]
+  rooms: [Wet sand tunnel, Shell burrow, White sea pillars]
   after: The eggs lie in two neat heaps at the rocks, with a wide path between them.

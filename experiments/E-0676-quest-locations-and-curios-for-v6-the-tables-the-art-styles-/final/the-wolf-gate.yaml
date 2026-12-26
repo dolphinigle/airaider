@@ -1,0 +1,186 @@
+location: The wolf gate
+enemy: Wolfkin Tribes
+land: Ruins
+rooms:
+- name: Overgrown hill road
+  concept: The foot of an old paved road that winds up a green hill to broken town walls, with toppled milestones along it.
+  ground: Mossy paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone wolf gate
+  concept: A town gate carved as a huge snarling wolf's head, the road running in between its teeth, one of its round eyes missing.
+  ground: Worn flat cobbles
+  cover: outdoors
+  holds: [fight, curio]
+  classic: door shaped like a monster's mouth
+- name: Street of den houses
+  concept: A street of old stone houses, their doors and windows stuffed with earth and branches, leaving one round den hole in each.
+  ground: Grassy cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hide-hung market hall
+  concept: An old market hall of wide stone arches, with the tribe's brown hides hung between them as walls.
+  ground: Large stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Ivy stair lane
+  concept: A lane of broad crooked steps climbing between walls that are completely covered with ivy, a bent lamp post at its foot.
+  ground: A paved landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken wine cellar
+  concept: A long brick cellar with its vault fallen in, sunlight and young trees standing between giant split wine barrels.
+  ground: Dusty red bricks
+  cover: half covered
+  holds: [fight, curio]
+- name: Tanners' church
+  concept: A small church with empty windows, where deer hides are stretched to dry between the pillars.
+  ground: Cracked stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Crooked clock square
+  concept: A small square below a leaning clock tower without hands, with a giant stork's nest on its roof.
+  ground: Round worn cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken round tower
+  concept: The inside of a round tower, its winding stair broken off halfway up, with a small tree growing in a window.
+  ground: Flat mossy stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Broken town wall
+  concept: The top of the old town wall, half of its battlements broken off, the two giant stone ears of the wolf gate rising behind it.
+  ground: Broad worn stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Roofless town hall
+  concept: A great town hall without a roof, hides stretched over it like sails, with a fire of church benches below the high council seats.
+  ground: Cracked marble squares
+  cover: half covered
+  holds: [fight, boss]
+- name: Inside the wolf's head
+  concept: A dark round hall inside the stone wolf's head, daylight falling in through its one empty eye and between its giant teeth.
+  ground: Smooth grey stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Chewed treasure chest
+  concept: A big iron-bound treasure chest with deep tooth marks all over it, for the wolfkin have tried everything to open it.
+  kind: thing
+  skills:
+  - [Roguery, picks the lock in no time, Work]
+  - [Smithing, knocks the pins out of its hinges, Work]
+  holds: [gold]
+  rooms: [Hide-hung market hall, Broken round tower]
+  after: The lid of the chest is open, and there is nothing in it.
+  classic: treasure chest
+- name: Rusty stove with box
+  concept: A rusty iron stove standing all alone, a small box shining behind the bars of its door, which has rusted shut.
+  kind: thing
+  skills:
+  - [Alchemy, dissolves the rust with a few drops of acid, Work]
+  - [Athletics, braces one foot against it and tears the door open, Work]
+  holds: [loot box]
+  rooms: [Street of den houses, Crooked clock square]
+  after: The door of the stove hangs open, and there is nothing inside but old ash.
+- name: Archer in an oven
+  concept: A catfolk woman with a sooty face, looking out of a round brick oven, where she hides from the wolfkin's noses.
+  kind: person
+  skills:
+  - [Cooking, "rubs her with garlic, so that no nose can smell a cat", Work]
+  - [Nature, "rubs her with wild mint, so that no nose can smell a cat", Work]
+  holds: [recruit]
+  rooms: [Street of den houses, Broken wine cellar]
+  after: She sits on the edge of the oven, sooty and grinning, a bow over her shoulder.
+- name: Traitor with town key
+  concept: A smug man in a councillor's velvet coat, sitting on the step of a pillory with the big town key and a fat purse.
+  kind: person
+  skills:
+  - [Intimidation, roars at him in the name of the whole town, Angry]
+  - [Lore, "reads him the old town law, page after page, until he gives up", Talk]
+  holds: [captive]
+  rooms: [Crooked clock square, Hide-hung market hall]
+  after: He stands locked in the pillory by his neck and both wrists, sighing, with the town key just out of reach.
+  classic: traitor; pillory
+- name: Fallen wolf's eye
+  concept: The stone wolf's missing eye, a ball of yellow amber as high as a person's chest, set in a ring of broken stone.
+  kind: thing
+  skills:
+  - [Mining, splits the amber out of the stone with a pickaxe, Work]
+  - [Magic, cracks the amber out of the stone with a frost spell, Attack]
+  holds: [material]
+  rooms: [Overgrown hill road, Ivy stair lane]
+  after: Only the ring of broken stone is left, with a few yellow crumbs in it.
+- name: Shelf of stinking cheese
+  concept: A tall wooden shelf of forgotten round cheeses, green with age, smelling so strong that no wolfkin will go near them.
+  kind: thing
+  skills:
+  - [Cooking, scrapes off the green and finds splendid old cheese below, Work]
+  - [Survival, wraps every cheese in wet clay to keep the smell in, Work]
+  holds: [goods]
+  rooms: [Broken wine cellar, "Tanners' church"]
+  after: The shelf is empty, with round marks in its dust.
+- name: Dancing clock figures
+  concept: A little golden king and queen from the town clock, turning around each other in an endless dance on a high iron stand.
+  kind: thing
+  skills:
+  - [Crafting, unscrews them from below and wraps them in a cloth, Work]
+  - [Artistry, learns their dance and lifts them off in the moment when they bow, Work]
+  holds: [valuable item]
+  rooms: ["Tanners' church", Broken round tower]
+  after: The iron stand is still turning, with nobody on it.
+- name: Bell full of honey
+  concept: A cracked bronze church bell on two wooden blocks, full of old honeycombs, golden honey running slowly out of its crack.
+  kind: thing
+  skills:
+  - [Nature, "knows how well honey closes wounds, and gives some to everyone", "Work, then all Rest"]
+  - [Spirit, "says a blessing over the honey, and everyone who eats it is healed", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Overgrown hill road, Ivy stair lane]
+  after: The bell is empty, with only a few crumbs of wax in its crack.
+- name: Ivy-covered weapon rack
+  concept: The old town guards' weapon rack, its halberds and round shields all grown over with ivy.
+  kind: thing
+  skills:
+  - [Smithing, grinds off the rust and gives everyone a good weapon, Work]
+  - [Melee, tears the best weapons out of the ivy for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Stone wolf gate, Broken town wall]
+  after: The rack is empty, with torn ivy hanging from it.
+  classic: weapon rack
+- name: Angry stone mayor
+  concept: An angry stone statue of a fat mayor, a cobblestone in each raised hand, for he takes all strangers for wolfkin.
+  kind: person
+  skills:
+  - [Negotiation, assures him that the squad has come to throw the whole tribe out, Talk]
+  - [Leadership, salutes him and reports for duty as the new town guard, Talk]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Crooked clock square, Ivy stair lane]
+  after: He stands there with a gracious smile and folded hands, the two cobblestones at his feet.
+- name: Howling bellows
+  concept: Giant leather bellows on a wooden stand, puffed up with air, with a horn at their end that howls like a wolf.
+  kind: thing
+  skills:
+  - [Ranged, "shoots a hole in the leather, and the air hisses out", Attack]
+  - [Tailoring, "snips a hole in the leather, and the air hisses out", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Stone wolf gate, Broken town wall]
+  after: The bellows hang flat and limp on their stand, with a hole in the leather.
+- name: Whirling clock hand
+  concept: The long iron hand of the town clock, fallen onto a wooden post, whirling round and round in the wind like a scythe.
+  kind: thing
+  skills:
+  - [Mining, hammers a stone into its joint from below, Work]
+  - [Ranged, throws a stone into its joint from far away, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Street of den houses, Hide-hung market hall]
+  after: The clock hand stands still on its post, a stone stuck fast in its joint.
+- name: Door of stone teeth
+  concept: A stone doorway carved like a wolf's mouth, its two rows of long stone teeth shut tight.
+  kind: thing
+  skills:
+  - [Doctor, "presses on the right spot of the jaw, as with any patient, and it opens", Work]
+  - [Lore, "has read of the hidden lever under its lip, and pulls it", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Ivy stair lane, Broken town wall, Broken round tower]
+  after: The wolf's mouth stands wide open, with room to walk through between its teeth.

@@ -79,7 +79,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, says a prayer to the spirits and asks them for the box, Work]
-  - [Lore, "knows what such spirits like, and swaps the box for a rice cake", Work]
+  - [Lore, "burns more of the incense that such spirits love, and takes the box", Work]
   holds: [loot box]
   rooms: [Street on stilts, Lake lookout]
   after: The incense has burned down, and the little house is empty of its box.
@@ -100,7 +100,7 @@ curios:
   - [Intimidation, "roars at her, and she ducks and pulls the lid shut herself", Angry]
   holds: [captive]
   rooms: [Canoe market, Inside a reed hut]
-  after: The lid is tied down on the basket, her cross eyes looking out below it and her roped hands hanging over the edge.
+  after: The lid is tied down on the basket, her angry eyes looking out below it and her roped hands hanging over the edge.
   classic: in a basket with the lid tied
 - name: Glowing waterweed
   concept: A wooden drying rack hung with long waterweed that glows blue and green like lamps.
@@ -115,10 +115,10 @@ curios:
   concept: A canoe pulled up onto two logs, heaped to the edge with shining silver fish.
   kind: thing
   skills:
-  - [Cooking, cleans the best ones and packs them in salt, Work]
+  - [Cooking, cleans them all and packs them in salt, Work]
   - [Survival, "smokes them over wet wood, so that they keep", Work]
   holds: [goods]
-  rooms: [Canoe market, Reed boat beach]
+  rooms: [Zigzag fish fences, Reed boat beach]
   after: The canoe on the logs is empty, with a few silver scales inside.
   classic: fish catch
 - name: Net mender with pearl
@@ -155,7 +155,7 @@ curios:
   - [Crafting, ties a thick new post to the cracked stilt, Work]
   - [Mining, "rams a thick new post under it, as in a mine", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Under the huts, Street on stilts]
+  rooms: [Street on stilts, Reed boat beach]
   after: The hut stands straight, with a thick new post beside the cracked stilt.
 - name: Guard crane
   concept: A grey crane dozing on one leg above a bronze bowl, a stone in its other foot that will ring loudly if it falls.

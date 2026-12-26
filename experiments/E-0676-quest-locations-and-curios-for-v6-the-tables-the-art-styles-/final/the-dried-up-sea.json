@@ -175,7 +175,7 @@
     "Cracked salt plain",
     "Last blue pool"
    ],
-   "after": "It looks out of its shell and chews, with two loose ropes hanging down and no box on its back."
+   "after": "It looks happily out of its shell, with two loose ropes hanging down and no box on its back."
   },
   {
    "name": "Sand sailor",
@@ -189,7 +189,7 @@
     ],
     [
      "Leadership",
-     "offers her command of the company's next wagon",
+     "has the whole squad help her mend the wheel, and wins her over",
      "Talk"
     ]
    ],
@@ -198,13 +198,14 @@
    ],
    "rooms": [
     "Cracked salt plain",
-    "Jetty over dry land"
+    "Jetty over dry land",
+    "Whale herd skeletons"
    ],
-   "after": "She stands on her little ship with her goggles pushed up, laughing and waving a packed travel bag."
+   "after": "She stands on her mended little ship with her goggles pushed up, laughing and waving a packed travel bag."
   },
   {
    "name": "Man selling thimbles of water",
-   "concept": "A man in fine silk robes, sitting in the shade of a boulder beside a barrel and selling water by the thimble.",
+   "concept": "A man in fine silk robes, sitting in the shade of a boulder beside a barrel and selling stolen water by the thimble.",
    "kind": "person",
    "skills": [
     [
@@ -248,7 +249,7 @@
     "material"
    ],
    "rooms": [
-    "Whale herd skeletons",
+    "Cracked salt plain",
     "Dry sea trench"
    ],
    "after": "Only a short white stump is left in the ground.",
@@ -357,7 +358,7 @@
   },
   {
    "name": "Swollen dead whale",
-   "concept": "A small dead whale lying in the sun, blown up as round and tight as a balloon and about to burst.",
+   "concept": "A small dead whale lying on its side, blown up as round and tight as a balloon and about to burst.",
    "kind": "thing",
    "skills": [
     [

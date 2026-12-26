@@ -35,7 +35,7 @@
   },
   {
    "name": "The only well",
-   "concept": "A round stone well with a tall wooden wheel, in the middle of a bare, sun-white yard.",
+   "concept": "A round stone well with a tall wooden wheel, in the middle of a bare white yard.",
    "ground": "Pale hard clay",
    "cover": "outdoors",
    "holds": [
@@ -45,7 +45,7 @@
   },
   {
    "name": "Patchwork shade",
-   "concept": "A narrow lane under dozens of patched cloths in faded colours, with bars of bright sun between them.",
+   "concept": "A narrow lane under dozens of patched cloths in faded colours, with narrow strips of open sky between them.",
    "ground": "Striped straw mats",
    "cover": "half covered",
    "holds": [
@@ -126,7 +126,7 @@
  ],
  "curios": [
   {
-   "name": "Man in a dry well",
+   "name": "Man in a well",
    "concept": "A low round well without water, the slavers' punishment hole, with a dusty man looking out over its edge.",
    "kind": "person",
    "skills": [
@@ -178,7 +178,7 @@
    "classic": "sitting backwards on a donkey"
   },
   {
-   "name": "Beetle with a gold ball",
+   "name": "Beetle and gold ball",
    "concept": "A shiny black beetle as big as a dog, pushing a ball made of gold coins with its back legs.",
    "kind": "animal",
    "skills": [
@@ -333,9 +333,9 @@
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "cuts every whip down to a harmless stub",
-     "Work"
+     "Magic",
+     "burns every whip down to a harmless stub",
+     "Attack"
     ],
     [
      "Melee",
@@ -431,7 +431,7 @@
    "classic": "guard dog"
   },
   {
-   "name": "Door with a wooden lock",
+   "name": "Palm wood door",
    "concept": "A heavy palm-wood door in its mud-brick frame, with a wooden lock as long as an arm.",
    "kind": "thing",
    "skills": [

@@ -1,0 +1,185 @@
+location: The howling rock
+enemy: Wolfkin Tribes
+land: Sanctum
+rooms:
+- name: Path of bone charms
+  concept: A path up a bare hill in the light of the full moon, between tall poles hung with clattering bone charms.
+  ground: Short silver grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ring of lit dens
+  concept: A half circle of low round dens dug into a hillside, firelight shining out of every one, under the full moon.
+  ground: Trampled bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside a pilgrims' den
+  concept: A low earth den with beds of dry fern along its wall, and a big white moon painted at its back.
+  ground: Packed dry clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Field of stone wolves
+  concept: A bare slope with hundreds of small stone wolves sitting in rows, all looking up at the full moon.
+  ground: Flat thin turf
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bone chime tree
+  concept: A dead white tree on the open hill, hung with hundreds of long thin bones that swing in the wind.
+  ground: Dry pale grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bone witches' hut
+  concept: A round hut built of bones and hides, with shelves of skulls, bundles of herbs and a green lamp.
+  ground: Dark fur rugs
+  cover: indoors
+  holds: [fight, curio]
+- name: Shelf of offerings
+  concept: A long shelf in a rock wall, crowded with antlers, bowls, burning candles and carved wolves, white with old wax.
+  ground: Wax-spotted stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Seven moon stones
+  concept: Seven thin standing stones in a row, cut in the shapes of the moon from a narrow sickle to a full circle.
+  ground: Smooth bare rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Moonlit cleft
+  concept: A narrow cleft between two high black rock walls, one broad stripe of moonlight falling through it.
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great hunters' graves
+  concept: Low grassy mounds in the moonlight, each with a spear stuck in its top and a fur cloak hung on the spear.
+  ground: Cropped grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone wolf cave
+  concept: A round cave under the rock, one moonbeam falling through its roof onto a white stone wolf as big as a house.
+  ground: Black polished stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Great howling rock
+  concept: A huge flat rock on a bare hilltop, jutting out in front of an enormous full moon, with bone poles along its edge.
+  ground: Flat bare rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Bone reader with gold
+  concept: A white-haired wolfkin woman at a low table with three bones and a bowl of gold, for anyone who reads the bones better.
+  kind: person
+  skills:
+  - [Lore, reads in the bones what she has missed, Talk]
+  - [Artistry, "sways, rolls both eyes and acts out a great prophecy", Work]
+  holds: [gold]
+  rooms: ["Bone witches' hut", Ring of lit dens]
+  after: She stares at the three bones with her mouth open, and the bowl beside them is empty.
+- name: Heap of buried bones
+  concept: A fresh heap of earth full of gnawed bones and paw prints, with the corner of a small box sticking out of it.
+  kind: thing
+  skills:
+  - [Mining, digs the box out with a few strokes of a shovel, Work]
+  - [Survival, "scrapes the earth away with both hands, like a fox", Work]
+  holds: [loot box]
+  rooms: [Path of bone charms, Field of stone wolves]
+  after: There is a deep hole in the side of the heap, and the box is gone.
+- name: Werewolf with chewed boots
+  concept: A werewolf man in torn trousers, sitting on a stone and hanging his head, a heap of chewed boots in front of him.
+  kind: person
+  skills:
+  - [Negotiation, "offers him good pay, and a big bone to chew every full moon", Talk]
+  - [Leadership, "tells him that the company forgives him, and gives him a big bone to chew", Talk]
+  holds: [recruit]
+  rooms: [Ring of lit dens, Moonlit cleft]
+  after: He sits there with pricked ears and a toothy grin, hugging a big bone.
+  classic: werewolf with regrets
+- name: Charm-tying bone witch
+  concept: A wolfkin woman in a bone witch's black feathers, sitting on a rock and tying new bone charms to a long pole.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties both her wrists to her own pole, Walk]
+  - [Spirit, "breaks her magic with a holy light, and she gives herself up", Attack]
+  holds: [captive]
+  rooms: [Path of bone charms, Seven moon stones]
+  after: She kneels there scowling, the long pole across her shoulders, both wrists tied to it and the charms hanging down.
+- name: Skull with silver fangs
+  concept: The skull of a giant wolf, as big as a cart, with four long fangs of pure silver.
+  kind: thing
+  skills:
+  - [Smithing, pulls the fangs with big tongs, Work]
+  - [Melee, knocks the fangs loose with a hammer, Attack]
+  holds: [material]
+  rooms: [Bone chime tree, "Great hunters' graves"]
+  after: The skull has four round holes where its silver fangs were.
+- name: Tower of hand drums
+  concept: Painted hand drums of every size, stacked on each other like a tower, ready for the night of the full moon.
+  kind: thing
+  skills:
+  - [Artistry, taps every drum and takes the ones with the best sound, Work]
+  - [Crafting, "packs them into each other, the small ones into the big ones", Work]
+  holds: [goods]
+  rooms: ["Inside a pilgrims' den", Seven moon stones]
+  after: Only one drum is left, with a torn skin.
+- name: Silver moon mirror
+  concept: A round silver mirror as wide as a cartwheel, on three crossed bones, shining like a second moon.
+  kind: thing
+  skills:
+  - [Crafting, unties the cords and lifts the mirror off, Work]
+  - [Roguery, throws a dark cloth over its light and carries it off unseen, Work]
+  holds: [valuable item]
+  rooms: [Seven moon stones, Shelf of offerings]
+  after: Only the three crossed bones are left standing.
+- name: Heap of sleeping wolves
+  concept: Five big grey wolves asleep in one warm heap, with just enough room left between them.
+  kind: animal
+  skills:
+  - [Animal Handling, "strokes the biggest one, and everyone may lie down in the warm fur", Work]
+  - [Survival, "knows how warm a pack is, and everyone lies down among them", Work]
+  holds: [heals the squad]
+  rooms: ["Inside a pilgrims' den", "Great hunters' graves", Moonlit cleft]
+  after: The wolves sleep on with content faces, one of them on its back with its paws in the air.
+- name: Branch of lucky charms
+  concept: A forked branch in a heap of stones, hung with small charms of bone, feathers and red thread.
+  kind: thing
+  skills:
+  - [Lore, picks out the charms that help against bone witches, Work]
+  - [Spirit, blesses the charms and hangs one around every neck, Work]
+  holds: [next fight easier]
+  rooms: [Shelf of offerings, "Bone witches' hut"]
+  after: The forked branch stands there bare.
+- name: Cursed pole
+  concept: A crooked black pole with seven raven skulls tied to it, one above another, thick purple smoke pouring out of every beak.
+  kind: thing
+  skills:
+  - [Spirit, prays until the curse is broken, Work]
+  - [Magic, breaks the curse with a counter spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Path of bone charms, Moonlit cleft, "Great hunters' graves"]
+  after: The seven skulls hang on their pole with closed beaks, and the smoke is gone.
+  classic: witch's curse on a pole
+- name: Three howling wolves
+  concept: Three wolves side by side on a flat stone, their noses in the air, howling to wake every den on the hill.
+  kind: animal
+  skills:
+  - [Intimidation, growls like the leader of the pack until they lie down, Angry]
+  - [Animal Handling, calms them one by one with a quiet voice until they lie down, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Shelf of offerings, Ring of lit dens, "Great hunters' graves"]
+  after: The three wolves lie side by side on the stone, their heads on their paws and their mouths shut.
+  classic: howling wolf
+- name: Moon dancer with sickles
+  concept: A wolfkin woman dancing in a dream with closed eyes, a sharp sickle of bone in each hand.
+  kind: person
+  skills:
+  - [Artistry, "drums for her, slower and slower, until she stands still", Work]
+  - [Doctor, wakes her with a sniff of smelling salts, Work]
+  holds: ["danger: one injury"]
+  rooms: [Field of stone wolves, Bone chime tree]
+  after: She stands still and blinks in surprise, with the two sickles on the ground beside her.
+- name: Web of bone charms
+  concept: Two tall standing stones with a thick web of cords and bone charms between them, blue sparks jumping along the cords.
+  kind: thing
+  skills:
+  - [Tailoring, "finds the one right knot and undoes it, and the web falls", Work]
+  - [Ranged, "shoots through the thickest cord from far away, and the web falls", Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Path of bone charms, Moonlit cleft, Seven moon stones]
+  after: The web lies in a heap on the ground, and the way between the two stones is free.

@@ -115,7 +115,7 @@ curios:
   concept: A wooden rack of long black raincoats, shining with fresh tar.
   kind: thing
   skills:
-  - [Tailoring, checks every seam and folds up the good ones, Work]
+  - [Tailoring, checks every seam and folds them up, Work]
   - [Survival, "rubs them with sand, so that they do not stick, and packs them", Work]
   holds: [goods]
   rooms: ["Tar diggers' huts", Tar boiling yard]
@@ -154,7 +154,7 @@ curios:
   - [Survival, smothers the flames with shovels of sand, Work]
   - [Magic, takes the fire away with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Burning tar pool, Tar boiling yard]
+  rooms: [Bubbling tar field, Tar boiling yard]
   after: The mound is black, hard and cold, with one last thin thread of smoke.
 - name: Laughing hyena
   concept: A spotted hyena on top of a giant skull, laughing so loudly that the whole plain can hear it.

@@ -1,0 +1,461 @@
+{
+ "location": "The boat town",
+ "enemy": "Southern Isles",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Floating town gate",
+   "concept": "Two tall ship's masts standing in the water as a gate, with a big yellow sail painted with a laughing fish between them.",
+   "ground": "A broad plank landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boat market",
+   "concept": "A square of open water crowded with small flat boats, each heaped high with fruit, flowers, pots or fish.",
+   "ground": "A wide wooden jetty",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "boat market"
+  },
+  {
+   "name": "Street under the sails",
+   "concept": "A narrow street of planks between two rows of painted houseboats, with red, yellow and blue sails stretched above it as a roof.",
+   "ground": "Swaying wooden planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Map maker's shop",
+   "concept": "A cramped ship's cabin with sea maps on every wall and even the ceiling, and a table covered with globes, inks and compasses.",
+   "ground": "Ink-stained floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "map maker's shop"
+  },
+  {
+   "name": "Barrel tavern",
+   "concept": "A tavern inside one gigantic old rum barrel, with round walls, ship's lamps and a bar that curves around the back.",
+   "ground": "Dark rum-stained boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Smoky fish raft",
+   "concept": "A big raft with a long row of clay ovens, and hundreds of silver fish hanging in the smoke under a palm roof.",
+   "ground": "Greasy wet planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Between the hulls",
+   "concept": "A dim passage on floating planks between the high, tarred sides of two old ships, with lanterns and dripping ropes.",
+   "ground": "Floating black planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rope makers' boat",
+   "concept": "A very long, very narrow boat with dozens of fresh yellow ropes stretched from one end to the other.",
+   "ground": "Smooth bare planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lighthouse ship",
+   "concept": "The flat deck of a fat red ship, with a light tower in red and white stripes rising from its middle.",
+   "ground": "Red painted planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wedding boat",
+   "concept": "A big flat boat decorated for a wedding, with garlands of white flowers, paper lanterns and one long table.",
+   "ground": "A deck with petals",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ring of seven ships",
+   "concept": "The high carved backs of seven old ships standing in a ring, with lit windows, balconies and seven captains' flags.",
+   "ground": "A round wooden platform",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant town ship",
+   "concept": "One gigantic old ship with a hundred windows, shops and stairs in its side, and the ropes of the whole town tied to it.",
+   "ground": "A long floating quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "One-man band",
+   "concept": "A merry man with a guitar, a drum on his back and a hat full of gold before him, for whoever can beat him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays along on a borrowed flute until he misses a note",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "dances to his fastest tune until he is out of breath",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Boat market",
+    "Wedding boat"
+   ],
+   "after": "He leans panting on his guitar and laughs, and the hat in front of him is empty."
+  },
+  {
+   "name": "Fishing game",
+   "concept": "A round tub full of floating wooden fish with rings on their noses, a small locked box as the big prize in the middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "hooks the box at the first cast of the little rod",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "hooks the box with a bent nail and a very innocent face",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Boat market",
+    "Street under the sails"
+   ],
+   "after": "The wooden fish float around an empty spot in the middle of the tub."
+  },
+  {
+   "name": "Half-tattooed man",
+   "concept": "A huge bare-chested orc man on a stool, with half a sea monster tattooed across his chest and no money for the other half.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "draws the missing half with ink and needle",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "welcomes him to the company, which pays for the missing half at once",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Map maker's shop",
+    "Barrel tavern",
+    "Between the hulls"
+   ],
+   "after": "He stands there with a whole sea monster across his chest, flexing his arms and beaming."
+  },
+  {
+   "name": "False sea monster show",
+   "concept": "A dragonkin woman in a striped jacket beside a big barrel, waving two stuffed cloth tentacles out of it on sticks and collecting coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars so terribly that she takes it for a real sea monster and jumps into the barrel",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "picks her up and drops her into her own barrel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Floating town gate",
+    "Boat market"
+   ],
+   "after": "She stands in the barrel, only her cross face and her roped hands looking out, a cloth tentacle over her head.",
+   "classic": "in a barrel with the head out"
+  },
+  {
+   "name": "Giant crab's shell",
+   "concept": "The empty orange shell of a giant crab on four posts, used as the roof of a small stall, as hard as iron.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the shell apart along its seams with a hammer",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the shell into plates with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Between the hulls",
+    "Smoky fish raft"
+   ],
+   "after": "Only the four posts of the stall are left, with nothing on top."
+  },
+  {
+   "name": "Boat full of rum",
+   "concept": "A small flat-bottomed boat set up as a bar, with a row of rum barrels lying in it and a tap in every one.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "hammers the leaking barrels tight and rolls them off",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the burnt-in marks and picks the oldest rum",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Between the hulls",
+    "Wedding boat"
+   ],
+   "after": "The boat is empty except for one little barrel lying on its side.",
+   "classic": "rum barrels"
+  },
+  {
+   "name": "Yellow songbird",
+   "concept": "A yellow songbird in a silver cage shaped like a little ship, on a tall stand, refusing to sing for the wrong people.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a finger until it hops on",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "whistles its favourite tune, and it flies out onto the merc's shoulder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Map maker's shop",
+    "Lighthouse ship"
+   ],
+   "after": "The little door of the silver cage stands open, and there is only a yellow feather inside.",
+   "classic": "caged songbird"
+  },
+  {
+   "name": "Cook with prawns",
+   "concept": "A laughing woman behind an iron pan as wide as a cartwheel, full of sizzling prawns, who lets nobody walk past hungry.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "praises her prawns so warmly that she fills everyone's bowl twice",
+     "Talk"
+    ],
+    [
+     "Nature",
+     "brings her fresh herbs and limes, and she cooks for the whole squad",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Wedding boat",
+    "Smoky fish raft"
+   ],
+   "after": "She stands behind the empty pan with her hands on her hips, looking very pleased."
+  },
+  {
+   "name": "Mooring post",
+   "concept": "A thick wooden post with a dozen tight ropes around it, which hold the enemy's boats to the town.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops through all the ropes, and half the enemies drift out to sea",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "undoes the sailors' knots, and half the enemies drift out to sea",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Floating town gate",
+    "Rope makers' boat"
+   ],
+   "after": "The post stands there bare, with a few loose ends of rope at its foot."
+  },
+  {
+   "name": "Pufferfish soup",
+   "concept": "A free pot of green soup on a small stove, with a stack of bowls and the round head of a poisonous pufferfish looking out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "knows which fish nobody may cook, and tips it all out",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "smells the poison and tips it all out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Barrel tavern",
+    "Smoky fish raft"
+   ],
+   "after": "The pot stands upside down on the cold stove."
+  },
+  {
+   "name": "Sea lion with horns",
+   "concept": "A sea lion on a painted tub, its nose at a row of five brass horns, trained to honk as soon as strangers come.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "trades it a red ball for the horns",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "sneaks up and swaps the horns for a red ball",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Street under the sails",
+    "Floating town gate"
+   ],
+   "after": "It sits on its tub and proudly balances a red ball on its nose, and the horns are gone."
+  },
+  {
+   "name": "Giant thrashing tuna",
+   "concept": "A live tuna, longer than a person, on a fish seller's table, lashing out in all directions with its heavy tail.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Melee",
+     "knocks it out with one blow of a wooden mallet",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "hits it between the eyes with a coconut",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Boat market",
+    "Smoky fish raft"
+   ],
+   "after": "It lies quite still on the table with its tail hanging down."
+  },
+  {
+   "name": "Gate of oars",
+   "concept": "A high gate made of crossed oars between two posts, held shut by a rusty chain and a great brass padlock.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "takes the pins out of the hinges and swings the gate open",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "breaks the padlock with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street under the sails",
+    "Rope makers' boat",
+    "Lighthouse ship"
+   ],
+   "after": "The gate stands wide open, with its chain and padlock on the ground."
+  }
+ ]
+}

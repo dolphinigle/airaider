@@ -83,7 +83,7 @@ curios:
   rooms: [Street of turning gears, Broken brass gate]
   after: It stands there with both hands open and empty.
 - name: Man at a crank
-  concept: A muscular orc man, dripping with sweat, leaning tiredly on a brass crank as tall as himself.
+  concept: A muscular orc man, dripping with sweat, leaning tiredly on the crank of a brass machine as tall as himself.
   kind: person
   skills:
   - [Negotiation, "offers him good pay, for nobody has ever paid him here", Talk]
@@ -108,7 +108,7 @@ curios:
   - [Smithing, "picks out the parts that are made of the best steel", Work]
   - [Alchemy, "washes off the rust in an oil bath and takes the best parts", Work]
   holds: [material]
-  rooms: [Spring and screw shop, "Inventor's loft"]
+  rooms: [Hall under the streets, "Inventor's loft"]
   after: Only a few rusty screws are left at the bottom of the crate.
   classic: clockwork parts
 - name: Bread machine
@@ -154,7 +154,7 @@ curios:
   - [Tailoring, "follows every thread with a fingertip and snips the right one", Work]
   - [Roguery, "has seen such bombs before, and snips the right wire", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Fallen clock tower, Hall under the streets]
+  rooms: [Fallen clock tower, Spring and screw shop]
   after: One wire hangs down in two pieces, and the hands of the clock stand still.
   classic: ticking bomb
 - name: Watching street lamp

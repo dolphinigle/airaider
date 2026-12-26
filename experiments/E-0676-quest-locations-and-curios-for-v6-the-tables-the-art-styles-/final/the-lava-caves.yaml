@@ -153,7 +153,7 @@ curios:
   - [Smithing, hammers the stuck brake lever down, Work]
   - [Ranged, "shoots at the brake lever, and it snaps down", Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Demons' kitchen cave", Chain cave]
+  rooms: [Chain cave, Lava stream cave]
   after: The kettle hangs straight in its frame, the brake lever is down, and not a drop runs over.
 - name: Humming black obelisk
   concept: A black obelisk twice as high as a person, covered with glowing red signs, humming loudly to call the demons.
@@ -172,7 +172,7 @@ curios:
   - [Melee, beats the chains down and ties them in a knot, Attack]
   - [Magic, makes the chains knot themselves together with a spell, Attack]
   holds: ["danger: one injury"]
-  rooms: [Chain cave, Fire worm tunnels]
+  rooms: [Fire worm tunnels, Deep stairwell]
   after: The four chains hang still, in one big knot around the post.
 - name: Blocked stone doorway
   concept: A huge square stone block standing in a carved stone doorway and filling it completely.

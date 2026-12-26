@@ -1,0 +1,187 @@
+location: The hot springs
+enemy: Northern Jarldom
+land: Mountains
+rooms:
+- name: Steaming gully
+  concept: A narrow gully between high black rocks with caps of snow, white steam puffing out of every crack.
+  ground: Wet black gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue hot spring
+  concept: A wide round pool of steaming bright blue water, with snowy black rocks all around its far side.
+  ground: Smooth black rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: hot spring
+- name: Warm stream valley
+  concept: A shallow steaming stream winding through deep snow, with bright green moss along both its banks.
+  ground: Soft green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of sweat huts
+  concept: A snowy slope with a row of small log huts dug into it, smoke curling up from their grass roofs.
+  ground: Trodden snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Axe cloakroom
+  concept: A low log room where bathers leave their things, with axes, helmets and shields hanging above long rows of boots.
+  ground: Wet floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Bathhouse
+  concept: A long steamy log bathhouse with a row of wooden tubs as big as boats, and small round windows under its roof.
+  ground: Wet scrubbed planks
+  cover: indoors
+  holds: [fight, curio]
+  classic: bathhouse
+- name: Great sauna
+  concept: A dark hot room with wide wooden benches rising like stairs up to the roof, on both sides of a heap of glowing stones.
+  ground: Warm pine boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Cold plunge pond
+  concept: A frozen pond with a big square hole sawn into its ice, a wooden ladder leading down into the black water.
+  ground: Hard flat snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cave pool
+  concept: A low cave around a glowing blue pool, with long icicles hanging across its mouth.
+  ground: Smooth warm stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Rest house
+  concept: A quiet log hall with two rows of wide couches under white furs, and a long low fire between them.
+  ground: Thick woollen rugs
+  cover: indoors
+  holds: [fight, curio]
+- name: Steaming waterfall
+  concept: A hot waterfall thundering down a snowy black cliff in clouds of steam, with walls of ice on both sides.
+  ground: Broad flat rock
+  cover: outdoors
+  holds: [fight, boss]
+- name: Jarl's bath hall
+  concept: A high log hall with carved pillars around a square blue pool, wooden dragon heads pouring steaming water into it.
+  ground: Polished dark planks
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Sweating bather
+  concept: A broad, red-faced woman in a towel on a steaming hot stone, a purse of gold beside her for whoever sweats longer.
+  kind: person
+  skills:
+  - [Survival, sits down beside her and simply sweats longer, Work]
+  - [Spirit, sinks into a deep calm and does not even feel the heat, Work]
+  holds: [gold]
+  rooms: [Great sauna, Bathhouse]
+  after: She fans herself with both hands and laughs, and the purse is gone.
+- name: Box in a soap block
+  concept: A block of yellow bath soap as high as a person's waist, a small locked box stuck fast in the middle of it.
+  kind: thing
+  skills:
+  - [Nature, pours warm spring water over the soap until the box slides out, Work]
+  - [Mining, "hacks the box out with a pickaxe, as out of soft rock", Work]
+  holds: [loot box]
+  rooms: [Bathhouse, Row of sweat huts]
+  after: The block of soap has a deep square hole in its middle, and it is empty.
+- name: Shivering barbarian
+  concept: A huge orc barbarian from a hot country, in nothing but a loincloth and sandals, sitting on a rock and shivering.
+  kind: person
+  skills:
+  - [Tailoring, sews him a warm coat out of three blankets, Work]
+  - [Negotiation, "offers him a warm coat, good pay and a trip back to the sun", Talk]
+  holds: [recruit]
+  rooms: [Cold plunge pond, Steaming gully, Warm stream valley]
+  after: He sits on the rock with a huge grin, wrapped up to the chin in a thick warm coat.
+  classic: barbarian far from home
+- name: Shieldmaiden with long braid
+  concept: A shieldmaiden in a leather breastplate, sitting on a wooden bench and combing out hair that reaches down to the ground.
+  kind: person
+  skills:
+  - [Roguery, creeps up behind her and knots her hair to the bench, Walk]
+  - [Artistry, "offers to braid it nicely, and braids it to the bench", Work]
+  holds: [captive]
+  rooms: [Rest house, Blue hot spring]
+  after: She sits on the bench with roped wrists and a furious face, her long braid knotted fast around its leg.
+- name: Ever-warm stone
+  concept: A stone that glows orange like an ember, lying in a heap of snow with green grass and flowers growing around it.
+  kind: thing
+  skills:
+  - [Mining, digs it out and rolls it into an iron bucket, Work]
+  - [Alchemy, "wraps it in wet clay, so that it can be carried", Work]
+  holds: [material]
+  rooms: [Row of sweat huts, Cold plunge pond]
+  after: There is only an empty hollow in the snow, with a ring of green grass and flowers.
+- name: Drying bearskins
+  concept: A wooden rail with four whole bearskins hung over it to dry, their heads still on.
+  kind: thing
+  skills:
+  - [Tailoring, brushes the skins and folds them so that they do not crease, Work]
+  - [Survival, "rolls them up tightly with dry moss, so that they do not rot", Work]
+  holds: [goods]
+  rooms: [Steaming gully, Cave pool]
+  after: The wooden rail is bare.
+  classic: furs
+- name: Golden bath duck
+  concept: An iron kettle of bubbling, boiling water on a fire, the Jarl's bath duck of solid gold floating in it.
+  kind: thing
+  skills:
+  - [Cooking, "lifts it out with a ladle, like a dumpling", Work]
+  - [Ranged, shoots a hook on a string at it and pulls it out, Attack]
+  holds: [valuable item]
+  rooms: [Rest house, Cave pool]
+  after: The water goes on bubbling in the kettle, and the duck is gone.
+- name: Bath tub in a boat
+  concept: An old rowing boat on two blocks, filled to the edge with steaming blue spring water, clean towels over its side.
+  kind: thing
+  skills:
+  - [Doctor, "washes everyone's wounds in the hot water and wraps them in towels", "Work, then all Rest"]
+  - [Nature, stirs in healing herbs and lets everyone soak, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Blue hot spring, Row of sweat huts]
+  after: The boat is empty, and wet towels hang over its side.
+  classic: hot bath tub
+- name: Bathers' trousers
+  concept: A clothes rail with a long row of leather trousers, left here by the raiders who are in the bath.
+  kind: thing
+  skills:
+  - [Roguery, "hides every pair, so that half of them stay in the water", Work]
+  - [Athletics, "throws them all out into the deep snow, so that half of them stay in the water", Work]
+  holds: [next fight easier]
+  rooms: [Axe cloakroom, Rest house]
+  after: The rail is empty, without a single pair of trousers.
+- name: Red-hot sauna stove
+  concept: An iron sauna stove glowing bright red, its lid jumping and scalding steam shooting out on all sides.
+  kind: thing
+  skills:
+  - [Crafting, "shuts its air flaps, so that the fire goes out", Work]
+  - [Magic, cools it down with a frost spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Great sauna, Bathhouse]
+  after: The stove is black and quiet, with its lid shut and no steam.
+- name: Angry bath keeper
+  concept: A stern woman with a big bunch of keys, pointing at everybody's muddy boots and drawing breath to shout for the guards.
+  kind: person
+  skills:
+  - [Leadership, orders everyone to take their boots off at once, Talk]
+  - [Negotiation, pays the full price for everyone and a good tip, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Axe cloakroom, Bathhouse]
+  after: She smiles kindly and holds out a stack of clean towels.
+- name: Snow wrestler
+  concept: A giant bare-chested man, steaming in the cold and slapping his arms, who throws every visitor into the snow.
+  kind: person
+  skills:
+  - [Melee, throws him into the snow first, Attack]
+  - [Intimidation, charges at him with such a roar that he slips and sits down in the snow, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Cold plunge pond, Warm stream valley]
+  after: He sits in a heap of snow up to his belly, laughing, with both thumbs up.
+- name: Swollen door
+  concept: A thick wooden door in its frame, swollen by years of steam until it bulges and sticks fast.
+  kind: thing
+  skills:
+  - [Crafting, planes the swollen edges down until it moves, Work]
+  - [Mining, levers it open with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Bathhouse, Axe cloakroom, Cave pool]
+  after: The door stands wide open in its frame.

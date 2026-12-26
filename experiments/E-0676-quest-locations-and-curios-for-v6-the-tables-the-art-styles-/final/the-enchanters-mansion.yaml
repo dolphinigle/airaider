@@ -90,7 +90,7 @@ curios:
   - [Tailoring, sews new badges on her coat, Work]
   - [Leadership, "gives her an officer's badges and a place in the company", Talk]
   holds: [recruit]
-  rooms: [Mansion drive, "Servants' attic"]
+  rooms: [Mansion drive, "Servants' attic", Copper kitchen]
   after: "She sits up as proud as a queen on the stool, shining badges on her coat and the boots kicked over."
   classic: exiled noble
 - name: Wicked queen
@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, measures her for a new gown and ties her hands with the tape, Work]
-  - [Intimidation, "roars at her to hold out her hands, and ties them with a measuring tape", Angry]
+  - [Doctor, "says that she looks pale, feels the pulse in both her wrists and ties them with a measuring tape", Work]
   holds: [captive]
   rooms: [Dressing room, Hall of mirrors]
   after: She sits there with a measuring tape wound tightly around her wrists and her crown slipped down over her eyes.
@@ -174,7 +174,7 @@ curios:
   - [Negotiation, tells it that it is the fairest mirror of them all, Talk]
   - [Alchemy, rubs it with the finest silver polish until it sighs happily, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Hall of mirrors, "Enchanters' card room"]
+  rooms: ["Enchanters' card room", Purple library]
   after: "The face in the glass smiles with closed eyes and red cheeks, and says nothing."
 - name: Guards with crossed spears
   concept: "Two stone guards standing side by side, their long stone spears crossed to bar the way between them."
@@ -183,5 +183,5 @@ curios:
   - [Mining, breaks the spears to pieces with a pickaxe, Work]
   - [Athletics, tears the spears out of their hands and smashes them on the ground, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Mansion drive, Purple staircase hall, Copper kitchen]
+  rooms: [Mansion drive, Purple staircase hall, Gallery of crowns]
   after: "The two guards stand there with empty hands, and their spears lie in pieces on the ground."

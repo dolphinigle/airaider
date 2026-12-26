@@ -89,7 +89,7 @@ curios:
   - [Smithing, cuts the collar off with pincers, Work]
   - [Negotiation, "offers her good pay and a new life, and she pulls the dead collar off", Talk]
   holds: [recruit]
-  rooms: ["Thralls' sleeping hold", Kitchen barge]
+  rooms: ["Thralls' sleeping hold", Kitchen barge, Silk hold]
   after: "She stands up in the basket with a bare neck and a cheeky grin, holding the lid like a shield."
   classic: runaway thrall
 - name: Drum master
@@ -117,7 +117,7 @@ curios:
   - [Tailoring, feels for the finest silk and rolls it up without a crease, Work]
   - [Crafting, "ties the bales to poles, so that two can carry them", Work]
   holds: [goods]
-  rooms: [Silk hold, River landing]
+  rooms: [River landing, Towpath]
   after: Only a loose cord and one scrap of silk are left where the bales stood.
   classic: silk bales
 - name: Golden clockwork bird

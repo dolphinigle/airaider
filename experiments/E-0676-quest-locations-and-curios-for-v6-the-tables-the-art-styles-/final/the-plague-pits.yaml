@@ -1,0 +1,186 @@
+location: The plague pits
+enemy: Zombies
+land: Wastes
+rooms:
+- name: Row of yellow flags
+  concept: "A long row of ragged yellow flags on tall poles, where the grey plague land begins."
+  ground: Cracked grey earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Road of broken carts
+  concept: "A straight road across a bare plain, lined with broken two-wheeled carts and lost wheels."
+  ground: "Flat, hard ruts"
+  cover: outdoors
+  holds: [fight, curio]
+- name: White lime hills
+  concept: "Round hills of white lime as high as houses, with wooden ramps leading up to them."
+  ground: Hard white dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Pit diggers' hut"
+  concept: "A long, low hut with bunk beds, a cold iron stove and a row of muddy boots under the window."
+  ground: Stamped earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Long open pit
+  concept: "A long, deep burial trench, with ladders down its sides and planks laid across it."
+  ground: A broad flat edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of wooden stakes
+  concept: "Thousands of small wooden stakes in straight rows up to the horizon, one for each of the buried."
+  ground: Level grey earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black pyres
+  concept: "Three burnt-out heaps of black beams, as high as towers, on a wide plain of ash."
+  ground: Cold grey ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Lime burners' ovens"
+  concept: "Three fat stone ovens built into a slope, with glowing mouths, and white dust over everything."
+  ground: Dusty trodden stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bone pit
+  concept: "The bottom of a deep round pit, its walls packed with layer upon layer of bones and skulls."
+  ground: Pressed white lime
+  cover: outdoors
+  holds: [fight, curio]
+  classic: bone pit
+- name: "Ghouls' tunnel"
+  concept: "A low, crooked tunnel dug with claws from one pit to the next, with bones and roots in its walls."
+  ground: Scratched bare earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Great stepped pit
+  concept: "An enormous round pit that goes down in steps like a quarry, with rows of open graves on every step."
+  ground: A wide trodden ledge
+  cover: outdoors
+  holds: [fight, boss]
+- name: "Giants' hoop forge"
+  concept: "An open-air forge with wooden cranes and iron hoops as big as gates, made to hold swollen plague giants together."
+  ground: Black trodden earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Chest under lime
+  concept: "A money chest covered in a thick crust of hard white lime, gold coins shining through a crack."
+  kind: thing
+  skills:
+  - [Mining, chips the crust off with a pickaxe, Work]
+  - [Alchemy, dissolves the lime with strong vinegar, Work]
+  holds: [gold]
+  rooms: [Row of yellow flags, Road of broken carts, Long open pit]
+  after: "The chest stands open and empty, with white crumbs all around it."
+- name: Box under a cart
+  concept: "A broken plague cart lying on its side, a small locked box trapped under its wheel."
+  kind: thing
+  skills:
+  - [Athletics, lifts the cart with both arms and kicks the box out, Work]
+  - [Crafting, raises the cart with a long pole and a stone, Work]
+  holds: [loot box]
+  rooms: [Field of wooden stakes, Black pyres]
+  after: "The cart lies on its side, with nothing left under its wheel."
+- name: Paladin with a shovel
+  concept: "A dusty dragonkin woman in a paladin's armour, sitting on a heap of earth with a shovel and blistered hands, tired of burying zombies."
+  kind: person
+  skills:
+  - [Leadership, tells her that it is better to catch whoever wakes them, Talk]
+  - [Doctor, "bandages her blistered hands, and she wants to go with such friends", Work]
+  holds: [recruit]
+  rooms: [Long open pit, Field of wooden stakes]
+  after: "She stands on the heap of earth with a brave smile, the shovel over her shoulder."
+- name: Thief with pliers
+  concept: "An orc woman with big pliers, sitting on the edge of a wheelbarrow and dropping dead people's gold teeth into a jar."
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she drops the pliers and gives up, Angry]
+  - [Athletics, tips her backwards into the wheelbarrow and ties her up, Work]
+  holds: [captive]
+  rooms: [Road of broken carts, "Pit diggers' hut"]
+  after: "She lies tied up in the wheelbarrow with her boots in the air, her wrists roped and her face furious."
+  classic: tied up in a wheelbarrow
+- name: "Ghouls' scratching post"
+  concept: "A thick wooden post, scratched to shreds, with dozens of long black ghoul claws stuck in it."
+  kind: thing
+  skills:
+  - [Crafting, pulls the claws out one by one with pincers, Work]
+  - [Smithing, knocks the claws loose with a hammer and a small chisel, Work]
+  holds: [material]
+  rooms: [Bone pit, "Ghouls' tunnel"]
+  after: "The post is full of holes, without a single claw in it."
+- name: Rack of plague coats
+  concept: "A wooden rack with long black leather coats, thick gloves and leather masks with beaks."
+  kind: thing
+  skills:
+  - [Tailoring, patches the holes and sews on new buttons, Work]
+  - [Survival, rubs the leather with fat until it is soft and waterproof, Work]
+  holds: [goods]
+  rooms: ["Pit diggers' hut", "Lime burners' ovens"]
+  after: The rack is bare.
+- name: Offended dead duke
+  concept: "A zombie duke in torn velvet and a heavy gold chain, sitting on a heap of earth with folded arms, offended by his cheap grave."
+  kind: person
+  skills:
+  - [Negotiation, sells him a fine gravestone for the chain, Talk]
+  - [Artistry, "carves him a splendid gravestone, and he pays with the chain", Work]
+  holds: [valuable item]
+  rooms: [Row of yellow flags, Long open pit, Field of wooden stakes]
+  after: "He sits proudly beside a fine new gravestone, and the chain is gone from his neck."
+- name: Little herb bed
+  concept: "A small raised garden bed full of green healing herbs and yellow flowers, the only green thing on the whole plain."
+  kind: thing
+  skills:
+  - [Doctor, "makes fresh herb bandages for everyone's wounds", "Work, then all Rest"]
+  - [Nature, "knows which leaves to chew, and gives everyone a handful", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Row of yellow flags, Black pyres, "Lime burners' ovens"]
+  after: Only short green stalks are left in the garden bed.
+- name: Cart of holy salt
+  concept: "A handcart with three open sacks of white holy salt, a golden sun on each sack."
+  kind: thing
+  skills:
+  - [Spirit, "says a blessing and rubs the salt on everyone's weapons", Work]
+  - [Ranged, fills little bags for everyone to throw at the zombies, Work]
+  holds: [next fight easier]
+  rooms: [Long open pit, "Lime burners' ovens"]
+  after: The three sacks lie flat and empty on the cart.
+  classic: sack of holy salt
+- name: Bursting plague giant
+  concept: "An enormous zombie asleep on the ground, his belly swollen as big as a hay cart and one of its iron hoops about to snap."
+  kind: person
+  skills:
+  - [Smithing, bends a spare hoop around him and rivets it shut, Work]
+  - [Tailoring, sews him a broad belt of thick leather, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [White lime hills, Black pyres]
+  after: "A broad new belt holds his belly tight, and he snores peacefully."
+- name: Zombie with plague cart
+  concept: "A zombie in a black hood with a loaded plague cart, ringing a handbell to call all the dead."
+  kind: person
+  skills:
+  - [Leadership, "tells him, like a foreman, that he can go home for today", Talk]
+  - [Roguery, "stuffs the bell with a rag, and he gives up", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Row of yellow flags, White lime hills]
+  after: "He sits on the edge of the cart with his feet up, the silent bell beside him."
+  classic: plague cart
+- name: Zombie pit digger
+  concept: "A big zombie on a heap of earth, swinging a pickaxe at everything that comes near."
+  kind: person
+  skills:
+  - [Mining, "tells him, digger to digger, that it is time for a break", Talk]
+  - [Cooking, packs him a lunch tin of raw liver, Work]
+  holds: ["danger: one injury"]
+  rooms: [Long open pit, Bone pit, "Ghouls' tunnel"]
+  after: "He sits on the heap of earth with a lunch tin on his knees, the pickaxe put aside."
+- name: Tangled carts
+  concept: "Four plague carts piled up right across the way, their wheels and shafts stuck in each other."
+  kind: thing
+  skills:
+  - [Melee, "smashes the wheels, and the pile falls apart", Attack]
+  - [Magic, lifts the carts out of each other with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [White lime hills, Black pyres, Bone pit]
+  after: "The carts lie in two heaps, with a wide free path between them."

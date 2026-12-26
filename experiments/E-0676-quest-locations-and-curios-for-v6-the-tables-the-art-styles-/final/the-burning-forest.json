@@ -147,7 +147,8 @@
    ],
    "rooms": [
     "Tunnel of burning trees",
-    "Dry stream bed"
+    "Dry stream bed",
+    "Imps' stump village"
    ],
    "after": "The black wagon is empty, with a clean bare patch where the gold was."
   },
@@ -172,7 +173,7 @@
    ],
    "rooms": [
     "Burned forest",
-    "Imps' stump village"
+    "Charcoal burners' clearing"
    ],
    "after": "The stump is black and cold, and its hollow is empty."
   },
@@ -274,8 +275,8 @@
     "goods"
    ],
    "rooms": [
-    "Charcoal burners' clearing",
-    "Forester's house"
+    "Forester's house",
+    "Burned forest"
    ],
    "after": "The mound is broken open and empty, and no smoke comes out of it."
   },
@@ -375,8 +376,8 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Tunnel of burning trees",
-    "Dry stream bed"
+    "Dry stream bed",
+    "Forester's house"
    ],
    "after": "The trunk lies on the ground beside its stump, black and smoking, with no flames left."
   },

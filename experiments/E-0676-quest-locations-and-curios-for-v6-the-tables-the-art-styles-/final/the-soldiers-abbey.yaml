@@ -72,7 +72,7 @@ curios:
   - [Spirit, "asks the saint for a loan, with a proper prayer", Work]
   - [Roguery, tips the coins into a sack without one clink, Work]
   holds: [gold]
-  rooms: [Gate of helmeted saints, Canteen in a chapel, Halberd crypt]
+  rooms: [Canteen in a chapel, Halberd crypt]
   after: The saint holds out an empty helmet.
 - name: Pony at the font
   concept: A fat army pony eating oats out of a stone baptism font, the corner of a small locked box showing in the oats.
@@ -137,7 +137,7 @@ curios:
   - [Doctor, lays everyone down once and cleans and bandages their wounds, "Work, then all Rest"]
   - [Alchemy, mixes a strengthening drink for everyone who lies down, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Round hospital room, Cannonball library, Sandbagged bell tower]
+  rooms: [Cannonball library, Sandbagged bell tower]
   after: The white sheets are crumpled, and the little table is empty.
   classic: bandaged field hospital cot
 - name: Row of riders' saddles

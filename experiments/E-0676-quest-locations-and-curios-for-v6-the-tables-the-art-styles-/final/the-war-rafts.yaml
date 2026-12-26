@@ -1,0 +1,186 @@
+location: The war rafts
+enemy: Orc Horde
+land: Waterside
+rooms:
+- name: Muddy raft landing
+  concept: A wide brown river crowded with giant log rafts, seen from its muddy bank, with log ramps leading up to the nearest one.
+  ground: Flat trodden mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tent raft
+  concept: A raft as big as a village square, packed with black hide tents, washing lines and smoking iron pots.
+  ground: Tightly tied logs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Catapult raft
+  concept: A long row of catapults standing along the edge of a raft, with the brown river and green hills behind them.
+  ground: Thick rough planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chained rafts
+  concept: The gap between two giant rafts, brown water foaming around the heavy chains that hold them together.
+  ground: A raft's broad log edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Raft of lift nets
+  concept: A raft with four huge square fishing nets on long bent poles, dripping high above the brown river.
+  ground: Slippery split logs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Raft of empty cages
+  concept: The slave-catchers' raft, with empty wooden cages stacked three high and nets hanging from tall poles.
+  ground: Wet wooden decking
+  cover: outdoors
+  holds: [fight, curio]
+- name: Raft builders' beach
+  concept: A beach stacked with giant logs, coils of rope as high as people and a half-tied new raft.
+  ground: Hard sand and bark
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dark below the deck
+  concept: A low dark space inside a raft, with barrels between the beams and river light glittering through the cracks.
+  ground: Damp old boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Drowned river village
+  concept: The straw roofs and the crooked church tower of a flooded village, standing out of the wide brown river.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Raft stern
+  concept: The back end of a giant raft, with a crooked steering hut, a red lantern as big as a barrel and a long white wake.
+  ground: Smooth worn logs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Siege tower raft
+  concept: A raft carrying a siege tower as high as a cathedral, with black iron plates and a boar's skull at its top.
+  ground: Iron-studded planks
+  cover: outdoors
+  holds: [fight, boss]
+- name: Warchief's raft
+  concept: A floating palace of red tents and giant tusks under huge red sails, with a long fire pit in the middle.
+  ground: Fur-covered decking
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Rope of golden nose rings
+  concept: A thick rope between two posts, strung with two dozen heavy golden nose rings, the pay for the best orc raiders.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the knot at one end and lets all the rings slide off, Work]
+  - [Smithing, cuts one end off with a chisel and lets all the rings slide off, Work]
+  holds: [gold]
+  rooms: [Tent raft, Raft stern]
+  after: The rope hangs down from one of the posts, without a single ring on it.
+- name: Box in a hollow log
+  concept: A thick hollow log on two blocks, with a small locked box jammed deep inside its open end.
+  kind: thing
+  skills:
+  - [Melee, splits the log with one blow of an axe, Attack]
+  - [Mining, splits the log with iron wedges, Work]
+  holds: [loot box]
+  rooms: [Chained rafts, Drowned river village]
+  after: The log is split from end to end, and the box is gone.
+- name: River guide at the oar
+  concept: A strong, tanned human woman roped to a steering oar in its wooden stand, for only she knows this river.
+  kind: person
+  skills:
+  - [Tailoring, undoes all the tangled knots, Work]
+  - [Survival, cuts the wet ropes with a hunting knife, Work]
+  holds: [recruit]
+  rooms: [Raft stern, Chained rafts]
+  after: She stands beside the oar, free and smiling, with the ropes at her feet and a travel bag on her back.
+- name: Village traitor
+  concept: A human man in a mayor's fine coat, leaning on a short mast and marking the richest farms on a map for the orcs.
+  kind: person
+  skills:
+  - [Roguery, creeps up behind the mast and pulls a rope tight around him, Walk]
+  - [Negotiation, "buys his map, and ties him to the mast while he counts the coins", Talk]
+  holds: [captive]
+  rooms: [Tent raft, Muddy raft landing]
+  after: He sits tied to the foot of the mast, his wrists roped, wearing his own map as a paper hat.
+  classic: tied to a mast
+- name: Giant catfish head
+  concept: The dried head of a giant catfish on a post, with silver whiskers as long as whips.
+  kind: thing
+  skills:
+  - [Doctor, "draws them out by the root, like splinters", Work]
+  - [Lore, "knows that they are worth more than silver, and pulls them out whole", Work]
+  holds: [material]
+  rooms: [Raft of lift nets, Muddy raft landing]
+  after: The dried head is still on its post, without a single whisker.
+- name: Stack of hide boats
+  concept: Five small round boats of hide and willow, stacked into each other like bowls.
+  kind: thing
+  skills:
+  - [Crafting, mends the frames and packs the boats up, Work]
+  - [Tailoring, sews up the leaks and ties the boats together, Work]
+  holds: [goods]
+  rooms: [Raft of empty cages, "Raft builders' beach"]
+  after: Only one broken willow frame is left on the ground.
+- name: Golden lady as an anchor
+  concept: A golden statue of a river goddess, wrapped in thick muddy rope, because the orcs use her as an anchor.
+  kind: thing
+  skills:
+  - [Spirit, "blesses her, and the ropes slide off by themselves", Work]
+  - [Athletics, heaves her up out of the ropes, Work]
+  holds: [valuable item]
+  rooms: [Dark below the deck, Raft stern]
+  after: Only a heap of muddy rope is left.
+- name: Ring of roast ducks
+  concept: An iron bowl of glowing coals with eight ducks roasting around it on orc arrows.
+  kind: thing
+  skills:
+  - [Cooking, brushes the ducks with honey and serves everyone, "Work, then all Rest"]
+  - [Nature, rubs the ducks with healing herbs from the river bank and shares them out, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Raft of lift nets, "Raft builders' beach"]
+  after: Eight bare arrows stand around the cold grey bowl.
+- name: Rack of fire pots
+  concept: A wooden rack with rows of clay pots full of oil, a rag in each neck, ready for the orcs' catapults.
+  kind: thing
+  skills:
+  - [Alchemy, swaps the oil for water with a little colour in it, Work]
+  - [Roguery, secretly pours the oil away and fills them up with river water, Work]
+  holds: [next fight easier]
+  rooms: [Catapult raft, Dark below the deck]
+  after: The pots stand in the rack without their rags, and only water drips from them.
+  classic: enemy's supplies to spoil
+- name: Burning catapult
+  concept: A loaded catapult with a ball of fire in its spoon, its rope already burning through.
+  kind: thing
+  skills:
+  - [Magic, puts the fire out with a wave of cold water, Attack]
+  - [Nature, calls down a heavy shower that puts the fire out, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Muddy raft landing, Raft of empty cages]
+  after: The fire is out, and a wet black ball lies in the spoon of the catapult.
+  classic: catapult
+- name: Orc at the winch
+  concept: An orc woman turning a big wooden winch, pulling another raft full of raiders closer on a thick rope.
+  kind: person
+  skills:
+  - [Leadership, shouts like a captain that her shift is over, Talk]
+  - [Intimidation, roars at her to let go of the crank and sit down, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Catapult raft, "Raft builders' beach", Chained rafts]
+  after: She sits against the winch and wipes her face, and the rope hangs down loose.
+- name: Seasick war boar
+  concept: A big black war boar with a green snout, swaying on its legs and kicking out in all directions.
+  kind: animal
+  skills:
+  - [Animal Handling, holds its head still and strokes it until it lies down, Work]
+  - [Alchemy, gives it a few drops for its upset stomach, Work]
+  holds: ["danger: one injury"]
+  rooms: [Tent raft, Dark below the deck]
+  after: It lies there quietly with its chin on the ground and its eyes closed.
+- name: Raft with a hole
+  concept: A log raft on two rollers, the only way across, with a hole in its middle as big as a door.
+  kind: thing
+  skills:
+  - [Crafting, cuts new logs to size and fits them into the hole, Work]
+  - [Survival, fells three thin trees and binds them in with bark rope, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Drowned river village, Muddy raft landing, "Raft builders' beach"]
+  after: The hole is closed with three fresh pale logs, and a long pole lies on the raft.
+  classic: raft to mend

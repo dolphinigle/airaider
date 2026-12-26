@@ -13,7 +13,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Town bakery
-  concept: "A warm bakery with a big brick oven, and shelves of buns and cakes that all have smiling faces."
+  concept: "A warm bakery with a big brick oven like a smiling mouth, long kneading tables and stacked sacks of flour."
   ground: Floury red tiles
   cover: indoors
   holds: [fight, curio]
@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Athletics, grabs him by the coat and ties him between the shafts, Work]
-  - [Intimidation, "roars at him to pull his own cart, and ties him to it", Angry]
+  - [Negotiation, "buys the whole cart if he will pull it home himself, and ties him to it", Talk]
   holds: [captive]
   rooms: [Behind the house fronts, Grinning fountain square]
   after: "He stands between the shafts like a donkey, his wrists tied to them and a carrot in his mouth, and rolls his eyes."

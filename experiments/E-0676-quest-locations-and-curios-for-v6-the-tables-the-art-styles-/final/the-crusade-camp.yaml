@@ -125,7 +125,7 @@ curios:
   - [Lore, sees at once which book is worth a fortune, Work]
   - [Magic, "calls the magic book, and it flies out of the basket", Attack]
   holds: [valuable item]
-  rooms: [Row of book carts, Chapels on wheels]
+  rooms: [White tent street, Chapels on wheels]
   after: The basket is still full of plain brown books, but the golden one is gone.
   classic: books
 - name: Knights' foot bath
@@ -182,5 +182,5 @@ curios:
   - [Crafting, puts the lost wheel back on and rolls the wagon aside, Work]
   - [Smithing, forges a new pin for the wheel and rolls the wagon aside, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Chapels on wheels, Banner road, Camp well]
+  rooms: [Shield gate, Banner road, Camp well]
   after: It stands straight on all four wheels, turned aside so that the way is free.

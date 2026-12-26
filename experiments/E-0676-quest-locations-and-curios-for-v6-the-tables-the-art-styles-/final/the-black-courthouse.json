@@ -1,0 +1,461 @@
+{
+ "location": "The black courthouse",
+ "enemy": "Devils",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Stone hammer square",
+   "concept": "A wide empty square with a judge's hammer of black stone as high as a house, standing on its head in the middle.",
+   "ground": "Large grey flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black courthouse front",
+   "concept": "A huge black building with a row of thick columns, and stairs so steep and high that its doors look tiny.",
+   "ground": "A flat stone forecourt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of the broken clock",
+   "concept": "A tall entrance hall with a giant clock that has no hands, over rows of waiting benches thick with dust.",
+   "ground": "Shiny black tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Judges' wig room",
+   "concept": "A small bright room with white curly wigs on wooden heads, on shelves all the way round.",
+   "ground": "A pale yellow carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red law library",
+   "concept": "A round library five storeys high, with nothing in it but thick red books, and iron ladders running along its shelves.",
+   "ground": "Dark polished boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cage lift cellar",
+   "concept": "A deep cellar with iron cages on chains, ready to be hauled up through a square hole of light in its roof.",
+   "ground": "Rough stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lawyers' wooden booths",
+   "concept": "A long corridor with dozens of narrow wooden booths, a red curtain and a little lamp at every one.",
+   "ground": "A long black carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jury room",
+   "concept": "A bare grey room with twelve stone chairs in a half circle, each with horns on its back.",
+   "ground": "Bare grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Judges' dining room",
+   "concept": "A rich dining room with a table laid for thirteen, silver covers as big as bathtubs and a roaring fireplace.",
+   "ground": "A wine-red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of the accused",
+   "concept": "A long dark hall with two rows of iron cages, a cold white lamp hanging over each of them.",
+   "ground": "Cold damp flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "High black courtroom",
+   "concept": "A deep round courtroom with ring above ring of black galleries, and the judge's bench on top of a giant stone devil's head.",
+   "ground": "A bare stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "courtroom"
+  },
+  {
+   "name": "Hall of stone judges",
+   "concept": "A hall like a mountain with three gigantic stone judges sitting side by side, their horned heads lost in the darkness.",
+   "ground": "Smooth black marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Corrupt judge",
+   "concept": "A human lady judge in a black gown and a white wig, weighing two fat purses in her hands beside an open iron cage.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her a third purse, which lies at the very back of the cage",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "thunders the charges at her, until she backs into the cage",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Hall of the broken clock",
+    "Judges' dining room"
+   ],
+   "after": "She sits in the locked cage with her wig crooked and her hands bound, glaring through the bars.",
+   "classic": "corrupt judge; prisoner in a cage"
+  },
+  {
+   "name": "Clerk with a paper tower",
+   "concept": "A human woman in a grey dress, red words glowing on her hands, swaying under a tower of forms taller than herself.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders her to drop everything and come along",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "prescribes her a long holiday, starting this minute",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hall of the broken clock",
+    "Red law library"
+   ],
+   "after": "She stands laughing up to her knees in fallen forms and stretches both arms.",
+   "classic": "clerk with too many forms"
+  },
+  {
+   "name": "Hollow law book",
+   "concept": "A red law book as high as a person, standing upright and locked with brass, gold coins squeezing out between its covers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "breaks its brass locks with a chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "opens its three locks with a hairpin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Lawyers' wooden booths",
+    "Judges' dining room"
+   ],
+   "after": "The giant book stands wide open, and it is hollow and empty."
+  },
+  {
+   "name": "Ball of red tape",
+   "concept": "A gigantic ball of red tape, as high as a person, the corner of a small locked box sticking out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "slashes it open from top to bottom",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "finds the end of the tape and follows it all the way in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Hall of the broken clock",
+    "Lawyers' wooden booths"
+   ],
+   "after": "There is only a big loose heap of red tape left, with a hollow in its middle."
+  },
+  {
+   "name": "Glowing law stone",
+   "concept": "A tall stone tablet full of carved laws, every letter filled with glowing red fire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the glowing letters out one by one",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "draws the fire out of the letters into a flask",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Red law library",
+    "Jury room",
+    "Black courthouse front"
+   ],
+   "after": "The stone tablet stands there grey and dark, and nobody can read its laws any more."
+  },
+  {
+   "name": "Cart of seized cider",
+   "concept": "A handcart with six small barrels of cider, a number and a big black seal on every one, as evidence for the court.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes a drop from each barrel and rolls off the good ones",
+     "Work"
+    ],
+    [
+     "Lore",
+     "finds the law that gives forgotten evidence to whoever finds it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Cage lift cellar",
+    "Black courthouse front"
+   ],
+   "after": "There is only one leaking barrel left on the handcart."
+  },
+  {
+   "name": "Owl in a wig",
+   "concept": "A fat brown owl in a small white judge's wig on a perch, with a heavy golden chain of office around its neck.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "bows to it politely, and it bows back until the chain slides off",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "sneaks up while it blinks and lifts the chain off",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Red law library",
+    "Judges' wig room"
+   ],
+   "after": "The owl sits on its perch with its wig over one eye, and the golden chain is gone."
+  },
+  {
+   "name": "Giant steamed pudding",
+   "concept": "A steaming brown pudding as big as a barrel on a silver dish, with cherries on top and a jug of yellow sauce.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "warms up the sauce and serves everyone a huge plateful",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "orders two helpings and an hour's rest for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Judges' dining room",
+    "Jury room"
+   ],
+   "after": "There is only a puddle of yellow sauce left on the silver dish."
+  },
+  {
+   "name": "Desk of arrest papers",
+   "concept": "A small desk with a big arrest paper, still without a name, beside a candle and a stick of red wax.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "fills in the names of the next guards and seals it",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "writes in the next guards and stamps it with a seal cut from a potato",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Lawyers' wooden booths",
+    "Hall of the broken clock"
+   ],
+   "after": "The arrest paper is filled in and has a fat, shiny red seal, ready for the next guards."
+  },
+  {
+   "name": "Basket of burning files",
+   "concept": "An iron basket full of burning files, hissing and throwing red sparks and glowing scraps far around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "lets a short, heavy rain fall on it",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "covers it with a thick cap of snow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Black courthouse front",
+    "Stone hammer square"
+   ],
+   "after": "The iron basket is full of wet black ashes, and a thin thread of smoke rises from it."
+  },
+  {
+   "name": "Devil lawyer",
+   "concept": "A thin red devil in a black gown with a long list of charges, one finger raised to call for more guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "hisses at him to be quiet in court",
+     "Angry"
+    ],
+    [
+     "Negotiation",
+     "asks him what he charges for being silent, and pays it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Stone hammer square",
+    "Jury room",
+    "Hall of the accused"
+   ],
+   "after": "He holds a finger to his lips and has rolled up his long list."
+  },
+  {
+   "name": "Blindfolded stone lady",
+   "concept": "A living stone statue of a blindfolded woman, swinging a real sword wildly around her and hitting everything but the guilty.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through the knot of her blindfold from far off",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "fills her stone heart with holy light, and she pulls off the blindfold",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Judges' wig room",
+    "Stone hammer square",
+    "Hall of the accused"
+   ],
+   "after": "She stands still without her blindfold, the sword lowered, and looks rather embarrassed."
+  },
+  {
+   "name": "Fallen stone hammer",
+   "concept": "A judge's hammer of black stone, as long as a wagon, lying right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "finds the crack in its handle and splits it in two",
+     "Work"
+    ],
+    [
+     "Magic",
+     "breaks it in two with a thunderclap",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Cage lift cellar",
+    "Hall of the accused",
+    "Black courthouse front"
+   ],
+   "after": "The hammer lies there in two halves, with a wide gap between them."
+  }
+ ]
+}

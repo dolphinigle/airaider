@@ -1,0 +1,460 @@
+{
+ "location": "The great warship",
+ "enemy": "Southern Isles",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Landing raft",
+   "concept": "A wide raft at the foot of a warship's towering red side, with three rows of cannon mouths and a rope ladder above it.",
+   "ground": "Wet tarred planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Main deck",
+   "concept": "The broad main deck of a warship, with the feet of two masts as thick as towers, coiled ropes and rows of red buckets.",
+   "ground": "Scrubbed white planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "ship's deck"
+  },
+  {
+   "name": "Swinging table deck",
+   "concept": "A low crew's deck where long dining tables hang on ropes from the beams, with tin plates and lanterns swaying over them.",
+   "ground": "Worn oak planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden lion gun deck",
+   "concept": "A long red hall below deck, where two dozen bronze lions with cannon mouths stare out through square windows at the sea.",
+   "ground": "Red painted planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "gun deck"
+  },
+  {
+   "name": "Fire pot store",
+   "concept": "A small dark room lined with copper, where hundreds of round clay fire pots lie on racks in beds of straw.",
+   "ground": "Copper-covered floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Officers' corridor",
+   "concept": "A narrow, elegant corridor with a row of small blue doors, each with a brass porthole and a golden lamp beside it.",
+   "ground": "A blue striped carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bottom of the ship",
+   "concept": "The deepest hold of the ship, with huge curved beams, piles of round stones and big water barrels in the shadows.",
+   "ground": "Damp heavy planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Anchor winch deck",
+   "concept": "A half-dark deck around a giant upright winch with twelve long bars, an anchor chain as thick as a person running through it.",
+   "ground": "Rough scraped planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Orange tree deck",
+   "concept": "A small deck at the back of the ship, with orange trees in white tubs and a golden railing above the sea.",
+   "ground": "Polished brown planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rope forest",
+   "concept": "A wide round platform high up on a mast, between hundreds of ropes, rope ladders and white sails like walls.",
+   "ground": "Bare round platform boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "crow's nest or rigging"
+  },
+  {
+   "name": "Admiral's golden hall",
+   "concept": "A splendid hall at the back of the ship, with a curved wall of windows, golden sea gods and a table set for a feast.",
+   "ground": "Shining dark parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Golden sea horse bow",
+   "concept": "The front deck of the ship, below the back of a rearing golden sea horse as big as a house.",
+   "ground": "Broad white planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Mast with gold coins",
+   "concept": "A thick piece of old mast standing upright, with a dozen gold coins nailed all over it as prizes for brave sailors.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the nails out with pincers",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the coins out of the wood with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Main deck",
+    "Anchor winch deck"
+   ],
+   "after": "The piece of mast stands there with nothing but small holes all over it."
+  },
+  {
+   "name": "Fish cannon with box",
+   "concept": "A stubby cannon shaped like a fat bronze fish, with a small locked box stuck fast in its wide open mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the box out with a tiny pinch of powder",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "pulls the box out with one foot against the cannon",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bottom of the ship",
+    "Anchor winch deck"
+   ],
+   "after": "The bronze fish gapes with an empty mouth."
+  },
+  {
+   "name": "Hungry mutineer",
+   "concept": "A broad-shouldered orc woman sitting with her ankles in irons on a long bar, for asking for biscuits without worms.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "strikes the irons open with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the lock of the irons",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Bottom of the ship",
+    "Golden lion gun deck"
+   ],
+   "after": "She stands beside the open irons, stretching her legs and grinning.",
+   "classic": "mutineer"
+  },
+  {
+   "name": "Officer at the cake",
+   "concept": "A woman in a blue officer's coat, secretly eating the admiral's birthday cake off its little table with both hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "shouts \"Attention!\" like the admiral, and she stands stiff while she is put in irons",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she drops the cake and holds out her hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Swinging table deck",
+    "Officers' corridor"
+   ],
+   "after": "She sits beside the ruined cake with cream on her nose, her wrists in irons and a cannonball chained to her ankle."
+  },
+  {
+   "name": "Blue mast fire",
+   "concept": "The broken top of a mast stuck in a heap of rope, with blue flames dancing on it that burn nothing.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "catches the blue flames in a bottle",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calls the flames down, for they are the lamps of lost sailors",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Rope forest",
+    "Landing raft"
+   ],
+   "after": "The top of the mast is plain dark wood without a single flame."
+  },
+  {
+   "name": "Net of red cheeses",
+   "concept": "A big rope net full of round red cheeses on a low wooden pallet, with a hole at its bottom.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "knocks on every cheese and packs up the ripe ones",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "mends the hole and makes two carrying bags out of the net",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Landing raft",
+    "Bottom of the ship"
+   ],
+   "after": "The pallet is bare except for one cheese with a bite in it."
+  },
+  {
+   "name": "Ruby ship's lantern",
+   "concept": "A great golden ship's lantern as tall as a person, taken down for cleaning, with windows cut from red rubies.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "unscrews the frame and takes the ruby windows out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "bends the little hooks aside and slips the rubies out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Officers' corridor",
+    "Orange tree deck"
+   ],
+   "after": "The golden frame of the lantern stands there with empty windows."
+  },
+  {
+   "name": "Bored ship's doctor",
+   "concept": "An elf man in a white apron, his chin on his hands behind a table of bandages, for nobody has been hurt for weeks.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "tells of some difficult wounds, and he treats everyone with delight",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "asks him to be the squad's own doctor for an hour, and he jumps at the chance",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Golden lion gun deck",
+    "Swinging table deck"
+   ],
+   "after": "He stands behind his empty table with rolled-up sleeves and a happy smile."
+  },
+  {
+   "name": "Rack of pistols",
+   "concept": "A wooden rack with a row of pistols, all loaded with powder and shot, ready for the whole crew.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "wets the powder in every barrel, so that no shot will go off",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "drops something into every barrel that turns the powder to paste",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Fire pot store",
+    "Officers' corridor"
+   ],
+   "after": "The pistols stand there useless, with wet grey paste dripping out of every barrel."
+  },
+  {
+   "name": "Gunpowder barrel",
+   "concept": "A red gunpowder barrel with a flame painted on it, a long fuse wound twice around it and already burning at its end.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "pours the crew's soup over the fuse",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts the burning end off with one quick stroke",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Main deck",
+    "Fire pot store"
+   ],
+   "after": "The barrel stands there quietly, and the end of its fuse is black and dead.",
+   "classic": "gunpowder barrel with a burning fuse"
+  },
+  {
+   "name": "Lookout with a telescope",
+   "concept": "A catfolk man on a tall stool, peering through a long telescope with a whistle between his teeth, ready to give the alarm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "secretly paints an empty sea on the glass of his telescope",
+     "Work"
+    ],
+    [
+     "Lore",
+     "tells him one old sea story after another until he forgets to look",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rope forest",
+    "Orange tree deck"
+   ],
+   "after": "He leans back on his stool with a contented smile, the whistle hanging on its string around his neck."
+  },
+  {
+   "name": "Shark in a barrel",
+   "concept": "A big open water barrel with the head of a grey shark sticking out of it, snapping at everyone who comes near.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "rubs its nose until it falls asleep, then ties its jaws",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds its jaws shut and ties them with a rope",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Swinging table deck",
+    "Landing raft"
+   ],
+   "after": "It rests its chin on the edge of the barrel with closed eyes and a rope around its jaws."
+  },
+  {
+   "name": "Sailor with a mop",
+   "concept": "A stern dragonkin woman with a mop and a bucket, letting nobody with dirty boots walk over her freshly scrubbed deck.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews soft cloth slippers for everybody's boots",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "praises her shining deck and promises to walk on tiptoe",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Main deck",
+    "Anchor winch deck",
+    "Officers' corridor"
+   ],
+   "after": "She steps aside with the mop over her shoulder and waves everybody past."
+  }
+ ]
+}

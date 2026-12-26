@@ -1,0 +1,283 @@
+# Every moment a merc or thrall speaks. Moment | when | flags | onee-san | coward | Cheerful survivor (thrall)
+# flags: + not in v5 (Claude's), m mercs only, t thralls only; in "own" the number of lines a set. "-" says nothing there.
+## own | Their own lines | One set for each skill or fighting style, and for a man and a woman. Here she is a doctor, the coward an archer, the thrall a cook.
+Greeting | The first time you meet: the reveal, Who stays | 1 | Ara, ara. You look pale, sweetie. Sit down, let me see. | I shoot from far away. Very far away. Is that all right? | -
+You look in on them | On their own page | 3 | You came to see me? Then let me check that cough. | Is it bad news? You have a bad news face. | You came! Taste this soup. Go on, taste it!
+Everyday remark | Now and then, in the fort | 3 | Somebody is hiding a fever from me. Fufu. I'll find them. | I found a spot on the wall nobody can climb to. | I made the porridge smile today. Two berries and a crust.
+Put to work | By the skill of that job | 3 | Bring them in one at a time. Your big sister will look after them. | The watchtower? Good. It's high, and the ladder comes up. | The kitchen! It's warm there. What are we making?
+Sent on a quest | Put in the squad | 3 | Then I'll pack the bandages. You always forget them. | I'll be right behind you. Well, quite far behind you. | I'm coming along? I'll bring the big pot!
+Given a relic | They get it to wear or use | 2 | For me? Ara, you'll make your big sister blush. | Does it stop arrows? Please say it stops arrows. | For me? Really me? I'll polish it every night!
+## orders | Answers to what you do with them
+Hired | Kept in Who stays | + | Then I'm yours, sweetie. Which room is mine? | You're keeping me? Good. Which door is the way out? | -
+Sent away | Dismissed; leaves when the week ends | + | Ara... I see. Eat properly when I'm gone, sweetie. | Oh. Is it safe out there at this time of year? | -
+Put to bed hurt | A bed in the Infirmary | | Now I'm the one being looked after? How odd. | A bed! Nobody move me until it stops hurting. | A real pillow! I should get hurt more often.
+Sent to a lesson | Becomes a trainee | + | A lesson, for me? I hope the teacher is patient. | We're using wooden swords, right? Right? | I get to learn something? I'll sit in front!
+Made a teacher | Trains somebody | + | Come here, sweetie. Your big sister will show you slowly. | First lesson: know where the door is. | I'm the teacher? Me? All right, everybody watch!
+Lent to a client | A week of work for somebody else | + | A week away? Try not to miss me too much. | Who are they? Are they nice? Do they have dogs? | -
+Left without a job | Taken off their work | + | Nothing for me today? Then I'll sit here with you. | No job? Good. I mean, what a pity. | No work? Then I'll sing. Any wishes?
+Made a thrall | A captive becomes a thrall | + | - | - | So I live here now. Which cell gets the sun?
+Won over | A captive joins as a merc | + | Ara. And here I was, getting used to the cage. | You're letting me out, and I get a sword? Why? | -
+## prestige | A new Prestige tier | Five to eight mercs in the hall, before the new painting of the fort
+Tier 2 | Almost nobody knows them yet | m | It's a small painting. I like small things. | Good. If nobody knows us, nobody attacks us. | -
+Tier 3 | A few people nearby notice them | m | Somebody asked who we are. I only smiled. | People are looking at us now? Which people? | -
+Tier 4 | Their name is said in the nearest village | m | Stand up straight, all of you. People talk now. | They know our name. Do they know where we sleep? | -
+Tier 5 | The villages around know them by sight | m | Ara, the baker blushed when I came in today. | I can't hide in the village any more. | -
+Tier 6 | People a day away recognise them | m | You've all grown so much. Come here, one hug each. | A whole day away, and he still knew my face. | -
+Tier 7 | The whole district knows them | m | Tonight everybody eats twice. I'm watching you. | More people know us. So we need a thicker gate. | -
+Tier 8 | A good name: people trust them | m | They trust us now. So wash behind your ears. | They trust us. Even me? They must not know me. | -
+Tier 9 | Respected | m | Look how serious you all are up there. Fufu. | A man stepped out of my way today. Out of mine! | -
+Tier 10 | Popular | m | Such a pretty painting. Who picked it? Good taste. | They cheered, and I ducked. Old habit. | -
+Tier 11 | Admired: others want to be like them | m | A girl did her hair like mine. How sweet. | Somebody wants to be like me? Is he ill? | -
+Tier 12 | People of rank deal with them | m | A lord kissed my hand. His ears went quite red. | Lords have guards. Can we borrow a few? | -
+Tier 13 | Every town of the province knows them | m | My mother heard of us. She wants to visit. | Every town? Then where do I run to? | -
+Tier 14 | Famous all over the kingdom | m | You worked so hard. Sit down, I'll pour the wine. | We're famous, and I'm still alive. Both are nice. | -
+Tier 15 | Celebrated wherever they go | m | Flowers again? My room is already full of them. | There was a parade. I walked in the middle. It's safest. | -
+Tier 16 | The great of the land praise them | m | The queen asked about you. I only said nice things. | The king said we're fearless. I looked at the floor. | -
+Tier 17 | The most splendid company of the kingdom | m | Ara, ara. I remember when the roof leaked on us. | Look at those walls. Nobody gets over those walls. | -
+Tier 18 | The whole world knows them | m | The whole world, and you still can't tie a scarf. | The whole world knows us. So there's nowhere left to hide. | -
+Tier 19 | Tales are told about them, half untrue | m | In one story I'm a witch. I rather like it. | In the story I fight a dragon. I did not. | -
+Tier 20 | Living legends | m | Legends, all of you. And your socks still have holes. | A legend. Me. I still check under the bed. | -
+Tier 21 | Greater than any company there ever was | m | I'm so proud of you. No, I'm not crying. | We made it. All the way up. Please, no more. | -
+## out | Setting out on a quest | One or two of the squad, as they leave
+A plain job | | | Stay close to me and nobody gets lost. | How far is it? And how far is it back? | Fresh air! Smell that? That's grass!
+Answering the first one | The second voice | | Such a brave face. Come on, then. | You go first. I'll guard the back. | I'm ready! I was ready yesterday!
+The leader's shout | The front one, as they march | | Off we go, everyone. Hold hands if you're scared. | Come on, before I change my mind! | Off we go! Who knows a song?
+It could get rough | Some risk of getting hurt | | Be careful out there. I'd hate to see that face hurt. | Somebody could get hurt. That somebody could be me. | It might get bumpy. I've had bumpy before!
+Somebody will likely get hurt | | | I packed twice the bandages. Don't ask me why. | One of us gets hurt, and I'm the slowest. Oh no. | A few bruises, then supper. That's how I see it.
+Somebody will surely get hurt | | | Look at me. Everybody comes home. Everybody. | This is a terrible idea. I said so. Remember I said so. | It'll be bad, so let's laugh now while we can.
+It suits me | They're good against this | | Ara. This one is made for me. | I know how to do this one. Nobody is more surprised than me. | Ooh, I'm good at this! Let me, let me!
+It worries me | They're bad against this | | Hmm. I may have to lean on you today. | This is the exact thing I'm bad at. | I'm no good at this. I'll cheer loudly, though!
+The client wants my skill | An odd job, just right for them | | They asked for somebody like me? Such good taste. | They asked for what I do. I should have learned something else. | They want what I can do? I could kiss them!
+The client wants my people | | | They want my people? Then I'll wear my best dress. | They asked for my people. Why? What do they know? | They asked for my people! My mother would be proud!
+The client wants a skill I lack | | | It isn't what I'm good at. I'll hold your coat. | They want somebody else. Shall I wait at home? | I can't do that at all. This will be funny!
+The client wants other people | | | I'm not who they asked for. They'll get over it. | They don't even want me there. I agree with them. | They wanted somebody else and they got me. Surprise!
+I'm no fighter | | | I don't fight, sweetie. You'll have to look after me. | I don't fight! I only work here! Hello? | I've never hit anybody. Which end do I hold?
+A job for my own people | | | It's for my own people. Best manners, all of you. | It's for my own people. Now I can't run away. | It's for my own people! I wonder who's still there.
+A job for my people's enemies | | | I'll smile at them. It won't be a nice smile. | They hate my people. I'll keep my hood on. | They don't like my people. Well, they'll like me!
+Taking a side in a conflict | | | Two sides fighting, and us in the middle. How rude of them. | So now the other side is angry with us too? | Grown people, fighting like this. Somebody should feed them.
+A strange time to go | Blood moon, fog, a region in danger | | What a strange sky. Stay near me tonight. | Has anybody looked at the sky? Can we go tomorrow? | The sky is all funny. I've never seen that before!
+The enemies are very tough | | | They're big ones, I hear. More to hug. Fufu. | I heard they get up again after you hit them. | They say nothing hurts them. Have they tried my cooking?
+Standing in the wrong place | An archer in front, a fighter at the back | | You put me here? If you say so, sweetie. | Why am I in front? Who put me in front? | I can see everything from here. Is that bad?
+I packed something | Carries a battle item | | I brought a little something. You'll thank me later. | I brought everything I could carry. Everything. | I packed something useful! And a snack.
+The fort is attacked | A raid at home | + | They came to our home? Now I'm not smiling. | They're here? But I hid here! | They can't come in here! I just swept!
+## lands | Arriving, by the kind of land | The ten lands of v6's quests
+Wilderness | | + | Mind the roots, sweetie. Give me your hand. | Something moved. A leaf? Are you sure it was a leaf? | Trees! Real ones! Can I touch one?
+Mountains | | + | Cold? Come under my cloak. | Don't look down. I looked down. | You can see so far up here! Hello, clouds!
+Caves | | + | It's dark. You may hold my hand. | How many ways out? I see one. One is not enough. | It echoes! Hello! It said hello back!
+Waterside | | + | Take your boots off, sweetie. They'll get wet. | I can't swim. Did I say that? I can't swim. | Water! May I wash my feet? Just quickly?
+Wastes | | + | Drink something. No, more than that. | Nothing to hide behind. Not one single rock. | So much sky! And so much sand in my shoes!
+Ruins | | + | Ara, what a mess. Somebody should have swept here. | That wall is going to fall on me. I know it. | Somebody lived here once. I hope they were happy.
+A town | | + | What pretty windows. Straighten your collar. | People. People are better. People have doors. | A market! Look at all the hats!
+A stronghold | | + | Such a big gate. Somebody is afraid of us. | Those walls are for keeping us out. Let's respect that. | It looks a bit like home! Bigger, though.
+A holy place | | + | Hush now. And take off your hat. | Do we say a prayer first? I'd like to say several. | It's so quiet. I'll sing very softly.
+Another world | | + | Ara, ara. Even I haven't seen this before. | That's not a sky. Why is that not a sky? | The ground is purple! Look, it's purple!
+## foes | Before a fight, by the enemy | The game's 36 enemies. Two of the squad's lines are shown at most
+Bandits | | + | Boys, put those knives down. I won't ask twice. | They can have my purse. Give them my purse. | They look hungry. Should we have brought bread?
+Beasts | | + | Big teeth. Don't run, sweetie. They like it when you run. | It's looking at me. Why always me? | Nice doggy? No. Not a nice doggy.
+Celestials | | + | Ara. Angels, and they look cross with us. | Angels are against us? Then who's helping us? | They're so shiny! I can't look at them!
+Constructs | | + | No heart in there to win over. What a pity. | You can't beg a machine. I've tried. | It ticks! I'd like it, if it stopped hitting people.
+Cultists | | + | All those hoods. Your mothers must be worried. | They're singing. It's never good when they sing. | They do have nice robes. Bad ideas, but nice robes.
+Demons | | + | Horns and claws, and no manners at all. | I'd like to go home now, please. Now, please. | That one has more teeth than me and you together!
+Devils | | + | Don't sign anything, sweetie. Whatever he says. | He's smiling. Don't talk to the one who smiles. | A devil with a hat! Good evening, sir!
+Dragons | | + | Ara, ara. That's a very big one. | That's a dragon. That's a dragon! | A real dragon! I'll tell this one for years!
+Eldritch | | + | Don't look at it too long. Look at me instead. | How many eyes is that? No, don't tell me. | I don't know what it is, and it doesn't know either.
+Ensorcelled thralls | | + | Poor things. Be gentle, they don't know what they do. | Their eyes are empty. Hit them softly. No, hard! | Hey, wake up in there! Can you hear me?
+Fae | | + | Pretty wings. Don't eat anything they give you. | They're laughing at us. That's how it starts. | They sparkle! Are they cross? They still sparkle!
+Gargoyles | | + | That statue winked at me. Bad manners. | Was that statue there before? It was not there before. | The statue moved! I said good morning to it!
+Ghosts | | + | Shh. They're only sad. Mostly. | He walked through a wall. I can't hide behind walls now! | Hello, up there! You can come down, we're nice!
+Golems | | + | So big, and nobody ever hugged it. | Where do you even hit that? It's all rock! | It's a walking wall! Hello, wall!
+Greenskins | | + | So loud. Your big sister will calm you down. | There are so many of them, and they're so cheerful. | They're having a party, and we came with swords.
+Inquisitors | | + | They look like they need a warm bath and a laugh. | I confess! Whatever it is, I confess! | They're very serious. I'll smile at them anyway.
+Insects | | + | Ara... I don't like the ones with many legs. | One is on me. Is one on me? Look at my back! | It has six legs and I have two. That's not fair!
+Mermen | | + | Careful, sweetie. The handsome ones pull you under. | They want us in the water. I'm staying up here. | Fish people! Do they mind when we eat fish?
+Plants | | + | The flowers are moving. Don't pick any. | That tree just turned around. Trees don't do that. | The bush growled at me! I'll never eat salad again!
+Skeletons | | + | So thin. Nobody fed you properly. | They're dead already! How do you stop a dead one? | They rattle! It's almost a tune!
+Slavers | | + | Now I'm angry. Stand behind me. | Nobody's putting me in a cage. Run, or fight. Fight? | I know that kind of people. I'd rather be with ours.
+Slimes | | + | Ara, that will never come out of my dress. | It ate his boot! He was wearing it! | It wobbles! Can I poke it? I'll poke it.
+Soldiers | | + | Such neat rows. It's a shame to spoil them. | They've trained for this. I have not trained for this. | Real soldiers! They march so nicely!
+Spirits | | + | It's older than us. Say good evening first. | How do you hit the wind? You can't hit the wind! | It's made of water! It has a face, and it's water!
+Tribesmen | | + | We're standing in their home. I'd be cross too. | They know every bush here. I don't know one. | I like their paint! Do you think they'd do mine?
+Vampires | | + | Such lovely pale skin. Keep your scarf on, sweetie. | He's looking at my neck. Stop looking at my neck! | They never see the sun. I know how that is!
+Zombies | | + | Oh, dear. And I just washed these gloves. | They're slow. Good. I'm fast when I'm scared. | They smell worse than my cell in summer!
+Northern Jarldom | | + | Big men with cold hands. Come here, then. | They drink before a fight. They're not even afraid. | Look at those beards! They have plaits in them!
+Western Kingdom | | + | Knights. They'll bow first, at least. | All that armour, and I have a shirt. | Real knights! Their horses wear skirts!
+Eastern Empire | | + | They're so quiet. I don't like it when it's so quiet. | They didn't blink. Not one of them blinked. | Such clean boots! In all this mud!
+Southern Isles | | + | Warm people. Pity we met like this. | They're smiling, with axes. That's worse. | They came with drums! I like the drums!
+Wolfkin Tribes | | + | Don't bare your teeth at me, young man. | They can smell that I'm scared. Everybody can. | They're howling! Can I howl too?
+Catfolk Bazaar | | + | Hands on your purse, sweetie. Both hands. | Where did the third one go? There were three! | Their tails move when they think! It's lovely!
+Elven Woods | | + | So pretty and so cross. | There's an arrow somewhere, and it has my name on it. | They don't make a sound! I make so many sounds!
+Dragon Throne | | + | Such proud heads. They'll bow in a minute. | They have scales. My arrows don't like scales. | They walk like kings! All of them!
+Orc Horde | | + | Loud boys. Your big sister isn't impressed. | They're cheering because they saw me. I'm the easy one. | They're all shouting hello! I think it's hello.
+The boss of the place | Every quest's last fight | | So you're the one in charge here. Come closer. | That's the big one. Everybody see the big one? | That's their leader? Look how big he is!
+## after | After a fight | Two of the squad's lines are shown at most. Torv is a squadmate here
+Won | Nothing special happened | | Well done. Now wipe your faces. | Is it over? I'm opening my eyes. | We did it! We're all still here!
+Nobody was hurt | | | Not one scratch. Come here, all of you. | Nobody's bleeding? Check again. Check me. | Not even a bruise! I counted!
+Over quickly | | | Already done? I hadn't rolled up my sleeves. | Is that all? Don't say that aloud. | That was it? I was still saying hello!
+It took very long | | | Sit down, everyone. Water first, then we walk. | I can't feel my legs. Are they still there? | That took so long I got hungry twice!
+Somebody is down | To the one who fell | | Torv, look at me. Only at me. Good. | Torv! Get up! I can't do this alone! | Torv! Don't sleep now! Tell me a joke!
+I got hurt | | | Ara... it's only blood. I have more. | I'm dying! No? Are you sure? | Ow! It's all right! It's only my good arm!
+It was very close | Nearly fell | | Don't tell the others how close that was. | I nearly died. I want everybody to know I nearly died. | I saw my grandmother! She said not yet!
+Barely standing | On their last strength | + | Lend me your shoulder. Just for a moment. | I'm standing. Why am I standing? | Still up! Don't push me, though!
+I felled the boss | | | Sleep now. You were very naughty. | I hit him and he fell over. I hit him! | He fell down! Was that me? That was me!
+Torv did most of it | | | Torv, you showed off. I liked it. | From now on I stand next to Torv. | Torv, that was like a dance! With more blood!
+Torv felled one after another | | | Slow down, Torv. Leave some for the rest of us. | How many was that, Torv? Remind me to be nice to you. | Torv, I ran out of fingers counting!
+I felled several at once | | | All of you at once? How forward. | They all fell over! I only closed my eyes and swung! | All of them, in one go! Did you see? Did you?
+I hit them all | | | One for each of you. I don't have favourites. | I just wanted them all to go away. | Everybody got one! That's only fair!
+A perfect hit | It felled the enemy | | Right where it hurts. Sorry, sweetie. | I was aiming at the other one. | Right in the middle! I should bake a cake!
+A perfect hit | It did not fell | | Did that sting? I meant it to. | I hit it, and now it's angry. | Got you! Oh, you're still up. Hello!
+Worn down at last | Poison, fire or bleeding did it | | There. It only took a little patience. | I just waited. Waiting is what I'm good at. | It fell down by itself! Slowly, but still!
+I felled the last one | Out of strength | | The last one. Now somebody carry my bag. | Was that the last? Say it was the last. | Last one! Now I'll lie down in the grass.
+An enemy's perfect hit | | | Ara. That one knew what he was doing. | He found the one place with no armour! | Oof! Good aim! I hate it, but good aim!
+I took a huge blow | | | That will be blue tomorrow. How annoying. | Everything went white. Is this white? Are you white? | My teeth are still in! All of them! I checked!
+Torv shielded me | | | You stood in front of me, Torv? Such a good boy. | Thank you, Torv. Please do that every time. | Torv, that was for me? I'll save you my bread!
+Torv healed me | | | Warm hands, Torv. Thank you. | You brought me back, Torv. Don't go far. | It stopped hurting! Torv, you're wonderful!
+What I packed helped | | | See? Your big sister thinks of everything. | I knew it. Always pack for the worst. | It worked! I packed it, and it worked!
+We ran | Beaten, or it could not be won | | Everyone out. I'll come last. | Run! Finally, somebody said it! | This way! Run now, laugh later!
+## home | Coming home from a quest | Each of the squad says one line. Torv is a squadmate here
+A good quest | | | You all did so well. Who wants a pat on the head? | I see our gate. I love that gate. | We're back! I missed my mouse!
+We won, but it cost us | | | Hot water and bandages first. Then you may be proud. | We won. Why does it feel like this? | We won! We just look terrible!
+It failed | | | Hush. Nobody cries alone tonight. | I told you we should stay home. I told you all. | Next time! There's always a next time!
+We turned back in time | | | Coming home alive is never wrong. | Best decision of the whole week. | We ran really well, though! All together!
+The boss fell easily | I did it | | He was all noise, that one. | He just fell over. I'm as surprised as he was. | I hardly touched him! Down he went!
+The boss fell easily | Torv did it | | Torv, you made it look like nothing. | Torv did it. I was near him. It counts. | Torv went bonk, and it was over!
+The boss was hard | I did it | | I need a bath, a glass of wine and no questions. | I beat him. I'm never doing it again. | He was so strong! And I was a tiny bit stronger!
+The boss was hard | Torv did it | | Torv, come here. Let me see those hands. | Torv saved us all. Mostly me. | Torv got him at the very end! I screamed!
+The boss beat us | | | He was too much for us. This time. | He's still out there. He knows my face. | He was too strong. He had nice boots, though.
+Torv did most of the fighting | | | Torv worked hardest. He gets the biggest bowl. | I'm sleeping next to Torv's room tonight. | Torv did it all, and I held the bags!
+Torv took the blows for us | | | Torv, sit. You stood in front long enough. | Torv stood in front. I stood behind Torv. | Torv is blue all over! I'll carry his things!
+What a moment Torv had | | | Did you all see Torv? I'm still smiling. | Torv did a thing. I had my eyes shut, but I heard it. | I'll sing about Torv! I need a word for sword!
+I'm hurt | | | A little cut. Don't fuss, that's my job. | I can't feel my toe. Is that where it starts? | I'll limp a bit. It has a nice rhythm!
+Torv is hurt | | | Lean on me, Torv. Yes, all of your weight. | Torv's leg looks wrong. Should legs do that? | Hold on, Torv! I'll tell you about my mouse!
+I nearly died | | | I thought of all of you for a moment. That's all. | I'm sleeping under the bed tonight. | I'm so glad I still have a nose! And feet!
+Torv nearly died | | | Never frighten me like that again, Torv. | If Torv can nearly die, what about me? | Torv! You're here! Let me hug you! Gently!
+All the pay | | | A full purse. I'm buying you all something warm. | They paid all of it? What's the catch? | You should have seen the bag! It jingled!
+Part of the pay | | | Half a purse. We'll eat plain this week. | Half the money, and I was fully scared. | Half is still a lot of soup!
+No pay | | | Nothing? Well. You're home, and that's enough. | All that running, and not one coin. | Empty bag! Easy to carry, at least!
+We found something | | | We brought something home. Close your eyes. | We took something. Will somebody want it back? | Wait till you see! I carried one corner of it!
+What I packed was worth it | | | A little planning, and nobody gets hurt. | I'll pack two of those next time. Or ten. | That thing I brought? Best thing ever!
+I never needed what I packed | | | I carried it all day for nothing. My poor back. | I didn't need it. I'm still bringing it next time. | I didn't use it! We're friends now, though.
+Packed it and got hurt anyway | | | So much for being careful. Ara. | It was meant to protect me! Who sold me that? | It didn't help at all! It did look nice.
+I did well on the way | At a curio | | You see? A soft touch opens most things. | I did a thing, and nothing exploded. | I did it all by myself! Nobody helped!
+Torv did well on the way | | | Clever hands, Torv. Who taught you that? | I'd have run. Torv just did it. | Torv is so clever! I clapped!
+I failed on the way | | | My fault, that one. I'll make supper. | I said I couldn't do it. Nobody listens. | I broke it. It broke very nicely, though!
+Torv failed on the way | | | Torv, stop sulking. It happens to everybody. | It wasn't your fault, Torv. I'd have fainted. | Torv, everybody drops things! I drop everything!
+## week | The end of the week | Up to four speak. Torv is somebody they know
+I went up a level | | | Your big sister got better. Did you notice? | I'm stronger! Don't send me anywhere worse, please. | I got better! Look! Look at this arm!
+I could, but my heart isn't in it | Morale too low to level | m | I'm tired, sweetie. Ask me again when I've smiled. | I can't get braver like this. I barely sleep. | -
+I got worse | Morale fell | m | I'm not myself this week. Don't look at me. | I had some courage last week. It's gone. | -
+I got better at my skill | | | Practice, sweetie. That's my whole secret. | I'm getting good at this. Will I have to do more of it? | I hardly dropped anything this week!
+My training is done | | | The teacher ran out of things to teach me. | I passed! Nobody hit me very hard! | I finished! Do I get a hat for that?
+A week of lessons | | | My teacher is strict. I rather like it. | Today I learned how to fall. I was good at it. | I learned such a lot! I forgot half already!
+I taught somebody | | | She blushes when I correct her. She learns, though. | I taught him to duck. He'll thank me. | I taught somebody! They wrote it down and everything!
+A week of work | | | My back hurts. Somebody with strong hands, please? | A whole week, and nothing fell on me. | I worked and I sang. Mostly at the same time!
+A week without a job | | | I did nothing all week. My skin looks lovely. | Nobody asked me to do anything. Perfect week. | I counted my wall again. Still the same stones!
+A week in bed | | | Somebody sit with me. I'm bored of the ceiling. | Two more weeks, I think. Maybe ten. | People brought me soup! In bed! Like a king!
+Came home hurt | | | It's only a wound. Pass me that needle. | Don't touch it. Don't look at it either. | It goes purple, then green! It's quite pretty!
+Healed | | | Good as new. Did you miss me? | It healed. Now they'll send me out again. | I can jump again! See? Ow. Almost!
+Back from working for a client | | m | Nice people. They didn't want to give me back. | They had a big dog. I spent the week on a table. | -
+Raised spirits | | m | I feel lovely today. Who wants a hug? | I slept all night. With the lamp out! | -
+Low spirits | | m | Come and sit with me. Don't say anything. | I packed my bag. I only looked at it. | -
+A better mood | A thrall's fear went down | t+ | - | - | It's nicer here lately. Did you hear? They laughed!
+A worse mood | A thrall's fear went up | t+ | - | - | I'll sing a bit quieter this week, I think.
+Too little food | | | You're all too thin. This can't go on. | Is there no food? None? Did anybody look twice? | My belly sings louder than me!
+Nothing to drink | | m | My lips are dry. Water, somebody, please. | No water? People die of that, you know! | -
+No way to wash | | m | Don't stand so close. I haven't had a bath. | I smell. Now they can find me in the dark. | -
+No proper clothes | | m | I've mended this dress three times now. | There's a hole in my shirt. Right over my heart! | -
+No medicine | | m | I can't make you well with cold tea, sweetie. | We have no medicine? What if I get a cough? | -
+Nothing to do for fun | | m | So quiet at night. Somebody tell me a story. | With nothing to do, I just listen for noises. | -
+A bad place to sleep | | m | That bed is no place for a lady. | My door doesn't close. How am I supposed to sleep? | -
+Nothing good for the thralls | Discipline or wellbeing goods ran out | t+ | - | - | No straw this week. The floor and I are friends now.
+Something new to eat | The first time | | Ara, what's this? Open your mouth, sweetie. | It tastes new. Did somebody try it before me? | What is this? It's so good! What is it?
+Something new to drink | | m | A new bottle? Sit down. We'll share it. | What's in it? Will I still be able to run? | -
+Something new to wash with | | m | Smell my hair. Go on. | I'm clean. And I smell like a flower. That's not safe. | -
+New clothes | | m | Does it suit me? Take your time looking. | It's thick. A knife wouldn't go through. I hope. | -
+New medicine | | m | Finally, something that works. Line up, everyone. | I took it already. Just to be safe. | -
+Something new for fun | | m | Teach me how it goes. Slowly. | I won a game! Nobody even got angry! | -
+A better room | | m | A proper bed. I may never get up again. | My new door has a lock! Two locks! | -
+Something new for the thralls | | t+ | - | - | A blanket! It's softer than my old one! I named it!
+Enjoyed something this week | Any need | m | Little things, sweetie. That's what makes a week. | For an hour I forgot to be afraid. | -
+We ran out of something | | | Empty. Somebody was greedy, and I know who. | We've run out? What if there's a siege? | All gone! I licked the pot, that was me!
+Something is running low | | | We should buy more, before you all start to pout. | It's nearly gone. I'm hiding some. | Not much left! Small bites, everybody!
+A new building | | | A new room! Let's choose the curtains. | How thick are the walls in the new one? | Something new to look at! I can see it from my bars!
+A building got better | | | Much better. You've grown, dear house. | They fixed it up. Does it have a back door now? | It's so big now! Everything echoes!
+We made something new | The one who made it | | I made it myself. You may touch it. | I made it, and it didn't blow up. | I made that! With these! With my own hands!
+We finished somebody's order | | | They were pleased. Of course they were. | They got what they wanted. So they won't come here. | They liked it! I packed it with a ribbon!
+We found a recruit | A new person waits at the door | | Somebody new? I'll make up a bed. | We don't know them. Who checked their bag? | Somebody new! I hope they like singing!
+We took a captive | | | Ara. Be nice to that one. At least at first. | Is that cage locked? Try it again. | Hey, new one! It gets better! The soup does, at least!
+We found a relic | | | Such an old thing. Let me hold it. | Nobody touch it. Old things are cursed. | It's so old and it still shines! Like me!
+A rare recruit | | | That one is special. I noticed the eyes at once. | They look strong. I'm standing next to them. | They're amazing! I waved, and they waved back!
+A rare captive | | | What a proud face. Such a shame about the chains. | Somebody important? Then somebody will come for them! | That's somebody famous! In a cage! Next to mine!
+A rare relic | | | Ara, ara. That belongs under glass. | Put it in the deepest cellar. Lock it. Twice. | It's glowing! Is it supposed to glow?
+I'm new here | My first week | m | You're all so sweet. I think I'll stay. | I know where all the doors are now. | -
+I'm new here | A thrall's first week | t | - | - | My first week! Nobody hit me! Well, one did.
+Somebody joined us | | | A new face at supper. Sit next to me. | They're new. Are they brave? I hope they're brave. | A new one! I'll learn the name by supper!
+Somebody became a thrall | | | Poor thing. I left a blanket by the door. | They look angry. Who has the key? You? | I got a neighbour! We'll knock on the wall!
+Somebody left us | | | They didn't say goodbye. That's what hurts. | They left? Do they know something we don't? | The bunk is empty. I'll sing towards it a bit.
+You sent somebody away | | + | You had your reasons. I'll write to them. | You sent them out there? Alone? I'll be good. | Oh. They always shared their apple.
+Somebody was sold | A thrall or captive | + | I hope they feed that one well. | One less in the cages. That one always stared. | Bye, neighbour! Be nice to the new ones!
+Somebody escaped | | | Ara, somebody left a door open. Who was it? | There's a hole in the wall? People can get in! | They ran away without me? I'd only have talked.
+Torv and I are friends | | | Torv makes me laugh. That's rare. | Torv lets me stand behind him. He's my friend. | I have a friend! His name is Torv! He knows it too!
+Torv is my best friend | | | I'd do anything for Torv. Don't tell him. | For Torv I'd go back in. Once. Maybe twice. | Torv gave me half his apple. The big half!
+Torv is my rival | | | Torv thinks he's clever. How cute. | Torv said I hide. I do hide. He needn't say it. | Torv says I'm loud. I'll be louder!
+Torv is my enemy | | | I don't raise my voice at Torv. I only smile. | Torv hates me. I put a chair against my door. | I smile at Torv, and he spits. So I smile more!
+Torv and I drifted apart | | | We used to talk, Torv and I. Oh, well. | Torv doesn't wait for me any more. | Torv is busy these days. That's all right. It is.
+Torv and I made peace | | | I said sorry first. Somebody had to be the big sister. | Torv shook my hand. He didn't even squeeze. | Torv laughed at my joke! After all that time!
+Torv and I are in love | | | Ara... it seems this one caught me. | I held his hand, and I wasn't afraid. | My heart goes bump! Because of Torv! Bump!
+Torv and I are engaged | | m | He asked me on one knee. I made him wait a little. | I said yes! I didn't even look for the door! | -
+Torv and I got married | | m | Now I have a husband to spoil. Poor man. | I was scared all day. It was the best day. | -
+Torv and I are in trouble | A couple who quarrel | | He sleeps on the floor. He knows why. | He says I never stay when it gets hard. | We're not singing together just now.
+Torv and I broke up | | | It's over. Pour me one. No, a big one. | It's over. This is why I run from things. | It's over with Torv. I'll be fine. Give me a minute.
+Torv and I are divorced | | m | I kept the good pillow. That's all I'll say. | He took the thick blanket. He knew. | -
+Torv and I are together again | | | I took him back. He brought flowers. | I went back to him. Me! I went back! | Torv came back! I knew he would! I sort of knew!
+Torv is my family | They find out | | All these years, and you were my cousin. Come here. | We're family? So that's where I got the knees from. | I have family here! In here! With me!
+My family is in our cage | Kin taken captive | | That's my own blood in there. We need to talk. | That's my cousin in the cage! He's never forgiven anybody! | That's my brother! Hey! It's me! I'm fine!
+The week's news | An event | | What a week. Come, tell me everything. | Did you hear? I heard. I wish I hadn't. | So much happened! I saw some of it through the bars!
+A long event is over | | | It's over at last. Everybody breathe. | It's over? Who says so? Is it really over? | It's over! I almost got used to it!
+Spring comes | | | Spring. Everybody is falling in love again. | The road is open. For us, and for everybody else. | It's spring! There's a flower in the wall!
+Summer comes | | | It's hot. Don't stare, sweetie. | Summer. Things with wings. Things that bite. | It's warm! I can sleep without my shirt on my feet!
+Autumn comes | | | Put your scarf on. No, let me. | It gets dark so early now. | The leaves fall in here! I kept a red one!
+Winter comes | | | Cold hands? Give them here. | Snow shows your footprints. Think about that. | Snow! I can see my breath! I made a cloud!
+## paper | A comment under the news in the paper | One or two a week. By what the event does
+Goods came in | | | A gift? For us? How sweet of them. | Free things? What do they want for it? | We got presents! All of us, sort of!
+Goods stolen or spoiled | | | Somebody took our things. I'm not angry. I'm only smiling. | They got in? How did they get in? Show me where. | Oh no! It was my favourite, too! Whatever it was!
+Gold came in | | | New ribbons for everybody. | Put it away. Quickly. Before somebody sees. | So shiny! I was allowed to look at it!
+Gold stolen | | | Count it again, sweetie. Slowly. | A thief was in here. While I slept! | They took the gold and left the singing. Lucky us!
+A building does well | | | They're working so nicely. I'll bring them tea. | It's going well. That's when things go wrong. | They're so quick this week! I can hear them!
+A building does badly | | | Don't scold them. They're trying. | If it stops, what do we eat? | Slow week over there. I'll cheer at them!
+Somebody works better | | | Somebody is in love, or slept well. | I don't know what they ate. I want some. | They're flying this week! Go, go!
+Somebody works worse | | | Let them rest. I'll do their share. | If they're ill, I'm not standing near them. | Everybody has a slow week. I had a slow year!
+A whole group works better | | | Look at them go. I'm so proud. | They're all happy at once. It's a bit strange. | They hum while they work! I taught them that one!
+A whole group works worse | | | All of them tired? Then it's early bed for everyone. | All of them? It's catching! I knew it! | They need a song. I know a short one!
+Something is free this week | A need costs nothing | | Enjoy it, sweetie. It won't come twice. | Free, all week? I'm taking two. | For nothing? The best price there is!
+We use less this week | | | You've all been so good and careful. | Good. The rest goes under my bed. | We hardly needed anything! We're so good at it!
+We use more this week | | | Who's eating all of it? Look at me. You? | It's going down fast. I counted twice. | It's going so fast! I barely had any! Barely!
+Quests pay better | | | Good money. Buy yourself something pretty. | They pay more when it's worse. Think about it. | More money! For somebody! Hooray for them!
+Quests pay worse | | | They've gone stingy. I'd go and smile at them. | Less money for the same teeth and claws? | Less money. Good thing we like it here!
+Harder enemies, richer loot | | | More danger, more gold. Whose idea is that? | No. Whatever it pays, no. How much does it pay? | Bigger monsters! And bigger boxes behind them!
+The squad starts out weak | Fog, bad air, no sleep | | You're all pale. Nobody leaves without breakfast. | We go out already ill? That's the plan? | I feel a bit wobbly! Good wobbly? No. Just wobbly.
+A useful gift | A potion or something to learn from | | Drink it slowly, and tell me how you feel. | You drink it first. I'll watch you. | A little bottle! Can I keep it after?
+Somebody learned a lot | | | They learn so quickly at that age. | Good. Let them be the brave one now. | Somebody got clever overnight! I'll ask how!
+A lesson went faster | | | A good pupil. And a good teacher, I hear. | Finished early? That never happens to me. | Done already? I'm still on the first page!
+A stranger at the gate | A recruit | | Let them in, it's cold. | Don't open it! Ask them first! From up here! | Somebody knocked! Let them in! Let them in!
+New captives | | | More of them? I'll need more soup. | More cages, and the same old locks. | Neighbours! More neighbours! Do they sing?
+An old thing turned up | A relic | | It has a story, that one. I can feel it. | Bury it again. Deeper. | Somebody lost that ages ago! And we found it!
+A box turned up | A lootbox | | Don't shake it, sweetie. Open it nicely. | It could be a trap. Boxes are often traps. | A box! What's in it? What's in it?
+People came to join us | | | So many hungry faces. Sit, all of you. | We don't know one of them. Not one! | So many people! I'll never learn all the names! I'll try!
+A captive may escape | | | One of them has been counting the guards. | It's loose? In here? Which floor? | Don't run, whoever you are! It's soup day!
+Captives obey better | | | You see? A kind word works. | They've gone quiet. I don't like quiet. | They're settling in! I told them it helps!
+Captives obey worse | | | They're only frightened. I would be too. | They're shaking the bars. I can hear it from bed! | They're shouting next door. I shout back, but friendly!
+A faction likes us more | | | They sent flowers. I'll write a thank you. | Good. Fewer people who want us dead. | They like us! I don't know them, but I like them too!
+A faction likes us less | | | They're sulking. I'll bake something. | Now they hate us. How far away do they live? | They're cross with us? I'd draw them a picture!
+Factions at war | | | All those young men, sent to die. For a line on a map. | A war! How far is it? How fast is it? | They fight, and we get to stay inside. Lucky!
+Everybody is in a good mood | | | Listen to them laugh. I could stay up all night. | Everybody's happy. I'll keep watch. | They're singing upstairs! I know that one!
+Everybody is in a bad mood | | | Such long faces. Who needs a hug first? | They're all shouting. I'm under the table. | It's a grumpy week. I'll be extra loud!
+The thralls are afraid | | + | Somebody was cruel to them. I'll find out who. | They look the way I feel. | We're a bit jumpy down here. A bit!
+The thralls are calm | | + | They slept well. You can tell. | They're calm. So I'm calm. Almost. | We played a game through the bars! I won!
+Two became close | | | I saw it weeks ago. They thought nobody did. | Good for them. Two is safer than one. | They're friends now! I could tell! I waved at them!
+Two are quarrelling | | | Both of you, in my room. Now. | They're throwing plates. I'm staying in here. | They're shouting so well! What's it about?
+A wedding | | + | I'll do her hair. And I won't cry. | A wedding, and nobody ran away. How brave. | A wedding! Can you hear the music from here? I can!
+An extra quest | | | Somebody asked for us by name. How nice. | One more? We already have one! One is plenty! | More work! They must really like us!
+Good news about me | It happened to them | | You read it already? Now I'm blushing. | That was me! It went well, and it was me! | That's me in the paper! They spelled it right!
+Bad news about me | It happened to them | | Not my best day. Don't read it aloud. | Did they have to write it down? | That was me. It's funnier when I tell it!
+Good news | Anything else | | See? It all works out in the end. | Good news. What's the bad news? | That made my whole day! And it's still morning!
+Bad news | Anything else | | Oh, dear. Sit down, we'll think of something. | I knew it. I said it yesterday. I knew it. | Well, that's bad. Is there any soup left?

@@ -1,0 +1,461 @@
+{
+ "location": "The brewery town",
+ "enemy": "Northern Jarldom",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Barrel gate",
+   "concept": "A snowy town gate between two round towers built like giant standing barrels, with iron hoops and pointed roofs.",
+   "ground": "Trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of barrels",
+   "concept": "A narrow snowy street of tall dark timber houses, with barrels stacked beside every door and long icicles above.",
+   "ground": "Swept cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant mug square",
+   "concept": "A round snowy square with timber houses around it, and a wooden fountain carved like a giant foaming mug.",
+   "ground": "Snowy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barley barn",
+   "concept": "A high barn with golden hills of barley up to its beams, and long wooden shovels leaning on them.",
+   "ground": "Swept planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hop loft",
+   "concept": "A long attic with thousands of green hop bunches hanging from its rafters, and one round window at its end.",
+   "ground": "Creaking floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Beer ice cellar",
+   "concept": "A vaulted cellar where big beer barrels lie bedded between blocks of ice and straw.",
+   "ground": "Cold wet stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen millstream",
+   "concept": "A snowy stream behind the brewery, with a big wooden water wheel hung all over with icicles.",
+   "ground": "A flat snowy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barrel yard",
+   "concept": "A yard ringed by pyramids of empty barrels as high as houses, all wearing caps of snow.",
+   "ground": "Flattened snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Beer sledge shed",
+   "concept": "An open shed with a row of big painted sledges with curved runners, brass bells on their harness.",
+   "ground": "Straw on packed snow",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low tavern",
+   "concept": "A low, snug tavern with tables made of barrels, and hundreds of wooden mugs hanging from its smoky beams.",
+   "ground": "Boards with sawdust",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tavern"
+  },
+  {
+   "name": "Great beer hall",
+   "concept": "A long high beer hall with carved galleries, endless benches and a painted barrel as big as a house at its end.",
+   "ground": "Beer-stained oak boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great brewery",
+   "concept": "A towering hall of copper kettles as big as houses, with wooden stairs and thick copper pipes between them.",
+   "ground": "Damp red bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "brewery"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Beer guessing game",
+   "concept": "A stout brewer woman behind three full mugs on a little table, a purse of gold for whoever can name all three beers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "takes one sip of each and names every spice in it",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "puts a drop of each on the tongue and names all that is in it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Low tavern",
+    "Giant mug square"
+   ],
+   "after": "She throws up her hands and laughs behind three empty mugs, and the purse is gone."
+  },
+  {
+   "name": "Straw goat",
+   "concept": "A goat as high as a person, made of straw and red ribbons, the corner of a small box sticking out of its belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the red ribbons and takes the box out of the straw",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knows how sheaves are tied, and loosens the right one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Giant mug square",
+    "Barley barn"
+   ],
+   "after": "The goat stands there with an open belly and a heap of straw under it."
+  },
+  {
+   "name": "Drunk mercenary",
+   "concept": "A big dragonkin man in dented armour, snoring with his head on a barrel among nine empty mugs and one very long bill.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "wakes him with smelling salts and makes him drink a jug of water",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "pays his bill, orders him a water and gives him a job",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Low tavern",
+    "Street of barrels"
+   ],
+   "after": "He sits at the barrel wide awake, with a glass of water and a thankful grin.",
+   "classic": "drunk mercenary"
+  },
+  {
+   "name": "Beer thief with a straw",
+   "concept": "A wolfkin woman crouching in an empty barrel with no lid, drinking from the keg beside it through a very long straw.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "claps a lid with two holes over her and nails it down",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to stay in there, and puts a lid with two holes over her",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Beer ice cellar",
+    "Beer sledge shed"
+   ],
+   "after": "Only her sour face and her roped hands look out through two holes in the lid of the barrel.",
+   "classic": "in a barrel with the head out"
+  },
+  {
+   "name": "Golden hop pole",
+   "concept": "A tall pole wound around with a hop plant, its fat cones glowing gold like little lamps in the cold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the ripe cones without hurting the plant",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dries the cones over a small flame and seals them in a jar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Frozen millstream",
+    "Barrel yard"
+   ],
+   "after": "The pole and the plant are still there, without a single glowing cone."
+  },
+  {
+   "name": "Ale kegs",
+   "concept": "Four small ale kegs standing in a heap of snow to keep cool, only their round tops looking out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "carries them all off, two under each arm",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the brewers' marks and knows where each keg will bring the most",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Barrel gate",
+    "Beer sledge shed"
+   ],
+   "after": "There are only four round holes left in the heap of snow.",
+   "classic": "ale kegs"
+  },
+  {
+   "name": "Chained golden mug",
+   "concept": "A big mug of pure gold on an upright barrel, the prize of the drinking contest, held by a padlocked iron chain.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the chain with a chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the padlock with a bent nail",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Hop loft",
+    "Beer ice cellar",
+    "Low tavern"
+   ],
+   "after": "Only the open iron chain lies on the barrel."
+  },
+  {
+   "name": "Oven of cinnamon buns",
+   "concept": "A little iron oven on wheels with its door open, a tray of hot, sticky cinnamon buns inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "glazes the buns with sugar and hands them out",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "orders two buns and an hour of rest for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Street of barrels",
+    "Giant mug square"
+   ],
+   "after": "The tray in the oven is empty except for some crumbs."
+  },
+  {
+   "name": "Sack of sleepy hops",
+   "concept": "A fat open sack of dried green hops beside a small iron fire basket with a few flames in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "knows that burning hops make people sleepy, and lets the smoke drift to the guards",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "burns the hops with a sleeping powder, and the wind carries the smoke to the guards",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Barrel gate",
+    "Beer sledge shed"
+   ],
+   "after": "The sack lies flat and empty, and thick green smoke rises from the fire basket."
+  },
+  {
+   "name": "Crate of popping bottles",
+   "concept": "A wooden crate of beer bottles that have stood too warm, corks shooting out of them in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "twists strong wire over every cork",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "cools the crate with a bucket of snow, then corks and wires every bottle as brewers do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Hop loft",
+    "Low tavern"
+   ],
+   "after": "The bottles stand still in the crate, each with a cork held down by wire."
+  },
+  {
+   "name": "Freezing night watchman",
+   "concept": "A thin man in a long coat, shivering from head to foot, a lantern in one hand and an alarm horn in the other.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "knits him a thick scarf in no time",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "gives him a scarf and the rest of the night off",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Barrel yard",
+    "Street of barrels"
+   ],
+   "after": "He stands there happily in a thick woollen scarf, and the horn hangs forgotten on his back."
+  },
+  {
+   "name": "Tipsy axe thrower",
+   "concept": "A merry shieldmaiden swaying beside a wooden target, a mug in one hand and a throwing axe in the other.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "throws the axe into the middle for her, and she gives up",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "claims to be her trick partner, juggles the axe out of her hand and into the target",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Barrel yard",
+    "Barley barn"
+   ],
+   "after": "She sits beside the target hugging her mug, and the axe sticks in its very middle."
+  },
+  {
+   "name": "Wall of barrels",
+   "concept": "A wall of heavy full barrels, stacked four high between two timber posts, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes the middle barrels to pieces",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "props up the upper barrels and takes out the middle ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Barrel gate",
+    "Frozen millstream",
+    "Giant mug square"
+   ],
+   "after": "There is a wide gap in the middle of the wall, big enough to walk through."
+  }
+ ]
+}

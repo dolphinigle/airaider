@@ -1,0 +1,459 @@
+{
+ "location": "The necromancer's tower",
+ "enemy": "Zombies",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Field of open graves",
+   "concept": "A wide dark field of crooked gravestones and fresh open graves, a black tower with green windows far behind.",
+   "ground": "Flat dark grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "graveyard"
+  },
+  {
+   "name": "Zombie drill yard",
+   "concept": "A square yard between black walls, with straw targets, racks of wooden swords and a high platform for giving orders.",
+   "ground": "Stamped grey earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Skull door steps",
+   "concept": "A tower door shaped like an open skull, at the top of wide black steps between two bowls of green fire.",
+   "ground": "A flat black landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of dirty spades",
+   "concept": "A low stone room with hundreds of muddy spades on its walls, coils of rope and rows of grave lanterns.",
+   "ground": "Muddy flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Zombies' dining hall",
+   "concept": "A long bare hall with rough wooden tables, a row of feeding troughs on each instead of plates.",
+   "ground": "Greasy stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black winding stairs",
+   "concept": "The foot of a narrow winding stair of black stone, with a green candle in a skull on every step.",
+   "ground": "Round black flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Necromancer's workshop",
+   "concept": "A round room with a stone table, shelves of bones and brains in jars, and green lightning in glass tubes.",
+   "ground": "Stained stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "necromancer's workshop"
+  },
+  {
+   "name": "Crooked black library",
+   "concept": "A tall library of crooked black bookcases, with chained books and a ladder made of bones.",
+   "ground": "Dark purple carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Necromancer's bedroom",
+   "concept": "A cosy round bedroom with a bed shaped like a coffin, skull-patterned curtains and a pair of woolly slippers.",
+   "ground": "A thick black carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Raven loft",
+   "concept": "A high open loft under the tower roof, with rows of perches, big untidy nests and wind blowing through its arches.",
+   "ground": "Bare dark boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Waking hall",
+   "concept": "A huge round hall with stone tables hanging on chains around a giant glass ball of green lightning.",
+   "ground": "Black polished stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Green fire roof",
+   "concept": "The flat top of the black tower, with a giant green flame burning between four stone claws.",
+   "ground": "Wide black slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Joking skull",
+   "concept": "A talking skull on a small table, telling its worst jokes beside a bowl of gold coins, the prize for a worse one.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "tells a joke so bad that the skull laughs itself hoarse",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "knows the end of every one of its jokes, and it gives up",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Necromancer's workshop",
+    "Crooked black library"
+   ],
+   "after": "The skull laughs with its jaw wide open, and the bowl beside it is empty.",
+   "classic": "talking skull"
+  },
+  {
+   "name": "Pyramid of skulls",
+   "concept": "A neat pyramid of skulls, as high as a person, with a small iron box in its very middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "takes skull after skull out so carefully that nothing falls",
+     "Work"
+    ],
+    [
+     "Magic",
+     "holds the skulls in the air and takes the box out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Zombies' dining hall",
+    "Black winding stairs"
+   ],
+   "after": "The pyramid still stands, with an empty hole in its middle."
+  },
+  {
+   "name": "False zombie",
+   "concept": "A catfolk man with green paint running down his face, his arms stretched out stiffly, pretending to be a zombie.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "whispers that he can stop now, and offers him a better job",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells him that the squad will fight its way out with him",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Zombie drill yard",
+    "Zombies' dining hall"
+   ],
+   "after": "He grins with half the green paint wiped off his face, a dirty towel over his shoulder."
+  },
+  {
+   "name": "Clumsy necromancer's helper",
+   "concept": "An elf man in a black robe, waving a bone wand at a skeleton on a chair, which does not move at all.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "wakes the skeleton for a moment, and it grabs him",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he drops the wand and gives up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Field of open graves",
+    "Necromancer's workshop"
+   ],
+   "after": "He sits tied back to back with the skeleton on its chair, his wrists roped and his hair standing on end.",
+   "classic": "necromancer's helper"
+  },
+  {
+   "name": "Green grave crystal",
+   "concept": "A glowing green crystal as high as a person, growing out of a split gravestone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks off the clear pieces with a pickaxe",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "drives the curse out of it, and the clear pieces break off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Field of open graves",
+    "Zombie drill yard"
+   ],
+   "after": "Only the split gravestone is left, with a dull grey stump in its crack."
+  },
+  {
+   "name": "Cabinet of fine teas",
+   "concept": "A black cabinet full of colourful tea tins, with a teapot shaped like a skull on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "smells at every tin and packs up the best",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows the rare leaves and packs them up dry",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Crooked black library",
+    "Necromancer's bedroom"
+   ],
+   "after": "The cabinet is empty, with only the skull teapot left on top."
+  },
+  {
+   "name": "Necromancer's staff",
+   "concept": "A black staff with a huge green jewel, standing upright in a stone block in a ring of green flames.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "puts the evil flames out with a prayer",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "puts the flames out with a counter spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Skull door steps",
+    "Raven loft"
+   ],
+   "after": "The stone block stands there empty, without a single flame."
+  },
+  {
+   "name": "Flask of life elixir",
+   "concept": "A big round glass flask on an iron stand over a small flame, full of warm, glowing red elixir.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "thins it with water until it only heals, one cup for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "counts out the right drops for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Black winding stairs",
+    "Necromancer's workshop"
+   ],
+   "after": "The flask is empty, and the flame under it is out."
+  },
+  {
+   "name": "Zombies' boot rack",
+   "concept": "A long wooden rack full of muddy zombie boots, set out in neat pairs for the next march.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews all the laces together, so that the zombies fall on their noses",
+     "Work"
+    ],
+    [
+     "Survival",
+     "ties all the laces together with hunter's knots, so that the zombies fall over",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Room of dirty spades",
+    "Zombies' dining hall"
+   ],
+   "after": "The boots still stand on the rack, all their laces tied together in one long tangle."
+  },
+  {
+   "name": "Cracked green lantern",
+   "concept": "An iron lantern as tall as a person, hissing green ghost flames out of a crack in its glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "sends the souls in it to their rest",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots the burning wick off with one arrow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Skull door steps",
+    "Room of dirty spades"
+   ],
+   "after": "The lantern is dark and quiet, with a thin crack in its glass."
+  },
+  {
+   "name": "Zombie drill sergeant",
+   "concept": "A stiff zombie sergeant in a rusty helmet, a whistle between his teeth, ready to call his troops together.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "salutes and reports that all is quiet",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "marches up and down so smartly that he is proud of his army",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Zombie drill yard",
+    "Room of dirty spades"
+   ],
+   "after": "He salutes with a proud smile, the whistle hanging from a string around his neck."
+  },
+  {
+   "name": "Stitched bear",
+   "concept": "A huge zombie bear sewn together from brown, black and white bears, snarling because one of its seams has burst.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the burst seam up with strong thread",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "calms it with a low voice and pins the seam together",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Zombies' dining hall",
+    "Black winding stairs"
+   ],
+   "after": "It sits there peacefully with its paws in its lap, the burst seam closed again."
+  },
+  {
+   "name": "Door held by arms",
+   "concept": "A black door in its frame, held shut by six grey zombie arms that grow out of the frame.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "tickles the arms with a raven's feather until they let go",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends their fingers open one by one with long tongs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Black winding stairs",
+    "Necromancer's bedroom",
+    "Raven loft"
+   ],
+   "after": "The door stands wide open, and the six arms hang down limp."
+  }
+ ]
+}

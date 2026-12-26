@@ -164,7 +164,7 @@ curios:
   - [Animal Handling, teaches it to balance a ball, Work]
   - [Artistry, juggles with three balls until it wants to play too, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Prison wall, Tide cells, Windy graveyard]
+  rooms: [Prison wall, Tide cells]
   after: It sits on the rock in silence, proudly balancing a red ball on its nose.
 - name: Eel in a drain pipe
   concept: A grey eel as thick as a leg, glaring out of a rusty drain pipe with a mouth full of needle teeth.

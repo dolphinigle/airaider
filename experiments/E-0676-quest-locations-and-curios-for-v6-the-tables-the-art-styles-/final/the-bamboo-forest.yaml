@@ -1,0 +1,186 @@
+location: The bamboo forest
+enemy: Eastern Empire
+land: Wilderness
+rooms:
+- name: Bamboo gate road
+  concept: A dirt road leading through an open gate of thick bamboo poles with a little straw roof, the first tall bamboos behind it.
+  ground: Trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Green bamboo path
+  concept: A stone path winding away into a forest of giant bamboo, green light falling between stems as high as towers.
+  ground: Broad old paving stones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: bamboo forest
+- name: Three-bridge brook
+  concept: A clear brook winding through the bamboo, crossed by three small round wooden bridges, one behind another.
+  ground: A flat mossy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bamboo cutters' yard
+  concept: A wide clearing with high stacks of cut bamboo poles, an open shed with a straw roof and half-finished fences.
+  ground: Earth and bamboo shavings
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bamboo water pipes
+  concept: A mossy rock slope where water runs down through dozens of split bamboo pipes, from one stone basin into the next.
+  ground: Flat wet stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pandas' hollow
+  concept: A round grassy hollow with chewed bamboo stumps, broad beds of leaves and a smooth rock worn down like a slide.
+  ground: Short soft grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Low bamboo tunnel
+  concept: A long dark tunnel of bent bamboos that have grown together overhead, with a few small yellow lanterns along it.
+  ground: Dry brown leaves
+  cover: half covered
+  holds: [fight, curio]
+- name: Basket maker's hut
+  concept: A small hut made all of bamboo, its walls and roof beams hung full of baskets, trays and straw hats.
+  ground: Woven bamboo mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Teahouse garden
+  concept: A small quiet garden with round clipped bushes, mossy rocks and the front of a dark wooden teahouse with a round window.
+  ground: Raked pale gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Plain tea room
+  concept: A low, nearly empty tea room with paper doors, an iron kettle on a small hearth, and a round window full of green bamboo.
+  ground: Smooth straw mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Sword-cut clearing
+  concept: A round clearing where a hundred giant bamboos have been cut off at the same height, as if by one single sword stroke.
+  ground: Short grass
+  cover: outdoors
+  holds: [fight, boss]
+- name: Empress's summer house
+  concept: A graceful two-storey house with green roofs, golden lattice windows and long yellow banners, hidden in the deepest bamboo.
+  ground: Polished stone slabs
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Masterless swordsman
+  concept: A handsome man in a worn blue robe and a wide straw hat, sitting on a stone with two swords and nobody left to serve.
+  kind: person
+  skills:
+  - [Leadership, gives him a company that is worth serving, Talk]
+  - [Melee, crosses swords with him until he knows that he has found his equals, Attack]
+  holds: [recruit]
+  rooms: [Green bamboo path, Teahouse garden]
+  after: He sits up straight with his hat pushed back, a broad smile on his face and both swords in his belt.
+  classic: masterless swordsman
+- name: Sorceress on a mat
+  concept: A court sorceress in purple silk, kneeling on a big bamboo mat and practising spells with two paper fans.
+  kind: person
+  skills:
+  - [Roguery, creeps up from behind and rolls her up in the mat, Walk]
+  - [Intimidation, roars at her to drop the fans and lie down on the mat, Angry]
+  holds: [captive]
+  rooms: [Teahouse garden, Plain tea room]
+  after: She lies rolled up in the mat like a rice roll, tied with string, only her sour face and her bound hands looking out.
+- name: Umbrella full of coins
+  concept: A big red paper umbrella standing upside down in a bamboo stand, full of gold coins that travellers have thrown in for luck.
+  kind: thing
+  skills:
+  - [Tailoring, snips a hole in the paper and lets the coins run into a bag, Work]
+  - [Ranged, "shoots a hole through the paper, and all the coins pour out", Attack]
+  holds: [gold]
+  rooms: [Bamboo gate road, Teahouse garden]
+  after: The umbrella has a big hole in its middle, and there is not one coin left in it.
+- name: Panda with a box
+  concept: A fat panda sitting on its bottom and hugging a small locked box like a pillow.
+  kind: animal
+  skills:
+  - [Animal Handling, tickles its nose with green bamboo until it grabs that instead, Work]
+  - [Nature, "finds the tenderest green bamboo for it, and it swaps", Work]
+  holds: [loot box]
+  rooms: ["Pandas' hollow", "Bamboo cutters' yard"]
+  after: It sits there hugging and chewing a bundle of green bamboo, and the box is gone.
+- name: Hundred-year flower
+  concept: An old grey bamboo with one huge, softly glowing white flower, which opens only once in a hundred years.
+  kind: thing
+  skills:
+  - [Nature, "cuts the flower at the right joint, so that it never withers", Work]
+  - [Alchemy, seals the flower in a jar of clear spirits, Work]
+  holds: [material]
+  rooms: [Low bamboo tunnel, Three-bridge brook]
+  after: The old grey bamboo has a clean cut at its top, and the flower is gone.
+- name: Cart of bamboo shoots
+  concept: A two-wheeled handcart piled high with fat, fresh bamboo shoots in brown husks.
+  kind: thing
+  skills:
+  - [Cooking, peels the shoots and pickles them in jars, Work]
+  - [Survival, peels the shoots and packs the tender ones in wet leaves, Work]
+  holds: [goods]
+  rooms: ["Bamboo cutters' yard", Bamboo gate road]
+  after: The handcart is empty except for a heap of brown husks.
+- name: Glowing bamboo
+  concept: A thick bamboo stem shining golden from inside, with the dark shape of a little statue in it.
+  kind: thing
+  skills:
+  - [Lore, "knows the old tale and knocks on the right spot, and a little door springs open", Work]
+  - [Crafting, saws a neat little door into the stem, Work]
+  holds: [valuable item]
+  rooms: [Green bamboo path, Low bamboo tunnel]
+  after: A little door in the stem stands open, with nothing but darkness behind it.
+- name: Green tea table
+  concept: A low black table with a big bowl of foaming green tea, a bamboo whisk and a plate of rice cakes.
+  kind: thing
+  skills:
+  - [Cooking, whisks the tea hot and strong and hands round the rice cakes, "Work, then all Rest"]
+  - [Artistry, serves the tea with such calm and graceful hands that every pain fades, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Plain tea room, Teahouse garden]
+  after: The bowl is empty with the whisk lying in it, and only crumbs are left on the plate.
+  classic: tea house table
+- name: Rack of bamboo poles
+  concept: A wooden rack full of long, straight bamboo poles, freshly cut and still without points.
+  kind: thing
+  skills:
+  - [Crafting, cuts the poles to sharp points and gives everyone a spear, Work]
+  - [Smithing, fits an iron point on every pole and gives everyone a spear, Work]
+  holds: [next fight easier]
+  rooms: ["Basket maker's hut", Bamboo gate road]
+  after: The wooden rack is empty.
+- name: Bamboo dart trap
+  concept: A row of thick bamboo tubes on a wooden stand, full of poisoned darts, with a thin thread stretched in front of it.
+  kind: thing
+  skills:
+  - [Ranged, "shoots the thread from far away, and the darts fly into the ground", Attack]
+  - [Survival, trips the thread from the side with a long stick, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Low bamboo tunnel, Bamboo water pipes]
+  after: The tubes are empty, and all the darts stick in the ground in front of them.
+- name: Spy with a flute
+  concept: A spy in a grey robe with a tall straw basket over his whole head, kneeling and calling the guards with a bamboo flute.
+  kind: person
+  skills:
+  - [Roguery, creeps up and drops a pea into the flute, Walk]
+  - [Magic, takes the sound out of the flute with a spell, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Three-bridge brook, Bamboo water pipes, "Basket maker's hut"]
+  after: He has pushed the basket up from his face and peers into his silent flute with one eye.
+- name: Spinning spiked log
+  concept: A log full of long spikes, spinning fast between two posts, driven by a little bamboo water wheel at its end.
+  kind: thing
+  skills:
+  - [Athletics, grabs the wheel and shoves a thick bamboo between its spokes, Work]
+  - [Crafting, jams the wheel with a thick bamboo at the right moment, Work]
+  holds: ["danger: one injury"]
+  rooms: [Bamboo water pipes, Three-bridge brook]
+  after: The log stands still, with a thick bamboo stuck between the spokes of the wheel.
+  classic: spiked log
+- name: Fallen bamboo
+  concept: Dozens of broken bamboo trunks lying criss-cross over each other, higher than a person, and blocking the way.
+  kind: thing
+  skills:
+  - [Melee, chops a way through, Attack]
+  - [Nature, "knows which trunk holds all the others, and pulls it out", Work]
+  holds: ["danger: the quest ends"]
+  rooms: ["Pandas' hollow", Three-bridge brook, Green bamboo path]
+  after: The trunks lie in two heaps, left and right, with a clear path between them.

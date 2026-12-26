@@ -1,0 +1,460 @@
+{
+ "location": "The walking fortress",
+ "enemy": "Golems",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Between the stone legs",
+   "concept": "A flattened field in the shadow of the fortress, between four stone legs as thick as towers that carry it high above.",
+   "ground": "Crushed flat earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Foot of the fortress",
+   "concept": "A stone foot as big as a farmhouse, with an iron staircase bolted to the leg above it.",
+   "ground": "Dry trampled mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone knee joint",
+   "concept": "A round chamber around the knee of the fortress, one giant stone ball shining with oil.",
+   "ground": "Oil-stained stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swaying courtyard",
+   "concept": "A leaning castle courtyard where everything is tied down with ropes, the well, the barrels and even the small trees.",
+   "ground": "Uneven paving slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lever and gear room",
+   "concept": "A round room with four levers as high as trees, one for each leg, in front of a wall of stone gears.",
+   "ground": "Worn iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "lever and gear room"
+  },
+  {
+   "name": "Tied-down dining room",
+   "concept": "A long dining room with its tables bolted fast, cups on hooks, and lamps that all hang crooked.",
+   "ground": "Scratched floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cargo hatch room",
+   "concept": "A storeroom with stacks of crates in nets, and a big open hatch at its back, with the land passing by below.",
+   "ground": "Thick wooden planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glowing rune corridor",
+   "concept": "A low, narrow corridor whose walls are carved all over with lines of glowing blue runes.",
+   "ground": "Smooth black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Throwing arm deck",
+   "concept": "A wide open roof with one gigantic stone arm in its middle, built to throw rocks, beside a hill of boulders.",
+   "ground": "Bare stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windy roof garden",
+   "concept": "A small garden on the castle roof, with bean rows and apple trees that all lean backwards from the wind.",
+   "ground": "Short grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steering hall",
+   "concept": "A wide hall in the front tower, with a steering wheel as high as a house and a row of tall windows over the land.",
+   "ground": "Red carpet on stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Stone heart chamber",
+   "concept": "A dark vault as high as a church, with a giant stone heart hanging in chains and beating with red light.",
+   "ground": "Trembling stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Trampled gold cart",
+   "concept": "A merchant's cart that the fortress has stepped on, half of it flat as a pancake, gold coins shining between the broken boards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the coins out from under the boards with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends the crushed iron fittings apart and pulls the money bag out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Between the stone legs",
+    "Foot of the fortress"
+   ],
+   "after": "The cart is only splintered boards and one crooked wheel, without a single coin."
+  },
+  {
+   "name": "Box between gears",
+   "concept": "Two stone gear wheels on an iron stand, stuck fast because a small iron box is jammed between their teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "turns the wheels back by hand until the box falls out",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes the wheels apart and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Stone knee joint",
+    "Cargo hatch room"
+   ],
+   "after": "The two gear wheels turn slowly, with nothing between their teeth."
+  },
+  {
+   "name": "Dishwasher inventor",
+   "concept": "A wolfkin man in goggles, covered in foam, sitting sadly between broken plates beside the dishwashing machine that he has invented.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "shows him which wheel turns the wrong way and mends it with him",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that the company needs his ideas, and he mends it at once",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Swaying courtyard",
+    "Tied-down dining room"
+   ],
+   "after": "He stands proudly beside his humming machine and holds up one clean, whole plate.",
+   "classic": "inventor with a broken machine"
+  },
+  {
+   "name": "Fortress driver",
+   "concept": "A dragonkin woman in a long red coat, lounging in a leather driver's seat with many belts, her boots up on its levers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up from behind and buckles all the belts tight",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she straps herself in",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Lever and gear room",
+    "Throwing arm deck"
+   ],
+   "after": "She sits strapped into her own seat from her shoulders to her boots, her hands roped together and her face red with anger."
+  },
+  {
+   "name": "Broken crystal gear",
+   "concept": "A cracked gear wheel cut from one single violet crystal, as high as a person, on a short iron axle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the teeth off along the cracks",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes it ring until it falls into clean pieces",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Stone knee joint",
+    "Glowing rune corridor"
+   ],
+   "after": "The short iron axle stands there without a wheel."
+  },
+  {
+   "name": "Rocking butter churn",
+   "concept": "A big butter churn swinging in a wooden frame, worked by the steps of the fortress and full of fresh yellow butter.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "salts the butter and presses it into pots",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps the butter in wet leaves, so that it stays fresh",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Tied-down dining room",
+    "Windy roof garden"
+   ],
+   "after": "The churn hangs open in its frame, scraped clean."
+  },
+  {
+   "name": "Cup that never spills",
+   "concept": "A golden cup full of wine in the middle of three turning brass rings on a stand, so that it always stays upright.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "reaches between the turning rings at the right moment",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "unscrews the rings one by one and puts them back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Tied-down dining room",
+    "Glowing rune corridor"
+   ],
+   "after": "The three brass rings turn on their stand with nothing in the middle."
+  },
+  {
+   "name": "Urn of ginger tea",
+   "concept": "A steaming copper urn with a tap, cups on hooks around it and a basket of ginger roots, for everybody who feels seasick.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "gives everyone hot tea for the stomach and binds their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "adds honey and strong herbs, and fills a cup for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Swaying courtyard",
+    "Cargo hatch room"
+   ],
+   "after": "The urn is cold, its tap drips for the last time, and the cups hang there empty."
+  },
+  {
+   "name": "Small loaded catapult",
+   "concept": "A small catapult on wheels, its throwing arm carved like a real arm, pulled down with a round stone in its hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "aims it at the next guards and lets it go",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "works out the distance to the next guards and lets it go",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Swaying courtyard",
+    "Windy roof garden"
+   ],
+   "after": "The carved arm of the catapult stands straight up, and its hand is open and empty.",
+   "classic": "catapult"
+  },
+  {
+   "name": "Rolling knife trolley",
+   "concept": "A kitchen trolley full of long knives, rolling wildly to and fro with every step of the fortress.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "catches it by the handle, as cooks do, and ties everything down",
+     "Work"
+    ],
+    [
+     "Survival",
+     "catches it with a rope loop and ties everything down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Tied-down dining room",
+    "Cargo hatch room"
+   ],
+   "after": "The trolley stands still, its knives and its wheels tied fast with rope."
+  },
+  {
+   "name": "Seasick guard",
+   "concept": "A big orc guard with a green face, bent over a bucket and groaning so loudly that the others will come to look.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "presses the right spot on his wrist until he feels better",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes him a powder for his stomach",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Between the stone legs",
+    "Throwing arm deck"
+   ],
+   "after": "He leans on the upside-down bucket with rosy cheeks, breathing deeply and smiling."
+  },
+  {
+   "name": "Kicking stone leg",
+   "concept": "A stone leg in an iron frame, twice as high as a person, kicking forwards again and again.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "taps it on just the right spot below the knee",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the pin out of its hip with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Foot of the fortress",
+    "Lever and gear room",
+    "Throwing arm deck"
+   ],
+   "after": "The leg hangs straight down in its frame and does not move."
+  },
+  {
+   "name": "Glowing rune door",
+   "concept": "A heavy stone door in a thick stone frame, covered all over with angry red glowing runes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "touches the runes in the order in which they must be read",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "drives the anger out of the runes with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Foot of the fortress",
+    "Stone knee joint",
+    "Cargo hatch room"
+   ],
+   "after": "The stone door stands wide open, and its runes glow a calm blue.",
+   "classic": "rune door"
+  }
+ ]
+}

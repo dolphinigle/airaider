@@ -1,0 +1,466 @@
+{
+ "location": "The ruby mine",
+ "enemy": "Dragon Throne",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Red dune road",
+   "concept": "A wagon road between high dunes of dark red sand, marked by tall poles with little golden dragons on top.",
+   "ground": "Hard rutted sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rim of the pit",
+   "concept": "The edge of an enormous stepped pit in the desert, with ladders leading down from terrace to terrace into the haze.",
+   "ground": "Bare red rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Miners' clay huts",
+   "concept": "Rows of round clay huts like red beehives, with striped awnings and big water jars in front of them.",
+   "ground": "Trampled red earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Walkway wall",
+   "concept": "A sheer red pit wall covered with zigzag wooden walkways, small black tunnel holes and hanging baskets.",
+   "ground": "A wide rock terrace",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ruby washing troughs",
+   "concept": "A row of long sloping wooden troughs with red gravel in them, under a tall wheel that lifts water in clay pots.",
+   "ground": "Damp red gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ruby cart tunnel",
+   "concept": "A straight tunnel through red rock, with rails running along its back wall and a line of carts full of glittering stones.",
+   "ground": "Flat crushed stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "mine with rails and carts"
+  },
+  {
+   "name": "Rope lift shaft",
+   "concept": "A round shaft going down into the dark, with a wooden lift cage, a big rope wheel and lamps getting smaller far below.",
+   "ground": "Thick dusty planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "mine lift shaft"
+  },
+  {
+   "name": "Red awning terrace",
+   "concept": "A shady terrace high in the pit wall, with a red awning, fat cushions and a low table with silver jugs.",
+   "ground": "Cool red tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gem sorting tent",
+   "concept": "A long white tent, bright inside, with tables full of small red heaps sorted by size under big round lenses.",
+   "ground": "Clean woven mats",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old pillar cave",
+   "concept": "A low, wide cave with thick crooked pillars of rock left standing, and a single beam of sun falling through a hole.",
+   "ground": "Fine red dust",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bottom of the pit",
+   "concept": "The deepest floor of the pit, with a digging wheel as high as a castle tower standing before the last red wall.",
+   "ground": "Flat scraped rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Ruby heart cave",
+   "concept": "A huge round cave whose whole back wall is one mass of giant rubies, glowing like a fire.",
+   "ground": "Smooth dark red stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Miner with stuck hand",
+   "concept": "A muscular human man kneeling at a boulder, his arm stuck in a narrow hole, for his fist will not let go of a ruby.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "widens the hole with a small chisel",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "persuades him to let go and earn his rubies with the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Old pillar cave",
+    "Walkway wall"
+   ],
+   "after": "He kneels beside the boulder with a relieved laugh, wiggling the fingers of his free hand."
+  },
+  {
+   "name": "Ruby thief",
+   "concept": "An orc woman in dusty work clothes, sitting on a crate and hiding rubies in a hollow loaf of bread.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her to stretch out both arms",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "creeps up and pushes the handle through her sleeves before she can turn",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Miners' clay huts",
+    "Ruby cart tunnel"
+   ],
+   "after": "She sits there like a scarecrow, a pickaxe handle through both her sleeves, her wrists roped to it, the loaf at her feet.",
+   "classic": "thief in the act"
+  },
+  {
+   "name": "Ruby buyer",
+   "concept": "A dragonkin man in a gilded coat at a little folding table with stacks of gold coins, looking at a red stone through an eyeglass.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "cuts and polishes a piece of bottle glass until it looks like a royal ruby",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "sells him a piece of bottle glass as the rarest ruby of all",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Rim of the pit",
+    "Gem sorting tent"
+   ],
+   "after": "He gazes lovingly at a lump of red bottle glass through his eyeglass, and his stacks of coins are gone."
+  },
+  {
+   "name": "Jackal with a box",
+   "concept": "A thin yellow jackal lying in front of its hole in a heap of sand, a small iron box held in its mouth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "plays with it until it would rather have a stick",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "throws a stick right past its nose, and it drops the box to catch it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Red dune road",
+    "Rim of the pit"
+   ],
+   "after": "The jackal lies there chewing on a big stick, and the box is gone."
+  },
+  {
+   "name": "Vein of red iron",
+   "concept": "A black boulder as high as a person, with a jagged vein of iron through it that glows dark red all by itself.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits the boulder along the vein and breaks the iron out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "drives in a row of wedges and draws the iron out with tongs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Ruby cart tunnel",
+    "Rope lift shaft"
+   ],
+   "after": "The boulder is broken in two along an empty groove, and nothing in it glows.",
+   "classic": "ore vein in a rock"
+  },
+  {
+   "name": "Barrel of pickled lemons",
+   "concept": "An open barrel full of bright yellow lemons in salt, with a wooden scoop hanging on its rim.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fills them into jars with pepper and herbs",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "knows that every desert doctor pays well for them, and packs them in jars",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Miners' clay huts",
+    "Red awning terrace"
+   ],
+   "after": "The barrel is empty except for a little cloudy water, and the scoop lies beside it."
+  },
+  {
+   "name": "Cluster of rubies",
+   "concept": "A cluster of long clear rubies, as thick as arms, growing out of a round red rock as high as a person's waist.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the rubies off at the root with a fine wire",
+     "Work"
+    ],
+    [
+     "Melee",
+     "strikes the rock once in the right place, and they break off whole",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Old pillar cave",
+    "Rope lift shaft",
+    "Walkway wall"
+   ],
+   "after": "The red rock is bare, with flat broken stumps where the rubies were.",
+   "classic": "gem cluster"
+  },
+  {
+   "name": "Water camel",
+   "concept": "A white camel kneeling on the ground, with a big dripping water barrel on each side of its saddle.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes it until it holds still, and everyone washes and drinks",
+     "Work"
+    ],
+    [
+     "Survival",
+     "lets everyone drink in small sips, with a pinch of salt",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Red dune road",
+    "Ruby washing troughs"
+   ],
+   "after": "The camel kneels there looking pleased, its barrels empty and their taps open."
+  },
+  {
+   "name": "Great light mirror",
+   "concept": "A round polished mirror, taller than a person, in a turning wooden frame, made to throw sunlight down into the mine.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "works out the angle, so that the light blinds the next guards",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "aims the beam straight at the eyes of the next guards",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Rim of the pit",
+    "Walkway wall"
+   ],
+   "after": "The mirror is tilted low, and a blinding beam of light shoots out of it across the ground."
+  },
+  {
+   "name": "Swelling cactus",
+   "concept": "A round cactus as high as a person, swollen tight and creaking, all its long spines sticking straight out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a thick canvas coat around it before it bursts",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows that it calms down in the shade, and wraps it in canvas",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Red dune road",
+    "Red awning terrace"
+   ],
+   "after": "The cactus is wrapped in thick canvas, with only its top looking out and a few spines stuck in the cloth."
+  },
+  {
+   "name": "Meerkats on watch",
+   "concept": "Five meerkats standing upright on a big stone, all staring the same way, ready to whistle the alarm.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "whistles their own all-clear tune, and they lie down",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows their calls and tells them that no eagle is near",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rim of the pit",
+    "Ruby washing troughs"
+   ],
+   "after": "The five meerkats lie on the stone in a row, bellies up, dozing in the warmth."
+  },
+  {
+   "name": "Viper in ore bucket",
+   "concept": "A thick yellow viper rearing up out of a tall iron ore bucket, its mouth wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Survival",
+     "pushes it down with a forked stick and puts a lid on",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "claps a lid on the bucket faster than it can bite",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Gem sorting tent",
+    "Rope lift shaft"
+   ],
+   "after": "A wooden lid lies on the bucket with a heavy stone on top, and nothing can get out."
+  },
+  {
+   "name": "Heap of ore carts",
+   "concept": "A heap of iron mine carts, crashed into each other and tangled up as high as two people, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the bent hooks open and pulls the carts apart one by one",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts the carts aside with a spell",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "heaves one cart after the other out of the way",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Ruby cart tunnel",
+    "Old pillar cave",
+    "Rope lift shaft"
+   ],
+   "after": "The carts stand to the left and right, and there is a wide gap between them."
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "location": "The sea god's temple",
+ "enemy": "Southern Isles",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Dolphin landing",
+   "concept": "A small harbour of white stone below the temple, with bronze dolphins on tall posts and foaming waves all around.",
+   "ground": "Wet white slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stairs in the surf",
+   "concept": "The foot of an enormous white stairway that rises straight out of the sea, with foam washing over its side walls.",
+   "ground": "A broad white landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wave column porch",
+   "concept": "The front of the temple, with a row of white columns that twist upwards like waves and a roof edge full of stone fish.",
+   "ground": "Shell-white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tide pool court",
+   "concept": "A square court around a deep pool, where the tide pours in through the mouths of twelve stone fish.",
+   "ground": "Damp blue slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of thank-you oars",
+   "concept": "A long hall whose walls are covered with oars, ship's wheels and lifebelts, brought by sailors whom the sea god has saved.",
+   "ground": "Plain sanded boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shell horn gallery",
+   "concept": "A high windy gallery with a row of open arches to the sea, a giant shell horn standing in every arch.",
+   "ground": "Pale speckled stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Storm jar room",
+   "concept": "A small round room with shelves up to the roof, full of glass jars with a tiny flashing storm in each.",
+   "ground": "Dark blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silver scale corridor",
+   "concept": "A narrow corridor with walls and roof of silver tiles like fish scales, shining in the light of small oil lamps.",
+   "ground": "Smooth silver-grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass float cave",
+   "concept": "A low sea cave below the temple, its roof hung with hundreds of blue and green glass floats, daylight glittering in its barred mouth.",
+   "ground": "Hard ribbed sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Terrace of wind heads",
+   "concept": "A high white terrace with four bronze heads as big as houses, blowing with puffed cheeks towards the four winds.",
+   "ground": "Bare windy stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sea god's feet",
+   "concept": "An open platform between the marble feet of the sea god, each toe as big as a boat, his trident rising into the sky.",
+   "ground": "Wide white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Stone wave altar",
+   "concept": "A huge white hall with an altar below a carved wave of blue marble, which curls over it as high as the roof.",
+   "ground": "Sea-green marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Salty offering bowl",
+   "concept": "A wide bronze bowl on three bronze dolphins, full of gold coins that lie under a hard white crust of sea salt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the salt crust off with a small pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dissolves the crust with a warm, sharp liquid",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wave column porch",
+    "Tide pool court"
+   ],
+   "after": "The bronze bowl is clean and empty, with a few white crumbs of salt.",
+   "classic": "offering bowl"
+  },
+  {
+   "name": "Dolphin with a box",
+   "concept": "A marble dolphin leaping upright out of a stone wave, twice as high as a person, with a small locked box balanced on its nose.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "knocks the box down with one well-aimed stone",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs up its back fins and brings the box down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Tide pool court",
+    "Stairs in the surf"
+   ],
+   "after": "The dolphin still leaps out of its wave, with nothing on its nose."
+  },
+  {
+   "name": "Woman with rain cloud",
+   "concept": "A soaking wet wolfkin woman with a small grey cloud raining on her alone, because she once called the sea god a big fish.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "blows the little cloud apart with a warm wind",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "asks the sea god to forgive her, and the cloud melts away",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Terrace of wind heads",
+    "Dolphin landing"
+   ],
+   "after": "She stands laughing under a clear sky and wrings the water out of her long hair."
+  },
+  {
+   "name": "Ship driller",
+   "concept": "A wolfkin man in a priest's robe, sitting on an anchor holding a ship's drill, six drowned captains' hats on his head.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him to drop the drill and hold out his hands",
+     "Angry"
+    ],
+    [
+     "Smithing",
+     "throws the anchor chain around him and hammers the last link shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Dolphin landing",
+    "Glass float cave"
+   ],
+   "after": "He sits chained to the anchor by his waist and both wrists, the drill at his feet and the lowest hat down over his eyes.",
+   "classic": "ship wrecker; chained to an anchor"
+  },
+  {
+   "name": "Blue bronze hand",
+   "concept": "A bronze hand taller than a person, broken off an older statue, its metal turned a deep, shining blue by the sea.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the blue fingers off with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws the blue fingers off one by one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Stairs in the surf",
+    "Terrace of wind heads"
+   ],
+   "after": "Only the thick palm stands there, with five smooth cuts where the fingers were."
+  },
+  {
+   "name": "Table of offered fish",
+   "concept": "A white stone table with a neat row of big silver fish on seaweed, brought for the sea god this morning.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cleans the fish and packs them in salt",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps every fish in wet seaweed, so that it stays fresh",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Hall of thank-you oars",
+    "Glass float cave"
+   ],
+   "after": "The white table is empty except for one fish head on a leaf."
+  },
+  {
+   "name": "Magic trident",
+   "concept": "A golden trident stuck deep in a block of white stone, with blue lightning jumping between its three points.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "swears to use it well, and the sea god lets it go",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "waits for a pause between two flashes and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Storm jar room",
+    "Silver scale corridor"
+   ],
+   "after": "The white block stands there with one deep hole in its top and no lightning.",
+   "classic": "magic trident"
+  },
+  {
+   "name": "Shipwreck blankets",
+   "concept": "A wooden bench with a high stack of thick, dry blankets and a steaming copper can, kept ready for shipwrecked sailors.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "warms everyone up in blankets and looks after their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "turns the blankets into warm cloaks, and everyone rests in one",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dolphin landing",
+    "Hall of thank-you oars"
+   ],
+   "after": "The bench is empty except for the open copper can and one forgotten woollen sock."
+  },
+  {
+   "name": "Crate of storm jars",
+   "concept": "An open wooden crate with six glass jars packed in straw, a tiny black storm flashing in each of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "knows the winds, and gives everyone the right storm to throw",
+     "Work"
+    ],
+    [
+     "Magic",
+     "wakes the storms up and floats a jar to everyone",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Shell horn gallery",
+    "Silver scale corridor"
+   ],
+   "after": "The crate is empty, with six round hollows in the straw."
+  },
+  {
+   "name": "Wave on dry land",
+   "concept": "A green wave as high as a person, standing all by itself on dry ground, full of sharp shells and about to break.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "sends it back to sleep with the word that turns the tide",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "orders it to lie down in the sea god's name",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Silver scale corridor",
+    "Stairs in the surf"
+   ],
+   "after": "Only a wet heap of shells and green seaweed is left."
+  },
+  {
+   "name": "Witch with stormy hair",
+   "concept": "A sea witch on a stool, combing her long black hair, which turns into dark clouds and lightning with every stroke.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "plaits her hair so tightly that no storm can get out",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "trades her a pretty ribbon for calm weather, and she ties her hair up",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Storm jar room",
+    "Terrace of wind heads"
+   ],
+   "after": "She sits smiling with her hair in one thick, neat plait with a ribbon, and there is not a cloud around her."
+  },
+  {
+   "name": "Giant sea anemone",
+   "concept": "A fat red sea anemone in a low stone basin, as high as a person, swinging a hundred long stinging arms.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "touches it very gently at the foot until it pulls its arms in",
+     "Work"
+    ],
+    [
+     "Melee",
+     "slaps its arms with the flat of a blade until it pulls them in",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Tide pool court",
+    "Glass float cave"
+   ],
+   "after": "It has closed into a smooth red ball, with all its arms inside."
+  },
+  {
+   "name": "Sea horse gate",
+   "concept": "A bronze gate made of two giant sea horses with their tails knotted together, and an empty shell bowl between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the old custom and fills the shell with sea water, and the knot opens",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the pin that holds the knot and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Wave column porch",
+    "Shell horn gallery",
+    "Hall of thank-you oars"
+   ],
+   "after": "The two sea horses have swung apart, and the way between them is open."
+  }
+ ]
+}

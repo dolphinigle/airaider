@@ -1,0 +1,459 @@
+{
+ "location": "The iceberg sea",
+ "enemy": "Northern Jarldom",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Hide boat shore",
+   "concept": "A snowy beach with long boats of stretched hide resting upside down on racks of driftwood.",
+   "ground": "Frozen grey pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Walkway between icebergs",
+   "concept": "Two white icebergs as high as houses with dark water between them, crossed by a long plank walkway on floating barrels.",
+   "ground": "Wide roped planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iceberg arch",
+   "concept": "A white iceberg with an arch melted through its middle, tall enough for a ship to sail under.",
+   "ground": "Flat snowy ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seal hunters' camp",
+   "concept": "A group of round hide tents on a flat ice floe, with sledges and smoking fires between them.",
+   "ground": "Trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Whale rib hall",
+   "concept": "A long hall built of whale ribs with hides stretched over them, lit by small lamps of whale oil.",
+   "ground": "Furs over packed snow",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iceberg harbour",
+   "concept": "A small sheltered bay cut into the side of an iceberg, with fishing boats tied to iron hooks in the ice.",
+   "ground": "A sawn ice quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iceberg tunnel",
+   "concept": "A smooth tunnel melted straight through an iceberg, sunlight shining blue and green through its thin walls.",
+   "ground": "Flat blue ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lookout iceberg",
+   "concept": "A pointed iceberg with steps cut round and round it, up to a lookout's barrel on its top.",
+   "ground": "Level packed snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Walrus island",
+   "concept": "A low island of black rock with smooth resting hollows and high heaps of empty mussel shells.",
+   "ground": "Flat wet rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of ice slabs",
+   "concept": "A wide field of broken sea ice, with blue slabs as big as barn doors standing up on end in all directions.",
+   "ground": "Hard windswept ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ice block fort",
+   "concept": "A round fort of sawn ice blocks on a great floe, with fur banners and two longship bows beside its gate.",
+   "ground": "Swept hard snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sea serpent iceberg",
+   "concept": "A clear blue iceberg as high as a mountain, with the coiled skeleton of a giant sea serpent frozen inside it.",
+   "ground": "A broad flat ice floe",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Walrus with golden tusks",
+   "concept": "A fat walrus dozing on its belly, heavy caps of solid gold on both its long tusks.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "sings it to sleep and slips the golden caps off",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "pulls the golden caps off like a good dentist, so gently that it does not wake",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Hide boat shore",
+    "Walrus island"
+   ],
+   "after": "It is fast asleep, with two plain white tusks."
+  },
+  {
+   "name": "Giant cod with a box",
+   "concept": "A cod as long as a person on a low sledge, the corner of a small iron box looking out of its mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "has cleaned many a fish, and reaches in for the box",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "grips the box with both hands and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Iceberg harbour",
+    "Walkway between icebergs"
+   ],
+   "after": "The cod lies on the sledge with its mouth wide open and empty."
+  },
+  {
+   "name": "Stranded sailor",
+   "concept": "A catfolk woman in a sailor's striped shirt, sitting on her upturned rowing boat and holding up an oar with a white flag.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "wraps her in a blanket and rubs her frozen hands warm",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "hangs a blanket around her and welcomes her to the crew",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Iceberg arch",
+    "Field of ice slabs"
+   ],
+   "after": "She sits on the boat with a big smile and a warm blanket, the oar over her shoulder like a spear.",
+   "classic": "stranded sailor"
+  },
+  {
+   "name": "Raider with dried fish",
+   "concept": "A big bearded raider sitting on an old iron anchor, gnawing with all his might at a dried fish as hard as wood.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "sneaks up while he gnaws and snaps the chain around his wrists",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him so suddenly that he holds out both hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Iceberg harbour",
+    "Hide boat shore"
+   ],
+   "after": "He sits there with cuffed wrists, chained to the anchor, the dried fish still stuck in his mouth.",
+   "classic": "chained to an anchor"
+  },
+  {
+   "name": "Whale skull",
+   "concept": "The long white skull of a whale, higher than a person, lying with its jaws on the ground.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the bone into long pieces and ties them up",
+     "Work"
+    ],
+    [
+     "Mining",
+     "splits the bone along its lines with hammer and wedges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Walrus island",
+    "Iceberg arch"
+   ],
+   "after": "Only one short piece of the jaw is left.",
+   "classic": "whale bone"
+  },
+  {
+   "name": "Stretched seal hides",
+   "concept": "A row of round wooden hoops leaning on a pole, a silver-grey seal hide laced tightly into each.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unlaces the hides and stacks them fur to fur",
+     "Work"
+    ],
+    [
+     "Survival",
+     "scrapes them clean and rolls them up with salt",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Seal hunters' camp",
+    "Iceberg tunnel"
+   ],
+   "after": "The wooden hoops lean on the pole, all of them empty.",
+   "classic": "hides"
+  },
+  {
+   "name": "Silver harpoon",
+   "concept": "A silver harpoon with a blue jewel in its shaft, stuck deep in a big block of ice.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "calls it out of the ice with a spell",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "plants both feet on the block and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Iceberg tunnel",
+    "Lookout iceberg"
+   ],
+   "after": "The block of ice has only a deep narrow hole in it."
+  },
+  {
+   "name": "Heap of sledge dogs",
+   "concept": "Five fluffy sledge dogs lying asleep on top of one another in one big warm heap.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "gets the dogs to make room, and everyone sleeps warmly between them",
+     "Work"
+    ],
+    [
+     "Survival",
+     "beds everyone down among the dogs, as hunters do in a storm",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Whale rib hall",
+    "Seal hunters' camp"
+   ],
+   "after": "They lie there in their heap, tongues out and tails wagging."
+  },
+  {
+   "name": "Torn whale net",
+   "concept": "A net of rope as thick as an arm, hung over a driftwood rack, with three big holes in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "knots the holes shut, so that the net can be thrown over the raiders",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "rubs it with boiled fish glue, so that whoever is caught sticks to it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Whale rib hall",
+    "Lookout iceberg"
+   ],
+   "after": "The driftwood rack is bare."
+  },
+  {
+   "name": "Burning oil kettle",
+   "concept": "A black iron kettle of burning whale oil on three legs, its lid hanging open, spitting fiery drops in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "throws the lid shut, as with any burning pan",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "knocks the lid shut with one good shot",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Seal hunters' camp",
+    "Hide boat shore"
+   ],
+   "after": "The lid of the kettle is shut tight, with only a thin thread of smoke coming out."
+  },
+  {
+   "name": "Walrus caller",
+   "concept": "An old man with a white beard down to his belt, kneeling and blowing a long bone flute to call the war walruses.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "whistles the tune that sends the walruses home again",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the spirits of the sea to keep the beasts away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Walrus island",
+    "Lookout iceberg"
+   ],
+   "after": "He kneels there with the flute in his lap and a hand behind his ear, hearing nothing."
+  },
+  {
+   "name": "Roaring elephant seal",
+   "concept": "A giant elephant seal with a swinging nose like a short trunk, reared up high and roaring.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "bows low to it, so that it feels like the strongest",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars longer and deeper than it can",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Field of ice slabs",
+    "Iceberg arch"
+   ],
+   "after": "It lies flat on its belly with its chin on the ground, snorting peacefully."
+  },
+  {
+   "name": "Frozen wave",
+   "concept": "A great sea wave, frozen solid while it was curling over, with fish and a broken oar stuck in it, right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes the thin middle with a heavy club",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots into the thin middle until it shatters",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Walkway between icebergs",
+    "Iceberg tunnel",
+    "Field of ice slabs"
+   ],
+   "after": "There is a wide gap in the middle of the wave, with low heaps of broken blue ice beside it."
+  }
+ ]
+}

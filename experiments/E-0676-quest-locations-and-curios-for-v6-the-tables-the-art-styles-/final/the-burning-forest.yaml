@@ -71,7 +71,7 @@ curios:
   - [Smithing, cuts the lump of gold free with hammer and chisel, Work]
   - [Mining, breaks the gold off the boards with a pickaxe, Work]
   holds: [gold]
-  rooms: [Tunnel of burning trees, Dry stream bed]
+  rooms: [Tunnel of burning trees, Dry stream bed, "Imps' stump village"]
   after: The black wagon is empty, with a clean bare patch where the gold was.
 - name: Burning stump
   concept: A hollow tree stump full of flames, with a small iron box standing in the middle of them.
@@ -80,7 +80,7 @@ curios:
   - [Survival, smothers the flames with ash and lifts the box out, Work]
   - [Magic, puts the flames out with a cold spell and takes the box, Attack]
   holds: [loot box]
-  rooms: [Burned forest, "Imps' stump village"]
+  rooms: [Burned forest, "Charcoal burners' clearing"]
   after: The stump is black and cold, and its hollow is empty.
 - name: Sad forester
   concept: An elf woman in a sooty forester's coat, kneeling sadly beside the last green sapling in a ring of stones.
@@ -118,7 +118,7 @@ curios:
   - [Crafting, opens the mound and fills the charcoal into sacks, Work]
   - [Mining, digs the charcoal out with a shovel, Work]
   holds: [goods]
-  rooms: ["Charcoal burners' clearing", "Forester's house"]
+  rooms: ["Forester's house", Burned forest]
   after: The mound is broken open and empty, and no smoke comes out of it.
 - name: Burning forest shrine
   concept: A little wooden shrine on a post, all in flames, with a silver figure of a saint inside.
@@ -154,7 +154,7 @@ curios:
   - [Melee, fells it to the other side with two blows of an axe, Attack]
   - [Athletics, throws a rope around it and pulls it down to the other side, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Tunnel of burning trees, Dry stream bed]
+  rooms: [Dry stream bed, "Forester's house"]
   after: The trunk lies on the ground beside its stump, black and smoking, with no flames left.
 - name: Imp with bellows
   concept: A small red imp sitting beside a fire and pumping it up with big bellows, so that the flames grow higher and higher.

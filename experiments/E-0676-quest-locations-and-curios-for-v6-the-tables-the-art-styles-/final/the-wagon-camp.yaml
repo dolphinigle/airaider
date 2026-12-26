@@ -127,7 +127,7 @@ curios:
   - [Smithing, pulls out the long nails one by one, Work]
   - [Mining, levers the chair off the boards with a pickaxe, Work]
   holds: [valuable item]
-  rooms: [Wagon roof walk, Kitchen wagon]
+  rooms: [Wagon roof walk, Robbed caravan camp]
   after: The dirty handcart stands there with four holes in its boards, and the chair is gone.
 - name: Beast doctor's trunk
   concept: An open trunk with a painted red paw on it, full of bandages as wide as bed sheets and jars as big as buckets.
@@ -136,7 +136,7 @@ curios:
   - [Doctor, "uses very small amounts of it on everyone's wounds", "Work, then all Rest"]
   - [Tailoring, "cuts the giant bandages to size and binds everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Beast feeding place, Inside a war wagon]
+  rooms: [Beast feeding place, Inside a war wagon, Kitchen wagon]
   after: The trunk is empty, with one long strip of bandage hanging over its edge.
 - name: Spiked war chariot
   concept: A small two-wheeled chariot with long blades on its wheels, ready for the next battle.
@@ -157,7 +157,7 @@ curios:
   rooms: [Plain of wheel tracks, Lone thorn tree]
   after: The red hill stands quiet, without a single ant on it.
 - name: Lookout on a mast
-  concept: A goblin in a barrel on top of a ship's mast on wheels, looking out over the camp with a long spyglass.
+  concept: A goblin in a barrel on top of a short ship's mast on wheels, looking out over the camp with a long spyglass.
   kind: person
   skills:
   - [Athletics, shakes the mast until he is dizzy and drops the spyglass, Work]

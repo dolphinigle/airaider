@@ -1,0 +1,187 @@
+location: The dragon graveyard
+enemy: Dragon Throne
+land: Ruins
+rooms:
+- name: Crossed horns
+  concept: The mouth of a rocky valley between two giant dragon horns, which stand crossed like a gate.
+  ground: Pale trodden gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Road of broken lids
+  concept: An old burial road lined with stone tombs as long as ships, their huge lids cracked and pushed aside.
+  ground: Cracked paving slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Half-buried dragon
+  concept: A whole dragon skeleton half sunk in the valley floor, its backbone rising out of the grass like a row of hills.
+  ground: Thin yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: giant skeleton in the ground
+- name: Under the wing bones
+  concept: The bones of a giant folded wing, leaning over the path like the beams of a roof, with old ragged skin between them.
+  ground: Hard grey earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Tail bone trench
+  concept: A deep narrow trench in the rock, with the long tail of a buried dragon winding along its wall.
+  ground: Flat trench floor
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bone carvers' huts
+  concept: A cluster of round huts with dragon skulls for roofs, smoke coming out of their noses and carving benches at their doors.
+  ground: White bone dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of urns
+  concept: A wide slope of clay burial urns as high as huts, painted with red dragons, some of them fallen and broken.
+  ground: Red potsherds and sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fallen tomb temple
+  concept: A roofless hall of broken pillars carved like dragon necks, with ivy hanging from their stone jaws.
+  ground: Old square stone tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Rain-filled coffin
+  concept: A stone coffin as big as a pond, open and full of dark rain water, with steps leading up to its edge.
+  ground: A wet stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue flame terrace
+  concept: A scorched black terrace where dead dragons were once burned, with small blue flames still coming out of its cracks.
+  ground: Glassy black rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside the great skull
+  concept: The inside of a dragon skull as big as a church, with light falling through its eye holes and teeth like pillars.
+  ground: Smooth white bone
+  cover: indoors
+  holds: [fight, boss]
+- name: First dragon's tomb
+  concept: A towering unbroken tomb with a sleeping stone dragon on its lid, red banners around it and golden bowls of fire.
+  ground: Wide red marble slabs
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Rider without a dragon
+  concept: An elf woman in worn leather armour, sitting beside a big moss-covered dragon skull with an empty saddle on her knees.
+  kind: person
+  skills:
+  - [Spirit, "calls the dragon's spirit back for one last goodbye", Attack]
+  - [Artistry, "plays the old riders' farewell song with her", Work]
+  holds: [recruit]
+  rooms: [Half-buried dragon, Rain-filled coffin]
+  after: She stands beside the skull with the saddle over her shoulder, wiping her eyes and smiling.
+- name: Grave robber
+  concept: A human woman in dusty leathers, kneeling with a saw between the open jaws of a dragon skull, which are held apart by a stick.
+  kind: person
+  skills:
+  - [Athletics, "kicks the stick away, and the jaws fall shut around her", Work]
+  - [Intimidation, "roars like a living dragon, and she jumps right into the jaws to hide", Angry]
+  holds: [captive]
+  rooms: [Road of broken lids, Tail bone trench, Under the wing bones]
+  after: The jaws are shut, and her furious face and her roped hands look out between the big teeth.
+  classic: grave robber
+- name: Drake bones on gold
+  concept: The skeleton of a horse-sized drake with glowing yellow eye holes, curled around a heap of gold coins and still guarding it.
+  kind: thing
+  skills:
+  - [Spirit, tells the old guard that its watch is over, Attack]
+  - [Roguery, "takes the coins one by one, until there is nothing left to guard", Work]
+  holds: [gold]
+  rooms: [Fallen tomb temple, Under the wing bones]
+  after: The skeleton lies with its head on its front claws and dark eye holes, with nothing but bare ground beside it.
+- name: Claw around a box
+  concept: A dragon's bony claw as high as a person, rising out of a heap of stones and gripping a small iron box.
+  kind: thing
+  skills:
+  - [Doctor, knows how joints work and loosens one finger after the other, Work]
+  - [Crafting, pulls the pegs out of its finger joints with pincers, Work]
+  holds: [loot box]
+  rooms: [Tail bone trench, Rain-filled coffin]
+  after: The bony claw stands wide open, and there is nothing in it.
+- name: Giant bone
+  concept: A dragon's thigh bone, twice as high as a person, standing upright in the ground, red crystals shining inside its broken top.
+  kind: thing
+  skills:
+  - [Mining, cracks it open along one side and chips the crystals out, Work]
+  - [Alchemy, opens one side with acid and washes the crystals out, Work]
+  holds: [material]
+  rooms: [Half-buried dragon, Crossed horns]
+  after: The giant bone is open down one side, white and hollow, with no red crystal left.
+  classic: giant bone
+- name: Bone carver's cart
+  concept: A small handcart full of combs, buttons, dice and needles, all carved out of white dragon bone.
+  kind: thing
+  skills:
+  - [Tailoring, picks the smoothest buttons and needles and threads them on strings, Work]
+  - [Artistry, carves pretty patterns into the plain ones and packs them all, Work]
+  holds: [goods]
+  rooms: ["Bone carvers' huts", Road of broken lids]
+  after: The handcart is empty except for some white shavings.
+- name: Dragon skull trophy
+  concept: A horned dragon skull on a wooden post, a hunter's trophy, with thick golden rings around both its horns.
+  kind: thing
+  skills:
+  - [Melee, "knocks off the tips of the horns with one swing, and the rings slide down", Attack]
+  - [Smithing, saws off the tips of the horns and pulls the rings over them, Work]
+  holds: [valuable item]
+  rooms: [Crossed horns, Fallen tomb temple]
+  after: The skull is still on its post, but both its horns are cut short, and the golden rings are gone.
+  classic: dragon skull trophy
+- name: Warm dragon heart
+  concept: A dragon's heart turned to stone, as big as an oven, glowing deep red and warm on a low stone block.
+  kind: thing
+  skills:
+  - [Spirit, "wakes its old fire once more, and the warmth heals everyone", "Work, then all Rest"]
+  - [Cooking, cooks a strong soup on top of it for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Rain-filled coffin, Field of urns, Under the wing bones]
+  after: The stone heart is grey and cold, with thin white ash on it.
+- name: Tub of dragon teeth
+  concept: A big wooden tub full of dark earth, with a row of long white dragon teeth stuck in it like onions.
+  kind: thing
+  skills:
+  - [Lore, says the old words that turn dragon teeth into warriors, Work]
+  - [Nature, waters them and makes them sprout in a minute, Work]
+  holds: [next fight easier]
+  rooms: [Field of urns, "Bone carvers' huts"]
+  after: Four bony arms with old swords stick up out of the earth in the tub, ready to fight for the squad.
+- name: Skull with green fire
+  concept: A dragon skull as big as a wagon wheel on a heap of stones, green flames shooting out of its eyes and nose.
+  kind: thing
+  skills:
+  - [Magic, blows an icy wind through it until the flames are gone, Attack]
+  - [Survival, "throws wet blankets over it until the fire is out, and takes them off again", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Blue flame terrace, Crossed horns]
+  after: The skull is dark and black with soot, with a last thread of smoke coming out of its nose.
+- name: Priest waking bones
+  concept: A dragonkin man in red priest's robes, holding a bowl of burning coals over a heap of bones that begin to tremble.
+  kind: person
+  skills:
+  - [Negotiation, "asks what he is paid for waking the dead, and it is so little that he stops", Talk]
+  - [Leadership, "orders him in the Hoardlord's name to stop wasting coals, and he obeys at once", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Blue flame terrace, "Bone carvers' huts", Field of urns]
+  after: He sits on the heap of quiet bones with the cold bowl in his lap, resting his feet.
+- name: Lashing tail bone
+  concept: A dragon's bony tail growing out of a mound of earth, whipping from side to side with a spiked tip.
+  kind: thing
+  skills:
+  - [Survival, catches the tip with a rope and ties it down, Work]
+  - [Athletics, "jumps on it, holds the tip down and ties it up", Work]
+  holds: ["danger: one injury"]
+  rooms: [Tail bone trench, Half-buried dragon]
+  after: The tail is bent into a ring, its spiked tip tied to the mound with a rope, and it cannot move.
+- name: Wall of dragon bones
+  concept: Round bones from a dragon's back, each as big as a barrel, piled up high above a person's head across the way.
+  kind: thing
+  skills:
+  - [Mining, "breaks the lowest ones with a pickaxe, and the middle comes down", Work]
+  - [Melee, smashes a way through with a heavy hammer, Attack]
+  - [Crafting, levers the bones apart with a long beam, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Crossed horns, Road of broken lids, Tail bone trench]
+  after: There is a wide gap through the middle of the wall, with the giant bones lying to its left and right.

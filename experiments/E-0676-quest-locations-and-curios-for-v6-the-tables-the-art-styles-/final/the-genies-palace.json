@@ -1,0 +1,460 @@
+{
+ "location": "The genie's palace",
+ "enemy": "Catfolk Bazaar",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Road to the golden domes",
+   "concept": "A white road between high dunes, with a palace of golden domes and thin towers shining at its end.",
+   "ground": "Smooth white paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gate of golden genies",
+   "concept": "A high pointed gate between two golden statues of genies as tall as towers, their arms folded and their eyes shut.",
+   "ground": "Flat swept sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue water court",
+   "concept": "A bright court with a long still blue pool, slim white columns around it and a golden dome mirrored in the water.",
+   "ground": "Blue and white tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace rose garden",
+   "concept": "A walled garden with star-shaped beds of red roses, orange trees and a small marble tea pavilion.",
+   "ground": "White marble paths",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk curtain corridor",
+   "concept": "A very high, narrow corridor hung with long silk curtains in every colour, all of them blowing without any wind.",
+   "ground": "Mirror-smooth marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace sweets kitchen",
+   "concept": "A warm kitchen with round clay ovens and jars of candied fruit, and a whole little palace built out of sugar.",
+   "ground": "Flour-dusted tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water pipe room",
+   "concept": "A low round room with deep cushions, tall brass water pipes and a blue haze under a carved wooden ceiling.",
+   "ground": "Layers of soft rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flying carpet stable",
+   "concept": "A stable of golden arches, where flying carpets hang over the rails of the stalls instead of horses.",
+   "ground": "Clean raked straw",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace treasury",
+   "concept": "A round vault behind an open golden gate, with shelves of crowns, jars of pearls and heaps of golden plates.",
+   "ground": "Black polished stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "treasury"
+  },
+  {
+   "name": "Balcony over the dunes",
+   "concept": "A wide white balcony with pointed arches and hanging brass lamps, high above an endless sea of dunes.",
+   "ground": "Cool white marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Peacock throne hall",
+   "concept": "A splendid hall under a golden dome, with a throne shaped like a peacock, its open tail full of jewels.",
+   "ground": "A huge red and gold carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of the giant lamp",
+   "concept": "A vast dark blue hall with one golden oil lamp as big as a ship, its blue smoke swirling up into a dome of stars.",
+   "ground": "Dark blue star tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Bathtub of gold",
+   "concept": "A white marble bathtub on golden feet, filled to its edge with gold coins, a back brush and slippers beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls the plug, and the coins run out into a sack",
+     "Work"
+    ],
+    [
+     "Mining",
+     "shovels the gold into sacks like gravel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Palace treasury",
+    "Blue water court"
+   ],
+   "after": "The bathtub stands there white and empty, with the back brush and the slippers still beside it."
+  },
+  {
+   "name": "Hand of blue smoke",
+   "concept": "A big hand of blue smoke rising out of a round bottle, its fingers closed around a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "tickles the palm with a feather until it lets go and slips back into its bottle",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "shows the smoke spirit a holy light, and it slips back into its bottle",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Water pipe room",
+    "Gate of golden genies"
+   ],
+   "after": "Only the round bottle stands there, with its cork in and a little blue smoke inside."
+  },
+  {
+   "name": "Floating palace guard",
+   "concept": "A catfolk woman in guard's silks, who wished to be as light as a feather, floating feet up and clinging to a heavy brass pot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "nails thick iron soles under her boots, and she sinks down",
+     "Work"
+    ],
+    [
+     "Magic",
+     "breaks the spell of the silly wish",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Balcony over the dunes",
+    "Road to the golden domes"
+   ],
+   "after": "She stands with both feet on the ground beside the pot, laughing and patting her own legs."
+  },
+  {
+   "name": "Wicked royal adviser",
+   "concept": "A thin man with a pointed black beard and a very tall turban, smiling on a cushion beside a brass water pipe.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind him and winds the hose of the pipe around him",
+     "Walk"
+    ],
+    [
+     "Magic",
+     "makes the hose of the pipe wind itself around him like a snake",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Water pipe room",
+    "Silk curtain corridor"
+   ],
+   "after": "He sits there with a sour face, the long red hose wound around his arms, his wrists tied and his turban down over one eye.",
+   "classic": "evil royal adviser"
+  },
+  {
+   "name": "Hardened blue smoke",
+   "concept": "A curl of blue smoke from a genie's lamp, twice as high as a person, which has turned as hard and clear as glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knocks it into pieces with a small hammer",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "draws a line of acid around it and breaks off clean pieces",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Gate of golden genies",
+    "Palace rose garden"
+   ],
+   "after": "Only a short blue stump is left on the ground, with a few splinters around it."
+  },
+  {
+   "name": "Tower of honey cakes",
+   "concept": "A round table with a tower of golden honey cakes, almonds and candied cherries, higher than a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "dips the cakes in more syrup so that they keep, and packs them in tins",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a box with ten trays and packs the cakes in layers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Palace sweets kitchen",
+    "Palace rose garden"
+   ],
+   "after": "The table is empty except for crumbs and one cherry."
+  },
+  {
+   "name": "Shy flying carpet",
+   "concept": "A small red carpet with golden tassels, rearing up like a nervous horse, tied to a brass post by a cord.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "darns the hole in its corner, and it gratefully rolls itself up",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls up a soft warm wind, the way carpets like it, and it comes along",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Flying carpet stable",
+    "Balcony over the dunes"
+   ],
+   "after": "The brass post stands there alone, with the cord lying at its foot.",
+   "classic": "magic carpet"
+  },
+  {
+   "name": "Genie in a lamp",
+   "concept": "A handsome blue genie rising out of an old brass lamp from the waist up, his arms folded, ready to grant one wish.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "haggles until one wish is enough to heal the whole squad",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "words the wish so exactly that nothing can go wrong, and everyone is healed",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Palace treasury",
+    "Gate of golden genies"
+   ],
+   "after": "The genie bows with a satisfied smile, one hand on his heart, golden sparks around his fingers.",
+   "classic": "genie's lamp"
+  },
+  {
+   "name": "King's writing desk",
+   "concept": "A low golden writing desk with a feather pen, papers and the big royal seal, everything that a royal order needs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "copies the king's writing, and an order sends half the guards to bed",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "changes two words in an old order and seals it again, and the guards go to bed",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Silk curtain corridor",
+    "Palace treasury"
+   ],
+   "after": "The pen lies in a blot of ink, the papers are gone and the seal is red with fresh wax."
+  },
+  {
+   "name": "Sandstorm in a bottle",
+   "concept": "A glass bottle as tall as a person with a sandstorm raging inside, its cork half out and hot sand shooting past it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps on the cork until it sits tight",
+     "Work"
+    ],
+    [
+     "Survival",
+     "ties a cloth over eyes and mouth, and hammers the cork back in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Road to the golden domes",
+    "Balcony over the dunes"
+   ],
+   "after": "The cork sits tight in the bottle, and the sand has settled at its bottom."
+  },
+  {
+   "name": "Elephant clock",
+   "concept": "A big brass clock shaped like an elephant with a tower on its back, a brass man lifting his hammer to a gong.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends the brass hammer so far back that it can never strike",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the little hammer out of line, so that it can never strike",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Blue water court",
+    "Palace treasury"
+   ],
+   "after": "The brass man holds a hammer bent backwards over his own shoulder, and the gong hangs still."
+  },
+  {
+   "name": "Genie in a teapot",
+   "concept": "A small, furious red genie growing out of the spout of a big silver teapot, boxing at everybody who passes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "boxes back until he shakes hands like a good loser",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that he folds his arms and behaves",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Palace sweets kitchen",
+    "Flying carpet stable",
+    "Palace rose garden"
+   ],
+   "after": "The red genie leans out of the spout with folded arms and a crooked, respectful smile."
+  },
+  {
+   "name": "Grabbing curtain",
+   "concept": "A heavy purple curtain between two golden columns, its folds shaped like arms that grab at everybody who wants to pass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "ties each half back to its column with a tight golden cord",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "wrestles each half to its column and ties it there",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Water pipe room",
+    "Flying carpet stable",
+    "Blue water court"
+   ],
+   "after": "Both halves are tied tightly to their columns with golden cord, and the way between them is free."
+  }
+ ]
+}

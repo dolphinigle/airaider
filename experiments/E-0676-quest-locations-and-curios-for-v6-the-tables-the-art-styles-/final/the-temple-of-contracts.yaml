@@ -1,0 +1,187 @@
+# The temple of contracts (Devils, Sanctum). One writer, rooms and curios together. Here every contract is signed, sealed and kept; nobody reads the small print.
+location: The temple of contracts
+enemy: Devils
+land: Sanctum
+rooms:
+- name: Paper-wrapped columns
+  concept: A dark temple front with two rows of thick columns, wrapped from top to bottom in fluttering signed contracts.
+  ground: Broad black flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Avenue of golden pens
+  concept: A straight avenue between two rows of golden pens as tall as trees, their points stuck in the earth.
+  ground: A wide marble path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Contract corridor
+  concept: A tall narrow corridor papered with thousands of yellow contracts, a red seal glowing on every one.
+  ground: A dark golden carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Room of magnifying glasses
+  concept: A round room with magnifying glasses as big as windows on brass arms, showing tiny letters on its walls enormously large.
+  ground: Polished brown stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Court of the paper tree
+  concept: A square courtyard with a big black tree in its middle, contracts growing on its twigs instead of leaves.
+  ground: White temple gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Paper drying loft
+  concept: A long wooden loft with open shutters, and hundreds of sheets of paper drying on lines under its roof.
+  ground: Light wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Ink cellar
+  concept: A vaulted cellar with three round stone wells, one full of black ink, one of red and one of gold.
+  ground: Ink-stained flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of brass seals
+  concept: A high hall with brass seals as big as church bells, hanging from its beams on thick red ropes.
+  ground: Warm red tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of granted wishes
+  concept: A long hall of golden statues, each one a person hugging what they wished for, a crown, a ship or a huge cake.
+  ground: Black and gold tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of life candles
+  concept: A dark dome with thousands of candles on ledges up to its top, some tall and new, some burnt right down.
+  ground: Smooth wax-spotted stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Great signing hall
+  concept: A gigantic red hall with a table as long as a ship, and a golden inkpot as big as a pond at its end.
+  ground: A long red carpet
+  cover: indoors
+  holds: [fight, boss]
+- name: Altar of golden scales
+  concept: A vast golden temple hall with a pair of giant scales on its altar, high as a tower, under walls covered with contracts.
+  ground: Gleaming black marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Unfair scales
+  concept: Golden scales as high as a person, with a small lead devil in the low pan and a small tin knight in the high one.
+  kind: thing
+  skills:
+  - [Mining, puts a heavy lump of ore beside the knight, Work]
+  - [Spirit, "blesses the little knight, and he suddenly weighs more than any devil", Attack]
+  holds: [next fight easier]
+  rooms: [Room of magnifying glasses, Hall of brass seals, Hall of granted wishes]
+  after: The knight's pan is at the very bottom now, and the lead devil's hangs high in the air.
+  classic: weighing scales
+- name: Paper and ink stand
+  concept: A tall stand with thick rolls of cream-coloured paper and rows of ink bottles in black, red and gold.
+  kind: thing
+  skills:
+  - [Crafting, bends a corner of each roll and packs up the toughest paper, Work]
+  - [Alchemy, "sniffs at the inks, leaves the cursed ones and packs up the rest", Work]
+  holds: [goods]
+  rooms: [Contract corridor, Room of magnifying glasses]
+  after: The stand is empty except for one little bottle with smoke coming out of it.
+  classic: paper and ink
+- name: Forger with ten pens
+  concept: A catfolk woman with ten pens stuck in her hair, grinning at a desk as she practises other people's signatures.
+  kind: person
+  skills:
+  - [Roguery, sneaks up behind her chair with a very long rope, Walk]
+  - [Lore, "proves to her that all her signatures have the same mistake, until she gives herself up", Talk]
+  holds: [captive]
+  rooms: [Room of magnifying glasses, Contract corridor]
+  after: She sits on her chair, wrapped in rope from her shoulders to her knees, with a blot of ink on her sulky face.
+  classic: forger; rope from shoulders to knees
+- name: Man bound by a contract
+  concept: A dragonkin man in a white shirt, wrapped tightly in a long contract whose glowing golden words bind his arms.
+  kind: person
+  skills:
+  - [Magic, "puts out the golden words with a counterspell, and it is only paper again", Attack]
+  - [Doctor, "pulls it off in one go, like an old plaster", Work]
+  holds: [recruit]
+  rooms: [Contract corridor, Court of the paper tree, Paper-wrapped columns]
+  after: He stands there with his arms spread wide, laughing, with the torn dark contract around his feet.
+- name: Sack on a contract
+  concept: A fat open sack of gold on a small table, on top of a glowing contract with an empty line for a name.
+  kind: thing
+  skills:
+  - [Roguery, "signs with somebody else's name and takes the gold", Work]
+  - [Lore, finds the one line that gives the gold away for free, Work]
+  holds: [gold]
+  rooms: [Hall of granted wishes, Contract corridor]
+  after: Only the contract lies on the table, and a cross face of red smoke rises from it.
+- name: Box in the inkpot
+  concept: A brass inkpot as big as a bathtub, full of black ink, the corner of a small locked box sticking out of it.
+  kind: thing
+  skills:
+  - [Survival, hooks the box with a rope and pulls until the whole pot tips over, Work]
+  - [Athletics, "tips the heavy pot over, and the box slides out", Work]
+  holds: [loot box]
+  rooms: [Ink cellar, Avenue of golden pens]
+  after: The big inkpot lies on its side in a black puddle, with nothing in it.
+- name: Goose with golden quills
+  concept: A big black goose on a nest of torn paper, with shining golden quills in its wings.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its neck until it holds out its loose golden quills, Talk]
+  - [Nature, knows which quills are ripe to fall and picks them up, Work]
+  holds: [material]
+  rooms: [Court of the paper tree, Paper drying loft]
+  after: The goose sits on its paper nest and preens its wings, which are all black now.
+- name: Statue with a diamond pen
+  concept: A golden statue of a smiling devil on a low block, holding out a pen with a diamond as big as an egg.
+  kind: thing
+  skills:
+  - [Crafting, saws through its two golden fingers and takes the pen, Work]
+  - [Ranged, "shoots off the two fingers with the pen from far off, out of reach of any curse", Attack]
+  holds: [valuable item]
+  rooms: [Paper-wrapped columns, Hall of life candles]
+  after: The golden devil still smiles and holds out its hand, but two fingers and the pen are missing.
+- name: Short life candles
+  concept: A row of life candles on an iron stand, burnt down almost to nothing, and the squad feels at once whose they are.
+  kind: thing
+  skills:
+  - [Doctor, "builds them up carefully with fresh wax, and all the wounds close", "Work, then all Rest"]
+  - [Spirit, "prays over them, and they grow again like flowers", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Room of magnifying glasses, Hall of brass seals]
+  after: The candles on the iron stand are tall and white and burn with big bright flames.
+- name: Magic seal
+  concept: A round seal of glowing red wax, as high as a person, in an iron ring on a stand, shooting out red lightning.
+  kind: thing
+  skills:
+  - [Alchemy, "brushes a cold paste on the wax, and it cracks right through", Work]
+  - [Magic, "breaks its power with a spell, and it cracks right through", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Paper-wrapped columns, Avenue of golden pens, Hall of life candles]
+  after: The seal is dark and dull, with a deep crack right through its middle.
+  classic: magic seal
+- name: Paper lion
+  concept: A lion folded out of old contracts, as big as a real one, roaring and showing teeth of sharp paper.
+  kind: thing
+  skills:
+  - [Nature, calls down a cloudburst just over its head, Attack]
+  - [Cooking, empties a whole pot of soup over it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Paper drying loft, Court of the paper tree, Hall of life candles]
+  after: There is only a soggy heap of paper left, with one folded ear on top.
+- name: Devil with a red pen
+  concept: A handsome devil in a red suit with small horns, holding out a pen and a contract and about to call his partners.
+  kind: person
+  skills:
+  - [Negotiation, haggles over the first word for so long that he loses all patience, Talk]
+  - [Leadership, declares that this company signs nothing before breakfast, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Paper-wrapped columns, Hall of granted wishes, Ink cellar]
+  after: He sits on the ground with his head in his hands, the contract crumpled beside him.
+- name: Giant roll of paper
+  concept: A roll of paper, thicker than a person is tall, lying right across the way.
+  kind: thing
+  skills:
+  - [Melee, cuts straight through the middle of it, Attack]
+  - [Crafting, saws it through in the middle with a long saw, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Avenue of golden pens, Ink cellar, Room of magnifying glasses]
+  after: The roll lies there in two pieces, with a wide gap between them.

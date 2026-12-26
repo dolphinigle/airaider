@@ -254,17 +254,17 @@
   },
   {
    "name": "Barrow of seaweed bales",
-   "concept": "A wooden barrow piled high with tight bales of dried green seaweed, tied with string.",
+   "concept": "A wooden barrow piled high with tight bales of green seaweed, tied with string.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "tastes it and takes the bales that make the best soup",
+     "knows how good it is in soup and packs up every bale",
      "Work"
     ],
     [
      "Survival",
-     "wraps the bales in waxed cloth, so that they stay dry",
+     "wraps the bales in wet cloth, so that they stay fresh",
      "Work"
     ]
    ],
@@ -275,7 +275,7 @@
     "Merfolk's seaweed fields",
     "Seaweed forest"
    ],
-   "after": "The barrow is empty except for a few green crumbs."
+   "after": "The barrow is empty except for a few green shreds."
   },
   {
    "name": "Stormy ship in a bottle",
@@ -380,7 +380,7 @@
   },
   {
    "name": "Merwoman with a lamp fish",
-   "concept": "A merwoman watchman with an ugly lamp fish on a leash like a dog, its lamp glowing red because it smells strangers.",
+   "concept": "A merwoman on watch with an ugly lamp fish on a leash like a dog, its lamp glowing red because it smells strangers.",
    "kind": "person",
    "skills": [
     [

@@ -108,7 +108,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, sorts the silver feathers and ties them into bundles, Work]
-  - [Nature, "knows which feathers the moon has turned to silver, and takes only those", Work]
+  - [Nature, "draws the silver feathers out of the reeds without breaking one", Work]
   holds: [material]
   rooms: [Black swan bay, Swan-neck bridge]
   after: Only bare reeds and twigs are left in the nest.
@@ -116,7 +116,7 @@ curios:
   concept: A silver tub on three feet, full of ice and dark green bottles of sparkling wine.
   kind: thing
   skills:
-  - [Cooking, tastes one and packs the good bottles in straw, Work]
+  - [Cooking, tastes one and packs the bottles in straw, Work]
   - [Alchemy, "seals the corks with wax, so that the bubbles stay in", Work]
   holds: [goods]
   rooms: [Silver boat landing, Pavilion by the lake]

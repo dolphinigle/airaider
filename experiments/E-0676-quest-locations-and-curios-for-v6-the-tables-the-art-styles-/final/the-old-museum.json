@@ -45,7 +45,7 @@
   },
   {
    "name": "Room of strange things",
-   "concept": "A crowded dark room with cracked glass cases full of masks, fossils, odd machines and things in jars.",
+   "concept": "A crowded dark room with tall shelves of masks, fossils, strange hats and odd machines, right up to the ceiling.",
    "ground": "Creaking dark parquet",
    "cover": "indoors",
    "holds": [
@@ -172,14 +172,14 @@
     "loot box"
    ],
    "rooms": [
-    "Planet room",
+    "Domed entrance hall",
     "Hall of marble heroes"
    ],
    "after": "The globe stands wide open in two halves, and it is empty."
   },
   {
    "name": "Bone scholar",
-   "concept": "A big orc man with round glasses and a bow tie, kneeling before a little dragon skeleton, one bone too many in his hand.",
+   "concept": "A big orc man with round glasses and a bow tie, kneeling before the skeleton of a big lizard, one bone too many in his hand.",
    "kind": "person",
    "skills": [
     [
@@ -200,7 +200,7 @@
     "Giant bone hall",
     "Statue repair workshop"
    ],
-   "after": "He stands beside the finished little skeleton with both arms in the air and a beaming smile."
+   "after": "He stands beside the finished skeleton with both arms in the air and a beaming smile."
   },
   {
    "name": "Crooked curator",

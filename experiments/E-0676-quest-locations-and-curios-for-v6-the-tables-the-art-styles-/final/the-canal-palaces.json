@@ -1,0 +1,463 @@
+{
+ "location": "The canal palaces",
+ "enemy": "Devils",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Dark canal",
+   "concept": "A wide dark canal between tall old palaces, with striped mooring poles and red lanterns mirrored in the water.",
+   "ground": "A broad stone quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "canal"
+  },
+  {
+   "name": "White prison bridge",
+   "concept": "A covered bridge of white marble with barred windows, high over a canal between two black walls.",
+   "ground": "Smooth quay stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace boathouse",
+   "concept": "A long arched boathouse with black boats on the dark water, their curly bows shining with gold.",
+   "ground": "A wide wooden landing",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "boathouse"
+  },
+  {
+   "name": "Flooded entrance hall",
+   "concept": "A grand entrance hall whose lower half has sunk under still green water, with a marble staircase rising out of it.",
+   "ground": "A dry marble landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of secret portraits",
+   "concept": "A round room hung to the ceiling with portraits, every one covered by a black cloth with a red seal.",
+   "ground": "Dark polished wood",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Snail stair courtyard",
+   "concept": "A narrow courtyard with a white stair tower winding up like a snail's shell, open arches all the way to the top.",
+   "ground": "Worn courtyard tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass room over the canal",
+   "concept": "A round room built out over the water, all tall windows, with little white tables and clouds painted on its ceiling.",
+   "ground": "A checkered marble floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Narrow back canal",
+   "concept": "A canal hardly wider than a boat, with washing lines, crooked balconies and little back doors above green water.",
+   "ground": "A narrow brick quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace roof terrace",
+   "concept": "A roof terrace with stone vases, over a sea of tiled roofs and chimneys shaped like flowerpots.",
+   "ground": "Flat warm roof tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bedroom with a boat bed",
+   "concept": "A bedroom with a golden bed shaped like a boat, blue silk curtains for its sails and waves painted all around.",
+   "ground": "A thick blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden palace landing",
+   "concept": "A palace front covered in gold leaf, rising straight out of the canal, with wide steps and a dozen black boats before it.",
+   "ground": "A broad marble landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Boat throne hall",
+   "concept": "A vast hall with a canal running through its middle, and a huge black boat at its end that carries a devil's throne.",
+   "ground": "A long marble quay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Chest with a devil's face",
+   "concept": "A red treasure chest whose lock is a golden devil's face, holding the key tightly between its teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "holds pepper under its nose until it sneezes the key out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "pulls the key out of its teeth with pliers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Flooded entrance hall",
+    "Bedroom with a boat bed"
+   ],
+   "after": "The chest stands open and empty, and the devil's face on its lock pokes out its tongue.",
+   "classic": "treasure chest"
+  },
+  {
+   "name": "Blackmailing painter",
+   "concept": "An elf woman at an easel, grinning as she paints two nobles in a secret kiss, to sell the picture to them.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "shouts so suddenly that she jumps head first into her own painting",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "creeps up and pulls the painting down over her head",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Palace roof terrace",
+    "Snail stair courtyard"
+   ],
+   "after": "Her sour face looks out of a hole in the painting, the frame sits tight around her arms, and her wrists are tied.",
+   "classic": "blackmailer"
+  },
+  {
+   "name": "Two glasses of wine",
+   "concept": "A smiling lady in a black silk gown, holding out two glasses of red wine, green smoke curling out of one of them.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "swaps the two glasses while she looks away",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "drinks to her health so politely that she has to empty hers first",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Glass room over the canal",
+    "Snail stair courtyard"
+   ],
+   "after": "She sits on the ground, green in the face and hiccuping, with an empty glass beside her.",
+   "classic": "poisoned wine"
+  },
+  {
+   "name": "Woman in a mortar tub",
+   "concept": "A human woman in a sailor's shirt, stuck with both feet in a tub of hard mortar and scolding loudly.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "splits the mortar with one well-placed blow",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours on vinegar until the mortar is soft again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dark canal",
+    "Narrow back canal",
+    "Palace boathouse"
+   ],
+   "after": "She dances barefoot beside the broken tub and laughs."
+  },
+  {
+   "name": "Giant powdered wig",
+   "concept": "A white powdered wig as tall as a person on a wooden stand, the corner of a small locked box peeping out of its curls.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "combs the curls apart and lifts the box out",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "piles the curls up in a newer fashion and finds the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bedroom with a boat bed",
+    "Room of secret portraits"
+   ],
+   "after": "The wig stands on its wooden stand with a big hole in its curls."
+  },
+  {
+   "name": "Golden lace pillow",
+   "concept": "A round pillow on a stand with a half-finished piece of lace, made of real gold thread on little wooden bobbins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "takes the lace off and winds up all the gold thread",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "snips the gold thread and rolls it up for melting",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Room of secret portraits",
+    "Snail stair courtyard",
+    "Bedroom with a boat bed"
+   ],
+   "after": "Only the bare pillow with a few pins is left on the stand."
+  },
+  {
+   "name": "Rack of velvet slippers",
+   "concept": "A little wooden rack with rows of velvet slippers in every colour, embroidered with golden boats and stars.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "picks out the pairs with the finest embroidery and packs them up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fills them with dry straw against the damp and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Dark canal",
+    "White prison bridge"
+   ],
+   "after": "The rack is empty except for two slippers that do not match."
+  },
+  {
+   "name": "Fat palace lapdog",
+   "concept": "A very fat white lapdog on a little golden chair, growling, with a collar of big diamonds around its neck.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its belly and undoes the collar",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "feeds it a roast chicken, and it does not even notice the hand at its collar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bedroom with a boat bed",
+    "Glass room over the canal",
+    "Flooded entrance hall"
+   ],
+   "after": "It lies on its back on the little chair with its tongue out, and its neck is bare."
+  },
+  {
+   "name": "Tower of cakes",
+   "concept": "A silver stand with five layers of little cream cakes, pink, white and green, and a pot of hot chocolate beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "tastes a cake and prescribes three of them for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "stirs healing herbs into the chocolate, and everyone sits down and feasts",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Glass room over the canal",
+    "Palace roof terrace"
+   ],
+   "after": "There are only crumbs and one single cherry on the silver stand."
+  },
+  {
+   "name": "Guards' boat",
+   "concept": "A black boat with a red devil's head at its bow, standing on two wooden stands, ready to bring more guards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws a round hole in its bottom",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops a big hole in its bottom",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Dark canal",
+    "Narrow back canal"
+   ],
+   "after": "The boat still stands there, with a hole in its bottom big enough for a pig."
+  },
+  {
+   "name": "Screaming wine glasses",
+   "concept": "A small round table with a dozen crystal glasses, all trembling and screaming so shrilly that ears bleed.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots them from a safe distance, one after the other",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "bursts them all at once with one deep, humming spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Glass room over the canal",
+    "Flooded entrance hall"
+   ],
+   "after": "The little table is covered with glittering broken glass, and it is quiet."
+  },
+  {
+   "name": "Nosy countess",
+   "concept": "An old countess in a huge feathered hat, a spyglass at her eye and a big brass bell in her hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her a much juicier piece of gossip about her neighbour",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "tells her which of her neighbour's grandfathers was a goat",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "White prison bridge",
+    "Palace roof terrace"
+   ],
+   "after": "She giggles behind her hand, and the spyglass and the bell lie forgotten at her feet."
+  },
+  {
+   "name": "Giant golden sofa",
+   "concept": "A gigantic golden sofa with red cushions, wedged tightly between two pillars and blocking the whole way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "tips it up on one end with a mighty heave",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unscrews its legs, and it can be tipped up on one end",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Palace boathouse",
+    "White prison bridge",
+    "Snail stair courtyard"
+   ],
+   "after": "The sofa stands upright on one end beside a pillar, and the way is free."
+  }
+ ]
+}

@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Roguery, "creeps up, pulls his hat down and winds his own whip around him", Walk]
-  - [Intimidation, "roars at him to give up, and ties him with his own whip", Angry]
+  - [Lore, "warns him that the cups are cursed, and he holds quite still to be tied up", Talk]
   holds: [captive]
   rooms: [Monster pillar hall, Doors in the bellies]
   after: He kneels beside his bag with roped hands, his own whip wound tightly around him and his hat down over his eyes.

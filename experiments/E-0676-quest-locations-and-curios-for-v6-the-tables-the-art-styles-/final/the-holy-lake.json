@@ -85,7 +85,7 @@
   },
   {
    "name": "Pine island",
-   "concept": "A small rocky island with bent old pines, stone lanterns between them and mist lying over the lake behind.",
+   "concept": "A small rocky island with bent old pines, stone lanterns between them and the wide lake behind.",
    "ground": "Flat bare rock",
    "cover": "outdoors",
    "holds": [
@@ -146,7 +146,7 @@
    ],
    "rooms": [
     "Candle boat shore",
-    "Pilgrims' pier"
+    "Gate in the lake"
    ],
    "after": "She stands laughing on the raft with the pole in her hand, its logs straight and tightly roped.",
    "classic": "raft to mend"
@@ -222,8 +222,8 @@
     "loot box"
    ],
    "rooms": [
-    "Lantern boardwalk",
-    "Painted boat hall"
+    "Painted boat hall",
+    "Fishing hut on stilts"
    ],
    "after": "The paper of the lantern is torn open at the front, with nothing but its candle inside."
   },

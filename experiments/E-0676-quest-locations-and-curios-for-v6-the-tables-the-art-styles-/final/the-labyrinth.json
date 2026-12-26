@@ -1,0 +1,460 @@
+{
+ "location": "The labyrinth",
+ "enemy": "Golems",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Horned maze gate",
+   "concept": "A tall stone gate with two huge carved bull's horns on top, in a long wall overgrown with ivy.",
+   "ground": "Worn paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Narrow maze passage",
+   "concept": "A narrow passage between smooth stone walls as high as houses, with dark openings on the left and right.",
+   "ground": "Mossy stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "stone maze passage"
+  },
+  {
+   "name": "Oak tree square",
+   "concept": "A square court in the maze with a gigantic old oak, its roots bursting through the walls around it.",
+   "ground": "Fallen leaves on stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead end of arrows",
+   "concept": "A high dead end, its three walls covered from top to bottom with chalk arrows pointing in every direction.",
+   "ground": "Chalky stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round spike pit hall",
+   "concept": "A dim round hall whose whole middle is a pit of iron spikes, with broken stone pillars standing in it like stepping stones.",
+   "ground": "A broad stone ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "spike pit hall"
+  },
+  {
+   "name": "Crossing of stone bulls",
+   "concept": "A round crossing where eight passages meet, each one between two stone bull's heads.",
+   "ground": "Round paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flooded maze corner",
+   "concept": "A sunken corner of the maze where the walls stand in still green water, with lilies and broken stairs.",
+   "ground": "A raised stone path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of bull dancers",
+   "concept": "A long straight wall with a faded red and blue painting of people jumping over bulls.",
+   "ground": "Short dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lost travellers' camp",
+   "concept": "A maze square with little huts of old stones, washing lines and bean poles, built by people who gave up looking for the way out.",
+   "ground": "Trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel of roots",
+   "concept": "A roofed passage so old that tree roots have pushed through its ceiling and hold up the stones.",
+   "ground": "Damp earth and stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Minotaur's den",
+   "concept": "A hall with half of its roof gone, a bed of straw as large as a barn floor, and walls full of broken shields.",
+   "ground": "Straw-strewn stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart of the labyrinth",
+   "concept": "A huge round court, where a stone giant with a bull's head sits among old trees with an axe as big as a house.",
+   "ground": "Cracked white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lost rich merchant",
+   "concept": "A stout man in a fur collar, sitting on a bulging sack of gold and offering it to anybody who knows the way out.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "finds north by the moss on the walls, and draws him a map",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how such mazes were built, and draws him a map",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Narrow maze passage",
+    "Crossing of stone bulls"
+   ],
+   "after": "He stands there smiling with a chalk map in his hands, and the sack of gold is gone."
+  },
+  {
+   "name": "Marble maze table",
+   "concept": "A stone table with a little maze carved into its top, a steel ball in it, and a small box behind bars in its foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "steers the ball to the middle with a very steady hand",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "tips the table with wedges until the ball rolls to the middle",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Round spike pit hall",
+    "Wall of bull dancers"
+   ],
+   "after": "The steel ball lies in the middle of the little maze, the bars are open and the box is gone."
+  },
+  {
+   "name": "Desperate map maker",
+   "concept": "A catfolk man with a pencil behind each ear, sitting in a heap of crumpled maps and tearing at his hair.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "draws the last missing corner of his map with him",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that the company needs somebody who never stops searching",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dead end of arrows",
+    "Lost travellers' camp"
+   ],
+   "after": "He stands in the heap of paper and proudly holds up one big finished map."
+  },
+  {
+   "name": "False arrow painter",
+   "concept": "A woman in a red headscarf with a sack of stolen purses, drawing a false arrow on a stone block to lead travellers astray.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "lays a rope snare behind her and pulls it tight",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "lays a rope snare behind her and roars, and she jumps back into it",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Dead end of arrows",
+    "Crossing of stone bulls"
+   ],
+   "after": "She sits on the ground with a rope snare tight around her ankles, its rope wound around her wrists and chalk all over her face.",
+   "classic": "rope snare"
+  },
+  {
+   "name": "Glowing chalk rock",
+   "concept": "A white rock as high as a person's chest, made of chalk that glows softly like the moon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks it into pieces along its cracks",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "grinds it into a glowing powder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Flooded maze corner",
+    "Tunnel of roots"
+   ],
+   "after": "Only a low grey stump without any glow is left."
+  },
+  {
+   "name": "Pedlar's pack",
+   "concept": "A lost pedlar's carrying frame, as high as a person, hung with pans, brushes, ribbons and wooden spoons.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers the dents out of the pans and packs everything up",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "rolls up the ribbons and bundles everything in cloth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lost travellers' camp",
+    "Tunnel of roots"
+   ],
+   "after": "The wooden frame stands there bare."
+  },
+  {
+   "name": "Skeleton with golden thread",
+   "concept": "A skeleton in ancient clothes sitting against a broken column, a thick ball of golden thread in its bony hands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "says a prayer for the lost traveller, and the fingers open",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "winds the thread off without breaking it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Round spike pit hall",
+    "Tunnel of roots"
+   ],
+   "after": "The skeleton sits there with its bony hands open and empty.",
+   "classic": "skeleton holding something"
+  },
+  {
+   "name": "Stack of pancakes",
+   "concept": "A small stone stove with a hot pan on it, and a plate with a very high stack of warm pancakes beside the pan.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fries a few more and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "picks sweet berries from the maze walls to go on top, and everyone eats",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Oak tree square",
+    "Lost travellers' camp"
+   ],
+   "after": "The stove is cold, with only an empty plate and a clean pan on it."
+  },
+  {
+   "name": "Stone bull on wheels",
+   "concept": "A stone bull with lowered horns on four iron wheels, held back by one tight rope on a stone post.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts the rope, and the bull thunders off into the next guards",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots through the rope, and the bull rolls off into the next guards",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Horned maze gate",
+    "Wall of bull dancers"
+   ],
+   "after": "The stone post stands alone with the end of a cut rope, and the bull is gone."
+  },
+  {
+   "name": "Rolling spike drum",
+   "concept": "A stone drum full of iron spikes, rolling back and forth between two low stone rails.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers an iron wedge under it",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds it back with both arms and kicks a wedge under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Narrow maze passage",
+    "Round spike pit hall"
+   ],
+   "after": "The drum stands still between its rails, with a wedge stuck fast under it."
+  },
+  {
+   "name": "Man shouting for help",
+   "concept": "An elf man in torn travelling clothes on a stone block, his hands around his mouth, shouting so loudly that every golem will hear.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "convinces him that he has just been found",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "gives him a drink for his nerves and his sore throat",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Oak tree square",
+    "Flooded maze corner"
+   ],
+   "after": "He sits on the block with tears of joy in his eyes and both hands pressed over his mouth."
+  },
+  {
+   "name": "Basilisk",
+   "concept": "A big rooster with a snake's tail and glowing yellow eyes, sitting on a broken column with three mice turned to stone.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "slips a falcon's hood over its head from behind",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews a small leather hood and throws it over its head",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Oak tree square",
+    "Flooded maze corner"
+   ],
+   "after": "It sits quietly on the column with a small leather hood over its eyes."
+  },
+  {
+   "name": "Minotaur in an archway",
+   "concept": "A huge man with a bull's head, standing with folded arms in a narrow stone archway and filling it completely.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats him in a fair wrestling match",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "waves a red cloth like a bullfighter, and he charges past into a wall",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Horned maze gate",
+    "Narrow maze passage",
+    "Wall of bull dancers"
+   ],
+   "after": "The archway is free, and he sits beside it, rubbing his head and seeing stars.",
+   "classic": "minotaur"
+  }
+ ]
+}

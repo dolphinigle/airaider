@@ -123,7 +123,8 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "classic": "altar room"
   }
  ],
  "curios": [
@@ -159,12 +160,12 @@
    "skills": [
     [
      "Crafting",
-     "takes the glass door off its hinges",
+     "unscrews the lock of the glass door",
      "Work"
     ],
     [
      "Smithing",
-     "files a key for the little door",
+     "files a key for the glass door",
      "Work"
     ]
    ],
@@ -175,7 +176,7 @@
     "Entrance hall",
     "Blue salon"
    ],
-   "after": "The glass door is off, and the case behind it is empty."
+   "after": "The glass door stands open, and the case behind it is empty."
   },
   {
    "name": "Tired gardener",
@@ -204,7 +205,7 @@
   },
   {
    "name": "Rich noble",
-   "concept": "A man in velvet and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen.",
+   "concept": "A man in a curled wig, velvet and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen.",
    "kind": "person",
    "skills": [
     [
@@ -299,7 +300,8 @@
    ],
    "rooms": [
     "Secret library door",
-    "Lily pond"
+    "Lily pond",
+    "Hedge animal garden"
    ],
    "after": "She claps her hands with a smile, her king lying on the board and the necklace gone."
   },
@@ -451,8 +453,7 @@
    ],
    "rooms": [
     "Manor drive",
-    "Manor front",
-    "Hedge animal garden"
+    "Manor front"
    ],
    "after": "There is a round archway through the middle of its belly, big enough to walk through."
   }

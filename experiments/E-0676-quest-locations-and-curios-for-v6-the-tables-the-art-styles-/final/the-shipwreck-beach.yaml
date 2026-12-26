@@ -72,7 +72,7 @@ curios:
   - [Crafting, pries the crack open board by board, Work]
   - [Melee, splits her belly open with one blow, Attack]
   holds: [gold]
-  rooms: [Row of broken ships, Line of figureheads]
+  rooms: [Row of broken ships, Dunes with masts]
   after: There is a big hole in her belly, and the coins are gone.
 - name: Rowing skeleton
   concept: A skeleton in a rowing boat on dry sand, rowing as hard as it can, with a small locked box behind it.
@@ -119,7 +119,7 @@ curios:
   - [Cooking, "picks the ones that are tightly shut, for only those are good", Work]
   - [Athletics, climbs up and scrapes them all into a sack, Work]
   holds: [goods]
-  rooms: [Grey beach, Forest of masts]
+  rooms: [Grey beach, Field of anchors]
   after: The mast stands there bare, with a few broken shells at its foot.
 - name: Skeleton parrot
   concept: The skeleton of a parrot sitting on an upright oar, with three red feathers left and a big diamond in its beak.
@@ -128,7 +128,7 @@ curios:
   - [Animal Handling, "holds out a biscuit, and it opens its beak", Work]
   - [Artistry, "whistles a sailors' song until it squawks along", Work]
   holds: [valuable item]
-  rooms: [Row of broken ships, "Captain's house"]
+  rooms: [Line of figureheads, "Captain's house"]
   after: It sits on the oar with its beak wide open, and the diamond is gone.
 - name: Captain's washed-up bed
   concept: A ship captain's carved bed with red curtains, washed ashore in one piece, with thick soft pillows.
