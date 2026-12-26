@@ -1,6 +1,6 @@
 # Unit art: mercs, thralls and enemies
 
-Merc, thrall and enemy art. Start with [art §2 and the OpenAI guide](art.md#before-changing-or-testing-a-style) (pt 1801).
+Merc, thrall and enemy art. Start with [art §2 and the OpenAI guide](art.md#before-changing-or-testing-a-style) (pt 1801). How every table is written, concept first: [tables.md](tables.md).
 
 The one page for merc, thrall and enemy art (enemies since pt 2276: "they should SHARE the guide since most are the same"): the concept table, the splash, the four faces, the sprite sheet, how the table is written, variety (the core rule), how the set is made and how to add entries. The rules shared by every picture are in [art.md](art.md); the in-game redraw (buttons, stored look, edits) is in [unit-redraw.md](unit-redraw.md). Older pages, tool notes and records point here (D-1103 point 1689).
 
