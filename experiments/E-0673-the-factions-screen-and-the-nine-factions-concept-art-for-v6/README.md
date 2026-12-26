@@ -75,6 +75,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 10 (point 2675):** the bar is no longer a picture. E-0675 `mock/bar.py` sets it as text and the accepted icons on the blank drawn paper (`join3.py` -> `bar-paper`, and the drawn shield, End Week and gear), one bar for the Embassy, the farm and the smithy, each thing named on hover. Gold has no change; mercs, thralls, captives and Control against Defiance are on it. Waiting for the designer.
 
+**Round 11 (point 2678):** round 10's text bar was rejected (it was the row of icons and numbers of point 2664 again). The drawn bar is back: `join3.py` sets 14 things cut from `bar-e` and `bar-c` (the cage) and the fist from E-0670; `raw/look/bar-at.json` says where each stands, for the names on hover (E-0675 `mock/bar.py`). The cage and the fist are stand-ins: they look weaker than the rest, a new drawing of the whole bar with both is proposed to the designer (Codex, 1536 x 1024).
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
