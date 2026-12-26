@@ -21,7 +21,11 @@ def shield(n): # the tier on the drawn shield: another number means the drawn 3 
     k = J.ic(313, 411, 253, 368, 50)
     if n == '3': return k
     h, w = k.shape[:2]; yy, xx = np.mgrid[:h, :w]; box = (abs(xx - w / 2) < w * .25) & (abs(yy - h * .46) < h * .27); fc = np.median(k[box & (k.max(2) < .62)].reshape(-1, 3), 0); m = nd.gaussian_filter(box.astype(float), 1.2)[..., None]; k = k * (1 - m) + fc * m; g = num(n, 22, (0, 0, 0)); g = g[:, :w]; a = 1 - g[..., 0]; x = (w - a.shape[1]) // 2; k[:, x:x + a.shape[1]] = k[:, x:x + a.shape[1]] * (1 - np.roll(a, -2, 0)[..., None]) + np.array([.99, .93, .8]) * np.roll(a, -2, 0)[..., None]; return k
-def week(n, season=0): # the season's woodcut (raw/pics/seasons.png, four strips: autumn, winter, spring, summer) from the bar's left edge to just past the number; the drawn "Week" and its number on it, glowing white -> picture, not factors
+def leaf(n): # the drawn leaf with "Week" and its number (the designer: "the leaf was better" than the mural); another number than 14 is set under the word
+    k = piece('p', 14, 256, 251, 368, 54)
+    if n == '14': return k
+    z = k.shape[1] / 246; x = round((153 - 12) * z); g = num(n, 31, dy=6); o = np.ones((HT, max(k.shape[1], x + g.shape[1]), 3)); o[:, :k.shape[1]] = k; o[round((288 - 249) * z):, x:] = 1; o[:, round((214 - 12) * z):] = 1; o[:, x:x + g.shape[1]] *= g; return o
+def week(n, season=0): # not used since round 18: the season's woodcut (raw/pics/seasons.png, four strips: autumn, winter, spring, summer) from the bar's left edge to just past the number; the drawn "Week" and its number on it, glowing white -> picture, not factors
     im = Image.open('raw/pics/seasons.png').convert('RGB'); y0, y1 = ((6, 322), (331, 628), (637, 930), (939, 1248))[season]; im = im.crop((3, y0, im.width - 3, y1)); mw = round(im.width * HT / im.height); m = np.asarray(im.resize((mw, HT), Image.LANCZOS)).astype(float)
     q = A['p'][255:288, 121:212] / PAP['p']; c = np.clip((.86 - q.mean(2)) / .5, 0, 1); L, k = nd.label(c > .25, np.ones((3, 3))); keep = np.isin(L, [i + 1 for i, b in enumerate(nd.find_objects(L)) if b[1].start >= 3 and b[0].stop - b[0].start < 31]); c = c * nd.binary_dilation(keep, iterations=1); z = 17 / 28; c = np.asarray(Image.fromarray(c.astype('f4')).resize((round(c.shape[1] * z), round(33 * z)), Image.LANCZOS)).clip(0, 1)
     g = 1 - num(n, 31, (0, 0, 0))[..., 0]; w = max(c.shape[1], g.shape[1]); x = 84; W1 = x + w + 26; ink = np.zeros((HT, W1)); ink[3:3 + c.shape[0], x + (w - c.shape[1]) // 2:][:, :c.shape[1]] = c; ink[8:, x + (w - g.shape[1]) // 2:][:, :g.shape[1]] = np.maximum(ink[8:, x + (w - g.shape[1]) // 2:][:, :g.shape[1]], g[:HT - 8])
@@ -30,8 +34,8 @@ def against(a, b): # the greater one's side: > held, < not
     s = Image.new('L', (52, 80)); from PIL import ImageDraw; d = ImageDraw.Draw(s); p = [(8, 10), (44, 40), (8, 70)]; p = p if a >= b else [(52 - x, y) for x, y in p]; d.line(p, fill=255, width=11, joint='curve'); m = np.asarray(s.resize((13, 20), Image.LANCZOS)) / 255; o = np.ones((HT, 13, 3)); t = (HT - 3 - 20) // 2; o[t:t + 20] = 1 - m[..., None] * (1 - np.array(INK if a >= b else RED) / 235); return o
 def bar(v, out, js=None):
     sg = lambda s: num(s, SH, UP if s[0] == '+' else DOWN); K = v['control'], v['defiance']; hold = K[0] >= K[1]
-    M = week(v['week'], v.get('season', 0)); wk = np.ones((HT, M.shape[1] - E, 3))
-    T = [[(wk, f"Week {v['week']}, autumn"), (row(J.ic(924, 982, 597, 656, 40), 4, num(v['raid'], col=RED), 4, word('WK', 16, RED, 5)), f"Next: a raid on the fort, in {v['raid']} weeks")],
+    wk = leaf(v['week'])
+    T = [[(wk, f"Week {v['week']}, autumn"), (row(J.ic(924, 982, 597, 656, 40), 4, num(v['raid'], col=RED), 0, word('WK', 14, RED, 6)), f"Next: a raid on the fort, in {v['raid']} weeks")],
          [(shield(v['tier']), f"Prestige tier {v['tier']}"), (row(J.ic(457, 556, 262, 361, 44), 4, num(v['gold'])), 'Gold'), (row(J.ic(707, 768, 270, 351, 40), 4, num(v['free']), 3, sg(v['dfree']), 11, icon('Time / Grace weeks', 30, 90), 3, num(v['grace'][0], SH)), f"Free Prestige: {v['free']}, {v['dfree'][1:]} more after this week. Grace: {v['grace'][0]} of {v['grace'][2:]} weeks left")],
          [(row(J.ic(925, 1032, 250, 370, 50), 4, num(v['morale']), 3, sg(v['dmorale'])), f"The mercs' average Morale: {v['morale']}, {v['dmorale'][1:]} more after this week"), (row(J.ic(1234, 1366, 251, 359, 48), 4, num(v['manpower'])), 'Manpower: %s of %s used' % tuple(v['manpower'].split('/')))],
          [(row(J.ic(9, 87, 596, 686, 42), 4, num(v['terror']), 3, sg(v['dterror'])), f"The thralls' average Terror: {v['terror']}, {v['dterror'][1:]} less after this week"), (row(J.ic(221, 305, 600, 692, 44), 4, num(v['captives'])), 'Captives: %s, in %s cells' % tuple(v['captives'].split('/'))),
@@ -42,12 +46,8 @@ def bar(v, out, js=None):
     for i, g in enumerate(T):
         for j, (k, t) in enumerate(g): a = round(x); O[:, a:a + k.shape[1]] *= k; pos.append((a, a + k.shape[1], t)); x += k.shape[1] + (w if j < len(g) - 1 else 0)
         if i < len(T) - 1: c = round(x + w); O[13:HT - 14, c:c + 2] = O[13:HT - 14, c:c + 2] * .45 + np.array([110, 80, 48]) * .55; x += 2 * w
-    fade = np.clip((M.shape[1] - np.arange(M.shape[1])) / 22, 0, 1)[None, :, None]; O[:, :M.shape[1]] = O[:, :M.shape[1]] * (1 - fade) + M * fade; O[-3:, :M.shape[1]] = O[-3:, M.shape[1]:M.shape[1] + 1]
     O[:, W - B:] = np.asarray(button(B, HT)); Image.fromarray(O.clip(0, 255).astype('u1')).save(f'raw/look/{out}.png'); print([(a, b) for a, b, _ in pos])
     if js: json.dump(pos, open(f'raw/look/{js}.json', 'w'))
 if __name__ == '__main__':
     bar(dict(week='14', tier='3', gold='1,240', free='46', dfree='+6', grace='2/3', morale='7.5', dmorale='+0.3', manpower='16/18', terror='5.6', dterror='-0.2', captives='3/4', control=12, defiance=9, raid='2', injured='2', leaving='1'), 'w-bar-p', 'w-at')
     bar(dict(week='214', tier='20', gold='128,460', free='1,246', dfree='+38', grace='2/3', morale='14.5', dmorale='+1.2', manpower='36/38', terror='13.4', dterror='-0.8', captives='12/14', control=486, defiance=512, raid='12', injured='12', leaving='3'), 'w-bar-full')
-    im = [Image.fromarray(week('14', k).clip(0, 255).astype('u1')) for k in range(4)]; w = im[0].width; O = Image.new('RGB', (4 * w * 2 + 3 * 60, HT * 2), '#efe3c6') # the four seasons, twice as large
-    for k, m in enumerate(im): O.paste(m.resize((m.width * 2, HT * 2), Image.LANCZOS), (k * (w * 2 + 60), 0))
-    O.save('raw/look/seasons-bar.png')

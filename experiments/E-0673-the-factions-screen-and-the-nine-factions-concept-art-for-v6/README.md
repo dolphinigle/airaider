@@ -87,6 +87,10 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 16 (point 2698):** the season's mural behind Week 14 (`prompts/seasons.txt`, `raw/pics/seasons.png`: autumn, winter, spring, summer from top to bottom; `join7.py` `week()`), the raid "2 WK".
 
+**Round 17:** the icon maker's nine marks (E-0670 `raw/marks/`, accepted, point 2700) set on the pennants: E-0675 `mock/parts.py` takes the drawn mark off the cloth (`bare`) and sets the crisp one in its place at twice the shown size (`stamp`); the boxes are in `mock/assets.py` (`MARKS`). The round emblems on the wagons follow `where.json`.
+
+**Round 18 (point 2705):** the leaf again (`join7.py` `leaf()`; the murals stay in `raw/pics/seasons.png`, unused), "WK" smaller and close to its number.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
