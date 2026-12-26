@@ -105,6 +105,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 ## Verdict
 
+**The quest texts are replaced (2026-12-26, point 2773):** v6's places changed, so E-0683 has the texts for v6; `quest-texts.jsonl` here is v5's places, history only.
+
 The core samples are accepted (point 2594) and all 34,226 quest texts are written and checked; the screen is in work. **Lesson:** a mass of short texts keeps its quality to the last when each writer is told the samples' own mean length, starts at another place than the others, sees what the other voices already said there, and gets a list of its own worn phrases; then a cold reader on every text costs little and leaves under 1% to write again.
 
 **Accepted (point 2715):** the top bar and the Embassy, saved in concept-art.md ("The top bar, on every screen", "The Embassy, with the factions"). The icon maker's nine marks (point 2714) are on the flags and seals (`marks.py`), the pictures saved again.
