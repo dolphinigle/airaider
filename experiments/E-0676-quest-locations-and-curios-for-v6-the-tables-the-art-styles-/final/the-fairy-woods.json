@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q211-r3",
+   "words": "A light wood of slim white birches, with countless fine silver threads stretched from trunk to trunk at every height. Hundreds of tiny shirts, dresses, trousers and striped socks, none bigger than a hand, hang on them in all colours, with tiny wooden pegs. Little round doors and lit windows sit in the roots of the birches, and bluebells grow around them.",
+   "light": "bright, soft morning light through thin birch leaves, small sparkles on the silver threads"
   },
   {
    "name": "Brook of tiny mills",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q211-r12",
+   "words": "One enormous, ancient oak, its trunk as wide as a castle, filling the whole back of a forest clearing. It is a fairy city: hundreds of tiny lit windows shine in its bark, with little carved balconies, winding stairs that curl around the trunk, rope bridges from branch to branch, and round lanterns in its crown. A tall arched door of golden wood stands between its roots, and giant ferns and pale flowers grow at both sides.",
+   "light": "soft green daylight under the crown, with the warm glow of hundreds of small windows and lanterns"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Bluebell hollow",
     "Fairy washing lines"
    ],
-   "after": "Only loose silver threads and tiny pegs are left on the stump."
+   "after": "Only loose silver threads and tiny pegs are left on the stump.",
+   "picture": "q211-c1-1",
+   "words": {
+    "title": "A tree stump with a box tied to it, waist-high to a grown person.",
+    "before": "a flat, round tree stump, as high as a person's waist, with a small iron treasure box with a golden lock on top of it. Hundreds of fine silver threads run over the box and down to dozens of tiny wooden pegs, which are stuck into the bark all around, and tie it down tightly.",
+    "after": "the same stump in the same place with nothing on its top but a loose tangle of silver threads, more loose threads hanging down its bark, and a few tiny pegs lying on it."
+   },
+   "height": 0.7
   },
   {
    "name": "Man with a donkey's head",
@@ -276,7 +289,14 @@
     "Fairy washing lines",
     "Brook of tiny mills"
    ],
-   "after": "The basket is empty except for one tiny striped sock."
+   "after": "The basket is empty except for one tiny striped sock.",
+   "picture": "q211-c1-2",
+   "words": {
+    "title": "A big wicker basket, waist-high to a grown person.",
+    "before": "a big round wicker basket with two handles, as high as a person's waist, heaped high with hundreds of tiny silk shirts, dresses and trousers in all colours, none of them bigger than a hand, a few hanging over its rim.",
+    "after": "the same basket in the same place, empty, so that one looks at its bare woven inside over the rim, with one tiny red and white striped sock hanging over the rim."
+   },
+   "height": 0.65
   },
   {
    "name": "Beetles with a golden coach",
@@ -457,7 +477,14 @@
     "Fairy washing lines",
     "Street of little doors"
    ],
-   "after": "Above the little door there is now an opening as high as a person."
+   "after": "Above the little door there is now an opening as high as a person.",
+   "picture": "q211-w1",
+   "words": {
+    "title": "A wall of woven branches between two trees, one and a half times as high as a grown person.",
+    "before": "A thick, dense, high wall, woven like a basket out of living brown branches with green leaves, between two mossy tree trunks, one at its far end and one at its near end. At the very bottom of its middle sits one tiny round-topped red wooden door with a golden knob, a door for mice, only as high as a person's knee and an eighth of the height of the wall. Everything above and beside the tiny door is thick woven wall. There is no other way through.",
+    "after": "The same high wall between the same two trunks. A tall doorway, higher than a person, has been cut into the middle of the wall from the ground up, where the tiny door was; the woven wall still stands on both sides of it and closes over its top, and one looks straight through it. The tiny red door lies on the ground at the foot of the far side of the doorway."
+   },
+   "height": 1.6
   }
  ]
 }

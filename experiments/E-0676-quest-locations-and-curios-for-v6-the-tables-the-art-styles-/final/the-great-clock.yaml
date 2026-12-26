@@ -23,6 +23,9 @@ rooms:
   ground: A wide brass ledge
   cover: indoors
   holds: [fight, curio]
+  picture: q030-r4
+  words: "The inside of a giant clock: a dark, bottomless gorge between two sheer walls of old brass, covered all over with wheels, rivets, rods and rows of tiny lit windows. One gigantic golden pendulum hangs down into the gorge on a rod as thick as a tower; its round polished disc is bigger than a house, fills the middle third of the picture and nearly reaches from the top to the ledge, caught in the middle of its slow swing. Everything is seen from a brass ledge along the front; behind the ledge's sharp edge there is only the black depth, with the walls going down into it."
+  light: "dim, warm light from the small windows, a bright golden gleam on the pendulum, the depths dark"
 - name: Hall of springs
   concept: A low blue-lit hall with a row of steel springs, each coiled up like a snail shell and as high as a barn.
   ground: Blue steel plates
@@ -64,6 +67,9 @@ rooms:
   ground: Mirror-bright gold
   cover: indoors
   holds: [fight, boss]
+  picture: q030-r12
+  words: "The very middle of a giant clock: a vast round hall whose whole back is filled by one gigantic golden toothed wheel with eight curved spokes, standing upright, a blinding white and golden light shining out from behind it between its spokes. A row of tall, slim silver pillars stands in front of it at both sides, smaller silver wheels turn high up under the roof, and everything is polished like a mirror."
+  light: "a strong golden light from behind the great wheel, long soft beams between the pillars, cool silver shade at the sides"
 curios:
 - name: Cracked clock weight
   concept: A thick brass clock weight as tall as a person, standing on the ground, with gold coins shining out of a long crack.
@@ -74,6 +80,8 @@ curios:
   holds: [gold]
   rooms: [Pendulum gorge, Inside the clockwork]
   after: The brass weight is split wide open, hollow and empty.
+  picture: q030-c1-1
+  words: {title: "A brass clock weight as tall as a grown person.", before: "a thick, round brass clock weight with a hook at its top, as tall as a person, standing upright on its flat bottom, with a long jagged crack down its front, out of which gold coins shine and a few have dropped to its foot.", after: "the same brass weight standing in the same place, split wide open from top to bottom into two halves that lean apart, hollow and empty inside, with not one coin left."}
 - name: Giant clock cat
   concept: A striped cat as big as a cow, curled around a small locked box, with one yellow eye open.
   kind: animal
@@ -83,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: ["Clock keeper's room", Pendulum gorge]
   after: It is fast asleep with its chin on its paws, and the box is gone.
+  picture: q030-c1-2
+  words: {title: "A cat as big as a cow, curled up around a box.", before: "a huge grey and black striped cat, as big as a cow, lying curled up on its belly around a small locked brass box, its front paws laid over the box, its head up and one round yellow eye open, the other eye shut. It wears a collar with a small golden clock face without numbers.", after: "the same cat in the same place with the same collar, fast asleep, both eyes shut, its chin on its crossed paws, and no box anywhere."}
 - name: Man dressed as cuckoo
   concept: "A strong man in a homemade cuckoo costume, tired, on a stool, one hand on his sore throat, the other waving for help."
   kind: person
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Giant clock face, Island of gears, Pendulum gorge]
   after: The clock hand lies there in two pieces, with a gap between them wide enough to walk through.
+  picture: q030-w1
+  words: {title: "The giant minute hand of a tower clock, fallen on its edge, as high as a grown person.", before: "The long minute hand of a gigantic tower clock, a flat, smooth, plain bar of thick black iron, wide at its far end and growing narrower towards its near end, where it runs out into a simple straight point like an arrow. It is still bolted at its far end to a big broken-off piece of the white clock face, round at its outer edge, with a ring of thick black minute strokes on it. The hand has fallen onto its long thin edge and stands there like a wall, without a gap.", after: "The same clock hand broken in two in the middle of its bar: the far half with the piece of the white clock face and the near half with the point still stand on the same line, the broken ends jagged, with an open gap between them, wide enough for a person to walk through."}

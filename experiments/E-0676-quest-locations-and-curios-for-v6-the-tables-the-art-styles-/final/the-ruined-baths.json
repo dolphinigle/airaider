@@ -62,7 +62,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q236-r6",
+   "words": "An open court in the ruins of an old marble bath house. Its high back wall is one great picture made of thousands of small coloured stones: white ships with red sails on blue and green waves, leaping dolphins and a golden sun, with a few grey patches where stones have fallen out. Broken white columns and an empty marble basin stand in front of the wall, and wild fig trees and creepers grow over its top.",
+   "light": "warm, clear daylight, soft shade at the foot of the wall"
   },
   {
    "name": "Fig tree hall",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q236-r12",
+   "words": "A high ruined bath hall that merchants have made splendid again. A colossal white marble sea god with a long curling beard lies stretched out on one elbow over a dry fountain and fills the whole back of the hall. Silk cushions in red, purple and gold are heaped in his lap like a throne, dozens of small brass lamps burn in the curls of his beard, and striped silk cloths hang between the cracked columns at both sides.",
+   "light": "dim and warm, lit by many small brass lamps, a little pale daylight through a crack in the vault"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Sea picture court"
    ],
    "after": "The snake lies asleep in the basket, and the box is gone.",
-   "classic": "snake in a basket"
+   "classic": "snake in a basket",
+   "picture": "q236-c1-1",
+   "words": {
+    "title": "A wide basket with a snake, knee-high to a grown person.",
+    "before": "a wide, open, round wicker basket, as high as a person's knee, in which a thick bright green snake lies coiled tightly around a small locked brass box. Its head is raised over the rim and flicks a red tongue.",
+    "after": "the same basket in the same place with the same green snake, coiled up loosely and asleep, its eyes shut and its head resting on the rim, and no box anywhere."
+   },
+   "height": 0.5
   },
   {
    "name": "Man in a towel",
@@ -251,7 +264,14 @@
     "Sea picture court",
     "Fallen bath gate"
    ],
-   "after": "Only the grey outline of the fish is left on the piece of wall, without one golden tile."
+   "after": "Only the grey outline of the fish is left on the piece of wall, without one golden tile.",
+   "picture": "q236-c1-2",
+   "words": {
+    "title": "A piece of broken wall with a golden fish on it, a little higher than a grown person.",
+    "before": "a thick piece of broken white plaster wall with ragged edges, standing upright by itself, a little higher than a person, with a big leaping fish on it, made of hundreds of tiny shining golden tiles, on a ground of small blue tiles.",
+    "after": "the same piece of wall standing in the same place with the same blue tiles, but where the fish was there is only its flat, bare, grey outline in the old mortar, without a single golden tile."
+   },
+   "height": 1.15
   },
   {
    "name": "Carpets in a fountain",
@@ -455,7 +475,14 @@
     "Broken water bridge",
     "Cracked blue dome"
    ],
-   "after": "The lamps hang high up under the beam between the two columns, and the way below them is free."
+   "after": "The lamps hang high up under the beam between the two columns, and the way below them is free.",
+   "picture": "q236-w1",
+   "words": {
+    "title": "Two marble columns with a curtain of burning lamps between them, twice as high as a grown person.",
+    "before": "Two tall, cracked white marble columns, one at the far end and one at the near end, with a thick wooden beam across their tops. From the beam hundreds of round brass lamps with orange flames hang on long thin chains, close beside each other from the beam down to the ground, a dense glowing curtain that fills the whole way between the columns, the air shimmering around it.",
+    "after": "The same two columns with the same beam. All the lamps are pulled up and hang high up in one thick glowing row close under the beam, and the whole way below them, from column to column, is free, higher than a person."
+   },
+   "height": 1.9
   }
  ]
 }

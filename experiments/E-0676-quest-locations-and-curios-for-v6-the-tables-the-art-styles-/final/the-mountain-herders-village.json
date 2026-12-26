@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q202-r1",
+   "words": "A steep, bright green mountainside with a narrow path climbing up it in many bends, back and forth, between low walls of loose grey stones, up to a few stone huts with grass roofs. Tufts of yellow and purple mountain flowers grow between the rocks, small wooden gates stand at the bends, and snowy peaks rise behind.",
+   "light": "clear, cool mountain daylight, soft blue shade in the folds of the slope"
   },
   {
    "name": "Goat pens",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q202-r12",
+   "words": "A high, wild mountain meadow in front of a gigantic goat that was carved long ago out of the grey mountain itself. It lies with folded legs, fills the whole back of the picture and looks down over the meadow, its two curled horns as big as towers, with moss in its stone beard and grass growing on its back. Nothing else was built here: only the meadow, grey cliffs with thin snow on both sides, and a few rough standing stones with painted red handprints and tufts of goat hair at the goat's feet.",
+   "light": "clear mountain daylight from one side, the folds of the carved stone in soft blue shade"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Blanket ledge",
     "Herders' path"
    ],
-   "after": "The two horns of the wooden goat stand wide apart, and the box is gone."
+   "after": "The two horns of the wooden goat stand wide apart, and the box is gone.",
+   "picture": "q202-c1-1",
+   "words": {
+    "title": "A painted wooden goat on a stand, as high as a grown person.",
+    "before": "a big carved wooden goat, painted white with red and blue patterns, standing on a wide flat wooden stand, as high as a person with its horns. Its two big curled wooden horns lean close together, and a small iron-bound box is squeezed in tightly between them.",
+    "after": "the same wooden goat on the same stand, its two horns bent wide apart to the left and right, one of them with a crack, and nothing between them."
+   },
+   "height": 1.05
   },
   {
    "name": "Unloved horn player",
@@ -223,7 +236,14 @@
     "Goat pens",
     "Herders' path"
    ],
-   "after": "He sits there with a sour face, his hands and feet tied together like a sheep's before the shearing, hay in his mouth."
+   "after": "He sits there with a sour face, his hands and feet tied together like a sheep's before the shearing, hay in his mouth.",
+   "picture": "q202-c1-2",
+   "words": {
+    "title": "A wolfkin man under a sheepskin.",
+    "before": "a grown, brawny wolfkin man with a man's face, grey wolf ears, grey hair and stubble, in a brown leather vest and trousers, squatting on his heels under a white woolly sheepskin that covers the top of his head and his back, chewing on a bundle of hay with an innocent look.",
+    "after": "the same man with the same face and clothes, sitting on the ground with a sour face, his wrists tied together in front of him with thick rope and his ankles tied together too, a stalk of hay in his mouth, the white sheepskin slipped down on his shoulders."
+   },
+   "height": 0.785
   },
   {
    "name": "Bush of yeti hair",
@@ -455,7 +475,14 @@
     "Round stone huts"
    ],
    "after": "The gate is free, and the goat lies beside it, chewing.",
-   "classic": "stubborn mule or goat"
+   "classic": "stubborn mule or goat",
+   "picture": "q202-w1",
+   "words": {
+    "title": "A gate in a loose stone wall with a huge goat in it, one and a half times as high as a grown person.",
+    "before": "A narrow gateway between two thick, square posts of piled grey stones, one at the far end and one at the near end, each with a short piece of stone wall beside it. A huge, shaggy, long-haired white and brown goat stands stubbornly in the gateway and fills it completely, looking towards the heroes, its two enormous curled horns touching both posts.",
+    "after": "The same two stone posts with the same pieces of wall, the gateway between them wide open and empty. The same goat, just as big as before, lies peacefully right in front of the far post and hides its foot, its shaggy side touching the stones, its legs folded under it, chewing on a bunch of grass. The goat, the posts and the walls make one single joined piece."
+   },
+   "height": 1.45
   }
  ]
 }

@@ -1,0 +1,3242 @@
+{
+ "q001": {
+  "location": "The robbers' woods",
+  "room": "Forest stream",
+  "boss": "Robber chief's tree hall",
+  "loot": "Box in a birdhouse",
+  "prize": "Noble outlaw",
+  "barrier": "Staff fighter on log",
+  "together": true
+ },
+ "q002": {
+  "location": "The toll pass",
+  "room": "Boulder road",
+  "boss": "Robbers' rock hall",
+  "loot": "Mule on a box",
+  "prize": "Robbed knight",
+  "barrier": "Rockslide",
+  "together": true
+ },
+ "q003": {
+  "location": "The smugglers' caves",
+  "room": "Low-tide boat cave",
+  "boss": "Smuggler chief's parlour",
+  "loot": "Lobster with a box",
+  "prize": "Red coral",
+  "barrier": "Rock made of cloth",
+  "together": true
+ },
+ "q004": {
+  "location": "The pirate cove",
+  "room": "Rum fountain square",
+  "boss": "Captain's cabin",
+  "loot": "Buried box",
+  "prize": "Pirate's sea chest",
+  "barrier": "Whale bone gate",
+  "together": false
+ },
+ "q005": {
+  "location": "The raiders' oasis",
+  "room": "Camel head spring",
+  "boss": "Half-buried lion",
+  "loot": "Box in a cactus",
+  "prize": "Giant snake skin",
+  "barrier": "Gate with a cobra bolt",
+  "together": true
+ },
+ "q006": {
+  "location": "The outlaw ruins",
+  "room": "Pawn shop",
+  "boss": "Drowned church towers",
+  "loot": "Box in a piano",
+  "prize": "Royal letter forger",
+  "barrier": "Wall of sailcloth",
+  "together": false
+ },
+ "q007": {
+  "location": "The thieves' quarter",
+  "room": "Back alley",
+  "boss": "Broken bank vault",
+  "loot": "Box in a lamp",
+  "prize": "Stolen pie cart",
+  "barrier": "Door with a peephole",
+  "together": false
+ },
+ "q008": {
+  "location": "The outlaw fort",
+  "room": "Road below the crag",
+  "boss": "Keep roof",
+  "loot": "Box in a vice",
+  "prize": "Overturned wagon",
+  "barrier": "Stolen town gate",
+  "together": false
+ },
+ "q009": {
+  "location": "The robbed crypt",
+  "room": "Dug-up graveyard",
+  "boss": "Old king's tomb",
+  "loot": "Box on a hoist",
+  "prize": "Grave robber",
+  "barrier": "Stuck stone coffin",
+  "together": false
+ },
+ "q010": {
+  "location": "The sky pirates' port",
+  "room": "Cloud docks",
+  "boss": "Sky captain's bridge",
+  "loot": "Box on a parachute",
+  "prize": "Star in a net",
+  "barrier": "Raised gangway",
+  "together": true
+ },
+ "q011": {
+  "location": "The hunting woods",
+  "room": "Boars' mud hole",
+  "boss": "Giant root den",
+  "loot": "Boar on a box",
+  "prize": "Deer with golden collar",
+  "barrier": "Giant molehill",
+  "together": false
+ },
+ "q012": {
+  "location": "The giant bird's nest",
+  "room": "Foot of the nest",
+  "boss": "Great bird's perch",
+  "loot": "Box on a rock",
+  "prize": "Feather thief",
+  "barrier": "Giant empty eggshell",
+  "together": false
+ },
+ "q013": {
+  "location": "The wolf den",
+  "room": "Den mouth",
+  "boss": "Great wolf den",
+  "loot": "Dead adventurer's pack",
+  "prize": "Wolf trainer",
+  "barrier": "Wolves tugging at a hide",
+  "together": true
+ },
+ "q014": {
+  "location": "The river banks",
+  "room": "Rapids",
+  "boss": "Snake tree",
+  "loot": "Boat full of leeches",
+  "prize": "Otter with a pearl",
+  "barrier": "Beavers' wall",
+  "together": false
+ },
+ "q015": {
+  "location": "The canyon lands",
+  "room": "Deep red canyon",
+  "boss": "Lion rock",
+  "loot": "Stone trail marker",
+  "prize": "Miner under fallen rocks",
+  "barrier": "Armadillo in the gap",
+  "together": true
+ },
+ "q016": {
+  "location": "The rat cellars",
+  "room": "Old sewer",
+  "boss": "Rag nest hall",
+  "loot": "Nest of rags",
+  "prize": "Rat catcher",
+  "barrier": "Cracked brick wall",
+  "together": false
+ },
+ "q017": {
+  "location": "The farmstead",
+  "room": "Smashed farm gate",
+  "boss": "Straw mountain",
+  "loot": "Chicken coop",
+  "prize": "Fence with golden bristles",
+  "barrier": "Bull in the gateway",
+  "together": false
+ },
+ "q018": {
+  "location": "The king's zoo",
+  "room": "Hippo bath",
+  "boss": "Lion pit",
+  "loot": "Hippo with a box",
+  "prize": "Roaring brass lion",
+  "barrier": "Python after lunch",
+  "together": false
+ },
+ "q019": {
+  "location": "The bear temple",
+  "room": "Green pool court",
+  "boss": "Great stone bear",
+  "loot": "Offering tree",
+  "prize": "Statue with a bowl",
+  "barrier": "Giant sleeping bear",
+  "together": false
+ },
+ "q020": {
+  "location": "The lost world",
+  "room": "Tar pits",
+  "boss": "Amber cave",
+  "loot": "Box in a rolled fern",
+  "prize": "Giant tooth",
+  "barrier": "Neck across the way",
+  "together": true
+ },
+ "q021": {
+  "location": "The sunken machines",
+  "room": "Sunken crane",
+  "boss": "Giant bucket wheel",
+  "loot": "Crane claw",
+  "prize": "Pump with a golden gear",
+  "barrier": "Broken bridge machine",
+  "together": true
+ },
+ "q022": {
+  "location": "The sealed gate",
+  "room": "Chained pass",
+  "boss": "Hall of blue lamps",
+  "loot": "Frozen sledge",
+  "prize": "Stubborn pack goat",
+  "barrier": "Gate with four levers",
+  "together": false
+ },
+ "q023": {
+  "location": "The dwarf city",
+  "room": "Mine lift shaft",
+  "boss": "Stone king's throne",
+  "loot": "Stone block with bolts",
+  "prize": "Shelf of miners' lamps",
+  "barrier": "Giant padlock",
+  "together": false
+ },
+ "q024": {
+  "location": "The great dam",
+  "room": "Lake landing",
+  "boss": "Dam control hall",
+  "loot": "Fish trap",
+  "prize": "Rack of brass taps",
+  "barrier": "Workers' turnstile",
+  "together": false
+ },
+ "q025": {
+  "location": "The buried colossus",
+  "room": "Treasure hunters' tents",
+  "boss": "Room behind the eyes",
+  "loot": "Giant's oil can",
+  "prize": "Inventor with broken machine",
+  "barrier": "Giant bronze hand",
+  "together": false
+ },
+ "q026": {
+  "location": "The city of gears",
+  "room": "Broken brass gate",
+  "boss": "Great city engine",
+  "loot": "Metal postman",
+  "prize": "Dancing metal lady",
+  "barrier": "Gate of grinding gears",
+  "together": false
+ },
+ "q027": {
+  "location": "The toymakers' town",
+  "room": "Toy castle gate",
+  "boss": "Giant's playroom",
+  "loot": "Toy train with a box",
+  "prize": "Cart of toys",
+  "barrier": "Wall of toy blocks",
+  "together": false
+ },
+ "q028": {
+  "location": "The turret fort",
+  "room": "Ditch of iron jaws",
+  "boss": "Fort command room",
+  "loot": "Pile of cannonballs",
+  "prize": "Knight behind a shield",
+  "barrier": "Spiked turnstile",
+  "together": false
+ },
+ "q029": {
+  "location": "The wizard's tower",
+  "room": "Library of turning shelves",
+  "boss": "Star dome",
+  "loot": "Box in a bubble",
+  "prize": "Gold-making machine",
+  "barrier": "Riddle door",
+  "together": false
+ },
+ "q030": {
+  "location": "The great clock",
+  "room": "Pendulum gorge",
+  "boss": "Great golden wheel",
+  "loot": "Giant clock cat",
+  "prize": "Cracked clock weight",
+  "barrier": "Fallen clock hand",
+  "together": true
+ },
+ "q031": {
+  "location": "The standing stones",
+  "room": "Stone avenue",
+  "boss": "Great stone circle",
+  "loot": "Box under a slab",
+  "prize": "Sign painter",
+  "barrier": "Bonfire stack",
+  "together": true
+ },
+ "q032": {
+  "location": "The mountain altar",
+  "room": "Rock windows",
+  "boss": "Altar on the peak",
+  "loot": "Eagle on a box",
+  "prize": "Goat with golden horns",
+  "barrier": "Wall of candle wax",
+  "together": false
+ },
+ "q033": {
+  "location": "The temple under the town",
+  "room": "Joined cellars",
+  "boss": "Underground temple",
+  "loot": "Knitting lady",
+  "prize": "Rack of fresh candles",
+  "barrier": "Stove in the archway",
+  "together": true
+ },
+ "q034": {
+  "location": "The drowning cove",
+  "room": "Cave of fish masks",
+  "boss": "Steps into the sea",
+  "loot": "Octopus with a box",
+  "prize": "Statue with a pearl crown",
+  "barrier": "Wall of ship chains",
+  "together": false
+ },
+ "q035": {
+  "location": "The sun pyramid",
+  "room": "Sand hall",
+  "boss": "Top of the pyramid",
+  "loot": "Crocodile mummy",
+  "prize": "Sphinx on her gold",
+  "barrier": "Door with a sand sack",
+  "together": false
+ },
+ "q036": {
+  "location": "The rebuilt temple",
+  "room": "Temple front",
+  "boss": "Unfinished dome",
+  "loot": "Box in mortar",
+  "prize": "Prophet with a turnip",
+  "barrier": "Hungry stone face",
+  "together": false
+ },
+ "q037": {
+  "location": "The masked town",
+  "room": "Costume lane",
+  "boss": "Golden mask hall",
+  "loot": "Two masked ladies",
+  "prize": "Woman with a stuck mask",
+  "barrier": "Guard at the mask gate",
+  "together": true
+ },
+ "q038": {
+  "location": "The cult leader's manor",
+  "room": "Blue salon",
+  "boss": "Secret altar room",
+  "loot": "Grandfather clock",
+  "prize": "Dragon scale screen",
+  "barrier": "Hedge bear",
+  "together": false
+ },
+ "q039": {
+  "location": "The red cathedral",
+  "room": "Carved choir",
+  "boss": "Red altar",
+  "loot": "Carved choir seat",
+  "prize": "Statue breaker",
+  "barrier": "Fallen chandelier",
+  "together": false
+ },
+ "q040": {
+  "location": "The dream temple",
+  "room": "Door in the clouds",
+  "boss": "Sleeping god",
+  "loot": "Box in a candle",
+  "prize": "Money tree",
+  "barrier": "Wall of giant pillows",
+  "together": false
+ },
+ "q041": {
+  "location": "The burning forest",
+  "room": "Burned forest",
+  "boss": "Gate in the oak",
+  "loot": "Burning stump",
+  "prize": "Split bee tree",
+  "barrier": "Wall of fire",
+  "together": true
+ },
+ "q042": {
+  "location": "The volcano",
+  "room": "Buried mountain village",
+  "boss": "Fire lord's hall",
+  "loot": "Box stuck in lava",
+  "prize": "Bowl of red-hot coins",
+  "barrier": "Fat lava toad",
+  "together": false
+ },
+ "q043": {
+  "location": "The lava caves",
+  "room": "Melted mine tunnel",
+  "boss": "Giant chained gate",
+  "loot": "Overturned ore cart",
+  "prize": "Boulder with gold",
+  "barrier": "Door with a stone block",
+  "together": true
+ },
+ "q044": {
+  "location": "The boiling lake",
+  "room": "Yellow shore",
+  "boss": "Boiling whirlpool",
+  "loot": "Crab with a box",
+  "prize": "Trap of boiled fish",
+  "barrier": "Bath ticket seller",
+  "together": false
+ },
+ "q045": {
+  "location": "The ash waste",
+  "room": "Ore shed",
+  "boss": "Unfinished demon statue",
+  "loot": "Hyena with a box",
+  "prize": "Handcart of tools",
+  "barrier": "Fence of iron spikes",
+  "together": false
+ },
+ "q046": {
+  "location": "The cursed city",
+  "room": "Broken treasury",
+  "boss": "Palace above the fire",
+  "loot": "Thief turned to stone",
+  "prize": "Cursed throne",
+  "barrier": "Stone face gate",
+  "together": false
+ },
+ "q047": {
+  "location": "The possessed town",
+  "room": "Street of wandering doors",
+  "boss": "Whirlwind of houses",
+  "loot": "Flying box",
+  "prize": "Horseshoe thief",
+  "barrier": "Gate with teeth",
+  "together": false
+ },
+ "q048": {
+  "location": "The black iron keep",
+  "room": "Torturer's cellar",
+  "boss": "Great furnace",
+  "loot": "Spiked iron cupboard",
+  "prize": "Gladiator in a cage",
+  "barrier": "Chained gate",
+  "together": false
+ },
+ "q049": {
+  "location": "The summoning temple",
+  "room": "Painted court",
+  "boss": "Purple hole",
+  "loot": "Imp on a box",
+  "prize": "Crate of magic chalk",
+  "barrier": "Magic barrier",
+  "together": false
+ },
+ "q050": {
+  "location": "The Abyss",
+  "room": "Floating rocks",
+  "boss": "Mouth of the Abyss",
+  "loot": "Saint with a box head",
+  "prize": "Giant demon horn",
+  "barrier": "Tail across the way",
+  "together": false
+ },
+ "q051": {
+  "location": "The dragon nests",
+  "room": "Clawed trunks",
+  "boss": "Great dragon nest",
+  "loot": "Box in a thorn bush",
+  "prize": "Shed dragon skin",
+  "barrier": "Drake stuck between trees",
+  "together": false
+ },
+ "q052": {
+  "location": "The dragon's peak",
+  "room": "Snowy pass",
+  "boss": "Dragon's roost",
+  "loot": "Ball of bent armour",
+  "prize": "Climbers' sledge",
+  "barrier": "Great boulder",
+  "together": true
+ },
+ "q053": {
+  "location": "The hoard cavern",
+  "room": "Tunnel of empty armour",
+  "boss": "Dragon's hoard",
+  "loot": "Stone king with a box",
+  "prize": "Crown on a skull",
+  "barrier": "Golden barred gate",
+  "together": false
+ },
+ "q054": {
+  "location": "The serpent cove",
+  "room": "Sea cave mouth",
+  "boss": "Serpent's bed",
+  "loot": "Giant clam with a box",
+  "prize": "Stranded sailor",
+  "barrier": "Sea snail in the gap",
+  "together": false
+ },
+ "q055": {
+  "location": "The glass desert",
+  "room": "High yellow dunes",
+  "boss": "Dragon's glass nest",
+  "loot": "Vulture on a box",
+  "prize": "Thief in a sand heap",
+  "barrier": "Row of glass spikes",
+  "together": false
+ },
+ "q056": {
+  "location": "The melted city",
+  "room": "Sagging bridge",
+  "boss": "Melted throne hall",
+  "loot": "Fireplace without a house",
+  "prize": "Glass flower bush",
+  "barrier": "Melted archway",
+  "together": false
+ },
+ "q057": {
+  "location": "The tribute town",
+  "room": "Tribute wagon yard",
+  "boss": "Dragon's landing hill",
+  "loot": "Tribute scales",
+  "prize": "Golden dragon with bells",
+  "barrier": "Worried mayoress",
+  "together": true
+ },
+ "q058": {
+  "location": "The dragon's castle",
+  "room": "Clawed tower room",
+  "boss": "Nest in the great hall",
+  "loot": "Fallen chandelier",
+  "prize": "Squire without a knight",
+  "barrier": "Fallen roof beams",
+  "together": false
+ },
+ "q059": {
+  "location": "The golden dragon temple",
+  "room": "Gold leaf workshop",
+  "boss": "Golden dragon hall",
+  "loot": "Puzzle pillar",
+  "prize": "Golden dragon mask",
+  "barrier": "Door with a claw lock",
+  "together": true
+ },
+ "q060": {
+  "location": "The sky isles",
+  "room": "Green floating island",
+  "boss": "Claw island",
+  "loot": "Shaggy giant sheep",
+  "prize": "Fake dragon slayer",
+  "barrier": "Whirlwind gate",
+  "together": false
+ },
+ "q061": {
+  "location": "The twisted forest",
+  "room": "Purple forest edge",
+  "boss": "Pit of roots",
+  "loot": "Toad on a box",
+  "prize": "Purse tree",
+  "barrier": "Trees tied in a knot",
+  "together": false
+ },
+ "q062": {
+  "location": "The mountain of eyes",
+  "room": "Empty eye cave",
+  "boss": "Eye of the mountain",
+  "loot": "Box under an eyelid",
+  "prize": "Silver goat",
+  "barrier": "Gate with an eye",
+  "together": false
+ },
+ "q063": {
+  "location": "The monster's belly",
+  "room": "Throat tunnel",
+  "boss": "Heart cave",
+  "loot": "Box on a giant's fork",
+  "prize": "Priest who feeds monster",
+  "barrier": "Closed throat",
+  "together": false
+ },
+ "q064": {
+  "location": "The great whirlpool",
+  "room": "Wreckers' beach",
+  "boss": "Kraken's nest",
+  "loot": "Diving bell with a box",
+  "prize": "Kraken ink",
+  "barrier": "Front of a wrecked ship",
+  "together": false
+ },
+ "q065": {
+  "location": "The fallen star",
+  "room": "Scorched desert road",
+  "boss": "Heart of the crater",
+  "loot": "Magnetic rock",
+  "prize": "Melted gold coins",
+  "barrier": "Bone gate",
+  "together": false
+ },
+ "q066": {
+  "location": "The elder ruins",
+  "room": "Edge of the crack",
+  "boss": "Temple of the deep hole",
+  "loot": "Tower of blocks",
+  "prize": "Woman afraid to sleep",
+  "barrier": "Magic seal",
+  "together": false
+ },
+ "q067": {
+  "location": "The cursed fishing village",
+  "room": "Boat builder's yard",
+  "boss": "Deep ones' reef",
+  "loot": "Old harbour buoy",
+  "prize": "Fisherman with scales",
+  "barrier": "Wall of nets",
+  "together": false
+ },
+ "q068": {
+  "location": "The old asylum",
+  "room": "Hospital ward",
+  "boss": "Broken east wing",
+  "loot": "Box in a wheelchair",
+  "prize": "Man without a memory",
+  "barrier": "Gate full of tentacles",
+  "together": false
+ },
+ "q069": {
+  "location": "The forbidden library",
+  "room": "Bookshelf cliffs",
+  "boss": "House-sized black book",
+  "loot": "Cabinet of little drawers",
+  "prize": "Paper tree",
+  "barrier": "Secret bookshelf door",
+  "together": false
+ },
+ "q070": {
+  "location": "The star islands",
+  "room": "Landing rock",
+  "boss": "Black hole",
+  "loot": "Fallen comet",
+  "prize": "Knight from another age",
+  "barrier": "Broken portal stone",
+  "together": true
+ },
+ "q071": {
+  "location": "The garden of thralls",
+  "room": "Potting shed",
+  "boss": "Rose throne",
+  "loot": "Thrall watering a box",
+  "prize": "Flower baskets",
+  "barrier": "Gate full of roses",
+  "together": false
+ },
+ "q072": {
+  "location": "The marble baths",
+  "room": "Snowy bath road",
+  "boss": "Cloud terrace baths",
+  "loot": "Bathing snow monkey",
+  "prize": "Purple salt chimney",
+  "barrier": "Bronze wheel door",
+  "together": false
+ },
+ "q073": {
+  "location": "The velvet dungeon",
+  "room": "Bookcase stairs",
+  "boss": "Throne of chains",
+  "loot": "Knotted velvet curtain",
+  "prize": "Diamond collar",
+  "barrier": "Gate with a winch",
+  "together": false
+ },
+ "q074": {
+  "location": "The river barges",
+  "room": "River landing",
+  "boss": "Master's barge",
+  "loot": "Pelican with a box",
+  "prize": "Golden prize oar",
+  "barrier": "Stranded paddle wheel",
+  "together": false
+ },
+ "q075": {
+  "location": "The stone face",
+  "room": "Stepped quarry",
+  "boss": "Giant stone face",
+  "loot": "Nose with a box",
+  "prize": "Stone eye with gold",
+  "barrier": "Fallen stone ear",
+  "together": true
+ },
+ "q076": {
+  "location": "The silk ruins",
+  "room": "Silk-roofed street",
+  "boss": "Broken silk dome",
+  "loot": "Box on a column",
+  "prize": "Old wine jars",
+  "barrier": "Silk ribbons with a seal",
+  "together": false
+ },
+ "q077": {
+  "location": "The smiling town",
+  "room": "Identical houses",
+  "boss": "Smile machine cellar",
+  "loot": "Biting letterbox",
+  "prize": "Man with a false smile",
+  "barrier": "Smile inspector",
+  "together": true
+ },
+ "q078": {
+  "location": "The enchanters' mansion",
+  "room": "Purple staircase hall",
+  "boss": "Crystal chandelier hall",
+  "loot": "Hollow bust",
+  "prize": "Humming tuning fork",
+  "barrier": "Footmen at the door",
+  "together": true
+ },
+ "q079": {
+  "location": "The hypnotist's temple",
+  "room": "Spiral hill path",
+  "boss": "Great eye dome",
+  "loot": "Spinning wheel with a box",
+  "prize": "Giant spiral shell",
+  "barrier": "Round spiral door",
+  "together": false
+ },
+ "q080": {
+  "location": "The puppet stage",
+  "room": "Rope loft",
+  "boss": "Hall of threads",
+  "loot": "Magician's cup trick",
+  "prize": "Puppet master",
+  "barrier": "Painted brick wall",
+  "together": false
+ },
+ "q081": {
+  "location": "The statue garden",
+  "room": "Stone dog walk",
+  "boss": "Ivy summer palace",
+  "loot": "Sundial with a drawer",
+  "prize": "Marble roses",
+  "barrier": "Overgrown gate",
+  "together": false
+ },
+ "q082": {
+  "location": "The carved cliffs",
+  "room": "Laughing cliff face",
+  "boss": "Great winged monster",
+  "loot": "Box on a tongue",
+  "prize": "Bull with a nose ring",
+  "barrier": "Door with four animals",
+  "together": false
+ },
+ "q083": {
+  "location": "The tomb of traps",
+  "room": "Falling sand room",
+  "boss": "Tomb of the winged king",
+  "loot": "Box between spikes",
+  "prize": "Arm with gold bracelets",
+  "barrier": "Door with scales",
+  "together": false
+ },
+ "q084": {
+  "location": "The lighthouse cliffs",
+  "room": "Lifeboat shed",
+  "boss": "Great lamp room",
+  "loot": "Box in a rope ball",
+  "prize": "Barrel of herring",
+  "barrier": "Walrus in the gateway",
+  "together": false
+ },
+ "q085": {
+  "location": "The valley of statues",
+  "room": "Hollow head",
+  "boss": "Last standing king",
+  "loot": "Stone full of holes",
+  "prize": "False statue",
+  "barrier": "Boulder with stone fingers",
+  "together": false
+ },
+ "q086": {
+  "location": "The old museum",
+  "room": "Armour gallery",
+  "boss": "Gargoyles' hall",
+  "loot": "Globe with a box",
+  "prize": "Crooked curator",
+  "barrier": "Stuffed mammoth",
+  "together": false
+ },
+ "q087": {
+  "location": "The rooftops",
+  "room": "Gap over the street",
+  "boss": "Highest roof",
+  "loot": "Box in a rain pipe",
+  "prize": "Copper for the roof",
+  "barrier": "Angry landlady",
+  "together": true
+ },
+ "q088": {
+  "location": "The cliff watchtowers",
+  "room": "First watchtower",
+  "boss": "Beast-headed tower",
+  "loot": "Box among arrows",
+  "prize": "Last guard at the post",
+  "barrier": "Sleeping stone guard",
+  "together": false
+ },
+ "q089": {
+  "location": "The cathedral spires",
+  "room": "Dark church",
+  "boss": "Black gargoyle altar",
+  "loot": "Hollow prayer book",
+  "prize": "Saint with a golden halo",
+  "barrier": "Angel in the doorway",
+  "together": false
+ },
+ "q090": {
+  "location": "The town turned to stone",
+  "room": "Stone tree road",
+  "boss": "Snake queen's throne room",
+  "loot": "Stone donkey with a box",
+  "prize": "Stone priest with rings",
+  "barrier": "Stone cows",
+  "together": false
+ },
+ "q091": {
+  "location": "The haunted manor",
+  "room": "Dusty attic",
+  "boss": "Ghost calling room",
+  "loot": "Haunted umbrella stand",
+  "prize": "Torn armchair",
+  "barrier": "Ghost butler at the gate",
+  "together": false
+ },
+ "q092": {
+  "location": "The lost camp",
+  "room": "Abandoned camp",
+  "boss": "Frozen expedition",
+  "loot": "Ghost asleep on a box",
+  "prize": "Robber in five coats",
+  "barrier": "Avalanche heap",
+  "together": false
+ },
+ "q093": {
+  "location": "The flooded mine",
+  "room": "Rail tunnel",
+  "boss": "Glowing pit",
+  "loot": "Ghost miner at lunch",
+  "prize": "Crystal mine cart",
+  "barrier": "Cave-in with a hand cart",
+  "together": true
+ },
+ "q094": {
+  "location": "The ghost ship",
+  "room": "Black gangway",
+  "boss": "Glowing ship's belly",
+  "loot": "Box in an anchor chain",
+  "prize": "Treasure map",
+  "barrier": "Fallen mast",
+  "together": false
+ },
+ "q095": {
+  "location": "The ghost town",
+  "room": "Dusty main street",
+  "boss": "Graveyard hill",
+  "loot": "Barrel full of sand",
+  "prize": "Gambler in a trough",
+  "barrier": "Wall of tumbleweed",
+  "together": true
+ },
+ "q096": {
+  "location": "The plague city",
+  "room": "Street of red crosses",
+  "boss": "Coffin cathedral",
+  "loot": "Ghost cats on a box",
+  "prize": "Tower of soap",
+  "barrier": "Red cross fence",
+  "together": false
+ },
+ "q097": {
+  "location": "The misty village",
+  "room": "Cottage gardens",
+  "boss": "Well of mist",
+  "loot": "Box in a cider press",
+  "prize": "Hive of ghost bees",
+  "barrier": "Ghost cow",
+  "together": false
+ },
+ "q098": {
+  "location": "The haunted castle",
+  "room": "Servants' hall",
+  "boss": "Endless feast hall",
+  "loot": "Pie as hard as stone",
+  "prize": "Drinking ghost",
+  "barrier": "Guards with crossed halberds",
+  "together": false
+ },
+ "q099": {
+  "location": "The empty abbey",
+  "room": "Frosted abbey gate",
+  "boss": "Candle chapel",
+  "loot": "Box in an organ pipe",
+  "prize": "Lady with snow knight",
+  "barrier": "Singing gate",
+  "together": false
+ },
+ "q100": {
+  "location": "The land of the dead",
+  "room": "White flower meadow",
+  "boss": "Hill of the great scales",
+  "loot": "Ghost slime with a box",
+  "prize": "Golden apple tree",
+  "barrier": "Gate of names",
+  "together": false
+ },
+ "q101": {
+  "location": "The war camp in the woods",
+  "room": "Road of broken trees",
+  "boss": "War chief's tent",
+  "loot": "Box on a stump",
+  "prize": "Beaten orc chief",
+  "barrier": "Gatekeeper with a shield",
+  "together": true
+ },
+ "q102": {
+  "location": "The goblin cliff",
+  "room": "Forest of ladders",
+  "boss": "Goblin chief's cliff hall",
+  "loot": "Box on a pole",
+  "prize": "Arrow seller",
+  "barrier": "Broken bathtub lift",
+  "together": false
+ },
+ "q103": {
+  "location": "The goblin caves",
+  "room": "Tunnel of stolen shoes",
+  "boss": "Hall under the oak",
+  "loot": "Goblins' tug of war",
+  "prize": "Goblin with loot sack",
+  "barrier": "Door with many knobs",
+  "together": false
+ },
+ "q104": {
+  "location": "The ogre bridge",
+  "room": "Riverbank by the bridge",
+  "boss": "Ogre king's island",
+  "loot": "Box in giant ribs",
+  "prize": "Ogres' spice seller",
+  "barrier": "Bridge troll",
+  "together": false
+ },
+ "q105": {
+  "location": "The wagon camp",
+  "room": "Plain of wheel tracks",
+  "boss": "Tent of giant ribs",
+  "loot": "Box in dung ball",
+  "prize": "Barrel of boots and belts",
+  "barrier": "Wagon in the gap",
+  "together": false
+ },
+ "q106": {
+  "location": "The junk town",
+  "room": "Shop of odd things",
+  "boss": "Junk palace",
+  "loot": "Goblin claw game",
+  "prize": "Monkey's paw",
+  "barrier": "Gate of bedsteads",
+  "together": false
+ },
+ "q107": {
+  "location": "The raided village",
+  "room": "Broken village fence",
+  "boss": "Inside the burning barn",
+  "loot": "Fat scarecrow",
+  "prize": "Bribed watchman",
+  "barrier": "Fallen mill sail",
+  "together": true
+ },
+ "q108": {
+  "location": "The captured fort",
+  "room": "Patched wall breach",
+  "boss": "Orc boss's hall",
+  "loot": "Box under a portcullis",
+  "prize": "Leaking sandbags",
+  "barrier": "Ram stuck in gate",
+  "together": true
+ },
+ "q109": {
+  "location": "The looted temple",
+  "room": "Corridor of moustaches",
+  "boss": "Hut in god's lap",
+  "loot": "Table with box leg",
+  "prize": "Idol with three toads",
+  "barrier": "Door with missing gems",
+  "together": false
+ },
+ "q110": {
+  "location": "The mushroom forest",
+  "room": "Goblin brewery",
+  "boss": "Highest mushroom cap",
+  "loot": "Goblins' pack snail",
+  "prize": "Mushroom beer tub",
+  "barrier": "Wall of mushrooms",
+  "together": false
+ },
+ "q111": {
+  "location": "The witch woods",
+  "room": "Horseshoe trees",
+  "boss": "Hut on chicken legs",
+  "loot": "Giant broom with a box",
+  "prize": "Woman at the stake",
+  "barrier": "Curtain of horseshoes",
+  "together": false
+ },
+ "q112": {
+  "location": "The road of shrines",
+  "room": "Penitents' stairs",
+  "boss": "Church above the clouds",
+  "loot": "Penitent with a stone basket",
+  "prize": "Saint with a blue flower",
+  "barrier": "Fallen stone saint",
+  "together": false
+ },
+ "q113": {
+  "location": "The dungeons",
+  "room": "Rope workshop",
+  "boss": "Secret court",
+  "loot": "Box on the rack",
+  "prize": "Rope wheel",
+  "barrier": "Door with nine bolts",
+  "together": false
+ },
+ "q114": {
+  "location": "The prison island",
+  "room": "Ferry landing",
+  "boss": "Round cell hall",
+  "loot": "Loaf with a box",
+  "prize": "Giant sea urchin",
+  "barrier": "Wall of broken rafts",
+  "together": false
+ },
+ "q115": {
+  "location": "The crusade camp",
+  "room": "Banner road",
+  "boss": "Burning book mountain",
+  "loot": "Holy box on a litter",
+  "prize": "Basket of banned books",
+  "barrier": "Broken chapel wagon",
+  "together": false
+ },
+ "q116": {
+  "location": "The burned wizards' college",
+  "room": "Burnt lecture hall",
+  "boss": "Burst tower",
+  "loot": "Star machine",
+  "prize": "Failed wizard",
+  "barrier": "Ghost professor",
+  "together": false
+ },
+ "q117": {
+  "location": "The town on trial",
+  "room": "Street of spy holes",
+  "boss": "Judgement square",
+  "loot": "Evidence cupboard",
+  "prize": "Silver in a flower pot",
+  "barrier": "Heap of brooms",
+  "together": false
+ },
+ "q118": {
+  "location": "The witch hunters' fort",
+  "room": "Dark brick front",
+  "boss": "Heart of the fort",
+  "loot": "Straw witch with a box",
+  "prize": "Unpaid bounty hunter",
+  "barrier": "Gate with a giant cross",
+  "together": true
+ },
+ "q119": {
+  "location": "The white cathedral",
+  "room": "Bishop's secret parlour",
+  "boss": "Altar of the white judge",
+  "loot": "Praying hands with a box",
+  "prize": "Angel with a money box",
+  "barrier": "Door of twelve saints",
+  "together": false
+ },
+ "q120": {
+  "location": "The hall of sins",
+  "room": "Endless writing room",
+  "boss": "Seat of judgement",
+  "loot": "Hollow pile of books",
+  "prize": "Paper trolley",
+  "barrier": "Clerk with too many forms",
+  "together": false
+ },
+ "q121": {
+  "location": "The webbed forest",
+  "room": "Silk-covered path",
+  "boss": "Hall under the webs",
+  "loot": "Webbed luggage",
+  "prize": "Signpost swindler",
+  "barrier": "Webbed forest gate",
+  "together": true
+ },
+ "q122": {
+  "location": "The wasp cliffs",
+  "room": "Path under the nests",
+  "boss": "Hornet queen's nest",
+  "loot": "Chewed travel trunk",
+  "prize": "Paper-wrapped saint",
+  "barrier": "Dead giant hornet",
+  "together": false
+ },
+ "q123": {
+  "location": "The spider caves",
+  "room": "Web gorge",
+  "boss": "Great burrow",
+  "loot": "Skeleton with a box",
+  "prize": "Cocoon robber",
+  "barrier": "Wall of web",
+  "together": false
+ },
+ "q124": {
+  "location": "The egg beach",
+  "room": "Wet sand tunnel",
+  "boss": "Giant sand nest",
+  "loot": "Box among the eggs",
+  "prize": "Giant dragonfly wings",
+  "barrier": "Wall of eggs",
+  "together": false
+ },
+ "q125": {
+  "location": "The sandworm desert",
+  "room": "Giant worm tunnel",
+  "boss": "Dead worm's mouth",
+  "loot": "Scorpion with a box",
+  "prize": "Worm's spat-out ball",
+  "barrier": "Sandworm across the way",
+  "together": false
+ },
+ "q126": {
+  "location": "The termite city",
+  "room": "Street of clay towers",
+  "boss": "Termite queen's throne",
+  "loot": "Stack of clay pots",
+  "prize": "Jewel thief with an eyeglass",
+  "barrier": "Arch full of clay",
+  "together": false
+ },
+ "q127": {
+  "location": "The locust village",
+  "room": "Roofless village square",
+  "boss": "Locusts' feeding hill",
+  "loot": "Bed without a mattress",
+  "prize": "Greedy seed dealer",
+  "barrier": "Drift of dead locusts",
+  "together": true
+ },
+ "q128": {
+  "location": "The ant fort",
+  "room": "Courtyard of anthills",
+  "boss": "Ant queen's chamber",
+  "loot": "Ant with a box",
+  "prize": "Golden eagle on an anthill",
+  "barrier": "Ant with a door head",
+  "together": false
+ },
+ "q129": {
+  "location": "The moth temple",
+  "room": "Hall of eaten tapestries",
+  "boss": "Moth goddess hall",
+  "loot": "Box in a cocoon",
+  "prize": "Bales of wool",
+  "barrier": "Door with four torches",
+  "together": false
+ },
+ "q130": {
+  "location": "The great hive",
+  "room": "Honeycomb street",
+  "boss": "Queen bee's hall",
+  "loot": "Box in a tulip",
+  "prize": "Honey thief",
+  "barrier": "Sealed wax door",
+  "together": true
+ },
+ "q131": {
+  "location": "The flooded mangroves",
+  "room": "Dark lily creek",
+  "boss": "Giant old mangrove",
+  "loot": "Basket without a lid",
+  "prize": "Bush of golden beetles",
+  "barrier": "Folded root gate",
+  "together": false
+ },
+ "q132": {
+  "location": "The frozen fjord",
+  "room": "Frozen bay",
+  "boss": "Hall of frozen waves",
+  "loot": "Seal with a box",
+  "prize": "Woman with an ice saw",
+  "barrier": "Boat in an ice wall",
+  "together": false
+ },
+ "q133": {
+  "location": "The underground sea",
+  "room": "Black sand shore",
+  "boss": "Black oyster hall",
+  "loot": "Penguin on a box",
+  "prize": "Fish-skin raincoats",
+  "barrier": "Ferryman who wants a shell",
+  "together": false
+ },
+ "q134": {
+  "location": "The mermaid lagoon",
+  "room": "Pearl beds",
+  "boss": "Pearl queen's grotto",
+  "loot": "Palm tree with a box",
+  "prize": "Yawning giant clam",
+  "barrier": "Gate of two shells",
+  "together": false
+ },
+ "q135": {
+  "location": "The dried-up sea",
+  "room": "Cracked salt plain",
+  "boss": "Hall of the last water",
+  "loot": "Tortoise with a box",
+  "prize": "Sand sailor",
+  "barrier": "Heap of hooked anchors",
+  "together": false
+ },
+ "q136": {
+  "location": "The sunken city",
+  "room": "Street of drowned columns",
+  "boss": "Shell that breathes air",
+  "loot": "Thinker on a box",
+  "prize": "Statue with coral hair",
+  "barrier": "Whirlpool in an archway",
+  "together": true
+ },
+ "q137": {
+  "location": "The harbour town",
+  "room": "Plank street",
+  "boss": "Sea king's shell ship",
+  "loot": "Fish cart with a box",
+  "prize": "Racing crabs",
+  "barrier": "Giant pufferfish",
+  "together": false
+ },
+ "q138": {
+  "location": "The sea fort",
+  "room": "Round inner harbour",
+  "boss": "Great hole in the wall",
+  "loot": "Box in a mussel lump",
+  "prize": "Boat full of cabbages",
+  "barrier": "Rusty sea portcullis",
+  "together": false
+ },
+ "q139": {
+  "location": "The drowned temple",
+  "room": "Chapel of model ships",
+  "boss": "Altar of the standing tide",
+  "loot": "Shell organ",
+  "prize": "Fish-shaped bread",
+  "barrier": "Doorway full of coral",
+  "together": true
+ },
+ "q140": {
+  "location": "The sea floor",
+  "room": "Seaweed forest",
+  "boss": "Valley of the sun pearl",
+  "loot": "Sea horse with a box",
+  "prize": "Barrow of seaweed bales",
+  "barrier": "Sleeping giant sea slug",
+  "together": true
+ },
+ "q141": {
+  "location": "The strangling jungle",
+  "room": "Warm waterfall",
+  "boss": "Heart of the vines",
+  "loot": "Vine fist",
+  "prize": "Snake in a picnic basket",
+  "barrier": "Wall of vines",
+  "together": false
+ },
+ "q142": {
+  "location": "The giant beanstalk",
+  "room": "Giant's table top",
+  "boss": "Crown of the beanstalk",
+  "loot": "Giant's sugar bowl",
+  "prize": "Giant's purse",
+  "barrier": "High garden gate",
+  "together": false
+ },
+ "q143": {
+  "location": "The mushroom caves",
+  "room": "Umbrella mushroom stream",
+  "boss": "Mother mushroom",
+  "loot": "Mushroom with a door",
+  "prize": "Lost cook",
+  "barrier": "Grumpy mushroom people",
+  "together": false
+ },
+ "q144": {
+  "location": "The lily lake",
+  "room": "Old bathing pier",
+  "boss": "Giant lotus",
+  "loot": "Tower of turtles",
+  "prize": "Boat-sinking druid",
+  "barrier": "Raft across the way",
+  "together": false
+ },
+ "q145": {
+  "location": "The hungry oasis",
+  "room": "Flytrap hedge",
+  "boss": "Mother plant",
+  "loot": "Box on a sticky plant",
+  "prize": "Flytrap with diamond teeth",
+  "barrier": "Two-headed meat eater",
+  "together": false
+ },
+ "q146": {
+  "location": "The overgrown city",
+  "room": "Street of green houses",
+  "boss": "Ivy cathedral",
+  "loot": "Bed full of flowers",
+  "prize": "Silver birch",
+  "barrier": "Fallen street tree",
+  "together": false
+ },
+ "q147": {
+  "location": "The wild orchard",
+  "room": "Apple tree gate",
+  "boss": "Oldest apple tree",
+  "loot": "Giant apple",
+  "prize": "Unwatched fruit stall",
+  "barrier": "Giant pumpkin",
+  "together": false
+ },
+ "q148": {
+  "location": "The thorn castle",
+  "room": "Rose corridor",
+  "boss": "Royal bedroom",
+  "loot": "Sleeping castle hound",
+  "prize": "Thief in slippers",
+  "barrier": "Wall of thorns",
+  "together": false
+ },
+ "q149": {
+  "location": "The giant greenhouse",
+  "room": "Seed room",
+  "boss": "Green glass chapel",
+  "loot": "Box in a bell jar",
+  "prize": "Plant with a golden can",
+  "barrier": "Door held by roots",
+  "together": false
+ },
+ "q150": {
+  "location": "The great flower",
+  "room": "Petal ramp",
+  "boss": "Heart of the flower",
+  "loot": "Box in a giant nut",
+  "prize": "Crown in a dewdrop",
+  "barrier": "Closed petals",
+  "together": false
+ },
+ "q151": {
+  "location": "The burial mounds",
+  "room": "Buried ship",
+  "boss": "Old king's hall",
+  "loot": "Skeleton dog with a box",
+  "prize": "Wagon of furs",
+  "barrier": "Shield wall",
+  "together": true
+ },
+ "q152": {
+  "location": "The frozen battlefield",
+  "room": "Field of frozen spears",
+  "boss": "Fallen war giant",
+  "loot": "Dome of frozen shields",
+  "prize": "Frozen lightning",
+  "barrier": "Fallen siege tower",
+  "together": true
+ },
+ "q153": {
+  "location": "The catacombs",
+  "room": "Crossing of five tunnels",
+  "boss": "Bone organ hall",
+  "loot": "Giant skull with a keyhole",
+  "prize": "Man tangled in thread",
+  "barrier": "Heap of fallen skulls",
+  "together": false
+ },
+ "q154": {
+  "location": "The shipwreck beach",
+  "room": "Field of anchors",
+  "boss": "Sea serpent's bones",
+  "loot": "Rowing skeleton",
+  "prize": "Wreck looter",
+  "barrier": "Wall of driftwood",
+  "together": true
+ },
+ "q155": {
+  "location": "The pharaoh's tomb",
+  "room": "Tunnel of giant coffins",
+  "boss": "Pharaoh's burial chamber",
+  "loot": "Stone beetle with a box",
+  "prize": "Sleepy mummy",
+  "barrier": "Golden door with a knot",
+  "together": false
+ },
+ "q156": {
+  "location": "The necropolis",
+  "room": "Lane of stone drawers",
+  "boss": "Palace of the first king",
+  "loot": "Little cat tomb",
+  "prize": "Overfull burial urn",
+  "barrier": "Skeleton gatekeeper",
+  "together": false
+ },
+ "q157": {
+  "location": "The old graveyard",
+  "room": "Crooked gravestones",
+  "boss": "Broken-winged angel",
+  "loot": "Hands with a box",
+  "prize": "Miser's skeleton",
+  "barrier": "Rusty graveyard gate",
+  "together": true
+ },
+ "q158": {
+  "location": "The ruined castle",
+  "room": "Castle hill",
+  "boss": "Throne at the edge",
+  "loot": "Turning dummy with a box",
+  "prize": "Tree stump full of walnuts",
+  "barrier": "Fallen turret",
+  "together": false
+ },
+ "q159": {
+  "location": "The crypt",
+  "room": "Vault of kneeling giants",
+  "boss": "Altar of open coffins",
+  "loot": "Knight on a box pillow",
+  "prize": "Priest with hiccups",
+  "barrier": "Fallen church bell",
+  "together": false
+ },
+ "q160": {
+  "location": "The river of the dead",
+  "room": "Old ferry pier",
+  "boss": "Great black ferry",
+  "loot": "Fishing rod with a box",
+  "prize": "Coin thief",
+  "barrier": "Ferryman who wants a coin",
+  "together": true
+ },
+ "q161": {
+  "location": "The trappers' woods",
+  "room": "Cage wagon road",
+  "boss": "Lodge on wheels",
+  "loot": "Baited cage",
+  "prize": "Hound with a slipper",
+  "barrier": "Willow fence",
+  "together": false
+ },
+ "q162": {
+  "location": "The frozen quarry",
+  "room": "Crane row",
+  "boss": "Great stone block",
+  "loot": "Box in a boulder",
+  "prize": "Hollow stone block",
+  "barrier": "Fallen crane",
+  "together": false
+ },
+ "q163": {
+  "location": "The salt mines",
+  "room": "White stair shaft",
+  "boss": "Great lift shaft",
+  "loot": "Box in salt crystals",
+  "prize": "Runaway in the salt",
+  "barrier": "Wall of salt blocks",
+  "together": false
+ },
+ "q164": {
+  "location": "The galley docks",
+  "room": "Long galley quay",
+  "boss": "Black flagship deck",
+  "loot": "Heap of wood shavings",
+  "prize": "Slave trader",
+  "barrier": "Wall of cages",
+  "together": false
+ },
+ "q165": {
+  "location": "The slavers' camp",
+  "room": "Low mud gate",
+  "boss": "Sunken prison",
+  "loot": "Box in mud bricks",
+  "prize": "Giant desert rose",
+  "barrier": "Palm wood door",
+  "together": false
+ },
+ "q166": {
+  "location": "The gladiator school",
+  "room": "Fighters' small cells",
+  "boss": "Crumbling arena",
+  "loot": "Old arena lion",
+  "prize": "Tired gladiator",
+  "barrier": "Wall of old shields",
+  "together": false
+ },
+ "q167": {
+  "location": "The slave market",
+  "room": "Weighing yard",
+  "boss": "Grand auction room",
+  "loot": "Barrel organ",
+  "prize": "Weighing chair",
+  "barrier": "Coin slot gate",
+  "together": false
+ },
+ "q168": {
+  "location": "The thrall prison",
+  "room": "Windy wall walk",
+  "boss": "Giant's cell",
+  "loot": "Hollow iron ball",
+  "prize": "Prisoner with wings",
+  "barrier": "Corrupt guard",
+  "together": false
+ },
+ "q169": {
+  "location": "The cage temple",
+  "room": "Olive tree steps",
+  "boss": "Goddess behind bars",
+  "loot": "Cage in a cage",
+  "prize": "Silver dove house",
+  "barrier": "Heap of broken gods",
+  "together": false
+ },
+ "q170": {
+  "location": "The demon bazaar",
+  "room": "Red tent street",
+  "boss": "Silk palace above lava",
+  "loot": "Three little boxes",
+  "prize": "Demon's contract",
+  "barrier": "Soul toll collector",
+  "together": false
+ },
+ "q171": {
+  "location": "The slime swamp",
+  "room": "Fallen tree bridge",
+  "boss": "Great slime tree",
+  "loot": "Slime under a box",
+  "prize": "Boxes of snails",
+  "barrier": "Curtain of slime",
+  "together": false
+ },
+ "q172": {
+  "location": "The jelly terraces",
+  "room": "White stone curtain",
+  "boss": "Jelly summit",
+  "loot": "Box in white stone",
+  "prize": "Jelly woman with a ring",
+  "barrier": "Fallen drying frames",
+  "together": false
+ },
+ "q173": {
+  "location": "The sewers",
+  "room": "Blue lamp tunnel",
+  "boss": "Great slime cistern",
+  "loot": "Rubbish basket",
+  "prize": "Pipe with crystals",
+  "barrier": "Wall of old fat",
+  "together": false
+ },
+ "q174": {
+  "location": "The tide pools",
+  "room": "Fishing boat cove",
+  "boss": "Ship in the jelly",
+  "loot": "Slime in diving helmet",
+  "prize": "Sledge of oysters",
+  "barrier": "Stranded jellyfish",
+  "together": false
+ },
+ "q175": {
+  "location": "The tar pits",
+  "room": "Dripping tar cave",
+  "boss": "Giant tar bubble",
+  "loot": "Tar puppet with box",
+  "prize": "Tar-covered idol",
+  "barrier": "Ribs full of tar",
+  "together": true
+ },
+ "q176": {
+  "location": "The flooded ruins",
+  "room": "Green window corridor",
+  "boss": "Swallowed temple",
+  "loot": "Shrine with stone block",
+  "prize": "Golden sun mosaic",
+  "barrier": "Giant jelly cube",
+  "together": false
+ },
+ "q177": {
+  "location": "The slime town",
+  "room": "Slimy high street",
+  "boss": "Great drain square",
+  "loot": "Laundry press with box",
+  "prize": "Street sweeper's barrel",
+  "barrier": "Giant slime bubble",
+  "together": false
+ },
+ "q178": {
+  "location": "The slime castle",
+  "room": "Bulging castle yard",
+  "boss": "Throne in the jelly",
+  "loot": "Jelly castle with box",
+  "prize": "Slime trainer",
+  "barrier": "Drawbridge with a winch",
+  "together": false
+ },
+ "q179": {
+  "location": "The alchemist's laboratory",
+  "room": "Wrecked laboratory",
+  "boss": "Burst giant tank",
+  "loot": "Box in slime tank",
+  "prize": "Invisible assistant",
+  "barrier": "Door with coloured pipes",
+  "together": false
+ },
+ "q180": {
+  "location": "The candy land",
+  "room": "Lollipop forest",
+  "boss": "Jelly palace",
+  "loot": "Chocolate hare with box",
+  "prize": "Candy floss bush",
+  "barrier": "Candy cane gate",
+  "together": false
+ },
+ "q181": {
+  "location": "The forest camp",
+  "room": "Obstacle course",
+  "boss": "Colonel's great tent",
+  "loot": "Toilet hut with box",
+  "prize": "Amber pine stump",
+  "barrier": "Drill sergeant",
+  "together": true
+ },
+ "q182": {
+  "location": "The border wall",
+  "room": "Seized goods store",
+  "boss": "Wall commander's hall",
+  "loot": "Giant nesting doll",
+  "prize": "Smuggler's coat",
+  "barrier": "Wall of suitcases",
+  "together": true
+ },
+ "q183": {
+  "location": "The siege tunnels",
+  "room": "Bucket chain shaft",
+  "boss": "Propped-up castle",
+  "loot": "Row of lunch boxes",
+  "prize": "Rack of new shovels",
+  "barrier": "Stubborn pit pony",
+  "together": false
+ },
+ "q184": {
+  "location": "The river crossing",
+  "room": "Rutted river meadow",
+  "boss": "Fort at the bridge",
+  "loot": "Box on an anchor",
+  "prize": "Wounded soldier",
+  "barrier": "Wall of wet uniforms",
+  "together": false
+ },
+ "q185": {
+  "location": "The desert fort",
+  "room": "Collapsed fort corner",
+  "boss": "Flag tower top",
+  "loot": "Cannon on a box",
+  "prize": "Last fort guard",
+  "barrier": "Camels across the way",
+  "together": true
+ },
+ "q186": {
+  "location": "The besieged city",
+  "room": "Lane of mattresses",
+  "boss": "Stone ball cathedral",
+  "loot": "Box under stone ball",
+  "prize": "Firework maker's cabinet",
+  "barrier": "Barricade of pianos",
+  "together": false
+ },
+ "q187": {
+  "location": "The occupied town",
+  "room": "Street of sandbags",
+  "boss": "Occupied town hall",
+  "loot": "Shelf of seized parcels",
+  "prize": "Spy with a loaf",
+  "barrier": "Paving stone barricade",
+  "together": false
+ },
+ "q188": {
+  "location": "The star fort",
+  "room": "Officers' club",
+  "boss": "War room",
+  "loot": "Bundle of captured flags",
+  "prize": "General's stuffed horse",
+  "barrier": "Row of chained cannons",
+  "together": false
+ },
+ "q189": {
+  "location": "The soldiers' abbey",
+  "room": "Gate of helmeted saints",
+  "boss": "General's altar",
+  "loot": "Pony at the font",
+  "prize": "Shaving chalice",
+  "barrier": "Silent gatekeeper",
+  "together": false
+ },
+ "q190": {
+  "location": "The endless battlefield",
+  "room": "Edge of the smoke",
+  "boss": "Two generals' thrones",
+  "loot": "Giant's torn boot",
+  "prize": "Proud flag bearer",
+  "barrier": "Thicket of pikes",
+  "together": true
+ },
+ "q191": {
+  "location": "The sacred grove",
+  "room": "Two gate oaks",
+  "boss": "Rope-bound oak",
+  "loot": "Box among ribbons",
+  "prize": "Badger with gold strings",
+  "barrier": "Talking tree",
+  "together": false
+ },
+ "q192": {
+  "location": "The peak shrine",
+  "room": "First prayer flags",
+  "boss": "Shrine on the peak",
+  "loot": "Kite with a box",
+  "prize": "False pilgrim",
+  "barrier": "Knot of flag ropes",
+  "together": false
+ },
+ "q193": {
+  "location": "The holy grotto",
+  "room": "Three springs",
+  "boss": "Great blue spring",
+  "loot": "Tower of offering bowls",
+  "prize": "Toad on gold",
+  "barrier": "Dripstone bars",
+  "together": false
+ },
+ "q194": {
+  "location": "The holy lake",
+  "room": "Gate in the lake",
+  "boss": "Shrine on the island",
+  "loot": "Box in a paper lantern",
+  "prize": "Woman on a broken raft",
+  "barrier": "Wall of water",
+  "together": false
+ },
+ "q195": {
+  "location": "The totem plain",
+  "room": "Painted tent camp",
+  "boss": "Eagle totem",
+  "loot": "Box in a burrow",
+  "prize": "Pole sledge of blankets",
+  "barrier": "Row of stubborn totems",
+  "together": false
+ },
+ "q196": {
+  "location": "The old gods' shrine",
+  "room": "Foot of the mossy stair",
+  "boss": "Old gods' hall",
+  "loot": "Two foxes to turn",
+  "prize": "Offering bowl",
+  "barrier": "Fallen stone gate",
+  "together": false
+ },
+ "q197": {
+  "location": "The festival village",
+  "room": "Candle graveyard",
+  "boss": "Old stone circle",
+  "loot": "Owl totem",
+  "prize": "Haunted costume",
+  "barrier": "Wall of roses",
+  "together": false
+ },
+ "q198": {
+  "location": "The beacon tower",
+  "room": "Low tower door",
+  "boss": "Tower top",
+  "loot": "Box in the ashes",
+  "prize": "Sleeping tower guard",
+  "barrier": "Doorway full of firewood",
+  "together": false
+ },
+ "q199": {
+  "location": "The bell temple",
+  "room": "Stair of small bells",
+  "boss": "House-sized bell",
+  "loot": "Bell with a box",
+  "prize": "Humming bamboo",
+  "barrier": "Red wooden guardian",
+  "together": false
+ },
+ "q200": {
+  "location": "The spirit tree",
+  "room": "Bridge between branches",
+  "boss": "Crown above the clouds",
+  "loot": "Sewn-up leaf",
+  "prize": "Burst wool pod",
+  "barrier": "Door with a leaf lock",
+  "together": false
+ },
+ "q201": {
+  "location": "The city of gold",
+  "room": "Jungle market",
+  "boss": "Golden throne terrace",
+  "loot": "Stone ring with box",
+  "prize": "Fruit seller",
+  "barrier": "Solid gold door",
+  "together": false
+ },
+ "q202": {
+  "location": "The mountain herders' village",
+  "room": "Herders' path",
+  "boss": "Giant stone goat",
+  "loot": "Wooden goat with box",
+  "prize": "Goat thief in disguise",
+  "barrier": "Goat in a gate",
+  "together": true
+ },
+ "q203": {
+  "location": "The painted caves",
+  "room": "River of blue fish",
+  "boss": "Antlered man cave",
+  "loot": "Clay bison",
+  "prize": "Block of black flint",
+  "barrier": "Fence of mammoth bones",
+  "together": true
+ },
+ "q204": {
+  "location": "The stilt village",
+  "room": "Canoe market",
+  "boss": "Chief's reed hall",
+  "loot": "Little spirit house",
+  "prize": "Net mender with pearl",
+  "barrier": "Host with raw eel",
+  "together": false
+ },
+ "q205": {
+  "location": "The cliff city",
+  "room": "Eagle poles",
+  "boss": "Stone eagle hall",
+  "loot": "Box under a boulder",
+  "prize": "Stone calendar",
+  "barrier": "Wall without a ladder",
+  "together": true
+ },
+ "q206": {
+  "location": "The giants' castle",
+  "room": "Mouse tunnel",
+  "boss": "Fireplace camp",
+  "loot": "Giant's nutcracker",
+  "prize": "Giant's bar of soap",
+  "barrier": "Giant's cork",
+  "together": false
+ },
+ "q207": {
+  "location": "The longhouse village",
+  "room": "Corn house",
+  "boss": "Chief's longhouse",
+  "loot": "Corn doll with box",
+  "prize": "Salmon with gold scales",
+  "barrier": "Hill of pumpkins",
+  "together": false
+ },
+ "q208": {
+  "location": "The hillfort",
+  "room": "Lane between the walls",
+  "boss": "Shield oak",
+  "loot": "Blocked war horn",
+  "prize": "Banned log thrower",
+  "barrier": "Gate with totem arms",
+  "together": false
+ },
+ "q209": {
+  "location": "The ancestor mound",
+  "room": "White spiral passage",
+  "boss": "Great ancestor face",
+  "loot": "Bundle of painted hide",
+  "prize": "Magic mask",
+  "barrier": "Ghost in the doorway",
+  "together": true
+ },
+ "q210": {
+  "location": "The ancestors' hunting grounds",
+  "room": "Golden grass plain",
+  "boss": "Great skull castle",
+  "loot": "Box under glowing arrows",
+  "prize": "Huntress with a bow",
+  "barrier": "Wall of golden grass",
+  "together": true
+ },
+ "q211": {
+  "location": "The fairy woods",
+  "room": "Fairy washing lines",
+  "boss": "Great fairy tree",
+  "loot": "Box tied to a stump",
+  "prize": "Basket of fairy laundry",
+  "barrier": "Much too small door",
+  "together": true
+ },
+ "q212": {
+  "location": "The stone portals",
+  "room": "Path of little gates",
+  "boss": "Gate to the fairy land",
+  "loot": "Kangaroo with a box",
+  "prize": "Half a golden lion",
+  "barrier": "Honest guard and lying guard",
+  "together": false
+ },
+ "q213": {
+  "location": "The troll caves",
+  "room": "Trolls' river",
+  "boss": "Troll king's throne",
+  "loot": "Troll club with a box",
+  "prize": "Arm of a stone troll",
+  "barrier": "Troll carrying his bridge",
+  "together": false
+ },
+ "q214": {
+  "location": "The swan lake",
+  "room": "Birch path to the lake",
+  "boss": "Great swan ship",
+  "loot": "Box under a boat",
+  "prize": "Satyr with a magic flute",
+  "barrier": "Row of marble dancers",
+  "together": false
+ },
+ "q215": {
+  "location": "The fairy chimneys",
+  "room": "Little rock vineyard",
+  "boss": "Tallest fairy chimney",
+  "loot": "Box in a chimney",
+  "prize": "Trays of dried apricots",
+  "barrier": "Too narrow gap",
+  "together": true
+ },
+ "q216": {
+  "location": "The upside-down castle",
+  "room": "Stairs across the ceiling",
+  "boss": "Upside-down throne hall",
+  "loot": "Table on its back",
+  "prize": "Chest on its head",
+  "barrier": "Door on its head",
+  "together": false
+ },
+ "q217": {
+  "location": "The empty village",
+  "room": "Lane of open doors",
+  "boss": "Open fairy hill",
+  "loot": "Rocking chair with a box",
+  "prize": "Half-deaf bell ringer",
+  "barrier": "Wool across the way",
+  "together": false
+ },
+ "q218": {
+  "location": "The glass palace",
+  "room": "Poppy road",
+  "boss": "Butterfly throne",
+  "loot": "Box in a glass vase",
+  "prize": "Woman with one glass slipper",
+  "barrier": "Invisible glass wall",
+  "together": false
+ },
+ "q219": {
+  "location": "The wishing well",
+  "room": "Giant bucket landing",
+  "boss": "Temple of the wish fairy",
+  "loot": "Box under the crutches",
+  "prize": "Glowing lump of coins",
+  "barrier": "Giant stone coin",
+  "together": false
+ },
+ "q220": {
+  "location": "The fairy garden",
+  "room": "Grass forest",
+  "boss": "Heart of the rose maze",
+  "loot": "Caterpillar around a box",
+  "prize": "Flower of seven colours",
+  "barrier": "Walking wall of thorns",
+  "together": true
+ },
+ "q221": {
+  "location": "The black woods",
+  "room": "Lodge yard",
+  "boss": "Hunt master's bedroom",
+  "loot": "Box in the roots",
+  "prize": "Golden wolf collars",
+  "barrier": "Coach stuck in mud",
+  "together": false
+ },
+ "q222": {
+  "location": "The ice palace",
+  "room": "Ice bridge",
+  "boss": "Ice throne room",
+  "loot": "Ice blocks",
+  "prize": "Lamp post with frost roses",
+  "barrier": "Frozen gate",
+  "together": false
+ },
+ "q223": {
+  "location": "The blood cellars",
+  "room": "Buried street",
+  "boss": "Giant blood barrel",
+  "loot": "Secret bottle rack",
+  "prize": "Sleeping vampire",
+  "barrier": "Barrel with a door",
+  "together": false
+ },
+ "q224": {
+  "location": "The misty lake isle",
+  "room": "Willow shore",
+  "boss": "Crypt under the lake",
+  "loot": "Box in a net",
+  "prize": "Runaway bride",
+  "barrier": "Wall of fog",
+  "together": true
+ },
+ "q225": {
+  "location": "The desert inn",
+  "room": "Desert inn gate",
+  "boss": "Golden coffin hall",
+  "loot": "Bad-tempered camel",
+  "prize": "Sleeping bandit",
+  "barrier": "Gate full of sand",
+  "together": false
+ },
+ "q226": {
+  "location": "The old noble quarter",
+  "room": "Street of ruined mansions",
+  "boss": "Family tomb",
+  "loot": "Bony butler with a tray",
+  "prize": "Golden coach",
+  "barrier": "Fallen balcony",
+  "together": false
+ },
+ "q227": {
+  "location": "The shuttered town",
+  "room": "Coffin maker's yard",
+  "boss": "Clock tower coffin",
+  "loot": "Box in the well",
+  "prize": "False garlic seller",
+  "barrier": "Barricade",
+  "together": false
+ },
+ "q228": {
+  "location": "The vampire's castle",
+  "room": "Red carpet corridor",
+  "boss": "Count's crypt",
+  "loot": "Armour with a box",
+  "prize": "Vain painted countess",
+  "barrier": "Wall of organ pipes",
+  "together": true
+ },
+ "q229": {
+  "location": "The dark convent",
+  "room": "Black cloister",
+  "boss": "Red window church",
+  "loot": "Fallen bell",
+  "prize": "Fake priest",
+  "barrier": "Sealed double door",
+  "together": false
+ },
+ "q230": {
+  "location": "The red-moon ballroom",
+  "room": "Red palace stairs",
+  "boss": "Red moon dance floor",
+  "loot": "Tower of presents",
+  "prize": "Fine ball gowns",
+  "barrier": "Doorman at golden doors",
+  "together": false
+ },
+ "q231": {
+  "location": "The night market",
+  "room": "Smoky food street",
+  "boss": "Market master's tent",
+  "loot": "Ring throwing game",
+  "prize": "Pickpocket with long sleeves",
+  "barrier": "Collapsed silk tent",
+  "together": false
+ },
+ "q232": {
+  "location": "The caravan pass",
+  "room": "Bend of broken carts",
+  "boss": "Caravan master's hall",
+  "loot": "Box in a wool bale",
+  "prize": "Golden stone snail",
+  "barrier": "Toll keeper at a gate",
+  "together": true
+ },
+ "q233": {
+  "location": "The cave of wonders",
+  "room": "Forty thieves' camp",
+  "boss": "Rock of the lamp",
+  "loot": "Giant puzzle box",
+  "prize": "Bottomless bag",
+  "barrier": "Listening stone door",
+  "together": false
+ },
+ "q234": {
+  "location": "The spice harbour",
+  "room": "Spice weighing hall",
+  "boss": "Golden cat ship",
+  "loot": "Heap of yellow spice",
+  "prize": "Small golden anchor",
+  "barrier": "Wall of sleeping cats",
+  "together": true
+ },
+ "q235": {
+  "location": "The genie's palace",
+  "room": "Water pipe room",
+  "boss": "Hall of the giant lamp",
+  "loot": "Hand of blue smoke",
+  "prize": "Wicked royal adviser",
+  "barrier": "Grabbing curtain",
+  "together": true
+ },
+ "q236": {
+  "location": "The ruined baths",
+  "room": "Sea picture court",
+  "boss": "Marble sea god",
+  "loot": "Snake in a basket",
+  "prize": "Fish of golden tiles",
+  "barrier": "Curtain of hot lamps",
+  "together": true
+ },
+ "q237": {
+  "location": "The dyers' town",
+  "room": "Street of long cloths",
+  "boss": "Hall of seven vats",
+  "loot": "Box in red dye",
+  "prize": "King without clothes",
+  "barrier": "Gate with seven colours",
+  "together": false
+ },
+ "q238": {
+  "location": "The auction house",
+  "room": "Round corridor of doors",
+  "boss": "Golden auction stage",
+  "loot": "Painting with a hiding place",
+  "prize": "Necklace among bells",
+  "barrier": "Stuck revolving door",
+  "together": true
+ },
+ "q239": {
+  "location": "The great sphinx",
+  "room": "Avenue of stone cats",
+  "boss": "Golden cat goddess",
+  "loot": "Cat asleep on a box",
+  "prize": "Stand of cat-ear hats",
+  "barrier": "Sphinx with a riddle",
+  "together": false
+ },
+ "q240": {
+  "location": "The mirror bazaar",
+  "room": "Mirror makers' furnace",
+  "boss": "Throne behind the glass",
+  "loot": "Cube of mirrors",
+  "prize": "Pot of liquid mirror",
+  "barrier": "Door with a mirrored handle",
+  "together": false
+ },
+ "q241": {
+  "location": "The silver forest",
+  "room": "White tree road",
+  "boss": "Oldest silver tree",
+  "loot": "Angel with a box",
+  "prize": "Dragonkin behind a tree",
+  "barrier": "Gate of marble wings",
+  "together": false
+ },
+ "q242": {
+  "location": "The cloud monastery",
+  "room": "Stairs out of the clouds",
+  "boss": "Golden ring peak",
+  "loot": "Box of prayer knots",
+  "prize": "Wandering monk",
+  "barrier": "Gate of prayer wheels",
+  "together": false
+ },
+ "q243": {
+  "location": "The crystal caves",
+  "room": "Rainbow tunnel",
+  "boss": "Crystal sun",
+  "loot": "Box seen eight times",
+  "prize": "Tree of crystal beads",
+  "barrier": "Crossed giant crystals",
+  "together": false
+ },
+ "q244": {
+  "location": "The island abbey",
+  "room": "Abbey harbour",
+  "boss": "Golden angel spire",
+  "loot": "Wooden whale with a box",
+  "prize": "Woman counting sand",
+  "barrier": "Boat stuck in a gate",
+  "together": true
+ },
+ "q245": {
+  "location": "The tower to heaven",
+  "room": "Floor in the clouds",
+  "boss": "Top of the tower",
+  "loot": "Box among white bricks",
+  "prize": "Sleeping architect",
+  "barrier": "Broken lift",
+  "together": true
+ },
+ "q246": {
+  "location": "The old observatory",
+  "room": "Moon clock room",
+  "boss": "Great telescope dome",
+  "loot": "Star map puzzle",
+  "prize": "Star globe thief",
+  "barrier": "Fallen spiral staircase",
+  "together": false
+ },
+ "q247": {
+  "location": "The hanging gardens",
+  "room": "Garden waterfall",
+  "boss": "Temple of living flowers",
+  "loot": "Box on a water jet",
+  "prize": "Tell-tale lady",
+  "barrier": "Gate with falling water",
+  "together": false
+ },
+ "q248": {
+  "location": "The flying castle",
+  "room": "Golden portcullis gate",
+  "boss": "Castle's flying stone",
+  "loot": "Winged lion on a box",
+  "prize": "Golden anchor",
+  "barrier": "Floating rocks in a gate",
+  "together": false
+ },
+ "q249": {
+  "location": "The temple of light",
+  "room": "Dark punishment room",
+  "boss": "Hall of the one beam",
+  "loot": "Marble judge with scales",
+  "prize": "Holy water machine",
+  "barrier": "Door with a golden sun",
+  "together": false
+ },
+ "q250": {
+  "location": "The court of heaven",
+  "room": "Hole in the clouds",
+  "boss": "Court of thrones",
+  "loot": "Cloud on a leash",
+  "prize": "Fallen angel",
+  "barrier": "Angel with burning sword",
+  "together": true
+ },
+ "q251": {
+  "location": "The dark carnival",
+  "room": "Fairground",
+  "boss": "Giant carnival organ",
+  "loot": "Carousel horse with a box",
+  "prize": "Toffee apple cart",
+  "barrier": "Circus strongman",
+  "together": false
+ },
+ "q252": {
+  "location": "The witches' mountain",
+  "room": "Cauldron cave",
+  "boss": "Black stone throne",
+  "loot": "Box in the oven",
+  "prize": "Flying broom",
+  "barrier": "Witch at the gate",
+  "together": false
+ },
+ "q253": {
+  "location": "The prison pit",
+  "room": "Wall of cell doors",
+  "boss": "Frozen hell",
+  "loot": "Box with an iron ball",
+  "prize": "Seller of false keys",
+  "barrier": "Imp with a calendar",
+  "together": true
+ },
+ "q254": {
+  "location": "The canal palaces",
+  "room": "Bedroom with a boat bed",
+  "boss": "Boat throne hall",
+  "loot": "Giant powdered wig",
+  "prize": "Golden lace pillow",
+  "barrier": "Giant golden sofa",
+  "together": false
+ },
+ "q255": {
+  "location": "The crossroads",
+  "room": "Bridge over a dry river",
+  "boss": "Old crossroads",
+  "loot": "Cart with three wheels",
+  "prize": "Hoofprint full of crystals",
+  "barrier": "Scarecrows arm in arm",
+  "together": true
+ },
+ "q256": {
+  "location": "The ruined opera house",
+  "room": "Flooded orchestra pit",
+  "boss": "Opera stage",
+  "loot": "Paper rock",
+  "prize": "Lady with opera glasses",
+  "barrier": "Iron stage curtain",
+  "together": true
+ },
+ "q257": {
+  "location": "The gambling house",
+  "room": "Gambling house front",
+  "boss": "Giant board game",
+  "loot": "Raffle drum",
+  "prize": "Imp with loaded dice",
+  "barrier": "Door with three dice",
+  "together": false
+ },
+ "q258": {
+  "location": "The black courthouse",
+  "room": "Black courthouse front",
+  "boss": "Hall of stone judges",
+  "loot": "Ball of red tape",
+  "prize": "Cart of seized cider",
+  "barrier": "Fallen stone hammer",
+  "together": false
+ },
+ "q259": {
+  "location": "The temple of contracts",
+  "room": "Avenue of golden pens",
+  "boss": "Altar of the handshake",
+  "loot": "Box in the inkpot",
+  "prize": "Paper and ink stand",
+  "barrier": "Giant roll of paper",
+  "together": false
+ },
+ "q260": {
+  "location": "The city of hell",
+  "room": "Fountains of fire",
+  "boss": "Devil lord's throne",
+  "loot": "Shoe-shining chair",
+  "prize": "Soul banker",
+  "barrier": "Gate of iron forks",
+  "together": false
+ },
+ "q261": {
+  "location": "The charcoal woods",
+  "room": "Log slide",
+  "boss": "Great dragon hearth",
+  "loot": "Coal cart",
+  "prize": "Stump full of diamonds",
+  "barrier": "Wall of burning logs",
+  "together": false
+ },
+ "q262": {
+  "location": "The dragon stairs",
+  "room": "Foot of the stairs",
+  "boss": "Gate above the clouds",
+  "loot": "Loaded carrying frame",
+  "prize": "Parcel with a golden vase",
+  "barrier": "Guard at red door",
+  "together": false
+ },
+ "q263": {
+  "location": "The gold vaults",
+  "room": "Strongbox corridor",
+  "boss": "Great bank vault",
+  "loot": "Chest in a chest",
+  "prize": "Burglar in a chest",
+  "barrier": "Grumpy giant padlock",
+  "together": true
+ },
+ "q264": {
+  "location": "The iron shipyard",
+  "room": "Red sail loft",
+  "boss": "Great slipway",
+  "loot": "Crate full of nails",
+  "prize": "Golden launch bottle",
+  "barrier": "Gate of dragon heads",
+  "together": false
+ },
+ "q265": {
+  "location": "The ruby mine",
+  "room": "Ruby cart tunnel",
+  "boss": "Ruby heart cave",
+  "loot": "Ostrich with a box",
+  "prize": "Vein of red iron",
+  "barrier": "Heap of ore carts",
+  "together": false
+ },
+ "q266": {
+  "location": "The dragon graveyard",
+  "room": "Tail bone trench",
+  "boss": "First dragon's tomb",
+  "loot": "Claw around a box",
+  "prize": "Dragon tooth thief",
+  "barrier": "Wall of dragon bones",
+  "together": true
+ },
+ "q267": {
+  "location": "The goldsmiths' town",
+  "room": "Golden key gate",
+  "boss": "Great melting house",
+  "loot": "Sleeping courier",
+  "prize": "Honest appraiser",
+  "barrier": "Golden dragon on cart",
+  "together": false
+ },
+ "q268": {
+  "location": "The dragon palace",
+  "room": "Gallery of dragon lords",
+  "boss": "Hoardlord's throne hall",
+  "loot": "Robe with a heavy sleeve",
+  "prize": "Penniless noble",
+  "barrier": "Door for dragons",
+  "together": true
+ },
+ "q269": {
+  "location": "The fire temple",
+  "room": "Holy firewood store",
+  "boss": "Bowl of endless fire",
+  "loot": "Box in hot coals",
+  "prize": "Frame of dried chillies",
+  "barrier": "Dragon mouth door",
+  "together": false
+ },
+ "q270": {
+  "location": "The sun forge",
+  "room": "Floating anvil rocks",
+  "boss": "Little sun hearth",
+  "loot": "Flying tongs with a box",
+  "prize": "Splinter of the sun",
+  "barrier": "Wall of sunlight",
+  "together": true
+ },
+ "q271": {
+  "location": "The bamboo forest",
+  "room": "Pandas' hollow",
+  "boss": "Empress's summer house",
+  "loot": "Panda with a box",
+  "prize": "Umbrella full of coins",
+  "barrier": "Fallen bamboo",
+  "together": false
+ },
+ "q272": {
+  "location": "The fighting monks' temple",
+  "room": "Water carriers' spring",
+  "boss": "Ring above the clouds",
+  "loot": "Box in brick stack",
+  "prize": "Rack of monks' robes",
+  "barrier": "Stone lifting gate",
+  "together": false
+ },
+ "q273": {
+  "location": "The clay army tomb",
+  "room": "Yellow clay ramp",
+  "boss": "Emperor's pearl tomb",
+  "loot": "Burial urn",
+  "prize": "Cracked clay horse",
+  "barrier": "Heap of broken soldiers",
+  "together": false
+ },
+ "q274": {
+  "location": "The misty gorge",
+  "room": "Rope ferry landing",
+  "boss": "Great river gate",
+  "loot": "Dragon head with box",
+  "prize": "Rice jar with gold",
+  "barrier": "Ferrywoman wants a coin",
+  "together": false
+ },
+ "q275": {
+  "location": "The great wall",
+  "room": "Arched wall gate",
+  "boss": "Dragon's head tower",
+  "loot": "Crashed mail rocket",
+  "prize": "South-pointing cart",
+  "barrier": "Wall in the wrong place",
+  "together": false
+ },
+ "q276": {
+  "location": "The pagoda ruins",
+  "room": "Dry lotus pond",
+  "boss": "Last whole pagoda",
+  "loot": "Stone lotus",
+  "prize": "Silver feather grass",
+  "barrier": "Turtle across the road",
+  "together": true
+ },
+ "q277": {
+  "location": "The tea town",
+  "room": "Steaming back lane",
+  "boss": "Governor's hall",
+  "loot": "Cricket fighter",
+  "prize": "Masked assassin",
+  "barrier": "Locked street gate",
+  "together": true
+ },
+ "q278": {
+  "location": "The winter palace",
+  "room": "Painted lake walkway",
+  "boss": "Empress's throne hall",
+  "loot": "Post crane",
+  "prize": "Red envelope tree",
+  "barrier": "Painted tiger screen",
+  "together": true
+ },
+ "q279": {
+  "location": "The blossom temple",
+  "room": "Hilltop garden pavilion",
+  "boss": "Goddess of hundred hands",
+  "loot": "Stone lantern with box",
+  "prize": "Laughing stone monk",
+  "barrier": "Gate of paper charms",
+  "together": false
+ },
+ "q280": {
+  "location": "The moon palace",
+  "room": "Round jade gate",
+  "boss": "Throne before the earth",
+  "loot": "Jade puzzle ball",
+  "prize": "Jade dragon with pearl",
+  "barrier": "Gate with five moons",
+  "together": false
+ },
+ "q281": {
+  "location": "The lost woods",
+  "room": "Ring of arrow stones",
+  "boss": "Loom of mist",
+  "loot": "Tree around a box",
+  "prize": "Stump with feet",
+  "barrier": "Rolled-up path",
+  "together": true
+ },
+ "q282": {
+  "location": "The hidden valley",
+  "room": "Crack in the mountain",
+  "boss": "Hall of star windows",
+  "loot": "Fat sleeping marmot",
+  "prize": "Silver edelweiss",
+  "barrier": "Swan gate",
+  "together": true
+ },
+ "q283": {
+  "location": "The dark elf city",
+  "room": "Black velvet salon",
+  "boss": "Silver spider temple",
+  "loot": "Armchair full of needles",
+  "prize": "Dark elf painting nails",
+  "barrier": "Iron web gate",
+  "together": false
+ },
+ "q284": {
+  "location": "The fountain of youth",
+  "room": "Quiet birch road",
+  "boss": "Round water temple",
+  "loot": "Basin of false teeth",
+  "prize": "Vase of walking sticks",
+  "barrier": "Rolled marble bowl",
+  "together": false
+ },
+ "q285": {
+  "location": "The petrified forest",
+  "room": "Last standing stone trees",
+  "boss": "Temple in the log",
+  "loot": "Stone bear with box",
+  "prize": "Blindfolded warden",
+  "barrier": "Stone thorn hedge",
+  "together": true
+ },
+ "q286": {
+  "location": "The fallen tree city",
+  "room": "Hollow tree street",
+  "boss": "Fallen crown",
+  "loot": "Model of the tree",
+  "prize": "Clock with gold cones",
+  "barrier": "Door with wooden owl",
+  "together": true
+ },
+ "q287": {
+  "location": "The treetop village",
+  "room": "Rope ladder trunks",
+  "boss": "Elder's round hall",
+  "loot": "Sloth with a box",
+  "prize": "Catfolk woman in tree",
+  "barrier": "Fallen rope bridge",
+  "together": false
+ },
+ "q288": {
+  "location": "The tree palace",
+  "room": "Moss courtyard",
+  "boss": "Golden sap chamber",
+  "loot": "Box in sap bowl",
+  "prize": "Duellist with many gloves",
+  "barrier": "Harp between two trees",
+  "together": true
+ },
+ "q289": {
+  "location": "The unicorn grove",
+  "room": "Great oak tunnel",
+  "boss": "Thousand-year oak",
+  "loot": "Licked salt block",
+  "prize": "Poacher with a sack",
+  "barrier": "Gate with spiral lock",
+  "together": false
+ },
+ "q290": {
+  "location": "The forest of four seasons",
+  "room": "Blossom slope",
+  "boss": "Four season thrones",
+  "loot": "Box in snow globe",
+  "prize": "Dancer at ribbon pole",
+  "barrier": "Snowdrift in blossom",
+  "together": true
+ },
+ "q291": {
+  "location": "The sleeping giants",
+  "room": "Stone arm path",
+  "boss": "Half-risen giant",
+  "loot": "Fox with a box",
+  "prize": "Tub of gold paint",
+  "barrier": "Great stone block",
+  "together": false
+ },
+ "q292": {
+  "location": "The giants' bridge",
+  "room": "Giants' gatehouse",
+  "boss": "Bridge giant's square",
+  "loot": "Box on stone head",
+  "prize": "Tightrope walker",
+  "barrier": "Golem toll keeper",
+  "together": false
+ },
+ "q293": {
+  "location": "The iron foundry",
+  "room": "Ledge of iron pots",
+  "boss": "Iron casting hall",
+  "loot": "Box under a hammer",
+  "prize": "Rune smith",
+  "barrier": "Red-hot iron gate",
+  "together": true
+ },
+ "q294": {
+  "location": "The stone giant's harbour",
+  "room": "Crane quay",
+  "boss": "Giant's lantern hand",
+  "loot": "Box between barrels",
+  "prize": "Docker without work",
+  "barrier": "Giant coil of rope",
+  "together": false
+ },
+ "q295": {
+  "location": "The clay pits",
+  "room": "Glaze painting shed",
+  "boss": "Inside the great kiln",
+  "loot": "Box under clay foot",
+  "prize": "Golem soldier sculptor",
+  "barrier": "Giant clay head",
+  "together": false
+ },
+ "q296": {
+  "location": "The labyrinth",
+  "room": "Wall of bull dancers",
+  "boss": "Heart of the labyrinth",
+  "loot": "Marble maze table",
+  "prize": "Pedlar's pack",
+  "barrier": "Minotaur in an archway",
+  "together": false
+ },
+ "q297": {
+  "location": "The golem village",
+  "room": "Rune-binder's workshop",
+  "boss": "Great bell square",
+  "loot": "Golem's stone sandwich",
+  "prize": "Golem with music box",
+  "barrier": "Golem door guard",
+  "together": false
+ },
+ "q298": {
+  "location": "The walking fortress",
+  "room": "Stone knee joint",
+  "boss": "Stone heart chamber",
+  "loot": "Box between gears",
+  "prize": "Broken crystal gear",
+  "barrier": "Glowing rune door",
+  "together": true
+ },
+ "q299": {
+  "location": "The mad doctor's tower",
+  "room": "Doctor's waiting room",
+  "boss": "Lightning roof room",
+  "loot": "Golem with square belly",
+  "prize": "Jar of swallowed coins",
+  "barrier": "Fence of lightning",
+  "together": false
+ },
+ "q300": {
+  "location": "The giant chessboard",
+  "room": "Broken floating squares",
+  "boss": "Black queen's court",
+  "loot": "Pawn with loose head",
+  "prize": "Cart of board paint",
+  "barrier": "Row of black pawns",
+  "together": true
+ },
+ "q301": {
+  "location": "The rune forest",
+  "room": "Elk paddock",
+  "boss": "Great rune fir",
+  "loot": "Elk with a box",
+  "prize": "One-eyed wooden god",
+  "barrier": "Gate with rune wheels",
+  "together": false
+ },
+ "q302": {
+  "location": "The hot springs",
+  "room": "Bathhouse",
+  "boss": "Jarl's bath hall",
+  "loot": "Box in a soap block",
+  "prize": "Sweating bather",
+  "barrier": "Swollen door",
+  "together": true
+ },
+ "q303": {
+  "location": "The ice caves",
+  "room": "Forest under the ice",
+  "boss": "Lake under the glacier",
+  "loot": "Box behind icicles",
+  "prize": "Raider knitting with gold",
+  "barrier": "Wall of ice",
+  "together": false
+ },
+ "q304": {
+  "location": "The longship harbour",
+  "room": "Long black pier",
+  "boss": "Ship cave",
+  "loot": "Box in the ship's tar",
+  "prize": "Seasick raider",
+  "barrier": "Gate of ship halves",
+  "together": true
+ },
+ "q305": {
+  "location": "The iceberg sea",
+  "room": "Walkway between icebergs",
+  "boss": "Sea serpent iceberg",
+  "loot": "Giant cod with a box",
+  "prize": "Boat full of furs",
+  "barrier": "Frozen wave",
+  "together": false
+ },
+ "q306": {
+  "location": "The longship graves",
+  "room": "Belly of a buried ship",
+  "boss": "Ship breaking from the hill",
+  "loot": "Tree through a boat",
+  "prize": "Singing sword",
+  "barrier": "Grave door slab",
+  "together": false
+ },
+ "q307": {
+  "location": "The brewery town",
+  "room": "Giant mug square",
+  "boss": "Great brewery",
+  "loot": "Straw goat",
+  "prize": "Beer guessing game",
+  "barrier": "Wall of barrels",
+  "together": true
+ },
+ "q308": {
+  "location": "The jarl's hall",
+  "room": "Grass roof lane",
+  "boss": "Jarl's high seat",
+  "loot": "Box pinned by axes",
+  "prize": "Basket of patterned jumpers",
+  "barrier": "Shieldmaiden at the gate",
+  "together": false
+ },
+ "q309": {
+  "location": "The thunder temple",
+  "room": "Copper passage",
+  "boss": "Temple roof in the storm",
+  "loot": "Drum with a box",
+  "prize": "Crate of bottled lightning",
+  "barrier": "Door with a hammer bolt",
+  "together": true
+ },
+ "q310": {
+  "location": "The hall of heroes",
+  "room": "Endless cloak hall",
+  "boss": "Throne above the clouds",
+  "loot": "Hero with a footstool",
+  "prize": "False hero",
+  "barrier": "Winged gatekeeper",
+  "together": true
+ },
+ "q311": {
+  "location": "The great steppe",
+  "room": "Round tent camp",
+  "boss": "Warchief's round hall",
+  "loot": "Box in a milk bag",
+  "prize": "Bride's silver headdress",
+  "barrier": "Tent in the way",
+  "together": false
+ },
+ "q312": {
+  "location": "The weapon forges",
+  "room": "Slag road",
+  "boss": "Cave of the giant axe",
+  "loot": "Box between shields",
+  "prize": "Travelling blacksmith",
+  "barrier": "Gate of blades",
+  "together": false
+ },
+ "q313": {
+  "location": "The war beast caves",
+  "room": "Trampled training cave",
+  "boss": "Lair of the biggest beast",
+  "loot": "War hound with a box",
+  "prize": "Half-filed beast horn",
+  "barrier": "Gate with a tree bar",
+  "together": false
+ },
+ "q314": {
+  "location": "The war rafts",
+  "room": "Roofless river village",
+  "boss": "Warchief's raft",
+  "loot": "Box in a hollow log",
+  "prize": "River guide at the oar",
+  "barrier": "Tipped-up raft",
+  "together": false
+ },
+ "q315": {
+  "location": "The boar racetrack",
+  "room": "Hay bale bend",
+  "boss": "Champion boar's pen",
+  "loot": "Greased pig with a box",
+  "prize": "Fallen boar racer",
+  "barrier": "Giant track roller",
+  "together": true
+ },
+ "q316": {
+  "location": "The old colosseum",
+  "room": "Broken outer arches",
+  "boss": "Emperor's broken seat",
+  "loot": "Box in a giant helmet",
+  "prize": "Grill of meat skewers",
+  "barrier": "Gatekeeper with a scar",
+  "together": true
+ },
+ "q317": {
+  "location": "The rolling town",
+  "room": "Lowered iron ramp",
+  "boss": "Hall in the wheel",
+  "loot": "Pigs on a box",
+  "prize": "Pile of tanned hides",
+  "barrier": "Gate without a crank",
+  "together": false
+ },
+ "q318": {
+  "location": "The orc fortress",
+  "room": "Stake-lined road",
+  "boss": "Warchief's black hall",
+  "loot": "Box in a beer mug",
+  "prize": "War supply sledge",
+  "barrier": "Crossed tusks",
+  "together": false
+ },
+ "q319": {
+  "location": "The drum temple",
+  "room": "Arcade of tusks",
+  "boss": "Hall of the red roof",
+  "loot": "Clay drummer with a box",
+  "prize": "Blood-shaman on a drum",
+  "barrier": "War drum in the gateway",
+  "together": true
+ },
+ "q320": {
+  "location": "The mountain of skulls",
+  "room": "Wall of horned skulls",
+  "boss": "Throne on the summit",
+  "loot": "Arm-wrestling skeletons",
+  "prize": "Bone tree with red fruits",
+  "barrier": "Gate with a stone ear",
+  "together": false
+ },
+ "q321": {
+  "location": "Skull island",
+  "room": "House-high log gate",
+  "boss": "Inside the skull",
+  "loot": "Box in pitcher plant",
+  "prize": "Giant ape hunter",
+  "barrier": "Giant ape",
+  "together": false
+ },
+ "q322": {
+  "location": "The waterfall cliffs",
+  "room": "Cliff of many waterfalls",
+  "boss": "Waterfall feast cave",
+  "loot": "Water wheel with box",
+  "prize": "Nymph with diamond comb",
+  "barrier": "Fallen jungle tree",
+  "together": false
+ },
+ "q323": {
+  "location": "The blue grotto",
+  "room": "Dancing light tunnel",
+  "boss": "Sea witches' circle",
+  "loot": "Box in a dripstone",
+  "prize": "Double-bottomed boat",
+  "barrier": "Octopus in an archway",
+  "together": false
+ },
+ "q324": {
+  "location": "The great warship",
+  "room": "Anchor winch deck",
+  "boss": "Golden sea horse bow",
+  "loot": "Fish cannon with box",
+  "prize": "Mast with gold coins",
+  "barrier": "Sailor with a mop",
+  "together": true
+ },
+ "q325": {
+  "location": "Treasure island",
+  "room": "Row of beached boats",
+  "boss": "Palm trunk fort",
+  "loot": "Sandcastle with a box",
+  "prize": "Lump of whale wax",
+  "barrier": "Fence of old chests",
+  "together": true
+ },
+ "q326": {
+  "location": "The jungle temple",
+  "room": "Terrace of stone bells",
+  "boss": "Altar above the jungle",
+  "loot": "Monkey with a box",
+  "prize": "Vanilla vine",
+  "barrier": "Curtain of snakes",
+  "together": false
+ },
+ "q327": {
+  "location": "The boat town",
+  "room": "Rope makers' boat",
+  "boss": "Giant town ship",
+  "loot": "Fishing game",
+  "prize": "Half-tattooed man",
+  "barrier": "Gate of oars",
+  "together": false
+ },
+ "q328": {
+  "location": "The prince's palace",
+  "room": "Treasury of the islands",
+  "boss": "Blue dome feast hall",
+  "loot": "Ice swan with box",
+  "prize": "Cracked giant pearl",
+  "barrier": "Tile picture door",
+  "together": false
+ },
+ "q329": {
+  "location": "The sea god's temple",
+  "room": "White cliff stairs",
+  "boss": "Stone wave altar",
+  "loot": "Dolphin with a box",
+  "prize": "Blue bronze hand",
+  "barrier": "Sea horse gate",
+  "together": false
+ },
+ "q330": {
+  "location": "The turtle island",
+  "room": "Under the shell",
+  "boss": "Star ships' harbour",
+  "loot": "Barnacle with a box",
+  "prize": "Magic compass",
+  "barrier": "Stuck star",
+  "together": false
+ },
+ "q331": {
+  "location": "The king's forest",
+  "room": "Boar pens",
+  "boss": "King's hunting hall",
+  "loot": "Box in the stocks",
+  "prize": "Horn in a stump",
+  "barrier": "Antler gate",
+  "together": true
+ },
+ "q332": {
+  "location": "The princess's tower",
+  "room": "Thorny rose tunnel",
+  "boss": "Princess's tower top",
+  "loot": "Wedding dress with box",
+  "prize": "Stone prince",
+  "barrier": "Black knight",
+  "together": false
+ },
+ "q333": {
+  "location": "The secret passages",
+  "room": "Behind the bookcase",
+  "boss": "Secret council hall",
+  "loot": "Small black writing desk",
+  "prize": "Kettle of royal wax",
+  "barrier": "Portrait with a password",
+  "together": true
+ },
+ "q334": {
+  "location": "The lake castle",
+  "room": "Water gate",
+  "boss": "Hall over the water",
+  "loot": "Stone couple with box",
+  "prize": "Royal swan counter",
+  "barrier": "Wall of rowing boats",
+  "together": false
+ },
+ "q335": {
+  "location": "The windmill plain",
+  "room": "Yellow grass road",
+  "boss": "Royal granary",
+  "loot": "Box between millstones",
+  "prize": "Windmill fighter",
+  "barrier": "Windmill across the road",
+  "together": false
+ },
+ "q336": {
+  "location": "The old aqueduct",
+  "room": "Fallen arch",
+  "boss": "Tower on the arches",
+  "loot": "Water goddess with jug",
+  "prize": "Glowing grapevine",
+  "barrier": "Walled-up arch",
+  "together": true
+ },
+ "q337": {
+  "location": "The tournament town",
+  "room": "Jousting horse stable",
+  "boss": "Hall of champions",
+  "loot": "Box under an anvil",
+  "prize": "Straw dragon with purse",
+  "barrier": "Two polite knights",
+  "together": false
+ },
+ "q338": {
+  "location": "The white castle",
+  "room": "White courtyard",
+  "boss": "White throne room",
+  "loot": "Leaf horse with a box",
+  "prize": "Velvet rose tree",
+  "barrier": "Stuck round table",
+  "together": true
+ },
+ "q339": {
+  "location": "The field of swords",
+  "room": "Gate of crossed swords",
+  "boss": "First king's tomb",
+  "loot": "Cross with a door",
+  "prize": "Sword in the stone",
+  "barrier": "Kneeling stone knight",
+  "together": false
+ },
+ "q340": {
+  "location": "The storybook land",
+  "room": "Paper hills",
+  "boss": "Paper throne hall",
+  "loot": "Paper castle with tabs",
+  "prize": "Giant turnip",
+  "barrier": "Locked giant book",
+  "together": false
+ },
+ "q341": {
+  "location": "The snowy pines",
+  "room": "Meat drying racks",
+  "boss": "Great hunters' pine",
+  "loot": "Tiny store hut",
+  "prize": "Woman with stuck axe",
+  "barrier": "Giant snow wolf",
+  "together": false
+ },
+ "q342": {
+  "location": "The hawk cliffs",
+  "room": "Cliff path of perches",
+  "boss": "King hawk's perch",
+  "loot": "Box in a birdcage",
+  "prize": "Catfolk hawk tamer",
+  "barrier": "Giant nest",
+  "together": false
+ },
+ "q343": {
+  "location": "The winter dens",
+  "room": "Fur curtain tunnel",
+  "boss": "Chieftain's den",
+  "loot": "Box in the lard",
+  "prize": "Giant sleeping hedgehog",
+  "barrier": "Man stuck in doorway",
+  "together": true
+ },
+ "q344": {
+  "location": "The salmon river",
+  "room": "Birch trunk bridge",
+  "boss": "Great salmon dam",
+  "loot": "Bear with a box",
+  "prize": "Sheepskin full of gold",
+  "barrier": "Fallen river tree",
+  "together": false
+ },
+ "q345": {
+  "location": "The mammoth plains",
+  "room": "Bone tent camp",
+  "boss": "Great tusk tent",
+  "loot": "Skull with a box",
+  "prize": "Harp of mammoth bone",
+  "barrier": "Sleeping mammoth",
+  "together": true
+ },
+ "q346": {
+  "location": "The wolf gate",
+  "room": "Broken round tower",
+  "boss": "Inside the wolf's head",
+  "loot": "Rusty stove with box",
+  "prize": "Chewed treasure chest",
+  "barrier": "Door of stone teeth",
+  "together": false
+ },
+ "q347": {
+  "location": "The tribes' gathering",
+  "room": "Path of tribe flags",
+  "boss": "Tent of twelve chieftains",
+  "loot": "Box in fire ring",
+  "prize": "Man with golden apple",
+  "barrier": "Antler gate guard",
+  "together": true
+ },
+ "q348": {
+  "location": "The tusk fort",
+  "room": "Below the tusk wall",
+  "boss": "Great bone mammoth",
+  "loot": "Straw target with box",
+  "prize": "Rib cage larder",
+  "barrier": "Gate with giant bone",
+  "together": false
+ },
+ "q349": {
+  "location": "The howling rock",
+  "room": "Path of bone charms",
+  "boss": "Great howling rock",
+  "loot": "Heap of buried bones",
+  "prize": "Charm-tying bone witch",
+  "barrier": "Web of bone charms",
+  "together": true
+ },
+ "q350": {
+  "location": "The moonlit forest",
+  "room": "Edge of the night",
+  "boss": "Foot of the moon",
+  "loot": "Floating box",
+  "prize": "Guard waiting for sunrise",
+  "barrier": "Curtain of darkness",
+  "together": false
+ },
+ "q351": {
+  "location": "The scarecrow fields",
+  "room": "Field of empty graves",
+  "boss": "Giant scarecrow",
+  "loot": "Scarecrow with box head",
+  "prize": "Woman watering a grave",
+  "barrier": "Wall of black corn",
+  "together": false
+ },
+ "q352": {
+  "location": "The snowed-in inn",
+  "room": "Guests' corridor",
+  "boss": "Cellar of empty ice",
+  "loot": "Zombie bellboy",
+  "prize": "Last living guest",
+  "barrier": "Breakfast queue",
+  "together": true
+ },
+ "q353": {
+  "location": "The cold morgue",
+  "room": "White washing room",
+  "boss": "Dome of empty tables",
+  "loot": "Jammed body drawer",
+  "prize": "Woman with toe tag",
+  "barrier": "Wall of coffins",
+  "together": false
+ },
+ "q354": {
+  "location": "The witch's swamp",
+  "room": "Road of coffin lids",
+  "boss": "Witch's sleeping hut",
+  "loot": "Giant egg with box",
+  "prize": "Peat sledge",
+  "barrier": "Five-headed hydra",
+  "together": false
+ },
+ "q355": {
+  "location": "The plague pits",
+  "room": "Black pyres",
+  "boss": "Giants' hoop forge",
+  "loot": "Box under a cart",
+  "prize": "Chest under lime",
+  "barrier": "Fence of zombie arms",
+  "together": false
+ },
+ "q356": {
+  "location": "The dead village",
+  "room": "Rotten water mill",
+  "boss": "Barn of footprints",
+  "loot": "Zombie dog with box",
+  "prize": "Stack of new wheels",
+  "barrier": "Wagon on its side",
+  "together": true
+ },
+ "q357": {
+  "location": "The old hospital",
+  "room": "Wheelchair corridor",
+  "boss": "Sealed fever ward",
+  "loot": "Doctors' skeleton with box",
+  "prize": "Cart of bandages",
+  "barrier": "Quarantine door",
+  "together": true
+ },
+ "q358": {
+  "location": "The necromancer's tower",
+  "room": "Black winding stairs",
+  "boss": "Green fire roof",
+  "loot": "Pyramid of skulls",
+  "prize": "Joking skull",
+  "barrier": "Door held by arms",
+  "together": false
+ },
+ "q359": {
+  "location": "The boarded-up church",
+  "room": "Church of piled benches",
+  "boss": "Altar of last candles",
+  "loot": "Brass eagle with box",
+  "prize": "Zombie bishop",
+  "barrier": "Nailed-up church door",
+  "together": false
+ },
+ "q360": {
+  "location": "The endless street",
+  "room": "Crooked lamp street",
+  "boss": "Street in the sky",
+  "loot": "Zombie in a dustbin",
+  "prize": "Zombie street fiddler",
+  "barrier": "Zombie street guard",
+  "together": false
+ }
+}

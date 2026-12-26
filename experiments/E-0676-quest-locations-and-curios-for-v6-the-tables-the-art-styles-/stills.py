@@ -23,6 +23,7 @@ CAST = {'caves-c1-1': ('Webbed entrance', 'Tailoring', 'southerner-woman--tailor
  't16-w13': ("Rope makers' boat", 'Smithing', 'easterner-woman--smithing-?'), 't16-w14': ('Cave of fish masks', 'Crafting', 'dragonkin-man--crafting-?'), 't16-w15': ('Silk-roofed street', 'Cooking', 'elf-man--cooking-?'), 't16-w16': ('Cottage gardens', 'Alchemy', 'westerner-man--alchemy-?'),
  'doc-w1': ('Stone dog walk', 'Doctor', 'southerner-woman--doctor-?')}
 CAST = {k: (r, s, sorted(os.path.basename(x)[:-5] for x in glob.glob(FX + f'data/{u}.json'))[0]) for k, (r, s, u) in CAST.items()}
+import first; CAST.update(first.cast(FX))
 cut = lambda id, z: Image.open(f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.png").convert('RGBA')
 D = [F.load(f) for f in sorted(glob.glob('final/*.yaml'))]; CUR = {q['picture']: (q, d) for d in D for q in d['curios'] if 'picture' in q}
 def frame(u, p):
@@ -63,8 +64,8 @@ def layout(id):   # both states at their size in a scene 1600 x 900, laid across
     dy = min(slant(a) * across // 2, H - FL - 22); far = round(a.width * .25) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
     return a, b, left, far, dy
 def still(id, skill=None, u=None, pals=None, pose=None, out=None):   # skill, merc, the two others, pose and file name: only to show it another way than CAST does
-    q, d = CUR[id]; room, s0, u0 = CAST[id]; skill, u = skill or s0, u or u0; r = next(r for r in d['rooms'] if r['name'] == room); assert room in q['rooms'], (id, room); pose = pose or next(p for s, _, p in q['skills'] if s == skill)
-    act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Reach': 'talk', 'Reach, then all Rest': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); pals = pals or [others[n % len(others)], others[(n + 5) % len(others)]]
+    q, d = CUR[id]; room, s0, u0 = CAST[id]; skill, u = skill or s0, u or u0; r = next(r for r in d['rooms'] if r['name'] == room); assert id[0] == 'q' or room in q['rooms'], (id, room); pose = pose or next(p for s, _, p in q['skills'] if s == skill)
+    act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Reach': 'talk', 'Reach, then all Rest': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); others = others if len(others) > 1 else others + [CAST[k][2] for k in list(CAST)[n - 3:n]]; pals = pals or [others[n % len(others)], others[(n + 5) % len(others)]]
     bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS))
     a, b, left, far, dy = layout(id)
     for z, c in (('a', a), ('b', b)):
