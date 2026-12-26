@@ -37,4 +37,13 @@ A playable mock from pictures that exist; nothing is drawn for it. `mock/fort.mj
 
 The layer is dark and see-through (point 2722), the screen is on paper. Work is v5's sum (1 + a half per level past 1, x the tier's effectiveness); Morale, Prestige and Control on the cards are examples. Gains follow those numbers. Haiku's first look led to: green only where he adds something, "No job" written on the cards of those without one, a red edge on a need nobody serves, a gold edge on the row while it answers for a room, the carved strips on paper. The rooms are tier 1 pictures, the faces v5's.
 
-**Next, on the designer's word:** changes to the mock; then both pages painted whole from it (as E-0685 rounds 16 to 18).
+**Rejected (point 2846).** Its code is in `mock/round1/`. For the layer when its turn comes: no "End week", the fort's own filters (`screens/fort-4-one-row.jpg`: two columns of gold-ringed round icons, the sort button and the count over the cards), a new look.
+
+**Round 2, the Jobs screen alone, two layouts** (point 2846; same page). About 170 places, 133 people, six without a job; the building icons of E-0675, 0678, 0673 and 0688 (14 of 42 buildings; a tool icon on a pale spot stands in for the others). The people are the accepted unit selector on a sheet at the right in both.
+
+- **A, every workplace at once** (`all`): 42 small islands by family, a dot a place (orange ring free, grey away, blue-grey a thrall); the pressed one opens in the middle with its people; with somebody in hand the islands they help show the gain and the middle shows them and their best places. The relic page's pattern.
+- **B, one family at a time** (`fam`): a banner a family, big cards with everybody's face; the first banner gathers what needs a hand anywhere, or the best places of the one in hand.
+
+`node mock/playtest.mjs [url]` plays both; `node mock/shots.mjs` finds nothing out of place in the six tabs. Haiku: B is easier to read, A is closer to the accepted building tree. Waiting for the designer's pick.
+
+**Next, on the designer's word:** the picked layout refined, painted whole; then the Jobs layer.

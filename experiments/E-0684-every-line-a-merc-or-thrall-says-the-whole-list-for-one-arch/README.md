@@ -46,3 +46,11 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 - 18,708 lines came back; the code checks dropped 4.3% (2.6% too like another line); the reader then failed 0.7% (a fact the moment does not give, mostly at bosses). All were written again until nothing failed.
 - Planted wrong lines seen by the reader: made-up wrong ones 335 of 335, lines from another moment 117 of 155, another voice's lines 105 of 173 (a sample of the missed ones, read by hand, mostly fits where it was put).
 - Speed at four calls: about 41,600 lines an hour written, 190,000 read. The bulk: 13.5 hours of writing at the trial's speed of each group, about 15 with the near-copies that 194 voices will add (an estimate), 2.6 of reading, if the subscription's limit allows; about 16 million tokens written.
+
+**What it costs, measured 2026-12-26** (list prices from the CLI's `total_cost_usd`, as a stand-in for the subscription).
+- The trial's way: writing about $0.0021 a line, reading about $0.0006. Writing is about four fifths of it.
+- `MAX_THINKING_TOKENS=0` does not stop Opus thinking: about 5,900 tokens came back for 1,500 of text. Neither the `alwaysThinkingEnabled` setting nor the `CLAUDE_CODE_DISABLE_*THINKING` variables stop it. The sentence "Write the lines straight away. Do not plan, draft or check anything first." at the end of the call does (6,500 tokens to 1,800).
+- `DISABLE_PROMPT_CACHING=1` halves the price of the prompt, which is never used again.
+- 558 of the trial's 899 calls asked for fewer than ten moments again and gave 6% of the lines for about two fifths of the writing's cost. One spare line a moment left 1 moment of 95 short.
+- All three together: $0.0007 a line, 398 lines in four groups. The cold reader fails 6.5% of them (26: voice 12, the same thought in both sets 6, gender 4, a fact 2, sense 1, moment 1) against 1.9% in the trial.
+
