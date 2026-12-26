@@ -13,10 +13,10 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 **The keys**
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21. An archetype for one gender has one set.
-- **Everything else:** (archetype) alone, **five lines a moment**, for any gender of the speaker.
+- **Everything else:** (archetype) alone, **five lines a moment** (one at a curio), for any gender of the speaker.
 - **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
 
-**Curios wait** (FT-140): only the merc speaks, a curio never answers.
+**Curios:** for now one line an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 
 '''
 def row(p,own):

@@ -14,11 +14,12 @@ P=[(c['kind'],s[0],tuple(sorted(c['holds']))) for c in cs for s in c['skills']]
 MAIN,JOB,EACH=17+29,17+4,5 # a main skill or style; a job's skill (17 trades and the 4 fighting skills); lines a comment (the designer's five)
 own=lambda v:sum(int(p[2])*(JOB if p[0]=='Put to work' else MAIN) for p in S[0]['r'] if p[v]!='-')
 N=dict(archetypes=len(merc),thralls=len(thrall),sets=sets,moments=sum(len(s['r']) for s in S),ownM=own(3),ownT=own(5),
-  com={s['k']:[sum(p[3]!='-' for p in s['r'])*EACH,sum(p[5]!='-' for p in s['r'])*EACH] for s in S[1:]},
+  com={s['k']:[sum((1 if p[2]=='1' else EACH) for p in s['r'] if p[v]!='-') for v in(3,5)] for s in S[1:]},
   curios=len(cs),pairs=len(P),opt=[len(cs)*2+JOB*3*EACH,len(P)*2+JOB*3*EACH,len(P)*9],hour=int(100/28.3*4*3600))
 cm,ct=(sum(v[i] for v in N['com'].values()) for i in(0,1))
 N['one']=[2*N['ownM']+cm+o for o in N['opt']]; N['all']=[sets*N['ownM']+len(merc)*cm+len(thrall)*(2*N['ownT']+ct)+(len(merc)+len(thrall))*o for o in N['opt']]
 N['hours']=[round(x/N['hour'],1) for x in N['all']]
+N['now']=[2*N['ownM']+cm,N['all'][0]-(len(merc)+len(thrall))*N['opt'][0]]; N['nowh']=round(N['now'][1]/N['hour'],1)
 (H/'counts.json').write_text(json.dumps(N,indent=1)); print(json.dumps(N))
 o=H/'raw/page'; o.mkdir(parents=True,exist_ok=True); j=lambda x:json.dumps(x,ensure_ascii=False).replace('</','<\\/')
 (o/'index.html').write_text((H/'page.html').read_text().replace('/*S*/',j(S)).replace('/*N*/',j(N)))

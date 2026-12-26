@@ -1,4 +1,4 @@
-# Brief: write every line, except the curios
+# Brief: write every line, except those for each curio
 
 For the one agent responsible for all of it (the designer, 2026-12-26: "a subagent entirely responsible for writing the archetype texts EXCEPT curio. they should follow the usual way of doing that ie variety checks, makes sense etc"). Not started.
 
@@ -11,7 +11,7 @@ For the one agent responsible for all of it (the designer, 2026-12-26: "a subage
 
 ## What is written
 
-`lines.txt`, all of it, for the 164 archetypes and the 30 thrall dispositions that speak; one small shared set of muffles for the two gagged ones. Its flags: `m` mercs only, `t` thralls only, `+` new in v6; "-" where nobody speaks. **No curios** (FT-140).
+`lines.txt`, all of it, for the 164 archetypes and the 30 thrall dispositions that speak; one small shared set of muffles for the two gagged ones. Its flags: `m` mercs only, `t` thralls only, `+` new in v6; "-" where nobody speaks. **At a curio, one line an archetype** (point 2787), said at every curio, a placeholder until FT-140 (mark it `placeholder` in the finished files): it fits a chest, a person and an animal, any skill and any chance, and says nothing of how it will go. It is heard often, so it is the plainest of all. Nothing else for curios (FT-140).
 
 The samples in `lines.txt` are Claude's and show the shape. They are not lines for the game: no line of them, and none of the six in an entry, is used again.
 
@@ -31,7 +31,7 @@ The samples in `lines.txt` are Claude's and show the shape. They are not lines f
 3. **Stop and report** about 40 lines picked at random by code, with the numbers. The main session shows them to the designer. The bulk starts on their word.
 4. **Checks by code, on all of it:** every key filled; length; digits; game words; gender words; spelling; the spoken-line filters (see that they don't drop "Ara, ara" or the outsider's English); same or nearly the same line anywhere, also across archetypes; no opening above 4% and no four-word phrase above 1% of a voice.
 5. **A cold reader on every line** (Opus, low, no context but the entry and the moment, in batches, with planted wrong lines to see that it notices): does it make sense at that moment, is it this voice, does it fit every case under the key. What fails is written again and read again until nothing fails.
-6. **Order:** Prestige, own lines, the week and the paper, quests (setting out, lands, foes, bosses, after a fight, coming home), answers.
+6. **Order:** Prestige, own lines, the week and the paper, quests (setting out, lands, foes, bosses, after a fight, coming home, the curio line), answers.
 7. **Out:** raw answers in `raw/` (it links to airaider-data); the finished lines as `final/<archetype>.json`, by moment, own lines by skill and gender. Not wired into v5.
 
 ## Limits

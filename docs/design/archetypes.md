@@ -27,15 +27,15 @@
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **301 moments, 2,578 lines for an archetype, about 485,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,579 lines for an archetype, about 485,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
 **The keys**
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21. An archetype for one gender has one set.
-- **Everything else:** (archetype) alone, **five lines a moment**, for any gender of the speaker.
+- **Everything else:** (archetype) alone, **five lines a moment** (one at a curio), for any gender of the speaker.
 - **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
 
-**Curios wait** (FT-140): only the merc speaks, a curio never answers.
+**Curios:** for now one line an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 
 #### Their own lines
 
@@ -115,6 +115,14 @@ One or two of the squad, as they leave.
 The ten lands of v6's quests.
 
 10, both mercs and thralls: Wilderness, Mountains, Caves, Waterside, Wastes, Ruins, A town, A stronghold, A holy place, Another world.
+
+#### At a curio
+
+A placeholder, to be changed later: one line for each archetype, the same at every curio.
+
+| Moment | When | Who |
+|---|---|---|
+| Stepping up to a curio | Whatever it is: a chest, a person, an animal | both |
 
 #### Before a fight, by the enemy
 

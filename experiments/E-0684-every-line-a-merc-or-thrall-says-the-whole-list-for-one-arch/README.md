@@ -27,4 +27,4 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 
 ## Next
 
-**START HERE.** The list is settled but for the curios, which wait (FT-140); it is written into archetypes.md by `todo.py`. The designer will ask for one subagent responsible for all the writing: give it `BRIEF.md` (its own words need no retelling). Not started. Its trial comes back to the designer before the bulk.
+**START HERE.** The list is settled; curios get one placeholder line an archetype (point 2787), their real lines wait (FT-140); it is written into archetypes.md by `todo.py`. The designer will ask for one subagent responsible for all the writing: give it `BRIEF.md` (its own words need no retelling). Not started. Its trial comes back to the designer before the bulk.
