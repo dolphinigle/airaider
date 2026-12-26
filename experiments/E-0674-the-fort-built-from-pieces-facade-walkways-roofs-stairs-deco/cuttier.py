@@ -1,7 +1,7 @@
 """A tier's sheets (tiers.py) cut to tier 1's sizes and foot points: python3 cuttier.py <tier> [walls edges floors rails stairs parts yard more roofs winter] -> raw/page/k/t<tier>-*.webp, raw/kit/kit3.json"""
 import sys, os, json, shutil, numpy as np; from PIL import Image
 import pieces3 as Q, cut2 as C, tiers as T, frame6 as F6, edges2 as E, bulk as B; H, O, L = Q.H, Q.O, Image.LANCZOS; DARK = np.array([44, 26, 24])
-LIFT = {1: (1., 1.), 2: (1., 1.), 3: (1., 1.28)}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
+LIFT = {1: (1., 1.), 2: (1., 1.), 3: (1., np.array([.82, .83, .86]))}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
 def solidmid(c, ax, half=108):   # no sky between the stones inside the wall
     g = np.asarray(c).copy(); u = g[:, ax-half:ax+half].astype(float); al = u[..., 3:]/255; u[..., :3] = u[..., :3]*al+DARK*(1-al); u[..., 3] = 255; g[:, ax-half:ax+half] = u.astype('uint8'); return Image.fromarray(g, 'RGBA')
 def walls(t, K):
@@ -45,6 +45,12 @@ stairs = lambda t, K: two(C.stairs, t, K); parts = lambda t, K: two(C.parts, t, 
 def more(t, K): import cut3 as D; D.things(f't{t}-more', t, K)
 def roofs(t, K):
     G = json.load(open(H+'/raw/kit/crowns.json')); K.update(Q.crowns([i for i in G if i.startswith(f't{t}-') and i[-1] not in 'wp']))
+BELOW = {3: dict(deck=(94, 89, 106), stair=(122, 104, 108))}   # the stone of the floors and stairs below the ground, read off the concept picture: the accepted pieces of above, in that stone
+def below(t, K):
+    J = json.load(open(H+'/raw/kit/kit3.json'))
+    for n in [k for k in J if k.startswith((f't{t}-deck-', f't{t}-edge-deck', f't{t}-stair-')) and k[-1] != 'w' and not k.endswith('-below')]:
+        im = Image.open(f'{O}/{n}.webp').convert('RGBA'); a = np.asarray(im).astype(float).copy(); c = a[..., :3]; m = (a[..., 3] > 200) & (c.mean(-1) > 70); g = np.array(BELOW[t]['stair' if 'stair' in n else 'deck'])/np.median(c[m], 0); print(n, np.median(c[m], 0), g.round(2))
+        w = np.clip((c.mean(-1)-25)/60, 0, 1)[..., None]; a[..., :3] = c*(1-w+w*g); Q.save(Image.fromarray(a.clip(0, 255).astype('uint8'), 'RGBA'), n+'-below', J[n][2], J[n][3], K); K[n+'-below'] = J[n]
 def green(t, K, w_=''):   # the tier's own bush, clump and tuft (frame6.yards)
     im = Q.load(f't{t}-green{w_}'); J = json.load(open(H+'/raw/kit/kit3.json'))
     for n, x, y, z in F6.GREEN:
