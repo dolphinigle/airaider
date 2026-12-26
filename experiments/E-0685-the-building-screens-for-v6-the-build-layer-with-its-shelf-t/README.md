@@ -43,4 +43,6 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Round 6 (point 2802):** the tree laid out again (`TREE`, `LINES`, `LABEL` in `game.js`; `node mock/lines.mjs` checks every line against every sign and every link against the data). The woodcut backdrop waits for this layout's approval; then run `mock/plan.mjs` again and give the Gate its own small ground in `prompts/tree-1.txt`.
 
+**Round 7 (point 2803): the tree's backdrop drawn**, seven woodcuts on one sheet (`prompts/tree-1.txt` with `raw/plan/tree.png` and E-0675's `tu-c-2.png`, 85 s on Codex → `raw/pics/tree-1.png`); the mock's boxes and faint woodcut are out. It came as 1536 x 1024, not 1088, so it is stretched about 6%. Weak spots: the dungeon and the mine start a little low (Prison, Obedience Classroom and Work Yard stand half on bare paper); Quests and Others are both blue-green side by side. Not yet seen by the designer.
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
