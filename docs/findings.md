@@ -394,6 +394,7 @@ Rules:
 - **34,226 short texts in ten voices stayed as good as their six samples a voice.** What held it: the length told as the samples' own mean, not a limit (they filled the limit); each voice starting at another place, so it sees what the others wrote there; a running list of its own worn openings and phrases; then a cold reader on every text with planted wrong ones (98% seen). 0.9% had to be written again. (E-0673)
 - **A wrongly framed painting can be repaired by editing it, with nothing else redrawn.** All 405 misframed unit paintings became full 3:4 scenes in one edit each, with the original as the reference and a 54-word prompt; every one passed the code checks. (E-0548)
 - **A blind name finds icons that read as another thing: a cheap reader names each picture without being told, a second model compares names with what was ordered.** 195 of 1,848 failed; a new look with the thing at work (a whetstone with a knife on it) and a side-by-side pick of old or new left 67 (E-0660)
+- **Pick a font on the real screens, not on a sample sheet: the working mock pages with only the font swapped, one press each, settled it in one look.** Check the licence file, the embedding flag and the missing characters by code first; scale each font to the same letter height, or the widest looks best only because it is bigger. (E-0682)
 
 ## Doesn't work
 

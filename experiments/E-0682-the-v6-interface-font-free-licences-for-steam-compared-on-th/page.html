@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Fonts for Fort Misfits</title>
+<meta name="claude:search" content="A side-by-side font chooser for a fantasy colony game's interface. Press a font name to see four finished game screens on paper set in it, in place, and compare with the drawn original. Below, each font set in names, numbers, accents and a story, with its licence. Also: typeface comparison, font tester.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Eczar:wght@400;700&family=Grenze:wght@400;700&family=Manuale:wght@400;700&family=Merriweather:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&family=Spectral+SC:wght@400;700&family=Vollkorn:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#22302b;--ink:#f3ead6;--dim:#b9c4b6;--pick:#e9b44c}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1500px;margin:auto;padding:18px 16px}h1{font-size:34px;line-height:1.1;margin:0 0 6px}h2{font-size:26px;margin:34px 0 10px}p{margin:0 0 10px;max-width:75ch}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;color:var(--ink);background:#33453e;border:2px solid transparent;border-radius:6px;min-height:46px;padding:4px 14px;cursor:pointer;font-size:19px}button[aria-pressed=true]{background:var(--pick);color:#22190a}button:focus-visible{outline:3px solid #fff}
+.s button{font-size:16px;min-height:44px}#pic{display:block;width:100%;aspect-ratio:16/9;background:#111;cursor:zoom-in}#note{color:var(--dim);margin:8px 0}
+.c{background:#efe2c4;color:#2f2015;padding:16px 20px;margin:0 0 14px;border-radius:4px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px 32px}.c h3{margin:0;font-size:32px;line-height:1.15}.c b{font-size:28px;display:block}.c small{grid-column:1/-1;font:15px/1.45 system-ui,sans-serif;color:#5a4630}.c *{font-variant-numeric:lining-nums}
+@media(max-width:700px){.c{grid-template-columns:minmax(0,1fr)}}
+dialog{padding:0;border:0;max-width:none;max-height:none;width:100vw;height:100vh;background:#000;overflow:auto}dialog img{display:block;width:1920px;max-width:none;margin:auto;cursor:zoom-out}
+</style></head><body><header><h1>Fonts for Fort Misfits</h1><p>Press a font and the same screen changes in place. Keys 1 to 7 do the same. Press the picture to see it at full size.</p></header>
+<main><div class="bar" id="fs"></div><div class="bar s" style="position:static" id="ss"></div><img id="pic" alt=""><p id="note"></p>
+<h2>Names, numbers and reading text</h2><div id="cs"></div>
+<h2>The licence</h2><p>All seven carry the SIL Open Font License 1.1. It allows a font to be bundled and sold with any software, with no fee, which covers a paid game on Steam. The font can't be sold on its own, and its copyright line and licence text have to ship with the game, as a text file or in the credits.</p></main>
+<dialog id="d"><img id="big" alt=""></dialog>
+<script>{
+const F=[['vollkorn','Vollkorn','Vollkorn','Sturdy old-book letters. Has Russian, Greek and Vietnamese.'],['merriweather','Merriweather','Merriweather','Wide and very open. Has Russian and Vietnamese. "Merriweather" is a reserved name: ship the file unchanged.'],['sourceserif4','Source Serif 4','Source Serif 4','The calmest, by Adobe. Has Russian, Greek and Vietnamese.'],['manuale','Manuale','Manuale','Warm and a little narrow. Has Vietnamese, no Russian.'],['eczar','Eczar','Eczar','Chiselled, with more character. Has Central European letters, no Russian or Vietnamese.'],['grenze','Grenze','Grenze','Half blackletter, the most fantasy. Has Vietnamese, no Russian.'],['spectral','Spectral SC (now)','Spectral SC','What the mock screens use today: small capitals instead of lowercase.']];
+const S=[['week','End of the week'],['stays','Who stays'],['ups','Farm upgrades'],['farm','Farm'],['a','The drawn original']];
+const $=i=>document.getElementById(i);let f=0,s=0;
+$('fs').innerHTML=F.map((x,i)=>`<button data-f="${i}" style="font-family:'${x[2]}',serif;font-weight:700">${x[1]}</button>`).join('');$('ss').innerHTML=S.map((x,i)=>`<button data-s="${i}">${x[1]}</button>`).join('');
+$('cs').innerHTML=F.map(x=>`<div class="c" style="font-family:'${x[2]}',serif"><div><h3>${x[1]}</h3><b>+590 &minus;1,189 38.3 / 45 &times;2.9 70%</b><b>Sigrid Tova Björn Zoë Łucja Çelik</b></div><p>The wood is going so fast! Wenna counts the planks twice, then sits down on the pile so nobody can take the last one. “Ask me again on Monday,” she says.</p><small>${x[3]}</small></div>`).join('');
+const show=()=>{const a=S[s][0]=='a',u=a?'version-a.webp':`${S[s][0]}-${F[f][0]}.webp`;$('pic').src=u;$('pic').alt=S[s][1]+(a?'':' in '+F[f][1]);$('note').textContent=a?'Version A of the end of the week, whose lettering you liked. It is a drawing, so it has no font of its own.':F[f][3];document.querySelectorAll('[data-f]').forEach((b,i)=>b.setAttribute('aria-pressed',i==f&&!a));document.querySelectorAll('[data-s]').forEach((b,i)=>b.setAttribute('aria-pressed',i==s))};
+$('fs').onclick=e=>{const b=e.target.closest('button');if(b){f=+b.dataset.f;if(S[s][0]=='a')s=0;show()}};$('ss').onclick=e=>{const b=e.target.closest('button');if(b){s=+b.dataset.s;show()}};
+addEventListener('keydown',e=>{const n=+e.key;if(n>=1&&n<=F.length&&!e.ctrlKey&&!e.metaKey&&!e.altKey){f=n-1;if(S[s][0]=='a')s=0;show();$('big').src=$('pic').src}});
+$('pic').onclick=()=>{$('big').src=$('pic').src;$('d').showModal()};$('d').onclick=()=>$('d').close();show();
+for(const x of F){const i=new Image();i.src='week-'+x[0]+'.webp'}
+}</script></body></html>
