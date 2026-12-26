@@ -96,7 +96,14 @@ def crowns():   # round 8: a roof of its own design for each width, one picture 
         im = load(i); z = g['z']; f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = f"crown-{g['n']}"
         im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4); K[n] = [round((c[2]-c[0])/z), round((c[3]-c[1])/z), round(g['ox']-c[0]/z, 1), round(g['oy']-c[1]/z, 1)]; print(n, K[n], 'timber', have.round(), k.round(2))
     return K
-PARTS = {'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
+def walls():   # round 9: the wall between two rooms, six a sheet (walls.py); 240 wide, one storey high
+    K = {}
+    for t in ('up', 'down'):
+        im = load(f'v-{t}2'); a = np.asarray(im)[..., 3] > 128; e = np.flatnonzero(np.diff(np.r_[0, a[300:700].mean(0) > .5, 0].astype(int))); R = [(p, q) for p, q in zip(e[::2], e[1::2]) if q-p > 150]; assert len(R) == 6, R
+        for n, (p, q) in enumerate(R):
+            c = im.crop((p+2, 68, q-2, 872)).resize((240, 804), Image.LANCZOS); b = np.asarray(c).copy(); b[..., 3] = 255 if b[..., 3].min() > 250 else b[..., 3]; Image.fromarray(b).save(f'{O}/wall-{t[0]}{n}.webp', quality=94, method=4); K[f'wall-{t[0]}{n}'] = [240, 804, 120, 784]
+    print(K.keys()); return K
+PARTS = {'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
 def run(n): return PARTS[n]()
 if __name__ == '__main__':
     f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)

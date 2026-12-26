@@ -3,7 +3,7 @@ import { createRequire } from 'module';
 const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }); const er = []; p.on('pageerror', e => er.push(e.message)); await p.route(/^https?:/, r => r.abort()); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(1500);
-const ready = async () => { for (let i = 0; i < 40 && !(await p.evaluate(() => FORTDEMO.ready())); i++) await p.waitForTimeout(100); await p.waitForTimeout(350) }, W = 1440, S = 784;
+const ready = async () => { for (let i = 0; i < 40 && !(await p.evaluate(() => FORTDEMO.ready())); i++) await p.waitForTimeout(100); await p.waitForTimeout(350) }, W = 1660, S = 784;
 const snap = async n => { await ready(); await p.screenshot({ path: `${process.argv[3]}/${n}.png`, clip: await p.locator('#wrap').boundingBox() }) };
 const n = await p.evaluate(() => FORTDEMO.shapes().length), want = process.argv[4] && process.argv[4] !== 'all' ? process.argv[4].split(',').map(Number) : [...Array(n).keys()];
 for (const i of want) { await p.evaluate(i => { FORTDEMO.outline(FORTDEMO.shapes()[i][1]); FORTDEMO.view('fort') }, i); await snap('shape-' + i) }

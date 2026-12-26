@@ -50,7 +50,7 @@ Character art (merc, thrall and enemy looks) is not concept art in this sense: t
 
 ### The whole base (12)
 
-One brief draws the whole fort, zoomed out, for three companies: the merc company (red banner, gold wolf), the thrall company (black banner, white bull, iron grilles on some windows) and the mixed company (blue banner, silver stag). The art set is shared; only the buildings built and the people differ (pt 1846). Each tier is one season and one build:
+One brief draws the whole fort, zoomed out, for three companies: the merc company (red banner, gold wolf), the thrall company (black banner, white bull, iron grilles on some windows) and the mixed company (blue banner, silver stag). The art set is shared; only the buildings built and the people differ (pt 1846). Each tier is one season and one build. **The materials here are the older four tiers': draw from [the six tiers](place-art.md#the-six-tiers) instead.**
 
 | Tier | Materials | Rooms | Season |
 |---|---|---|---|
