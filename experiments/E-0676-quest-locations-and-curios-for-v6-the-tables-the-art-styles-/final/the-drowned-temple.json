@@ -51,7 +51,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q139-r5",
+   "words": "A small, round, white chapel under a high dome, and from the dome hundreds of little wooden ships hang on long threads at every height, with white, red and striped sails, like a fleet in the air. A plain altar of blue tiles with a silver oil lamp stands at the back, under a round window with wave-shaped panes. Rows of small candles burn in niches in the white walls.",
+   "light": "mild light from the candles and the round window, soft grey shade up in the dome"
   },
   {
    "name": "Murmuring shell room",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q139-r12",
+   "words": "A vast temple hall under a high blue and gold dome. Around its middle the sea itself stands upright in a great half ring, a smooth wall of clear blue water, as high as a tower, with silver bubbles and long green seaweed inside it and a crest of white foam along its top. In front of this wall rises an altar of branching white coral on three round steps, and huge marble columns stand half in the water.",
+   "light": "deep blue light falling through the standing water, moving ripples on the marble, small gold gleams in the dome"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Chapel of model ships"
    ],
    "after": "The carved mermaid holds her arms wide open, and the box is gone.",
-   "classic": "musical puzzle"
+   "classic": "musical puzzle",
+   "picture": "q139-c1-1",
+   "words": {
+    "title": "A small organ with shell pipes, one and a half times as high as a grown person.",
+    "before": "a small organ in a case of pale blue painted wood, with one row of keys, and for its pipes a row of long, pointed, spiral sea shells, tall in the middle and shorter at the sides. On its top sits a carved wooden mermaid with green hair and a silver tail in a dress of painted shells, both arms closed tightly around a small locked box.",
+    "after": "the same organ in the same place with the same shell pipes, the same carved mermaid sitting on its top with a smile, her two wooden arms spread wide open, and no box anywhere."
+   },
+   "height": 1.6
   },
   {
    "name": "Unwilling bridegroom",
@@ -275,7 +288,14 @@
     "Fish offering kitchen",
     "Chapel of model ships"
    ],
-   "after": "The tall basket is empty except for crumbs and one bread fin."
+   "after": "The tall basket is empty except for crumbs and one bread fin.",
+   "picture": "q139-c1-2",
+   "words": {
+    "title": "A tall basket of bread, chest-high to a grown person.",
+    "before": "a tall, round wicker basket with two handles, as high as a person's chest, full of fresh, golden-brown loaves of bread, every one baked in the shape of a whole fish with fins, a tail and scales cut into its crust, a dozen of them standing up over the rim.",
+    "after": "the same tall wicker basket in the same place, empty, so that one looks at its woven inside over the rim, with crumbs and one golden bread fin lying on the rim."
+   },
+   "height": 0.9
   },
   {
    "name": "Trident in a water ring",
@@ -453,7 +473,14 @@
     "Waterfall stairwell",
     "Chapel of model ships"
    ],
-   "after": "The marble doorway is wide open, with only a thin edge of coral left around it."
+   "after": "The marble doorway is wide open, with only a thin edge of coral left around it.",
+   "picture": "q139-w1",
+   "words": {
+    "title": "A marble doorway overgrown with coral, twice as high as a grown person.",
+    "before": "A tall white marble doorway with one round column at its far end and one at its near end and a carved wave across its top. Thick pink coral with knobby branches has grown over the columns and fills the whole opening, except one small round hole at the very bottom, just big enough for a cat.",
+    "after": "The same marble doorway with the same two columns, its whole opening free down to the ground, so that one looks straight through, only a thin crust of pink coral still running around its inner edge, with a few broken pink branches at the foot of the far column."
+   },
+   "height": 1.85
   }
  ]
 }

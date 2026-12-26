@@ -53,6 +53,9 @@ rooms:
   ground: A broad black ledge
   cover: outdoors
   holds: [fight, curio]
+  picture: q066-r10
+  words: "The end of a city of black stone, where the earth has split. Behind a very broad black stone floor a bottomless crack runs through the whole back of the picture, and beyond it the other half of the city stands far away, with cut-off halls and leaning towers. Giant chains, carved out of stone, each link as big as a house, are stretched across from huge iron-black pillars on both sides, sagging over the dark."
+  light: "soft, grey, even daylight on the stone chains, the crack behind them black"
 - name: Giant's throne
   concept: A black throne as high as a tower, with six armrests, at the end of a roofless hall.
   ground: Huge black slabs
@@ -63,6 +66,9 @@ rooms:
   ground: A smooth ring of stone
   cover: indoors
   holds: [fight, boss]
+  picture: q066-r12
+  words: "The inside of a round temple of polished black stone. Where an altar should stand, a wide, perfectly round hole opens far back in the floor, and green light and thin mist rise out of it in a tall pale column up to the domed roof. A ring of tall black pillars, shaped like bundles of ropes, surrounds it, with narrow empty niches between them, and flat bowls of dark green stone stand on its rim."
+  light: "dim green light rising out of the hole, the pillars edged with green, the dome in darkness"
 curios:
 - name: Pillar with golden rings
   concept: A broken black pillar, as high as a person, with five thick golden rings around it.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Street of leaning towers, Hall of leaning pillars]
   after: The tower still stands, with a square hole in its middle where the box was.
+  picture: q066-c1-1
+  words: {title: "A crooked tower of loose black stone blocks, twice as high as a grown person.", before: "a crooked, leaning tower of loose, square black stone blocks, stacked one on another without mortar, some sticking out, some turned askew, twice as high as a person. In its middle, just where one block should be, a small locked iron-bound box is wedged in and carries the whole upper half.", after: "the same crooked tower of black blocks, still standing in the same place, with a square empty hole in its middle where the box was, the blocks around the hole holding each other up."}
 - name: Woman afraid to sleep
   concept: A frightened, worn-out dragonkin woman in explorer's clothes, sitting on her pack and propping her eyes open with two matches.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Edge of the crack, Giant stairs]
   after: She stands there stretching both arms and laughing with bright eyes, the matches on the ground.
+  picture: q066-c1-2
+  words: {title: "A dragonkin woman on a travel pack.", before: "a grown dragonkin woman with a woman's face, two short curved dark horns, messy red hair and a dark green scaly tail, in a brown explorer's jacket, trousers and laced boots, sitting on her big travel pack. She is pale, with dark rings under her eyes, and props her tired eyes wide open with two little wooden matches, looking frightened.", after: "the same woman with the same face, horns, red hair and clothes, standing in front of her pack, stretching both arms high and laughing, her eyes clear and rested, the two little matches lying at her feet."}
 - name: Priest with a big hood
   concept: A man in a black robe with a very big hood, kneeling on a purple cushion and praying to the thing in the deep.
   kind: person
@@ -184,3 +194,5 @@ curios:
   rooms: [Hall of round doors, Rune hall, Edge of the crack]
   after: The round door stands wide open, and the green star is gone.
   classic: magic seal
+  picture: q066-w1
+  words: {title: "A round stone door between two posts with a glowing star before it, almost twice as high as a grown person.", before: "Two square black stone posts, one at the far end and one at the near end, joined at the top by a thick stone arch. A big round door of dark grey stone fills the whole space between them, covered in rings of carved spirals. A large six-pointed star of thin green light is spread flat over the door, its points touching the posts, the arch and the ground, and holds it shut.", after: "The same two posts with the same arch. The round stone door stands wide open, swung back on its hinge against the far post, the green star is gone without a trace, and the gateway between the posts stands empty and open."}

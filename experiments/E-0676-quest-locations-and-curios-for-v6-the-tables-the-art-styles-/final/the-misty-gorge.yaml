@@ -8,6 +8,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: ferry landing
+  picture: q274-r1
+  words: "A quiet landing at a slow green river in a gorge. Behind the planks lies a flat, square wooden ferry with low rails, on a thick rope that runs from a post straight across the water into the mist. A bronze bell hangs in a small roofed frame beside the post, fishing baskets and nets hang on bamboo poles, and beyond the river tall, narrow towers of grey rock with little pines rise one behind the other, paler and paler."
+  light: "soft, even, misty daylight, pale green reflections on the water"
 - name: Boat haulers' path
   concept: A path cut like a long groove into a sheer cliff above the river, the rock scarred by the ropes of boat haulers.
   ground: Worn flat rock
@@ -63,6 +66,9 @@ rooms:
   ground: A wide stone platform
   cover: outdoors
   holds: [fight, boss]
+  picture: q274-r12
+  words: "A gigantic water gate of dark red timber, closed across a green river between two sheer towers of grey rock. Golden dragon masks look out of its thick, iron-studded beams. On top of each rock tower stands a watch house with curved green roofs and red flags, joined by a covered bridge over the gate. Iron chains with links as big as boats hang from the rocks into the river in front of the gate."
+  light: "soft, even daylight, cool grey shade between the rock towers"
 curios:
 - name: Stranded poet
   concept: An elf man in a wet silk robe, sitting on a wine jar and holding out his half-written scroll to the squad for help.
@@ -92,6 +98,8 @@ curios:
   holds: [gold]
   rooms: [Kitchen boat, Houses on the cliff, Rope ferry landing]
   after: The jar is full of plain white rice, without a single coin.
+  picture: q274-c1-1
+  words: {title: "A big open clay jar of rice, waist-high to a grown person.", before: "a big, round, brown glazed clay jar with a wide open mouth, as high as a person's waist, heaped to above its rim with small white grains of rice. A dozen gold coins stick half out of the rice and glitter, and a wooden scoop leans in it.", after: "the same brown clay jar with the same wooden scoop, full to the rim with plain white rice, smooth and even, without a single coin."}
 - name: Dragon head with box
   concept: The carved dragon's head of a racing boat on a wooden stand, a small locked box between its painted teeth.
   kind: thing
@@ -101,6 +109,8 @@ curios:
   holds: [loot box]
   rooms: [Red sail bay, "River god's cave"]
   after: The dragon's mouth hangs wide open, and the box is gone.
+  picture: q274-c1-2
+  words: {title: "The carved dragon's head of a racing boat on a wooden stand, half as high again as a grown person.", before: "the carved wooden head and neck of a dragon from the bow of a racing boat, painted green, red and gold, with big round eyes, a curled beard and two golden horns, set upright on a heavy crossed wooden stand. Its jaws with their painted white teeth are shut on a small locked wooden box.", after: "the same painted dragon's head on the same wooden stand, its mouth hanging wide open, so that one sees its red wooden tongue and all its white teeth, and no box between them."}
 - name: River dragon's whiskers
   concept: A wooden post with the long whiskers of a river dragon wound around it, as thick as ropes, glowing blue and glittering like sapphires.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   rooms: [Rope ferry landing, "Bird fishers' bank", Chain bridge narrows]
   after: "The raft lies flat on the ground, and she waves the squad across it with a friendly grin."
   classic: ferryman who wants a coin
+  picture: q274-w1
+  words: {title: "A bamboo raft set up on its edge with an orc ferrywoman in front of it, nearly twice as high as a grown person.", before: "A big flat raft of thick yellow bamboo poles tied with rope, set up on its long edge like a wall, leaning against two stout wooden posts, one at the far end and one at the near end. In front of it stands a broad, strong grown orc woman with green skin, two small tusks and a black braid, in a straw hat and a blue jacket, upright, facing the heroes with a firm look, one open hand held out, a long pole in the other.", after: "The same two wooden posts. The same bamboo raft lies flat on the ground between them, low as a floor, so that one can walk over it. The same woman stands beside the near post with a friendly grin and waves the heroes across with a sweep of her arm."}

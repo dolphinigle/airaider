@@ -92,7 +92,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q176-r9",
+   "words": "A long corridor of pale marble with a row of tall, round-topped windows along its back wall. Thick, clear green jelly presses against all of them from outside like deep water, with leaves, air bubbles and a drowned lantern caught in it, and at one cracked pane a fat green drop bulges in. White marble busts of forgotten nobles stand on columns between the windows, and a carved door stands half open at the end.",
+   "light": "wavering green light through the jelly in the windows, cool grey shade between them"
   },
   {
    "name": "Sunken stone god",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q176-r12",
+   "words": "A giant dome of clear green jelly rises in the middle of a ruined square, higher than the towers around it. Inside it, whole and clean as on its first day, stands a white temple with a row of columns, a triangular front and a golden statue on its roof. Broken grey towers with empty windows stand in a half circle around the dome, green jelly running down between their stones, and fallen columns lie at its foot.",
+   "light": "mild, even daylight, pale green light spreading from the clear dome"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Blue fish baths",
     "Drowned city gate"
    ],
-   "after": "The sun on the wall is bare grey mortar, without one piece of gold."
+   "after": "The sun on the wall is bare grey mortar, without one piece of gold.",
+   "picture": "q176-c1-1",
+   "words": {
+    "title": "A piece of temple wall with a golden sun, as high as a grown person.",
+    "before": "a thick, broken piece of white temple wall with ragged edges, standing upright by itself, as high as a person. On it a great round sun with wavy rays is laid out of hundreds of thick, shining, square gold pieces, on a ground of small dark blue stones.",
+    "after": "the same piece of wall standing in the same place with the same dark blue stones, the shape of the round sun with its rays now only rough, bare, grey mortar with small square dents, and not one piece of gold left."
+   },
+   "height": 1.1
   },
   {
    "name": "Shrine with stone block",
@@ -175,7 +188,14 @@
     "Sunken theatre"
    ],
    "after": "The block stands on the plate, the bars are down and the little shrine is empty.",
-   "classic": "stone block to push"
+   "classic": "stone block to push",
+   "picture": "q176-c1-2",
+   "words": {
+    "title": "A small stone shrine with a stone block in front of it, a little higher than a grown person.",
+    "before": "a small grey stone shrine like a little house with a pointed roof, a little higher than a person, its opening closed by a row of thick iron bars that stand up out of the sill, and behind them a shining golden treasure box. From the shrine a flat stone slab runs out to the front, with a square stone plate raised a hand's width above it, and beside the plate a heavy square stone block with a ring, knee-high.",
+    "after": "the same small shrine on the same stone slab in the same place, the stone block standing on top of the square plate and pressing it down flat, the iron bars sunk out of sight into the sill, the opening of the shrine free, dark and empty, and no treasure box anywhere."
+   },
+   "height": 1.35
   },
   {
    "name": "Archer in two buckets",
@@ -453,7 +473,14 @@
     "Jelly bell tower"
    ],
    "after": "The cube lies in pieces at the foot of both columns, with a clear path between them.",
-   "classic": "jelly cube that fills the way"
+   "classic": "jelly cube that fills the way",
+   "picture": "q176-w1",
+   "words": {
+    "title": "A giant cube of jelly between two columns, twice as high as a grown person.",
+    "before": "Two broken white marble columns, one at the far end and one at the near end. Between them stands a huge, clear green cube of jelly with smooth sides and rounded edges, twice as high as a person, and presses tightly against both columns. An old, dented iron helmet and a few air bubbles float in the middle of it.",
+    "after": "The same two marble columns in the same places. The green jelly lies cut into thick, clear slices and lumps, one low pile at the foot of the far column and one at the foot of the near column, the old iron helmet on top of the far pile, and the wide way between them is clear."
+   },
+   "height": 1.95
   }
  ]
 }

@@ -68,6 +68,9 @@ rooms:
   ground: A broad stone quay
   cover: outdoors
   holds: [fight, boss]
+  picture: q137-r12
+  words: "A giant royal ship lies alongside a harbour quay and fills the whole back. Its high, rounded hull is built of thousands of white shells laid like roof tiles, with branches of red coral for its rails and its figurehead, a rearing coral sea horse. Its two masts carry sails like the fins of a fish, and rows of round pearl windows shine in its side. A broad ramp with a blue carpet leads up to it."
+  light: "soft, even harbour daylight, a pearly shimmer on the white shells"
 curios:
 - name: Racing crabs
   concept: Three crabs with coloured ribbons on a long table with painted lanes, and a bowl full of gold as the prize.
@@ -78,6 +81,8 @@ curios:
   holds: [gold]
   rooms: ["Captains' tavern", Harbour fish hall]
   after: The crab with the red ribbon sits beyond the finish line with both claws up, and the bowl is empty.
+  picture: q137-c1-1
+  words: {title: "A racing table with three crabs, chest-high to a grown person.", before: "a long, narrow wooden table on four firm legs, its top painted with three coloured lanes and a white finish line near its one end. Three big orange crabs, one with a red, one with a blue and one with a yellow ribbon around its shell, sit side by side at the start of the lanes. Behind the finish line stands a wide wooden bowl heaped with gold coins.", after: "the same table in the same place, the crab with the red ribbon sitting behind the finish line beside the bowl with both claws raised in triumph, the crabs with the blue and the yellow ribbon still halfway down their lanes, and the wooden bowl empty."}
 - name: Fish cart with a box
   concept: A handcart heaped high with silver fish, the corner of a small locked box sticking out from the middle.
   kind: thing
@@ -87,6 +92,8 @@ curios:
   holds: [loot box]
   rooms: [Row of houseboats, Flooded harbour]
   after: There is a deep hole in the heap of fish, and the box is gone.
+  picture: q137-c1-2
+  words: {title: "A handcart full of fish, as high as a grown person.", before: "a wooden handcart with two big wheels, two handles and a wooden leg that holds it level, heaped up high with shining silver fish, as high as a person. The corner of a small locked box with brass edges sticks out from the middle of the heap, fish lying over and under it.", after: "the same handcart in the same place with the same heap of silver fish, a deep, dark hole in the middle of the heap where the box was, and a few fish hanging down over its edge."}
 - name: Swimming teacher
   concept: A dragonkin man in a striped bathing suit with a life ring, sitting on a stool, without pupils since the sharks came.
   kind: person
@@ -190,3 +197,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Plank street, Street turned canal, Customs house]
   after: "A small flat yellow fish sits beside one of the posts and blinks, and the way between them is free."
+  picture: q137-w1
+  words: {title: "A giant pufferfish between two mooring posts, more than one and a half times as high as a grown person.", before: "Two thick, dark wooden mooring posts with ropes around them, one at the far end and one at the near end. A yellow pufferfish, blown up round like a ball and as big as a hay wagon, sits stuck tight between them and presses against both posts, long pointed white spines standing out all over it, its cheeks full, its round eyes staring crossly at the heroes.", after: "The same two mooring posts in the same places, the way between them free. The same yellow fish, now small and flat, no higher than a person's knee, its spines folded down, sits close against the foot of the far post and blinks shyly."}

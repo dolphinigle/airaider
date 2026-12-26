@@ -32,7 +32,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q248-r3",
+   "words": "The gate of a white castle: a high pointed archway with a grating of golden bars pulled up into its top, so that only its sharp golden points show. Two slender round towers with blue pointed roofs and golden tips stand close at its sides, long blue and white banners hang down their walls, and through the arch one looks into a sunny white courtyard with a fountain. White walls with small windows run on to both sides.",
+   "light": "clear, even daylight high in the air, light blue shade in the archway"
   },
   {
    "name": "World's edge waterfall",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q248-r12",
+   "words": "A vast hall of white marble, in the middle of whose back a rough rock as big as a church floats high above the floor, glowing blue from inside through all its cracks. Eight golden chains as thick as tree trunks are wrapped around the rock and stretched tightly down to heavy golden rings in the foot of the wall, and hold it there. Tall white columns, narrow balconies and blue glass windows surround it.",
+   "light": "soft blue light from the glowing rock, golden gleams on the chains, pale shade between the columns"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Floating island",
     "White landing pier"
    ],
-   "after": "Only the stone block is left, with a loose end of chain hanging from it."
+   "after": "Only the stone block is left, with a loose end of chain hanging from it.",
+   "picture": "q248-c1-1",
+   "words": {
+    "title": "A ship's anchor of solid gold, chained to a stone block, a little higher than a grown person.",
+    "before": "a ship's anchor of solid shining gold, higher than a person, with a big ring at its top, a straight shaft and two curved arms with broad points at its bottom, leaning upright against a waist-high square block of grey stone. A thick iron chain runs from its ring to an iron ring in the top of the block and is stretched tight.",
+    "after": "the same grey stone block in the same place with the same iron ring in its top, from which a loose end of the iron chain hangs down to the ground, and no anchor anywhere."
+   },
+   "height": 1.25
   },
   {
    "name": "Winged lion on a box",
@@ -175,7 +188,14 @@
     "Golden portcullis gate",
     "Wall above the clouds"
    ],
-   "after": "It lies on its back and plays with a big ball of wool, and the box is gone."
+   "after": "It lies on its back and plays with a big ball of wool, and the box is gone.",
+   "picture": "q248-c1-2",
+   "words": {
+    "title": "A huge white winged lion sitting on a small box, half as high again as a grown person.",
+    "before": "a huge white lion with a thick white mane and big folded white feathered wings, half as high again as a person, sitting upright just like a cat on one small locked box. The box is far too small for it, so that the lion spills over on all sides, its front paws set close together and its tail curled around them, with a proud face.",
+    "after": "the same white lion in the same place, lying on its back with all four paws in the air, its wings spread flat, playing happily with a ball of red wool as big as a pumpkin, and no box anywhere."
+   },
+   "height": 1.55
   },
   {
    "name": "Boots in a haystack",
@@ -452,7 +472,14 @@
     "Cells of light",
     "Great window room"
    ],
-   "after": "The rocks float high up under the arch of the gateway, and the way below them is free."
+   "after": "The rocks float high up under the arch of the gateway, and the way below them is free.",
+   "picture": "q248-w1",
+   "words": {
+    "title": "A white stone gateway blocked by five floating rocks, two and a half times as high as a grown person.",
+    "before": "A tall white stone gateway, two thick posts, one at its far end and one at its near end, joined by a round arch. Five big, rough grey rocks, each as big as a barrel or bigger, float inside it from just above the ground up to the height of a person's head, squeezed against each other and against both posts, so that they fill the way completely.",
+    "after": "The same gateway. The same five grey rocks float high up, pressed close together against the underside of the arch like balloons under a ceiling, and the whole way below them between the posts is free, higher than a person."
+   },
+   "height": 2.5
   }
  ]
 }

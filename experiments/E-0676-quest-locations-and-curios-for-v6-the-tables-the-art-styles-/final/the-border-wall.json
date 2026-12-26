@@ -62,7 +62,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q182-r6",
+   "words": "A crammed storeroom of goods taken from smugglers, behind a row of tall wire fences in wooden frames with padlocks. Towers of empty brass birdcages, rolled red carpets, bundles of wooden skis, dozens of ticking wall clocks with plain faces, a stuffed brown bear and a stuffed swan are heaped up to the rafters behind the wire, and one narrow barred window sits high in the grey stone wall.",
+   "light": "dim light from a few hanging tin lamps, small gleams on the brass cages, the back of the store in brown shade"
   },
   {
    "name": "Tunnel through the wall",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q182-r12",
+   "words": "A great hall of grey stone, cut exactly in half by one thick line of red paint. The line climbs up the back wall, runs over the middle of a huge fireplace, along a long oak table and across a wide curtained bed, so that each thing stands half on one side and half on the other. The banners and chairs on one side are blue, those on the other side green, and big iron chains hang from the vault.",
+   "light": "warm firelight from the great fireplace, cool grey shade under the vault"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Seized goods store",
     "Passport hall"
    ],
-   "after": "Her upper half stands beside her lower half, and there is nothing inside her."
+   "after": "Her upper half stands beside her lower half, and there is nothing inside her.",
+   "picture": "q182-c1-1",
+   "words": {
+    "title": "A painted wooden nesting doll as high as a grown person.",
+    "before": "a fat, round, painted wooden nesting doll as high as a person, with a painted red headscarf, rosy cheeks and a flowery yellow apron, standing on her flat bottom. She is made of two halves that fit together at her waist; the upper half is tilted up a little at the front, and in the dark gap one sees a small iron box with a lock.",
+    "after": "the same doll taken apart: her round lower half stands in the same place, open at the top like a bowl and hollow, with nothing inside, and her upper half with the painted face stands upright on the ground close against it."
+   },
+   "height": 1.05
   },
   {
    "name": "Traveller without a stamp",
@@ -279,7 +292,14 @@
     "Seized goods store",
     "Fur coat room"
    ],
-   "after": "The coat hangs thin and limp on its stand, all its pockets turned inside out."
+   "after": "The coat hangs thin and limp on its stand, all its pockets turned inside out.",
+   "picture": "q182-c1-2",
+   "words": {
+    "title": "A huge coat hanging open on a wooden stand, a little higher than a grown person.",
+    "before": "a huge, heavy brown coat hanging on a wooden coat stand with three feet, held wide open, so that one sees its red lining. The lining is covered from top to bottom with rows of small sewn-on pockets, all of them bulging, with green tea leaves, brown tobacco leaves, cinnamon sticks and yellow and red spices sticking out of them.",
+    "after": "the same coat on the same stand, still open, hanging thin and limp, every little pocket pulled inside out and hanging down like a small empty tongue, with no tea, tobacco or spice left."
+   },
+   "height": 1.1
   },
   {
    "name": "Golden treaty seal",
@@ -459,7 +479,14 @@
     "Waiting travellers' camp",
     "Seized goods store"
    ],
-   "after": "There is a wide gap between two high stacks of suitcases."
+   "after": "There is a wide gap between two high stacks of suitcases.",
+   "picture": "q182-w1",
+   "words": {
+    "title": "A wall of trunks and suitcases, more than one and a half times as high as a grown person.",
+    "before": "A high wall built of old trunks, leather suitcases, round hat boxes and carpet bags in brown, red, green and mustard yellow, piled tightly on and against each other from its far end to its near end, the heaviest trunks at the bottom, a few straps and shirt sleeves hanging out. It has no gap anywhere.",
+    "after": "The same wall with a wide, empty gap in its middle, down to the ground: a high stack of the same suitcases stands at the far end and another at the near end, and the trunks from the middle lie close against the foot of the two stacks."
+   },
+   "height": 1.7
   }
  ]
 }

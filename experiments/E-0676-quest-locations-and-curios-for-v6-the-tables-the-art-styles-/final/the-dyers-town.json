@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q237-r3",
+   "words": "A deep, narrow street between tall old houses of yellow plaster with wooden balconies. From balcony to balcony, high above and one behind the other into the depth, hang long, wet cloths in ten colours, red, orange, yellow, green, turquoise, blue, violet, pink, brown and white, like the curtains of a huge stage. Coloured drops have painted stripes down the walls, and clay dye pots, wooden stirring poles and baskets of blue and red roots stand at the house doors.",
+   "light": "soft daylight falling into the street through the coloured cloths"
   },
   {
    "name": "Field of dye pits",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q237-r12",
+   "words": "A high, round hall of pale stone with seven giant round dye vats standing in a half circle at the back, each as big as a house and full of one colour of the rainbow: red, orange, yellow, green, light blue, dark blue, violet. Above each vat a big stone cat's head looks out of the wall, and a stream of coloured water falls from its mouth. Wooden stairs and walkways lead around the vats, and dripping yarn hangs from the beams.",
+   "light": "pale light from a round opening in the roof, coloured glimmers from the vats on the walls"
   }
  ],
  "curios": [
@@ -151,7 +157,14 @@
     "Street of long cloths"
    ],
    "after": "He bows happily to himself in the mirror, and the stool beside him is empty.",
-   "classic": "emperor's new clothes"
+   "classic": "emperor's new clothes",
+   "picture": "q237-c1-1",
+   "words": {
+    "title": "A proud king in his underpants before a mirror.",
+    "before": "a round-bellied grown human man of about fifty with a curled grey moustache and beard, wearing nothing but a golden crown and big, wide white underpants with red spots, standing proudly in front of a tall mirror in a golden frame, one hand on his hip, admiring himself. Beside him stands a small three-legged stool, a fat brown leather purse full of gold coins on it.",
+    "after": "the same king with the same face, beard, crown and spotted underpants, bowing happily to himself in the same tall mirror, one hand on his heart, the same small stool beside him empty, without the purse."
+   },
+   "height": null
   },
   {
    "name": "Box in red dye",
@@ -176,7 +189,14 @@
     "Blue dye cellar",
     "Field of dye pits"
    ],
-   "after": "The tub is empty, its inside stained dark red."
+   "after": "The tub is empty, its inside stained dark red.",
+   "picture": "q237-c1-2",
+   "words": {
+    "title": "A low wooden tub of red dye, a little higher than a grown person's knee.",
+    "before": "a low, wide, round wooden tub with two iron hoops, filled with dark red dye. In the middle of the smooth red surface just the curved top of a small iron-bound box shows, with a few red ripples around it. Red drips have run down the outside of the tub.",
+    "after": "the same low wooden tub with the same hoops in the same place, empty, so that one looks over its rim at its bare inside, which is stained dark red all over, and no dye and no box anywhere."
+   },
+   "height": 0.55
   },
   {
    "name": "Strong washerwoman",
@@ -455,7 +475,14 @@
     "Street of long cloths",
     "Rainbow stairs"
    ],
-   "after": "The iron gate stands wide open, and all seven buttons are pressed in."
+   "after": "The iron gate stands wide open, and all seven buttons are pressed in.",
+   "picture": "q237-w1",
+   "words": {
+    "title": "A closed iron gate with seven coloured buttons, more than one and a half times as high as a grown person.",
+    "before": "Two square stone posts, one at the far end and one at the near end, with a closed double gate of black iron bars and plates between them, filling the whole way. Across the front of the gate, at chest height, sits a row of seven big, round buttons, each as big as a plate and standing far out: green, red, violet, yellow, dark blue, orange, light blue.",
+    "after": "The same two stone posts with both wings of the black iron gate swung wide open, the way between them empty and free. The seven round buttons in the same colours are still on the two wings, now all pressed in flat and glowing softly."
+   },
+   "height": 1.65
   }
  ]
 }

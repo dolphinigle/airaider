@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q128-r3",
+   "words": "The courtyard of an old fort of red sandstone, with a long stable at the back, whose tiled roof is overtopped by half a dozen pointed anthills of red earth, like the towers of a second castle. More anthills lean against the high wall with its square battlements. A broken wagon is half built into one of them, blue wooden stable doors hang crooked, and small round holes and little earth ramps run up the walls.",
+   "light": "dry, even daylight, warm reddish shade between the anthills"
   },
   {
    "name": "Leaf-filled stable",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q128-r12",
+   "words": "A huge oval chamber deep under the ground, its walls of earth rubbed as smooth as a clay pot, curving up into a high dome. White, shining, oblong eggs are stacked in tall, tidy pyramids along the back, and between the two highest rises a round bed of red earth as big as a house, lined with golden straw and flower petals. Dark round tunnel mouths sit in the walls at every height, and pale roots hang from the dome.",
+   "light": "a soft amber glow from the glassy resin lumps set into the walls, the dome in reddish shade"
   }
  ],
  "curios": [
@@ -224,7 +230,14 @@
     "Ants' sorting room",
     "Courtyard of anthills"
    ],
-   "after": "The ant stands there happily with a honey cake in its jaws, and the box is gone."
+   "after": "The ant stands there happily with a honey cake in its jaws, and the box is gone.",
+   "picture": "q128-c1-1",
+   "words": {
+    "title": "A giant red ant, chest-high to a grown person.",
+    "before": "a shining red ant as big as a donkey, standing quietly on its six legs, its two bent feelers raised, its round black eyes calm. It holds a small locked box with golden edges in front of it between its two curved jaws.",
+    "after": "the same red ant standing in the same place with its feelers tipped forward happily, a round golden-brown honey cake between its jaws, dripping with honey, and no box anywhere."
+   },
+   "height": 0.85
   },
   {
    "name": "Shed ant shell",
@@ -301,7 +314,14 @@
     "Courtyard of anthills",
     "Crumbling wall top"
    ],
-   "after": "The anthill has a deep hole in its top, and the golden eagle is gone."
+   "after": "The anthill has a deep hole in its top, and the golden eagle is gone.",
+   "picture": "q128-c1-2",
+   "words": {
+    "title": "A golden eagle on an anthill, a little higher than a grown person.",
+    "before": "a round, waist-high anthill of loose red-brown earth, and on its top a big gleaming statue of an eagle of solid gold with widely spread wings, its golden claws sunk into the earth. Small red ants swarm around its foot.",
+    "after": "the same anthill in the same place, waist-high, with a deep empty hole in its top where the eagle stood, loose crumbs of earth around the hole, a few small red ants at its rim, and no eagle."
+   },
+   "height": 1.25
   },
   {
    "name": "Ants' milk bug",
@@ -453,7 +473,14 @@
     "Dry moat",
     "Green vine cellar"
    ],
-   "after": "The round doorway is open, and the ant looks out politely from behind its edge."
+   "after": "The round doorway is open, and the ant looks out politely from behind its edge.",
+   "picture": "q128-w1",
+   "words": {
+    "title": "A wall of earth with a round doorway and a giant ant in it, one and a half times as high as a grown person.",
+    "before": "A thick, high wall of smooth red earth with one rough pillar of earth at its far end and one at its near end. In its middle is one big round doorway, as high as a person, and it is plugged completely by the flat, round, brown head of a giant ant, like a shield in a hole, with two small black eyes, two short feelers and closed jaws, looking at the heroes.",
+    "after": "The same wall of red earth with the same two pillars, the big round doorway in its middle open, so that one looks straight through it. The same flat-headed ant has drawn back and looks out politely from behind the edge of the doorway at its far side, only half of its round head showing."
+   },
+   "height": 1.7
   }
  ]
 }

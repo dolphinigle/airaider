@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q107-r1",
+   "words": "A village lane after a raid. A long wooden fence runs along behind it, trampled flat in the middle, its pales snapped and scattered. A hay cart lies overturned in the gap, one wheel in the air, its yellow hay spilled in a heap. Beyond stand low cottages with thatched roofs, a door hanging from one hinge, a smashed window, and thin grey columns of smoke rise from behind the farther roofs.",
+   "light": "soft, dull, even daylight, a little hazy with smoke"
   },
   {
    "name": "Burning barns",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q107-r12",
+   "words": "The inside of a giant wooden barn on fire. Flames climb up the whole back wall between its black upright beams and run along the high roof beams like glowing ropes, sparks drifting down, daylight showing through holes burnt in the roof. In front of the fire stand a loaded hay wagon with smoking hay, a tall ladder, a heap of stolen goods, trunks, clocks and copper pots, and wooden stalls along both sides, still dark and whole.",
+   "light": "strong orange firelight from the back wall and the roof beams, the stalls and goods dark before it"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Smashed pumpkin field",
     "Broken village fence"
    ],
-   "after": "The scarecrow hangs thin and limp on its pole, its shirt open, and the box is gone."
+   "after": "The scarecrow hangs thin and limp on its pole, its shirt open, and the box is gone.",
+   "picture": "q107-c1-1",
+   "words": {
+    "title": "A fat scarecrow on a pole, one and a half times as high as a grown person.",
+    "before": "a scarecrow on a wooden pole with a crossbar for its arms, with a round sack for a head, stitched eyes and mouth, a torn straw hat and straw for hands. Its checked red shirt is stretched to bursting over an enormous round belly stuffed with straw, and between two of its buttons the corner of a small box sticks out.",
+    "after": "the same scarecrow on the same pole with the same sack head and straw hat, now thin and limp, its checked red shirt hanging open and empty over a few last straws, a heap of yellow straw at the foot of the pole, and no box."
+   },
+   "height": 1.6
   },
   {
    "name": "Farmer with a pan",
@@ -225,7 +238,14 @@
     "Cider cellar"
    ],
    "after": "He lies in the wheelbarrow with his knees up, his wrists bound to its handles with his own scarf, looking ashamed.",
-   "classic": "tied up in a wheelbarrow"
+   "classic": "tied up in a wheelbarrow",
+   "picture": "q107-c1-2",
+   "words": {
+    "title": "A man in a watchman's coat in a wheelbarrow.",
+    "before": "a stout, grown human man with a round red face, a brown moustache and a bald head, in a long dark blue village watchman's coat with brass buttons and a yellow scarf, a lantern at his belt, sitting comfortably in a big wooden wheelbarrow and counting gold coins from one hand into the other with a sly, happy smile.",
+    "after": "the same man with the same face, moustache and blue coat, lying on his back in the same wheelbarrow with his knees up, his two wrists bound to its two handles with his own yellow scarf, his eyes turned down in shame. The coins are gone."
+   },
+   "height": null
   },
   {
    "name": "Ogre's splintered club",
@@ -455,7 +475,14 @@
     "Village pond",
     "Broken village fence"
    ],
-   "after": "The sail lies in two halves with a clear way between them."
+   "after": "The sail lies in two halves with a clear way between them.",
+   "picture": "q107-w1",
+   "words": {
+    "title": "A huge fallen windmill sail, one and a half times as high as a grown person.",
+    "before": "One huge windmill sail standing on its long edge like a high fence, propped up by its own thick beam, which runs along it from the broken, splintered end at the far end to the tip at the near end. Behind the beam is a lattice of wooden bars, higher than a person, with torn, dirty white canvas stretched over it and hanging down to the ground, so that there is no gap to slip through.",
+    "after": "The same mill sail broken in two in the middle: the far half and the near half still stand on the same line, each with its piece of the thick beam, its bars and its torn canvas, the broken ends jagged and pale. Between them is an open gap, wide enough for a person to walk through."
+   },
+   "height": 1.6
   }
  ]
 }

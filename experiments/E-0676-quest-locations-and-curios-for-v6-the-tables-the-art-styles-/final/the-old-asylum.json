@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q068-r12",
+   "words": "A great hall in an old asylum, split open from the floor to the roof. One gigantic purple tentacle, thicker than an oak, with pale round suckers, has burst up through the back of the hall, bends once under the vault and goes out through a huge ragged hole in the roof. Tall barred windows hang crooked in the cracked white walls, iron beds are pushed into heaps at both sides, and a broken staircase ends in the air.",
+   "light": "soft, pale daylight falling through the broken roof, cool green shade along the walls"
   }
  ],
  "curios": [
@@ -178,7 +181,14 @@
     "Bath hall",
     "Asylum gate"
    ],
-   "after": "The belts hang open, and the wheelchair is empty."
+   "after": "The belts hang open, and the wheelchair is empty.",
+   "picture": "q068-c1-1",
+   "words": {
+    "title": "An old wheelchair with a small box strapped into it, as high as a grown person's chest.",
+    "before": "an old wheelchair with a high wicker back, two big spoked wheels and worn wooden armrests. On its seat stands a small locked iron box, strapped in as tightly as a patient with three broad brown leather belts, one above the other, each with a big buckle and a little padlock.",
+    "after": "the same old wheelchair in the same place, its seat empty, the three leather belts hanging open and loose down both its sides."
+   },
+   "height": 0.85
   },
   {
    "name": "Man without a memory",
@@ -204,7 +214,14 @@
     "Hospital ward"
    ],
    "after": "He sits up straight on the stool with a proud smile and holds the sword up high.",
-   "classic": "stranger who lost all memory"
+   "classic": "stranger who lost all memory",
+   "picture": "q068-c1-2",
+   "words": {
+    "title": "An elf man on a stool with a sword.",
+    "before": "a handsome grown elf man with long black hair and pointed ears, a clean white bandage around his forehead, in a long plain grey patient's shirt and grey trousers, sitting on a low wooden stool. A fine sword with a golden crest on its hilt lies across his knees, and he bends over it, one hand at his chin, puzzled and lost.",
+    "after": "the same man with the same face, hair, bandage and grey clothes, sitting up straight on the same stool with a proud smile, holding the same sword high above his head."
+   },
+   "height": null
   },
   {
    "name": "Quack doctor",
@@ -464,7 +481,14 @@
     "Exercise yard",
     "Corridor of cells"
    ],
-   "after": "The gate stands wide open, with no tentacles left on its bars."
+   "after": "The gate stands wide open, with no tentacles left on its bars.",
+   "picture": "q068-w1",
+   "words": {
+    "title": "An iron gate between two brick posts, wrapped in tentacles, almost twice as high as a grown person.",
+    "before": "Two square posts of dark red brick, each with a stone ball on top, one at the far end and one at the near end. A high double gate of black iron bars hangs between them, shut. Thick, shiny violet tentacles with pale suckers grow up out of the ground at the foot of the gate, wind in and out between all the bars and are knotted around the place where the two wings meet.",
+    "after": "The same two brick posts. Both wings of the iron gate stand wide open, each folded back against its own post, their black bars clean and bare, with no tentacle anywhere, and one looks straight through between the posts."
+   },
+   "height": 1.9
   }
  ]
 }

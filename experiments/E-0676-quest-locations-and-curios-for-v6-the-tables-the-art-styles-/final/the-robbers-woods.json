@@ -188,7 +188,20 @@
     "before": "a big birdhouse of weathered boards with a little pointed shingle roof, on top of a tall wooden pole that stands in four short wooden feet, together one and a half times as high as a person. The corner of a small black iron box sticks out of its round hole.",
     "after": "the same birdhouse on the same pole, without its roof, open at the top, its round hole empty and dark, and the little pointed roof lying at the foot of the pole."
    },
-   "height": 1.55
+   "height": 1.55,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Crafting",
+     "x": 0.53,
+     "y": 0.05
+    },
+    {
+     "skill": "Athletics",
+     "x": 0.45,
+     "y": 0.2
+    }
+   ]
   },
   {
    "name": "Noble outlaw",
@@ -221,7 +234,30 @@
     "before": "a handsome grown elf man with long blond hair and pointed ears, in a nobleman's green jacket with golden buttons and torn sleeves, brown trousers and high boots, sitting alone on a short, thick log with a sad look, a longbow lying across his knees.",
     "after": "the same man with the same face, hair and clothes, standing right in front of the same log with a bright smile, one hand on his heart, the longbow over his shoulder."
    },
-   "height": 0.82
+   "height": 0.82,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.35,
+     "y": 0.31,
+     "w": 0.03,
+     "h": 0.02,
+     "color": "#e8f0ff",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Leadership",
+     "x": 0.37,
+     "y": 0.26
+    },
+    {
+     "skill": "Artistry",
+     "x": 0.36,
+     "y": 0.24
+    }
+   ]
   },
   {
    "name": "Hare poacher",
@@ -488,9 +524,37 @@
     "people": "1",
     "title": "A narrow log bridge between two thick posts with a man on it, the man's head one and a half times as high as a grown person.",
     "before": "One long, narrow, round log, resting at knee height on two thick wooden posts, one at its far end and one at its near end. In the middle of the log stands a huge, broad, bearded man in a brown leather vest, his legs wide apart, laughing, and holds a long wooden staff crosswise in both hands to bar the way.",
-    "after": "The same log on the same two posts, now empty and free. The same man sits on the ground beside its far end, laughing and rubbing a red bump on his head, his staff lying next to him."
+    "after": "The same log on the same two posts, now empty and free. The same man, just as big as before, sits flat on the ground in front of the near post, his back leaning against that post, his legs stretched out before him, lower than the log, laughing and rubbing a red bump on his head. His staff lies on the ground beside his legs."
    },
-   "height": 1.9
+   "height": 1.9,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.48,
+     "y": 0.19,
+     "w": 0.03,
+     "h": 0.03,
+     "color": "#e8f4ff",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Melee",
+     "x": 0.2,
+     "y": 0.36
+    },
+    {
+     "skill": "Magic",
+     "x": 0.5,
+     "y": 0.68
+    },
+    {
+     "skill": "Alchemy",
+     "x": 0.3,
+     "y": 0.64
+    }
+   ]
   }
  ]
 }

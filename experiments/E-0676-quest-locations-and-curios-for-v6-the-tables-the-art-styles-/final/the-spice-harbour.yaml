@@ -54,6 +54,9 @@ rooms:
   ground: Polished blue and white tiles
   cover: indoors
   holds: [fight, curio]
+  picture: q234-r10
+  words: "A high, cool hall with walls of blue and white tiles and a row of pointed arches. A row of brass scales, each as tall as a door, stands along the back, with round pans on chains, some heaped with red, orange or green spice. Behind them dark wooden shelves hold hundreds of black iron weights, from tiny ones to some as big as buckets, and full sacks with rolled-down edges, wooden scoops and small ladders stand between the scales."
+  light: "soft, cool daylight through carved wooden window screens, warm gleams on the brass"
 - name: Hall of spice hills
   concept: A gigantic domed hall with hills of loose spice as high as houses, one red, one yellow, one green and one black.
   ground: Smooth stone with drifts of spice
@@ -64,6 +67,9 @@ rooms:
   ground: White marble slabs
   cover: outdoors
   holds: [fight, boss]
+  picture: q234-r12
+  words: "The end of a white quay with one enormous ship lying behind it, its side of dark red wood high as a palace. At its bow rises a giant golden cat with a raised paw, a jewelled collar and green glass eyes, as high as a tower. Three masts with folded golden sails stand above it, silk flags and lanterns hang along its railing, and bales, spice sacks and amphoras are stacked at the foot of its broad wooden gangway."
+  light: "clear, even daylight, golden gleams on the great cat and the sails"
 curios:
 - name: Captain who loves lies
   concept: A jolly old catfolk captain on a barrel, holding out an open purse that overflows with gold coins as the prize for the best story.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Yellow spice mill, Spice weighing hall]
   after: The heap has a deep hole in its side, and the box is gone.
+  picture: q234-c1-1
+  words: {title: "A heap of yellow spice on a low table, chest-high to a grown person.", before: "a low, round wooden table with short carved legs, on which lies a high, smooth, pointed heap of strong yellow spice powder, like a little mountain. A small iron box with a big lock sticks halfway out of the side of the heap at the front, dusted with yellow.", after: "the same heap of yellow spice on the same low table, a deep, crumbling, empty hole in its side at the front, some yellow powder slid down onto the table, and no box anywhere."}
 - name: Dock worker with backache
   concept: A muscular dragonkin man bent over double beside a heavy sack, one hand on his sore back, unable to stand up straight.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: [Spice weighing hall, Painted boat steps]
   after: The wooden stand is empty, with the broken chain hanging down from it.
+  picture: q234-c1-2
+  words: {title: "A golden anchor on a wooden stand, chest-high to a grown person.", before: "a finely made ship's anchor of shining gold with a red jewel in its ring, as high as a person's chest, standing upright in a low, dark wooden stand with a notch that holds its two arms. A thick iron chain is wound twice around the anchor and fastened with both ends to the sides of the stand.", after: "the same low, dark wooden stand with its empty notch, one half of the broken iron chain hanging down from each of its sides, and no anchor and no gold anywhere."}
 - name: Coffee sacks around a fire
   concept: Four fat coffee sacks set out like seats around a small fire, with a flat iron pan of roasting beans over it.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Under the quay arches, Spice weighing hall, Sunny stone quay]
   after: All the cats sit in a long row beside the way, looking a little offended, and the way is free.
+  picture: q234-w1
+  words: {title: "A high wall of fat sleeping cats, one and a half times as high as a grown person.", before: "Dozens of very fat, furry grown cats, ginger, grey, black, white and spotted, all asleep with shut eyes, lying on top of each other and close against each other in one long, high, soft wall from its far end to its near end, paws and tails hanging down everywhere. There is no gap between them.", after: "The same fat cats, ginger, grey, black, white and spotted, awake, all sitting upright on the ground in one long, straight, single row that leads away from the heroes along the far side only, looking offended, their tails around their paws, each cat touching the next. The whole way beside them is empty and free."}

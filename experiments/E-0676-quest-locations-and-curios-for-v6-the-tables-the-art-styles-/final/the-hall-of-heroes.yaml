@@ -67,6 +67,9 @@ rooms:
   ground: Dark blue stone
   cover: outdoors
   holds: [fight, boss]
+  picture: q310-r12
+  words: "An enormous golden throne stands at the top of high, wide steps, its back carved like a great shield with rays, tall enough for a giant. On each side of the steps sits a stone wolf as big as a house, grey and stern, with golden eyes. Round golden shields hang on dark blue pillars around it. Behind the throne wide green ribbons of northern lights hang in the dark blue night sky, painted as a solid part of the picture."
+  light: "soft green light from the sky, a warm gleam on the golden throne"
 curios:
 - name: Boar with golden bristles
   concept: A giant boar lying on its side, comfortable and half asleep, its whole back covered with bristles of real gold.
@@ -86,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Endless cloak hall, "Heroes' sleeping hall"]
   after: He snores on in his armchair, his boots resting on a fat red cushion.
+  picture: q310-c1-1
+  words: {title: "A giant sleeping hero in an armchair, higher than a grown person even while he sits.", before: "a giant, broad, bearded grown man with grey plaits, a winged golden helmet, ring mail and a blue cloak, sunk back in a wide golden armchair and snoring with his mouth open, his hands folded on his belly. Both his big fur boots rest on a small locked iron box, which stands in front of the chair like a footstool.", after: "the same man with the same face, helmet and clothes, still snoring in the same golden armchair in the same way, his boots now resting on a fat red velvet cushion with golden tassels, and no box anywhere."}
 - name: Yawning champion
   concept: A strong grey-haired woman with an eyepatch, sitting on a bench with her bag packed, bored to tears and waving hopefully at the squad.
   kind: person
@@ -105,6 +110,8 @@ curios:
   holds: [captive]
   rooms: [Gate of golden spears, Endless cloak hall]
   after: He kneels with roped hands, the painted scar smeared over his face, his helmet jammed on backwards and the medals in a heap before him.
+  picture: q310-c1-2
+  words: {title: "A dragonkin man in spotless armour, stuffing medals into his boots.", before: "a grown, lean dragonkin man with a green-scaled dragon's head, two short horns and a scaled tail, in spotless, mirror-polished new armour, a red scar painted on his cheek with thick paint. He crouches on one knee, looks shiftily over his shoulder and stuffs a handful of golden medals into the top of his boot, more medals hanging out of the other boot. A shiny helmet lies beside him.", after: "the same man with the same green head and armour, kneeling with a sour face, his wrists tied together in front of him with thick rope, the painted scar smeared all over his cheek, the shiny helmet jammed on his head back to front. The golden medals lie in a small heap before his knees."}
 - name: Piece of the rainbow
   concept: A broken-off block of solid rainbow, as high as a person's chest, glowing in seven stripes.
   kind: thing
@@ -189,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Foot of the rainbow bridge, Endless cloak hall, Raven tower]
   after: She bows her head and holds the golden gate wide open.
+  picture: q310-w1
+  words: {title: "A winged woman in front of a closed golden gate, the gate nearly twice as high as a grown person.", before: "A high, closed golden gate with fine bars and carved leaves between two golden pillars, one at its far end and one at its near end. In front of its middle stands a tall, upright grown woman with long silver hair, a silver breastplate and a long white dress, two great white feathered wings spread wide from her back, so that they reach from pillar to pillar. She faces the heroes sternly and holds up one flat hand.", after: "The same two golden pillars with the gate swung wide open away from the heroes, its wing still hanging on the far pillar, the way between them free. The same woman with the same face, hair and clothes stands upright beside the far pillar, her wings folded on her back, one hand on the open gate, her head bowed with a gentle smile."}

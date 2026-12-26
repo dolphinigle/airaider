@@ -52,7 +52,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q166-r5",
+   "words": "A long, low, dark brick vault with a row of eight tiny stone cells along its back wall. Each has a low arched opening with an iron grating, and in each there is just room for a narrow bed of yellow straw, a clay jug and a nail in the wall for a helmet. Scratched pictures of fighters and lions cover the stone between the cells, and thick grey arches hold up the vault.",
+   "light": "two small torches between the cells, the ends of the vault in deep brown shade"
   },
   {
    "name": "Barley kitchen",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q166-r12",
+   "words": "A round arena of old yellow stone. Behind the sand a high, smooth wall with faded red paint curves around, with one big barred gate in its middle, and above it broken rows of stone seats rise like stairs, tier upon tier, up to a ring of half-fallen arches against the sky. Grass, poppies and small fig trees grow between the seats, a stone emperor without a head stands in the box of honour.",
+   "light": "even, mild daylight, soft shade under the ring of arches"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Fighters' sickroom"
    ],
    "after": "She stands before the bench with her helmet under her arm, a broad smile and her sword held high.",
-   "classic": "gladiator"
+   "classic": "gladiator",
+   "picture": "q166-c1-1",
+   "words": {
+    "title": "A dragonkin woman on a bench.",
+    "before": "a grown, muscular dragonkin woman with a woman's face, two short red horns, dark red scales on her arms, a scaled red tail and short copper hair, in a gladiator's brown leather armour with a skirt of straps and high sandals, sitting on a low stone bench. A white bandage is wound around one shoulder, a bronze helmet with a red crest lies in her lap, and she looks up tiredly, asking for help.",
+    "after": "the same woman with the same face, horns, scales and armour, standing upright in front of the same bench with a broad smile, the bronze helmet under one arm, a short sword held high in her other hand, the same white bandage around her shoulder."
+   },
+   "height": null
   },
   {
    "name": "Arena boss",
@@ -226,7 +239,14 @@
     "Beast lift tunnel",
     "Cracked cold bath"
    ],
-   "after": "It lies there purring with its chin on its paws, and the box is gone."
+   "after": "It lies there purring with its chin on its paws, and the box is gone.",
+   "picture": "q166-c1-2",
+   "words": {
+    "title": "An old lion lying down, waist-high to a grown person.",
+    "before": "a big old lion with a shaggy, grey mane, a few scars and tired golden eyes, lying on its belly like a statue, its head raised. Between its two heavy front paws it guards a small treasure box of polished gold.",
+    "after": "the same old grey-maned lion in the same place, its chin resting on its crossed front paws, its eyes closed in comfort, purring with a small smile, and no golden box anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Silver rose bush",
@@ -453,7 +473,14 @@
     "Fighters' small cells",
     "Fighters' sickroom"
    ],
-   "after": "The middle shields lie on the ground, and there is a wide gap in the wall."
+   "after": "The middle shields lie on the ground, and there is a wide gap in the wall.",
+   "picture": "q166-w1",
+   "words": {
+    "title": "A wall of rusty shields between two pillars, nearly twice as high as a grown person.",
+    "before": "Two round, worn stone pillars, one at the far end and one at the near end. Between them a high wall is made of dozens of old, rusty, dented shields, round ones and square ones, overlapping like scales and nailed together with big iron nails, up to the tops of the pillars, without a gap.",
+    "after": "The same two stone pillars with the same rusty shields still fixed to each of them, one part of the wall at the far end and one at the near end. The middle shields have fallen and lie in a flat pile at the foot of the far part, and a wide gap down to the ground is open between the two parts."
+   },
+   "height": 1.85
   }
  ]
 }

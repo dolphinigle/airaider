@@ -7,6 +7,9 @@ rooms:
   ground: Grassy paving stones
   cover: outdoors
   holds: [fight, curio]
+  picture: q316-r1
+  words: "The giant curved outer wall of an old colosseum fills the back, three floors of round arches one above another, built of pale yellow stone. A third of it has fallen in, so that its broken edge goes down like a stair, and big blocks with carved leaves lie in the grass at its foot. The orcs have hung long torn red flags in the gaps, and wooden ladders and scaffolds are tied to the columns. Bushes grow in the upper arches."
+  light: "warm, even daylight on the old stone, soft dark shade inside the arches"
 - name: Grill stalls in arches
   concept: A row of old arches turned into orcs' food stalls, with smoking grills, red awnings and heaps of clean bones.
   ground: Greasy cobblestones
@@ -64,6 +67,9 @@ rooms:
   ground: Old purple mosaic
   cover: half covered
   holds: [fight, boss]
+  picture: q316-r12
+  words: "The emperor's old place of honour in the colosseum: in the middle of a half circle of white marble columns stands a cracked golden throne, one arm and half its back mended with giant tusks, ropes and spotted hides. Above it a huge torn purple sail hangs from wooden masts and shades everything. Broken marble eagles stand on both sides, and far behind the columns rise the empty stone rows of the great round arena."
+  light: "soft daylight, coloured violet by the torn sail"
 curios:
 - name: Sieve of arena sand
   concept: A big wooden sieve on legs over a heap of red sand, gold coins shining in it that people threw to the fighters.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Broken outer arches, Red sand store]
   after: The visor stands open, and the helmet is empty.
+  picture: q316-c1-1
+  words: {title: "A giant's gladiator helmet, chest-high to a grown person.", before: "an enormous old gladiator helmet of rusty bronze, made for a giant, standing upright on its neck edge, as high as a person's chest, with a wide brim and a tall crest of worn red bristles. Its big visor of thick bars is shut, and behind the bars one sees a small locked iron box inside the empty helmet.", after: "the same helmet in the same place with the same red crest. Its barred visor is folded up under the brim on its hinges, and the inside of the helmet is dark and empty."}
 - name: Gladiator on a chain
   concept: An orc man in old gladiator's armour, a withered winner's wreath on his head, sitting on a broken column with one ankle chained to it.
   kind: person
@@ -120,6 +128,8 @@ curios:
   holds: [goods]
   rooms: [Highest stone seats, Broken outer arches]
   after: The grill is bare over cold ashes.
+  picture: q316-c1-2
+  words: {title: "A long iron grill full of meat skewers, waist-high to a grown person.", before: "a long, black iron grill like a narrow trough on four iron legs, red glowing coals in it, and across it a hundred wooden skewers in neat rows, close side by side, with brown, juicy pieces of roasted meat, red peppers and onions, a little steam rising from them.", after: "the same long iron grill on its four legs in the same place, without one skewer; only cold, light grey ashes lie in the trough."}
 - name: Emperor's golden thumb
   concept: The big marble hand of an emperor on a stone block, its thumb of solid gold pointing down.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Broken outer arches, Highest stone seats]
   after: The gate behind him stands wide open, and he salutes from his stool.
+  picture: q316-w1
+  words: {title: "An orc man on a stool in front of a barred gate, the gate nearly twice as high as a grown person.", before: "A closed gate of thick iron bars between two old yellow stone pillars, one at its far end and one at its near end, filling the whole way. In front of its middle a broad, green-skinned grown orc man with small tusks and a black topknot, in leather trousers and one iron shoulder plate, sits upright on a three-legged stool, facing the heroes, and proudly points with his thumb at a long, pale old scar across his bare chest.", after: "The same two yellow pillars with the iron gate swung wide open away from the heroes, its wing hanging on the far pillar, the way between them free. The same man with the same face, topknot and scar sits upright on the same stool close beside the near pillar and salutes with a grin, his hand at his forehead."}

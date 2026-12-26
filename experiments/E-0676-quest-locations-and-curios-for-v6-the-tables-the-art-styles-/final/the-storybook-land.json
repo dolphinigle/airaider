@@ -22,7 +22,10 @@
     "fight",
     "curio"
    ],
-   "classic": "paper land"
+   "classic": "paper land",
+   "picture": "q340-r2",
+   "words": "A landscape built only of cut and folded paper, like the inside of a pop-up book. Round hills of green and yellow paper stand one layer behind another, each with a clean white cut edge. Small paper fir trees with folded branches and a paper mill with a paper wheel stand on them, and a folded white castle with blue paper roofs sits far away on the last hill. Two round white paper clouds hang on threads from thin paper poles.",
+   "light": "soft, even daylight, thin clean shade between the paper layers"
   },
   {
    "name": "Pop-up forest",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q340-r12",
+   "words": "A high hall folded completely out of golden paper: its walls are pleated like a fan, its columns are rolled tubes of card, and its ceiling is a star of a hundred sharp folds. At the back, on three steps of red card, stands a throne whose high back is a wide open paper fan in red and gold. Long red paper banners with cut-out patterns hang between the columns, and paper lanterns above them.",
+   "light": "warm glow from the paper lanterns, crisp soft shade in every fold"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Paper hills",
     "Open first page"
    ],
-   "after": "The paper gate is folded open, and nothing stands behind it."
+   "after": "The paper gate is folded open, and nothing stands behind it.",
+   "picture": "q340-c1-1",
+   "words": {
+    "title": "A small castle made of paper, waist-high to a grown person.",
+    "before": "a castle made of folded white and blue card, as high as a person's waist, standing on a flat card base, with four small towers, tiny cut-out windows and many little coloured paper tabs with round ends sticking out of its walls and its base to be pulled. Behind the paper bars of its closed front gate shines a small iron treasure box with a golden lock.",
+    "after": "the same paper castle on the same card base with the same coloured tabs. The paper gate with its bars is folded down flat in front of it like a drawbridge, and behind it one sees only an empty little paper court."
+   },
+   "height": 0.7
   },
   {
    "name": "Woman without colours",
@@ -278,7 +291,14 @@
     "Paper hills",
     "Inside a painting"
    ],
-   "after": "The mound of earth has a deep round hole in its middle, and the turnip is gone."
+   "after": "The mound of earth has a deep round hole in its middle, and the turnip is gone.",
+   "picture": "q340-c1-2",
+   "words": {
+    "title": "A giant turnip in a mound of earth, higher than a grown person with its leaves.",
+    "before": "a wide, round mound of loose brown earth, and stuck in its middle a turnip as big as a cart, of which only the round, shiny purple top looks out, with a bunch of huge green leaves on it that stand up higher than a person.",
+    "after": "the same wide mound of brown earth in the same place, with a big, deep, round, dark hole in its middle, crumbs of earth around its rim, and no turnip and no leaves."
+   },
+   "height": 1.5
   },
   {
    "name": "Glass slipper",
@@ -458,7 +478,14 @@
     "Crumpled paper cave",
     "Pop-up forest"
    ],
-   "after": "The book stands open, with an archway cut right through its pages."
+   "after": "The book stands open, with an archway cut right through its pages.",
+   "picture": "q340-w1",
+   "words": {
+    "title": "A giant closed book standing upright, twice as high as a grown person.",
+    "before": "A giant, thick, closed book, twice as high as a person, standing upright on its lower edge like a wall, its round back with golden bands at the far end and its white page edges at the near end. Its cover of dark red leather with golden corners and a big golden tree on it faces the heroes, and a heavy iron clasp with a keyhole holds the book shut at the near end.",
+    "after": "The same giant book standing upright in the same slanting place. Its red cover is swung wide open around its back at the far end, the iron clasp hanging loose on it. The thick block of white pages still stands there, and a tall round archway is cut through the middle of all of them and through the back cover, higher than a person, so that one looks through to the other side."
+   },
+   "height": 2.1
   }
  ]
 }

@@ -12,6 +12,9 @@ rooms:
   ground: Wide roped planks
   cover: outdoors
   holds: [fight, curio]
+  picture: q305-r2
+  words: "Two steep white icebergs as high as houses, blue in their cracks, rise at both sides of the picture, and a channel of dark, calm sea lies between them. Behind the broad plank floor a long walkway on floating barrels winds away over the dark water to the far iceberg, where a stair is cut into the ice. Rope railings hang from poles with small faded red flags, and drifting floes lie further out."
+  light: "pale, cold, even daylight, blue shade in the cracks of the ice"
 - name: Iceberg arch
   concept: A white iceberg with an arch melted through its middle, tall enough for a ship to sail under.
   ground: Flat snowy ice
@@ -62,6 +65,9 @@ rooms:
   ground: A broad flat ice floe
   cover: outdoors
   holds: [fight, boss]
+  picture: q305-r12
+  words: "One iceberg as high as a mountain, clear and deep blue like glass, fills the whole back of the picture. Frozen inside it lies the skeleton of a giant sea serpent, coiled in three great loops, with hundreds of white ribs and a long skull with dagger teeth close to the front. White snow caps the iceberg, sharp blue ridges run down its sides, and smaller white floes float on the dark sea around it."
+  light: "cold, even daylight, a soft blue glow from inside the clear ice"
 curios:
 - name: Walrus with golden tusks
   concept: A fat walrus dozing on its belly, heavy caps of solid gold on both its long tusks.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Iceberg harbour, Walkway between icebergs]
   after: The cod lies on the sledge with its mouth wide open and empty.
+  picture: q305-c1-1
+  words: {title: "A cod as long as a grown person on a low sledge, thigh-high.", before: "a giant, fat, grey-green spotted cod, as long as a person, lying on its belly on a low wooden sledge with two runners. Its big round mouth is open at the front, and the corner of a small iron box looks out from between its thick lips.", after: "the same cod on the same sledge, its mouth gaping wide open, round, dark and empty, with no box anywhere."}
 - name: Sailor with white flag
   concept: A catfolk woman in a sailor's striped shirt, sitting on her upturned rowing boat and holding up an oar with a white flag.
   kind: person
@@ -121,6 +129,8 @@ curios:
   rooms: ["Seal hunters' camp", Iceberg tunnel]
   after: The small round boat is empty.
   classic: hides
+  picture: q305-c1-2
+  words: {title: "A small round hide boat heaped with furs, hip-high to a grown person.", before: "a small, round, bowl-shaped boat of brown hide stretched over bent wooden ribs, standing flat on the ground and heaped high over its rim with thick, soft seal furs, silver-grey with dark spots and a silky shine.", after: "the same small round boat in the same place, quite empty, so that one looks over its rim at the bare wooden ribs and the brown hide inside."}
 - name: Silver harpoon
   concept: A silver harpoon with big blue jewels all along its shaft, stuck deep in a block of ice.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Walkway between icebergs, Iceberg tunnel, Field of ice slabs]
   after: There is a wide gap in the middle of the wave, with low heaps of broken blue ice beside it.
+  picture: q305-w1
+  words: {title: "A frozen sea wave, nearly twice as high as a grown person.", before: "A great sea wave of blue-green ice, frozen solid at the moment when it curled over, its thick foot flat on the ground and its foaming white crest hanging over towards the heroes in frozen drops. It reaches without a gap from its far end to its near end. Silver fish and a broken wooden oar are stuck inside the clear ice.", after: "The far part and the near part of the same frozen wave, both still curling over with the same white crest, the oar stuck in the near one. The middle is broken out from the ground to the crest, a gap wide enough to walk through, with low heaps of broken blue ice against the foot of each part."}

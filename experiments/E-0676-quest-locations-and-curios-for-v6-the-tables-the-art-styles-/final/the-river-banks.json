@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q014-r4",
+   "words": "A wild river rushes from side to side behind a broad, flat shelf of natural grey rock, white with foam between round black boulders. One whole tree trunk, stripped of its bark and as thick as a barrel, has been jammed slantwise across the boulders by some flood, with torn branches and yellow reeds caught on it. Steep banks with alders and willows rise behind the water.",
+   "light": "soft, cool daylight, fine white spray in the air over the water"
   },
   {
    "name": "Flattened reeds",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q014-r12",
+   "words": "One huge dead tree stands on a flat, sandy river island, its bare grey branches spread wide like open hands and filling the upper half of the picture. From all of them hang the long, pale, papery shed skins of giant snakes, some reaching almost to the ground like torn curtains. Its thick roots curl over the sand in loops, broken eggshells lie between them, and slow brown water with reed beds flows behind.",
+   "light": "soft, even, slightly misty daylight, pale shine through the thin skins"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Flattened reeds",
     "Drowned trees"
    ],
-   "after": "The rowing boat is empty, with a few last drops running out of it."
+   "after": "The rowing boat is empty, with a few last drops running out of it.",
+   "picture": "q014-c1-1",
+   "words": {
+    "title": "An old rowing boat on two blocks, waist-high to a grown person.",
+    "before": "an old, weathered green rowing boat standing level on two thick wooden blocks, filled to the rim with muddy brown water. Dozens of fat, shiny black leeches swim in the water and crawl over the rim, and a small locked wooden box with iron bands sticks half out of the water in the middle.",
+    "after": "the same green rowing boat on the same two blocks, empty, so that one sees its wet bare wooden inside and the two benches, a round plug hole low in its side with a few last drops falling from it, and no leech and no box."
+   },
+   "height": 0.65
   },
   {
    "name": "Soaked knight",
@@ -301,7 +314,14 @@
     "Rapids",
     "Fish bone beach"
    ],
-   "after": "It sits there turning a round grey pebble in its paws, just as happy."
+   "after": "It sits there turning a round grey pebble in its paws, just as happy.",
+   "picture": "q014-c1-2",
+   "words": {
+    "title": "A sitting otter as high as a grown person.",
+    "before": "a huge grown brown otter with a cream-coloured throat, as big as a person, sitting upright on its hind legs and its thick tail, its fur wet and glossy. It holds a shimmering white pearl as big as an apple in both front paws in front of its chest and looks at it lovingly.",
+    "after": "the same otter sitting upright in the same place, holding a plain, round, dull grey pebble of the same size in both front paws and looking at it just as happily, and no pearl anywhere."
+   },
+   "height": 1.0
   },
   {
    "name": "Bed of wood shavings",
@@ -455,7 +475,14 @@
     "Clay bank",
     "Rapids"
    ],
-   "after": "There is a wide gap in the middle of the wall, with sticks and mud on both sides."
+   "after": "There is a wide gap in the middle of the wall, with sticks and mud on both sides.",
+   "picture": "q014-w1",
+   "words": {
+    "title": "A wall of gnawed sticks and mud, one and a half times as high as a grown person.",
+    "before": "One long, high, thick wall, unbroken from its far end to its near end, built of hundreds of crossed sticks and thin logs, their ends gnawed to pale yellow points, and plastered in between with wet dark brown mud. A few sticks stand out of its top like hairs, green water weed hangs from them.",
+    "after": "The same wall of sticks and mud with a wide gap broken through its middle down to the ground, one part still standing at the far end and one at the near end, their broken sides full of sticking-out twigs, a little mud and a few loose sticks at the foot of each part, and the way between them free."
+   },
+   "height": 1.5
   }
  ]
 }

@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q246-r6",
+   "words": "A high, dim room whose back wall is almost filled by one enormous round clock of brass, turned green at its edges. Around its rim run painted moons from a thin sickle to a full silver disc, and seven long brass hands of different shapes stand still, pointing in all directions. Big toothed wheels show behind a gap in its face, tall shelves of dusty rolled charts lean at both sides, and cobwebs hang from the roof beams.",
+   "light": "dim blue light from a high side window, a dull warm gleam on the old brass"
   },
   {
    "name": "Day sleepers' bedroom",
@@ -122,7 +125,10 @@
     "fight",
     "boss"
    ],
-   "classic": "observatory with a telescope"
+   "classic": "observatory with a telescope",
+   "picture": "q246-r12",
+   "words": "A round hall under a cracked dome of grey-green copper. A brass telescope as long as a ship, with many rings and little wheels, rises slantwise on a massive iron stand at the back and points out through a wide gap in the dome at the open sky. Curved stairs and a narrow gallery with an iron railing run around the wall, star pictures in faded gold cover the inside of the dome, and ivy creeps in through the cracks.",
+   "light": "soft, even daylight through the gap in the dome, dim copper-green shade along the walls"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Star map room"
    ],
    "after": "The stars form a lion, the bars in the middle stand open and the box is gone.",
-   "classic": "star map puzzle"
+   "classic": "star map puzzle",
+   "picture": "q246-c1-1",
+   "words": {
+    "title": "A standing stone disc with golden stars, half as high again as a grown person.",
+    "before": "a thick, round disc of dark blue stone, standing upright on a low stone foot, half as high again as a person. Three broad rings are cut into it, one inside the other, with many small golden stars scattered on them without any order. In its middle is a small square hole behind iron bars, and in it a small locked box.",
+    "after": "the same stone disc on the same foot. Its golden stars now stand together as the clear picture of a leaping lion, joined by thin golden lines around the middle, the little iron bars are swung open and the square hole is empty."
+   },
+   "height": 1.5
   },
   {
    "name": "Knight covered in owls",
@@ -225,7 +238,14 @@
     "Hall of star signs",
     "Moon clock room"
    ],
-   "after": "She sits stuck between the brass rings, her hands roped together and her face sour."
+   "after": "She sits stuck between the brass rings, her hands roped together and her face sour.",
+   "picture": "q246-c1-2",
+   "words": {
+    "title": "A masked dragonkin woman at a globe of brass rings.",
+    "before": "a grown dragonkin woman with a human face, two curved black horns, long black hair and a slim dark red tail, a black mask over her eyes, in a tight grey thief's jacket and trousers, a bulging sack on her back. She leans with her head and both arms deep into a big globe made of open brass rings on a brass foot, as high as she is, and grabs the golden ball in its middle.",
+    "after": "the same woman with the same horns, hair and clothes, stuck up to her waist inside the same globe, its brass rings closed tightly around her, her face sour, the mask hanging around her neck, her wrists tied together with rope in front of her, the golden ball above her head and the sack on the ground beside the foot."
+   },
+   "height": null
   },
   {
    "name": "Fallen star",
@@ -453,7 +473,14 @@
     "Moon clock room",
     "Mirror store"
    ],
-   "after": "The staircase lies there in two pieces, with a wide gap between them."
+   "after": "The staircase lies there in two pieces, with a wide gap between them.",
+   "picture": "q246-w1",
+   "words": {
+    "title": "An iron spiral staircase lying on its side, half as high again as a grown person.",
+    "before": "A long spiral staircase of black, rusty iron that has fallen over and lies on its side from the far end to the near end like a giant corkscrew: one thick round iron pole in the middle, with wedge-shaped iron steps winding around it, and a thin twisted handrail. It is half as high again as a person, and its steps stick up and down so closely that nobody could climb through.",
+    "after": "The same iron staircase cut in two in the middle. The far half and the near half still lie on their sides on the same line, their cut ends jagged, with a wide open gap between them."
+   },
+   "height": 1.5
   }
  ]
 }

@@ -23,6 +23,9 @@ rooms:
   ground: Trampled sawdust
   cover: outdoors
   holds: [fight, curio]
+  picture: q231-r4
+  words: "A row of open food stalls between dark forest trees, side by side behind a floor of sawdust. They have striped awnings in red and yellow and are crammed with smoking iron grills full of skewers, steaming copper pots, towers of bamboo steamers, strings of sausages, golden round breads and bowls of red sauce. Dozens of round yellow paper lanterns with painted cat faces hang on ropes from stall to stall, and low stools stand along the counters."
+  light: "even, soft daylight under the trees, the warm yellow glow of the lanterns in the drifting smoke"
 - name: Bridge of little shops
   concept: A covered wooden bridge over a dark forest stream, with a tiny lit shop in every one of its windows.
   ground: A flat grassy bank
@@ -65,6 +68,9 @@ rooms:
   ground: Deep red and gold carpets
   cover: indoors
   holds: [fight, boss]
+  picture: q231-r12
+  words: "The inside of a vast tent of black and gold striped silk. In its middle stands a pair of golden scales as high as a tree, held up by a golden statue of a cat, their pans heaped with coins and jewels. Behind it the walls are made of thousands of tiny wooden drawers with brass locks, reaching up into the dark. Fat silk cushions and a low desk with an abacus lie at the foot of the scales."
+  light: "low, golden light from hanging brass lamps, the silk roof in black shade"
 curios:
 - name: Crooked fortune teller
   concept: A big bowl heaped with gold coins on a small table, a sly dragonkin fortune teller behind it, holding out cards for a game.
@@ -85,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: [Smoky food street, Shadow theatre, Path of red lanterns]
   after: A rope ring lies around the empty prize stand, and the box is gone.
+  picture: q231-c1-1
+  words: {title: "A low striped game table with pegs and a box, waist-high to a grown person.", before: "a low, slanting wooden table painted with red and white stripes, on four short legs. Rows of short wooden pegs stand on it, with a few rope rings lying around some of them, and at the back, in the middle, a small locked box with golden corners stands on a little round golden stand as the first prize.", after: "the same striped table with the same rows of pegs in the same place, one rope ring lying neatly around the little round golden stand at the back, which is empty, and no box anywhere."}
 - name: Sword for hire
   concept: A strong orc woman with a sword on her back, yawning on a crate beside a sign with a sword and a coin.
   kind: person
@@ -104,6 +112,8 @@ curios:
   rooms: [Street of silk tents, Shadow theatre]
   after: He sits on the barrel and sulks, his hands caught in his own two sleeves, which are knotted tightly together.
   classic: pickpocket
+  picture: q231-c1-2
+  words: {title: "A slim man with very long sleeves on a barrel.", before: "a slim, clean-shaven grown human man with olive skin, black hair in a topknot and a sly grin, in a green silk robe whose very long, wide sleeves hang down to the ground, sitting on a wooden barrel. With one hand he pulls a red purse out of the other sleeve; more purses, brown and blue, bulge in the sleeves and lie in his lap.", after: "the same man with the same face, topknot and green robe on the same barrel, sulking with his lower lip pushed out, his two long sleeves pulled over his hands and tied to each other in one big, tight knot in front of his chest, so that his hands are caught inside, and no purse anywhere."}
 - name: Lantern fruit tree
   concept: A small tree in a wooden tub, with round orange fruits that glow from inside like paper lanterns.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Bridge of little shops, Shops in the trees, Smoky food street]
   after: The tent stands upright again, open at the front and at the back, and the way leads straight through it.
+  picture: q231-w1
+  words: {title: "A big striped tent fallen in a heap, a third higher than a grown person.", before: "A big tent of blue and white striped silk that has fallen down and lies in one long, high, crumpled heap from its far end to its near end, with broken wooden poles sticking out of it at every angle, tangled ropes and a golden ball from its top hanging down on one side. It is higher than a person and has no way through.", after: "The same blue and white striped tent standing upright again on its mended poles, with its golden ball on top and tight ropes to pegs in the ground, higher than before. Its front and its back are both wide open, the cloth tied back at the far side and at the near side, so that one looks and walks straight through its empty inside."}

@@ -7,6 +7,9 @@ rooms:
   ground: A hard gravel road
   cover: outdoors
   holds: [fight, curio]
+  picture: q088-r1
+  words: "A square, thick grey watchtower stands at the end of a mountain road, a little to the right of the middle, with narrow slits for windows and a wooden fighting gallery around its top. A stone eagle with half-open wings sits on a block at each side of its low, iron-bound door. Pine trees and mossy boulders stand on the slope behind it, a low broken wall runs off to the left, and beyond it rise blue-grey mountain ridges."
+  light: "soft, cool, even mountain daylight, grey shade at the foot of the tower"
 - name: Cliff wall top
   concept: The top of a long castle wall on the edge of a cliff, with square battlements and bare flagpoles.
   ground: Wide worn flagstones
@@ -63,6 +66,9 @@ rooms:
   ground: A paved cliff terrace
   cover: outdoors
   holds: [fight, boss]
+  picture: q088-r12
+  words: "The last and highest of all watchtowers, a massive round tower of black-grey stone on a cliff. Its whole top is carved as the head of one roaring beast, bigger than a house: two long curved horns against the sky, deep eye holes, small fires burning in them, a wide open mouth with stone fangs. Stone claws grip the wall below it. A steep stair leads up to its foot between smaller horned stone guards."
+  light: "soft, grey, even daylight, two small orange fires in the eyes of the beast"
 curios:
 - name: Drum full of gold
   concept: A big old army drum on a wooden stand, with gold coins shining through a small tear in its skin.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Cliff wall top, Stone thrower terrace]
   after: There is a square gap between the arrows in the barrel, and the box is gone.
+  picture: q088-c1-1
+  words: {title: "An open barrel packed with arrows, as high as a grown person's chest.", before: "an open oak barrel with iron hoops, packed full of arrows that stand upright close together, all their sharp steel points up, a glittering bed of hundreds of points above its rim. In the middle, sunk deep between the arrows, the lid of a small locked box shows, out of reach of any hand.", after: "the same barrel in the same place, still packed with the same upright arrows, a square, dark, empty gap in the middle of the points where the box was."}
 - name: Last guard at the post
   concept: A dragonkin guard in a ragged old uniform beside a flagpole full of scratched day marks, saluting the squad with pleading, tired eyes.
   kind: person
@@ -92,6 +100,8 @@ curios:
   rooms: [First watchtower, Signal flag tower]
   after: He leans on the flagpole and laughs with relief, his coat open and his hat waving in his hand.
   classic: last guard at the post
+  picture: q088-c1-2
+  words: {title: "A dragonkin guard beside a flagpole.", before: "a lean grown dragonkin man with a dragon's face, faded bronze scales and one chipped horn, in a ragged, patched old blue uniform coat buttoned up to his neck and an old three-cornered hat, standing stiffly beside a wooden flagpole with a torn little flag. The whole pole is covered with rows of small scratched strokes. He salutes, with tired, pleading eyes.", after: "the same man with the same bronze scales, chipped horn and ragged blue coat, leaning with his back against the same scratched flagpole and laughing with relief, his coat hanging open over a white shirt, waving his three-cornered hat in one hand."}
 - name: Pigeon post spy
   concept: An elf spy in a false moustache and a far too big guard's coat, sitting on a cage, tying a map to a pigeon's leg.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [First watchtower, Covered bridge, Arrow store]
   after: He stands at attention beside the door, which is wide open.
+  picture: q088-w1
+  words: {title: "A door in a stone frame with a huge stone guard before it, twice as high as a grown person.", before: "Two square grey stone posts, one at the far end and one at the near end, with a stone beam across their tops and a shut iron-bound door between them. A huge guard made of grey stone, with a broad stone beard and stone armour, sits on the ground with his back against the door, his legs stretched out, and fills the whole width of the doorway. His stone helmet has slipped down over his eyes, his mouth hangs open, and he sleeps.", after: "The same two posts with the same beam, the door swung wide open and folded back, the way between the posts free. The same huge stone guard with the same beard and armour stands upright at attention in front of the far post, his helmet straight, his chest out, one stone fist on his heart."}

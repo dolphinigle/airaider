@@ -29,6 +29,9 @@ rooms:
   ground: Flat wood of a branch
   cover: outdoors
   holds: [fight, curio]
+  picture: q200-r5
+  words: "The crown of a tree as big as a world. Behind a wide, flat branch a deep blue emptiness opens, and a long, sagging bridge of twisted ropes and woven green leaves leads away over it to a second giant branch far back, as thick as a street. Silver-green leaves as big as sails hang down from above, round paper-thin seed lanterns glow on their stems, and more dark branches cross each other in the blue distance."
+  light: "even, cool blue daylight between the leaves, a faint glow of the seed lanterns"
 - name: Hanging round houses
   concept: A cluster of round wicker houses hanging from a high branch like fruit, with rope ladders and glowing little windows.
   ground: A platform of planks
@@ -64,6 +67,9 @@ rooms:
   ground: Tightly woven branches
   cover: outdoors
   holds: [fight, boss]
+  picture: q200-r12
+  words: "The very top of a gigantic tree above a white sea of clouds. A wide platform woven of living brown branches, closed all around at its back by a high ring of upright, shining silver leaves, each as tall as a tower, that stand like the points of a crown. In the middle of the ring rises one slender white bud as high as a house, with glowing green veins, and small round lights hang on curling twigs beside it."
+  light: "clear, even daylight above the clouds, cool silver gleams on the tall leaves"
 curios:
 - name: Man afraid of heights
   concept: A big, muscular wolfkin man clinging to a stout wooden post with arms and legs, his eyes squeezed shut.
@@ -101,6 +107,8 @@ curios:
   holds: [loot box]
   rooms: [Hanging round houses, White blossom branches]
   after: The leaf hangs open and slack on its twig, and the box is gone.
+  picture: q200-c1-1
+  words: {title: "A giant leaf sewn into a bag on a twig, one and a half times as high as a grown person.", before: "a thick, upright brown twig on a small knot of roots, one and a half times as high as a person, from whose bent top hangs one giant green leaf. The leaf is folded into a fat, round bag and sewn up along its front with big cross stitches of yellow grass thread, and the corner of a small wooden box with a lock sticks out of the gap at its top.", after: "the same upright twig on the same roots with the same giant leaf, which now hangs open and slack like an empty cloak, a few loose ends of grass thread dangling from the little holes along its edges, and no box anywhere."}
 - name: Giant drop of amber
   concept: A drop of golden amber as tall as a person, hardened on a stump of bark, with a warm light inside it.
   kind: thing
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Bridge between branches, Green leaf tunnel]
   after: The brown pod stands open and empty, with a few white flakes on its edges.
+  picture: q200-c1-2
+  words: {title: "A brown seed pod as tall as a grown person.", before: "a brown, woody seed pod, as tall as a person, shaped like a long almond, standing upright on its thick stalk end. It has burst open down its whole front, and thick, soft, snow-white wool swells out of the opening like a cloud and hangs down to the ground.", after: "the same brown pod standing in the same place, open down its front, so that one looks into its smooth, shiny, empty inside, with only three or four little white flakes sticking to its edges."}
 - name: Magpie's shiny nest
   concept: A big magpie in a round nest full of spoons, keys and buttons, with a golden crown set with jewels among them.
   kind: animal
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Bark stairway, Knothole shrine, Bridge between branches]
   after: The round door stands wide open in its ring of roots, a leaf shining in its lock.
+  picture: q200-w1
+  words: {title: "A round wooden door in a ring of roots, more than one and a half times as high as a grown person.", before: "A round door of pale carved wood, closed, in a thick ring of living brown roots, which are twisted together and grow into the ground in two big clumps, one at its far end and one at its near end, filling the whole way. In the middle of the door, where a lock should be, is a hollow in the clear shape of a single pointed leaf with a stalk, empty and dark.", after: "The same ring of living roots with the same two clumps. The round door is swung wide open on its hinge at the far end, so that one looks straight through the empty ring, and in the hollow in its middle a pointed green leaf now sits and shines softly."}

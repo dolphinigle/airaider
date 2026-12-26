@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q112-r4",
+   "words": "One very steep, narrow stone stairway climbs straight up a bare grey mountainside in the middle of the picture, hundreds of steps, each worn hollow in the middle like a bowl, up and up to a tiny white gate in the clouds. Iron posts with a rusty chain run along both sides of it. At its foot stand two weathered stone pillars with kneeling stone figures in hoods, and small shrines are set into the cliffs beside it.",
+   "light": "soft, cool, even mountain daylight, grey shade in the hollow steps"
   },
   {
    "name": "Spring shrine",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q112-r12",
+   "words": "A small, white-washed church with a grey slate roof on the bare top of a mountain. Beside it stands an open tower, only four thick white pillars and a pointed roof, and in it hangs one huge bronze bell, bigger than the church door. Rows of simple wooden crosses and small heaps of stones left by pilgrims stand around it, and behind the rocky top a wide white sea of clouds spreads to the horizon.",
+   "light": "clear, soft, even daylight, gentle blue shade on the white walls"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Penitents' stairs",
     "Saints' arch"
    ],
-   "after": "He kneels with a straight back, the basket of stones beside him and the box gone."
+   "after": "He kneels with a straight back, the basket of stones beside him and the box gone.",
+   "picture": "q112-c1-1",
+   "words": {
+    "title": "A kneeling man in a grey hood under a huge basket.",
+    "before": "a grown, thin man with a grey beard, in a rough grey robe with its hood up and a rope belt, kneeling and bent low under a huge wicker basket that is strapped to his back. The basket is heaped with big round stones, and on top of the stones stands a small locked box. His hands press on the ground, his eyes are shut in pain.",
+    "after": "the same man with the same grey beard, robe and hood, kneeling with a straight back, his hands on his heart, his face peaceful. The same basket of stones stands on the ground close beside him, and there is no box on it."
+   },
+   "height": null
   },
   {
    "name": "Man in a hanging cage",
@@ -250,7 +263,14 @@
     "Spring shrine",
     "Candle shrine"
    ],
-   "after": "The stone hands are empty except for a little earth."
+   "after": "The stone hands are empty except for a little earth.",
+   "picture": "q112-c1-2",
+   "words": {
+    "title": "A weathered stone saint with a flower in his hands, a little higher than a grown person.",
+    "before": "a very old, weathered statue of grey stone on a low base: a saint in a long robe, his face nearly washed away by rain, moss on his shoulders, holding out both open hands together like a bowl. A little dark earth lies in them, and out of it grows one flower with silver-green leaves and big blue petals that glitter like cut sapphires.",
+    "after": "the same weathered, mossy grey stone saint on the same base, holding out the same open hands, with only a little dark earth in them and no flower."
+   },
+   "height": 1.3
   },
   {
    "name": "Cart of wooden saints",
@@ -453,7 +473,14 @@
     "Candle shrine",
     "Skull shrine"
    ],
-   "after": "The saint lies broken in two, with a wide path between the pieces."
+   "after": "The saint lies broken in two, with a wide path between the pieces.",
+   "picture": "q112-w1",
+   "words": {
+    "title": "A giant fallen stone statue, one and a half times as high as a grown person as it lies.",
+    "before": "A giant statue of a bearded saint in a long folded robe, all of pale grey stone, fallen over and lying stretched out on its side in one long unbroken piece, its bearded head at the far end, its stone feet with a piece of the broken base at the near end. Its thick body lies there like a wall, higher than a person.",
+    "after": "The same giant stone saint broken in two at the waist: the far half with the bearded head and the near half with the robe and the feet still lie on the same line, the broken ends rough and pale, with a wide open gap between them, big enough for a person to walk through."
+   },
+   "height": 1.45
   }
  ]
 }

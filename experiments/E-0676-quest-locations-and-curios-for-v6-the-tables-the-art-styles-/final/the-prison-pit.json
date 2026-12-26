@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q253-r2",
+   "words": "A straight, towering wall of dark red rock at the back of a prison pit, with iron cell doors in five long rows, one above the other, each with a small barred window. Crooked wooden ladders, narrow iron galleries and zigzag iron stairs join the rows, long chains hang down from winches at the top, and small lanterns burn beside some of the doors. Far above the wall ends, and a strip of open sky shows.",
+   "light": "pale, even daylight from far above, small warm spots from the lanterns"
   },
   {
    "name": "Howling gallery",
@@ -123,7 +126,10 @@
     "fight",
     "boss"
    ],
-   "classic": "frozen hell"
+   "classic": "frozen hell",
+   "picture": "q253-r12",
+   "words": "The bottom of a gigantic pit, a cavern of blue ice. Its back wall is one towering frozen wave, and in the clear blue ice are stuck black iron chains with links as big as wagons, broken iron doors and rows of huge curved horns. Pillars of ice rise like frozen waterfalls at both sides, long icicles hang from the dark, and at the foot of the wall the frozen ground is heaped with blue broken blocks.",
+   "light": "cold blue light shining out of the depth of the ice, black shade under the roof"
   }
  ],
  "curios": [
@@ -204,7 +210,14 @@
     "Mud cells"
    ],
    "after": "He stands there shackled hand and foot with a sour face, his keys all around him, and none of them fits.",
-   "classic": "shackled hand and foot"
+   "classic": "shackled hand and foot",
+   "picture": "q253-c1-1",
+   "words": {
+    "title": "A sly wolfkin man with keys in his coat.",
+    "before": "a grown, lean furry wolfkin man with a sly wolf's head and snout, shaggy brown fur all over and a bushy tail, in a long, worn, dark green coat. He holds the coat wide open with both hands and winks, and on its red lining hang rows and rows of iron and brass keys, about fifty, on little hooks.",
+    "after": "the same man with the same wolf's face, fur and coat, standing with a sour face, his wrists in iron shackles in front of him and his ankles in iron shackles joined by a short chain, a key still in his fingers, and dozens of keys scattered on the ground around his feet."
+   },
+   "height": null
   },
   {
    "name": "Money bag in chains",
@@ -255,7 +268,14 @@
     "Bottle-shaped cell",
     "Wall of cell doors"
    ],
-   "after": "The stool is empty, and the iron ball lies in front of it with a loose chain."
+   "after": "The stool is empty, and the iron ball lies in front of it with a loose chain.",
+   "picture": "q253-c1-2",
+   "words": {
+    "title": "A small box on a stool, chained to an iron ball, hip-high to a grown person.",
+    "before": "a small locked wooden box sitting on a rough three-legged wooden stool, together as high as a person's hip. An iron shackle is closed tightly around the middle of the box, and a short thick chain runs from it down to a round black iron ball, as big as a pumpkin, which lies on the ground right in front of the stool.",
+    "after": "the same stool in the same place, quite empty, and the same black iron ball lying in front of it with its thick chain loose beside it, the open shackle at the chain's end."
+   },
+   "height": 0.75
   },
   {
    "name": "Basket of devils' horns",
@@ -459,7 +479,14 @@
     "Wall of cell doors",
     "Chain bridge"
    ],
-   "after": "The red gate stands wide open, and the imp waves the squad through with its cap."
+   "after": "The red gate stands wide open, and the imp waves the squad through with its cap.",
+   "picture": "q253-w1",
+   "words": {
+    "title": "A closed gate of red bars with a little imp in front of it, twice as high as a grown person.",
+    "before": "A tall gate of thick red iron bars, shut tight between two square black stone posts, one at the far end and one at the near end. In front of it stands a little old red imp, only as high as a person's waist, with small horns, a grey goatee, a thin tail and a black jailer's cap and jacket, upright, facing the heroes. He points sternly at a big paper calendar hung on the bars, a sheet with rows of small empty squares and one red ring.",
+    "after": "The same two stone posts, both halves of the red gate swung wide open against them, the calendar hanging on one of the halves, and a free way between them. The same little imp stands beside the near post, smiles politely and waves the heroes through with his black cap."
+   },
+   "height": 2.0
   }
  ]
 }

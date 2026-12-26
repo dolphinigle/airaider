@@ -12,6 +12,9 @@ rooms:
   ground: Worn quay stones
   cover: outdoors
   holds: [fight, curio]
+  picture: q094-r2
+  words: "The side of a gigantic old ship rises behind a stone quay like a black wall, higher than the picture, with rows of shut gun hatches and thick ropes. A steep wooden gangway climbs up it slantwise from the quay to a dark door, a row of small lamps with green flames along its rail. White fog lies around bow and stern and swallows them, and on the quay's back edge stand iron mooring posts and coiled ropes."
+  light: "dull, grey, even daylight in the fog, small green glows along the gangway"
 - name: Seaweed deck
   concept: A broad main deck hung with seaweed, with three giant masts and torn grey sails.
   ground: Wet deck planks
@@ -64,6 +67,9 @@ rooms:
   ground: A broad wooden walkway
   cover: indoors
   holds: [fight, boss]
+  picture: q094-r12
+  words: "The lowest hold of a huge ship. Enormous curved ribs of black wood rise on both sides and meet far above like the inside of a whale, one behind another into the depth. Behind a broad plank walkway the hold stands under water that glows green from below and throws moving patterns of light on the wood, with sunken chests, cannons and a broken ship's figure standing in it up to their middles. Rusty chains hang down from the darkness."
+  light: "green light coming up out of the water, rippling over the black ribs, the top of the hold dark"
 curios:
 - name: Soup bowl full of gold
   concept: A giant china soup bowl on a carved foot, full of gold coins under a crust of sharp grey shells.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Rotten cargo hold, Black gangway]
   after: The chain lies there in loose loops, and the box is gone.
+  picture: q094-c1-1
+  words: {title: "A big heap of anchor chain, as high as a grown person's waist.", before: "a thick, rusty anchor chain with links as big as a hand, wound in heavy loops, one over the other, around a small locked box, into one tight round bundle as high as a person's waist. Only one corner of the box and its lock look out between the brown links.", after: "the same rusty chain in the same place, lying flat and loose in a few wide loops on the ground, with nothing inside them, no box to be seen."}
 - name: Stowaway on wrong ship
   concept: A frightened wolfkin man peeping with wide eyes out of a chest-high coil of thick rope, one hand stretched out to the squad.
   kind: person
@@ -130,6 +138,8 @@ curios:
   rooms: ["Dead captain's cabin", Hammock deck, Anchor chain room]
   after: Only a deep dagger hole is left in the top of the barrel.
   classic: treasure map
+  picture: q094-c1-2
+  words: {title: "A barrel with a dagger in its top, as high as a grown person's chest.", before: "a dark wooden barrel with iron hoops, standing upright. An old yellow treasure map with a drawn island, a dotted line and a red cross is spread over its top, one half hanging down over the front, pinned fast by a dagger that is stuck upright in the wood. A single man's hand, pale blue and see-through, with a ragged lace cuff that fades into nothing, is clenched around the dagger's hilt.", after: "the same dark barrel in the same place, its round top bare, with one deep narrow cut in the wood where the dagger was. The map, the dagger and the ghostly hand are gone."}
 - name: Barrel of sauerkraut
   concept: An open barrel of sauerkraut with a big wooden fork in it and a stack of tin plates beside it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Black gangway, Seaweed deck, Bow of the ship]
   after: The mast is cut in two, with a gap in the middle wide enough to walk through.
+  picture: q094-w1
+  words: {title: "A fallen ship's mast in a tangle of ropes and sails, one and a half times as high as a grown person.", before: "A thick, broken ship's mast lying on its side in one long line from its splintered far end to its near end, resting on its broken cross-spars, so that it lies at the height of a person's chest. Torn grey sails, rope ladders and a net of tangled ropes hang from it and from the spars that stick up above it, down to the ground on all sides, one thick barrier without a gap.", after: "The same mast cut in two in the middle: the far half with its spars and the near half with its spars still lie on the same line, each wrapped in its own torn sails and ropes, the cut ends flat and pale, with an open gap between them, wide enough for a person to walk through."}

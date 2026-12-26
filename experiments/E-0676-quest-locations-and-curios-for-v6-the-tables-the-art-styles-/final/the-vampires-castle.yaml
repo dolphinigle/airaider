@@ -42,6 +42,9 @@ rooms:
   ground: Long red carpet
   cover: indoors
   holds: [fight, curio]
+  picture: q228-r8
+  words: "A long, high stone corridor in a castle, its whole back wall a row of tall, narrow pointed windows of coloured glass, with pictures of roses, bats and crowns in red, blue and violet. Between the windows stand black suits of armour with halberds on stone blocks, and dark portraits of pale lords in golden frames hang above them. A red carpet with golden edges covers the floor, and iron candle rings hang from the pointed vault."
+  light: "coloured light falling through the windows in spots of red, blue and violet, the vault in dark shade"
 - name: Organ room
   concept: A tall dark room with a black pipe organ filling its whole back wall, its pipes shaped like towers.
   ground: Black polished wood
@@ -64,6 +67,9 @@ rooms:
   ground: Smooth old gravestones
   cover: indoors
   holds: [fight, boss]
+  picture: q228-r12
+  words: "A low, wide vault on thick round pillars. In its middle a great coffin of black marble, with golden roses on its lid, stands on seven wide black steps. Hundreds of white candles burn on every step, on the ledges of the walls and in iron stands, their wax run down in thick white curtains. A red velvet canopy with a golden crown hangs above the coffin, and carved bats look down from the tops of the pillars."
+  light: "warm, flickering light from hundreds of candles, deep reddish black shade between the pillars"
 curios:
 - name: Black treasure chest
   concept: A big black treasure chest with golden bands and a silver lock shaped like a bat with a riddle on it.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Red carpet corridor, Spiral stair tower]
   after: The armour stands dark and still with its arms hanging down, and the box is gone.
+  picture: q228-c1-1
+  words: {title: "An empty black suit of armour holding a box, a little higher than a grown person.", before: "an empty suit of black plate armour with spikes on its shoulders, standing upright on both feet, nobody inside it, two points of red light glowing in the dark slit of its helmet. It holds out a small iron-bound wooden box with a big lock on both its stretched iron hands.", after: "the same black suit of armour standing in the same place, dark and still, no light in the slit of its helmet, its head sunk a little, both arms hanging straight down at its sides, and no box anywhere."}
 - name: Rusted knight
   concept: A wolfkin woman standing in a full suit of rusty armour, unable to move, her unhappy face looking out of the open helmet.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: [Fireside drawing room, Red carpet corridor]
   after: She smiles out of her frame with delight and a bare neck, and the necklace is gone.
+  picture: q228-c1-2
+  words: {title: "A big painting of a vampire countess on an easel, one and a third times as high as a grown person.", before: "a wooden easel with three legs, on which stands a big portrait in a wide, carved golden frame. In the picture a living, pale, beautiful grown vampire woman with high black hair and a dark red, high-necked gown looks sideways into a small hand mirror and admires herself. Around her neck lies a long pearl necklace, and its lower loop hangs out over the frame as real, shining pearls.", after: "the same painting in the same golden frame on the same easel, the same woman with the same black hair and dark red gown smiling out at us with delight, the hand mirror in her hand, her neck bare, without a necklace, and nothing hanging over the frame."}
 - name: Soft guest bed
   concept: A huge soft guest bed with black curtains, red blankets and a mountain of pillows.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Organ room, Red carpet corridor]
   after: The two middle pipes lie on the ground, and there is a gap wide enough to walk through.
+  picture: q228-w1
+  words: {title: "A wall of silver organ pipes with a keyboard in front, nearly twice as high as a grown person.", before: "Ten tall, thick silver organ pipes, each with a dark mouth slit near its foot, standing upright and close together in one row from the far end to the near end, in one long, low, carved black wooden base, nearly twice as high as a person. In front of the pipes, at the near end of the base, sits a small keyboard with black and white keys. There is no gap between the pipes.", after: "The same row of silver organ pipes with the same small keyboard at the near end, a gap in its middle, wide enough to walk through, where two pipes and the piece of base below them are missing: four pipes still stand at the far end and four at the near end. The two missing pipes lie flat on the ground, close beside the far part."}

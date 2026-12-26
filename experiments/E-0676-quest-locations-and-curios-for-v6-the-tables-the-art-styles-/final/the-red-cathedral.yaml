@@ -32,6 +32,9 @@ rooms:
   ground: Dark wooden boards
   cover: indoors
   holds: [fight, curio]
+  picture: q039-r6
+  words: "Three rows of carved seats of nearly black oak rise one behind another across the back of a cathedral's choir. Every seat has a high back and its own little pointed wooden roof like a church tower, so that together they look like a small wooden city, full of carved leaves and owls. A big reading stand in the shape of an eagle stands before them, and pale stone pillars with tall narrow windows of dark red glass rise behind."
+  light: "dim, warm light from candles on the seat ends, a faint red glow through the coloured windows"
 - name: Baptism chapel
   concept: A small eight-sided chapel with a wide round stone basin, filled to the edge with hard red wax.
   ground: White marble tiles
@@ -62,6 +65,9 @@ rooms:
   ground: A broad red carpet
   cover: indoors
   holds: [fight, boss]
+  picture: q039-r12
+  words: "A high altar draped to the ground in heavy red cloth, with rows of golden candlesticks, stands on three steps at the back of a cathedral. Behind it, almost up to the pointed vault, towers a horned god pieced together out of the broken parts of stone saints: folded hands, wings, robes and calm faces, mortared into one huge body with great curled horns. Red banners hang between grey pillars at both sides."
+  light: "dim, warm candlelight from the altar, rising faintly up the stone god, the vault in shade"
 curios:
 - name: Donation box
   concept: "A tall iron-bound box with a red demon's face on it, gold coins sticking out of its open mouth."
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Carved choir, Organ loft]
   after: The seat board is folded up, and the space under it is empty.
+  picture: q039-c1-1
+  words: {title: "A carved wooden choir seat, a third higher than a grown person.", before: "a single tall choir seat of dark carved oak, with high side pieces, a straight back and a small pointed roof. Its thick seat board is folded down, and from the dark space under it the corner of a small locked iron box sticks out.", after: "the same choir seat in the same place, its thick seat board folded up flat against the back, a small carved owl on its underside, and the space under it open and empty."}
 - name: Wounded cathedral knight
   concept: A woman in dented silver armour, sitting on a church bench with a bleeding arm and her head bowed.
   kind: person
@@ -100,6 +108,8 @@ curios:
   holds: [captive]
   rooms: [Row of headless saints, Cathedral roof]
   after: She kneels beside the saint with a sour face, her wrists roped and a red banner wound tightly around her arms.
+  picture: q039-c1-2
+  words: {title: "An orc woman beside a small stone saint.", before: "a strong, grown green-skinned orc woman with short tusks and dark brown hair in a thick plait, in a red tunic, a leather apron and boots, grey with stone dust. She stands bent over a small stone figure of a robed, bearded saint, which reaches up to her chest, and with hammer and chisel cuts at its face, half of which is already flat. Chips of stone lie on the ground.", after: "the same woman with the same face, plait and clothes, kneeling beside the same half-faced stone saint, looking sour, her wrists tied together in front of her with rope and a long red cloth banner wound tightly around her upper body and arms. The hammer and chisel lie on the ground."}
 - name: Old blue window
   concept: A tall church window of magic blue glass, glowing and sparkling like one huge sapphire, standing in a wooden frame.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Great nave, Carved choir, Baptism chapel]
   after: The chandelier lies in two halves, with a clear path between them.
+  picture: q039-w1
+  words: {title: "A huge fallen iron chandelier, waist-high to a grown person at its rim and higher in its middle.", before: "One huge, heavy chandelier of black iron, lying where it has crashed down, stretched from its far end to its near end: two wide rings, one above the other, joined by thick bent bars, set all around with dozens of fat, burning, dripping candles, its bent iron spikes sticking out in all directions and its broken chain in a heap on top. Rings, bars and flames fill the whole way.", after: "The same iron chandelier cut into two halves, one lying at the far end and one at the near end, each with half of the two bent rings and its own candles, now out and smoking a little. The cut ends of the rings point at each other across a wide, clear way between them."}

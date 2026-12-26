@@ -12,6 +12,9 @@ rooms:
   ground: Trodden red dust
   cover: outdoors
   holds: [fight, curio]
+  picture: q170-r2
+  words: "A crooked street of tall red tents, close beside each other, with pointed roofs and golden tips like flames. Over every entrance hang small black oil lamps with thin smoke and strings of jingling silver chains, and behind the half-open curtains one sees carpets, glass jars with coloured lights and heaps of masks. A black stone fountain with horned stone faces stands where the street bends, and the points of more tents and dark, jagged rocks rise far behind."
+  light: "dull, even reddish daylight, small lamp flames in the dark entrances"
 - name: Strange money square
   concept: A small square where the money changers' tables are heaped with teeth, glass eyes, black pearls and gold.
   ground: Dark red tiles
@@ -62,6 +65,9 @@ rooms:
   ground: Broad black rock
   cover: outdoors
   holds: [fight, boss]
+  picture: q170-r12
+  words: "A palace made of black silk stretched over tall golden poles, with many pointed roofs and a wide entrance, stands on a high rock at the back. Below and behind that rock a burning sea of orange lava spreads to the far edge, with black crags in it. A stair of dark glassy stone leads up to the palace between iron fire bowls, golden cages hang from curved poles beside it, and the silk glimmers red along its folds."
+  light: "muted, even daylight and a red-orange glow from the lava sea, the black silk in deep violet shade"
 curios:
 - name: Demon's contract
   concept: A frightened orc woman at a small table, reaching out for help while a demon's glowing red contract winds itself around her arm.
@@ -73,6 +79,8 @@ curios:
   rooms: ["Contract writers' tent", Red tent street]
   after: She sits there laughing, with the two halves of the torn contract on the table before her.
   classic: demon's contract
+  picture: q170-c1-1
+  words: {title: "An orc woman at a table with a living contract.", before: "a grown, sturdy orc woman with green skin, small tusks and a dark braid, in a simple blue dress with a brown apron, sitting on a stool at a small wooden table. A long, glowing red sheet of parchment has wound itself around one of her arms from the wrist to the shoulder like a snake and pulls at it. Frightened, she stretches out her other hand for help.", after: "the same woman with the same face, braid and clothes, sitting on the same stool at the same table and laughing, both her arms free, the red parchment lying before her on the table, dull and torn into two halves."}
 - name: Warlock with a list
   concept: A grinning warlock in a purple robe behind a small stand, a long paper list of people in one hand, iron shackles in the other.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [loot box]
   rooms: [Shop of bottles, "Demon tailor's tent"]
   after: The two boxes with teeth are left on the table, with an empty place between them.
+  picture: q170-c1-2
+  words: {title: "Three boxes on a small table, chest-high to a grown person.", before: "a small black wooden table with four curved legs, and on it three little boxes in a row. The middle one is a beautiful golden treasure box with a red jewel and a lock. The two beside it are ugly, warty brown wooden boxes with small angry yellow eyes, their lids half open, showing rows of pointed teeth.", after: "the same black table in the same place with only the same two ugly brown boxes with teeth on it, one at each side, their lids shut and a crumb between their teeth, and an empty place between them, no golden box anywhere."}
 - name: Roll of star cloth
   concept: A thick roll of black cloth on a stand, with real stars glittering in it as if it were cut out of the sky.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Red tent street, Fire horse stables, "Contract writers' tent"]
   after: The gate stands wide open, and she smiles at the small light in her jar.
+  picture: q170-w1
+  words: {title: "A demon woman before a red iron gate, twice as high as a grown person.", before: "A high gate of red-painted iron bars with flame-shaped points hangs closed between two black stone posts, one at the far end and one at the near end. Before its middle stands a grown, slender, upright demon woman with a woman's face, violet skin, two long curved black horns and black hair, in a strict, high-collared dark red uniform coat, facing the heroes. She holds out an empty glass jar with one hand and waits.", after: "The same two black posts. The same red gate has swung wide open and is folded back against the far post. The same woman with the same face, horns and coat stands close beside the near post and smiles tenderly at a small, glowing green light in the glass jar, which she holds up in both hands, and the way through is free."}

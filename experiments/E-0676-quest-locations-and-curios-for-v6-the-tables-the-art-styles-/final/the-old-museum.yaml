@@ -34,6 +34,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: hall of armour suits
+  picture: q086-r6
+  words: "A long museum gallery with dark red walls. Along the back stands one row of suits of armour, lined up by size: on the far left a tiny one that would fit a cat, then larger and larger ones, bronze, blue steel, black, golden, up to one on the far right that would fit a giant, its winged helmet touching the painted ceiling. Crossed lances, round shields and faded banners hang on the wall above them, dusty windows between them."
+  light: "pale daylight through dusty windows, small dull gleams on the polished steel, dark red shade"
 - name: Planet room
   concept: A round dark room with big painted planets hanging on wires around a golden lamp that is the sun.
   ground: Deep blue tiles
@@ -64,6 +67,9 @@ rooms:
   ground: Scratched black marble
   cover: indoors
   holds: [fight, boss]
+  picture: q086-r12
+  words: "A dark, round museum hall. A ring of high, square stone bases stands around it, each with a small blank brass plate, and all of them are empty, with only chipped stone claw prints on their tops. Deep, fresh claw marks run from the bases up the grey walls, over the cracked columns and to a round window high in the dome, whose glass is broken. Red velvet ropes on brass posts are torn down between the bases."
+  light: "pale light from the broken round window high above, the empty bases standing out of deep shade"
 curios:
 - name: Coin collection
   concept: A flat glass case on carved wooden legs, with rows of old gold coins on blue velvet and a strong lock.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Domed entrance hall, Hall of marble heroes]
   after: The globe stands wide open in two halves, and it is empty.
+  picture: q086-c1-1
+  words: {title: "An old globe on a brass stand, a little higher than a grown person.", before: "a big old globe with brown lands and faded blue-green seas, held in a brass ring on a brass stand with three curved feet. It is split around its middle, its upper half open by a finger's width, and in the dark gap one sees the front of a small locked box inside.", after: "the same globe on the same brass stand, its upper half tipped all the way back on a hinge, both halves hollow like two bowls, lined with red paper, and empty."}
 - name: Bone scholar
   concept: A big orc scholar in round glasses before a crooked lizard skeleton, a last bone in his hand, looking helplessly at the squad.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [captive]
   rooms: [Temple in a hall, Armour gallery]
   after: The glass case is locked, and he kneels in it like a part of the collection, his hands roped and his face sour.
+  picture: q086-c1-2
+  words: {title: "A dragonkin man in a tall glass case.", before: "a grown dragonkin man with a dragon's narrow face, dark blue scales, short swept-back horns and a small pair of golden glasses, in a wine-red velvet coat with a white lace collar, kneeling inside a tall museum case of clear glass panes in a brass frame, whose glass door stands wide open. He dusts an empty velvet cushion before him with a feather duster and smiles greedily.", after: "the same man with the same blue scales, horns, glasses and velvet coat, kneeling in the same glass case, its glass door now shut with a big padlock on it. His wrists are tied together in front of him with thick rope, and he looks out through the clear glass with a sour face, the feather duster lying beside his knees."}
 - name: Monster's eye in a jar
   concept: A monster's huge eye, golden and sparkling like a jewel, floating in a round glass jar on an iron stand.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Museum front, Giant bone hall, Armour gallery]
   after: The mammoth has a hole as big as a door through its belly, and a heap of straw lies beside it.
+  picture: q086-w1
+  words: {title: "A huge stuffed mammoth between two marble pillars, twice as high as a grown person.", before: "Two round white marble pillars, one at the far end and one at the near end. A huge old stuffed mammoth stands lengthwise between them and is wedged in tightly, its back end against the far pillar, its head with two big curled tusks and staring glass eyes against the near pillar. Its long, shaggy brown fur is dull, with bald moth holes and sewn seams out of which yellow straw sticks. Its belly hangs down to the ground, so that nobody can crawl under it.", after: "The same two pillars with the same stuffed mammoth between them. A hole as big as a door has been cut clean through the middle of its body from the ground up, higher than a person, its edges showing yellow straw and brown cloth lining, and one looks straight through. A heap of yellow straw lies against the foot of the near pillar."}

@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q244-r2",
+   "words": "A narrow harbour at low tide, between two high walls of dark, weed-hung rock. Wooden landing stages stand high and dry on long, thin, barnacled legs over a flat of wet brown mud, which begins level behind the harbour stones. Small fishing boats lie tilted on the mud, tied to long green ropes, ladders hang from the stages, and far behind, between the rock walls, the grey towers of an abbey rise over the mist.",
+   "light": "cool, even, grey sea daylight, a dull shine on the wet mud"
   },
   {
    "name": "Pilgrims' inn street",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q244-r12",
+   "words": "The roof of an abbey church with its spire rising at the back in the middle, a tall, slender tower of pale grey stone with pointed windows and stone lacework. On its very top, wholly in the picture, stands an enormous golden statue of an angel with spread wings, raising a golden sword to the sky. Rows of smaller stone spires, carved water spouts and arched stone braces stand around its foot, and far behind lies the flat grey sea.",
+   "light": "clear, even daylight, a warm gleam on the golden angel, cool shade between the stone spires"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Monks' dining hall",
     "Abbey harbour"
    ],
-   "after": "The mouth of the wooden whale is wide open, and the box is gone."
+   "after": "The mouth of the wooden whale is wide open, and the box is gone.",
+   "picture": "q244-c1-1",
+   "words": {
+    "title": "A carved wooden whale as long as a rowing boat, chest-high to a grown person.",
+    "before": "a plump whale carved out of old dark wood, as long as a rowing boat, with a painted round eye, wooden fins and a raised wooden tail, lying on two low wooden blocks. Its wide mouth is shut on a small locked iron box, which it holds tightly between two rows of square wooden teeth.",
+    "after": "the same wooden whale on the same two blocks, its mouth wide open, the lower jaw hanging down to show both rows of square wooden teeth and an empty wooden throat, and no box."
+   },
+   "height": 0.95
   },
   {
    "name": "Woman counting sand",
@@ -200,7 +213,14 @@
     "Sand road at low tide",
     "Abbey harbour"
    ],
-   "after": "She sits on top of the heap of sand and laughs, the jar turned over beside her."
+   "after": "She sits on top of the heap of sand and laughs, the jar turned over beside her.",
+   "picture": "q244-c1-2",
+   "words": {
+    "title": "A tired catkin woman at a heap of sand.",
+    "before": "a grown catkin woman with a tired human face, orange cat ears, untidy long orange hair and an orange striped tail, in a plain grey dress with rolled-up sleeves, kneeling beside a waist-high heap of yellow sand. She holds one grain in a pair of small tweezers over a tall glass jar, and looks up as if she begged for help.",
+    "after": "the same woman with the same face, hair and dress, sitting on top of the same heap of sand and laughing, her arms thrown up, the glass jar turned over beside her with its sand running out onto the heap."
+   },
+   "height": null
   },
   {
    "name": "Feather seller",
@@ -455,7 +475,14 @@
     "Abbey harbour",
     "Sand road at low tide"
    ],
-   "after": "The boat lies in two halves to the left and right, and the gateway is free."
+   "after": "The boat lies in two halves to the left and right, and the gateway is free.",
+   "picture": "q244-w1",
+   "words": {
+    "title": "A fishing boat wedged crosswise between two stone gate posts, twice as high as a grown person.",
+    "before": "Two thick, square gate posts of grey stone hung with seaweed, twice as high as a person, one at the far end and one at the near end. A broad wooden fishing boat with a blue and white hull is wedged in crosswise between them, its bow jammed against the far post and its stern against the near post, its side as high as a person's head, so that it fills the whole gateway.",
+    "after": "The same two stone posts. The same boat is cut through in the middle: its bow half leans against the far post and its stern half against the near post, with raw, splintered planks at the cuts, and the gateway between them is empty and wide enough to walk through."
+   },
+   "height": 2.0
   }
  ]
 }

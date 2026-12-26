@@ -32,7 +32,10 @@
     "fight",
     "curio"
    ],
-   "classic": "giant hollow tree"
+   "classic": "giant hollow tree",
+   "picture": "q286-r3",
+   "words": "A street inside a gigantic hollow tree trunk that lies on its side, its curved brown walls meeting high above like the roof of a tunnel. Old elven house fronts are carved out of the wood, three storeys high, with round doors, little balconies, spiral columns and dark windows, some of them cracked and crooked. Ferns and pale mushrooms grow on the ledges, a dry carved fountain stands before one house, and round knotholes open high in the wall.",
+   "light": "soft beams of pale sun falling through the knotholes, warm brown shade along the houses"
   },
   {
    "name": "Knothole square",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q286-r12",
+   "words": "The crown of a gigantic fallen tree, a wide square of old bark closed in on all sides by its bare branches, as thick as towers, which rise around it and bend together high above like the bars of a giant cage. Ruined elven platforms, stairs and little houses hang crookedly on the branches, with torn rope bridges between them. Long grey moss trails down, and a few new green shoots grow out of the wood at the back.",
+   "light": "soft, even daylight, light grey shade between the giant branches"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Knothole square",
     "Hollow tree street"
    ],
-   "after": "The two chains hang down from the wooden clock with nothing on them."
+   "after": "The two chains hang down from the wooden clock with nothing on them.",
+   "picture": "q286-c1-1",
+   "words": {
+    "title": "A tall wooden clock with two golden fir cones as its weights, half as high again as a grown person.",
+    "before": "a tall, narrow clock of carved dark wood on two feet, half as high again as a person, shaped like a little elven house with a pointed roof. Its round face has two still hands and small painted leaves instead of hours. Below the face, in its open middle, two weights in the shape of fir cones, made of solid shining gold, hang on two long thin chains.",
+    "after": "the same tall wooden clock in the same place with the same face and the same still hands. The two long thin chains hang down in its open middle with nothing on their ends."
+   },
+   "height": 1.5
   },
   {
    "name": "Model of the tree",
@@ -174,7 +187,14 @@
     "Year-ring library",
     "Hollow tree street"
    ],
-   "after": "The little gate in the model stands open, with nothing behind it."
+   "after": "The little gate in the model stands open, with nothing behind it.",
+   "picture": "q286-c1-2",
+   "words": {
+    "title": "A wooden model of a great tree with a tiny city on it, a third higher than a grown person.",
+    "before": "a finely carved wooden model of a gigantic tree on a round wooden stand, a third higher than a person, its trunk covered with tiny windows, stairs, bridges and little houses, its crown made of small carved green leaves. At the foot of the trunk is a little pointed gate of golden bars, shut with a tiny lock, and behind it a small locked box.",
+    "after": "the same wooden model of the tree on the same stand, the little golden gate at the foot of its trunk swung wide open, and behind it only a small, dark, empty room."
+   },
+   "height": 1.35
   },
   {
    "name": "Exiled elf lady",
@@ -453,7 +473,14 @@
     "Year-ring library"
    ],
    "after": "The green door stands wide open, and the wooden owl looks away, offended.",
-   "classic": "door with a riddle"
+   "classic": "door with a riddle",
+   "picture": "q286-w1",
+   "words": {
+    "title": "A green door in its own frame with a big carved owl on top, more than twice as high as a grown person.",
+    "before": "A round-topped green wooden door, shut tight in a thick frame of brown wood, one post at the far end and one at the near end. On top of the frame, in the middle, sits a big owl carved of brown wood, as big as half a person, whole and upright, facing the heroes. It is alive: its round yellow eyes look down sternly, its beak is open as it speaks, and one wooden wing is raised like a teacher's finger.",
+    "after": "The same frame, the green door swung wide open, and one can walk through between the two posts. The same wooden owl still sits on top in the middle of the frame, its wings folded, its beak shut, its head turned far away from the heroes, quite offended."
+   },
+   "height": 2.3
   }
  ]
 }

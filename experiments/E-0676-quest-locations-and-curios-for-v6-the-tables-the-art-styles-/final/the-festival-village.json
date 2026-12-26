@@ -835,17 +835,54 @@
     "after": "the same hedge in the same place with a wide open gap in its middle down to the ground, big enough for a person to walk through, and the roses still standing on both sides of the gap."
    },
    "height": 1.6,
-   "sources": [],
+   "sources": [
+    {
+     "type": "petals",
+     "x": 0.707,
+     "y": 0.339,
+     "w": 0.109,
+     "h": 0.082,
+     "color": "#d7193a",
+     "strength": 2
+    },
+    {
+     "type": "petals",
+     "x": 0.372,
+     "y": 0.24,
+     "w": 0.082,
+     "h": 0.07,
+     "color": "#d7193a",
+     "strength": 1
+    },
+    {
+     "type": "petals",
+     "x": 0.795,
+     "y": 0.47,
+     "w": 0.15,
+     "h": 0.115,
+     "color": "#c8102e",
+     "strength": 2
+    },
+    {
+     "type": "petals",
+     "x": 0.866,
+     "y": 0.697,
+     "w": 0.158,
+     "h": 0.115,
+     "color": "#c8102e",
+     "strength": 2
+    }
+   ],
    "hits": [
     {
      "skill": "Nature",
-     "x": 0.35,
+     "x": 0.5,
      "y": 0.5
     },
     {
      "skill": "Magic",
-     "x": 0.5,
-     "y": 0.5
+     "x": 0.58,
+     "y": 0.6
     }
    ]
   }

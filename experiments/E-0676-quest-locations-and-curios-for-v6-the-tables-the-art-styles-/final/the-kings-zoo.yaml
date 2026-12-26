@@ -39,6 +39,9 @@ rooms:
   ground: Smooth white marble
   cover: outdoors
   holds: [fight, curio]
+  picture: q018-r7
+  words: "A round pond of still, milky green water, set in the middle of a ring of tall white marble columns that carry a curved marble beam. Wide marble steps go down into the water at its far side, chewed cabbage leaves and pink water lilies float on it, and two golden lion-head spouts pour thin streams into it. Clipped orange trees in stone tubs and a high green hedge stand behind the columns."
+  light: "soft, even daylight, cool green reflections on the white columns"
 - name: Animal kitchen
   concept: A tiled kitchen with a chopping table as long as a cart, buckets, big hooks and mountains of old cabbages.
   ground: Wet grey tiles
@@ -64,6 +67,9 @@ rooms:
   ground: Raked yellow sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q018-r12
+  words: "The bottom of a deep, round pit with smooth walls of pale stone, marked all over with long claw scratches. In the middle of the back a low arched den opens in the wall behind thick iron bars, two of them torn and bent outwards. High above it, on the rim of the pit, a royal balcony with a red canopy and golden railings looks down, and withered ivy hangs over the rim at both sides."
+  light: "soft, even daylight from the open top, cool shade along the round wall"
 curios:
 - name: Roaring brass lion
   concept: A brass lion on a painted box with a coin slot, which roars for every coin, gold shining behind the box's little door.
@@ -74,6 +80,8 @@ curios:
   holds: [gold]
   rooms: [Golden zoo gate, "King's viewing pavilion"]
   after: The little door in the front of the box hangs open, and the box is empty.
+  picture: q018-c1-1
+  words: {title: "A brass lion on a painted box, a little higher than a grown person.", before: "a shining brass lion, sitting upright with its mouth open in a roar, fixed on top of a square wooden box painted red with yellow stars. The box has a brass coin slot at its top and a little locked door in its front, and gold coins shine out through the crack around the little door and through a small round window in it.", after: "the same brass lion on the same red box, the little door in its front hanging open, bent on its hinges, and behind it only the dark, empty inside of the box."}
 - name: Hippo with a box
   concept: A fat grey hippo with its mouth wide open, a small iron box stuck between its big teeth.
   kind: animal
@@ -83,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: [Hippo bath, Elephant house]
   after: It lies there with its mouth shut and a blissful smile.
+  picture: q018-c1-2
+  words: {title: "A fat hippo with a box between its teeth, almost as high as a grown person.", before: "a fat, grown grey-pink hippo lying on its belly, its enormous mouth opened as wide as it will go, showing its pink tongue and four big blunt yellow teeth. A small iron box is jammed upright between its lower and its upper teeth, so that it cannot shut its mouth, and its small eyes look unhappy.", after: "the same hippo lying in the same place, its mouth shut in a blissful smile, its eyes half closed with comfort, and no box anywhere."}
 - name: Lion tamer without lions
   concept: A wolfkin woman in a red coat with gold buttons, sitting sadly on a lion's round stool, an empty hoop in her hand.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: ["King's viewing pavilion", Hippo bath, Row of broken cages]
   after: It lies in a neat coil beside one post, fast asleep, and the way between the posts is free.
+  picture: q018-w1
+  words: {title: "A giant python in coils between two posts, a third higher than a grown person.", before: "Two carved white wooden posts with golden knobs, one at the far end and one at the near end, and between them an enormous python, yellow with dark brown spots, lying in thick coils heaped one on top of the other, higher than a person, filling the whole way. The middle of its body has one huge round bulge, and its natural flat snake head rests on top, looking sleepily at the heroes.", after: "The same two posts with the way between them free and empty. The same spotted python lies in one low, neat, round coil at the foot of the far post, its bulge smaller, its head on top of the coil, fast asleep with a content look."}

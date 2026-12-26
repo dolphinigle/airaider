@@ -72,7 +72,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q313-r7",
+   "words": "A wide yellow rock cave with a big round hole in its roof. Below the hole stands a wooden castle built only for practice: two towers of planks, one squashed flat, one leaning, and a battered gate between them. Straw soldiers with painted shields lie flattened or stand crooked on their poles around it, and giant round footprints are pressed into the rock dust of a ramp. Broken ladders and splintered fences lean against the walls.",
+   "light": "pale daylight from the hole in the roof, the sides of the cave in brown shade"
   },
   {
    "name": "Beast washing cave",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q313-r12",
+   "words": "A gigantic dark cave with an enormous round nest in its middle, as big as a hill, built of whole trees with their roots, crushed wagons, broken wheels and the pointed shingle roof of a church with its little bell tower. One iron chain, its links as thick as a person, hangs from a ring in the rock wall and ends in a snapped, twisted link. Deep claw marks run down the rock.",
+   "light": "dim, brownish light from two torches on the wall, the roof lost in darkness"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Giant beast's den",
     "Meat hook cave"
    ],
-   "after": "It sleeps on with a smile, its mouth empty."
+   "after": "It sleeps on with a smile, its mouth empty.",
+   "picture": "q313-c1-1",
+   "words": {
+    "title": "A black hound as big as an ox, lying asleep, waist-high to a grown person.",
+    "before": "a gigantic, shaggy black dog, as big as an ox, with a spiked iron collar, lying stretched out on its belly fast asleep, its eyes shut, its heavy head on its front paws. It holds a small locked wooden box crosswise between its teeth like a bone.",
+    "after": "the same black dog in the same place with the same collar, still fast asleep on its belly with its head on its paws, its lips curled in a happy smile, its mouth empty and no box anywhere."
+   },
+   "height": 0.8
   },
   {
    "name": "Bitten beast feeder",
@@ -252,7 +265,14 @@
     "Trampled training cave"
    ],
    "after": "The iron frame stands empty, with black shavings and the big file beside it.",
-   "classic": "beast's horn"
+   "classic": "beast's horn",
+   "picture": "q313-c1-2",
+   "words": {
+    "title": "A giant black horn in an iron frame, higher than a grown person.",
+    "before": "a giant, slightly curved beast's horn, as long as a person, glittering like black crystal, standing upright with its thick end down in a square iron frame, held by two strong clamps with screws. One half of it is rough, the other already filed smooth and shining; a big flat iron file hangs on a hook at the frame, and black shavings lie on the frame's foot.",
+    "after": "the same iron frame in the same place with both clamps open and nothing between them, the big file still on its hook, a little heap of glittering black shavings on the frame's foot."
+   },
+   "height": 1.25
   },
   {
    "name": "Cart of combed fur",
@@ -453,7 +473,14 @@
     "Clawed tunnel",
     "Trampled training cave"
    ],
-   "after": "The gate stands wide open, and the tree trunk lies on the ground in front of it."
+   "after": "The gate stands wide open, and the tree trunk lies on the ground in front of it.",
+   "picture": "q313-w1",
+   "words": {
+    "title": "A rusty iron gate barred with a tree trunk, nearly twice as high as a grown person.",
+    "before": "A high double gate of thick, rusty iron bars, closed between two big brown rocks, one at its far end and one at its near end. A whole tree trunk with its bark and the stumps of its branches lies level across both wings at chest height, resting in two huge iron hooks, and holds the gate shut.",
+    "after": "The same two brown rocks with both wings of the iron gate swung wide open away from the heroes, each still hanging on its own rock, the hooks empty. The same tree trunk lies on the ground close along the foot of the near rock, and the way between the rocks is free."
+   },
+   "height": 1.8
   }
  ]
 }

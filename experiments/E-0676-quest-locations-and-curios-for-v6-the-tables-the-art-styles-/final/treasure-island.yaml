@@ -7,6 +7,9 @@ rooms:
   ground: Firm wet sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q325-r1
+  words: "A dozen wooden rowing boats, painted red, blue, yellow and white, lie pulled up side by side in one long row on a flat white beach, their bows pointing towards us. Beside each boat its two oars stand upright in the sand like a fence, with shirts and hats hung on some of them to dry. Behind the boats small turquoise waves roll in, and a three-masted ship lies at anchor far out near a tiny palm island."
+  light: "clear, soft seaside daylight, light blue shade beside the boats"
 - name: Field of holes
   concept: A bare sandy plain dug full of deep round holes, with a heap of sand and a broken shovel beside every one.
   ground: Trampled yellow sand
@@ -63,6 +66,9 @@ rooms:
   ground: A flat sandy yard
   cover: outdoors
   holds: [fight, boss]
+  picture: q325-r12
+  words: "An old pirate fort of thick, upright, grey palm trunks, sharpened at the top and half drowned in white sand dunes that have blown against its wall. A crooked wooden watchtower with a palm leaf roof leans over behind it, a torn black flag on its top. Rusty cannons look out between the trunks, a broken gate hangs on one hinge, and barrels, an anchor and a heap of dug-up empty chests lie against the wall."
+  light: "warm, dry, even daylight, soft shade under the leaning tower"
 curios:
 - name: Half-buried treasure
   concept: A heap of freshly dug sand with half a big treasure chest looking out of it, gold shining under its lid.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [One-palm island, Row of beached boats]
   after: The sandcastle still stands, with an open square gateway where the box was.
+  picture: q325-c1-1
+  words: {title: "A big sandcastle with a box in its gate, chest-high to a grown person.", before: "a splendid castle of damp yellow sand, as high as a person's chest, with five round towers, battlements, tiny windows and walls decorated with white and pink shells, a little red flag on its highest tower. In its front gate, filling it exactly, stands a small locked treasure box with golden bands.", after: "the same sandcastle with all its towers, shells and the little red flag, not a crumb broken. Its front gate is now an open, empty, square gateway, through which one sees into the little courtyard."}
 - name: Tired treasure digger
   concept: A strong catfolk woman with blisters on her hands, sitting on a heap of sand beside her shovel and an empty chest.
   kind: person
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Row of beached boats, One-palm island]
   after: Only a few grey crumbs are left in a hollow in the sand.
+  picture: q325-c1-2
+  words: {title: "A big grey lump of whale wax, waist-high to a grown person.", before: "a big, rounded, waxy lump, as high as a person's waist, lying heavily in a shallow heap of white sand, pale grey like old candle wax, marbled with gold-brown patches and a few small black beaks of squid stuck in it. A thin curl of pale golden, sweet smoke rises around it.", after: "the same shallow heap of white sand in the same place, a wide, smooth, empty hollow pressed into its middle, with only three or four small grey, waxy crumbs lying in it."}
 - name: Trunk of pirate clothes
   concept: A big open travelling trunk full of pirate hats, striped shirts and boots with silver buckles.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Shovel shop, Row of beached boats, "Captains' graves"]
   after: There is a wide gap in the middle of the fence, with broken boards on both sides.
+  picture: q325-w1
+  words: {title: "A high fence of empty treasure chests, nearly twice as high as a grown person.", before: "Empty old treasure chests of brown wood with rusty iron bands, their lids missing or hanging open, stacked four high and nailed together with crooked boards into one high fence. It is held between two thick palm posts, one at its far end and one at its near end, and leaves no gap.", after: "The same two palm posts, each still with a narrow stack of the same old chests, four high, nailed to it. The middle of the fence is gone from the ground to the top, a wide free way, with a few broken boards and one iron band close against both stacks."}

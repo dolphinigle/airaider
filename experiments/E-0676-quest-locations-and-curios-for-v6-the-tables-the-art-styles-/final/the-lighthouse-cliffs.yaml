@@ -22,6 +22,9 @@ rooms:
   ground: Salt-stained planks
   cover: indoors
   holds: [fight, curio]
+  picture: q084-r4
+  words: "A long wooden shed by the sea. A big, high-bowed orange lifeboat with a white stripe and ropes looped along its sides rests in the middle on two iron rails, which run out behind it through a wide open door, with grey sea and rocks beyond. Rows of long oars hang on the plank walls, with cork vests, coils of rope and round white life rings between them, and a brass bell hangs from a beam."
+  light: "cool, soft daylight through the big door, a warm oil lamp under the roof beams"
 - name: Seabird cliff
   concept: A high cliff with hundreds of narrow ledges, white with droppings and full of empty nests.
   ground: A wide stone path
@@ -63,6 +66,9 @@ rooms:
   ground: Polished brass floor
   cover: indoors
   holds: [fight, boss]
+  picture: q084-r12
+  words: "The round glass room at the top of a lighthouse. In its middle stands one gigantic lamp, higher than two people, a barrel of polished glass rings, one above the other, with a white-gold flame burning inside, set on a brass turning wheel with big teeth. Tall windows in thin iron frames go all around, and behind them lies the dark, stormy sea with white crests on every side. An iron spiral stair and oil cans stand along the windows."
+  light: "strong golden light from the great lamp, broken into soft stripes by its glass rings, dark blue behind the windows"
 curios:
 - name: Lookout basket of gold
   concept: The broken top of a ship's mast stuck between two rocks, its round lookout basket full of gold coins, high above everybody's heads.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Lamp oil cellar, Lifeboat shed]
   after: Only a loose heap of old rope is left, and the box is gone.
+  picture: q084-c1-1
+  words: {title: "A big ball of old ship's rope, as high as a grown person's chest.", before: "a big, round ball of thick, tarry brown ship's rope, wound over and over in all directions like a ball of wool, as high as a person's chest, sitting firmly on its flattened underside. Deep in a gap between the strands the corner of a small locked box with brass edges shows.", after: "only a low, loose, flat heap of the same brown rope in the same place, in untidy loops, one frayed end lying on top, and no box in it."}
 - name: Captain without a ship
   concept: A woman in a wet captain's coat, standing with both hands on a ship's wheel, all that is left of her ship.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Lamp oil cellar, Lifeboat shed]
   after: The barrel is empty, with a little salt and one fish tail on its edge.
+  picture: q084-c1-2
+  words: {title: "A big open barrel, as high as a grown person's waist.", before: "a big, wide, open wooden barrel with iron hoops, packed to its rim with silver salted herring, hundreds of shining fish laid side by side in rings like the petals of a flower, white salt between them.", after: "the same open barrel in the same place, empty down to its bottom, so that one looks at its bare inside over the rim, a little white salt and one silver fish tail lying on its edge."}
 - name: Golden weather house
   concept: A little house of pure gold with a ruby roof on a pole, a silver lady and a silver man in its two doors.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Great fog horn, Old lighthouse, Windy cliff top]
   after: The gateway is free, and the walrus lies beside it with its flippers folded on its belly.
+  picture: q084-w1
+  words: {title: "A gateway between two stone posts with a huge walrus in it, one and a half times as high as a grown person.", before: "Two thick, white-washed stone posts, one at the far end and one at the near end, each with a short piece of low stone wall beside it. A huge, fat, wrinkled brown walrus with two long white tusks and thick whiskers lies in the gateway and fills it completely from post to post, its head raised higher than a person, looking stubbornly at the heroes.", after: "The same two posts with the same pieces of wall, the gateway between them wide open and empty. The same walrus, just as big, lies on its back close in front of the piece of wall beside the near post, touching it, its two front flippers folded on its fat belly, its eyes shut, smiling."}

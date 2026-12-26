@@ -7,6 +7,9 @@ rooms:
   ground: Short dewy grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q350-r1
+  words: "A straight, dark wall of tall black fir trees stands across the whole back, close side by side like a curtain. Right behind their pointed tops rises a giant, pale, round moon, so big that it fills the middle third of the picture. The sky changes from pale blue at one side to deep starry night at the other; moon and sky are painted as a solid part of the picture. White flowers grow at the foot of the trees. The whole sky is painted solid."
+  light: "a soft mix of pale day and silver-blue night, the trees almost black"
 - name: Road of black stripes
   concept: A white forest road in bright moonlight, the shadows of the trees lying across it like black stripes.
   ground: Pale hard sand
@@ -62,6 +65,9 @@ rooms:
   ground: White shining grass
   cover: outdoors
   holds: [fight, boss]
+  picture: q350-r12
+  words: "The moon itself has come to rest on a hilltop, as big as a castle, a huge white glowing ball with grey round craters, lying in the bent tops of dark pines like an egg in a nest. A long, thin wooden ladder leans against it and reaches halfway up. A small lantern hangs on its top rung. The night sky behind it is deep blue with small stars and painted as a solid part of the picture. The whole sky is painted solid."
+  light: "soft, white, milky glow from the moon itself on grass and trees"
 curios:
 - name: Fox with three cups
   concept: A white fox in a red coat behind a small table with three cups and a heap of gold, asking where the pea is.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Moon-scraped treetops, Ledge over the fog]
   after: The silver threads hang down loosely from the stump, and the box is gone.
+  picture: q350-c1-1
+  words: {title: "A box floating above a tree stump on silver threads, chest-high to a grown person.", before: "a round, old, knee-high tree stump, and high above it a small locked box with silver bands, floating in the air like a balloon and pulling upwards. Five or six fine, shining silver threads, stretched tight, run from the box down to small pegs in the stump and hold it, and pale silver dust shines under the box.", after: "the same tree stump in the same place, the same silver threads hanging down loose and limp over its sides from their small pegs, and nothing above it, no box anywhere."}
 - name: Guard waiting for sunrise
   concept: A worn-out orc night watchman, covered in cobwebs from his endless watch, clinging to his long spear and stretching one hand out for help.
   kind: person
@@ -90,6 +98,8 @@ curios:
   holds: [recruit]
   rooms: [Edge of the night, Scratched cottage]
   after: He stands up straight with a happy grin and without a single cobweb, the spear over his shoulder and a bundle on its end.
+  picture: q350-c1-2
+  words: {title: "A worn-out orc night watchman with a spear.", before: "a grown, tired orc man with green skin, small tusks, deep rings under his eyes and a grey stubble beard, in a dented iron helmet, a brown coat and boots. He clings to a tall spear that stands upright, his knees bent, and stretches one open hand out for help. Grey cobwebs hang all over him, from his helmet to his shoulders and from his elbow to the spear.", after: "the same man with the same face, helmet and coat, standing up straight with a wide, happy grin, clean, without one single cobweb. He carries the same spear over his shoulder with a small tied-up checked bundle hanging on its end."}
 - name: Werewolf trophy hunter
   concept: A vain man in a white hunting suit, nailing stolen wolf tails around the hole in a round trophy board made for a werewolf's head.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Edge of the night, Stream of moonlight, Moonbeam root hall]
   after: The darkness is tied back to both trees like an open curtain, and the way between them is free.
+  picture: q350-w1
+  words: {title: "A curtain of darkness between two white trees, twice as high as a grown person.", before: "Two slim, white, leafless trees, one at the far end and one at the near end, whose highest branches meet and join above the way. From these branches down to the ground hangs a thick, heavy curtain of pure darkness, deep black like velvet, in soft folds with a faint violet edge. It reaches from trunk to trunk, and nothing shines through it.", after: "The same two white trees with their joined branches. The black curtain is parted in the middle and gathered into two thick, folded bunches, one tied back to the far trunk and one to the near trunk with a silver cord, and the wide way between them is free."}

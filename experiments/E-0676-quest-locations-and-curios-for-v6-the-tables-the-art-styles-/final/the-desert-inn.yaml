@@ -17,6 +17,9 @@ rooms:
   ground: Trampled sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q225-r3
+  words: "A high, long wall of yellow mud bricks with a huge arched gateway in its middle, whose heavy wooden doors with iron studs stand half open to a dark court. The few small windows high up are bricked up with darker bricks. Two unlit brass lanterns hang beside the gate, a painted wooden sign in the shape of a red cup sticks out above it, and water jars and camel saddles stand along the foot of the wall."
+  light: "hot, even daylight, dark shade in the gateway"
 - name: Caravan courtyard
   concept: A square courtyard with two floors of pointed arches around it and coloured lamps between the pillars.
   ground: Sandy paving stones
@@ -64,6 +67,9 @@ rooms:
   ground: Rich patterned carpets
   cover: indoors
   holds: [fight, boss]
+  picture: q225-r12
+  words: "A tall domed hall covered with dark blue tiles, with small golden stars up in the dome. In its middle a golden coffin shaped like a sleeping king stands on a low, tiled base under a tent of blood-red silk, whose cloths sweep down from a golden ring to four slim poles. Pierced brass lamps hang on long chains, low cushions, silver jugs and hookahs stand around, and pointed arches with black curtains line the walls."
+  light: "small spots of warm light from the pierced brass lamps, deep blue shade in the dome"
 curios:
 - name: Cracked coin jar
   concept: A clay jar as tall as a person, with a crack down its side and gold coins shining through it.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Camel stable, Desert inn gate]
   after: It kneels there chewing with its nose in the air, and the box is gone from its saddle.
+  picture: q225-c1-1
+  words: {title: "A kneeling camel with a box on its saddle, a third higher than a grown person.", before: "a big, shaggy, light brown camel with one hump, kneeling on its folded legs, with a red and blue woven saddle with tassels on its back. A small locked wooden box is tied to the side of the saddle with a rope. The camel turns its long neck to the front, its ears laid back, and shows its big yellow teeth in a nasty snarl.", after: "the same camel with the same red and blue saddle, kneeling in the same place, chewing with its nose high in the air and its eyes half shut, a loose end of rope hanging from the saddle, and no box anywhere."}
 - name: Last caravan guard
   concept: A catfolk man in a guard's blue coat, sitting on a bale and looking sadly at his broken curved sword.
   kind: person
@@ -102,6 +110,8 @@ curios:
   rooms: [Camel stable, Inn roof]
   after: He lies over the saddle like a sack of flour, awake and grumpy, his wrists and ankles roped to the rack.
   classic: bandit asleep; tied over a saddle or barrel
+  picture: q225-c1-2
+  words: {title: "An orc bandit asleep over a saddle on a rack.", before: "a strong, low wooden rack with four legs, on which lies a big camel saddle of red leather. A big, heavy grown orc man with green skin, short tusks, a black beard and a red headscarf, in brown bandit leathers, lies on his belly over the saddle and snores with an open mouth, his arms and legs hanging down. Purses and golden necklaces spill out of the open bag at his hip.", after: "the same orc man with the same face, beard, headscarf and leathers lying over the same saddle on the same rack, awake, with a grumpy frown, his wrists tied to the front legs of the rack and his ankles tied to its back legs with thick rope, his bag closed."}
 - name: Lightning glass
   concept: A branching tree of clear glass, as high as a person, standing in a heap of sand where lightning has struck.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Desert inn gate, Buried caravan road, Dead palm pond]
   after: The gateway is free, with only a low heap of sand on each side.
+  picture: q225-w1
+  words: {title: "A stone gateway filled with sand, more than one and a half times as high as a grown person.", before: "A gateway of thick yellow sandstone blocks: two square posts, one at the far end and one at the near end, with a heavy carved beam across their tops. It is filled almost to the beam with a steep drift of golden sand, which spills out towards the heroes in a slope, so that only a dark slit is open at its very top.", after: "The same sandstone gateway with the same two posts and beam, wide open and empty down to the ground, so that one looks straight through it. Two low, knee-high heaps of golden sand lie close beside its posts, one at the far one, one at the near one."}

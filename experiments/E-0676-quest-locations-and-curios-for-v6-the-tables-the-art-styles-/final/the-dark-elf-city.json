@@ -82,7 +82,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q283-r8",
+   "words": "A low, elegant room cut into black rock, with a long curved sofa of black velvet at its back, full of violet and silver cushions. Heavy purple curtains with silver cords hang on the walls and are drawn aside before a round window, through which one sees the lit towers of an underground city. Tall silver candlesticks with violet candles stand between low black tables with silver goblets, and a silver chandelier shaped like a spider hangs from the ceiling.",
+   "light": "dim violet candlelight, soft silver gleams, deep black shade in the velvet"
   },
   {
    "name": "Hanging towers",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q283-r12",
+   "words": "A vast temple of black stone. A gigantic spider of polished silver stands at its back, bending over a black altar, its round body high under the vault and its eight long jointed legs planted like columns, four on each side. Eight violet gems glow as its eyes. Silver threads run from its body to all corners of the vault, and tall black pillars with silver flames burning on top of them stand along the walls.",
+   "light": "cold violet and silver light from the pillars' flames, long black shade under the vault"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Black velvet salon",
     "Poison shop"
    ],
-   "after": "The seat of the armchair is smooth and soft, and the box is gone."
+   "after": "The seat of the armchair is smooth and soft, and the box is gone.",
+   "picture": "q283-c1-1",
+   "words": {
+    "title": "A black velvet armchair full of needles, a little higher than a grown person.",
+    "before": "a high-backed armchair of black velvet with a carved silver frame, a little higher than a person. Hundreds of long, thin, shining steel needles stand straight up out of its seat, close together with their points upwards like a bed of nails, and in the middle of them sits a small locked silver box.",
+    "after": "the same black velvet armchair in the same place, its seat smooth, soft and whole, without a single needle, and no box on it."
+   },
+   "height": 1.15
   },
   {
    "name": "Dark elf with sunhat",
@@ -226,7 +239,14 @@
     "Black velvet salon"
    ],
    "after": "He sits with roped wrists and a black hood over his head, all ten purple nails spread out to dry.",
-   "classic": "hood over the head"
+   "classic": "hood over the head",
+   "picture": "q283-c1-2",
+   "words": {
+    "title": "A dark elf man on a stool, painting his nails.",
+    "before": "a grown, slender dark elf man with grey-violet skin, long pointed ears and long smooth white hair, in tight violet leather with silver buckles, sitting with crossed legs on a black stool. With a tiny brush he paints the nails of one hand purple and looks at them with great care. Beside him stands a wooden board with six small painted portraits, four of them crossed out with red paint.",
+    "after": "the same man with the same violet leather and grey-violet hands, sitting on the same stool beside the same board, a black cloth hood pulled over his whole head, his wrists tied together with rope before his chest, all ten purple nails spread out carefully to dry."
+   },
+   "height": null
   },
   {
    "name": "Spider bottle of venom",
@@ -454,7 +474,14 @@
     "Black city gate",
     "Needle bridge"
    ],
-   "after": "Both halves of the iron web stand wide open, with a hole where the lock was."
+   "after": "Both halves of the iron web stand wide open, with a hole where the lock was.",
+   "picture": "q283-w1",
+   "words": {
+    "title": "A black iron gate forged like a spider web, twice as high as a grown person.",
+    "before": "Two square black iron posts, one at the far end and one at the near end. Between them stands a closed double gate forged of black iron bars in the shape of one giant spider web, with rings and spokes, so narrow that not even an arm fits through. A thick round iron lock sits in the very centre of the web, where a spider would sit.",
+    "after": "The same two iron posts, both halves of the iron web swung wide open against them, and a free way between them. In the inner edge of each half, where the lock was, there is a rough, broken, half-round hole."
+   },
+   "height": 2.0
   }
  ]
 }

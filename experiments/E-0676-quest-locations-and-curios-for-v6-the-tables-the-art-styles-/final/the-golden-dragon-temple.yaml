@@ -32,6 +32,9 @@ rooms:
   ground: Bare polished planks
   cover: indoors
   holds: [fight, curio]
+  picture: q059-r6
+  words: "A quiet monks' workshop with walls of dark red wood and paper windows. Across its whole back, thin square sheets of gold hang in rows on fine lines like washing, trembling and shining. Below them stand low wooden benches with small round-headed hammers, leather pads, soft brushes and stacks of thin paper, a flat cushion before each. A half-gilded wooden dragon's head waits on a stand at one side, a shelf with clay pots stands at the other."
+  light: "soft daylight glowing through the paper windows, warm golden reflections from the hanging sheets"
 - name: Hall of small dragons
   concept: A long hall of red pillars, its walls covered to the roof with thousands of tiny golden dragons.
   ground: Polished red wood
@@ -62,6 +65,9 @@ rooms:
   ground: Mirror-black stone
   cover: indoors
   holds: [fight, boss]
+  picture: q059-r12
+  words: "A huge temple hall in red and gold. A golden dragon statue as big as a house lies coiled on a stepped platform at the back, its long, whiskered head raised high under the ceiling, one claw resting on a crystal ball. Thick red lacquered pillars with painted golden clouds stand in two rows before it, a broad bronze bowl with a tall flame burns at each side, and long yellow silk banners and round red lanterns hang between them."
+  light: "warm light from the two fire bowls and the red lanterns, mirrored deep in the black stone, the roof beams in shade"
 curios:
 - name: High offering bowl
   concept: A bronze bowl full of gold coins, hanging by three chains in an iron frame, higher than a person can reach.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Red ribbon cave, Gold leaf workshop]
   after: The three rings show one whole dragon, the bars are open and the box is gone.
+  picture: q059-c1-1
+  words: {title: "A stone pillar with three rings, half again as high as a grown person.", before: "a thick, round pillar of pale grey stone on a square base, made of three broad rings, one on top of the other, with gaps between them. A dragon in deep relief winds around the pillar, but the rings are turned the wrong way, so that its head, its body and its tail do not meet. Above the rings, under the pillar's flat stone cap, is a small hollow with golden bars, a small box behind them.", after: "the same stone pillar in the same place, its three rings turned so that the carved lines meet and one whole, unbroken dragon winds up around it from tail to head. The golden bars of the hollow above stand open like two little doors, and the hollow is empty."}
 - name: Half-shaven novice
   concept: A strong man in a novice's orange robe, with one half of his head shaved and long hair on the other, who has changed his mind.
   kind: person
@@ -128,6 +136,8 @@ curios:
   holds: [valuable item]
   rooms: [Gold leaf workshop, Red ribbon cave]
   after: The wooden stand is bare, with a scorch mark on it.
+  picture: q059-c1-2
+  words: {title: "A golden dragon mask on a wooden stand, as high as a grown person.", before: "a big festival mask of shining gold in the shape of a dragon's head, with ruby eyes, white pearls for teeth, curled golden whiskers and a red silk mane, set on top of an upright wooden stand with a cross-shaped foot. Two thin threads of grey smoke curl up out of its nostrils, which glow faintly red.", after: "the same wooden stand with the same cross-shaped foot in the same place, quite bare, a black scorch mark on the rounded wood at its top, no mask and no smoke."}
 - name: Giant teapot
   concept: An iron teapot as big as a barrel, steaming on a low brick stove, with a row of small cups in front of it.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Gold leaf workshop, "Pilgrims' stairs"]
   after: Both doors stand wide open, with a claw sticking in the keyhole.
+  picture: q059-w1
+  words: {title: "A red double door in a stone frame, almost twice as high as a grown person.", before: "A square frame of grey carved stone standing by itself, one post at its far end, one at its near end, with a small curved tiled roof on top. A shut double door of glossy red wood with rows of golden studs fills it. In its middle sits a big round golden lock plate, and in it a deep, black keyhole in the shape of a dragon's foot with three long, curved claws.", after: "The same stone frame with the same small roof. Both red door wings are swung wide open and away from us, one on the far post, one on the near post, the way between them free. The golden lock plate is on the near wing, and a dark, three-clawed dragon's foot of iron sticks in its keyhole like a key."}

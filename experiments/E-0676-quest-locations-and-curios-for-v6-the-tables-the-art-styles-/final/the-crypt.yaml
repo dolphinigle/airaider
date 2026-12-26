@@ -48,6 +48,9 @@ rooms:
   ground: Bare dark earth
   cover: indoors
   holds: [fight, curio]
+  picture: q159-r9
+  words: "A low, very old, dark stone vault. Five thick pillars stand in a row at the back, each carved as a kneeling giant with a beard and a bowed head, who carries the heavy roof on his back and his raised hands. Their stone faces are worn smooth, and small clay lamps stand burning on their knees. Between them one looks into further rows of stone giants, and stone chests with dusty lids stand along the side walls."
+  light: "small yellow lamp flames on the giants' knees, heavy brown shade all around"
 - name: Saints' treasure room
   concept: A small room full of silver busts, golden candlesticks and glass cases, shining behind a golden grille.
   ground: Black and gold tiles
@@ -63,6 +66,9 @@ rooms:
   ground: Worn black marble
   cover: indoors
   holds: [fight, boss]
+  picture: q159-r12
+  words: "A dark round crypt with a black marble altar at its back, and above it one big lamp of deep red glass, hanging on three chains. Around the altar a half circle of nine tall stone coffins stands upright against the wall, their lids moved aside, their insides lined with worn purple velvet and empty. Black candles as thick as arms burn on the altar steps, and ribs of dark stone meet in the vault above."
+  light: "a deep red glow from the hanging lamp, small candle flames, the open coffins in black shade"
 curios:
 - name: Skeleton with collection bag
   concept: A skeleton in a priest's robe, holding out a red velvet bag full of gold coins on a long pole.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Sleeping stone knights, Vault of kneeling giants]
   after: The stone knight's head rests on a soft red cushion, and the box is gone.
+  picture: q159-c1-1
+  words: {title: "A stone knight on his low tomb, waist-high to a grown person.", before: "a grey stone statue of a knight in full armour, lying on his back on a low, flat stone tomb, his stone hands folded on the hilt of a stone sword, his feet against a small stone lion. Instead of a pillow a small black iron box with a lock is pushed under his stone head and holds it up.", after: "the same grey stone knight on the same low tomb in the same place, his stone head resting on a soft red velvet cushion with golden tassels, and no iron box anywhere."}
 - name: Priest with hiccups
   concept: A strong dragonkin man in a white robe with a holy book, who gets the hiccups in the middle of every prayer.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Stair under the altar, Shroud room]
   after: He stands tall with his holy book raised, one hand on his heart and a relieved smile.
+  picture: q159-c1-2
+  words: {title: "A dragonkin man in a white robe.", before: "a grown, strong, tall dragonkin man with a horned dragon's head, bronze scales all over and a thick scaled tail, in a white priest's robe with a golden sash, a big closed holy book under one arm. He is caught in the middle of a hiccup: shoulders jerked up, one hand over his mouth, eyes wide, his face red with shame.", after: "the same man with the same face, horns and robe, standing tall and straight, holding his holy book up in one hand, the other hand on his heart, with a calm, relieved smile."}
 - name: Necromancer in a coffin
   concept: An elf necromancer in a black robe and a nightcap, napping in an open coffin and hugging his glowing green skull staff.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Tall dark chapel, Passage of old banners, Vault of kneeling giants]
   after: The bell has burst into two halves, with a gap between them wide enough to walk through.
+  picture: q159-w1
+  words: {title: "A giant bronze bell between two pillars, twice as high as a grown person.", before: "A giant bronze church bell, twice as high as a person, green with age, with a band of carved leaves around it and a broken wooden beam on its top, stands on its rim where it crashed down, stuck tightly between two thick, cracked stone pillars, one at its far end and one at its near end. It touches both, and no one can squeeze past.", after: "The same two stone pillars in the same places. The same bronze bell has burst from top to bottom into two halves like shells, one half leaning against the far pillar and one half against the near pillar, with a gap between them wide enough to walk through."}

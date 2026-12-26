@@ -27,6 +27,9 @@ rooms:
   ground: Old marble paving
   cover: outdoors
   holds: [fight, curio]
+  picture: q036-r5
+  words: "The wide front of a temple that is being rebuilt: a row of ten huge columns, some old, grey and chipped, the others new and dark red, under a triangular gable with half its stone figures missing. Wooden scaffolding with ladders, planks and hoisting wheels wraps the whole front like a basket. Blocks of red marble on rollers, heaps of sand and mortar tubs stand along the foot of the steps, and cypresses behind."
+  light: "soft, even daylight, light shade between the columns"
 - name: "Carpenters' shed"
   concept: A long open shed with saw benches, heaps of planks, and two huge doors that are only half finished.
   ground: Earth under wood shavings
@@ -62,6 +65,9 @@ rooms:
   ground: New red marble
   cover: half covered
   holds: [fight, boss]
+  picture: q036-r12
+  words: "A vast round hall whose dome is still only bare curved wooden ribs, with the open sky between them. At its back stands a giant god of new red stone, bald and stern, with four arms, only his head and shoulders polished, the rest rough and hidden behind scaffolding with ladders and buckets on ropes. Around the walls runs a ring of half-built red pillars, each with a different height, and dust sheets hang between them."
+  light: "soft daylight falling evenly through the bare ribs, red-brown shade along the wall"
 curios:
 - name: Golden column top
   concept: The carved top of a new column, standing on the ground, all its curled leaves beaten out of pure gold.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Lime kiln, Digging pit]
   after: The block has a square, empty hole in it.
+  picture: q036-c1-1
+  words: {title: "A block of hard mortar, waist-high to a grown person.", before: "a big, rough, square block of hard grey mortar, with the print of wooden boards on its sides and small pebbles in it. A small locked box of brown wood and brass is stuck fast in its top, sunk in crookedly, so that only one half with the lock sticks out.", after: "the same block of grey mortar in the same place, with a deep, clean, square, empty hole in its top and a few grey crumbs around it."}
 - name: Unpaid stonemason
   concept: A strong woman in dusty work clothes, sitting on a marble block and turning her empty purse upside down.
   kind: person
@@ -100,6 +108,8 @@ curios:
   rooms: ["Builders' camp", Temple front]
   after: He sits on the bucket with a sour face, his wrists roped together and the turnip on a string around his neck.
   classic: false prophet
+  picture: q036-c1-2
+  words: {title: "An orc man on a bucket with a turnip.", before: "a tall, thin, grown green-skinned orc man with short tusks, a long grey beard and wild grey hair, in a simple long white robe with a rope belt and sandals, standing on an upturned wooden bucket. With a holy look he raises a big white and purple turnip with green leaves high above his head in both hands.", after: "the same man with the same face, beard and white robe, sitting on the same upturned bucket with a sour face, his wrists tied together in front of him with rope, the same turnip hanging on a string around his neck like a medal."}
 - name: Giant bronze head
   concept: The huge bronze head of an old god, lying on one ear, its curly beard shining like gold.
   kind: thing
@@ -182,3 +192,5 @@ curios:
   rooms: [Fallen columns, Tree hall, Temple front]
   after: Its mouth is wide open like a doorway, and the way leads through it.
   classic: stone face that must be fed
+  picture: q036-w1
+  words: {title: "A giant stone face with a stone bowl in front of it, almost twice as high as a grown person.", before: "A giant, round, plump face carved from one thick wall of grey stone, standing on its chin, one ear at its far end and one ear at its near end, so that it closes the whole way. Its fat lips are pressed tightly together, its brows are drawn up, and its stone eyes squint down greedily at a wide stone bowl on a short foot in front of its chin, which is quite empty.", after: "The same stone face in the same place with the same bowl, now full of steaming brown stew, set aside at its near ear. Its mouth stands wide open from the nose down to the ground, a tall, round-topped doorway between the stone lips, through which one looks to the other side."}

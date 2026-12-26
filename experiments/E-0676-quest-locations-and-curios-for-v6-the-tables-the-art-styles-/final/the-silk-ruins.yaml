@@ -65,6 +65,9 @@ rooms:
   ground: A round floor of purple stone
   cover: half covered
   holds: [fight, boss]
+  picture: q076-r12
+  words: "The inside of a gigantic round building whose dome has broken open like an eggshell, with the open sky above its wide jagged hole. From its edges enormous lengths of purple silk sweep down and run together at one point in the middle of the back, like the petals of a flower hanging upside down, thin violet threads of light between them. Below, where they meet, stands a round marble dais. Cracked white columns circle the hall."
+  light: "soft daylight from the broken dome, coloured violet by the silk, cool shade between the columns"
 curios:
 - name: Lion with a full mouth
   concept: "A stone lion's head as high as a person, its wide open mouth heaped full of shining gold coins."
@@ -84,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Silk-roofed street, Fallen palace gate]
   after: The broken column stands there with nothing on its top.
+  picture: q076-w2
+  words: {title: "A broken marble column, twice as high as a grown person.", before: "a round, fluted white marble column on a square base, twice as high as a person, broken off jagged at its top, with a little ivy around its foot. A small locked wooden box with iron bands stands up there on the broken top, far out of reach.", after: "the same broken marble column on the same base with the same ivy, nothing standing on its jagged top."}
 - name: Spellbound dancer
   concept: "An elf man in a dancer's silk clothes and a glowing collar, standing stiffly on one leg with blank purple eyes."
   kind: person
@@ -191,3 +196,5 @@ curios:
   rooms: [Blindfolded statues, Staircase of lamps, Giant reel cellar]
   after: The ribbons hang down on both sides of the archway, and the seal lies on the ground, dark and broken.
   classic: magic seal
+  picture: q076-w1
+  words: {title: "A stone archway closed by purple ribbons, twice as high as a grown person.", before: "Two old white stone posts, one at the far end and one at the near end, joined at the top by a round stone arch. Broad, shining purple silk ribbons are stretched across the whole opening from side to side, crossing each other like a tight lattice without a gap wide enough for a person. Where they all cross, in the middle, sits a round seal of glowing purple wax as big as a plate, with an eye pressed into it.", after: "The same two posts with the same arch. All the ribbons are loose and hang straight down in two bunches, one along the far post and one along the near post, and the whole opening between is free. The wax seal lies at the foot of the near post, dark, without any glow, broken in two."}

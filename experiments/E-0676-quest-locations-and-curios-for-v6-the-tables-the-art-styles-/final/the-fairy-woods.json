@@ -188,7 +188,30 @@
     "before": "a flat, round tree stump, as high as a person's waist, with a small iron treasure box with a golden lock on top of it. Hundreds of fine silver threads run over the box and down to dozens of tiny wooden pegs, which are stuck into the bark all around, and tie it down tightly.",
     "after": "the same stump in the same place with nothing on its top but a loose tangle of silver threads, more loose threads hanging down its bark, and a few tiny pegs lying on it."
    },
-   "height": 0.7
+   "height": 0.7,
+   "sources": [
+    {
+     "type": "glint",
+     "x": 0.465,
+     "y": 0.217,
+     "w": 0.07,
+     "h": 0.14,
+     "color": "#ffd76a",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Roguery",
+     "x": 0.46,
+     "y": 0.22
+    },
+    {
+     "skill": "Crafting",
+     "x": 0.4,
+     "y": 0.74
+    }
+   ]
   },
   {
    "name": "Man with a donkey's head",
@@ -296,7 +319,20 @@
     "before": "a big round wicker basket with two handles, as high as a person's waist, heaped high with hundreds of tiny silk shirts, dresses and trousers in all colours, none of them bigger than a hand, a few hanging over its rim.",
     "after": "the same basket in the same place, empty, so that one looks at its bare woven inside over the rim, with one tiny red and white striped sock hanging over the rim."
    },
-   "height": 0.65
+   "height": 0.65,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Tailoring",
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "skill": "Artistry",
+     "x": 0.7,
+     "y": 0.45
+    }
+   ]
   },
   {
    "name": "Beetles with a golden coach",

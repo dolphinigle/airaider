@@ -43,6 +43,9 @@ rooms:
   ground: Broken round tiles
   cover: indoors
   holds: [fight, curio]
+  picture: q058-r8
+  words: "A round tower room of thick grey stone. One blow of a dragon's claw has torn five long, slanting slits through its curved back wall, from the ceiling almost down to the ground, and through them one sees sky and faraway mountains. A split four-poster bed with torn blue curtains, a cracked mirror and an overturned chest stand along the wall, a tapestry hangs in five ribbons, and broken stones lie heaped under the slits."
+  light: "soft, cool daylight through the five slits, grey shade along the round wall"
 - name: Castle chapel
   concept: A small high chapel with stone knights along its walls and one tall coloured window still whole.
   ground: Pale chapel stone
@@ -63,6 +66,9 @@ rooms:
   ground: Black and white marble
   cover: half covered
   holds: [fight, boss]
+  picture: q058-r12
+  words: "The great hall of a castle without its roof, the sky above it. Between its two rows of tall, scorched pillars lies a giant round nest, as high as two men, built of charred roof beams, red and golden banners, long tables, spears and hundreds of knights' shields. The big round window in the back wall behind it has lost its glass, stone ravens sit on the wall's broken top, and torn flags still hang from the pillars."
+  light: "soft, even daylight from the open roof, cool shade behind the pillars"
 curios:
 - name: Kobolds at dice
   concept: Three kobolds sitting around an old drum, throwing dice for a heap of gold coins.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Castle chapel, Clawed tower room]
   after: One side of the chandelier is bent up, and there is nothing under it.
+  picture: q058-c1-1
+  words: {title: "A fallen iron chandelier, knee-high to a grown person at its rim.", before: "a wide, round chandelier of black iron, as wide as a cart, lying flat on the ground where it has fallen: one big ring with a dozen curved arms, burnt-out candle stumps on them, and a broken chain in its middle. A small locked box is pinned under its ring, half of it sticking out in front, one iron arm pressed across its lid.", after: "the same iron chandelier lying in the same place, one side of its ring with three of its arms bent high up like a lifted lid, a clear, empty space under it, and no box."}
 - name: Squire without a knight
   concept: An elf man in a squire's red tunic, sitting on a wooden box and sadly hugging a knight's big helmet.
   kind: person
@@ -92,6 +100,8 @@ curios:
   rooms: ["Knights' camp", Burned stable]
   after: He sits up proudly on the box with the shining helmet on his head and a big smile under it.
   classic: squire without a knight
+  picture: q058-c1-2
+  words: {title: "An elf man on a wooden box with a big helmet.", before: "a slim, grown elf man with a narrow, adult face, long pointed ears and chestnut-brown hair tied at his neck, in a squire's red tunic with a white cross belt, grey hose and boots, sitting on a plain wooden box. He hugs a knight's big, dented steel helmet with a blue plume in his lap, his cheek against it, his eyes sad.", after: "the same man with the same face, brown hair and red tunic, sitting very straight on the same box, one fist on his chest. The same helmet, now polished and without a dent, sits on his head, its visor up and its blue plume standing tall, a big proud smile under it."}
 - name: Robber stuck in armour
   concept: A big orc robber in a stolen suit of armour far too small for him, unable to bend an arm or a leg.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Burned gatehouse, Clawed tower room, Castle kitchen]
   after: The beams lie in two heaps, with a clear path between them.
+  picture: q058-w1
+  words: {title: "A long heap of charred roof beams, one and a half times as high as a grown person.", before: "One long, high heap of thick, square, charred black roof beams, fallen across each other like a dropped bundle of sticks, reaching without a gap from its far end to its near end. Broken red roof tiles, bent iron brackets and grey ash fill all the holes between them, and two beams stick up steeply out of the top.", after: "The same black beams and red tiles in two lower heaps, one at the far end and one at the near end, the beams stacked roughly side by side in each, their ends freshly sawn and pale. Between the two heaps lies a wide, clear way with only a little ash on it."}

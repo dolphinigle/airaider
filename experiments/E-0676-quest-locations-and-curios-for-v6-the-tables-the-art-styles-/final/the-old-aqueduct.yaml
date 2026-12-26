@@ -28,6 +28,9 @@ rooms:
   ground: Flat trodden grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q336-r5
+  words: "A mighty old aqueduct of pale stone crosses the back, two rows of tall arches one above the other. In the middle one arch has come down, and the broken ends of the water channel jut out on both sides of the wide gap with a few creepers hanging from them. The giant square blocks lie in a heap in the high grass below, overgrown with dark ivy, and through the gap one sees green hills and a far little town."
+  light: "mild, even daylight, cool shade under the standing arches"
 - name: Cowshed arch
   concept: A deep stone arch used as a cowshed, with hay, milk pails and rows of big cow bells on its walls.
   ground: Straw over flat stones
@@ -63,6 +66,9 @@ rooms:
   ground: A flat paved yard
   cover: outdoors
   holds: [fight, boss]
+  picture: q336-r12
+  words: "A square royal tower of white stone with a blue slate roof and long blue flags sits perched on top of the highest arches of an old aqueduct, like a nest on a branch. A narrow wooden stair zigzags up to it between the stone pillars, from landing to landing, with small lanterns. Under the arches, behind the open yard, stand guards' huts, an archery target, a covered well and stacked stone blocks."
+  light: "clear, soft daylight, broad cool shade beneath the arches"
 curios:
 - name: Hen on gold coins
   concept: A fat brown hen in a straw basket, sitting on a heap of gold coins that somebody has hidden from the tax collector.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Village fountain square, Fallen arch, Old water channel]
   after: Clear water runs from the jug again, and the box is gone.
+  picture: q336-c1-1
+  words: {title: "A stone water goddess with a jug, higher than a grown person.", before: "an old, mossy grey stone statue of a grown goddess in a long, folded dress with water lilies in her hair, standing in a small, round, dry stone basin and tipping a big stone jug forward with both arms. A small iron box is stuck fast in the jug's mouth, and only a single drop falls from it.", after: "the same mossy stone goddess in the same basin with the same jug. Clear blue water now runs from the jug's open mouth in a broad stream and fills the basin at her feet, and the box is gone."}
 - name: Kneeling farmhand
   concept: A big orc farmhand in muddy boots on one knee, a barrel lid for his shield, holding out his rake to be knighted.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Old water channel, Fallen arch, Grape-treading yard]
   after: The vine has only its green leaves left, and nothing glows.
+  picture: q336-c1-2
+  words: {title: "An old grapevine on a wooden post, one and a half times as high as a grown person.", before: "an ancient grapevine with a thick, crooked, twisted brown trunk, growing up a tall wooden post with one crossbeam at its top, its branches with broad green leaves spread along the beam. A dozen heavy bunches of grapes hang down from it, each grape glowing purple from inside like a little lamp.", after: "the same crooked vine on the same post with the same crossbeam, with only its broad green leaves, a few short cut stalks where the bunches hung, no grape and no glow."}
 - name: Wine barrel on wheels
   concept: A fat wine barrel on a small two-wheeled cart, with a wreath of vine leaves on its front.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Arches in the meadow, Fallen arch, Washing place]
   after: There is a hole in the bricks, big enough to walk through, with the broken seal beside it.
+  picture: q336-w1
+  words: {title: "A stone arch closed with new bricks, nearly twice as high as a grown person.", before: "One old, weathered arch of pale stone blocks, with a thick pillar at its far end and one at its near end. Its whole opening is closed from the ground to the top with clean, new, orange-red bricks and wet white mortar. In the middle of the bricks sits a round seal of dark red wax, as big as a plate, with a crown pressed into it and two blue ribbons.", after: "The same old stone arch, still filled with the same new bricks at its sides and top. Through the middle of the bricks goes a ragged hole from the ground up, higher than a person, so that one looks through it. The broken bricks lie in a low heap at the foot of the near pillar, the red seal in two halves on top of them."}

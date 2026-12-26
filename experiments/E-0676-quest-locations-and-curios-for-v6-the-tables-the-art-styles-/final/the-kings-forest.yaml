@@ -37,6 +37,9 @@ rooms:
   ground: Trodden dry mud
   cover: outdoors
   holds: [fight, curio]
+  picture: q331-r7
+  words: "A double row of strong pens built of thick round logs stands along the back, one row behind the other, with low shingle roofs. Over every muddy plank door hangs a big painted wooden shield with a coat of arms: a golden crown on blue, a white tower on red, a green oak leaf, a black boar's head. Wooden feeding troughs, forks and sacks of acorns lean against the logs, and tall old oaks rise behind the pens."
+  light: "soft daylight through oak leaves, cool brown shade inside the pens"
 - name: Royal picnic glade
   concept: A wide clearing with a blue silk pavilion and a very long table laid with white linen, silver and candlesticks.
   ground: Soft mown grass
@@ -63,6 +66,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: hunter's lodge
+  picture: q331-r12
+  words: "A high hall with white walls and dark oak timbers, three tall windows of small clear panes in its back wall. In front of the middle window, on a low step, stands the King's great oak chair, its back carved with a crowned stag's head and its seat covered in green velvet. Long green banners with golden oak leaves hang between the windows, hundreds of boar spears stand in neat racks along the walls, and an antler chandelier hangs above."
+  light: "warm, clear daylight falling through the tall windows onto the wood"
 curios:
 - name: Baron in a log
   concept: A rich baron stuck at his belly in the end of a hollow log, gold coins pouring out of the fat purse in his hand.
@@ -83,6 +89,8 @@ curios:
   rooms: [Stag gate, Boar pens]
   after: The boards of the stocks are open, and the box is gone.
   classic: stocks
+  picture: q331-c1-1
+  words: {title: "Foot stocks with an iron box locked in, thigh-high to a grown person.", before: "wooden foot stocks: two heavy oak boards, one on top of the other, standing on edge between two short thick posts, with two round holes where the boards meet and a padlock at one end. The thick iron handle of a small treasure box with a golden lock is clamped in one of the holes, so that the box hangs in front of the boards like a caught thief.", after: "the same stocks between the same two short posts, the upper board swung up on its hinge, so that the holes are only open half circles, the padlock hanging loose, and no box anywhere."}
 - name: Huntress who never shoots
   concept: A wolfkin woman in a royal hunter's green coat on her packed bag, one arm around a big stag, waving to the squad.
   kind: person
@@ -112,6 +120,8 @@ curios:
   rooms: [Royal riding path, Boar pens]
   after: The stump is split down the middle, and the horn is gone.
   classic: beast's horn
+  picture: q331-c1-2
+  words: {title: "A splintered oak stump with a giant horn through it, as high as a grown person.", before: "the thick, splintered stump of an old oak, as high as a person, standing on its spreading roots, its top torn into long pale splinters. A huge, curved, black beast's horn is rammed level through the middle of the trunk, its sharp tip coming out at one side and its thick end at the other, glittering with fine veins of gold.", after: "the same oak stump on the same roots, split down its middle from top to bottom into two halves that lean apart but still join at the roots, with a dark hollow between them and no horn."}
 - name: Hanging hams
   concept: A sturdy wooden frame hung with two rows of smoked hams, each with a little red royal seal.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Royal riding path, Boar pens, Forest brook]
   after: Both wings of the gate stand wide open.
+  picture: q331-w1
+  words: {title: "A gate of antlers between two stone posts, nearly twice as high as a grown person.", before: "A high double gate made of hundreds of pale brown stag antlers, all their points hooked tightly into one another like a thorn hedge. It is closed between two square grey stone posts with stone acorns on top, one at its far end and one at its near end, and in its middle the points of both wings are locked together without a gap.", after: "The same two stone posts with stone acorns. Both antler wings have swung wide open away from the heroes, each still hanging by iron hinges on its own post, and the whole way between the posts is empty."}

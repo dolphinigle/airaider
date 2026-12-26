@@ -74,7 +74,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q083-r7",
+   "words": "A tall tomb chamber of yellow stone blocks. High up on the back wall four carved stone lions' heads sit in a row, and out of each open mouth a thick stream of golden sand pours down. It has already piled up into high, soft heaps against the walls, burying the painted pillars and a row of tall clay jars. A shut stone door is drowned in sand up to its middle, an old lamp in a niche above it.",
+   "light": "warm yellow light from the lamp in its niche, the falling sand glittering in it, brown shade above"
   },
   {
    "name": "Room of sooty mouths",
@@ -124,7 +127,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q083-r12",
+   "words": "A high, round tomb of dark stone. In its middle, on five round steps, lies a richly carved golden coffin in the shape of a crowned king with folded arms. Above it hangs the ceiling itself: a huge stone beast looks straight down, its horned head in the middle, its two wings spread over the whole roof, every feather carved, their tips coming down the walls like a tent. Tall bronze lamps stand around the steps.",
+   "light": "warm light from the bronze lamps on the gold, the stone wings above lost in shade"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Corridor of arrows",
     "Falling sand room"
    ],
-   "after": "The two spiked slabs have clapped together, and the box is gone."
+   "after": "The two spiked slabs have clapped together, and the box is gone.",
+   "picture": "q083-c1-1",
+   "words": {
+    "title": "Two stone slabs with iron spikes and a post between them, one and a half times as high as a grown person.",
+    "before": "two tall, thick stone slabs standing upright, face to face, on one long flat stone base, two steps apart, their inner sides full of long, sharp iron spikes that point at each other. Exactly in the middle between them stands a thin stone post with a small locked box on its top.",
+    "after": "the same two stone slabs on the same base, clapped tightly together in the middle into one thick block, a few bent spikes sticking out of the seam between them. The thin post and the box are gone."
+   },
+   "height": 1.5
   },
   {
    "name": "Woman on a trap plate",
@@ -302,7 +315,14 @@
     "Falling sand room",
     "Unlucky robbers' hall"
    ],
-   "after": "The bony arm hangs out of the coffin without a single bracelet."
+   "after": "The bony arm hangs out of the coffin without a single bracelet.",
+   "picture": "q083-c1-2",
+   "words": {
+    "title": "A stone coffin with its lid a little open, as high as a grown person's waist.",
+    "before": "a long stone coffin carved with lotus flowers, on four short feet, its heavy lid pushed open by a hand's width. Out of the gap hangs the thin arm of a skeleton, clean white bones, down over the side of the coffin, with six broad golden bracelets on it from its wrist to its elbow.",
+    "after": "the same stone coffin with the same lid open by the same gap, the same white bone arm hanging down over its side, without a single bracelet."
+   },
+   "height": 0.75
   },
   {
    "name": "Kind ghost healer",
@@ -456,7 +476,14 @@
     "Boulder passage",
     "Tomb doorway"
    ],
-   "after": "The two pans hang level, and the stone door stands open."
+   "after": "The two pans hang level, and the stone door stands open.",
+   "picture": "q083-w1",
+   "words": {
+    "title": "A stone door in its frame with big bronze scales beside it, almost twice as high as a grown person.",
+    "before": "Two broad yellow stone posts, one at the far end and one at the near end, with a stone beam across their tops and a shut stone door between them. On the front of the near post, on a strong bronze arm, hang big bronze scales with two round pans on chains. A carved stone heart lies in one pan and pulls it down low; the other pan hangs high up and is empty.",
+    "after": "The same two posts with the same beam, the stone door swung wide open and folded back against the far post, the way between the posts free. The same bronze scales still hang on the near post, both pans now exactly level, the stone heart in one and a small white heap of flour in the other."
+   },
+   "height": 1.9
   }
  ]
 }

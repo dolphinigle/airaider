@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q216-r4",
+   "words": "A high, white hall in a castle that stands on its head. White stairs with golden railings run upside down across the ceiling, up and down in zigzags, from one closed blue door to the next, and all these doors hang high in the walls, with nothing below them. Golden chandeliers grow stiffly up from the back of the hall like small trees with their candles lit, and an upside-down fireplace is built into the wall.",
+   "light": "pale, even light from the candles of the chandeliers, soft bluish shade in the corners of the ceiling"
   },
   {
    "name": "Upside-down bedroom",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q216-r12",
+   "words": "A huge ruined hall that stands on its head. High up on the ceiling a red carpet runs to a golden throne, which hangs upside down there with its red canopy. Right below it, at the back of the open floor, somebody has built a new throne out of fallen beams, broken golden frames and torn red cloth. Tall windows with pointed arches stand upside down in the walls, and cracked pillars grow thinner towards the ground.",
+   "light": "dim daylight through the upside-down windows, a few torches beside the new throne, dusty shade above"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Upside-down bedroom",
     "Stairs across the ceiling"
    ],
-   "after": "There is a big hole in the bottom of the chest, and it is empty."
+   "after": "There is a big hole in the bottom of the chest, and it is empty.",
+   "picture": "q216-c1-1",
+   "words": {
+    "title": "A treasure chest upside down on its lid, waist-high to a grown person.",
+    "before": "a big iron-bound wooden treasure chest standing upside down on its curved lid, a little tilted, its four short feet and its flat bottom boards on top, its lock upside down at the front. The lid is open by a finger's breadth, and a few gold coins have been squeezed out of the gap and lie at its front.",
+    "after": "the same chest standing upside down in the same place, a big hole with broken edges in the flat boards on its top, so that one looks into its dark, empty inside, and not one gold coin anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Table on its back",
@@ -174,7 +187,14 @@
     "Upside-down kitchen",
     "Stairs across the ceiling"
    ],
-   "after": "The table still lies there with its legs in the air, a pale square where the box was."
+   "after": "The table still lies there with its legs in the air, a pale square where the box was.",
+   "picture": "q216-c1-2",
+   "words": {
+    "title": "A heavy table upside down, waist-high to a grown person.",
+    "before": "a heavy table of dark oak lying upside down on its top, its four thick, turned legs sticking straight up in the air. On its underside, which is now on top, in the middle between the four legs, a flat little wooden box with a small lock is nailed on with iron nails and stands up from the boards.",
+    "after": "the same table lying upside down in the same place with its four legs in the air, on its underside only a pale, clean square with four small nail holes where the box was."
+   },
+   "height": 0.75
   },
   {
    "name": "Dizzy explorer",
@@ -454,7 +474,14 @@
     "Upside-down gatehouse",
     "Armour hall overhead"
    ],
-   "after": "The door is wide open, and the lion face on it smiles."
+   "after": "The door is wide open, and the lion face on it smiles.",
+   "picture": "q216-w1",
+   "words": {
+    "title": "A heavy door standing upside down in a stone frame, more than one and a half times as high as a grown person.",
+    "before": "A thick, dark wooden door, closed, in a heavy grey stone frame, whose two sides stand on the ground, one at the far end and one at the near end. Everything on it is upside down: its rounded top is at the ground, its flat foot is above, its iron hinges point the wrong way, and in its middle a big living bronze lion's face with a ring in its mouth hangs upside down, its mane below, its chin on top, and scowls at the heroes.",
+    "after": "The same stone frame with the same upside-down door swung wide open against its far side, the way through the frame empty and free. On the open door the same bronze lion's face, still upside down, now smiles with raised cheeks."
+   },
+   "height": 1.6
   }
  ]
 }

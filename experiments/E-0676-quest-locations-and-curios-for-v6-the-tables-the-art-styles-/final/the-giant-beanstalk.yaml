@@ -54,6 +54,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: giant's table top
+  picture: q142-r10
+  words: "The top of a giant's kitchen table. A round, crusty loaf of bread as big as a hill lies at the back with a slice cut off, a blue and white clay jug stands beside it like a tower, and one thick yellow candle, as tall as a tree, burns in a brass holder. A wooden spoon as long as a ship leans on the loaf, and far behind one sees the dim shelves of a giant kitchen."
+  light: "warm golden light from the giant candle, the kitchen behind in soft brown shade"
 - name: Giant's overgrown kitchen
   concept: A kitchen as high as a mountain, with green bean shoots bursting in through the window and climbing over stove and shelves.
   ground: Giant grey floor tiles
@@ -64,6 +67,9 @@ rooms:
   ground: Tightly woven green shoots
   cover: outdoors
   holds: [fight, boss]
+  picture: q142-r12
+  words: "The very top of a giant beanstalk. A ring of enormous heart-shaped green leaves, each as big as a sail, stands up around the back like the points of a crown, with thick curling tendrils winding between them. White bean flowers as large as houses open on tall stems, and long green pods hang down beside them, bulging with beans as big as wagons. Between the leaves there is only open sky."
+  light: "clear, even daylight high above everything, shining softly through the thin green leaves"
 curios:
 - name: Giant's purse
   concept: A giant's red purse as big as a bed, its brass clasp snapped shut on a gold coin as big as a plate.
@@ -75,6 +81,8 @@ curios:
   rooms: ["Giant's table top", "Giant's doorstep"]
   after: The brass clasp gapes wide open, and there is not one coin left in the purse.
   classic: giant's purse
+  picture: q142-c1-1
+  words: {title: "A giant's red purse, chest-high to a grown person.", before: "a giant's fat, round purse of dark red leather, as big as a bed, lying on its flat bottom, its two brass clasp balls snapped shut on top. A gold coin as big as a plate is caught between the two edges of the brass frame and sticks half out.", after: "the same red purse in the same place, its brass frame gaping wide open like a mouth, the leather sunken and wrinkled, its dark inside quite empty, and not one coin anywhere."}
 - name: Giant's sugar bowl
   concept: A giant's sugar bowl as high as a person's chest, with a small locked box stuck deep in the hard white sugar.
   kind: thing
@@ -84,6 +92,8 @@ curios:
   holds: [loot box]
   rooms: ["Giant's table top", "Giant's doorstep"]
   after: There is a deep hole in the sugar, and the box is gone.
+  picture: q142-c1-2
+  words: {title: "A giant's sugar bowl, chest-high to a grown person.", before: "a giant's round white porcelain sugar bowl with blue flowers and two curved handles, as high as a person's chest, without a lid, filled over its rim with hard, sparkling white sugar in lumps. The corner of a small locked box is stuck deep in the sugar on top.", after: "the same sugar bowl in the same place, a deep hole with crumbly edges in the middle of its white sugar, a few sugar lumps on the rim, and no box anywhere."}
 - name: Farmer without a cow
   concept: A strong woman in farm clothes, sitting on a milking stool and sadly holding up an empty cow's halter to the squad.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Cloud bean field, Tendril bridge, Foot of the beanstalk]
   after: The gate stands wide open between its two posts.
+  picture: q142-w1
+  words: {title: "A garden gate, twice as high as a grown person.", before: "A closed garden gate of tall green-painted boards with a rounded top, twice as high as a person, between two thick white wooden posts, one at its far end and one at its near end. The boards stand close beside each other without a gap. Its only latch, a big iron one, sits at the very top, far out of reach.", after: "The same two white posts in the same places. The same green gate has swung wide open on its hinges and stands folded back against the far post, its iron latch lifted, and the whole way between the posts is free."}

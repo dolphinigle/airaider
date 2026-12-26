@@ -82,7 +82,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q356-r8",
+   "words": "A crooked old mill of rotten grey boards, three floors high, leans over a dry stream bed. Its huge wooden water wheel has fallen from its axle and leans against the wall, taller than the door, with some of its paddles broken off and dead weeds hanging from it. The empty wooden water channel ends in the air above it. Its roof has holes, and behind it stand bare willows and the roofs of a dead village.",
+   "light": "pale, misty, even daylight, dark shade inside the broken windows"
   },
   {
    "name": "Burst graves",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q356-r12",
+   "words": "The inside of a huge, dark old barn with thick posts and high crossbeams. Thousands of brown, muddy footprints of bare feet and boots run in lines all over it: up the plank walls, around the posts, along the beams and across the underside of the roof. A hayloft with a broken ladder, a hanging rope with a hook, a heap of grey hay and a high, half-open double door with mist outside are at the back.",
+   "light": "weak, grey light through the door and the gaps between the planks"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Dead farmyard",
     "Rotten water mill"
    ],
-   "after": "It lies flat with its chin on its paws, and the box is gone."
+   "after": "It lies flat with its chin on its paws, and the box is gone.",
+   "picture": "q356-c1-1",
+   "words": {
+    "title": "A zombie dog in front of its kennel, chest-high to a grown person.",
+    "before": "a small wooden dog kennel with a pointed roof and a round doorway, and close in front of it a big, thin, full-grown zombie dog with patchy grey fur, pale green eyes and one ear hanging down, standing on its four legs. It holds a small locked box in its mouth like a stick, and its tail, of which only the clean white bones are left, wags happily.",
+    "after": "the same grey dog in front of the same kennel, lying flat on its belly with its chin on its front paws, looking up contentedly, its bony tail curled beside it, its mouth empty and no box anywhere."
+   },
+   "height": 0.9
   },
   {
    "name": "Stinking pig farmer",
@@ -275,7 +288,14 @@
     "Muddy village road",
     "Rotten water mill"
    ],
-   "after": "Only one cracked wheel and the loose rope are left."
+   "after": "Only one cracked wheel and the loose rope are left.",
+   "picture": "q356-c1-2",
+   "words": {
+    "title": "A stack of new cart wheels, higher than a grown person.",
+    "before": "a tall stack of new, pale yellow wooden cart wheels with thick spokes, lying flat one on top of another, about ten of them, higher than a person, with a thick rope tied around the whole stack from top to bottom.",
+    "after": "one single wooden cart wheel lying flat in the same place, with a long crack through its rim, and the thick rope lying in loose loops on top of it. All the other wheels are gone."
+   },
+   "height": 1.25
   },
   {
    "name": "Painted wedding chest",
@@ -454,7 +474,14 @@
     "Rotten water mill"
    ],
    "after": "The wagon stands loaded on its wheels again, turned to the side, with a free path beside it.",
-   "classic": "overturned wagon"
+   "classic": "overturned wagon",
+   "picture": "q356-w1",
+   "words": {
+    "title": "A big farm wagon lying on its side, one and a half times as high as a grown person.",
+    "before": "A big, heavy farm wagon with four spoked wheels, lying on its side, so that its long plank bottom stands up like a wall, from its far end to its near end, two of its wheels high in the air. Barrels, chairs and a black iron stove have spilled out of it and lie heaped close against it, so that nobody can get around.",
+    "after": "The same farm wagon stands upright on its four wheels again at the far end only, turned to the side, its shafts pointing away. The same barrels, chairs and iron stove are neatly loaded and tied on it, and the whole near part of the place beside it is free."
+   },
+   "height": 1.55
   }
  ]
 }

@@ -13,6 +13,9 @@ rooms:
   ground: Short trampled grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q210-r2
+  words: "An endless plain of tall golden grass, lying in long, soft waves like a sea, every stalk glowing gently from within. The land rolls away hill behind hill, with a few huge, lonely, flat-topped trees standing black against a deep blue night sky full of stars, which is painted solid behind them. A band of pale turquoise light winds across that sky, and tall standing stones with glowing white pictures of deer and buffalo lean in the grass."
+  light: "an even, soft golden glow from the grass itself, the far hills in deep blue shade"
 - name: Glowing herd trail
   concept: A wide trail winding away over the golden plain, every hoof print in it glowing blue.
   ground: Hard trampled earth
@@ -63,6 +66,9 @@ rooms:
   ground: Worn pale stone
   cover: outdoors
   holds: [fight, boss]
+  picture: q210-r12
+  words: "The skull of a buffalo as big as a castle, white, lying with its long face towards us and filling the whole back. Its two horns rise at both sides like curved towers with small lit windows, a wooden walkway with banners of hide runs along its brow, and orange firelight shines out of its open mouth, which is a gateway with teeth like pillars, and out of its two eye holes. Giant ribs stand like arches behind it."
+  light: "even, cool grey daylight, warm firelight out of the open mouth and the eye holes"
 curios:
 - name: Skull with golden horns
   concept: A white buffalo skull on a pole, its wide horns covered with thick gold.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Sleeping buffalo hills, Golden grass plain]
   after: The log has a dozen little holes in it, and the box is gone.
+  picture: q210-c1-1
+  words: {title: "An upright log with a box pinned to it by arrows of light, one and a third times as high as a grown person.", before: "a thick, upright tree log with rough brown bark, standing on its flat cut end, one and a third times as high as a person. In its middle a small wooden box with a lock is held against the bark by a dozen arrows made of clear, glowing blue light, which stick deep in the wood close around it and through its edges.", after: "the same upright log in the same place, without any arrow and without the box, a dozen small, round, dark holes in its bark in the middle."}
 - name: Huntress with a bow
   concept: A dragonkin huntress sitting helplessly on a rock, looking around for help, a cheeky ghost hare on her knee with her arrow right through it.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Moonlit water hole, Golden grass plain]
   after: She sits on the rock with a wide grin, her bow over her shoulder and all her arrows back in the quiver.
+  picture: q210-c1-2
+  words: {title: "A dragonkin huntress on a rock with a ghost hare on her knee.", before: "a slim grown dragonkin woman with a woman's face, light brown skin, two short curved green horns, a scaled green tail and a long black braid, in a leather hunting vest and trousers, sitting on a low grey rock, a bow in one hand, the other hand raised helplessly, looking around for help. On her knee sits a cheeky, see-through, pale blue glowing ghost hare with long ears, a wooden arrow stuck harmlessly through its misty body.", after: "the same woman with the same face, horns, tail and clothes on the same rock with a wide grin, her bow over her shoulder, all her arrows with red feathers standing neatly in the quiver at her hip, and no hare anywhere."}
 - name: Elegant big-game hunter
   concept: An elf lady in a white hunting coat and a feathered hat, sawing the tall glowing antlers off a sad ghost stag on a rope.
   kind: person
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Golden grass plain, Moonlit water hole, Painted hide gate]
   after: A clear, wide path leads through the middle of the grass.
+  picture: q210-w1
+  words: {title: "A wall of plaited golden grass, nearly twice as high as a grown person.", before: "A high, dense wall of thick golden grass stalks that grow out of the ground, plaited over and under each other like a giant woven mat, from its far end to its near end, with feathery ears of seed along its top and a soft shine of its own. It is closed everywhere, without a hole.", after: "The same wall of plaited golden grass with a wide, clear opening through its middle, down to the ground: a high plaited piece still standing at the far end and another at the near end, and cut golden stalks lying flat close to the feet of both."}

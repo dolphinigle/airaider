@@ -44,6 +44,9 @@ rooms:
   ground: A broad gravel bank
   cover: indoors
   holds: [fight, curio]
+  picture: q213-r8
+  words: "A deep, dark cave with a wild black river rushing through it behind a wide bank of gravel, white foam on its waves. Two giant bridge posts of rough stone blocks rise out of the water, each as thick as a tower, with a few broken beams on their tops. Big wooden troll signs without words, bones tied into bundles and rusty lanterns on chains hang from the posts, and wet dripstones shine on the far wall."
+  light: "dull, greenish light from the rusty lanterns, pale gleams on the foam, the roof in black shade"
 - name: Trolls' bath cave
   concept: A cave pool full of steam and soap suds, with half a ship as a bathtub and a pine tree as a back brush.
   ground: Wet flat rock
@@ -64,6 +67,9 @@ rooms:
   ground: Bare black rock
   cover: indoors
   holds: [fight, boss]
+  picture: q213-r12
+  words: "A cave as high as a cathedral, in whose middle one giant grey dripstone rises like a tower; a huge, rough throne has been hacked out of its foot, with a goatskin over its seat and two bear skulls on its arms. Dozens of stolen church bells of bronze, big and small, hang all around it from ropes and iron chains between the dripstones of the roof. Heaps of cart wheels, barrels and torn sacks lie at its sides."
+  light: "smoky firelight from two iron fire baskets, dull golden gleams on the bells, black depth above"
 curios:
 - name: Troll's coin necklace
   concept: A necklace of hundreds of gold coins on a rope as thick as an arm, hung around a tall boulder.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Stolen parlour, Cave mouth with giant socks]
   after: The club still stands there, with one broken spike and no box.
+  picture: q213-c1-1
+  words: {title: "A spiked wooden club as tall as a grown person.", before: "a huge, knobbly wooden club with long rusty iron spikes, as tall as a person, standing upright on its thick, heavy end, its thin handle wrapped in dirty rags pointing up. On one of its spikes, at the front, a small black iron box with a lock is stuck fast, the spike going straight through its side.", after: "the same club standing upright on the same thick end, the spike at its front broken off to a short stump with a shiny end, all the other spikes as before, and no box anywhere."}
 - name: Cook in the soup
   concept: An elf woman in a cook's cap standing waist-deep in a steaming soup pot, tasting the soup with a ladle and pulling a face.
   kind: person
@@ -112,6 +120,8 @@ curios:
   holds: [material]
   rooms: [Cave of stone trolls, "Trolls' river"]
   after: The big stone arm is grey and hollow, without one crystal in it.
+  picture: q213-c1-2
+  words: {title: "The broken-off arm of a stone troll, as big as a horse, chest-high to a grown person.", before: "the thick arm of a giant stone troll, broken off at the shoulder, made of rough grey rock with moss on it, lying on the ground on its elbow, with a big stone fist with four fingers at one end. At the other end, turned to the front, the arm is hollow like a tree trunk, and its round opening is full of sparkling, pointed red crystals.", after: "the same grey stone arm with the same fist in the same place, its round opening dark, rough and hollow, without one red crystal, only a little grey stone dust below it."}
 - name: Giant sausage
   concept: A smoked sausage as thick as a tree trunk, lying on a huge chopping block.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   rooms: ["Trolls' river", "Trolls' bath cave"]
   after: The little bridge stands on the ground again, and he sits beside it and waves everybody across.
   classic: bridge troll
+  picture: q213-w1
+  words: {title: "A big troll holding up a wooden bridge between two rocks, more than one and a half times as high as a grown person.", before: "Two tall, mossy grey rocks, one at the far end and one at the near end. In the gap between them stands a big, broad grown troll man, upright and whole, facing the heroes, with grey-green skin, a long lumpy nose, tufts of moss-green hair and a patched leather apron. He holds a whole little wooden bridge with its planks and two railings upright in front of his belly like a wall, and it closes the gap from rock to rock; his grumpy face looks over its top.", after: "The same two rocks. The same little wooden bridge now lies flat on the ground, leading through the gap between them, empty and free to cross. The same troll with the same nose, hair and apron sits on the ground close beside the near rock with a contented smile and waves everybody across with one big hand."}

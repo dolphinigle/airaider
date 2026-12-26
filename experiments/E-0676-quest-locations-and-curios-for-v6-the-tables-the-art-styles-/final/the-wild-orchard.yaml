@@ -7,6 +7,9 @@ rooms:
   ground: A packed dirt road
   cover: outdoors
   holds: [fight, curio]
+  picture: q147-r1
+  words: "Two old, thick apple trees stand behind a village road, one on each side of a lane that leads away from it. Their crooked trunks lean towards each other, and their crowns have grown together high above the lane into one round green gate, heavy with hundreds of red apples. Through this gate one sees crooked cottages with apple boughs growing out of their windows. A broken wooden fence and tall yellow grass stand beside the trunks."
+  light: "mellow, even daylight, soft green shade under the gate of leaves"
 - name: Street of burst houses
   concept: A village street of small white houses, with fruit trees growing out of their roofs, doors and windows.
   ground: Cobbles and fallen leaves
@@ -63,6 +66,9 @@ rooms:
   ground: Bare trodden earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q147-r12
+  words: "An apple tree as big as a castle fills the back of the picture, its grey trunk full of knots and hollows and as wide as a row of houses. Whole village cottages have been lifted up in its branches and sit there crookedly, with red roofs, chimneys and flower boxes. Ladders and a church bell hang between the boughs, and red apples as big as barrels shine among the leaves. Roots like garden walls spread at its foot."
+  light: "gentle, even daylight, green-golden shade deep inside the crown"
 curios:
 - name: Unwatched fruit stall
   concept: A small fruit stall with nobody at it, and a big glass jar of gold coins held shut by a padlock.
@@ -73,6 +79,8 @@ curios:
   holds: [gold]
   rooms: [Fruit market square, Apple tree gate]
   after: The fruit still lies on the stall, but the jar stands open and empty.
+  picture: q147-c1-1
+  words: {title: "A small fruit stall with a jar of coins, a little higher than a grown person.", before: "a small wooden fruit stall with a striped green and white cloth roof on four thin posts, a little higher than a person, nobody behind it. On its counter lie pyramids of red apples, yellow pears and purple plums, and in their middle stands a big round glass jar full of gold coins, its hinged lid held shut by a small iron padlock.", after: "the same fruit stall in the same place with the same pyramids of apples, pears and plums, the glass jar in their middle standing with its lid flipped open, clear and empty, the open little padlock lying beside it."}
 - name: Giant apple
   concept: A red apple as high as a person, with a small locked box showing deep inside a worm hole.
   kind: thing
@@ -82,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Runaway orchard, Fruit loft]
   after: A big piece has been hacked out of the apple, and the box is gone.
+  picture: q147-c1-2
+  words: {title: "A giant red apple, as high as a grown person.", before: "a giant shining red apple with a short brown stalk and one green leaf, as high as a person, sitting firmly on its bottom. In the middle of its front is a round worm hole as wide as a bucket, with brown edges, and deep in it one sees a small locked box with brass corners.", after: "the same giant apple with the same stalk and leaf in the same place, a big wedge hacked out of its front, so that its white flesh and a few brown seeds show, the wedge lying beside its foot, and no box anywhere."}
 - name: Stung beekeeper
   concept: A wolfkin man in a beekeeper's hat, sitting on an upturned crate and holding his fat, swollen nose.
   kind: person
@@ -183,3 +193,5 @@ curios:
   rooms: [Apple tree gate, Street of burst houses, Lane of rotting fruit]
   after: A neat doorway leads straight through the pumpkin and out at the other side.
   classic: pumpkins
+  picture: q147-w1
+  words: {title: "A giant pumpkin between two gateposts, twice as high as a grown person.", before: "A giant, fat orange pumpkin with deep ribs and a thick green stalk, twice as high as a person, sits stuck between two square stone gateposts, one at the far end and one at the near end. It has grown so tightly that it bulges around both posts and presses on them, and there is no gap beside it.", after: "The same giant pumpkin between the same two gateposts. A neat, tall doorway with a rounded top, higher than a person, is cut straight through it from the ground up, so that one looks through a short orange tunnel and out at the other side. The cut-out piece leans against the far gatepost."}

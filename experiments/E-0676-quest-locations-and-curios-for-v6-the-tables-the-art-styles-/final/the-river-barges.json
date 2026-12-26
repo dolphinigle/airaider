@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q074-r1",
+   "words": "A long golden barge lies in a wide, calm green river behind a broad stone landing, filling the middle of the picture from side to side: a high curled bow like a swan's neck, a purple silk roof on thin golden posts, a row of raised golden oars. Thick golden mooring posts stand in front of it, tall flagpoles with long purple flags at both sides, and on the far bank lie willows, reeds and low green hills.",
+   "light": "soft, clear, even daylight, golden gleams on the barge and the water"
   },
   {
    "name": "Towpath",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q074-r12",
+   "words": "The deck of a gigantic golden barge, built like a floating palace. Behind a broad open deck its five upper decks rise one above the other in the middle, with rows of round arches, purple curtains and carved golden railings, two slim towers standing at their sides. From the tops of the towers thin violet threads of light run out in long curves to many smaller golden barges, which lie far off on the wide river behind.",
+   "light": "soft, even daylight on polished gold, faint violet along the threads of light"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "River landing",
     "Silk hold"
    ],
-   "after": "Only the purple stand is left, with nothing in it."
+   "after": "Only the purple stand is left, with nothing in it.",
+   "picture": "q074-c1-1",
+   "words": {
+    "title": "A golden oar upright in a purple stand, almost twice as high as a grown person.",
+    "before": "a long oar of pure shining gold, standing upright, its broad flat blade with engraved waves at the top, its round shaft set into the hole of a heavy block-shaped stand covered with purple velvet and edged with golden cord.",
+    "after": "only the same purple velvet stand with its golden cord in the same place, knee-high, with an empty round hole in its top, and no oar."
+   },
+   "height": 1.8
   },
   {
    "name": "Pelican with a box",
@@ -174,7 +187,14 @@
     "Barge bow",
     "Kitchen barge"
    ],
-   "after": "The pelican stands on its post with a flat, empty beak and closed eyes, very content."
+   "after": "The pelican stands on its post with a flat, empty beak and closed eyes, very content.",
+   "picture": "q074-c1-2",
+   "words": {
+    "title": "A huge white pelican on a wooden post, one and a half times as high as a grown person.",
+    "before": "a thick wooden mooring post, waist-high, with a huge white pelican standing on its top on two broad orange feet. The long orange beak is shut over a small iron box, which is stuck in its pouch and stretches the skin into the square shape of the box, one iron corner poking out at the side. The bird looks strained.",
+    "after": "the same white pelican standing on the same post, its beak shut, the pouch under it flat and empty, both eyes closed, very content, and no box anywhere."
+   },
+   "height": 1.5
   },
   {
    "name": "Runaway thrall",
@@ -454,7 +474,14 @@
     "Towpath",
     "Rowing deck"
    ],
-   "after": "The lower paddles lie beside it, and the way leads right through the middle of the wheel."
+   "after": "The lower paddles lie beside it, and the way leads right through the middle of the wheel.",
+   "picture": "q074-w1",
+   "words": {
+    "title": "An old wooden paddle wheel wedged between two posts, twice as high as a grown person.",
+    "before": "Two tall, thick wooden posts, one at the far end and one at the near end. A huge old paddle wheel from a barge stands upright on its rim, jammed tightly between them: a great wooden ring with thick spokes and a hub, and broad wet paddles of dark boards all around it and set close together between the spokes, so that nobody can get through.",
+    "after": "The same two posts with the same wheel still jammed between them. Its lower half is gone, spokes, paddles and rim, so that its upper half spans the way like a round wooden arch, and under it one walks through freely, higher than a person. The removed paddles lie in a neat stack against the foot of the near post."
+   },
+   "height": 2.1
   }
  ]
 }

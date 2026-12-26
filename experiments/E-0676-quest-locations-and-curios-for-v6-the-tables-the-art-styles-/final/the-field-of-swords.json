@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q339-r12",
+   "words": "A white domed hall inside a hill, and in it a stone king as high as a church, sitting on a plain square throne against the back wall. He is carved of pale grey stone, with a long beard, a simple crown and closed eyes, and both his hands rest on the handle of a giant stone sword that stands upright between his knees. White pillars carry the dome, and a stone coffin with dried flowers lies at his feet.",
+   "light": "cool pale light from a round opening in the dome, small candle flames at the king's feet"
   }
  ],
  "curios": [
@@ -178,7 +181,14 @@
     "Road of stone knights",
     "Knights' graveyard"
    ],
-   "after": "The little iron door stands open, and there is nothing behind it."
+   "after": "The little iron door stands open, and there is nothing behind it.",
+   "picture": "q339-c1-1",
+   "words": {
+    "title": "A thick stone cross with an iron door in its foot, higher than a grown person.",
+    "before": "a thick, old, grey stone cross with a ring around its middle and carved plaited bands, standing on a broad square stone foot, higher than a person. In the front of the foot sits a small barred iron door with a rusty lock, shut, and behind its bars one sees a little wooden box with golden corners.",
+    "after": "the same stone cross on the same square foot. The small barred iron door stands open on its hinges, and the little stone chamber behind it is dark and empty."
+   },
+   "height": 1.5
   },
   {
    "name": "Buried sword polisher",
@@ -306,7 +316,14 @@
     "Gate of crossed swords"
    ],
    "after": "Only a narrow empty slot is left in the stone, with the torn gloves around it.",
-   "classic": "sword in the stone"
+   "classic": "sword in the stone",
+   "picture": "q339-c1-2",
+   "words": {
+    "title": "A sword stuck in a white stone, chest-high to a grown person.",
+    "before": "a big, rough block of white stone, as high as a person's hip, with a shining sword stuck deep in the middle of its top, down to its hilt, so that only the golden hilt with a blue jewel stands out of it like a small cross. Dozens of torn leather and iron gloves lie heaped around the foot of the stone and hang over its edges.",
+    "after": "the same white stone in the same place with the same torn gloves around it, but there is nothing on its top except one narrow, dark, empty slot."
+   },
+   "height": 0.85
   },
   {
    "name": "Blessing stone lady",
@@ -469,7 +486,14 @@
     "Road of stone knights",
     "Iron glove crypt"
    ],
-   "after": "He kneels beside one of the tall stones with his sword raised straight up in a salute, and the way is free."
+   "after": "He kneels beside one of the tall stones with his sword raised straight up in a salute, and the way is free.",
+   "picture": "q339-w1",
+   "words": {
+    "title": "A living stone knight kneeling between two tall stones, one and a half times as high as a grown person.",
+    "before": "Two tall, narrow, rough standing stones, one at the far end and one at the near end. In the middle between them kneels a big knight made wholly of pale grey stone, upright and whole, moss on his shoulders, a stern grown face with a short stone beard, his eyes glowing soft blue. He faces the heroes and holds his very long stone sword level in both hands at chest height, its tip touching one stone and its handle the other, like a barrier.",
+    "after": "The same two tall stones with the way between them free. The same stone knight kneels close beside the far stone, his back straight, and holds his long sword upright in front of his face with its tip pointing at the sky, in a salute."
+   },
+   "height": 1.75
   }
  ]
 }

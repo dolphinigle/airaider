@@ -7,6 +7,9 @@ rooms:
   ground: Fallen needles
   cover: outdoors
   holds: [fight, curio]
+  picture: q121-r1
+  words: "Tall, dark green firs stand close together, and every branch and twig of them is wrapped in thick white silk, as if deep snow had fallen. The silk hangs down in soft folds and long fringes and stretches in wide sails from tree to tree. In the middle a narrow lane leads away between the trunks into the blue-green depth of the wood, and big white silk bundles hang beside it on single threads."
+  light: "soft, cool daylight between the firs, a faint silver sheen on the silk"
 - name: Sail webs
   concept: Huge old oaks with round webs as big as ships' sails stretched from trunk to trunk.
   ground: Dry brown leaves
@@ -63,6 +66,9 @@ rooms:
   ground: Bare trampled earth
   cover: half covered
   holds: [fight, boss]
+  picture: q121-r12
+  words: "A ring of giant old trees stands around the back like the pillars of a round hall, each trunk as thick as a house, with rough black bark and roots like walls. High between their crowns hangs a roof of hundreds of layers of grey webs, sagging in the middle like a great tent, with torn veils trailing from it. Long white cocoons cling to the trunks, and deep, dark forest shows between them."
+  light: "dim grey daylight sifting through the thick webs, the foot of the trunks in deep soft shade"
 curios:
 - name: Huntress in a cocoon
   concept: A white cocoon standing upright like a huge egg, the angry face of an elf woman in a green hunter's hat looking out.
@@ -84,6 +90,8 @@ curios:
   rooms: [Silk-covered path, Wrapped watchtower]
   after: She hugs the signpost with both arms, her wrists roped together on its other side and her cheek against the wood, looking sour.
   classic: tied to a post
+  picture: q121-c1-1
+  words: {title: "A catfolk woman at a wooden signpost.", before: "a grown, slender catfolk woman with a woman's face, black cat ears, a black tail and short black hair, in a short white silk cape over a dark green travelling dress and boots, standing beside a wooden signpost a little taller than she is. With a sly smile she turns its two blank, pointed boards round with both hands.", after: "the same woman with the same face, hair and clothes, standing at the same signpost and hugging it with both arms, her wrists tied together with rope on the other side of the post, her cheek pressed against the wood, looking sour."}
 - name: Coins in a web
   concept: A round web between two thin dead trees, with dozens of gold coins sticking in it like flies.
   kind: thing
@@ -102,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: [Silk-covered path, Webbed log huts]
   after: The webs are slit open, the suitcases lie apart, and the iron box is gone.
+  picture: q121-c1-2
+  words: {title: "A pile of suitcases under webs, chest-high to a grown person.", before: "a pile of brown leather suitcases and round striped hat boxes, leaning against each other as high as a person's chest, with thick white spider webs drawn over all of it like a blanket. A small black iron box with a padlock is stuck in the middle of the pile, held fast by the webs.", after: "the same suitcases and hat boxes in the same place, the webs slit open from top to bottom and hanging down in rags, the suitcases pulled a little apart in the middle, with an empty dark gap between them where the iron box was."}
 - name: Ball of spider silk
   concept: A ball of shining silver spider silk, as high as a person's chest, on a broad tree stump.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Silk-covered path, Field of wrapped bushes, Silk bridge gully]
   after: The gate stands wide open, with a few rags of web on its posts.
   classic: wall of web
+  picture: q121-w1
+  words: {title: "A wooden forest gate under thick webs, one and a half times as high as a grown person.", before: "A gate of rough brown timber with cross boards hangs shut between two thick wooden posts, one at its far end and one at its near end. Layer upon layer of white spider web, as thick as blankets, is wrapped around the gate and both posts and glues them together, so that the boards only show through a few holes.", after: "The same two posts in the same places with a few white rags of web on them. The same gate has swung wide open on its hinges and stands back against the far post, clean of webs, and the whole way between the posts is free."}

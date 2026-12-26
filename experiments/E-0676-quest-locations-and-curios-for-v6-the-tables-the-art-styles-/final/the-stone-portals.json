@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q212-r1",
+   "words": "A steep green mountain slope with a row of old stone gates climbing up it one behind the other. Each gate is two mossy upright stones with a flat stone across them: the first at the foot of the slope is only knee-high, the next waist-high, and the last at the top as big as a house. Flat stepping stones join them, white daisies and heather grow around their feet, and grey crags stand on both sides.",
+   "light": "soft mountain daylight, cool shade inside the stone gates"
   },
   {
    "name": "Jungle gate",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q212-r12",
+   "words": "One gigantic gate on a mountain top, as high as a cathedral, two carved pillars and a pointed arch of silver-grey stone covered with swirling leaves and stars. Inside the arch, like in a window, lies another land: rolling meadows of golden and pink flowers, slender golden towers with onion tops and a winding silver river, all in a warm glow. Around the gate there are only bare grey rocks, thin mountain grass and a few fallen carved stones.",
+   "light": "cool, even mountain daylight, a warm golden glow out of the arch of the gate"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Path of little gates",
     "Field of broken gates"
    ],
-   "after": "Only the stone base is left, with the prints of two paws on it."
+   "after": "Only the stone base is left, with the prints of two paws on it.",
+   "picture": "q212-c1-1",
+   "words": {
+    "title": "The front half of a golden lion on a stone base, as high as a grown person.",
+    "before": "a long, low base of grey stone. On its front half stands the front half of a lion of solid, shining gold: a proud head with a thick curled mane, a chest and two strong front legs with big paws. Behind the shoulders the lion ends in a perfectly smooth, flat, straight cut, shiny as a mirror, and the back half of the base is empty.",
+    "after": "the same long, low grey stone base, quite bare, with only two shallow prints of big lion paws in the stone of its front half, and no gold anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Kangaroo with a box",
@@ -175,7 +188,14 @@
     "Beach gate",
     "Cave of lost things"
    ],
-   "after": "It stands there and looks down into its empty pouch in surprise."
+   "after": "It stands there and looks down into its empty pouch in surprise.",
+   "picture": "q212-c1-2",
+   "words": {
+    "title": "A big kangaroo as high as a grown person.",
+    "before": "a big, strong, red-brown kangaroo with a pale belly, long ears and a thick tail, standing upright on its long hind feet and leaning on its tail, as high as a person, with a calm, proud look. A small locked wooden box with golden corners sticks halfway out of the pouch on its belly.",
+    "after": "the same kangaroo standing in the same place, its head bent down, holding the edge of its pouch open with both front paws and looking into it with big, surprised eyes. The pouch is flat and empty, and no box is anywhere."
+   },
+   "height": 1.0
   },
   {
    "name": "Warrior from the stone age",
@@ -456,7 +476,14 @@
     "Chamber of seven portals"
    ],
    "after": "The two stand apart with a free way between them, both pointing in the same direction.",
-   "classic": "two guards of whom one always lies"
+   "classic": "two guards of whom one always lies",
+   "picture": "q212-w1",
+   "words": {
+    "title": "A narrow gate with two fairy knights in it, more than one and a half times as high as a grown person.",
+    "before": "Two slender pillars of pale stone, one at the far end and one at the near end, with a pointed stone arch above. Side by side in it stand two grown fairy knights, upright and whole, men with pointed ears and folded, see-through wings: the one at the far side with white hair, in white armour, the one at the near side with black hair, in black armour. Their two tall shields, one white, one black, touch edge to edge and close the whole opening. The white knight points up, the black knight points down.",
+    "after": "The same two pillars with the same arch. The same white knight now stands close beside the far pillar and the same black knight close beside the near pillar, their shields lowered at their sides, with a wide, free way between them through the opening. Both hold out an arm and point the same way, through the gate."
+   },
+   "height": 1.65
   }
  ]
 }

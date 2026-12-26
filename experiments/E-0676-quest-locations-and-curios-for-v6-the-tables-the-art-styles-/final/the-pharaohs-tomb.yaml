@@ -43,6 +43,9 @@ rooms:
   ground: Packed brown sand
   cover: indoors
   holds: [fight, curio]
+  picture: q155-r8
+  words: "A long tunnel cut through golden-brown rock. Along its back wall opens a row of high square side rooms, and in each one stands a giant coffin of polished black stone, as big as a wagon, its heavy lid carved with a striped headdress or folded wings. The door frames are painted with blue, red and yellow stripes, stone jackals sit between the rooms, and one coffin's lid has slipped and leans against its side."
+  light: "small oil lamps on the ground of the side rooms, warm brown shade along the tunnel"
 - name: Water steps
   concept: A square pool deep inside the rock, with steps leading down into blue water between carved stone reeds.
   ground: Wet sandstone slabs
@@ -63,6 +66,9 @@ rooms:
   ground: Shining golden tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q155-r12
+  words: "A golden chamber with a giant coffin in its middle at the back, shaped like a sleeping king with a striped blue and gold headdress, his arms crossed over his chest, lying on a carved stone base. At its four corners stand four tall golden statues of goddesses with long wings spread around it. The walls behind are painted with rows of blue lotus flowers and golden suns, and tall white stone jars and folded chariots stand in the corners."
+  light: "rich golden lamplight mirrored from wall to wall, soft blue shade under the painted ceiling"
 curios:
 - name: Wooden tomb servants
   concept: Three painted wooden servants, each half as tall as a person, holding up plates heaped with gold coins.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Court of flower pillars, Hall of animal gods]
   after: Its front legs are spread wide, and the box is gone.
+  picture: q155-c1-1
+  words: {title: "A big blue stone beetle, waist-high to a grown person.", before: "a big beetle carved out of smooth, shining blue stone with thin golden lines on its back, as high as a person's waist, standing on its four back legs with its front raised a little. It clamps a small locked box with golden edges tightly between its two stone front legs.", after: "the same blue stone beetle in the same place, its two front legs bent wide apart, a small chip missing from one of them, and nothing between them, no box anywhere."}
 - name: Woman under a pillar
   concept: A big, strong orc woman bent under a fallen stone pillar, holding it up on her shoulders with her last strength.
   kind: person
@@ -130,6 +138,8 @@ curios:
   rooms: [Room of false doors, Tunnel of giant coffins]
   after: It sits in the coffin fast asleep, its chin on its chest and its arms empty.
   classic: mummy's coffin
+  picture: q155-c1-2
+  words: {title: "A mummy sitting in its coffin.", before: "an upright, slim mummy, neatly wrapped in clean cream-coloured cloth bands with only its drowsy eyes showing, nearly shut, sitting in an open wooden coffin that lies on the ground and is painted red, blue and gold. A big shining mask of gold and blue jewels, a calm king's face, is slipping out of its loose arms.", after: "the same mummy with the same cloth bands, sitting in the same painted coffin fast asleep, its eyes shut, its chin on its chest, its empty arms hanging in its lap, and no mask anywhere."}
 - name: Pharaoh's ointments
   concept: A small chest on carved lion feet, standing open, full of white stone pots of sweet-smelling ointment.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Tunnel of giant coffins, Water steps, Sand-filled stairway]
   after: Both golden doors stand wide open, with the loose rope on the ground.
+  picture: q155-w1
+  words: {title: "A golden double door tied shut, twice as high as a grown person.", before: "A thick frame of sandstone painted with blue and red stripes, one square pillar at its far end and one at its near end, and in it two high golden doors, closed. Thick brown rope is wound through their two big ring handles and ends in one enormous round knot, as big as a barrel, that hangs in the middle of the doors.", after: "The same sandstone frame with the same two pillars. Both golden doors have swung wide open, one folded back against the far pillar and one against the near pillar, the ring handles bare, the thick brown rope lying in loose loops at the foot of the far pillar, and the way through is free."}

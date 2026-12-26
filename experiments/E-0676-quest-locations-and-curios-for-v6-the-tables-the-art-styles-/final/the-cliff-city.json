@@ -102,7 +102,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q205-r10",
+   "words": "A flat height of red rock over a wide canyon, whose layered red and orange cliffs stand far back on the other side. A row of seven tall wooden poles stands behind the open ground from side to side, each carved from top to bottom as an eagle with folded or half-spread wings and painted white, black and yellow, with long strings of feathers and small bones hanging from their beaks. Low thorn bushes grow at their feet.",
+   "light": "clear, wide daylight, soft violet shade in the far cliffs"
   },
   {
    "name": "Rock temple front",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q205-r12",
+   "words": "A vast hall cut into red rock. One gigantic eagle is carved out of its whole back wall, its wings spread from one side to the other, every feather as long as a boat, its hooked beak high above. A stone seat stands between its claws. Square red pillars with carved zigzags line both sides, and large clay bowls with fires burn on tall stands before the eagle, with woven red and black hangings between the pillars.",
+   "light": "warm firelight from the clay bowls rising up the carved feathers, the ceiling in dark red shade"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Red canyon road",
     "Eagle poles"
    ],
-   "after": "The boulder has rolled a step to the side, and the box is gone."
+   "after": "The boulder has rolled a step to the side, and the box is gone.",
+   "picture": "q205-c1-1",
+   "words": {
+    "title": "A round red boulder with a box under it, waist-high to a grown person.",
+    "before": "a round, smooth, waist-high red boulder lying on the ground. A small wooden box with iron bands and a big black lock is stuck under its front edge, half of it hidden beneath the stone, the other half sticking out.",
+    "after": "the same round red boulder, rolled a little further back, with a shallow, empty, square dent in a flat patch of red sand touching its front, and no box anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Failed rain dancer",
@@ -302,7 +315,14 @@
     "Round meeting room",
     "Eagle poles"
    ],
-   "after": "The stone calendar has only a round hole in its middle."
+   "after": "The stone calendar has only a round hole in its middle.",
+   "picture": "q205-c1-2",
+   "words": {
+    "title": "A round stone calendar as high as a grown person.",
+    "before": "a round, thick disc of grey-brown stone, as high as a person, standing upright on its edge in a low stone foot. Rings of small carved pictures of animals, flowers, moons and faces run around it, one ring inside the other, and in its very middle sits a big golden sun with a smiling face and short rays.",
+    "after": "the same round stone disc in the same stone foot with the same rings of carved pictures, only a round, dark, empty hole in its very middle where the golden sun was."
+   },
+   "height": 1.05
   },
   {
    "name": "Bone setter",
@@ -461,7 +481,14 @@
     "City under the rock",
     "Eagle poles"
    ],
-   "after": "The ladder leans on the wall with its feet on the ground, leading up to the open door."
+   "after": "The ladder leans on the wall with its feet on the ground, leading up to the open door.",
+   "picture": "q205-w1",
+   "words": {
+    "title": "A high clay wall with its door high up, twice as high as a grown person.",
+    "before": "A high, thick, smooth wall of red clay from its far end to its near end, twice as high as a person, with rounded corners. Its only opening is a small square wooden door, high up in the middle, just under the top of the wall. A long wooden ladder hangs flat against the wall beside this door, pulled up, its lowest rung higher than a person's head, tied to a wooden peg by a rope. The lower part of the wall is bare and has no steps.",
+    "after": "The same high red clay wall. The same wooden ladder now leans against it with its two feet firmly on the ground and its top at the sill of the small square doorway high up in the middle, whose wooden door stands wide open, so that one can climb up and through. The cut rope hangs from the peg."
+   },
+   "height": 1.95
   }
  ]
 }

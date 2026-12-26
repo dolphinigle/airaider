@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q349-r1",
+   "words": "A bare, rounded hill of short silver grass under a huge, full, pale moon that stands in the dark blue night sky; moon and sky are painted as a solid part of the picture. A pale way climbs the hill in a gentle curve between two rows of tall, crooked poles. From their crossbars hang dozens of bone charms on cords: small animal skulls, rings of ribs, feathers and carved bone moons. A few grey standing stones lean on the hilltop.",
+   "light": "cool silver-blue night light, soft dark shade on the slope"
   },
   {
    "name": "Ring of lit dens",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q349-r12",
+   "words": "An enormous full moon, white with soft grey patches, fills half of the dark blue night sky at the back, painted as a solid part of the picture. In front of it one huge, flat, dark rock juts out from the hilltop like a giant wolf's snout, black against the moon. Tall bone poles with hanging skulls, feathers and torn red cloths stand in a row along the back, and two stone fire bowls with blue flames beside them.",
+   "light": "cold silver night light from the great moon, small blue gleams from the bowls"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Path of bone charms",
     "Field of stone wolves"
    ],
-   "after": "There is a deep hole in the side of the heap, and the box is gone."
+   "after": "There is a deep hole in the side of the heap, and the box is gone.",
+   "picture": "q349-c1-1",
+   "words": {
+    "title": "A heap of earth full of bones, thigh-high to a grown person.",
+    "before": "a fresh, round heap of loose dark brown earth, as high as a person's thigh, with big paw prints pressed into it and many gnawed white bones sticking out on all sides. The corner of a small locked box with iron bands looks out of the earth in the middle of its side.",
+    "after": "the same heap of earth with the same bones and paw prints, a deep, dark hole dug into the middle of its side, with crumbs of earth below it, and no box."
+   },
+   "height": 0.6
   },
   {
    "name": "Werewolf with chewed boots",
@@ -224,7 +237,14 @@
     "Path of bone charms",
     "Seven moon stones"
    ],
-   "after": "She kneels there scowling, the long pole across her shoulders, both wrists tied to it and the charms hanging down."
+   "after": "She kneels there scowling, the long pole across her shoulders, both wrists tied to it and the charms hanging down.",
+   "picture": "q349-c1-2",
+   "words": {
+    "title": "A wolfkin woman in black feathers on a rock with a charm pole.",
+    "before": "a slim, grown wolfkin woman with a human face, dark grey wolf ears, a grey tail and long tangled black hair, white painted lines on her cheeks, in a long dress and cloak of black feathers, sitting on a low grey rock. A long wooden pole lies across her knees, and with a secretive smile she ties a small bird's skull to the row of bone charms that already hang on it.",
+    "after": "the same woman with the same face, ears, hair and black feathers, kneeling in front of the same rock and scowling. The same long pole lies across her shoulders behind her neck, both her wrists are tied to it with rope, and the bone charms dangle down from it on both sides."
+   },
+   "height": null
   },
   {
    "name": "Skull with silver fangs",
@@ -455,7 +475,14 @@
     "Moonlit cleft",
     "Seven moon stones"
    ],
-   "after": "The web lies in a heap on the ground, and the way between the two stones is free."
+   "after": "The web lies in a heap on the ground, and the way between the two stones is free.",
+   "picture": "q349-w1",
+   "words": {
+    "title": "Two tall standing stones with a web of cords and bones between them, nearly twice as high as a grown person.",
+    "before": "Two tall, rough grey standing stones, one at the far end and one at the near end. The whole way between them, from the ground to their tops, is closed by a thick web of knotted grey cords, hung close with small skulls, ribs, claws and carved bone rings, and small blue sparks jump from bone to bone.",
+    "after": "The same two tall standing stones, bare, with a few torn cord ends on their sides, the whole way between them free. The web lies in one loose, flat heap of cords and bones at the foot of the near stone, without a single spark."
+   },
+   "height": 1.8
   }
  ]
 }

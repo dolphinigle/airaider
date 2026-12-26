@@ -102,7 +102,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q151-r10",
+   "words": "A high underground chamber built of black timber beams, and in it, filling the whole back, a long wooden ship with a carved, curled dragon's head at its front, standing upright on wooden blocks. A row of long oars still sticks out over round painted shields along its side, its mast touches the ceiling, and a faded red and white sail hangs in folds. Carved chests, a cart with sledge runners and tall clay jars stand under its hull.",
+   "light": "low, warm light from fire bowls on iron legs, the dragon's head and the beams in deep shade"
   },
   {
    "name": "Great mound",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q151-r12",
+   "words": "A great round hall under the earth, its walls of huge rough standing stones, its vault built of flat slabs ring upon ring. In the middle at the back a high throne of grey stone with carved spirals stands on a round platform. Heaps of grave gold, cups, arm rings and coins, lie piled up behind and beside it, two enormous bronze cauldrons on three legs hold low fires, and long swords and round bronze shields hang on the stones.",
+   "light": "dull red firelight from the two cauldrons, glints of gold, the vault above nearly black"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Field of mounds",
     "Buried ship"
    ],
-   "after": "It lies there chewing happily on a big bone, and the box is gone."
+   "after": "It lies there chewing happily on a big bone, and the box is gone.",
+   "picture": "q151-c1-1",
+   "words": {
+    "title": "The skeleton of a big dog, waist-high to a grown person.",
+    "before": "the clean white skeleton of a big hunting dog in a wide brown leather collar with iron studs, lying on its belly like a watchful dog with its skull raised, small blue lights in its eye holes. A small locked box with bronze bands lies between its two bony front paws.",
+    "after": "the same dog skeleton with the same collar in the same place, holding one big, thick bone between its front paws and gnawing on it happily, its head tilted, its bony tail raised, and no box anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Hired mourner",
@@ -275,7 +288,14 @@
     "Wagon tomb",
     "Buried ship"
    ],
-   "after": "The little wagon stands there empty, with a few moth-eaten rags in it."
+   "after": "The little wagon stands there empty, with a few moth-eaten rags in it.",
+   "picture": "q151-c1-2",
+   "words": {
+    "title": "A small carved wagon full of furs, as high as a grown person.",
+    "before": "a small old wooden wagon with four solid wooden wheels, its sides carved with twisted snakes and spirals, loaded high with thick brown bear furs and folded woollen cloaks in dark red, blue and green, together as high as a person.",
+    "after": "the same carved wagon on the same four wheels in the same place, empty, so that its bare wooden floor shows between the carved sides, with a few grey, moth-eaten rags in it, one hanging over its edge."
+   },
+   "height": 1.05
   },
   {
    "name": "Ring in a casket",
@@ -453,7 +473,14 @@
     "Shield chamber",
     "Buried ship"
    ],
-   "after": "They stand aside with lowered shields, with a wide gap between them."
+   "after": "They stand aside with lowered shields, with a wide gap between them.",
+   "picture": "q151-w1",
+   "words": {
+    "title": "Three skeleton warriors behind their shields, one and a half times as high as a grown person.",
+    "before": "Three upright skeleton warriors in rusty helmets, mail shirts and grey fur cloaks stand shoulder to shoulder in one closed row, one at the far end, one in the middle and one at the near end, facing the heroes. Their big round shields, painted red, black and yellow, overlap like tiles in front of them from their chins to their shins and make one wall, with three spears looking out over the top.",
+    "after": "The same three skeleton warriors with the same helmets, cloaks and shields, now apart: two stand close together at the far end and one at the near end, their shields lowered to the ground beside them, their spears upright, their heads bowed, and a wide gap is open between them."
+   },
+   "height": 1.55
   }
  ]
 }

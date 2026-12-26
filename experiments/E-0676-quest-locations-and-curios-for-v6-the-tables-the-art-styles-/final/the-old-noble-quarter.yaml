@@ -12,6 +12,9 @@ rooms:
   ground: Mossy cobblestones
   cover: outdoors
   holds: [fight, curio]
+  picture: q226-r2
+  words: "A wide street of once grand mansions, side by side, four floors high, of pale grey stone. Their balconies hang broken from the walls, the tall windows are black and empty, a carved stone lady without arms still holds up a cracked roof corner, and long grass and small birches grow on the roofs. A rusty iron garden gate and a dry stone fountain with a fish stand in front of the houses, with ivy over everything."
+  light: "grey, even daylight, deep shade in the empty windows"
 - name: Dry horse fountain
   concept: A small round square with a big dry fountain of three marble horses, weeds growing out of its basin.
   ground: Flat round cobbles
@@ -63,6 +66,9 @@ rooms:
   ground: Polished grey marble
   cover: indoors
   holds: [fight, boss]
+  picture: q226-r12
+  words: "A high, round tomb of pale grey marble like the inside of a tower. Rows of arched niches run around its wall, one ring above the other all the way up, and in each stands a dark coffin with golden handles. Above the middle of the back, on a wide ledge, kneels a gigantic marble statue of a winged knight leaning on his sword. Tall iron candle stands and stone urns stand at the foot of the wall below him."
+  light: "cold, faint light from a small round window at the top, warm candle glow at the foot of the wall"
 curios:
 - name: Golden coach
   concept: A nobleman's broken coach, its doors and roof covered with plates of real gold.
@@ -73,6 +79,8 @@ curios:
   holds: [gold]
   rooms: [Old coach house, Street of ruined mansions]
   after: The coach is bare grey wood, without a speck of gold.
+  picture: q226-c1-1
+  words: {title: "A nobleman's broken golden coach, a quarter higher than a grown person.", before: "a nobleman's old coach, fallen down on one side because one of its four wheels is broken and lies beneath it. Its doors, sides and curved roof are covered with shining plates of real gold with hammered leaves, held by rows of small golden nails; its window curtains are torn.", after: "the same coach leaning in the same way on the same broken wheel, its doors, sides and curved roof now bare, dull grey wood with rows of tiny nail holes, without a speck of gold anywhere."}
 - name: Bony butler with a tray
   concept: The skeleton of a butler in a black tailcoat, standing as straight as ever, a small locked box on his silver tray.
   kind: thing
@@ -82,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Burnt dining room, Faded pink parlour]
   after: The bony butler stands there with one empty hand held out.
+  picture: q226-c1-2
+  words: {title: "The skeleton of a butler with a silver tray, as high as a grown person.", before: "the clean white skeleton of a butler, whole and standing perfectly straight on both feet, in a black tailcoat, white collar, black trousers and shoes, a white cloth over one forearm. On one raised bony hand he holds out a round silver tray, and on the tray stands a small wooden box with a lock.", after: "the same skeleton butler in the same black tailcoat, standing just as straight in the same place, his one bony hand still held out with the palm up, empty, without the tray and without the box."}
 - name: Last of the family
   concept: A handsome elf man in a worn velvet coat full of holes, sitting on a suitcase with the family sword on his knees.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Street of ruined mansions, Broken avenue gate, Dead rose garden]
   after: The blocks lie in two heaps with a clear path between them.
+  picture: q226-w1
+  words: {title: "A stone balcony fallen in big blocks, a little higher than a grown person.", before: "A stone balcony that has crashed down and lies in one long, high heap from its far end to its near end: big, square grey blocks, broken carved brackets and pieces of its floor slab, wedged tightly together, with its long, bent, black iron railing of curled leaves lying along the top. The heap is higher than a person and has no gap.", after: "The same grey stone blocks in two separate heaps, one at the far end, one at the near end, each with a broken half of the bent iron railing on top, and between them a wide, clean, empty gap."}

@@ -12,7 +12,10 @@
     "fight",
     "curio"
    ],
-   "classic": "floating island"
+   "classic": "floating island",
+   "picture": "q060-r1",
+   "words": "A second round green island floats in the open sky, its underside a hanging cone of brown rock and roots. A clear stream runs over its meadow and pours from its rim as a thin white waterfall, down into a sea of soft clouds. Smaller islands float further off. In front of it all spreads a wide, windy meadow with short grass, blue flowers, a crooked pine and a low stone wall at its far side.",
+   "light": "soft, even daylight all around, pale blue shade on the undersides of the islands"
   },
   {
    "name": "Great chain bridge",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q060-r12",
+   "words": "Five gigantic, curved black peaks stand in a half circle around a wide, flat stone place, bent inwards at their tips like the claws of a giant hand that is closing. Long grooves run down their polished sides. A round heap of broken masts and airship ribs lies in the middle of the back, between the peaks one sees only sky and drifting white clouds far below, and tattered prayer flags hang on a chain from claw to claw.",
+   "light": "soft, even daylight high above the clouds, cool blue-black shade on the peaks"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Sheep terraces",
     "Cloud meadow"
    ],
-   "after": "It stands there freshly shorn and offended, and the box is gone."
+   "after": "It stands there freshly shorn and offended, and the box is gone.",
+   "picture": "q060-c1-1",
+   "words": {
+    "title": "A giant woolly sheep, as high as a grown person.",
+    "before": "a giant grown sheep, as high as a person, with a black face and curly cream-white wool so long that it hangs to the ground on all sides and hides its legs, a few twigs and burrs in it. A small iron box is caught deep in the wool of its side, its front with the brass lock showing plainly between the long curls.",
+    "after": "the same giant sheep with the same black face, standing in the same place, freshly shorn, thin and pale pinkish-white, its four thin black legs showing, its head turned away, deeply offended, and no box and no wool anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Woman in a pillory",
@@ -226,7 +239,14 @@
     "Cloud catchers' jetties"
    ],
    "after": "He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the sack and the wooden sword beside him.",
-   "classic": "fake hero"
+   "classic": "fake hero",
+   "picture": "q060-c1-2",
+   "words": {
+    "title": "A man in tin armour with a painted dragon head.",
+    "before": "a plump, grown human man with a curled blond moustache and blond hair, in thin, dented tin armour tied on with string over a yellow shirt, a wooden sword at his belt. Grinning broadly, he stands with one foot on a big dragon's head, which is plainly a stage piece of green-painted boards with round white eyes, and stuffs golden cups into a brown sack in his arm.",
+    "after": "the same man with the same moustache, hair and tin armour, sitting on the ground with his back against the same painted wooden dragon's head, a thick rope wound around his chest and the head, his wrists tied together in front of him, his lower lip pushed out in a sulk. The brown sack and the wooden sword lie on the ground beside him."
+   },
+   "height": null
   },
   {
    "name": "Half a giant eggshell",
@@ -454,7 +474,14 @@
     "Green floating island",
     "Great chain bridge"
    ],
-   "after": "The two stones stand alone, with only a few leaves on the ground between them."
+   "after": "The two stones stand alone, with only a few leaves on the ground between them.",
+   "picture": "q060-w1",
+   "words": {
+    "title": "A whirlwind between two standing stones, twice as high as a grown person.",
+    "before": "Two tall, rough, grey standing stones, one at the far end and one at the near end, and between them a roaring whirlwind of pale grey-white air, a thick, tight, spinning column as wide as the whole gap from stone to stone and as high as the stones, streaked with flying leaves, grass and small twigs, its foot whirling on the ground.",
+    "after": "The same two grey standing stones in the same places, the air between them quite clear and still, with nothing but six or seven green leaves lying on the ground, and the way free."
+   },
+   "height": 2.0
   }
  ]
 }

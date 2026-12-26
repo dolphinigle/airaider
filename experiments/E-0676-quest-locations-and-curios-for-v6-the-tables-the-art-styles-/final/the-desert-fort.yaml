@@ -52,6 +52,9 @@ rooms:
   ground: Sand and brick dust
   cover: outdoors
   holds: [fight, curio]
+  picture: q185-r10
+  words: "The corner of an old desert fort, where two high walls of yellow mud brick have fallen down into a jagged gap. A tall, smooth dune of golden sand rolls in through the gap and has half buried a wooden gun carriage and a row of clay water jars. The broken stump of a round corner tower stands beside it, with bare beams sticking out, a faded blue flag hanging from one of them."
+  light: "clear, dry desert daylight, soft warm shade at the foot of the walls"
 - name: Commander's blue hall
   concept: A high, cool hall of blue tiles with a carved wooden balcony, hanging carpets and a desk like a throne.
   ground: Shining blue tiles
@@ -62,6 +65,9 @@ rooms:
   ground: Worn mud bricks
   cover: outdoors
   holds: [fight, boss]
+  picture: q185-r12
+  words: "The wide, flat top of a high desert tower behind which nothing is seen but endless golden dunes. One giant flag, faded from blue to pale grey and torn at its end, hangs from a tall mast in the middle and fills half of the picture with its folds. A folding canvas chair and a little table with a brass spyglass stand under a red and white striped parasol, and a low wall with square battlements closes the back."
+  light: "soft, even desert daylight, a mild shade under the parasol and the great flag"
 curios:
 - name: Lizard race
   concept: A long sandbox on legs with two lizards sitting at its starting line, and a heap of gold coins at its finish.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Cannon ramp yard, Collapsed fort corner]
   after: The axle of the cannon rests on a stack of mud bricks, and the box is gone.
+  picture: q185-c1-1
+  words: {title: "An old bronze cannon with one wheel, waist-high to a grown person.", before: "an old bronze cannon, green with age, on a wooden carriage. It has one big spoked wooden wheel at the back; the wheel at the front is missing, so that the bare end of its iron axle can be seen, and this end rests on a small, strong iron box with a lock, which carries the weight, a little bent.", after: "the same cannon with the same one wheel in the same place, the bare end of its axle now resting on a neat stack of yellow mud bricks, and no box anywhere."}
 - name: Last fort guard
   concept: An orc man in a faded blue coat in a striped sentry box, buried in sand up to his chest, reaching out for help.
   kind: person
@@ -91,6 +99,8 @@ curios:
   rooms: [Helmet-marked dunes, Collapsed fort corner, Dead palm yard]
   after: He leans out of the sentry box and laughs, the sand kicked away and his army pack on his back.
   classic: last guard at the post
+  picture: q185-c1-2
+  words: {title: "An orc man in a sentry box full of sand.", before: "a narrow wooden sentry box with blue and white slanting stripes and a pointed roof, filled with yellow sand, which spills out in a heap at its open front. A big, grown green-skinned orc man with short tusks, a grey-black beard and a faded blue army coat and cap is stuck in it, buried in the sand up to his chest, and stretches both arms out for help with a desperate look.", after: "the same striped sentry box with only a low heap of kicked-away sand at its foot. The same orc man with the same face, coat and cap stands in it and leans out of the front, laughing, a full brown army pack on his back."}
 - name: Card cheat
   concept: A catfolk woman in a blue coat, sitting on an iron ball and playing cards on a barrel, with aces sticking out of both sleeves.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Mud-brick fort gate, Helmet-marked dunes, Collapsed fort corner]
   after: There is a wide gap between the two camels that still lie there.
+  picture: q185-w1
+  words: {title: "Three big camels lying side by side in one row, as high as a grown person.", before: "Three big, sandy brown camels with shaggy humps, lying on their folded legs close beside each other in one row, one at the far end, one in the middle and one at the near end, flank against flank without a gap. They wear red tasselled halters, chew with crooked mouths and look down their noses at the heroes with half-shut eyes.", after: "Two of the same camels still lie in their old places on the same line, one at the far end and one at the near end, chewing calmly. The place between them, where the middle camel lay, is empty, a gap wide enough for a person to walk through. The middle camel is gone."}

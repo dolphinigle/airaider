@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q169-r1",
+   "words": "Broad white marble steps climb a green hill at the back, between two rows of old olive trees with twisted grey trunks and silver leaves, up to the white columns of a round temple. Beside the foot of the steps stand three empty carts with wooden cages on them, their doors open. White statues of robed women with bird cages in their hands stand on low walls along the steps, and lavender grows between the stones.",
+   "light": "clear, even southern daylight, silvery shade under the olive trees"
   },
   {
    "name": "Caged temple front",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q169-r12",
+   "words": "A golden statue of a seated goddess, as high as a house, with a crown of keys and one hand open on her knee, sits inside a giant round iron cage that reaches up to a dome of white and gold marble. Through a round opening in the dome a wide, soft light falls on her from above. White columns with golden bands stand around the cage, and hundreds of little empty bird cages hang between them on chains.",
+   "light": "soft light falling from the opening in the dome onto the gold, calm shade behind the columns"
   }
  ],
  "curios": [
@@ -225,7 +231,14 @@
     "Hall of winches",
     "Cage smith's chapel"
    ],
-   "after": "The doors of all three cages stand open, and the box is gone."
+   "after": "The doors of all three cages stand open, and the box is gone.",
+   "picture": "q169-c1-1",
+   "words": {
+    "title": "Three iron cages inside each other, a little higher than a grown person.",
+    "before": "three square iron cages, one inside the other: a big one of thick black bars, a little higher than a person, in it a middle one of silver-grey bars, and in that a small one of golden bars. All three doors are at the front and shut, each with its own padlock, and in the smallest cage sits a small locked box.",
+    "after": "the same three cages one inside the other in the same place, their three doors at the front all standing wide open one behind the other, so that one looks into the smallest golden cage, which is empty, and no box anywhere."
+   },
+   "height": 1.2
   },
   {
    "name": "Silver dove house",
@@ -250,7 +263,14 @@
     "White dove court",
     "Olive tree steps"
    ],
-   "after": "The little dove house is empty, with nothing in its nest but straw."
+   "after": "The little dove house is empty, with nothing in its nest but straw.",
+   "picture": "q169-c1-2",
+   "words": {
+    "title": "A little dove house on a pole, nearly twice as high as a grown person.",
+    "before": "a little white-painted wooden dove house with a pointed blue roof and one wide, arched opening, on top of a thick white pole that stands in a wooden cross on the ground, together nearly twice as high as a person. In the opening lies a round straw nest heaped full of long feathers of shining pure silver, some hanging out over the edge.",
+    "after": "the same white dove house on the same pole in the same place, only the round nest of plain yellow straw lying in its arched opening, and not one silver feather left."
+   },
+   "height": 1.75
   },
   {
    "name": "Chest of incense",
@@ -455,7 +475,14 @@
     "Oracle's cave",
     "White temple roof"
    ],
-   "after": "The way between the two pillars is free, with the marble stacked beside them."
+   "after": "The way between the two pillars is free, with the marble stacked beside them.",
+   "picture": "q169-w1",
+   "words": {
+    "title": "A heap of broken marble statues between two pillars, nearly twice as high as a grown person.",
+    "before": "Two white marble pillars, one at the far end and one at the near end. Between them broken statues of gods are piled up to a high, closed heap: big bearded marble heads, bent marble arms, a folded wing, a hand with a lyre, pieces of robes, all of clean white stone, wedged into each other from pillar to pillar.",
+    "after": "The same two white pillars in the same places. The broken white marble pieces are stacked neatly, one stack of heads and robes leaning against the far pillar and one stack of arms and wings against the near pillar, and the wide way between the two stacks is free."
+   },
+   "height": 1.8
   }
  ]
 }

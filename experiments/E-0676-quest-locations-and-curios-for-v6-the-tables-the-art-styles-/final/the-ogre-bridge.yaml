@@ -8,6 +8,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: old stone bridge seen from the bank
+  picture: q104-r1
+  words: "A huge, very old stone bridge crosses the whole back of the picture from side to side, seen from its side: five wide round arches of brown, mossy blocks, each high enough for a ship, with ferns and hanging ivy in the cracks and a crumbling stone wall along its top. A wide, calm, grey-green river flows under it behind the grassy bank, and through the arches one sees blue hills. Reeds and willows grow at both ends."
+  light: "soft, clear, even daylight, cool green shade under the arches"
 - name: Ogres' stepping stones
   concept: A bank of grey mud beside a line of boulders as big as wagons, thrown into the river as stepping stones for ogres.
   ground: Firm grey mud
@@ -64,6 +67,9 @@ rooms:
   ground: Flat river stones
   cover: outdoors
   holds: [fight, boss]
+  picture: q104-r12
+  words: "A stony river island under a gigantic bridge, one mossy arch of which curves high over the whole back of the picture. In the middle stands a throne of piled round millstones, as high as a house, with a bearskin over its seat. Six tall ship's masts are rammed into the ground around it as flagpoles, with torn sails painted with a red ogre's fist. A kettle as big as a cottage stands beside it, the river flowing by behind."
+  light: "soft, even daylight, broad cool shade under the great arch"
 curios:
 - name: Ogre's golden buckle
   concept: An ogre's belt, as wide as a door, hanging over a broken tree trunk, its buckle of pure gold as big as a cartwheel.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Bone arch, "Ogres' larder"]
   after: Two of the ribs are bent apart like an open gate, and the box is gone.
+  picture: q104-c1-1
+  words: {title: "The rib cage of a giant beast, twice as high as a grown person.", before: "the clean, white rib cage of a giant beast, standing upright on its thick row of backbones: eight long, curved ribs that rise on both sides and bend together at the top like the bars of a cage, the gaps between them too narrow for a person. Inside, in the middle, a small locked wooden box stands on one of the flat backbones.", after: "the same white rib cage in the same place, the two front ribs bent far apart to both sides like an open gate, and nothing inside it."}
 - name: Man in cooking pot
   concept: A wolfkin man chained in a big black pot of cold water with carrots and onions, his arms folded and his ears down.
   kind: person
@@ -102,6 +110,8 @@ curios:
   holds: [captive]
   rooms: [Riverbank by the bridge, Road on the bridge]
   after: She stands in the pepper sack, tied shut under her arms, her wrists bound, her eyes red and her nose wrinkled for a sneeze.
+  picture: q104-c1-2
+  words: {title: "A catkin woman with a big sack of pepper.", before: "a grown, curvy catkin woman with a woman's face, orange cat ears, long orange hair and a striped tail, in a yellow headscarf, a white blouse and a long green skirt, standing beside a big open sack of black peppercorns as high as her waist. A tray of small spice jars hangs before her on a strap. In one hand she holds up a little wooden sign with a simple painted stick man on a spit over a fire, and she smiles sweetly.", after: "the same woman with the same face, cat ears, orange hair and yellow headscarf, standing inside the same pepper sack, which reaches up to her arms and is tied shut around her with a thick rope. Her wrists are bound together in front of her, her eyes are red and watering and her nose is wrinkled for a sneeze. The tray and the sign lie beside the sack."}
 - name: Ogre's ivory tooth
   concept: A pulled ogre's tooth as high as a person's chest, standing on its three roots, all of gleaming white ivory.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Riverbank by the bridge, Inside the bridge pillar, Road on the bridge]
   after: He sits beside the free archway and waves the squad through.
   classic: bridge troll
+  picture: q104-w1
+  words: {title: "A low stone archway with a troll in it, one and a half times as high as a grown person.", before: "Two thick, mossy stone posts, one at the far end and one at the near end, joined at the top by a low, heavy round arch, without a door. In the opening sits a broad, fat, grown green troll with a long warty nose, big ears, shaggy brown hair and a leather apron, facing the heroes, a thick wooden club across his knees. His shoulders touch both posts and his head almost touches the arch.", after: "The same two mossy posts with the same arch, the opening between them empty and free. The same green troll with the same nose, hair and apron sits on the ground in front of the far post, touching it, his club leaning beside him, a friendly smile on his face, and waves the heroes through with one big hand."}

@@ -38,6 +38,9 @@ rooms:
   ground: Layers of soft rugs
   cover: indoors
   holds: [fight, curio]
+  picture: q235-r7
+  words: "A low, round room under a carved wooden ceiling with stars and flowers in it. Deep cushions in dark red, purple and orange are heaped along the whole curved wall, and between them stand tall brass water pipes with blue glass bellies and long, coiled red hoses, with little brass tables and tea glasses beside them. A thin blue haze hangs under the ceiling, and small arched niches with coloured glass lamps are cut into the walls."
+  light: "low light from red, blue and amber glass lamps, softened by the blue haze"
 - name: Flying carpet stable
   concept: A stable of golden arches, where flying carpets hang over the rails of the stalls instead of horses.
   ground: Clean raked straw
@@ -64,6 +67,9 @@ rooms:
   ground: Dark blue star tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q235-r12
+  words: "A vast hall of dark blue stone with one gigantic golden oil lamp in its middle, as big as a ship, with a long curved spout, a high handle and red jewels. Thick, glowing blue smoke pours out of its spout and swirls up in a wide spiral into a high dome, which is covered with hundreds of small shining stars. Tall blue pillars with golden tops stand at both sides, with curtains of thin silver chains between them."
+  light: "a cool glow of the blue smoke, golden gleams on the lamp, tiny points of starlight in the dome"
 curios:
 - name: Bathtub of gold
   concept: A white marble bathtub on golden feet, filled to its edge with gold coins, a back brush and slippers beside it.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Water pipe room, Gate of golden genies]
   after: Only the round bottle stands there, with its cork in and a little blue smoke inside.
+  picture: q235-c1-1
+  words: {title: "A big hand of smoke rising from a bottle, a little higher than a grown person.", before: "a small, round bottle of blue glass with a golden neck, standing on the ground. Out of its open neck thick blue smoke rises, first a thin wrist, then a big, strong, clearly shaped hand with five fingers, as high as a person, glowing softly. The fingers are closed tightly around a small locked wooden box, which looks out between them.", after: "only the same small, round blue glass bottle with its golden neck, standing in the same place, a brown cork pushed firmly into it, a little blue smoke curling inside the glass, with no hand and no box anywhere."}
 - name: Floating woman
   concept: A catfolk woman in traveller's clothes, floating feet up in the air, clinging to a heavy brass pot and calling for help.
   kind: person
@@ -102,6 +110,8 @@ curios:
   rooms: [Water pipe room, Silk curtain corridor]
   after: He sits there with a sour face, the long red hose wound around his arms, his wrists tied and his turban down over one eye.
   classic: evil royal adviser
+  picture: q235-c1-2
+  words: {title: "A thin man with a turban at a brass water pipe.", before: "a thin grown human man with a narrow face, a long, pointed black beard and a very tall purple turban with a jewel, in a black and violet robe, sitting on a red cushion beside a brass water pipe with a long red hose. With an evil smile he lets green drops fall from a tiny bottle into a big golden cup with jewels, which he holds in his other hand.", after: "the same man with the same face, black beard and robe on the same cushion beside the same water pipe with a sour face, its long red hose wound several times around his chest and arms, his wrists tied together with its end, his tall turban slipped down over one eye, the golden cup lying empty beside him."}
 - name: Hardened blue smoke
   concept: A slender curl of a genie's blue smoke, twice as high as a person, turned as hard and clear as sapphire and sparkling.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Water pipe room, Flying carpet stable, Blue water court]
   after: Both halves are tied tightly to their columns with golden cord, and the way between them is free.
+  picture: q235-w1
+  words: {title: "A purple curtain with arms between two golden columns, nearly twice as high as a grown person.", before: "Two tall golden columns, one at the far end and one at the near end, with a golden rod across their tops. From the rod a heavy purple velvet curtain hangs down to the ground and closes the whole way. Its folds have taken the shape of six long arms with big hands, all of purple cloth, which grow out of it and grab towards the heroes with spread fingers.", after: "The same two golden columns with the same rod. The purple curtain is parted in its middle, and each half is gathered and tied tightly to its own column with thick golden cord, a few limp cloth hands hanging down under the cord. The whole way between the columns is empty and free."}

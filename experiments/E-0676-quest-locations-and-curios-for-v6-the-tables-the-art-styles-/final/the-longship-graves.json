@@ -52,7 +52,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q306-r5",
+   "words": "The dark inside of a longship that lies buried under a hill. Its curved wooden ribs rise at both sides and meet high up in the middle like the ribs of a whale. Brown earth has pressed in between the old planks in heaps, and long pale roots hang down from above. At the back, where the ship grows narrow, stand clay jars, a rotting wooden chest, a rack of rusty shields and a burial bed under a faded red cloth.",
+   "light": "the dim yellow glow of two old oil lamps, brown darkness between the ribs"
   },
   {
    "name": "Upturned ship house",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q306-r12",
+   "words": "A gigantic old longship bursts out of a green hillside like a whale out of the sea, its bow high in the air, with a carved dragon's head as big as a house. Bushes, grass and small trees grow on its tilted deck, and clods of earth and roots hang from its dark planks. The torn hillside rises behind it, with a ring of low grave mounds and leaning grey stones at its foot.",
+   "light": "soft, cloudy daylight, cool green shade under the ship's belly"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Sunken ship meadow",
     "Windy hilltop"
    ],
-   "after": "One side of the boat is open, and the box is gone from beside the trunk."
+   "after": "One side of the boat is open, and the box is gone from beside the trunk.",
+   "picture": "q306-c1-1",
+   "words": {
+    "title": "A birch grown up through an old rowing boat, twice as high as a grown person.",
+    "before": "an old grey rowing boat standing flat on its bottom, with a slim white birch growing up through its floor and a small crown of green leaves above. The trunk stands close to the boat's side, and a small locked box is squeezed in tightly between the trunk and the planks, its upper half looking out over the edge.",
+    "after": "the same boat with the same birch in it. The side planks beside the trunk are off, so that one looks into the empty boat, and no box is there any more; the loose planks lean against the boat's end."
+   },
+   "height": 2.0
   },
   {
    "name": "Rower on dry land",
@@ -302,7 +315,14 @@
     "Belly of a buried ship"
    ],
    "after": "The stump stands there with only a narrow slot in its top.",
-   "classic": "singing sword"
+   "classic": "singing sword",
+   "picture": "q306-c1-2",
+   "words": {
+    "title": "A golden sword stuck in a stump, as high as a grown person's chest.",
+    "before": "a golden sword set with red and green jewels, stuck upright with its point deep in the top of an old, grey, knee-high tree stump. A little golden face sits in the middle of its handle, its eyes shut and its mouth wide open, singing with all its might.",
+    "after": "the same old stump in the same place, with nothing on it: only one narrow, dark slot in the middle of its flat top, where the sword was."
+   },
+   "height": 0.95
   },
   {
    "name": "Old grave keeper",
@@ -455,7 +475,14 @@
     "Row of planted oars",
     "Belly of a buried ship"
    ],
-   "after": "The slab leans beside the doorway, and the way through is open."
+   "after": "The slab leans beside the doorway, and the way through is open.",
+   "picture": "q306-w1",
+   "words": {
+    "title": "A doorway of big stones closed by a stone slab, one and a half times as high as a grown person.",
+    "before": "A doorway of huge rough grey stones: one upright stone at its far end, one at its near end, and a long flat stone lying across the tops of both. A single heavy grey slab closes the whole doorway from the ground to the top; a simple longship with one sail is carved into it, with moss in the lines.",
+    "after": "The same doorway of three huge stones, open and empty, so that one looks straight through it. The same slab with the carved ship leans against the outer side of the near upright stone."
+   },
+   "height": 1.65
   }
  ]
 }

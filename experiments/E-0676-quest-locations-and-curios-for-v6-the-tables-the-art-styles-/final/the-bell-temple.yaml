@@ -7,6 +7,9 @@ rooms:
   ground: A wide wooden landing
   cover: outdoors
   holds: [fight, curio]
+  picture: q199-r1
+  words: "A broad stairway of old brown wood, climbing a soft green hill in long flights. Hundreds of small bronze bells, green with age, hang in rows under both its carved railings, each with a little strip of red paper. Round clipped bushes and slim maples with fresh green leaves stand along it, a small gate with a curved roof crosses it halfway up, and at the top of the hill one sees the edge of a great temple roof."
+  light: "soft, even daylight, small dull gleams on the bronze bells"
 - name: Red bell maples
   concept: Old maple trees with bright red leaves, bells of every size hanging in their branches like fruit.
   ground: Earth with red leaves
@@ -63,6 +66,9 @@ rooms:
   ground: Wide granite slabs
   cover: outdoors
   holds: [fight, boss]
+  picture: q199-r12
+  words: "One enormous bronze bell, as big as a house, hanging low over the ground under a great curved temple roof that rests on eight thick red pillars. Green moss covers its shoulders, rings of knobs, lotus flowers and dragons run around it, and a tree trunk wrapped in iron hangs on chains beside it to strike it. Stone lanterns and small bronze incense bowls with thin smoke stand between the pillars, and the tops of cedars rise behind."
+  light: "calm, even daylight, deep soft shade under the great roof"
 curios:
 - name: Man under a bell
   concept: A big bronze bell on the ground, a good-natured orc man caught under its edge, his head and one arm out, waving for help.
@@ -101,6 +107,8 @@ curios:
   holds: [loot box]
   rooms: [Red bell maples, Bell rope room]
   after: The bell hangs in its frame with nothing inside it.
+  picture: q199-c1-1
+  words: {title: "A bronze bell in a low wooden frame, nearly as high as a grown person.", before: "a wide bronze bell with a ring of knobs, hanging from the crossbeam of a low, strong wooden frame with two posts and two broad feet. The bell hangs high enough for one to look in under its rim, and there, on a short string where the clapper should be, hangs a small locked iron box, its lower half showing below the rim.", after: "the same bronze bell in the same wooden frame, nothing hanging in it or under its rim, only darkness inside, and no box and no string anywhere."}
 - name: Humming bamboo
   concept: A clump of sky-blue bamboo, twice as high as a person, softly shining and humming a tune in the wind.
   kind: thing
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Red bell maples, Stair of small bells, Yard of cracked bells]
   after: Only short blue stumps are left, silent and dull.
+  picture: q199-c1-2
+  words: {title: "A clump of blue bamboo, twice as high as a grown person.", before: "a thick clump of about twelve smooth, sky-blue bamboo stems, twice as high as a person, growing close together out of one round tuft of blue roots and grass, with slender pale blue leaves. The stems shine softly from within, and thin curls of light drift around their tops like a tune in the wind.", after: "the same round tuft of roots and grass with twelve short, knee-high stumps of bamboo, cut off cleanly, their open ends round and hollow, dull grey-blue, without leaves, without any glow."}
 - name: Rack of paper umbrellas
   concept: A long wooden rack full of bright paper umbrellas in red, yellow and blue, for pilgrims caught in the rain.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Temple kitchen, Two-storey temple gate, Stair of small bells]
   after: He sits beside the gate with a broad smile and holds it wide open.
+  picture: q199-w1
+  words: {title: "A closed temple gate with a red wooden giant before it, nearly twice as high as a grown person.", before: "A closed gate of dark red planks with rows of iron knobs, under a narrow tiled roof, between two thick red pillars, one at the far end and one at the near end, filling the whole way. In front of its middle, upright and whole, sits a living giant of red lacquered wood, broad as a cart, with bulging carved muscles, a black topknot, thick black brows, bared teeth and round golden eyes, a green cloth around his hips, his huge arms crossed over his chest, glaring at the heroes.", after: "The same two red pillars with the same tiled roof, both wings of the gate swung wide open, the way between them empty and free. The same red wooden giant sits close beside the near pillar with a broad, friendly smile, holding one wing of the gate open with his big hand."}

@@ -7,6 +7,9 @@ rooms:
   ground: Short silver grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q100-r1
+  words: "An endless, pale meadow under a deep black sky without stars. Tall white flowers on thin silver stems, like lilies with hanging heads, stand in thousands behind the short silver grass and shine faintly by themselves, wave behind wave, smaller and smaller into the distance. A few flat grey stones with small stone lamps stand among them, a narrow dark river winds through the middle like a ribbon, and far away low, round, grey hills lie on the horizon. The whole sky is painted solid."
+  light: "pale, even, silvery light that seems to come from the flowers"
 - name: Lantern road
   concept: A winding road between two endless lines of lanterns on posts, climbing over dark hills under a black sky.
   ground: Pale trodden dust
@@ -63,6 +66,9 @@ rooms:
   ground: Broad white stone
   cover: outdoors
   holds: [fight, boss]
+  picture: q100-r12
+  words: "A round, pale grey hill under a deep black sky. Wide white steps climb straight up its middle, and on its top stands a pair of golden scales as high as a tower: one slender golden column, a long golden beam across it, and two round golden pans as big as houses hanging on golden chains, perfectly level. White stone lamps line the steps, and rows of blank white stone slabs stand on the slopes at both sides. The whole sky is painted solid."
+  light: "pale, even, silvery light, soft gleams on the gold against the black sky"
 curios:
 - name: Ghost with too much gold
   concept: A see-through man in a rich fur coat, clinging to a big chest of gold that he cannot take along.
@@ -83,6 +89,8 @@ curios:
   rooms: [Cave of soul jars, Black fruit orchard]
   after: The slime has shrunk to a low, wrinkled heap, and the box is gone.
   classic: ghost slime
+  picture: q100-c1-1
+  words: {title: "A big lump of see-through blue slime, as high as a grown person's chest.", before: "a big, round, wobbling lump of clear, see-through blue slime, as high as a person's chest, with a gloomy face in its front: two droopy dark eyes and a wide mouth turned down. In the middle of its body, plainly to be seen through the jelly, floats a small locked treasure box.", after: "the same blue slime in the same place, dried up and shrunk to a low, dull, wrinkled heap, only knee-high, with the same droopy gloomy face, white powder on its top, and no box inside it."}
 - name: Woman who is not dead
   concept: A rosy wolfkin woman in travel leathers on a white bench, the ticket of the dead in her hand and a furious face.
   kind: person
@@ -128,6 +136,8 @@ curios:
   holds: [valuable item]
   rooms: [Black fruit orchard, White flower meadow]
   after: The tree stands there with all its thorns, and the apple is gone.
+  picture: q100-c1-2
+  words: {title: "A small white tree full of thorns, one and a half times as high as a grown person.", before: "a small tree with a smooth, bone-white trunk and a round crown of bare white branches, all covered with thorns as long as fingers and longer, pointing in every direction. In the very middle of the crown, behind the thorns like in a cage, hangs one single shining golden apple.", after: "the same small white tree in the same place, with the same bare branches and all its long thorns, and nothing in the middle of its crown, the golden apple gone."}
 - name: Fountain of forgetting
   concept: A small white fountain of softly glowing silver water, with cushions around it and drinking cups on its edge.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Hall of names, Bridge of light, White flower meadow]
   after: The white gate stands wide open, and all the names on it glow softly.
+  picture: q100-w1
+  words: {title: "A closed white stone gate between two posts, twice as high as a grown person.", before: "Two square white stone posts, one at the far end and one at the near end, with a white stone beam across their tops, and two tall, smooth white stone doors shut between them. Both doors are covered from top to bottom with hundreds of short rows of tiny carved scratches, like lines of writing too small to read. Only one strip near the bottom is still smooth and empty.", after: "The same two posts with the same beam. Both white stone doors stand wide open, each folded back against its own post, and all the tiny carved scratches on them glow softly in pale gold. One looks straight through between the posts."}

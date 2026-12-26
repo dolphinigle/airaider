@@ -33,7 +33,10 @@
     "fight",
     "curio"
    ],
-   "classic": "scriptorium"
+   "classic": "scriptorium",
+   "picture": "q120-r3",
+   "words": "A vast white hall filled at the back by one giant white pyramid of steps, and on every step stands a long row of tall, narrow white writing desks with high stools, hundreds of them, row above row, smaller and smaller up to the ceiling. On each desk lie a stack of paper, a black ink pot and one white feather pen, and a small lamp. Tall white pillars and huge shelves of black books stand at both sides.",
+   "light": "even, cool, white light from hundreds of small lamps, faint grey shade between the rows"
   },
   {
    "name": "Canyon of black books",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q120-r12",
+   "words": "White steps without end, as wide as a street, climb up the middle of the picture, and at their top stands one towering white throne, its back as high as a church tower, a plain golden circle at its tip. Slow white clouds drift behind it and lie over the lowest steps at both sides. Tall white pillars stand along the stairs in pairs, with golden bowls on top, and two white stone lions sit at the foot.",
+   "light": "soft, clear, even daylight, pale blue shade on the white steps"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Wall of drawers",
     "Endless writing room"
    ],
-   "after": "The middle books stand open like a little cupboard door, with an empty hollow behind them."
+   "after": "The middle books stand open like a little cupboard door, with an empty hollow behind them.",
+   "picture": "q120-c1-1",
+   "words": {
+    "title": "A tall pile of fat black books, as high as a grown person.",
+    "before": "a straight pile of about ten very fat, black leather books, each lying flat on the next, as high as a person. The spines of the middle four are fused into one flat false front like a little door, open by a thin crack, and the corner of a small box looks out of the crack.",
+    "after": "the same pile of black books in the same place, its middle four spines swung open together like the door of a little cupboard, and behind them a square, dark, empty hollow."
+   },
+   "height": 1.0
   },
   {
    "name": "Priest with an empty cup",
@@ -276,7 +289,14 @@
     "Endless writing room",
     "Paper snow court"
    ],
-   "after": "The trolley is empty except for one crumpled sheet."
+   "after": "The trolley is empty except for one crumpled sheet.",
+   "picture": "q120-c1-2",
+   "words": {
+    "title": "A wooden trolley, as high as a grown person's chest.",
+    "before": "a white wooden trolley with two shelves, four small brass wheels and a curved handle. Thick bales of snow-white paper, tied with blue cord, are stacked on both shelves, and on top stand bundles of new white feather pens in two brass cups.",
+    "after": "the same white wooden trolley with the same wheels and handle in the same place, both shelves bare, one single crumpled ball of white paper lying on the upper one."
+   },
+   "height": 0.95
   },
   {
    "name": "Golden feather pen",
@@ -456,7 +476,14 @@
     "Paper snow court"
    ],
    "after": "The forms stand in neat stacks at both sides, and he waves the squad through between them with his stamp.",
-   "classic": "clerk with too many forms"
+   "classic": "clerk with too many forms",
+   "picture": "q120-w1",
+   "words": {
+    "title": "A high wall of piled-up paper with a clerk at a desk in it, one and a half times as high as a grown person.",
+    "before": "A high, long wall of thousands of sheets of white paper, piled up in crooked, bulging stacks from its far end to its near end, higher than a person, without a gap. In its middle, squeezed in between the stacks, stands a narrow wooden desk, and at it sits a pale, thin, grown man with thin grey hair, round glasses and a black coat, facing the heroes, tired and stubborn, a big wooden stamp in one hand, the other hand holding out a sheet.",
+    "after": "The paper stands in tidy, straight, square stacks, one group at the far end and one group at the near end, with a wide free gap between them. The same man with the same face, glasses and black coat sits at the same desk, which now stands against the far group of stacks, and waves the heroes through with his wooden stamp, smiling."
+   },
+   "height": 1.55
   }
  ]
 }

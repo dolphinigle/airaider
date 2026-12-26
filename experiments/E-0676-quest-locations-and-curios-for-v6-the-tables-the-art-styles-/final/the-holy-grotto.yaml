@@ -32,6 +32,9 @@ rooms:
   ground: Round paving stones
   cover: indoors
   holds: [fight, curio]
+  picture: q193-r6
+  words: "A round cave with smooth, pale walls. In its back wall are three round holes side by side, high up, each with a carved stone ring around it, and a thin stream of clear water falls from each of them into its own wide stone basin below. The three basins are carved with lotus flowers, small clay lamps and little stone frogs stand on the rock shelves beside them, and green ferns hang from the ceiling."
+  light: "soft light from the small clay lamps, pale blue glints on the falling water, the ceiling in shade"
 - name: White curtain cave
   concept: A narrow, very high cave of thin white dripstone curtains, with candlelight shining through them from behind.
   ground: Pale rippled stone
@@ -63,6 +66,9 @@ rooms:
   ground: A broad stone shore
   cover: indoors
   holds: [fight, boss]
+  picture: q193-r12
+  words: "A vast cavern around a deep, round spring, which lies behind a broad stone shore and shines a clear, strong blue from far below. Above it the rock walls climb up in dozens of narrow ledges, one over the other like a giant's stairs, and thousands of small burning candles stand on them, their wax hanging down like white beards. Huge dripstones hang from the vault, blue on their undersides, and a small golden shrine stands behind the water."
+  light: "deep blue glow from the spring below, warm golden candlelight on the ledges above"
 curios:
 - name: Knight in a tub
   concept: A knight in full armour sitting in a wooden tub of holy water, rust running down his chest, waiting to become invulnerable.
@@ -91,6 +97,8 @@ curios:
   holds: [gold]
   rooms: [Three springs, Green moss cave]
   after: It sits flat on the ground with half-closed eyes, and not one coin is left.
+  picture: q193-c1-1
+  words: {title: "A fat toad on a heap of gold, a little higher than a grown person's knee.", before: "a fat green toad with brown warts and a pale belly, as big as a dog, sitting on top of a wide, round heap of shining gold coins. Its yellow eyes are wide open and suspicious, and one more gold coin sticks out of its closed, broad mouth.", after: "the same fat green toad, just as big, sitting flat on the bare ground, its yellow eyes half closed, with a blissful smile, nothing in its mouth, and not one coin anywhere."}
 - name: Tower of offering bowls
   concept: A tall, wobbly tower of little clay bowls, standing on top of a small locked box.
   kind: thing
@@ -100,6 +108,8 @@ curios:
   holds: [loot box]
   rooms: [Cave of little offerings, Three springs]
   after: The tower of bowls stands whole and wobbly on the bare ground, and the box is gone.
+  picture: q193-c1-2
+  words: {title: "A wobbly tower of clay bowls on a box, nearly one and a half times as high as a grown person.", before: "a tall, thin, crooked tower of about thirty little brown and cream clay bowls, stacked one in the other and leaning a little to one side and back again. All of it stands on top of one small, flat wooden box with iron bands and a lock, which rests on the ground.", after: "the same tower of clay bowls, just as crooked and still whole, now standing directly on the ground, lower by the height of the box, its lowest bowl touching the ground, and no box anywhere."}
 - name: Bowl of moon water
   concept: A wide silver bowl on three lion's feet, full of moonlight that sparkles like melted silver, with a small bright moon floating in it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Floating stones cave, "Potter's cave", Mossy water stairs]
   after: The middle bars are broken off, with a gap between the others that is wide enough to walk through.
+  picture: q193-w1
+  words: {title: "A row of dripstone pillars between two rocks, more than one and a half times as high as a grown person.", before: "A row of seven thick, white, wavy dripstone pillars standing close together like the bars of a cage, between two tall grey rocks, one at the far end and one at the near end. Every pillar has grown whole from the ground up into a long flat ledge of white stone, which lies across the tops of both rocks and joins them all. The gaps are only as wide as a hand.", after: "The same two grey rocks with the same stone ledge across their tops. Two white pillars still stand beside the far rock and two beside the near rock; the three in the middle are gone but for short stumps on the ground and under the ledge, and the gap there is wide enough to walk through. A few white broken pieces lie at the foot of the near rock."}

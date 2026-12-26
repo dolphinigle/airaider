@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q241-r1",
+   "words": "An avenue of tall white trees, running from the open ground straight back into the distance. The smooth white trunks stand in two long rows, their boughs lean towards each other and meet high above in a pointed roof of thousands of small silver leaves. Fallen silver leaves lie in drifts at their roots, pale grass and white star-shaped flowers grow between the trunks, and further off the forest fades to a soft silver grey.",
+   "light": "soft, even daylight through the silver leaves, cool pale shade between the trunks"
   },
   {
    "name": "Kneeling angels' clearing",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q241-r12",
+   "words": "One colossal tree of shining silver, its trunk as wide as a castle, filling the whole back of a forest clearing. Its bark gleams like old metal, and its boughs spread out of the top of the picture, heavy with silver leaves. Between its high, arching roots stand white marble statues of angels in long robes, row above row, their stone wings folded and their hands laid on tall stone swords. Slim white trees close the clearing at both sides.",
+   "light": "soft, even daylight, a cool gleam on the silver bark, light grey shade between the roots"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Kneeling angels' clearing",
     "Chapel of living trees"
    ],
-   "after": "The angel stands there with its foot in the air, and the box is gone."
+   "after": "The angel stands there with its foot in the air, and the box is gone.",
+   "picture": "q241-c1-1",
+   "words": {
+    "title": "A white marble statue of an angel with one foot on a box, one and a half times as high as a grown person with its wings.",
+    "before": "a white marble statue of an angel in a long carved robe, all of plain white stone, with raised stone wings, standing proudly on a low round marble base, one hand on its hip. Its front knee is bent, and its marble foot presses down on a small wooden treasure box with a big black iron lock.",
+    "after": "the same marble angel on the same round base in the same pose, its front knee still bent, but its marble foot hangs in the empty air above the base, and no box is under it."
+   },
+   "height": 1.5
   },
   {
    "name": "Dragonkin behind a tree",
@@ -198,7 +211,14 @@
     "Silver brook",
     "White tree road"
    ],
-   "after": "He stands beside the thin tree with a big toothy grin and the axe over his shoulder."
+   "after": "He stands beside the thin tree with a big toothy grin and the axe over his shoulder.",
+   "picture": "q241-c1-2",
+   "words": {
+    "title": "A huge dragonkin man behind a thin white tree.",
+    "before": "a huge, broad grown dragonkin man with a horned dragon's head, dark blue scales all over and a thick tail, in a brown leather vest and grey trousers, crouching behind one very thin white tree trunk with silver leaves, which hides only a narrow strip of him. He clutches a big axe to his chest, his eyes are wide with fear, and one hand waves for help.",
+    "after": "the same man with the same face, scales and clothes, standing upright beside the same thin white tree with a big toothy grin, his chest out, the axe over his shoulder."
+   },
+   "height": null
   },
   {
    "name": "Leaf thief",
@@ -454,7 +474,14 @@
     "Grove of swings",
     "Hollow of broken angels"
    ],
-   "after": "The two marble wings stand wide open, and the stone bolt lies on the ground."
+   "after": "The two marble wings stand wide open, and the stone bolt lies on the ground.",
+   "picture": "q241-w1",
+   "words": {
+    "title": "A closed gate made of two huge marble wings, twice as high as a grown person.",
+    "before": "Two huge wings of white marble with finely carved feathers, twice as high as a person, each standing upright on its own square marble block, one at the far end and one at the near end. They are spread towards each other and meet in the middle, feather to feather, without a gap. A thick bar of grey stone lies across the place where they meet, pushed through two stone rings, one on each wing, and locks them together.",
+    "after": "The same two marble wings on the same two blocks, both swung wide open like the halves of a gate, with a free way between them, wider than a person. The thick grey stone bar lies on the ground, against the block at the near end."
+   },
+   "height": 2.0
   }
  ]
 }

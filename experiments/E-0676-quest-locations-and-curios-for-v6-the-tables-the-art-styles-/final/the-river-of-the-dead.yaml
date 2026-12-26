@@ -19,6 +19,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: ferry landing
+  picture: q160-r3
+  words: "A long, old pier of dark stone blocks on a wide, still, black river. Behind the pier's floor a row of empty black boats lies side by side, tied to stone posts, with high curved ends and a small unlit lantern on each. In the middle broad stone steps lead down between them to the water, under an arch of grey stone with a carved coin in its top. Grey reeds and dead poplar trees lie on the other shore."
+  light: "cold, even, greyish-blue daylight, the water nearly black"
 - name: Little stone towers
   concept: A flat shore covered with thousands of small towers of stacked stones, left there by the dead.
   ground: Flat grey slate
@@ -64,6 +67,9 @@ rooms:
   ground: Broad black planks
   cover: outdoors
   holds: [fight, boss]
+  picture: q160-r12
+  words: "The wide deck of a giant black ferry, and at its end, up three steps, a high throne built of pale bones with a canopy of black sails. A hundred small iron lanterns with greenish flames hang on ropes from the masts to the rails, and tall racks full of long black oars stand along both sides like fences. Behind the far rail lies only a dark river with mist and grey cliffs."
+  light: "pale, even grey daylight, small green glows from the hundred lanterns"
 curios:
 - name: Freezing diver
   concept: A skeleton in a striped bathing suit, shivering beside a bucket of gold coins that it has dived out of the river.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Old ferry pier, "Ferrymen's huts"]
   after: The fishing rod stands straight, with nothing on its hook.
+  picture: q160-c1-1
+  words: {title: "A fishing rod in an iron stand, more than one and a half times as high as a grown person.", before: "a long bamboo fishing rod, stuck slantwise in a heavy iron stand with three feet on the ground. Its thin top is bent down deeply in a bow by a tight line, and on the hook at the end of the line hangs a small locked box, wet and dripping, a string of water weed around it, at the height of a person's chest.", after: "the same fishing rod in the same iron stand in the same place, standing almost straight, its line hanging down loosely from its tip with a small empty hook, and no box anywhere."}
 - name: Harper with broken strings
   concept: An elf woman in a green dress, who came to sing a friend back to life, sitting on a stone with a broken harp.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [captive]
   rooms: [Old ferry pier, Hall of waiting benches]
   after: She kneels at the full bowl, a cork life ring stuck tightly around her arms, her wrists roped and her face sour.
+  picture: q160-c1-2
+  words: {title: "A wolfkin woman at a stone bowl of coins.", before: "a grown, lean wolfkin woman with a woman's face, brown wolf ears, a bushy brown tail and a long brown braid, in a grey shirt with wet sleeves and a dark leather vest, kneeling at a wide, waist-high stone bowl on a short foot, full of water and silver coins. With a greedy smile she scoops up coins with both hands, water running down her arms.", after: "the same woman with the same face, ears, hair and clothes, kneeling at the same stone bowl, full of coins, an old white and red cork ring stuck tightly around her chest and both her arms, her wrists tied together in front of her with rope, looking sour."}
 - name: Glowing eel skins
   concept: A wicker basket heaped with shimmering eel skins that glow bright blue and sparkle like stars.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Old ferry pier, White willow wood, Half a bridge]
   after: He stands aside with his oar upright, his bony hand closed around a coin.
   classic: ferryman who wants a coin
+  picture: q160-w1
+  words: {title: "A hooded ferryman between two stone posts, more than one and a half times as high as a grown person.", before: "Two square, dark stone posts, higher than a person, one at the far end and one at the near end. Between them stands a tall, upright figure in a long black hooded robe, facing the heroes, two pale blue lights for eyes in the dark hood. He holds a very long black oar level across the whole way, its two ends resting on iron hooks in both posts, and stretches out one open, empty bony hand for a coin.", after: "The same two stone posts in the same places. The same hooded figure in the same black robe stands close beside the far post, his long oar held upright, his bony hand closed around a gold coin that gleams between his fingers, and the way between the posts is free."}

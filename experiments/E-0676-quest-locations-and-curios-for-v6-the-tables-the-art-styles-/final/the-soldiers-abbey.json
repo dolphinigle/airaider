@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q189-r1",
+   "words": "An old abbey gate of pale, mossy stone with a pointed arch, its heavy wooden doors standing open to a quiet green court with a bell tower. Two rows of tall stone saints on stone blocks lead up to it, one row on each side, with folded stone hands and long carved robes, and every one of them wears a real, dented steel army helmet with a chin strap. Ivy climbs over the abbey wall between them.",
+   "light": "quiet, grey-green daylight, soft shade in the arch of the gate"
   },
   {
    "name": "Cabbage garden",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q189-r12",
+   "words": "The rich end of a great church. Its whole back is a high golden wall with rows of niches, in each of them a carved golden saint. On the wide altar steps in front of it stands a general's heavy desk with maps, a brass oil lamp, a feather pen and a plumed hat. Tall blue army flags hang from the pillars on both sides, and stacks of ammunition boxes stand between the silver candlesticks.",
+   "light": "warm light from many tall candles, a soft shimmer over the golden wall, the vault above in shade"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Cabbage garden",
     "Gate of helmeted saints"
    ],
-   "after": "It stands there chewing with its head up, and there is only a hole in the oats."
+   "after": "It stands there chewing with its head up, and there is only a hole in the oats.",
+   "picture": "q189-c1-1",
+   "words": {
+    "title": "A fat pony at a stone font, as high as a grown person.",
+    "before": "a fat, dappled grey army pony with a short blue saddle blanket, standing with its nose deep in a round stone baptism font on a thick carved foot. The font is heaped with yellow oats, the pony is eating them with shut eyes, and the corner of a small iron-bound box with a lock sticks out of the oats beside its nose.",
+    "after": "the same pony with the same blue blanket at the same stone font, its head now up, chewing, with oats on its lips. In the heap of yellow oats is a deep, empty, square hole, and no box is there."
+   },
+   "height": 1.05
   },
   {
    "name": "Unhappy monk",
@@ -305,7 +318,14 @@
     "Angel washroom",
     "Sandbagged bell tower"
    ],
-   "after": "Only the wet brush and a blob of foam are left on the washstand."
+   "after": "Only the wet brush and a blob of foam are left on the washstand.",
+   "picture": "q189-c1-2",
+   "words": {
+    "title": "A wooden washstand with a golden chalice, waist-high to a grown person.",
+    "before": "a small wooden washstand with three legs and a round top, waist-high. On its top stands a splendid golden chalice with a wide cup and big red rubies around its foot, filled to overflowing with fluffy white shaving foam, and a wooden shaving brush with wet bristles sticks up out of the foam.",
+    "after": "the same washstand in the same place, on its top only the wet wooden shaving brush, lying on its side in one blob of white foam, and no chalice."
+   },
+   "height": 0.8
   },
   {
    "name": "Field hospital bed",
@@ -458,7 +478,14 @@
     "Monks' bakery",
     "Canteen in a chapel"
    ],
-   "after": "The iron gate stands wide open, and he sits beside it and waves everyone through."
+   "after": "The iron gate stands wide open, and he sits beside it and waves everyone through.",
+   "picture": "q189-w1",
+   "words": {
+    "title": "A closed iron gate with an old monk sitting before it, the gate more than one and a half times as high as a grown person.",
+    "before": "A high gate of black iron bars, closed, between two stone posts, one at its far end and one at its near end, filling the whole way. In front of its middle sits an old grown human man, upright and whole, on a low wooden stool, a monk with a long white beard, a bald head and a brown hooded robe with a rope belt. He faces the heroes with a gentle look, one finger laid on his closed lips, a big iron key lying in his lap.",
+    "after": "The same two stone posts, both wings of the iron gate swung wide open, the way between them empty and free. The same old monk with the same white beard and brown robe sits on the same stool close beside the far post, smiling, one arm stretched out to wave everybody through, the key stuck in the lock of the open gate."
+   },
+   "height": 1.7
   }
  ]
 }

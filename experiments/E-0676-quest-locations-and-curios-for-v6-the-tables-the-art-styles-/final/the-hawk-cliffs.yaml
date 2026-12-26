@@ -8,6 +8,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: cliff path
+  picture: q342-r1
+  words: "A sheer cliff of red, layered rock rises along one side and runs towards the back, a broad way cut into it. At the back of the rocky floor stands a row of tall wooden hawk perches, each a post with a crossbar wound with leather and hung with little bells and feathers. Behind them, beyond wide, empty air, range after range of blue mountains. Small round nest holes and painted white wings are on the cliff wall."
+  light: "clear, cool, even mountain daylight, soft red reflections from the rock"
 - name: Ladder crack
   concept: A narrow crack in the cliff, with one endless ladder going up between its dark walls to a strip of sky.
   ground: Flat grey gravel
@@ -64,6 +67,9 @@ rooms:
   ground: A wide flat summit
   cover: outdoors
   holds: [fight, boss]
+  picture: q342-r12
+  words: "A whole dead tree, huge, grey and without bark, stands in the middle of a bare mountain top. Its thickest branch stretches out level like a perch, scratched deeply by giant claws, with a few brown feathers as long as a person caught in the twigs. White bones and horned skulls of goats and deer are heaped high around its roots. Jagged red rocks stand behind it, and far blue peaks lie lower than the summit."
+  light: "cool, clear mountain daylight, pale grey shade at the roots"
 curios:
 - name: Purse-stealing hawk
   concept: A sly grey hawk on a wooden perch, with six stolen purses hanging below it by their strings.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Latticed aviary, "Hood maker's hut"]
   after: The swing in the cage is empty.
+  picture: q342-c1-1
+  words: {title: "A tall birdcage on a stand, higher than a grown person.", before: "a tall, round, domed black iron birdcage with thin bars, fixed on top of an iron stand with three curved feet, both together higher than a person. Inside hangs a little wooden swing on two chains from the top of the cage, and on the swing, where the bird should sit, stands a small locked box.", after: "the same closed iron birdcage on the same stand with the same little wooden swing hanging inside, now quite empty, and only one small brown feather on the floor of the cage."}
 - name: Catfolk hawk tamer
   concept: A catfolk man in a hawk tamer's leather vest, sadly holding up his empty glove, for no hawk will come to a cat.
   kind: person
@@ -93,6 +101,8 @@ curios:
   rooms: [Hawk training ledge, Cliff path of perches]
   after: He beams with pride, a small brown hawk sitting on his glove.
   classic: animal tamer
+  picture: q342-c1-2
+  words: {title: "A catfolk man with a hawk tamer's glove.", before: "a slim, grown catfolk man with a furry, orange-striped cat's face, cat's ears and a long striped tail, in a brown leather hawk tamer's vest with feathers at the shoulder, a white shirt and high boots. He stands with hanging ears and sad eyes and holds up one arm in a thick, long, empty leather glove.", after: "the same man with the same striped face, vest and boots, standing in the same place, his chest out and beaming with pride, his ears pricked. On his raised leather glove sits a small brown hawk with folded wings."}
 - name: Hawk mistress
   concept: A stern wolfkin woman with hawk feathers in her hair, sitting on a stool and sewing tiny leather hoods for her hawks.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Ladder crack, Cliff path of perches, Crane ledge]
   after: The nest is pulled apart into two heaps of branches, one at each rock, and the way between them is free.
+  picture: q342-w1
+  words: {title: "A giant hawk's nest wedged between two rocks, one and a half times as high as a grown person.", before: "A giant bird's nest of whole grey and brown branches as thick as arms, woven wildly into each other, higher than a person, with big brown feathers and tufts of goat's wool between them. It stands on the ground, wedged tightly between two tall red rocks, one at its far end and one at its near end, and fills the whole way like a thick hedge.", after: "The same two tall red rocks with a wide free way between them. The nest is pulled apart, and its branches and feathers lie in two high, loose heaps, one leaning against the far rock and one against the near rock."}

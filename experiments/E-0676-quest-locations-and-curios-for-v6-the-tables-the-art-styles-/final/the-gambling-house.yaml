@@ -8,6 +8,9 @@ rooms:
   ground: Raked white gravel
   cover: outdoors
   holds: [fight, curio]
+  picture: q257-r1
+  words: "A grand white house with tall columns, golden balconies and rows of high windows with red curtains. A wide flight of white steps leads up to its double door, with a red carpet running down. At the foot of the steps, one at each side, lies a golden die as big as a wagon with round black dots. Clipped dark green trees in golden pots, red glass lamps and a white marble fountain with stone fish stand before the walls."
+  light: "soft, even daylight on the white walls, a warm red glow in the lamps and windows"
 - name: Card garden
   concept: A garden with hedges cut into hearts, clubs and diamonds, and white paths lit by round lamps.
   ground: A wide white path
@@ -64,6 +67,9 @@ rooms:
   ground: Big painted squares
   cover: indoors
   holds: [fight, boss]
+  picture: q257-r12
+  words: "A gigantic hall that is one huge board game. Painted squares in red, black, gold and green wind over the floor and up a slope at the back like a snake. On them stand round-headed wooden playing pieces as high as houses, red, blue and yellow, some tipped against each other. A staircase built of red dice with white dots climbs up one side to a golden gate, and dark red curtains with golden cords cover the walls."
+  light: "warm light from giant golden chandeliers, deep red shade in the corners"
 curios:
 - name: Gambler in debt
   concept: A catfolk man in a gambler's coat with card suits on it, up to his waist in a heap of unpaid bills.
@@ -104,6 +110,8 @@ curios:
   holds: [gold]
   rooms: [Dice hall, Private card room]
   after: The imp sits behind the bare table with its chin in its hands, the empty cup turned over before it.
+  picture: q257-c1-1
+  words: {title: "A tiny red imp behind a table with a heap of gold, as high as a grown person's chest.", before: "a small round wooden table with a green cloth, its thin legs bending under a huge heap of gold coins. Behind it, on a high stool, sits a tiny old red imp with little horns, a pointed grey beard and a black waistcoat, grinning slyly and shaking a leather dice cup high over his shoulder with one hand.", after: "the same table with straight legs and the green cloth bare, without a single coin. The same tiny imp with the same beard and waistcoat sits behind it, his chin in both hands, sulking, and the leather dice cup lies empty on its side before him."}
 - name: Raffle drum
   concept: A big glass raffle drum on a stand, with paper slips tumbling in it and a small locked box as first prize on top.
   kind: thing
@@ -113,6 +121,8 @@ curios:
   holds: [loot box]
   rooms: [Room of the great wheel, Card garden, Gambling house front]
   after: The drum stands still with its little door open, and the place on its top is empty.
+  picture: q257-c1-2
+  words: {title: "A round glass raffle drum on a stand, half as high again as a grown person with the box on top.", before: "a big, round, clear glass drum with golden rims and a golden crank at its side, held between the two golden posts of a red wooden stand. White folded paper slips tumble around inside it. A golden bar runs over the drum from post to post, and on the middle of the bar, on a red cushion, sits a small locked box with a golden bow.", after: "the same glass drum on the same red stand, standing still, its little round glass door open and the white slips lying quietly at its bottom. The red cushion on the bar above it is empty."}
 - name: Dragon bone dice
   concept: Two giant dice of white dragon bone, as high as a person's waist, shimmering like pearls in all colours.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Loan office, Pawn room, Gambling house front]
   after: All three dice show six, and both wings of the red door stand wide open.
+  picture: q257-w1
+  words: {title: "A red double door in a golden frame with three big dice above it, twice as high as a grown person.", before: "A tall golden door frame, one thick golden post at its far end and one at its near end, with a broad golden panel across its top. A red double door is shut tight in it, without handles. In the panel above the door three big white dice sit side by side in square holes, and their faces show one dot, two dots and three dots.", after: "The same golden frame with the same three white dice in their holes, each of them now showing six dots in two rows of three. Both wings of the red door are swung wide open against the posts, and the way between the posts is free."}

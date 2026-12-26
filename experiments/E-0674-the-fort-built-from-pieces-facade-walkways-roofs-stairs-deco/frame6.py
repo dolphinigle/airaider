@@ -172,7 +172,9 @@ def winter(t):   # the finished pictures with snow on them: roofs, yard. The wal
     for i in st:
         B.cold(f'{i}w', f'{H}/raw/pics/{i}.png', 'three separate roofs' if 's-1b' in i else 'the roof', ' and warm lit windows', ', about a third of the roof still shows through where the snow has slid off, and a few very short icicles sit along the eaves; nothing hangs lower than the level foot')
         f = f'{H}/prompts/{i}w.txt'; x = open(f).read(); x = x.replace('Its plants are dusted with snow, frosted and still pretty.', 'Any plant already there is dusted with snow. Nothing is added but the snow: no holly, no berries, no ornaments.'); open(f, 'w').write(x[:x.index('Style: ')]+S.SPRITE); QUEUE.append(f'{i}w {i}w')
-    for i, src in ((f't{t}-yardw', B.sheet(f't{t}-yardw', B.YARD[f'{t}n'])), (f't{t}-morew', f'{H}/raw/pics/t{t}-more.png'), (f't{t}-greenw', f'{H}/raw/pics/t{t}-green.png')): B.cold(i, src, 'a bush and a clump of flowers' if 'green' in i else 'separate things in the yard', more=', and a low soft drift lies along the foot of each'); QUEUE.append(f'{i} {i}')
+    for i, src in ((f't{t}-yardw', B.sheet(f't{t}-yardw', B.YARD[f'{t}n'])), (f't{t}-morew', f'{H}/raw/pics/t{t}-more.png'), (f't{t}-greenw', f'{H}/raw/pics/t{t}-green.png')):
+        if not os.path.exists(src): continue   # the bush and flowers of tier 1 serve every tier
+        B.cold(i, src, 'a bush and a clump of flowers' if 'green' in i else 'separate things in the yard', more=', and a low soft drift lies along the foot of each'); QUEUE.append(f'{i} {i}')
 if __name__ == '__main__':
     if sys.argv[1] == 'all':
         DRY = True; os.makedirs(H+'/prompts6', exist_ok=True)

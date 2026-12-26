@@ -103,7 +103,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q254-r10",
+   "words": "A rich palace bedroom with a golden bed at its back, shaped like a boat, with a high curled bow and stern and a mast in its middle, from which blue silk curtains swell like sails. White pillows foam in it. Blue and silver waves are painted all around the walls, with golden fish and mermaids among them, a round window with coloured glass sits above the bed, and shell-shaped golden chairs and tall mirrors stand at both sides.",
+   "light": "warm light from golden wall candles, soft blue shade in the silk curtains"
   },
   {
    "name": "Golden palace landing",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q254-r12",
+   "words": "A vast hall of dark red marble. Behind the open floor a straight canal of black, still water runs away into the depth between two rows of black columns, and at its far end lies a huge black boat with a high iron prow like a crooked claw. On its deck stands a devil's throne of black and gold with two curved horns, under a canopy of red velvet. Long red banners and golden chandeliers hang from the painted ceiling.",
+   "light": "dim golden light from hundreds of candles, long red and golden reflections on the black water"
   }
  ],
  "curios": [
@@ -254,7 +260,14 @@
     "Bedroom with a boat bed",
     "Room of secret portraits"
    ],
-   "after": "The wig stands on its wooden stand with a big hole in its curls."
+   "after": "The wig stands on its wooden stand with a big hole in its curls.",
+   "picture": "q254-c1-1",
+   "words": {
+    "title": "A giant white wig on a wooden stand, half as high again as a grown person.",
+    "before": "a giant wig of white powdered hair, by itself as tall as a person, piled up in rows of thick round curls with two pale blue ribbons and long ringlets at its sides, sitting on a plain round-headed wooden wig stand with a flat foot. High up between the curls the corner of a small locked iron box peeps out.",
+    "after": "the same giant white wig on the same wooden stand, with a big, dark, round hole in the middle of its curls, a few loose curls hanging down around the hole, and no box in it."
+   },
+   "height": 1.45
   },
   {
    "name": "Golden lace pillow",
@@ -280,7 +293,14 @@
     "Snail stair courtyard",
     "Bedroom with a boat bed"
    ],
-   "after": "Only the bare pillow with a few pins is left on the stand."
+   "after": "Only the bare pillow with a few pins is left on the stand.",
+   "picture": "q254-c1-2",
+   "words": {
+    "title": "A round lace pillow on a wooden stand, chest-high to a grown person.",
+    "before": "a thick, round pillow of dark blue velvet, tilted forward on a slim wooden stand with three legs, as high as a person's chest. On it lies a half-finished, delicate, wide piece of lace made of shining gold thread, held with many small pins, and from its lower edge dozens of gold threads run to little wooden bobbins that hang over the front of the pillow.",
+    "after": "the same blue velvet pillow on the same wooden stand, bare, with only five or six small pins sticking in it, and no lace, no thread and no bobbins."
+   },
+   "height": 0.95
   },
   {
    "name": "Rack of velvet slippers",
@@ -457,7 +477,14 @@
     "White prison bridge",
     "Snail stair courtyard"
    ],
-   "after": "The sofa stands upright on one end beside a pillar, and the way is free."
+   "after": "The sofa stands upright on one end beside a pillar, and the way is free.",
+   "picture": "q254-w1",
+   "words": {
+    "title": "A gigantic golden sofa wedged between two marble pillars, twice as high as a grown person.",
+    "before": "Two round pillars of dark red marble, one at the far end and one at the near end, twice as high as a person. A gigantic sofa with a carved golden frame, curled golden arms and fat red velvet cushions, its back higher than a person's head, is wedged in between them, one arm squeezed against each pillar, so that it closes the whole way like a wall.",
+    "after": "The same two marble pillars. The same golden sofa stands upright on one of its ends like a tower, close against the pillar at the far end, its red cushions towards the heroes, and the rest of the way to the near pillar is free and wide enough to walk through."
+   },
+   "height": 2.0
   }
  ]
 }

@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q061-r1",
+   "words": "The line where two forests meet. On the left stand straight, dark green firs in quiet rows; from the middle on, huge purple trees take over, their thick trunks twisted round and round like screws, their violet leaves hanging in heavy round clumps. One fir on the border is already half purple, and its top has begun to twist. Curled violet ferns, pale lilac mushrooms and smooth grey stones stand at the feet of the trunks.",
+   "light": "soft, even daylight, cool and green on the left, faintly violet among the twisted trees"
   },
   {
    "name": "Knotted tree path",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q061-r12",
+   "words": "The black heart of a purple forest. Beyond a broad stretch of bare earth lies a huge round pit, wide as a town square, with violet light welling up out of it. Gigantic dark roots climb out of the pit on all sides and curl high into the air like the arms of an octopus, their undersides lit purple, their tips rolled up in spirals. Behind them stands a ring of old twisted trees, leaning in.",
+   "light": "dim, even daylight under heavy purple leaves, a violet glow rising from the pit onto the roots"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Purple forest edge",
     "Knotted tree path"
    ],
-   "after": "The little tree stands there with bare, curled twigs, and all the purses are gone."
+   "after": "The little tree stands there with bare, curled twigs, and all the purses are gone.",
+   "picture": "q061-c1-1",
+   "words": {
+    "title": "A small knotted tree without leaves, a little higher than a grown person.",
+    "before": "a small, knotted, leafless tree with a short dark purple trunk on spread roots. The ends of its crooked branches are curled up like fingers, and six fat leather purses in brown, red and green are held tightly in these curls, gold coins peeping out of their open tops.",
+    "after": "the same little leafless tree in the same place, all its curled twigs bare and empty, not one purse and not one coin on it."
+   },
+   "height": 1.25
   },
   {
    "name": "Toad on a box",
@@ -174,7 +187,14 @@
     "Bog of floating lights",
     "Giant fern valley"
    ],
-   "after": "It sits flat on the ground with all its eyes half closed, and the box is gone."
+   "after": "It sits flat on the ground with all its eyes half closed, and the box is gone.",
+   "picture": "q061-c1-2",
+   "words": {
+    "title": "A toad as big as a cow, sitting on a small box, as high as a grown person.",
+    "before": "a fat, warty, dark green toad as big as a cow, with a dozen round yellow eyes scattered over its humped back, all wide open. It sits heavily on a small locked wooden box with iron bands, which sticks out from under its white belly between its two front feet, half squashed into view.",
+    "after": "the same toad in the same place, sitting flat on its belly with a blissful wide smile, every one of its yellow eyes half closed, and no box under it or beside it."
+   },
+   "height": 1.0
   },
   {
    "name": "Ranger in the vines",
@@ -455,7 +475,14 @@
     "Purple forest edge",
     "Chapel in a tree"
    ],
-   "after": "The two trees stand side by side, with a gap between them that is wide enough to walk through."
+   "after": "The two trees stand side by side, with a gap between them that is wide enough to walk through.",
+   "picture": "q061-w1",
+   "words": {
+    "title": "Two thick trees whose trunks are tied together in one huge knot, twice as high as a grown person.",
+    "before": "Two thick purple trees, one rooted at the far end and one rooted at the near end. Their trunks bend towards each other like two thick ropes, and in the middle, at the height of a person, they are tied into one enormous, tight, bulging knot that reaches down to the ground. Above the knot their two crowns of violet leaves stick out. There is no gap anywhere between them.",
+    "after": "The same two purple trees with the same violet crowns, the one still rooted at the far end and the other at the near end. Both trunks now stand up straight beside each other without touching, a few creases in their bark where the knot was, and between them is a clear gap, wide enough for a person to walk through."
+   },
+   "height": 2.0
   }
  ]
 }

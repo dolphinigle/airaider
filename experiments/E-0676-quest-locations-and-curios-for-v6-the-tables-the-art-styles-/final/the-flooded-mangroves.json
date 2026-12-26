@@ -83,7 +83,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q131-r8",
+   "words": "A narrow creek of still, black water runs from side to side behind a flat bank, smooth as a mirror. Big white lilies with golden hearts stand along it on tall stems, and round dark leaves float on the water. Behind it mangroves crowd together, their arched roots dipping into the creek and their crowns closed overhead like a ceiling, with grey beards of moss and long hanging air roots. A half-sunk wooden canoe rests among the roots.",
+   "light": "dim green twilight under the thick leaves, the white lilies standing out softly, the water nearly black"
   },
   {
    "name": "Vegetable rafts",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q131-r12",
+   "words": "One gigantic mangrove fills the back, standing over dark green water on a dozen high, arched roots like the legs of a spider, with room for ships to pass under them. High in its wide crown sits a whole village: round huts of woven reeds with lit windows, plank bridges, hanging rope ladders and strings of shell lanterns. Fishing nets hang drying from the lower branches, and smaller mangroves stand far behind it in the water.",
+   "light": "soft, even daylight under a wide green crown, small warm lights in the windows of the huts"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Huts on the roots",
     "Vegetable rafts"
    ],
-   "after": "There is a hole in the side of the basket, and nothing in it."
+   "after": "There is a hole in the side of the basket, and nothing in it.",
+   "picture": "q131-c1-1",
+   "words": {
+    "title": "A round palm-leaf basket, chest-high to a grown person.",
+    "before": "a big, round, ball-shaped basket, woven of flat green and yellow strips of palm leaf, as high as a person's chest, closed all around and over its top, without a lid or an opening. Through the small gaps in the weave of its front one sees the dark shape of a small locked box with a shining lock.",
+    "after": "the same round basket in the same place, a wide round hole in the front of its weave with loose palm strips curling out from its edge, and one looks into its empty inside."
+   },
+   "height": 0.75
   },
   {
    "name": "Orc in a crab trap",
@@ -250,7 +263,14 @@
     "Dark lily creek",
     "Arched root tunnel"
    ],
-   "after": "The bush is plain and green, without a single beetle on it."
+   "after": "The bush is plain and green, without a single beetle on it.",
+   "picture": "q131-c1-2",
+   "words": {
+    "title": "A round bush covered with golden beetles, chest-high to a grown person.",
+    "before": "a round, dense green bush on a short brown stem with a few roots, as high as a person's chest, covered all over with big beetles, each as large as a fist, whose smooth round wings shine like pure polished gold.",
+    "after": "the same round green bush on the same stem in the same place, only plain small green leaves on it, a few of them nibbled, and not one beetle."
+   },
+   "height": 0.75
   },
   {
    "name": "Mango boat",
@@ -454,7 +474,14 @@
     "Dark lily creek",
     "Crooked plank paths"
    ],
-   "after": "The roots are spread wide open like two hands, with a clear way between them."
+   "after": "The roots are spread wide open like two hands, with a clear way between them.",
+   "picture": "q131-w1",
+   "words": {
+    "title": "Two mangroves with roots locked together, more than one and a half times as high as a grown person.",
+    "before": "Two short, thick mangrove trees with small green crowns, one at the far end and one at the near end. From each trunk thick brown roots reach towards the other, and in the middle they lock into each other like the folded fingers of two hands, a closed, woven gate from the ground up to over a person's head.",
+    "after": "The same two mangroves in the same places. Their thick roots are bent back and spread open like two hands with stretched fingers, each set close to its own trunk, and the wide way between them is clear."
+   },
+   "height": 1.7
   }
  ]
 }

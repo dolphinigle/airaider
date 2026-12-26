@@ -34,6 +34,9 @@ rooms:
   ground: Sooty flat rock
   cover: indoors
   holds: [fight, curio]
+  picture: q252-r6
+  words: "A round cave of black, sooty rock with seven big iron cauldrons in a half circle at its back, each hanging on a thick chain over its own crackling green fire. Pale green steam rises from all of them and gathers into one thick, slow cloud under the roof. Crooked wooden shelves with jars, dried roots and stone bowls are fixed to the walls, bundles of herbs hang from iron hooks, and long wooden ladles lean against the rock."
+  light: "flickering green light from the seven fires, the walls in soft black and brown shade"
 - name: Red crack
   concept: A deep crack in the mountain with a red glow and hot steam rising from it, and a thin arch of rock across it.
   ground: A broad rock ledge
@@ -64,6 +67,9 @@ rooms:
   ground: Scorched bare rock
   cover: outdoors
   holds: [fight, boss]
+  picture: q252-r12
+  words: "The bald top of a mountain. A throne of rough black stone as high as a tower stands at the back in the middle, its back split at the top into two points like horns, with worn steps leading up to its seat. Tall bonfires of whole tree trunks roar in a wide half ring around it, sparks flying up. Jagged black rocks and a few dead, wind-bent trees stand behind them, and dark, empty mountain ridges lie beyond."
+  light: "dull, even daylight, the warm orange glow of the bonfires on the black stone"
 curios:
 - name: Spitting cauldron
   concept: A black cauldron with two eyes and a wide mouth in its belly, spitting boiling green brew right across the way.
@@ -95,6 +101,8 @@ curios:
   rooms: [Red crack, Pumpkin lantern stairs]
   after: Only the big stone is left, with the loose rope lying over it.
   classic: flying broom
+  picture: q252-c1-1
+  words: {title: "A flying broom tied to a big stone, one and a half times as high as a grown person.", before: "a witch's broom with a shining silver handle and a thick bundle of brown twigs, bucking wildly in the air like a horse, its handle pointing steeply up, its twigs spread and flying. A tight rope is knotted around the middle of the handle and runs straight down to a big, round, grey, knee-high stone, around which it is tied twice.", after: "the same big grey stone in the same place, with the loose rope lying over its top and trailing on the ground beside it, and no broom."}
 - name: Orc with a broken broom
   concept: A huge orc man in a pointed hat that is much too small, sitting sadly between the two halves of his broken broom.
   kind: person
@@ -122,6 +130,8 @@ curios:
   holds: [loot box]
   rooms: ["Witches' dressing hut", Cauldron cave]
   after: The oven door hangs open, and there is nothing in the fire any more.
+  picture: q252-c1-2
+  words: {title: "A black iron oven with a box in its fire, as high as a grown person with its pipe.", before: "a fat black iron oven on four curved feet, with a short stovepipe on top, together as high as a person. Its big round-topped door stands open, and in the orange fire inside sits one small locked iron box, glowing red-hot all over, in the middle of the flames like a loaf of bread.", after: "the same black iron oven in the same place with its door hanging open, only burning logs and orange flames inside, and no box."}
 - name: Ram with starry wool
   concept: A big black ram with curled horns, its long thick wool glittering all over like a night sky full of stars.
   kind: animal
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Goat skull path, Pumpkin lantern stairs, Cauldron cave]
   after: The gate of thorns stands wide open, and she waves the squad through with a grin.
+  picture: q252-w1
+  words: {title: "A gate of black thorns with an old witch in front of it, nearly twice as high as a grown person.", before: "A tall gate woven of thick black thorn branches with long spikes, shut tight between two black, twisted thorn trunks, one at the far end and one at the near end. In front of it, close to the near trunk, an old woman with a long nose, long white hair, a black dress and a tall pointed black hat sits upright on a three-legged stool, facing the heroes with a strict look, one hand held up to stop them, the other pointing at her own pointed hat.", after: "The same two thorn trunks, the two halves of the thorn gate swung wide open against them, and a free way between them. The same old woman with the same face, dress and pointed hat sits on the same stool beside the near trunk and waves the heroes through with a wide grin."}

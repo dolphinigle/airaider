@@ -34,6 +34,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: giant worm tunnel
+  picture: q125-r6
+  words: "The inside of a perfectly round tunnel as high as a church, bored through golden-brown sandstone. Smooth, deep grooves run all around its walls like ring behind ring and lead the eye far back into the dark. Half-buried things are pressed into the walls: the wheel of a wagon, a great white rib, a broken clay jar. Veins of glittering sand run between the rings, and a thin stream of sand trickles from a crack in the roof."
+  light: "dim golden light from burning torches in the wall, the far end of the tunnel dark"
 - name: Worm hunters' tower
   concept: One very high wooden tower with a huge harpoon on its top, a yard of coiled ropes and long worm bones below it.
   ground: Sand and old planks
@@ -64,6 +67,9 @@ rooms:
   ground: Bone-white sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q125-r12
+  words: "The gigantic open mouth of a dead desert worm lies at the back like a castle gate, its dry, leathery grey lips half sunk in white dunes. Inside it ring behind ring of long, curved, ivory-yellow teeth runs back into darkness, each tooth taller than a door. The wrinkled, ringed body goes on behind it like a range of hills, and a few big fallen teeth lean in the sand at both sides."
+  light: "even desert daylight, pale and dry, the inside of the mouth in deep brown shade"
 curios:
 - name: Guide in quicksand
   concept: A woman in a blue desert headscarf, sunk up to her waist in wet quicksand and waiting patiently under a small sunshade.
@@ -94,6 +100,8 @@ curios:
   holds: [gold]
   rooms: [Shed worm skin, Giant worm tunnel]
   after: Only a low heap of sand and bones is left, without one coin.
+  picture: q125-c1-1
+  words: {title: "A ball of sand, bones and coins, chest-high to a grown person.", before: "a rough, round ball of hard brown sand, as high as a person's chest, flattened a little at its bottom, with white bones, a broken wagon spoke and dozens of shining gold coins pressed into it all over like raisins in a cake.", after: "a low, wide heap of loose brown sand in the same place, only knee-high, with the same white bones and the broken spoke sticking out of it, and not one coin left."}
 - name: Scorpion with a box
   concept: The dry, dead shell of a giant scorpion, still holding a small locked box in one of its claws.
   kind: thing
@@ -103,6 +111,8 @@ curios:
   holds: [loot box]
   rooms: [Rocks full of holes, Cool water cave]
   after: The claw stands wide open, and the box is gone.
+  picture: q125-c1-2
+  words: {title: "The dry shell of a giant scorpion, as high as a grown person.", before: "the dry, dead, empty shell of a giant scorpion, sand-yellow and cracked, as big as a pony, standing on its eight stiff legs with its tail curled up over its back to the height of a person's head. It holds a small locked box with brass corners pinched tightly in one of its two big claws, stretched out in front.", after: "the same dry scorpion shell in the same place, its stretched-out claw bent wide open and empty, a small crack in the joint of the claw, and no box anywhere."}
 - name: Ring of copper teeth
   concept: The round jaw of a dead giant worm standing in the sand like a ring, full of long teeth that shine like polished copper.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Plain of funnels, Shed worm skin, Giant worm tunnel]
   after: The worm is gone, and the way is open between the two heaps of sand where its ends were.
   classic: giant worm
+  picture: q125-w1
+  words: {title: "The body of a giant sandworm lying like a wall, one and a half times as high as a grown person.", before: "The thick, round, ringed body of a giant living sandworm, brown and leathery with paler folds between its rings, lies there like a high wall, all in one piece. At its far end it dives into a big heap of sand, and at its near end it dives into another big heap of sand, so that neither head nor tail is seen.", after: "The worm is gone. The same two big heaps of sand remain, one at the far end and one at the near end, each with a sunken round hollow in its top, joined only by a flat, shallow groove in the sand where the body lay, over which one can walk freely."}

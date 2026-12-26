@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q301-r6",
+   "words": "A round paddock fenced with heavy, bark-covered logs, its far side curving across the whole picture. In the middle of the fence stands a tall log gate, and over it hangs a pair of giant pale antlers, wider than a wagon. High wooden racks stuffed with green fir branches stand along the inside of the fence, with a hollowed log for water beside them, and a dark forest of tall firs rises close behind.",
+   "light": "cool, even northern daylight, soft green shade under the firs"
   },
   {
    "name": "Black forest lake",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q301-r12",
+   "words": "One single gigantic fir tree, its trunk as thick as a castle tower, fills the middle of the picture and rises out through the top. Its rough black bark is covered from the roots upwards with carved signs made of plain straight strokes, which glow ice blue. Roots as high as houses spread out behind the open earth, grey standing stones lean between them, and far smaller dark firs stand around it at a respectful distance.",
+   "light": "dim forest daylight, with the cold blue glow of the carved bark on roots and stones"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Elk paddock",
     "Black forest lake"
    ],
-   "after": "It stands there and chews on, with nothing hanging from its antlers."
+   "after": "It stands there and chews on, with nothing hanging from its antlers.",
+   "picture": "q301-c1-1",
+   "words": {
+    "title": "A huge elk, nearly twice as high as a grown person with its antlers.",
+    "before": "a huge, shaggy, dark brown elk standing on its four long legs with a calm, sleepy look and a tuft of green leaves in its mouth. Its antlers are wide and flat like two shovels, and a small locked wooden box with iron corners hangs on a leather strap from one of them, right beside its head.",
+    "after": "the same elk standing in the same place and chewing the same green leaves, both antlers bare, with no strap and no box anywhere."
+   },
+   "height": 1.75
   },
   {
    "name": "Carver with frozen boots",
@@ -299,7 +312,14 @@
     "Black forest lake",
     "Rune-caller's hut"
    ],
-   "after": "The wooden god looks out with a dark, empty eye hole."
+   "after": "The wooden god looks out with a dark, empty eye hole.",
+   "picture": "q301-c1-2",
+   "words": {
+    "title": "A carved wooden god on a post, higher than a grown person.",
+    "before": "a thick, upright post of old grey wood, set in a low ring of stones that holds it up, higher than a person. Its upper half is carved as the stern face of a god with a long plaited beard and a pointed helmet. One of his eyes is only a carved closed lid; in the other sits a shining blue jewel as big as an egg.",
+    "after": "the same carved post in the same ring of stones, with the same beard and the same closed lid, but the other eye is a deep, dark, empty round hole and the blue jewel is gone."
+   },
+   "height": 1.35
   },
   {
    "name": "Warm rune boulder",
@@ -455,7 +475,14 @@
     "Rune waterfall",
     "Road between rune boulders"
    ],
-   "after": "The gate stands wide open between its two posts."
+   "after": "The gate stands wide open between its two posts.",
+   "picture": "q301-w1",
+   "words": {
+    "title": "A closed log gate with three wooden wheels on it, one and a half times as high as a grown person.",
+    "before": "A high gate of thick, upright, pointed logs, closed tightly between two massive carved wooden posts, one at its far end and one at its near end. Three round wooden wheels as big as shields sit in a row across the middle of the gate and hold a heavy wooden bolt; signs made of plain straight strokes are cut around their edges and glow faintly blue.",
+    "after": "The same two carved posts with the gate wide open: its two log wings have swung away from the heroes, each still hanging on its own post, with the wheels on them and the bolt drawn back. The whole way between the two posts is empty."
+   },
+   "height": 1.7
   }
  ]
 }

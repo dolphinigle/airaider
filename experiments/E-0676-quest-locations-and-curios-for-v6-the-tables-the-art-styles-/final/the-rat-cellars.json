@@ -71,7 +71,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q016-r7",
+   "words": "A long, round tunnel of old dark red and yellowish brick, running away from us into the dark. A channel of green water flows along its far side, behind the brick walkway, with a small arched iron footbridge over it. Rusty iron pipes of different thickness come out of the curved wall and drip, a barred round opening sits above them, and pale moss and little white mushrooms grow in the joints.",
+   "light": "dim, warm light from two caged iron wall lamps, green reflections of the water on the vault"
   },
   {
    "name": "Wall of rat holes",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q016-r12",
+   "words": "A huge brick vault on thick square pillars, long forgotten under the city. Between the pillars stand giant round nests, as big as houses, heaped up out of rags, torn red and blue curtains, old coats, ropes and mattress straw, with dark round holes leading into them. Silver spoons, buttons and broken plates glitter between the rags, and long strips of curtain hang from the iron hooks of the vault.",
+   "light": "dim light from an iron grating high in the vault, and one forgotten oil lamp glowing among the rags"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Laundry cellar",
     "Wall of rat holes"
    ],
-   "after": "There is a big hole in the side of the nest, and the box is gone."
+   "after": "There is a big hole in the side of the nest, and the box is gone.",
+   "picture": "q016-c1-1",
+   "words": {
+    "title": "A round nest of torn clothes, chest-high to a grown person.",
+    "before": "a big, tight, round nest like a ball, knotted together out of torn shirts, striped trousers, stockings and scarves in faded red, blue, brown and grey. The corner of a small iron box looks out of its side between two sleeves.",
+    "after": "the same round nest of rags in the same place, with a big, deep, dark hole in its side where the box was, a striped scarf and a sleeve hanging out of the hole, and no box."
+   },
+   "height": 0.75
   },
   {
    "name": "Rat catcher",
@@ -198,7 +211,14 @@
     "Chewed barrel cellar",
     "Old sewer"
    ],
-   "after": "He sits on the crate with a wide grin, his foot free and the rat trap open beside him."
+   "after": "He sits on the crate with a wide grin, his foot free and the rat trap open beside him.",
+   "picture": "q016-c1-2",
+   "words": {
+    "title": "A catkin man on a crate.",
+    "before": "a lean, grown furry catkin man with a cat's head, orange striped fur all over, long whiskers and an orange striped tail, in a long, worn brown leather coat with many pockets. He sits on a wooden crate and winces, one of his tall boots caught between the toothed iron jaws of a giant rat trap on a wooden board, which he holds with both hands.",
+    "after": "the same man with the same cat's face, fur, tail and coat, sitting on the same crate with a wide grin, his boot free and his leg stretched out comfortably, the big rat trap lying wide open on its board on the ground beside him."
+   },
+   "height": null
   },
   {
    "name": "Convict in a cupboard",
@@ -454,7 +474,14 @@
     "Old sewer"
    ],
    "after": "There is a hole as big as a door in the wall, with broken bricks on both sides.",
-   "classic": "cracked wall to break"
+   "classic": "cracked wall to break",
+   "picture": "q016-w1",
+   "words": {
+    "title": "A brick wall between two pillars, one and a half times as high as a grown person.",
+    "before": "Two square pillars of thick dark brick, one at the far end and one at the near end, and between them a thin wall of lighter red bricks that closes the whole way. A big, jagged, zigzag crack runs through its middle from the top to the bottom, so wide in places that pale daylight shines through it, and some bricks beside it stand out loose.",
+    "after": "The same two dark brick pillars with the same thin wall between them. In its middle a hole as big as a door with ragged brick edges now goes through it from the ground up, open to the other side, with a small heap of broken red bricks at each side of the hole."
+   },
+   "height": 1.55
   }
  ]
 }

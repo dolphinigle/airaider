@@ -22,6 +22,9 @@ rooms:
   ground: Flat dusty rubble
   cover: outdoors
   holds: [fight, curio]
+  picture: q108-r4
+  words: "The high, thick wall of a stone fort fills the whole back of the picture, and in its middle gapes a huge ragged hole, as wide as three houses. The orcs have stuffed it from bottom to top with whatever they found: farm wagons on end, long tables, wardrobes, barrels, and a green rowing boat stuck in sideways near the top. Heaps of broken grey wall stones lie at its foot, and round towers stand at both sides."
+  light: "soft, grey, even daylight, dusty shade inside the breach"
 - name: Ragged wall walk
   concept: The top of a high fort wall, every battlement stuck with spikes, cow skulls and fluttering rags.
   ground: A wide stone walk
@@ -62,6 +65,9 @@ rooms:
   ground: Furs on flagstones
   cover: indoors
   holds: [fight, boss]
+  picture: q108-r12
+  words: "A great stone hall of a fort. At the back an orc has built a throne from the garrison's weapons: four bronze cannons as its legs and arms, a tall fan of round shields as its back, red and blue army drums as its steps. Dozens of torn army flags, blue and golden, hang upside down from the vault around it. A fireplace as big as a gate burns on the left, and racks of axes stand on the right."
+  light: "orange light from the great fireplace, dull bronze gleams on the cannons, the vaults smoky and dark"
 curios:
 - name: Leaking sandbags
   concept: A chest-high stack of sandbags with a tear in the middle, sand and gold coins trickling out together.
@@ -72,6 +78,8 @@ curios:
   holds: [gold]
   rooms: [Patched wall breach, Ragged wall walk]
   after: The sandbags lie torn and flat around a small heap of sand, without a single coin.
+  picture: q108-c1-1
+  words: {title: "A stack of sandbags, as high as a grown person's chest.", before: "a neat, solid stack of fat, brown sandbags, laid crosswise like bricks, as high as a person's chest. One bag in the middle has a long tear, and a thin stream of yellow sand runs out of it with shining gold coins in it, into a small heap of sand and coins at the foot of the stack.", after: "the same brown sandbags in the same place, all of them slashed open, empty and flat, lying over each other around a small round heap of plain yellow sand, without a single coin."}
 - name: Box under a portcullis
   concept: An iron portcullis between two stone posts, its spikes resting on a small treasure box with a big lock, which keeps it from closing.
   kind: thing
@@ -81,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Smashed gatehouse, Patched wall breach]
   after: The spikes of the portcullis stand on the ground, and the box is gone.
+  picture: q108-c1-2
+  words: {title: "An iron portcullis between two stone posts, twice as high as a grown person.", before: "two square stone posts with a stone beam across their tops and a heavy iron portcullis of thick crossed bars hanging in the grooves between them, let down almost to the ground. Its row of pointed spikes rests on the lid of a small, strong, iron-bound treasure box with a big lock, which is jammed under it in the middle and keeps it from closing the last bit.", after: "the same portcullis between the same two stone posts, let down all the way, all its pointed spikes standing on the ground, and no box under it."}
 - name: Soldier behind a barricade
   concept: A wolfkin woman in a torn soldier's coat, looking over a low barricade of chairs and barrels, the last one still fighting.
   kind: person
@@ -183,3 +193,5 @@ curios:
   rooms: [Smashed gatehouse, Siege field, Patched wall breach]
   after: The gate hangs open with a big hole in it, and the ram lies in front of it on the ground.
   classic: battering ram
+  picture: q108-w1
+  words: {title: "A closed wooden gate with a battering ram stuck in it, almost twice as high as a grown person.", before: "Two thick square stone posts, one at the far end and one at the near end, with a high double gate of heavy oak planks and iron bands shut between them. A battering ram, a long thick tree trunk with a big black iron boar's head at its tip, has been rammed through the middle of the gate and is stuck fast there, the splintered planks tight around it, the boar's head and half of the trunk sticking out towards the heroes at the height of a person's waist.", after: "The same two stone posts. Both wings of the oak gate hang wide open, each folded back against its own post, with a big splintered hole at their inner edges, and the way between the posts is free. The ram with its iron boar's head lies on the ground along the foot of the near post."}

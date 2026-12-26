@@ -67,6 +67,9 @@ rooms:
   ground: A long floating quay
   cover: outdoors
   holds: [fight, boss]
+  picture: q327-r12
+  words: "The side of one gigantic old wooden ship fills the whole back like a street of houses, behind a long quay. A hundred small windows with coloured shutters, little shops with striped awnings, balconies with flowers and washing, and wooden stairs that climb from floor to floor are built into its hull. Three masts with patched sails rise above. Dozens of thick ropes run from its side to the small boats and huts of the town at both ends."
+  light: "soft harbour daylight, a warm glow in the many little windows"
 curios:
 - name: One-man band
   concept: A merry man with a guitar, a drum on his back and a hat full of gold before him, for whoever can beat him.
@@ -86,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Boat market, Street under the sails]
   after: The wooden fish float around an empty spot in the middle of the tub.
+  picture: q327-c1-1
+  words: {title: "A round tub with a fishing game, thigh-high to a grown person.", before: "a wide, round wooden tub painted with red and white stripes, full to the brim with blue water. A dozen flat, painted wooden fish, red, yellow and green, float in it, each with a little iron ring on its nose, and in their middle floats a small locked iron box with a golden ring on its lid. A small fishing rod leans against the tub.", after: "the same striped tub with the same small fishing rod and the same dozen wooden fish, which float in a circle around an empty spot of blue water in the middle. The box is gone."}
 - name: Half-tattooed man
   concept: A huge bare-chested orc man on a stool, with half a sea monster tattooed across his chest and no money for the other half.
   kind: person
@@ -95,6 +100,8 @@ curios:
   holds: [recruit]
   rooms: ["Map maker's shop", Barrel tavern, Between the hulls]
   after: He stands there with a whole sea monster across his chest, flexing his arms and beaming.
+  picture: q327-c1-2
+  words: {title: "A huge orc man on a stool with half a tattoo.", before: "a huge, muscular grown orc man with green skin, small tusks and a bald head, bare-chested, in wide blue trousers with a red sash, sitting on a round wooden stool with a sad look and holding his two empty trouser pockets turned inside out. The front half of a blue sea monster with teeth and curling arms is tattooed on one side of his chest and stops exactly in the middle; the other side is bare.", after: "the same man with the same face and trousers, standing upright in front of the same stool and flexing both arms with a beaming smile. The whole blue sea monster, from its teeth to its curled tail, now reaches across his entire chest."}
 - name: False sea monster show
   concept: A sly dragonkin woman beside a big barrel, waving a stuffed sea monster's arm with one hand and hiding stolen purses with the other.
   kind: person

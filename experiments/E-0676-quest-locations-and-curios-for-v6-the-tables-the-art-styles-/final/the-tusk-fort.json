@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q348-r1",
+   "words": "A bare, round, green hill rises in the middle of the back, and around its flat top stands a ring of thousands of white mammoth tusks, all bent outwards, like a giant crown. Behind them one sees the points of a few hide roofs, thin smoke and long red pennants. A trampled way winds up the hill to a dark gate between the two longest tusks. Lone grey boulders and short poles with animal skulls stand on the slope.",
+   "light": "windy, cool, even daylight, soft grey shade on the hill's side"
   },
   {
    "name": "Ditch of antlers",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q348-r12",
+   "words": "In the middle of a round fort court stands the whole skeleton of an enormous mammoth, higher than a house, its old brown-white bones tied together and held upright with hundreds of red cords that run to tall poles around it. Its long tusks curve forward, and blue fires burn in a ring of stone bowls around its feet. The wall of white tusks closes the court behind it, with low log houses and drums on wooden stands before it.",
+   "light": "grey, even daylight, a cold blue glow from the fires on the bones"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Yard of hide mammoths",
     "Below the tusk wall"
    ],
-   "after": "There is a big square hole in the middle of the target."
+   "after": "There is a big square hole in the middle of the target.",
+   "picture": "q348-c1-1",
+   "words": {
+    "title": "A round straw target on three legs, as high as a grown person.",
+    "before": "a big, round, thick target of tightly wound yellow straw rope with a painted red ring, standing on three wooden legs, as tall as a person. The corner and the lock of a small iron box stick out of its exact middle, and half a dozen arrows are stuck in the straw around it.",
+    "after": "the same round target on the same three legs with the same arrows in it, a big, ragged, square hole going through its middle, a few stalks of straw hanging out of it, and no box."
+   },
+   "height": 1.1
   },
   {
    "name": "Chained tusk carver",
@@ -274,7 +287,14 @@
     "Round turf house",
     "Tower of thigh bones"
    ],
-   "after": "Only the bare ribs are left, with a few strings hanging from them."
+   "after": "Only the bare ribs are left, with a few strings hanging from them.",
+   "picture": "q348-c1-2",
+   "words": {
+    "title": "The rib cage of a mammoth, hung with food, twice as high as a grown person.",
+    "before": "the giant rib cage of a mammoth, standing upright on the ground like a small house of curved white bones, joined by the thick backbone along its top. From all its ribs hang brown smoked hams, long strings of red sausages, smoked geese and white bags of cheese on short strings.",
+    "after": "the same white rib cage in the same place, all its curved ribs bare, with only a few loose ends of string hanging from them."
+   },
+   "height": 1.9
   },
   {
    "name": "Frozen silver helmet",
@@ -452,7 +472,14 @@
     "Curved wall lane"
    ],
    "after": "The gate stands wide open, and the giant bone leans against one of its posts.",
-   "classic": "giant bone"
+   "classic": "giant bone",
+   "picture": "q348-w1",
+   "words": {
+    "title": "A gate of tusks barred with a giant thigh bone, nearly twice as high as a grown person.",
+    "before": "A closed double gate of upright white tusks, tied side by side with red cords, between two thick log posts, one at its far end and one at its near end. A giant, thick thigh bone with round knobs at both its ends, as long as a wagon, lies level across both wings in two strong wooden forks and bars them.",
+    "after": "The same two log posts with both wings of the tusk gate swung wide open away from the heroes, each still hanging on its own post, the wooden forks empty. The same giant thigh bone stands on end and leans against the outer side of the near post."
+   },
+   "height": 1.8
   }
  ]
 }

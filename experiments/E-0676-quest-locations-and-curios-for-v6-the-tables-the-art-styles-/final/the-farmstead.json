@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q017-r1",
+   "words": "The entrance of a lonely farm. Only its two big wooden gateposts still stand, one of them leaning, and the split boards of the white fence lie scattered in the grass on both sides. The broad farm gate itself has been thrown into the ditch behind the track and sticks up out of it crookedly. Beyond it stand a low thatched farmhouse with closed shutters, a red barn and two apple trees.",
+   "light": "soft, even country daylight under a light haze"
   },
   {
    "name": "Farmyard",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q017-r12",
+   "words": "A single mountain of golden straw, as high as a church, stands in the middle of a wide harvested field and fills most of the picture. A huge, round, dark den has been dug deep into its front, the straw around it pressed flat and full of thick bristles. A long ladder and two pitchforks lean forgotten against one side, an upset hay wagon lies at the other, and far hedges and poplars stand behind.",
+   "light": "soft, even daylight, warm yellow shade inside the hollow of the straw"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Vegetable garden"
    ],
    "after": "The four hens sit side by side in the straw, and the box is gone.",
-   "classic": "chicken coop"
+   "classic": "chicken coop",
+   "picture": "q017-c1-1",
+   "words": {
+    "title": "A wooden chicken coop on legs, almost as high as a grown person.",
+    "before": "a small wooden chicken coop with a red shingle roof on four thin legs, a little ladder leaning against it, open in front. Four plump grown hens, white, brown, black and speckled, sit side by side in the yellow straw inside. The brown one sits higher than the others, for she sits on a small iron box, which shows plainly under her feathers.",
+    "after": "the same chicken coop with the same roof, legs and ladder, the same four hens sitting side by side in the straw, all at the same height now, and no box."
+   },
+   "height": 0.95
   },
   {
    "name": "Farmhand with pot helmet",
@@ -252,7 +265,14 @@
     "Smashed farm gate",
     "Empty sheepfold"
    ],
-   "after": "The broken piece of fence is bare, with many small holes in its boards."
+   "after": "The broken piece of fence is bare, with many small holes in its boards.",
+   "picture": "q017-c1-2",
+   "words": {
+    "title": "A broken piece of fence with golden bristles, waist-high to a grown person.",
+    "before": "a short, broken piece of grey board fence, standing by itself on two posts driven into a clod of earth, its boards cracked and splintered. Long, thick tufts of stiff bristles are caught in the cracks and splinters all over it, shining like threads of pure gold.",
+    "after": "the same broken piece of grey fence on the same two posts, its boards quite bare, with many small round holes and clean cracks in them, and not one golden bristle left."
+   },
+   "height": 0.8
   },
   {
    "name": "Unshorn sheep",
@@ -455,7 +475,14 @@
     "Pigsties",
     "Farm windmill"
    ],
-   "after": "The bull stands beside the gateposts, and the way between them is free."
+   "after": "The bull stands beside the gateposts, and the way between them is free.",
+   "picture": "q017-w1",
+   "words": {
+    "title": "A black bull between two gateposts, a quarter higher than a grown person.",
+    "before": "Two thick, weathered wooden gateposts with iron hinges, one at the far end and one at the near end. Between them stands a huge, natural, muscular grown black bull on all four legs, broadside across the gateway, its chest at one post and its rump at the other, so that its body fills the whole way, its big head with pale curved horns and a brass ring in the nose turned towards the heroes, stubborn and calm.",
+    "after": "The same two gateposts with the way between them wide open and empty. The same black bull stands peacefully in front of the far post, its side against the wood, its head lowered, chewing."
+   },
+   "height": 1.25
   }
  ]
 }

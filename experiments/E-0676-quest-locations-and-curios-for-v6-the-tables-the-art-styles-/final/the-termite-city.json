@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q126-r2",
+   "words": "A broad old street of ruined stone houses with empty windows, and out of their broken roofs grow tall, pointed towers of red termite clay, like candles that have dripped, some three times as high as the houses. Smaller red spires fill the doorways and lean out of balconies. Rusty shop signs without writing hang on the walls, a stone fountain stands far back at the end of the street, and dry yellow weeds grow along the house walls.",
+   "light": "dry, even daylight, warm red reflected from the clay onto the grey houses"
   },
   {
    "name": "Clay-covered market",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q126-r12",
+   "words": "A ruined palace hall, its roof half fallen in. At its end an enormous mound of red-brown clay has grown up to the broken vault, full of folds, holes and little spires, and in the middle of it a tall golden throne sits enclosed, with only its seat, its arms and its jewelled back still showing. White marble columns stand at both sides, wound with clay tunnels like veins, and torn purple banners hang between them.",
+   "light": "pale daylight falling softly through the open roof, a dull gleam of gold deep in the red clay"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Street of clay towers"
    ],
    "after": "He sits against the stone head, roped tightly from his shoulders to his knees, the ruby back in the crown.",
-   "classic": "jewel thief; rope from shoulders to knees"
+   "classic": "jewel thief; rope from shoulders to knees",
+   "picture": "q126-c1-1",
+   "words": {
+    "title": "An elegant elf man at the fallen stone head of a king.",
+    "before": "a grown, slim elf man with pointed ears and smooth silver hair, in a dark red velvet coat with lace cuffs, a round eyeglass in one eye, kneeling beside the huge fallen stone head of a crowned king, as high as his chest. With greedy care he prises the big red ruby out of the stone crown with a small knife.",
+    "after": "the same man with the same face, hair, eyeglass and coat, sitting on the ground with his back against the same stone head, thick rope wound tightly around him from his shoulders to his knees, looking offended, the big red ruby sitting in the stone crown again."
+   },
+   "height": null
   },
   {
    "name": "Wooden merchant",
@@ -226,7 +239,14 @@
     "Termites' mushroom cellar"
    ],
    "after": "Only a heap of broken pots is left, and the iron box is gone.",
-   "classic": "clay pots to smash"
+   "classic": "clay pots to smash",
+   "picture": "q126-c1-2",
+   "words": {
+    "title": "A stack of painted clay pots, a little higher than a grown person.",
+    "before": "big round clay pots, painted with blue and yellow bands, stacked on each other like a pyramid, four at the bottom, then three, two and one, a little higher than a person. The big pot in the middle has a wide crack, and the corner of a small black iron box sticks out of it.",
+    "after": "a low, wide heap of broken pots in the same place, curved pieces with the same blue and yellow bands lying over each other, only knee-high, and no iron box anywhere."
+   },
+   "height": 1.2
   },
   {
    "name": "Black ironwood post",
@@ -452,7 +472,14 @@
     "Street of clay towers",
     "Potters' yard"
    ],
-   "after": "The way through the arch is open, with a heap of red clay on each side."
+   "after": "The way through the arch is open, with a heap of red clay on each side.",
+   "picture": "q126-w1",
+   "words": {
+    "title": "A stone street arch walled up with red clay, twice as high as a grown person.",
+    "before": "An old grey stone arch over a street, with one thick square pillar at its far end and one at its near end. The whole opening under it is filled up to the top of its curve with hard, lumpy red termite clay, full of small round holes, like a solid wall.",
+    "after": "The same stone arch with the same two pillars, its opening free from the ground to the top of its curve, so that one looks straight through. The red clay lies in two heaps, one at the foot of the far pillar and one at the foot of the near pillar."
+   },
+   "height": 1.9
   }
  ]
 }

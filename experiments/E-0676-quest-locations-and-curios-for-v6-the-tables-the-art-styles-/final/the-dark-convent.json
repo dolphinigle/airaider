@@ -42,7 +42,10 @@
     "fight",
     "curio"
    ],
-   "classic": "monastery cloister"
+   "classic": "monastery cloister",
+   "picture": "q229-r4",
+   "words": "A square cloister around a small court. Rows of slender black stone arches with pointed tops and thin double pillars stand along the back and both sides, with a dark, vaulted walk behind them. In the middle of the court is a dry stone basin with a black stone angel, its face in its hands. Rows of plain black doors, a few unlit lanterns and carved bats under the roof edge can be seen behind the arches.",
+   "light": "pale grey daylight falling into the court, cool deep shade behind the arches"
   },
   {
    "name": "Nuns' dining hall",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q229-r12",
+   "words": "A high, dark church with pillars of black stone. Its back wall is filled by one huge, round window of red glass with stone petals like a rose, and red light pours from it over a black marble altar with silver candlesticks and over rows of empty black benches on both sides. Black silk cloths hang down from the vault, and tall statues of veiled ladies in dark stone stand at the foot of the pillars.",
+   "light": "deep red light from the round window, black shade between the pillars"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Bell tower",
     "Black cloister"
    ],
-   "after": "The bell stands there with nothing under its edge but a small dark gap."
+   "after": "The bell stands there with nothing under its edge but a small dark gap.",
+   "picture": "q229-c1-1",
+   "words": {
+    "title": "A huge cracked bronze bell on the ground, nearly as high as a grown person.",
+    "before": "a huge old bronze bell, nearly as high as a person, green with age, standing on its rim on the ground, a little tilted, with a long, jagged crack from its rim up to its shoulder. The corner of a small black iron box with a lock looks out from under the raised edge of its rim.",
+    "after": "the same cracked bronze bell in the same place, tilted in the same way, resting on a small stone, with only a narrow, dark, empty gap under its edge, and no box anywhere."
+   },
+   "height": 0.95
   },
   {
    "name": "Kind nun",
@@ -227,7 +240,14 @@
     "Convent wall"
    ],
    "after": "He stands locked in the pillory by his neck and both wrists, with a sour face and the coins at his feet.",
-   "classic": "fake priest; pillory"
+   "classic": "fake priest; pillory",
+   "picture": "q229-c1-2",
+   "words": {
+    "title": "A sly man in a priest's robe leaning on a pillory.",
+    "before": "an open wooden pillory, a thick post on a broad foot with two planks on its top that have a big hole and two small holes, the upper plank lifted. A thin grown human man with greasy brown hair, a thin moustache and a crooked black priest's robe with a white collar leans on it, playing cards stuck in his belt, and counts silver coins in his palm with a sly smile.",
+    "after": "the same pillory closed, the same man with the same face, moustache and robe standing bent behind it with a sour look, his neck in its big hole and both wrists in its two small holes, the playing cards still in his belt, the silver coins lying at his feet."
+   },
+   "height": null
   },
   {
    "name": "Weeping statue",
@@ -453,7 +473,14 @@
     "Locked cells",
     "Nuns' dining hall"
    ],
-   "after": "Both doors stand wide open, with the chains and broken red wax on the ground."
+   "after": "Both doors stand wide open, with the chains and broken red wax on the ground.",
+   "picture": "q229-w1",
+   "words": {
+    "title": "A black double door with chains and red wax seals, more than one and a half times as high as a grown person.",
+    "before": "A closed double door of black wood in a heavy grey stone frame with a pointed arch, one side of the frame at the far end and one at the near end, filling the whole way. Two thick iron chains run crosswise over both doors from corner to corner of the frame, and seven big, round seals of shining red wax with bat pictures hold the chains to the wood.",
+    "after": "The same stone frame with the same pointed arch, both black doors swung wide open, the way through it empty and free. The two cut chains lie in two small heaps, one at each side of the frame, with broken pieces of red wax on them."
+   },
+   "height": 1.7
   }
  ]
 }

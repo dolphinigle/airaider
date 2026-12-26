@@ -124,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q341-r12",
+   "words": "One single gigantic pine tree stands alone in the middle of a white, snowy field and rises out through the top of the picture. From its lowest branches upwards it is hung with thanks for every hunt: white antlered deer skulls, grey, red and brown furs, strings of small bronze bells and red ribbons. Snow lies on its dark green branches, a ring of low stones circles its trunk, and a distant line of small snowy firs closes the field.",
+   "light": "still, pale winter daylight, soft blue shade under the great branches"
   }
  ],
  "curios": [
@@ -176,7 +179,14 @@
     "Snowy hide tents",
     "Meat drying racks"
    ],
-   "after": "The little hut stands on its post with an empty doorway."
+   "after": "The little hut stands on its post with an empty doorway.",
+   "picture": "q341-c1-1",
+   "words": {
+    "title": "A tiny log hut on one tall post, twice as high as a grown person.",
+    "before": "a tiny hut of round logs with a snow-covered pointed roof, no bigger than a cupboard, standing on top of one single tall, smooth, bark-free post, which stands on four spreading roots. Its little doorway is open, and in it, high above a person's head, stands a small locked box with iron bands. Claw marks of bears run up the post.",
+    "after": "the same tiny hut with the same snowy roof on the same tall, scratched post, its little doorway dark and empty, with no box."
+   },
+   "height": 2.1
   },
   {
    "name": "Woman with stuck axe",
@@ -201,7 +211,14 @@
     "Firewood lane",
     "Snowed-in road"
    ],
-   "after": "She stands beside the stump laughing, the axe over her shoulder and one fist raised."
+   "after": "She stands beside the stump laughing, the axe over her shoulder and one fist raised.",
+   "picture": "q341-c1-2",
+   "words": {
+    "title": "An orc woman pulling at an axe in a stump.",
+    "before": "a tall, muscular grown orc woman with green skin, small tusks and a thick black plait, in a brown woodcutter's vest with fur at the collar, dark trousers and boots, pulling with both hands and gritted teeth at the long handle of a big axe. Its blade is stuck in a thick, knee-high pine stump and frozen fast under a lump of clear blue ice.",
+    "after": "the same woman with the same face, plait and clothes, standing beside the same stump and laughing, the big axe over her shoulder and her other fist raised high. In the top of the stump is only a deep cut with a few splinters of ice."
+   },
+   "height": null
   },
   {
    "name": "Scout in a snowman",
@@ -465,7 +482,14 @@
     "Sledge clearing",
     "Meat drying racks"
    ],
-   "after": "The snow wolf still sits there, with a round tunnel through its belly, high enough to walk through."
+   "after": "The snow wolf still sits there, with a round tunnel through its belly, high enough to walk through.",
+   "picture": "q341-w1",
+   "words": {
+    "title": "A giant wolf of snow sitting between two pine trunks, twice as high as a grown person.",
+    "before": "A giant wolf built of packed white snow, sitting upright on its haunches, twice as high as a person, with pointed ears, two black stones for eyes and icicles for teeth. It sits squeezed between two thick, brown pine trunks, one at its far end and one at its near end, both cut off by a cap of snow above its ears, and its broad belly closes the whole way.",
+    "after": "The same snow wolf with the same stone eyes and icicle teeth between the same two pine trunks. A smooth, round tunnel goes through the middle of its belly from the ground up, higher than a person, and one looks through it to the other side."
+   },
+   "height": 2.2
   }
  ]
 }

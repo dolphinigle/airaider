@@ -13,6 +13,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: airship or cloud dock
+  picture: q010-r2
+  words: "A harbour in the sky: behind a broad, solid wooden quay lies a sea of thick white clouds instead of water. Two patched wooden airships are moored side by side at the far side of the quay, their hulls half sunk in cloud, each hanging in ropes under a fat round balloon, one striped red and cream, the other blue and yellow. Stacked crates, coils of rope, iron mooring posts and tall lantern poles stand along the far rail."
+  light: "soft, even daylight reflected from the clouds, pale blue shade under the balloons"
 - name: Balloon yard
   concept: A wide yard of huge half-filled balloons in red, yellow and blue, swelling up like hills between coils of rope.
   ground: Stretched canvas on boards
@@ -64,6 +67,9 @@ rooms:
   ground: Dark blue carpet
   cover: indoors
   holds: [fight, boss]
+  picture: q010-r12
+  words: "The steering hall of a great airship under a high dome of glass panes in brass ribs, dark blue sky and drifting clouds behind them. In the middle of the back, on a low wooden step, stands a golden steering wheel twice as high as a man. Star maps with fine silver lines hang at both sides, brass speaking tubes and dials cover the panels below, and a red velvet captain's chair stands beside the wheel."
+  light: "soft, cool light through the glass dome, warm glows from small brass lamps on the panels"
 curios:
 - name: Gold under a balloon
   concept: A small red balloon tied to an iron post, a basket heaped with gold coins floating under it out of reach.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Cargo cranes, Cloud docks]
   after: Only a torn strip of striped cloth hangs from the tall iron hook.
+  picture: q010-c1-1
+  words: {title: "A tall iron hook with a parachute caught on it, twice as high as a grown person.", before: "a tall, straight iron pole on a wide round iron foot, bent over at its top into a big hook. A small parachute of red and white striped cloth has caught on the hook and hangs there limp and folded, and on its thin cords, high above a person's head, dangles a small locked iron box.", after: "the same iron pole with the same hook in the same place, with only one torn strip of red and white cloth hanging from the hook, no cords and no box."}
 - name: Crashed pilot
   concept: A catfolk man in goggles and a leather jacket, sitting sadly beside his small flying machine with its bent propeller.
   kind: person
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Cloud docks, Airship deck]
   after: The net hangs on its frame with a big burnt hole in it, and the light is gone.
+  picture: q010-c1-2
+  words: {title: "A wooden frame with a glowing star in a net, a little higher than a grown person.", before: "a square frame of thick wooden beams standing on two broad feet, with a fishing net tied into it by all its corners. A small, round, five-pointed star of white-golden light, as big as a pumpkin, lies caught in the sagging middle of the net, and thin smoke rises where the glowing star singes the cords.", after: "the same wooden frame with the same net, now without any light, a big round hole with black burnt edges in the middle of the net, through which one sees nothing, and no star anywhere."}
 - name: Rack of flying fish
   concept: A wooden drying rack with rows of silver fish hung up by their tails, their long wings spread out.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Cloud docks, Airship gatehouse, Airship deck]
   after: The gangway lies flat on the ground between its two posts, and everyone can walk over it.
+  picture: q010-w1
+  words: {title: "A wooden gangway pulled up on end between two posts, twice as high as a grown person.", before: "Two tall, thick wooden posts, one at the far end and one at the near end, and between them a wide gangway of grey planks with cross-slats, pulled up on end so that it stands upright like a closed wooden wall and fills the whole space. Two taut ropes run from its top corners over the tops of the posts, down to a rusty iron winch bolted low on the near post.", after: "The same two posts with the same rusty winch. The same plank gangway has come down and lies flat on the ground between them, low and level like a wooden floor that one can walk over, its two ropes hanging loose from the tops of the posts. Nothing stands between the posts any more."}

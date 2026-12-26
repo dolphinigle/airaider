@@ -34,6 +34,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: bathhouse
+  picture: q302-r6
+  words: "The inside of a long bathhouse of thick, honey-brown logs. A row of round wooden tubs as big as boats stands along the back wall, held by black iron hoops and full of steaming, milky blue water, with little wooden steps leading up to them. Small round windows sit high under the beams of the roof, white towels hang on pegs between them, and wooden buckets and birch twigs stand on a shelf. White steam curls along the ceiling."
+  light: "pale daylight from the small round windows, warm lamplight in the steam"
 - name: Great sauna
   concept: A dark hot room with wide wooden benches rising like stairs up to the roof, on both sides of a heap of glowing stones.
   ground: Warm pine boards
@@ -64,6 +67,9 @@ rooms:
   ground: Polished dark planks
   cover: indoors
   holds: [fight, boss]
+  picture: q302-r12
+  words: "A high, splendid log hall around a square pool of steaming, clear blue water, which lies at the back behind a wide floor. Four big wooden dragon heads with golden teeth lean out of the back wall and pour hot water into the pool in thick streams. Dark pillars carved with twisting serpents stand along both sides of the water, bronze fire bowls burn between them, and white furs lie on a carved bench of honour."
+  light: "warm firelight from the bronze bowls, blue ripples of light from the pool on the ceiling"
 curios:
 - name: Sweating bather
   concept: A broad, red-faced woman in a towel on a steaming hot stone, an open purse full of gold beside her for whoever sweats longer.
@@ -74,6 +80,8 @@ curios:
   holds: [gold]
   rooms: [Great sauna, Bathhouse]
   after: She fans herself with both hands and laughs, and the purse is gone.
+  picture: q302-c1-1
+  words: {title: "A broad woman in a towel on a hot stone.", before: "a broad, strong grown woman with a red, sweating face and blonde plaits pinned up on her head, wrapped from her chest to her knees in a big white towel, sitting on a wide, flat, dark stone from which steam rises. She folds her arms and grins as a challenge. An open leather purse full of gold coins stands beside her on the stone.", after: "the same woman with the same face, hair and towel, on the same steaming stone, laughing with her head back and fanning herself with both hands. The place beside her is bare, without the purse."}
 - name: Box in a soap block
   concept: A block of yellow bath soap as high as a person's waist, a small locked box stuck fast in the middle of it.
   kind: thing
@@ -83,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: [Bathhouse, Row of sweat huts]
   after: The block of soap has a deep square hole in its middle, and it is empty.
+  picture: q302-c1-2
+  words: {title: "A big block of yellow soap with a box stuck in it, waist-high to a grown person.", before: "a big, smooth, square block of yellow bath soap with rounded edges, as high as a person's waist, a few white bubbles of foam on its top. A small dark iron box with a lock is stuck fast in the middle of its front, only its lock side and two corners looking out of the soap.", after: "the same yellow block in the same place, with a deep, square, empty hole in the middle of its front where the box was, and a little more foam running down from it."}
 - name: Shivering barbarian
   concept: A huge orc barbarian from a hot country, in nothing but a loincloth and sandals, sitting on a rock and shivering.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Bathhouse, Axe cloakroom, Cave pool]
   after: The door stands wide open in its frame.
+  picture: q302-w1
+  words: {title: "A swollen wooden door in its frame, one and a half times as high as a grown person.", before: "A thick door of brown planks in a heavy square wooden frame, one post of the frame at its far end and one at its near end, a beam across their tops. The wet wood has swollen until the whole door bulges out towards the heroes like a full belly; it squeezes against the frame on all sides, its iron bands are bent, and drops of water run down it.", after: "The same wooden frame, with the door swung wide open away from the heroes. It still hangs by its hinges on the near post, its edges planed straight and pale, and one looks through the empty frame."}

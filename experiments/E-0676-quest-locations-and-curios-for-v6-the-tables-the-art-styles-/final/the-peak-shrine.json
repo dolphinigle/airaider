@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q192-r1",
+   "words": "The foot of a bare, stony mountain slope. A narrow trail climbs up it in zigzags between grey boulders and tufts of yellow grass, and above it one long line of small square prayer flags, blue, white, red, green and yellow, is strung from pole to pole, higher and higher, until it is only a thread of colour. A heap of flat stones with painted swirls stands beside the first pole, and snowy peaks rise behind the slope.",
+   "light": "clear, cool mountain daylight, soft blue shade between the boulders"
   },
   {
    "name": "Stone yak pens",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q192-r12",
+   "words": "A small red and gold shrine on the top of a mountain, with a curved golden roof, red pillars and a round red door. Hundreds of prayer flags in five colours are strung from its roof to tall poles on all sides, so thickly that they cover it like a tent. Bronze prayer wheels stand in a row along its front wall, white incense smoke curls from a stone bowl, and only far snowy peaks and clouds lie behind it.",
+   "light": "clear, cool daylight high above the clouds, soft shade under the curved roof"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Wall of prayer wheels"
    ],
    "after": "He sits backwards on the wooden donkey with a sour face, his hands roped to its tail.",
-   "classic": "sitting backwards on a donkey"
+   "classic": "sitting backwards on a donkey",
+   "picture": "q192-c1-1",
+   "words": {
+    "title": "A man at a life-size wooden donkey with silver bells.",
+    "before": "a life-size donkey of grey painted wood on a flat wooden stand, with a red harness hung with little silver bells. Beside it kneels a thin grown human man with a pointed ginger beard and a sly smile, in a brown pilgrim's cloak and a wide straw hat, picking one bell off the harness with two fingers, a bulging sack of bells at his knee.",
+    "after": "the same wooden donkey on the same stand with the same red harness and bells. The same man with the same face, beard and cloak sits on its back the wrong way round, facing the tail, with a sour look, his hat hanging down his back, his wrists tied with rope to the wooden tail."
+   },
+   "height": null
   },
   {
    "name": "Rattling prayer wheel",
@@ -226,7 +239,14 @@
     "Windy flag pass",
     "Stone yak pens"
    ],
-   "after": "The kite still hangs in the thorn tree, with only a short torn tail."
+   "after": "The kite still hangs in the thorn tree, with only a short torn tail.",
+   "picture": "q192-c1-2",
+   "words": {
+    "title": "A red kite in a thorn tree, nearly twice as high as a grown person.",
+    "before": "a bare, crooked grey thorn tree with long thorns, nearly twice as high as a person. A big red paper kite in the shape of a diamond, with a painted golden bird on it, is stuck fast in its upper branches. Its long tail with paper bows hangs down the front of the tree, and a small wooden box with a lock is tied to the end of the tail, at the height of a person's hips.",
+    "after": "the same thorn tree with the same red kite stuck in the same branches, only a short, torn stump of tail with one paper bow hanging from the kite, and no box anywhere."
+   },
+   "height": 1.75
   },
   {
    "name": "Skull with crystal horns",
@@ -453,7 +473,14 @@
     "First prayer flags",
     "Planks on the cliff"
    ],
-   "after": "The two poles stand there with a few flags hanging from them, and the way between them is open."
+   "after": "The two poles stand there with a few flags hanging from them, and the way between them is open.",
+   "picture": "q192-w1",
+   "words": {
+    "title": "A wall of tangled flags and ropes between two poles, nearly twice as high as a grown person.",
+    "before": "Two tall wooden poles with red bands, one at the far end and one at the near end. Between them hangs a thick wall of hundreds of torn little prayer flags in blue, white, red, green and yellow and countless brown ropes, tangled into one dense knot from the tops of the poles down to the ground and tied to both. No gap is in it.",
+    "after": "The same two poles, each with a few torn flags on short ends of rope hanging down along it. The whole way between them is empty and open, and the fallen ropes and flags lie in a low heap close to the foot of the far pole."
+   },
+   "height": 1.75
   }
  ]
 }

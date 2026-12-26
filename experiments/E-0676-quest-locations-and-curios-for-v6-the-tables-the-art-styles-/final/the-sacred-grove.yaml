@@ -7,6 +7,9 @@ rooms:
   ground: A soft forest path
   cover: outdoors
   holds: [fight, curio]
+  picture: q191-r1
+  words: "Two mighty, ancient oaks with deeply furrowed bark, standing like gateposts at the edge of an old forest, their crowns grown together above. A straw rope as thick as an arm hangs in a deep curve from one trunk to the other, with tassels of straw and zigzag strips of white paper on it. Small mossy stone lanterns stand between their roots, and behind them green ferns and tall, straight cedars fade into a pale mist."
+  light: "soft green daylight under the leaves, a pale, misty glow between the cedars"
 - name: Ribbon birches
   concept: A light wood of slim white birches, every trunk tied with long ribbons in red, yellow and blue.
   ground: Short pale grass
@@ -63,6 +66,9 @@ rooms:
   ground: Raked bare earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q191-r12
+  words: "One gigantic oak, its trunk as wide as a castle tower, filling the middle of a silent forest clearing. A twisted straw rope as thick as a person is bound around the trunk, with great straw tassels and white zigzag paper strips hanging from it, and hundreds of small, pale gold lights sit like fireflies among its dark green branches. Huge mossy roots spread behind the clearing, with rows of little red wooden shrines in the hollows between them."
+  light: "mild daylight under the crown, a warm glimmer from the small lights in the branches"
 curios:
 - name: Wizard in a trunk
   concept: An orc wizard locked in a hollow tree trunk, his head and pointed hat looking out at the top and his boots at the bottom.
@@ -93,6 +99,8 @@ curios:
   holds: [gold]
   rooms: [Two gate oaks, Trees with faces]
   after: The wooden badger sits there with a bare neck.
+  picture: q191-c1-1
+  words: {title: "A big wooden badger on a flat stone, a little higher than a grown person.", before: "a big, round-bellied badger carved from dark wood, with a black and white painted striped face and a friendly grin, sitting upright on a flat grey stone. Many strings of shining gold coins with square holes hang around its neck, one above the other, so that they cover its whole chest and belly.", after: "the same wooden badger sitting on the same flat stone with the same grin, its neck, chest and round belly bare, plain carved wood, with not one string and not one coin."}
 - name: Box among ribbons
   concept: A small box hanging between two slim birches, held in the air by a hundred knotted ribbons in every colour.
   kind: thing
@@ -102,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: [Forest clearing, Willow tent]
   after: The two slim birches stand there with loose ribbons hanging from them, and the box is gone.
+  picture: q191-c1-2
+  words: {title: "A box hung on ribbons between two birches, more than one and a half times as high as a grown person.", before: "two slim white birch trunks with a few small green leaves, standing a step apart, joined at their feet by one flat mossy root. Between them, at the height of a person's chest, a small wooden box with a golden lock hangs in a dense web of knotted silk ribbons in red, blue, yellow, green and violet, all of them stretched tightly from the box to the two trunks.", after: "the same two birches on the same mossy root, with loose, limp ribbons in all colours hanging down from both trunks to the ground, and nothing between them, no box anywhere."}
 - name: Giant glowing acorn
   concept: An acorn as big as a barrel, standing upright in the moss, with golden light shining through a crack in its shell.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   rooms: [Ribbon birches, Fern gully, Two gate oaks]
   after: He smiles and holds both branch arms high, and the path under them is open.
   classic: talking tree
+  picture: q191-w1
+  words: {title: "A broad old tree with a face, twice as high as a grown person, its long arms barring the way.", before: "A broad, low old oak tree with thick roots, standing upright at the far end. In the bark of its trunk is a big, living old man's face with bushy brows of moss, a crooked wooden nose, a long beard of grey lichen and a grumpy mouth, looking at the heroes. Its two thick branch arms with fingers of twigs reach forward to the near end and lie crossed, low, at the height of a person's chest, over the whole width of the way, with leafy twigs hanging from them to the ground.", after: "The same tree in the same place at the far end with the same face and lichen beard, now smiling kindly. Both its thick branch arms are raised high up into the air above its crown, and the whole way beside it is empty and free."}

@@ -56,20 +56,34 @@ def footshadow(o, c, x, y):   # the shadow of a slantwise barrier follows its ow
         if b and b[3] > c.height * .55: d.ellipse((x + i - 26, y + b[3] - 14, x + i + 26, y + b[3] + 8), fill=120)
     o.alpha_composite(Image.merge('RGBA', [Image.new('L', o.size, 0)] * 3 + [m.filter(ImageFilter.GaussianBlur(6))]))
 def layout(id):   # both states at their size in a scene 1600 x 900, laid across the road if it is a barrier or a trap; where they begin; how far back the squad stands
-    q = CUR[id][0]; a, b = cut(id, 'a'), cut(id, 'b'); k = H * .45 * HT[id] / a.height; a, b = [c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS) for c in (a, b)]
+    q = CUR[id][0]; a, b = cut(id, 'a'), cut(id, 'b'); k = min(H * .45 * HT[id] / a.height, 960 / max(a.width, b.width)); a, b = [c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS) for c in (a, b)]
     left = min(W - 40 - max(a.width, b.width), max(720, round(W * .74 - a.width / 2)))
     across = any(h == 'danger: the quest ends' for h in q['holds']) or 'slant' in q.get('words', {}) or q['kind'] == 'thing' and any(h.endswith(('hurt', 'injury')) for h in q['holds'])   # only what lies across the road is laid slantwise, never a pointing arm
-    ex = slant(a) * across - DEEP; a, b = (lay(a, ex), lay(b, ex * b.width / a.width)) if ex > 0 and slant(a) > 40 else (a, b)
+    live = q['kind'] != 'thing' or 'people' in q.get('words', {})   # a living figure is never skewed (the designer: "very weird and distorted")
+    ex = slant(a) * (across and not live) - DEEP; a, b = (lay(a, ex), lay(b, ex * b.width / a.width)) if ex > 0 and slant(a) > 40 else (a, b)
     if id in BACK: a, b = back(a, BACK[id]), back(b, BACK[id])
-    dy = min(slant(a) * across // 2, H - FL - 22); far = round(a.width * .25) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
+    dy = min(slant(a) * (across and not live) // 2, H - FL - 22); far = round(a.width * .25) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
     return a, b, left, far, dy
+def ground(id, z):   # where Haiku saw it touch the ground (points.py): the middle, the width and the depth, as shares of the picture
+    p = f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.points.json"; g = json.load(open(p)).get('ground') if os.path.exists(p) else None
+    if g: return g
+    c = cut(id, z); A = c.split()[3].point(lambda v: 255 * (v > 128)); X = [i for i in range(0, c.width - 4, 4) if (A.crop((i, 0, i + 4, c.height)).getbbox() or (0, 0, 0, 0))[3] > c.height * .95]; return dict(x=(X[0] + X[-1]) / 2 / c.width, y=.94, w=(X[-1] - X[0]) / c.width, h=.1)   # Haiku gave none: from the outline
+def groundshadow(o, c, at, g):   # Haiku's ground, and a narrow rim under every other foot of the outline (a loose piece beside it)
+    m = Image.new('L', o.size, 0); d = ImageDraw.Draw(m); x, y, w, h = at[0] + g['x'] * c.width, at[1] + g['y'] * c.height, max(60, g['w'] * c.width * 1.1), max(22, g['h'] * c.height * 1.1); d.ellipse((x - w / 2 - 10, y - h / 2, x + w / 2 + 10, y + h / 2 + 16), fill=95); A = c.split()[3].point(lambda v: 255 * (v > 128))
+    for i in range(0, c.width - 4, 4):
+        b = A.crop((i, 0, i + 4, c.height)).getbbox()
+        if b and b[3] > c.height * .93: d.ellipse((at[0] + i - 14, at[1] + b[3] - 10, at[0] + i + 18, at[1] + b[3] + 13), fill=95)
+    o.alpha_composite(Image.merge('RGBA', [Image.new('L', o.size, 0)] * 3 + [m.filter(ImageFilter.GaussianBlur(5))]))
 def still(id, skill=None, u=None, pals=None, pose=None, out=None):   # skill, merc, the two others, pose and file name: only to show it another way than CAST does
     q, d = CUR[id]; room, s0, u0 = CAST[id]; skill, u = skill or s0, u or u0; r = next(r for r in d['rooms'] if r['name'] == room); assert id[0] == 'q' or room in q['rooms'], (id, room); pose = pose or next(p for s, _, p in q['skills'] if s == skill)
     act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Reach': 'talk', 'Reach, then all Rest': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); others = others if len(others) > 1 else others + [CAST[k][2] for k in list(CAST)[n - 3:n]]; pals = pals or [others[n % len(others)], others[(n + 5) % len(others)]]
     bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS))
     a, b, left, far, dy = layout(id)
     for z, c in (('a', a), ('b', b)):
-        o = bg.copy(); cx = left + a.width / 2; at = (round(max(0, min(W - c.width, cx - c.width / 2))), FL - c.height + 6 + dy); footshadow(o, c, *at) if far else shadow(o, cx, FL, c.width * .9); o.alpha_composite(c, at)
+        o = bg.copy(); cx = left + a.width / 2; at = (round(max(0, min(W - c.width, cx - c.width / 2))), FL - c.height + 6 + dy); g = None if far else ground(id, z)
+        if g: at = (at[0], round(max(at[1], min(FL + 4 - g['y'] * c.height, H - 24 - c.height)))); groundshadow(o, c, at, g)   # the middle of what touches the ground stands on the squad's line
+        else: footshadow(o, c, *at) if far else shadow(o, cx, FL, c.width * .9)
+        o.alpha_composite(c, at)
         i, ax, ay, fr = frame(u, act if z == 'a' else 'celebrate'); gap = 20 if act in ('work-b', 'attack') else 70; i0, ax0, _, fr0 = frame(u, act); x = left + far - gap - (fr0 - ax0)
         P = [(pals[0], 'rest' if z == 'b' and 'Rest' in pose else 'idle', x - 480), (pals[1], 'rest' if z == 'b' and 'Rest' in pose else 'idle', max(x - 265, 285))]
         for v, p, px in P:

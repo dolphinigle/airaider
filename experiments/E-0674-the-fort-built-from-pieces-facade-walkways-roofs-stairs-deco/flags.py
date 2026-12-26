@@ -1,7 +1,7 @@
 """Where the company's flag flies (FT-143): python3 flags.py -> raw/kit/flags.json {piece: [[x, y of the pole's tip, x of the pole], ...] or [[x0, x1, y of the rod]]}, in the piece's own units (kit3.json)."""
 import json, numpy as np; from PIL import Image
 K = json.load(open('raw/kit/kit3.json')); POLES = {'t1-crown-2b': 1, 't1-crown-5': 2, 't1-slope-3': 1, 't1-vale-2b': 1, 't2-crown-3': 2, 't2-crown-5': 4, 't2-vale-3b': 1}; F = {}
-POLES |= {n+'w': k for n, k in POLES.items() if n+'w' in K and n[:2] in ('t1',)}   # a tier joins once its new winter is drawn
+POLES |= {n+'w': k for n, k in POLES.items() if n+'w' in K and n[:2] in ('t1', 't2')}   # a tier joins once its new winter is drawn
 for n, want in POLES.items():
     im = Image.open(f'raw/page/k/{n}.webp'); s = im.width/K[n][0]; a = np.asarray(im.convert('RGBA'))[..., 3] > 128; top = np.where(a.any(0), a.argmax(0), a.shape[0]); q = round(130*s); C = []
     for x in range(q, len(top)-q): h = min(top[x-q:x-q//2].min(), top[x+q//2:x+q].min())-top[x]; C.append((h if top[x] == top[x-q:x+q].min() else 0, x))

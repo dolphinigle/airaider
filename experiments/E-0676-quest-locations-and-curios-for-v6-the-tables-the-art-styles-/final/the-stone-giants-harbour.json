@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q294-r4",
+   "words": "A busy harbour front behind a wide floor of planks. Four tall wooden cranes stand in a row, each with a slanting arm, thick ropes with iron hooks and a round treadwheel as high as a house. Stacks of crates, barrels and sacks under nets lie at their feet. Behind them rises a forest of ship's masts with furled white sails and coloured pennants, and beyond, out in the sea mist, the grey shape of a giant stone man.",
+   "light": "fresh, even sea daylight, light grey shade under the cranes"
   },
   {
    "name": "Giants' warehouse",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q294-r12",
+   "words": "The palm of a gigantic raised stone hand, high in the air. Its five fingers rise at the back like five weathered grey towers, slightly bent inwards, with rust streaks and seabird nests in their joints. Between them stands a huge round fire bowl of black iron on three thick legs, with great orange flames, stacked logs and an iron ladder beside it. Behind the fingers one sees only the wide grey sea, tiny sails and a far coast.",
+   "light": "wide, even daylight, a warm orange glow from the fire bowl on the stone fingers"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Tavern between the toes",
     "Cave under the heel"
    ],
-   "after": "The pyramid of barrels still stands, with an empty gap in the middle."
+   "after": "The pyramid of barrels still stands, with an empty gap in the middle.",
+   "picture": "q294-c1-1",
+   "words": {
+    "title": "Six barrels stacked in a pyramid with a box between them, one and a half times as high as a grown person.",
+    "before": "six fat, round wooden herring barrels lying on their sides, stacked in a pyramid, three below, two on them and one on top, their round lids towards us, together one and a half times as high as a person, with two wooden wedges at the foot. In the gap in the middle, between the lower and the upper barrels, a small locked iron box is jammed tight.",
+    "after": "the same six barrels in the same pyramid with the same two wedges, and in the gap in the middle, where the box was, only an empty hole through which one can look."
+   },
+   "height": 1.5
   },
   {
    "name": "Docker without work",
@@ -199,7 +212,14 @@
     "Crane quay",
     "Harbour master's office"
    ],
-   "after": "He stands on the crate, shows the muscles of both arms and laughs."
+   "after": "He stands on the crate, shows the muscles of both arms and laughs.",
+   "picture": "q294-c1-2",
+   "words": {
+    "title": "A huge man with a red beard on a crate.",
+    "before": "a huge, broad-shouldered, muscular grown man with a thick red beard and short red hair, in a blue and white striped shirt with rolled-up sleeves and patched brown trousers, sitting bent on a big wooden crate. The white linings of both his empty trouser pockets hang out, and he looks up sadly and a little hopefully.",
+    "after": "the same man with the same beard, striped shirt and trousers, standing on top of the same wooden crate, both arms raised and bent to show his huge muscles, laughing out loud."
+   },
+   "height": null
   },
   {
    "name": "Giant's toenail seller",
@@ -453,7 +473,14 @@
     "Crane quay",
     "Stone belt walk"
    ],
-   "after": "The coil leans against the outside of one post, and the way between the two posts is free."
+   "after": "The coil leans against the outside of one post, and the way between the two posts is free.",
+   "picture": "q294-w1",
+   "words": {
+    "title": "A giant coil of thick ship's rope wedged between two mooring posts, twice as high as a grown person.",
+    "before": "Two thick mooring posts of black tarred wood with iron caps, one at the far end and one at the near end. Between them a giant coil of brown ship's rope, as thick as a leg, wound round and round into one thick, giant wheel, stands upright on its edge, twice as high as a person, and is jammed so tightly from post to post that it fills the whole way.",
+    "after": "The same two black posts with the way between them empty and free. The same giant coil of rope leans on its edge against the outer side of the post at the far end, behind it, and does not reach into the way."
+   },
+   "height": 2.0
   }
  ]
 }

@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q062-r6",
+   "words": "The inside of a cave as round and smooth as a hollow ball, worn out of cream-white stone, where a giant eye once sat. One great round opening fills the middle of its back wall like a window without glass, framed by a wide ring of blue and grey streaked stone, and through it stand far, crooked grey peaks. Thin rose-coloured veins of stone branch over the curved walls and ceiling.",
+   "light": "soft, pale daylight coming in through the round opening, the curved walls in pearly shade"
   },
   {
    "name": "Blindfold hut",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q062-r12",
+   "words": "The broad black top of a mountain, and set upright into it one gigantic living eye, as wide as a lake, staring straight out of the picture. Its iris is a ring of amber and green streaks around a deep black pupil, its white is wet and shining, with fine red veins. Thick folds of dark rock form its lids, and crooked black peaks lean in on both sides like huge lashes.",
+   "light": "soft, cool, even daylight, a wet shine on the great eye, grey shade in the folds of rock"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Wall of little eyes",
     "Empty eye cave"
    ],
-   "after": "The boulder's big grey eye is open and a little wet, and the box is gone."
+   "after": "The boulder's big grey eye is open and a little wet, and the box is gone.",
+   "picture": "q062-c1-1",
+   "words": {
+    "title": "A round boulder with one big eyelid, as high as a grown person's chest.",
+    "before": "a round grey boulder, as high as a person's chest, with one single big eyelid in the middle of its front, shut tight, thick and wrinkled, with a row of long black lashes. Between the lashes the corner of a small iron-bound wooden box peeps out, stuck fast under the lid.",
+    "after": "the same round boulder in the same place, its one eyelid now wide open over a big, round, grey eye, a little wet, with one tear below it, and no box anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Man caught by an eye",
@@ -249,7 +262,14 @@
     "Huts without windows",
     "Lake of tears"
    ],
-   "after": "It stands there shorn and pink, looking offended with all six eyes."
+   "after": "It stands there shorn and pink, looking offended with all six eyes.",
+   "picture": "q062-c1-2",
+   "words": {
+    "title": "A mountain goat with a silver fleece, as high as a grown person with its horns.",
+    "before": "a sturdy mountain goat with six yellow eyes, three on each side of its face, and two short curved black horns. A thick, long, curly fleece of pure shining silver covers it from its neck to its knees, so heavy that the locks nearly touch the ground.",
+    "after": "the same goat with the same six eyes and black horns, standing in the same place, shorn all over down to its smooth pink skin, thin and much slimmer, its head held high, looking deeply offended."
+   },
+   "height": 1.0
   },
   {
    "name": "Rack of spyglasses",
@@ -453,7 +473,14 @@
     "Sleeping cliff eye",
     "Empty eye cave"
    ],
-   "after": "Both doors stand wide open, and the eye above them is clear and friendly."
+   "after": "Both doors stand wide open, and the eye above them is clear and friendly.",
+   "picture": "q062-w1",
+   "words": {
+    "title": "A stone gate with a living eye above its two doors, twice as high as a grown person.",
+    "before": "Two thick, square grey stone posts, one at the far end and one at the near end, with a heavy stone beam lying across their tops. Two tall stone doors between the posts are shut tight. In the middle of the beam sits one big living eye, as large as a cart wheel, swollen, red-rimmed and watering, glaring angrily at the heroes from under a heavy stone brow.",
+    "after": "The same two posts and the same beam. Both stone doors are swung wide open, each folded back against its own post, and the whole way between them is free. The same eye in the beam is now clear and white with a calm blue iris, its lids curved in a friendly smile."
+   },
+   "height": 2.0
   }
  ]
 }

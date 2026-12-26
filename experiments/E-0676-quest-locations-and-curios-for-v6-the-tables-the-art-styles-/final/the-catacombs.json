@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q153-r4",
+   "words": "A round stone vault where five dark tunnels open side by side in the curved back wall. The arched mouth of each is framed with a different pattern of old bones: one with rows of skulls, one with crossed leg bones, one with fans of ribs, one with small finger bones like lace, one with zigzags. Between the arches stand short stone pillars with thick candles on them, and one big iron chandelier hangs from the middle of the vault.",
+   "light": "yellow light from many candles, the five tunnels black"
   },
   {
    "name": "Bone sorting room",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q153-r12",
+   "words": "A very high, narrow vault like the inside of a cathedral. Its whole back is one giant organ built of ivory-white bones: hundreds of hollow bones of all lengths rise up as its pipes into the dark, with rows of skulls along the edges. Below stands a wide keyboard with yellowed keys and a stone bench. Black iron candle stands as tall as trees rise at both sides, and torn violet banners hang down between grey pillars.",
+   "light": "many candles near the keyboard, a cold violet glow between the pipes, the vault lost in the dark"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Old stone quarry"
    ],
    "after": "The giant jaw hangs open, and there is nothing behind the teeth.",
-   "classic": "keyhole in a giant skull"
+   "classic": "keyhole in a giant skull",
+   "picture": "q153-c1-1",
+   "words": {
+    "title": "The skull of a giant, as high as a grown person.",
+    "before": "the yellowed skull of a giant, as high as a person, standing upright on its jaw with its big teeth shut. An iron plate with a large black keyhole sits in the middle of its forehead, and in the gaps between its front teeth one sees a small brass-bound box inside its mouth.",
+    "after": "the same giant skull in the same place, its lower jaw dropped wide open to the ground, so that one looks deep into its dark mouth, and there is nothing behind the teeth, no box anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Man tangled in thread",
@@ -200,7 +213,14 @@
     "Crossing of five tunnels",
     "Old stone quarry"
    ],
-   "after": "He sits there free and smiling, with a big neat ball of red thread in his lap."
+   "after": "He sits there free and smiling, with a big neat ball of red thread in his lap.",
+   "picture": "q153-c1-2",
+   "words": {
+    "title": "An elf man tangled in red thread.",
+    "before": "a grown, slender elf man with pointed ears and wavy chestnut hair, in a brown traveller's coat, green scarf and boots, sitting on the ground with his legs crossed, hopelessly tangled up from his neck to his feet in a very long red thread, loops of it around his arms, fingers, ears and boots. He looks up helplessly.",
+    "after": "the same man with the same face, hair and clothes, sitting in the same place quite free, with a warm smile, a big, neat, round ball of red thread in his lap, both hands resting on it."
+   },
+   "height": null
   },
   {
    "name": "Necromancer stealing skulls",
@@ -454,7 +474,14 @@
     "Tunnel of empty robes",
     "Catacomb spring"
    ],
-   "after": "The skulls stand in two neat walls with a clear path between them."
+   "after": "The skulls stand in two neat walls with a clear path between them.",
+   "picture": "q153-w1",
+   "words": {
+    "title": "A high heap of skulls and bones, one and a half times as high as a grown person.",
+    "before": "A high, long heap of old, dry, ivory-coloured skulls and long bones, piled up loosely like a landslide from its far end to its near end, higher than a person all along, a few skulls sliding down its front. There is no gap in it anywhere.",
+    "after": "The same old skulls and bones, stacked neatly into two thick, flat-topped walls as high as a person's chest, skulls in tidy rows and long bones between them, one wall at the far end and one at the near end, with a wide clear way between them."
+   },
+   "height": 1.55
   }
  ]
 }

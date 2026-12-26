@@ -7,6 +7,9 @@ rooms:
   ground: Sooty brick paving
   cover: outdoors
   holds: [fight, curio]
+  picture: q118-r1
+  words: "The front of a fort of almost black brick fills the whole back of the picture without one window. In its middle sits one narrow iron door with rows of rivets, above it a big iron sign shaped like a flame. At each end of the front a tall, thick chimney rises far above the wall, smoking. Iron spikes run along the top, stacks of firewood and a black prison wagon stand against the wall."
+  light: "soft, dull, grey, even daylight, a little hazy with smoke"
 - name: Practice yard
   concept: A yard in the corner between two brick wings, with rows of straw witches on posts and archery targets.
   ground: Raked brown sand
@@ -63,6 +66,9 @@ rooms:
   ground: Black and red tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q118-r12
+  words: "A high domed hall of dark brick, where four long corridors meet: two of them open at the back through tall round arches and run away into the distance with small lamps, and one opens at each side. In the middle, under the dome, hangs a gigantic iron wheel on four thick chains, as wide as a house, with a hundred burning white candles on its rim. Between the arches stand iron statues of hooded hunters with lowered swords."
+  light: "warm candlelight falling from the great iron wheel, long dim corridors, soot-black shade in the corners"
 curios:
 - name: Donkey that sneezes gold
   concept: A grey donkey chained to a post for witchcraft, sniffling, with a heap of gold coins below its nose.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Cross-shaped roof, Dark brick front]
   after: The straw witch rides on alone, with a cut string hanging from her broom.
+  picture: q118-c1-1
+  words: {title: "A straw witch on a high post, more than twice as high as a grown person.", before: "a high wooden post with crossed wooden feet, and fixed on its top a witch doll made of straw, with a sackcloth face, a stitched grin, a pointed black hat and a ragged black dress, riding on a wooden broom. A dozen arrows with white feathers stick in her straw body, and behind her, on the broom's twigs, a small locked box is tied on with string.", after: "the same straw witch full of arrows on the same broom on top of the same high post, nothing behind her any more, only a short piece of cut string hanging down from the broom."}
 - name: Unpaid bounty hunter
   concept: A woman in a long leather coat with a crossbow on her back, sitting on a trunk with a pile of unpaid bills.
   kind: person
@@ -92,6 +100,8 @@ curios:
   rooms: [Dark brick front, Long mess hall]
   after: She sits on the trunk with a wide grin, the bills torn into little pieces around her.
   classic: bounty hunter
+  picture: q118-c1-2
+  words: {title: "A woman in a long leather coat on a trunk.", before: "a grown, tough, attractive human woman with short black hair, a scar over one eyebrow and tanned skin, in a long brown leather coat over a dark corset and trousers, a crossbow on her back, sitting on an old travel trunk. She rests her chin on her fist and glares at a thick stack of crumpled white bills in her other hand.", after: "the same woman with the same face, scar, short black hair and leather coat, sitting on the same trunk, leaning back with a wide grin, her arms spread over its edges, a little heap of white paper torn into small pieces at her feet."}
 - name: Cage sweeper
   concept: An orc woman in a jailer's leather apron, sweeping the inside of a big iron cage, its door wide open behind her.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Practice yard, Dark brick front, Long mess hall]
   after: Both wings of the gate stand open, with the iron cross leaning against a post.
+  picture: q118-w1
+  words: {title: "A black double gate between two brick posts, held shut by an iron cross, twice as high as a grown person.", before: "Two thick, square posts of dark brick, one at the far end and one at the near end, with iron spikes on top. A high double gate of black planks is shut between them. One huge, heavy iron bar in the shape of a cross, as high as the gate, lies over both wings and is held fast by four big iron hooks.", after: "The same two brick posts. Both wings of the black gate stand wide open, each folded back against its own post, the whole way between them free. The huge iron cross stands upright on the ground and leans against the front of the near post."}

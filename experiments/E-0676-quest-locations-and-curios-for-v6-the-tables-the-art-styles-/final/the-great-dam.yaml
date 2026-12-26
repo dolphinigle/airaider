@@ -28,6 +28,9 @@ rooms:
   ground: Sun-bleached planks
   cover: outdoors
   holds: [fight, curio]
+  picture: q024-r5
+  words: "A wide, solid landing of grey timber on a calm blue lake. A small wooden crane with a stone counterweight stands at its far side near one corner, its rope and hook hanging over the water, and two flat barges loaded with sawn logs and barrels are moored behind it. Thick mooring posts with loops of rope line the far side, a tarred boathouse stands at one end, and wooded green hills rise beyond the lake."
+  light: "soft, even daylight over the lake, a light haze on the hills"
 - name: Sluice gates
   concept: A row of huge iron sluice gates in stone frames under a long roof, with white water foaming through below them.
   ground: A wet stone walkway
@@ -64,6 +67,9 @@ rooms:
   ground: Shining brass-edged tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q024-r12
+  words: "A round hall inside a great dam. In the middle of its back wall is one enormous round-topped window, and right behind the glass a waterfall comes down like a white, moving curtain. The walls on both sides of it are covered with polished brass: big spoked wheels, rows of long levers with red handles, and white dials with thin needles and no figures. Fat green pipes run along the ceiling."
+  light: "pale, watery light through the waterfall window, small warm lamps over the dials"
 curios:
 - name: Brass pay clerk
   concept: A brass clerk with a painted moustache behind a small desk, its hands spread over trays of gold coins.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Fish stairs, Lake landing]
   after: The lid of the trap is open, and only the crabs are left inside.
+  picture: q024-c1-1
+  words: {title: "A round fish trap on legs, waist-high to a grown person.", before: "a big, round wicker basket with a wide-meshed lid, a fish trap, standing on three short wooden legs. Through its wide meshes one sees a small locked iron box in the middle of six or seven greenish-brown river crabs, which snap their raised claws out between the wickerwork.", after: "the same wicker fish trap on the same three legs, its lid folded back and open, the same crabs sitting inside and over the rim, and no box between them."}
 - name: Stuck diver
   concept: A broad-shouldered man in a heavy diving suit, sitting on a crate and pulling with both hands at his round brass helmet.
   kind: person
@@ -120,6 +128,8 @@ curios:
   holds: [goods]
   rooms: [Three-wheel watermill, Lake landing]
   after: The rack is bare except for one bent tap.
+  picture: q024-c1-2
+  words: {title: "A wooden rack of water taps, as high as a grown person.", before: "a wooden frame with three crossbars, standing on two feet, hung all over with polished brass water taps, each with a curved spout and a cross-shaped handle, in rows from small to large, the smallest as long as a thumb, the largest as long as an arm.", after: "the same wooden rack in the same place, its three crossbars bare, with rows of empty iron hooks, and one single bent brass tap hanging crookedly from the lowest bar."}
 - name: Silver model dam
   concept: A model of the dam in shining silver, under a glass dome on a small round table.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Road on the dam, Sluice gates, Pump hall]
   after: "The lamp on the clock is green, and the arms of the turnstile are folded down."
+  picture: q024-w1
+  words: {title: "An iron turnstile with a time clock between two posts, a third higher than a grown person.", before: "Two round iron posts, painted green, one at the far end and one at the near end. A turnstile stands between them: one upright shaft in the middle with rows of long horizontal iron arms, from knee height to head height, which close the whole way from post to post. A big brass clock box with a white dial without figures and a narrow card slot is fixed to the near post, and on top of it glows a round red lamp.", after: "The same two green posts with the same brass clock box on the near one, the round lamp on top of it now glowing green. The shaft of the turnstile has been folded against the far post, all its iron arms hanging straight down close beside it, and the way between the posts is free."}

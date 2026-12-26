@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q070-r1",
+   "words": "A flat island of grey rock in the middle of a starry sky. At its back a broken pier leads out into nothing, with two leaning mooring pillars and a rusted chain, and at the sides stand rough grey crags with small blue crystals in them. All around, instead of a normal sky, there is deep blue-black space full of clear white stars, in which other rocky islands float far behind, one with a tiny ruined tower. The whole sky is painted solid.",
+   "light": "cool, even starlight, pale blue on the edges of the rock"
   },
   {
    "name": "Tentacle-bound islands",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q070-r12",
+   "words": "The last island before the end of the world. The whole back of the picture is black space with a few stars, and in its middle stands one vast black hole, perfectly round and darker than everything, with a blazing orange and golden ring of fire turning around it. Tentacles as long as rivers reach out of the blackness in great slow curves. At the back of the island stand jagged black rocks. The whole sky is painted solid.",
+   "light": "even, deep orange light from the ring of fire on the edges of the rocks, everything else in blue-black shade"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Ring of ice",
     "Landing rock"
    ],
-   "after": "There is a deep hole in the ice, and the box is gone."
+   "after": "There is a deep hole in the ice, and the box is gone.",
+   "picture": "q070-c1-1",
+   "words": {
+    "title": "A lump of blue ice with a frozen tail, as high as a grown person.",
+    "before": "a big round lump of clear blue ice, chest-high, lying firmly on its flat underside, with a long frozen tail of pointed icicles that sweeps back and up from it, as if it were still flying. Deep inside the clear round lump one sees a small locked wooden box, frozen in.",
+    "after": "the same round lump of blue ice with the same tail of icicles in the same place, a deep, dark hole hacked into the middle of its front, empty inside, and a few splinters of ice stuck to its rim."
+   },
+   "height": 1.0
   },
   {
    "name": "Knight from another age",
@@ -206,7 +219,14 @@
     "Landing rock"
    ],
    "after": "She sits up on the stone with a bright laugh, her armour wiped clean and her sword over her shoulder.",
-   "classic": "knight from another age"
+   "classic": "knight from another age",
+   "picture": "q070-c1-2",
+   "words": {
+    "title": "A woman in golden armour on a stone.",
+    "before": "a grown, strong woman with a proud face and long silver-blond hair in a braid, in old-fashioned golden plate armour with a high collar and round shoulder pieces, sitting on a low grey stone, her sword leaning beside her. Thick, glittering grey star dust covers her shoulders and lap. She looks lost and lonely and raises one hand in a shy greeting.",
+    "after": "the same woman with the same face, braid and golden armour, sitting up straight on the same stone and laughing heartily, her armour wiped clean and gleaming, her sword over her shoulder, the last star dust around the foot of the stone."
+   },
+   "height": null
   },
   {
    "name": "Prophet in a star cloak",
@@ -459,7 +479,14 @@
     "Blue crystal island"
    ],
    "after": "The portal is whole again, and the black glass is gone from its wide open middle, which shines bright blue.",
-   "classic": "portal stone"
+   "classic": "portal stone",
+   "picture": "q070-w1",
+   "words": {
+    "title": "A tall stone portal closed by black glass, almost twice as high as a grown person.",
+    "before": "Two broad grey stone posts, one at the far end and one at the near end, joined by a thick stone lintel, all covered with carved spirals. The whole opening between them is shut by a smooth, solid wall of black glass. Three pieces have broken out of the stone frame, leaving three jagged notches, and the three broken pieces lie together against the foot of the near post.",
+    "after": "The same stone portal with the same posts and lintel, whole again, all three pieces fitted back into their notches, thin blue lines glowing in the cracks. The black glass is gone, and the wide open middle shines with soft, clear blue light, free to walk through."
+   },
+   "height": 1.9
   }
  ]
 }

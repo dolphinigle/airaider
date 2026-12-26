@@ -1,0 +1,310 @@
+{
+ "q291": {
+  "rooms": {
+   "Stone arm path": {
+    "words": "A green hillside with the gigantic arm of a sleeping stone giant lying on it, running from the half-open stone hand at its foot straight up the slope to a shoulder like a grey cliff. The arm is as wide as a road, its back worn flat, with carved folds of a sleeve along both sides, and small dark pines and heather grow in the folds. Round grey boulders and yellow broom stand beside it, and wooded hills roll behind.",
+    "light": "mild, even daylight, soft grey-green shade in the stone folds"
+   },
+   "Half-risen giant": {
+    "words": "A gigantic stone man at the back who has pushed himself out of the earth up to his waist, leaning on two fists as big as houses. Torn turf and whole pine trees slide from his shoulders and hang in his mossy stone beard. Big simple carved signs, rings and wedges, glow red on his broad chest, and his eyes are two dark hollows under a heavy brow. Broken ground and tilted slabs of earth stand up around his waist.",
+    "light": "dull, even daylight, a deep red glow from the signs on the giant's chest"
+   }
+  },
+  "curios": {
+   "Fox with a box": {
+    "title": "A red fox on a tree stump with a box in its mouth, chest-high to a grown person.",
+    "before": "a broad, low, mossy tree stump with a big, fully grown red fox with a white chest and a bushy white-tipped tail sitting upright on it, together as high as a person's chest. In its mouth it holds a small locked wooden box by the iron handle on its lid, so that the box hangs down before its chest, and it looks very pleased.",
+    "after": "the same red fox sitting on the same mossy stump, chewing happily on a fat brown sausage that sticks out of both sides of its mouth, and no box anywhere.",
+    "height": 0.9
+   },
+   "Tub of gold paint": {
+    "title": "A wooden tub of gold paint with giant brushes, as high as a grown person with the brushes.",
+    "before": "a wide, round wooden tub with iron bands, as high as a person's waist, full to the rim with thick, shining, liquid gold paint that has run down its side in long golden drips. Three paint brushes as long as spears lean in it, their handles sticking up as high as a grown person, one of them with golden bristles upwards.",
+    "after": "the same wooden tub with the same three long brushes leaning in it, but it holds only thin, dull, dark brown water, and the drips on its side are brown too, without any gold.",
+    "height": 1.2
+   },
+   "Great stone block": {
+    "title": "A huge square stone block wedged between two tall rocks, twice as high as a grown person.",
+    "before": "Two tall, rough brown rocks, one at the far end and one at the near end. A huge, smooth, square block of pale grey stone, clearly cut by hand, higher than a person, is pushed in between them and fills the gap completely from rock to rock. Its lower edge is scraped rough and white, as if it had been dragged a long way.",
+    "after": "The same two rough brown rocks with the gap between them wide open and empty. The same pale square block has been pushed away and stands behind the rock at the far end, half hidden by it.",
+    "height": 2.0
+   }
+  }
+ },
+ "q292": {
+  "rooms": {
+   "Giants' gatehouse": {
+    "words": "A massive gatehouse built of grey stone blocks as big as carts, with a wide, dark archway. A rusty portcullis with bars as thick as trunks hangs half raised in it. On each side of the arch a giant's stone head, as high as a house, with a braided beard and a dented helmet, looks out of the wall. Torn blue flags hang from the battlements, small birch trees grow in the cracks, and snowy peaks stand behind.",
+    "light": "cool, even mountain daylight, dark grey shade in the archway"
+   },
+   "Bridge giant's square": {
+    "words": "A wide square of grey stone with a colossal stone giant sitting at its back on a huge block, his beard hanging to his belt, a gigantic stone hammer laid across his knees and both hands resting on it. Moss and small ferns grow on his shoulders. High walls with round stone balls on their tops close the square at both sides, with tall iron fire baskets before them, and misty mountains rise behind him.",
+    "light": "soft, grey, even daylight, a small warm glow from the fire baskets"
+   }
+  },
+  "curios": {
+   "Box on stone head": {
+    "title": "A stone guard with a box on his head, twice as high as a grown person.",
+    "before": "a statue of a guard, all of rough grey stone, twice as high as a person, standing at attention on a low square base, with a long drooping stone moustache, a carved coat of mail and both hands on a stone sword. The top of his head is quite flat, and on it, right at the edge, balances a small locked wooden box with iron bands.",
+    "after": "the same stone guard on the same base in the same stiff pose, the flat top of his head quite bare, and no box.",
+    "height": 2.1
+   },
+   "Tightrope walker": {
+    "title": "A slim elf man on a coil of torn rope.",
+    "before": "a grown, slim, wiry elf man with long pointed ears and short curly red hair, in a tight costume of red and yellow diamonds with small bells, sitting on a thick coil of brown rope as high as a stool, whose torn, frayed end he holds in one hand. A very long, thin balancing pole lies across his knees, and he looks very disappointed.",
+    "after": "the same man with the same face, hair and costume, balancing on the toes of one foot on top of the same coil of rope, the other leg stretched out behind him, the long pole held level in both hands, laughing."
+   },
+   "Golem toll keeper": {
+    "title": "A broad stone golem between two stone posts, holding out a toll dish, nearly twice as high as a grown person.",
+    "before": "Two square grey stone posts with round tops, one at the far end and one at the near end. Between them stands a broad golem built of rough grey stone blocks, with a square head and two calm yellow glowing eyes, whole and upright, facing the heroes. One long, thick arm is stretched out level like a toll bar to one post, his wide body reaches to the other, and his free hand holds out a round copper dish.",
+    "after": "The same two stone posts with the way between them empty and free. The same stone golem stands outside, close beside the near post, bowing politely, both arms at his body, the copper dish pressed to his chest.",
+    "height": 1.8
+   }
+  }
+ },
+ "q293": {
+  "rooms": {
+   "Ledge of iron pots": {
+    "words": "A dark cavern foundry behind a broad iron floor. A row of huge black iron pots, each as big as a hut and full of glowing orange iron, passes from side to side at the back, one after the other, hanging on thick chains from a rail under the rock roof. Sparks fall from their rims. Behind them stand rough rock walls with iron beams, big riveted pipes, chain wheels as high as houses and a few round furnace doors.",
+    "light": "strong orange light from the glowing iron in the pots, black and dark red shade on the rock"
+   },
+   "Iron casting hall": {
+    "words": "A gigantic cavern of black rock. A pot as big as a house, held by an iron crane, tips over at the back and pours one thick, slow stream of white and orange glowing iron into a mould that lies in the ground, shaped like a giant man with arms and legs, half filled and shining. Finished giant iron hands, helmets and legs hang on chains along the walls, and iron stairs climb up to platforms in the smoke.",
+    "light": "strong orange light from the pouring iron, everything further away in dark red and black shade"
+   }
+  },
+  "curios": {
+   "Box under a hammer": {
+    "title": "A big anvil with a box and a heavy hammer on it, chest-high to a grown person.",
+    "before": "a big black iron anvil on a thick round wooden block, and on it a small locked wooden box with iron bands. On top of the box lies a very heavy iron blacksmith's hammer with a square head as big as the box and a short thick handle, like a paperweight, all together as high as a person's chest. The box bends a little under it.",
+    "after": "the same black anvil on the same wooden block, the same heavy hammer lying flat on its bare top, and no box.",
+    "height": 1.0
+   },
+   "Rune smith": {
+    "title": "A dragonkin man at an anvil with a giant iron hand.",
+    "before": "a grown, burly dragonkin man with a horned dragon's head, copper-coloured scales and a thick tail, in a scorched brown leather apron over bare scaly arms and grey trousers, standing at a black anvil and swinging a hammer. On the anvil lies a huge iron hand, as big as he is wide, with a simple ring-shaped sign glowing orange in its palm.",
+    "after": "the same man with the same face, scales and apron, standing beside the same anvil with the iron hand on it, his face sour, his wrists in iron shackles in front of him, a short chain from an iron ring around his ankle to a big round black iron ball, the hammer lying on the ground."
+   },
+   "Red-hot iron gate": {
+    "title": "An iron gate glowing red with heat between two stone posts, twice as high as a grown person.",
+    "before": "Two thick, sooty posts of grey stone, one at the far end and one at the near end. Between them stands a heavy double gate of thick iron plates and rivets, shut tight and glowing red-hot from top to bottom, orange in the middle and dark red at its edges, the air shimmering above it and small sparks jumping off it.",
+    "after": "The same two stone posts. The same iron gate is black, dull and cold, with a little white frost along its edges, both its wings swung wide open against the posts, and the way between them is free.",
+    "height": 2.0
+   }
+  }
+ },
+ "q294": {
+  "rooms": {
+   "Crane quay": {
+    "words": "A busy harbour front behind a wide floor of planks. Four tall wooden cranes stand in a row, each with a slanting arm, thick ropes with iron hooks and a round treadwheel as high as a house. Stacks of crates, barrels and sacks under nets lie at their feet. Behind them rises a forest of ship's masts with furled white sails and coloured pennants, and beyond, out in the sea mist, the grey shape of a giant stone man.",
+    "light": "fresh, even sea daylight, light grey shade under the cranes"
+   },
+   "Giant's lantern hand": {
+    "words": "The palm of a gigantic raised stone hand, high in the air. Its five fingers rise at the back like five weathered grey towers, slightly bent inwards, with rust streaks and seabird nests in their joints. Between them stands a huge round fire bowl of black iron on three thick legs, with great orange flames, stacked logs and an iron ladder beside it. Behind the fingers one sees only the wide grey sea, tiny sails and a far coast.",
+    "light": "wide, even daylight, a warm orange glow from the fire bowl on the stone fingers"
+   }
+  },
+  "curios": {
+   "Box between barrels": {
+    "title": "Six barrels stacked in a pyramid with a box between them, one and a half times as high as a grown person.",
+    "before": "six fat, round wooden herring barrels lying on their sides, stacked in a pyramid, three below, two on them and one on top, their round lids towards us, together one and a half times as high as a person, with two wooden wedges at the foot. In the gap in the middle, between the lower and the upper barrels, a small locked iron box is jammed tight.",
+    "after": "the same six barrels in the same pyramid with the same two wedges, and in the gap in the middle, where the box was, only an empty hole through which one can look.",
+    "height": 1.5
+   },
+   "Docker without work": {
+    "title": "A huge man with a red beard on a crate.",
+    "before": "a huge, broad-shouldered, muscular grown man with a thick red beard and short red hair, in a blue and white striped shirt with rolled-up sleeves and patched brown trousers, sitting bent on a big wooden crate. The white linings of both his empty trouser pockets hang out, and he looks up sadly and a little hopefully.",
+    "after": "the same man with the same beard, striped shirt and trousers, standing on top of the same wooden crate, both arms raised and bent to show his huge muscles, laughing out loud."
+   },
+   "Giant coil of rope": {
+    "title": "A giant coil of thick ship's rope wedged between two mooring posts, twice as high as a grown person.",
+    "before": "Two thick mooring posts of black tarred wood with iron caps, one at the far end and one at the near end. Between them a giant coil of brown ship's rope, as thick as a leg, wound round and round into one thick, giant wheel, stands upright on its edge, twice as high as a person, and is jammed so tightly from post to post that it fills the whole way.",
+    "after": "The same two black posts with the way between them empty and free. The same giant coil of rope leans on its edge against the outer side of the post at the far end, behind it, and does not reach into the way.",
+    "height": 2.0
+   }
+  }
+ },
+ "q295": {
+  "rooms": {
+   "Inside the great kiln": {
+    "words": "The inside of a gigantic round kiln, as high as a cathedral, its brick walls curving up to a small round smoke hole far above and glowing orange between the bricks like embers. All around the walls are rows of arched niches, one above the other, and in each stands a red clay golem, stiff and unfinished, some without faces. Tall fire openings with glowing coals sit between the lowest niches, and a brick ramp winds up along the wall.",
+    "light": "strong, warm orange glow from the bricks and coals, soft dark red shade in the niches"
+   }
+  },
+  "curios": {
+   "Box under clay foot": {
+    "title": "A heavy clay golem standing with one foot on a box, half as high again as a grown person.",
+    "before": "a heavy, thick-set golem of plain red-brown clay, half as high again as a person, with a round head, two dull holes for eyes and no sign on its smooth chest, standing stiff and lifeless. One of its big flat feet stands on the ground, the other on a small locked iron box, which it presses down so hard that the clay has bulged around the lid.",
+    "after": "the same clay golem in the same place, leaning a little to one side, no box anywhere. The foot that stood on it hangs a little above the ground, tipped up at the toes, and shows one clear square dent in its clay sole.",
+    "height": 1.5
+   },
+   "Golem soldier sculptor": {
+    "title": "An elf man shaping a clay soldier.",
+    "before": "a grown, thin elf man with long pointed ears, a wicked grin and black hair tied in a messy tail, in a clay-spattered grey smock, standing with both hands deep in the wet red clay chest of a golem soldier. The golem, a head higher than he is, stands stiffly on a flat board, with round fists full of spikes and a cruel clay face with bared teeth.",
+    "after": "the same man with the same face, hair and smock, standing beside the same clay golem soldier on its board and pouting, a rope wound tightly around his arms and chest, both his hands stuck together in one big, hard, pale lump of baked clay in front of him."
+   },
+   "Giant clay head": {
+    "title": "The unfinished clay head of a giant with its mouth shut, twice as high as a grown person.",
+    "before": "The gigantic head of a man, shaped of wet red-brown clay, twice as high as a person, standing upright on its thick neck, facing the heroes, one ear at the far end and one ear at the near end. Finger marks and flat tool strokes cover it, one eye is only a round hollow, and its wide mouth, at the height of a door, is pressed firmly shut in a stubborn line.",
+    "after": "The same giant clay head in the same place, its mouth pulled open in one enormous yawn, from its nose down to the ground, as high as a doorway. One looks through the mouth and out at the back of the head, and people can walk through it upright.",
+    "height": 2.1
+   }
+  }
+ },
+ "q296": {
+  "rooms": {
+   "Wall of bull dancers": {
+    "words": "A long, straight, high wall of the labyrinth, standing across the whole back, with an old painting along its full length, faded and flaked. On a sand-yellow ground slim people with red-brown skin, black curls and white kilts leap over the backs of big black and white spotted bulls, between borders of blue waves. Low red columns, thicker at the top than at the foot, stand before it, with dry thistles and a broken clay jar at their feet.",
+    "light": "warm, dry, even daylight, a narrow strip of shade at the foot of the wall"
+   },
+   "Heart of the labyrinth": {
+    "words": "A huge round court closed in by high, broken marble walls with many dark gateways. A stone giant with the head of a bull sits at its back among old olive trees, his broad back against the wall, his horns as long as ships, one stone hand resting on the shaft of a double-bladed stone axe as big as a house. Ivy climbs up his folded legs, tree roots grip his feet, and broken red columns lie beside him.",
+    "light": "soft, even, hazy daylight, grey-green shade under the olive trees"
+   }
+  },
+  "curios": {
+   "Marble maze table": {
+    "title": "A stone table with a little maze in its top, waist-high to a grown person.",
+    "before": "a heavy, round white marble table on one thick square stone foot, as high as a person's waist, its top tilted a little towards us. A little maze of narrow grooves is carved into the top, with one shining steel ball lying at its outer edge. In the front of the foot is a small square opening behind iron bars, and behind them stands a small locked box.",
+    "after": "the same marble table with the same maze in its top, the shining steel ball now lying in a round hollow in its very middle. The iron bars in the front of the foot stand open, and the opening behind them is dark and empty.",
+    "height": 0.8
+   },
+   "Pedlar's pack": {
+    "title": "A pedlar's carrying frame hung full of goods, as high as a grown person.",
+    "before": "a wooden carrying frame with two leather shoulder straps, as high as a person, standing upright on its own four short legs. It is hung all over with goods: copper pans, scrubbing brushes, long ribbons in red, blue and yellow, wooden spoons, small tin cups and a rolled striped cloth on top.",
+    "after": "the same wooden carrying frame with the same two straps, standing in the same place quite bare, only its thin wooden poles and crossbars, with nothing hanging on it.",
+    "height": 1.1
+   },
+   "Minotaur in an archway": {
+    "title": "A huge man with a bull's head in a narrow stone archway, twice as high as a grown person.",
+    "before": "A narrow archway of old white stone, one thick post at the far end and one at the near end, joined by a round arch. In it stands a huge, broad, muscular grown man with the shaggy brown head of a bull, two long pale horns and a golden ring in his nose, in a red kilt and leather straps, whole and upright, facing the heroes, his arms folded, his shoulders touching both posts, so that he fills it completely.",
+    "after": "The same stone archway, empty and free. The same man with the bull's head, the same horns and red kilt sits on the ground outside, close beside the near post, rubbing his head with one hand, his eyes crossed, with three small yellow stars circling over his horns.",
+    "height": 2.0
+   }
+  }
+ },
+ "q297": {
+  "rooms": {
+   "Great bell square": {
+    "words": "A round village square with a stout, square stone tower at its back. On the tower's flat top a giant stone figure stands wide-legged and lifts a stone hammer over a bronze bell as big as a house, green with age, that hangs in a frame of whole tree trunks beside him. Low, thick-walled houses of round boulders with grass roofs and very high doors stand around the square, with stone benches and giant clay flower pots before them.",
+    "light": "soft, friendly, even daylight, cool shade beside the tower"
+   }
+  },
+  "curios": {
+   "Golem's stone sandwich": {
+    "title": "A giant sandwich of two slices of stone on a stone stool, waist-high to a grown person.",
+    "before": "a low, round stone stool, and on it a sandwich for a golem, together as high as a person's waist: two thick, square slices of bread, cut of pale grey stone with a darker stone crust, one above the other. Between them, instead of ham, a small locked iron box is squeezed in, its lock looking out at the front, and a stone lettuce leaf hangs out beside it. One corner of the upper slice is bitten off.",
+    "after": "the same stone stool with the same two slices of stone bread lying flat on top of each other, the bitten corner on the upper one, with nothing between them, and no box.",
+    "height": 0.85
+   },
+   "Golem with music box": {
+    "title": "A huge stone golem sitting on the ground with a tiny music box, nearly one and a half times as high as a grown person.",
+    "before": "a huge golem built of round grey boulders with moss on its shoulders, sitting on the ground with its legs stretched out, still higher than a standing person. Between two thick stone fingers it holds one tiny golden music box with a little crank very gently to the side of its head, and its round blue glowing eyes look wide with wonder.",
+    "after": "the same huge stone golem sitting in the same place in the same way, its eyes closed to two gentle curved lines, its head tilted and its stone mouth humming, both big hands lying open and empty on its knees, and no music box.",
+    "height": 1.4
+   },
+   "Golem door guard": {
+    "title": "An iron golem filling a stone gateway, twice as high as a grown person.",
+    "before": "A stone gateway of two thick posts of rounded grey blocks, one at the far end and one at the near end, with a heavy stone beam across them. In it stands a broad golem of dark riveted iron plates, whole and upright, facing the heroes, with a small round head like a helmet and one yellow glowing eye slit. Its iron shoulders touch both posts, and it holds one big flat hand up to stop everybody.",
+    "after": "The same stone gateway, empty and free. The same iron golem stands outside, close beside the near post, stiff and straight, one arm at its side and the other iron hand raised to its brow in a salute.",
+    "height": 2.0
+   }
+  }
+ },
+ "q298": {
+  "rooms": {
+   "Stone knee joint": {
+    "words": "A round stone chamber around the knee of a giant walking fortress. One gigantic, perfectly smooth ball of grey stone, as high as a house and shining with oil, sits at the back, held from above and below by two huge hollow stone cups. Golden-brown oil runs in slow streams over it and drips into channels in the wall. Bronze pipes, thick copper rings, a leaning ladder, giant oil cans and long-handled brushes stand around the curved walls.",
+    "light": "warm light from hanging iron lamps, soft gleams on the oily stone ball, brown shade behind it"
+   },
+   "Stone heart chamber": {
+    "words": "A dark vault as high as a church, with a gigantic heart of dark grey stone hanging in its middle, as big as a house. Eight thick iron chains hold it from the walls and the roof. Red light pulses out of a net of deep cracks in it, and thick stone pipes like blood vessels run from its top into the vault. Tall ribs of stone arch along the walls, with small rings and lines glowing red on them.",
+    "light": "deep red light glowing out of the cracks of the heart, black shade between the stone ribs"
+   }
+  },
+  "curios": {
+   "Box between gears": {
+    "title": "Two stone gear wheels on an iron stand with a box between their teeth, a little higher than a grown person.",
+    "before": "a sturdy black iron stand that carries two big upright gear wheels of grey stone with square teeth, side by side on two iron axles, a little higher than a person. Where the two wheels meet, a small iron box with a lock is jammed between their teeth, dented and tilted, and holds both of them fast, small cracks running through the nearest teeth.",
+    "after": "the same two stone gear wheels on the same iron stand, their teeth fitting neatly into each other, with thin curved lines of movement that show them turning, and no box between them.",
+    "height": 1.2
+   },
+   "Broken crystal gear": {
+    "title": "A cracked gear wheel of violet crystal on an iron axle, as high as a grown person.",
+    "before": "a big upright gear wheel, as high as a person, cut out of one single clear violet crystal with thick square teeth, sitting on a short, thick iron axle in a low black iron foot. White cracks run through it like lightning, one tooth is broken off, and it glitters inside.",
+    "after": "the same low black iron foot with the same short, thick iron axle in the same place, sticking out bare, with no wheel on it and no splinter of crystal.",
+    "height": 1.05
+   },
+   "Glowing rune door": {
+    "title": "A heavy stone door covered with red glowing signs, twice as high as a grown person.",
+    "before": "A thick frame of rough grey stone, one heavy post at the far end and one at the near end, with a stone beam on top. A massive slab door of dark stone is shut tight in it, covered all over with big, simple carved signs, rings, wedges and spirals, that all glow in an angry red, with red light shining out of the crack around the door.",
+    "after": "The same stone frame. The same slab door is swung wide open against the post at the far end, all its carved rings, wedges and spirals now glowing in a calm, soft blue, and the way through the frame is free.",
+    "height": 2.1
+   }
+  }
+ },
+ "q299": {
+  "rooms": {
+   "Doctor's waiting room": {
+    "words": "A shabby waiting room with peeling green wallpaper. A row of chairs stands along its back wall, all of different sizes: one tiny enough for a cat, two ordinary ones, a very high one and one giant stone seat with a cushion. A dead, brown plant droops in a pot in the corner, a crooked picture of a skeleton hangs above the chairs, dusty jars stand on a shelf, and a frosted glass door glows faintly at one side.",
+    "light": "sickly yellow light from one hanging lamp, a faint green glow through the glass door"
+   },
+   "Lightning roof room": {
+    "words": "The top room of a tower, its roof torn open to the sky. In the middle of the back a giant metal table hangs level on four heavy chains, with thick leather straps, and right above it stands a huge copper lightning rod with a big ball at its tip, blue sparks crawling down it. Tall glass coils, iron switches as big as doors, bundles of copper wire and jars with green liquid stand along the broken round walls.",
+    "light": "soft, dull, even daylight through the open roof, small cold blue sparks on the copper"
+   }
+  },
+  "curios": {
+   "Golem with square belly": {
+    "title": "A big patchwork golem asleep on a chair, a third higher than a grown person.",
+    "before": "a big, fat golem sewn together from patches of brown, grey and green cloth and leather with thick black thread, with a sack-like head and two eyes stitched shut, sitting asleep on a strong wooden chair, its big hands hanging down. Its round belly is stretched tight, and the four corners and the edges of a small square box press out clearly from inside under a rough seam.",
+    "after": "the same patchwork golem asleep on the same chair in the same pose, its belly soft and flat, with one neat, straight new seam of white thread down its middle, and nothing square pressing out.",
+    "height": 1.35
+   },
+   "Jar of swallowed coins": {
+    "title": "A big glass jar of green water with coins, waist-high to a grown person.",
+    "before": "a big, round glass jar with a cork lid, as high as a person's waist, full of cloudy green water with small bubbles. Its bottom third is filled with a heap of shining gold coins, with coloured buttons, red, blue and white, among them, and a few coins float slowly down through the water.",
+    "after": "the same glass jar in the same place, its cork lid leaning against it, empty of water, with only a small handful of red, blue and white buttons at its bottom and not one coin.",
+    "height": 0.75
+   },
+   "Fence of lightning": {
+    "title": "Two iron posts with a net of wires full of blue lightning, twice as high as a grown person.",
+    "before": "Two tall black iron posts on heavy feet, each with a big copper ball on its top, one at the far end and one at the near end. A net of thick copper wires is stretched between them from top to bottom, and dense blue and white lightning crackles all over it, jumping from wire to wire and from post to post, so that the whole way is one blazing blue wall.",
+    "after": "The same two iron posts with the same copper balls, dark and quiet. The copper wires are cut and hang down limp in loose ends close along each post, there is no lightning anywhere, and the way between the posts is wide open.",
+    "height": 2.0
+   }
+  }
+ },
+ "q300": {
+  "rooms": {
+   "Broken floating squares": {
+    "words": "The broken end of a gigantic chessboard in the middle of a black night sky full of white and blue stars. Behind the open white floor thick square slabs of black and white marble, each as big as a house floor, have come loose and float away at different heights and tilts, smaller and smaller, until they are only dots. A fallen black stone castle tower from the game drifts among them, with splinters of marble around it. The whole sky is painted solid.",
+    "light": "cool, even, pale light, a soft bluish shimmer on the floating marble"
+   },
+   "Black queen's court": {
+    "words": "A court of black stone at the end of a giant chessboard. A colossal chess queen of dark polished stone stands on a high round step at the back, with a slim waist, a carved robe and a tall spiked crown in which red light burns like fire. At each side of her stands one massive black castle tower with square battlements. Rows of black stone pawns, tall as houses, stand in the dimness behind.",
+    "light": "deep red light from the crown on the black stone, a faint, even, cool grey light everywhere else"
+   }
+  },
+  "curios": {
+   "Pawn with loose head": {
+    "title": "A white stone chess pawn with a crooked head, a little higher than a grown person.",
+    "before": "a giant chess pawn of smooth white stone, a little higher than a person, with a wide round foot, a slim body and a round ball as its head. The ball sits crooked, tipped far to one side, and in the open, hollow neck below it one sees the corner and the lock of a small iron box.",
+    "after": "the same white stone pawn in the same place without its head, the open top of its hollow neck dark and empty, the round white ball lying on the ground against its foot, and no box.",
+    "height": 1.2
+   },
+   "Cart of board paint": {
+    "title": "A handcart full of paint pots and long brushes, as high as a grown person with the brushes.",
+    "before": "a flat wooden handcart with two wheels and a wooden prop, so that it stands level. It is packed full of round tin pots, half of them with shining black paint and half with white paint, their rims dripping, and four long wide brushes stand upright among them, two with black bristles and two with white.",
+    "after": "the same wooden handcart in the same place, its flat top empty, without one pot or brush, with only splashes, rings and drips of black and white paint on its boards.",
+    "height": 1.1
+   },
+   "Row of black pawns": {
+    "title": "A row of five black stone chess pawns, a little higher than a grown person.",
+    "before": "Five giant chess pawns of polished black stone, each a little higher than a person, with wide round feet, slim bodies and round balls as heads, standing upright in one straight row from the far end to the near end, so close that their feet and shoulders touch and nobody can slip between them. Each has a pair of small, stern, red glowing eyes in its round head, looking at the heroes.",
+    "after": "Four of the same black pawns still stand in the row, two at the far end and two at the near end, with a gap between them that is wide enough to walk through. The middle pawn has stepped out of the row and stands in front of the two at the near end, close to them, its red eyes happy and a tiny golden crown on its head.",
+    "height": 1.15
+   }
+  }
+ }
+}

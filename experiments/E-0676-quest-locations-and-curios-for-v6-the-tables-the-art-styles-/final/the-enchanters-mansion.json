@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q078-r2",
+   "words": "The high entrance hall of a rich mansion. Two wide marble staircases sweep up in great curves from the left and from the right and meet at a gallery in the middle, a deep purple carpet flowing down each of them. Golden lamps shaped like open flowers stand on every second step, and tall portraits in golden frames, all in shadow, hang between white columns. Under the gallery, between the stairs, is a black double door with golden handles.",
+   "light": "warm golden light from the rows of lamps along both stairs, violet shade under the gallery"
   },
   {
    "name": "Hall of mirrors",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q078-r12",
+   "words": "A round white hall under a high dome, with one gigantic chandelier of purple crystal hanging in the middle on a chain as thick as a tree. It is as big as a ship, tier below tier of long pointed crystals, glowing from inside. Thin violet threads of light run out from it in all directions and through eight tall open doors around the wall. Between the doors stand golden columns and tall mirrors in which the crystals repeat.",
+   "light": "violet light from the great chandelier, sparkling in the mirrors, soft shade in the doorways"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Purple library",
     "Purple staircase hall"
    ],
-   "after": "The chest of the bust stands open like a cupboard, and there is nothing inside."
+   "after": "The chest of the bust stands open like a cupboard, and there is nothing inside.",
+   "picture": "q078-c1-1",
+   "words": {
+    "title": "A marble bust on a pillar, one and a half times as high as a grown person.",
+    "before": "a white marble bust of a proud man with a pointed beard and a high collar, his nose in the air, only head, shoulders and chest, on top of a square grey stone pillar. A long crack runs down the middle of his broad chest, open by a finger's width, and inside the dark hollow behind it one sees the front of a small locked box.",
+    "after": "the same marble bust on the same pillar, its chest swung open like the two doors of a little cupboard, and nothing inside but an empty dark hollow."
+   },
+   "height": 1.6
   },
   {
    "name": "Exiled noble",
@@ -253,7 +266,14 @@
     "Purple staircase hall",
     "Hall of mirrors"
    ],
-   "after": "Only the wooden block is left, with a deep hole in it."
+   "after": "Only the wooden block is left, with a deep hole in it.",
+   "picture": "q078-c1-2",
+   "words": {
+    "title": "A giant tuning fork upright in a wooden block, a little higher than a grown person.",
+    "before": "a tuning fork as tall as a person, two straight parallel prongs joined at the bottom into one short stem, all of white, softly glowing silver, stuck upright by its stem in a heavy square block of dark wood. Fine white rings of light spread around the tips of its two prongs, as if the metal trembles.",
+    "after": "only the same heavy block of dark wood in the same place, knee-high, with a deep round hole in the middle of its top, and no tuning fork."
+   },
+   "height": 1.3
   },
   {
    "name": "Locked wardrobe",
@@ -455,7 +475,15 @@
     "Purple staircase hall",
     "Gallery of crowns"
    ],
-   "after": "They stand to the left and right with a deep bow, and the double door is wide open."
+   "after": "They stand to the left and right with a deep bow, and the double door is wide open.",
+   "picture": "q078-w1",
+   "words": {
+    "people": "1",
+    "title": "A double door in its frame with two footmen before it, almost twice as high as a grown person.",
+    "before": "A tall white and golden double door, shut, in a heavy golden frame with one post at the far end and one post at the near end. Two tall, grown men with powdered white hair, purple tailcoats, white stockings and silver collars stand before it, their backs and flat hands pressed against its two wings to keep it shut, their eyes blank, facing the heroes.",
+    "after": "The same golden frame, both wings of the door swung wide open and folded back, and one looks straight through between the posts. The same two footmen with the same hair, purple tailcoats and silver collars stand beside it, one in front of the far post and one in front of the near post, each in a deep bow with one arm held out."
+   },
+   "height": 1.8
   }
  ]
 }

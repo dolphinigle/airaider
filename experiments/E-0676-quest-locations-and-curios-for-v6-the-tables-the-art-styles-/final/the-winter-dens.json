@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q343-r2",
+   "words": "A low, wide tunnel dug in brown earth, held up by thick, crooked logs and mammoth ribs. Heavy fur curtains hang in it one behind another, grey, white, reddish brown and spotted, all drawn aside and tied back with leather cords, so that one looks through five or six of them into a cosy, glowing room far at the back. Clay lamps stand in niches in the earth, and snowshoes, sledges and bundles of firewood lean on the walls.",
+   "light": "warm, golden lamplight, growing warmer towards the far room"
   },
   {
    "name": "Winter coat cave",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q343-r12",
+   "words": "A round cave whose walls and roof are lined with thick white furs. In the middle of the back lies the skull of a giant cave bear, as big as a house, its jaws wide open, and inside it, behind its long teeth, a great bed has been built, with red blankets, fur pillows and a carved wooden step in front. Small lamps burn in its eye holes, and spears, drums and strings of claws hang on both sides.",
+   "light": "soft, warm light from the lamps in the skull's eyes, white furs in cream shade"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Fur curtain tunnel",
     "Snow hole cave"
    ],
-   "after": "There is only a deep hole in the white lard."
+   "after": "There is only a deep hole in the white lard.",
+   "picture": "q343-c1-1",
+   "words": {
+    "title": "An open barrel of white lard, waist-high to a grown person.",
+    "before": "an open wooden barrel with dark iron hoops, as high as a person's waist, filled over its rim with firm, smooth, snow-white lard, heaped up like cream. The corner of a small iron box with a lock sticks up slantwise out of the middle of it, shiny with grease.",
+    "after": "the same barrel in the same place with the same white lard, a deep, square-cornered hole going down in its middle, and nothing in it."
+   },
+   "height": 0.7
   },
   {
    "name": "Singer in a cage",
@@ -301,7 +314,14 @@
     "Fur curtain tunnel",
     "Warm stove cave"
    ],
-   "after": "It sleeps on, and there is nothing on its spines but one brown leaf."
+   "after": "It sleeps on, and there is nothing on its spines but one brown leaf.",
+   "picture": "q343-c1-2",
+   "words": {
+    "title": "A hedgehog as big as a sheep, rolled up, hip-high to a grown person.",
+    "before": "a gigantic brown hedgehog, as big as a sheep, rolled up into a round ball of long spines, fast asleep, its small black nose, its shut eyes and its little paws just peeping out at the front. A thick golden necklace with a red stone is caught across the spines on its back.",
+    "after": "the same rolled-up hedgehog in the same place, still fast asleep, with nothing on its spines but one single brown, dry leaf."
+   },
+   "height": 0.65
   },
   {
    "name": "Giant dog basket",
@@ -453,7 +473,14 @@
     "Fur curtain tunnel",
     "Wall of winters"
    ],
-   "after": "He sits beside the doorway and pats his belly, and the way through is free."
+   "after": "He sits beside the doorway and pats his belly, and the way through is free.",
+   "picture": "q343-w1",
+   "words": {
+    "title": "A round log doorway with a big wolfkin man stuck in it, one and a half times as high as a grown person.",
+    "before": "A round doorway made of thick, bent logs, standing upright, held at its far end and at its near end by a stout post. A big, fat, jolly grown furry wolfkin man with a wolf's head and snout and thick grey fur all over, in a fur vest and brown trousers, whole and upright on his two feet, is stuck fast in it: his round belly fills the opening from side to side. He faces the heroes and stretches out both arms with a helpless grin.",
+    "after": "The same round log doorway, open and empty. The same man with the same wolf's face and grey fur sits on the ground close beside the near post and pats his round belly with both hands, laughing."
+   },
+   "height": 1.55
   }
  ]
 }

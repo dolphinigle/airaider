@@ -47,6 +47,9 @@ rooms:
   ground: Worn stone slabs
   cover: indoors
   holds: [fight, curio]
+  picture: q046-r9
+  words: "A long stone vault that has been plundered in a hurry. Its double iron doors at the back are burst inwards and hang crooked. A wide, jagged crack runs down the wall beside them and glows orange-red from deep inside. Tall wooden shelves have toppled against each other like cards, great iron-bound chests stand with their lids open, quite empty, and torn money bags, a broken pair of scales and a fallen stone griffin lie at the walls."
+  light: "dim, glowing orange light from the crack in the wall, the far corners of the vault black"
 - name: Black thorn garden
   concept: A palace garden overgrown with black thorn trees as high as houses, the tips of their thorns glowing red.
   ground: Dry black earth
@@ -62,6 +65,9 @@ rooms:
   ground: Wide palace paving
   cover: outdoors
   holds: [fight, boss]
+  picture: q046-r12
+  words: "A black palace with seven thin, crooked towers stands on one tall, narrow needle of rock, all alone in the middle of a wide round pit of fire, whose flames and red smoke rise behind a broad paved court. The towers have pointed roofs like thorns and tiny red windows, and a thin black stone bridge leads across to its gate. Toppled statues of kings and queens, carved of grey stone, lie along the court's low far wall."
+  light: "soft, smoky, even daylight, a red glow from the pit on the palace's foot"
 curios:
 - name: Cursed coins
   concept: A heap of gold coins on a small stone table, burning with cold green flames.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Street of fire cracks, Broken treasury]
   after: The stone thief still runs, but there is nothing under his arm.
+  picture: q046-c1-1
+  words: {title: "A stone statue of a running thief, as high as a grown person.", before: "a life-size grown man made entirely of rough grey stone, clothes and all: a hood, a mask over his eyes, a short cape flying behind him, caught in the middle of a running step on a flat stone base, looking back in fright. Under his stone arm he clamps a small real box of dark iron with a brass lock, the only thing on him that is not stone.", after: "the same grey stone thief on the same base in the same running step with the same frightened look, his bent arm now holding nothing, an empty gap between his arm and his side, and no box."}
 - name: Scholar at a tablet
   concept: A catfolk man with round glasses before a stone tablet with old signs, scratching his head and waving the squad over to help him.
   kind: person
@@ -129,6 +137,8 @@ curios:
   rooms: [Broken treasury, Three crooked towers]
   after: The stone hands are clenched into empty fists, and the crown is gone from the seat.
   classic: cursed throne
+  picture: q046-c1-2
+  words: {title: "A black throne with stone hands, half again as high as a grown person.", before: "a tall black stone throne with a pointed back carved with thorns and a red velvet seat. At the front end of each armrest a grey stone hand grows out of it, its fingers spread wide open and bent like claws, ready to grab. On the middle of the red seat lies a golden crown with rubies.", after: "the same black throne in the same place, the two grey stone hands on its armrests clenched into tight fists around nothing, and the red velvet seat empty, only a round dent in it where the crown lay."}
 - name: Burnt pharmacy cupboard
   concept: A tall scorched cupboard with dozens of small drawers, full of dried herbs, salves and bandages.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Sunken houses, Burning canal, Black thorn garden]
   after: The mouth stands wide open, and the way leads straight through it.
+  picture: q046-w1
+  words: {title: "A stone gateway filled by a giant demon face, almost twice as high as a grown person.", before: "A thick gateway of dark grey blocks, one pier at its far end and one at its near end, and filling it completely, carved of the same stone but alive, one giant demon face with short horns, bushy stone brows and glowing yellow eyes. Its huge mouth, as wide as a door and reaching down to the ground, is shut tight, its stone lips pressed together, and it scowls at the heroes.", after: "The same gateway with the same demon face, its brows raised and its yellow eyes squeezed up with laughter. Its mouth stands wide open, a tall doorway with a few blunt stone teeth along its top, its lower lip flat on the ground, and one looks straight through it to the other side."}

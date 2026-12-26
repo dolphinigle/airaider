@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q329-r2",
+   "words": "A high white sea cliff fills the back, and a broad stair is cut into it that climbs in zigzags from the foot to the top. Under each of its landings a giant stone fish with thick lips and round eyes holds up the stone on its back and tail. White stone bowls with sea-blue flowers stand at the bends, thin silver-green bushes grow in the cracks, and a small temple with columns shines on the top of the cliff.",
+   "light": "clear, mild sea daylight, soft blue shade under the landings"
   },
   {
    "name": "Wave column porch",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q329-r12",
+   "words": "A huge white hall, its whole back filled by one gigantic wave carved out of blue marble, which rises to the roof and curls over with a crest of white stone foam. Beneath the curl stands a wide white altar with a golden shell on it. Tall columns shaped like bundles of seaweed line both sides, silver fish are set into the walls, and bronze bowls with small blue flames stand before the columns.",
+   "light": "cool, watery light from high windows, blue flames mirrored in the polished marble"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Tide pool court",
     "White cliff stairs"
    ],
-   "after": "The dolphin still leaps out of its wave, with nothing on its nose."
+   "after": "The dolphin still leaps out of its wave, with nothing on its nose.",
+   "picture": "q329-c1-1",
+   "words": {
+    "title": "A marble dolphin leaping out of a stone wave, twice as high as a grown person.",
+    "before": "a white marble dolphin leaping straight up out of a low, curling stone wave, which is its foot and holds it by the tail, twice as high as a person, its nose pointing up at the sky. A small locked box with golden bands stands balanced exactly on the tip of its nose.",
+    "after": "the same marble dolphin leaping out of the same stone wave in the same way, the tip of its nose bare against the sky, with no box anywhere."
+   },
+   "height": 2.1
   },
   {
    "name": "Woman with rain cloud",
@@ -250,7 +263,14 @@
     "White cliff stairs",
     "Terrace of wind heads"
    ],
-   "after": "Only the thick palm stands there, with five smooth cuts where the fingers were."
+   "after": "Only the thick palm stands there, with five smooth cuts where the fingers were.",
+   "picture": "q329-c1-2",
+   "words": {
+    "title": "A giant bronze hand standing upright, higher than a grown person.",
+    "before": "a giant open hand cast in magic metal, taller than a person, standing upright on its thick wrist, the palm towards us and the five fingers stretched up. The metal shines deep blue like a polished sapphire, with tiny golden sparks deep inside it.",
+    "after": "the same giant blue hand on the same thick wrist in the same place, but only the broad palm is left: at its top and side are five flat, smooth, round, shining cuts where the four fingers and the thumb were."
+   },
+   "height": 1.35
   },
   {
    "name": "Table of offered fish",
@@ -451,7 +471,14 @@
     "Shell horn gallery",
     "Hall of thank-you oars"
    ],
-   "after": "The two sea horses have swung apart, and the way between them is open."
+   "after": "The two sea horses have swung apart, and the way between them is open.",
+   "picture": "q329-w1",
+   "words": {
+    "title": "A gate of two giant bronze sea horses, nearly twice as high as a grown person.",
+    "before": "Two giant sea horses of green-gold bronze stand face to face as the two wings of a gate, one hinged to a white stone pillar at the far end and one to a white stone pillar at the near end. Their bellies touch and their long tails are knotted tightly together in the middle, close above the ground, so that nobody can pass. A big, empty bronze shell bowl sits on top of the knot.",
+    "after": "The same two white stone pillars with the same two bronze sea horses swung apart like open wings, each still hanging on its own pillar, their tails untied and curled up neatly, the shell bowl on the curl of the near one. The way between the pillars is wide open."
+   },
+   "height": 1.85
   }
  ]
 }

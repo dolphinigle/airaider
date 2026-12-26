@@ -1,0 +1,313 @@
+{
+ "q061": {
+  "rooms": {
+   "Purple forest edge": {
+    "words": "The line where two forests meet. On the left stand straight, dark green firs in quiet rows; from the middle on, huge purple trees take over, their thick trunks twisted round and round like screws, their violet leaves hanging in heavy round clumps. One fir on the border is already half purple, and its top has begun to twist. Curled violet ferns, pale lilac mushrooms and smooth grey stones stand at the feet of the trunks.",
+    "light": "soft, even daylight, cool and green on the left, faintly violet among the twisted trees"
+   },
+   "Pit of roots": {
+    "words": "The black heart of a purple forest. Beyond a broad stretch of bare earth lies a huge round pit, wide as a town square, with violet light welling up out of it. Gigantic dark roots climb out of the pit on all sides and curl high into the air like the arms of an octopus, their undersides lit purple, their tips rolled up in spirals. Behind them stands a ring of old twisted trees, leaning in.",
+    "light": "dim, even daylight under heavy purple leaves, a violet glow rising from the pit onto the roots"
+   }
+  },
+  "curios": {
+   "Toad on a box": {
+    "title": "A toad as big as a cow, sitting on a small box, as high as a grown person.",
+    "before": "a fat, warty, dark green toad as big as a cow, with a dozen round yellow eyes scattered over its humped back, all wide open. It sits heavily on a small locked wooden box with iron bands, which sticks out from under its white belly between its two front feet, half squashed into view.",
+    "after": "the same toad in the same place, sitting flat on its belly with a blissful wide smile, every one of its yellow eyes half closed, and no box under it or beside it.",
+    "height": 1.0
+   },
+   "Purse tree": {
+    "title": "A small knotted tree without leaves, a little higher than a grown person.",
+    "before": "a small, knotted, leafless tree with a short dark purple trunk on spread roots. The ends of its crooked branches are curled up like fingers, and six fat leather purses in brown, red and green are held tightly in these curls, gold coins peeping out of their open tops.",
+    "after": "the same little leafless tree in the same place, all its curled twigs bare and empty, not one purse and not one coin on it.",
+    "height": 1.25
+   },
+   "Trees tied in a knot": {
+    "title": "Two thick trees whose trunks are tied together in one huge knot, twice as high as a grown person.",
+    "before": "Two thick purple trees, one rooted at the far end and one rooted at the near end. Their trunks bend towards each other like two thick ropes, and in the middle, at the height of a person, they are tied into one enormous, tight, bulging knot that reaches down to the ground. Above the knot their two crowns of violet leaves stick out. There is no gap anywhere between them.",
+    "after": "The same two purple trees with the same violet crowns, the one still rooted at the far end and the other at the near end. Both trunks now stand up straight beside each other without touching, a few creases in their bark where the knot was, and between them is a clear gap, wide enough for a person to walk through.",
+    "height": 2.0
+   }
+  }
+ },
+ "q062": {
+  "rooms": {
+   "Empty eye cave": {
+    "words": "The inside of a cave as round and smooth as a hollow ball, worn out of cream-white stone, where a giant eye once sat. One great round opening fills the middle of its back wall like a window without glass, framed by a wide ring of blue and grey streaked stone, and through it stand far, crooked grey peaks. Thin rose-coloured veins of stone branch over the curved walls and ceiling.",
+    "light": "soft, pale daylight coming in through the round opening, the curved walls in pearly shade"
+   },
+   "Eye of the mountain": {
+    "words": "The broad black top of a mountain, and set upright into it one gigantic living eye, as wide as a lake, staring straight out of the picture. Its iris is a ring of amber and green streaks around a deep black pupil, its white is wet and shining, with fine red veins. Thick folds of dark rock form its lids, and crooked black peaks lean in on both sides like huge lashes.",
+    "light": "soft, cool, even daylight, a wet shine on the great eye, grey shade in the folds of rock"
+   }
+  },
+  "curios": {
+   "Box under an eyelid": {
+    "title": "A round boulder with one big eyelid, as high as a grown person's chest.",
+    "before": "a round grey boulder, as high as a person's chest, with one single big eyelid in the middle of its front, shut tight, thick and wrinkled, with a row of long black lashes. Between the lashes the corner of a small iron-bound wooden box peeps out, stuck fast under the lid.",
+    "after": "the same round boulder in the same place, its one eyelid now wide open over a big, round, grey eye, a little wet, with one tear below it, and no box anywhere.",
+    "height": 0.75
+   },
+   "Silver goat": {
+    "title": "A mountain goat with a silver fleece, as high as a grown person with its horns.",
+    "before": "a sturdy mountain goat with six yellow eyes, three on each side of its face, and two short curved black horns. A thick, long, curly fleece of pure shining silver covers it from its neck to its knees, so heavy that the locks nearly touch the ground.",
+    "after": "the same goat with the same six eyes and black horns, standing in the same place, shorn all over down to its smooth pink skin, thin and much slimmer, its head held high, looking deeply offended.",
+    "height": 1.0
+   },
+   "Gate with an eye": {
+    "title": "A stone gate with a living eye above its two doors, twice as high as a grown person.",
+    "before": "Two thick, square grey stone posts, one at the far end and one at the near end, with a heavy stone beam lying across their tops. Two tall stone doors between the posts are shut tight. In the middle of the beam sits one big living eye, as large as a cart wheel, swollen, red-rimmed and watering, glaring angrily at the heroes from under a heavy stone brow.",
+    "after": "The same two posts and the same beam. Both stone doors are swung wide open, each folded back against its own post, and the whole way between them is free. The same eye in the beam is now clear and white with a calm blue iris, its lids curved in a friendly smile.",
+    "height": 2.0
+   }
+  }
+ },
+ "q063": {
+  "rooms": {
+   "Throat tunnel": {
+    "words": "A long, narrow tunnel that runs straight away into the depth, made of thick, smooth, dark red rings of muscle, one behind another, like the inside of a giant hose, each ring a little smaller and darker than the one before. Swallowed things are caught in the folds at the sides: a broken oar, a ship's lantern still burning, a tangle of fishing net with cork floats, a cracked barrel. At the far end glows a faint pink light.",
+    "light": "dim, warm red light from the depth of the tunnel and a small yellow glow from the swallowed lantern"
+   },
+   "Heart cave": {
+    "words": "A vast, dark, vaulted cave inside a monster. In its middle hangs the monster's giant heart, as big as a house, smooth and dark red, glowing from within like a coal. Veins as thick as towers grow from it up into the roof and down behind the floor, a slow red light running through them. High pale ribs curve up along the walls like the pillars of a hall, and in the shade between them hang thin curtains of skin.",
+    "light": "a deep red glow from the great heart and its veins, the ribs edged with red, the corners nearly black"
+   }
+  },
+  "curios": {
+   "Box on a giant's fork": {
+    "title": "A giant's iron fork, stuck upright in a huge round cheese, twice as high as a grown person.",
+    "before": "a giant's plain iron table fork, its handle stuck deep and upright in a huge half-eaten round yellow cheese, its four long prongs pointing straight up. A small iron box is spiked on the tip of one prong and sits up there crooked, the point sticking out through it.",
+    "after": "the same iron fork standing upright in the same half-eaten yellow cheese, its four long prongs empty from top to bottom, one of them a little bent.",
+    "height": 2.0
+   },
+   "Priest who feeds monster": {
+    "title": "A catkin man in a red robe beside a wooden mermaid.",
+    "before": "a grown, thin catkin man with a cat's face, short grey fur and long whiskers, in a wet, slimy dark red priest's robe, sitting beside a ship's carved wooden mermaid with yellow painted hair, which stands upright on its broken base. A wooden bucket of fish stands between his knees, and he tosses a silver fish into the air with a loving, dreamy smile.",
+    "after": "the same man with the same cat's face, grey fur and red robe, sitting tied to the same wooden mermaid, thick rope wound around his chest and hers, his wrists bound in front of him, his cheek pressed against her wooden cheek, with a sour look and one fish lying in his lap. The bucket stands beside him."
+   },
+   "Closed throat": {
+    "title": "A thick ring of red muscle between two giant ribs, one and a half times as high as a grown person.",
+    "before": "Two pale, thick, curved giant ribs standing upright, one at the far end and one at the near end. Between them stretches a thick, smooth, dark red wall of muscle, drawn together in the middle into one tight round pucker with deep folds running out from it on all sides, exactly like the neck of a sack pulled shut with a string. It reaches from rib to rib and from the ground to their tops.",
+    "after": "The same two ribs with the same red muscle, now stretched wide open into one big round ring, higher than a person, through which one looks straight. Two strong wooden beams stand upright inside the ring and hold its top edge up.",
+    "height": 1.7
+   }
+  }
+ },
+ "q064": {
+  "rooms": {
+   "Wreckers' beach": {
+    "words": "A high, crooked tower of grey driftwood, tied together with ropes, stands on a black beach, a big iron lantern with a yellow flame hanging at its top to lure ships onto the rocks. Around it stick up what is left of those ships: two broken masts with rags of sail, a row of dark curved ribs, a split hull half sunk in the sand, barrels and a rusty anchor. Behind them grey waves break white over sharp black rocks.",
+    "light": "soft, grey, even daylight from the sea, one small yellow flame on the tower"
+   },
+   "Kraken's nest": {
+    "words": "The deepest bottom of a gigantic whirlpool. A high, wall-like curve of dark green water spins around the whole back of the place. In front of it the kraken has piled up dozens of broken ships into one huge round nest, hulls, masts, keels and torn sails woven through each other like twigs, open at the front, with treasure chests, anchors and a golden ship's figure caught in it. Black rocks hung with seaweed stand at both sides.",
+    "light": "soft, greenish daylight from far above, white glints on the spinning water"
+   }
+  },
+  "curios": {
+   "Diving bell with a box": {
+    "title": "A small bronze diving bell, a little higher than a grown person.",
+    "before": "a small, rounded bronze diving bell standing on a flat iron ring, green with age, a thick chain loop on its top. A narrow rounded hatch in its front is shut with big rusty screws and a rusty wheel, and through the round window of thick glass in the hatch one sees a small locked box on a wooden bench inside.",
+    "after": "the same bronze diving bell in the same place, its hatch swung wide open on its hinges, so that one looks in at the wooden bench, which is empty.",
+    "height": 1.2
+   },
+   "Kraken ink": {
+    "title": "A small dead kraken over a rock with a tub below it, as high as a grown person's chest.",
+    "before": "a plump dark violet kraken, no longer than a rowing boat, lying limp over the top of a round black rock, its eyes shut, its eight arms hanging down over the stone. Shimmering ink, violet with swirls of gold, drips from it into a wooden tub that stands against the foot of the rock and is full to the rim.",
+    "after": "the same kraken lying over the same rock, now pale grey and flat like an empty sack, and the same wooden tub against the foot of the rock, clean and empty.",
+    "height": 0.8
+   },
+   "Front of a wrecked ship": {
+    "title": "The broken front half of a small wooden ship, almost twice as high as a grown person.",
+    "before": "The broken-off front half of a small wooden ship, its pointed bow with a short stump of bowsprit at its near end, its torn, splintered planks at its far end. It stands upright on its keel, heeled over a little, its dark side planks closed from end to end like a wall and overgrown with white shells, barnacles and green weed.",
+    "after": "The same ship's front with the same bow at the near end and the same splintered planks at the far end. In the middle of its side there is now a big rough hole down to the ground, higher than a person, cut clean through both sides of the hull, so that one looks straight through. The broken planks lie in a small heap against the bow.",
+    "height": 1.85
+   }
+  }
+ },
+ "q065": {
+  "rooms": {
+   "Scorched desert road": {
+    "words": "A desert burnt black, its dunes turned to dull glassy waves, with a straight road marked by small charred stones that runs away to the horizon in the middle. Charred wooden signposts lean on both sides of it, their blank arms pointing everywhere, and beside them stand the skeleton of a burnt wagon and a few trees burnt to black stumps. Very far behind, where the road ends, a purple glow lies over the horizon.",
+    "light": "soft, dull, even daylight, a faint purple glow low on the horizon"
+   },
+   "Heart of the crater": {
+    "words": "The bottom of a gigantic crater, with steep walls of burnt, layered brown and black earth curving around the whole back. In the middle stands the thing that fell from the sky: one jagged rock as high as a tower, black outside and full of round holes like a sponge, a strong purple glow coming out of every hole. Purple crystals have sprouted around its foot, and the earth near it has cracked into glowing lines.",
+    "light": "soft, even daylight on the crater walls, a purple glow from the holes of the great rock"
+   }
+  },
+  "curios": {
+   "Magnetic rock": {
+    "title": "A black rock with iron things stuck to it, as high as a grown person.",
+    "before": "a rough, upright black rock as tall as a person, with a dull metal shine. Three swords, two iron pots, a frying pan and a handful of horseshoes cling flat to its sides at odd angles, as if glued on, and in the middle of its front a small locked iron box is stuck to it just as tightly.",
+    "after": "the same black rock in the same place with the same swords, pots, frying pan and horseshoes clinging to it, and only bare black stone in the middle of its front where the box was.",
+    "height": 1.05
+   },
+   "Melted gold coins": {
+    "title": "A stone market table with a lump of gold on it, as high as a grown person's waist.",
+    "before": "a plain, heavy market table of yellowish stone, a thick slab on two stone feet. On top of it lies a big heap of gold coins that the heat has melted together into one shining lump, single coins still to be seen at its edges, with frozen golden drips running down over the front of the slab.",
+    "after": "the same stone table in the same place, bare and empty, with a big black burn mark on its top where the gold was and thin black streaks down its front.",
+    "height": 0.7
+   },
+   "Bone gate": {
+    "title": "A high double gate of giant bones, twice as high as a grown person.",
+    "before": "Two thick posts made of giant leg bones, one at the far end and one at the near end, each with a big horned beast's skull on top. Between them hang two high gate wings of long white bones, lashed side by side. The wings are shut, and dozens of brown leather straps are wound across the middle from one wing to the other, buckled and knotted over each other.",
+    "after": "The same two posts with the same skulls. Both wings of bones stand wide open, each folded back against its own post, short cut leather straps hanging from their inner edges, and nothing bars the gap between the posts any more.",
+    "height": 2.0
+   }
+  }
+ },
+ "q066": {
+  "rooms": {
+   "Edge of the crack": {
+    "words": "The end of a city of black stone, where the earth has split. Behind a very broad black stone floor a bottomless crack runs through the whole back of the picture, and beyond it the other half of the city stands far away, with cut-off halls and leaning towers. Giant chains, carved out of stone, each link as big as a house, are stretched across from huge iron-black pillars on both sides, sagging over the dark.",
+    "light": "soft, grey, even daylight on the stone chains, the crack behind them black"
+   },
+   "Temple of the deep hole": {
+    "words": "The inside of a round temple of polished black stone. Where an altar should stand, a wide, perfectly round hole opens far back in the floor, and green light and thin mist rise out of it in a tall pale column up to the domed roof. A ring of tall black pillars, shaped like bundles of ropes, surrounds it, with narrow empty niches between them, and flat bowls of dark green stone stand on its rim.",
+    "light": "dim green light rising out of the hole, the pillars edged with green, the dome in darkness"
+   }
+  },
+  "curios": {
+   "Tower of blocks": {
+    "title": "A crooked tower of loose black stone blocks, twice as high as a grown person.",
+    "before": "a crooked, leaning tower of loose, square black stone blocks, stacked one on another without mortar, some sticking out, some turned askew, twice as high as a person. In its middle, just where one block should be, a small locked iron-bound box is wedged in and carries the whole upper half.",
+    "after": "the same crooked tower of black blocks, still standing in the same place, with a square empty hole in its middle where the box was, the blocks around the hole holding each other up.",
+    "height": 2.0
+   },
+   "Woman afraid to sleep": {
+    "title": "A dragonkin woman on a travel pack.",
+    "before": "a grown dragonkin woman with a woman's face, two short curved dark horns, messy red hair and a dark green scaly tail, in a brown explorer's jacket, trousers and laced boots, sitting on her big travel pack. She is pale, with dark rings under her eyes, and props her tired eyes wide open with two little wooden matches, looking frightened.",
+    "after": "the same woman with the same face, horns, red hair and clothes, standing in front of her pack, stretching both arms high and laughing, her eyes clear and rested, the two little matches lying at her feet."
+   },
+   "Magic seal": {
+    "title": "A round stone door between two posts with a glowing star before it, almost twice as high as a grown person.",
+    "before": "Two square black stone posts, one at the far end and one at the near end, joined at the top by a thick stone arch. A big round door of dark grey stone fills the whole space between them, covered in rings of carved spirals. A large six-pointed star of thin green light is spread flat over the door, its points touching the posts, the arch and the ground, and holds it shut.",
+    "after": "The same two posts with the same arch. The round stone door stands wide open, swung back on its hinge against the far post, the green star is gone without a trace, and the gateway between the posts stands empty and open.",
+    "height": 1.9
+   }
+  }
+ },
+ "q067": {
+  "rooms": {
+   "Boat builder's yard": {
+    "words": "A boat builder's yard on a grey shore. Three half-built boats stand on wooden props one behind the other, only their keels and pale curved ribs, like the skeletons of whales, the nearest as high as a house. Between them black tar kettles hang on iron tripods, stacks of long curved boards lie on trestles, and a crooked shed with nets, saws and planes on its walls closes the yard. Behind it lie dark roofs and a dull green sea.",
+    "light": "soft, grey, even daylight, a little greenish from the sea"
+   },
+   "Deep ones' reef": {
+    "words": "A wild black reef in the open sea. Wide golden steps, wet and grown over with barnacles, climb up the middle of it to its top, where a high throne stands, built of giant pink and white shells and branches of coral. Golden idols of fat fish with staring eyes sit along both sides of the steps, some leaning, some with seaweed on their heads. Black jagged rocks rise around them, and green waves break in white spray behind.",
+    "light": "soft, cool, even daylight, a dull gleam on the wet gold"
+   }
+  },
+  "curios": {
+   "Old harbour buoy": {
+    "title": "A rusty iron harbour buoy with a bell, one and a half times as high as a grown person.",
+    "before": "a big, round-bellied iron harbour buoy, red with rust and with patches of old white paint, standing on its flat bottom. On top of it rises a narrow cage of iron bars with a small barred door, a small locked box shut up behind the bars, and above the cage hangs a bronze bell under a little iron cap.",
+    "after": "the same rusty buoy in the same place with the same bell on top, the little barred door of its cage hanging wide open, and nothing inside the cage.",
+    "height": 1.5
+   },
+   "Fisherman with scales": {
+    "title": "A fisherman on a crate.",
+    "before": "a handsome grown man with short brown hair and a trimmed beard, in a long yellow raincoat and high boots, sitting on a wooden fish crate. One sleeve is pushed up to his shoulder, and he holds that bare arm out in front of him, covered from wrist to elbow with shining green fish scales, and stares at it in horror.",
+    "after": "the same man with the same face, beard and yellow raincoat, sitting on the same crate, holding up his bare arm with clean, smooth skin and laughing with joy, a little heap of shining green scales at his feet."
+   },
+   "Wall of nets": {
+    "title": "A thick wall of old fishing nets between two posts, almost twice as high as a grown person.",
+    "before": "Two tall, dark, weathered ship's timbers standing upright, one at the far end and one at the near end, with a thick rope stretched tight between their tops. Dozens of old brown and green fishing nets hang from the rope down to the ground, layer over layer, wet, slimy and tangled, with cork floats, weed and a few starfish in them, so thick that nothing can be seen through them.",
+    "after": "The same two timbers. The nets are torn apart in the middle, and a wide, clear gap goes from the top down to the ground; the rest hangs in wet rags from the far timber and from the near timber, bunched up close against the wood.",
+    "height": 1.9
+   }
+  }
+ },
+ "q068": {
+  "rooms": {
+   "Broken east wing": {
+    "words": "A great hall in an old asylum, split open from the floor to the roof. One gigantic purple tentacle, thicker than an oak, with pale round suckers, has burst up through the back of the hall, bends once under the vault and goes out through a huge ragged hole in the roof. Tall barred windows hang crooked in the cracked white walls, iron beds are pushed into heaps at both sides, and a broken staircase ends in the air.",
+    "light": "soft, pale daylight falling through the broken roof, cool green shade along the walls"
+   }
+  },
+  "curios": {
+   "Box in a wheelchair": {
+    "title": "An old wheelchair with a small box strapped into it, as high as a grown person's chest.",
+    "before": "an old wheelchair with a high wicker back, two big spoked wheels and worn wooden armrests. On its seat stands a small locked iron box, strapped in as tightly as a patient with three broad brown leather belts, one above the other, each with a big buckle and a little padlock.",
+    "after": "the same old wheelchair in the same place, its seat empty, the three leather belts hanging open and loose down both its sides.",
+    "height": 0.85
+   },
+   "Man without a memory": {
+    "title": "An elf man on a stool with a sword.",
+    "before": "a handsome grown elf man with long black hair and pointed ears, a clean white bandage around his forehead, in a long plain grey patient's shirt and grey trousers, sitting on a low wooden stool. A fine sword with a golden crest on its hilt lies across his knees, and he bends over it, one hand at his chin, puzzled and lost.",
+    "after": "the same man with the same face, hair, bandage and grey clothes, sitting up straight on the same stool with a proud smile, holding the same sword high above his head."
+   },
+   "Gate full of tentacles": {
+    "title": "An iron gate between two brick posts, wrapped in tentacles, almost twice as high as a grown person.",
+    "before": "Two square posts of dark red brick, each with a stone ball on top, one at the far end and one at the near end. A high double gate of black iron bars hangs between them, shut. Thick, shiny violet tentacles with pale suckers grow up out of the ground at the foot of the gate, wind in and out between all the bars and are knotted around the place where the two wings meet.",
+    "after": "The same two brick posts. Both wings of the iron gate stand wide open, each folded back against its own post, their black bars clean and bare, with no tentacle anywhere, and one looks straight through between the posts.",
+    "height": 1.9
+   }
+  }
+ },
+ "q069": {
+  "rooms": {
+   "Bookshelf cliffs": {
+    "words": "Two endless walls of dark wooden bookshelves, facing each other like the cliffs of a gorge, run away into the depth of the picture and rise out of sight, packed with thousands of old books. Long thin ladders lean on them at every height, narrow bridges with rope rails cross from one to the other, and little green-shaded lamps shine at every shelf. In front of the gorge runs a carved wooden railing, behind a broad gallery floor.",
+    "light": "warm light from hundreds of small green and golden lamps, deep darkness between the shelves above and below"
+   },
+   "House-sized black book": {
+    "words": "A round, dark hall with one open book as big as a house. It lies on a massive black stone stand at the back, its two thick halves of cream-white pages rising like hills, its black leather cover studded with iron. Violet light pours up out of the pages, and a few loose pages float in it. Tall narrow niches with chained smaller books ring the walls, thick iron chains run from the great book's corners to the floor.",
+    "light": "violet light pouring from the open pages, the walls and chains edged with violet, the roof dark"
+   }
+  },
+  "curios": {
+   "Cabinet of little drawers": {
+    "title": "A tall wooden cabinet with a hundred little drawers, one and a half times as high as a grown person.",
+    "before": "a tall, dark wooden cabinet on four short feet, its whole front made of a hundred little square drawers with round brass knobs, row above row. In the middle, where one drawer should be, a small locked iron box sits instead, a tight fit, its grey front and its lock plainly different from the wood around it.",
+    "after": "the same tall cabinet with the same little drawers in the same place, three of them pulled out a little, and in the middle, where the box was, only a square, dark, empty hole.",
+    "height": 1.5
+   },
+   "Paper tree": {
+    "title": "A small white tree on a heap of old books, a little higher than a grown person.",
+    "before": "a small tree with a slim, snow-white trunk growing out of the top of a low heap of old brown books. Its leaves are golden sheets of paper, dozens of them, each covered with fine glowing wavy lines, hanging from all its white branches like autumn foliage.",
+    "after": "the same small white tree on the same heap of old books, its white branches completely bare, not one golden sheet left on it.",
+    "height": 1.3
+   },
+   "Secret bookshelf door": {
+    "title": "A tall bookshelf between two pillars, almost twice as high as a grown person.",
+    "before": "Two square dark wooden pillars, one at the far end and one at the near end, with a heavy cornice across their tops. Between them stands one tall bookshelf that fills the whole way like a wall, all its boards packed with old books, grey with dust and cobwebs. Only one red book in the middle is clean and shining.",
+    "after": "The same two pillars with the same cornice. The whole bookshelf has swung open like a door, hinged on the far pillar and folded back against it, still full of its grey, dusty books, with the red book sticking halfway out. The way between the pillars is free and one looks straight through it.",
+    "height": 1.9
+   }
+  }
+ },
+ "q070": {
+  "rooms": {
+   "Landing rock": {
+    "words": "A flat island of grey rock in the middle of a starry sky. At its back a broken pier leads out into nothing, with two leaning mooring pillars and a rusted chain, and at the sides stand rough grey crags with small blue crystals in them. All around, instead of a normal sky, there is deep blue-black space full of clear white stars, in which other rocky islands float far behind, one with a tiny ruined tower. The whole sky is painted solid.",
+    "light": "cool, even starlight, pale blue on the edges of the rock"
+   },
+   "Black hole": {
+    "words": "The last island before the end of the world. The whole back of the picture is black space with a few stars, and in its middle stands one vast black hole, perfectly round and darker than everything, with a blazing orange and golden ring of fire turning around it. Tentacles as long as rivers reach out of the blackness in great slow curves. At the back of the island stand jagged black rocks. The whole sky is painted solid.",
+    "light": "even, deep orange light from the ring of fire on the edges of the rocks, everything else in blue-black shade"
+   }
+  },
+  "curios": {
+   "Fallen comet": {
+    "title": "A lump of blue ice with a frozen tail, as high as a grown person.",
+    "before": "a big round lump of clear blue ice, chest-high, lying firmly on its flat underside, with a long frozen tail of pointed icicles that sweeps back and up from it, as if it were still flying. Deep inside the clear round lump one sees a small locked wooden box, frozen in.",
+    "after": "the same round lump of blue ice with the same tail of icicles in the same place, a deep, dark hole hacked into the middle of its front, empty inside, and a few splinters of ice stuck to its rim.",
+    "height": 1.0
+   },
+   "Knight from another age": {
+    "title": "A woman in golden armour on a stone.",
+    "before": "a grown, strong woman with a proud face and long silver-blond hair in a braid, in old-fashioned golden plate armour with a high collar and round shoulder pieces, sitting on a low grey stone, her sword leaning beside her. Thick, glittering grey star dust covers her shoulders and lap. She looks lost and lonely and raises one hand in a shy greeting.",
+    "after": "the same woman with the same face, braid and golden armour, sitting up straight on the same stone and laughing heartily, her armour wiped clean and gleaming, her sword over her shoulder, the last star dust around the foot of the stone."
+   },
+   "Broken portal stone": {
+    "title": "A tall stone portal closed by black glass, almost twice as high as a grown person.",
+    "before": "Two broad grey stone posts, one at the far end and one at the near end, joined by a thick stone lintel, all covered with carved spirals. The whole opening between them is shut by a smooth, solid wall of black glass. Three pieces have broken out of the stone frame, leaving three jagged notches, and the three broken pieces lie together against the foot of the near post.",
+    "after": "The same stone portal with the same posts and lintel, whole again, all three pieces fitted back into their notches, thin blue lines glowing in the cracks. The black glass is gone, and the wide open middle shines with soft, clear blue light, free to walk through.",
+    "height": 1.9
+   }
+  }
+ }
+}

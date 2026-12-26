@@ -33,6 +33,9 @@ rooms:
   ground: Short soft grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q271-r6
+  words: "A round, sheltered hollow in a bamboo forest, with a big smooth grey rock at its back, worn down in the middle into a shiny slide. Broad, flattened beds of dry bamboo leaves lie around its foot, among dozens of chewed bamboo stumps and piles of peeled green stalks. A little spring trickles into a stone basin at one side, and behind it all the bamboo stands close, tall green trunks one behind the other, with bending leafy tops."
+  light: "soft, even, green daylight through the bamboo leaves"
 - name: Low bamboo tunnel
   concept: A long dark tunnel of bent bamboos that have grown together overhead, with a few small yellow lanterns along it.
   ground: Dry brown leaves
@@ -63,6 +66,9 @@ rooms:
   ground: Polished stone slabs
   cover: outdoors
   holds: [fight, boss]
+  picture: q271-r12
+  words: "A graceful house of two storeys in the depth of a bamboo forest, with curved roofs of shining green tiles, dark red pillars and golden lattice windows on both floors. Long yellow silk banners without any signs hang down from the upper balcony to the ground. Three low marble steps lead up to its open middle door, bronze incense burners and pots with white orchids stand beside them, and tall bamboo closes in all around and leans over the roofs."
+  light: "soft, even daylight in the green forest, a gentle golden glow behind the lattice windows"
 curios:
 - name: Masterless swordsman
   concept: A handsome man in a worn robe and wide straw hat, kneeling and holding out his two swords to the squad with a hopeful look.
@@ -92,6 +98,8 @@ curios:
   holds: [gold]
   rooms: [Bamboo gate road, Teahouse garden]
   after: The umbrella has a big hole in its middle, and there is not one coin left in it.
+  picture: q271-c1-1
+  words: {title: "An upside-down paper umbrella full of coins on a bamboo stand, a little higher than a grown person.", before: "a big open umbrella of red oiled paper with bamboo ribs, turned upside down like a wide bowl, its handle pointing up out of the middle. It rests in a stand of three crossed bamboo poles tied together with cord, a little higher than a person in all, and it is heaped full of shining gold coins.", after: "the same upside-down red umbrella in the same bamboo stand, tilted a little towards us, with a big hole with ragged paper edges in its middle beside the handle, and not one coin in it."}
 - name: Panda with a box
   concept: A fat panda sitting on its bottom and hugging a small locked box like a pillow.
   kind: animal
@@ -101,6 +109,8 @@ curios:
   holds: [loot box]
   rooms: ["Pandas' hollow", "Bamboo cutters' yard"]
   after: It sits there hugging and chewing a bundle of green bamboo, and the box is gone.
+  picture: q271-c1-2
+  words: {title: "A fat panda hugging a box, as high as a grown person.", before: "a very fat, big, fully grown black and white panda, sitting on its bottom with its hind legs stretched out, as high as a person. It hugs a small locked wooden box with iron corners tightly to its white belly with both black arms, its cheek laid on the lid like on a pillow.", after: "the same panda sitting in the same place in the same way, hugging a thick bundle of green bamboo in both arms and chewing one of the stalks happily, and no box."}
 - name: Hundred-year flower
   concept: An old grey bamboo with one huge, softly glowing white flower, which opens only once in a hundred years.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: ["Pandas' hollow", Three-bridge brook, Green bamboo path]
   after: The trunks lie in two heaps, left and right, with a clear path between them.
+  picture: q271-w1
+  words: {title: "A tangle of broken bamboo trunks, one and a half times as high as a grown person.", before: "Dozens of thick, broken green bamboo trunks, fallen criss-cross over each other from the far end to the near end, one and a half times as high as a person. Their splintered pale ends and leafy twigs stick out on all sides, and they are locked together like a giant bird's nest, without any gap to climb through.", after: "The same bamboo trunks in two heaps on the same line, one piled up at the far end and one at the near end, and between the two heaps a clear, empty gap, wide enough to walk through."}

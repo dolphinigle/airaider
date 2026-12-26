@@ -82,7 +82,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q249-r8",
+   "words": "A bare, high room of rough black stone without windows. One thin ray of white light falls slantwise through a crack in the roof and makes a small bright spot on the back wall. Below the spot a plain black stone bench is cut into the wall, worn hollow in its middle, iron rings hang in a row at both sides, and hundreds of short scratched strokes cover the stones. A low, heavy iron door is shut in one corner.",
+   "light": "one thin white ray, everything else in a soft dark grey in which the stones can still be seen"
   },
   {
    "name": "Cellar of sunlight jars",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q249-r12",
+   "words": "A gigantic round hall under a stone dome, with a round hole in its very top. Through it one beam of golden sunlight, as thick as a tower, falls down through the dark onto a round altar of white marble at the back of the hall. A ring of tall dark columns stands around the wall, with golden statues of robed judges in the niches between them, and square hollows climb up the inside of the dome into the dark.",
+   "light": "one thick beam of golden sunlight in a dark hall, soft reflected light on the nearest columns"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Golden washing court",
     "Porch of sandals"
    ],
-   "after": "The belly of the bronze urn hangs open, and it is empty."
+   "after": "The belly of the bronze urn hangs open, and it is empty.",
+   "picture": "q249-c1-1",
+   "words": {
+    "title": "A bronze urn with a lion's head, chest-high to a grown person.",
+    "before": "a fat bronze urn on three short bronze feet, as high as a person's chest, with a domed lid and a bronze lion's head on its front, from whose mouth one drop of water hangs. Above the lion's head is a narrow slot, stuffed so full that a whole row of gold coins sticks out of it. A round plate with small screws closes the belly below.",
+    "after": "the same bronze urn in the same place with the same lion's head. The round plate hangs open on its hinge, one looks into the dark, empty belly, the slot above is empty too, and there is not one coin anywhere."
+   },
+   "height": 0.9
   },
   {
    "name": "Marble judge with scales",
@@ -175,7 +188,14 @@
     "Hall of pillars",
     "Dark punishment room"
    ],
-   "after": "A plain stone lies in each pan of the scales, and the box is gone."
+   "after": "A plain stone lies in each pan of the scales, and the box is gone.",
+   "picture": "q249-c1-2",
+   "words": {
+    "title": "A white marble statue of a blindfolded woman with golden scales, half as high again as a grown person.",
+    "before": "a white marble statue of a grown woman in a long carved robe, all of plain white stone, with a stone cloth over her eyes, standing on a square marble base. In her outstretched stone hand she holds golden scales with two round pans on thin chains. In one pan lies a small iron-bound treasure box, in the other a round grey stone, and the two pans hang exactly level.",
+    "after": "the same marble statue on the same base with the same golden scales, the two pans still exactly level, but now a plain round grey stone lies in each of them, and no box."
+   },
+   "height": 1.5
   },
   {
    "name": "Warrior with blank eyes",
@@ -455,7 +475,14 @@
     "Dark punishment room",
     "Striped corridor"
    ],
-   "after": "The golden sun has parted down the middle, and its two halves stand wide open."
+   "after": "The golden sun has parted down the middle, and its two halves stand wide open.",
+   "picture": "q249-w1",
+   "words": {
+    "title": "A stone doorway closed by a big golden sun, twice as high as a grown person.",
+    "before": "A massive doorway of grey stone, with a thick post at its far end, a thick post at its near end and a stone beam across the top. One huge, flat, round golden sun with a calm face and short pointed rays fills it completely, dull and dark, its rays set into the stone all around. A thin line runs down through the middle of its face.",
+    "after": "The same stone doorway. The golden sun now shines and has parted down its middle into two halves, which stand wide open like the wings of a gate, one half with half of the face at the far post and the other half at the near post, and one can walk through between them."
+   },
+   "height": 2.0
   }
  ]
 }

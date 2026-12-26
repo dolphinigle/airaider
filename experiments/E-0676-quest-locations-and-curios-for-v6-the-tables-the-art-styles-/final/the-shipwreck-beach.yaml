@@ -34,6 +34,9 @@ rooms:
   ground: Shining wet sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q154-r6
+  words: "A flat, wet shore, and behind it dozens of giant rusty anchors stand crooked in the sand, each taller than a house, orange-brown and flaking, with wet green seaweed hanging from their arms like torn sleeves. Thick chains run from one to the next and sink into the sand. Shallow pools mirror them, a broken ship's wheel leans on one of them, and grey sea with low waves lies far behind."
+  light: "pale, even seaside daylight, dull silver reflections in the pools"
 - name: Ship in the cliff
   concept: A dark gap between two cliffs, with a whole ship stuck fast high up between them.
   ground: Flat black rock
@@ -64,6 +67,9 @@ rooms:
   ground: Firm black sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q154-r12
+  words: "The giant white skeleton of a sea serpent lies stretched along the whole beach at the back, its ribs like the arches of an endless bridge, its long skull with curved teeth resting on the sand at one side. Three wooden ships lie crushed in its coils, their masts snapped, their hulls broken open, rags of sail hanging from them. Black cliffs with white sea spray stand behind, and barrels and planks lie heaped at the foot of the ribs."
+  light: "grey, even daylight from over the sea, soft shade under the row of ribs"
 curios:
 - name: Cracked wooden mermaid
   concept: A painted wooden mermaid from the bow of a ship, standing upright in the sand, gold coins shining through a crack in her belly.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Grey beach, Field of anchors]
   after: It sits in the boat with resting oars and scratches its skull, and the box is gone.
+  picture: q154-c1-1
+  words: {title: "A skeleton rowing a boat on dry sand.", before: "a small wooden rowing boat with green paint, standing level on its flat bottom. An upright skeleton in a straw hat and a striped blue shirt sits on its middle bench and pulls hard on two long oars. Behind its back, in the end of the boat, stands a locked box with shining brass bands.", after: "the same boat with the same skeleton in the same hat and shirt, sitting on the same bench, both oars resting on the boat's edges, one bony hand scratching its skull in wonder, and the end of the boat behind it empty."}
 - name: Stranded pirate
   concept: A dragonkin woman in a pirate's hat and striped shirt, sitting on a keg and looking sadly at her broken wooden leg.
   kind: person
@@ -103,6 +111,8 @@ curios:
   rooms: [Field of anchors, Ship in the cliff]
   after: She kneels there hugging the anchor, her wrists chained together around it, and pouts.
   classic: chained to an anchor
+  picture: q154-c1-2
+  words: {title: "An elf woman beside an anchor and a suitcase.", before: "a grown, slim elf woman with pointed ears and long, wet black hair, in a white shirt, wet brown trousers and boots, kneeling beside an upright rusty iron anchor as high as her shoulders, with a greedy smile. She rummages with both hands in an open leather suitcase, out of which silk scarves and a silver hairbrush hang.", after: "the same woman with the same face, hair and clothes, kneeling in the same place and hugging the same upright anchor with both arms, her wrists chained together with iron shackles on its other side, pouting, the open suitcase beside her."}
 - name: Purple sea snails
   concept: A waist-high rock covered with fat sea snails, with shining purple dye running down its sides.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Line of figureheads, Field of anchors, Forest of masts]
   after: There is a wide gap in the middle of the wall, big enough to walk through.
+  picture: q154-w1
+  words: {title: "A wall of driftwood, twice as high as a grown person.", before: "A high wall of storm-tossed driftwood, twice as high as a person: grey beams, broken ship's planks with scraps of blue paint, a mast, a splintered door and tangled ropes, wedged into each other from the far end to the near end without a gap, dry seaweed hanging over all of it.", after: "The same wall of driftwood in two parts on the same line, one part at the far end and one at the near end, a few loose planks lying at the foot of each, and between them a wide gap down to the ground, big enough to walk through."}

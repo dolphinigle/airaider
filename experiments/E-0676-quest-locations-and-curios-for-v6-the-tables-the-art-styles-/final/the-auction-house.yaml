@@ -28,6 +28,9 @@ rooms:
   ground: A narrow red carpet
   cover: indoors
   holds: [fight, curio]
+  picture: q238-r5
+  words: "A corridor of dark, polished wood that curves away in a wide bend until it is out of sight. Along its curved back wall runs a row of small, narrow doors, all alike, each with a round brass knob, a small round window with a red curtain and a plain oval brass plate. Between the doors burn brass wall lamps with frosted glass, and carved wooden cats' heads look down from above every door."
+  light: "warm, low light from the brass wall lamps, long soft gleams on the polished wood"
 - name: Viewing room
   concept: A bright high room where golden masks, vases and strange bones stand on pedestals behind thick red ropes.
   ground: Shining light parquet
@@ -64,6 +67,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: auction room
+  picture: q238-r12
+  words: "A great round hall. In its middle, at the back of the open floor, stands a small, round golden stage with a golden desk, a little wooden hammer on it, and a tall red velvet curtain behind. All around it, ring above ring up to the roof, rise broad steps covered with rugs, low tables, silk cushions and small lamps, like the seats of a theatre. A giant chandelier shaped like a ring of golden cats hangs over the stage."
+  light: "a warm pool of light from the chandelier on the golden stage, the upper rings in deep shade with tiny lamps"
 curios:
 - name: Excited auctioneer
   concept: A catfolk man with a golden hammer behind a small desk, a heap of gold ready for anybody who brings him a rare old piece.
@@ -85,6 +91,8 @@ curios:
   rooms: ["Picture menders' workshop", Round corridor of doors]
   after: The canvas hangs down from the frame, and the space behind it is empty.
   classic: picture that hides something
+  picture: q238-c1-1
+  words: {title: "A big painting of a cat on an easel, one and a third times as high as a grown person.", before: "a wooden easel with three legs, on which stands a big painting in a wide golden frame: a very fat orange cat with a blue bow on a red cushion. One lower corner of the canvas has come loose and hangs folded forward, and in the dark space behind it one sees the corner of a small locked box.", after: "the same easel with the same golden frame, the canvas with the fat orange cat loose on three sides and hanging down from the lower edge of the frame, so that one looks through the frame at a flat, shallow, empty wooden back, and no box anywhere."}
 - name: Man holding up a vase
   concept: A big orc man with shaking arms and a pleading look, holding a huge porcelain vase above his head and about to drop it.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: [Vault with nine locks, Round corridor of doors]
   after: The velvet bust is bare, and the threads and bells still hang around it in perfect silence.
+  picture: q238-c1-2
+  words: {title: "A velvet bust with a diamond necklace inside threads with bells, a little higher than a grown person.", before: "a black velvet bust without a head, only a neck and shoulders, on a slim wooden column, with a sparkling necklace of big diamonds around its neck. Four thin wooden posts stand around it on one square wooden base, and many red threads are stretched from post to post, crosswise around the bust, with dozens of tiny golden bells hanging on them.", after: "the same black velvet bust on the same column, its neck bare, without the necklace, the same four posts, red threads and tiny golden bells still around it, all of them just as they were."}
 - name: Trolley for fainting bidders
   concept: A white trolley with smelling salts, cold drinks, pillows and bandages, for guests who faint when they hear the price.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Carved auction house front, Round corridor of doors, Room of counting frames]
   after: The giraffe stands beside the round frame, and the way through the door is free.
+  picture: q238-w1
+  words: {title: "A round revolving door jammed by a stuffed giraffe, more than one and a half times as high as a grown person.", before: "A round, open drum of carved dark wood with a flat round roof, resting on two curved wooden walls, one at the far end and one at the near end. In it stands a revolving door with four wings of wood and glass around a middle pole. A stuffed, stiff giraffe with visible seams and glass eyes is wedged between two of the wings, its head and long neck sticking out at the front and its back legs behind, and jams the whole door tight.", after: "The same round drum with the same roof and the same two curved walls, its door wings turned so that a wide, free way leads straight through. The same stuffed giraffe, whole, stands upright on its four stiff legs close beside the far wall, its head higher than the roof."}

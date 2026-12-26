@@ -29,6 +29,9 @@ rooms:
   ground: A broad floating deck
   cover: outdoors
   holds: [fight, curio]
+  picture: q204-r5
+  words: "A round basin of calm green water between reed huts on tall stilts, behind a floating wooden deck. Dozens of slim wooden canoes crowd the water side by side, heaped with striped melons, clay pots, baskets of silver fish and bunches of pink and yellow lotus flowers. Bamboo bridges lead from hut to hut above them, straw parasols stand in some of the canoes, and fishing nets and strings of red peppers hang from the railings of the huts."
+  light: "soft, hazy daylight, gentle glints on the green water"
 - name: "Net menders' hut"
   concept: "A long open hut with one giant unfinished net stretched across it like a spider's web, and strings of wooden floats beside it."
   ground: Smooth reed mats
@@ -64,6 +67,9 @@ rooms:
   ground: Fine patterned mats
   cover: half covered
   holds: [fight, boss]
+  picture: q204-r12
+  words: "An enormous hall built only of golden reeds: thick bundles bent into high round arches, one behind the other like the ribs of a whale, with woven patterns of light between them. At its far end it opens onto a wide, pale lake. A long war canoe painted with red and black teeth and eyes hangs high over a tall seat of carved dark wood with cushions, and tall jars, fish spears and round shields stand along the arches."
+  light: "soft golden daylight through the woven reeds, pale light from the lake at the open end"
 curios:
 - name: Hollow wooden duck
   concept: A painted wooden duck as big as a barrel, made to lure wild ducks, gold coins shining through a crack in its back.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Street on stilts, Lake lookout]
   after: The incense has burned down, and the open door of the little house is empty.
+  picture: q204-c1-1
+  words: {title: "A tiny reed house on a post, a little higher than a grown person.", before: "a tiny house of golden reeds with a steep pointed roof, on top of a wooden post that stands on a flat wooden foot, together a little higher than a person. Its little door is open, and a small locked box with brass corners fills the whole doorway. On the little porch at both sides of the door a thin incense stick stands in a clay cup, thin smoke rising from it.", after: "the same tiny reed house on the same post, its little door open, dark and empty inside, the incense sticks in the two clay cups burned down to short black stubs, without smoke, and no box anywhere."}
 - name: Knight who cannot swim
   concept: A big man in full armour, sitting on the ground and hugging a mooring post, afraid of all the water around him.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: ["Net menders' hut", Canoe market]
   after: He sits smiling over his net, and a dull grey weight hangs where the pearl was.
+  picture: q204-c1-2
+  words: {title: "An elf man mending a net.", before: "a slim grown elf man with long pointed ears, long dark hair tied back and a tired look, in a sleeveless blue shirt and wide straw-coloured trousers, sitting cross-legged on a reed mat with a big brown fishing net full of holes over his knees. A shining black pearl, as big as a fist, is tied to the net's lower edge at the front with a cord, as a weight.", after: "the same man with the same face, hair and clothes on the same mat, smiling over the same net, its holes mended. At the same place on its lower edge now hangs a dull grey, egg-shaped lead weight, and no pearl is there."}
 - name: Little fish foot bath
   concept: A long hollow log full of steaming warm water and tiny silver fish, which nibble tired feet clean.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Village pier, Canoe market, "Net menders' hut"]
   after: The gate stands wide open, and he bows beside it with an empty plate.
+  picture: q204-w1
+  words: {title: "A closed reed gate with a smiling man before it, the gate more than one and a half times as high as a grown person.", before: "A high, closed gate of tightly bound golden reeds between two thick reed columns, one at its far end and one at its near end, filling the whole way. In front of its middle, upright and whole, stands a broad, round-bellied grown human man with brown skin, a black moustache and a blue and white wrapped cloth and shirt, smiling widely at the heroes and holding out a wooden plate in both hands, on which one whole, shiny, dark green raw eel lies curled.", after: "The same two reed columns, both wings of the reed gate swung wide open, the way between them empty and free. The same man with the same face, moustache and clothes stands close beside the far column, bowing with a smile, the same wooden plate empty in one hand, the other hand pointing through the gate."}

@@ -42,7 +42,10 @@
     "fight",
     "curio"
    ],
-   "classic": "nomads' tent camp"
+   "classic": "nomads' tent camp",
+   "picture": "q311-r4",
+   "words": "Hundreds of round felt tents, white and brick red, stand close together on an endless flat plain, row behind row, growing smaller towards the horizon. Broad bands with black zigzag patterns run around their walls, their low wooden doors are painted orange, and a thin thread of smoke rises from the hole in every roof. Tall poles with black horsetails, wooden racks with drying cheese and carts with high wheels stand between the nearest tents.",
+   "light": "wide, soft daylight of the open plain, light shade between the tents"
   },
   {
    "name": "Felt makers' meadow",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q311-r12",
+   "words": "The inside of a round felt tent as big as a church. A hundred slim red poles run together high overhead, around a round opening with a carved wheel of wood in it. Against the back wall rises a high seat, built of dozens of golden saddles piled one upon another, with a red cloth over it. Bows, round shields and thick woven hangings with black and orange patterns cover the wall, and copper kettles stand on chests.",
+   "light": "warm firelight from iron bowls, a little pale daylight from the roof opening"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Inside a round tent",
     "Round tent camp"
    ],
-   "after": "The leather bag hangs on its frame flat and empty, with one side open."
+   "after": "The leather bag hangs on its frame flat and empty, with one side open.",
+   "picture": "q311-c1-1",
+   "words": {
+    "title": "A leather milk bag hanging in a wooden frame, as high as a grown person.",
+    "before": "a fat, bulging brown leather bag with a thick seam down its side and a wooden stopper at its neck, hanging on two ropes from a sturdy frame of three wooden poles tied together at the top, as high as a person. White drops of milk run down it, and the corner of a small locked iron box pokes out through the seam.",
+    "after": "the same frame of three poles in the same place with the same bag on its two ropes, now flat, limp and wrinkled, one long side open like an empty pocket, with no box in it."
+   },
+   "height": 1.1
   },
   {
    "name": "Horse tamer without horses",
@@ -301,7 +314,14 @@
     "Inside a round tent",
     "Round tent camp"
    ],
-   "after": "The carved wooden head is bare."
+   "after": "The carved wooden head is bare.",
+   "picture": "q311-c1-2",
+   "words": {
+    "title": "A silver headdress on a carved wooden head, waist-high to a grown person.",
+    "before": "a plain, smooth, light brown carved wooden head with a calm face, on a round wooden foot, wearing a tall pointed bride's headdress: a cap of silver plates, long strings of red coral, fine silver chains that hang down to the neck, and a hundred tiny silver bells.",
+    "after": "the same smooth wooden head on the same round foot in the same place, quite bald and bare, without one chain, coral or bell."
+   },
+   "height": 0.75
   },
   {
    "name": "Milk can of mutton",
@@ -452,7 +472,14 @@
     "Tall grass trail",
     "Steppe river bend"
    ],
-   "after": "The flaps are tied back at the front and at the back, and the way leads straight through the tent."
+   "after": "The flaps are tied back at the front and at the back, and the way leads straight through the tent.",
+   "picture": "q311-w1",
+   "words": {
+    "title": "A big round felt tent between two stone posts, nearly twice as high as a grown person.",
+    "before": "A big, round tent of thick white felt with red patterned bands and a low pointed roof, standing tightly wedged between two square grey stone posts, one at its far end and one at its near end. Its wide doorway faces the heroes, closed by two heavy red flaps that are laced together with thick brown cord in tight crosses from top to bottom.",
+    "after": "The same round tent between the same two stone posts. The two red flaps are folded back and tied to the sides of the doorway, the flaps at the back of the tent are tied open too, and one looks through the whole empty tent and out behind it."
+   },
+   "height": 1.8
   }
  ]
 }

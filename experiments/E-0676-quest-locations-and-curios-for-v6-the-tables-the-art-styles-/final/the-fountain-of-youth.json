@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q284-r1",
+   "words": "A light wood of tall white birches with small, pale green leaves, at the back of a wide gravel walk that runs from side to side. A row of white marble benches stands along its far edge, with a soft blue cushion on each. Lily of the valley and white violets grow between the trunks, a small stone fountain like a shell trickles between two benches, and faint blue mist hangs deeper in the wood.",
+   "light": "soft, light, even daylight through the thin birch leaves"
   },
   {
    "name": "Stair of round pools",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q284-r12",
+   "words": "A round temple of twelve slender white columns under a low silver dome, rising out of the middle of a wide, calm pool at the back. Between the columns fall thin curtains of glowing, pale blue water, and behind them one sees the shimmer of a tall fountain. Round white stepping stones lead to it over the water between floating white lilies, and silver willows stand around the pool and trail their twigs in it.",
+   "light": "soft, even daylight, a gentle pale blue glow from the curtains of water"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Bottle filling hall",
     "Birches with mirrors"
    ],
-   "after": "The teeth lie still, and the box is gone from between them."
+   "after": "The teeth lie still, and the box is gone from between them.",
+   "picture": "q284-c1-1",
+   "words": {
+    "title": "A marble basin full of false teeth with a box, chest-high to a grown person.",
+    "before": "a wide, shallow white marble basin on a short round marble foot, as high as a person's chest. A small treasure box with a golden lock stands in its middle, and all around it, heaped to the rim, are dozens of sets of false teeth, white teeth in pink gums, all wide open and snapping, a few of them leaping up like fish.",
+    "after": "the same marble basin on the same foot. The same false teeth lie still and flat in it, all shut, some stuck together with strings of golden toffee, with an empty round spot in their middle, and no box."
+   },
+   "height": 0.9
   },
   {
    "name": "Old champion",
@@ -276,7 +289,14 @@
     "Quiet birch road",
     "Statues of one life"
    ],
-   "after": "The vase is empty except for one broken stick."
+   "after": "The vase is empty except for one broken stick.",
+   "picture": "q284-c1-2",
+   "words": {
+    "title": "A tall marble vase full of walking sticks, a little higher than a grown person.",
+    "before": "a tall, slim white marble vase with carved ivy around its rim, as high as a person's chest, packed full of about twenty fine walking sticks of dark, red and light wood, their silver knobs and curved silver handles sticking out at the top on all sides like a bunch of flowers.",
+    "after": "the same white marble vase in the same place with only one single walking stick in it, an old one, snapped in its middle, its upper half hanging down over the rim."
+   },
+   "height": 1.15
   },
   {
    "name": "King's golden wheelchair",
@@ -454,7 +474,14 @@
     "Quiet birch road",
     "House-high daisies"
    ],
-   "after": "The bowl leans against the outside of one trunk, and the way between the two trunks is open."
+   "after": "The bowl leans against the outside of one trunk, and the way between the two trunks is open.",
+   "picture": "q284-w1",
+   "words": {
+    "title": "A giant marble fountain bowl standing on its edge between two birch trunks, twice as high as a grown person.",
+    "before": "Two thick white birch trunks with black marks, one at the far end and one at the near end, cut off high above. Between them a giant round fountain bowl of white marble stands upright on its rim like a wheel, nearly twice as high as a person, squeezed in from trunk to trunk, its hollow inside turned towards the heroes, green with old water stains.",
+    "after": "The same two birch trunks with the way between them wide open and empty. The same giant marble bowl leans on its edge against the outer side of the trunk at the far end, behind it, and does not reach into the way."
+   },
+   "height": 2.0
   }
  ]
 }

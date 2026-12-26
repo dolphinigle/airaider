@@ -13,6 +13,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: church
+  picture: q089-r2
+  words: "The inside of a huge old church, looking along it into the depth. Two rows of thick, dark grey stone pillars run away on both sides and meet far up in pointed vaults. Long rows of dark wooden benches stand between them behind the open floor, with a narrow aisle in the middle, and high up in the walls tall windows of red, blue and golden glass throw patches of colour on the pillars and benches."
+  light: "faint daylight coloured red, blue and gold by the windows, the vaults and corners in darkness"
 - name: Coloured window wall
   concept: A wall made almost wholly of tall coloured windows, with knights, dragons and angels glowing in red and blue.
   ground: Colour-splashed stone
@@ -64,6 +67,9 @@ rooms:
   ground: Smooth black marble
   cover: indoors
   holds: [fight, boss]
+  picture: q089-r12
+  words: "The end of a cathedral, filled from the floor to the vault by one golden altar wall, full of little golden towers, arches, niches and rays. Above it a giant gargoyle of black stone spreads its ragged wings, which reach from one side wall to the other. Its long horned head hangs down over the gold, its claws clutch the top of the altar and have crushed two golden towers. Dozens of tall white candles burn on the altar steps."
+  light: "warm candlelight glittering in the gold, the black wings above swallowing the light"
 curios:
 - name: Saint with a golden halo
   concept: A stone saint on a base, with a big round halo of real gold behind his head.
@@ -74,6 +80,8 @@ curios:
   holds: [gold]
   rooms: [Dark church, High church gallery]
   after: The stone saint has no halo any more, only a small iron hook at the back of his head.
+  picture: q089-c1-1
+  words: {title: "A stone saint on a base, almost twice as high as a grown person.", before: "a statue of grey stone on a square base: a calm, bearded saint in a long folded robe, one hand raised, a stone book in the other. Behind his head, fixed to it by a little iron hook, shines a big round halo, a flat disc of real polished gold with rays.", after: "the same grey stone saint on the same base with the same raised hand and book, nothing behind his head but one small bent iron hook that sticks out of the stone."}
 - name: Hollow prayer book
   concept: A prayer book as big as a table top, standing on a wooden eagle, its clasp locked and a box shut up in its pages.
   kind: thing
@@ -84,6 +92,8 @@ curios:
   rooms: [Star chapel, Dark church]
   after: The great book lies open on the eagle, with a deep square hole cut into its pages.
   classic: hollow book
+  picture: q089-c1-2
+  words: {title: "A giant prayer book on a wooden eagle, one and a half times as high as a grown person.", before: "a carved, dark wooden eagle with spread wings on a round wooden foot, carrying a prayer book as big as a table top on its back, slanting towards the front. The thick book is closed, bound in red leather with golden corners and held shut by a big golden clasp with a lock. Its white pages bulge around something square in their middle, and the edge of a small box presses out between them.", after: "the same wooden eagle carrying the same red book, now lying wide open on its wings, the golden clasp hanging down. A deep, square, empty hole is cut into the middle of its white pages."}
 - name: Woman in a gargoyle's arms
   concept: A wolfkin warrior woman held tightly around the waist by a sleeping stone gargoyle, her feet dangling, very bored.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: ["Devils' doorway", Great church clock, Coloured window wall]
   after: The angel's wings are folded on her back, and the way beside her through the arch is open.
+  picture: q089-w1
+  words: {title: "An open archway with a kneeling stone angel in it, almost twice as high as a grown person.", before: "Two tall grey stone posts, one at the far end and one at the near end, joined at the top by a pointed stone arch, without a door. In the middle of the archway kneels a stone angel, a grown woman with a calm face, long hair and a folded robe, all of pale grey stone, facing the heroes. Her two great feathered wings are spread wide and reach from post to post like a closed gate.", after: "The same two posts with the same pointed arch. The same stone angel kneels close beside the far post, touching it, her head bowed with a gentle smile, her hands folded, both wings folded tightly on her back. The whole way between her and the near post is open and free."}

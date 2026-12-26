@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q321-r4",
+   "words": "A wall of whole, upright tree trunks, tied with ropes as thick as arms, runs across the whole back, and in its middle stands one enormous double gate, five times as high as a house door, barred with a beam made of a whole palm. Deep scratches from giant fingers run down both wings in fours. Bamboo watch platforms with torches and carved wooden masks sit on the wall, and dense green jungle with a steep misty mountain rises behind.",
+   "light": "warm, hazy daylight, green shade at the edge of the jungle"
   },
   {
    "name": "Giant banana grove",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q321-r12",
+   "words": "A gigantic round cave of pale bone, the inside of a colossal skull. High in its back wall are two huge round eye holes, with the ragged nose hole below them, and two broad beams of sunlight fall through the eyes onto a black stone throne that stands on a rocky step in the middle. Thick bony arches run up to the round roof, green creepers hang down through the eyes, and small skulls and torches line the walls.",
+   "light": "two broad beams of warm sun from the eye holes, the bone walls in cool brown shade"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Dark fern gully",
     "Ship in the jungle"
    ],
-   "after": "The plant hangs its lid to one side, and its belly is thin and flat."
+   "after": "The plant hangs its lid to one side, and its belly is thin and flat.",
+   "picture": "q321-c1-1",
+   "words": {
+    "title": "A pitcher plant as tall as a grown person.",
+    "before": "a green, meat-eating plant shaped like one fat upright jug, as tall as a person, with red veins, a thick shiny red rim and a leaf like a lid pressed down on its opening. It stands on its own thick roots with three broad leaves at its foot. Its belly is swollen, and the square edges and corners of a small box press out through its skin from inside.",
+    "after": "the same plant on the same roots with the same three leaves, its lid hanging down to one side, its mouth open, its belly thin, flat and a little wrinkled, with no box inside."
+   },
+   "height": 1.1
   },
   {
    "name": "Left-behind pirate",
@@ -227,7 +240,14 @@
     "Log drum clearing"
    ],
    "after": "He kneels beside the bananas with a sour face, green vines wound around him from his shoulders to his knees and around his wrists.",
-   "classic": "wrapped in vines"
+   "classic": "wrapped in vines",
+   "picture": "q321-c1-2",
+   "words": {
+    "title": "A hunter kneeling at a heap of bananas.",
+    "before": "a lean, tanned grown human man with a thin black moustache, in a grey vest and trousers of shark leather with a necklace of shark teeth, kneeling behind a knee-high heap of yellow bananas with a sly grin and pouring white powder on them from a small paper bag.",
+    "after": "the same man with the same face, moustache and clothes, kneeling behind the same heap of bananas with a sour face. Thick green vines with small leaves are wound around him from his shoulders to his knees and tie his wrists together, and the paper bag lies empty beside him."
+   },
+   "height": null
   },
   {
    "name": "Dripping rubber tree",
@@ -454,7 +474,14 @@
     "Giant banana grove",
     "Between the skull's teeth"
    ],
-   "after": "It leans far over to one side and politely points the way with its huge hand."
+   "after": "It leans far over to one side and politely points the way with its huge hand.",
+   "picture": "q321-w1",
+   "words": {
+    "title": "A black ape sitting in the way between two rocks, twice as high as a grown person.",
+    "before": "A gigantic, shaggy black ape, twice as high as a person even while it sits, upright and whole, on its broad bottom between two mossy rocks, one at its far end and one at its near end. It fills the whole way, its shoulders touch both rocks. It has folded its long, thick arms across its chest, and looks at the heroes with a frown and pushed-out lower lip, very stubborn.",
+    "after": "The same two mossy rocks. The same black ape sits close against the far rock now and leans far over it to the side, with a friendly, polite face, and points with one huge open hand to the wide, free way between itself and the near rock."
+   },
+   "height": 2.1
   }
  ]
 }

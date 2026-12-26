@@ -53,7 +53,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q278-r5",
+   "words": "The inside of a long roofed walkway, open to a frozen lake at its back. A row of slim red posts with a low green railing carries heavy roof beams, painted all over in blue, green and gold with little pictures of mountains, cranes and flowers. Behind the railing lies the smooth white ice, and on it one sees the same walkway run on in zigzags to a small island with a white pagoda and snow-covered willows.",
+   "light": "cold, clear, even winter daylight, light blue shade under the painted roof"
   },
   {
    "name": "Exam cells",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q278-r12",
+   "words": "A vast hall with two rows of red pillars with golden dragons winding up them. At the back a broad platform with three flights of white marble steps carries a golden throne with a high carved back in the shape of a phoenix with open wings, in front of a golden folding screen. A tall bronze crane stands on each side of it with a lamp in its beak, and a coffered ceiling of blue, green and gold spreads above.",
+   "light": "warm golden light from many lamps, long reflections, dark red shade behind the pillars"
   }
  ],
  "curios": [
@@ -202,7 +208,14 @@
     "Painted lake walkway",
     "Palace post office"
    ],
-   "after": "The little tree has only its leaves and oranges left, with a few red threads on its twigs."
+   "after": "The little tree has only its leaves and oranges left, with a few red threads on its twigs.",
+   "picture": "q278-c1-1",
+   "words": {
+    "title": "A little orange tree in a pot, hung with red envelopes, one and a half times as high as a grown person.",
+    "before": "a little round orange tree with dark green leaves and small oranges in a big blue and white porcelain pot, together one and a half times as high as a person. It is hung all over with dozens of plain red paper envelopes on thin red threads, and out of many of them peeps the edge of a shining gold coin.",
+    "after": "the same little orange tree in the same pot, with all its green leaves and small oranges, only a few short red threads still hanging from its twigs, and no envelope and no coin."
+   },
+   "height": 1.45
   },
   {
    "name": "Post crane",
@@ -228,7 +241,14 @@
     "Painted lake walkway",
     "Five white bridges"
    ],
-   "after": "It bows politely with an empty beak."
+   "after": "It bows politely with an empty beak.",
+   "picture": "q278-c1-2",
+   "words": {
+    "title": "A tall white crane in a postman's cap with a box, a little higher than a grown person.",
+    "before": "a tall, slim white crane with black wing tips, a red spot on its head and long thin black legs, a little higher than a person, standing very straight and important, a small yellow postman's cap on its head. From its long closed beak a small locked wooden box hangs on a loop of string.",
+    "after": "the same crane with the same yellow cap in the same place, bowing deeply and politely, its long neck bent forward, its wings a little spread, its beak empty, and no box."
+   },
+   "height": 1.1
   },
   {
    "name": "Vase of phoenix feathers",
@@ -456,7 +476,14 @@
     "Wide snowy courtyard",
     "Painted lake walkway"
    ],
-   "after": "The screen stands folded up at the side of the way, and only the tip of a striped tail sticks out."
+   "after": "The screen stands folded up at the side of the way, and only the tip of a striped tail sticks out.",
+   "picture": "q278-w1",
+   "words": {
+    "title": "A tall folding screen with a painted tiger that strikes out of it, twice as high as a grown person.",
+    "before": "A folding screen of six tall golden panels in black lacquered frames, twice as high as a person, standing in a zigzag from the far end to the near end. A huge orange tiger with black stripes is painted across its panels among green bamboo. It has come alive: its growling head and one big paw with claws reach out of the painted surface towards the heroes, while its body and tail are still flat paint.",
+    "after": "The same screen folded up flat into one narrow packet of black frames, standing upright at the far end. Only the tip of an orange and black striped tail sticks out between the panels, and all the ground from there to the near end is empty and free."
+   },
+   "height": 2.0
   }
  ]
 }

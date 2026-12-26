@@ -23,6 +23,9 @@ rooms:
   ground: Worn grey cobbles
   cover: outdoors
   holds: [fight, curio]
+  picture: q037-r4
+  words: "A narrow lane winding away between tall, thin old houses with plaster in rose, ochre and pale green. High over it, washing lines cross from window to window in many layers, hung with costumes for a great feast: a red and yellow chequered suit, long feather cloaks in blue and green, white ruffs and striped stockings. Painted masks look out of a shop window, and a stone fountain with a grinning face stands at the bend."
+  light: "soft, even daylight, coloured light shade under the hanging costumes"
 - name: "Painter's studio"
   concept: A bright attic studio with a big slanted window, and white masks drying on easels and shelves.
   ground: Paint-spattered boards
@@ -64,6 +67,9 @@ rooms:
   ground: Black and white tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q037-r12
+  words: "A high, grand town hall with tall narrow windows covered by black curtains. One enormous smiling golden mask, as wide as a house front, fills the back wall, its two empty eyes dark. Below it, on a low step, stands a straight row of nine tall black chairs with pointed backs, and on every seat lies a smaller white mask. Black and gold banners hang from the gallery at both sides, over heavy silver candle stands."
+  light: "warm light from many candles on the silver stands, soft golden gleams on the great mask, the ceiling dark"
 curios:
 - name: Ball throwing game
   concept: A wooden wall with a giant painted face, gold coins piled up in its open mouth and a basket of balls in front.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Street of silent doors, Costume lane]
   after: The two ladies curtsy, and only the painted wooden box is left.
+  picture: q037-c1-1
+  words: {title: "Two masked ladies side by side.", before: "two slim grown human ladies of the same height, standing side by side, both in the same smiling white mask with red lips and the same black hat with a feather, one in a dark green gown, the other in a dark violet gown. Each holds out a small box in both hands: that of the lady in green is of real iron with a heavy lock, that of the lady in violet is only a block of wood with a box and lock painted on it crudely.", after: "the same two ladies in the same masks, hats and gowns, side by side, both sinking into a deep curtsy. The lady in green spreads her empty hands and skirt, and the lady in violet still holds the painted block of wood under one arm. The iron box is gone."}
 - name: Woman with a stuck mask
   concept: An elf woman pulling with both hands at a painted mask that is stuck to her face.
   kind: person
@@ -92,6 +100,8 @@ curios:
   holds: [recruit]
   rooms: ["Painter's studio", Costume lane]
   after: She holds the mask in one hand and laughs, her face free at last.
+  picture: q037-c1-2
+  words: {title: "An elf woman with a mask.", before: "a slim grown elf woman with long pointed ears and wavy copper-red hair, in a dark blue dress with puffed sleeves, standing bent forward and pulling with both hands at the edges of a white mask, painted with a silly grin and blue diamonds around the eyes. It sticks fast to her whole face and will not come off, one foot braced in front of her.", after: "the same elf woman with the same ears, hair and dress, standing upright, her face free: a freckled grown woman's face with green eyes, laughing with relief. She holds the same painted mask in one lowered hand."}
 - name: False flower seller
   concept: A woman in a smiling mask with a big flower basket, a red cult robe and a dagger showing under her apron.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Mask gate, Costume lane, Street of silent doors]
   after: "The gate stands wide open, and he salutes beside it."
+  picture: q037-w1
+  words: {title: "A masked guard before a high gate, the gate twice as high as a grown person.", before: "A high, closed double gate of dark red wood between two stone posts, one at the far end and one at the near end, covered all over with painted masks: laughing, weeping, golden, black and white ones. In front of its middle stands a big, broad grown human man, upright, in a black coat with silver buttons, a halberd in one hand, his face behind a plain silver mask. He shakes his head and points at his own mask with his free hand.", after: "The same two stone posts, each with its own red wing of the gate swung wide open, all the masks still on it, the way between them free. The same man in the same black coat and silver mask stands upright in front of the far post, the halberd at his side, and salutes with one hand at his brow."}

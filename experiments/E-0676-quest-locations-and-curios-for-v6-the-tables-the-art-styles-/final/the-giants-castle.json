@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q206-r3",
+   "words": "A long, round tunnel that giant mice have gnawed straight through a castle wall. All around it one sees the broken, toothmarked ends of grey bricks as big as wagons and thick, crumbling white mortar between them. Small torches in iron rings burn along both sides into the depth, a wooden ladder leans on one brick, a tin thimble as big as a barrel stands beside it, and a far, small arch of light shows the other end.",
+   "light": "warm torchlight along the tunnel, black shade in the cracks between the bricks"
   },
   {
    "name": "Huts under the table",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q206-r12",
+   "words": "The inside of a giants' fireplace as big as a church, its back wall of black, sooty bricks. Three whole tree trunks burn in the middle on iron fire-dogs as high as houses, with flames up into the dark chimney. On both sides stand a chief's tall tents of hide, painted with red bears and black suns, with fur rugs, drums and spears in front of them, and a giant's black kettle hangs from a chain above it all.",
+   "light": "strong orange firelight from the burning trees, the sooty walls and the chimney black"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Giant's kitchen",
     "On the giant's table"
    ],
-   "after": "The jaws of the nutcracker stand open, and the box is gone."
+   "after": "The jaws of the nutcracker stand open, and the box is gone.",
+   "picture": "q206-c1-1",
+   "words": {
+    "title": "A giant iron nutcracker as high as a grown person.",
+    "before": "a giant's nutcracker of dark, rusty iron, as high as a person, standing upright on the ends of its two long handles like on two legs. At its top the two handles meet in a thick rusty screw, and just below the screw, between its two toothed jaws, a small wooden box with a lock is squeezed tightly, its boards a little bent.",
+    "after": "the same iron nutcracker standing upright on the same two handles, now spread wide apart, its toothed jaws open, with nothing between them, and no box anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Woman under a glass",
@@ -276,7 +289,14 @@
     "Giant's bedroom",
     "Mouse tunnel"
    ],
-   "after": "Only one thin pink slice of the soap is left."
+   "after": "Only one thin pink slice of the soap is left.",
+   "picture": "q206-c1-2",
+   "words": {
+    "title": "A giant bar of pink soap, chest-high to a grown person, half cut up.",
+    "before": "a giant's bar of pink soap, as big as a cart and as high as a person's chest, with round, smooth edges and a flower pressed into its top. One half of it is still whole; the other half has been cut away with a straight cut, and a neat stack of dozens of small pink soap bars stands close against the cut side.",
+    "after": "only one thin, upright slice of the same pink soap, as high as before, with its round, smooth edges, standing where the end of the great bar was, and no other soap anywhere."
+   },
+   "height": 0.8
   },
   {
    "name": "Giant's earring",
@@ -458,7 +478,14 @@
     "Giants' front door",
     "Mouse tunnel"
    ],
-   "after": "The archway is open, and the cork lies on its side behind it."
+   "after": "The archway is open, and the cork lies on its side behind it.",
+   "picture": "q206-w1",
+   "words": {
+    "title": "A stone archway stopped up with a giant cork, more than one and a half times as high as a grown person.",
+    "before": "A thick, round archway of grey stone blocks, its two feet standing on the ground, one at the far end and one at the near end. A giant's bottle cork, light brown and full of little dark holes and cracks, round and higher than a person, is stuck in the archway and fills it completely, its flat round end bulging out a little towards the heroes, with a faded red wine stain on it.",
+    "after": "The same stone archway with the same two feet, wide open and empty, so that one looks straight through it. The giant brown cork, popped out, lies on its side on the ground close behind the near foot of the arch."
+   },
+   "height": 1.6
   }
  ]
 }

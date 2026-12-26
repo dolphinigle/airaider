@@ -7,6 +7,9 @@ rooms:
   ground: A dry cart track
   cover: outdoors
   holds: [fight, curio]
+  picture: q158-r1
+  words: "A steep green hill rises behind a dry cart track, and the track winds up it in two wide bends between old stone walls and thorn bushes. On its top stand the jagged grey towers of a ruined castle, one split from top to bottom, one without a roof, with a broken bridge of arches between them and dark empty windows. A wooden cart with a missing wheel lies in the grass, and loose blocks have rolled down the slope."
+  light: "mild, even daylight, soft blue-grey shade on the ruined towers"
 - name: Broken gatehouse
   concept: A castle gate between two towers, one of them still standing, the other lying in pieces in the dry moat.
   ground: Mossy cobblestones
@@ -64,6 +67,9 @@ rooms:
   ground: Wide marble floor
   cover: half covered
   holds: [fight, boss]
+  picture: q158-r12
+  words: "A royal throne room, broken off in the middle: far behind a wide marble floor its back wall is simply gone, and one sees only open sky. There, at the far broken rim, stands a high grey stone throne with carved lions, and a long, worn red carpet runs away from it over the rim and down out of sight. Tall columns stand at both sides, holding pieces of a painted vault, and torn blue banners hang between them."
+  light: "calm daylight through the missing back wall, cool shade between the columns at the sides"
 curios:
 - name: Coin soup
   concept: A black kettle bubbling over a fire, full of broth and gold coins, cooked by skeletons who have forgotten what soup is.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Broken gatehouse, Old training ground]
   after: The dummy holds up its shield, and its other hand is empty.
+  picture: q158-c1-1
+  words: {title: "A wooden practice dummy, a little higher than a grown person.", before: "a wooden practice dummy on a thick post, which stands in a heavy wooden cross on the ground, a little higher than a person: a straw-filled sack for a body, an old iron pot for a head and one long wooden beam through its shoulders for its two arms. A round red shield is fixed to one arm, and a small locked box with golden bands hangs from the end of the other in an iron hook.", after: "the same dummy on the same post in the same place, the same red shield with a fresh dent on its one arm, and the iron hook on its other arm bare, no box anywhere."}
 - name: Wounded knight
   concept: A red-haired knight woman sitting against a broken column in badly dented armour, too weak to stand up.
   kind: person
@@ -121,6 +129,8 @@ curios:
   holds: [goods]
   rooms: [Castle hill, Ivy courtyard]
   after: Only a small handful of walnuts is left in the stump.
+  picture: q158-c1-2
+  words: {title: "A hollow tree stump with walnuts, waist-high to a grown person.", before: "a thick, hollow old tree stump with rough grey bark and a jagged rim that is much lower in front, as high as a person's waist, its roots spread on the ground. It is filled to its edge and over it with brown walnuts, hundreds of them, a few caught in the bark.", after: "the same hollow stump in the same place, with the same low front rim, over which one looks into its hollow, where only one small handful of walnuts lies at the bottom."}
 - name: Ghost of a hero
   concept: The pale blue ghost of a knight, kneeling and holding out a golden sword set with jewels to somebody who is worthy of it.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Castle hill, Split tower, Ivy chapel]
   after: An opening as big as a door leads right through the turret.
+  picture: q158-w1
+  words: {title: "The round top of a castle turret lying on its side, nearly twice as high as a grown person.", before: "The round top of a castle turret, a thick grey stone drum with battlements and one narrow window slit, has fallen over in one piece and lies on its side like a giant barrel, its ring of battlements at the near end and its broken, jagged foot at the far end. Its curved, mossy stone wall closes the whole way, higher than a person.", after: "The same fallen turret in the same place with the same battlements at its near end. An opening as big as a door, down to the ground, leads straight through both its curved walls in the middle, so that one sees out at the other side, and the loosened stones are stacked against its far part."}

@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q085-r6",
+   "words": "The inside of a giant hollow stone head. The back wall is the inner side of its face: two huge almond-shaped eye holes high up, the hollow of a nose between them, and below them the wide open mouth with a row of worn stone teeth, tall as a gate, with yellow desert beyond. The rough walls curve up on both sides into a dark round skull, with old ladders leaning on them.",
+   "light": "soft daylight falling in through the two eyes and the mouth, the round walls in dusty brown shade"
   },
   {
    "name": "Stone hands",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q085-r12",
+   "words": "The end of a dry valley between red cliffs. One unbroken stone king stands there upright, as high as a mountain, his feet close together, his hands crossed over his chest around two staffs, his long stern face with a square beard far up, a jagged crown of natural rock on his head. On both sides of him lie the others, broken into gigantic heads, hands and pieces of beard, half buried in sand.",
+   "light": "clear, soft, even daylight, warm on the red stone, long folds of gentle shade in his robe"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Field of heads",
     "Hollow head"
    ],
-   "after": "All the holes of the stone are empty, and a little sand trickles out of one."
+   "after": "All the holes of the stone are empty, and a little sand trickles out of one.",
+   "picture": "q085-c1-1",
+   "words": {
+    "title": "A tall stone full of round holes, one and a half times as high as a grown person.",
+    "before": "a tall, upright, rounded yellow sandstone, worn by the wind as full of round holes as a cheese, big ones and small ones, some going right through. A small locked wooden box is stuck deep inside one of the big holes at the height of a person's head, only its front with the lock showing.",
+    "after": "the same tall yellow stone with the same round holes, every one of them empty, a thin stream of sand trickling out of the big one where the box was, with a tiny heap of sand at its foot."
+   },
+   "height": 1.5
   },
   {
    "name": "Explorer on a nose",
@@ -225,7 +238,14 @@
     "Worn-out kings"
    ],
    "after": "He sits on the boulder with smeared paint and a sour face, his wrists in irons and his foot chained to the rock.",
-   "classic": "chained to a boulder"
+   "classic": "chained to a boulder",
+   "picture": "q085-c1-2",
+   "words": {
+    "title": "An orc man painted grey on a low boulder.",
+    "before": "a grown, muscular orc man with short tusks, painted stone grey all over, his skin, his hair, his beard and his long cloak, a crown of painted wood on his head. He stands stiffly upright on a low, flat boulder with his arms crossed like a stone king. Under the hem of his cloak hang several fat leather purses, still brown, red and blue, and one of his green ears shows where the paint is missing.",
+    "after": "the same man with the same tusks, crown and grey cloak, sitting on the same boulder with a sour face, his grey paint smeared so that his green skin shows through in broad streaks, his wrists in iron shackles in front of him, an iron chain running from his ankle to a ring in the boulder. The purses are gone."
+   },
+   "height": null
   },
   {
    "name": "Blue stone beard",
@@ -453,7 +473,14 @@
     "Row of sitting kings"
    ],
    "after": "The boulder has rolled aside, the stone fingers lie in pieces, and the way is open.",
-   "classic": "great boulder"
+   "classic": "great boulder",
+   "picture": "q085-w1",
+   "words": {
+    "title": "A round boulder held by giant stone fingers, twice as high as a grown person.",
+    "before": "A huge, round, yellow-grey boulder, twice as high as a person, wedged tightly between two rough upright rocks, one at its far end and one at its near end. Four thick, broken-off stone fingers of a giant statue, each as long as a person, still lie bent over its top and front and grip it tightly, their round fingernails plainly carved.",
+    "after": "The same two upright rocks, one at the far end and one at the near end, with a wide free way between them. The same boulder has rolled out and rests behind the far rock, half hidden by it. The stone fingers lie broken in short pieces in a heap against the foot of the near rock."
+   },
+   "height": 2.0
   }
  ]
 }

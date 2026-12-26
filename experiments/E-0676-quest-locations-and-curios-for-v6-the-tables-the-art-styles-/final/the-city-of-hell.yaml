@@ -68,6 +68,9 @@ rooms:
   ground: A mirror-smooth red floor
   cover: half covered
   holds: [fight, boss]
+  picture: q260-r12
+  words: "A gigantic throne of black iron and gold at the back of an open hall, its back as high as a tower and spread like two huge jagged wings, its red seat at the top of steep black steps. On each side of it a roaring waterfall of orange fire pours down from high black walls into a glowing channel behind the floor. Behind the throne lies a burning sky of dark red and orange clouds. The whole sky is painted solid."
+  light: "strong orange light from the two falls of fire, deep red shade on the black iron"
 curios:
 - name: Imp on bottle duty
   concept: A tiny red imp in a guard's cap, sitting in a big bottle on a pillar, the string of an alarm bell in its hand.
@@ -99,6 +102,8 @@ curios:
   rooms: ["Hell's bank vault", Street of iron towers]
   after: He stands chained to the post by an iron collar, his hands bound and his top hat crushed, looking very bored.
   classic: iron collar and chain
+  picture: q260-c1-1
+  words: {title: "An elf man in a top hat beside a post with a chain.", before: "a grown, slim elf man with a cool face, long pointed ears and smooth silver hair, in a black top hat and a fine black tailcoat with a red waistcoat, standing beside a thick iron post, from which an open iron collar hangs on a chain. He holds a small glass bottle with a pale blue glowing wisp up to his eye, and a rack with a dozen more such bottles hangs on his arm.", after: "the same man with the same face, hair and tailcoat, standing against the same iron post with a very bored look, the iron collar closed around his neck and its chain fixed to the post, his wrists bound together in front of him with rope, his top hat crushed flat on his head, the rack of bottles gone."}
 - name: Servant with a suitcase
   concept: A wolfkin man in a servant's red jacket, sitting on his suitcase, the last glowing word of his contract still on his hand.
   kind: person
@@ -126,6 +131,8 @@ curios:
   holds: [loot box]
   rooms: ["Devils' shopping arcade", Stairs of a hundred devils]
   after: The tall red chair stands there without a footrest, with four little holes where it was.
+  picture: q260-c1-2
+  words: {title: "A tall red leather chair with a box as its footrest, nearly one and a half times as high as a grown person.", before: "a tall, high-backed chair of buttoned red leather with black wooden arms and gold nails, on a high black wooden base with a brush and a tin of polish on its side. On the front of the base, below the seat, a small locked iron box is screwed on as a footrest, a black hoofprint of polish on its lid.", after: "the same tall red leather chair on the same base in the same place, but the front of the base is bare black wood with four little screw holes in a square, and there is no box and no footrest."}
 - name: Cloth of fire
   concept: A shining cloth woven from real flames, hanging over a black iron stand and flickering softly.
   kind: thing

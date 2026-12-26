@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q144-r1",
+   "words": "A row of small bathing huts with pointed roofs, striped in red and white, blue and white and yellow and white, stands at the back of a wide plank floor. Huge round green leaves have climbed over their roofs and through their little doors, and big pink water lilies bloom on the steps between them. Old lamp posts with glass globes lean between the huts, an upturned rowing boat rests against one wall, and the calm lake lies behind.",
+   "light": "mild, even summer daylight, cool shade in the open doors of the huts"
   },
   {
    "name": "Reed tunnel",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q144-r12",
+   "words": "One enormous pink lotus stands wide open in the middle of a calm lake and fills the back. Its petals are as high as the sails of ships, rose at their tips and nearly white at their feet, ring inside ring, around a golden heart as large as a house. Smaller lotus flowers and closed buds on tall stems rise at both sides, giant round leaves float between them like green islands, and blue hills lie far behind the water.",
+   "light": "soft, even daylight, a rosy shimmer where it shines through the petals"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Giant lily pads",
     "Glowing lily bay"
    ],
-   "after": "The four turtles sit side by side in a row, and the box is gone."
+   "after": "The four turtles sit side by side in a row, and the box is gone.",
+   "picture": "q144-c1-1",
+   "words": {
+    "title": "Four turtles on top of each other, as high as a grown person.",
+    "before": "four round green turtles sitting one on top of the other like a tower, the biggest at the bottom and the smallest on top, each with its feet on the shell below, all with their necks stretched out. The lowest one sits on a small locked box with iron bands. Together they are as high as a person.",
+    "after": "the same four green turtles in the same place, sitting side by side in a row on the ground from the biggest to the smallest, their shells touching, looking content, and no box anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Duck in a captain's hat",
@@ -225,7 +238,14 @@
     "Old bathing pier",
     "Druids' reed huts"
    ],
-   "after": "She kneels behind the boat, her sour face above its edge and her hands sticking out through her own two holes, roped together."
+   "after": "She kneels behind the boat, her sour face above its edge and her hands sticking out through her own two holes, roped together.",
+   "picture": "q144-c1-2",
+   "words": {
+    "title": "An orc woman behind a small boat.",
+    "before": "a grown, wild orc woman with green skin, small tusks and long, tangled dark hair with white and yellow flowers in it, in a dress of brown leather and green leaves, kneeling behind a small wooden rowing boat that lies on its side with its bottom to the front. The bottom already has one round hole, and with a fierce grin she turns a big hand drill to make a second one beside it.",
+    "after": "the same woman with the same face, hair and dress, kneeling behind the same boat on its side, her sour face looking over its upper edge, her two hands sticking out to the front through the two round holes, the wrists tied together with rope."
+   },
+   "height": null
   },
   {
    "name": "Glass reeds",
@@ -455,7 +475,14 @@
     "Trapped paddle boat"
    ],
    "after": "The raft lies flat and firm, tied with thick new ropes, and the way over it is open.",
-   "classic": "raft to mend"
+   "classic": "raft to mend",
+   "picture": "q144-w1",
+   "words": {
+    "title": "A raft standing on its edge, one and a half times as high as a grown person.",
+    "before": "A broad, heavy raft of thick brown logs, some of its ropes torn and the logs coming loose, stands upright on its long edge like a wall. Giant green lily stems as thick as arms have pushed up under it, hold it at its far end and at its near end, and wind over it, with big pink flowers blooming all over the logs.",
+    "after": "The same raft lies flat on the ground on the same line, its thick logs close beside each other and tied firmly with thick new yellow ropes, like a low wooden bridge that one can walk over. The giant green stems with the pink flowers lie bent down at its far end and its near end."
+   },
+   "height": 1.6
   }
  ]
 }

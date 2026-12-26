@@ -62,7 +62,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q280-r6",
+   "words": "A high, smooth wall of pale green jade across the whole back, with a perfectly round open gateway in its middle, as high as a house. White stone hares are carved all around the ring of the gateway, one leaping behind the other. Through it one sees a silver garden with white cassia trees and a round pool. The wall has a curved roof of white tiles, and slim silver lanterns hang from its eaves.",
+   "light": "cool, even, silvery light, pale green shade on the jade"
   },
   {
    "name": "Corridor of moon windows",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q280-r12",
+   "words": "A high, quiet hall of white and pale green jade. One giant round window takes up most of its back wall, and it is filled by the blue earth, a huge shining globe with white clouds and green lands, hanging in black space. In front of it, on seven wide steps, stands a white jade throne with a back like a thin sickle moon. Slender jade pillars with carved clouds stand at both sides, with silver trees in jade pots.",
+   "light": "soft blue light from the earth in the window, cool white shimmer on the jade"
   }
  ],
  "curios": [
@@ -226,7 +232,14 @@
     "Corridor of moon windows",
     "Elixir kitchen"
    ],
-   "after": "The openings of all the balls stand in line, and there is nothing in the middle."
+   "after": "The openings of all the balls stand in line, and there is nothing in the middle.",
+   "picture": "q280-c1-1",
+   "words": {
+    "title": "A big carved jade ball on a stand, half as high again as a grown person.",
+    "before": "a big hollow ball of green jade, carved like lace with dragons and clouds, on a dark carved wooden stand with four feet. It has three round openings, and through them one sees a second jade ball inside it, and in that a third, each turned another way, so that their openings do not meet. Deep in the innermost ball one just makes out a small locked box.",
+    "after": "the same green jade ball on the same stand. The round openings of all the balls now stand exactly one behind the other and make one straight round hole, through which one looks into the innermost ball: it is empty, and no box is there."
+   },
+   "height": 1.45
   },
   {
    "name": "Moon water bowl",
@@ -302,7 +315,14 @@
     "Star watchers' terrace",
     "Round jade gate"
    ],
-   "after": "The dragon's claws are empty, and nothing shines any more."
+   "after": "The dragon's claws are empty, and nothing shines any more.",
+   "picture": "q280-c1-2",
+   "words": {
+    "title": "A jade dragon on a pillar with a shining pearl, nearly twice as high as a grown person.",
+    "before": "a round pillar of white stone on a square base, with a long, slim dragon of green jade curled twice around its top, together nearly twice as high as a person. The dragon's head leans forward over the edge, and in its raised front claws it holds a round white pearl, as big as a melon, that shines with a soft white glow.",
+    "after": "the same white pillar with the same green jade dragon curled around its top in the same pose, its front claws spread open and empty, dull and dark, and no pearl and no glow."
+   },
+   "height": 1.75
   },
   {
    "name": "Moon hare with mortar",
@@ -455,7 +475,14 @@
     "Green jade road",
     "Silver crater lake"
    ],
-   "after": "The gate stands open, its five silver moons in order from thin to full."
+   "after": "The gate stands open, its five silver moons in order from thin to full.",
+   "picture": "q280-w1",
+   "words": {
+    "title": "A round white gate in a jade frame with five silver moons, more than twice as high as a grown person.",
+    "before": "A big round frame of green jade, standing upright on two heavy jade feet, one at the far end and one at the near end. A smooth white double door fills the round completely and is shut tight. Five flat silver moons are set in a row in the broad jade above the door, all in the wrong order: a full round one, a thin sickle, a nearly full one, a half one and a wider sickle.",
+    "after": "The same round jade frame on the same two feet, both halves of the white door swung wide open and the way through it free. The same five silver moons above the door now stand in order, from the far end to the near end: a thin sickle, a wider sickle, a half moon, a nearly full one and a full round one."
+   },
+   "height": 2.2
   }
  ]
 }

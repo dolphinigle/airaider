@@ -12,6 +12,9 @@ rooms:
   ground: Cracked marble slabs
   cover: indoors
   holds: [fight, curio]
+  picture: q136-r2
+  words: "A broad marble street in a drowned city on the bottom of the sea, dry under a giant bubble of air. Two rows of white columns, many of them broken, line it and lead back to a great flight of steps. The marble houses behind them have green seaweed hanging out of every window like curtains, and red corals grow on their roofs. High above the houses the shining wall of the bubble holds back the deep blue sea water."
+  light: "wavering blue-green light from the water outside the bubble, pale ripples on the white columns"
 - name: Merfolk's shell market
   concept: A round market square with stalls made of giant upright shells, hung with nets, sponges and strings of dried fish.
   ground: Pale round cobbles
@@ -63,6 +66,9 @@ rooms:
   ground: White marble rings
   cover: indoors
   holds: [fight, boss]
+  picture: q136-r12
+  words: "The inside of a round white temple on the bottom of the sea, under water, in a great bubble of air. In its middle at the back lies a gigantic silver shell, high as a tower, its wide opening turned to the front, and streams of shining silver air bubbles rise out of it and up to a round hole in the dome. A ring of slender marble columns stands around it, and behind it waits the dark blue sea."
+  light: "soft silver light from inside the shell, deep blue sea light between the columns"
 curios:
 - name: Collector of human things
   concept: A merwoman at a table, hugging an old boot and a fork like treasures, with a big heap of gold coins to buy more.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Street of drowned columns, Room with a sea wall]
   after: The marble thinker sits flat on the ground, still thinking, and the chest is gone.
+  picture: q136-c1-1
+  words: {title: "A marble thinker sitting on a treasure chest, a little higher than a grown person.", before: "a white marble statue of a bald old thinker with a long beard and a stone cloak, sitting on a small wooden treasure chest with golden bands and a golden lock, his elbow on his knee and his chin in his hand. The chest is a real one, brown and gold, squeezed under the white stone man.", after: "the same white marble statue in the same place, sitting flat on the ground with his stone legs bent, his chin still in his hand in deep thought, lower than before, and no chest anywhere."}
 - name: Man in a fish bowl
   concept: An elf man sitting in a giant round glass bowl with sand and a tiny castle, kept as a pet by the merfolk.
   kind: person
@@ -111,6 +119,8 @@ curios:
   rooms: [Coral flower beds, Street of drowned columns]
   after: The marble lady is completely bald, and looks surprised.
   classic: coral
+  picture: q136-c1-2
+  words: {title: "A marble lady with a tower of coral on her head, more than one and a half times as high as a grown person.", before: "a white marble statue of a noble lady in a long folded stone robe, on a low round stone foot, as high as a person. A great tower of orange coral has grown on her head like a fashionable hairdo, thick branches curling up and out, half as high again as she is.", after: "the same white marble lady on the same foot in the same place, her stone head completely smooth and bald, her eyebrows raised and her mouth a little open in surprise, and no coral anywhere."}
 - name: Jars of fish sauce
   concept: A wooden stand with four tall clay jars of old fish sauce, one of them open, with a long ladle in it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Edge of the great bubble, Street of drowned columns, Jar storehouse]
   after: The marble archway stands open, dripping wet, with nothing in it but air.
+  picture: q136-w1
+  words: {title: "A marble archway with an upright whirlpool in it, twice as high as a grown person.", before: "A white marble archway with one thick pillar at its far end and one at its near end. The whole opening is filled by a roaring blue whirlpool of water that stands upright and spins like a wheel, white foam in spiral lines running to a dark hole in its middle, drops flying from its edge, where it touches the stone all around.", after: "The same white marble archway with the same two pillars, dark and dripping wet, a few strings of green seaweed hanging from its curve, and nothing in its opening but air, so that one looks straight through."}

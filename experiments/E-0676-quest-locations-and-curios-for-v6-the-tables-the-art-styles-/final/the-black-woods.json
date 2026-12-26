@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q221-r6",
+   "words": "The front of a big, dark hunting lodge of black timber with a steep, pointed roof and many gables. White antlers hang over every one of its narrow, red-curtained windows, a heavy arched door with iron hinges is in the middle, and two snarling grey stone wolves sit on blocks at both sides of its steps. An iron spear rack and a pile of split logs stand along the wall, and tall black firs close in behind the roof.",
+   "light": "dull, even daylight, a dim red glow behind the curtains"
   },
   {
    "name": "Wolf kennels",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q221-r12",
+   "words": "A dark, rich bedroom with walls of black carved wood. Where the bed should be stands a carved black coffin with silver handles and an open, red silk lining, on a high heap of brown and white furs. Two giant stuffed brown bears rear up on both sides of it with raised paws and glass eyes. Crossed hunting spears, wolf-head shields and dark paintings of forests hang above, and heavy blood-red curtains are drawn over tall windows.",
+   "light": "candlelight from two tall silver candlesticks and the red glow of a low fireplace, the ceiling in black shade"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Wolf kennels",
     "Lodge yard"
    ],
-   "after": "The wooden post is bare, with only the loose chain hanging from it."
+   "after": "The wooden post is bare, with only the loose chain hanging from it.",
+   "picture": "q221-c1-1",
+   "words": {
+    "title": "A wooden post hung with golden collars, a little higher than a grown person.",
+    "before": "a thick, dark wooden post on a square foot, a little higher than a person, with three iron pegs on each side. From each peg hangs one wide, heavy collar of pure gold with short blunt spikes, six in all. One thin iron chain runs through all six collars and is closed at the front with a small padlock.",
+    "after": "the same dark wooden post on the same foot with the same six iron pegs, all empty, only the loose iron chain hanging down from one of them, and no gold anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Box in the roots",
@@ -175,7 +188,14 @@
     "Woodcutters' clearing",
     "Black stream"
    ],
-   "after": "The roots of the stump are broken apart, with an empty hole where the box was."
+   "after": "The roots of the stump are broken apart, with an empty hole where the box was.",
+   "picture": "q221-c1-2",
+   "words": {
+    "title": "An old tree stump with a box in its roots, higher than a grown person's knee.",
+    "before": "an old, grey tree stump with a torn, jagged top and many thick, twisted roots, which spread out over the ground like the fingers of a big claw. At its front the roots close tightly around a small black iron box with a lock and hold it fast.",
+    "after": "the same grey stump in the same place, the thick roots at its front broken off and bent apart, showing pale, fresh wood, with a dark, empty hole between them, and no box anywhere."
+   },
+   "height": 0.6
   },
   {
    "name": "Sorry werewolf",
@@ -455,7 +475,14 @@
     "Wolf rocks",
     "Lodge yard"
    ],
-   "after": "The coach stands turned to the side on its muddy wheels, and there is plenty of room to walk past."
+   "after": "The coach stands turned to the side on its muddy wheels, and there is plenty of room to walk past.",
+   "picture": "q221-w1",
+   "words": {
+    "title": "A tall black coach sunk in mud, one and a half times as high as a grown person.",
+    "before": "A tall, old-fashioned black coach with silver bats on its corners, curtained windows, two unlit lamps and an empty driver's seat, without horses, standing lengthwise from its far end to its near end and filling the whole way. Its four big black wheels are sunk to their axles in one long, thick heap of wet brown mud.",
+    "after": "The same black coach with the same silver bats, now turned with its narrow back towards the heroes and standing at the far end only, free of the heap, its four wheels whole and coated with mud. The near part of the way beside it is empty and free, with only a flat smear of mud on the ground."
+   },
+   "height": 1.55
   }
  ]
 }

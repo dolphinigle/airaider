@@ -7,6 +7,9 @@ rooms:
   ground: Small flat pebbles
   cover: outdoors
   holds: [fight, curio]
+  picture: q174-r1
+  words: "A row of wooden fishing boats, painted red, turquoise, yellow and white, lies pulled up side by side on a pebble beach, with painted eyes on their bows and nets hung over their sides. Low green cliffs with pink sea flowers curve around behind them. Between the boats and the cliffs lie small rock pools with a glimmer of blue jelly in them, and lobster baskets and striped floats are stacked against a rock."
+  light: "friendly, even seaside daylight, light shade under the boats' round sides"
 - name: Bright jelly pools
   concept: A wide shelf of dark rock at low tide, with hundreds of round pools full of jelly in bright colours.
   ground: Flat dark rock
@@ -63,6 +66,9 @@ rooms:
   ground: Hard wet sea bed
   cover: outdoors
   holds: [fight, boss]
+  picture: q174-r12
+  words: "A hill of clear blue jelly rises on the bare sea bed at the back, smooth and round like an enormous drop. A whole sailing ship is stuck inside it, tilted a little to one side, with its three masts, its white sails still full and its golden lanterns. Strings of air bubbles hang around it. Black rocks with small orange corals, wet ribbed sand and shallow pools lie at the foot of the hill."
+  light: "soft, even daylight, pale blue light shining through the clear jelly"
 curios:
 - name: Seal on money sack
   concept: A fat grey seal lying on a burst sack of gold coins as if it were a cushion.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Boat full of jelly, Fishing boat cove]
   after: The yellow slime sits happily beside the empty helmet, and the box is gone.
+  picture: q174-c1-1
+  words: {title: "A brass diving helmet with a slime in it, on a small box, waist-high to a grown person.", before: "an old, round, dented brass diving helmet with bolts around its collar and one big round window in front, standing on top of a small locked wooden box with iron bands. A yellow slime is stuck inside the helmet and fills it, its two big worried eyes and small mouth pressed against the round glass.", after: "the same brass diving helmet standing on the ground in the same place, empty, its round window open on its hinge, and close beside it, touching it, a round yellow slime with the same two big eyes, smiling happily, and no box anywhere."}
 - name: Stung pearl diver
   concept: A dragonkin man in short trousers, sitting on a rock with red jellyfish stings all over his arm and leg.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Oyster farm, Fishing boat cove]
   after: The four baskets on the sledge are empty, with one open shell in front.
+  picture: q174-c1-2
+  words: {title: "A sledge with four baskets of oysters, waist-high to a grown person.", before: "a low, long wooden sledge with two runners and a pulling rope, and on it four big round wicker baskets in two rows, heaped full of grey, rough, wet oyster shells, a few strips of green seaweed between them, together as high as a person's waist.", after: "the same wooden sledge in the same place with the same four wicker baskets, all empty, so that one looks at their woven insides, and one open oyster shell, silver-white inside, lying on the front of the sledge."}
 - name: Giant clam with pearl
   concept: A giant clam standing wide open, with a small blue slime inside it, hugging a pearl as big as itself.
   kind: animal
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Blowing rocks, Long-haired rocks, Mussel rocks]
   after: The two wet rocks stand alone, with a free way between them.
+  picture: q174-w1
+  words: {title: "A giant jellyfish between two rocks, more than one and a half times as high as a grown person.", before: "Two dark, wet rocks with small shells on them, one at the far end and one at the near end. Between them lies a stranded giant jellyfish, a high, round, clear violet dome like a tent, higher than a person, pressed tightly against both rocks, with a paler flower pattern inside it and its long frilly tentacles spread in front of it on the ground.", after: "The same two dark, wet rocks in the same places, dripping, a thin film of violet slime on their inner sides and a shallow puddle on the ground that joins them, the wide way between them free, and no jellyfish anywhere."}

@@ -91,7 +91,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q032-r9",
+   "words": "A wide hall cut into a mountainside. Its whole back is a row of five tall, pointed arches, hewn out of the pale rock, with thick smooth pillars between them, and through them one sees jagged snowy peaks and blue valleys, a low stone parapet closing each arch at its foot. Iron hooks with small red glass lamps hang in the arches, and worn wall carvings of climbing pilgrims run along the ceiling.",
+   "light": "soft, cool daylight coming evenly through the arches, blue-grey shade in the vault"
   },
   {
    "name": "Slope of broken gods",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q032-r12",
+   "words": "A bare mountain top under a wide open sky. Broad, worn steps cut into the grey rock lead up at the back to a massive stone altar, square and dark, with a carved ring on its front. Four fire bowls of black iron on legs taller than a man stand around it, two before and two behind, with low flames in them. Only the tips of distant peaks look over the edge behind.",
+   "light": "soft, even, cold daylight, small orange gleams around the fire bowls"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Red footprint road",
     "Rock windows"
    ],
-   "after": "It sits on its nest with a puzzled look, and the box is gone."
+   "after": "It sits on its nest with a puzzled look, and the box is gone.",
+   "picture": "q032-c1-1",
+   "words": {
+    "title": "A big eagle on a nest, waist-high to a grown person.",
+    "before": "a big, grown brown eagle with golden neck feathers and a yellow hooked beak, sitting broadly on a flat round nest of thick crossed branches, its feathers fluffed up as if it were hatching. Under its breast, in the middle of the nest, one plainly sees half of a small iron box with a lock.",
+    "after": "the same brown eagle sitting on the same nest of branches, its head tilted to one side, looking down under itself with a puzzled look, and only bare twigs and a few feathers there, no box."
+   },
+   "height": 0.7
   },
   {
    "name": "Woman on an altar",
@@ -300,7 +313,14 @@
     "Rock windows",
     "Red footprint road"
    ],
-   "after": "The stone goat wears two crooked wooden horns."
+   "after": "The stone goat wears two crooked wooden horns.",
+   "picture": "q032-c1-2",
+   "words": {
+    "title": "A stone goat with golden horns, a little higher than a grown person with its horns.",
+    "before": "a life-size mountain goat carved out of rough grey stone, standing on all four legs on a low flat stone base, with a long stone beard. On its head sit two big ridged horns, curved backwards, of real shining gold, rubbed smooth and gleaming at their tips.",
+    "after": "the same grey stone goat on the same base, with two crooked, knotty brown wooden branches in place of the golden horns, one a little longer than the other, which make it look rather silly."
+   },
+   "height": 1.1
   },
   {
    "name": "Basket of warm socks",
@@ -456,7 +476,14 @@
     "Candle hall",
     "Sleeping niches"
    ],
-   "after": "There is a big hole in the middle of the wax, high enough to walk through."
+   "after": "There is a big hole in the middle of the wax, high enough to walk through.",
+   "picture": "q032-w1",
+   "words": {
+    "title": "A wall of melted candle wax between two iron stands, one and a half times as high as a grown person.",
+    "before": "Two tall black iron candle stands with wide, three-legged feet and many arms, one at the far end and one at the near end. Between them thousands of white candles have melted into each other to one thick, lumpy, cream-white wall that closes the whole way, with long frozen drips down its side and hundreds of candle stumps sticking out of it, a few with tiny flames along its top.",
+    "after": "The same two iron stands with the same white wall of wax between them. In its middle there is now a big hole with smooth, rounded, dripping edges, reaching down to the ground and higher than a person, through which one looks to the other side."
+   },
+   "height": 1.6
   }
  ]
 }

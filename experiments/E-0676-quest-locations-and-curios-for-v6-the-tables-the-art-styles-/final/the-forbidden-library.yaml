@@ -44,6 +44,9 @@ rooms:
   ground: A wide wooden gallery
   cover: indoors
   holds: [fight, curio]
+  picture: q069-r8
+  words: "Two endless walls of dark wooden bookshelves, facing each other like the cliffs of a gorge, run away into the depth of the picture and rise out of sight, packed with thousands of old books. Long thin ladders lean on them at every height, narrow bridges with rope rails cross from one to the other, and little green-shaded lamps shine at every shelf. In front of the gorge runs a carved wooden railing, behind a broad gallery floor."
+  light: "warm light from hundreds of small green and golden lamps, deep darkness between the shelves above and below"
 - name: Paper garden
   concept: A walled garden court in the middle of the library, where the hedges, flowers and trees are all folded out of white paper.
   ground: Fine white gravel
@@ -64,6 +67,9 @@ rooms:
   ground: Smooth black marble
   cover: indoors
   holds: [fight, boss]
+  picture: q069-r12
+  words: "A round, dark hall with one open book as big as a house. It lies on a massive black stone stand at the back, its two thick halves of cream-white pages rising like hills, its black leather cover studded with iron. Violet light pours up out of the pages, and a few loose pages float in it. Tall narrow niches with chained smaller books ring the walls, thick iron chains run from the great book's corners to the floor."
+  light: "violet light pouring from the open pages, the walls and chains edged with violet, the roof dark"
 curios:
 - name: Fat bookworm
   concept: A white bookworm as long as a person, with small round eyes and gold coins shining through its fat belly.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Map room, Green lamp reading room]
   after: There is a square hole between the little drawers where the box was.
+  picture: q069-c1-1
+  words: {title: "A tall wooden cabinet with a hundred little drawers, one and a half times as high as a grown person.", before: "a tall, dark wooden cabinet on four short feet, its whole front made of a hundred little square drawers with round brass knobs, row above row. In the middle, where one drawer should be, a small locked iron box sits instead, a tight fit, its grey front and its lock plainly different from the wood around it.", after: "the same tall cabinet with the same little drawers in the same place, three of them pulled out a little, and in the middle, where the box was, only a square, dark, empty hole."}
 - name: Woman stuck in a book
   concept: An orc woman in leather armour, stuck up to her waist in the pages of a giant open book.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: ["Bookbinder's workshop", Bookshelf cliffs]
   after: The little tree stands there with bare white branches.
+  picture: q069-c1-2
+  words: {title: "A small white tree on a heap of old books, a little higher than a grown person.", before: "a small tree with a slim, snow-white trunk growing out of the top of a low heap of old brown books. Its leaves are golden sheets of paper, dozens of them, each covered with fine glowing wavy lines, hanging from all its white branches like autumn foliage.", after: "the same small white tree on the same heap of old books, its white branches completely bare, not one golden sheet left on it."}
 - name: Rack of fine leather
   concept: A wooden rack with rolls of fine leather for book covers, in red, green, blue and gold.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Library entrance hall, Crossing stairs, Bookshelf cliffs]
   after: The bookshelf has swung wide open like a door, with the red book sticking halfway out.
+  picture: q069-w1
+  words: {title: "A tall bookshelf between two pillars, almost twice as high as a grown person.", before: "Two square dark wooden pillars, one at the far end and one at the near end, with a heavy cornice across their tops. Between them stands one tall bookshelf that fills the whole way like a wall, all its boards packed with old books, grey with dust and cobwebs. Only one red book in the middle is clean and shining.", after: "The same two pillars with the same cornice. The whole bookshelf has swung open like a door, hinged on the far pillar and folded back against it, still full of its grey, dusty books, with the red book sticking halfway out. The way between the pillars is free and one looks straight through it."}

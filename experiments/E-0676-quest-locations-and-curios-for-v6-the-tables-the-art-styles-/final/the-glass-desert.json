@@ -12,7 +12,10 @@
     "fight",
     "curio"
    ],
-   "classic": "dunes"
+   "classic": "dunes",
+   "picture": "q055-r1",
+   "words": "High yellow sand dunes with sharp, curved crests lie one behind another like great waves. Between them, half covered by the sand, shine the first smooth, rounded pieces of clear green glass, some like frozen puddles, one as big as a hut and shaped like a splash in the air. The wind has drawn fine ripples over all the slopes, a few dry thorn bushes stand in the hollows, and a long row of green glints leads to the horizon.",
+   "light": "soft, even desert daylight, mild green reflections around the glass"
   },
   {
    "name": "Green glass waves",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q055-r12",
+   "words": "A ring of giant glass spikes, each as high as a church tower and curved inwards like the petals of a closing flower, stands around the back of a wide, smooth hollow. The glass is clear green at the foot and nearly white at the tips, with streaks of trapped sand and rows of bubbles inside. Old bones lie sunk in the glass at their feet, and pale dunes shine through between them.",
+   "light": "soft, even daylight, tinted pale green by the glass"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "High yellow dunes",
     "Caravan in the glass"
    ],
-   "after": "It sits on the bare rock with its eyes half closed, and the box is gone."
+   "after": "It sits on the bare rock with its eyes half closed, and the box is gone.",
+   "picture": "q055-c1-1",
+   "words": {
+    "title": "A big vulture on a flat rock, almost as high as a grown person.",
+    "before": "a big, grown, grumpy vulture with dark brown feathers, a white ruff and a wrinkled, bald pink head, sitting with drooping wings on a small iron box, which stands plainly under it like a cushion on top of a flat, knee-high yellow rock. It looks down its hooked beak with a scowl.",
+    "after": "the same vulture sitting on the same flat yellow rock, its feathers directly on the bare stone, its bald head drawn into its ruff, its eyes half closed in contentment, and no box anywhere."
+   },
+   "height": 0.95
   },
   {
    "name": "Thirsty traveller",
@@ -225,7 +238,14 @@
     "Sunken pillars"
    ],
    "after": "Only his sour face and his roped hands look out of the heap of sand.",
-   "classic": "buried in sand to the neck"
+   "classic": "buried in sand to the neck",
+   "picture": "q055-c1-2",
+   "words": {
+    "title": "A catkin man in a heap of sand.",
+    "before": "a slim, grown furry catkin man with a cat's head, sleek black fur all over and long white whiskers, in a loose brown shirt with a red scarf around his neck, standing up to his waist in a big, steep heap of yellow sand. With both hands he pushes sand over a brown sack beside him, out of which silver plates and cups stick, and looks around nervously.",
+    "after": "the same man with the same cat's face and black fur in the same heap of sand, now heaped up to his neck, so that only his head with a sour look and his two hands, tied together at the wrists with rope, stick out of the sand in front. The sack is gone."
+   },
+   "height": null
   },
   {
    "name": "Silver mirror shards",
@@ -453,7 +473,14 @@
     "Deep glass crack",
     "Green glass waves"
    ],
-   "after": "The middle spikes are broken off at the ground, and there is a wide gap between the others."
+   "after": "The middle spikes are broken off at the ground, and there is a wide gap between the others.",
+   "picture": "q055-w1",
+   "words": {
+    "title": "A row of glass spikes, a third higher than a grown person.",
+    "before": "One long row of tall, sharp, pointed spikes of clear green glass, higher than a person, growing close beside each other out of one low, joined ridge of melted glass, from the far end to the near end, so close that not even an arm fits between them, their edges as sharp as knives.",
+    "after": "The same row of green glass spikes with a wide gap in its middle: there the spikes and the ridge are broken off flat at the ground. Three or four spikes still stand at the far end and three or four at the near end, and small green splinters lie in a little heap at the foot of each group."
+   },
+   "height": 1.35
   }
  ]
 }

@@ -12,6 +12,9 @@ rooms:
   ground: Smooth grey stone
   cover: indoors
   holds: [fight, curio]
+  picture: q053-r2
+  words: "A long, high tunnel of smooth grey stone runs away from us into the dark, and against both its walls lean hundreds of empty suits of armour, close together like coats in a wardrobe: silver, black, bronze, some with plumes, some half melted, their visors open on nothing. Lances, crested shields and faded banners stand between them. Two big old bronze lamps hang on chains from the roof further back."
+  light: "dim, golden light from the bronze lamps and from a far glow at the tunnel's end, small gleams on the steel"
 - name: Kobold sorting cave
   concept: A low cave full of the kobolds' little shelves and baskets, with stolen cups, spoons and candlesticks sorted by size.
   ground: Swept stone
@@ -64,6 +67,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: dragon's hoard
+  picture: q053-r12
+  words: "A vast cavern filled with hills of gold coins that rise up against its dark walls. In their middle the gold is pressed into one huge, clear hollow in the shape of a curled-up sleeping dragon, with the print of its long neck, its wing and its winding tail. Jewelled crowns, silver plates, a golden harp and the prow of a golden ship stick out of the slopes, and pale stone pillars, grown together from roof to ground, stand behind."
+  light: "warm, soft golden light reflected from the coins, the cavern roof in dark brown shade"
 curios:
 - name: Kobold coin counter
   concept: A little table piled up with high towers of gold coins, a tiny kobold with round glasses writing in a thick book behind them.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Heap of thrones, Stolen paintings cave]
   after: The stone king holds out two hands without fingers, and the box is gone.
+  picture: q053-c1-1
+  words: {title: "A stone king holding a box, a little higher than a grown person.", before: "a statue of an old king in grey stone, standing on a low round base, with a long beard, a pointed crown and a heavy stone cloak. In front of his chest he holds a small box of real dark iron, his thick stone fingers closed tightly around it from both sides.", after: "the same grey stone king on the same base, holding out his two stone hands in front of his chest, all their fingers broken off to short stumps, small chips of stone on the ground below, and nothing in them."}
 - name: Man turned to gold
   concept: A wolfkin warrior turned into solid gold, with only one hand still alive and waving for help.
   kind: person
@@ -130,6 +138,8 @@ curios:
   rooms: [Tunnel of empty armour, Purple crystal crack]
   after: The skull sits on its pillar without the crown, its eyes dark.
   classic: crown on a skull
+  picture: q053-c1-2
+  words: {title: "A king's skull on a stone pillar, a little higher than a grown person.", before: "a slim, round pillar of dark stone with a square foot and a square top, and on it a clean, old, ivory-yellow human skull with its lower jaw, a green ghostly light glowing in both its eye holes. It wears a heavy golden crown with high points, set with red, blue and green jewels.", after: "the same skull on the same pillar in the same place, its bald top bare, without the crown, its eye holes black and dark, its jaw a little open as if in a sigh of relief."}
 - name: Throne with hot water bottles
   concept: A wide velvet throne heaped with fat hot water bottles and a fur cloak, where tired kobolds take their naps.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Scorched cave mouth, Tunnel of empty armour, Purple crystal crack]
   after: The golden bars are bent wide apart in the middle, and the way through is open.
+  picture: q053-w1
+  words: {title: "A golden barred gate between two stone posts, almost twice as high as a grown person.", before: "Two thick grey stone posts, one at the far end and one at the near end, and between them one locked gate of smooth, round, upright bars of pure gold, each as thick as an arm, held together by a golden beam at the top and one at the bottom, a big golden lock plate in the middle. The gaps between the bars are only as wide as a hand.", after: "The same two stone posts with the same golden gate, still locked. Its middle bars are bent far apart, to the far and to the near side, like a drawn curtain, so that a tall, pointed oval opening goes through the middle, big enough for a person to step through."}

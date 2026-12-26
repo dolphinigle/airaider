@@ -53,6 +53,9 @@ rooms:
   ground: Flat red rock
   cover: outdoors
   holds: [fight, curio]
+  picture: q005-r10
+  words: "A long, smooth wall of deep red rock, with a row of five old stone camel heads carved out of it, worn round by wind and hands. Clear water runs from their mouths in thin streams into a long, green-stained stone trough. Date palms with ripe orange fruit stand behind both ends of the wall, clay jars are lined up beside the trough, and soft green ferns grow wherever the water splashes."
+  light: "soft, even desert daylight, cool shade under the stone heads"
 - name: Raider chief's tent
   concept: An enormous silk tent on golden poles, with hundreds of small lamps and a throne made of piled-up cushions.
   ground: Layers of rich carpets
@@ -63,6 +66,9 @@ rooms:
   ground: Wind-swept flat sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q005-r12
+  words: "A gigantic old lion of pale yellow stone with the calm, bearded, crowned head of a king, half sunk in the sand and filling the whole back of the picture, its nose chipped, one ear gone. Between its two long outstretched paws the raiders have put up their camp: brown and red striped tents, tall poles with torn black flags, and stacked saddles and water skins. Low dunes lie at both sides."
+  light: "soft, even daylight, pale violet shade between the great paws"
 curios:
 - name: Saddle full of coins
   concept: A richly stitched camel saddle on a wooden stand, so stuffed with gold coins that its seams are splitting.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Skull post dunes, Camel head spring]
   after: The cactus stands there with its arms up, and the box is gone.
+  picture: q005-c1-1
+  words: {title: "A green cactus with a box in its arms, a third higher than a grown person.", before: "a tall, thick green cactus with one round stem and two raised, bent arms, covered all over with long white spines, growing out of a small mound of sand and stones. A small black iron box is stuck fast between its stem and one arm, high up, pressed in among the spines.", after: "the same cactus on the same small mound, its two arms stretched up in the air as if it had been told to surrender, with nothing between them but its own spines."}
 - name: Woman buried in sand
   concept: A catfolk woman buried up to her neck in a high heap of sand, with flat ears and a very annoyed face.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Camel head spring, Skull post dunes]
   after: The rock is bare except for a few loose golden scales.
+  picture: q005-c1-2
+  words: {title: "A giant golden snake skin draped over a rock, waist-high to a grown person.", before: "the empty, dry shed skin of a giant snake, thin and flat like a long cloth, with round scales that shine like gold coins, draped in four or five big loose loops over a low, flat brown rock, so that both of its limp, hollow ends hang down to the ground.", after: "the same flat brown rock in the same place, quite bare, with only six or seven loose round golden scales lying on top of it."}
 - name: Loaded camel
   concept: A kneeling camel under a mountain of bundles, pots and rolled cloth, so big that only its head and feet can be seen.
   kind: animal
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Mud hut lane, Palm grove, Camel head spring]
   after: The gate stands wide open, and the cobra sits in a basket beside it, swaying gently.
+  picture: q005-w1
+  words: {title: "A wooden gate between two palm trunks with a cobra on it, one and a half times as high as a grown person.", before: "Two thick, cut-off palm trunks, one at the far end and one at the near end, with a shut double gate of sun-bleached planks filling the whole way between them. Each wing has one big iron ring handle in the middle, and a long, living, olive-brown cobra is wound tightly through both rings like a rope that ties them together. Its front part rises up in front of the gate, the hood spread, hissing towards the heroes.", after: "The same two palm trunks, each with its own wing of the gate swung wide open, the iron rings empty and the way between them free. The same cobra sits in a round open wicker basket at the foot of the far trunk, its head and spread hood raised over the rim, swaying peacefully."}

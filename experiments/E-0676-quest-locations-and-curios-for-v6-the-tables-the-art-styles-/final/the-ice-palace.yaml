@@ -12,6 +12,9 @@ rooms:
   ground: A broad snowy ledge
   cover: outdoors
   holds: [fight, curio]
+  picture: q222-r2
+  words: "A glacier with a deep blue crack running through it far behind a broad, snowy floor. A slender, arched bridge of clear blue ice, with icicles hanging from its underside and a low railing of ice, spans the crack further back and leads to a high wall of white and turquoise ice with a dark pointed gateway in it. Sharp ice needles as tall as trees stand on both sides, and grey mountain peaks rise behind."
+  light: "cold, even daylight, deep blue shade inside the ice"
 - name: Ice quarry
   concept: A cliff of clear ice cut into giant steps, with wooden cranes, long saws and sledges standing under it.
   ground: Flat sawn ice
@@ -63,6 +66,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: throne room
+  picture: q222-r12
+  words: "A shining hall of blue-white ice. At its back stands a throne of clear ice as high as a house, with bat wings carved into its sides, and hundreds of long, sharp icicles spread out behind it in a half circle like the rays of a crown. Tall pillars of ice with frozen white roses inside them line both walls, chandeliers of icicles hold small blue flames, and dark red velvet curtains, stiff with frost, hang between the pillars."
+  light: "cold blue light from the small flames, white glints on the icicles, the red curtains in shade"
 curios:
 - name: Frozen fountain
   concept: A round fountain frozen solid, with hundreds of gold coins shining inside the ice of its basin.
@@ -83,6 +89,8 @@ curios:
   rooms: [Ice quarry, Frozen kitchen]
   after: The middle block has a big hole in it, and the box is gone.
   classic: ice blocks
+  picture: q222-c1-1
+  words: {title: "Three big blocks of ice stacked up, a little higher than a grown person.", before: "three big, square blocks of clear, pale blue ice, stacked exactly on each other, together a little higher than a person, with melted, rounded edges. Inside the middle block, frozen in and seen clearly through the ice, is a small brown wooden box with a lock.", after: "the same three blocks of ice stacked in the same place, a big, deep, rough hole in the front of the middle one, empty inside, some water dripping from its edge, and no box anywhere."}
 - name: Woman frozen in ice
   concept: A tall warrior woman frozen up to her shoulders in a block of ice, with blue lips and an angry face.
   kind: person
@@ -112,6 +120,8 @@ curios:
   rooms: [Ice bridge, Frozen waterfall hall]
   after: The black lamp post is bare, without a single frost rose.
   classic: frost crystal
+  picture: q222-c1-2
+  words: {title: "A black iron lamp post overgrown with crystal roses, more than one and a half times as high as a grown person.", before: "a black iron lamp post on a round, stepped foot, with a six-sided glass lantern on its top. Big, open roses of pale blue frost crystal, each as big as a head, with thorny stems of frost, have grown up around it from the foot to the lantern and sparkle like cut diamonds.", after: "the same black iron lamp post with the same foot and lantern, slim and bare, a little white frost on its iron, without a single rose or stem."}
 - name: Frozen feast
   concept: A long table with a roast goose, pies and cakes on it, all frozen hard and white with frost.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Giant ice stairway, Ice bridge, Hall of frozen banners]
   after: Both wings of the gate stand wide open, wet and free of ice.
+  picture: q222-w1
+  words: {title: "A silver double gate frozen shut between two posts of ice, more than one and a half times as high as a grown person.", before: "Two thick, square posts of blue-white ice with pointed tips, one at the far end and one at the near end. Between them stands a closed double gate of silver bars bent into roses and bats, filling the whole way, and one thick, cloudy sheet of ice with hanging icicles covers the gate all over and is frozen fast to both posts.", after: "The same two posts of ice. Both wings of the same silver gate, wet, shiny and free of ice, are swung wide open, one beside each post, and the way between them is empty, with only a flat puddle on the ground."}

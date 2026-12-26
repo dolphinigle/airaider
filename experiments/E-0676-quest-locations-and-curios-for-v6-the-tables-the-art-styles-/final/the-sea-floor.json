@@ -32,7 +32,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q140-r3",
+   "words": "A deep forest of giant seaweed on the bottom of the sea, all of it under water. Broad green and golden ribbons as high as church towers rise side by side from the sea bed and all sway gently to one side, with round air bladders like lanterns. Between them one looks into clear blue-green depth, where more and more dark stems fade away. Round red corals, white sponges and a half-buried stone jar sit at their feet.",
+   "light": "soft blue-green light sinking through the water from high above, golden where it touches the seaweed"
   },
   {
    "name": "Merfolk's seaweed fields",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q140-r12",
+   "words": "A round valley on the bottom of the sea, all of it under water. In its middle, on a ring of giant open shells, rests one single round pearl as big as a house, glowing white and gold like a sun and lighting the whole sea floor. Gentle hills of golden sand curve around it, covered with gardens of pink, orange and violet corals, and sea fans as tall as trees all bend towards the pearl. Small bubbles rise everywhere.",
+   "light": "a strong, warm golden glow from the giant pearl, fading into deep blue water at the edges"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Seaweed forest",
     "Coral tower street"
    ],
-   "after": "It holds on to a branch of red coral with its curled tail, and the box is gone."
+   "after": "It holds on to a branch of red coral with its curled tail, and the box is gone.",
+   "picture": "q140-c1-1",
+   "words": {
+    "title": "A golden sea horse, as high as a grown person.",
+    "before": "a golden sea horse as tall as a person, standing upright on the thick lower curve of its ringed tail, with a crown of small spikes, a transparent yellow back fin and gentle dark eyes. The end of its curled tail is wrapped twice around a small locked box with silver edges and holds it in front of its belly.",
+    "after": "the same golden sea horse in the same place, the end of its curled tail wrapped around a branch of red coral, its eyes half shut contentedly, and no box anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Living scarecrow",
@@ -275,7 +288,14 @@
     "Merfolk's seaweed fields",
     "Seaweed forest"
    ],
-   "after": "The barrow is empty except for a few green shreds."
+   "after": "The barrow is empty except for a few green shreds.",
+   "picture": "q140-c1-2",
+   "words": {
+    "title": "A wooden barrow with seaweed bales, chest-high to a grown person.",
+    "before": "a wooden barrow with one wheel in front, two legs and two handles, piled up with six tight, square bales of dark green seaweed, each tied crosswise with yellow string, frilly green edges sticking out of them, as high as a person's chest.",
+    "after": "the same wooden barrow in the same place on its wheel and its two legs, empty, its bare wet boards showing, with a few green shreds of seaweed on them and one hanging over the edge."
+   },
+   "height": 0.95
   },
   {
    "name": "Stormy ship in a bottle",
@@ -453,7 +473,14 @@
     "Coral tower street",
     "Seaweed forest"
    ],
-   "after": "It sleeps on with its back arched high like a bridge, and the way leads through under its belly."
+   "after": "It sleeps on with its back arched high like a bridge, and the way leads through under its belly.",
+   "picture": "q140-w1",
+   "words": {
+    "title": "A giant pink sea slug, more than one and a half times as high as a grown person.",
+    "before": "A giant pink sea slug with round yellow spots, soft and fat, higher than a person, lies there stretched out like a wall, flat on its belly without a gap under it. Its head with two short, drooping feelers and closed eyes rests at the near end, and a frill of feathery yellow gills sits on its back near the far end. It sleeps deeply.",
+    "after": "The same pink sea slug with the same yellow spots, still asleep with its eyes closed, its head resting at the near end and its tail at the far end, its middle arched up high like a bridge, so that a wide, open arch, higher than a person, leads through under its belly."
+   },
+   "height": 1.7
   }
  ]
 }

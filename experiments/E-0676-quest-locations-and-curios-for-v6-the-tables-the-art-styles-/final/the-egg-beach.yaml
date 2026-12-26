@@ -42,6 +42,9 @@ rooms:
   ground: Hard wet sand
   cover: indoors
   holds: [fight, curio]
+  picture: q124-r8
+  words: "The inside of a wide, round tunnel dug through dark, wet sand, running straight back until it bends away. Bleached, crooked ribs of driftwood hold up its walls and roof, one behind the other like the ribs of a whale. White shells and round pebbles sit in layers in the sand, thin threads of water run down the walls, old fishing nets hang from the ribs, and oil lamps made of big shells stand in small niches."
+  light: "warm light from the shell lamps in the niches, a pale grey glimmer from the far bend, wet sand gleaming"
 - name: Shell burrow
   concept: A round burrow whose walls and roof are covered with thousands of pink and white seashells.
   ground: Fine crushed shells
@@ -63,6 +66,9 @@ rooms:
   ground: Smooth swept sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q124-r12
+  words: "A huge ring wall of packed golden sand, as high as a castle wall, curves around the back of the picture, with the marks of enormous claws in its steep sides. At its foot, far back, lie hundreds of pale blue eggs as big as barrels, heaped in a wide hollow. At one side the ring stands open, and through the gap one sees green sea and white surf. Dry seaweed and driftwood hang over the top of the wall."
+  light: "soft, even seaside daylight, cool blue shade along the foot of the sand wall"
 curios:
 - name: Cook in an egg
   concept: A huge orc man in a cook's apron, stuck up to his chest in a giant cracked egg, with yolk in his hair.
@@ -102,6 +108,8 @@ curios:
   holds: [loot box]
   rooms: [Dunes full of holes, Wet sand tunnel]
   after: The heap of eggs is as high as before, with a square hole in it.
+  picture: q124-c1-1
+  words: {title: "A heap of speckled eggs, waist-high to a grown person.", before: "a neat, round heap of cream-coloured eggs with brown speckles, each as big as a melon, piled up as high as a person's waist. A small iron box with a lock lies wedged among them in the middle of the front, with eggs above, below and beside it.", after: "the same heap of speckled eggs in the same place and just as high, not one egg broken, with a dark, empty square hole in the middle of its front where the box was."}
 - name: Giant dragonfly wings
   concept: "A dead dragonfly as long as a boat, its four standing wings sparkling like cut glass in every colour of the rainbow."
   kind: thing
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Quiet egg bay, White sea pillars]
   after: Only the long blue body of the dragonfly is left, without its wings.
+  picture: q124-c1-2
+  words: {title: "A dead dragonfly as long as a boat, as high as a grown person with its wings.", before: "a dead giant dragonfly as long as a rowing boat, lying on its belly with its long, thin, shining blue body stretched out and its legs folded. Four long wings stand straight up from its back, as high as a person, clear as cut glass and sparkling in every colour of the rainbow.", after: "the same long blue dragonfly body lying in the same place, with only four tiny clean stumps on its back, and no wings anywhere."}
 - name: Tub of black caviar
   concept: "A wooden tub full of tiny, shining black eggs, a silver spoon standing in it and slices of buttered bread along its edge."
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Wet sand tunnel, Shell burrow, White sea pillars]
   after: The eggs lie in two neat heaps at the rocks, with a wide path between them.
+  picture: q124-w1
+  words: {title: "A wall of giant grey eggs between two rocks, one and a half times as high as a grown person.", before: "Two tall, dark, wet rocks, one at the far end and one at the near end. Between them smooth grey eggs as big as barrels are piled up like cannonballs, row upon row, up to the tops of the rocks, and touch both rocks, so that there is no gap anywhere.", after: "The same two rocks in the same places. The same grey eggs now lie in two neat heaps, one leaning against the far rock and one against the near rock, and the wide way between the two heaps is free."}

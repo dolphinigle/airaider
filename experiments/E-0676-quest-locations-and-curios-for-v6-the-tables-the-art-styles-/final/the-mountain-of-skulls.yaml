@@ -18,6 +18,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: wall of skulls
+  picture: q320-r3
+  words: "A wall as high as a tower, stretching across the whole back and built only of old, dry, yellow-white animal and monster skulls, laid as neatly as bricks: skulls with curled horns, with long tusks, with beaks and with one big eye hole. Dry golden grass grows out of their eyes like hair. Giant rib bones stand like buttresses in front of it, and on top a row of the biggest horned skulls looks down."
+  light: "pale, dry, even daylight, brown shade in the eye holes"
 - name: Slope of loose skulls
   concept: A steep slope of thousands of loose skulls, a crooked wooden stair climbing up through them.
   ground: Rough grey planks
@@ -64,6 +67,9 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
   classic: throne of bones
+  picture: q320-r12
+  words: "A stone throne as high as a house stands on the broad top of a mountain made of skulls. It is rough and grey, with arms like fists, and behind it giant curved bones are spread out like the feathers of a fan, higher than the throne itself. Heaps of old, pale skulls with horns slope up at both sides of it, with rusty swords and torn red war flags stuck between them."
+  light: "soft, cloudy daylight, cool grey shade under the throne"
 curios:
 - name: Giant skull full of gold
   concept: A giant's skull as high as a person's chest, filled with gold coins up to its eye holes.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Wall of horned skulls, "Shamans' horn ledge"]
   after: Both bony arms lie flat on the stone block, and the box is gone.
+  picture: q320-c1-1
+  words: {title: "Two orc skeletons arm-wrestling at a stone block, as high as a grown person's chest.", before: "a square grey stone block like a table, with two clean, white orc skeletons with tusks sitting on small stones at its two sides, in rusty shoulder plates, joined with the block into one group. Each has one elbow on the block, and their two bony hands grip each other above its middle, both forearms upright, and a small locked box stands on the block between their elbows.", after: "the same two skeletons at the same stone block, leaning back quietly on their stones, both bony arms lying flat and loose on top of the block, and the place between them empty, with no box."}
 - name: Scout among the skulls
   concept: "A catfolk woman in scout's clothes, stuck up to her waist in a heap of skulls, stretching out both hands to the squad for help."
   kind: person
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Blood lake, Jawbone arch]
   after: The white bone tree stands there without a single fruit.
+  picture: q320-c1-2
+  words: {title: "A small white tree made of bones, one and a half times as high as a grown person.", before: "a small white tree made only of smooth bones, its trunk of long bones twisted around each other, its roots like bony toes spread on the ground, its branches ending in thin bony fingers. A dozen shining round red fruits, clear like glass, hang from the fingertips on thin stalks.", after: "the same white bone tree in the same place with the same branches, every bony finger bare and empty, without one single red fruit."}
 - name: Barrow of bone meal
   concept: A big wheelbarrow stacked with sacks of ground bone, a shovel stuck between them.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Jawbone arch, Wall of horned skulls, Terrace of broken weapons]
   after: The gate stands wide open, and the stone face smiles with its eyes shut.
+  picture: q320-w1
+  words: {title: "A gate of tusks with a big stone face in it, nearly twice as high as a grown person.", before: "A closed gate of upright white tusks, tied side by side, between two posts of piled skulls, one at its far end and one at its near end. In the middle of the gate sits a big grey stone face of a grown orc with tusks and a flat nose, as high as half the gate, listening with raised eyebrows, one big stone hand held behind its ear.", after: "The same two skull posts with the gate of tusks swung wide open away from the heroes in one piece, still hanging on the far post, the way between the posts free. The same stone face is still in the gate, now smiling broadly with its eyes shut."}

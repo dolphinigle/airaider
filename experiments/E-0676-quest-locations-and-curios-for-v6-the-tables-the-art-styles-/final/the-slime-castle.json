@@ -32,7 +32,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q178-r3",
+   "words": "The square yard of a grey castle, with walls of three floors around the back. Out of every window, arrow slit and door thick, clear green jelly swells in fat, round bulges like dough out of a bowl, pushing the shutters aside and carrying a wooden chair with it. A round corner tower wears a cap of jelly on its pointed roof. A stone well, a wooden stable and a rack of practice swords stand along the walls.",
+   "light": "even daylight, soft green gleams under the bulging windows"
   },
   {
    "name": "Larder of hanging hams",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q178-r12",
+   "words": "A high throne hall whose whole back is one wall of glowing, clear blue-green jelly, from the ground up to the vault. Deep inside it one sees a golden throne on three steps, tilted a little, two long red banners and a crown, all floating quite still as if in glass. Rounded lumps of jelly push forward between black marble columns, tall iron candle stands lean at both sides, and a torn red carpet disappears into the jelly.",
+   "light": "a calm blue-green glow from the jelly wall, the columns in front of it dark"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Kitchen of copper moulds",
     "Larder of hanging hams"
    ],
-   "after": "The red jelly castle is cut in two halves, and the box is gone."
+   "after": "The red jelly castle is cut in two halves, and the box is gone.",
+   "picture": "q178-c1-1",
+   "words": {
+    "title": "A dessert jelly shaped like a castle, chest-high to a grown person.",
+    "before": "a giant red dessert jelly in the shape of a castle with four round towers and battlements, clear and shining like glass, as high as a person's chest, standing on a wide, flat silver plate. In its middle one sees the dark shape of a small locked box through the red.",
+    "after": "the same red jelly castle on the same silver plate in the same place, cut cleanly from top to bottom into two halves that have slid a little apart, an empty square hollow in the cut faces, and no box anywhere."
+   },
+   "height": 0.85
   },
   {
    "name": "Castle maid with mop",
@@ -225,7 +238,14 @@
     "Jelly moat",
     "Bulging castle yard"
    ],
-   "after": "He sits with both feet locked in the stocks, his hands roped together and his own hoop around his neck."
+   "after": "He sits with both feet locked in the stocks, his hands roped together and his own hoop around his neck.",
+   "picture": "q178-c1-2",
+   "words": {
+    "title": "An orc man behind a pair of stocks.",
+    "before": "a grown, stout orc man with green skin, short tusks and a curled black moustache, in a red circus coat with golden braid, white trousers and black boots, sitting on a low stool behind wooden foot stocks: two thick boards with two half-round holes, held by two short posts, the upper board swung up. His feet rest comfortably in the open notches of the lower board, and he grins and holds up a hoop wound with red ribbon.",
+    "after": "the same man with the same face, moustache and clothes, sitting on the same stool, both boards of the same stocks shut and locked around his ankles, his wrists tied together in front of him with rope, his own ribboned hoop hanging around his neck, looking glum."
+   },
+   "height": null
   },
   {
    "name": "Silver bars in jelly",
@@ -454,7 +474,14 @@
     "Bulging castle yard"
    ],
    "after": "The bridge lies flat between its two posts, and everyone can walk over it.",
-   "classic": "drawbridge winch"
+   "classic": "drawbridge winch",
+   "picture": "q178-w1",
+   "words": {
+    "title": "A small drawbridge pulled up between two stone posts, nearly twice as high as a grown person.",
+    "before": "Two thick square stone posts, one at the far end and one at the near end. Between them a small drawbridge of heavy brown planks with iron bands is pulled up and stands upright like a closed door, higher than a person, held by two chains from its top corners to the tops of the posts. A rusty iron winch with a crank is fixed to the near post.",
+    "after": "The same two stone posts with the same winch. The same small bridge of brown planks is let down and lies flat on the ground between the two posts, its two chains hanging loosely from the tops of the posts to its front corners, and the way over it is free."
+   },
+   "height": 1.8
   }
  ]
 }

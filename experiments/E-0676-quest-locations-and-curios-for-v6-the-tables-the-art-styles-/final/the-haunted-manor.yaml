@@ -55,6 +55,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: dusty attic
+  picture: q091-r10
+  words: "A long attic under a steep bare roof, its dark beams meeting high above like the ribs of a ship. One round window with a cross of thin bars sits at the far end, and everything in front of it is crammed along both sides: old travel trunks with brass corners, tall empty birdcages, three dress dummies, a rocking horse, rolled carpets, a cracked mirror under a grey sheet. Thick cobwebs hang from beam to beam."
+  light: "pale light from the round window, dust floating in it, soft brown darkness under the roof"
 - name: Foggy stair hall
   concept: A high entrance hall with a wide double staircase, white fog creeping down its steps from the floor above.
   ground: Black and white tiles
@@ -65,6 +68,9 @@ rooms:
   ground: A dark round carpet
   cover: indoors
   holds: [fight, boss]
+  picture: q091-r12
+  words: "A round tower room. In its middle, far back, stands a huge round table of black polished wood with a ring of tall, empty, carved chairs around it and a glass ball on a silver claw in its centre. The curved walls behind are all shelves from the floor to the pointed ceiling, and on every shelf burn white candles, hundreds of them, their wax hanging down in long curtains. Dark purple drapes frame two narrow windows."
+  light: "warm, trembling light from hundreds of candles, a cold blue gleam in the glass ball"
 curios:
 - name: Torn armchair
   concept: A fat old armchair with a burst seat, gold coins shining between the stuffing and the springs.
@@ -75,6 +81,8 @@ curios:
   holds: [gold]
   rooms: [Dust sheet parlour, Dusty attic]
   after: The armchair stands there with its stuffing hanging out, and not one coin is left in it.
+  picture: q091-c1-1
+  words: {title: "A fat old armchair, as high as a grown person's chest.", before: "a fat old armchair with a high round back, rolled armrests and short lion's feet, covered in faded dark green velvet. Its seat has burst open in a long tear, white stuffing and two bent springs push out, and many gold coins shine between them, a few already lying on the edge of the seat.", after: "the same old green armchair in the same place, its seat and its back cut wide open, white stuffing hanging out in big tufts over the armrests and the front, the springs bare, and not one coin in it."}
 - name: Haunted umbrella stand
   concept: A tall umbrella stand full of black umbrellas that open and snap shut by themselves, a small locked box in the middle of them.
   kind: thing
@@ -84,6 +92,8 @@ curios:
   holds: [loot box]
   rooms: [Portrait gallery, Dusty attic]
   after: All the umbrellas are shut and quiet, and the box is gone.
+  picture: q091-c1-2
+  words: {title: "A tall umbrella stand full of umbrellas, a little higher than a grown person's chest.", before: "a tall, round umbrella stand of black iron with curled bars, crammed with black umbrellas, their handles down. Two of them have burst open by themselves like black flowers, others are half open, with small curved white lines of movement around them, and in the narrow space between their sticks the lid of a small locked box looks out.", after: "the same iron umbrella stand with the same black umbrellas, all of them shut and rolled up tightly, standing quietly side by side, a gap in the middle of them where the box was."}
 - name: Watchman under a sheet
   concept: A big wolfkin man in a watchman's coat, trembling under a white bed sheet, his frightened face peeping out at the squad.
   kind: person
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Foggy avenue, Wild garden, Family graveyard]
   after: "The gate stands wide open, and he bows beside it with his silver tray under his arm."
+  picture: q091-w1
+  words: {title: "An iron garden gate with a ghostly butler before it, almost twice as high as a grown person.", before: "Two tall stone posts with stone urns on top, one at the far end and one at the near end, and a high garden gate of black curled iron shut between them. In front of its middle stands a stiff, thin, elderly butler, pale blue and see-through, the iron bars showing faintly through him, in a tailcoat and white gloves, his nose high. He faces the heroes and holds out an empty silver tray to them on one hand.", after: "The same two stone posts with the same urns, both wings of the iron gate swung wide open, each folded back against its own post, the way between them free. The same pale blue butler in the same tailcoat stands in front of the far post in a deep bow, the silver tray under his arm."}

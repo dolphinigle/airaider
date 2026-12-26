@@ -43,6 +43,9 @@ rooms:
   ground: Broad tarred planks
   cover: outdoors
   holds: [fight, curio]
+  picture: q304-r8
+  words: "Three longships with carved dragon bows and rolled-up red and white sails lie tied up side by side behind a wide pier of tarred black timber, their round shields in rows along their sides. Tall iron fire baskets on posts stand along the back of the pier between thick mooring posts wound with rope. Further back, grey sea and a steep, dark, snow-capped cliff with a few timber boathouses at its foot."
+  light: "even, grey northern daylight, small orange fires in the baskets"
 - name: Raiders' loot shed
   concept: An open shed heaped with loot from far countries, church bells, rolled carpets, candlesticks and a marble lion.
   ground: Packed earth
@@ -63,6 +66,9 @@ rooms:
   ground: A wide rock ledge
   cover: indoors
   holds: [fight, boss]
+  picture: q304-r12
+  words: "A huge sea cave in black rock, as high as a church. A whole fleet of longships lies on its still black water, row behind row, with golden dragon heads, striped sails and painted shields. Burning torches in iron rings line the rock walls and are mirrored in the water, thick ropes run from the ships to stone pillars, and far at the back the mouth of the cave opens as a small grey patch of sea."
+  light: "orange torchlight on the ships and the black water, the roof in deep shade"
 curios:
 - name: Quarrelling raiders
   concept: A small table with a great glittering heap of gold coins, a bearded raider and a red-haired raider woman shouting nose to nose above it.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Shipyard, Long black pier]
   after: The tar lies smooth and black in the tub, and nothing sticks out of it.
+  picture: q304-c1-1
+  words: {title: "An open tub of black tar, thigh-high to a grown person.", before: "a wide, open wooden tub with iron hoops, filled to the brim with thick, glossy black ship's tar that has run down its side in long drips. One corner of a small locked iron box sticks up slantwise out of the middle of the tar, with black strings of tar clinging to it.", after: "the same tub in the same place with the same drips down its side, the tar in it lying smooth, flat and shiny black from rim to rim, with nothing sticking out of it."}
 - name: Seasick raider
   concept: A big wolfkin man in a raider's leather, green in the face, sitting on a coil of rope and hugging a bucket.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Long black pier, Fjord cliff road]
   after: He sits up with rosy cheeks and a wide grin, the bucket upside down beside him.
+  picture: q304-c1-2
+  words: {title: "A big wolfkin man on a coil of rope with a bucket.", before: "a big, brawny grown furry wolfkin man with a wolf's head and snout, thick brown fur all over and a bushy tail, in a raider's studded leather, sitting bent over on a thick coil of ship's rope. His snout has a pale green tinge, his ears hang down, his eyes are half shut, and he hugs a wooden bucket with both arms.", after: "the same man with the same wolf's face, fur and leather, sitting up straight on the same coil of rope with pricked ears, clear eyes and a wide grin, the bucket standing upside down beside him."}
 - name: Raider with a rope
   concept: A raider woman with red braids at a short mast in a wooden block, tying up a stolen golden church bell with a long rope.
   kind: person
@@ -182,3 +192,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Fjord cliff road, Long black pier, Harbour chain tower]
   after: The two halves stand wide apart, with loose rope hanging from both.
+  picture: q304-w1
+  words: {title: "The two halves of a longship standing on end as a gate, twice as high as a grown person.", before: "An old wooden longship, sawn in two across its middle. Both halves stand upright on their sawn ends, one as the far wing and one as the near wing of a gate, their curved, carved bows pointing up at the sky and their hollow insides turned towards the heroes. Their edges touch in the middle, where a giant knot of thick, black, tarred rope ties them tightly together.", after: "The same two ship halves standing upright on the same line, but pulled far apart, one at the far end and one at the near end, with a wide empty way between them. The giant knot is undone, and loose ends of black rope hang down from the edge of each half."}

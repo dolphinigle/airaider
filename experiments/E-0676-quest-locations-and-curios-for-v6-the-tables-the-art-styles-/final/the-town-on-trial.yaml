@@ -12,6 +12,9 @@ rooms:
   ground: Uneven cobblestones
   cover: outdoors
   holds: [fight, curio]
+  picture: q117-r2
+  words: "A narrow street of tall timber houses with dark crossed beams and pale yellow plaster, standing close and stiff. Every door is shut, and so is every wooden shutter, on all four storeys, and in each of them is cut one small, round, black hole. White banners with a golden flame sewn on them hang from two gables, a covered well and an empty wooden pillory stand by the walls, and stairs with iron rails lead up to the doors."
+  light: "soft, grey, even daylight, cool shade under the jutting storeys"
 - name: Stocks square
   concept: A little square around an old lime tree, with three wooden stocks on a platform and rotten vegetables all about it.
   ground: Flat square paving
@@ -64,6 +67,9 @@ rooms:
   ground: Broad grey cobblestones
   cover: outdoors
   holds: [fight, boss]
+  picture: q117-r12
+  words: "A great town square. In its middle, far back, a high square stone platform with steps carries one giant wooden stake, thick as a mast and as tall as a house, with iron rings and neat bundles of unlit firewood stacked around its foot. Rows of empty wooden seats rise behind it on both sides like the stands of a theatre. Over all of it a tall, slim clock tower with a white clock face without numbers looks down."
+  light: "soft, clear, even daylight, grey shade behind the platform"
 curios:
 - name: Betting man
   concept: A man in a checked suit at a small table with an open chest of gold coins, taking bets on the next trial.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Evidence room, "Hat maker's shop"]
   after: The glass door stands open, the broom and the hat are still there, and the box is gone.
+  picture: q117-c1-1
+  words: {title: "A narrow glass cupboard, one and a half times as high as a grown person.", before: "a tall, narrow cupboard of dark wood with one large glass door, on four short feet. Behind the glass one sees a crooked broom standing upright, a pointed black hat hanging on a hook, and a small locked box on a shelf. Four big round seals of red wax with ribbons hold the edge of the glass door shut.", after: "the same dark wooden cupboard in the same place, its glass door standing wide open, the red seals gone, the same broom and the same black hat still inside, and the shelf where the box stood empty."}
 - name: Woman in the stocks
   concept: A catfolk woman sitting with both feet locked in wooden stocks, a tomato in her hair, sticking out her tongue.
   kind: person
@@ -130,6 +138,8 @@ curios:
   holds: [valuable item]
   rooms: [Street of spy holes, "Hat maker's shop"]
   after: The little orange tree stands beside an empty hole in the earth of its pot.
+  picture: q117-c1-2
+  words: {title: "A little orange tree in a big clay pot, a little higher than a grown person.", before: "a little round-crowned orange tree with dark green leaves and small oranges, planted in a big, wide, red clay pot with a carved rim. The dark earth in the pot is loose and heaped up, and the shining curved spout and half the lid of a silver teapot stick out of it beside the thin trunk.", after: "the same little orange tree in the same red clay pot, standing upright, with a round, empty hole in the dark earth beside its trunk, some of the earth on the rim, and no silver."}
 - name: Last meal
   concept: A small table with roast goose, a pie and a bottle of wine, laid for a prisoner's last meal and not touched.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Street of spy holes, Poster gate, Wall of iron ears]
   after: The heap is parted in two, with a clean path between.
+  picture: q117-w1
+  words: {title: "A huge long heap of brooms, cauldrons and pointed hats, one and a half times as high as a grown person.", before: "A huge, long heap that stretches from its far end to its near end like a wall, higher than a person: dozens of brooms with brown twigs lying and sticking out in all directions, round black iron cauldrons, pointed black hats, crooked walking sticks and dried herb bundles, all hooked into each other without a gap.", after: "The same heap parted in two, one half at the far end and one half at the near end, each a steep pile of the same brooms, black cauldrons and pointed hats, with a clean, wide, empty gap between them, big enough to walk through."}

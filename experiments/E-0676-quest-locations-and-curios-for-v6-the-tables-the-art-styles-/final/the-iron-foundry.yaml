@@ -53,6 +53,9 @@ rooms:
   ground: Broad iron grating
   cover: indoors
   holds: [fight, curio]
+  picture: q293-r10
+  words: "A dark cavern foundry behind a broad iron floor. A row of huge black iron pots, each as big as a hut and full of glowing orange iron, passes from side to side at the back, one after the other, hanging on thick chains from a rail under the rock roof. Sparks fall from their rims. Behind them stand rough rock walls with iron beams, big riveted pipes, chain wheels as high as houses and a few round furnace doors."
+  light: "strong orange light from the glowing iron in the pots, black and dark red shade on the rock"
 - name: Furnace giant
   concept: A furnace built like a sitting iron giant, as high as a church, with white fire in his mouth and belly.
   ground: Cracked hot stone
@@ -63,6 +66,9 @@ rooms:
   ground: Black iron plates
   cover: indoors
   holds: [fight, boss]
+  picture: q293-r12
+  words: "A gigantic cavern of black rock. A pot as big as a house, held by an iron crane, tips over at the back and pours one thick, slow stream of white and orange glowing iron into a mould that lies in the ground, shaped like a giant man with arms and legs, half filled and shining. Finished giant iron hands, helmets and legs hang on chains along the walls, and iron stairs climb up to platforms in the smoke."
+  light: "strong orange light from the pouring iron, everything further away in dark red and black shade"
 curios:
 - name: Wax golem with coins
   concept: A golem made of yellow wax, as high as a person, with a pattern of real gold coins pressed all over its chest.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Hall of giant moulds, Ledge of iron pots]
   after: The heavy hammer lies on the bare anvil.
+  picture: q293-c1-1
+  words: {title: "A big anvil with a box and a heavy hammer on it, chest-high to a grown person.", before: "a big black iron anvil on a thick round wooden block, and on it a small locked wooden box with iron bands. On top of the box lies a very heavy iron blacksmith's hammer with a square head as big as the box and a short thick handle, like a paperweight, all together as high as a person's chest. The box bends a little under it.", after: "the same black anvil on the same wooden block, the same heavy hammer lying flat on its bare top, and no box."}
 - name: Tired stoker
   concept: An exhausted orc woman with soot on her face, sitting on a heap of coal and holding out her empty water cup to the squad.
   kind: person
@@ -101,6 +109,8 @@ curios:
   rooms: [Great hammer hall, Ledge of iron pots]
   after: He stands at the anvil with a sour face, his wrists in irons, a big iron ball chained to his ankle.
   classic: ball and chain
+  picture: q293-c1-2
+  words: {title: "A dragonkin man at an anvil with a giant iron hand.", before: "a grown, burly dragonkin man with a horned dragon's head, copper-coloured scales and a thick tail, in a scorched brown leather apron over bare scaly arms and grey trousers, standing at a black anvil and swinging a hammer. On the anvil lies a huge iron hand, as big as he is wide, with a simple ring-shaped sign glowing orange in its palm.", after: "the same man with the same face, scales and apron, standing beside the same anvil with the iron hand on it, his face sour, his wrists in iron shackles in front of him, a short chain from an iron ring around his ankle to a big round black iron ball, the hammer lying on the ground."}
 - name: Sheep with silver wool
   concept: A fat sheep with a thick curly fleece of pure shining silver, chewing on a big iron nail.
   kind: animal
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Black coal cave, Ore bridge cave, Ledge of iron pots]
   after: The gate is black and cold, and both its wings stand wide open.
+  picture: q293-w1
+  words: {title: "An iron gate glowing red with heat between two stone posts, twice as high as a grown person.", before: "Two thick, sooty posts of grey stone, one at the far end and one at the near end. Between them stands a heavy double gate of thick iron plates and rivets, shut tight and glowing red-hot from top to bottom, orange in the middle and dark red at its edges, the air shimmering above it and small sparks jumping off it.", after: "The same two stone posts. The same iron gate is black, dull and cold, with a little white frost along its edges, both its wings swung wide open against the posts, and the way between them is free."}

@@ -23,6 +23,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: shop of odd things
+  picture: q106-r4
+  words: "A dark little shop packed to its roof. A long wooden counter with a brass bell runs along the back, and behind it shelves climb the whole wall: rows of glass eyes in jars, crooked clocks without numbers, dusty green and brown bottles, wooden legs of all sizes, music boxes, a stuffed owl, a two-headed stuffed goose. A huge stuffed crocodile hangs from the ceiling on chains, next to a ship in a bottle as big as a barrel."
+  light: "dim, warm light from two oil lamps on the counter, small gleams on glass, brown shade everywhere else"
 - name: Bathtub fountain
   concept: A little square with a fountain of seven old bathtubs stacked up like a tower, water running from one to the next.
   ground: Broken coloured tiles
@@ -63,6 +66,9 @@ rooms:
   ground: Overlapping old carpets
   cover: indoors
   holds: [fight, boss]
+  picture: q106-r12
+  words: "A grand hall patched together out of stolen halves. On the left stand the pointed windows, pillars and pulpit of half a church; on the right the planked, curved side of half a ship comes in, with its round windows; between them hangs the ceiling of half a ballroom, white and golden, with a chandelier. In the middle a huge four-poster bed stands on a pile of trunks as the throne, with red curtains and a golden crown on top."
+  light: "warm light from the crooked chandelier, coloured light through the church windows, ship's lanterns on the right"
 curios:
 - name: Goblin scrap buyer
   concept: A goblin in a waistcoat behind a pair of big scales, with a dish of gold coins and a painted sign of a pot.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Shop of odd things, Bathtub fountain]
   after: The claw hangs over nothing, and the box is gone from the glass cabinet.
+  picture: q106-c1-1
+  words: {title: "A glass cabinet on legs with an iron claw inside, one and a half times as high as a grown person.", before: "a tall square cabinet with glass sides in a frame of patched wood, standing on four crooked legs, with a brass crank at its front and a little striped roof. Inside, a crooked iron claw with three fingers hangs from strings under the roof, open, just above one small locked box that lies on the bare wooden floor of the cabinet.", after: "the same glass cabinet on the same crooked legs with the same crank and striped roof, the iron claw hanging inside from its strings over the bare, empty wooden floor."}
 - name: Knight with left boots
   concept: A handsome knight with one bare foot, sitting before a big heap of old boots, and every single one of them is a left boot.
   kind: person
@@ -129,6 +137,8 @@ curios:
   rooms: [Shop of odd things, Room of old coaches]
   after: The glass dome lies beside the bare velvet cushion.
   classic: monkey's paw
+  picture: q106-c1-2
+  words: {title: "A velvet cushion under a glass dome, knee-high to a grown person.", before: "a small, dried, dark brown, furry monkey's paw, standing upright on a purple velvet cushion under a clear glass dome with a brass knob, on a round black wooden plate. Three of its fingers are raised, and on each sits a golden ring with a big jewel, one red, one green, one blue.", after: "the same purple velvet cushion on the same round black wooden plate, bare, with only a small dent in its middle, and the glass dome lying on its side against it, touching the plate."}
 - name: Patchwork sofa
   concept: A huge soft sofa sewn together from ten different ones, with fat cushions and a pile of woollen blankets.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Street of old doors, Tower of carts, Lane of stoves]
   after: The gate of bedsteads stands open, with the cut knot on the ground.
+  picture: q106-w1
+  words: {title: "A gate of iron bedsteads between two posts, almost twice as high as a grown person.", before: "Two thick wooden posts, one at the far end and one at the near end. Between them stand two gate wings, each made of black iron bedsteads with curled bars and brass knobs, bolted one above the other. They are shut, and in the middle, where they meet, a giant knot of ropes, leather belts and bed sheets, as big as a barrel, ties them together.", after: "The same two posts. Both wings of iron bedsteads stand wide open, each folded back against its own post, and nothing bars the gap between the posts any more. The giant knot, cut through, lies in two pieces at the foot of the near post."}

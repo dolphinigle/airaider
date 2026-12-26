@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q110-r12",
+   "words": "The broad, flat, leathery brown top of a gigantic mushroom. In the middle of its back stands a goblin shaman's hut, built of big curved bones and patched hides, with a crooked pointed roof, a horned skull over its dark door and strings of teeth, feathers and small blue lanterns. Totem poles stand on both sides of it. Behind it, far below, spreads a whole forest of giant mushroom caps, glowing softly in blue, green and violet.",
+   "light": "soft, even, bluish daylight, faint coloured glows from the caps far below"
   }
  ],
  "curios": [
@@ -177,7 +180,14 @@
     "Snail shell lane",
     "Edge of the mushrooms"
    ],
-   "after": "The snail munches on a big green leaf, and its saddle is empty."
+   "after": "The snail munches on a big green leaf, and its saddle is empty.",
+   "picture": "q110-w2",
+   "words": {
+    "title": "A giant snail with a saddle on its shell, one and a half times as high as a grown person.",
+    "before": "a giant, friendly, yellow-green snail with a round, brown, striped shell and two long eye stalks. A worn leather saddle sits on top of its shell, fastened with broad straps around it, and a small locked iron-bound box is strapped tightly onto the saddle.",
+    "after": "the same giant snail with the same striped shell and the same leather saddle in the same place, its head lowered over a big green leaf that it munches, its eye stalks drooping happily, the saddle empty, two loose straps hanging down from it."
+   },
+   "height": 1.5
   },
   {
    "name": "Woman with red spots",
@@ -462,7 +472,14 @@
     "Snail shell lane",
     "Glowing brook"
    ],
-   "after": "The wall has a wide clean gap in the middle, big enough to walk through."
+   "after": "The wall has a wide clean gap in the middle, big enough to walk through.",
+   "picture": "q110-w1",
+   "words": {
+    "title": "A solid wall of thick mushrooms, twice as high as a grown person.",
+    "before": "Seven huge, thick mushrooms standing in one tight row from the far end to the near end, twice as high as a person, their fat, pale stalks grown together into one solid wall without a gap, their brown, red and violet caps overlapping above it like roof tiles, small round mushrooms filling every hole between them.",
+    "after": "The same row of mushrooms with a clean gap in its middle, cut from the top down to the ground, wide enough to walk through. The far part and the near part still stand on the same line with their stalks and caps, the cut sides flat and cream-white, and a heap of cut mushroom pieces lies against the foot of the near part."
+   },
+   "height": 2.0
   }
  ]
 }

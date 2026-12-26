@@ -54,6 +54,9 @@ rooms:
   ground: Pale weathered stone
   cover: outdoors
   holds: [fight, curio]
+  picture: q326-r10
+  words: "Rows of old stone shrines shaped like big round bells with pointed tips, each higher than a house door, stand one behind another on a wide temple terrace. Their pale walls are pierced with a pattern of diamond-shaped holes, and through some of them one sees a calm stone figure sitting inside. Moss and small ferns grow on them, a few tips are broken off, and behind the last row a sea of green jungle treetops reaches to far blue volcanoes."
+  light: "soft, slightly misty daylight, mild shade inside the stone bells"
 - name: Great snake hall
   concept: A vast dark hall with one gigantic stone snake wound around all its pillars, its green glass eyes shining at the back.
   ground: Shining black slabs
@@ -64,6 +67,9 @@ rooms:
   ground: Sun-bleached stone
   cover: outdoors
   holds: [fight, boss]
+  picture: q326-r12
+  words: "In the middle of the flat temple top rises a golden altar shaped like a giant coiled snake: three thick, scaled, golden coils one upon another, and above them its raised head with a spread hood and green jewel eyes, as high as a house. Broken stone pillars carved with leaves stand in a half circle behind it, stone bowls with old ashes between them. Far beyond lie the tops of the jungle trees and hazy green hills."
+  light: "warm, even daylight, golden reflections on the pale stone around the altar"
 curios:
 - name: Three stone monkeys
   concept: Three stone monkeys side by side, covering their eyes, ears and mouth, gold coins sticking out between the last one's fingers.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Terrace of stone bells, Temple under the trees]
   after: It sits on the pillar with both cheeks full, holding a mango, and the box is gone.
+  picture: q326-c1-1
+  words: {title: "A grey monkey on a broken pillar, one and a half times as high as a grown person.", before: "a broken, round, pale stone pillar with carved leaves, standing upright, as high as a person's chest, and on its flat top a grown grey temple monkey with a white ring of fur around its dark face and a long tail that hangs down. It sits there and hugs a small locked box to its belly with both arms, looking around greedily.", after: "the same monkey sitting on the same broken pillar, both cheeks stuffed round, with a half-eaten orange mango in its hands and a very pleased look, and no box anywhere."}
 - name: Explorer full of darts
   concept: A sweating elf man in explorer's clothes, sitting with his arms over his head, thirty little darts stuck in his hat and his backpack.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Temple under the trees, Terrace of stone bells]
   after: The green vine still climbs up the post, without a single pod.
+  picture: q326-c1-2
+  words: {title: "A vanilla vine on an old stone post, one and a half times as high as a grown person.", before: "a square, mossy old stone post, standing upright, higher than a person, with a green climbing vine with thick, shiny leaves winding around it from its foot to its top. Dozens of long, thin, dark brown vanilla pods hang from the vine in thick bunches, with one pale yellow flower among them.", after: "the same stone post with the same green vine and its one pale yellow flower, all its shiny leaves still there, without one single brown pod."}
 - name: Golden snake idol
   concept: A coiled snake of solid gold on a loose stone plate, with four stone monkeys around it that wait for the plate to move.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Wall of small holes, Tower with four faces, Road between the roots]
   after: The snakes hang peacefully at the left and right of the gateway, and the way through the middle is free.
+  picture: q326-w1
+  words: {title: "A stone gateway with a curtain of hanging green snakes, nearly twice as high as a grown person.", before: "An old stone gateway with a carved pillar at its far end and one at its near end, and a thick stone beam across their tops. Dozens of long, bright green, grown snakes hang down from the beam, their tails wound around it, side by side as close as the threads of a curtain, down to the ground. Their yellow eyes look at the heroes, and red tongues flick out.", after: "The same stone gateway with the same beam. The same green snakes still hang from it, but gathered in two thick, peaceful bunches, one close against the far pillar and one close against the near pillar, like a curtain drawn open, and the wide middle is free."}

@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q172-r4",
+   "words": "A high cliff of smooth white stone fills the whole back and hangs down in deep, round folds like an enormous curtain. Thin, shining ribbons of red jelly run slowly down between the folds and gather in small, round, white stone basins at its foot. White stone cones as tall as houses, built up by the dripping water, stand beside them, and wooden poles with red and pink wet cloths lean in a row at one side.",
+   "light": "soft, even daylight, pale rosy shade in the folds of the stone"
   },
   {
    "name": "Cave behind pink jelly",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q172-r12",
+   "words": "The top of a white mountain, shaped like one huge, shallow stone bowl with a wavy rim. In it sits a hill of clear, shining jelly, higher than a house, pale gold with streaks of rose and green, so transparent that one sees round stones, a small wooden hut and air bubbles deep inside. Jelly drips over the rim in long, thick tongues. Tall white stone needles stand around the bowl, and far lower mountain tops lie behind.",
+   "light": "clean, even mountain daylight, soft coloured glints inside the clear jelly"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "White stone trees",
     "White stone curtain"
    ],
-   "after": "The white stump has a deep square hole where the box was."
+   "after": "The white stump has a deep square hole where the box was.",
+   "picture": "q172-c1-1",
+   "words": {
+    "title": "A stump of white stone with a box, waist-high to a grown person.",
+    "before": "a thick, round stump of smooth white dripstone, with folds and small drips like a burnt-down candle, as high as a person's waist. A small locked box with brass corners has grown halfway into its top, the white stone running up over its sides like icing, its lock and lid still showing.",
+    "after": "the same white stone stump in the same place, a deep square hole with rough, chipped edges in its top where the box was, a few white splinters at its foot, and no box anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Elf as clothes line",
@@ -301,7 +314,14 @@
     "Cave behind pink jelly",
     "Steaming yellow spring"
    ],
-   "after": "She wiggles her free fingers and smiles, and the ring is gone."
+   "after": "She wiggles her free fingers and smiles, and the ring is gone.",
+   "picture": "q172-c1-2",
+   "words": {
+    "title": "A woman of violet jelly with a diamond ring.",
+    "before": "a beautiful grown woman made entirely of clear, shining violet jelly, with a woman's face, long wavy jelly hair and a long, flowing jelly gown that spreads out into a round puddle on the ground. Troubled, she holds up one hand, on which a golden ring with a huge sparkling diamond has sunk deep into her soft finger.",
+    "after": "the same woman of clear violet jelly with the same face, hair and gown in the same place, holding up the same hand with spread, bare, smooth fingers and smiling with relief, and no ring anywhere."
+   },
+   "height": null
   },
   {
    "name": "Kettle of healing jelly",
@@ -453,7 +473,14 @@
     "Striped gorge",
     "White stone curtain"
    ],
-   "after": "The frames and the wet cloth lie in two heaps, with a clear path between them."
+   "after": "The frames and the wet cloth lie in two heaps, with a clear path between them.",
+   "picture": "q172-w1",
+   "words": {
+    "title": "A tangle of fallen drying frames and wet cloth, one and a half times as high as a grown person.",
+    "before": "High drying frames of long, thin wooden poles have fallen over each other and stand and lie in one big, crossed tangle from the far end to the near end, higher than a person. Long wet cloths in red, yellow, blue and violet hang twisted over and between the poles, dripping, and close every gap.",
+    "after": "The same poles and the same coloured cloths in two tidy heaps on the same line, one at the far end and one at the near end, the poles stacked below and the wet cloths folded over them, and a wide clear way between the two heaps."
+   },
+   "height": 1.5
   }
  ]
 }

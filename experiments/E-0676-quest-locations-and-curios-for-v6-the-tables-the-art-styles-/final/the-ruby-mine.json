@@ -62,7 +62,10 @@
     "fight",
     "curio"
    ],
-   "classic": "mine with rails and carts"
+   "classic": "mine with rails and carts",
+   "picture": "q265-r6",
+   "words": "A straight, wide mine tunnel cut through dark red rock, held up by thick black timber frames. Along its back wall run iron rails with a long line of rusty iron carts standing on them, each heaped with raw red stones that glitter through their dust. Small rubies sit in the rock wall above, pickaxes and shovels lean beside the timbers, and the rails vanish behind a bend at one side where more lamps burn.",
+   "light": "warm yellow light from oil lamps on the timbers, deep red shade in the rock"
   },
   {
    "name": "Rope lift shaft",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q265-r12",
+   "words": "A huge round cave whose whole back wall is one mass of giant rubies, hundreds of smooth, many-sided stones as big as carts, grown together in the rough shape of a heart and glowing from inside like embers. Thick red veins run out from it over the dark rock of the walls and roof. Broken wooden scaffolding and ladders lean before it, and smaller clusters of rubies stand on the ground at both sides of the wall.",
+   "light": "deep red and orange light glowing out of the giant rubies, black shade in the cracks"
   }
  ],
  "curios": [
@@ -226,7 +232,14 @@
     "Red dune road",
     "Edge of the ruby pit"
    ],
-   "after": "The ostrich still has its head in the sand, and the box is gone."
+   "after": "The ostrich still has its head in the sand, and the box is gone.",
+   "picture": "q265-c1-1",
+   "words": {
+    "title": "An ostrich with its head in a heap of sand, a little higher than a grown person.",
+    "before": "a big ostrich with fluffy black feathers, white wing tips and long bare pink legs, standing with its long neck bent down and its whole head stuck deep in a small heap of yellow sand before it. Its round feathered back is a little higher than a person. Between its two big feet, in plain sight, sits a small locked iron box.",
+    "after": "the same ostrich in the same place in the same pose, its head still stuck deep in the same heap of sand, and nothing between its feet."
+   },
+   "height": 1.1
   },
   {
    "name": "Vein of red iron",
@@ -252,7 +265,14 @@
     "Rope lift shaft"
    ],
    "after": "The boulder is broken in two along an empty groove, and nothing in it glows.",
-   "classic": "ore vein in a rock"
+   "classic": "ore vein in a rock",
+   "picture": "q265-c1-2",
+   "words": {
+    "title": "A black boulder with a glowing vein of iron, as high as a grown person.",
+    "before": "a rough black boulder, as high as a person, with one thick, jagged vein of metal running across its whole front from top to bottom like a bolt of lightning. The vein is iron that glows dark red all by itself, with fine glowing branches at its sides, and the black rock beside it shines reddish.",
+    "after": "the same black boulder broken in two along the vein, the two halves leaning apart, each with an empty, rough, dark groove along its broken face, and nothing glows any more."
+   },
+   "height": 1.05
   },
   {
    "name": "Barrel of pickled lemons",
@@ -460,7 +480,14 @@
     "Old pillar cave",
     "Rope lift shaft"
    ],
-   "after": "The carts stand to the left and right, and there is a wide gap between them."
+   "after": "The carts stand to the left and right, and there is a wide gap between them.",
+   "picture": "q265-w1",
+   "words": {
+    "title": "A tangled heap of iron mine carts, twice as high as a grown person.",
+    "before": "A high heap of seven or eight rusty iron mine carts with small iron wheels, crashed into each other and tangled up from the far end to the near end, twice as high as a person. Some lie on their sides, some stand on their noses, one lies upside down on top, their bent hooks and chains caught in each other, with red ore spilled between them and no gap to slip through.",
+    "after": "The same iron carts pulled apart. Four of them stand upright on their wheels, close together, at the far end, and four at the near end, on the same line, dented and empty, and between the two groups there is a wide open gap."
+   },
+   "height": 2.0
   }
  ]
 }

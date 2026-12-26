@@ -43,6 +43,9 @@ rooms:
   ground: A flat stone landing
   cover: half covered
   holds: [fight, curio]
+  picture: q054-r8
+  words: "The mouth of an enormous sea cave opens in a grey cliff like a huge round tunnel, its edges polished as smooth as glass by the body of a passing serpent. Dark green waves with thin white foam roll into it, behind a broad, flat landing of natural stone. A broken ship's mast with a torn sail is jammed in one corner of the mouth, blue-green scales as big as shields stick in the cracks."
+  light: "soft, cool, even daylight by the sea, the inside of the cave in dark green shade"
 - name: Barnacle tunnel
   concept: A low round tunnel, its walls thick with barnacles, mussels and dripping seaweed.
   ground: Wet ribbed sand
@@ -63,6 +66,9 @@ rooms:
   ground: Smooth wet stone
   cover: indoors
   holds: [fight, boss]
+  picture: q054-r12
+  words: "A deep, domed sea cave of wet black stone. At its back lies an enormous ring, as high as a house, heaped up by a sea serpent out of ships' masts, anchors, ribs of hulls, rusty cannons and carved wooden figureheads of crowned ladies and lions, with torn sails draped over it like sheets. A still, dark pool lies behind it, long pale stone spikes hang from the dome, and glowing blue sea plants cling to the walls."
+  light: "dim, soft blue-green glow from the sea plants on the walls, mirrored faintly in the wet stone"
 curios:
 - name: Sunken chest
   concept: An old sea chest, crusted shut with barnacles and seaweed, with gold coins shining through a crack.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Shed scale rocks, Sea cave mouth]
   after: The clam is wide open, and there is nothing in it.
+  picture: q054-c1-1
+  words: {title: "A giant clam as big as a cart, chest-high to a grown person.", before: "a giant clam as big as a cart, resting on its rounded hinge, both halves of its shell thick, grey-white, deeply ribbed and wavy at the edge, with green weed on them. It is open just a little, as wide as a hand, and in the dark slit, on its soft blue-violet flesh, one sees a small iron box where a pearl should lie.", after: "the same giant clam in the same place, its upper shell folded wide open to the back, the smooth, shining, pearly inside of both halves bare, and nothing in it."}
 - name: Stranded sailor
   concept: A catfolk woman in torn, wet sailor's clothes, sitting on an empty crate and shivering.
   kind: person
@@ -93,6 +101,8 @@ curios:
   rooms: [Whale bone beach, Upturned ship]
   after: She sits on the crate in a warm coat of white sailcloth and salutes with a big grin.
   classic: stranded sailor
+  picture: q054-c1-2
+  words: {title: "A catkin woman on an empty crate.", before: "a grown catkin woman with a woman's face, sand-coloured cat ears, a wet, thin sand-coloured tail and dripping blond hair down to her shoulders, in a torn, soaked blue and white striped sailor's shirt and ragged dark trousers, barefoot. She sits on an empty wooden crate, her arms wrapped tightly around herself, shivering, her ears laid flat.", after: "the same woman with the same face, ears, tail and hair, sitting on the same crate in a long, thick, warm coat of white sailcloth with big stitches and rope buttons, buttoned up to her chin, her ears up, saluting with one hand at her brow and a big grin."}
 - name: Wrecker with a false lamp
   concept: An orc woman in a stolen captain's coat, sitting under a small boat propped up on an oar, with a lamp that lures ships onto the rocks.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Whale bone beach, Sea cave mouth]
   after: The gap between the rocks is free, and the snail sits beside it with both feelers out, munching seaweed.
+  picture: q054-w1
+  words: {title: "A giant sea snail between two rocks, twice as high as a grown person.", before: "Two wet, dark rocks covered with barnacles, one at the far end and one at the near end, and plugging the gap between them a giant sea snail. Its round, spiral shell, twice as high as a person, with bold brown and cream stripes, is squeezed fast against both rocks. Its grey, soft, whole body and its head with two long feelers look out below the shell towards the heroes, a little helplessly.", after: "The same two rocks with the gap between them free. The same snail with the same striped shell stands in front of the far rock, both its feelers stretched up happily, munching a heap of green seaweed on the ground before its mouth."}

@@ -13,6 +13,9 @@ rooms:
   ground: Frozen gravel
   cover: outdoors
   holds: [fight, curio]
+  picture: q162-r2
+  words: "A row of five tall wooden cranes, white with frost, stands in a stone quarry. Each has a big tread wheel at its foot, a long slanting arm and a thick rope, on which a huge square block of grey stone hangs still, with icicles along its lower edge. Behind them the quarry wall climbs up in giant steps with snow on every step, and sledges, stacks of cut stone and a small guard hut stand between the cranes."
+  light: "cold, even winter daylight, bluish shade under the hanging blocks"
 - name: Ice slide
   concept: A long steep slide of smooth ice between two log walls, with heavy stone sledges waiting at its foot.
   ground: Packed snow
@@ -63,6 +66,9 @@ rooms:
   ground: Hard swept snow
   cover: outdoors
   holds: [fight, boss]
+  picture: q162-r12
+  words: "One perfect, smooth block of pale grey stone, as big as a house, stands on a bed of round log rollers at the bottom of a deep quarry. A hundred thick ropes are tied around it and run out from it to both sides, over wooden posts. Behind it the walls of the quarry rise in high, straight steps, with ladders, frozen waterfalls and little wooden watch huts on them."
+  light: "pale, even winter daylight, the lower quarry walls in soft blue shade"
 curios:
 - name: Rebel with a plan
   concept: A wolfkin man in a torn fur coat and broken shackles, kneeling at a stone block with a pebble map and waving the squad over.
@@ -93,6 +99,8 @@ curios:
   holds: [gold]
   rooms: [Crane row, Frozen pit lake]
   after: The plug lies on the ground, and the square hole in the block is empty.
+  picture: q162-c1-1
+  words: {title: "A square stone block with a plug, chest-high to a grown person.", before: "a big square block of grey stone with neat chisel marks, as high as a person's chest. In the middle of its front sits a square stone plug, slightly crooked, and gold coins glitter in the dark crack all around it, a few pushing out.", after: "the same square stone block in the same place, a deep, square, dark, empty hole in the middle of its front, the square stone plug lying on the ground right against the block's foot, and not one coin left."}
 - name: Box in a boulder
   concept: A round boulder with a deep crack down its middle, and a small locked box stuck fast in it.
   kind: thing
@@ -102,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: [Snowy stepped pit, Icicle cave]
   after: The boulder has fallen into two halves, with nothing between them.
+  picture: q162-c1-2
+  words: {title: "A round boulder with a box in its crack, chest-high to a grown person.", before: "a round grey boulder, as high as a person's chest, sitting firmly on its flattened bottom, with a deep, jagged crack from its top down through its middle, as wide as a hand. A small locked box with bronze corners is stuck fast in the crack halfway down, squeezed by the stone on both sides.", after: "the same boulder in the same place, split into two halves that have fallen apart and lie side by side with their rough, pale inner faces upwards, their edges touching, nothing between them and no box anywhere."}
 - name: Silver fish in stone
   concept: A standing slab of grey stone with an ancient fish in it, its bones shining like pure silver.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Crane row, Lane of stone blocks, Frozen pit lake]
   after: The crane lies there in two halves, with a wide gap between them.
+  picture: q162-w1
+  words: {title: "A fallen wooden crane, one and a half times as high as a grown person.", before: "A big wooden crane has fallen over and lies there like a wall, its broken tread wheel at the far end and the tip of its long arm at the near end. Between them thick frosty beams stand and lie crossed in a high tangle, tied up in loops of rope, with iron hooks and pulleys hanging in it, higher than a person and without a gap.", after: "The same fallen crane in two parts on the same line, the part with the broken tread wheel at the far end and the tip of the arm with its hook at the near end, a small stack of beams and coiled rope against the far part, and a wide gap between them."}

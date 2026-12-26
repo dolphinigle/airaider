@@ -17,6 +17,9 @@ rooms:
   ground: A paved river bank
   cover: outdoors
   holds: [fight, curio]
+  picture: q056-r3
+  words: "An old stone bridge with three arches crosses a dry, pebbly river bed behind a wide paved bank. A dragon's fire has softened it: its middle hangs down in one long, smooth curve like a slack rope, its railing posts lean together, and long stone drops hang from under it, frozen as they ran. Two melted stone lions sit at its near end like half-burnt candles, and on the other bank stand slumped grey houses with round, sunken windows."
+  light: "soft, even, slightly hazy daylight, grey shade under the drooping arches"
 - name: Wilted lamp square
   concept: A small round square where all the iron street lamps are bent down like wilted flowers.
   ground: Round paving stones
@@ -62,6 +65,9 @@ rooms:
   ground: Cracked red marble
   cover: half covered
   holds: [fight, boss]
+  picture: q056-r12
+  words: "A palace hall that has lost its roof. On a wide flight of red marble steps at the back stood a golden throne; it has melted, only its high back still shows its shape, and the gold has run down all the steps in broad, smooth, shining tongues and set. Tall pillars at both sides bend over like tired candles, and behind the broken walls golden domes have sunk in like fallen cakes."
+  light: "soft, even daylight from the open top, warm golden reflections on the steps"
 curios:
 - name: Melted safe
   concept: An iron safe, sagged and crooked like a melted candle, its door stuck fast and gold coins shining through a hole in its side.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Street of flat houses, Ash park]
   after: There is a dark empty hole in the chimney, with the loose brick lying below it.
+  picture: q056-c1-1
+  words: {title: "A brick fireplace with its chimney, twice as high as a grown person.", before: "a red brick fireplace standing all alone without any house, with a wooden mantel shelf, a black sooty opening and a tall, straight brick chimney rising from it. Above the mantel one brick sticks out loose and crooked, and in the dark gap beside it one sees the corner and the lock of a small iron box.", after: "the same brick fireplace with the same chimney in the same place, a dark, square, empty hole above its mantel shelf, the loose red brick lying on the ground below it, and no box."}
 - name: Man under rubble
   concept: A dusty man in a builder's apron, stuck under a heap of stones up to his waist, his chin in his hand.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Ash park, Sagging bridge]
   after: The black bush stands in the ash without a single flower.
+  picture: q056-c1-2
+  words: {title: "A black bush with glass flowers, chest-high to a grown person.", before: "a small, burnt, coal-black bush with many thin, forked twigs, growing out of a round heap of pale grey ash. Big open flowers of clear coloured glass, ruby red, sapphire blue, violet and yellow, sit on the ends of all its twigs and glitter like jewels.", after: "the same coal-black bush in the same heap of grey ash, all its thin twigs bare to the tips, without one flower and without a splinter of glass."}
 - name: Cart of roasted nuts
   concept: A handcart full of burst sacks of nuts, roasted golden brown by the dragon's fire.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Sagging gate towers, City sewer, Sagging bridge]
   after: There is a big hole in the middle of the stone curtain, and the way through the arch is open.
+  picture: q056-w1
+  words: {title: "A stone archway closed by melted stone, almost twice as high as a grown person.", before: "A thick, pale grey stone archway standing by itself, one pier at its far end and one at its near end. The top of the arch has melted and run down between the piers like wax, and has set as a heavy, folded curtain of smooth stone with long drops and thick rounded ridges, which reaches to the ground and closes the whole way.", after: "The same archway with the same curtain of melted stone between its piers. In its middle there is now a big, rough-edged hole from the ground up to above a person's head, through which one looks to the other side, a few broken pieces of smooth stone lying at the foot of both piers."}

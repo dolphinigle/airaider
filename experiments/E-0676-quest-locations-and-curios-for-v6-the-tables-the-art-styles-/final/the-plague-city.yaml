@@ -13,6 +13,9 @@ rooms:
   ground: Mossy cobblestones
   cover: outdoors
   holds: [fight, curio]
+  picture: q096-r2
+  words: "A narrow street of very tall, crooked houses of black timber and stained grey plaster, leaning towards each other until their gables almost touch above. A big red cross is painted on every door, and boards are nailed over many of the lower windows, but behind the panes above glow small, still, pale lights. A plague cart with a bell and an iron fire basket, cold and full of ash, stand along the walls."
+  light: "soft, grey, even daylight, pale greenish glows behind a few windows"
 - name: Dead market square
   concept: A market square of bare wooden stalls around a tall white column, its foot covered with burnt-down candles.
   ground: Grey paving stones
@@ -63,6 +66,9 @@ rooms:
   ground: Broad worn flagstones
   cover: indoors
   holds: [fight, boss]
+  picture: q096-r12
+  words: "A huge, dark cathedral, seen along its middle. On both sides plain wooden coffins are stacked against the pillars, row upon row up to the sills of the high pointed windows, like the walls of a gorge. Far back in the middle stands a simple stone altar on steps, and over it hangs a still cloud of pale, silver-white light that shines on a tall carved wooden cross and burnt-down candles. Faded black banners hang down from the vault."
+  light: "pale silver light from the altar at the back, thin on the edges of the coffins, darkness above"
 curios:
 - name: Vinegar stone
   concept: A hollow stone full of brown vinegar with gold coins in it, where the sick once paid for their bread.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Deep back courtyard, Street of red crosses]
   after: The three cats sit on the ground and lick their paws, and the box is gone.
+  picture: q096-c1-1
+  words: {title: "Three ghostly cats asleep on a small box, knee-high to a grown person.", before: "a small, dark, locked wooden box with iron corners, and on top of it a heap of three fat, grown cats, pale blue and see-through, all asleep, curled around and over each other, their tails hanging down over the front of the box and its lock.", after: "the same three pale blue, see-through cats in the same place, sitting on the ground close together, each licking one lifted paw, and no box anywhere."}
 - name: Tired plague doctor
   concept: A dragonkin man in a long black coat, sitting on his doctor's bag with a bird mask in his hands, his head hanging.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Dead market square, Old pharmacy]
   after: The stand is bare except for one thin, used piece of soap.
+  picture: q096-c1-2
+  words: {title: "A wooden stand with a tower of soap, one and a half times as high as a grown person.", before: "a low, square wooden stand on four feet, on which hundreds of smooth blocks of soap, white ones and brown ones in turns, are stacked crosswise into a tall, slightly leaning square tower, higher than a person. Small sprigs of lavender lie between the layers.", after: "only the same low, square wooden stand on its four feet in the same place, bare, with one thin, worn, white piece of soap lying in its middle."}
 - name: Ghost mayor
   concept: A great golden chain full of jewels around the neck of a see-through mayor, who sits on a carved chair, bent low under it.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Street of red crosses, City wall walk, Green canal]
   after: Four boards are gone from the middle of the fence, and there is room to walk through.
+  picture: q096-w1
+  words: {title: "A high fence of rough boards, one and a half times as high as a grown person.", before: "Two thick wooden posts driven into the ground, one at the far end and one at the near end, joined by two long crossbeams. High, rough, grey boards of uneven length are nailed upright onto the beams, one close beside the other from post to post, with big nail heads, and a huge cross in running red paint covers the whole middle of the fence.", after: "The same fence between the same two posts. Four boards and the pieces of beam behind them are gone from its middle, and there is an open gap, wide enough for a person to walk through, with the arms of the red cross still on the boards at both sides of it. The four boards lie in a stack against the foot of the near post."}

@@ -101,7 +101,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q256-r10",
+   "words": "The inside of a ruined opera house. Behind the open wooden floor lies the sunken half circle of the orchestra, filled to its rim with black rainwater, and in it drift a golden harp, two copper kettledrums, a double bass and a few music stands, like boats in a harbour. Behind the water rises the front of a stage with a torn red curtain, and tiers of golden boxes curve around the sides under a roof with a big hole.",
+   "light": "soft, grey, even daylight through the hole in the roof, dark red shade in the boxes"
   },
   {
    "name": "Hall of the fallen chandelier",
@@ -123,7 +126,10 @@
     "fight",
     "boss"
    ],
-   "classic": "theatre stage"
+   "classic": "theatre stage",
+   "picture": "q256-r12",
+   "words": "An enormous opera stage set as a burning hell. Row behind row, flat pieces of painted wood stand on it: red and orange flames with jagged edges, black mountains, a wooden devil's castle with glowing red paper windows, and wooden waves on rollers. A torn, heavy red curtain with golden tassels hangs in rags at both sides, ropes, sandbags and painted clouds dangle from above, and through the broken roof beams one sees the sky.",
+   "light": "soft, even daylight through the broken roof, warm red light behind the painted flames"
   }
  ],
  "curios": [
@@ -280,7 +286,14 @@
     "Flooded orchestra pit",
     "Opera house front"
    ],
-   "after": "The paper rock is torn open from top to bottom, and there is nothing inside but wooden slats."
+   "after": "The paper rock is torn open from top to bottom, and there is nothing inside but wooden slats.",
+   "picture": "q256-c1-1",
+   "words": {
+    "title": "A stage rock made of painted paper, as high as a grown person.",
+    "before": "a big, round stage rock, as high as a person, made of thick crumpled paper glued over a frame and painted grey with a few clumsy cracks, its paper edges curling at the bottom. In its front is one long tear with ragged white paper edges, and in the tear one sees thin wooden slats and the corner of a small locked iron box.",
+    "after": "the same grey paper rock in the same place, torn open from top to bottom, its ragged white paper edges folded back to both sides, with nothing inside but the frame of thin crossed wooden slats."
+   },
+   "height": 1.05
   },
   {
    "name": "Stolen voice",
@@ -356,7 +369,14 @@
     "Flooded orchestra pit",
     "Torn velvet rows"
    ],
-   "after": "The skeleton sits there with its bony hand in the air, and the golden opera glasses are gone."
+   "after": "The skeleton sits there with its bony hand in the air, and the golden opera glasses are gone.",
+   "picture": "q256-c1-2",
+   "words": {
+    "title": "A skeleton in a silk gown on a velvet chair, a little lower than a standing grown person.",
+    "before": "a clean white skeleton in a faded violet silk gown and a feathered hat, sitting upright and elegant on a high-backed chair of red velvet and gold. With one raised bony hand it holds a big pair of golden opera glasses on a golden handle, thickly set with white pearls and sparkling diamonds, in front of its empty eyes, the other hand in its lap.",
+    "after": "the same skeleton in the same gown and hat on the same velvet chair in the same pose, its bony hand still raised in the air with curled fingers, but empty, and no opera glasses."
+   },
+   "height": 0.95
   },
   {
    "name": "Singer who breaks swords",
@@ -458,7 +478,14 @@
     "Flooded orchestra pit",
     "Room of dancing shoes"
    ],
-   "after": "The iron curtain hangs at the top of its frame, and the way under it is open."
+   "after": "The iron curtain hangs at the top of its frame, and the way under it is open.",
+   "picture": "q256-w1",
+   "words": {
+    "title": "A heavy iron stage curtain in a tall iron frame, more than twice as high as a grown person.",
+    "before": "A tall iron frame, with one thick iron post at its far end, one at its near end and a heavy iron beam with a big chain wheel across the top. A curtain of riveted grey iron plates, ribbed like a rolling shutter, fills the frame completely from the beam down to the ground, rusty at its edges, without any gap or door.",
+    "after": "The same iron frame. The iron curtain is pulled up and hangs folded in one thick, narrow band close under the beam, a tight chain running up to the wheel, and the whole way below it from post to post is open, far higher than a person."
+   },
+   "height": 2.3
   }
  ]
 }

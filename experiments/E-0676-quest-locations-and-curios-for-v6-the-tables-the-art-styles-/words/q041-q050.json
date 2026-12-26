@@ -1,0 +1,316 @@
+{
+ "q041": {
+  "rooms": {
+   "Burned forest": {
+    "words": "Countless bare, charred black tree trunks stand close together, one behind another, fading into thin white smoke. None has a leaf or a small branch left, and in the cracks of their bark thin lines of orange embers still glow. One thick trunk in the middle has snapped and leans against its neighbours like a fallen gate. Grey ash lies in soft drifts around their roots, and a few scorched antlers and stones look out of it.",
+    "light": "soft, pale, even daylight through the smoke, small orange glows in the bark"
+   },
+   "Gate in the oak": {
+    "words": "A dead oak as big as a castle, its bark burnt to black scales, stands split down the middle from its crown to its roots. In the tall, pointed split glows a red gate to another world: slowly turning red light with dark shapes of spiky mountains far inside. The two halves of the tree lean apart like gateposts, their bare branches clawing at the sky, and roots as thick as houses curl over black, smoking stones on both sides.",
+    "light": "soft, dim, smoky daylight, a deep red glow out of the split in the tree"
+   }
+  },
+  "curios": {
+   "Burning stump": {
+    "title": "A hollow burning tree stump, waist-high to a grown person.",
+    "before": "a wide, hollow, charred tree stump with a jagged rim and thick roots, full of leaping orange flames that rise above its rim. Through a gap broken in its front one sees a small iron box standing in the middle of the fire, its edges glowing dark red.",
+    "after": "the same hollow stump with the same jagged rim and the same gap in its front, black, cold and wet, without fire or smoke, only grey ash on the bottom of its empty hollow, and no box.",
+    "height": 0.85
+   },
+   "Split bee tree": {
+    "title": "A split hollow tree trunk full of honeycombs, a third higher than a grown person.",
+    "before": "a thick, broken-off, hollow tree trunk standing upright on its roots, its grey-brown bark scorched at the edges. It is split open in front from top to bottom, and its whole inside is packed with golden honeycombs, layer under layer, clear honey dripping from them in long threads.",
+    "after": "the same split tree trunk in the same place, its long hollow quite empty and dark brown inside, with only three or four last drops of golden honey running down the bark below the split.",
+    "height": 1.35
+   },
+   "Wall of fire": {
+    "title": "A wall of flames between two black tree trunks, twice as high as a grown person.",
+    "before": "Two thick, bare, charred black tree trunks, one at the far end and one at the near end, and between them a roaring wall of orange and yellow flames, rising from a low heap of glowing branches along the ground, as high as the trunks themselves, so dense that one cannot see through it. It licks at both trunks and fills the whole way.",
+    "after": "The same two black tree trunks in the same places, thin smoke rising from them, and no flame anywhere. Between them there is only a flat strip of cold grey ash on the ground, and the way over it is free.",
+    "height": 1.95
+   }
+  }
+ },
+ "q042": {
+  "rooms": {
+   "Buried mountain village": {
+    "words": "A mountain village drowned in hard black lava, which has set in smooth, rope-like folds around it. Only steep shingle roofs, brick chimneys and the upper half of a white church tower with a copper cap stick out, at crooked angles, like boats in a frozen sea. A weathercock leans on the tower, a signpost shows only its top, and behind the last roofs a dark volcano rises with a thin plume of grey smoke.",
+    "light": "soft, even, slightly hazy daylight, dull shine on the black lava"
+   },
+   "Fire lord's hall": {
+    "words": "A wide hall of black iron. At its back, on three iron steps, stands a high throne heaped up of burning coals, held together by curved iron bars. Giant chains, their links as thick as a man, run from the corners of the hall up into the dark. Tall slits in the walls behind the throne show a slow, glowing fall of lava, and black iron shields and spiked braziers full of fire hang between them.",
+    "light": "deep red and orange glow from the coals and the lava slits, black shade under the roof"
+   }
+  },
+  "curios": {
+   "Box stuck in lava": {
+    "title": "A lump of black lava with a box in it, chest-high to a grown person.",
+    "before": "a big, rounded lump of hard, cold, shiny black lava with thick wrinkled folds like dough, chest-high. High up in its front the corner and half the lock of an iron box stick out of the black stone, which has flowed around it and set.",
+    "after": "the same lump of black lava in the same place, a deep, square, empty hole with sharp broken edges in its front, some black splinters at its foot, and no box.",
+    "height": 0.8
+   },
+   "Bowl of red-hot coins": {
+    "title": "A stone bowl of glowing coins on a short pillar, chest-high to a grown person.",
+    "before": "a wide, shallow bowl of dark grey stone on a short, thick, round pillar with a square foot, heaped with gold coins that glow red-hot, orange-red in the middle of the heap and golden at its edge, the air above them trembling with heat.",
+    "after": "the same stone bowl on the same pillar, quite empty and grey, dark scorch marks on its inside, one thin thread of smoke rising from it.",
+    "height": 0.8
+   },
+   "Fat lava toad": {
+    "title": "A giant toad of lava rock between two rocks, one and a half times as high as a grown person.",
+    "before": "Two tall, sharp, dark grey rocks, one at the far end and one at the near end, and between them, squeezed against both, an enormous fat toad with a warty skin of black lava rock, as big as a haystack. Red fire glows in the cracks between its stone warts, its round eyes are yellow, and it sits upright and whole on its folded legs, facing the heroes, its wide mouth shut sulkily.",
+    "after": "The same two rocks with the gap between them empty and free. The same black toad with the glowing cracks, just as big, sits in front of the far rock and leans against it, its eyes closed in bliss, its cheeks round, chewing, a few glowing coals on the ground before its mouth.",
+    "height": 1.5
+   }
+  }
+ },
+ "q043": {
+  "rooms": {
+   "Melted mine tunnel": {
+    "words": "A narrow mine tunnel in dark brown rock, leading back in a slight curve. Charred black wooden props, some burnt as thin as a wrist, hold up its roof one behind another. Along its middle, at the back, run iron rails that the heat has bent upwards into waves and loops like ribbon, an ore cart sunk together beside them like a melted candle. Smooth black tongues of cooled lava hang from side cracks in the walls.",
+    "light": "dim orange light from embers in the props and a red glow at the far bend of the tunnel"
+   },
+   "Giant chained gate": {
+    "words": "A huge cavern of black rock, its whole back taken up by one round iron gate as high as a castle, like the lid of an enormous pot, covered with rivets and a ring of worn demon faces. Four giant rusty chains are stretched crosswise over it and end in iron rings in the rock. Red light seeps out in a thin line all around its edge, and long black stone spikes hang from the roof in front of it.",
+    "light": "dim red glow from the crack around the gate, two fire bowls beside it, the cavern roof black"
+   }
+  },
+  "curios": {
+   "Overturned ore cart": {
+    "title": "An overturned iron ore cart, waist-high to a grown person.",
+    "before": "a heavy, rusty iron ore cart lying upside down, its four small iron wheels up in the air, its rim flat on the ground, some lumps of dark ore spilled around it. The corner of a small iron box with a brass lock sticks out from under its rim, pinched fast by the weight.",
+    "after": "the same ore cart lying upside down in the same place, its four wheels in the air, its rim lying flat and closed on the ground all around, with nothing sticking out from under it.",
+    "height": 0.65
+   },
+   "Boulder with gold": {
+    "title": "A grey boulder with a vein of gold, chest-high to a grown person.",
+    "before": "a big, rough grey boulder, and running slantwise through it from its top to its foot one thick, crooked vein of shining pure gold, as wide as a hand, with thinner golden branches at its sides.",
+    "after": "the same grey boulder in the same place, with a deep, dark, crooked, empty crack running slantwise from its top to its foot where the gold was, fresh pale chisel marks along its edges, and no gold anywhere.",
+    "height": 0.8
+   },
+   "Door with a stone block": {
+    "title": "A stone door in its frame with a square block beside it, almost twice as high as a grown person.",
+    "before": "A thick frame of carved black stone standing by itself, one post at its far end, one post at its near end and a heavy beam across them, closed by one smooth, grey, shut stone door. In front of the near post lies a square, slightly raised stone plate with a carved border, empty. Beside it, on the bare ground, stands a square stone block as high as a person's hip, with the same carved border, just the size of the plate.",
+    "after": "The same black stone frame, its grey stone door now swung wide open and away from us, one looking through the free doorway. The same square stone block stands exactly on the plate in front of the near post, which has sunk down level with the ground.",
+    "height": 1.75
+   }
+  }
+ },
+ "q044": {
+  "rooms": {
+   "Yellow shore": {
+    "words": "A wide, bare shore of bright yellow sulphur, crusted and rippled, along a steaming dark red lake that fills the middle of the picture from side to side. Small yellow chimneys of sulphur, some as high as a man, puff thin white steam at the water's edge, and round pools rimmed in orange and white lie beside them. Two dead white trees stand in the shallow red water, and jagged brown mountains rise far behind.",
+    "light": "soft, even daylight, veiled by thin white steam"
+   },
+   "Boiling whirlpool": {
+    "words": "A giant whirlpool of boiling red water turns in a dark red lake, a wide spiral of foam and bubbles sinking towards its black middle. A ring of tall black rocks, curved inwards like claws, stands around it, white steam streaming up between them. In front of the lake lies a broad, solid shelf of flat, natural black rock, and behind the claws a wall of red-brown cliffs closes the view.",
+    "light": "soft, even daylight through drifting steam, a faint red glow deep in the whirlpool"
+   }
+  },
+  "curios": {
+   "Crab with a box": {
+    "title": "A giant red crab, waist-high to a grown person.",
+    "before": "a giant bright red crab with a broad, knobbly shell, eight jointed legs and black eyes on short stalks, standing foursquare on the ground. One of its two claws is much bigger than the other, and in this big claw it grips a small locked iron box tightly and holds it up beside its shell.",
+    "after": "the same giant red crab in the same place, both its claws stretched up into the air, wide open and empty, its stalked eyes looking in two different directions in puzzlement, and no box anywhere.",
+    "height": 0.75
+   },
+   "Trap of boiled fish": {
+    "title": "A wicker fish trap full of steaming fish, waist-high to a grown person.",
+    "before": "a big, long, bottle-shaped wicker fish trap, still dripping wet, lying on its side on two short logs, packed to its opening with plump silver and pink fish that are cooked through, their eyes white, hot steam rising from all of them.",
+    "after": "the same wicker fish trap on the same two logs, its little round door hanging open, empty except for three or four clean white fish bones, and no steam.",
+    "height": 0.65
+   },
+   "Bath ticket seller": {
+    "title": "A demon woman at a ticket desk beside an iron turnstile, a third higher than a grown person.",
+    "before": "A stern, grown demon woman with a woman's face, red skin, short curved black horns, black hair in a tight bun and small round glasses, in a buttoned-up grey uniform dress, sitting upright behind a small, narrow wooden ticket desk at the near end, one hand raised to say stop. From her desk to a tall iron post at the far end reaches a locked iron turnstile, whose rows of thick horizontal bars, from knee height to head height, close the whole way beside her. A folded pile of white towels lies on the desk.",
+    "after": "The same woman with the same face, horns, glasses and dress, sitting behind the same desk at the near end, waves the heroes on with a polite smile. The bars of the turnstile are folded back flat against the post at the far end, and the way between the post and the desk is wide open.",
+    "height": 1.3
+   }
+  }
+ },
+ "q045": {
+  "rooms": {
+   "Unfinished demon statue": {
+    "words": "A stone statue of a demon lord as high as a mountain rises out of a plain of grey ash and out of the top of the picture's middle. His horned head and one clawed hand on a sword are finished, sharp and polished black; everything below is still rough, square grey blocks. Wooden scaffolding, ladders and hundreds of ropes cover him up to the chest. Stone blocks on rollers, cranes and heaps of chippings stand at his feet.",
+    "light": "soft, even, ash-grey daylight, paler towards the far plain"
+   }
+  },
+  "curios": {
+   "Hyena with a box": {
+    "title": "A big hyena with a box between its teeth, chest-high to a grown person.",
+    "before": "a big, grown, shaggy grey hyena with dark spots, round ears and a sloping back, standing on all four legs. It grins from ear to ear with drawn-up lips and holds a small locked iron box tight between its strong teeth, the box sticking out on both sides of its muzzle.",
+    "after": "the same grey spotted hyena, sitting in the same place like a well-behaved dog, its head raised, its mouth open with the pink tongue hanging out, and no box in it or beside it.",
+    "height": 0.8
+   },
+   "Handcart of tools": {
+    "title": "A handcart full of digging tools, waist-high to a grown person.",
+    "before": "a long, plain grey wooden handcart with two spoked wheels and two shafts, loaded with a jumble of iron pickaxes, shovels and big sledgehammers, their heads sticking out over the sides, about half of their wooden handles snapped off short and splintered.",
+    "after": "the same handcart in the same place, its bed empty except for four broken, splintered pieces of wooden handle.",
+    "height": 0.75
+   },
+   "Fence of iron spikes": {
+    "title": "A fence of crossed iron spikes, a third higher than a grown person.",
+    "before": "One long fence of thick, black, pointed iron spikes, each longer than a person, set crosswise into the ground in pairs and bolted together where they cross, their sharp points sticking out to both sides and upwards. One long iron bar runs through all the crossings from the far end to the near end, and there is no gap to slip through.",
+    "after": "The same iron fence with a wide gap in its middle, its far part and its near part still standing on the same line, the long bar cut off cleanly at both sides. The broken spikes lie in two small heaps, one beside the far part and one beside the near part, and the ground between is free.",
+    "height": 1.35
+   }
+  }
+ },
+ "q046": {
+  "rooms": {
+   "Broken treasury": {
+    "words": "A long stone vault that has been plundered in a hurry. Its double iron doors at the back are burst inwards and hang crooked. A wide, jagged crack runs down the wall beside them and glows orange-red from deep inside. Tall wooden shelves have toppled against each other like cards, great iron-bound chests stand with their lids open, quite empty, and torn money bags, a broken pair of scales and a fallen stone griffin lie at the walls.",
+    "light": "dim, glowing orange light from the crack in the wall, the far corners of the vault black"
+   },
+   "Palace above the fire": {
+    "words": "A black palace with seven thin, crooked towers stands on one tall, narrow needle of rock, all alone in the middle of a wide round pit of fire, whose flames and red smoke rise behind a broad paved court. The towers have pointed roofs like thorns and tiny red windows, and a thin black stone bridge leads across to its gate. Toppled statues of kings and queens, carved of grey stone, lie along the court's low far wall.",
+    "light": "soft, smoky, even daylight, a red glow from the pit on the palace's foot"
+   }
+  },
+  "curios": {
+   "Thief turned to stone": {
+    "title": "A stone statue of a running thief, as high as a grown person.",
+    "before": "a life-size grown man made entirely of rough grey stone, clothes and all: a hood, a mask over his eyes, a short cape flying behind him, caught in the middle of a running step on a flat stone base, looking back in fright. Under his stone arm he clamps a small real box of dark iron with a brass lock, the only thing on him that is not stone.",
+    "after": "the same grey stone thief on the same base in the same running step with the same frightened look, his bent arm now holding nothing, an empty gap between his arm and his side, and no box.",
+    "height": 1.0
+   },
+   "Cursed throne": {
+    "title": "A black throne with stone hands, half again as high as a grown person.",
+    "before": "a tall black stone throne with a pointed back carved with thorns and a red velvet seat. At the front end of each armrest a grey stone hand grows out of it, its fingers spread wide open and bent like claws, ready to grab. On the middle of the red seat lies a golden crown with rubies.",
+    "after": "the same black throne in the same place, the two grey stone hands on its armrests clenched into tight fists around nothing, and the red velvet seat empty, only a round dent in it where the crown lay.",
+    "height": 1.45
+   },
+   "Stone face gate": {
+    "title": "A stone gateway filled by a giant demon face, almost twice as high as a grown person.",
+    "before": "A thick gateway of dark grey blocks, one pier at its far end and one at its near end, and filling it completely, carved of the same stone but alive, one giant demon face with short horns, bushy stone brows and glowing yellow eyes. Its huge mouth, as wide as a door and reaching down to the ground, is shut tight, its stone lips pressed together, and it scowls at the heroes.",
+    "after": "The same gateway with the same demon face, its brows raised and its yellow eyes squeezed up with laughter. Its mouth stands wide open, a tall doorway with a few blunt stone teeth along its top, its lower lip flat on the ground, and one looks straight through it to the other side.",
+    "height": 1.85
+   }
+  }
+ },
+ "q047": {
+  "rooms": {
+   "Street of wandering doors": {
+    "words": "A narrow, bending street of crooked old houses with dark timbers and cream plaster, leaning towards each other. Their front doors are not where they belong: a green one sits high up between two windows, a red one hangs sideways under a gable, a blue one has reached a roof and stands beside the chimney, small door steps still fixed under each of them. At street level there are only bricked-up outlines, and lanterns and shop signs hang upside down.",
+    "light": "soft, even, slightly reddish daylight, light shade between the houses"
+   },
+   "Whirlwind of houses": {
+    "words": "One giant whirlwind of red dust stands in the middle of a ruined town square and widens upwards until it fills the whole upper part of the picture. Whole timbered houses with their chimneys, a church bell, a cart and torn-up trees turn slowly around in it at every height. At its foot the paving is ripped up in a ring, and the broken walls of the last houses that still stand lean away from it at both sides.",
+    "light": "soft, dim, even daylight, reddened by the dust"
+   }
+  },
+  "curios": {
+   "Flying box": {
+    "title": "A hitching post with a box floating above it on a rope, twice as high as a grown person.",
+    "before": "a thick wooden hitching post, waist-high, with an iron ring, standing on a square stone foot. A long rope is tied to the ring and runs tautly straight up into the air, and at its upper end, tied around with the rope like a parcel, floats a small locked box with a faint red shimmer around it, tugging upwards like a balloon.",
+    "after": "the same hitching post with the same iron ring on the same stone foot, the long rope still tied to it, now hanging down limp and lying in loose loops on the ground, and no box anywhere.",
+    "height": 2.0
+   },
+   "Horseshoe thief": {
+    "title": "A woman with a flour sack full of horseshoes.",
+    "before": "a thin grown human woman with a sharp nose and straight brown hair, in a long dark grey dress with a hood, bending over a huge white cloth flour sack that stands open in front of her, as high as her hips. She drops an iron horseshoe into it, holds three more in her other arm, and glances over her shoulder with a guilty look. Some flour dust hangs around the sack.",
+    "after": "the same woman with the same face and hair, standing upright inside the same huge flour sack, which is pulled up to her neck and tied there with a rope, so that only her head looks out, her sour face and hair white with flour. A small heap of iron horseshoes lies on the ground beside the sack."
+   },
+   "Gate with teeth": {
+    "title": "A wooden double gate with two rows of teeth, almost twice as high as a grown person.",
+    "before": "Two thick wooden gateposts, one at the far end and one at the near end, with a big, shut double gate of dark planks between them. Across the middle of both wings runs one long, crooked, snarling mouth with two rows of long, pointed wooden teeth, biting into each other, splinters flying from them, and two knot-holes above it look like angry eyes.",
+    "after": "The same two gateposts, each with its own wing of the gate swung wide open and away from us, half of the wooden mouth with its teeth on each. A thick slanting beam, one end against the ground, is wedged firmly against each wing and holds it open, and the way between the posts is free.",
+    "height": 1.8
+   }
+  }
+ },
+ "q048": {
+  "rooms": {
+   "Torturer's cellar": {
+    "words": "A dungeon of big dark stone blocks under a low vault. An old wooden rack with rollers stands at the back, a spiked wheel leans beside it, and rows of black tongs and chains hang neatly on the wall by size. But one corner is quite cosy: yellow curtains with red flowers frame a barred little window, and below it stand a padded armchair with a crocheted blanket, a small table with a blue teapot and a pot of geraniums.",
+    "light": "dim red light from a coal basin by the rack, a warm yellow lamp in the cosy corner"
+   },
+   "Great furnace": {
+    "words": "A round tower hall of black iron plates. In its middle, as high as the tower itself, stands a furnace in the shape of a roaring demon's head, with great horns that turn into chimneys and a wide-open mouth full of white and orange fire between iron teeth. Its eyes are two round vents that glow. Iron stairs wind up the walls around it, heaps of coal and a row of long pokers stand at both sides.",
+    "light": "strong orange firelight from the furnace mouth, dark red reflections on the iron walls"
+   }
+  },
+  "curios": {
+   "Spiked iron cupboard": {
+    "title": "An iron cupboard shaped like a demon, a third higher than a grown person.",
+    "before": "a tall black iron cupboard, shaped like a stout standing demon with a horned head on top and folded iron arms on its front, on two clawed iron feet. Its door stands half open, long sharp spikes sticking inwards from the door and from the back wall, and deep between them on the bottom lies a small locked box.",
+    "after": "the same demon-shaped iron cupboard in the same place, its door swung wide open to the side, all the long spikes to be seen in the door and in the back wall, with nothing between them and nothing on the bottom.",
+    "height": 1.35
+   },
+   "Gladiator in a cage": {
+    "title": "A huge orc man in a small round cage.",
+    "before": "a huge, muscular, grown green-skinned orc man with short tusks and a black topknot, in a gladiator's brown leather harness with one shoulder plate, a leather kilt and sandals. He is squeezed into a round standing cage of black iron bars, much too small for him, so that he has to crouch with bent knees and bowed head, his elbows sticking out between the bars, looking glum. The cage door is shut with a padlock.",
+    "after": "the same man with the same face, topknot and harness, standing at full height in front of the same round cage and stretching his back with a happy grin, both fists pressed to his hips. The cage door behind him hangs open, the cage is empty, and the padlock lies on the ground."
+   },
+   "Chained gate": {
+    "title": "A black iron gate wrapped in chains, almost twice as high as a grown person.",
+    "before": "Two square black iron posts covered with short spikes, one at the far end and one at the near end, and between them a shut double gate of thick upright iron bars with spear points on top. Thick grey chains are wound around both wings again and again, crosswise, and held together in the middle by three big square brass padlocks.",
+    "after": "The same two spiked posts, each with its own wing of iron bars swung wide open and away from us, the way between them free. The grey chains hang down loose from both wings, and the three brass padlocks lie sprung open at the foot of the near post.",
+    "height": 1.85
+   }
+  }
+ },
+ "q049": {
+  "rooms": {
+   "Painted court": {
+    "words": "A square temple court with high, smooth, pale walls, and all over them, from the ground to the cornice, magic circles of every size have been painted in purple, one inside the other and overlapping, with stars and strange curls in them. The wet paint still runs down in long drips. A colonnade with plain white columns stands along the back, one column painted too, with ladders, big brushes and upset buckets of purple paint before it.",
+    "light": "soft, even daylight in the open court, pale violet shade in the colonnade"
+   },
+   "Purple hole": {
+    "words": "A great temple hall of white marble with one wide, round, glowing purple hole torn in the ground far at the back, slow violet clouds turning inside it. The broken drums of white columns, pieces of roof beam and a cracked stone altar float high over the hole as if they weighed nothing. A solid, broad marble floor spreads in front of it, and rows of unbroken columns with torn blue curtains stand along both sides.",
+    "light": "soft violet glow from the hole on the undersides of the floating stones, dim oil lamps along the columns"
+   }
+  },
+  "curios": {
+   "Imp on a box": {
+    "title": "A fat little imp on a treasure box, a little higher than half a grown person.",
+    "before": "a locked wooden treasure box with three golden bands and a golden lock, as high as a person's knee. On its lid sits a small, fat, pot-bellied demon imp with orange-red skin, a wrinkled, bearded old man's face, stubby horns, bat ears, a thin tail with a tuft and brown trousers. It has flung both arms and legs around the box, hugs it tightly and glares suspiciously.",
+    "after": "the same fat bearded imp with the same trousers in the same place, standing upside down on its head on the bare ground, its arms spread for balance, its little feet and tail up in the air, grinning with pride. The treasure box is gone.",
+    "height": 0.65
+   },
+   "Crate of magic chalk": {
+    "title": "A crate of giant chalk sticks, waist-high to a grown person.",
+    "before": "an open wooden crate of rough boards, filled with thick, round sticks of chalk, each as thick as an arm, standing upright close beside each other and sticking out over the rim, in purple, blue, pink, yellow, green and white, coloured dust on their tips.",
+    "after": "the same open crate in the same place, empty, the insides of its boards and its bottom smeared with purple, blue, pink and yellow dust.",
+    "height": 0.65
+   },
+   "Magic barrier": {
+    "title": "A wall of purple light between two stone posts, almost twice as high as a grown person.",
+    "before": "Two tall, slim, square posts of pale stone, one at the far end and one at the near end, with rows of simple carved rings and stars that glow purple. Between them, from post to post and from the ground to their tops, stands a smooth, shimmering wall of purple light like a stretched sheet of coloured glass, ripples running over it and small sparks at its edges.",
+    "after": "The same two stone posts in the same places, their carved rings and stars now grey, dull and dark. Between them there is nothing at all, only the free way.",
+    "height": 1.8
+   }
+  }
+ },
+ "q050": {
+  "rooms": {
+   "Floating rocks": {
+    "words": "Dozens of dark, jagged rocks, some as small as carts, some as big as hills, float at all heights in thick red fog, one behind the other, paler the further away they are. Rusty chains with huge links are stretched from rock to rock and hang in long curves between them. A dead tree grows upside down from one, a broken stone staircase stands on another. In front of them all lies a broad, solid top of natural dark rock.",
+    "light": "soft, even, dim red light from the fog on all sides, no single source"
+   },
+   "Mouth of the Abyss": {
+    "words": "A black cliff fills the whole back of the picture, and in it an enormous mouth stands open, wide enough to swallow a town: cracked stone lips, teeth as high as towers in two crooked rows, and deep inside its throat a roaring orange fire. Two hollows high in the cliff look like sleeping eyes. Broken chains hang from the teeth, black smoke curls out between them, and heaps of burnt stone lie at both corners of the mouth.",
+    "light": "soft, dim, reddish daylight, an orange fire glow from inside the mouth on the teeth"
+   }
+  },
+  "curios": {
+   "Saint with a box head": {
+    "title": "A stone saint with a box instead of a head, a little higher than a grown person.",
+    "before": "a statue of a robed saint in pale, soot-stained stone, standing on a low square base, one hand raised in blessing, the other holding a stone book. He has no head: on the broken stump of his stone neck a small locked iron box is stuck in a ring of grey mortar, its brass lock looking forward like a face.",
+    "after": "the same soot-stained stone saint on the same base with the same raised hand and stone book, with nothing at all on the rough stump of his neck.",
+    "height": 1.15
+   },
+   "Giant demon horn": {
+    "title": "A giant demon horn stuck in a rock, twice as high as a grown person.",
+    "before": "one gigantic, curved, pointed horn, thick as a barrel at its foot and twice as high as a person, ribbed with rings and glowing dark red from inside like cooling iron, stuck upright with its broken thick end deep in a low, cracked black rock.",
+    "after": "the same low, cracked black rock in the same place, with only a short, wide, flat-cut stump of the horn left in it, dull dark red, no higher than a hand is long.",
+    "height": 2.0
+   },
+   "Tail across the way": {
+    "title": "A giant red demon's tail between two rocks, a third higher than a grown person.",
+    "before": "Two high, jagged black rocks, one at the far end and one at the near end. One enormous round red tail, thicker than a person is tall, covered with big overlapping scales and with a row of blunt black spines along its top, lies on the ground between them like a wall and fills the whole gap. Its thick end vanishes behind the far rock, and its thin end with an arrow-shaped tip curls around the foot of the near rock.",
+    "after": "The same two jagged black rocks in the same places, with no tail anywhere. On the bare ground between them lie only five or six single red scales, each as big as a plate, and the way is free.",
+    "height": 1.35
+   }
+  }
+ }
+}

@@ -18,6 +18,9 @@ rooms:
   ground: Flat grey cobbles
   cover: outdoors
   holds: [fight, curio]
+  picture: q127-r3
+  words: "A village square with a round stone well in its middle, a wooden bucket and a crank on it. Around it stand small whitewashed cottages with dark timbers, and their thatched roofs are eaten away down to the naked beams, which stand up like ribs with a few last tufts of straw. The shutters are gnawed at the edges, the trees between the houses are stripped to bare twigs, and an empty market stall stands beside the well."
+  light: "pale, even daylight, soft grey shade under the bare rafters"
 - name: Pond of drowned locusts
   concept: A round village pond covered from edge to edge with drowned locusts, among willows without a single leaf.
   ground: A dry muddy bank
@@ -63,6 +66,9 @@ rooms:
   ground: Bare stony earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q127-r12
+  words: "A bare brown hill rises behind an empty field, and on its top stands a mountain of chewed things, piled as high as a church tower: hay carts with half their wheels, painted cottage doors, garden fences, church benches, ladders and barrels, all gnawed at their edges into lace. Broken pieces have rolled down the slope. Stripped, leafless trees stand at both sides, and brown empty fields with crooked fence posts lie behind."
+  light: "flat, dusty daylight, brownish shade between the piled-up things"
 curios:
 - name: Farmer in a harness
   concept: A huge wolfkin farmer sitting in the harness of his own plough, staring sadly at his empty hands.
@@ -83,6 +89,8 @@ curios:
   rooms: [Empty granary, Roofless village square]
   after: She sits in the wheelbarrow, stuffed up to her neck into one of her own sacks and roped to the handles.
   classic: tied up in a wheelbarrow
+  picture: q127-c1-1
+  words: {title: "A smug woman on a wheelbarrow of seed sacks.", before: "a grown, plump human woman with red cheeks and brown hair in a tight bun, in a fine green coat with a fur collar, sitting on a wooden wheelbarrow loaded with fat, full grey sacks, golden seeds running out of one. With a smug smile she bites on a gold coin to test it.", after: "the same woman with the same face and hair, sitting in the same wheelbarrow, stuffed up to her neck into one big grey sack, so that only her head with the bun looks out, a thick rope around the sack tied to both handles of the wheelbarrow, looking furious."}
 - name: Mayor buying locusts
   concept: A tired mayor at a small table with a heap of gold coins, a big empty basket for dead locusts beside him.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [loot box]
   rooms: [Farmhouse without walls, Roofless village square]
   after: Only the bare brass bed with its springs is left, and the box is gone.
+  picture: q127-c1-2
+  words: {title: "A brass bed without a mattress, chest-high to a grown person at its head.", before: "a brass bed with round knobs on its four posts, its head end as high as a person's chest. Its mattress is eaten away completely, and one sees the bare steel springs and the net of wires on the frame. A small black iron box is stuck between the springs in the middle, tilted, with coils pressing on it from both sides.", after: "the same brass bed in the same place with the same bare springs, two of them bent apart in the middle, nothing between them and no box anywhere."}
 - name: Dead giant locust
   concept: A dead locust as big as a horse lying on its belly, its long jumping legs as hard and shiny as steel.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Road of bare trees, Torn net garden, Roofless village square]
   after: The two gateposts stand free, with a clear path between two heaps of dead locusts.
+  picture: q127-w1
+  words: {title: "A drift of dead locusts between two gateposts, one and a half times as high as a grown person.", before: "Two square grey stone gateposts with stone balls on top, one at the far end and one at the near end. Between them lies a high, thick drift of thousands of dry, dead, yellow-brown locusts, packed like a snowdrift up to the tops of the posts, stiff legs and papery wings sticking out all over it.", after: "The same two gateposts in the same places. The dead locusts are heaped up in two hills, one against the far post and one against the near post, and the wide way between the two hills is clear."}

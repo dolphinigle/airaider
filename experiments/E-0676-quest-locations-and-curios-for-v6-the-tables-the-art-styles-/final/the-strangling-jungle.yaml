@@ -65,6 +65,9 @@ rooms:
   ground: Packed dark earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q141-r12
+  words: "A deep, round hollow in the jungle, its walls hidden behind a curtain of giant leaves and hanging vines. From all sides hundreds of green vines run over the rim and across the ground at the back and twist together in the middle into one gigantic, ribbed green trunk as thick as a tower, which winds up and out of the picture. Huge red flowers open on it, and old stone blocks hang caught in its loops."
+  light: "soft, even green daylight, deep shade between the twisted vines"
 curios:
 - name: Squeezed pay wagon
   concept: A small iron pay wagon squeezed by thick vines until its side has cracked, gold coins sticking out of the crack.
@@ -84,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Squeezed trees, Strangled stone god]
   after: The vines hang open like an empty hand, and the box is gone.
+  picture: q141-c1-1
+  words: {title: "An arm of vines holding a box, a little higher than a grown person.", before: "a giant green arm and fist made of thick twisted vines, growing straight up out of a small mound of dark earth with roots, a little higher than a person. Its five finger-like vines are closed tightly around a small black iron box, whose corners and lock look out between them.", after: "the same arm of vines on the same mound of earth, its five finger-like vines hanging open and limp like an empty hand, their tips turning brown, and no box anywhere."}
 - name: Man wrapped in vines
   concept: A big orc in woodcutter's clothes, standing wrapped in green vines from his boots up to his chin, very annoyed.
   kind: person
@@ -132,6 +137,8 @@ curios:
   rooms: [Wagons in the trees, Warm waterfall]
   after: It lies in the basket curled up around a warm round stone, and the teapot is gone.
   classic: snake in a basket
+  picture: q141-c1-2
+  words: {title: "An open picnic basket with a fat snake, knee-high to a grown person.", before: "an open, square wicker picnic basket with its lid folded back and a red and white checked cloth hanging over its edge, as high as a person's knee. A fat, bright green snake lies curled up in it around a shining silver teapot, its body wound twice around the pot, its head resting on the pot's lid.", after: "the same open picnic basket with the same checked cloth in the same place, the same green snake curled up in it around a smooth, round, grey stone, its head resting on the stone, its eyes shut, and no teapot anywhere."}
 - name: Rice in bamboo
   concept: A row of fat bamboo tubes full of rice and chicken, steaming on an iron rack over a small fire.
   kind: thing
@@ -189,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Strangled stone god, Vine tunnel, Orchid hollow]
   after: There is a wide hole in the middle of the vines, and their short ends hang limp.
+  picture: q141-w1
+  words: {title: "A wall of twisting vines between two trees, nearly twice as high as a grown person.", before: "Two leaning, mossy tree trunks, one at the far end and one at the near end. Between them thick green vines are woven tightly over and under each other like a giant basket, from the ground to high above a person's head, with curling tips that reach out towards the heroes like fingers and a few big leaves, without a single gap.", after: "The same two leaning trunks with the same woven vines between them. A wide hole, higher than a person, has opened in the middle of the vines down to the ground, their short cut ends hanging down limp and brown around its edge, and one looks straight through."}

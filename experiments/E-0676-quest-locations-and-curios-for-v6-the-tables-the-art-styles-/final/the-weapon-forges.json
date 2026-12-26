@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q312-r1",
+   "words": "Black, jagged heaps of slag as high as houses stand close together across the whole back, like burnt hills, with a glowing red net of cracks running over them. Tipped-over iron carts on rails stick out of their tops, where the last load has run down in stiff black tongues. Behind them rise the tall brick chimneys and iron cranes of the forges, in front of a dark, bare mountain, with grey smoke drifting between them.",
+   "light": "dull grey daylight, a low red glow from the cracks in the slag"
   },
   {
    "name": "Open smithy ledge",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q312-r12",
+   "words": "A huge dark cave of black rock, and in its middle a gigantic war axe, as long as a ship, hanging level on four chains with links as thick as barrels. Its new steel edge shines, while its broad blade is still rough and black. Below it, behind the broad iron floor, a slow stream of glowing orange iron flows level from side to side, and iron cranes, giant hammers and ladders stand against the rock walls.",
+   "light": "hot orange light from the stream of iron below, red gleams on chains and blade"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Axe heap yard",
     "Weapon chutes"
    ],
-   "after": "The two shields stand open like an oyster, and the box is gone."
+   "after": "The two shields stand open like an oyster, and the box is gone.",
+   "picture": "q312-c1-1",
+   "words": {
+    "title": "Two round shields riveted together in a stand, chest-high to a grown person.",
+    "before": "two big, round, bulging iron shields, riveted together at the back edge like the two shells of an oyster and standing upright on their edges in a low wooden stand. Thick rivets hold their rims, and in the narrow gap between them at the front sits a small locked box, squeezed fast, one of its corners looking out.",
+    "after": "the same two shields in the same wooden stand, still joined at their back edge but opened wide like an oyster, both hollow insides bare. The box is gone, and a few loose rivets lie on the foot of the stand."
+   },
+   "height": 0.95
   },
   {
    "name": "Travelling blacksmith",
@@ -200,7 +213,14 @@
     "Slag road"
    ],
    "after": "He stands between the shafts of the handcart, ready to go, with a wide toothy smile.",
-   "classic": "blacksmith without a forge"
+   "classic": "blacksmith without a forge",
+   "picture": "q312-c1-2",
+   "words": {
+    "title": "A dragonkin blacksmith with his handcart.",
+    "before": "a muscular grown dragonkin man with a copper-red scaled dragon's head, short black horns and a thick scaled tail, bare-armed in a long brown leather apron, sitting on the ground with a gloomy look, his chin in his hand, one hand wrapped in a cloth. Beside him, close at his shoulder, stands a wooden two-wheeled handcart with a heavy black anvil and a hammer on it.",
+    "after": "the same man with the same copper-red head and apron, standing upright between the two shafts of the same handcart with the anvil and the hammer on it, both hands on the shafts, with a wide, toothy, happy smile."
+   },
+   "height": null
   },
   {
    "name": "Shackle buyer",
@@ -453,7 +473,14 @@
     "Armour-hung trees",
     "Ore basket terrace"
    ],
-   "after": "The gate stands wide open, with its broken lock on the ground."
+   "after": "The gate stands wide open, with its broken lock on the ground.",
+   "picture": "q312-w1",
+   "words": {
+    "title": "A gate of welded swords between two iron posts, nearly twice as high as a grown person.",
+    "before": "A gate made of hundreds of real swords, welded together crosswise and lengthwise into one dense, glittering, bristling wall, all their sharp edges and points outwards. It hangs closed between two thick black iron posts, one at its far end and one at its near end, and a big iron lock as large as a head sits in its middle.",
+    "after": "The same two iron posts with the gate of swords swung wide open away from the heroes, one wing hanging on each post, the way between them empty. The big iron lock lies broken in two at the foot of the near post."
+   },
+   "height": 1.8
   }
  ]
 }

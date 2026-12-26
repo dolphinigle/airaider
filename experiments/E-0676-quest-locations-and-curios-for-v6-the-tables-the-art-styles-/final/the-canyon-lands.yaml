@@ -13,6 +13,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: canyon
+  picture: q015-r2
+  words: "The bottom of a deep, winding canyon. Two sheer walls, striped in dark red, orange and cream like layered cake and hollowed into soft waves by old floods, rise out of the top of the picture and leave only a thin, crooked strip of sky between them. The canyon turns away in an S far at the back. A bleached tree trunk is wedged high up between the walls, and grey thorn bushes grow at their foot."
+  light: "soft, warm, reflected daylight on the walls, violet-red shade in the bends"
 - name: Dry riverbed
   concept: A wide dry riverbed full of round white stones, with grey dead trees washed up against its banks.
   ground: Flat cracked mud
@@ -63,6 +66,9 @@ rooms:
   ground: Hard flat sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q015-r12
+  words: "A whole mountain of red rock, shaped by the wind into a sitting lion, stands alone on a wide plain: a broad mane of folded stone, a worn, noble face high up, and two long front paws stretched out towards us. Between the paws opens a tall black cave. Small red boulders and dry golden grass lie along the paws, and far behind stand other flat-topped rocks, tiny beside it."
+  light: "soft, even desert daylight, dark red shade under the stone mane"
 curios:
 - name: Cactus in a rich coat
   concept: A tall cactus wearing the fine coat and hat of a traveller who ran from the snakes, gold coins shining in every pocket.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Deep red canyon, Canyon rim]
   after: The tower of stones still stands, with a square hole where the box was.
+  picture: q015-c1-1
+  words: {title: "A tower of flat stones, as high as a grown person.", before: "a tower of about twelve flat, rounded, reddish-brown stones, laid one on top of the other, wide at the bottom and small at the top, as high as a person. In its middle, between two stones, a small iron box is built in as if it were one of them, its front with a little lock showing plainly.", after: "the same tower of the same stones, still standing in the same place, with an empty square hole right through its middle where the box was, small stones wedged at both sides of the hole and holding up the upper part."}
 - name: Miner under fallen rocks
   concept: A dragonkin woman in a miner's helmet, stuck up to her waist under fallen red rocks and stretching out a hand to the squad.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Clawed mine tunnel, Deep red canyon]
   after: She stands in front of the rocks, laughing, her pickaxe over her shoulder and a travel bag on her back.
+  picture: q015-c1-2
+  words: {title: "A dragonkin woman under fallen rocks.", before: "a strong grown dragonkin woman with a woman's face, small curved horns, red scales on her cheeks and arms and a black braid, in a dented miner's helmet and a dusty brown shirt. She is stuck up to her waist in a heap of fallen red rocks, leans forward on one elbow and stretches out her other hand for help, with a wry, hopeful smile.", after: "the same woman with the same face, horns, braid and helmet, standing free on both feet in front of the same heap of red rocks, laughing, in brown trousers and boots, a pickaxe over her shoulder, a leather travel bag on her back."}
 - name: False guide
   concept: A smiling catfolk man in a guide's blue scarf, sitting against a boulder and drawing false maps to sell.
   kind: person
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Twisting gap, Rock arch, Deep red canyon]
   after: The gap between the rocks is free, and the armadillo stands beside it on short legs, sniffing.
+  picture: q015-w1
+  words: {title: "A giant rolled-up armadillo between two rocks, a third higher than a grown person.", before: "Two rough red rocks, one at the far end and one at the near end, and stuck fast between them a giant armadillo, rolled up into a perfect armoured ball: rows of overlapping, leathery grey-brown plates run around it like bands, and its small head with folded ears and the tip of its scaly tail lie tucked side by side in the closing line of the ball. It fills the whole gap and touches both rocks.", after: "The same two red rocks with the gap between them wide open and empty. The same armadillo, unrolled, stands in front of the far rock on four short legs, with its long banded armour back, small pointed head, big ears and long tail, its nose on the ground, sniffing."}

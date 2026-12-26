@@ -29,6 +29,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: abandoned camp
+  picture: q092-r5
+  words: "A half circle of six big, round tents of brown and white fur, sunk to their middles in snowdrifts on a high mountain field. Their entrance flaps are torn and frozen stiff in the air, thick icicles hang from their poles, and the ropes that hold them stand as rigid as iron rods. Between them lie a sledge on its side, a black kettle on a tripod filled with snow, and snowshoes stuck upright. Steep, blue-white ice cliffs rise behind."
+  light: "soft, cold, even daylight, blue shade in the hollows of the snow"
 - name: Sledge dogs' huts
   concept: A row of small round snow huts for sledge dogs, with chains, bowls and leather harnesses on posts.
   ground: Straw on frozen snow
@@ -64,6 +67,9 @@ rooms:
   ground: Mirror-smooth blue ice
   cover: indoors
   holds: [fight, boss]
+  picture: q092-r12
+  words: "A vast cave of blue ice. Its whole back wall is one sheet of clear ice as thick as a house, and inside it, as if behind glass, a complete camp hangs frozen: five yellow tents, two long sledges packed with crates, crossed skis, lanterns and three red flags that still seem to wave, the farther ones fading into deeper and deeper blue. White cracks run through the wall, and long icicles hang from the roof."
+  light: "cold blue light shining through the ice from behind, turquoise in the cracks, dark blue in the corners"
 curios:
 - name: Boots full of gold
   concept: A pair of big fur boots frozen to a block of ice, stuffed to the top with gold coins.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Frosty bunk room, Abandoned camp]
   after: He sleeps on with a happy smile, his head on a soft white pillow, and the box is gone.
+  picture: q092-c1-1
+  words: {title: "A ghostly man asleep on a low camp bed.", before: "a grown, bearded man, pale blue and see-through, in a fur coat and thick boots, asleep on his back on a low camp bed of brown canvas on crossed wooden legs, his hands folded on his belly. His head rests on a small, hard, locked iron box as his pillow, and he frowns uncomfortably in his sleep.", after: "the same pale blue, see-through man with the same beard, coat and boots, asleep on the same camp bed with a happy smile, his head sunk into a big soft white pillow. There is no box."}
 - name: Snow-blind huntress
   concept: A tall elf woman in white furs, sitting on a sledge with a bandage over her eyes and a bow across her knees.
   kind: person
@@ -102,6 +110,8 @@ curios:
   rooms: [Abandoned camp, Frozen lodge front]
   after: He kneels there like a parcel, tied up with rope from his shoulders to his knees, with a cross face.
   classic: rope from shoulders to knees
+  picture: q092-c1-2
+  words: {title: "A dragonkin man in many fur coats, kneeling over a pack.", before: "a grown dragonkin man with a dragon's face, dark red scales and short black horns, wearing five thick fur coats one over the other, white, brown, grey, black and spotted, their collars showing one inside the next, so fat and round in them that his arms stand off stiffly from his sides. He kneels over an open explorer's pack with a rolled blanket and grabs into it greedily.", after: "the same man with the same face, red scales and horns in the same five fur coats, kneeling upright in the same place, thick rope wound round and round him from his shoulders to his knees like a parcel, with a big knot in front, his face cross. The open pack stands beside him."}
 - name: Mammoth in the ice
   concept: The shaggy head of a mammoth, looking out of a huge block of ice, with two long curved tusks of gleaming white ivory.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Glacier crevasse, Blue ice tunnel, Ski graves]
   after: A clear path leads through the middle of the heap, with high snow on both sides.
+  picture: q092-w1
+  words: {title: "A high heap of avalanche snow, one and a half times as high as a grown person.", before: "A long, high, solid heap of fresh white snow in big rough lumps, reaching from its far end to its near end like a wall. Two broken green pine trees stick out of its top, one near the far end, one near the near end, and the back half of a wooden sledge juts out of its front in the middle.", after: "The same heap of snow, cut through in the middle by a clean gap as wide as a door, down to the ground, with smooth, straight walls of snow on both sides. The pine trees still stick out of the far part and of the near part, and the half sledge leans against the front of the near part."}

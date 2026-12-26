@@ -22,7 +22,10 @@
     "fight",
     "curio"
    ],
-   "classic": "back alley"
+   "classic": "back alley",
+   "picture": "q007-r2",
+   "words": "A narrow alley that runs away from us between two high walls of sooty dark red brick. At its end hangs a crooked green back door with one iron lamp over it. Iron ladders and landings climb zigzag up the walls, a few small shuttered windows sit high above, and dented rubbish bins, broken crates and a coil of old rope are pushed close against the walls at both sides.",
+   "light": "dim, even daylight between the high walls, a small warm glow from the one lamp"
   },
   {
    "name": "Slum yard",
@@ -124,7 +127,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q007-r12",
+   "words": "A perfectly round vault of polished steel, its curved wall made of hundreds of small square drawers, all of them torn open and pulled out at different lengths like a hedgehog's back. A giant round steel door, thicker than a man's arm is long, hangs crookedly from its one last hinge at the back beside its opening. Empty velvet trays, bent hinges and a few silver coins lie in heaps at the foot of the wall.",
+   "light": "cool light from round white lamps in the ceiling, soft reflections on the steel"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Canal bridge",
     "Back alley"
    ],
-   "after": "The little glass door of the lamp hangs open, and the box is gone."
+   "after": "The little glass door of the lamp hangs open, and the box is gone.",
+   "picture": "q007-c1-1",
+   "words": {
+    "title": "An unlit iron street lamp, twice as high as a grown person.",
+    "before": "a tall black iron street lamp on a round iron foot, unlit, with a slim fluted post and a big square glass lantern with a pointed top. Its glass is grey with dirt, and behind it, where the flame should be, one can make out the dark shape and brass lock of a small box.",
+    "after": "the same unlit lamp on the same foot, the little glass door in the front of its lantern hanging open on its hinges, and the inside of the lantern quite empty."
+   },
+   "height": 2.0
   },
   {
    "name": "Honest finder",
@@ -278,7 +291,14 @@
     "Night market",
     "Slum yard"
    ],
-   "after": "The cart leans on its stone with nothing on it but crumbs."
+   "after": "The cart leans on its stone with nothing on it but crumbs.",
+   "picture": "q007-c1-2",
+   "words": {
+    "title": "A baker's handcart full of pies, waist-high to a grown person.",
+    "before": "a flat wooden baker's handcart with low red-painted sides and two long handles, heaped high with round golden-brown pies with crimped edges. One of its two wheels has come off and leans against it, and on that side a thick square stone under the axle holds it up, so that it stands a little crooked.",
+    "after": "the same handcart in the same place, crooked on the same stone, the loose wheel still leaning against it, its flat bed quite empty except for a few golden crumbs."
+   },
+   "height": 0.75
   },
   {
    "name": "Scratched black safe",
@@ -456,7 +476,14 @@
     "Dead-end court",
     "Sewer harbour"
    ],
-   "after": "The door stands wide open, and a skinny doorman beside it waves everyone through."
+   "after": "The door stands wide open, and a skinny doorman beside it waves everyone through.",
+   "picture": "q007-w1",
+   "words": {
+    "title": "A heavy door in its own frame, one and a half times as high as a grown person.",
+    "before": "A massive door of dark oak planks with iron bands and big nails, shut tight in its own thick timber frame, which stands by itself with one post at its far end and one at its near end. At the height of a person's face a narrow slot is open in the door, and two suspicious human eyes with bushy brows stare out of it.",
+    "after": "The same timber frame in the same place, the same oak door swung wide open and away from us, so that the whole doorway is free. A skinny grown human man with a long nose, bushy brows, a grey cap and a brown apron stands in front of the far post and waves everyone through with a friendly smile."
+   },
+   "height": 1.45
   }
  ]
 }

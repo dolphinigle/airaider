@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q267-r1",
+   "words": "The gate of a rich hill town, a round archway in a high wall of warm yellow stone with two stout towers with red tiled roofs. A golden key as long as a cart hangs level on two chains over the arch. Behind the wall the town climbs up its hill, tall narrow houses with red roofs and dozens of smoking chimneys. Red flowers grow on the towers, and small iron stalls with golden shields stand along the wall.",
+   "light": "mild, even daylight, warm yellow walls, soft grey smoke over the roofs"
   },
   {
    "name": "Street of glowing doors",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q267-r12",
+   "words": "A huge, dark hall of black stone with a half ring of roaring round furnaces along its back, their open mouths full of white and orange fire. Melted gold runs out of them through stone channels at the foot of the wall like little glowing rivers and falls into square moulds. Giant bellows, hanging iron pots on chains, long tongs and stacks of finished gold bars stand between the furnaces, and thick chimneys rise into the dark.",
+   "light": "strong orange light from the furnaces and the running gold, black shade under the roof"
   }
  ],
  "curios": [
@@ -151,7 +157,14 @@
     "Goldsmiths' tavern",
     "Golden key gate"
    ],
-   "after": "She stands beside her trunk in her mended coat with an eyeglass in one eye, almost smiling."
+   "after": "She stands beside her trunk in her mended coat with an eyeglass in one eye, almost smiling.",
+   "picture": "q267-c1-1",
+   "words": {
+    "title": "A dragonkin woman on her trunk.",
+    "before": "a grown dragonkin woman with a severe human face, two short golden horns, smooth black hair in a tight knot and a slim golden tail, in a long gilded coat with a big torn shoulder and a hanging sleeve, sitting very straight on a brown travelling trunk, her arms folded, hurt and proud.",
+    "after": "the same woman with the same face, horns and hair, standing beside the same trunk in the same gilded coat, now whole, with a neat seam at the shoulder, a round eyeglass in one eye, one corner of her mouth almost smiling."
+   },
+   "height": null
   },
   {
    "name": "Forger",
@@ -227,7 +240,14 @@
     "Goldsmiths' tavern",
     "Jeweller's shop"
    ],
-   "after": "She sleeps on with her mouth open, an empty chain dangling from her wrist."
+   "after": "She sleeps on with her mouth open, an empty chain dangling from her wrist.",
+   "picture": "q267-c1-2",
+   "words": {
+    "title": "A wolfkin woman asleep on a bench.",
+    "before": "a grown, sporty wolfkin woman with a human face, grey wolf ears, thick silver-grey hair and a bushy grey tail, in a red courier's coat with brass buttons, brown trousers and high boots, asleep sitting on a wooden bench, her head tipped back and her mouth open. A small locked iron box stands on the bench beside her, and a thin chain joins it to an iron cuff on her wrist.",
+    "after": "the same woman with the same face, hair and red coat, still asleep on the same bench in the same pose, her mouth open, a short empty chain dangling from the iron cuff on her wrist, and no box."
+   },
+   "height": null
   },
   {
    "name": "Gem cutter's wheel",
@@ -460,7 +480,14 @@
     "Lockmaker's smithy",
     "Golden key gate"
    ],
-   "after": "The cart stands on four good wheels, turned lengthwise, and there is plenty of room to walk past."
+   "after": "The cart stands on four good wheels, turned lengthwise, and there is plenty of room to walk past.",
+   "picture": "q267-w1",
+   "words": {
+    "title": "A huge golden dragon statue on a broken cart, twice as high as a grown person.",
+    "before": "A long, heavy wooden cart with a huge golden statue of a sitting dragon on it, together twice as high as a person, standing crosswise, one end of the cart at the far end and the other at the near end. The wheel at the near end has broken off and lies in pieces, and that corner of the cart has sunk to the ground, so that the statue leans and nobody can get past it.",
+    "after": "The same cart with the same golden dragon on it stands level on four whole wheels. It has been turned and rolled to the far end, so that we see it from its narrow front, and all the ground from it to the near end is empty, wide enough for people to walk past."
+   },
+   "height": 2.0
   }
  ]
 }

@@ -44,6 +44,9 @@ rooms:
   ground: Short dry grass
   cover: outdoors
   holds: [fight, curio]
+  picture: q296-r8
+  words: "A long, straight, high wall of the labyrinth, standing across the whole back, with an old painting along its full length, faded and flaked. On a sand-yellow ground slim people with red-brown skin, black curls and white kilts leap over the backs of big black and white spotted bulls, between borders of blue waves. Low red columns, thicker at the top than at the foot, stand before it, with dry thistles and a broken clay jar at their feet."
+  light: "warm, dry, even daylight, a narrow strip of shade at the foot of the wall"
 - name: "Lost travellers' camp"
   concept: A maze square with little huts of old stones, washing lines and bean poles, built by people who gave up looking for the way out.
   ground: Trodden earth
@@ -64,6 +67,9 @@ rooms:
   ground: Cracked white marble
   cover: outdoors
   holds: [fight, boss]
+  picture: q296-r12
+  words: "A huge round court closed in by high, broken marble walls with many dark gateways. A stone giant with the head of a bull sits at its back among old olive trees, his broad back against the wall, his horns as long as ships, one stone hand resting on the shaft of a double-bladed stone axe as big as a house. Ivy climbs up his folded legs, tree roots grip his feet, and broken red columns lie beside him."
+  light: "soft, even, hazy daylight, grey-green shade under the olive trees"
 curios:
 - name: Lost rich merchant
   concept: An open sack bulging with gold coins, a stout lost man in a fur collar sitting beside it and offering it to the squad.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Round spike pit hall, Wall of bull dancers]
   after: The steel ball lies in the middle of the little maze, the bars are open and the box is gone.
+  picture: q296-c1-1
+  words: {title: "A stone table with a little maze in its top, waist-high to a grown person.", before: "a heavy, round white marble table on one thick square stone foot, as high as a person's waist, its top tilted a little towards us. A little maze of narrow grooves is carved into the top, with one shining steel ball lying at its outer edge. In the front of the foot is a small square opening behind iron bars, and behind them stands a small locked box.", after: "the same marble table with the same maze in its top, the shining steel ball now lying in a round hollow in its very middle. The iron bars in the front of the foot stand open, and the opening behind them is dark and empty."}
 - name: Desperate map maker
   concept: A catfolk man with a pencil behind each ear, sitting in a heap of crumpled maps and tearing at his hair.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: ["Lost travellers' camp", Tunnel of roots]
   after: The wooden frame stands there bare.
+  picture: q296-c1-2
+  words: {title: "A pedlar's carrying frame hung full of goods, as high as a grown person.", before: "a wooden carrying frame with two leather shoulder straps, as high as a person, standing upright on its own four short legs. It is hung all over with goods: copper pans, scrubbing brushes, long ribbons in red, blue and yellow, wooden spoons, small tin cups and a rolled striped cloth on top.", after: "the same wooden carrying frame with the same two straps, standing in the same place quite bare, only its thin wooden poles and crossbars, with nothing hanging on it."}
 - name: Skeleton with golden thread
   concept: A skeleton in ancient clothes sitting against a broken column, a thick ball of golden thread in its bony hands.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Horned maze gate, Narrow maze passage, Wall of bull dancers]
   after: The archway is free, and he sits beside it, rubbing his head and seeing stars.
   classic: minotaur
+  picture: q296-w1
+  words: {title: "A huge man with a bull's head in a narrow stone archway, twice as high as a grown person.", before: "A narrow archway of old white stone, one thick post at the far end and one at the near end, joined by a round arch. In it stands a huge, broad, muscular grown man with the shaggy brown head of a bull, two long pale horns and a golden ring in his nose, in a red kilt and leather straps, whole and upright, facing the heroes, his arms folded, his shoulders touching both posts, so that he fills it completely.", after: "The same stone archway, empty and free. The same man with the bull's head, the same horns and red kilt sits on the ground outside, close beside the near post, rubbing his head with one hand, his eyes crossed, with three small yellow stars circling over his horns."}

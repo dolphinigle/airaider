@@ -22,6 +22,9 @@ rooms:
   ground: Pale flat sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q134-r4
+  words: "A wide, shallow bay of clear turquoise water behind a flat beach. Long rows of wooden posts stand in it, one row behind the other, joined by thick ropes, and from the ropes hundreds of grey pearl oysters hang down into the water, some half open with a white glimmer inside. Two small boats with orange cloth roofs are tied between the rows, woven baskets hang on the posts, and low green islands with palms lie behind."
+  light: "soft, even seaside daylight, light ripples on the clear shallow water"
 - name: Pearl sorting hut
   concept: A long open hut with a palm roof, its tables covered with trays of white, pink and black pearls.
   ground: Clean wooden boards
@@ -64,6 +67,9 @@ rooms:
   ground: Polished mother-of-pearl
   cover: indoors
   holds: [fight, boss]
+  picture: q134-r12
+  words: "A high, round sea cave, its walls covered from top to bottom with mother-of-pearl that shimmers in pink, green and silver. In the middle of the back a throne of white coral stands on three round steps, under a wide canopy made of ten thousand white pearls on fine threads, hanging like a tent of rain. Big fan shells hold small flames along the walls, and a curtain of water runs down behind the throne."
+  light: "gentle light from small flames in the fan shells, rainbow glints on the walls, rosy shade in the vault"
 curios:
 - name: Vain merman
   concept: A handsome merman with long golden hair admiring himself in a tall mirror, a big open bag of gold coins at his feet.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [White palm beach, Pearl beds]
   after: The palm tree stands there with an empty hollow between its roots, and the box is gone.
+  picture: q134-c1-1
+  words: {title: "A short, crooked palm tree, one and a half times as high as a grown person.", before: "a short, crooked palm tree with a thick ringed trunk and a crown of green leaves, one and a half times as high as a person, standing on a low heap of white sand. Its bare brown roots come out of the sand at the front and close around a small locked wooden box like the fingers of a hand.", after: "the same crooked palm tree on the same heap of white sand, its roots in front spread open around an empty dark hollow in the shape of the box, and no box anywhere."}
 - name: Bard without a voice
   concept: A catfolk man with a lute and a scarf around his neck, hoarse from trying to sing like a siren, sitting on a stone.
   kind: person
@@ -129,6 +137,8 @@ curios:
   rooms: [Pearl beds, Cave behind the waterfall]
   after: The clam is shut and fast asleep, with a string of small bubbles rising from its blue lips.
   classic: giant clam with a pearl
+  picture: q134-c1-2
+  words: {title: "A giant clam with a pearl, chest-high to a grown person.", before: "a giant clam as wide as a cart, sitting flat on the ground, its two thick, wavy, grey-white shells opened wide in a big yawn, with soft, bright blue lips along their edges and two sleepy little eyes on the upper lip. On its thick blue tongue lies one round, shining white pearl as big as a head.", after: "the same giant clam in the same place, its two wavy shells shut, only a narrow line of the blue lips showing between them, the two little eyes closed, a string of small bubbles rising from the lips and touching each other, and no pearl."}
 - name: Coconut bar
   concept: A little bar with a palm-leaf roof, eight green coconuts, slices of pineapple and a bowl of straws on it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Lagoon waterfall, Water theatre, Blossom pool]
   after: The two shells stand wide open between their posts.
+  picture: q134-w1
+  words: {title: "Two giant shells as a gate between stone posts, twice as high as a grown person.", before: "Two thick posts of weathered white stone, one at the far end and one at the near end. Between them two giant white fan shells with deep ribs stand upright on their edges like the two wings of a door, each hinged to its post with bronze, and meet tightly in the middle, taller than the posts.", after: "The same two stone posts in the same places. The two giant white shells have swung open, each folded back against its own post on its bronze hinges, and the wide way between the posts is free."}

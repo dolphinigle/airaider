@@ -52,7 +52,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q067-r5",
+   "words": "A boat builder's yard on a grey shore. Three half-built boats stand on wooden props one behind the other, only their keels and pale curved ribs, like the skeletons of whales, the nearest as high as a house. Between them black tar kettles hang on iron tripods, stacks of long curved boards lie on trestles, and a crooked shed with nets, saws and planes on its walls closes the yard. Behind it lie dark roofs and a dull green sea.",
+   "light": "soft, grey, even daylight, a little greenish from the sea"
   },
   {
    "name": "Fish drying beach",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q067-r12",
+   "words": "A wild black reef in the open sea. Wide golden steps, wet and grown over with barnacles, climb up the middle of it to its top, where a high throne stands, built of giant pink and white shells and branches of coral. Golden idols of fat fish with staring eyes sit along both sides of the steps, some leaning, some with seaweed on their heads. Black jagged rocks rise around them, and green waves break in white spray behind.",
+   "light": "soft, cool, even daylight, a dull gleam on the wet gold"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Boat builder's yard",
     "Fish drying beach"
    ],
-   "after": "The cage under the bell stands open and empty."
+   "after": "The cage under the bell stands open and empty.",
+   "picture": "q067-c1-1",
+   "words": {
+    "title": "A rusty iron harbour buoy with a bell, one and a half times as high as a grown person.",
+    "before": "a big, round-bellied iron harbour buoy, red with rust and with patches of old white paint, standing on its flat bottom. On top of it rises a narrow cage of iron bars with a small barred door, a small locked box shut up behind the bars, and above the cage hangs a bronze bell under a little iron cap.",
+    "after": "the same rusty buoy in the same place with the same bell on top, the little barred door of its cage hanging wide open, and nothing inside the cage."
+   },
+   "height": 1.5
   },
   {
    "name": "Fisherman with scales",
@@ -200,7 +213,14 @@
     "Fish god's church",
     "Boat builder's yard"
    ],
-   "after": "He holds up his clean arm and laughs, with a little heap of green scales at his feet."
+   "after": "He holds up his clean arm and laughs, with a little heap of green scales at his feet.",
+   "picture": "q067-c1-2",
+   "words": {
+    "title": "A fisherman on a crate.",
+    "before": "a handsome grown man with short brown hair and a trimmed beard, in a long yellow raincoat and high boots, sitting on a wooden fish crate. One sleeve is pushed up to his shoulder, and he holds that bare arm out in front of him, covered from wrist to elbow with shining green fish scales, and stares at it in horror.",
+    "after": "the same man with the same face, beard and yellow raincoat, sitting on the same crate, holding up his bare arm with clean, smooth skin and laughing with joy, a little heap of shining green scales at his feet."
+   },
+   "height": null
   },
   {
    "name": "Deep ones' helper",
@@ -454,7 +474,14 @@
     "Fish arch road",
     "Street into the sea"
    ],
-   "after": "There is a wide gap in the middle, and the rest of the nets hangs in rags from the two posts."
+   "after": "There is a wide gap in the middle, and the rest of the nets hangs in rags from the two posts.",
+   "picture": "q067-w1",
+   "words": {
+    "title": "A thick wall of old fishing nets between two posts, almost twice as high as a grown person.",
+    "before": "Two tall, dark, weathered ship's timbers standing upright, one at the far end and one at the near end, with a thick rope stretched tight between their tops. Dozens of old brown and green fishing nets hang from the rope down to the ground, layer over layer, wet, slimy and tangled, with cork floats, weed and a few starfish in them, so thick that nothing can be seen through them.",
+    "after": "The same two timbers. The nets are torn apart in the middle, and a wide, clear gap goes from the top down to the ground; the rest hangs in wet rags from the far timber and from the near timber, bunched up close against the wood."
+   },
+   "height": 1.9
   }
  ]
 }

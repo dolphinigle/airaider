@@ -1,6 +1,6 @@
 # Tables: how content tables and art prompts are written (the core document)
 
-Read this before designing or filling ANY content table (places, curios, units, enemies, rooms, events, relics, icons) or writing its art prompts: the concept comes first, one plain sentence a row.
+Read this before designing or filling ANY content table (places, curios, units, enemies, rooms, events, relics, icons) or writing its art prompts: **three tables, one after the other: the concept, the art concept, the art prompt.** The concept comes first, one plain sentence a row.
 
 **Accepted (D-1103 point 2665: "ok looks good. pls save it and record so that when you design tables you know to look this up").** The designer asked for it (point 2663: "i think we should create a CORE document for how to write tables") after a locations table with a landmark, colours and signs on every row: "i think you overspecced it? ... i think what you are missing is the CONCEPT?". Drawn from every table made so far; the page the designer read, with more samples: https://claude.ai/artifact/JjHxqKhZD5JQzFfUzC9Epa (source: E-0676 `guide/index.html`). What is particular to one kind is on its own page: [unit-art.md](unit-art.md), [place-art.md](place-art.md), [events.md](events.md), [prompts.md](prompts.md) for texts, [art.md](art.md) for pictures. Where an older page disagrees on how a table is made, this one holds.
 
@@ -44,12 +44,23 @@ Read this before designing or filling ANY content table (places, curios, units, 
 
 ## The chain
 
-| | 1. Concept | 2. Details | 3. Picture | 4. Prompt |
+**Three tables, as the events do it (pt 2831: "usually we have THREE tables no? concept, then art concept, then art prompt?", "like events"):**
+
+1. **Concept:** what the thing is, one plain sentence. For an event: what happens.
+2. **Art concept:** what THIS picture shows, in plain prose. For an event: who, the place, the moment, the light. For a room: what stands in it and what it is made of. For a curio: how it looks before, how it looks after, its size. **It is a table of its own.** Every row is checked against its concept and read beside the others for sameness, and the designer sees the table, **before one prompt is made from it.**
+3. **Art prompt:** the art concept with the shared style and layout lines, joined by code. Nothing new is thought up here.
+
+**The mistake this stops** (E-0676, 2026-12-26): the art concepts of 689 rooms and 1,063 curios were written, called "picture words", joined into prompts and sent to be drawn. Code had checked them, but nobody had read them as a table.
+
+"Details" below are facts some kinds need between the first two; they are not one of the three.
+
+| | 1. Concept | Details | 2. Art concept | 3. Art prompt |
 |---|---|---|---|---|
 | Units | who, with a rough body and outfit idea | face, clothes, gear, personality | pose and place, then each sprite | code adds the shared lines |
 | Enemies | who, what it wears | look, clothes, weapon | pose and place, then each sprite | the same |
 | Fort rooms | the space, then what it looks like | mood in a few words, four of its things | where people stand; the art text in the writer's own words | the same |
-| Quest rooms (pt 2668) | what it looks like | what the squad stands on, outdoors or indoors, what it can hold (fight, curio, boss); never a mood or a list of things: it is a combat place | the art text | the same |
+| Quest rooms (pt 2668) | what it looks like | what the squad stands on, outdoors or indoors, what it can hold (fight, curio, boss); never a mood or a list of things: it is a combat place | what stands there and what it is made of; the light | the same |
+| Curios | what it is, and why the squad deals with it | skill, merc's pose, prize or danger | before, after, height | the same |
 | Events | what happens and why, trigger, effect | title and story | who, place, mood, hour, view | the same |
 | Relics | object, name, story, look | | | only the look is sent |
 | Icons | what is drawn | | | the same |
@@ -102,9 +113,10 @@ Order: what the picture is and its size; the concept, in the writer's own words;
 | 1 | what the tables are, with a few worked rows | the plan |
 | 2 | a few concepts from every group, never one group in full | the sentences only |
 | 3 | all concepts, read for sense and repeats inside each group, then across all | the table |
-| 4 | details and picture words for a few rows | those rows |
+| 4 | details and art concepts for a few rows | those rows |
 | 5 | ONE picture; if it is good, three or four very different ones | the pictures |
-| 6 | the rest written, then drawn | a random handful |
+| 6 | all the other art concepts, read by a fresh reader against their concepts and side by side for sameness | the art concept table |
+| 7 | the prompts, made by code; then all drawn | a random handful |
 
 **Checks:** code counts and finds missing or doubled things; a fresh reader who knows nothing of the project checks sense; another looks for rows that would give the same picture; Haiku looks at pictures. A fault is fixed at the step where it began, never by one more rule in the prompt.
 

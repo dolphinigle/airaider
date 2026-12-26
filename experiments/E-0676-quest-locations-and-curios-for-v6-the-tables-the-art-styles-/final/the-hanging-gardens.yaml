@@ -23,6 +23,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: waterfall
+  picture: q247-r4
+  words: "A clear waterfall that drops in three steps down three green garden terraces, each held by a wall of white stone, into a round stone pool behind the open path. Orange trees in white pots stand along the terraces, long curtains of purple and yellow flowers hang down over the walls, white stairs climb up at one side, and small round temples with green roofs peep out of the trees at the top."
+  light: "soft, warm, even daylight, fresh green shade under the hanging plants"
 - name: Beekeeper's garden
   concept: A garden with rows of purple lavender and white beehives built like little temples.
   ground: Short dry grass
@@ -64,6 +67,9 @@ rooms:
   ground: White marble mosaic
   cover: half covered
   holds: [fight, boss]
+  picture: q247-r12
+  words: "A wide round temple whose high dome is woven out of nothing but living flowers, roses, lilies and blue bells on thin green stems, with gaps through which the sky shows. A ring of slender white columns carries it, wound around with green vines up to the top. At the back stands a white marble altar in the shape of an open blossom, with shallow bowls of water beside it, and petals drift down from the dome."
+  light: "soft daylight falling through the flowers, tinted pink, yellow and green"
 curios:
 - name: Bored rich man
   concept: A yawning man in silk on a marble couch, holding out a fat open purse, so full that gold coins are falling out of it.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Garden waterfall, Blue pool courtyard]
   after: The jet rises from the basin with nothing on top of it.
+  picture: q247-c1-1
+  words: {title: "A marble basin with a jet of water and a box on top, more than half as high again as a grown person.", before: "a round white marble basin on a short thick foot, as high as a person's waist, with a strong, thick jet of water shooting straight up out of its middle. A small locked box with golden edges sits tilted on the very top of the foaming jet, higher than a person can reach, water spraying out from under it on all sides.", after: "the same basin with the same strong jet of water, just as high as before, its foaming top falling back freely into the basin, and no box on it."}
 - name: Gardener in chains
   concept: An elf woman with garden shears, chained to a bush cut into a fat angel with donkey's ears, waving to the squad for help.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [captive]
   rooms: [Street of flower pots, Garden waterfall]
   after: She sits tied to the back of the bench with long green ivy, her hands bound and her lips pressed together.
+  picture: q247-c1-2
+  words: {title: "A rich lady on a stone bench.", before: "a grown, slim woman with a haughty face and high-piled dark hair with pearls, in a long dress of white silk with golden borders, sitting very straight on a white stone bench with a high back. She looks slyly out of the corners of her eyes and writes with a feather pen into a little golden book.", after: "the same woman with the same face, hair and dress, sitting on the same bench, tied to its high back with many turns of long green ivy around her arms and waist, her wrists bound together with ivy in her lap, her lips pressed together, the little book lying shut on the ground."}
 - name: Hundred-year-old honey
   concept: A cracked old clay jar as high as a person, full of honey so old that it is as golden and hard as amber.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Tower of buckets, Cellar under the roots]
   after: Only a few drops fall inside the gate, and the way is open.
+  picture: q247-w1
+  words: {title: "A stone gate with a curtain of falling water in it, twice as high as a grown person.", before: "A gate of pale stone blocks, two thick posts, one at its far end and one at its near end, with a heavy stone beam across their tops. A thick, white, roaring curtain of water pours down out of the whole length of the beam into a narrow stone gutter between the posts, dense from top to bottom. A big rusty iron wheel with spokes sits on the front of the near post.", after: "The same stone gate with the same iron wheel on the near post, now free of rust. The curtain of water is gone, one looks through between the posts, only three or four drops fall from the wet beam, and the way is open."}

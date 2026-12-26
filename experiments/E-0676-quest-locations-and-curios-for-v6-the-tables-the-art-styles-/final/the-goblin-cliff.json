@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q102-r3",
+   "words": "A sheer, bare grey cliff wall that fills the whole back of the picture, and on it hundreds of crooked home-made ladders, long ones, short ones, some with missing rungs, tied end to end with rags and rope, leaning over each other like a forest and climbing out of sight at the top. Small plank platforms with barrels and buckets hang in between, and little round doors are set high in the rock.",
+   "light": "soft, cold, even daylight on grey rock and snow"
   },
   {
    "name": "Bathtub lifts",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q102-r12",
+   "words": "A tall, narrow hall built of whole tree trunks with the bark still on, all a little crooked. Its back is open like a huge window, and there stand far, snowy peaks. In front of the opening rises a tower of stolen sledges, red ones, blue ones, one with golden runners, piled crosswise and tied with rope, and on its top a high-backed chair with fur and two ram's horns. Goblin masks and lanterns hang from the trunks.",
+   "light": "cool, soft daylight through the open back, small warm lanterns along the trunks"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Windy flag platform",
     "Forest of ladders"
    ],
-   "after": "The icy pole stands bare, with a cut rope at its top."
+   "after": "The icy pole stands bare, with a cut rope at its top.",
+   "picture": "q102-c1-1",
+   "words": {
+    "title": "A tall icy pole, more than twice as high as a grown person.",
+    "before": "a tall, thin, straight wooden pole, more than twice as high as a person, standing in a heavy round foot of frozen snow. It is covered with a thick coat of clear, slippery ice and short icicles. At its very top a small wooden box is tied on with many turns of brown rope.",
+    "after": "the same tall, icy pole in the same foot of frozen snow, nothing on its top but a short piece of cut brown rope hanging down."
+   },
+   "height": 2.4
   },
   {
    "name": "Woman in a net",
@@ -226,7 +239,14 @@
     "Stove pipe cave"
    ],
    "after": "He sits in the basket under its tied-down lid, with only his sour face and his bound hands looking out.",
-   "classic": "in a basket with the lid tied"
+   "classic": "in a basket with the lid tied",
+   "picture": "q102-c1-2",
+   "words": {
+    "title": "A man with a tall basket full of arrows.",
+    "before": "a stout, grown human man with a pointed blond beard and rosy cheeks, in a fine tall brown fur hat, a red coat with fur edges and polished boots, sitting on the edge of a tall, wide wicker basket full of upright arrows with white feathers, its round lid leaning against it. He holds up one arrow and smiles like a clever merchant.",
+    "after": "the same man with the same beard, fur hat and red coat, stuck inside the same tall wicker basket. Its round lid is pressed down behind his neck and tied to the basket with rope, so that only his sour face and his two hands, bound together at the wrists, look out over the front edge. The arrows lie in a bundle beside it."
+   },
+   "height": null
   },
   {
    "name": "Ice that never melts",
@@ -456,7 +476,14 @@
     "Huts on the cliff"
    ],
    "after": "The bathtub hangs level on four tight ropes high up under its frame, and the way below it is free.",
-   "classic": "broken lift"
+   "classic": "broken lift",
+   "picture": "q102-w1",
+   "words": {
+    "title": "A huge bathtub used as a lift, in a wooden frame, twice as high as a grown person.",
+    "before": "Two tall, rough wooden posts, one at the far end and one at the near end, with a strong beam and four iron pulleys across their tops. A huge white iron bathtub with lion's feet lies crashed down on its side between them, its wide dark opening towards the heroes, its long body filling the whole way from post to post, higher than a person. Three torn ropes dangle from the pulleys above it, and one whole rope still holds its corner.",
+    "after": "The same two posts with the same beam and pulleys. The same white bathtub hangs high up, level and upright, close under the beam, on four tight ropes, one at each corner, its lion's feet underneath. Below it the whole way between the posts is free, higher than a person."
+   },
+   "height": 2.2
   }
  ]
 }

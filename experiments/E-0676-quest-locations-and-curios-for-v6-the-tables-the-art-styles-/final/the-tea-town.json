@@ -83,7 +83,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q277-r8",
+   "words": "A crooked lane behind the kitchens of an old eastern town, with leaning wooden houses close together at the back, their curved eaves nearly touching. Towers of round bamboo steamers stand beside the open kitchen doors and puff white steam, glossy brown roast ducks hang in a row under an awning, and big clay stoves glow. Red paper lanterns, washing lines with aprons, sacks of tea and stacked blue and white bowls fill the walls and corners.",
+   "light": "soft, even daylight, dulled by white steam, warm orange glow from the kitchen doors"
   },
   {
    "name": "Teapot shop",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q277-r12",
+   "words": "A high hall with two rows of thick red pillars. At its back stands a broad black judge's desk on a low step under a carved golden panel of clouds and cranes, and the whole wall behind it is made of hundreds of small letter drawers with brass knobs. Beside the desk stands a golden teapot as big as a hut on a carved wooden base. Green curtains and tall white porcelain vases stand between the pillars.",
+   "light": "warm light from big paper lanterns, dark red shade between the pillars"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Steaming back lane"
    ],
    "after": "He is stuck in the red lantern, his sour face without its mask looking out at the top and his roped hands at the bottom.",
-   "classic": "assassin"
+   "classic": "assassin",
+   "picture": "q277-c1-1",
+   "words": {
+    "title": "A masked man in black beside a giant red lantern.",
+    "before": "a grown, lean, black-haired man in tight black clothes, a black cloth mask over his nose and mouth, sitting on a low stool. He lets one green drop fall from a small bottle onto the long steel needles in his other hand. Close beside him stands a giant round lantern of red paper on bamboo rings, as high as he is, open at its top and bottom.",
+    "after": "the same giant red paper lantern standing upright with the same man stuck inside it: his head with black hair and a sour face without a mask looks out at the top, his two hands, tied together with rope, stick out through a tear low in the paper, and his feet stand below it. The stool lies fallen beside it."
+   },
+   "height": null
   },
   {
    "name": "Waving lucky cat",
@@ -226,7 +239,14 @@
     "Open teahouse",
     "Steaming back lane"
    ],
-   "after": "He shrugs with empty hands, his cricket lies on its back in the cage, and the box is gone."
+   "after": "He shrugs with empty hands, his cricket lies on its back in the cage, and the box is gone.",
+   "picture": "q277-c1-2",
+   "words": {
+    "title": "A grinning man at a small table with a cricket in a cage.",
+    "before": "a grown, thin man with black hair in a topknot, a thin moustache and a gap in his teeth, in a patched green silk jacket, sitting on a stool behind a small low wooden table and grinning broadly. On the table stands a tiny bamboo cage with a strong black cricket standing proudly in it, and beside the cage a small locked wooden box with iron corners.",
+    "after": "the same man with the same face, topknot and jacket behind the same table, shrugging with a crooked smile, both hands empty and turned up. The same cricket lies on its back in the bamboo cage with its legs in the air, and the box is gone."
+   },
+   "height": null
   },
   {
    "name": "Broken sky-blue vase",
@@ -454,7 +474,14 @@
     "Steaming back lane",
     "Tea bush terraces"
    ],
-   "after": "Both halves of the gate stand open, and the brass fish hangs loose from one of them."
+   "after": "Both halves of the gate stand open, and the brass fish hangs loose from one of them.",
+   "picture": "q277-w1",
+   "words": {
+    "title": "A red wooden gate with a tiled roof and a brass fish as its lock, twice as high as a grown person.",
+    "before": "A red wooden double gate with black iron nails, shut tight between two thick red posts, one at the far end and one at the near end, with a small roof of curved grey tiles on top from post to post. In the middle, through two iron rings, hangs a big brass padlock in the shape of a fat, scaly fish, which bites its own iron bar.",
+    "after": "The same two posts with the same tiled roof. Both halves of the red gate stand wide open against their posts, and the way between them is free. The brass fish hangs loose, its iron bar open, from the ring of the half at the near end."
+   },
+   "height": 2.1
   }
  ]
 }
