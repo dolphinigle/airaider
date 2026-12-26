@@ -20,7 +20,8 @@ CAST = {'caves-c1-1': ('Webbed entrance', 'Tailoring', 'southerner-woman--tailor
  't16-w1': ('Glaze painting shed', 'Ranged', 'westerner-woman--crossbow-?'), 't16-w2': ('Warm waterfall', 'Artistry', 'orc-man--artistry-?'), 't16-w3': ('Endless cloak hall', 'Mining', 'easterner-man--mining-?'), 't16-w4': ('Ore shed', 'Melee', 'dragonkin-woman--two-handed-heavy-?'),
  't16-w5': ('Blue lamp tunnel', 'Intimidation', 'wolfkin-man--intimidation-?'), 't16-w6': ('Great oak tunnel', 'Animal Handling', 'elf-woman--animal-handling-?'), 't16-w7': ('Rum fountain square', 'Artistry', 'catkin-woman--artistry-?'), 't16-w8': ('Water gate', 'Spirit', 'southerner-man--holy-?'),
  't16-w9': ('Plank street', 'Negotiation', 'northerner-woman--negotiation-?'), 't16-w10': ('Weighing yard', 'Negotiation', 'catkin-man--negotiation-?'), 't16-w11': ('Hospital ward', 'Nature', 'orc-woman--nature-?'), 't16-w12': ('Stone dog walk', 'Melee', 'southerner-woman--two-handed-heavy-?'),
- 't16-w13': ("Rope makers' boat", 'Smithing', 'easterner-woman--smithing-?'), 't16-w14': ('Cave of fish masks', 'Crafting', 'dragonkin-man--crafting-?'), 't16-w15': ('Silk-roofed street', 'Cooking', 'elf-man--cooking-?'), 't16-w16': ('Cottage gardens', 'Alchemy', 'westerner-man--alchemy-?')}
+ 't16-w13': ("Rope makers' boat", 'Smithing', 'easterner-woman--smithing-?'), 't16-w14': ('Cave of fish masks', 'Crafting', 'dragonkin-man--crafting-?'), 't16-w15': ('Silk-roofed street', 'Cooking', 'elf-man--cooking-?'), 't16-w16': ('Cottage gardens', 'Alchemy', 'westerner-man--alchemy-?'),
+ 'doc-w1': ('Stone dog walk', 'Doctor', 'southerner-woman--doctor-?')}
 CAST = {k: (r, s, sorted(os.path.basename(x)[:-5] for x in glob.glob(FX + f'data/{u}.json'))[0]) for k, (r, s, u) in CAST.items()}
 cut = lambda id, z: Image.open(f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.png").convert('RGBA')
 D = [F.load(f) for f in sorted(glob.glob('final/*.yaml'))]; CUR = {q['picture']: (q, d) for d in D for q in d['curios'] if 'picture' in q}
@@ -53,15 +54,19 @@ def footshadow(o, c, x, y):   # the shadow of a slantwise barrier follows its ow
         b = A.crop((i, 0, i + 4, c.height)).point(lambda v: 255 * (v > 128)).getbbox()
         if b and b[3] > c.height * .55: d.ellipse((x + i - 26, y + b[3] - 14, x + i + 26, y + b[3] + 8), fill=120)
     o.alpha_composite(Image.merge('RGBA', [Image.new('L', o.size, 0)] * 3 + [m.filter(ImageFilter.GaussianBlur(6))]))
-def still(id):
-    q, d = CUR[id]; room, skill, u = CAST[id]; r = next(r for r in d['rooms'] if r['name'] == room); assert room in q['rooms'], (id, room); pose = next(p for s, _, p in q['skills'] if s == skill)
-    act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); pals = [others[n % len(others)], others[(n + 5) % len(others)]]
-    bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS)); a, b = cut(id, 'a'), cut(id, 'b'); k = H * .45 * HT[id] / a.height; a, b = [c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS) for c in (a, b)]
+def layout(id):   # both states at their size in a scene 1600 x 900, laid across the road if it is a barrier or a trap; where they begin; how far back the squad stands
+    q = CUR[id][0]; a, b = cut(id, 'a'), cut(id, 'b'); k = H * .45 * HT[id] / a.height; a, b = [c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS) for c in (a, b)]
     left = min(W - 40 - max(a.width, b.width), max(720, round(W * .74 - a.width / 2)))
-    across = any(h == 'danger: the quest ends' for h in q['holds']) or 'slant' in q['words'] or q['kind'] == 'thing' and any(h.endswith(('hurt', 'injury')) for h in q['holds'])   # only what lies across the road is laid slantwise, never a pointing arm
+    across = any(h == 'danger: the quest ends' for h in q['holds']) or 'slant' in q.get('words', {}) or q['kind'] == 'thing' and any(h.endswith(('hurt', 'injury')) for h in q['holds'])   # only what lies across the road is laid slantwise, never a pointing arm
     ex = slant(a) * across - DEEP; a, b = (lay(a, ex), lay(b, ex * b.width / a.width)) if ex > 0 and slant(a) > 40 else (a, b)
     if id in BACK: a, b = back(a, BACK[id]), back(b, BACK[id])
     dy = min(slant(a) * across // 2, H - FL - 22); far = round(a.width * .25) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
+    return a, b, left, far, dy
+def still(id):
+    q, d = CUR[id]; room, skill, u = CAST[id]; r = next(r for r in d['rooms'] if r['name'] == room); assert room in q['rooms'], (id, room); pose = next(p for s, _, p in q['skills'] if s == skill)
+    act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); pals = [others[n % len(others)], others[(n + 5) % len(others)]]
+    bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS))
+    a, b, left, far, dy = layout(id)
     for z, c in (('a', a), ('b', b)):
         o = bg.copy(); cx = left + a.width / 2; at = (round(max(0, min(W - c.width, cx - c.width / 2))), FL - c.height + 6 + dy); footshadow(o, c, *at) if far else shadow(o, cx, FL, c.width * .9); o.alpha_composite(c, at)
         i, ax, ay, fr = frame(u, act if z == 'a' else 'celebrate'); gap = 20 if act in ('work-b', 'attack') else 70; i0, ax0, _, fr0 = frame(u, act); x = left + far - gap - (fr0 - ax0)
@@ -71,8 +76,9 @@ def still(id):
         if z == 'b' and 'Rest' in pose: i, ax, ay, fr = frame(u, 'rest')
         shadow(o, x, FL, 170); o.alpha_composite(i, (max(0, round(x - ax)), round(FL - ay))); o.convert('RGB').save(f'raw/play/final/{id}-{z}.jpg', quality=90)
     return id
+HT = json.load(open('final/heights.json')) if os.path.exists('final/heights.json') else {}
 if __name__ == '__main__':
-    os.makedirs('raw/play/final', exist_ok=True); f = 'final/heights.json'; HT = json.load(open(f)) if os.path.exists(f) else {}
+    os.makedirs('raw/play/final', exist_ok=True); f = 'final/heights.json'
     if sys.argv[1:2] == ['people']:
         M = [frame(u, 'idle')[0] for u in ('westerner-man--tailoring-1', 'northerner-woman--leadership-2')]; cmh = [json.load(open(FX + f'data/{u}.json'))['height']['height_cm'] for u in ('westerner-man--tailoring-1', 'northerner-woman--leadership-2')]
         with ThreadPoolExecutor(6) as ex: hs = list(ex.map(lambda j: head(j[1], f'merc{j[0]}')[1] * j[1].height / (900 * .45), enumerate(M)))

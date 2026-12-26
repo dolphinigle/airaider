@@ -11,7 +11,7 @@ For the one agent responsible for all of it (the designer, 2026-12-26: "a subage
 
 ## What is written
 
-`lines.txt`, all of it, for the 164 archetypes and the 30 thrall dispositions that speak; one small shared set of muffles for the two gagged ones. Its flags: `m` mercs only, `t` thralls only, `+` new in v6, `1` one line instead of five; "-" where nobody speaks. **At a curio, one line** (points 2787, 2801: one for each gender), said at every curio, a placeholder until FT-140 (mark it `placeholder` in the finished files): it fits a chest, a person and an animal, any skill and any chance, and says nothing of how it will go. It is heard often, so it is the plainest of all. Nothing else for curios (FT-140).
+`lines.txt`, all of it, for the 165 archetypes and the 30 thrall dispositions that speak; one small shared set of muffles for the two gagged ones. Its flags: `m` mercs only, `t` thralls only, `+` new in v6, `1` one line instead of five; "-" where nobody speaks. **At a curio, one line** (points 2787, 2801: one for each gender), said at every curio, a placeholder until FT-140 (mark it `placeholder` in the finished files): it fits a chest, a person and an animal, any skill and any chance, and says nothing of how it will go. It is heard often, so it is the plainest of all. Nothing else for curios (FT-140).
 
 The samples in `lines.txt` are Claude's and show the shape. They are not lines for the game: no line of them, and none of the six in an entry, is used again.
 
@@ -41,4 +41,4 @@ The samples in `lines.txt` are Claude's and show the shape. They are not lines f
 - Work only in `/mnt/work/airaider/5`, in this folder; other files only as named here. No messages to other sessions.
 - Commit at each finished step (AGENTS.md; `node tools/rec.mjs index` and `check` first), keep this folder's README "START HERE" true so another can take over, one lesson line in findings.md at the end.
 
-About 738,000 lines (point 2801): 2,010 for each gender of a merc archetype, 1,884 for a thrall's. The time: from the trial's own speed.
+About 746,000 lines (points 2801, 2806): 2,010 for each gender of a merc archetype, 1,884 for a thrall's. The time: from the trial's own speed.

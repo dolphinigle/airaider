@@ -6,11 +6,12 @@ for l in (H/'lines.txt').read_text().splitlines():
     if l.startswith('## '): p=[x.strip() for x in l[3:].split('|')]; S.append((p[0],p[1],p[2] if len(p)>2 else '',[])); continue
     if l and l[0]!='#': S[-1][3].append([x.strip() for x in l.split('|')])
 one=N['ownM']+sum(v[0] for v in N['com'].values()); nc=N['sets']*one+2*N['thralls']*(N['ownT']+sum(v[1] for v in N['com'].values())); f=lambda n:f'{n:,}'
+A=json.loads((H.parents[1]/'tools/pools/archetypes.json').read_text()); ones=lambda g:f"{(l:=[k for k,a in A.items() if a['gender']==g]) and len(l)} for {'women' if g=='woman' else 'men'} ({', '.join(l)})"
 o=f'''## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801)
 
 The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **{N['moments']} moments, {f(one)} lines for each gender of an archetype, about {f(round(nc,-3))} in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
-**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. An archetype for one gender has one set. The person spoken of ({{n}}) and an enemy's leader still have no gender in the line.
+**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** {ones('woman')}; {ones('man')}. Every other archetype, and every thrall disposition, has both. The person spoken of ({{n}}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
