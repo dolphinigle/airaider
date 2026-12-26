@@ -85,6 +85,8 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
+**The Colosseum and the Guild Hall take both kinds (2026-12-27, D-1103 points 2876, 2877): in the table.** `table/both/new.jsonl` holds 7 new events (`of` = the event each stands beside; `pic` NEW = the story that is drawn), e5367 to e5373. `both.py put_in` (called last by `finalize.py`) adds them, opens eight events to both kinds and makes four mercs' only (they move Morale). `both.py sense` (two fresh readers and one for sameness) and `both.py twins` (each new story beside its eight nearest in the whole list) are worth using for any later handful of events: twins found five repeats that reading alone had missed. To add more, append to `new.jsonl` and run `finalize.py`. Pictures: plans `table/art/both.jsonl`, `both2.jsonl`; page `both_page.py`.
+
 **THE PILOT OF 100 OVER ALL 31 CATEGORIES IS WRITTEN; the designer: "the rest are fine though", all but "Their Captain Ran Off", replaced (2026-12-22, points 2016, 2019). Later pilots followed; the live state is "START HERE" below.** On the page "All the events", its first section.
 - **Scripts:** `pilot_deal.py` (the deal) -> `pilot_all.py` (98 seeds, four mixed tables side by side, Opus medium with the guide, two ideas a seed, 2 min 42 s) -> `table/p100/all-raw.jsonl` (196) -> `pilot_all_pick.py` (the one kept, my edits, all code checks, the count against the deal) -> `table/p100/all.jsonl`. `pilot_all_read.py` = four fresh readers and a twins reader side by side (25 s). Pictures `pilot_all_art.py` (`ta-1..6`, picked at random).
 - **The two fame events** come from the 342 already written (`table/tiers/full.jsonl`), so the pilot wrote 98.

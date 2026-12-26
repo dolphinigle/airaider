@@ -105,6 +105,26 @@ Looked at close up, the concept picture's edges are handsome because everything 
 ## Next
 
 
+### The dramatic roofs of tiers 5 and 6, and tier 4's winter: on the page (point 2878)
+
+The designer accepted the four samples ("yes thats good."); the other 40 are drawn, cut and on the page (version 1798312099-f5f0), and wait for the designer's look. The first roofs (low domes) are in `raw/pics/old56`, their pieces in `raw/page/old-56`, lists in `raw/kit/*-before-irithyl.json`.
+- Free-standing roofs are up to 3,590 units high (`TALL` in `concept.py`); before, 2,371. New checks: `drama.py <ids>` (Haiku on a drawing), `poles.py <pieces>` (a flagpole's place), `neark.py "<question>" <pictures>` (Haiku on `nearby.mjs` views); `cutsome.py <ids>` cuts single roofs.
+- The cutter looked for a roof's foot at most 170 units down and trimmed a strip off cornices that reach lower; for tiers 5 and 6 it looks 300 down (`pieces3.py`).
+- `NICE=10 ./heavy.sh ...` when the PC is full and the designer waits: the default (nice 19, idle disk class) got no disk time at all for twenty minutes.
+- Checked: nothing lost at any end bracket (`raw/sliced.py`, `corners.mjs`), every railing's end has its pillar (`ends.mjs`), nothing missing in any shape (`try4.mjs` 4, 5, 6), close views clean, skyline 8/10 (Haiku), tier 4's winter clean.
+- Next, on the designer's yes: the winters of tiers 5 and 6 (`frame6.py <t> winter`, queue, `cuttier.py <t> roofs` and the yard's winter, 't5' and 't6' in the tuple in `flags.py`).
+
+### Tiers 5 and 6: done in spring (point 2873); what was new
+
+Both wait for the designer's look; then their winters (`frame6.py 5 winter`, draw, `cuttier.py 5 roofs winter`, the tuple in `flags.py`, sheets come by themselves). Tier 4's winter is on the page.
+
+- `P[t]['kind'] == 'pillar'`: `pillar()` draws the plan; the page shows rows 6 to 808 of a wall strip, so the capital ends near row 134 and the base begins near 690. `cuttier.py walls` brings the shaft to 230 wide (the gap between rooms is 214) and keeps the capital's full width.
+- **Never even out two sheets by their middle colour when a piece has several materials** (`Q.like`, the `kf` in `edges`): it turned white marble lilac. Switched off for pillars; `tone` alone brings the stone together.
+- `unpurple` in `pieces3.py`: background seen through a small arch came out purple. `lit` is off for tiers 5 and 6: it took gold for lit windows.
+- `bare` in the table: the cellar's plain strips; `FINE` in `frame6.py`: a palace has no bent railing or worn stair.
+- Checks: `rcheck.py <t> <roofs>`, `wcheck.py <t> <wall sheets>`, `ck4.py <t>`, `look56.py`, `purple.py`, `holes.py`, `sliced.py`, `ends.mjs <page> 5,6`, `corners.mjs`, `try4.mjs <page> <t>`.
+- `pack4.py`: each tier and season on sheets of its own, loaded when first drawn.
+
 ### Tier 5: the steps (written 2026-12-27 after tier 4, point 2868)
 
 Every step is one that went wrong once. Say "updated", never "published"; the page is https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z.

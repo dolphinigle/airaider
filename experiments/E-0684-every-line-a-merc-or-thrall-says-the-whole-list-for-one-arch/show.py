@@ -2,7 +2,8 @@
 import sys, json, random, collections
 import lines as L
 from write import RAW, slug, opt
-def rows(tag): return {v: [json.loads(l) for l in (RAW / tag / f'{slug(v)}.jsonl').read_text().splitlines()] for v in L.SPEAK if (RAW / tag / f'{slug(v)}.jsonl').exists()}
+from final import best
+def rows(tag): return best({v: [json.loads(l) for l in (RAW / tag / f'{slug(v)}.jsonl').read_text().splitlines()] for v in L.SPEAK if (RAW / tag / f'{slug(v)}.jsonl').exists()})
 def spread(tag, n, seed, groups=None, voices=None):  # turn by turn through the voices, a random group, a random moment of it, a random line
     R = {v: r for v, r in rows(tag).items() if not voices or v in voices}; g = random.Random(seed); out = []; used = set(); V = list(R); g.shuffle(V); left = {}
     for i in range(n):
@@ -26,7 +27,9 @@ if __name__ == '__main__':
             by = collections.defaultdict(lambda: collections.defaultdict(list)); [by[L.base(r['k'])][L.sex(r['k'])].append(r['t']) for r in R[v]]
             k = g.choice(sorted(k for k in by if len(by[k]['man']) == 5 == len(by[k]['woman']))); print(f'\n{v} | {k}'); [print(f'  {x}: ' + ' / '.join(by[k][x])) for x in ('man', 'woman')]
     elif '--book' in a:
+        G = opt('--group'); G = G and G.split(',')
         for v, r in rows(a[1]).items():
+            r = [x for x in r if not G or x['k'].split('/')[0] in G]
             print(f'\n\n######## {v} ({len(r)} lines)'); by = collections.defaultdict(list); [by[x['k']].append(x['t']) for x in r]
             for k in L.keys(v):
                 if k in by: print(f'\n[{k}]' + (' (placeholder)' if k.startswith('curio') else '')); print('\n'.join(by[k]))

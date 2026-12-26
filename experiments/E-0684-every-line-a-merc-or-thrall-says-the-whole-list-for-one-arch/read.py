@@ -1,5 +1,5 @@
-"""The cold reader: every line, by Opus (low), told only the person, the moment and the line; some are planted wrong to see that it notices.
-python3 read.py read TAG [--voices "a;b"] [--group a,b] [--lanes 4] [--model opus]   -> raw/TAG/read/<voice>.jsonl, traps.jsonl (resumes: a line is read once)
+"""The cold reader: every line, by Sonnet (low), told only the person, the moment and the line; some are planted wrong to see that it notices.
+python3 read.py read TAG [--voices "a;b"] [--group a,b] [--lanes 4] [--model sonnet]   -> raw/TAG/read/<voice>.jsonl, traps.jsonl (resumes: a line is read once)
 python3 read.py drop TAG     what it failed goes out to dropped.jsonl (write.py run writes it again)
 python3 read.py tally TAG"""
 import json, re, sys, random, time, collections, hashlib
@@ -50,15 +50,18 @@ def read(d, v, part, no, model, POOL, old):
         elif kind == 'voice': c = [t for vv, t in POOL['k'].get(b, []) if vv != v and L.thrall(vv) != L.thrall(v)] or [t for vv, t in POOL['k'].get(b, []) if vv != v]; t = c and g.choice(c)
         else: c = [t for kk, t in POOL['v'][v] if kk.split('/')[0] != k.split('/')[0] and L.sex(kk) == L.sex(k) and ('{n}' in t) == ('{n}' in part[at][1])]; t = c and g.choice(c)
         if t: part.insert(at + 1, (k, t)); trap = {(i + 1 if i > at else i): x for i, x in trap.items()}; trap[at + 1] = kind
-    o, tok, sec = ask(READER, voice(v, False).replace('This is the bar for voice and length; the lines and their ideas are taken, so find others:', '') + '\n\n' + book(v, part, old), model, 'low', True); f = {}
-    for l in o.splitlines():
-        try: j = json.loads(l.strip().rstrip(',')); f[int(j['n']) - 1] = j
+    for _ in range(3):
+      o, tok, sec, usd = ask(READER, voice(v, False).replace('This is the bar for voice and length; the lines and their ideas are taken, so find others:', '') + '\n\n' + book(v, part, old), model, 'low', True); f = {}; ok = False
+      for l in o.splitlines():
+        try: j = json.loads(l.strip().rstrip(',')); ok = True; f[int(j['n']) - 1] = j
         except Exception: pass
+      if ok and ('"n"' in o): break
+    f = {i: x for i, x in f.items() if x.get('fault')}
     with open(d / 'read' / f'{slug(v)}.jsonl', 'a') as h, open(d / 'read' / 'traps.jsonl', 'a') as h2:
         for i, (k, t) in enumerate(part):
             x = f.get(i); r = dict(k=k, t=t, fault=x and x.get('fault'), why=x and x.get('why'))
             (h2 if i in trap else h).write(json.dumps(dict(r, v=v, trap=trap[i]) if i in trap else r, ensure_ascii=False) + '\n')
-    with open(d / 'read' / 'calls.log', 'a') as h: h.write(json.dumps(dict(v=v, n=len(part), tok=tok, sec=round(sec, 1), at=round(time.time()))) + '\n')
+    with open(d / 'read' / 'calls.log', 'a') as h: h.write(json.dumps(dict(v=v, n=len(part), tok=tok, usd=usd, sec=round(sec, 1), at=round(time.time()))) + '\n')
     print(time.strftime('%H:%M:%S'), v, len(part), 'lines', len(f), 'failed', f'{sum(i in f for i in trap)} of {len(trap)} planted seen', tok, 'tokens', f'{sec:.0f} s', flush=True)
 def load(p): return [json.loads(l) for l in p.read_text().splitlines()] if p.exists() else []
 def tally(d):
@@ -90,5 +93,5 @@ if __name__ == '__main__':
                 batch += sorted(new[b], key=lambda x: L.sex(x[0]))
             if batch: jobs.append((v, batch, no, old))
         with ThreadPoolExecutor(int(opt('--lanes', 4))) as ex:
-            for f in [ex.submit(read, d, v, p, i, opt('--model', 'opus'), POOL, o) for v, p, i, o in jobs]: f.result()
+            for f in [ex.submit(read, d, v, p, i, opt('--model', 'sonnet'), POOL, o) for v, p, i, o in jobs]: f.result()
         print(f'{time.time() - t:.0f} s'); tally(d)

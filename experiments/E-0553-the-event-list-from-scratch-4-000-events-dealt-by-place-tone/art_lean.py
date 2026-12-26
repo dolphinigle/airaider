@@ -15,7 +15,7 @@ CROC = 'crocodile'  # a kind that starts so is a true crocodile, no dragon (D-11
 BODY = {'bara': 'massive, heavily muscled bara build, with a huge bull neck and a broad chest', 'musclegut': 'big musclegut build, with heavy arms, a huge bull neck and a big round belly'}  # the crocodiles' two builds in the painter's words; every other build is said as it is
 def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
     if x == 'dragonkin' and g == 'man' and kind.startswith(CROC): return f'a fully scaled anthro crocodile, a crocodile man, {kind.partition(", ")[2] or "a heavy ridged tail"}, with a true crocodile head: a long, broad, heavy snout, scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down his neck, no horns, no ears, no hair'
-    if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, scales all over his face and body' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body'
+    if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, clearly visible overlapping scales of that same colour covering his face, neck, chest, belly and arms, a scaled chest' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body, a furry chest'
     if x == 'dragonkin':  # a dragon's tail, not a devil's (point 2114): heavy and scaled, no spade or hook tip
         if 'scale' not in kind: kind = re.sub(r'\b(slim|medium|thin|slender)\b ', '', re.sub(r' (with|ending in) an? ([a-z]+ )?(spade|hook|hooked|arrow)\b[a-z ]*', '', kind)); kind = re.sub(r'\bdragon tail\b', 'dragon tail, heavy at the base and covered in scales,', kind, count=1).rstrip(',')
     if x == 'dragonkin': return 'a woman with ' + (kind if 'dragon' in kind else 'dragon horns and a dragon tail, ' + kind)
@@ -86,6 +86,7 @@ def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the me
     n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
 def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
+    import buildings; [e.update(title=buildings.show(e['title']), text=buildings.show(e['text'])) for e in S.values()]  # {arena} -> Arena
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
         e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); r['people'] = [[who_is(p[0], r['names']), *p[1:]] for p in r['people']]; look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])

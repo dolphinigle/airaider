@@ -2,7 +2,7 @@
 import json, sys, numpy as np; from PIL import Image
 J = json.load(open('raw/kit/kit3.json'))
 LIPS = {}
-for t in sys.argv[1:] or ('t1', 't2', 't3', 't4'):
+for t in sys.argv[1:] or ('t1', 't2', 't3', 't4', 't5', 't6'):
     o = []
     for k in sorted(J):
         if not k.startswith(t+'-') or not any(v in k for v in ('crown-', 'slope-')): continue

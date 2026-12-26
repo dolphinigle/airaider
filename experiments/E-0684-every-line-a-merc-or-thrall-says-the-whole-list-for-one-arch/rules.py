@@ -70,3 +70,31 @@ class Near:  # every line kept so far; add() refuses one too like another
             if not force and (x := s.like(t, k, v)): return x
             g = grams(t); i = len(s.all); s.all.append((len(g), v, k, t)); s.full[' '.join(W(t))].add((v, L.base(k), t)); s.here[v, L.base(k)].append((t, stems(t)))
             for x in g: s.at[x].append(i)
+
+STOP = set("the a an and or but of to in on at for with from by is are was were be been am do does did have has had i i'm i've i'll i'd you you're your we we're we've we'll us our my me it it's its he she they them their this that that's these those not no don't didn't can't won't if so as all just now then there here what who when how why up out one get got go going still even more most like than will would could can should into about over some any every ever never too very much many only again back know think say said see let's let make made new come came oh ah well anyone anything something".split())
+def st(w): w = re.sub(r"'s$|'$", '', w); return re.sub(r'(?<=\w{3})(ing|ed|es|s)$', '', w)
+STOP |= {st(w) for w in STOP}
+class Jokes:
+    """the same idea in many voices at one moment: two uncommon words together, or the same first four words, by how many voices; full() at CAP voices, worn() is told to the writer from TELL voices"""
+    CAP, TELL = 8, 4
+    def __init__(s): s.by = collections.defaultdict(lambda: collections.defaultdict(dict)); s.own = {}; s.lock = threading.Lock()
+    def pairs(s, t, k):
+        b = L.base(k)
+        if b not in s.own: s.own[b] = {st(w) for w in W(b + ' ' + L.M[b.split('/')[0]][1].get(b.split('/', 1)[1], '') if b.split('/')[0] in L.M else b)}
+        ws = sorted({st(w) for w in W(t)} - STOP - s.own[b] - {'', '{n}'}); w = [x.split("'")[0] for x in W(t)][:4]
+        return b, [(x, y) for i, x in enumerate(ws) for y in ws[i + 1:]] + ([('opens', ' '.join(w))] if len(w) == 4 else [])
+    def add(s, t, k, v):
+        b, ps = s.pairs(t, k)
+        with s.lock:
+            for p in ps: s.by[b][p].setdefault(v, t)
+    def full(s, t, k, v):
+        b, ps = s.pairs(t, k)
+        with s.lock: return next((p for p in ps if len(s.by[b][p]) >= s.CAP and v not in s.by[b][p]), None)
+    def worn(s, k, v, n=5):
+        out, had = [], set()
+        with s.lock:
+            for p, vs in sorted(s.by[L.base(k)].items(), key=lambda x: -len(x[1])):
+                if len(vs) < s.TELL or len(out) == n: break
+                if had & set(p): continue
+                had |= set(p) - {'opens'}; out.append(min(vs.values(), key=len))
+        return out

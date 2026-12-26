@@ -1,0 +1,11 @@
+"""Haiku on the assembled fort beside its concept picture: python3 look56.py <folder with by-<tier>..png> <tier> [shape]"""
+import sys; sys.path.insert(0,'.'); import look as L; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as X
+D,t=sys.argv[1],int(sys.argv[2]); s=sys.argv[3] if sys.argv[3:] else '1'; A=Image.open(f'{D}/by-{t}0{s}.png').convert('RGB'); W,H=A.size; C=Image.open(f'../../docs/img/concept-art/hold/tiers/fort-T{t}.jpg').convert('RGB'); C2=C.resize((1400,1065))
+def z(*b): q=A.crop((round(W*b[0]),round(H*b[1]),round(W*b[2]),round(H*b[3]))); return q.resize((1500,round(1500*q.height/q.width)))
+J=[('whole',[C2,z(0,0,1,1)],'Picture 1: the concept picture of a fort. Picture 2: the same fort put together by a game from drawn pieces (the rooms are placeholders, ignore them; season differs, ignore snow). Look only at walls, pillars, roofs, floors, railings, stairs, cellar. List the 6 biggest ways picture 2 looks wrong or less good than picture 1, worst first, each with its place. Then a score 0-10 for the frame.'),
+('left',[z(0,.1,.45,.75)],'Left half of a palace in a game, put together from drawn pieces (rooms are placeholders). Any piece that floats, is cut off with a hard edge, overlaps badly, has the wrong size, leaves a gap or a dark strip beside a pillar? Each with its place. 80 words.'),
+('mid',[z(.3,.15,.7,.75)],'Middle of a palace in a game, put together from drawn pieces (rooms are placeholders). Look at pillars, their capitals and bases, floors, railings. Do capitals sit right under the floor above and bases on the floor? Does anything float, get cut, double, or leave a dark strip beside a pillar? 80 words.'),
+('right',[z(.55,.1,1,.75)],'Right half of a palace in a game, put together from drawn pieces (rooms are placeholders). Any piece that floats, is cut off with a hard edge, overlaps badly, has the wrong size, leaves a gap? Each with its place. 80 words.'),
+('below',[z(.05,.6,.95,1)],'The cellar of a palace in a game, put together from drawn pieces (rooms are placeholders). Look at pillars, floors, railings, stairs, the rock at both ends. Anything wrong, cut, floating or of a clashing colour? 80 words.')]
+with X(5) as p:
+    for (n,*_),r in zip(J,p.map(lambda c:L.ask(c[1],c[2]),J)): print('==',t,n,r.strip().replace('\n',' ')[:1500])
