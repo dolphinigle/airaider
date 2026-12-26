@@ -133,7 +133,7 @@ curios:
   concept: A small orange tent with its flap open, thick sleeping bags inside and a burning lantern in front.
   kind: thing
   skills:
-  - [Doctor, "rubs everyone's frozen feet warm and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "rubs everyone's frozen feet warm and binds their wounds", "Reach, then all Rest"]
   - [Artistry, "plays cheerful songs in the tent until everyone is warm and rested", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Explorers' dig", Machine ice cave]
@@ -170,7 +170,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, "throws an iron wedge into its elbow just as the hammer comes down", Attack]
-  - [Roguery, "slips in between two blows and jams its elbow with a wedge", Work]
+  - [Roguery, "slips in between two blows and jams its elbow with a wedge", Reach]
   holds: ["danger: one injury"]
   rooms: [Hall of empty niches, Bronze map room]
   after: "The hammer lies on the cracked plate, and the stone guard leans on it without moving."
@@ -179,7 +179,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "reads the old signs and pulls the levers in the right order", Work]
-  - [Roguery, "listens to the bolts inside while moving one lever after the other", Work]
+  - [Roguery, "listens to the bolts inside while moving one lever after the other", Reach]
   holds: ["danger: the quest ends"]
   rooms: [Iron bridge shaft, Bronze map room, Dripping pipe hall]
   after: All four levers point down, and the gate stands wide open between its posts.

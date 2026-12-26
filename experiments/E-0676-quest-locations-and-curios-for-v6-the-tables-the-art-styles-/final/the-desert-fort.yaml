@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Smithing, creeps up and snaps the chain of the ball around her ankle, Walk]
-  - [Roguery, "cheats even better than she does, and wins her freedom from her", Work]
+  - [Roguery, "cheats even better than she does, and wins her freedom from her", Reach]
   holds: [captive]
   rooms: [Smoky canteen, Hot punishment cells, Cool noon cellar]
   after: She sits on the iron ball with a sour face, chained to it by her ankle, her wrists in irons and her aces on the ground.
@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Nature, cuts the bark at the right places and catches the drops, Work]
-  - [Doctor, "gathers the drops in a jar, for nothing is better for wounds", Work]
+  - [Doctor, "gathers the drops in a jar, for nothing is better for wounds", Reach]
   holds: [material]
   rooms: [Dead palm yard, Helmet-marked dunes]
   after: The bark of the thorn tree is bare and dry, without a single drop.
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Leadership, "gives them both the rest of the day off", Talk]
-  - [Doctor, "puts a wet cloth on her neck and orders both of them into the shade", Work]
+  - [Doctor, "puts a wet cloth on her neck and orders both of them into the shade", Reach]
   holds: ["danger: next fight harder"]
   rooms: [Mud-brick fort gate, Cannon ramp yard]
   after: "The grindstone stands still, she sleeps against it with a smile, and the soldier snores beside her on a heap of blunt sabres."

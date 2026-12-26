@@ -128,7 +128,7 @@ curios:
   concept: "A huge orc man with blank eyes and a silver collar, kneeling and holding up a dainty golden lamp set with jewels."
   kind: person
   skills:
-  - [Roguery, "swaps the lamp for a candle, and he does not even blink", Work]
+  - [Roguery, "swaps the lamp for a candle, and he does not even blink", Reach]
   - [Leadership, orders him to hand over the lamp and hold a candle instead, Talk]
   holds: [valuable item]
   rooms: [Staircase of lamps, Silk tent room]
@@ -137,7 +137,7 @@ curios:
   concept: "A wide purple silk hammock between two wooden posts, with a soft pillow and a jug of water beside it."
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds and lets each one lie down for a while", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds and lets each one lie down for a while", "Reach, then all Rest"]
   - [Survival, keeps watch while everyone takes a nap in turn, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Silk moth orchard, Silk dye yard]

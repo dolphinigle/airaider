@@ -68,7 +68,7 @@ curios:
   concept: A grand red chest with golden lions, so full that gold coins push up its lid, a potted fern standing on top of it.
   kind: thing
   skills:
-  - [Roguery, picks the royal lock, Work]
+  - [Roguery, picks the royal lock, Reach]
   - [Smithing, knocks the lock off with a hammer and chisel, Work]
   holds: [gold]
   rooms: [Green leaf gallery, Long branch hall]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, seasons the soup and fills a bowl for everyone, "Work, then all Rest"]
-  - [Doctor, adds strengthening herbs and fills a bowl for everyone, "Work, then all Rest"]
+  - [Doctor, adds strengthening herbs and fills a bowl for everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Kitchen in the roots, Long branch hall]
   after: The cabbage bowl is scraped clean, and the small bowls are empty.

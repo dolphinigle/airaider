@@ -68,7 +68,7 @@ curios:
   concept: A small fruit stall with nobody at it, and a big glass jar of gold coins held shut by a padlock.
   kind: thing
   skills:
-  - [Roguery, picks the little padlock, Work]
+  - [Roguery, picks the little padlock, Reach]
   - [Smithing, snips through the little padlock, Work]
   holds: [gold]
   rooms: [Fruit market square, Apple tree gate]
@@ -86,7 +86,7 @@ curios:
   concept: A wolfkin man in a beekeeper's hat, sitting on an upturned crate and holding his fat, swollen nose.
   kind: person
   skills:
-  - [Doctor, pulls the stings out and cools his nose, Work]
+  - [Doctor, pulls the stings out and cools his nose, Reach]
   - [Negotiation, offers him good pay and work without bees, Talk]
   holds: [recruit]
   rooms: [Beehive meadow, Lane of rotting fruit]

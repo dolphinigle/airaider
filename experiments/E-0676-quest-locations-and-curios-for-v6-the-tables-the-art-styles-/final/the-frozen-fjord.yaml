@@ -124,7 +124,7 @@ curios:
   kind: person
   skills:
   - [Ranged, "beats him at his own game, takes the pearls and leaves him three balls of ice", Work]
-  - [Roguery, swaps the pearls for three little balls of ice, Work]
+  - [Roguery, swaps the pearls for three little balls of ice, Reach]
   holds: [valuable item]
   rooms: ["Merfolk's ice huts", End of the glacier]
   after: He rolls three little balls of ice across the table, quite content.

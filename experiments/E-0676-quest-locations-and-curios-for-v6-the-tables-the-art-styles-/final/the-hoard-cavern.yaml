@@ -134,7 +134,7 @@ curios:
   concept: A wide velvet throne heaped with fat hot water bottles and a fur cloak, where tired kobolds take their naps.
   kind: thing
   skills:
-  - [Doctor, "puts a hot bottle on everyone's sore spots and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "puts a hot bottle on everyone's sore spots and binds their wounds", "Reach, then all Rest"]
   - [Alchemy, fills the bottles again with hot healing water for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Dragon's bath", Kobold sorting cave]
@@ -170,7 +170,7 @@ curios:
   concept: A treasure chest with long sharp teeth and a thick red tongue, hopping about on the path and biting everybody who passes.
   kind: animal
   skills:
-  - [Roguery, throws in a coin and buckles it shut when it snaps, Work]
+  - [Roguery, throws in a coin and buckles it shut when it snaps, Reach]
   - [Animal Handling, "strokes its lid until it closes its mouth, and buckles it shut", Work]
   holds: ["danger: one injury"]
   rooms: [Golden stream, Purple crystal crack]

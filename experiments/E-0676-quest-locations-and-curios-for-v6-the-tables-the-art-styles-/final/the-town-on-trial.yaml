@@ -70,7 +70,7 @@ curios:
   kind: person
   skills:
   - [Lore, "knows the law, bets on the right verdict and wins it all", Talk]
-  - [Roguery, bets everything on the toss of a coin that has two heads, Work]
+  - [Roguery, bets everything on the toss of a coin that has two heads, Reach]
   holds: [gold]
   rooms: [Betting tavern, Stocks square]
   after: He sits at the table with an empty chest, turning his pockets inside out.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, warms it all up and makes it enough for everyone, "Work, then all Rest"]
-  - [Doctor, "makes sure that nothing is poisoned, and gives everyone a strengthening meal", "Work, then all Rest"]
+  - [Doctor, "makes sure that nothing is poisoned, and gives everyone a strengthening meal", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Court corridor, Betting tavern]
   after: Only bare bones, an empty pie dish and an empty bottle are left on the table.

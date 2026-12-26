@@ -173,7 +173,7 @@ curios:
   kind: thing
   skills:
   - [Melee, thrusts a thick pole between the spokes, Attack]
-  - [Roguery, pushes a pole between the spokes from behind, Work]
+  - [Roguery, pushes a pole between the spokes from behind, Reach]
   holds: ["danger: one injury"]
   rooms: [Straw giant field, Ditch of stakes, War boar pens]
   after: "The wheels stand still, a thick pole stuck between their spokes."

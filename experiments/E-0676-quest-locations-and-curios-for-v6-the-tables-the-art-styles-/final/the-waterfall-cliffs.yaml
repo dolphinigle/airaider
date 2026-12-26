@@ -69,7 +69,7 @@ curios:
   concept: A big treasure chest under a thick coat of wet moss, with little ferns growing out of its keyhole.
   kind: thing
   skills:
-  - [Roguery, pulls the ferns out of the lock and picks it, Work]
+  - [Roguery, pulls the ferns out of the lock and picks it, Reach]
   - [Smithing, knocks the rusty lock off with a hammer, Work]
   holds: [gold]
   rooms: [Bird nest cave, Dry waterfall]
@@ -134,7 +134,7 @@ curios:
   concept: A small clay stove with a wide pan of golden fried bananas sizzling on it, the pirates' snack after every dive.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds while they eat something hot and sweet", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds while they eat something hot and sweet", "Reach, then all Rest"]
   - [Cooking, drips honey on the bananas and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Divers' boards", Cliff of many waterfalls]

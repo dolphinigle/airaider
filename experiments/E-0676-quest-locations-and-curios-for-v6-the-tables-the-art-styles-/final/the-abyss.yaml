@@ -70,7 +70,7 @@ curios:
   kind: person
   skills:
   - [Athletics, beats him at arm-wrestling, Work]
-  - [Roguery, tickles him with a feather under the table and wins, Work]
+  - [Roguery, tickles him with a feather under the table and wins, Reach]
   holds: [gold]
   rooms: ["Imps' scrap market", Half a ballroom]
   after: He sits at the bare table and rubs his sore arm with a crooked grin.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, sews the mattress up and sends everyone to bed, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and sends them all to bed", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and sends them all to bed", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Black grass meadow, Floating street]
   after: The pillows are flat, and the blankets lie rumpled all over the bed.
@@ -181,7 +181,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "rubs hot mustard on it, and it is pulled away", Work]
-  - [Roguery, tickles its tip with a feather until it is pulled away, Work]
+  - [Roguery, tickles its tip with a feather until it is pulled away, Reach]
   holds: ["danger: the quest ends"]
   rooms: [Broken bridge, "Imps' scrap market", Floating rocks]
   after: The two black rocks stand alone, with a few red scales on the ground between them.

@@ -87,7 +87,7 @@ curios:
   concept: A rosy wolfkin woman in travel leathers on a white bench, the ticket of the dead in her hand and a furious face.
   kind: person
   skills:
-  - [Doctor, feels her pulse and tells everyone that she is alive, Work]
+  - [Doctor, feels her pulse and tells everyone that she is alive, Reach]
   - [Lore, finds the mistake with her name in the list of the dead, Work]
   holds: [recruit]
   rooms: [Ticket hall, Hall of names]
@@ -152,7 +152,7 @@ curios:
   kind: person
   skills:
   - [Artistry, "sings with her, softer and softer, until her scream is a song", Work]
-  - [Doctor, "gives her honey for her sore throat, and she need not scream", Work]
+  - [Doctor, "gives her honey for her sore throat, and she need not scream", Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Moon pool, White flower meadow]
   after: She sits on her stone with her eyes closed and hums softly.

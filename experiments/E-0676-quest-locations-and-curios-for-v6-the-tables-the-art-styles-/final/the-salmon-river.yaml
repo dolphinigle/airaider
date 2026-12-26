@@ -133,7 +133,7 @@ curios:
   concept: A tall basket of soft green moss, with a bowl of water and a row of clean linen strips beside it.
   kind: thing
   skills:
-  - [Doctor, lays the moss on every wound and binds it tightly, "Work, then all Rest"]
+  - [Doctor, lays the moss on every wound and binds it tightly, "Reach, then all Rest"]
   - [Nature, "knows that this moss soaks up blood, and binds it on every wound", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Net-drying meadow, Birch trunk bridge]
@@ -142,7 +142,7 @@ curios:
   concept: A skunk on a tree stump with its tail raised, and two wolfkin warriors before it, holding their noses, their axes dropped.
   kind: animal
   skills:
-  - [Roguery, "tickles it from behind with a long feather, and it sprays with all its might", Work]
+  - [Roguery, "tickles it from behind with a long feather, and it sprays with all its might", Reach]
   - [Survival, "knows that skunks hate stamping, stamps, and it sprays with all its might", Work]
   holds: [next fight easier]
   rooms: [Wolf canoe landing, Row of smokehouses]
@@ -161,7 +161,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, sews a thick woollen sock around its clapper, Work]
-  - [Roguery, slips a woollen sock over its clapper without one sound, Work]
+  - [Roguery, slips a woollen sock over its clapper without one sound, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Willow fish fence, Birch trunk bridge]
   after: The otter still swings on the rope, but the clapper of the bell is wrapped in a thick grey sock.

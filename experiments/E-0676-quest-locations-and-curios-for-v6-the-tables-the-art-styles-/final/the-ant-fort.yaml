@@ -87,7 +87,7 @@ curios:
   kind: thing
   skills:
   - [Mining, breaks the hard earth and the lock with a pickaxe, Work]
-  - [Roguery, picks the lock, Work]
+  - [Roguery, picks the lock, Reach]
   holds: [gold]
   rooms: ["Ants' main road", "Ants' sorting room"]
   after: The lid of the pay chest stands open, and there is nothing in it.
@@ -134,7 +134,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "milks it as the ants do, and gives everyone a cup", Work]
-  - [Doctor, warms the milk for everyone and washes their wounds with the rest, Work]
+  - [Doctor, warms the milk for everyone and washes their wounds with the rest, Reach]
   holds: [heals the squad]
   rooms: [Green vine cellar, Leaf-filled stable]
   after: It chews contentedly on a leaf beside the empty bucket.

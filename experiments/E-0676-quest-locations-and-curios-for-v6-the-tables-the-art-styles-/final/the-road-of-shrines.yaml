@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Nature, lifts the flower out with all its roots, Work]
-  - [Doctor, knows this rare healing flower and cuts it so that it keeps, Work]
+  - [Doctor, knows this rare healing flower and cuts it so that it keeps, Reach]
   holds: [material]
   rooms: [Spring shrine, Candle shrine]
   after: The stone hands are empty except for a little earth.
@@ -142,7 +142,7 @@ curios:
   concept: An inquisitors' knight in white armour, a big bronze bell stuck over his head and arms, stumbling about blindly, his sword lost on the ground.
   kind: person
   skills:
-  - [Roguery, trips him up with a rope and ties his legs, Work]
+  - [Roguery, trips him up with a rope and ties his legs, Reach]
   - [Survival, throws a rope snare around his legs and pulls it tight, Work]
   holds: [next fight easier]
   rooms: [Cage bend, Chapel bridge, Slope of little bells]

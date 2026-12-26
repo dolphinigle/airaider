@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Mining, "knows the weight of every stone, and swaps the gold for exactly as many", Work]
-  - [Roguery, swaps the gold for stones so fast that the scales do not notice, Work]
+  - [Roguery, swaps the gold for stones so fast that the scales do not notice, Reach]
   holds: [gold]
   rooms: [Hall of sealed doors, Red wax room]
   after: A heap of grey stones lies in the pan where the gold was, and the scales are still level.

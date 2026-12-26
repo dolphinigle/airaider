@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Lore, knows such pumps and turns the hidden screw that holds the ruby, Work]
-  - [Roguery, works the ruby out with a thin blade, Work]
+  - [Roguery, works the ruby out with a thin blade, Reach]
   holds: [valuable item]
   rooms: [Flooded hall, Great water wheel]
   after: There is only a round empty hole in the middle of the wheel.
@@ -133,7 +133,7 @@ curios:
   concept: A wooden shower with a tin bucket full of holes at the top, a pull chain and a tank of steaming water.
   kind: thing
   skills:
-  - [Doctor, "washes the dust out of everyone's wounds and bandages them", "Work, then all Rest"]
+  - [Doctor, "washes the dust out of everyone's wounds and bandages them", "Reach, then all Rest"]
   - [Crafting, "mends the pull chain, and everyone has a hot shower", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Hanging clothes room, Great water wheel]

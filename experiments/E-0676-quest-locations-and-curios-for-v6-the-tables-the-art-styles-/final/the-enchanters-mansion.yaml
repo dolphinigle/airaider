@@ -69,7 +69,7 @@ curios:
   concept: A blank-eyed captured king with a silver collar, playing cards against himself at a small table heaped high with gold coins.
   kind: person
   skills:
-  - [Roguery, joins the game with four aces up the sleeve, Work]
+  - [Roguery, joins the game with four aces up the sleeve, Reach]
   - [Lore, "knows the rules better than any king, and wins every round", Work]
   holds: [gold]
   rooms: ["Enchanters' card room", Music salon]
@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, measures her for a new gown and ties her hands with the tape, Work]
-  - [Doctor, "says that she looks pale, feels the pulse in both her wrists and ties them with a measuring tape", Work]
+  - [Doctor, "says that she looks pale, feels the pulse in both her wrists and ties them with a measuring tape", Reach]
   holds: [captive]
   rooms: [Dressing room, Hall of mirrors]
   after: She sits there with a measuring tape wound tightly around her wrists and her crown slipped down over her eyes.
@@ -116,7 +116,7 @@ curios:
   concept: A tall purple wardrobe with a golden lock, so full that silk gowns and fur coats burst out between its bulging doors.
   kind: thing
   skills:
-  - [Roguery, picks the golden lock, Work]
+  - [Roguery, picks the golden lock, Reach]
   - [Smithing, takes the lock off with a hammer and chisel, Work]
   holds: [goods]
   rooms: [Dressing room, "Servants' attic"]
@@ -144,7 +144,7 @@ curios:
   concept: A scowling footman guard in armour, trembling under a leaning tower of china plates on both his hands, his spear out of reach.
   kind: person
   skills:
-  - [Roguery, "puts one more plate on top, and the whole tower comes down on him", Work]
+  - [Roguery, "puts one more plate on top, and the whole tower comes down on him", Reach]
   - [Cooking, "hands him the big soup bowl as well, and the whole tower comes down on him", Work]
   holds: [next fight easier]
   rooms: [Silver tray kitchen, Servants' attic]

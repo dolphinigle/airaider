@@ -87,7 +87,7 @@ curios:
   concept: An orc man in old gladiator's armour, a withered winner's wreath on his head, sitting on a broken column with one ankle chained to it.
   kind: person
   skills:
-  - [Roguery, picks the lock at his ankle, Work]
+  - [Roguery, picks the lock at his ankle, Reach]
   - [Mining, breaks the iron ring out of the stone, Work]
   holds: [recruit]
   rooms: [Cage cellar, Chapel of red hands]
@@ -106,7 +106,7 @@ curios:
   concept: The dried tail of a manticore, as thick as a tree branch, on an iron stand, its big sting glowing violet like a jewel.
   kind: thing
   skills:
-  - [Doctor, cuts the sting out with a steady hand, Work]
+  - [Doctor, cuts the sting out with a steady hand, Reach]
   - [Alchemy, seals the poison in with wax and takes the sting off, Work]
   holds: [material]
   rooms: [Chapel of red hands, Old sea battle pool]
@@ -133,7 +133,7 @@ curios:
   concept: A stool with a bucket of clean water, a big sponge and a stack of white towels, for fighters between two rounds.
   kind: thing
   skills:
-  - [Doctor, "washes and closes everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "washes and closes everyone's wounds", "Reach, then all Rest"]
   - [Tailoring, "cuts the towels into bandages and binds everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Spiked fighting pit, Cage cellar]

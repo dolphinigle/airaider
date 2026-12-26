@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, seasons the soup and fills a bowl for everyone, "Work, then all Rest"]
-  - [Doctor, stirs in strengthening herbs and feeds everyone, "Work, then all Rest"]
+  - [Doctor, stirs in strengthening herbs and feeds everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Giant's table top", "Giant's doorstep", Cloud bean field]
   after: The thimble is scraped clean, with a stack of empty bowls beside it.

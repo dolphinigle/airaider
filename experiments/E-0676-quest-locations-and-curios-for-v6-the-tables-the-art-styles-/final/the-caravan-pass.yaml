@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the lining and catches the coins, Work]
-  - [Roguery, knows where rich travellers hide their gold and empties every seam, Work]
+  - [Roguery, knows where rich travellers hide their gold and empties every seam, Reach]
   holds: [gold]
   rooms: ["Travellers' sleeping hall", Bale store]
   after: The coats hang light and loose on the stand, the lining of the biggest one turned inside out.
@@ -135,7 +135,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, trades her the latest news from the valley for tea for everyone, Talk]
-  - [Doctor, helps her choose the right healing roots for everyone's bowl, Work]
+  - [Doctor, helps her choose the right healing roots for everyone's bowl, Reach]
   holds: [heals the squad]
   rooms: [Caravan camp, Rest stop gate, "Travellers' sleeping hall"]
   after: She kneels there with a content smile, the tea fire burned down and all seven bowls empty.

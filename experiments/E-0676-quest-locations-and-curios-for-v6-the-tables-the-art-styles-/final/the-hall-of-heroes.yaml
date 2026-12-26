@@ -91,7 +91,7 @@ curios:
   kind: person
   skills:
   - [Leadership, promises her a battle that is not just for fun, Talk]
-  - [Doctor, puts her stiff back right with one jerk, Work]
+  - [Doctor, puts her stiff back right with one jerk, Reach]
   holds: [recruit]
   rooms: ["Heroes' battle meadow", Mead tub court]
   after: She stands before the bench laughing, her bag on her back and her old axe over her shoulder.
@@ -137,7 +137,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "speaks the heroes' old toast, which wakes the healing power of the mead", "Work, then all Rest"]
-  - [Doctor, "dabs the mead on every wound, then lets everyone drink", "Work, then all Rest"]
+  - [Doctor, "dabs the mead on every wound, then lets everyone drink", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Boar kitchen, "Heroes' sleeping hall"]
   after: The horn hangs in its stand with its opening down, the last drop falling from it.

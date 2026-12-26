@@ -69,7 +69,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, writes him a proper bill and thanks him for his patience, Talk]
-  - [Doctor, "examines him, tells him that he is cured and hands him the bill", Work]
+  - [Doctor, "examines him, tells him that he is cured and hands him the bill", Reach]
   holds: [gold]
   rooms: [Boarded hospital front, Cold waiting hall]
   after: "He waves happily with the bill in his hand, and the bag of gold is gone."
@@ -78,7 +78,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, snips the wires that hold the ribs together, Work]
-  - [Roguery, finds the little hooks and opens the ribs like a door, Work]
+  - [Roguery, finds the little hooks and opens the ribs like a door, Reach]
   holds: [loot box]
   rooms: [Wheelchair corridor, Old operating room]
   after: The skeleton stands there with its ribs wide open and nothing inside them.
@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Alchemy, "gives him his own green medicine to drink, and he turns too dizzy to run", Work]
-  - [Roguery, "holds out a straitjacket for him like a fine new coat, and he slips into it", Work]
+  - [Roguery, "holds out a straitjacket for him like a fine new coat, and he slips into it", Reach]
   holds: [captive]
   rooms: [Cold waiting hall, Hospital pharmacy]
   after: "He sits on the stool in a tightly tied straitjacket, his top hat crooked and his face sulky."
@@ -132,7 +132,7 @@ curios:
   concept: "A tall white chest with open doors and a painted red heart, full of bottles, ointments and bandages."
   kind: thing
   skills:
-  - [Doctor, "cleans and bandages everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "cleans and bandages everyone's wounds", "Reach, then all Rest"]
   - [Lore, reads the old labels and finds the right medicine for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Hall of iron beds, Old operating room]
@@ -142,7 +142,7 @@ curios:
   concept: "A big bottle of glowing red medicine on a small table, and beside it a white mouse with bulging muscles, lifting an iron dumbbell."
   kind: thing
   skills:
-  - [Doctor, "gives everyone one spoonful, and they feel as strong as bears", Work]
+  - [Doctor, "gives everyone one spoonful, and they feel as strong as bears", Reach]
   - [Spirit, "blesses the bottle and lets everyone take a sip of strength", Work]
   holds: [next fight easier]
   rooms: [Boarded hospital front, Wheelchair corridor, Porridge kitchen]

@@ -123,7 +123,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "talks to it softly and slips the mask off", Talk]
-  - [Doctor, "takes the mask off and puts ointment on the sore skin under it", Work]
+  - [Doctor, "takes the mask off and puts ointment on the sore skin under it", Reach]
   holds: [valuable item]
   rooms: [Field of craters, Target yard]
   after: It stands calmly with a bare face and soft eyes, its ears pricked up.
@@ -131,7 +131,7 @@ curios:
   concept: "A soldier's bed with a fat white pillow and a thick warm blanket, made so perfectly that nobody has ever dared to use it."
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and orders them all to bed", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and orders them all to bed", "Reach, then all Rest"]
   - [Survival, shows everyone how a soldier falls asleep at once anywhere, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Hall of empty armour, Cannonball store]
@@ -141,7 +141,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, "lays a thin line of powder to the fuses and lights it from far away", Work]
-  - [Roguery, "creeps up, lights the longest fuse and runs", Work]
+  - [Roguery, "creeps up, lights the longest fuse and runs", Reach]
   holds: [next fight easier]
   rooms: [Powder cellar, Cannonball store]
   after: "Only four bent iron legs stick out of the black, smoking box."

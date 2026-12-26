@@ -86,7 +86,7 @@ curios:
   concept: A big red lacquer chest with a brass lion's face as its lock, gold coins shining through a hole in its rotten side.
   kind: thing
   skills:
-  - [Roguery, "picks the lock in the lion's mouth", Work]
+  - [Roguery, "picks the lock in the lion's mouth", Reach]
   - [Smithing, levers the brass lion off with a chisel, Work]
   holds: [gold]
   rooms: [Hollow pagoda, Path through high grass]

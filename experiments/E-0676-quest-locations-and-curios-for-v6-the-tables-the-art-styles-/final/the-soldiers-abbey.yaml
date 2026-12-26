@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "asks the saint for a loan, with a proper prayer", Work]
-  - [Roguery, tips the coins into a sack without one clink, Work]
+  - [Roguery, tips the coins into a sack without one clink, Reach]
   holds: [gold]
   rooms: [Canteen in a chapel, Halberd crypt]
   after: The saint holds out an empty helmet.
@@ -133,7 +133,7 @@ curios:
   concept: A folding bed with clean white sheets, and a small table with bandages, ointment and a bowl of water beside it.
   kind: thing
   skills:
-  - [Doctor, lays everyone down once and cleans and bandages their wounds, "Work, then all Rest"]
+  - [Doctor, lays everyone down once and cleans and bandages their wounds, "Reach, then all Rest"]
   - [Alchemy, mixes a strengthening drink for everyone who lies down, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Cannonball library, Sandbagged bell tower]
@@ -144,7 +144,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "unpicks the flag, and the holy light falls on everyone", Work]
-  - [Roguery, "pulls the flag away with one quick jerk, and the holy light falls on everyone", Work]
+  - [Roguery, "pulls the flag away with one quick jerk, and the holy light falls on everyone", Reach]
   holds: [next fight easier]
   rooms: [Cloister stables, Halberd crypt]
   after: The angel stands there free and smiling, golden light streaming from its open hands, the flag on the ground.

@@ -117,7 +117,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "sews a cloth with a pocket for every watch", Work]
-  - [Roguery, "takes them down so softly that not one of them rings", Work]
+  - [Roguery, "takes them down so softly that not one of them rings", Reach]
   holds: [goods]
   rooms: ["Clock keeper's room", Time-stopped tea room]
   after: The wooden stand is bare.
@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Magic, "holds the clock at five until everyone has eaten and rested", "Work, then all Rest"]
-  - [Doctor, "stirs healing herbs into the tea and pours everyone a cup", "Work, then all Rest"]
+  - [Doctor, "stirs healing herbs into the tea and pours everyone a cup", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Clock keeper's room", "Hall of giant hourglasses"]
   after: "The teapot is empty, only crumbs are left on the plates, and the little clock stands at six."

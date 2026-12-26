@@ -97,7 +97,7 @@ curios:
   concept: A cold woman in black velvet at a small desk, stamping the King's golden seal on one false order after another.
   kind: person
   skills:
-  - [Roguery, "slips an order for her own arrest under the seal, and she stamps it", Work]
+  - [Roguery, "slips an order for her own arrest under the seal, and she stamps it", Reach]
   - [Intimidation, "roars out her crimes for the whole castle to hear, and she gives up", Angry]
   holds: [captive]
   rooms: ["Court mages' study", "King's breakfast room"]
@@ -170,7 +170,7 @@ curios:
   concept: A dark red rose as high as a person in a silver pot, whipping its poisoned, thorny stem right over the path.
   kind: thing
   skills:
-  - [Doctor, "knows the poison, holds the stem fast and takes the thorns off", Work]
+  - [Doctor, "knows the poison, holds the stem fast and takes the thorns off", Reach]
   - [Ranged, shoots the thorns off one by one from a safe distance, Attack]
   holds: ["danger: one injury"]
   rooms: [Royal kitchen, "Court mages' study", Castle battlements]

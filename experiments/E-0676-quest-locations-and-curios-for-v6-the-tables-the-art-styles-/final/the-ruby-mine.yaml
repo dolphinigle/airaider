@@ -117,7 +117,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, puts them into jars with pepper and herbs, Work]
-  - [Doctor, "knows that every desert doctor pays well for them, and packs them in jars", Work]
+  - [Doctor, "knows that every desert doctor pays well for them, and packs them in jars", Reach]
   holds: [goods]
   rooms: ["Miners' clay huts", Red awning terrace]
   after: The barrel is empty except for a little cloudy water, and the scoop lies beside it.

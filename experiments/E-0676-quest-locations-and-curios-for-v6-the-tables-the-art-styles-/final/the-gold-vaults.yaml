@@ -70,7 +70,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, pays back the few coins that her lord borrowed for her, Talk]
-  - [Roguery, "swaps her label with that of a cheap candlestick, and buys her", Work]
+  - [Roguery, "swaps her label with that of a cheap candlestick, and buys her", Reach]
   holds: [recruit]
   rooms: [Pawn store, Waiting hall]
   after: She stands in front of the shelf with her helmet under her arm and tears the paper label in two, laughing.
@@ -133,7 +133,7 @@ curios:
   concept: A golden bathtub full of gold coins, with a small coal stove under it and warm air trembling above.
   kind: thing
   skills:
-  - [Doctor, "knows that dry heat is good for bruises, and puts everyone in for a while", "Work, then all Rest"]
+  - [Doctor, "knows that dry heat is good for bruises, and puts everyone in for a while", "Reach, then all Rest"]
   - [Magic, "sends a healing warmth through the coins, and everyone takes a turn", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Vault guards' armoury", Waiting hall]
@@ -178,7 +178,7 @@ curios:
   concept: A round bronze vault door right across the way, held shut by a person-sized golden padlock with a grumpy face around its keyhole.
   kind: person
   skills:
-  - [Roguery, tickles its keyhole with a feather until it bursts out laughing, Work]
+  - [Roguery, tickles its keyhole with a feather until it bursts out laughing, Reach]
   - [Intimidation, asks it loudly whether it has ever met a hacksaw, Angry]
   holds: ["danger: the quest ends"]
   rooms: [Unfinished vault, Strongbox corridor]

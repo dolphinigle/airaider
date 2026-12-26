@@ -76,7 +76,7 @@ curios:
   concept: A tall stone that the wind has worn as full of holes as a cheese, a small locked box stuck deep in one of them.
   kind: thing
   skills:
-  - [Doctor, "draws the box out with long tongs, like a splinter", Work]
+  - [Doctor, "draws the box out with long tongs, like a splinter", Reach]
   - [Mining, widens the hole with a chisel until the box comes out, Work]
   holds: [loot box]
   rooms: [Field of heads, Hollow head]

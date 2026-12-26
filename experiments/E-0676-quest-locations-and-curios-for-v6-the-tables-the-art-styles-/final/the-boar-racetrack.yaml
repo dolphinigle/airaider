@@ -69,7 +69,7 @@ curios:
   concept: A big iron-bound barrel with a heavy lock, so full of bets that gold coins stick out of the slot in its lid.
   kind: thing
   skills:
-  - [Roguery, picks the heavy lock, Work]
+  - [Roguery, picks the heavy lock, Reach]
   - [Ranged, shoots the lock off, Attack]
   holds: [gold]
   rooms: [Row of betting huts, Under the log stands]
@@ -87,7 +87,7 @@ curios:
   concept: An elf woman in a dusty red racing suit, sitting on a cartwheel with a hurt knee and cracked goggles.
   kind: person
   skills:
-  - [Doctor, sets her knee and bandages it, Work]
+  - [Doctor, sets her knee and bandages it, Reach]
   - [Leadership, "tells her that a fall is no reason to stop, and wraps up her knee", Talk]
   holds: [recruit]
   rooms: [Hay bale bend, "Racers' tent"]

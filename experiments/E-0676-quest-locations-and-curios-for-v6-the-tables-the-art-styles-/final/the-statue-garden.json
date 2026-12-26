@@ -194,7 +194,7 @@
     [
      "Doctor",
      "turns his elbow the right way, and the arm slips out",
-     "Work"
+     "Reach"
     ]
    ],
    "holds": [
@@ -295,7 +295,7 @@
     [
      "Roguery",
      "lifts the emeralds out with a thin knife",
-     "Work"
+     "Reach"
     ]
    ],
    "holds": [
@@ -316,7 +316,7 @@
     [
      "Doctor",
      "lays everyone down in the camomile, which soothes every wound",
-     "Work, then all Rest"
+     "Reach, then all Rest"
     ],
     [
      "Survival",
@@ -338,7 +338,7 @@
     "before": "A long, low trough of pale grey carved stone, filled to the brim with a thick, soft mass of tiny white camomile flowers with yellow hearts, clipped into the shape of a real bed: a smooth, plump blanket of flowers and at its right end a round, plump pillow of flowers. Everything is fresh, full and untouched.",
     "after": "The same stone trough with the same white flowers, now pressed flat in the middle in the shape of a sleeper, with a dent in the flower pillow and a few loose white petals lying on the ground."
    },
-   "height": null
+   "height": 0.6
   },
   {
    "name": "Angry marble lady",

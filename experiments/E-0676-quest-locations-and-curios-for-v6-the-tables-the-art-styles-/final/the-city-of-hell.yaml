@@ -158,7 +158,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "lets healing herbs spring up in it, and everyone lies down in the cool grass", "Work, then all Rest"]
-  - [Doctor, "takes off everyone's boots and orders an hour in the cool grass", "Work, then all Rest"]
+  - [Doctor, "takes off everyone's boots and orders an hour in the cool grass", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Lava café, "Servants' lane"]
   after: The grass and the pillows are pressed flat, and the little butterfly sits on the last daisy.

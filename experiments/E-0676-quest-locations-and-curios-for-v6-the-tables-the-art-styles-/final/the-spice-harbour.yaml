@@ -87,7 +87,7 @@ curios:
   concept: A muscular dragonkin man bent over double beside a heavy sack, one hand on his sore back, unable to stand up straight.
   kind: person
   skills:
-  - [Doctor, sets his back straight with one loud crack, Work]
+  - [Doctor, sets his back straight with one loud crack, Reach]
   - [Alchemy, rubs a hot pepper ointment into his back, Work]
   holds: [recruit]
   rooms: [Sunny stone quay, Oil jar yard]
@@ -172,7 +172,7 @@ curios:
   concept: A red-faced orc man in the middle of the path, a half-eaten red pepper in his hand, spitting real flames at everybody who passes.
   kind: person
   skills:
-  - [Doctor, pours a whole jug of cold milk into him, Work]
+  - [Doctor, pours a whole jug of cold milk into him, Reach]
   - [Nature, gives him a big bunch of fresh mint to chew, Work]
   holds: ["danger: one injury"]
   rooms: [Spice market, Sunny stone quay, Red pepper roofs]

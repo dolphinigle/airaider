@@ -86,7 +86,7 @@ curios:
   concept: A dragonkin man in short trousers, sitting on a rock with red jellyfish stings all over his arm and leg.
   kind: person
   skills:
-  - [Doctor, pulls out the stings and bandages him, Work]
+  - [Doctor, pulls out the stings and bandages him, Reach]
   - [Spirit, "lays warm healing hands on the burns, then bandages him", Work]
   holds: [recruit]
   rooms: [Bright jelly pools, Oyster farm]
@@ -124,7 +124,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, plays catch with it until it throws the pearl over, Work]
-  - [Roguery, "makes the pearl vanish with a conjurer's trick, and it laughs", Work]
+  - [Roguery, "makes the pearl vanish with a conjurer's trick, and it laughs", Reach]
   holds: [valuable item]
   rooms: [Cave of glowing pools, Long-haired rocks]
   after: The small slime sits in the clam and giggles, and the pearl is gone.
@@ -133,7 +133,7 @@ curios:
   concept: Three folding chairs of striped canvas under a big straw sunshade, with a jug of lemon water.
   kind: thing
   skills:
-  - [Doctor, bandages everyone and orders a long rest, "Work, then all Rest"]
+  - [Doctor, bandages everyone and orders a long rest, "Reach, then all Rest"]
   - [Artistry, plays soft songs until everyone has slept well, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Bathing huts, Shell hills]

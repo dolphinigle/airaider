@@ -68,7 +68,7 @@ curios:
   concept: A tall cactus wearing the fine coat and hat of a traveller who ran from the snakes, gold coins shining in every pocket.
   kind: thing
   skills:
-  - [Roguery, picks all the pockets without touching a single spine, Work]
+  - [Roguery, picks all the pockets without touching a single spine, Reach]
   - [Crafting, turns the pockets out with two long sticks, Work]
   holds: [gold]
   rooms: [Canyon gate, Old sheep shelter]
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "cuts it open, and everyone drinks the cool water in it", "Work, then all Rest"]
-  - [Doctor, scoops out the cool flesh and lays it on burns and wounds, "Work, then all Rest"]
+  - [Doctor, scoops out the cool flesh and lays it on burns and wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Canyon rim, Vulture tree]
   after: The cactus is cut open at the top and quite hollow inside.

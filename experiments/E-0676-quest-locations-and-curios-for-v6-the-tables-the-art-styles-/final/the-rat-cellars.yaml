@@ -77,7 +77,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the knotted rags one by one, Work]
-  - [Roguery, feels about carefully and slips the box out, Work]
+  - [Roguery, feels about carefully and slips the box out, Reach]
   holds: [loot box]
   rooms: [Laundry cellar, Wall of rat holes]
   after: There is a big hole in the side of the nest, and the box is gone.
@@ -114,7 +114,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "slices the cheese through the bars, piece by piece", Work]
-  - [Roguery, picks the lock of the cage, Work]
+  - [Roguery, picks the lock of the cage, Reach]
   holds: [goods]
   rooms: [Chewed barrel cellar, Oven cellar]
   after: The cage is empty except for a few yellow crumbs.
@@ -132,7 +132,7 @@ curios:
   concept: A small table with a huge glass bell over bread, sausages and apples, the only supper that the rats cannot reach.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and makes them eat something good", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and makes them eat something good", "Reach, then all Rest"]
   - [Survival, "shares everything out fairly, down to the last apple", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Chewed barrel cellar, Cellar stairs]

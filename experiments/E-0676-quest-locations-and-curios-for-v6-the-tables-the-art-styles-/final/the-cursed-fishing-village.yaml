@@ -79,7 +79,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, knocks the rusty hinges off the cage, Work]
-  - [Roguery, picks the rusty lock of the cage, Work]
+  - [Roguery, picks the rusty lock of the cage, Reach]
   holds: [loot box]
   rooms: ["Boat builder's yard", Fish drying beach]
   after: The cage under the bell stands open and empty.
@@ -87,7 +87,7 @@ curios:
   concept: A handsome fisherman in a yellow raincoat, sitting on a crate and staring in horror at the green scales on his bare arm.
   kind: person
   skills:
-  - [Doctor, rubs in a strong ointment until the scales fall off, Work]
+  - [Doctor, rubs in a strong ointment until the scales fall off, Reach]
   - [Spirit, lifts the curse from him with holy light, Attack]
   holds: [recruit]
   rooms: ["Fish god's church", "Boat builder's yard"]
@@ -124,7 +124,7 @@ curios:
   concept: A tall golden hat in the shape of a gaping fish, still dripping, on a wooden stand like a head.
   kind: thing
   skills:
-  - [Roguery, wraps it in an old net and carries it off like a fresh catch, Work]
+  - [Roguery, wraps it in an old net and carries it off like a fresh catch, Reach]
   - [Athletics, pulls the heavy hat off the stand with both arms, Work]
   holds: [valuable item]
   rooms: [Slimy piers, Street into the sea]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, finds everyone a jumper and makes it fit, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and puts them all into dry clothes", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and puts them all into dry clothes", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Fishermen's tavern", "Boat builder's yard"]
   after: The stove is cold, the rack is bare, and a heap of wet clothes lies beside it.

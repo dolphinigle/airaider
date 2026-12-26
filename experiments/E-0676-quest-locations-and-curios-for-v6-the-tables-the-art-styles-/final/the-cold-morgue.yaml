@@ -87,7 +87,7 @@ curios:
   concept: "An elf woman in travelling clothes, sitting barefoot on a stone table and puzzling over the name tag on her own toe."
   kind: person
   skills:
-  - [Doctor, "treats the bump on her head, and she remembers who she is", Work]
+  - [Doctor, "treats the bump on her head, and she remembers who she is", Reach]
   - [Lore, reads the tag and tells her what a famous fighter she is, Talk]
   holds: [recruit]
   rooms: [White washing room, Farewell chapel]
@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up behind him with a roll of bandage and winds it around him, Walk]
-  - [Doctor, "tells him that he looks very ill, and bandages him until he cannot move", Work]
+  - [Doctor, "tells him that he looks very ill, and bandages him until he cannot move", Reach]
   holds: [captive]
   rooms: ["Coffin maker's shop", Coffin boat canal]
   after: "He sits on the coffin wrapped in bandages like a mummy, arms and all, with only his sour face showing."

@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, sees that only the duchess is real and takes her out of her frame, Work]
-  - [Roguery, "cuts the duchess out of her frame and rolls her up, as art thieves do", Work]
+  - [Roguery, "cuts the duchess out of her frame and rolls her up, as art thieves do", Reach]
   holds: [valuable item]
   rooms: [Church without a roof, Brandy cellar]
   after: The golden frame in front is empty, and the other pictures still lean behind it.
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Ranged, "shoots the bottle to pieces before he can drink the rest", Attack]
-  - [Doctor, "gives him an antidote, and he drops the bottle in fright", Work]
+  - [Doctor, "gives him an antidote, and he drops the bottle in fright", Reach]
   holds: ["danger: next fight harder"]
   rooms: [Sailcloth street, Broken town arch]
   after: "The bottle lies broken at his feet, and he looks sadly at his two thin arms."

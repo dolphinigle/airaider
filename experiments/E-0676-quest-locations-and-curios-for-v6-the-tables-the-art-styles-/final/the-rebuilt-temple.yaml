@@ -68,7 +68,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, bends the golden leaves off with pliers, Work]
-  - [Roguery, peels the golden leaves off so quietly that no builder looks up, Work]
+  - [Roguery, peels the golden leaves off so quietly that no builder looks up, Reach]
   holds: [gold]
   rooms: ["Builders' camp", "Carpenters' shed"]
   after: Only the bare stone of the column top is left, without a single leaf.
@@ -167,7 +167,7 @@ curios:
   concept: A dusty stonecutter with loud hiccups on a marble block, a heap of mallets beside him, the next one flying right across the way.
   kind: person
   skills:
-  - [Doctor, cures the hiccups with ten slow sips of water, Work]
+  - [Doctor, cures the hiccups with ten slow sips of water, Reach]
   - [Intimidation, creeps up and frightens the hiccups out of him with one roar, Angry]
   holds: ["danger: one injury"]
   rooms: ["Stonecutters' yard", Digging pit, Tree hall]

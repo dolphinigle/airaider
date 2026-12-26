@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Magic, lifts the crown and the sceptre out with a spell, Attack]
-  - [Roguery, "fishes them out with two long hooks, without touching a spine", Work]
+  - [Roguery, "fishes them out with two long hooks, without touching a spine", Reach]
   holds: [valuable item]
   rooms: [Room with a sea wall, "Sea king's stairs"]
   after: The purple cushion lies empty on its stand, with the black sea urchins still sitting around it.
@@ -135,7 +135,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "shows it where everyone aches, and it kneads them all well again", Talk]
-  - [Doctor, "shows it how to bandage, and it treats everyone at once", Work]
+  - [Doctor, "shows it how to bandage, and it treats everyone at once", Reach]
   holds: [heals the squad]
   rooms: [Street of rain, Coral flower beds]
   after: It sits there content, with folded arms, the used towels in a heap and the bottles empty.

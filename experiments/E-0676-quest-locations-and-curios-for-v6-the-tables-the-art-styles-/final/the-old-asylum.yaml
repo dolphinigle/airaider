@@ -80,7 +80,7 @@ curios:
   concept: An old wheelchair with a small locked box in it, strapped in tightly with three leather belts like a patient.
   kind: thing
   skills:
-  - [Roguery, picks the little locks on the belts, Work]
+  - [Roguery, picks the little locks on the belts, Reach]
   - [Smithing, snaps the buckles of the belts with pincers, Work]
   holds: [loot box]
   rooms: [Asylum entrance hall, Bath hall, Asylum gate]
@@ -99,7 +99,7 @@ curios:
   concept: A smug man in a doctor's coat, sitting on a crate and painting himself a seventh doctor's diploma.
   kind: person
   skills:
-  - [Doctor, "declares that he is very ill, and straps him into a straitjacket", Work]
+  - [Doctor, "declares that he is very ill, and straps him into a straitjacket", Reach]
   - [Intimidation, roars at him until he puts the straitjacket on himself, Angry]
   holds: [captive]
   rooms: [Asylum gate, Asylum entrance hall]
@@ -119,7 +119,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, picks out the fine linen and folds it for the market, Work]
-  - [Doctor, tears the sheets into good bandages and rolls them up to sell, Work]
+  - [Doctor, tears the sheets into good bandages and rolls them up to sell, Reach]
   holds: [goods]
   rooms: [Steam laundry, Bath hall]
   after: The cart is empty except for one old sock.
@@ -146,7 +146,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, "unpicks the seams of the jacket, and she storms off after the other guards", Work]
-  - [Doctor, "declares her cured and opens the buckles, and she storms off after the other guards", Work]
+  - [Doctor, "declares her cured and opens the buckles, and she storms off after the other guards", Reach]
   holds: [next fight easier]
   rooms: ["Patients' painting room", Big padded room]
   after: She stands there with both huge arms free and raised, the straitjacket in rags beside the flat monster guard.

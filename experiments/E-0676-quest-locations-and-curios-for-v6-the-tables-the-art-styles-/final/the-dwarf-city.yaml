@@ -126,7 +126,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "undoes the braids and winds the gold thread up", Work]
-  - [Roguery, "cuts the beard off with one quick stroke, like a barber", Work]
+  - [Roguery, "cuts the beard off with one quick stroke, like a barber", Reach]
   holds: [valuable item]
   rooms: [Dwarf counting house, Chasm of bridges]
   after: The stone king has a bare chin and looks very surprised.
@@ -179,7 +179,7 @@ curios:
   concept: A double iron gate between two stone posts, held shut by one padlock as big as a person.
   kind: thing
   skills:
-  - [Roguery, "reaches into the keyhole up to the shoulder and turns the bolts", Work]
+  - [Roguery, "reaches into the keyhole up to the shoulder and turns the bolts", Reach]
   - [Alchemy, "pours acid into the keyhole until the bolts give way", Work]
   holds: ["danger: the quest ends"]
   rooms: [Chasm of bridges, Mine lift shaft, Street of stone houses]

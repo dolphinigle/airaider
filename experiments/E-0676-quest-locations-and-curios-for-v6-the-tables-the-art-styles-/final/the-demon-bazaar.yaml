@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "calls it with a prayer, and the string breaks", Attack]
-  - [Roguery, cuts the string and catches the halo under a coat, Work]
+  - [Roguery, cuts the string and catches the halo under a coat, Reach]
   holds: [valuable item]
   rooms: [Terrace of golden cages, Shop of bottles]
   after: The black cushion is empty, with a cut string on it.
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Magic, "freezes it again with a breath of frost, and everyone gets three scoops", "Work, then all Rest"]
-  - [Doctor, "cools everyone's burns with it, and the rest is eaten", "Work, then all Rest"]
+  - [Doctor, "cools everyone's burns with it, and the rest is eaten", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Lava fountain, Demon food lane]
   after: The three tubs are scraped empty, with a wooden spoon in one of them.

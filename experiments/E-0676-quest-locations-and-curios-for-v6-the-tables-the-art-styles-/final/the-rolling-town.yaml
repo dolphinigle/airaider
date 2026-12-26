@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Survival, stokes the fire and lets everyone warm up and sleep, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and wraps them in warm sheepskins", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and wraps them in warm sheepskins", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Iron roof walk, Axle room]
   after: The stovepipe is cold, and the sheepskins and pillows are flat and crumpled.
@@ -171,7 +171,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, feeds them the thickest old coat, Work]
-  - [Roguery, tosses a thick old coat between them from behind, Work]
+  - [Roguery, tosses a thick old coat between them from behind, Reach]
   holds: ["danger: one injury"]
   rooms: ["Drivers' deck", Lowered iron ramp]
   after: "The wheels stand still, a thick old coat jammed between their teeth."

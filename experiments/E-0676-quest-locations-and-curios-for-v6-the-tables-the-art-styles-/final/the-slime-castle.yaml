@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "knows where old kings hid their gold, and lifts out the false pot", Work]
-  - [Doctor, "is disgusted by nothing, puts on gloves and reaches in", Work]
+  - [Doctor, "is disgusted by nothing, puts on gloves and reaches in", Reach]
   holds: [gold]
   rooms: [Row of castle toilets, Soggy royal bedroom]
   after: The lid is open, and the pot inside is empty.
@@ -132,7 +132,7 @@ curios:
   concept: A big white slime in a copper bathtub, softly glowing, warm and smiling at everybody.
   kind: animal
   skills:
-  - [Doctor, "rests everyone's hurt arms and legs in its warm jelly", Work]
+  - [Doctor, "rests everyone's hurt arms and legs in its warm jelly", Reach]
   - [Nature, "feeds it healing herbs, and everyone leans on it", Work]
   holds: [heals the squad]
   rooms: [Soggy royal bedroom, Row of castle toilets]

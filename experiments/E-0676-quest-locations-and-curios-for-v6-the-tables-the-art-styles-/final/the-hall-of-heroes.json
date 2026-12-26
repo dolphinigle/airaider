@@ -193,7 +193,7 @@
     [
      "Doctor",
      "puts her stiff back right with one jerk",
-     "Work"
+     "Reach"
     ]
    ],
    "holds": [
@@ -319,7 +319,7 @@
     [
      "Doctor",
      "dabs the mead on every wound, then lets everyone drink",
-     "Work, then all Rest"
+     "Reach, then all Rest"
     ]
    ],
    "holds": [
@@ -380,7 +380,15 @@
     "Gate of golden spears",
     "Endless cloak hall"
    ],
-   "after": "The stack stands straight, held by three long spears set against it."
+   "after": "The stack stands straight, held by three long spears set against it.",
+   "picture": "t16-w3",
+   "words": {
+    "title": "A leaning tower of golden shields, twice as high as a grown person.",
+    "slant": "The heroes come along a road from the left. The tower stands BEHIND the road, its foot at the upper left of the prop, and leans forward over the road. Its shields crash down slantwise right across the road, down to the lower right at the front, small at the back and bigger at the front. The right picture is the same tower in the same place, with the road free.",
+    "before": "A tall tower of heavy round golden shields, stacked flat one on the other, leaning dangerously. One shield after the other slides off its top: four are falling through the air with white streaks of speed, and three have hit the ground on their edges, with sparks and chips of stone flying.",
+    "after": "The same tower of golden shields, now straight and still, held by three long spears that are set against it like props."
+   },
+   "height": 1.8
   },
   {
    "name": "Gossiping squirrel",

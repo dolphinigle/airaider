@@ -68,7 +68,7 @@ curios:
   concept: A stone man at a small table, both his stone hands spread over a heap of real gold coins.
   kind: thing
   skills:
-  - [Roguery, draws the coins out between his fingers with a thin knife, Work]
+  - [Roguery, draws the coins out between his fingers with a thin knife, Reach]
   - [Mining, lifts the stone hands a little with iron wedges and sweeps the coins out, Work]
   holds: [gold]
   rooms: [Stone market square, Stone tavern]
@@ -161,7 +161,7 @@ curios:
   kind: person
   skills:
   - [Leadership, relieves him of his watch and wishes him a good night, Talk]
-  - [Doctor, rubs his arm with numbing ointment until it sinks down, Work]
+  - [Doctor, rubs his arm with numbing ointment until it sinks down, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Stone washing street, "Stone guards' gate", Stone tavern]
   after: His arm hangs down quietly, and the wooden rattle lies at his feet.

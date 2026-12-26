@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Nature, lets it fall as a warm healing rain on everyone, "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds with the healing water", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the healing water", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Room of four elements, Broken glasshouse]
   after: The stone bowl is dry, and nothing floats above it any more.
@@ -145,7 +145,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "lets them sniff an inquisitor's glove, and sends them off to bite the inquisitors", Work]
-  - [Roguery, "picks the lock, and they fly off to bite the inquisitors who burned their friends", Work]
+  - [Roguery, "picks the lock, and they fly off to bite the inquisitors who burned their friends", Reach]
   holds: [next fight easier]
   rooms: [Floating candle hall, Weather classroom]
   after: The cage stands open and empty, with only a few white shreds of the coat on its floor.
@@ -181,7 +181,7 @@ curios:
   kind: person
   skills:
   - [Lore, answers his three exam questions, Talk]
-  - [Roguery, answers his three exam questions from notes hidden in a sleeve, Work]
+  - [Roguery, answers his three exam questions from notes hidden in a sleeve, Reach]
   holds: ["danger: the quest ends"]
   rooms: [Burnt college gate, "Students' bedroom", Weather classroom]
   after: He floats beside the wide open door with a polite bow.

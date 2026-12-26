@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, throws a ball right into the mouth and wins the gold, Attack]
-  - [Roguery, reaches in from behind when nobody is looking, Work]
+  - [Roguery, reaches in from behind when nobody is looking, Reach]
   holds: [gold]
   rooms: [Market square, Masked tavern]
   after: The painted mouth is empty.
@@ -88,7 +88,7 @@ curios:
   kind: person
   skills:
   - [Alchemy, dissolves the glue with a few drops, Work]
-  - [Doctor, loosens it with a warm ointment, Work]
+  - [Doctor, loosens it with a warm ointment, Reach]
   holds: [recruit]
   rooms: ["Painter's studio", Costume lane]
   after: She holds the mask in one hand and laughs, her face free at last.
@@ -125,7 +125,7 @@ curios:
   concept: A wooden doll as big as a person in a blue gown and a white mask, with a pearl necklace round its neck.
   kind: thing
   skills:
-  - [Roguery, opens the clasp with two fingers, Work]
+  - [Roguery, opens the clasp with two fingers, Reach]
   - [Magic, opens the clasp with a spell and lets the necklace float over, Attack]
   holds: [valuable item]
   rooms: [Little theatre, "Painter's studio"]

@@ -132,7 +132,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "dries everyone's wet clothes on it and lets them sleep against it", "Work, then all Rest"]
-  - [Doctor, "bandages everyone's wounds and beds them down in its warmth", "Work, then all Rest"]
+  - [Doctor, "bandages everyone's wounds and beds them down in its warmth", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Road between rune boulders, Black forest lake]
   after: The boulder is grey and dark, and the furs around it are pressed flat.
@@ -170,7 +170,7 @@ curios:
   concept: "A thick log with a glowing rune on it, hopping along the path on its end and thumping down on everybody's toes."
   kind: thing
   skills:
-  - [Roguery, slips up close and scratches the rune away, Work]
+  - [Roguery, slips up close and scratches the rune away, Reach]
   - [Crafting, planes the rune off with one long stroke, Work]
   holds: ["danger: one injury"]
   rooms: [Frosty hollow, Mossy boulder slope, Elk paddock]

@@ -68,7 +68,7 @@ curios:
   concept: A fat black pot of gold with a small rainbow standing in it, on three little legs that back away from everybody.
   kind: thing
   skills:
-  - [Roguery, "looks the other way and whistles, then grabs it by the handle", Work]
+  - [Roguery, "looks the other way and whistles, then grabs it by the handle", Reach]
   - [Athletics, jumps on it before it can run away, Work]
   holds: [gold]
   rooms: [Ledge of coins, Cave of foolish wishes]
@@ -162,7 +162,7 @@ curios:
   concept: A thin man in a velvet coat, singing with a giant voice, two sleeping fairy guards beside him already blinking and reaching for their swords.
   kind: person
   skills:
-  - [Doctor, "looks down his throat, wraps it in a scarf and orders silence", Work]
+  - [Doctor, "looks down his throat, wraps it in a scarf and orders silence", Reach]
   - [Negotiation, "begs him to save such a voice for a king, and gives him a scarf", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Dark lower stairs, First stairs down, Fern ledge]

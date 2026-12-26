@@ -130,7 +130,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, unscrews the golden teeth one after the other, Work]
-  - [Doctor, pulls the golden teeth as neatly as a dentist, Work]
+  - [Doctor, pulls the golden teeth as neatly as a dentist, Reach]
   holds: [valuable item]
   rooms: [Ship-scraping beach, Cove stairs]
   after: The stuffed shark grins on without a single tooth.
@@ -138,7 +138,7 @@ curios:
   concept: A big open crate heaped with bright oranges and lemons.
   kind: thing
   skills:
-  - [Doctor, "gives everyone two, the best cure for tired sailors", "Work, then all Rest"]
+  - [Doctor, "gives everyone two, the best cure for tired sailors", "Reach, then all Rest"]
   - [Survival, presses fresh juice for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Ship's galley", Gun deck]

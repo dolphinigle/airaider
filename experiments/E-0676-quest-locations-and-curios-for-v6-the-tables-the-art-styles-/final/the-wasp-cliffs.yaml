@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, seals the venom into small bottles without spilling a drop, Work]
-  - [Doctor, draws the venom off with a big syringe, Work]
+  - [Doctor, draws the venom off with a big syringe, Reach]
   holds: [material]
   rooms: ["Wasp keepers' hut", Paper corridor]
   after: The big jar is empty, with one green drop on its bottom.
@@ -134,7 +134,7 @@ curios:
   concept: "A steaming kettle of onion soup over a small fire, with wooden bowls and a heap of cut onions beside it."
   kind: thing
   skills:
-  - [Doctor, "rubs cut onions on everyone's stings and gives them hot soup", "Work, then all Rest"]
+  - [Doctor, "rubs cut onions on everyone's stings and gives them hot soup", "Reach, then all Rest"]
   - [Cooking, "puts melted cheese on the soup and serves everyone", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Swallowed mountain hut, "Wasp keepers' hut"]

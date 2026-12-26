@@ -124,7 +124,7 @@ curios:
   concept: A potted plant with leaves like arms, proudly hugging a shining golden watering can set with jewels.
   kind: thing
   skills:
-  - [Roguery, swaps the golden can for a tin one while it dozes, Work]
+  - [Roguery, swaps the golden can for a tin one while it dozes, Reach]
   - [Smithing, "hammers it a bigger can out of tin, and it swaps gladly", Work]
   holds: [valuable item]
   rooms: [Seedling shelves, Hanging flower dome]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, turns the stiff crank and presses juice for everyone, "Work, then all Rest"]
-  - [Doctor, gives everyone fresh juice and a short rest, "Work, then all Rest"]
+  - [Doctor, gives everyone fresh juice and a short rest, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Orange tree walk, Glass roof walk]
   after: The basket and the glasses are empty, and a heap of squeezed orange halves lies beside the press.

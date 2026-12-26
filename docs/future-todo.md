@@ -1207,6 +1207,7 @@ The designer: "pls add todo to draw the woodchips too" (Claude's reading: the wo
 
 The designer, on the middle of the building tree: "just put our FLAG there or something" / "(flag is a v6 todo)".
 
+- **Until then:** the test flag in `v6/flag/`, and how to put it on things: [design/flag-art.md](design/flag-art.md).
 - **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
 - **To settle with the designer:** what is on it, and whether the player chooses or changes it.
 

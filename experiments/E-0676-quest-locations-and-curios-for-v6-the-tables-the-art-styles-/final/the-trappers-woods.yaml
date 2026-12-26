@@ -87,7 +87,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, shoots the purse out of its hand from a safe distance, Attack]
-  - [Roguery, "finds the hidden trap rope, steps over it and takes the purse", Work]
+  - [Roguery, "finds the hidden trap rope, steps over it and takes the purse", Reach]
   holds: [gold]
   rooms: [Cage wagon road, False picnic]
   after: The straw figure sits there with an empty hand and a crooked hat.
@@ -131,7 +131,7 @@ curios:
   concept: A black kettle hanging from three poles over a small fire, with a bundle of willow bark beside it.
   kind: thing
   skills:
-  - [Doctor, "boils the bark into a tea that takes everyone's pain away", "Work, then all Rest"]
+  - [Doctor, "boils the bark into a tea that takes everyone's pain away", "Reach, then all Rest"]
   - [Alchemy, draws the healing juice out of the bark and pours everyone a cup, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [False picnic, "Net maker's hut"]

@@ -70,7 +70,7 @@ curios:
   concept: A stone box on legs with a hole just big enough for a hand, gold shining inside and a sharp blade above it.
   kind: thing
   skills:
-  - [Roguery, sets off the blade with a wooden spoon and fishes out the gold with a wire, Work]
+  - [Roguery, sets off the blade with a wooden spoon and fishes out the gold with a wire, Reach]
   - [Smithing, sets off the blade with an iron bar and takes the back of the box off, Work]
   holds: [gold]
   rooms: ["Unlucky robbers' hall", Hall of hanging axes]
@@ -133,7 +133,7 @@ curios:
   concept: The pale blue ghost of a priestess, smiling and holding out a bowl of softly glowing ointment.
   kind: person
   skills:
-  - [Doctor, "helps her to put the ointment on everyone's wounds", Work]
+  - [Doctor, "helps her to put the ointment on everyone's wounds", Reach]
   - [Spirit, "thanks her in the old holy words, and she heals everyone", Talk]
   holds: [heals the squad]
   rooms: [Room of sooty mouths, Boulder passage]

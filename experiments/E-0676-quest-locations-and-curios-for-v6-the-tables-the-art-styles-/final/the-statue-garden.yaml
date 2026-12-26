@@ -92,7 +92,7 @@ curios:
   kind: person
   skills:
   - [Cooking, rubs his arm with butter until it slips out, Work]
-  - [Doctor, "turns his elbow the right way, and the arm slips out", Work]
+  - [Doctor, "turns his elbow the right way, and the arm slips out", Reach]
   holds: [recruit]
   rooms: [Round garden door, Stone face maze]
   after: He leans on the stone lion with a broad grin and wiggles all five fingers of his freed hand.
@@ -129,7 +129,7 @@ curios:
   kind: thing
   skills:
   - [Mining, loosens the emeralds with a small hammer and chisel, Work]
-  - [Roguery, lifts the emeralds out with a thin knife, Work]
+  - [Roguery, lifts the emeralds out with a thin knife, Reach]
   holds: [valuable item]
   rooms: [Long green pool, Old lemon house]
   after: The stone cat has two dark holes where its eyes were.
@@ -138,7 +138,7 @@ curios:
   concept: A raised stone flower bed of soft white camomile, clipped by the gardener into a real bed with a pillow.
   kind: thing
   skills:
-  - [Doctor, "lays everyone down in the camomile, which soothes every wound", "Work, then all Rest"]
+  - [Doctor, "lays everyone down in the camomile, which soothes every wound", "Reach, then all Rest"]
   - [Survival, lets everyone sleep for an hour in the soft flowers, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Long green pool, Stone dog walk]

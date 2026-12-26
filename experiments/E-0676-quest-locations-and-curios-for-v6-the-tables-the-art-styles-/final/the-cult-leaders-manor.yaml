@@ -70,7 +70,7 @@ curios:
   concept: A big bronze bust of a bearded man on a column, a gold coin stuck in the little locked door in its chest.
   kind: thing
   skills:
-  - [Roguery, picks the lock with a bent wire, Work]
+  - [Roguery, picks the lock with a bent wire, Reach]
   - [Mining, "drills through the lock, as through hard rock", Work]
   holds: [gold]
   rooms: ["Leader's dressing room", Secret library door]
@@ -126,7 +126,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, sews a wig of yellow wool in no time and swaps the two, Work]
-  - [Roguery, puts a wig of yellow wool in its place in one quick move, Work]
+  - [Roguery, puts a wig of yellow wool in its place in one quick move, Reach]
   holds: [valuable item]
   rooms: ["Leader's dressing room", Blue salon]
   after: A wig of yellow wool sits on the wooden head in its place.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, pours cream over it and gives everyone a big slice, "Work, then all Rest"]
-  - [Doctor, stirs strengthening drops into the cream and makes everyone eat, "Work, then all Rest"]
+  - [Doctor, stirs strengthening drops into the cream and makes everyone eat, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Candlelit dining room, Lily pond]
   after: Only the two feet of the pudding are left on the silver dish.
@@ -152,7 +152,7 @@ curios:
   concept: A small golden table with a crystal jug of poisoned wine boiling over, its thick green fumes pouring right across the way.
   kind: thing
   skills:
-  - [Doctor, holds a wet cloth to the nose and pours the wine away, Work]
+  - [Doctor, holds a wet cloth to the nose and pours the wine away, Reach]
   - [Alchemy, makes the poison harmless with a white powder and pours the wine away, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Candlelit dining room, Blue salon, Lily pond]

@@ -124,7 +124,7 @@ curios:
   concept: A lady's small white writing desk, its locked drawer so full of jewels that pearl necklaces hang out of the gap.
   kind: thing
   skills:
-  - [Roguery, picks the lock with a hairpin, Work]
+  - [Roguery, picks the lock with a hairpin, Reach]
   - [Smithing, takes the little lock apart, Work]
   holds: [valuable item]
   rooms: [Ruined library, Broken attic]
@@ -134,7 +134,7 @@ curios:
   concept: A little glasshouse on a stone base, as high as a person's chest, full of fresh green healing herbs.
   kind: thing
   skills:
-  - [Doctor, lays the right leaves on everyone's wounds, "Work, then all Rest"]
+  - [Doctor, lays the right leaves on everyone's wounds, "Reach, then all Rest"]
   - [Nature, picks the herbs and brews a strong tea for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Dead rose garden, Roofless staircase hall]

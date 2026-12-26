@@ -77,7 +77,7 @@ curios:
   concept: A crooked tower of loose black blocks, twice as high as a person, with a small locked box stuck in its middle.
   kind: thing
   skills:
-  - [Roguery, draws the box out with such a steady hand that nothing falls, Work]
+  - [Roguery, draws the box out with such a steady hand that nothing falls, Reach]
   - [Crafting, props the blocks up and slides the box out, Work]
   holds: [loot box]
   rooms: [Street of leaning towers, Hall of leaning pillars]
@@ -86,7 +86,7 @@ curios:
   concept: A frightened, worn-out dragonkin woman in explorer's clothes, sitting on her pack and propping her eyes open with two matches.
   kind: person
   skills:
-  - [Doctor, "gives her drops for a short, deep sleep without any dreams", Work]
+  - [Doctor, "gives her drops for a short, deep sleep without any dreams", Reach]
   - [Leadership, lets her sleep for an hour and keeps watch over her, Talk]
   holds: [recruit]
   rooms: [Edge of the crack, Giant stairs]
@@ -160,7 +160,7 @@ curios:
   concept: A woman in explorer's clothes with glowing green eyes, reading aloud from a stone tablet, out of which monstrous feelers are already creeping.
   kind: person
   skills:
-  - [Doctor, holds smelling salts under her nose until she wakes up, Work]
+  - [Doctor, holds smelling salts under her nose until she wakes up, Reach]
   - [Leadership, "calls her back with a firm voice, again and again, until she wakes up", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Rune hall, Hall of round doors, "Explorers' camp"]

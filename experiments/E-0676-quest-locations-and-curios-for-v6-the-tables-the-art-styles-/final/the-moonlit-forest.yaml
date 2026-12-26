@@ -67,7 +67,7 @@ curios:
   concept: A white fox in a red coat behind a small table with three cups and a heap of gold, asking where the pea is.
   kind: person
   skills:
-  - [Roguery, knows the trick and pulls the pea out of its sleeve, Work]
+  - [Roguery, knows the trick and pulls the pea out of its sleeve, Reach]
   - [Negotiation, "bets that there is no pea at all, and is right", Talk]
   holds: [gold]
   rooms: [Edge of the night, Road of black stripes]
@@ -170,7 +170,7 @@ curios:
   kind: person
   skills:
   - [Magic, "pulls a dark cloud over his head, and without the moon he turns back", Attack]
-  - [Doctor, "gives him bitter drops, and he turns back", Work]
+  - [Doctor, "gives him bitter drops, and he turns back", Reach]
   holds: ["danger: one injury"]
   rooms: ["Werewolf's bedroom", Moon-scraped treetops]
   after: A friendly, embarrassed man in rags sits between the two posts and waves, the chains lying loose around him.

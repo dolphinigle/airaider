@@ -87,7 +87,7 @@ curios:
   concept: A big bronze bell standing upside down in a wooden frame, filled to the edge with the gold coins of pilgrims.
   kind: thing
   skills:
-  - [Roguery, takes the coins out one by one without a single clink, Work]
+  - [Roguery, takes the coins out one by one without a single clink, Reach]
   - [Tailoring, slips a cloth bag into the bell and lifts the coins out silently, Work]
   holds: [gold]
   rooms: [Two-storey temple gate, Stair of small bells]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "strokes its edge with a wooden stick, and the holy hum heals everyone", "Work, then all Rest"]
-  - [Doctor, lets everyone lean against it until the hum has loosened every pain, "Work, then all Rest"]
+  - [Doctor, lets everyone lean against it until the hum has loosened every pain, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Silent prayer hall, Walkway of bells]
   after: The bowl is silent and its light is gone.

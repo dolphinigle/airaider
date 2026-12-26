@@ -67,7 +67,7 @@ curios:
   concept: A fat jug-shaped plant, green in the face and bent with stomach ache, gold coins dribbling out of its mouth.
   kind: thing
   skills:
-  - [Doctor, "gives it stomach drops, and it spits out all the coins", Work]
+  - [Doctor, "gives it stomach drops, and it spits out all the coins", Reach]
   - [Athletics, squeezes its round belly until the last coin is out, Work]
   holds: [gold]
   rooms: [Jug plant grove, Eaten caravan]
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, knows the fresh ones by their colour and gives everyone one, "Work, then all Rest"]
-  - [Doctor, gives everyone the right number of drops, "Work, then all Rest"]
+  - [Doctor, gives everyone the right number of drops, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Old caravan inn, Eaten caravan]
   after: The saddlebags hang open and empty.

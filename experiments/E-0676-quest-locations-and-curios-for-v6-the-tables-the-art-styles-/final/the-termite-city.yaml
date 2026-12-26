@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "turns them in butter with a little salt and serves everyone", "Work, then all Rest"]
-  - [Doctor, "adds the right herbs, serves everyone and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "adds the right herbs, serves everyone and binds their wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Chewed townhouse, Inside a termite tower]
   after: "The pan is empty, the coals are grey, and dirty clay plates lie around it."

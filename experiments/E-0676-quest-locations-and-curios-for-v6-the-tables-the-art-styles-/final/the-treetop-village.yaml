@@ -68,7 +68,7 @@ curios:
   concept: A small lift frame with a rope over its wheel, an empty basket on one end and a net full of gold on the other.
   kind: thing
   skills:
-  - [Roguery, swaps the gold for stones so quickly that the basket does not even move, Work]
+  - [Roguery, swaps the gold for stones so quickly that the basket does not even move, Reach]
   - [Mining, judges the weight and fills the net with just as much stone, Work]
   holds: [gold]
   rooms: [Basket lift landing, Lookout above the leaves]
@@ -132,7 +132,7 @@ curios:
   concept: "A round bed like a big bird's nest on four wooden legs, full of soft pillows and blankets."
   kind: thing
   skills:
-  - [Doctor, lets everyone lie down and binds their wounds, "Work, then all Rest"]
+  - [Doctor, lets everyone lie down and binds their wounds, "Reach, then all Rest"]
   - [Nature, fills it with sweet healing herbs and lets everyone rest in it, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Treetop market, Round tree houses]
@@ -141,7 +141,7 @@ curios:
   concept: Two half-plucked geese, angrily pulling their own white feathers back out of a barrel of the elf wardens' arrows, half of them already bare.
   kind: animal
   skills:
-  - [Roguery, "tips the arrows out in front of them, quietly, so that they reach every one", Work]
+  - [Roguery, "tips the arrows out in front of them, quietly, so that they reach every one", Reach]
   - [Alchemy, "pours in a brew that eats the glue, and the feathers come out by themselves", Work]
   holds: [next fight easier]
   rooms: ["Bow maker's house", Owl post room]

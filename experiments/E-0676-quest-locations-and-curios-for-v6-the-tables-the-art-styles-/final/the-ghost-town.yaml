@@ -68,7 +68,7 @@ curios:
   concept: A skeleton in a striped waistcoat at a small card table, hugging the whole pile of gold coins with both arms.
   kind: thing
   skills:
-  - [Roguery, "slides the coins out from under his elbows, one by one", Work]
+  - [Roguery, "slides the coins out from under his elbows, one by one", Reach]
   - [Spirit, "tells the dead man that he has won, and his arms let go", Work]
   holds: [gold]
   rooms: [Gambling saloon, Sandy bedroom floor, Empty town bank]
@@ -87,7 +87,7 @@ curios:
   concept: A sunburnt woman in a striped poncho and straw hat, sitting barefoot on a keg with a wanted paper and very sore feet.
   kind: person
   skills:
-  - [Doctor, puts a cool ointment on her feet and bandages them, Work]
+  - [Doctor, puts a cool ointment on her feet and bandages them, Reach]
   - [Negotiation, offers her more money than the wanted paper does, Talk]
   holds: [recruit]
   rooms: [Cracked mud road, "Sheriff's office", Sandy bedroom floor]

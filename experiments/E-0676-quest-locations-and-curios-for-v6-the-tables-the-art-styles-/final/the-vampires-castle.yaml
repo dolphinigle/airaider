@@ -69,7 +69,7 @@ curios:
   concept: A big black treasure chest with golden bands and a silver lock shaped like a bat with a riddle on it.
   kind: thing
   skills:
-  - [Roguery, picks the lock, Work]
+  - [Roguery, picks the lock, Reach]
   - [Lore, solves the riddle and presses the right wing, Work]
   holds: [gold]
   rooms: [Organ room, Spiral stair tower]
@@ -134,7 +134,7 @@ curios:
   concept: A huge soft guest bed with black curtains, red blankets and a mountain of pillows.
   kind: thing
   skills:
-  - [Doctor, binds everyone's wounds and sends them all to bed, "Work, then all Rest"]
+  - [Doctor, binds everyone's wounds and sends them all to bed, "Reach, then all Rest"]
   - [Artistry, reads a very boring story aloud until everyone has slept well, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Fireside drawing room, Organ room]

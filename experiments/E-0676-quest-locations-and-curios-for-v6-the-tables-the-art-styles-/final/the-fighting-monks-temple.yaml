@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Nature, digs the root out without breaking one of its fine hairs, Work]
-  - [Doctor, knows how to lift out this strongest of all medicines whole, Work]
+  - [Doctor, knows how to lift out this strongest of all medicines whole, Reach]
   holds: [material]
   rooms: ["Water carriers' spring", "Monks' waterfall"]
   after: Only a deep hole is left in the earth of the tub.
@@ -133,7 +133,7 @@ curios:
   concept: A big clay pot with a roaring tiger painted on it, full to the edge with red ointment.
   kind: thing
   skills:
-  - [Doctor, "rubs the ointment into everyone's wounds and sore muscles", "Work, then all Rest"]
+  - [Doctor, "rubs the ointment into everyone's wounds and sore muscles", "Reach, then all Rest"]
   - [Alchemy, "warms it until it works twice as well, and everyone rubs it in", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Iron hand room, "Monks' waterfall"]
@@ -153,7 +153,7 @@ curios:
   kind: person
   skills:
   - [Cooking, brings him a bowl of hot noodle soup, Work]
-  - [Doctor, bandages his sore hands and gives him a bowl of strong broth, Work]
+  - [Doctor, bandages his sore hands and gives him a bowl of strong broth, Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Field of posts, "Monks' waterfall", Wall of fist holes]
   after: He sits there smiling beside his broken slabs, a steaming bowl in his hands.

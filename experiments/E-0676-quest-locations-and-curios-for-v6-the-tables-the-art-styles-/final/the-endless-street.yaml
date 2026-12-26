@@ -132,7 +132,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "scratches its chin, and everyone rests against its warm fur", Work]
-  - [Doctor, "knows that purring heals, and lets everyone lie down against it", Work]
+  - [Doctor, "knows that purring heals, and lets everyone lie down against it", Reach]
   holds: [heals the squad]
   rooms: [Corridor of front doors, Green lamp tavern]
   after: "The cat lies on its back on the cushions, smiling, with all four paws in the air."
@@ -160,7 +160,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, "paints beards and big noses on all the faces, until nobody can recognise them", Work]
-  - [Roguery, "turns everyone into somebody else with black ink, beards and big noses", Work]
+  - [Roguery, "turns everyone into somebody else with black ink, beards and big noses", Reach]
   holds: ["danger: next fight harder"]
   rooms: [Crooked lamp street, Office of the dead]
   after: "All the faces on the posters have thick black beards and big noses, and the town crier scratches his head, his trumpet lowered."

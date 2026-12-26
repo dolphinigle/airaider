@@ -74,7 +74,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, whispers to the crab with the red ribbon until it runs like the wind, Talk]
-  - [Roguery, "rubs a little fish oil on the finish line, just for the crab with the red ribbon", Work]
+  - [Roguery, "rubs a little fish oil on the finish line, just for the crab with the red ribbon", Reach]
   holds: [gold]
   rooms: ["Captains' tavern", Harbour fish hall]
   after: The crab with the red ribbon sits beyond the finish line with both claws up, and the bowl is empty.
@@ -129,8 +129,8 @@ curios:
   concept: A fat cod on a marble block, with a gold watch chain hanging out of its mouth and a ticking in its belly.
   kind: thing
   skills:
-  - [Doctor, "presses its belly in the right place, and the watch slides out", Work]
-  - [Roguery, "draws the watch out by its chain, as gently as from a pocket", Work]
+  - [Doctor, "presses its belly in the right place, and the watch slides out", Reach]
+  - [Roguery, "draws the watch out by its chain, as gently as from a pocket", Reach]
   holds: [valuable item]
   rooms: [Harbour fish hall, Customs house]
   after: The cod lies on its block with its mouth open, thin and silent, and the chain is gone.
@@ -138,7 +138,7 @@ curios:
   concept: A small barrel of yellow cod liver oil on a stool, with one very big spoon hanging from it on a string.
   kind: thing
   skills:
-  - [Doctor, gives everyone a spoonful and holds their noses, "Work, then all Rest"]
+  - [Doctor, gives everyone a spoonful and holds their noses, "Reach, then all Rest"]
   - [Alchemy, "mixes it with peppermint, so that everyone can bear to drink it", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Ship supplies shop, "Tattooist's shop"]

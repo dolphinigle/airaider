@@ -68,7 +68,7 @@ curios:
   concept: An iron donation box on a pillar, so full that gold coins stick out of its slot, an iron hand on top held out.
   kind: thing
   skills:
-  - [Roguery, picks the little lock on its front, Work]
+  - [Roguery, picks the little lock on its front, Reach]
   - [Smithing, breaks the little lock on its front with a chisel, Work]
   holds: [gold]
   rooms: ["Pilgrims' inn street", Stair between the walls]
@@ -171,7 +171,7 @@ curios:
   concept: "A sleepy monk with half-closed eyes, clapping a heavy brass candle snuffer on a long pole over the head of everybody who passes."
   kind: person
   skills:
-  - [Doctor, wakes him with smelling salts, Work]
+  - [Doctor, wakes him with smelling salts, Reach]
   - [Alchemy, mixes him a strong waking drink, Work]
   holds: ["danger: one injury"]
   rooms: [Crypt of thick pillars, Starry chapel]

@@ -71,7 +71,7 @@ curios:
   kind: person
   skills:
   - [Alchemy, swallows a powder against drunkenness first and wins, Work]
-  - [Roguery, pours every mug secretly into a boot and wins, Work]
+  - [Roguery, pours every mug secretly into a boot and wins, Reach]
   holds: [gold]
   rooms: ["Minstrels' room", "Servants' hall"]
   after: He snores with his cheek on the table, the mugs are empty and the purse is gone.
@@ -133,7 +133,7 @@ curios:
   concept: A soft red armchair with a golden foot bath in front of it, full of hot steaming water.
   kind: thing
   skills:
-  - [Doctor, "stirs in salts and cares for everyone's feet and wounds", "Work, then all Rest"]
+  - [Doctor, "stirs in salts and cares for everyone's feet and wounds", "Reach, then all Rest"]
   - [Nature, "throws in healing herbs, and everyone has a foot bath", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["King's bath", "Queen's grey bedroom"]

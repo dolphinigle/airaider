@@ -135,7 +135,7 @@ curios:
   concept: A dragonkin healer in a long silk robe, kneeling at a low tray of little jars and white bandages, beckoning everybody to sit down.
   kind: person
   skills:
-  - [Doctor, "shows him the squad's wounds, and the two healers treat them together", Work]
+  - [Doctor, "shows him the squad's wounds, and the two healers treat them together", Reach]
   - [Lore, speaks a little of his language and asks for his help, Talk]
   holds: [heals the squad]
   rooms: [Chamber of seven portals, "Gatekeepers' hut"]
@@ -172,7 +172,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, "holds out a big open padlock, and the key goes in", Work]
-  - [Roguery, lures it into a big old padlock, Work]
+  - [Roguery, lures it into a big old padlock, Reach]
   holds: ["danger: one injury"]
   rooms: [Jungle gate, Waterfall gate]
   after: It sticks in a big old padlock on the ground and does not move.

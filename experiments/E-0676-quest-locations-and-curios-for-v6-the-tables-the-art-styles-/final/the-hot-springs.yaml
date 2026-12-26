@@ -134,7 +134,7 @@ curios:
   concept: An old rowing boat on two blocks, filled to the edge with steaming blue spring water, clean towels over its side.
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds in the hot water and wraps them in towels", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds in the hot water and wraps them in towels", "Reach, then all Rest"]
   - [Nature, stirs in healing herbs and lets everyone soak, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blue hot spring, Row of sweat huts]
@@ -171,7 +171,7 @@ curios:
   concept: A steaming, red-faced man in a towel in the middle of the path, whipping everybody who passes with a thick bundle of birch twigs.
   kind: person
   skills:
-  - [Doctor, "explains that his own back needs it most, and shows him how gently it is done", Work]
+  - [Doctor, "explains that his own back needs it most, and shows him how gently it is done", Reach]
   - [Melee, takes the twigs from him and gives his own back a good beating with them, Attack]
   holds: ["danger: one injury"]
   rooms: [Row of sweat huts, Cold plunge pond, Warm stream valley]

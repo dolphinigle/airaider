@@ -160,7 +160,7 @@ curios:
   kind: person
   skills:
   - [Leadership, talks to it calmly until it has found its courage, Talk]
-  - [Doctor, gives it drops against its fear of the river, Work]
+  - [Doctor, gives it drops against its fear of the river, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Boat graveyard, Half a bridge]
   after: It stands beside the post with its chin up and one bony thumb raised, and the bell hangs still.
@@ -179,7 +179,7 @@ curios:
   kind: person
   skills:
   - [Smithing, hammers a brass button into a shining coin for him, Work]
-  - [Roguery, pulls a coin out of his own hood and pays him with it, Work]
+  - [Roguery, pulls a coin out of his own hood and pays him with it, Reach]
   holds: ["danger: the quest ends"]
   rooms: [Old ferry pier, White willow wood, Half a bridge]
   after: He stands aside with his oar upright, his bony hand closed around a coin.

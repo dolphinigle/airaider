@@ -68,7 +68,7 @@ curios:
   concept: A crude iron chest on four little wheels, so full that gold coins stick out under its spiked lid, with a huge padlock.
   kind: thing
   skills:
-  - [Roguery, picks the big padlock, Work]
+  - [Roguery, picks the big padlock, Reach]
   - [Ranged, shoots the padlock off, Attack]
   holds: [gold]
   rooms: [Inside a war wagon, Kitchen wagon, Robbed caravan camp]
@@ -132,7 +132,7 @@ curios:
   concept: An open trunk with a painted red paw on it, full of bandages as wide as bed sheets and jars as big as buckets.
   kind: thing
   skills:
-  - [Doctor, "uses very small amounts of it on everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "uses very small amounts of it on everyone's wounds", "Reach, then all Rest"]
   - [Tailoring, "cuts the giant bandages to size and binds everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Beast feeding place, Inside a war wagon, Kitchen wagon]
@@ -141,7 +141,7 @@ curios:
   concept: An orcs' war chariot with long blades on its two wheels, its driver fast asleep on the seat, a beer mug in his hand.
   kind: thing
   skills:
-  - [Roguery, secretly pulls the pins out of both wheels, Work]
+  - [Roguery, secretly pulls the pins out of both wheels, Reach]
   - [Smithing, "knocks the iron axle through, and the wheels fall off", Work]
   holds: [next fight easier]
   rooms: [Giant wheel yard, Ring of spiked wagons]

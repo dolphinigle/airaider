@@ -87,7 +87,7 @@ curios:
   concept: A wide stone bowl resting on the backs of three small stone foxes, heaped with old green coins and shining gold ones.
   kind: thing
   skills:
-  - [Roguery, "picks out the gold so softly that no spirit notices", Work]
+  - [Roguery, "picks out the gold so softly that no spirit notices", Reach]
   - [Cooking, "leaves sweet bean cakes as a fair exchange, as the custom allows", Work]
   holds: [gold]
   rooms: [Foot of the mossy stair, Hidden fox shrine]
@@ -154,7 +154,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, pulls all the nails out with pliers, Work]
-  - [Doctor, "draws the nails out gently, like splinters, and the curse ends", Work]
+  - [Doctor, "draws the nails out gently, like splinters, and the curse ends", Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Store of broken gods, Old dance stage]
   after: The doll sits against its post, clean and yellow, without one nail, a heap of rusty nails beside it.

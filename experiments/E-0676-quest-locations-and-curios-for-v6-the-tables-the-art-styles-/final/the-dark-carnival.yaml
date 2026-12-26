@@ -145,7 +145,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "stitches the blankets into one big warm bed, and everyone takes a nap in the net", "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and sends them all to sleep in the net", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and sends them all to sleep in the net", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Rope walkers' clearing", Black circus wagons, Circus stable tent]
   after: The net sags low in the middle, and the crumpled blankets hang over its edge.

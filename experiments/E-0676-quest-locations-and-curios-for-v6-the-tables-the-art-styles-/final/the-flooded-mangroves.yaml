@@ -69,7 +69,7 @@ curios:
   concept: The merfolk chief's fat old pet crocodile, in a collar of shells, grinning broadly with a mouth full of gold teeth.
   kind: animal
   skills:
-  - [Doctor, "pulls the loose gold teeth, as gently as a good dentist", Work]
+  - [Doctor, "pulls the loose gold teeth, as gently as a good dentist", Reach]
   - [Animal Handling, props its jaws open with a stick and picks out the loose gold teeth, Work]
   holds: [gold]
   rooms: [Low-tide mud flat, Dark lily creek]
@@ -133,7 +133,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, "agrees on a fair price, and she treats everyone's wounds", Talk]
-  - [Doctor, "binds everyone's wounds together with her, with her fresh herbs", Work]
+  - [Doctor, "binds everyone's wounds together with her, with her fresh herbs", Reach]
   holds: [heals the squad]
   rooms: ["Palm weavers' platform", Vegetable rafts]
   after: She sits between her empty baskets and waves with green hands.

@@ -77,7 +77,7 @@ curios:
   concept: A painted wooden goat on a wide stand, a small box squeezed in between its two curled horns.
   kind: thing
   skills:
-  - [Roguery, eases the horns apart with a thin iron bar, Work]
+  - [Roguery, eases the horns apart with a thin iron bar, Reach]
   - [Melee, knocks the horns apart with one blow, Attack]
   holds: [loot box]
   rooms: [Blanket ledge, "Herders' path"]
@@ -133,7 +133,7 @@ curios:
   concept: A wide wooden tub heaped with warm, steaming mountain hay full of blue and yellow flowers.
   kind: thing
   skills:
-  - [Doctor, packs everyone into the warm hay up to the neck, "Work, then all Rest"]
+  - [Doctor, packs everyone into the warm hay up to the neck, "Reach, then all Rest"]
   - [Nature, adds the right mountain flowers and lets everyone lie in the hay, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Goat pens, Round stone huts]

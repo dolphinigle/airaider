@@ -67,7 +67,7 @@ curios:
   concept: A glass model of the tower, as high as a person, half full of gold coins to show how much money is missing.
   kind: thing
   skills:
-  - [Roguery, picks the tiny lock of the door at its bottom, Work]
+  - [Roguery, picks the tiny lock of the door at its bottom, Reach]
   - [Crafting, takes the little door at its bottom off its hinges, Work]
   holds: [gold]
   rooms: [Foot of the tower, "Architects' hall"]
@@ -169,7 +169,7 @@ curios:
   kind: person
   skills:
   - [Spirit, steadies him with a holy light, Attack]
-  - [Doctor, cures his dizziness with smelling salts, Work]
+  - [Doctor, cures his dizziness with smelling salts, Reach]
   holds: ["danger: one injury"]
   rooms: [Road of white blocks, "Builders' tent town"]
   after: He sits on a stone block with the stilts beside him and smiles in relief.

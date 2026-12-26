@@ -79,7 +79,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, pulls the nails out with long pincers, Work]
-  - [Roguery, knows such hiding places and presses the secret catch, Work]
+  - [Roguery, knows such hiding places and presses the secret catch, Reach]
   holds: [loot box]
   rooms: [Upside-down kitchen, Stairs across the ceiling]
   after: The table still lies there with its legs in the air, a pale square where the box was.
@@ -87,7 +87,7 @@ curios:
   concept: A dragonkin man in explorer's clothes sitting on the ground and clinging to a big anvil, terrified that he will fall up.
   kind: person
   skills:
-  - [Doctor, gives him ginger drops for his dizziness, Work]
+  - [Doctor, gives him ginger drops for his dizziness, Reach]
   - [Lore, explains to him slowly which way is down, Talk]
   holds: [recruit]
   rooms: [Upside-down gatehouse, Stairs across the ceiling]
@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Smithing, offers to help him and bolts every joint tight, Work]
-  - [Roguery, plays his squire and locks all the buckles behind his back, Work]
+  - [Roguery, plays his squire and locks all the buckles behind his back, Reach]
   holds: [captive]
   rooms: [Armour hall overhead, Upside-down bedroom]
   after: He stands in the closed armour as stiff as a statue, his iron gloves chained together and his angry face in the open helmet.
@@ -124,7 +124,7 @@ curios:
   concept: A black velvet bust with a diamond necklace that stands straight up in the air, pulling towards the ceiling.
   kind: thing
   skills:
-  - [Roguery, opens the clasp and catches the necklace before it flies off, Work]
+  - [Roguery, opens the clasp and catches the necklace before it flies off, Reach]
   - [Tailoring, "sews little lead weights to it, until it hangs down as it should", Work]
   holds: [valuable item]
   rooms: [Garden overhead, Upside-down chapel]

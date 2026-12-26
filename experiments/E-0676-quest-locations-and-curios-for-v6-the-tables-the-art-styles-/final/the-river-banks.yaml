@@ -78,7 +78,7 @@ curios:
   concept: An old rowing boat on two blocks, full of brown water and fat black leeches, a small locked box sticking half out of it.
   kind: thing
   skills:
-  - [Doctor, "collects the leeches in a jar, for good medicine, and drains the boat", Work]
+  - [Doctor, "collects the leeches in a jar, for good medicine, and drains the boat", Reach]
   - [Survival, "pulls the plug, and the water runs out with all the leeches", Work]
   holds: [loot box]
   rooms: [Flattened reeds, Drowned trees]
@@ -125,7 +125,7 @@ curios:
   kind: animal
   skills:
   - [Artistry, juggles with pebbles until it wants to swap, Work]
-  - [Roguery, swaps the pearl for a pebble with a quick hand, Work]
+  - [Roguery, swaps the pearl for a pebble with a quick hand, Reach]
   holds: [valuable item]
   rooms: [Rapids, Fish bone beach]
   after: It sits there turning a round grey pebble in its paws, just as happy.
@@ -133,7 +133,7 @@ curios:
   concept: A high, wide heap of soft wood shavings, left over from the beavers' work, with a fisherman's blanket on it.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and lets them sleep an hour in it", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and lets them sleep an hour in it", "Reach, then all Rest"]
   - [Survival, "digs everyone a warm hollow in the shavings, out of the wind", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Fishermen's huts", Gnawed trees]

@@ -86,7 +86,7 @@ curios:
   concept: A handsome human man with torn sleeves and bite marks on his arms, sitting exhausted on an upturned meat bucket.
   kind: person
   skills:
-  - [Doctor, cleans and bandages his arms, Work]
+  - [Doctor, cleans and bandages his arms, Reach]
   - [Leadership, promises him comrades who do not bite, Talk]
   holds: [recruit]
   rooms: [Meat hook cave, Row of beast gates]
@@ -135,7 +135,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "scratches its ears and lets it lick everyone's wounds", Work]
-  - [Doctor, "holds everyone's wounds up to its tongue, one after the other", Work]
+  - [Doctor, "holds everyone's wounds up to its tongue, one after the other", Reach]
   holds: [heals the squad]
   rooms: [Beast washing cave, Row of beast gates]
   after: It lies there smiling with its long blue tongue rolled in, pleased with itself.

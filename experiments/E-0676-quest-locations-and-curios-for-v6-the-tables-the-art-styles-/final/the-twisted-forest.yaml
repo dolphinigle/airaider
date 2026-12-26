@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, loosens the knot like a tangled thread and pulls the bracelet out, Work]
-  - [Roguery, rubs the bracelet with soft soap and slips it out of the knot, Work]
+  - [Roguery, rubs the bracelet with soft soap and slips it out of the knot, Reach]
   holds: [valuable item]
   rooms: [Cave under the roots, "Prophets' camp", Bog of floating lights]
   after: The little tree stands there with an empty knot.
@@ -161,7 +161,7 @@ curios:
   kind: thing
   skills:
   - [Magic, puts it to sleep with a spell, Attack]
-  - [Doctor, lays cool wet cloths on the tired eye until it falls shut, Work]
+  - [Doctor, lays cool wet cloths on the tired eye until it falls shut, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Knotted tree path, "Prophets' camp", Chapel in a tree]
   after: Its thick lids are shut, and nothing glows any more.

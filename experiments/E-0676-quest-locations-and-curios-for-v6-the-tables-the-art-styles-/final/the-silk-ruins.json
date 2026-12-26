@@ -285,7 +285,7 @@
     "before": "A sturdy, dark wooden rack with two shelves, three tall, slim, reddish clay wine jars with two handles on each, dusty and painted with bands of white leaves, every mouth closed with a thick round seal of red wax with a stamped flower.",
     "after": "The same wooden rack, empty, with one broken red wax seal lying in front of it."
    },
-   "height": null
+   "height": 1.2
   },
   {
    "name": "Lamp holder",
@@ -295,7 +295,7 @@
     [
      "Roguery",
      "swaps the lamp for a candle, and he does not even blink",
-     "Work"
+     "Reach"
     ],
     [
      "Leadership",
@@ -320,7 +320,7 @@
     [
      "Doctor",
      "washes everyone's wounds and lets each one lie down for a while",
-     "Work, then all Rest"
+     "Reach, then all Rest"
     ],
     [
      "Survival",

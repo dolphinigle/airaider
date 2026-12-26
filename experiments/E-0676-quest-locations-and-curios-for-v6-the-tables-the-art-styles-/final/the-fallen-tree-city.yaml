@@ -78,7 +78,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "knows the old city, and presses the right little window to open the gate", Work]
-  - [Roguery, picks the tiny lock of the gate, Work]
+  - [Roguery, picks the tiny lock of the gate, Reach]
   holds: [loot box]
   rooms: [Year-ring library, Hollow tree street]
   after: The little gate in the model stands open, with nothing behind it.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "calms the bees with smoke, and everyone eats their fill of honey", "Work, then all Rest"]
-  - [Doctor, "mixes the honey with herbs and spreads it on everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "mixes the honey with herbs and spreads it on everyone's wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Root gate, Mossy trunk top]
   after: The hands of the wooden lady are scraped clean of honey, and a few bees sit quietly on her shoulders.
@@ -142,7 +142,7 @@ curios:
   concept: A rack of the elf wardens' wooden bows, fat white woodworms crawling out of a barrel beside it and gnawing the first bow to crumbs.
   kind: thing
   skills:
-  - [Roguery, shakes the whole barrel of worms over the bows, Work]
+  - [Roguery, shakes the whole barrel of worms over the bows, Reach]
   - [Alchemy, brushes the bows with a syrup that makes the worms ravenous, Work]
   holds: [next fight easier]
   rooms: [Woodworm tunnel, Rotting trunk end]

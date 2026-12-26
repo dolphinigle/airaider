@@ -82,7 +82,7 @@ curios:
   kind: thing
   skills:
   - [Survival, hooks the box at the first cast of the little rod, Work]
-  - [Roguery, hooks the box with a bent nail and a very innocent face, Work]
+  - [Roguery, hooks the box with a bent nail and a very innocent face, Reach]
   holds: [loot box]
   rooms: [Boat market, Street under the sails]
   after: The wooden fish float around an empty spot in the middle of the tub.
@@ -129,7 +129,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, sets two fried prawns in cream in their place, Work]
-  - [Roguery, swaps them for two fried prawns in one quick move, Work]
+  - [Roguery, swaps them for two fried prawns in one quick move, Reach]
   holds: [valuable item]
   rooms: [Wedding boat, "Map maker's shop"]
   after: Two pink prawns dance on top of the cake in their place.
@@ -156,7 +156,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, swears that both their fish are the biggest, Talk]
-  - [Doctor, cools their red cheeks with wet cloths until they make peace, Work]
+  - [Doctor, cools their red cheeks with wet cloths until they make peace, Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Boat market, Barrel tavern]
   after: The two women sit side by side and laugh, their big fish on the ground.

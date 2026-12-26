@@ -87,7 +87,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells him that the company has a forge and needs a smith, Talk]
-  - [Doctor, "treats his burned hand, and hears that he needs work", Work]
+  - [Doctor, "treats his burned hand, and hears that he needs work", Reach]
   holds: [recruit]
   rooms: [Rusty quench gully, Slag road]
   after: He stands between the shafts of the handcart, ready to go, with a wide toothy smile.
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, praises him until he puts on a fourth one and falls over, Talk]
-  - [Roguery, "secretly buckles all three suits together, and he falls over", Work]
+  - [Roguery, "secretly buckles all three suits together, and he falls over", Reach]
   holds: ["danger: next fight harder"]
   rooms: [Weapon chutes, Slag road]
   after: He lies on his back like a beetle under all his heavy armour and cannot get up, his axes scattered around him.

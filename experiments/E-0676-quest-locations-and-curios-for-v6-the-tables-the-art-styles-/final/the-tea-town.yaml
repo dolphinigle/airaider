@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Nature, "finds a much bigger cricket under a stone, and it wins", Work]
-  - [Doctor, "slips a drop of sleeping medicine into his cricket's water", Work]
+  - [Doctor, "slips a drop of sleeping medicine into his cricket's water", Reach]
   holds: [loot box]
   rooms: [Open teahouse, Steaming back lane]
   after: He shrugs with empty hands, his cricket lies on its back in the cage, and the box is gone.
@@ -134,7 +134,7 @@ curios:
   concept: A tall medicine cabinet with a hundred little drawers, dried roots and herbs sticking out of them.
   kind: thing
   skills:
-  - [Doctor, "finds the right herbs for everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "finds the right herbs for everyone's wounds", "Reach, then all Rest"]
   - [Alchemy, mixes a strong healing drink out of twelve drawers, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Tea roasting room, Tea market]
@@ -179,7 +179,7 @@ curios:
   concept: A red wooden gate with a little tiled roof, held shut by a big brass lock shaped like a fish.
   kind: thing
   skills:
-  - [Roguery, "picks the lock in the fish's mouth", Work]
+  - [Roguery, "picks the lock in the fish's mouth", Reach]
   - [Smithing, cuts through the brass fish with a file, Work]
   holds: ["danger: the quest ends"]
   rooms: [Narrow stair street, Steaming back lane, Tea bush terraces]

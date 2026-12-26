@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "warms everyone up under the furs, close together", "Work, then all Rest"]
-  - [Doctor, "rubs everyone's frozen fingers warm and bandages their wounds", "Work, then all Rest"]
+  - [Doctor, "rubs everyone's frozen fingers warm and bandages their wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Bottom of the crevasse, Frost needle cave]
   after: The lamp inside has burned out, and the furs are pressed flat.

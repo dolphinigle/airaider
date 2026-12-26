@@ -90,7 +90,7 @@ curios:
   concept: A laughing lady in a black silk gown, splashing smoking green wine from a big jug at everybody who passes.
   kind: person
   skills:
-  - [Roguery, snatches the jug and hands her a glass of her own wine, Work]
+  - [Roguery, snatches the jug and hands her a glass of her own wine, Reach]
   - [Negotiation, drinks to her health so politely that she has to take a sip too, Talk]
   holds: ["danger: one injury"]
   rooms: [Glass room over the canal, Snail stair courtyard]
@@ -145,7 +145,7 @@ curios:
   concept: A silver stand with five layers of little cream cakes, pink, white and green, and a pot of hot chocolate beside it.
   kind: thing
   skills:
-  - [Doctor, tastes a cake and prescribes three of them for everyone, "Work, then all Rest"]
+  - [Doctor, tastes a cake and prescribes three of them for everyone, "Reach, then all Rest"]
   - [Nature, "stirs healing herbs into the chocolate, and everyone sits down and feasts", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Glass room over the canal, Palace roof terrace]

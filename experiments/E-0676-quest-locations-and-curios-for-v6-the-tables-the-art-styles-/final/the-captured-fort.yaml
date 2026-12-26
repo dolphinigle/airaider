@@ -131,7 +131,7 @@ curios:
   concept: An iron basket of glowing coals on three legs, with a stack of thick army blankets and a bench beside it.
   kind: thing
   skills:
-  - [Doctor, wraps everyone in warm blankets and binds their wounds, "Work, then all Rest"]
+  - [Doctor, wraps everyone in warm blankets and binds their wounds, "Reach, then all Rest"]
   - [Spirit, "blesses the fire, and its warmth closes everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Bedroom in the stables, Patched wall breach]
@@ -140,7 +140,7 @@ curios:
   concept: An orc drummer fast asleep against his war drum, which is as high as a person, with a red fist painted on its skin.
   kind: person
   skills:
-  - [Roguery, quietly slits the skin and tips the drum over his head, Work]
+  - [Roguery, quietly slits the skin and tips the drum over his head, Reach]
   - [Ranged, "shoots the wedge away, and the drum tips over right onto him", Attack]
   holds: [next fight easier]
   rooms: [Tent-filled courtyard, Smashed gatehouse]

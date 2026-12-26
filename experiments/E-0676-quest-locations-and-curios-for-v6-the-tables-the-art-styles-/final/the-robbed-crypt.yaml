@@ -68,7 +68,7 @@ curios:
   kind: thing
   skills:
   - [Survival, lifts the lid with a long stick from the side, Work]
-  - [Roguery, sets off the darts with a bent wire and opens the lid, Work]
+  - [Roguery, sets off the darts with a bent wire and opens the lid, Reach]
   holds: [gold]
   rooms: [Painted tomb, Sack chamber]
   after: The lid is open, the chest is empty, and the spent darts lie on the ground in front of it.
@@ -132,7 +132,7 @@ curios:
   concept: A small white marble fountain with a stone dove on top, clear water shining softly in its basin.
   kind: thing
   skills:
-  - [Doctor, washes everyone's wounds with the holy water, "Work, then all Rest"]
+  - [Doctor, washes everyone's wounds with the holy water, "Reach, then all Rest"]
   - [Nature, wakes the old spring again so that everyone can drink, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Robbers' chapel camp", Hall of stone coffins]

@@ -68,7 +68,7 @@ curios:
   concept: A big iron-bound treasure chest with a heavy lock, its lid so full that gold coins shine through the gap.
   kind: thing
   skills:
-  - [Roguery, picks the heavy lock with two bent wires, Work]
+  - [Roguery, picks the heavy lock with two bent wires, Reach]
   - [Smithing, knocks the lock off with hammer and chisel, Work]
   holds: [gold]
   rooms: [Robbed coach, Root cellar]
@@ -161,7 +161,7 @@ curios:
   concept: A robber woman standing on a barrel, swinging a big red lantern high above her head and waving the whole gang closer.
   kind: person
   skills:
-  - [Roguery, "gives the robbers' secret sign that all is well", Work]
+  - [Roguery, "gives the robbers' secret sign that all is well", Reach]
   - [Tailoring, "swaps her torn old coat for a warm mended one, if she goes to bed", Work]
   holds: ["danger: next fight harder"]
   rooms: [Tree houses, Treetop platform]

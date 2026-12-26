@@ -69,7 +69,7 @@ curios:
   concept: A black wooden frame hung with a long string of prayer beads, each bead a ball of gold as big as an apple.
   kind: thing
   skills:
-  - [Roguery, cuts the string and catches every bead without a sound, Work]
+  - [Roguery, cuts the string and catches every bead without a sound, Reach]
   - [Crafting, opens the clasp and lets the beads roll off, Work]
   holds: [gold]
   rooms: [Convent wall, Black cloister]
@@ -88,7 +88,7 @@ curios:
   kind: person
   skills:
   - [Smithing, cuts through the bolt of the stocks, Work]
-  - [Roguery, picks the lock of the stocks, Work]
+  - [Roguery, picks the lock of the stocks, Reach]
   holds: [recruit]
   rooms: [Locked cells, "Nuns' dining hall"]
   after: She stands behind the open stocks with her bag over her shoulder and her sleeves rolled up.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "calms the bees with smoke, and everyone eats their fill of honey", "Work, then all Rest"]
-  - [Doctor, "spreads honey on everyone's wounds, for it heals them", "Work, then all Rest"]
+  - [Doctor, "spreads honey on everyone's wounds, for it heals them", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Black herb garden, "Nuns' graveyard"]
   after: The hives are scraped clean of honey, with a few bees still sitting on them.

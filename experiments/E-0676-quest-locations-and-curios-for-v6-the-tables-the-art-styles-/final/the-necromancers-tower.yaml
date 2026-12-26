@@ -79,7 +79,7 @@ curios:
   concept: "A neat pyramid of skulls, as high as a person, with a small iron box in its very middle."
   kind: thing
   skills:
-  - [Roguery, takes skull after skull out so carefully that nothing falls, Work]
+  - [Roguery, takes skull after skull out so carefully that nothing falls, Reach]
   - [Magic, holds the skulls in the air and takes the box out, Attack]
   holds: [loot box]
   rooms: ["Zombies' dining hall", Black winding stairs]
@@ -125,7 +125,7 @@ curios:
   concept: "A zombie standing stiff as a coat stand, the necromancer's cloak over his arm and a golden chain with a big emerald around his neck."
   kind: person
   skills:
-  - [Roguery, lifts the chain off so softly that he only stares on, Work]
+  - [Roguery, lifts the chain off so softly that he only stares on, Reach]
   - [Tailoring, "brushes the cloak like a good servant, and takes the chain along", Work]
   holds: [valuable item]
   rooms: [Skull door steps, "Necromancer's bedroom"]
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, "thins it with water until it only heals, one cup for everyone", "Work, then all Rest"]
-  - [Doctor, counts out the right drops for everyone, "Work, then all Rest"]
+  - [Doctor, counts out the right drops for everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Black winding stairs, "Necromancer's workshop"]
   after: "The flask is empty, and the flame under it is out."
@@ -179,7 +179,7 @@ curios:
   concept: "A heavy black door closing the whole way, held shut by six grey zombie arms that grow out of its frame."
   kind: thing
   skills:
-  - [Roguery, "tickles the arms with a raven's feather until they let go", Work]
+  - [Roguery, "tickles the arms with a raven's feather until they let go", Reach]
   - [Smithing, bends their fingers open one by one with long tongs, Work]
   holds: ["danger: the quest ends"]
   rooms: [Black winding stairs, "Necromancer's bedroom", Raven loft]

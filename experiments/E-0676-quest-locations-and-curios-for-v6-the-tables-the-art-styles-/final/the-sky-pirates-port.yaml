@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "stitches up the torn hammock, and everyone has a nap", "Work, then all Rest"]
-  - [Doctor, treats everyone's wounds and sends them all to bed, "Work, then all Rest"]
+  - [Doctor, treats everyone's wounds and sends them all to bed, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Sail loft, Cloud tavern]
   after: The three hammocks hang empty and crumpled, the pillows and blankets on the ground.

@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the hundred stitches with a needle, Work]
-  - [Doctor, "takes the stitches out as from a wound, quickly and neatly", Work]
+  - [Doctor, "takes the stitches out as from a wound, quickly and neatly", Reach]
   holds: [valuable item]
   rooms: ["Jeweller's shop", "Gem cutters' attic", "Engravers' arcade"]
   after: The velvet bust is bare, with a hundred short ends of thread around its neck.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, warms the cakes with butter and spices for everyone, "Work, then all Rest"]
-  - [Doctor, "puts honey on everyone's wounds and a cake into everyone's hand", "Work, then all Rest"]
+  - [Doctor, "puts honey on everyone's wounds and a cake into everyone's hand", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Dragon fountain market, "Goldsmiths' tavern"]
   after: The shelves of the rack are empty except for crumbs.

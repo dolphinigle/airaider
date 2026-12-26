@@ -98,7 +98,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, puts a strap around the box and levers it out with two sticks, Work]
-  - [Roguery, works it loose with two bent wires, Work]
+  - [Roguery, works it loose with two bent wires, Reach]
   holds: [loot box]
   rooms: [Bison skull ring, Painted red rocks]
   after: The burrow is open and dark, and the box is gone.
@@ -133,7 +133,7 @@ curios:
   concept: A low round tent of hides with its flap open, a heap of red-hot stones inside and steam rolling out.
   kind: thing
   skills:
-  - [Doctor, "lets everyone sweat out pain and fever, then rubs them down", "Work, then all Rest"]
+  - [Doctor, "lets everyone sweat out pain and fever, then rubs them down", "Reach, then all Rest"]
   - [Alchemy, pours a brew of healing herbs over the hot stones, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Painted tent camp, Stone spiral]

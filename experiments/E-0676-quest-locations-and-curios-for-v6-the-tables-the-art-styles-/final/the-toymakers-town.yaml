@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "cuts the hair and braids it, so that not one thread is lost", Work]
-  - [Roguery, "shaves it off with a razor, as quick as a barber", Work]
+  - [Roguery, "shaves it off with a razor, as quick as a barber", Reach]
   holds: [material]
   rooms: [Paint yard, Doll workshop]
   after: The rocking horse is completely bald, with a bare neck and no tail.
@@ -125,7 +125,7 @@ curios:
   concept: A dolls' house as high as a person, open at the front, its little rooms full of furniture of real gold.
   kind: thing
   skills:
-  - [Roguery, "takes the little things out with nimble fingers", Work]
+  - [Roguery, "takes the little things out with nimble fingers", Reach]
   - [Magic, "makes the little things float out one after the other", Attack]
   holds: [valuable item]
   rooms: [Doll workshop, Toy shop]
@@ -134,7 +134,7 @@ curios:
   concept: A brown stuffed bear as big as a cart, sitting there with open arms and a round, soft belly.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and lays them down on its soft belly", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and lays them down on its soft belly", "Reach, then all Rest"]
   - [Survival, "makes camp on its warm belly, and everyone sleeps well", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Little puppet theatre, Kite hill]

@@ -87,7 +87,7 @@ curios:
   concept: A tall elf woman in white furs, sitting on a sledge with a bandage over her eyes and a bow across her knees.
   kind: person
   skills:
-  - [Doctor, puts cooling drops into her eyes, Work]
+  - [Doctor, puts cooling drops into her eyes, Reach]
   - [Survival, "lays cold tea leaves on her eyes, as hunters in the snow do", Work]
   holds: [recruit]
   rooms: [Sledge trail, "Sledge dogs' huts"]
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, brews strong tea with plenty of sugar for everyone, "Work, then all Rest"]
-  - [Doctor, "warms everyone's frozen fingers on it and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "warms everyone's frozen fingers on it and binds their wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Abandoned camp, Blue ice towers]
   after: The samovar is cold, and the sugar bowl beside it is empty.

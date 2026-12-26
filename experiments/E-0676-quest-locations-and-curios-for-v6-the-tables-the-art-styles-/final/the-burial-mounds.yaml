@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Magic, puts out the green fire with a counter spell, Attack]
-  - [Roguery, hooks the ring out of the fire with a bent wire, Work]
+  - [Roguery, hooks the ring out of the fire with a bent wire, Reach]
   holds: [valuable item]
   rooms: [Slab passage, Shield chamber]
   after: The casket is empty, and the green fire has gone out.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "asks the dead for leave, and they are glad to share", "Work, then all Rest"]
-  - [Doctor, stirs healing herbs into the hot milk for everyone, "Work, then all Rest"]
+  - [Doctor, stirs healing herbs into the hot milk for everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Field of mounds, Tree on a tomb]
   after: Only crumbs, an empty jug and a licked-out honey pot are left on the stone.

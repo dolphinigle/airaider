@@ -104,7 +104,7 @@ curios:
   concept: The dried head of a giant catfish on a post, its whiskers as long as whips and of pure, glittering silver.
   kind: thing
   skills:
-  - [Doctor, "draws them out by the root, like splinters", Work]
+  - [Doctor, "draws them out by the root, like splinters", Reach]
   - [Lore, "knows that they are worth more than silver, and pulls them out whole", Work]
   holds: [material]
   rooms: [Raft of lift nets, Muddy raft landing]
@@ -141,7 +141,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, "pours a cup of lamp oil over the stack, and all of it burns", Work]
-  - [Roguery, "quietly pushes the campfire under the stack, and all of it burns", Work]
+  - [Roguery, "quietly pushes the campfire under the stack, and all of it burns", Reach]
   holds: [next fight easier]
   rooms: [Catapult raft, Dark below the deck]
   after: Only a heap of black ashes is left, with a few burnt iron arrow heads in it.

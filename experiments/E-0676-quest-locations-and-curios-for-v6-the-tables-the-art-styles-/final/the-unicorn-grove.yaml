@@ -135,7 +135,7 @@ curios:
   concept: A white unicorn lying in the grass with an arrow in its leg, warm healing light shining from its horn.
   kind: animal
   skills:
-  - [Doctor, "draws the arrow and binds the leg, and its horn heals everyone", Work]
+  - [Doctor, "draws the arrow and binds the leg, and its horn heals everyone", Reach]
   - [Animal Handling, "calms it, draws the arrow and binds the leg, and its horn heals everyone", Work]
   holds: [heals the squad]
   rooms: [Oak of rusty swords, Horn-shaped stones]
@@ -185,7 +185,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, "carves a wooden horn that fits, and turns it in the lock", Work]
-  - [Roguery, bends a wire into a spiral and picks the lock with it, Work]
+  - [Roguery, bends a wire into a spiral and picks the lock with it, Reach]
   holds: ["danger: the quest ends"]
   rooms: [Horn-shaped stones, Little moss shrine, Fallen stone unicorn]
   after: Both halves of the gate stand wide open.

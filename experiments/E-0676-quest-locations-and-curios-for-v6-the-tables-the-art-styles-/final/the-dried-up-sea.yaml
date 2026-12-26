@@ -134,7 +134,7 @@ curios:
   concept: A giant pink sea shell lying with its opening upwards like a bathtub, full of cool, clear rain water.
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds and burns with the clean water", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds and burns with the clean water", "Reach, then all Rest"]
   - [Survival, makes everyone drink slowly and cool their heads, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [White dead reef, Jetty over dry land]
@@ -145,7 +145,7 @@ curios:
   kind: person
   skills:
   - [Ranged, "shoots the plug out from far away, and all his water runs off", Attack]
-  - [Roguery, "pulls the plug while he snores, and all his water runs off", Work]
+  - [Roguery, "pulls the plug while he snores, and all his water runs off", Reach]
   holds: [next fight easier]
   rooms: [Fleet on dry land, Last blue pool]
   after: The tank is dry, and he sits limp and dizzy on its floor with his tongue hanging out.
@@ -153,7 +153,7 @@ curios:
   concept: A dead whale behind the path, blown up as round as a balloon, jets of hot green gas shooting from it right across the way.
   kind: thing
   skills:
-  - [Doctor, lets the bad air out slowly through a thin pipe, Work]
+  - [Doctor, lets the bad air out slowly through a thin pipe, Reach]
   - [Alchemy, pours in a powder that eats up the bad air, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Last blue pool, Whale herd skeletons]
@@ -171,7 +171,7 @@ curios:
   concept: A huge sharkman burnt as red as a lobster, standing in the path and punching left and right at everyone who passes.
   kind: person
   skills:
-  - [Doctor, rubs a cool ointment on his burnt skin, Work]
+  - [Doctor, rubs a cool ointment on his burnt skin, Reach]
   - [Alchemy, mixes him a cooling white cream, Work]
   holds: ["danger: one injury"]
   rooms: [Fleet on dry land, Camp under a ship]

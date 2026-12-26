@@ -69,7 +69,7 @@ curios:
   kind: person
   skills:
   - [Leadership, asks her to fight for friends instead, Talk]
-  - [Doctor, "treats the old wound in her shoulder, so that she can lift a sword again", Work]
+  - [Doctor, "treats the old wound in her shoulder, so that she can lift a sword again", Reach]
   holds: [recruit]
   rooms: ["Fighters' small cells", "Fighters' sickroom"]
   after: She stands before the bench with her helmet under her arm, a broad smile and her sword held high.
@@ -97,7 +97,7 @@ curios:
   concept: An old grey lion lying on the ground, a small golden treasure box between its paws.
   kind: animal
   skills:
-  - [Doctor, rubs ointment on its stiff old paws until it lifts them, Work]
+  - [Doctor, rubs ointment on its stiff old paws until it lifts them, Reach]
   - [Animal Handling, scratches its mane until it rolls over, Work]
   holds: [loot box]
   rooms: [Beast lift tunnel, Cracked cold bath]
@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, works the stiff old laces loose, Work]
-  - [Roguery, cuts the laces and catches the belt before it clangs, Work]
+  - [Roguery, cuts the laces and catches the belt before it clangs, Reach]
   holds: [valuable item]
   rooms: [Avenue of champions, Scratched colonnade]
   after: The marble body stands there without its belt, with the old laces at its foot.

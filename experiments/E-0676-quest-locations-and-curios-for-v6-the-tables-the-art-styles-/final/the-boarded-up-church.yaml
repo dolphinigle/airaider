@@ -126,7 +126,7 @@ curios:
   kind: person
   skills:
   - [Lore, "gives the right old answers, is allowed to carry the staff and hands him a broom", Talk]
-  - [Roguery, "swaps the staff for a broom while he bows to all sides", Work]
+  - [Roguery, "swaps the staff for a broom while he bows to all sides", Reach]
   holds: [valuable item]
   rooms: [Church of piled benches, Blocked crypt stairs]
   after: "He sits on his chair just as proudly as before, with a broom in his hand."

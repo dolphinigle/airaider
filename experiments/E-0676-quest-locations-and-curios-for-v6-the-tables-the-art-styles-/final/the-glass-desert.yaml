@@ -86,7 +86,7 @@ curios:
   concept: An elf woman in white desert clothes, sitting on her pack with dry lips and an empty water bag in her lap.
   kind: person
   skills:
-  - [Doctor, "gives her water with a little salt, sip by sip", Work]
+  - [Doctor, "gives her water with a little salt, sip by sip", Reach]
   - [Survival, finds water under the sand and fills her bag, Work]
   holds: [recruit]
   rooms: [High yellow dunes, Mirror cliff]
@@ -125,7 +125,7 @@ curios:
   concept: A golden hourglass as tall as a person, with small diamonds running through it instead of sand.
   kind: thing
   skills:
-  - [Roguery, cuts a small round hole in the lower glass, Work]
+  - [Roguery, cuts a small round hole in the lower glass, Reach]
   - [Ranged, "shoots a small hole in the lower glass, and the diamonds pour out", Attack]
   holds: [valuable item]
   rooms: [Sunken pillars, Green glass cave]

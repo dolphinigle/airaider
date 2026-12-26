@@ -128,7 +128,7 @@ curios:
   concept: A golden auction hammer lying on a small marble table, held by a thin steel chain.
   kind: thing
   skills:
-  - [Roguery, picks the tiny lock of the chain, Work]
+  - [Roguery, picks the tiny lock of the chain, Reach]
   - [Magic, makes the chain so cold with a spell that it snaps, Attack]
   holds: [valuable item]
   rooms: [Sale papers office, Dressing-up room]
@@ -138,7 +138,7 @@ curios:
   kind: person
   skills:
   - [Leadership, "reminds her why she became a doctor, and she treats everyone", Talk]
-  - [Doctor, works beside her until everyone is bandaged, Work]
+  - [Doctor, works beside her until everyone is bandaged, Reach]
   holds: [heals the squad]
   rooms: [Waiting cellar, Scrubbing yard]
   after: She sits there with a proud smile and rolled-up sleeves, and her bag is empty.
@@ -186,7 +186,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, hammers a false coin out of a tin plate, Work]
-  - [Roguery, reaches into the slot with a bent wire and trips the catch, Work]
+  - [Roguery, reaches into the slot with a bent wire and trips the catch, Reach]
   holds: ["danger: the quest ends"]
   rooms: [Street of drawn curtains, Street of lock shops, Loading ramps]
   after: The gate stands wide open.

@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, bends the drawer straight with a pair of pincers and pulls it out, Work]
-  - [Roguery, "knows which three keys to press at once, and the drawer jumps open", Work]
+  - [Roguery, "knows which three keys to press at once, and the drawer jumps open", Reach]
   holds: [gold]
   rooms: [Street of sandbags, "Soldiers' taproom", Poster printing shop]
   after: The drawer of the till is all the way open and empty.
@@ -143,7 +143,7 @@ curios:
   kind: person
   skills:
   - [Artistry, pastes him over with posters as neatly as a wall, Work]
-  - [Roguery, pastes him over with posters before he gets one hand free, Work]
+  - [Roguery, pastes him over with posters before he gets one hand free, Reach]
   holds: [next fight easier]
   rooms: [Poster printing shop, Guarded town gate, Street of sandbags]
   after: He hangs on the board, pasted over with wanted posters from his neck to his boots, and only his cross eyes move.

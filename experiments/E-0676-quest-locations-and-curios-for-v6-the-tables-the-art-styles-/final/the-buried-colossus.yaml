@@ -67,7 +67,7 @@ curios:
   concept: A giant bronze jaw as high as a person's chest, standing on the ground, with one huge tooth of solid gold.
   kind: thing
   skills:
-  - [Doctor, "pulls the tooth with big tongs, as any dentist would", Work]
+  - [Doctor, "pulls the tooth with big tongs, as any dentist would", Reach]
   - [Smithing, "knocks the tooth out with hammer and chisel", Work]
   holds: [gold]
   rooms: [Trench along the giant, Bronze shoulder]
@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "asks for the helmet with a short prayer, and the dead man bows his head", Work]
-  - [Roguery, "lifts the helmet off with two fingers, without moving a bone", Work]
+  - [Roguery, "lifts the helmet off with two fingers, without moving a bone", Reach]
   holds: [valuable item]
   rooms: [Ear room, "Giant's tool room"]
   after: The skeleton sits in its chair with a bare skull, and the golden helmet is gone.

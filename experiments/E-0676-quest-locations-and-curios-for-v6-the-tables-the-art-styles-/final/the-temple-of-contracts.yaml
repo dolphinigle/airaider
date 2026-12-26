@@ -99,7 +99,7 @@ curios:
   kind: person
   skills:
   - [Magic, "puts out the golden words with a counterspell, and it is only paper again", Attack]
-  - [Doctor, "pulls it off in one go, like an old plaster", Work]
+  - [Doctor, "pulls it off in one go, like an old plaster", Reach]
   holds: [recruit]
   rooms: [Contract corridor, Court of the paper tree, Paper-wrapped columns]
   after: He stands there with his arms spread wide, laughing, with the torn dark contract around his feet.
@@ -107,7 +107,7 @@ curios:
   concept: A fat open sack of gold on a small table, on top of a glowing contract with an empty line for a name.
   kind: thing
   skills:
-  - [Roguery, "signs with somebody else's name and takes the gold", Work]
+  - [Roguery, "signs with somebody else's name and takes the gold", Reach]
   - [Lore, finds the one line that gives the gold away for free, Work]
   holds: [gold]
   rooms: [Hall of granted wishes, Contract corridor]
@@ -143,7 +143,7 @@ curios:
   concept: A wide soft bed with white pillows, a tall life candle glowing warmly at each of its four corners.
   kind: thing
   skills:
-  - [Doctor, binds the wounds and tucks everyone in, "Work, then all Rest"]
+  - [Doctor, binds the wounds and tucks everyone in, "Reach, then all Rest"]
   - [Spirit, "prays over the candles, and their light closes every wound", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Room of magnifying glasses, Hall of brass seals]

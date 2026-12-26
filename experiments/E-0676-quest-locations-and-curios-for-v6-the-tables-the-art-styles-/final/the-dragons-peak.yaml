@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "stirs in fresh herbs and fills everyone's bowl twice", "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds while they eat something hot", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds while they eat something hot", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Wind-bent pines, Black mountain lake, Melted ice cave]
   after: The pot sits empty in the hay, scraped clean.

@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, brews a hot tea with the water and gives everyone a cup, "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds with the water, and they close", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the water, and they close", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Angels' dining terrace, Unfinished rainbow]
   after: The golden fountain is dry, with the walking sticks and spectacles still on its edge.

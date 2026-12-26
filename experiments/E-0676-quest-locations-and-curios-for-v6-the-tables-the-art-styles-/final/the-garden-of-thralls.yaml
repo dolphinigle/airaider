@@ -70,7 +70,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, gives it a shining glass bead that it likes better than the coins, Work]
-  - [Roguery, rolls a glass bead past its beak and empties the urn while it looks, Work]
+  - [Roguery, rolls a glass bead past its beak and empties the urn while it looks, Reach]
   holds: [gold]
   rooms: [Purple rose beds, Fountain steps]
   after: "The magpie admires a big glass bead between its feet, and the urn is empty."
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, pours the tea and makes more sandwiches for everyone, "Work, then all Rest"]
-  - [Doctor, "bandages everyone's wounds over a cup of hot, sweet tea", "Work, then all Rest"]
+  - [Doctor, "bandages everyone's wounds over a cup of hot, sweet tea", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Garden pavilion, Hedge dancer lawn]
   after: "The teapot lies on its side, and there are only crumbs on the stand."
@@ -171,7 +171,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, sews the bells shut with quick stitches, Work]
-  - [Roguery, ties the bells up one by one without making a sound, Work]
+  - [Roguery, ties the bells up one by one without making a sound, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Golden garden gate, Rose tunnel, Poppy glasshouse]
   after: "Every silver bell is tied up tightly with thread, and the bush is quiet."

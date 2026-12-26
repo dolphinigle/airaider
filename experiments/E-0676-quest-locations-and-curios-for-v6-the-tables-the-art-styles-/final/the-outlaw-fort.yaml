@@ -104,7 +104,7 @@ curios:
   concept: A huge white dragon skull on a wooden post, all its long teeth made of glittering blue crystal.
   kind: thing
   skills:
-  - [Doctor, "pulls the teeth one by one, like a dentist", Work]
+  - [Doctor, "pulls the teeth one by one, like a dentist", Reach]
   - [Smithing, knocks the teeth out with hammer and chisel, Work]
   holds: [material]
   rooms: [Patched gatehouse, Log wall top]
@@ -141,7 +141,7 @@ curios:
   concept: A rack of the outlaws' swords and axes, hanging by one frayed rope from a wooden frame, right above an open barrel of black tar.
   kind: thing
   skills:
-  - [Roguery, "unties the rope without a sound, and everything sinks into the tar", Work]
+  - [Roguery, "unties the rope without a sound, and everything sinks into the tar", Reach]
   - [Crafting, "saws through the beam of the frame, and everything sinks into the tar", Work]
   holds: [next fight easier]
   rooms: [Training yard, Patched gatehouse]
@@ -178,7 +178,7 @@ curios:
   concept: A fine white town gate with a golden lion on it, stolen and set up between two rough logs, its big lock shut.
   kind: thing
   skills:
-  - [Roguery, picks the big lock with a bent nail, Work]
+  - [Roguery, picks the big lock with a bent nail, Reach]
   - [Smithing, files a key for the big lock out of an old iron spoon, Work]
   holds: ["danger: the quest ends"]
   rooms: [Road below the crag, Patched gatehouse, Old dungeon]

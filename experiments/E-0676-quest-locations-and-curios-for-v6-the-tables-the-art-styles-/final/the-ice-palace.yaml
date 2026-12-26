@@ -126,7 +126,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, carves the crown free with a fine chisel, Work]
-  - [Roguery, "warms the crown with a candle and slips it off", Work]
+  - [Roguery, "warms the crown with a candle and slips it off", Reach]
   holds: [valuable item]
   rooms: [Winter bedroom, Frost garden]
   after: The ice lady stands there without her crown, the top of her head flat.
@@ -134,7 +134,7 @@ curios:
   concept: A big round wooden tub full of steaming hot water, with towels over its edge.
   kind: thing
   skills:
-  - [Doctor, "warms everyone's frozen hands and feet and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "warms everyone's frozen hands and feet and binds their wounds", "Reach, then all Rest"]
   - [Nature, throws in healing herbs and lets everyone bathe, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Winter bedroom, Frozen kitchen]

@@ -68,7 +68,7 @@ curios:
   concept: A brass telescope for visitors on an iron post, with a small glass box under it that is full of gold coins.
   kind: thing
   skills:
-  - [Roguery, opens the little box with a bent wire, Work]
+  - [Roguery, opens the little box with a bent wire, Reach]
   - [Smithing, knocks the pins out of its hinges, Work]
   holds: [gold]
   rooms: [Crooked mountain path, Observatory stairs]
@@ -78,7 +78,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, heaves the heavy eyelid up with both hands, Work]
-  - [Doctor, "puts drops on the lid, and the eye blinks the box out", Work]
+  - [Doctor, "puts drops on the lid, and the eye blinks the box out", Reach]
   holds: [loot box]
   rooms: [Wall of little eyes, Empty eye cave]
   after: The boulder's big grey eye is open and a little wet, and the box is gone.
@@ -131,7 +131,7 @@ curios:
   concept: A big basket of thick velvet blindfolds filled with hot cherry stones, made for eyes that have seen too much.
   kind: thing
   skills:
-  - [Doctor, "lays them on everyone's tired eyes and sore spots", "Work, then all Rest"]
+  - [Doctor, "lays them on everyone's tired eyes and sore spots", "Reach, then all Rest"]
   - [Tailoring, "ties one around every sore head, back and knee", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Huts without windows, Blindfold hut]

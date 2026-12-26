@@ -185,7 +185,7 @@ curios:
   concept: A crooked shelf on two carved feet, full of round, square and twisted potion bottles in every colour.
   kind: thing
   skills:
-  - [Doctor, "smells every bottle and leaves only the poison behind", Work]
+  - [Doctor, "smells every bottle and leaves only the poison behind", Reach]
   - [Tailoring, "wraps every good bottle in soft cloth, so that none breaks", Work]
   holds: [goods]
   rooms: [Potion kitchen, Workshop of strange inventions]
@@ -237,7 +237,7 @@ curios:
   kind: thing
   skills:
   - [Lore, reads the closing word of each book aloud, Work]
-  - [Roguery, sneaks up from behind and claps both shut, Work]
+  - [Roguery, sneaks up from behind and claps both shut, Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Potion kitchen, Workshop of strange inventions]
   after: Both books lie shut on their stands, a last wisp of smoke between their pages.

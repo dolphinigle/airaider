@@ -142,7 +142,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, ties all their bootlaces together with a knot that nobody can undo, Work]
-  - [Roguery, quietly knots every boot to the next one, Work]
+  - [Roguery, quietly knots every boot to the next one, Reach]
   holds: [next fight easier]
   rooms: [Sledge shed, Icicle ledge, "Rope maker's hut"]
   after: The four legs stick out of the snow without kicking, all the boots tied together in one enormous knot.
@@ -159,7 +159,7 @@ curios:
   concept: "A red trip wire between two posts, hung with wildly ringing cowbells, two goblins with clubs already climbing out of the snow heap behind it."
   kind: thing
   skills:
-  - [Roguery, fills the bells with snow without one single ring, Work]
+  - [Roguery, fills the bells with snow without one single ring, Reach]
   - [Nature, makes it snow until all the bells are full, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Forest of ladders, Icicle ledge, Carved log wall]

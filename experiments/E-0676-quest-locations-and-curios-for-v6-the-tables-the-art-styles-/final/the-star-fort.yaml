@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, cuts through all seven locks with hammer and chisel, Work]
-  - [Roguery, picks the seven locks one after the other, Work]
+  - [Roguery, picks the seven locks one after the other, Reach]
   holds: [gold]
   rooms: ["Officers' club", Vaulted gun deck]
   after: The lid stands open with its seven locks hanging down, and the chest is empty.
@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the stitches that hold the bridle to its head, Work]
-  - [Roguery, finds the tiny hidden buckle and slips the bridle off, Work]
+  - [Roguery, finds the tiny hidden buckle and slips the bridle off, Reach]
   holds: [valuable item]
   rooms: [Fencing hall, Hall of model castles, "Officers' club"]
   after: The stuffed horse stands there with a bare head.
@@ -171,7 +171,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, talks her into a short rest, Talk]
-  - [Doctor, puts a plaster on her blisters and orders a rest, Work]
+  - [Doctor, puts a plaster on her blisters and orders a rest, Reach]
   holds: ["danger: one injury"]
   rooms: [Fencing hall, Zigzag gateway, Sharp fort corner]
   after: She sits on the cannon with the brush across her knees and swings her legs.

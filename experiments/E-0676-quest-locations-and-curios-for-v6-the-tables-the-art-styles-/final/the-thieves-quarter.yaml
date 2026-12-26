@@ -125,7 +125,7 @@ curios:
   concept: A black iron safe as high as a person's chest, with a brass dial, a big handle and scratches all over its door.
   kind: thing
   skills:
-  - [Roguery, listens to the clicks and turns the dial, Work]
+  - [Roguery, listens to the clicks and turns the dial, Reach]
   - [Alchemy, drips acid into the lock until it gives way, Work]
   holds: [valuable item]
   rooms: ["Thieves' den", Dead-end court]
@@ -135,7 +135,7 @@ curios:
   concept: A painted cart like a small stage, with rows of coloured bottles and a big wooden tooth on its roof.
   kind: thing
   skills:
-  - [Doctor, finds the clean bandages behind the bottles and treats everyone, "Work, then all Rest"]
+  - [Doctor, finds the clean bandages behind the bottles and treats everyone, "Reach, then all Rest"]
   - [Alchemy, finds the three bottles that really work and shares them out, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Slum yard, Canal bridge]
@@ -180,7 +180,7 @@ curios:
   concept: A heavy door in its own frame, bolted, with two suspicious eyes looking out of a narrow slot and waiting for the password.
   kind: person
   skills:
-  - [Roguery, gives the thieves' secret knock, Work]
+  - [Roguery, gives the thieves' secret knock, Reach]
   - [Negotiation, pushes a silver coin through the slot, Talk]
   holds: ["danger: the quest ends"]
   rooms: [Back alley, Dead-end court, Sewer harbour]
