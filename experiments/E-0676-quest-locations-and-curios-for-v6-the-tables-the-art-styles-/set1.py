@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""E-0676, THE FIRST SET from the art concept table: two rooms (one the boss's), the loot box, a prize and the barrier of each location (which ones: first.json).
+set1.py table          the gate's table (raw/art-rows.json) from final/ and art/
+set1.py prompts        every prompt of the set into prompts/ (q017-r5 room 5; q017-c4-9 curios 4 and 9 on a square sheet; q017-w13 curio 13 on a wide one)
+set1.py draw N [q017 ..]   draws what is not drawn yet, N at once; stops when three in a row bring nothing (the limit). left: how many are missing
+set1.py watch SECONDS  Haiku looks at what is drawn and not looked at yet; report: its remarks"""
+import glob, json, os, re, runpy, subprocess, sys, threading, time, yaml
+from concurrent.futures import ThreadPoolExecutor
+PK = json.load(open('first.json')); FILE = {re.search(r'^location: (.*)$', open(f).read(3000), re.M)[1].strip('"\''): os.path.basename(f)[:-5] for f in glob.glob('final/*.yaml')}; LOC = {q: FILE[o['location']] for q, o in PK.items()}
+def ids(q):
+    o = PK[q]; d = yaml.safe_load(open(f'final/{LOC[q]}.yaml')); R = [r['name'] for r in d['rooms']]; C = [c['name'] for c in d['curios']]; a, b = sorted((C.index(o['loot']), C.index(o['prize'])))
+    return {f"{q}-r{R.index(o['room']) + 1}": o['room'], f"{q}-r{R.index(o['boss']) + 1}": o['boss'], f'{q}-c{a + 1}-{b + 1}': f'{C[a]} + {C[b]}', f"{q}-w{C.index(o['barrier']) + 1}": o['barrier']}
+def table():
+    T = []
+    for f in sorted(glob.glob('final/*.yaml')):
+        l = os.path.basename(f)[:-5]; d = yaml.safe_load(open(f)); A = runpy.run_path(f'art/{l}.py')
+        T += [dict(id=f"{l} | {r['name']}", concept=r['concept'], artConcept=v if isinstance(v := A['R'][r['name']], str) else v[0]) for r in d['rooms']] + [dict(id=f"{l} | {c['name']}", concept=c['concept'], artConcept=' AFTER: '.join(A['C'][c['name']][:2])) for c in d['curios']]
+    json.dump(T, open('raw/art-rows.json', 'w'), ensure_ascii=False); print(len(T), 'rows')
+def prompts():
+    import artprompt as AP; J = []
+    for q in PK: w = ids(q); o = AP.make(LOC[q], q, list(w.values())); assert set(o) == set(w), (q, set(o) ^ set(w)); J += list(w)
+    json.dump(J, open('raw/set1-ids.json', 'w')); print(len(J), 'prompts')
+J = lambda: json.load(open('raw/set1-ids.json')); has = lambda i: os.path.exists(f'raw/pics/{i}.png')
+def draw(n, qs):
+    todo = [i for i in J() if not has(i) and (not qs or i[:4] in qs or i in qs)]; bad = [0]; lock = threading.Lock(); t0 = time.time(); print(len(todo), 'to draw', flush=True)
+    def go(i):
+        if bad[0] >= 3: return
+        o = subprocess.run(['bash', 'draw.sh', i], capture_output=True, text=True).stdout.strip()
+        with lock: bad[0] = 0 if has(i) else bad[0] + 1; print(round(time.time() - t0), o[:300], flush=True)
+    with ThreadPoolExecutor(n) as ex: list(ex.map(go, todo))
+    print('STOPPED: three in a row brought nothing (the limit?)' if bad[0] >= 3 else 'done', '| still missing', sum(not has(i) for i in J()))
+def watch(sec):
+    import pilotlook as PL, watch as W; PL.LOC |= LOC; P = 'raw/play/check/state.json'; S = json.load(open(P)) if os.path.exists(P) else {}; end = time.time() + sec; mt = lambda i: os.path.getmtime(f'raw/pics/{i}.png')
+    def go(i):
+        if time.time() > end: return
+        try: v, f = W.look(i, PL.rows(i)), W.FL.go(i) if '-r' in i else ''
+        except Exception as x: return print('ERROR', i, repr(x)[:200])
+        return i, dict(look=v, floor=f, when=mt(i))
+    T = [i for i in J() if has(i) and time.time() - mt(i) > 5 and (i not in S or S[i]['when'] < mt(i))]
+    with ThreadPoolExecutor(8) as ex:
+        for r in ex.map(go, T):
+            if r: S[r[0]] = r[1]
+    json.dump(S, open(P, 'w')); print(len(T), 'were waiting,', len(S), 'looked at of', sum(map(has, J())), 'drawn')
+def report():
+    S = json.load(open('raw/play/check/state.json')); R = {i: v for i, v in S.items() if v['look'] != 'OK' or 'FAIL' in v['floor']}; print(len(S), 'looked at,', len(R), 'with a remark')
+    for i in sorted(R): print(i, R[i]['look'][:330], '| FLOOR ' + R[i]['floor'][:140] if 'FAIL' in R[i]['floor'] else '')
+if __name__ == '__main__':
+    a = sys.argv[1:]; {'table': table, 'prompts': prompts, 'report': report, 'left': lambda: print(sum(not has(i) for i in J()), 'missing')}[a[0]]() if len(a) == 1 else draw(int(a[1]), a[2:]) if a[0] == 'draw' else watch(float(a[1]))
