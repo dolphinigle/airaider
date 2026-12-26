@@ -15,7 +15,7 @@ R = {
 }
 C = {
 "Coins in mammoth dung": ("A big, steaming brown heap of chewed straw and grass, with many gold coins shining in it.", "The brown heap has a big hole in its side and not one coin in it.", .8),
-"Skull with a box": ("A mammoth's bleached skull without tusks, a small iron box jammed tight between its big teeth.", "There is only a dark gap between the teeth of the skull.", 1.3),
+"Skull with a box": ("A mammoth's bleached skull, high and domed like an elephant's, its tusks broken off, a small iron box jammed tight between its big teeth.", "There is only a dark gap between the teeth of the skull.", 1.3),
 "Hunter in mammoth suit": ("A dragonkin woman in the front half of a shaggy brown mammoth costume, sitting on a rock with a gloomy face. The mammoth mask lies in her lap.", "She sits there laughing, the mammoth mask pushed up on her head and a long spear over her shoulder.", None),
 "Proud mammoth rider": ("A proud wolfkin man in a red leather coat, sitting on a round stone and oiling the lock of a heavy iron foot chain.", "He sits on the stone with the heavy chain locked around his ankles and his wrists roped, furious.", None),
 "Curled mammoth tusk": ("A huge mammoth tusk, curled like a snail shell and shimmering like a pearl, stuck in a frozen mound of earth.", "Only the frozen mound of earth is left, with a deep hole in it.", 1.5),

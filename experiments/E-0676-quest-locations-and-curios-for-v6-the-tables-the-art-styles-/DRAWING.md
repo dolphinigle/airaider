@@ -1,6 +1,6 @@
 # Drawing the quest locations: how to go on
 
-> **The full art concept table is written, read and accepted (D-1103, "ypu do that"), so the first set is being drawn: `set1.py` (its first lines say how).** It takes the place of `first.py`'s `show`, `check`, `put`, `draw` and `look` and of the `words/` drafts; `first.json` still says which rows are the first set. For everything else: the same way, ids by `artprompt.py`, only on the designer's word.
+> **The full art concept table is written, read and accepted (D-1103, "ypu do that"), so the first set is drawn: `set1.py` (its first lines say how).** After a run: `watch` until 0 are waiting, `report`, then `mend` the real faults; it also names sheets without a clear background. An open gate loses a post or comes twice in the "after": `final.py` DOOR, sent only when the after names a gate or door. It takes the place of `first.py`'s `show`, `check`, `put`, `draw` and `look` and of the `words/` drafts; `first.json` still says which rows are the first set. For everything else: the same way, ids by `artprompt.py`, only on the designer's word.
 
 
 For whoever draws the rooms and curios of the 360 quest locations. Everything here has been done at least once; the settled looks are in [README.md](README.md) (rounds 10 to 13), the general art rules in [art.md](../../docs/design/art.md) and [place-art.md](../../docs/design/place-art.md).
