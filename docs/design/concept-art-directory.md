@@ -107,7 +107,7 @@
 | **To do** | A week with no quest | The empty board |  |  | Map.tsx:154 |
 | Done | Who to send | The squad, the odds, the summary, the unit list on paper | `screens/quest-2-assignment.jpg` |  | Board.tsx:489 |
 | **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items. KEY, with the Arsenal (pt 2879) | Board.tsx:362 |
-| **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). Wanted (pt 2879); from the mock | Fetch.tsx:63, 224 |
+| **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). KEY (pt 2879); from the mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
 | **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests |  |  | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
@@ -124,9 +124,9 @@
 | Done | A merc speaks | Bubble over the head | `screens/midquest-7-merc-speaks.jpg` |  |  |
 | Done | A find | The prize rises and flies to the strip | `loot/found-on-a-quest.jpg` |  | stage/beats.ts:50 |
 | **To do** | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  |  | RunFoe.tsx:62 |
-| **To do** | A merc goes down | The fall, the card in the strip, the injury |  | One storyboard for the quest moments (pt 2879) | Run.tsx:504 |
-| **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  | One storyboard for the quest moments (pt 2879) | Run.tsx:113, 520 |
-| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389). One storyboard for the quest moments (pt 2879) | Run.tsx:366 |
+| **To do** | A merc goes down | The fall, the card in the strip, the injury |  | KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:504 |
+| **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  | KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:113, 520 |
+| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389). KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:366 |
 | **To do** | Quest log | Everything that happened, line by line |  |  | Run.tsx:540 |
 | **Part done** | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface | stage.ts:263 |
 | Done | A raid on the fort | The fight in one of its rooms | `quest/fort/fort-raid-smithy.jpg` |  | hold/art.ts:38 |
