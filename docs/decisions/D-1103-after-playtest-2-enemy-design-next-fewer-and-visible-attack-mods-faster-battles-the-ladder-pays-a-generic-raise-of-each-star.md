@@ -5378,3 +5378,7 @@ Next: the remaining concept art (concept-art.md section 7).
 
 
 2705. **The top bar's week keeps the drawn leaf, no mural; "WK" close to its number (2026-12-26, the designer, on E-0673 round 16).** Verbatim: "ok the leaf was better."; "the WK should be closer to 2 to save space". This takes back the mural of point 2698.
+
+2706. **The top bar looks good; a busy week to see (2026-12-26, the designer, on E-0673 round 18).** Verbatim: "otherwise looks good. please also mock a top bar thats "busy", for example, 100,000 gold, tier 20, week 500, prestige 9000 + 150, morale 85.7 + 5.5, 40.5/50 manpower, 80.5 - 22.5 terror, 20/24 captives, 311 / 277 control/defiance." *Claude's, to be judged:* when the gaps would fall under 9 px, all the bar's numbers go one size down together (28 to 25 px high, the small ones 18 to 16).
+
+2707. **The factions' marks keep all their colours: a golden lion, a black lantern (2026-12-26, the designer, on E-0673's pennants).** Verbatim: "i thin the earlier flags were better, where the lion is yellow, the lantern is black, etc"; "why did you make them all single colored?" The one-colour marks (point 2700) came from Claude's job sheet, which the designer had not asked for. So: the marks of E-0670's first round emblems (white axes, golden lion, black lantern, teal sun and waves, ivory fang, golden key, green leaf, brown and gold chest, red tusk) on the final cloth colours of point 2692, on pennants, wagons and round emblems alike. *Claude's, to be judged:* the leaf darker than its light cloth, the lantern's ribs a brighter red.

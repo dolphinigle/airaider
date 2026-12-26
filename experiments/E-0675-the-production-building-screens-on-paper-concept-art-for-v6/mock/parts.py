@@ -72,7 +72,7 @@ def bare(a, box, cloth, m=6, keep=(), side=False): # a drawn mark taken off the 
     den = nd.gaussian_filter(L, 12)[..., None]; f = (np.stack([nd.gaussian_filter(r[..., i] * L, 12) for i in range(3)], 2) + c * .01) / (den + .01); far = nd.distance_transform_edt(~nd.binary_opening(r.min(2) > 238, iterations=2)); mk &= far > 7; ys, xs = np.where(like & ins); rng = np.random.default_rng(5)
     g = np.zeros(r.shape); t = np.where(mk); k = rng.integers(0, len(ys), len(t[0])); g[t] = (r - f)[ys[k], xs[k]]; g = np.stack([nd.gaussian_filter(g[..., i], (.7, 1.4)) for i in range(3)], 2) * 1.5; w = nd.gaussian_filter(mk.astype(float), 1.3)[..., None]; a[Y0:Y1, X0:X1] = r * (1 - w) + (f + g) * w
 
-def stamp(c, path, box, dx, dy, zx, zy, big=.9): # a crisp mark where the drawn one was, as large
+def stamp(c, path, box, dx, dy, zx, zy, big=.86): # a crisp mark where the drawn one was, as large
     m = Image.open(path).convert('RGBA'); m = m.crop(m.getchannel('A').point(lambda v: 255 * (v > 30)).getbbox()); w, h = (box[2] - box[0]) * zx * big, (box[3] - box[1]) * zy * big; k = min(w / m.width, h / m.height) * 1.04; m = m.resize((round(m.width * k), round(m.height * k)), Image.LANCZOS); c.alpha_composite(m, (round(((box[0] + box[2]) / 2 - dx) * zx - m.width / 2), round(((box[1] + box[3]) / 2 - dy) * zy - m.height / 2)))
 
 def dye(a, y0, y1, cloth, mark, keep=()): # a pennant's cloth and mark in other colours: a the picture (float), its rows, boxes not to touch; folds and carved lines stay, wood and edges too

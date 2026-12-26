@@ -91,6 +91,10 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 18 (point 2705):** the leaf again (`join7.py` `leaf()`; the murals stay in `raw/pics/seasons.png`, unused), "WK" smaller and close to its number.
 
+**Round 19 (point 2706):** the designer's busy week in `join7.py` (`w-bar-full`): at full size 4 px between things, so a full bar's numbers go one size down together (`size`), then 10 px.
+
+**Round 20 (point 2707):** the one-colour marks refused; `marks.py` lifts the full-colour marks off E-0670's first round emblems (`f-*`) and recolours their discs -> `raw/marks/mark-ID.webp`, `emblem-ID.webp`; pennants, wagons' seals and the page use them.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict

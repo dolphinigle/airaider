@@ -10,8 +10,8 @@ G = {'0': (661, 692, 282, 339), '1': (564, 587, 283, 339), '2': (601, 629, 283, 
 def glyph(c): # how much ink, 0 to 1, in the digit's own box; only its own shape, not a neighbour's foot
     s, (x0, x1, y0, y1) = ('q', (1247, 1286, 499, 570)) if c == '9' else ('p', G[c]); k = A[s][y0 - 2:y1 + 2, x0 - 2:x1 + 2] / PAP[s]; m = np.clip((.86 - k.mean(2)) / .5, 0, 1); L, n = nd.label(m > .25, np.ones((3, 3))); r = nd.sum(m, L, range(1, n + 1)); return m * nd.binary_dilation(L == 1 + int(np.argmax(r)), iterations=2)
 GL = {c: glyph(c) for c in [*G, '9']}
-def num(t, h=DH, col=INK, dy=0): # a number h px high in one colour -> factor picture
-    col = np.array(col) / 235; r = []
+def num(t, h=None, col=INK, dy=0): # a number h px high in one colour -> factor picture
+    h = h or DH; col = np.array(col) / 235; r = []
     for c in t:
         g = GL[c]; z = h / 57 if c in ',.+-' else h * 1.12 / g.shape[0] if c == '/' else (h + 2) / g.shape[0]; w, q = max(2, round(g.shape[1] * z)), max(2, round(g.shape[0] * z)); m = np.asarray(Image.fromarray(g.astype('f4')).resize((w, q), Image.LANCZOS)).clip(0, 1); o = np.ones((HT, w, 3)); mid = (HT - 3) // 2 + dy; t0 = {',': mid + h // 2 - round(h * .16), '.': mid + h // 2 - q + 2}.get(c, mid - q // 2); o[t0:t0 + q] = 1 - m[..., None] * (1 - col); r.append(o)
     return np.concatenate(r, 1)
@@ -32,7 +32,8 @@ def week(n, season=0): # not used since round 18: the season's woodcut (raw/pics
     m = m[:, :W1] if mw >= W1 else np.concatenate([m, m[:, -1:].repeat(W1 - mw, 1)], 1); glow = np.clip(nd.gaussian_filter(nd.binary_dilation(ink > .3, iterations=2).astype(float), 2.2) * 1.25, 0, 1)[..., None] * .9; m = m * (1 - glow) + np.array([255, 251, 240]) * glow; m = m * (1 - ink[..., None]) + np.array(INK) * ink[..., None]; return m
 def against(a, b): # the greater one's side: > held, < not
     s = Image.new('L', (52, 80)); from PIL import ImageDraw; d = ImageDraw.Draw(s); p = [(8, 10), (44, 40), (8, 70)]; p = p if a >= b else [(52 - x, y) for x, y in p]; d.line(p, fill=255, width=11, joint='curve'); m = np.asarray(s.resize((13, 20), Image.LANCZOS)) / 255; o = np.ones((HT, 13, 3)); t = (HT - 3 - 20) // 2; o[t:t + 20] = 1 - m[..., None] * (1 - np.array(INK if a >= b else RED) / 235); return o
-def bar(v, out, js=None):
+def bar(v, out, js=None, size=0): # a full bar takes all its numbers one size down together, so that its gaps stay (size 1, 2)
+    global DH, SH; DH, SH = ((28, 18), (25, 16), (23, 15))[size]
     sg = lambda s: num(s, SH, UP if s[0] == '+' else DOWN); K = v['control'], v['defiance']; hold = K[0] >= K[1]
     wk = leaf(v['week'])
     T = [[(wk, f"Week {v['week']}, autumn"), (row(J.ic(924, 982, 597, 656, 40), 4, num(v['raid'], col=RED), 0, word('WK', 14, RED, 6)), f"Next: a raid on the fort, in {v['raid']} weeks")],
@@ -41,7 +42,8 @@ def bar(v, out, js=None):
          [(row(J.ic(9, 87, 596, 686, 42), 4, num(v['terror']), 3, sg(v['dterror'])), f"The thralls' average Terror: {v['terror']}, {v['dterror'][1:]} less after this week"), (row(J.ic(221, 305, 600, 692, 44), 4, num(v['captives'])), 'Captives: %s, in %s cells' % tuple(v['captives'].split('/'))),
           (row(icon('Company numbers / Control', 40), 4, num(str(K[0])), 7, against(*K), 7, num(str(K[1]), col=INK if hold else RED), 4, icon('Company numbers / Defiance', 40)), f"Control {K[0]} against the thralls' Defiance {K[1]}: {'held' if hold else 'not held'}")],
          [(row(J.ic(1053, 1105, 615, 677, 38), 4, num(v['injured'])), f"{v['injured']} injured"), (row(J.ic(1152, 1204, 611, 674, 40), 4, num(v['leaving'])), f"{v['leaving']} will leave soon")], [(J.ic(1246, 1297, 608, 677, 38), 'Settings')]]
-    n = sum(map(len, T)); free = W - B - 2 * E - sum(k.shape[1] for g in T for k, _ in g); w = free / (n - len(T) + 2 * (len(T) - 1)); print(out, 'things', n, 'free', free, 'gap', round(w, 1));
+    n = sum(map(len, T)); free = W - B - 2 * E - sum(k.shape[1] for g in T for k, _ in g); w = free / (n - len(T) + 2 * (len(T) - 1)); print(out, 'size', size, 'things', n, 'free', free, 'gap', round(w, 1))
+    if w < 9 and size < 2: return bar(v, out, js, size + 1)
     O = np.asarray(Image.open('raw/look/bar-paper.png').convert('RGB').resize((W, HT), Image.LANCZOS)).astype(float).copy(); x = E; pos = []
     for i, g in enumerate(T):
         for j, (k, t) in enumerate(g): a = round(x); O[:, a:a + k.shape[1]] *= k; pos.append((a, a + k.shape[1], t)); x += k.shape[1] + (w if j < len(g) - 1 else 0)
@@ -50,4 +52,4 @@ def bar(v, out, js=None):
     if js: json.dump(pos, open(f'raw/look/{js}.json', 'w'))
 if __name__ == '__main__':
     bar(dict(week='14', tier='3', gold='1,240', free='46', dfree='+6', grace='2/3', morale='7.5', dmorale='+0.3', manpower='16/18', terror='5.6', dterror='-0.2', captives='3/4', control=12, defiance=9, raid='2', injured='2', leaving='1'), 'w-bar-p', 'w-at')
-    bar(dict(week='214', tier='20', gold='128,460', free='1,246', dfree='+38', grace='2/3', morale='14.5', dmorale='+1.2', manpower='36/38', terror='13.4', dterror='-0.8', captives='12/14', control=486, defiance=512, raid='12', injured='12', leaving='3'), 'w-bar-full')
+    bar(dict(week='500', tier='20', gold='100,000', free='9,000', dfree='+150', grace='2/3', morale='85.7', dmorale='+5.5', manpower='40.5/50', terror='80.5', dterror='-22.5', captives='20/24', control=311, defiance=277, raid='12', injured='12', leaving='3'), 'w-bar-full') # the designer's busy week

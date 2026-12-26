@@ -1,3 +1,5 @@
+**Overtaken (point 2707): the designer wants the marks in all their colours, not one; `marks.py` makes them from the first emblems. Kept as the record of what was asked.**
+
 # Job for the icon maker (E-0670): the nine factions' marks again
 
 The designer (D-1103 points 2688, 2692): the marks on the Embassy's pennants are blurry, "i just want to finalize the colors", "then we can send back to the icon maker and have them fix it". The colours are final: `docs/design/ui-language.md`, "A faction's colour".
