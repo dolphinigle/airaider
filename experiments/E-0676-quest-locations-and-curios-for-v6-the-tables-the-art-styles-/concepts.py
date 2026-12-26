@@ -154,6 +154,16 @@ Wall of snow | A high wall of hard snow and broken beams across the way. | thing
 def ways(c):
     import re
     return [re.fullmatch(r'([A-Z][A-Za-z ]+): (.+) \(([^()]+)\)', w.strip()).groups() for w in c[3].split(';')]
+# Round 8, the pilot: 3 rooms and 3 curios of an accepted location; a curio's last column is how it looks once opened
+PILOT = 'The spider caves'
+PILOT_ROOMS = '''
+Webbed entrance | A wide cave mouth half closed by a curtain of old grey webs, with daylight coming in behind it. | Bare flat rock | half covered | fight or curio
+Cocoon hall | A high cave with white cocoons of every size hanging from its roof, some as big as horses. | Smooth stone | indoors | fight or curio
+Egg chamber | A round cave with pale, glowing spider eggs packed into every hollow of its walls. | Stone under thin webs | indoors | fight or curio'''
+PILOT_CURIOS = '''
+Wrapped adventurer | A scared adventurer sitting on the ground, wrapped in spider silk up to the neck. | person | Tailoring: snips the silk open with scissors (Work); Survival: cuts the silk away with a hunting knife (Work) | recruit | Webbed entrance, Cocoon hall, Egg chamber | The adventurer stands free and smiling, with torn silk around their feet.
+Webbed treasure chest | An old iron-bound treasure chest wrapped in thick white webs. | thing | Melee: chops through the webs and the lid (Attack); Roguery: picks the lock through the webs (Work) | gold | Webbed entrance, Cocoon hall | The lid is open, the webs hang in rags, and the chest is empty.
+Hatching egg | A spider egg as tall as a man, cracked down the middle, with hairy legs pushing out. | thing | Magic: blasts it with a spell (Attack); Alchemy: pours acid over it (Work) | danger: next fight harder | Cocoon hall, Egg chamber | A burst, smoking shell with curled-up dead legs.'''
 def rows(s): return [[c.strip() for c in l.split('|')] for l in s.strip().splitlines()]
 if __name__ == '__main__':
     import json, collections, re
@@ -174,3 +184,4 @@ if __name__ == '__main__':
         at = C(r.strip() for q in Q for r in q[5].split(',')); print('  rooms unknown', [r for r in at if r not in free], 'without a curio', [r for r in free if r not in at])
         W = [(q, w) for q in Q for w in ways(q)]; print('  skills', dict(C(w[0] for _, w in W))); print('  poses', dict(C(w[2] for _, w in W)))
         print('  WRONG:', [(q[0], w[0], w[2]) for q, w in W if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],))])
+    R = rows(PILOT_ROOMS); Q = rows(PILOT_CURIOS); names = {r[0] for r in R}; print('pilot', len(R), len(Q), {len(r) for r in R}, {len(q) for q in Q}, 'WRONG', [(q[0], w) for q in Q for w in ways(q) if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],))] + [q[0] for q in Q if not {x.strip() for x in q[5].split(',')} <= names or len(q[5].split(',')) < 2 or any(h.strip() not in KEYS for h in q[4].split(','))])
