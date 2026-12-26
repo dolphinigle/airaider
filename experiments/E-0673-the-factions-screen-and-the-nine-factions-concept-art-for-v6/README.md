@@ -95,6 +95,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 20 (point 2707):** the one-colour marks refused; `marks.py` lifts the full-colour marks off E-0670's first round emblems (`f-*`) and recolours their discs -> `raw/marks/mark-ID.webp`, `emblem-ID.webp`; pennants, wagons' seals and the page use them.
 
+**Round 21 (point 2709):** all nine marks go to the icon maker, drawn in full colour, the orcs with a new idea (`emblems-job.md`); `marks.py`'s cut-outs stand in until then.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
