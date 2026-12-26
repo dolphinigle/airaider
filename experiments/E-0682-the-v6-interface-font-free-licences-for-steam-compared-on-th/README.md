@@ -2,10 +2,10 @@
 id: E-0682
 title: The v6 interface font: free licences for Steam, compared on the real paper screens
 date: 2026-12-26
-status: running
+status: done
 type: research
 question: Which freely licensed font, safe to ship in a paid Steam game, should the v6 interface use?
-verdict:                  # one line, filled in when done: the answer
+verdict: Merriweather, SIL OFL 1.1, picked by the designer (D-1103 point 2770)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -30,4 +30,4 @@ FT-129, D-1103 point 2525: a font like the lettering of version A of the end of 
 
 ## Verdict
 
-Open: the designer picks. Claude's suggestion: Vollkorn.
+**Merriweather** (D-1103 point 2770): "merriweather looks best to me". Claude had suggested Vollkorn. The files, upright and italic, unchanged, and the licence are in `v6/apps/game/fonts/merriweather/`; the rule for builders is in design/ui-language.md, "Fonts".
