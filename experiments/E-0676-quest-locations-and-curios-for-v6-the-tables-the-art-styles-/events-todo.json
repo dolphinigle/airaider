@@ -1,0 +1,6845 @@
+[
+{
+"id": "e4575",
+"enemy": "Bandits",
+"land": "Wilderness",
+"place": "kept",
+"was": "The robbers' woods",
+"name": "The robbers' woods",
+"concept": "A thick old oak forest with a muddy cart road through it, and huts and rope bridges hidden up in the trees.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1641",
+"enemy": "Bandits",
+"land": "Mountains",
+"place": "kept",
+"was": "The toll pass",
+"name": "The toll pass",
+"concept": "A narrow mountain road blocked by log gates, with a robbers' camp on the ledges above it.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4327",
+"enemy": "Bandits",
+"land": "Caves",
+"place": "kept",
+"was": "The smugglers' caves",
+"name": "The smugglers' caves",
+"concept": "Dripping sea caves with a secret landing place, and tunnels stacked high with crates and barrels.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2589",
+"enemy": "Bandits",
+"land": "Waterside",
+"place": "kept",
+"was": "The pirate cove",
+"name": "The pirate cove",
+"concept": "A hidden bay between high cliffs, with pirate ships at anchor and a rowdy village built from old hulls.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3048",
+"enemy": "Bandits",
+"land": "Wastes",
+"place": "kept",
+"was": "The raiders' oasis",
+"name": "The raiders' oasis",
+"concept": "A desert pool under palm trees, crowded with robbers' tents, mud huts, camels and heaps of loot.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0964",
+"enemy": "Bandits",
+"land": "Ruins",
+"place": "kept",
+"was": "The outlaw ruins",
+"name": "The outlaw ruins",
+"concept": "A half-fallen seaside town patched up with planks and sailcloth, where every cellar is a hideout.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5122",
+"enemy": "Bandits",
+"land": "Settlement",
+"place": "kept",
+"was": "The thieves' quarter",
+"name": "The thieves' quarter",
+"concept": "A crooked slum of dark alleys and dirty canals, full of trapdoors and secret doors.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2091",
+"enemy": "Bandits",
+"land": "Stronghold",
+"place": "kept",
+"was": "The outlaw fort",
+"name": "The outlaw fort",
+"concept": "A square old stone keep on a crag, its broken walls patched with logs, and stolen wagons in its yard.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2375",
+"enemy": "Bandits",
+"land": "Sanctum",
+"place": "kept",
+"was": "The robbed crypt",
+"name": "The robbed crypt",
+"concept": "An old stone crypt broken open from above, with ladders, lamps and sacks of loot between the tombs.",
+"stories": {
+"1": "name",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "1: the crypt is no longer said to be in the desert",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3212",
+"enemy": "Bandits",
+"land": "Otherworld",
+"place": "new",
+"was": "The stolen market",
+"name": "The sky pirates' port",
+"concept": "Wooden docks floating among the clouds, where flying pirate ships tie up.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4413",
+"enemy": "Beasts",
+"land": "Wilderness",
+"place": "kept",
+"was": "The hunting woods",
+"name": "The hunting woods",
+"concept": "A bright birch forest with fallen trunks, ferns and wide animal trails.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4124",
+"enemy": "Beasts",
+"land": "Mountains",
+"place": "kept",
+"was": "The snow wastes",
+"name": "The snow wastes",
+"concept": "Deep snowfields between frozen mountains, with bare pines and one wide frozen lake.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2073",
+"enemy": "Beasts",
+"land": "Caves",
+"place": "renamed",
+"was": "The great den",
+"name": "The wolf den",
+"concept": "A huge cave littered with bones, with a dark pool and smaller dens dug into its walls.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the great den\" -> \"the wolf den\" (3, 4: \"the wolves of the great den\" -> \"the wolves of the den\")",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1104",
+"enemy": "Beasts",
+"land": "Waterside",
+"place": "kept",
+"was": "The river banks",
+"name": "The river banks",
+"concept": "A wide forest river with muddy banks, beaver dams and shallow rapids.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0128",
+"enemy": "Beasts",
+"land": "Wastes",
+"place": "kept",
+"was": "The canyon lands",
+"name": "The canyon lands",
+"concept": "A maze of deep red canyons with narrow paths, caves and dry riverbeds.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3307",
+"enemy": "Beasts",
+"land": "Ruins",
+"place": "new",
+"was": "The den ruins",
+"name": "The rat cellars",
+"concept": "Old brick cellars under a ruined town, with chewed barrels, holes in every wall and huge nests of rags.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4658",
+"enemy": "Beasts",
+"land": "Settlement",
+"place": "kept",
+"was": "The farmstead",
+"name": "The farmstead",
+"concept": "A lonely farm with smashed fences, a torn-open barn and empty sheepfolds.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1109",
+"enemy": "Beasts",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The broken menagerie",
+"name": "The king's zoo",
+"concept": "A king's old zoo, with broken cages, a lion pit and grand animal houses.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the broken menagerie\" -> \"the king's zoo\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4698",
+"enemy": "Beasts",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The beast idol",
+"name": "The bear temple",
+"concept": "A mossy forest temple built around a stone bear as tall as a tower.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the beast idol\" -> \"the bear temple\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5020",
+"enemy": "Beasts",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The primal wilds",
+"name": "The lost world",
+"concept": "A hot, wild land of giant ferns and steaming pools under smoking volcanoes.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the primal wilds\" -> \"the lost world\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1059",
+"enemy": "Constructs",
+"land": "Wilderness",
+"place": "renamed",
+"was": "The sunken engines",
+"name": "The sunken machines",
+"concept": "A swamp full of huge rusty machines, half sunk in the mud.",
+"stories": {
+"1": "rewrite",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: calls the place an old clockwork foundry with a hall of machines; it is an open swamp with machines sunk in the mud. 2-4: \"the sunken engines\" -> \"the sunken machines\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1736",
+"enemy": "Constructs",
+"land": "Mountains",
+"place": "kept",
+"was": "The sealed gate",
+"name": "The sealed gate",
+"concept": "A round metal door as tall as a castle in a snowy mountainside, with stone guards before it and dark machine halls behind it.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0837",
+"enemy": "Constructs",
+"land": "Caves",
+"place": "new",
+"was": "The deep mine",
+"name": "The dwarf city",
+"concept": "A vast old underground city of square pillars, stone bridges and cold forges, guarded by machines.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0543",
+"enemy": "Constructs",
+"land": "Waterside",
+"place": "renamed",
+"was": "The waterworks",
+"name": "The great dam",
+"concept": "A high stone dam across a river, with water wheels and pump halls inside it.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the (old) waterworks\" -> \"the great dam\"; 3 also \"mill floor\" -> \"pump hall\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5210",
+"enemy": "Constructs",
+"land": "Wastes",
+"place": "kept",
+"was": "The buried colossus",
+"name": "The buried colossus",
+"concept": "A giant bronze machine man half sunk in the desert, with ladders and doors leading inside.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2927",
+"enemy": "Constructs",
+"land": "Ruins",
+"place": "kept",
+"was": "The city of gears",
+"name": "The city of gears",
+"concept": "A half-ruined brass city where gears still turn under the streets.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4034",
+"enemy": "Constructs",
+"land": "Settlement",
+"place": "new",
+"was": "The mill town",
+"name": "The toymakers' town",
+"concept": "A bright town of workshops, with wind-up birds on the roofs and walking toys in the streets.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5114",
+"enemy": "Constructs",
+"land": "Stronghold",
+"place": "kept",
+"was": "The turret fort",
+"name": "The turret fort",
+"concept": "A squat iron fort covered in cannons that turn and aim by themselves.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0880",
+"enemy": "Constructs",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The artificer's tower",
+"name": "The wizard's tower",
+"concept": "A tall, thin tower full of moving stairs, ticking machines and a wizard's strange inventions.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the artificer's tower\" -> \"the wizard's tower\"; 2 also \"The artificer's own machines\" -> \"The wizard's own machines\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4100",
+"enemy": "Constructs",
+"land": "Otherworld",
+"place": "kept",
+"was": "The great clock",
+"name": "The great clock",
+"concept": "The inside of a clock as big as a city, with gears for floors and a swinging pendulum.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4141",
+"enemy": "Cultists",
+"land": "Wilderness",
+"place": "kept",
+"was": "The standing stones",
+"name": "The standing stones",
+"concept": "A misty heath with a great ring of old standing stones, and robed people's tents around it.",
+"stories": {
+"1": "name",
+"2": "ok",
+"3": "rewrite",
+"4": "ok"
+},
+"why": "1: \"the glade\" -> \"the ring of stones\" (it is a heath). 3: a gatekeeper lets the squad in, but an open heath with stones and tents has no gate",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0952",
+"enemy": "Cultists",
+"land": "Mountains",
+"place": "renamed",
+"was": "The summit cairn",
+"name": "The mountain altar",
+"concept": "A great stone altar on a bare peak, reached through candlelit halls cut inside the mountain.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the summit cairn\" -> \"the mountain altar\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2703",
+"enemy": "Cultists",
+"land": "Caves",
+"place": "kept",
+"was": "The temple under the town",
+"name": "The temple under the town",
+"concept": "A secret stone temple reached through ordinary house cellars, lit by hundreds of candles.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1994",
+"enemy": "Cultists",
+"land": "Waterside",
+"place": "kept",
+"was": "The drowning cove",
+"name": "The drowning cove",
+"concept": "A dark cove where stone steps go down into the sea between dripping altars.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3151",
+"enemy": "Cultists",
+"land": "Wastes",
+"place": "kept",
+"was": "The sun pyramid",
+"name": "The sun pyramid",
+"concept": "A stepped stone pyramid in the desert, with steep stairs outside and painted passages inside.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3315",
+"enemy": "Cultists",
+"land": "Ruins",
+"place": "renamed",
+"was": "The reclaimed temple",
+"name": "The rebuilt temple",
+"concept": "A fallen temple half built up again, covered in wooden scaffolding and lit by fires.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the reclaimed temple\" -> \"the rebuilt temple\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2427",
+"enemy": "Cultists",
+"land": "Settlement",
+"place": "kept",
+"was": "The masked town",
+"name": "The masked town",
+"concept": "A quiet town where everybody wears a painted mask and bonfires burn in the squares.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4303",
+"enemy": "Cultists",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The patron's manor",
+"name": "The cult leader's manor",
+"concept": "A rich country manor with animal-shaped hedges, fine salons and a secret altar room.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "1-4: the manor's owner is \"the patron\", our client who pays us; now the manor belongs to the cult leader, our enemy, so its owner cannot be the one who pays (1 his dinner and guests, 2 his door, 3 his hedges, 4 his chairs)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3338",
+"enemy": "Cultists",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The hijacked cathedral",
+"name": "The red cathedral",
+"concept": "An old cathedral hung with red banners, the faces of its saints cut away.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the hijacked cathedral\" -> \"the red cathedral\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2386",
+"enemy": "Cultists",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The dreaming god",
+"name": "The dream temple",
+"concept": "A temple floating in pink clouds, with stairs that lead nowhere and huge closed eyes in its walls.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "ok",
+"4": "name"
+},
+"why": "1: \"the dreaming god\" as the place -> \"the dream temple\" (the stone face can stay). 2, 4: \"the dreaming god's temple\" -> \"the dream temple\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1903",
+"enemy": "Demons",
+"land": "Wilderness",
+"place": "kept",
+"was": "The burning forest",
+"name": "The burning forest",
+"concept": "A forest that never stops burning, with black trunks and glowing ash underfoot.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4544",
+"enemy": "Demons",
+"land": "Mountains",
+"place": "kept",
+"was": "The volcano",
+"name": "The volcano",
+"concept": "A black volcano with rivers of lava and iron bridges across them.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4112",
+"enemy": "Demons",
+"land": "Caves",
+"place": "renamed",
+"was": "The red depths",
+"name": "The lava caves",
+"concept": "Black caves lit by slow streams of lava, with tall columns, long stairs and heavy chains hanging from the roof.",
+"stories": {
+"1": "name",
+"2": "ok",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"the red depths\" -> \"the lava caves\". 3: \"the red stair of their fortress\" -> \"the long stair of the lava caves\". 4: \"the demons' lava fortress\" -> \"the lava caves\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1079",
+"enemy": "Demons",
+"land": "Waterside",
+"place": "kept",
+"was": "The boiling lake",
+"name": "The boiling lake",
+"concept": "A steaming red lake with geysers, yellow sulphur shores and rocks like horns.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5305",
+"enemy": "Demons",
+"land": "Wastes",
+"place": "kept",
+"was": "The ash waste",
+"name": "The ash waste",
+"concept": "A grey desert under falling ash, where chained captives break rocks beside glowing cracks.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1365",
+"enemy": "Demons",
+"land": "Ruins",
+"place": "kept",
+"was": "The cursed city",
+"name": "The cursed city",
+"concept": "A ruined black city with fire glowing in the cracks of its streets and chains between its towers.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4475",
+"enemy": "Demons",
+"land": "Settlement",
+"place": "kept",
+"was": "The possessed town",
+"name": "The possessed town",
+"concept": "A small burning town with red signs painted on every door, and carts and furniture floating in the air.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the burning town\" -> \"the possessed town\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0731",
+"enemy": "Demons",
+"land": "Stronghold",
+"place": "kept",
+"was": "The black iron keep",
+"name": "The black iron keep",
+"concept": "A fortress of black iron spikes and hanging chains, with a great forge in its yard.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4647",
+"enemy": "Demons",
+"land": "Sanctum",
+"place": "kept",
+"was": "The summoning temple",
+"name": "The summoning temple",
+"concept": "A burned temple with a glowing purple hole in its floor and magic circles painted around it.",
+"stories": {
+"1": "name",
+"2": "ok",
+"3": "ok",
+"4": "name"
+},
+"why": "1: \"the demon temple\" -> \"the summoning temple\", \"the burning rift\" -> \"the glowing hole in the floor\". 4: \"his burning temple\" -> \"the summoning temple\" (it is burned, not burning)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0589",
+"enemy": "Demons",
+"land": "Otherworld",
+"place": "kept",
+"was": "The Abyss",
+"name": "The Abyss",
+"concept": "A bottomless chasm of fire, with wide burnt ledges, chained bridges and demon forges.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "name"
+},
+"why": "4: \"the charred plain\" (title and text) -> \"the widest burnt ledge\" (a chasm has ledges, no plain)",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3829",
+"enemy": "Dragons",
+"land": "Wilderness",
+"place": "new",
+"was": "The scorched forest",
+"name": "The dragon nests",
+"concept": "A forest of enormous trees, with dragon nests as big as houses in their tops.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5040",
+"enemy": "Dragons",
+"land": "Mountains",
+"place": "renamed",
+"was": "The scorched peak",
+"name": "The dragon's peak",
+"concept": "A bare black mountain peak, burned and clawed, with a dragon's roost at the top.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "rewrite",
+"4": "name"
+},
+"why": "1, 2, 4: \"the scorched peak\" -> \"the dragon's peak\". 3: needs a market, but this is a bare peak (small fix: a lone kobold sells the drink); also \"the scorched peak\" -> \"the dragon's peak\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2372",
+"enemy": "Dragons",
+"land": "Caves",
+"place": "kept",
+"was": "The hoard cavern",
+"name": "The hoard cavern",
+"concept": "A vast cave with hills of gold coins, crowns and armour.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1702",
+"enemy": "Dragons",
+"land": "Waterside",
+"place": "kept",
+"was": "The serpent cove",
+"name": "The serpent cove",
+"concept": "A rocky cove full of smashed ships, with a deep sea cave where the serpent sleeps.",
+"stories": {
+"1": "ok",
+"2": "rewrite",
+"3": "ok",
+"4": "ok"
+},
+"why": "2: a dragon flies out to hunt and has a roost high up; here a serpent sleeps in a deep sea cave",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3353",
+"enemy": "Dragons",
+"land": "Wastes",
+"place": "kept",
+"was": "The glass desert",
+"name": "The glass desert",
+"concept": "A desert melted into smooth green glass, with frozen waves and sharp glass spikes.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0779",
+"enemy": "Dragons",
+"land": "Ruins",
+"place": "renamed",
+"was": "The razed city",
+"name": "The melted city",
+"concept": "A ruined city whose towers have melted in dragon fire and run down like candle wax.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the razed city\" -> \"the melted city\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0336",
+"enemy": "Dragons",
+"land": "Settlement",
+"place": "new",
+"was": "The burned town",
+"name": "The tribute town",
+"concept": "A hill town with scorched roofs, and gold heaped in its square for the dragon.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3599",
+"enemy": "Dragons",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The roosted castle",
+"name": "The dragon's castle",
+"concept": "A great scorched castle with no roof, and a dragon's nest in its main hall.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0372",
+"enemy": "Dragons",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The dragon idol",
+"name": "The golden dragon temple",
+"concept": "A rich temple on the slope of a volcano, around a golden dragon statue as big as a house.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-3: \"the temple of the golden dragon idol\" -> \"the golden dragon temple\". 4: \"the dragon idol's temple\" -> \"the golden dragon temple\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2493",
+"enemy": "Dragons",
+"land": "Otherworld",
+"place": "kept",
+"was": "The sky isles",
+"name": "The sky isles",
+"concept": "Green islands floating in the sky, joined by chain bridges.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1133",
+"enemy": "Eldritch",
+"land": "Wilderness",
+"place": "renamed",
+"was": "The warped forest",
+"name": "The twisted forest",
+"concept": "A purple forest of trees twisted into knots, with roots that curl up like tentacles.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the warped forest\" -> \"the twisted forest\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0550",
+"enemy": "Eldritch",
+"land": "Mountains",
+"place": "renamed",
+"was": "The impossible peak",
+"name": "The mountain of eyes",
+"concept": "A crooked mountain with huge living eyes in its cliffs and an old observatory on top.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the impossible peak\" -> \"the mountain of eyes\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1711",
+"enemy": "Eldritch",
+"land": "Caves",
+"place": "new",
+"was": "The breathing deep",
+"name": "The monster's belly",
+"concept": "The wet red inside of a gigantic monster, with ribs like arches and swallowed ships in dark pools.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0325",
+"enemy": "Eldritch",
+"land": "Waterside",
+"place": "kept",
+"was": "The black cove",
+"name": "The black cove",
+"concept": "A cove of black sand and black water, where tentacles as thick as trees lie across the jetties.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3485",
+"enemy": "Eldritch",
+"land": "Wastes",
+"place": "kept",
+"was": "The fallen star",
+"name": "The fallen star",
+"concept": "A huge crater in the desert, with a glowing purple rock from the sky at its bottom.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0651",
+"enemy": "Eldritch",
+"land": "Ruins",
+"place": "kept",
+"was": "The elder ruins",
+"name": "The elder ruins",
+"concept": "Tilted ruins of huge black stones on the edge of a bottomless crack.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2769",
+"enemy": "Eldritch",
+"land": "Settlement",
+"place": "renamed",
+"was": "The fishing village",
+"name": "The cursed fishing village",
+"concept": "A grey, rainy village of leaning houses and slimy piers, with nets hung over everything.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1, 3, 4: \"the drowned village\" -> \"the cursed fishing village\". 2: \"the drowned fishing village\" -> \"the cursed fishing village\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4455",
+"enemy": "Eldritch",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The asylum keep",
+"name": "The old asylum",
+"concept": "A grim walled asylum, with long corridors of locked cells and tentacles growing in at the windows.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the asylum keep\" -> \"the old asylum\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3015",
+"enemy": "Eldritch",
+"land": "Sanctum",
+"place": "kept",
+"was": "The forbidden library",
+"name": "The forbidden library",
+"concept": "A dark, endless library whose stairs and bookshelves bend in impossible directions.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0321",
+"enemy": "Eldritch",
+"land": "Otherworld",
+"place": "renamed",
+"was": "Beyond the stars",
+"name": "The star islands",
+"concept": "Broken islands of rock floating in space, among bright stars and reaching tentacles.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"Far beyond the stars\" -> \"At the star islands\". 2: \"the meteor field beyond the stars\" -> \"the meteor field at the star islands\". 3, 4: \"the isles beyond the stars\" -> \"the star islands\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4796",
+"enemy": "Ensorcelled thralls",
+"land": "Wilderness",
+"place": "new",
+"was": "The logging camp",
+"name": "The scarecrow fields",
+"concept": "Endless fields of tall corn watched by hundreds of scarecrows, with one lonely farmhouse.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0812",
+"enemy": "Ensorcelled thralls",
+"land": "Mountains",
+"place": "new",
+"was": "The pilgrim road",
+"name": "The healing baths",
+"concept": "A spotless white bathhouse on a green mountainside, where rows of smiling patients lie in steaming tubs.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1553",
+"enemy": "Ensorcelled thralls",
+"land": "Caves",
+"place": "new",
+"was": "The thrall mines",
+"name": "The sleepers' cave",
+"concept": "Long quiet caves lined with beds, where hundreds of people sleep and never wake.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3060",
+"enemy": "Ensorcelled thralls",
+"land": "Waterside",
+"place": "new",
+"was": "The river barges",
+"name": "The lotus lake",
+"concept": "A warm lake of giant pink flowers, with white pavilions where dreamy people lie on cushions.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1618",
+"enemy": "Ensorcelled thralls",
+"land": "Wastes",
+"place": "renamed",
+"was": "The quarry",
+"name": "The stone face",
+"concept": "A desert quarry where hundreds of thralls are carving one smiling face out of a cliff.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"There is a giant stone face at the quarry, and our squad climbed down it\" -> \"Our squad climbed down the stone face\". 2-4: \"at the quarry\" -> \"at the stone face\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5268",
+"enemy": "Ensorcelled thralls",
+"land": "Ruins",
+"place": "kept",
+"was": "The dig site",
+"name": "The dig site",
+"concept": "A dusty ruin where silent thralls dig, with deep trenches, tents and freshly brushed mosaic floors.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5280",
+"enemy": "Ensorcelled thralls",
+"land": "Settlement",
+"place": "kept",
+"was": "The smiling town",
+"name": "The smiling town",
+"concept": "A spotless little town of painted houses and flower boxes, every house exactly the same.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2416",
+"enemy": "Ensorcelled thralls",
+"land": "Stronghold",
+"place": "new",
+"was": "The puppet castle",
+"name": "The dollmaker's mansion",
+"concept": "A grand old mansion full of life-size dolls, painted faces and half-finished arms and legs.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5175",
+"enemy": "Ensorcelled thralls",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The mesmerist's temple",
+"name": "The hypnotist's temple",
+"concept": "A round hilltop temple with violet spirals on every wall, floor and ceiling.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the mesmerist's temple\" -> \"the hypnotist's temple\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0177",
+"enemy": "Ensorcelled thralls",
+"land": "Otherworld",
+"place": "kept",
+"was": "The puppet stage",
+"name": "The puppet stage",
+"concept": "A giant theatre with painted streets and forests for scenery, and long strings hanging from above.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2820",
+"enemy": "Gargoyles",
+"land": "Wilderness",
+"place": "kept",
+"was": "The statue garden",
+"name": "The statue garden",
+"concept": "An overgrown garden maze with dry fountains and mossy statues at every corner.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2790",
+"enemy": "Gargoyles",
+"land": "Mountains",
+"place": "kept",
+"was": "The carved cliffs",
+"name": "The carved cliffs",
+"concept": "A deep green gorge with rows of stone monsters cut into both walls.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1497",
+"enemy": "Gargoyles",
+"land": "Caves",
+"place": "new",
+"was": "The carved underhall",
+"name": "The tomb of traps",
+"concept": "A stone tomb of swinging blades, spike pits and rolling boulders, watched by carved beasts.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3562",
+"enemy": "Gargoyles",
+"land": "Waterside",
+"place": "kept",
+"was": "The lighthouse cliffs",
+"name": "The lighthouse cliffs",
+"concept": "An old lighthouse on high sea cliffs, with stone beasts crouching all over it.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3674",
+"enemy": "Gargoyles",
+"land": "Wastes",
+"place": "kept",
+"was": "The valley of statues",
+"name": "The valley of statues",
+"concept": "A dry valley where rows of stone kings are falling to pieces, with huge heads and hands lying in the sand.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0481",
+"enemy": "Gargoyles",
+"land": "Ruins",
+"place": "new",
+"was": "The statue plaza",
+"name": "The old museum",
+"concept": "A grand ruined museum of cracked glass cases, dusty bones and marble heroes.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4736",
+"enemy": "Gargoyles",
+"land": "Settlement",
+"place": "kept",
+"was": "The rooftops",
+"name": "The rooftops",
+"concept": "The steep slate roofs of an old city, with chimneys, washing lines and narrow walkways high above the streets.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2369",
+"enemy": "Gargoyles",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The watchtower",
+"name": "The cliff watchtowers",
+"concept": "A row of old watchtowers along a cliff edge, joined by narrow stone bridges high in the air.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the cliff watchtower\" -> \"the cliff watchtowers\" (2, 4: \"one of the cliff watchtowers\")",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4800",
+"enemy": "Gargoyles",
+"land": "Sanctum",
+"place": "kept",
+"was": "The cathedral spires",
+"name": "The cathedral spires",
+"concept": "A huge dark cathedral with coloured windows, bell towers and stone monsters along its roof.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1535",
+"enemy": "Gargoyles",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The petrified realm",
+"name": "The town turned to stone",
+"concept": "A town where all the people, animals and trees have been turned to stone.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the petrified town\" -> \"the town turned to stone\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2507",
+"enemy": "Ghosts",
+"land": "Wilderness",
+"place": "renamed",
+"was": "The fog woods",
+"name": "The haunted manor",
+"concept": "An old manor in foggy woods, with a wild garden and a family graveyard.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"the manor library of the fog woods\" -> \"the library of the haunted manor\". 2, 4: \"in the fog woods\" -> \"at the haunted manor\". 3: \"through the fog woods\" -> \"through the foggy woods around the haunted manor\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1629",
+"enemy": "Ghosts",
+"land": "Mountains",
+"place": "kept",
+"was": "The lost camp",
+"name": "The lost camp",
+"concept": "An explorers' camp frozen into the ice, with fur tents, a wooden lodge and broken sledges.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3455",
+"enemy": "Ghosts",
+"land": "Caves",
+"place": "kept",
+"was": "The flooded mine",
+"name": "The flooded mine",
+"concept": "An old mine half full of black water, with rotten ladders and small rowing boats.",
+"stories": {
+"1": "rewrite",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "1: the owner's whole manor lies under water; the place is an underground mine (small fix: the owner's office in the mine)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0567",
+"enemy": "Ghosts",
+"land": "Waterside",
+"place": "kept",
+"was": "The ghost ship",
+"name": "The ghost ship",
+"concept": "A huge old sailing ship with torn sails and seaweed on its decks, tied up in a foggy, dead harbour.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1860",
+"enemy": "Ghosts",
+"land": "Wastes",
+"place": "new",
+"was": "The mirage road",
+"name": "The ghost town",
+"concept": "A dried-up desert town with creaking doors, an empty inn and sand in every house.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3017",
+"enemy": "Ghosts",
+"land": "Ruins",
+"place": "kept",
+"was": "The plague city",
+"name": "The plague city",
+"concept": "A dead walled city with its gates chained shut and red crosses painted on the doors.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0963",
+"enemy": "Ghosts",
+"land": "Settlement",
+"place": "renamed",
+"was": "The quiet village",
+"name": "The misty village",
+"concept": "A village in thick mist where pale, see-through people still sweep their steps and ring the church bell.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the quiet village\" -> \"the misty village\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4477",
+"enemy": "Ghosts",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The feast hall",
+"name": "The haunted castle",
+"concept": "A dusty castle lit by blue candles, where every table is still set for a feast.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"the snowbound manor\" -> \"the haunted castle\". 2: \"the haunted feast hall\" -> \"the haunted castle\". 3, 4: \"the feast hall's\" -> \"the haunted castle's\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2837",
+"enemy": "Ghosts",
+"land": "Sanctum",
+"place": "kept",
+"was": "The empty abbey",
+"name": "The empty abbey",
+"concept": "A cold old abbey white with frost, its chapel full of candles that nobody lit.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3576",
+"enemy": "Ghosts",
+"land": "Otherworld",
+"place": "new",
+"was": "The Veil",
+"name": "The land of the dead",
+"concept": "Pale meadows of white flowers under a black sky, with tall gates and long lines of lanterns.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2156",
+"enemy": "Greenskins",
+"land": "Wilderness",
+"place": "kept",
+"was": "The war camp in the woods",
+"name": "The war camp in the woods",
+"concept": "A muddy forest clearing full of hide tents behind a wall of sharpened logs.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2359",
+"enemy": "Greenskins",
+"land": "Mountains",
+"place": "renamed",
+"was": "The pass stockade",
+"name": "The goblin cliff",
+"concept": "A high snowy cliff covered in crooked goblin huts, joined by ladders and rope lifts, with a log wall at its foot.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"goblin stockade in the pass\" becomes \"the goblin cliff\" or its log wall",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1356",
+"enemy": "Greenskins",
+"land": "Caves",
+"place": "renamed",
+"was": "The warrens",
+"name": "The goblin caves",
+"concept": "A hollow hill full of round goblin holes, ladders and sagging rope bridges.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"the war camp in the warrens\" -> \"the goblin caves\". 2-4: \"the warrens\" -> \"the goblin caves\" (2, 4: \"the goblins of the warrens\" -> \"the goblins of the caves\")",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3928",
+"enemy": "Greenskins",
+"land": "Waterside",
+"place": "new",
+"was": "The raider beach",
+"name": "The ogre bridge",
+"concept": "A huge mossy bridge over a wide river, with ogre dens and heaps of bones under its arches.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3973",
+"enemy": "Greenskins",
+"land": "Wastes",
+"place": "renamed",
+"was": "The horde camp",
+"name": "The wagon camp",
+"concept": "A ring of huge spiked wagons on a dry plain, with pens of growling beasts inside it.",
+"stories": {
+"1": "ok",
+"2": "name",
+"3": "ok",
+"4": "name"
+},
+"why": "2: \"the horde camp\" -> \"the wagon camp\". 4: \"the war camp\" -> \"the wagon camp\" (war camp is another location's name)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3538",
+"enemy": "Greenskins",
+"land": "Ruins",
+"place": "kept",
+"was": "The junk town",
+"name": "The junk town",
+"concept": "A crooked town built from old doors, broken carts and pieces of ships.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1862",
+"enemy": "Greenskins",
+"land": "Settlement",
+"place": "kept",
+"was": "The raided village",
+"name": "The raided village",
+"concept": "A farm village with burning barns, kicked-in doors and pigs running loose.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4064",
+"enemy": "Greenskins",
+"land": "Stronghold",
+"place": "kept",
+"was": "The captured fort",
+"name": "The captured fort",
+"concept": "An old stone fort taken over by orcs and goblins, and covered in their spikes, rags and tents.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3441",
+"enemy": "Greenskins",
+"land": "Sanctum",
+"place": "kept",
+"was": "The looted temple",
+"name": "The looted temple",
+"concept": "A great old temple with its treasures torn out and cooking fires burning between its statues.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1608",
+"enemy": "Greenskins",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The mushroom wild",
+"name": "The mushroom forest",
+"concept": "A glowing forest of mushrooms as tall as trees, with goblin huts on their caps.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the mushroom wild\" -> \"the mushroom forest\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1938",
+"enemy": "Inquisitors",
+"land": "Wilderness",
+"place": "new",
+"was": "The witch hunt",
+"name": "The witch woods",
+"concept": "A dark wood of crooked huts, hanging charms and bubbling pots, with wooden stakes set up in its clearings.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3349",
+"enemy": "Inquisitors",
+"land": "Mountains",
+"place": "renamed",
+"was": "The penitents' road",
+"name": "The road of shrines",
+"concept": "A steep, foggy mountain road with a stone shrine at every bend and empty iron cages hanging over the drop.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the penitents' road\" -> \"the road of shrines\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1425",
+"enemy": "Inquisitors",
+"land": "Caves",
+"place": "kept",
+"was": "The dungeons",
+"name": "The dungeons",
+"concept": "Dark cells, chain rooms and narrow stairs deep under a city, lit by glowing coals.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "rewrite",
+"4": "ok"
+},
+"why": "3: stocks in an open prison yard; the place is cells and chain rooms deep underground (small fix: chains in a chain room)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1208",
+"enemy": "Inquisitors",
+"land": "Waterside",
+"place": "new",
+"was": "The ducking river",
+"name": "The prison island",
+"concept": "A bleak rock in a stormy sea, with grey cell blocks, a landing stage and a watchtower.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3138",
+"enemy": "Inquisitors",
+"land": "Wastes",
+"place": "kept",
+"was": "The crusade camp",
+"name": "The crusade camp",
+"concept": "Straight rows of white tents on a dusty plain, around a great fire of burning books.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1556",
+"enemy": "Inquisitors",
+"land": "Ruins",
+"place": "new",
+"was": "The burned city",
+"name": "The burned wizards' college",
+"concept": "A great old college of magic burned to a shell, with charred lecture halls and spells still sparking.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4058",
+"enemy": "Inquisitors",
+"land": "Settlement",
+"place": "kept",
+"was": "The town on trial",
+"name": "The town on trial",
+"concept": "A frightened town with a courtroom on its square and wooden stakes waiting outside.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5286",
+"enemy": "Inquisitors",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The chapter house",
+"name": "The witch hunters' abbey",
+"concept": "A square stone abbey with high walls, bare cells and a smoking yard.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1-4: \"the chapter house\" -> \"the witch hunters' abbey\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0234",
+"enemy": "Inquisitors",
+"land": "Sanctum",
+"place": "kept",
+"was": "The white cathedral",
+"name": "The white cathedral",
+"concept": "A huge, bare white cathedral with tall clear windows and long rows of plain benches.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4101",
+"enemy": "Inquisitors",
+"land": "Otherworld",
+"place": "new",
+"was": "The white heaven",
+"name": "The hall of sins",
+"concept": "White halls without end, lined with desks, sealed doors and shelves of black books.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1643",
+"enemy": "Insects",
+"land": "Wilderness",
+"place": "kept",
+"was": "The webbed forest",
+"name": "The webbed forest",
+"concept": "A dark forest wrapped in white spider silk, with webs as big as sails between the trees.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1749",
+"enemy": "Insects",
+"land": "Mountains",
+"place": "renamed",
+"was": "The nest cliffs",
+"name": "The wasp cliffs",
+"concept": "High bare cliffs covered with grey paper wasp nests as big as houses.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the nest cliffs\" -> \"the wasp cliffs\". Note: the insects are wasps now, never bees; the honey is kept as the reward",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2753",
+"enemy": "Insects",
+"land": "Caves",
+"place": "renamed",
+"was": "The web caves",
+"name": "The spider caves",
+"concept": "Dark caves thick with webs, where cocoons hang from the roof and egg sacs fill the corners.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the web caves\" -> \"the spider caves\" (3: \"The spiders of the web caves\" -> \"The spiders in these caves\" or similar, not spiders twice)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5262",
+"enemy": "Insects",
+"land": "Waterside",
+"place": "renamed",
+"was": "The burrow beach",
+"name": "The egg beach",
+"concept": "A grey beach covered with thousands of insect eggs and wide burrow holes.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the burrow beach\" -> \"the egg beach\"; 3 also: \"every tunnel in the cliff\" -> \"every burrow\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2087",
+"enemy": "Insects",
+"land": "Wastes",
+"place": "renamed",
+"was": "The pit desert",
+"name": "The sandworm desert",
+"concept": "A sea of high dunes with giant worm tracks, round tunnels and deep funnels full of jaws.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "name",
+"4": "name"
+},
+"why": "1: a hive and a caravan covered in webs, but this is a desert of sandworms; 2: an insect hive full of hatched cocoons, no hive here; 3, 4: \"the pit desert\" -> \"the sandworm desert\", \"the giant insects\"/\"the insects\" -> \"the giant worms\"/\"the worms\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3746",
+"enemy": "Insects",
+"land": "Ruins",
+"place": "renamed",
+"was": "The mound ruins",
+"name": "The termite city",
+"concept": "A ruined city where clay termite towers stand taller than the houses.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the mound ruins\" -> \"the termite city\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2813",
+"enemy": "Insects",
+"land": "Settlement",
+"place": "new",
+"was": "The hive village",
+"name": "The locust village",
+"concept": "A farm village eaten bare, with chewed roofs, leafless trees and drifts of dead locusts.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4598",
+"enemy": "Insects",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The hollowed fort",
+"name": "The ant fort",
+"concept": "An old fort hollowed out by giant ants, with round tunnels through every wall.",
+"stories": {
+"1": "name",
+"2": "rewrite",
+"3": "name",
+"4": "rewrite"
+},
+"why": "2: a gate full of webs, but ants spin no webs; 4: thick webs close the granary, same clash (title too); 1, 3: \"the hollowed fort\" -> \"the ant fort\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2210",
+"enemy": "Insects",
+"land": "Sanctum",
+"place": "new",
+"was": "The swarmed temple",
+"name": "The moth temple",
+"concept": "A tall, dim temple where moths as big as horses circle bright hanging lamps.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0757",
+"enemy": "Insects",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The hive world",
+"name": "The great hive",
+"concept": "The inside of a beehive as big as a city, with golden wax walls and pools of honey.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "name",
+"4": "rewrite"
+},
+"why": "1: giant ants besiege a camp, but this is the inside of a giant beehive; 2: a web field, no webs in a beehive; 4: a moth buried in an earth burrow (title \"Under the Earth\"), here all is wax and honey; 3: \"the hive world\" -> \"the great hive\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0150",
+"enemy": "Mermen",
+"land": "Wilderness",
+"place": "kept",
+"was": "The flooded mangroves",
+"name": "The flooded mangroves",
+"concept": "A warm swamp of mangrove trees, with huts and walkways built on their high roots.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1301",
+"enemy": "Mermen",
+"land": "Mountains",
+"place": "kept",
+"was": "The frozen fjord",
+"name": "The frozen fjord",
+"concept": "A narrow, half-frozen bay between steep snowy mountains, with boats stuck in the ice.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4779",
+"enemy": "Mermen",
+"land": "Caves",
+"place": "kept",
+"was": "The underground sea",
+"name": "The underground sea",
+"concept": "A dark sea inside an endless cave, with black beaches, old wrecks and glowing fish.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1548",
+"enemy": "Mermen",
+"land": "Waterside",
+"place": "new",
+"was": "The tide grotto",
+"name": "The mermaid lagoon",
+"concept": "A warm blue lagoon with a waterfall, smooth white rocks and beds of pearls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2934",
+"enemy": "Mermen",
+"land": "Wastes",
+"place": "renamed",
+"was": "The dead oasis",
+"name": "The dried-up sea",
+"concept": "A cracked sea bed without a drop of water, with stranded ships and whale bones.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the dead oasis\" -> \"the dried-up sea\"; 4 also: \"the tide grotto\" -> \"an old sea cave\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0127",
+"enemy": "Mermen",
+"land": "Ruins",
+"place": "kept",
+"was": "The sunken city",
+"name": "The sunken city",
+"concept": "A marble city at the bottom of the sea, under one enormous bubble of air.",
+"stories": {
+"1": "ok",
+"2": "rewrite",
+"3": "ok",
+"4": "ok"
+},
+"why": "2: the tide goes out of a grotto, but the city lies at the bottom of the sea under a bubble of air, so there is no tide",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3004",
+"enemy": "Mermen",
+"land": "Settlement",
+"place": "kept",
+"was": "The harbour town",
+"name": "The harbour town",
+"concept": "A busy port town with half its streets under water, where people walk on planks and row from door to door.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4364",
+"enemy": "Mermen",
+"land": "Stronghold",
+"place": "kept",
+"was": "The sea fort",
+"name": "The sea fort",
+"concept": "A round stone fort on the rocks just off the shore, with the sea crashing through its gates.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3635",
+"enemy": "Mermen",
+"land": "Sanctum",
+"place": "kept",
+"was": "The drowned temple",
+"name": "The drowned temple",
+"concept": "A half-sunken marble temple overgrown with coral, with the tide washing through its halls and dry air under its domes.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4439",
+"enemy": "Mermen",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The deep",
+"name": "The sea floor",
+"concept": "The bright bottom of the sea, with coral towers, forests of seaweed and tunnels of air between them.",
+"stories": {
+"1": "rewrite",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: a sunken pier, and a current pulls them down and they swim up to the surface, but they are already on the sea floor with air tunnels; 2, 3: \"the deep\" -> \"the sea floor\"; 4: \"came up from the seabed of the deep\" -> \"came out of the sand on the sea floor\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0442",
+"enemy": "Plants",
+"land": "Wilderness",
+"place": "kept",
+"was": "The strangling jungle",
+"name": "The strangling jungle",
+"concept": "A steaming jungle where thick vines wrap around everything and pull it down.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2011",
+"enemy": "Plants",
+"land": "Mountains",
+"place": "new",
+"was": "The frost-bloom slopes",
+"name": "The giant beanstalk",
+"concept": "A beanstalk as thick as a tower, climbing up past green cliffs into the clouds.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0754",
+"enemy": "Plants",
+"land": "Caves",
+"place": "renamed",
+"was": "The fungal caverns",
+"name": "The mushroom caves",
+"concept": "Damp caves full of soft, fat, glowing mushrooms and drifting spores.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the fungal caverns\" -> \"the mushroom caves\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3424",
+"enemy": "Plants",
+"land": "Waterside",
+"place": "kept",
+"was": "The lily lake",
+"name": "The lily lake",
+"concept": "A still green lake with lily pads big enough to walk on.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4932",
+"enemy": "Plants",
+"land": "Wastes",
+"place": "kept",
+"was": "The hungry oasis",
+"name": "The hungry oasis",
+"concept": "A desert pool hidden inside a thicket of huge meat-eating plants.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3881",
+"enemy": "Plants",
+"land": "Ruins",
+"place": "kept",
+"was": "The overgrown city",
+"name": "The overgrown city",
+"concept": "A fallen stone city covered in flowering vines, with trees growing up through its houses.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5215",
+"enemy": "Plants",
+"land": "Settlement",
+"place": "kept",
+"was": "The wild orchard",
+"name": "The wild orchard",
+"concept": "A fruit-growing village where the trees have broken into the houses and fruit rots in the lanes.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4241",
+"enemy": "Plants",
+"land": "Stronghold",
+"place": "kept",
+"was": "The thorn castle",
+"name": "The thorn castle",
+"concept": "A sleeping castle behind a wall of thorns as thick as a man's leg.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2114",
+"enemy": "Plants",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The glasshouse",
+"name": "The giant greenhouse",
+"concept": "A glass hall as big as a palace, whose plants have broken the panes and grown over every path.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the (old) glasshouse\" -> \"the giant greenhouse\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2471",
+"enemy": "Plants",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The fey garden",
+"name": "The fairy garden",
+"concept": "A garden of flowers as tall as houses, with a rose maze and tiny drifting lights.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the fey garden\" -> \"the fairy garden\"; 1 also: \"The fey\" -> \"The fairies\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2278",
+"enemy": "Skeletons",
+"land": "Wilderness",
+"place": "renamed",
+"was": "The barrow woods",
+"name": "The burial mounds",
+"concept": "A dark old forest full of grassy burial mounds, their stone doors standing open.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"in the barrow woods\" -> \"at the burial mounds\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1145",
+"enemy": "Skeletons",
+"land": "Mountains",
+"place": "kept",
+"was": "The frozen battlefield",
+"name": "The frozen battlefield",
+"concept": "An old battlefield under snow and ice, with spears, banners and frozen soldiers sticking out.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2339",
+"enemy": "Skeletons",
+"land": "Caves",
+"place": "kept",
+"was": "The catacombs",
+"name": "The catacombs",
+"concept": "Narrow tunnels under a city, their walls stacked from floor to roof with skulls and bones.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0522",
+"enemy": "Skeletons",
+"land": "Waterside",
+"place": "renamed",
+"was": "The wreck shore",
+"name": "The shipwreck beach",
+"concept": "A long grey beach with the broken hulls of many ships.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the wreck shore\" -> \"the shipwreck beach\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0932",
+"enemy": "Skeletons",
+"land": "Wastes",
+"place": "kept",
+"was": "The bone flats",
+"name": "The bone flats",
+"concept": "A flat white desert with the skeletons of giant beasts and half-buried armies standing out of the sand.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1366",
+"enemy": "Skeletons",
+"land": "Ruins",
+"place": "kept",
+"was": "The necropolis",
+"name": "The necropolis",
+"concept": "A whole city of grey stone tombs, with paved streets and squares like a real town.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4240",
+"enemy": "Skeletons",
+"land": "Settlement",
+"place": "renamed",
+"was": "The open churchyard",
+"name": "The old graveyard",
+"concept": "A crowded village graveyard with crooked stones, an old church and every grave dug open.",
+"stories": {
+"1": "name",
+"2": "ok",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"the old churchyard\", 3: \"the open churchyard\", 4: \"the churchyard\" -> \"the old graveyard\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4219",
+"enemy": "Skeletons",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The fallen keep",
+"name": "The ruined castle",
+"concept": "A crumbling castle on a hill, with fallen towers and ivy over its broken walls.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the fallen keep\" -> \"the ruined castle\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4549",
+"enemy": "Skeletons",
+"land": "Sanctum",
+"place": "kept",
+"was": "The crypt",
+"name": "The crypt",
+"concept": "A tall dark chapel above deep burial rooms, with stone knights lying on their tombs.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5030",
+"enemy": "Skeletons",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The grey shore",
+"name": "The river of the dead",
+"concept": "A wide black river under a grey sky, with a crowded shore, empty ferry boats and old wrecks.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the grey shore\" -> \"the river of the dead\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4379",
+"enemy": "Slavers",
+"land": "Wilderness",
+"place": "renamed",
+"was": "The netting woods",
+"name": "The trappers' woods",
+"concept": "A forest full of nets, snares and pit traps, with cage wagons waiting on the road.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the netting woods\" -> \"the trappers' woods\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2814",
+"enemy": "Slavers",
+"land": "Mountains",
+"place": "kept",
+"was": "The frozen quarry",
+"name": "The frozen quarry",
+"concept": "A deep snowy pit with ropes, cranes and cut blocks of stone and ice.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4758",
+"enemy": "Slavers",
+"land": "Caves",
+"place": "renamed",
+"was": "The thrall mines",
+"name": "The salt mines",
+"concept": "White tunnels cut through solid salt, with rail carts and thralls with pickaxes.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the thrall mines\" -> \"the salt mines\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0922",
+"enemy": "Slavers",
+"land": "Waterside",
+"place": "kept",
+"was": "The galley docks",
+"name": "The galley docks",
+"concept": "A long stone quay with big rowing ships, piles of chain and cages waiting to be loaded.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0123",
+"enemy": "Slavers",
+"land": "Wastes",
+"place": "kept",
+"was": "The slavers' camp",
+"name": "The slavers' camp",
+"concept": "A mud-brick yard in the desert, with rows of pens around one well and camels tied outside.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1681",
+"enemy": "Slavers",
+"land": "Ruins",
+"place": "new",
+"was": "The dig of the bound",
+"name": "The gladiator school",
+"concept": "A crumbling old school for gladiators, with a sand yard, wooden dummies and rows of small cells.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5094",
+"enemy": "Slavers",
+"land": "Settlement",
+"place": "new",
+"was": "The emptied village",
+"name": "The slave market",
+"concept": "A town square with a wooden stage in the middle and barred pens on every side.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5282",
+"enemy": "Slavers",
+"land": "Stronghold",
+"place": "kept",
+"was": "The thrall prison",
+"name": "The thrall prison",
+"concept": "A grey prison castle, with floor upon floor of barred cells around one deep yard.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2618",
+"enemy": "Slavers",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The taken temple",
+"name": "The cage temple",
+"concept": "A white hilltop temple turned into a prison, with iron cages hung between its pillars.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the taken temple\" -> \"the cage temple\"; 2 also: \"the cells\" -> \"the cages\"; 3: \"freed the taken temple\" -> \"freed the cage temple\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3409",
+"enemy": "Slavers",
+"land": "Otherworld",
+"place": "kept",
+"was": "The demon bazaar",
+"name": "The demon bazaar",
+"concept": "A market of red tents under a burning sky, where demons bargain for people.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2679",
+"enemy": "Slimes",
+"land": "Wilderness",
+"place": "renamed",
+"was": "The ooze swamp",
+"name": "The slime swamp",
+"concept": "A bubbling green swamp with rotten trees and narrow plank paths.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the ooze swamp\" -> \"the slime swamp\", and \"oozes\" -> \"slimes\" (3: title too)",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2235",
+"enemy": "Slimes",
+"land": "Mountains",
+"place": "kept",
+"was": "The ice crevasse",
+"name": "The ice crevasse",
+"concept": "A deep blue crack in a glacier, with snow bridges and slime frozen in its walls.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1331",
+"enemy": "Slimes",
+"land": "Caves",
+"place": "kept",
+"was": "The sewers",
+"name": "The sewers",
+"concept": "Wide brick tunnels under a city, with green water running down the middle.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3120",
+"enemy": "Slimes",
+"land": "Waterside",
+"place": "kept",
+"was": "The tide pools",
+"name": "The tide pools",
+"concept": "A rocky shore at low tide, with hundreds of pools full of bright jelly.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1958",
+"enemy": "Slimes",
+"land": "Wastes",
+"place": "kept",
+"was": "The tar pits",
+"name": "The tar pits",
+"concept": "A dry plain of black, bubbling tar pools, with old bones sticking out of them.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2929",
+"enemy": "Slimes",
+"land": "Ruins",
+"place": "kept",
+"was": "The flooded ruins",
+"name": "The flooded ruins",
+"concept": "A sunken old city with green water up to its windowsills.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4434",
+"enemy": "Slimes",
+"land": "Settlement",
+"place": "renamed",
+"was": "The spill town",
+"name": "The slime town",
+"concept": "A steep cobbled town where coloured slime pours out of every drain and runs down the high street.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the spill town\" -> \"the slime town\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2663",
+"enemy": "Slimes",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The moat and drains",
+"name": "The slime castle",
+"concept": "An old castle with green jelly filling its moat, drains and cellars and bulging from its windows.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2509",
+"enemy": "Slimes",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The broken laboratory",
+"name": "The alchemist's laboratory",
+"concept": "A wrecked laboratory with smashed glass tanks and bright slime dripping down the shelves.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the broken laboratory\" -> \"the alchemist's laboratory\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4712",
+"enemy": "Slimes",
+"land": "Otherworld",
+"place": "new",
+"was": "The primordial sea",
+"name": "The candy land",
+"concept": "A land of gingerbread houses, candy trees and rivers of bright syrup.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0378",
+"enemy": "Soldiers",
+"land": "Wilderness",
+"place": "kept",
+"was": "The forest camp",
+"name": "The forest camp",
+"concept": "A tidy army camp in a pine clearing, with straight rows of tents around a parade ground.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2452",
+"enemy": "Soldiers",
+"land": "Mountains",
+"place": "kept",
+"was": "The border wall",
+"name": "The border wall",
+"concept": "A high stone wall with towers, closing a snowy mountain pass from side to side.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2193",
+"enemy": "Soldiers",
+"land": "Caves",
+"place": "kept",
+"was": "The siege tunnels",
+"name": "The siege tunnels",
+"concept": "Narrow tunnels dug under a castle, held up by timber and packed with gunpowder barrels.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4519",
+"enemy": "Soldiers",
+"land": "Waterside",
+"place": "kept",
+"was": "The river crossing",
+"name": "The river crossing",
+"concept": "A wide shallow river with a bridge of boats and earth walls on both banks.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4359",
+"enemy": "Soldiers",
+"land": "Wastes",
+"place": "kept",
+"was": "The desert fort",
+"name": "The desert fort",
+"concept": "A square mud-brick fort standing alone in the dunes, with a flag on its tower.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0389",
+"enemy": "Soldiers",
+"land": "Ruins",
+"place": "new",
+"was": "The dug-in ruins",
+"name": "The besieged city",
+"concept": "A walled city under attack, with broken gates, burning roofs and ladders against its walls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3775",
+"enemy": "Soldiers",
+"land": "Settlement",
+"place": "kept",
+"was": "The occupied town",
+"name": "The occupied town",
+"concept": "A walled town full of soldiers, with barricades in the streets and cannons on the square.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1916",
+"enemy": "Soldiers",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The fort",
+"name": "The star fort",
+"concept": "A star-shaped stone fortress with thick low walls, rows of cannons and a wide drill yard.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1, 2, 3: \"the army's fort camp\", 4: \"the fort camp\" -> \"the star fort\"; 3 also: \"the command tent\" (text and title) -> \"the commander's rooms\" or similar, it is a stone fortress",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3260",
+"enemy": "Soldiers",
+"land": "Sanctum",
+"place": "renamed",
+"was": "The garrisoned abbey",
+"name": "The soldiers' abbey",
+"concept": "An old abbey used as an army base, with horses in the cloister and bunks in the church.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the garrisoned abbey\" -> \"the soldiers' abbey\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4351",
+"enemy": "Soldiers",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The endless war",
+"name": "The endless battlefield",
+"concept": "A muddy battlefield that never ends, full of smoke, torn flags and broken siege towers.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the endless war\" -> \"the endless battlefield\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1397",
+"enemy": "Spirits",
+"land": "Wilderness",
+"place": "kept",
+"was": "The sacred grove",
+"name": "The sacred grove",
+"concept": "A quiet grove of ancient trees tied with ropes and ribbons, with small lights between them.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3872",
+"enemy": "Spirits",
+"land": "Mountains",
+"place": "kept",
+"was": "The peak shrine",
+"name": "The peak shrine",
+"concept": "A shrine on a rocky peak under hundreds of prayer flags, with huts and caves along the path up.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3248",
+"enemy": "Spirits",
+"land": "Caves",
+"place": "kept",
+"was": "The holy grotto",
+"name": "The holy grotto",
+"concept": "A chain of mossy caves with clear springs, and little offerings on every ledge.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2024",
+"enemy": "Spirits",
+"land": "Waterside",
+"place": "kept",
+"was": "The holy lake",
+"name": "The holy lake",
+"concept": "A still lake with hundreds of tiny candle boats, and a wooden shrine on an island.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0594",
+"enemy": "Spirits",
+"land": "Wastes",
+"place": "renamed",
+"was": "The cairn wastes",
+"name": "The totem plain",
+"concept": "A bare windy plain with stacks of stones and tall carved poles.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the cairn wastes\" -> \"the totem plain\"; 1 also: \"a narrow gap\" -> \"a narrow gap between two stacks of stones\", as the plain is open",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1257",
+"enemy": "Spirits",
+"land": "Ruins",
+"place": "kept",
+"was": "The old gods' shrine",
+"name": "The old gods' shrine",
+"concept": "An overgrown hillside shrine, with broken gates, stone foxes and a long mossy stair.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2054",
+"enemy": "Spirits",
+"land": "Settlement",
+"place": "kept",
+"was": "The festival village",
+"name": "The festival village",
+"concept": "A village in the middle of its yearly festival, with a maypole, bonfires and food stalls.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0609",
+"enemy": "Spirits",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The ancestral hillfort",
+"name": "The haunted hillfort",
+"concept": "The grassy rings of an ancient hillfort, where ghostly fires still burn at night.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the ancestral hillfort\" -> \"the haunted hillfort\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4061",
+"enemy": "Spirits",
+"land": "Sanctum",
+"place": "kept",
+"was": "The bell temple",
+"name": "The bell temple",
+"concept": "A wooden hill temple with bells of every size hanging from its roofs and trees.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4928",
+"enemy": "Spirits",
+"land": "Otherworld",
+"place": "kept",
+"was": "The spirit tree",
+"name": "The spirit tree",
+"concept": "A tree as tall as a mountain, with paths and shrines all along its branches.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3458",
+"enemy": "Tribesmen",
+"land": "Wilderness",
+"place": "new",
+"was": "The jungle village",
+"name": "The city of gold",
+"concept": "A hidden jungle city of stepped temples, with gold on its roofs, doors and statues.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3264",
+"enemy": "Tribesmen",
+"land": "Mountains",
+"place": "kept",
+"was": "The frost camp",
+"name": "The frost camp",
+"concept": "A camp of hide huts on a frozen lake, with fishing holes cut in the ice.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5053",
+"enemy": "Tribesmen",
+"land": "Caves",
+"place": "kept",
+"was": "The painted caves",
+"name": "The painted caves",
+"concept": "Big dry caves with every wall covered in paintings of hunters and animals.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0929",
+"enemy": "Tribesmen",
+"land": "Waterside",
+"place": "kept",
+"was": "The stilt village",
+"name": "The stilt village",
+"concept": "A village of reed huts on tall stilts in a lake, with canoes tied below.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3747",
+"enemy": "Tribesmen",
+"land": "Wastes",
+"place": "new",
+"was": "The nomad tents",
+"name": "The cliff city",
+"concept": "A city of houses and temples cut into red canyon walls, joined by ladders.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5127",
+"enemy": "Tribesmen",
+"land": "Ruins",
+"place": "renamed",
+"was": "The giants' halls",
+"name": "The giants' castle",
+"concept": "The ruined castle of giants, with tables as high as houses and hide huts on the floor below.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "1: \"the ruined stone halls in the hills\", 2, 4: \"the ruined halls\", 3: \"the giants' halls\" -> \"the giants' castle\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3296",
+"enemy": "Tribesmen",
+"land": "Settlement",
+"place": "renamed",
+"was": "The frontier post",
+"name": "The trading post",
+"concept": "A log-walled trading post with one muddy street, fur shops and horse corrals.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the frontier post\" -> \"the trading post\"",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1265",
+"enemy": "Tribesmen",
+"land": "Stronghold",
+"place": "kept",
+"was": "The hillfort",
+"name": "The hillfort",
+"concept": "A steep green hill ringed with log walls, with painted totem poles at each gate.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3896",
+"enemy": "Tribesmen",
+"land": "Sanctum",
+"place": "kept",
+"was": "The ancestor mound",
+"name": "The ancestor mound",
+"concept": "A huge earth mound with carved posts on top and a stone doorway into rooms of drums, bones and painted masks.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2366",
+"enemy": "Tribesmen",
+"land": "Otherworld",
+"place": "kept",
+"was": "The ancestors' hunting grounds",
+"name": "The ancestors' hunting grounds",
+"concept": "Endless golden grassland under a night sky, where herds of glowing animals run.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4591",
+"enemy": "Unknown",
+"land": "Wilderness",
+"place": "kept",
+"was": "The silent woods",
+"name": "The silent woods",
+"concept": "A dark pine wood, bare and still, with an abandoned camp in every clearing.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4005",
+"enemy": "Unknown",
+"land": "Mountains",
+"place": "new",
+"was": "The empty pass",
+"name": "The stone portals",
+"concept": "A grassy mountain ledge with a ring of tall stone gates, each showing a different place inside it.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"2",
+"3"
+]
+},
+{
+"id": "e1944",
+"enemy": "Unknown",
+"land": "Caves",
+"place": "renamed",
+"was": "The empty mine",
+"name": "The abandoned mine",
+"concept": "An abandoned mine with lamps still burning and tools dropped along the rails.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the empty mine\" -> \"the abandoned mine\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4912",
+"enemy": "Unknown",
+"land": "Waterside",
+"place": "kept",
+"was": "The fog shore",
+"name": "The fog shore",
+"concept": "A long grey beach in thick fog, with an old jetty, dark huts and one empty rowing boat.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4841",
+"enemy": "Unknown",
+"land": "Wastes",
+"place": "renamed",
+"was": "Footprints in the sand",
+"name": "The lost caravan",
+"concept": "A long line of wagons half covered by a sand dune, with nobody near them.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "ok"
+},
+"why": "1: \"the footprints\", 2: title \"Footprints in the Sand\" and \"The footprints in the sand\", 3: \"the footprints\" are the old place name -> \"a trail of footprints from the lost caravan\" or similar, and a new title for 2",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4874",
+"enemy": "Unknown",
+"land": "Ruins",
+"place": "new",
+"was": "The silent ruins",
+"name": "The bricked-up city",
+"concept": "A dead stone city where every door and window has been walled up from the outside.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0642",
+"enemy": "Unknown",
+"land": "Settlement",
+"place": "kept",
+"was": "The empty village",
+"name": "The empty village",
+"concept": "A village of thatched cottages with every door open, dinner still on the tables and nobody there.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3868",
+"enemy": "Unknown",
+"land": "Stronghold",
+"place": "kept",
+"was": "The abandoned fort",
+"name": "The abandoned fort",
+"concept": "An old border fort with its gate wide open and long claw marks down its walls.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3723",
+"enemy": "Unknown",
+"land": "Sanctum",
+"place": "new",
+"was": "The empty chapel",
+"name": "The faceless temple",
+"concept": "A grey old temple full of statues with smooth, blank faces, and fresh flowers at their feet.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1923",
+"enemy": "Unknown",
+"land": "Otherworld",
+"place": "renamed",
+"was": "The blank",
+"name": "The unfinished village",
+"concept": "A village that is only half there: half a house, half a bridge, then white nothing.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the half-drawn village\" -> \"the unfinished village\"; 3 also: \"on the empty plain\" -> \"in the white nothing\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5071",
+"enemy": "Vampires",
+"land": "Wilderness",
+"place": "kept",
+"was": "The black woods",
+"name": "The black woods",
+"concept": "A forest of black pines around an old hunting lodge full of trophies.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3698",
+"enemy": "Vampires",
+"land": "Mountains",
+"place": "kept",
+"was": "The ice palace",
+"name": "The ice palace",
+"concept": "A glittering palace of blue ice, with frozen banners, a high throne and coffins sealed in the walls.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3509",
+"enemy": "Vampires",
+"land": "Caves",
+"place": "kept",
+"was": "The blood cellars",
+"name": "The blood cellars",
+"concept": "Old brick wine cellars under a city, with coffins lying between the huge barrels.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1391",
+"enemy": "Vampires",
+"land": "Waterside",
+"place": "kept",
+"was": "The misty lake isle",
+"name": "The misty lake isle",
+"concept": "A pale manor on an island in a misty lake, with willows, swans and a black jetty.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3892",
+"enemy": "Vampires",
+"land": "Wastes",
+"place": "renamed",
+"was": "The desert caravanserai",
+"name": "The desert inn",
+"concept": "A walled inn for caravans, alone in moonlit dunes, with every window sealed.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the desert caravanserai\" -> \"the desert inn\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3817",
+"enemy": "Vampires",
+"land": "Ruins",
+"place": "kept",
+"was": "The old noble quarter",
+"name": "The old noble quarter",
+"concept": "A street of ruined mansions with broken balconies and dead rose gardens.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "name",
+"4": "ok"
+},
+"why": "3: \"the castle hall\" -> \"the hall of the biggest mansion\", as it is a street of mansions",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2622",
+"enemy": "Vampires",
+"land": "Settlement",
+"place": "kept",
+"was": "The shuttered town",
+"name": "The shuttered town",
+"concept": "A steep old town with every shutter closed and garlic hanging on every door.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5216",
+"enemy": "Vampires",
+"land": "Stronghold",
+"place": "renamed",
+"was": "The dark castle",
+"name": "The vampire's castle",
+"concept": "A tall black castle on a cliff, with long red-carpeted halls and narrow coloured windows.",
+"stories": {
+"1": "name",
+"2": "name",
+"3": "name",
+"4": "name"
+},
+"why": "all: \"the dark castle\" -> \"the vampire's castle\"",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3608",
+"enemy": "Vampires",
+"land": "Sanctum",
+"place": "new",
+"was": "The desecrated cathedral",
+"name": "The dark convent",
+"concept": "A walled convent with a black cloister, locked cells and one huge red window.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1632",
+"enemy": "Vampires",
+"land": "Otherworld",
+"place": "kept",
+"was": "The red-moon ballroom",
+"name": "The red-moon ballroom",
+"concept": "A vampire palace of grand ballrooms open to the night, under a red moon that fills half the sky.",
+"stories": {
+"1": "ok",
+"2": "ok",
+"3": "ok",
+"4": "ok"
+},
+"why": "",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0806",
+"enemy": "Catfolk Bazaar",
+"land": "Wilderness",
+"place": "new",
+"was": "The lantern orchard",
+"name": "The night market",
+"concept": "A crowded market of silk tents between old trees, lit by hundreds of paper lanterns.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1512",
+"enemy": "Catfolk Bazaar",
+"land": "Mountains",
+"place": "new",
+"was": "The glove pass",
+"name": "The caravan pass",
+"concept": "A high windy pass with a walled rest stop for traders, full of yaks, bales and tea fires.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2170",
+"enemy": "Catfolk Bazaar",
+"land": "Caves",
+"place": "new",
+"was": "The thimble tunnels",
+"name": "The hidden market",
+"concept": "A secret market in an old underground water hall, between hundreds of stone pillars.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3038",
+"enemy": "Catfolk Bazaar",
+"land": "Waterside",
+"place": "new",
+"was": "The tide-scale fair",
+"name": "The spice harbour",
+"concept": "A sunny stone quay where striped awnings shade heaps of bright spice.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0774",
+"enemy": "Catfolk Bazaar",
+"land": "Wastes",
+"place": "new",
+"was": "The mirage weighbacks",
+"name": "The great sphinx",
+"concept": "A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4503",
+"enemy": "Catfolk Bazaar",
+"land": "Ruins",
+"place": "new",
+"was": "The sunken receipt hall",
+"name": "The ruined baths",
+"concept": "A ruined marble bathhouse, its empty pools now full of rugs, lamps and cushions.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1306",
+"enemy": "Catfolk Bazaar",
+"land": "Settlement",
+"place": "new",
+"was": "Purrwick by night",
+"name": "The dyers' town",
+"concept": "A steep town of stairs and balconies, with long coloured cloths drying across every street.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0625",
+"enemy": "Catfolk Bazaar",
+"land": "Stronghold",
+"place": "new",
+"was": "The fort of nine locks",
+"name": "The auction house",
+"concept": "A rich round hall with rows of velvet seats around a small stage, and locked storerooms below it.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0361",
+"enemy": "Catfolk Bazaar",
+"land": "Sanctum",
+"place": "new",
+"was": "The oath of the last weight",
+"name": "The lucky cat temple",
+"concept": "A golden temple of many little halls, crowded with cat statues that each hold up one paw.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4210",
+"enemy": "Catfolk Bazaar",
+"land": "Otherworld",
+"place": "new",
+"was": "The house of second reflections",
+"name": "The mirror bazaar",
+"concept": "An endless hall of tall mirrors, with a market stall in front of each one and a different land behind the glass.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4943",
+"enemy": "Celestials",
+"land": "Wilderness",
+"place": "new",
+"was": "The larkward grove",
+"name": "The silver forest",
+"concept": "A silent forest of white trees and silver leaves, with marble angels standing among them.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1053",
+"enemy": "Celestials",
+"land": "Mountains",
+"place": "new",
+"was": "The mirror ascent",
+"name": "The cloud monastery",
+"concept": "A white monastery on a peak above the clouds, its courtyards joined by thin stone bridges.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0152",
+"enemy": "Celestials",
+"land": "Caves",
+"place": "new",
+"was": "The blind noon cistern",
+"name": "The crystal caves",
+"concept": "Bright caves full of clear crystals as big as trees.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5042",
+"enemy": "Celestials",
+"land": "Waterside",
+"place": "new",
+"was": "The pearl horizon stations",
+"name": "The island abbey",
+"concept": "A tall white abbey on a rock in the sea, reached by a sand road at low tide.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4900",
+"enemy": "Celestials",
+"land": "Wastes",
+"place": "new",
+"was": "The house of light measures",
+"name": "The tower to heaven",
+"concept": "An unfinished white tower rising out of the desert, so high that its top is lost in the clouds.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2961",
+"enemy": "Celestials",
+"land": "Ruins",
+"place": "new",
+"was": "The fallen firmament",
+"name": "The old observatory",
+"concept": "A ruined hilltop observatory with a cracked dome and a great brass telescope.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1218",
+"enemy": "Celestials",
+"land": "Settlement",
+"place": "new",
+"was": "The brass hospice",
+"name": "The hanging gardens",
+"concept": "A white hill city whose terraces overflow with flowers, trees and little waterfalls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2438",
+"enemy": "Celestials",
+"land": "Stronghold",
+"place": "new",
+"was": "The white pinion bastion",
+"name": "The flying castle",
+"concept": "A white castle on a floating rock, with waterfalls pouring off its edges into the clouds.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3508",
+"enemy": "Celestials",
+"land": "Sanctum",
+"place": "new",
+"was": "The silver vowel chapel",
+"name": "The temple of light",
+"concept": "A great round temple with a hole in its dome, where one beam of sunlight falls to the floor.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3707",
+"enemy": "Celestials",
+"land": "Otherworld",
+"place": "new",
+"was": "The horizon of wings",
+"name": "The court of heaven",
+"concept": "A huge open court of white marble on top of the clouds, with tall thrones in a half circle.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2747",
+"enemy": "Devils",
+"land": "Wilderness",
+"place": "new",
+"was": "The hornbeam surety",
+"name": "The dark carnival",
+"concept": "A carnival of black and red tents in a dead forest, with a slow carousel and crooked game stalls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2591",
+"enemy": "Devils",
+"land": "Mountains",
+"place": "new",
+"was": "The red frost lien",
+"name": "The witches' mountain",
+"concept": "A bald mountaintop with roaring bonfires around a black stone throne, and witches' huts and caves below it.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1025",
+"enemy": "Devils",
+"land": "Caves",
+"place": "new",
+"was": "The iron debt stacks",
+"name": "The prison pit",
+"concept": "A round pit going deep into the earth, with a road winding down its walls past hundreds of cell doors.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4196",
+"enemy": "Devils",
+"land": "Waterside",
+"place": "new",
+"was": "The counting hulk",
+"name": "The canal palaces",
+"concept": "Rich old palaces rising straight out of dark canals, with black boats at their doors.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3751",
+"enemy": "Devils",
+"land": "Wastes",
+"place": "new",
+"was": "The cinnabar bill kilns",
+"name": "The crossroads",
+"concept": "A lonely crossroads on a dry plain, with a gallows tree, an old inn and a small graveyard.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"2",
+"4"
+]
+},
+{
+"id": "e0241",
+"enemy": "Devils",
+"land": "Ruins",
+"place": "new",
+"was": "The ash chancery",
+"name": "The ruined opera house",
+"concept": "A grand opera house with a fallen roof, rows of torn velvet seats and a smashed chandelier.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1251",
+"enemy": "Devils",
+"land": "Settlement",
+"place": "new",
+"was": "Writwick houses",
+"name": "The gambling house",
+"concept": "A grand house full of red carpets, dice tables and crystal lamps.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2900",
+"enemy": "Devils",
+"land": "Stronghold",
+"place": "new",
+"was": "The clauseworks",
+"name": "The black courthouse",
+"concept": "A stern courthouse of black stone, with a high judge's bench and iron cages for the accused.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2649",
+"enemy": "Devils",
+"land": "Sanctum",
+"place": "new",
+"was": "The ember notary",
+"name": "The temple of contracts",
+"concept": "A rich dark temple with signed contracts all over its walls and giant golden scales on its altar.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0233",
+"enemy": "Devils",
+"land": "Otherworld",
+"place": "new",
+"was": "The court of unwritten years",
+"name": "The city of hell",
+"concept": "A proud red city under a burning sky, with iron towers, wide stairs and fountains of fire.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0412",
+"enemy": "Dragon Throne",
+"land": "Wilderness",
+"place": "new",
+"was": "The cedar charcoal road",
+"name": "The dragon stables",
+"concept": "A dry red pine forest around huge stone stables, where dragons are bred for riding.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1153",
+"enemy": "Dragon Throne",
+"land": "Mountains",
+"place": "new",
+"was": "The hotstone crown",
+"name": "The dragon stairs",
+"concept": "A stone stair of a thousand steps up a snowy mountain, with a guardhouse at every turn.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3154",
+"enemy": "Dragon Throne",
+"land": "Caves",
+"place": "new",
+"was": "The green-copper lung",
+"name": "The gold vaults",
+"concept": "Long polished halls cut into the rock, with arched bronze doors and rows of open gold chests.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1869",
+"enemy": "Dragon Throne",
+"land": "Waterside",
+"place": "new",
+"was": "The glass slipway",
+"name": "The iron shipyard",
+"concept": "A smoky shipyard where red warships with dragon heads stand half built.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1861",
+"enemy": "Dragon Throne",
+"land": "Wastes",
+"place": "new",
+"was": "The brazed scute road",
+"name": "The ruby mine",
+"concept": "A deep open pit in red desert sand, with ladders and wooden walkways down to the ruby seams.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0428",
+"enemy": "Dragon Throne",
+"land": "Ruins",
+"place": "new",
+"was": "The shattered kiln city",
+"name": "The dragon graveyard",
+"concept": "A rocky valley of enormous dragon skeletons, lying in broken stone tombs.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0492",
+"enemy": "Dragon Throne",
+"land": "Settlement",
+"place": "new",
+"was": "The red potters' row",
+"name": "The goldsmiths' town",
+"concept": "A rich hill town of smoking chimneys, with a glowing goldsmith's workshop at every door.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1396",
+"enemy": "Dragon Throne",
+"land": "Stronghold",
+"place": "new",
+"was": "The brass tooth redoubt",
+"name": "The dragon palace",
+"concept": "A gilded palace on a black rock, with doors and halls high enough for dragons.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4138",
+"enemy": "Dragon Throne",
+"land": "Sanctum",
+"place": "new",
+"was": "The kiln-host oracle",
+"name": "The fire temple",
+"concept": "A dark stone temple around a deep bowl of fire that never goes out.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1157",
+"enemy": "Dragon Throne",
+"land": "Otherworld",
+"place": "new",
+"was": "The bellows of noon",
+"name": "The sun forge",
+"concept": "A forge floating in a burning sky, with a small sun for its fire.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2523",
+"enemy": "Eastern Empire",
+"land": "Wilderness",
+"place": "new",
+"was": "The mulberry relay",
+"name": "The bamboo forest",
+"concept": "A tall green bamboo forest with a stone path, small bridges and a wooden teahouse.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4365",
+"enemy": "Eastern Empire",
+"land": "Mountains",
+"place": "new",
+"was": "The frost-screen terraces",
+"name": "The rice terraces",
+"concept": "Flooded rice fields stepping down a green mountainside, with thatched farmhouses between them.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4171",
+"enemy": "Eastern Empire",
+"land": "Caves",
+"place": "new",
+"was": "The porcelain rain galleries",
+"name": "The clay army tomb",
+"concept": "An emperor's underground tomb, with thousands of painted clay soldiers standing in rows.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4753",
+"enemy": "Eastern Empire",
+"land": "Waterside",
+"place": "new",
+"was": "The mirror-paddy locks",
+"name": "The misty gorge",
+"concept": "A slow green river between tall misty rock towers, with sailing boats and cliffside houses.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0173",
+"enemy": "Eastern Empire",
+"land": "Wastes",
+"place": "new",
+"was": "The silk rain compasses",
+"name": "The great wall",
+"concept": "An endless stone wall running over dry hills, with a watchtower on every ridge.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0531",
+"enemy": "Eastern Empire",
+"land": "Ruins",
+"place": "new",
+"was": "The cracked rain archive",
+"name": "The pagoda ruins",
+"concept": "A plain of tall grass with dozens of broken old pagodas.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0612",
+"enemy": "Eastern Empire",
+"land": "Settlement",
+"place": "new",
+"was": "The silk census ward",
+"name": "The tea town",
+"concept": "A hillside town of narrow stairs, red lanterns and open teahouses.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4992",
+"enemy": "Eastern Empire",
+"land": "Stronghold",
+"place": "new",
+"was": "The moving tally fortress",
+"name": "The winter palace",
+"concept": "A walled palace of red pillars and curved roofs around wide snowy courtyards.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3107",
+"enemy": "Eastern Empire",
+"land": "Sanctum",
+"place": "new",
+"was": "The ink river temple",
+"name": "The blossom temple",
+"concept": "A quiet red temple on a hill covered in pink cherry trees.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0215",
+"enemy": "Eastern Empire",
+"land": "Otherworld",
+"place": "new",
+"was": "The pavilion of suspended rain",
+"name": "The moon palace",
+"concept": "A palace of green jade on the white surface of the moon.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1400",
+"enemy": "Elven Woods",
+"land": "Wilderness",
+"place": "new",
+"was": "The holly weave",
+"name": "The autumn woods",
+"concept": "A forest of gold and red leaves, with carved stone arches over its paths.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1277",
+"enemy": "Elven Woods",
+"land": "Mountains",
+"place": "new",
+"was": "The juniper cliff-garden",
+"name": "The hidden valley",
+"concept": "A green valley between snowy mountains, with slim white houses beside its waterfalls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4797",
+"enemy": "Elven Woods",
+"land": "Caves",
+"place": "new",
+"was": "The milkroot undergarden",
+"name": "The dark elf city",
+"concept": "A black city of thin towers in a huge cave, lit by purple lamps.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4221",
+"enemy": "Elven Woods",
+"land": "Waterside",
+"place": "new",
+"was": "The alderlace boardwalks",
+"name": "The white pools",
+"concept": "A chain of round, still pools in a birch wood, with white stone steps down into the water.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4133",
+"enemy": "Elven Woods",
+"land": "Wastes",
+"place": "new",
+"was": "The stone seed asylum",
+"name": "The petrified forest",
+"concept": "A dry plain of fallen tree trunks that have turned into coloured stone.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"2",
+"4"
+]
+},
+{
+"id": "e1215",
+"enemy": "Elven Woods",
+"land": "Ruins",
+"place": "new",
+"was": "The seed aqueduct",
+"name": "The fallen tree city",
+"concept": "An empty elf city carved inside one fallen tree as long as a town.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1073",
+"enemy": "Elven Woods",
+"land": "Settlement",
+"place": "new",
+"was": "Samara houses",
+"name": "The treetop village",
+"concept": "A village of round wooden houses high in the trees, joined by rope bridges.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3489",
+"enemy": "Elven Woods",
+"land": "Stronghold",
+"place": "new",
+"was": "The weirleaf stockade",
+"name": "The tree palace",
+"concept": "A palace grown out of living trees, with halls of arched branches and floors of moss.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2550",
+"enemy": "Elven Woods",
+"land": "Sanctum",
+"place": "new",
+"was": "The cradle of fallen seeds",
+"name": "The unicorn grove",
+"concept": "Sunny flower meadows between huge old oaks, where white unicorns graze around mossy stone shrines.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1121",
+"enemy": "Elven Woods",
+"land": "Otherworld",
+"place": "new",
+"was": "The tree of inside seasons",
+"name": "The forest of four seasons",
+"concept": "One forest where spring, summer, autumn and winter stand side by side.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1823",
+"enemy": "Golems",
+"land": "Wilderness",
+"place": "new",
+"was": "The marl kiln wood",
+"name": "The sleeping giants",
+"concept": "A green valley whose hills are sleeping stone giants, with trees growing on their backs.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2423",
+"enemy": "Golems",
+"land": "Mountains",
+"place": "new",
+"was": "The iron snowmelt pit",
+"name": "The giants' bridge",
+"concept": "A massive stone bridge over a misty gorge, with a gatehouse at each end and rooms inside its pillars.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2117",
+"enemy": "Golems",
+"land": "Caves",
+"place": "new",
+"was": "The cast-bone ossuary",
+"name": "The iron foundry",
+"concept": "A huge underground foundry with pots of molten iron hanging on chains.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3844",
+"enemy": "Golems",
+"land": "Waterside",
+"place": "new",
+"was": "The tideweight lock",
+"name": "The stone giant's harbour",
+"concept": "A port under a stone giant who stands with one foot on each side of the harbour mouth.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3137",
+"enemy": "Golems",
+"land": "Wastes",
+"place": "new",
+"was": "The chalk mold terraces",
+"name": "The clay pits",
+"concept": "Wide pits of wet grey clay with wooden cranes and rows of half-made clay men.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3329",
+"enemy": "Golems",
+"land": "Ruins",
+"place": "new",
+"was": "The pieced colossus",
+"name": "The labyrinth",
+"concept": "A roofless old stone maze, so big that whole trees grow in its squares.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1355",
+"enemy": "Golems",
+"land": "Settlement",
+"place": "new",
+"was": "The spindle village",
+"name": "The golem village",
+"concept": "A tidy stone village built for giants, with doors, benches and wells three times the usual size.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5177",
+"enemy": "Golems",
+"land": "Stronghold",
+"place": "new",
+"was": "The quarried bolt",
+"name": "The walking fortress",
+"concept": "A stone fortress that walks on four enormous stone legs.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3886",
+"enemy": "Golems",
+"land": "Sanctum",
+"place": "new",
+"was": "The quiet mold temple",
+"name": "The mad doctor's tower",
+"concept": "A tall stone tower in a storm, with operating tables, jars and a lightning rod through its roof.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4584",
+"enemy": "Golems",
+"land": "Otherworld",
+"place": "new",
+"was": "The quarry of missing shapes",
+"name": "The giant chessboard",
+"concept": "An endless black and white chessboard, with stone chess pieces as tall as towers.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5130",
+"enemy": "Northern Jarldom",
+"land": "Wilderness",
+"place": "new",
+"was": "The resin watch",
+"name": "The rune forest",
+"concept": "A dark fir forest with glowing runes cut into its trees and boulders.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4901",
+"enemy": "Northern Jarldom",
+"land": "Mountains",
+"place": "new",
+"was": "The snowbound skerry road",
+"name": "The hot springs",
+"concept": "Steaming blue pools between snowy black rocks, with log bathhouses beside them.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4713",
+"enemy": "Northern Jarldom",
+"land": "Caves",
+"place": "new",
+"was": "The whalebone cold dock",
+"name": "The ice caves",
+"concept": "Clear blue caves under a glacier, with an old longship frozen in the wall.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2707",
+"enemy": "Northern Jarldom",
+"land": "Waterside",
+"place": "new",
+"was": "The salt-shed delta",
+"name": "The longship harbour",
+"concept": "A harbour of dark timber piers between steep cliffs, with longships pulled up beside grass-roofed boathouses.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3614",
+"enemy": "Northern Jarldom",
+"land": "Wastes",
+"place": "new",
+"was": "The ash antler wells",
+"name": "The iceberg sea",
+"concept": "A dark cold sea crowded with icebergs, with blue caves, ledges and snow bridges between them.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0237",
+"enemy": "Northern Jarldom",
+"land": "Ruins",
+"place": "new",
+"was": "The burnt moot ship",
+"name": "The longship graves",
+"concept": "A grassy hill of half-buried longships, their dragon heads still looking out of the ground.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3797",
+"enemy": "Northern Jarldom",
+"land": "Settlement",
+"place": "new",
+"was": "The gray netstead",
+"name": "The brewery town",
+"concept": "A snowy timber town built around a big brewery, with stacked barrels and loud beer halls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2213",
+"enemy": "Northern Jarldom",
+"land": "Stronghold",
+"place": "new",
+"was": "The shieldloom palisade",
+"name": "The jarl's hall",
+"concept": "A great timber hall on a hill, standing over a crowd of grass-roofed houses.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0292",
+"enemy": "Northern Jarldom",
+"land": "Sanctum",
+"place": "new",
+"was": "The winter heel of thunder",
+"name": "The thunder temple",
+"concept": "A tall black wooden temple with dragon heads on its roofs and a great iron hammer inside.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2952",
+"enemy": "Northern Jarldom",
+"land": "Otherworld",
+"place": "new",
+"was": "The cairns of twice winter",
+"name": "The hall of heroes",
+"concept": "A golden feast hall without end, roofed with shields and full of long tables.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2241",
+"enemy": "Orc Horde",
+"land": "Wilderness",
+"place": "new",
+"was": "The split tusk run",
+"name": "The great steppe",
+"concept": "A sea of tall grass with hundreds of round felt tents and herds of riding boars.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0910",
+"enemy": "Orc Horde",
+"land": "Mountains",
+"place": "new",
+"was": "The mule flintcut",
+"name": "The weapon forges",
+"concept": "Smoky open forges on the ledges of a black mountain, with heaps of axes and armour.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0688",
+"enemy": "Orc Horde",
+"land": "Caves",
+"place": "new",
+"was": "The salting stone warren",
+"name": "The war beast caves",
+"concept": "Big stinking caves closed with iron gates, where the orcs keep their war beasts.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2933",
+"enemy": "Orc Horde",
+"land": "Waterside",
+"place": "new",
+"was": "The ox ferry buttress",
+"name": "The war rafts",
+"concept": "A wide brown river crowded with log rafts as big as villages, carrying tents and catapults.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3014",
+"enemy": "Orc Horde",
+"land": "Wastes",
+"place": "new",
+"was": "The redslag race ditch",
+"name": "The boar racetrack",
+"concept": "A dusty round track with log stands, and pens of giant boars behind it.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4760",
+"enemy": "Orc Horde",
+"land": "Ruins",
+"place": "new",
+"was": "The toppled racecourse",
+"name": "The old colosseum",
+"concept": "A broken old stone arena where orcs hold fights again, with cages under the sand.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5341",
+"enemy": "Orc Horde",
+"land": "Settlement",
+"place": "new",
+"was": "The smoke drovers' end",
+"name": "The orc town",
+"concept": "A loud town of round iron-plated huts, tusk gates and roasting pits.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5027",
+"enemy": "Orc Horde",
+"land": "Stronghold",
+"place": "new",
+"was": "The bent-horn corral",
+"name": "The siege yard",
+"concept": "A muddy walled yard full of half-built catapults, battering rams and siege towers.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0851",
+"enemy": "Orc Horde",
+"land": "Sanctum",
+"place": "new",
+"was": "The shrine of borrowed beats",
+"name": "The drum temple",
+"concept": "A round temple of hides and tusks, with drums taller than a man along its walls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4662",
+"enemy": "Orc Horde",
+"land": "Otherworld",
+"place": "new",
+"was": "The drumskin horizon",
+"name": "The mountain of skulls",
+"concept": "A mountain made of skulls under a red sky, with a stone throne on top.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1532",
+"enemy": "Southern Isles",
+"land": "Wilderness",
+"place": "new",
+"was": "The breadfruit cordage",
+"name": "Skull island",
+"concept": "A jungle island under a mountain shaped like a skull.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1002",
+"enemy": "Southern Isles",
+"land": "Mountains",
+"place": "new",
+"was": "The wreckmast saddle",
+"name": "The waterfall cliffs",
+"concept": "Steep green cliffs full of waterfalls, with rope bridges in front and caves behind the water.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e5208",
+"enemy": "Southern Isles",
+"land": "Caves",
+"place": "new",
+"was": "The tortoise bilge caves",
+"name": "The blue grotto",
+"concept": "Sea caves full of glowing blue water, big enough to sail into.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0730",
+"enemy": "Southern Isles",
+"land": "Waterside",
+"place": "new",
+"was": "The painted reef yard",
+"name": "The great warship",
+"concept": "A huge sailing ship out at sea, with golden carvings, three cannon decks and a forest of ropes and masts.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2792",
+"enemy": "Southern Isles",
+"land": "Wastes",
+"place": "new",
+"was": "The stranded scrimshaw pans",
+"name": "The genie's palace",
+"concept": "A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0830",
+"enemy": "Southern Isles",
+"land": "Ruins",
+"place": "new",
+"was": "The stranded bell port",
+"name": "The jungle temple",
+"concept": "A lost stone temple deep in the jungle, with doors like snake mouths, monkeys and thick roots.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3563",
+"enemy": "Southern Isles",
+"land": "Settlement",
+"place": "new",
+"was": "The sail block houses",
+"name": "The boat town",
+"concept": "A town of boats and rafts tied together, joined by planks and shaded by colourful sails.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2867",
+"enemy": "Southern Isles",
+"land": "Stronghold",
+"place": "new",
+"was": "The lane of chained masts",
+"name": "The prince's palace",
+"concept": "An open palace of white stone and blue tiles on a cliff above the sea, full of fountains.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1759",
+"enemy": "Southern Isles",
+"land": "Sanctum",
+"place": "new",
+"was": "The reef compass shrine",
+"name": "The sea god's temple",
+"concept": "A white temple on a rock in the surf, with a giant statue of the sea god holding a trident.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1706",
+"enemy": "Southern Isles",
+"land": "Otherworld",
+"place": "new",
+"was": "The low moon flotilla",
+"name": "The turtle island",
+"concept": "A green island on the back of a giant sea turtle, swimming through a sea of stars.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0205",
+"enemy": "Western Kingdom",
+"land": "Wilderness",
+"place": "new",
+"was": "The royal hawthorn hunt",
+"name": "The king's forest",
+"concept": "A sunny royal forest with wide riding paths, deer and a timbered hunting lodge.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1928",
+"enemy": "Western Kingdom",
+"land": "Mountains",
+"place": "new",
+"was": "The bent stag hostel",
+"name": "The burrow village",
+"concept": "A village of cosy homes with round doors, dug into steep green hills.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2026",
+"enemy": "Western Kingdom",
+"land": "Caves",
+"place": "new",
+"was": "The chalk sapper courts",
+"name": "The secret passages",
+"concept": "Secret tunnels under a great palace, with brick arches, hidden doors and peepholes.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3617",
+"enemy": "Western Kingdom",
+"land": "Waterside",
+"place": "new",
+"was": "The silver weir mills",
+"name": "The lake castle",
+"concept": "A small grey castle on an island in a clear lake, where a hand holds a sword up out of the water.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0789",
+"enemy": "Western Kingdom",
+"land": "Wastes",
+"place": "new",
+"was": "The burnt standard roads",
+"name": "The windmill plain",
+"concept": "A dry plain of yellow grass, with a long row of old windmills.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1845",
+"enemy": "Western Kingdom",
+"land": "Ruins",
+"place": "new",
+"was": "The stone siege nursery",
+"name": "The old aqueduct",
+"concept": "A long line of broken stone arches across a green valley, with cottages built underneath.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4304",
+"enemy": "Western Kingdom",
+"land": "Settlement",
+"place": "new",
+"was": "The foxed ribbon borough",
+"name": "The tournament town",
+"concept": "A small town hung with flags, with a jousting track, wooden stands and bright striped tents beside its walls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2281",
+"enemy": "Western Kingdom",
+"land": "Stronghold",
+"place": "new",
+"was": "The faceted shield keep",
+"name": "The white castle",
+"concept": "A proud white castle with blue roofs, a wide moat and a rose garden inside its walls.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3966",
+"enemy": "Western Kingdom",
+"land": "Sanctum",
+"place": "new",
+"was": "The candle of field honors",
+"name": "The field of swords",
+"concept": "A quiet green hill where hundreds of old swords stand in the ground around a small white chapel.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0009",
+"enemy": "Western Kingdom",
+"land": "Otherworld",
+"place": "new",
+"was": "The heraldry inside the shield",
+"name": "The storybook land",
+"concept": "A land of folded paper, where castles and forests stand up like the pages of a pop-up book.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3639",
+"enemy": "Wolfkin Tribes",
+"land": "Wilderness",
+"place": "new",
+"was": "The shoulder-pine runs",
+"name": "The snowy pines",
+"concept": "A deep pine forest in snow, with hide tents, sledges and drying racks in its clearings.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0070",
+"enemy": "Wolfkin Tribes",
+"land": "Mountains",
+"place": "new",
+"was": "The howl breaks",
+"name": "The hawk cliffs",
+"concept": "High windy cliffs with wooden ledges, ladders and big nests for hunting hawks.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3183",
+"enemy": "Wolfkin Tribes",
+"land": "Caves",
+"place": "new",
+"was": "The basalt sleeping rings",
+"name": "The winter dens",
+"concept": "Warm round caves lined with furs, joined by low tunnels to one big fire hall.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2577",
+"enemy": "Wolfkin Tribes",
+"land": "Waterside",
+"place": "new",
+"was": "The reed spoor causeway",
+"name": "The salmon river",
+"concept": "A fast, cold river full of leaping salmon, with wooden fish traps and smokehouses.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e4783",
+"enemy": "Wolfkin Tribes",
+"land": "Wastes",
+"place": "new",
+"was": "The noon nose stones",
+"name": "The mammoth plains",
+"concept": "A frozen yellow plain with herds of mammoths, and tents held up by their bones.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e0471",
+"enemy": "Wolfkin Tribes",
+"land": "Ruins",
+"place": "new",
+"was": "The mute echo towers",
+"name": "The wolf gate",
+"concept": "A ruined hill town whose only gate is a huge stone wolf's head with open jaws.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4405",
+"enemy": "Wolfkin Tribes",
+"land": "Settlement",
+"place": "new",
+"was": "The blackwing rooftops",
+"name": "The sled dog village",
+"concept": "A snowy village of log cabins and kennels, with sleds and barking dogs in every yard.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3242",
+"enemy": "Wolfkin Tribes",
+"land": "Stronghold",
+"place": "new",
+"was": "The winggate palisade",
+"name": "The tusk fort",
+"concept": "A round hillfort with walls of mammoth tusks and bones.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3342",
+"enemy": "Wolfkin Tribes",
+"land": "Sanctum",
+"place": "new",
+"was": "The chapel of falling wings",
+"name": "The howling rock",
+"concept": "A flat rock on a bare hilltop under the full moon, with bone charms on poles and a ring of dens below.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e0843",
+"enemy": "Wolfkin Tribes",
+"land": "Otherworld",
+"place": "new",
+"was": "The wind's empty roosts",
+"name": "The moonlit forest",
+"concept": "An endless night forest under a moon so big that it touches the trees.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2543",
+"enemy": "Zombies",
+"land": "Wilderness",
+"place": "new",
+"was": "The windfallen funeral road",
+"name": "The old sawmill",
+"concept": "A mossy sawmill beside a forest stream, with a big water wheel and tree trunks stacked high.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e1665",
+"enemy": "Zombies",
+"land": "Mountains",
+"place": "new",
+"was": "The avalanche burial chairs",
+"name": "The snowed-in inn",
+"concept": "A big wooden mountain inn, buried in snow up to its windows, with its front door broken in.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e4553",
+"enemy": "Zombies",
+"land": "Caves",
+"place": "new",
+"was": "The wax urn galleries",
+"name": "The cold morgue",
+"concept": "Whitewashed cellars under a city, where covered bodies lie on rows of stone tables.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e5180",
+"enemy": "Zombies",
+"land": "Waterside",
+"place": "new",
+"was": "The tidewake pontoons",
+"name": "The witch's swamp",
+"concept": "A black swamp with hands reaching out of the mud, around a witch's hut on two giant chicken legs.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2029",
+"enemy": "Zombies",
+"land": "Wastes",
+"place": "new",
+"was": "The sunstamp necropolis",
+"name": "The pharaoh's tomb",
+"concept": "A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e1443",
+"enemy": "Zombies",
+"land": "Ruins",
+"place": "new",
+"was": "The bleached infirmary",
+"name": "The old market hall",
+"concept": "A huge covered market in a ruined city, its shops looted and its gates barred from inside.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e3963",
+"enemy": "Zombies",
+"land": "Settlement",
+"place": "new",
+"was": "The folded shutters",
+"name": "The old hospital",
+"concept": "An old stone hospital with boarded-up windows, its long halls still full of beds.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"4"
+]
+},
+{
+"id": "e2741",
+"enemy": "Zombies",
+"land": "Stronghold",
+"place": "new",
+"was": "The sealed field citadel",
+"name": "The necromancer's tower",
+"concept": "A black tower with green light in its windows, above a field of open graves.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e3269",
+"enemy": "Zombies",
+"land": "Sanctum",
+"place": "new",
+"was": "The chapel of shut mouths",
+"name": "The boarded-up church",
+"concept": "A big old church with planks nailed over its doors and windows, and a tower and crypt full of barricades.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+},
+{
+"id": "e2121",
+"enemy": "Zombies",
+"land": "Otherworld",
+"place": "new",
+"was": "The salt funeral loop",
+"name": "The endless graveyard",
+"concept": "Gravestones, tombs and little chapels as far as the eye can see, under a sickly green sky.",
+"stories": {
+"1": "rewrite",
+"2": "rewrite",
+"3": "rewrite",
+"4": "rewrite"
+},
+"why": "another place now",
+"picture": [
+"3"
+]
+}
+]

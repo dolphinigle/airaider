@@ -123,13 +123,13 @@ KEYS = ['gold', 'loot box', 'recruit', 'captive', 'material', 'goods', 'valuable
 # the sprites' poses (unit-art.md section 8), and what each may be used on
 POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing',), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
 ONLY = {'Negotiation': ('person',), 'Leadership': ('person',), 'Intimidation': ('person', 'animal'), 'Animal Handling': ('animal',)}   # never a merc talking to a box
-SECOND = ('Roguery', 'Negotiation', 'Intimidation', 'Doctor')   # their Work picture has a second person drawn in it, so Work never plays at a curio
+# a Work picture with a second person drawn in it (Roguery, Doctor) is fine at a curio: "as long as player believes in their head" (the designer). Rogues pick locks
 CURIOS = {"The robbers' woods": '''
 Toll keeper | A cocky robber woman sitting on a chest of coins, holding out her open hand. | person | Intimidation: scares her off the chest (Angry); Roguery: pretends to be sent by the chief to collect the coins (Talk) | gold | Toll bridge, Cart road
-Box in a stump | A locked box wedged deep in a split tree stump. | thing | Melee: splits the stump (Attack); Athletics: hauls the box out (Work) | loot box, valuable item | Lookout oak, Hidden spring
+Box in a stump | A locked box wedged deep in a split tree stump. | thing | Roguery: picks the lock (Work); Melee: splits the stump (Attack) | loot box, valuable item | Lookout oak, Hidden spring
 Plunder cart | A covered cart full of stolen barrels, with one wheel off. | thing | Crafting: puts the wheel back on (Work) | goods | Cart road, Robbers' camp
 Giant antlers | A stag's skull with enormous antlers, fixed to a wooden post. | thing | Crafting: saws the antlers off (Work); Melee: chops them off (Attack) | material | Practice glade, Tree huts
-Prisoner in a cage | A locked cage of thick logs with an angry red-haired woman inside, holding the bars. | thing | Smithing: hammers the lock off (Work); Athletics: heaves the door off its hinges (Work) | recruit | Robbers' camp, Loot cave
+Prisoner in a cage | A locked cage of thick logs with an angry red-haired woman inside, holding the bars. | thing | Roguery: picks the lock (Work); Athletics: heaves the door off its hinges (Work) | recruit | Robbers' camp, Loot cave
 Snoring lookout | A big bare-chested robber asleep against a crate, a horn in his lap. | person | Roguery: creeps up and takes his horn and weapon, so he gives up (Walk); Intimidation: wakes him with a roar, and he gives up (Angry) | captive | Lookout oak, Tree huts
 Half-cooked stew | A big black pot of deer stew over a small fire, with raw onions and carrots beside it. | thing | Cooking: finishes the stew for everyone (Work, then all Rest) | heals the squad | Robbers' camp, Charcoal clearing
 Grindstone | A big round grindstone on a wooden frame, with a bucket of water beside it. | thing | Smithing: sharpens everyone's weapons (Work) | next fight easier | Practice glade, Robbers' camp
@@ -138,7 +138,7 @@ Mushroom log | A rotten log covered in fat purple mushrooms, puffing out spores.
 Growling guard dog | A huge brown dog on a chain, growling with bared teeth. | animal | Animal Handling: calms it with soft words (Talk); Intimidation: stares it down until it backs off (Angry) | danger: one injury | Loot cave, Practice glade
 Barricade | A wall of felled trunks and thorn branches across the way. | thing | Melee: chops a way through (Attack); Athletics: drags the trunks aside (Work) | danger: the quest ends | Thorn tunnel, Toll bridge''',
 'The snowed-in inn': '''
-Innkeeper's strongbox | An old oak strongbox with iron bands and three big padlocks. | thing | Smithing: hammers the padlocks off (Work); Melee: smashes the lid in (Attack) | gold | Taproom, Wine cellar
+Innkeeper's strongbox | An old oak strongbox with iron bands and three big padlocks. | thing | Roguery: picks the padlocks (Work); Smithing: hammers the padlocks off (Work) | gold | Taproom, Wine cellar
 Buried coach | A fine travelling coach sunk in the snow up to its windows, with trunks tied on its roof. | thing | Athletics: hauls the trunks down (Work); Mining: digs the coach door free (Work) | loot box, goods | Mountain road, Front yard
 Frightened donkey | A shaggy donkey with full saddlebags, its ears flat and its eyes wide. | animal | Animal Handling: calms it with soft words (Talk) | goods | Stables, Front yard
 Stuffed snow bear | A huge stuffed white bear standing on its hind legs, with long claws. | thing | Tailoring: cuts off the thick fur (Work); Melee: chops off the claws (Attack) | material | Taproom, Guest corridor
@@ -173,4 +173,4 @@ if __name__ == '__main__':
         print(k, len(R), 'rooms', len(Q), 'curios', 'columns', {len(r) for r in R}, {len(q) for q in Q}); print('  not held', [x for x in KEYS if x not in held], 'unknown', [x for x in held if x not in KEYS])
         at = C(r.strip() for q in Q for r in q[5].split(',')); print('  rooms unknown', [r for r in at if r not in free], 'without a curio', [r for r in free if r not in at])
         W = [(q, w) for q in Q for w in ways(q)]; print('  skills', dict(C(w[0] for _, w in W))); print('  poses', dict(C(w[2] for _, w in W)))
-        print('  WRONG:', [(q[0], w[0], w[2]) for q, w in W if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],)) or (w[0] in SECOND and w[2].startswith('Work'))])
+        print('  WRONG:', [(q[0], w[0], w[2]) for q, w in W if q[2] not in POSES[w[2]] or q[2] not in ONLY.get(w[0], (q[2],))])

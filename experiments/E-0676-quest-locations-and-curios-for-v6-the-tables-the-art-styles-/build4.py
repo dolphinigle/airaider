@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""E-0676 rounds 3 and 4: concepts.py -> raw/round3/index.html (the style of guide/index.html)."""
+"""E-0676: locations.json, classics.txt and concepts.py -> raw/round3/index.html (the style of guide/index.html)."""
 import itertools, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import concepts as C
 css = re.search(r'<style>(.*?)</style>', open(H + '/guide/index.html').read(), re.S)[1]
 css += '''
 td.n{font-weight:700}td.w p{margin:0 0 6px}td.w p:last-child{margin:0}td.w i{font-style:normal;font-weight:700;color:var(--hot);white-space:nowrap}td.en{font-weight:700;color:var(--hot)}tr.first td{border-top:2px solid var(--hot)}.new{font-weight:600;color:var(--mute);font-size:14px;display:block}
-@media(max-width:700px){tr.more td.en{display:none}}'''
+.fil{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}.fil button,.fil select{font:inherit;font-weight:600;padding:7px 14px;border:1px solid var(--mute);border-radius:6px;background:none;color:inherit;cursor:pointer}.fil button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#1b2022}tr[hidden],.grp[hidden]{display:none!important}.fil select{background:var(--bg)}.fil :focus-visible{outline:2px solid var(--hot);outline-offset:2px}.mk span{display:block;font-size:14px;color:var(--mute)}.mk.new b{color:var(--hot)}@media(min-width:761px){.grp table{width:100%;table-layout:fixed}.grp th:nth-child(1){width:21%}.grp th:nth-child(3){width:12%}.grp th:nth-child(4){width:21%}}'''
 def T(head, rows, cls=None):
     body = ''.join(f'<tr class="{cls(i) if cls else ""}">' + ''.join(f'<td class="{k}">{c}</td>' for k, c in r) + '</tr>' for i, r in enumerate(rows))
     return '<div class="scroll"><table class="stack"><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>' + body + '</tbody></table></div>'
@@ -28,37 +28,39 @@ b += S('v5', 'What we take from v5', T(['v5 did this', 'For v6'], plain([
  ['Every room\'s prompt repeated the whole location and an enemy sign, so a lookout tower stood in most of the forest rooms', '<b>Changed.</b> A prompt is about its own room only'],
  ['One colour palette for each kind of land', '<b>Dropped.</b> No colour coding'],
  ['In 39% of the rooms the squad seemed to float, because the front edge of the ground was painted', '<b>Fixed</b> in the shared prompt lines: the ground runs to the bottom of the picture']])))
-P = C.rows(C.PLACES); rs = []; first = []
-for e, g in itertools.groupby(P, key=lambda p: p[0]):
-    for k, p in enumerate(g):
-        m = re.match(r'(.*?) \(was: (.*)\)', p[2]); nm = f'{m[1]}<span class="new">today: {m[2]}</span>' if m else p[2]
-        first.append(k == 0); rs.append([('en', e if k == 0 else ''), ('n', nm), ('', p[3]), ('', p[1])])
-n = [sum(len(C.NEW) > 0 and (p[0] in C.NEW) is t for p in P) for t in (True, False)]
-split = next(i for i, p in enumerate(P) if p[0] not in C.NEW)
-part = lambda a, z: T(['Enemy', 'Location', 'Concept', 'Land'], rs[a:z], lambda i: 'first' if first[a + i] else 'more')
+import json
+L = json.load(open(H + '/locations.json')); N = {m: sum(l['mark'] == m for l in L) for m in ('kept', 'renamed', 'new')}
+MK = {'kept': 'Kept', 'renamed': 'Renamed', 'new': 'New'}
+places = '<div class="fil" role="group" aria-label="Show"><button data-f="all" aria-pressed="true">All 360</button>' + ''.join(f'<button data-f="{m}" aria-pressed="false">{MK[m]} {N[m]}</button>' for m in MK) + '<label>Enemy <select id="en"><option value="">All 36</option>' + ''.join(f'<option>{e}</option>' for e in dict.fromkeys(l['enemy'] for l in L)) + '</select></label></div>'
+for e, g in itertools.groupby(L, key=lambda l: l['enemy']):
+    places += f'<div class="grp" data-e="{e}"><h3>{e}</h3>' + T(['Location', 'Concept', 'Land', 'For the events'], [[('n', l['name']), ('', l['concept']), ('', l['land']), ('mk ' + l['mark'], f'<b>{MK[l["mark"]]}</b>' + (f'<span>was: {l["was"]}</span>' if l['mark'] != 'kept' else ''))] for l in g]) + '</div>'
+places += '<p id="none" hidden>No location of that kind for this enemy.</p>'
 b += S('poses', 'Which pose a merc uses', '<p>The merc has ready-made pictures, so the curio must fit one of them.</p>' + T(['Pose', 'Used when the merc', 'Used on'], plain([
  ['<b>Attack</b>', 'hits it, shoots it or casts a spell on it', 'Anything'],
  ['<b>Work</b>', 'does a trade on it, such as hammering, sawing, digging or cooking', 'Things only'],
  ['<b>Talk</b>', 'persuades, tricks or calms', 'A person who is awake, or an animal'],
  ['<b>Angry</b>', 'frightens', 'A person or an animal'],
  ['<b>Walk</b>', 'sneaks up', 'A person or an animal'],
- ['<b>Rest</b>', 'sits down with the whole squad', 'Resting places']])) + '<p style="margin-top:16px"><b>Roguery, Negotiation, Intimidation and Doctor never use Work.</b> The Work pictures of those mercs have a second person drawn in them, for example a gambler across the table. So Roguery is for tricking people and sneaking, and locks are broken by a smith or a fighter.</p>')
+ ['<b>Rest</b>', 'sits down with the whole squad', 'Resting places']])) + '<p style="margin-top:16px">A Work picture may show the merc\'s own trade a little differently from the curio, such as a rogue with a dice cup beside a locked chest. That is fine: the player fills in the rest.</p>')
 w = ''
 for k in C.ROOMS:
     up = lambda s: s[0].upper() + s[1:]
     Q = C.rows(C.CURIOS[k]); here = lambda n: ', '.join(q[0] for q in Q if n in [x.strip() for x in q[5].split(',')]) or 'None: the boss is here'
-    w += f'<h3>{k}</h3><p>{next(p[3] for p in P if p[2] == k)}</p>' + T(['Room', 'Concept', 'Stands on', 'Where', 'Curios that can stand here'], [[('n', r[0]), ('', r[1]), ('', r[2]), ('', up(r[3])), ('', here(r[0]))] for r in C.rows(C.ROOMS[k])])
+    w += f'<h3>{k}</h3><p>{next(l["concept"] for l in L if l["name"] == k)}</p>' + T(['Room', 'Concept', 'Stands on', 'Where', 'Curios that can stand here'], [[('n', r[0]), ('', r[1]), ('', r[2]), ('', up(r[3])), ('', here(r[0]))] for r in C.rows(C.ROOMS[k])])
     w += '<p style="margin-top:26px"><b>Its curios</b></p>' + T(['Curio', 'Concept', 'What the merc does, and the pose', 'Holds', 'Can stand in'], [[('n', c[0]), ('', c[1]), ('w', ''.join(f'<p><b>{a}:</b> {d}. <i>{z}</i></p>' for a, d, z in C.ways(c))), ('', up(c[4])), ('', c[5])] for c in C.rows(C.CURIOS[k])])
 b += S('walk', 'Two locations, with their rooms and curios', '<p>One outdoors, one indoors, each complete. A quest uses up to six of the rooms. Every room can hold a fight.</p>' + w)
-b += S('places', 'Locations: a few for every enemy', f'<p>{len(P)} of the 360.</p><h3>The 13 newer enemies: all new places</h3><p>These replace the riddle names.</p>' + part(0, split) + '<h3>The other 23 enemies: names kept, concepts new</h3><p>Two names changed because they were unclear.</p>' + part(split, len(P)))
-b += S('ask', 'Your call', '<div class="ask"><ol><li>Do these curios make sense, with their skills and poses?</li><li>Are the locations the right kind of places? Name any you dislike.</li></ol><p>If yes, I write all 360 location concepts next. After you agree on those, the rooms and curios of each location are written together.</p></div>')
+CL = open(H + '/classics.txt').read().strip().split('\n'); nm = {l['name'] for l in L}; miss = [x for r in CL for x in r.split(' | ')[1].split(', ') if x not in nm]; assert not miss, miss
+b = S('places', 'All 360 locations', f'<p>Ten for every enemy, one in each kind of land. The last column is for whoever rewrites the events: <b>Kept</b> is the same place and name, <b>Renamed</b> is the same place with a plainer name, and <b>New</b> is a different place, so its old events go.</p>' + places) + S('classics', 'The classic RPG places, and where they are', T(['Kind', 'Locations'], [[('n', r.split(' | ')[0]), ('', r.split(' | ')[1])] for r in CL])) + b
+b += S('ask', 'Your call', '<div class="ask"><ol><li>Is any location wrong, dull or missing? Name it and I change it.</li><li>If they are good, I lock the list and write the rooms and curios for each location.</li></ol></div>')
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quest locations and curios</title>
-<meta name="claude:search" content="Proposed tables for a fantasy game's quest locations, rooms and curios, concept first: example locations for all 36 enemies, and two locations followed through their rooms and curios.">
+<meta name="claude:search" content="The 360 quest locations of a fantasy game, ten for each of 36 enemies, marked kept, renamed or new, with two locations followed through their rooms and curios.">
 <style>{css}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"></head><body>
-<header><div class="w in"><h1>Quest locations and curios</h1><p>The tables, by the new guide: the concept first. All rows are drafts for you to judge.</p><div class="toc"><a href="#tables">The tables</a><a href="#v5">From v5</a><a href="#poses">Poses</a><a href="#walk">Rooms and curios</a><a href="#places">Locations</a><a href="#ask">Your call</a></div></div></header>
+<header><div class="w in"><h1>Quest locations and curios</h1><p>All 360 locations, each with a name and one sentence saying what it looks like. Below them, two locations with their rooms and curios.</p><div class="toc"><a href="#places">All 360</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#v5">From v5</a><a href="#poses">Poses</a><a href="#walk">Rooms and curios</a><a href="#ask">Your call</a></div></div></header>
 <main>{b}</main>
-<script>document.querySelectorAll('.stack td').forEach(c=>{{c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}})</script></body></html>'''
-os.makedirs(H + '/raw/round3', exist_ok=True); open(H + '/raw/round3/index.html', 'w').write(html); print(len(P), n, len(html))
+<script>document.querySelectorAll('.stack td').forEach(c=>{{c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}})
+let F='all';const en=document.getElementById('en'),go=()=>{{let any=0;document.querySelectorAll('.grp').forEach(g=>{{let n=0;g.querySelectorAll('tbody tr').forEach(r=>{{const s=F=='all'||r.querySelector('.mk').classList.contains(F);r.hidden=!s;n+=s}});g.hidden=!n||(en.value&&g.dataset.e!=en.value);any+=!g.hidden}});document.getElementById('none').hidden=!!any}};
+document.querySelectorAll('.fil button').forEach(x=>x.onclick=()=>{{F=x.dataset.f;document.querySelectorAll('.fil button').forEach(y=>y.setAttribute('aria-pressed',y==x));go()}});en.onchange=go</script></body></html>'''
+os.makedirs(H + '/raw/round3', exist_ok=True); open(H + '/raw/round3/index.html', 'w').write(html); print(len(L), N, len(html))
