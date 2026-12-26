@@ -96,7 +96,7 @@ curios:
   concept: A big orc pirate with golden earrings, lying asleep on a heap of warm sand with his hat over his face.
   kind: person
   skills:
-  - [Mining, "shovels sand over him, quickly and quietly, until he is stuck", Work]
+  - [Mining, "shovels sand over him while he snores, then ties his hands", Work]
   - [Roguery, "creeps up, ties his hands and covers him with sand", Walk]
   holds: [captive]
   rooms: [One-palm island, "Diggers' sail camp"]
@@ -167,14 +167,14 @@ curios:
   rooms: ["Captains' graves", "Buried ship's cabin"]
   after: The skull sits silently on its post with its mouth shut and its hat pulled low.
 - name: Jealous digger
-  concept: A wild-eyed man with a shovel raised over his head, standing in front of his own little hole and trusting nobody.
+  concept: A wild-eyed man with a shovel raised over his head, guarding his own little heap of dug-up sand and trusting nobody.
   kind: person
   skills:
-  - [Negotiation, promises in writing that whatever is in the hole belongs to him, Talk]
+  - [Negotiation, promises in writing that whatever is under his heap belongs to him, Talk]
   - [Intimidation, roars at him to put the shovel down, Angry]
   holds: ["danger: one injury"]
   rooms: [Hill of broken chests, Giant red cross, Field of holes]
-  after: He sits on the edge of his hole with the shovel across his knees and nods politely.
+  after: He sits on his heap of sand with the shovel across his knees and nods politely.
 - name: Fence of old chests
   concept: A high fence of empty treasure chests nailed together between two posts, put up by diggers who want no company.
   kind: thing

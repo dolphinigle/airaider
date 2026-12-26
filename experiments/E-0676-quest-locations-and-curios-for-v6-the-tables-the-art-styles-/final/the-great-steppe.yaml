@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, climbs up and cuts the purses off, Work]
-  - [Ranged, shoots through the strings one by one, Attack]
+  - [Ranged, shoots the purses down one by one, Attack]
   holds: [gold]
   rooms: [Round tent camp, Saddle wrestling ring]
   after: Only cut strings hang from the pole, and every purse is gone.
@@ -143,7 +143,7 @@ curios:
   kind: thing
   skills:
   - [Magic, "burns the tails with a fire spell, and the orcs lose heart", Attack]
-  - [Survival, "holds a torch to the tails, and the orcs lose heart", Work]
+  - [Spirit, "burns the tails with holy fire, and the orcs lose heart", Attack]
   holds: [next fight easier]
   rooms: [Row of stone warriors, Burned grassland]
   after: The pole is charred black, and all nine tails are burned away.

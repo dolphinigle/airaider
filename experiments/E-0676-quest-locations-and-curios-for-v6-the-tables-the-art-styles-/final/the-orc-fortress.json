@@ -67,7 +67,7 @@
   },
   {
    "name": "Stolen door dining hall",
-   "concept": "A long smoky hall whose tables are stolen church doors, town gates and castle gates, laid on beer barrels.",
+   "concept": "A wide vaulted stone hall whose tables are stolen church doors, town gates and castle gates, laid on beer barrels.",
    "ground": "Greasy stone slabs",
    "cover": "indoors",
    "holds": [
@@ -138,9 +138,9 @@
      "Work"
     ],
     [
-     "Athletics",
-     "grabs the whole shelf and shakes every coin out",
-     "Work"
+     "Ranged",
+     "tips them over from across the room with blunt arrows, one by one",
+     "Attack"
     ]
    ],
    "holds": [
@@ -153,29 +153,29 @@
    "after": "The six jars lie on their sides on the shelf, all empty."
   },
   {
-   "name": "Iron fist with a box",
-   "concept": "A giant's iron glove standing on its wrist, as high as a person, its fingers closed tightly around a small box.",
+   "name": "Box in a beer mug",
+   "concept": "A giant's glass beer mug, as high as a person's chest, full of golden beer, with a small iron box lying at the bottom.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "loosens the finger joints with a small hammer",
+     "Athletics",
+     "drinks it all down in one go and takes the box",
      "Work"
     ],
     [
-     "Alchemy",
-     "soaks the rusty joints in oil until the fingers open",
-     "Work"
+     "Magic",
+     "turns the beer into foam that flies away",
+     "Attack"
     ]
    ],
    "holds": [
     "loot box"
    ],
    "rooms": [
-    "Weapon tree armoury",
-    "Battering ram shed"
+    "Stolen door dining hall",
+    "Raiders' bunk hall"
    ],
-   "after": "The iron fingers are stretched wide open, and the hand is empty."
+   "after": "The big glass mug is empty except for some foam, and the box is gone."
   },
   {
    "name": "Woman who pays no more",
@@ -352,7 +352,7 @@
     "Raiders' bunk hall",
     "Weapon tree armoury"
    ],
-   "after": "The paint in the tub is as pink as a piglet."
+   "after": "The paint in the tub is as pink as a pig."
   },
   {
    "name": "Turning spiked logs",
@@ -387,7 +387,7 @@
    "skills": [
     [
      "Ranged",
-     "shoots through the rope of the flag",
+     "shoots the flag off the top of the pole",
      "Attack"
     ],
     [

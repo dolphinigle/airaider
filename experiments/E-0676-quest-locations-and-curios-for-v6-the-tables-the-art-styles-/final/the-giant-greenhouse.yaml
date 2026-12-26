@@ -152,7 +152,7 @@ curios:
   kind: thing
   skills:
   - [Survival, holds the breath and ties the petals shut with rope, Work]
-  - [Tailoring, pulls the petals together with a strong drawstring, Work]
+  - [Tailoring, threads a rope through the petals and pulls them shut, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Tree fern hall, Poison garden, Hanging flower dome]
   after: The petals are tied shut with rope, and the pink clouds are gone.

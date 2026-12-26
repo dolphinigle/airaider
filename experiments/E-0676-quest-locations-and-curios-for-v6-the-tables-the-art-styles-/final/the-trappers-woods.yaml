@@ -28,7 +28,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: False picnic
-  concept: A sunny glade with a laid table, soft cushions and lanterns, and a net as big as a house hidden in the branches above.
+  concept: A small glade with a laid table, soft cushions and lanterns, and a net as big as a house hidden in the branches above.
   ground: Short soft grass
   cover: outdoors
   holds: [fight, curio]
@@ -110,7 +110,7 @@ curios:
   holds: [material]
   rooms: [Snare thicket, Birches with nets]
   after: The old stump is bare, with a few green leaves at its foot.
-- name: Pedlar's cart in a net
+- name: Netted pedlar's cart
   concept: A pedlar's handcart full of pans, lamps, brushes and ribbons, with a big net thrown over it.
   kind: thing
   skills:
@@ -144,7 +144,7 @@ curios:
   - [Smithing, "oils their springs and sharpens their teeth, to set them for the trappers", Work]
   - [Survival, hides them under the leaves where the trappers walk, Work]
   holds: [next fight easier]
-  rooms: [Field of pits, Cage wagon road]
+  rooms: [Field of pits, Barred cave]
   after: The crate is empty except for one broken trap.
 - name: Net trap
   concept: A net full of iron hooks, stretched so tightly between two bent posts that it will snap shut at the first touch.
@@ -153,7 +153,7 @@ curios:
   - [Ranged, "shoots through the rope that holds it, and it snaps shut on nothing", Attack]
   - [Tailoring, snips its tight ropes in the right order, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Birches with nets, False picnic, Tree of caught things]
+  rooms: [False picnic, Tree of caught things]
   after: The two posts stand straight, and the net hangs down between them, loose and harmless.
   classic: net trap
 - name: Bush with boots
@@ -182,5 +182,5 @@ curios:
   - [Melee, hacks a way through the branches, Attack]
   - [Tailoring, follows the weave and pulls the right branches out, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Cage wagon road, Field of pits, Funnel of fences]
+  rooms: [Cage wagon road, Field of pits]
   after: There is a wide gap in the middle of the fence, with loose branches on the ground.

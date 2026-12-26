@@ -45,7 +45,7 @@
   },
   {
    "name": "Shooting glade",
-   "concept": "A long sunny clearing with a row of round straw targets, all of them full of arrows.",
+   "concept": "A long clearing with a row of round straw targets, all of them full of arrows.",
    "ground": "Short trodden grass",
    "cover": "outdoors",
    "holds": [
@@ -381,13 +381,13 @@
    "after": "The log lies on the ground under its frame, with the torn ropes on top of it."
   },
   {
-   "name": "Bells on a string",
-   "concept": "A thin string stretched between two posts at knee height, hung with dozens of small bells and tin cups.",
+   "name": "Frame of bells",
+   "concept": "A rough wooden frame as high as a person, hung with dozens of small bells and tin cups that jingle at every step.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "stuffs every bell with wool and snips the string",
+     "stuffs every bell with wool and snips them all off",
      "Work"
     ],
     [
@@ -403,7 +403,7 @@
     "Tree houses",
     "Treetop platform"
    ],
-   "after": "The two posts stand alone, and the bells lie in a silent heap between them."
+   "after": "The frame stands bare, and the bells lie in a silent heap under it."
   },
   {
    "name": "Dancing bear",

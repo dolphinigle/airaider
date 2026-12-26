@@ -109,7 +109,7 @@ curios:
   - [Doctor, "knows what else is in such jars, and takes out only the resin", Work]
   holds: [material]
   rooms: [Cat mummy room, Tunnel of giant coffins]
-  after: The four jars stand open and empty, with their animal heads beside them.
+  after: The four jars stand open and empty, with their carved heads beside them.
   classic: canopic jars
 - name: Pharaoh's hundred sandals
   concept: A long wooden rack with a hundred pairs of fine sandals, for a king who never wanted to go barefoot.
@@ -175,7 +175,7 @@ curios:
   - [Survival, "takes its halter and makes it kneel, as caravan guides do", Work]
   holds: ["danger: one injury"]
   rooms: [Door in the red cliff, Court of flower pillars, Sand-filled stairway]
-  after: It kneels on the ground with its neck down, chewing in peace.
+  after: It kneels peacefully on the ground with its long neck down.
 - name: Golden door with a knot
   concept: A golden double door in its own frame, the handles tied together with thick rope in one enormous knot.
   kind: thing

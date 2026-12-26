@@ -100,7 +100,7 @@ curios:
   - [Artistry, "plays the voice of her dead husband, and she gives up in horror", Work]
   - [Roguery, creeps up and drops a big funeral wreath over her arms, Walk]
   holds: [captive]
-  rooms: [Little village church, Corner of the rich]
+  rooms: [Little village church, Corner of the rich, House of painted skulls]
   after: She sits on the bench with a funeral wreath stuck around her arms, her wrists bound with black ribbon and her veil crooked.
 - name: Split yew trunk
   concept: A thick yew trunk brought down by a storm, split open to show its dark red wood, the best there is for bows.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, seasons the soup with nutmeg and serves everyone, "Work, then all Rest"]
-  - [Nature, stirs in fresh healing herbs from the hedge, "Work, then all Rest"]
+  - [Nature, stirs in healing herbs from the hedge and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Gravedigger's yard", Pumpkin field]
   after: The pumpkin is scraped out to the last drop, and the stones are cold.
@@ -145,7 +145,7 @@ curios:
   - [Animal Handling, "rubs its belly, and it comes along to fetch more bones", Work]
   - [Survival, "shows it the fresh trail of the skeletons, and it picks up the scent", Work]
   holds: [next fight easier]
-  rooms: [Crooked gravestones, House of painted skulls]
+  rooms: [Crooked gravestones, "Gravedigger's yard"]
   after: It stands beside its heap with pricked ears and a shin bone in its mouth, ready to run.
 - name: Rib-throwing skeleton
   concept: A furious skeleton sitting on a gravestone, pulling out its own ribs and throwing them at everyone.
@@ -163,7 +163,7 @@ curios:
   - [Crafting, opens its back and takes the spring out, Work]
   - [Magic, stops time inside the clock, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Under the church wall, House of painted skulls]
+  rooms: [Under the church wall, Giant yew]
   after: The clock has stopped, and both its hands hang straight down.
 - name: Headless horseman
   concept: A tall man without a head in a black riding coat and spurs, reaching out for the next head that he can take.
@@ -175,8 +175,8 @@ curios:
   rooms: [Roofed graveyard gate, Giant yew, Pumpkin field]
   after: He bows politely, with a grinning pumpkin for a head.
   classic: headless horseman
-- name: Rusty iron gate
-  concept: A high iron gate between two stone posts, rusted shut and closed with a rusty chain.
+- name: Rusty graveyard gate
+  concept: A high iron graveyard gate between two posts with stone skulls on top, rusted shut and closed with a chain.
   kind: thing
   skills:
   - [Smithing, breaks the chain and hammers the hinges loose, Work]

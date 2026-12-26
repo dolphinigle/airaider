@@ -224,8 +224,7 @@
    ],
    "rooms": [
     "Giant's table top",
-    "Cloud bean field",
-    "Lifted cottage"
+    "Cloud bean field"
    ],
    "after": "He sits on the ball with a sour face, wound up in red yarn from his shoulders to his knees."
   },
@@ -328,7 +327,8 @@
    ],
    "rooms": [
     "Giant's table top",
-    "Giant's doorstep"
+    "Giant's doorstep",
+    "Cloud bean field"
    ],
    "after": "The thimble is scraped clean, with a stack of empty bowls beside it."
   },
@@ -364,7 +364,7 @@
    "skills": [
     [
      "Nature",
-     "cuts into its stalk, so that it goes slack",
+     "cuts into its stalk, so that it goes slack and the beans drop out",
      "Work"
     ],
     [
@@ -435,7 +435,7 @@
    "after": "It sits there making itself very small, its paws folded and its teeth hidden."
   },
   {
-   "name": "Giant's garden gate",
+   "name": "High garden gate",
    "concept": "A closed wooden garden gate between two posts, twice as high as a person, with its latch at the very top.",
    "kind": "thing",
    "skills": [

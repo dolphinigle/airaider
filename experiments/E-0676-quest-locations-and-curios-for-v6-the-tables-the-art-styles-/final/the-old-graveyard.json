@@ -224,7 +224,8 @@
    ],
    "rooms": [
     "Little village church",
-    "Corner of the rich"
+    "Corner of the rich",
+    "House of painted skulls"
    ],
    "after": "She sits on the bench with a funeral wreath stuck around her arms, her wrists bound with black ribbon and her veil crooked."
   },
@@ -315,7 +316,7 @@
     ],
     [
      "Nature",
-     "stirs in fresh healing herbs from the hedge",
+     "stirs in healing herbs from the hedge and serves everyone",
      "Work, then all Rest"
     ]
    ],
@@ -349,7 +350,7 @@
    ],
    "rooms": [
     "Crooked gravestones",
-    "House of painted skulls"
+    "Gravedigger's yard"
    ],
    "after": "It stands beside its heap with pricked ears and a shin bone in its mouth, ready to run."
   },
@@ -399,7 +400,7 @@
    ],
    "rooms": [
     "Under the church wall",
-    "House of painted skulls"
+    "Giant yew"
    ],
    "after": "The clock has stopped, and both its hands hang straight down."
   },
@@ -431,8 +432,8 @@
    "classic": "headless horseman"
   },
   {
-   "name": "Rusty iron gate",
-   "concept": "A high iron gate between two stone posts, rusted shut and closed with a rusty chain.",
+   "name": "Rusty graveyard gate",
+   "concept": "A high iron graveyard gate between two posts with stone skulls on top, rusted shut and closed with a chain.",
    "kind": "thing",
    "skills": [
     [

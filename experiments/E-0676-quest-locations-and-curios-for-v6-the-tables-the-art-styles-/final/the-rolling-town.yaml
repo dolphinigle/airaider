@@ -88,7 +88,7 @@ curios:
   kind: person
   skills:
   - [Doctor, rubs an ointment on his sore feet, Work]
-  - [Negotiation, offers him good pay and a wagon to ride on, Talk]
+  - [Negotiation, "offers him a horse, so that no address can roll away from him again", Talk]
   holds: [recruit]
   rooms: [Lowered iron ramp, Rattling iron street]
   after: He stands up straight with a big smile, his old boots hung over his shoulder and his letter bag on his back.
@@ -116,7 +116,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, picks out the soft ones and rolls them up, Work]
-  - [Lore, "knows every hide, and takes the rare ones", Work]
+  - [Nature, "lets a fresh wind blow the stink out of them, and rolls them up", Work]
   holds: [goods]
   rooms: [Swaying market square, Lowered iron ramp]
   after: The wooden sledge is empty, with one small scrap of leather on it.

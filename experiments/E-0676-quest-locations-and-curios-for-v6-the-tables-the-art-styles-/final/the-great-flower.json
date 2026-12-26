@@ -146,8 +146,8 @@
     "gold"
    ],
    "rooms": [
-    "Golden stalk hall",
-    "Honeycomb wall"
+    "Honeycomb wall",
+    "Petal ramp"
    ],
    "after": "The ball is pale and thin, without a single grain of gold."
   },
@@ -247,7 +247,8 @@
    ],
    "rooms": [
     "Fallen golden stalk",
-    "Wilted corner"
+    "Wilted corner",
+    "Golden stalk hall"
    ],
    "after": "Only the heap of pollen is left, with a small hole in its top.",
    "classic": "rare herb"
@@ -298,8 +299,8 @@
     "valuable item"
    ],
    "rooms": [
-    "Dewdrop terrace",
-    "Petal ramp"
+    "Petal ramp",
+    "Field of giant flowers"
    ],
    "after": "The drop stands there round and clear, with nothing in it."
   },
@@ -360,7 +361,7 @@
    "skills": [
     [
      "Doctor",
-     "gives it nose drops and wipes its nose",
+     "gives it nose drops and a bed sheet for a handkerchief",
      "Work"
     ],
     [

@@ -79,7 +79,7 @@ curios:
   - [Alchemy, dissolves the glue with a splash of strong spirits, Work]
   - [Survival, throws sand on the drops until nothing sticks any more, Work]
   holds: [loot box]
-  rooms: [Sticky dew field, Flytrap hedge]
+  rooms: [Eaten caravan, Flytrap hedge]
   after: The long arms hang down dull and dry, and the box is gone.
 - name: Man in a jug plant
   concept: A giant plant shaped like a jug with a wet, worried man in it, only his head and arms above its edge.
@@ -108,7 +108,7 @@ curios:
   - [Smithing, pulls the teeth out with big pincers, Work]
   - [Crafting, saws the teeth off one by one, Work]
   holds: [material]
-  rooms: [Flytrap hedge, Spat-out heap]
+  rooms: [Spat-out heap, Dune of lost bags]
   after: The brown mouth hangs open without a single tooth.
 - name: Jars of olives
   concept: Three big clay jars full of green olives in a wooden frame, one of them already gripped by a thin green vine.
@@ -126,7 +126,7 @@ curios:
   - [Nature, tickles its throat with a stalk of grass until its mouth opens, Work]
   - [Artistry, yawns so well that it has to yawn too, Work]
   holds: [valuable item]
-  rooms: [Flytrap hedge, Spat-out heap]
+  rooms: [Spat-out heap, "Plant keepers' huts"]
   after: It sleeps on with its mouth shut, and the sword is gone.
 - name: Saddlebags of potions
   concept: A camel's saddle on a wooden stand, its bags full of small red bottles of healing potion.
@@ -142,7 +142,7 @@ curios:
   concept: A wooden tub full of raw meat and big bones, with a long feeding fork stuck in it.
   kind: thing
   skills:
-  - [Cooking, peppers it so hotly that the plants ahead burn their mouths, Work]
+  - [Cooking, "peppers it hotly and feeds it to the plants ahead, which burn their mouths", Work]
   - [Survival, "lays it out as bait, so that the plants ahead look the wrong way", Work]
   holds: [next fight easier]
   rooms: ["Plant keepers' huts", Blue oasis pool]

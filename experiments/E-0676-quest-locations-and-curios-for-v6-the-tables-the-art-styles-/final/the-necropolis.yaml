@@ -70,7 +70,7 @@ curios:
   - [Athletics, heaves the heavy lid off and tips the urn out, Work]
   - [Melee, knocks the lid off with one blow, Attack]
   holds: [gold]
-  rooms: [Black cypress avenue, Marble parlour, Tower of urns]
+  rooms: [Marble parlour, Terraces of the rich]
   after: The urn stands open and empty, with its lid leaning against the base.
   classic: burial urn
 - name: Little cat tomb
@@ -99,7 +99,7 @@ curios:
   - [Cooking, "puts a hot pie into her hands, and shackles her while she eats", Work]
   - [Intimidation, roars at her until she drops the sandwich and gives up, Angry]
   holds: [captive]
-  rooms: [Street of tombs, Fallen quarter]
+  rooms: [Street of tombs, Tower of urns]
   after: She sits on the crate shackled hand and foot, with crumbs on her chin and a sour face.
   classic: necromancer's helper; shackled hand and foot
 - name: Angel with moonstone wings
@@ -109,7 +109,7 @@ curios:
   - [Mining, splits the wings off along the grain of the stone, Work]
   - [Artistry, "cuts the wings off cleanly with a fine chisel, as a sculptor would", Work]
   holds: [material]
-  rooms: [Veiled lady square, Yard of angels]
+  rooms: [Veiled lady square, Terraces of the rich]
   after: The grey angel stands there without wings, two square holes in its back.
 - name: Black hearse
   concept: A black funeral carriage without horses, hung all over with thick velvet curtains, silver tassels and silk ribbons.
@@ -118,13 +118,13 @@ curios:
   - [Tailoring, takes the curtains down and folds up the velvet, Work]
   - [Crafting, unhooks the whole decoration piece by piece, Work]
   holds: [goods]
-  rooms: [Gate of the dead city, Street of tombs]
+  rooms: [Gate of the dead city, Black cypress avenue]
   after: The carriage stands there bare, a plain black frame on four wheels.
 - name: Princess in a glass coffin
   concept: A skeleton princess in a ball gown, asleep in a glass coffin on a stand, with a golden rose in her hands.
   kind: person
   skills:
-  - [Artistry, "plays the prince she has waited for, and she hands over the rose", Work]
+  - [Artistry, "plays the prince of her dreams, and she hands over the rose in her sleep", Work]
   - [Roguery, "creeps up, lifts the lid and slips the rose out of her fingers", Walk]
   holds: [valuable item]
   rooms: [Marble parlour, Terraces of the rich]

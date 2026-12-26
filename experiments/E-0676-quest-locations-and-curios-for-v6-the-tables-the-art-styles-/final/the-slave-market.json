@@ -128,7 +128,7 @@
  ],
  "curios": [
   {
-   "name": "Man in a paper crown",
+   "name": "False prince",
    "concept": "A catfolk man in a prince's costume and a paper crown, sitting on a crate with a price tag around his neck.",
    "kind": "person",
    "skills": [
@@ -191,7 +191,7 @@
     ],
     [
      "Crafting",
-     "unhooks the iron chair, and the pan of gold comes down",
+     "shifts the beam on its hook until the pan of gold comes down",
      "Work"
     ]
    ],
@@ -202,7 +202,7 @@
     "Weighing yard",
     "Barred arcade"
    ],
-   "after": "The chair is up, the pan is down on the ground, and the gold is gone."
+   "after": "The chair stands on the ground again, and the pan hangs high and empty."
   },
   {
    "name": "Barrel organ",
@@ -432,7 +432,7 @@
    "after": "It lies there with crossed paws and dreamy eyes, chewing on its own price tag."
   },
   {
-   "name": "Gate with a coin slot",
+   "name": "Coin slot gate",
    "concept": "A barred gate between two stone posts, with a slot that takes only one giant gold coin.",
    "kind": "thing",
    "skills": [

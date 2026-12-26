@@ -25,7 +25,7 @@
   },
   {
    "name": "Wall of horned skulls",
-   "concept": "A wall as high as a tower, built only of skulls with horns, tusks and beaks, red light in their eyes.",
+   "concept": "A wall as high as a tower, built only of skulls with horns, tusks and beaks, dry grass growing out of their eyes.",
    "ground": "Trodden bone dust",
    "cover": "outdoors",
    "holds": [
@@ -55,8 +55,8 @@
    ]
   },
   {
-   "name": "Red waterfall",
-   "concept": "A dark red river falling over a cliff of skulls into a wide pool with a pale mist over it.",
+   "name": "Blood lake",
+   "concept": "A round, dark red lake below white cliffs of skulls, with the ribs of a giant beast standing out of it.",
    "ground": "A flat black shore",
    "cover": "outdoors",
    "holds": [
@@ -248,7 +248,7 @@
     "material"
    ],
    "rooms": [
-    "Red waterfall",
+    "Blood lake",
     "Jawbone arch"
    ],
    "after": "The white bone tree stands there without a single fruit."
@@ -325,7 +325,7 @@
    ],
    "rooms": [
     "Shamans' horn ledge",
-    "Red waterfall"
+    "Blood lake"
    ],
    "after": "Only short cut stems are left in the skull."
   },
@@ -356,18 +356,18 @@
    "classic": "talking skull"
   },
   {
-   "name": "Fire-breathing skull",
-   "concept": "A beast's skull as high as a person, blowing red flames out of its open jaws.",
+   "name": "Crying beast skull",
+   "concept": "A beast's skull as high as a person, crying so hard that green, smoking poison runs from its eye holes.",
    "kind": "thing",
    "skills": [
     [
-     "Magic",
-     "forces its jaws shut with a spell",
-     "Attack"
+     "Spirit",
+     "comforts the sad soul in it until it stops crying",
+     "Work"
     ],
     [
-     "Ranged",
-     "shoots out the bone that holds its jaws open",
+     "Magic",
+     "dries the poison up with a hot wind",
      "Attack"
     ]
    ],
@@ -378,7 +378,7 @@
     "Tunnel of glowing eyes",
     "Jawbone arch"
    ],
-   "after": "The jaws are shut tight, with a little smoke coming out of the nose."
+   "after": "Its eye holes are dry, with two green stripes below them."
   },
   {
    "name": "Shaman with a bone warrior",

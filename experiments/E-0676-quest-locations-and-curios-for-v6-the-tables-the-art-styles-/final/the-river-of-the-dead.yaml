@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, skins the eels as if for supper and keeps the glowing skins, Work]
-  - [Alchemy, draws the blue light out of them into a bottle, Work]
+  - [Alchemy, draws the blue light into a bottle and lets the eels go, Work]
   holds: [material]
   rooms: ["Ferrymen's huts", Boat graveyard]
   after: The wicker basket is dark, wet and empty.
@@ -117,7 +117,7 @@ curios:
   - [Crafting, picks out the good planks and ties them up, Work]
   - [Smithing, straightens the copper nails and packs up the tools, Work]
   holds: [goods]
-  rooms: [Boat graveyard, "Boat builder's cave"]
+  rooms: ["Boat builder's cave", "Ferrymen's huts"]
   after: Only the bare ribs of the boat are left on the frame.
 - name: Queen who will not go
   concept: A skeleton queen in rags of silk, sitting on her travel trunk and clutching her golden crown, which may not come along.

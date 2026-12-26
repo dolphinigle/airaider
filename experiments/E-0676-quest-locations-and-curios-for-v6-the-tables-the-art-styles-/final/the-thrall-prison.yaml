@@ -102,14 +102,14 @@ curios:
   rooms: [Shackle store, Yard of iron posts]
   after: The ball lies there in two hollow halves, and the box is gone.
 - name: Giant's tears
-  concept: A wooden tub under a giant's sad portrait, full of hard blue crystal drops as big as fists, his tears.
+  concept: A giant prisoner's dented tin cup, as big as a bathtub, full of blue crystal tears as big as fists.
   kind: thing
   skills:
-  - [Spirit, "says a prayer for him, and takes the drops that begin to shine", Talk]
+  - [Spirit, "says a prayer for the giant, and takes the drops that begin to shine", Work]
   - [Lore, "knows that only the clear ones hold magic, and picks them out", Work]
   holds: [material]
   rooms: [Chained chapel, Long cell hall]
-  after: Only a few cloudy grey drops are left in the tub.
+  after: Only a few cloudy grey drops are left in the cup.
 - name: Tower of willow baskets
   concept: A high stack of fine willow baskets, woven by the prisoners.
   kind: thing
@@ -144,7 +144,7 @@ curios:
   - [Smithing, oils the springs and gives everyone a pair for the guards, Work]
   - [Roguery, shows everyone how to snap them on a guard from behind, Work]
   holds: [next fight easier]
-  rooms: [Shackle store, Yard of iron posts]
+  rooms: [Yard of iron posts, Double prison gate]
   after: The crate is empty except for one pair that has snapped shut.
 - name: Bulging cabbage barrel
   concept: A barrel of old cabbage with a bulging lid, hissing green steam at every crack and about to burst.
@@ -182,5 +182,5 @@ curios:
   - [Intimidation, asks him loudly what the warden will say about that hand, Angry]
   holds: ["danger: the quest ends"]
   rooms: [Double prison gate, Chained chapel, Grey outer wall]
-  after: The gate stands wide open, and he looks up at the sky as if he saw nobody.
+  after: The gate stands wide open, and he looks the other way as if he saw nobody.
   classic: corrupt guard

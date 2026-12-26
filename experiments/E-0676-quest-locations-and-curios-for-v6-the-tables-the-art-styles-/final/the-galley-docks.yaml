@@ -153,7 +153,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, heaves one end off its post little by little, Work]
-  - [Spirit, calms the angry sea ghost that pulls at it with a prayer, Attack]
+  - [Survival, "knows sailors' knots, and lets one end slip loose turn by turn", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Long galley quay, Dry dock]
   after: The rope hangs loose and quiet between its posts.
@@ -176,11 +176,11 @@ curios:
   rooms: [Chain hills, Harbour chain towers, Galley rowing deck]
   after: The bridge has come down, with its spike stuck deep in the ground.
 - name: Wall of cages
-  concept: Iron cages stacked three high and chained together, right across the way.
+  concept: Iron cages stacked two high and chained together, right across the way.
   kind: thing
   skills:
   - [Roguery, "picks the locks of the lowest cage in the middle, in front and at the back", Work]
   - [Magic, springs the locks of the lowest cage in the middle with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Towers of cages, Chain hills, "Ship's prison"]
+  rooms: [Long galley quay, Chain hills, "Ship's prison"]
   after: Both doors of the lowest cage in the middle stand open, and the way leads straight through it.

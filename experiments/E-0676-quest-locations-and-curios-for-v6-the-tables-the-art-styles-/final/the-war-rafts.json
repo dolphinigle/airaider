@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Coat of gold coins",
-   "concept": "An orc's armour coat sewn out of hundreds of gold coins, hanging on a wooden stand.",
+   "name": "Gold in the fish soup",
+   "concept": "An iron pot of fish soup on three legs, gold coins shining between the fish heads, for a raider hid them there.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "cuts the threads and gathers all the coins",
+     "Cooking",
+     "fishes the coins out with a ladle and tastes the soup",
      "Work"
     ],
     [
-     "Smithing",
-     "opens the little rings that hold the coins",
+     "Tailoring",
+     "pours the soup through a fine cloth that holds the coins back",
      "Work"
     ]
    ],
@@ -148,7 +148,7 @@
     "Tent raft",
     "Raft stern"
    ],
-   "after": "Only a worn leather vest full of little holes hangs on the stand."
+   "after": "Only the fish heads are left at the bottom of the pot."
   },
   {
    "name": "Box in a hollow log",

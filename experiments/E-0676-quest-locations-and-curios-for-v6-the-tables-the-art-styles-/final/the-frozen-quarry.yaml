@@ -74,7 +74,7 @@ curios:
   rooms: [Snow hole row, Lane of stone blocks]
   after: He stands behind the block with a fierce grin and a pickaxe over his shoulder.
   classic: rebel leader
-- name: Overseer with a foot bath
+- name: Overseer in a footbath
   concept: A dragonkin woman in an overseer's white furs, sitting on a stone block with both feet in a tub of hot water.
   kind: person
   skills:
@@ -91,9 +91,9 @@ curios:
   - [Smithing, drives a chisel into the crack and levers the plug out, Work]
   - [Lore, "knows how smugglers hollow out stones, and pushes the plug at the right corner", Work]
   holds: [gold]
-  rooms: [Crane row, Lane of stone blocks]
+  rooms: [Crane row, Frozen pit lake]
   after: The plug lies on the ground, and the square hole in the block is empty.
-- name: Box in a cracked boulder
+- name: Box in a boulder
   concept: A round boulder with a deep crack down its middle, and a small locked box stuck fast in it.
   kind: thing
   skills:
@@ -128,7 +128,7 @@ curios:
   - [Artistry, carves her feet free without a scratch, Work]
   - [Crafting, saws her off the block with a thin wire, Work]
   holds: [valuable item]
-  rooms: [Stone saw shed, Snow hole row]
+  rooms: [Stone saw shed, Snow hole row, "Overseers' warm cabin"]
   after: The rough block is bare on top, with two little footprints in the stone.
 - name: Sauna barrel
   concept: A giant barrel lying on its side, with a little door and a stove pipe, steam coming out of its cracks.
@@ -139,11 +139,11 @@ curios:
   holds: [heals the squad]
   rooms: [Frozen pit lake, Ice slide]
   after: The little door stands open, the stove pipe is cold and the steam is gone.
-- name: Path icer's barrel
+- name: Water barrel sledge
   concept: A big water barrel with a tap on a small sledge, made for pouring smooth ice on the slides.
   kind: thing
   skills:
-  - [Nature, "pours thin black ice over the guards' path, so that they slip", Work]
+  - [Nature, "lets water freeze to thin black ice on the guards' path, so that they slip", Work]
   - [Athletics, "pulls it along the guards' path with the tap open, so that they slip", Work]
   holds: [next fight easier]
   rooms: [Sawn ice gorge, Frozen pit lake]
@@ -157,7 +157,7 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Snowy stepped pit, Crane row]
   after: Only short black stubs are left of the fuses, and nothing burns any more.
-- name: Guard stuck to a bell
+- name: Guard with frozen tongue
   concept: An orc guard whose tongue has frozen to the alarm bell on its post, about to pull so hard that it rings.
   kind: person
   skills:

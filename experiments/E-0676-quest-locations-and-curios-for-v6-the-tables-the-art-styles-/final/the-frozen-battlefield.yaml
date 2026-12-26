@@ -80,14 +80,14 @@ curios:
   - [Smithing, melts one shield loose with a red-hot iron, Work]
   - [Athletics, pulls one shield out and drags the box through the hole, Work]
   holds: [loot box]
-  rooms: [Shield ridge, Ice cave of swords]
+  rooms: [Field of frozen spears, Ice cave of swords]
   after: One shield lies beside the dome, and the hole where it was is dark and empty.
 - name: Wounded messenger
   concept: A catfolk woman in a messenger's red cloak, sitting on a saddlebag with a hurt leg and a sealed letter in her hand.
   kind: person
   skills:
   - [Doctor, "sets her leg, so that she can walk again", Work]
-  - [Negotiation, promises to deliver the letter together with her, Talk]
+  - [Negotiation, promises to carry her until the letter is delivered, Talk]
   holds: [recruit]
   rooms: [Arrow wood, River of wagons]
   after: She sits up straight on the saddlebag with a bright smile, the letter tucked into her belt.
@@ -127,7 +127,7 @@ curios:
   - [Ranged, "shoots the pin out, and the eagle drops down", Attack]
   - [Magic, lifts the eagle off its pole with a spell, Attack]
   holds: [valuable item]
-  rooms: [Field of frozen spears, Black mountain fort]
+  rooms: [Shield ridge, Black mountain fort]
   after: The pole stands in its lump of ice with a bare wooden tip.
 - name: Bonfire with a sword
   concept: An old sword stuck upright in a small heap of ashes, with warm golden flames curling around its blade.

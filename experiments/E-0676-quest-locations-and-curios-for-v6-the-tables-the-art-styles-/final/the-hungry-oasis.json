@@ -170,7 +170,7 @@
     "loot box"
    ],
    "rooms": [
-    "Sticky dew field",
+    "Eaten caravan",
     "Flytrap hedge"
    ],
    "after": "The long arms hang down dull and dry, and the box is gone."
@@ -247,8 +247,8 @@
     "material"
    ],
    "rooms": [
-    "Flytrap hedge",
-    "Spat-out heap"
+    "Spat-out heap",
+    "Dune of lost bags"
    ],
    "after": "The brown mouth hangs open without a single tooth."
   },
@@ -297,8 +297,8 @@
     "valuable item"
    ],
    "rooms": [
-    "Flytrap hedge",
-    "Spat-out heap"
+    "Spat-out heap",
+    "Plant keepers' huts"
    ],
    "after": "It sleeps on with its mouth shut, and the sword is gone."
   },
@@ -335,7 +335,7 @@
    "skills": [
     [
      "Cooking",
-     "peppers it so hotly that the plants ahead burn their mouths",
+     "peppers it hotly and feeds it to the plants ahead, which burn their mouths",
      "Work"
     ],
     [

@@ -66,7 +66,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: One-man band
-  concept: A merry man with a drum on his back, bells on his knees and a guitar, a hat full of gold in front of him for whoever can keep up.
+  concept: A merry man with a guitar, a drum on his back and bells on his knees, a hat full of gold before him for whoever beats him.
   kind: person
   skills:
   - [Artistry, plays along on a borrowed flute until he misses a note, Work]
@@ -83,7 +83,7 @@ curios:
   holds: [loot box]
   rooms: [Boat market, Street under the sails]
   after: The wooden fish float around an empty spot in the middle of the tub.
-- name: Man with half a tattoo
+- name: Half-tattooed man
   concept: A huge bare-chested orc man on a stool, with half a sea monster tattooed across his chest and no money for the other half.
   kind: person
   skills:
@@ -150,7 +150,7 @@ curios:
   rooms: [Floating town gate, "Rope makers' boat"]
   after: The post stands there bare, with a few loose ends of rope at its foot.
 - name: Pufferfish soup
-  concept: A pot of green soup on a small stove with a sign saying it is free, the round head of a poisonous pufferfish looking out of it.
+  concept: A free pot of green soup on a small stove, with a stack of bowls and the round head of a poisonous pufferfish looking out.
   kind: thing
   skills:
   - [Cooking, "knows which fish nobody may cook, and tips it all out", Work]
@@ -163,7 +163,7 @@ curios:
   kind: person
   skills:
   - [Roguery, sneaks up and stuffs a rag into the rattle, Walk]
-  - [Leadership, "tells him in a captain's voice to let honest people sleep", Talk]
+  - [Leadership, thanks him for his long years of watching and sends him home to bed, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Street under the sails, Between the hulls]
   after: He yawns with one hand before his mouth, and the silent rattle hangs at his side.

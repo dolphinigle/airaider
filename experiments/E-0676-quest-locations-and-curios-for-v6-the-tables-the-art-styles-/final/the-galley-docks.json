@@ -366,9 +366,9 @@
      "Work"
     ],
     [
-     "Spirit",
-     "calms the angry sea ghost that pulls at it with a prayer",
-     "Attack"
+     "Survival",
+     "knows sailors' knots, and lets one end slip loose turn by turn",
+     "Work"
     ]
    ],
    "holds": [
@@ -433,7 +433,7 @@
   },
   {
    "name": "Wall of cages",
-   "concept": "Iron cages stacked three high and chained together, right across the way.",
+   "concept": "Iron cages stacked two high and chained together, right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -451,7 +451,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Towers of cages",
+    "Long galley quay",
     "Chain hills",
     "Ship's prison"
    ],

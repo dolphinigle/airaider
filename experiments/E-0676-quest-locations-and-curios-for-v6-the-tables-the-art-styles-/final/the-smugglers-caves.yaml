@@ -117,7 +117,7 @@ curios:
   - [Lore, reads the secret chalk marks and takes the best crates, Work]
   - [Crafting, opens the crates and packs the goods into light bags, Work]
   holds: [goods]
-  rooms: [Secret landing place, Crate tunnel]
+  rooms: [Secret landing place, Rope shaft]
   after: The fishing net lies over a few open crates with nothing but straw in them.
   classic: smuggler's crates
 - name: Golden lion painted grey
@@ -127,7 +127,7 @@ curios:
   - [Artistry, sees through the bad paint and washes it off, Work]
   - [Tailoring, wraps it in thick cloth and ties it up to be carried, Work]
   holds: [valuable item]
-  rooms: [Crate tunnel, Spice store]
+  rooms: [Crate tunnel, Spice store, Barrel cave]
   after: The pallet is empty except for a few flakes of grey paint.
 - name: Crate of medicine
   concept: An open crate packed with straw, brown medicine bottles and rolled bandages.
@@ -154,7 +154,7 @@ curios:
   - [Ranged, shoots the flame off the candle, Attack]
   - [Magic, blows the flame out with a puff of cold wind, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Barrel cave, Rope shaft]
+  rooms: [Crate tunnel, Rope shaft]
   after: The candle on the kegs is out, with only a cold black wick.
 - name: Lookout with toothache
   concept: A miserable man with a swollen cheek tied up in a cloth, a big shell horn in his hands to call the others.

@@ -18,12 +18,12 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: The only well
-  concept: A round stone well with a tall wooden wheel, in the middle of a bare, sun-white yard.
+  concept: A round stone well with a tall wooden wheel, in the middle of a bare white yard.
   ground: Pale hard clay
   cover: outdoors
   holds: [fight, curio]
 - name: Patchwork shade
-  concept: A narrow lane under dozens of patched cloths in faded colours, with bars of bright sun between them.
+  concept: A narrow lane under dozens of patched cloths in faded colours, with narrow strips of open sky between them.
   ground: Striped straw mats
   cover: half covered
   holds: [fight, curio]
@@ -63,7 +63,7 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Man in a dry well
+- name: Man in a well
   concept: A low round well without water, the slavers' punishment hole, with a dusty man looking out over its edge.
   kind: person
   skills:
@@ -83,7 +83,7 @@ curios:
   rooms: [Camel posts, The only well]
   after: He sits backwards on the donkey with a sour face, his hands bound and his feet roped together under its belly.
   classic: sitting backwards on a donkey
-- name: Beetle with a gold ball
+- name: Beetle and gold ball
   concept: A shiny black beetle as big as a dog, pushing a ball made of gold coins with its back legs.
   kind: animal
   skills:
@@ -141,7 +141,7 @@ curios:
   concept: A wooden stand with a dozen long leather whips hanging from it.
   kind: thing
   skills:
-  - [Tailoring, cuts every whip down to a harmless stub, Work]
+  - [Magic, burns every whip down to a harmless stub, Attack]
   - [Melee, chops all the whips off with one blow, Attack]
   holds: [next fight easier]
   rooms: [Shackle smithy, Yard of mud pens]
@@ -175,7 +175,7 @@ curios:
   rooms: [Low mud gate, The only well]
   after: It lies on its back beside the post, with all four paws in the air.
   classic: guard dog
-- name: Door with a wooden lock
+- name: Palm wood door
   concept: A heavy palm-wood door in its mud-brick frame, with a wooden lock as long as an arm.
   kind: thing
   skills:

@@ -13,7 +13,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Wall of horned skulls
-  concept: A wall as high as a tower, built only of skulls with horns, tusks and beaks, red light in their eyes.
+  concept: A wall as high as a tower, built only of skulls with horns, tusks and beaks, dry grass growing out of their eyes.
   ground: Trodden bone dust
   cover: outdoors
   holds: [fight, curio]
@@ -28,8 +28,8 @@ rooms:
   ground: Polished black stone
   cover: indoors
   holds: [fight, curio]
-- name: Red waterfall
-  concept: A dark red river falling over a cliff of skulls into a wide pool with a pale mist over it.
+- name: Blood lake
+  concept: A round, dark red lake below white cliffs of skulls, with the ribs of a giant beast standing out of it.
   ground: A flat black shore
   cover: outdoors
   holds: [fight, curio]
@@ -109,7 +109,7 @@ curios:
   - [Cooking, "picks them like cherries, with their stalks, so that they stay fresh", Work]
   - [Alchemy, drops each one into a jar of oil before it can crack, Work]
   holds: [material]
-  rooms: [Red waterfall, Jawbone arch]
+  rooms: [Blood lake, Jawbone arch]
   after: The white bone tree stands there without a single fruit.
 - name: Barrow of bone meal
   concept: A big wheelbarrow stacked with sacks of ground bone, a shovel stuck between them.
@@ -137,7 +137,7 @@ curios:
   - [Doctor, "lays the right leaves on everyone's wounds", "Work, then all Rest"]
   - [Nature, picks the herbs and brews a healing tea for everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Shamans' horn ledge", Red waterfall]
+  rooms: ["Shamans' horn ledge", Blood lake]
   after: Only short cut stems are left in the skull.
 - name: Old Warchief's skull
   concept: A big orc skull with an iron helmet on a spear stuck in the ground, chattering angrily about the one who beat him.
@@ -149,15 +149,15 @@ curios:
   rooms: [Tunnel of glowing eyes, Helmet lamp hall]
   after: The skull is silent and grins contentedly, its mouth shut.
   classic: talking skull
-- name: Fire-breathing skull
-  concept: A beast's skull as high as a person, blowing red flames out of its open jaws.
+- name: Crying beast skull
+  concept: A beast's skull as high as a person, crying so hard that green, smoking poison runs from its eye holes.
   kind: thing
   skills:
-  - [Magic, forces its jaws shut with a spell, Attack]
-  - [Spirit, "sends the angry soul in it to its rest, and its jaws fall shut", Attack]
+  - [Spirit, comforts the sad soul in it until it stops crying, Work]
+  - [Magic, dries the poison up with a hot wind, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Tunnel of glowing eyes, Jawbone arch]
-  after: The jaws are shut tight, with a little smoke coming out of the nose.
+  after: Its eye holes are dry, with two green stripes below them.
 - name: Shaman with a bone warrior
   concept: An orc man with a red painted face, kneeling and putting together a giant warrior out of bones.
   kind: person

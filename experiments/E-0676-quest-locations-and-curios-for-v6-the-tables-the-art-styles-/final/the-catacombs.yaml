@@ -83,7 +83,7 @@ curios:
   rooms: [Shelf grave tunnel, Old stone quarry]
   after: The giant jaw hangs open, and there is nothing behind the teeth.
   classic: keyhole in a giant skull
-- name: Man in a red tangle
+- name: Man tangled in thread
   concept: An elf man in traveller's clothes, sitting hopelessly tangled up in the long red thread that should have led him out.
   kind: person
   skills:
@@ -96,8 +96,8 @@ curios:
   concept: A pale woman in a black robe, sitting beside a basket of skulls and knocking on one of them like on a melon.
   kind: person
   skills:
-  - [Roguery, creeps up and pulls her own skull bag over her head, Walk]
-  - [Magic, "makes the skull in her hands say hello, and ties her up in her fright", Attack]
+  - [Roguery, creeps up and pulls a skull bag over her head, Walk]
+  - [Magic, "makes the skull in her hands say hello, and pulls a bag over her head in her fright", Attack]
   holds: [captive]
   rooms: [Wall of skulls, Bone sorting room]
   after: She sits beside the basket with a cloth bag tied over her head and her roped hands in her lap.
@@ -164,7 +164,7 @@ curios:
   - [Cooking, glues their teeth together with hot toffee, Work]
   - [Intimidation, roars until they do not dare to say another word, Angry]
   holds: ["danger: next fight harder"]
-  rooms: [Wall of skulls, Shelf grave tunnel]
+  rooms: [Stairs below the city, Shelf grave tunnel]
   after: All nine skulls are silent, with their jaws pressed tightly together.
 - name: Bone spider
   concept: A spider as big as a horse, put together from skulls and long arm bones, with its sharp front legs raised.

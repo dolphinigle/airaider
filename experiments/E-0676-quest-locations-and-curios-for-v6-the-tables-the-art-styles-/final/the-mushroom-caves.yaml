@@ -130,10 +130,10 @@ curios:
   rooms: [Shelf mushroom cave, "Druids' moss beds"]
   after: The sickle is gone, and only a deep cut is left in the mushroom.
 - name: Mushroom armchairs
-  concept: Three fat soft mushrooms shaped like armchairs, with a folded blanket on one of them.
+  concept: Three fat soft mushrooms shaped like armchairs, with a torn blanket on one of them.
   kind: thing
   skills:
-  - [Tailoring, "sews the blanket into warm covers, and everyone takes a nap", "Work, then all Rest"]
+  - [Tailoring, "mends the blanket and tucks everyone in for a nap", "Work, then all Rest"]
   - [Lore, "knows from old books that they draw out pain, and everyone sits down", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Druids' moss beds", Mushroom drying cave]

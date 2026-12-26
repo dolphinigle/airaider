@@ -94,7 +94,7 @@ curios:
   after: She kneels on one knee before the column with her sword held upright, smiling and ready.
   classic: wounded knight
 - name: False king
-  concept: A smug man in a curtain for a cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes.
+  concept: A smug man in a curtain cloak and a paper crown, sitting on the bench of the castle stocks with a box of stolen taxes.
   kind: person
   skills:
   - [Leadership, arrests him in the name of the real king, Talk]
@@ -119,7 +119,7 @@ curios:
   - [Nature, picks the ripe ones and packs them in straw, Work]
   - [Ranged, "brings the highest apples down, one shot after the other", Attack]
   holds: [goods]
-  rooms: [Ivy courtyard, Castle orchard]
+  rooms: [Castle hill, Ivy courtyard]
   after: The tree still grows out of the wagon, without a single apple.
 - name: Ghost of a hero
   concept: The pale blue ghost of a knight, kneeling and holding out a shining sword to somebody who is worthy of it.
@@ -174,7 +174,7 @@ curios:
   - [Nature, "winds the shoots back around the column, as a gardener would", Work]
   - [Tailoring, plaits the shoots tightly together around the column, Work]
   holds: ["danger: one injury"]
-  rooms: [Ivy courtyard, Ivy chapel]
+  rooms: [Castle orchard, Ivy chapel]
   after: The ivy lies tightly around its column, and the dagger lies on the ground.
 - name: Fallen turret
   concept: The round top of a castle turret, fallen down in one piece and lying across the way.

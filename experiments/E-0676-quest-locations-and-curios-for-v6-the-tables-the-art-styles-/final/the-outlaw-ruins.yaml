@@ -182,5 +182,5 @@ curios:
   - [Melee, chops a way through the hull with an axe, Attack]
   - [Mining, breaks through the rotten hull with a pickaxe, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Sailcloth street, Broken town arch, Dry harbour]
+  rooms: [Sailcloth street, Broken town arch]
   after: There is a hole as big as a door right through the hull of the boat.
