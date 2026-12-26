@@ -95,17 +95,18 @@ CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780]
 CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]
 FOOT = 50
 def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
-    i, g, want, snow = q; s0 = g.get('sheet', i); bold = not snow and os.path.exists(f'{H}/raw/pics/{s0}q.png'); s = s0+g['alt'] if 'alt' in g and not snow else s0+'q' if bold else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
+    i, g, want, snow = q; s0 = g.get('sheet', i); new = os.path.exists(f'{H}/raw/pics/{s0}s{snow}.png'); s = s0+'s'+snow if new else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
     if 'at' in g: a = np.asarray(im).copy(); a[:, :max(0, g['at'][0])] = 0; a[:, g['at'][1]:] = 0; im = Image.fromarray(a, 'RGBA')
     if s != s0:   # back onto the plan's own foot: an eave that falls short, or a foot that floats, would leave the wall bare. Winter goes as its summer twin went
-        sm = load(s0+'p') if snow else im; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
+        sm = load(s0+('s' if new else 'p')) if snow else im; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
         if 'at' in g:
             for m in (pm, dm := dm.copy()): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
-        while dm[y-5:y+5].mean() < .8 and y > 40 and not snow and dm[y-60:y-20].mean() > .8: y -= 2   # a roof whose foot ends a hair higher is measured just inside it
+        y0, full = y, dm[y-60:y-20].mean()
+        while dm[y-5:y+5].mean() < .85*full and y > y0-40: y -= 2   # a roof whose foot ends a hair higher is measured just inside it
         ex = lambda m: (lambda k: (k[0], k[-1]))(np.flatnonzero(m[y-5:y+5].mean(0) > .5)); (p0, p1), (d0, d1) = ex(pm), ex(dm); r = (d1-d0)/(p1-p0) if abs(d0-p0)+abs(d1-p1) > 6 else 1
-        X0, X1 = round((60+g['ox'])*z), round((g['n']*W-60+g['ox'])*z); Y = lambda v: round((v+g['oy'])*z); cov = dm[:, X0:X1].mean(1); foot = next((y for y in range(Y(-160), Y(170)) if cov[y] < .93), Y(98)); dy = foot-Y(FOOT)   # the timber foot ends FOOT under the top of the room, just over the ceiling beam; what hung below it is cut (the designer: it hides the rooms)
+        X0, X1 = round((60+g['ox'])*z), round((g['n']*W-60+g['ox'])*z); Y = lambda v: round((v+g['oy'])*z); cov = dm[:, X0:X1].mean(1); foot = max((y+1 for y in range(Y(-160), min(Y(170), len(cov))) if cov[y] >= .93), default=Y(98)); dy = foot-Y(FOOT)   # the timber foot ends FOOT under the top of the room, just over the ceiling beam; what hung below it is cut (the designer: it hides the rooms)
         print(i+snow, 'widened', round(1/r, 3), 'foot moved', round(-dy/z)); im = im.transform(im.size, Image.AFFINE, (r, 0, d0-p0*r if r != 1 else 0, 0, 1, dy), Image.BICUBIC)
         a = np.asarray(im).copy(); yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]; ux, uy = xx/z-g['ox'], yy/z-g['oy']; out = np.maximum(-40-ux, ux-g['n']*W-40)   # beside the walls only the bracket under the eave stays
         a[(uy > FOOT) & ((out < 0) | (uy > FOOT+152-.6*out))] = 0; im = Image.fromarray(a, 'RGBA')
