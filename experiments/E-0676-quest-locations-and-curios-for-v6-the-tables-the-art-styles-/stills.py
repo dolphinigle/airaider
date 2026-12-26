@@ -62,19 +62,19 @@ def layout(id):   # both states at their size in a scene 1600 x 900, laid across
     if id in BACK: a, b = back(a, BACK[id]), back(b, BACK[id])
     dy = min(slant(a) * across // 2, H - FL - 22); far = round(a.width * .25) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
     return a, b, left, far, dy
-def still(id):
-    q, d = CUR[id]; room, skill, u = CAST[id]; r = next(r for r in d['rooms'] if r['name'] == room); assert room in q['rooms'], (id, room); pose = next(p for s, _, p in q['skills'] if s == skill)
-    act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); pals = [others[n % len(others)], others[(n + 5) % len(others)]]
+def still(id, skill=None, u=None, pals=None, pose=None, out=None):   # skill, merc, the two others, pose and file name: only to show it another way than CAST does
+    q, d = CUR[id]; room, s0, u0 = CAST[id]; skill, u = skill or s0, u or u0; r = next(r for r in d['rooms'] if r['name'] == room); assert room in q['rooms'], (id, room); pose = pose or next(p for s, _, p in q['skills'] if s == skill)
+    act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Talk, then all Rest': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); pals = pals or [others[n % len(others)], others[(n + 5) % len(others)]]
     bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS))
     a, b, left, far, dy = layout(id)
     for z, c in (('a', a), ('b', b)):
         o = bg.copy(); cx = left + a.width / 2; at = (round(max(0, min(W - c.width, cx - c.width / 2))), FL - c.height + 6 + dy); footshadow(o, c, *at) if far else shadow(o, cx, FL, c.width * .9); o.alpha_composite(c, at)
         i, ax, ay, fr = frame(u, act if z == 'a' else 'celebrate'); gap = 20 if act in ('work-b', 'attack') else 70; i0, ax0, _, fr0 = frame(u, act); x = left + far - gap - (fr0 - ax0)
-        P = [(pals[0], 'rest' if z == 'b' and 'Rest' in pose else 'idle', x - 480), (pals[1], 'rest' if z == 'b' and 'Rest' in pose else 'idle', x - 265)]
+        P = [(pals[0], 'rest' if z == 'b' and 'Rest' in pose else 'idle', x - 480), (pals[1], 'rest' if z == 'b' and 'Rest' in pose else 'idle', max(x - 265, 285))]
         for v, p, px in P:
-            j, jx, jy, _ = frame(v, p); shadow(o, max(60, px), FL, 150); l = round(max(60, px) - jx); o.alpha_composite(j.crop((max(0, -l), 0, j.width, j.height)), (max(0, l), round(FL - jy)))
+            j, jx, jy, _ = frame(v, p); shadow(o, max(115, px), FL, 150); l = round(max(115, px) - jx); o.alpha_composite(j.crop((max(0, -l), 0, j.width, j.height)), (max(0, l), round(FL - jy)))
         if z == 'b' and 'Rest' in pose: i, ax, ay, fr = frame(u, 'rest')
-        shadow(o, x, FL, 170); o.alpha_composite(i, (max(0, round(x - ax)), round(FL - ay))); o.convert('RGB').save(f'raw/play/final/{id}-{z}.jpg', quality=90)
+        shadow(o, x, FL, 170); o.alpha_composite(i, (max(0, round(x - ax)), round(FL - ay))); o.convert('RGB').save(f'raw/play/final/{out or id}-{z}.jpg', quality=90)
     return id
 HT = json.load(open('final/heights.json')) if os.path.exists('final/heights.json') else {}
 if __name__ == '__main__':
