@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Relic subtypes</title>
-<meta name="claude:search" content="Relics of a fantasy game. The first tab shows 265 relic icons, a row for each effect at two to five stars, with names and stories; the second is a table of about two thousand relics, picked by effect or found by a word; the third shows relics in two art styles set into the relic page; the next holds the relic effects settled for v6, the one after every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
+<meta name="claude:search" content="Relics of a fantasy game. The first tab shows the relics' icons, eight for each effect at two to five stars, each opening with its name and story; the second is a table of about two thousand relics, picked by effect or found by a word; the third shows relics in two art styles set into the relic page; the next holds the relic effects settled for v6, the one after every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Spectral+SC:wght@700&display=swap">
 <style>
@@ -31,9 +31,9 @@ td small{display:block;font-size:14px;color:var(--sub)}
 .demo{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}.demo>div{background:#f8efd8;color:#2b1a0c;border-radius:12px;padding:14px 18px 18px}.demo img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
 .demo b,.demo span,.demo i{display:block}.demo b{font-size:21px;line-height:1.15;margin-top:8px}.demo .ty{color:#7a1f1a;font-weight:600;margin-top:2px}.demo p{margin:8px 0}.demo .st{color:#94600a;letter-spacing:2px;font-size:18px}.demo .ef{font-size:15px;color:#5e4527}
 .small{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;padding:12px 18px;border-radius:12px;background:#f1e3c4}.small img{width:56px;height:56px;object-fit:contain}
-.demo.icons{grid-template-columns:repeat(4,1fr)}.demo.icons p{font-size:15px}.ic{display:block;width:100%;padding:0;background:#f8efd8;border-radius:8px;cursor:zoom-in}.rel .ic{margin-bottom:8px}.ic img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
-@media(max-width:800px){.demo.icons{grid-template-columns:repeat(2,1fr);gap:10px}.demo.icons>div{padding:8px 12px 12px}.demo.icons b{font-size:18px}}
-dialog{max-width:100vw;max-height:100vh;padding:0;border:0;overflow:auto;cursor:zoom-out}dialog img{display:block;max-width:none}dialog::backdrop{background:#000b}.zoom{background:#f8efd8;border-radius:12px;margin:auto}.zoom img{width:min(92vw,86vh);height:auto}
+.sheet{background:#f8efd8;color:#2b1a0c;border-radius:12px;padding:10px 18px 18px}.sheet h3{margin:12px 0 4px;color:#94600a;font-size:18px;letter-spacing:2px}.eight{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.eight span{display:block;font-size:14.5px;line-height:1.2;text-align:center;margin-top:4px}.ic{display:block;width:100%;min-height:0;padding:0;background:#f8efd8;border-radius:8px;cursor:zoom-in}.rel .ic{margin-bottom:8px}.ic img{display:block;width:100%;aspect-ratio:1;object-fit:contain}.none{visibility:hidden}
+@media(max-width:800px){.sheet{padding:6px 10px 12px}.eight{grid-template-columns:repeat(4,1fr);gap:8px}.eight span{font-size:14px;hyphens:auto}}
+dialog{max-width:100vw;max-height:100vh;padding:0;border:0;overflow:auto;cursor:zoom-out}dialog img{display:block;max-width:none}dialog::backdrop{background:#000b}.zoom{background:#f8efd8;color:#2b1a0c;border-radius:12px;margin:auto;width:min(92vw,440px);padding:14px 20px 20px}.zoom img{width:min(100%,56vh);aspect-ratio:1;object-fit:contain;margin:auto}.zoom b,.zoom span{display:block}.zoom b{font-size:22px;line-height:1.15}.zoom .ty{color:#7a1f1a;font-weight:600}.zoom .st{color:#94600a;letter-spacing:2px}.zoom p{margin:8px 0 0}
 @media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;padding:3px 12px 3px 9.5em}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.7em;color:var(--sub)}.stack td:empty{display:none}}
 </style></head>
 <body><nav id="n"></nav><main id="m"></main>
@@ -94,25 +94,28 @@ let tabAt='melee';
 const tableTab=async()=>{
   m.append(el('h1','','The relic table'));const row=el('div','pickrow'),sel=el('select'),q=el('input'),note=el('p','t'),out=el('div');sel.id='relEffect';q.id='relFind';q.type='search';q.placeholder='Find a word in every relic';sel.setAttribute('aria-label','Effect');q.setAttribute('aria-label','Find a word in every relic');
   row.append(sel,q);m.append(row,note,out);
-  const T=await (tableTab.t??=fetch('table.json').then(r=>r.json())),name=Object.fromEntries(T.effects);await loadPics();if(!row.isConnected)return;
+  const T=await (tableTab.t??=fetch('table.json').then(r=>r.json())),name=Object.fromEntries(T.effects);if(!row.isConnected)return;
   for(const [k,x] of T.effects){const o=el('option','',x);o.value=k;sel.append(o)}sel.value=tabAt;
-  const card=(r,e)=>{const c=el('div');if(pic[idOf(r)])c.append(picture(r));c.append(el('b','',r[4]),el('span','ty',r[3]),el('p','',r[5]),el('small','','Look: '+r[6]),el('small','',(e?name[r[0]]+', '+r[1]+'★. ':'')+'Tag: '+r[7]));return c};
+  const card=(r,e)=>{const c=el('div');c.append(picture(r));c.append(el('b','',r[4]),el('span','ty',r[3]),el('p','',r[5]),el('small','','Look: '+r[6]),el('small','',(e?name[r[0]]+', '+r[1]+'★. ':'')+'Tag: '+r[7]));return c};
   const draw=()=>{out.replaceChildren();const w=q.value.trim().toLowerCase();
     if(w.length>2){const f=T.rows.filter(r=>(r[3]+' '+r[4]+' '+r[5]+' '+r[7]).toLowerCase().includes(w));note.textContent=f.length+' relics with “'+w+'”'+(f.length>120?', the first 120 shown':'');const g=el('div','rel');g.append(...f.slice(0,120).map(r=>card(r,1)));out.append(g);return}
-    note.textContent=T.rows.length.toLocaleString('en')+' relics: eight for each effect at 2, 3, 4 and 5 stars. The first of each eight is the one drawn for v6.';
+    note.textContent=T.rows.length.toLocaleString('en')+' relics: eight for each effect at 2, 3, 4 and 5 stars.';
     for(const s of [2,3,4,5]){const g=el('div','rel');g.append(...T.rows.filter(r=>r[0]===tabAt&&r[1]===s).map(r=>card(r)));out.append(el('h2','',name[tabAt]+' '+'★'.repeat(s)),g)}};
   sel.onchange=()=>{tabAt=sel.value;q.value='';draw()};q.oninput=draw;draw();
 };
-// the drawn relics: table.json's rows with a picture in icons-2.json .. icons-5.json (icons.py page), an effect a row, 2 to 5 stars across
-const pic={},idOf=r=>r.slice(0,3).join('-'),loadPics=()=>loadPics.p??=Promise.all([2,3,4,5].map(k=>fetch('icons-'+k+'.json').then(r=>r.json()).then(o=>Object.assign(pic,o))));
-const zoom=el('dialog','zoom'),zoomI=el('img');zoom.append(zoomI);zoom.onclick=()=>zoom.close();document.body.append(zoom);
-const picture=r=>{const b=el('button','ic'),i=el('img');i.src=pic[idOf(r)];i.alt=r[3];b.setAttribute('aria-label','Enlarge '+r[3]);b.append(i);b.onclick=()=>{zoomI.src=i.src;zoomI.alt=r[3];zoom.showModal()};return b};
+// the drawn relics: icons-EFFECT.json (icons.py page), {STAR-N: picture}, fetched when a picture of that effect comes near the screen
+const idOf=r=>r.slice(0,3).join('-'),files={},pics1=k=>files[k]??=fetch('icons-'+k+'.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+const near=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){near.unobserve(e.target);const r=e.target.relic;pics1(r[0]).then(p=>{const u=p[r[1]+'-'+r[2]];if(u)e.target.querySelector('img').src=u;else e.target.classList.add('none')})}},{rootMargin:'900px'});
+const zoom=el('dialog','zoom'),zoomI=el('img'),zoomT=el('div');zoom.append(zoomI,zoomT);zoom.onclick=()=>zoom.close();document.body.append(zoom);
+const picture=r=>{const b=el('button','ic'),i=el('img');b.relic=r;i.alt='';b.setAttribute('aria-label',r[4]+', '+r[3]);b.append(i);near.observe(b);
+  b.onclick=()=>{zoomI.src=i.src;zoomI.alt=r[3];zoomT.replaceChildren(el('span','st','★'.repeat(r[1])),el('b','',r[4]),el('span','ty',r[3]),el('p','',r[5]));zoom.showModal()};return b};
 const iconsTab=async()=>{
   const note=el('p','t','Loading the icons.');m.append(el('h1','','The relic icons'),note);
-  const [T]=await Promise.all([tableTab.t??=fetch('table.json').then(r=>r.json()),loadPics()]);if(!note.isConnected)return;
-  const R=T.rows.filter(r=>pic[idOf(r)]);note.textContent=R.length+' icons, one for every effect at 2, 3, 4 and 5 stars. Press one to see it large.';
-  for(const [k,x] of T.effects){const g=el('div','demo icons');m.append(el('h2','',x),g);
-    for(const r of R.filter(r=>r[0]===k)){const c=el('div');c.append(picture(r),el('span','st','★'.repeat(r[1])),el('b','',r[4]),el('span','ty',r[3]),el('p','',r[5]));g.append(c)}}
+  const T=await (tableTab.t??=fetch('table.json').then(r=>r.json()));if(!note.isConnected)return;
+  note.textContent=T.rows.length.toLocaleString('en')+' relics: eight for every effect at 2, 3, 4 and 5 stars. Press one for its picture and story.';
+  const by={};for(const r of T.rows)((by[r[0]]??={})[r[1]]??=[]).push(r);
+  for(const [k,x] of T.effects){m.append(el('h2','',x));const p=el('div','sheet');m.append(p);
+    for(const s of [2,3,4,5]){p.append(el('h3','','★'.repeat(s)));const g=el('div','eight');p.append(g);for(const r of by[k][s]){const c=el('div');c.append(picture(r),el('span','',r[4]));g.append(c)}}}
 };
 // the art styles, each a file made by mockst.py: the relic page with that style's relics, and its twelve relics
 const STYLES=[['wood','Colour woodcut (picked)','The icons’ style: bold carved lines and two or three flat inks.'],['celq','Clean cel','The style of everything else: clean dark outlines, crisp-edged shadows, small sharp highlights.']];

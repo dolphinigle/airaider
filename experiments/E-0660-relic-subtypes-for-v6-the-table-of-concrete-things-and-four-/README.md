@@ -60,6 +60,8 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
+**RUNNING SINCE 2026-12-26 09:52 (the designer: "codex sub just got reset \\o/. go and draw all").** Steps 1 to 4 below are done. Drawing: `./draw-all.sh` (ten at once on the subscription, log `raw/icons/sub.log`, stops itself at the limit; start it again to go on); checking: `./follow.sh` (cut and look, `raw/icons/cut.txt`, `look-rest.txt`). Then steps 7 to 10; the page already takes all 2,112 (one file an effect). The subscription's sheets are 1254 px, not 1536 (an icon about 500 px, not 600); the style is the same, scored blind (`stylecheck.py`: 4.8 and 4.8).
+
 **RESUME: THE OTHER SEVEN OF EACH, WHEN THE DESIGNER'S TOKENS RESET (point 2615).** 1,847 icons on 462 sheets of four. Everything is ready: the table is final, the script is tested, nothing is to be designed or asked but step 1.
 1. **Which route.** "Token reset" is read as the Codex subscription's (used up 2026-12-25, point 2358): there it costs nothing. If the designer says to draw before that, the paid API is about $36, up to $41 with redraws. Ask in one line if it is not clear.
 2. **A checkout:** never the play folder's files; a worktree at origin/main or another folder. Link the raw output if it is missing: `ln -s /mnt/work/airaider/airaider-data/experiments/<this folder's name>/raw raw`. All commands run in this folder.
