@@ -21,15 +21,22 @@ for l in (H / 'lines.txt').read_text().splitlines():
     if l and l[0] != '#': SAMPLES.update(x.strip().replace('Torv', '{n}') for x in l.split('|')[3:6])
 OWN = [x[0] for x in SRC['own']]; COUNT = {x[0]: int(x[1]) for x in SRC['own']}; JOBM = next(x for x in OWN if x.startswith('Put to work'))
 def genders(v): g = VOICES[v]['gender']; return [g] if g in ('man', 'woman') else ['man', 'woman']
+def put(b, x): p = b.split('/', 2 if b.startswith('own/') else 1); return '/'.join(p[:-1] + [x] + p[-1:])  # base and gender -> key
 def moments(group, v): i = 3 if thrall(v) else 2; return [x[0] for x in SRC[group] if x[i]]
 def own_moments(v): return [x for x in OWN if x not in ('' if not thrall(v) else [OWN[0]])]
 GROUPS = {  # the calls of one voice, in the brief's order; a big group in parts, the slices of its moments
     'prestige': 1, 'own': 0, 'orders': 0, 'week': 3, 'paper': 2, 'out': 1, 'lands': 1, 'foes': 2, 'boss': 2, 'after': 1, 'home': 1, 'curio': 0}  # orders and curio go with lands
 def need(group, title): return 1 if group == 'curio' else 5
-def key(group, title): return f'{group}/{title}'
+def key(group, sex, title): return f'{group}/{sex}/{title}'  # own lines: own/<skill>/<gender>/<moment>
+def called(v, x=None):  # "ice queen/king" -> "ice king" for a man, "ice queen" for a woman
+    n = v.replace('thrall: ', '')
+    if '/' not in n or x not in ('man', 'woman'): return n
+    a, b = n.split('/'); *pre, a = a.split(' '); w, m = (a, b) if a in ('mom', 'queen', 'girl') else (b, a); return ' '.join(pre + [m if x == 'man' else w])
+def sex(k): p = k.split('/'); return p[2] if p[0] == 'own' else p[1]
+def base(k): p = k.split('/', 3 if k.startswith('own/') else 2); return '/'.join(x for i, x in enumerate(p) if i != (2 if p[0] == 'own' else 1))  # the moment, whoever says it
 def text(k, v):  # what is true at a key, for the writer and the reader
     g, t = k.split('/', 1)
-    if g != 'own': return M[g][1][t]
+    if g != 'own': return M[g][1][t.split('/', 1)[1]]
     skill, _, m = t.split('/')
     return S['own'][1][m] + (' THE WORK: ' + S['jobthrall'][1].get(skill, S['job'][1][skill]) if thrall(v) and m == JOBM else ' THE WORK: ' + S['job'][1][skill] if m == JOBM else ' WHAT THEY ARE GOOD AT: ' + S['main'][1][skill])
 def own_keys(v, skills=None):  # own/<skill>/<gender>/<moment>
@@ -40,7 +47,7 @@ def own_keys(v, skills=None):  # own/<skill>/<gender>/<moment>
             out += [f'own/{s}/{g}/{m}' for m in own_moments(v) if (s in S['main'][1] if m != JOBM else s in S['job'][1])]
     return out
 def wants(k): g, t = k.split('/', 1); return COUNT[t.split('/', 2)[2]] if g == 'own' else need(g, t)
-def keys(v, skills=None): return [key(g, t) for g in SRC if g != 'own' for t in moments(g, v)] + own_keys(v, skills)
+def keys(v, skills=None): return [key(g, x, t) for g in SRC if g != 'own' for t in moments(g, v) for x in genders(v)] + own_keys(v, skills)
 for g in SRC:
     if g == 'own': assert list(S['own'][1]) == OWN, 'own'
     else: assert list(M[g][1]) == [x[0] for x in SRC[g]], (g, [a for a, b in zip(M[g][1], [x[0] for x in SRC[g]]) if a != b][:3])

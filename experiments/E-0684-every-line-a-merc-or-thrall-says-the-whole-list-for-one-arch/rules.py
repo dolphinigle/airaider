@@ -19,12 +19,13 @@ GEAR = re.compile(r"\b(chains?|chained|unchain\w*|untie|collars?|leash\w*|shackl
 FREE = re.compile(r"\b(let me (?:go|out)(?: home| free)?(?=[.!?,]|$)|set me free|free me|release me|buy my freedom|my (?:pay|wages?)|a raise|pay me|i(?:'m| am) paid|run away with me|earn my freedom|when i'm free)\b", re.I)
 BODY = re.compile(r"\bmy (?:left |right |poor |good |bad )?(arm|leg|knee|shoulder|ribs?|hand|foot|head|back|ankle|wrist|thumb|toes?|fingers?|nose|jaw|eye|hip|elbow|ear|chest|side|tooth|teeth|tail)\b", re.I)
 HURT = {'orders/Put to bed hurt | A bed in the Infirmary', 'after/I got hurt', "home/I'm hurt", 'home/Torv is hurt', 'week/Came home hurt', 'week/Healed', "after/An enemy's perfect hit", 'week/A week in bed'}
-TWO = {k for k in (f'{g}/{t}' for g in L.M for t in L.M[g][1]) if '{n}' in L.text(k, 'sweetheart')}  # the moments about {n}
+TWO = {f'{g}/{t}' for g in L.M for t in L.M[g][1] if '{n}' in L.M[g][1][t]}  # the moments about {n}
 OTHERS = re.compile(r'recruit|captive|joined|left us|sent somebody|was sold|escaped|became a thrall|My family|taught|stranger|Somebody|Two |wedding', re.I)
 KIDS = re.compile(r"\b(little ones|(?:my|you|such|good|these|all|well done|careful|dear|come on|hush|now|along),? (?:\w+ )?(?:children|kids|child)|(?:my|our) (?:babies|baby)|(?:the|poor) child|the (?:new )?(?:lad|lass|girl|boy)|laddie|lassie)\b", re.I)
 KIN = re.compile(r"\b(?:my|your|our|many|old|big|great-) ?(?:\w+ )?(?:mother|father|sister|brother|aunt|uncle|son|daughter|niece|nephew)s?\b|\bhusband,? (?:and|or|-and-|wife).{0,6}|\bwife,? husband\b", re.I)  # the speaker's own, or anybody's: nobody present is given a sex
+WRONGSEX = dict(man=r'\b(woman|girl|lady|lass|wife|mother)\b', woman=r'\b(man|boy|gentleman|lad|husband|father)\b')
 def bad(t, k, v):
-    g, m = k.split('/', 1); n = words(t); e = ENTRY[v]; th = L.thrall(v); own = g == 'own'; sexed = L.VOICES[v]['gender'] in ('man', 'woman') or own
+    g = k.split('/', 1)[0]; me = L.sex(k); k = L.base(k); n = words(t); e = ENTRY[v]; th = L.thrall(v); own = g == 'own'
     if n > 14 or len(t) > 92 or n < LOW[v]: return 'length'
     if re.search(r'[\d<>*_`\\[\]|#"“”()]', re.sub(r'\*(sniff|hic|yawn|cough|sob)s?\*', '', t)): return 'marks or digits'
     if re.search(r'\{(?!n\})|(?<!\{)n\}', t) or 'Torv' in t: return 'slot'
@@ -35,9 +36,11 @@ def bad(t, k, v):
     if k in TWO and (PRON.search(t) and not re.search(r'\bmy (mother|father|sister|brother|gran\w*|mum|dad|aunt|uncle)\b', t) or SEXED.search(KIN.sub('', t))): return '{n} given a sex'
     if g == 'boss' and SEXED.search(re.sub(r'\b(kings?|queens?|jarls?)\b', '', KIN.sub('', t))): return 'leader given a sex'
     if not own and (x := CROWD.search(KIN.sub('', t))) and x[0].lower() not in e: return 'crowd given a sex'
-    if not sexed and SELF.search(t): return 'speaker given a sex'
+    if (x := SELF.search(t)) and re.search(WRONGSEX[me], x[0], re.I): return 'speaker given the other sex'
+    if re.search(rf"\b(?:your|a) (?:big|older|little|old) {'sister' if me == 'man' else 'brother'}(?:'s)? (?:is|has|will|loves|wants|needs|says|here)\b|\bas an? (?:{WRONGSEX[me][3:-3]})\b", t, re.I): return 'speaker given the other sex'
     if re.search(r",? children(?=[.!?,])|(?:^|, )child(?=[.!?,])", t, re.I) or (x := KIDS.search(t)) and x[0].lower() not in e and not (g in ('foes', 'boss') and x[0].lower() == 'little ones'): return 'a grown person as a child, or given a sex'
     if FIG.search(t): return 'figure of speech'
+    if re.search(r"\bmy (?:\w+ )?(?:wife|husband|sons?|daughters?|children|kids|twins|babies)\b|\bi bore\b|\bmy \w+ (?:marriage|wedding)\b", t, re.I) and '{n}' not in t and not any(x in e for x in ('my wife', 'my husband', 'my son', 'my daughter')): return 'own family not known'
     if (x := ADDRESS.search(t)) and x[0].lower().strip(' ,.!?') not in e and g != 'boss': return 'address'
     if th and GEAR.search(t): return 'gear on a thrall'
     if th and FREE.search(t): return 'thrall asks'
@@ -46,10 +49,14 @@ def bad(t, k, v):
     if t in L.SAMPLES or t in L.VOICES[v]['lines'].values(): return 'a sample'
 FILL = set("ara fufu sweetie master hmph um uh oh ah well hehe haha ha the a an and is it's its it that's that i i'm to of so but".split())
 def grams(t, n=3): w = [x for x in W(t) if x not in ('ara', 'fufu', 'sweetie', 'master', 'hmph', 'um', 'oh', 'ah', 'well')]; return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
+EMPTY = set("that this with have your from what they them their will just been were more some about like when then than here there very much only good never always would could should come came back know want into over must need make made take said look that's it's don't can't i'll i'm i've you're we're they're think going again still being where which even also down does doesn't didn't isn't won't well got get see one now too not who how why did was are you for all out had has".split())
+stems = lambda t: {w[:5] for w in W(t) if len(w) > 3 and w not in EMPTY and w != '{n}'}
 class Near:  # every line kept so far; add() refuses one too like another
-    def __init__(s): s.at = collections.defaultdict(list); s.all = []; s.full = collections.defaultdict(set); s.lock = threading.Lock()
+    def __init__(s): s.at = collections.defaultdict(list); s.all = []; s.full = collections.defaultdict(set); s.here = collections.defaultdict(list); s.lock = threading.Lock()
     def like(s, t, k, v):
-        g = grams(t); f = ' '.join(W(t)); short = len(W(t)) < 4
+        g = grams(t); f = ' '.join(W(t)); short = len(W(t)) < 4; k = L.base(k); mine = stems(t)
+        for tt, st in s.here[v, k]:  # the same moment in the same voice, the other gender's set too: no thought twice
+            if f == ' '.join(W(tt)) or not short and len(mine & st) >= max(2, .5 * min(len(mine), len(st))): return (v, k, tt)
         if short: return next((x for x in s.full.get(f, ()) if x[0] == v and (x[1] == k or LOW[v] == 3) or x[1] == k), None)  # a very short line may come back in a voice of few words, at another moment
         if f in s.full: return next(iter(s.full[f]))
         c = collections.Counter(j for x in g for j in s.at.get(x, ()))
@@ -59,5 +66,5 @@ class Near:  # every line kept so far; add() refuses one too like another
     def add(s, t, k, v, force=False):
         with s.lock:
             if not force and (x := s.like(t, k, v)): return x
-            g = grams(t); i = len(s.all); s.all.append((len(g), v, k, t)); s.full[' '.join(W(t))].add((v, k, t))
+            g = grams(t); i = len(s.all); s.all.append((len(g), v, k, t)); s.full[' '.join(W(t))].add((v, L.base(k), t)); s.here[v, L.base(k)].append((t, stems(t)))
             for x in g: s.at[x].append(i)
