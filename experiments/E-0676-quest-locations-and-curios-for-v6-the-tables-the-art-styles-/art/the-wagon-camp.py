@@ -14,7 +14,7 @@ R = {
 "Tent of giant ribs": ("A vast hide tent with the rib cage of a giant beast as its poles, and a long fire pit in the middle. War drums, tusks and heaps of cushions.", "the long fire pit"),
 }
 C = {
-"Chest on wheels": ("A crude iron chest on four little wheels with a huge padlock, so full that gold coins stick out under its spiked lid.", "The spiked lid is open, and there is nothing inside but dust.", .8),
+"Chest on wheels": ("A crude iron chest on four little wheels with a huge padlock, so full that gold coins stick out under its spiked lid.", "The spiked lid of the iron chest is open, and there is nothing inside but dust.", .8),
 "Box in dung ball": ("A perfectly round, hard ball of brown earth and chewed straw as high as a person, the corner of an iron box sticking out of it.", "The brown ball lies there in two halves. The box is gone.", 1.0),
 "Woman under a yoke": ("A tall, muscular dragonkin woman with a heavy wooden ox yoke on her shoulders, sitting on the ground and glaring.", "She stands with one foot on the broken yoke, grinning and rolling her free shoulders.", None),
 "Wheel thief": ("A masked wolfkin man in dark clothes, sneaking on tiptoe with a huge stolen wagon wheel in both arms.", "He is tied to the spokes of the wheel by his wrists and ankles, his arms spread, looking very annoyed.", 1.1),
@@ -25,6 +25,6 @@ C = {
 "Spiked war chariot": ("A wooden orc war chariot with long blades on its two wheels. Its driver, a green orc man, sleeps on the seat, a beer mug in his hand.", "The chariot lies on its belly, both wheels off. The driver still snores in it, his legs in the air.", 1.5),
 "Fire ant hill": ("A pointed hill of red earth, higher than a person, a wide stream of glowing red ants as big as hands pouring out of it.", "The red hill stands quiet, without a single ant on it.", 1.4),
 "Goblin waking an orc": ("A green goblin man poking a huge snoring orc man with a long stick. The orc already opens one red eye and grips his axe.", "The orc snores on. The goblin looks at the short bit of stick in his hand.", .9),
-"Chained horn beast": ("A shaggy beast like a rhinoceros with three horns, its fur full of thistles, lunging forward furiously on a long iron chain.", "It lies calmly and chews hay, its fur clean, a heap of thistles beside it.", 1.5),
+"Chained horn beast": ("A shaggy beast like a rhinoceros with three horns, its fur full of thistles, lunging forward furiously on a long iron chain.", "The shaggy beast lies calmly and chews hay, its fur clean, a heap of thistles beside it.", 1.5),
 "Wagon in the gap": ("A heavy wooden wagon full of iron spikes between two thick posts, chained to both of them.", "The wagon is rolled aside from the two posts, the broken chains on the ground. The gap between the posts is free.", 1.9),
 }

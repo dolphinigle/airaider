@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Floating town gate": "Two tall ship's masts standing in the water as a gate, a big yellow sail painted with a laughing fish between them. Rope ladders, lanterns and houseboats beyond.",
+"Floating town gate": "Two tall ship's masts standing in the water as a gate, a big yellow sail painted with a laughing fish between them. Rope ladders, pennants and houseboats beyond.",
 "Boat market": "A square of open water crowded with small flat boats, each heaped high with fruit, flowers, pots or fish. Striped sunshades, baskets and mooring posts.",
 "Street under the sails": "A narrow street of planks between two rows of painted houseboats, red, yellow and blue sails stretched above it as a roof. Flower pots, lanterns and little gangways.",
 "Map maker's shop": ("A cramped wooden ship's cabin with sea maps on every wall and even the ceiling, and a table covered with globes, inks and compasses. Rolled charts in barrels.", "a brass lamp over the table"),
@@ -10,7 +10,7 @@ R = {
 "Rope makers' boat": "A very long, very narrow wooden boat with dozens of fresh yellow ropes stretched from one end to the other. Winding wheels, heaps of fibre and coils.",
 "Lighthouse ship": "The flat deck of a fat red ship, a light tower in red and white stripes rising from it. A big glass lamp, railings and lifebelts.",
 "Wedding boat": "A big flat boat decorated for a wedding, with garlands of white flowers, paper lanterns and one long table. White cloths, wine jugs and a flower arch.",
-"Ring of seven ships": "The high carved wooden backs of seven old ships standing in a ring, with lit windows, balconies and seven captains' flags. Gangways, lanterns and golden carvings.",
+"Ring of seven ships": "The high carved wooden backs of seven old ships standing in a ring, with lit windows, balconies and seven captains' flags. Gangways, flower boxes and golden carvings.",
 "Giant town ship": "One gigantic old wooden ship with a hundred windows, shops and stairs in its side, thick mooring ropes tied to it. Awnings, balconies and washing lines.",
 }
 C = {
@@ -24,7 +24,7 @@ C = {
 "Cook with prawns": ("A laughing, stout woman in an apron behind an iron pan as wide as a cartwheel, full of sizzling pink prawns. She holds out a full bowl.", "She stands behind the empty pan, her hands on her hips, looking very pleased.", None),
 "Pelican full of swords": ("An enormous pelican gulping down cutlasses out of a barrel. Four handles stick out of its beak, and more cutlasses still stand in the barrel.", "The pelican sits beside the empty barrel with a fat, bumpy pouch, one wing on its belly.", 1.7),
 "Fish-slapping boat women": ("Two angry women in headscarves and aprons, swinging silver fish as long as oars and slapping each other with them.", "The two women sit side by side and laugh, their big fish on the ground.", None),
-"Sea lion with horns": ("A sea lion on a painted tub, honking loudly on a row of five brass horns with its nose.", "It sits on its tub and proudly balances a red ball on its nose. The horns are gone.", 1.7),
-"Giant thrashing tuna": ("A live silver-blue tuna, longer than a person, thrashing on a low wooden table and slapping wildly with its heavy tail.", "It lies quite still on the table, its tail hanging down.", 1.3),
+"Sea lion with horns": ("A sea lion on a painted tub, honking loudly on a row of five brass horns with its nose.", "The sea lion sits on its tub and proudly balances a red ball on its nose. The horns are gone.", 1.7),
+"Giant thrashing tuna": ("A live silver-blue tuna, longer than a person, thrashing on a low wooden table and slapping wildly with its heavy tail.", "The big tuna lies quite still on the table, its tail hanging down.", 1.3),
 "Gate of oars": ("A high gate made of crossed wooden oars between two posts, held shut by a rusty chain and a great brass padlock.", "The gate of oars stands wide open between its posts, chain and padlock on the ground.", 2.3),
 }

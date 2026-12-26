@@ -24,7 +24,7 @@ C = {
 "Half-melted fountain": ("A small stone fountain, half melted like wax, clear cold water still running into its round basin.", "The basin of the half-melted fountain is empty, and only one last drop hangs from the spout.", 1.2),
 "Old fire engine": ("An old red fire engine on four wheels, its hose spraying a red drake, a small dragon whose fire goes out in a cloud of steam.", "The hose only drips. The red drake sits before the fire engine, soaked and shivering, a wisp of smoke at its nose.", 1.2),
 "Kobold on a powder barrel": ("A cackling little lizard kobold on a barrel of black powder, a basket of firecrackers on its knees, hurling one that already burns and sparks.", "The kobold sits very still on the barrel with wide eyes, and the last firecracker lies dead on the ground.", 1.3),
-"Drake with a stuck foot": ("A brown drake, a small dragon as big as a horse, one foot stuck in a lump of melted stone. It roars loudly, its head thrown back.", "It lies there quietly and licks its free foot, the broken lump of stone beside it.", 1.4),
+"Drake with a stuck foot": ("A brown drake, a small dragon as big as a horse, one foot stuck in a lump of melted stone. It roars loudly, its head thrown back.", "The brown drake lies there quietly and licks its free foot, the broken lump of stone beside it.", 1.4),
 "Living statue": ("A half-melted bronze statue of a warrior on a stone base, come to life with glowing eyes and swinging its big fist.", "The bronze warrior stands stiff on its base, its arm hanging down and its eyes dark.", 1.9, "figure"),
 "Melted archway": ("A stone archway closed by a thick curtain of melted grey stone, run down like wax.", "The stone curtain in the archway has a big hole in it, high enough to walk through.", 2.1),
 }

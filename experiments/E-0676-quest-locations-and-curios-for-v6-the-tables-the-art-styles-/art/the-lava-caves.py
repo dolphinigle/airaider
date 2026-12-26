@@ -8,7 +8,7 @@ R = {
 "Melted mine tunnel": ("A narrow mine tunnel held up by charred black props, its iron rails bent by the heat into waves and loops. A half-melted cart and broken pickaxes.", "embers glowing in the charred props"),
 "Fire worm tunnels": ("Round tunnels with smooth, melted black walls crossing each other in every direction, their edges still glowing. Glassy drips and shed copper-red scales.", "the glowing edges of the tunnels"),
 "Brutes' sleeping cave": ("A wide cave with rock ledges one above the other, full of straw beds, hides and gnawed bones. Big clubs, clay jugs and claw marks.", "a smouldering fire pit"),
-"Deep stairwell": ("A huge round shaft of black rock with a stair winding down along its walls towards a red glow far below. Iron railings, chains and dark doorways.", "the red glow from the depths"),
+"Deep stairwell": ("A huge round shaft of black rock with a stair winding down along its walls towards a red glow far below. Iron railings, narrow bridges and dark doorways.", "the red glow from the depths"),
 "Demons' kitchen cave": ("A smoky cave with long iron spits and cauldrons as big as carts over a bed of lava. Giant ladles, meat hooks and chopping blocks.", "the lava under the cauldrons"),
 "Hall of pillars": ("A vast hall of carved black pillars as thick as towers, with slow lava flowing between them. Carved horned faces, iron rings and stone steps.", "the slow lava between the pillars"),
 "Giant chained gate": ("A huge black cavern with a round iron gate at its back, as high as a castle and held shut by giant chains. Red light glows through its cracks.", "pools of lava beside the gate"),

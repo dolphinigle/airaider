@@ -14,7 +14,7 @@ R = {
 "Great lift shaft": ("A round shaft in white salt, as wide as a market square, with a wooden wheel as high as a house and cage lifts on chains. Beams, pulleys and salt sacks.", "lanterns on the cage lifts"),
 }
 C = {
-"Runaway in the salt": ("A small wooden mine cart heaped with white salt, two cat ears and two frightened eyes looking out of the top.", "A catfolk woman in ragged clothes stands in the cart with a wide smile, shaking the salt out of her hair.", .9),
+"Runaway in the salt": ("A small wooden mine cart heaped with white salt. A frightened catfolk woman hides in it, only her eyes, cat ears and fingertips looking out of the salt.", "A catfolk woman in ragged clothes stands in the cart with a wide smile, shaking the salt out of her hair.", .9),
 "Saboteur": ("An elf man in black clothes, kneeling at a thick wooden roof prop and secretly sawing it through.", "He sits roped to the wooden prop by his chest and wrists, looking up with a very worried face.", 1.7),
 "Pony with money bags": ("A shaggy white mine pony with two leather saddlebags, so full that gold coins stick out of them.", "The pony stands there with closed eyes and a happy face. The saddlebags are gone.", .9),
 "Box in salt crystals": ("A thick cluster of big white salt crystals, waist-high, grown around a small locked wooden box.", "The white crystals stand around a square hole, and the box is gone.", .6),

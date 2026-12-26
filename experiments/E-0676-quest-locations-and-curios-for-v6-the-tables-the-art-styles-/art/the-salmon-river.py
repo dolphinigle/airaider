@@ -25,6 +25,6 @@ C = {
 "Skunk and two warriors": ("A proud skunk on a tree stump with its tail raised. Before it two wolfkin men in war paint hold their noses in horror, their axes dropped.", "The skunk sits proudly on its stump. The two warriors lie flat on their backs with their tongues out.", 1.0),
 "Swollen herring barrel": ("A swollen wooden barrel, bulging and bursting at its seams. Jets of hot, steaming yellow-green juice and fish bones shoot far out of it.", "The barrel stands there quiet and straight, no longer swollen. Nothing comes out any more.", 1.2),
 "Otter on the bell rope": ("A bronze alarm bell in a tall wooden frame. A wet otter swings on its rope with glee and rings it wildly.", "The otter still swings on the rope, but the clapper of the bell is wrapped in a thick grey sock.", 1.7),
-"Canoe with legs": ("A long wooden canoe upside down on two legs: a wolfkin man carries it over his head, hidden down to his chest, and charges blindly forward.", "The canoe lies on the ground, and he stands beside it and wipes his forehead.", 1.1),
+"Canoe with legs": ("A long wooden canoe upside down on two legs: a wolfkin man carries it over his head, hidden down to his chest, and charges blindly forward.", "The canoe lies on the ground, and the wolfkin man stands beside it and wipes his forehead.", 1.1),
 "Fallen river tree": ("A huge fallen spruce with thick green branches, a smashed canoe caught in them. Its torn roots stand up at one end.", "The spruce lies in two pieces, with a gap between them wide enough to walk through.", 1.6),
 }

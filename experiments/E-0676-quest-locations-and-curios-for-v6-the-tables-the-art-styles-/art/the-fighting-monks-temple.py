@@ -25,6 +25,6 @@ C = {
 "Dummy that hits back": ("A wooden training dummy with six whirling arms, beating up two eastern palace guards. They reel with crossed eyes, their helmets crooked.", "The dummy stands still. The two palace guards lie at its foot in a heap, fast asleep, their spears broken.", 1.2),
 "Monk chopping stone slabs": ("A huge bare-chested monk, chopping stone slabs on two blocks with his bare hand. Sharp pieces of stone fly off in all directions.", "He sits smiling beside his broken slabs, a steaming bowl in his hands.", None),
 "Sleeping gong monk": ("A thin monk in an orange robe, asleep on one leg beside a big bronze gong. He is tipping over, his lifted stick only a finger away from the gong.", "He is still asleep on one leg beside the gong, a long white radish lifted in his hand.", None),
-"Monkey with a staff": ("A big golden monkey in a red waistcoat, squatting on a wooden post and whirling a long staff wildly around itself.", "It squats on the post and scratches its head, the long staff lying on the ground.", 1.7),
+"Monkey with a staff": ("A big golden monkey in a red waistcoat, squatting on a wooden post and whirling a long staff wildly around itself.", "The golden monkey squats on the post and scratches its head, the long staff lying on the ground.", 1.7),
 "Stone lifting gate": ("A closed gate between two stone posts, its door one heavy slab of grey stone with two iron handles low down.", "The stone slab is raised high between its posts on two stone blocks, the way under it wide open.", 2.0),
 }

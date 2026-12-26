@@ -25,6 +25,6 @@ C = {
 "Chained winged horse": ("A white winged horse chained to an iron post, rearing and tearing at its chains. A black top hat and a cane lie trampled under its hooves.", "The horse stands free with spread wings and shining eyes, ready for battle, the broken chains under its hooves.", 1.7),
 "Firework cake": ("A tall white cake with five layers, firework rockets and burning sparks shooting out of its top.", "The top of the white cake is cut off flat, and there is no firework and no spark on it.", 1.1),
 "Countess with blood jug": ("A pale vampire woman with fangs, in a countess's red gown, pouring glowing blood from a golden jug for two vampire guards in armour, whose eyes begin to burn.", "She smiles behind her black fan, the golden jug lies empty on the ground, and the two guards stand there pale and yawning.", None),
-"Clockwork dancer": ("A metal dancer with a big key in her back, spinning on one toe, her wide skirt of sharp blades whirling around her.", "She stands bent forward with hanging arms, quite still, a small dark keyhole in her back.", 1.1),
+"Clockwork dancer": ("A metal dancer with a big key in her back, spinning on one toe, her wide skirt of sharp blades whirling around her.", "The metal dancer stands bent forward with hanging arms, quite still, a small dark keyhole in her back.", 1.1),
 "Doorman at golden doors": ("A tall, pale vampire man with fangs, in a doorman's red coat, standing with folded arms before two closed golden doors in a marble frame.", "He bows and points the way, and both golden doors stand wide open.", 1.7),
 }

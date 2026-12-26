@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Arches in the meadow": "A long line of high, ancient stone arches marching across a green valley, with red poppies at their feet. Broken edges, ivy and a few fallen blocks.",
+"Arches in the meadow": "A long line of high, ancient stone arches marching across a green valley, with red poppies at their feet. Round haystacks and a few slim cypress trees.",
 "Cottages under the arches": "A row of whitewashed cottages, each one built snugly into its own giant arch of old stone. Smoking chimneys, painted shutters and flower pots.",
 "Valley vineyard": "A slope with straight rows of green vines on wooden stakes, climbing up to a broken stone arch. Wicker baskets of purple grapes and low walls of loose stones.",
 "Village fountain square": "A small village square with a round old stone fountain, stone benches and one broad plane tree. Plastered cottages with tiled roofs, water jugs and flower boxes.",

@@ -1,13 +1,13 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Frosted abbey gate": "A low grey stone gatehouse with a pointed arch and a small bronze bell, every stone of it furry with white frost. Icicles, an oak door and a frosted stone wall.",
+"Frosted abbey gate": "A low grey stone gatehouse with a pointed arch and a small bronze bell, every stone of it furry with white frost. An oak door and a frosted stone wall.",
 "Frozen fish pond": "A square stone fish pond, frozen white, with a small wooden boat stuck in the ice. Bare apple trees white with frost, a low wall and frozen reeds.",
 "Frost cloister": "A square walk of pointed stone arches around a snowy court. Icicles hang between the pillars like a curtain. Carved stone benches and a snow-covered well.",
 "Frozen wash hall": ("A bare vaulted stone hall with a long stone trough under twenty brass taps, the water frozen in the air below every one. Wooden buckets and stiff frozen towels.", "candles in iron holders"),
 "Cold warming room": ("A low vaulted stone room with a dead fireplace as big as a door, wooden benches pushed close around it. White frost on the ashes, woollen blankets and an empty log basket.", "a few candles on the benches"),
 "White library": ("A round library with books all the way up to its roof, every one of them white with frost. Tall wooden ladders hung with icicles, and frosted reading desks.", "candles on the reading desks"),
 "Abbots' crypt": ("A low crypt of grey stone with stone abbots lying on their tombs, each with a burning candle in his folded hands. Thick round pillars and dripped wax.", "the candles in the stone hands"),
-"Frosted choir balcony": ("A high oak balcony with two rows of carved singers' seats, an open song book frozen stiff on every one. Frost on the carvings, icicles on the railing.", "candles beside the singers' seats"),
+"Frosted choir balcony": ("A high oak balcony with two rows of carved singers' seats, an open song book frozen stiff on every one. Thick frost on the carvings and the railing.", "candles beside the singers' seats"),
 "Abbot's study": ("A small dark room with carved oak walls and a heavy desk. A green glass lamp, a high-backed chair, rolled parchments and frost flowers on its one window.", "the green lamp"),
 "Golden robe room": ("A narrow stone room with a row of golden robes frozen so stiff that they stand up by themselves, like monks without heads. Oak chests, silver candlesticks and white frost.", "candles in silver candlesticks"),
 "Roofless snow church": "A great stone church without a roof, snow lying deep on its benches and altar below one empty round window. Broken pillars and tall bare arches.",

@@ -15,7 +15,7 @@ R = {
 }
 C = {
 "Stone skipper": ("A bored wolfkin man in a soldier's blue coat beside a crate heaped with gold coins, holding out a flat round stone.", "He scratches his head and stares into the empty crate.", None),
-"Box on an anchor": ("A big rusty anchor in a wooden rack, a small iron box tied to it with a thick tangle of wet rope.", "The rusty anchor stands in its wooden rack, a few loose ropes hanging from it.", 1.4),
+"Box on an anchor": ("A big rusty anchor in a wooden rack, a small iron box tied to it with a thick tangle of wet rope.", "The rusty anchor stands in its wooden rack, a few loose ropes hanging from it, the box gone.", 1.4),
 "Wounded soldier": ("A man in a torn blue coat, sitting against a broken wheel in pain, both hands pressed on his wounded leg.", "He sits up straight against the broken wheel, grinning and saluting, a clean white bandage around his leg.", None),
 "Stuck scout": ("A scowling wolfkin woman in a blue coat covered with reeds, stuck in a mud hole up to her knees and hiding a spyglass behind her back.", "She stands in the mud up to her knees with a sour face, her hands roped together, a frog on her head.", None),
 "Magic cannon shell": ("A round cannon shell of thick glass in a crate of sand, sparkling like a huge purple jewel, soft light swirling inside it.", "The glass shell in its crate of sand is open, dark and empty.", .7),

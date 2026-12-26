@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Mine yard": "A bare rocky hillside with a high wooden lifting tower and a black tunnel mouth, into which rusty rails run. Tipped ore carts, heaps of broken stone and coils of rope.",
-"Rail tunnel": ("A long, low rock tunnel with rusty rails and leaning wooden props. A line of old brass lamps, a tipped ore cart and puddles of black water.", "the lamps' pale blue flames"),
+"Rail tunnel": ("A long, low rock tunnel with rusty rails and leaning wooden props. A line of old brass lamps, a dropped shovel and puddles of black water.", "the lamps' pale blue flames"),
 "Hanging clothes room": ("A high brick room where the coats, trousers and boots of a hundred miners hang from the roof on long chains. Wooden benches and tin washbowls.", "oil lamps on iron hooks"),
 "Collapsed tunnel": ("A wide rock tunnel that ends in a slope of fallen rock, snapped beams sticking out of it. Bent rails, a crushed ore cart and lost pickaxes.", "one lantern on a snapped beam"),
 "Ladder shaft": ("A deep square shaft in the rock with rotten wooden ladders climbing from landing to landing, up to a tiny spot of daylight. Hanging ropes, wet beams and an old bucket.", "miners' lamps on the landings"),

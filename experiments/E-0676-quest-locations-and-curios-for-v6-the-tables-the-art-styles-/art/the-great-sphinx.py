@@ -25,6 +25,6 @@ C = {
 "Talking black cat": ("A big black cat on a pedestal, reading aloud from a thick book. Before it a catfolk man in a guard's armour yawns, nearly asleep on his spear.", "The guard lies snoring on the ground, and the cat licks her paw beside the closed book, very pleased with herself.", 1.2),
 "Stone cats at play": ("Two sitting stone cats as big as horses, come to life, batting a heavy stone ball hard to and fro between them.", "The two stone cats sit quite still, the heavy stone ball lying beside one of them.", 1.5, "figure"),
 "Cats at an alarm bell": ("Four thin temple cats leaping at a fish that hangs on the rope of a big bronze alarm bell. The bell is already swinging.", "The bell hangs still, and the four cats lie below it, washing their paws.", 1.5),
-"Striking stone paw": ("A giant stone cat's paw, jointed to a short stone pillar with a stone wheel, raised high and slamming down.", "The giant stone paw lies flat beside its pillar.", 1.4),
+"Striking stone paw": ("A giant stone cat's paw on a short stone pillar, raised high and slamming down.", "The giant stone paw lies flat beside its pillar.", 1.4),
 "Sphinx with a riddle": ("A sphinx, a lion with wings and a woman's beautiful face, lying between two stone pillars with a sly, waiting smile.", "The sphinx sits beside the two pillars with a pleased smile, and the way between them is free.", 1.5),
 }

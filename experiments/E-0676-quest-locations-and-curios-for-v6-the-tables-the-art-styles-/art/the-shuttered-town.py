@@ -6,7 +6,7 @@ R = {
 "Crooked lane": "A dark, narrow lane of old timbered houses whose crooked upper floors nearly touch, with a chalk sun drawn on every door. Closed shutters and hanging garlic.",
 "Silver smithy": "An open-fronted stone smithy with a glowing forge, silver spoons, knives and arrowheads hanging in long rows. An anvil, bellows and a water barrel.",
 "Boarded-up tavern": ("A low timbered tavern with its windows nailed shut with table tops, garlic hanging on every beam. Barrels, benches pushed against the door and tin mugs.", "one oil lamp"),
-"Townsfolk's shelter": ("A big vaulted stone cellar with rows of straw beds and heaps of blankets. Bundles, water barrels and garlic wreaths hang and stand between the pillars.", "many small candles"),
+"Townsfolk's shelter": ("A big vaulted stone cellar with rows of straw beds and heaps of blankets. Bundles, water jugs and garlic wreaths.", "many small candles"),
 "Chimney roofs": "Steep red tiled roofs, every chimney plugged with an iron grate and a fat bundle of garlic. Little attic windows with closed shutters, ladders and iron weathercocks.",
 "Coffin maker's yard": "A yard with new coffins of pale wood stacked as high as houses, and a hanging sign shaped like a coffin. A long workbench, planks and a handcart.",
 "Chained graveyard": "A hillside graveyard where every grave is wrapped in heavy iron chains and padlocks, under bare old trees. Leaning stone crosses and an iron fence.",

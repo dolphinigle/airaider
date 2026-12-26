@@ -26,5 +26,5 @@ C = {
 "Wild loom": ("A big wooden loom standing in two halves with a wide gap between them. Iron-tipped shuttles shoot to and fro across the gap, trailing red threads.", "The two halves of the loom stand still, all the shuttles in a neat row at the foot of one.", 1.9),
 "Woman opening a bear's den": ("A yawning wolfkin woman in a nightshirt, pulling straw out of a snowy den in a mound. A huge, hungry bear already pushes its head out.", "The den is stuffed shut with straw again, and she leans against it with closed eyes.", 1.4),
 "Woken warrior": ("A huge wolfkin woman with tangled hair, sitting up in her fur blanket, furious and bleary-eyed, and swinging both fists.", "She is asleep again, still sitting, with the blanket pulled up to her chin.", None),
-"Man stuck in doorway": ("A round doorway of thick logs, and stuck fast in it a big, fat wolfkin man, who fills it completely, embarrassed, with a chicken leg in his hand.", "He sits beside the round doorway and pats his belly. The doorway is open and empty.", 1.8),
+"Man stuck in doorway": ("A round doorway of thick logs, and stuck fast in it a big, broad wolfkin man, who fills it completely, embarrassed, with a chicken leg in his hand.", "He sits beside the round doorway and pats his belly. The doorway is open and empty.", 1.8),
 }

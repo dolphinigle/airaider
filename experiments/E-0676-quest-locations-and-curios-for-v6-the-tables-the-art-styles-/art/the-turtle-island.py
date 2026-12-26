@@ -22,9 +22,9 @@ C = {
 "Cart of moon coconuts": ("A wooden handcart heaped with round coconuts that glow softly like little moons.", "The handcart is empty except for one dark, dry coconut.", 1.1),
 "Magic compass": ("A silver compass as wide as a wagon wheel on a driftwood stand, a tiny real ship sailing in it instead of a needle.", "The driftwood stand is bare.", 1.4),
 "Giant shell": ("A pink snail shell as big as a coach, lined with moss and pillows, a soft golden glow inside.", "The shell is dark inside, its moss pressed flat and its pillows lying all over the place.", 1.8),
-"Turtle on two pirates": ("A huge old turtle with a long white beard and glasses, sitting contentedly on two pirate men. Only their arms, boots and angry faces stick out.", "It snores with closed eyes on the two pirates, their cutlasses broken on the ground.", 1.7),
+"Turtle on two pirates": ("A huge old turtle with a long white beard and glasses, sitting contentedly on two pirate men. Only their arms, boots and angry faces stick out.", "The huge old turtle snores with closed eyes on the two pirates, their cutlasses broken on the ground.", 1.7),
 "Comet on a chain": ("A small blazing comet on a chain, racing around a wooden post with a long tail of fire and burning sparks.", "A cold grey lump of stone hangs on the chain at the foot of the post.", 1.9),
 "Tooting hermit crab": ("A hermit crab as big as a pig, living in a brass ship's horn and tooting on it loudly with bulging cheeks.", "The crab looks out surprised from its brass horn, which is stuffed with cloth.", .9),
-"Swordfish in a palm": ("A flying swordfish with fins like wings, its sword stuck fast in a short palm trunk, whipping its sharp tail furiously.", "It floats quietly beside the palm, a narrow slit in the trunk.", 1.7),
+"Swordfish in a palm": ("A flying swordfish with fins like wings, its sword stuck fast in a short palm trunk, whipping its sharp tail furiously.", "The swordfish floats quietly beside the palm, a narrow slit in the trunk.", 1.7),
 "Stuck star": ("A giant fallen golden star, stuck fast with its points between two palm trunks.", "The two palms stand alone, a little golden glitter on the ground between them.", 2.3),
 }

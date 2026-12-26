@@ -10,7 +10,7 @@ R = {
 "Steaming back lane": "A crooked lane between kitchen doors, full of white steam from towers of bamboo steamers. Hanging roast ducks, stacked bowls, firewood and red lanterns.",
 "Teapot shop": ("A narrow shop with thousands of small brown clay teapots on shelves up to its ceiling, and a long ladder on wheels. A wooden counter, straw and little cups.", "two paper lanterns on the counter"),
 "Roof terrace": "A wooden terrace high above the curved tile roofs of a hillside town. Small trees in pots, washing on bamboo poles and a low bench.",
-"Festival stairs": "The great stone stair of a town, as wide as a square, with hundreds of red lanterns and a giant paper dragon hanging above it. Wooden houses, banners and stone lions.",
+"Festival stairs": "The great stone stair of a town, as wide as a square, with hundreds of red lanterns and a giant paper dragon hanging above it. Wooden houses, silk banners and little food stalls.",
 "Governor's hall": ("A high hall of red pillars with a judge's raised desk, a wall of letter drawers and a golden teapot as big as a hut. Carved ceiling beams and yellow silk banners.", "tall lanterns on the red pillars"),
 }
 C = {

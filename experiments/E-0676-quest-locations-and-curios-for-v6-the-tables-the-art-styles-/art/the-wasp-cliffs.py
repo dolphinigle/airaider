@@ -25,6 +25,6 @@ C = {
 "Wasp-eating bird": ("A fat green bird as big as a cow, tied by one leg to a wooden post, a giant striped wasp wriggling in its long beak.", "The bird sits free on its wooden post, licking its beak. Only two striped wings lie below it.", 1.5),
 "Wasps in a guard box": ("A narrow wooden guard's box stuffed with a grey paper nest, wasps as big as cats shooting out of its door in a stream.", "The grey nest in the wooden guard's box is quiet, without a single wasp.", 1.8),
 "Hornet scout": ("A red hornet as big as a dog on a flat rock, its head thrown back, buzzing its wings into a blur.", "The hornet sits on its rock under a big glass jar and sulks.", .9),
-"Giant centipede": ("A giant red centipede wound around a tall stone, darting its open poison jaws far forward.", "It lies at the foot of the tall stone, rolled up tight like a wheel, its jaws hidden.", 1.7),
+"Giant centipede": ("A giant red centipede wound around a tall stone, darting its open poison jaws far forward.", "The red centipede lies at the foot of the tall stone, rolled up tight like a wheel, its jaws hidden.", 1.7),
 "Dead giant hornet": ("A dead red hornet as big as a wagon, lying there like a wall with stiff legs and broken wings.", "The dead hornet lies in two halves, with a wide path between them.", 1.3),
 }

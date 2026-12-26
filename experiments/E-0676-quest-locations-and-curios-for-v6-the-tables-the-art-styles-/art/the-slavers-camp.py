@@ -2,14 +2,14 @@
 R = {
 "Camel posts": "A long row of palm-wood posts and feeding troughs along a wall of mud bricks, camel saddles and bells hung up on them. Striped blankets, hay and water buckets.",
 "Low mud gate": "A high wall of sun-baked mud bricks with one low, heavy wooden gate and two crumbling towers. Palm beams sticking out of the wall, and drifted sand.",
-"Yard of mud pens": "A wide yard with rows of low mud-walled pens, each covered with a lattice of branches. Iron rings, empty bowls and ropes.",
+"Yard of mud pens": "A wide yard with rows of low mud-walled pens, each covered with a lattice of branches. Iron rings, empty bowls and dry palm leaves.",
 "The only well": "A round stone well with a tall wooden wheel, in the middle of a bare white yard between mud-brick walls. Leather buckets, ropes and a dry trough.",
 "Patchwork shade": "A narrow lane between mud-brick walls under dozens of patched cloths in faded colours, narrow strips of open sky between them. Ropes, poles, cushions and clay jugs.",
 "Cool jar house": ("A round dark mud house where clay water jars as tall as people stand half sunk in damp sand. Wooden lids, ladles and a roof of palm beams.", "a small clay lamp"),
 "Shackle smithy": "An open mud-brick smithy with a glowing forge and hundreds of new iron shackles hanging from its beams. An anvil, leather bellows and tongs.",
 "Grain tower": ("The inside of a tall mud tower shaped like a beehive, with ladders, grain sacks and wooden ledges winding up its wall. Clay jars, baskets and spilled grain.", "one beam of light from the top"),
 "Long chain line": "A line of square stone pillars running out into the desert, one endless iron chain through a ring on each. Rippled dunes and sun-bleached bones.",
-"Palm trunk lookout": "A lookout platform of palm trunks on top of a high dune, with a ladder, a ragged sunshade and endless desert behind it. A signal horn, ropes and waterskins.",
+"Palm trunk lookout": "A lookout platform of palm trunks on top of a high dune, with a ladder, a ragged sunshade and endless desert behind it. A signal horn, a straw mat and waterskins.",
 "Slave master's court": "A cool court between mud-brick walls, with blue tiles, a small pool, potted palms and carved wooden balconies. Silk cushions, brass lamps and a marble bench.",
 "Sunken prison": "The bottom of a huge round pit in red clay, with three floors of barred holes in its walls. Rope ladders, wooden walkways and long hanging chains.",
 }

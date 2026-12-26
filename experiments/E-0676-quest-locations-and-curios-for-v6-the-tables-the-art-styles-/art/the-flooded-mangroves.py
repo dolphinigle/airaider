@@ -3,7 +3,7 @@ R = {
 "Edge of the mangroves": "The edge of a warm green swamp, where the first mangrove trees stand in shallow water on roots as high as a person. Driftwood, green reeds and a half-sunk dugout boat.",
 "Crooked plank paths": "A crooked path of wooden planks on posts, winding away between mangrove trees over brown water. Lamps made of shells, rope railings and hanging moss.",
 "Huts on the roots": "Round palm-leaf huts sitting high up on the roots of huge mangroves, joined by ladders and rope walkways. Fish drying on lines, shell curtains and small boats tied below.",
-"Arched root tunnel": "A low tunnel of mangrove roots closing overhead like the ribs of a basket, with green light falling between them. Hanging moss, puddles and small ferns.",
+"Arched root tunnel": "A low tunnel of mangrove roots closing overhead like the ribs of a basket, with green light falling between them. Puddles, little crabs and small ferns.",
 "Crab basket yard": "A yard at the edge of a mangrove swamp, with wicker crab baskets stacked as high as houses and rows of wicker pens in the shallows. Coils of rope and bamboo poles.",
 "Palm weavers' platform": "A wide platform of bamboo under a high palm-leaf roof, hung with half-woven mats, sails and baskets. Bundles of dry leaves, low stools and wooden looms.",
 "Low-tide mud flat": "A wide, open flat of shining grey mud with thousands of thin little roots sticking up like spikes, and the sea far away. Stranded boats and lone mangroves.",
@@ -14,7 +14,7 @@ R = {
 "Giant old mangrove": "One gigantic mangrove standing over the water on roots like a spider's legs, with a whole village of lit huts in its crown. Rope bridges, long ladders and hanging moss.",
 }
 C = {
-"Crocodile with gold teeth": ("A fat old crocodile in a collar of shells, grinning broadly with a mouth full of gold teeth.", "It grins just as broadly with bare pink gums, without a single gold tooth.", .7),
+"Crocodile with gold teeth": ("A fat old crocodile in a collar of shells, grinning broadly with a mouth full of gold teeth.", "The fat old crocodile grins just as broadly with bare pink gums, without a single gold tooth.", .7),
 "Basket without a lid": ("A round basket of woven palm leaves, as high as a person's chest, closed all around, a small box showing through its gaps.", "The round basket has a big hole in its side, and nothing in it.", .8),
 "Orc in a crab trap": ("A big orc man squeezed into a giant wicker crab trap, his knees at his ears, a sausage in his hand.", "He stands laughing beside the open wicker trap, bits of wicker in his hair and the sausage in his mouth.", 1.0),
 "Thief on stilts": ("An elf man in dark clothes and a mask, standing on two high wooden stilts, a sack of silver spoons over his shoulder.", "He sits on the ground, muddy and sour, his wrists roped together and his ankles tied to his own two stilts.", 1.9),

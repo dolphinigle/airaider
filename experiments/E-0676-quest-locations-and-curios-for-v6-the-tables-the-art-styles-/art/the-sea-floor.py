@@ -3,7 +3,7 @@ R = {
 "White sea floor": ("A bright plain of white sand at the bottom of the sea, with colourful corals and sunbeams falling through the blue water. Sea fans, big shells and smooth round rocks.", "sunbeams through the blue water"),
 "Tunnel of air": ("A long round tunnel of air leading through the blue water at the bottom of the sea, its walls as clear and curved as glass. Corals and seaweed outside, and small silver bubbles.", "a clear blue glow through the walls"),
 "Seaweed forest": ("A deep underwater forest of green and golden seaweed, as high as church towers, all of it swaying slowly to one side. Mossy rocks, sponges and small red corals.", "a green glow between the leaves"),
-"Merfolk's seaweed fields": ("Tidy underwater fields of red, green and brown seaweed in long rows, with fences of white shells and a round farmhouse of coral. Rakes, baskets and a scarecrow.", "pearl lamps on the shell fences"),
+"Merfolk's seaweed fields": ("Tidy underwater fields of red, green and brown seaweed in long rows, with fences of white shells and a round farmhouse of coral. Rakes, baskets and big snail shells.", "pearl lamps on the shell fences"),
 "Giant anemone hills": ("Round underwater hills covered with giant sea anemones in pink, violet and orange, like a meadow of enormous flowers. Pale corals and curling sea grass.", "the softly glowing tips of the anemones"),
 "Bubble chimneys": ("An underwater field of tall crooked stone chimneys, with big silver bubbles rising out of them. Dark rocks, white tube worms' shells and yellow crusts.", "a red glow inside the chimneys"),
 "Sunken ship inn": ("A sunken wooden sailing ship standing upright on the sea floor, turned into an inn, with round lit windows and a big shell over its door. Barnacles, seaweed and barrels.", "the ship's round lit windows"),
@@ -25,6 +25,6 @@ C = {
 "Clam biting tridents": ("A giant clam that has snapped shut on a bundle of tridents and crunches them like breadsticks. Three broken handles lie before it.", "The giant clam is shut and smiles. Before it lies only a heap of splinters and bent prongs.", 1.0),
 "Pearl-spitting oyster": ("A giant grey oyster as high as a person's chest, wide open, spitting hard white pearls in all directions.", "The giant oyster is shut and tied up tightly with thick rope.", .8),
 "Merwoman blowing bubbles": ("A merfolk woman blowing two giant bubbles through a golden ring, an armed sharkfolk man inside each. The first bubble is already bursting, his axe breaking through it.", "She blows a row of tiny empty bubbles through the golden ring and smiles proudly.", 1.6),
-"Giant crab with a tower": ("A giant red crab with a small tower of white coral on its back, snapping both raised claws.", "It has sat down with its legs tucked in, both claws folded in front of its belly.", 1.7),
-"Sleeping giant sea slug": ("A giant pink sea slug with yellow spots, higher than a person, asleep and lying there like a soft wall.", "It sleeps on with its back arched high like a bridge, a wide way leading through under its belly.", 1.5),
+"Giant crab with a tower": ("A giant red crab with a small tower of white coral on its back, snapping both raised claws.", "The giant red crab has sat down with its legs tucked in, both claws folded in front of its belly.", 1.7),
+"Sleeping giant sea slug": ("A giant pink sea slug with yellow spots, higher than a person, asleep and lying there like a soft wall.", "The giant pink sea slug sleeps on with its back arched high like a bridge, a wide way leading through under its belly.", 1.5),
 }

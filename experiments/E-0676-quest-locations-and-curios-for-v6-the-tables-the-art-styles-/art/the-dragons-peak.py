@@ -2,9 +2,9 @@
 R = {
 "Snowy pass": "A narrow pass between two steep snowy slopes, with old leaning stones to mark the way. Black rocks, icicles and torn strips of cloth on poles.",
 "Clawed cliff": "A high wall of black rock with claw marks in it as long as ships. Broken boulders, patches of snow and scorched edges.",
-"Climbers' graves": "A row of low stone graves on a bare mountain slope, each with an ice axe and a faded little flag. Black rocks, frozen wreaths and snow peaks.",
+"Climbers' graves": "A row of low stone graves on a bare mountain slope, each with an ice axe and a faded little flag. Frozen wreaths, old climbing boots and snow peaks.",
 "Climbers' hut": ("The inside of a small stone hut with bunk beds, an iron stove and a hole burned through its roof. Snowshoes, coiled ropes and tin mugs.", "the fire in the iron stove"),
-"Scorched snowfield": "A steep white snowfield with long black stripes burned across it, right down to the bare rock. Melted hollows, icicles and black boulders.",
+"Scorched snowfield": "A steep white snowfield with long black stripes burned across it, right down to the bare rock. Melted hollows and frozen streams of meltwater.",
 "Melted ice cave": ("A round cave of smooth blue ice, melted into a mountain by fire. Rippled walls, frozen drips and black rock showing through the ice.", "a blue glow through the ice"),
 "Wind-bent pines": "A slope of small burned black pines, all bent to one side by the wind. Broken branches, boulders and drifts of snow.",
 "Black mountain lake": "A small round lake of black water under steep, dark cliffs. Thin ice at its edge, snowy ledges and a sunken dragon's skull.",

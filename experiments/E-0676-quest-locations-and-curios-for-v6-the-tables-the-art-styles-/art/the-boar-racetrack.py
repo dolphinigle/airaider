@@ -25,6 +25,6 @@ C = {
 "Boar asleep on its rider": ("A fat racing boar fast asleep on top of its rider, an orc man in black iron armour. Only his angry head and his waving arms stick out.", "The boar snores on contentedly. The orc under it has given up, his hands tied together with leather reins.", .9),
 "Angry loser": ("A furious orc man among torn paper slips, hurling wooden beer mugs out of a big basket.", "He sits on the big basket and laughs until tears run down his cheeks.", None),
 "Boar full of hot peppers": ("An orc woman in a checkered coat, feeding red hot peppers from a sack to a huge armoured boar. Its eyes glow red, and its nostrils smoke.", "She stands there with the sack tied up under her arm. The armoured boar drinks calmly from a bucket of milk.", 1.7),
-"Bad-tempered champion boar": ("A huge black boar with a winner's wreath around its neck, charging with lowered head and long tusks, its eyes wild.", "It lies on its side with half-closed eyes, the wreath slipped over one ear.", 1.5),
+"Bad-tempered champion boar": ("A huge black boar with a winner's wreath around its neck, charging with lowered head and long tusks, its eyes wild.", "The huge black boar lies on its side with half-closed eyes, the wreath slipped over one ear.", 1.5),
 "Giant track roller": ("A giant stone roller, as wide as a road, in a heavy wooden frame with a long shaft.", "The stone roller is turned aside, its long shaft on the ground and wide open space beside it.", 2.1),
 }

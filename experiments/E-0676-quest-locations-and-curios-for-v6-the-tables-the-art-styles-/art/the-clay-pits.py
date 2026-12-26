@@ -25,6 +25,6 @@ C = {
 "Half-built golem guard": ("A golem guard of soft wet clay with a big axe, finished only down to the waist, sitting on a potter's table. Mallets and cutting wires lie around it.", "Only a heap of flat grey lumps of clay lies between the tools on the table.", 1.7),
 "Wild potter's wheel": ("A big potter's wheel with a leather belt, spinning far too fast and hurling out lumps of wet clay as big as heads.", "The potter's wheel stands still, its cut leather belt on the ground.", 1.2),
 "Wax man on ladder": ("A spiteful yellow wax man, only knee-high, on a small ladder. He presses a glowing rune stamp on the forehead of a clay warrior, whose eyes light up.", "The wax man sits beside the fallen ladder, rubbing his bent head, the stamp in pieces. The clay warrior's eyes are dark.", 1.1),
-"Clay man without head": ("A big clay man without a head, running wildly with his arms stretched out.", "He stands still with a clay head on his neck and looks around, very pleased.", 1.3),
+"Clay man without head": ("A big clay man without a head, running wildly with his arms stretched out.", "The clay man stands still with a clay head on his neck and looks around, very pleased.", 1.3),
 "Giant clay head": ("The unfinished grey clay head of a giant, standing on its chin, its huge mouth firmly shut.", "The giant clay head's mouth stands wide open like a gate, with a clear way right through it.", 2.0),
 }

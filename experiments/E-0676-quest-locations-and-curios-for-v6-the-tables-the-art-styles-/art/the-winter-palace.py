@@ -25,6 +25,6 @@ C = {
 "Swords frozen in ice": ("A big block of ice with a dozen swords frozen inside, only the handles sticking out. An eastern palace guard, one boot against it, tugs at a handle in vain.", "The ice has burst. The guard sits among splinters and little pieces of blades, one bare handle in his hands.", 1.1),
 "Careless snow shovellers": ("Three eastern palace servants in padded coats on a heap of snow, shovelling like mad. Heavy shovelfuls full of ice lumps fly through the air.", "The three servants sit still on their heap of snow, their shovels stuck in it.", 1.4),
 "Paper bird sorceress": ("A court sorceress in eastern silk, kneeling on a cushion and folding letters into paper birds. A swarm of them glows and flutters off.", "She holds up a big paper frog with a proud smile, the paper birds lying still around her.", None),
-"Lion without its ball": ("A living stone lion with a curly mane, roaring and clawing wildly. Beside it a stone ball is frozen into a lump of ice.", "It sits there still and proud, one paw resting on the stone ball.", 1.4),
+"Lion without its ball": ("A living stone lion with a curly mane, roaring and clawing wildly. Beside it a stone ball is frozen into a lump of ice.", "The stone lion sits there still and proud, one paw resting on the stone ball.", 1.4),
 "Painted tiger screen": ("A folding screen with a painted tiger on it, which has come alive. Growling, it strikes with its head and one big paw out of the picture.", "The screen stands folded up into a narrow stack of panels, the tip of a striped tail sticking out.", 2.1),
 }

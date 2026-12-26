@@ -1,7 +1,7 @@
 """E-0676: the pilot's pictures for the page -> raw/round3/art/*.webp"""
-import json, os, stage, check_pics as K
+import json, os, sys, stage, check_pics as K
 from PIL import Image
-for i in json.load(open('art-table.json'))['pilot']['ids']:
+for i in sys.argv[1:] or json.load(open('art-table.json'))['pilot']['ids']:
     im = Image.open(f'raw/pics/{i}.png').convert('RGBA'); o = f'raw/round3/art/{i}'
     if i[5] == 'r': b = stage.sky(*im.size).convert('RGBA'); b.alpha_composite(im); b.convert('RGB').save(o + '.webp', quality=90); continue
     K.wide(i) if i[5] == 'w' else stage.cut(i)

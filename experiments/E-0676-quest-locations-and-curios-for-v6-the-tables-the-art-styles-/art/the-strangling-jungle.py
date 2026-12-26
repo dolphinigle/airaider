@@ -5,7 +5,7 @@ R = {
 "Vine cutters' camp": "A round jungle clearing with hammocks on poles, a long workbench and heaps of chopped green vines as high as houses. Saws, axes, a cooking tripod and canvas roofs.",
 "Brown jungle river": "A wide brown jungle river with a rope bridge that thick vines have pulled down into the water. Leaning trees, reeds and a stranded dugout boat.",
 "Bent watchtower": "A tall wooden watchtower in the jungle, bent over by thick vines until its roof nearly touches the ground. Splintered beams, a dangling ladder and big-leaved bushes.",
-"Squeezed trees": "Giant jungle trees squeezed so hard by thick vines that their trunks bulge like strings of sausages. Cracked bark, dripping sap and broad ferns.",
+"Squeezed trees": "Giant jungle trees squeezed so hard by thick vines that their trunks bulge like strings of sausages. Cracked bark, dripping sap and fallen branches.",
 "Vine tunnel": "A long low tunnel woven out of living green vines, with green light falling through the gaps. Curling tendrils, small white flowers and knotted roots.",
 "Orchid hollow": "A hollow between mossy rocks where thousands of orchids hang down in purple, white and yellow curtains. Ferns, thin vines and small trickles of water.",
 "Strangled stone god": "A stone god as high as a house, sitting in the jungle with thick green vines around his neck, arms and belly. Broken steps, fallen carved blocks and stone fire bowls.",

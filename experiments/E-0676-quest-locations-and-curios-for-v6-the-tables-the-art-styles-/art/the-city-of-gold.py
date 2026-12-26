@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Old jungle road": "A broad old stone road between giant jungle trees, golden snake heads looking out of the ferns along it. Hanging vines, orchids and mossy carved blocks.",
-"Golden snake bridge": "A wide brown jungle river with a stone bridge whose two railings are long golden snakes. Water lilies, hanging vines and stepped temples above the trees.",
+"Golden snake bridge": "A wide brown jungle river with a stone bridge whose two railings are long golden snakes. Reeds, a dugout canoe and stepped temples above the trees.",
 "Golden sun gate": "A high stone city gate under a huge golden sun with a face, half hidden by hanging vines. Carved jaguars, stepped walls and jungle trees.",
 "Jungle market": "A square of market stalls with palm-leaf roofs, heaped with fruit, feathers and painted pots. A stepped temple with golden roofs rises behind them.",
 "Ball court": "A long sunken court between two slanting walls of pale stone, a stone ring high up on each. Carved golden snakes, painted ball players and stepped seats.",

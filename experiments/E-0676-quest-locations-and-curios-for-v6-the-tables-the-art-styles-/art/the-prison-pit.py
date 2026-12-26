@@ -14,7 +14,7 @@ R = {
 "Frozen hell": ("A vast black lake frozen hard at the bottom of a pit, with giant chains, doors and horns stuck in walls of blue ice. Long icicles and frozen cages.", "a cold blue glow in the ice"),
 }
 C = {
-"Three-headed dog": ("A huge black dog with three heads in spiked collars, chained to an iron block, lunging and snapping with all its jaws.", "It lies fast asleep in front of the iron block, its three heads resting on one another.", 1.5),
+"Three-headed dog": ("A huge black dog with three heads in spiked collars, chained to an iron block, lunging and snapping with all its jaws.", "The huge black dog lies fast asleep in front of the iron block, its three heads resting on one another.", 1.5),
 "Convict in a hole": ("A dragonkin woman in striped prison clothes, stuck up to her waist in a mound of earth, a bent spoon in one hand, the other stretched out for help.", "She stands laughing on top of the mound of earth, the bent spoon held high like a sword.", 1.0),
 "Seller of false keys": ("A sly wolfkin man holding his long coat wide open, dozens of false keys hanging in its lining, a pair of iron shackles at his belt.", "He stands there shackled hand and foot with a sour face, his keys scattered all around him.", None),
 "Money bag in chains": ("A leather money bag as tall as a person, wrapped in heavy chains and padlocks, gold shining through a burst seam.", "The empty leather bag hangs limp in its chains, its seam wide open.", 1.0),

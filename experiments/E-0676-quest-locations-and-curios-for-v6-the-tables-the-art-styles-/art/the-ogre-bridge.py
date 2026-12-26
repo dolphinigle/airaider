@@ -2,14 +2,14 @@
 R = {
 "Riverbank by the bridge": "A huge old stone bridge with five mossy arches over a wide river, seen from the side. Reeds, driftwood and big bones on the bank.",
 "Ogres' stepping stones": "A wide river with a line of boulders as big as wagons lying in it as stepping stones for ogres. White water between them, reeds and washed-up tree trunks.",
-"Bone arch": "The inside of a low, mossy stone bridge arch, old grey bones heaped up as high as a house along its wall. Giant skulls, cobwebs and hanging moss.",
+"Bone arch": "The inside of a low, mossy stone bridge arch, old grey bones heaped up as high as a house along its wall. Giant skulls and cobwebs.",
 "Ogre washing place": "A shallow bend of a river, shirts and trousers as big as sails drying between the trees. A washtub as big as a cart, giant wooden pegs and patched socks.",
 "Tree trunk fish traps": "A fence of whole tree trunks rammed into a river, woven willow fish traps as big as carts between them. Thick ropes, floats of barrels and giant fish bones.",
 "Road on the bridge": "The broad, mossy road on top of a huge stone bridge, broken wagons along its low stone walls, the wide river beyond. Spilled crates, bent wheels and stone lanterns.",
 "Ogre bedroom": ("A deep earth and stone den with a bed of whole tree trunks, a pillow as big as a cow and candles like posts. A bearskin blanket and boots as big as barrels.", "candles as thick as posts"),
 "Ogres' larder": ("A cold stone vault with whole cows, fish as long as boats and cartwheel cheeses hanging from giant iron hooks. Barrels, salt sacks and a huge chopping block.", "an iron lantern on a giant hook"),
 "Heap of broken boats": "A quiet river inlet where wooden ferries and rowing boats lie smashed and piled up on each other like firewood. Oars, torn sails and reeds.",
-"Inside the bridge pillar": ("A tall round room of wet stone inside a hollow bridge pillar, with steps along its wall and narrow slits. Hanging chains, green moss and fishing nets.", "green light from the narrow slits"),
+"Inside the bridge pillar": ("A tall round room of wet stone inside a hollow bridge pillar, with steps along its wall and narrow slits. Hanging chains and fishing nets.", "green light from the narrow slits"),
 "Ogres' cooking arch": ("The widest arch of a mossy stone bridge, as high as a church, with an iron cauldron as big as a house over a roaring fire. Tree trunk spoons, heaps of logs and hanging hams.", "the roaring fire under the cauldron"),
 "Ogre king's island": "A flat stony island in a wide river, with a throne of piled millstones and ship masts as flagpoles around it. Torn sails for flags, giant bones and a mossy bridge beyond.",
 }
@@ -25,6 +25,6 @@ C = {
 "Billy goat and ogre": ("A giant billy goat with a flower wreath on its horns, tied to a post. It butts an ogre guard, a fat man twice a person's size, whose club flies away.", "The billy goat stands free with one hoof on the flat ogre, chewing on its wreath.", 1.8),
 "Rotten fish heap": ("A stinking heap of rotten fish as high as a person, a thick black cloud of biting flies pouring out of it.", "Only a low heap of black ashes is left, without a single fly.", 1.3),
 "Ogre with a spiked club": ("A tall, grim ogre man hammering iron spikes as long as arms into his club, which is as thick as a tree. Half of them are already in.", "He blows his red nose into a huge cloth, his eyes full of tears. The spikes lie bent around his club.", 1.9),
-"Snapping turtle": ("A river turtle as big as a cart, its long neck shot far out, its beak biting a thick wooden oar in two.", "It sits there sulking, its beak shut tight on a thick branch.", 1.1),
+"Snapping turtle": ("A river turtle as big as a cart, its long neck shot far out, its beak biting a thick wooden oar in two.", "The turtle sits there sulking, its beak shut tight on a thick branch.", 1.1),
 "Bridge troll": ("A broad green troll man with a wooden club on his knees, sitting in a low stone archway and filling it completely, a stubborn look on his face.", "He sits beside the free stone archway and waves with a friendly grin.", 1.7),
 }

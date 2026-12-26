@@ -24,7 +24,7 @@ C = {
 "Floating ball of water": ("A big ball of clear, softly glowing water, floating above a wide stone bowl.", "The stone bowl is dry, and nothing floats above it any more.", 1.4),
 "Cage of angry books": ("An iron cage full of angry books with sharp paper teeth, tearing an inquisitor's tall hat and white coat to shreds.", "The cage stands open and empty, only a few white shreds of the coat on its floor.", 1.3),
 "Duelling dummy": ("A wooden practice wizard with a pointed hat on a post, spinning around, the wand in its hand shooting balls of fire.", "The wooden wizard stands still on its post with an empty hand, the wand lying on the ground.", 1.2),
-"Shining crystal": ("A tall cracked crystal in a stone socket, sending a strong beam of white light straight up.", "The crystal lies in grey pieces around its stone socket, without any light.", 1.6),
+"Shining crystal": ("A tall cracked crystal in a stone socket, sending a strong beam of white light straight up like a signal fire.", "The crystal lies in grey pieces around its stone socket, without any light.", 1.6),
 "Angry fire spirit": ("A living flame with furious glowing eyes in a wide iron bowl, striking out with long burning fists.", "Only a small flame with sleepy eyes sits in the iron bowl.", 1.5),
 "Ghost professor": ("The pale blue, see-through ghost of a strict old professor, a man in a robe with a pointer in his raised hand, floating in front of a locked door in its frame.", "He floats beside the wide open door with a polite bow.", 1.9),
 }

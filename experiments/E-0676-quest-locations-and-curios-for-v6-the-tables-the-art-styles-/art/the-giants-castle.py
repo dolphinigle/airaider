@@ -10,7 +10,7 @@ R = {
 "Giant's sewing corner": ("A room corner with balls of wool as big as houses, knitting needles like masts and a pair of scissors like a gate. Giant buttons, spools and dust.", "torches stuck in a giant spool"),
 "Giant's bedroom": "A giant wooden bed under a hole in a castle roof, its patchwork blanket hanging down like a hillside, long ladders going up it. Giant slippers and fallen beams.",
 "Giant's window sill": "A broad stone window sill with a flower pot as big as a house, and a broken window open to the mountains. Dead giant flowers, glass splinters and rope ladders.",
-"Roofless throne hall": "A ruined castle hall open to the sky, with a stone throne as high as a tower, a tribe's painted banners on its legs. Broken pillars, totem poles and ivy.",
+"Roofless throne hall": "A ruined castle hall open to the sky, with a stone throne as high as a tower, a tribe's painted banners on its legs. Totem poles, fallen roof beams and giant rusty shields.",
 "Fireplace camp": ("A stone fireplace as big as a church, with a chief's painted hide tents on both sides. Giant fire tongs, drums, feather banners and black soot.", "whole trees burning in the fireplace"),
 }
 C = {

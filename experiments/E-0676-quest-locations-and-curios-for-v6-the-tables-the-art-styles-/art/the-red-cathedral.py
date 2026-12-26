@@ -15,14 +15,14 @@ R = {
 }
 C = {
 "Donation box": ("A tall iron-bound wooden box with a red demon's face on it, gold coins sticking out of its open mouth.", "The front of the tall box hangs open, and it is empty.", .95),
-"Carved choir seat": ("A tall seat of dark carved wood with a pointed roof. The corner of a small box looks out from under its seat board.", "The seat board is folded up, and the space under it is empty.", 1.4),
+"Carved choir seat": ("A tall seat of dark carved wood with a pointed roof. The corner of a small box looks out from under its seat board.", "The board of the tall carved seat is folded up, and the space under it is empty.", 1.4),
 "Wounded cathedral knight": ("A woman in dented silver armour, sitting on a church bench with a bleeding arm, her head bowed and her sword on the ground.", "She sits upright with a fierce smile, a clean bandage on her arm and both hands on her sword.", None),
 "Statue breaker": ("A grim orc woman in a red hooded robe, cutting the face off a small stone saint with a hammer and a chisel.", "She kneels beside the saint with a sour face, her wrists roped and a red banner wound tightly around her arms.", None),
 "Old blue window": ("A tall, pointed church window of magic blue glass in a wooden frame, glowing and sparkling like one huge sapphire.", "The wooden frame is empty, with a few bent strips of lead in it.", 1.5),
 "Red banner cloth": ("A long wooden table with thick rolls of red cloth and a banner that is only half sewn, needle and thread still in it.", "The long table is bare except for a pair of scissors.", .8),
 "Bishop's golden cloak": ("A bishop's splendid cloak of gold thread and pearls on a wooden stand, its hem splashed with red paint.", "The wooden stand is bare.", 1.1),
 "Golden saint's hand": ("A big open golden hand, standing upright on a small marble pillar and glowing with warm light.", "The golden hand on its pillar is closed, and its glow is gone.", 1.2),
-"Saint under red wax": ("A stone saint in armour, one hand raised in blessing, her whole head covered in thick red wax. Warm golden light streams out from under it.", "Golden light streams from her kind stone face and her raised hand. The red wax lies in pieces at her feet.", 1.5),
+"Saint under red wax": ("A stone saint in armour, one hand raised in blessing, her whole head covered in thick red wax. Warm golden light streams out from under it.", "Golden light streams from the stone saint's kind face and her raised hand. The red wax lies in pieces at her feet.", 1.5),
 "Burning glass eye": ("A round church window in an iron stand, its red glass made into a staring eye. A burning red ray shoots out of it.", "The glass eye is dark, with a big round hole in its middle. The ray is gone.", 1.7),
 "Saint with sleepy smoke": ("A headless stone saint holding out a bowl of incense. Thick pink smoke pours out of it over two treasure hunters with backpacks, fast asleep on the ground.", "The saint holds out a covered bowl. The smoke is gone, and the two treasure hunters sit up and rub their eyes.", 1.5),
 "Kicking church bench": ("A long carved church bench come to life, bucking like a wild horse and kicking out with its wooden feet. Its two ends glow with angry red eyes.", "The long carved bench stands quite still on its four wooden feet. The red eyes are gone.", 1.2),

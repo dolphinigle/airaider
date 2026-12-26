@@ -4,7 +4,7 @@ R = {
 "Crooked gravestones": "A crowded field of crooked, mossy gravestones under an old stone church with a pointed tower. A heap of earth beside every open grave, spades stuck in it, and iron crosses.",
 "Giant yew": "An enormous old yew tree that has grown around a dozen gravestones and holds them fast in its trunk and roots. Dark needles, red berries and grave candles.",
 "Gravedigger's yard": "A long open wooden shed with rows of spades, ladders and coils of rope, plain new coffins stacked up beside it. A wheelbarrow, planks and blank gravestones.",
-"Under the church wall": "The long side of an old stone church with pointed windows, a row of worn gravestones leaning against its wall. Buttresses, stone gargoyles, ivy and a rain barrel.",
+"Under the church wall": "The long side of an old stone church with pointed windows, a row of worn gravestones leaning against its wall. Buttresses, stone gargoyles and a rain barrel.",
 "Little village church": ("A small whitewashed village church with blue painted benches, a wooden balcony and one round window. A plain wooden altar, a pulpit and jugs of wild flowers.", "candles in brass holders"),
 "House of painted skulls": ("A low stone room with wooden shelves full of old skulls, each of them painted with flowers and green leaves. Stacked leg bones, wreaths and paint pots.", "small red grave lights on the shelves"),
 "Corner of the rich": "A quiet corner of a graveyard with iron fences and small, fine family tombs of pale stone under weeping willows. Stone urns, carved wreaths and rose bushes.",

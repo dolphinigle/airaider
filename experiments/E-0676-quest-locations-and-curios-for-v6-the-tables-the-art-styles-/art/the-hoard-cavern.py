@@ -18,7 +18,7 @@ C = {
 "Stone king with a box": ("A stone statue of a bearded king with a crown, holding a small iron box tightly in both hands.", "The stone king holds out two hands without fingers, and the box is gone.", 1.3),
 "Man turned to gold": ("A wolfkin man, a warrior turned into solid, shining gold. Only one hand is still alive and waves for help.", "He stands there alive and laughing, with thin flakes of gold around his feet.", None),
 "Thief with three crowns": ("An elf man in dark clothes, kneeling with three crowns on his head and filling his own boots with gold coins.", "He kneels there barefoot and sour, a thick golden chain wound around his chest and wrists, the crowns still on his head.", None),
-"Dragon's handkerchief": ("A fiery red silk cloth as big as a sail with a lace edge, hung on a wooden frame and glittering all over with gold dust.", "The wooden frame is bare.", 1.6),
+"Dragon's handkerchief": ("A fiery red silk handkerchief as big as a sail with a lace edge, hung on a wooden frame and glittering all over with gold dust.", "The wooden frame is bare.", 1.6),
 "Kings' cloaks": ("A long wooden clothes rack with splendid kings' cloaks of red and blue velvet, trimmed with white fur.", "The long wooden clothes rack is empty.", 1.1),
 "Crown on a skull": ("A king's skull on a stone pillar, with glowing green eyes and a golden crown full of jewels.", "The skull sits on its pillar without the crown, its eyes dark.", 1.2),
 "Throne with hot water bottles": ("A wide red velvet throne, heaped with fat steaming hot water bottles, pillows and a soft fur cloak.", "The bottles lie flat and cold on the rumpled velvet of the throne.", 1.2),

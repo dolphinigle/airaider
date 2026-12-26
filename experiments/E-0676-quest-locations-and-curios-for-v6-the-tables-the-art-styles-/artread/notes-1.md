@@ -1,0 +1,130 @@
+# Notes of reader 1: the mended rows
+
+Fault numbers as in READ-BRIEF.md.
+
+- **the-dream-temple**, Floating eye (after), fault 3
+  - old: Its big eyelid is closed, and it sleeps, resting on its curled feelers. The beam is gone.
+  - new: The giant eyeball sleeps with its big eyelid closed, resting on its curled feelers. The beam is gone.
+- **the-drowning-cove**, Giant puffer fish (after), fault 3
+  - old: It lies there flat and wrinkled like an empty bag, its spines folded down, and smiles shyly.
+  - new: The puffer fish lies there flat and wrinkled like an empty bag, its spines folded down, and smiles shyly.
+- **the-drowning-cove**, Heap of glowing sea glass (after), fault 3
+  - old: Only a few dull green splinters are left.
+  - new: Only a few dull splinters of green glass are left.
+- **the-drowning-cove**, Cliff steps (room), fault 6
+  - old: A dark wet cliff with narrow stone steps zigzagging down it between old iron lanterns. Rusty chains for a handrail, seaweed and small dripping springs.
+  - new: A dark wet cliff with narrow stone steps zigzagging down it between old iron lanterns. Rusty chains for a handrail, gulls' nests and small dripping springs.
+- **the-drowning-cove**, Black beach (room), fault 6
+  - old: A curved beach of black sand, with two rows of green lanterns on poles leading into the water. Dark cliffs, driftwood and heaps of seaweed.
+  - new: A curved beach of black sand, with two rows of green lanterns on poles leading into the water. Dark cliffs, bleached driftwood and old fish traps.
+- **the-drowning-cove**, Steps into the sea (room), fault 6
+  - old: Broad stone steps going down into dark water between two giant statues with the heads of fish. Iron fire bowls, seaweed and black cliffs.
+  - new: Broad stone steps going down into dark water between two giant statues with the heads of fish. Iron fire bowls, heavy mooring chains and black cliffs.
+- **the-rebuilt-temple**, Builders' camp (room), fault 6
+  - old: Rows of patched canvas tents around cooking fires, with red flags between them. Shovels, buckets, wheelbarrows and ladders leaning on heaps of stone.
+  - new: Rows of patched canvas tents around cooking fires, with red flags between them. Shovels, buckets and heaps of stone.
+- **the-rebuilt-temple**, Temple front (room), fault 6
+  - old: A wide temple front of old grey stone columns and new red ones, all wrapped in wooden scaffolding. Ladders, pulleys and a cracked marble gable.
+  - new: A wide temple front of old grey stone columns and new red ones, all wrapped in wooden scaffolding. A cracked marble gable, broken steps and stone blocks on rollers.
+- **the-rebuilt-temple**, Unfinished dome (room), fault 6
+  - old: A vast round hall of red marble under the bare wooden ribs of a dome, with a giant red horned god in scaffolding at its back. New columns, ropes and pulleys.
+  - new: A vast round hall of red marble under the bare wooden ribs of a dome, with a giant red horned god in scaffolding at its back. New columns and stacks of copper roof plates.
+- **the-red-cathedral**, Carved choir seat (after), fault 3
+  - old: The seat board is folded up, and the space under it is empty.
+  - new: The board of the tall carved seat is folded up, and the space under it is empty.
+- **the-red-cathedral**, Saint under red wax (after), fault 3
+  - old: Golden light streams from her kind stone face and her raised hand. The red wax lies in pieces at her feet.
+  - new: Golden light streams from the stone saint's kind face and her raised hand. The red wax lies in pieces at her feet.
+- **the-standing-stones**, Great stone circle (room), fault 6
+  - old: A huge ring of old grey standing stones with heavy slabs across their tops, and a black altar stone at its far side. Moss, mist and iron fire bowls.
+  - new: A huge ring of old grey standing stones with heavy slabs across their tops, and a black altar stone at its far side. A few fallen stones and iron fire bowls.
+- **the-standing-stones**, Cauldron of strong arms (after), fault 3
+  - old: The brew is grey and dull. The two men stand there as thin as sticks in far too big red robes.
+  - new: The brew in the black cauldron is grey and dull. The two men stand there as thin as sticks in far too big red robes.
+- **the-sun-pyramid**, Pyramid stairs (room), fault 6
+  - old: The foot of a steep stone stair that climbs a huge stepped pyramid between giant carved snake heads. Painted reliefs, bronze fire bowls and drifts of sand.
+  - new: The foot of a steep stone stair that climbs a huge stepped pyramid between giant carved snake heads. Painted reliefs, broken steps and drifts of sand.
+- **the-sun-pyramid**, Mirror room (room), fault 6
+  - old: A dark stone room where big round bronze mirrors throw one bright beam of light from wall to wall. Carved pillars, bronze stands and stone snakes.
+  - new: A dark stone room where big round bronze mirrors throw one bright beam of light from wall to wall. Carved pillars, bronze stands and seated stone cats.
+- **the-sun-pyramid**, Idol chamber (room), fault 6
+  - old: A high chamber of polished red stone with a giant golden sun god on a throne. Painted pillars, golden bowls and carved snakes.
+  - new: A high chamber of polished red stone with a giant golden sun god on a throne. Painted pillars, golden bowls and stone lions.
+- **the-sun-pyramid**, Sneezing stone king (after), fault 3
+  - old: He sits upright with a clean nose and a wide, happy smile, his sceptre beside him, a heap of sand at his feet.
+  - new: The stone king sits upright with a clean nose and a wide, happy smile, his sceptre beside him, a heap of sand at his feet.
+- **the-abyss**, Palace chandelier (after), fault 3
+  - old: The bent brass arms are bare, without a single jewel.
+  - new: The bent brass arms of the chandelier are bare, without a single jewel.
+- **the-black-iron-keep**, Spiked iron wall (room), fault 6
+  - old: The outer wall of a fortress, built of black iron plates and set with spikes as long as trees. Thick rivets, hanging chains and iron fire baskets.
+  - new: The outer wall of a fortress, built of black iron plates and set with spikes as long as trees. Thick rivets and narrow arrow slits.
+- **the-black-iron-keep**, War beast stables (room), fault 6
+  - old: A long stable of black stone with iron stalls as big as barns, and huge spiked saddles hanging on the posts. Thick chains, feeding troughs and gnawed bones.
+  - new: A long stable of black stone with iron stalls as big as barns, and huge spiked saddles hanging on the posts. Hay racks, feeding troughs and gnawed bones.
+- **the-black-iron-keep**, Iron battlements (room), fault 6
+  - old: The top of a high black iron wall with spikes like teeth, and a wide view over burnt black land. Iron fire baskets, chains and a great horn.
+  - new: The top of a high black iron wall with spikes like teeth, and a wide view over burnt black land. Iron fire baskets and a great war horn.
+- **the-black-iron-keep**, Great furnace (room), fault 6
+  - old: A round tower hall of black iron around a furnace shaped like a roaring demon's head, as high as the tower itself. Giant bellows, chains and heaps of coal.
+  - new: A round tower hall of black iron around a furnace shaped like a roaring demon's head, as high as the tower itself. Iron stairs, long pokers and heaps of broken swords.
+- **the-boiling-lake**, Steaming terraces (room), fault 4
+  - old: Dozens of round white stone pools full of clear red water, one above the other up a hillside, each of them steaming. Small waterfalls and white stone drips.
+  - new: Dozens of round white stone pools, one above the other up a hillside, each of them steaming. Small waterfalls and white stone drips.
+- **the-boiling-lake**, Mud pools (room), fault 6
+  - old: Grey mud pools bubbling and popping between dead, twisted trees. Cracked clay, yellow stones and thin steam.
+  - new: Grey mud pools bubbling and popping between dead, twisted trees. Cracked clay, splashes of mud and thin steam.
+- **the-boiling-lake**, Boiling whirlpool (room), fault 6
+  - old: A giant whirlpool of boiling red water in a steaming lake, ringed by black rocks like claws. Broken boats, spray and yellow crusts.
+  - new: A giant whirlpool of boiling red water in a steaming lake, ringed by black rocks like claws. Broken boats, spray and clouds of steam.
+- **the-burning-forest**, Phoenix (after), fault 3
+  - old: It sits on the trunk with folded wings and closed eyes. One of its long tail feathers is gone.
+  - new: The phoenix sits on the trunk with folded wings and closed eyes. One of its long tail feathers is gone.
+- **the-cursed-city**, Cursed throne (after), fault 3
+  - old: The stone hands are clenched into empty fists. The red seat is bare, the crown gone.
+  - new: The stone hands of the black throne are clenched into empty fists. The red seat is bare, the crown gone.
+- **the-lava-caves**, Deep stairwell (room), fault 6
+  - old: A huge round shaft of black rock with a stair winding down along its walls towards a red glow far below. Iron railings, chains and dark doorways.
+  - new: A huge round shaft of black rock with a stair winding down along its walls towards a red glow far below. Iron railings, narrow bridges and dark doorways.
+- **the-possessed-town**, Red-eyed rooster (after), fault 3
+  - old: It sits silently on the fence post with its head under its wing, and the earth below is closed again.
+  - new: The black rooster sits silently on the fence post with its head under its wing, and the earth below is closed again.
+- **the-dragon-nests**, Clawed trunks (room), fault 6
+  - old: A row of tree trunks as wide as houses, their bark torn open in long, deep claw marks. Dripping golden resin, splinters and ferns.
+  - new: A row of tree trunks as wide as houses, their bark torn open in long, deep claw marks. Dripping golden resin, splinters and torn branches.
+- **the-dragon-nests**, Shed skin trees (room), fault 6
+  - old: Old trees with the shed skins of dragons hanging over their low branches like washing, green, red and silver. Shining loose scales, gnarled roots and ferns.
+  - new: Old trees with the shed skins of dragons hanging over their low branches like washing, green, red and silver. Shining loose scales, gnarled roots and red toadstools.
+- **the-dragon-nests**, Drake with a cold (after), fault 3
+  - old: It sits there relieved with its mouth shut, a thin thread of smoke coming out of its nose.
+  - new: The red drake sits there relieved with its mouth shut, a thin thread of smoke coming out of its nose.
+- **the-dragon-nests**, Kobold with a rattle (after), fault 3
+  - old: It sits on its stool with a happy grin, and the rattle lies forgotten on the ground.
+  - new: The kobold sits on its stool with a happy grin, and the rattle lies forgotten on the ground.
+- **the-dragons-peak**, Climbers' graves (room), fault 6
+  - old: A row of low stone graves on a bare mountain slope, each with an ice axe and a faded little flag. Black rocks, frozen wreaths and snow peaks.
+  - new: A row of low stone graves on a bare mountain slope, each with an ice axe and a faded little flag. Frozen wreaths, old climbing boots and snow peaks.
+- **the-dragons-peak**, Scorched snowfield (room), fault 6
+  - old: A steep white snowfield with long black stripes burned across it, right down to the bare rock. Melted hollows, icicles and black boulders.
+  - new: A steep white snowfield with long black stripes burned across it, right down to the bare rock. Melted hollows and frozen streams of meltwater.
+- **the-hoard-cavern**, Dragon's handkerchief (before), fault 1
+  - old: A fiery red silk cloth as big as a sail with a lace edge, hung on a wooden frame and glittering all over with gold dust.
+  - new: A fiery red silk handkerchief as big as a sail with a lace edge, hung on a wooden frame and glittering all over with gold dust.
+- **the-melted-city**, Drake with a stuck foot (after), fault 3
+  - old: It lies there quietly and licks its free foot, the broken lump of stone beside it.
+  - new: The brown drake lies there quietly and licks its free foot, the broken lump of stone beside it.
+- **the-serpent-cove**, Whale bone beach (room), fault 6
+  - old: A long beach where the ribs of dead whales stand up like the arches of a church. Huge skulls, seaweed and gulls' feathers.
+  - new: A long beach where the ribs of dead whales stand up like the arches of a church. Huge skulls, old harpoons and gulls' feathers.
+- **the-serpent-cove**, Shed scale rocks (room), fault 6
+  - old: Wide steps of grey rock beside the sea, with blue-green serpent scales as big as shields lying all over them. Foam, small pools and seaweed.
+  - new: Wide steps of grey rock beside the sea, with blue-green serpent scales as big as shields lying all over them. Foam, limpets and small pools.
+- **the-serpent-cove**, Serpent biting its tail (after), fault 3
+  - old: Its jaws are chained tight around its own tail, and it lies there limp with crossed eyes.
+  - new: The blue serpent's jaws are chained tight around its own tail, and it lies there limp with crossed eyes.
+- **the-tribute-town**, Heap of dragon dung (before), fault 5
+  - old: A big steaming heap of soft brown muck and straw with yellow crystals glittering in it, a shovel beside it.
+  - new: A big steaming heap of old straw and dark earth with yellow crystals glittering in it, a shovel beside it.
+- **the-tribute-town**, Heap of dragon dung (after), fault 5
+  - old: The heap is dull brown and dug over, without a single crystal, the shovel stuck in its side.
+  - new: The heap of straw and earth is dull and dug over, without a single crystal, the shovel stuck in its side.

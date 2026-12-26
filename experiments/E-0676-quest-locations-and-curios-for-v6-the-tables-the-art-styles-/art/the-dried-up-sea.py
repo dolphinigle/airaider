@@ -2,7 +2,7 @@
 R = {
 "Jetty over dry land": "An old wooden jetty on high posts, running out from a white cliff over a dry plain where the sea used to be. Rusty mooring rings, a stranded rowing boat and rotten nets.",
 "Cracked salt plain": "An endless flat plain of white salt, cracked into big plates, with ridges of salt and the far-off shapes of stranded ships. A half-buried anchor and old fish bones.",
-"Wreck in the salt": "One great wooden sailing ship lying on its side on a dry sea bed, its hull torn open and white salt up to its deck. Broken masts, torn sails and spilled barrels.",
+"Wreck in the salt": "One great wooden sailing ship lying on its side on a dry sea bed, its hull torn open and white salt up to its deck. A snapped mast, a loose rudder and spilled cargo chests.",
 "Fleet on dry land": "Dozens of old wooden ships standing upright in long rows on dry ground, their torn sails set as if they were still sailing. Rusty anchors, hanging ropes and rope ladders.",
 "Whale herd skeletons": "The bleached skeletons of nine giant whales lying one behind another across a dry plain, as if they had been swimming in a line. Salt crusts, dry thorn bushes and loose bones.",
 "White dead reef": "A reef of dry, bone-white corals as high as houses, with narrow sandy lanes between them. Empty shells, dead sea fans and dried starfish.",
@@ -22,9 +22,9 @@ C = {
 "Barrel of ship's biscuits": ("An open wooden barrel full of round, hard ship's biscuits.", "The wooden barrel is empty except for one biscuit with a broken tooth in it.", .85),
 "Stone mermaid's sapphire": ("A mermaid statue of grey stone, holding out her hand with a big, sparkling blue sapphire in it.", "The stone mermaid holds out her flat, empty hand.", 1.3),
 "Shell full of rain water": ("A giant pink sea shell, lying open like a bathtub and full of cool, clear water.", "The giant pink shell is dry and empty.", .7),
-"Sharkman in a tank": ("A huge sharkfolk man in a guard's armour, asleep in a glass tank of water on wheels. The chain of the tank's plug hangs down outside.", "The glass tank is dry. He sits limp and dizzy on its floor with his tongue hanging out.", 1.6),
+"Sharkman in a tank": ("A huge sharkfolk man in a guard's armour, asleep in a glass tank of water on wheels. The chain of the tank's plug hangs down outside.", "The glass tank is dry. The sharkfolk man sits limp and dizzy on its floor with his tongue hanging out.", 1.6),
 "Swollen dead whale": ("A dead grey whale, blown up as round as a balloon, jets of hot green gas shooting out of it.", "The dead whale lies there flat and wrinkled like an empty sack.", 1.8),
 "Merman watering a guard": ("A merfolk man with a watering can, sprinkling a guard, who is brown and shrivelled like a raisin below, but above already a big warrior with a trident.", "The merfolk man holds his empty can. The guard sits there small, brown and wrinkled like a raisin, his trident far too big for him.", None),
-"Sunburnt sharkman": ("A huge sharkfolk man, his skin burnt as red as a lobster, punching furiously left and right.", "He stands there smeared with white cream from his nose to his toes, and smiles with all his teeth.", 1.2),
+"Sunburnt sharkman": ("A huge sharkfolk man, his skin burnt as red as a lobster, punching furiously left and right.", "The sharkfolk man stands there smeared with white cream from his nose to his toes, and smiles with all his teeth.", 1.2),
 "Heap of hooked anchors": ("A heap of giant rusty anchors, higher than a person, all hooked into each other like a wall.", "The rusty anchors lie in two heaps, with a wide free way between them.", 1.6),
 }

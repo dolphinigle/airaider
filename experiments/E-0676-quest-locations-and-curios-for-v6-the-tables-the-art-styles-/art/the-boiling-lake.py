@@ -4,14 +4,14 @@ R = {
 "Geyser field": "A field of round stone mouths shooting white columns of hot water high into the air. White crusts, small steaming streams and yellow stones.",
 "Horn rocks": "Tall curved black rocks like giant horns, rising out of steaming red water. Yellow crusts at their feet, and drifting steam.",
 "Huts on stilts": "An abandoned fishing village of wooden huts on stilts over a steaming red lake, its ladders and boats crusted yellow. Rotten nets and fish racks.",
-"Steaming terraces": "Dozens of round white stone pools full of clear red water, one above the other up a hillside, each of them steaming. Small waterfalls and white stone drips.",
-"Mud pools": "Grey mud pools bubbling and popping between dead, twisted trees. Cracked clay, yellow stones and thin steam.",
+"Steaming terraces": "Dozens of round white stone pools, one above the other up a hillside, each of them steaming. Small waterfalls and white stone drips.",
+"Mud pools": "Grey mud pools bubbling and popping between dead, twisted trees. Cracked clay, splashes of mud and thin steam.",
 "Demon bath house": "The front of a grand red bath house with smoking chimneys and two stone demons holding stone towels beside its doors. Copper pipes, round windows and red lanterns.",
 "Bath changing room": ("A long wooden changing room with rows of coat hooks, benches, lockers and sandals made for hooves. Folded towels, baskets and wet footprints of claws.", "round red lamps"),
 "Soap cellar": ("A low brick cellar with blocks of red soap stacked up like bricks to its roof, and big copper soap kettles between them. Wooden moulds, ladles and foam.", "the fires under the soap kettles"),
 "Steam cave": ("A dim cave thick with white steam, with stone benches cut into its dripping walls. A basin of hot red stones, wooden buckets and birch twigs.", "red-hot stones glowing through the steam"),
 "Great demon bath": ("A huge domed bath hall around a boiling red pool, with stone demons spouting hot water from the walls. Red and white tiles, pillars and marble benches.", "big round red lanterns"),
-"Boiling whirlpool": "A giant whirlpool of boiling red water in a steaming lake, ringed by black rocks like claws. Broken boats, spray and yellow crusts.",
+"Boiling whirlpool": "A giant whirlpool of boiling red water in a steaming lake, ringed by black rocks like claws. Broken boats, spray and clouds of steam.",
 }
 C = {
 "Boiling wishing basin": ("A round stone basin of boiling, steaming water, gold coins shining at its bottom.", "The water in the basin still boils, and the bottom is bare.", .85),

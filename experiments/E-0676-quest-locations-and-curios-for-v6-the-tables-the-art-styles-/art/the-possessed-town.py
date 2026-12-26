@@ -24,7 +24,7 @@ C = {
 "Self-stirring soup pot": ("A big iron pot of steaming vegetable soup over a small fire, its wooden spoon stirring all by itself. A stack of bowls stands ready.", "The pot is empty, and the wooden spoon lies still in it.", .8),
 "Exorcist's bag": ("An open black leather bag full of glowing bottles of holy water and silver bells. A horned red demon shrinks back from it with smoking fingers.", "The bag stands open and empty. The demon is gone, with only a smoking hoof print left before it.", 1.1),
 "Ghost throwing furniture": ("A grinning blue ghost, hurling chairs, pots and plates through the air with both arms.", "The chairs and pots stand in one neat stack, and the ghost sits on top with folded hands.", 1.4),
-"Red-eyed rooster": ("A black rooster with glowing red eyes, crowing loudly on a fence post. Two clawed red demon arms already push up out of the earth below it.", "It sits silently on the fence post with its head under its wing, and the earth below is closed again.", 1.3),
+"Red-eyed rooster": ("A black rooster with glowing red eyes, crowing loudly on a fence post. Two clawed red demon arms already push up out of the earth below it.", "The black rooster sits silently on the fence post with its head under its wing, and the earth below is closed again.", 1.3),
 "Wardrobe with an arm": ("A big old wooden wardrobe, a long red demon arm shooting out between its doors and swiping with sharp claws.", "The wardrobe stands there quietly, both its doors shut tight.", 1.5),
 "Gate with teeth": ("A wooden double gate between two posts, shut tight and gnashing two rows of long wooden teeth.", "Both halves of the gate stand wide open, each held fast by a thick beam, their teeth still.", 2.0),
 }

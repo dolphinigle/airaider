@@ -10,7 +10,7 @@ R = {
 "Perfect parlour": ("A neat, spotless parlour with flowered wallpaper and a table laid for guests with cups and cake. Stiff armchairs, lace covers and a cupboard of china.", "a lamp with a flowered shade"),
 "Behind the house fronts": "The back of a pretty street, where the houses are only painted boards held up by wooden beams. Poor grey huts, washing lines and broken fences behind them.",
 "Bandstand park": "A small park with trees clipped as round as balls, white benches and a golden bandstand. Tidy flower beds and pink paper garlands.",
-"Grinning clock tower": "A tall white clock tower, its huge clock face painted as a wide grin. Rows of pastel houses, flower boxes and pink flags around it.",
+"Grinning clock tower": "A tall white clock tower, its huge clock face painted as a wide grin. Rows of pastel houses and striped shop awnings around it.",
 "Smile machine cellar": ("A huge cellar with a brass machine as big as a castle, sending threads of light up through a forest of pipes. Turning wheels, levers and a big brass grin.", "the threads of light in the pipes"),
 }
 C = {
@@ -20,7 +20,7 @@ C = {
 "Lucky necklace seller": ("A slick man in a checked coat, standing between the shafts of a wooden handcart full of glowing silver collars. With an oily smile he holds one out like a necklace.", "He stands between the shafts like a donkey, his wrists roped to them and a carrot in his mouth, and rolls his eyes.", None),
 "Smiling sunflower": ("A giant sunflower with a smiling face, its seeds glowing like gold.", "The giant sunflower hangs its head and sleeps, without a single seed left in its face.", 2.0),
 "Rack of pies": ("A tall wooden rack on wheels full of fresh, steaming pies, a smiling face cut into every crust.", "The tall rack is empty, with a few crumbs on its shelves.", 1.2),
-"Statue with golden teeth": ("A marble statue of a fat, proud town mayor, grinning from ear to ear with big teeth of real gold.", "The marble mayor grins just as widely, without a single tooth.", 1.5),
+"Statue with golden teeth": ("A marble statue of a fat, proud town mayor, grinning from ear to ear with big teeth of real gold.", "The marble mayor grins from ear to ear, without a single tooth.", 1.5),
 "Lemonade stall": ("A small striped stall with a big glass jar of cold lemonade, a bowl of lemons and a row of cups.", "The big glass jar in the striped stall is empty, and the cups lie upside down.", 1.4),
 "Cream pie machine": ("A wooden throwing machine with a cream pie as big as a cartwheel in its sling. It is aimed at two stiffly smiling guards in silver collars, who stand right before it.", "The machine's sling is empty. The two guards sit buried in cream, only their smiles sticking out.", 1.2),
 "Sweet old lady with cakes": ("A sweet old lady in a rocking chair, holding out a plate of pink cakes. Thick green poison smoke rolls down from them in a long cloud.", "She rocks grumpily with an empty plate on her knees. The pink cakes lie in a waste bucket beside her, without any smoke.", None),

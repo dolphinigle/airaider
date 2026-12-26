@@ -25,6 +25,6 @@ C = {
 "Bent palm with coconuts": ("A springy palm tree, bent down to the ground by a tight rope and loaded with coconuts like a catapult. It aims at a small guardhouse of white shells.", "The palm tree stands up straight. The guardhouse is a heap of broken shells with coconuts on top.", 1.6),
 "Singing siren": ("A beautiful blue-haired merfolk woman on a rock, singing so shrilly that her song flies out of her mouth in visible rings and cracks the stones.", "She sits on her rock with her mouth shut and her arms folded, deeply offended.", 1.6),
 "Lifeguard with a whistle": ("A muscular merfolk man in a red cap on a high wooden chair, a shell whistle at his lips and his cheeks puffed, one arm raised in alarm.", "He leans back in his high chair, his cap over his eyes, the whistle hanging on its string.", 2.0),
-"Lion with a fish tail": ("A golden lion with a long blue fish tail for its hind part, roaring and slashing with its huge claws.", "It lies on its back and pats the air with its paws like a playful cat.", 1.2),
+"Lion with a fish tail": ("A golden lion with a long blue fish tail for its hind part, roaring and slashing with its huge claws.", "The golden lion with the fish tail lies on its back and pats the air with its paws like a playful cat.", 1.2),
 "Gate of two shells": ("Two giant white shells shut like a double door between two stone posts.", "The two giant white shells stand wide open between their stone posts.", 2.0),
 }

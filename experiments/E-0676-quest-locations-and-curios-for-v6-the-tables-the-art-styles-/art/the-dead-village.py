@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Muddy village road": "A road between rotting timbered cottages with boarded windows, a trail of muddy footprints leading out of every open door. An overturned cart, broken fences and puddles.",
+"Muddy village road": "A road between rotting timbered cottages with boarded windows, a trail of muddy footprints leading out of every open door. Fallen shutters, broken fences and puddles.",
 "Dead farmyard": "A square farmyard between a sagging wooden barn, a crooked henhouse and a row of empty pigsties. A broken cart, a rusty pump and rotten hay.",
 "Slimy duck pond": "A round village pond thick with green slime, with a sunken rowing boat and a dead willow. Rotten reeds, a little duck house and a broken jetty.",
 "Boarded-up cottage": ("A low cottage room with planks over its windows, an overturned table and a cold open fireplace. Broken plates, a cupboard pushed against the door and torn curtains.", "one candle on the mantelpiece"),
@@ -11,7 +11,7 @@ R = {
 "Burst graves": "A small village graveyard where every grave has burst open from below, split coffins between the leaning wooden crosses. Heaps of earth, withered wreaths and a low stone wall.",
 "Villagers' hiding cellar": ("A round brick cellar with straw beds along its wall, and a ladder up to a trapdoor. Burnt-down candles, empty jars, blankets and bundles.", "the last burning candle stumps"),
 "Hollow village oak": "A giant dead oak on a village square, a round bench at its hollow trunk and hundreds of dark lanterns in its branches. Rotten cottages and a dry stone trough.",
-"Barn of footprints": ("A huge dark barn with thousands of muddy footprints all over its plank walls, its beams and even its roof. Old hay, a broken cart and hanging ropes.", "lanterns hanging from the beams"),
+"Barn of footprints": ("A huge dark barn with thousands of muddy footprints all over its plank walls, its beams and even its roof. Old hay, pitchforks and hanging ropes.", "lanterns hanging from the beams"),
 }
 C = {
 "Zombie granny knitting": ("A zombie granny in a rocking chair, knitting a very long striped sock that is stuffed full of gold coins.", "She rocks happily with a ball of wool in her lap, and the long sock is gone.", None),

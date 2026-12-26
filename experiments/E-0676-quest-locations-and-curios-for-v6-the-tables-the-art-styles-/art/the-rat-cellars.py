@@ -1,15 +1,15 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Fallen house": "The broken walls of a brick house in a ruined town, with an open cellar hatch among weeds and roof beams. A crooked chimney and smashed tiles.",
-"Cellar stairs": "The foot of a wide brick stair coming down into a cellar, with broken steps and mossy walls. Rusty handrails, old crates and rat holes.",
+"Cellar stairs": "The foot of a wide brick stair coming down into a cellar, with broken steps and damp walls. Rusty handrails, an old broom and rat holes.",
 "Chewed barrel cellar": ("A long brick cellar with rows of big oak barrels, each with a round hole chewed through its front. Red wine puddles, wood chips and cobwebs.", "an old lantern on a barrel"),
 "Cheese cellar": ("A narrow stone cellar with wooden shelves up to the roof, full of round yellow cheeses with bites taken out of them. Crumbs, cheese cloths and a ladder.", "a hanging oil lamp"),
 "Laundry cellar": ("A wide low cellar with stone washtubs, a copper kettle and torn sheets hanging on lines from wall to wall. Washboards, baskets and chewed soap.", "the fire under the copper kettle"),
 "Oven cellar": ("A cellar of warm red brick with three big bread ovens in its back wall and burst flour sacks beside them. Baking shovels and gnawed loaves.", "the embers in the ovens"),
-"Old sewer": ("A round brick tunnel with a channel of green water behind a walkway, and iron pipes in its walls. Dripping moss, grates and driftwood.", "faintly glowing green slime"),
+"Old sewer": ("A round brick tunnel with a channel of green water behind a walkway, and iron pipes in its walls. Rusty grates, wet bricks and driftwood.", "faintly glowing green slime"),
 "Wall of rat holes": ("A low brick cellar whose whole back wall is chewed full of round holes, from the size of a fist to the size of a door. Rubble and gnawed bones.", "one candle lamp on the rubble"),
 "Chewed archive": ("A cellar of tall wooden shelves where a town's old papers have been chewed into soft white heaps. Leather bindings, ribbons and gnawed scrolls.", "a green-shaded reading lamp"),
-"Old town jail": ("A corridor of stone cells, the bottoms of their wooden doors gnawed away and the bars hanging loose. Rusty chains, straw and tin bowls.", "two smoky wall torches"),
+"Old town jail": ("A corridor of stone cells, the bottoms of their wooden doors gnawed away and the bars hanging loose. Torn blankets, gnawed stools and tin bowls.", "two smoky wall torches"),
 "Fallen bell vault": ("A high round stone vault under a ruined tower, with a giant cracked bronze bell lying tilted in it. Broken beams, thick ropes and rubble.", "light falling from far above, and candles"),
 "Rag nest hall": ("A huge brick vault with nests of rags and torn curtains piled up in it as big as houses. Stolen spoons, buttons and gnawed chairs.", "stolen lamps glowing in the nests"),
 }

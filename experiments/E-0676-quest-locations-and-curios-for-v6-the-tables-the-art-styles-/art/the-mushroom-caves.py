@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Brown cave mouth": "A low cave mouth in brown rock, with fat brown mushrooms growing above it like roof tiles, warm mist rolling out. Hanging roots, ferns and fallen leaves.",
-"Shelf mushroom cave": ("A wide cave whose brown walls are covered from the floor to the roof with fat brown mushrooms like shelves. Hanging roots, puddles and small ferns.", "faintly glowing white mushrooms among them"),
+"Shelf mushroom cave": ("A wide cave whose brown walls are covered from the floor to the roof with fat brown mushrooms like shelves. Puddles, round pebbles and empty snail shells.", "faintly glowing white mushrooms among them"),
 "Spore mist tunnel": ("A narrow cave tunnel full of golden floating spores, with round white puffballs crowded along its walls. Damp brown rock and fine hanging threads.", "the golden glow of the spores"),
 "Old mushroom farm": ("A long cave with rows of wooden beds full of small white mushrooms, old shovels and baskets left between them. Sacks, watering cans and timber props.", "miners' lamps on the timber props"),
 "Rotten root cave": ("A cave with huge rotten roots coming down through its roof, all overgrown with orange mushrooms. Crumbling bark, moss and dripping water.", "the glowing orange mushrooms"),
@@ -26,5 +26,5 @@ C = {
 "Popping poison mushrooms": ("A rotten log covered with red mushrooms, bursting one after another and shooting out jets of burning green powder.", "The red mushrooms hang shrivelled and brown on the rotten log.", .9),
 "Miner with a mushroom": ("A man in miner's clothes with empty eyes and a big pale mushroom growing on his head, beating a pan with a spoon and pointing.", "He scratches his bald head and looks puzzled, the mushroom, the spoon and the pan at his feet.", None),
 "Needle mushroom": ("A round mushroom as high as a person's chest, bristling with long needles and shooting them off to all sides.", "The mushroom stands there round and bald, without a single needle.", .8),
-"Grumpy mushroom people": ("Three stout walking mushrooms with broad brown caps, arms and wrinkled, grumpy faces, standing hand in hand like a fence.", "They stand in a neat row, one behind the other, and bow with their broad caps.", 1.0),
+"Grumpy mushroom people": ("Three stout walking mushrooms with broad brown caps, arms and wrinkled, grumpy faces, standing hand in hand like a fence.", "The three stout mushrooms stand in a neat row, one behind the other, and bow with their broad caps.", 1.0),
 }

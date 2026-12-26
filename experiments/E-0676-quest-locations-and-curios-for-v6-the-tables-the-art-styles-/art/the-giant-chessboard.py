@@ -14,7 +14,7 @@ R = {
 "Black queen's court": "A court between two black castle towers, with a giant chess queen of dark stone above them, red light burning in her crown. Black steps and iron fire bowls.",
 }
 C = {
-"Stone chess player": ("A stone golem behind a small chess table, its chin on its fist, waiting. A big heap of gold coins lies beside the chessboard.", "It bows its head, its king lying on its side on the board. The gold is gone from the table.", 1.3),
+"Stone chess player": ("A stone golem behind a small chess table, its chin on its fist, waiting. A big heap of gold coins lies beside the chessboard.", "The stone golem bows its head, its king lying on its side on the board. The gold is gone from the table.", 1.3),
 "Pawn with loose head": ("A big white stone chess pawn, its round head sitting crooked, a small box showing in its hollow neck.", "The pawn's round head lies at its foot, and its hollow neck is empty.", 1.3),
 "Horse-headed knight": ("A tired woman in shining knight's armour, a big wooden horse's head over her own, standing on a round chess base. She waves for help.", "She stands on the round base with the wooden horse's head under her arm, laughing, her hair a mess.", None),
 "Bribed referee": ("An orc woman in a black and white checkered coat with a whistle, sitting on the edge of a hollow chess tower. She counts a double handful of coins.", "She is stuck in the hollow chess tower up to her chest, her hands roped together and her own whistle in her mouth.", 1.9),
@@ -22,9 +22,9 @@ C = {
 "Cart of board paint": ("A handcart full of pots of black and white paint, with long brushes sticking out.", "The handcart is empty except for black and white splashes.", 1.0),
 "Pawn with golden crown": ("A little stone chess pawn with a proud living face, wearing a golden crown that is far too big for it.", "The little stone pawn stands there prouder than ever, with a small paper crown on its head.", .85),
 "Checkered cake": ("A big square cake on a stone table, made of black and white chocolate squares like a chessboard, with thick cream between its layers.", "Only an empty plate with black and white crumbs is left on the stone table.", .95),
-"Chained white queen": ("A living chess queen of white stone with a crown and a sword, chained to a stone block. Under her foot lies the broken head of a golem guard.", "She stands free beside the block with raised sword and crown held high, the broken chain at her feet.", 1.3),
+"Chained white queen": ("A living chess queen of white stone with a crown and a sword, chained to a stone block. Under her foot lies the broken head of a golem guard.", "The white stone queen stands free beside the block with raised sword and crown held high, the broken chain at her feet.", 1.3),
 "Fighting stone pawns": ("A black and a white stone chess pawn with angry faces and stone arms, hurling heavy stones at each other across a wide gap.", "The two pawns stand with their backs to each other in silence, their stones on the ground.", 1.1, "figure"),
 "Pawn hatching a knight": ("A round black stone chess pawn cracking open like an egg. A much bigger stone knight with a sword climbs out of it.", "The black pawn is held shut by three tight bands, only the tip of a sword sticking out of the crack.", 1.5),
-"Strict stone bishop": ("A big living stone bishop with a pointed chess bishop's hat, beating down hard with his heavy staff, a strict frown on his face.", "He nods contentedly, his staff standing on the ground beside him.", 1.9),
+"Strict stone bishop": ("A big living stone bishop with a pointed chess bishop's hat, beating down hard with his heavy staff, a strict frown on his face.", "The stone bishop nods contentedly, his staff standing on the ground beside him.", 1.9),
 "Row of black pawns": ("Five black stone chess pawns with grim faces, standing shoulder to shoulder like a wall.", "The middle pawn has stepped out of the row, leaving a wide open gap between the other four.", 1.1, "thing"),
 }

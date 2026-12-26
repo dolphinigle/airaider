@@ -6,11 +6,11 @@ R = {
 "Old washing trough": "A long mossy stone trough full of green water, under a crooked little roof on four posts. Wooden ladles, a dripping bamboo pipe and ferns.",
 "Bamboo grove": "A dense grove of green bamboo as high as houses, with a few mossy old stone lanterns glowing between the stems. Fallen stalks and a broken bamboo fence.",
 "Torn paper house": "An old priests' house of dark wood, its sliding paper walls in rags, a maple tree growing in through the open back. A sunken hearth and overturned low tables.",
-"Old dance stage": "A wooden dance stage with a sagging roof on four pillars, one big faded pine tree painted on its back wall. Torn silk curtains, a cracked drum and creeping ivy.",
+"Old dance stage": "A wooden dance stage with a sagging roof on four pillars, one big faded pine tree painted on its back wall. Torn silk curtains, a cracked drum and fallen roof tiles.",
 "Hidden fox shrine": "A tiny red wooden shrine deep in a crack between two high mossy rocks, half hidden behind a curtain of ivy. Little white fox figures and old candles.",
 "Store of broken gods": ("A dim wooden storehouse with shelves up to the roof, full of dusty wooden gods without arms, heads or noses. Cobwebs, straw and old chests.", "one old paper lantern"),
 "Toppled lantern terrace": "A wide stone terrace high on a hill, with rows of fallen, mossy stone lanterns and wooded hills far below. A broken railing, weeds and one bent pine.",
-"Court of giant foxes": "A wide overgrown courtyard between two sitting stone foxes as high as houses, small trees growing on their backs. Cracked walls, ivy and broken red pillars.",
+"Court of giant foxes": "A wide overgrown courtyard between two sitting stone foxes as high as houses, small trees growing on their backs. Cracked walls, tall weeds and a toppled bronze incense burner.",
 "Old gods' hall": ("A great wooden hall with holes in its roof and three huge worn statues of sitting gods, ferns growing in their laps. Fallen beams, torn banners and bronze bowls.", "small oil lamps at the statues' feet"),
 }
 C = {

@@ -4,7 +4,7 @@ R = {
 "Street of ruined mansions": "A wide street of once grand stone mansions with broken balconies, empty windows and grass on their roofs. Bent iron railings and leaning street lamps.",
 "Dry horse fountain": "A small round square with a big dry fountain of three white marble horses, weeds growing out of its basin. Crumbling house fronts and cracked stone benches.",
 "Dead rose garden": "A garden of dead black rose bushes in long rows, with leaning iron arches and a small white pavilion. Broken marble statues and a low wall.",
-"Old coach house": ("A brick coach house with grand old sleighs hanging from its beams on ropes, carved and painted like dragons, bears and fishes. Harnesses, wheels and cobwebs.", "two old coach lanterns"),
+"Old coach house": ("A brick coach house with grand old sleighs hanging from its beams on ropes, carved and painted like dragons, bears and fishes. Harnesses, spare wheels and fur blankets.", "two old coach lanterns"),
 "Roofless staircase hall": "The entrance hall of a ruined mansion, open to the sky, with two curving white marble stairs that lead up to nothing. Broken columns, ivy and a fallen chandelier.",
 "Burnt dining room": ("A dining room black with soot, a long table still set with plates and glasses for many guests. A melted chandelier, charred chairs and scraps of burnt curtain.", "a few candle stumps on the table"),
 "Ruined library": ("A library three floors high with leaning wooden shelves, its books spilled down in heaps against the walls. Broken railings, ladders and a big globe.", "old green reading lamps"),

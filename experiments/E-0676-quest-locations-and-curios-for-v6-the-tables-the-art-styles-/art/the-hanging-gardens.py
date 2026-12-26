@@ -24,7 +24,7 @@ C = {
 "Fruit bowl of the gods": ("A golden bowl on lion's feet, as big as a bathtub, piled high with peaches, grapes, figs and melons.", "Only stones, skins and bare stalks are left in the golden bowl.", 1.0),
 "Vines on angels' armour": ("A stand with golden winged breastplates and swords, thick green vines crawling over it and already cracking the first breastplate.", "The green vines are in full flower, and under them lies only a heap of golden splinters and bent swords.", 1.5),
 "Seed-spitting sunflower": ("A sunflower twice as high as a person in a big clay pot, spitting a hail of hard seeds out of its big round face.", "The sunflower stands in its pot with an empty round face and lets its head hang.", 2.0),
-"Fluffy lapdog": ("A fluffy white lapdog with a golden bow on a silk cushion, yapping furiously with its head thrown back.", "It lies on its silk cushion and chews happily on a rag doll.", .5),
+"Fluffy lapdog": ("A fluffy white lapdog with a golden bow on a silk cushion, yapping furiously with its head thrown back.", "The white lapdog lies on its silk cushion and chews happily on a rag doll.", .5),
 "Angry angel gardener": ("An angry angel with white wings and a halo over his straw hat, swinging a rake wildly from side to side, a trampled flower bed behind him.", "He leans on his rake and smiles at a flower bed full of fresh flowers.", None),
 "Gate with falling water": ("A stone gate with a roaring curtain of water falling inside it from post to post, and a rusty iron wheel at its side.", "The stone gate stands open and dripping, with only a few last drops falling inside it.", 2.1),
 }

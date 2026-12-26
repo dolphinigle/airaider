@@ -14,7 +14,7 @@ R = {
 "Junk palace": ("A grand hall patched together from half a stone church, half a wooden ship and half a gilded ballroom, a huge four-poster bed as its throne. Crooked chandeliers and torn curtains.", "crooked chandeliers full of candle ends"),
 }
 C = {
-"Goblin scrap buyer": ("A green goblin man in a waistcoat behind a big pair of brass scales, a dish of gold coins before him. A painted pot hangs over him.", "He proudly wears a dented cooking pot like a crown. The dish of gold is empty.", 1.0),
+"Goblin scrap buyer": ("A green goblin man in a waistcoat behind a big pair of brass scales, a dish of gold coins before him. A board painted with a cooking pot hangs over him.", "He proudly wears a dented cooking pot like a crown. The dish of gold is empty.", 1.0),
 "Goblin claw game": ("A crooked glass cabinet on legs, a rusty iron claw hanging on strings inside it, over one small locked box.", "The claw hangs over nothing. The glass cabinet is empty.", 1.6),
 "Knight with left boots": ("A handsome knight, a man in shining armour with one bare foot, sitting helplessly before a big heap of old boots, every one a left boot.", "He stands there with a boot on each foot and a big grin, his helmet under his arm.", None),
 "Crooked merchant": ("A sly elf woman in a gaudy coat behind the striped curtain of her booth. She paints green scales on melons, and a row of finished false dragon eggs lies before her.", "She stands beside the bare booth, tied up in the striped curtain like a parcel, half a melon on her head.", 1.7),

@@ -9,7 +9,7 @@ R = {
 "Chewed townhouse": "A tall stone town house split open from roof to cellar, its wooden floors and stairs chewed into lace. Faded wallpaper, a hanging bathtub and crooked fireplaces.",
 "Termites' mushroom cellar": ("A long vaulted brick cellar with beds of pale mushrooms growing on round combs of red clay. Clay pillars, trickling water and small tunnel mouths.", "softly glowing pale mushrooms"),
 "Inside a termite tower": ("The inside of a termite tower, a narrow round shaft of red clay going up out of sight, with ledges and small bright holes. Winding clay ramps and rows of tunnel mouths.", "small bright holes in the clay"),
-"Court of clay pipes": "A sunken stone court where red clay pipes as thick as barrels run over the walls from house to house. A dry fountain, marble steps and broken columns.",
+"Court of clay pipes": "A sunken stone court where red clay pipes as thick as barrels run over the walls from house to house. Marble steps, broken columns and dead potted trees.",
 "Clay cathedral": ("A gigantic hall that termites have built of polished red clay, with ribs and pillars as fine as a cathedral's. Pointed arches, clay galleries and hanging clay points like organ pipes.", "glowing white mushrooms high on the pillars"),
 "Termite queen's throne": "A ruined palace hall of white marble with an enormous mound of red clay grown around the golden throne at its end. Broken pillars, torn red curtains and a fallen dome.",
 }
@@ -22,7 +22,7 @@ C = {
 "Stack of blue tiles": ("A waist-high stack of shining blue tiles on a stone block, each painted with a golden fish.", "The stone block is bare except for two cracked blue tiles.", .9),
 "Golden mask in clay": ("A lump of red clay on a marble pillar, half of a golden mask covered with jewels looking out of it.", "The marble pillar is bare, with crumbs of red clay around its foot.", 1.2),
 "Pan of termite mushrooms": ("A wide iron pan on glowing coals, white mushrooms as big as plates sizzling in it. A stack of clay plates stands beside it.", "The iron pan is empty, the coals are grey, and dirty clay plates lie around it.", .5),
-"Hungry anteater": ("A shaggy giant anteater on a chain at an iron post, its long sticky tongue just too short to reach a heap of swarming pale termites.", "It sits there with a round, full belly and licks its nose. Not one termite is left.", 1.0),
+"Hungry anteater": ("A shaggy giant anteater on a chain at an iron post, its long sticky tongue just too short to reach a heap of swarming pale termites.", "The shaggy anteater sits there with a round, full belly and licks its nose. Not one termite is left.", 1.0),
 "Crumbling clay tower": ("A tall tower of red termite clay, chewed hollow and full of cracks, heavy lumps breaking off its top and crashing down.", "The red clay tower stands firm, a wide iron band around its top.", 2.2),
 "Termite at a clay mound": ("A pale termite as big as a pig, biting a mound of red clay open. Two soldier termites with giant jaws already push out through the hole.", "A fat pillow stops up the hole in the clay mound, and the pale termite chews on its corner.", .9),
 "Termites with a beam": ("Four pale termites as big as dogs, charging along with a long wooden beam on their backs like a battering ram.", "The four termites sit around the wooden beam and quietly gnaw at it.", .7),

@@ -3,7 +3,7 @@ R = {
 "Edge of the smoke": "A flat brown battlefield plain that ends at a high wall of thick grey smoke. Torn flags stick out of the smoke, with broken spears and shields in the mud.",
 "Endless trench": "A deep trench with walls of rough planks and short ladders, running on and on until it is lost in smoke. Sandbags, tin buckets and leaning spears.",
 "Forest of siege towers": "Dozens of burnt, leaning wooden siege towers, standing close together like the trees of a dead forest. Charred beams, hanging ropes and drifting ash.",
-"Field of hanging arrows": "A muddy field under thousands of arrows that hang quite still in the air, all pointing down. Abandoned shields, torn flags and a broken cart.",
+"Field of hanging arrows": "A muddy field under thousands of arrows that hang quite still in the air, all pointing down. Abandoned shields, helmets and a broken cart.",
 "Flooded craters": "A muddy field of round craters full of still water, each one reflecting a different sky, one blue, one starry, one fiery red. Broken wheels and bent pikes.",
 "Candlelit dugout": ("A low underground room of thick logs with narrow bunks. Tally marks scratched all over the beams, tin mugs, a small stove and hanging blue coats.", "candles in bottles"),
 "Inside a giant's helmet": ("The inside of a giant's rusty iron helmet, turned into a room with wooden bunks and a small stove. Two huge eye holes, rivets and torn leather straps.", "daylight through the two eye holes"),

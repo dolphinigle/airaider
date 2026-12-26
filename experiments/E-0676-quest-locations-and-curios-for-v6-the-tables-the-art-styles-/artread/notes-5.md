@@ -1,0 +1,194 @@
+# Notes 5: rows mended (place, row, fault, old, new)
+
+- **the-burial-mounds**, Path of carved posts, fault 6
+  - old: Mossy oaks, ferns and ivy.
+  - new: Old oaks, tangled brambles and fallen leaves.
+- **the-catacombs**, Jewelled skeleton, fault 3
+  - old: She sits on the stone chair in
+  - new: The rich skeleton lady sits on the stone chair in
+- **the-frozen-battlefield**, Arrow wood, fault 6
+  - old: Snow on the branches, split shields and broken bows.
+  - new: Snow on the branches, empty quivers and broken bows.
+- **the-frozen-battlefield**, Shield ridge, fault 6
+  - old: Icicles, a few spears and bare rock.
+  - new: Drifted snow, a few spears and bare rock.
+- **the-frozen-battlefield**, Black mountain fort, fault 6
+  - old: Squat towers and long icicles.
+  - new: Squat towers and narrow arrow slits.
+- **the-frozen-battlefield**, Frozen lightning, fault 3
+  - old: Only a short, dull stump sticks out
+  - new: Only a short, dull stump of the blue crystal sticks out
+- **the-frozen-battlefield**, Skeleton general, fault 3
+  - old: The general sits on the drum
+  - new: The skeleton general sits on the drum
+- **the-frozen-battlefield**, Ram without soldiers, fault 3
+  - old: The heavy beam lies on the ground
+  - new: The heavy beam of the battering ram lies on the ground
+- **the-necropolis**, Skeletons like skittles, fault 3
+  - old: All three lie in one heap of loose bones
+  - new: The three skeletons lie in one heap of loose bones
+- **the-necropolis**, Widow with an umbrella, fault 3
+  - old: She sits on a small stone
+  - new: The skeleton widow sits on a small stone
+- **the-old-graveyard**, Under the church wall, fault 6
+  - old: Buttresses, stone gargoyles, ivy and a rain barrel.
+  - new: Buttresses, stone gargoyles and a rain barrel.
+- **the-pharaohs-tomb**, Door in the red cliff, fault 1
+  - old: Two giant seated stone kings beside it, worn by the wind.
+  - new: Worn carvings around it, and a few fallen red boulders.
+- **the-river-of-the-dead**, Queen who will not go, fault 3
+  - old: She sits on her trunk
+  - new: The skeleton queen sits on her trunk
+- **the-river-of-the-dead**, Ferryman who wants a coin, fault 3
+  - old: He stands aside at one stone post
+  - new: The skeleton ferryman stands aside at one stone post
+- **the-ruined-castle**, Broken gatehouse, fault 6
+  - old: A crooked drawbridge, rusty chains and ivy.
+  - new: A crooked drawbridge and rusty chains.
+- **the-ruined-castle**, Roofless great hall, fault 6
+  - old: Ivy, broken high-backed chairs
+  - new: Broken high-backed chairs
+- **the-shipwreck-beach**, Washed-up cargo, fault 6
+  - old: Spilled cloth, tangled ropes and grey rocks.
+  - new: Spilled cloth, broken jars and grey rocks.
+- **the-shipwreck-beach**, Message in a bottle, fault 3
+  - old: He sits in the seaweed
+  - new: The skeleton sailor sits in the seaweed
+- **the-shipwreck-beach**, Skeleton digging up friends, fault 3
+  - old: He sits alone on
+  - new: The skeleton sailor sits alone on
+- **the-shipwreck-beach**, Upside-down skeleton, fault 3
+  - old: He sits beside a hole
+  - new: The skeleton pirate sits beside a hole
+- **the-cage-temple**, Caged temple front, fault 6
+  - old: Broad steps, a carved gable and heavy chains.
+  - new: Broad steps, a carved gable and marble urns.
+- **the-cage-temple**, Hall of cages, fault 6
+  - old: Long chains, winches and a high carved ceiling.
+  - new: Long chains and a high carved ceiling.
+- **the-cage-temple**, Goddess in chains, fault 3
+  - old: The chains lie at her feet, and her white stone face is smiling.
+  - new: The marble goddess stands still and smiles, the iron chains lying at her feet.
+- **the-demon-bazaar**, Road of horn lamps, fault 6
+  - old: Black boulders and iron chains.
+  - new: Black boulders and thorny black bushes.
+- **the-demon-bazaar**, Strange money square, fault 6
+  - old: Brass scales, iron chests and red awnings.
+  - new: Brass scales, iron chests and velvet bags.
+- **the-demon-bazaar**, Lava fountain, fault 6
+  - old: Black iron benches, red tents and chained posts.
+  - new: Black iron benches and red tents.
+- **the-demon-bazaar**, Silk palace above lava, fault 6
+  - old: Billowing curtains, golden tips and long hanging chains.
+  - new: Billowing curtains, golden tips and long silk flags.
+- **the-demon-bazaar**, Imp in a bottle, fault 2
+  - old: beating a straw doll of a slaver with a whip to pieces.
+  - new: punching a straw doll to pieces with its fists. The doll is dressed as a slaver and holds a whip.
+- **the-demon-bazaar**, Crier with three mouths, fault 3
+  - old: He stands there with all three mouths
+  - new: The red demon stands there with all three mouths
+- **the-demon-bazaar**, Soul toll collector, fault 3
+  - old: and she smiles at
+  - new: and the demon woman smiles at
+- **the-frozen-quarry**, Ice slide, fault 6
+  - old: Ropes, iron hooks and snowy fir trees.
+  - new: Iron hooks, log steps and snowy fir trees.
+- **the-frozen-quarry**, Stone saw shed, fault 6
+  - old: Heaps of stone chips, ropes and icicles.
+  - new: Heaps of stone chips, hammers and wedges.
+- **the-salt-mines**, Runaway in the salt, fault 2
+  - old: A small wooden mine cart heaped with white salt, two cat ears and two frightened eyes looking out of the top.
+  - new: A small wooden mine cart heaped with white salt. A frightened catfolk woman hides in it, only her eyes, cat ears and fingertips looking out of the salt.
+- **the-slavers-camp**, Yard of mud pens, fault 6
+  - old: Iron rings, empty bowls and ropes.
+  - new: Iron rings, empty bowls and dry palm leaves.
+- **the-slavers-camp**, Palm trunk lookout, fault 6
+  - old: A signal horn, ropes and waterskins.
+  - new: A signal horn, a straw mat and waterskins.
+- **the-thrall-prison**, Wire with bells, fault 2
+  - old: each one stuffed full.
+  - new: each one stuffed full of something soft and white.
+- **the-thrall-prison**, Wild sewing machine, fault 3
+  - old: Its leather belt hangs down in two pieces, and the big needle stands still.
+  - new: The big sewing machine stands still, its leather belt hanging down in two pieces.
+- **the-trappers-woods**, Trappers in their net, fault 3
+  - old: They hang there with sulky faces
+  - new: The three trappers hang there with sulky faces
+- **the-candy-land**, Valley of sweets, fault 6
+  - old: A stream of bright syrup, gumdrop bushes and candy canes.
+  - new: A stream of bright syrup and marzipan flowers.
+- **the-candy-land**, Waffle bridge, fault 6
+  - old: Candy cane railings, sugar reeds
+  - new: Wafer roll railings, sugar reeds
+- **the-candy-land**, Chocolate fountain, fault 6
+  - old: Gingerbread houses, giant strawberries and candy cane lamp posts.
+  - new: Giant strawberries, biscuit benches and splashes of chocolate.
+- **the-candy-land**, Gingerbread trumpeter, fault 3
+  - old: He stands stiffly
+  - new: The gingerbread soldier stands stiffly
+- **the-flooded-ruins**, Drowned city gate, fault 6
+  - old: Broken towers, ivy and stone lions half sunk.
+  - new: Broken towers and stone lions half sunk.
+- **the-flooded-ruins**, Dripping aqueduct, fault 6
+  - old: Moss, ivy and fallen blocks.
+  - new: Cracked pillars and a half-sunk rowing boat.
+- **the-flooded-ruins**, Rainbow jelly dripstone, fault 3
+  - old: Only a low, flat stump with coloured rings is left.
+  - new: Only a low, flat stump of jelly with coloured rings is left.
+- **the-jelly-terraces**, Jelly woman with a ring, fault 3
+  - old: She wiggles her free fingers
+  - new: The jelly woman wiggles her free fingers
+- **the-sewers**, Wall of pipes, fault 6
+  - old: Coloured puddles, iron walkways and moss.
+  - new: Coloured puddles and iron walkways.
+- **the-sewers**, Hall of green waterfalls, fault 6
+  - old: Iron bridges, wet moss and mist.
+  - new: Stone steps, rusty railings and mist.
+- **the-sewers**, Ghost opera singer, fault 3
+  - old: She bows deeply
+  - new: The ghost of the singer bows deeply
+- **the-sewers**, Rusted valve, fault 3
+  - old: Clean water shoots out of the spout in a strong jet
+  - new: Clean water shoots out of the spout of the water pipe in a strong jet
+- **the-slime-swamp**, Fallen tree bridge, fault 6
+  - old: Torn-up roots, mushrooms and ferns.
+  - new: Torn-up roots and snapped branches.
+- **the-slime-swamp**, Slime-filled stumps, fault 6
+  - old: Moss, small toadstools and slow drips.
+  - new: Cracked bark, curling roots and slow drips.
+- **the-slime-swamp**, Slow slime fall, fault 6
+  - old: Boulders, ferns and a bubbling green pool.
+  - new: Boulders and a bubbling green pool.
+- **the-slime-swamp**, Plank thief, fault 2
+  - old: She stands tied to the post with thick rope, her face sour
+  - new: She stands tied to the post with thick rope, her hands bound and her face sour
+- **the-slime-swamp**, Ghost with a lantern, fault 3
+  - old: He stands there with a calm smile
+  - new: The ghost stands there with a calm smile
+- **the-slime-town**, Lower town gate, fault 6
+  - old: Round towers, barrels and iron lamps.
+  - new: Round towers and a raised portcullis.
+- **the-slime-town**, Three fish fountain, fault 6
+  - old: Benches, a stone basin and iron lamps.
+  - new: Benches, a stone basin and small shop windows.
+- **the-slime-town**, Dripping tavern, fault 6
+  - old: A long bar, barrels and beer mugs.
+  - new: A long bar, beer mugs and a cold fireplace.
+- **the-slime-town**, Dancing drain lid, fault 1
+  - old: A heavy round iron lid on a stone drain, thrown high up by a jet of purple slime.
+  - new: A heavy round iron lid, thrown up from a stone drain by a jet of purple slime and slamming down again, stone chips flying.
+- **the-tar-pits**, Bubbling tar field, fault 6
+  - old: Half-sunken bones, crusted rims and dead grass.
+  - new: Crusted rims, cracked earth and dead grass.
+- **the-tar-pits**, Dripping tar cave, fault 6
+  - old: Black puddles and old skulls.
+  - new: Black puddles and rough boulders.
+- **the-tide-pools**, Blowing rocks, fault 6
+  - old: Wet boulders, seaweed and flakes of foam.
+  - new: Wet boulders, driftwood and flakes of foam.
+- **the-tide-pools**, Giant round pool, fault 6
+  - old: Wet steps of rock, seaweed and shells.
+  - new: Wet steps of rock and red starfish.
+- **the-tide-pools**, Ship in the jelly, fault 6
+  - old: Coral, rusty anchors and stranded seaweed.
+  - new: Coral, rusty anchors and shallow puddles.

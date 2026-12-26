@@ -1,17 +1,17 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Fallen columns": "Huge broken marble columns lying in the long grass like felled trees, with thick ivy on them. Carved column tops, poppies and a few cypresses.",
-"Builders' camp": "Rows of patched canvas tents around cooking fires, with red flags between them. Shovels, buckets, wheelbarrows and ladders leaning on heaps of stone.",
+"Builders' camp": "Rows of patched canvas tents around cooking fires, with red flags between them. Shovels, buckets and heaps of stone.",
 "Stonecutters' yard": "A yard full of square white stone blocks, with two tall wooden cranes standing over them. Mallets, chisels, thick ropes and half-carved columns.",
 "Lime kiln": "A round stone oven as high as a house, with white smoke at its top and a red glow in its mouth. Heaps of white stone, firewood and dusty sacks.",
-"Temple front": "A wide temple front of old grey stone columns and new red ones, all wrapped in wooden scaffolding. Ladders, pulleys and a cracked marble gable.",
+"Temple front": "A wide temple front of old grey stone columns and new red ones, all wrapped in wooden scaffolding. A cracked marble gable, broken steps and stone blocks on rollers.",
 "Carpenters' shed": "A long open shed of rough posts and beams, with saw benches and heaps of planks. Two huge carved doors, only half finished, lean there among saws and curled shavings.",
 "Tree hall": "An old marble temple hall without a roof, with great oaks growing between its columns. Pulleys and ropes hang from their branches. Roots, moss and stacked new bricks.",
 "High scaffold": "The top of a tall wooden scaffold, with ropes, beams and ladders around it, and treetops far below. Buckets of mortar, a pulley wheel and the points of new red columns.",
 "Goddess wall": ("A tall old hall with a wall picture of a kind goddess, one half of it already painted over with a red horned god. Paint pots, ladders and cracked marble columns.", "oil lamps hanging from the ladders"),
 "Digging pit": "A deep square pit in yellow clay, with ladders and wooden props. The carved walls of an even older temple show in its sides. Buckets on ropes and broken clay jars.",
 "Bronze foundry": ("A dark brick hall with a giant bronze hand, still glowing red, in a deep pit between roaring furnaces. Iron chains, big ladles, bellows and heaps of coal.", "the roaring furnaces and the glowing bronze"),
-"Unfinished dome": ("A vast round hall of red marble under the bare wooden ribs of a dome, with a giant red horned god in scaffolding at its back. New columns, ropes and pulleys.", "soft daylight, and iron fire bowls"),
+"Unfinished dome": ("A vast round hall of red marble under the bare wooden ribs of a dome, with a giant red horned god in scaffolding at its back. New columns and stacks of copper roof plates.", "soft daylight, and iron fire bowls"),
 }
 C = {
 "Golden column top": ("The carved stone top of a column, standing on the ground, all its curled leaves beaten out of pure, shining gold.", "Only the bare, plain stone of the column top is left, without a single leaf.", .9),

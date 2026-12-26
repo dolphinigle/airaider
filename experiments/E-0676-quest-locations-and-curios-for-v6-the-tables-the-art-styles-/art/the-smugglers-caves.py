@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Secret tavern cellar": ("A brick tavern cellar where the front of a giant false barrel stands open like a door, with a dark tunnel behind it. Wine racks, real barrels and hanging hams.", "a lantern on a wine rack"),
-"Crate tunnel": ("A long straight tunnel in brown rock, stacked on both sides up to the roof with wooden crates. Ropes, fishing nets and a small hand cart.", "lanterns hung on the crates"),
+"Crate tunnel": ("A long straight tunnel in brown rock, stacked on both sides up to the roof with wooden crates. Crowbars, loose straw and a small hand cart.", "lanterns hung on the crates"),
 "Dripping cave": ("A high cave full of dripping stone pillars, some as thick as towers, with shallow pools between them. Glistening wet rock and pale stone icicles.", "faintly glowing blue mushrooms"),
 "Smugglers' bunks": ("A low rock cave fitted with rows of bunks made from crates. Striped blankets, drying socks, sea bags and a small iron stove.", "the fire in the iron stove"),
 "Spice store": ("A dry round cave with open sacks of red, yellow and orange spices heaped up along its walls. Brass scales, wooden scoops and bundles of cinnamon.", "hanging brass lamps"),

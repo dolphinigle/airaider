@@ -6,7 +6,7 @@ R = {
 "Half a house": "A tall house whose whole front has fallen off, showing its wallpapered rooms on three floors like a doll's house. A hanging bathtub, crooked beds and a broken staircase.",
 "Pawn shop": ("A crammed little shop with stolen lamps, fiddles, helmets and fur coats up to the ceiling. A wooden counter with iron bars and brass scales.", "a green-shaded oil lamp"),
 "Church without a roof": "A small stone church open to the sky, with three wooden fishing boats resting on its benches. Fishing nets between the broken arches, and a cracked stone altar.",
-"Row of cellars": "A sunken lane lined with low wooden cellar doors in old stone walls, smoke rising from the little chimney pipes above each of them. Worn steps, barrels and coal heaps.",
+"Row of cellars": "A sunken lane lined with low wooden cellar doors in old stone walls, smoke rising from the little chimney pipes above each of them. Worn steps, coal heaps and a handcart.",
 "Brandy cellar": ("A brick cellar with bent copper pipes along its ceiling and a big copper kettle. Heaps of plums in wooden tubs, and arches full of dusty bottles.", "the fire under the copper kettle"),
 "Broken lighthouse": "The thick white stump of a stone lighthouse on the rocks, its top fallen into the waves beside it. Broken stairs, seaweed and an upturned boat.",
 "Flooded market hall": "A long iron market hall with a broken glass roof, its back half under green sea water with stalls sticking out. Striped awnings, floating crates and rusty pillars.",

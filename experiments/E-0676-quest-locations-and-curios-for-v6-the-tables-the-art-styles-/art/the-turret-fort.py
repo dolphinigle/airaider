@@ -26,5 +26,5 @@ C = {
 "Stamping machine": ("An iron machine on two thick legs with blocks of iron for feet, one foot raised high to stamp, the ground cracking under the other.", "The iron machine sits on the ground, its two iron feet stretched out before it.", 1.6),
 "Armour with alarm bell": ("An empty suit of armour with red light glowing in its helmet, its iron hand on the rope of a big alarm bell in a wooden frame.", "The armour lies in a heap of loose, dark pieces under the silent bell.", 1.5),
 "Giant crossbow": ("A wooden crossbow as big as a cart on a stand, shooting one bolt after another, as long as spears.", "The cut string of the giant crossbow hangs down, and one last long bolt lies on the ground.", 1.3),
-"Spiked turnstile": ("A tall iron turnstile between two posts, its many spiked arms closing the whole way from top to bottom.", "All the spiked arms are folded up against one post, and the way beside them is free.", 2.0),
+"Spiked turnstile": ("A tall iron turnstile between two posts, its many spiked arms closing the whole way from top to bottom.", "All the spiked arms of the iron turnstile are folded up against one post, and the way beside them is free.", 2.0),
 }

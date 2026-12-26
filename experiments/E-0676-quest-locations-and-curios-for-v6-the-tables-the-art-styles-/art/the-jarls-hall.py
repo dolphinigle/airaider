@@ -8,7 +8,7 @@ R = {
 "Long fire kitchen": ("A smoky timber kitchen with a long trench of glowing coals, iron spits above it and rows of flat breads on strings. Black pots, hanging hams and wooden bowls.", "the glowing coals in the trench"),
 "Shieldmaidens' quarters": ("A long, bright timber sleeping room with a row of carved wooden beds, a painted shield and a sword above each. Sheepskins, wooden chests and combs of bone.", "oil lamps between the beds"),
 "Weaving room": ("A high timber room with tall looms, baskets of coloured wool and a long woven picture of ships along its walls. Spindles, stools and hanging yarn.", "hanging oil lamps"),
-"Meeting ring": "A round field on a hilltop, rings of log seats around one tall grey standing stone. Painted shields on poles and small fire bowls.",
+"Meeting ring": "A round field on a hilltop, rings of log seats around one tall grey standing stone. Carved wooden posts and small fire bowls.",
 "Hall steps": "The front of a towering timber hall, with crossed dragon heads on its roof and broad stone steps up to carved doors. Fire baskets and long blue banners.",
 "Great hall": ("A mighty timber hall with two rows of carved pillars, long fire pits and heavy oak benches. Painted shields, hanging furs and drinking horns.", "the long fires in the pits"),
 "Jarl's high seat": ("A tall, dark timber room with a throne built from the bow of a ship, under the skin of a giant white bear. Carved ravens, crossed axes and iron-bound chests.", "two iron fire bowls"),

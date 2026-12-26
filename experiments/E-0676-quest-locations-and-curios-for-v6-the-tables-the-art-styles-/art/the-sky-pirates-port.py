@@ -2,16 +2,16 @@
 S = "a sky full of white clouds"
 R = {
 "Airship gatehouse": ("A small green island floating in a sky full of white clouds, with half a crashed wooden airship nailed onto it as a gatehouse. Lit round windows, torn balloon cloth and mooring ropes.", "soft, even daylight", S),
-"Cloud docks": ("Long wooden docks floating on white clouds, with patched airships tied up under round striped balloons. Rope railings, barrels and mooring posts, in a sky full of white clouds.", "soft, even daylight", S),
-"Balloon yard": ("A wide yard of huge half-filled cloth balloons in red, yellow and blue, swelling up like hills. Coils of rope, wicker baskets and big bellows, in a sky full of white clouds.", "soft, even daylight", S),
-"Balloon houses": ("A lane of small crooked wooden houses, each hanging in the air under its own balloon and tied down with ropes. Rope ladders and flower boxes, in a sky full of white clouds.", "soft, even daylight", S),
-"Propeller yard": ("A wooden platform above the clouds, crowded with stacks of carved wooden airship propellers, some of them as high as towers. Sawhorses and iron bolts, in a sky full of white clouds.", "soft, even daylight", S),
-"Cloud tavern": ("A round wooden tavern with big windows full of clouds, a bar made from a ship's wing and propellers turning on the ceiling. Rum barrels, stools and tin mugs.", "brass lamps along the bar"),
+"Cloud docks": ("Long wooden docks floating on white clouds, with patched airships tied up under round striped balloons. Rope railings, sandbags and mooring posts.", "soft, even daylight", S),
+"Balloon yard": ("A wide yard of huge half-filled cloth balloons in red, yellow and blue, swelling up like hills. Coils of rope, wicker baskets and big bellows.", "soft, even daylight", S),
+"Balloon houses": ("A lane of small crooked wooden houses, each hanging in the air under its own balloon and tied down with ropes. Rope ladders and flower boxes.", "soft, even daylight", S),
+"Propeller yard": ("A wooden platform above the clouds, crowded with stacks of carved wooden airship propellers, some of them as high as towers. Sawhorses and iron bolts.", "soft, even daylight", S),
+"Cloud tavern": ("A round wooden tavern with big windows full of clouds, a bar made from a ship's wing and propellers turning on the ceiling. Round tables, tin mugs and a brass telescope.", "brass lamps along the bar"),
 "Sail loft": ("A high loft of pale wood where enormous coloured sails hang from the beams. Long sewing tables, baskets of thread and rolls of canvas.", "bright lamps hanging from the beams"),
-"Cargo cranes": ("Three tall wooden cranes at the edge of a dock, with nets full of crates hanging over the open clouds. Iron winches, chains and stacked barrels, in a sky full of white clouds.", "soft, even daylight", S),
+"Cargo cranes": ("Three tall wooden cranes at the edge of a dock, with nets full of crates hanging over the open clouds. Iron winches, chains and rolls of canvas.", "soft, even daylight", S),
 "Engine room": ("A hot narrow iron engine room with round brass boilers, turning gears and copper pipes everywhere. Coal heaps, valves and hissing steam.", "the glowing fire doors of the boilers"),
-"Airship deck": ("The open wooden deck of an airship below its giant patched balloon, with ropes on both sides. A carved railing and small cannons, in a sky full of white clouds.", "soft, even daylight", S),
-"Skull rock": ("A giant floating grey rock shaped like a skull, with airships flying out of its eyes and lamps between its teeth. Black flags and hanging chains, in a sky full of white clouds.", "soft, even daylight", S),
+"Airship deck": ("The open wooden deck of an airship below its giant patched balloon, with ropes on both sides. A carved railing and small cannons.", "soft, even daylight", S),
+"Skull rock": ("A giant floating grey rock shaped like a skull, with airships flying out of its eyes and lamps between its teeth. Black flags and hanging chains.", "soft, even daylight", S),
 "Sky captain's bridge": ("The steering hall of a great airship under a dome of glass, with a huge golden wheel. Star maps, brass levers and carved dark wood.", "golden lamps around the wheel"),
 }
 C = {

@@ -9,7 +9,7 @@ R = {
 "Goblins' armoury": ("A narrow stone armoury full of swords and breastplates cut down to goblin size, heaps of cut-off steel ends beside them. Saws, anvils and crooked weapon racks.", "smoky torches on the weapon racks"),
 "Bedroom in the stables": ("A long wooden stable where every stall holds an orc's bed of hay and furs, a red fist painted over each one. Saddles, clubs and empty beer mugs.", "lanterns on the stall posts"),
 "Beer dungeon": ("A dark stone dungeon, its barred cells filled with beer barrels up to the roof. Hanging chains, wooden taps and tin mugs.", "smoky torches between the cells"),
-"Commander's ruined office": ("A wood-panelled room with a big map table, slashed leather armchairs and throwing axes stuck in a general's portrait. Torn maps, a tipped bookcase and gnawed bones.", "an oil lamp on the map table"),
+"Commander's ruined office": ("A wood-panelled room with a big map table, slashed leather armchairs and throwing axes stuck in a general's portrait. Torn maps and a tipped bookcase.", "an oil lamp on the map table"),
 "Keep with orc face": "A high round stone keep painted as a giant green orc face, with two windows as eyes and its gate as the open mouth. Wooden tusks, spikes and ragged flags.",
 "Orc boss's hall": ("A great stone hall hung with torn army flags, with a throne built of cannons, shields and drums. Heaps of loot, furs and roast bones.", "big fires in iron baskets"),
 }

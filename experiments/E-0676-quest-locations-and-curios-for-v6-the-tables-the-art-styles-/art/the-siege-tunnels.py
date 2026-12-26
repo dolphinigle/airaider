@@ -26,5 +26,5 @@ C = {
 "Burning fuse on reel": ("A powder keg and a big wooden reel of burning fuse, which whips around wildly and throws showers of sparks and fire.", "The reel and the powder keg stand there quietly, the fuse between them cut and dead.", 1.2),
 "Soldier loading a cannon": ("A wolfkin woman in a soldier's blue coat pushing an iron ball into the mouth of a fat cannon, a heap of balls beside her.", "The ball sticks fast, halfway out of the cannon, and she pulls at it in vain.", 1.0),
 "Wild digging machine": ("An iron digging machine on wheels, six sharp shovels whirling at its front, steam hissing and earth flying.", "The iron machine stands still, its six shovels stopped, a thick iron bolt stuck between its cogs.", 1.1),
-"Stubborn pit pony": ("A shaggy brown pony harnessed to a cart full of earth, its legs braced stubbornly and its head down.", "The shaggy pony stands peacefully before its cart, munching a carrot.", 1.0),
+"Stubborn pit pony": ("A shaggy brown pony harnessed to a cart full of earth, its legs braced stubbornly and its head down.", "The shaggy pony has pulled its cart aside and stands munching a carrot, the way beside it free.", 1.0),
 }

@@ -25,6 +25,6 @@ C = {
 "Crate of storm jars": ("An open crate of glass jars with tiny black storms in them. One jar is broken, its whirlwind tossing a sailor man upside down through the air.", "Only straw is left in the crate. The sailor sits dizzily beside the broken glass.", 2.0),
 "Wave on dry land": ("A green wave rearing up on dry land and breaking, full of sharp shells and white foam.", "Only a wet heap of shells and green seaweed is left.", 1.9),
 "Witch with stormy hair": ("A grinning woman on a stool, a sea witch who combs blue lightning out of her long black hair. It crackles into the raised cutlasses of two sailor men.", "She sits smiling, her hair in one thick, neat plait with a ribbon. The two sailors look sadly at their dull cutlasses.", None),
-"Giant sea anemone": ("A fat red sea anemone in a low stone basin, whipping its many long, stinging arms wildly around.", "In the stone basin sits a smooth red ball, all its arms drawn in.", 1.7),
+"Giant sea anemone": ("A fat red sea anemone in a low stone basin, whipping its many long, stinging arms wildly around.", "The sea anemone has closed into a smooth red ball in its stone basin, all its arms drawn in.", 1.7),
 "Sea horse gate": ("A bronze gate made of two giant sea horses with their tails knotted together, an empty shell bowl between them.", "The two bronze sea horses have swung wide apart, their tails loose.", 2.3),
 }

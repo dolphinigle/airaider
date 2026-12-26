@@ -15,11 +15,11 @@ R = {
 }
 C = {
 "Chest with seven locks": ("An iron war chest on lion's feet with seven different locks in a row, gold coins stuck in the crack of its lid.", "The lid stands open with its seven locks hanging down, and the iron chest is empty.", .8),
-"Bundle of captured flags": ("A thick bundle of captured flags of many colours in an iron holder, tied up with rope, a small locked box peeping out of the cloth.", "The colourful flags hang loose on their poles in the iron holder, the rope on the ground.", 1.7),
+"Bundle of captured flags": ("A thick bundle of captured flags of many colours in an iron holder, tied up with rope, a small locked box peeping out of the cloth.", "The colourful flags hang loose on their poles in the iron holder, the rope on the ground and the box gone.", 1.7),
 "Soldier on one leg": ("A wolfkin woman in a blue coat, wobbling on one leg on a stool, a cannonball balanced on her head, biting back a laugh.", "She stands on both legs before the stool, laughing out loud, the cannonball under her arm and a pack on her back.", 1.5),
 "Officer in golden chair": ("A vain man with a huge moustache and a blue coat full of medals, sitting in a golden chair and pointing with a marshal's staff.", "He sits tied to the golden chair with golden cords, his hands behind it, his moustache drooping and his face sour.", None),
 "Frost cannonball": ("A cannonball of glittering ice-blue crystal stuck in a broken wooden wheel, sparkling frost flowers growing over all the spokes.", "The broken wheel stands there wet and dripping, with a round empty hole between its spokes.", 1.0),
-"Barrel of boot polish": ("An open barrel of shiny black boot polish with a brush standing in it, a stack of empty tins beside it.", "The barrel is empty except for the brush, a few black smears on its rim.", .85),
+"Barrel of boot polish": ("An open barrel of shiny black boot polish with a brush standing in it, a stack of empty tins beside it.", "The barrel is empty except for the brush, a few black smears on its rim, and all the tins are gone.", .85),
 "General's stuffed horse": ("A stuffed white horse on a wooden stand, wearing a splendid bridle of gold and blue jewels.", "The stuffed white horse stands on its wooden stand with a bare head.", 1.4),
 "Soup cannon": ("An army stove on two big wheels with a round kettle of steaming soup and a tall chimney, looking like a small, fat cannon.", "The stove stands cold on its two wheels, its lid hanging open and its kettle empty.", 1.2),
 "General asleep on map": ("An old man in a general's blue coat snoring with his face on a table with a battle map, little blue flags in his hair, an empty wine bottle in his hand.", "He snores on. Under his face lies a map of the blue sea with a big whale on it.", None),

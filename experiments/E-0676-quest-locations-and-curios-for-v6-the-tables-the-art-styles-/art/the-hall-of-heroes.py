@@ -14,7 +14,7 @@ R = {
 "Throne above the clouds": ("An enormous golden throne on high stone steps above the clouds, a stone wolf on each side. Carved ravens, golden spears and huge drinking horns.", "green northern lights"),
 }
 C = {
-"Boar with golden bristles": ("A giant boar lying on its side, half asleep and comfortable, its whole back covered with long bristles of real gold.", "It lies there grinning in its sleep, its back smooth, pink and bare.", 1.1),
+"Boar with golden bristles": ("A giant boar lying on its side, half asleep and comfortable, its whole back covered with long bristles of real gold.", "The giant boar lies there grinning in its sleep, its back smooth, pink and bare.", 1.1),
 "Hero with a footstool": ("A giant bearded man in golden armour, snoring in a golden armchair. His boots rest on a small locked wooden box.", "He snores on in his armchair, his boots resting on a fat red cushion.", 1.6),
 "Yawning champion": ("A strong grey-haired woman with an eyepatch and old leather armour, sitting on a bench beside her packed bag. She yawns and waves hopefully.", "She stands laughing before the bench, her bag on her back and an old axe over her shoulder.", None),
 "False hero": ("A shifty dragonkin man in spotless new armour, a red scar badly painted on his cheek. He is stuffing golden medals into his boots.", "He kneels with roped hands, the painted scar smeared, his helmet on backwards. The medals lie in a heap before him.", None),
@@ -24,7 +24,7 @@ C = {
 "Horn of mead": ("A golden drinking horn as long as a person on a carved wooden stand, full to the edge with shining mead.", "The horn hangs in its stand with its opening down, one last drop falling from it.", 1.3),
 "Half-woven warrior": ("A tall wooden loom with threads of golden light. The upper half of a mighty warrior man is woven on it, saluting with a glowing sword.", "The whole warrior of golden light stands before the empty loom, his glowing sword raised.", 2.1),
 "Tower of golden shields": ("A leaning tower of heavy, round golden shields, one after another crashing down from its top.", "The tower of shields stands straight, propped up by three long spears.", 2.2),
-"Gossiping squirrel": ("A red squirrel as big as a dog on a golden tree stump, shrieking through its paws like a town crier, its eyes full of spite.", "It sits silent on the stump, both cheeks stuffed as round as apples.", 1.2),
-"Horse with eight legs": ("A great grey horse with eight legs, kicking out wildly in all directions. One of its horseshoes hangs loose.", "It stands still on all eight legs, with eight good horseshoes, and looks gentle.", 1.7),
+"Gossiping squirrel": ("A red squirrel as big as a dog on a golden tree stump, shrieking through its paws like a town crier, its eyes full of spite.", "The big red squirrel sits silent on the stump, both cheeks stuffed as round as apples.", 1.2),
+"Horse with eight legs": ("A great grey horse with eight legs, kicking out wildly in all directions. One of its horseshoes hangs loose.", "The grey horse stands still on all eight legs, with eight good horseshoes, and looks gentle.", 1.7),
 "Winged gatekeeper": ("A tall woman in silver armour with great white wings spread wide, one hand held up. Behind her a golden gate is shut between two golden posts.", "She bows her head and holds the golden gate wide open, her wings folded.", 2.2),
 }

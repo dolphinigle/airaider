@@ -21,7 +21,7 @@ C = {
 "Unicorn hair rocking horse": ("A white wooden rocking horse as big as a pony, with a long mane and tail of real, shimmering unicorn hair.", "The white rocking horse is completely bald, with a bare neck and no tail.", 1.3),
 "Cart of toys": ("A small red wooden handcart piled high with brand-new wind-up mice, tin soldiers, spinning tops and dolls.", "The small red handcart is empty.", 1.0),
 "Golden dolls' house": ("A tall wooden dolls' house, open at the front, its little rooms full of furniture of real gold.", "All the little rooms of the dolls' house are bare, and one tiny golden chair lies on its doorstep.", 1.1),
-"Giant stuffed bear": ("A brown stuffed bear as big as a cart, sitting there with open arms and a round, soft belly like a bed.", "The big stuffed bear's belly is pressed flat, with the hollows of many sleepers in it.", 1.6),
+"Giant stuffed bear": ("A brown stuffed bear as big as a cart, sitting there with open arms and a round, soft belly like a bed.", "The big stuffed bear's belly is pressed flat, with several deep hollows in it.", 1.6),
 "Toy cannon and soldiers": ("A painted toy cannon on wheels, loaded with a big wooden ball, pointing at four wooden toy soldiers with guns in a row.", "The toy cannon smokes. The four toy soldiers lie in one heap of wooden arms, legs and hats.", 1.0),
 "Spinning top with blades": ("A big painted metal top whirling at full speed, a ring of long blades sticking out all around it.", "The big metal top lies still on its side.", 1.1),
 "Monkey with cymbals": ("A big wind-up toy monkey on a little drum, a key in its back, holding two brass cymbals wide apart, ready to crash them together.", "The monkey's cymbals are stuck together with a thick brown goo, and it looks at them in surprise.", 1.2),

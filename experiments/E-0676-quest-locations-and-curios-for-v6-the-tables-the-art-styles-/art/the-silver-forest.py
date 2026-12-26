@@ -10,7 +10,7 @@ R = {
 "Owl hole trees": "Thick old white trees with dozens of round owl holes in their trunks. Drifts of white feathers, gnarled roots and silver leaves.",
 "Chapel of living trees": "A small open chapel whose pillars and pointed arches have grown from living white trees, with a roof of silver leaves. A mossy marble altar and wooden benches.",
 "White root cliff": "A grey cliff with the white roots of the trees above running down it like a frozen waterfall. Silver moss, fallen rocks and small dark hollows.",
-"Great marble angel": "A wide glade with a marble angel as high as a castle, its spread wings reaching over the treetops. White trees, silver grass and ivy on its robe.",
+"Great marble angel": "A wide glade with a marble angel as high as a castle, its spread wings reaching over the treetops. White trees, silver grass and birds' nests in the folds of its robe.",
 "Oldest silver tree": "One colossal tree of shining silver, its trunk as wide as a castle, marble angels standing in rows between its roots. Low silver branches and drifts of fallen leaves.",
 }
 C = {

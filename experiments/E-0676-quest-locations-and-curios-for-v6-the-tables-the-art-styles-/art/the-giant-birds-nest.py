@@ -21,10 +21,10 @@ C = {
 "Giant bird's feather": ("A giant shining blue feather standing upright, its thick quill stuck in a cracked rock.", "Only the rock is left, with a wide crack in its top.", 2.1),
 "Carried-off wagon": ("A merchant's wooden wagon without wheels, deep claw marks on its sides, still piled high with flour sacks, hams and jars.", "The wagon without wheels is empty except for one burst sack of flour.", 1.3),
 "Heap of shiny things": ("A heap of tin pots, spoons and broken mirrors, with one golden goblet full of rubies shining among them.", "Only tin pots, spoons and broken mirrors are left in the heap.", .6),
-"Heap of down feathers": ("A high, wide heap of soft white down feathers, like an enormous fluffy bed.", "The heap of down is pressed flat, with a hollow in it for every sleeper.", 1.0),
+"Heap of down feathers": ("A high, wide heap of soft white down feathers, like an enormous fluffy bed.", "The heap of down is pressed flat, with a few deep hollows in it.", 1.0),
 "Cage on a stick": ("A huge wooden cage, its front propped up on one thin stick. Right under it a giant bird busily pecks corn.", "The wooden cage has come down, and the giant bird glares out between its bars.", 1.9),
 "Lightning bird": ("A dark blue bird as big as a horse, all its feathers on end, bolts of lightning shooting out of them.", "The blue bird sits there with smooth feathers and closed eyes, without a single spark.", 1.4),
-"Whistling marmot": ("A marmot as big as a dog, standing on its hind legs on a flat rock and whistling with puffed cheeks, one paw pointing.", "It sits on the rock with a red scarf tied around its snout, deeply offended.", 1.1),
+"Whistling marmot": ("A marmot as big as a dog, standing on its hind legs on a flat rock and whistling with puffed cheeks, one paw pointing.", "The marmot sits on the flat rock with a red scarf tied around its snout, deeply offended.", 1.1),
 "Giant bird's flea": ("A brown flea as big as a dog in mid-jump, stabbing forward with its long sharp trunk.", "The giant flea lies flat on its belly with all six legs stretched out, quite worn out.", .8),
 "Giant empty eggshell": ("The empty, speckled blue shell of a giant egg, jammed tight between two rocks.", "A hole as big as a door leads right through the giant shell between the two rocks, a few broken pieces beside it.", 2.1),
 }

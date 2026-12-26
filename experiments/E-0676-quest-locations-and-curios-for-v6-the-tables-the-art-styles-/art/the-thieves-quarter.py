@@ -1,17 +1,17 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Canal bridge": "A dirty green canal between tall leaning houses, with a crooked stone bridge and a few moored boats. Mossy steps, iron rings and dripping pipes.",
-"Back alley": "A narrow alley between high brick walls, with rubbish bins, iron ladders and one dim lamp over a crooked back door. Barred windows and broken crates.",
+"Canal bridge": "A dirty green canal between tall leaning houses, with a crooked stone bridge and a few moored boats. Worn steps, iron rings and dripping pipes.",
+"Back alley": "A narrow alley between high brick walls, with rubbish bins, iron ladders and one dim lamp over a crooked back door. Barred windows and dripping gutters.",
 "Slum yard": "A muddy yard walled in by shacks made of old doors and boards, stacked three high, with washing lines across. Rickety ladders, tin chimneys and rain barrels.",
 "Night market": "A covered brick passage lined with small wooden stalls under hooded red lamps, selling keys, daggers, wigs and watches. Dark curtains and iron-bound boxes.",
 "Gambling cellar": ("A low smoky brick cellar with green card tables, a big painted wheel of fortune and three trapdoors along the back wall. Stacks of coins and overturned chairs.", "low lamps over the tables"),
-"Dead-end court": "A small court closed in by blank brick walls, where one piece of the wall stands open as a secret door. Ivy, a dry drain and broken barrels.",
-"Sewer harbour": ("A big round brick sewer with a slow green stream along its back, where thieves' flat boats lie tied up. Iron gratings, moss and heaps of sacks.", "a row of lamps above the boats"),
+"Dead-end court": "A small court closed in by blank brick walls, where one piece of the wall stands open as a secret door. Bricked-up windows, a dry drain and a heap of rags.",
+"Sewer harbour": ("A big round brick sewer with a slow green stream along its back, where thieves' flat boats lie tied up. Iron gratings, brick arches and heaps of sacks.", "a row of lamps above the boats"),
 "Thieves' roofs": "A flat roof high above a city, among crooked brick chimneys, skylights and ropes stretched from house to house. Plank bridges, weathercocks and slate gables.",
 "Thieves' school": ("A bare classroom whose walls are covered with dozens of doors, locks and windows for practice. Low wooden benches, a table of lockpicks and hanging ropes.", "a lamp on the teacher's desk"),
 "Thieves' den": ("A warm brick cellar with worn sofas, shelves of stolen silver, and coats and purses on a hundred hooks. Velvet cushions and a round stove.", "the fire in the stove"),
 "Thieves' court": ("A vast stone vault under a city, with balconies of scrap wood on every side and a throne built from stolen chairs. Patched banners, ropes and heaps of loot.", "dozens of stolen street lamps"),
-"Broken bank vault": ("A round steel bank vault with hundreds of small drawers torn open, and a giant round door hanging from one hinge. Spilled coins, papers and bent bars.", "thieves' lanterns shining on the steel"),
+"Broken bank vault": ("A round steel bank vault with hundreds of small drawers torn open, and a giant round door hanging from one hinge. Spilled coins, crowbars and bent bars.", "thieves' lanterns shining on the steel"),
 }
 C = {
 "Stolen golden mayor": ("A statue of a stout mayor hidden under a sheet that is too short, its shining golden shoes and the golden tip of its cane showing.", "Only the crumpled sheet is left, in a small heap on the ground.", 1.2),

@@ -2,15 +2,15 @@
 R = {
 "Round garden door": "A high stone garden wall under thick ivy, with a perfectly round doorway and green leaves behind it. Climbing roses, ferns and two mossy stone urns.",
 "Lawn of statues": "A wide, overgrown lawn with dozens of mossy stone statues, kings, dancers and beasts, standing about like guests at a party. Wild flowers and old trees.",
-"Stone face maze": "A narrow maze path between tall, ragged hedges, with a big stone face looking out of the leaves at every corner. Ivy, brambles and mossy stone steps.",
+"Stone face maze": "A narrow maze path between tall, ragged hedges, with a big stone face looking out of the leaves at every corner. Brambles, fallen leaves and worn stone steps.",
 "Fountain court": "A square garden court with three dry fountains in a row, each one a tower of stone fish, shells and moss. Low walls, stone benches and wild hedges.",
 "Long green pool": "A long, straight pool of still green water, with a row of stone maidens pouring from empty jugs. Water lilies, reeds and overgrown hedges.",
 "Old lemon house": ("A long glass house with half its panes gone, its lemon trees grown tall and crooked and out through the roof. Cracked clay tubs, rusty iron ribs and vines.", "daylight through the broken glass roof"),
 "Shell grotto": ("A cool, dim garden cave with walls of white and pink sea shells, and stone water gods sitting in its niches. Trickling water, moss and little basins.", "candles in big sea shells"),
-"Stone dog walk": "A long garden walk with a row of mossy stone dogs along it, from tiny lapdogs up to a hound as high as a house. Clipped old trees and ivy.",
+"Stone dog walk": "A long garden walk with a row of mossy stone dogs along it, from tiny lapdogs up to a hound as high as a house. Clipped old trees and rusty garden lamps.",
 "Gardener's yard": "A yard with a low brick shed, high stacks of clay flowerpots and a row of statues without heads. Rakes, a wheelbarrow and a shelf of new stone heads.",
 "Stone audience": "A small round garden theatre, its curved grass steps filled with rows of mossy stone people who sit and watch. Tall hedges and stone vases.",
-"Middle of the maze": "A round clearing deep in a hedge maze, with a sleeping stone giant sitting among the leaves, the hedges growing over his shoulders. Moss, birds' nests and wild roses.",
+"Middle of the maze": "A round clearing deep in a hedge maze, with a sleeping stone giant sitting among the leaves, the hedges growing over his shoulders. Birds' nests, wild roses and snails.",
 "Ivy summer palace": "A white summer palace sinking under green ivy, winged stone beasts crouching along the whole edge of its roof. Tall broken windows, columns and stone urns.",
 }
 C = {

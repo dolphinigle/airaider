@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Dry hill path": "A stony path climbing over bare yellow hills to a grey brick wall that runs from ridge to ridge. Dry thorn bushes, cracked rocks and far-off watchtowers.",
-"Arched wall gate": "A huge arched gateway in a great grey brick wall, with a red wooden guard house with curved roofs on top. Iron-studded doors, stone lions and yellow banners.",
+"Arched wall gate": "A huge arched gateway in a great grey brick wall, with a red wooden guard house with curved roofs on top. Iron-studded doors, heavy chains and yellow banners.",
 "Stairs inside the wall": "A steep, narrow stairway climbing between two high grey brick walls, only a strip of sky above. Worn steps, small arrow slits and iron rings for torches.",
 "Endless wall top": "The broad brick road on top of a great wall, running on over hill after hill, with a watchtower on each. Notched battlements, stacked stone balls and flagpoles.",
 "Crumbled stretch": "A part of a great brick wall that has fallen in, with thorn bushes and yellow grass growing in the wide gap. Heaps of grey rubble and a broken watchtower.",

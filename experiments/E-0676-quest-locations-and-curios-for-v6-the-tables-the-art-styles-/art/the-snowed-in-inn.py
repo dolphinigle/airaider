@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Snowed-in coach yard": "A wide inn yard where only the roofs and brass lamps of the parked coaches look out of the deep snow. Log stables, icicles and a buried well.",
-"Buried inn front": "A big wooden inn, buried in snow up to its windows, its front door broken in and one lantern still burning. Carved balconies, icicles and snowy mountains.",
+"Buried inn front": "A big wooden inn, buried in snow up to its windows, its front door broken in and one lantern still burning. Carved balconies, painted shutters and snowy mountains.",
 "Inn reception": ("A small wood-panelled entrance hall with a wall of brass room keys, a row of coat hooks and snow blown up the stairs. A counter, suitcases and antlers.", "a brass lamp on the counter"),
 "Barricaded taproom": ("A log tavern with a long bar and antlers on every beam, its tables and beer barrels piled up before the broken door. Beer mugs, benches and snow in the cracks.", "lanterns on the antlers"),
 "Cold inn kitchen": ("A kitchen with a huge cold iron stove, rows of copper pans and a snowdrift coming in through the window. Frozen hams, icicles and a chopping table.", "a lantern on the chopping table"),

@@ -16,7 +16,7 @@ R = {
 C = {
 "Double-bottomed boat": ("A small wooden rowing boat propped up on two wooden stands, gold coins shining through a crack in its thick bottom.", "The boat stands on its two wooden stands, an open gap in its bottom and nothing inside.", 1.2),
 "Box in a dripstone": ("A fat white dripstone, grown halfway around a small locked iron box.", "The white dripstone has a square, empty hole in its side.", .85),
-"Bright blue man": ("A muscular man in bathing trunks, dyed bright blue from head to foot, sitting on a stone and looking sadly at his arms.", "He stands there as blue as before and shows off his muscles with a proud grin.", None),
+"Bright blue man": ("A muscular man in bathing trunks, dyed bright blue from head to foot, sitting on a stone and looking sadly at his arms.", "He stands there, still bright blue from head to foot, and shows off his muscles with a proud grin.", None),
 "Smuggler with coconuts": ("A catfolk man kneeling between two rows of hollow coconuts. He fills one with white pearls, a pot of glue and a brush beside him.", "He kneels there, both hands glued into one coconut and his arms roped to his sides, looking miserable.", None),
 "Violet coral fan": ("A big violet coral shaped like an open peacock's tail on a wet rock, its edge glowing.", "Only the wet rock with a short violet stump is left.", 1.5),
 "Bales with cork floats": ("Three waterproof bales tied to big round cork floats, red silk looking out of a tear in one of them.", "Only the empty, flat waterproof covers and the cork floats are left.", .9),

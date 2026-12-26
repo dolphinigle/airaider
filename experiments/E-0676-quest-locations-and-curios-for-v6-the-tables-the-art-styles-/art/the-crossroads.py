@@ -8,7 +8,7 @@ R = {
 "Inn taproom": ("A low brown wooden taproom with an inkpot and a pen on every table, and signed papers pinned all over the beams. Beer barrels, stools and a stone hearth.", "the embers in the hearth"),
 "Inn attic of boots": ("A long attic under a sloping plank roof, with twelve neatly made beds and an empty pair of boots before each one. Travel bags, cobwebs and coat hooks.", "a candle beside every bed"),
 "Graveyard of hats": "A small graveyard with leaning wooden crosses and a hat on every cross, from straw hats to golden crowns. A crooked fence, thistles and a dead bush.",
-"Boarded-up chapel": "A little white wooden chapel with planks nailed over its door and windows, and a rusty bell in its crooked tower. Peeling paint, dry weeds and a broken fence.",
+"Boarded-up chapel": "A little white wooden chapel with planks nailed over its door and windows, and a rusty bell in its crooked tower. Peeling paint, dry weeds and worn wooden steps.",
 "Hangman's cottage": ("A cosy little cottage with flowered curtains, coils of rope on every shelf and a knitted cover over an axe. An armchair, a teapot and a black hood on a hook.", "the fire in a small stove"),
 "Gallows hill": "A bare hill under a colossal dead tree, with old ropes swinging from every one of its hundred branches. Twisted roots, thorns and broken wooden ladders.",
 "Old crossroads": "Four dusty roads meeting on a bare plain at a wooden signpost as high as a tower, black candles burning in a ring around it. Melted wax, old wheel ruts and milestones.",

@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Treasure hunters' tents": "A camp of striped tents, ropes and ladders in the desert sand, in front of a bronze foot as high as a house. Shovels, crates and water barrels.",
+"Treasure hunters' tents": "A camp of striped tents, ropes and ladders in the desert sand, in front of a bronze foot as high as a house. Shovels, camel saddles and water skins.",
 "Bronze knee": "High golden sand dunes with one giant bronze knee sticking out of them like a hill, a long ladder leaning on it. Green stains, rivets and loose ropes.",
 "Trench along the giant": "A deep trench in the sand held open by planks, along a wall of green bronze plates with one small riveted door in it. Buckets, ropes and wooden props.",
 "Hip joint room": ("A round bronze room almost filled by one shining bronze ball as big as a house, resting in its socket. Thick bolts, oil drips and copper pipes.", "old oil lamps on the bolts"),
@@ -26,5 +26,5 @@ C = {
 "Burning mirror": ("A big round bronze mirror on an iron stand, throwing out one white, burning beam of light that leaves a trail of smoke.", "The bronze mirror hangs in its iron stand with its face to the ground, and the beam is gone.", 1.5),
 "Mechanic winding up a guard": ("A grim mechanic in a leather apron turning a big key in the back of a brass machine guard, whose eyes already glow red.", "The brass guard hangs forward with dark eyes and an empty keyhole in its back. The mechanic sits idly beside it.", 1.2),
 "Scrubbing machine": ("A bronze machine as big as a cow, thrusting out three fast spinning brushes of sharp wire, sparks flying.", "The bronze machine stands still, a thick rope wound tightly around all three brushes.", 1.2),
-"Giant bronze hand": ("A giant bronze hand, its fingertips set on the ground and its fingers standing close together like the bars of a fence.", "Two of the fingers lie on the ground, and the gap between the others is wide enough to walk through.", 1.8),
+"Giant bronze hand": ("A giant bronze hand, its fingertips set on the ground and its fingers standing close together like the bars of a fence.", "Two fingers of the giant bronze hand lie on the ground, and the gap between the others is wide enough to walk through.", 1.8),
 }

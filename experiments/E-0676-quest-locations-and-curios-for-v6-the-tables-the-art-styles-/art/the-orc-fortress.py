@@ -10,8 +10,8 @@ R = {
 "Tribute cellar": ("A deep stone cellar with neat heaps of sacks, goose feathers, copper pots and cartwheels. Barrels, wicker baskets and rolled cloth.", "lanterns on iron hooks"),
 "Battering ram shed": "A wide timber shed with a row of battering rams on wheels, their iron heads shaped like boars, bulls and rams. Ropes, spare wheels and grease pots.",
 "War paint room": ("A small plank room splashed with red from floor to roof, with bowls of red paint, big brushes and cracked mirrors. Paint-stained stools and rags.", "fat candles"),
-"Keep of tusks": "A round black stone keep with giant tusks standing around it like a crown and fires on its roof. Iron doors, red banners and heavy chains.",
-"Warchief's black hall": ("A long hall of black logs with a throne of wagon wheels and boar tusks, and a burning trench along its wall. Red banners, captured shields and furs.", "the burning trench"),
+"Keep of tusks": "A round black stone keep with giant tusks standing around it like a crown and fires on its roof. An iron door, arrow slits and stacked firewood.",
+"Warchief's black hall": ("A long hall of black logs with a throne of wagon wheels and boar tusks, and a burning trench along its wall. Captured shields, furs and a long table.", "the burning trench"),
 }
 C = {
 "Tribute jars": ("A wooden shelf with six clay jars heaped with coins, a different little house painted on each.", "The six clay jars lie on their sides on the shelf, all empty.", 1.4),

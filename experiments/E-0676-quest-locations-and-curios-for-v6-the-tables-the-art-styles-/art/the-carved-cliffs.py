@@ -1,15 +1,15 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Gorge mouth": "The mouth of a deep green gorge, two stone monsters as high as towers sitting beside it like guard dogs. Ferns, hanging vines and mossy boulders.",
-"Beasts in the river": "A shallow green river with a long row of carved stone beasts on its far bank, their feet in the water. Water plants, moss and overhanging trees.",
+"Beasts in the river": "A shallow green river with a long row of carved stone beasts on its far bank, their feet in the water. Reeds, stepping stones and overhanging trees.",
 "Rope bridges": "The upper part of a deep green gorge, with rope bridges crossing it from one open stone mouth to the next. Carved teeth, hanging roots and little waterfalls.",
-"Laughing cliff face": "A grey cliff carved into one enormous laughing face, with ferns for eyebrows and small trees in its nostrils. Mossy stone teeth and hanging vines.",
+"Laughing cliff face": "A grey cliff carved into one enormous laughing face, with ferns for eyebrows and small trees in its nostrils. Cracked stone teeth and deep wrinkles.",
 "Unfinished monster": "A giant stone monster that is only half cut out of the cliff, with old ladders and wooden platforms still around it. Ropes, heaps of rubble and young trees.",
 "Doors in the bellies": "A row of fat stone monsters sitting in a rock wall, each with a small wooden door in its belly. Worn steps, clay flowerpots and iron lanterns.",
-"Dragon waterfall": "A waterfall pouring out of the mouth of a stone dragon, high up on a green cliff, into a round pool. Wet ferns, moss and carved stone scales.",
+"Dragon waterfall": "A waterfall pouring out of the mouth of a stone dragon, high up on a green cliff, into a round pool. Carved stone scales, white spray and water lilies.",
 "Monster pillar hall": ("A long, low temple cut into grey rock, its pillars carved as monsters who hold up the roof with both hands. Stone bowls, old carpets and carved wall niches.", "oil lamps in the wall niches"),
-"Crack of claws": "A crack between two dark rock walls, so narrow that the giant carved claws on both sides nearly touch overhead. Roots, ferns and dripping moss.",
-"Vine curtain": "A rock wall behind a thick curtain of hanging vines, carved stone eyes and teeth showing between the leaves. White orchids and mossy boulders.",
+"Crack of claws": "A crack between two dark rock walls, so narrow that the giant carved claws on both sides nearly touch overhead. Bent roots, trickling water and loose stones.",
+"Vine curtain": "A rock wall behind a thick curtain of hanging vines, carved stone eyes and teeth showing between the leaves. White orchids and broken stone claws.",
 "Wall of a thousand monsters": "A curved cliff covered from bottom to top with a thousand small carved stone monsters, a candle burning in every mouth. Dripping wax and tufts of fern.",
 "Great winged monster": ("A huge temple cave with a winged stone monster as high as a cathedral sitting in it. Black rock pillars, giant claws and bronze offering bowls.", "fires in the bronze bowls"),
 }

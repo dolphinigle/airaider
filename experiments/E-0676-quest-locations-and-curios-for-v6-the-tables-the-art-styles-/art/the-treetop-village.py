@@ -24,7 +24,7 @@ C = {
 "Round nest bed": ("A round bed like a big bird's nest on four wooden legs, full of soft pillows and blankets.", "The pillows in the nest bed are pressed flat, and the blankets hang over its edge.", .9),
 "Geese at the arrows": ("Two angry, half-plucked geese at a barrel of arrows, pulling their own white feathers back out. Half of the arrows are already bare.", "The geese sit there proudly in all their feathers, beside a heap of bare arrows.", .9),
 "Tree of giant chestnuts": ("A leaning chestnut tree, green spiky fruits as big as pumpkins crashing down from its branches.", "The tree is bare of fruit, and the spiky shells lie burst open around it.", 2.3),
-"Elf with string telephone": ("An elf man in leaf-green leather on a stool, shouting into a wooden cup. A tight string runs from the cup over a tall post.", "The cut string hangs down from the post, the silent cup in his lap.", 1.3),
+"Elf with string telephone": ("An elf man in leaf-green leather on a stool, shouting into a wooden cup. A tight string runs from the cup over a tall post.", "The elf man sits with the silent cup in his lap, the cut string hanging down from the post.", 1.3),
 "Elf duellist": ("An elf woman in green silk, lunging forward and slashing with a thin, flashing sword, a challenging smile on her lips.", "She bows low with a small smile, her sword in its sheath.", None),
 "Fallen rope bridge": ("A fallen rope bridge caught between two wooden posts, a high wall of knotted ropes and broken planks.", "The ropes and planks lie in two heaps beside the posts, the gap between them wide open.", 1.8),
 }

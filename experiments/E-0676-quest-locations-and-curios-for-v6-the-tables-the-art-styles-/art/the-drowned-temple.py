@@ -25,6 +25,6 @@ C = {
 "Idol with lightning eyes": ("A grinning stone shark idol, blue lightning streaming from its eyes into six spears on a rack in front of it, which glow with its power.", "The stone idol's eyes are black and empty. The six spears in their rack are dull and cracked.", 1.4),
 "Stabbing tridents": ("Five bronze tridents in a row, stabbing up out of the ground by turns, some high, some only half out.", "The five bronze tridents stand still in one bundle, an iron band tight around them.", 1.3),
 "Priest calling a water spirit": ("A merfolk man in a priest's robe, his arms raised beside a stone basin. A giant water monster with angry eyes already rises out of it.", "He stands there with his mouth shut, the water in the basin flat and still.", 1.9),
-"Marble mermaid": ("A mermaid of white marble come to life on a stone block, angry, swinging her heavy stone tail in a wide sweep.", "She sits quite still with her chin on her hand, her tail curled around the stone block.", 1.6),
+"Marble mermaid": ("A mermaid of white marble come to life on a stone block, angry, swinging her heavy stone tail in a wide sweep.", "The marble mermaid sits quite still with her chin on her hand, her tail curled around the stone block.", 1.6),
 "Doorway full of coral": ("A marble doorway overgrown with thick pink coral, until only a hole for a cat is left.", "The marble doorway is wide open, with only a thin edge of pink coral left around it.", 2.0),
 }

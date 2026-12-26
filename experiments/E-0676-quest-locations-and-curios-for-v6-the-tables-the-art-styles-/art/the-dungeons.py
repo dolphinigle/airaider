@@ -5,7 +5,7 @@ R = {
 "Key room": ("A small round stone room, its walls covered with thousands of iron and brass keys on hooks, from tiny ones to keys like swords. A stool and a worn table.", "one oil lamp on the table"),
 "Treadwheel hall": ("A high stone vault with a wooden treadwheel as big as a house. Dripping water pipes, iron cogs and hanging chains.", "coals glowing in iron baskets"),
 "Visiting room": ("A plain stone room cut in two by iron bars from wall to wall, a row of little wooden stools on each side. A heavy door and peeling whitewash.", "a caged lamp on the ceiling"),
-"Ball and chain store": ("A dusty stone storeroom with hundreds of iron balls on chains, lined up on long wooden shelves by size like loaves of bread. Shackles on hooks and a handcart.", "a lantern on a shelf"),
+"Ball and chain store": ("A dusty stone storeroom with hundreds of iron balls on chains, lined up on long wooden shelves by size like loaves of bread. Heaps of loose chain and a handcart.", "a lantern on a shelf"),
 "Rope workshop": ("A very long brick vault where wooden cranks twist hundreds of thin cords together into one rope as thick as a tree trunk. Bales of hemp and big wooden wheels.", "oil lamps on iron hooks"),
 "Standing cells": ("A curved stone wall with three floors of narrow barred niches, each just big enough for one person. Iron ladders, padlocks and hanging chains.", "coals glowing in hanging iron bowls"),
 "Coal cellar": ("A black brick cellar with hills of coal up to its roof and a big iron furnace. Shovels, wheelbarrows and a coal chute.", "the glowing iron furnace"),

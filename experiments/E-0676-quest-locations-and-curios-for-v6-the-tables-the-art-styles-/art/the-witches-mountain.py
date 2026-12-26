@@ -25,6 +25,6 @@ C = {
 "Tub of green face cream": ("An open wooden tub of thick green cream with herbs in it, a wooden spoon, and a plate of cucumber slices.", "The wooden tub is scraped clean, and only cucumber peel is left on the plate.", .8),
 "Guard turned into a toad": ("A fat red toad with little devil's horns, sitting helplessly in the huge empty armour of a devil guard, a big axe beside it.", "The horned helmet is clapped down over the toad with a stone on top, only two webbed feet looking out from under it.", .9),
 "Goat-legged fiddler": ("A red devil with horns and goat's legs, fiddling wildly on a rock, while skeletons with rusty swords climb out of the earth around him.", "He leans back on his rock with closed eyes, the fiddle and bow on his knees, only heaps of old bones around him.", None),
-"Winged monkey": ("A snarling grey monkey with bat wings and a tiny pointed hat, flapping in the air and hurling heavy stones.", "It sits there with folded wings and empty paws, and the stone lies on the ground.", 1.5),
+"Winged monkey": ("A snarling grey monkey with bat wings and a tiny pointed hat, flapping in the air and hurling heavy stones.", "The grey monkey sits there with folded wings and empty paws, a heavy stone on the ground.", 1.5),
 "Witch at the gate": ("A closed gate of twisted black thorns between two rocks. An old witch in a pointed hat sits on a stool before it and holds up one hand to forbid the way.", "The gate of thorns stands wide open between its rocks, and the old witch waves with a grin.", 2.0),
 }

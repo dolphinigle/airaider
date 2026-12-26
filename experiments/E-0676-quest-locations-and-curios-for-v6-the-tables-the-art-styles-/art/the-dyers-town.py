@@ -8,13 +8,13 @@ R = {
 "Town tailor's shop": ("A tall, narrow wooden shop with cloth rolls in every colour up to the ceiling, a long mirror and a cutting table. Dressmaker's dummies and boxes of buttons.", "brass lamps over the cutting table"),
 "Long loom hall": ("A long hall with white walls and a row of high wooden looms, a half-finished cloth in another colour on each one. Baskets of bright yarn.", "a lamp on every loom"),
 "Blue dye cellar": ("A vaulted brick cellar with rows of open wooden barrels full of blue dye. Walls, pillars and beams have all turned deep blue. Paddles, buckets and dripping cloths.", "yellow lanterns on the pillars"),
-"Red fountain square": "A small square of white houses with flowered balconies on all sides, a carved stone fountain running bright red with dye. Red-stained steps and pigeonholed walls.",
+"Red fountain square": "A small square of white houses with flowered balconies on all sides, a carved stone fountain running bright red with dye. Red-stained steps and clay flower pots.",
 "Yellow cloth roofs": "Flat clay roofs high above a town with a forest of wooden poles, bright yellow cloths drying on all of them. Low walls, ladders and clay jars.",
 "Giant festival cloth": "A steep town square under one enormous patterned cloth in red, gold and blue, as big as ten houses, hanging down over all the balconies. Garlands and coloured lamps.",
 "Hall of seven vats": ("A high round stone hall with seven giant wooden dye vats in the colours of the rainbow, fed by big stone cat heads. Wooden walkways, ropes and dripping cloths.", "fires under the seven vats"),
 }
 C = {
-"King without clothes": ("A plump, proud king in nothing but his golden crown and spotted underpants, admiring himself in a tall mirror. A fat purse lies on a stool beside him.", "He bows happily to himself in the mirror, and the stool beside him is empty.", 1.2),
+"King without clothes": ("A proud king in nothing but his golden crown and spotted underpants, admiring himself in a tall mirror. A fat purse lies on a stool beside him.", "He bows happily to himself in the mirror, and the stool beside him is empty.", 1.2),
 "Box in red dye": ("A low wooden tub of dark red dye, the top of a small iron-bound box just showing above the surface.", "The wooden tub is empty, its inside stained dark red.", .5),
 "Strong washerwoman": ("A tall woman with mighty arms, sunk up to her chest in a mountain of wet, coloured washing and stretching out one hand for help.", "She stands before the washing with a big grin, flexing one arm, a wet sock on her head.", 1.2),
 "Vain cloth thief": ("A dragonkin man posing proudly with a stolen violet cloth as a cloak, a heap of other fine cloths at his feet.", "He stands wrapped in the violet cloth from his neck to his ankles, roped around, his hands tied inside it, with an offended face.", None),

@@ -25,6 +25,6 @@ C = {
 "Fishmonger with frozen cod": ("A burly man in a fishmonger's apron, beating a merfolk man in guard's armour over the head with a frozen cod. The guard's trident is already broken.", "The fishmonger stands there grinning, a cod in each fist, one boot on the flattened guard.", None),
 "Tipping shelf": ("A tall wooden shelf leaning forward, crammed with iron anchors, chains and heavy lamps, which come crashing down from it.", "The tall shelf stands straight, held by two strong beams, its anchors and chains lying still.", 2.1),
 "Spy with a false moustache": ("A merfolk woman in a long coat, a hat and a false moustache, holding a burning match to the fuse of a big red signal rocket.", "She looks up and whistles innocently, the rocket under her arm, a burnt match in her hand and her moustache hanging down on one side.", None),
-"Guard shark on a chain": ("A grey shark on four short legs, leaping forward on its iron chain with wide open jaws.", "It lies there with a stick between its teeth and wags its tail fin.", 1.0),
+"Guard shark on a chain": ("A grey shark on four short legs, leaping forward on its iron chain with wide open jaws.", "The grey shark lies there with a stick between its teeth and wags its tail fin.", 1.0),
 "Giant pufferfish": ("A yellow pufferfish blown up as big as a hay wagon, stuck tight between two wooden mooring posts with all its spines out.", "A small flat yellow fish sits beside one of the two posts and blinks. The way between them is free.", 1.9),
 }

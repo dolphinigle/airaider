@@ -1,16 +1,16 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
-"Avenue of silver trees": "A wide avenue of tall silver-barked trees, leading to a palace whose towers are living trees. White flowers, carved stone bowls and mossy roots.",
+"Avenue of silver trees": "A wide avenue of tall silver-barked trees, leading to a palace whose towers are living trees. Bluebells, carved stone bowls and mossy roots.",
 "Living palace gate": "A palace gate grown out of two giant living trees, with white flowers along its arch and lamps in its branches. Woven branch doors and curling roots.",
 "Moss courtyard": "A round courtyard of bright green moss, with stairs of living branches winding up the giant trunks around it. Small balconies, white blossom and a root fountain.",
-"Long branch hall": ("A long, high hall between two rows of living trees, their branches crossing overhead like the ribs of a church. Leaf-green banners, root benches and white flowers.", "glass lamps hanging in the branches"),
+"Long branch hall": ("A long, high hall between two rows of living trees, their branches crossing overhead like the ribs of a church. Leaf-green banners, root benches and carved wooden screens.", "glass lamps hanging in the branches"),
 "Green leaf gallery": ("A narrow gallery whose windows are giant thin green leaves. Slender living pillars, carved wooden panels and little moss seats.", "soft green light through the leaf windows"),
 "Kitchen in the roots": ("A low, warm earth kitchen between thick roots, with copper pots hanging from them and a round clay hearth. Baskets of mushrooms, clay jars and wooden bowls.", "the fire in the clay hearth"),
 "Leaf dress room": ("A round dressing room where dresses of leaves and petals grow on the living branches along its wall. A carved stool, little combs and garlands.", "glowing white flowers"),
 "Garden of growing bows": "A walled garden with rows of low trees whose branches grow in the shape of bows. Wooden props, balls of string and climbing ivy.",
 "Root cells": ("A dark earth cellar with a row of small prison cells, whose bars are living roots. Beds of straw, wooden bowls and pale mushrooms.", "one green lamp on a root"),
 "Crown terrace": "An open wooden terrace on the highest branches of a tree palace, with carved railings and white blossom around it. Little tree towers and a sea of leaves.",
-"Tree throne room": ("A great domed hall where two giant living trees grow together into a high throne with a crown of branches. Mossy roots, leaf banners and white blossom.", "hundreds of small lamps in the branches"),
+"Tree throne room": ("A great domed hall where two giant living trees grow together into a high throne with a crown of branches. Mossy roots, leaf banners and polished wooden steps.", "hundreds of small lamps in the branches"),
 "Golden sap chamber": ("A round room in the heart of an ancient tree, with golden sap glowing in its dark red walls and filling a deep well. Rippled wood and amber drops.", "the glowing golden sap"),
 }
 C = {

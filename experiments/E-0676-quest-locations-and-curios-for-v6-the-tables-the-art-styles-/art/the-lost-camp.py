@@ -2,14 +2,14 @@
 R = {
 "Sledge trail": "A wide white snowfield between dark rocky mountains, with a line of broken wooden sledges and leaning red flags. Snowed-in crates and torn ropes.",
 "Blue ice towers": "A crowd of blue ice towers as high as houses, leaning against each other. Deep cracks, sharp icicles and fresh snow on their tops.",
-"Glacier crevasse": "A deep blue crack in a glacier, with a rope ladder down its side and a whole wooden sledge stuck between its walls. Icicles, iron ice hooks and hanging snow.",
+"Glacier crevasse": "A deep blue crack in a glacier, with a rope ladder down its side and a whole wooden sledge stuck between its walls. Iron ice hooks and hanging snow.",
 "Ski graves": "A quiet white slope with rows of low snow mounds, each one marked with a pair of crossed wooden skis. Fur caps on the skis and a few dark pines.",
 "Abandoned camp": "A ring of big fur tents half buried in snow, with torn flaps and stiff frozen ropes. A dead campfire, tin pots and split crates.",
 "Sledge dogs' huts": "A row of small round snow huts for sledge dogs, with chains, bowls and leather harnesses on wooden posts. Gnawed bones and an upturned sledge.",
 "Frozen lodge front": "A long log lodge half swallowed by a glacier, thick blue ice pushing in at one end and out through its windows. Icicles on the eaves, stacked firewood and old skis.",
 "Frosty bunk room": ("A low log room with two rows of wooden bunks, white frost on every blanket and a neat line of boots below. An iron stove, hanging fur coats and snowshoes.", "a small oil lamp on a hook"),
 "Explorers' map room": ("A snug timber room with maps pinned all over its walls and a globe as big as a cart wheel. Brass telescopes and compasses, a drawing table and fur rugs.", "brass oil lamps"),
-"Blue ice tunnel": ("A round tunnel dug through clear blue ice, held up by skis and sledge boards, with a rope along its wall. Ice axes, icicles and frozen bubbles.", "small lanterns on the rope"),
+"Blue ice tunnel": ("A round tunnel dug through clear blue ice, held up by skis and sledge boards, with a rope along its wall. Ice axes and frozen bubbles.", "small lanterns on the rope"),
 "Lodge hall": ("A high log hall with a long table laid with tin plates, a snowdrift coming in through a hole in its roof. Reindeer antlers, wooden benches and a cold stone hearth.", "lanterns on the long table"),
 "Frozen expedition": ("A vast cave of blue ice with a whole camp frozen inside its walls, with all its fur tents, sledges and red flags. Huge icicles and fallen blocks of ice.", "lanterns glowing inside the ice"),
 }

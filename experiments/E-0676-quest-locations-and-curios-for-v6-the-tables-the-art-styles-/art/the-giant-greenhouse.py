@@ -24,7 +24,7 @@ C = {
 "Orange press": ("A tall brass fruit press with a long crank, a full basket of oranges and a row of glasses beside it.", "The basket and the glasses are empty. A heap of squeezed orange halves lies beside the brass press.", 1.3),
 "Monsters on plant food": ("Three plant monsters in clay pots, swelling with muscles and sucking glowing green juice out of one big bottle through glass tubes.", "The big bottle is dark. The three monsters hang withered and tiny over the edges of their pots.", 1.6),
 "Sleeping-gas flower": ("A fat violet flower as tall as a person, breathing out thick pink clouds. A row of birds lies fast asleep below it.", "The petals of the violet flower are tied shut with rope. The birds below it are awake.", 1.2),
-"Mandrake in a jar": ("A wrinkled old man made of brown root, with leaves for hair, sitting in an open glass jar and drawing a deep breath to scream.", "The lid is tight on the glass jar, and he screams in it without a sound.", .7),
+"Mandrake in a jar": ("A wrinkled old man made of brown root, with leaves for hair, sitting in an open glass jar and drawing a deep breath to scream.", "The lid is tight on the glass jar, and the old root man screams in it without a sound.", .7),
 "Bush with garden shears": ("A thick green bush with two branches like arms, snapping wildly with a pair of sharp garden shears in each.", "Both pairs of shears lie on the ground, and the green bush lets its branches hang.", 1.3),
 "Door held by roots": ("A tall glass double door in an iron frame, a thick brown root wound through both handles like a chain.", "Both glass doors stand wide open in their iron frame, pieces of the root lying before them.", 2.1),
 }

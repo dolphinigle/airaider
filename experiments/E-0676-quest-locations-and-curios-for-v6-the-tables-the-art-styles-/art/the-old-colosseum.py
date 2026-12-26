@@ -2,16 +2,16 @@
 R = {
 "Broken outer arches": "A giant curved wall of weathered stone arches, three floors high, a third of it fallen and red flags in the gaps. Toppled columns, ivy and rubble.",
 "Grill stalls in arches": "A row of old stone arches turned into food stalls, with smoking iron grills, red awnings and heaps of clean bones. Hanging sausages and beer barrels.",
-"Highest stone seats": "The topmost rows of cracked stone seats, furs and beer barrels on them, high above a ruined city. Red flags, broken columns and dropped mugs.",
+"Highest stone seats": "The topmost rows of cracked stone seats, furs and beer barrels on them, high above a ruined city. Gnawed bones, dropped mugs and dry weeds.",
 "Cage cellar": ("A low brick cellar full of rusty iron cages, sand trickling down in thin streams through the planks above. Chains, straw and water bowls.", "a few smoky torches"),
 "Ramp to the sand": ("A steep, vaulted stone ramp leading up to a big wooden trapdoor. Iron rings, old spears in racks and scratched walls.", "bright light around the trapdoor's edges"),
 "Spiked fighting pit": "A deep round pit with walls of spiked logs, a ring of torches along its top edge. Claw marks, broken spears and an iron gate.",
 "Old sea battle pool": "A flooded stone hall under broken vaults, two half-sunken old wooden warships in green water. Marble columns, water weeds and floating planks.",
 "Chapel of red hands": ("A narrow, dark stone vault covered with red hand prints, around a battered marble statue of a war god. Old helmets, broken swords and dripping wax.", "rows of candles around the statue"),
-"Emperors in orc helmets": "A ruined marble staircase lined with statues of emperors, a rusty orc helmet pushed onto every head. Weeds, broken railings and a red flag.",
+"Emperors in orc helmets": "A ruined marble staircase lined with statues of emperors, a rusty orc helmet pushed onto every head. Weeds and broken marble railings.",
 "Red sand store": ("A vaulted stone store with high hills of red and yellow sand, shovels and wheelbarrows leaning on them. Wooden sieves and buckets on ropes.", "lanterns on the pillars"),
 "Orcs' arena": "An old arena ringed with spiked logs and burning iron baskets, below high rows of broken stone seats. Red banners, iron gates and torn awnings.",
-"Emperor's broken seat": "A half-round marble balcony with a cracked golden throne, mended with tusks and hides, under a torn purple sail. Fallen eagles of bronze and beer barrels.",
+"Emperor's broken seat": "A half-round marble balcony with a cracked golden throne, mended with tusks and hides, under a torn purple sail. Fallen bronze eagles and heaps of furs.",
 }
 C = {
 "Sieve of arena sand": ("A big wooden sieve on legs over a heap of red sand, many gold coins shining in it.", "The wooden sieve is empty, the heap of sand under it smooth.", 1.0),

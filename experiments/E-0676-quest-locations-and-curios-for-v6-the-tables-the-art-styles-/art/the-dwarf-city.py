@@ -5,7 +5,7 @@ R = {
 "Old dwarf tavern": ("A low, snug tavern cut into the rock, with stone benches, and huge beer barrels built into its back wall. Tin mugs, a round hearth and carved beams.", "the fire in the round hearth"),
 "Chasm of bridges": ("A bottomless rocky chasm, crossed by many narrow stone bridges, one high above the other. Square towers, carved railings and drifting mist.", "small blue lamps along the bridges"),
 "Mushroom terraces": ("A cave of stone terraces like stairs for giants, planted with pale mushrooms, under one far hole in the roof. Little water channels, ladders and baskets.", "the pale glow of the mushrooms"),
-"Mine lift shaft": ("A square shaft in the rock with an iron lift cage hanging in it, on chains as thick as a leg. Big winding wheels, ore carts and wooden props.", "miners' lamps on the walls"),
+"Mine lift shaft": ("A square shaft in the rock with an iron lift cage hanging in it, on chains as thick as a leg. Big winding wheels, iron buckets and wooden props.", "miners' lamps on the walls"),
 "Glittering gem tunnel": ("A low mine tunnel held up by wooden beams, with rails along its wall and red and green gems glittering in the rock. Pickaxes and an ore cart.", "a miner's lamp on a beam"),
 "Lever and gear room": ("A cramped room whose back wall is one mass of iron gears, with a long row of levers in front of them. Oil cans, chains and brass dials.", "a red lamp above the levers"),
 "Cold forge hall": ("A hall of sooty black stone with a long row of cold forges, each with leather bellows as big as a boat. Anvils, tongs and unfinished axes.", "blue crystal lamps on iron chains"),

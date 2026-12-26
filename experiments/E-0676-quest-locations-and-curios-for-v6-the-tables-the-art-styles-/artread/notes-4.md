@@ -1,0 +1,233 @@
+# Notes 4: the rows mended
+
+- **the-egg-beach, Man sitting on egg** (fault 3)
+  - old: He stands beside the egg and stretches his back. The clawed leg hangs out of the shell, limp and still.
+  - new: The pale man with feelers stands beside the giant egg and stretches his back. The clawed leg hangs out of the shell, limp and still.
+- **the-great-hive, Hive doorway** (fault 6)
+  - old: A gigantic round doorway in a wall of golden beeswax, with a wide landing ledge above an endless sea of clouds. Wax pillars, golden drops of honey and patterns of six-sided cells.
+  - new: A gigantic round doorway in a wall of golden beeswax, with a wide landing ledge above an endless sea of clouds. Golden drops of honey and patterns of six-sided cells.
+- **the-great-hive, Pollen hills** (fault 6)
+  - old: A bright high hall under a golden wax roof, with soft hills of yellow and orange pollen like dunes. Wax pillars, and woven baskets full of pollen.
+  - new: A bright high hall under a golden wax roof, with soft hills of yellow and orange pollen like dunes. Long wooden rakes and woven baskets full of pollen.
+- **the-great-hive, Queen bee's hall** (fault 6)
+  - old: A splendid golden hall of honeycomb, with a huge white wax throne on a heap of flowers between tall fountains of honey. Wax pillars with garlands of roses.
+  - new: A splendid golden hall of honeycomb, with a huge white wax throne on a heap of flowers between tall fountains of honey. Curtains of thin wax threads and silver honey bowls.
+- **the-great-hive, Bee on guard** (fault 3)
+  - old: It stands politely aside, its sting pulled in and one leg raised in a greeting.
+  - new: The big bee stands politely aside, its sting pulled in and one leg raised in a greeting.
+- **the-locust-village, Road of bare trees** (fault 5)
+  - old: A village road between two rows of leafless, gnawed trees, with drifts of dead brown locusts along the wooden fences. Broken gates, a milestone and an abandoned hay cart.
+  - new: A village road between two rows of leafless, gnawed trees, with drifts of dead brown locusts along the wooden fences. Broken gates, a stone trough and an abandoned hay cart.
+- **the-locust-village, Locusts' feeding hill** (fault 6)
+  - old: A bare hill with a mountain of chewed wood piled up on its top: carts, doors, fences and church benches. Dead gnawed trees and drifts of dead locusts.
+  - new: A bare hill with a mountain of chewed wood piled up on its top: carts, doors, fences and church benches. Gnawed tree stumps, loose wheels and heaps of splinters.
+- **the-locust-village, Empty granary** (fault 6)
+  - old: A high wooden granary with its grain bins all empty, thin sunbeams falling through hundreds of small holes in the planks. Ladders, wooden shovels and chewed sacks.
+  - new: A high wooden granary with its grain bins all empty, thin sunbeams falling through hundreds of small holes in the planks. A wooden grain chute, shovels and chewed sacks.
+- **the-locust-village, Pickle cellar** (fault 6)
+  - old: A low stone cellar with wooden shelves full of pickle jars, the cracks of its hatch stuffed with rags. Clay crocks, a short ladder and small barrels.
+  - new: A low stone cellar with wooden shelves full of pickle jars, the cracks of its hatch stuffed with rags. Clay crocks, a wooden stool and small barrels.
+- **the-locust-village, Fiddling grasshopper** (fault 3)
+  - old: It goes on fiddling with shiny, slippery legs and looks puzzled. The locusts are gone.
+  - new: The green grasshopper goes on fiddling with shiny, slippery legs and looks puzzled. The locusts are gone.
+- **the-moth-temple, Hall of hanging lamps** (fault 6)
+  - old: A very high, dark stone hall with bright brass lamps hanging down on long chains, one above another. Slender grey pillars, stone benches and carved moths.
+  - new: A very high, dark stone hall with bright brass lamps hanging down on long chains, one above another. Narrow stone balconies, iron hooks and carved moths.
+- **the-moth-temple, Cocoon gallery** (fault 6)
+  - old: A long gallery of grey stone with brown cocoons as big as barrels standing in arched niches, two rows high. Carved pillars, dusty cobwebs and little stone steps.
+  - new: A long gallery of grey stone with brown cocoons as big as barrels standing in arched niches, two rows high. Dusty cobwebs, loose silk threads and little stone steps.
+- **the-moth-temple, Great lamp dome** (fault 6)
+  - old: A vast dark dome of grey stone with one brass lamp as big as a house shining in its middle, rings of dusty stone benches below it. Heavy chains and tall pillars.
+  - new: A vast dark dome of grey stone with one brass lamp as big as a house shining in its middle, rings of dusty stone benches below it. Heavy chains, narrow stairs and a rim of carved moths.
+- **the-moth-temple, Falling oil lamps** (fault 3)
+  - old: The other lamps hang still in the long wooden frame, each tied tight with white thread.
+  - new: The last oil lamps hang still in the long wooden frame, each tied tight with white thread.
+- **the-moth-temple, Bloodsucking moth** (fault 3)
+  - old: It sits there sleepily with folded wings, its trunk rolled up like a snail shell.
+  - new: The dark red moth sits there sleepily with folded wings, its trunk rolled up like a snail shell.
+- **the-sandworm-desert, Worm-tracked dunes** (fault 6)
+  - old: Great dunes of red sand, with the tracks of giant worms winding over them, each as wide as a road. Wind-worn rocks, dry thorn bushes and half-buried bones.
+  - new: Great dunes of red sand, with the tracks of giant worms winding over them, each as wide as a road. Wind-worn rocks, dry thorn bushes and a lone dead tree.
+- **the-sandworm-desert, Giant worm tunnel** (fault 6)
+  - old: A round tunnel of hard pressed sand, as high as a church, with smooth grooves running around its walls like rings. Side tunnels, old bones and broken stones.
+  - new: A round tunnel of hard pressed sand, as high as a church, with smooth grooves running around its walls like rings. Side tunnels, loose heaps of sand and broken stones.
+- **the-sandworm-desert, Dew beetle** (fault 3)
+  - old: It stands on all six legs, dry and content, beside the empty clay bowl.
+  - new: The black beetle stands on all six legs, dry and content, beside the empty clay bowl.
+- **the-sandworm-desert, War beetle on its back** (fault 3)
+  - old: It lies on its back and sulks, its six legs tied together with rope in one neat bundle.
+  - new: The war beetle lies on its back and sulks, its six legs tied together with rope in one neat bundle.
+- **the-termite-city, Court of clay pipes** (fault 6)
+  - old: A sunken stone court where red clay pipes as thick as barrels run over the walls from house to house. A dry fountain, marble steps and broken columns.
+  - new: A sunken stone court where red clay pipes as thick as barrels run over the walls from house to house. Marble steps, broken columns and dead potted trees.
+- **the-termite-city, Hungry anteater** (fault 3)
+  - old: It sits there with a round, full belly and licks its nose. Not one termite is left.
+  - new: The shaggy anteater sits there with a round, full belly and licks its nose. Not one termite is left.
+- **the-wasp-cliffs, Giant centipede** (fault 3)
+  - old: It lies at the foot of the tall stone, rolled up tight like a wheel, its jaws hidden.
+  - new: The red centipede lies at the foot of the tall stone, rolled up tight like a wheel, its jaws hidden.
+- **the-webbed-forest, Silk-covered path** (fault 6)
+  - old: A forest path between tall dark firs, every branch wrapped in white spider silk as if snow had fallen. Mossy stones, ferns and an old wooden fence.
+  - new: A forest path between tall dark firs, every branch wrapped in white spider silk as if snow had fallen. Red toadstools, fallen branches and an old wooden fence.
+- **the-webbed-forest, Webbed forest pond** (fault 6)
+  - old: A small round forest pond, its reeds and low alder trees tied together by webs full of shining drops of water. Water lilies, mossy stones and a fallen trunk.
+  - new: A small round forest pond, its reeds and low alder trees tied together by webs full of shining drops of water. Water lilies and a fallen trunk.
+- **the-webbed-forest, Bank of burrows** (fault 6)
+  - old: A steep bank of brown earth full of round holes, each closed with a little door of white silk. Tangled roots, ferns and small gnawed bones.
+  - new: A steep bank of brown earth full of round holes, each closed with a little door of white silk. Tangled roots and small gnawed bones.
+- **the-webbed-forest, Wrapped watchtower** (fault 6)
+  - old: A ruined stone watchtower among dark firs, wound in so much white spider silk that it looks like a giant cocoon. Broken battlements, ivy and fallen stones.
+  - new: A ruined stone watchtower among dark firs, wound in so much white spider silk that it looks like a giant cocoon. Broken battlements, arrow slits and fallen stones.
+- **the-webbed-forest, Signpost swindler** (fault 5)
+  - old: A sly catfolk woman in a white silk cape, twisting a wooden signpost with two arrow boards the wrong way round, a finger on her smiling lips.
+  - new: A sly catfolk woman in a white silk cape, twisting a wooden signpost with two blank arrow boards the wrong way round, a finger on her smiling lips.
+- **the-webbed-forest, Spider with gold rings** (fault 3)
+  - old: It sits on its rock looking pleased, with eight bare legs.
+  - new: The fluffy brown spider sits on its rock looking pleased, with eight bare legs.
+- **the-webbed-forest, Praying mantis** (fault 3)
+  - old: It stands there with its arms folded and its head bowed, as if praying.
+  - new: The green mantis stands there with its arms folded and its head bowed, as if praying.
+- **the-dried-up-sea, Wreck in the salt** (fault 6)
+  - old: One great wooden sailing ship lying on its side on a dry sea bed, its hull torn open and white salt up to its deck. Broken masts, torn sails and spilled barrels.
+  - new: One great wooden sailing ship lying on its side on a dry sea bed, its hull torn open and white salt up to its deck. A snapped mast, a loose rudder and spilled cargo chests.
+- **the-dried-up-sea, Sharkman in a tank** (fault 3)
+  - old: The glass tank is dry. He sits limp and dizzy on its floor with his tongue hanging out.
+  - new: The glass tank is dry. The sharkfolk man sits limp and dizzy on its floor with his tongue hanging out.
+- **the-dried-up-sea, Sunburnt sharkman** (fault 3)
+  - old: He stands there smeared with white cream from his nose to his toes, and smiles with all his teeth.
+  - new: The sharkfolk man stands there smeared with white cream from his nose to his toes, and smiles with all his teeth.
+- **the-drowned-temple, Marble mermaid** (fault 3)
+  - old: She sits quite still with her chin on her hand, her tail curled around the stone block.
+  - new: The marble mermaid sits quite still with her chin on her hand, her tail curled around the stone block.
+- **the-flooded-mangroves, Arched root tunnel** (fault 6)
+  - old: A low tunnel of mangrove roots closing overhead like the ribs of a basket, with green light falling between them. Hanging moss, puddles and small ferns.
+  - new: A low tunnel of mangrove roots closing overhead like the ribs of a basket, with green light falling between them. Puddles, little crabs and small ferns.
+- **the-flooded-mangroves, Crocodile with gold teeth** (fault 3)
+  - old: It grins just as broadly with bare pink gums, without a single gold tooth.
+  - new: The fat old crocodile grins just as broadly with bare pink gums, without a single gold tooth.
+- **the-frozen-fjord, End of the glacier** (fault 6)
+  - old: The high blue end of a glacier, cracked into towers, with fallen blocks as big as houses in the dark water below. Deep blue clefts, icicles and grey boulders.
+  - new: The high blue end of a glacier, cracked into towers, with fallen blocks as big as houses in the dark water below. Deep blue clefts and grey boulders.
+- **the-frozen-fjord, Under the frozen bay** (fault 6)
+  - old: A low blue hollow under the ice of a frozen bay, the bottoms of wooden boats stuck in its clear roof. Icicles, dark rocks and frozen seaweed.
+  - new: A low blue hollow under the ice of a frozen bay, the bottoms of wooden boats stuck in its clear roof. Dark rocks, white shells and frozen seaweed.
+- **the-frozen-fjord, Seal with a box** (fault 3)
+  - old: It balances a round snowball on its nose, just as proudly.
+  - new: The fat white seal balances a round snowball on its nose, just as proudly.
+- **the-frozen-fjord, Narwhal in an ice heap** (fault 3)
+  - old: It rests its chin on the broken ice and squints at the big cork on the tip of its horn.
+  - new: The narwhal rests its chin on the broken ice and squints at the big cork on the tip of its horn.
+- **the-harbour-town, Guard shark on a chain** (fault 3)
+  - old: It lies there with a stick between its teeth and wags its tail fin.
+  - new: The grey shark lies there with a stick between its teeth and wags its tail fin.
+- **the-mermaid-lagoon, Lion with a fish tail** (fault 3)
+  - old: It lies on its back and pats the air with its paws like a playful cat.
+  - new: The golden lion with the fish tail lies on its back and pats the air with its paws like a playful cat.
+- **the-sea-floor, Merfolk's seaweed fields** (fault 6)
+  - old: Tidy underwater fields of red, green and brown seaweed in long rows, with fences of white shells and a round farmhouse of coral. Rakes, baskets and a scarecrow.
+  - new: Tidy underwater fields of red, green and brown seaweed in long rows, with fences of white shells and a round farmhouse of coral. Rakes, baskets and big snail shells.
+- **the-sea-floor, Giant crab with a tower** (fault 3)
+  - old: It has sat down with its legs tucked in, both claws folded in front of its belly.
+  - new: The giant red crab has sat down with its legs tucked in, both claws folded in front of its belly.
+- **the-sea-floor, Sleeping giant sea slug** (fault 3)
+  - old: It sleeps on with its back arched high like a bridge, a wide way leading through under its belly.
+  - new: The giant pink sea slug sleeps on with its back arched high like a bridge, a wide way leading through under its belly.
+- **the-sea-fort, Fort courtyard** (fault 6)
+  - old: A small round courtyard inside a stone fort, with an old fig tree and three floors of little windows around it. A line of wet blue uniforms, a well and stacked cannonballs.
+  - new: A small round courtyard inside a stone fort, with an old fig tree and three floors of little windows around it. A line of wet blue uniforms, a stone well and wooden benches.
+- **the-sea-fort, Fort roof** (fault 6)
+  - old: The flat round roof of a stone fort, with a ring of big black cannons, a tall signal mast and the sea on every side. Battlements, stacked cannonballs and coloured flags.
+  - new: The flat round roof of a stone fort, with a ring of big black cannons, a tall signal mast and the sea on every side. Battlements, wooden buckets and coloured flags.
+- **the-sea-fort, Diving bird with a bucket** (fault 3)
+  - old: It dozes contentedly on its perch with folded wings, the bucket empty.
+  - new: The black cormorant dozes contentedly on its perch with folded wings, the bucket empty.
+- **the-sunken-city, Edge of the great bubble** (fault 6)
+  - old: A marble road that begins at a high clear wall of air, with the dark blue sea standing behind it. Broken marble columns, bronze lamp posts and wet seaweed.
+  - new: A marble road that begins at a high clear wall of air, with the dark blue sea standing behind it. Bronze lamp posts, big stranded shells and wet seaweed.
+- **the-sunken-city, Octopus with towels** (fault 3)
+  - old: It sits there content with folded arms, the used towels in a heap and the bottles empty.
+  - new: The pink octopus sits there content with folded arms, the used towels in a heap and the bottles empty.
+- **the-sunken-city, Hungry sharkman** (fault 3)
+  - old: He eats his seaweed obediently with a fork, his eyes on his plate.
+  - new: The sharkfolk man eats his seaweed obediently with a fork, his eyes on his plate.
+- **the-giant-beanstalk, Leaf stairs** (fault 6)
+  - old: Giant round leaves growing one above the other around a green stalk as thick as a tower, like a winding staircase in the sky. Curling tendrils and hanging bean pods.
+  - new: Giant round leaves growing one above the other around a green stalk as thick as a tower, like a winding staircase in the sky. Hanging bean pods and big drops of dew.
+- **the-giant-beanstalk, White bean blossoms** (fault 6)
+  - old: White bean flowers as big as ships' sails, opening along a green stalk as thick as a tower, high above a mountain valley. Curling tendrils and broad leaves.
+  - new: White bean flowers as big as ships' sails, opening along a green stalk as thick as a tower, high above a mountain valley. Round green buds and broad leaves.
+- **the-giant-beanstalk, Crown of the beanstalk** (fault 6)
+  - old: The very top of a giant beanstalk, a ring of giant green leaves and white flowers with nothing but sky behind it. Curling tendrils and bean pods as long as boats.
+  - new: The very top of a giant beanstalk, a ring of giant green leaves and white flowers with nothing but sky behind it. Rolled-up young leaves and bean pods as long as boats.
+- **the-giant-beanstalk, Goose with golden eggs** (fault 3)
+  - old: She sleeps in the straw of the egg cup with her head under her wing. The golden eggs are gone.
+  - new: The white goose sleeps in the straw of the egg cup with her head under her wing. The golden eggs are gone.
+- **the-giant-greenhouse, Mandrake in a jar** (fault 3)
+  - old: The lid is tight on the glass jar, and he screams in it without a sound.
+  - new: The lid is tight on the glass jar, and the old root man screams in it without a sound.
+- **the-great-flower, Quarrelling flower sisters** (fault 3)
+  - old: They sit arm in arm and smile, one of them with the red ribbon in her hair. The flower guard sleeps.
+  - new: The two women in the flower sit arm in arm, smiling, one with the red ribbon in her hair. The flower guard sleeps.
+- **the-great-flower, Bristly caterpillar** (fault 3)
+  - old: It lies rolled up in a ball, its bristles smooth and flat.
+  - new: The striped caterpillar lies rolled up in a ball, its bristles smooth and flat.
+- **the-hungry-oasis, Flytrap hedge** (fault 6)
+  - old: A long hedge of giant flytraps growing out of desert sand, their red mouths wide open and rimmed with long teeth. Thick green stalks, thorny leaves and gnawed bones.
+  - new: A long hedge of giant flytraps growing out of desert sand, their red mouths wide open and rimmed with long teeth. Thick green stalks and broad thorny leaves.
+- **the-hungry-oasis, Feeding arena** (fault 6)
+  - old: A round sandy pit with giant flytraps standing all around it, like the crowd of an arena. A wall of mud bricks, iron gates and gnawed bones.
+  - new: A round sandy pit with giant flytraps standing all around it, like the crowd of an arena. A wall of mud bricks, iron gates and scratched wooden shields.
+- **the-hungry-oasis, Overfed flytrap** (fault 3)
+  - old: It lies flat on its back and snores, its mouth tied shut with a rope.
+  - new: The huge walking flytrap lies flat on its back and snores, its mouth tied shut with a rope.
+- **the-hungry-oasis, Cactus who wants hugs** (fault 3)
+  - old: It hugs a fat red cushion with its eyes closed, and smiles.
+  - new: The round cactus hugs a fat red cushion with its eyes closed, and smiles.
+- **the-hungry-oasis, Two-headed meat eater** (fault 3)
+  - old: Both mouths are shut tight, and the two necks lean far apart, with a wide gap between them.
+  - new: Both mouths of the meat-eating plant are shut tight, and the two necks lean far apart, with a wide gap between them.
+- **the-mushroom-caves, Shelf mushroom cave** (fault 6)
+  - old: A wide cave whose brown walls are covered from the floor to the roof with fat brown mushrooms like shelves. Hanging roots, puddles and small ferns.
+  - new: A wide cave whose brown walls are covered from the floor to the roof with fat brown mushrooms like shelves. Puddles, round pebbles and empty snail shells.
+- **the-mushroom-caves, Grumpy mushroom people** (fault 3)
+  - old: They stand in a neat row, one behind the other, and bow with their broad caps.
+  - new: The three stout mushrooms stand in a neat row, one behind the other, and bow with their broad caps.
+- **the-overgrown-city, Root stairway** (fault 6)
+  - old: A wide stone stairway split apart by roots as thick as barrels, with ferns on every step. Broken balustrades, mossy urns and leaning trees.
+  - new: A wide stone stairway split apart by roots as thick as barrels, with ferns on every step. Broken balustrades, cracked stone urns and leaning trees.
+- **the-overgrown-city, Tree theatre** (fault 6)
+  - old: A half-round stone theatre with a young tree standing in every seat, like an audience. Mossy steps, broken columns and marble masks.
+  - new: A half-round stone theatre with a young tree standing in every seat, like an audience. Worn steps, broken columns and marble masks.
+- **the-overgrown-city, Flowering dining room** (fault 6)
+  - old: A dining room with its table still set, daisies and ferns growing out of every plate, cup and soup bowl. Carved chairs, a mossy sideboard and faded wallpaper.
+  - new: A dining room with its table still set, daisies and ferns growing out of every plate, cup and soup bowl. Carved chairs, a cracked sideboard and faded wallpaper.
+- **the-overgrown-city, Square of mossy kings** (fault 6)
+  - old: A round city square with a ring of stone kings, all wearing coats of green moss and birds' nests for crowns. Ivy-covered houses, a dry fountain and stone benches.
+  - new: A round city square with a ring of stone kings, all wearing coats of green moss and birds' nests for crowns. Narrow old houses, a dry fountain and stone benches.
+- **the-overgrown-city, Flower bridge** (fault 6)
+  - old: A long stone bridge lined with little houses, wrapped in so many yellow flowers that it hangs over the river like a garland. Mossy arches, crooked chimneys and trailing vines.
+  - new: A long stone bridge lined with little houses, wrapped in so many yellow flowers that it hangs over the river like a garland. Crooked chimneys, little balconies and birds' nests.
+- **the-overgrown-city, Flowering palace hall** (fault 6)
+  - old: A roofless palace hall of white marble, with pink flowering trees between its pillars and red roses all over its throne. Cracked steps, ivy and fallen statues.
+  - new: A roofless palace hall of white marble, with pink flowering trees between its pillars and red roses all over its throne. Cracked steps, torn banners and fallen statues.
+- **the-overgrown-city, Ivy cathedral** (fault 6)
+  - old: A cathedral made only of green ivy, towers, arches and all, its stones long crumbled away inside the leaves. White flowers, empty pointed windows and heaps of mossy rubble.
+  - new: A cathedral made only of green ivy, towers, arches and all, its stones long crumbled away inside the leaves. White flowers, empty pointed windows and heaps of pale rubble.
+- **the-strangling-jungle, Squeezed trees** (fault 6)
+  - old: Giant jungle trees squeezed so hard by thick vines that their trunks bulge like strings of sausages. Cracked bark, dripping sap and broad ferns.
+  - new: Giant jungle trees squeezed so hard by thick vines that their trunks bulge like strings of sausages. Cracked bark, dripping sap and fallen branches.
+- **the-thorn-castle, Thorn thicket** (fault 6)
+  - old: A dark thicket of black thorn branches as high as houses, with torn banners and lost shields hanging in it. A few red roses, a rusty helmet and twisted roots.
+  - new: A dark thicket of black thorn branches as high as houses, with torn banners and lost shields hanging in it. A rusty helmet, a broken lance and twisted roots.
+- **the-thorn-castle, Thorn stair tower** (fault 6)
+  - old: A round stone tower with one enormous black thorn trunk twisting up its middle, where the winding stairs used to be. Broken steps, narrow doors and red roses.
+  - new: A round stone tower with one enormous black thorn trunk twisting up its middle, where the winding stairs used to be. Broken steps, narrow doors and fallen stones.
+- **the-thorn-castle, Throne in the thorns** (fault 6)
+  - old: A throne hall with a giant thorn tree breaking through its floor and holding the golden throne up under the roof. Marble pillars, torn red banners and roses.
+  - new: A throne hall with a giant thorn tree breaking through its floor and holding the golden throne up under the roof. Marble pillars and torn red banners.
+- **the-wild-orchard, Fruit loft** (fault 6)
+  - old: A long wooden attic with red and yellow apples on wooden racks and nets of dried pears hanging from its beams. Wicker baskets, a ladder and cider barrels.
+  - new: A long wooden attic with red and yellow apples on wooden racks and nets of dried pears hanging from its beams. Wicker baskets, straw and a wooden hoist.
+- **the-wild-orchard, Tripped pear tree** (fault 3)
+  - old: It lies still on its back, its roots fast to the broken fence, all its pears on the ground.
+  - new: The walking pear tree lies still on its back, its roots fast to the broken fence, all its pears on the ground.

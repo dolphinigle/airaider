@@ -23,8 +23,8 @@ C = {
 "Silver in a flower pot": ("A big clay pot with a little orange tree, the spout of a silver teapot looking out of its loose earth.", "The little orange tree stands beside an empty hole in the earth of its pot.", 1.4),
 "Last meal": ("A small table laid with a roast goose, a golden pie and a bottle of wine, all untouched.", "Only bare bones, an empty pie dish and an empty bottle are left on the table.", .9),
 "Landlady and inquisitor": ("An angry, stout woman in an apron with a raised rolling pin, holding a frightened inquisitor, a man in black, by the ear. His sword lies broken on the ground.", "She stands there proudly in his tall black hat. He sits at her feet, tied up with her apron strings.", None),
-"Bed of hot coals": ("A long, knee-high iron bed of red-hot coals, flames dancing all over it.", "The iron bed is full of grey, cold coals, a wet plank lying across it.", .7),
+"Bed of hot coals": ("A long, knee-high heap of red-hot coals, flames dancing all over it.", "The long heap of coals is grey and cold, a wet plank lying across it.", .7),
 "Accusing lady": ("A fine lady, a woman in black lace, pointing an accusing finger, her mouth wide open to scream. A black cat hides behind her skirt.", "She stands there with one hand over her own mouth, the black cat sitting beside her.", None),
-"Goat on trial": ("An angry black goat in a broken wooden dock, ramming out with its big horns, splinters flying.", "It lies in what is left of the dock with half-closed eyes, chewing calmly.", 1.2),
-"Heap of brooms": ("A huge heap of brooms, black cauldrons and pointed hats, tangled together.", "The heap is parted in two, with a clean path between.", 1.8),
+"Goat on trial": ("An angry black goat in a broken wooden dock, ramming out with its big horns, splinters flying.", "The goat lies in what is left of the dock with half-closed eyes, chewing calmly.", 1.2),
+"Heap of brooms": ("A huge heap of brooms, black cauldrons and pointed hats, tangled together.", "The heap of brooms and cauldrons is parted in two, with a clean path between.", 1.8),
 }

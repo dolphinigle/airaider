@@ -11,7 +11,7 @@ R = {
 "Rock cistern": ("A deep, cool hall cut out of the rock, with rows of square stone pillars standing in still green water. Buckets on ropes and wet stone steps.", "torches on the square pillars"),
 "Sculptor's workshop": ("A white, dusty workshop full of plaster heads, from tiny ones up to giants, all with the same proud face. Plaster buckets, chisels and wooden stands.", "white lamps over the workbenches"),
 "Stone mouth hall": "A hall hollowed out behind the open lips of a giant stone face, with stone teeth like a row of white columns. A vaulted roof of yellow rock and purple hangings.",
-"Giant stone face": "A yellow desert cliff carved into one enormous proud face, higher than a castle, with threads of light coming out of its eyes. Scaffolds, ropes and heaps of rubble.",
+"Giant stone face": "A yellow desert cliff carved into one enormous proud face, higher than a castle, with threads of light coming out of its eyes. Purple banners, broad stone steps and heaps of rubble.",
 }
 C = {
 "Stone eye with gold": ("A giant eyeball of pale stone, its round iris a thick plate of pure gold.", "The giant stone eyeball has only a round, empty hole where its golden iris was.", .85),

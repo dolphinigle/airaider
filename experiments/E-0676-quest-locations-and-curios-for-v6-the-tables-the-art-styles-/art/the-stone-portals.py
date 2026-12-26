@@ -9,7 +9,7 @@ R = {
 "Gatekeepers' hut": ("A low, cosy stone hut with a long row of small windows, each showing a different weather outside: snow, rain, blue sky, a storm. A wooden table, coats on hooks and a small stove.", "a lamp and the fire in the stove"),
 "Cave of lost things": ("A high cave of grey rock filled with things from other lands: a ship's mast, a piano, a golden coach and a stone pharaoh, among crates, statues and furniture.", "lanterns hung on the heaps"),
 "Gate carvers' cave": ("A cave workshop in white rock, everything covered with stone dust. Half-carved gate stones, wooden cranes, chisels and mallets, and small model gates on shelves along its walls.", "oil lamps on the workbenches"),
-"Chamber of seven portals": ("A small round chamber of dark stone inside a mountain, with seven doorways of coloured light in its wall. Old carved signs around each doorway.", "the coloured glow of the seven doorways"),
+"Chamber of seven portals": ("A small round chamber of dark stone inside a mountain, with seven doorways of coloured light in its wall. Carved stone vines around each doorway.", "the coloured glow of the seven doorways"),
 "Ring of stone gates": "A grassy ledge high up on a mountain with a ring of tall old stone gates. A different land shines in each one: a desert, a forest, a sea, a city.",
 "Gate to the fairy land": "One single stone gate as high as a cathedral on a mountain top, with a golden land of flowers and slender towers inside it. Flowering vines climb its carved pillars.",
 }

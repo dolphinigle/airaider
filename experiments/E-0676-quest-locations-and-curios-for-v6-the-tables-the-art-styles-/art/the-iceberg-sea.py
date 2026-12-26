@@ -11,10 +11,10 @@ R = {
 "Walrus island": "A low island of black rock with smooth resting hollows and high heaps of empty mussel shells. Fish bones, seaweed and patches of ice.",
 "Field of ice slabs": "A wide field of broken sea ice, blue slabs as big as barn doors standing up on end in all directions. Snowdrifts and dark cracks of water.",
 "Ice block fort": "A round fort of sawn ice blocks on a great floe, with fur banners and the wooden bows of two longships beside its gate. Painted shields and sharpened stakes.",
-"Sea serpent iceberg": "A clear blue iceberg as high as a mountain, with the coiled skeleton of a giant sea serpent frozen inside it. Deep cracks, icicles and drifting ice.",
+"Sea serpent iceberg": "A clear blue iceberg as high as a mountain, with the coiled skeleton of a giant sea serpent frozen inside it. Deep cracks and a cap of snow.",
 }
 C = {
-"Walrus with golden tusks": ("A fat walrus dozing on its belly, heavy caps of solid gold on both its long tusks.", "It is fast asleep on its belly, with two plain white tusks.", .9),
+"Walrus with golden tusks": ("A fat walrus dozing on its belly, heavy caps of solid gold on both its long tusks.", "The fat walrus is fast asleep on its belly, with two plain white tusks.", .9),
 "Giant cod with a box": ("A cod as long as a person on a low wooden sledge, the corner of a small iron box looking out of its mouth.", "The cod lies on the sledge, its mouth wide open and empty.", .7),
 "Sailor with white flag": ("A catfolk woman in a sailor's striped shirt, shivering on her upturned rowing boat. She holds up an oar with a white flag tied to it.", "She sits on the boat in a warm blanket with a big smile, the oar over her shoulder like a spear.", 1.8),
 "Raider with dried fish": ("A burly, red-bearded man in a sealskin coat, sitting on an old iron anchor beside a heap of silver church cups and candlesticks. He gnaws at a rock-hard dried fish.", "He sits with cuffed wrists, chained to the anchor beside the silver, the dried fish stuck in his mouth.", None),
@@ -25,6 +25,6 @@ C = {
 "Harpoon gun and sledge": ("A big iron harpoon gun on a wooden stand, loaded with an iron harpoon. It points at a wooden war sledge with a red sail and painted shields.", "The harpoon gun smokes. The war sledge lies broken in two, a big hole in its red sail.", 1.8),
 "Sliding penguins": ("Six fat penguins shooting down a steep slope of ice on their bellies, one after another, like cannonballs.", "The penguins stand peacefully on top of the ice slope around a bucket of fish, eating.", 1.7),
 "Walrus caller": ("An old man with a long white beard and a fur cloak, blowing a bone flute. A walrus in iron armour breaks up through a hole in the ice before him.", "He kneels with the flute in his lap and a hand behind his ear. The hole in the ice is empty.", None),
-"Roaring elephant seal": ("A giant elephant seal with a nose like a short trunk, rearing up high and roaring, ready to slam down.", "It lies flat on its belly, its chin on the ground, snorting peacefully.", 1.9),
+"Roaring elephant seal": ("A giant elephant seal with a nose like a short trunk, rearing up high and roaring, ready to slam down.", "The giant elephant seal lies flat on its belly, its chin on the ground, snorting peacefully.", 1.9),
 "Frozen wave": ("A great sea wave, frozen solid while it was curling over, with fish and a broken oar stuck in the blue ice.", "The frozen wave has a wide gap in it, with low heaps of broken blue ice beside it.", 2.3),
 }

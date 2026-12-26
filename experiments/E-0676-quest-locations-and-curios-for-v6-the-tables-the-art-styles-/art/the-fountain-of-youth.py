@@ -2,16 +2,16 @@
 R = {
 "Quiet birch road": "A straight light road through white birches, with a marble bench every few steps. Soft grass, white flowers and a few forgotten walking sticks.",
 "Stair of round pools": "Round marble pools on a gentle slope, the glowing water running over from each one into the next. White birches, ferns and lilies.",
-"Old pilgrims' camp": "A clearing full of small tents and rocking chairs with blankets. Kettles over little fire pits, walking sticks, slippers and white birches.",
-"Statues of one life": "A half circle of white marble statues of the same elf lady, bent and old at one end, tall and beautiful at the other. Clipped hedges and birches.",
+"Old pilgrims' camp": "A clearing full of small tents and rocking chairs with blankets. Kettles over little fire pits, walking sticks and rows of slippers.",
+"Statues of one life": "A half circle of white marble statues of the same elf lady, bent and old at one end, tall and beautiful at the other. Clipped hedges and marble vases.",
 "Birches with mirrors": "White birches with tall silver mirrors on their trunks, each in a carved frame. Little marble tables with combs and jars, and white roses.",
 "House-high daisies": "A place in a birch wood with daisies and ferns grown as high as houses. Giant clover, thick green stems and small glowing puddles.",
 "Bottle filling hall": ("A cool white marble hall with a row of silver taps along its wall and thousands of empty glass bottles on shelves. Baskets of corks and stone basins of glowing water.", "the glow of the water basins"),
-"Curved white colonnade": "A long curved row of white marble columns under a roof, mirrored in a still round pool behind. Marble benches, climbing roses and birches.",
+"Curved white colonnade": "A long curved row of white marble columns under a roof, mirrored in a still round pool behind. Marble benches and climbing roses.",
 "Glowing spring cave": ("A low cave of white chalk, with glowing water running down its walls in hundreds of threads. Small white dripstones, clear basins and pale ferns.", "the glowing water"),
 "Dried-up fountain": "An old marble fountain, cracked and dry, among grey dead birches. Broken bowls, withered vines and cracked empty cups.",
 "Moon-white fountain court": "A wide round court around a great white fountain, three marble bowls high, its water glowing like the moon. Marble benches, white birches and round pools.",
-"Round water temple": "A round temple of white marble columns in a wide pool, with curtains of glowing water between them. A domed roof, water lilies and white birches.",
+"Round water temple": "A round temple of white marble columns in a wide pool, with curtains of glowing water between them. A domed roof, water lilies and tall reeds.",
 }
 C = {
 "Rich old lady": ("A very old lady in furs, bent on a folding chair. She holds out an empty cup, a heap of gold coins shining in her lap.", "She sits up straight with rosy cheeks, drinking from the cup, her lap empty of gold.", None),
@@ -25,6 +25,6 @@ C = {
 "Very old guard": ("A very, very old elf man asleep on his feet, in green guard's armour far too big for him. His long white beard is wound around his spear.", "He lies on the ground, snoring under his long white beard as if under a blanket, without any spear.", 1.05),
 "Whipping rose bush": ("A huge wild rose bush, whipping long thorny shoots through the air on all sides.", "The rose bush stands still, all its long shoots cut short, with a few red roses left.", 1.7),
 "Old lion growing strong": ("An old grey lion with a carved silver collar, drinking glowing water from a silver bowl. Its front half is already golden, huge and full of teeth.", "The lion lies beside its bowl, old, grey and thin from head to tail, and yawns without a single tooth.", 1.1),
-"Water woman": ("A woman of glowing water rising from a round marble basin, pounding down with two giant watery fists. She looks furious.", "She rests in the basin with her arms on its edge and a gentle smile.", 1.9),
+"Water woman": ("A woman of glowing water rising from a round marble basin, pounding down with two giant watery fists. She looks furious.", "The water woman rests in her marble basin with her arms on its edge and a gentle smile.", 1.9),
 "Rolled marble bowl": ("A giant marble fountain bowl standing on its edge between two birch trunks, filling the whole gap.", "The marble bowl leans against the outside of one birch trunk, the gap between the two trunks open.", 2.1),
 }

@@ -14,7 +14,7 @@ R = {
 "Giant's lantern hand": "The palm of a giant's raised stone hand, high above the sea, with a huge iron fire bowl burning between his fingers. Stacked logs, a ladder and cracked stone.",
 }
 C = {
-"Golem with its wages": ("A big stone golem in a docker's cap, staring in confusion at a heap of gold coins in its open hands.", "It gazes happily at a small yellow flower in its hands, without any coins.", 1.6),
+"Golem with its wages": ("A big stone golem in a docker's cap, staring in confusion at a heap of gold coins in its open hands.", "The stone golem gazes happily at a small yellow flower in its hands, without any coins.", 1.6),
 "Box between barrels": ("Six fat herring barrels stacked in a pyramid, a small locked box jammed between them.", "The pyramid of barrels still stands, with an empty gap between them.", 1.5),
 "Docker without work": ("A huge man with a red beard and a striped shirt, sitting sadly on a crate, his empty pockets turned out. He looks up hopefully.", "He stands on the crate, shows the muscles of both arms and laughs.", None),
 "Giant's toenail seller": ("A sly catfolk man sitting on a small iron anchor, a tray of grey stone chips on his knees. With a salesman's smile he holds one up.", "He sits on the anchor, its chain wound around his waist, his wrists in irons, the empty tray upside down on his head.", None),
@@ -23,7 +23,7 @@ C = {
 "Golden toe ring": ("A golden ring as big as a cartwheel, thick and shining, chained to a short stone post.", "The stone post stands alone, a piece of broken chain hanging from it.", .95),
 "Sailmaker with a needle": ("A friendly wolfkin woman with a huge needle, sitting on a heap of torn sail. Beside her is a big basket of bandages, and she beckons.", "She sits on the neatly folded sail with a satisfied smile, biting off the last thread, her basket empty.", None),
 "Hammers in acid": ("An open vat of fuming green acid with several big stone hammers in it, already full of holes like old cheese.", "The vat has stopped fuming, and only a few bare wooden handles stick out of it.", 1.2),
-"Crate-throwing golem": ("A big stone golem beside a high stack of crates, hurling a heavy crate with both arms. Another one is already smashing on the ground.", "It sits on its stack of crates with its hands in its lap.", 1.8),
+"Crate-throwing golem": ("A big stone golem beside a high stack of crates, hurling a heavy crate with both arms. Another one is already smashing on the ground.", "The stone golem sits on its stack of crates with its hands in its lap.", 1.8),
 "Woman throwing herrings": ("An angry woman in a wet apron beside a tub, throwing herrings at a sleeping stone golem. It is already opening one glowing eye.", "The golem sleeps on with one herring on its head. The woman sits quietly beside her tub.", 1.4),
 "Ticklish stone toe": ("A giant stone toe on a piece of stone foot, kicking up wildly. A red crab sits on it and tickles it with its claws.", "The giant stone toe stands quite still, without any crab.", 1.0),
 "Giant coil of rope": ("A giant coil of rope as thick as a leg, standing on its edge like a wheel, jammed between two wooden mooring posts.", "The coil of rope leans against the outside of one mooring post, the gap between the two posts open.", 2.0),

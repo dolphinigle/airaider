@@ -25,6 +25,6 @@ C = {
 "Three-horned dinosaur": ("A big three-horned dinosaur, one foot caught under a fallen trunk, holding two sharp-toothed lizards away with its horns.", "The three-horned dinosaur stands free and snorts. The two sharp-toothed lizards lie knocked out before its horns.", 1.6),
 "Swooping flying lizards": ("Three flying lizards with wings like sails, swooping down low and snapping with their long beaks.", "The three flying lizards sit on the ground with folded wings and eat bananas.", 1.8),
 "Giant leg of meat": ("A giant raw leg of meat on a flat rock. A small sharp-toothed dinosaur stands on it, its head thrown back, calling loudly.", "The flat rock is bare and clean. The small dinosaur sits beside it with its mouth shut, disappointed.", 1.4),
-"Club-tailed dinosaur": ("A dinosaur covered with thick bony plates, swinging the heavy bone club at the end of its tail.", "It lies on its belly with its eyes closed, its club tail flat on the ground.", 1.2),
+"Club-tailed dinosaur": ("A dinosaur covered with thick bony plates, swinging the heavy bone club at the end of its tail.", "The plated dinosaur lies on its belly with its eyes closed, its club tail flat on the ground.", 1.2),
 "Neck across the way": ("A huge long-necked dinosaur lying behind two rocks, its thick neck stretched low between them and filling the whole gap.", "The dinosaur holds its long neck high up in the air, and the way between the two rocks is free.", 1.2),
 }

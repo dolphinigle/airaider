@@ -2,7 +2,7 @@
 R = {
 "Castle moat": "A wide blue moat below high walls of white stone, with a lowered wooden drawbridge and golden lions on the gate towers. White water lilies and blue flags.",
 "White courtyard": "A courtyard of white stone between slender towers with pointed blue roofs. A marble fountain, arched galleries and blue banners.",
-"Castle rose garden": "A walled garden with arches of red and white roses, and round green bushes clipped into the shape of crowns. White marble benches and a small stone fountain.",
+"Castle rose garden": "A walled garden with arches of red and white roses, and round green bushes clipped into the shape of crowns. White marble benches and big stone vases.",
 "Royal kitchen": ("An enormous white vaulted kitchen with six hearths, walls of copper moulds and a half-iced cake as high as a tower. Ladders, sacks of sugar and bowls of cream.", "the fires in the six hearths"),
 "Blue carpet stairs": ("A grand staircase of white marble with a blue carpet, parting to both sides below a giant painting of the King. Golden railings and marble vases of roses.", "tall crystal lamps on the railings"),
 "Royal wardrobe": ("A long, high room with a row of carved wooden kings, each wearing another royal robe, from a nightgown to a fur cloak. Hat boxes, golden shoes and velvet curtains.", "golden wall lamps"),

@@ -1,8 +1,8 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Two gate oaks": "Two ancient mossy oaks standing like gateposts, a thick straw rope with white paper strips hung from one to the other. Gnarled roots, ferns and small lights.",
-"Ribbon birches": "A light wood of slim white birches, every trunk tied with long ribbons in red, yellow and blue. Bluebells, small ferns and carved wooden charms on strings.",
-"Stepping stone brook": "A clear brook with a line of round stepping stones across it, hundreds of little towers of piled pebbles along its banks. Moss, ferns and leaning alders.",
+"Ribbon birches": "A light wood of slim white birches, every trunk tied with long ribbons in red, yellow and blue. Bluebells, pale grass and carved wooden charms on strings.",
+"Stepping stone brook": "A clear brook with a line of round stepping stones across it, hundreds of little towers of piled pebbles along its banks. Yellow marsh flowers and leaning alders.",
 "Fern gully": "A narrow sunken path between two steep banks of fern, a living bridge of twisted roots high above it. Dripping moss, dark earth and hanging ribbons.",
 "Druids' moss huts": "Four round huts with roofs of living moss, low under old trees, bunches of herbs drying at their doors. Stone mortars, a clay oven and a wicker fence.",
 "Forest clearing": "A wide round forest clearing full of light, a ring of low tree stumps around a flat stone table. Wild flowers, mossy stones and tall beeches.",
@@ -10,7 +10,7 @@ R = {
 "Fallen giant tree": "A huge fallen tree, lying across the forest as high as a house, a row of young trees growing on it. Shelf mushrooms, ivy and torn-up roots.",
 "Hollow of lights": "A dark hollow under dense fir trees, hundreds of small golden lights floating between the black trunks. Mossy boulders, cobwebs and pale mushrooms.",
 "Willow tent": "The space under one giant weeping willow, its branches hanging down to the ground all around like a green curtain. A thick twisted trunk with ribbons and small lanterns.",
-"Ring of seven trees": "Seven giant trees in a wide ring, their crowns grown together high above into one great green dome. Straw ropes around the trunks, and mossy roots like walls.",
+"Ring of seven trees": "Seven giant trees in a wide ring, their crowns grown together high above into one great green dome. Mossy roots like walls, and hanging creepers.",
 "Rope-bound oak": "An oak as wide as a castle tower, a straw rope as thick as a person around its trunk and small lights in its branches. White paper strips and offering bowls.",
 }
 C = {

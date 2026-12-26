@@ -10,8 +10,8 @@ R = {
 "Cuckoo's wooden house": ("The inside of a giant cuckoo clock, all carved wooden leaves and painted flowers, with high double doors at its back. Pine cones on chains and a feathered perch.", "carved wooden lanterns"),
 "Time-stopped tea room": ("An elegant tea room with falling cups, splashing tea and flower petals hanging still in the air. White round tables, slim chairs and silver cake stands.", "candles with unmoving flames"),
 "Hall of giant hourglasses": ("A high pale stone hall with a row of hourglasses as big as towers, their sand pink, blue and gold. Brass frames, winding ladders and small sand heaps.", "the soft glow of the coloured sand"),
-"Golden star dial": ("A long terrace before a huge dark blue enamel disc with golden stars, suns and comets, in a dark sky full of stars. Golden railings and slim pointers.", "the glow of the golden stars", S),
-"Midnight bell": ("A bronze bell as big as a hill, hanging under a roof of black beams, with two iron hammers like tree trunks beside it. Beyond the beams a dark sky full of stars.", "lanterns on the black beams", S),
+"Golden star dial": ("A long terrace before a huge dark blue enamel disc with golden stars, suns and comets. Golden railings and slim pointers.", "the glow of the golden stars", S),
+"Midnight bell": ("A bronze bell as big as a hill, hanging under a roof of black beams, with two iron hammers like tree trunks beside it.", "lanterns on the black beams", S),
 "Great golden wheel": ("A round hall where one gigantic golden wheel turns behind silver pillars. Golden cogs, diamond bearings and polished golden walls.", "blinding golden light from the wheel"),
 }
 C = {

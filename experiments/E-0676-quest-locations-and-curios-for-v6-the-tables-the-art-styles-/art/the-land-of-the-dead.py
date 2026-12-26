@@ -2,16 +2,16 @@
 S = "a black, empty sky"
 R = {
 "White flower meadow": ("An endless pale meadow of tall white flowers under a black, empty sky, with low round hills far away. Silver grass and a few pale standing stones.", "the pale glow of the white flowers", S),
-"Lantern road": ("A winding road between two endless lines of iron lanterns on posts, climbing over dark hills under a black, empty sky. Pale grass and low white flowers.", "the long lines of lanterns", S),
-"River of stone faces": ("A wide, silent black river under a black, empty sky. A row of huge round grey stepping stones crosses it, each carved with a sleeping face. Pale reeds and white flowers.", "a pale shimmer on the water", S),
+"Lantern road": ("A winding road between two endless lines of iron lanterns on posts, climbing over dark hills under a black, empty sky. Pale grass and grey boulders.", "the long lines of lanterns", S),
+"River of stone faces": ("A wide, silent black river under a black, empty sky. A row of huge round grey stepping stones crosses it, each carved with a sleeping face. Pale reeds and thin mist.", "a pale shimmer on the water", S),
 "Ticket hall": ("A white marble hall of tall pillars, open to a black, empty sky, with a long row of little ticket windows. Brass railings, stone benches and a pale lamp in every window.", "the pale lamps in the ticket windows", S),
 "Hill of left things": ("A hill heaped with all that the dead leave behind: golden crowns, wooden crutches, suitcases, hats, boots and walking sticks. A black, empty sky.", "a few pale lanterns in the heap", S),
 "Black fruit orchard": ("Rows of bone-white trees with shining black fruit on their bare branches, under a black, empty sky. White ladders and baskets of black fruit.", "the pale glow of the white trees", S),
-"Moon pool": ("A round pool of silver water with a full moon shining in it, although the sky above is black and empty. A low rim of white stones and pale flowers.", "the silver glow of the pool", S),
+"Moon pool": ("A round pool of silver water with a full moon shining in it, although the sky above is black and empty. A low rim of white stones and silver grass.", "the silver glow of the pool", S),
 "Bridge of light": ("A slender bridge of pale light, crossing a deep dark valley between two black cliffs under a black, empty sky. White flowers on the ledges, thin mist in the depth.", "the pale glow of the bridge", S),
 "Hall of names": ("A gigantic grey stone hall with thousands of small names cut into its walls, from the floor up into the dark. Square pillars, tall ladders and bunches of white flowers.", "small lamps along the walls"),
 "Cave of soul jars": ("A low cave of dark earth with shelves cut into its walls, crowded with glass jars, a small pale light in each. Hanging roots and dusty jar lids.", "the pale lights in the jars"),
-"Last stairs to heaven": ("A long stair of pale stone climbing from a dark hill up into a black, empty sky, to two shining golden doors as high as mountains. White flowers and stone lanterns.", "the golden shine of the doors", S),
+"Last stairs to heaven": ("A long stair of pale stone climbing from a dark hill up into a black, empty sky, to two shining golden doors as high as mountains. Stone urns and stone lanterns.", "the golden shine of the doors", S),
 "Hill of the great scales": ("A round hill with white stone steps and a pair of golden scales as high as a tower, under a black, empty sky. White pillars and bowls of pale fire.", "bowls of pale fire", S),
 }
 C = {

@@ -16,9 +16,9 @@ R = {
 C = {
 "Golden wolf collars": ("A wooden post hung with six heavy wolf collars of pure gold, a chain and a small lock through all of them.", "The wooden post is bare, with only the loose chain hanging from it.", 1.1),
 "Box in the roots": ("A small iron box held tight between the thick roots of an old tree stump.", "The roots of the old stump are broken apart, with an empty hole where the box was.", .7),
-"Sorry werewolf": ("A big grey-furred werewolf in a torn shirt and trousers, sitting on a log with drooping ears, ashamed, chicken feathers all around him.", "He sits up straight on the log with pricked ears, a toothy smile and a travel bag on his back.", None),
+"Sorry werewolf": ("A big grey-furred werewolf in a torn shirt and trousers, sitting on a log with drooping ears, ashamed, chicken feathers all around him.", "The werewolf sits up straight on the log with pricked ears, a toothy smile and a travel bag on his back.", None),
 "Vampires' huntress": ("A cold elf woman in a red hunting coat, bite marks on her neck, sitting on a crate and polishing a round brass horn as big as a wheel.", "She sits on the crate with a sour face, the brass horn jammed tightly around her arms and her wrists roped together.", None),
-"Bleeding pine": ("The tall broken trunk of a black pine, glowing red resin hanging from it in big drops like rubies.", "The black trunk is pale and dry, with a few clean cuts in its bark and no resin left.", 2.0),
+"Bleeding pine": ("The tall broken trunk of a black pine, glowing red resin hanging from it in big drops like rubies.", "The broken pine trunk is pale and dry, with a few clean cuts in its bark and no resin left.", 2.0),
 "Rack of furs": ("A wooden rack hung with thick wolf, fox and bear furs.", "The wooden rack is bare, with nothing on it.", 1.1),
 "Monster book": ("A fat furry book with yellow eyes, sharp teeth, golden corners and a big ruby on its cover, growling on a chained reading stand.", "The reading stand is empty, with the open chain hanging from it.", 1.0),
 "Hunters' stew": ("A black iron pot of thick deer stew steaming over a small fire, with a ladle and wooden bowls beside it.", "The pot is scraped clean over cold ashes, and the wooden bowls are empty.", .8),

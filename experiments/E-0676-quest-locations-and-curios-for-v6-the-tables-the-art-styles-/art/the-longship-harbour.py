@@ -14,7 +14,7 @@ R = {
 "Ship cave": ("A huge sea cave in black rock, a whole fleet of wooden longships lying on dark water. Iron mooring rings, plank walkways and stacked oars.", "burning torches"),
 }
 C = {
-"Quarrelling raiders": ("A small table with a great glittering heap of gold coins. A bearded man and a red-haired woman in raider's furs shout at each other nose to nose above it.", "The table between them is bare. They both stare at it and scratch their heads.", None),
+"Quarrelling raiders": ("A small table with a great glittering heap of gold coins. A bearded man and a red-haired woman in raider's furs shout at each other nose to nose above it.", "The man and the woman stare at the bare table between them and scratch their heads.", None),
 "Box in the ship's tar": ("An open wooden tub of thick black ship's tar, one corner of a small locked iron box sticking up out of it.", "The tar lies smooth and black in the open tub.", .8),
 "Seasick raider": ("A big wolfkin man in a raider's leather, sick and miserable, sitting on a coil of rope and hugging a bucket.", "He sits on the coil of rope with a wide, healthy grin, the bucket upside down beside him.", None),
 "Raider with a rope": ("A woman with long red braids in raider's leather beside a short mast in a wooden block. She ties up a golden church bell with a long rope.", "She stands with her back to the mast, very annoyed, wound up in the rope from shoulders to knees. The bell stands at her feet.", 2.0),

@@ -2,16 +2,16 @@
 R = {
 "Ivy city gate": "A tall city gate of pale old stone, with ivy and blue flowers hanging through it like a curtain. Broken towers, roots between the stones and a fallen stone lion.",
 "Street of green houses": "A wide street where ivy has covered the houses so thickly that they look like a row of round green hills with chimneys. Small windows, lamp posts and wild flowers.",
-"Root stairway": "A wide stone stairway split apart by roots as thick as barrels, with ferns on every step. Broken balustrades, mossy urns and leaning trees.",
+"Root stairway": "A wide stone stairway split apart by roots as thick as barrels, with ferns on every step. Broken balustrades, cracked stone urns and leaning trees.",
 "Overgrown market hall": "A long market hall of stone arches, its empty wooden stalls buried under purple hanging flowers. Twisted vines, broken jars and an old well.",
-"Tree theatre": "A half-round stone theatre with a young tree standing in every seat, like an audience. Mossy steps, broken columns and marble masks.",
+"Tree theatre": "A half-round stone theatre with a young tree standing in every seat, like an audience. Worn steps, broken columns and marble masks.",
 "Mossy library": "A high stone library with a broken roof, green moss on all its books and ferns growing out of the shelves. Rusty spiral stairs, reading desks and hanging creepers.",
-"Flowering dining room": ("A dining room with its table still set, daisies and ferns growing out of every plate, cup and soup bowl. Carved chairs, a mossy sideboard and faded wallpaper.", "a silver candelabrum on the table"),
-"Square of mossy kings": "A round city square with a ring of stone kings, all wearing coats of green moss and birds' nests for crowns. Ivy-covered houses, a dry fountain and stone benches.",
+"Flowering dining room": ("A dining room with its table still set, daisies and ferns growing out of every plate, cup and soup bowl. Carved chairs, a cracked sideboard and faded wallpaper.", "a silver candelabrum on the table"),
+"Square of mossy kings": "A round city square with a ring of stone kings, all wearing coats of green moss and birds' nests for crowns. Narrow old houses, a dry fountain and stone benches.",
 "Rooftop meadow": "A row of flat stone roofs grown together into one meadow of wild flowers, high above a green, overgrown city. Chimneys, climbing roses and small roof doors.",
-"Flower bridge": "A long stone bridge lined with little houses, wrapped in so many yellow flowers that it hangs over the river like a garland. Mossy arches, crooked chimneys and trailing vines.",
-"Flowering palace hall": "A roofless palace hall of white marble, with pink flowering trees between its pillars and red roses all over its throne. Cracked steps, ivy and fallen statues.",
-"Ivy cathedral": "A cathedral made only of green ivy, towers, arches and all, its stones long crumbled away inside the leaves. White flowers, empty pointed windows and heaps of mossy rubble.",
+"Flower bridge": "A long stone bridge lined with little houses, wrapped in so many yellow flowers that it hangs over the river like a garland. Crooked chimneys, little balconies and birds' nests.",
+"Flowering palace hall": "A roofless palace hall of white marble, with pink flowering trees between its pillars and red roses all over its throne. Cracked steps, torn banners and fallen statues.",
+"Ivy cathedral": "A cathedral made only of green ivy, towers, arches and all, its stones long crumbled away inside the leaves. White flowers, empty pointed windows and heaps of pale rubble.",
 }
 C = {
 "Theatre ticket booth": ("A small round wooden ticket booth covered with ivy, heaps of gold coins behind the iron bars of its little window.", "The little window of the booth stands open without its bars. The booth is empty.", 1.8),

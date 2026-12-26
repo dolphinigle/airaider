@@ -1,0 +1,46 @@
+{
+ "loc": {
+  "x001": "the-dead-village",
+  "x002": "the-labyrinth",
+  "x003": "the-serpent-cove",
+  "x004": "the-silk-ruins",
+  "x005": "the-wagon-camp",
+  "x006": "the-crypt",
+  "x007": "the-giant-chessboard",
+  "x008": "the-toll-pass",
+  "x009": "the-tribes-gathering",
+  "x010": "the-stilt-village"
+ },
+ "pilots": [
+  [
+   "Pilot: ten by chance",
+   [
+    "x001-r7",
+    "x002-r10",
+    "x003-r9",
+    "x004-r12",
+    "x005-r8",
+    "x006-w13",
+    "x007-w13",
+    "x008-w10",
+    "x009-c8-4",
+    "x010-c1-3"
+   ]
+  ],
+  [
+   "The pilot before: ten hard ones",
+   [
+    "robb-r2",
+    "robb-w13",
+    "haun-r4",
+    "haun-c3-4",
+    "upsi-r3",
+    "upsi-w13",
+    "upsi-c4-11",
+    "howl-r6",
+    "howl-r12",
+    "howl-w10"
+   ]
+  ]
+ ]
+}

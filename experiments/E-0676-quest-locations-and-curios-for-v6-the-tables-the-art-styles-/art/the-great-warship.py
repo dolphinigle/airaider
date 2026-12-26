@@ -1,9 +1,9 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Landing raft": "The foot of a warship's towering red wooden side, with three rows of cannon mouths and a rope ladder. Golden carvings, thick mooring ropes and small waves.",
-"Main deck": "The broad wooden main deck of a warship, with the feet of two masts as thick as towers, coiled ropes and rows of red buckets. Hatches, railings and rope ladders.",
+"Main deck": "The broad wooden main deck of a warship, with the feet of two masts as thick as towers, coiled ropes and rows of red buckets. Hatches and carved railings.",
 "Swinging table deck": ("A low oak crew's deck where long dining tables hang on ropes from the beams, set with tin plates. Sea chests, hammocks and wooden mugs.", "swaying lanterns over the tables"),
-"Golden lion gun deck": ("A long red hall in a ship, where two dozen bronze lions with cannon mouths stare out through square windows at the sea. Iron balls and thick ropes.", "brass lanterns between the lions"),
+"Golden lion gun deck": ("A long red hall in a ship, where two dozen bronze lions with cannon mouths stare out through square windows at the sea. Iron balls and water buckets.", "brass lanterns between the lions"),
 "Fire pot store": ("A small, dark room lined with copper, where hundreds of round clay fire pots lie on racks in beds of straw. Sand buckets and copper pipes.", "a lamp behind thick glass"),
 "Officers' corridor": ("A narrow, elegant ship's corridor with a row of small blue doors, each with a brass porthole. White panels, polished brass and a rack of swords.", "a golden lamp beside each door"),
 "Bottom of the ship": ("The deepest hold of a wooden ship, with huge curved beams, piles of round stones and big water barrels. Puddles, chains and old crates.", "one dim, swinging lantern"),
@@ -11,7 +11,7 @@ R = {
 "Orange tree deck": "A small wooden deck of a great ship, with orange trees in white tubs and a golden railing above the sea. Carved benches, big stern lanterns and a birdbath.",
 "Rope forest": "A wide round platform high up on a mast, between hundreds of ropes, rope ladders and white sails like walls. Pulleys, a brass bell and red pennants.",
 "Admiral's golden hall": ("A splendid ship's hall with a curved wall of windows, golden sea gods and a table set for a feast. Velvet chairs, silver plates and crystal decanters.", "golden chandeliers"),
-"Golden sea horse bow": "The front deck of a warship, below the back of a rearing golden sea horse as big as a house. Bronze cannons, white railings and taut ropes.",
+"Golden sea horse bow": "The front deck of a warship, below the back of a rearing golden sea horse as big as a house. Bronze cannons and white railings.",
 }
 C = {
 "Mast with gold coins": ("A thick piece of old mast standing upright, a dozen gold coins nailed all over it.", "The piece of mast stands there with nothing but small holes all over it.", 1.9),

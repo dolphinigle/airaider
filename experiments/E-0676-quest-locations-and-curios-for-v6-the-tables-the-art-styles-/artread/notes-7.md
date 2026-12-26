@@ -1,0 +1,65 @@
+# Notes of reader 7: every mended row (fault numbers of READ-BRIEF.md)
+
+- **the-fairy-chimneys, Fairy in a bottle** (fault 3)
+  - old: She sits smiling on the neck of the open bottle, golden sparks floating around her.
+  - new: The tiny woman with golden wings sits smiling on the neck of the open bottle, golden sparks floating around her.
+- **the-fairy-chimneys, Troll in a chimney** (fault 3)
+  - old: He hangs limply in the rock window, still stuck,
+  - new: The troll hangs limply in the rock window, still stuck,
+- **the-glass-palace, Glass lady full of gold** (fault 3)
+  - old: Only her two glass feet stand there, in a heap of splinters without a coin.
+  - new: Only the two feet of the glass statue stand there, in a heap of splinters without a coin.
+- **the-glass-palace, Half-melted glass knight** (fault 3)
+  - old: He is only a flat, cold lump of glass,
+  - new: The glass knight is only a flat, cold lump of glass,
+- **the-stone-portals, Chamber of seven portals** (fault 5)
+  - old: Old carved signs around each doorway.
+  - new: Carved stone vines around each doorway.
+- **the-black-woods, Sorry werewolf** (fault 3)
+  - old: He sits up straight on the log
+  - new: The werewolf sits up straight on the log
+- **the-black-woods, Bleeding pine** (fault 1)
+  - old: The black trunk is pale and dry,
+  - new: The broken pine trunk is pale and dry,
+- **the-blood-cellars, Coffin racks** (fault 6)
+  - old: Cobwebs and thick stone pillars.
+  - new: Thick stone pillars and coils of rope.
+- **the-blood-cellars, Ghost gambler** (fault 3)
+  - old: He sits at the bare table
+  - new: The pale blue ghost sits at the bare table
+- **the-blood-cellars, Sleeping vampire** (fault 3)
+  - old: He sleeps on with a smile,
+  - new: The vampire sleeps on in his open coffin with a smile,
+- **the-misty-lake-isle, Wailing ghost** (fault 3)
+  - old: The bell hangs still, and she stands beside it
+  - new: The bell hangs still, and the ghost woman stands beside it
+- **the-old-noble-quarter, Old coach house** (fault 6)
+  - old: Harnesses, wheels and cobwebs.
+  - new: Harnesses, spare wheels and fur blankets.
+- **the-red-moon-ballroom, Clockwork dancer** (fault 3)
+  - old: She stands bent forward
+  - new: The metal dancer stands bent forward
+- **the-shuttered-town, Townsfolk's shelter** (fault 4)
+  - old: Bundles, water barrels and garlic wreaths hang and stand between the pillars.
+  - new: Bundles, water jugs and garlic wreaths.
+- **the-vampires-castle, Vain painted countess** (fault 3)
+  - old: She smiles out of her frame
+  - new: The painted countess smiles out of her golden frame
+- **the-dyers-town, Red fountain square** (fault 4)
+  - old: Red-stained steps and pigeonholed walls.
+  - new: Red-stained steps and clay flower pots.
+- **the-dyers-town, King without clothes** (fault 5)
+  - old: A plump, proud king
+  - new: A proud king
+- **the-great-sphinx, Striking stone paw** (fault 4)
+  - old: A giant stone cat's paw, jointed to a short stone pillar with a stone wheel, raised high and slamming down.
+  - new: A giant stone cat's paw on a short stone pillar, raised high and slamming down.
+- **the-ruined-baths, Rug-filled bathhouse** (fault 6)
+  - old: Cracked columns.
+  - new: Brass trays and teapots.
+- **the-ruined-baths, Marble sea god** (fault 6)
+  - old: Stone shells and cracked columns.
+  - new: Giant stone shells and a broken trident.
+- **the-ruined-baths, Ghost emperor in a bathtub** (fault 3)
+  - old: He leans back in the tub
+  - new: The ghost emperor leans back in the tub

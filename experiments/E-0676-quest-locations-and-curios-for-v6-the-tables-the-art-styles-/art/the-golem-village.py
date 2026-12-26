@@ -14,17 +14,17 @@ R = {
 "Great bell square": "A round village square around a tower, on which a giant stone figure holds a hammer over a bell as big as a house. Square houses and round trimmed trees.",
 }
 C = {
-"Golem planting coins": ("A clay golem kneeling at a stone trough of earth, planting gold coins like cabbages in dead straight rows.", "It kneels at the trough with its hands folded, the earth full of small empty holes.", 1.3),
+"Golem planting coins": ("A clay golem kneeling at a stone trough of earth, planting gold coins like cabbages in dead straight rows.", "The clay golem kneels at the trough with its hands folded, the earth full of small empty holes.", 1.3),
 "Golem's stone sandwich": ("A giant sandwich on a stone stool, two thick slices of stone bread with a small locked box between them.", "The two slices of stone bread lie on top of each other on the stool, with nothing between them.", 1.0),
 "Woman on giant chair": ("A dragonkin woman in travel armour, sitting on a giant stone chair far too high for her. Her legs dangle, and she peers down anxiously.", "She stands in front of the giant chair with her hands on her hips and laughs.", 2.2),
-"Rune-binder at work": ("A grinning wolfkin woman in a thick work coat, sitting in the open stone hand of a broken golem. She carves glowing red runes into it with a chisel.", "The stone hand is closed around her like a fist, only her furious face and her roped hands looking out.", 1.5),
+"Rune-binder at work": ("A grinning wolfkin woman in a thick work coat, sitting in the open stone hand of a broken golem. She carves glowing red runes into it with a chisel.", "The stone hand is closed around the wolfkin woman like a fist, only her furious face and her roped hands looking out.", 1.5),
 "Crystal sunflower": ("A big stone flower pot with a tall sunflower of clear, sparkling yellow crystal on a stone stem.", "Only the bare stone stem is left in the flower pot.", 1.8),
 "Giant's tablecloths": ("A stone stool with a high stack of huge snow-white tablecloths on it, perfectly folded.", "The stone stool is empty.", 1.4),
-"Golem with music box": ("A huge stone golem sitting on the ground, holding a tiny golden music box to its ear with two fingers.", "It sits there with its eyes closed, humming, and its hands are empty.", 1.6),
-"Golem with tea tray": ("A stone golem in a small white apron, bowing politely with a big tray of steaming tea and cakes.", "It stands proudly upright with a tray full of empty cups and crumbs.", 1.5),
+"Golem with music box": ("A huge stone golem sitting on the ground, holding a tiny golden music box to its ear with two fingers.", "The stone golem sits there with its eyes closed, humming, and its hands are empty.", 1.6),
+"Golem with tea tray": ("A stone golem in a small white apron, bowing politely with a big tray of steaming tea and cakes.", "The stone golem stands proudly upright with a tray full of empty cups and crumbs.", 1.5),
 "Golem with open chest": ("A huge stone golem guard asleep on its feet, the iron door in its chest wide open. Its glowing red heart lies bare inside.", "The golem is only a heap of stones, its heart lying dark and cold on top.", 1.9),
-"Carpet-beating golem": ("A stone golem beating a big carpet on a wooden frame with a mighty swing. A blast of dust and stones shoots out of the carpet.", "It stands beside the carpet with its arms hanging down, the carpet beater on the ground.", 1.6),
-"Golem in a nightcap": ("A mossy stone golem in a striped nightcap, sitting on a stone stool with its chin on its chest. One glowing eye is just beginning to open.", "It sleeps deeply on its stool, the striped nightcap pulled down over both eyes.", 1.5),
+"Carpet-beating golem": ("A stone golem beating a big carpet on a wooden frame with a mighty swing. A blast of dust and stones shoots out of the carpet.", "The stone golem stands beside the carpet with its arms hanging down, the carpet beater on the ground.", 1.6),
+"Golem in a nightcap": ("A mossy stone golem in a striped nightcap, sitting on a stone stool with its chin on its chest. One glowing eye is just beginning to open.", "The stone golem sleeps deeply on its stool, the striped nightcap pulled down over both eyes.", 1.5),
 "Stubborn kicking mule": ("A bad-tempered grey mule with its ears laid back, kicking out hard with both hind legs.", "The mule stands on all four feet with its ears up, chewing a carrot.", 1.2),
 "Golem door guard": ("A broad iron golem standing in a stone gateway and filling it completely, one hand held up to stop everybody.", "The golem stands beside the gateway and salutes, the gateway wide open.", 2.0),
 }

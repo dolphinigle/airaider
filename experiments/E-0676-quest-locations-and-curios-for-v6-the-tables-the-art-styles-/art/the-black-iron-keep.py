@@ -1,17 +1,17 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Spiked iron wall": "The outer wall of a fortress, built of black iron plates and set with spikes as long as trees. Thick rivets, hanging chains and iron fire baskets.",
+"Spiked iron wall": "The outer wall of a fortress, built of black iron plates and set with spikes as long as trees. Thick rivets and narrow arrow slits.",
 "Moat of spikes": "A deep moat full of iron spikes, with a long chain bridge hanging across it further back. Black iron walls, a spiked gate and old bones.",
 "Forge yard": "A wide yard around a black iron forge as high as a house, with giant bellows and three smoking chimneys. Anvils, heaps of coal and stacked iron bars.",
 "Cage yard": "A narrow yard between high black iron walls, with dozens of empty cages hanging on long chains. Iron winches, hooks and spiked gates.",
-"War beast stables": "A long stable of black stone with iron stalls as big as barns, and huge spiked saddles hanging on the posts. Thick chains, feeding troughs and gnawed bones.",
+"War beast stables": "A long stable of black stone with iron stalls as big as barns, and huge spiked saddles hanging on the posts. Hay racks, feeding troughs and gnawed bones.",
 "Demon barracks": ("A hall of iron beds stacked five high, giant ones at the bottom and tiny ones at the top. Ladders, ragged blankets and horned helmets on hooks.", "iron lamps on chains"),
 "Black armoury": ("A long hall of dark iron with horned black armour in rows and racks of giant axes up to the ceiling. Spiked shields, whetstones and thick iron pillars.", "red glowing fire bowls"),
 "Officers' dining room": ("A dark red dining room with a long iron table and high-backed iron chairs. Paintings of burning cities, silver plates and antlers with candles.", "black candles on the iron table"),
 "Torturer's cellar": ("A dungeon of rough grey stone with a rack, a spiked wheel and tongs on its wall. One cosy corner has flowered curtains, a small rug and a teapot.", "glowing coals and a little table lamp"),
-"Iron battlements": "The top of a high black iron wall with spikes like teeth, and a wide view over burnt black land. Iron fire baskets, chains and a great horn.",
+"Iron battlements": "The top of a high black iron wall with spikes like teeth, and a wide view over burnt black land. Iron fire baskets and a great war horn.",
 "War hall": ("A dark iron hall with a map table as big as a ship and hundreds of captured flags hanging on chains. Iron pillars, little carved soldiers and heavy chairs.", "a ring of fire bowls on chains"),
-"Great furnace": ("A round tower hall of black iron around a furnace shaped like a roaring demon's head, as high as the tower itself. Giant bellows, chains and heaps of coal.", "the fire in the furnace's mouth"),
+"Great furnace": ("A round tower hall of black iron around a furnace shaped like a roaring demon's head, as high as the tower itself. Iron stairs, long pokers and heaps of broken swords.", "the fire in the furnace's mouth"),
 }
 C = {
 "Demon hiring soldiers": ("A fat red demon with horns and a soldier's helmet behind a big drum heaped with shining gold coins. He holds out a handful of them invitingly.", "He sits waiting at the bare drum, his chin on his fist.", None),

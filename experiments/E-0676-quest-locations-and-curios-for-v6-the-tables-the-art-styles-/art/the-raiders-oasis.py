@@ -11,7 +11,7 @@ R = {
 "Cloth-roofed market": "A thieves' market under huge sheets of orange and blue cloth, with wooden stalls of stolen lamps, shoes and curved swords. Heaps of spices and rolled carpets.",
 "Camel head spring": "A red rock wall with a row of old stone camel heads, water running from their mouths into a long stone trough. Green ferns and worn carvings.",
 "Raider chief's tent": ("An enormous silk tent on golden poles, with a throne made of piled-up cushions. Rich hangings, silver trays of fruit and chests of jewels.", "hundreds of small brass lamps"),
-"Half-buried lion": "A giant stone lion with a king's head, half buried in the desert sand, with raiders' tents and red flags between its paws. Broken pillars and wind-worn stone.",
+"Half-buried lion": "A giant stone lion with a king's head, half buried in the desert sand, with raiders' tents and red flags between its paws. Cooking pots and wind-worn stone.",
 }
 C = {
 "Saddle full of coins": ("A richly stitched leather camel saddle on a wooden stand, so stuffed with gold coins that they shine through its splitting seams.", "The saddle hangs flat over its wooden stand, its seams open and nothing inside.", 1.1),
@@ -19,7 +19,7 @@ C = {
 "Woman buried in sand": ("A catfolk woman buried up to her neck in a high heap of sand, only her very annoyed face showing.", "She stands laughing on the flattened heap in dusty travelling clothes and shakes the sand out of her hair.", .7),
 "Buyer of stolen goods": ("A sly dragonkin man in a big turban and silk robe, sitting on a red carpet. He weighs stolen jewels on a small brass scale.", "He lies rolled up in the red carpet with a rope around it, only his turban, his cross face and his slippers sticking out.", None),
 "Giant snake skin": ("The shed skin of a giant snake, with scales like gold coins, draped in loops over a flat rock.", "The flat rock is bare except for a few loose golden scales.", .9),
-"Loaded camel": ("A kneeling camel under a mountain of bundles, pots and rolled cloth, so big that only its head and feet can be seen.", "It kneels there with a bare hump and a happy face, without a single bundle.", 1.7),
+"Loaded camel": ("A kneeling camel under a mountain of bundles, pots and rolled cloth, so big that only its head and feet can be seen.", "The camel kneels there with a bare hump and a happy face, without a single bundle.", 1.7),
 "Hooded falcon": ("A hunting falcon on a wooden perch, wearing a small golden hood with a big ruby on it.", "The falcon sits bare-headed on its perch and blinks. The golden hood is gone.", 1.2),
 "Mint tea table": ("A low brass table with a tall steaming silver teapot, small coloured glasses of mint tea and a plate of honey cakes.", "The coloured glasses are empty, the plate has only crumbs on it, and the teapot has stopped steaming.", .7),
 "Raider stuck in a jar": ("A raider in a headscarf stuck bottom first in a big clay jar, arms and legs in the air, red with rage. His sabre lies on the ground.", "He sulks deep in the clay jar, his hands and boots tied together in the air. The sabre is gone.", 1.3),

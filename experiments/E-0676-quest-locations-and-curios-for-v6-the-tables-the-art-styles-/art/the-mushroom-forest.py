@@ -10,7 +10,7 @@ R = {
 "Hollow stalk house": ("A small round goblin room inside a pale mushroom stalk, with a curved wooden ladder, tiny windows and shelves of jars. A bed of moss and a tin stove.", "a jar of glowing mushrooms"),
 "Goblin brewery": ("A low hall under thick roots, with hollow mushrooms as brewing tubs, foaming over and joined by bent copper pipes. Kegs, ladles and sacks of grain.", "glowing mushrooms between the roots"),
 "Snail shell lane": "A lane of giant empty snail shells used as houses, with little wooden doors, crooked chimneys and lit windows. Mushroom fences, lanterns and buckets.",
-"Red mushroom ring": "A wide clearing inside a perfect ring of red mushrooms with white spots, each as high as a tower. Thick moss, ferns and small glowing mushrooms.",
+"Red mushroom ring": "A wide clearing inside a perfect ring of red mushrooms with white spots, each as high as a tower. Thick moss, snail shells and pale grass.",
 "Highest mushroom cap": "The broad, flat top of a giant mushroom, high above a sea of glowing caps. A goblin shaman's hut of bones and hides, skulls on poles and a smoking kettle.",
 }
 C = {
@@ -22,9 +22,9 @@ C = {
 "Mushroom beer tub": ("A fat hollow mushroom used as a beer barrel, a wooden tap in its stalk, its red cap tipped open like a lid, foam running over.", "The hollow mushroom is empty, and the last drop hangs from its open tap.", 1.2),
 "Swing on pearl necklaces": ("A wooden swing between two thick mushroom stalks, its seat hanging on two long strings of real, shining pearls.", "The swing hangs between the mushroom stalks on two plain ropes.", 1.7),
 "White milk mushroom": ("A fat white mushroom as high as a person, softly shining milk dripping from its cap into a full wooden bowl.", "The mushroom is shrivelled and dry, and the wooden bowl is empty.", 1.0),
-"Giggling goblin guards": ("Two goblin guards, small green men around a bowl of spotted mushrooms, giggling with crossed eyes and full mouths. Their spears lie broken on the ground.", "The two lie on top of each other beside the empty bowl, fast asleep, with silly smiles.", .7),
+"Giggling goblin guards": ("Two goblin guards, small green men around a bowl of spotted mushrooms, giggling with crossed eyes and full mouths. Their spears lie broken on the ground.", "The two goblins lie on top of each other beside the empty bowl, fast asleep, with silly smiles.", .7),
 "Dripping poison mushrooms": ("Three tall, leaning purple mushrooms with spots like skulls, a rain of smoking green poison dripping from their caps.", "All three mushrooms hang their brown, wrinkled caps, dry, without a drop of poison.", 1.9),
-"Screaming mushroom": ("A tall pale mushroom with a face on its stalk, screaming in alarm at the top of its voice, its mouth wide open, its cap shaking.", "It stands there silently, its mouth shut tight, its eyes looking to the side.", 1.4),
-"Springy mushroom": ("A very wide, flat red mushroom, its cap as tight as a drum, flinging a screaming green goblin man high into the air.", "Its cap hangs down soft and wrinkled like an old hat, a dizzy goblin sitting on it.", 1.8),
+"Screaming mushroom": ("A tall pale mushroom with a face on its stalk, screaming in alarm at the top of its voice, its mouth wide open, its cap shaking.", "The mushroom stands there silently, its mouth shut tight, its eyes looking to the side.", 1.4),
+"Springy mushroom": ("A very wide, flat red mushroom, its cap as tight as a drum, flinging a screaming green goblin man high into the air.", "The cap of the red mushroom hangs down soft and wrinkled like an old hat, a dizzy goblin sitting on it.", 1.8),
 "Wall of mushrooms": ("A row of thick brown mushrooms grown together into one solid wall, twice as high as a person.", "The wall of mushrooms has a wide, clean gap in it, big enough to walk through.", 2.0),
 }

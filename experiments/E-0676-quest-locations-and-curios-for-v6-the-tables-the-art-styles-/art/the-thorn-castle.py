@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
-"Thorn thicket": "A dark thicket of black thorn branches as high as houses, with torn banners and lost shields hanging in it. A few red roses, a rusty helmet and twisted roots.",
+"Thorn thicket": "A dark thicket of black thorn branches as high as houses, with torn banners and lost shields hanging in it. A rusty helmet, a broken lance and twisted roots.",
 "Thorn gate": "A closed castle gate of heavy oak and grey stone, with thorn branches as thick as a man's leg growing out of its towers and windows. Rusty chains and red roses.",
 "Sleeping courtyard": "A castle courtyard where the wash tubs, a half-loaded hay wagon and a ladder still stand, all grey with dust. Cobwebs, a stone well and thorn branches on the walls.",
 "Rose-grown stable": "A long stone stable with red roses climbing over its empty wooden stalls and golden saddles. Hay racks, dusty horse blankets and an old royal coach.",
@@ -9,8 +9,8 @@ R = {
 "Queen's sewing room": ("A bright round room with rolls of silk cloth, embroidery frames and half-made dresses, all wrapped in thin thorns. Baskets of yarn, velvet stools and pincushions.", "candles in a silver chandelier"),
 "Dusty birthday hall": ("A banquet hall dressed for a birthday, with paper garlands and wrapped presents, all under thick cobwebs. Long tables, dusty golden plates and carved chairs.", "candles on the long tables"),
 "Wall above the thorns": "The top of a grey castle wall, with a sea of black thorns reaching up to it on the other side. Battlements, a small round tower and a torn royal flag.",
-"Thorn stair tower": ("A round stone tower with one enormous black thorn trunk twisting up its middle, where the winding stairs used to be. Broken steps, narrow doors and red roses.", "torches on the round wall"),
-"Throne in the thorns": ("A throne hall with a giant thorn tree breaking through its floor and holding the golden throne up under the roof. Marble pillars, torn red banners and roses.", "candles in tall golden stands"),
+"Thorn stair tower": ("A round stone tower with one enormous black thorn trunk twisting up its middle, where the winding stairs used to be. Broken steps, narrow doors and fallen stones.", "torches on the round wall"),
+"Throne in the thorns": ("A throne hall with a giant thorn tree breaking through its floor and holding the golden throne up under the roof. Marble pillars and torn red banners.", "candles in tall golden stands"),
 "Royal bedroom": ("A huge dim bedroom with a bed like a small house, its posts and curtains covered with white roses. Dusty velvet chairs, a marble fireplace and thin thorn branches.", "a small fire in the marble fireplace"),
 }
 C = {

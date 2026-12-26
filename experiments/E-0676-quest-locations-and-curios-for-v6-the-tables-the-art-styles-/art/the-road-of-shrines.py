@@ -26,5 +26,5 @@ C = {
 "Staggering procession": ("Three sweating men in pilgrims' cloaks, staggering forward out of control under a far too heavy iron saint on their shoulders.", "The iron saint stands straight on the ground, the three pilgrims resting at its feet.", 1.7),
 "Guard with a giant horn": ("A mountain guard, a man in a thick cloak with puffed red cheeks, his lips on a wooden alarm horn as long as a cart.", "He sits there and shrugs, a thick woollen sock stuck in the end of his horn.", 1.1),
 "Preacher with heavy book": ("A red-faced preacher, a man in black standing on a stone, swinging a huge book down with both hands in a rage.", "He sits on the stone, the huge book open on his knees, and reads peacefully.", 1.4),
-"Fallen stone saint": ("A giant grey stone saint, fallen over and lying on its side, as high as a person even so.", "The stone saint lies broken in two, with a wide path between the pieces.", 1.3),
+"Fallen stone saint": ("A giant grey stone saint, fallen over and lying on its side.", "The stone saint lies broken in two, with a wide path between the pieces.", 1.3),
 }

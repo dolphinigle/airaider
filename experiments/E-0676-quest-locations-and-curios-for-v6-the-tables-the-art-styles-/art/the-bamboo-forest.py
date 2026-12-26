@@ -17,7 +17,7 @@ C = {
 "Masterless swordsman": ("A handsome man in a worn eastern robe and a wide straw hat, kneeling. He holds out his two swords on open hands with a hopeful look.", "He sits up straight with a broad smile, his straw hat pushed back and both swords in his belt.", None),
 "Sorceress on a mat": ("A court sorceress in purple eastern silk, kneeling on a big bamboo mat. She swings two open paper fans, sparks of magic whirling around them.", "She lies rolled up in the bamboo mat and tied with string, only her sour face and her roped hands looking out.", None),
 "Umbrella full of coins": ("A big red paper umbrella standing upside down in a bamboo stand, filled with gold coins like a bowl.", "The umbrella still stands upside down in its stand, with a big hole in its paper and not one coin in it.", 1.3),
-"Panda with a box": ("A fat panda sitting on its bottom, hugging a small locked wooden box like a pillow.", "It sits there hugging and chewing a bundle of green bamboo, without any box.", 1.0),
+"Panda with a box": ("A fat panda sitting on its bottom, hugging a small locked wooden box like a pillow.", "The panda sits there hugging and chewing a bundle of green bamboo, without any box.", 1.0),
 "Hundred-year flower": ("An old grey bamboo stem with one huge, softly glowing white flower on it.", "The old grey bamboo stem ends in a clean cut, without any flower.", 1.8),
 "Cart of bamboo shoots": ("A two-wheeled wooden handcart piled high with fat, fresh bamboo shoots in brown husks.", "The handcart is empty except for a heap of brown husks.", 1.1),
 "Glowing bamboo": ("A thick bamboo stem shining golden from inside, the dark shape of a little statue showing through it.", "A little door stands open in the bamboo stem, with nothing but darkness behind it.", 2.0),

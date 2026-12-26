@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
-"Edge of the great bubble": ("A marble road that begins at a high clear wall of air, with the dark blue sea standing behind it. Broken marble columns, bronze lamp posts and wet seaweed.", "blue glowing corals and bronze lamps"),
+"Edge of the great bubble": ("A marble road that begins at a high clear wall of air, with the dark blue sea standing behind it. Bronze lamp posts, big stranded shells and wet seaweed.", "blue glowing corals and bronze lamps"),
 "Street of drowned columns": ("A broad marble street between rows of broken columns, with seaweed in every window and a shimmering bubble of air high above. Fallen statues, dry fountains and barnacles.", "glowing jars on the broken columns"),
 "Merfolk's shell market": ("A round market square with stalls made of giant upright shells, hung with nets, sponges and strings of dried fish. Coral counters, baskets and ruined marble houses.", "pearl lamps in the shell stalls"),
 "Coral flower beds": ("An old town garden of a marble city, its trees dead and bare, corals in red, yellow and violet growing in the flower beds. Marble benches, urns and a low balustrade.", "the softly glowing corals"),
@@ -21,10 +21,10 @@ C = {
 "Statue with coral hair": ("A statue of a white marble lady, a great tower of bright orange coral growing on her head like hair.", "The marble lady is completely bald, and looks surprised.", 1.8),
 "Jars of fish sauce": ("A wooden stand with four tall clay jars, one of them open and full of golden-brown fish sauce, a long ladle in it.", "The four clay jars stand open and empty in their wooden stand, the ladle on the ground.", 1.1),
 "Crown among sea urchins": ("A golden crown and a sceptre on a purple cushion on a marble stand, black sea urchins packed around them like a thorn hedge.", "The purple cushion lies empty on its marble stand, the black sea urchins still around it.", 1.2),
-"Octopus with towels": ("A friendly pink octopus as big as a person beside a marble bench, holding warm white towels and bottles of golden oil in its arms.", "It sits there content with folded arms, the used towels in a heap and the bottles empty.", 1.1),
+"Octopus with towels": ("A friendly pink octopus as big as a person beside a marble bench, holding warm white towels and bottles of golden oil in its arms.", "The pink octopus sits there content with folded arms, the used towels in a heap and the bottles empty.", 1.1),
 "Hot bronze stove": ("A big bronze stove, glowing red with heat, and two merfolk men in guard's armour, limp and wrinkled before it like dried herrings.", "The stove roars with all its doors open. The two guards lie flat on their backs with their tongues out.", 1.5),
 "Cracked sea pipe": ("A thick marble water pipe on two stone blocks, a hard white jet of water shooting out of a long crack in it.", "The marble pipe is wrapped up tightly all around the crack, and only one drop hangs from it.", 1.1),
 "Water clock with a bell": ("A tall bronze machine with a glass tank, full of water almost to the top. A hammer is raised high over a big bronze bell.", "The glass tank is empty, and the hammer hangs down without touching the big bell.", 1.8),
-"Hungry sharkman": ("A sharkfolk man with a napkin around his neck, leaning far over his plate of seaweed on a small table and snapping with wide open jaws.", "He eats his seaweed obediently with a fork, his eyes on his plate.", 1.2),
+"Hungry sharkman": ("A sharkfolk man with a napkin around his neck, leaning far over his plate of seaweed on a small table and snapping with wide open jaws.", "The sharkfolk man eats his seaweed obediently with a fork, his eyes on his plate.", 1.2),
 "Whirlpool in an archway": ("A marble archway filled by a roaring blue whirlpool, which stands upright and spins like a wheel.", "The marble archway stands open and dripping wet, with nothing in it but air.", 2.1),
 }

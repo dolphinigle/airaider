@@ -11,7 +11,7 @@ R = {
 "Mound chamber": ("A low round room of stacked stone slabs, with spirals carved into them and old skulls in small niches. Clay urns, bronze rings and a stone bench.", "small oil lamps in the niches"),
 "Hill of poles": "A low hill covered with tall crooked poles, each hung with red ribbons, goat skulls and little bells. Heather, boulders and burnt-out candles.",
 "Great carved stone": "One single grey stone as high as a tower, an old bearded god's face carved into it, with hundreds of burning candles at its foot. Moss, wax and wreaths of heather.",
-"Great stone circle": "A huge ring of old grey standing stones with heavy slabs across their tops, and a black altar stone at its far side. Moss, mist and iron fire bowls.",
+"Great stone circle": "A huge ring of old grey standing stones with heavy slabs across their tops, and a black altar stone at its far side. A few fallen stones and iron fire bowls.",
 }
 C = {
 "Barrel of bog butter": ("An ancient black oak barrel full of yellow butter, thick old gold coins sticking out of it all over.", "The barrel is full of butter slices, without a single coin between them.", .75),
@@ -22,7 +22,7 @@ C = {
 "Cart of heather brooms": ("A small wooden handcart stuffed full of new brooms, all made of purple heather.", "The handcart is empty except for a few purple flowers.", 1.0),
 "Magic staff": ("A staff of pure gold with a ruby as big as a fist on its top, stuck deep in a heap of grey stones and shining.", "Only the heap of grey stones is left, with a smoking hole in its top.", 1.4),
 "Shepherdess with wool fat": ("A strong red-haired shepherdess on a stool, holding out a tub of golden, glowing ointment. A bandage roll and a shorn fleece lie at her feet.", "She sits on her stool with shining hands and a satisfied smile, the tub beside her empty.", None),
-"Cauldron of strong arms": ("A big black cauldron of glowing red brew. Two men in red robes drink from it, swelling up into giants with huge muscles that burst their sleeves.", "The brew is grey and dull. The two men stand there as thin as sticks in far too big red robes.", 1.3),
+"Cauldron of strong arms": ("A big black cauldron of glowing red brew. Two men in red robes drink from it, swelling up into giants with huge muscles that burst their sleeves.", "The brew in the black cauldron is grey and dull. The two men stand there as thin as sticks in far too big red robes.", 1.3),
 "Stamping stones": ("Two short, fat standing stones, jumping and stamping so hard that the ground cracks and splinters fly around them.", "The two fat stones stand still, sunk halfway into the ground.", 1.3),
 "Skull among candles": ("A horned skull on a flat stone in a ring of burning black candles. Their smoke rises and takes the shape of a big clawed demon.", "All the black candles are out. The horned skull lies on its stone without any smoke.", 1.7),
 "Angry wicker man": ("A giant man woven out of willow rods, scowling and swinging his thick woven arms.", "Only a heap of loose willow rods is left, with his woven head on top.", 2.1),

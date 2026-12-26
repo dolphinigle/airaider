@@ -25,6 +25,6 @@ C = {
 "Goddess with bright swords": ("A smiling golden statue of a goddess with many arms. In every hand she offers a sword of shining white light, handle first.", "The golden goddess holds out many empty hands, without any light.", 1.8),
 "Wounded cherry tree": ("An old cherry tree with an axe stuck deep in its trunk, hurling a storm of pink petals as sharp as razors.", "The tree stands calm with a bandage around its trunk. The axe and a soft heap of pink petals lie at its foot.", 2.1),
 "Sleeping incense": ("An eastern palace guard with a cloth over his nose and mouth, kneeling and fanning thick blue smoke out of a bowl of incense sticks. A cat lies snoring beside him.", "The incense sticks are out and the smoke is gone. The guard stares into his bowl, and the cat stretches, wide awake.", None),
-"Pushy temple deer": ("A temple stag with a red neckerchief beside an empty bowl, its head lowered, ramming angrily with its sharp antlers.", "It lies there with folded legs and chews, crumbs all over its nose.", 1.4),
+"Pushy temple deer": ("A temple stag with a red neckerchief beside an empty bowl, its head lowered, ramming angrily with its sharp antlers.", "The stag lies there with folded legs and chews, crumbs all over its nose.", 1.4),
 "Gate of paper charms": ("A wooden double gate between two red posts, pasted shut with hundreds of yellow paper charms. Red magic squiggles glow on all of them.", "The gate stands wide open between its posts, the paper charms in a dull heap on the ground.", 2.1),
 }

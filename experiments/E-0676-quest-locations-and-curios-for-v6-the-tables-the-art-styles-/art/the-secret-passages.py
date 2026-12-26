@@ -1,12 +1,12 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Garden drain": "The round mouth of a brick tunnel behind a bent iron grate, a green palace garden showing outside. Ivy, mossy bricks and a trickle of water in a stone gutter.",
-"Brick arch tunnel": ("A long tunnel of red brick arches, one behind the other, with a burning torch on each. Old wooden doors, rusty pipes and cobwebs.", "the burning torches"),
-"Behind the bookcase": ("A rough stone passage that ends at the back of a wooden bookcase. It stands open like a door on a bright golden library. Cobwebs, dusty crates and candle stumps.", "the golden lamps of the library"),
+"Garden drain": "The round mouth of a brick tunnel behind a bent iron grate, a green palace garden showing outside. A trickle of water in a stone gutter, an old rake and stacked flower pots.",
+"Brick arch tunnel": ("A long tunnel of red brick arches, one behind the other, with a burning torch on each. Old wooden doors, rusty pipes and iron rings.", "the burning torches"),
+"Behind the bookcase": ("A rough stone passage that ends at the back of a wooden bookcase. It stands open like a door on a bright golden library. Stacks of old books, a wooden stool and candle stumps.", "the golden lamps of the library"),
 "Peephole corridor": ("A dark, narrow corridor of old wooden planks with a long row of peepholes, each sending a thin beam of light through the dust. Footstools, ear trumpets and cobwebs.", "thin beams of light from the peepholes"),
 "Stairs in the walls": ("A high, cramped shaft between two rough brick walls, criss-crossed by small wooden stairs that lead to little doors. Rope railings, wooden beams and bell wires.", "small oil lamps beside the little doors"),
 "Laundry chute cellar": ("A whitewashed cellar where five wooden chutes end above mountains of white laundry. Wicker baskets, wooden tubs and washing lines.", "hanging lanterns"),
-"Walled-up ballroom": ("A forgotten ballroom with bricked-up windows, white sheets hanging over its crystal chandeliers, tall mirrors and golden chairs. Gilded pillars, peeling silk wallpaper and cobwebs.", "a few candles in golden wall holders"),
+"Walled-up ballroom": ("A forgotten ballroom with bricked-up windows, white sheets hanging over its crystal chandeliers, tall mirrors and golden chairs. Gilded pillars, peeling silk wallpaper and a forgotten harp.", "a few candles in golden wall holders"),
 "Escape boat canal": ("A low canal under a vault of old stone, with a small golden royal boat tied up on the black water. Blue velvet cushions, iron rings and packed travelling chests.", "a lantern on the boat's bow"),
 "Spies' dressing room": ("A long wood-panelled closet with rows of wigs, false beards, hats and servants' coats around one mirror with lamps. Pots of face paint and shoes of every kind.", "the lamps around the mirror"),
 "Secret study": ("A tiny round study of dark wood, with walls of pigeonholes full of letters and a big map of a palace. A small desk, a velvet armchair and sealing wax.", "a green glass desk lamp"),

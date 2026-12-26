@@ -1,0 +1,122 @@
+# Notes 3: rows mended in the fresh read (job 3, 30 places)
+
+- **the-empty-abbey**, Frosted abbey gate, fault 6
+  - old: Icicles, an oak door and a frosted stone wall.
+  - new: An oak door and a frosted stone wall.
+- **the-empty-abbey**, Frosted choir balcony, fault 6
+  - old: Frost on the carvings, icicles on the railing.
+  - new: Thick frost on the carvings and the railing.
+- **the-flooded-mine**, Rail tunnel, fault 6
+  - old: A line of old brass lamps, a tipped ore cart and puddles of black water.
+  - new: A line of old brass lamps, a dropped shovel and puddles of black water.
+- **the-ghost-ship**, Black gangway, fault 6
+  - old: Thick mooring ropes, seaweed and rows of closed hatches.
+  - new: Thick mooring ropes and rows of closed hatches.
+- **the-ghost-ship**, Passengers' dining room, fault 6
+  - old: Seaweed, tarnished silver dishes and faded velvet.
+  - new: Tarnished silver dishes and faded velvet.
+- **the-ghost-ship**, Ghost wheel deck, fault 6
+  - old: Torn grey sails and hanging seaweed.
+  - new: Coiled ropes and a brass compass on a stand.
+- **the-land-of-the-dead**, Lantern road, fault 6
+  - old: Pale grass and low white flowers.
+  - new: Pale grass and grey boulders.
+- **the-land-of-the-dead**, River of stone faces, fault 6
+  - old: Pale reeds and white flowers.
+  - new: Pale reeds and thin mist.
+- **the-land-of-the-dead**, Moon pool, fault 6
+  - old: A low rim of white stones and pale flowers.
+  - new: A low rim of white stones and silver grass.
+- **the-land-of-the-dead**, Last stairs to heaven, fault 6
+  - old: White flowers and stone lanterns.
+  - new: Stone urns and stone lanterns.
+- **the-lost-camp**, Glacier crevasse, fault 6
+  - old: Icicles, iron ice hooks and hanging snow.
+  - new: Iron ice hooks and hanging snow.
+- **the-lost-camp**, Blue ice tunnel, fault 6
+  - old: Ice axes, icicles and frozen bubbles.
+  - new: Ice axes and frozen bubbles.
+- **the-captured-fort**, Commander's ruined office, fault 6
+  - old: Torn maps, a tipped bookcase and gnawed bones.
+  - new: Torn maps and a tipped bookcase.
+- **the-looted-temple**, Torn book room, fault 6
+  - old: Loose torn pages, blankets and gnawed bones.
+  - new: Loose torn pages, patched blankets and tin mugs.
+- **the-goblin-cliff**, Forest of ladders, fault 6
+  - old: Icicles, frayed ropes and small resting platforms.
+  - new: Frayed ropes and small resting platforms.
+- **the-goblin-cliff**, Windy flag platform, fault 6
+  - old: Rope railings, icicles and a brass war horn on a stand.
+  - new: Rope railings and a brass war horn on a stand.
+- **the-mushroom-forest**, Red mushroom ring, fault 6
+  - old: Thick moss, ferns and small glowing mushrooms.
+  - new: Thick moss, snail shells and pale grass.
+- **the-ogre-bridge**, Bone arch, fault 6
+  - old: Giant skulls, cobwebs and hanging moss.
+  - new: Giant skulls and cobwebs.
+- **the-ogre-bridge**, Inside the bridge pillar, fault 6
+  - old: Hanging chains, green moss and fishing nets.
+  - new: Hanging chains and fishing nets.
+- **the-dungeons**, Ball and chain store, fault 6
+  - old: Shackles on hooks and a handcart.
+  - new: Heaps of loose chain and a handcart.
+- **the-ghost-ship**, Angry albatross, fault 3
+  - old: It sits peacefully
+  - new: The albatross sits peacefully
+- **the-mushroom-forest**, Screaming mushroom, fault 3
+  - old: It stands there silently
+  - new: The mushroom stands there silently
+- **the-mushroom-forest**, Springy mushroom, fault 3
+  - old: Its cap hangs down
+  - new: The cap of the red mushroom hangs down
+- **the-mushroom-forest**, Giggling goblin guards, fault 3
+  - old: The two lie
+  - new: The two goblins lie
+- **the-ogre-bridge**, Snapping turtle, fault 3
+  - old: It sits there
+  - new: The turtle sits there
+- **the-wagon-camp**, Chained horn beast, fault 3
+  - old: It lies calmly
+  - new: The shaggy beast lies calmly
+- **the-wagon-camp**, Chest on wheels, fault 3
+  - old: The spiked lid is open, and there is nothing inside but dust.
+  - new: The spiked lid of the iron chest is open, and there is nothing inside but dust.
+- **the-goblin-caves**, Goblins' tug of war, fault 3
+  - old: The two sit
+  - new: The two goblins sit
+- **the-goblin-caves**, Goblin with bagpipes, fault 3
+  - old: The bag hangs flat with a big hole in it. He blows
+  - new: The bagpipes hang flat with a big hole in the bag. He blows
+- **the-goblin-cliff**, Snowball goblins, fault 3
+  - old: The three sit there
+  - new: The three goblins sit there
+- **the-looted-temple**, Goblin choir, fault 3
+  - old: The three sit
+  - new: The three goblins sit
+- **the-town-on-trial**, Goat on trial, fault 3
+  - old: It lies
+  - new: The goat lies
+- **the-town-on-trial**, Heap of brooms, fault 3
+  - old: The heap is parted
+  - new: The heap of brooms and cauldrons is parted
+- **the-looted-temple**, Door with missing gems, fault 2
+  - old: three empty, glowing holes in it, chisel marks around them.
+  - new: three empty holes in the shape of cut gems in it, chisel marks around them.
+- **the-junk-town**, Goblin scrap buyer, fault 1
+  - old: A painted pot hangs over him.
+  - new: A board painted with a cooking pot hangs over him.
+- **the-war-camp-in-the-woods**, War banner, fault 2
+  - old: A big pink pig with a silly smile covers the whole skull. The axes under the banner are
+  - new: A big pink pig with a silly smile is painted over the whole skull on the banner. The axes under it are
+- **the-burned-wizards-college**, Shining crystal, fault 2
+  - old: sending a strong beam of white light straight up.
+  - new: sending a strong beam of white light straight up like a signal fire.
+- **the-town-on-trial**, Bed of hot coals, fault 2
+  - old: A long, knee-high iron bed of red-hot coals,
+  - new: A long, knee-high heap of red-hot coals,
+- **the-town-on-trial**, Bed of hot coals, fault 2
+  - old: The iron bed is full of grey, cold coals,
+  - new: The long heap of coals is grey and cold,
+- **the-road-of-shrines**, Fallen stone saint, fault 4
+  - old: fallen over and lying on its side, as high as a person even so.
+  - new: fallen over and lying on its side.

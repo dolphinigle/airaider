@@ -17,7 +17,7 @@ C = {
 "Man afraid of heights": ("A big, muscular wolfkin man clinging to a stout wooden post with arms and legs, his eyes squeezed shut.", "He stands beside the post with open eyes and a proud grin, both thumbs up.", None),
 "Songbird catcher": ("An elf man in a green hat, kneeling at a cut branch and painting it with thick glue, an empty bird cage beside him.", "He sits stuck to his branch with roped hands and a very cross face, white feathers glued all over him.", None),
 "Peach with a golden stone": ("A giant half-eaten peach, its stone a big lump of pure, shining gold.", "The giant half-eaten peach has only a wet, empty hollow where its stone was.", .8),
-"Sewn-up leaf": ("A giant green leaf on a thick upright twig, sewn up into a bag with grass thread, the corner of a small box sticking out.", "The giant leaf hangs open and slack on its twig, a few loose grass threads on it.", 1.4),
+"Sewn-up leaf": ("A giant green leaf on a thick upright twig, sewn up into a bag with grass thread, the corner of a small box sticking out.", "The giant leaf hangs open, slack and empty on its twig, a few loose grass threads on it.", 1.4),
 "Giant drop of amber": ("A drop of golden amber as tall as a person, hardened on a stump of bark, a warm light inside it.", "Only the stump of bark is left, with a few golden crumbs on it.", 1.2),
 "Burst wool pod": ("A brown seed pod as tall as a person, burst open down its front, soft white wool swelling out of it.", "The brown pod stands open and empty, a few white flakes on its edges.", 1.0),
 "Magpie's shiny nest": ("A big magpie in a round nest full of spoons, keys and buttons, a golden crown set with jewels among them.", "The magpie sits in its nest with a glittering spoon in its beak, and the crown is gone.", 1.0),

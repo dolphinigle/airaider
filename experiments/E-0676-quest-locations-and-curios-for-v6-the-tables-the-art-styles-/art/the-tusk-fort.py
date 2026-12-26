@@ -3,7 +3,7 @@ R = {
 "Below the tusk wall": "A bare round hill with a ring of thousands of white mammoth tusks around its top, like a giant crown. Watch platforms, red flags and a winding path.",
 "Ditch of antlers": "A deep ditch filled to its edge with sharp old antlers, crossed by a wide log bridge. Skulls on stakes and a high wall of white tusks.",
 "Gate of ribs": "A long gateway under a row of giant mammoth ribs that meet overhead, skull lamps hanging between them. Hide curtains, tied tusks and red cords.",
-"Curved wall lane": "A lane curving between a high wall of white tusks and a row of low log houses with grass on their roofs. Barrels, spears and drying hides.",
+"Curved wall lane": "A lane curving between a high wall of white tusks and a row of low log houses with grass on their roofs. Woven baskets, spears and drying hides.",
 "Tower of thigh bones": "A square watchtower built of giant mammoth thigh bones tied with leather, in a small yard full of stacked firewood. A bone ladder, a signal horn and a hide roof.",
 "Yard of hide mammoths": "A training yard with three life-size mammoths made of poles and hides, spears sticking out of them. Racks of spears, straw bales and a fence of bones.",
 "Tusk store": ("A long, dim plank shed with hundreds of white mammoth tusks stacked along its walls like firewood. Ropes, sledges and carving tools.", "bone lamps hanging from the beams"),

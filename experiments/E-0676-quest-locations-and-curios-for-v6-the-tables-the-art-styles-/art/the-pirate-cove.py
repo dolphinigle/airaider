@@ -15,16 +15,16 @@ R = {
 }
 C = {
 "Pirate's sea chest": ("A black sea chest with a heavy chain wound around it. On its lid grins a big brass skull with green jewels for eyes.", "The lid with the skull stands open and the chest is empty. The chain lies on the ground.", .6),
-"Buried box": ("A heap of fresh sand with a cross of two red boards on top. The corner of a small wooden box sticks out of its side.", "The heap is dug open, with an empty hollow in it. The red cross lies on the ground.", .95),
+"Buried box": ("A heap of fresh sand with a cross of two red boards on top. The corner of a small wooden box sticks out of its side.", "The heap of sand is dug open, with an empty hollow in it. The red cross lies on the ground.", .95),
 "Sailor on the plank": ("A big orc sailor with roped hands, trembling on the end of a plank. It sticks out from stacked barrels over a wide tub, where a shark waits with its mouth open.", "The sailor stands grinning beside the tub, his hands free. The plank is empty, and the shark looks disappointed.", 2.1),
 "Pirate on an anchor": ("A dragonkin woman with an eyepatch and a red headscarf, sitting on a big iron anchor and drinking rum from the bottle, a cutlass in her belt.", "She sulks on the same anchor, chained to it around the waist, her wrists in irons. Cutlass and bottle lie on the ground.", None),
 "Ghost ship's wheel": ("A ship's steering wheel of glowing green crystal on a wooden post, turning by itself in a thin green mist.", "Only the bare wooden post is left.", 1.2),
 "Rum barrels": ("Six small rum barrels stacked in a pyramid on a low sledge, with a tin cup on a chain.", "The sledge is empty except for the tin cup on its chain.", .9),
-"Shark with golden teeth": ("A stuffed shark on a wooden stand, grinning from ear to ear with a full set of golden teeth.", "It grins just as wide without a single tooth.", 1.0),
+"Shark with golden teeth": ("A stuffed shark on a wooden stand, grinning from ear to ear with a full set of golden teeth.", "The stuffed shark grins just as wide on its stand, without a single tooth.", 1.0),
 "Crate of oranges": ("A big open crate heaped with juicy oranges and lemons, one of them cut in half.", "The crate is empty, with a heap of peel beside it.", .65),
 "Parrot giving orders": ("A red and blue parrot in a tiny captain's hat, squawking orders from its perch. Two burly, puzzled pirates kneel before it and lay down their cutlasses.", "The pirates are gone, their cutlasses lie under the perch, and the parrot spreads its wings proudly.", 1.05),
 "Snapping crabs": ("A crowd of big red crabs with raised, snapping claws, an empty wicker basket among them.", "The basket is full and tied shut, a few red claws sticking out between the twigs. No crab is left outside.", .5),
 "Pirate hiring sailors": ("A broad pirate with a red beard behind a small table of gold coins, handing shining cutlasses to three grim men.", "He sits alone at the table, his chin on his fists, the cutlasses lying unused in front of him.", None),
-"Slapping figurehead": ("A ship's figurehead come to life on a wooden block: a painted wooden lady, cross, slapping all around her with very long wooden arms.", "She stands with folded arms, a silk shawl around her shoulders and a satisfied smile.", 1.6),
+"Slapping figurehead": ("A ship's figurehead come to life on a wooden block: a painted wooden lady, cross, slapping all around her with very long wooden arms.", "The painted wooden lady stands on her block with folded arms, a silk shawl around her shoulders and a satisfied smile.", 1.6),
 "Whale bone gate": ("A gate of thick tarred planks between two standing whale jaw bones, held shut by a chain and a padlock as big as a head.", "The gate stands wide open between the jaw bones, the chain hanging down.", 1.9),
 }

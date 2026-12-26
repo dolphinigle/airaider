@@ -1,0 +1,77 @@
+# Notes 6: rows mended in the fresh read
+
+- **the-border-wall**, Golden treaty seal (before), fault 5
+  - old: An old parchment treaty on a slanted stone desk, with a golden seal as big as a plate stuck to it with red wax.
+  - new: An old parchment treaty, folded shut, on a slanted stone desk, with a golden seal as big as a plate stuck to it with red wax.
+- **the-border-wall**, Golden treaty seal (after), fault 5
+  - old: The old treaty lies on the stone desk with only a round red stain of wax on it.
+  - new: The folded old treaty lies on the stone desk with only a round red stain of wax on it.
+- **the-border-wall**, Giant nesting doll (after), fault 3
+  - old: Her upper half stands beside her lower half, and she is empty inside.
+  - new: The upper half of the painted wooden doll stands beside her lower half, and she is empty inside.
+- **the-endless-battlefield**, Field of hanging arrows (room), fault 6
+  - old: A muddy field under thousands of arrows that hang quite still in the air, all pointing down. Abandoned shields, torn flags and a broken cart.
+  - new: A muddy field under thousands of arrows that hang quite still in the air, all pointing down. Abandoned shields, helmets and a broken cart.
+- **the-forest-camp**, Careless tree fellers (before), fault 2
+  - old: Two men in soldiers' blue coats swinging axes without looking up, a tall pine crashing down over them, others already lying on the ground.
+  - new: Two men in soldiers' blue coats swinging axes without looking up, a tall pine crashing down beside them, others already lying on the ground.
+- **the-river-crossing**, Box on an anchor (after), fault 2
+  - old: The rusty anchor stands in its wooden rack, a few loose ropes hanging from it.
+  - new: The rusty anchor stands in its wooden rack, a few loose ropes hanging from it, the box gone.
+- **the-siege-tunnels**, Stubborn pit pony (after), fault 2
+  - old: The shaggy pony stands peacefully before its cart, munching a carrot.
+  - new: The shaggy pony has pulled its cart aside and stands munching a carrot, the way beside it free.
+- **the-star-fort**, Bundle of captured flags (after), fault 2
+  - old: The colourful flags hang loose on their poles in the iron holder, the rope on the ground.
+  - new: The colourful flags hang loose on their poles in the iron holder, the rope on the ground and the box gone.
+- **the-star-fort**, Barrel of boot polish (after), fault 2
+  - old: The barrel is empty except for the brush, a few black smears on its rim.
+  - new: The barrel is empty except for the brush, a few black smears on its rim, and all the tins are gone.
+- **the-bell-temple**, Red bell maples (room), fault 6
+  - old: Old maple trees with bright red leaves, bronze bells of every size hanging in their branches like fruit. Mossy roots, stone lanterns and a low bamboo fence.
+  - new: Old maple trees with bright red leaves, bronze bells of every size hanging in their branches like fruit. Mossy roots, drifting leaves and a low bamboo fence.
+- **the-bell-temple**, House-sized bell (room), fault 6
+  - old: The top of a temple hill with a mossy bronze bell as big as a house, hanging under a great curved roof on red pillars. Stone lanterns and old pines.
+  - new: The top of a temple hill with a mossy bronze bell as big as a house, hanging under a great curved roof on red pillars. Thick ropes, incense bowls and old pines.
+- **the-bell-temple**, Seven bell puzzle (after), fault 3
+  - old: The golden bars stand open, with an empty velvet hollow behind them.
+  - new: The golden bars of the carved chest stand open, with an empty velvet hollow behind them.
+- **the-holy-grotto**, Three springs (room), fault 6
+  - old: A round mossy cave where three thin springs fall from three holes in the wall into three stone basins. Ferns, wooden ladles and prayer ribbons.
+  - new: A round mossy cave where three thin springs fall from three holes in the wall into three stone basins. Wooden ladles, clay cups and prayer ribbons.
+- **the-holy-lake**, Pilgrims' pier (room), fault 6
+  - old: A long wooden pier running straight out into a still lake, with white flags along it and a small wooded island far away. Moored rowing boats and stone lanterns.
+  - new: A long wooden pier running straight out into a still lake, with white flags along it and a small wooded island far away. Moored rowing boats and coils of rope.
+- **the-holy-lake**, Round bridge (room), fault 6
+  - old: A high, round wooden bridge over a narrow arm of a still lake, making a full circle with its own reflection. Weeping willows, irises and stone lanterns.
+  - new: A high, round wooden bridge over a narrow arm of a still lake, making a full circle with its own reflection. Weeping willows, irises and tall reeds.
+- **the-old-gods-shrine**, Old dance stage (room), fault 6
+  - old: A wooden dance stage with a sagging roof on four pillars, one big faded pine tree painted on its back wall. Torn silk curtains, a cracked drum and creeping ivy.
+  - new: A wooden dance stage with a sagging roof on four pillars, one big faded pine tree painted on its back wall. Torn silk curtains, a cracked drum and fallen roof tiles.
+- **the-old-gods-shrine**, Court of giant foxes (room), fault 6
+  - old: A wide overgrown courtyard between two sitting stone foxes as high as houses, small trees growing on their backs. Cracked walls, ivy and broken red pillars.
+  - new: A wide overgrown courtyard between two sitting stone foxes as high as houses, small trees growing on their backs. Cracked walls, tall weeds and a toppled bronze incense burner.
+- **the-peak-shrine**, Planks on the cliff (room), fault 6
+  - old: A sheer grey cliff with a walkway of planks fixed to it, winding from corner to corner high above the clouds. Rusty chains, iron pegs and tattered prayer flags.
+  - new: A sheer grey cliff with a walkway of planks fixed to it, winding from corner to corner high above the clouds. Rusty chains, iron pegs and small crooked pines.
+- **the-peak-shrine**, Snowy lantern stairs (room), fault 6
+  - old: A steep white stairway cut into a snow slope, small stone lanterns glowing beside its steps. Snowdrifts, dark rocks and a rope railing with prayer flags.
+  - new: A steep white stairway cut into a snow slope, small stone lanterns glowing beside its steps. Snowdrifts, dark rocks and a rope railing with icicles.
+- **the-sacred-grove**, Ribbon birches (room), fault 6
+  - old: A light wood of slim white birches, every trunk tied with long ribbons in red, yellow and blue. Bluebells, small ferns and carved wooden charms on strings.
+  - new: A light wood of slim white birches, every trunk tied with long ribbons in red, yellow and blue. Bluebells, pale grass and carved wooden charms on strings.
+- **the-sacred-grove**, Stepping stone brook (room), fault 6
+  - old: A clear brook with a line of round stepping stones across it, hundreds of little towers of piled pebbles along its banks. Moss, ferns and leaning alders.
+  - new: A clear brook with a line of round stepping stones across it, hundreds of little towers of piled pebbles along its banks. Yellow marsh flowers and leaning alders.
+- **the-sacred-grove**, Ring of seven trees (room), fault 6
+  - old: Seven giant trees in a wide ring, their crowns grown together high above into one great green dome. Straw ropes around the trunks, and mossy roots like walls.
+  - new: Seven giant trees in a wide ring, their crowns grown together high above into one great green dome. Mossy roots like walls, and hanging creepers.
+- **the-spirit-tree**, Sewn-up leaf (after), fault 2
+  - old: The giant leaf hangs open and slack on its twig, a few loose grass threads on it.
+  - new: The giant leaf hangs open, slack and empty on its twig, a few loose grass threads on it.
+- **the-city-of-gold**, Golden snake bridge (room), fault 6
+  - old: A wide brown jungle river with a stone bridge whose two railings are long golden snakes. Water lilies, hanging vines and stepped temples above the trees.
+  - new: A wide brown jungle river with a stone bridge whose two railings are long golden snakes. Reeds, a dugout canoe and stepped temples above the trees.
+- **the-giants-castle**, Roofless throne hall (room), fault 6
+  - old: A ruined castle hall open to the sky, with a stone throne as high as a tower, a tribe's painted banners on its legs. Broken pillars, totem poles and ivy.
+  - new: A ruined castle hall open to the sky, with a stone throne as high as a tower, a tribe's painted banners on its legs. Totem poles, fallen roof beams and giant rusty shields.

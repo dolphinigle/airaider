@@ -24,7 +24,7 @@ C = {
 "Cake with a file": ("A tall cream cake on a small wooden table, the end of an iron file sticking out of it.", "Only crumbs and the iron file are left on the plate on the table.", 1.1),
 "Giant in a small cage": ("A giant man in grey prison clothes, squeezed into a small iron cage, bending two of its bars apart with his bare hands.", "The cage door is open. The giant sits before it, stretching his arms and grinning.", 1.4),
 "Cook throwing cabbages": ("A furious, fat cook in a dirty apron beside a heap of cabbages, hurling one with each hand.", "The cook sits on the heap of cabbages and beams, holding out a full bowl of soup.", None),
-"Wire with bells": ("A thin wire at knee height between two wooden posts, hung with a row of brass alarm bells.", "The brass bells hang silent on their wire between the posts, each one stuffed full.", .6),
-"Wild sewing machine": ("An iron sewing machine as big as a horse, running wildly by itself, its needle as long as a sword stabbing down.", "Its leather belt hangs down in two pieces, and the big needle stands still.", 1.5),
+"Wire with bells": ("A thin wire at knee height between two wooden posts, hung with a row of brass alarm bells.", "The brass bells hang silent on their wire between the posts, each one stuffed full of something soft and white.", .6),
+"Wild sewing machine": ("An iron sewing machine as big as a horse, running wildly by itself, its needle as long as a sword stabbing down.", "The big sewing machine stands still, its leather belt hanging down in two pieces.", 1.5),
 "Corrupt guard": ("A high barred iron gate between two stone posts. A guard with a ring of keys leans on it, whistling, one open hand held out.", "The barred gate stands wide open. The guard beside it looks the other way, his hand closed.", 1.7),
 }

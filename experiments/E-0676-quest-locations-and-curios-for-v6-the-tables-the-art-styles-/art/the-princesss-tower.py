@@ -2,7 +2,7 @@
 R = {
 "Suitors' path": "A green path winding up a steep mountainside, its edges heaped with withered bouquets and broken lutes. Crushed velvet hats, faded ribbons and grey rocks.",
 "Suitors' camp": "A flat mountain meadow with a half circle of pink, gold and blue silk tents, each with another painted coat of arms. Lances, folding chairs and vases of roses.",
-"Roofed gorge bridge": "A covered wooden bridge with plank walls, little windows and a long shingle roof, crossing a deep green gorge. Mossy cliffs, ferns and pine trees.",
+"Roofed gorge bridge": "A covered wooden bridge with plank walls, little windows and a long shingle roof, crossing a deep green gorge. Steep cliffs, pine trees and flower boxes under the windows.",
 "Waterfall ledge": "A round hollow in a grey cliff with a thin white waterfall, the rock covered all over with scratched hearts. Ferns, wet moss and a clear pool.",
 "Tower without a door": "The bottom of a huge round tower of pale stone, without any door, broken ladders of every length leaning against it. Climbing roses, snapped ropes and grappling hooks.",
 "Thorny rose tunnel": "A dim tunnel through rose stems as thick as arms, with long thorns and pink roses glowing all along its walls. Torn scraps of silk and a lost helmet in the thorns.",

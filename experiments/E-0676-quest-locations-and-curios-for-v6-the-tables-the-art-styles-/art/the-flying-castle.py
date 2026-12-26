@@ -25,6 +25,6 @@ C = {
 "Lightning cannon": ("A big golden cannon, loaded with a crackling ball of lightning, pointing straight at a golden war chariot close before its mouth.", "The golden cannon is smoking, and the war chariot before it is only a black, broken heap with one wheel.", 1.2),
 "Bowling angels": ("Two laughing angels with white wings and halos, bowling heavy black thunder balls that spray sparks and lightning as they roll.", "The two angels sit side by side on their quiet black balls and smile.", None),
 "Wheel with an eye": ("A great golden wheel with white wings and one huge eye in its middle, floating upright and searching with a bright beam of light.", "The golden wheel rests on the ground, its wings folded, its light out and its huge eye shut.", 1.9),
-"Kicking winged horse": ("A white horse, its big wings strapped down with a tight belt, kicking out wildly with its hind legs.", "It stands calmly on all four hooves with its wings spread wide, the belt on the ground.", 1.6),
+"Kicking winged horse": ("A white horse, its big wings strapped down with a tight belt, kicking out wildly with its hind legs.", "The white horse stands calmly on all four hooves with its wings spread wide, the belt on the ground.", 1.6),
 "Floating rocks in a gate": ("Five big grey rocks floating in a white stone gateway, bumping into each other and filling it from side to side.", "The rocks float high up under the arch of the white gateway, and the way below them is free.", 2.3),
 }

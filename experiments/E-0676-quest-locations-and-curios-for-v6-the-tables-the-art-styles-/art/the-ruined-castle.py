@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Castle hill": "A grassy hill with a winding cart track, the jagged towers of a ruined stone castle on its top. Broken walls, thorn bushes and fallen blocks in the grass.",
-"Broken gatehouse": "A stone castle gate between two round towers, one of them still standing, the other lying in pieces in the dry moat. A crooked drawbridge, rusty chains and ivy.",
+"Broken gatehouse": "A stone castle gate between two round towers, one of them still standing, the other lying in pieces in the dry moat. A crooked drawbridge and rusty chains.",
 "Ivy courtyard": "A wide castle courtyard with ivy up to its battlements, crooked stone stairs and one old chestnut tree. A broken wooden gallery, arched doorways and a stone trough.",
 "Split tower": "A round stone tower split open from top to bottom, its winding stairs and fireplaces hanging in the open air. Broken floor beams, torn tapestries and heaps of fallen stone.",
 "Ruined castle kitchen": ("A round stone kitchen built under one single giant chimney, its walls black with soot. Big bread ovens, rusty spits, cracked pots and a split oak table.", "daylight falling down the giant chimney"),
@@ -10,7 +10,7 @@ R = {
 "Knights' bedroom": ("A long stone room with a row of broken wooden beds, an old suit of armour tucked up under the blanket in every one. Shields over the beds, chests and candlesticks.", "a candle beside every bed"),
 "Ivy chapel": "A small stone chapel with tall empty windows full of ivy, the daylight shining green through the leaves. A mossy altar, broken benches and fallen roof beams.",
 "Tower top": "The flat top of a high round stone tower with broken battlements, far above hills and woods. A bent flagpole, a rusty signal basket and a trapdoor.",
-"Roofless great hall": "A huge stone hall without a roof, with two rows of pointed arches and a long stone table on a platform. Ivy, broken high-backed chairs and rags of old banners.",
+"Roofless great hall": "A huge stone hall without a roof, with two rows of pointed arches and a long stone table on a platform. Broken high-backed chairs and rags of old banners.",
 "Throne at the edge": "A stone throne room broken off in the middle, its throne at the very edge, the long royal carpet hanging down over the drop. Broken pillars, torn curtains and half a vault.",
 }
 C = {

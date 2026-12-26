@@ -2,11 +2,11 @@
 R = {
 "Between the stone legs": "A flattened field in the shadow of a stone fortress, between four stone legs as thick as towers that carry it high above. Crushed trees, hanging chains and moss.",
 "Foot of the fortress": "A stone foot as big as a farmhouse, with an iron staircase bolted to the giant leg above it. Squashed fences, cracked mud and thick rivets.",
-"Stone knee joint": ("A round stone chamber around one giant stone ball shining with oil, the knee of a walking fortress. Oil barrels, thick iron bands and a ladder.", "oil lamps on the curved wall"),
+"Stone knee joint": ("A round stone chamber around one giant stone ball shining with oil, the knee of a walking fortress. Oil cans, thick iron bands and a ladder.", "oil lamps on the curved wall"),
 "Swaying courtyard": "A leaning castle courtyard where everything is tied down with ropes, the well, the barrels and even the small trees. Stone walls, crooked towers and iron rings.",
 "Lever and gear room": ("A round stone room with four iron levers as high as trees, in front of a wall of huge turning stone gears. Iron steps, chains and oil cans.", "lanterns swinging on chains"),
 "Tied-down dining room": ("A long dining room with its wooden tables bolted fast, cups on hooks, and lamps that all hang crooked. Benches on chains and plates behind wooden bars.", "the crooked hanging lamps"),
-"Cargo hatch room": ("A stone storeroom with stacks of crates in nets, and a big open hatch at its back, with the land passing by below. A winch, ropes and barrels.", "a lantern on the winch"),
+"Cargo hatch room": ("A stone storeroom with stacks of crates in nets, and a big open hatch at its back, with the land passing by below. A winch, ropes and iron hooks.", "a lantern on the winch"),
 "Stone vein corridor": ("A low, narrow corridor with stone pipes as thick as barrels along its walls, red light pulsing through them like blood. Black stone and iron clamps.", "the pulsing red light in the pipes"),
 "Throwing arm deck": "A wide open castle roof with one gigantic stone arm on it, built to throw rocks, beside a hill of boulders. Battlements, thick ropes and iron winches.",
 "Windy roof garden": "A small garden on a castle roof, with bean rows and apple trees that all lean backwards from the wind. Low battlements, a watering barrel and ropes.",

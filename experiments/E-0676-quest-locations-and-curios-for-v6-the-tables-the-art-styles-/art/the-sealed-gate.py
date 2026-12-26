@@ -2,16 +2,16 @@
 R = {
 "Road of stone guards": "A snowy mountain road between two rows of stone guards as high as houses, with snow on their helmets. Icicles, huge stone axes and steep cliffs.",
 "Explorers' dig": "A big square hole dug out of deep snow, with ladders, lanterns on poles and the top of a giant stone helmet in it. Shovels, sledges and tents.",
-"Chained pass": "A narrow pass between two sheer grey rock walls, with rusty chains as thick as trees stretched across it high above. Icicles and iron rings.",
+"Chained pass": "A narrow pass between two sheer grey rock walls, with rusty chains as thick as trees stretched across it high above. Iron rings and drifts of snow.",
 "Fallen stone guard": "A giant stone guard lying broken on its side in the snow, its bearded head as big as a hut. A snapped axe and scattered stone fingers.",
 "Great sealed door": "A round door of stone and metal, as tall as a castle, set into a snowy cliff and covered with rings and bolts. Broad steps and frozen stone lamps.",
 "Machine ice cave": ("A cave of clear blue ice, with huge iron arms, wheels and claws frozen deep inside its walls. Icicles and frosted pipes.", "explorers' lanterns gleaming in the ice"),
-"Hall of empty niches": ("A long stone hall with a row of tall niches in its wall, each with the dusty outline of a guard that has left. Cobwebs and square pillars.", "small dim blue lamps above the niches"),
+"Hall of empty niches": ("A long stone hall with a row of tall niches in its wall, each with the dusty outline of a guard that has left. Cobwebs and cracked stone pedestals.", "small dim blue lamps above the niches"),
 "Dripping pipe hall": ("A low hall whose walls and roof are thick copper pipes, the last ice on them melting. Steam, puddles and big valves.", "red-hot pipes and orange lamps"),
 "Iron bridge shaft": ("A square stone shaft without a bottom, with an iron bridge hanging across it on long chains. Frost, giant hooks and rusty ladders.", "pale lamps, and cold light falling from above"),
 "Bronze map room": ("A small round stone room with a huge bronze map of the mountains on its wall, their peaks standing out. A round stone table and bronze levers.", "tiny lamps glowing on the bronze peaks"),
 "Great lock hall": ("The inner side of a giant round metal door, with bolts as thick as trees and a lock of gears as big as houses. Iron walkways and chains.", "white lamps along the bolts"),
-"Hall of blue lamps": ("An endless hall of black stone with one sleeping machine as high as a tower at its end. Thick cables, silent wheels and square pillars.", "hundreds of small blue lamps"),
+"Hall of blue lamps": ("An endless hall of black stone with one sleeping machine as high as a tower at its end. Thick cables, silent wheels and square pillars.", "hundreds of small blue lamps on the machine"),
 }
 C = {
 "Stubborn pack goat": ("A shaggy white mountain goat with its legs braced stubbornly, two fat leather purses on its back, gold coins sticking out of them.", "The white goat stands there chewing with its eyes half closed, and there is nothing on its back.", 1.0),

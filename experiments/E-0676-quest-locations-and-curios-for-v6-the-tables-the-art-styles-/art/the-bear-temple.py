@@ -1,15 +1,15 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
 "Paw-print road": "A paved road between giant mossy firs, every stone of its border carved with the print of a bear's paw. Ferns, toadstools and old stone lanterns.",
-"Bear gate": "A grey stone gateway held up by two carved bears standing on their hind legs, hung with ivy. Mossy walls and tall dark firs.",
-"Overgrown temple": "An old stone temple half swallowed by the forest, only its gable and the heads of four stone bears showing out of the leaves. Thick roots, ivy and ferns.",
+"Bear gate": "A grey stone gateway held up by two carved bears standing on their hind legs, hung with ivy. Carved walls and tall dark firs.",
+"Overgrown temple": "An old stone temple half swallowed by the forest, only its gable and the heads of four stone bears showing out of the leaves. Thick roots, hanging branches and broken steps.",
 "Roofless pillar hall": "A long temple hall without a roof, its thick mossy stone pillars standing in deep green ferns. Fallen blocks, worn bear carvings and hanging vines.",
 "Honey store": ("A small room with stone shelves full of clay honey jars and round yellow cakes of wax. Wooden dippers, linen cloths and dripping honeycombs.", "glowing honey-coloured lamps"),
 "Winter sleeping hall": ("A round stone hall with deep hollows full of furs along its wall, like bears' dens. Clay jugs, folded robes and bunches of dried herbs.", "a low fire in a stone ring"),
-"Offering grove": "A ring of old trees with ribbons, bells, bones and little wooden bears hanging from all their branches. Mossy roots and bowls of berries.",
+"Offering grove": "A ring of old trees with ribbons, bells, bones and little wooden bears hanging from all their branches. Twisted roots and bowls of berries.",
 "Green pool court": "A square stone courtyard around a still green pool full of water lilies, with ferns growing from its walls. Carved bear heads and worn steps.",
-"Corridor of carvings": ("A long, narrow stone corridor, its wall one endless carving of people and bears dancing together. Traces of old paint and creeping moss.", "small oil lamps in niches"),
-"Root chamber": ("A stone chamber where the roots of a giant tree have burst through the roof and wrapped around an altar. Cracked blocks, offering bowls and moss.", "candles on the altar"),
+"Corridor of carvings": ("A long, narrow stone corridor, its wall one endless carving of people and bears dancing together. Traces of old paint and worn stone benches.", "small oil lamps in niches"),
+"Root chamber": ("A stone chamber where the roots of a giant tree have burst through the roof and wrapped around an altar. Cracked blocks, clay bowls and dry leaves.", "candles on the altar"),
 "Hall inside the bear": ("A tall hall inside a giant stone bear, with ribs of brown stone like arches and its open mouth high above. Carved pillars and bronze bowls.", "warm light falling in through the bear's mouth"),
 "Great stone bear": "A sitting stone bear as tall as a tower, green with moss, with the forest growing up to its shoulders. Offering bowls and garlands at its huge paws.",
 }

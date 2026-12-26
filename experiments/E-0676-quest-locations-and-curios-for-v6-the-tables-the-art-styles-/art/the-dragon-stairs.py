@@ -26,5 +26,5 @@ C = {
 "Writhing stone dragon": ("A long, thin living dragon of grey stone, writhing and lashing like a snake, broken bits of stair rail under its claws.", "The long stone dragon lies stretched out straight and still, only a carved stone rail again.", 1.2),
 "Dragon with a gong": ("A sitting stone dragon holding a big bronze gong in its teeth, a heavy striker pulled back on a thin, tightly stretched cord.", "The bronze gong hangs still in the stone dragon's teeth, the striker on the ground with its cord cut.", 1.6),
 "Porter with a ladder": ("A strong dragonkin woman in a porter's vest, whirling round with a very long wooden ladder on her shoulder.", "She stands still with a sheepish smile, the long ladder upright beside her.", None),
-"Guard at red door": ("A closed red door in a stone frame. A stern dragonkin man in gilded armour stands before it with a halberd, holding out his flat hand to stop everybody.", "The red door stands wide open in its frame, and he stands beside it and salutes with a perfectly blank face.", 2.0),
+"Guard at red door": ("A closed red door in a stone frame. A stern dragonkin man in gilded armour stands before it with a halberd, holding out his flat hand to stop everybody.", "The red door stands wide open in its frame, and the guard in gilded armour stands beside it and salutes with a perfectly blank face.", 2.0),
 }

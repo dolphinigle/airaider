@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
-"Door in the red cliff": "A square stone doorway cut into a red desert cliff, with wide steps half buried in drifted sand. Two giant seated stone kings beside it, worn by the wind.",
+"Door in the red cliff": "A square stone doorway cut into a red desert cliff, with wide steps half buried in drifted sand. Worn carvings around it, and a few fallen red boulders.",
 "Court of flower pillars": "A roofless sandstone court with thick pillars shaped like bundles of flowers, sand piled up between them. Traces of bright paint, carved walls and a fallen stone king.",
 "Painted tomb hall": ("A long stone hall whose walls are painted all over with bright pictures of gods, boats and harvests. A blue ceiling full of golden stars, and square painted pillars.", "torches in bronze holders"),
 "Cat mummy room": ("A narrow stone room with hundreds of little cat mummies standing on stone shelves up to the ceiling. Bronze cat figures, milk bowls and painted wooden cat coffins.", "small clay oil lamps on the shelves"),

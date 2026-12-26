@@ -8,13 +8,13 @@ R = {
 "Falcon house": "A long wooden gallery, open at its front, with rows of empty perches. Leather gloves, little brass bells and feathered hoods on hooks.",
 "Boar pens": "A double row of strong log pens with muddy doors, a painted coat of arms with a boar over each. Feeding troughs, straw and heaps of acorns.",
 "Royal picnic glade": "A forest clearing with a blue silk pavilion and a very long table laid with white linen, silver dishes and candlesticks. Velvet cushions and hampers of fruit.",
-"King's oak": "An oak as wide as a house, with a wooden stair winding around its trunk up to a platform with blue flags. Huge mossy roots and brass lanterns on the branches.",
+"King's oak": "An oak as wide as a house, with a wooden stair winding around its trunk up to a platform with blue flags. Huge gnarled roots and brass lanterns on the branches.",
 "Lodge kitchen": ("A big timbered kitchen with a brick hearth, rows of copper pans and a table as thick as a tree trunk. Strings of sausages, bread loaves and bunches of herbs.", "the fire in the brick hearth"),
 "Golden stag lawn": "A round lawn among dark old trees, with a golden statue of a leaping stag as high as a house. White marble benches and low clipped hedges.",
 "King's hunting hall": ("A high timbered hall with tall windows, green banners and walls covered in boar spears. The King's carved oak chair, draped with furs, and a huge fireplace.", "daylight through the tall windows"),
 }
 C = {
-"Baron in a log": ("A fat baron in velvet, stuck at his belly in the end of a hollow log, kicking and red-faced. Gold coins pour out of the fat purse in his hand.", "He sits on the hollow log in his torn velvet, red-faced and relieved. Purse and coins are gone.", .8),
+"Baron in a log": ("A rich baron in velvet, stuck at his belly in the end of a hollow log, kicking and red-faced. Gold coins pour out of the fat purse in his hand.", "He sits on the hollow log in his torn velvet, red-faced and relieved. Purse and coins are gone.", .8),
 "Box in the stocks": ("Wooden foot stocks, and clamped in them by its handle a small iron treasure box with a golden lock.", "The boards of the wooden stocks stand open, and the box is gone.", .7),
 "Huntress who never shoots": ("A wolfkin woman in a green hunter's coat, sitting on her packed bag, her bow beside her. She has one arm around a big stag and waves cheerfully.", "She stands laughing with her bow and bag on her back, and gives the stag a pat.", 1.2),
 "Poacher": ("A sly catfolk man in a ragged green hood, sitting against a tree stump and plucking a pheasant. Bow and snares lie beside him.", "He sits against the stump with feathers all over him and a sour face, both arms roped backwards around it.", None),

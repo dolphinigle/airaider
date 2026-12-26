@@ -22,7 +22,7 @@ C = {
 "Barrel of bird seed": ("An open wooden barrel heaped with sunflower seeds and yellow corn.", "The open barrel is empty except for a few husks.", .8),
 "Hound with a slipper": ("A big spotted hound lying down and chewing on a lady's slipper covered with sparkling diamonds.", "The hound lies there happily chewing on a big bone. The slipper is gone.", .6),
 "Kettle of willow tea": ("A black kettle steaming on three poles over a small fire, a bundle of willow bark and tin cups beside it.", "The black kettle hangs empty over cold ashes, and the bark is gone.", 1.1),
-"Trappers in their net": ("Three trappers squeezed together in their own big net, hanging from a bent young birch. Their spears lie on the ground below.", "They hang there with sulky faces, the net knotted twice, and the spears are gone.", 2.1),
+"Trappers in their net": ("Three trappers squeezed together in their own big net, hanging from a bent young birch. Their spears lie on the ground below.", "The three trappers hang there with sulky faces, the net knotted twice, and the spears are gone.", 2.1),
 "Net trap": ("A rope net full of iron hooks between two bent posts, whipping up and down.", "The two posts stand straight and bare, the net lying loose at the foot of one.", 1.6),
 "Bush with boots": ("A leafy bush with two big boots under it, a man's face between its leaves and a signal horn already at his lips.", "The horn lies on the ground, and two hands stick up high out of the leafy bush.", 1.2),
 "Pit under leaves": ("A low mound of earth, sharp wooden stakes stabbing up through its cover of leaves and branches.", "The mound is flat, firm earth, the leafy branches lying in a heap on it.", .7),

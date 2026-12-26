@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
-"Path of carved posts": "A straight path through a dark old forest, lined with tall wooden posts. Each post is carved with the stern, bearded face of a dead warrior. Mossy oaks, ferns and ivy.",
+"Path of carved posts": "A straight path through a dark old forest, lined with tall wooden posts. Each post is carved with the stern, bearded face of a dead warrior. Old oaks, tangled brambles and fallen leaves.",
 "Field of mounds": "A wide forest clearing full of round, grassy burial mounds. Each has a low doorway of rough stone, standing open and black. Fallen door slabs, nettles and small wild flowers.",
 "Drowned ship pond": "A still black forest pond, the carved wooden dragon head of a sunken burial ship rising out of the water. A few rotten ribs of the ship, reeds and water lilies.",
 "Tree on a tomb": "A gigantic old beech growing on top of a tomb of rough grey stone, its roots hanging over the open door like thick hair. Moss, ivy and shelf mushrooms.",

@@ -25,6 +25,6 @@ C = {
 "Crystal burning glass": ("A big round crystal on a wooden stand, throwing one hot, bright beam on a stack of elven bows and arrows. They begin to smoke and burn.", "The crystal is dull and sooty on its stand. Of the bows and arrows only a heap of ashes is left.", 1.4),
 "Giant woodpecker": ("A huge red-headed woodpecker, hammering wildly at a grey stone tree trunk. A hail of sharp stone chips flies off.", "The huge woodpecker sits on a rotten log and swallows a fat beetle.", 1.8),
 "Warden with ringing stones": ("An elf man in leaf-green leather behind a wooden frame of hanging stone bars, two hammers raised high to ring the alarm.", "He stands behind the stone bars with empty hands, both hammers on the ground.", None),
-"Green basilisk": ("A big green lizard with a red rooster's comb, a yellow beam shooting from its eyes. A little bush in the beam is turning to grey stone.", "It lies curled up with a thick cloth over its eyes, fast asleep.", 1.1),
+"Green basilisk": ("A big green lizard with a red rooster's comb, a yellow beam shooting from its eyes. A little bush in the beam is turning to grey stone.", "The green lizard lies curled up with a thick cloth over its eyes, fast asleep.", 1.1),
 "Stone thorn hedge": ("A high, thick thorn hedge turned to grey stone, all spikes, between two stone tree stumps.", "The stone hedge has a wide gap in its middle, with a few stone thorns on the ground.", 1.8),
 }

@@ -3,15 +3,15 @@ R = {
 "Fishing boat cove": "A pebble cove with bright wooden fishing boats pulled up in a row under low green cliffs. Nets on poles, lobster baskets and small pools of coloured jelly.",
 "Bright jelly pools": "A wide shelf of dark rock at low tide, with hundreds of round pools full of jelly in bright colours. Barnacles, seaweed and a strip of sea.",
 "Mussel rocks": "Huge black boulders covered all over with blue mussels, orange jelly shining in the cracks between them. Barnacles and long wet seaweed.",
-"Blowing rocks": "A rocky terrace full of holes by the sea, tall jets of sea spray and pink foam shooting out of them. Wet boulders, seaweed and flakes of foam.",
+"Blowing rocks": "A rocky terrace full of holes by the sea, tall jets of sea spray and pink foam shooting out of them. Wet boulders, driftwood and flakes of foam.",
 "Long-haired rocks": "A row of tall round rocks on a beach, long green and red seaweed growing on their tops and hanging down like hair. Shells and puddles of jelly.",
 "Boat full of jelly": "A big wooden fishing boat stuck high between two rocks, yellow jelly bulging out of every hatch and window. Torn nets, a bent mast and yellow drips.",
 "Shell hills": "White hills made of millions of sea shells, the masts of old boats sticking out of them. Giant snail shells, frayed ropes and tufts of beach grass.",
 "Cave of glowing pools": ("A low sea cave of smooth dark rock, full of small glowing pools of jelly, their green and violet light dancing on the roof. Shells and coral.", "the glowing pools"),
 "Bathing huts": "A row of small striped wooden bathing huts on wheels, standing under pale sand dunes. Towels on lines, little steps, buckets and beach grass.",
 "Oyster farm": "Long rows of flat oyster baskets on wooden legs, narrow plank walks between them and shallow green water below. Mooring posts, rakes and a flat boat.",
-"Giant round pool": "An enormous round pool between tall black stone columns, its jelly shining in rings of blue, green and gold. Wet steps of rock, seaweed and shells.",
-"Ship in the jelly": "A hill of clear blue jelly on the bare sea bed, a whole wooden sailing ship stuck inside it. Coral, rusty anchors and stranded seaweed.",
+"Giant round pool": "An enormous round pool between tall black stone columns, its jelly shining in rings of blue, green and gold. Wet steps of rock and red starfish.",
+"Ship in the jelly": "A hill of clear blue jelly on the bare sea bed, a whole wooden sailing ship stuck inside it. Coral, rusty anchors and shallow puddles.",
 }
 C = {
 "Seal on money sack": ("A fat grey seal lying on a burst sack of shining gold coins as if it were a cushion.", "The seal lies on its back with a happy face, the flat, empty sack beneath it.", .7),

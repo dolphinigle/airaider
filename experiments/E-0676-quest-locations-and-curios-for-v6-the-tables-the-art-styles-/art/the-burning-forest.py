@@ -18,7 +18,7 @@ C = {
 "Burning stump": ("A hollow tree stump full of bright flames, a small iron box standing among them.", "The stump is black and cold, and its hollow is empty.", .9),
 "Sad forester": ("An elf woman in a sooty green forester's coat, kneeling sadly beside one small green sapling in a ring of stones.", "She kneels beside the green sapling with a brave smile, her axe over her shoulder.", None),
 "Grinning arsonist": ("A grinning red-haired man with sooty hands and a burning torch, sitting on the edge of a big wooden tub of water.", "He sits in the tub, dripping wet and sour, his hands roped together and the burnt-out torch on the ground.", None),
-"Phoenix": ("A proud phoenix with burning red and gold wings on a broken black tree trunk, its long tail feathers glowing.", "It sits on the trunk with folded wings and closed eyes. One of its long tail feathers is gone.", 1.8),
+"Phoenix": ("A proud phoenix with burning red and gold wings on a broken black tree trunk, its long tail feathers glowing.", "The phoenix sits on the trunk with folded wings and closed eyes. One of its long tail feathers is gone.", 1.8),
 "Split bee tree": ("A thick hollow tree trunk, split open and charred, packed from top to bottom with golden honeycombs dripping with honey.", "The split trunk is empty, with a few last drops of honey running down its bark.", 1.5),
 "Burning forest shrine": ("A little wooden shrine on a post, all in flames, with a shining silver figure of a saint inside.", "The flames are out, and the little black shrine is empty.", 1.3),
 "Tree of baked apples": ("A small scorched apple tree full of apples, all of them baked brown and steaming.", "The little tree is bare, and a heap of apple cores lies at its foot.", 1.5),

@@ -6,7 +6,7 @@ R = {
 "Field of iron legs": "A wide marsh where the long iron legs of fallen walking machines stick up everywhere like dead trees. Pools of brown water and tall grass.",
 "Scrap hunters' camp": "Patched tents and hammocks between two rusty wheels as high as houses, with heaps of sorted scrap around them. A cooking fire, ropes and hand carts.",
 "Giant rusty pipe": ("The inside of a huge round iron pipe, brown with rust, with ferns growing through its holes. Hanging moss, rivets and puddles.", "thin green light through the holes"),
-"Water lily tank": "A round iron tank as wide as a village pond, open to the sky and full of pink water lilies. Rusty ladders, valves and hanging ivy.",
+"Water lily tank": "A round iron tank as wide as a village pond, open to the sky and full of pink water lilies. Rusty ladders, valves and tall rushes.",
 "Fallen chimneys": "Three enormous iron chimneys lying across each other in the reeds, with big bird nests on top of them. Rust holes, bindweed and still water.",
 "Overgrown driver's cabin": ("A low iron cabin full of levers and dials, with ivy all over them and a row of cracked windows to the swamp. A torn leather seat and ferns.", "one flickering orange lamp among the dials"),
 "Flooded engine hall": ("A long hall where rusty iron engines stand up to their middles in still green water, below a row of round windows. Chains, pipes and floating leaves.", "glowing green algae in the water"),

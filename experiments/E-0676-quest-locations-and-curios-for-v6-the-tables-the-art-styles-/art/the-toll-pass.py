@@ -11,7 +11,7 @@ R = {
 "Rolling-stone ledge": "A high rock ledge with a row of round boulders on its edge, long wooden levers stuck under each of them. Ropes, wedges and distant peaks.",
 "Windy lookout": "The snowy top of a mountain pass, with a wooden lookout tower and torn red flags, and mountains on every side. An iron fire basket and icy rocks.",
 "Great toll gate": "An enormous double gate made of whole tree trunks, between two towers of rock hung with the shields of robbed knights. Iron spikes and heavy chains.",
-"Robbers' rock hall": ("A high hall cut out of the grey mountain rock, with long wooden tables and hills of seized trunks and saddles. Furs, antlers and wine barrels.", "the fire in a huge fireplace"),
+"Robbers' rock hall": ("A high hall cut out of the grey mountain rock, with long wooden tables and hills of seized trunks and saddles. Furs, antlers and a long roasting spit.", "the fire in a huge fireplace"),
 }
 C = {
 "Toll keeper": ("A broad orc woman in a stolen officer's hat, sitting on the edge of an open chest heaped with gold coins. She holds out her hand for more.", "She sits on the edge of the open, empty chest and scratches her head.", None),

@@ -10,7 +10,7 @@ R = {
 "Fountain steps": "Wide marble steps climbing a green hillside with clear water running down them, a row of small fountains on each side. Clipped trees and stone lions.",
 "Poppy glasshouse": ("A long, warm glasshouse of white iron, full of purple poppies as tall as trees, their heads pressed against the misty glass. Hanging vines and copper water pipes.", "purple lanterns on iron hooks"),
 "Rose tunnel": ("A long, dim tunnel of iron arches grown over with purple roses, with one small, bright opening at its far end. Thorny stems and drifts of fallen petals.", "purple lanterns among the roses"),
-"Garden chess lawn": "Giant green chess pieces as high as houses, clipped out of bushes, on a lawn in a ring of high hedges. Kings with leafy crowns, horses' heads and towers.",
+"Garden chess lawn": "A giant chessboard in a ring of high hedges, with green chess pieces as high as houses, clipped out of bushes. Kings with leafy crowns, horses' heads and towers.",
 "Rose throne": "A purple rose tree as high as a tower, a throne grown out of its thick roots. Threads of light run from its branches, over thorny stems and white marble steps.",
 }
 C = {

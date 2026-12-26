@@ -1,16 +1,16 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Overgrown hill road": "The foot of an old paved road that winds up a green hill to broken town walls, with toppled milestones along it. Thorn bushes, ivy and wild flowers.",
-"Stone wolf gate": "A town gate carved as a huge snarling wolf's head of grey stone, the road running in between its teeth, one of its round eyes missing. Moss, ivy and broken walls.",
+"Overgrown hill road": "The foot of an old paved road that winds up a green hill to broken town walls, with toppled milestones along it. Thorn bushes, young birches and wild flowers.",
+"Stone wolf gate": "A town gate carved as a huge snarling wolf's head of grey stone, the road running in between its teeth, one of its round eyes missing. Broken walls, grass in the cracks and hanging hides.",
 "Street of den houses": "A street of old stone houses, their doors and windows stuffed with earth and branches, leaving one round den hole in each. Sagging roofs, bones and wolf skulls on poles.",
 "Hide-hung market hall": "An old market hall of wide stone arches, with brown hides hung between them as walls. Broken market stalls, fur beds and drying racks.",
 "Ivy stair lane": "A lane of broad crooked stone steps climbing between walls completely covered with ivy, a bent iron lamp post at its foot. Old doors and cracked flower pots.",
 "Broken wine cellar": "A long brick cellar with its vault fallen in, sunlight and young trees standing between giant split wine barrels. Heaps of bricks, ferns and rusty hoops.",
 "Tanners' church": ("A small stone church with empty windows, deer hides stretched to dry on wooden frames between its pillars. Broken benches, tubs and scraping knives.", "tallow candles on the old altar"),
-"Crooked clock square": "A small square below a leaning stone clock tower without hands, a giant stork's nest on its roof. Old crooked houses, a dry well and ivy.",
-"Broken round tower": "The inside of a round stone tower, its winding stair broken off halfway up, with a small tree growing in a window. Fallen blocks, ivy and empty beam holes.",
+"Crooked clock square": "A small square below a leaning stone clock tower without hands, a giant stork's nest on its roof. Old crooked houses, a dry well and broken shutters.",
+"Broken round tower": "The inside of a round stone tower, its winding stair broken off halfway up, with a small tree growing in a window. Fallen blocks, birds' nests and empty beam holes.",
 "Broken town wall": "The top of an old town wall, half of its battlements broken off, two giant stone wolf ears rising behind it. Grass tufts, fallen blocks and hide flags.",
-"Roofless town hall": "A great marble town hall without a roof, hides stretched over it like sails, with a fire of church benches below the high council seats. Broken pillars and old banners.",
+"Roofless town hall": "A great marble town hall without a roof, hides stretched over it like sails, with a fire of church benches below the high council seats. Toppled statues and old banners.",
 "Inside the wolf's head": ("A dark round hall inside a giant stone wolf's head, one empty round eye and rows of giant teeth open to the outside. Furs, bones and painted wolves.", "daylight through the empty eye and the teeth"),
 }
 C = {
@@ -23,7 +23,7 @@ C = {
 "Dancing clock figures": ("A little king and queen of pure gold with ruby crowns, turning in a dance on a high iron stand with cogwheels.", "The iron stand with its cogwheels is empty.", 1.5),
 "Bell full of honey": ("A cracked bronze church bell, standing upside down on two wooden blocks and full of honeycombs. Golden honey runs slowly out of its crack.", "The bell is empty, with only a few crumbs of wax in its crack.", 1.1),
 "Rack of silver swords": ("An old weapon rack in thick ivy, its silver swords glowing white. On the board above them a slain wolf is painted.", "The rack is empty under its painted board, with torn ivy hanging from it.", 1.7),
-"Angry stone mayor": ("A furious stone statue of a fat mayor with a chain of office, come to life and hurling cobblestones from a big heap beside him.", "He stands there with a gracious smile and folded hands, the heap of cobblestones beside him.", 1.4),
+"Angry stone mayor": ("A furious stone statue of a fat mayor with a chain of office, come to life and hurling cobblestones from a big heap beside him.", "The stone mayor stands there with a gracious smile and folded hands, the heap of cobblestones beside him.", 1.4),
 "Howling bellows": ("Giant leather bellows on a wooden stand, puffed up fat with air, a big brass horn at their end that blares with all its might.", "The bellows hang flat and limp on their stand, with a hole in the leather.", 1.4),
 "Whirling clock hand": ("The long, sharp iron hand of a tower clock on top of a wooden post, whirling round and round like a scythe, so fast that it blurs.", "The iron clock hand stands still on its post, a stone stuck fast in its joint.", 1.3),
 "Door of stone teeth": ("A grey stone doorway carved like a wolf's mouth, its two rows of long stone teeth shut tight.", "The stone wolf's mouth stands wide open, with room to walk through between its teeth.", 2.2),

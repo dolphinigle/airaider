@@ -5,7 +5,7 @@ R = {
 "Mossy water stairs": ("A broad old stairway cut into the rock of a cave, thick moss on every step and clear water running down over it. Ferns, small stone bowls and worn railings.", "small stone lanterns on the steps"),
 "Pilgrims' warm pool": ("A low cave around a steaming, milky blue pool, with wooden tubs at its edge and towels on a row of pegs. Wooden sandals, ladles and smooth rocks.", "paper lanterns under the rock"),
 "Potter's cave": ("A dry potter's cave with a small round clay oven, and shelves full of new little bowls from wall to wall. Lumps of wet clay, water jars and firewood.", "the fire in the clay oven"),
-"Three springs": ("A round mossy cave where three thin springs fall from three holes in the wall into three stone basins. Ferns, wooden ladles and prayer ribbons.", "candles around the basins"),
+"Three springs": ("A round mossy cave where three thin springs fall from three holes in the wall into three stone basins. Wooden ladles, clay cups and prayer ribbons.", "candles around the basins"),
 "White curtain cave": ("A narrow, very high cave of thin white dripstone curtains that glow like silk. Rippled white stone, slender columns and small still pools.", "candlelight shining through the stone curtains"),
 "Floating stones cave": ("A dark round cave where a dozen mossy boulders float in the air, ferns hanging down from them like beards. Dangling roots and small stacks of pebbles.", "pale green light under the floating boulders"),
 "Prayer crystal cave": ("A low round cave with one ring of clear crystals standing up like giant candles, a red prayer ribbon tied around each. Incense bowls and grey rock ledges.", "a soft glow inside the crystals"),

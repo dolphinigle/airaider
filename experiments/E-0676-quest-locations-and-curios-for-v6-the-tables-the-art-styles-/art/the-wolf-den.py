@@ -6,7 +6,7 @@ R = {
 "Wolves' drinking pool": ("A wide, low rock cave with a shallow pool, hundreds of old paw prints dried hard into its clay banks. Dripping stone and smooth pebbles.", "glowing blue-green water"),
 "Wall of dens": ("A long earthen cave wall with round dens dug into it, one above another up to the roof, each lined with old fur. Gnawed bones and roots.", "clusters of glowing yellow mushrooms"),
 "Rubbing pillars": ("A wide hall of thick white dripstone pillars, all brown and furry halfway up where wolves have rubbed their backs. Tufts of fur and pale pools.", "softly glowing white crystals"),
-"Howling rock": "A round cave with a big hole in its roof, and a tall grey rock in the light below it, scratched by many paws. Fallen stones and hanging ivy.",
+"Howling rock": "A round cave with a big hole in its roof, and a tall grey rock in the light below it, scratched by many paws. Fallen stones, dry leaves and tufts of fur.",
 "Wolf trainer's camp": ("A dry rock cave with a hide tent, racks of heavy chains, a row of feeding tubs and a straw wolf for training. Leather collars and whips.", "a campfire and a lantern"),
 "Stolen washing cave": ("A smooth cave of pale rock with a huge nest of shirts, trousers and bedsheets. Torn washing lines, wooden pegs and stray socks.", "a stolen lamp in the nest"),
 "Root cave": ("A cramped earth cave where the roots of a great tree hang down through the roof like a thick curtain. Buried stones and a hollow full of dry leaves.", "glowing orange mushrooms on the roots"),

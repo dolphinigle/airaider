@@ -2,15 +2,15 @@
 R = {
 "Explorers' camp": "A neat camp of white canvas tents at the foot of huge, tilted black stones. Folding tables, brass lamps, shovels and wooden crates.",
 "Tilted black gate": "A gateway of three gigantic black stones, leaning so far to one side that it should have fallen long ago. Smaller black blocks and tufts of dry grass.",
-"Street of leaning towers": "A wide, dead street between high towers of smooth black stone without doors or windows, each leaning in a different direction. Fallen blocks and drifts of grey dust.",
+"Street of leaning towers": "A wide, dead street between high towers of smooth black stone without doors or windows, each leaning in a different direction. Dead thorn bushes and drifts of grey dust.",
 "Octopus statues": "An avenue of black stone statues as high as houses, all of them figures in long robes with the heads of octopuses. Cracked pedestals and broken stone tentacles.",
 "Giant stairs": "The foot of a gigantic black stone stair whose every step is twice as high as a person, climbing up and out of sight. Worn edges, deep cracks and fallen boulders.",
 "Sunken black bath": "A round, empty bathing hall of black stone with half its dome fallen in. Rings of steps go down into a dry basin, and its drains are shaped like open mouths.",
 "Hall of leaning pillars": ("A dim hall of grey stone where all the thick pillars lean the same way. A great heap of broken clay jars has slid into one corner.", "a few forgotten explorers' lamps"),
-"Rune hall": ("A long, narrow hall of polished black stone, its walls covered from bottom to top with rows of glowing green signs. Square pillars and low stone blocks.", "the green glow of the walls"),
+"Rune hall": ("A long, narrow hall of polished black stone, its walls covered from bottom to top with rows of glowing green signs. Low stone benches and tall, thin arches.", "the green glow of the walls"),
 "Hall of round doors": ("A high hall of worn grey stone with round stone doors all over its walls, some as small as a plate and some as big as a house. Stone hinges and heavy stone rings.", "pale fires in stone bowls"),
 "Edge of the crack": "The broken end of black ruins at a bottomless crack, with giant stone chains stretched across it into the dark. Snapped pillars and half a bridge.",
-"Giant's throne": "A black stone throne as high as a tower, with six armrests, at the end of a hall without a roof. Broken black pillars and fallen roof blocks.",
+"Giant's throne": "A black stone throne as high as a tower, with six armrests, at the end of a hall without a roof. Giant stone bowls and high, bare black walls.",
 "Temple of the deep hole": ("A round black temple with no altar but a huge, deep hole, thin mist rising out of it. A ring of black pillars and carved stone tentacles.", "green light from the deep hole"),
 }
 C = {

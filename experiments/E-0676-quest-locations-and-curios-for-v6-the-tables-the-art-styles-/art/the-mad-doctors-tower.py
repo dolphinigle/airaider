@@ -16,16 +16,16 @@ R = {
 }
 C = {
 "Jar of swallowed coins": ("A big glass jar full of green water, gold coins and odd buttons glittering in it.", "The glass jar holds only a handful of buttons at its bottom.", .6),
-"Golem with square belly": ("A big golem of grey skin stitched together in patches, asleep on a chair. The corners of a small box press out under the stitches of his round belly.", "He sleeps on in the chair with a flat belly and a neat new seam.", 1.5),
+"Golem with square belly": ("A big golem of grey skin stitched together in patches, asleep on a chair. The corners of a small box press out under the stitches of his round belly.", "The patched golem sleeps on in the chair with a flat belly and a neat new seam.", 1.5),
 "Man with a toothache": ("A big orc man strapped to a dentist's chair, a cloth tied around his swollen cheek, his eyes wide with fear.", "He sits on the edge of the chair, the straps hanging loose, and proudly holds up his own big tooth.", None),
 "Mad golem maker": ("A wild-eyed man with a white streak in his black hair and long rubber gloves, giggling. He sews a third arm onto a cloth dummy.", "He stands beside the three-armed cloth dummy in a tight white straitjacket, with an offended face.", None),
 "Lightning in a bottle": ("A huge corked glass bottle in an iron stand, a golden bolt of lightning floating in it, glittering like a jewel.", "The big bottle stands in its iron stand, dark and empty.", 1.1),
 "Rack of thread spools": ("A wooden rack with spools of strong thread in every colour, each as big as a bucket.", "The wooden rack is empty, one loose red thread hanging from it.", 1.4),
 "Cabinet of glass eyes": ("A tall open cabinet with rows of glass eyes in all colours. One of them is a big blue sapphire, sparkling brightly.", "The glass eyes stare out of the cabinet, with one empty hollow among them.", 1.7),
-"Golem nurse": ("A huge golem of stitched grey skin in a tiny white nurse's cap, holding out a roll of bandage with a shy smile.", "It beams with joy and holds up the empty core of its roll of bandage.", 1.5),
-"Golem without his head": ("A huge golem of stitched grey skin in a guard's coat, sitting on a stool without a head. The head lies asleep in his own lap.", "He sits on the stool with his head on back to front, looking very confused.", 1.3),
+"Golem nurse": ("A huge golem of stitched grey skin in a tiny white nurse's cap, holding out a roll of bandage with a shy smile.", "The golem nurse beams with joy and holds up the empty core of its roll of bandage.", 1.5),
+"Golem without his head": ("A huge golem of stitched grey skin in a guard's coat, sitting on a stool without a head. The head lies asleep in his own lap.", "The patched golem sits on the stool with his head on back to front, looking very confused.", 1.3),
 "Sparking copper coil": ("A tall copper coil with a shining ball on top and a thick cable at its foot, throwing out long bolts of blue lightning.", "The copper coil stands dark and still, its thick cable cut in two.", 2.1),
-"Shouting head in jar": ("A bald, angry head with a big moustache in a glass jar on a small table, shouting into a brass horn.", "He smiles with his lips shut, a fine tall hat on top of his jar, the brass horn lying on its side.", 1.4),
-"Crocodile on chicken legs": ("A crocodile stitched onto two long chicken legs, snapping its huge jaws.", "It sits on the ground like a hen, its long head hidden under one little wing.", 1.4),
+"Shouting head in jar": ("A bald, angry head with a big moustache in a glass jar on a small table, shouting into a brass horn.", "The bald head smiles with lips shut, a fine tall hat on top of the glass jar, the brass horn lying on its side.", 1.4),
+"Crocodile on chicken legs": ("A crocodile stitched onto two long chicken legs, snapping its huge jaws.", "The crocodile sits on the ground like a hen, its long head hidden under one little wing.", 1.4),
 "Fence of lightning": ("Two iron posts with a thick net of copper wires between them, blue lightning crackling all over it.", "The copper wires hang down cut and dark from the two iron posts, with nothing between them.", 2.1),
 }

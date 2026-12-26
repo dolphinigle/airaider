@@ -2,9 +2,9 @@
 R = {
 "Snowy stepped pit": "A deep snowy quarry pit of grey stone cut into giant steps, with ropes and long ladders running down its far side. Wooden winches, sledges and cut blocks.",
 "Crane row": "A row of tall wooden cranes white with frost, a big grey stone block hanging from the rope of each. Treadwheels, coils of rope and snow-covered blocks.",
-"Ice slide": "A long steep slide of smooth ice between two log walls, heavy stone sledges waiting at its foot. Ropes, iron hooks and snowy fir trees.",
+"Ice slide": "A long steep slide of smooth ice between two log walls, heavy stone sledges waiting at its foot. Iron hooks, log steps and snowy fir trees.",
 "Lane of stone blocks": "A narrow lane between high walls of stacked grey stone blocks, thick snow on top of them. Icicles, wooden wedges and a forgotten handcart.",
-"Stone saw shed": "A long open wooden shed with saws as long as boats, white stone slabs and a frozen water wheel. Heaps of stone chips, ropes and icicles.",
+"Stone saw shed": "A long open wooden shed with saws as long as boats, white stone slabs and a frozen water wheel. Heaps of stone chips, hammers and wedges.",
 "Snow hole row": "A high snowdrift with a row of small sleeping holes dug into it, a rag for a door on each. Tin bowls, thin blankets and a cold fireplace.",
 "Overseers' warm cabin": ("A cosy log cabin with a glowing iron stove, thick furs on the benches and wet boots hung up to dry. Whips on hooks, a table of sausages and steaming mugs.", "the glowing iron stove"),
 "Sawn ice gorge": "A narrow gorge with straight walls of sawn blue ice, so clear that the light shines through them. Long saws, ladders and stacked ice blocks.",

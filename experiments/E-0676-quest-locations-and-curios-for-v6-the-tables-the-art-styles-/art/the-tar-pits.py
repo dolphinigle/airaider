@@ -1,14 +1,14 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Edge of the black plain": "A cracked yellow plain with small pools of black tar, a long line of boots and hats stuck fast in them. Dry thorn bushes and old bones.",
-"Bubbling tar field": "A flat dry plain full of round black tar pools with fat, shining bubbles rising in them. Half-sunken bones, crusted rims and dead grass.",
+"Bubbling tar field": "A flat dry plain full of round black tar pools with fat, shining bubbles rising in them. Crusted rims, cracked earth and dead grass.",
 "Standing mammoth bones": "A row of whole mammoth skeletons with long curved tusks, standing upright in hard black tar up to their knees. Loose ribs and dry thorn bushes.",
 "Tar diggers' huts": "A camp of low huts made of planks and hides, with wooden cranes and buckets over a pool of black tar. Barrels, shovels and tarred ropes.",
 "Tar boiling yard": "An open wooden shed with a row of brick ovens and huge smoking kettles, everything in it black with soot. Ladles, barrels, firewood and thick drips of tar.",
 "Bone dealer's shed": ("A long wooden shed with giant bones on every shelf and a whole tusked skeleton wired together. Skulls, saws, crates of teeth and a weighing scale.", "oil lamps on the shelves"),
 "Burning tar pool": "A wide pool of black tar burning with low red flames, a thick column of black smoke above it. Charred bones, cracked rocks and glowing edges.",
 "Sunken wooden fort": "The top of an old wooden fort, its towers leaning in all directions where it has sunk into black tar. Pointed logs, a torn flag and broken ladders.",
-"Dripping tar cave": ("A low rock cave with long shining threads of black tar hanging from its roof, and yellow crystals on its walls. Black puddles and old skulls.", "burning tar in stone bowls"),
+"Dripping tar cave": ("A low rock cave with long shining threads of black tar hanging from its roof, and yellow crystals on its walls. Black puddles and rough boulders.", "burning tar in stone bowls"),
 "Tarred forest": "A forest of dead trees, every trunk and twig covered in shining black tar. Long black drips, tar puddles and white bird bones.",
 "Backbone lake": "A huge lake of smooth black tar, the backbone and ribs of a giant beast crossing it like a bridge. A great horned skull and slow bubbles.",
 "Giant tar bubble": "A deep round crater of boiling tar, one shining black bubble in its middle as high as a house. Steam, cracked rock walls and splashes of tar.",

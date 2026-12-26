@@ -1,14 +1,14 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
-"Leaning tree gate": "Two giant grey trees leaning together like a gateway, with white mist and countless trunks just like them behind. Gnarled roots, moss and pale ferns.",
+"Leaning tree gate": "Two giant grey trees leaning together like a gateway, with white mist and countless trunks just like them behind. Rough bark, pale ferns and fallen boughs.",
 "Signpost crossroads": "An open crossing of five forest paths, with a tall old wooden signpost whose dozen blank arms point every way. Misty grey trunks, roots and toadstools.",
-"Rows of equal trees": "Giant grey trunks standing in long straight rows like the pillars of a church, each exactly like the next, fading into mist. Bare roots, moss and low ferns.",
-"Ring of arrow stones": "A round clearing with a ring of tall white stones, each carved with an arrow that points to the next one. Moss, small white flowers and misty old trees.",
+"Rows of equal trees": "Giant grey trunks standing in long straight rows like the pillars of a church, each exactly like the next, fading into mist. Low ferns and thin drifts of dead leaves.",
+"Ring of arrow stones": "A round clearing with a ring of tall white stones, each carved with an arrow that points to the next one. Small white flowers and misty old trees.",
 "Moss-covered tents": "A clearing full of canvas tents from many different years, the oldest nearly swallowed by moss and ferns. Rusty lanterns, rotten packs and cold fire pits.",
 "Mist-filled hollow": "A wide forest hollow full of thick white mist, with dozens of old ropes tied to the trees at its edge and leading down into it. Bent roots and wet ferns.",
 "Archers' lookout trees": "Three giant trunks with wooden steps winding around them, up to small archers' platforms with leaf-green roofs. Rope railings, arrow baskets and white mist.",
 "Trees of lost lanterns": "A dark part of a misty forest where hundreds of old travellers' lanterns hang from low branches, many still burning. Rusty iron, cracked glass and twisted roots.",
-"Split giant tree": "The inside of a giant tree split open like a high, narrow tent, with a footpath leading out at the back. Rippled old wood, shelf mushrooms and hanging moss.",
+"Split giant tree": "The inside of a giant tree split open like a high, narrow tent, with a footpath leading out at the back. Rippled old wood, shelf mushrooms and old cobwebs.",
 "Wardens' root room": ("A low round earth room under a tree, with roots for a ceiling. Leaf-green cloaks on wooden hooks, beds of moss, longbows and clay cups.", "a green glass lantern on a root"),
 "Meeting place of trees": "A wide clearing where giant trees stand in a ring on their root feet, leaning towards each other as if they were whispering. Knotted trunks like old faces, and mist.",
 "Loom of mist": "A wooden loom as high as a house between two grey trees, weaving white mist into long sheets that drift away into the forest. Carved beams and huge spools.",
@@ -25,6 +25,6 @@ C = {
 "Long-nosed talking tree": ("A crooked living tree with a face, a long wooden nose and a wink. Its branches hold two kicking elf men in leaf-green leather tight.", "The tree smiles broadly, the two elves wrapped up in its branches to their noses. Their bows lie broken at its roots.", 2.1),
 "Wild signpost": ("A tall wooden signpost with ten long blank arms, spinning like a top, its arms whirling around like clubs.", "The signpost stands still, all its ten arms pointing the same way.", 2.0),
 "Hooting warden": ("An elf woman in leaf-green leather sitting on a log, her cheeks puffed and both hands at her mouth, hooting loudly like an owl.", "She sits there at ease on the log, with her hands in her lap.", None),
-"Owlbear": ("A huge brown bear with an owl's beak, round eyes and feathers, reared up and striking down with its long claws.", "It sits peacefully on its bottom, its owl's head turned all the way round to the back.", 1.7),
+"Owlbear": ("A huge brown bear with an owl's beak, round eyes and feathers, reared up and striking down with its long claws.", "The owl-headed bear sits peacefully on its bottom, its head turned all the way round to the back.", 1.7),
 "Rolled-up path": ("A forest path rolled up like a giant carpet, earth inside, grass and flowers outside. It is jammed between two tree trunks.", "The path lies rolled out flat between the two tree trunks, with flowers along both its edges.", 1.7),
 }
