@@ -7,7 +7,7 @@ const T=[['Build layer',()=>show('layer',{fam:'industry'}),'The fort with every 
 ['Building tree',()=>show('tree',{pick:'smithy'}),'In colour: built, with its tier. Sepia: you can build it. Greyscale with a padlock: another building comes first.'],
 ["Built",()=>show('stands',{pick:'smithy',cell:'2,2'}),'What it makes and who could work there, so the new room starts with someone in it.'],
 ['Moving a room',()=>show('layer',{lift:'3,0'}),'Press a room to lift it. Press a green one and both places are draped while the two trade. A place it cannot stand in says why.'],
-['Decorate',()=>show('deco'),'Nobody is home while you decorate, and each room wears its icon. Pick a decoration from the chest, then a place on a walkway. Press one that stands to pick it up again.'],
+['Decorate',()=>show('deco',{dp:3}),'All 48 of v5\'s decorations, less the three that stand. Two rows fit 34; the arrow turns the page and the tabs show one kind. Pick one, then a ring of light on a walkway. Press one that stands to pick it up again.'],
 ['Concept: building tree',()=>show('paint',{paint:'tree'}),'A painting of the whole page. The woodcuts fill the blank paper and keep the seven families apart.'],
 ['Concept: Smithy built!',()=>show('paint',{paint:'stands'}),'A painting of the whole page. Accepted. The company celebrates in woodcuts on both sides of the new smithy. The title is now "Smithy built!"; the game writes it, so the painting keeps its old words.'],
 ['Animation: a new place',()=>show('anim',{anim:'roof'}),"The old roofs squash flat, the new room springs up, the new roofs drop on and bounce. Only pieces the fort already has, stretched, and dust made by code.",1],
