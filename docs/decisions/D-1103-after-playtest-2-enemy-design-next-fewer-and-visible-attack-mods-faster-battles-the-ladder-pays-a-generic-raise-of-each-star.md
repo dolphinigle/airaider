@@ -5705,3 +5705,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2868. **Tier 4 of the fort is accepted in spring; tier 5 is next (2026-12-27, the designer, E-0674).** Verbatim: "looks good now.  save and record then ready for /compact after which you should do T5". Accepted with it: the walls in the roofs' white, the whole brackets in front of the walls. Tier 4's winter is still to be drawn.
 
 2869. **The Toggles layer over the fort begins (2026-12-27, the designer; E-0687 round 10).** Verbatim: "yup lets do toggles layer over fort should be simple and we were already doing layers". Built on the accepted Jobs layer (points 2861, 2865), with what points 952, 1014 and 1028 ask of it. The design is Claude's (E-0687 README, round 10), waiting for the designer.
+
+2871. **The first set so far is good (2026-12-27, the designer; E-0676).** On 20 pictures by chance, five whole places of those drawn (`set1-look.json`): "all pretty good". Asked for as "not everythign i just want to see like 20 or so to check ur not doing something stupid": during a long run, show about 20 by chance early, unasked. The drawing goes on.
