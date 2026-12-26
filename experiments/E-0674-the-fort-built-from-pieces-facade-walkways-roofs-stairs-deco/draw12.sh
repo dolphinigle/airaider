@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# draws roofs by id, up to six at once: draw12.sh c-2b l-3b ...
+cd "$(dirname "$0")"; for i in "$@"; do s=$(python3 -c "from PIL import Image;print('%dx%d'%Image.open('raw/plan/$i.png').size)"); case $s in 2172*) r="Very wide landscape 3:1";; 1774*) r="Wide landscape 2:1";; *) r="Wide landscape 16:9";; esac; SHAPE="$r, $s (the first picture's own size and shape)." timeout 170 ./draw.sh $i raw/plan/$i.png raw/pics/c-5.png & done; wait
