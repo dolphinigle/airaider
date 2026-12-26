@@ -59,7 +59,7 @@ rooms:
   ground: Broad level rock
   cover: indoors
   holds: [fight, boss]
-- name: Cave of the antlered man
+- name: Antlered man cave
   concept: A black cave with a painted man with antlers on its wall, as high as a house, above a half circle of fire bowls.
   ground: Dark even stone
   cover: indoors
@@ -119,7 +119,7 @@ curios:
   holds: [goods]
   rooms: [Hide tent cave, Sunbeam cave]
   after: The three baskets are empty, with a few broken shells in front of them.
-- name: Bull with a ruby eye
+- name: Bull with ruby eye
   concept: A standing rock with a red bull painted on it, its eye a ruby as big as a fist.
   kind: thing
   skills:
@@ -138,7 +138,7 @@ curios:
   rooms: [Cave mouth of hands, Hide tent cave]
   after: The fire has burned down to ashes, and the spit is bare.
   classic: campfire
-- name: Bear skull of war paint
+- name: Skull of war paint
   concept: The upturned skull of a cave bear, full of white war paint, with bone brushes sticking in it.
   kind: thing
   skills:

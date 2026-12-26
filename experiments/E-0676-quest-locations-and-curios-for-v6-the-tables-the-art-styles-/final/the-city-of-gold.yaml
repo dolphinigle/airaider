@@ -75,7 +75,7 @@ curios:
   rooms: [Golden jaguar stairs, "Goldsmiths' hall"]
   after: The lid lies across one end of the chest, and there is nothing inside.
   classic: treasure chest
-- name: Stone ring with a box
+- name: Stone ring with box
   concept: A stone ring on a tall post, for playing ball, with a small iron box stuck in its hole.
   kind: thing
   skills:
@@ -103,7 +103,7 @@ curios:
   rooms: [Old jungle road, Street of golden doors]
   after: She kneels beside her backpack and fumes, wrapped in green vines from her shoulders to her knees, her hands tied in front of her.
   classic: rival adventurer; wrapped in vines
-- name: Bird with a rainbow tail
+- name: Bird with rainbow tail
   concept: A green jungle bird on a stone post, with loose tail feathers in all the colours of the rainbow, longer than a person.
   kind: animal
   skills:
@@ -121,7 +121,7 @@ curios:
   holds: [goods]
   rooms: [Jungle market, Golden snake bridge]
   after: The heap of fruit is gone, and she proudly holds up a shiny iron spoon.
-- name: Golden idol on a stone
+- name: Idol on a stone
   concept: A fat little golden idol on a round stone block, with a row of small dark dart holes below its feet.
   kind: thing
   skills:

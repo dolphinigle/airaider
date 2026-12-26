@@ -8,7 +8,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: siege camp
-- name: Wall of ladders
+- name: Ladder-covered wall
   concept: A high city wall with dozens of long ladders and ropes leaning against it, some of them broken.
   ground: Stony bare ground
   cover: outdoors
@@ -99,7 +99,7 @@ curios:
   - [Roguery, creeps up and drops the ladder over her head and arms, Walk]
   - [Leadership, "orders her to test the rungs, and she sticks her own head through", Talk]
   holds: [captive]
-  rooms: [Wall of ladders, Siege camp]
+  rooms: [Ladder-covered wall, Siege camp]
   after: She kneels there with her head and both wrists tied between the rungs of the ladder, her plume bent and her face sour.
 - name: Firework maker's cabinet
   concept: A tall wooden cabinet with open doors, full of glass jars of glittering red, green and golden firework powder.
@@ -117,14 +117,14 @@ curios:
   - [Tailoring, pulls the arrows out and mends every hole, Work]
   - [Ranged, "draws the arrows out the right way, without tearing the cloth", Work]
   holds: [goods]
-  rooms: [Wall of ladders, Battered city gate, Lane of mattresses]
+  rooms: [Ladder-covered wall, Battered city gate, Lane of mattresses]
   after: The wooden sledge holds nothing but a small heap of arrows.
 - name: Theatre king's crown
   concept: A tailor's dummy in a theatre king's red cloak, wearing a golden crown that sparkles far too brightly for glass.
   kind: thing
   skills:
   - [Lore, "knows real rubies from glass, and takes the crown", Work]
-  - [Artistry, has worn enough stage crowns to know that this is not one, Work]
+  - [Artistry, "has worn enough stage crowns to know a real one, and takes it", Work]
   holds: [valuable item]
   rooms: [Theatre shelter, Broken-through parlours]
   after: The dummy stands there in its red cloak, and the crown is gone.

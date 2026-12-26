@@ -15,7 +15,7 @@
    "classic": "siege camp"
   },
   {
-   "name": "Wall of ladders",
+   "name": "Ladder-covered wall",
    "concept": "A high city wall with dozens of long ladders and ropes leaning against it, some of them broken.",
    "ground": "Stony bare ground",
    "cover": "outdoors",
@@ -223,7 +223,7 @@
     "captive"
    ],
    "rooms": [
-    "Wall of ladders",
+    "Ladder-covered wall",
     "Siege camp"
    ],
    "after": "She kneels there with her head and both wrists tied between the rungs of the ladder, her plume bent and her face sour."
@@ -273,7 +273,7 @@
     "goods"
    ],
    "rooms": [
-    "Wall of ladders",
+    "Ladder-covered wall",
     "Battered city gate",
     "Lane of mattresses"
    ],
@@ -291,7 +291,7 @@
     ],
     [
      "Artistry",
-     "has worn enough stage crowns to know that this is not one",
+     "has worn enough stage crowns to know a real one, and takes it",
      "Work"
     ]
    ],

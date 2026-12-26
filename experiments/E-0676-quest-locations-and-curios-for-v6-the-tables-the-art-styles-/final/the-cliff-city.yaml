@@ -59,13 +59,13 @@ rooms:
   ground: Broad red paving
   cover: outdoors
   holds: [fight, boss]
-- name: Hall of the stone eagle
+- name: Stone eagle hall
   concept: A vast hall in the red rock, with an eagle carved across its whole back wall, its wings spread wide.
   ground: Polished red stone
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Lizard in a gold bowl
+- name: Lizard on gold coins
   concept: A fat orange desert lizard, fast asleep in a wide clay bowl full of gold coins.
   kind: animal
   skills:
@@ -148,7 +148,7 @@ curios:
   holds: [next fight easier]
   rooms: [Wall of ladders, Canyon corn field]
   after: The rack is empty.
-- name: Foul well under a roof
+- name: Stinking well
   concept: A square well under a little roof on posts, a bucket of bubbling green water on its edge, stinking yellow steam rising out.
   kind: thing
   skills:

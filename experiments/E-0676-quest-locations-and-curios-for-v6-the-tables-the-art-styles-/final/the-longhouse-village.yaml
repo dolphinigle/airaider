@@ -73,7 +73,7 @@ curios:
   holds: [gold]
   rooms: [Canoe creek, "Canoe builder's shelter"]
   after: The wooden salmon is bare, with hundreds of little nail holes in it.
-- name: Corn doll with a box
+- name: Corn doll with box
   concept: A doll of plaited corn leaves as big as a person, both arms plaited tightly around a small box.
   kind: thing
   skills:
@@ -161,7 +161,7 @@ curios:
   concept: A woman dancing on a drum as wide as a table, every one of her steps calling the warriors home.
   kind: person
   skills:
-  - [Artistry, dances with her until she is out of breath, Work]
+  - [Artistry, shows her a new dance that is danced sitting down, Work]
   - [Negotiation, asks her to sit down and tell where she learned to dance so well, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Field of hide frames, Street of longhouses]

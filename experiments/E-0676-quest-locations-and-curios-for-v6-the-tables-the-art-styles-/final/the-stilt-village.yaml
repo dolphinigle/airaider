@@ -93,7 +93,7 @@ curios:
   rooms: [Village pier, Lake lookout, Zigzag fish fences]
   after: He stands upright beside the post with a brave grin and one fist raised.
 - name: Thief in a basket
-  concept: A sly catfolk woman hiding in a tall reed basket, its lid on her head like a hat and three stolen silver cups in her arms.
+  concept: A sly catfolk woman hiding in a tall reed basket, its lid on her head like a hat, stolen silver cups in her arms.
   kind: person
   skills:
   - [Roguery, sneaks up and pushes the lid down on her, Walk]
@@ -121,7 +121,7 @@ curios:
   rooms: [Canoe market, Reed boat beach]
   after: The canoe on the logs is empty, with a few silver scales inside.
   classic: fish catch
-- name: Net mender with a pearl
+- name: Net mender with pearl
   concept: An elf man sitting over a torn fishing net, a black pearl as big as a fist tied to it as a weight.
   kind: person
   skills:
@@ -130,7 +130,7 @@ curios:
   holds: [valuable item]
   rooms: ["Net menders' hut", Canoe market]
   after: He sits smiling over his net, and a dull grey weight hangs where the pearl was.
-- name: Foot bath of little fish
+- name: Little fish foot bath
   concept: A wide wooden tub of warm water, full of tiny fish that nibble tired feet clean.
   kind: thing
   skills:
@@ -148,7 +148,7 @@ curios:
   holds: [next fight easier]
   rooms: [Zigzag fish fences, Duck village]
   after: It sits on the stump with a dry back and half-closed eyes.
-- name: Hut on a cracked stilt
+- name: Hut about to fall
   concept: A tiny reed hut on four stilts, one of them cracked right through, so that it is about to fall over.
   kind: thing
   skills:
@@ -166,7 +166,7 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Lake lookout, Zigzag fish fences]
   after: The crane dozes on one leg above the bowl, which is full of soft green moss.
-- name: Claws in a rain barrel
+- name: Claws in a barrel
   concept: A big rain barrel with a giant crayfish in it, its two red claws reaching out over the edge and snapping at everybody.
   kind: animal
   skills:
@@ -176,7 +176,7 @@ curios:
   rooms: [Under the huts, Inside a reed hut]
   after: The two red claws hang over the edge of the barrel, tied shut with cord.
   classic: crocodile or thing in the water barrel
-- name: Host with a raw eel
+- name: Host with raw eel
   concept: A broad, smiling man in front of a closed reed gate, holding out a plate with a raw eel that every guest must eat.
   kind: person
   skills:

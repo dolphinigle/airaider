@@ -35,7 +35,7 @@ Plan all ten places side by side before you write a file. Think of each place as
 - **skills:** two mostly, one or three if that is what makes sense. Each is `[Skill, what the merc does, Pose]`: a real way to deal with this very thing, told in a few plain words, that anybody would believe.
 - The same trick (a lullaby, a full belly, a loaded die, a prayer) works at most twice over your ten places.
 - **after:** one plain sentence: how it looks once it is done. ONE picture that EVERY skill of the curio leads to, the same thing in the same place at the same size. A taken thing is gone, its holder stays. A danger is plainly over; a barrier is plainly open.
-- **rooms:** two or three of the first ten rooms where it would really stand. Every one of the ten has two curios or more.
+- **rooms:** two or three of the first ten rooms where it would really stand. Every one of the ten has two curios or more. Never in a room that is already full of the same thing (a haystack bed among haystacks): the curio must stand out.
 - **kind:** `thing`, `person` or `animal`.
 
 **The 21 skills:** Melee, Ranged, Magic, Spirit (holy power, souls, ghosts), Nature (plants, weather, the wild), Athletics, Cooking, Crafting, Tailoring, Mining, Artistry (music, dance, painting, acting), Negotiation, Leadership, Intimidation, Lore, Smithing, Roguery, Animal Handling, Doctor, Alchemy, Survival.

@@ -73,15 +73,15 @@ curios:
   holds: [gold]
   rooms: [Goat pens, Round stone huts]
   after: The boulder lies a little to one side, and not one coin is left.
-- name: Box in a ball of wool
-  concept: "A ball of red wool as high as a person's chest, the corner of a small box sticking out of it."
+- name: Wooden goat with box
+  concept: A painted wooden goat on a wide stand, a small box squeezed in between its two curled horns.
   kind: thing
   skills:
-  - [Roguery, works the box out with two long knitting needles, Work]
-  - [Melee, chops a deep hole into the wool with an axe, Attack]
+  - [Roguery, eases the horns apart with a thin iron bar, Work]
+  - [Melee, knocks the horns apart with one blow, Attack]
   holds: [loot box]
-  rooms: ["Weavers' round house", Wool dyeing place]
-  after: The ball of wool has a deep hole in its side, and the box is gone.
+  rooms: [Blanket ledge, "Herders' path"]
+  after: The two horns of the wooden goat stand wide apart, and the box is gone.
 - name: Unloved horn player
   concept: A big orc man sitting sadly beside a long wooden mountain horn, old boots that the neighbours threw at him all around.
   kind: person
@@ -91,7 +91,7 @@ curios:
   holds: [recruit]
   rooms: [Mountain terraces, Windy flag pass]
   after: He sits up beaming among the old boots, the horn over his shoulder.
-- name: Goat thief in a sheepskin
+- name: Goat thief in disguise
   concept: A wolfkin man with a white sheepskin over his head and back, crouching beside a patient grey donkey.
   kind: person
   skills:
@@ -101,7 +101,7 @@ curios:
   rooms: [Goat pens, "Herders' path"]
   after: He sits backwards on the donkey with roped hands and a sour face, the sheepskin around his neck.
   classic: sitting backwards on a donkey
-- name: Bush full of yeti hair
+- name: Bush of yeti hair
   concept: A thorn bush full of long tufts of silver-white yeti hair, where something very big has scratched its back.
   kind: thing
   skills:
@@ -175,7 +175,7 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Cheese cave, Wool dyeing place]
   after: It sits there with a contented smile, its white fur smooth and clean.
-- name: Stubborn goat in a gate
+- name: Goat in a gate
   concept: A huge long-haired goat standing stubbornly in a narrow gate between two stone posts, its horns as wide as the gate.
   kind: animal
   skills:

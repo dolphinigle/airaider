@@ -121,7 +121,7 @@ curios:
   holds: [goods]
   rooms: [War boar pens, Thatched round houses]
   after: Only a low heap of limp green turnip leaves is left.
-- name: Warrior stuck in a helmet
+- name: Warrior with stuck helmet
   concept: A big warrior on a stool, tugging with both hands at a silver helmet with wings that is stuck on his head.
   kind: person
   skills:
@@ -130,7 +130,7 @@ curios:
   holds: [valuable item]
   rooms: [Painted shield hut, Straw giant field]
   after: He sits on the stool bareheaded, rubbing his red ears and smiling.
-- name: Healing stone with a hole
+- name: Stone with healing hole
   concept: A thick standing stone with a round hole, big enough to crawl through, that glows a soft green.
   kind: thing
   skills:
@@ -158,7 +158,7 @@ curios:
   rooms: [Ditch of stakes, Bear totem gate]
   after: The log lies on the ramp without one spike, full of little holes.
   classic: spiked log
-- name: Messenger with a hurt leg
+- name: Messenger with hurt leg
   concept: A panting wolfkin man with a hurt leg, pulling himself up on a red message stick to go on and warn the chief.
   kind: person
   skills:
