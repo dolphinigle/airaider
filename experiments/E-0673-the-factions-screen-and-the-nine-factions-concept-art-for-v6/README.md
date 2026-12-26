@@ -97,6 +97,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 21 (point 2709):** all nine marks go to the icon maker, drawn in full colour, the orcs with a new idea (`emblems-job.md`); `marks.py`'s cut-outs stand in until then.
 
+**Round 22 (point 2711):** `join7.py` `prestige()` and `gauge()`: the bar to the next reward; manpower before Morale. `orc-1` (Codex, 1254 px): four ideas for the orcs' mark, on the page (`raw/look/orcs.png`), cut out in `raw/marks/orc-1..4.webp`.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict

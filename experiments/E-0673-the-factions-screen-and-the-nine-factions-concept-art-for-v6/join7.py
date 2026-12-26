@@ -6,6 +6,7 @@ from scipy import ndimage as nd
 import join6 as J
 from join6 import W, HT, E, B, A, PAP, piece, row, icon, button
 DH, SH, INK, UP, DOWN, RED = 28, 18, (38, 26, 18), (52, 84, 36), (150, 34, 22), (150, 34, 22)
+INKF = np.array(INK) / 235
 G = {'0': (661, 692, 282, 339), '1': (564, 587, 283, 339), '2': (601, 629, 283, 339), '3': (307, 328, 624, 671), '4': (629, 660, 283, 339), '5': (1079, 1109, 284, 340), '6': (1398, 1432, 282, 341), '7': (1036, 1070, 284, 340), '8': (1484, 1519, 281, 342), '/': (1432, 1456, 281, 349), ',': (587, 599, 325, 348), '.': (1065, 1077, 326, 340), '+': (839, 857, 304, 328), '-': (145, 154, 644, 649)}
 def glyph(c): # how much ink, 0 to 1, in the digit's own box; only its own shape, not a neighbour's foot
     s, (x0, x1, y0, y1) = ('q', (1247, 1286, 499, 570)) if c == '9' else ('p', G[c]); k = A[s][y0 - 2:y1 + 2, x0 - 2:x1 + 2] / PAP[s]; m = np.clip((.86 - k.mean(2)) / .5, 0, 1); L, n = nd.label(m > .25, np.ones((3, 3))); r = nd.sum(m, L, range(1, n + 1)); return m * nd.binary_dilation(L == 1 + int(np.argmax(r)), iterations=2)
@@ -17,6 +18,13 @@ def num(t, h=None, col=INK, dy=0): # a number h px high in one colour -> factor 
     return np.concatenate(r, 1)
 def word(t, h, col, dy=0): # small capitals beside a number, the drawing has none: a heavy serif, h px high
     from PIL import ImageDraw, ImageFont; f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', h * 6); b = f.getbbox(t); i = Image.new('L', (b[2] - b[0], b[3] - b[1])); ImageDraw.Draw(i).text((-b[0], -b[1]), t, font=f, fill=255); m = np.asarray(i.resize((round(i.width * h / i.height * .92), h), Image.LANCZOS)) / 255; o = np.ones((HT, m.shape[1], 3)); y = (HT - 3 - h) // 2 + dy; o[y:y + h] = 1 - m[..., None] * (1 - np.array(col) / 235); return o
+def gauge(w, f, g, h=11): # a slim printed bar, w wide: f of it filled, the week's gain to g paler; one carved line round it, a light line along its top
+    Z = 6; H = h * Z; a = np.ones((H, w * Z, 3)) * np.array([.98, .95, .87]); x = np.arange(w * Z) / (w * Z); a[:, x < g] = [.76, .50, .84]; a[:, x < f] = [.40, .14, .48]; a[Z:int(2.6 * Z), x < f] = [.62, .38, .68]; a[:, abs(x - f) < .6 / w] = INKF
+    yy, xx = np.mgrid[:H, :w * Z]; r = H / 2; dx = np.maximum(np.maximum(r - xx, xx - (w * Z - r)), 0); d = np.hypot(dx, yy - r + .5); a[d > r - 1.5 * Z] = INKF; a[d > r] = 1
+    return np.stack([np.asarray(Image.fromarray(a[..., i].astype('f4')).resize((w, h), Image.LANCZOS)) for i in range(3)], 2).clip(0, 1)
+def prestige(v, sg): # the gem; free Prestige, its change and the grace weeks in one line; under them how near the next reward is (the designer: "underneath the prestige the bar should return"), the gift at its end
+    top = np.roll(row(num(v['free']), 3, sg(v['dfree']), 9, icon('Time / Grace weeks', 24, 90), 3, num(v['grace'][0], SH)), -9, 0); gift = np.roll(icon('Company numbers / Next prize', 21), 14, 0); held, n = v['next'][:2]; lo = v['next'][3]; to = v['next'][2]; q = lambda z: min(max((z - lo) / (to - lo), 0), 1); w = max(top.shape[1], 90) + 12; o = np.ones((HT, w, 3)); o[:, :top.shape[1]] = top; o[:, w - gift.shape[1]:] *= gift
+    k = gauge(w - gift.shape[1] - 1, q(n), q(n + held)); o[41:52, :k.shape[1]] *= k; return row(J.ic(707, 768, 270, 351, 40), 4, o)
 def shield(n): # the tier on the drawn shield: another number means the drawn 3 painted out
     k = J.ic(313, 411, 253, 368, 50)
     if n == '3': return k
@@ -37,8 +45,8 @@ def bar(v, out, js=None, size=0): # a full bar takes all its numbers one size do
     sg = lambda s: num(s, SH, UP if s[0] == '+' else DOWN); K = v['control'], v['defiance']; hold = K[0] >= K[1]
     wk = leaf(v['week'])
     T = [[(wk, f"Week {v['week']}, autumn"), (row(J.ic(924, 982, 597, 656, 40), 4, num(v['raid'], col=RED), 0, word('WK', 14, RED, 6)), f"Next: a raid on the fort, in {v['raid']} weeks")],
-         [(shield(v['tier']), f"Prestige tier {v['tier']}"), (row(J.ic(457, 556, 262, 361, 44), 4, num(v['gold'])), 'Gold'), (row(J.ic(707, 768, 270, 351, 40), 4, num(v['free']), 3, sg(v['dfree']), 11, icon('Time / Grace weeks', 30, 90), 3, num(v['grace'][0], SH)), f"Free Prestige: {v['free']}, {v['dfree'][1:]} more after this week. Grace: {v['grace'][0]} of {v['grace'][2:]} weeks left")],
-         [(row(J.ic(925, 1032, 250, 370, 50), 4, num(v['morale']), 3, sg(v['dmorale'])), f"The mercs' average Morale: {v['morale']}, {v['dmorale'][1:]} more after this week"), (row(J.ic(1234, 1366, 251, 359, 48), 4, num(v['manpower'])), 'Manpower: %s of %s used' % tuple(v['manpower'].split('/')))],
+         [(shield(v['tier']), f"Prestige tier {v['tier']}"), (row(J.ic(457, 556, 262, 361, 44), 4, num(v['gold'])), 'Gold'), (prestige(v, sg), f"Free Prestige: {v['free']}, {v['dfree'][1:]} more after this week. Grace: {v['grace'][0]} of {v['grace'][2:]} weeks left. Next reward at {v['next'][2]} Prestige: {v['next'][1]} now")],
+         [(row(J.ic(1234, 1366, 251, 359, 48), 4, num(v['manpower'])), 'Manpower: %s of %s used' % tuple(v['manpower'].split('/'))), (row(J.ic(925, 1032, 250, 370, 50), 4, num(v['morale']), 3, sg(v['dmorale'])), f"The mercs' average Morale: {v['morale']}, {v['dmorale'][1:]} more after this week")],
          [(row(J.ic(9, 87, 596, 686, 42), 4, num(v['terror']), 3, sg(v['dterror'])), f"The thralls' average Terror: {v['terror']}, {v['dterror'][1:]} less after this week"), (row(J.ic(221, 305, 600, 692, 44), 4, num(v['captives'])), 'Captives: %s, in %s cells' % tuple(v['captives'].split('/'))),
           (row(icon('Company numbers / Control', 40), 4, num(str(K[0])), 7, against(*K), 7, num(str(K[1]), col=INK if hold else RED), 4, icon('Company numbers / Defiance', 40)), f"Control {K[0]} against the thralls' Defiance {K[1]}: {'held' if hold else 'not held'}")],
          [(row(J.ic(1053, 1105, 615, 677, 38), 4, num(v['injured'])), f"{v['injured']} injured"), (row(J.ic(1152, 1204, 611, 674, 40), 4, num(v['leaving'])), f"{v['leaving']} will leave soon")], [(J.ic(1246, 1297, 608, 677, 38), 'Settings')]]
@@ -51,5 +59,5 @@ def bar(v, out, js=None, size=0): # a full bar takes all its numbers one size do
     O[:, W - B:] = np.asarray(button(B, HT)); Image.fromarray(O.clip(0, 255).astype('u1')).save(f'raw/look/{out}.png'); print([(a, b) for a, b, _ in pos])
     if js: json.dump(pos, open(f'raw/look/{js}.json', 'w'))
 if __name__ == '__main__':
-    bar(dict(week='14', tier='3', gold='1,240', free='46', dfree='+6', grace='2/3', morale='7.5', dmorale='+0.3', manpower='16/18', terror='5.6', dterror='-0.2', captives='3/4', control=12, defiance=9, raid='2', injured='2', leaving='1'), 'w-bar-p', 'w-at')
-    bar(dict(week='500', tier='20', gold='100,000', free='9,000', dfree='+150', grace='2/3', morale='85.7', dmorale='+5.5', manpower='40.5/50', terror='80.5', dterror='-22.5', captives='20/24', control=311, defiance=277, raid='12', injured='12', leaving='3'), 'w-bar-full') # the designer's busy week
+    bar(dict(week='14', tier='3', gold='1,240', free='46', dfree='+6', next=(6, 139, 150, 120), grace='2/3', morale='7.5', dmorale='+0.3', manpower='16/18', terror='5.6', dterror='-0.2', captives='3/4', control=12, defiance=9, raid='2', injured='2', leaving='1'), 'w-bar-p', 'w-at')
+    bar(dict(week='500', tier='20', gold='100,000', free='9,000', dfree='+150', next=(150, 9210, 9500, 9000), grace='2/3', morale='85.7', dmorale='+5.5', manpower='40.5/50', terror='80.5', dterror='-22.5', captives='20/24', control=311, defiance=277, raid='12', injured='12', leaving='3'), 'w-bar-full') # the designer's busy week
