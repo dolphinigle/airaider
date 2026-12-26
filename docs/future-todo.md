@@ -1216,3 +1216,9 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 - **What:** each company has its own flag, and the fort flies it. How the player gets or makes it is open (the New company screen is the natural place).
 - **Ready for it:** the fort's pieces are drawn with bare flagpoles and bare rods instead of a painted flag (E-0674 `concept.py`); where each pole's top is stands in E-0674 `raw/kit/flags.json`, so the game sets the flag there. The old concept pictures still show a blue flag with a white stag.
 - **Left:** the flag's design and its maker, its place in the New company screen, and the flag drawn moving on a pole and hanging from a rod.
+
+## FT-144 — v6: buildings can have decoration slots too
+
+**Status:** a note for when v6's buildings are made · **Reported:** 2026-12-26
+
+The designer, verbatim: "btw add note for building later when we do the buildings: building can have decoration slots too." How many slots, what goes in them and whether they do anything is not said yet: ask then. Near it: the trophies from achievements (FT-062) and the hold's decoration layer (D-1195), both cosmetic.
