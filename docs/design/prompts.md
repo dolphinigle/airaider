@@ -273,7 +273,7 @@ For a text that tells what happened to someone, deal **who they are** (the facts
 
 ## 6. The registry
 
-**A merc's voice comes from [archetypes.md](archetypes.md)** (D-1103 point 2766; a draft until the designer accepts it): who, talks and the six lines of its entry go into the brief of every pool keyed by archetype. What is still to be written by archetype: its "writing to-do" (point 2769).
+**A merc's voice comes from [archetypes.md](archetypes.md)** (D-1103 point 2766; accepted, point 2777): who, talks and the six lines of its entry go into the brief of every pool keyed by archetype. What is still to be written by archetype: its "writing to-do" (point 2769).
 
 Every AI-written field the player sees, by call. **E-0478 wrote the pools proposed below for the short, everyday and long fields** (`v5/src/engine/data/pools/`, 17 files, 218,816 items); each is wired when the designer has read it (only epithets so far). **Pool**: what is dealt to the AI now. **Offline**: what shows with the AI off now. Status: ✅ a keyed pool; 🟡 a small or fixed set; ❌ one fixed example or none.
 

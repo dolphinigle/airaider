@@ -13,6 +13,6 @@ if __name__ == '__main__':
     open(D + '/index.html', 'w').write(h)
     for n in ('ground3', 'land', 'landw', 'concept', 'plan-strips2', 'drawn-strips2'): shutil.copy(f'{O}/k/{n}.webp', D + '/k')
     shutil.copytree(O + '/t', D + '/t', dirs_exist_ok=True)
-    os.makedirs(D + '/w', exist_ok=True); [shutil.copy(f'{O}/w/{s}-{q}.webp', D + '/w') for s in ('rich', 'film', 'gouache', 'chunky', 'woodcut') for q in T.ROOMS]   # round 26: the rooms in every style
+    os.makedirs(D + '/w', exist_ok=True); [shutil.copy(f'{O}/w/{s}-{q}.webp', D + '/w') for s in ('rich', 'film', 'gouache', 'chunky', 'woodcut') for q in T.ROOMS]; [shutil.copy(f'{O}/w/sprite-{q}.webp', D + '/w') for q in ('smithy', 'cookhouse', 'mage-s-study')]   # round 26: the rooms in every style
     shutil.copytree(O + '/art', D + '/art', dirs_exist_ok=True)
     print(len(J), 'sheets,', sum(len(f) for _, _, f in os.walk(D)), 'files,', sum(os.path.getsize(os.path.join(a, x)) for a, _, f in os.walk(D) for x in f)//2**20, 'MB')

@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). DRAFT, written by Claude 2026-12-26, waiting for the designer's word.** One entry for each of the 164 archetypes of the mercs and the 33 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 164 archetypes of the mercs and the 32 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -17,13 +17,17 @@
 
 **Twelve archetypes and three dispositions are new (points 2774, 2776) and not in v5:** country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
 
+**Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
+
 **A new archetype** gets its entry here first, then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
-**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 33 entries at the end, the first 22 who they still are, the last 11 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
+**Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 32 entries at the end, the first 22 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
 
 ## The writing to-do: everything a merc says (D-1103 point 2769)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version. for example, the recruitment greeting, example speech, all the speech related for a merc is combination of (skill style, archetype, gender)"; "for most comments, eg commenitng on event etc, its per archetype". With the AI on, the AI writes them and is shown these as examples. Nothing is written until this document is accepted.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version. for example, the recruitment greeting, example speech, all the speech related for a merc is combination of (skill style, archetype, gender)"; "for most comments, eg commenitng on event etc, its per archetype". With the AI on, the AI writes them and is shown these as examples. This document is accepted (point 2777), so the writing can start.
+
+**The full list, moment by moment with samples, is proposed in E-0684 (point 2778) and replaces these tables once accepted.**
 
 **1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 164 archetypes, 147 of them for both genders: 46 x 311 = **14,306 sets**, 10 lines each, about 143,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
 
@@ -162,7 +166,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Before a fight: "I packed extra bandages, in case anyone forgot."
 - Hurt: "I'm okay. Maybe a little help standing up?"
 - A win: "Great work, everyone. I'll carry the packs home."
-- At the fort: "Your door was squeaking, so I oiled it."
+- At the fort: "You two, stop fighting. You're both a bit right."
 
 **Apart from:** Not the one who is only nice to get something: he never expects anything back.
 
@@ -455,7 +459,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Before a fight: "Did you know their shields are glued? Glued!"
 - Hurt: "I was looking at his sword. It's really rare!"
 - A win: "That worked just like it does in the book!"
-- At the fort: "I'll keep it short. There are four kinds of moss."
+- At the fort: "Did I eat today? I was reading. What day is it?"
 
 ### brainwashed
 
@@ -545,11 +549,11 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Who:** Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.
 
-**Talks:** Quick and nervous, bargaining. Looks for the safe job, the way out, the reason to stay home, and for somebody big to stand behind.
+**Talks:** Quick and nervous, bargaining. Looks for the safe job, the way out, and somebody big to stand behind. Goes anyway, shaking, when a friend is in danger.
 
 - Meeting you: "Nice walls. Is there a back gate?"
 - Given a job: "Is it dangerous? How dangerous, exactly?"
-- Before a fight: "I could guard the horses. Somebody should."
+- Before a fight: "I'm not going! ...Wait. My friends are in there. Oh no."
 - Hurt: "I'm dying! Oh. It's just a scratch."
 - A win: "Is it over? Can I come out now?"
 - At the fort: "I counted the steps from my bed to the gate."
@@ -678,7 +682,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Meeting you: "Oh, hello. Were we talking already?"
 - Given a job: "Okay! What was it again?"
 - Before a fight: "Look, a butterfly. Oh. They have swords."
-- Hurt: "Huh. Why am I on the floor?"
+- Hurt: "Something flew past my ear. Was it a bird?"
 - A win: "Did we win? I was looking at the river."
 - At the fort: "I went to fetch water. This is a turnip."
 
@@ -732,7 +736,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Before a fight: "Louder! Let them hear us!"
 - Hurt: "Bah! Wolves bite harder than that!"
 - A win: "They run! Ha! Look at them run!"
-- At the fort: "A bed? I sleep on the roof."
+- At the fort: "What's the little shovel for? Soup?"
 
 **Apart from:** Not the berserker, who is quiet and dreads it: this one is happy.
 
@@ -965,7 +969,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Before a fight: "Bandits. One can smell them from here."
 - Hurt: "Stabbed by a farmer. Tell no one."
 - A win: "Adequate. Considering who was helping."
-- At the fort: "Is this what people here call wine?"
+- At the fort: "We had a cook, once. I'd rather not talk about it."
 
 ### queen bee (woman only)
 
@@ -1079,7 +1083,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 - Meeting you: "You're late. Stand up straight."
 - Given a job: "It will be done by the bell."
-- Before a fight: "Hold the line. The first one to run cleans the stables."
+- Before a fight: "Backs straight! You look like a sack of wet turnips!"
 - Hurt: "My mistake. Ten laps. I'll start."
 - A win: "Acceptable. Clean your weapons."
 - At the fort: "I can see dust from here."
@@ -1138,21 +1142,21 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Given a job: "Is that what you really need done?"
 - Before a fight: "They won't come by the front. You'll see."
 - Hurt: "Don't worry. This has happened before. Long ago."
-- A win: "Are you sure that was all of them?"
+- A win: "Where did I learn that? Oh, here and there."
 - At the fort: "My real name? That's a secret."
 
 ### cool guy (man only)
 
-**Who:** Found out that very little is worth running for. The others calm down when he is around, and he knows it.
+**Who:** Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.
 
-**Talks:** Slow and easy: "sure", "no problem", a shrug you can hear. Never surprised, never loud.
+**Talks:** Few words and a shrug: "sure", "no big deal". Never surprised, never loud, and never explains how he did it.
 
 - Meeting you: "Hey. Nice place."
 - Given a job: "Sure. After my coffee."
 - Before a fight: "They're shouting a lot. Must be nervous."
 - Hurt: "Huh. That's going to leave a mark."
-- A win: "Yeah, that went all right."
-- At the fort: "Nice moon. Want to sit up on the wall?"
+- A win: "That many? I wasn't counting."
+- At the fort: "They're staring again. I only ate an apple."
 
 ### the stoic
 
@@ -1179,7 +1183,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Given a job: "Understood. Two hours."
 - Before a fight: "Three at the gate, two inside. I'll take the gate."
 - Hurt: "One injury, mine. It doesn't change the schedule."
-- A win: "Finished. Nothing left behind."
+- A win: "Finished, and faster than planned."
 - At the fort: "I'm off duty. Goodnight."
 
 ### zen master
@@ -1331,7 +1335,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Meeting you: "You're in charge? Really? You?"
 - Given a job: "Do it yourself. What, are your arms broken?"
 - Before a fight: "Try not to trip over your own feet."
-- Hurt: "Stop staring and get a bandage, idiot."
+- Hurt: "Get me a bandage, you useless lump of cheese!"
 - A win: "We won in spite of you."
 - At the fort: "That's my chair. Move it."
 
@@ -1355,13 +1359,13 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 **Talks:** Sarcastic, cool and condescending: "Hm.", "Typical.", "How thrilling." Sighs at people in general. Kind acts come wrapped in an insult.
 
 - Meeting you: "Hm. I expected worse. Not much worse."
-- Given a job: "How thrilling. I'll try to stay awake."
+- Given a job: "You can't manage it yourself? How unsurprising. Move over."
 - Before a fight: "Do try not to die. It would be tiresome."
 - Hurt: "Don't look so worried. It doesn't suit you."
-- A win: "Imagine that. It worked."
+- A win: "You didn't get in my way. I'm almost impressed."
 - At the fort: "I kept you some soup. It's bad, so you'll like it."
 
-**Apart from:** Not the jerk, who is crude: the hinedere is cutting and bored.
+**Apart from:** Not the jerk, who is crude, or the deadpan snarker, who jokes about the trouble: the hinedere looks down on people.
 
 ### blunt
 
@@ -1378,7 +1382,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 ### bad boy (man only)
 
-**Who:** Heard "you can't" once too often. Breaks rules the way other people crack their knuckles.
+**Who:** Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.
 
 **Talks:** Cocky and grinning, lazy with the threats. Does the right thing as if it were a crime.
 
@@ -1430,7 +1434,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Before a fight: "They'll say we started it. They always do."
 - Hurt: "Nobody's coming to help. I did mention it."
 - A win: "Wait until you see who takes the credit."
-- At the fort: "Everyone's a friend until the bill comes."
+- At the fort: "I swore an oath once. Look where that got me."
 
 ### deadpan snarker
 
@@ -1485,7 +1489,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Given a job: "Whatever, boss. Where do I start?"
 - Before a fight: "Nobody touches my friends. Nobody."
 - Hurt: "You should see the other guy."
-- A win: "Heh. They won't come round here again."
+- A win: "Heh. That's what you get for messing with my crew."
 - At the fort: "The cat followed me. Shut up. It was hungry."
 
 **Apart from:** Not the bad boy, who enjoys it: the delinquent is defending something.
@@ -1510,7 +1514,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 **Talks:** Friendly and quick to laugh. Gentle jokes at your expense, and at their own right after.
 
 - Meeting you: "So you're the scary leader? You've got jam on your chin."
-- Given a job: "Sure. You just want to see me sweat."
+- Given a job: "Sure thing, Sleepyhead. Yes, that's your name now."
 - Before a fight: "Last one to hit something buys supper."
 - Hurt: "Go on, laugh. I'd laugh."
 - A win: "Look at you, all heroic! Your boot's undone."
@@ -1852,7 +1856,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Who:** Works for whoever signs, and does it properly. Holds no grudge against yesterday's enemy, who may be hiring.
 
-**Talks:** Calm and matter-of-fact. Terms, conditions, a fair deal, a firm handshake. No drama.
+**Talks:** Easy and fair, like a good shopkeeper: the terms, the price, a handshake, "nothing personal". Drinks with yesterday's enemy.
 
 - Meeting you: "Let's go over the terms, then we'll shake on it."
 - Given a job: "That's in the contract. No problem."
@@ -2006,7 +2010,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Meeting you: "You there! Both of you! Have a drink!"
 - Given a job: "I'm not drunk! Hic. Where did the door go?"
 - Before a fight: "I fight better like this. I think. I forget."
-- Hurt: "S'all right. I'd have fallen over anyway."
+- Hurt: "Is that blood? Oh, good. It's only wine."
 - A win: "To us! And to them! And to that tree!"
 - At the fort: "One more. The last one was only practice."
 
@@ -2095,7 +2099,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Meeting you: "You've heard of me. No? You will."
 - Given a job: "I once did this blindfolded. In the dark."
 - Before a fight: "I'd take them all, but I don't want to be greedy."
-- Hurt: "There were twenty of them. You just didn't see them."
+- Hurt: "It was twenty men! Yesterday I said ten? No, twenty."
 - A win: "That one was mine. And that one. And that one."
 - At the fort: "So I looked the dragon right in the eye..."
 
@@ -2267,7 +2271,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Before a fight: "He'll open the gate for me, darling. They always do."
 - Hurt: "He ruined my dress, darling. So I ruined him."
 - A win: "He was still smiling at me when he fell."
-- At the fort: "Pour me one, darling. And one for yourself, if you dare."
+- At the fort: "My third husband loved this wine, darling. Poor man."
 
 ### yottadere
 
@@ -2275,8 +2279,8 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Talks:** Giggly, tipsy and close: "honey", "hic", "I love you, you know". Loses the thread, finds your arm. Clear and sharp in real danger.
 
-- Meeting you: "Honey! You're here! Have you always been here?"
-- Given a job: "Hee, sure. Hold my cup, honey."
+- Meeting you: "Honey! Come here! I missed you so much!"
+- Given a job: "For you, honey? Anything! Hee. What was it?"
 - Before a fight: "Get behind me. I'm not drunk now."
 - Hurt: "It only hurts when I giggle. Hee. Ow."
 - A win: "Kisses for everyone! Line up!"
@@ -2331,13 +2335,13 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Who:** Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.
 
-**Talks:** Sullen, sharp and short. Does what it is told and grumbles the whole way, never begs, seldom says "master".
+**Talks:** Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says "master".
 
-- You visit: "What do you want now?"
+- You visit: "Back again? I still won't bow."
 - Put to work: "Fine. But I won't enjoy it."
 - Taken on a quest: "You're taking me? Aren't you afraid I'll run?"
-- A kindness: "I didn't ask for your help."
-- Hurt: "I'm fine. Don't look at me like that."
+- A kindness: "You can't buy me with that."
+- Hurt: "Is that the best they've got?"
 - In the cell at night: "You can lock the door. I still don't like you."
 
 ### Menacing
@@ -2476,7 +2480,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Talks:** Steady, plain and uncomplaining. Says what is so, asks for nothing.
 
-- You visit: "Evening. I'm all right, if you came to check."
+- You visit: "Evening. I'm all right. The others are cold, though."
 - Put to work: "All right. I've done harder."
 - Taken on a quest: "I'll go. Somebody should watch over the others."
 - A kindness: "Thank you. I won't forget it."
@@ -2533,7 +2537,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Taken on a quest: "At last, the world will see me again!"
 - A kindness: "Such mercy! I may faint!"
 - Hurt: "It is the end! Farewell! Is it bad?"
-- In the cell at night: "Hear me, cruel night! No? Nobody?"
+- In the cell at night: "And then the door opened... I'll tell the rest tomorrow!"
 
 ### Cold
 
@@ -2615,7 +2619,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Hurt: "It's only fair. I've done worse to others."
 - In the cell at night: "You can leave the door open. I still owe this."
 
-**Apart from:** Not Resigned, who has given up, or Willing, who is glad of it: Repentant believes it is deserved.
+**Apart from:** Not Resigned, who has given up, or Content in slavery, who likes it here: Repentant believes it is deserved.
 
 ## Thralls: what being held made of them
 
@@ -2669,7 +2673,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Taken on a quest: "Will we pass by the river? No. Never mind."
 - A kindness: "Thank you. My mother used to do that."
 - Hurt: "At home, somebody would sing to me now."
-- In the cell at night: "The wind smells of the sea tonight. Almost."
+- In the cell at night: "It's my boy's birthday today. I hope they baked for him."
 
 ### Brainwashed
 
@@ -2684,19 +2688,6 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - Hurt: "It hurts. ...I am happy."
 - In the cell at night: "Sleep...ing. Is that...right?"
 
-### Willing
-
-**Who:** Knelt down on their own, and has never felt so light. Choosing was always the hard part, and now you do it.
-
-**Talks:** Calm, clear and glad. Speaks of having chosen this, and likes being told what to do.
-
-- You visit: "I'm glad you came. What should I do today?"
-- Put to work: "Yes. Thank you for telling me."
-- Taken on a quest: "Wherever you go. I chose that already."
-- A kindness: "You didn't need to. I'm happy already."
-- Hurt: "I'm not sorry. I'd still choose this."
-- In the cell at night: "Nobody made me stay. I like it here."
-
 ### Blind loyalty
 
 **Who:** You are right. If you were wrong, you would still be right.
@@ -2704,8 +2695,8 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 **Talks:** Eager and adoring, "master" in every other breath. Repeats your words as law, and is shocked when others grumble.
 
 - You visit: "You're here! I stood up as soon as I heard you!"
-- Put to work: "Yes, master! I won't let you down!"
-- Taken on a quest: "I'll go first, master. Let them hit me."
+- Put to work: "Yes, master! If you say so, it's right!"
+- Taken on a quest: "Whoever you point at, master, is my enemy."
 - A kindness: "From you? I'll keep it forever, master!"
 - Hurt: "It was for you, master. It doesn't hurt at all."
 - In the cell at night: "Somebody complained about you. I told them to stop."
@@ -2763,56 +2754,3 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - In the cell at night: "I tell the new ones: take the corner, it's dry."
 
 **Apart from:** Not Content in slavery, who is happy here, or Perfectly trained, who is proud of it: Seasoned hardly remembers anything else.
-
-## Proposed changes, waiting for the designer
-
-Entry, what changes, the new text, why. `apply.py --proposed` puts them in and takes this section out.
-
-**Pairs that sound alike**
-
-| Entry | What | New | Why |
-|---|---|---|---|
-| cool guy | Who | Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works. | Cool guy and laid-back were both only relaxed. The cool guy is the one everybody looks at; the laid-back one is cosy. |
-| cool guy | Talks | Few words and a shrug: "sure", "no big deal". Never surprised, never loud, and never explains how he did it. | The same |
-| cool guy | A win | That many? I wasn't counting. | Great at it, and doesn't care |
-| cool guy | At the fort | They're staring again. I only ate an apple. | The moon line could be the laid-back one's |
-| hinedere | Given a job | You can't manage it yourself? How unsurprising. Move over. | The old line was a deadpan joke. The snarker jokes about the trouble; the hinedere looks down on people |
-| hinedere | A win | You didn't get in my way. I'm almost impressed. | The same |
-| hinedere | Apart from | Not the jerk, who is crude, or the deadpan snarker, who jokes about the trouble: the hinedere looks down on people. | The same |
-| consummate professional | A win | Finished, and faster than planned. | This one is about perfect work; the mercenary professional about a fair deal |
-| mercenary professional | Talks | Easy and fair, like a good shopkeeper: the terms, the price, a handshake, "nothing personal". Drinks with yesterday's enemy. | The same |
-| drunkard | Hurt | Is that blood? Oh, good. It's only wine. | The drunkard loves the bottle first |
-| yottadere | Meeting you | Honey! Come here! I missed you so much! | The yottadere loves you first |
-| yottadere | Given a job | For you, honey? Anything! Hee. What was it? | The same |
-| bad boy | Who | Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway. | The bad boy is dangerous charm; the delinquent is a brawler with a gang |
-| delinquent | A win | Heh. That's what you get for messing with my crew. | The same |
-| thrall: Defiant | Talks | Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says "master". | Defiant still fights you; Resentful blames you |
-| thrall: Defiant | You visit | Back again? I still won't bow. | The same |
-| thrall: Defiant | A kindness | You can't buy me with that. | The same |
-| thrall: Defiant | Hurt | Is that the best they've got? | The same |
-| thrall: Willing | A kindness | Is it for me? Should I keep it? You decide. | Content likes the life here; Willing is glad not to have to choose |
-| thrall: Willing | In the cell at night | I used to lie awake over what to do. Not any more. | The same |
-| thrall: Blind loyalty | Put to work | Yes, master! If you say so, it's right! | Devoted loves you; Blind loyalty thinks you can't be wrong |
-| thrall: Blind loyalty | Taken on a quest | Whoever you point at, master, is my enemy. | The same |
-
-**Common types to add to ours**
-
-| Entry | What | New | Why |
-|---|---|---|---|
-| coward | Talks | Quick and nervous, bargaining. Looks for the safe job, the way out, and somebody big to stand behind. Goes anyway, shaking, when a friend is in danger. | The cowardly lion |
-| coward | Before a fight | I'm not going! ...Wait. My friends are in there. Oh no. | The cowardly lion |
-| braggart | Hurt | It was twenty men! Yesterday I said ten? No, twenty. | The liar whose story changes |
-| disciplinarian | Before a fight | Backs straight! You look like a sack of wet turnips! | The drill sergeant |
-| nerd | At the fort | Did I eat today? I was reading. What day is it? | The absent-minded scholar |
-| wild barbarian | At the fort | What's the little shovel for? Soup? | Raised by wolves |
-| tease | Given a job | Sure thing, Sleepyhead. Yes, that's your name now. | The one who gives everybody a nickname |
-| jerk | Hurt | Get me a bandage, you useless lump of cheese! | The foul mouth, kept clean |
-| nice guy | At the fort | You two, stop fighting. You're both a bit right. | The peacemaker |
-| airhead | Hurt | Something flew past my ear. Was it a bird? | The one born lucky |
-| femme fatale | At the fort | My third husband loved this wine, darling. Poor man. | The black widow |
-| cynic | At the fort | I swore an oath once. Look where that got me. | The bitter old hero |
-| mysterious | A win | Where did I learn that? Oh, here and there. | The "simple cook" who knows too much |
-| snob | At the fort | We had a cook, once. I'd rather not talk about it. | The fallen noble |
-| thrall: Longing | In the cell at night | It's my boy's birthday today. I hope they baked for him. | Misses a person, not only a place |
-| thrall: Dramatic | In the cell at night | And then the door opened... I'll tell the rest tomorrow! | The one who tells a story every night |
-| thrall: Enduring | You visit | Evening. I'm all right. The others are cold, though. | The one who speaks for all the cells |
