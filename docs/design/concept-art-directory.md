@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 76 | 19 | 57 | 8 | 5 | 10 | 175 |
+| 75 | 19 | 58 | 8 | 5 | 10 | 175 |
 
 ## Starting the game
 
@@ -21,7 +21,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | `screens/fort-1-busy.jpg` | Early in the game: the starter fort | shell.tsx:270 |
+| Done | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | `screens/building-13-embassy.jpg`, `screens/fort-1-busy.jpg` | On paper, solid (pt 2656); the fort's own is to be redone | shell.tsx:270 |
 | Done | Menus | Icons down the left, the word slides out; locked ones with a padlock and why | `screens/fort-3-starter.jpg` |  | Hold.tsx:340 |
 | Done | Goods column | Every good in stock with the week's change and what runs short | `screens/fort-1-busy.jpg` |  | shell.tsx:403 |
 | Done | Full goods list | All 122 goods by the building that makes them, on paper | `screens/fort-2-goods-expanded.jpg` | v5's Stock screen and goods table are in it | shell.tsx:499, Stock.tsx:68 |
@@ -86,7 +86,7 @@
 | **Part done** | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-12-training-pit.jpg` | Only the Pit is drawn | Training.tsx:369 |
 | **To do** | A lesson's window | Pick the skill, the trainer and the goal, opened from a unit's page |  |  | Training.tsx:205, 341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
-| Done | Embassy | Wagons of gifts, nine factions' favour, one's steps | `screens/building-13-embassy.jpg` |  | Embassy.tsx:123 |
+| Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper (pt 2656) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | Done | Warehouse: lootboxes | The boxes waiting | `lootbox/warehouse-list.jpg` |  |  |
 | **To do** | Arsenal | The battle items unlocked, who can carry each, what it takes and does |  |  | Building.tsx:450 |
@@ -227,7 +227,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Factions | One screen with the Embassy (point 2619): the nine with favour, its change, their wagons; one people's page |  | In work, E-0673; replaces screens/building-13-embassy.jpg | Factions.tsx:25 |
+| Done | Factions | One screen with the Embassy (point 2619): the nine with favour and its change; one people's facts | `screens/building-13-embassy-faction.jpg` | On paper (pt 2656) | Factions.tsx:25 |
 | **Part done** | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | Seen small on these; no sheet of all nine | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |

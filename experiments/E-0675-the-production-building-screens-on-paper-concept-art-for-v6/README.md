@@ -43,3 +43,5 @@ What the screen shows is settled (E-0642, points 2174 to 2210): the crew, the su
 **Accepted as the new interface of the production buildings (point 2649):** the workers along the bottom, as in round 5. Saved with notes for the builder in concept-art.md, "The production buildings on paper". The other kinds of building (Morale, Prestige, prison, Embassy and so on) still have to be set into the frame; the Embassy waits in E-0673.
 
 **Lesson:** a screen of data is best concept-arted as a working page: drawn blank papers, woodcuts and icons with the facts set by code. No number was ever wrong, a layout was changed in minutes, and the second building showed at once where the frame gets tight.
+
+**After the verdict (point 2656):** gold and Prestige taken off the sheet; the game's top bar on paper above (68 px), the close button at the end of the tabs. Pictures saved again. Page version `1798260498-f087`.
