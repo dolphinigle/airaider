@@ -47,4 +47,6 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Rounds 9 and 10 (points 2811 to 2814):** the look of both painted pages is right and "Smithy built!" is accepted (`page-stands-1`; `page-stands-2` is a redraw with nothing cut off at the edges, not shown). In the tree: a flag in the middle (FT-143), no legend, and in the mock first: **built = full colour, a coloured name plate and the tier as a seal; not built = ink lines only (`i/n-*.webp`); waiting = faint, with a padlock.** After the designer's word: put these three states into `prompts/page-tree-2.txt`, take a new `raw/plan/page.png`, draw. `draw.sh`: the image tool has no size argument any more, pictures come at 1672 x 941.
 
+**Round 11 (point 2816):** the ink lines "look weird": out. Three colour looks in the mock (`S.look` a, b, c): built on a gold ground; unbuilt as a blue blueprint; green against cream name plates. The designer picks, then the page is painted.
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
