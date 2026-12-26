@@ -32,7 +32,10 @@
     "fight",
     "curio"
    ],
-   "classic": "wizards' lecture hall"
+   "classic": "wizards' lecture hall",
+   "picture": "q116-r3",
+   "words": "A round lecture hall after a fire. A giant blackboard in a scorched golden frame fills the middle of the back wall, and on it chalk drawings of dragons, a flying one, a coiled one, a great head, still glow softly in white and blue. In a steep half circle on both sides rise rows of charred black benches, some collapsed. The roof beams above are black and broken, a teacher's desk stands split in two below the board.",
+   "light": "pale blue glow from the chalk dragons, a little grey daylight through holes in the roof"
   },
   {
    "name": "Floating candle hall",
@@ -124,7 +127,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q116-r12",
+   "words": "A great round tower of pale stone, burst open by a spell. Its lower part still stands, jagged and hollow, with a piece of winding stair; above it hundreds of stones, window arches and a whole pointed blue roof hang in the air in a wide spiral around one blazing ball of purple light. Broken college halls with empty windows stand on both sides, and at the tower's foot hang long white banners with a golden flame sewn on them.",
+   "light": "soft, even daylight, a purple glow from the hanging ball of light on the stones around it"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Burnt lecture hall",
     "Headmaster's room"
    ],
-   "after": "The rings stand still with a wide gap between them, and the middle is empty."
+   "after": "The rings stand still with a wide gap between them, and the middle is empty.",
+   "picture": "q116-c1-1",
+   "words": {
+    "title": "A brass machine of big rings, one and a half times as high as a grown person.",
+    "before": "a machine of five big, thin brass rings, one inside the other, each tilted a different way, set with little golden stars and moons, on a round brass foot with toothed wheels. The rings turn, with thin curved white lines of movement along them, and close around their middle like a cage, in which a small locked box hangs caught between the inmost rings.",
+    "after": "the same brass rings with the same little stars on the same foot, standing still, all turned aside to leave one wide gap in front, and the middle empty."
+   },
+   "height": 1.5
   },
   {
    "name": "Failed wizard",
@@ -202,7 +215,14 @@
     "Potion classroom"
    ],
    "after": "He sits on the desk beaming, throwing his pointed hat into the air.",
-   "classic": "failed wizard"
+   "classic": "failed wizard",
+   "picture": "q116-c1-2",
+   "words": {
+    "title": "A dragonkin man in a short wizard's robe on a burnt desk.",
+    "before": "a tall, lanky, grown dragonkin man with a dragon's face, light green scales and long thin horns, sitting with hanging shoulders on a charred black wooden desk. His dark blue wizard's robe with silver stars is far too short and shows his scaly shins and big clawed feet, his pointed blue hat smokes at its tip, and he looks sadly at a wand in his hand that is snapped in the middle.",
+    "after": "the same man with the same green scales, horns and short starry robe, sitting on the same burnt desk and beaming with joy, his mouth open in a cheer, one arm flung up, his pointed blue hat just thrown up and still touching his fingertips."
+   },
+   "height": null
   },
   {
    "name": "Magic hunter",
@@ -455,7 +475,14 @@
     "Students' bedroom",
     "Weather classroom"
    ],
-   "after": "He floats beside the wide open door with a polite bow."
+   "after": "He floats beside the wide open door with a polite bow.",
+   "picture": "q116-w1",
+   "words": {
+    "title": "A door in its frame with a ghostly professor before it, almost twice as high as a grown person.",
+    "before": "Two square, carved, soot-stained stone posts, one at the far end and one at the near end, with a pointed stone arch across their tops. The tall, dark wooden door between them is shut, with a big iron lock. Before its middle floats a thin, stern, elderly professor, pale blue and see-through, upright, with a long pointed beard, small round glasses, a flat square cap and a long robe whose hem fades out just above the ground. He faces the heroes and points a long thin stick at them.",
+    "after": "The same two posts with the same arch, the dark door swung wide open and folded back, the whole way between them free. The same pale blue professor with the same beard, glasses and cap floats upright close in front of the far post, bowing politely, his stick under his arm."
+   },
+   "height": 1.9
   }
  ]
 }

@@ -12,6 +12,9 @@ rooms:
   ground: Smooth hard lava
   cover: outdoors
   holds: [fight, curio]
+  picture: q042-r2
+  words: "A mountain village drowned in hard black lava, which has set in smooth, rope-like folds around it. Only steep shingle roofs, brick chimneys and the upper half of a white church tower with a copper cap stick out, at crooked angles, like boats in a frozen sea. A weathercock leans on the tower, a signpost shows only its top, and behind the last roofs a dark volcano rises with a thin plume of grey smoke."
+  light: "soft, even, slightly hazy daylight, dull shine on the black lava"
 - name: Black column cliff
   concept: A cliff made of tall six-sided black columns, standing close together like the pipes of an organ.
   ground: Flat six-sided stones
@@ -64,6 +67,9 @@ rooms:
   ground: Polished iron plates
   cover: indoors
   holds: [fight, boss]
+  picture: q042-r12
+  words: "A wide hall of black iron. At its back, on three iron steps, stands a high throne heaped up of burning coals, held together by curved iron bars. Giant chains, their links as thick as a man, run from the corners of the hall up into the dark. Tall slits in the walls behind the throne show a slow, glowing fall of lava, and black iron shields and spiked braziers full of fire hang between them."
+  light: "deep red and orange glow from the coals and the lava slits, black shade under the roof"
 curios:
 - name: Bowl of red-hot coins
   concept: A stone offering bowl on a short pillar, full of gold coins that glow red-hot.
@@ -74,6 +80,8 @@ curios:
   holds: [gold]
   rooms: [Crater rim, Buried mountain village]
   after: The bowl is empty, with a last thin thread of smoke rising from it.
+  picture: q042-c1-1
+  words: {title: "A stone bowl of glowing coins on a short pillar, chest-high to a grown person.", before: "a wide, shallow bowl of dark grey stone on a short, thick, round pillar with a square foot, heaped with gold coins that glow red-hot, orange-red in the middle of the heap and golden at its edge, the air above them trembling with heat.", after: "the same stone bowl on the same pillar, quite empty and grey, dark scorch marks on its inside, one thin thread of smoke rising from it."}
 - name: Box stuck in lava
   concept: A lump of hard black lava as high as a person's chest, with the corner of an iron box sticking out of it.
   kind: thing
@@ -83,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: [Old lava tunnel, Buried mountain village]
   after: The lump of lava has a deep square hole in it, and the box is gone.
+  picture: q042-c1-2
+  words: {title: "A lump of black lava with a box in it, chest-high to a grown person.", before: "a big, rounded lump of hard, cold, shiny black lava with thick wrinkled folds like dough, chest-high. High up in its front the corner and half the lock of an iron box stick out of the black stone, which has flowed around it and set.", after: "the same lump of black lava in the same place, a deep, square, empty hole with sharp broken edges in its front, some black splinters at its foot, and no box."}
 - name: Monster hunter
   concept: A wolfkin man in leathers hung with claws and teeth, sitting on a rock with his giant crossbow broken in two.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Black column cliff, Black glass cliff, Bridge gatehouse]
   after: "The toad sits beside one of the rocks, chewing with closed eyes, and the way between them is free."
+  picture: q042-w1
+  words: {title: "A giant toad of lava rock between two rocks, one and a half times as high as a grown person.", before: "Two tall, sharp, dark grey rocks, one at the far end and one at the near end, and between them, squeezed against both, an enormous fat toad with a warty skin of black lava rock, as big as a haystack. Red fire glows in the cracks between its stone warts, its round eyes are yellow, and it sits upright and whole on its folded legs, facing the heroes, its wide mouth shut sulkily.", after: "The same two rocks with the gap between them empty and free. The same black toad with the glowing cracks, just as big, sits in front of the far rock and leans against it, its eyes closed in bliss, its cheeks round, chewing, a few glowing coals on the ground before its mouth."}

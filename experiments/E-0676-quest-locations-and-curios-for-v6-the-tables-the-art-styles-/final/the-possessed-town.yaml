@@ -17,6 +17,9 @@ rooms:
   ground: Worn cobblestones
   cover: outdoors
   holds: [fight, curio]
+  picture: q047-r3
+  words: "A narrow, bending street of crooked old houses with dark timbers and cream plaster, leaning towards each other. Their front doors are not where they belong: a green one sits high up between two windows, a red one hangs sideways under a gable, a blue one has reached a roof and stands beside the chimney, small door steps still fixed under each of them. At street level there are only bricked-up outlines, and lanterns and shop signs hang upside down."
+  light: "soft, even, slightly reddish daylight, light shade between the houses"
 - name: Floating market
   concept: A market square where stalls, baskets and cabbages hang in the air at all heights.
   ground: Flat paving stones
@@ -62,6 +65,9 @@ rooms:
   ground: Broken paving stones
   cover: outdoors
   holds: [fight, boss]
+  picture: q047-r12
+  words: "One giant whirlwind of red dust stands in the middle of a ruined town square and widens upwards until it fills the whole upper part of the picture. Whole timbered houses with their chimneys, a church bell, a cart and torn-up trees turn slowly around in it at every height. At its foot the paving is ripped up in a ring, and the broken walls of the last houses that still stand lean away from it at both sides."
+  light: "soft, dim, even daylight, reddened by the dust"
 curios:
 - name: Hopping clothes dummy
   concept: A tailor's dummy in a rich merchant's coat, hopping about on its one wooden leg, gold coins falling out of its pockets.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Road to the town, Floating market]
   after: The rope hangs limp from the hitching post, and the box is gone.
+  picture: q047-c1-1
+  words: {title: "A hitching post with a box floating above it on a rope, twice as high as a grown person.", before: "a thick wooden hitching post, waist-high, with an iron ring, standing on a square stone foot. A long rope is tied to the ring and runs tautly straight up into the air, and at its upper end, tied around with the rope like a parcel, floats a small locked box with a faint red shimmer around it, tugging upwards like a balloon.", after: "the same hitching post with the same iron ring on the same stone foot, the long rope still tied to it, now hanging down limp and lying in loose loops on the ground, and no box anywhere."}
 - name: Possessed blacksmith
   concept: A frightened blacksmith in a leather apron, floating above her chair, a ghostly red demon riding on her back, stretching out her hands for help.
   kind: person
@@ -101,6 +109,8 @@ curios:
   rooms: [Street of wandering doors, Flying church tower]
   after: She stands in the flour sack, tied up at her neck, only her sour face looking out, white with flour, the horseshoes on the ground.
   classic: in a sack to the neck
+  picture: q047-c1-2
+  words: {title: "A woman with a flour sack full of horseshoes.", before: "a thin grown human woman with a sharp nose and straight brown hair, in a long dark grey dress with a hood, bending over a huge white cloth flour sack that stands open in front of her, as high as her hips. She drops an iron horseshoe into it, holds three more in her other arm, and glances over her shoulder with a guilty look. Some flour dust hangs around the sack.", after: "the same woman with the same face and hair, standing upright inside the same huge flour sack, which is pulled up to her neck and tied there with a rope, so that only her head looks out, her sour face and hair white with flour. A small heap of iron horseshoes lies on the ground beside the sack."}
 - name: Churn of ghost slime
   concept: A wooden butter churn, as high as a person's waist, filled to the brim with ghost slime that glows and glitters like melted emeralds.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Gate with red signs, Street of wandering doors, Burning street]
   after: Both halves of the gate stand wide open, each held fast by a thick beam.
+  picture: q047-w1
+  words: {title: "A wooden double gate with two rows of teeth, almost twice as high as a grown person.", before: "Two thick wooden gateposts, one at the far end and one at the near end, with a big, shut double gate of dark planks between them. Across the middle of both wings runs one long, crooked, snarling mouth with two rows of long, pointed wooden teeth, biting into each other, splinters flying from them, and two knot-holes above it look like angry eyes.", after: "The same two gateposts, each with its own wing of the gate swung wide open and away from us, half of the wooden mouth with its teeth on each. A thick slanting beam, one end against the ground, is wedged firmly against each wing and holds it open, and the way between the posts is free."}

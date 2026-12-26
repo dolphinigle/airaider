@@ -62,7 +62,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q148-r6",
+   "words": "A long castle corridor with a row of tall, pointed windows along its back wall. Thick thorn branches have burst in through the broken panes, climbed over the pale grey stone and up into the vault, and hundreds of dark red roses bloom on them. Between the windows stand suits of armour with roses growing out of their helmets, and pieces of coloured glass still hang in the window tops.",
+   "light": "cool, pale daylight through the thorny windows, deep soft shade between them"
   },
   {
    "name": "Queen's sewing room",
@@ -123,7 +126,10 @@
     "fight",
     "boss"
    ],
-   "classic": "royal bedroom"
+   "classic": "royal bedroom",
+   "picture": "q148-r12",
+   "words": "A huge, dim royal bedroom. At its back stands a bed like a small house, with four carved posts as thick as trees and heavy midnight-blue curtains, all covered with hundreds of white roses, whose stems wind up to a golden crown under the ceiling. A cold marble fireplace, a dressing table with a cracked oval mirror and a tall golden harp stand along the walls, grey with dust, and thorny green stems hang over the high dark windows.",
+   "light": "a faint silver glimmer from the white roses, a few small candles beside the bed, the room in dusky blue shade"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Rose corridor",
     "Rose-grown stable"
    ],
-   "after": "It sleeps on, with its chin on a red cushion."
+   "after": "It sleeps on, with its chin on a red cushion.",
+   "picture": "q148-c1-1",
+   "words": {
+    "title": "A big sleeping hound, knee-high to a grown person.",
+    "before": "a big, long-legged grey hound with rough fur and a wide blue collar, lying flat on its belly, fast asleep under a layer of pale dust and a few cobwebs, its eyes shut. Its chin rests on a small locked box with silver edges between its front paws.",
+    "after": "the same grey hound with the same collar in the same place, still fast asleep, its chin resting on a small red velvet cushion with golden tassels between its front paws, and no box anywhere."
+   },
+   "height": 0.6
   },
   {
    "name": "Sleeping princess",
@@ -227,7 +240,14 @@
     "Rose corridor",
     "Dusty birthday hall"
    ],
-   "after": "He sits on the sack and pouts, the nightcap pulled down over his eyes and his wrists tied with a curtain cord."
+   "after": "He sits on the sack and pouts, the nightcap pulled down over his eyes and his wrists tied with a curtain cord.",
+   "picture": "q148-c1-2",
+   "words": {
+    "title": "An orc man on a sack, with a king's nightcap.",
+    "before": "a grown, heavy orc man with green skin, two short tusks and a bald head, in a black shirt, dark trousers and soft grey felt slippers, sitting on a full, lumpy brown sack out of which a silver candlestick sticks. Delighted, he pulls a king's very long, purple velvet nightcap with a golden tassel onto his head with both hands.",
+    "after": "the same man with the same clothes and slippers, sitting on the same full sack and pouting, the long purple nightcap pulled down over his eyes to his nose, his wrists tied together in front of him with a golden curtain cord."
+   },
+   "height": null
   },
   {
    "name": "Straw turned to gold",
@@ -455,7 +475,14 @@
     "Wall above the thorns"
    ],
    "after": "There is a wide gap in the middle of the thorns, with rusty swords still hanging on both sides.",
-   "classic": "wall of thorns"
+   "classic": "wall of thorns",
+   "picture": "q148-w1",
+   "words": {
+    "title": "A wall of thorn branches with swords in it, twice as high as a grown person.",
+    "before": "A thick, high wall of twisted black thorn branches, each as thick as an arm and set with long pointed thorns, twice as high as a person, closed from its far end to its near end. A dozen old rusty swords stick in it at all heights, some up to the hilt, and torn strips of faded cloth hang on the thorns.",
+    "after": "The same wall of black thorn branches in two parts on the same line, one part at the far end and one at the near end, rusty swords still hanging in both, and between them a wide gap down to the ground with short chopped-off ends at its edges."
+   },
+   "height": 1.95
   }
  ]
 }

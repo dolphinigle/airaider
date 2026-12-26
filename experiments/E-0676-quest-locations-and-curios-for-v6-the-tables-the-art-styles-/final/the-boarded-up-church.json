@@ -32,7 +32,10 @@
     "fight",
     "curio"
    ],
-   "classic": "church"
+   "classic": "church",
+   "picture": "q359-r3",
+   "words": "A high old church with slim grey stone pillars. All its wooden benches are piled up in a great, wild heap against the double doors in the back wall, almost to the round window above, with candlesticks, a cupboard and a stone font wedged between them. The tall windows are boarded up with crossed planks, through which thin lines of daylight fall. Torn blue banners hang from the pillars, and an empty pulpit with a winding stair stands to one side.",
+   "light": "thin beams of pale daylight between the planks, dusty grey shade"
   },
   {
    "name": "Survivors' beds",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q359-r12",
+   "words": "A golden altar with carved wings stands at the top of wide marble steps, and hundreds of burning white candles stand on it, on the steps and on tall golden stands, their wax run down in white curtains. Around the foot of the steps lies a ring of church benches sawn into sharp points, turned outwards like a hedge of spears, with a gap in the middle. Behind the altar rises a tall, dark window of coloured glass between stone angels.",
+   "light": "warm, golden light of hundreds of candles, the vault above in darkness"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Church of piled benches",
     "Coloured light chapel"
    ],
-   "after": "The brass eagle stands there with open, empty claws."
+   "after": "The brass eagle stands there with open, empty claws.",
+   "picture": "q359-c1-1",
+   "words": {
+    "title": "A brass reading stand shaped like an eagle, higher than a grown person.",
+    "before": "a church's reading stand of polished brass: a tall, round, ringed column on a broad foot with three small lions, and on top of it a brass eagle with wide spread wings that carry the slanting book rest. Its big brass claws are clenched tightly around a small locked box in front of the column's top.",
+    "after": "the same brass eagle with the same spread wings on the same column, its claws open and empty, the brass toes spread, with no box."
+   },
+   "height": 1.3
   },
   {
    "name": "Priestess who lost faith",
@@ -303,7 +316,14 @@
     "Church of piled benches",
     "Blocked crypt stairs"
    ],
-   "after": "He sits on his chair just as proudly as before, with a broom in his hand."
+   "after": "He sits on his chair just as proudly as before, with a broom in his hand.",
+   "picture": "q359-c1-2",
+   "words": {
+    "title": "An old zombie bishop on a carved chair with a golden staff.",
+    "before": "an old, thin, grown zombie man with wrinkled grey-green skin and a long, thin white beard, in a worn violet and gold bishop's robe and a high, pointed hat, sitting very proudly on a high-backed carved wooden chair, his chin raised. He holds up a tall golden staff with a curled top, which glitters with red, blue and green jewels as big as eggs.",
+    "after": "the same man with the same face, beard, robe and hat, sitting on the same carved chair just as proudly, his chin raised, and holding up a plain old broom of twigs with a wooden handle in place of the staff. The golden staff is gone."
+   },
+   "height": null
   },
   {
    "name": "Soup in the font",
@@ -461,7 +481,14 @@
     "Bell tower foot",
     "Church roof walk"
    ],
-   "after": "The door stands wide open, with the broken planks on the ground."
+   "after": "The door stands wide open, with the broken planks on the ground.",
+   "picture": "q359-w1",
+   "words": {
+    "title": "A heavy church door nailed up with planks, nearly twice as high as a grown person.",
+    "before": "A heavy, dark oak church door with black iron bands and a pointed top, closed in a thick stone frame with a carved pillar at its far end and one at its near end. A dozen thick, rough, pale planks are nailed crisscross over the whole door, from pillar to pillar, with big bent nails sticking out.",
+    "after": "The same stone frame with the oak door swung wide open away from the heroes, still hanging on its hinges on the far pillar. One looks through the open pointed doorway. The rough planks lie broken in a flat heap close against the foot of the near pillar, and none is on the door."
+   },
+   "height": 1.85
   }
  ]
 }

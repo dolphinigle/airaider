@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q057-r4",
+   "words": "A clean, walled yard with a row of four sturdy wooden wagons drawn up along its back, their shafts on the ground, each heaped high with golden plates, church bells, candlesticks and silver jugs, tied down with ropes and decorated with paper flowers. Behind them runs a whitewashed wall with a wide arched gate, over which a red cloth with a golden dragon hangs. A stable with a thatched roof and stacks of hay bales close the sides.",
+   "light": "soft, even daylight, gentle golden gleams on the loaded wagons"
   },
   {
    "name": "Tribute counting room",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q057-r12",
+   "words": "A bare, round hilltop with nothing around it but sky and low, distant fields. In the middle of the back stands a giant table of rough grey stone, as high as a house, on four thick legs, golden platters as big as cartwheels and a clean-picked rib cage upon it. A half circle of tall iron torches, each on a pole twice as high as a man, burns around it, and scorched wooden garlands hang between them.",
+   "light": "soft, even daylight, small orange flames on the torches"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Tribute counting room",
     "Tribute wagon yard"
    ],
-   "after": "A small cloth bag lies in the pan where the box was, and the scales are level."
+   "after": "A small cloth bag lies in the pan where the box was, and the scales are level.",
+   "picture": "q057-c1-1",
+   "words": {
+    "title": "A tall pair of brass scales, a quarter higher than a grown person.",
+    "before": "a tall pair of polished brass scales on a heavy round foot, with an upright column and a long level beam, from whose two ends big round pans hang on three thin chains each. A small locked iron box lies in one pan, three brass weights in the other. On top of the column sits a brass alarm bell with a little hammer, and a tight wire runs from the hammer to the beam.",
+    "after": "the same brass scales in the same place, the beam still level, the bell and its hammer still, the same three weights in the one pan, and in the other pan, where the box was, a small, plump cloth bag tied with string."
+   },
+   "height": 1.25
   },
   {
    "name": "Princess with a sword",
@@ -302,7 +315,14 @@
     "Tribute wagon yard",
     "Town hall"
    ],
-   "after": "Only the ring of little silver bells is left on the round table."
+   "after": "Only the ring of little silver bells is left on the round table.",
+   "picture": "q057-c1-2",
+   "words": {
+    "title": "A round table with a small golden dragon on it, chest-high to a grown person.",
+    "before": "a small, round, dark wooden table on one carved leg, and on it a sitting dragon of solid gold, as high as a forearm is long, with folded wings and two ruby eyes. A red cord with a dozen little silver bells is tied in a ring all around it, stretched over short silver pegs at the edge of the table.",
+    "after": "the same round table in the same place with the same ring of red cord and little silver bells on its pegs, and in the middle of the ring only the bare, dark table top."
+   },
+   "height": 0.85
   },
   {
    "name": "Pot of burn ointment",
@@ -453,7 +473,14 @@
     "Scorched roof street",
     "Tribute wagon yard"
    ],
-   "after": "She stands beside the open gate, waving a white handkerchief, and the way through it is free."
+   "after": "She stands beside the open gate, waving a white handkerchief, and the way through it is free.",
+   "picture": "q057-w1",
+   "words": {
+    "title": "A small round woman before a high wooden gate, the gate twice as high as a grown person.",
+    "before": "A high, closed double gate of brown planks with iron bands between two thick wooden posts, one at the far end and one at the near end, filling the whole way. In front of its middle stands a small, round, grown human woman of about fifty, upright, with grey-brown hair pinned up under a green hat, rosy cheeks, a dark green velvet dress and a heavy golden chain of office around her shoulders, both arms spread wide to bar the way, her brow wrinkled with worry.",
+    "after": "The same two posts, each with its own wing of the gate swung wide open and away from us, the way between them free. The same woman with the same face, hat, dress and golden chain stands beside the far post, relieved and smiling, and waves a white handkerchief."
+   },
+   "height": 1.95
   }
  ]
 }

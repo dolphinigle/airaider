@@ -17,6 +17,9 @@ rooms:
   ground: Oil-stained stone
   cover: indoors
   holds: [fight, curio]
+  picture: q298-r3
+  words: "A round stone chamber around the knee of a giant walking fortress. One gigantic, perfectly smooth ball of grey stone, as high as a house and shining with oil, sits at the back, held from above and below by two huge hollow stone cups. Golden-brown oil runs in slow streams over it and drips into channels in the wall. Bronze pipes, thick copper rings, a leaning ladder, giant oil cans and long-handled brushes stand around the curved walls."
+  light: "warm light from hanging iron lamps, soft gleams on the oily stone ball, brown shade behind it"
 - name: Swaying courtyard
   concept: A leaning castle courtyard where everything is tied down with ropes, the well, the barrels and even the small trees.
   ground: Uneven paving slabs
@@ -63,6 +66,9 @@ rooms:
   ground: Trembling stone slabs
   cover: indoors
   holds: [fight, boss]
+  picture: q298-r12
+  words: "A dark vault as high as a church, with a gigantic heart of dark grey stone hanging in its middle, as big as a house. Eight thick iron chains hold it from the walls and the roof. Red light pulses out of a net of deep cracks in it, and thick stone pipes like blood vessels run from its top into the vault. Tall ribs of stone arch along the walls, with small rings and lines glowing red on them."
+  light: "deep red light glowing out of the cracks of the heart, black shade between the stone ribs"
 curios:
 - name: Trampled gold cart
   concept: A merchant's cart that the fortress has stepped on, half of it flat as a pancake, gold coins shining between the broken boards.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Stone knee joint, Cargo hatch room]
   after: The two gear wheels turn slowly, with nothing between their teeth.
+  picture: q298-c1-1
+  words: {title: "Two stone gear wheels on an iron stand with a box between their teeth, a little higher than a grown person.", before: "a sturdy black iron stand that carries two big upright gear wheels of grey stone with square teeth, side by side on two iron axles, a little higher than a person. Where the two wheels meet, a small iron box with a lock is jammed between their teeth, dented and tilted, and holds both of them fast, small cracks running through the nearest teeth.", after: "the same two stone gear wheels on the same iron stand, their teeth fitting neatly into each other, with thin curved lines of movement that show them turning, and no box between them."}
 - name: Dishwasher inventor
   concept: A wolfkin man in goggles, covered in foam, sitting sadly between broken plates beside the dishwashing machine that he has invented.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Stone knee joint, Stone vein corridor]
   after: The short iron axle stands there without a wheel.
+  picture: q298-c1-2
+  words: {title: "A cracked gear wheel of violet crystal on an iron axle, as high as a grown person.", before: "a big upright gear wheel, as high as a person, cut out of one single clear violet crystal with thick square teeth, sitting on a short, thick iron axle in a low black iron foot. White cracks run through it like lightning, one tooth is broken off, and it glitters inside.", after: "the same low black iron foot with the same short, thick iron axle in the same place, sticking out bare, with no wheel on it and no splinter of crystal."}
 - name: Rocking butter churn
   concept: A big butter churn swinging in a wooden frame, worked by the steps of the fortress and full of fresh yellow butter.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Foot of the fortress, Stone knee joint, Cargo hatch room]
   after: The stone door stands wide open, and its runes glow a calm blue.
   classic: rune door
+  picture: q298-w1
+  words: {title: "A heavy stone door covered with red glowing signs, twice as high as a grown person.", before: "A thick frame of rough grey stone, one heavy post at the far end and one at the near end, with a stone beam on top. A massive slab door of dark stone is shut tight in it, covered all over with big, simple carved signs, rings, wedges and spirals, that all glow in an angry red, with red light shining out of the crack around the door.", after: "The same stone frame. The same slab door is swung wide open against the post at the far end, all its carved rings, wedges and spirals now glowing in a calm, soft blue, and the way through the frame is free."}

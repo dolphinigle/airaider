@@ -67,6 +67,9 @@ rooms:
   ground: Straw over stone
   cover: indoors
   holds: [fight, boss]
+  picture: q168-r12
+  words: "A prison cell as big as a church, built of huge, rough, dark stone blocks. A row of iron bars as thick as tree trunks stands across one side at the back, with a barred door as high as a tower. On the back wall two giant iron shackles hang open on chains whose links are as big as cartwheels. A wooden bowl as large as a pond stands below a small barred window."
+  light: "thin grey light from the high window, one fire basket beside the bars, deep blue-grey shade"
 curios:
 - name: Prisoner with wings
   concept: A woman in prison grey with big homemade wings of bed sheets and broomsticks on her arms, one of them torn and broken.
@@ -106,6 +109,8 @@ curios:
   holds: [loot box]
   rooms: [Shackle store, Yard of iron posts]
   after: The ball lies there in two hollow halves, and the box is gone.
+  picture: q168-w2
+  words: {title: "A big iron ball with a crack, waist-high to a grown person.", before: "a prisoner's black iron ball, as big as a barrel, with a thick iron ring on its top and a few links of heavy chain hanging from the ring to the ground. A wide, jagged crack runs all around its middle, and in the widest place one sees that it is hollow and that a small brass box is hidden inside.", after: "the same iron ball in the same place, split into two hollow half balls that lie side by side and touch, open upwards like two bowls, one still with the ring and the chain, both empty, and no box anywhere."}
 - name: Giant's tears
   concept: A giant prisoner's dented tin cup, as big as a bathtub, full of blue crystal tears as big as fists.
   kind: thing
@@ -189,3 +194,5 @@ curios:
   rooms: [Double prison gate, Chained chapel, Grey outer wall]
   after: The gate stands wide open, and he looks the other way as if he saw nobody.
   classic: corrupt guard
+  picture: q168-w1
+  words: {title: "A barred gate with a guard leaning on it, twice as high as a grown person.", before: "A high, closed gate of thick iron bars between two square stone posts, one at the far end and one at the near end. In front of its middle a grown, plump, upright human man with a round face and a thin black moustache, in a dark blue guard's uniform with a peaked cap and a big ring of keys on his belt, leans on the bars with one shoulder, facing the heroes. He whistles innocently and holds one open hand out for money.", after: "The same two stone posts. The same gate has swung wide open and is folded back against the far post. The same man with the same face and clothes stands close beside the near post, his hands behind his back, and looks up into the air, away from the free way, as if he saw nobody."}

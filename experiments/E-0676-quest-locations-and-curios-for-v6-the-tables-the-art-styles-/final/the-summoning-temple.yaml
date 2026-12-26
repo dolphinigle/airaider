@@ -12,6 +12,9 @@ rooms:
   ground: Pale stone paving
   cover: outdoors
   holds: [fight, curio]
+  picture: q049-r2
+  words: "A square temple court with high, smooth, pale walls, and all over them, from the ground to the cornice, magic circles of every size have been painted in purple, one inside the other and overlapping, with stars and strange curls in them. The wet paint still runs down in long drips. A colonnade with plain white columns stands along the back, one column painted too, with ladders, big brushes and upset buckets of purple paint before it."
+  light: "soft, even daylight in the open court, pale violet shade in the colonnade"
 - name: Purple grass garden
   concept: A walled temple garden of burnt black trees, where the grass has turned bright purple.
   ground: Short purple grass
@@ -64,6 +67,9 @@ rooms:
   ground: Cracked marble slabs
   cover: indoors
   holds: [fight, boss]
+  picture: q049-r12
+  words: "A great temple hall of white marble with one wide, round, glowing purple hole torn in the ground far at the back, slow violet clouds turning inside it. The broken drums of white columns, pieces of roof beam and a cracked stone altar float high over the hole as if they weighed nothing. A solid, broad marble floor spreads in front of it, and rows of unbroken columns with torn blue curtains stand along both sides."
+  light: "soft violet glow from the hole on the undersides of the floating stones, dim oil lamps along the columns"
 curios:
 - name: Wax mound with coins
   concept: A mound of melted black candle wax, as high as a person, with gold coins stuck all over it.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: ["Warlocks' workroom", Summoning circle]
   after: The imp stands on its head and grins with pride, and the box is gone.
+  picture: q049-c1-1
+  words: {title: "A fat little imp on a treasure box, a little higher than half a grown person.", before: "a locked wooden treasure box with three golden bands and a golden lock, as high as a person's knee. On its lid sits a small, fat, pot-bellied demon imp with orange-red skin, a wrinkled, bearded old man's face, stubby horns, bat ears, a thin tail with a tuft and brown trousers. It has flung both arms and legs around the box, hugs it tightly and glares suspiciously.", after: "the same fat bearded imp with the same trousers in the same place, standing upside down on its head on the bare ground, its arms spread for balance, its little feet and tail up in the air, grinning with pride. The treasure box is gone."}
 - name: Three-armed warlock
   concept: An elf man in a purple robe, quarrelling with the red clawed third arm that grows from his shoulder and pulls his ear.
   kind: person
@@ -121,6 +129,8 @@ curios:
   holds: [goods]
   rooms: ["Warlocks' bedroom", Painted court]
   after: The crate is empty, its boards covered with coloured dust.
+  picture: q049-c1-2
+  words: {title: "A crate of giant chalk sticks, waist-high to a grown person.", before: "an open wooden crate of rough boards, filled with thick, round sticks of chalk, each as thick as an arm, standing upright close beside each other and sticking out over the rim, in purple, blue, pink, yellow, green and white, coloured dust on their tips.", after: "the same open crate in the same place, empty, the insides of its boards and its bottom smeared with purple, blue, pink and yellow dust."}
 - name: Burning golden book
   concept: A thick book with golden covers on a stone reading stand, wrapped in purple flames that do not burn it.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Burnt temple front, Painted court, Purple grass garden]
   after: The two stone posts stand alone, with nothing between them.
   classic: magic barrier
+  picture: q049-w1
+  words: {title: "A wall of purple light between two stone posts, almost twice as high as a grown person.", before: "Two tall, slim, square posts of pale stone, one at the far end and one at the near end, with rows of simple carved rings and stars that glow purple. Between them, from post to post and from the ground to their tops, stands a smooth, shimmering wall of purple light like a stretched sheet of coloured glass, ripples running over it and small sparks at its edges.", after: "The same two stone posts in the same places, their carved rings and stars now grey, dull and dark. Between them there is nothing at all, only the free way."}

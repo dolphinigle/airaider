@@ -37,6 +37,9 @@ rooms:
   ground: A broad stone edge
   cover: outdoors
   holds: [fight, curio]
+  picture: q276-r7
+  words: "A wide old pond without a drop of water behind a stone edge, its floor of cracked grey mud covered with hundreds of dry brown lotus stalks, bent over, with seed heads like little showers and curled brown leaves. A white stone bridge with low railings crosses it in zigzags to a small ruined pavilion with a half-fallen roof. Broken pagodas, some only three floors high, with grass on their roofs, stand scattered on the plain behind."
+  light: "soft, pale, even daylight, light brown shade among the dry stalks"
 - name: Stone turtle road
   concept: An old road lined with huge stone turtles, each carrying a tall stone tablet on its back.
   ground: Grassy paving stones
@@ -62,6 +65,9 @@ rooms:
   ground: Swept stone paving
   cover: outdoors
   holds: [fight, boss]
+  picture: q276-r12
+  words: "A splendid pagoda of nine floors, rising in the middle of the back of the picture up to its golden tip. Every floor is a little smaller than the one below, with red pillars, a green curved roof and rows of small golden bells on its corners, and warm yellow light shines in every window. A short stair with stone lions leads up to its red door, and around it lie the broken stumps and fallen roofs of other pagodas."
+  light: "soft, even daylight, a warm yellow glow in all the windows of the pagoda"
 curios:
 - name: Pagoda counter
   concept: A dragonkin man on a camp stool, tangled up in long lists and a big abacus, looking to the squad for help.
@@ -101,6 +107,8 @@ curios:
   holds: [loot box]
   rooms: [Dry lotus pond, Dragon-painted room]
   after: The stone petals stand wide open, with nothing in the middle.
+  picture: q276-c1-1
+  words: {title: "A big stone lotus bud on a stem, a little higher than a grown person.", before: "a big lotus bud carved of pale grey stone on a thick stone stem with two round stone leaves at its foot, a little higher than a person. Its eight pointed petals are closed over each other, and through the narrow gaps between them one just sees the iron corner and the lock of a small box.", after: "the same stone lotus on the same stem in the same place, its eight stone petals opened wide into a flat, star-shaped blossom, with a smooth, empty round hollow in its middle, and no box."}
 - name: Silver feather grass
   concept: A clump of grass as high as a person, its feathery plumes made of real silver that rings in the wind.
   kind: thing
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Dry lotus pond, Stone turtle road]
   after: Only a round patch of short green stubble is left.
+  picture: q276-c1-2
+  words: {title: "A clump of feather grass with silver plumes, a little higher than a grown person.", before: "a thick round clump of tall green feather grass, a little higher than a person, its long thin stalks leaning gently outwards. On every stalk sits a big, soft-looking, feathery plume made of real shining silver, polished like jewellery, each fine hair catching the light.", after: "a round patch of short, stiff, pale green stubble in the same place, only ankle-high, cut off cleanly and evenly, without one stalk and without one silver plume."}
 - name: Sledge of grass mats
   concept: A wooden sledge loaded with thick rolls of freshly woven grass mats.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Path through high grass, Dry lotus pond, "Grass cutters' camp"]
   after: It stands up high on its four stone legs, with room to walk through under its belly.
+  picture: q276-w1
+  words: {title: "A giant living stone turtle with a tablet on its back, twice as high as a grown person.", before: "A giant turtle of living grey stone, as big as a hut, with moss on its shell, lying asleep flat on its belly across the whole way, its tail at the far end and its big wrinkled head at the near end, its eyes shut and its chin on the ground. On its back stands a tall upright stone tablet with a rounded top, worn quite smooth and blank.", after: "The same stone turtle with the same blank tablet on its back stands up high on its four thick stone legs, each longer than a person is tall, two at the far end and two at the near end, its eyes open and its head raised proudly. Under its belly the way is free, high enough to walk through upright."}

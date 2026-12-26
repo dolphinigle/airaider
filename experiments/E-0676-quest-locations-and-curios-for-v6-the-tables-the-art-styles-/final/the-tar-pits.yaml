@@ -48,6 +48,9 @@ rooms:
   ground: Smooth dark rock
   cover: indoors
   holds: [fight, curio]
+  picture: q175-r9
+  words: "A low, wide cave of black and brown rock. Long, thin, shining threads of black tar hang from its whole roof like a curtain of strings, some reaching down to round, thick tar cones that have grown up beneath them. Yellow sulphur crystals cover the back wall like frost and glitter, two old wooden buckets hang on an iron chain between them, and an opening at the back leads into a second cave with a dark, slowly bubbling tar pool."
+  light: "a faint yellow glow from the crystals, one oil lantern on a hook, thick brown darkness behind"
 - name: Tarred forest
   concept: A forest of dead trees, with every trunk and twig covered in shining black tar.
   ground: Dry grey dust
@@ -63,6 +66,9 @@ rooms:
   ground: Broad cracked rock
   cover: outdoors
   holds: [fight, boss]
+  picture: q175-r12
+  words: "A deep, round crater with steep walls of cracked grey rock. In the middle at the back it is filled with boiling black tar, and out of the tar swells one gigantic round bubble as high as a house, black and mirror-smooth, with rainbow colours swimming over its skin like oil on water. Smaller bubbles rise around it, and the giant white tusks and ribs of long-dead beasts stick out of the crater's edge."
+  light: "hazy, even daylight, dull rainbow gleams on the black tar"
 curios:
 - name: Stuck money cart
   concept: A small cart sunk to its axles in a lump of hard tar, with four fat money bags stuck fast on it.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Tarred forest, Dripping tar cave]
   after: The tar puppet sits there with nothing on its knees.
+  picture: q175-c1-1
+  words: {title: "A tar puppet with a box on its knees, chest-high to a grown person.", before: "a clumsy puppet as big as a person, made of crossed sticks and lumps of shining black tar, with a round tar head, two white shells for eyes and a straw hat, sitting on the ground with its stick legs stretched out. A small wooden box with a lock is stuck on its sticky black knees, thin threads of tar running up its sides.", after: "the same tar puppet with the same shell eyes and the same straw hat, sitting in the same place, its two stick hands lying on its empty knees, a few short black threads of tar standing up from them, and no box anywhere."}
 - name: Mammoth hunter
   concept: A woman in hide armour, sitting lonely on a heap of mammoth bones with her spear, waving to the squad for help.
   kind: person
@@ -129,6 +137,8 @@ curios:
   holds: [valuable item]
   rooms: [Dripping tar cave, Sunken wooden fort]
   after: The stone pedestal is empty, with black drops of tar around its edge.
+  picture: q175-c1-2
+  words: {title: "A black idol on a stone pedestal, a little higher than a grown person.", before: "a square, sand-coloured stone pedestal with a carved edge, as high as a person's waist, and on it a small, squat idol with a big round face and folded arms, completely covered with thick, shining black tar that drips down over the edge. One long scratch across its belly shows pure, gleaming gold under the black.", after: "the same stone pedestal in the same place, empty on top, with a ring of black tar drops around its upper edge and a few black runs down its front, and no idol anywhere."}
 - name: Tar diggers' waffle iron
   concept: A long waffle iron over a small fire, with a high stack of thick brown waffles on a plate beside it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Burning tar pool, Dripping tar cave, Tarred forest]
   after: There is a wide hole in the tar between two ribs, big enough to walk through.
+  picture: q175-w1
+  words: {title: "A row of giant ribs with tar between them, nearly twice as high as a grown person.", before: "Six giant, curved, yellow-white ribs of a long-dead beast stand upright in one row from the far end to the near end, nearly twice as high as a person, their feet in one long, low hump of tar. The gaps between them are filled up to the tips with hard, black, shining tar like the panes of a dark window.", after: "The same row of giant ribs with the same black tar between them on the same line. Between the two ribs in the middle the tar is broken out from the ground up, a wide hole with jagged black edges, higher than a person, and a few black lumps lie at the foot of the far ribs."}

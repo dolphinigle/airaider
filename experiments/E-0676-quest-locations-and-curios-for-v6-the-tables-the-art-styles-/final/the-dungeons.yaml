@@ -38,6 +38,9 @@ rooms:
   ground: Floor covered with straw
   cover: indoors
   holds: [fight, curio]
+  picture: q113-r7
+  words: "A very long, low, vaulted cellar, seen along its length. In the middle runs one gigantic new rope, as thick as a tree trunk, resting on a row of wooden trestles, away into the dark. At its near end, against the back of the floor, hundreds of thin pale cords fan out from it to a tall wooden wall of iron hooks and cranks. Big coils of rope, bales of hemp and wooden spools stand along the stone walls."
+  light: "dim yellow light from a few iron lanterns under the vault, hemp dust in the air"
 - name: Standing cells
   concept: A curved wall with three floors of narrow barred niches, each just big enough for one person to stand in.
   ground: Damp curved paving
@@ -64,6 +67,9 @@ rooms:
   ground: Polished black stone
   cover: indoors
   holds: [fight, boss]
+  picture: q113-r12
+  words: "A round, black stone hall. At its back a high curved wall of polished black stone carries five tall, narrow black seats in a row, like five towers, each with a pointed back and a red cushion, the middle one highest, a silver sword hanging above it. Far below them stands one small wooden stool in a round patch of pale light that falls straight down from a hole in the roof. Heavy dark red curtains hang at both sides."
+  light: "one ray of pale light falling on the small stool, dim red candlelight behind the seats, all else black"
 curios:
 - name: Giant's wooden leg
   concept: A giant's wooden leg, standing as high as a person's chest, laced shut at the top, gold coins shining through a crack.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Treadwheel hall, Coal cellar]
   after: The rack is empty, with its straps hanging down.
+  picture: q113-c1-1
+  words: {title: "A big wooden rack with a small box strapped to it, as high as a grown person's chest.", before: "a long, heavy wooden frame like a narrow table on four thick legs, with a big spoked wheel at its end and a roller at each end. A little locked box lies alone in the middle of it, stretched between the two rollers by four leather straps pulled tight, one at each of its corners.", after: "the same heavy wooden frame with the same wheel and rollers in the same place, empty, its four leather straps hanging down loose over its side, and no box."}
 - name: Executioner who quit
   concept: A huge orc woman in an executioner's black leather, sitting on the chopping block beside her broken axe, crying and reaching out for help.
   kind: person
@@ -121,6 +129,8 @@ curios:
   holds: [goods]
   rooms: [Rope workshop, Treadwheel hall]
   after: The wheel and its frame stand empty, with one loose thread hanging down.
+  picture: q113-c1-2
+  words: {title: "A big wooden wheel in a frame, a little higher than a grown person.", before: "a big, spoked wooden wheel with a crank, standing upright in a strong wooden frame with a broad lower shelf, a half-twisted pale rope running from the wheel's hub to three iron hooks on the frame. Thick, round coils of new yellow rope are stacked on the shelf and hang over both ends of the frame.", after: "the same wooden wheel in the same frame, its shelf, its ends and its hooks bare, without any rope, only one loose pale thread hanging down from the wheel's hub."}
 - name: Ring among leeches
   concept: A big glass jar of fat black leeches on a small table, with a diamond ring shining at the bottom.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Arrivals hall, Rope workshop, Row of cells]
   after: The door stands wide open, with the big lock lying on the ground.
+  picture: q113-w1
+  words: {title: "A thick wooden door in a stone frame with nine iron bolts, almost twice as high as a grown person.", before: "Two rough, square, dark grey stone posts, one at the far end and one at the near end, with a stone beam across their tops. The thick, dark wooden door between them is shut. Nine long iron bolts lie across it one above the other, reaching into the stone, and iron rods lead from all of them to one lock as big as a shield in the middle of the door.", after: "The same two posts with the same beam. The thick wooden door stands wide open, swung back on its hinges against the far post, its nine bolts drawn in. The big iron lock lies on the ground at the foot of the near post, and the whole way between the posts is free."}

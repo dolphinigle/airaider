@@ -18,6 +18,9 @@ rooms:
   ground: Packed sand
   cover: indoors
   holds: [fight, curio]
+  picture: q233-r3
+  words: "A round cave of yellow sandstone, a thieves' secret camp. Forty small striped sleeping mats lie in a wide ring at the back around a cold cooking fire with a big black kettle on three legs. Above them a long row of iron hooks runs along the whole curved wall, a curved sword hanging on nearly every one. Water jars, saddlebags, rolled carpets, a brass tray of dates and two half-open chests stand between the mats."
+  light: "dim light from a few small oil lamps in holes in the wall, dull gleams on the swords"
 - name: Hall of giant jars
   concept: A long rock hall with two rows of painted clay jars, each big enough to hide a man inside.
   ground: Smooth red rock
@@ -63,6 +66,9 @@ rooms:
   ground: Bare smooth stone
   cover: indoors
   holds: [fight, boss]
+  picture: q233-r12
+  words: "A huge, dark cavern with one high, narrow rock standing alone in its middle. Steps are cut into it and wind around it up to its flat top, and there, on a small stone block, stands one little old brass oil lamp, in a single pale shaft of light that falls from a hole in the roof. Heaps of gold coins and crowns glimmer dimly at the foot of the rock, and giant stone tigers' heads look out of the dark."
+  light: "one pale shaft of light from above on the rock, faint golden glimmers below, everything else in blue-black shade"
 curios:
 - name: Anthill of gold dust
   concept: A waist-high anthill built out of pure gold dust, with fat red ants as big as thumbs guarding it.
@@ -83,6 +89,8 @@ curios:
   rooms: ["Forty thieves' camp", White stone bridge gorge]
   after: One side of the cube stands open like a cupboard, and the space inside it is empty.
   classic: puzzle box
+  picture: q233-c1-1
+  words: {title: "A cube of coloured wooden tiles, chest-high to a grown person.", before: "a big wooden cube, as high as a person's chest, whose sides are made of square, sliding wooden tiles in red, blue, green, yellow and white, in a mixed-up pattern. In the middle of its front one tile is missing, and in this small, dark, square gap one sees a small box with a golden lock inside the cube.", after: "the same cube in the same place, its whole front swung open to one side like the door of a cupboard, with the coloured tiles still on it, so that one looks into its square, bare, wooden inside, which is quite empty."}
 - name: Trapped treasure hunter
   concept: A handsome man in a dusty leather jacket, sitting with one leg caught under a fallen tree branch full of rubies.
   kind: person
@@ -122,6 +130,8 @@ curios:
   rooms: ["Forty thieves' camp", Split rock door]
   after: The bag has sunk down flat and wrinkled, with nothing in it but one old sock.
   classic: bottomless bag
+  picture: q233-c1-2
+  words: {title: "A small leather bag with far too many things in it, all together a little higher than a grown person.", before: "a small, open, round brown leather bag with a drawstring, no higher than a person's knee, sitting on the ground. Out of its opening stick a tall wooden ladder, a rolled-up green tent with its poles, a big smoked ham and a closed red umbrella, all standing up close together, far more than could ever fit into it.", after: "the same small brown leather bag in the same place, sunk down flat, empty and wrinkled, its drawstring loose, with one old grey striped sock with a hole hanging out of its opening, and nothing else."}
 - name: Ruby pear tree
   concept: A slender silver tree, twice as high as a person, with one single ruby pear as big as a head at its top.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Hall of giant jars, Liquid silver lake, Cave of open geodes]
   after: The round door has rolled to one side, and the way between the posts is free.
+  picture: q233-w1
+  words: {title: "A round stone door with a carved ear between two posts, more than one and a half times as high as a grown person.", before: "Two thick, square stone posts, one at the far end and one at the near end. Between them a round, thick door of yellow sandstone, like a giant millstone, stands upright on its edge and fills the whole way. In its middle a big human ear is carved out of the stone, as high as a person's arm is long, and around it a ring of small carved stars.", after: "The same two stone posts with the way between them empty and free. The same round stone door with the same carved ear has been rolled aside and stands upright on its edge behind the far post, half hidden by it and leaning against it."}

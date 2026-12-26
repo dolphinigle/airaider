@@ -18,6 +18,9 @@ rooms:
   ground: A broad salt landing
   cover: indoors
   holds: [fight, curio]
+  picture: q163-r3
+  words: "A deep square shaft cut into gleaming white salt. Behind a broad floor a wide staircase, carved out of the white wall itself, climbs along the back and turns up and up around the corners, with a rope for a handrail held by iron rings. Flat salt pictures of miners with pickaxes are carved in the walls, small arched doorways open beside the stairs, and lanterns hang on long chains down the middle of the shaft at different heights."
+  light: "lantern light glowing amber through the edges of the white salt, blue-grey shade higher up"
 - name: Pickaxe room
   concept: A narrow room with hundreds of pickaxes chained up in rows on its walls, behind a barred window.
   ground: Swept bare rock
@@ -63,6 +66,9 @@ rooms:
   ground: Thick old planks
   cover: indoors
   holds: [fight, boss]
+  picture: q163-r12
+  words: "A round shaft as wide as a market square, cut through white and rose-coloured salt. A wooden wheel as high as a house stands upright at its back in a tall frame of beams, with thick chains running over it and up into the dark. Cage lifts of black iron hang on the chains at different heights. Salt sacks and big weights stand along the round wall, and galleries with wooden railings run above."
+  light: "orange torchlight on the salt walls, the top of the shaft black"
 curios:
 - name: Runaway in the salt
   concept: A small mine cart heaped with salt, with two cat ears and two frightened eyes looking out of the top.
@@ -74,6 +80,8 @@ curios:
   rooms: [Salt cart tunnel, White mine mouth]
   after: A catfolk woman stands in the cart with a wide smile, shaking the salt out of her hair and ears.
   classic: runaway thrall
+  picture: q163-c1-1
+  words: {title: "A mine cart of salt with somebody hiding in it.", before: "a small wooden mine cart with iron bands on four little iron wheels, waist-high, heaped with coarse white salt. Out of the top of the heap look only two grey cat ears, a forehead with dark grey hair and two wide, frightened green eyes of a grown catfolk woman, the rest of her hidden in the salt.", after: "the same mine cart in the same place, half full of salt, and in it stands a grown, slim catfolk woman with a woman's face, the same grey cat ears, dark grey hair and green eyes, in a plain brown work dress. She smiles widely and shakes the white salt out of her hair with both hands."}
 - name: Saboteur
   concept: An elf man in black, kneeling at a thick wooden roof prop and sawing it through for a rival mine owner.
   kind: person
@@ -102,6 +110,8 @@ curios:
   holds: [loot box]
   rooms: [Green salt lake, White stair shaft, Salt lamp cave]
   after: There is a square hole in the middle of the crystals, and the box is gone.
+  picture: q163-c1-2
+  words: {title: "A cluster of salt crystals, waist-high to a grown person.", before: "a thick cluster of white and clear salt crystals, sharp-edged square and pointed blocks growing out of one flat salty foot in all directions, as high as a person's waist. In its middle a small locked wooden box is grown in, only its front with the lock still showing between the crystals.", after: "the same cluster of salt crystals in the same place, a clean, deep, square hole in its middle, broken crystal edges around the hole, and no box anywhere."}
 - name: Blue star salt
   concept: A white boulder with star-shaped blue crystals growing out of it, each as big as a hand.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [White stair shaft, Pickaxe room, Homesick carvings]
   after: There is a hole in the middle of the wall, big enough to walk through.
   classic: salt blocks
+  picture: q163-w1
+  words: {title: "A wall of salt blocks between two props, nearly twice as high as a grown person.", before: "Two thick, round wooden mine props, one at the far end and one at the near end. Between them big square blocks of white salt are stacked on each other like bricks, up to the tops of the props, closed and solid, with pale pink veins in the salt and saw marks on its faces.", after: "The same two wooden props with the same wall of white salt blocks between them. A hole with uneven edges, higher than a person, leads straight through the middle of the wall at the ground, a few broken blocks lie at the foot of the far part, and one looks through to the other side."}

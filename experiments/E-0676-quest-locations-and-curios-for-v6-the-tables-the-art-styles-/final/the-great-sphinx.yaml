@@ -8,6 +8,9 @@ rooms:
   ground: Sandy stone slabs
   cover: outdoors
   holds: [fight, curio]
+  picture: q239-r1
+  words: "A straight desert avenue between two long rows of sitting stone cats, all carved from yellow sandstone on square blocks, each as high as a house, with worn ears and stone collars, half buried in drifted sand. The rows grow smaller and smaller towards the horizon, and there, in the middle, sits one colossal stone cat with a woman's calm face and a striped stone headcloth, as big as a mountain, with a dark gateway between its front paws."
+  light: "wide, even desert daylight, soft shade beside the stone cats"
 - name: Giant stone tail
   concept: The tail of the colossal stone cat, curling out of the dunes like a high round wall, with a well inside its curl.
   ground: Flat hot sand
@@ -63,6 +66,9 @@ rooms:
   ground: Polished black stone
   cover: indoors
   holds: [fight, boss]
+  picture: q239-r12
+  words: "A towering temple hall with one colossal statue at its back, as high as a castle: a golden goddess with a cat's head, a woman's body in a long golden dress and a broad jewelled collar, sitting on a throne, her hands on her knees. A single broad beam of sun falls on her from a slit high above. Rows of black stone pillars painted with golden cats line both sides, with bronze bowls of fire between them."
+  light: "one broad beam of sun on the golden statue, small fires in the bowls, the pillars in deep shade"
 curios:
 - name: Priest at a board game
   concept: A bald catfolk priest in white linen at an old board game on a small table, a stack of gold beside it as the stake.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Sunny sleeping hall, Hall of milk bowls]
   after: The cat sleeps on, curled up on a thick soft cushion, and the box is gone.
+  picture: q239-c1-1
+  words: {title: "A fat cat sleeping on a box, knee-high to a grown person.", before: "a very fat, sand-coloured temple cat with dark stripes and two golden earrings in each ear, curled up fast asleep on top of a small, flat wooden box with a lock. The box is a little too small for the cat, whose belly and one paw hang down over its edges.", after: "the same fat cat with the same stripes and golden earrings, still curled up fast asleep in the same way, now on a thick, soft, round red silk cushion with golden tassels, and no box anywhere."}
 - name: Man with wool ball
   concept: A tired elf man in traveller's clothes, tied by one foot to a ball of wool as high as himself, begging for help.
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Market between the paws, Avenue of stone cats]
   after: The stand is bare, with one straw cat ear lying in front of it.
+  picture: q239-c1-2
+  words: {title: "A wooden stand hung with straw hats, a little higher than a grown person.", before: "a wooden stall stand with a broad foot, a middle post and three crossbars with pegs, hung closely all over with about fifteen wide yellow straw sun hats. Each hat has two pointed straw cat ears on its top and three long straw whiskers at each side of its front.", after: "the same wooden stand with the same three crossbars, all its pegs empty, one single pointed straw cat ear lying on the ground against its foot, and no hat anywhere."}
 - name: Statue with ruby eyes
   concept: A black stone statue of a man with a crocodile's head, sitting on a pedestal, two rubies as big as apples glowing in his eyes.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   rooms: [Hall of wrong answers, Giant stone tail, Avenue of stone cats]
   after: The sphinx sits beside the two pillars with a pleased smile, and the way between them is free.
   classic: sphinx with a riddle
+  picture: q239-w1
+  words: {title: "A living sphinx lying between two pillars, more than one and a half times as high as a grown person.", before: "Two thick, round sandstone pillars painted with blue and red bands, one at the far end and one at the near end. Between them, upright in her front, whole and natural, lies a living sphinx and fills the whole way from pillar to pillar: a big golden-brown lion's body with folded feathered wings, and the beautiful face of a grown woman with dark eyes and long black hair under a golden headband, a broad golden collar covering her chest. She looks at the heroes with raised brows, one paw lifted.", after: "The same two pillars, the way between them empty and free. The same sphinx with the same face, black hair, golden collar and folded wings sits upright on her haunches close beside the far pillar with a pleased smile, both front paws together."}

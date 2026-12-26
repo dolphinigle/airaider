@@ -81,7 +81,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q119-r8",
+   "words": "A small, very rich room with walls of dark red silk. A plain, narrow white door stands half open in the middle of the back wall between two tall mirrors in heavy golden frames. Soft, buttoned red velvet sofas with too many cushions stand under the mirrors, and between them a low golden table is loaded with tiered plates of pink and white cakes, a silver pot and a bowl of cherries. A crystal chandelier hangs low.",
+   "light": "warm, golden, cosy light from the chandelier and small wall candles, deep red shade in the corners"
   },
   {
    "name": "White coffin cellar",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q119-r12",
+   "words": "A giant statue of a judge in white stone stands in the middle of a cathedral's end, as high as a house: a hooded figure whose face is only a dark hollow, both hands resting on the hilt of a huge stone sword, its point on the altar before him. Behind him a half circle of very tall, narrow windows of clear glass reaches up to a white ribbed vault. Rows of thin white candles stand on the altar steps.",
+   "light": "cool, clear, white daylight from the tall windows, soft grey shade in the judge's hood"
   }
  ],
  "curios": [
@@ -150,7 +156,14 @@
     "Tall window aisle"
    ],
    "after": "The angel holds out the open box with nothing in it.",
-   "classic": "donation box"
+   "classic": "donation box",
+   "picture": "q119-c1-1",
+   "words": {
+    "title": "A marble angel with a big iron donation box, one and a half times as high as a grown person.",
+    "before": "a statue of white marble on a round base: a grown woman angel with folded wings, a long robe and a sweet smile, holding out a big, square, real iron box in both hands. The box has a coin slot on top, and its front is closed with thick iron bars, behind which a heap of gold coins shines.",
+    "after": "the same white marble angel on the same base with the same sweet smile, holding out the same iron box, its barred front hanging open, dark and empty inside, without a single coin."
+   },
+   "height": 1.55
   },
   {
    "name": "Praying hands with a box",
@@ -175,7 +188,14 @@
     "Bishop's secret parlour",
     "Row of confession boxes"
    ],
-   "after": "The marble hands are still praying, with nothing but a narrow gap between them."
+   "after": "The marble hands are still praying, with nothing but a narrow gap between them.",
+   "picture": "q119-c1-2",
+   "words": {
+    "title": "Two giant marble hands pressed together, as high as a grown person.",
+    "before": "two giant hands of polished white marble, pressed together in prayer, fingers pointing up, as high as a person, rising from two marble cuffs on one flat square base. A small, dark, locked box is clamped tightly between the two palms, its front edge with the lock sticking out of the crack.",
+    "after": "the same two white marble hands on the same base, still held together in prayer, with only a narrow, empty, dark gap between their palms, and no box."
+   },
+   "height": 1.05
   },
   {
    "name": "Orc with a tiny brush",
@@ -455,7 +475,14 @@
     "Bishop's secret parlour",
     "White cloister"
    ],
-   "after": "Both wings of the bronze door stand wide open."
+   "after": "Both wings of the bronze door stand wide open.",
+   "picture": "q119-w1",
+   "words": {
+    "title": "A tall bronze double door in a white frame, twice as high as a grown person.",
+    "before": "Two white stone posts, one at the far end and one at the near end, with a white stone beam across their tops. A tall bronze double door is shut between them. Twelve little bronze saints with round halos stand out from it in four rows, each on its own round plate that can be turned. Nine of them stand upright, and three hang plainly upside down, their feet in the air.",
+    "after": "The same two white posts with the same beam. Both wings of the bronze door stand wide open, each folded back against its own post, all the little bronze saints on them standing upright. Nothing bars the gap between the posts any more."
+   },
+   "height": 2.0
   }
  ]
 }

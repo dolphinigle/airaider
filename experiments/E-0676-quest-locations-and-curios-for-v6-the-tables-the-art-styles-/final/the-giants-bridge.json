@@ -22,7 +22,10 @@
     "fight",
     "curio"
    ],
-   "classic": "gatehouse with a portcullis"
+   "classic": "gatehouse with a portcullis",
+   "picture": "q292-r2",
+   "words": "A massive gatehouse built of grey stone blocks as big as carts, with a wide, dark archway. A rusty portcullis with bars as thick as trunks hangs half raised in it. On each side of the arch a giant's stone head, as high as a house, with a braided beard and a dented helmet, looks out of the wall. Torn blue flags hang from the battlements, small birch trees grow in the cracks, and snowy peaks stand behind.",
+   "light": "cool, even mountain daylight, dark grey shade in the archway"
   },
   {
    "name": "Old rope bridge ledge",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q292-r12",
+   "words": "A wide square of grey stone with a colossal stone giant sitting at its back on a huge block, his beard hanging to his belt, a gigantic stone hammer laid across his knees and both hands resting on it. Moss and small ferns grow on his shoulders. High walls with round stone balls on their tops close the square at both sides, with tall iron fire baskets before them, and misty mountains rise behind him.",
+   "light": "soft, grey, even daylight, a small warm glow from the fire baskets"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Giants' gatehouse",
     "Hollow pillar"
    ],
-   "after": "The stone guard stands there with nothing on his flat head."
+   "after": "The stone guard stands there with nothing on his flat head.",
+   "picture": "q292-c1-1",
+   "words": {
+    "title": "A stone guard with a box on his head, twice as high as a grown person.",
+    "before": "a statue of a guard, all of rough grey stone, twice as high as a person, standing at attention on a low square base, with a long drooping stone moustache, a carved coat of mail and both hands on a stone sword. The top of his head is quite flat, and on it, right at the edge, balances a small locked wooden box with iron bands.",
+    "after": "the same stone guard on the same base in the same stiff pose, the flat top of his head quite bare, and no box."
+   },
+   "height": 2.1
   },
   {
    "name": "Tightrope walker",
@@ -200,7 +213,14 @@
     "Old rope bridge ledge",
     "Broken bridge wall"
    ],
-   "after": "He stands on one toe on the coil of rope, the pole in both hands, and laughs."
+   "after": "He stands on one toe on the coil of rope, the pole in both hands, and laughs.",
+   "picture": "q292-c1-2",
+   "words": {
+    "title": "A slim elf man on a coil of torn rope.",
+    "before": "a grown, slim, wiry elf man with long pointed ears and short curly red hair, in a tight costume of red and yellow diamonds with small bells, sitting on a thick coil of brown rope as high as a stool, whose torn, frayed end he holds in one hand. A very long, thin balancing pole lies across his knees, and he looks very disappointed.",
+    "after": "the same man with the same face, hair and costume, balancing on the toes of one foot on top of the same coil of rope, the other leg stretched out behind him, the long pole held level in both hands, laughing."
+   },
+   "height": null
   },
   {
    "name": "False toll collector",
@@ -454,7 +474,14 @@
     "Road of lamp giants"
    ],
    "after": "It has stepped aside and bows, the dish pressed to its chest, and the way between the two posts is free.",
-   "classic": "toll keeper"
+   "classic": "toll keeper",
+   "picture": "q292-w1",
+   "words": {
+    "title": "A broad stone golem between two stone posts, holding out a toll dish, nearly twice as high as a grown person.",
+    "before": "Two square grey stone posts with round tops, one at the far end and one at the near end. Between them stands a broad golem built of rough grey stone blocks, with a square head and two calm yellow glowing eyes, whole and upright, facing the heroes. One long, thick arm is stretched out level like a toll bar to one post, his wide body reaches to the other, and his free hand holds out a round copper dish.",
+    "after": "The same two stone posts with the way between them empty and free. The same stone golem stands outside, close beside the near post, bowing politely, both arms at his body, the copper dish pressed to his chest."
+   },
+   "height": 1.8
   }
  ]
 }

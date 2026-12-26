@@ -13,7 +13,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   picture: q078-r2
-  words: "The high entrance hall of a rich mansion. Two wide marble staircases sweep up in great curves from the left and from the right and meet at a gallery in the middle, a deep purple carpet flowing down each of them. Golden lamps shaped like open flowers stand on every second step, and tall portraits in golden frames, all in shadow, hang between white columns. Under the gallery, between the stairs, is a black double door with golden handles, and two big purple vases stand beside it."
+  words: "The high entrance hall of a rich mansion. Two wide marble staircases sweep up in great curves from the left and from the right and meet at a gallery in the middle, a deep purple carpet flowing down each of them. Golden lamps shaped like open flowers stand on every second step, and tall portraits in golden frames, all in shadow, hang between white columns. Under the gallery, between the stairs, is a black double door with golden handles."
   light: "warm golden light from the rows of lamps along both stairs, violet shade under the gallery"
 - name: Hall of mirrors
   concept: "A long hall with golden mirrors up to the ceiling on all sides, a faint purple spiral turning in each one."
@@ -68,7 +68,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   picture: q078-r12
-  words: "A round white hall under a high dome, with one gigantic chandelier of purple crystal hanging in the middle on a chain as thick as a tree. It is as big as a ship, tier below tier of long pointed crystals, glowing from inside. Thin violet threads of light run out from it in all directions and through eight tall open doors around the wall. Between the doors stand golden columns and tall mirrors in which the crystals repeat, and the dome above is painted with golden stars."
+  words: "A round white hall under a high dome, with one gigantic chandelier of purple crystal hanging in the middle on a chain as thick as a tree. It is as big as a ship, tier below tier of long pointed crystals, glowing from inside. Thin violet threads of light run out from it in all directions and through eight tall open doors around the wall. Between the doors stand golden columns and tall mirrors in which the crystals repeat."
   light: "violet light from the great chandelier, sparkling in the mirrors, soft shade in the doorways"
 curios:
 - name: King at cards
@@ -196,4 +196,4 @@ curios:
   rooms: [Mansion drive, Purple staircase hall, Gallery of crowns]
   after: They stand to the left and right with a deep bow, and the double door is wide open.
   picture: q078-w1
-  words: {people: "1", title: "A double door in its frame with two footmen before it, almost twice as high as a grown person.", before: "A tall white and golden double door, shut, in a heavy golden frame with one post at the far end and one post at the near end. Two tall, grown men with powdered white hair, purple tailcoats, white stockings and silver collars stand before it, their backs and flat hands pressed against its two wings to keep it shut, their eyes blank, facing the heroes.", after: "The same golden frame, both wings of the door swung wide open and folded back, the whole way between the posts free. The same two footmen with the same hair, purple tailcoats and silver collars stand beside it, one in front of the far post and one in front of the near post, each in a deep bow with one arm held out."}
+  words: {people: "1", title: "A double door in its frame with two footmen before it, almost twice as high as a grown person.", before: "A tall white and golden double door, shut, in a heavy golden frame with one post at the far end and one post at the near end. Two tall, grown men with powdered white hair, purple tailcoats, white stockings and silver collars stand before it, their backs and flat hands pressed against its two wings to keep it shut, their eyes blank, facing the heroes.", after: "The same golden frame, both wings of the door swung wide open and folded back, and one looks straight through between the posts. The same two footmen with the same hair, purple tailcoats and silver collars stand beside it, one in front of the far post and one in front of the near post, each in a deep bow with one arm held out."}

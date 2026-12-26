@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q180-r4",
+   "words": "A dense forest of giant lollipops as high as trees. Their thin white sticks stand close together like trunks, and their round, flat, shining heads are striped in spirals, red and white, orange and yellow, violet and mint green, one in front of the other up to the top of the picture. Bushes of pink sugar crystals and mushrooms of meringue grow between the sticks, and a small stream of dark chocolate shines behind them.",
+   "light": "cheerful, soft, even daylight, light mint-coloured shade between the sticks"
   },
   {
    "name": "Chocolate cave",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q180-r12",
+   "words": "A huge palace hall built completely of clear red jelly. Round, slightly wobbling pillars as thick as towers stand in two rows and hold a vault that shines like dark red glass, with whole cherries inside it. At the back, on five steps of white sugar, rises a high throne of jelly with a cushion of whipped cream and a crown of candied fruit on its back. Curtains of pink sugar threads and tall lamps stand beside it.",
+   "light": "warm ruby light glowing through the jelly walls, honey-yellow light from the sugar lamps"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Lollipop forest",
     "Gingerbread village"
    ],
-   "after": "The hare has a big hole in its belly, and there is nothing inside."
+   "after": "The hare has a big hole in its belly, and there is nothing inside.",
+   "picture": "q180-c1-1",
+   "words": {
+    "title": "A giant chocolate hare, nearly one and a half times as high as a grown person.",
+    "before": "a giant hollow hare of shining brown chocolate, sitting upright with long raised ears and a big yellow sugar ribbon around its neck, taller than a person. A wide, jagged crack runs down its round belly, and through it one sees a small locked box with golden edges inside.",
+    "after": "the same chocolate hare with the same ears and ribbon in the same place, a big open hole in its belly, so that one sees its hollow, empty inside and how thin the chocolate is, a few pieces of chocolate lying at its feet, and no box anywhere."
+   },
+   "height": 1.45
   },
   {
    "name": "Warrior with stomach ache",
@@ -251,7 +264,14 @@
     "Valley of sweets",
     "Ice cream mountains"
    ],
-   "after": "Only the bare brown twigs of the bush are left."
+   "after": "Only the bare brown twigs of the bush are left.",
+   "picture": "q180-c1-2",
+   "words": {
+    "title": "A bush of candy floss, as high as a grown person.",
+    "before": "a round bush as high as a person on a short brown trunk with a few roots, its whole crown made of soft, fluffy candy floss, silver at the outside and pink deeper in, fine threads like silk shining all over it, with a few thin brown twigs looking out.",
+    "after": "the same bush in the same place on the same short trunk, nothing left but its bare, thin, brown, branching twigs, and no candy floss anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Gingerbread shopkeeper",
@@ -453,7 +473,14 @@
     "Cake cliff",
     "Valley of sweets"
    ],
-   "after": "The middle canes are gone, and there is a gap wide enough to walk through."
+   "after": "The middle canes are gone, and there is a gap wide enough to walk through.",
+   "picture": "q180-w1",
+   "words": {
+    "title": "A gate of candy canes, twice as high as a grown person.",
+    "before": "A high gate of thick candy canes, striped red and white, each as thick as a leg and bent into a hook at its top. They stand upright close beside each other in one row from the far end to the near end, and have grown together at the top and in the middle with lumps of clear sugar, like the bars of a prison.",
+    "after": "The same row of red and white candy canes on the same line, two of them still standing at the far end and two at the near end, joined to each other in pairs. The middle canes are gone except for short, melted stumps at the ground, and a wide gap is open between the two pairs."
+   },
+   "height": 1.9
   }
  ]
 }

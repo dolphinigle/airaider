@@ -28,6 +28,9 @@ rooms:
   ground: Wet stone slabs
   cover: outdoors
   holds: [fight, curio]
+  picture: q272-r5
+  words: "A mountain spring that pours out of a mossy crack in a grey cliff into a long stone trough at the foot of the rock. Beside the trough stand about a hundred wooden buckets with rope handles in straight rows, and carrying poles lean against the cliff. A stone monk's head is carved in the rock above the spring. At one side steep steps climb up to a temple roof with curved corners, and crooked pines hang over the cliff."
+  light: "cool, clear, even daylight, blue-grey shade at the foot of the cliff"
 - name: Monks' waterfall
   concept: A thin waterfall crashing down from a great height onto a row of round stones that monks have sat smooth.
   ground: A level rock ledge
@@ -63,6 +66,9 @@ rooms:
   ground: Smooth pale flagstones
   cover: outdoors
   holds: [fight, boss]
+  picture: q272-r12
+  words: "A round stone platform on the top of a lonely rock needle. At its back stands a half ring of short red posts joined by thick red iron chains, and behind them a sea of thick white clouds spreads out to the horizon, with other thin rock needles rising out of it like fingers, one with a tiny temple. A big bronze gong in a red wooden frame stands between two tall yellow banners before the chains."
+  light: "clear, cool, even daylight above the clouds"
 curios:
 - name: Old fist champion
   concept: A strong old woman with a silver braid, bandaged fists and a champion's belt, sitting on a stool and waving hopefully to the squad.
@@ -102,6 +108,8 @@ curios:
   holds: [loot box]
   rooms: [Wall of fist holes, Iron hand room]
   after: The bricks lie there in two broken heaps, and the box is gone.
+  picture: q272-c1-1
+  words: {title: "A stack of grey bricks with a box in it, waist-high to a grown person.", before: "a neat, narrow stack of flat grey bricks laid crosswise in layers, as high as a person's waist, with the faint print of a hand in the dust on the top brick. In the middle of its front one brick is missing, and out of the gap looks the corner of a small iron box with a lock.", after: "the same grey bricks in the same place, split down the middle into two broken heaps leaning away from each other, all their bricks cracked in halves, and no box between them."}
 - name: Giant ginseng root
   concept: A golden ginseng root shaped like a fat little man, sitting up to his hips in a tub of earth.
   kind: thing
@@ -120,6 +128,8 @@ curios:
   holds: [goods]
   rooms: ["Water carriers' spring", Long cliff stairs]
   after: The long rack is bare.
+  picture: q272-c1-2
+  words: {title: "A long bamboo rack with orange robes, half as high again as a grown person.", before: "a long rack of bamboo poles, two crossed pairs of legs with one long pole laid over them, half as high again as a person. On the pole hang five freshly washed orange monks' robes side by side, their wide sleeves spread, clean and still a little wet, with drops at their hems, one sleeve torn.", after: "the same long bamboo rack in the same place, its long pole quite bare from end to end."}
 - name: Bronze master's hand
   concept: A bronze monk sitting with crossed legs, a green jewel on his open palm and his fingers ready to snap shut.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Long weapon hall, Long cliff stairs, "Water carriers' spring"]
   after: The slab stands high up on two stone blocks, and the way under it is open.
+  picture: q272-w1
+  words: {title: "A gate closed by one heavy stone slab with two iron handles, two and a half times as high as a grown person.", before: "Two tall, square posts of grey stone, one at the far end and one at the near end, with a small curved tiled roof on a beam across their tops. Between them stands one thick, plain slab of grey stone, higher than a person, its lower edge on the ground, closing the way from post to post. Two big iron ring handles sit low on its front, worn shiny by many hands.", after: "The same two posts with the same roof. The same stone slab with its two iron handles is lifted up under the roof and rests on two tall square stone blocks, one close against each post, each as high as a person, and the way under the slab between the blocks is free."}

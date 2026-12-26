@@ -12,6 +12,9 @@ rooms:
   ground: White paving stones
   cover: outdoors
   holds: [fight, curio]
+  picture: q338-r2
+  words: "Slender round towers of white stone with steep, pointed, deep blue roofs and golden tips rise around a wide courtyard, joined by high walls with arched windows and small balconies. In the middle of the back a broad stair leads to a tall blue door with golden bands. Orange trees in white tubs, a round white fountain and stone lions stand before the walls, and long blue banners with a golden crown hang between the windows."
+  light: "clear, soft daylight, pale blue shade between the white towers"
 - name: Castle rose garden
   concept: A walled garden with arches of red and white roses, and round bushes clipped into the shape of crowns.
   ground: Fine white gravel
@@ -64,6 +67,9 @@ rooms:
   ground: A wide blue carpet
   cover: indoors
   holds: [fight, boss]
+  picture: q338-r12
+  words: "A shining white hall with tall, slim columns, and at its back a long flight of many white steps that leads up to a golden throne under a high canopy of blue velvet. A round window of coloured glass, blue, gold and red, sits in the wall above it, with tall coloured windows at both sides. Blue banners with golden lions hang from every column, and golden candlesticks as high as people line the steps."
+  light: "clear daylight coloured by the windows, white stone in soft blue shade"
 curios:
 - name: Sleeping treasurer
   concept: An old treasurer in black velvet, fast asleep at a small table, his cheek on neat stacks of gold coins.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [White courtyard, Castle moat, Blue carpet stairs]
   after: The leaf horse has a dark hole in its belly, and the box is gone.
+  picture: q338-c1-1
+  words: {title: "A bush in a tub, clipped into a prancing horse, higher than a grown person.", before: "a dense green box bush, clipped neatly into the shape of a prancing horse with raised front legs, a curved neck and a tail, growing on a short brown trunk in a square white wooden tub with golden knobs. The corner of a small golden-banded box shines out between the leaves of its belly.", after: "the same green leaf horse in the same white tub, still prancing. In the leaves of its belly is a round, dark hole, in which one sees only brown twigs, and the box is gone."}
 - name: Princess with straw knight
   concept: A princess in a blue ball gown and a knight's helmet, holding out her broken fire poker and begging the squad for a real sword.
   kind: person
@@ -112,6 +120,8 @@ curios:
   holds: [material]
   rooms: ["Court mages' study", White courtyard]
   after: The little tree has only its green leaves left.
+  picture: q338-c1-2
+  words: {title: "A little rose tree in a white pot, chest-high to a grown person.", before: "a little rose tree with one straight, slim stem and a round crown of dark green leaves, growing in a round white porcelain pot, as high as a person's chest. A dozen big, open roses of deep blue velvet sit in the crown, softly glowing, and fine golden dust falls from their petals and lies on the rim of the pot.", after: "the same little tree in the same white pot, its round crown only dark green leaves with a few short cut stalks, no rose, no glow and no golden dust."}
 - name: Rack of fine cloaks
   concept: A tall rack hung full of courtiers' costly cloaks of fur, silk and velvet with golden buttons, a feathered hat on top.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Royal kitchen, White courtyard, "Guards' ready room"]
   after: The doorway is free, and the round table leans beside it.
+  picture: q338-w1
+  words: {title: "A round table standing on its edge in a stone doorway, twice as high as a grown person.", before: "A white stone doorway with a pillar at its far end, one at its near end and a round arch over them. In it a giant round table top of brown oak, twice as high as a person, stands on its edge like a wheel, jammed tight between both pillars. The smooth top with a golden crown inlaid in its middle faces the heroes and closes the whole doorway; its single thick carved foot sticks out behind.", after: "The same white stone doorway, open and empty, so that one looks straight through it. The same round oak table leans on its edge against the outer side of the near pillar, the golden crown on its top still to be seen."}

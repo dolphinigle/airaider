@@ -66,6 +66,9 @@ rooms:
   ground: Smooth white marble
   cover: indoors
   holds: [fight, boss]
+  picture: q339-r12
+  words: "A white domed hall inside a hill, and in it a stone king as high as a church, sitting on a plain square throne against the back wall. He is carved of pale grey stone, with a long beard, a simple crown and closed eyes, and both his hands rest on the handle of a giant stone sword that stands upright between his knees. White pillars carry the dome, and a stone coffin with dried flowers lies at his feet."
+  light: "cool pale light from a round opening in the dome, small candle flames at the king's feet"
 curios:
 - name: Pierced war chest
   concept: An iron-bound war chest nailed shut by a long sword right through its lid, gold coins shining in the split wood.
@@ -85,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Road of stone knights, "Knights' graveyard"]
   after: The little iron door stands open, and there is nothing behind it.
+  picture: q339-c1-1
+  words: {title: "A thick stone cross with an iron door in its foot, higher than a grown person.", before: "a thick, old, grey stone cross with a ring around its middle and carved plaited bands, standing on a broad square stone foot, higher than a person. In the front of the foot sits a small barred iron door with a rusty lock, shut, and behind its bars one sees a little wooden box with golden corners.", after: "the same stone cross on the same square foot. The small barred iron door stands open on its hinges, and the little stone chamber behind it is dark and empty."}
 - name: Buried sword polisher
   concept: A wolfkin man with an oil can, buried up to his chest under a heap of rusty swords, stretching out one hand for help.
   kind: person
@@ -132,6 +137,8 @@ curios:
   rooms: [Graves of the war horses, White hill chapel, Gate of crossed swords]
   after: Only a narrow empty slot is left in the stone, with the torn gloves around it.
   classic: sword in the stone
+  picture: q339-c1-2
+  words: {title: "A sword stuck in a white stone, chest-high to a grown person.", before: "a big, rough block of white stone, as high as a person's hip, with a shining sword stuck deep in the middle of its top, down to its hilt, so that only the golden hilt with a blue jewel stands out of it like a small cross. Dozens of torn leather and iron gloves lie heaped around the foot of the stone and hang over its edges.", after: "the same white stone in the same place with the same torn gloves around it, but there is nothing on its top except one narrow, dark, empty slot."}
 - name: Blessing stone lady
   concept: A white stone lady in armour, holding out her upturned shield like a bowl, full to the edge with warm golden light.
   kind: thing
@@ -190,3 +197,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Gate of crossed swords, Road of stone knights, Iron glove crypt]
   after: "He kneels beside one of the tall stones with his sword raised straight up in a salute, and the way is free."
+  picture: q339-w1
+  words: {title: "A living stone knight kneeling between two tall stones, one and a half times as high as a grown person.", before: "Two tall, narrow, rough standing stones, one at the far end and one at the near end. In the middle between them kneels a big knight made wholly of pale grey stone, upright and whole, moss on his shoulders, a stern grown face with a short stone beard, his eyes glowing soft blue. He faces the heroes and holds his very long stone sword level in both hands at chest height, its tip touching one stone and its handle the other, like a barrier.", after: "The same two tall stones with the way between them free. The same stone knight kneels close beside the far stone, his back straight, and holds his long sword upright in front of his face with its tip pointing at the sky, in a salute."}

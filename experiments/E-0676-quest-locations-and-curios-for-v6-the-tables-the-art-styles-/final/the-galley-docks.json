@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q164-r1",
+   "words": "A row of five big wooden rowing ships lies side by side behind a stone quay, their high curved bows with painted eyes and bronze rams turned towards it. All their oars are pulled up and stand upright like a leafless forest. Folded striped sails hang on slanting yards, thick ropes run down to iron bollards, and wooden gangways lean on the bows. A round harbour tower and long brick warehouses stand at one side.",
+   "light": "plain, even seaside daylight, cool shade between the ships' hulls"
   },
   {
    "name": "Towers of cages",
@@ -124,7 +127,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q164-r12",
+   "words": "The wide deck of a black galley, and at its end the raised stern with a golden throne under a curved black canopy like a scorpion's tail. Two masts with huge folded red sails rise behind the open deck, and lanterns shaped like little iron cages hang in rows from the ropes. Rowing benches with chains line both sides behind carved black railings, a great drum stands beside the throne, and black flags with golden fringes hang at the stern.",
+   "light": "even, muted daylight, small red glows inside the cage lanterns"
   }
  ],
  "curios": [
@@ -178,7 +184,14 @@
     "Ship's prison"
    ],
    "after": "She sits on the cage with a sour face, shackled hand and foot, one of her own price tags around her neck.",
-   "classic": "slave trader; shackled hand and foot"
+   "classic": "slave trader; shackled hand and foot",
+   "picture": "q164-c1-1",
+   "words": {
+    "title": "A wolfkin woman on a small cage.",
+    "before": "a grown, elegant wolfkin woman with a woman's face, black wolf ears, a black tail and long, smooth black hair, in a rich dark fur coat over a red dress and heavy gold chains, sitting with crossed legs on a low, empty iron cage. With a cold smile she ticks off lines on a very long paper list with a red feather pen.",
+    "after": "the same woman with the same face, ears, hair and fur coat, sitting on the same low cage with a sour face, iron shackles with a short chain around her wrists and another pair around her ankles, a blank paper price tag hanging on a string around her neck."
+   },
+   "height": null
   },
   {
    "name": "Hollow mooring post",
@@ -228,7 +241,14 @@
     "Oar maker's shed",
     "Dry dock"
    ],
-   "after": "The wood shavings are spread out flat, and the box is gone."
+   "after": "The wood shavings are spread out flat, and the box is gone.",
+   "picture": "q164-c1-2",
+   "words": {
+    "title": "A heap of wood shavings, as high as a grown person.",
+    "before": "a tall, round heap of pale yellow, curly wood shavings, thin ribbons of wood rolled up like locks of hair, as high as a person. The corner of a small locked box with iron edges sticks out of the heap near the bottom.",
+    "after": "the same curly wood shavings in the same place, spread out into one wide, flat layer, not even as high as a person's knee, with nothing in it and no box anywhere."
+   },
+   "height": 1.0
   },
   {
    "name": "Jewel starfish",
@@ -455,7 +475,14 @@
     "Chain hills",
     "Ship's prison"
    ],
-   "after": "Both doors of the lowest cage in the middle stand open, and the way leads straight through it."
+   "after": "Both doors of the lowest cage in the middle stand open, and the way leads straight through it.",
+   "picture": "q164-w1",
+   "words": {
+    "title": "A wall of iron cages stacked two high, twice as high as a grown person.",
+    "before": "Six big, square, empty iron cages, each as high as a person, stand in one closed wall, three side by side below and three on top of them, from the far end to the near end. Thick iron chains with padlocks run crosswise over all of them and hold them together. The doors of all the cages are shut.",
+    "after": "The same wall of six iron cages with the same chains. The lowest cage in the middle has both its doors wide open, one towards the heroes and one at the back, so that one sees straight through it to the other side, as through a doorway higher than a person, and all the other cages stay shut."
+   },
+   "height": 1.9
   }
  ]
 }

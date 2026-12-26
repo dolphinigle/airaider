@@ -71,7 +71,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q291-r7",
+   "words": "A green hillside with the gigantic arm of a sleeping stone giant lying on it, running from the half-open stone hand at its foot straight up the slope to a shoulder like a grey cliff. The arm is as wide as a road, its back worn flat, with carved folds of a sleeve along both sides, and small dark pines and heather grow in the folds. Round grey boulders and yellow broom stand beside it, and wooded hills roll behind.",
+   "light": "mild, even daylight, soft grey-green shade in the stone folds"
   },
   {
    "name": "Giant's wooded back",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q291-r12",
+   "words": "A gigantic stone man at the back who has pushed himself out of the earth up to his waist, leaning on two fists as big as houses. Torn turf and whole pine trees slide from his shoulders and hang in his mossy stone beard. Big simple carved signs, rings and wedges, glow red on his broad chest, and his eyes are two dark hollows under a heavy brow. Broken ground and tilted slabs of earth stand up around his waist.",
+   "light": "dull, even daylight, a deep red glow from the signs on the giant's chest"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Valley of round hills",
     "Stone arm path"
    ],
-   "after": "The tub holds only thin brown water, with the long brushes standing in it."
+   "after": "The tub holds only thin brown water, with the long brushes standing in it.",
+   "picture": "q291-c1-1",
+   "words": {
+    "title": "A wooden tub of gold paint with giant brushes, as high as a grown person with the brushes.",
+    "before": "a wide, round wooden tub with iron bands, as high as a person's waist, full to the rim with thick, shining, liquid gold paint that has run down its side in long golden drips. Three paint brushes as long as spears lean in it, their handles sticking up as high as a grown person, one of them with golden bristles upwards.",
+    "after": "the same wooden tub with the same three long brushes leaning in it, but it holds only thin, dull, dark brown water, and the drips on its side are brown too, without any gold."
+   },
+   "height": 1.2
   },
   {
    "name": "Fox with a box",
@@ -174,7 +187,14 @@
     "Ear full of ferns",
     "Giant's wooded back"
    ],
-   "after": "The fox sits on the stump chewing a sausage, and the box is gone."
+   "after": "The fox sits on the stump chewing a sausage, and the box is gone.",
+   "picture": "q291-c1-2",
+   "words": {
+    "title": "A red fox on a tree stump with a box in its mouth, chest-high to a grown person.",
+    "before": "a broad, low, mossy tree stump with a big, fully grown red fox with a white chest and a bushy white-tipped tail sitting upright on it, together as high as a person's chest. In its mouth it holds a small locked wooden box by the iron handle on its lid, so that the box hangs down before its chest, and it looks very pleased.",
+    "after": "the same red fox sitting on the same mossy stump, chewing happily on a fat brown sausage that sticks out of both sides of its mouth, and no box anywhere."
+   },
+   "height": 0.9
   },
   {
    "name": "Drummer with chained drum",
@@ -452,7 +472,14 @@
     "Cave under the beard"
    ],
    "after": "The block stands behind one of the rocks, and the gap between them is open.",
-   "classic": "stone block to push"
+   "classic": "stone block to push",
+   "picture": "q291-w1",
+   "words": {
+    "title": "A huge square stone block wedged between two tall rocks, twice as high as a grown person.",
+    "before": "Two tall, rough brown rocks, one at the far end and one at the near end. A huge, smooth, square block of pale grey stone, clearly cut by hand, higher than a person, is pushed in between them and fills the gap completely from rock to rock. Its lower edge is scraped rough and white, as if it had been dragged a long way.",
+    "after": "The same two rough brown rocks with the gap between them wide open and empty. The same pale square block has been pushed away and stands behind the rock at the far end, half hidden by it."
+   },
+   "height": 2.0
   }
  ]
 }

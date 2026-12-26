@@ -13,6 +13,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: petrified forest
+  picture: q285-r2
+  words: "A small grove of nine tall trees turned wholly to grey stone, standing upright in a pale desert. Their stone bark shows every furrow, their stone boughs still carry thousands of thin stone leaves, and a stone bird's nest sits in a fork. Around them broken stone trunks lie half sunk in low dunes, their round broken ends striped in red, yellow and violet like agate, and flat, layered hills of pale rose rock stand far behind."
+  light: "dry, clear, even daylight, cool grey shade under the stone leaves"
 - name: Rainbow logs
   concept: Huge broken stone logs lying across the plain, their broken ends shining red, blue and yellow.
   ground: Small coloured gravel
@@ -63,6 +66,9 @@ rooms:
   ground: Polished striped stone
   cover: indoors
   holds: [fight, boss]
+  picture: q285-r12
+  words: "The inside of a long temple, cut into one gigantic hollow log of stone, so that its walls and roof form one round tunnel. The walls are polished so thin that they glow like stained glass, in wide wavy stripes of red, orange, violet and blue, with the rings of the old tree in them. Two rows of slim stone pillars run back to a round altar of clear yellow agate, and stone benches stand along the walls."
+  light: "daylight glowing through the thin stone walls in red, orange and blue, soft violet shade between the pillars"
 curios:
 - name: Stone money bag
   concept: "A fat money bag, as high as a person's hip, turned to stone, with gold coins shining through a crack."
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Last standing stone trees, Under the stone roots]
   after: The stone bear stands there hugging nothing but air.
+  picture: q285-c1-1
+  words: {title: "A bear turned to stone with a box in its arms, one and a half times as high as a grown person.", before: "a big bear, turned all over to rough grey stone, every hair of its fur a stone groove, standing upright on its hind legs, one and a half times as high as a person. With both front paws and long stone claws it hugs a small locked wooden box with brass corners to its chest, and looks guiltily over its shoulder.", after: "the same grey stone bear in the same place in the same pose, its front paws still bent as if in a hug, a few claws filed short, with nothing but empty air between them and its chest."}
 - name: Stone wolfkin warrior
   concept: A wolfkin woman turned to stone, crouching behind her shield with only her curious eyes looking over its edge.
   kind: person
@@ -101,6 +109,8 @@ curios:
   holds: [captive]
   rooms: [Stone log gully, Last standing stone trees]
   after: She sits against the stone block, the cloth still over her eyes, her wrists in irons and one ankle chained to the block.
+  picture: q285-c1-2
+  words: {title: "A blindfolded elf woman on guard beside a stone block.", before: "a grown, slim elf woman with long pointed ears and a long copper-red braid, in leaf-green leather armour and high boots, standing very straight beside a knee-high square block of grey stone, a long spear upright in her hand. A dark green cloth is tied over her eyes, and she holds her head a little tilted, listening.", after: "the same woman with the same braid and green armour, the same cloth still over her eyes, sitting on the ground with her back against the same stone block, her mouth annoyed, her wrists in iron shackles in her lap, an iron ring around one ankle with a short chain to the block, the spear gone."}
 - name: Rainbow stone stump
   concept: A thick stump of stone wood, its broken top glittering red, blue and gold like a heap of jewels.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Stone log gully, Last standing stone trees, "Basilisk's hollow"]
   after: There is a wide gap in the middle of the hedge, with a few stone thorns on the ground.
+  picture: q285-w1
+  words: {title: "A thorn hedge turned to grey stone, nearly twice as high as a grown person.", before: "A thick, dense hedge of twisted thorn branches, all turned to pale grey stone, with stone leaves and spikes as long as fingers, nearly twice as high as a person. It stands between two broad stumps of stone trees, one at the far end and one at the near end, and fills the whole way between them without a hole.", after: "The same stone hedge between the same two stumps with its middle broken out down to the ground. Its far part still stands beside the far stump and its near part beside the near stump, with pale, jagged broken edges, a few stone thorns and twigs on the ground, and a wide open gap between the two parts."}

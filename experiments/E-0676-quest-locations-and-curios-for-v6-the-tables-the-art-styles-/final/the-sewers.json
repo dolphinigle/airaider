@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q173-r12",
+   "words": "A vast underground hall with hundreds of old brick columns, row behind row, standing in a lake of glowing green slime behind the platform and mirrored in it. Towards the back the slime climbs up the columns higher and higher, until it reaches the vaulted roof and hangs down in thick curtains. Round pipe mouths in the side walls drip, a rusty iron walkway lies half sunk between two columns, and big slow bubbles swell on the surface.",
+   "light": "an eerie green glow from below, the brick vaults in black-green shade"
   }
  ],
  "curios": [
@@ -177,7 +180,14 @@
     "Sewer mouth",
     "Meeting of four tunnels"
    ],
-   "after": "The basket is still full of boots and rags, with a hole where the box was."
+   "after": "The basket is still full of boots and rags, with a hole where the box was.",
+   "picture": "q173-c1-1",
+   "words": {
+    "title": "A tall iron basket full of rubbish, a little higher than a grown person.",
+    "before": "a tall, narrow basket of rusty iron bars on three short iron feet, a little higher than a person, full to the top with wet rubbish: old boots, grey rags, a broken umbrella, a cracked wooden spoon. The front of a small locked box shows in the middle between the bars and the boots, its lock shining.",
+    "after": "the same iron basket in the same place with the same boots, rags and umbrella, a dark hole in the middle of the rubbish where the box was, one boot hanging out over the top, and no box anywhere."
+   },
+   "height": 1.35
   },
   {
    "name": "Guard with nose peg",
@@ -253,7 +263,14 @@
     "Wall of pipes",
     "Pipe and valve room"
    ],
-   "after": "The pipe stands bare, with nothing but rust at its mouth."
+   "after": "The pipe stands bare, with nothing but rust at its mouth.",
+   "picture": "q173-c1-2",
+   "words": {
+    "title": "A broken iron pipe with crystals, a little higher than a grown person.",
+    "before": "a thick, rusty, broken iron pipe with a bolted round flange as its foot, standing upright on the ground, as high as a person's chest. Out of its wide open mouth grows a big bunch of long, pointed crystals in all the colours of the rainbow, red, yellow, green, blue and violet, up to over a person's head.",
+    "after": "the same rusty iron pipe standing in the same place, its jagged round mouth open and bare, with only brown rust along its rim, and no crystals anywhere."
+   },
+   "height": 1.15
   },
   {
    "name": "Smugglers' raft",
@@ -463,7 +480,14 @@
     "Meeting of four tunnels",
     "Foam hall"
    ],
-   "after": "A round hole leads right through the fat, big enough to walk through."
+   "after": "A round hole leads right through the fat, big enough to walk through.",
+   "picture": "q173-w1",
+   "words": {
+    "title": "A lump of old fat between two brick pillars, nearly twice as high as a grown person.",
+    "before": "Two square red brick pillars, one at the far end and one at the near end. Between them a huge, lumpy, grey-white mass of hard old kitchen fat is stuck like a plug, smooth and greasy, higher than a person and touching both pillars, with old rags, chicken bones and a bent ladle frozen into it. There is no gap.",
+    "after": "The same two brick pillars with the same grey lump of fat between them. A round hole, higher than a person, leads straight through its middle at the ground like a short tunnel, its walls smooth and shiny, a few lumps of fat lying at the foot of the far part, and one sees out at the other side."
+   },
+   "height": 1.75
   }
  ]
 }

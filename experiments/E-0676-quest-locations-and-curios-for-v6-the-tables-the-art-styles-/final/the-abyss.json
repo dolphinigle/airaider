@@ -23,7 +23,10 @@
     "fight",
     "curio"
    ],
-   "classic": "floating rocks"
+   "classic": "floating rocks",
+   "picture": "q050-r2",
+   "words": "Dozens of dark, jagged rocks, some as small as carts, some as big as hills, float at all heights in thick red fog, one behind the other, paler the further away they are. Rusty chains with huge links are stretched from rock to rock and hang in long curves between them. A dead tree grows upside down from one, a broken stone staircase stands on another. In front of them all lies a broad, solid top of natural dark rock.",
+   "light": "soft, even, dim red light from the fog on all sides, no single source"
   },
   {
    "name": "Floating street",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q050-r12",
+   "words": "A black cliff fills the whole back of the picture, and in it an enormous mouth stands open, wide enough to swallow a town: cracked stone lips, teeth as high as towers in two crooked rows, and deep inside its throat a roaring orange fire. Two hollows high in the cliff look like sleeping eyes. Broken chains hang from the teeth, black smoke curls out between them, and heaps of burnt stone lie at both corners of the mouth.",
+   "light": "soft, dim, reddish daylight, an orange fire glow from inside the mouth on the teeth"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Floating rocks",
     "Floating street"
    ],
-   "after": "The stone saint stands there with nothing at all on his neck."
+   "after": "The stone saint stands there with nothing at all on his neck.",
+   "picture": "q050-c1-1",
+   "words": {
+    "title": "A stone saint with a box instead of a head, a little higher than a grown person.",
+    "before": "a statue of a robed saint in pale, soot-stained stone, standing on a low square base, one hand raised in blessing, the other holding a stone book. He has no head: on the broken stump of his stone neck a small locked iron box is stuck in a ring of grey mortar, its brass lock looking forward like a face.",
+    "after": "the same soot-stained stone saint on the same base with the same raised hand and stone book, with nothing at all on the rough stump of his neck."
+   },
+   "height": 1.15
   },
   {
    "name": "Lost knight",
@@ -251,7 +264,14 @@
     "Giant chain"
    ],
    "after": "Only a short stump of the horn is left in the rock.",
-   "classic": "demon horn"
+   "classic": "demon horn",
+   "picture": "q050-c1-2",
+   "words": {
+    "title": "A giant demon horn stuck in a rock, twice as high as a grown person.",
+    "before": "one gigantic, curved, pointed horn, thick as a barrel at its foot and twice as high as a person, ribbed with rings and glowing dark red from inside like cooling iron, stuck upright with its broken thick end deep in a low, cracked black rock.",
+    "after": "the same low, cracked black rock in the same place, with only a short, wide, flat-cut stump of the horn left in it, dull dark red, no higher than a hand is long."
+   },
+   "height": 2.0
   },
   {
    "name": "Imp junk dealer",
@@ -456,7 +476,14 @@
     "Imps' scrap market",
     "Floating rocks"
    ],
-   "after": "The two black rocks stand alone, with a few red scales on the ground between them."
+   "after": "The two black rocks stand alone, with a few red scales on the ground between them.",
+   "picture": "q050-w1",
+   "words": {
+    "title": "A giant red demon's tail between two rocks, a third higher than a grown person.",
+    "before": "Two high, jagged black rocks, one at the far end and one at the near end. One enormous round red tail, thicker than a person is tall, covered with big overlapping scales and with a row of blunt black spines along its top, lies on the ground between them like a wall and fills the whole gap. Its thick end vanishes behind the far rock, and its thin end with an arrow-shaped tip curls around the foot of the near rock.",
+    "after": "The same two jagged black rocks in the same places, with no tail anywhere. On the bare ground between them lie only five or six single red scales, each as big as a plate, and the way is free."
+   },
+   "height": 1.35
   }
  ]
 }

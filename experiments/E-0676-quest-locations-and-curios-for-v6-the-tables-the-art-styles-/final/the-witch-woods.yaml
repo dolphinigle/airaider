@@ -8,10 +8,10 @@ rooms:
   ground: Packed dark dirt
   cover: outdoors
   holds: [fight, curio]
-  picture: witch-r1
-  words: The way into a dark old wood, a dirt path between two huge dead trees, bare and grey. Hundreds of rusty iron horseshoes are nailed all over their trunks, to keep the witches in. Behind them the path winds away between crooked trees, thorn bushes and thick roots.
-  light: a gloomy wood, pale daylight falling through the bare branches, the spaces between the trunks dark
   tall: the trees are
+  picture: q111-r1
+  words: "Two huge, dead, black oaks stand like the posts of a gate, a dirt path running back between them into a dark wood. Hundreds of rusty horseshoes are nailed to their trunks from the roots up to the lowest branches, and more hang on chains and strings from the bare twigs that touch above the path. A leaning wooden shrine with a cold lantern stands beside one trunk, and thin grey mist lies between the trees behind."
+  light: "soft, grey, even daylight under bare branches, dull glints on the rusty iron"
 - name: Charm wood
   concept: A thick wood of pale, crooked birches with little bones, feathers and glass beads hanging on strings from every branch.
   ground: Flat mossy ground
@@ -135,10 +135,11 @@ curios:
   holds: [loot box]
   rooms: ["Witch's kitchen", Crooked huts]
   after: The broomstick stands bare in its frame above a heap of twigs, and the box is gone.
-  picture: witch-c2-1
   words:
     before: a witch's broom twice as high as a person, held upright by a low, sturdy wooden frame on four feet, its thick bundle of brown birch twigs at the top, tied with cord. A small iron-bound box with a lock is stuck between the twigs, plain to see.
     after: the same long broomstick upright in the same frame in the same place, its top bare, with no twigs and no box on it, and a loose heap of birch twigs lying around the feet of the frame.
+  picture: q111-c1-1
+  words: {title: "A giant broom upright in a wooden frame, twice as high as a grown person.", before: "a giant witch's broom standing upside down, its thick wooden stick held upright in a sturdy square wooden frame with four feet, its huge bundle of brown twigs at the top, tied together with rope. Deep in the middle of the twigs a small locked box is stuck, only its front with the lock looking out.", after: "the same thick wooden broomstick, upright in the same wooden frame, bare to its top like a pole, a cut rope hanging around it. All its brown twigs lie in a heap around the feet of the frame, and there is no box."}
 - name: Woman at the stake
   concept: A wolfkin woman in a herb seller's green dress, tied to a wooden stake on a heap of firewood that is not burning yet.
   kind: person
@@ -149,10 +150,11 @@ curios:
   rooms: ["Witch hunters' camp", Horseshoe trees]
   after: She stands on the firewood with both arms in the air, laughing, the ropes at her feet.
   classic: prisoner about to be burned
-  picture: witch-c3-1
   words:
     before: an adult woman, curvy and fit, with a human face and skin, long red-brown hair, pointed brown wolf ears and a bushy wolf's tail, in a green linen dress with a laced bodice and a brown apron with sprigs of herbs in its pocket. She stands on a knee-high heap of firewood with her back against a thick wooden stake a little taller than she is, her arms behind it, thick rope wound round her waist and legs, and looks up, angry and afraid.
     after: the same woman standing on the same firewood in front of the same stake, free, with both arms thrown up in the air, laughing with joy, the ropes lying loose at her feet.
+  picture: q111-c1-2
+  words: {title: "A woman at a wooden stake on a heap of firewood.", before: "a grown, beautiful wolfkin woman with a woman's face, grey wolf ears, long dark hair and a bushy tail, in a simple green dress with a belt of herb bundles, standing on a low, neat heap of firewood, unlit and cold. Thick rope ties her around the waist and arms to the tall wooden stake behind her, and she looks towards the heroes, frightened but hopeful.", after: "the same woman with the same face, wolf ears, dark hair and green dress, standing on the same unlit heap of firewood in front of the same stake, free, both arms thrown up in the air, laughing with relief, the loose rope lying around her feet."}
 - name: Witch hunter at a post
   concept: A witch hunter in a tall black hat and a long coat, nailing the picture of a witch to a wooden post.
   kind: person
@@ -272,8 +274,9 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Horseshoe trees, Flying practice glade, Ducking pond]
   after: There is a wide gap in the middle, with a heap of horseshoes on each side.
-  picture: witch-w2
   words:
     title: A curtain of horseshoes between two trees, half again as high as a person and wider than it is high.
     before: two thick dead tree trunks with a few short bare branches, standing apart on their own roots, and between them, from the top down to the ground, a heavy curtain of thousands of old rusty iron horseshoes hooked into each other, so dense that nobody could pass.
     after: the same two trunks in the same places with a wide open gap in the middle of the curtain, big enough for a person to walk through. A strip of the horseshoes still hangs beside each trunk, with a heap of fallen horseshoes on the ground below it.
+  picture: q111-w1
+  words: {title: "An iron curtain of horseshoes between two trees, almost twice as high as a grown person.", before: "Two thick, bare, dark tree trunks, one at the far end and one at the near end, with a strong branch of each reaching to the other and wound together at the top. From this branch down to the ground hangs a heavy curtain of thousands of old, rusty horseshoes, hooked into each other in dense rows like chain mail, stretched from trunk to trunk without a gap.", after: "The same two trunks with the same joined branch. The curtain of horseshoes is open in the middle from the branch down to the ground, a wide gap to walk through; a narrow strip of it still hangs at the far trunk and another at the near trunk, and a heap of loose horseshoes lies at the foot of each."}

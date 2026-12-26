@@ -124,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q097-r12",
+   "words": "A round, soft hollow of green grass, and at its back an old well as wide as a house: a low ring of huge mossy stones, over whose edge thick white mist pours out on all sides, and spreads in slow waves behind the grass. A broken wooden wheel with a frayed rope hangs above it between two tall crooked posts. Bent willows and old standing stones wound with faded ribbons stand around the hollow, half lost in the mist.",
+   "light": "pale, soft, even daylight through the mist, no hard shade"
   }
  ],
  "curios": [
@@ -177,7 +180,14 @@
     "Cider barn",
     "Cottage gardens"
    ],
-   "after": "The screw is turned all the way up, and there is nothing under it."
+   "after": "The screw is turned all the way up, and there is nothing under it.",
+   "picture": "q097-w2",
+   "words": {
+    "title": "A wooden cider press, one and a half times as high as a grown person.",
+    "before": "a heavy old cider press: two thick upright oak posts on a broad oak bed, joined at the top by a beam, through which a thick wooden screw with a crossbar runs down. A round wooden pressing plate at the bottom of the screw presses hard on a small iron box, which is squeezed tight between the plate and the bed.",
+    "after": "the same old cider press in the same place, its screw turned all the way up, the round pressing plate hanging high under the beam, and nothing on the bare oak bed below it."
+   },
+   "height": 1.55
   },
   {
    "name": "Soldier home too late",
@@ -463,7 +473,14 @@
     "Little bell church",
     "Misty lane"
    ],
-   "after": "The way between the gateposts is free, and the cow lies beside it, chewing with closed eyes."
+   "after": "The way between the gateposts is free, and the cow lies beside it, chewing with closed eyes.",
+   "picture": "q097-w1",
+   "words": {
+    "title": "A huge ghostly cow between two gateposts, one and a half times as high as a grown person.",
+    "before": "Two thick, mossy wooden gateposts, one at the far end and one at the near end. Between them, lengthwise, stands a huge cow, higher than a person, pale blue and see-through like clouded glass, with a big bronze bell on a collar, long curved horns and a full round udder. Her nose touches the near post and her tail the far post, so that she closes the whole way, and she turns her head towards the heroes with a patient, waiting look.",
+    "after": "The same two mossy gateposts, the way between them open and empty. The same pale blue, see-through cow with the same bell and horns lies in front of the near post, touching it, her legs folded under her, chewing with closed eyes."
+   },
+   "height": 1.5
   }
  ]
 }

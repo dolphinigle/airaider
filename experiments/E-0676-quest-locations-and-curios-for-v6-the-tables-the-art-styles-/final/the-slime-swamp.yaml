@@ -38,6 +38,9 @@ rooms:
   ground: A flat grassy bank
   cover: outdoors
   holds: [fight, curio]
+  picture: q171-r7
+  words: "A giant fallen tree lies from side to side over a broad, slow, green stream like a bridge, its trunk thicker than a house is high, with a rope railing on short poles. Long grey-green beards of moss hang down from it almost to the water. The stream behind the grassy bank is thick and shiny as syrup, with round bubbles on it, and swamp trees with swollen feet, yellow marsh flowers and tall reeds stand on the other shore."
+  light: "muted, even daylight, green reflections from the stream under the great trunk"
 - name: Slime-filled stumps
   concept: A field of hundreds of old tree stumps, each one hollow and filled to the edge with green slime.
   ground: Short wet grass
@@ -63,6 +66,9 @@ rooms:
   ground: Bare trodden earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q171-r12
+  words: "A gigantic dead tree without leaves, its bleached grey trunk as wide as a castle, stands at the back with crooked branches like antlers. It is hollow and full of glowing yellow-green slime, which shines through every crack and runs out of every knot hole in thick, slow streams into a round pool. Slime hangs from its branches in long drops like lanterns, and small dead trees, wrapped in slime up to their middle, stand around it."
+  light: "dull, even daylight, a yellow-green glow from the cracks of the tree"
 curios:
 - name: Rich merchant's hat
   concept: A tall silk hat stuck in a mound of deep mud, full of the gold that a merchant hid in it before he ran.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: ["Slime collector's camp", Slime-hung trees]
   after: It wears an old wooden bucket on its back and looks very pleased with it.
+  picture: q171-c1-1
+  words: {title: "A small pink slime with a box on its back, knee-high to a grown person.", before: "a small, round, shiny pink slime, a soft blob like a drop of jelly with two big dark friendly eyes and a tiny mouth, flat on the ground. It carries a locked black iron box on its back, half sunk into it, like a snail carries its shell, and looks a little tired under the weight.", after: "the same pink slime with the same big eyes in the same place, wearing an old wooden bucket upside down on its back like a snail's shell, smiling with great pride, and no iron box anywhere."}
 - name: Woman stuck in mud
   concept: A strong orc woman with a basket of swamp herbs on her back, stuck up to her hips in a low mound of green mud.
   kind: person
@@ -121,6 +129,8 @@ curios:
   holds: [goods]
   rooms: ["Frog hunters' hut", Fallen tree bridge]
   after: The flat boxes are empty, with shiny trails all over them.
+  picture: q171-c1-2
+  words: {title: "A stack of flat boxes full of snails, waist-high to a grown person.", before: "five flat, open wooden boxes, stacked crosswise on each other with gaps between them, as high as a person's waist, full of fat brown snails with striped, curled shells and long feelers. A few snails are slowly crawling over the rims and down the outside of the boxes.", after: "the same five flat wooden boxes stacked in the same way in the same place, all empty, with silver, shiny snail trails winding over their boards, and not one snail left."}
 - name: King from the bog
   concept: A long-dead king, brown and dry as leather, sitting upright on a block of peat with a thick golden ring around his neck.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Narrow plank path, Fallen tree bridge, Sunken wagon road]
   after: The curtain hangs in two halves, roped back to the two trees, with a wide way between them.
+  picture: q171-w1
+  words: {title: "A curtain of slime between two dead trees, nearly twice as high as a grown person.", before: "Two bare, dead grey trees, one at the far end and one at the near end, with a thick branch that reaches from one to the other high above. From this branch a thick curtain of shining green slime hangs down to the ground in heavy, wavy folds and sticks to both trunks, closed from tree to tree, with bubbles inside it.", after: "The same two dead trees with the same branch between them. The green slime curtain is parted in the middle into two halves, each drawn aside like a window curtain and tied to its own tree with a thick brown rope, one at the far end and one at the near end, and the wide way between them is free."}

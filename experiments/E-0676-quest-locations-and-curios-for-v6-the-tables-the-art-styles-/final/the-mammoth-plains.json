@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q345-r4",
+   "words": "A camp of round, low tents on a wide, yellow plain, each covered with patched brown and grey hides and held up by huge curved mammoth bones that stick out at the top. Over every door two long white tusks bend together into an arch, with a red fur curtain between them. Racks with drying meat, sledges made of jawbones and tall poles with painted skulls stand between the tents, and far away flat blue hills close the plain.",
+   "light": "wide, pale, even daylight, soft shade beside the tents"
   },
   {
    "name": "Inside a bone tent",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q345-r12",
+   "words": "The inside of an enormous round tent. A hundred long, curved, yellow-white mammoth tusks rise in a ring along its wall and meet in one point high above, with dark brown hides stretched behind them and red cords wound around them. In the middle of the back one great fire burns in a ring of stones, and behind it stands a wide seat made of a mammoth's hip bone with a white fur. Drums, spears and carved bone masks line the wall.",
+   "light": "strong orange light from the great fire, the tusks casting long shade upwards"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Wall of frozen earth",
     "Bone tent camp"
    ],
-   "after": "There is only a dark gap between the teeth of the skull."
+   "after": "There is only a dark gap between the teeth of the skull.",
+   "picture": "q345-c1-1",
+   "words": {
+    "title": "A mammoth's skull with a box between its teeth, chest-high to a grown person.",
+    "before": "the huge, pale, high-domed skull of a mammoth, standing on its lower jaw, as high as a person's chest, with a big hole for the trunk in its forehead and round, empty sockets where the tusks were. Between its big, flat, ridged back teeth at the front of the jaws a small iron box is jammed tight, with a few cracks around it.",
+    "after": "the same mammoth's skull in the same place, its jaws a little open, with only a dark, square gap between its teeth where the box was."
+   },
+   "height": 0.95
   },
   {
    "name": "Hunter in mammoth suit",
@@ -300,7 +313,14 @@
     "Inside a bone tent",
     "Bone tent camp"
    ],
-   "after": "The jaw stands there without a single string."
+   "after": "The jaw stands there without a single string.",
+   "picture": "q345-c1-2",
+   "words": {
+    "title": "A harp made of a mammoth's jaw, higher than a grown person.",
+    "before": "a tall harp made of the giant curved lower jawbone of a mammoth, standing upright on a broad carved wooden foot, higher than a person, its big ridged teeth still in it at the bottom. Two dozen shining strings of pure gold are stretched from one arm of the jaw to the other, held by small bone pegs.",
+    "after": "the same upright jawbone on the same wooden foot with the same teeth and the same small bone pegs, and only empty air between its two arms, without a single string."
+   },
+   "height": 1.45
   },
   {
    "name": "Tub of mammoth milk",
@@ -451,7 +471,14 @@
     "Bone tent camp",
     "Wall of frozen earth"
    ],
-   "after": "It stands there blinking on its four thick legs, and the way leads right under its belly."
+   "after": "It stands there blinking on its four thick legs, and the way leads right under its belly.",
+   "picture": "q345-w1",
+   "words": {
+    "title": "An enormous mammoth asleep on its side, one and a half times as high as a grown person even as it lies.",
+    "before": "An enormous, old, grey, long-haired mammoth, fast asleep, lying on its side on the ground, its hind legs at the far end and its huge head with two long, curved, yellow tusks at the near end. Its shaggy body is like a hill, higher than a person, and closes the whole way. Its eyes are shut, its trunk is curled up, and an old faded red saddle cloth lies over its back.",
+    "after": "The same old grey mammoth with the same tusks and red saddle cloth stands awake in the same slanting place on its four legs, as thick as tree trunks, its head at the near end, blinking sleepily. It is so tall that a person can easily walk upright through the wide space under its belly, between its front legs and its hind legs."
+   },
+   "height": 1.6
   }
  ]
 }

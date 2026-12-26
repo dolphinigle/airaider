@@ -7,6 +7,9 @@ rooms:
   ground: Frozen cart ruts
   cover: outdoors
   holds: [fight, curio]
+  picture: q099-r1
+  words: "A low, broad, grey stone gatehouse with a deep pointed arch in its middle and heavy wooden doors that stand half open into darkness. Every stone, beam and roof tile is covered with thick white frost, long and soft like fur, and a small bronze bell with a frosted rope hangs in a little open gable on top. Low abbey walls with white-furred ivy run off to both sides, bare frosted trees stand behind them."
+  light: "soft, cold, even daylight, pale blue shade under the arch"
 - name: Frozen fish pond
   concept: A square stone fish pond frozen white, with bare apple trees around it and a small boat stuck in the ice.
   ground: Frosty grass
@@ -63,6 +66,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: castle chapel
+  picture: q099-r12
+  words: "A high, narrow, dark chapel that is lit by nothing but candles, thousands of them. They stand crowded on the altar at the back and on its broad steps, in rows on every wooden bench along the sides, on the window ledges, at the feet of grey stone saints and along the carved beams up to the roof. Wax has run down everywhere in thick white curtains, and between the flames the old stone is black with soot."
+  light: "deep golden light from thousands of candles, thick at the altar, thinning up into a black roof"
 curios:
 - name: Money box monk
   concept: A fat wooden monk as tall as a person, holding out his hands for gifts, gold coins showing through a window in his belly.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Frosted choir balcony, Golden robe room]
   after: The biggest pipe is open at the top, and the box is gone.
+  picture: q099-c1-1
+  words: {title: "A small church organ on a wooden base, almost twice as high as a grown person.", before: "a small church organ: a dark carved wooden base with one row of keys and two pedals, and above it a row of seven upright silver pipes, standing like stairs from the smallest to the biggest. In the open top of the biggest pipe a little locked box is stuck, much too wide for it, squeezed in with half of it sticking out.", after: "the same small organ with the same keys and the same seven silver pipes, the biggest pipe open and empty at its top, its rim bent a little outwards, and no box."}
 - name: Lady with snow knight
   concept: A lonely orc woman in silver armour, kneeling with tears in her eyes beside a knight that she has built out of snow.
   kind: person
@@ -91,6 +99,8 @@ curios:
   holds: [recruit]
   rooms: [Frost cloister, Frozen fish pond, Frosted abbey gate]
   after: She stands beside the snow knight with a travel bag on her back, and shakes his twig hand goodbye with a smile.
+  picture: q099-c1-2
+  words: {title: "An orc woman beside a knight made of snow.", before: "a grown, strong orc woman with green skin, small tusks and long black braids, in polished silver plate armour, kneeling on one knee, tears in her eyes, her hand on the arm of a knight that she has built out of snow: three thick balls of snow, one on another, with a bucket for a helmet, two pebble eyes, a wooden sword and twigs for arms.", after: "the same woman with the same green skin, braids and silver armour, standing upright beside the same snow knight with a warm smile, a brown travel bag on her back, and shaking his twig hand goodbye."}
 - name: Priest with a fake ghost
   concept: A sly man in a hooded priest's robe, holding a bed sheet with painted eyes on a stick to frighten people out of their coins.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Frosted abbey gate, Frozen fish pond, Frost cloister]
   after: The gate stands wide open, and the little angels have their mouths shut.
+  picture: q099-w1
+  words: {title: "A golden gate between two pillars, almost twice as high as a grown person.", before: "Two white marble pillars, one at the far end and one at the near end, with golden balls on top. A high golden double gate is shut between them, and from top to bottom it is covered with dozens of little golden angel faces, the round faces of grown singers with small wings, all with their mouths wide open in song, small golden curls of sound coming out of them.", after: "The same two white pillars with the same golden balls. Both wings of the golden gate stand wide open, each folded back against its own pillar, the whole way between them free. All the little golden faces on them have their mouths shut and smile."}

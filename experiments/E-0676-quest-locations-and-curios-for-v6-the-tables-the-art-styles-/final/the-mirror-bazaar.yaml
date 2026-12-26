@@ -67,6 +67,9 @@ rooms:
   ground: Black polished glass stone
   cover: indoors
   holds: [fight, boss]
+  picture: q240-r12
+  words: "A black, polished hall, almost empty, whose whole back is one gigantic mirror, as high as a cathedral, in a silver frame of twisted branches. In the mirror stands a splendid throne of shining gold with a high, rayed back, with rows of lit golden candle stands beside it. In front of the glass, at the same place in the hall, there is nothing but the bare black floor. Dark pillars of black glass with thin silver veins stand at both sides."
+  light: "golden light shining only out of the mirror, thin silver gleams on the black pillars, the rest in darkness"
 curios:
 - name: Gold behind the glass
   concept: A round magic mirror on a stand, a big heap of gold shining behind its glass, the first coins already rolling out of the frame.
@@ -86,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Corner of broken mirrors, Lane of empty frames]
   after: One side of the cube is gone, with splinters in front of it, and there is nothing inside.
+  picture: q240-c1-1
+  words: {title: "A cube made of mirrors, waist-high to a grown person.", before: "a waist-high cube made of six square mirrors with thin silver edges, standing on the ground, pale blue gleams on its smooth sides. The mirror at its front has a long, wide, jagged crack from top to bottom, and in the dark gap of the crack one sees a small wooden box with a golden lock inside.", after: "the same cube of mirrors in the same place, its whole front side gone, so that one looks into its square, empty inside, where the mirrored walls show nothing but each other, a small heap of sharp mirror splinters lying in front of it, and no box anywhere."}
 - name: Woman in a snow globe
   concept: A glass ball higher than a person on a golden foot, an elf woman in winter furs knocking for help from inside the whirling snow.
   kind: person
@@ -115,6 +120,8 @@ curios:
   holds: [material]
   rooms: ["Mirror makers' furnace", Silver mirror gate]
   after: The black pot is empty, with a thin silver rim where the liquid was.
+  picture: q240-c1-2
+  words: {title: "A black iron pot on three legs, waist-high to a grown person.", before: "a big, round-bellied black iron pot on three short legs, waist-high, filled to the brim with thick, bubbling liquid silver, smooth and shiny as a mirror, with round bubbles and one silver drop running down its side. Small, bent mirror images of the pot's own handles show on the silver.", after: "the same black iron pot on the same three legs in the same place, empty, so that one sees its dull, dark inside over the rim, with only a thin ring of silver around the inner edge."}
 - name: Perfume stand
   concept: A seller's stand with five steps full of fine glass perfume bottles in every colour, each with a silk ribbon and a price tag.
   kind: thing
@@ -192,3 +199,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Snow mirror row, Silver mirror gate, Sea mirror row]
   after: The mirror door stands wide open in its silver frame.
+  picture: q240-w1
+  words: {title: "A closed mirror door in a silver frame, more than one and a half times as high as a grown person.", before: "A tall, closed door made of one single smooth mirror in a thick silver frame of twisted branches, whose two sides stand on the ground, one at the far end and one at the near end, filling the whole way. The front of the door is perfectly flat and has no handle. But deep inside its glass, as a reflection, one sees a curved golden door handle hanging in a pale blue, misty room.", after: "The same silver frame with the same two sides, empty in its middle, so that one looks and walks straight through it. The mirror door is swung wide open on its hinges at the far side, its smooth glass pale blue, the golden handle still seen only deep inside the glass."}

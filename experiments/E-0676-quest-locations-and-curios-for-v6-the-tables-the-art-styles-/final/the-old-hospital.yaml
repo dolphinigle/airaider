@@ -23,6 +23,9 @@ rooms:
   ground: Checkered floor tiles
   cover: indoors
   holds: [fight, curio]
+  picture: q357-r4
+  words: "A wide hospital corridor, its wall painted pale green below and dirty white above, the paint peeling off in flakes. Along it stands a long row of old wooden wheelchairs with big spoked wheels and woven seats, and stretchers with leather straps and folded grey blankets. Tall double doors with round windows are between them, a rusty bell hangs over one, dried-up plants stand in pots, and at the far back a tall window is boarded up."
+  light: "pale greenish light from a few weak ceiling lamps, the far end in shade"
 - name: Hospital pharmacy
   concept: "A round room with white porcelain jars on its shelves up to the ceiling, and a brass ladder on rails."
   ground: Black and white tiles
@@ -63,6 +66,9 @@ rooms:
   ground: Stained stone slabs
   cover: indoors
   holds: [fight, boss]
+  picture: q357-r12
+  words: "A vast, dark hospital ward behind a high iron gate, which has been torn open: its bars are bent apart and its broken chains hang down. Beyond it stand two endless rows of narrow iron beds with yellowed curtains around them. Thick, soft green mould has grown over blankets, curtains and pillars, with clusters of pale mushrooms on the pillows. Medicine bottles stand on small tables, and high arched windows are nailed shut with boards."
+  light: "sickly, faint yellow-green light from the mould and one old lamp"
 curios:
 - name: Patient with his bill
   concept: "A zombie in a nightshirt, sitting in a wheelchair with a bag of gold on his knees, still waiting to pay for his treatment."
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Wheelchair corridor, Old operating room]
   after: The skeleton stands there with its ribs wide open and nothing inside them.
+  picture: q357-c1-1
+  words: {title: "A teaching skeleton on an iron stand, a little higher than a grown person.", before: "a clean, white, complete human teaching skeleton of a grown person, hanging upright from the hook of a tall iron stand with a round foot, its bones joined with fine brass wires, a doctor's black top hat on its skull. Inside its ribs, shut up like a bird in a cage, sits a small locked box.", after: "the same white skeleton with the same black hat on the same iron stand, its ribs opened wide to both sides like the two wings of a little door, with only its backbone behind them and no box."}
 - name: Man in plaster
   concept: "A man standing stiff in white plaster from his neck to his toes, only his face looking out and begging the squad for help."
   kind: person
@@ -119,6 +127,8 @@ curios:
   holds: [goods]
   rooms: [Hall of iron beds, Wheelchair corridor]
   after: The cart is empty except for one loose end of bandage.
+  picture: q357-c1-2
+  words: {title: "A white hospital cart full of bandages, chest-high to a grown person.", before: "a white-painted iron hospital cart with four small wheels, two shelves and a push handle, piled high with dozens of thick white rolls of bandage, folded linen sheets and towels, a small red cross painted on its side.", after: "the same white cart with the same red cross in the same place, both its shelves bare, with one single loose end of white bandage hanging down over its edge."}
 - name: Snake on golden staff
   concept: "A green snake coiled tightly around a healer's golden staff, which stands upright in a heavy stone foot."
   kind: animal
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Wheelchair corridor, Plaster room, Barricaded staircase]
   after: "The door stands wide open, with the broken beams on the ground in front of it."
+  picture: q357-w1
+  words: {title: "A heavy iron door in a stone frame, barred with three beams, nearly twice as high as a grown person.", before: "A heavy, grey iron door full of rivets, closed in a thick stone frame with a pillar at its far end and one at its near end and a stone beam on top. A big yellow skull is painted on the middle of the door. Three thick wooden beams, one above another, lie level across the door in iron hooks from pillar to pillar and bar it.", after: "The same stone frame with the iron door swung wide open away from the heroes, still hanging by its hinges on the far pillar, the yellow skull on it. One looks through the empty frame, and the three beams lie broken on the ground close along the foot of the near pillar."}

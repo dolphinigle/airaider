@@ -8,7 +8,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   picture: q065-r1
-  words: "A desert burnt black, its dunes turned to dull glassy waves, with a straight road marked by small charred stones that runs away to the horizon in the middle. Charred wooden signposts lean on both sides of it, their blank arms pointing everywhere, and beside them stand the skeleton of a burnt wagon and a few trees burnt to black stumps. Thin threads of smoke rise from cracks in the sand, and very far behind, where the road ends, a purple glow lies over the horizon."
+  words: "A desert burnt black, its dunes turned to dull glassy waves, with a straight road marked by small charred stones that runs away to the horizon in the middle. Charred wooden signposts lean on both sides of it, their blank arms pointing everywhere, and beside them stand the skeleton of a burnt wagon and a few trees burnt to black stumps. Very far behind, where the road ends, a purple glow lies over the horizon."
   light: "soft, dull, even daylight, a faint purple glow low on the horizon"
 - name: Bent cactus field
   concept: A field of cactuses as high as houses, all bent the same way, as if they were running from something.
@@ -66,7 +66,7 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
   picture: q065-r12
-  words: "The bottom of a gigantic crater, with steep walls of burnt, layered brown and black earth curving around the whole back. In the middle stands the thing that fell from the sky: one jagged rock as high as a tower, black outside and full of round holes like a sponge, a strong purple glow coming out of every hole. Purple crystals have sprouted around its foot, the earth near it has cracked into glowing lines, and blocks of melted, glassy stone lie farther out."
+  words: "The bottom of a gigantic crater, with steep walls of burnt, layered brown and black earth curving around the whole back. In the middle stands the thing that fell from the sky: one jagged rock as high as a tower, black outside and full of round holes like a sponge, a strong purple glow coming out of every hole. Purple crystals have sprouted around its foot, and the earth near it has cracked into glowing lines."
   light: "soft, even daylight on the crater walls, a purple glow from the holes of the great rock"
 curios:
 - name: Melted gold coins
@@ -195,4 +195,4 @@ curios:
   rooms: [Crater edge, "Diggers' scaffold", Scorched desert road]
   after: Both wings of the gate stand wide open, with cut straps hanging from them.
   picture: q065-w1
-  words: {title: "A high double gate of giant bones, twice as high as a grown person.", before: "Two thick posts made of giant leg bones, one at the far end and one at the near end, each with a big horned beast's skull on top. Between them hang two high gate wings of long white bones, lashed side by side. The wings are shut, and dozens of brown leather straps are wound across the middle from one wing to the other, buckled and knotted over each other.", after: "The same two posts with the same skulls. Both wings of bones stand wide open, each folded back against its own post, short cut leather straps hanging from their inner edges, and the whole way between the posts is free."}
+  words: {title: "A high double gate of giant bones, twice as high as a grown person.", before: "Two thick posts made of giant leg bones, one at the far end and one at the near end, each with a big horned beast's skull on top. Between them hang two high gate wings of long white bones, lashed side by side. The wings are shut, and dozens of brown leather straps are wound across the middle from one wing to the other, buckled and knotted over each other.", after: "The same two posts with the same skulls. Both wings of bones stand wide open, each folded back against its own post, short cut leather straps hanging from their inner edges, and nothing bars the gap between the posts any more."}

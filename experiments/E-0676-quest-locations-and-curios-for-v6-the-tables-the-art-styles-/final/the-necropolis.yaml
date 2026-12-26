@@ -22,6 +22,9 @@ rooms:
   ground: Damp narrow pavement
   cover: outdoors
   holds: [fight, curio]
+  picture: q156-r4
+  words: "A high grey wall fills the whole back, made of hundreds of small square stone graves, one above the other like the drawers of a giant cupboard. Each has a stone lid with an iron ring, some with a carved flower, a hand or a small stone lamp, and a few hang open. A narrow wooden ladder on wheels leans against the wall, dry bouquets are stuck in little vases, and dark ivy runs down from the top."
+  light: "flat grey daylight, cool shade under the edges of the stone lids"
 - name: Black cypress avenue
   concept: A broad avenue of tall black cypress trees, with a stone urn on a pillar between every two of them.
   ground: Raked white gravel
@@ -62,6 +65,9 @@ rooms:
   ground: A wide stone forecourt
   cover: outdoors
   holds: [fight, boss]
+  picture: q156-r12
+  words: "A tomb as big as a palace rises behind a wide stone court. A hundred heavy grey columns stand in long rows along its front, under a roof with a row of stone kings. In the middle giant green bronze doors, as high as a tower, stand open on a black hall with a few blue flames far inside. Broad steps lead up to them, and two huge stone lions with worn faces lie at both sides of the steps."
+  light: "even, overcast daylight, deep shade between the columns, a cold blue gleam from inside the doors"
 curios:
 - name: Overfull burial urn
   concept: A huge stone urn on a square base, so full of gold coins that its lid no longer shuts.
@@ -73,6 +79,8 @@ curios:
   rooms: [Marble parlour, Terraces of the rich]
   after: The urn stands open and empty, with its lid leaning against the base.
   classic: burial urn
+  picture: q156-c1-1
+  words: {title: "A huge stone urn full of gold, a little higher than a grown person.", before: "a huge round urn of grey stone with two handles and carved garlands, standing on a low square stone base, a little higher than a person. It is so full of gold coins that they bulge out over its rim, and its heavy stone lid sits crooked on top of the heap and does not shut.", after: "the same stone urn on the same square base in the same place, open at the top and dark and empty inside, its heavy stone lid leaning upright against the base, and not one coin left."}
 - name: Little cat tomb
   concept: A stone tomb no higher than a waist, with a sleeping stone cat on its roof and a small box behind its tiny barred door.
   kind: thing
@@ -82,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Street of tombs, Lane of stone drawers]
   after: The tiny door is open, and there is nothing behind it.
+  picture: q156-c1-2
+  words: {title: "A small stone tomb with a stone cat, waist-high to a grown person.", before: "a small tomb of pale grey stone like a tiny temple with two little columns, no higher than a person's waist, a carved stone cat lying asleep on its flat roof. Its tiny iron door of thin bars is locked, and behind the bars one sees a small wooden box with brass corners.", after: "the same small tomb with the same sleeping stone cat on its roof in the same place, its tiny barred door hanging wide open, and behind it only an empty dark space."}
 - name: Loyal grave guard
   concept: A strong wolfkin man in an old cloak, sitting with his shield before his lord's gravestone, where he has kept watch for years.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Gate of the dead city, Lane of stone drawers, Yard of angels]
   after: "The gate stands wide open, and the gatekeeper waves everyone through."
+  picture: q156-w1
+  words: {title: "A skeleton gatekeeper before an iron gate, twice as high as a grown person.", before: "A high iron gate between two grey stone posts, one at the far end and one at the near end, its closed bars set all over with small iron skulls. Before its middle stands an upright skeleton in an old, faded blue uniform coat with brass buttons and a peaked cap, facing the heroes. It shakes its skull sternly and holds up one flat bony hand to stop them.", after: "The same two stone posts. The same gate has swung wide open and is folded back against the far post with all its iron skulls. The same skeleton in the same blue uniform stands close beside the near post, bows a little and waves the heroes through with one arm, and the way between the posts is free."}

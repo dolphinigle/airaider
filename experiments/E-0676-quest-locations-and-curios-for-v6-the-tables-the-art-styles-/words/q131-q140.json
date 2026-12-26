@@ -65,11 +65,11 @@
  "q133": {
   "rooms": {
    "Black sand shore": {
-    "words": "A long, curved beach of black sand on a still, dark underground sea. The water lies behind the sand like black glass, with a thin line of white foam at its edge, and reaches away under a low cave roof until it is lost in the dark. Dripstones hang down almost to the water and are mirrored in it, clusters of pale blue glowing mushrooms sit on the rocks at the shore, and an old lantern hangs from a bent iron pole.",
+    "words": "A long, curved beach of black sand on a still, dark underground sea. The water lies behind the sand like black glass, and reaches away under a low cave roof until it is lost in the dark. Dripstones hang down almost to the water and are mirrored in it, clusters of pale blue glowing mushrooms sit on the rocks at the shore, and an old lantern hangs from a bent iron pole.",
     "light": "a cold, faint blue glow from the mushrooms, one small warm lantern, the far water dark"
    },
    "Black oyster hall": {
-    "words": "A wide hall cut out of black stone and polished until it mirrors like water. At its back a giant black oyster stands open, its upper shell raised like the back of a throne, its inside shimmering in green, violet and silver, with a seat of dark blue cushions in the lower shell. Tall glass jars full of blue glowing water hang on silver chains from the roof, and black columns carved like twisted seaweed stand in rows at both sides.",
+    "words": "A wide hall cut out of black stone and polished until it mirrors like water. At its back a giant black oyster stands open, its upper shell raised like the back of a throne, its inside shimmering in green and silver, with a seat of dark blue cushions in the lower shell. Tall glass jars full of blue glowing water hang on silver chains from the roof, and black columns carved like twisted seaweed stand in rows at both sides.",
     "light": "deep blue light from the glowing jars, silver gleams in the oyster shell, the corners almost black"
    }
   },
@@ -160,11 +160,11 @@
  "q136": {
   "rooms": {
    "Street of drowned columns": {
-    "words": "A broad marble street in a drowned city on the bottom of the sea, dry under a giant bubble of air. Two rows of white columns, many of them broken, line it and lead back to a great flight of steps. The marble houses behind them have green seaweed hanging out of every window like curtains, and red corals grow on their roofs. High above the houses the shining, curved wall of the bubble holds back the deep blue sea water.",
+    "words": "A broad marble street in a drowned city on the bottom of the sea, dry under a giant bubble of air. Two rows of white columns, many of them broken, line it and lead back to a great flight of steps. The marble houses behind them have green seaweed hanging out of every window like curtains, and red corals grow on their roofs. High above the houses the shining wall of the bubble holds back the deep blue sea water.",
     "light": "wavering blue-green light from the water outside the bubble, pale ripples on the white columns"
    },
    "Shell that breathes air": {
-    "words": "The inside of a round white temple on the bottom of the sea, under water, in a great bubble of air. In its middle at the back lies a gigantic silver shell, high as a tower, its wide opening turned to the front, and streams of shining silver air bubbles rise out of it and up to a round hole in the dome. A ring of slender marble columns stands around it, and between the columns the dark blue sea waits behind a shimmering skin of air.",
+    "words": "The inside of a round white temple on the bottom of the sea, under water, in a great bubble of air. In its middle at the back lies a gigantic silver shell, high as a tower, its wide opening turned to the front, and streams of shining silver air bubbles rise out of it and up to a round hole in the dome. A ring of slender marble columns stands around it, and behind it waits the dark blue sea.",
     "light": "soft silver light from inside the shell, deep blue sea light between the columns"
    }
   },
@@ -192,7 +192,7 @@
  "q137": {
   "rooms": {
    "Sea king's shell ship": {
-    "words": "A giant royal ship lies alongside a harbour quay and fills the whole back. Its high, rounded hull is built of thousands of white shells laid like roof tiles, with branches of red coral for its rails and its figurehead, a rearing coral sea horse. Its two masts carry sails like the fins of a fish, blue-green and ribbed, and rows of round pearl windows shine in its side. A broad ramp with a blue carpet leads up to it, and crooked harbour houses stand at one side.",
+    "words": "A giant royal ship lies alongside a harbour quay and fills the whole back. Its high, rounded hull is built of thousands of white shells laid like roof tiles, with branches of red coral for its rails and its figurehead, a rearing coral sea horse. Its two masts carry sails like the fins of a fish, and rows of round pearl windows shine in its side. A broad ramp with a blue carpet leads up to it.",
     "light": "soft, even harbour daylight, a pearly shimmer on the white shells"
    }
   },
@@ -224,7 +224,7 @@
     "light": "cool, even daylight, green reflections of the water on the foot of the walls"
    },
    "Great hole in the wall": {
-    "words": "A ruined hall of a sea fort, its high back wall torn open from top to bottom by something enormous. The jagged gap is as wide as a ship, and through it one sees the grey-green sea with white waves rolling up against fallen blocks far behind the floor. Five long, deep claw marks run through the stones beside the gap, a cannon hangs half out of a broken upper floor, and torn blue flags still hang on both side walls.",
+    "words": "A ruined hall of a sea fort, its high back wall torn open from top to bottom by something enormous. The jagged gap is as wide as a ship, and through it one sees the grey-green sea with white waves rolling up against fallen blocks far behind the floor. Five long, deep claw marks run through the stones beside it, a cannon hangs half out of a broken upper floor, and torn blue flags still hang on both side walls.",
     "light": "cool, grey daylight through the great gap, the corners of the hall in blue shade"
    }
   },
@@ -243,8 +243,8 @@
    },
    "Rusty sea portcullis": {
     "title": "An iron portcullis between two stone posts, twice as high as a grown person.",
-    "before": "Two high, square, wet stone posts, one at the far end and one at the near end, with a stone beam across their tops. A heavy, rusty iron portcullis, a grid of thick crossed bars with points at its bottom, is lowered between them down to the ground, green seaweed hanging from its bars. A rusty winch with a crank is fixed to the near post, a chain running from it up to the beam.",
-    "after": "The same two stone posts with the same beam and the same winch, its chain wound up tightly. The portcullis is pulled up behind the beam, only its row of iron points showing just under it, and the way between the posts is free, higher than a person.",
+    "before": "Two high, square, wet stone posts, one at the far end and one at the near end, with a high, thick stone cross wall over their tops. A heavy, rusty iron portcullis, a grid of thick crossed bars with points at its bottom, is lowered between them down to the ground, green seaweed hanging from its bars. A rusty winch with a crank is fixed to the near post, a chain running from it up into the cross wall.",
+    "after": "The same two stone posts with the same stone cross wall and the same winch, its chain wound up tightly. The portcullis is pulled up into a slot in the cross wall, only its row of iron points showing just below it, and the way between the posts is free, higher than a person.",
     "height": 2.0
    }
   }
@@ -252,11 +252,11 @@
  "q139": {
   "rooms": {
    "Chapel of model ships": {
-    "words": "A small, round, white chapel under a high dome, and from the dome hundreds of little wooden ships hang on long threads at every height, with white, red and striped sails, like a fleet in the air. A plain altar of blue tiles with a silver oil lamp stands at the back, under a round window with wave-shaped panes. Rows of small candles burn in niches in the white walls, and wooden benches with carved fish stand pushed against the sides.",
+    "words": "A small, round, white chapel under a high dome, and from the dome hundreds of little wooden ships hang on long threads at every height, with white, red and striped sails, like a fleet in the air. A plain altar of blue tiles with a silver oil lamp stands at the back, under a round window with wave-shaped panes. Rows of small candles burn in niches in the white walls.",
     "light": "mild light from the candles and the round window, soft grey shade up in the dome"
    },
    "Altar of the standing tide": {
-    "words": "A vast temple hall under a high blue and gold dome. Around its middle the sea itself stands upright in a great half ring, a smooth wall of clear blue water like glass, as high as a tower, with silver bubbles and long green seaweed inside it and a crest of white foam along its top. In front of this wall rises an altar of branching white coral on three round steps, with a wide shell on it, and huge marble columns stand half in the water.",
+    "words": "A vast temple hall under a high blue and gold dome. Around its middle the sea itself stands upright in a great half ring, a smooth wall of clear blue water, as high as a tower, with silver bubbles and long green seaweed inside it and a crest of white foam along its top. In front of this wall rises an altar of branching white coral on three round steps, and huge marble columns stand half in the water.",
     "light": "deep blue light falling through the standing water, moving ripples on the marble, small gold gleams in the dome"
    }
   },
@@ -284,7 +284,7 @@
  "q140": {
   "rooms": {
    "Seaweed forest": {
-    "words": "A deep forest of giant seaweed on the bottom of the sea, all of it under water. Broad green and golden ribbons as high as church towers rise side by side from the sea bed and all sway gently to one side, with strings of round air bladders on them like lanterns. Between them one looks into clear blue-green depth, where more and more dark stems fade away. Round red corals, white sponges and a half-buried stone jar sit at their feet.",
+    "words": "A deep forest of giant seaweed on the bottom of the sea, all of it under water. Broad green and golden ribbons as high as church towers rise side by side from the sea bed and all sway gently to one side, with round air bladders like lanterns. Between them one looks into clear blue-green depth, where more and more dark stems fade away. Round red corals, white sponges and a half-buried stone jar sit at their feet.",
     "light": "soft blue-green light sinking through the water from high above, golden where it touches the seaweed"
    },
    "Valley of the sun pearl": {

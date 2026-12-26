@@ -72,7 +72,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q149-r7",
+   "words": "A dark, narrow wooden room with a wall of polished brown panels, on which thousands of little cloth seed bags hang on brass hooks in long, tidy rows from the ceiling down, each with a different flower painted on it: red poppies, blue irises, yellow suns. A tall ladder on wheels leans against a rail, a long table with brass scales, small shovels and clay pots stands at the back, and a green glass door glows faintly at one side.",
+   "light": "warm light from two brass hanging lamps, the top rows in brown shade"
   },
   {
    "name": "Plant laboratory",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q149-r12",
+   "words": "A round chapel built completely of green glass between thin white iron ribs, which run together in a high dome like the veins of a leaf. In the middle at the back a golden flower bed stands like an altar on three round steps, and out of it grows one huge closed bud, green and rose, as tall as a house, held by two broad leaves. Slim iron pillars with climbing white flowers and copper watering pipes stand around it.",
+   "light": "soft green light falling through the glass, a gentle rosy glow inside the bud"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Plant laboratory",
     "Seed room"
    ],
-   "after": "Only broken glass is left on the wooden foot."
+   "after": "Only broken glass is left on the wooden foot.",
+   "picture": "q149-c1-1",
+   "words": {
+    "title": "A glass bell with a box in it, a little higher than a grown person.",
+    "before": "a tall, clear glass bell with a round glass knob on its top, as tall as a person, standing on a low, round, dark wooden foot with a groove. Inside it, on a red cushion in the middle of the wooden foot, sits a small locked box with golden edges, out of reach behind the thick, shining glass.",
+    "after": "the same round wooden foot in the same place, covered with a low heap of broken, curved pieces of clear glass, a last jagged rim of glass standing in its groove, the red cushion bare, and no box anywhere."
+   },
+   "height": 1.15
   },
   {
    "name": "Man under a flower pot",
@@ -301,7 +314,14 @@
     "Seedling shelves",
     "Hanging flower dome"
    ],
-   "after": "It sits there hugging a plain grey tin can."
+   "after": "It sits there hugging a plain grey tin can.",
+   "picture": "q149-c1-2",
+   "words": {
+    "title": "A potted plant hugging a watering can, as high as a grown person.",
+    "before": "a thick green plant in a big red clay pot, as high as a person, with a round flower head like a friendly face made of yellow petals and two long leaves like arms. With both leaves it proudly hugs a shining golden watering can with a long spout, set with red and blue jewels.",
+    "after": "the same plant in the same clay pot in the same place, hugging a plain, dull grey tin watering can with both leaves just as proudly, and no golden can anywhere."
+   },
+   "height": 1.1
   },
   {
    "name": "Orange press",
@@ -456,7 +476,14 @@
     "Tree fern hall",
     "Seed room"
    ],
-   "after": "Both glass doors stand wide open, with pieces of the root lying in front of them."
+   "after": "Both glass doors stand wide open, with pieces of the root lying in front of them.",
+   "picture": "q149-w1",
+   "words": {
+    "title": "A glass double door in an iron frame, twice as high as a grown person.",
+    "before": "A tall frame of white-painted iron with one post at its far end and one at its near end and a curved top, and in it two high, narrow glass doors with thin iron bars, closed. A root as thick as a leg is wound through both their brass handles again and again like a chain, and knotted roots hold the frame at its foot.",
+    "after": "The same white iron frame with the same two posts. Both glass doors have swung wide open, one folded back against the far post and one against the near post, their brass handles bare, short chopped pieces of the thick root lying at the foot of the far post, and the way through is free."
+   },
+   "height": 1.9
   }
  ]
 }

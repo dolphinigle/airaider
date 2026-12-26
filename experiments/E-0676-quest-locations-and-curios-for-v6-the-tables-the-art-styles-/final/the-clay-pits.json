@@ -125,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q295-r12",
+   "words": "The inside of a gigantic round kiln, as high as a cathedral, its brick walls curving up to a small round smoke hole far above and glowing orange between the bricks like embers. All around the walls are rows of arched niches, one above the other, and in each stands a red clay golem, stiff and unfinished, some without faces. Tall fire openings with glowing coals sit between the lowest niches, and a brick ramp winds up along the wall.",
+   "light": "strong, warm orange glow from the bricks and coals, soft dark red shade in the niches"
   }
  ],
  "curios": [
@@ -177,7 +180,14 @@
     "Deep clay pit",
     "Pond of melted men"
    ],
-   "after": "The clay golem stands there a little crooked, with nothing under its foot but a square dent."
+   "after": "The clay golem stands there a little crooked, with nothing under its foot but a square dent.",
+   "picture": "q295-c1-1",
+   "words": {
+    "title": "A heavy clay golem standing with one foot on a box, half as high again as a grown person.",
+    "before": "a heavy, thick-set golem of plain red-brown clay, half as high again as a person, with a round head, two dull holes for eyes and no sign on its smooth chest, standing stiff and lifeless. One of its big flat feet stands on the ground, the other on a small locked iron box, which it presses down so hard that the clay has bulged around the lid.",
+    "after": "the same clay golem in the same place, leaning a little to one side, no box anywhere. The foot that stood on it hangs a little above the ground, tipped up at the toes, and shows one clear square dent in its clay sole."
+   },
+   "height": 1.5
   },
   {
    "name": "Scout in the clay",
@@ -228,7 +238,14 @@
     "Golem workshop",
     "Glaze painting shed"
    ],
-   "after": "He stands beside the golem soldier and pouts, a rope around his arms and both hands stuck in one hard lump of clay."
+   "after": "He stands beside the golem soldier and pouts, a rope around his arms and both hands stuck in one hard lump of clay.",
+   "picture": "q295-c1-2",
+   "words": {
+    "title": "An elf man shaping a clay soldier.",
+    "before": "a grown, thin elf man with long pointed ears, a wicked grin and black hair tied in a messy tail, in a clay-spattered grey smock, standing with both hands deep in the wet red clay chest of a golem soldier. The golem, a head higher than he is, stands stiffly on a flat board, with round fists full of spikes and a cruel clay face with bared teeth.",
+    "after": "the same man with the same face, hair and smock, standing beside the same clay golem soldier on its board and pouting, a rope wound tightly around his arms and chest, both his hands stuck together in one big, hard, pale lump of baked clay in front of him."
+   },
+   "height": null
   },
   {
    "name": "Golem with glowing core",
@@ -465,7 +482,14 @@
     "Deep clay pit",
     "Field of clay men"
    ],
-   "after": "Its mouth stands wide open like a gate, and the way leads right through it."
+   "after": "Its mouth stands wide open like a gate, and the way leads right through it.",
+   "picture": "q295-w1",
+   "words": {
+    "title": "The unfinished clay head of a giant with its mouth shut, twice as high as a grown person.",
+    "before": "The gigantic head of a man, shaped of wet red-brown clay, twice as high as a person, standing upright on its thick neck, facing the heroes, one ear at the far end and one ear at the near end. Finger marks and flat tool strokes cover it, one eye is only a round hollow, and its wide mouth, at the height of a door, is pressed firmly shut in a stubborn line.",
+    "after": "The same giant clay head in the same place, its mouth pulled open in one enormous yawn, from its nose down to the ground, as high as a doorway. One looks through the mouth and out at the back of the head, and people can walk through it upright."
+   },
+   "height": 2.1
   }
  ]
 }

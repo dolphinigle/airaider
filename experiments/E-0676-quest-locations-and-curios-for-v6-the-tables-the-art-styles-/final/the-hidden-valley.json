@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q282-r1",
+   "words": "A narrow, towering gap between two sheer grey cliffs with snow on their ledges, which rise up out of the picture. Through the gap one looks far into a hidden green valley: round meadows, a silver river with three small waterfalls, white elven houses with pointed roofs and dark fir woods. Long icicles hang at the edges of the cliffs, and two slim white stone pillars with carved leaves stand at the gap's foot, one on each side.",
+   "light": "cool, even, shadowless daylight, warm soft green in the valley behind"
   },
   {
    "name": "Slim white bridge",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q282-r12",
+   "words": "A high white hall whose columns are carved like slender trees, their stone twigs meeting in the pointed vault. Between them at the back stand seven tall, narrow windows of deep blue glass, each filled with hundreds of small silver stars and one large one at its top. A plain white stone chair stands on two steps under the middle window, silver bowls with clear water stand beside it, and white flowers climb up some of the columns.",
+   "light": "cool blue light from the star windows, small silver gleams on the white columns"
   }
  ],
  "curios": [
@@ -176,7 +182,14 @@
     "Blue flower meadow",
     "Crack in the mountain"
    ],
-   "after": "The marmot sleeps on the ground with its paws on its belly, and the box is gone."
+   "after": "The marmot sleeps on the ground with its paws on its belly, and the box is gone.",
+   "picture": "q282-c1-1",
+   "words": {
+    "title": "A very fat marmot asleep on a box, thigh-high to a grown person.",
+    "before": "a small locked wooden box with iron corners, standing flat on the ground, and on top of it a very fat, big, old brown marmot, asleep sitting up with its back a little bent, its eyes shut, its two front paws folded on its round, pale belly, which hangs down over the edges of the box.",
+    "after": "the same very fat marmot lying asleep on its back flat on the ground in the same place, its eyes shut, its two front paws still folded on its round belly, and no box anywhere."
+   },
+   "height": 0.7
   },
   {
    "name": "Bored guest",
@@ -252,7 +265,14 @@
     "Crack in the mountain",
     "Blue flower meadow"
    ],
-   "after": "The rock is bare, with a few silver specks on it."
+   "after": "The rock is bare, with a few silver specks on it.",
+   "picture": "q282-c1-2",
+   "words": {
+    "title": "A grey rock with silver flowers, waist-high to a grown person.",
+    "before": "a rough grey mountain rock, as high as a person's waist, its whole top covered by a thick cushion of edelweiss, dozens of star-shaped flowers with pointed petals, all of them shining like polished silver, on short silver-grey stems.",
+    "after": "the same rough grey rock in the same place, its top quite bare, with small scraped spots and a few tiny silver specks on it, and not one flower."
+   },
+   "height": 0.75
   },
   {
    "name": "Rack of pear wine",
@@ -457,7 +477,14 @@
     "Slim white bridge",
     "Street of white houses"
    ],
-   "after": "The two swans stand apart with raised heads, and the way between them is open."
+   "after": "The two swans stand apart with raised heads, and the way between them is open.",
+   "picture": "q282-w1",
+   "words": {
+    "title": "A gate made of two white stone swans, more than twice as high as a grown person.",
+    "before": "Two giant swans of smooth white stone, more than twice as high as a person, each sitting on its own low stone base, one at the far end and one at the near end, facing each other. Their folded wings touch in the middle and close the way like a wall, and above that their long necks are wound tightly around each other, twice, like a rope.",
+    "after": "The same two white stone swans, each still on its own base, now standing apart, one at the far end and one at the near end, their necks free and held up straight and proud, looking away from each other, and between them there is a wide open way."
+   },
+   "height": 2.2
   }
  ]
 }

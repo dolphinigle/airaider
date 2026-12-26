@@ -12,6 +12,9 @@ rooms:
   ground: Firm blown sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q095-r2
+  words: "A wide sandy street between two rows of grey, weathered wooden houses that run back towards a small wooden church in the middle. The houses have flat false fronts, covered porches with thin posts, doors that stand open into the dark and crooked, empty shop signs shaped like a boot, a barrel and a tooth. A covered wagon without wheels and a water tower on tall legs stand along them, and sand has blown up in drifts against the steps."
+  light: "soft, pale, even daylight through dusty air, light brown shade under the porches"
 - name: Coach square
   concept: A bare town square with a dry stone trough and an old travelling coach sunk in the sand up to its windows.
   ground: Sand over paving stones
@@ -63,6 +66,9 @@ rooms:
   ground: Hard stony earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q095-r12
+  words: "A bare, round, stony hill, covered from its foot to its top with hundreds of crooked wooden crosses, some leaning, some fallen against each other. On its top stands one big dead tree, silver-grey, its bare twisted branches spread wide like fingers. A broken picket fence with a gate runs along the foot of the hill, and behind it one sees the grey plank roofs of an empty town and a flat yellow plain."
+  light: "soft, dull, even daylight, dry grey-brown colours"
 curios:
 - name: Skeleton card player
   concept: A skeleton in a striped waistcoat at a small card table, hugging the whole pile of gold coins with both arms.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Dusty main street, Coach square, Buried church]
   after: The barrel lies on its side in its own sand, and the box is gone.
+  picture: q095-c1-1
+  words: {title: "An old water barrel full of sand, as high as a grown person's waist.", before: "an old, grey, dried-out wooden water barrel with rusty hoops, standing upright, filled with yellow sand to a small heap above its rim. The corner of a small iron box sticks out of the top of the sand at a slant.", after: "the same old barrel lying on its side in the same place, its open end towards the front, empty, a wide fan of its own yellow sand spilled out before it, and no box in it."}
 - name: Bounty hunter
   concept: A sunburnt woman in a striped poncho and straw hat, sitting barefoot on a keg with a wanted paper and very sore feet.
   kind: person
@@ -102,6 +110,8 @@ curios:
   holds: [captive]
   rooms: [Old horse stable, Dusty main street]
   after: He sits in the trough with a gloomy face, his hands tied and his boots roped to its end.
+  picture: q095-c1-2
+  words: {title: "An elf man in a dry horse trough.", before: "a slim, handsome, grown elf man with pointed ears, sleek brown hair and a thin moustache, in a shiny green silk waistcoat over a white shirt, crouching inside a long wooden horse trough, which is dry. Four playing cards with red hearts and black spades are stuck in the band of his flat black hat, he hugs a heap of leather purses to his chest and peeks over the edge with a nervous look.", after: "the same man with the same face, moustache and green silk waistcoat, sitting upright in the same trough with a gloomy face, without his hat and without the purses, his wrists tied together with rope in front of him, his boots resting on the end of the trough and roped fast to it."}
 - name: Silver-white dead tree
   concept: A small dead tree without bark, bleached and polished by the blown sand until its wood shines like silver.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Dusty main street, Cracked mud road, Buried church]
   after: The two posts stand alone, with a few dry twigs at their feet.
+  picture: q095-w1
+  words: {title: "A huge heap of tumbleweed between two wooden posts, almost twice as high as a grown person.", before: "Two tall, thick, grey wooden posts, one at the far end and one at the near end. Dozens of big round balls of dry, pale brown, thorny tumbleweed are jammed between them, piled on each other from the ground to above the tops of the posts and hooked together by their thorns into one dense, prickly wall.", after: "The same two grey wooden posts standing alone, one at the far end and one at the near end, with nothing between them, a few broken dry twigs lying at the foot of each."}

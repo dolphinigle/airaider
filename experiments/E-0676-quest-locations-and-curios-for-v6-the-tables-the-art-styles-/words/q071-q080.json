@@ -1,70 +1,311 @@
 {
-"q071": {"rooms": {
- "Potting shed": {"words": "The inside of a long, low wooden shed. A row of identical green aprons hangs on pegs along the middle of the back wall, all at the same height, all perfectly clean. Shelves above and beside them are packed with red clay flowerpots, seedlings and glass jars of seeds, rakes, spades and watering cans hang in neat rows, and a heavy potting table with heaps of black soil and young purple roses stands under a wide, dusty window with small panes.", "light": "mild daylight through the dusty window, warm brown shade under the low roof"},
- "Rose throne": {"words": "One gigantic rose tree, as high as a tower, stands in the middle of a garden, its trunk made of many thick stems twisted together, its crown one huge cloud of purple roses. Its roots rise out of the ground and are grown into a high-backed throne with thorny armrests. Dozens of thin violet threads of light run from its branches in long curves out to all sides. Clipped hedges, white stone vases and rows of rose bushes frame it, and purple petals lie at its foot.", "light": "soft, even daylight, a faint violet shine from the threads"}},
-"curios": {
- "Thrall watering a box": {"title": "A gardener in a green apron watering what stands before him.", "before": "a grown man with short blond hair and a plain, tired face, in a green gardener's apron over a white shirt, a smooth silver collar around his neck, his eyes blank and pale, with an empty smile. He bends forward and pours water from a tin watering can over a small locked treasure chest on the ground before him, as if it were a flower.", "after": "the same man with the same face, clothes, silver collar and empty smile, in the same pose with the same watering can, now watering a big red flower in a clay pot on the ground before him. There is no treasure chest."},
- "Flower baskets": {"title": "A wooden stand with three rows of baskets, a little higher than a grown person.", "before": "a wooden market stand with three slanting shelves, one above the other, on four sturdy legs. Round wicker baskets stand close together on every shelf, some heaped with ripe red strawberries, the others with bunches of fresh purple roses.", "after": "the same wooden stand in the same place, its three shelves bare, without a single basket, only a few purple rose petals lying on the boards.", "height": 1.15},
- "Gate full of roses": {"title": "An iron double gate overgrown with roses, almost twice as high as a grown person.", "before": "Two square pale stone posts with stone vases on top, one at the far end and one at the near end, and between them a high double gate of black iron bars, shut. Thick green rose stems with long thorns are woven through all its bars and around both posts, covered with big purple roses, so dense that the gate is one single thorny hedge.", "after": "The same two stone posts with the same vases. Both wings of the iron gate stand wide open, each folded back against its own post, with short cut rose stems and a few purple roses still hanging from the bars. The whole way between the posts is free.", "height": 1.9}}},
-"q072": {"rooms": {
- "Snowy bath road": {"words": "A mountain slope deep in snow, with a wide road climbing away up it in one long curve between drifts as high as houses. White marble pillars stand along both sides of the road in pairs, each carrying a wide bowl with a purple flame, and long icicles hang from their edges. High above, at the end of the curve, a big white marble dome with thin columns sits on a cliff, steam rising from it, and behind it stand sharp blue and white peaks.", "light": "soft, even, cool daylight on the snow, small purple glows around the fire bowls"},
- "Cloud terrace baths": {"words": "White marble baths high in the mountains. Round pools of steaming turquoise water rise one above the other at the back like a great staircase of bowls, thin sheets of water falling from each into the next. Slim white columns with purple silk between them stand around the highest one, and marble statues of swans sit on the rims. Behind the pools stretches a wide white sea of clouds, with snowy peaks standing out of it like islands.", "light": "clear, soft, even mountain daylight, pearly shade in the steam"}},
-"curios": {
- "Bathing snow monkey": {"title": "A white monkey in a steaming wooden tub, as high as a grown person's chest.", "before": "a round wooden bath tub with two iron hoops, full of steaming water, and in it, up to its chest, a big white long-haired monkey with a red face. With both hands it holds a small locked wooden box firmly on top of its wet head, looking very pleased with itself.", "after": "the same white monkey with the same red face in the same steaming tub, leaning back with closed eyes and a blissful look, both arms hanging over the rim, nothing on its head and no box anywhere.", "height": 0.9},
- "Purple salt chimney": {"title": "A chimney of rock as high as a grown person.", "before": "a narrow, upright chimney of rough rock, as high as a person, with a hole at its top out of which a small white cloud of steam rises. It is covered from its foot to its rim with thick shining purple salt crystals, pointed and many-sided, like a coat of jewels.", "after": "the same chimney of rock in the same place, now a bare, rough, grey stump with pale scars all over it, no crystal and no steam.", "height": 1.1},
- "Bronze wheel door": {"title": "A round-topped bronze door in a marble frame, almost twice as high as a grown person.", "before": "Two thick white marble posts, one at the far end and one at the near end, joined at the top by a round marble arch. The heavy bronze door between them is shut, green at its edges and set with big rivets. Three bronze wheels with spokes, like the wheels of a boiler, sit one above the other on its middle, joined by thick bolts that reach into the marble on both sides.", "after": "The same two marble posts with the same round arch. The bronze door with its three wheels stands wide open, swung back on its hinges against the far post, its bolts drawn in, and the whole way between the posts is free.", "height": 1.85}}},
-"q073": {"rooms": {
- "Bookcase stairs": {"words": "The foot of a narrow winding stair in a dungeon. The stone steps come down in a tight curl around a thick pillar in the middle of the back wall, a deep purple carpet with golden edges running over them like a stream. At their top one sees the back of a wooden bookcase, standing ajar as a secret door, a thin strip of warm lamplight beside it. Below, purple velvet covers half the rough grey walls, silver chains hang from hooks, and golden wall lamps burn at both sides.", "light": "warm, low light from the golden wall lamps, a thin strip of light from the secret door above"},
- "Throne of chains": {"words": "A wide underground hall hung from its ceiling to its floor with heavy folds of purple velvet. On three black steps at the back stands a high, narrow black throne with a pointed back, and from every side, from the walls, the roof and the pillars, dozens of long silver chains run together at it, stretched like the threads of a web, thin violet light sliding along them. Tall silver candle stands burn beside the steps, and big silver mirrors gleam between the curtains.", "light": "low candlelight, violet gleams along the silver chains, deep shade in the folds of velvet"}},
-"curios": {
- "Knotted velvet curtain": {"title": "A purple velvet curtain on a golden stand, one and a half times as high as a grown person.", "before": "a golden stand made of two upright poles on round feet and a rod across their tops, with a heavy purple velvet curtain hanging from the rod by golden rings. The curtain is twisted together and tied into one enormous knot in its middle, as thick as a barrel, and one corner of a small locked box looks out of the folds of the knot.", "after": "the same purple curtain on the same golden stand, hanging straight down again from all its rings, flat and full of creases, with no knot and no box.", "height": 1.6},
- "Diamond collar": {"title": "A collar on a black velvet bust, knee-high to a grown person.", "before": "a bust of black velvet, only a smooth neck and shoulders without a head, on a small round golden foot. Around its neck lies a broad collar of big cut diamonds, three rows of them, sparkling with small points of red, green, blue and yellow light.", "after": "the same black velvet bust on the same golden foot, its neck and shoulders completely bare, only a faint pressed line in the velvet where the collar lay.", "height": 0.5},
- "Gate with a winch": {"title": "A heavy iron grate between two stone posts, twice as high as a grown person.", "before": "Two high, thick, square grey stone posts, one at the far end and one at the near end, with a strong stone beam across their tops. A heavy grate of thick black iron bars with spikes along its lower edge is let down between them, its spikes standing on the ground, so that nobody can pass. A big rusty winch with a crank sits on the front of the near post, and its chain runs up over the beam to the grate.", "after": "The same two posts with the same beam and the same rusty winch, its chain wound up tightly. The iron grate is pulled up high and hangs close under the beam, only its lower half with the spikes still showing, and below it the way between the posts is free, higher than a person.", "height": 2.1}}},
-"q074": {"rooms": {
- "River landing": {"words": "A long golden barge lies in a wide, calm green river behind a broad stone landing, filling the middle of the picture from side to side: a high curled bow like a swan's neck, a purple silk roof on thin golden posts, a row of raised golden oars. Thick golden mooring posts with purple ropes stand in front of it, tall flagpoles with long purple flags at both sides, and on the far bank lie willows, reeds and low green hills.", "light": "soft, clear, even daylight, golden gleams on the barge and the water"},
- "Master's barge": {"words": "The deck of a gigantic golden barge, built like a floating palace. Behind a broad open deck its five upper decks rise one above the other in the middle, each a little smaller, with rows of round arches, purple curtains and carved golden railings, two slim towers standing at their sides. From the tops of the towers thin violet threads of light run out in long curves to many smaller golden barges, which lie far off on the wide river behind.", "light": "soft, even daylight on polished gold, faint violet along the threads of light"}},
-"curios": {
- "Pelican with a box": {"title": "A huge white pelican on a wooden post, one and a half times as high as a grown person.", "before": "a thick wooden mooring post, waist-high, with a huge white pelican standing on its top on two broad orange feet. The long orange beak is shut over a small iron box, which is stuck in its pouch and stretches the skin into the square shape of the box, one iron corner poking out at the side. The bird looks strained.", "after": "the same white pelican standing on the same post, its beak shut, the pouch under it flat and empty, both eyes closed, very content, and no box anywhere.", "height": 1.5},
- "Golden prize oar": {"title": "A golden oar upright in a purple stand, almost twice as high as a grown person.", "before": "a long oar of pure shining gold, standing upright, its broad flat blade with engraved waves at the top, its round shaft set into the hole of a heavy block-shaped stand covered with purple velvet and edged with golden cord.", "after": "only the same purple velvet stand with its golden cord in the same place, knee-high, with an empty round hole in its top, and no oar.", "height": 1.8},
- "Stranded paddle wheel": {"title": "An old wooden paddle wheel wedged between two posts, twice as high as a grown person.", "before": "Two tall, thick wooden posts, one at the far end and one at the near end. A huge old paddle wheel from a barge stands upright on its rim, jammed tightly between them: a great wooden ring with thick spokes and a hub, and broad wet paddles of dark boards all around it and set close together between the spokes, so that nobody can get through.", "after": "The same two posts with the same wheel still jammed between them. Its lower half is gone, spokes, paddles and rim, so that its upper half spans the way like a round wooden arch, and under it one walks through freely, higher than a person. The removed paddles lie in a neat stack against the foot of the near post.", "height": 2.1}}},
-"q075": {"rooms": {
- "Stepped quarry": {"words": "A huge pit cut down into yellow rock, its walls going up at the back like the stairs of a giant, step above step, each higher than a house. Wooden ramps zigzag from one step to the next, thick ropes hang from cranes on the edges, and three big wooden lifts with pulleys stand against the rock on the right. Half-cut stone blocks, wedges and sledges stand on the steps, and one enormous finished stone hand lies on the left among them.", "light": "clear, soft, even daylight, warm on the yellow rock, soft shade under each step"},
- "Giant stone face": {"words": "A whole yellow cliff, higher than a castle, carved into one enormous proud face that looks straight out over the square: a high forehead with a narrow crown, half-closed eyes, a long nose, a thin, smug smile. Dozens of thin violet threads of light come out of its two eyes and run down and away to all sides. Wooden scaffolds and ladders still cling to one cheek, piles of chips lie at the chin, and a row of tall stone lamps stands before it.", "light": "soft, even daylight on yellow stone, a violet glow in the hollows of the eyes"}},
-"curios": {
- "Nose with a box": {"title": "A giant stone nose standing on the ground, a little higher than a grown person.", "before": "a giant human nose carved out of yellow stone, broken off from a statue, standing upright on its wide base, with a long straight bridge and two big dark nostrils in front. In one of the nostrils, high up, a small iron box is stuck fast, its square front with the lock looking out.", "after": "the same giant stone nose in the same place, both its nostrils round, dark and empty, with a few scratches at the edge of one.", "height": 1.3},
- "Stone eye with gold": {"title": "A giant stone eyeball, as high as a grown person's chest.", "before": "a smooth, round eyeball of white stone, as high as a person's chest, resting in a low cradle of rough yellow rock. In the middle of its front sits its iris, a thick round plate of pure shining gold with fine rays engraved in it and a small black stone as its pupil.", "after": "the same white stone eyeball in the same cradle of yellow rock, with only a wide, round, empty hole in the middle of its front where the golden plate was, a few chisel marks around the edge.", "height": 0.8},
- "Fallen stone ear": {"title": "A giant stone ear standing on its edge, twice as high as a grown person.", "before": "One giant human ear carved out of yellow stone, twice as high as a person, broken off from a colossal statue and standing upright on its edge like a wall. The round upper curve is at its far end, the thick lobe at its near end, its big carved folds and its shallow, closed ear hole in the middle, solid stone from end to end.", "after": "The same giant stone ear standing on the same line, its curve at the far end and its lobe at the near end. A hole as big as a door has been broken through its middle down to the ground, and one looks straight through it. The broken lumps of yellow stone lie close against its foot beside the lobe.", "height": 2.0}}},
-"q076": {"rooms": {
- "Broken silk dome": {"words": "The inside of a gigantic round building whose dome has broken open like an eggshell, with the open sky above its wide jagged hole. From its edges enormous lengths of purple silk sweep down and run together at one point in the middle of the back, like the petals of a flower hanging upside down, with thin violet threads of light between them. Below, where they meet, stands a round marble dais with one golden ring on it. Cracked white columns circle the hall, ivy climbing up them.", "light": "soft daylight from the broken dome, coloured violet by the silk, cool shade between the columns"}},
-"curios": {
- "Box on a column": {"title": "A broken marble column, twice as high as a grown person.", "before": "a round, fluted white marble column on a square base, twice as high as a person, broken off jagged at its top, with a little ivy around its foot. A small locked wooden box with iron bands stands up there on the broken top, far out of reach.", "after": "the same broken marble column on the same base with the same ivy, nothing standing on its jagged top.", "height": 2.2},
- "Silk ribbons with a seal": {"title": "A stone archway closed by purple ribbons, twice as high as a grown person.", "before": "Two old white stone posts, one at the far end and one at the near end, joined at the top by a round stone arch. Broad, shining purple silk ribbons are stretched across the whole opening from side to side, crossing each other like a tight lattice without a gap wide enough for a person. Where they all cross, in the middle, sits a round seal of glowing purple wax as big as a plate, with an eye pressed into it.", "after": "The same two posts with the same arch. All the ribbons are loose and hang straight down in two bunches, one along the far post and one along the near post, and the whole opening between is free. The wax seal lies at the foot of the near post, dark, without any glow, broken in two.", "height": 2.0}}},
-"q077": {"rooms": {
- "Identical houses": {"words": "A spotless street of small, narrow houses standing wall to wall across the whole picture, in pink, pale yellow and sky blue, again and again in the same order. Each has exactly the same white door with a brass knocker, the same two windows with lace curtains, the same red flower box, the same green bench and the same round clipped little tree beside it. Their pointed roofs make one even row of teeth, and thin brass pipes run up every chimney.", "light": "soft, mild, even daylight, hardly any shade"},
- "Smile machine cellar": {"words": "A huge vaulted cellar filled at the back by a brass machine as big as a castle: a round belly with a wide row of polished white keys that looks like a grinning mouth, two great round glass windows above it like eyes, and towers of boilers, wheels and pistons at both sides. Dozens of brass pipes rise from its top and spread over the whole vault, thin violet threads of light running up inside them through little glass pieces. Levers and dials stand along its foot.", "light": "violet light from the glass windows and pipes, warm gleams on brass, dark brick corners"}},
-"curios": {
- "Biting letterbox": {"title": "A red letterbox on a post, as high as a grown person.", "before": "a round-topped red metal letterbox on a black iron post with a round foot. Its slot is a wide mouth with two rows of pointed white teeth, and it bites down hard on a small locked wooden box, half in its mouth and half sticking out, like a dog with a bone.", "after": "the same red letterbox on the same post, its lower jaw dropped down, its toothy mouth hanging wide open, dark and empty.", "height": 1.1},
- "Man with a false smile": {"title": "A wolfkin man in a flowery apron.", "before": "a grown wolfkin man with a man's face, brown wolf ears, brown hair and a short beard, a bushy tail behind him, in a white shirt and a pink apron with a pattern of flowers. He holds a flat painted wooden mouth, a wide red smile with white teeth, on a little stick in front of his own mouth. Above it his eyes are wide, wet and worried.", "after": "the same man with the same face, ears, beard and flowery apron, standing with his fists on his hips and grinning broadly with his own real teeth, his eyes happy, the painted wooden smile lying broken in two at his feet."},
- "Smile inspector": {"people": "1", "title": "A white gate with a big man before it, one and a half times as high as a grown person.", "before": "Two white wooden posts, one at the far end and one at the near end, with a high white picket gate shut between them that closes the whole way. In front of its middle stands a big, broad, grown dragonkin man with a dragon's face, green scales and two dark horns, in a neat white uniform with golden buttons and a silver collar, smiling a perfect, stiff smile and pointing with one finger at his shining teeth.", "after": "The same two white posts, the picket gate swung wide open and folded back against the far post, the whole way free. The same dragonkin man with the same scales, white uniform and silver collar stands beside the near post, upright, one hand at his brow in a salute, smiling the same empty smile.", "height": 1.55}}},
-"q078": {"rooms": {
- "Purple staircase hall": {"words": "The high entrance hall of a rich mansion. Two wide marble staircases sweep up in great curves from the left and from the right and meet at a gallery in the middle, a deep purple carpet flowing down each of them. Golden lamps shaped like open flowers stand on every second step, and tall portraits in golden frames, all in shadow, hang between white columns. Under the gallery, between the stairs, is a black double door with golden handles, and two big purple vases stand beside it.", "light": "warm golden light from the rows of lamps along both stairs, violet shade under the gallery"},
- "Crystal chandelier hall": {"words": "A round white hall under a high dome, with one gigantic chandelier of purple crystal hanging in the middle on a chain as thick as a tree. It is as big as a ship, tier below tier of long pointed crystals, glowing from inside. Thin violet threads of light run out from it in all directions and through eight tall open doors around the wall. Between the doors stand golden columns and tall mirrors in which the crystals repeat, and the dome above is painted with golden stars.", "light": "violet light from the great chandelier, sparkling in the mirrors, soft shade in the doorways"}},
-"curios": {
- "Hollow bust": {"title": "A marble bust on a pillar, one and a half times as high as a grown person.", "before": "a white marble bust of a proud man with a pointed beard and a high collar, his nose in the air, only head, shoulders and chest, on top of a square grey stone pillar. A long crack runs down the middle of his broad chest, open by a finger's width, and inside the dark hollow behind it one sees the front of a small locked box.", "after": "the same marble bust on the same pillar, its chest swung open like the two doors of a little cupboard, and nothing inside but an empty dark hollow.", "height": 1.6},
- "Humming tuning fork": {"title": "A giant tuning fork upright in a wooden block, a little higher than a grown person.", "before": "a tuning fork as tall as a person, two straight parallel prongs joined at the bottom into one short stem, all of white, softly glowing silver, stuck upright by its stem in a heavy square block of dark wood. Fine white rings of light spread around the tips of its two prongs, as if the metal trembles.", "after": "only the same heavy block of dark wood in the same place, knee-high, with a deep round hole in the middle of its top, and no tuning fork.", "height": 1.3},
- "Footmen at the door": {"people": "1", "title": "A double door in its frame with two footmen before it, almost twice as high as a grown person.", "before": "A tall white and golden double door, shut, in a heavy golden frame with one post at the far end and one post at the near end. Two tall, grown men with powdered white hair, purple tailcoats, white stockings and silver collars stand before it, their backs and flat hands pressed against its two wings to keep it shut, their eyes blank, facing the heroes.", "after": "The same golden frame, both wings of the door swung wide open and folded back, the whole way between the posts free. The same two footmen with the same hair, purple tailcoats and silver collars stand beside it, one in front of the far post and one in front of the near post, each in a deep bow with one arm held out.", "height": 1.8}}},
-"q079": {"rooms": {
- "Spiral hill path": {"words": "One big, round, perfectly smooth green hill in the middle of a windy meadow. A white gravel path winds up it in a spiral, round and round in even rings, so that the hill looks like a giant green and white snail shell. On its top stands a small round white temple with slim columns and a purple dome. Low white stones carved with curls stand along the foot of the hill, long grass bends in waves, and more soft hills lie behind.", "light": "soft, clear, even daylight, gentle shade on one side of the hill"},
- "Great eye dome": {"words": "The inside of a huge round temple whose whole dome is painted as one enormous eye: a deep purple iris with fine golden rays around a round black pupil at its top, the white of the eye coming down the walls. Below it, at the back, an upright round disc as big as a mill wheel stands in a golden frame, painted with a black and white spiral. Tall slim white columns ring the hall, with long purple curtains and hanging silver pendulums between them.", "light": "soft violet lamplight from below, the great painted eye shimmering, the columns in cool shade"}},
-"curios": {
- "Spinning wheel with a box": {"title": "A black and white spiral wheel on a stand, a little higher than a grown person.", "before": "a flat round wooden wheel as high as a person, painted with one black and white spiral and with open slots between broad spokes near its rim, fixed on an axle between the two legs of a sturdy wooden stand. It spins fast, thin white lines of speed around its rim. In its middle a small locked treasure chest hangs fixed on an iron hook.", "after": "the same spiral wheel on the same stand, standing completely still, without lines of speed, an empty iron hook in its middle and no treasure chest.", "height": 1.3},
- "Giant spiral shell": {"title": "A giant sea shell as high as a grown person.", "before": "a giant spiral sea shell, round like a snail's, standing upright on its broad opening, as high as a person, made of clear, glittering purple crystal, ring around ring, with a warm violet light glowing from inside through all its walls.", "after": "the small dull middle of the same shell in the same place, a low, twisted, knee-high core of plain grey stone with rough broken edges where the rings were, without any glow and without any crystal.", "height": 1.0},
- "Round spiral door": {"title": "A round stone door in a heavy stone frame, twice as high as a grown person.", "before": "A heavy square frame of grey stone, with one thick post at its far end, one thick post at its near end and a stone beam across their tops. A round stone disc as high as two people, thick like a millstone, stands upright between the posts and closes the whole way. One deep spiral is carved into it, winding from its rim to its middle.", "after": "The same stone frame with the same two posts and the same beam. The round stone disc with its spiral has rolled aside and leans upright against the outer side of the near post, and the whole way between the posts is free and open.", "height": 2.0}}},
-"q080": {"rooms": {
- "Rope loft": {"words": "A wooden gallery high above a theatre stage. Hundreds of ropes run straight up and down behind it like the strings of a giant harp, each tied to a wooden peg on one long rail, with fat grey sandbags hanging at different heights between them. Great rolled-up painted skies, blue with white clouds, black with golden stars, hang on long wooden poles above, and huge wooden pulleys turn under the dark roof beams. A coil of rope and a tall ladder stand at the back.", "light": "warm, dim lantern light on the ropes, the high roof in brown darkness"},
- "Hall of threads": {"words": "An endless dark hall without walls. Thousands of thin threads of violet and white light come straight down out of the darkness like a still rain, thicker and thicker towards the middle of the back, where they make one shining curtain. Far above, half lost in the dark, hang the giant wooden crosses they are tied to, the handles of puppets, each as big as a ship. A few empty life-size wooden puppets hang among the threads, their heads down, with painted faces.", "light": "cool violet and white light from the threads, mirrored faintly, black darkness between them"}},
-"curios": {
- "Magician's cup trick": {"title": "A magician's table with three big golden cups, as high as a grown person's chest.", "before": "a small round table with a purple cloth that has silver stars and golden fringes and hangs down to the ground. On it stand three big golden cups upside down, sliding around each other by themselves, with curved white lines of speed behind them. One of them is tipped up a little, and the corner of a small locked box looks out under its rim.", "after": "the same table with the same starry purple cloth, the three golden cups lying still on their sides on it, their dark empty openings showing, and no box.", "height": 0.85},
- "Puppet master": {"title": "A thin man in a purple tailcoat on a stool.", "before": "a thin grown man with slick black hair and a long, waxed, curled black moustache, in a purple tailcoat, a white shirt and striped trousers, sitting on a round wooden stool with a sly smile. He holds a wooden puppet cross up in both hands, and thin threads of violet light hang down from it to the ground.", "after": "the same man with the same face, moustache and purple tailcoat, sitting on the same stool with a furious look, wound around and around from his shoulders to his knees with his own threads of violet light, both wrists tied fast to the wooden cross in front of his chest."},
- "Painted brick wall": {"title": "A high stage wall of painted boards, almost twice as high as a grown person.", "before": "A high, flat stage wall made of thin wooden boards in one long piece from its far end to its near end, the whole front painted with red bricks and grey mortar, a painted lamp and a painted crack. One sees that it is a sham: the edge of the thin boards, the nails, and the slanting wooden props with sandbags that hold it up at its far end and at its near end. It has no door.", "after": "The same painted brick wall on the same props. In its middle there is now a doorway, higher than a person, cut from the ground up, its board door, painted with the same bricks, swung wide open on hinges towards the near end, and one looks straight through.", "height": 1.85}}}
+ "q071": {
+  "rooms": {
+   "Potting shed": {
+    "words": "The inside of a long, low wooden shed. A row of identical green aprons hangs on pegs along the middle of the back wall, all at the same height. Shelves above and beside them are packed with red clay flowerpots, seedlings and glass jars of seeds, rakes, spades and watering cans hang in neat rows, and a heavy potting table with heaps of black soil and young purple roses stands under a wide, dusty window with small panes.",
+    "light": "mild daylight through the dusty window, warm brown shade under the low roof"
+   },
+   "Rose throne": {
+    "words": "One gigantic rose tree, as high as a tower, stands in the middle of a garden, its trunk made of many thick stems twisted together, its crown one huge cloud of purple roses. Its roots rise out of the ground and are grown into a high-backed throne with thorny armrests. Dozens of thin violet threads of light run from its branches in long curves out to all sides. Clipped hedges and white stone vases frame it.",
+    "light": "soft, even daylight, a faint violet shine from the threads"
+   }
+  },
+  "curios": {
+   "Thrall watering a box": {
+    "title": "A gardener in a green apron watering what stands before him.",
+    "before": "a grown man with short blond hair and a plain, tired face, in a green gardener's apron over a white shirt, a smooth silver collar around his neck, his eyes blank and pale, with an empty smile. He bends forward and pours water from a tin watering can over a small locked treasure chest on the ground before him, as if it were a flower.",
+    "after": "the same man with the same face, clothes, silver collar and empty smile, in the same pose with the same watering can, now watering a big red flower in a clay pot on the ground before him. There is no treasure chest."
+   },
+   "Flower baskets": {
+    "title": "A wooden stand with three rows of baskets, a little higher than a grown person.",
+    "before": "a wooden market stand with three slanting shelves, one above the other, on four sturdy legs. Round wicker baskets stand close together on every shelf, some heaped with ripe red strawberries, the others with bunches of fresh purple roses.",
+    "after": "the same wooden stand in the same place, its three shelves bare, without a single basket, only a few purple rose petals lying on the boards.",
+    "height": 1.15
+   },
+   "Gate full of roses": {
+    "title": "An iron double gate overgrown with roses, almost twice as high as a grown person.",
+    "before": "Two square pale stone posts with stone vases on top, one at the far end and one at the near end, and between them a high double gate of black iron bars, shut. Thick green rose stems with long thorns are woven through all its bars and around both posts, covered with big purple roses, so dense that the gate is one single thorny hedge.",
+    "after": "The same two stone posts with the same vases. Both wings of the iron gate stand wide open, each folded back against its own post, with short cut rose stems and a few purple roses still hanging from the bars. The whole way between the posts is free.",
+    "height": 1.9
+   }
+  }
+ },
+ "q072": {
+  "rooms": {
+   "Snowy bath road": {
+    "words": "A mountain slope deep in snow, with a wide road climbing away up it in one long curve between drifts as high as houses. White marble pillars stand along both sides of the road in pairs, each carrying a wide bowl with a purple flame. High above, at the end of the curve, a big white marble dome with thin columns sits on a cliff, steam rising from it, and behind it stand sharp blue and white peaks.",
+    "light": "soft, even, cool daylight on the snow, small purple glows around the fire bowls"
+   },
+   "Cloud terrace baths": {
+    "words": "White marble baths high in the mountains. Round pools of steaming turquoise water rise one above the other at the back like a great staircase of bowls, thin sheets of water falling from each into the next. Slim white columns with purple silk between them stand around the highest one, and marble statues of swans sit on the rims. Behind the pools stretches a wide white sea of clouds, with snowy peaks standing out of it like islands.",
+    "light": "clear, soft, even mountain daylight, pearly shade in the steam"
+   }
+  },
+  "curios": {
+   "Bathing snow monkey": {
+    "title": "A white monkey in a steaming wooden tub, as high as a grown person's chest.",
+    "before": "a round wooden bath tub with two iron hoops, full of steaming water, and in it, up to its chest, a big white long-haired monkey with a red face. With both hands it holds a small locked wooden box firmly on top of its wet head, looking very pleased with itself.",
+    "after": "the same white monkey with the same red face in the same steaming tub, leaning back with closed eyes and a blissful look, both arms hanging over the rim, nothing on its head and no box anywhere.",
+    "height": 0.9
+   },
+   "Purple salt chimney": {
+    "title": "A chimney of rock as high as a grown person.",
+    "before": "a narrow, upright chimney of rough rock, as high as a person, with a hole at its top out of which a small white cloud of steam rises. It is covered from its foot to its rim with thick shining purple salt crystals, pointed and many-sided, like a coat of jewels.",
+    "after": "the same chimney of rock in the same place, now a bare, rough, grey stump with pale scars all over it, no crystal and no steam.",
+    "height": 1.1
+   },
+   "Bronze wheel door": {
+    "title": "A round-topped bronze door in a marble frame, almost twice as high as a grown person.",
+    "before": "Two thick white marble posts, one at the far end and one at the near end, joined at the top by a round marble arch. The heavy bronze door between them is shut, green at its edges and set with big rivets. Three bronze wheels with spokes, like the wheels of a boiler, sit one above the other on its middle, joined by thick bolts that reach into the marble on both sides.",
+    "after": "The same two marble posts with the same round arch. The bronze door with its three wheels stands wide open, swung back on its hinges against the far post, its bolts drawn in, and the gateway between the posts stands empty and open.",
+    "height": 1.85
+   }
+  }
+ },
+ "q073": {
+  "rooms": {
+   "Bookcase stairs": {
+    "words": "The foot of a narrow winding stair in a dungeon. The stone steps come down in a tight curl around a thick pillar in the middle of the back wall, a deep purple carpet with golden edges running over them like a stream. At their top one sees the back of a wooden bookcase, standing ajar as a secret door. Below, purple velvet covers half the rough grey walls, and golden wall lamps burn at both sides.",
+    "light": "warm, low light from the golden wall lamps, a thin strip of light from the secret door above"
+   },
+   "Throne of chains": {
+    "words": "A wide underground hall hung from its ceiling to its floor with heavy folds of purple velvet. On three black steps at the back stands a high, narrow black throne with a pointed back, and from every side, dozens of long silver chains run together at it, stretched like the threads of a web, thin violet light sliding along them. Tall silver candle stands burn beside the steps, and big silver mirrors gleam between the curtains.",
+    "light": "low candlelight, violet gleams along the silver chains, deep shade in the folds of velvet"
+   }
+  },
+  "curios": {
+   "Knotted velvet curtain": {
+    "title": "A purple velvet curtain on a golden stand, one and a half times as high as a grown person.",
+    "before": "a golden stand made of two upright poles on round feet and a rod across their tops, with a heavy purple velvet curtain hanging from the rod by golden rings. The curtain is twisted together and tied into one enormous knot in its middle, as thick as a barrel, and one corner of a small locked box looks out of the folds of the knot.",
+    "after": "the same purple curtain on the same golden stand, hanging straight down again from all its rings, flat and full of creases, with no knot and no box.",
+    "height": 1.6
+   },
+   "Diamond collar": {
+    "title": "A collar on a black velvet bust, knee-high to a grown person.",
+    "before": "a bust of black velvet, only a smooth neck and shoulders without a head, on a small round golden foot. Around its neck lies a broad collar of big cut diamonds, three rows of them, sparkling with small points of red, green, blue and yellow light.",
+    "after": "the same black velvet bust on the same golden foot, its neck and shoulders completely bare, only a faint pressed line in the velvet where the collar lay.",
+    "height": 0.5
+   },
+   "Gate with a winch": {
+    "title": "A heavy iron grate between two stone posts, twice as high as a grown person.",
+    "before": "Two high, thick, square grey stone posts, one at the far end and one at the near end, with a strong stone beam across their tops. A heavy grate of thick black iron bars with spikes along its lower edge is let down between them, its spikes standing on the ground, so that nobody can pass. A big rusty winch with a crank sits on the front of the near post, and its chain runs up over the beam to the grate.",
+    "after": "The same two posts with the same beam and the same rusty winch, its chain wound up tightly. The iron grate is pulled up high and hangs close under the beam, only its lower half with the spikes still showing, and below it the way between the posts is free, higher than a person.",
+    "height": 2.1
+   }
+  }
+ },
+ "q074": {
+  "rooms": {
+   "River landing": {
+    "words": "A long golden barge lies in a wide, calm green river behind a broad stone landing, filling the middle of the picture from side to side: a high curled bow like a swan's neck, a purple silk roof on thin golden posts, a row of raised golden oars. Thick golden mooring posts stand in front of it, tall flagpoles with long purple flags at both sides, and on the far bank lie willows, reeds and low green hills.",
+    "light": "soft, clear, even daylight, golden gleams on the barge and the water"
+   },
+   "Master's barge": {
+    "words": "The deck of a gigantic golden barge, built like a floating palace. Behind a broad open deck its five upper decks rise one above the other in the middle, with rows of round arches, purple curtains and carved golden railings, two slim towers standing at their sides. From the tops of the towers thin violet threads of light run out in long curves to many smaller golden barges, which lie far off on the wide river behind.",
+    "light": "soft, even daylight on polished gold, faint violet along the threads of light"
+   }
+  },
+  "curios": {
+   "Pelican with a box": {
+    "title": "A huge white pelican on a wooden post, one and a half times as high as a grown person.",
+    "before": "a thick wooden mooring post, waist-high, with a huge white pelican standing on its top on two broad orange feet. The long orange beak is shut over a small iron box, which is stuck in its pouch and stretches the skin into the square shape of the box, one iron corner poking out at the side. The bird looks strained.",
+    "after": "the same white pelican standing on the same post, its beak shut, the pouch under it flat and empty, both eyes closed, very content, and no box anywhere.",
+    "height": 1.5
+   },
+   "Golden prize oar": {
+    "title": "A golden oar upright in a purple stand, almost twice as high as a grown person.",
+    "before": "a long oar of pure shining gold, standing upright, its broad flat blade with engraved waves at the top, its round shaft set into the hole of a heavy block-shaped stand covered with purple velvet and edged with golden cord.",
+    "after": "only the same purple velvet stand with its golden cord in the same place, knee-high, with an empty round hole in its top, and no oar.",
+    "height": 1.8
+   },
+   "Stranded paddle wheel": {
+    "title": "An old wooden paddle wheel wedged between two posts, twice as high as a grown person.",
+    "before": "Two tall, thick wooden posts, one at the far end and one at the near end. A huge old paddle wheel from a barge stands upright on its rim, jammed tightly between them: a great wooden ring with thick spokes and a hub, and broad wet paddles of dark boards all around it and set close together between the spokes, so that nobody can get through.",
+    "after": "The same two posts with the same wheel still jammed between them. Its lower half is gone, spokes, paddles and rim, so that its upper half spans the way like a round wooden arch, and under it one walks through freely, higher than a person. The removed paddles lie in a neat stack against the foot of the near post.",
+    "height": 2.1
+   }
+  }
+ },
+ "q075": {
+  "rooms": {
+   "Stepped quarry": {
+    "words": "A huge pit cut down into yellow rock, its walls going up at the back like the stairs of a giant, step above step, each higher than a house. Wooden ramps zigzag from one step to the next, thick ropes hang from cranes on the edges, and three big wooden lifts with pulleys stand against the rock. Half-cut stone blocks, wedges and sledges stand on the steps, and one enormous finished stone hand lies on the left among them.",
+    "light": "clear, soft, even daylight, warm on the yellow rock, soft shade under each step"
+   },
+   "Giant stone face": {
+    "words": "A whole yellow cliff, higher than a castle, carved into one enormous proud face that looks straight out over the square: a high forehead with a narrow crown, half-closed eyes, a long nose, a thin, smug smile. Dozens of thin violet threads of light come out of its two eyes and run down and away to all sides. Wooden scaffolds and ladders still cling to one cheek, and a row of tall stone lamps stands before it.",
+    "light": "soft, even daylight on yellow stone, a violet glow in the hollows of the eyes"
+   }
+  },
+  "curios": {
+   "Nose with a box": {
+    "title": "A giant stone nose standing on the ground, a little higher than a grown person.",
+    "before": "a giant human nose carved out of yellow stone, broken off from a statue, standing upright on its wide base, with a long straight bridge and two big dark nostrils in front. In one of the nostrils, high up, a small iron box is stuck fast, its square front with the lock looking out.",
+    "after": "the same giant stone nose in the same place, both its nostrils round, dark and empty, with a few scratches at the edge of one.",
+    "height": 1.3
+   },
+   "Stone eye with gold": {
+    "title": "A giant stone eyeball, as high as a grown person's chest.",
+    "before": "a smooth, round eyeball of white stone, as high as a person's chest, resting in a low cradle of rough yellow rock. In the middle of its front sits its iris, a thick round plate of pure shining gold with fine rays engraved in it and a small black stone as its pupil.",
+    "after": "the same white stone eyeball in the same cradle of yellow rock, with only a wide, round, empty hole in the middle of its front where the golden plate was, a few chisel marks around the edge.",
+    "height": 0.8
+   },
+   "Fallen stone ear": {
+    "title": "A giant stone ear standing on its edge, twice as high as a grown person.",
+    "before": "One giant human ear carved out of yellow stone, twice as high as a person, broken off from a colossal statue and standing upright on its edge like a wall. The round upper curve is at its far end, the thick lobe at its near end, its big carved folds and its shallow, closed ear hole in the middle, solid stone from end to end.",
+    "after": "The same giant stone ear standing on the same line, its curve at the far end and its lobe at the near end. A hole as big as a door has been broken through its middle down to the ground, and one looks straight through it. The broken lumps of yellow stone lie close against its foot beside the lobe.",
+    "height": 2.0
+   }
+  }
+ },
+ "q076": {
+  "rooms": {
+   "Broken silk dome": {
+    "words": "The inside of a gigantic round building whose dome has broken open like an eggshell, with the open sky above its wide jagged hole. From its edges enormous lengths of purple silk sweep down and run together at one point in the middle of the back, like the petals of a flower hanging upside down, thin violet threads of light between them. Below, where they meet, stands a round marble dais. Cracked white columns circle the hall.",
+    "light": "soft daylight from the broken dome, coloured violet by the silk, cool shade between the columns"
+   }
+  },
+  "curios": {
+   "Box on a column": {
+    "title": "A broken marble column, twice as high as a grown person.",
+    "before": "a round, fluted white marble column on a square base, twice as high as a person, broken off jagged at its top, with a little ivy around its foot. A small locked wooden box with iron bands stands up there on the broken top, far out of reach.",
+    "after": "the same broken marble column on the same base with the same ivy, nothing standing on its jagged top.",
+    "height": 2.2
+   },
+   "Silk ribbons with a seal": {
+    "title": "A stone archway closed by purple ribbons, twice as high as a grown person.",
+    "before": "Two old white stone posts, one at the far end and one at the near end, joined at the top by a round stone arch. Broad, shining purple silk ribbons are stretched across the whole opening from side to side, crossing each other like a tight lattice without a gap wide enough for a person. Where they all cross, in the middle, sits a round seal of glowing purple wax as big as a plate, with an eye pressed into it.",
+    "after": "The same two posts with the same arch. All the ribbons are loose and hang straight down in two bunches, one along the far post and one along the near post, and the whole opening between is free. The wax seal lies at the foot of the near post, dark, without any glow, broken in two.",
+    "height": 2.0
+   }
+  }
+ },
+ "q077": {
+  "rooms": {
+   "Identical houses": {
+    "words": "A spotless street of small, narrow houses standing wall to wall across the whole picture, in pink, pale yellow and sky blue. Each has exactly the same white door with a brass knocker, the same two windows with lace curtains, the same red flower box, the same green bench and the same round clipped little tree beside it. Their pointed roofs make one even row of teeth, and thin brass pipes run up every chimney.",
+    "light": "soft, mild, even daylight, hardly any shade"
+   },
+   "Smile machine cellar": {
+    "words": "A huge vaulted cellar filled at the back by a brass machine as big as a castle: a round belly with a wide row of polished white keys that looks like a grinning mouth, two great round glass windows above it like eyes, and towers of boilers, wheels and pistons at both sides. Dozens of brass pipes rise from its top and spread over the whole vault, thin violet threads of light running up inside them.",
+    "light": "violet light from the glass windows and pipes, warm gleams on brass, dark brick corners"
+   }
+  },
+  "curios": {
+   "Biting letterbox": {
+    "title": "A red letterbox on a post, as high as a grown person.",
+    "before": "a round-topped red metal letterbox on a black iron post with a round foot. Its slot is a wide mouth with two rows of pointed white teeth, and it bites down hard on a small locked wooden box, half in its mouth and half sticking out, like a dog with a bone.",
+    "after": "the same red letterbox on the same post, its lower jaw dropped down, its toothy mouth hanging wide open, dark and empty.",
+    "height": 1.1
+   },
+   "Man with a false smile": {
+    "title": "A wolfkin man in a flowery apron.",
+    "before": "a grown furry wolfkin man with a wolf's head and snout, brown fur all over and a bushy tail, in a white shirt and a pink apron with a pattern of flowers. He holds a flat painted wooden mouth, a wide red smile with white teeth, on a little stick in front of his own snout. Above it his eyes are wide, wet and worried.",
+    "after": "the same man with the same wolf's face, brown fur and flowery apron, standing with his fists on his hips and grinning broadly with his own real teeth, his eyes happy, the painted wooden smile lying broken in two at his feet."
+   },
+   "Smile inspector": {
+    "people": "1",
+    "title": "A white gate with a big man before it, one and a half times as high as a grown person.",
+    "before": "Two white wooden posts, one at the far end and one at the near end, with a high white picket gate shut between them that closes the whole way. In front of its middle stands a big, broad, grown dragonkin man with a dragon's face, green scales and two dark horns, in a neat white uniform with golden buttons and a silver collar, smiling a perfect, stiff smile and pointing with one finger at his shining teeth.",
+    "after": "The same two white posts, the picket gate swung wide open and folded back against the far post, the whole way free. The same dragonkin man with the same scales, white uniform and silver collar stands beside the near post, upright, one hand at his brow in a salute, smiling the same empty smile.",
+    "height": 1.55
+   }
+  }
+ },
+ "q078": {
+  "rooms": {
+   "Purple staircase hall": {
+    "words": "The high entrance hall of a rich mansion. Two wide marble staircases sweep up in great curves from the left and from the right and meet at a gallery in the middle, a deep purple carpet flowing down each of them. Golden lamps shaped like open flowers stand on every second step, and tall portraits in golden frames, all in shadow, hang between white columns. Under the gallery, between the stairs, is a black double door with golden handles.",
+    "light": "warm golden light from the rows of lamps along both stairs, violet shade under the gallery"
+   },
+   "Crystal chandelier hall": {
+    "words": "A round white hall under a high dome, with one gigantic chandelier of purple crystal hanging in the middle on a chain as thick as a tree. It is as big as a ship, tier below tier of long pointed crystals, glowing from inside. Thin violet threads of light run out from it in all directions and through eight tall open doors around the wall. Between the doors stand golden columns and tall mirrors in which the crystals repeat.",
+    "light": "violet light from the great chandelier, sparkling in the mirrors, soft shade in the doorways"
+   }
+  },
+  "curios": {
+   "Hollow bust": {
+    "title": "A marble bust on a pillar, one and a half times as high as a grown person.",
+    "before": "a white marble bust of a proud man with a pointed beard and a high collar, his nose in the air, only head, shoulders and chest, on top of a square grey stone pillar. A long crack runs down the middle of his broad chest, open by a finger's width, and inside the dark hollow behind it one sees the front of a small locked box.",
+    "after": "the same marble bust on the same pillar, its chest swung open like the two doors of a little cupboard, and nothing inside but an empty dark hollow.",
+    "height": 1.6
+   },
+   "Humming tuning fork": {
+    "title": "A giant tuning fork upright in a wooden block, a little higher than a grown person.",
+    "before": "a tuning fork as tall as a person, two straight parallel prongs joined at the bottom into one short stem, all of white, softly glowing silver, stuck upright by its stem in a heavy square block of dark wood. Fine white rings of light spread around the tips of its two prongs, as if the metal trembles.",
+    "after": "only the same heavy block of dark wood in the same place, knee-high, with a deep round hole in the middle of its top, and no tuning fork.",
+    "height": 1.3
+   },
+   "Footmen at the door": {
+    "people": "1",
+    "title": "A double door in its frame with two footmen before it, almost twice as high as a grown person.",
+    "before": "A tall white and golden double door, shut, in a heavy golden frame with one post at the far end and one post at the near end. Two tall, grown men with powdered white hair, purple tailcoats, white stockings and silver collars stand before it, their backs and flat hands pressed against its two wings to keep it shut, their eyes blank, facing the heroes.",
+    "after": "The same golden frame, both wings of the door swung wide open and folded back, and one looks straight through between the posts. The same two footmen with the same hair, purple tailcoats and silver collars stand beside it, one in front of the far post and one in front of the near post, each in a deep bow with one arm held out.",
+    "height": 1.8
+   }
+  }
+ },
+ "q079": {
+  "rooms": {
+   "Spiral hill path": {
+    "words": "One big, round, perfectly smooth green hill in the middle of a windy meadow. A white gravel path winds up it in a spiral, round and round in even rings, so that the hill looks like a giant green and white snail shell. On its top stands a small round white temple with slim columns and a purple dome. Low white stones carved with curls stand along its foot, and long grass bends in waves.",
+    "light": "soft, clear, even daylight, gentle shade on one side of the hill"
+   },
+   "Great eye dome": {
+    "words": "The inside of a huge round temple whose whole dome is painted as one enormous eye: a deep purple iris with fine golden rays around a round black pupil, the white of the eye coming down the walls. Below it, at the back, an upright round disc as big as a mill wheel stands in a golden frame, painted with a black and white spiral. Tall slim white columns ring the hall, with long purple curtains between them.",
+    "light": "soft violet lamplight from below, the great painted eye shimmering, the columns in cool shade"
+   }
+  },
+  "curios": {
+   "Spinning wheel with a box": {
+    "title": "A black and white spiral wheel on a stand, a little higher than a grown person.",
+    "before": "a flat round wooden wheel as high as a person, painted with one black and white spiral and with open slots between broad spokes near its rim, fixed on an axle between the two legs of a sturdy wooden stand. It spins fast, thin white lines of speed around its rim. In its middle a small locked treasure chest hangs fixed on an iron hook.",
+    "after": "the same spiral wheel on the same stand, standing completely still, without lines of speed, an empty iron hook in its middle and no treasure chest.",
+    "height": 1.3
+   },
+   "Giant spiral shell": {
+    "title": "A giant sea shell as high as a grown person.",
+    "before": "a giant spiral sea shell, round like a snail's, standing upright on its broad opening, as high as a person, made of clear, glittering purple crystal, ring around ring, with a warm violet light glowing from inside through all its walls.",
+    "after": "the small dull middle of the same shell in the same place, a low, twisted, knee-high core of plain grey stone with rough broken edges where the rings were, without any glow and without any crystal.",
+    "height": 1.0
+   },
+   "Round spiral door": {
+    "title": "A round stone door in a heavy stone frame, twice as high as a grown person.",
+    "before": "A heavy square frame of grey stone, with one thick post at its far end, one thick post at its near end and a stone beam across their tops. A round stone disc as high as two people, thick like a millstone, stands upright between the posts and closes the whole way. One deep spiral is carved into it, winding from its rim to its middle.",
+    "after": "The same stone frame with the same two posts and the same beam. The round stone disc with its spiral has rolled aside and leans upright against the outer side of the near post, and nothing bars the gap between the posts any more and open.",
+    "height": 2.0
+   }
+  }
+ },
+ "q080": {
+  "rooms": {
+   "Rope loft": {
+    "words": "A wooden gallery high above a theatre stage. Hundreds of ropes run straight up and down behind it like the strings of a giant harp, each tied to a wooden peg on one long rail, with fat grey sandbags hanging at different heights between them. Great rolled-up painted skies, blue with white clouds, black with golden stars, hang on long wooden poles above, and huge wooden pulleys turn under the dark roof beams.",
+    "light": "warm, dim lantern light on the ropes, the high roof in brown darkness"
+   },
+   "Hall of threads": {
+    "words": "An endless dark hall without walls. Thousands of thin threads of violet and white light come straight down out of the darkness like a still rain, thicker and thicker towards the middle of the back, where they make one shining curtain. Far above, half lost in the dark, hang the giant wooden crosses they are tied to, the handles of puppets, each as big as a ship. A few empty life-size wooden puppets hang among the threads.",
+    "light": "cool violet and white light from the threads, mirrored faintly, black darkness between them"
+   }
+  },
+  "curios": {
+   "Magician's cup trick": {
+    "title": "A magician's table with three big golden cups, as high as a grown person's chest.",
+    "before": "a small round table with a purple cloth that has silver stars and golden fringes and hangs down to the ground. On it stand three big golden cups upside down, sliding around each other by themselves, with curved white lines of speed behind them. One of them is tipped up a little, and the corner of a small locked box looks out under its rim.",
+    "after": "the same table with the same starry purple cloth, the three golden cups lying still on their sides on it, their dark empty openings showing, and no box.",
+    "height": 0.85
+   },
+   "Puppet master": {
+    "title": "A thin man in a purple tailcoat on a stool.",
+    "before": "a thin grown man with slick black hair and a long, waxed, curled black moustache, in a purple tailcoat, a white shirt and striped trousers, sitting on a round wooden stool with a sly smile. He holds a wooden puppet cross up in both hands, and thin threads of violet light hang down from it to the ground.",
+    "after": "the same man with the same face, moustache and purple tailcoat, sitting on the same stool with a furious look, wound around and around from his shoulders to his knees with his own threads of violet light, both wrists tied fast to the wooden cross in front of his chest."
+   },
+   "Painted brick wall": {
+    "title": "A high stage wall of painted boards, almost twice as high as a grown person.",
+    "before": "A high, flat stage wall made of thin wooden boards in one long piece from its far end to its near end, the whole front painted with red bricks and grey mortar, a painted lamp and a painted crack. One sees that it is a sham: the edge of the thin boards, the nails, and the slanting wooden props with sandbags that hold it up at its far end and at its near end. It has no door.",
+    "after": "The same painted brick wall on the same props. In its middle there is now a doorway, higher than a person, cut from the ground up, its board door, painted with the same bricks, swung wide open on hinges towards the near end, and one looks straight through.",
+    "height": 1.85
+   }
+  }
+ }
 }

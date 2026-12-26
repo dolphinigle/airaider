@@ -37,6 +37,9 @@ rooms:
   ground: Cold grey ash
   cover: outdoors
   holds: [fight, curio]
+  picture: q355-r7
+  words: "Three huge, burnt-out heaps of black, charred beams stand on a wide, flat plain of grey ash, each as high as a tower, their beams leaning together into a point like giant tents. The middle one is nearest, the two others stand smaller further back. A last thin thread of smoke rises from each. Iron fire hooks, broken ladders and a two-wheeled cart lie half sunk in the ash around them, and a line of dead white trees closes the plain."
+  light: "flat, pale, grey daylight, black shade between the charred timbers"
 - name: "Lime burners' ovens"
   concept: "Three fat stone ovens built into a slope, with glowing mouths, and white dust over everything."
   ground: Dusty trodden stone
@@ -63,6 +66,9 @@ rooms:
   ground: Black trodden earth
   cover: outdoors
   holds: [fight, boss]
+  picture: q355-r12
+  words: "An open-air forge as big as a village square. Iron hoops as big as gates hang on chains from three high wooden cranes or lean in a row against thick posts, and one of them lies across a giant black anvil, half of it still glowing red. A long brick fire trench with leather bellows as big as carts burns behind it. Huge pincers, hammers and stacks of iron bars stand around, and an ash-grey plain with bare hills lies beyond."
+  light: "dull grey daylight, a red-orange glow from the fire trench and the hot iron"
 curios:
 - name: Chest under lime
   concept: "A money chest covered in a thick crust of hard white lime, gold coins shining through a crack."
@@ -73,6 +79,8 @@ curios:
   holds: [gold]
   rooms: [Row of yellow flags, Road of broken carts, Long open pit]
   after: "The chest stands open and empty, with white crumbs all around it."
+  picture: q355-c1-1
+  words: {title: "A money chest under a crust of white lime, knee-high to a grown person.", before: "a big, square money chest, almost wholly covered in a thick, hard, lumpy white crust of lime, like icing on a cake, so that only one iron corner and the lock can be seen. Through one wide crack in the crust at its front shine many gold coins.", after: "the same chest in the same place, free of the crust, its dark wood and iron bands to be seen, its lid open and its inside empty, with white crumbs of lime lying all around its foot."}
 - name: Box under a cart
   concept: "A broken plague cart lying on its side, a small locked box trapped under its wheel."
   kind: thing
@@ -82,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Field of wooden stakes, Black pyres]
   after: "The cart lies on its side, with nothing left under its wheel."
+  picture: q355-c1-2
+  words: {title: "A plague cart lying on its side, chest-high to a grown person.", before: "an old, black wooden two-wheeled cart lying on its side, so that its flat wooden bottom stands up like a wall and one big spoked wheel is up in the air. The other wheel lies flat below, and a small locked iron box is trapped under its rim, half of it looking out. A few rags and a small bell hang from the cart.", after: "the same black cart lying on its side in the same place in the same way, with the same rags and the bell, and nothing under the rim of its lower wheel any more."}
 - name: Paladin with a shovel
   concept: "A dusty dragonkin woman in a paladin's armour, leaning on a shovel and holding her aching back, tired of always burying the same zombies."
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [White lime hills, Black pyres, Bone pit]
   after: "The grey arms hang down limply to both sides, and there is a wide way between them."
+  picture: q355-w1
+  words: {title: "A fence of long grey arms growing out of the ground, one and a half times as high as a grown person.", before: "Dozens of very long, thin, grey zombie arms, higher than a person, grow out of one long, low bank of dark earth like the trunks of a hedge, from its far end to its near end. Their elbows cross, and their bony hands are clasped tightly into one another at every height, so that they make one closed fence without a gap.", after: "The same long, low bank of dark earth. The same grey arms have let go of each other: those of the far half hang down limply towards the far end, those of the near half towards the near end, their hands open and loose, and the wide middle between them is free, with only the low flat bank there."}

@@ -48,6 +48,9 @@ rooms:
   ground: One solid white square
   cover: outdoors
   holds: [fight, curio]
+  picture: q300-r9
+  words: "The broken end of a gigantic chessboard in the middle of a black night sky full of white and blue stars. Behind the open white floor thick square slabs of black and white marble, each as big as a house floor, have come loose and float away at different heights and tilts, smaller and smaller, until they are only dots. A fallen black stone castle tower from the game drifts among them, with splinters of marble around it. The whole sky is painted solid."
+  light: "cool, even, pale light, a soft bluish shimmer on the floating marble"
 - name: Green velvet box
   concept: The inside of a gigantic wooden box lined with green velvet, in which taken chess pieces lie like fallen towers.
   ground: Flat green velvet
@@ -63,6 +66,9 @@ rooms:
   ground: Mirror-black stone
   cover: outdoors
   holds: [fight, boss]
+  picture: q300-r12
+  words: "A court of black stone at the end of a giant chessboard. A colossal chess queen of dark polished stone stands on a high round step at the back, with a slim waist, a carved robe and a tall spiked crown in which red light burns like fire. At each side of her stands one massive black castle tower with square battlements. Rows of black stone pawns, tall as houses, stand in the dimness behind."
+  light: "deep red light from the crown on the black stone, a faint, even, cool grey light everywhere else"
 curios:
 - name: Stone chess player
   concept: A small chess table with a big heap of gold coins beside the board, a stone golem behind it waiting for somebody's move.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Broken floating squares, Green velvet box]
   after: The pawn's round head lies at its foot, and its hollow neck is empty.
+  picture: q300-c1-1
+  words: {title: "A white stone chess pawn with a crooked head, a little higher than a grown person.", before: "a giant chess pawn of smooth white stone, a little higher than a person, with a wide round foot, a slim body and a round ball as its head. The ball sits crooked, tipped far to one side, and in the open, hollow neck below it one sees the corner and the lock of a small iron box.", after: "the same white stone pawn in the same place without its head, the open top of its hollow neck dark and empty, the round white ball lying on the ground against its foot, and no box."}
 - name: Horse-headed knight
   concept: A tired lady knight in shining armour, a wooden horse's head over her own, standing on a round chess base and waving for help.
   kind: person
@@ -120,6 +128,8 @@ curios:
   holds: [goods]
   rooms: [Row of white pawns, Broken floating squares]
   after: The handcart is empty except for black and white splashes.
+  picture: q300-c1-2
+  words: {title: "A handcart full of paint pots and long brushes, as high as a grown person with the brushes.", before: "a flat wooden handcart with two wheels and a wooden prop, so that it stands level. It is packed full of round tin pots, half of them with shining black paint and half with white paint, their rims dripping, and four long wide brushes stand upright among them, two with black bristles and two with white.", after: "the same wooden handcart in the same place, its flat top empty, without one pot or brush, with only splashes, rings and drips of black and white paint on its boards."}
 - name: Pawn with golden crown
   concept: A little stone pawn with a proud face, as high as a person's chest, wearing a golden crown that is far too big.
   kind: person
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Black and white camp, "Stone bishop's chapel", Broken floating squares]
   after: The middle pawn stands in front of the row, and behind it there is a gap wide enough to walk through.
+  picture: q300-w1
+  words: {title: "A row of five black stone chess pawns, a little higher than a grown person.", before: "Five giant chess pawns of polished black stone, each a little higher than a person, with wide round feet, slim bodies and round balls as heads, standing upright in one straight row from the far end to the near end, so close that their feet and shoulders touch and nobody can slip between them. Each has a pair of small, stern, red glowing eyes in its round head, looking at the heroes.", after: "Four of the same black pawns still stand in the row, two at the far end and two at the near end, with a gap between them that is wide enough to walk through. The middle pawn has stepped out of the row and stands in front of the two at the near end, close to them, its red eyes happy and a tiny golden crown on its head."}

@@ -13,6 +13,9 @@ rooms:
   ground: Gravel with wheel ruts
   cover: outdoors
   holds: [fight, curio]
+  picture: q232-r2
+  words: "A mountain road that bends sharply around a wall of grey rock, behind a broad, solid floor of gravel. Far back beyond a low stone wall lies a deep valley with blue slopes and a thin river, and on a rocky slope there lie smashed wooden carts, loose wheels and burst bales with red and yellow cloth spilling out of them. A small stone shrine with a stone cat stands at the bend."
+  light: "clear, cool mountain daylight, soft blue shade in the valley"
 - name: Road between snow walls
   concept: A road dug through deep snow, with smooth white walls three times as high as a person on both sides.
   ground: Hard trampled snow
@@ -64,6 +67,9 @@ rooms:
   ground: Thick patterned rugs
   cover: indoors
   holds: [fight, boss]
+  picture: q232-r12
+  words: "A high hall of dark carved wood with rows of pillars and a gallery. Its walls are covered from floor to roof with carpets in red, blue and saffron yellow. At the back stands a throne built entirely of stacked camel saddles with tassels and silver bells, under a canopy of striped cloth. Two giant round brass tea urns, as high as houses, with little taps and steam curling from their lids, stand on both sides of it."
+  light: "warm light from many small lamps, golden gleams on the brass urns, a dark carved roof"
 curios:
 - name: Stand of fur coats
   concept: A wooden stand with three thick fur coats, the biggest one sagging heavily, gold coins shining through its torn lining.
@@ -84,6 +90,8 @@ curios:
   holds: [loot box]
   rooms: [Rest stop gate, Bend of broken carts]
   after: The bale has burst open into a fluffy heap of white wool, and the box is gone.
+  picture: q232-c1-1
+  words: {title: "A roped bale of wool, waist-high to a grown person, with a box in it.", before: "a big, square, waist-high bale of white sheep's wool, pressed together tightly by six thick ropes that cut deep into it, soft tufts bulging out between them. A small iron-bound box with a big black lock is stuck in its front and sticks halfway out of the wool.", after: "a big, loose, fluffy, round heap of the same white wool in the same place, like a cloud, the cut ropes lying on it and around its foot, and no box anywhere."}
 - name: Overloaded porter
   concept: A strong wolfkin woman on her knees under a tower of bales three times her own size, tied to her back.
   kind: person
@@ -112,6 +120,8 @@ curios:
   holds: [material]
   rooms: [Bend of broken carts, Ledge of frozen waterfalls]
   after: The boulder has a deep round hollow with the pattern of the snail in it, and the shell is gone.
+  picture: q232-c1-2
+  words: {title: "A grey boulder with a golden snail shell in it, nearly as high as a grown person.", before: "a rough grey boulder, nearly as high as a person. In its front sits the big, round, coiled shell of an ancient giant snail with many ribs, as wide as a cart wheel, half standing out of the rock, turned to polished, shining golden stone.", after: "the same grey boulder in the same place, in its front a deep, round, dull grey hollow with the coiled, ribbed pattern of the shell pressed into it, some grey chips lying at its foot, and nothing golden anywhere."}
 - name: Yak butter in skins
   concept: A wooden stand with a pile of round leather bags, each sewn tightly around a lump of yellow yak butter.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   rooms: [Rest stop gate, Road between snow walls, Bend of broken carts]
   after: The red and white gate stands wide open, and she waves the way through with her fur hat in her hand.
   classic: toll keeper
+  picture: q232-w1
+  words: {title: "A closed red and white gate with a broad woman before it, the gate more than one and a half times as high as a grown person.", before: "A closed gate of thick square wooden beams, painted in red and white slanting stripes, between two heavy posts, one at the far end and one at the near end, filling the whole way. In front of its middle, upright and whole, stands a broad, stout grown human woman with red cheeks, a grey braid, a big brown fur hat, a thick green coat and a leather money bag at her belt, her arms folded, looking sternly at the heroes.", after: "The same two posts, both red and white wings of the gate swung wide open, the way between them empty and free. The same woman with the same face, grey braid and green coat stands close beside the far post with a friendly smile, bareheaded, and waves the heroes through with her fur hat in her hand."}

@@ -7,6 +7,9 @@ rooms:
   ground: Trodden forest earth
   cover: outdoors
   holds: [fight, curio]
+  picture: q347-r1
+  words: "A forest way runs into the depth between two rows of tall, straight, bark-free poles, tied with furs and small bells. From each pole hangs a long cloth flag in its own earthy colour with one big painted sign on it: a red claw, a white moon, a brown hawk, a blue fish, a black paw. Dark spruces and golden birches stand close behind the poles, and at the far end one sees the smoke and tent tops of a great camp."
+  light: "soft, even forest daylight, light shade beneath the flags"
 - name: Camp of all tribes
   concept: A wide meadow crowded with tall tents painted with red wolves, white moons and blue rivers, high forest all around.
   ground: Trampled grass
@@ -63,6 +66,9 @@ rooms:
   ground: Red woven carpets
   cover: half covered
   holds: [fight, boss]
+  picture: q347-r12
+  words: "A vast tent, open at the front, with a high roof of sewn hides on carved poles. At the back twelve high wooden seats stand in a half circle on a low step, and the back of each is made of the horns of another beast: wide elk antlers, curled ram's horns, long straight ones, mammoth tusks, bison horns. Furs lie on the seats. A stone fire bowl burns before the middle ones, and shields with painted animals hang behind them."
+  light: "warm glow of the fire bowl, mild daylight coming in under the hides"
 curios:
 - name: Bear with golden belt
   concept: A big brown wrestling bear on its hind legs, its arms open for the next match, around its belly a belt of gold coins.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Path of tribe flags, Log-running pond]
   after: The ring of logs burns on around the bare stone.
+  picture: q347-c1-1
+  words: {title: "A ring of burning logs around a stone with a box, knee-high to a grown person.", before: "a closed ring of thick logs laid end to end, burning with orange flames as high as a person's knee, and in the middle of the ring a flat grey stone with a small locked iron box on it. The ring is seen a little from above, so that the box is plain to see behind the front flames.", after: "the same ring of logs burning in the same way with the same orange flames around the same flat grey stone, which is now bare, with no box anywhere."}
 - name: Bored arm-wrestling champion
   concept: A wolfkin woman with huge arms, her elbow on a tree stump, yawning, because nobody dares to wrestle her any more.
   kind: person
@@ -128,6 +136,8 @@ curios:
   holds: [valuable item]
   rooms: [Axe-throwing lane, Path of tribe flags]
   after: He leans on the target and wipes his forehead, and the apple is gone.
+  picture: q347-c1-2
+  words: {title: "An elf man with a golden apple on his head in front of a target.", before: "a slim, nervous grown elf man with long pointed ears and brown hair tied back, in a green tunic and grey trousers, standing stiff as a board with his arms pressed to his sides and big, frightened eyes, a shining golden apple on top of his head. Close behind his back stands a round wooden target with painted red and white rings on three wooden legs.", after: "the same man with the same face, hair and clothes, leaning loosely with one shoulder on the same target, wiping his forehead with the back of his hand and breathing out with a relieved smile. Nothing is on his head any more."}
 - name: Wrestlers' healer
   concept: A strong wolfkin woman with rolled-up sleeves beside a massage bench, a big bucket of green ointment on her hip.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Path of tribe flags, Row of cooking pits, Log-running pond]
   after: He stands aside with a deep bow, and the gate of antlers is wide open.
+  picture: q347-w1
+  words: {title: "A huge wolfkin man in front of a closed gate of antlers, the gate nearly twice as high as a grown person.", before: "A closed gate of big, pale, tightly tied antlers between two carved wooden posts, one at its far end and one at its near end, filling the whole way. In front of its middle stands a huge, broad grown furry wolfkin man with a wolf's head and snout, black fur all over, a black tail and a scar on his cheek, in furs with a bone necklace, whole and upright, facing the heroes. He holds one big hand behind his wolf ear and listens with a doubtful look.", after: "The same two carved posts with the gate of antlers swung wide open away from the heroes, its wing still hanging on the far post, the way between the posts free. The same man with the same wolf's face, black fur and clothes stands close beside the near post and makes a deep, friendly bow, one hand on his heart."}

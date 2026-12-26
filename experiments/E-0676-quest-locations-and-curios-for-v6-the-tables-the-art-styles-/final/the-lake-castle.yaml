@@ -66,6 +66,9 @@ rooms:
   ground: Blue and white tiles
   cover: half covered
   holds: [fight, boss]
+  picture: q334-r12
+  words: "A long feast hall with a row of wide, open, pointed arches along its whole back, through which one looks straight out on a calm blue lake with green hills and a small island tower. Long sky-blue banners, each with a white swan on it, hang down between the arches. A long table with a white cloth, silver plates and high-backed chairs stands before the middle arches, silver candlesticks and glass vases with water lilies on it."
+  light: "soft daylight from the lake, gentle ripples of light on the ceiling"
 curios:
 - name: Lord fishing with gold
   concept: A rich lord in velvet on a golden folding chair, a gold coin for bait on his hook and a bucketful beside him.
@@ -85,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Blue lake chapel, Island castle yard]
   after: They sit there hand in hand, and the box is gone.
+  picture: q334-c1-1
+  words: {title: "A stone knight and his lady on a stone bench, higher than a grown person's shoulders.", before: "a grey stone statue of a grown knight in armour and his grown lady in a long dress and a veil, sitting close side by side on a stone bench with lions' feet, a little moss on it. Together they hold a small rusty iron box on their knees, their four stone hands closed tightly over it.", after: "the same stone knight and the same stone lady on the same bench, smiling a little and holding each other's hand between them. Their knees are bare and the iron box is gone."}
 - name: Man with swan's wing
   concept: A handsome man in a white shirt sitting on a rock, one of his arms still a big white swan's wing.
   kind: person
@@ -104,6 +109,8 @@ curios:
   rooms: [Low arch bridge, Shore of tall reeds, Water gate]
   after: He stands there stiff and offended, his hands roped together and the swan hat pulled down over his eyes.
   classic: roped hands
+  picture: q334-c1-2
+  words: {title: "A stiff man in white velvet with a swan hat.", before: "a tall, thin, stiff grown human man with a thin grey moustache, in a white velvet coat with silver buttons, white stockings and a hat shaped like a white swan with a long curved neck. He looks through a brass spyglass and holds a very long, unrolled paper list in his other hand, which reaches down to his shoes.", after: "the same man in the same white velvet coat and stockings, standing very straight, his mouth pressed together, deeply offended, both wrists tied together in front of him with thick rope. The swan hat is pulled down over his eyes, and the spyglass and the list lie at his feet."}
 - name: Crystal-covered anchor
   concept: An old iron anchor standing in a heap of lake stones, overgrown with clear blue crystals as long as fingers.
   kind: thing
@@ -188,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Low arch bridge, Water gate, Island castle yard]
   after: The boats lie in two heaps beside the posts, with a wide gap between them.
+  picture: q334-w1
+  words: {title: "Six rowing boats piled up between two stone posts, nearly twice as high as a grown person.", before: "Six wooden rowing boats, blue and white, piled up lengthwise on top of and beside each other with their keels up, into a wall higher than a person. It reaches from a square stone post at its far end to one at its near end, and a thick black iron chain runs from post to post, wound tightly around the whole pile, with a big padlock.", after: "The same two stone posts. The same six boats lie in two neat heaps of three, one heap close against the far post and one close against the near post, with a wide free way between them, and the cut chain hangs down from both posts."}

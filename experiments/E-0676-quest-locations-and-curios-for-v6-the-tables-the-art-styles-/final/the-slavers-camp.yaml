@@ -12,6 +12,9 @@ rooms:
   ground: Cracked dry mud
   cover: outdoors
   holds: [fight, curio]
+  picture: q165-r2
+  words: "A high wall of sun-baked, yellow-brown mud bricks runs across the back, with rows of wooden beam ends sticking out of it. In its middle is one low, heavy gate of dark planks and iron studs, and at both sides of it stands a crumbling square tower with little window holes and a torn awning. Sharpened poles lean against the wall, a dry stone trough lies at its foot, and red desert cliffs rise far behind."
+  light: "hot, even daylight, a thin line of soft shade at the foot of the wall"
 - name: Yard of mud pens
   concept: A wide yard with rows of low mud-walled pens, each covered with a lattice of branches.
   ground: Dusty brown earth
@@ -62,6 +65,9 @@ rooms:
   ground: Flat red clay
   cover: outdoors
   holds: [fight, boss]
+  picture: q165-r12
+  words: "The bottom of a huge round pit, dug deep into red earth. Its curved wall rises all around the back in three floors, and in every floor is a row of dark holes with iron bars, like the cells of a honeycomb. Narrow wooden galleries with ladders run along each floor, and long chains hang down from beams at the top. High above, the rim of the pit is only a ring of open sky."
+  light: "weak, even daylight from the open top, reddish-brown shade in the barred holes"
 curios:
 - name: Man in a well
   concept: A low round well without water, the slavers' punishment hole, with a dusty man looking out over its edge.
@@ -100,6 +106,8 @@ curios:
   holds: [loot box]
   rooms: [Yard of mud pens, Low mud gate]
   after: One brick in the stack is broken open, and the box is gone.
+  picture: q165-c1-1
+  words: {title: "A stack of mud bricks, chest-high to a grown person.", before: "a neat stack of big, rough, yellow-brown mud bricks with bits of straw in them, laid crosswise on each other in six rows, as high as a person's chest. One thick brick in the middle of its front has the corner of a small locked iron box sticking out of it, baked in tightly.", after: "the same stack of mud bricks in the same place, the one thick brick in the middle of its front broken open and hollow like an empty shell, crumbs of dry mud at the foot of the stack, and no box anywhere."}
 - name: Giant desert rose
   concept: A stone flower as big as a cartwheel, made of golden sand crystals, standing upright in the sand.
   kind: thing
@@ -109,6 +117,8 @@ curios:
   holds: [material]
   rooms: [Long chain line, Palm trunk lookout]
   after: Only the thick round stump of the flower is left in the sand.
+  picture: q165-c1-2
+  words: {title: "A flower of sand crystals, chest-high to a grown person.", before: "a stone flower as big as a cartwheel, made of dozens of thin, flat, golden-brown sand crystals that cross each other like the petals of a rose, sparkling along their edges. It stands upright on a thick, round stone stump in a small heap of yellow sand.", after: "the same small heap of yellow sand in the same place with only the thick, round, golden-brown stone stump sticking out of it, knee-high, with short broken edges where the petals sat, and no petals anywhere."}
 - name: Rack of waterskins
   concept: A wooden rack with a row of fat leather waterskins, all of them full.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Grain tower, Low mud gate, Shackle smithy]
   after: The door stands wide open, and the wooden lock lies on the ground.
+  picture: q165-w1
+  words: {title: "A palm-wood door in a mud-brick frame, nearly twice as high as a grown person.", before: "A thick frame of yellow-brown mud bricks with one square pillar at its far end and one at its near end and a beam across the top. In it hangs a heavy door of rough, fibrous palm-wood planks, shut, and across its middle sits a big wooden lock, a carved bar as long as an arm in a wooden case, which reaches into the frame.", after: "The same mud-brick frame with the same two pillars. The same palm-wood door has swung wide open on its hinges and stands folded back against the far pillar, the long wooden lock lying on the ground at its foot, and the way through the frame is free."}

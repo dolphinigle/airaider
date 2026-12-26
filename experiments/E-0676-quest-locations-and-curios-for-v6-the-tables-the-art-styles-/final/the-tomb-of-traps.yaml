@@ -41,7 +41,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   picture: q083-r7
-  words: "A tall, narrow tomb chamber of yellow stone blocks. High up on the back wall four carved stone lions' heads sit in a row, and out of each open mouth a thick, smooth stream of golden sand pours down. It has already piled up into high, soft heaps against the walls, burying the lower half of the painted pillars, a stone bench and a row of tall clay jars. A shut stone door is drowned in sand up to its middle, with an old lamp burning in a niche above it."
+  words: "A tall tomb chamber of yellow stone blocks. High up on the back wall four carved stone lions' heads sit in a row, and out of each open mouth a thick stream of golden sand pours down. It has already piled up into high, soft heaps against the walls, burying the painted pillars and a row of tall clay jars. A shut stone door is drowned in sand up to its middle, an old lamp in a niche above it."
   light: "warm yellow light from the lamp in its niche, the falling sand glittering in it, brown shade above"
 - name: Room of sooty mouths
   concept: A round room whose whole wall is stone faces with open mouths, all black with soot.
@@ -69,7 +69,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   picture: q083-r12
-  words: "A high, round tomb of dark stone. In its middle, on five round steps, lies a richly carved golden coffin in the shape of a crowned king with folded arms. Above it hangs the ceiling itself: a huge stone beast looks straight down, its horned head in the middle, its two wings spread over the whole roof, every feather carved, their tips coming down the walls like a tent. Tall bronze lamps stand around the steps, and jars, shields and golden chests are stacked along the walls."
+  words: "A high, round tomb of dark stone. In its middle, on five round steps, lies a richly carved golden coffin in the shape of a crowned king with folded arms. Above it hangs the ceiling itself: a huge stone beast looks straight down, its horned head in the middle, its two wings spread over the whole roof, every feather carved, their tips coming down the walls like a tent. Tall bronze lamps stand around the steps."
   light: "warm light from the bronze lamps on the gold, the stone wings above lost in shade"
 curios:
 - name: Box with a hand hole

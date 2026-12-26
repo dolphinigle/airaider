@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q275-r2",
+   "words": "A huge gateway in a great wall of grey-brown bricks, a deep round arch as high as a house with heavy red doors standing open in it. On top of the wall above the arch sits a red wooden guard house with two curved grey roofs, one above the other, and rows of small windows. Red flags wave along the battlements, stone lions sit on blocks at both sides of the arch, and through it one sees dry yellow hills.",
+   "light": "dry, clear, even daylight, cool shade inside the arch"
   },
   {
    "name": "Stairs inside the wall",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q275-r12",
+   "words": "The last tower of a great wall, built like the head of a giant dragon of grey stone blocks, seen from its side behind a wide terrace. Its open jaws hold a watch platform between teeth like pillars, small windows burn in its eyes, two stone horns rise like chimneys, and its neck runs back as the wall itself, up and down over the ridges. Red flags hang from its horns, and only wide open air lies beyond its snout.",
+   "light": "clear, even, dry daylight, soft shade under the stone jaws"
   }
  ],
  "curios": [
@@ -225,7 +231,14 @@
     "Endless wall top",
     "Ridge of clay beacons"
    ],
-   "after": "The burnt-out rocket still sticks in the ground with a loose red cord around it, and the box is gone."
+   "after": "The burnt-out rocket still sticks in the ground with a loose red cord around it, and the box is gone.",
+   "picture": "q275-c1-1",
+   "words": {
+    "title": "A burnt-out paper rocket stuck nose first in a heap of earth, half as high again as a grown person.",
+    "before": "a fat rocket of red paper on a long bamboo stick, as thick as a barrel, its tail singed black and its paper torn, standing upside down, its crumpled nose stuck deep in a small heap of brown earth, together half as high again as a person. A small locked iron box is tied to its side with a red silk cord and a big, neat bow.",
+    "after": "the same burnt-out red rocket stuck nose first in the same heap of earth, the red silk cord hanging loose around its middle with its two ends dangling, and no box."
+   },
+   "height": 1.5
   },
   {
    "name": "Glass from beacon fires",
@@ -300,7 +313,14 @@
     "Arched wall gate",
     "Watchtower guardroom"
    ],
-   "after": "The cart stands there with only a bare wooden peg on top."
+   "after": "The cart stands there with only a bare wooden peg on top.",
+   "picture": "q275-c1-2",
+   "words": {
+    "title": "A small two-wheeled cart with a golden figure on top, as high as a grown person.",
+    "before": "a small, box-shaped cart of dark red wood with two big spoked wheels, a wooden prop at its front and small brass gear wheels showing in its open side. On its top, on a round wooden peg, stands a little golden statue of a man in a long robe, as high as an arm is long, one golden arm stretched straight out, pointing with its finger.",
+    "after": "the same small red cart with the same wheels and brass gears in the same place, and on its top only a short, bare, round wooden peg, without the golden man."
+   },
+   "height": 1.1
   },
   {
    "name": "Copper hotpot",
@@ -456,7 +476,14 @@
     "Crumbled stretch",
     "Wall builders' camp"
    ],
-   "after": "There is a wide gap in the middle of the wall, with a heap of bricks on each side."
+   "after": "There is a wide gap in the middle of the wall, with a heap of bricks on each side.",
+   "picture": "q275-w1",
+   "words": {
+    "title": "A fresh brick wall, half as high again as a grown person.",
+    "before": "A freshly built wall of new red bricks from the far end to the near end, half as high again as a person, straight and closed, without door or window. Wet grey mortar swells out between the bricks and drips down in thick drops, and a forgotten trowel with a wooden handle lies on its top.",
+    "after": "The same red brick wall with its middle broken out down to the ground. The far part and the near part still stand on the same line, their broken edges stepped like stairs, a small heap of loose bricks at the foot of each edge, and between them there is a wide open gap."
+   },
+   "height": 1.5
   }
  ]
 }

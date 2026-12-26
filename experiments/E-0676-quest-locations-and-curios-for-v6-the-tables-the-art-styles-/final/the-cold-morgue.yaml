@@ -23,6 +23,9 @@ rooms:
   ground: Wet white tiles
   cover: indoors
   holds: [fight, curio]
+  picture: q353-r4
+  words: "A clean room tiled in white from the floor to the vaulted ceiling, with one line of black tiles running around it. Three big, square stone basins stand along the back wall, each with a curved copper tap and copper pipes that climb the tiles. Shelves above them hold yellow sponges, bars of soap, brushes and folded white towels in exact rows. White aprons hang on hooks, a tall wheeled screen stands to one side, and round glass lamps hang from above."
+  light: "cool white light of the glass lamps, copper gleams on the wet tiles"
 - name: Wall of body drawers
   concept: "A high, narrow room with iron drawers up to its ceiling, many of them pulled out and empty."
   ground: Smooth dark stone
@@ -64,6 +67,9 @@ rooms:
   ground: Cold white marble
   cover: indoors
   holds: [fight, boss]
+  picture: q353-r12
+  words: "A huge white marble dome, and in its middle, on a round step, the statue of Death carved in black stone, a tall hooded figure with a scythe, as high as a house. Around it stand rings of empty stone tables, one behind another, their white sheets thrown off and hanging down to the floor, some tables knocked crooked. Slim white columns run around the wall, with a black urn between each two, and a round window sits in the top."
+  light: "cold, pale light from the round window above, soft grey shade between the columns"
 curios:
 - name: False body
   concept: "A white sheet over a lumpy shape on a trolley, gold coins trickling out where the feet should be."
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Morgue office, White washing room]
   after: The middle drawer stands wide open and empty.
+  picture: q353-c1-1
+  words: {title: "An iron cabinet with three wide drawers, one and a quarter times as high as a grown person.", before: "a heavy, grey iron cabinet with three wide, deep drawers one above another, each with a big handle, a little higher than a person. The upper and the lower drawer are shut. The middle one is pulled out halfway and stuck crooked on its bent rails, and in it stands a small locked box.", after: "the same iron cabinet, its upper and lower drawer shut, its middle drawer pulled out straight and all the way, so that one sees its bare, empty iron bottom, with no box."}
 - name: Woman with toe tag
   concept: "An elf woman in travelling clothes, sitting barefoot on a stone table and puzzling over the name tag on her own toe."
   kind: person
@@ -93,6 +101,8 @@ curios:
   rooms: [White washing room, Farewell chapel]
   after: "She sits on the table with her boots on, laughing and waving the name tag."
   classic: stranger who lost all memory
+  picture: q353-c1-2
+  words: {title: "An elf woman sitting on a stone table with a tag on her toe.", before: "a grown, athletic elf woman with long pointed ears, a blonde plait and a small bump on her forehead, in a green travelling jacket, brown trousers and bare feet, sitting on the edge of a plain white stone table with one foot drawn up on her knee. A small blank paper tag hangs on a string from her big toe, and she turns it in her fingers with a puzzled frown.", after: "the same woman with the same face, plait and clothes, sitting on the edge of the same stone table, brown boots on both her feet now, laughing and waving the small paper tag on its string in her raised hand."}
 - name: Gravedigger with price tags
   concept: "A sly gravedigger sitting on a coffin with two grey feet sticking out of it, tying a price tag to one big toe."
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Body slide cellar, Long morgue hall, Coffin boat canal]
   after: "There is a wide gap in the middle of the stack, with broken boards on both sides."
+  picture: q353-w1
+  words: {title: "A wall of stacked black coffins, twice as high as a grown person.", before: "Heavy black wooden coffins with silver handles, all closed, stacked lengthwise on each other like bricks into a high, thick wall, twice as high as a person, from its far end to its near end, with no gap between them.", after: "The far part and the near part of the same wall of black coffins, each still twice as high as a person and neatly stacked. The middle is gone from the ground to the top, a gap wide enough to walk through, with splintered black boards and a few silver handles close against the foot of both parts. The broken coffins are quite empty."}

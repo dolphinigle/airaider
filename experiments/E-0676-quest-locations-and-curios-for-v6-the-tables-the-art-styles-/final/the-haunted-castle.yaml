@@ -18,6 +18,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: servants' hall
+  picture: q098-r3
+  words: "A long, plain, low hall with white-washed walls and heavy dark ceiling beams. Along the whole back wall runs one endless row of iron hooks, and on it hang a hundred white aprons side by side, all clean and still. Two long scrubbed wooden tables with benches stand before it, set with wooden bowls and spoons in exact lines. On the left a black hearth with copper kettles is cold, and brass bells hang over a door on the right."
+  light: "dim, grey light from small high windows, one tallow lamp glowing on a table"
 - name: Great roasting kitchen
   concept: A sooty kitchen with three hearths as big as gates and spits long enough for a whole ox.
   ground: Greasy stone slabs
@@ -65,6 +68,9 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   classic: table set for a feast
+  picture: q098-r12
+  words: "A huge castle hall that seems to have no end. Three long tables run side by side away into the depth, covered with yellowed white cloths and set for a feast: dusty golden plates, tall golden cups, silver covers, bowls of grey, dried fruit, everything joined by cobwebs. Hundreds of candles in golden stands burn on them with quiet blue flames. Tall, empty, carved chairs stand along the tables, and faded banners hang between high stone pillars."
+  light: "cold blue light from hundreds of candles, dull golden gleams on the plates, the roof in darkness"
 curios:
 - name: Drinking ghost
   concept: A broad see-through knight at a small table with two giant mugs and an open purse full of gold, daring everybody to drink against him.
@@ -75,6 +81,8 @@ curios:
   holds: [gold]
   rooms: ["Minstrels' room", "Servants' hall"]
   after: He snores with his cheek on the table, the mugs are empty and the purse is gone.
+  picture: q098-c1-1
+  words: {title: "A broad ghostly knight at a small table.", before: "a broad, grown knight with a huge beard, pale blue and see-through, in old plate armour without a helmet, sitting on a stool at a small round wooden table. Two giant foaming wooden mugs and an open leather purse full of gold coins stand on the table, all solid and real. He slaps the table with one hand, grins and points a challenging finger at one of the mugs.", after: "the same pale blue, see-through knight with the same beard and armour, sitting on the same stool, slumped forward and asleep with his cheek on the table, his mouth open in a snore. Both giant mugs lie on their sides, empty, and the purse of gold is gone."}
 - name: Pie as hard as stone
   concept: A dusty old pie as big as a cart wheel on a low table, the corner of a small box looking out of its crust.
   kind: thing
@@ -84,6 +92,8 @@ curios:
   holds: [loot box]
   rooms: [Great roasting kitchen, "Servants' hall"]
   after: The pie is broken open in the middle, and the hole in it is empty.
+  picture: q098-c1-2
+  words: {title: "A huge old pie on a low table, as high as a grown person's waist.", before: "a round pie as big as a cart wheel, standing in a dented tin dish on a low, sturdy wooden table. Its thick crust is grey-brown with age, cracked like dry earth and covered with dust and a cobweb, with a braided rim, and the corner of a small locked box looks out of a crack in its middle.", after: "the same old pie in the same dish on the same low table, its crust broken wide open in the middle, thick stony pieces of it lying around the rim, and a dark empty hole where the box was."}
 - name: Tired jester
   concept: A catfolk man in a jester's suit with bells, slumped on a stool with his juggling knives, after a hundred nights without a break.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Blue candle gatehouse, Courtyard of coaches, Tapestry stairs]
   after: They stand to the left and right of the open archway, their halberds upright.
+  picture: q098-w1
+  words: {title: "A stone archway with two ghostly guards before it, almost twice as high as a grown person.", before: "Two thick stone posts, one at the far end and one at the near end, joined at the top by a round stone arch, without a door. Two broad, grown, bearded guards, pale blue and see-through, in helmets and long chain mail, stand before the posts, one at each, facing the heroes with stern faces. Their two long halberds are held out slanting and cross each other in the middle of the opening like a big X.", after: "The same two stone posts with the same arch, the whole opening free. The same two pale blue guards with the same helmets and beards stand straight, one close against the far post and one close against the near post, each holding his halberd upright beside him."}

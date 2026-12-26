@@ -65,6 +65,9 @@ rooms:
   ground: Flat stone slabs
   cover: outdoors
   holds: [fight, boss]
+  picture: q045-r12
+  words: "A stone statue of a demon lord as high as a mountain rises out of a plain of grey ash and out of the top of the picture's middle. His horned head and one clawed hand on a sword are finished, sharp and polished black; everything below is still rough, square grey blocks. Wooden scaffolding, ladders and hundreds of ropes cover him up to the chest. Stone blocks on rollers, cranes and heaps of chippings stand at his feet."
+  light: "soft, even, ash-grey daylight, paler towards the far plain"
 curios:
 - name: Slag heap with gold drops
   concept: A heap of black slag as high as a person, with drops of pure gold in it like raisins in a cake.
@@ -84,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Ash dunes, "Dead giant's helmet", "Jailers' hut"]
   after: The hyena sits there with its tongue hanging out, and there is no box in its mouth.
+  picture: q045-c1-1
+  words: {title: "A big hyena with a box between its teeth, chest-high to a grown person.", before: "a big, grown, shaggy grey hyena with dark spots, round ears and a sloping back, standing on all four legs. It grins from ear to ear with drawn-up lips and holds a small locked iron box tight between its strong teeth, the box sticking out on both sides of its muzzle.", after: "the same grey spotted hyena, sitting in the same place like a well-behaved dog, its head raised, its mouth open with the pink tongue hanging out, and no box in it or beside it."}
 - name: Rebel leader
   concept: A strong orc woman in torn clothes and a red headband, sitting on a heap of rocks, her wrists chained but her fists clenched.
   kind: person
@@ -123,6 +128,8 @@ curios:
   rooms: [Rock breaking yard, Ash sieves, Ore shed]
   after: The handcart is empty except for a few broken handles.
   classic: tools
+  picture: q045-c1-2
+  words: {title: "A handcart full of digging tools, waist-high to a grown person.", before: "a long, plain grey wooden handcart with two spoked wheels and two shafts, loaded with a jumble of iron pickaxes, shovels and big sledgehammers, their heads sticking out over the sides, about half of their wooden handles snapped off short and splintered.", after: "the same handcart in the same place, its bed empty except for four broken, splintered pieces of wooden handle."}
 - name: Broken sedan chair
   concept: A demon lord's black sedan chair with one broken carrying pole, its curtains woven of real gold thread.
   kind: thing
@@ -188,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Rock breaking yard, "Overseers' tower", "Captives' camp"]
   after: There is a wide gap in the middle of the fence, with the broken spikes on both sides.
+  picture: q045-w1
+  words: {title: "A fence of crossed iron spikes, a third higher than a grown person.", before: "One long fence of thick, black, pointed iron spikes, each longer than a person, set crosswise into the ground in pairs and bolted together where they cross, their sharp points sticking out to both sides and upwards. One long iron bar runs through all the crossings from the far end to the near end, and there is no gap to slip through.", after: "The same iron fence with a wide gap in its middle, its far part and its near part still standing on the same line, the long bar cut off cleanly at both sides. The broken spikes lie in two small heaps, one beside the far part and one beside the near part, and the ground between is free."}

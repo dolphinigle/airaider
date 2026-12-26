@@ -47,6 +47,9 @@ rooms:
   ground: Worn dungeon stone
   cover: indoors
   holds: [fight, curio]
+  picture: q048-r9
+  words: "A dungeon of big dark stone blocks under a low vault. An old wooden rack with rollers stands at the back, a spiked wheel leans beside it, and rows of black tongs and chains hang neatly on the wall by size. But one corner is quite cosy: yellow curtains with red flowers frame a barred little window, and below it stand a padded armchair with a crocheted blanket, a small table with a blue teapot and a pot of geraniums."
+  light: "dim red light from a coal basin by the rack, a warm yellow lamp in the cosy corner"
 - name: Iron battlements
   concept: The top of a high iron wall with spikes like teeth, and a wide view over burnt black land.
   ground: A studded iron walkway
@@ -62,6 +65,9 @@ rooms:
   ground: Warm iron floor
   cover: indoors
   holds: [fight, boss]
+  picture: q048-r12
+  words: "A round tower hall of black iron plates. In its middle, as high as the tower itself, stands a furnace in the shape of a roaring demon's head, with great horns that turn into chimneys and a wide-open mouth full of white and orange fire between iron teeth. Its eyes are two round vents that glow. Iron stairs wind up the walls around it, heaps of coal and a row of long pokers stand at both sides."
+  light: "strong orange firelight from the furnace mouth, dark red reflections on the iron walls"
 curios:
 - name: Demon hiring soldiers
   concept: A fat demon sergeant behind a big drum heaped with shining gold coins, holding out a handful of them to everybody who passes.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: ["Torturer's cellar", Black armoury]
   after: The door of the cupboard stands wide open, and there is nothing between the spikes.
+  picture: q048-c1-1
+  words: {title: "An iron cupboard shaped like a demon, a third higher than a grown person.", before: "a tall black iron cupboard, shaped like a stout standing demon with a horned head on top and folded iron arms on its front, on two clawed iron feet. Its door stands half open, long sharp spikes sticking inwards from the door and from the back wall, and deep between them on the bottom lies a small locked box.", after: "the same demon-shaped iron cupboard in the same place, its door swung wide open to the side, all the long spikes to be seen in the door and in the back wall, with nothing between them and nothing on the bottom."}
 - name: Gladiator in a cage
   concept: A huge orc in a gladiator's leather harness, squeezed into a round standing iron cage, much too small for him.
   kind: person
@@ -91,6 +99,8 @@ curios:
   rooms: [Cage yard, "Torturer's cellar"]
   after: The cage door hangs open, and he stands in front of it, stretching his back with a happy grin.
   classic: prisoner in a cage
+  picture: q048-c1-2
+  words: {title: "A huge orc man in a small round cage.", before: "a huge, muscular, grown green-skinned orc man with short tusks and a black topknot, in a gladiator's brown leather harness with one shoulder plate, a leather kilt and sandals. He is squeezed into a round standing cage of black iron bars, much too small for him, so that he has to crouch with bent knees and bowed head, his elbows sticking out between the bars, looking glum. The cage door is shut with a padlock.", after: "the same man with the same face, topknot and harness, standing at full height in front of the same round cage and stretching his back with a happy grin, both fists pressed to his hips. The cage door behind him hangs open, the cage is empty, and the padlock lies on the ground."}
 - name: Torturer off duty
   concept: A big torturer in a black hood and leather apron, knitting a pink sock in his armchair, his whips and red-hot pincers hanging beside him.
   kind: person
@@ -184,3 +194,5 @@ curios:
   rooms: [Spiked iron wall, Moat of spikes, Cage yard]
   after: Both wings of the gate stand wide open, with the chains hanging down from them.
   classic: chained gate
+  picture: q048-w1
+  words: {title: "A black iron gate wrapped in chains, almost twice as high as a grown person.", before: "Two square black iron posts covered with short spikes, one at the far end and one at the near end, and between them a shut double gate of thick upright iron bars with spear points on top. Thick grey chains are wound around both wings again and again, crosswise, and held together in the middle by three big square brass padlocks.", after: "The same two spiked posts, each with its own wing of iron bars swung wide open and away from us, the way between them free. The grey chains hang down loose from both wings, and the three brass padlocks lie sprung open at the foot of the near post."}

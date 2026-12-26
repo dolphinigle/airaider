@@ -12,6 +12,9 @@ rooms:
   ground: Wide old coffin lids
   cover: outdoors
   holds: [fight, curio]
+  picture: q354-r2
+  words: "A wide black swamp of still water and mud, and across it a road made of old, grey, six-sided coffin lids, laid side by side like planks, which leads from the broad floor of lids away into the mist at the back. Tall, dead, yellow-brown reeds stand thick on both sides, with crooked lantern poles between them, whose lamps burn green. Dead trees with hanging grey moss lean over the water, and a sunken rowing boat sticks out of the mud."
+  light: "dim, misty, even daylight, small green glows from the lanterns"
 - name: Field of muddy hands
   concept: A wide plain of black mud with hundreds of grey hands reaching out of it like plants.
   ground: A dry sandy bank
@@ -63,6 +66,9 @@ rooms:
   ground: A flat grassy island
   cover: outdoors
   holds: [fight, boss]
+  picture: q354-r12
+  words: "A witch's crooked wooden hut sits like a hen on a giant nest of branches and straw, two huge, scaly yellow chicken legs folded under it. Its shingle roof with a bent chimney is pulled low like a cap, its two round windows are shut with shutters like sleeping eyes, and a thin thread of smoke rises. Eggshells hang on strings from the roof, a broom leans on the nest, and black water with dead willows lies behind the island."
+  light: "greenish, soft daylight through swamp mist, deep shade under the hut"
 curios:
 - name: Drowned tax collector
   concept: "A zombie in a wide official's hat, sunk in a heap of mud up to his belt, holding a fat money bag above his head."
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Skull lamp garden, "Witch's crooked room"]
   after: "The two halves of the shell lie in the straw, both of them empty."
+  picture: q354-c1-1
+  words: {title: "A giant egg in a nest of straw, chest-high to a grown person.", before: "a giant, smooth, light brown chicken egg, as big as a barrel, standing upright in a thick, round nest of yellow straw. In the front of its shell is a hole as big as a plate with small cracks around it, and through it one sees a small locked iron box inside the egg.", after: "the same nest of yellow straw in the same place, with the two clean halves of the same brown eggshell lying side by side in it like two big bowls, both of them empty."}
 - name: Man held by hands
   concept: "An elf man in fine riding clothes, sitting on a tree stump, while four muddy hands hold on tightly to his boots."
   kind: person
@@ -120,6 +128,8 @@ curios:
   holds: [goods]
   rooms: [Skull post shore, Road of coffin lids, Drowned farm roofs]
   after: The sledge is empty except for a few brown crumbs.
+  picture: q354-c1-2
+  words: {title: "A sledge stacked with blocks of peat, chest-high to a grown person.", before: "a long wooden sledge on two runners with a rope at its front, stacked chest-high with dry, dark brown, brick-shaped blocks of peat, laid crosswise in neat layers, thin roots and dry grass sticking out of them.", after: "the same long sledge with the same rope in the same place, its boards bare except for a few brown crumbs."}
 - name: "Dead lady's hand"
   concept: "A lady's grey hand reaching out of a small grave mound, a gold ring with a big emerald on its finger."
   kind: thing
@@ -186,3 +196,5 @@ curios:
   rooms: [Road of coffin lids, Field of muddy hands, Sunken boat creek]
   after: Its five necks are tied in one big knot, and it sits sulking beside the free way.
   classic: hydra
+  picture: q354-w1
+  words: {title: "A five-headed swamp hydra, nearly twice as high as a grown person.", before: "A fat, green swamp hydra with a scaly body, a yellow belly and four short legs, whole and natural, lying broadly across the way, its thick tail stretched to the far end and its chest at the near end. Five long, bending necks rise from its shoulders, each with its own snake-like head with yellow eyes, and they hiss with open mouths in five different directions.", after: "The same green hydra sits upright at the far end only, its tail curled around its feet, and the whole near part of the way beside it is free. Its five long necks are tied together in one big, thick knot in front of its chest, and the five heads look out of the knot in all directions with sulking faces."}

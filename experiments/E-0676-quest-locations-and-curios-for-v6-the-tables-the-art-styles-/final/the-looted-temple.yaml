@@ -42,6 +42,9 @@ rooms:
   ground: Black and yellow tiles
   cover: indoors
   holds: [fight, curio]
+  picture: q109-r8
+  words: "A long temple corridor with a painted wall along its whole back. A row of tall saints is painted on it in golden robes with golden rings behind their heads, and every single one has been smeared over with thick black paint: a big curled moustache here, tusks and a pig's nose there. Buckets with black paint and wide brushes stand along the foot of the wall, white columns stand between the pictures, and oil lamps hang from the ceiling."
+  light: "warm, even light from a row of hanging oil lamps, soft shade behind the columns"
 - name: Torn book room
   concept: A high library with empty shelves, where the books have been stacked up as walls, beds and a chimney.
   ground: A carpet of pages
@@ -62,6 +65,9 @@ rooms:
   ground: Polished dark marble
   cover: indoors
   holds: [fight, boss]
+  picture: q109-r12
+  words: "A giant round hall under a dome with one round opening. In its middle sits a god of pale stone, as high as a tower, his hands on his knees, his calm bearded face far up in the half-dark. In his lap stands a crooked orc hut of hides and poles with a smoking chimney pipe and horns over its door, a rope ladder hanging down over the god's knees. Rows of dark columns ring the hall."
+  light: "soft pale light from the opening in the dome on the god's head, a warm firelight from the hut's door"
 curios:
 - name: Sawn golden elephant
   concept: A golden temple elephant as big as a pony, with one ear missing and a big saw stuck halfway through its back.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Torn book room, Swing chapel]
   after: The marble table stands level on a short wooden log, and the box is gone.
+  picture: q109-c1-1
+  words: {title: "A heavy marble table with one broken leg, as high as a grown person's waist.", before: "a heavy, square table of white marble with a thick top and three carved legs. The fourth leg at the front is broken off halfway up, and in its place the corner of the table is propped up on a small, locked iron box, standing on its end, squeezed tight under the short stump. The table top slants down a little towards that corner.", after: "the same white marble table in the same place, its top now perfectly level, the broken front leg standing on a short round piece of a wooden log with bark on it, and no box."}
 - name: Dishwashing priest
   concept: A handsome catfolk priest with rolled-up sleeves at a washtub, disgusted, behind a mountain of the orcs' dirty dishes.
   kind: person
@@ -128,6 +136,8 @@ curios:
   rooms: [Empty treasure room, Corridor of moustaches]
   after: The stone block is bare, and three confused goblins in their hats sit before it.
   classic: cursed idol
+  picture: q109-c1-2
+  words: {people: "1", title: "A stone block with three figures before it, as high as a grown person's chest.", before: "a square grey stone block with a small, squatting golden idol on top, a fat-bellied little figure with a wide mouth and two glowing green eyes. On the ground before the block sit three fat, warty, brown toads in a row, each wearing a goblin's pointed red cloth cap with a bell, looking very unhappy.", after: "the same grey stone block, its top bare. Before it, in the places of the toads, sit three short, wiry, grown goblin men with green, wrinkled faces, long ears and big noses, in brown rags, each wearing the same pointed red cap with a bell, and look at their own hands in confusion."}
 - name: Ox on a spit
   concept: A whole ox roasting on a long spit over a fire, the spit held up by two kneeling stone angels.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Stripped temple roof, Bucket-headed guardians, Corridor of moustaches]
   after: The door stands wide open, with three bright gems shining in its holes.
+  picture: q109-w1
+  words: {title: "A closed stone door in a white frame, almost twice as high as a grown person.", before: "Two broad white marble posts, one at the far end and one at the near end, with a white marble beam across their tops. A smooth grey stone door between them is shut. Carved golden rays run over its middle to three empty round holes in a row, each as big as a fist, dark and scratched around the edges, where gems have been broken out.", after: "The same two white posts with the same beam. The grey stone door stands wide open, swung back on its hinges against the far post, three shining gems, a red one, a blue one and a green one, sitting in its three holes. The gateway between the posts stands empty and open."}

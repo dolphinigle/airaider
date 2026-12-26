@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q161-r1",
+   "words": "A long row of heavy wagons stands one behind the other along a forest road, each one a big wooden cage of thick poles on four tall wheels, with a flat plank roof and its barred door hanging open. Straw sticks out between the bars, iron chains and water buckets hang on the wagons' sides, and a torn leather cover flaps on the first one. Behind them a dark mixed wood of pines and oaks rises.",
+   "light": "dull, even daylight, brownish-green shade under the trees behind the wagons"
   },
   {
    "name": "Birches with nets",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q161-r12",
+   "words": "A timber lodge two floors high stands on ten giant wagon wheels in a forest clearing and fills the back, with a steep shingled roof, a stone chimney and a covered porch reached by a wide stair. Rows of yellow lanterns, long iron chains and empty wooden cages hang from its beams. Two enormous wooden shafts for pulling it rest on blocks at its one side, and stacked firewood and tall firs stand around it.",
+   "light": "soft, even daylight, small yellow glows in the lanterns and windows"
   }
  ],
  "curios": [
@@ -224,7 +230,14 @@
     "Barred cave",
     "Log pen"
    ],
-   "after": "The heavy door has fallen shut, and the cage is empty."
+   "after": "The heavy door has fallen shut, and the cage is empty.",
+   "picture": "q161-c1-1",
+   "words": {
+    "title": "A big wooden cage with its door pulled up, one and a half times as high as a grown person.",
+    "before": "a big square cage of thick, rough wooden poles with a flat pole roof, a little higher than a person. Its heavy front door of poles is pulled up above the opening in two wooden grooves and hangs from a tight rope that runs over the roof to a peg at the back. Inside, in the middle of the floor, stands a small locked box as bait.",
+    "after": "the same wooden cage in the same place, its heavy front door fallen down and shut to the ground, the rope lying slack over the roof, and between the poles one sees that the cage is quite empty, no box anywhere."
+   },
+   "height": 1.6
   },
   {
    "name": "Emerald vine",
@@ -299,7 +312,14 @@
     "Log pen",
     "Cage wagon road"
    ],
-   "after": "It lies there and happily chews on a big bone, and the slipper is gone."
+   "after": "It lies there and happily chews on a big bone, and the slipper is gone.",
+   "picture": "q161-c1-2",
+   "words": {
+    "title": "A big spotted hound, knee-high to a grown person.",
+    "before": "a big, strong hound with short white fur, large black spots, hanging ears and a leather collar, lying on its belly and holding a lady's slipper between its front paws. The slipper is pale blue silk and covered all over with sparkling diamonds, and the hound chews on its heel.",
+    "after": "the same spotted hound with the same collar in the same place, happily chewing on a big, thick bone between its front paws, its tail raised, and no slipper anywhere."
+   },
+   "height": 0.65
   },
   {
    "name": "Kettle of willow tea",
@@ -451,7 +471,14 @@
     "Cage wagon road",
     "Field of pits"
    ],
-   "after": "There is a wide gap in the middle of the fence, with loose branches on the ground."
+   "after": "There is a wide gap in the middle of the fence, with loose branches on the ground.",
+   "picture": "q161-w1",
+   "words": {
+    "title": "A high fence of living willow branches, nearly twice as high as a grown person.",
+    "before": "A high fence woven out of living willow branches, long, thin and green-brown, over and under each other as tightly as a basket, with fresh narrow leaves sprouting all over it. Thick willow posts with tufts of twigs on top stand in it, one at its far end, one in its middle and one at its near end. There is no gap in it, not even for a cat.",
+    "after": "The same willow fence with the same posts at its far end and at its near end. Its middle is gone from the ground to the top, a wide gap with bent and cut branch ends at both edges, and a small pile of loose branches lies at the foot of the far part."
+   },
+   "height": 1.8
   }
  ]
 }

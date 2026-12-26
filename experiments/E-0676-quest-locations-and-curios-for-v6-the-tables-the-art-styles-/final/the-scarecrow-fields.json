@@ -93,7 +93,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q351-r9",
+   "words": "A wide, dark brown ploughed field with long, dead straight rows of open, empty graves behind the level ground, each with a neat heap of earth beside it, running away to the horizon like furrows. Small crooked wooden crosses without any writing stand at their ends, some fallen over. Spades and a big harvest cart with empty coffins stand between the rows. Far behind are bare black trees and a lonely farmhouse with a sunken roof.",
+   "light": "dull, misty, even daylight, brown shade in the open graves"
   },
   {
    "name": "Dark farmhouse porch",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q351-r12",
+   "words": "A scarecrow as high as a tower stands in the middle of a bare field, on a post made of a whole tree trunk. Its head is a gigantic orange pumpkin with a carved grin and three-cornered eyes that glow from inside. Its arms are stretched wide, in a torn black coat as big as a ship's sail, with straw hanging from the sleeves. Dozens of old scythes stuck in the ground stand in a ring around its foot, dead black corn behind them.",
+   "light": "heavy grey daylight, an orange glow from the pumpkin's eyes and mouth"
   }
  ],
  "curios": [
@@ -177,7 +183,14 @@
     "Slatted corn barn",
     "Dark farmhouse porch"
    ],
-   "after": "The scarecrow stands there without a head, its old straw hat on the top of the bare pole."
+   "after": "The scarecrow stands there without a head, its old straw hat on the top of the bare pole.",
+   "picture": "q351-c1-1",
+   "words": {
+    "title": "A scarecrow on a pole with a box for a head, higher than a grown person.",
+    "before": "a ragged scarecrow on an upright wooden pole that stands in a small heap of stones, its arms a crossbar with straw sticking out of the sleeves of a patched brown coat. In place of a head a small, square, locked wooden box is nailed on the top of the pole, with a simple smiling face painted on it in white and an old straw hat on top.",
+    "after": "the same scarecrow with the same patched coat on the same pole, without any head: the bare top of the pole sticks up out of its collar, and the old straw hat hangs on it, with no box."
+   },
+   "height": 1.4
   },
   {
    "name": "Unpaid reaper",
@@ -228,7 +241,14 @@
     "Field of empty graves",
     "Crow tree"
    ],
-   "after": "She stands roped to the scarecrow post with a sour face, her wrists tied and straw sticking out of her sleeves."
+   "after": "She stands roped to the scarecrow post with a sour face, her wrists tied and straw sticking out of her sleeves.",
+   "picture": "q351-c1-2",
+   "words": {
+    "title": "An elf witch with a watering can at a small grave.",
+    "before": "a slim, grown elf woman with long pointed ears, white hair and a black robe with a wide pointed hat, grinning secretively and pouring water from a tin watering can on a small mound of brown earth, out of which one grey hand grows like a flower. Close behind her stands an empty scarecrow post, a tall wooden pole with a crossbar.",
+    "after": "the same woman with the same face, white hair and black robe, standing with her back against the same post with a sour face, thick rope wound around her and the post, her wrists tied together in front of her and yellow straw sticking out of her sleeves. The can lies on its side at her feet, beside the mound with the grey hand."
+   },
+   "height": null
   },
   {
    "name": "Ruby corn",
@@ -457,7 +477,14 @@
     "Grave pumpkin patch",
     "Field of empty graves"
    ],
-   "after": "There is a wide gap in the middle of the wall, with cut black stalks on the ground."
+   "after": "There is a wide gap in the middle of the wall, with cut black stalks on the ground.",
+   "picture": "q351-w1",
+   "words": {
+    "title": "A wall of giant black corn, nearly twice as high as a grown person.",
+    "before": "A thick wall of giant, dead, black corn plants, their stalks as thick as arms and grown as close together as the bars of a cage, with ragged, drooping black leaves and dry grey corn cobs. It grows out of one long, low bank of dark earth, from its far end to its near end without the smallest gap.",
+    "after": "The same long bank of dark earth with the far part and the near part of the same wall of black corn still standing on it. In the middle a wide gap has been cut, with only short, pale, cut stubs in the earth, and the cut black stalks lie in a flat heap against the foot of the near part."
+   },
+   "height": 1.8
   }
  ]
 }

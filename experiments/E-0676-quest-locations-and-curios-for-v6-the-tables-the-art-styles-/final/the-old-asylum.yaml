@@ -67,7 +67,7 @@ rooms:
   cover: half covered
   holds: [fight, boss]
   picture: q068-r12
-  words: "A great hall in an old asylum, split open from the floor to the roof. One gigantic purple tentacle, thicker than an oak, with pale round suckers, has burst up through the back of the hall, bends once under the vault and goes out through a huge ragged hole in the roof. Tall barred windows hang crooked in the cracked white walls, green tiles have fallen off, iron beds are pushed into heaps at both sides, and a broken staircase ends in the air."
+  words: "A great hall in an old asylum, split open from the floor to the roof. One gigantic purple tentacle, thicker than an oak, with pale round suckers, has burst up through the back of the hall, bends once under the vault and goes out through a huge ragged hole in the roof. Tall barred windows hang crooked in the cracked white walls, iron beds are pushed into heaps at both sides, and a broken staircase ends in the air."
   light: "soft, pale daylight falling through the broken roof, cool green shade along the walls"
 curios:
 - name: Patients' patchwork monster
@@ -196,4 +196,4 @@ curios:
   rooms: [Exercise yard, Corridor of cells]
   after: The gate stands wide open, with no tentacles left on its bars.
   picture: q068-w1
-  words: {title: "An iron gate between two brick posts, wrapped in tentacles, almost twice as high as a grown person.", before: "Two square posts of dark red brick, each with a stone ball on top, one at the far end and one at the near end. A high double gate of black iron bars hangs between them, shut. Thick, shiny violet tentacles with pale suckers grow up out of the ground at the foot of the gate, wind in and out between all the bars and are knotted around the place where the two wings meet.", after: "The same two brick posts. Both wings of the iron gate stand wide open, each folded back against its own post, their black bars clean and bare, with no tentacle anywhere, and the whole way between the posts is free."}
+  words: {title: "An iron gate between two brick posts, wrapped in tentacles, almost twice as high as a grown person.", before: "Two square posts of dark red brick, each with a stone ball on top, one at the far end and one at the near end. A high double gate of black iron bars hangs between them, shut. Thick, shiny violet tentacles with pale suckers grow up out of the ground at the foot of the gate, wind in and out between all the bars and are knotted around the place where the two wings meet.", after: "The same two brick posts. Both wings of the iron gate stand wide open, each folded back against its own post, their black bars clean and bare, with no tentacle anywhere, and one looks straight through between the posts."}

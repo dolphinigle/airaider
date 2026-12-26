@@ -12,6 +12,9 @@ rooms:
   ground: Trodden flat rock
   cover: indoors
   holds: [fight, curio]
+  picture: q093-r2
+  words: "A long, low mine tunnel in dark rock that runs straight away into the depth. Rusty rails come out of the darkness in the middle of the back and curve off to one side. Wooden props lean at all angles along both walls, and an old iron lamp hangs on every second prop, each with a small pale blue flame, a long line that grows smaller and smaller. A tipped-over ore tub and broken pickaxes lie by the wall."
+  light: "pale blue light from the row of old lamps, wet blue gleams on the rock, black between the props"
 - name: Hanging clothes room
   concept: A high room where the coats, trousers and boots of a hundred miners hang from the roof on long chains.
   ground: Wet stone tiles
@@ -64,6 +67,9 @@ rooms:
   ground: A broad rock edge
   cover: indoors
   holds: [fight, boss]
+  picture: q093-r12
+  words: "An enormous round mine shaft opens behind a broad floor of rock, and a pale blue glow rises out of it like light out of deep water. Its far wall goes around in a great curve, with wooden galleries, ladders tied to ladders and small dark tunnel mouths on every level. Dozens of thick ropes with iron buckets hang down into the glow from huge wooden wheels on a crooked timber tower, which stands over the far side."
+  light: "a pale blue glow rising out of the pit onto the ropes and ladders, the roof lost in darkness"
 curios:
 - name: Rusty ore crusher
   concept: A rusty iron ore crusher with a big wheel on its side, a fat lump of gold stuck between its jaws.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Rail tunnel, Hanging clothes room]
   after: He sits eating on an old barrel, and the iron box is gone.
+  picture: q093-c1-1
+  words: {title: "A ghostly miner eating his lunch.", before: "a grown, stout miner with a big moustache, pale blue and see-through, in a leather cap with a small lamp, a patched shirt and heavy boots, sitting on a small locked iron box and biting into a thick sandwich. The dark iron box with its lock shows clearly through his see-through legs and coat, and he shifts about uncomfortably on it.", after: "the same pale blue, see-through miner with the same moustache, cap and clothes, sitting comfortably on an old wooden barrel and biting into his sandwich with shut eyes and full cheeks. There is no iron box."}
 - name: Woman on a well winch
   concept: A round stone well, full to the brim, a soaking wet catfolk woman clinging to the winch above it with arms and legs.
   kind: person
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Rail tunnel, Flooded hall]
   after: The cart is bare and rusty, with only a few pale stumps on it.
+  picture: q093-c1-2
+  words: {title: "A rusty mine cart full of crystals, as high as a grown person.", before: "a square, rusty iron mine cart on four small iron wheels, overgrown all over, from its wheels to its rim, with long, pointed, clear turquoise crystals that stick out of it on all sides like the spines of a hedgehog and tower above it in a thick bunch.", after: "the same rusty iron mine cart on the same four wheels, bare, brown and empty, only a few short, pale, broken stumps of crystal still sitting on its sides."}
 - name: Heap of coal
   concept: A shining black heap of coal as high as a person, with a broad shovel stuck in it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Pump tunnel, Collapsed tunnel, Rail tunnel]
   after: A path leads through the middle of the rocks, and the hand cart is full of stones.
   classic: cave-in with a hand cart
+  picture: q093-w1
+  words: {title: "A heap of fallen rocks with a wooden hand cart before it, twice as high as a grown person.", before: "A long, steep heap of big, jagged, dark grey rocks with two broken wooden props sticking out of it, twice as high as a person, reaching from its far end to its near end without a gap. Close before its near end, touching the stones, stands an empty wooden hand cart with two wheels and two handles.", after: "The same heap of dark rocks, opened in the middle by a clear gap down to the ground, as wide as a door, with steep walls of rock at the far part and at the near part. The same hand cart stands in its old place at the near end, piled high with grey stones."}

@@ -38,6 +38,9 @@ rooms:
   ground: Clean golden straw
   cover: indoors
   holds: [fight, curio]
+  picture: q337-r7
+  words: "A high, clean stable with a row of wooden stalls along the back, their round-arched doors painted in turn red, blue, green and yellow. No horse is in them: over each low door hangs a horse's long chequered coat in two colours, and on a peg above it a shining steel horse helmet with a tuft of tall feathers. Striped lances stand in a rack, polished saddles on wooden beams, and lanterns and small flags hang from the rafters."
+  light: "warm daylight from high windows, golden reflections from the straw"
 - name: Adventurers' guild hall
   concept: A timbered hall with long tables, a dragon skull over the fireplace and a notice board covering a whole wall.
   ground: Scratched old floorboards
@@ -64,6 +67,9 @@ rooms:
   ground: Polished chequered tiles
   cover: indoors
   holds: [fight, boss]
+  picture: q337-r12
+  words: "A long, high hall with grey stone columns. Along its back wall stands a row of empty suits of shining armour, each sitting on a life-size carved wooden horse with a painted coat, every lance raised upright. Old, faded, torn flags in many colours hang close together from the vault above them, golden cups shine in wall niches, and in the middle, on three steps, stands a stone pillar with one great golden cup."
+  light: "calm, warm light from iron chandeliers, soft shade in the vault"
 curios:
 - name: Straw dragon with purse
   concept: A big straw dragon on wheels with a fat purse of gold in its open jaws, for the knights to hit with their lances.
@@ -74,6 +80,8 @@ curios:
   holds: [gold]
   rooms: ["Jousters' practice yard", Archery range, Jousting field]
   after: The straw dragon's jaws are empty, with loose straw sticking out of its nose.
+  picture: q337-c1-1
+  words: {title: "A straw dragon on wheels, higher than a grown person.", before: "a big dragon made of bundled yellow straw tied with cords, with green painted canvas wings, wooden horns and red button eyes, standing on a flat wooden board with four small wheels. Its long neck is raised, and in its wide open jaws with wooden teeth sits a fat brown leather purse, bulging with gold coins.", after: "the same straw dragon on the same board with four wheels, its jaws wide open and empty, a bunch of loose straw sticking out of its burst nose and a few stalks lying on the board."}
 - name: Box under an anvil
   concept: A heavy black anvil on a thick block of wood, a small iron treasure box with a golden lock wedged under one end of it.
   kind: thing
@@ -83,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: ["Armourers' street", Jousting horse stable]
   after: The anvil stands flat on its block, with nothing under it.
+  picture: q337-c1-2
+  words: {title: "An anvil on a block of wood with a box under it, chest-high to a grown person.", before: "a thick, round block of wood with iron hoops and on it a big, heavy, black anvil with a pointed horn. The anvil sits slantwise, because a small iron treasure box with a golden lock is wedged under one of its ends and lifts it up.", after: "the same black anvil on the same block of wood, now standing flat and level on it, with nothing under it and no box anywhere."}
 - name: Adventurer nobody picked
   concept: A huge, shy dragonkin man with a packed rucksack, sitting all alone in the middle of a bench made for five.
   kind: person
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Flag gate, Archery range, Jousting horse stable]
   after: They stand on the left and the right of the gate, still bowing to each other, and the way between them is free.
+  picture: q337-w1
+  words: {title: "Two knights bowing in a narrow gate, the gate nearly twice as high as a grown person.", before: "A narrow gate of two carved wooden posts, one at its far end and one at its near end, with a chequered beam and little flags across their tops. In the gate, stuck side by side shoulder to shoulder and filling it completely, stand two broad grown men in full plate armour with open visors, whole from head to foot, one in blue with a black moustache, one in red with a blond beard. Each bows and points with a polite hand for the other to go first.", after: "The same gate with its beam and flags, the way between its posts free. The same man in blue stands upright close beside the far post and the same man in red close beside the near post, both a step out of the way, and they still bow to each other across the empty gate, smiling politely."}

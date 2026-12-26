@@ -8,6 +8,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: snowy pass
+  picture: q052-r1
+  words: "A narrow pass climbs between two steep, smooth, white slopes that meet in a deep V at the middle of the picture. A line of old stone waymarkers, man-high, square and leaning in different directions, leads up through it, each with a cap of snow and a faded red band painted around it. Dark rocks break through the snow here and there, a torn rope fence hangs between iron stakes, and a single far peak stands in the opening."
+  light: "soft, even, cold daylight, pale blue shade in the snow"
 - name: Clawed cliff
   concept: A high wall of black rock with claw marks in it as long as ships.
   ground: A broad black ledge
@@ -63,6 +66,9 @@ rooms:
   ground: Scorched flat rock
   cover: outdoors
   holds: [fight, boss]
+  picture: q052-r12
+  words: "The flat top of a mountain, ringed at the back by a half circle of tall, curved black rocks like the teeth in a lower jaw. In their middle lies the dragon's bed, a giant flat heap of burned tree trunks, bleached ribs and horned skulls, pressed into a round hollow. Soot blackens the rocks behind it, a few huge red scales lie in the ash at its rim, and far snowy ranges show through the gaps."
+  light: "soft, even, high mountain daylight, cool grey shade between the black rocks"
 curios:
 - name: Gold in the rock
   concept: A black rock split open by a dragon's claws, with a thick vein of gold shining in the crack.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: ["Climbers' graves", Snowy pass]
   after: The lump of iron is bent open like a peeled orange, and there is nothing inside.
+  picture: q052-c1-1
+  words: {title: "A round lump of crushed armour, waist-high to a grown person.", before: "a suit of steel plate armour, chewed and crushed into one big round ball: a dented helmet with a closed visor, a breastplate, gauntlets and leg pieces, all bent around each other, with deep round tooth holes in them. It is empty, with nobody in it. The corner of a small brass-bound box looks out from a gap between two plates.", after: "the same lump of steel armour in the same place, its bent plates peeled open outwards on all sides like the skin of an orange, so that one looks into its hollow, empty middle, the dented helmet lying beside it, and no box."}
 - name: Hungry climber
   concept: A strong orc woman in thick furs, sitting on her backpack and staring sadly into an empty cooking pot.
   kind: person
@@ -118,6 +126,8 @@ curios:
   holds: [goods]
   rooms: [Snowy pass, "Climbers' hut"]
   after: The sledge with the broken runner is empty.
+  picture: q052-c1-2
+  words: {title: "A loaded wooden sledge, waist-high to a grown person.", before: "a long wooden sledge, one of its two runners snapped in the middle, so that it sags to one side, loaded high with coils of climbing rope, brass lamps, rolled red and grey woollen blankets and iron ice axes, all tied down with a leather strap.", after: "the same long sledge in the same place, sagging on the same snapped runner, its slats bare, only the loose leather strap lying across it."}
 - name: Sleeping dragon
   concept: A grey dragon as big as a cart, asleep with its chin on its front claws and a ruby ring on one of them.
   kind: animal
@@ -184,3 +194,5 @@ curios:
   rooms: [Snowy pass, Scorched snowfield, Clawed cliff]
   after: The boulder lies split in two halves, with a wide gap between them.
   classic: great boulder
+  picture: q052-w1
+  words: {title: "A round boulder stuck between two rocks, twice as high as a grown person.", before: "Two sharp-edged dark grey rocks, one at the far end and one at the near end, and jammed between them one gigantic, smooth, almost perfectly round pale grey boulder, twice as high as a person, touching both, a cap of snow on its top. There is no gap beside it or under it.", after: "The same two dark rocks. The same pale boulder is split cleanly in two halves with flat, fresh, light inner faces: one half leans against the far rock, the other half against the near rock, and between the two flat faces a wide way is open."}

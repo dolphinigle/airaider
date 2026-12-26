@@ -12,6 +12,9 @@ rooms:
   ground: Flat hot sand
   cover: outdoors
   holds: [fight, curio]
+  picture: q145-r2
+  words: "A long hedge of giant flytraps grows out of the sand along the whole back, their thick green stems twisted together below, their wide double mouths at the height of a house, open and deep red inside, with rows of long green teeth along the edges. Sticky drops shine on them. Old straw hats, a saddle and a torn parasol hang caught between the leaves, and the tips of date palms show over the top of the hedge."
+  light: "even, hot daylight, warm red glimmer inside the open mouths"
 - name: Jug plant grove
   concept: Meat-eating plants like huge green jugs with lids, each as high as a house.
   ground: Sand and dry leaves
@@ -62,6 +65,9 @@ rooms:
   ground: A broad sandy shore
   cover: outdoors
   holds: [fight, boss]
+  picture: q145-r12
+  words: "A plant as big as a castle stands in the middle of a round green pool. Its body is a huge, swollen, green and purple pitcher with red veins, and its wide red mouth opens to the sky. A dozen long arms with smaller closed mouths hang down around it over the water, and leaves as large as roofs lie on the pool. Tall date palms lean away from it at both sides, and yellow dunes rise behind."
+  light: "plain, even desert daylight, a green shimmer from the pool on the giant leaves"
 curios:
 - name: Plant with stomach ache
   concept: A fat jug-shaped plant, green in the face and bent with stomach ache, gold coins dribbling out of its mouth.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Eaten caravan, Flytrap hedge]
   after: The long arms hang down dull and dry, and the box is gone.
+  picture: q145-c1-1
+  words: {title: "A red plant with sticky arms, as high as a grown person.", before: "a red plant with a low ring of green leaves on the ground and a dozen long, curling red arms, as high as a person, covered with fine hairs, each hair tipped with a clear glittering drop of glue. A small black iron box is stuck fast in the middle of the arms, long threads of glue stretching from it.", after: "the same plant in the same place with the same ring of green leaves, its long arms hanging down dull, brownish and dry, without a single drop, and no box anywhere."}
 - name: Man in a jug plant
   concept: A giant plant shaped like a jug with a wet, worried man in it, only his head and arms above its edge.
   kind: person
@@ -110,6 +118,8 @@ curios:
   holds: [material]
   rooms: [Spat-out heap, Dune of lost bags]
   after: The brown mouth hangs open without a single tooth.
+  picture: q145-c1-2
+  words: {title: "A dead flytrap with sparkling teeth, a little higher than a grown person.", before: "a dead, dried-up giant flytrap on a thick, crooked brown stalk with a few withered leaves and spread roots at its foot, a little higher than a person. Its brown, wrinkled double mouth stands wide open, and both its edges are set with long, clear, pointed teeth that sparkle like cut diamonds.", after: "the same dried-up brown flytrap on the same stalk in the same place, its double mouth hanging wide open, both edges bare with only small empty notches, and not a single tooth."}
 - name: Jars of olives
   concept: Three big clay jars full of green olives in a wooden frame, one of them already gripped by a thin green vine.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Inside a closed leaf, Flytrap hedge, Blue oasis pool]
   after: Both mouths are shut tight, and the two necks lean far apart, with a wide gap between them.
   classic: meat-eating plant
+  picture: q145-w1
+  words: {title: "A meat-eating plant with two heads, nearly twice as high as a grown person.", before: "A giant meat-eating plant with two thick green necks, which grow out of one low, flat knot of roots and leaves, one neck rising at the far end and one at the near end. The two necks bend towards each other, and their two huge red heads with yellow spots meet in the middle, mouths wide open, full of long green teeth, with long red tongues, and close the whole way.", after: "The same plant with its same two green necks, which bend far away from each other, one out over the far end and one out over the near end, both red heads with their mouths shut tight and turned away, looking offended, and a wide open gap between them over the low flat roots."}

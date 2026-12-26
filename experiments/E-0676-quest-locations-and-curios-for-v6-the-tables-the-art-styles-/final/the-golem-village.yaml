@@ -65,6 +65,9 @@ rooms:
   ground: Pale paving in rings
   cover: outdoors
   holds: [fight, boss]
+  picture: q297-r12
+  words: "A round village square with a stout, square stone tower at its back. On the tower's flat top a giant stone figure stands wide-legged and lifts a stone hammer over a bronze bell as big as a house, green with age, that hangs in a frame of whole tree trunks beside him. Low, thick-walled houses of round boulders with grass roofs and very high doors stand around the square, with stone benches and giant clay flower pots before them."
+  light: "soft, friendly, even daylight, cool shade beside the tower"
 curios:
 - name: Golem planting coins
   concept: A clay golem kneeling at a stone trough of earth, planting gold coins like cabbages in dead straight rows.
@@ -84,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Gate of flower pots, Street of giant doors]
   after: The two slices of stone bread lie on top of each other, with nothing between them.
+  picture: q297-c1-1
+  words: {title: "A giant sandwich of two slices of stone on a stone stool, waist-high to a grown person.", before: "a low, round stone stool, and on it a sandwich for a golem, together as high as a person's waist: two thick, square slices of bread, cut of pale grey stone with a darker stone crust, one above the other. Between them, instead of ham, a small locked iron box is squeezed in, its lock looking out at the front, and a stone lettuce leaf hangs out beside it. One corner of the upper slice is bitten off.", after: "the same stone stool with the same two slices of stone bread lying flat on top of each other, the bitten corner on the upper one, with nothing between them, and no box."}
 - name: Woman on giant chair
   concept: A dragonkin woman in travel armour, sitting on a stone chair that is higher than she is, unable to get down again.
   kind: person
@@ -129,6 +134,8 @@ curios:
   holds: [valuable item]
   rooms: ["Rune-binder's workshop", Below the giant steps]
   after: It sits there with its eyes closed, humming the tune, and its hands are empty.
+  picture: q297-c1-2
+  words: {title: "A huge stone golem sitting on the ground with a tiny music box, nearly one and a half times as high as a grown person.", before: "a huge golem built of round grey boulders with moss on its shoulders, sitting on the ground with its legs stretched out, still higher than a standing person. Between two thick stone fingers it holds one tiny golden music box with a little crank very gently to the side of its head, and its round blue glowing eyes look wide with wonder.", after: "the same huge stone golem sitting in the same place in the same way, its eyes closed to two gentle curved lines, its head tilted and its stone mouth humming, both big hands lying open and empty on its knees, and no music box."}
 - name: Golem with tea tray
   concept: A stone golem in a small white apron, bowing with a tray of tea and cakes for guests who never came.
   kind: person
@@ -188,3 +195,5 @@ curios:
   rooms: [Gate of flower pots, Street of giant doors, Perfect cabbage garden]
   after: It has stepped out of the gateway and salutes beside it, and the way is free.
   classic: door guard
+  picture: q297-w1
+  words: {title: "An iron golem filling a stone gateway, twice as high as a grown person.", before: "A stone gateway of two thick posts of rounded grey blocks, one at the far end and one at the near end, with a heavy stone beam across them. In it stands a broad golem of dark riveted iron plates, whole and upright, facing the heroes, with a small round head like a helmet and one yellow glowing eye slit. Its iron shoulders touch both posts, and it holds one big flat hand up to stop everybody.", after: "The same stone gateway, empty and free. The same iron golem stands outside, close beside the near post, stiff and straight, one arm at its side and the other iron hand raised to its brow in a salute."}

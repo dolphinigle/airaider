@@ -12,6 +12,9 @@ rooms:
   ground: White marble slabs
   cover: outdoors
   holds: [fight, curio]
+  picture: q230-r2
+  words: "The front of a white marble palace. Two wide, curving stairs with a red carpet and carved railings sweep up from both sides and meet at a high terrace, behind which tall golden doors stand open to a hall full of golden light. Big red and white roses carved from stone climb over the railings, marble vases with black feathers stand on every landing, and tall golden candle stands and dark clipped trees line the foot of the stairs."
+  light: "even, cool light on the white marble, a warm golden glow out of the open doors"
 - name: Guests' cloakroom
   concept: A low room with endless rows of black cloaks, top hats and walking sticks behind a long wooden counter.
   ground: Soft grey carpet
@@ -64,6 +67,9 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
   classic: black sun or red moon
+  picture: q230-r12
+  words: "One gigantic, round, blood-red full moon, painted solid with its dark patches, fills half of a black-violet sky and stands low behind a round dance floor. Broken white marble columns of different heights stand in a half circle before it, some still joined by pieces of carved beam, with black roses climbing up them. Between them stand golden candle stands with many arms, a golden harp and a black piano, and torn red silk scarves hang from the columns."
+  light: "an even, dim red light over the white columns, small warm candle flames"
 curios:
 - name: Wheel of fortune
   concept: A tall painted wheel of fortune on a stand, with one golden field and a bowl of gold coins at its foot.
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: ["Guests' cloakroom", Red palace stairs]
   after: The tower of presents still stands, and the iron box at its bottom is gone.
+  picture: q230-c1-1
+  words: {title: "A swaying tower of presents on an iron box, nearly one and a half times as high as a grown person.", before: "a tall, crooked tower of about nine wrapped presents, square, flat and round, in red, black, silver and violet paper with big silk ribbons and bows, stacked on each other and leaning a little to one side and back. The whole tower stands on one small, strong black iron box with a lock, which rests on the ground at the very bottom.", after: "the same crooked tower of the same nine presents, still whole, now standing directly on the ground, lower by the height of the iron box, its lowest present touching the ground, and no iron box anywhere."}
 - name: Waiter in a collar
   concept: A huge orc in a waiter's suit that is far too tight, an iron collar on his neck, holding a tray of tiny glasses.
   kind: person
@@ -121,6 +129,8 @@ curios:
   rooms: [Ball dressing room, "Guests' cloakroom"]
   after: The three dummies stand there bare.
   classic: fine dresses
+  picture: q230-c1-2
+  words: {title: "Three tailor's dummies in ball gowns, as high as a grown person.", before: "three headless and armless tailor's dummies of cream-coloured cloth, each on a wooden pole with three short feet, standing close side by side. They wear splendid ball gowns with wide skirts and lace: one of red silk with roses, one of black silk with silver embroidery, one of shining silver silk with pearls. The wide skirts touch each other.", after: "the same three headless, armless cream-coloured cloth dummies on the same wooden poles with three feet, standing in the same places, plain, smooth and without any gown, only a few pins stuck in the cloth."}
 - name: Ghostly instruments
   concept: A violin, a flute and a cello of pure gold, set with jewels, playing by themselves on three velvet chairs in blue ghost light.
   kind: thing
@@ -186,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Carriage drive, Red palace stairs, Bridge between the towers]
   after: He bows and points the way, and both golden doors stand wide open.
+  picture: q230-w1
+  words: {title: "Two closed golden doors with a tall doorman before them, the doors nearly twice as high as a grown person.", before: "Two tall, closed golden doors with hammered roses and bats in a white marble frame, one side of the frame at the far end and one at the near end, filling the whole way. In front of their middle, upright and whole, stands a very tall, thin, pale grown vampire man with grey hair combed flat, a long nose and a long red coat with golden buttons, white gloves and black boots, his arms folded, looking down at the heroes with a haughty face.", after: "The same white marble frame, both golden doors swung wide open, the way through it empty and free. The same man with the same face, grey hair and red coat stands close beside the far side of the frame, bowing deeply, one white-gloved hand pointing through the doors."}

@@ -13,7 +13,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   picture: q077-r2
-  words: "A spotless street of small, narrow houses standing wall to wall across the whole picture, in pink, pale yellow and sky blue, again and again in the same order. Each has exactly the same white door with a brass knocker, the same two windows with lace curtains, the same red flower box, the same green bench and the same round clipped little tree beside it. Their pointed roofs make one even row of teeth, and thin brass pipes run up every chimney."
+  words: "A spotless street of small, narrow houses standing wall to wall across the whole picture, in pink, pale yellow and sky blue. Each has exactly the same white door with a brass knocker, the same two windows with lace curtains, the same red flower box, the same green bench and the same round clipped little tree beside it. Their pointed roofs make one even row of teeth, and thin brass pipes run up every chimney."
   light: "soft, mild, even daylight, hardly any shade"
 - name: Town bakery
   concept: "A warm bakery with a big brick oven like a smiling mouth, long kneading tables and stacked sacks of flour."
@@ -67,7 +67,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   picture: q077-r12
-  words: "A huge vaulted cellar filled at the back by a brass machine as big as a castle: a round belly with a wide row of polished white keys that looks like a grinning mouth, two great round glass windows above it like eyes, and towers of boilers, wheels and pistons at both sides. Dozens of brass pipes rise from its top and spread over the whole vault, thin violet threads of light running up inside them through little glass pieces. Levers and dials stand along its foot."
+  words: "A huge vaulted cellar filled at the back by a brass machine as big as a castle: a round belly with a wide row of polished white keys that looks like a grinning mouth, two great round glass windows above it like eyes, and towers of boilers, wheels and pistons at both sides. Dozens of brass pipes rise from its top and spread over the whole vault, thin violet threads of light running up inside them."
   light: "violet light from the glass windows and pipes, warm gleams on brass, dark brick corners"
 curios:
 - name: Giant piggy bank
@@ -101,7 +101,7 @@ curios:
   rooms: [Identical houses, Behind the house fronts]
   after: "He grins with all his real teeth, and the wooden smile lies broken in two at his feet."
   picture: q077-c1-2
-  words: {title: "A wolfkin man in a flowery apron.", before: "a grown wolfkin man with a man's face, brown wolf ears, brown hair and a short beard, a bushy tail behind him, in a white shirt and a pink apron with a pattern of flowers. He holds a flat painted wooden mouth, a wide red smile with white teeth, on a little stick in front of his own mouth. Above it his eyes are wide, wet and worried.", after: "the same man with the same face, ears, beard and flowery apron, standing with his fists on his hips and grinning broadly with his own real teeth, his eyes happy, the painted wooden smile lying broken in two at his feet."}
+  words: {title: "A wolfkin man in a flowery apron.", before: "a grown furry wolfkin man with a wolf's head and snout, brown fur all over and a bushy tail, in a white shirt and a pink apron with a pattern of flowers. He holds a flat painted wooden mouth, a wide red smile with white teeth, on a little stick in front of his own snout. Above it his eyes are wide, wet and worried.", after: "the same man with the same wolf's face, brown fur and flowery apron, standing with his fists on his hips and grinning broadly with his own real teeth, his eyes happy, the painted wooden smile lying broken in two at his feet."}
 - name: Lucky necklace seller
   concept: "A slick man in a checked coat between the shafts of a handcart, selling glowing silver collars from it as lucky necklaces."
   kind: person

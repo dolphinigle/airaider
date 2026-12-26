@@ -32,6 +32,9 @@ rooms:
   ground: Packed rubble
   cover: indoors
   holds: [fight, curio]
+  picture: q043-r6
+  words: "A narrow mine tunnel in dark brown rock, leading back in a slight curve. Charred black wooden props, some burnt as thin as a wrist, hold up its roof one behind another. Along its middle, at the back, run iron rails that the heat has bent upwards into waves and loops like ribbon, an ore cart sunk together beside them like a melted candle. Smooth black tongues of cooled lava hang from side cracks in the walls."
+  light: "dim orange light from embers in the props and a red glow at the far bend of the tunnel"
 - name: Fire worm tunnels
   concept: Round tunnels with smooth, melted walls crossing each other in every direction, their edges still glowing.
   ground: Glassy black rock
@@ -63,6 +66,9 @@ rooms:
   ground: Flat black flagstones
   cover: indoors
   holds: [fight, boss]
+  picture: q043-r12
+  words: "A huge cavern of black rock, its whole back taken up by one round iron gate as high as a castle, like the lid of an enormous pot, covered with rivets and a ring of worn demon faces. Four giant rusty chains are stretched crosswise over it and end in iron rings in the rock. Red light seeps out in a thin line all around its edge, and long black stone spikes hang from the roof in front of it."
+  light: "dim red glow from the crack around the gate, two fire bowls beside it, the cavern roof black"
 curios:
 - name: Boulder with gold
   concept: A grey boulder with a thick vein of shining gold running all through it.
@@ -74,6 +80,8 @@ curios:
   rooms: [Melted mine tunnel, Lava stream cave]
   after: The boulder has a deep, dark, empty crack where the gold was.
   classic: ore vein in a rock
+  picture: q043-c1-1
+  words: {title: "A grey boulder with a vein of gold, chest-high to a grown person.", before: "a big, rough grey boulder, and running slantwise through it from its top to its foot one thick, crooked vein of shining pure gold, as wide as a hand, with thinner golden branches at its sides.", after: "the same grey boulder in the same place, with a deep, dark, crooked, empty crack running slantwise from its top to its foot where the gold was, fresh pale chisel marks along its edges, and no gold anywhere."}
 - name: Overturned ore cart
   concept: A heavy iron ore cart lying upside down, with the corner of a small iron box sticking out from under it.
   kind: thing
@@ -83,6 +91,8 @@ curios:
   holds: [loot box]
   rooms: [Melted mine tunnel, Endless stair]
   after: The cart still lies upside down, with nothing sticking out from under it.
+  picture: q043-c1-2
+  words: {title: "An overturned iron ore cart, waist-high to a grown person.", before: "a heavy, rusty iron ore cart lying upside down, its four small iron wheels up in the air, its rim flat on the ground, some lumps of dark ore spilled around it. The corner of a small iron box with a brass lock sticks out from under its rim, pinched fast by the weight.", after: "the same ore cart lying upside down in the same place, its four wheels in the air, its rim lying flat and closed on the ground all around, with nothing sticking out from under it."}
 - name: Miner without light
   concept: A dragonkin woman with a miner's helmet and pickaxe, sitting on a rock in the dark and shaking a lamp that has gone out.
   kind: person
@@ -184,3 +194,5 @@ curios:
   rooms: [Smoking cave mouth, Deep stairwell, Melted mine tunnel]
   after: The block stands on the plate, and the stone door is wide open.
   classic: stone block to push
+  picture: q043-w1
+  words: {title: "A stone door in its frame with a square block beside it, almost twice as high as a grown person.", before: "A thick frame of carved black stone standing by itself, one post at its far end, one post at its near end and a heavy beam across them, closed by one smooth, grey, shut stone door. In front of the near post lies a square, slightly raised stone plate with a carved border, empty. Beside it, on the bare ground, stands a square stone block as high as a person's hip, with the same carved border, just the size of the plate.", after: "The same black stone frame, its grey stone door now swung wide open and away from us, one looking through the free doorway. The same square stone block stands exactly on the plate in front of the near post, which has sunk down level with the ground."}

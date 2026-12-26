@@ -22,7 +22,10 @@
     "fight",
     "curio"
    ],
-   "classic": "burned forest"
+   "classic": "burned forest",
+   "picture": "q041-r2",
+   "words": "Countless bare, charred black tree trunks stand close together, one behind another, fading into thin white smoke. None has a leaf or a small branch left, and in the cracks of their bark thin lines of orange embers still glow. One thick trunk in the middle has snapped and leans against its neighbours like a fallen gate. Grey ash lies in soft drifts around their roots, and a few scorched antlers and stones look out of it.",
+   "light": "soft, pale, even daylight through the smoke, small orange glows in the bark"
   },
   {
    "name": "Fire fighters' clearing",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q041-r12",
+   "words": "A dead oak as big as a castle, its bark burnt to black scales, stands split down the middle from its crown to its roots. In the tall, pointed split glows a red gate to another world: slowly turning red light with dark shapes of spiky mountains far inside. The two halves of the tree lean apart like gateposts, their bare branches clawing at the sky, and roots as thick as houses curl over black, smoking stones on both sides.",
+   "light": "soft, dim, smoky daylight, a deep red glow out of the split in the tree"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Burned forest",
     "Fire fighters' clearing"
    ],
-   "after": "The stump is black and cold, and its hollow is empty."
+   "after": "The stump is black and cold, and its hollow is empty.",
+   "picture": "q041-c1-1",
+   "words": {
+    "title": "A hollow burning tree stump, waist-high to a grown person.",
+    "before": "a wide, hollow, charred tree stump with a jagged rim and thick roots, full of leaping orange flames that rise above its rim. Through a gap broken in its front one sees a small iron box standing in the middle of the fire, its edges glowing dark red.",
+    "after": "the same hollow stump with the same jagged rim and the same gap in its front, black, cold and wet, without fire or smoke, only grey ash on the bottom of its empty hollow, and no box."
+   },
+   "height": 0.85
   },
   {
    "name": "Sad forester",
@@ -278,7 +291,14 @@
     "Forester's house",
     "Burned forest"
    ],
-   "after": "The split trunk is empty, with a few last drops of honey running down its bark."
+   "after": "The split trunk is empty, with a few last drops of honey running down its bark.",
+   "picture": "q041-c1-2",
+   "words": {
+    "title": "A split hollow tree trunk full of honeycombs, a third higher than a grown person.",
+    "before": "a thick, broken-off, hollow tree trunk standing upright on its roots, its grey-brown bark scorched at the edges. It is split open in front from top to bottom, and its whole inside is packed with golden honeycombs, layer under layer, clear honey dripping from them in long threads.",
+    "after": "the same split tree trunk in the same place, its long hollow quite empty and dark brown inside, with only three or four last drops of golden honey running down the bark below the split."
+   },
+   "height": 1.35
   },
   {
    "name": "Burning forest shrine",
@@ -458,7 +478,14 @@
     "Burned forest"
    ],
    "after": "The two black trunks stand alone, with only a strip of grey ash between them.",
-   "classic": "wall of fire"
+   "classic": "wall of fire",
+   "picture": "q041-w1",
+   "words": {
+    "title": "A wall of flames between two black tree trunks, twice as high as a grown person.",
+    "before": "Two thick, bare, charred black tree trunks, one at the far end and one at the near end, and between them a roaring wall of orange and yellow flames, rising from a low heap of glowing branches along the ground, as high as the trunks themselves, so dense that one cannot see through it. It licks at both trunks and fills the whole way.",
+    "after": "The same two black tree trunks in the same places, thin smoke rising from them, and no flame anywhere. Between them there is only a flat strip of cold grey ash on the ground, and the way over it is free."
+   },
+   "height": 1.95
   }
  ]
 }

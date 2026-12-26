@@ -1,70 +1,306 @@
 {
-"q091": {"rooms": {
- "Dusty attic": {"words": "A long attic under a steep bare roof, its dark beams meeting high above like the ribs of a ship. One round window with a cross of thin bars sits at the far end, and everything in front of it is crammed along both sides: old travel trunks with brass corners, tall empty birdcages, three dress dummies in faded silk gowns, a rocking horse, rolled carpets, a cracked mirror under a grey sheet. Thick cobwebs hang from beam to beam, and dust lies on it all like snow.", "light": "pale light from the round window, dust floating in it, soft brown darkness under the roof"},
- "Ghost calling room": {"words": "A round tower room. In its middle, far back, stands a huge round table of black polished wood with a ring of tall, empty, carved chairs around it, a few pushed back, and a glass ball on a silver claw in its centre. The curved walls behind are all shelves from the floor to the pointed ceiling, and on every shelf burn white candles, hundreds of them, their wax hanging down in long curtains. Dark purple drapes frame two narrow windows, and a brass star hangs over the table.", "light": "warm, trembling light from hundreds of candles, a cold blue gleam in the glass ball"}},
-"curios": {
- "Haunted umbrella stand": {"title": "A tall umbrella stand full of umbrellas, a little higher than a grown person's chest.", "before": "a tall, round umbrella stand of black iron with curled bars, crammed with black umbrellas, their handles down. Two of them have burst open by themselves like black flowers, others are half open, with small curved white lines of movement around them, and in the narrow space between their sticks the lid of a small locked box looks out.", "after": "the same iron umbrella stand with the same black umbrellas, all of them shut and rolled up tightly, standing quietly side by side, a gap in the middle of them where the box was.", "height": 0.95},
- "Torn armchair": {"title": "A fat old armchair, as high as a grown person's chest.", "before": "a fat old armchair with a high round back, rolled armrests and short lion's feet, covered in faded dark green velvet. Its seat has burst open in a long tear, white stuffing and two bent springs push out, and many gold coins shine between them, a few already lying on the edge of the seat.", "after": "the same old green armchair in the same place, its seat and its back cut wide open, white stuffing hanging out in big tufts over the armrests and the front, the springs bare, and not one coin in it.", "height": 0.85},
- "Ghost butler at the gate": {"title": "An iron garden gate with a ghostly butler before it, almost twice as high as a grown person.", "before": "Two tall stone posts with stone urns on top, one at the far end and one at the near end, and a high garden gate of black curled iron shut between them. In front of its middle stands a stiff, thin, elderly butler, pale blue and see-through, the iron bars showing faintly through him, in a tailcoat and white gloves, his nose high. He faces the heroes and holds out an empty silver tray to them on one hand.", "after": "The same two stone posts with the same urns, both wings of the iron gate swung wide open, each folded back against its own post, the way between them free. The same pale blue butler in the same tailcoat stands in front of the far post in a deep bow, the silver tray under his arm.", "height": 1.8}}},
-"q092": {"rooms": {
- "Abandoned camp": {"words": "A half circle of six big, round tents of brown and white fur, sunk to their middles in snowdrifts on a high mountain field. Their entrance flaps are torn and frozen stiff in the air, thick icicles hang from their poles, and the ropes that hold them stand as rigid as iron rods. Between them lie a sledge on its side, a black kettle on a tripod filled with snow, snowshoes stuck upright and a bent flagpole. Steep, blue-white ice cliffs rise behind.", "light": "soft, cold, even daylight, blue shade in the hollows of the snow"},
- "Frozen expedition": {"words": "A vast ice cave with a high vault of blue ice. Its whole back wall is one sheet of clear ice as thick as a house, and inside it, as if behind glass, a complete camp hangs frozen: five yellow tents, two long sledges packed with crates, crossed skis, lanterns and three red flags that still seem to wave, the farther ones fading into deeper and deeper blue. White cracks run through the wall like lightning, long icicles hang from the roof, and rounded blocks of ice stand at both sides.", "light": "cold blue light shining through the ice from behind, turquoise in the cracks, dark blue in the corners"}},
-"curios": {
- "Ghost asleep on a box": {"title": "A ghostly man asleep on a low camp bed.", "before": "a grown, bearded man, pale blue and see-through, in a fur coat and thick boots, asleep on his back on a low camp bed of brown canvas on crossed wooden legs, his hands folded on his belly. His head rests on a small, hard, locked iron box as his pillow, and he frowns uncomfortably in his sleep.", "after": "the same pale blue, see-through man with the same beard, coat and boots, asleep on the same camp bed with a happy smile, his head sunk into a big soft white pillow. There is no box."},
- "Robber in five coats": {"title": "A dragonkin man in many fur coats, kneeling over a pack.", "before": "a grown dragonkin man with a dragon's face, dark red scales and short black horns, wearing five thick fur coats one over the other, white, brown, grey, black and spotted, their collars showing one inside the next, so fat and round in them that his arms stand off stiffly from his sides. He kneels over an open explorer's pack with a rolled blanket and grabs into it greedily.", "after": "the same man with the same face, red scales and horns in the same five fur coats, kneeling upright in the same place, thick rope wound round and round him from his shoulders to his knees like a parcel, with a big knot in front, his face cross. The open pack stands beside him."},
- "Avalanche heap": {"title": "A high heap of avalanche snow, one and a half times as high as a grown person.", "before": "A long, high, solid heap of fresh white snow in big rough lumps, reaching from its far end to its near end like a wall. Two broken green pine trees stick out of its top, one near the far end, one near the near end, and the back half of a wooden sledge juts out of its front in the middle.", "after": "The same heap of snow, cut through in the middle by a clean gap as wide as a door, down to the ground, with smooth, straight walls of snow on both sides. The pine trees still stick out of the far part and of the near part, and the half sledge leans against the front of the near part.", "height": 1.7}}},
-"q093": {"rooms": {
- "Rail tunnel": {"words": "A long, low mine tunnel in dark rock that runs straight away into the depth. Rusty rails come out of the darkness in the middle of the back and curve off to one side, behind the open floor. Wooden props lean at all angles along both walls under a sagging roof beam after beam, black water trickles between them, and an old iron lamp hangs on every second prop, each with a small pale blue flame, a long line that grows smaller and smaller. A tipped-over ore tub and broken pickaxes lie by the wall.", "light": "pale blue light from the row of old lamps, wet blue gleams on the rock, black between the props"},
- "Glowing pit": {"words": "An enormous round mine shaft opens behind a broad floor of rock, and a pale blue glow rises out of it like light out of deep water. Its far wall goes around in a great curve, with wooden galleries, ladders tied to ladders and small dark tunnel mouths on every level. Dozens of thick ropes with iron buckets hang down into the glow from huge wooden wheels on a crooked timber tower, which stands over the far side. Heaps of ore and rusty chains lie by the walls.", "light": "a pale blue glow rising out of the pit onto the ropes and ladders, the roof lost in darkness"}},
-"curios": {
- "Ghost miner at lunch": {"title": "A ghostly miner eating his lunch.", "before": "a grown, stout miner with a big moustache, pale blue and see-through, in a leather cap with a small lamp, a patched shirt and heavy boots, sitting on a small locked iron box and biting into a thick sandwich. The dark iron box with its lock shows clearly through his see-through legs and coat, and he shifts about uncomfortably on it.", "after": "the same pale blue, see-through miner with the same moustache, cap and clothes, sitting comfortably on an old wooden barrel and biting into his sandwich with shut eyes and full cheeks. There is no iron box."},
- "Crystal mine cart": {"title": "A rusty mine cart full of crystals, as high as a grown person.", "before": "a square, rusty iron mine cart on four small iron wheels, overgrown all over, from its wheels to its rim, with long, pointed, clear turquoise crystals that stick out of it on all sides like the spines of a hedgehog and tower above it in a thick bunch.", "after": "the same rusty iron mine cart on the same four wheels, bare, brown and empty, only a few short, pale, broken stumps of crystal still sitting on its sides.", "height": 1.0},
- "Cave-in with a hand cart": {"title": "A heap of fallen rocks with a wooden hand cart before it, twice as high as a grown person.", "before": "A long, steep heap of big, jagged, dark grey rocks with two broken wooden props sticking out of it, twice as high as a person, reaching from its far end to its near end without a gap. Close before its near end, touching the stones, stands an empty wooden hand cart with two wheels and two handles.", "after": "The same heap of dark rocks, opened in the middle by a clear gap down to the ground, as wide as a door, with steep walls of rock at the far part and at the near part. The same hand cart stands in its old place at the near end, piled high with grey stones.", "height": 2.0}}},
-"q094": {"rooms": {
- "Black gangway": {"words": "The side of a gigantic old ship rises behind a stone quay like a black wall, higher than the picture, planks shining with wet, rows of shut gun hatches, thick ropes hanging down and pale barnacles along the waterline. A steep wooden gangway climbs up it slantwise from the quay to a dark door, a row of small lamps with green flames along its rail. White fog lies around bow and stern and swallows them, and on the quay's back edge stand iron mooring posts, coiled ropes and stacked crates.", "light": "dull, grey, even daylight in the fog, small green glows along the gangway"},
- "Glowing ship's belly": {"words": "The lowest hold of a huge ship. Enormous curved ribs of black wood rise on both sides and meet far above like the inside of a whale, one behind another into the depth. Behind a broad plank walkway the hold stands under water that glows green from below and throws moving patterns of light on the wood, with sunken chests, cannons and a broken ship's figure standing in it up to their middles. Rusty chains hang down from the darkness, and seaweed drips from the beams.", "light": "green light coming up out of the water, rippling over the black ribs, the top of the hold dark"}},
-"curios": {
- "Box in an anchor chain": {"title": "A big heap of anchor chain, as high as a grown person's waist.", "before": "a thick, rusty anchor chain with links as big as a hand, wound in heavy loops, one over the other, around a small locked box, into one tight round bundle as high as a person's waist. Only one corner of the box and its lock look out between the brown links.", "after": "the same rusty chain in the same place, lying flat and loose in a few wide loops on the ground, with nothing inside them, no box to be seen.", "height": 0.65},
- "Treasure map": {"title": "A barrel with a dagger in its top, as high as a grown person's chest.", "before": "a dark wooden barrel with iron hoops, standing upright. An old yellow treasure map with a drawn island, a dotted line and a red cross is spread over its top, one half hanging down over the front, pinned fast by a dagger that is stuck upright in the wood. A single man's hand, pale blue and see-through, with a ragged lace cuff that fades into nothing, is clenched around the dagger's hilt.", "after": "the same dark barrel in the same place, its round top bare, with one deep narrow cut in the wood where the dagger was. The map, the dagger and the ghostly hand are gone.", "height": 0.95},
- "Fallen mast": {"title": "A fallen ship's mast in a tangle of ropes and sails, one and a half times as high as a grown person.", "before": "A thick, broken ship's mast lying on its side in one long line from its splintered far end to its near end, resting on its broken cross-spars, so that it lies at the height of a person's chest. Torn grey sails, rope ladders and a net of tangled ropes hang from it and from the spars that stick up above it, down to the ground on all sides, one thick barrier without a gap.", "after": "The same mast cut in two in the middle: the far half with its spars and the near half with its spars still lie on the same line, each wrapped in its own torn sails and ropes, the cut ends flat and pale, with an open gap between them, wide enough for a person to walk through.", "height": 1.5}}},
-"q095": {"rooms": {
- "Dusty main street": {"words": "A wide sandy street between two rows of grey, weathered wooden houses that run back towards a far, small wooden church in the middle. The houses have flat false fronts, covered porches with thin posts, doors that stand open into the dark and crooked, empty shop signs shaped like a boot, a barrel, a pair of scissors and a tooth. An old covered wagon without wheels, a dry horse trough and a water tower on tall legs stand along them, and sand has blown up in drifts against the steps.", "light": "soft, pale, even daylight through dusty air, light brown shade under the porches"},
- "Graveyard hill": {"words": "A bare, round, stony hill, covered from its foot to its top with hundreds of crooked wooden crosses, some leaning, some fallen against each other, a few with an old hat or a string of beads hung on them. On its top stands one big dead tree, silver-grey, its bare twisted branches spread wide like fingers. A broken picket fence with a gate runs along the foot of the hill, and behind it, lower down on one side, one sees the grey plank roofs of an empty town and a flat yellow plain.", "light": "soft, dull, even daylight, dry grey-brown colours"}},
-"curios": {
- "Barrel full of sand": {"title": "An old water barrel full of sand, as high as a grown person's waist.", "before": "an old, grey, dried-out wooden water barrel with rusty hoops, standing upright, filled with yellow sand to a small heap above its rim. The corner of a small iron box sticks out of the top of the sand at a slant.", "after": "the same old barrel lying on its side in the same place, its open end towards the front, empty, a wide fan of its own yellow sand spilled out before it, and no box in it.", "height": 0.75},
- "Gambler in a trough": {"title": "An elf man in a dry horse trough.", "before": "a slim, handsome, grown elf man with pointed ears, sleek brown hair and a thin moustache, in a shiny green silk waistcoat over a white shirt, crouching inside a long wooden horse trough, which is dry. Four playing cards with red hearts and black spades are stuck in the band of his flat black hat, he hugs a heap of leather purses to his chest and peeks over the edge with a nervous look.", "after": "the same man with the same face, moustache and green silk waistcoat, sitting upright in the same trough with a gloomy face, without his hat and without the purses, his wrists tied together with rope in front of him, his boots resting on the end of the trough and roped fast to it."},
- "Wall of tumbleweed": {"title": "A huge heap of tumbleweed between two wooden posts, almost twice as high as a grown person.", "before": "Two tall, thick, grey wooden posts, one at the far end and one at the near end. Dozens of big round balls of dry, pale brown, thorny tumbleweed are jammed between them, piled on each other from the ground to above the tops of the posts and hooked together by their thorns into one dense, prickly wall.", "after": "The same two grey wooden posts standing alone, one at the far end and one at the near end, with nothing between them, a few broken dry twigs lying at the foot of each.", "height": 1.8}}},
-"q096": {"rooms": {
- "Street of red crosses": {"words": "A narrow street of very tall, crooked houses of black timber and stained grey plaster, leaning towards each other until their gables almost touch above. A big red cross is painted on every door, and boards are nailed over many of the lower windows, but behind the panes above glow small, still, pale lights, as if somebody were waiting there. A plague cart with a bell and an iron fire basket, cold and full of ash, stand along the walls, and moss and thin weeds grow on the steps.", "light": "soft, grey, even daylight, pale greenish glows behind a few windows"},
- "Coffin cathedral": {"words": "A huge, dark cathedral, seen along its middle. On both sides plain wooden coffins are stacked against the pillars, row upon row, hundreds of them, up to the sills of the high pointed windows, like the walls of a gorge. Far back in the middle stands a simple stone altar on steps, and over it hangs a still cloud of pale, silver-white light that shines on a tall carved wooden cross and on dozens of burnt-down candles. Faded black banners hang down from the vault.", "light": "pale silver light from the altar at the back, thin on the edges of the coffins, darkness above"}},
-"curios": {
- "Ghost cats on a box": {"title": "Three ghostly cats asleep on a small box, knee-high to a grown person.", "before": "a small, dark, locked wooden box with iron corners, and on top of it a heap of three fat, grown cats, pale blue and see-through, all asleep, curled around and over each other, their tails hanging down over the front of the box and its lock.", "after": "the same three pale blue, see-through cats in the same place, sitting on the ground close together, each licking one lifted paw, and no box anywhere.", "height": 0.6},
- "Tower of soap": {"title": "A wooden stand with a tower of soap, one and a half times as high as a grown person.", "before": "a low, square wooden stand on four feet, on which hundreds of smooth blocks of soap, white ones and brown ones in turns, are stacked crosswise into a tall, slightly leaning square tower, higher than a person. Small sprigs of lavender lie between the layers.", "after": "only the same low, square wooden stand on its four feet in the same place, bare, with one thin, worn, white piece of soap lying in its middle.", "height": 1.5},
- "Red cross fence": {"title": "A high fence of rough boards, one and a half times as high as a grown person.", "before": "Two thick wooden posts driven into the ground, one at the far end and one at the near end, joined by two long crossbeams. High, rough, grey boards of uneven length are nailed upright onto the beams, one close beside the other from post to post, with big nail heads, and a huge cross in running red paint covers the whole middle of the fence.", "after": "The same fence between the same two posts. Four boards and the pieces of beam behind them are gone from its middle, and there is an open gap, wide enough for a person to walk through, with the arms of the red cross still on the boards at both sides of it. The four boards lie in a stack against the foot of the near post.", "height": 1.6}}},
-"q097": {"rooms": {
- "Well of mist": {"words": "A round, soft hollow of green grass, and at its back an old well as wide as a house: a low ring of huge mossy stones, over whose edge thick white mist pours out on all sides like milk boiling over, and spreads in slow waves behind the grass. A broken wooden wheel with a frayed rope hangs above it between two tall crooked posts. Bent willows and old standing stones wound with faded ribbons stand around the hollow, the farther ones only pale grey shapes in the mist.", "light": "pale, soft, even daylight through the mist, no hard shade"}},
-"curios": {
- "Box in a cider press": {"title": "A wooden cider press, one and a half times as high as a grown person.", "before": "a heavy old cider press: two thick upright oak posts on a broad oak bed, joined at the top by a beam, through which a thick wooden screw with a crossbar runs down. A round wooden pressing plate at the bottom of the screw presses hard on a small iron box, which is squeezed tight between the plate and the bed.", "after": "the same old cider press in the same place, its screw turned all the way up, the round pressing plate hanging high under the beam, and nothing on the bare oak bed below it.", "height": 1.55},
- "Ghost cow": {"title": "A huge ghostly cow between two gateposts, one and a half times as high as a grown person.", "before": "Two thick, mossy wooden gateposts, one at the far end and one at the near end. Between them, lengthwise, stands a huge cow, higher than a person, pale blue and see-through like clouded glass, with a big bronze bell on a collar, long curved horns and a full round udder. Her nose touches the near post and her tail the far post, so that she closes the whole way, and she turns her head towards the heroes with a patient, waiting look.", "after": "The same two mossy gateposts, the way between them open and empty. The same pale blue, see-through cow with the same bell and horns lies in front of the near post, touching it, her legs folded under her, chewing with closed eyes.", "height": 1.5}}},
-"q098": {"rooms": {
- "Servants' hall": {"words": "A long, plain, low hall with white-washed walls and heavy dark ceiling beams. Along the whole back wall runs one endless row of iron hooks, and on it hang a hundred white aprons side by side, all clean, all still, like a row of quiet people. Two long scrubbed wooden tables with benches stand before it, set with wooden bowls and spoons in exact lines. On the left a wide black hearth with copper kettles is cold, and a row of little brass bells on springs hangs over a door on the right.", "light": "dim, grey light from small high windows, one tallow lamp glowing on a table"},
- "Endless feast hall": {"words": "A huge castle hall that seems to have no end. Three long tables run side by side away into the depth, covered with yellowed white cloths and set for a feast: dusty golden plates, tall golden cups, silver covers, bowls of grey, dried fruit, everything joined by cobwebs. Hundreds of candles in golden stands burn on them with quiet blue flames, a line of blue points that vanishes in the dark. Tall, empty, carved chairs stand along the tables, and faded banners hang between high stone pillars.", "light": "cold blue light from hundreds of candles, dull golden gleams on the plates, the roof in darkness"}},
-"curios": {
- "Pie as hard as stone": {"title": "A huge old pie on a low table, as high as a grown person's waist.", "before": "a round pie as big as a cart wheel, standing in a dented tin dish on a low, sturdy wooden table. Its thick crust is grey-brown with age, cracked like dry earth and covered with dust and a cobweb, with a braided rim, and the corner of a small locked box looks out of a crack in its middle.", "after": "the same old pie in the same dish on the same low table, its crust broken wide open in the middle, thick stony pieces of it lying around the rim, and a dark empty hole where the box was.", "height": 0.7},
- "Drinking ghost": {"title": "A broad ghostly knight at a small table.", "before": "a broad, grown knight with a huge beard, pale blue and see-through, in old plate armour without a helmet, sitting on a stool at a small round wooden table. Two giant foaming wooden mugs and an open leather purse full of gold coins stand on the table, all solid and real. He slaps the table with one hand, grins and points a challenging finger at one of the mugs.", "after": "the same pale blue, see-through knight with the same beard and armour, sitting on the same stool, slumped forward and asleep with his cheek on the table, his mouth open in a snore. Both giant mugs lie on their sides, empty, and the purse of gold is gone."},
- "Guards with crossed halberds": {"title": "A stone archway with two ghostly guards before it, almost twice as high as a grown person.", "before": "Two thick stone posts, one at the far end and one at the near end, joined at the top by a round stone arch, without a door. Two broad, grown, bearded guards, pale blue and see-through, in helmets and long chain mail, stand before the posts, one at each, facing the heroes with stern faces. Their two long halberds are held out slanting and cross each other in the middle of the opening like a big X.", "after": "The same two stone posts with the same arch, the whole opening free. The same two pale blue guards with the same helmets and beards stand straight, one close against the far post and one close against the near post, each holding his halberd upright beside him.", "height": 1.85}}},
-"q099": {"rooms": {
- "Frosted abbey gate": {"words": "A low, broad, grey stone gatehouse with a deep pointed arch in its middle and heavy wooden doors that stand half open into darkness. Every stone, beam and roof tile is covered with thick white frost, long and soft like fur, and a small bronze bell with a frosted rope hangs in a little open gable on top. Low abbey walls with white-furred ivy run off to both sides, bare frosted trees stand behind them, and a stone cross and a snowed-up well stand by the wall.", "light": "soft, cold, even daylight, pale blue shade under the arch"},
- "Candle chapel": {"words": "A high, narrow, dark chapel that is lit by nothing but candles, thousands of them. They stand crowded on the altar at the back and on its broad steps like a hill of small flames, in rows on every wooden bench along the sides, on the window ledges, in the niches at the feet of grey stone saints and along the carved beams up to the roof. Wax has run down everywhere in thick white curtains and frozen waterfalls, and between the flames the old stone is black with soot.", "light": "deep golden light from thousands of candles, thick at the altar, thinning up into a black roof"}},
-"curios": {
- "Box in an organ pipe": {"title": "A small church organ on a wooden base, almost twice as high as a grown person.", "before": "a small church organ: a dark carved wooden base with one row of keys and two pedals, and above it a row of seven upright silver pipes, standing like stairs from the smallest to the biggest. In the open top of the biggest pipe a little locked box is stuck, much too wide for it, squeezed in with half of it sticking out.", "after": "the same small organ with the same keys and the same seven silver pipes, the biggest pipe open and empty at its top, its rim bent a little outwards, and no box.", "height": 1.7},
- "Lady with snow knight": {"title": "An orc woman beside a knight made of snow.", "before": "a grown, strong orc woman with green skin, small tusks and long black braids, in polished silver plate armour, kneeling on one knee, tears in her eyes, her hand on the arm of a knight that she has built out of snow: three thick balls of snow, one on another, with a bucket for a helmet, two pebble eyes, a wooden sword and twigs for arms.", "after": "the same woman with the same green skin, braids and silver armour, standing upright beside the same snow knight with a warm smile, a brown travel bag on her back, and shaking his twig hand goodbye."},
- "Singing gate": {"title": "A golden gate between two pillars, almost twice as high as a grown person.", "before": "Two white marble pillars, one at the far end and one at the near end, with golden balls on top. A high golden double gate is shut between them, and from top to bottom it is covered with dozens of little golden angel faces, the round faces of grown singers with small wings, all with their mouths wide open in song, small golden curls of sound coming out of them.", "after": "The same two white pillars with the same golden balls. Both wings of the golden gate stand wide open, each folded back against its own pillar, the whole way between them free. All the little golden faces on them have their mouths shut and smile.", "height": 1.9}}},
-"q100": {"rooms": {
- "White flower meadow": {"words": "An endless, pale meadow under a deep black sky without stars. Tall white flowers on thin silver stems, like lilies with hanging heads, stand in thousands behind the short silver grass and shine faintly by themselves, wave behind wave, smaller and smaller into the distance. A few flat grey stones with small stone lamps stand among them, a narrow dark river winds through the middle like a ribbon, and far away low, round, grey hills lie on the horizon like sleeping backs.", "light": "pale, even, silvery light that seems to come from the flowers"},
- "Hill of the great scales": {"words": "A round, pale grey hill under a deep black sky. Wide white steps climb straight up its middle, and on its top stands a pair of golden scales as high as a tower: one slender golden column, a long golden beam across it, and two round golden pans as big as houses hanging on golden chains, perfectly level, one holding a single white feather, the other empty. White stone lamps line the steps, and rows of blank white stone slabs stand on the slopes at both sides.", "light": "pale, even, silvery light, soft gleams on the gold against the black sky"}},
-"curios": {
- "Ghost slime with a box": {"title": "A big lump of see-through blue slime, as high as a grown person's chest.", "before": "a big, round, wobbling lump of clear, see-through blue slime, as high as a person's chest, with a gloomy face in its front: two droopy dark eyes and a wide mouth turned down. In the middle of its body, plainly to be seen through the jelly, floats a small locked treasure box.", "after": "the same blue slime in the same place, dried up and shrunk to a low, dull, wrinkled heap, only knee-high, with the same droopy gloomy face, white powder on its top, and no box inside it.", "height": 0.85},
- "Golden apple tree": {"title": "A small white tree full of thorns, one and a half times as high as a grown person.", "before": "a small tree with a smooth, bone-white trunk and a round crown of bare white branches, all covered with thorns as long as fingers and longer, pointing in every direction. In the very middle of the crown, behind the thorns like in a cage, hangs one single shining golden apple.", "after": "the same small white tree in the same place, with the same bare branches and all its long thorns, and nothing in the middle of its crown, the golden apple gone.", "height": 1.5},
- "Gate of names": {"title": "A closed white stone gate between two posts, twice as high as a grown person.", "before": "Two square white stone posts, one at the far end and one at the near end, with a white stone beam across their tops, and two tall, smooth white stone doors shut between them. Both doors are covered from top to bottom with hundreds of short rows of tiny carved scratches, like lines of writing too small to read. Only one strip near the bottom is still smooth and empty.", "after": "The same two posts with the same beam. Both white stone doors stand wide open, each folded back against its own post, and all the tiny carved scratches on them glow softly in pale gold. The whole way between the posts is free.", "height": 2.0}}}
+ "q091": {
+  "rooms": {
+   "Dusty attic": {
+    "words": "A long attic under a steep bare roof, its dark beams meeting high above like the ribs of a ship. One round window with a cross of thin bars sits at the far end, and everything in front of it is crammed along both sides: old travel trunks with brass corners, tall empty birdcages, three dress dummies, a rocking horse, rolled carpets, a cracked mirror under a grey sheet. Thick cobwebs hang from beam to beam.",
+    "light": "pale light from the round window, dust floating in it, soft brown darkness under the roof"
+   },
+   "Ghost calling room": {
+    "words": "A round tower room. In its middle, far back, stands a huge round table of black polished wood with a ring of tall, empty, carved chairs around it and a glass ball on a silver claw in its centre. The curved walls behind are all shelves from the floor to the pointed ceiling, and on every shelf burn white candles, hundreds of them, their wax hanging down in long curtains. Dark purple drapes frame two narrow windows.",
+    "light": "warm, trembling light from hundreds of candles, a cold blue gleam in the glass ball"
+   }
+  },
+  "curios": {
+   "Haunted umbrella stand": {
+    "title": "A tall umbrella stand full of umbrellas, a little higher than a grown person's chest.",
+    "before": "a tall, round umbrella stand of black iron with curled bars, crammed with black umbrellas, their handles down. Two of them have burst open by themselves like black flowers, others are half open, with small curved white lines of movement around them, and in the narrow space between their sticks the lid of a small locked box looks out.",
+    "after": "the same iron umbrella stand with the same black umbrellas, all of them shut and rolled up tightly, standing quietly side by side, a gap in the middle of them where the box was.",
+    "height": 0.95
+   },
+   "Torn armchair": {
+    "title": "A fat old armchair, as high as a grown person's chest.",
+    "before": "a fat old armchair with a high round back, rolled armrests and short lion's feet, covered in faded dark green velvet. Its seat has burst open in a long tear, white stuffing and two bent springs push out, and many gold coins shine between them, a few already lying on the edge of the seat.",
+    "after": "the same old green armchair in the same place, its seat and its back cut wide open, white stuffing hanging out in big tufts over the armrests and the front, the springs bare, and not one coin in it.",
+    "height": 0.85
+   },
+   "Ghost butler at the gate": {
+    "title": "An iron garden gate with a ghostly butler before it, almost twice as high as a grown person.",
+    "before": "Two tall stone posts with stone urns on top, one at the far end and one at the near end, and a high garden gate of black curled iron shut between them. In front of its middle stands a stiff, thin, elderly butler, pale blue and see-through, the iron bars showing faintly through him, in a tailcoat and white gloves, his nose high. He faces the heroes and holds out an empty silver tray to them on one hand.",
+    "after": "The same two stone posts with the same urns, both wings of the iron gate swung wide open, each folded back against its own post, the way between them free. The same pale blue butler in the same tailcoat stands in front of the far post in a deep bow, the silver tray under his arm.",
+    "height": 1.8
+   }
+  }
+ },
+ "q092": {
+  "rooms": {
+   "Abandoned camp": {
+    "words": "A half circle of six big, round tents of brown and white fur, sunk to their middles in snowdrifts on a high mountain field. Their entrance flaps are torn and frozen stiff in the air, thick icicles hang from their poles, and the ropes that hold them stand as rigid as iron rods. Between them lie a sledge on its side, a black kettle on a tripod filled with snow, and snowshoes stuck upright. Steep, blue-white ice cliffs rise behind.",
+    "light": "soft, cold, even daylight, blue shade in the hollows of the snow"
+   },
+   "Frozen expedition": {
+    "words": "A vast cave of blue ice. Its whole back wall is one sheet of clear ice as thick as a house, and inside it, as if behind glass, a complete camp hangs frozen: five yellow tents, two long sledges packed with crates, crossed skis, lanterns and three red flags that still seem to wave, the farther ones fading into deeper and deeper blue. White cracks run through the wall, and long icicles hang from the roof.",
+    "light": "cold blue light shining through the ice from behind, turquoise in the cracks, dark blue in the corners"
+   }
+  },
+  "curios": {
+   "Ghost asleep on a box": {
+    "title": "A ghostly man asleep on a low camp bed.",
+    "before": "a grown, bearded man, pale blue and see-through, in a fur coat and thick boots, asleep on his back on a low camp bed of brown canvas on crossed wooden legs, his hands folded on his belly. His head rests on a small, hard, locked iron box as his pillow, and he frowns uncomfortably in his sleep.",
+    "after": "the same pale blue, see-through man with the same beard, coat and boots, asleep on the same camp bed with a happy smile, his head sunk into a big soft white pillow. There is no box."
+   },
+   "Robber in five coats": {
+    "title": "A dragonkin man in many fur coats, kneeling over a pack.",
+    "before": "a grown dragonkin man with a dragon's face, dark red scales and short black horns, wearing five thick fur coats one over the other, white, brown, grey, black and spotted, their collars showing one inside the next, so fat and round in them that his arms stand off stiffly from his sides. He kneels over an open explorer's pack with a rolled blanket and grabs into it greedily.",
+    "after": "the same man with the same face, red scales and horns in the same five fur coats, kneeling upright in the same place, thick rope wound round and round him from his shoulders to his knees like a parcel, with a big knot in front, his face cross. The open pack stands beside him."
+   },
+   "Avalanche heap": {
+    "title": "A high heap of avalanche snow, one and a half times as high as a grown person.",
+    "before": "A long, high, solid heap of fresh white snow in big rough lumps, reaching from its far end to its near end like a wall. Two broken green pine trees stick out of its top, one near the far end, one near the near end, and the back half of a wooden sledge juts out of its front in the middle.",
+    "after": "The same heap of snow, cut through in the middle by a clean gap as wide as a door, down to the ground, with smooth, straight walls of snow on both sides. The pine trees still stick out of the far part and of the near part, and the half sledge leans against the front of the near part.",
+    "height": 1.7
+   }
+  }
+ },
+ "q093": {
+  "rooms": {
+   "Rail tunnel": {
+    "words": "A long, low mine tunnel in dark rock that runs straight away into the depth. Rusty rails come out of the darkness in the middle of the back and curve off to one side. Wooden props lean at all angles along both walls, and an old iron lamp hangs on every second prop, each with a small pale blue flame, a long line that grows smaller and smaller. A tipped-over ore tub and broken pickaxes lie by the wall.",
+    "light": "pale blue light from the row of old lamps, wet blue gleams on the rock, black between the props"
+   },
+   "Glowing pit": {
+    "words": "An enormous round mine shaft opens behind a broad floor of rock, and a pale blue glow rises out of it like light out of deep water. Its far wall goes around in a great curve, with wooden galleries, ladders tied to ladders and small dark tunnel mouths on every level. Dozens of thick ropes with iron buckets hang down into the glow from huge wooden wheels on a crooked timber tower, which stands over the far side.",
+    "light": "a pale blue glow rising out of the pit onto the ropes and ladders, the roof lost in darkness"
+   }
+  },
+  "curios": {
+   "Ghost miner at lunch": {
+    "title": "A ghostly miner eating his lunch.",
+    "before": "a grown, stout miner with a big moustache, pale blue and see-through, in a leather cap with a small lamp, a patched shirt and heavy boots, sitting on a small locked iron box and biting into a thick sandwich. The dark iron box with its lock shows clearly through his see-through legs and coat, and he shifts about uncomfortably on it.",
+    "after": "the same pale blue, see-through miner with the same moustache, cap and clothes, sitting comfortably on an old wooden barrel and biting into his sandwich with shut eyes and full cheeks. There is no iron box."
+   },
+   "Crystal mine cart": {
+    "title": "A rusty mine cart full of crystals, as high as a grown person.",
+    "before": "a square, rusty iron mine cart on four small iron wheels, overgrown all over, from its wheels to its rim, with long, pointed, clear turquoise crystals that stick out of it on all sides like the spines of a hedgehog and tower above it in a thick bunch.",
+    "after": "the same rusty iron mine cart on the same four wheels, bare, brown and empty, only a few short, pale, broken stumps of crystal still sitting on its sides.",
+    "height": 1.0
+   },
+   "Cave-in with a hand cart": {
+    "title": "A heap of fallen rocks with a wooden hand cart before it, twice as high as a grown person.",
+    "before": "A long, steep heap of big, jagged, dark grey rocks with two broken wooden props sticking out of it, twice as high as a person, reaching from its far end to its near end without a gap. Close before its near end, touching the stones, stands an empty wooden hand cart with two wheels and two handles.",
+    "after": "The same heap of dark rocks, opened in the middle by a clear gap down to the ground, as wide as a door, with steep walls of rock at the far part and at the near part. The same hand cart stands in its old place at the near end, piled high with grey stones.",
+    "height": 2.0
+   }
+  }
+ },
+ "q094": {
+  "rooms": {
+   "Black gangway": {
+    "words": "The side of a gigantic old ship rises behind a stone quay like a black wall, higher than the picture, with rows of shut gun hatches and thick ropes. A steep wooden gangway climbs up it slantwise from the quay to a dark door, a row of small lamps with green flames along its rail. White fog lies around bow and stern and swallows them, and on the quay's back edge stand iron mooring posts and coiled ropes.",
+    "light": "dull, grey, even daylight in the fog, small green glows along the gangway"
+   },
+   "Glowing ship's belly": {
+    "words": "The lowest hold of a huge ship. Enormous curved ribs of black wood rise on both sides and meet far above like the inside of a whale, one behind another into the depth. Behind a broad plank walkway the hold stands under water that glows green from below and throws moving patterns of light on the wood, with sunken chests, cannons and a broken ship's figure standing in it up to their middles. Rusty chains hang down from the darkness.",
+    "light": "green light coming up out of the water, rippling over the black ribs, the top of the hold dark"
+   }
+  },
+  "curios": {
+   "Box in an anchor chain": {
+    "title": "A big heap of anchor chain, as high as a grown person's waist.",
+    "before": "a thick, rusty anchor chain with links as big as a hand, wound in heavy loops, one over the other, around a small locked box, into one tight round bundle as high as a person's waist. Only one corner of the box and its lock look out between the brown links.",
+    "after": "the same rusty chain in the same place, lying flat and loose in a few wide loops on the ground, with nothing inside them, no box to be seen.",
+    "height": 0.65
+   },
+   "Treasure map": {
+    "title": "A barrel with a dagger in its top, as high as a grown person's chest.",
+    "before": "a dark wooden barrel with iron hoops, standing upright. An old yellow treasure map with a drawn island, a dotted line and a red cross is spread over its top, one half hanging down over the front, pinned fast by a dagger that is stuck upright in the wood. A single man's hand, pale blue and see-through, with a ragged lace cuff that fades into nothing, is clenched around the dagger's hilt.",
+    "after": "the same dark barrel in the same place, its round top bare, with one deep narrow cut in the wood where the dagger was. The map, the dagger and the ghostly hand are gone.",
+    "height": 0.95
+   },
+   "Fallen mast": {
+    "title": "A fallen ship's mast in a tangle of ropes and sails, one and a half times as high as a grown person.",
+    "before": "A thick, broken ship's mast lying on its side in one long line from its splintered far end to its near end, resting on its broken cross-spars, so that it lies at the height of a person's chest. Torn grey sails, rope ladders and a net of tangled ropes hang from it and from the spars that stick up above it, down to the ground on all sides, one thick barrier without a gap.",
+    "after": "The same mast cut in two in the middle: the far half with its spars and the near half with its spars still lie on the same line, each wrapped in its own torn sails and ropes, the cut ends flat and pale, with an open gap between them, wide enough for a person to walk through.",
+    "height": 1.5
+   }
+  }
+ },
+ "q095": {
+  "rooms": {
+   "Dusty main street": {
+    "words": "A wide sandy street between two rows of grey, weathered wooden houses that run back towards a small wooden church in the middle. The houses have flat false fronts, covered porches with thin posts, doors that stand open into the dark and crooked, empty shop signs shaped like a boot, a barrel and a tooth. A covered wagon without wheels and a water tower on tall legs stand along them, and sand has blown up in drifts against the steps.",
+    "light": "soft, pale, even daylight through dusty air, light brown shade under the porches"
+   },
+   "Graveyard hill": {
+    "words": "A bare, round, stony hill, covered from its foot to its top with hundreds of crooked wooden crosses, some leaning, some fallen against each other. On its top stands one big dead tree, silver-grey, its bare twisted branches spread wide like fingers. A broken picket fence with a gate runs along the foot of the hill, and behind it one sees the grey plank roofs of an empty town and a flat yellow plain.",
+    "light": "soft, dull, even daylight, dry grey-brown colours"
+   }
+  },
+  "curios": {
+   "Barrel full of sand": {
+    "title": "An old water barrel full of sand, as high as a grown person's waist.",
+    "before": "an old, grey, dried-out wooden water barrel with rusty hoops, standing upright, filled with yellow sand to a small heap above its rim. The corner of a small iron box sticks out of the top of the sand at a slant.",
+    "after": "the same old barrel lying on its side in the same place, its open end towards the front, empty, a wide fan of its own yellow sand spilled out before it, and no box in it.",
+    "height": 0.75
+   },
+   "Gambler in a trough": {
+    "title": "An elf man in a dry horse trough.",
+    "before": "a slim, handsome, grown elf man with pointed ears, sleek brown hair and a thin moustache, in a shiny green silk waistcoat over a white shirt, crouching inside a long wooden horse trough, which is dry. Four playing cards with red hearts and black spades are stuck in the band of his flat black hat, he hugs a heap of leather purses to his chest and peeks over the edge with a nervous look.",
+    "after": "the same man with the same face, moustache and green silk waistcoat, sitting upright in the same trough with a gloomy face, without his hat and without the purses, his wrists tied together with rope in front of him, his boots resting on the end of the trough and roped fast to it."
+   },
+   "Wall of tumbleweed": {
+    "title": "A huge heap of tumbleweed between two wooden posts, almost twice as high as a grown person.",
+    "before": "Two tall, thick, grey wooden posts, one at the far end and one at the near end. Dozens of big round balls of dry, pale brown, thorny tumbleweed are jammed between them, piled on each other from the ground to above the tops of the posts and hooked together by their thorns into one dense, prickly wall.",
+    "after": "The same two grey wooden posts standing alone, one at the far end and one at the near end, with nothing between them, a few broken dry twigs lying at the foot of each.",
+    "height": 1.8
+   }
+  }
+ },
+ "q096": {
+  "rooms": {
+   "Street of red crosses": {
+    "words": "A narrow street of very tall, crooked houses of black timber and stained grey plaster, leaning towards each other until their gables almost touch above. A big red cross is painted on every door, and boards are nailed over many of the lower windows, but behind the panes above glow small, still, pale lights. A plague cart with a bell and an iron fire basket, cold and full of ash, stand along the walls.",
+    "light": "soft, grey, even daylight, pale greenish glows behind a few windows"
+   },
+   "Coffin cathedral": {
+    "words": "A huge, dark cathedral, seen along its middle. On both sides plain wooden coffins are stacked against the pillars, row upon row up to the sills of the high pointed windows, like the walls of a gorge. Far back in the middle stands a simple stone altar on steps, and over it hangs a still cloud of pale, silver-white light that shines on a tall carved wooden cross and burnt-down candles. Faded black banners hang down from the vault.",
+    "light": "pale silver light from the altar at the back, thin on the edges of the coffins, darkness above"
+   }
+  },
+  "curios": {
+   "Ghost cats on a box": {
+    "title": "Three ghostly cats asleep on a small box, knee-high to a grown person.",
+    "before": "a small, dark, locked wooden box with iron corners, and on top of it a heap of three fat, grown cats, pale blue and see-through, all asleep, curled around and over each other, their tails hanging down over the front of the box and its lock.",
+    "after": "the same three pale blue, see-through cats in the same place, sitting on the ground close together, each licking one lifted paw, and no box anywhere.",
+    "height": 0.6
+   },
+   "Tower of soap": {
+    "title": "A wooden stand with a tower of soap, one and a half times as high as a grown person.",
+    "before": "a low, square wooden stand on four feet, on which hundreds of smooth blocks of soap, white ones and brown ones in turns, are stacked crosswise into a tall, slightly leaning square tower, higher than a person. Small sprigs of lavender lie between the layers.",
+    "after": "only the same low, square wooden stand on its four feet in the same place, bare, with one thin, worn, white piece of soap lying in its middle.",
+    "height": 1.5
+   },
+   "Red cross fence": {
+    "title": "A high fence of rough boards, one and a half times as high as a grown person.",
+    "before": "Two thick wooden posts driven into the ground, one at the far end and one at the near end, joined by two long crossbeams. High, rough, grey boards of uneven length are nailed upright onto the beams, one close beside the other from post to post, with big nail heads, and a huge cross in running red paint covers the whole middle of the fence.",
+    "after": "The same fence between the same two posts. Four boards and the pieces of beam behind them are gone from its middle, and there is an open gap, wide enough for a person to walk through, with the arms of the red cross still on the boards at both sides of it. The four boards lie in a stack against the foot of the near post.",
+    "height": 1.6
+   }
+  }
+ },
+ "q097": {
+  "rooms": {
+   "Well of mist": {
+    "words": "A round, soft hollow of green grass, and at its back an old well as wide as a house: a low ring of huge mossy stones, over whose edge thick white mist pours out on all sides, and spreads in slow waves behind the grass. A broken wooden wheel with a frayed rope hangs above it between two tall crooked posts. Bent willows and old standing stones wound with faded ribbons stand around the hollow, half lost in the mist.",
+    "light": "pale, soft, even daylight through the mist, no hard shade"
+   }
+  },
+  "curios": {
+   "Box in a cider press": {
+    "title": "A wooden cider press, one and a half times as high as a grown person.",
+    "before": "a heavy old cider press: two thick upright oak posts on a broad oak bed, joined at the top by a beam, through which a thick wooden screw with a crossbar runs down. A round wooden pressing plate at the bottom of the screw presses hard on a small iron box, which is squeezed tight between the plate and the bed.",
+    "after": "the same old cider press in the same place, its screw turned all the way up, the round pressing plate hanging high under the beam, and nothing on the bare oak bed below it.",
+    "height": 1.55
+   },
+   "Ghost cow": {
+    "title": "A huge ghostly cow between two gateposts, one and a half times as high as a grown person.",
+    "before": "Two thick, mossy wooden gateposts, one at the far end and one at the near end. Between them, lengthwise, stands a huge cow, higher than a person, pale blue and see-through like clouded glass, with a big bronze bell on a collar, long curved horns and a full round udder. Her nose touches the near post and her tail the far post, so that she closes the whole way, and she turns her head towards the heroes with a patient, waiting look.",
+    "after": "The same two mossy gateposts, the way between them open and empty. The same pale blue, see-through cow with the same bell and horns lies in front of the near post, touching it, her legs folded under her, chewing with closed eyes.",
+    "height": 1.5
+   }
+  }
+ },
+ "q098": {
+  "rooms": {
+   "Servants' hall": {
+    "words": "A long, plain, low hall with white-washed walls and heavy dark ceiling beams. Along the whole back wall runs one endless row of iron hooks, and on it hang a hundred white aprons side by side, all clean and still. Two long scrubbed wooden tables with benches stand before it, set with wooden bowls and spoons in exact lines. On the left a black hearth with copper kettles is cold, and brass bells hang over a door on the right.",
+    "light": "dim, grey light from small high windows, one tallow lamp glowing on a table"
+   },
+   "Endless feast hall": {
+    "words": "A huge castle hall that seems to have no end. Three long tables run side by side away into the depth, covered with yellowed white cloths and set for a feast: dusty golden plates, tall golden cups, silver covers, bowls of grey, dried fruit, everything joined by cobwebs. Hundreds of candles in golden stands burn on them with quiet blue flames. Tall, empty, carved chairs stand along the tables, and faded banners hang between high stone pillars.",
+    "light": "cold blue light from hundreds of candles, dull golden gleams on the plates, the roof in darkness"
+   }
+  },
+  "curios": {
+   "Pie as hard as stone": {
+    "title": "A huge old pie on a low table, as high as a grown person's waist.",
+    "before": "a round pie as big as a cart wheel, standing in a dented tin dish on a low, sturdy wooden table. Its thick crust is grey-brown with age, cracked like dry earth and covered with dust and a cobweb, with a braided rim, and the corner of a small locked box looks out of a crack in its middle.",
+    "after": "the same old pie in the same dish on the same low table, its crust broken wide open in the middle, thick stony pieces of it lying around the rim, and a dark empty hole where the box was.",
+    "height": 0.7
+   },
+   "Drinking ghost": {
+    "title": "A broad ghostly knight at a small table.",
+    "before": "a broad, grown knight with a huge beard, pale blue and see-through, in old plate armour without a helmet, sitting on a stool at a small round wooden table. Two giant foaming wooden mugs and an open leather purse full of gold coins stand on the table, all solid and real. He slaps the table with one hand, grins and points a challenging finger at one of the mugs.",
+    "after": "the same pale blue, see-through knight with the same beard and armour, sitting on the same stool, slumped forward and asleep with his cheek on the table, his mouth open in a snore. Both giant mugs lie on their sides, empty, and the purse of gold is gone."
+   },
+   "Guards with crossed halberds": {
+    "title": "A stone archway with two ghostly guards before it, almost twice as high as a grown person.",
+    "before": "Two thick stone posts, one at the far end and one at the near end, joined at the top by a round stone arch, without a door. Two broad, grown, bearded guards, pale blue and see-through, in helmets and long chain mail, stand before the posts, one at each, facing the heroes with stern faces. Their two long halberds are held out slanting and cross each other in the middle of the opening like a big X.",
+    "after": "The same two stone posts with the same arch, the whole opening free. The same two pale blue guards with the same helmets and beards stand straight, one close against the far post and one close against the near post, each holding his halberd upright beside him.",
+    "height": 1.85
+   }
+  }
+ },
+ "q099": {
+  "rooms": {
+   "Frosted abbey gate": {
+    "words": "A low, broad, grey stone gatehouse with a deep pointed arch in its middle and heavy wooden doors that stand half open into darkness. Every stone, beam and roof tile is covered with thick white frost, long and soft like fur, and a small bronze bell with a frosted rope hangs in a little open gable on top. Low abbey walls with white-furred ivy run off to both sides, bare frosted trees stand behind them.",
+    "light": "soft, cold, even daylight, pale blue shade under the arch"
+   },
+   "Candle chapel": {
+    "words": "A high, narrow, dark chapel that is lit by nothing but candles, thousands of them. They stand crowded on the altar at the back and on its broad steps, in rows on every wooden bench along the sides, on the window ledges, at the feet of grey stone saints and along the carved beams up to the roof. Wax has run down everywhere in thick white curtains, and between the flames the old stone is black with soot.",
+    "light": "deep golden light from thousands of candles, thick at the altar, thinning up into a black roof"
+   }
+  },
+  "curios": {
+   "Box in an organ pipe": {
+    "title": "A small church organ on a wooden base, almost twice as high as a grown person.",
+    "before": "a small church organ: a dark carved wooden base with one row of keys and two pedals, and above it a row of seven upright silver pipes, standing like stairs from the smallest to the biggest. In the open top of the biggest pipe a little locked box is stuck, much too wide for it, squeezed in with half of it sticking out.",
+    "after": "the same small organ with the same keys and the same seven silver pipes, the biggest pipe open and empty at its top, its rim bent a little outwards, and no box.",
+    "height": 1.7
+   },
+   "Lady with snow knight": {
+    "title": "An orc woman beside a knight made of snow.",
+    "before": "a grown, strong orc woman with green skin, small tusks and long black braids, in polished silver plate armour, kneeling on one knee, tears in her eyes, her hand on the arm of a knight that she has built out of snow: three thick balls of snow, one on another, with a bucket for a helmet, two pebble eyes, a wooden sword and twigs for arms.",
+    "after": "the same woman with the same green skin, braids and silver armour, standing upright beside the same snow knight with a warm smile, a brown travel bag on her back, and shaking his twig hand goodbye."
+   },
+   "Singing gate": {
+    "title": "A golden gate between two pillars, almost twice as high as a grown person.",
+    "before": "Two white marble pillars, one at the far end and one at the near end, with golden balls on top. A high golden double gate is shut between them, and from top to bottom it is covered with dozens of little golden angel faces, the round faces of grown singers with small wings, all with their mouths wide open in song, small golden curls of sound coming out of them.",
+    "after": "The same two white pillars with the same golden balls. Both wings of the golden gate stand wide open, each folded back against its own pillar, the whole way between them free. All the little golden faces on them have their mouths shut and smile.",
+    "height": 1.9
+   }
+  }
+ },
+ "q100": {
+  "rooms": {
+   "White flower meadow": {
+    "words": "An endless, pale meadow under a deep black sky without stars. Tall white flowers on thin silver stems, like lilies with hanging heads, stand in thousands behind the short silver grass and shine faintly by themselves, wave behind wave, smaller and smaller into the distance. A few flat grey stones with small stone lamps stand among them, a narrow dark river winds through the middle like a ribbon, and far away low, round, grey hills lie on the horizon. The whole sky is painted solid.",
+    "light": "pale, even, silvery light that seems to come from the flowers"
+   },
+   "Hill of the great scales": {
+    "words": "A round, pale grey hill under a deep black sky. Wide white steps climb straight up its middle, and on its top stands a pair of golden scales as high as a tower: one slender golden column, a long golden beam across it, and two round golden pans as big as houses hanging on golden chains, perfectly level. White stone lamps line the steps, and rows of blank white stone slabs stand on the slopes at both sides. The whole sky is painted solid.",
+    "light": "pale, even, silvery light, soft gleams on the gold against the black sky"
+   }
+  },
+  "curios": {
+   "Ghost slime with a box": {
+    "title": "A big lump of see-through blue slime, as high as a grown person's chest.",
+    "before": "a big, round, wobbling lump of clear, see-through blue slime, as high as a person's chest, with a gloomy face in its front: two droopy dark eyes and a wide mouth turned down. In the middle of its body, plainly to be seen through the jelly, floats a small locked treasure box.",
+    "after": "the same blue slime in the same place, dried up and shrunk to a low, dull, wrinkled heap, only knee-high, with the same droopy gloomy face, white powder on its top, and no box inside it.",
+    "height": 0.85
+   },
+   "Golden apple tree": {
+    "title": "A small white tree full of thorns, one and a half times as high as a grown person.",
+    "before": "a small tree with a smooth, bone-white trunk and a round crown of bare white branches, all covered with thorns as long as fingers and longer, pointing in every direction. In the very middle of the crown, behind the thorns like in a cage, hangs one single shining golden apple.",
+    "after": "the same small white tree in the same place, with the same bare branches and all its long thorns, and nothing in the middle of its crown, the golden apple gone.",
+    "height": 1.5
+   },
+   "Gate of names": {
+    "title": "A closed white stone gate between two posts, twice as high as a grown person.",
+    "before": "Two square white stone posts, one at the far end and one at the near end, with a white stone beam across their tops, and two tall, smooth white stone doors shut between them. Both doors are covered from top to bottom with hundreds of short rows of tiny carved scratches, like lines of writing too small to read. Only one strip near the bottom is still smooth and empty.",
+    "after": "The same two posts with the same beam. Both white stone doors stand wide open, each folded back against its own post, and all the tiny carved scratches on them glow softly in pale gold. One looks straight through between the posts.",
+    "height": 2.0
+   }
+  }
+ }
 }

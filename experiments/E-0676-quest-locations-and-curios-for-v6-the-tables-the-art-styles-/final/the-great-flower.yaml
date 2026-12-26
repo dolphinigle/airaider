@@ -13,6 +13,9 @@ rooms:
   ground: A smooth green leaf
   cover: outdoors
   holds: [fight, curio]
+  picture: q150-r2
+  words: "A flower as big as a palace stands at the back, its cup of giant pink petals rising like walls and towers. One wide petal has folded down from its rim and leans towards the ground behind the leaf like a broad, smooth ramp. Thick green stems, a closed bud like a bell tower and dewdrops as big as houses stand around it, and more giant flowers, blue and yellow, rise far behind."
+  light: "soft, even daylight, rosy where it falls through the thin petals"
 - name: Dewdrop terrace
   concept: The broad edge of a petal under the open sky, with drops of dew as big as houses shining like glass balls.
   ground: Silky pale pink petal
@@ -63,6 +66,9 @@ rooms:
   ground: Pale green velvety ground
   cover: half covered
   holds: [fight, boss]
+  picture: q150-r12
+  words: "The deep middle of a gigantic flower. Pink petals stand around the back like the walls of a round hall and curve in high above, leaving a small ring of open sky. In the centre rises a smooth green pillar as thick as a tower, and on its top it carries a glowing golden crown of a hundred thick threads heavy with golden dust. Smaller yellow threads as tall as trees stand in a circle around its foot."
+  light: "rosy daylight through the petals, a warm golden glow from the crown on the pillar"
 curios:
 - name: Ball of gold dust
   concept: A fluffy golden ball, as high as a person, on a short stalk, with grains of real gold on every hair.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Fallen golden stalk, Wilted corner]
   after: The nut lies open in two halves, and there is nothing in it.
+  picture: q150-c1-1
+  words: {title: "A giant nut with a crack, chest-high to a grown person.", before: "a giant round brown hazelnut with a pale, rough bottom on which it stands firmly, as high as a person's chest. A long, crooked crack runs down its hard, shining shell, and through its widest place one sees a small locked box with a silver lock.", after: "the same giant nut in the same place, split into two hollow halves that lie side by side and touch, open to the front like two bowls, their pale insides smooth and empty, and no box anywhere."}
 - name: Man stuck in nectar
   concept: A handsome elf in travelling clothes, stuck up to his hips in a big golden lump of sticky nectar.
   kind: person
@@ -129,6 +137,8 @@ curios:
   holds: [valuable item]
   rooms: [Petal ramp, Field of giant flowers]
   after: The drop stands there round and clear, with nothing in it.
+  picture: q150-c1-2
+  words: {title: "A giant dewdrop with a crown in it, as high as a grown person.", before: "a giant drop of dew, as high as a person, clear as glass and nearly round, flattened a little at its bottom where it sits on the ground, with white highlights and a thin pale blue rim. In its very middle floats a small silver crown with pearl-tipped points, held by the water on all sides.", after: "the same giant round dewdrop in the same place, just as round and clear with the same white highlights, quite empty inside, and no crown anywhere."}
 - name: Buttercup of nectar
   concept: A yellow buttercup as high as a person's chest, filled to the brim with warm nectar.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Petal ramp, Honeycomb wall, Dewdrop terrace]
   after: The two petals stand wide apart, with an open way between them.
+  picture: q150-w1
+  words: {title: "Two giant petals closed like a door, twice as high as a grown person.", before: "Two thick, fleshy, deep pink petals, twice as high as a person, stand upright side by side like the two wings of a closed door, one from the far end to the middle and one from the near end to the middle, each growing out of a thick green knob at its foot. Their edges are grown together in one tight, raised, pale seam.", after: "The same two pink petals on the same two green knobs, the seam between them open. Each petal has curled back to its own side, one at the far end and one at the near end, soft and wavy like a drawn curtain, and the way between them is wide open."}

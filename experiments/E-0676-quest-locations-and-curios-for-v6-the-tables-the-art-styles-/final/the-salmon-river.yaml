@@ -52,6 +52,9 @@ rooms:
   ground: A level rock ledge
   cover: outdoors
   holds: [fight, curio]
+  picture: q344-r10
+  words: "A roaring, green river with white foam rushes from the back between steep, dark rocks. Further back a bridge crosses high above it, made of a dozen whole white birch trunks tied side by side, their thin branches with small yellow-green leaves still on and standing up like a railing. Behind the bridge a waterfall drops between spruces. A wooden rack with split red salmon hung up to dry and a few fish traps of willow stand on the rocks."
+  light: "cool, fresh, even daylight, fine white spray over the river"
 - name: Hall over the river
   concept: A long log hall built across the river, water rushing below its open back, with a giant wooden salmon under its roof.
   ground: Thick wet planks
@@ -62,6 +65,9 @@ rooms:
   ground: A wide log platform
   cover: outdoors
   holds: [fight, boss]
+  picture: q344-r12
+  words: "A mighty dam of thick, sharpened logs stands across the whole back, as high as a fortress. The river bursts in white, foaming jets through its narrow gaps and falls into a wide green pool behind the log platform. At each end of the dam rises a wooden tower carved as a wolf's head with open jaws and red painted eyes. Big willow baskets for catching salmon hang on ropes from cranes, and dark spruces cover the hills."
+  light: "cool, cloudy daylight, white mist of spray in front of the dam"
 curios:
 - name: Sheepskin full of gold
   concept: A sheepskin on a wooden frame, which has hung in the river until its wool was full of gold dust.
@@ -72,6 +78,8 @@ curios:
   holds: [gold]
   rooms: [Stony river bend, Fishing platforms]
   after: The wool on the frame is clean, white and dripping wet.
+  picture: q344-c1-1
+  words: {title: "A sheepskin stretched in a wooden frame, as high as a grown person.", before: "a square wooden frame of four poles, standing upright on two crosswise feet, as high as a person, and a whole, thick, curly sheepskin stretched in it with cords. Its wet wool is so full of fine gold dust that it glitters all over like a golden fleece, and golden drops fall from its lower edge.", after: "the same frame on the same feet with the same sheepskin stretched in it, its curly wool now clean and snow-white, dripping with clear water, without one speck of gold."}
 - name: Bear with a box
   concept: A wet brown bear sitting on its bottom, trying to crack a small iron box with a stone, as if it were a nut.
   kind: animal
@@ -81,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Driftwood jam, Birch trunk bridge]
   after: The bear sits there happily with the tail of a salmon sticking out of its mouth.
+  picture: q344-c1-2
+  words: {title: "A brown bear sitting on its bottom, higher than a grown person.", before: "a big, wet, shaggy brown bear sitting on its bottom like a person, its hind legs stretched out in front, higher than a grown person. It holds a small locked iron box between its hind paws and lifts a round grey stone in one front paw to crack it like a nut, with a puzzled frown.", after: "the same wet brown bear sitting in the same place in the same way, its front paws on its belly, its eyes half shut with pleasure, the red-silver tail of a salmon sticking out of its mouth. The box is gone and the grey stone lies beside it."}
 - name: Lonely river hermit
   concept: A muscular hermit with a long beard and a cloak of fish skins, kneeling beside his packed bundle, begging the squad to take him along.
   kind: person
@@ -184,3 +194,5 @@ curios:
   rooms: [Stony river bend, Hut under a boat, Birch trunk bridge]
   after: The spruce lies in two pieces, with a gap between them wide enough to walk through.
   classic: fallen tree
+  picture: q344-w1
+  words: {title: "A huge fallen spruce with a smashed canoe in it, nearly twice as high as a grown person.", before: "A huge, dark green spruce that has fallen over, its thick trunk lying on the ground from its far end, where the torn round root plate stands up, to its near end with the top of the tree. Its branches stick up higher than a person and make one dense, prickly wall, and a smashed canoe of white birch bark hangs caught in the middle of them.", after: "The same spruce in two pieces on the same slanting line: the far piece with the root plate and the near piece with the top, their cut ends pale and round, with a gap between them wide enough to walk through. The smashed canoe hangs in the branches of the near piece."}

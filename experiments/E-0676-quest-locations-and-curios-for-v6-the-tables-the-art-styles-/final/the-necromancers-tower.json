@@ -62,7 +62,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q358-r6",
+   "words": "The foot of a narrow winding stair of shining black stone, which curls up around a thick black pillar in the middle of the back and disappears above. On every step sits a white skull with a burning green candle on its head, the wax running down over it. The round wall is built of black blocks, with niches full of old scrolls, bottles and bones, an iron-barred little window, and carved stone ravens at the foot of the stair.",
+   "light": "flickering green candlelight climbing the stair, deep black shade between"
   },
   {
    "name": "Necromancer's workshop",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q358-r12",
+   "words": "On the wide, flat top of a black tower a giant green flame, as high as a house, burns in a round black bowl between four huge, curved stone claws that rise from the roof like the fingers of a hand. Pointed black battlements with stone skulls stand along the back, two tall iron poles with torn violet banners between them. Far beyond and lower lie bare dark mountains and dead forests in the mist.",
+   "light": "dim grey daylight, strong green glow from the giant flame on the stone claws"
   }
  ],
  "curios": [
@@ -151,7 +157,14 @@
     "Crooked black library"
    ],
    "after": "The skull laughs with its jaw wide open, and the bowl beside it is empty.",
-   "classic": "talking skull"
+   "classic": "talking skull",
+   "picture": "q358-c1-1",
+   "words": {
+    "title": "A talking skull on a small round table with a bowl of gold coins, chest-high to a grown person.",
+    "before": "a small, round black table on one twisted leg with three feet, and on it a clean, white skull, alive, with small green lights in its eye holes, one of them half shut in a wink, its jaw open as it tells a joke, a little crooked red jester's cap with bells on its head. Beside it on the table stands a silver bowl heaped with gold coins.",
+    "after": "the same skull with the same jester's cap on the same table, tipped back and laughing with its jaw as wide open as it goes, the green lights in its eye holes squeezed to thin curves. The silver bowl beside it is empty."
+   },
+   "height": 0.95
   },
   {
    "name": "Pyramid of skulls",
@@ -176,7 +189,14 @@
     "Zombies' dining hall",
     "Black winding stairs"
    ],
-   "after": "The pyramid still stands, with an empty hole in its middle."
+   "after": "The pyramid still stands, with an empty hole in its middle.",
+   "picture": "q358-c1-2",
+   "words": {
+    "title": "A pyramid of skulls, as high as a grown person.",
+    "before": "a neat pyramid of clean, white, old skulls, laid row upon row, wide at the foot and with one single skull on top, as high as a person. In the very middle of its front one skull is missing, and in its place a small dark iron box with a lock sits tightly walled in between the others.",
+    "after": "the same neat pyramid of white skulls in the same place, still whole, not one skull fallen, with a dark, square, empty hole in the very middle of its front, and no box."
+   },
+   "height": 1.1
   },
   {
    "name": "False zombie",
@@ -455,7 +475,14 @@
     "Necromancer's bedroom",
     "Raven loft"
    ],
-   "after": "The door stands wide open, and the six arms hang down limp."
+   "after": "The door stands wide open, and the six arms hang down limp.",
+   "picture": "q358-w1",
+   "words": {
+    "title": "A heavy black door held shut by grey arms, nearly twice as high as a grown person.",
+    "before": "A heavy black wooden door with iron studs, closed in a thick black stone frame with a post at its far end and one at its near end and a stone beam on top. Six long, strong, grey zombie arms grow out of the stone frame, three from each post, and press with spread hands flat on the door and hold it shut.",
+    "after": "The same black stone frame with the door swung wide open away from the heroes, still hanging on its hinges on the far post, the way through free. The same six grey arms still grow out of the two posts, three from each, but hang down limp and loose with open fingers."
+   },
+   "height": 1.85
   }
  ]
 }

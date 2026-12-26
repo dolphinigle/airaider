@@ -47,6 +47,9 @@ rooms:
   ground: Yellow wood shavings
   cover: outdoors
   holds: [fight, curio]
+  picture: q227-r9
+  words: "A wooden yard behind a coffin maker's workshop. New coffins of pale yellow wood are stacked crosswise in towers as high as houses, plain, carved and black ones, with lids leaning against them. In the middle stands an open shed with a long workbench, saws and planes on hooks, and a big wooden sign shaped like a coffin hangs from an iron arm above it. The shuttered back walls of narrow town houses close the yard behind."
+  light: "dull, even daylight, soft shade between the stacks"
 - name: Chained graveyard
   concept: A hillside graveyard where every grave is wrapped in heavy chains and padlocks, under bare old trees.
   ground: Short grey grass
@@ -62,6 +65,9 @@ rooms:
   ground: A wide wooden platform
   cover: indoors
   holds: [fight, boss]
+  picture: q227-r12
+  words: "The inside of a clock tower. Brass wheels as big as houses, one behind the other, turn slowly in the dark and fill the whole back, with iron rods, chains and heavy weights between them. In their middle, on a round stone block, stands a polished black coffin with silver bats on its lid and a red velvet cloth beneath it, and the great round glass clock face, pale and without numbers, shines high above behind the wheels."
+  light: "pale light through the great clock face, dull golden gleams on the wheels, candles around the coffin"
 curios:
 - name: Straw vampire
   concept: A straw vampire on a post, with a black cape and paper fangs, gold coins shining through a torn seam.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Garlic market, "Coffin maker's yard"]
   after: The rope hangs down empty over the well, and the box is gone.
+  picture: q227-c1-1
+  words: {title: "A round stone well with a little roof, nearly one and a half times as high as a grown person.", before: "a round well of grey stones, waist-high, with two wooden posts that carry a little pointed shingle roof and a wooden roller with a rope and a broken crank. On the rope, just below the roller and over the middle of the open well, hangs a small wooden box with iron corners and a lock, tied up crosswise.", after: "the same stone well with the same posts, little roof and roller, the rope hanging straight down into the well with nothing on it, and no box anywhere."}
 - name: Bitten vampire hunter
   concept: A woman in a long leather coat and wide hat, sitting on a crate and pressing a hand to a fresh bite on her neck.
   kind: person
@@ -101,6 +109,8 @@ curios:
   rooms: [Garlic market, Steep street]
   after: She stands at her stall with a sour face, her hands roped together and a string of her own turnips around her neck.
   classic: roped hands
+  picture: q227-c1-2
+  words: {title: "A red-haired woman painting turnips white at a stall.", before: "a small wooden market stall with a green awning, on its table a heap of round purple turnips, a pot of white paint and a bundle of white-painted turnips with their stalks tied together. Behind it stands a slim grown human woman with curly red hair, a sly smile and a brown dress with an apron, painting one turnip white with a brush.", after: "the same stall with the same turnips and paint pot. The same woman with the same face, red hair and dress stands beside it at the front with a sour face, her hands tied together in front of her with rope, a long string of white-painted turnips hanging around her neck."}
 - name: Pot of melted silver
   concept: A small clay furnace with a pot of shining melted silver on top, spoons and candlesticks sticking out of it.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   rooms: [Steep street, Crooked lane, "Coffin maker's yard"]
   after: There is a wide gap in the middle of the barricade, big enough to walk through.
   classic: barricade
+  picture: q227-w1
+  words: {title: "A barricade of furniture and carts, more than one and a half times as high as a grown person.", before: "A high barricade from its far end to its near end, piled up of two wooden carts, green and brown house doors, chairs, a wardrobe and long church benches, wedged into each other and tied with ropes, bundles of garlic hung on it here and there. The pieces reach from the ground to the top without a gap.", after: "The same barricade with a wide, empty gap in its middle, down to the ground: one high heap with a cart and doors at the far end, another with a cart and benches at the near end, a few broken boards lying close at their feet."}

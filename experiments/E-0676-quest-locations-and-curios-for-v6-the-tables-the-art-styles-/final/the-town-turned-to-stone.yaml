@@ -8,7 +8,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   picture: q090-r1
-  words: "A small wood in which everything has turned to stone. The trees are smooth grey stone from root to twig, every leaf a thin grey stone plate, some broken off and lying in heaps like shards at their feet. Big stone mushrooms, stone ferns and a stone fence with a stone cart beside it stand between the trunks. Through a gap in the middle the wood opens towards a town behind it, with pale round towers, high walls and an open gate, all of the same grey, not one spot of green."
+  words: "A small wood in which everything has turned to stone. The trees are smooth grey stone from root to twig, every leaf a thin grey stone plate. Big stone mushrooms, stone ferns and a stone fence stand between the trunks. Through a gap in the middle the wood opens towards a town behind it, with pale round towers, high walls and an open gate, all of the same grey, not one spot of green."
   light: "soft, pale, even daylight, clear grey shade, no colour but the sand-pale earth"
 - name: Stone guards' gate
   concept: An open town gate with a row of stone guards in front of it, their mouths open in a shout.
@@ -67,8 +67,8 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   picture: q090-r12
-  words: "A round throne room of polished green stone. An empty throne of dark green marble with armrests like coiled snakes stands on three steps in the middle. Above it, filling the whole wall up to the dome, a giant woman's face is carved out of the same stone, stern and beautiful, with wide blank eyes and dozens of thick stone snakes for hair, which writhe out over the walls to both sides. Green glass lamps hang from the snakes' mouths, and slim columns wound with golden bands ring the room."
-  light: "cool green light from the glass lamps, golden glints on the columns, dark hollows between the snakes"
+  words: "A round throne room of polished green stone. An empty throne of dark green marble with armrests like coiled snakes stands on three steps in the middle. Above it, filling the whole wall up to the dome, a giant woman's face is carved out of the same stone, stern and beautiful, with wide blank eyes and dozens of thick stone snakes for hair, which writhe out over the walls to both sides. Green glass lamps hang from the snakes' mouths."
+  light: "cool green light from the glass lamps, pale glints on the throne, dark hollows between the snakes"
 curios:
 - name: Stone money changer
   concept: A stone man at a small table, both his stone hands spread over a heap of real gold coins.

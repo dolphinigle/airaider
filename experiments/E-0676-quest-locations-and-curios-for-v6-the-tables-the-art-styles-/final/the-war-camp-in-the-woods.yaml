@@ -7,6 +7,9 @@ rooms:
   ground: Trampled wet mud
   cover: outdoors
   holds: [fight, curio]
+  picture: q101-r1
+  words: "A forest through which a whole war band has marched. A wide lane of churned brown mud runs back into the depth in the middle, full of puddles, and on both sides of it the trees are snapped off at the height of a man, their pale splintered stumps standing up, their crowns lying flat in the bushes. A torn red banner with a painted tusk hangs from one stump, an iron helmet and a broken wheel lie by another."
+  light: "soft, grey-green, even daylight, dull glints in the puddles"
 - name: Sharpened log wall
   concept: A high wall of sharpened logs with cow skulls on its points and a crooked gap where the gate should be.
   ground: Muddy grass
@@ -62,6 +65,9 @@ rooms:
   ground: Stolen flowery carpets
   cover: indoors
   holds: [fight, boss]
+  picture: q101-r12
+  words: "The inside of a huge round tent of patched brown and grey hides, held up by whole tree trunks. In the middle rises a mountain of stolen mattresses, striped, flowered and white, one on another, with a horned animal skull and a wolf fur on top: the war chief's throne. Beside it stands a farm cart heaped with smoked hams and round loaves. Shields painted with red tusks hang along the walls, and iron fire baskets burn between them."
+  light: "warm, smoky firelight from the iron baskets, a little daylight through the hole in the tent's top"
 curios:
 - name: Orc in love
   concept: A blushing orc at a barrel full of crumpled love letters, holding out an open purse full of gold and an empty sheet of paper.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Axe-throwing trees, Road of broken trees]
   after: The chain hangs open from the stump between the broken axes, and the box is gone.
+  picture: q101-c1-1
+  words: {title: "A tree stump with a small box chained to it, as high as a grown person's waist.", before: "a thick, rough tree stump with spread roots. A small iron box stands on its flat top, held down by a heavy iron chain that is wound around box and stump and shut with a padlock in front. Three broken axes, their handles snapped off short, stick deep in the wood around it.", after: "the same tree stump in the same place with the same three broken axes in its wood, the iron chain hanging down loose and open at its side with the open padlock on its last link, and nothing on its top."}
 - name: Beaten orc chief
   concept: A sad big orc man with a black eye and a crushed crown of bones, sitting on a log and reaching out for help.
   kind: person
@@ -90,6 +98,8 @@ curios:
   holds: [recruit]
   rooms: [Road of broken trees, Muddy washing stream]
   after: He sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground.
+  picture: q101-c1-2
+  words: {title: "A big orc man on a log.", before: "a huge, grown orc man with green skin, two thick tusks, a black topknot and one swollen, dark blue eye, in a sleeveless fur vest and leather trousers, sitting slumped on a thick log. A crown of white bones sits crooked and crushed on his head. He looks up sadly like a scolded dog and reaches out one big open hand for help.", after: "the same orc man with the same face, topknot and fur vest, sitting up straight on the same log, grinning from ear to ear, one arm raised and bent to show its enormous muscle, his eye almost healed. The crushed bone crown lies on the ground by his feet."}
 - name: Camp cook
   concept: A strong orc woman in a war helmet and stained apron, leaning on a post and plucking a chicken beside a sack of stolen hens.
   kind: person
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Sharpened log wall, Hide drying yard, Road of broken trees]
   after: The gate behind her stands open, and she looks with wide eyes through a big hole in her shield.
+  picture: q101-w1
+  words: {title: "A log gate with a big orc woman sitting before it, almost twice as high as a grown person.", before: "Two thick posts of sharpened logs, one at the far end and one at the near end, and a high gate of upright logs shut between them. Before the middle of the gate, on a low block of wood, sits a huge, broad, grown orc woman with green skin, small tusks and two red braids, in a fur vest and iron arm guards, facing the heroes. She holds out a big round iron shield full of dents in front of her with both hands and grins a challenge.", after: "The same two log posts, the log gate swung wide open and folded back, the way between the posts free. The same orc woman with the same braids and fur vest sits on her block of wood close in front of the far post and looks with wide, amazed eyes through a big round hole in the middle of her iron shield."}

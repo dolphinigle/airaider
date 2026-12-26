@@ -8,6 +8,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: old battlefield
+  picture: q152-r1
+  words: "A wide white snowfield, and behind it hundreds of old spears stand crooked in the snow like a dead forest, some with torn red and blue banners frozen stiff. Rusty helmets with little caps of snow, broken wagon wheels and round shields stick out between them. A great war drum lies on its side in the middle distance, one ruined catapult rises behind it, and steep, grey-blue mountains with glaciers close the back."
+  light: "cold, even winter daylight, pale blue shade between the spears"
 - name: Arrow wood
   concept: A small pine wood with so many arrows stuck in its trunks that every tree looks like a hedgehog.
   ground: Frozen pine needles
@@ -63,6 +66,9 @@ rooms:
   ground: Flat lake ice
   cover: outdoors
   holds: [fight, boss]
+  picture: q152-r12
+  words: "The skeleton of a gigantic warrior kneels in the ice of a mountain lake, as high as a castle, one bony hand on the ice and the other on the hilt of a sword as long as a bridge. Snow lies on its skull, its shoulders and its rusty horned helmet, icicles hang from its ribs, and three long wooden siege ladders still lean against them, with frozen ropes. Snowy cliffs rise far behind."
+  light: "clear, pale winter daylight, blue shade inside the giant ribs"
 curios:
 - name: Skeleton paymaster
   concept: A skeleton officer behind a folding table with neat stacks of gold coins, still waiting for his soldiers to fetch their pay.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Field of frozen spears, Ice cave of swords]
   after: One shield lies beside the dome, and the hole where it was is dark and empty.
+  picture: q152-c1-1
+  words: {title: "A dome of frozen shields, chest-high to a grown person.", before: "about a dozen big, square, curved iron shields with faded red paint, leaning together and overlapping into a round dome like the shell of a tortoise, as high as a person's chest, frozen together with blue ice, icicles and snow. Through one gap in the front the corner and the lock of a small iron box show inside.", after: "the same dome of frozen shields in the same place, one shield taken out and leaning against its side, and where it was a dark, empty hole into the dome, and no box anywhere."}
 - name: Wounded messenger
   concept: A catfolk woman in a messenger's red cloak, sitting on a saddlebag with a hurt leg and a sealed letter in her hand.
   kind: person
@@ -111,6 +119,8 @@ curios:
   holds: [material]
   rooms: [Field of frozen spears, Shield ridge]
   after: Only a short, dull stump sticks out of the heap of snow.
+  picture: q152-c1-2
+  words: {title: "A bolt of blue crystal in a heap of snow, twice as high as a grown person.", before: "a bolt of lightning turned to clear, pale blue crystal, a thick, jagged zigzag with a few short side branches, twice as high as a person, standing upright with its lower end stuck deep in a round heap of white snow and sparkling inside like a giant jewel.", after: "the same round heap of white snow in the same place, with only a short, dull, grey-blue broken stump sticking out of its top, no higher than a hand, and no crystal anywhere else."}
 - name: Frozen army soup
   concept: A huge army kettle lying on its side, its green pea soup slid out in one frozen block with the ladle still in it.
   kind: thing
@@ -185,3 +195,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Field of frozen spears, Field of siege machines, River of wagons]
   after: A hole as big as a door leads right through the fallen tower.
+  picture: q152-w1
+  words: {title: "A wooden siege tower lying on its side, nearly twice as high as a grown person.", before: "A huge, square wooden siege tower lies on its side like a long, high wall of thick grey boards and iron bands, covered with old arrows and snow, its battlements at the near end. At its far end four big wooden wheels stick out into the air on their axles. Its boards are closed, without a door or a window.", after: "The same fallen siege tower on the same line with the same wheels at its far end and the same battlements at its near end. A hole as big as a door, down to the ground, leads straight through both its board walls in the middle, so that one sees out at the other side, and the broken boards lie in a small heap against the far part."}

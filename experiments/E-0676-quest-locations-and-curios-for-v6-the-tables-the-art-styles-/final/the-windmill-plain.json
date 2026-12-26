@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q335-r1",
+   "words": "A dusty, pale brown road runs dead straight from the middle of the back to the far horizon through a flat, endless plain of high, dry, yellow grass. A long row of tiny windmills with white sails stands along the horizon. A leaning wooden signpost with three blank arms, a broken cart wheel, a low wall of field stones and one crooked, dry thorn tree stand at the edges of the grass.",
+   "light": "warm, hazy, even daylight over the dry plain"
   },
   {
    "name": "Row of windmills",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q335-r12",
+   "words": "The inside of a stone granary as big as a church, with thick pillars and pointed arches. Along both side walls golden mountains of grain rise almost to the windows, with wooden shovels, ladders and measuring tubs stuck in them. At the back stands a huge wooden grain chute carved with a crown, with a great pair of brass scales in front of it, and sacks with blue ribbons are stacked high around it. Fine golden dust hangs in the air.",
+   "light": "warm beams of daylight from high windows, golden dust in the air"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Threshing barn",
     "Miller's yard"
    ],
-   "after": "The two millstones lie flat on each other, with nothing between them."
+   "after": "The two millstones lie flat on each other, with nothing between them.",
+   "picture": "q335-c1-1",
+   "words": {
+    "title": "Two millstones on a wooden stand with a box between them, chest-high to a grown person.",
+    "before": "a strong, low wooden stand with four legs, on it two heavy, round, grey millstones, one lying on top of the other. A small iron box is jammed between them at the front, so that the upper stone sits crooked, tilted up at one side, and the box is squeezed and a little dented.",
+    "after": "the same wooden stand with the same two millstones, now lying flat and level, exactly on top of each other, with not even a crack between them, and no box."
+   },
+   "height": 0.85
   },
   {
    "name": "Windmill fighter",
@@ -201,7 +214,14 @@
     "Row of windmills",
     "Fallen windmill"
    ],
-   "after": "She sits up straight with shining eyes and salutes with her bent lance."
+   "after": "She sits up straight with shining eyes and salutes with her bent lance.",
+   "picture": "q335-c1-2",
+   "words": {
+    "title": "A lady knight on the ground with a bent lance.",
+    "before": "a tall, strong grown human woman with messy short blonde hair and a big bump on her forehead, in silver plate armour full of dents, sitting on the ground with her legs stretched out. Across her knees lies a long wooden lance that is bent in the middle like a hook, and she glares furiously up into the distance.",
+    "after": "the same woman with the same face, hair and dented armour, sitting up very straight on the ground with shining eyes and a daring smile, saluting with the same bent lance, which she holds upright beside her."
+   },
+   "height": null
   },
   {
    "name": "Fake giant slayer",
@@ -460,7 +480,14 @@
     "Yellow grass road",
     "Dried mill pond"
    ],
-   "after": "The sails stand still in a cross, and the doorway between them is free."
+   "after": "The sails stand still in a cross, and the doorway between them is free.",
+   "picture": "q335-w1",
+   "words": {
+    "title": "A small windmill with a doorway through its foot, two and a half times as high as a grown person.",
+    "before": "A small, square wooden windmill with a pointed shingle roof, its broad stone foot closing the whole way, with a low stone wall joined to it at the far end and one at the near end. A tall open archway leads through the middle of its foot. In front of the archway the four big, white-clothed sails whirl so fast that they are only a pale, blurred round disc whose lower edge sweeps close above the ground, and nobody could get through.",
+    "after": "The same windmill with the same two pieces of stone wall. Its four sails stand quite still, set like an X, each lattice and cloth clear to see, and between the two lower sails the tall archway through its foot is open and free, so that one looks through to the other side."
+   },
+   "height": 2.6
   }
  ]
 }

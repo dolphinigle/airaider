@@ -8,7 +8,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   picture: q073-r1
-  words: "The foot of a narrow winding stair in a dungeon. The stone steps come down in a tight curl around a thick pillar in the middle of the back wall, a deep purple carpet with golden edges running over them like a stream. At their top one sees the back of a wooden bookcase, standing ajar as a secret door, a thin strip of warm lamplight beside it. Below, purple velvet covers half the rough grey walls, silver chains hang from hooks, and golden wall lamps burn at both sides."
+  words: "The foot of a narrow winding stair in a dungeon. The stone steps come down in a tight curl around a thick pillar in the middle of the back wall, a deep purple carpet with golden edges running over them like a stream. At their top one sees the back of a wooden bookcase, standing ajar as a secret door. Below, purple velvet covers half the rough grey walls, and golden wall lamps burn at both sides."
   light: "warm, low light from the golden wall lamps, a thin strip of light from the secret door above"
 - name: Purple lamp corridor
   concept: "A long low corridor with velvet curtains on golden rods in front of every cell, and purple lamps between them."
@@ -67,7 +67,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
   picture: q073-r12
-  words: "A wide underground hall hung from its ceiling to its floor with heavy folds of purple velvet. On three black steps at the back stands a high, narrow black throne with a pointed back, and from every side, from the walls, the roof and the pillars, dozens of long silver chains run together at it, stretched like the threads of a web, thin violet light sliding along them. Tall silver candle stands burn beside the steps, and big silver mirrors gleam between the curtains."
+  words: "A wide underground hall hung from its ceiling to its floor with heavy folds of purple velvet. On three black steps at the back stands a high, narrow black throne with a pointed back, and from every side, dozens of long silver chains run together at it, stretched like the threads of a web, thin violet light sliding along them. Tall silver candle stands burn beside the steps, and big silver mirrors gleam between the curtains."
   light: "low candlelight, violet gleams along the silver chains, deep shade in the folds of velvet"
 curios:
 - name: Ransom chest

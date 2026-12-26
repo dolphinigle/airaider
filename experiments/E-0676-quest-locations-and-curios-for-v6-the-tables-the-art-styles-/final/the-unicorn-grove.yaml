@@ -65,6 +65,9 @@ rooms:
   ground: Thick green clover
   cover: outdoors
   holds: [fight, boss]
+  picture: q289-r12
+  words: "One enormous old oak, its trunk as wide as a castle, standing alone at the back of a flower meadow and filling the picture with its round crown. Hundreds of silver ribbons and long garlands of white and blue flowers hang from all its branches, with small silver bells among them. White, violet and yellow flowers grow thick around its roots, three smooth white stones stand under it like seats, and slim birches ring the meadow far behind."
+  light: "soft, clear, even daylight, light green shade under the great crown"
 curios:
 - name: Hot golden horseshoes
   concept: An anvil on an oak block, with a row of horseshoes of pure gold on it, still glowing hot.
@@ -84,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Hoof-print meadow, "Unicorns' drinking pool"]
   after: The salt block has a big hole in it, and the box is gone.
+  picture: q289-c1-1
+  words: {title: "A white salt block, licked thin, chest-high to a grown person.", before: "a big block of white, half clear salt, as high as a person's chest, its sides licked smooth, hollow and wavy as if by many tongues, thick at its foot and quite thin in the middle, on a low wooden stand. Through the thin, milky salt in its middle one sees the dark shape of a small iron-bound box with a lock.", after: "the same white salt block on the same wooden stand, a big, rough, round hole broken into its middle, through which one sees that it is hollow and empty, some white crumbs at its foot, and no box."}
 - name: Dragonkin with daisies
   concept: A scarred dragonkin man with a huge axe, sitting on his travel bag, a wreath of daisies on his horns, shyly waving to the squad.
   kind: person
@@ -103,6 +108,8 @@ curios:
   rooms: ["Poachers' ditch", Great oak tunnel]
   after: She sits in her own sack, which is tied shut around her neck, with a sour face and the carrot beside her.
   classic: poacher; in a sack to the neck
+  picture: q289-c1-2
+  words: {title: "A wolfkin woman with a big sack and a carrot.", before: "a grown, sturdy wolfkin woman with a human face, brown wolf ears, wild brown hair and a bushy brown tail, in a long, worn green hunter's coat and high boots, bent forward with a sly grin. She holds a very big, brown, open sack in both hands before her, and in front of its opening one long orange carrot hangs from a string on a short stick.", after: "the same woman with the same face, ears and hair, sitting on the ground inside her own big brown sack, which is tied shut with rope around her neck, so that only her head looks out, with a very sour face, the orange carrot lying beside her."}
 - name: Unicorn hair bush
   concept: A hawthorn bush with long silver-white hairs caught in its thorns, shining like moonlight.
   kind: thing
@@ -189,3 +196,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Horn-shaped stones, Little moss shrine, Fallen stone unicorn]
   after: Both halves of the gate stand wide open.
+  picture: q289-w1
+  words: {title: "A white stone double gate with a spiral keyhole, twice as high as a grown person.", before: "A double gate of smooth white stone with carved leaves along its edges, shut tight between two round white stone posts, one at the far end and one at the near end. In its middle, over the crack between the two halves, sits a round silver plate as big as a shield with a deep, dark hole in it, twisted like the inside of a snail shell.", after: "The same two white posts, both halves of the white stone gate swung wide open against them, the round silver plate with its twisted hole on the edge of the half at the near end, and a wide, free way between the posts."}

@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q146-r2",
+   "words": "A wide old street where ivy has covered the houses so thickly that they look like a row of round green hills with chimneys. Here and there a dark window, a blue door or an iron balcony peeps out of the leaves. A stopped stone clock tower without hands stands green to its tip at the end of the street, an ivy-covered carriage leans at the kerb, and white bell flowers climb up the old lamp posts.",
+   "light": "soft, even daylight, cool green shade in the windows and doorways"
   },
   {
    "name": "Root stairway",
@@ -121,7 +124,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q146-r12",
+   "words": "A great cathedral made only of living green leaves. Its stones have crumbled away, and the thick ivy that covered them still stands in their shape: two high pointed towers, a round window with leaf tracery, three deep arched doors and rows of leafy arches at the sides, through which one sees the sky. A few last pieces of pale carved stone and one bronze bell hang caught in the leaves, and heaps of rubble lie overgrown at its foot.",
+   "light": "calm, even daylight showing through the leafy arches, deep green shade inside the doors"
   }
  ],
  "curios": [
@@ -173,7 +179,14 @@
     "Flowering dining room",
     "Rooftop meadow"
    ],
-   "after": "There is a square hole in the middle of the daisies, and the box is gone."
+   "after": "There is a square hole in the middle of the daisies, and the box is gone.",
+   "picture": "q146-c1-1",
+   "words": {
+    "title": "An old iron bed with daisies, chest-high to a grown person at its head.",
+    "before": "an old black iron bed with curled bars at its head and its foot, its mattress turned into a thick green meadow out of which hundreds of white daisies with yellow hearts grow. The corner and the lock of a small wooden box peep out between the flowers in the middle.",
+    "after": "the same iron bed in the same place with the same white daisies, a square, earthy, empty hole in the middle of them, a few daisies leaning over its edge, and no box anywhere."
+   },
+   "height": 0.85
   },
   {
    "name": "Treasure hunter",
@@ -250,7 +263,14 @@
     "Street of green houses",
     "Rooftop meadow"
    ],
-   "after": "The birch stands there bare and brown, without any silver on it."
+   "after": "The birch stands there bare and brown, without any silver on it.",
+   "picture": "q146-c1-2",
+   "words": {
+    "title": "A young birch with silver bark, nearly twice as high as a grown person.",
+    "before": "a young, slender birch tree with a small crown of green leaves, growing out of a broken white marble tub full of earth, nearly twice as high as a person together. Its bark is real polished silver, shining like a mirror, with fine dark lines, and peels off the trunk in several thick, loose rolls.",
+    "after": "the same young birch with the same crown of leaves in the same broken marble tub, its trunk and branches bare, smooth and dull brown, and no silver anywhere."
+   },
+   "height": 1.75
   },
   {
    "name": "Flower seller's cart",
@@ -453,7 +473,14 @@
     "Root stairway"
    ],
    "after": "There is a wide gap in the middle of the trunk, with a neat stack of logs beside it.",
-   "classic": "fallen tree"
+   "classic": "fallen tree",
+   "picture": "q146-w1",
+   "words": {
+    "title": "A huge fallen tree, one and a half times as high as a grown person.",
+    "before": "A huge fallen tree lies there like a wall, its thick, torn, earthy roots at the far end and its leafy green crown at the near end, the mossy trunk higher than a person. Half an iron balcony with a flower pot hangs caught in its branches, and a green garden bench sticks out of the crown, its legs in the air.",
+    "after": "The same fallen tree in two pieces on the same line, the piece with the roots at the far end and the piece with the leafy crown, the balcony and the bench at the near end, their clean, pale cut faces turned to each other across a wide gap. A neat stack of short logs lies against the far piece."
+   },
+   "height": 1.6
   }
  ]
 }

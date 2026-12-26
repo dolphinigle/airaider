@@ -39,6 +39,9 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: inn bedroom floor
+  picture: q352-r7
+  words: "A long upstairs corridor of an old mountain inn, its wooden wall running along the back with a row of bedroom doors. Every door is broken open from the inside, with splintered boards bent outwards, and hangs crooked on its hinges, a dark bedroom with an untidy bed behind it. Beside each door stands a neat pair of boots. Faded green striped wallpaper, brass wall lamps, a stuffed stag's head and one frosted window with snow piled against it."
+  light: "weak, yellow light from the brass wall lamps, dark open doorways"
 - name: Snowy attic
   concept: "A long attic with rows of narrow beds under a steep roof, and a high heap of snow below a great hole in it."
   ground: Bare attic boards
@@ -64,6 +67,9 @@ rooms:
   ground: Dark wet stone
   cover: indoors
   holds: [fight, boss]
+  picture: q352-r12
+  words: "A vast stone cellar with a low, round vault, and in it row upon row of tall, upright blocks of clear blue ice, each as high as a door. In the front of every block is an empty hollow with the clean outline of a standing person, head, shoulders and legs. Iron hooks and chains hang from the vault, big ice saws and tongs on the wall, and at the back a wide wooden stair leads up to an open trapdoor."
+  light: "cold, dim blue light from the ice, one lantern on the stair"
 curios:
 - name: Frozen cash box
   concept: "An iron cash box standing open on a stool, its gold coins frozen into one thick block of ice."
@@ -83,6 +89,8 @@ curios:
   holds: [loot box]
   rooms: [Snowed-in coach yard, Buried inn front, "Guests' corridor"]
   after: "He bows politely, and the box is gone from his hand."
+  picture: q352-c1-1
+  words: {title: "A zombie inn servant in a red jacket with a box.", before: "a thin, grown zombie man with grey-green skin, sunken cheeks and neatly combed black hair, in a red servant's jacket with two rows of brass buttons, black trousers and a small round red cap. He stands very straight with a polite smile and holds out a small locked iron box with a blank paper label in one hand, the other hand held out open for a tip.", after: "the same man with the same face, cap and red jacket, bowing politely from the hip with a pleased smile, one arm folded across his belly, the other hand empty behind his back, and no box anywhere."}
 - name: Last living guest
   concept: "A wolfkin woman in a bathrobe and fur boots behind a barricade of mattresses, waving a white towel to the squad for help."
   kind: person
@@ -93,6 +101,8 @@ curios:
   rooms: ["Guests' corridor", Snowy attic]
   after: "The mattresses are pushed aside, and she stands there laughing with a packed travel bag."
   classic: last survivor behind a barricade
+  picture: q352-c1-2
+  words: {title: "A wolfkin woman behind a barricade of mattresses.", before: "a grown, lively wolfkin woman with a human face, rosy cheeks, brown wolf ears and messy brown hair, in a thick, closed blue bathrobe, looking out over a chest-high barricade of three striped mattresses standing on their long sides and leaning on a chair. She waves a white towel high over her head with one hand and calls for help.", after: "the same woman with the same face, ears and hair, in the same blue bathrobe and brown fur boots, standing free in full view and laughing, a packed brown travel bag in her hand. The three striped mattresses lie flat in a pile close beside her."}
 - name: Greedy innkeeper
   concept: "A smug woman under a thick quilt in an armchair by a small iron stove, counting the purses of her dead guests."
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Cold inn kitchen, "Guests' corridor", Inn reception]
   after: "The zombies stand in two neat queues, with a wide free path between them."
+  picture: q352-w1
+  words: {title: "Six zombies in nightshirts standing in a row, as high as grown persons.", before: "Six grown zombie men and women with grey-green skin, tired, sunken eyes and messy hair, in long white, striped and flowered nightshirts, one with a nightcap. They stand upright and whole, shoulder to shoulder in one tight row from the far end to the near end, so that nobody can get between them. All of them face the heroes and hold out an empty white plate in both hands, hungry but patient.", after: "The same six zombies in the same nightshirts, now in two neat queues of three, one queue at the far end and one at the near end, each zombie standing close behind the next. They hold their plates, heaped with porridge now, and smile, and a wide free way lies between the two queues."}

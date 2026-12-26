@@ -7,6 +7,9 @@ rooms:
   ground: Dry trampled dust
   cover: outdoors
   holds: [fight, curio]
+  picture: q115-r1
+  words: "A straight, dusty road runs away through the middle of a yellow desert plain, between two endless rows of tall white banners on black poles, each as high as a house, each with a golden flame sewn on it, hanging still and heavy. They grow smaller and smaller on both sides until they meet at the horizon, where the white tents of a huge camp show as tiny points. Stone water basins stand at their feet."
+  light: "soft, pale, even daylight, light shade in the folds of the banners"
 - name: Shield gate
   concept: A long wall built of thousands of white shields, with a wide gateway between two wooden towers.
   ground: Hard cracked earth
@@ -62,6 +65,9 @@ rooms:
   ground: Ash and singed sand
   cover: outdoors
   holds: [fight, boss]
+  picture: q115-r12
+  words: "A mountain of books, as high as a castle, on fire. Thousands of books are heaped into one steep hill that fills the middle of the picture, flames licking up from its cracks and blazing along its top, black burnt pages whirling up out of it. Long wooden ladders lean on its sides, half-empty book carts and torn shelves stand at its foot, and two tall white banners with a golden flame sewn on them hang on poles beside it."
+  light: "soft, dull, even daylight through smoke, an orange glow in the cracks of the mountain of books"
 curios:
 - name: War map table
   concept: A big table crowded with an army of little knights of solid gold, glued onto a painted map of the desert.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Chapels on wheels, Banner road]
   after: The litter is empty, with loose white ribbons hanging down from it.
+  picture: q115-c1-1
+  words: {title: "A small carrying litter with a white roof, a little higher than a grown person.", before: "a carrying litter of white and golden wood, standing on four short legs, with two long carrying poles and a little pointed white roof on four thin posts. A small locked golden box stands in the middle of its floor, tied down on all sides with dozens of narrow white silk ribbons, each fastened with many tiny knots.", after: "the same white and golden litter with the same little roof and poles in the same place, its floor bare and empty, long loose white ribbons hanging down from it on all sides."}
 - name: Reading knight
   concept: A frightened woman in white armour and round glasses, hiding behind her shield with a half-burned book and waving to the squad for help.
   kind: person
@@ -128,6 +136,8 @@ curios:
   rooms: [White tent street, Chapels on wheels]
   after: The basket is still full of plain brown books, but the golden one is gone.
   classic: books
+  picture: q115-c1-2
+  words: {title: "A big wicker basket full of old books, as high as a grown person's waist.", before: "a big round wicker basket with two handles, heaped with plain, worn, brown leather books. Among them on top one book stands out, thick, bound in shining gold, with red and blue jewels on its cover and a golden clasp.", after: "the same wicker basket in the same place, still heaped with the same plain brown books, a gap between them on top where the golden book was."}
 - name: Crate of sinful cakes
   concept: An open crate of cream cakes and chocolates, taken away from the soldiers because they are far too sinful.
   kind: thing
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Shield gate, Banner road, Camp well]
   after: It stands straight on all four wheels, turned aside so that the way is free.
+  picture: q115-w1
+  words: {title: "A little wooden chapel on wagon wheels, almost twice as high as a grown person.", before: "A little white wooden chapel with a pointed roof, a tiny bell tower and coloured windows, built on a wagon with four big wooden wheels, standing lengthwise from its far end to its near end like a wall. The front wheel at its near end has come off and lies flat beside it, and the whole chapel has sunk down on that corner, badly tilted, its roof leaning over towards the near end.", after: "The same little white chapel wagon with the same bell tower, standing straight and level on all four wheels. It has been turned aside at the far end, so that one sees its small arched door in its narrow end, and everything from there to the near end is open and empty."}

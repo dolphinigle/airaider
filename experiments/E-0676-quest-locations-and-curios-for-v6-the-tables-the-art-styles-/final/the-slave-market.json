@@ -126,7 +126,10 @@
     "fight",
     "boss"
    ],
-   "classic": "auction room"
+   "classic": "auction room",
+   "picture": "q167-r12",
+   "words": "A grand, high hall with a stage at its back between heavy golden curtains tied back with thick cords. Above the stage a giant golden hammer hangs from the ceiling on two chains, as long as a wagon. In front of the stage, still far behind the open floor, stand rows of chairs with red velvet seats and golden backs. Boxes with red curtains and little lamps run along the side walls, and crystal chandeliers sparkle under a painted ceiling.",
+   "light": "rich warm light from the crystal chandeliers, the boxes at the sides in red shade"
   }
  ],
  "curios": [
@@ -205,7 +208,14 @@
     "Weighing yard",
     "Barred arcade"
    ],
-   "after": "The chair stands on the ground again, and the pan hangs high and empty."
+   "after": "The chair stands on the ground again, and the pan hangs high and empty.",
+   "picture": "q167-c1-1",
+   "words": {
+    "title": "A big scale with an iron chair and a pan of gold, more than one and a half times as high as a grown person.",
+    "before": "a big scale: a thick iron post on a wide, heavy foot with a long iron beam across its top. From one end of the beam an empty, heavy iron chair with a high back hangs on four chains, down on the ground. From the other end a round brass pan heaped with gold coins hangs on three chains, high in the air.",
+    "after": "the same scale in the same place with the same iron chair hanging from the one end of the beam and standing on the ground again, and the same brass pan hanging high in the air from the other end, tilted a little, quite empty, with not one coin."
+   },
+   "height": 1.7
   },
   {
    "name": "Barrel organ",
@@ -230,7 +240,14 @@
     "Buyers' coffee garden",
     "Street of drawn curtains"
    ],
-   "after": "The little glass door stands open, with nothing behind it."
+   "after": "The little glass door stands open, with nothing behind it.",
+   "picture": "q167-c1-2",
+   "words": {
+    "title": "A painted barrel organ on wheels, a little higher than a grown person.",
+    "before": "a barrel organ in a carved wooden case, painted red, blue and gold with flower garlands, with a row of brass pipes and a big crank at its side, standing on two tall wheels and one wooden leg, a little higher than a person. In the middle of its front is a little closed glass door, and behind it stands a small locked box.",
+    "after": "the same painted barrel organ in the same place on the same wheels, the little glass door in the middle of its front standing wide open, and the small compartment behind it dark and empty, no box anywhere."
+   },
+   "height": 1.2
   },
   {
    "name": "Dragon bone cage",
@@ -466,7 +483,14 @@
     "Street of lock shops",
     "Loading ramps"
    ],
-   "after": "The gate stands wide open."
+   "after": "The gate stands wide open.",
+   "picture": "q167-w1",
+   "words": {
+    "title": "A barred gate with a big coin slot, twice as high as a grown person.",
+    "before": "Two square stone posts with golden caps, one at the far end and one at the near end, and between them a high, closed gate of thick black iron bars. In the middle of the gate sits a square brass lock box as big as a cupboard door, with one long, wide, empty slot in it, and above the slot a round relief of a coin as big as a plate shows what belongs in it.",
+    "after": "The same two stone posts with the same golden caps. The same barred gate with its brass lock box has swung wide open and stands folded back against the far post, and the whole way between the posts is free."
+   },
+   "height": 1.95
   }
  ]
 }

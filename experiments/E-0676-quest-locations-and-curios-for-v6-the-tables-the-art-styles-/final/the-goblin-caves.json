@@ -22,7 +22,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q103-r2",
+   "words": "A low, winding tunnel dug through brown earth, with roots poking out of its ceiling. Its walls are covered with hundreds of stolen shoes, nailed up in crooked rows like hunting trophies: brown boots, red dancing shoes, wooden clogs, silver slippers, one giant's sandal. Candle ends burn in the tips of some of the shoes. The tunnel bends away into the dark on the right, and a small ladder and a hammer lean by the wall.",
+   "light": "warm, small, flickering light from many candle ends, deep brown shade between them"
   },
   {
    "name": "Underground village",
@@ -123,7 +126,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q103-r12",
+   "words": "An enormous cave under a very old oak. The tree's roots come down through the ceiling like a ring of living pillars, thick as towers and twisted, and spread into the earth. From all of them hang stolen lamps of every kind, hundreds: street lanterns, church lamps of red glass, golden table lamps with fringes, ship's lights, paper lanterns, a crystal chandelier hung upside down. A throne made of a broken carriage stands between two roots at the back.",
+   "light": "warm light in many colours from hundreds of lamps, dark earth above"
   }
  ],
  "curios": [
@@ -151,7 +157,14 @@
     "Crooked goblin mine"
    ],
    "after": "He stands up straight with empty hands and a very surprised face, and the sack is gone.",
-   "classic": "goblin with a loot sack"
+   "classic": "goblin with a loot sack",
+   "picture": "q103-c1-1",
+   "words": {
+    "title": "A goblin under a huge sack.",
+    "before": "a short, wiry, grown goblin man with a green, wrinkled face, a long nose, long pointed ears and a thin grey moustache, in a patched blue vest, bent almost double under a giant brown sack three times as big as himself, which he drags along on his back. Gold coins fall out of a hole in its bottom corner and lie on the ground behind him.",
+    "after": "the same goblin man with the same face, moustache and patched blue vest, standing up straight, both empty hands held out before him, his eyes and mouth wide open in surprise. There is no sack and no coin."
+   },
+   "height": null
   },
   {
    "name": "Goblins' tug of war",
@@ -176,7 +189,14 @@
     "Rat racing cave",
     "Grinning cave mouth"
    ],
-   "after": "The two sit on the ground facing each other with empty hands, and the box is gone."
+   "after": "The two sit on the ground facing each other with empty hands, and the box is gone.",
+   "picture": "q103-c1-2",
+   "words": {
+    "title": "Two goblins pulling at a small box.",
+    "before": "two short, wiry, grown goblin men with green, wrinkled faces, long pointed ears and big hooked noses, one with a grey beard and a red cap, the other bald with a black eye patch, both in ragged brown vests. They stand face to face, leaning far back, their heels dug in, each pulling with both hands at one side of the same small locked box between them, their teeth bared in anger.",
+    "after": "the same two goblin men with the same faces, beard, cap and eye patch, sitting on the ground face to face with their legs stretched out, looking down at their empty hands in surprise. There is no box between them."
+   },
+   "height": null
   },
   {
    "name": "Wriggling sack",
@@ -453,7 +473,14 @@
     "Tunnel of stolen shoes",
     "Underground village"
    ],
-   "after": "The round door stands wide open in its frame."
+   "after": "The round door stands wide open in its frame.",
+   "picture": "q103-w1",
+   "words": {
+    "title": "A thick round door in a stone frame, one and a half times as high as a grown person.",
+    "before": "A heavy frame of rough brown stones with one thick side at the far end, one thick side at the near end and a round opening between them. A thick round door of oak planks shuts it completely, and its whole front is covered with thirty different doorknobs: round brass ones, glass ones, a white china one, iron rings, a silver one like a pear, one like a small fist.",
+    "after": "The same stone frame with its round opening wide open and free down to the ground, higher than a person. The same thick round door with all its different knobs has swung out on its hinge and stands folded back against the far side of the frame."
+   },
+   "height": 1.7
   }
  ]
 }

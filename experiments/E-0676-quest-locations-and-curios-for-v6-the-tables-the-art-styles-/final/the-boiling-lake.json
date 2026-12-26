@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q044-r1",
+   "words": "A wide, bare shore of bright yellow sulphur, crusted and rippled, along a steaming dark red lake that fills the middle of the picture from side to side. Small yellow chimneys of sulphur, some as high as a man, puff thin white steam at the water's edge, and round pools rimmed in orange and white lie beside them. Two dead white trees stand in the shallow red water, and jagged brown mountains rise far behind.",
+   "light": "soft, even daylight, veiled by thin white steam"
   },
   {
    "name": "Geyser field",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q044-r12",
+   "words": "A giant whirlpool of boiling red water turns in a dark red lake, a wide spiral of foam and bubbles sinking towards its black middle. A ring of tall black rocks, curved inwards like claws, stands around it, white steam streaming up between them. In front of the lake lies a broad, solid shelf of flat, natural black rock, and behind the claws a wall of red-brown cliffs closes the view.",
+   "light": "soft, even daylight through drifting steam, a faint red glow deep in the whirlpool"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Yellow shore",
     "Horn rocks"
    ],
-   "after": "The crab sits there with both claws open and empty, looking puzzled."
+   "after": "The crab sits there with both claws open and empty, looking puzzled.",
+   "picture": "q044-c1-1",
+   "words": {
+    "title": "A giant red crab, waist-high to a grown person.",
+    "before": "a giant bright red crab with a broad, knobbly shell, eight jointed legs and black eyes on short stalks, standing foursquare on the ground. One of its two claws is much bigger than the other, and in this big claw it grips a small locked iron box tightly and holds it up beside its shell.",
+    "after": "the same giant red crab in the same place, both its claws stretched up into the air, wide open and empty, its stalked eyes looking in two different directions in puzzlement, and no box anywhere."
+   },
+   "height": 0.75
   },
   {
    "name": "Chained man",
@@ -276,7 +289,14 @@
     "Huts on stilts",
     "Yellow shore"
    ],
-   "after": "The fish trap stands open and empty, with a few fish bones in it."
+   "after": "The fish trap stands open and empty, with a few fish bones in it.",
+   "picture": "q044-c1-2",
+   "words": {
+    "title": "A wicker fish trap full of steaming fish, waist-high to a grown person.",
+    "before": "a big, long, bottle-shaped wicker fish trap, still dripping wet, lying on its side on two short logs, packed to its opening with plump silver and pink fish that are cooked through, their eyes white, hot steam rising from all of them.",
+    "after": "the same wicker fish trap on the same two logs, its little round door hanging open, empty except for three or four clean white fish bones, and no steam."
+   },
+   "height": 0.65
   },
   {
    "name": "Bathing demon's coat",
@@ -459,7 +479,14 @@
     "Steaming terraces",
     "Geyser field"
    ],
-   "after": "She waves the squad on with a polite smile, and the turnstile stands open."
+   "after": "She waves the squad on with a polite smile, and the turnstile stands open.",
+   "picture": "q044-w1",
+   "words": {
+    "title": "A demon woman at a ticket desk beside an iron turnstile, a third higher than a grown person.",
+    "before": "A stern, grown demon woman with a woman's face, red skin, short curved black horns, black hair in a tight bun and small round glasses, in a buttoned-up grey uniform dress, sitting upright behind a small, narrow wooden ticket desk at the near end, one hand raised to say stop. From her desk to a tall iron post at the far end reaches a locked iron turnstile, whose rows of thick horizontal bars, from knee height to head height, close the whole way beside her. A folded pile of white towels lies on the desk.",
+    "after": "The same woman with the same face, horns, glasses and dress, sitting behind the same desk at the near end, waves the heroes on with a polite smile. The bars of the turnstile are folded back flat against the post at the far end, and the way between the post and the desk is wide open."
+   },
+   "height": 1.3
   }
  ]
 }

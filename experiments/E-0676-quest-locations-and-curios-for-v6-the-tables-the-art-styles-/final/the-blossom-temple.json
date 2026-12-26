@@ -42,7 +42,10 @@
     "fight",
     "curio"
    ],
-   "classic": "garden pavilion"
+   "classic": "garden pavilion",
+   "picture": "q279-r4",
+   "words": "A small six-sided pavilion with red pillars and a curved roof of blue-green tiles, standing on a mound of rugged grey rocks at the back. A narrow stone stair winds up to it between the rocks. All around it blossoming trees spread their dark, twisted boughs, heavy with pink flowers, and petals lie thick on the rocks. A little stream runs down over the stones beside the stair under a small red bridge, and stone lanterns stand among green moss.",
+   "light": "soft, even spring daylight, pale pink shade under the blossoms"
   },
   {
    "name": "Lane of wishes",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q279-r12",
+   "words": "A hall of red lacquered wood with a giant golden statue of a calm goddess at its back, sitting on a lotus blossom, her head just under the roof beams. A hundred golden arms spread out behind her like the feathers of a peacock's tail, and every hand holds another thing: a bell, a sword, a flute, a bowl, a flower, a mirror, a wheel. Red pillars with golden cloud patterns, hanging silk ribbons and bronze incense bowls surround her.",
+   "light": "warm light from rows of small oil lamps at her feet, golden gleams on the many hands"
   }
  ],
  "curios": [
@@ -200,7 +206,14 @@
     "Hilltop garden pavilion",
     "Weeping cherry graves"
    ],
-   "after": "He laughs on with an empty mouth."
+   "after": "He laughs on with an empty mouth.",
+   "picture": "q279-c1-1",
+   "words": {
+    "title": "A fat, laughing stone monk, sitting, as high as a grown person.",
+    "before": "a statue of a fat, bald, laughing monk, all of smooth grey stone, sitting cross-legged on a low square stone base, as high as a person, his big round stone belly bare above a carved robe and polished shiny. His mouth is open in an enormously wide laugh, and it is stuffed full of shining gold coins, a few of them hanging over his lip.",
+    "after": "the same fat stone monk on the same base with the same wide laugh, his big open mouth quite empty and dark, and not one coin anywhere."
+   },
+   "height": 1.05
   },
   {
    "name": "Stone lantern with box",
@@ -225,7 +238,14 @@
     "Temple veranda",
     "Weeping cherry graves"
    ],
-   "after": "One of the stone bars is broken out, and there is nothing behind them."
+   "after": "One of the stone bars is broken out, and there is nothing behind them.",
+   "picture": "q279-c1-2",
+   "words": {
+    "title": "A mossy stone garden lantern, as high as a grown person.",
+    "before": "an old garden lantern of grey stone, green with moss, as high as a person: a round foot, a thick stem, a small square chamber on top and a wide curved stone roof over it. The chamber is closed at its front with four thin upright stone bars, and behind them, where a light should be, stands a small locked wooden box.",
+    "after": "the same mossy stone lantern in the same place, one of its four stone bars broken out and lying in two pieces at its foot, and behind the others the small chamber dark and empty."
+   },
+   "height": 1.05
   },
   {
    "name": "Crystal cherry tree",
@@ -457,7 +477,14 @@
     "Hilltop garden pavilion",
     "Lane of wishes"
    ],
-   "after": "The gate stands wide open, and the charms lie on the ground in a dull heap."
+   "after": "The gate stands wide open, and the charms lie on the ground in a dull heap.",
+   "picture": "q279-w1",
+   "words": {
+    "title": "A wooden gate pasted shut with yellow paper charms, twice as high as a grown person.",
+    "before": "A dark wooden double gate, shut tight between two thick wooden posts, one at the far end and one at the near end, with a heavy beam across the top. Hundreds of long, narrow strips of yellow paper are pasted all over it, across the crack in the middle and over both posts, like scales, and on each strip one simple red spiral glows like an ember.",
+    "after": "The same two posts with the same beam. Both halves of the dark gate stand wide open against their posts, their wood bare. The yellow paper strips lie in one flat, dull heap on the ground at the foot of the near post, nothing glows any more, and the way between the posts is free."
+   },
+   "height": 2.1
   }
  ]
 }

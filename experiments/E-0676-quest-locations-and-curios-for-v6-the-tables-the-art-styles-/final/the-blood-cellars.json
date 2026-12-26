@@ -72,7 +72,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q223-r7",
+   "words": "An old street that was built over long ago and now lies under a low roof of brick vaults. Crooked, narrow house fronts with crumbling plaster, blind windows and sagging doors stand along the back, their gables cut off by the bricks above. One dead iron street lamp leans in the middle, a faded wooden sign in the shape of a goblet hangs on one chain, and big cobwebs stretch from the doors to the lamp.",
+   "light": "weak, yellowish light from two small lanterns on hooks, deep brown shade under the vaults"
   },
   {
    "name": "Barrel lift shaft",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q223-r12",
+   "words": "A huge vaulted cellar with one gigantic oak barrel lying in its middle, as high as a tower, its round front carved with flying bats. Black iron hoops hold it together, a row of golden taps as big as doors sticks out near its foot, and winding iron stairs climb up on both sides to a walkway around its top. Rows of common barrels stacked to the ceiling and thick pillars stand in the dark at both sides.",
+   "light": "low, reddish light from torches on the pillars, golden gleams on the taps, black shade in the vaults"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Wine press room",
     "Barrel maker's workshop"
    ],
-   "after": "The rack of bottles stands wide open like a door, and the cabinet behind it is empty."
+   "after": "The rack of bottles stands wide open like a door, and the cabinet behind it is empty.",
+   "picture": "q223-c1-1",
+   "words": {
+    "title": "A tall cabinet with a door of wine bottles, one and a third times as high as a grown person.",
+    "before": "a tall, narrow cabinet of black wood. Its door is a wooden rack, full from top to bottom of dusty dark green wine bottles lying in rows with their round ends to the front. The door stands open by a hand's breadth, and in the dark gap one sees a small locked box with brass corners on a shelf inside.",
+    "after": "the same tall cabinet with its bottle rack swung wide open to the side like a door, all bottles still lying in it. The cabinet behind it is now fully seen: bare boards and one empty shelf, and no box anywhere."
+   },
+   "height": 1.35
   },
   {
    "name": "Walled-in man",
@@ -302,7 +315,14 @@
     "Buried street"
    ],
    "after": "He sleeps on with a smile, and the ring is gone from his folded hands.",
-   "classic": "vampire asleep in a coffin"
+   "classic": "vampire asleep in a coffin",
+   "picture": "q223-c1-2",
+   "words": {
+    "title": "A handsome vampire man asleep in an open coffin.",
+    "before": "a handsome, pale grown vampire man with slicked-back black hair, pointed ears and a small smile, in a black tailcoat with a red silk waistcoat, asleep on his back in an open black coffin lined with red silk, which stands on a low wooden stand and is tilted a little to the front. His hands are folded on his chest, and a golden ring with a huge red ruby shines on one finger.",
+    "after": "the same man with the same face, hair and clothes, still fast asleep in the same open coffin on the same stand, with a happier smile, his folded white hands bare, without any ring."
+   },
+   "height": null
   },
   {
    "name": "Blood givers' table",
@@ -453,7 +473,14 @@
     "Flooded cellar",
     "Buried street"
    ],
-   "after": "The little door is open, and the way leads straight through the barrel and out at its other end."
+   "after": "The little door is open, and the way leads straight through the barrel and out at its other end.",
+   "picture": "q223-w1",
+   "words": {
+    "title": "A giant barrel lying across the way with a door in its front, twice as high as a grown person.",
+    "before": "One giant barrel of dark oak with black iron hoops, twice as high as a person, lying on its side in a low wooden cradle and filling the whole way from the far side to the near side. Its flat round front is turned towards the heroes, and at the bottom of this front, level with the ground, is a small closed wooden door, as high as a person, with a big iron padlock.",
+    "after": "The same giant barrel in the same cradle. The small door in its round front stands wide open, its padlock hanging open on it, and through the doorway one looks through the empty inside of the barrel, as through a tunnel, to an equal open door at its other end with pale light in it."
+   },
+   "height": 1.95
   }
  ]
 }

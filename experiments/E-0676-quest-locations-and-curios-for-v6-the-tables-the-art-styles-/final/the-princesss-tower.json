@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q332-r6",
+   "words": "A tunnel grown out of giant rose stems, dark green and as thick as arms, which bend over from both sides and weave themselves together into a round roof full of long thorns. Hundreds of open pink roses glow softly along the walls, some as big as a wheel. A rusty knight's shield and a broken lance hang caught in the thorns, and at the far back a small round opening shows a pale grey stair of stone.",
+   "light": "dim green shade, lit by the soft pink glow of the roses"
   },
   {
    "name": "Tower cellar",
@@ -122,7 +125,10 @@
     "fight",
     "boss"
    ],
-   "classic": "tower top"
+   "classic": "tower top",
+   "picture": "q332-r12",
+   "words": "The wide round top of a white tower. Tall white battlements curve around the back, overgrown with climbing roses in pink, red and white, and in their middle stands a small round pavilion with a pointed pink roof, a cushioned seat, a harp and a brass telescope. Silk ribbons flutter from its slim columns. Beyond the battlements one sees only snowy mountain peaks, far away and lower than the tower.",
+   "light": "clear, cool mountain daylight, soft pink reflections from the roses"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Round sewing room",
     "Suitors' camp"
    ],
-   "after": "The skirt is tucked up on one side, and nothing is under it."
+   "after": "The skirt is tucked up on one side, and nothing is under it.",
+   "picture": "q332-c1-1",
+   "words": {
+    "title": "A white wedding dress on a wooden stand, as high as a grown person.",
+    "before": "a splendid white silk wedding dress with lace sleeves, pearl buttons and a very wide, long, round skirt, put on a headless wooden tailor's stand, as high as a person. The hem of the skirt is lifted a little at the front by the corner of a small dark iron box, which looks out from under it.",
+    "after": "the same dress on the same wooden stand, one side of its wide skirt tucked up to the waist in neat folds with pins, so that one sees the bare round wooden foot of the stand and that nothing is under it."
+   },
+   "height": 1.0
   },
   {
    "name": "Long-haired prisoner",
@@ -303,7 +316,14 @@
     "Waterfall ledge",
     "Thorny rose tunnel"
    ],
-   "after": "He still kneels there with his bird's nest, but his fingers are empty."
+   "after": "He still kneels there with his bird's nest, but his fingers are empty.",
+   "picture": "q332-c1-2",
+   "words": {
+    "title": "A kneeling prince of stone with a diamond ring, chest-high to a grown person.",
+    "before": "a grey stone statue of a grown prince with a short beard, a crown and a cloak, kneeling on one knee on a flat stone, moss on his shoulders and a round bird's nest of twigs on his head. He holds up a real golden ring in his stone fingers, with one huge, sparkling clear diamond on it, as big as a plum.",
+    "after": "the same kneeling stone prince on the same flat stone, with the same moss and the same bird's nest on his head, his stone hand still held up, its fingers empty."
+   },
+   "height": 0.95
   },
   {
    "name": "Soft rose bed",
@@ -464,7 +484,14 @@
     "Winding stair hall"
    ],
    "after": "He kneels with his helmet off and his shield on the ground beside him, and the way is free.",
-   "classic": "black knight who lets nobody pass"
+   "classic": "black knight who lets nobody pass",
+   "picture": "q332-w1",
+   "words": {
+    "title": "A giant black knight between two pillars, one and a half times as high as a grown person.",
+    "before": "Two round grey stone pillars, one at the far end and one at the near end. Upright between them, facing the heroes, stands a giant, broad grown man, wholly in black plate armour, his visor shut, a tiny pink silk ribbon tied in a bow on top of his helmet. In front of him he holds a black shield as big as a house door, its lower edge on the ground, and with it he fills the whole gap from pillar to pillar.",
+    "after": "The same two stone pillars. The same knight in the same black armour kneels on one knee close beside the far pillar, his helmet with the pink ribbon under his arm, so that one sees his honest, square face with a short brown beard. His big black shield lies flat on the ground beside him, and the way between him and the near pillar is free."
+   },
+   "height": 1.75
   }
  ]
 }

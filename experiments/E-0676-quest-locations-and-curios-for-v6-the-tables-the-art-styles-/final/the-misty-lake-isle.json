@@ -42,7 +42,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q224-r4",
+   "words": "The shore of a wide, grey, misty lake with a row of huge old willows, their trunks bent and hollow. Their long branches with narrow leaves hang down into the water like green curtains, one behind the other. A black rowing boat with a lantern on its bow is tied to a root, white water lilies float under the branches, and through a gap between the trees one sees the dark outline of an island with a ruined tower.",
+   "light": "soft, misty daylight, green shade behind the hanging branches"
   },
   {
    "name": "Sunken chapel",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q224-r12",
+   "words": "A round crypt of white and grey marble, deep under a lake. Its roof is one high dome of old glass panes, and behind the glass lies the green water with swaying weeds and the dim, broken hull of a sunken boat. In the middle of the back a great white marble coffin carved with swans and roses stands on three steps, tall white candles burn around it, and empty niches with silver urns line the round wall.",
+   "light": "wavering green light falling through the water, warm candlelight around the white coffin"
   }
  ],
  "curios": [
@@ -174,7 +180,14 @@
     "Boathouse",
     "Willow shore"
    ],
-   "after": "The net hangs on its frame with a big hole in the middle, and the box is gone."
+   "after": "The net hangs on its frame with a big hole in the middle, and the box is gone.",
+   "picture": "q224-c1-1",
+   "words": {
+    "title": "A fishing net on a wooden frame with a box in it, a little higher than a grown person.",
+    "before": "a wooden drying frame of two upright poles with a pole across their tops, standing on crossed feet, a little higher than a person. A big, thick brown fishing net with cork floats hangs down from it, all knotted together, and in its middle a small locked wooden box is caught fast in the tangle of cords.",
+    "after": "the same wooden frame with the same brown net and cork floats hanging from it, a big, ragged hole in the middle of the net, through which one looks, and no box anywhere."
+   },
+   "height": 1.15
   },
   {
    "name": "Runaway bride",
@@ -201,7 +214,14 @@
     "Willow shore"
    ],
    "after": "She sits on the trunk with a big grin, her veil thrown off and her sleeves rolled up.",
-   "classic": "runaway bride"
+   "classic": "runaway bride",
+   "picture": "q224-c1-2",
+   "words": {
+    "title": "A dragonkin bride sitting on a travel trunk.",
+    "before": "a pretty grown dragonkin woman with a woman's face, light skin, two slim, curved white horns, a scaled white tail and long red hair, in a white wedding dress with lace and muddy brown boots, a veil on her head, sitting on a big, leather-bound travel trunk with straps and looking back over her shoulder with worry.",
+    "after": "the same woman with the same face, horns, tail and red hair in the same white dress and muddy boots on the same trunk, now with a big grin, her sleeves rolled up, one fist raised, her veil lying in a crumpled heap beside the trunk."
+   },
+   "height": null
   },
   {
    "name": "Ferryman with long oar",
@@ -456,7 +476,14 @@
     "Pale manor front",
     "Willow shore"
    ],
-   "after": "The two stone swans stand alone, and the air between them is clear."
+   "after": "The two stone swans stand alone, and the air between them is clear.",
+   "picture": "q224-w1",
+   "words": {
+    "title": "A wall of white fog with ghostly hands between two stone swans, more than one and a half times as high as a grown person.",
+    "before": "Two tall grey stone swans with upright necks and folded wings on square stone blocks, one at the far end and one at the near end. Between them stands a dense, solid wall of thick white fog, as high as the swans and touching both, billowing like wool, and a dozen pale, see-through ghostly hands and forearms reach out of it towards the heroes with spread fingers.",
+    "after": "The same two grey stone swans on the same stone blocks, alone. The way between them is empty and clear, without any fog and without any hands."
+   },
+   "height": 1.65
   }
  ]
 }

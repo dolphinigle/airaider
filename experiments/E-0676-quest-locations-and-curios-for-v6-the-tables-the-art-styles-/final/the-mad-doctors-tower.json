@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q299-r3",
+   "words": "A shabby waiting room with peeling green wallpaper. A row of chairs stands along its back wall, all of different sizes: one tiny enough for a cat, two ordinary ones, a very high one and one giant stone seat with a cushion. A dead, brown plant droops in a pot in the corner, a crooked picture of a skeleton hangs above the chairs, dusty jars stand on a shelf, and a frosted glass door glows faintly at one side.",
+   "light": "sickly yellow light from one hanging lamp, a faint green glow through the glass door"
   },
   {
    "name": "Ward of odd beds",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q299-r12",
+   "words": "The top room of a tower, its roof torn open to the sky. In the middle of the back a giant metal table hangs level on four heavy chains, with thick leather straps, and right above it stands a huge copper lightning rod with a big ball at its tip, blue sparks crawling down it. Tall glass coils, iron switches as big as doors, bundles of copper wire and jars with green liquid stand along the broken round walls.",
+   "light": "soft, dull, even daylight through the open roof, small cold blue sparks on the copper"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Doctor's waiting room",
     "Room of spare parts"
    ],
-   "after": "The jar holds only a handful of buttons at its bottom."
+   "after": "The jar holds only a handful of buttons at its bottom.",
+   "picture": "q299-c1-1",
+   "words": {
+    "title": "A big glass jar of green water with coins, waist-high to a grown person.",
+    "before": "a big, round glass jar with a cork lid, as high as a person's waist, full of cloudy green water with small bubbles. Its bottom third is filled with a heap of shining gold coins, with coloured buttons, red, blue and white, among them, and a few coins float slowly down through the water.",
+    "after": "the same glass jar in the same place, its cork lid leaning against it, empty of water, with only a small handful of red, blue and white buttons at its bottom and not one coin."
+   },
+   "height": 0.75
   },
   {
    "name": "Golem with square belly",
@@ -174,7 +187,14 @@
     "Doctor's waiting room",
     "Golem stitching room"
    ],
-   "after": "He sleeps on in the chair with a flat belly and a neat new seam."
+   "after": "He sleeps on in the chair with a flat belly and a neat new seam.",
+   "picture": "q299-c1-2",
+   "words": {
+    "title": "A big patchwork golem asleep on a chair, a third higher than a grown person.",
+    "before": "a big, fat golem sewn together from patches of brown, grey and green cloth and leather with thick black thread, with a sack-like head and two eyes stitched shut, sitting asleep on a strong wooden chair, its big hands hanging down. Its round belly is stretched tight, and the four corners and the edges of a small square box press out clearly from inside under a rough seam.",
+    "after": "the same patchwork golem asleep on the same chair in the same pose, its belly soft and flat, with one neat, straight new seam of white thread down its middle, and nothing square pressing out."
+   },
+   "height": 1.35
   },
   {
    "name": "Man with a toothache",
@@ -453,7 +473,14 @@
     "Tower door steps",
     "Open storm gallery"
    ],
-   "after": "The wires hang down cut and dark from the two posts, and the way between them is open."
+   "after": "The wires hang down cut and dark from the two posts, and the way between them is open.",
+   "picture": "q299-w1",
+   "words": {
+    "title": "Two iron posts with a net of wires full of blue lightning, twice as high as a grown person.",
+    "before": "Two tall black iron posts on heavy feet, each with a big copper ball on its top, one at the far end and one at the near end. A net of thick copper wires is stretched between them from top to bottom, and dense blue and white lightning crackles all over it, jumping from wire to wire and from post to post, so that the whole way is one blazing blue wall.",
+    "after": "The same two iron posts with the same copper balls, dark and quiet. The copper wires are cut and hang down limp in loose ends close along each post, there is no lightning anywhere, and the way between the posts is wide open."
+   },
+   "height": 2.0
   }
  ]
 }

@@ -68,7 +68,7 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
   picture: q035-r12
-  words: "The flat top of a great pyramid, with nothing behind it but the sky and far, tiny, sand-coloured dunes. An enormous golden sun disc, wider than a house, stands upright at the back in a stone cradle, with wavy rays around its rim and a calm face in relief. In front of it stands a square stone altar with a shallow bowl, stained dark red with wine, and two slim stone needles rise at its sides."
+  words: "The flat top of a great pyramid, with nothing behind it but the sky and far, tiny, sand-coloured dunes. An enormous golden sun disc, wider than a house, stands upright at the back in a stone cradle, with wavy rays around its rim and a calm face in relief. In front of it stands a square stone altar with a wide, shallow copper bowl on it, and two slim stone needles rise at its sides."
   light: "soft, even desert daylight, mild golden reflections on the sun disc"
 curios:
 - name: Sphinx on her gold
@@ -81,7 +81,7 @@ curios:
   rooms: [Road of stone lions, Sand hall]
   after: She lies there thinking hard, one paw at her chin, and the gold is gone.
   picture: q035-c1-1
-  words: {title: "A sphinx on a heap of gold, a little higher than a grown person.", before: "a living sphinx: the sand-coloured body, four paws and tufted tail of a big lioness, and the head of a beautiful grown human woman with brown skin, black hair cut straight at her shoulders and a blue and gold striped headcloth, a wide golden collar covering her neck and breast. She lies stretched out like a lion on a huge heap of gold coins and smiles cleverly.", after: "the same sphinx with the same face, hair, headcloth and collar, lying on the bare ground in the same place, not one coin under or around her, frowning in deep thought, one front paw laid at her chin."}
+  words: {title: "A sphinx on a heap of gold, a little higher than a grown person.", before: "a living sphinx: the sand-coloured body, four paws and tufted tail of a big lioness, and the head of a beautiful grown human woman with brown skin, black hair cut straight at her shoulders and a blue and gold striped headcloth, a wide golden collar covering her neck and shoulders, below which her fur begins. She lies stretched out like a lion on a huge heap of gold coins and smiles cleverly.", after: "the same sphinx with the same face, hair, headcloth and collar, lying on the bare ground in the same place, not one coin under or around her, frowning in deep thought, one front paw laid at her chin."}
 - name: Crocodile mummy
   concept: A dried crocodile in old bandages on a wooden stand, with a small locked box between its jaws.
   kind: thing

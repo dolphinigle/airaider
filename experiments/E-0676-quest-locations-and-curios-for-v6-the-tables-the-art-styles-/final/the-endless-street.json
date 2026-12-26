@@ -11,7 +11,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q360-r1",
+   "words": "A street of cobblestones runs dead straight from the middle of the back into the depth, between two rows of narrow, broken houses, on and on until it is only a tiny point. The houses lean against each other, with holes in their roofs, hanging shutters and doors without steps. In front of them stands an endless row of crooked iron lamp posts, bent like old men, each with a green lantern. Faded shop signs without writing creak on chains.",
+   "light": "dim, grey, even light, small green glows from the lanterns into the depth"
   },
   {
    "name": "Leaning house lane",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q360-r12",
+   "words": "Behind the level cobbles the whole street bends upwards like a huge wave of stone, with houses standing on it at ever steeper angles, and runs on overhead along the top edge of the picture. There a row of old houses hangs upside down, their roofs and chimneys pointing down at us, with crooked lamp posts and green lanterns between them. Loose tiles, a cart and a barrel stick to the upside-down street as if nothing were wrong.",
+   "light": "pale, misty, even light, green gleams from the lanterns above and below"
   }
  ],
  "curios": [
@@ -149,7 +155,14 @@
     "Crooked lamp street",
     "Low street tunnel"
    ],
-   "after": "He bows happily with his fiddle under his arm, and the hat is empty."
+   "after": "He bows happily with his fiddle under his arm, and the hat is empty.",
+   "picture": "q360-c1-1",
+   "words": {
+    "title": "A zombie fiddler in a patched coat with a hat of gold.",
+    "before": "a tall, thin, grown zombie man with grey-green skin, hollow cheeks and long, stringy white hair, in a long coat of many coloured patches, scratching with a bent bow on an old brown fiddle under his chin, his eyes shut with feeling, two broken strings curling up from it. At his feet stands an upturned black hat full of gold coins.",
+    "after": "the same man with the same face, hair and patched coat, bowing deeply with a happy smile, the fiddle and the bow tucked under one arm. The same black hat stands at his feet, empty."
+   },
+   "height": null
   },
   {
    "name": "Zombie in a dustbin",
@@ -174,7 +187,14 @@
     "Leaning house lane",
     "Withered street market"
    ],
-   "after": "He sits in his dustbin and hugs an old fish."
+   "after": "He sits in his dustbin and hugs an old fish.",
+   "picture": "q360-c1-2",
+   "words": {
+    "title": "A grumpy zombie in a dustbin with a box.",
+    "before": "a round, dented, ribbed grey tin dustbin with two handles, and in it, looking out from his chest upwards, a grumpy, grown zombie man with grey-green skin, bushy black eyebrows and a stubble beard, in a ragged brown coat. The bin's round tin lid sits on his head like a hat, and he hugs a small locked iron box to his chest with both arms.",
+    "after": "the same man with the same face, coat and tin lid on his head, in the same dented dustbin, hugging a big, old, dried grey fish to his chest with both arms and looking almost tender. The box is gone."
+   },
+   "height": null
   },
   {
    "name": "Postman with worn boots",
@@ -455,7 +475,14 @@
     "Corridor of front doors",
     "Broken-off street"
    ],
-   "after": "He sleeps leaning against one of the lamp posts, his halberd beside him, and the way between them is free."
+   "after": "He sleeps leaning against one of the lamp posts, his halberd beside him, and the way between them is free.",
+   "picture": "q360-w1",
+   "words": {
+    "title": "A very broad zombie guard between two iron lamp posts, the posts nearly twice as high as a grown person.",
+    "before": "Two crooked black iron lamp posts with green lanterns, one at the far end and one at the near end. Between them stands a huge, grown zombie man, as broad as a barn door, whole and upright, with grey-green skin, a square jaw and dull eyes, in a rusty breastplate, a kettle hat and a torn blue uniform coat. He faces the heroes, fills the whole gap and holds a long halberd level across it in both fists, from post to post.",
+    "after": "The same two lamp posts with the way between them free. The same man with the same face, hat, breastplate and coat sits on the ground with his back against the far lamp post, fast asleep with a peaceful smile, his hands on his belly, and his halberd stands upright beside him, leaning on the same post."
+   },
+   "height": 1.85
   }
  ]
 }

@@ -7,6 +7,9 @@ rooms:
   ground: Soft forest floor
   cover: outdoors
   holds: [fight, curio]
+  picture: q287-r1
+  words: "Five gigantic brown tree trunks, each as wide as a house, standing in a row at the back and rising out of the picture. Long rope ladders with wooden steps hang down along them to the ground, with a basket lift beside one. High up between the lowest boughs one sees the undersides of round wooden houses, hanging bridges and small lanterns. Ferns, giant mushrooms and coiled ropes on wooden pegs stand at the foot of the trunks."
+  light: "soft, even, green daylight from high above, brown shade between the trunks"
 - name: Basket lift landing
   concept: A wooden platform halfway up the trees, with a big turning wheel, thick ropes and baskets as large as boats.
   ground: Broad worn planks
@@ -63,6 +66,9 @@ rooms:
   ground: Honey-coloured floorboards
   cover: indoors
   holds: [fight, boss]
+  picture: q287-r12
+  words: "A high round hall built around the trunk of an ancient tree, which stands in the middle of the back and goes up through the roof. Three rings of wooden balconies with carved railings run around the curved walls, one above the other. Tall windows between them are filled with real leaves in red, gold and green behind glass. A chair grown out of the living bark stands at the foot of the trunk, with woven rugs hung beside it."
+  light: "soft red, golden and green light through the leaf windows, warm glow of small lanterns on the balconies"
 curios:
 - name: Golden counterweight
   concept: A small lift frame with a rope over its wheel, an empty basket on one end and a net full of gold on the other.
@@ -82,6 +88,8 @@ curios:
   holds: [loot box]
   rooms: [Hanging gardens, Owl post room]
   after: It sleeps on in the fork of the post, hugging a thick bunch of leaves.
+  picture: q287-c1-1
+  words: {title: "A sloth in the fork of a wooden post with a box, one and a half times as high as a grown person.", before: "a thick round wooden post with a wide fork at its top, set in a heavy wooden foot, together one and a half times as high as a person. In the fork sits a big, shaggy, grey-brown sloth, fast asleep with a blissful smile, hugging a small locked wooden box with both long arms against its chest.", after: "the same sloth in the same fork of the same post, still fast asleep with the same smile, hugging a thick bunch of fresh green leaves with both long arms, and no box."}
 - name: Catfolk woman in tree
   concept: A catfolk woman clinging to the top of a small tree with her tail fluffed up, for she cannot get down again.
   kind: person
@@ -92,6 +100,8 @@ curios:
   rooms: [Rope ladder trunks, Hanging gardens]
   after: She stands beside the small tree with her nose in the air, smiling, as if nothing had happened.
   classic: person up a tree
+  picture: q287-c1-2
+  words: {title: "A catkin woman at the top of a small tree.", before: "a small, thin tree with a few green leaves, a little higher than a person. To its very top clings a grown, slim catkin woman with a human face, black cat ears, a black bob of hair and a black cat tail, in a yellow silk vest and wide trousers, her arms and legs wrapped around the thin trunk, her tail fluffed up like a bottle brush, looking down with wide, frightened eyes.", after: "the same woman with the same face, ears, hair and clothes, standing on the ground beside the same small tree, one hand on her hip, her nose in the air, smiling coolly, her tail smooth again."}
 - name: Archer with long hair
   concept: An elf archer in leaf-green leather, combing his floor-long golden hair beside a target with a painted mercenary, which he has shot full of arrows.
   kind: person
@@ -184,3 +194,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Long rope bridge, Rope ladder trunks, Basket lift landing]
   after: The ropes and planks lie in two heaps beside the posts, and the way between them is open.
+  picture: q287-w1
+  words: {title: "A fallen rope bridge caught between two posts, nearly twice as high as a grown person.", before: "Two thick, round wooden posts, one at the far end and one at the near end. Between them hangs the wreck of a rope bridge, caught on both posts from their tops down to the ground: thick brown ropes knotted into a dense, tangled net, with dozens of broken planks stuck in it crosswise, a wall without any hole big enough for a person.", after: "The same two wooden posts, now bare. The ropes and the broken planks lie in two low heaps on the ground, one close at the foot of the far post and one close at the foot of the near post, and the whole way between the posts is open."}

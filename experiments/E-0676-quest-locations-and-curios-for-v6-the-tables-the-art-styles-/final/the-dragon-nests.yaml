@@ -12,6 +12,9 @@ rooms:
   ground: Moss and bark chips
   cover: outdoors
   holds: [fight, curio]
+  picture: q051-r2
+  words: "Four ancient trees with trunks as wide as houses stand side by side across the back like a row of towers, their crowns far above the picture. Through their thick brown bark run long, deep claw marks in sets of four, showing the pale yellow wood, with amber resin dripping out of them. Strips of torn bark as long as boats lean against the roots, and giant ferns and white mushrooms grow in the gaps between the trunks."
+  light: "soft green daylight from high above, deep mossy shade between the trunks"
 - name: Fern hollow
   concept: A green hollow full of ferns twice as high as a person, between mossy fallen trunks.
   ground: Flat soft moss
@@ -62,6 +65,9 @@ rooms:
   ground: Tightly woven branches
   cover: outdoors
   holds: [fight, boss]
+  picture: q051-r12
+  words: "The inside of a dragon's nest as big as a house: a high, round, curving wall of whole tree trunks and thick boughs, woven tightly into each other, rises all around the back like the side of a giant basket. Golden cups, dented shields, a church bell and torn blue banners are stuck between the trunks. Three huge pieces of old, broken green eggshell lean against the wall, and treetops look over its rim."
+  light: "soft, even daylight from above, warm brown shade along the woven wall"
 curios:
 - name: Hollow trunk of coins
   concept: A dead, hollow tree trunk, higher than a person, with gold coins shining through its cracks.
@@ -81,6 +87,8 @@ curios:
   holds: [loot box]
   rooms: [Fern hollow, Giant root arch]
   after: The thorn bush has a deep hole in its middle, and the box is gone.
+  picture: q051-c1-1
+  words: {title: "A round thorn bush with a box in it, chest-high to a grown person.", before: "a dense, round bush of twisted dark brown stems with small green leaves and hundreds of thorns as long as fingers. Deep in its middle, seen through the crossing stems, a small iron box hangs caught, held by thorny twigs on all sides.", after: "the same round thorn bush in the same place, a wide, deep hole cut into its middle with clean pale cut ends of stems around it, some cut twigs lying at its foot, and no box."}
 - name: Man up a tree
   concept: A frightened catfolk man clinging to the top of a thin, bare tree trunk, twice as high as a person.
   kind: person
@@ -111,6 +119,8 @@ curios:
   rooms: [Under the nests, Clawed trunks]
   after: The broken trunk is bare, with a few torn grey scraps of skin at its foot.
   classic: dragon scale or shed skin
+  picture: q051-c1-2
+  words: {title: "A shed dragon skin over a broken tree trunk, half again as high as a grown person.", before: "a thick, broken-off tree trunk, standing upright, with a splintered top and one short branch stump, and hanging over it like a huge wet coat the empty shed skin of a dragon: soft, hollow and flat, with rows of shining green scales, one limp empty leg with a clawed foot dangling, its end trailing on the ground.", after: "the same broken tree trunk with the same branch stump, bare, its bark scraped, and at its foot three or four small, torn, dull grey scraps of skin."}
 - name: Dragons' food basket
   concept: A wicker basket as high as a person's chest, tied to a rope and full of hams, pears and cheeses for the dragons.
   kind: thing
@@ -183,3 +193,5 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Under the nests, Shed skin trees, Clawed trunks]
   after: "The drake sits beside the two trunks and licks its scraped belly, and the gap between them is free."
+  picture: q051-w1
+  words: {title: "A fat green drake stuck between two tree trunks, one and a half times as high as a grown person.", before: "Two huge, mossy tree trunks, broken off high up, one at the far end and one at the near end. A fat, grown, wingless green drake with a round pale belly, a short horned head and a thick tail is stuck fast between them by its middle, its sides squeezed against both trunks and filling the whole gap. It faces the heroes, whole and natural, its head and two front legs on this side, all its legs paddling in the air just above the ground, with a pleading look.", after: "The same two mossy trunks with the gap between them free. The same fat green drake sits in front of the far trunk like a big dog, its tail around its feet, its head bent down, licking its pale round belly, which has a few pink scrapes."}
