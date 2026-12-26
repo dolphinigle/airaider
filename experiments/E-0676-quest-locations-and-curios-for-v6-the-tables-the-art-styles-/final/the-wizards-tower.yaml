@@ -1,69 +1,118 @@
 location: The wizard's tower
 enemy: Constructs
 land: Sanctum
+code: tower
 rooms:
 - name: Wizard's crooked garden
   concept: A garden of odd plants under glass bells, below a tall, thin, crooked tower with dozens of little balconies.
   ground: Soft clover grass
   cover: outdoors
   holds: [fight, curio]
+  picture: tower-r1
+  words: "The garden of an odd old wizard. Strange plants grow under big glass bells: curling blue ferns, striped flowers with teeth, a red cactus with a hundred arms and a little tree with silver leaves. Behind them rises his tower of pale stone, tall, thin and crooked, with dozens of little balconies stuck to it and a pointed blue roof."
+  light: mild daylight, glittering on the glass bells
+  tall: the tower is
 - name: Blue tower door
   concept: The foot of a round tower, with a small blue door full of painted stars between two stone owls as big as horses.
   ground: Round paving stones
   cover: outdoors
   holds: [fight, curio]
+  picture: tower-r2
+  words: The foot of a wizard's great round tower of pale old stone, its wall running up out of the picture. In it is a small blue door, just high enough for a person, painted all over with golden stars, between two sitting owls carved from grey stone, as big as horses. Ivy climbs the wall around them, and the old hedges of a garden stand on both sides of the tower.
+  light: soft daylight, the ivy and the owls throwing cool shadows on the wall
+  tall: the tower is
 - name: Hall of pointed hats
   concept: A narrow entrance hall with hundreds of pointed hats, cloaks and crooked staffs hanging on its walls up to the ceiling.
   ground: A worn striped carpet
   cover: indoors
   holds: [fight, curio]
+  picture: tower-r3
+  words: The entrance hall of a wizard's tower, where he hangs everything that he has ever worn. Hundreds of pointed hats of velvet and felt in every colour, long embroidered cloaks and crooked wooden staffs hang on pegs on the dark wooden walls, row above row, up to the ceiling.
+  light: a dim hall, lit by small brass lamps, the highest hats in shadow
+  tall: the hall is
 - name: Hall of moving stairs
   concept: A round hall as high as the tower, with a dozen stone stairs swinging slowly through the air from door to door.
   ground: Blue and white tiles
   cover: indoors
   holds: [fight, curio]
   classic: hall of moving stairs
+  picture: tower-r4
+  words: A round hall of blue-grey stone, as high as the whole tower. A dozen stone stairs hang free in the air, one above the other and each turned another way, swinging slowly from door to door. Arched wooden doors with small stone landings open in the wall at every height, up to the top of the tower.
+  light: pale light falling from narrow windows high above, the lower hall in soft shadow
+  tall: the hall is
 - name: Potion kitchen
   concept: A warm round kitchen, its walls covered with glass pipes, copper kettles and bubbling flasks in every colour.
   ground: Stained clay tiles
   cover: indoors
   holds: [fight, curio]
+  picture: tower-r5
+  words: A round stone kitchen where a wizard cooks his potions. Winding glass pipes, copper kettles and bubbling flasks of red, green, blue and violet cover its walls from the floor to the ceiling, all joined to each other, and a big tiled stove burns among them.
+  light: a dim kitchen, lit by the warm fire of the stove and the coloured glow of the flasks
+  tall: the room is
 - name: Wizard's study
   concept: A cosy, cluttered study with a huge desk, stacks of old books, a globe, a stuffed crocodile and green candles.
   ground: A thick red carpet
   cover: indoors
   holds: [fight, curio]
   classic: wizard's study
+  picture: tower-r6
+  words: The cosy, cluttered study of an old wizard. A huge desk of carved dark wood is covered with feather pens, little boxes and candles of green wax, high stacks of old leather books lean everywhere, a big painted globe stands on brass feet, and a stuffed crocodile hangs on ropes from the ceiling. The walls are full of shelves with shells, skulls and odd brass tools.
+  light: a dim room, lit by the warm flames of the many candles, its corners in shadow
+  tall: the room is
 - name: Library of turning shelves
   concept: A deep round library whose tall bookshelves turn slowly like merry-go-rounds, one ring inside the other.
   ground: Dark polished wood
   cover: indoors
   holds: [fight, curio]
+  picture: tower-r7
+  words: A deep, round library whose tall bookshelves turn slowly like merry-go-rounds. The curved shelves of dark polished wood stand on round brass rails, one ring inside the other, packed with old leather books in red, green, blue and brown, and through the gaps between them one sees more and more shelves behind.
+  light: a dim library, lit by warm brass lamps, the farthest rings in deep shadow
+  tall: the bookshelves are
 - name: Parlour of coloured fires
   concept: A pretty round parlour with five fireplaces side by side, burning blue, green, pink, violet and white, an armchair before each.
   ground: A soft flowered carpet
   cover: indoors
   holds: [fight, curio]
+  picture: tower-r8
+  words: A pretty, round parlour with five fireplaces of carved white marble side by side. Each burns in another colour, the first blue, then green, pink, violet and white, and a soft velvet armchair stands before each of them. Flowered paper covers the walls, with china vases and small brass dragons on the mantelpieces.
+  light: a dim room, lit only by the five fires, each colouring the wall and the armchair next to it
+  tall: the room is
 - name: Workshop of strange inventions
   concept: A long attic full of half-built machines, such as wings, a walking bathtub, a glass fish and a chair with six legs.
   ground: Scorched floorboards
   cover: indoors
   holds: [fight, curio]
+  picture: tower-r9
+  words: "A long attic under old roof beams, full of a wizard's half-built machines: a pair of great canvas wings, a copper bathtub walking on four iron legs, a glass fish as big as a boat with brass cogwheels inside, and a chair with six wooden legs. Workbenches with tools, springs and coils of wire stand among them."
+  light: a dim attic, dusty daylight falling in through small roof windows
+  tall: the attic is
 - name: Telescope balcony
   concept: A wide round balcony high above the clouds, with a brass telescope as long as a ship's mast on a stand.
   ground: White stone slabs
   cover: outdoors
   holds: [fight, curio]
+  picture: tower-r10
+  words: A wide, round balcony on a wizard's tower, so high up that there is only open sky beyond its low railing of carved white stone. A brass telescope as long as a ship's mast points up into the sky from a heavy stand with cogwheels and a small ladder, and an arched door leads back into the tower.
+  light: clear, cold daylight, the brass shining
+  tall: the telescope is
 - name: Lightning room
   concept: A dark, high room with a giant copper coil reaching up through the roof, blue lightning jumping between it and the walls.
   ground: Black glass tiles
   cover: indoors
   holds: [fight, boss]
+  picture: tower-r11
+  words: A high round room of black stone, built to catch lightning. A giant copper coil, as thick as an old oak, stands in it and reaches up through a hole in the roof, and bolts of blue lightning jump between the coil and the tall copper rods along the walls. Thick cables, great glass balls and iron wheels stand around its foot.
+  light: a dark room, lit only by the blue lightning, its corners black
+  tall: the coil is
 - name: Star dome
   concept: The top of the tower under a great glass dome, with a giant brass machine that holds up hundreds of glowing stars on thin arms.
   ground: Midnight blue marble
   cover: indoors
   holds: [fight, boss]
+  picture: tower-r12
+  words: The top of a wizard's tower, a wide round hall under a great dome of dark blue glass and brass ribs. A giant brass machine of rings and cogwheels fills it, holding up hundreds of glowing golden stars, big and small, on long thin arms, up to the top of the dome.
+  light: a dark dome, lit by the warm golden glow of the stars, its edges in deep blue shadow
+  tall: the dome is
 curios:
 - name: Gold-making machine
   concept: A small brass furnace with twisted glass pipes, grey lead bars on one side and a bowl of golden lumps on the other.
@@ -74,6 +123,10 @@ curios:
   holds: [gold]
   rooms: [Workshop of strange inventions, Potion kitchen]
   after: The furnace is dark and cold, and the bowl is empty.
+  picture: tower-c1-1
+  words:
+    before: a small round furnace of polished brass on short feet, as high as a person's waist, an orange fire glowing behind its little open door and twisted glass pipes full of golden liquid curling out of its top. A neat stack of dull grey lead bars stands close against its one side, and a copper bowl heaped with shining lumps of gold close against its other.
+    after: the same furnace in the same place, dark and cold, its glass pipes clear and empty, the copper bowl beside it empty and the lead bars gone.
 - name: Box in a bubble
   concept: A big shining soap bubble resting on an iron stand, with a small locked box floating inside it.
   kind: thing
@@ -83,6 +136,10 @@ curios:
   holds: [loot box]
   rooms: [Parlour of coloured fires, Library of turning shelves]
   after: Only the iron stand is left, with a few drops of soap on it.
+  picture: tower-c2-1
+  words:
+    before: a soap bubble as wide as a person's arm is long, clear and shining in all the colours of the rainbow, resting in the ring of a black iron stand with three curved legs, together as high as a person's chest. In the middle of the bubble floats a small closed wooden box with brass corners and a lock.
+    after: the same iron stand in the same place with nothing in its ring, only a few drops of soap hanging from it.
 - name: Man in a mirror
   concept: A tall golden mirror on two feet, with a wolfkin man in travelling clothes inside it, knocking on the glass.
   kind: person
@@ -93,6 +150,10 @@ curios:
   rooms: [Hall of pointed hats, "Wizard's study"]
   after: He stands in front of the empty mirror, stretching both arms with a big toothy smile.
   classic: person in a crystal ball or mirror
+  picture: tower-c3-1
+  words:
+    before: a tall mirror in a thick frame of carved gold, a little taller than a person, standing on two golden lion's feet. Inside the glass, as large as life, stands an adult wolfkin man with a wolf's head and grey fur all over, broad and muscular, in a brown leather coat open over his bare furry chest, a green scarf, dark trousers and boots. He knocks on the glass from inside with one fist, his other hand flat against it, and looks out hopefully.
+    after: the same man, just as large, standing in front of the same mirror in the same place, stretching both arms out wide with his eyes closed and a big toothy smile. The glass behind him is plain silver, with nobody in it.
 - name: Burglar in a birdcage
   concept: An elf woman in tight black clothes, kneeling in the open door of a giant golden birdcage and picking the jewels off its bars.
   kind: person
@@ -102,6 +163,11 @@ curios:
   holds: [captive]
   rooms: ["Wizard's study", Telescope balcony]
   after: She sits sulking on the perch behind the locked cage door, her wrists roped together.
+  picture: tower-w1
+  words:
+    title: A burglar at a giant golden birdcage.
+    before: a round birdcage of thick golden bars with a domed top, half again as high as a person, red, blue and green jewels set all over its bars, a wooden perch inside and its barred door standing open on the left. An adult elf woman, lean and curvy, with pointed ears and a short silver ponytail, in a close-fitting black leather suit with a low neckline and soft black boots, kneels in the open door facing left and prises a red jewel off a bar with a small knife, smiling slyly.
+    after: the same cage in the same place, its door shut and held by a big iron lock. The same woman, now a prisoner, sits inside on the perch, still facing left, her wrists tied together with thick brown rope in front of her, her shoulders hunched and her lips pushed out, sulking. The knife is gone.
 - name: Floating rock
   concept: A glowing blue rock as big as a barrel, floating in the air at the end of a chain on an iron stand.
   kind: thing
@@ -111,6 +177,10 @@ curios:
   holds: [material]
   rooms: ["Wizard's crooked garden", Telescope balcony]
   after: The chain hangs down from its iron stand with nothing on it.
+  picture: tower-c4-1
+  words:
+    before: a rough rock as big as a barrel, with bright blue crystal veins that glow from within, floating at the height of a person's head. A heavy iron chain, pulled tight, holds it to the top of an iron stand below it, a thick post on a broad foot, as high as a person's hip.
+    after: the same iron stand in the same place, the same chain hanging down slack from its top to the ground, with no rock.
 - name: Shelf of potions
   concept: A crooked shelf on two carved feet, full of round, square and twisted potion bottles in every colour.
   kind: thing
@@ -120,6 +190,10 @@ curios:
   holds: [goods]
   rooms: [Potion kitchen, Workshop of strange inventions]
   after: The shelf is bare except for one black bottle shaped like a skull.
+  picture: tower-c5-1
+  words:
+    before: a crooked wooden shelf with three boards, as high as a person, standing by itself on two feet carved like claws, crowded with glass bottles, round, square and twisted, filled with red, blue, green, violet and golden potions, their corks tied down with string.
+    after: the same shelf in the same place, its three boards bare except for one small black bottle shaped like a skull on the middle one.
 - name: Grumpy wizard's hat
   concept: A tall pointed blue hat with a big sapphire on a wooden hat stand, its folds making a grumpy old face.
   kind: person
@@ -130,6 +204,10 @@ curios:
   rooms: [Wizard's study, Parlour of coloured fires]
   after: The wooden hat stand is bare.
   classic: wizard's hat
+  picture: tower-c6-1
+  words:
+    before: a big, old hat of midnight-blue velvet, tall, pointed and bent at the tip, with a wide brim torn at one edge and a sapphire as big as an egg on its band. Its deep folds make two frowning eyes, a crooked nose and a mouth turned down. It sits on a plain turned wooden hat stand with a round foot, together as high as a person's chest, with nobody under it.
+    after: the same wooden hat stand in the same place, bare, with no hat on it.
 - name: Old wizard at rest
   concept: An old wizard with a long white beard and a pointed hat, sitting with his bare feet in a steaming tub of glowing blue water.
   kind: person
@@ -140,6 +218,10 @@ curios:
   rooms: [Parlour of coloured fires, "Wizard's crooked garden"]
   after: He sits there snoring happily, his feet in woollen slippers and the tub beside him empty.
   classic: old wizard with a pointed hat
+  picture: tower-c6-2
+  words:
+    before: an old adult man with a kind wrinkled face, round glasses and a white beard down to his belt, in a long wine-red robe pulled up to his knees and a red pointed hat. He sits leaning back in a simple wooden armchair, his bare feet in a low wooden tub of glowing, steaming blue water, his eyes half closed with pleasure.
+    after: the same man in the same armchair in the same place, fast asleep, his head sunk to one side, his mouth open in a happy smile and his feet in thick woollen slippers. The same tub stands close beside the chair, empty, with no water, steam or glow.
 - name: Glowing spell book
   concept: A thick spell book lying open on a tall reading stand, golden signs floating up from its pages.
   kind: thing
@@ -149,6 +231,10 @@ curios:
   holds: [next fight easier]
   rooms: [Library of turning shelves, Wizard's study]
   after: The pages of the book are white and blank, and nothing glows.
+  picture: tower-c2-2
+  words:
+    before: a very thick old book with a cover of dark red leather and brass corners, lying open on a tall reading stand of carved dark wood, together as high as a person's chest. Golden light streams up from its pages, and the signs in it are only little stars, moons, suns and circles.
+    after: the same book lying open on the same stand in the same place, its two pages white and blank, with no light and no signs.
 - name: Boiling potion
   concept: A fat glass kettle on three legs over a hot flame, purple potion foaming up in it and cracks running through the glass.
   kind: thing
@@ -158,6 +244,10 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Potion kitchen, Workshop of strange inventions]
   after: The flame is out, and the potion lies flat and still in the cracked kettle.
+  picture: tower-c1-2
+  words:
+    before: a fat round glass kettle in an iron ring on three iron legs, as high as a person's waist, over a small copper burner with a tall, hot orange flame. The purple potion in it boils wildly, thick foam runs over the rim, and long white cracks run through the glass.
+    after: the same cracked kettle on the same three legs in the same place, half full of flat, still purple potion with no foam and no bubbles, the copper burner below it without a flame.
 - name: Wizard's parrot
   concept: A big blue parrot in a tiny pointed hat, sitting on its perch with raised feathers and screaming for its master.
   kind: animal
@@ -167,6 +257,10 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Blue tower door, Telescope balcony]
   after: It sleeps on its perch with its head under one wing and its hat over its eyes.
+  picture: tower-c5-2
+  words:
+    before: a parrot as big as an eagle, bright blue with a yellow breast and a strong black beak, a tiny violet pointed hat on its head. It sits on the crossbar of a wooden perch with a round foot, together as high as a person, its feathers standing on end, its wings half spread and its beak wide open in a scream.
+    after: the same parrot sitting on the same perch in the same place, fast asleep, its feathers smooth, its head tucked under one wing and the tiny hat slipped down over its eyes.
 - name: Angry flying broom
   concept: A broom standing in the air above a tin bucket, its bristles spread like claws, ready to beat anyone who comes near.
   kind: thing
@@ -177,6 +271,10 @@ curios:
   rooms: [Hall of moving stairs, Hall of pointed hats]
   after: The broom stands quietly in the bucket with drooping bristles.
   classic: flying broom
+  picture: tower-c4-2
+  words:
+    before: an old broom with a crooked wooden handle and a thick head of yellow straw, floating upright with its head at the top, as high as a person, only the very end of its handle still dipping into a dented tin bucket below. It leans back to strike, and its stiff bristles are spread wide and curved like claws.
+    after: the same broom standing straight in the same bucket in the same place, its handle deep inside and leaning on the rim, its bristles soft, closed and drooping.
 - name: Riddle door
   concept: A round wooden door in a stone frame, with a big bronze face on it that asks everyone a riddle and stays shut.
   kind: person
@@ -186,3 +284,7 @@ curios:
   holds: ["danger: the quest ends"]
   rooms: [Blue tower door, Hall of moving stairs, Library of turning shelves]
   after: The door stands wide open in its frame, and the bronze face looks surprised.
+  picture: tower-c3-2
+  words:
+    before: a thick round door of dark oak planks with iron bands, closed, in a free-standing ring of grey stone blocks a little taller than a person. The big bronze face of a bearded old man covers the middle of the door, its eyebrows raised, looking down its nose with a clever, mocking smile.
+    after: the same stone ring in the same place, open to walk through, with nothing behind it. The same door has swung wide open on its hinges and stands at the side of the ring, the bronze face on it still in full view, its eyes round and its mouth open in surprise.

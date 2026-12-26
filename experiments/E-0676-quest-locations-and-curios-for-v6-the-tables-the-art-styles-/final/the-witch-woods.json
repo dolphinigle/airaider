@@ -2,6 +2,7 @@
  "location": "The witch woods",
  "enemy": "Inquisitors",
  "land": "Wilderness",
+ "code": "witch",
  "rooms": [
   {
    "name": "Horseshoe trees",
@@ -11,7 +12,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r1",
+   "words": "The way into a dark old wood, a dirt path between two huge dead trees, bare and grey. Hundreds of rusty iron horseshoes are nailed all over their trunks, to keep the witches in. Behind them the path winds away between crooked trees, thorn bushes and thick roots.",
+   "light": "a gloomy wood, pale daylight falling through the bare branches, the spaces between the trunks dark",
+   "tall": "the trees are"
   },
   {
    "name": "Charm wood",
@@ -21,7 +26,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r2",
+   "words": "A thick wood of pale, crooked birches, where witches have hung their charms on strings from every branch: little bones, black and white feathers, and beads of red, green and blue glass. Ferns and mossy stones stand among the trunks, and white trunk follows white trunk far into the wood.",
+   "light": "soft daylight falling through the leaves, the glass beads glinting",
+   "tall": "the trees are"
   },
   {
    "name": "Flying practice glade",
@@ -31,7 +40,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r3",
+   "words": "A long glade in the woods where witches learn to fly, and often crash. Broken broomsticks stick in the trunks of the old oaks all around it, some of them very high up, a few lost pointed hats hang in the branches, and big heaps of yellow straw lie under the trees for soft landings.",
+   "light": "clear daylight in the glade, cool green shade under the oaks",
+   "tall": "the trees are"
   },
   {
    "name": "Ducking pond",
@@ -41,7 +54,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r4",
+   "words": "A round pond of still, black water in the woods, seen from its grassy bank. A long wooden beam on a thick post reaches out over the water with a plain wooden chair hanging from its end, for ducking people to find out who is a witch. Reeds and water lilies grow in the pond, and old willows lean over it.",
+   "light": "dull daylight, the willows in deep shade and mirrored in the black water",
+   "tall": "the trees are"
   },
   {
    "name": "Crooked huts",
@@ -51,7 +68,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r5",
+   "words": "Five narrow witches' huts of old dark timber, so crooked that they lean on each other, crowded around an old stone well. Their tall, pointed roofs of wooden shingles are bent at the tips, with crooked chimneys, small round windows and bunches of herbs under the eaves. The dark woods rise behind them.",
+   "light": "the deep shade of the woods, warm yellow light in the round windows",
+   "tall": "the pointed roofs are"
   },
   {
    "name": "Pumpkin garden",
@@ -61,7 +82,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r6",
+   "words": "A witch's vegetable garden at the edge of the woods. Giant orange pumpkins, some as high as a person, and fat purple cabbages grow in long rows, with curling green vines between them. The fence around them is made of old bones, long ribs and leg bones tied together with cord, with the skulls of oxen on its posts.",
+   "light": "mild daylight on the garden, the woods behind it in deep shade",
+   "tall": "the trees are"
   },
   {
    "name": "Cauldron clearing",
@@ -71,17 +96,25 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r7",
+   "words": "A clearing in the woods where witches brew for the whole coven. Three giant cauldrons of black iron, as big as cottages, stand in a row over beds of glowing logs, with green foam running down their sides and long wooden ladders leaning on their rims. Stacks of firewood and dark, crooked trees stand around them.",
+   "light": "the deep shade of the woods, the black iron lit from below by the orange glow of the logs",
+   "tall": "the cauldrons are"
   },
   {
    "name": "Witch's kitchen",
    "concept": "A low, crooked kitchen with a huge black fireplace, shelves bending under jars, and bunches of herbs under the roof.",
-   "ground": "Uneven old floorboards",
+   "ground": "Worn old floorboards",
    "cover": "indoors",
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r8",
+   "words": "A crooked old witch's kitchen, with a huge fireplace of black stone and a fire burning in it. Shelves bend under plain jars of roots, mushrooms and coloured powders, copper pans hang on the wall, and thick bunches of dried herbs hang from the sagging roof beams.",
+   "light": "a dim kitchen, lit by the warm glow of the fire, its corners in deep shadow",
+   "tall": "the fireplace and its chimney are"
   },
   {
    "name": "Broom maker's tree",
@@ -91,7 +124,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r9",
+   "words": "The inside of a giant hollow tree, where the witches' broom maker works. Hundreds of brooms with birch twigs hang on its walls of living wood, ring above ring, all the way up until the trunk is lost in the dark. Bundles of twigs, a rough workbench with knives and coils of cord stand below them.",
+   "light": "a dim hollow tree, lit by warm lanterns, thin shafts of daylight falling in through small knotholes",
+   "tall": "the hollow trunk is"
   },
   {
    "name": "Witch hunters' camp",
@@ -101,7 +138,11 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "witch-r10",
+   "words": "The camp of the witch hunters at the edge of the woods, clean and strict. Neat tents of black canvas stand in a straight row with plain white banners on high poles between them, beside an empty prison wagon with thick iron bars and a long, high stack of cut firewood.",
+   "light": "cold, clear daylight, the woods behind the tents dark",
+   "tall": "the banners and trees are"
   },
   {
    "name": "Hut on chicken legs",
@@ -112,7 +153,11 @@
     "fight",
     "boss"
    ],
-   "classic": "witch's hut"
+   "classic": "witch's hut",
+   "picture": "witch-r11",
+   "words": "A witch's hut that stands on two giant yellow chicken legs, high above the roots of the trees. The hut is tall and crooked, of old black timber, with a steep shingled roof, a bent chimney and one small window, and a rope ladder hangs down from its door. The scaly legs are as thick as tree trunks, with huge claws dug into the earth. Old black fir trees stand around it.",
+   "light": "the deep shade of the forest, warm yellow light shining from the little window",
+   "tall": "the hut is"
   },
   {
    "name": "Field of stakes",
@@ -122,7 +167,11 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "witch-r12",
+   "words": "A wide clearing that the witch hunters have burned into the woods. A long row of tall wooden stakes stands across it, each on its own high heap of unburned firewood, with great plain white banners on high poles behind them, and the black trunks of burned trees all around.",
+   "light": "cold, pale daylight, the white banners standing out against the black trunks",
+   "tall": "the stakes and banners are"
   }
  ],
  "curios": [
@@ -150,7 +199,13 @@
     "Witch's kitchen",
     "Flying practice glade"
    ],
-   "after": "The cat sits in the empty cauldron and looks offended."
+   "after": "The cat sits in the empty cauldron and looks offended.",
+   "picture": "witch-c1-1",
+   "words": {
+    "before": "a small round cauldron of black iron on three short feet, as high as a person's knee, heaped with gold coins above its rim, and a very fat, glossy black cat with yellow eyes lying curled up on the coins, its cheek on its paws, purring.",
+    "after": "the same cauldron in the same place without a single coin, the same fat cat sitting deep in it, only its head, shoulders and front paws above the rim, its ears turned back and its eyes narrow, looking offended."
+   },
+   "height": null
   },
   {
    "name": "Giant broom with a box",
@@ -175,7 +230,13 @@
     "Witch's kitchen",
     "Crooked huts"
    ],
-   "after": "The broomstick stands bare in its frame above a heap of twigs, and the box is gone."
+   "after": "The broomstick stands bare in its frame above a heap of twigs, and the box is gone.",
+   "picture": "witch-c2-1",
+   "words": {
+    "before": "a witch's broom twice as high as a person, held upright by a low, sturdy wooden frame on four feet, its thick bundle of brown birch twigs at the top, tied with cord. A small iron-bound box with a lock is stuck between the twigs, plain to see.",
+    "after": "the same long broomstick upright in the same frame in the same place, its top bare, with no twigs and no box on it, and a loose heap of birch twigs lying around the feet of the frame."
+   },
+   "height": null
   },
   {
    "name": "Woman at the stake",
@@ -201,7 +262,13 @@
     "Horseshoe trees"
    ],
    "after": "She stands on the firewood with both arms in the air, laughing, the ropes at her feet.",
-   "classic": "prisoner about to be burned"
+   "classic": "prisoner about to be burned",
+   "picture": "witch-c3-1",
+   "words": {
+    "before": "an adult woman, curvy and fit, with a human face and skin, long red-brown hair, pointed brown wolf ears and a bushy wolf's tail, in a green linen dress with a laced bodice and a brown apron with sprigs of herbs in its pocket. She stands on a knee-high heap of firewood with her back against a thick wooden stake a little taller than she is, her arms behind it, thick rope wound round her waist and legs, and looks up, angry and afraid.",
+    "after": "the same woman standing on the same firewood in front of the same stake, free, with both arms thrown up in the air, laughing with joy, the ropes lying loose at her feet."
+   },
+   "height": null
   },
   {
    "name": "Witch hunter at a post",
@@ -228,7 +295,13 @@
     "Witch hunters' camp"
    ],
    "after": "He stands tied to his own post with thick rope, his wrists bound and his tall hat down over one eye.",
-   "classic": "tied to a post"
+   "classic": "tied to a post",
+   "picture": "witch-c4-1",
+   "words": {
+    "before": "a lean, strong adult man with a hard, handsome face and a short black beard, in a tall black hat with a silver buckle, a long black leather coat, a white collar and high boots. He stands before a thick wooden post that rises well above his hat, and swings a hammer at the nail that holds up a sheet of paper with nothing on it but a drawing of a witch's face in a pointed hat.",
+    "after": "the same man, now a prisoner, standing with his back against the same post in the same place, thick brown rope wound many times round his chest, waist and legs and round the post, his wrists tied together with rope in front of him. His tall hat has slipped down over one eye, and he grits his teeth. The sheet of paper still hangs on the post above him."
+   },
+   "height": null
   },
   {
    "name": "Bush with eyes",
@@ -253,7 +326,13 @@
     "Charm wood",
     "Flying practice glade"
    ],
-   "after": "Only the dark thorny bush is left, without a single eye."
+   "after": "Only the dark thorny bush is left, without a single eye.",
+   "picture": "witch-c1-2",
+   "words": {
+    "before": "a round, dark green bush, as high as a person's waist, with twisted black stems, long thorns and small leaves. Ten white flowers are open on it, and in the middle of each is one round, living eye, blue, green or golden, some wide open and some half closed.",
+    "after": "the same dark thorny bush in the same place, only leaves, stems and thorns, a few of the stems cut short, with no flowers and no eyes."
+   },
+   "height": null
   },
   {
    "name": "Rack of dried herbs",
@@ -278,7 +357,13 @@
     "Pumpkin garden",
     "Crooked huts"
    ],
-   "after": "The rack is bare except for a few dry leaves."
+   "after": "The rack is bare except for a few dry leaves.",
+   "picture": "witch-c5-1",
+   "words": {
+    "before": "a simple rack of rough wooden poles, as high as a person, standing on its own feet, its two crossbars hung full of bundles of green, grey and violet herbs, long plaits of white garlic and strings of shining red peppers.",
+    "after": "the same wooden rack in the same place with nothing hanging from its two crossbars but a few dry leaves and ends of string."
+   },
+   "height": null
   },
   {
    "name": "Little charm tree",
@@ -303,7 +388,13 @@
     "Cauldron clearing",
     "Broom maker's tree"
    ],
-   "after": "The charms still hang there quietly, but the blue jewel is gone."
+   "after": "The charms still hang there quietly, but the blue jewel is gone.",
+   "picture": "witch-c5-2",
+   "words": {
+    "before": "a small, dead, grey tree as high as a person, standing on its own spread roots, its crooked bare branches hung with little white bones, black feathers and tiny brass bells on red threads. In the middle of them hangs a blue jewel as big as a fist, cut like a drop and sparkling.",
+    "after": "the same little tree in the same place with all the same bones, feathers and bells, and only a short cut thread where the blue jewel was."
+   },
+   "height": null
   },
   {
    "name": "Gingerbread house",
@@ -328,7 +419,14 @@
     "Flying practice glade",
     "Crooked huts"
    ],
-   "after": "Only one gingerbread wall is still standing, among a heap of crumbs."
+   "after": "Only one gingerbread wall is still standing, among a heap of crumbs.",
+   "picture": "witch-w3",
+   "words": {
+    "title": "A gingerbread house, as high as a person.",
+    "before": "a little house of thick brown gingerbread with a door, a pointed roof covered with white sugar icing and round red and green sweets, windows of clear yellow and pink sweets, and red and white sugar sticks at its corners.",
+    "after": "one single wall of the same house still standing in the same place, with its window of yellow sweets and a bitten edge, among a low heap of gingerbread crumbs, broken icing and a few sweets. The roof, the door and the other walls are gone."
+   },
+   "height": null
   },
   {
    "name": "Three witches cooking",
@@ -354,7 +452,14 @@
     "Crooked huts"
    ],
    "after": "The cauldron is empty, and all three wave goodbye with their long spoons.",
-   "classic": "three witches round a cauldron"
+   "classic": "three witches round a cauldron",
+   "picture": "witch-w1",
+   "words": {
+    "title": "Three old witches cooking together at one cauldron.",
+    "before": "three old adult women with long noses, warts, grey hair and pointed black hats, one tall and thin in a violet dress, one round and fat in a dark red dress, one short and bent in a moss-green dress. They stand close around a big black iron cauldron on three short feet, as high as their waists, their noses nearly touching over it, and stir its bubbling, glowing green brew with three long wooden spoons.",
+    "after": "the same three witches in the same places around the same cauldron, turned towards the left with wide, friendly, gap-toothed smiles, all three waving goodbye with their long spoons held up. The cauldron is empty, with no brew, no bubbles and no glow."
+   },
+   "height": null
   },
   {
    "name": "Witch's curse on a pole",
@@ -380,7 +485,13 @@
     "Pumpkin garden"
    ],
    "after": "The bag on the pole hangs down empty and grey, without a single spark.",
-   "classic": "witch's curse on a pole"
+   "classic": "witch's curse on a pole",
+   "picture": "witch-c2-2",
+   "words": {
+    "before": "a rough wooden pole twice as high as a person, its foot wedged in a small heap of grey stones, wound from top to bottom with cord, black crow feathers and yellow chicken feet. A fat cloth bag is tied to its top, glowing a sickly green from within, with sharp green sparks spraying out of it.",
+    "after": "the same pole with its feathers and chicken feet in the same heap of stones, the same bag hanging down from its top, limp, empty and grey, with no glow and no sparks."
+   },
+   "height": null
   },
   {
    "name": "Shouting preacher",
@@ -406,7 +517,13 @@
     "Horseshoe trees",
     "Witch hunters' camp"
    ],
-   "after": "He sits on the stump with his mouth shut and his arms folded."
+   "after": "He sits on the stump with his mouth shut and his arms folded.",
+   "picture": "witch-c3-2",
+   "words": {
+    "before": "a lean adult man with a shaved head, a short grey beard and burning eyes, in a long white robe with a wide golden sash and golden hems. He stands on a broad old tree stump as high as a person's knee, one fist raised high and the other hand spread out, his mouth wide open and his face red with shouting.",
+    "after": "the same man sitting on the same stump in the same place, his mouth shut tight, his arms folded and his eyebrows drawn together, sulking."
+   },
+   "height": null
   },
   {
    "name": "Witch with a doll",
@@ -432,7 +549,13 @@
     "Broom maker's tree"
    ],
    "after": "She sits there smiling, with the needle put away and the doll on her knee.",
-   "classic": "witch"
+   "classic": "witch",
+   "picture": "witch-c4-2",
+   "words": {
+    "before": "an adult woman, curvy, with wild black hair, green eyes and a sharp, beautiful face, in a wide pointed black hat, a deep-cut violet dress and striped stockings. She sits on a three-legged wooden stool, bent forward with an angry stare, a little cloth doll in toy armour in one hand and a needle as long as a knife raised over it in the other.",
+    "after": "the same woman sitting on the same stool in the same place, leaning back with a warm smile, the doll sitting unhurt on her knee with her hand around it, her other hand resting empty in her lap, the needle gone."
+   },
+   "height": null
   },
   {
    "name": "Curtain of horseshoes",
@@ -458,7 +581,14 @@
     "Flying practice glade",
     "Ducking pond"
    ],
-   "after": "There is a wide gap in the middle, with a heap of horseshoes on each side."
+   "after": "There is a wide gap in the middle, with a heap of horseshoes on each side.",
+   "picture": "witch-w2",
+   "words": {
+    "title": "A curtain of horseshoes between two trees, half again as high as a person and wider than it is high.",
+    "before": "two thick dead tree trunks with a few short bare branches, standing apart on their own roots, and between them, from the top down to the ground, a heavy curtain of thousands of old rusty iron horseshoes hooked into each other, so dense that nobody could pass.",
+    "after": "the same two trunks in the same places with a wide open gap in the middle of the curtain, big enough for a person to walk through. A strip of the horseshoes still hangs beside each trunk, with a heap of fallen horseshoes on the ground below it."
+   },
+   "height": null
   }
  ]
 }
