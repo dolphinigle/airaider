@@ -271,22 +271,6 @@
    "At the fort": "Smell that? It'll rain by morning."
   }
  },
- "doting parent": {
-  "kind": "merc",
-  "who": "Has a family far away, and fights to feed them. Would rather show you the drawing than the medal.",
-  "talks": "Warm and proud, and every subject turns to the little ones: \"my girl\", \"my boy\", a new tooth, a letter. Careful in danger, for their sake.",
-  "apart": "Not the daddy or the team mom/dad, whose family is this company: the doting parent has one at home.",
-  "gender": "any",
-  "family": "Kind hearts",
-  "lines": {
-   "Meeting you": "Do you have children? Wait, let me show you mine!",
-   "Given a job": "Good. This pays for my girl's new shoes.",
-   "Before a fight": "I promised my little ones I'd come home. So I will.",
-   "Hurt": "Don't write to my family about this. They'd worry.",
-   "A win": "Wait until I tell my kids about this!",
-   "At the fort": "My boy wrote me a letter! He spelled his name right!"
-  }
- },
  "beast friend": {
   "kind": "merc",
   "who": "Never met an animal they didn't like, or one that didn't come along home. Understands horses at once, and people after a while.",
@@ -1457,18 +1441,18 @@
  },
  "empty one": {
   "kind": "merc",
-  "who": "Feels nothing, and has known it since childhood. Watches what others do with their faces, and copies it with care. Means no harm, and no good either.",
-  "talks": "Quiet and even, a little too exact. \"People smile here. Like this?\" Asks what a feeling is like, the way others ask about the weather.",
+  "who": "Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.",
+  "talks": "Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says \"ha, ha\" like two words. Asks how a feeling works, as one asks about a tool.",
   "apart": "Not the kuudere, who cares and doesn't show it, or the sadist, who enjoys it: here there is nothing.",
   "gender": "any",
   "family": "Cool and quiet",
   "lines": {
-   "Meeting you": "Hello. I'm smiling. Is it a good one?",
-   "Given a job": "Yes. It's all the same to me.",
-   "Before a fight": "They're afraid. I can tell by the hands.",
-   "Hurt": "It's bleeding. Should I be upset?",
-   "A win": "Everyone is shouting. This is joy, isn't it?",
-   "At the fort": "She cried, so I patted her arm. Was that right?"
+   "Meeting you": "Hello. I practised this smile all morning. Do you like it?",
+   "Given a job": "Yes. I don't get tired. Should I pretend to?",
+   "Before a fight": "Everyone's heart is so loud. Mine isn't doing anything.",
+   "Hurt": "Look, you can see inside. It's very red.",
+   "A win": "You're all screaming and hugging. I'll scream too. Aah.",
+   "At the fort": "I watched you sleep. You do it very well."
   }
  },
  "ancient one": {
@@ -2479,22 +2463,6 @@
    "At the fort": "I'm not crying! It's the onions! There aren't any? Oh."
   }
  },
- "voice-hearer": {
-  "kind": "merc",
-  "who": "Is never alone, because somebody is always talking to them. Nobody else has met this friend, who has opinions about everyone.",
-  "talks": "Two sides of a talk, and you hear one: stops to listen, argues, passes it on. \"He says\", \"hush, not now\", \"sorry, that was him\".",
-  "apart": "Not the psycho, who is dangerous for fun: this one is good company, both of them.",
-  "gender": "any",
-  "family": "Drama",
-  "lines": {
-   "Meeting you": "He says you're nice. I said, let's wait and see.",
-   "Given a job": "We'd love to! No, we would. Be quiet, you.",
-   "Before a fight": "He says to go left. He's usually right.",
-   "Hurt": "He told me to duck. I should have listened.",
-   "A win": "We won! He wants you to know it was his idea.",
-   "At the fort": "Can you put out two cups? He gets offended."
-  }
- },
  "crybaby": {
   "kind": "merc",
   "who": "Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.",
@@ -2993,18 +2961,18 @@
  },
  "thrall: Repentant": {
   "kind": "thrall",
-  "who": "Did something bad, once, and takes this as the price. Would not know what to do with forgiveness.",
-  "talks": "Low and plain, accepts everything. Uneasy with kindness, and turns it away. \"I earned this.\" Never says what it was.",
-  "apart": "Not Resigned, who has no reason: Repentant believes it is right.",
+  "who": "Did something terrible once, as a free person, and believes that being a thrall is the right price for it. Would not leave if the door stood open: it isn't paid off yet.",
+  "talks": "Low, plain and at peace with it: \"it's right that I'm here\", \"it's only fair\". Says why being a thrall is just, asks for the worst work, and turns kindness away. Never says exactly what it was.",
+  "apart": "Not Resigned, who has given up, or Willing, who is glad of it: Repentant believes it is deserved.",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "You don't have to be polite to me.",
-   "Put to work": "Yes. It's less than I owe.",
-   "Taken on a quest": "Let me go in front. It's only right.",
-   "A kindness": "No. Please. Give it to somebody better.",
-   "Hurt": "Leave it. I've done worse to others.",
-   "In the cell at night": "I still see their faces at night. I should."
+   "You visit": "I hurt people when I was free. It's right that I'm here.",
+   "Put to work": "Good. I took so much from others. Now I give it back.",
+   "Taken on a quest": "I used to fight for myself. Fighting for you is better.",
+   "A kindness": "Not for me, master. I haven't earned kind things yet.",
+   "Hurt": "It's only fair. I've done worse to others.",
+   "In the cell at night": "You can leave the door open. I still owe this."
   }
  },
  "thrall: Broken will": {
