@@ -314,6 +314,11 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   skill: ['Getting good at this.', "I'm getting faster at this.", "I'm finally getting it.", 'Did you see that?', 'I did better this week.'], // D-0543
   win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
   loss: ['We messed that one up.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', "We weren't ready."],
+  // D-1103 point 2857: a hard or nightmare quest, won or lost (true of an easy win and of a raid at home too)
+  hardWon: ["That was no easy job.", 'They said it would be hard. We won anyway.', 'Give us more like that.', 'Who else would take a job like that?', 'Easy jobs are boring anyway.', 'Can the next one be easy, please?',
+    "I'll be talking about this one for a while.", 'We won that. Us!', 'See? We can do the hard ones.', "I'd do it again. Not tomorrow, though."],
+  hardLost: ['That one was too hard for us.', 'Can we take an easier one next time?', 'I knew that job was trouble.', 'Who picked that job?', "We're not ready for jobs like that.", 'That was a bad idea.',
+    'Why do we take jobs like that?', 'We need to train more before the next hard one.', 'Nobody can say we did not try.', "I'm staying in bed tomorrow."],
   // D-1103 point 1517 (the designer: "a merc/thrall should comment the week they joined"): the newcomer's own first words, a merc's and a thrall's
   joined: ['Glad to be here.', 'So this is the company.', 'Where do I put my things?', 'I will pull my weight.', 'New faces. Good.', 'Point me at the work.'],
   joinedThrall: ['So this is where I am now.', 'I will do as I am told.', 'Not where I thought I would end up.', 'Fine. I am here.', 'Where do they want me?', 'I will keep my head down.'],

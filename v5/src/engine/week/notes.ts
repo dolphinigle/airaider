@@ -24,6 +24,7 @@ import { needName } from '../data/content';
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, eventOver: 64, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, trained: 48, taught: 25, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
+  hardWon: 61, hardLost: 61, // D-1103 point 2857 (the designer: "add merc new comment option: commenting on hard/nightmare quest"): just above a skill up, so it is heard; in place of the plain win or loss
   loan: 53, // D-1103 point 1438 (the designer: "add a new merc comment end of week: commenting on being sent on loans"): with the company's news, under a request finished (was 18, under the plain weeks, so it was rarely spoken)
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
   built: 92, // D-1103 point 1443 (the designer: "new buildings built is a \"high priority\" comment on end of week"): above a good first made, and pickNotes gives it a speaker of its own (was 78, point 768)
@@ -38,12 +39,14 @@ const PLAIN = NOTE_RANK.lesson;
  *  work and lessons are the ungrouped banter, 'base' ("Around the base"). */
 export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   leveled: 'level', held: 'level', demoted: 'level', skill: 'skill', rung: 'prestige',
-  win: 'quest', loss: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
+  win: 'quest', loss: 'quest', hardWon: 'quest', hardLost: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
   newcomer: 'company', joined: 'company', joinedThrall: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
   built: 'base', stall: 'base', event: 'base', eventOver: 'base', season: 'base', work: 'base', lesson: 'base', trained: 'base', taught: 'base',
 };
+/** D-1103 point 2857: the difficulties the squad speaks of, in plain words for the reason and the AI */
+const HARD_WORDS: Record<string, string | undefined> = { hard: 'a hard job', nightmare: 'a nightmare of a job, the hardest kind there is' };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
 // E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
 const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'potential recruit', captive: 'captive', relic: 'unidentified relic' };
@@ -163,7 +166,8 @@ export function noteCandidates(s: GameState, r: WeekReport, away: string[], evs:
     }
   }
   if (run?.result) {
-    raw.push({ kind: run.result === 'win' ? 'win' : 'loss', why: `${OUTCOME[run.result] ?? 'came back from'} the job: ${run.quest.title}`, who: squad });
+    const won = run.result === 'win', hard = HARD_WORDS[run.quest.difficulty]; // point 2857
+    raw.push({ kind: hard ? (won ? 'hardWon' : 'hardLost') : won ? 'win' : 'loss', why: `${OUTCOME[run.result] ?? 'came back from'} ${hard ?? 'the job'}: ${run.quest.title}`, who: squad });
     const best = [...run.banked.tickets].sort((a, b) => b.star - a.star)[0];
     if (best) raw.push({ kind: rare(best.star) ? 'rare' : 'ticket', why: findWords(best.kind, best.star), who: there }); // D-0630: by kind and star
     const gold = run.paid ?? run.banked.gold;
