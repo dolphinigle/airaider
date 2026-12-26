@@ -2,7 +2,7 @@
 id: E-0678
 title: "The inside-building screens in the paper frame: the Tavern first (concept art for v6)"
 date: 2026-12-26
-status: running
+status: done
 type: lab
 question: "How does each kind of building without tiles look in the accepted paper frame, starting with the Tavern?"
 verdict: "One great sheet serves every building: need buildings are the Tavern's screen, the others get their own sheet, one toggle everywhere, no names on worker cards; all accepted, with a carved strip for all 53 buildings."
@@ -62,12 +62,8 @@ Checks: `look2.cjs` (hall.html) and `look.cjs` clean but for the known 5 x 9 px 
 
 Checks: `node mock/ups-check.cjs 0|1|2|3` (13 menus, tiers I to IV, as shown and with everything still to buy: 104 views): nothing out of its row or tile, no cost on what is locked. Bought one in five kinds of page: gold and goods went down right. Haiku on six menus: the rule holds in all; the rugs' and velvet's bolts look alike when small.
 
-**The Market, first round (point 2756, 2026-12-26), waiting for the designer's word.** `mock/play/market.html`, the first button of the page; pictures `assets.py market`. Hashes `#<a|b>-<tier>[-basket|-closing|-shut|-winter|-ups][-<building>]`. Settled in v5: the stall by production building, all of them in view, running short first (points 1338, 1340); a good sells once made, tiers open goods (1294); x2, 3, 4, 5, shut in winter, a tier IV Winter Stall at double (1497); 4 weeks' stock before it closes (1520); one press for all shortages, only what this week lacks (1065, 1301); not a word on goods not made yet (1299).
-
-*Claude's, to be judged:* two layouts of the sheet: `a` a building at a time (two rows of building pictures, larger plates, a list of what runs short), `b` every good laid out at once behind its building's picture, what is missing in red on it (after the fort's goods list, point 2504); the basket on the sheet at the bottom where other buildings have their workers, there only when something is in it; a press puts in what the week lacks, again a week's use, 5 of what is not used; the Closed board on chains after End Week's; the Upgrades page says how many kinds of goods a tier opens. *In the pictures only:* the stocks, what a week uses, what the company has made. *Standing in:* the tier I room at every tier, the storehouse engraving, the strips for the tier islands; the top bar says autumn in winter too. **Drawn new: nothing.** Not built Market (v5's shop sign): goes with the build menu.
-
-Checks: `node mock/look3.cjs <hash ...>` clean on 19 views, all 121 goods fit at tier IV in both; bought in both by clicking, gold and stock right. Haiku, first look: A 7, B 6 of 10; A better for one good and for shortages, B dense. Mended after it: the board covered the name, goods that last a week or two were counted as short, `b` did not say how much was missing.
+**The Market (point 2756):** a first round in this frame, a building at a time or every good laid out; the designer: "market should be its own menu i think, theres way too many goods" (point 2757). It is [E-0679](../E-0679-the-market-as-a-menu-of-its-own-all-its-goods-on-one-sheet-c/README.md) now, off this page; `mock/costs.mts` knows its upgrades.
 
 ## Next
 
-The designer's word on the Market. Drawing left: the buildings' woodcuts (FT-141), the tier islands (FT-136), rooms above tier I.
+Nothing here. Drawing left: the buildings' woodcuts (FT-141), the tier islands (FT-136), rooms above tier I.

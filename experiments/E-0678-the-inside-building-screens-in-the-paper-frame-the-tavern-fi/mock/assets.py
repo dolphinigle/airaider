@@ -84,11 +84,6 @@ def hall(b, rooms, strip, cut, inks, goods='', crew='', relics='', islands=1):
     for r in relics.split(): put('x-' + r, Image.open(f'../../v6/relics/{r}.webp').convert('RGBA').resize((144, 144), Image.LANCZOS), 88)
     if b == 'warehouse':
         for k in ('4-1', '2-2', '1-3'): im = Image.open(f'../../docs/img/concept-art/lootbox/boxes/box-{k}-closed.webp').convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((460, 430), Image.LANCZOS); put('box-' + k, im, 90)
-    if b == 'market': # every good of v5, the buildings that make them, the stall's marks, the hanging board (E-0673)
-        for g_ in re.findall(r"[a-z-]+", re.search(r'const FAM=`([^`]*)`', open('mock/play/market.html').read())[1]): icon('g-' + g_, G_(g_), 128)
-        for n_ in ('Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Mage Tower', 'Scriptorium', 'Atelier', 'Market', 'Warehouse'): icon('b-' + n_, 'Buildings / ' + n_)
-        for k, n_ in dict(short='States of things and buildings / Short of a good', none='States of things and buildings / Out of stock', closed='States of things and buildings / Closed', wk='Time / Weeks left', winter='Time / Winter', wstall='Upgrades of their own / Winter Stall', buy='Buttons / Buy', stall='Menus and layers / Market menu', goods='Menus and layers / Goods').items(): icon(k, n_)
-        put('board', Image.open(X('0673') + 'raw/look/sign-ew.png').convert('RGBA'), 94)
     if b == 'gate':
         for t in range(1, 7): im = Image.open(f'../../docs/img/concept-art/opening/foyer-T{t}.jpg').convert('RGB'); im.thumbnail((640, 640), Image.LANCZOS); put(f'gate{t}', im, 88)
     if b == 'prison':
@@ -109,7 +104,6 @@ hall('torture', {1: C_ + 'torture-room.webp', **{t: f'six/torture-T{t}-empty.jpg
 hall('pit', {1: C_ + 'thrall-exercise-yard.webp'}, 'trainingpit', 'skill', brown, 'rope armaments fine-armaments')
 hall('training', {1: C_ + 'training-hall.webp'}, 'training', 'skill', green, 'practice-weapons books armour')
 hall('warroom', {1: C_ + 'map-room.webp'}, 'warroom', 'quest', green, crew='hesk ilyra grisa lyssi')
-hall('market', {1: C_ + 'market.webp'}, 'market', 'store', brown)
 hall('gate', {1: C_ + 'gate.webp'}, 'gate', 'prestige', green, 'bricks iron steel glassware machinery hardwood')
 # the other need buildings (inside.html): their goods' keys out of buildings.js; the people of the good's card: the company, or the thralls
 BJ = open('mock/play/buildings.js').read(); CO = 'grisa garrow ilen hesk brannoc sefa corvin kell rurik oda ama wren pavo dagny zorai kesh liss yuna tilda ulf marek nahir ilyra gurda vashti lyssi'.split(); TH_ = 'livia holt dorn torvi sylas rakh jaro imara ursa'.split()
