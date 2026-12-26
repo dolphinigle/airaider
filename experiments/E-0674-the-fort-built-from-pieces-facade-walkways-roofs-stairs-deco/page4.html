@@ -15,7 +15,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
 <h1>The fort, built from pieces</h1><p class="small">Tier 1. New: the five-column roof is one roof of its own design. The other roofs are still the old ones and will be redrawn the same way. Six room pictures are used over and over.</p>
-<nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
+<nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="art">Concept art</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
 <div class="bar"><button data-v="fort">Whole fort</button><button data-v="three">Four rooms</button><button data-v="one">One room</button><span class="small">Drag to move, wheel to zoom.</span><button id="hold">Hold to see the concept art</button></div>
@@ -24,6 +24,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 <div class="bar" id="layers"><b>Layers</b></div>
 </section>
 <section id="side" hidden><!--SIDE--></section>
+<section id="art" hidden><!--ART--></section>
 <section id="how" hidden><!--HOW--></section>
 <section id="kit" hidden><!--KIT--></section>
 </main><script>
@@ -172,7 +173,7 @@ const hold=document.getElementById('hold');hold.onpointerdown=()=>wrap.classList
 document.getElementById('build').onclick=e=>{build=!build;e.target.classList.toggle('on',build)};{const q=document.getElementById('shapes');for(const [n,v] of SHAPES){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{outline(v);for(const o of q.querySelectorAll('button'))o.classList.toggle('on',o===b)};q.append(b)}q.querySelector('button').classList.add('on')}
 document.getElementById('seams').onclick=e=>{seams=!seams;e.target.classList.toggle('on',seams)};document.getElementById('rim').onclick=e=>{rim=rim?0:1;e.target.classList.toggle('on',!!rim)};const setDepth=v=>{depth=v;for(const m of [0,1,2])document.getElementById('depth'+m).classList.toggle('on',m===v);for(const k in CELL)delete CELL[k];layout()};for(const n of [0,1,2])document.getElementById('depth'+n).onclick=()=>setDepth(n);document.getElementById('apart').oninput=e=>{apart=e.target.value/100};
 const lb=document.getElementById('layers');for(const [k,n] of LAY){const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.checked=true;i.onchange=()=>{on[k]=i.checked};l.append(i,n);lb.append(l)}
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));for(const s of ['demo','side','how','kit'])document.getElementById(s).hidden=s!==b.dataset.t;if(b.dataset.t==='kit')for(const c of document.querySelectorAll('[data-k]')){const i=im('k/'+c.dataset.k+'.webp'),d=()=>{c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0)};if(i.naturalWidth)d();else if(i.addEventListener)i.addEventListener('load',d,{once:true})}});
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));for(const s of ['demo','side','art','how','kit'])document.getElementById(s).hidden=s!==b.dataset.t;if(b.dataset.t==='kit')for(const c of document.querySelectorAll('canvas[data-k]')){const i=im('k/'+c.dataset.k+'.webp'),d=()=>{c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0)};if(i.naturalWidth)d();else if(i.addEventListener)i.addEventListener('load',d,{once:true})}});if(location.hash==='#art')document.querySelector('[data-t=art]').click();
 const SETS=/*SETS*/[],sb=document.getElementById('sets');function use(k){const old=W;set=k;W=k==='before'?1280:1440;const q=X/old;layout();setWalk();X=q*W;for(const b of sb.querySelectorAll('button'))b.classList.toggle('on',b.dataset.s===k);document.getElementById('note').textContent=SETS.find(s=>s[0]===k)[2]}
 for(const [k,n] of SETS){const b=document.createElement('button');b.dataset.s=k;b.textContent=n;b.onclick=()=>use(k);sb.append(b)}
 const shape=n=>{RH=n;S=RH+64;for(const k in CELL)delete CELL[k];for(const k in CS)delete CS[k];layout();setWalk();view(vw)};for(const n of [1,2,5])document.getElementById('crew'+n).onclick=()=>{crew=n;for(const m of [1,2,5])document.getElementById('crew'+m).classList.toggle('on',m===n);layout()};

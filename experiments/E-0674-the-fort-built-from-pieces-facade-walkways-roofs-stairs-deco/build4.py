@@ -12,5 +12,5 @@ if __name__ == '__main__':
     def r_(a, b, n=1): global h; assert h.count(a) == n, (h.count(a), a); h = h.replace(a, b)
     P = B.J('people'); use = set(GRID.values()); P['rooms'] = {r: P['rooms'][r] for r in use}; idx = json.load(open(B.H + '/raw/kit/people-index.json')); w = {r: [[idx[f'{k}|{f}'], x, hh, y, int(l)] for k, f, x, hh, y, l in L] for r, L in B.J('wide').items()}
     for k, v in {'/*DATA*/null': {'kit': {**B.J('kit'), **B.J('kit3')}, 'people': P, 'wide': w, 'cells': C}, '/*GRID*/{}': GRID, '/*LINE*/{}': RF.LINE, '/*SHAPES*/[]': SHAPES, '/*STAIRX*/{}': STAIRX, '/*KIND*/{}': {k: v for k, v in B.KIND.items() if k in use}, '/*STAIRS*/[]': [], '/*DECOR*/[]': DECOR, '/*HANG*/[]': [], '/*SETS*/[]': [['bold', 'Big and bold', '']]}.items(): r_(k, json.dumps(v, separators=(',', ':')))
-    for n, fl in (('HOW', 'how4' if os.path.exists(B.H + '/how4.html') else 'how3'), ('KIT', 'kit4')): r_(f'<!--{n}-->', open(f'{B.H}/{fl}.html').read())
+    for n, fl in (('HOW', 'how4' if os.path.exists(B.H + '/how4.html') else 'how3'), ('KIT', 'kit4'), ('ART', 'art4')): r_(f'<!--{n}-->', open(f'{B.H}/{fl}.html').read())
     r_('<!--SIDE-->', ''); open(B.O + '/index3.html', 'w').write(h); print(len(h)//1024, 'KB')
