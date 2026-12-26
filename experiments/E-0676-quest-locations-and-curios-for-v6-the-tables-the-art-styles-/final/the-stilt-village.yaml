@@ -3,9 +3,9 @@ location: The stilt village
 enemy: Tribesmen
 land: Waterside
 rooms:
-- name: Path through the reeds
-  concept: A path of planks winding through reeds higher than a person, with the huts of the village far behind.
-  ground: Broad wet planks
+- name: Zigzag fish fences
+  concept: A shallow bay with long zigzag fences of woven willow for catching fish, and the huts of the village far behind.
+  ground: A low pebble bank
   cover: outdoors
   holds: [fight, curio]
 - name: Village pier
@@ -90,17 +90,17 @@ curios:
   - [Athletics, "shows him his first swimming strokes, safely on dry land", Work]
   - [Leadership, gives him courage and promises to keep hold of his hand, Talk]
   holds: [recruit]
-  rooms: [Village pier, Lake lookout, Path through the reeds]
+  rooms: [Village pier, Lake lookout, Zigzag fish fences]
   after: He stands upright beside the post with a brave grin and one fist raised.
-- name: Fish thief in a basket
-  concept: A catfolk woman sitting in a tall basket full of fish, with a fish tail sticking out of her mouth.
+- name: Thief in a basket
+  concept: A sly catfolk woman hiding in a tall reed basket, its lid on her head like a hat and three stolen silver cups in her arms.
   kind: person
   skills:
-  - [Roguery, sneaks up and claps the lid down on her, Walk]
+  - [Roguery, sneaks up and pushes the lid down on her, Walk]
   - [Intimidation, "roars at her, and she ducks and pulls the lid shut herself", Angry]
   holds: [captive]
   rooms: [Canoe market, Inside a reed hut]
-  after: The lid is tied down on the basket, her cross eyes looking out below it, her roped hands and her tail hanging over the edge.
+  after: The lid is tied down on the basket, her cross eyes looking out below it and her roped hands hanging over the edge.
   classic: in a basket with the lid tied
 - name: Glowing waterweed
   concept: A wooden drying rack hung with long waterweed that glows blue and green like lamps.
@@ -146,7 +146,7 @@ curios:
   - [Alchemy, "wipes the poison into a bottle, for everyone's blades", Work]
   - [Ranged, "rolls everyone's arrows gently over its back", Work]
   holds: [next fight easier]
-  rooms: [Path through the reeds, Duck village]
+  rooms: [Zigzag fish fences, Duck village]
   after: It sits on the stump with a dry back and half-closed eyes.
 - name: Hut on a cracked stilt
   concept: A tiny reed hut on four stilts, one of them cracked right through, so that it is about to fall over.
@@ -164,17 +164,17 @@ curios:
   - [Tailoring, sews a cushion of moss and lays it into the bowl, Work]
   - [Nature, fills the bowl with thick soft moss, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Lake lookout, Path through the reeds]
+  rooms: [Lake lookout, Zigzag fish fences]
   after: The crane dozes on one leg above the bowl, which is full of soft green moss.
-- name: Crocodile in a rain barrel
-  concept: A big rain barrel with a crocodile in it, its long jaws wide open over the edge.
+- name: Claws in a rain barrel
+  concept: A big rain barrel with a giant crayfish in it, its two red claws reaching out over the edge and snapping at everybody.
   kind: animal
   skills:
-  - [Cooking, feeds it one smoked fish after another until it is full, Work]
-  - [Animal Handling, scratches it under the chin until its eyes fall shut, Work]
+  - [Survival, "ties both claws shut with cord, as fishermen do", Work]
+  - [Animal Handling, "tickles it behind the claws until it holds still, and ties them shut", Work]
   holds: ["danger: one injury"]
   rooms: [Under the huts, Inside a reed hut]
-  after: It sleeps with its jaws closed and its chin on the edge of the barrel.
+  after: The two red claws hang over the edge of the barrel, tied shut with cord.
   classic: crocodile or thing in the water barrel
 - name: Host with a raw eel
   concept: A broad, smiling man in front of a closed reed gate, holding out a plate with a raw eel that every guest must eat.

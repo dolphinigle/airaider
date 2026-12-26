@@ -151,18 +151,18 @@
    "after": "The wooden salmon is bare, with hundreds of little nail holes in it."
   },
   {
-   "name": "Dream net with a box",
-   "concept": "A big willow hoop on a stand, a web of threads for catching bad dreams inside it, and a small box stuck in the web.",
+   "name": "Corn doll with a box",
+   "concept": "A doll of plaited corn leaves as big as a person, both arms plaited tightly around a small box.",
    "kind": "thing",
    "skills": [
     [
-     "Spirit",
-     "sets the caught dreams free, and the threads let go",
-     "Attack"
+     "Tailoring",
+     "undoes the plaits of its arms",
+     "Work"
     ],
     [
-     "Tailoring",
-     "snips just the right threads",
+     "Nature",
+     "wets the dry leaves, until its arms bend open",
      "Work"
     ]
    ],
@@ -170,10 +170,10 @@
     "loot box"
    ],
    "rooms": [
-    "Inside a longhouse",
-    "Healer's herb hut"
+    "Corn house",
+    "Inside a longhouse"
    ],
-   "after": "There is a hole in the middle of the web, and the box is gone."
+   "after": "The big doll stands there with its arms wide open, and the box is gone."
   },
   {
    "name": "Sneezing warrior",
@@ -196,7 +196,7 @@
    ],
    "rooms": [
     "Field of hide frames",
-    "Council elm"
+    "Healer's herb hut"
    ],
    "after": "He sits on the log and breathes in deeply with a smile, the headdress lying on the ground."
   },
@@ -247,7 +247,7 @@
    ],
    "rooms": [
     "Canoe creek",
-    "Painted tree trail"
+    "Canoe builder's shelter"
    ],
    "after": "Only a flat green stump of the lump is left."
   },
@@ -277,43 +277,43 @@
    "after": "The rack is bare, with a few dry leaves of corn below it."
   },
   {
-   "name": "Old storyteller",
-   "concept": "An old man with white braids on a tree stump, holding a staff with a silver bear's head, waiting for a good story.",
-   "kind": "person",
+   "name": "Raccoon washing a necklace",
+   "concept": "A fat raccoon washing a silver necklace with blue stones in a wooden bowl of water.",
+   "kind": "animal",
    "skills": [
     [
-     "Artistry",
-     "acts out a story so well that he gives his staff as the prize",
+     "Animal Handling",
+     "offers it a red apple, and it gladly gives up the necklace",
      "Work"
     ],
     [
-     "Lore",
-     "tells him the one old story that he has never heard",
-     "Talk"
+     "Roguery",
+     "creeps up and swaps the necklace for a red apple",
+     "Walk"
     ]
    ],
    "holds": [
     "valuable item"
    ],
    "rooms": [
-    "Council elm",
-    "Corn house"
+    "Canoe creek",
+    "Council elm"
    ],
-   "after": "He sits on the stump, laughing and clapping his hands, and the staff is gone."
+   "after": "It washes a red apple in the wooden bowl, very carefully."
   },
   {
-   "name": "Steam hut",
-   "concept": "A low round hut of bent branches and hides, steam coming out of its door and red-hot stones in front of it.",
+   "name": "Corn cakes with syrup",
+   "concept": "A high stack of corn cakes on a tree stump, golden maple syrup running down it on all sides.",
    "kind": "thing",
    "skills": [
     [
-     "Doctor",
-     "pours herb water on the hot stones, and everyone sweats out their pains",
+     "Cooking",
+     "bakes a few more, and everyone eats until they are full",
      "Work, then all Rest"
     ],
     [
-     "Survival",
-     "carries the hot stones in, and everyone sweats and rests",
+     "Doctor",
+     "stirs healing bark into the syrup and gives everyone a cake",
      "Work, then all Rest"
     ]
    ],
@@ -321,10 +321,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Canoe creek",
-    "Sugar maple grove"
+    "Sugar maple grove",
+    "Healer's herb hut"
    ],
-   "after": "The stones are cold and grey, and no steam comes out of the hut."
+   "after": "Only crumbs and a few golden drops of syrup are left on the stump."
   },
   {
    "name": "Painted war plan",
@@ -379,29 +379,29 @@
    "classic": "masks"
   },
   {
-   "name": "Woodpecker on a drum",
-   "concept": "A big black woodpecker hammering on the tall village drum, whose sound calls all the warriors home.",
-   "kind": "animal",
+   "name": "Dancer on a drum",
+   "concept": "A woman dancing on a drum as wide as a table, every one of her steps calling the warriors home.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "holds out a fat grub until it stops and takes it",
+     "Artistry",
+     "dances with her until she is out of breath",
      "Work"
     ],
     [
-     "Nature",
-     "finds it a rotten branch full of grubs",
-     "Work"
+     "Negotiation",
+     "asks her to sit down and tell where she learned to dance so well",
+     "Talk"
     ]
    ],
    "holds": [
     "danger: next fight harder"
    ],
    "rooms": [
-    "Sugar maple grove",
-    "Field of hide frames"
+    "Field of hide frames",
+    "Street of longhouses"
    ],
-   "after": "It sits quietly on the edge of the drum with a fat grub in its beak.",
+   "after": "She sits on the edge of the silent drum, smiling and rubbing her feet.",
    "classic": "drum that calls"
   },
   {
@@ -425,23 +425,23 @@
    ],
    "rooms": [
     "Sugar maple grove",
-    "Healer's herb hut"
+    "Painted tree trail"
    ],
    "after": "It stands there calmly with bare antlers, the shirts in a heap before its feet."
   },
   {
-   "name": "Wall of firewood",
-   "concept": "The village's firewood for a whole winter, stacked between two thick posts right across the way, twice as high as a person.",
+   "name": "Hill of pumpkins",
+   "concept": "A hill of orange pumpkins for the harvest feast, higher than a person, heaped up right across the way.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "throws log after log aside",
+     "throws one pumpkin after another aside",
      "Work"
     ],
     [
      "Melee",
-     "breaks through the middle with a heavy hammer",
+     "smashes a way through the middle with a hammer",
      "Attack"
     ]
    ],
@@ -450,10 +450,10 @@
    ],
    "rooms": [
     "Painted tree trail",
-    "Canoe builder's shelter",
-    "Street of longhouses"
+    "Street of longhouses",
+    "Corn house"
    ],
-   "after": "There is a gap in the middle of the stack, wide enough to walk through."
+   "after": "The pumpkins lie in two heaps, with a clear path between them."
   }
  ]
 }

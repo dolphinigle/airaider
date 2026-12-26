@@ -66,7 +66,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: "Giant's purse"
+- name: "Giant's purse tent"
   concept: "A giant's leather purse set up like a tent, with one gold coin as big as a cartwheel for its door."
   kind: thing
   skills:
@@ -103,24 +103,24 @@ curios:
   holds: [captive]
   rooms: [Mouse tunnel, "Giant's bedroom"]
   after: He stands there with a sour face, the golden ring jammed tight around his arms and chest, his wrists roped.
-- name: "Giant's hairbrush"
-  concept: "A giant's hairbrush as long as a boat, lying on its back, full of red hairs as strong as wire."
+- name: "Giant's pearl button"
+  concept: "A giant's coat button of shining mother-of-pearl, as wide as a person is tall, set up on three posts as a table."
   kind: thing
   skills:
-  - [Tailoring, winds the hairs up like thread, Work]
-  - [Crafting, combs the hairs out with a rake, Work]
+  - [Crafting, saws the button into thin shining plates, Work]
+  - [Tailoring, cuts dozens of fine little buttons out of it, Work]
   holds: [material]
-  rooms: ["Giant's bedroom", Boot houses]
-  after: The hairbrush has only its clean bristles left.
-- name: "Giant's thread spool"
-  concept: A wooden spool as high as a person, wound full of blue thread as thick as rope.
+  rooms: ["Giant's sewing corner", Boot houses]
+  after: Only the three bare posts of the table stand there.
+- name: "Giant's bar of soap"
+  concept: "A giant's bar of pink soap as big as a cart, with a bite taken out of it by somebody who hoped for cake."
   kind: thing
   skills:
-  - [Crafting, cuts the thread into good long ropes, Work]
-  - [Survival, winds the thread off into coils over the shoulder, Work]
+  - [Crafting, saws it into handy bars, Work]
+  - [Survival, "cuts it up with a thin cord, like cheese", Work]
   holds: [goods]
-  rooms: ["Giant's sewing corner", Mouse tunnel]
-  after: The spool is bare wood, without any thread.
+  rooms: ["Giant's bedroom", Mouse tunnel]
+  after: Only one thin pink slice of the soap is left.
 - name: "Giant's earring"
   concept: "A giant's golden earring hanging on a wooden stand, with a sparkling diamond as big as a head."
   kind: thing

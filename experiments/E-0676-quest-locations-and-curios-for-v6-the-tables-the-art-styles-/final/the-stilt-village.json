@@ -4,9 +4,9 @@
  "land": "Waterside",
  "rooms": [
   {
-   "name": "Path through the reeds",
-   "concept": "A path of planks winding through reeds higher than a person, with the huts of the village far behind.",
-   "ground": "Broad wet planks",
+   "name": "Zigzag fish fences",
+   "concept": "A shallow bay with long zigzag fences of woven willow for catching fish, and the huts of the village far behind.",
+   "ground": "A low pebble bank",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -198,18 +198,18 @@
    "rooms": [
     "Village pier",
     "Lake lookout",
-    "Path through the reeds"
+    "Zigzag fish fences"
    ],
    "after": "He stands upright beside the post with a brave grin and one fist raised."
   },
   {
-   "name": "Fish thief in a basket",
-   "concept": "A catfolk woman sitting in a tall basket full of fish, with a fish tail sticking out of her mouth.",
+   "name": "Thief in a basket",
+   "concept": "A sly catfolk woman hiding in a tall reed basket, its lid on her head like a hat and three stolen silver cups in her arms.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "sneaks up and claps the lid down on her",
+     "sneaks up and pushes the lid down on her",
      "Walk"
     ],
     [
@@ -225,7 +225,7 @@
     "Canoe market",
     "Inside a reed hut"
    ],
-   "after": "The lid is tied down on the basket, her cross eyes looking out below it, her roped hands and her tail hanging over the edge.",
+   "after": "The lid is tied down on the basket, her cross eyes looking out below it and her roped hands hanging over the edge.",
    "classic": "in a basket with the lid tied"
   },
   {
@@ -349,7 +349,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Path through the reeds",
+    "Zigzag fish fences",
     "Duck village"
    ],
    "after": "It sits on the stump with a dry back and half-closed eyes."
@@ -400,23 +400,23 @@
    ],
    "rooms": [
     "Lake lookout",
-    "Path through the reeds"
+    "Zigzag fish fences"
    ],
    "after": "The crane dozes on one leg above the bowl, which is full of soft green moss."
   },
   {
-   "name": "Crocodile in a rain barrel",
-   "concept": "A big rain barrel with a crocodile in it, its long jaws wide open over the edge.",
+   "name": "Claws in a rain barrel",
+   "concept": "A big rain barrel with a giant crayfish in it, its two red claws reaching out over the edge and snapping at everybody.",
    "kind": "animal",
    "skills": [
     [
-     "Cooking",
-     "feeds it one smoked fish after another until it is full",
+     "Survival",
+     "ties both claws shut with cord, as fishermen do",
      "Work"
     ],
     [
      "Animal Handling",
-     "scratches it under the chin until its eyes fall shut",
+     "tickles it behind the claws until it holds still, and ties them shut",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Under the huts",
     "Inside a reed hut"
    ],
-   "after": "It sleeps with its jaws closed and its chin on the edge of the barrel.",
+   "after": "The two red claws hang over the edge of the barrel, tied shut with cord.",
    "classic": "crocodile or thing in the water barrel"
   },
   {

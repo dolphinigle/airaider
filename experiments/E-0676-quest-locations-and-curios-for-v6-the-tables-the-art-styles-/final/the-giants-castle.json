@@ -128,7 +128,7 @@
  ],
  "curios": [
   {
-   "name": "Giant's purse",
+   "name": "Giant's purse tent",
    "concept": "A giant's leather purse set up like a tent, with one gold coin as big as a cartwheel for its door.",
    "kind": "thing",
    "skills": [
@@ -229,18 +229,18 @@
    "after": "He stands there with a sour face, the golden ring jammed tight around his arms and chest, his wrists roped."
   },
   {
-   "name": "Giant's hairbrush",
-   "concept": "A giant's hairbrush as long as a boat, lying on its back, full of red hairs as strong as wire.",
+   "name": "Giant's pearl button",
+   "concept": "A giant's coat button of shining mother-of-pearl, as wide as a person is tall, set up on three posts as a table.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "winds the hairs up like thread",
+     "Crafting",
+     "saws the button into thin shining plates",
      "Work"
     ],
     [
-     "Crafting",
-     "combs the hairs out with a rake",
+     "Tailoring",
+     "cuts dozens of fine little buttons out of it",
      "Work"
     ]
    ],
@@ -248,24 +248,24 @@
     "material"
    ],
    "rooms": [
-    "Giant's bedroom",
+    "Giant's sewing corner",
     "Boot houses"
    ],
-   "after": "The hairbrush has only its clean bristles left."
+   "after": "Only the three bare posts of the table stand there."
   },
   {
-   "name": "Giant's thread spool",
-   "concept": "A wooden spool as high as a person, wound full of blue thread as thick as rope.",
+   "name": "Giant's bar of soap",
+   "concept": "A giant's bar of pink soap as big as a cart, with a bite taken out of it by somebody who hoped for cake.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "cuts the thread into good long ropes",
+     "saws it into handy bars",
      "Work"
     ],
     [
      "Survival",
-     "winds the thread off into coils over the shoulder",
+     "cuts it up with a thin cord, like cheese",
      "Work"
     ]
    ],
@@ -273,10 +273,10 @@
     "goods"
    ],
    "rooms": [
-    "Giant's sewing corner",
+    "Giant's bedroom",
     "Mouse tunnel"
    ],
-   "after": "The spool is bare wood, without any thread."
+   "after": "Only one thin pink slice of the soap is left."
   },
   {
    "name": "Giant's earring",

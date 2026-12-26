@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Totem pole field, Below the green hill]
   after: The stone is plain and grey, and the glow in its hole is gone.
-- name: Rack of boar saddles
-  concept: A long wooden rack with four heavy leather saddles for riding war boars.
+- name: "Rack of warriors' furs"
+  concept: A long wooden rack hung with the thick fur coats that the warriors wear in battle.
   kind: thing
   skills:
-  - [Tailoring, "unpicks the seams, so that every rider will fall off", Work]
-  - [Roguery, "cuts all the straps, so that every rider will fall off", Work]
+  - [Nature, stuffs fresh stinging nettles into every coat, Work]
+  - [Tailoring, sews fresh stinging nettles into every coat, Work]
   holds: [next fight easier]
-  rooms: [War boar pens, Painted shield hut]
-  after: The saddles hang crooked on the rack, and all their straps lie on the ground.
+  rooms: [Painted shield hut, Thatched round houses]
+  after: The fur coats hang on the rack, with green stinging nettles sticking out of every collar and sleeve.
 - name: Spiked log
   concept: A heavy log full of long iron spikes on a sloping ramp, held back by one small wooden peg.
   kind: thing
@@ -158,7 +158,7 @@ curios:
   rooms: [Ditch of stakes, Bear totem gate]
   after: The log lies on the ramp without one spike, full of little holes.
   classic: spiked log
-- name: Wounded messenger
+- name: Messenger with a hurt leg
   concept: A panting wolfkin man with a hurt leg, pulling himself up on a red message stick to go on and warn the chief.
   kind: person
   skills:

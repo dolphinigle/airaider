@@ -184,13 +184,13 @@
    "skills": [
     [
      "Leadership",
-     "tells him that in the company he may walk, fight and get dirty",
+     "hands him a plain cloak and tells him that a mercenary may walk, fight and get dirty",
      "Talk"
     ],
     [
-     "Negotiation",
-     "offers him real wages and one free day a week",
-     "Talk"
+     "Tailoring",
+     "sews him a plain cloak, so that nobody kneels to him any more",
+     "Work"
     ]
    ],
    "holds": [
@@ -200,7 +200,7 @@
     "Golden jaguar stairs",
     "Jungle market"
    ],
-   "after": "He sits on the edge of the seat with a big grin, the flowers thrown off and a travel bag on his knees."
+   "after": "He sits on the edge of the seat in a plain grey cloak with a big grin, the flower chains on the ground."
   },
   {
    "name": "Rival adventurer",
@@ -382,19 +382,19 @@
    "after": "The chillies lie in the bowl wet and black, and the smoke is gone."
   },
   {
-   "name": "Howler monkey",
-   "concept": "A big black howler monkey on a golden post, its mouth wide open to wake the whole city.",
-   "kind": "animal",
+   "name": "Guard with a trumpet",
+   "concept": "A palace guard in a jaguar skin, lifting a golden trumpet as long as himself to wake the whole city.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "lets it copy one funny face after another, until it holds its own mouth shut",
-     "Work"
+     "Ranged",
+     "shoots a ripe mango right into its wide mouth",
+     "Attack"
     ],
     [
-     "Intimidation",
-     "roars even louder than the monkey",
-     "Angry"
+     "Roguery",
+     "creeps up and pushes a ripe mango into its wide mouth",
+     "Walk"
     ]
    ],
    "holds": [
@@ -404,7 +404,7 @@
     "Golden snake bridge",
     "Old jungle road"
    ],
-   "after": "It sits on the post without a sound, both hands over its mouth."
+   "after": "He stares sadly at his long trumpet, which is stopped up with a squashed yellow mango."
   },
   {
    "name": "Champion ball player",

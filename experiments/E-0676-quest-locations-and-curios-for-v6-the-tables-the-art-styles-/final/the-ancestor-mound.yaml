@@ -93,7 +93,7 @@ curios:
   rooms: [Drum room, Top of the mound]
   after: He leans on the silent drum with a blissful smile, the drumsticks on the ground.
   classic: war drum
-- name: Jewel thief
+- name: Thief with twenty necklaces
   concept: A man in black with twenty necklaces around his neck, kneeling at a big burial jar, a wooden mask beside him.
   kind: person
   skills:
@@ -103,15 +103,15 @@ curios:
   rooms: [Room of face jars, Wall of painted masks]
   after: He kneels at the jar with roped hands, the wooden mask tied over his face back to front, so that he sees nothing.
   classic: jewel thief
-- name: Bowl of spirit smoke
-  concept: A black stone bowl on three legs, thick blue smoke with little lights in it rising from it.
+- name: Pipe of spirit smoke
+  concept: A carved stone pipe as long as a boat on two forked posts, thick blue smoke full of little lights rising from it.
   kind: thing
   skills:
   - [Alchemy, catches the smoke in glass bottles, Work]
   - [Survival, catches the smoke in a water skin and ties it shut, Work]
   holds: [material]
   rooms: ["Shamans' costume room", Drum room]
-  after: The bowl holds only cold grey ashes, and the smoke is gone.
+  after: The big pipe has gone out, with only cold grey ashes in it.
 - name: Ancestor in forty coats
   concept: A carved wooden ancestor in forty fine woven coats, one on top of the other, as round as a ball.
   kind: thing
@@ -140,8 +140,8 @@ curios:
   holds: [heals the squad]
   rooms: ["Shamans' costume room", Field of spirit houses]
   after: The bag hangs flat and empty from the three sticks.
-- name: Straw doll with pins
-  concept: "A straw doll with a painted warrior's face, sitting on a stone block, long pins stuck in its body."
+- name: Warrior doll with pins
+  concept: A cloth doll dressed like a warrior of the tribe, with a little mask, sitting on a stone block with long pins in its body.
   kind: thing
   skills:
   - [Magic, "ties its arms and legs with magic thread, and every warrior here feels it", Attack]

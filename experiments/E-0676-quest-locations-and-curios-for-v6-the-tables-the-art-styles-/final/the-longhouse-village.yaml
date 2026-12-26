@@ -73,15 +73,15 @@ curios:
   holds: [gold]
   rooms: [Canoe creek, "Canoe builder's shelter"]
   after: The wooden salmon is bare, with hundreds of little nail holes in it.
-- name: Dream net with a box
-  concept: A big willow hoop on a stand, a web of threads for catching bad dreams inside it, and a small box stuck in the web.
+- name: Corn doll with a box
+  concept: A doll of plaited corn leaves as big as a person, both arms plaited tightly around a small box.
   kind: thing
   skills:
-  - [Spirit, "sets the caught dreams free, and the threads let go", Attack]
-  - [Tailoring, snips just the right threads, Work]
+  - [Tailoring, undoes the plaits of its arms, Work]
+  - [Nature, "wets the dry leaves, until its arms bend open", Work]
   holds: [loot box]
-  rooms: [Inside a longhouse, "Healer's herb hut"]
-  after: There is a hole in the middle of the web, and the box is gone.
+  rooms: [Corn house, Inside a longhouse]
+  after: The big doll stands there with its arms wide open, and the box is gone.
 - name: Sneezing warrior
   concept: A catfolk man on a log with a huge feather headdress and a red nose, sneezing into a cloth.
   kind: person
@@ -89,7 +89,7 @@ curios:
   - [Doctor, "finds out that feathers make him sneeze, and takes them off him", Work]
   - [Leadership, tells him that the company wears helmets and no feathers, Talk]
   holds: [recruit]
-  rooms: [Field of hide frames, Council elm]
+  rooms: [Field of hide frames, "Healer's herb hut"]
   after: He sits on the log and breathes in deeply with a smile, the headdress lying on the ground.
 - name: Snoring woman chief
   concept: A strong dragonkin woman in a cloak of bear fur, snoring on a carved wooden chair after a big dinner.
@@ -108,7 +108,7 @@ curios:
   - [Mining, hacks it into pieces with a pickaxe, Work]
   - [Smithing, cuts it up with hammer and chisel, Work]
   holds: [material]
-  rooms: [Canoe creek, Painted tree trail]
+  rooms: [Canoe creek, "Canoe builder's shelter"]
   after: Only a flat green stump of the lump is left.
 - name: Rack of coloured corn
   concept: A tall wooden rack hung with thick braids of red, yellow and blue corn.
@@ -119,24 +119,24 @@ curios:
   holds: [goods]
   rooms: [Corn house, Street of longhouses]
   after: The rack is bare, with a few dry leaves of corn below it.
-- name: Old storyteller
-  concept: "An old man with white braids on a tree stump, holding a staff with a silver bear's head, waiting for a good story."
-  kind: person
+- name: Raccoon washing a necklace
+  concept: A fat raccoon washing a silver necklace with blue stones in a wooden bowl of water.
+  kind: animal
   skills:
-  - [Artistry, acts out a story so well that he gives his staff as the prize, Work]
-  - [Lore, tells him the one old story that he has never heard, Talk]
+  - [Animal Handling, "offers it a red apple, and it gladly gives up the necklace", Work]
+  - [Roguery, creeps up and swaps the necklace for a red apple, Walk]
   holds: [valuable item]
-  rooms: [Council elm, Corn house]
-  after: He sits on the stump, laughing and clapping his hands, and the staff is gone.
-- name: Steam hut
-  concept: A low round hut of bent branches and hides, steam coming out of its door and red-hot stones in front of it.
+  rooms: [Canoe creek, Council elm]
+  after: It washes a red apple in the wooden bowl, very carefully.
+- name: Corn cakes with syrup
+  concept: A high stack of corn cakes on a tree stump, golden maple syrup running down it on all sides.
   kind: thing
   skills:
-  - [Doctor, "pours herb water on the hot stones, and everyone sweats out their pains", "Work, then all Rest"]
-  - [Survival, "carries the hot stones in, and everyone sweats and rests", "Work, then all Rest"]
+  - [Cooking, "bakes a few more, and everyone eats until they are full", "Work, then all Rest"]
+  - [Doctor, stirs healing bark into the syrup and gives everyone a cake, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Canoe creek, Sugar maple grove]
-  after: The stones are cold and grey, and no steam comes out of the hut.
+  rooms: [Sugar maple grove, "Healer's herb hut"]
+  after: Only crumbs and a few golden drops of syrup are left on the stump.
 - name: Painted war plan
   concept: A deer hide stretched in a wooden frame, painted with little warriors, huts and arrows, the plan of the next battle.
   kind: thing
@@ -157,15 +157,15 @@ curios:
   rooms: [Painted tree trail, Street of longhouses]
   after: The three round mouths are full of clay, and no ash comes out.
   classic: masks
-- name: Woodpecker on a drum
-  concept: A big black woodpecker hammering on the tall village drum, whose sound calls all the warriors home.
-  kind: animal
+- name: Dancer on a drum
+  concept: A woman dancing on a drum as wide as a table, every one of her steps calling the warriors home.
+  kind: person
   skills:
-  - [Animal Handling, holds out a fat grub until it stops and takes it, Work]
-  - [Nature, finds it a rotten branch full of grubs, Work]
+  - [Artistry, dances with her until she is out of breath, Work]
+  - [Negotiation, asks her to sit down and tell where she learned to dance so well, Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Sugar maple grove, Field of hide frames]
-  after: It sits quietly on the edge of the drum with a fat grub in its beak.
+  rooms: [Field of hide frames, Street of longhouses]
+  after: She sits on the edge of the silent drum, smiling and rubbing her feet.
   classic: drum that calls
 - name: Moose in the washing
   concept: An angry moose with a torn washing line and three shirts tangled in its huge antlers.
@@ -174,14 +174,14 @@ curios:
   - [Tailoring, undoes the tangled line knot by knot, Work]
   - [Animal Handling, holds its head still and lifts the washing off, Work]
   holds: ["danger: one injury"]
-  rooms: [Sugar maple grove, "Healer's herb hut"]
+  rooms: [Sugar maple grove, Painted tree trail]
   after: It stands there calmly with bare antlers, the shirts in a heap before its feet.
-- name: Wall of firewood
-  concept: "The village's firewood for a whole winter, stacked between two thick posts right across the way, twice as high as a person."
+- name: Hill of pumpkins
+  concept: A hill of orange pumpkins for the harvest feast, higher than a person, heaped up right across the way.
   kind: thing
   skills:
-  - [Athletics, throws log after log aside, Work]
-  - [Melee, breaks through the middle with a heavy hammer, Attack]
+  - [Athletics, throws one pumpkin after another aside, Work]
+  - [Melee, smashes a way through the middle with a hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Painted tree trail, "Canoe builder's shelter", Street of longhouses]
-  after: There is a gap in the middle of the stack, wide enough to walk through.
+  rooms: [Painted tree trail, Street of longhouses, Corn house]
+  after: The pumpkins lie in two heaps, with a clear path between them.

@@ -73,15 +73,15 @@ curios:
   holds: [gold]
   rooms: [Goat pens, Round stone huts]
   after: The boulder lies a little to one side, and not one coin is left.
-- name: Bell with a box inside
-  concept: A goat bell as big as a barrel in a wooden frame, a small locked box tied inside it in place of the clapper.
+- name: Box in a ball of wool
+  concept: "A ball of red wool as high as a person's chest, the corner of a small box sticking out of it."
   kind: thing
   skills:
-  - [Ranged, "shoots through the cord, and the box drops out", Attack]
-  - [Roguery, unties the box without one sound from the bell, Work]
+  - [Roguery, works the box out with two long knitting needles, Work]
+  - [Melee, chops a deep hole into the wool with an axe, Attack]
   holds: [loot box]
-  rooms: [Windy flag pass, Goat pens]
-  after: The bell hangs in its frame, empty and silent.
+  rooms: ["Weavers' round house", Wool dyeing place]
+  after: The ball of wool has a deep hole in its side, and the box is gone.
 - name: Unloved horn player
   concept: A big orc man sitting sadly beside a long wooden mountain horn, old boots that the neighbours threw at him all around.
   kind: person
@@ -130,17 +130,17 @@ curios:
   rooms: ["Weavers' round house", Blanket ledge]
   after: The thick wooden frame is bare.
   classic: golden fleece
-- name: Mountain dog with a keg
-  concept: A huge, shaggy, friendly mountain dog, sitting with a little keg of brandy on its collar.
-  kind: animal
+- name: Steaming hay bath
+  concept: A wide wooden tub heaped with warm, steaming mountain hay full of blue and yellow flowers.
+  kind: thing
   skills:
-  - [Animal Handling, "praises it, and it lets everyone drink from the keg", Talk]
-  - [Doctor, "mixes the brandy with herbs for everyone's pains", Work]
+  - [Doctor, packs everyone into the warm hay up to the neck, "Work, then all Rest"]
+  - [Nature, adds the right mountain flowers and lets everyone lie in the hay, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Grass rope bridge, Round stone huts]
-  after: It sits there proudly with its tongue out, the tap of the empty keg hanging open.
+  rooms: [Goat pens, Round stone huts]
+  after: The hay in the tub is cold and pressed flat, and no steam rises from it.
 - name: Spinning grandmother
-  concept: A merry old woman on a stool, spinning wool, who has known every warrior of the village since he was born.
+  concept: A merry old woman on a stool, spinning wool, who knows every secret of every warrior in the village.
   kind: person
   skills:
   - [Tailoring, "spins with her, while she tells what each warrior is afraid of", Work]

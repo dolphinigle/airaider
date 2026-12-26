@@ -152,31 +152,18 @@
    "after": "Only the bare rope hangs over the boulder."
   },
   {
-<<<<<<< HEAD
    "name": "Troll club with a box",
    "concept": "A spiked wooden club as tall as a person, standing on its thick end, a small iron box stuck fast on one of its spikes.",
-=======
-   "name": "Nutcracker with a box",
-   "concept": "A trolls' wooden nutcracker as tall as a person, a small iron box stuck between its jaws that not even they could crack.",
->>>>>>> 3bf986266 (exp: E-0676, the Slimes' tables)
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-<<<<<<< HEAD
      "files the spike through and takes the box off",
-=======
-     "knocks the iron pin out of its jaws",
->>>>>>> 3bf986266 (exp: E-0676, the Slimes' tables)
      "Work"
     ],
     [
      "Athletics",
-<<<<<<< HEAD
      "pulls the box off the spike with both arms",
-=======
-     "pulls the long handle back with both arms",
->>>>>>> 3bf986266 (exp: E-0676, the Slimes' tables)
      "Work"
     ]
    ],
@@ -187,11 +174,7 @@
     "Stolen parlour",
     "Cave mouth with giant socks"
    ],
-<<<<<<< HEAD
    "after": "The club still stands there, with one broken spike and no box."
-=======
-   "after": "The jaws of the nutcracker stand wide open, and there is nothing between them."
->>>>>>> 3bf986266 (exp: E-0676, the Slimes' tables)
   },
   {
    "name": "Cook in the soup",

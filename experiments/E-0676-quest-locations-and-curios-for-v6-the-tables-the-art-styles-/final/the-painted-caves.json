@@ -227,18 +227,18 @@
    "after": "He sits beside the bowl with half a painted face, his hands roped behind him and his feet tied to a heavy stone."
   },
   {
-   "name": "Mammoth tusk",
-   "concept": "A curved mammoth tusk, twice as high as a person, standing upright in a heap of stones.",
+   "name": "Block of black flint",
+   "concept": "A block of black flint as high as a person, shining like glass where its white crust has broken off.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "digs its foot out of the stones",
+     "splits long pieces off with a pickaxe",
      "Work"
     ],
     [
-     "Athletics",
-     "rocks it to and fro and pulls it out",
+     "Crafting",
+     "knocks sharp blades off it with a deer horn, as the tribe does",
      "Work"
     ]
    ],
@@ -246,10 +246,10 @@
     "material"
    ],
    "rooms": [
-    "River of blue fish",
-    "Hall of red bulls"
+    "Flint cave",
+    "River of blue fish"
    ],
-   "after": "Only the heap of stones is left, with a deep hole in its top."
+   "after": "Only a low lump with a white crust is left of it."
   },
   {
    "name": "Baskets of hazelnuts",
@@ -272,7 +272,7 @@
    ],
    "rooms": [
     "Hide tent cave",
-    "Flint cave"
+    "Sunbeam cave"
    ],
    "after": "The three baskets are empty, with a few broken shells in front of them."
   },

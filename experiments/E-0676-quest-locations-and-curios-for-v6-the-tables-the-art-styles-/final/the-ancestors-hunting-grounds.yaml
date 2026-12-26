@@ -91,7 +91,7 @@ curios:
   holds: [recruit]
   rooms: [Moonlit water hole, Golden grass plain]
   after: She sits on the rock with a wide grin, her bow over her shoulder and all her arrows back in the quiver.
-- name: Big-game hunter
+- name: Elegant big-game hunter
   concept: An elf lady in a white hunting coat and a feathered hat, sitting on a saddle on a wooden stand, admiring two glowing antlers.
   kind: person
   skills:
@@ -157,15 +157,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Glowing herd trail, Spear meadow]
   after: Only the green stem of the thistle stands there, without any heads.
-- name: Ghost with smoke signals
-  concept: The pale ghost of a hunter holding a blanket over a smoking fire, round white puffs rising from it to call his clan.
+- name: Listening ghost scout
+  concept: The pale ghost of a scout lying with one ear on the ground, a hand raised to warn his friends of footsteps.
   kind: person
   skills:
-  - [Survival, "knows the smoke signs, and adds the one for a false alarm", Work]
-  - [Leadership, praises him for his watch and gives him the night off, Talk]
+  - [Survival, knocks on the ground like a herd of deer passing by, Work]
+  - [Leadership, praises his good ears and gives him the night off, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Horn tree, River of stars, Table rocks]
-  after: The fire burns without smoke, and he sits beside it on his folded blanket.
+  after: He sits there with crossed legs, yawning and stretching his arms.
 - name: Ghost mammoth
   concept: The pale blue ghost of a mammoth, its long tusks lowered and one foot raised to stamp.
   kind: animal

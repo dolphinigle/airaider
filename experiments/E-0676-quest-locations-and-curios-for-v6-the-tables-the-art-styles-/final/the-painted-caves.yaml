@@ -101,15 +101,15 @@ curios:
   holds: [captive]
   rooms: [Hide tent cave, Painted dripstones]
   after: He sits beside the bowl with half a painted face, his hands roped behind him and his feet tied to a heavy stone.
-- name: Mammoth tusk
-  concept: A curved mammoth tusk, twice as high as a person, standing upright in a heap of stones.
+- name: Block of black flint
+  concept: A block of black flint as high as a person, shining like glass where its white crust has broken off.
   kind: thing
   skills:
-  - [Mining, digs its foot out of the stones, Work]
-  - [Athletics, rocks it to and fro and pulls it out, Work]
+  - [Mining, splits long pieces off with a pickaxe, Work]
+  - [Crafting, "knocks sharp blades off it with a deer horn, as the tribe does", Work]
   holds: [material]
-  rooms: [River of blue fish, Hall of red bulls]
-  after: Only the heap of stones is left, with a deep hole in its top.
+  rooms: [Flint cave, River of blue fish]
+  after: Only a low lump with a white crust is left of it.
 - name: Baskets of hazelnuts
   concept: "Three tall reed baskets heaped with hazelnuts, the tribe's food for the winter."
   kind: thing
@@ -117,7 +117,7 @@ curios:
   - [Cooking, roasts them on hot stones and packs them into bags, Work]
   - [Survival, throws out the bad ones and packs up the rest, Work]
   holds: [goods]
-  rooms: [Hide tent cave, Flint cave]
+  rooms: [Hide tent cave, Sunbeam cave]
   after: The three baskets are empty, with a few broken shells in front of them.
 - name: Bull with a ruby eye
   concept: A standing rock with a red bull painted on it, its eye a ruby as big as a fist.

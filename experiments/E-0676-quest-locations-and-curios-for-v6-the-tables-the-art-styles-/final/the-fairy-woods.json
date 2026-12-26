@@ -128,7 +128,7 @@
  "curios": [
   {
    "name": "Heap of fairy gold",
-   "concept": "A heap of gold coins on a flat tree stump, half of them already turning into dry brown leaves.",
+   "concept": "A heap of gold coins on the flat cap of a giant mushroom, half of them already turning into dry brown leaves.",
    "kind": "thing",
    "skills": [
     [
@@ -149,15 +149,11 @@
     "Fairy ring",
     "Bog of wrong signposts"
    ],
-   "after": "Only a few dry brown leaves are left on the stump."
+   "after": "Only a few dry brown leaves are left on the mushroom."
   },
   {
    "name": "Box tied to a stump",
-<<<<<<< HEAD
    "concept": "A small iron box on a flat tree stump, tied down with hundreds of silver threads and tiny pegs like a captured giant.",
-=======
-   "concept": "A small iron box on a flat tree stump, tied down with hundreds of silver threads and tiny pegs, as if it were a captured giant.",
->>>>>>> 3bf986266 (exp: E-0676, the Slimes' tables)
    "kind": "thing",
    "skills": [
     [
@@ -334,7 +330,7 @@
   },
   {
    "name": "Fairy eye ointment",
-   "concept": "A stone pot of glittering green ointment on a tree stump, with a big open eye painted on its front.",
+   "concept": "A knee-high stone pot full of glittering green ointment, with a big open eye painted on its front.",
    "kind": "thing",
    "skills": [
     [
@@ -359,7 +355,7 @@
   },
   {
    "name": "Bog light",
-   "concept": "A small blue flame with a sly face on the tip of a dead tree stump, waving travellers off the safe path.",
+   "concept": "A blue flame with a sly little face on the tip of a crooked dead branch, waving travellers off the safe path.",
    "kind": "thing",
    "skills": [
     [
@@ -380,7 +376,7 @@
     "Bog of wrong signposts",
     "Sunken lane"
    ],
-   "after": "Only a thin thread of smoke rises from the dead stump.",
+   "after": "Only a thin thread of smoke rises from the tip of the dead branch.",
    "classic": "bog light that leads astray"
   },
   {
