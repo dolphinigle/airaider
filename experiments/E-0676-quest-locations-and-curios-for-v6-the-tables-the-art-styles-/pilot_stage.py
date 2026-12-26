@@ -18,7 +18,8 @@ def play(n, room, curio, mercs, x, act, pose, at):
         for u, px in [*mercs, (act, at)]:
             z, m = sprite(u, (pose if s == 'a' else 'celebrate') if u == act else 'idle', H * M); shadow(b, W * px, F, 190); b.alpha_composite(z, (0, 0) if W * px < 320 * m else (round(W * px - 320 * m), round(F - 506 * m))) if W * px >= 320 * m else b.alpha_composite(z.crop((round(320 * m - W * px), 0, z.width, z.height)), (0, round(F - 506 * m)))
         b.convert('RGB').save(f'raw/play/pilot-{n}-{s}.jpg', quality=88)
-P = {'1': ('caves-r1', 'caves-c1', [('orcG', .10), ('04G', .26)], {'h': .65, 'x': .72}, '07G', 'work-b', .53),
+P = {'2d': ('caves-r2-dim', 'caves-c1-2', [('03G', .10), ('orcG', .26)], {'h': .7, 'x': .76}, '04G', 'attack', .50),
+     '1': ('caves-r1', 'caves-c1', [('orcG', .10), ('04G', .26)], {'h': .65, 'x': .72}, '07G', 'work-b', .53),
      '2': ('caves-r2', 'caves-c1-2', [('03G', .10), ('orcG', .26)], {'h': .7, 'x': .76}, '04G', 'attack', .50),
      '3': ('caves-r3', 'caves-w1', [('03G', .075), ('04G', .235)], {'h': 1.2, 'x': .775}, 'orcG', 'attack', .40)}
 if __name__ == '__main__': [play(n, *P[n]) for n in (sys.argv[1:] or P)]
