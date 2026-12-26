@@ -24,6 +24,8 @@ Page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a
 
 **The check (point 2771):** two Opus readers, half each, on three things: what a fan expects at once, a wrong reading, lines that are odd or unclear alone. 102 of 152 entries changed. Misread were shundere, lecher, vengeful, smooth talker, foodie, zealot, kamidere, himedere, saint and aloof prince; missing were mostly signature words ("Ara, ara"). `apply.py review.md` puts a reader's file in. A third reader looks for archetypes that are missing. **Lesson:** a voice written from its description alone comes out sensible and loses the catchwords and the classic scene; ask first what a fan expects at once.
 
+**The gaps (point 2771):** a third Opus reader listed 358 common archetypes from outside sources before opening ours (`coverage-list.md`), then matched them (`coverage.md`): 222 are in, 76 partly (a few words added to a neighbour), 60 missing, which come down to 30 for mercs and 13 for thralls; Claude adds the thrall tsundere. On the page under "Missing?", 14 and 6 marked as Claude's picks; the others are more a life story than a way of talking. **Nothing is added before the designer picks.** Alike pairs (part d): Claude would keep them all and set them further apart.
+
 ## Next
 
 After the word: put who, talks and the six lines into the briefs of `tools/pools/specs.mts` in place of `what` and `talk`, then the Prestige lines (E-0680), then the to-do in the document.
