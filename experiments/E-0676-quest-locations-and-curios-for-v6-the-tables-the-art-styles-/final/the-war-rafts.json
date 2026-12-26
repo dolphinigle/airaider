@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Gold in the fish soup",
-   "concept": "An iron pot of fish soup on three legs, gold coins shining between the fish heads, for a raider hid them there.",
+   "name": "Rope of golden nose rings",
+   "concept": "A thick rope between two posts, strung with two dozen heavy golden nose rings, the pay for the best orc raiders.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "fishes the coins out with a ladle and tastes the soup",
+     "Tailoring",
+     "undoes the knot at one end and lets all the rings slide off",
      "Work"
     ],
     [
-     "Tailoring",
-     "pours the soup through a fine cloth that holds the coins back",
+     "Smithing",
+     "cuts one end off with a chisel and lets all the rings slide off",
      "Work"
     ]
    ],
@@ -148,7 +148,7 @@
     "Tent raft",
     "Raft stern"
    ],
-   "after": "Only the fish heads are left at the bottom of the pot."
+   "after": "The rope hangs down from one of the posts, without a single ring on it."
   },
   {
    "name": "Box in a hollow log",
