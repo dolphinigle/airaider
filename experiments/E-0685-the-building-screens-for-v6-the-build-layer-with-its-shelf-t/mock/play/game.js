@@ -57,17 +57,17 @@ g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!g.cont
  else if('inside'in d){window.onsay?.("Look inside opens the building's own screen, which is on the page Inside the buildings.")}else if('who'in d){S.who=S.who===d.who?null:d.who;re()}else if('done'in d){S.pick=null;show('layer')}});
 // where each building stands in the tree: [column, row], and the lines: from, to, which way they turn, where
 const TREE={'dormitory':[2,3.1],'mess-hall':[1,.9],'infirmary':[0,.9],'tavern':[1,2],'common-room':[0,2],'bathhouse':[1,3.1],'laundry':[0,3.1],
- 'library':[4,.05],'garden':[5,.05],'museum':[6,.05],'tournament-grounds':[7,.05],'guild-hall':[4,1.15],'salon':[5,1.15],'armory':[6,1.15],'port':[7,1.15],'zoo':[5,2.25],'colosseum':[6,2.25],'gate':[3.6,2.9],
+ 'library':[4,.05],'garden':[5,.05],'museum':[6,.05],'tournament-grounds':[7,.05],'guild-hall':[4,1.15],'salon':[5,1.15],'armory':[6,1.15],'port':[7,1.15],'zoo':[5,2.25],'colosseum':[6,2.25],'gate':[3.6,3.5],
  'kitchen':[9,.05],'brewery':[9,1.15],'pasture':[9,2.25],'farm':[9,3.35],'tailor':[10,1.15],'apothecary':[11,1.15],'scriptorium':[10,2.25],'alchemy-lab':[10,3.35],
  'work-yard':[9,4.75],'mine':[10,4.75],'smithy':[11,4.75],'hunter-s-lodge':[9,5.85],'workshop':[10,5.85],'shrine':[9,6.95],'mage-tower':[10,6.95],'atelier':[9,8.05],
  'war-room':[3.85,5.75],'contracts-office':[3.3,6.95],'arsenal':[4.4,6.95],
  'market':[5.65,5.75],'embassy':[5.65,6.95],'inn':[6.7,5.75],'training-ground':[6.7,6.95],'reliquary':[7.75,5.75],'warehouse':[7.75,6.95],
  'prison':[2,4.463],'captive-market':[1,4.463],'broker-s-hall':[0,4.463],'training-pit':[2,5.61],'pillory-hall':[0,6.963],'watchtower':[1,6.963],'torture-chamber':[2,6.963],'captive-yard':[0,8.315],'thrall-mess':[1,8.315],'discipline-yard':[2,8.315]};
 // [from: a point at the hub (726, 500) or the buildings before], [to], the shared rail: 'h' an upright one at this column, 'v' a level one at this row, none = straight
-const LINES=[[[726,490],['dormitory'],'h',2.75],[['dormitory'],['mess-hall','tavern','bathhouse'],'h',1.5],[['mess-hall','tavern','bathhouse'],['infirmary','common-room','laundry'],'h',.5],
- [[726,386],['library','garden','guild-hall','salon','zoo'],'h',4.5],[[726,386],['museum','tournament-grounds','armory','port','colosseum'],'h',6.5],[[726,470],['gate'],'h',3.6],
+const LINES=[[[726,526],['dormitory'],'h',2.75],[['dormitory'],['mess-hall','tavern','bathhouse'],'h',1.5],[['mess-hall','tavern','bathhouse'],['infirmary','common-room','laundry'],'h',.5],
+ [[726,386],['library','garden','guild-hall','salon','zoo'],'h',4.5],[[726,386],['museum','tournament-grounds','armory','port','colosseum'],'h',6.5],[[726,438],['gate']],
  [[726,490],['farm'],'h',8.3],[['farm'],['kitchen','brewery','pasture','tailor','scriptorium','alchemy-lab'],'h',9.5],[['tailor'],['apothecary']],
  [[726,510],['work-yard'],'h',8.3],[['work-yard'],['mine','hunter-s-lodge','workshop','shrine','mage-tower','atelier'],'h',9.5],[['mine'],['smithy']],
  [[704,500],['war-room'],'v',5.148],[['war-room'],['contracts-office','arsenal'],'v',6.4],[[744,500],['market','inn','reliquary'],'v',5.148],[['market'],['embassy']],[['inn'],['training-ground']],[['reliquary'],['warehouse']],
- [[726,510],['prison'],'h',2.75],[['prison'],['captive-market']],[['captive-market'],['broker-s-hall']],[['prison'],['training-pit']],[['training-pit'],['pillory-hall','watchtower','torture-chamber'],'v',6.417],[['pillory-hall','watchtower','torture-chamber'],['captive-yard','thrall-mess','discipline-yard'],'v',7.769]];
+ [[726,542],['prison']],[['prison'],['captive-market']],[['captive-market'],['broker-s-hall']],[['prison'],['training-pit']],[['training-pit'],['pillory-hall','watchtower','torture-chamber'],'v',6.417],[['pillory-hall','watchtower','torture-chamber'],['captive-yard','thrall-mess','discipline-yard'],'v',7.769]];
 const LABEL=[['morale',26,36],['farmland',1228,40],['industry',1228,905],['prestige',858,290],['quests',392,888],['others',745,900],['thralls',40,650]];
