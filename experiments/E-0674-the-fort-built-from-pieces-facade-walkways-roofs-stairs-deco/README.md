@@ -86,6 +86,10 @@ Two buttons on the same fort and a "Side by side" tab. `page3.html` `RH` is the 
 - The rooms are the 6:3 pictures, enlarged by a ninth and trimmed 5% at each side.
 - Haiku picked 9:5 in two of three reads but contradicted itself on sizes: no evidence either way.
 
+### Round 6 (point 2659): dark borders only
+
+The room style is accepted. "Dark" on the page: Borders only (opens with it), Whole room (round 4's), Off. `cellOf` in `page3.html`: a soft band of about 150 px along the beam and the posts and 75 px on the floor, small dark corners, no dimming of the whole room. Measured by `dark.mjs` as a share of the light with it off: the middle 101 to 103% (was 87 to 89%), the sides 50 to 58%, under the beam 41 to 53%. The stairs' and frame's own shadows stay. The first try had a steeper edge that Haiku read as a picture frame; the smoother one reads as natural shadow.
+
 ## Next
 
 **The fort first, the rooms after (point 2655).** The shape is picked: 6:3, "far better" (point 2657); 9:5 is off the page (`RH` 800 in `page3.html` still draws it). Workers a room: 1, 2 or 5, nothing between; one alone stands on open floor beside the main thing (`cells()` in `build3.py`). Next the fort's pieces are finished at that shape (details by kind, decorations, palisade outside, ivy are still round 1's rougher ones), and only then the 101 tier 1 rooms are drawn big and bold in it (`styles.py wide()` has the words; each room needs its wall colour, two people as the usual crew, and right with one and five). Then the method goes into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.
