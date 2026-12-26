@@ -37,7 +37,7 @@ After D-1199 the designer listed the hold's undesigned systems (D-1103 point 829
     - a building goes only into an open slot;
     - a new floor gets its stairs.
   - **Moving and swapping rooms** is free and instant in any week, and the left slot stays open. The placement rules still apply: Farm and Pasture on the ground floor, the Mine below ground.
-  - **No demolishing.**
+  - **No demolishing.** (Changed: a Dormitory or Prison room can be, D-1103 point 2841; v6 also an empty slot, point 2721.)
 - **Housing, Dormitory and Prison alike:**
   - A slot holds a set number of beds or cells (4, Claude's), and more housing means building another slot.
   - One upgrade raises every slot of that building at once; the tier belongs to the building type.

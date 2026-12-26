@@ -27,8 +27,8 @@ export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.ca
  *  Gate stands from the start in the ground floor's middle and never moves; its tier's Prestige is P.prestige.gate. No Job, Effectiveness,
  *  gold level or T5 upgrade. It is no "first Prestige building" (actions.ts libraryOpen): the rest still wait for a staffed one. */
 export const GATE = 'Gate';
-/** D-1103 point 1635 (the designer, 2026-12-17: "only production should cost prestige."): a purchase costs Prestige only at a gatherer or a
- *  workshop: every other building (the Embassy and the Market too) is built, upgraded and gold-levelled for gold and goods alone. It
+/** D-1103 point 1635 (the designer, 2026-12-17: "only production should cost prestige."): an upgrade costs Prestige only at a gatherer or a
+ *  workshop (never a build: point 2793): every other building (the Embassy and the Market too) is built, upgraded and gold-levelled for gold and goods alone. It
  *  replaces points 1267, 1289, 1447, 1482 and 1634's lists of free buildings. */
 export const costsPrestige = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '');
 /** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */

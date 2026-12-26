@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { playIt } from './play';
 import { P, buildId, buildMenu, buildingTree, choices, newGame, step, treeNodes, type GameState } from '../src/engine';
-import { OPEN_SLOT, applyBaseCommand, freeRooms, housingCap, housingFull, joinBlock, nodeCost, nodeState, slotOf, treeOf } from '../src/engine/base';
+import { OPEN_SLOT, applyBaseCommand, demolishWhy, freeRooms, housingCap, housingFull, joinBlock, nodeCost, nodeState, slotOf, treeOf } from '../src/engine/base';
 import { newTicket } from '../src/engine/roster';
 import type { BaseCommand, GameEvent } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
@@ -116,6 +116,49 @@ describe('housing slots (D-1200)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     expect(Object.keys(s.base.buildings).filter(n => n === 'Dormitory')).toHaveLength(1);
     expect(dorm(s).tier).toBe(2); // one BuildingState for both slots
+  });
+
+  // D-1103 point 2841 (the designer: "make prison and dormitory demolishable if they are not occupied to avoid softlock")
+  it('a Dormitory room is demolished once 4 beds are free: the slot opens, the next room costs the same again, the sleepers move over', () => {
+    const s = rich();
+    run(s, { t: 'build', building: 'Library' });
+    expect(demolishWhy(s, '3,0')).toMatch(/^Only a Dormitory or a Prison/);
+    expect(demolishWhy(s, '0,0')).toBe('The last Dormitory stays');
+    const price = nodeCost('Dormitory', room, 0).gold;
+    run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // 4,0: 3 mercs in 8 beds
+    dorm(s).rooms[7]!.occupant = dorm(s).rooms[0]!.occupant; dorm(s).rooms[0]!.occupant = null; // one sleeps in the second room
+    const gold = s.gold, slept = dorm(s).rooms.flatMap(r => r.occupant ?? []).sort();
+    run(s, { t: 'demolish', at: '0,0' }); // either room of the two
+    expect(slotOf(s, 'Dormitory')).toEqual([{ col: 4, floor: 0 }]);
+    expect(s.base.hold.slots['0,0']).toBe('');
+    expect(dorm(s).rooms).toHaveLength(H.beds);
+    expect(dorm(s).rooms.flatMap(r => r.occupant ?? []).sort()).toEqual(slept);
+    expect(s.gold).toBe(gold); // nothing comes back
+    expect(nodeCost('Dormitory', room, dorm(s).nodes.room ?? 0).gold).toBe(price);
+    run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
+    dorm(s).rooms.filter(r => !r.occupant).slice(0, 2).forEach((r, i) => { r.occupant = `x${i}`; }); // 5 of 8 taken
+    expect(demolishWhy(s, '4,0')).toBe('Needs 4 free beds, 3 free now');
+    expect(step(s, { t: 'demolish', at: '4,0' }).events.some(e => e.t === 'error')).toBe(true);
+  });
+
+  it('an empty Prison is demolished whole and can be built again; one with a thrall, or with captives in its pens, stays', () => {
+    const s = rich();
+    run(s, { t: 'build', building: 'Library' });
+    run(s, { t: 'build', building: 'Prison' });
+    run(s, { t: 'buy', building: 'Prison', node: 't2' });
+    const jail = s.base.buildings.Prison!, at = Object.entries(s.base.hold.slots).find(([, v]) => v === 'Prison')![0];
+    jail.rooms[0]!.occupant = 'x';
+    expect(demolishWhy(s, at)).toBe('Needs 4 free cells, 3 free now');
+    jail.rooms[0]!.occupant = null;
+    s.roster.pens = [{ id: 'c' } as never];
+    expect(demolishWhy(s, at)).toBe('Its pens are needed: 1 captive held, room for 0 left without it');
+    s.roster.pens = [];
+    run(s, { t: 'demolish', at });
+    expect(s.base.buildings.Prison).toBeUndefined();
+    expect(s.base.hold.slots[at]).toBe('');
+    const next = step({ ...s, screen: { name: 'base' } }, choices({ ...s, screen: { name: 'base' } }).find(c => c.id === buildId('Prison'))!.cmd).state;
+    expect(next.base.buildings.Prison).toMatchObject({ tier: 1 });
+    expect(next.base.buildings.Prison!.rooms).toHaveLength(H.beds);
   });
 
   // D-1103 point 925 (the easy squad 1 until 5 manpower is filled): seed 1's auto-player earns at one merc longer and opens the second

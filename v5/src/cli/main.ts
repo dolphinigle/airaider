@@ -49,6 +49,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--comp
        cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)
        cli open <col> <floor>                open a slot in the hold (dig below ground, frame above; gold by floor; columns 1-5, floor 0 the ground)
        cli move <col>,<floor> <col>,<floor>  move a room to an open slot, or swap it with the room there (free; Farm and Pasture ground only, Mine below)
+       cli demolish <col>,<floor>           take down a Dormitory or Prison room (a room's worth of beds free; the slot stays open)
        cli stair <floor> <col>               slide the stair from that floor up to the column (flavour only)
        cli decor <n> <floor> <col> | chest   place or move decoration n on a floor's walkway (ground: columns 0-6, the dirt walk too), or put it in the chest
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile buyall   every missing tile (work wasted this week) · cli tile auto <building> on|off   the Auto planner (once its own Auto tiles is bought) · cli tile key <building> <recipe key> on|off   check a recipe tile for Auto · cli tile floor <building> <good> <n|off> · cli tile prio <building> <good> <1-3>   a good's lower limit and priority (Auto tiles II)
@@ -358,12 +359,13 @@ async function main(): Promise<void> {
       console.log(renderScreen(s, textChoices(s)));
       return;
     }
-    case 'open': case 'move': case 'stair': case 'decor': { // D-1200: the hold (text parity with Build mode): open a slot (the listed ho choice), move or swap a room, slide a stair, place a decoration
+    case 'open': case 'move': case 'demolish': case 'stair': case 'decor': { // D-1200: the hold (text parity with Build mode): open a slot (the listed ho choice), move or swap a room, slide a stair, place a decoration
       if (cmd === 'open' && !Number.isFinite(Number(rest[0]))) { console.log(`! cli open takes a column and a floor (open a slot); a screen opens with cli show ${rest[0] ?? '<screen>'}.`); return; }
       s = load(path);
       const cell = (x?: string): string => { const [c, f] = (x ?? '').split(','); return `${Number(c) - 1},${Number(f)}`; }; // columns 1-5 as shown
       const c: Command = cmd === 'open' ? { t: 'openSlot', col: Number(rest[0]) - 1, floor: Number(rest[1]) }
         : cmd === 'move' ? { t: 'move', from: cell(rest[0]), to: cell(rest[1]) }
+        : cmd === 'demolish' ? { t: 'demolish', at: cell(rest[0]) }
         : cmd === 'decor' ? { t: 'decor', n: Number(rest[0]), at: rest[1] === 'chest' ? null : { floor: Number(rest[1]), x: Number(rest[2]) - 0.5 } }
         : { t: 'stair', floor: Number(rest[0]), x: Number(rest[1]) - 0.5 };
       if (c.t === 'openSlot' && s.phase === 'plan') s = { ...s, screen: { name: 'base' } }; // a listed choice of the Base screen

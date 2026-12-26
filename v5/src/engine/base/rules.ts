@@ -42,8 +42,8 @@ export const prestigeFree = (s: GameState): number => s.base.prestige.held - pre
  *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */
 export const prestigeCovers = (cost: number, free: number): boolean => cost <= 1e-9 || cost <= free + 1e-9;
 
-/** D-1103 point 1635: an entry outside production (bought while it still cost some) holds no Prestige. */
-const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => !costsPrestige(e.building); // point 1635
+/** D-1103 point 1635: an entry outside production (bought while it still cost some) holds no Prestige; point 2793: nor does any build. */
+const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => e.kind === 'research' || !costsPrestige(e.building); // points 1635, 2793
 /** What a shortfall is read against: the Prestige in use (point 1291: nothing dims, so every entry counts alike). */
 export const prestigeDimmable = (s: GameState): number => prestigeInUse(s);
 
@@ -66,6 +66,7 @@ export function entryEffs(entries: GameState['base']['prestige']['entries'], _he
 export function applyEff(s: GameState): void {
   // D-1103 point 612: a week on grace dims nothing (entries at full; a disabled one stays dark)
   const es = s.base.prestige.entries, effs = entryEffs(es, s.base.prestige.grace?.on ? Infinity : s.base.prestige.held);
+  for (const e of es) if (e.kind === 'research') e.cost = 0; // D-1103 point 2793: a build bought while it still cost Prestige gives it back
   es.forEach((e, i) => { e.eff = effs[i]!; });
   for (const b of Object.values(s.base.buildings)) b.eff = es.find(e => e.kind === 'research' && e.building === b.name)?.eff ?? 1;
 }

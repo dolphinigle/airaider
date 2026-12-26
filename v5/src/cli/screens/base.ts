@@ -86,7 +86,7 @@ const keyOf = (s: GameState, b: BuildingState): string => {
 /** D-1200: the hold, one line per floor top-down (columns 1-5): each slot's building, an open room, a slot to open with its price, air
  *  or earth; then the stairs. Text parity with the hold screen and its Build mode (the ho choices, `cli move`, `cli stair`). */
 function holdLines(s: GameState): string[] {
-  const h = s.base.hold, out = ['Hold (columns 1-5; open a slot: its ho choice; cli move <col>,<floor> <col>,<floor> moves or swaps a room, free; where a room stands changes no number):'];
+  const h = s.base.hold, out = ['Hold (columns 1-5; open a slot: its ho choice; cli move <col>,<floor> <col>,<floor> moves or swaps a room, free; cli demolish <col>,<floor> takes down a Dormitory or Prison room with its beds free; where a room stands changes no number):'];
   for (let floor = P.hold.high; floor >= P.hold.low; floor--) {
     const cells = Array.from({ length: P.hold.cols }, (_, col) => {
       const v = h.slots[cellKey({ col, floor })], c = { col, floor };
