@@ -62,8 +62,8 @@ def main():
             if any('{%s}' % u in c['text'] for c in C) and not any(p.get('u') == u or p['t'] == 'bond' for p in w): bad.append(('{%s} is not in the trigger' % u, t, e['n'], e['needs']))
         four.append(dict(id='', src=f"{t}/{e['n']}", kind=e['kind'], cat=e['cat'], row=e['row'], thing=s['thing'], star=e['star'], side=e['side'], needs=e['needs'], when=w, general=e['general'], effect=e['effect'], does=d, cards=[dict(v=c['v'], who=sx[c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C]))
     T = []  # one card each
-    for f in sorted(glob.glob(D + 'o??.jsonl')):
-        t = f[len(D):][:3]; S = {s['n']: s for s in json.load(open(f'{D}{t}-deal.json'))}; T += [(S[e['n']], e, f"{t}/{e['n']}") for e in rd(f)]
+    def moments(fs): return [(S[e['n']], e, f"{t}/{e['n']}") for t in (f[len(D):][:3] for f in fs) for S in [{s['n']: s for s in json.load(open(f'{D}{t}-deal.json'))}] for e in rd(f'{D}{t}.jsonl')]
+    ALL = sorted(glob.glob(D + 'o??.jsonl')); LATE = [f for f in ALL if f[len(D):][:3] > 'o19']; T += moments([f for f in ALL if f not in LATE])  # later tables go last: the ids are places in the list, and the pictures are filed by id
     F5 = {}; [F5.setdefault((e['row'], e['news'] or e['needs']), e) for e in rd('table/p100/five-final.jsonl') if e['kind'] != 'drawn']; SM = {e['title']: e for e in rd('table/p100/small.jsonl')}; order = ['Queue for the Hot Water', 'Our Very First Cheese', 'The Same Watch Again', 'She Told Him First', 'Awake Before Everyone', 'She Ordered the Smith', 'The Sick Ask for Him', 'She Asked for Soup', 'How Long Is a Dragon', 'Hungry Mercs at the Gate', 'The Load Stayed Dry', 'Our Table Was Taken', "The Jarl's Rider Passed By", 'Stacking the Firewood', 'One Onion for Everyone']; A = json.load(open(D + 'approved-things.json')); CAT = {s['row']: (s['kind'], s['cat']) for s, *_ in T}
     for i, a in enumerate(A): e = F5[a['row'], a['words']] if i < 36 else SM[order[i - 36]]; T.append((dict(kind=CAT[a['row']][0], cat=CAT[a['row']][1], row=a['row'], thing=a['thing'], cast=a['cast'] or 'nobody named', star=e['star']), e, f'approved/{i}'))
     from favour import X as FX
@@ -71,7 +71,7 @@ def main():
     for i, e in enumerate(rd('table/p100/favour.jsonl')): T.append((dict(kind='big', cat=r, row=r, thing=f"{FX[e['faction']]['name']} / {e['what']}", cast=e['who'], star=None), {**e, 'effect': ''}, f'favour/{i}'))
     for e in rd('table/p100/five-final.jsonl'):
         if e['row'] == r and e['kind'] != 'drawn': m = 'recruit320' if 'Southern Isles' in e['needs'] + e['text'] else 'recruit80'; T.append((dict(kind='big', cat=r, row=r, thing=('Southern Isles' if m == 'recruit320' else 'Orc Horde') + ' / ' + m, cast='nobody named', star=e['star']), e, f"approved/five-{e['n']}"))
-    T.append((dict(kind='small', cat='The year and the stores', row='The first autumn: how winter works', thing='', cast='nobody named', star=1), SM['Getting Ready for Winter'], 'approved/autumn')); G = collections.OrderedDict()
+    T.append((dict(kind='small', cat='The year and the stores', row='The first autumn: how winter works', thing='', cast='nobody named', star=1), SM['Getting Ready for Winter'], 'approved/autumn')); T += moments(LATE); G = collections.OrderedDict()
     for s, e, src in T: G.setdefault((s['row'], s.get('thing') or ''), []).append((s, e, src))
     for (row, thing), L in G.items():
         s = L[0][0]; st = collections.Counter(x[1].get('star') or x[0]['star'] for x in L if x[1].get('star') or x[0]['star'])

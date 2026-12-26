@@ -13,6 +13,8 @@
 
 The Codex subscription draws the same pictures for no API money, within its limit (reset 2026-12-30 16:20). Measured on the API: 5.45 cents a splash, 6.7 a sheet; about $28 of the designer's $80 is left (a rough count). Tell them the price first.
 
+**Drawn early (D-1103 point 2737):** 12 more Fae splashes, so that the Fae too have one for each archetype: `pick8.py`, drawn into `enemy2-rest/out`. After the designer's OK run `keep.py` and put the counts here right (824 splashes).
+
 ## Steps (run in this folder; `PILOT=pilot-rest` every time)
 
 1. `python3 -B keep.py`: brings `drawn.json` up to date.
