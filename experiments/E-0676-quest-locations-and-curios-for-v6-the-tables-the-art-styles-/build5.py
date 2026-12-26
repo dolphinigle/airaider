@@ -15,11 +15,16 @@ s = s.replace('<main>', '<main>' + sec, 1); s = s.replace('</style>', '.artc td{
 def shot(k, alt, cap): w, h = __import__('PIL.Image').Image.open(f'{H}/raw/round3/art/{k}.webp').size; return f'<figure><button class="pb" aria-label="Enlarge: {alt}"><img src="art/{k}.webp" width="{w}" height="{h}" alt="{alt}" loading="lazy"></button><figcaption>{cap}</figcaption></figure>'
 two = lambda a, b: f'<div class="pair">{a}{b}</div>'
 Rm = lambda n: (lambda v: v if isinstance(v, str) else v[0])(A['R'][n])
-pil = ('<section id="pilot"><div class="w"><h2>Pilot: three pictures from the pirate cove</h2><p>Drawn from the new, short art concepts. The blue sky is only a stand-in: the game paints its own. Press a picture to enlarge it.</p>'
-  + two(shot('cove-r6', 'Tavern in a ship', f'<b>Tavern in a ship.</b> {Rm("Tavern in a ship")}'), shot('cove-r2', 'Ship-scraping beach', f'<b>Ship-scraping beach.</b> {Rm("Ship-scraping beach")}'))
-  + ''.join(f'<h3>{n}</h3>' + two(shot(f'cove-c9-7-{i}a', n + ', before', '<b>Before.</b> ' + A['C'][n][0]), shot(f'cove-c9-7-{i}b', n + ', after', '<b>After.</b> ' + A['C'][n][1])) for i, n in ((1, 'Parrot giving orders'), (2, 'Shark with golden teeth'))) + '</div></section>')
+import sys, json; sys.path.insert(0, H); import pilotlook as PL
+def one(i):   # a picture of the pilot, with its art concept
+    L = PL.LOC[i[:4]]; d = PL.rows(i); where = yaml.safe_load(open(f'{H}/final/{L}.yaml'))['location']
+    if d['rooms']: r = d['rooms'][0]; return 'r', shot(i, r['name'], f"<b>{r['name']}</b>, {where}. {E.escape(r['words'])}")
+    A = runpy.run_path(f'{H}/art/{L}.py')['C']; return 'c', ''.join(f"<h3>{c['name']}, {where}</h3>" + two(shot(f'{i}-{n}a', c['name'] + ', before', '<b>Before.</b> ' + E.escape(A[c['name']][0])), shot(f'{i}-{n}b', c['name'] + ', after', '<b>After.</b> ' + E.escape(A[c['name']][1]))) for n, c in enumerate(d['curios'], 1))
+G = [one(i) for i in json.load(open(H + '/art-table.json'))['pilot']['ids']]; RR = [x for k, x in G if k == 'r']
+pil = ('<section id="pilot"><div class="w"><h2>Pilot: ten pictures</h2><p>From the first 100 art concepts, the hard ones on purpose. The blue sky is only a stand-in: the game paints its own, except where the place has a moon of its own. Press a picture to enlarge it.</p>'
+  + ''.join(two(*(RR[n:n + 2] + [''])[:2]) for n in range(0, len(RR), 2)) + ''.join(x for k, x in G if k == 'c') + '</div></section>')
 s = s.replace('<main>', '<main>' + pil, 1)
-s = re.sub(r'<div class="toc">.*?</div>', '<div class="toc"><a href="#pilot">Pilot: three pictures</a><a href="#art">Art concepts: The pirate cove</a>' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in re.findall(r'<section id="(\w+)"><div class="w"><h2>(.*?)</h2>', s) if i not in ('art', 'pilot')) + '</div>', s, count=1, flags=re.S)
+s = re.sub(r'<div class="toc">.*?</div>', '<div class="toc"><a href="#pilot">Pilot: ten pictures</a><a href="#art">Art concepts: The pirate cove</a>' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in re.findall(r'<section id="(\w+)"><div class="w"><h2>(.*?)</h2>', s) if i not in ('art', 'pilot')) + '</div>', s, count=1, flags=re.S)
 s = re.sub(r'(<h1>.*?</h1><p>).*?</p>', r'\1All 360 locations, each with 12 rooms and 13 curios. The concepts are done; the art concepts are being written.</p>', s, count=1, flags=re.S)
 s = re.sub(r'(name="claude:search" content=").*?"', r'\1The 360 quest locations of a fantasy game, ten for each of 36 enemies, each with a table of 12 rooms and 13 curios. Pick an enemy and a place, or search. The art concepts of one location, the pirate cove, are on top."', s, count=1)
 open(H + '/raw/round3/index.html', 'w').write(s); print(len(s), re.findall(r'<section id="(\w+)">', s), 'pictures:', sorted(set(re.findall(r'src="([^"]+)"', s)))[:12]); print(re.search(r'<div class="toc">.*?</div>', s, re.S)[0])

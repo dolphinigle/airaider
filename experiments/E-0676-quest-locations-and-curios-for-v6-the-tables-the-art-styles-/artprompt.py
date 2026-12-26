@@ -14,10 +14,10 @@ def make(loc, short, want):
         if want and r['name'] not in want: continue
         v = A['R'][r['name']]; v = (v, None) if isinstance(v, str) else v; w, l, sky = v[0], v[1] or 'soft, even daylight', len(v) > 2   # a third part: the sky belongs to the place and is painted
         out[f'{short}-r{i}'] = F.room(dict(r, words=w + (' The whole sky is painted solid.' if sky else ''), light=l), d)
-    for p in [w for w in want if ' + ' in w]:
-        a, b = p.split(' + '); Q = []
-        for n in (a, b): c = d['curios'][cn.index(n)]; x = A['C'][n]; Q.append(dict(c, kind=x[3] if len(x) > 3 else c['kind'], concept=n + '.', words=dict(before=kin(x[0]), after='The same, afterwards. ' + kin(x[1])) | ({'people': '1'} if re.search(r'\b(pirates?|men|man|woman|sailor|lady)\b', x[0]) else {})))
-        out[f'{short}-c{cn.index(a) + 1}-{cn.index(b) + 1}'] = F.sheet(Q)
+    for p in [w for w in want if w not in {r['name'] for r in d['rooms']}]:   # 'A + B' on a square sheet; a trap or barrier alone on a wide one
+        N = p.split(' + '); Q = []
+        for n in N: c = d['curios'][cn.index(n)]; x = A['C'][n]; Q.append(dict(c, kind=x[3] if len(x) > 3 else c['kind'], concept=n + '.', words=dict(before=kin(x[0]), after='The same, afterwards. ' + kin(x[1])) | ({'people': '1'} if re.search(r'\b(pirates?|men|man|woman|sailor|lady)\b', x[0]) else {})))
+        Q[0]['words']['title'] = N[0] + '.'; out[f'{short}-c{cn.index(N[0]) + 1}-{cn.index(N[1]) + 1}' if len(N) > 1 else f'{short}-w{cn.index(N[0]) + 1}'] = F.sheet(Q)
     for k, t in out.items(): open(f'prompts/{k}.txt', 'w').write(t)
     return out
 if __name__ == '__main__':
