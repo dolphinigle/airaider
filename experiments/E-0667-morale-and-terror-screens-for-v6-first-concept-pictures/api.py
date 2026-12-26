@@ -1,13 +1,13 @@
 """E-0647 api2.py for this folder. Draws a jobs file (id, then reference pictures) on the paid API, GPT Image 2.6 Sunburst: High, drafts too (D-1103 points 2350, 2364). python3 api.py jobs.txt [id ..] -> raw/pics/ID.png, usage and $ in raw/cost.json; drawn ones are skipped"""
 import base64, io, json, os, re, sys, threading, time, urllib.error, urllib.request, uuid
 from concurrent.futures import ThreadPoolExecutor
-os.chdir(os.path.dirname(os.path.abspath(__file__))); C = 'raw/cost.json'; lock = threading.Lock(); SIZE = '2048x1152'; Q = 'high'
+os.chdir(os.path.dirname(os.path.abspath(__file__))); C = 'raw/cost.json'; lock = threading.Lock(); SIZE = os.environ.get('SIZE') or sys.exit('Name the size: SIZE=1024x1024 python3 api.py jobs.txt. The lowest that works, proposed to the designer first (D-1103 points 2671, 2673)'); Q = 'high'
 KEY = re.search(r'^OPENAI_API_KEY=(.*)$', open('/mnt/work/airaider/1/.env').read(), re.M)[1].strip().strip('"\'')
 def one(job):
     i, *refs = job
     if os.path.exists(f'raw/pics/{i}.png'): return print(i, 'is drawn')
     b = uuid.uuid4().hex; w = io.BytesIO(); t = time.time()
-    D0 = dict(model='gpt-image-2.6-sunburst', prompt=open(f'prompts/{i}.txt').read(), size='1568x2048' if 'an upright card' in open(f'prompts/{i}.txt').read() else '2048x2048' if '1:1 square' in open(f'prompts/{i}.txt').read() else '1152x2048' if '9:16 portrait' in open(f'prompts/{i}.txt').read() else '2048x1152', quality=Q, background='transparent' if 'fully transparent' in open(f'prompts/{i}.txt').read() else 'opaque', output_format='png', n='1')
+    D0 = dict(model='gpt-image-2.6-sunburst', prompt=open(f'prompts/{i}.txt').read(), size=SIZE, quality=Q, background='transparent' if 'fully transparent' in open(f'prompts/{i}.txt').read() else 'opaque', output_format='png', n='1')
     for k, v in D0.items(): w.write(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
     for n, r in enumerate(refs): w.write(f'--{b}\r\nContent-Disposition: form-data; name="image[]"; filename="image{n + 1}.{r[-3:]}"\r\nContent-Type: image/{"jpeg" if r.endswith("jpg") else "png"}\r\n\r\n'.encode() + open(r, 'rb').read() + b'\r\n')
     w.write(f'--{b}--\r\n'.encode())

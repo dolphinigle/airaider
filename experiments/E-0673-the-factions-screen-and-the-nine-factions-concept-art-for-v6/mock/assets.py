@@ -4,7 +4,7 @@ import numpy as np
 from scipy import ndimage as nd
 from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); IC = '../E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/'; W = json.load(open(IC + 'where.json')); ART = {}
-FR = glob.glob('../E-0675-*')[0] + '/'; sys.path.insert(0, FR + 'mock'); from parts import cards, strips, woodcut, tiers, clean, pennants
+FR = glob.glob('../E-0675-*')[0] + '/'; sys.path.insert(0, FR + 'mock'); from parts import cards, strips, woodcut, tiers, clean, pennants; from bar import bar
 def put(k, im, q=86): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_quality=85, method=4); ART[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 def icon(k, name, z=128, rim=''): put(k, Image.open(f'{IC}raw/cut/{W[name]}{rim}.webp').convert('RGBA').resize((z, z), Image.LANCZOS))
 F = json.load(open('raw/factions.json')); SH = dict(jarldom='Jarldom', kingdom='Kingdom', empire='Empire', isles='Isles', tribes='Tribes', bazaar='Bazaar', woods='Woods', throne='Throne', horde='Horde')
@@ -27,7 +27,7 @@ for k in ['embassy'] + [f['id'] for f in F]:
     if os.path.exists(p): im = Image.open(p).convert('RGB'); im.thumbnail((1600, 1600)); put('h-' + k, im, 84)
     else: print('not drawn', p)
 cards(put, IC + 'raw/paper/'); css = open(glob.glob('../E-0669-*')[0] + '/mock/play/paper-ground.css').read(); g = Image.open(io.BytesIO(base64.b64decode(re.search(r'--ground:url\(data:image/\w+;base64,([^)]+)\)', css)[1]))).convert('RGB'); put('page', g.crop((1150, 0, 1920, 1080)), 92)
-clean(put, g, 'sheet', 1156, 234, 0, 846); put('bar-1', Image.open('raw/look/s-bar-e.png'), 95); PEN = pennants(put, 'raw/pics/pen-closed.png', 'raw/pics/pen-open.png', [f['id'] for f in F], dyes=dict(jarldom=((158, 199, 220), (28, 52, 82)), woods=((150, 190, 98), (30, 62, 26)), horde=((30, 74, 44), (232, 214, 170))))
+clean(put, g, 'sheet', 1156, 234, 0, 846); BARJS = bar(put, icon); PEN = pennants(put, 'raw/pics/pen-closed.png', 'raw/pics/pen-open.png', [f['id'] for f in F], dyes=dict(jarldom=((158, 199, 220), (28, 52, 82)), woods=((150, 190, 98), (30, 62, 26)), horde=((30, 74, 44), (232, 214, 170))))
 put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
 if os.path.exists('raw/pics/st-embassy.png'): strips(put, 'raw/pics/st-embassy.png')
 if os.path.exists('raw/pics/wc-embassy.png'): woodcut(put, 'raw/pics/wc-embassy.png')
@@ -35,6 +35,6 @@ if os.path.exists('raw/pics/tu-embassy-1.png'): tiers(put, 'raw/pics/tu-embassy-
 V = '../../v5/public/img/units/'; U = json.load(open('../E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/mock/units.json'))
 for u in ('corvin', 'nahir', 'sefa'): put('u-' + u, Image.open(f"{V}{U[u]['pic']}-face.webp").convert('RGBA').resize((420, 420), Image.LANCZOS)); print(u, U[u])
 D = [dict(id=f['id'], n=f['name'], home=f['home'], sk=f['skills'], goods=goods[f['id']], lean=f['lean'], t5=f['t5'], c=f['colors']['main']) for f in F]
-open('mock/play/art.js', 'w').write('window.ART=' + json.dumps(ART) + ';window.PEN=' + json.dumps(PEN) + ';window.FAC=' + json.dumps(D, ensure_ascii=False) + ';\n')
+open('mock/play/art.js', 'w').write('window.ART=' + json.dumps(ART) + ';window.PEN=' + json.dumps(PEN) + ';window.FAC=' + json.dumps(D, ensure_ascii=False) + BARJS)
 for f in ('sans.woff2', 'spectral.woff2'): shutil.copy('../E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/mock/play/' + f, 'mock/play/')
 print(len(ART), 'pictures', os.path.getsize('mock/play/art.js') // 1024, 'KB')

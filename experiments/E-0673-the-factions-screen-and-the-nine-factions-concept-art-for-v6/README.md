@@ -73,6 +73,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 9 (point 2670):** `join3.py` cuts `bar-e` into its 13 single things and sets them a fifth larger with even gaps (34 px inside a group, 69 between, a thin line there); bar 2 is dropped (its picture is under "Earlier"). No Auto. The pressed pennant unfurls (CSS `unf`, about half a second, then its words). The Jarldom, Woods and Horde pennants are dyed by code (E-0675 `parts.py` `dye`, colours in `mock/assets.py`), the Throne's is as drawn. The designer: everything but the bar looks good; the bar waits.
 
+**Round 10 (point 2675):** the bar is no longer a picture. E-0675 `mock/bar.py` sets it as text and the accepted icons on the blank drawn paper (`join3.py` -> `bar-paper`, and the drawn shield, End Week and gear), one bar for the Embassy, the farm and the smithy, each thing named on hover. Gold has no change; mercs, thralls, captives and Control against Defiance are on it. Waiting for the designer.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
