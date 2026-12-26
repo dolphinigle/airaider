@@ -68,6 +68,16 @@ Ask of every column: **would every row have a natural answer?** Tried and droppe
 - **Never demand that everything is unique.** v5's newest 130 places were checked only for being different, never for making sense ("The red frost lien"), and code joined prefix, thing and material into more than half of their curios ("Shieldrealm cobbler rash wheel").
 - **Then read across all groups:** each enemy faction looked fine alone, and 10% of the enemies stood in two (E-0654).
 
+## Every classic is there
+
+**A check on every content table (point 2747: "check that every rpg-ey thing is included").** A player expects the classics: the spider caves and the haunted castle among the places, the throne room and the wine cellar among the rooms, the mimic and the sword in the stone among the curios. A table can be varied and sensible and still lack them, for each writer thinks that another has them.
+
+1. **Before writing, list the classics** of that kind, from fantasy games, films and fairy tales, in a file beside the table; a fresh reader adds what is missing.
+2. **Give each one to the rows it suits,** one to three of them, so that every writer knows which are theirs. A common one (a treasure chest) may come often, each time as a different one.
+3. **After writing, go through the list again:** code finds a classic that no row has, a reader checks that the row really is that classic. Write in what is missing.
+
+Done so for the 360 locations (E-0676 `classics.txt`) and for their rooms and curios (`classics-rooms.txt`, `classics-curios.txt`).
+
 ## Names
 
 Common words; no metaphors, made-up or rare words, no formula word on most of them ("all is just too much", pt 2419). Read each name without its description, by eye: an AI reader is too kind and once passed the poetic names too.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""E-0676: the FINAL rooms and curios of a location, one file each in final/*.yaml (what v6 reads). `python3 final.py` checks every file by the settled rules and writes final/<name>.json."""
+"""E-0676: the FINAL rooms and curios of a location, one file each in final/*.yaml (what v6 reads). `python3 final.py [file ..]` (none: all) checks each file by the settled rules and writes final/<name>.json. A location that is not drawn yet has no `code`, `picture` and `words`."""
 import yaml, os, glob, itertools, json, collections, re, sys
 import concepts as C
 GROUPS = {'prize': C.KEYS[:7], 'other': C.KEYS[7:]}
@@ -24,6 +24,16 @@ def check(d):
         for s, how, pose in q['skills']:
             if s not in SKILLS or pose not in C.POSES or q['kind'] not in C.POSES[pose] or q['kind'] not in C.ONLY.get(s, (q['kind'],)): bad.append(f"{q['name']}: {s} ({pose})")
         if len(q['concept'].split()) > 30: bad.append(f"{q['name']}: long concept")
+    for x in R + Q:
+        if len(x['name'].split()) > 5: bad.append(f"{x['name']}: long name")
+        if x.get('classic') and not isinstance(x['classic'], str): bad.append(f"{x['name']}: classic is one text")
+    for r in R:
+        if set(r) - {'words', 'light', 'picture', 'tall', 'classic'} != {'name', 'concept', 'ground', 'cover', 'holds'} or r['cover'] not in ('outdoors', 'half covered', 'indoors') or sorted(r['holds']) not in (['curio', 'fight'], ['boss', 'fight'], ['curio']): bad.append(f"{r['name']}: fields, cover or holds")
+        if len(r['concept'].split()) > 32: bad.append(f"{r['name']}: long concept")
+    for q in Q:
+        if set(q) - {'words', 'picture', 'classic'} != {'name', 'concept', 'kind', 'skills', 'holds', 'rooms', 'after'} or not 1 <= len(q['skills']) <= 3 or len(q['after'].split()) > 32: bad.append(f"{q['name']}: fields, skills or a long after")
+    sk = collections.Counter(s for q in Q for s, *_ in q['skills'])
+    if len(sk) < 17 or max(sk.values()) > 3: bad.append(f'skills: {len(sk)} different (17 or more), none over 3: {[k for k, v in sk.items() if v > 3]}')
     at = collections.Counter(r for q in Q for r in q['rooms']); bad += [f"{r['name']}: {at[r['name']]} curios" for r in R if 'curio' in r['holds'] and at[r['name']] < 2]
     pr = [q for q in Q if set(q['holds']) & set(GROUPS['prize'])]; ot = [q for q in Q if set(q['holds']) & set(GROUPS['other'])]
     bad += [f"no room for {[q['name'] for q in (p, *o)]}" for p in pr for o in itertools.combinations(ot, 2) if p not in o and not seats([p, *o], R, 2)]
@@ -46,16 +56,17 @@ def sheet(Q):   # one curio side by side, or two on a square sheet; each before 
      f"Style: {S['rendering']}" + (f"\nPeople: {S['proportions']}" if who else ''), 'No text, letters or numbers anywhere.', 'Background: fully transparent, with no ground and no shadow under the props.'])
 def prompts(d):
     by = collections.defaultdict(list)
-    for q in d['curios']: by[re.sub(r'(-c\d+)-\d$', r'\1', q['picture'])].append(q)
-    out = {r['picture']: room(r, d) for r in d['rooms'] if 'words' in r} | {k: sheet(Q) for k, Q in by.items() if all('words' in q for q in Q) and not ('-c' in k and len(Q) == 1)}   # one curio left on a sheet of two: it is drawn, its prompt stays
+    for q in d['curios']: by[re.sub(r'(-c\d+)-\d$', r'\1', q.get('picture', ''))].append(q)
+    out = {r['picture']: room(r, d) for r in d['rooms'] if 'words' in r} | {k: sheet(Q) for k, Q in by.items() if k and all('words' in q for q in Q) and not ('-c' in k and len(Q) == 1)}   # one curio left on a sheet of two: it is drawn, its prompt stays
     for k, v in out.items(): open(f'prompts/{k}.txt', 'w').write(v)
     return sorted(out)
 if __name__ == '__main__':
     n = 0; HT = json.load(open('final/heights.json'))
-    for f in sorted(glob.glob('final/*.yaml')):
+    for f in sys.argv[1:] or sorted(glob.glob('final/*.yaml')):
         d = load(f); n += len(check(d))
         for q in d['curios']:   # its height in mercs, and where its effects start and its skills land (points.py), both from Haiku
+            if 'picture' not in q: continue
             p = f"raw/cuts/{q['picture'] if '-c' in q['picture'] else q['picture'] + '-1'}a.points.json"; q['height'] = HT.get(q['picture'])
             if os.path.exists(p): j = json.load(open(p)); q['sources'], q['hits'] = j['sources'], j['hits']
-        json.dump(d, open(f[:-4] + 'json', 'w'), ensure_ascii=False, indent=1); print('  prompts', prompts(d))
+        json.dump(d, open(f[:-4] + 'json', 'w'), ensure_ascii=False, indent=1); P = prompts(d); P and print('  prompts', P)
     sys.exit(bool(n))
