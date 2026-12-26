@@ -153,7 +153,7 @@
   },
   {
    "name": "Secret bottle rack",
-   "concept": "A tall rack of dusty wine bottles standing a little open like a door, with a small locked box behind it.",
+   "concept": "A tall cabinet whose door is a rack of dusty wine bottles, standing a little open, with a small locked box inside.",
    "kind": "thing",
    "skills": [
     [
@@ -163,7 +163,7 @@
     ],
     [
      "Survival",
-     "feels the draught and finds the hidden handle",
+     "follows the fresh fingerprints in the dust to the hidden handle",
      "Work"
     ]
    ],
@@ -171,10 +171,10 @@
     "loot box"
    ],
    "rooms": [
-    "Bottle vault",
-    "Wine press room"
+    "Wine press room",
+    "Barrel maker's workshop"
    ],
-   "after": "The rack stands wide open like a door, and the space behind it is empty."
+   "after": "The rack of bottles stands wide open like a door, and the cabinet behind it is empty."
   },
   {
    "name": "Walled-in man",
@@ -234,7 +234,7 @@
    "skills": [
     [
      "Nature",
-     "cuts the ripe ones and leaves the bad ones",
+     "cuts them close to the root, so that they stay fresh",
      "Work"
     ],
     [
@@ -272,8 +272,8 @@
     "goods"
    ],
    "rooms": [
-    "Great wine cellar",
-    "Wine press room"
+    "Wine press room",
+    "Cellar steps"
    ],
    "after": "The jugs are gone, and the last red drop hangs from the open tap.",
    "classic": "wine barrel"
@@ -350,7 +350,7 @@
    ],
    "rooms": [
     "Blood kitchen",
-    "Barrel maker's workshop"
+    "Great wine cellar"
    ],
    "after": "The soup has turned green and bubbles, and thick green steam rises from it."
   },
@@ -436,7 +436,7 @@
    "skills": [
     [
      "Smithing",
-     "knocks the hinges off with a hammer",
+     "knocks the lock off with a hammer",
      "Work"
     ],
     [

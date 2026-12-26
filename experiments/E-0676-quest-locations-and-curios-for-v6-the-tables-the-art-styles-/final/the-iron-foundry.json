@@ -273,7 +273,7 @@
    ],
    "rooms": [
     "Red ore cave mouth",
-    "Ore cart tunnel"
+    "Boiler room"
    ],
    "after": "The cart is empty, with only black dust at its bottom.",
    "classic": "coal cart"
@@ -355,7 +355,7 @@
    "classic": "field forge with an anvil"
   },
   {
-   "name": "Cracking iron mould",
+   "name": "Cracking stone mould",
    "concept": "A closed stone mould in iron bands, white-hot light shining through its cracks, about to burst.",
    "kind": "thing",
    "skills": [
@@ -366,7 +366,7 @@
     ],
     [
      "Crafting",
-     "opens the valve at the bottom and lets cold water run in",
+     "opens the tap at the bottom and lets the hot iron run out",
      "Work"
     ]
    ],
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Boiler room",
+    "Ledge of iron pots",
     "Steaming quench pool"
    ],
    "after": "The mould stands dark and quiet, with a little steam and no light in its cracks."

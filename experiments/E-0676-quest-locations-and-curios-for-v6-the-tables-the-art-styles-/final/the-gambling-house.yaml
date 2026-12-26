@@ -171,8 +171,8 @@ curios:
   concept: A card dealer made of brass behind a small table, flinging sharp steel cards out of its sleeves.
   kind: thing
   skills:
-  - [Ranged, shoots a bolt right between its gears, Attack]
-  - [Melee, knocks the cards aside and strikes off its hand, Attack]
+  - [Ranged, shoots a bolt right between the gears in its neck, Attack]
+  - [Melee, knocks the cards aside and strikes it hard on the neck, Attack]
   holds: ["danger: one injury"]
   rooms: ["Cheaters' cellar", Private card room, Dice hall]
   after: The brass dealer hangs over its table with a smoking neck, among scattered steel cards.

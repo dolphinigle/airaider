@@ -117,7 +117,7 @@ curios:
   - [Artistry, picks out the rolls with the prettiest flower patterns, Work]
   - [Nature, "waters the rolls, so that they stay green on the way", Work]
   holds: [goods]
-  rooms: [Long branch hall, Kitchen in the roots]
+  rooms: [Long branch hall, Living palace gate]
   after: The wooden barrow is empty except for a few crumbs of earth.
 - name: Magic bow
   concept: A white bow glowing like the moon, held fast by two wooden hands that grow out of a tree stump.
@@ -136,7 +136,7 @@ curios:
   - [Cooking, seasons the soup and fills a bowl for everyone, "Work, then all Rest"]
   - [Doctor, adds strengthening herbs and fills a bowl for everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Leaf dress room, Long branch hall]
+  rooms: [Kitchen in the roots, Long branch hall]
   after: The cabbage bowl is scraped clean, and the small bowls are empty.
 - name: Drinking palace root
   concept: A thick living root of the palace with its end in a big silver tub, drinking the water in long gulps.
@@ -145,7 +145,7 @@ curios:
   - [Alchemy, "stirs a sleeping potion into the water, so that the palace will not help the wardens", Work]
   - [Cooking, "pours strong wine into the water, so that the palace will not help the wardens", Work]
   holds: [next fight easier]
-  rooms: [Root cells, Green leaf gallery]
+  rooms: [Root cells, Kitchen in the roots]
   after: The tub is empty, and the root lies curled up beside it, fast asleep.
 - name: Tree of knife leaves
   concept: A small tree with leaves of thin sharp steel, rattling and ready to throw them at whoever comes near.

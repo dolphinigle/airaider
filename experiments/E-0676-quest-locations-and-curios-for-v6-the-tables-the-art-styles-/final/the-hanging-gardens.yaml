@@ -108,7 +108,7 @@ curios:
   - [Cooking, melts it slowly over a small fire and pours it into jars, Work]
   - [Mining, breaks it out in big golden lumps with a pickaxe, Work]
   holds: [material]
-  rooms: ["Beekeeper's garden", Cellar under the roots]
+  rooms: ["Beekeeper's garden", Flower market]
   after: The cracked old jar is empty, with only a few golden crumbs at its bottom.
 - name: Cart of lemon trees
   concept: A flat cart with six small lemon trees in clay pots, heavy with yellow lemons.

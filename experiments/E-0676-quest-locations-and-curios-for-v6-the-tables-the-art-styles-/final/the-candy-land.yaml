@@ -109,7 +109,7 @@ curios:
   - [Tailoring, winds the shining threads onto spools, Work]
   - [Crafting, builds a hand reel and winds the threads up, Work]
   holds: [material]
-  rooms: [Candy floss meadow, Ice cream mountains]
+  rooms: [Valley of sweets, Ice cream mountains]
   after: Only the bare brown twigs of the bush are left.
 - name: Gingerbread shopkeeper
   concept: A cheerful gingerbread woman with icing curls, standing behind a small counter full of jars of coloured sweets.
@@ -174,7 +174,7 @@ curios:
   - [Animal Handling, tickles its belly until it sits down giggling, Work]
   - [Melee, boxes its belly until it wobbles too much to stand, Attack]
   holds: ["danger: one injury"]
-  rooms: [Lollipop forest, Ice cream mountains]
+  rooms: [Lollipop forest, Candy floss meadow]
   after: It sits on its bottom with its paws in its lap, still wobbling a little.
 - name: Candy cane gate
   concept: A high gate of thick red and white candy canes that have grown together, blocking the way.

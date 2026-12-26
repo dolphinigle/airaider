@@ -1,0 +1,460 @@
+{
+ "location": "The moonlit forest",
+ "enemy": "Wolfkin Tribes",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Edge of the night",
+   "concept": "A wall of black trees where the day ends, with a giant pale moon rising right behind their tops.",
+   "ground": "Short dewy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Road of black stripes",
+   "concept": "A white forest road in bright moonlight, the shadows of the trees lying across it like black stripes.",
+   "ground": "Pale hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moon-scraped treetops",
+   "concept": "A hill of old trees, their tops broken and shining like silver where the passing moon has scraped along them.",
+   "ground": "Moss and silver splinters",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moon-facing flowers",
+   "concept": "A round glade full of white flowers as big as plates, all turned towards the huge moon behind the trees.",
+   "ground": "Soft dark moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stream of moonlight",
+   "concept": "A stream between black roots that carries no water, only slow white shining light.",
+   "ground": "A flat black bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trees like wolves",
+   "concept": "A row of dark trees grown in the shape of sitting wolves, their noses raised to the giant moon.",
+   "ground": "Dry black leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scratched cottage",
+   "concept": "A lonely cottage with iron bars on its windows, and deep claw marks all over its door and shutters.",
+   "ground": "Bare trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Werewolf's bedroom",
+   "concept": "A small wooden room with a broken bed, torn curtains and scratched walls, the huge moon filling its whole window.",
+   "ground": "Scratched floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moonbeam root hall",
+   "concept": "A wide hall under the roots of a giant tree, with moonbeams standing in it like white pillars.",
+   "ground": "Soft black earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ledge over the fog",
+   "concept": "A ledge above a valley full of white fog, only the black tips of fir trees sticking out of it under the moon.",
+   "ground": "Flat cold rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silver wolf statue",
+   "concept": "A silver statue of a leaping wolf as big as a ship, in a round clearing, the giant moon shining between its jaws.",
+   "ground": "Short frosty grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Foot of the moon",
+   "concept": "A hilltop where the moon itself rests in the treetops, as big as a castle, a long wooden ladder leaning against it.",
+   "ground": "White shining grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Fox with three cups",
+   "concept": "A white fox in a red waistcoat behind a small table with three cups and a heap of gold, asking where the pea is.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "knows the trick and pulls the pea out of its sleeve",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "bets that there is no pea at all, and is right",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Edge of the night",
+    "Road of black stripes"
+   ],
+   "after": "The fox scratches its head behind three cups lying on their sides, and the gold is gone."
+  },
+  {
+   "name": "Floating box",
+   "concept": "A small locked box floating above a tree stump, pulled up by the moon and held only by a few silver threads.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps up, hugs it and comes down with it",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes it heavy again with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Moon-scraped treetops",
+    "Ledge over the fog"
+   ],
+   "after": "The silver threads hang down loosely from the stump, and the box is gone."
+  },
+  {
+   "name": "Guard waiting for sunrise",
+   "concept": "A yawning orc man in a night watchman's cloak, leaning on his long spear, for his watch ends only when the sun comes up.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "relieves him of his watch in a captain's voice",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him a job in a land where the sun comes up every day",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Edge of the night",
+    "Scratched cottage"
+   ],
+   "after": "He stands up straight with a happy grin, the spear over his shoulder and a bundle on its end."
+  },
+  {
+   "name": "Werewolf trophy hunter",
+   "concept": "A vain man in a white hunting suit, sitting beside a big round trophy board with a hole in it, meant for a werewolf's head.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "howls behind him like a werewolf, and he gives up at once",
+     "Angry"
+    ],
+    [
+     "Survival",
+     "lays false wolf tracks that lead him into a rope snare",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Road of black stripes",
+    "Werewolf's bedroom"
+   ],
+   "after": "He kneels with roped hands and a very sour face, his own head sticking out of the hole in the trophy board.",
+   "classic": "big-game hunter"
+  },
+  {
+   "name": "Piece of the moon",
+   "concept": "A white shining piece of the moon, as big as a barrel, stuck in the splintered top of a broken tree trunk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips it out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "splits the wood with an axe, and it falls out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Moon-scraped treetops",
+    "Moon-facing flowers"
+   ],
+   "after": "The broken trunk is dark, with a wide gap in its top."
+  },
+  {
+   "name": "Clothes left by werewolves",
+   "concept": "A long bench with neat piles of folded clothes, hats and shoes, left here by people who are wolves tonight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks out the finest pieces and rolls them up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that this night never ends, so nobody will miss them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Scratched cottage",
+    "Trees like wolves",
+    "Werewolf's bedroom"
+   ],
+   "after": "Only one striped sock is left on the bench."
+  },
+  {
+   "name": "Flower with a pearl",
+   "concept": "A closed white flower as tall as a person, a big pearl shining through its petals like a small moon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "strokes its stem in the right place until it opens",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "plays it a night song until it opens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Stream of moonlight",
+    "Moonbeam root hall"
+   ],
+   "after": "The flower stands wide open, and there is nothing in it."
+  },
+  {
+   "name": "Moon bowl on wolves",
+   "concept": "A wide stone bowl on the backs of three stone wolves, filled with moon water that shines as white as milk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "gives thanks to the moon, and everyone drinks and is healed",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "mixes the strong water with dew, and everyone drinks and is healed",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Moon-facing flowers",
+    "Moonbeam root hall"
+   ],
+   "after": "The stone bowl is dry and dark.",
+   "classic": "moon water bowl"
+  },
+  {
+   "name": "Ghost light under glass",
+   "concept": "A big closed glass jar on a tree stump, with a cheeky blue ghost light pressing its face against the glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "sets it free, and it flies ahead to blind the enemies",
+     "Work"
+    ],
+    [
+     "Magic",
+     "opens the jar with a spell and sends it ahead to blind the enemies",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Edge of the night",
+    "Stream of moonlight"
+   ],
+   "after": "The jar stands open on the stump, empty and dark.",
+   "classic": "ghost light in a jar"
+  },
+  {
+   "name": "Stump with wolf shadows",
+   "concept": "An old tree stump whose shadow stands up in the shape of three black snarling wolves with white eyes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "drives the wolves away with a holy light",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "burns a powder so bright that no shadow can stand",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Trees like wolves",
+    "Road of black stripes"
+   ],
+   "after": "The stump stands there alone, with one small plain shadow."
+  },
+  {
+   "name": "Owl with lamp eyes",
+   "concept": "A big grey owl on a wooden post, its round eyes shining like two lamps to show everybody where the squad is.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "sews it a woollen cap and pulls it down over its eyes",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "scratches its neck until it lets a cap be pulled over its eyes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Ledge over the fog",
+    "Moon-facing flowers"
+   ],
+   "after": "It sits on its post in the dark, a woollen cap pulled down over both its eyes."
+  },
+  {
+   "name": "Werewolf in torn suit",
+   "concept": "A huge werewolf in the rags of a fine suit, baring his teeth and tearing at the chains between two stone posts.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "pulls a dark cloud over his head, and without the moon he turns back",
+     "Attack"
+    ],
+    [
+     "Doctor",
+     "gives him bitter drops, and he turns back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Werewolf's bedroom",
+    "Moon-scraped treetops"
+   ],
+   "after": "A friendly, embarrassed man in rags sits between the two posts and waves, the chains lying loose around him.",
+   "classic": "chained werewolf"
+  },
+  {
+   "name": "Curtain of darkness",
+   "concept": "A curtain of thick darkness hanging between two white trees, so black that not even the moon shines through it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds its hem and ties it back with a cord",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "draws it aside like the curtain of a theatre and ties it back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Edge of the night",
+    "Stream of moonlight",
+    "Moonbeam root hall"
+   ],
+   "after": "The darkness is tied back to both trees like an open curtain, and the way between them is free."
+  }
+ ]
+}

@@ -96,7 +96,7 @@
   {
    "name": "Hangman's cottage",
    "concept": "A cosy little cottage with flowered curtains, coils of rope on every shelf and a knitted cover over an axe.",
-   "ground": "A round knitted rug",
+   "ground": "Scrubbed wooden boards",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -105,7 +105,7 @@
   },
   {
    "name": "Gallows hill",
-   "concept": "A bare hill under a huge dead tree, with old ropes swinging from every branch and a pale moon as big as a house behind it.",
+   "concept": "A bare hill under a colossal dead tree, with old ropes swinging from every one of its hundred branches.",
    "ground": "Bare hilltop earth",
    "cover": "outdoors",
    "holds": [
@@ -281,8 +281,8 @@
    "after": "The boulder has a deep dark hole where the hoofprint was."
   },
   {
-   "name": "Crib of golden corn",
-   "concept": "A little wooden crib on stilts, filled to its roof with fat yellow cobs of corn.",
+   "name": "Corn store on stilts",
+   "concept": "A little wooden corn store on stilts, filled to its roof with fat yellow cobs of corn.",
    "kind": "thing",
    "skills": [
     [
@@ -303,7 +303,7 @@
     "Scarecrow field",
     "Dusty inn yard"
    ],
-   "after": "The little crib is empty, and a few loose yellow kernels lie under it."
+   "after": "The little store is empty, and a few loose yellow kernels lie under it."
   },
   {
    "name": "Devil's golden fiddle",

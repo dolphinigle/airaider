@@ -1,0 +1,186 @@
+location: The white castle
+enemy: Western Kingdom
+land: Stronghold
+rooms:
+- name: Castle moat
+  concept: A wide blue moat below high white walls, with a lowered drawbridge and golden lions on the gate towers.
+  ground: A trimmed grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: White courtyard
+  concept: A bright courtyard of white stone between slender towers with pointed blue roofs.
+  ground: White paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Castle rose garden
+  concept: A walled garden with arches of red and white roses, and round bushes clipped into the shape of crowns.
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+  classic: rose garden
+- name: Royal kitchen
+  concept: An enormous vaulted kitchen with six hearths, walls of copper moulds and a half-iced cake as high as a tower.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Blue carpet stairs
+  concept: A grand white staircase with a blue carpet, parting to both sides below a giant painting of the King.
+  ground: Polished white marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Royal wardrobe
+  concept: A long, high room with rails of velvet gowns and fur cloaks, and shelves of red shoes up to its ceiling.
+  ground: Thick cream carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Court mages' study
+  concept: A round tower room hung with dark blue velvet, with brass instruments and big jars of small, flashing storm clouds.
+  ground: Dark starry carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Castle battlements
+  concept: The top of a high white wall, with battlements, blue flags and pointed roofs above far green fields.
+  ground: Broad white stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: King's breakfast room
+  concept: A sunny yellow room with tall windows and a table long enough for fifty, with one single chair.
+  ground: Shiny golden parquet
+  cover: indoors
+  holds: [fight, curio]
+- name: Guards' ready room
+  concept: A plain white vaulted room with straight rows of halberds, blue coats on hooks and perfectly made bunk beds.
+  ground: Scrubbed stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Round table hall
+  concept: A round hall under a high dome, with a gigantic round oak table, tall chairs and a knight's flag over each.
+  ground: Ring of white marble
+  cover: indoors
+  holds: [fight, boss]
+  classic: round table hall
+- name: White throne room
+  concept: A shining white hall with blue banners, coloured windows and a golden throne at the top of many steps.
+  ground: A wide blue carpet
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Sleeping treasurer
+  concept: An old treasurer in black velvet, fast asleep at a small table, his cheek on neat stacks of gold coins.
+  kind: person
+  skills:
+  - [Roguery, slides the coins into a sack without one clink, Walk]
+  - [Artistry, hums a lullaby while the coins slide into a sack, Work]
+  holds: [gold]
+  rooms: ["King's breakfast room", Royal kitchen]
+  after: He sleeps on with a smile, his cheek on the bare table.
+- name: Stone lion with box
+  concept: A white stone lion sitting upright, one heavy paw resting on a small iron box.
+  kind: thing
+  skills:
+  - [Magic, "brings the lion to life for a moment, and it gives its paw", Attack]
+  - [Athletics, tips the heavy lion back and kicks the box out, Work]
+  holds: [loot box]
+  rooms: [White courtyard, Castle moat, Blue carpet stairs]
+  after: The lion's paw rests on the bare ground, and the box is gone.
+- name: Princess with straw knight
+  concept: A princess in a blue ball gown and a knight's helmet, beating a straw knight with a fire poker.
+  kind: person
+  skills:
+  - [Melee, gives her a real sword and shows her how to hold it, Work]
+  - [Leadership, gives her a real sword and a place in the company, Talk]
+  holds: [recruit]
+  rooms: [Castle rose garden, Castle battlements, "Guards' ready room"]
+  after: She laughs with a real sword raised high, and the straw knight has lost its head.
+  classic: princess who wants to fight
+- name: Evil royal adviser
+  concept: A cold woman in black velvet at a small desk, stamping the King's golden seal on one false order after another.
+  kind: person
+  skills:
+  - [Roguery, "slips an order for her own arrest under the seal, and she stamps it", Work]
+  - [Intimidation, "roars out her crimes for the whole castle to hear, and she gives up", Angry]
+  holds: [captive]
+  rooms: ["Court mages' study", "King's breakfast room"]
+  after: She sits at her desk with a sour face, tied to her chair with red ribbon, with a big wax seal on the knot.
+  classic: evil royal adviser
+- name: Velvet rose tree
+  concept: A little rose tree in a white pot, all its big blue roses made of soft, living velvet.
+  kind: thing
+  skills:
+  - [Tailoring, snips the velvet roses off with fine scissors, Work]
+  - [Nature, cuts each rose just above the right leaf, Work]
+  holds: [material]
+  rooms: ["Court mages' study", White courtyard]
+  after: The little tree has only its green leaves left.
+- name: Rack of feathered hats
+  concept: A tall rack with a dozen courtiers' velvet hats, each with a longer feather than the one below.
+  kind: thing
+  skills:
+  - [Tailoring, "packs each hat in soft paper, so that no feather bends", Work]
+  - [Artistry, knows the fashion and picks out the finest hats, Work]
+  holds: [goods]
+  rooms: [Blue carpet stairs, "King's breakfast room"]
+  after: The rack is bare, with one long feather lying at its foot.
+- name: Duchess under necklaces
+  concept: A duchess on a chair, bent nearly double under the weight of twenty thick gold and pearl necklaces.
+  kind: person
+  skills:
+  - [Doctor, orders her to take the weight off her poor neck at once, Talk]
+  - [Negotiation, swaps the heavy necklaces for one light silk scarf, Talk]
+  holds: [valuable item]
+  rooms: [Royal wardrobe, Blue carpet stairs]
+  after: She sits up straight with a happy sigh, wearing nothing but a light silk scarf around her neck.
+- name: Rose petal bath
+  concept: A white marble bathtub on golden feet, full of steaming water and red rose petals.
+  kind: thing
+  skills:
+  - [Nature, stirs in healing herbs from the garden and lets everyone bathe, "Work, then all Rest"]
+  - [Alchemy, adds a few drops of healing rose oil and lets everyone bathe, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Royal wardrobe, Castle rose garden]
+  after: The tub is empty, with a few wet petals stuck to its edge.
+- name: Rack of guards' helmets
+  concept: A wooden rack with six shiny guards' helmets, all their visors open.
+  kind: thing
+  skills:
+  - [Smithing, "bends the hinges, so that the visors fall shut and stay shut", Work]
+  - [Cooking, "brushes the visors with hot toffee, so that they stick shut", Work]
+  holds: [next fight easier]
+  rooms: ["Guards' ready room", Castle battlements]
+  after: All six visors are shut tight.
+- name: Leaning king
+  concept: A huge stone statue of the King, cracked at both ankles and leaning far forward, about to fall.
+  kind: thing
+  skills:
+  - [Crafting, props him up with two strong beams, Work]
+  - [Mining, "props him up with beams, as miners prop a tunnel", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [White courtyard, Castle moat]
+  after: Two strong beams under his chest hold him up.
+- name: Royal herald
+  concept: A herald in a blue and gold tabard, his trumpet at his lips, ready to announce the squad to the whole castle.
+  kind: person
+  skills:
+  - [Lore, "tells him the squad's full title, and he has to write down all forty names", Talk]
+  - [Leadership, "orders him to announce the squad tomorrow, and in writing", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Castle moat, Castle battlements, Blue carpet stairs]
+  after: He writes busily on a long scroll, with his trumpet hanging on his back.
+- name: Poisoned rose
+  concept: One tall dark red rose in a silver pot, green poison dripping from its long thorns.
+  kind: thing
+  skills:
+  - [Doctor, knows the poison and takes the thorns off with tweezers, Work]
+  - [Tailoring, puts on two thimbles and snips the thorns off, Work]
+  holds: ["danger: one injury"]
+  rooms: [Royal kitchen, "Court mages' study", Castle battlements]
+  after: The rose stands there with a smooth green stem, without a single thorn.
+- name: Stuck round table
+  concept: A round oak table standing on its edge, twice as high as a person, jammed in a white stone doorway.
+  kind: thing
+  skills:
+  - [Athletics, rolls it out of the doorway like a wheel, Work]
+  - [Crafting, unscrews its thick foot and rolls it out, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Royal kitchen, White courtyard, "Guards' ready room"]
+  after: The doorway is free, and the round table leans beside it.

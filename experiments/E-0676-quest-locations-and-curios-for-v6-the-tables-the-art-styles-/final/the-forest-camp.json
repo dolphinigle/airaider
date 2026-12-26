@@ -171,7 +171,6 @@
     "loot box"
    ],
    "rooms": [
-    "Row of toilet huts",
     "Striped barrier road",
     "Obstacle course"
    ],
@@ -267,7 +266,7 @@
     ],
     [
      "Survival",
-     "picks out the ones that keep the rain off and rolls them up tightly",
+     "rolls them up again in oiled cloth, safe from the rain",
      "Work"
     ]
    ],
@@ -300,8 +299,9 @@
     "valuable item"
    ],
    "rooms": [
-    "Army saddle shed",
-    "Row of toilet huts"
+    "Row of toilet huts",
+    "Kettle row",
+    "Uniform tent"
    ],
    "after": "It stands on its box and chews, and the medal is gone from its coat."
   },
@@ -325,7 +325,6 @@
     "heals the squad"
    ],
    "rooms": [
-    "Kettle row",
     "Obstacle course",
     "Straight tent street"
    ],
@@ -352,8 +351,8 @@
     "next fight easier"
    ],
    "rooms": [
-    "Uniform tent",
-    "Shirt-drying pines"
+    "Straight tent street",
+    "Supply tent"
    ],
    "after": "The rack is empty, with only bare hangers on it.",
    "classic": "enemy uniforms to wear"

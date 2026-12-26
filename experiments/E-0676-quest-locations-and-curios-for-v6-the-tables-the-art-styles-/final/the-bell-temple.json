@@ -146,7 +146,7 @@
     "recruit"
    ],
    "rooms": [
-    "Yard of cracked bells",
+    "Walkway of bells",
     "Bell foundry"
    ],
    "after": "The bell lies on its side, and a grinning catfolk man sits in its opening with a finger in his ear."
@@ -158,7 +158,7 @@
    "skills": [
     [
      "Negotiation",
-     "sells her the carpet, and rolls her up in it while she tries how soft it is",
+     "buys the carpet from her, and rolls it up with her still on it",
      "Talk"
     ],
     [
@@ -214,7 +214,7 @@
     ],
     [
      "Smithing",
-     "bends the iron hook open and takes the box down",
+     "bends open the iron hook that holds the string, and takes the box down",
      "Work"
     ]
    ],
@@ -248,7 +248,8 @@
    ],
    "rooms": [
     "Red bell maples",
-    "Stair of small bells"
+    "Stair of small bells",
+    "Yard of cracked bells"
    ],
    "after": "Only short blue stumps are left, silent and dull."
   },
@@ -324,13 +325,13 @@
    ],
    "rooms": [
     "Silent prayer hall",
-    "Temple kitchen"
+    "Walkway of bells"
    ],
    "after": "The bowl is silent and its light is gone."
   },
   {
    "name": "Basket of hand bells",
-   "concept": "A big open basket full of small bronze hand bells, green with rust, whose clear sound spirits cannot stand.",
+   "concept": "A big open basket full of small bronze hand bells, green with rust, whose clear sound calms angry spirits.",
    "kind": "thing",
    "skills": [
     [
@@ -374,7 +375,7 @@
    ],
    "rooms": [
     "Wooden bell tower",
-    "Yard of cracked bells"
+    "Bell foundry"
    ],
    "after": "The bell hangs still, with thick cloth wrapped around its clapper."
   },
@@ -412,7 +413,7 @@
    "skills": [
     [
      "Animal Handling",
-     "scratches it under the chin until it purrs",
+     "lets it chase a long ribbon until it rolls over and purrs",
      "Work"
     ],
     [

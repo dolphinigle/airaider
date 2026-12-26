@@ -72,7 +72,7 @@ curios:
   - [Tailoring, snips the coins off the threads one by one without a sound, Work]
   - [Roguery, plucks the coins off so softly that nothing rings, Work]
   holds: [gold]
-  rooms: [Street of white houses, Open reading porch]
+  rooms: [Street of white houses, Open reading porch, "Harp maker's workshop"]
   after: The white frame is hung with bare threads, without a single coin.
 - name: Fat sleeping marmot
   concept: A very fat marmot asleep on top of a small locked box, its paws folded on its belly.
@@ -156,7 +156,7 @@ curios:
   - [Ranged, shoots them down from a safe distance, Attack]
   - [Magic, brings them all down with one loud clap of thunder, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Slim white bridge, Waterfall pavilion]
+  rooms: [Crack in the mountain, Slim white bridge]
   after: The arch is bare, with a heap of broken ice at its feet.
 - name: Sage with water mirror
   concept: An elf woman in a silver robe bending over a bowl of water, in which she can see the squad coming.
@@ -183,5 +183,5 @@ curios:
   - [Lore, finds the elven word of greeting on their wings and reads it out, Work]
   - [Crafting, finds the hidden lever under one of the wings, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Crack in the mountain, Slim white bridge, "Harp maker's workshop"]
+  rooms: [Crack in the mountain, Slim white bridge, Street of white houses]
   after: The two swans stand apart with raised heads, and the way between them is open.

@@ -128,7 +128,7 @@ curios:
   - [Magic, puts it to sleep with a spell, Attack]
   - [Intimidation, "makes an even more terrible face, until it shuts its eyes", Angry]
   holds: [valuable item]
-  rooms: [Wall of painted masks, White spiral passage]
+  rooms: ["Shamans' costume room", White spiral passage]
   after: The post is bare, and nobody whispers any more.
   classic: magic mask
 - name: "Shaman's medicine bag"

@@ -49,7 +49,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Toppled lantern terrace
-  concept: A wide stone terrace high on the hill, with rows of fallen stone lanterns and a far view over misty woods.
+  concept: A wide stone terrace high on the hill, with rows of fallen stone lanterns and a far view over wooded hills.
   ground: Cracked stone slabs
   cover: outdoors
   holds: [fight, curio]
@@ -100,7 +100,7 @@ curios:
   - [Lore, "says the old greeting for foxes, and it lifts its paw", Work]
   - [Athletics, heaves the stone paw up and kicks the box out, Work]
   holds: [loot box]
-  rooms: [Slope of stone foxes, Toppled lantern terrace]
+  rooms: [Toppled lantern terrace, Hidden fox shrine]
   after: The stone fox sits there with one paw in the air and nothing under it.
 - name: Broken gate pillar
   concept: The broken red pillar of a holy gate, standing alone in its stone foot, with golden light glowing in the cracks of its wood.
@@ -174,7 +174,7 @@ curios:
   - [Melee, beats him in a fair fight with sticks, Attack]
   - [Negotiation, apologises politely for walking over his hill, Talk]
   holds: ["danger: one injury"]
-  rooms: [Toppled lantern terrace, Old dance stage]
+  rooms: [Toppled lantern terrace, Slope of stone foxes]
   after: He bows deeply with folded wings, the staff lying on the ground in front of him.
 - name: Fallen stone gate
   concept: A fallen stone gate, its broken pillars and its thick beam lying crosswise over each other and blocking the way.

@@ -116,8 +116,8 @@ curios:
   concept: A heap of purple turnips as high as a person, winter food for the war boars.
   kind: thing
   skills:
-  - [Cooking, tastes them and packs up the tender ones, Work]
-  - [Survival, "packs the good ones in straw, so that they keep", Work]
+  - [Cooking, cuts off the leaves and packs up the turnips, Work]
+  - [Survival, "cuts off the leaves and packs them in straw, so that they keep", Work]
   holds: [goods]
   rooms: [War boar pens, Thatched round houses]
   after: Only a low heap of limp green turnip leaves is left.
@@ -184,5 +184,5 @@ curios:
   - [Lore, "says the greeting that is carved on the poles, and the arms sink down", Work]
   - [Melee, knocks the wooden arms down with a hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Bear totem gate, Totem pole forest, Ditch of stakes]
+  rooms: [Lane between the walls, Totem pole forest, Ditch of stakes]
   after: The wooden arms hang down, and the gate stands wide open.

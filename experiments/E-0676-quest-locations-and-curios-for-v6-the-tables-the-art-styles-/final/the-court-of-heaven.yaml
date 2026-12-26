@@ -163,7 +163,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up and snips off all but the first line, Walk]
-  - [Lore, proves to her that all but one of the sins are out of date, Talk]
+  - [Lore, "proves to her that all but one of the sins are out of date, and she tears them off", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Gate of heaven, "Angels' dining terrace"]
   after: She holds one tiny scrap of paper in her hand and scratches her head.
@@ -180,7 +180,7 @@ curios:
   concept: A tall angel with a burning sword held upright, standing in the way between two white posts.
   kind: person
   skills:
-  - [Negotiation, convinces him that the judges have sent for the squad, Talk]
+  - [Negotiation, "convinces him that the judges have sent for the squad, and he puts out his sword", Talk]
   - [Alchemy, "puts the sword out with a flask of foam, and he gives way", Work]
   holds: ["danger: the quest ends"]
   rooms: [Rainbow bridge, Thunder cellar, Hole in the clouds]

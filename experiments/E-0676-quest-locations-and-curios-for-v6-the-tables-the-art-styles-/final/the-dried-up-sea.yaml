@@ -82,18 +82,18 @@ curios:
   - [Nature, holds fresh green leaves in front of it and unties the box, Work]
   holds: [loot box]
   rooms: [Cracked salt plain, Last blue pool]
-  after: It looks out of its shell and chews, with two loose ropes hanging down and no box on its back.
+  after: It looks happily out of its shell, with two loose ropes hanging down and no box on its back.
 - name: Sand sailor
   concept: A wolfkin woman in goggles, sitting on her little ship on wheels, its broken wheel in her hands and its sail hanging down.
   kind: person
   skills:
   - [Crafting, mends the broken wheel with new spokes, Work]
-  - [Leadership, "offers her command of the company's next wagon", Talk]
+  - [Leadership, "has the whole squad help her mend the wheel, and wins her over", Talk]
   holds: [recruit]
-  rooms: [Cracked salt plain, Jetty over dry land]
-  after: She stands on her little ship with her goggles pushed up, laughing and waving a packed travel bag.
+  rooms: [Cracked salt plain, Jetty over dry land, Whale herd skeletons]
+  after: She stands on her mended little ship with her goggles pushed up, laughing and waving a packed travel bag.
 - name: Man selling thimbles of water
-  concept: A man in fine silk robes, sitting in the shade of a boulder beside a barrel and selling water by the thimble.
+  concept: A man in fine silk robes, sitting in the shade of a boulder beside a barrel and selling stolen water by the thimble.
   kind: person
   skills:
   - [Roguery, creeps around the boulder and snaps a chain on him from behind, Walk]
@@ -109,7 +109,7 @@ curios:
   - [Mining, digs it out of the hard ground with a pickaxe, Work]
   - [Crafting, saws it off just above the ground, Work]
   holds: [material]
-  rooms: [Whale herd skeletons, Dry sea trench]
+  rooms: [Cracked salt plain, Dry sea trench]
   after: Only a short white stump is left in the ground.
   classic: whale bone
 - name: Barrel of ship's biscuits
@@ -150,7 +150,7 @@ curios:
   rooms: [Yard of water tanks, Last blue pool]
   after: The hole where the cork was is open, and the last few drops fall out of the empty barrel.
 - name: Swollen dead whale
-  concept: A small dead whale lying in the sun, blown up as round and tight as a balloon and about to burst.
+  concept: A small dead whale lying on its side, blown up as round and tight as a balloon and about to burst.
   kind: thing
   skills:
   - [Doctor, lets the bad air out slowly through a thin pipe, Work]

@@ -117,7 +117,7 @@ curios:
   - [Mining, picks out the best lumps and fills them into sacks, Work]
   - [Survival, takes the hard coal that burns long and without smoke, Work]
   holds: [goods]
-  rooms: [Red ore cave mouth, Ore cart tunnel]
+  rooms: [Red ore cave mouth, Boiler room]
   after: The cart is empty, with only black dust at its bottom.
   classic: coal cart
 - name: Heavy golden hammer
@@ -148,14 +148,14 @@ curios:
   rooms: [Great hammer hall, "Foundry workers' corner"]
   after: The forge is dark and cold, with one last curl of smoke over its chimney.
   classic: field forge with an anvil
-- name: Cracking iron mould
+- name: Cracking stone mould
   concept: A closed stone mould in iron bands, white-hot light shining through its cracks, about to burst.
   kind: thing
   skills:
   - [Magic, freezes the iron inside with a cold spell, Attack]
-  - [Crafting, opens the valve at the bottom and lets cold water run in, Work]
+  - [Crafting, opens the tap at the bottom and lets the hot iron run out, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Boiler room, Steaming quench pool]
+  rooms: [Ledge of iron pots, Steaming quench pool]
   after: The mould stands dark and quiet, with a little steam and no light in its cracks.
 - name: Freshly cast golem
   concept: An iron golem sitting on a stone block, still steaming, the rune on its forehead just beginning to glow.

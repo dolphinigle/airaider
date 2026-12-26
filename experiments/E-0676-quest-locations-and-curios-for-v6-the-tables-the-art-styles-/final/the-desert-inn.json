@@ -164,7 +164,7 @@
     ],
     [
      "Athletics",
-     "jumps onto its back and pulls the box free",
+     "snatches the box and jumps back before it can bite",
      "Work"
     ]
    ],
@@ -230,7 +230,7 @@
   },
   {
    "name": "Lightning glass",
-   "concept": "A branching tree of clear glass, as high as a person, standing in the sand where lightning has struck.",
+   "concept": "A branching tree of clear glass, as high as a person, standing in a heap of sand where lightning has struck.",
    "kind": "thing",
    "skills": [
     [
@@ -251,7 +251,7 @@
     "Buried caravan road",
     "Dead palm pond"
    ],
-   "after": "Only a short glass stump is left in the sand."
+   "after": "Only a short glass stump is left in the heap of sand."
   },
   {
    "name": "Pile of carpets",

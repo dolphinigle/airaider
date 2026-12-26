@@ -137,7 +137,7 @@ curios:
   - [Doctor, gives everyone just the right dose, "Work, then all Rest"]
   - [Cooking, "stirs in honey, so that everyone gets the bitter stuff down", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Potion cellar, Ice room]
+  rooms: [Herb loft, Ice room]
   after: All six bottles in the rack are empty.
 - name: Barrel of plaster
   concept: An open barrel of white plaster powder, with a shovel in it and a stack of paper bags beside it.
@@ -180,7 +180,7 @@ curios:
   concept: An iron door in a heavy frame, locked by glass pipes full of red, blue and yellow liquid.
   kind: thing
   skills:
-  - [Alchemy, "lets the colours run together in the right order, and the lock opens", Work]
+  - [Alchemy, "mixes the right colours until the pipes burst and the lock opens", Work]
   - [Melee, smashes the glass pipes and kicks the door open, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Glass pipe corridor, Ice room, Wrecked laboratory]

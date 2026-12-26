@@ -82,7 +82,7 @@ curios:
   - [Mining, shovels the fish aside and digs out the box, Work]
   - [Ranged, shoots a hook on a line into the box and pulls it out, Attack]
   holds: [loot box]
-  rooms: [Harbour fish hall, Flooded harbour]
+  rooms: [Row of houseboats, Flooded harbour]
   after: There is a deep hole in the heap of fish, and the box is gone.
 - name: Swimming teacher
   concept: A dragonkin man in a striped bathing suit with a life ring, sitting on a stool, without pupils since the sharks came.
@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, "pulls the right cord, and the hoops of the skirt snap shut around her", Work]
-  - [Intimidation, "roars that this is a search, and she holds out her hands", Angry]
+  - [Intimidation, "roars that this is a search, and in her fright she snaps the hoops shut around herself", Angry]
   holds: [captive]
   rooms: [Customs house, Brick warehouse]
   after: She stands there in striped trousers, the hoops of her skirt tight around her arms, her wrists tied and her nose in the air.
@@ -116,10 +116,10 @@ curios:
   concept: A raft made of six rum barrels roped together, with planks and a little flag on top, pulled up on dry land.
   kind: thing
   skills:
-  - [Cooking, tastes every barrel and takes the good ones, Work]
+  - [Cooking, "tastes every barrel, finds them all good and rolls them away", Work]
   - [Survival, "undoes the sailor's knots and rolls the barrels away", Work]
   holds: [goods]
-  rooms: [Street turned canal, Brick warehouse]
+  rooms: [Street turned canal, Flooded harbour]
   after: Only the planks, the loose ropes and the little flag are left.
   classic: rum barrels
 - name: Cod with a gold chain

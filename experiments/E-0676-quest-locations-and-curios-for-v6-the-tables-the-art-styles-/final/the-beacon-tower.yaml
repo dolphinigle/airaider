@@ -65,13 +65,13 @@ rooms:
   classic: tower top
 curios:
 - name: Tired wood carrier
-  concept: A strong dragonkin woman sitting on a step, bent under an enormous load of firewood that is strapped to her back.
+  concept: A strong dragonkin woman sitting on a low stone, bent under an enormous load of firewood that is strapped to her back.
   kind: person
   skills:
   - [Doctor, takes the load off her and rubs her aching back, Work]
   - [Negotiation, offers her better pay for carrying a sword instead, Talk]
   holds: [recruit]
-  rooms: [Bare beacon hill, Winding wall stairs]
+  rooms: [Bare beacon hill, Walls of firewood, Winding wall stairs]
   after: She stands upright and stretches with a big smile, the load of firewood on the ground beside her.
 - name: Sleeping tower guard
   concept: A big orc woman in a long thick cloak, asleep on a stool with her chin on her chest and her spear in her arm.
@@ -182,5 +182,5 @@ curios:
   - [Athletics, pulls the logs out and throws them to both sides, Work]
   - [Melee, breaks through the stack with a few hard blows, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Walls of firewood, Firewood hoist, Low tower door]
+  rooms: [Firewood hoist, Low tower door, Passage in the wall]
   after: The doorway is open, with a heap of firewood on each side of it.

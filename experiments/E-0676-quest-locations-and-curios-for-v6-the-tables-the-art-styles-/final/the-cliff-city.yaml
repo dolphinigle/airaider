@@ -72,7 +72,7 @@ curios:
   - [Animal Handling, "lifts it out like a cat, empties the bowl and lays it back", Work]
   - [Roguery, creeps up and takes the coins out from under it, Walk]
   holds: [gold]
-  rooms: [White painted room, Canyon corn field]
+  rooms: [White painted room, Canyon corn field, "Potters' ledge"]
   after: It sleeps on in the bowl, without one coin under it.
 - name: Balanced rock
   concept: A big red boulder balanced on a narrow stone, with a small box wedged in between the two.
@@ -93,7 +93,7 @@ curios:
   rooms: [Canyon corn field, Round meeting room]
   after: She sits up laughing beside the dry bowl, the rattle high in the air.
 - name: Boastful knot maker
-  concept: A grinning man sitting against a painted post, coils of rope around his neck, showing off an enormous knot.
+  concept: A grinning warrior in red body paint, sitting against a painted post with coils of rope around his neck, showing off an enormous knot.
   kind: person
   skills:
   - [Negotiation, bets him ten coins that he cannot get free if he is tied to the post, Talk]
@@ -118,7 +118,7 @@ curios:
   - [Crafting, rakes out the fire and lifts the pots out with two long sticks, Work]
   - [Cooking, "knows ovens, and lets it cool down slowly, so that no pot cracks", Work]
   holds: [goods]
-  rooms: ["Potters' ledge", City under the rock]
+  rooms: [City under the rock, Cliff of ladders]
   after: The clay oven is cold and empty.
   classic: pottery
 - name: Stone calendar

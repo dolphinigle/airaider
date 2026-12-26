@@ -177,11 +177,11 @@ curios:
   rooms: [Paper-wrapped columns, Hall of granted wishes, Ink cellar]
   after: He sits on the ground with his head in his hands, the contract crumpled beside him.
 - name: Giant roll of paper
-  concept: A roll of paper as thick as a barn door is high, lying right across the way.
+  concept: A roll of paper, thicker than a person is tall, lying right across the way.
   kind: thing
   skills:
   - [Melee, cuts straight through the middle of it, Attack]
-  - [Athletics, rips it apart in the middle with both hands, Work]
+  - [Crafting, saws it through in the middle with a long saw, Work]
   holds: ["danger: the quest ends"]
   rooms: [Avenue of golden pens, Ink cellar, Room of magnifying glasses]
   after: The roll lies there in two pieces, with a wide gap between them.

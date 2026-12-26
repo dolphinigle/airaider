@@ -128,7 +128,7 @@ curios:
   - [Athletics, pulls the dagger out with both hands, Work]
   - [Smithing, loosens the blade with pincers and saves every jewel, Work]
   holds: [valuable item]
-  rooms: [Black velvet salon, Street of silver doors]
+  rooms: [Black velvet salon, Dark elf night market]
   after: The painted lord has a hole in his nose, and the dagger is gone.
 - name: Cabinet of antidotes
   concept: A black cabinet with open doors and rows of little white bottles, one against every poison in the city.
@@ -158,7 +158,7 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Street of silver doors, Dark elf night market]
   after: The stopper sits tight, and the air around the bottle is clear.
-- name: Lady with silver threads
+- name: Lady with alarm bells
   concept: A dark elf lady on a velvet couch, one finger on a silver thread that runs to a rack of alarm bells.
   kind: person
   skills:
@@ -180,7 +180,7 @@ curios:
   concept: A gate of black iron forged like a giant spider web, locked between its two posts.
   kind: thing
   skills:
-  - [Smithing, saws through the lock, Work]
+  - [Smithing, saws the lock out, Work]
   - [Mining, breaks the lock out with a hammer and chisel, Work]
   holds: ["danger: the quest ends"]
   rooms: [Road of purple lamps, Black city gate, Needle bridge]

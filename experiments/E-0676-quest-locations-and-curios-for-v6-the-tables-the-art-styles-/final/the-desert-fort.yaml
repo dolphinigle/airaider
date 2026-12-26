@@ -146,14 +146,14 @@ curios:
   - [Artistry, draws every post and every guard on the slate, Work]
   holds: [next fight easier]
   rooms: ["Soldiers' sleeping roof", Mud-brick fort gate]
-  after: The slate is covered with a neat little drawing of the whole fort.
+  after: The slate is covered with a neat little plan of the whole fort.
   classic: telescope to see the enemy
 - name: Boots full of scorpions
   concept: A wooden boot rack with six army boots on it, black scorpions crawling out of every one.
   kind: thing
   skills:
   - [Alchemy, drives them out with a stinging powder and hangs the boots up again, Work]
-  - [Survival, "knocks every boot out with a stick, as desert people do each morning", Work]
+  - [Survival, "knocks every boot out and hangs it up again, as desert people do", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Storeroom of nets, "Soldiers' sleeping roof"]
   after: The boots hang upside down on the rack, without a single scorpion.
@@ -174,7 +174,7 @@ curios:
   - [Animal Handling, speaks kindly to it and takes the heavy kegs off, Work]
   holds: ["danger: one injury"]
   rooms: [Hot punishment cells, Dead palm yard, Collapsed fort corner]
-  after: It stands there chewing with its ears up, the two kegs on the ground beside it.
+  after: It stands there calmly with its ears up, the two kegs on the ground beside it.
 - name: Camels across the way
   concept: Three big camels lying side by side across the whole way, chewing and not thinking of getting up.
   kind: animal

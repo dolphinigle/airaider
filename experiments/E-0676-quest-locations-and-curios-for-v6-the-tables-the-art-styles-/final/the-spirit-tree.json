@@ -77,7 +77,7 @@
   },
   {
    "name": "Green leaf tunnel",
-   "concept": "A tunnel of overlapping leaves as big as sails, bright green with the sunlight shining through them.",
+   "concept": "A tunnel of overlapping leaves as big as sails, bright green with the light shining through them.",
    "ground": "Smooth green bark",
    "cover": "half covered",
    "holds": [
@@ -198,7 +198,7 @@
    ],
    "rooms": [
     "Broad branch road",
-    "Green leaf tunnel"
+    "Pool in the fork"
    ],
    "after": "The leaf stands straight up on its stalk, flat and empty."
   },
@@ -273,7 +273,7 @@
    ],
    "rooms": [
     "Bridge between branches",
-    "White blossom branches"
+    "Green leaf tunnel"
    ],
    "after": "The brown pod stands open and empty, with a few white flakes on its edges."
   },

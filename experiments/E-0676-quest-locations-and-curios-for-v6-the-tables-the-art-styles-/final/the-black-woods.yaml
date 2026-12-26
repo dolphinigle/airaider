@@ -79,7 +79,7 @@ curios:
   kind: thing
   skills:
   - [Mining, breaks the roots off with a pickaxe, Work]
-  - [Athletics, bends the roots apart and pulls the box out, Work]
+  - [Athletics, breaks the roots apart with bare hands and pulls the box out, Work]
   holds: [loot box]
   rooms: [Woodcutters' clearing, Black stream]
   after: The roots of the stump are broken apart, with an empty hole where the box was.
@@ -155,7 +155,7 @@ curios:
   - [Crafting, ties the stack fast with new ropes, Work]
   - [Athletics, pushes the logs back and pulls new ropes tight, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Woodcutters' clearing, Black pine road]
+  rooms: [Black pine road, Lodge yard]
   after: Three thick new ropes hold the stack tightly together.
 - name: Black owl
   concept: A huge black owl with glowing red eyes on a dead stump, its beak open to hoot the alarm.

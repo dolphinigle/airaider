@@ -146,7 +146,7 @@ curios:
   - [Smithing, "bends every prong into a hook, so that the guards cannot fight with them", Work]
   - [Crafting, "bends the prongs around each other in a vice, so that the guards cannot fight with them", Work]
   holds: [next fight easier]
-  rooms: [Trident hall, Edge of the great bubble]
+  rooms: ["Sea king's stairs", Edge of the great bubble]
   after: The tridents still stand in the rack, but all their prongs are bent and twisted.
 - name: Cracked sea pipe
   concept: A thick marble water pipe on two blocks, with a long crack from which the sea shoots out, hard enough to break bones.

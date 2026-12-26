@@ -100,7 +100,7 @@ curios:
   - [Alchemy, throws a powder on the clay that turns it to stone at once, Work]
   holds: [captive]
   rooms: [Golem workshop, Glaze painting shed]
-  after: He stands beside the clay man and pouts, both hands stuck together in one hard lump of clay.
+  after: He stands beside the clay man and pouts, a rope around his arms and both hands stuck in one hard lump of clay.
 - name: Golem with glowing core
   concept: A broken clay golem sitting on the ground, one arm lying beside it, a ball of blue light glowing in the hole in its chest.
   kind: thing
@@ -162,11 +162,11 @@ curios:
   concept: A knee-high man of wax on top of a small ladder, stretching to press a glowing rune stamp on a clay man's forehead.
   kind: person
   skills:
-  - [Intimidation, roars so loudly that he drops the stamp and falls down, Angry]
+  - [Intimidation, roars so loudly that he drops the stamp and falls down with the ladder, Angry]
   - [Melee, kicks the ladder away from under him, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Snake-shaped kiln, Great wheel crane]
-  after: He sits at the foot of the ladder and rubs his bent head, the stamp in pieces and the clay man's forehead smooth.
+  after: He sits beside the fallen ladder and rubs his bent head, the stamp in pieces and the clay man's forehead smooth.
 - name: Clay guard dog
   concept: A big guard dog of soft wet clay with glowing eyes, snapping with a mouth full of long clay teeth.
   kind: animal

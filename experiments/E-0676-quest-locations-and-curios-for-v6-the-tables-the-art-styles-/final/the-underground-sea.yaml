@@ -74,11 +74,11 @@ curios:
   rooms: [White dripstone curtains, Stone shell gallery]
   after: The dripstone is full of little round holes, without a single coin.
 - name: Penguin on a box
-  concept: A big snow-white cave penguin sitting on a small locked box and keeping it warm as if it were an egg.
+  concept: A big snow-white cave penguin sitting on a small locked box and looking very proud of its find.
   kind: animal
   skills:
   - [Animal Handling, "strokes it until it stands up, and swaps the box for a round stone", Work]
-  - [Nature, knows what a good egg looks like and swaps the box for a smooth white stone, Work]
+  - [Nature, knows that penguins love pretty stones and swaps the box for a smooth white stone, Work]
   holds: [loot box]
   rooms: [Black sand shore, Island of daylight]
   after: It sits very contentedly on a smooth, round white stone, and the box is gone.

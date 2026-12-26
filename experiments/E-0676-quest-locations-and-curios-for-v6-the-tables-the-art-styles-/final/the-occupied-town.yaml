@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, melts the letters down into silver bars, Work]
-  - [Alchemy, tells the silver letters from the lead ones with a drop of acid, Work]
+  - [Alchemy, washes the black ink off the silver letters and packs them all up, Work]
   holds: [material]
   rooms: [Poster printing shop, Letter-reading office]
   after: All the small boxes of the case are empty.
@@ -114,8 +114,8 @@ curios:
   concept: A tall army wagon with one side let down, packed with hams, flour sacks and piles of grey blankets.
   kind: thing
   skills:
-  - [Cooking, "picks out the best hams and flour for the company's kitchen", Work]
-  - [Survival, packs what a squad needs for a month on the road, Work]
+  - [Cooking, "packs it all up, with the hams well away from the blankets", Work]
+  - [Survival, packs it all up to last for a month on the road, Work]
   holds: [goods]
   rooms: [Guarded town gate, Yard of taken bells, Canal checkpoint]
   after: The wagon is empty except for a little straw on its floor.

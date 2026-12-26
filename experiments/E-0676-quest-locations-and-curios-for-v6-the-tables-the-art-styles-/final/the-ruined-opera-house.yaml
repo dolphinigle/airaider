@@ -4,7 +4,7 @@ enemy: Devils
 land: Ruins
 rooms:
 - name: Opera house front
-  concept: The front of an opera house as round as a drum, its roof fallen in, and three stone singers with wide open mouths above its doors.
+  concept: The front of an opera house as round as a drum, its roof fallen in, and three stone singers with open mouths above its doors.
   ground: Cracked marble paving
   cover: outdoors
   holds: [fight, curio]
@@ -60,7 +60,7 @@ rooms:
   holds: [fight, boss]
   classic: hall with a great chandelier
 - name: Opera stage
-  concept: An enormous stage set as a burning hell of painted wood, under a torn red curtain and a hole full of stars.
+  concept: An enormous stage set as a burning hell of painted wood, under a torn red curtain and a broken roof.
   ground: Wide black stage boards
   cover: half covered
   holds: [fight, boss]
@@ -77,7 +77,7 @@ curios:
   after: The grand piano stands quite still with its lid up, and its teeth are flat white keys again.
   classic: haunted piano
 - name: Giant music box
-  concept: A music box as big as a wardrobe, its doors open on a whole orchestra of tiny golden musicians, stuck in the middle of a tune.
+  concept: A music box as big as a wardrobe, its doors open on a whole orchestra of tiny golden musicians, stuck halfway through a tune.
   kind: thing
   skills:
   - [Smithing, "files the rust off its gears, and its gentle melody closes every wound", "Work, then all Rest"]

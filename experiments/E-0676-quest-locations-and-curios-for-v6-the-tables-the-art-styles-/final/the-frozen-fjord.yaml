@@ -109,9 +109,9 @@ curios:
   - [Alchemy, drills a hole and lets the light flow into a bottle, Work]
   holds: [material]
   rooms: [End of the glacier, Under the frozen bay]
-  after: The block of ice is grey and dull, with one small hole in it and no light inside.
+  after: The block of ice is grey and dull, with no light inside.
 - name: Rack of ice skates
-  concept: A wooden rack full of good ice skates with bone and iron blades, from small to very large.
+  concept: A wooden rack full of good ice skates with bone and iron blades.
   kind: thing
   skills:
   - [Smithing, grinds the blades sharp and packs them up, Work]

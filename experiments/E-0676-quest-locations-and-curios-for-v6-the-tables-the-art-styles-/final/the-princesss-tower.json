@@ -1,0 +1,470 @@
+{
+ "location": "The princess's tower",
+ "enemy": "Western Kingdom",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Suitors' path",
+   "concept": "A green path winding up a steep mountainside, its edges heaped with withered bouquets and broken lutes.",
+   "ground": "Short mountain grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Suitors' camp",
+   "concept": "A flat mountain meadow with a half circle of pink, gold and blue silk tents, each with another prince's coat of arms.",
+   "ground": "Trampled green grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Covered bridge",
+   "concept": "A deep green gorge with a narrow wooden bridge crossing it further back, under a long roof of shingles.",
+   "ground": "A broad grassy ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Waterfall ledge",
+   "concept": "A round hollow in the cliff, where a thin white waterfall drops into a pool ringed with blue flowers.",
+   "ground": "Flat wet rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Foot of the tower",
+   "concept": "The bottom of a huge round tower without any door, with broken ladders of every length leaning against it.",
+   "ground": "Flat stony ground",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rose tunnel",
+   "concept": "A dim tunnel through rose stems as thick as arms, with pink roses glowing wherever the sun comes in.",
+   "ground": "Soft fallen petals",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower cellar",
+   "concept": "A low, round cellar with thick pillars and curved shelves full of apples, candles and jam.",
+   "ground": "Old round flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Winding stair hall",
+   "concept": "The inside of a tall hollow tower, with a stone stair winding up its wall past narrow windows.",
+   "ground": "Worn stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round sewing room",
+   "concept": "A bright round room with a tall loom, baskets of coloured wool and half-finished tapestries along its curved wall.",
+   "ground": "Pale swept floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hair washing room",
+   "concept": "A round room of white tiles with a giant brass tub, a ladder and hundreds of combs and soap bottles.",
+   "ground": "Shiny white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Princess's bedroom",
+   "concept": "A round pink bedroom with one high window, silk curtains and golden hooks all around for hanging up very long hair.",
+   "ground": "Thick rose-red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tower top",
+   "concept": "The round top of the tower, with white battlements full of climbing roses and snowy mountains far below on every side.",
+   "ground": "Pale round flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "tower top"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Suitors' fee box",
+   "concept": "A heart-shaped iron box on a post, where every suitor has to pay, with gold coins sticking out of its slot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "opens its little lock with a hairpin",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the pins out of its hinges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Suitors' path",
+    "Foot of the tower"
+   ],
+   "after": "The iron heart stands open on its post, and it is empty."
+  },
+  {
+   "name": "Wedding dress with box",
+   "concept": "A white wedding dress on a wooden stand, the corner of a small iron box looking out from under its wide skirt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "pins the skirt up neatly and takes the box out",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "heaves the heavy skirt up and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Round sewing room",
+    "Suitors' camp"
+   ],
+   "after": "The skirt is tucked up on one side, and nothing is under it."
+  },
+  {
+   "name": "Long-haired prisoner",
+   "concept": "A bored woman in a linen dress on a stool, half buried in her own golden braid, which is as thick as an arm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "gives her a bold new haircut",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts through the thick braid with iron shears",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hair washing room",
+    "Winding stair hall"
+   ],
+   "after": "She laughs and shakes her short golden hair, and the cut-off braid lies in a heap beside her.",
+   "classic": "long-haired prisoner of a tower"
+  },
+  {
+   "name": "Strict governess",
+   "concept": "A stern woman in a high-necked black dress on a chair, knitting an endless red scarf, with the tower keys at her belt.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind the chair and winds the scarf around her",
+     "Walk"
+    ],
+    [
+     "Tailoring",
+     "asks her to hold the wool for a moment, and winds it around her",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Round sewing room",
+    "Tower cellar",
+    "Winding stair hall"
+   ],
+   "after": "She sits stiff and sour on her chair, her wrists roped together and the red scarf wound around her up to her chin."
+  },
+  {
+   "name": "Tooth in a shield",
+   "concept": "A knight's scorched iron shield leaning on a rock, with a dragon's tooth as long as an arm stuck through it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the tooth out with big tongs",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the tooth out from behind with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Covered bridge",
+    "Waterfall ledge",
+    "Rose tunnel"
+   ],
+   "after": "The shield has a big round hole in its middle, and the tooth is gone."
+  },
+  {
+   "name": "Basket of knotted sheets",
+   "concept": "A big laundry basket heaped with fine silk sheets, all knotted into one long rope for climbing out of a window.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the knots and folds the silk",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "opens the knots with a wooden peg",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Hair washing room",
+    "Foot of the tower"
+   ],
+   "after": "The basket is empty except for one torn sheet."
+  },
+  {
+   "name": "Stone prince",
+   "concept": "A kneeling prince who has turned to stone from waiting, a bird's nest on his head and a real diamond ring in his fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the ring free from his stone fingers",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the ring with a few drops of acid",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Suitors' path",
+    "Waterfall ledge",
+    "Rose tunnel"
+   ],
+   "after": "He still kneels there with his bird's nest, but his fingers are empty."
+  },
+  {
+   "name": "Soft rose bed",
+   "concept": "A round bed carved like an open rose, with fat pink pillows for petals and a snow-white quilt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays a lullaby until everybody has slept for an hour",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "puts everyone to bed for an hour and looks after their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Winding stair hall",
+    "Round sewing room",
+    "Suitors' camp"
+   ],
+   "after": "The pillows are flat, and the quilt is all rumpled.",
+   "classic": "soft bed"
+  },
+  {
+   "name": "Suitors' sword barrel",
+   "concept": "An old barrel full of splendid swords, which the suitors had to leave behind and nobody has sharpened since.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "picks out the best swords and gives everyone one",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "sharpens the swords on a whetstone for everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Suitors' camp",
+    "Tower cellar"
+   ],
+   "after": "The barrel is empty except for one bent sword."
+  },
+  {
+   "name": "Giant lily bouquet",
+   "concept": "A suitor's giant bouquet of white lilies in a vase, higher than a person, puffing out thick clouds of yellow pollen.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "nips the pollen stalks off, one flower after the other",
+     "Work"
+    ],
+    [
+     "Magic",
+     "washes all the pollen off with a small rain spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Suitors' path",
+    "Covered bridge",
+    "Hair washing room"
+   ],
+   "after": "The lilies are clean and white, and the yellow clouds are gone."
+  },
+  {
+   "name": "Singing suitor",
+   "concept": "A nobleman in pink silk, kneeling with a lute and singing of love so loudly that every guard will hear him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "tells him that the princess loves quiet men",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to be quiet",
+     "Angry"
+    ],
+    [
+     "Cooking",
+     "gives him a toffee so sticky that he cannot open his mouth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Foot of the tower",
+    "Waterfall ledge",
+    "Covered bridge"
+   ],
+   "after": "He kneels there with his lips pressed together, and the lute hangs on his back."
+  },
+  {
+   "name": "Worn basket lift",
+   "concept": "A wooden crane with a big basket for visitors, hanging from a rope that is worn down to its last threads.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "puts in a strong new rope",
+     "Work"
+    ],
+    [
+     "Survival",
+     "ties on a climbing rope with a good knot",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Foot of the tower",
+    "Covered bridge"
+   ],
+   "after": "The basket hangs from a thick new rope."
+  },
+  {
+   "name": "Black knight",
+   "concept": "A giant knight in black armour with a tiny pink ribbon on his helmet, holding a shield as wide as a door across the way.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats him in a fair duel",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "greets him by the old rules of knighthood, and he has to step aside",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Rose tunnel",
+    "Tower cellar",
+    "Winding stair hall"
+   ],
+   "after": "He kneels with his helmet off and his shield on the ground beside him, and the way is free.",
+   "classic": "black knight who lets nobody pass"
+  }
+ ]
+}

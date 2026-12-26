@@ -114,13 +114,13 @@ curios:
   concept: A long wooden rack with a row of new shovels and pickaxes on it, none of them used yet.
   kind: thing
   skills:
-  - [Smithing, knocks on each blade and takes the ones of good steel, Work]
-  - [Survival, picks the light ones and ties them into bundles for the road, Work]
+  - [Smithing, "knocks on each blade, finds it good and packs them all up", Work]
+  - [Survival, ties them all into bundles for the road, Work]
   holds: [goods]
   rooms: [Tunnel mouth, Timbered tunnel, Air shaft]
   after: The long rack is bare.
 - name: Golden candlestick
-  concept: A tall candlestick of pure gold with seven arms, standing on a barrel as the diggers' lamp, dripping with cheap wax.
+  concept: A tall candlestick of pure gold with five arms, standing on a barrel as the diggers' lamp, dripping with cheap wax.
   kind: thing
   skills:
   - [Artistry, "sees that it is a master's work, and scrapes the wax off", Work]

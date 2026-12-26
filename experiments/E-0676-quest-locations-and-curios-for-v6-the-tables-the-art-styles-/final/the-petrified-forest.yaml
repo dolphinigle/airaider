@@ -154,7 +154,7 @@ curios:
   - [Magic, sends it to sleep with a spell, Attack]
   - [Artistry, hums a soft song until it falls asleep, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Drifts of stone leaves, Rainbow logs]
+  rooms: [Drifts of stone leaves, Rainbow logs, Crystal-lined log]
   after: It sleeps curled up on its heap of stone acorns with its tail over its nose.
 - name: Warden with ringing stones
   concept: An elf man in leaf-green leather behind a frame of hanging stone bars, two hammers raised to ring the alarm.
@@ -182,5 +182,5 @@ curios:
   - [Mining, breaks a passage through it with a pickaxe, Work]
   - [Melee, smashes a passage through it with a great hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Crystal-lined log, Last standing stone trees, "Basilisk's hollow"]
+  rooms: [Stone log gully, Last standing stone trees, "Basilisk's hollow"]
   after: There is a wide gap in the middle of the hedge, with a few stone thorns on the ground.

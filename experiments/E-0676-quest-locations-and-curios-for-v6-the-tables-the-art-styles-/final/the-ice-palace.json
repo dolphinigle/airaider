@@ -158,7 +158,7 @@
    "skills": [
     [
      "Melee",
-     "splits the middle block with an axe",
+     "chops a hole into the middle block with an axe",
      "Attack"
     ],
     [
@@ -299,8 +299,8 @@
     "valuable item"
    ],
    "rooms": [
-    "Ice statue gallery",
-    "Winter bedroom"
+    "Winter bedroom",
+    "Frost garden"
    ],
    "after": "The ice lady stands there without her crown, the top of her head flat."
   },
@@ -325,7 +325,7 @@
    ],
    "rooms": [
     "Winter bedroom",
-    "Ice statue gallery"
+    "Frozen kitchen"
    ],
    "after": "The water is cold and grey, and the wet towels lie in a heap against the tub."
   },
@@ -350,7 +350,8 @@
    ],
    "rooms": [
     "Palace front",
-    "Hall of frozen banners"
+    "Hall of frozen banners",
+    "Ice statue gallery"
    ],
    "after": "Only embers are left in the bowl, and the torches are gone."
   },
@@ -412,7 +413,7 @@
    "skills": [
     [
      "Animal Handling",
-     "feeds it fish out of the hand until it is friendly",
+     "feeds it fish out of the hand until it is full and sleepy",
      "Work"
     ],
     [

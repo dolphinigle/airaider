@@ -382,8 +382,8 @@
    "after": "The cracked beehive lies there quietly, without a single bee."
   },
   {
-   "name": "Surrender herald",
-   "concept": "A man in a herald's colourful coat, standing on a box with a speaking horn and a long scroll, telling the city to surrender.",
+   "name": "Herald with a horn",
+   "concept": "A man in a herald's colourful coat, standing on a box with a speaking horn and a long scroll, calling every soldier to the attack.",
    "kind": "person",
    "skills": [
     [
@@ -393,7 +393,7 @@
     ],
     [
      "Negotiation",
-     "asks for one small change to his terms",
+     "asks for one small change to his fine words",
      "Talk"
     ]
    ],
@@ -435,7 +435,7 @@
   },
   {
    "name": "Barricade of pianos",
-   "concept": "Three old pianos, two sofas and a bathtub, piled up across the whole street.",
+   "concept": "Three old pianos, two sofas and a bathtub, piled up across the whole way.",
    "kind": "thing",
    "skills": [
     [

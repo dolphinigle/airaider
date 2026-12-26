@@ -23,7 +23,7 @@ rooms:
   ground: Flat churned earth
   cover: outdoors
   holds: [fight, curio]
-- name: Crater mirrors
+- name: Flooded craters
   concept: A field of round craters full of still water, each one reflecting a different sky.
   ground: A flat muddy bank
   cover: outdoors
@@ -90,7 +90,7 @@ curios:
   - [Negotiation, accepts her surrender and offers her paid work, Talk]
   - [Lore, "tells her what year it is, and she never wants to hear of this war again", Talk]
   holds: [recruit]
-  rooms: [Crater mirrors, Old poppy battlefield, Endless trench]
+  rooms: [Flooded craters, Old poppy battlefield, Endless trench]
   after: She sits there grinning, the stick over her shoulder and the handkerchief tied to its end as a travel bundle.
   classic: deserter
 - name: Proud flag bearer
@@ -110,14 +110,14 @@ curios:
   - [Mining, breaks the glowing glass off with a pickaxe, Work]
   - [Magic, splits it into even pieces with a spell and lets them float down, Attack]
   holds: [material]
-  rooms: [Field of hanging arrows, Crater mirrors]
+  rooms: [Field of hanging arrows, Flooded craters]
   after: Only a low black stump of burnt earth is left, without any glow.
 - name: Crate of knitted scarves
   concept: A big wooden crate bursting open with hundreds of colourful knitted scarves from home.
   kind: thing
   skills:
   - [Tailoring, mends the holes and folds them into neat bundles, Work]
-  - [Survival, takes the warmest ones and rolls them up tightly against the damp, Work]
+  - [Survival, rolls them all up tightly against the damp, Work]
   holds: [goods]
   rooms: [Hill of unread letters, Candlelit dugout, "Inside a giant's helmet"]
   after: The crate is empty, with one thread of red wool hanging out of it.
@@ -137,7 +137,7 @@ curios:
   - [Cooking, "carves the goose fairly, down to the last slice", "Work, then all Rest"]
   - [Spirit, "says a blessing for both armies, and everyone eats in peace", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Old poppy battlefield, Field of hanging arrows, Crater mirrors]
+  rooms: [Old poppy battlefield, Field of hanging arrows, Flooded craters]
   after: Only goose bones, crumbs and empty glasses are left under the white flag.
 - name: Catapult full of mud
   concept: A catapult with its arm pulled down and its big basket full of wet brown mud.
@@ -183,5 +183,5 @@ curios:
   - [Melee, cuts a path right through it with an axe, Attack]
   - [Magic, bends the pikes aside with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Edge of the smoke, Endless trench, Crater mirrors]
+  rooms: [Edge of the smoke, Endless trench, Flooded craters]
   after: A wide path leads right through the middle of the thicket.

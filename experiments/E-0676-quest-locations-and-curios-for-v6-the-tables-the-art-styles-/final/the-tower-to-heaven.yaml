@@ -79,7 +79,7 @@ curios:
   - [Mining, taps every brick with a hammer and hears the hollow one, Work]
   - [Artistry, sees that one of the bricks has brush strokes on it, Work]
   holds: [loot box]
-  rooms: [Brickyard, Floor in the clouds]
+  rooms: [Foot of the tower, Floor in the clouds]
   after: The stack of bricks has a dark hole in its middle, and the box is gone.
 - name: Proud stone carrier
   concept: A muscular orc woman with a huge white stone block on her shoulders and trembling knees, too proud to put it down.
@@ -144,7 +144,7 @@ curios:
   - [Melee, cuts the rope just when the guards pass below, Attack]
   - [Ranged, shoots the rope through just when the guards pass below, Attack]
   holds: [next fight easier]
-  rooms: [Crane terrace, Ramp around the tower]
+  rooms: [Ramp around the tower, Village on the tower]
   after: The cut end of the rope dangles from the crane, and the net of bricks is gone.
 - name: Quarrelling builders
   concept: An orc man and a catfolk woman on a heap of rubble, throwing bricks because neither understands a word of the other.
@@ -156,7 +156,7 @@ curios:
   rooms: ["Builders' tent town", Hall of arches]
   after: They sit side by side on the heap of rubble, shaking hands and laughing.
 - name: Foreman with a horn
-  concept: A foreman with a halo and blank glowing eyes, a slate in one hand, blowing into a horn because he counts strangers.
+  concept: A foreman with a halo and blank glowing eyes, a slate in one hand, blowing a horn because he has counted strangers.
   kind: person
   skills:
   - [Leadership, "marches the squad past him in step, like any gang of workers", Talk]

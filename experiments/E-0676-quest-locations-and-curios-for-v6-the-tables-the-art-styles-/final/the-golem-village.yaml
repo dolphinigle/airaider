@@ -91,14 +91,14 @@ curios:
   rooms: [Street of giant doors, "Golems' parlour"]
   after: She stands in front of the giant chair with her hands on her hips and laughs.
 - name: Rune-binder at rest
-  concept: A wolfkin woman in a silk dressing gown, lying on her back over a cushioned barrel, with slices of cucumber on her eyes.
+  concept: A wolfkin woman in a thick work coat and boots, resting on her back over a cushioned barrel, with slices of cucumber on her eyes.
   kind: person
   skills:
   - [Roguery, "creeps up, rolls her over and ties her to the barrel", Walk]
   - [Artistry, "speaks like one of her servants and asks her to turn over, please", Work]
   holds: [captive]
   rooms: [Giant bench green, Giant washing square]
-  after: She lies belly down over the barrel with a furious face, her wrists and ankles roped to it, one slice of cucumber on her nose.
+  after: She hangs over the barrel like a sack of flour, with a furious face, her wrists and ankles roped to it, one slice of cucumber on her nose.
   classic: tied over a saddle or barrel
 - name: Crystal sunflower
   concept: A big stone flower pot with a sunflower of clear yellow crystal in it, taller than a person.
@@ -153,7 +153,7 @@ curios:
   - [Magic, pulls the carpet beater out of its hand with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Street of giant doors, Giant washing square]
-  after: It stands beside the carpet with its arms hanging down, the broken beater on the ground.
+  after: It stands beside the carpet with its arms hanging down, the carpet beater on the ground.
 - name: Golem in a nightcap
   concept: A mossy stone golem asleep on a stone stool in a striped nightcap, with one eye just beginning to open.
   kind: person
@@ -171,7 +171,7 @@ curios:
   - [Animal Handling, talks to it softly from the front and gives it a carrot, Work]
   - [Nature, pulls a fresh sweet carrot out of the earth and holds it out, Work]
   holds: ["danger: one injury"]
-  rooms: [Perfect cabbage garden, Stone bread bakery]
+  rooms: [Perfect cabbage garden, Gate of flower pots]
   after: It stands on all four feet with its ears up, chewing a carrot.
   classic: stubborn mule or goat
 - name: Golem door guard

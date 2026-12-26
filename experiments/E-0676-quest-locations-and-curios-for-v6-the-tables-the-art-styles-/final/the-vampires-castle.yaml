@@ -81,7 +81,7 @@ curios:
   - [Spirit, drives the ghost out with holy light, Attack]
   - [Melee, strikes the box out of its arms and the ghost out of its helmet, Attack]
   holds: [loot box]
-  rooms: [Castle kitchen, Red carpet corridor]
+  rooms: [Red carpet corridor, Spiral stair tower]
   after: The armour stands dark and still with its arms hanging down, and the box is gone.
 - name: Rusted knight
   concept: A wolfkin woman standing in a full suit of rusty armour, unable to move, her unhappy face looking out of the open helmet.
@@ -96,10 +96,10 @@ curios:
   concept: A broad orc woman with a ring of keys at her belt, sitting on an iron ball and polishing a big iron collar.
   kind: person
   skills:
-  - [Leadership, "orders her, like the captain of the guard, to try the collar on herself", Talk]
+  - [Negotiation, "doubts that the collar still locks, and she proves it on her own neck", Talk]
   - [Intimidation, roars at her until she puts her own collar on, Angry]
   holds: [captive]
-  rooms: [Castle guard room, Spiral stair tower]
+  rooms: [Castle guard room, Spiral stair tower, Castle kitchen]
   after: She sits on the iron ball and sulks, chained to it by the collar around her neck, her wrists in irons.
   classic: iron collar and chain
 - name: Vampire dust
@@ -135,9 +135,9 @@ curios:
   kind: thing
   skills:
   - [Doctor, binds everyone's wounds and sends them all to bed, "Work, then all Rest"]
-  - [Artistry, plays a lullaby until everyone has slept well, "Work, then all Rest"]
+  - [Artistry, reads a very boring story aloud until everyone has slept well, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Fireside drawing room, Red carpet corridor]
+  rooms: [Fireside drawing room, Organ room]
   after: The blankets are rumpled, and the flat pillows lie all over the bed.
 - name: Three occupied coffins
   concept: Three closed black coffins leaning side by side in a wooden rack, with a pair of polished shoes in front of each.

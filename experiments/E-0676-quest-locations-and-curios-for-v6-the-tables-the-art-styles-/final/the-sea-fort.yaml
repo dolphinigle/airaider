@@ -79,7 +79,7 @@ curios:
   - [Nature, "pours fresh water over it, which sea mussels cannot stand, and they let go", Work]
   - [Alchemy, loosens the shells with a few drops of acid, Work]
   holds: [loot box]
-  rooms: [Round inner harbour, Mussel-crusted barracks]
+  rooms: [Round inner harbour, Causeway through the surf]
   after: The lump has fallen apart into a heap of loose mussels, and the box is gone.
 - name: Last guard on watch
   concept: An orc woman in a soaked uniform, standing guard with her halberd although the fort has fallen, mussels growing on her boots.
@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Intimidation, "roars the word traitor at him, and he drops the pearls and gives up", Angry]
-  - [Melee, knocks the sword out of his hand before he can stand up, Attack]
+  - [Melee, knocks his sword away before he can draw it, Attack]
   holds: [captive]
   rooms: [Flooded sea gate, Fort courtyard]
   after: He sits on the barrel with a sour face, a small but very heavy anchor chained to both his wrists.
@@ -114,7 +114,7 @@ curios:
   concept: An old rowing boat on two blocks, filled with earth, in which the soldiers have grown rows of fat cabbages.
   kind: thing
   skills:
-  - [Cooking, cuts the best heads and packs them in a sack, Work]
+  - [Cooking, "pulls them up, trims them and packs them in a sack", Work]
   - [Survival, "digs them up with their roots, so that they stay fresh", Work]
   holds: [goods]
   rooms: [Fort courtyard, Round inner harbour]
@@ -144,7 +144,7 @@ curios:
   - [Athletics, "pushes it all the way round on its track, against the merfolk", Work]
   - [Ranged, "turns it round and aims it exactly at the merfolk's stairs", Work]
   holds: [next fight easier]
-  rooms: [Round cannon gallery, Fort roof]
+  rooms: [Round cannon gallery, Flooded sea gate]
   after: The cannon has been turned right round on its track and points the other way, ready with a fresh fuse.
   classic: cannon to turn round
 - name: Electric eel on a post
@@ -160,7 +160,7 @@ curios:
   concept: A merman lookout staring through a long brass spyglass on a stand, with an alarm horn ready on his belt.
   kind: person
   skills:
-  - [Artistry, "paints a calm, empty sea and hangs it in front of the glass", Work]
+  - [Artistry, "paints a calm, empty sea and sticks it on the end of the glass", Work]
   - [Roguery, creeps up and sticks a postcard of the sea on the end of the glass, Walk]
   holds: ["danger: next fight harder"]
   rooms: [Fort roof, Spiral cannon ramp]

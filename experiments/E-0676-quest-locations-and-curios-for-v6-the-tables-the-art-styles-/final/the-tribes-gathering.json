@@ -1,0 +1,459 @@
+{
+ "location": "The tribes' gathering",
+ "enemy": "Wolfkin Tribes",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Path of tribe flags",
+   "concept": "A forest path lined with tall poles, each with the painted flag of another tribe: a claw, a moon, a hawk, a fish.",
+   "ground": "Trodden forest earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Camp of all tribes",
+   "concept": "A wide meadow crowded with tall tents painted with red wolves, white moons and blue rivers, high forest all around.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "nomads' tent camp"
+  },
+  {
+   "name": "Wrestling ring",
+   "concept": "The sand of a round wrestling ring, with a thick rope on posts at its edge and rows of log benches rising behind.",
+   "ground": "Raked yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of cooking pits",
+   "concept": "A long row of smoking cooking pits with spits, huge kettles and stacks of plates, at the edge of a forest.",
+   "ground": "Ash-grey earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swap market",
+   "concept": "A market under leather awnings, with antlers, bows, pots and bundles of furs laid out on low tables.",
+   "ground": "Flattened dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Log-running pond",
+   "concept": "A forest pond with peeled logs floating in rows for the log-running race, and coloured flags along its far side.",
+   "ground": "A flat grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Axe-throwing lane",
+   "concept": "A lane between tall trees, with painted slices of giant tree trunks standing at its end and axes sticking in them.",
+   "ground": "Earth and wood chips",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Face painters' tent",
+   "concept": "A bright tent full of small mirrors and bowls of colour, fierce painted wolf faces all over its walls.",
+   "ground": "Paint-splashed hides",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ring of great drums",
+   "concept": "A half circle of drums as big as cottages on strong wooden stands, painted with running wolves.",
+   "ground": "Earth stamped hard",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hammock grove",
+   "concept": "A grove of old beeches with dozens of fur hammocks hung between their trunks and small lanterns in the branches.",
+   "ground": "Dry brown leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great gathering fire",
+   "concept": "A bonfire as high as a house in the middle of a meadow, with a ring of tall wooden wolves sitting around it.",
+   "ground": "Warm stamped earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tent of twelve chieftains",
+   "concept": "A vast open tent with twelve high seats in a half circle, each made from the horns of a different beast.",
+   "ground": "Red woven carpets",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Betting woman",
+   "concept": "A grinning orc woman behind a barrel with two bowls of gold on it, taking bets on the next wrestling match.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "bets on the squad and wins the match",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "knows the wrestlers of every tribe and bets on the right one",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wrestling ring",
+    "Camp of all tribes"
+   ],
+   "after": "She scratches her head behind two empty bowls."
+  },
+  {
+   "name": "Greased pole",
+   "concept": "A smooth wooden pole, twice as high as a person, shining with grease, a small box at its very top as the prize.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "rubs both hands with sand and climbs up",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "knocks the box down with a blunt arrow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Path of tribe flags",
+    "Log-running pond"
+   ],
+   "after": "There is nothing left at the top of the pole."
+  },
+  {
+   "name": "Arm-wrestling champion",
+   "concept": "A wolfkin woman with huge arms, her elbow on a tree stump, yawning, because nobody dares to wrestle her any more.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pushes her arm down after a long struggle, and she is delighted",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "promises her stronger enemies than she has ever met",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Wrestling ring",
+    "Hammock grove"
+   ],
+   "after": "She stands beside the stump with a wide grin, one arm bent to show its muscles, a travel bag on her back.",
+   "classic": "arm-wrestling champion"
+  },
+  {
+   "name": "False wolfkin",
+   "concept": "A sly human woman with false wolf ears and a fox tail on a string, hiding three stolen purses behind her back.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "starts a dance in which every tail must wag, and hers falls off",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "sneaks up and rolls her up in a painted tent hide",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Face painters' tent",
+    "Swap market"
+   ],
+   "after": "Only her sour face and her roped hands look out of a rolled-up painted tent hide, the false ears over one eye."
+  },
+  {
+   "name": "Lifting stone",
+   "concept": "A round lump of black star iron with two rope handles, on a low heap of sand, which no wrestler has ever lifted.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts it into pieces with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Mining",
+     "finds its hidden crack and breaks it up with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Wrestling ring",
+    "Axe-throwing lane"
+   ],
+   "after": "Only the heap of sand is left, with the two rope handles on it."
+  },
+  {
+   "name": "Blanket trader",
+   "concept": "A friendly dragonkin man beside a high stack of striped blankets, shaking his head at a gold coin, for he only swaps.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "swaps an old hat, two spoons and a good joke for the blankets",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "sews him a new shirt collar in exchange for the blankets",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Swap market",
+    "Camp of all tribes"
+   ],
+   "after": "He waves happily, with only one striped blanket left beside him."
+  },
+  {
+   "name": "Man with golden apple",
+   "concept": "A nervous elf man standing very straight before a round wooden target, a golden apple on his head as the prize for a good shot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "knocks the apple off with a well-thrown pebble",
+     "Attack"
+    ],
+    [
+     "Leadership",
+     "tells him that he may go home, and he gladly hands over the apple",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Axe-throwing lane",
+    "Path of tribe flags"
+   ],
+   "after": "He leans on the target and wipes his forehead, and the apple is gone."
+  },
+  {
+   "name": "Wrestlers' healer",
+   "concept": "A strong wolfkin woman with rolled-up sleeves beside a massage bench, a big bucket of green ointment on her hip.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks her nicely to treat everyone like a champion",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "works beside her, and together they treat everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hammock grove",
+    "Log-running pond"
+   ],
+   "after": "She sits on the bench, tired and content, with the empty bucket beside her."
+  },
+  {
+   "name": "Pots of war paint",
+   "concept": "Three big clay pots of war paint, red, white and black, on a low bench, with thick brushes standing in them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints such terrible faces on everyone that enemies lose heart",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "paints holy signs on everyone against the curses of bone witches",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Ring of great drums",
+    "Axe-throwing lane"
+   ],
+   "after": "The three pots are scraped empty.",
+   "classic": "war paint pot"
+  },
+  {
+   "name": "Juggler of burning bones",
+   "concept": "A laughing bare-chested wolfkin man juggling five burning bones, far too drunk, sparks flying in all directions.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "joins in and catches one bone after the other",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jumps in and snatches all five out of the air",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Row of cooking pits",
+    "Ring of great drums"
+   ],
+   "after": "He bows deeply, and the five bones smoke in a bucket of water beside him."
+  },
+  {
+   "name": "Bard singing of battle",
+   "concept": "A wild-haired elf bard with a small harp, standing on a box and singing of battle until every warrior wants a fight.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays him to sing a love song instead",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells him that only the greatest bards dare to sing of love",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Camp of all tribes",
+    "Face painters' tent"
+   ],
+   "after": "He sits on the box with closed eyes and a dreamy smile, playing softly.",
+   "classic": "bard who sings of battle"
+  },
+  {
+   "name": "Bison with ribbons",
+   "concept": "A snorting bison with coloured ribbons on its horns, which has thrown off every rider today, scraping the ground with one foot.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it behind the ears until it sighs and lies down",
+     "Work"
+    ],
+    [
+     "Nature",
+     "feeds it sweet clover until it lies down to chew",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Path of tribe flags",
+    "Swap market"
+   ],
+   "after": "It lies on the ground and chews peacefully, its eyes half closed."
+  },
+  {
+   "name": "Antler gate guard",
+   "concept": "A huge wolfkin man before a closed gate of antlers, one hand behind his ear, for only guests who can howl may pass.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "howls so loudly that his ears fold back",
+     "Angry"
+    ],
+    [
+     "Lore",
+     "knows the greeting howl of his own tribe",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Path of tribe flags",
+    "Row of cooking pits",
+    "Log-running pond"
+   ],
+   "after": "He stands aside with a deep bow, and the gate of antlers is wide open."
+  }
+ ]
+}

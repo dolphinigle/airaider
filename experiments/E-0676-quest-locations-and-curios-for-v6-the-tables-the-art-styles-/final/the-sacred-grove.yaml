@@ -80,7 +80,7 @@ curios:
   - [Negotiation, "agrees on a price for the wood, and ropes the hand she holds out for the money", Talk]
   - [Intimidation, roars at her until she drops the saw and gives up, Angry]
   holds: [captive]
-  rooms: [Fallen giant tree, Forest clearing]
+  rooms: [Fallen giant tree, Forest clearing, Trees with faces]
   after: She sits on the stack with a sour face, her hands roped together and her arms tied to her sides with holy ribbons.
   classic: roped hands
 - name: Badger with gold strings
@@ -99,7 +99,7 @@ curios:
   - [Tailoring, undoes the tight knots with a needle, Work]
   - [Melee, cuts all the ribbons with one blow, Attack]
   holds: [loot box]
-  rooms: [Ribbon birches, Willow tent]
+  rooms: [Forest clearing, Willow tent]
   after: The two slim birches stand there with loose ribbons hanging from them, and the box is gone.
 - name: Giant glowing acorn
   concept: An acorn as big as a barrel, standing upright in the moss, with golden light shining through a crack in its shell.
@@ -182,6 +182,6 @@ curios:
   - [Lore, greets him with the polite old words that trees expect, Talk]
   - [Leadership, praises his long watch and gives him the rest of the day off, Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Trees with faces, Fern gully, Two gate oaks]
+  rooms: [Ribbon birches, Fern gully, Two gate oaks]
   after: He smiles and holds both branch arms high, and the path under them is open.
   classic: talking tree

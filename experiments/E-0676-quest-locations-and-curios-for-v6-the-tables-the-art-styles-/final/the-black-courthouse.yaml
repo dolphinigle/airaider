@@ -128,7 +128,7 @@ curios:
   - [Animal Handling, "bows to it politely, and it bows back until the chain slides off", Talk]
   - [Roguery, sneaks up while it blinks and lifts the chain off, Walk]
   holds: [valuable item]
-  rooms: [Red law library, Hall of the broken clock]
+  rooms: [Red law library, "Judges' wig room"]
   after: The owl sits on its perch with its wig over one eye, and the golden chain is gone.
 - name: Giant steamed pudding
   concept: A steaming brown pudding as big as a barrel on a silver dish, with cherries on top and a jug of yellow sauce.
@@ -143,8 +143,8 @@ curios:
   concept: A small desk with a big arrest paper, still without a name, beside a candle and a stick of red wax.
   kind: thing
   skills:
-  - [Lore, "fills in the names of the next guards, without one mistake", Work]
-  - [Crafting, "carves the judge's seal out of half a potato and stamps the paper", Work]
+  - [Lore, "fills in the names of the next guards and seals it", Work]
+  - [Crafting, "writes in the next guards and stamps it with a seal cut from a potato", Work]
   holds: [next fight easier]
   rooms: ["Lawyers' wooden booths", Hall of the broken clock]
   after: The arrest paper is filled in and has a fat, shiny red seal, ready for the next guards.
@@ -182,5 +182,5 @@ curios:
   - [Mining, finds the crack in its handle and splits it in two, Work]
   - [Magic, breaks it in two with a thunderclap, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Cage lift cellar, "Judges' wig room", Black courthouse front]
+  rooms: [Cage lift cellar, Hall of the accused, Black courthouse front]
   after: The hammer lies there in two halves, with a wide gap between them.

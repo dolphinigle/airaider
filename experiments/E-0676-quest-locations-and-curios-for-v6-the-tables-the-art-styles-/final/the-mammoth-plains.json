@@ -1,0 +1,458 @@
+{
+ "location": "The mammoth plains",
+ "enemy": "Wolfkin Tribes",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Road of tusks",
+   "concept": "A road across a frozen yellow plain, marked on both sides by pairs of tall tusks stuck in the ground.",
+   "ground": "Hard frozen earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of footprints",
+   "concept": "A flat plain covered with round mammoth footprints as big as cartwheels, each one frozen over like a small mirror.",
+   "ground": "Frozen brown mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Smooth rubbing rocks",
+   "concept": "A group of giant boulders rubbed smooth and shiny by mammoths, with tufts of long brown wool in every crack.",
+   "ground": "Short stiff grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bone tent camp",
+   "concept": "A camp of round hide tents held up by mammoth bones, with two curved tusks over every door.",
+   "ground": "Trampled yellow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a bone tent",
+   "concept": "The inside of a round tent, its walls made of stacked jaw bones and hides, with a small smoky fire.",
+   "ground": "Thick brown hides",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mammoth combing stands",
+   "concept": "Wooden stands as high as houses on both sides of a wide gap, hung with giant combs and shears, with ladders between.",
+   "ground": "Dry scattered straw",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen water hole",
+   "concept": "A wide frozen pond with a big black hole broken in its ice, and a ring of trampled reeds.",
+   "ground": "A frozen mud bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of frozen earth",
+   "concept": "A high bank of frozen brown earth, cut open by a river long ago, with giant ribs and leg bones sticking out of it.",
+   "ground": "Flat frozen gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dwarf tree hollow",
+   "concept": "A windless hollow with a wood of tiny crooked birches, none higher than a person, between big mossy boulders.",
+   "ground": "Soft yellow moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Huts on runners",
+   "concept": "A row of wooden huts on giant sledge runners, with smoking chimneys and mammoth harness hanging on their walls.",
+   "ground": "Hard flat snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mammoth graveyard",
+   "concept": "A wide shallow valley where the mammoths go to die, white skeletons standing in the yellow grass as far as you can see.",
+   "ground": "Frosty yellow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great tusk tent",
+   "concept": "An enormous round tent held up by a hundred tusks that meet in a point, high above one great fire.",
+   "ground": "Dark woven felt",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Coins in mammoth dung",
+   "concept": "A steaming heap of mammoth dung as high as a person's chest, the gold coins of a swallowed purse shining in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the coins out with a shovel and a straight face",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows that it is only chewed grass, and picks the coins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Field of footprints",
+    "Frozen water hole"
+   ],
+   "after": "The heap has a big hole in its side and not one coin in it."
+  },
+  {
+   "name": "Skull with a box",
+   "concept": "A mammoth's skull without tusks, a small iron box jammed tight between its big teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "pulls the box out like a bad tooth",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "opens the jaws a little with a wedge and takes the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wall of frozen earth",
+    "Bone tent camp"
+   ],
+   "after": "There is only a dark gap between the teeth of the skull."
+  },
+  {
+   "name": "Hunter in mammoth suit",
+   "concept": "A dragonkin huntress in the front half of a shaggy mammoth suit, sitting on a rock, because her back half has run away.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that in this company nobody runs away",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay, even for half a mammoth",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Smooth rubbing rocks",
+    "Dwarf tree hollow"
+   ],
+   "after": "She sits there laughing, the mammoth mask pushed up on her horns and a long spear over her shoulder.",
+   "classic": "monster hunter"
+  },
+  {
+   "name": "Proud mammoth rider",
+   "concept": "A proud wolfkin man in a rider's red leather coat, polishing a huge mammoth saddle on a wooden stand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up, tips him over the saddle and ties him on",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "asks him how riders tie themselves on, and pulls the last knot tight",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Mammoth combing stands",
+    "Huts on runners"
+   ],
+   "after": "He lies belly down over his own saddle, his wrists and ankles roped to the stand and his face as red as his coat.",
+   "classic": "tied over a saddle or barrel"
+  },
+  {
+   "name": "Curled mammoth tusk",
+   "concept": "A single white tusk curled like a giant snail shell, higher than a person, stuck in a mound of frozen earth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the frozen earth open with a pickaxe and pulls it out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "thaws the frozen earth with a red-hot iron and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Field of footprints",
+    "Dwarf tree hollow"
+   ],
+   "after": "Only the mound of earth is left, with a deep hole in it.",
+   "classic": "mammoth tusk"
+  },
+  {
+   "name": "Hill of mammoth wool",
+   "concept": "A heap of soft brown mammoth wool, higher than a person, with a wooden comb as big as a rake leaning on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "spins a thread to test it and packs up the softest wool",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "stamps all of it down into three sacks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Smooth rubbing rocks",
+    "Huts on runners"
+   ],
+   "after": "Only the big comb is left, with a few brown hairs in its teeth."
+  },
+  {
+   "name": "Harp of mammoth bone",
+   "concept": "A harp made of a mammoth's jaw, higher than a person, with strings of pure gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays one last song on it and winds the strings off",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows in which order such strings must be loosened",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Inside a bone tent",
+    "Bone tent camp"
+   ],
+   "after": "The jaw stands there without a single string."
+  },
+  {
+   "name": "Tub of mammoth milk",
+   "concept": "A wide wooden tub of warm mammoth milk, steaming in the cold, with a ladle and a row of horn cups.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "stirs honey into it and gives everyone a big cup",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "knows that hunters live on it all winter, and fills every cup",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Mammoth combing stands",
+    "Inside a bone tent"
+   ],
+   "after": "The tub is empty, and the horn cups stand upside down on its edge."
+  },
+  {
+   "name": "Rack of throwing ropes",
+   "concept": "A wooden rack hung with throwing ropes, each with three round stones at its ends to trip up running legs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shows everyone how to throw them around a warrior's legs",
+     "Work"
+    ],
+    [
+     "Melee",
+     "shows everyone how to swing them in a fight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Road of tusks",
+    "Huts on runners"
+   ],
+   "after": "The rack is empty, with one round stone lying under it."
+  },
+  {
+   "name": "Stone-throwing rib",
+   "concept": "A giant rib bent back on a wooden frame, a basket of sharp stones on its tip, its rope about to snap.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "winds the rope off slowly, turn by turn",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds the rib with both arms and lets it up slowly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Road of tusks",
+    "Wall of frozen earth"
+   ],
+   "after": "The rib stands up straight on its frame, and the stones lie in a heap at its foot."
+  },
+  {
+   "name": "Sniffing tracker",
+   "concept": "A wolfkin woman on her hands and knees, her nose close to the ground, following the squad's trail to lead the others here.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "blows a cloud of pepper dust over the trail",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "grates a whole horseradish over the trail",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Frozen water hole",
+    "Road of tusks"
+   ],
+   "after": "She sits there sneezing, with a red nose and watering eyes."
+  },
+  {
+   "name": "Mammoth with long hair",
+   "concept": "An angry brown mammoth that cannot see for the hair over its eyes, stamping and swinging its tusks.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "ties its hair up with a big red ribbon",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "calms it with a low voice and ties its hair up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Smooth rubbing rocks",
+    "Mammoth combing stands"
+   ],
+   "after": "It stands there calmly and looks around with big brown eyes, its hair tied up in a neat red bow."
+  },
+  {
+   "name": "Sleeping mammoth",
+   "concept": "An enormous old grey mammoth, fast asleep on its side right across the way.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles it behind the ear until it gets up",
+     "Work"
+    ],
+    [
+     "Nature",
+     "wakes it with a bundle of sweet hay, held up high",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Road of tusks",
+    "Bone tent camp",
+    "Wall of frozen earth"
+   ],
+   "after": "It stands there blinking on its four thick legs, and the way leads right under its belly."
+  }
+ ]
+}

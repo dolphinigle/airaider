@@ -69,7 +69,7 @@ curios:
   concept: A stout man in a fur collar, sitting on a bulging sack of gold and offering it to anybody who knows the way out.
   kind: person
   skills:
-  - [Survival, "shows him the way by the moss, which grows on the north side", Work]
+  - [Survival, "finds north by the moss on the walls, and draws him a map", Work]
   - [Lore, "knows how such mazes were built, and draws him a map", Work]
   holds: [gold]
   rooms: [Narrow maze passage, Crossing of stone bulls]
@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Survival, lays a rope snare behind her and pulls it tight, Work]
-  - [Intimidation, "roars, and she jumps back right into a rope snare", Angry]
+  - [Intimidation, "lays a rope snare behind her and roars, and she jumps back into it", Angry]
   holds: [captive]
   rooms: [Dead end of arrows, Crossing of stone bulls]
   after: She sits on the ground with a rope snare tight around her ankles, its rope wound around her wrists and chalk all over her face.

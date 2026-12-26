@@ -96,7 +96,7 @@
   },
   {
    "name": "Toppled lantern terrace",
-   "concept": "A wide stone terrace high on the hill, with rows of fallen stone lanterns and a far view over misty woods.",
+   "concept": "A wide stone terrace high on the hill, with rows of fallen stone lanterns and a far view over wooded hills.",
    "ground": "Cracked stone slabs",
    "cover": "outdoors",
    "holds": [
@@ -223,8 +223,8 @@
     "loot box"
    ],
    "rooms": [
-    "Slope of stone foxes",
-    "Toppled lantern terrace"
+    "Toppled lantern terrace",
+    "Hidden fox shrine"
    ],
    "after": "The stone fox sits there with one paw in the air and nothing under it."
   },
@@ -426,7 +426,7 @@
    ],
    "rooms": [
     "Toppled lantern terrace",
-    "Old dance stage"
+    "Slope of stone foxes"
    ],
    "after": "He bows deeply with folded wings, the staff lying on the ground in front of him."
   },

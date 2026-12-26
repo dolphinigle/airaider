@@ -1,0 +1,187 @@
+location: The field of swords
+enemy: Western Kingdom
+land: Sanctum
+rooms:
+- name: Road of stone knights
+  concept: A grassy road leading up a green hill between two rows of weathered stone knights, each leaning on a sword.
+  ground: Short soft grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gate of crossed swords
+  concept: Two giant stone swords crossed high above the path like a gate, with a green hill behind them.
+  ground: Worn white flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of old swords
+  concept: A wide green hillside where hundreds of old swords stand in the grass, some rusty and some overgrown with flowers.
+  ground: Thick mossy turf
+  cover: outdoors
+  holds: [fight, curio]
+  classic: field of swords
+- name: Knights' graveyard
+  concept: Neat rows of low white gravestones under slender birches, an old helmet lying on top of each stone.
+  ground: Mown green grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shield oak
+  concept: One huge old oak standing all alone, with a hundred painted shields hanging in its branches.
+  ground: Flat bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pond of swords
+  concept: A dark, round pond with sword hilts sticking out of the still water, and white irises along its far bank.
+  ground: A flat mossy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pilgrims' shelter
+  concept: A long open shed with stone benches, a row of walking sticks, and little wax swords hanging from its beams.
+  ground: Swept stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Cold sword forge
+  concept: A small round forge with a cold hearth, its walls covered with bent and broken swords waiting to be mended.
+  ground: Old sooty bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: White hill chapel
+  concept: The inside of a small white chapel with plain benches, and one tall window of golden glass shaped like a sword.
+  ground: White stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Helmet crypt
+  concept: A low, dark vault below the chapel, with candles burning in hundreds of upturned helmets along its walls.
+  ground: Cold grey slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Ring of giant swords
+  concept: The bare top of a hill, with a ring of ancient swords as high as towers standing around it.
+  ground: Flat windswept grass
+  cover: outdoors
+  holds: [fight, boss]
+- name: First king's tomb
+  concept: A white domed hall inside the hill, where a stone king as high as a church sits with both hands on his sword.
+  ground: Smooth white marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Pierced war chest
+  concept: An iron-bound war chest nailed shut by a long sword right through its lid, gold coins shining in the split wood.
+  kind: thing
+  skills:
+  - [Smithing, heats the blade until it slides out of the lid, Work]
+  - [Melee, knocks the sword out with one heavy blow, Attack]
+  holds: [gold]
+  rooms: [Shield oak, Cold sword forge, Road of stone knights]
+  after: The lid is open with a long slit in it, and the chest is empty.
+- name: Cross with a door
+  concept: A thick stone cross with a small barred iron door in its foot, a little box behind the bars.
+  kind: thing
+  skills:
+  - [Roguery, picks the old lock, Work]
+  - [Crafting, takes the little door off its hinges and hangs it back, Work]
+  holds: [loot box]
+  rooms: [Road of stone knights, "Knights' graveyard"]
+  after: The little iron door stands open, and there is nothing behind it.
+- name: Tired sword polisher
+  concept: A wolfkin man with a cloth and an oil can, holding one shining sword beside a wheelbarrow of rusty ones.
+  kind: person
+  skills:
+  - [Leadership, "tells him that a good sword is for fighting, not for polishing", Talk]
+  - [Negotiation, promises him that he will only ever have to polish one sword, Talk]
+  holds: [recruit]
+  rooms: [Cold sword forge, "Pilgrims' shelter"]
+  after: He grins with the shining sword on his shoulder, and his cloth lies on the rusty ones.
+- name: Holy sword seller
+  concept: A grinning elf man beside an old wooden pillory, which he has hung full of stolen holy swords with price tags.
+  kind: person
+  skills:
+  - [Roguery, creeps up and shuts the pillory over his neck and hands, Walk]
+  - [Negotiation, "asks if the pillory is for sale too, and he shows how well it fits", Talk]
+  holds: [captive]
+  rooms: ["Pilgrims' shelter", Gate of crossed swords]
+  after: He stands locked in the pillory by his neck and both wrists, with a price tag hanging from his nose.
+  classic: pillory
+- name: Giant's sword point
+  concept: The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel full of tiny stars.
+  kind: thing
+  skills:
+  - [Smithing, cuts the starry steel into bars, Work]
+  - [Mining, breaks the starry steel off with a pickaxe, Work]
+  holds: [material]
+  rooms: [Pond of swords, Road of stone knights]
+  after: Only a jagged, knee-high stump of dark steel is left in the mound.
+- name: Rack of chapel cheeses
+  concept: A wooden rack with rows of round white cheeses in green herbs, made by the monks of the chapel.
+  kind: thing
+  skills:
+  - [Cooking, taps the cheeses and wraps up the ripe ones, Work]
+  - [Survival, packs them in cool wet leaves for the road, Work]
+  holds: [goods]
+  rooms: ["Pilgrims' shelter", White hill chapel]
+  after: The rack is bare, with a few green herbs left on its boards.
+- name: Sword in the stone
+  concept: A shining sword stuck in a white stone up to its hilt, with dozens of torn gloves lying around it.
+  kind: thing
+  skills:
+  - [Lore, reads the worn words on the stone and turns the sword instead of pulling, Work]
+  - [Athletics, pulls and pulls until it gives, Work]
+  holds: [valuable item]
+  rooms: [Shield oak, White hill chapel, Gate of crossed swords]
+  after: Only a narrow empty slot is left in the stone, with the torn gloves around it.
+  classic: sword in the stone
+- name: Blessing stone lady
+  concept: A white stone lady on a low pedestal, holding out both hands, with warm golden light dripping from her fingers.
+  kind: thing
+  skills:
+  - [Spirit, kneels down with everyone under her hands and prays, "Work, then all Rest"]
+  - [Doctor, "holds everyone's wounds under the golden light", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [White hill chapel, "Knights' graveyard", Pond of swords]
+  after: She stands there with a small smile, and the light on her hands has gone out.
+  classic: blessing statue
+- name: Knights' oath stone
+  concept: A waist-high stone with many handprints worn deep into its top, each of them glowing softly gold.
+  kind: thing
+  skills:
+  - [Spirit, "lays everyone's hands in the prints and speaks the oath, and their courage grows", Work]
+  - [Lore, knows the old oath by heart and lets everyone swear it on the stone, Work]
+  holds: [next fight easier]
+  rooms: [Gate of crossed swords, Shield oak, Helmet crypt]
+  after: The handprints in the stone are dark and grey.
+- name: Lightning sword
+  concept: A tall black sword stuck in a heap of stones, lightning jumping from its hilt to the ground on all sides.
+  kind: thing
+  skills:
+  - [Smithing, "hangs an iron chain on the hilt, which leads the lightning into the ground", Work]
+  - [Alchemy, "knows that iron leads lightning away, and hangs a chain on the hilt", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Field of old swords, Pond of swords, Gate of crossed swords]
+  after: An iron chain hangs from the hilt down to the ground, and the lightning is gone.
+- name: Ravens on a helmet
+  concept: Three big ravens on an old helmet on a post, croaking so loudly that the whole hill can hear them.
+  kind: animal
+  skills:
+  - [Animal Handling, holds a dark coat over them until they think it is night, Work]
+  - [Magic, "makes a little night around them, and they fall asleep", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Field of old swords, "Knights' graveyard"]
+  after: They sleep in a row on the helmet with their heads under their wings.
+- name: Ghost at a grave
+  concept: The pale blue ghost of a knight, standing guard with a huge sword beside the white gravestone of his friend.
+  kind: person
+  skills:
+  - [Spirit, lets the soul of his friend speak to him once more, Work]
+  - [Lore, reads the gravestone and greets his friend by name, Talk]
+  holds: ["danger: one injury"]
+  rooms: ["Knights' graveyard", Helmet crypt]
+  after: He sits with his back against the gravestone, smiling, and his sword lies in the grass.
+  classic: one who guards a grave
+- name: Stone knight's sword bar
+  concept: A big living stone knight with glowing eyes, down on one knee, holding his long sword across the way like a barrier.
+  kind: person
+  skills:
+  - [Leadership, "salutes him like a captain, and he salutes back with his sword", Talk]
+  - [Artistry, "plays the old knights' march, and he raises his sword to it", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Gate of crossed swords, Road of stone knights, Helmet crypt]
+  after: He kneels with his sword raised straight up in a salute, and the way is free.

@@ -77,7 +77,7 @@ curios:
   concept: Three big blocks of clear ice stacked on each other, with a small wooden box frozen inside the middle one.
   kind: thing
   skills:
-  - [Melee, splits the middle block with an axe, Attack]
+  - [Melee, chops a hole into the middle block with an axe, Attack]
   - [Magic, melts a hole into the ice with a small flame, Attack]
   holds: [loot box]
   rooms: [Ice quarry, Frozen kitchen]
@@ -128,7 +128,7 @@ curios:
   - [Artistry, carves the crown free with a fine chisel, Work]
   - [Roguery, "warms the crown with a candle and slips it off", Work]
   holds: [valuable item]
-  rooms: [Ice statue gallery, Winter bedroom]
+  rooms: [Winter bedroom, Frost garden]
   after: The ice lady stands there without her crown, the top of her head flat.
 - name: Hot bath tub
   concept: A big round wooden tub full of steaming hot water, with towels over its edge.
@@ -137,7 +137,7 @@ curios:
   - [Doctor, "warms everyone's frozen hands and feet and binds their wounds", "Work, then all Rest"]
   - [Nature, throws in healing herbs and lets everyone bathe, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Winter bedroom, Ice statue gallery]
+  rooms: [Winter bedroom, Frozen kitchen]
   after: The water is cold and grey, and the wet towels lie in a heap against the tub.
 - name: Fire bowl
   concept: A wide iron bowl on three legs with a bright fire in it, and a bundle of unlit torches leaning on it.
@@ -146,7 +146,7 @@ curios:
   - [Survival, "lights a torch for everyone, for vampires fear fire", Work]
   - [Spirit, blesses the fire and lights a holy torch for everyone, Work]
   holds: [next fight easier]
-  rooms: [Palace front, Hall of frozen banners]
+  rooms: [Palace front, Hall of frozen banners, Ice statue gallery]
   after: Only embers are left in the bowl, and the torches are gone.
 - name: Freezing wind head
   concept: A giant head carved out of ice, with puffed cheeks, blowing a storm of snow out of its open mouth.
@@ -170,7 +170,7 @@ curios:
   concept: A huge white bear with red eyes and frost in its fur, standing on its hind legs with its jaws wide open.
   kind: animal
   skills:
-  - [Animal Handling, feeds it fish out of the hand until it is friendly, Work]
+  - [Animal Handling, feeds it fish out of the hand until it is full and sleepy, Work]
   - [Cooking, fries it a big pan of fish, Work]
   holds: ["danger: one injury"]
   rooms: [Giant ice stairway, Palace front]

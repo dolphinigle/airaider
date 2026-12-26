@@ -228,8 +228,8 @@
    "classic": "snake-oil seller"
   },
   {
-   "name": "Nest of stone pearls",
-   "concept": "A white stone stump with a hollow top like a nest, full of round, shimmering stone pearls as big as eggs.",
+   "name": "Bowl of stone pearls",
+   "concept": "A white stone stump with a hollow top like a bowl, full of round, shimmering stone pearls as big as plums.",
    "kind": "thing",
    "skills": [
     [
@@ -250,7 +250,7 @@
     "Blue jelly cavern",
     "Cave behind pink jelly"
    ],
-   "after": "The stone nest is empty except for two dull grey pebbles."
+   "after": "The stone bowl is empty except for two dull grey pebbles."
   },
   {
    "name": "Rack of dye pots",
@@ -259,12 +259,12 @@
    "skills": [
     [
      "Tailoring",
-     "tests the dyes on scraps of cloth and takes the ones that last",
+     "tests each dye on a scrap of cloth and ties the pots shut",
      "Work"
     ],
     [
      "Artistry",
-     "picks out the purest colours and ties the pots shut",
+     "sorts the colours as painters do and ties the pots shut",
      "Work"
     ]
    ],

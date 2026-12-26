@@ -99,7 +99,7 @@ curios:
   - [Intimidation, roars at him to put down the tray and the goose, Angry]
   - [Negotiation, "offers to buy the whole goose, and ties him when he hands it over", Talk]
   holds: [captive]
-  rooms: ["Pilgrims' inn street", Gull terrace]
+  rooms: ["Pilgrims' inn street", Stair between the walls, Gull terrace]
   after: He stands with his neck and both wrists locked in a wooden yoke, the half-bald goose sitting proudly at his feet.
   classic: wooden yoke
 - name: Shining sea thistle
@@ -183,5 +183,5 @@ curios:
   - [Crafting, saws the boat in two and pulls the halves apart, Work]
   - [Melee, chops the boat in two with an axe, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Abbey harbour, Stair between the walls]
+  rooms: [Abbey harbour, Sand road at low tide]
   after: The boat lies in two halves to the left and right, and the gateway is free.

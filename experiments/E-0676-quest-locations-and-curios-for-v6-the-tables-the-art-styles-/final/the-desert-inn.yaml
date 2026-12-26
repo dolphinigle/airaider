@@ -79,7 +79,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, scratches its neck until it lets the box be untied, Work]
-  - [Athletics, jumps onto its back and pulls the box free, Work]
+  - [Athletics, snatches the box and jumps back before it can bite, Work]
   holds: [loot box]
   rooms: [Camel stable, Desert inn gate]
   after: It kneels there chewing with its nose in the air, and the box is gone from its saddle.
@@ -103,14 +103,14 @@ curios:
   after: He lies belly down over the saddle, awake and grumpy, his wrists and ankles roped to the rack.
   classic: bandit asleep; tied over a saddle or barrel
 - name: Lightning glass
-  concept: A branching tree of clear glass, as high as a person, standing in the sand where lightning has struck.
+  concept: A branching tree of clear glass, as high as a person, standing in a heap of sand where lightning has struck.
   kind: thing
   skills:
   - [Mining, taps the glass branches off with a small hammer, Work]
   - [Crafting, saws the branches off and rolls them in cloth, Work]
   holds: [material]
   rooms: [Buried caravan road, Dead palm pond]
-  after: Only a short glass stump is left in the sand.
+  after: Only a short glass stump is left in the heap of sand.
 - name: Pile of carpets
   concept: A pile of folded carpets in red, blue and gold, as high as a person.
   kind: thing

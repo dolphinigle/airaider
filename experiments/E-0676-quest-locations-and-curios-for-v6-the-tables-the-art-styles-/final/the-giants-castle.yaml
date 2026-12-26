@@ -176,7 +176,7 @@ curios:
   - [Mining, hammers a thick wedge between the jaws, Work]
   holds: ["danger: one injury"]
   rooms: [Mouse tunnel, "Giants' castle steps"]
-  after: A thick wedge holds the jaws open for good, and the ham is gone.
+  after: A thick wedge holds the jaws open for good, with the ham still lying between them.
 - name: "Giant's cork"
   concept: "A stone archway stopped up with a giant's bottle cork, higher than a person."
   kind: thing

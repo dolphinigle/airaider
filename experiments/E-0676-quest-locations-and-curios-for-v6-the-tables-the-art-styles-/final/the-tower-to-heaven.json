@@ -170,7 +170,7 @@
     "loot box"
    ],
    "rooms": [
-    "Brickyard",
+    "Foot of the tower",
     "Floor in the clouds"
    ],
    "after": "The stack of bricks has a dark hole in its middle, and the box is gone."
@@ -347,8 +347,8 @@
     "next fight easier"
    ],
    "rooms": [
-    "Crane terrace",
-    "Ramp around the tower"
+    "Ramp around the tower",
+    "Village on the tower"
    ],
    "after": "The cut end of the rope dangles from the crane, and the net of bricks is gone."
   },
@@ -379,7 +379,7 @@
   },
   {
    "name": "Foreman with a horn",
-   "concept": "A foreman with a halo and blank glowing eyes, a slate in one hand, blowing into a horn because he counts strangers.",
+   "concept": "A foreman with a halo and blank glowing eyes, a slate in one hand, blowing a horn because he has counted strangers.",
    "kind": "person",
    "skills": [
     [

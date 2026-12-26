@@ -87,7 +87,7 @@ curios:
   concept: A smiling nun with a healer's bag on her knees, sitting in a tall iron cage for helping the wrong people.
   kind: person
   skills:
-  - [Smithing, "cuts the bars of the door, so that it swings open", Work]
+  - [Smithing, "cuts through the bolt, so that the door swings open", Work]
   - [Roguery, picks the lock of the cage, Work]
   holds: [recruit]
   rooms: [Locked cells, "Nuns' dining hall"]
