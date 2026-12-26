@@ -2,10 +2,10 @@
 id: E-0660
 title: 'Relic subtypes for v6: the table of concrete things, and four a sheet'
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: Which 300 concrete things are v6's relic subtypes, and does a square picture hold four of them well enough for the game?
-verdict:
+verdict: "Yes: 66 effects, 2,112 relics written whole offline (type, name, story, look, hidden event tag) and all drawn as colour woodcuts, four a sheet; no relic AI in v6."
 decisions: [D-1103]
 commit:
 ---
@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2615): START HERE
+## The effects for v6 (points 2558 to 2646): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -60,23 +60,11 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
-**RUNNING SINCE 2026-12-26 09:52 (the designer: "codex sub just got reset \\o/. go and draw all").** Steps 1 to 4 below are done. Drawing: `./draw-all.sh` (ten at once on the subscription, log `raw/icons/sub.log`, stops itself at the limit; start it again to go on); checking: `./follow.sh` (cut and look, `raw/icons/cut.txt`, `look-rest.txt`). Then steps 7 to 10; the page already takes all 2,112 (one file an effect). The subscription's sheets are 1254 px, not 1536 (an icon about 500 px, not 600); the style is the same, scored blind (`stylecheck.py`: 4.8 and 4.8).
-
-**RESUME: THE OTHER SEVEN OF EACH, WHEN THE DESIGNER'S TOKENS RESET (point 2615).** 1,847 icons on 462 sheets of four. Everything is ready: the table is final, the script is tested, nothing is to be designed or asked but step 1.
-1. **Which route.** "Token reset" is read as the Codex subscription's (used up 2026-12-25, point 2358): there it costs nothing. If the designer says to draw before that, the paid API is about $36, up to $41 with redraws. Ask in one line if it is not clear.
-2. **A checkout:** never the play folder's files; a worktree at origin/main or another folder. Link the raw output if it is missing: `ln -s /mnt/work/airaider/airaider-data/experiments/<this folder's name>/raw raw`. All commands run in this folder.
-3. **Deal, once:** `python3 icons.py plan-rest` adds sheets ic-101 to ic-562 to `icons.json` and writes their prompts and `jobs-icons.txt`. Running it again changes nothing. Commit `icons.json` at once: it says which relic is on which sheet.
-4. **One sheet first on the subscription** (not tried yet for these): `./draw.sh ic-101`, then `python3 icons.py cut 101`. The cut must say ok and the background must be clear; it also shows whether the reset has come (`NO IMAGE` = not yet).
-5. **Draw in batches; stop and go on whenever you like** (a drawn sheet is skipped):
-   - subscription: `python3 icons.py todo 40 | xargs -n1 -P4 ./draw.sh`
-   - paid API: `python3 api.py jobs-icons.txt $(python3 icons.py todo 40)` (ten at once, about 50 s each, $0.077 a sheet; all 462 in about 40 minutes)
-6. **After each batch:** `python3 icons.py cut 101 102 …`, then `python3 icons.py look 101 102 …` (Haiku, about 20 sheets in 100 s; one `look` at a time, they share `raw/icons/look.json`). Never look at pictures with Opus.
-7. **What to redraw:** `JOINED` or `EMPTY` in the cut, and icons whose blind name is another thing. Not wrong counts, a loose spark, or a near name (spellbook for cookbook). About 1 in 20: write a look that says how the thing works, as `again.py` does (it changes the look in `raw/table/` and adds new sheets to `icons.json`; copy it with new numbers after ic-562), then `python3 table.py page && cp raw/page/table.json table.json` and `python3 icons.py write`.
-8. **Collect:** `python3 icons.py final` (says N of 2112), then each PNG as WebP, quality 95, into `/mnt/work/airaider/assets/v6/relics/`, commit and push there.
-9. **The page:** `icons.py page` writes one file a star, which is too big for all 2,112 (a file may be 32 MB, an update 64 MB). Write one file an effect at about 300 px instead, and let the table tab load the picked effect's file; the Icons tab keeps the first of each eight. Artifact slug `4bef5c0f-4db3-43f0-bc08-46337d4f0889`; check with `nice -n 19 node check.cjs`.
-10. **Records:** this README, `docs/now/`, concept-art.md "The relic page" (v6 then uses all eight), the assets README.
-
-**After that relics are done** (point 2626: no economy check, no build; v6 is only being designed).
+**ALL 2,112 ICONS ARE DRAWN (point 2646, 2026-12-26): relics are done** (point 2626: no economy check, no build; v6 is only being designed). For the game: `v6/relics/EFFECT-STAR-N.webp` in the assets repo; texts and tags in `table.json`; the page's first tab shows all.
+- **The run:** `icons.py plan-rest` dealt 1,848 onto ic-101 to ic-562; `draw-all.sh` drew them on the Codex subscription, ten at once, 09:52 to 10:50, about 75 s a sheet, no limit met; `follow.sh` cut and looked at each batch beside it. One chance refusal ("violence" on a tool chest, a crossbow, a crown and a chime) passed on the next try. Four sheets had two things run together or the wrong layout (`JOINED`/`EMPTY` in the cut) and were drawn again (`raw/pics/bad/`).
+- **The subscription's sheets are 1254 px, not 1536** (an icon about 500 px, not 600). Same style, scored blind (`stylecheck.py`: 4.8 and 4.8).
+- **What read as another thing:** `misread.py` (Opus judges Haiku's blind names against the types): 195 of 1,848, mostly tools few people know and things without a use in sight. `again2.py deal` gave each a look with the thing at work (a whetstone with a knife on it, chalk with its line, bellows blowing on coals), 49 sheets ic-601 on; `again2.py keep` had Haiku pick old or new side by side: the new one stays for 125 of 196. Judged again (on the new drawings), 67 still read as another thing (`raw/icons/misread.txt`), mostly odd tools (cooper's adze, hoof pick, tally stick); they stay, for the name beside the picture says what they are.
+- **A bad icon the designer names:** add its line to `raw/icons/misread.txt` (id | what is wrong), empty of others, then `again2.py deal`, `draw-all.sh`, `icons.py cut N`, `icons.py page`, `icons.py final`, the WebP into the assets repo, and update the page (slug `4bef5c0f-4db3-43f0-bc08-46337d4f0889`, one file an effect; two calls, 64 MB each).
 
 **THE 265 ICONS ARE DRAWN AND ACCEPTED (point 2615, "looks fine"; 2026-12-26):** the page's first tab. One for each effect at 2, 3, 4 and 5★ (the first of each eight), and the 2★ Painting (`arena-2-5`). For the game: `v6/relics/EFFECT-STAR-N.webp` in the assets repo; the PNG masters are in `raw/icons/final/`, the sheets in `raw/pics/ic-*.png`. 72 sheets with redraws, about $5.55; nine come from the demo.
 - **How:** `icons.py plan` (deals four to a sheet, no two alike in effect, kind or word; `icons.json`), `api.py jobs-icons.txt`, `icons.py cut` (code checks: edge, reaching over, loose parts), `icons.py look` (Haiku names each blind, then compares it with its look), `icons.py page`.

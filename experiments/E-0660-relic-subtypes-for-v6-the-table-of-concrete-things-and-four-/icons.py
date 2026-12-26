@@ -73,9 +73,12 @@ def page():  # one file an effect, {STAR-N: picture}
     for k, d in M.items(): json.dump(d, open(f'raw/page/icons-{k}.json', 'w'))
     print(sum(map(len, M.values())), 'pictures in', len(M), 'files,', sum(os.path.getsize(f'raw/page/icons-{k}.json') for k in M) // 10**6, 'MB; none for', len(no), no[:8])
 def haiku(p, imgs):
-    d = os.path.abspath(O); o = subprocess.run(['/home/irvan/.local/bin/claude', '-p', '--model', 'haiku', '--tools', 'Read', '--allowedTools', 'Read', '--no-session-persistence', '--setting-sources', '', '--add-dir', d], input=p + '\nThe pictures, read every one: ' + ' '.join(f'{d}/{i}' for i in imgs), capture_output=True, text=True, timeout=170, cwd=d); return o.stdout
+    d = os.path.abspath(O)
+    try: o = subprocess.run(['/home/irvan/.local/bin/claude', '-p', '--model', 'haiku', '--tools', 'Read', '--allowedTools', 'Read', '--no-session-persistence', '--setting-sources', '', '--add-dir', d], input=p + '\nThe pictures, read every one: ' + ' '.join(f'{d}/{i}' for i in imgs), capture_output=True, text=True, timeout=170, cwd=d); return o.stdout
+    except subprocess.TimeoutExpired: return ''  # one slow reply must not lose the batch
 def look(a):
-    from PIL import Image; k, ids = a; F = []
+    from PIL import Image; k, ids = a; F = []; gone = [i for i in ids if not os.path.exists(f'{O}/{i}.png')]
+    if gone: print(k, 'FAULTY SHEET, nothing cut for', *gone, '- move raw/pics/' + k + '.png to raw/pics/bad and draw it again'); return {}
     for q, i in enumerate(ids):  # on card paper, at a middling size
         p = Image.open(f'{O}/{i}.png'); p.thumbnail((300, 300), Image.LANCZOS); b = Image.new('RGB', (340, 340), (243, 234, 214)); b.paste(p, ((340 - p.width) // 2, (340 - p.height) // 2), p); f = f'v-{k}-{q + 1}.png'; b.save(f'{O}/{f}'); F.append(f)
     names = haiku('Each picture shows one object from a fantasy game. Say what each one is. Answer with four lines only, "1: ..." to "4: ...", each at most eight words, naming the object.', F)
@@ -103,4 +106,4 @@ if __name__ == '__main__':
             with ThreadPoolExecutor(int(os.environ.get("LANES", 8))) as ex: [D.update(o) for o in ex.map(look, S)]
             json.dump(D, open(f, 'w'), indent=0)
             for _, s in S:
-                for i in s: print(i, '|', T[i][3], '|', D[i][0], '|', D[i][1])
+                [print(i, '|', T[i][3], '|', *D[i][:1], '|', *D[i][1:]) for i in s if i in D]

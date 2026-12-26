@@ -392,6 +392,7 @@ Rules:
 - **Many small icons on shared sheets: ask for "one single joined piece with a clean outer edge and empty space all around it".** Listing the loose things to keep close (flames, sparks, petals) scattered them round plain axes and saws instead. A thing read as something else is mended by a look that says how it works, not by more ornament (E-0660)
 - **34,226 short texts in ten voices stayed as good as their six samples a voice.** What held it: the length told as the samples' own mean, not a limit (they filled the limit); each voice starting at another place, so it sees what the others wrote there; a running list of its own worn openings and phrases; then a cold reader on every text with planted wrong ones (98% seen). 0.9% had to be written again. (E-0673)
 - **A wrongly framed painting can be repaired by editing it, with nothing else redrawn.** All 405 misframed unit paintings became full 3:4 scenes in one edit each, with the original as the reference and a 54-word prompt; every one passed the code checks. (E-0548)
+- **A blind name finds icons that read as another thing: a cheap reader names each picture without being told, a second model compares names with what was ordered.** 195 of 1,848 failed; a new look with the thing at work (a whetstone with a knife on it) and a side-by-side pick of old or new left 67 (E-0660)
 
 ## Doesn't work
 
