@@ -9,9 +9,11 @@ SHEETS = [
  [('thrallmess', 'a thin chain winding round plain wooden bowls and crusts of bread'), ('discipline', 'a chain with a heavy iron ball in every bend, a sledgehammer between them'), ('captiveyard', 'ivy growing up over open, empty iron shackles'), ('captivemarket', 'a knotted rope winding round auction hammers and large coins'), ('broker', 'a long buckled strap winding round hand bells and rolled, sealed papers')],
  [('warroom', 'a dotted road winding past compass stars and small flags on poles'), ('training', 'straw practice dummies on posts and crossed wooden swords, in turn, a rope winding round them'), ('trainingpit', 'a thick climbing rope winding round clenched fists and iron weights with ring handles'), ('market', 'a garland winding round hanging balance scales and baskets of fruit'), ('contracts', 'a ribbon winding round two clasped hands and round wax seals, in turn')],
  [('warehouse', 'a rope winding round tied sacks and wooden crates'), ('arsenal', 'a long burning fuse winding round round bombs and corked potion bottles'), ('inn', 'ivy winding round hanging lanterns and travellers\' boots'), ('reliquary', 'a string of pearls winding round crowns and winged amulets')]]
+# redrawn: the torture's spiked wheel looked like a ship's, the captive yard was thin; cut after the first nine, they take their places
+SHEETS.append([('torture', 'a bramble with long thorns winding round big iron pincers and burning iron fire baskets, in turn'), ('captiveyard', 'thick ivy with large broad leaves, filling the strip, growing over big open iron shackles on a broken chain')])
 N = ['', 'one', 'two', 'three', 'four', 'five', 'six']
 if __name__ == '__main__':
-    assert len({b for s in SHEETS for b, _ in s}) == sum(map(len, SHEETS)) == 50
+    assert len({b for s in SHEETS for b, _ in s}) == sum(map(len, SHEETS[:9])) == 50
     for n, s in enumerate(SHEETS, 1):
         k = N[len(s)]
         open(f'prompts/sheet-{n}.txt', 'w').write(f'''A design sheet of {k} upright border strips for a fantasy game, landscape, in the style of the attached strip: bands printed from a carved woodblock, the ornament left in cream paper on a coloured ground, with thin ink lines along both sides, cut by the hand of an old master.
