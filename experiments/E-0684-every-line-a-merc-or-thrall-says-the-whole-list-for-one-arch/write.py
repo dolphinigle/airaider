@@ -1,5 +1,5 @@
-"""The writer (E-0684 BRIEF.md): one voice and one gender a call, a group of moments at a time, told what is worn. Local claude CLI, no thinking; resumes; waits out a usage limit.
-python3 write.py run TAG [--model sonnet] [--group a,b] [--skills "a;b"] [--voices "a;b"] [--lanes 4]   -> raw/TAG/<voice>.jsonl, dropped.jsonl, calls.jsonl
+"""The writer (E-0684 BRIEF.md): one voice and one gender a call, a group of moments at a time, told what is worn. Local claude CLI, told not to plan (that alone stops Opus thinking); one spare line a moment; resumes; waits out a usage limit.
+python3 write.py run TAG [--top: only what is short, one call a voice] [--model opus] [--group a,b] [--skills "a;b"] [--voices "a;b"] [--lanes 4]   -> raw/TAG/<voice>.jsonl, dropped.jsonl, calls.jsonl
 python3 write.py prompt VOICE GROUP [--skills "a;b"]    the whole prompt of the first call"""
 import json, os, re, sys, time, random, collections, subprocess, tempfile, threading, hashlib
 from concurrent.futures import ThreadPoolExecutor
@@ -37,7 +37,7 @@ OTHER = dict(man='woman', woman='man'); HE = dict(man=('he', 'him', 'his'), woma
 def who(v, sex):
     """which of the two this call writes for: point 2801. Tried and left out: a life of small things dealt into each call (it pulled people out of their voice)"""
     he, him, his = HE[sex]; n = L.called(v, sex)
-    return f"THIS ONE IS A {sex.upper()}, and every line is {his} own." + (f" The {OTHER[sex]} of this kind has another set of lines: two different people of the same nature, who talk alike. {he.capitalize()} has lived something else and notices other things, and so {his} lines are other thoughts." if len(L.genders(v)) == 2 else '') + f" {he.capitalize()} is the {n} first: whoever knows the kind hears the kind in every line, and only then, here and there, the {sex}. That comes from living as one, seen through the eyes of a person of exactly this kind: how people treat {him}, what was expected of {him}, what {he} gets teased for or told, whom {he} measures {him}self against, what {he} is proud of. Seldom in the word \"{sex}\" itself, and only where {he} would truly say it. Housework, clothes, drink and shaving are what any writer thinks of first, so they show nothing about this one. {he.capitalize()} is a real {sex} somebody could know, and most lines need no sign of it. {{n}}, the leader and everybody else stay as open as before."
+    return f"THIS ONE IS A {sex.upper()}, and every line is {his} own." + (f" The {OTHER[sex]} of this kind has another set of lines: two different people of the same nature, who talk alike. {he.capitalize()} has lived something else and notices other things, and so {his} lines are other thoughts." if len(L.genders(v)) == 2 else '') + f" {he.capitalize()} is the {n} first: whoever knows the kind hears the kind in every line, and only then, here and there, the {sex}. That comes from living as one, seen through the eyes of a person of exactly this kind: how people treat {him}, what was expected of {him}, what {he} gets teased for or told, whom {he} measures {him}self against, what {he} is proud of. Seldom in the word \"{sex}\" itself, and only where {he} would truly say it. Housework, clothes, drink and shaving are what any writer thinks of first, so they show nothing about this one. In this land women fight, trade and lead, and men cook, sew and cry, and nobody remarks on it, so nobody is surprised at {him} for being a {sex}. {he.capitalize()} is a real {sex} somebody could know, and most lines need no sign of it. {{n}}, the leader and everybody else stay as open as before."
 DOSE = {'outsider': "HOW OFTEN: an English saying taken literally is this person's best known joke, and it stays fresh by being one of many: about one line in eighteen, so five or six in a hundred, never two at one moment. All the rest is their other sides: the careful, slightly wrong English, politeness that goes too far, how things are done in their country, honest puzzlement at what people here do, the notebook, small worries and joys.",
     'bard': "HOW OFTEN: a run of rhyming words is this person's best known trick, and it stays fresh by being one of many: about one line in thirteen, so seven or eight in a hundred, never two at one moment. All the rest is their other sides: making everything grander than it was, worrying about the ending, listening to how things sound, vanity, gossip, plain good company."}
 HABIT = {'outsider': (re.compile(r"\b(?:you|they|people|somebody|the cook)(?: here| all)? (?:said|say|says|call|calls|told me|called)\b|\bthe saying|\bit is called|'\w[^']* [^']*'", re.I), .06), 'bard': (re.compile(r"\b\w+, \w+(?:, |\.\.\.|,? and | )\w+(?:\.\.\.|!|\.|\?)|\b\w+, \w+\.\.\."), .085)}
@@ -50,7 +50,11 @@ def voice(v, writer=True, sex=None):
     e = L.VOICES[v]; n = L.called(v, sex)
     return '\n'.join([f"THE KIND OF PERSON: {n}" + ('' if e['gender'] == 'any' else f" (always a {e['gender']})" if e['gender'] in ('man', 'woman') else ' (an elf or a dragonkin, so a very long life)') + '.', f"Who they are: {e['who']}", f"How they talk: {e['talks']}", *([f"Apart from their neighbours: {e['apart']}"] if e['apart'] else []),
         'How they sound at other moments. This is the bar for voice and length; the lines and their ideas are taken, so find others:', *(f'- {k}: {x}' for k, x in e['lines'].items()), *([length(v)] if writer else []), *([DOSE[v]] if writer and v in DOSE else [])] + ([THRALL.replace(' at Prestige and the paper\'s news', ' for good news and bad')] if L.thrall(v) else []))
-SPARE = int(opt('--spare', 0))
+def last(v, xs):
+    """said last, where a writer that does not plan still hears it: the four faults the reader found most in the first twenty voices of the bulk"""
+    n = L.called(v, xs[0] if len(xs) == 1 else None)
+    return f"\n\nIN EVERY LINE: it is the {n} who speaks, with the {n}'s way of talking and the {n}'s own view of what happens; if any good-humoured person could say it, it is not yet theirs. They mean what they say: most lines are a plain feeling, wish, question, offer, order or worry, with no joke in them, and none is built as a set-up and a punchline. What a picture shows, what is on the table and what somebody is doing at that moment is not known, so no line states it. The player understands the line with nothing before it.\n\nWrite the lines straight away. Do not plan, draft or check anything first."
+SPARE = int(opt('--spare', 1))  # one line more a moment than the game needs: what the reader fails is replaced from it
 def ask_n(k, had=0): return L.wants(k) + SPARE if not had else L.wants(k) - had + 1  # a key written again gets one to spare
 def worn(rows, v):
     n = len(rows)
@@ -73,37 +77,28 @@ def group_text(v, part, had, again):
             for g, ks in gs.items():
                 TW = {k: [r['t'] for r in had if L.base(r['k']) == L.base(k) and r['k'] != k] for k in ks}; i += 1; H = {k: [r['t'] for r in had if r['k'] == k] for k in ks}; main = [k for k in ks if not k.endswith('/' + L.JOBM)]; job = [k for k in ks if k.endswith('/' + L.JOBM)]
                 b = [f'{i}. A {g}.'] + ([f"Good at: {s.replace(':', ', ').lower()}. {L.S['main'][1][s]}"] if main else []) + ([f"The work given at {letters[L.JOBM]}: " + L.text(job[0], v).split(' THE WORK: ')[1]] if job else [])
-                out.append(' '.join(b) + ' Write: ' + ', '.join(f"{letters[k.split('/', 3)[3]]} {ask_n(k, len(H[k]))}" + (f" (already there: {' / '.join(H[k])})" if H[k] else '') for k in ks) + '.' + (f" The {OTHER[g]}'s set has these, so none of their thoughts or jokes again: " + ' / '.join(t for k in ks for t in TW[k]) if any(TW.values()) else ''))
+                out.append(' '.join(b) + ' Write: ' + ', '.join(f"{letters[k.split('/', 3)[3]]} {ask_n(k, len(H[k]))}" + (f" (already there: {' / '.join(H[k])})" if H[k] else '') for k in ks) + '.' + (f" The {OTHER[g]}'s set has these, so none of their thoughts or jokes again: " + ' / '.join(t for k in ks for t in TW[k]) if any(TW.values()) else '') + (' Others have used these ideas up here, so think of something only this person would: ' + ' / '.join(u) if again and (u := [x for k in ks for x in again.worn(k, v, 2)]) else ''))
                 for k in ks: head[f"{i}{letters[k.split('/', 3)[3]]}"] = k
         out.append('How many lines each moment needs stands after its letter. The headers are the number and the letter: # 1A')
     else:
-        g0 = None; i = m = 0
+        g0 = None; i = m = 0; both = len({L.sex(k) for k in part}) == 2; many = {ask_n(k, sum(r['k'] == k for r in had)) for k in part if not k.startswith('curio')}
         for k in part:
             g, t = k.split('/', 1)
             if g != g0: out.append('WHERE THEY ARE. ' + L.M[g][0]); g0 = g
             i += 1; head[str(i)] = k; twin = [r['t'] for r in had if L.base(r['k']) == L.base(k) and r['k'] != k]; t = t.split('/', 1)[1]; a = [r['t'] for r in had if r['k'] == k]; m = max(m, ask_n(k, len(a)))
             tt = re.sub(r'\bTorv\b', '{n}', t.split(' | ')[0]) if g != 'prestige' else 'The step'
-            out.append(f"{i}. {tt}: {L.M[g][1][t]}" + (' (one line)' if g == 'curio' else '') + (' Already there, so think of something else: ' + ' / '.join(a) if a else '') + (f" The {OTHER[L.sex(k)]}'s set has these, so none of their thoughts or jokes again: " + ' / '.join(twin) if twin else ''))
-        out.append(f"{m} lines for each number" + (', but one for the last' if part[-1].startswith('curio') and len(part) > 1 else '') + '.')
-    if again: out.append('Turned down before, so you know what to keep away from: ' + ' / '.join(again))
+            out.append(f"{i}. {tt}: {L.M[g][1][t]}" + (f' (said by the {L.sex(k)})' if both else '') + (' (one line)' if g == 'curio' else f' ({ask_n(k, len(a))} lines)' if len(many) > 1 else '') + (' Already there, so think of something else: ' + ' / '.join(a) if a else '') + (f" The {OTHER[L.sex(k)]}'s set has these, so none of their thoughts or jokes again: " + ' / '.join(twin) if twin else '') + (' Others of the company have used these ideas up here, so think of something only this person would: ' + ' / '.join(u) if again and (u := again.worn(k, v)) else ''))
+        out.append(('As many lines as stand after each number' if len(many) > 1 else f"{m} lines for each number") + (', but one for the last' if part[-1].startswith('curio') and len(part) > 1 else '') + '.')
     return '\n'.join(out), head
-def pair_text(v, part):  # both sets side by side in one call (tried in the comparison, --pair)
-    out, head, i, g0 = [], {}, 0, None
-    for k in part:
-        if L.sex(k) != 'man': continue
-        b = L.base(k); g, t = b.split('/', 1); i += 1
-        if g != g0: out.append('WHERE THEY ARE. ' + L.M[g][0]); g0 = g
-        out.append(f"{i}. {re.sub(chr(92) + 'bTorv' + chr(92) + 'b', '{n}', t.split(' | ')[0])}: {L.M[g][1][t]}"); head[f'{i}M'] = k; head[f'{i}W'] = L.key(g, 'woman', t)
-    return '\n'.join(out) + '\nWrite five lines of the man and five of the woman for each number. The headers are the number and M or W: # 1M, then # 1W.', head
 def ask(s, u, model, effort='low', think=False):
-    env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}; env['CLAUDE_CODE_MAX_OUTPUT_TOKENS'] = '32000'
+    env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}; env['CLAUDE_CODE_MAX_OUTPUT_TOKENS'] = '32000'; env['DISABLE_PROMPT_CACHING'] = '1'  # no prompt is used twice
     if not think: env['MAX_THINKING_TOKENS'] = '0'
     for k in range(400):
         t = time.time(); m = ''
         try:
             p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', effort, '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
             j = json.loads(p.stdout)
-            if not j.get('is_error'): return j['result'], j['usage'].get('output_tokens', 0), time.time() - t
+            if not j.get('is_error'): return j['result'], j['usage'].get('output_tokens', 0), time.time() - t, j.get('total_cost_usd', 0)
             m = str(j.get('result'))
         except Exception as e: m = str(e)
         lim = re.search(r'limit|overload|quota|\b429\b|\b529\b', m[:500], re.I); print(time.strftime('%H:%M'), 'WAIT' if lim else 'AGAIN', m[:160], flush=True)
@@ -111,11 +106,11 @@ def ask(s, u, model, effort='low', think=False):
         time.sleep(600 if lim else 20)
 class Run:
     def __init__(s, tag):
-        s.d = RAW / tag; s.d.mkdir(parents=True, exist_ok=True); s.near = Q.Near(); s.rows = collections.defaultdict(list); s.lock = threading.Lock(); s.busy = collections.defaultdict(threading.Lock); s.n = 0
+        s.d = RAW / tag; s.d.mkdir(parents=True, exist_ok=True); s.near = Q.Near(); s.jokes = Q.Jokes(); s.rows = collections.defaultdict(list); s.lock = threading.Lock(); s.busy = collections.defaultdict(threading.Lock); s.n = 0
         for v in L.SPEAK:
             p = s.d / f'{slug(v)}.jsonl'
             if p.exists():
-                for r in map(json.loads, p.read_text().splitlines()): s.rows[v].append(r); s.near.add(r['t'], r['k'], v, True)
+                for r in map(json.loads, p.read_text().splitlines()): s.rows[v].append(r); s.near.add(r['t'], r['k'], v, True); s.jokes.add(r['t'], r['k'], v)
         s.out = collections.defaultdict(list)
         if (s.d / 'dropped.jsonl').exists():
             for r in map(json.loads, (s.d / 'dropped.jsonl').read_text().splitlines()): s.out[r['v'], r['k']].append(r)
@@ -124,14 +119,16 @@ class Run:
     def call(s, v, part, model, extra=True):
         """one call: writes what holds; returns the keys still short"""
         rows = s.rows[v]; read_out = [f"{r['t']} ({r['why']})" for k in part for r in s.out.get((v, k), []) if r['why'].startswith('reader')][-14:]
-        body, head = group_text(v, part, rows, read_out)
-        if '--pair' in A and part[0][:3] != 'own' and len({L.sex(k) for k in part}) == 2: body, head = pair_text(v, part)
-        xs = sorted({L.sex(k) for k in part}); u = voice(v, True, xs[0] if len(xs) == 1 else None) + '\n\n' + '\n\n'.join(who(v, x) for x in xs) + '\n\n' + body + worn(rows, v); o, tok, sec = ask(SYSTEM, u, model); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows)
+        com, own = [k for k in part if k[:4] != 'own/'], [k for k in part if k[:4] == 'own/']; body, head = '', {}
+        for p in (com, own):
+            if p: b, h = group_text(v, p, rows, s.jokes); body += ('\n\n' if body else '') + b; head.update(h)
+        if read_out: body += '\nTurned down before, so you know what to keep away from: ' + ' / '.join(read_out)
+        xs = sorted({L.sex(k) for k in part}); u = voice(v, True, xs[0] if len(xs) == 1 else None) + '\n\n' + '\n\n'.join(who(v, x) for x in xs) + '\n\n' + body + worn(rows, v) + last(v, xs); o, tok, sec, usd = ask(SYSTEM, u, model); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows); lone0 = dict.fromkeys(part, 0) | dict(lone)
         op = collections.Counter(' '.join(Q.W(r['t'])[:3]) for r in rows); ph = collections.Counter(p for r in rows for p in Q.grams(r['t'], 4) if len(p) == 4)
         for l in o.splitlines():
             l = l.strip()
             if not l: continue
-            if m := re.match(r'#+\s*\(?(\d+ ?[A-FMW]?)\b', l): cur = head.get(m[1].replace(' ', '')); continue
+            if m := re.match(r'#+\s*\(?(\d+ ?[A-F]?)\b', l): cur = head.get(m[1].replace(' ', '')); continue
             if not cur: continue
             t = re.sub(r'\s+', ' ', re.sub(r'^(?:[-•*]\s+|\d+[.)]\s+)', '', l)).strip().replace('’', "'").replace('‘', "'").replace('…', '...').strip('"“”'); t = re.sub(r'\s*[—–]\s*', ', ', t); raw += 1; n = len(rows)
             w = Q.bad(t, cur, v); o3 = ' '.join(Q.W(t)[:3])
@@ -140,18 +137,16 @@ class Run:
             if not w and n > 100 and any(ph[p] >= max(5, .008 * n) for p in Q.grams(t, 4) if len(p) == 4): w = 'phrase worn'
             if not w and v in HABIT and habit(v, t) and sum(habit(v, r['t']) for r in rows) >= max(3, HABIT[v][1] * n): w = 'habit worn'
             if not w and (x := s.near.add(t, cur, v)): w = f'too like: {x[0]}, {x[1]}: {x[2]}'
+            if not w and (x := s.jokes.full(t, cur, v)): w = f'everybody says it here: {x[0]} + {x[1]}'
             if w: drop[w.split(':')[0]] += 1; r = dict(v=v, k=cur, t=t, why=w); s.log('dropped.jsonl', r); s.out[v, cur].append(r); continue
-            r = dict(k=cur, t=t); rows.append(r); lone[cur] += 1; op[o3] += 1; ph.update(p for p in Q.grams(t, 4) if len(p) == 4); kept += 1; s.log(f'{slug(v)}.jsonl', r)
-        s.log('calls.jsonl', dict(v=v, g=part[0].split('/')[0], x=L.sex(part[0]), keys=len(part), raw=raw, kept=kept, drop=drop, tok=tok, sec=round(sec, 1), model=model, at=round(time.time())))
-        print(time.strftime('%H:%M:%S'), v, L.sex(part[0]), part[0].split('/')[0], f'{kept} of {raw}, {tok} tokens, {sec:.0f} s', dict(drop), flush=True)
+            r = dict(k=cur, t=t); rows.append(r); s.jokes.add(t, cur, v); lone[cur] += 1; op[o3] += 1; ph.update(p for p in Q.grams(t, 4) if len(p) == 4); kept += 1; s.log(f'{slug(v)}.jsonl', r)
+        s.log('calls.jsonl', dict(v=v, g=part[0].split('/')[0], x='/'.join(xs), usd=usd, top=bool(any(lone0[k] for k in part)), keys=len(part), raw=raw, kept=kept, drop=drop, tok=tok, sec=round(sec, 1), model=model, at=round(time.time())))
+        print(time.strftime('%H:%M:%S'), v, '/'.join(xs), part[0].split('/')[0], f'{kept} of {raw}, {tok} tokens, {sec:.0f} s', dict(drop), flush=True)
         return [k for k in part if lone[k] < L.wants(k)]
     def job(s, v, part, model):
         with s.busy[v]:
-            c = collections.Counter(r['k'] for r in s.rows[v]); part = [k for k in part if c[k] < L.wants(k)]
-            for _ in range(6):
-                if not part: return
-                part = s.call(v, part, model)
-            print('SHORT', v, len(part), part[:3], flush=True)
+            whole = part; c = collections.Counter(r['k'] for r in s.rows[v]); part = [k for k in part if c[k] < L.wants(k)]
+            if part and (len(part) >= 8 or part == whole or '--top' in A): s.call(v, part, model)  # a few moments left over wait for --top, where all of a voice's go in one call
 def parts(v, groups, skills=None):
     """the calls of one voice, in order"""
     out = []
@@ -162,15 +157,17 @@ def parts(v, groups, skills=None):
         else:
             n = L.GROUPS[g]
             for j in range(n):  # the man and the woman take turns at going first
-                k = [(g, t) for t in L.moments(g, v)] + ([(x, t) for x in ('orders', 'curio') for t in L.moments(x, v)] if g == 'lands' else []); q = -(-len(k) // n); sx = L.genders(v)
-                out += [[L.key(a, y, b) for a, b in k[j * q:j * q + q]] for y in (sx if (j + len(g)) % 2 == 0 else sx[::-1])]
+                k = [(g, t) for t in L.moments(g, v)] + ([(x, t) for x in ('orders', 'curio') for t in L.moments(x, v)] if g == 'lands' else []); q = -(-len(k) // n); sx = L.genders(v); first = (j + L.SPEAK.index(v)) % 2 == 0
+                out += [[L.key(a, y, b) for a, b in k[j * q:j * q + q]] for y in (sx if first else sx[::-1])]
     return out
 if __name__ == '__main__':
     V = [x.strip() for x in opt('--voices', '').split(';') if x.strip()] or L.SPEAK; G = opt('--group', ','.join(g for g, n in L.GROUPS.items() if n or g == 'own')).split(','); K = [x.strip() for x in opt('--skills', '').split(';') if x.strip()] or None
     if A[1] == 'prompt': p = parts(A[2], [A[3]], K)[0]; print(SYSTEM, '\n\n=====\n\n' + voice(A[2], True, L.sex(p[0])) + '\n\n' + who(A[2], L.sex(p[0])) + '\n\n' + group_text(A[2], p, [], [])[0]); sys.exit()
-    r = Run(A[2]); model = opt('--model', 'sonnet'); jobs = []
+    r = Run(A[2]); model = opt('--model', 'opus'); jobs = []
     P = {v: parts(v, G, K) for v in V}
-    if '--pair' in A: P = {v: [[L.key(g, y, t) for k in p[i:i + 12] for g, t in [L.base(k).split('/', 1)] for y in ('man', 'woman')] for p in ps if L.sex(p[0]) == 'man' for i in range(0, len(p), 12)] for v, ps in P.items()}
+    if '--top' in A:  # what is still short: all of a voice's moments of the run in one call (cut only above 60 moments)
+        for v in V: c = collections.Counter(x['k'] for x in r.rows[v]); k = [k for p in P[v] for k in p if c[k] < L.wants(k)]; P[v] = [k[i:i + 60] for i in range(0, len(k), 60)]; jobs += [(v, p) for p in P[v]]
+        P = {v: [] for v in V}
     for g in G:
         q = {v: [p for p in P[v] if p[0].split('/')[0] == g] for v in V}
         while any(q.values()): jobs += [(v, q[v].pop(0)) for v in V if q[v]]

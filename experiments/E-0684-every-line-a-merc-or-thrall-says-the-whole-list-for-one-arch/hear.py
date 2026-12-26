@@ -24,7 +24,7 @@ if __name__ == '__main__':
     def one(j):
         v, ks = j; u = voice(v, False).split('\n\nTHIS SPEAKER')[0].split('\nTHIS SPEAKER')[0] + '\n'
         for i, (k, d, f) in enumerate(ks, 1): a, b = (d['man'], d['woman']) if f else (d['woman'], d['man']); t = k.split('/')[-1].split(' | ')[0]; u += f"\n{i}. {t if not k.startswith('prestige') else 'A step up'}: {L.text(L.put(k, 'man'), v)}\n" + '\n'.join(f'A{n}. {x}' for n, x in enumerate(a, 1)) + '\n' + '\n'.join(f'B{n}. {x}' for n, x in enumerate(b, 1)) + '\n'
-        o, _, _ = ask(S, u, 'opus', 'low', True); out = []
+        o, _, _, _ = ask(S, u, 'opus', 'low', True); out = []
         for l in o.splitlines():
             try: x = json.loads(l.strip().rstrip(',')); out.append((v, *ks[x['n'] - 1], x))
             except Exception: pass
