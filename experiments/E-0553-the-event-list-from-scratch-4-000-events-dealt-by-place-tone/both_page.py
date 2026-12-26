@@ -11,7 +11,7 @@ def show(t, n='{A}'): return e(Z.show(t).replace('{A}', n))
 def block(k, n):
     x = F[f'e{5367 + k}']; v = next(c['v'] for c in n['cards'] if c['pic'] == 'NEW'); i = f"{x['id']}-{v}"; name = P[i]['names']['A']; c = x['cards'][v - 1]
     rest = ''.join(f"<li><b>{show(q['title'])}.</b> {show(q['text'], name if q['who'] == c['who'] else NAMES[q['who']])}</li>" for q in x['cards'] if q['v'] != v)
-    return f'''<section><button><img src="{pic(i)}" width="1536" height="1024" alt="{show(c['title'])}"></button><div><p class="w">{'Colosseum' if n['kind'] == 'merc' else 'Guild Hall'} · {n['kind']} · {x['star']}★ · {e(x['effect'].replace('{A}', name))}</p><h2>{show(c['title'])}</h2><p>{show(c['text'], name)}</p><h3>Its other three stories</h3><ul>{rest}</ul></div></section>'''
+    return f'''<section><button><img src="{pic(i)}" width="1536" height="1024" alt="{show(c['title'])}"></button><div><p class="w">{'Colosseum' if n['kind'] == 'merc' else 'Guild Hall'} · {n['kind']} · {x['star']}★ · {show(x['effect'], name)}</p><h2>{show(c['title'])}</h2><p>{show(c['text'], name)}</p><h3>Its other three stories</h3><ul>{rest}</ul></div></section>'''
 NAMES = {'{A} a man': 'Tomas', '{A} a woman': 'Ingrid'}
 body = ''.join(block(k, n) for k, n in enumerate(NEW))
 open(O + 'index.html', 'w').write('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>New Colosseum and Guild Hall events</title>
