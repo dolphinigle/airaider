@@ -85,4 +85,4 @@ if __name__ == '__main__':
     T = {}
     for i, (n, top, f, w, *z) in D.items():
         z = z[0] if z else A3; im, d, poly, rect, g = plan(n, top, z); f(poly, rect); im.save(f'{H}/raw/plan/{i}.png'); T[i] = dict(g, n=n); open(f'{H}/prompts/{i}.txt', 'w').write((HEAD if i == 'c-5' else HEAD2)+w+FIN+f' The picture has exactly the shape of the plan, {RATIO[z]}, and the level foot of the roof and its two ends keep their places from the plan.'+P.TAIL2)
-    T |= small(); json.dump(T, open(f'{H}/raw/kit/crowns.json', 'w')); print(T)
+    T |= small(); import os; f = f'{H}/raw/kit/crowns.json'; T = {**{k: v for k, v in (json.load(open(f)) if os.path.exists(f) else {}).items() if k[0] == 't'}, **T}; json.dump(T, open(f, 'w')); print(T)

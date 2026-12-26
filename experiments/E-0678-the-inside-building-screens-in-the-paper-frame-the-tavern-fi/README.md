@@ -20,7 +20,7 @@ FT-138 (point 2682): every inside-building screen redone in the frame of E-0675,
 
 What it shows is settled: the accepted Tavern (E-0642, point 2202: ten drinks, on, off, run out, for sale, locked; a barkeep and a free place), a good's states and its card with the faces from the Morale screen (E-0667), the frame, the crew and the upgrades from the farm (points 2649 to 2723).
 
-**Drawn new: nothing.** Rooms: I to IV the accepted ones of E-0648 (point 2603), V and VI the older ones. Woodcut: the week's Morale one (E-0669 `dr-w-mood.png`). **Standing in until drawn:** the strip is a plain band in the tier's colour; the upgrades show the room at each tier instead of the grand islands (FT-136).
+**Drawn new: nothing.** Rooms: I to IV the accepted ones of E-0648 (point 2603), V and VI the older ones. Woodcut: the week's Morale one (E-0669 `dr-w-mood.png`). **Standing in until drawn:** the upgrades show the room at each tier instead of the grand islands (FT-136).
 
 *Claude's, to be judged:* a row a tier with a plate a drink, its switch on the plate, a press on it opens who drinks it; from tier IV on, when V and VI show, the plates lie flat. *In the pictures only:* the drinks of V and VI are stand-ins, stocks are one example.
 
@@ -32,6 +32,8 @@ Page: https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh (slug `bfe4e7ae-f370-48a
 
 **The Tavern is accepted (point 2728):** "looks good … go ahead and make everything"; then "dont make the others. fix the top bar first". Agreed with it: the strips' sheets and the Tavern's islands, both 1536 x 1024.
 
+**The carved strips of all buildings (point 2732), shown, waits for the designer:** 50 new ones on nine sheets of 1536 x 1024, Codex, no money, 67 to 87 seconds each; what each shows is in `strips.py` (*Claude's choice, to be judged*). `python3 strips.py` writes the prompts; `./draw.sh sheet-N 1536x1024 ../../docs/img/concept-art/merc/strips/strip-merc.webp`; `python3 cut.py N` cuts each to one repeat, 112 px wide, in the six tier colours (`raw/strips/<building>-t<1..6>.webp`); `looks.py N` makes the pictures to check (size on screen; the join); `carvings.py` the page. Haiku, at the size on screen and without the names, knew what every strip shows and saw no joins; two redrawn on sheet 10: the torture chamber's spiked wheel looked like a ship's, the captive yard was thin. Farm, smithy and Embassy keep theirs. The Tavern's screen has its own now.
+
 ## Next
 
-After the top bar (point 2729): the first sheet of strips, the Tavern's islands, then the other buildings, the Dormitory first.
+The designer's word on the carvings; the Tavern's islands; then the other buildings, the Dormitory first.

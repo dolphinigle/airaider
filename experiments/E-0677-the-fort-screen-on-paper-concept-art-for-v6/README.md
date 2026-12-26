@@ -5,7 +5,7 @@ date: 2026-12-26
 status: done
 type: lab
 question: What does the fort screen look like with the accepted top bar and the paper interface?
-verdict: "works: the accepted see-through fort screen keeps everything but its top bar, which is the paper one, 48 px high (points 2722, 2723)"
+verdict: "works: the accepted see-through fort screen keeps everything but its top bar, which is the paper one, 48 px high and End Week hanging under it (points 2722, 2723, 2732)"
 decisions: [D-1103]
 commit:
 ---
@@ -24,4 +24,4 @@ The designer: "save and record then, and update the fort screen" (D-1103 point 2
 
 Accepted: "look good." (point 2723); saved as `screens/fort-1` to `fort-6`.
 
-**End Week off the bar (point 2729), waits for the designer:** `mock/column.py` moves the goods column down under the hanging board, then `mock/bar.cjs OUT`; the board is `sign()` in E-0675 `mock/bar.py`, its red carving `sign-ew.png` by E-0673 `join5.py`. Haiku: one board, chains whole, first goods row whole, board 8/10. Not saved to `screens/` yet, nor the Embassy, farm and smithy pages renewed.
+**End Week off the bar (point 2729), accepted (point 2732), saved as `screens/fort-1` to `fort-6`:** `mock/column.py` moves the goods column down under the hanging board, then `mock/bar.cjs OUT`; the board is `sign()` in E-0675 `mock/bar.py`, its red carving `sign-ew.png` by E-0673 `join5.py`. Haiku: one board, chains whole, first goods row whole, board 8/10.

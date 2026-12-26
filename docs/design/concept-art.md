@@ -194,7 +194,7 @@ Final concept pictures of two screens, drawn as the finished game would show the
 
 **The top bar is the paper one of every screen ("The top bar", below); everything else stays see-through over the painted fort (point 2722):** "make the TOP BAR paper. the rest should remain as before". Accepted (point 2723: "look good."). The pictures are the ones before with only the bar changed (E-0677 `mock/bar.cjs`).
 
-The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked for the final versions, pt 2079). The fort painting fills the screen and runs under a thin interface with no wooden backs, only a dark see-through shade (pt 2074), but for the paper top bar: it carries v5's numbers (the date and the next upcoming event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week; pt 2067); the menus are an icon strip at the left whose hovered button extends with its word (pt 2074); the layer switch alone sits at the fort's top right under the top bar (pt 2074); the goods are RimWorld's see-through column at the right, all the way down, with the weekly change and v5's shortage and out marks, the full list opening over the screen (pts 2067, 2071, 2076, 2077); the units are cards along the bottom from the left edge, in one or two rows, with the quest selector's filters and one sort at the tray's left, the active sort's stat on each card, level and workplace on the face (pts 2071, 2074, 2077). The early game hides what is not yet relevant: menus locked with a padlock and a hover reason, no Terror, Control or captives (pt 2077). How it got there: research into how other games lay this screen out (E-0624 `research-goods.md`, `research-hud.md`; the world gets about 90% of the screen, pt 2065).
+The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked for the final versions, pt 2079). The fort painting fills the screen and runs under a thin interface with no wooden backs, only a dark see-through shade (pt 2074), but for the paper top bar: it carries v5's numbers (the date and the next upcoming event, gold, prestige, morale, manpower, terror, Control, captives, the warnings; pt 2067); the menus are an icon strip at the left whose hovered button extends with its word (pt 2074); the layer switch alone sits at the fort's top right under the top bar (pt 2074); the goods are RimWorld's see-through column at the right, all the way down, with the weekly change and v5's shortage and out marks, the full list opening over the screen (pts 2067, 2071, 2076, 2077); the units are cards along the bottom from the left edge, in one or two rows, with the quest selector's filters and one sort at the tray's left, the active sort's stat on each card, level and workplace on the face (pts 2071, 2074, 2077). The early game hides what is not yet relevant: menus locked with a padlock and a hover reason, no Terror, Control or captives (pt 2077). How it got there: research into how other games lay this screen out (E-0624 `research-goods.md`, `research-hud.md`; the world gets about 90% of the screen, pt 2065).
 
 | File | Shows |
 |---|---|
@@ -204,6 +204,8 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 | `screens/fort-6-goods-card.jpg` | The same with a good pressed: its small paper card (stock, weeks left, the building that makes it with its number, each building that uses it with its number). Working mock and notes: E-0669 `mock/play/goods.html`. |
 | `screens/fort-3-starter.jpg` | Week 2, spring, the T1 timber fort: the Gate and the Work Yard on the ground, the Dormitory and the War Room above, open plots; four mercs, five goods; five menus open, seven locked (Items hovered: "build a Warehouse"); the top bar only the date and next event, gold, prestige, morale, manpower. |
 | `screens/fort-5-data-view.jpg` | The data view (pt 2217, E-0649), one button away from the pretty view, as in Civilization: the painted fort stays bright, each room filled with one see-through colour for how well it runs (green, amber, red, grey), its name and one big number with its key icon; a row of five buttons over the fort picks what is shown (work, lit; happiness, gold, prestige, injuries). The numbers are examples. Open: it shows no workers, so where the Jobs and Toggles layers go. |
+
+**End Week hangs under the bar at the top right (pts 2729, 2732), on this screen only:** a carved red board, 216 x 64, on two short iron chains, 26 px from the right edge, over the painting without a shade behind it; the goods column begins right under it; an opened goods list covers it. Code: `sign()` in E-0675 `mock/bar.py`, the board `sign-ew.png` by E-0673 `join5.py`, the column moved by [E-0677](../../experiments/E-0677-the-fort-screen-on-paper-concept-art-for-v6/README.md) `mock/column.py`.
 
 ### The mid-quest screen (7)
 
@@ -291,20 +293,20 @@ Of 1920 x 1080:
 
 ### The top bar, on every screen
 
-**Accepted (D-1103 point 2715; points 2656 to 2711):** "yes top bar looks good now". Above an ordinary week, below a busy one:
+**Accepted (D-1103 points 2715, 2732; points 2656 to 2729):** "ok the top bar looks good now". Above an ordinary week, below a busy one:
 
 ![The top bar](../img/concept-art/screens/top-bar.jpg)
 
-`screens/top-bar.jpg`, 1920 x 48 each (thinner since point 2723). Code: [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `join7.py` (things cut from the drawing `raw/pics/bar-p.png`, numbers set from its own digits).
+`screens/top-bar.jpg`, 1920 x 48 each (thinner since point 2723, without End Week since 2732). Code: [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `join7.py` (things cut from the drawing `raw/pics/bar-p.png`, numbers set from its own digits).
 
 - **One solid strip of paper, 48 high; big drawn woodcut things, each with its own shape and colour, its number beside it.** Never a row of small even icons with plain numbers: refused twice (points 2664, 2678).
-- **Left to right, thin lines between the groups:** the season's leaf with the week, the next raid (swords, "2 WK" in red) | Prestige tier on a shield, gold, free Prestige with the week's change and the grace weeks (small hourglass) | manpower, Morale | Terror, captives against cells, Control against Defiance | injured, about to leave | settings | End Week.
+- **Left to right, thin lines between the groups:** the season's leaf with the week, the next raid (swords, "2 WK" in red) | Prestige tier on a shield, gold, free Prestige with the week's change and the grace weeks (small hourglass) | manpower, Morale | Terror, captives against cells, Control against Defiance | injured, about to leave | settings, always in the top right corner (12 px from it).
 - **Under free Prestige a slim bar to the next reward** (point 2711): dark purple what is held since the last one, lighter what this week adds, a small gift at its end.
 - **Control and Defiance:** crossed chains, 12, ">", 9, a fist breaking its rope; when the thralls are not held the sign turns to a red "<". No tug of war (point 2692).
 - **The week's change** stands small after its number, green up, red down; gold has none (it cannot be counted ahead, point 2675). A name and a sentence on hover for every thing.
-- **End Week** is a carved red button that fills the bar's whole height at the right end.
-- **Even gaps** (about 30 px, twice that round a line). **When the bar is so full that they would fall under 9, all numbers go one size down together** (27 to 25 px, the small ones 17 to 16).
-- What the company does not have yet is left out (no Terror, Control or captives before the first thrall); the few things then stand together at the left, only the settings beside End Week.
+- **End Week is not on the bar** (points 2729, 2732): it can be pressed on the fort's screen only, and there it hangs from under the bar at the top right ("The fort screen", above).
+- **The things spread evenly over the whole width** (gaps about 41 px in an ordinary week, 24 in a full one, twice that round a line). **When the bar is so full that they would fall under 9, all numbers go one size down together** (27 to 25 px, the small ones 17 to 16).
+- What the company does not have yet is left out (no Terror, Control or captives before the first thrall); the few things then stand together at the left, only the settings at the right.
 - *Open:* what stands in the leaf's place in winter, spring and summer (the mural was refused, point 2705).
 
 ### The Embassy, with the factions
