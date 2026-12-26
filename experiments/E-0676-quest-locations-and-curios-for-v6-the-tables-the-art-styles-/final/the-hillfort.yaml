@@ -43,8 +43,8 @@ rooms:
   ground: Rushes on earth
   cover: indoors
   holds: [fight, curio]
-- name: Totem pole field
-  concept: A wide grassy terrace with dozens of painted totem poles, all beaks, wings and teeth.
+- name: Totem pole forest
+  concept: A grassy terrace with painted totem poles crowded together like a forest, all beaks, wings and teeth.
   ground: Short green turf
   cover: outdoors
   holds: [fight, curio]
@@ -137,7 +137,7 @@ curios:
   - [Lore, "knows the old custom, and everyone crawls through three times", "Work, then all Rest"]
   - [Spirit, "wakes the old power of the stone, and everyone crawls through", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Totem pole field, Below the green hill]
+  rooms: [Totem pole forest, Below the green hill]
   after: The stone is plain and grey, and the glow in its hole is gone.
 - name: "Rack of warriors' furs"
   concept: A long wooden rack hung with the thick fur coats that the warriors wear in battle.
@@ -184,5 +184,5 @@ curios:
   - [Lore, "says the greeting that is carved on the poles, and the arms sink down", Work]
   - [Melee, knocks the wooden arms down with a hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Bear totem gate, Totem pole field, Ditch of stakes]
+  rooms: [Bear totem gate, Totem pole forest, Ditch of stakes]
   after: The wooden arms hang down, and the gate stands wide open.

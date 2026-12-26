@@ -84,8 +84,8 @@
    ]
   },
   {
-   "name": "Totem pole field",
-   "concept": "A wide grassy terrace with dozens of painted totem poles, all beaks, wings and teeth.",
+   "name": "Totem pole forest",
+   "concept": "A grassy terrace with painted totem poles crowded together like a forest, all beaks, wings and teeth.",
    "ground": "Short green turf",
    "cover": "outdoors",
    "holds": [
@@ -323,7 +323,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Totem pole field",
+    "Totem pole forest",
     "Below the green hill"
    ],
    "after": "The stone is plain and grey, and the glow in its hole is gone."
@@ -452,7 +452,7 @@
    ],
    "rooms": [
     "Bear totem gate",
-    "Totem pole field",
+    "Totem pole forest",
     "Ditch of stakes"
    ],
    "after": "The wooden arms hang down, and the gate stands wide open."

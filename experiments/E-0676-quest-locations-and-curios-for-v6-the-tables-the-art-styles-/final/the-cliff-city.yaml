@@ -14,13 +14,13 @@ rooms:
   ground: Dry cracked mud
   cover: outdoors
   holds: [fight, curio]
-- name: Wall of ladders
-  concept: A sheer red cliff full of small dark doors, with dozens of long wooden ladders going up from ledge to ledge.
+- name: Cliff of ladders
+  concept: A sheer red cliff full of small dark doors, with so many long ladders leaning on it that they cross like a net.
   ground: Hard packed sand
   cover: outdoors
   holds: [fight, curio]
 - name: "Potters' ledge"
-  concept: A long ledge with round clay ovens, and hundreds of painted pots drying in the sun.
+  concept: A long rock ledge with hundreds of pots painted in black and white zigzags, piled up in pyramids between round clay ovens.
   ground: Clay-dusted rock
   cover: outdoors
   holds: [fight, curio]
@@ -99,7 +99,7 @@ curios:
   - [Negotiation, bets him ten coins that he cannot get free if he is tied to the post, Talk]
   - [Crafting, "tries a new knot out on him, and it does not come open again", Work]
   holds: [captive]
-  rooms: [Wall of ladders, Stair cleft]
+  rooms: [Cliff of ladders, Stair cleft]
   after: He sits tied to the post with all his own ropes, his hands behind it, and his grin is gone.
   classic: tied to a post
 - name: Rock full of turquoise
@@ -146,7 +146,7 @@ curios:
   - [Ranged, "shows everyone how to throw them, so that they fly back", Work]
   - [Melee, shows everyone how to knock a sword away with one, Work]
   holds: [next fight easier]
-  rooms: [Wall of ladders, Canyon corn field]
+  rooms: [Cliff of ladders, Canyon corn field]
   after: The rack is empty.
 - name: Stinking well
   concept: A square well under a little roof on posts, a bucket of bubbling green water on its edge, stinking yellow steam rising out.
@@ -185,5 +185,5 @@ curios:
   - [Ranged, "shoots through the rope that holds the ladder, and it slides down", Attack]
   - [Magic, lets the ladder float down, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Wall of ladders, City under the rock, Eagle poles]
+  rooms: [Cliff of ladders, City under the rock, Eagle poles]
   after: The ladder leans on the platform with its feet on the ground.

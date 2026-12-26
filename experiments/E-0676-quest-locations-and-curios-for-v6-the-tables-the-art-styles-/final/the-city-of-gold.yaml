@@ -53,7 +53,7 @@ rooms:
   ground: Broad stone paving
   cover: outdoors
   holds: [fight, curio]
-- name: Idol chamber
+- name: Fire idol chamber
   concept: A dark square temple chamber with a giant golden idol against its back wall, a fire burning in its open mouth.
   ground: Black polished stone
   cover: indoors
@@ -83,7 +83,7 @@ curios:
   - [Athletics, throws the heavy ball and knocks the box out, Work]
   holds: [loot box]
   rooms: [Ball court, Jungle market]
-  after: The ring on the post is empty, and there is only air in its hole.
+  after: The ring on the post is empty, and the way through its hole is free.
 - name: Bored golden god
   concept: A bored dragonkin man with golden scales on a stone seat, covered in flower chains by a tribe that takes him for a god.
   kind: person

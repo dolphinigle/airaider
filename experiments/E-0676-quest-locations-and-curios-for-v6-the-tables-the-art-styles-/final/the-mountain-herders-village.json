@@ -45,7 +45,7 @@
   },
   {
    "name": "Wool dyeing place",
-   "concept": "A row of round stone basins full of red, blue and yellow dye, with coloured wool drying on poles behind them.",
+   "concept": "A green slope with big clay pots of dye boiling over small fires, and thick red, blue and yellow wool drying on poles.",
    "ground": "Stained flat stones",
    "cover": "outdoors",
    "holds": [
@@ -65,7 +65,7 @@
   },
   {
    "name": "Cheese cave",
-   "concept": "A cool cave with wooden shelves up to the roof, all full of round yellow goat cheeses.",
+   "concept": "A cool cave with hundreds of round goat cheeses hanging from its roof in nets, like yellow lamps.",
    "ground": "Swept bare rock",
    "cover": "indoors",
    "holds": [
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "name": "Windy flag pass",
+   "name": "Pass of coloured flags",
    "concept": "A bare pass between two snowy peaks, with a tall heap of stones and long strings of coloured flags.",
    "ground": "Flat grey gravel",
    "cover": "outdoors",
@@ -196,7 +196,7 @@
    ],
    "rooms": [
     "Mountain terraces",
-    "Windy flag pass"
+    "Pass of coloured flags"
    ],
    "after": "He sits up beaming among the old boots, the horn over his shoulder."
   },
@@ -246,7 +246,7 @@
     "material"
    ],
    "rooms": [
-    "Windy flag pass",
+    "Pass of coloured flags",
     "Grass rope bridge"
    ],
    "after": "The thorn bush is bare, with many of its twigs cut short."
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Windy flag pass",
+    "Pass of coloured flags",
     "Mountain terraces"
    ],
    "after": "It stands there chewing grass, and nothing crackles between its horns."

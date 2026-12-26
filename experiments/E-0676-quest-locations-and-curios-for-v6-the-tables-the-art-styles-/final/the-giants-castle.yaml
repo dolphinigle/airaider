@@ -29,8 +29,8 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: "giant's kitchen"
-- name: "Giant's table top"
-  concept: A wooden table top as wide as a field, with plates like ponds, a mouldy loaf like a hill and a candlestick like a tower.
+- name: "On the giant's table"
+  concept: A wooden table top as wide as a field, with forks like fallen trees, a tower of dirty plates and a cheese full of caves.
   ground: Scratched dark boards
   cover: indoors
   holds: [fight, curio]
@@ -83,7 +83,7 @@ curios:
   - [Smithing, hammers its rusty screw loose, Work]
   - [Alchemy, "eats the rust off its screw with acid, and the jaws fall open", Work]
   holds: [loot box]
-  rooms: ["Giant's kitchen", "Giant's table top"]
+  rooms: ["Giant's kitchen", "On the giant's table"]
   after: The jaws of the nutcracker stand open, and the box is gone.
 - name: Woman under a glass
   concept: "A tall warrior woman sitting locked up under a giant's upturned drinking glass, both hands flat against it."
@@ -92,10 +92,10 @@ curios:
   - [Artistry, sings one high note until the glass bursts, Work]
   - [Melee, smashes the glass with a hammer, Attack]
   holds: [recruit]
-  rooms: ["Giant's table top", "Giant's window sill"]
+  rooms: ["On the giant's table", "Giant's window sill"]
   after: She stands laughing in a ring of broken glass and stretches her arms.
 - name: Giant ring thief
-  concept: "A sweating elf man in dark clothes, leaning on a giant's golden ring that reaches up to his belt."
+  concept: "A sweating elf man in dark clothes, bending over a giant's golden ring that reaches up to his knees."
   kind: person
   skills:
   - [Intimidation, roars at him until he climbs into the ring himself, Angry]
@@ -156,7 +156,7 @@ curios:
   - [Ranged, shoots the burning wick off, Attack]
   - [Survival, throws a wet hide over the flame, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Giant's table top", "Giants' front door"]
+  rooms: ["On the giant's table", "Giants' front door"]
   after: The candle is out, and all its wax is hard and white.
 - name: Cook beating a lid
   concept: "A stout, cheerful man beating with a club on a giant's pot lid that hangs in a frame, to call the tribe to dinner."

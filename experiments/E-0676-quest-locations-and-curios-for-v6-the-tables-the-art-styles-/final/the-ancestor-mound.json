@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Great burial mound",
-   "concept": "A huge round mound covered in grass, with carved posts on its top and a dark stone doorway at its foot.",
+   "concept": "A burial mound built like a giant sleeping bear, all covered in grass, with a dark stone doorway between its front paws.",
    "ground": "Short dry grass",
    "cover": "outdoors",
    "holds": [
@@ -25,8 +25,8 @@
    ]
   },
   {
-   "name": "Spiral stone passage",
-   "concept": "A low passage of huge stone slabs, all carved with big spirals.",
+   "name": "White spiral passage",
+   "concept": "A passage between leaning stone slabs, a huge white spiral painted on each of them like a sleepy eye.",
    "ground": "Worn flat slabs",
    "cover": "indoors",
    "holds": [
@@ -86,7 +86,7 @@
   },
   {
    "name": "Under the mound tree",
-   "concept": "A high earth cave where the roots of a great tree hang down like a curtain, tied with ribbons and little bells.",
+   "concept": "A round earth cave with one giant tree root coiled up at its back like a sleeping snake, tied with ribbons and little bells.",
    "ground": "Soft dark earth",
    "cover": "indoors",
    "holds": [
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Room of painted bones",
-    "Spiral stone passage"
+    "White spiral passage"
    ],
    "after": "Two bones are missing from the front of the cage, and it is empty."
   },
@@ -299,7 +299,7 @@
    ],
    "rooms": [
     "Wall of painted masks",
-    "Spiral stone passage"
+    "White spiral passage"
    ],
    "after": "The post is bare, and nobody whispers any more.",
    "classic": "magic mask"
@@ -451,7 +451,7 @@
    ],
    "rooms": [
     "Great burial mound",
-    "Spiral stone passage",
+    "White spiral passage",
     "Under the mound tree"
    ],
    "after": "The doorway is free, and he stands beside it with a friendly smile, pointing in."

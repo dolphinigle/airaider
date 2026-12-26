@@ -55,8 +55,8 @@
    "classic": "giant's kitchen"
   },
   {
-   "name": "Giant's table top",
-   "concept": "A wooden table top as wide as a field, with plates like ponds, a mouldy loaf like a hill and a candlestick like a tower.",
+   "name": "On the giant's table",
+   "concept": "A wooden table top as wide as a field, with forks like fallen trees, a tower of dirty plates and a cheese full of caves.",
    "ground": "Scratched dark boards",
    "cover": "indoors",
    "holds": [
@@ -174,7 +174,7 @@
    ],
    "rooms": [
     "Giant's kitchen",
-    "Giant's table top"
+    "On the giant's table"
    ],
    "after": "The jaws of the nutcracker stand open, and the box is gone."
   },
@@ -198,14 +198,14 @@
     "recruit"
    ],
    "rooms": [
-    "Giant's table top",
+    "On the giant's table",
     "Giant's window sill"
    ],
    "after": "She stands laughing in a ring of broken glass and stretches her arms."
   },
   {
    "name": "Giant ring thief",
-   "concept": "A sweating elf man in dark clothes, leaning on a giant's golden ring that reaches up to his belt.",
+   "concept": "A sweating elf man in dark clothes, bending over a giant's golden ring that reaches up to his knees.",
    "kind": "person",
    "skills": [
     [
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Giant's table top",
+    "On the giant's table",
     "Giants' front door"
    ],
    "after": "The candle is out, and all its wax is hard and white."
