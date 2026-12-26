@@ -1,0 +1,186 @@
+location: The red cathedral
+enemy: Cultists
+land: Sanctum
+rooms:
+- name: Cathedral front
+  concept: The huge front of an old cathedral with two towers, long red banners hanging down from the top.
+  ground: Wide grey paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of headless saints
+  concept: A high church wall with a long row of stone saints along it, all without their heads.
+  ground: Mossy old cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great nave
+  concept: A very long and high church hall with rows of pillars, and a red banner on each of them.
+  ground: Worn stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Barred side chapels
+  concept: A row of small side chapels behind iron bars, red candles burning in front of saints without faces.
+  ground: Old black tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Organ loft
+  concept: A wide church balcony with a giant organ, its pipes painted red all the way up to the roof.
+  ground: Creaking oak boards
+  cover: indoors
+  holds: [fight, curio]
+  classic: music room with an organ
+- name: Carved choir
+  concept: Three rising rows of dark carved seats, with pointed wooden roofs over them like little towers.
+  ground: Dark wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Baptism chapel
+  concept: A small eight-sided chapel with a wide round stone basin, filled to the edge with hard red wax.
+  ground: White marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Plundered treasure room
+  concept: A low vaulted strongroom with open iron cupboards, empty glass cases and torn velvet.
+  ground: Cold stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Bell loft
+  concept: A high tower room with three giant bells between heavy beams, its open arches looking out over the roofs.
+  ground: Thick oak planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Cathedral roof
+  concept: A flat walk between steep lead roofs and great stone arches, with winged stone beasts along its edge.
+  ground: Flat grey lead
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall under the dome
+  concept: A wide hall under a gigantic painted dome full of angels, all their faces scratched out, above red fire bowls.
+  ground: Star-patterned marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Red altar
+  concept: A high altar draped in red, in front of a giant horned god pieced together from broken stone saints.
+  ground: A broad red carpet
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Donation box
+  concept: "A tall iron-bound box with a red demon's face on it, gold coins sticking out of its open mouth."
+  kind: thing
+  skills:
+  - [Melee, breaks the front open with one blow, Attack]
+  - [Roguery, picks the lock at its side, Work]
+  holds: [gold]
+  rooms: [Cathedral front, Great nave]
+  after: Its front hangs open, and the box is empty.
+  classic: donation box
+- name: Carved choir seat
+  concept: A tall carved wooden seat, with the corner of a small box looking out from under its folding seat board.
+  kind: thing
+  skills:
+  - [Lore, "knows that such old seats fold up, and lifts it", Work]
+  - [Crafting, finds the hidden hinge and lifts the seat, Work]
+  holds: [loot box]
+  rooms: [Carved choir, Organ loft]
+  after: The seat board is folded up, and the space under it is empty.
+- name: Wounded cathedral knight
+  concept: A woman in dented silver armour, sitting on a church bench with a bleeding arm and her head bowed.
+  kind: person
+  skills:
+  - [Doctor, cleans the wound and bandages her arm, Work]
+  - [Leadership, "tells her that the cathedral will be free tonight, while her arm is bandaged", Talk]
+  holds: [recruit]
+  rooms: [Baptism chapel, Barred side chapels]
+  after: She sits upright with a fierce smile, a clean bandage on her arm and both hands on her sword.
+- name: Statue breaker
+  concept: An orc woman with a hammer and a chisel, cutting the face off a small stone saint.
+  kind: person
+  skills:
+  - [Artistry, "stands as still as a statue, then suddenly speaks to her", Work]
+  - [Intimidation, roars like the wrath of heaven, Angry]
+  holds: [captive]
+  rooms: [Row of headless saints, Cathedral roof]
+  after: She kneels beside the saint with a sour face, her wrists roped and a red banner wound tightly around her arms.
+- name: Old blue window
+  concept: A tall church window of glowing blue glass, taken out of the wall and standing in a wooden frame.
+  kind: thing
+  skills:
+  - [Smithing, melts the lead and lifts the glass out, Work]
+  - [Crafting, cuts the pieces of glass out one by one, Work]
+  holds: [material]
+  rooms: [Plundered treasure room, Row of headless saints]
+  after: The wooden frame is empty, with a few bent strips of lead in it.
+- name: Red banner cloth
+  concept: A long table with thick rolls of red cloth and a banner that is only half sewn.
+  kind: thing
+  skills:
+  - [Tailoring, finishes the seams and rolls everything up, Work]
+  - [Athletics, carries all the heavy rolls off on one shoulder, Work]
+  holds: [goods]
+  rooms: [Bell loft, Organ loft]
+  after: The table is bare except for a pair of scissors.
+- name: "Bishop's golden cloak"
+  concept: "A bishop's cloak of gold thread and pearls on a wooden stand, its hem splashed with red paint."
+  kind: thing
+  skills:
+  - [Tailoring, takes off the spoiled hem and folds it up, Work]
+  - [Alchemy, washes the paint out with a few drops and folds it up, Work]
+  holds: [valuable item]
+  rooms: [Plundered treasure room, Barred side chapels]
+  after: The wooden stand is bare.
+- name: "Golden saint's hand"
+  concept: The open golden hand of a saint, standing upright on a small pillar and glowing with warm light.
+  kind: thing
+  skills:
+  - [Spirit, asks the saint to heal everyone, "Work, then all Rest"]
+  - [Lore, knows the old words that wake its power, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Baptism chapel, Barred side chapels]
+  after: The golden hand is closed, and its glow is gone.
+- name: Saint without a face
+  concept: A stone statue of a woman in armour holding a sword, with her face cut away.
+  kind: thing
+  skills:
+  - [Artistry, "carves her a new, kind face, and she blesses the squad", Work]
+  - [Mining, "sets fresh stone into the gap and cuts a face, and she blesses the squad", Work]
+  holds: [next fight easier]
+  rooms: [Cathedral front, Cathedral roof]
+  after: She has a new, kind face, and her stone sword shines.
+- name: Evil eye
+  concept: A giant red eye in an iron claw on a stand, glowing hotter and hotter as it stares.
+  kind: thing
+  skills:
+  - [Ranged, shoots it right in the middle, Attack]
+  - [Magic, throws its own glare back at it, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Bell loft, Cathedral roof]
+  after: The eye is grey and dark, with a big crack across it.
+  classic: evil eye
+- name: Sleeping incense
+  concept: A big golden incense burner on three feet, pink smoke pouring out of it over two sleeping pigeons.
+  kind: thing
+  skills:
+  - [Cooking, "throws salt on the embers and shuts the lid, as with burning fat", Work]
+  - [Survival, ties on a wet cloth and shuts the lid, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Carved choir, Great nave]
+  after: The lid is shut, the smoke is gone, and the two pigeons are awake.
+  classic: sleeping incense
+- name: Claw in a confession box
+  concept: A wooden confession box with its curtain half open, and a long red claw beckoning from inside.
+  kind: thing
+  skills:
+  - [Spirit, drives the demon out with holy light, Attack]
+  - [Melee, hits the claw so hard that the demon runs away, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Barred side chapels, Great nave]
+  after: The curtain is open, and the box is empty.
+- name: Fallen chandelier
+  concept: A huge iron chandelier that has crashed down across the way, its candles still burning.
+  kind: thing
+  skills:
+  - [Smithing, cuts the iron rings apart in the middle, Work]
+  - [Magic, breaks it in two with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Great nave, Carved choir, Baptism chapel]
+  after: The chandelier lies in two halves, with a clear path between them.

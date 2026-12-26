@@ -1,0 +1,185 @@
+location: The dragon nests
+enemy: Dragons
+land: Wilderness
+rooms:
+- name: Giant root arch
+  concept: Two enormous tree roots rising out of the ground like the arch of a gate, with the first giant trunks behind them.
+  ground: Soft brown earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Clawed trunks
+  concept: A row of tree trunks as wide as houses, their bark torn open in long, deep claw marks.
+  ground: Moss and bark chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fern hollow
+  concept: A green hollow full of ferns twice as high as a person, between mossy fallen trunks.
+  ground: Flat soft moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Burned clearing
+  concept: A round clearing of black, burned stumps, with a ring of scorched giant trees around it.
+  ground: Grey ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Kobold huts
+  concept: Dozens of small round huts of bark and mud, growing up the foot of a giant tree like mushrooms, with little ladders between them.
+  ground: Trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rope lifts
+  concept: Tall wooden winches between the trees, with long ropes and big baskets going up out of sight.
+  ground: Rough wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow tree hall
+  concept: The inside of a giant hollow tree, as high as a tower, with light falling in through its knotholes.
+  ground: Smooth worn wood
+  cover: indoors
+  holds: [fight, curio]
+- name: Branch road
+  concept: A place high in the treetops, where giant branches as wide as roads cross each other above a green sea of leaves.
+  ground: Broad flat bark
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the nests
+  concept: The foot of a nesting tree, with heaps of cattle bones, broken wagons and dented helmets that have fallen from above.
+  ground: Trampled earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shed skin trees
+  concept: Old trees with the shed skins of dragons hanging over their low branches like washing, green, red and silver.
+  ground: Dry brown leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ember tree
+  concept: A burned giant tree whose hollow trunk glows red inside like a furnace, with a dark nest in every fork.
+  ground: Black charred earth
+  cover: outdoors
+  holds: [fight, boss]
+- name: Great dragon nest
+  concept: The inside of a nest as big as a house, woven of whole tree trunks, with golden cups and shields stuck between them.
+  ground: Tightly woven branches
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Hollow trunk of coins
+  concept: A dead, hollow tree trunk, higher than a person, with gold coins shining through its cracks.
+  kind: thing
+  skills:
+  - [Melee, splits it open with an axe, Attack]
+  - [Mining, breaks the hard old wood open with a pickaxe, Work]
+  holds: [gold]
+  rooms: [Burned clearing, Clawed trunks]
+  after: The trunk is split open from top to bottom, and it is empty.
+- name: Box in a thorn bush
+  concept: A small iron box deep inside a round bush full of long thorns.
+  kind: thing
+  skills:
+  - [Nature, "knows which stems to cut, so that the thorns fall apart", Work]
+  - [Tailoring, sews thick leather sleeves and reaches in, Work]
+  holds: [loot box]
+  rooms: [Fern hollow, Giant root arch]
+  after: The thorn bush has a deep hole in its middle, and the box is gone.
+- name: Man up a tree
+  concept: A frightened catfolk man clinging to the top of a thin, bare tree trunk, twice as high as a person.
+  kind: person
+  skills:
+  - [Athletics, climbs up and carries him down, Work]
+  - [Leadership, "talks him down calmly, one step after the other", Talk]
+  holds: [recruit]
+  rooms: [Burned clearing, Under the nests]
+  after: He stands at the foot of the trunk with a proud smile, his chest out and his hands on his hips.
+  classic: person up a tree
+- name: Dragons' jailer
+  concept: A dragonkin man with green scales sitting on a tree stump, oiling heavy iron shackles for the dragons' next prisoner.
+  kind: person
+  skills:
+  - [Roguery, creeps up and snaps the shackles shut around his wrists, Walk]
+  - [Intimidation, roars at him until he puts them on himself, Angry]
+  holds: [captive]
+  rooms: [Kobold huts, Hollow tree hall]
+  after: He sits on the stump with a sour face, his wrists and ankles locked in his own iron shackles.
+  classic: shackled hand and foot
+- name: Shed dragon skin
+  concept: The shed skin of a dragon, hanging over a broken tree trunk, with shining green scales.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the good parts out and rolls them up, Work]
+  - [Crafting, loosens the big scales one by one and stacks them, Work]
+  holds: [material]
+  rooms: [Shed skin trees, Clawed trunks]
+  after: The broken trunk is bare, with a few torn grey scraps of skin at its foot.
+  classic: dragon scale or shed skin
+- name: Dragons' food basket
+  concept: A wicker basket as high as a person's chest, tied to a rope and full of hams, pears and cheeses for the dragons.
+  kind: thing
+  skills:
+  - [Cooking, packs the food so that nothing is squashed, Work]
+  - [Survival, picks out what will keep on a long march, Work]
+  holds: [goods]
+  rooms: [Rope lifts, Kobold huts]
+  after: The big basket is empty, with only a few leaves left at the bottom.
+- name: Squirrel with a diamond
+  concept: A fat red squirrel sitting on a tree stump, hugging a diamond as big as its head.
+  kind: animal
+  skills:
+  - [Animal Handling, coaxes it with soft words to swap the diamond for a nut, Talk]
+  - [Nature, finds it the biggest nut in the forest to swap, Work]
+  holds: [valuable item]
+  rooms: [Branch road, Fern hollow]
+  after: It sits on the stump and hugs a giant nut, and the diamond is gone.
+- name: Healing berry bush
+  concept: A round bush as high as a person, heavy with fat blue berries that shine softly.
+  kind: thing
+  skills:
+  - [Nature, picks the ripe healing berries and shares them out, "Work, then all Rest"]
+  - [Cooking, "boils the berries into a hot, sweet juice for everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Giant root arch, Fern hollow]
+  after: The bush has only its green leaves left, without a single berry.
+- name: Tub of fireproof clay
+  concept: A wooden tub of wet grey clay with a brush in it, and beside it a shield, burned black except where clay covers it.
+  kind: thing
+  skills:
+  - [Survival, "rubs clay on everyone's shields and clothes against the dragons' fire", Work]
+  - [Alchemy, "mixes salts into the clay and paints everyone's shields with it", Work]
+  holds: [next fight easier]
+  rooms: [Kobold huts, Rope lifts]
+  after: The tub is scraped empty, with the dry brush lying in it and the burned shield still beside it.
+- name: Drake with a cold
+  concept: A red drake as big as a horse, with watery eyes and its nose in the air, about to sneeze fire.
+  kind: animal
+  skills:
+  - [Doctor, rubs a cooling ointment on its nose, Work]
+  - [Animal Handling, holds its nose gently until the sneeze has passed, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Burned clearing, Hollow tree hall]
+  after: It sits there relieved with its mouth shut, a thin thread of smoke coming out of its nose.
+- name: Kobold with a rattle
+  concept: A kobold lookout on a high wooden stool, lifting a big rattle to warn the dragons.
+  kind: person
+  skills:
+  - [Negotiation, promises him a shiny button if he puts the rattle down, Talk]
+  - [Artistry, juggles so well that he drops the rattle and claps, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Branch road, Rope lifts]
+  after: He sits on his stool with a happy grin, and the rattle lies forgotten on the ground.
+- name: Spiked tree trap
+  concept: A thin tree bent down to the ground by a tight rope, with a board of long spikes tied to its top.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the rope, and the tree whips up", Attack]
+  - [Survival, sets the trap off with a long stick, Work]
+  holds: ["danger: one injury"]
+  rooms: [Giant root arch, Shed skin trees]
+  after: The tree stands up straight again, with the spikes high in the air and the loose rope hanging down.
+- name: Fallen dragon nest
+  concept: A dragon's nest that has fallen from its tree, a wall of broken branches and trunks blocking the way.
+  kind: thing
+  skills:
+  - [Melee, chops a way through, Attack]
+  - [Magic, burns a way through with a fire spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Under the nests, Shed skin trees, Clawed trunks]
+  after: There is a wide gap in the middle of the fallen nest, big enough to walk through.

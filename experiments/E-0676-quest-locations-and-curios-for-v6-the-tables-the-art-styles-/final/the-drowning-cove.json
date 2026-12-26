@@ -1,0 +1,460 @@
+{
+ "location": "The drowning cove",
+ "enemy": "Cultists",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Cliff steps",
+   "concept": "A dark cliff with narrow stone steps zigzagging down it between old iron lanterns.",
+   "ground": "Flat wet pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black beach",
+   "concept": "A curved beach of black sand, with two rows of green lanterns on poles leading into the water.",
+   "ground": "Firm black sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tide pools",
+   "concept": "A wide shelf of rock with round pools full of starfish and sea flowers, and black rocks rising from the sea.",
+   "ground": "Wet flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tide pools"
+  },
+  {
+   "name": "Split ship",
+   "concept": "The front half of a big wrecked ship, stuck upright between two rocks like a tower.",
+   "ground": "Smooth wet sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stilt huts",
+   "concept": "Crooked fishermen's huts on high stilts over the water, with rope ladders and lamps shaped like fish.",
+   "ground": "Broad grey planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Whale bones",
+   "concept": "The giant ribs of a whale standing in the sand like a row of arches, with little bells hanging from them.",
+   "ground": "Pale hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black boathouse",
+   "concept": "A long wooden boathouse with black boats on high racks, a white eye painted on each of them.",
+   "ground": "Tarred boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seaweed cave",
+   "concept": "A low sea cave with long curtains of brown and green seaweed hanging from its roof.",
+   "ground": "Damp grey sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue sea cave",
+   "concept": "A wide sea cave with bright blue water that lights up its rough roof from below.",
+   "ground": "A smooth stone quay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Drowned statues",
+   "concept": "A row of tall robed statues standing in the sea up to their waists, their faces washed away.",
+   "ground": "An old stone pier",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dripping altars",
+   "concept": "A high dark cave with stone altars on a giant stair of rock, water dripping from each one to the next.",
+   "ground": "Wet black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Steps into the sea",
+   "concept": "Broad stone steps going down into dark water between two giant statues with the heads of fish.",
+   "ground": "A wide stone platform",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Fat bronze fish",
+   "concept": "A fat bronze fish as big as a barrel on a stone block, gold coins shining between its teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends its jaws open with an iron bar",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls its jaws apart with both hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Cliff steps",
+    "Tide pools"
+   ],
+   "after": "Its jaws are wide open, and its belly is empty."
+  },
+  {
+   "name": "Octopus with a box",
+   "concept": "A big red octopus in a wooden tub, all its arms wrapped around a small iron box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its arms loose, one after the other",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "offers it a fresh crab, and it lets the box go",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Stilt huts",
+    "Split ship"
+   ],
+   "after": "The octopus sits in its tub with its arms hanging over the edge, and the box is gone."
+  },
+  {
+   "name": "Man chained to a rock",
+   "concept": "A dragonkin man with blue scales and a torn shirt, chained to a sea rock by his wrists, with seaweed on his horns.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "picks the locks of his chains",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks the chains with one hard blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Black beach",
+    "Tide pools"
+   ],
+   "after": "He sits on the rock with a broad smile, the loose chains hanging down beside him.",
+   "classic": "person chained to a rock"
+  },
+  {
+   "name": "Pirate woman",
+   "concept": "A woman in a long captain's coat, sitting on an old anchor and counting the coins that the cult pays for prisoners.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her to put her own irons on",
+     "Angry"
+    ],
+    [
+     "Negotiation",
+     "buys her weapons from her one by one, until she has none left",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Split ship",
+    "Stilt huts"
+   ],
+   "after": "She sits on the anchor with a sour face, her wrists in irons and a heavy chain holding her to it.",
+   "classic": "chained to an anchor"
+  },
+  {
+   "name": "Giant snail shell",
+   "concept": "The empty shell of a giant sea snail, as high as a person, shining inside in all the colours of the rainbow.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the shining layer off with a small pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts the shining layer out in thin plates",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Blue sea cave",
+    "Seaweed cave"
+   ],
+   "after": "The shell is dull and grey inside, with all its shine gone."
+  },
+  {
+   "name": "Salt basin",
+   "concept": "A wide stone basin on a thick foot, heaped with white sea salt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes it and fills the finest of it into sacks",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "cleans the salt and fills it into sacks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Black beach",
+    "Cliff steps"
+   ],
+   "after": "The basin is scraped empty."
+  },
+  {
+   "name": "Statue with a pearl crown",
+   "concept": "A small stone god with the head of a fish, a crown of silver and pearls stuck to its head with sea shells.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "twists the crown loose with both hands",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "scrapes the shells off with a chisel and lifts the crown",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Blue sea cave",
+    "Seaweed cave"
+   ],
+   "after": "The stone fish head is bare, and the crown is gone."
+  },
+  {
+   "name": "Fish on sticks",
+   "concept": "A small driftwood fire with six fat fish roasting on sticks around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "salts them, turns them and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "roasts them until they are done and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Black beach",
+    "Whale bones"
+   ],
+   "after": "Only the bare sticks stand around the cold ashes."
+  },
+  {
+   "name": "Drying nets",
+   "concept": "A wooden frame with big fishing nets hanging over it to dry.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the holes, so that everyone has a net to throw over an enemy",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "ties weights to the nets and shows everyone how to throw them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Black boathouse",
+    "Stilt huts"
+   ],
+   "after": "The wooden frame is bare."
+  },
+  {
+   "name": "Foul well",
+   "concept": "A round stone well, full to the edge with bubbling green slime that gives off yellow fumes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "cleans the water with lime and charcoal, as in times of plague",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "blesses the water until it is pure",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Cliff steps",
+    "Whale bones"
+   ],
+   "after": "The water in the well is clear and still, and the fumes are gone.",
+   "classic": "foul well"
+  },
+  {
+   "name": "Sea drummer",
+   "concept": "A tattooed man kneeling at a big drum with both hands raised, ready to call something out of the sea.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "drums along with him, slower and slower, until he nods off",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "rubs his tired shoulders until he falls asleep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Drowned statues",
+    "Split ship"
+   ],
+   "after": "He sleeps with his head and arms on the drum."
+  },
+  {
+   "name": "Giant crab",
+   "concept": "A crab as big as a cow, with both claws raised and wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with slow hands and ties its claws",
+     "Work"
+    ],
+    [
+     "Survival",
+     "throws a loop of rope over each claw and pulls tight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Whale bones",
+    "Seaweed cave",
+    "Tide pools"
+   ],
+   "after": "It sits there quietly, both claws tied shut with rope."
+  },
+  {
+   "name": "Wall of ship chains",
+   "concept": "A wall of thick, rusty ship chains, stretched one above another between two stone posts.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the chains with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lets the rust eat right through them with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Black boathouse",
+    "Drowned statues",
+    "Blue sea cave"
+   ],
+   "after": "The chains lie on the ground in pieces, and the way between the two posts is free."
+  }
+ ]
+}

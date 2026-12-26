@@ -1,0 +1,186 @@
+location: The masked town
+enemy: Cultists
+land: Settlement
+rooms:
+- name: Mask gate
+  concept: A town gate built like a huge painted face, with its wide open mouth as the way in.
+  ground: Smooth cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of silent doors
+  concept: A quiet street of pale houses with closed shutters, a painted mask hanging over every door.
+  ground: Swept brick paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Market square
+  concept: A market square with stalls that sell nothing but masks, and a small bonfire burning behind them.
+  ground: Flat grey paving stones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: market square
+- name: Costume lane
+  concept: A narrow lane between tall houses, with washing lines full of bright costumes and feather cloaks high above it.
+  ground: Worn wet cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Painter's studio"
+  concept: A bright attic studio with a big slanted window, and white masks drying on easels and shelves.
+  ground: Paint-spattered boards
+  cover: indoors
+  holds: [fight, curio]
+  classic: "painter's studio"
+- name: Masked tavern
+  concept: A dim tavern with masks on all its walls, and a long drinking straw in every mug on its tables.
+  ground: Dark floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Little theatre
+  concept: A small theatre stage with a red curtain, a painted sun and moon, and gold lamps along its sides.
+  ground: Smooth stage boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Masked fountain
+  concept: A small square with a fountain of four stone women, each holding a mask in front of her face.
+  ground: Round pale paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Yard of broken masks
+  concept: A walled yard with a heap of broken old masks as high as a house.
+  ground: Bare trampled earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Graveyard of masks
+  concept: A graveyard with a painted mask on a post over every grave, in front of tall black hedges.
+  ground: Mown grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great bonfire square
+  concept: The biggest square of the town, with a bonfire as high as a house and a ring of giant faces on poles.
+  ground: Sooty flagstones
+  cover: outdoors
+  holds: [fight, boss]
+- name: Golden mask hall
+  concept: A high town hall with an enormous golden mask on its back wall, above a row of tall black chairs.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Ball throwing game
+  concept: A wooden wall with a giant painted face, gold coins piled up in its open mouth and a basket of balls in front.
+  kind: thing
+  skills:
+  - [Ranged, throws a ball right into the mouth and wins the gold, Attack]
+  - [Roguery, reaches in from behind when nobody is looking, Work]
+  holds: [gold]
+  rooms: [Market square, Masked tavern]
+  after: The painted mouth is empty.
+- name: Masked postman
+  concept: A postman in a smiling paper mask, holding out a small locked box and a receipt to be signed.
+  kind: person
+  skills:
+  - [Artistry, puts on a mask and plays the man whom the box is for, Work]
+  - [Negotiation, pays the postage and a good tip, Talk]
+  holds: [loot box]
+  rooms: [Street of silent doors, Costume lane]
+  after: He holds only the signed receipt and lifts his hat.
+- name: Woman with a stuck mask
+  concept: An elf woman pulling with both hands at a painted mask that is stuck to her face.
+  kind: person
+  skills:
+  - [Alchemy, dissolves the glue with a few drops, Work]
+  - [Doctor, loosens it with a warm ointment, Work]
+  holds: [recruit]
+  rooms: ["Painter's studio", Costume lane]
+  after: She holds the mask in one hand and laughs, her face free at last.
+- name: False flower seller
+  concept: A woman in a smiling mask with a big flower basket, a red cult robe and a dagger showing under her apron.
+  kind: person
+  skills:
+  - [Nature, "asks her what her flowers are called, and she does not know one", Talk]
+  - [Intimidation, roars at her to take off the mask, Angry]
+  holds: [captive]
+  rooms: [Masked fountain, Market square]
+  after: She kneels beside her basket, blindfolded and gagged with cloth, her wrists roped and her mask on the ground.
+  classic: enemy in disguise; blindfold and cloth gag
+- name: Firebird costume
+  concept: A costume of glowing red and gold feathers with a beaked mask, hanging on a wooden stand.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the glowing feathers without breaking one, Work]
+  - [Lore, "knows a real firebird's feathers and picks them out", Work]
+  holds: [material]
+  rooms: [Little theatre, Costume lane]
+  after: Only a plain cloth coat and the beaked mask are left on the stand.
+- name: Mask seller
+  concept: A cheerful man holding a tall pole that is hung all over with painted masks for sale.
+  kind: person
+  skills:
+  - [Negotiation, bargains until he sells them all for half the price, Talk]
+  - [Leadership, "orders masks for a whole company, at a company's price", Talk]
+  holds: [goods]
+  rooms: [Mask gate, Market square]
+  after: He stands there happily with a bare pole.
+- name: Doll with a necklace
+  concept: A wooden doll as big as a person in a blue gown and a white mask, with a pearl necklace round its neck.
+  kind: thing
+  skills:
+  - [Roguery, opens the clasp with two fingers, Work]
+  - [Magic, opens the clasp with a spell and lets the necklace float over, Attack]
+  holds: [valuable item]
+  rooms: [Little theatre, "Painter's studio"]
+  after: "The doll's neck is bare."
+- name: Chestnut stove
+  concept: A round iron stove on three legs, with a wide pan of chestnuts roasting on top.
+  kind: thing
+  skills:
+  - [Cooking, roasts them with butter and salt for everyone, "Work, then all Rest"]
+  - [Survival, turns them over the fire and shares them out, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Masked tavern, Mask gate]
+  after: The pan holds only empty shells, and the fire is out.
+- name: Straw man
+  concept: A straw man without a mask, tied to a post and waiting for the bonfire.
+  kind: thing
+  skills:
+  - [Melee, shows everyone on it where a blow hurts the most, Attack]
+  - [Ranged, lets everyone practise on it until every shot hits, Attack]
+  holds: [next fight easier]
+  rooms: [Yard of broken masks, Graveyard of masks]
+  after: It hangs from its post in rags, with its straw all over the ground.
+- name: Fire breather
+  concept: A bare-chested man in a red half-mask with round, full cheeks, a burning torch in one hand and a bottle in the other.
+  kind: person
+  skills:
+  - [Leadership, starts such loud applause that he swallows and bows, Talk]
+  - [Nature, calls a short shower of rain over his torch, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Masked fountain, Mask gate]
+  after: He bows deeply, and his torch is out and smoking.
+- name: Masked geese
+  concept: Three white geese in little painted masks, their necks stretched out, honking loudly at the strangers.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes their necks one by one until they settle down, Work]
+  - [Intimidation, "hisses back, much louder", Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Street of silent doors, Graveyard of masks]
+  after: They sit in a row in silence, their heads under their wings.
+- name: Cursed mask
+  concept: A red wooden mask with real teeth on a stand, snapping at every face that comes near.
+  kind: thing
+  skills:
+  - [Spirit, frees the angry soul that is caught in it, Attack]
+  - [Artistry, "paints a friendly face over it, and it becomes what it shows", Work]
+  holds: ["danger: one injury"]
+  rooms: [Yard of broken masks, "Painter's studio"]
+  after: The mask hangs still on its stand, with a friendly face and a closed mouth.
+  classic: cursed mask
+- name: Guard at the barrier
+  concept: A big masked guard beside a striped barrier pole, shaking his head and pointing at his mask.
+  kind: person
+  skills:
+  - [Tailoring, sews a cloth mask for everyone, Work]
+  - [Smithing, hammers a mask for everyone out of pot lids, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Mask gate, Costume lane, Street of silent doors]
+  after: The barrier pole is up, and he salutes beside it.

@@ -1,0 +1,187 @@
+location: The dwarf city
+enemy: Constructs
+land: Caves
+rooms:
+- name: Dwarf city gate
+  concept: A square gate as high as a tower, cut into a cave wall, with a giant stone dwarf holding an axe on each side.
+  ground: Wide stone paving
+  cover: indoors
+  holds: [fight, curio]
+- name: Street of stone houses
+  concept: A straight underground street of low square stone houses with round doors, under a row of dead iron street lamps.
+  ground: Smooth square cobbles
+  cover: indoors
+  holds: [fight, curio]
+- name: Old dwarf tavern
+  concept: A low, snug tavern cut into the rock, with stone benches, and huge beer barrels built into its back wall.
+  ground: Worn stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Chasm of bridges
+  concept: A chasm so deep that it has no bottom, crossed by many narrow stone bridges, one high above the other.
+  ground: A broad stone ledge
+  cover: indoors
+  holds: [fight, curio]
+- name: Mushroom terraces
+  concept: A cave of stone terraces like stairs for giants, planted with pale mushrooms, under one far hole of daylight.
+  ground: Soft black soil
+  cover: indoors
+  holds: [fight, curio]
+- name: Mine lift shaft
+  concept: A square shaft in the rock with an iron lift cage hanging in it, on chains as thick as a leg.
+  ground: Dusty stone landing
+  cover: indoors
+  holds: [fight, curio]
+  classic: mine lift shaft
+- name: Glittering gem tunnel
+  concept: A low mine tunnel held up by wooden beams, with rails along its wall and red and green gems glittering in the rock.
+  ground: Flat crushed stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Lever and gear room
+  concept: A cramped room whose back wall is one mass of iron gears, with a long row of levers in front of them.
+  ground: Oily iron plates
+  cover: indoors
+  holds: [fight, curio]
+  classic: lever and gear room
+- name: Cold forge hall
+  concept: A black hall with a long row of cold stone forges, each with bellows as big as a boat.
+  ground: Sooty stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Dwarf counting house
+  concept: A tidy high room with golden scales as tall as a person, and stone shelves full of empty money trays up to the roof.
+  ground: Polished green stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Great dwarf hall
+  concept: A gigantic hall of square stone pillars, as high as towers, fading away row behind row into the dark.
+  ground: Polished black stone slabs
+  cover: indoors
+  holds: [fight, boss]
+  classic: dwarf hall
+- name: Stone king's throne
+  concept: A golden hall with a stone dwarf king as high as a castle sitting at its end, slow gears turning in his open chest.
+  ground: Gold-lined stone tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Old coin press
+  concept: A heavy iron press with a big screw on top, a tray of gold coins jammed under its stamp.
+  kind: thing
+  skills:
+  - [Athletics, "turns the big screw back with both arms and pulls the tray out", Work]
+  - [Smithing, "knocks the rusted stamp loose with a hammer", Work]
+  holds: [gold]
+  rooms: [Dwarf counting house, Cold forge hall]
+  after: The stamp is all the way up, and the tray under it is empty.
+- name: Stone dwarf's box
+  concept: A sitting stone dwarf as high as a person, with both stone hands folded over a small locked box in his lap.
+  kind: thing
+  skills:
+  - [Lore, "reads the old signs on his belt and presses the buckle, and the hands open", Work]
+  - [Mining, "drives wedges between the stone hands until they spring apart", Work]
+  holds: [loot box]
+  rooms: [Dwarf city gate, Dwarf counting house]
+  after: His stone hands stand open to both sides, and his lap is empty.
+- name: Smith without a forge
+  concept: A strong orc woman in a smith's leather apron, sitting sadly on a cold anvil with her hammer in her lap.
+  kind: person
+  skills:
+  - [Negotiation, "offers her a hot forge of her own and good pay", Talk]
+  - [Leadership, "tells her that a whole company is waiting for a smith like her", Talk]
+  holds: [recruit]
+  rooms: [Cold forge hall, Street of stone houses]
+  after: She sits up straight on the anvil with a broad grin, her sleeves rolled up and the hammer over her shoulder.
+  classic: blacksmith without a forge
+- name: Mine cart thief
+  concept: A sly woman with a miner's lamp on her head, sitting in an iron mine cart on a heap of stolen silver plates.
+  kind: person
+  skills:
+  - [Intimidation, "bangs on the cart and roars until she puts her hands up", Angry]
+  - [Athletics, "rolls the cart to and fro until she is far too dizzy to run", Work]
+  holds: [captive]
+  rooms: [Mine lift shaft, Glittering gem tunnel]
+  after: She sits in the cart with crooked hair and a sour face, her roped wrists tied to its front edge and her ankles roped too.
+- name: Crystal boulder
+  concept: A round grey boulder as high as a person, split open down the middle and full of violet crystals.
+  kind: thing
+  skills:
+  - [Mining, "breaks the crystals out with a pickaxe", Work]
+  - [Artistry, "cuts them out one by one with a sculptor's fine chisel", Work]
+  holds: [material]
+  rooms: [Glittering gem tunnel, Mushroom terraces]
+  after: The split boulder is hollow and grey inside, without a single crystal.
+- name: Shelf of miners' lamps
+  concept: An iron shelf on two feet, with four rows of brass miners' lamps on it.
+  kind: thing
+  skills:
+  - [Crafting, "mends the broken ones and packs them all into straw", Work]
+  - [Survival, "ties them to long poles, so that two people can carry them all", Work]
+  holds: [goods]
+  rooms: [Mine lift shaft, Lever and gear room]
+  after: The iron shelf is bare.
+- name: Golden beard
+  concept: The stone head of a dwarf king on a pedestal, with a long braided beard of real gold thread.
+  kind: thing
+  skills:
+  - [Tailoring, "undoes the braids and winds the gold thread up", Work]
+  - [Roguery, "cuts the beard off with one quick stroke, like a barber", Work]
+  holds: [valuable item]
+  rooms: [Dwarf counting house, Chasm of bridges]
+  after: The stone king has a bare chin and looks very surprised.
+- name: Barrel of dwarf beer
+  concept: A fat beer barrel with iron bands on a stone stand, a row of big tin mugs under its tap.
+  kind: thing
+  skills:
+  - [Cooking, "warms the beer with honey and spices for everyone", "Work, then all Rest"]
+  - [Alchemy, "stirs a strengthening powder into everyone's mug", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Old dwarf tavern, Street of stone houses]
+  after: The mugs lie empty in front of the barrel, and its tap hangs open and dry.
+- name: Rack of dwarf hammers
+  concept: A stone rack with six heavy long-handled war hammers, their square heads made for breaking iron.
+  kind: thing
+  skills:
+  - [Melee, "gives one to everyone and shows them how to crack iron with it", Work]
+  - [Smithing, "wedges the loose heads tight and gives one to everyone", Work]
+  holds: [next fight easier]
+  rooms: [Cold forge hall, Lever and gear room]
+  after: The stone rack is empty.
+- name: Fire-spitting statue
+  concept: A bronze dragon head on a block of stone, as high as a person, with flames shooting out of its open mouth.
+  kind: thing
+  skills:
+  - [Magic, "puts the fire out in its throat with a cold spell", Attack]
+  - [Ranged, "throws a sack of wet sand deep into its throat", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Dwarf city gate, Lever and gear room]
+  after: Its mouth is black and cold, with one thin thread of smoke coming out.
+- name: Dwarf guard's ghost
+  concept: The pale blue ghost of a broad dwarf guard with a long beard, holding a big war horn just below his lips.
+  kind: person
+  skills:
+  - [Spirit, "kneels down and prays with him for the dead of his city", Work]
+  - [Lore, "greets him with the old password of the dwarf guards", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Dwarf city gate, Chasm of bridges, Old dwarf tavern]
+  after: He stands at ease with a friendly smile and a hand on his heart, and the horn hangs at his belt.
+- name: Giant mole
+  concept: A black mole as big as a bear, breaking out of a mound of earth with claws like shovels.
+  kind: animal
+  skills:
+  - [Animal Handling, "taps on the ground like another mole, and it digs away to look for it", Work]
+  - [Nature, "pushes garlic into the mound, for moles cannot stand the smell", Work]
+  holds: ["danger: one injury"]
+  rooms: [Mushroom terraces, Glittering gem tunnel]
+  after: Only the mound of earth is left, and its hole is closed.
+- name: Giant padlock
+  concept: A double iron gate between two stone posts, held shut by one padlock as big as a person.
+  kind: thing
+  skills:
+  - [Roguery, "reaches into the keyhole up to the shoulder and turns the bolts", Work]
+  - [Alchemy, "pours acid into the keyhole until the bolts give way", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Chasm of bridges, Mine lift shaft, Street of stone houses]
+  after: The giant padlock lies open on the ground, and both wings of the gate stand wide open.
+  classic: giant padlock

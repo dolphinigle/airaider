@@ -1,0 +1,187 @@
+location: The temple under the town
+enemy: Cultists
+land: Caves
+rooms:
+- name: Potato cellar
+  concept: An ordinary house cellar with potato crates and jam jars, and candlelight shining through a hole in its back wall.
+  ground: Swept old bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Joined cellars
+  concept: A row of small house cellars with the walls between them knocked through, one ragged hole behind another.
+  ground: Packed bare earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Secret stairs
+  concept: A square brick shaft with wide stone stairs winding down into the dark, a red candle on every step.
+  ground: A flat brick landing
+  cover: indoors
+  holds: [fight, curio]
+  classic: stair down into the dungeon
+- name: Sewer canal
+  concept: A long arched brick tunnel with a dark canal, and candles burning on little boards that float on it.
+  ground: A broad brick walkway
+  cover: indoors
+  holds: [fight, curio]
+- name: Robe room
+  concept: A narrow room with red robes on a long row of hooks, and everyday shoes and hats in a neat line below.
+  ground: Worn wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Candle store
+  concept: A tall room with shelves full of candles up to its roof, old wax hanging from every board like icicles.
+  ground: Stone smooth with wax
+  cover: indoors
+  holds: [fight, curio]
+- name: Secret meeting room
+  concept: A low vaulted room with a big round stone table, and thirteen high-backed chairs around it.
+  ground: Red stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Old town crypt
+  concept: A long low crypt with stone coffins in deep wall shelves, and one candle on each.
+  ground: Dusty flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Barred arches
+  concept: A row of low brick arches closed with iron bars, with straw and empty chains behind them.
+  ground: Damp cobbles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hidden shrine
+  concept: A small round room with a black horned god in a wall niche, and hundreds of little candles around him.
+  ground: Red-painted stone
+  cover: indoors
+  holds: [fight, curio]
+  classic: hidden shrine
+- name: Red pillar hall
+  concept: A wide hall with a forest of thick red pillars, each with rings of burning candles around it.
+  ground: Polished black stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Underground temple
+  concept: A gigantic round temple deep in the rock, with stone seats rising like a theatre behind a black altar.
+  ground: Flat dark stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Cult treasurer
+  concept: "A thin man in a red robe at a small desk, counting the members' gold into neat piles."
+  kind: person
+  skills:
+  - [Negotiation, "asks for an unhappy member's money back, with interest", Talk]
+  - [Intimidation, bangs on the desk and roars for the gold, Angry]
+  holds: [gold]
+  rooms: [Secret meeting room, Robe room]
+  after: He sits at the bare desk with his head in his hands.
+- name: Knitting lady
+  concept: A silver-haired lady knitting in a rocking chair, her feet up on a small locked box.
+  kind: person
+  skills:
+  - [Tailoring, "sews her a soft cushion for her feet, and gets the box for it", Work]
+  - [Doctor, rubs her sore feet and lays them on a cushion instead, Work]
+  holds: [loot box]
+  rooms: [Potato cellar, Joined cellars]
+  after: She knits on with a smile, her feet up on a soft cushion.
+- name: Angry cellar owner
+  concept: A cross catfolk woman in an apron, a frying pan in her hand and cotton in her ears against the chanting.
+  kind: person
+  skills:
+  - [Leadership, asks her to help them throw the cult out, Talk]
+  - [Negotiation, promises her good pay and a quiet cellar, Talk]
+  holds: [recruit]
+  rooms: [Joined cellars, Potato cellar]
+  after: She grins, the frying pan over her shoulder and a travel bag on her back.
+- name: Praying cultist
+  concept: A man in a red robe, kneeling at a wooden prayer bench with his eyes closed and his hands folded.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties his folded hands together, Walk]
+  - [Lore, "says the prayer along with him, and ties his hands at the last word", Talk]
+  holds: [captive]
+  rooms: [Hidden shrine, Old town crypt]
+  after: He kneels there with an annoyed face, his folded hands roped together and tied to the bench.
+  classic: cultist at prayer
+- name: Horned demon skull
+  concept: A huge black demon skull on an iron stand, with two long curved horns as red as fire.
+  kind: thing
+  skills:
+  - [Melee, chops the horns off with two blows, Attack]
+  - [Mining, knocks the horns off with a pickaxe, Work]
+  holds: [material]
+  rooms: [Old town crypt, Barred arches]
+  after: The skull stands there without its horns.
+- name: Rack of fresh candles
+  concept: A wooden frame with rows of fresh red candles hanging from it by their wicks.
+  kind: thing
+  skills:
+  - [Crafting, cuts them down and packs them into boxes, Work]
+  - [Tailoring, ties them into neat bundles by their wicks, Work]
+  holds: [goods]
+  rooms: [Candle store, Robe room]
+  after: The frame is empty, with a few cut wicks hanging from it.
+  classic: candles
+- name: Dagger under glass
+  concept: A golden dagger with rubies on a red cushion, under a glass cover on a small stone column.
+  kind: thing
+  skills:
+  - [Roguery, lifts the glass without a sound and puts it back, Work]
+  - [Magic, draws the dagger right through the glass, Attack]
+  holds: [valuable item]
+  rooms: [Secret meeting room, Old town crypt]
+  after: There is only the red cushion left under the glass.
+- name: Full larder shelf
+  concept: A wooden shelf on four feet, full of ham, cheese, bread and jars of jam.
+  kind: thing
+  skills:
+  - [Cooking, makes thick sandwiches for everyone, "Work, then all Rest"]
+  - [Survival, shares out what gives the most strength, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Potato cellar, Joined cellars]
+  after: The shelf is empty except for crumbs and a few licked-out jars.
+- name: Basket of red robes
+  concept: A big laundry basket full of red hooded robes.
+  kind: thing
+  skills:
+  - [Tailoring, "shortens the robes, so that everyone has a disguise that fits", Work]
+  - [Lore, "picks the robes of high priests, so that no guard asks questions", Work]
+  holds: [next fight easier]
+  rooms: [Robe room, Sewer canal]
+  after: The laundry basket is empty.
+- name: Kettle of boiling wax
+  concept: A big iron kettle of boiling red wax, hanging crooked over a fire from a chain that is about to break.
+  kind: thing
+  skills:
+  - [Smithing, lifts it down with two long iron hooks, Work]
+  - [Athletics, lifts it down with thick rags and strong arms, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Candle store, Barred arches]
+  after: The kettle stands safely on the ground, and the wax in it is hard and smooth.
+- name: Blood altar
+  concept: A small stone altar with a bowl of boiling blood, out of which a big red claw is rising.
+  kind: thing
+  skills:
+  - [Spirit, holds a holy sign over the bowl until the claw sinks back, Attack]
+  - [Alchemy, throws in a powder that dries the blood up, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Hidden shrine, Barred arches]
+  after: The bowl is dry and empty, and the claw is gone.
+  classic: blood altar
+- name: Branding woman
+  concept: A strong woman in a leather apron beside a bucket of water, a glowing branding iron in her hand for every new member.
+  kind: person
+  skills:
+  - [Artistry, paints such a good false mark on every arm that she is content, Work]
+  - [Intimidation, shows her teeth and growls that nobody here will be branded, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Secret stairs, Sewer canal, Robe room]
+  after: She waves everybody through, and the iron stands cold in the bucket of water.
+- name: Door with two eyes
+  concept: An iron door in its stone frame, two suspicious eyes looking out through a small open hatch.
+  kind: person
+  skills:
+  - [Roguery, "whispers the password, overheard upstairs", Talk]
+  - [Leadership, scolds the guard in the voice of a high priest who is late, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Secret stairs, Sewer canal, Joined cellars]
+  after: The door stands wide open.

@@ -1,0 +1,187 @@
+location: The dragon's castle
+enemy: Dragons
+land: Stronghold
+rooms:
+- name: Burned gatehouse
+  concept: A great castle gatehouse black with soot, behind a wide moat with a half-burned drawbridge across it.
+  ground: A broad stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Knights' camp
+  concept: A camp of torn striped tents and broken lances below the high castle wall, left behind by knights.
+  ground: Trampled grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Clawed courtyard
+  concept: A castle courtyard between black walls, with a wall broken in and deep claw marks on every tower.
+  ground: Scratched paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Burned stable
+  concept: A long stable with charred wooden stalls, a few roof beams left above it and old hay in the corners.
+  ground: Hoof-worn brick
+  cover: half covered
+  holds: [fight, curio]
+- name: Castle kitchen
+  concept: A large vaulted kitchen with a hearth as big as a room, long tables and rows of dented copper pots.
+  ground: Greasy flagstones
+  cover: indoors
+  holds: [fight, curio]
+  classic: castle kitchen
+- name: Kobold bunk room
+  concept: A low guard room where kobolds have hung up rows of tiny hammocks, three above each other, with little shields beside them.
+  ground: Scuffed floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Melted armoury
+  concept: A long armoury where swords and shields have melted together on the walls in shining lumps.
+  ground: Dark stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Split stair tower
+  concept: A round tower split open from top to bottom, its winding stairs ending in the open sky.
+  ground: Broken round tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Castle chapel
+  concept: A small high chapel with stone knights along its walls and one tall coloured window still whole.
+  ground: Pale chapel stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Catapult wall
+  concept: The top of a wide castle wall, with a row of burned catapults behind its stone teeth and green hills below.
+  ground: A broad stone walkway
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jousting yard
+  concept: A long jousting yard with burned wooden stands on its far side and scorched flags above the king's box.
+  ground: Raked yellow sand
+  cover: outdoors
+  holds: [fight, boss]
+- name: Nest in the great hall
+  concept: The roofless great hall of the castle, with a giant nest of banners, beams and shields between its tall pillars.
+  ground: Black and white marble
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Kobolds at dice
+  concept: Three kobolds sitting around an old drum, throwing dice for a heap of gold coins.
+  kind: person
+  skills:
+  - [Roguery, wins everything with loaded dice, Work]
+  - [Intimidation, growls like the dragon until they push the coins over, Angry]
+  holds: [gold]
+  rooms: [Kobold bunk room, Catapult wall]
+  after: The three kobolds sit around the bare drum with their empty pockets turned out.
+- name: Fallen chandelier
+  concept: An iron chandelier as wide as a cart, fallen to the ground, with a small locked box caught under it.
+  kind: thing
+  skills:
+  - [Athletics, heaves up one side and pulls the box out, Work]
+  - [Smithing, bends the iron arms up and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Castle chapel, Split stair tower]
+  after: One side of the chandelier is bent up, and there is nothing under it.
+- name: Squire without a knight
+  concept: An elf man in a squire's red tunic, sitting on a wooden box and sadly hugging a knight's big helmet.
+  kind: person
+  skills:
+  - [Smithing, hammers the helmet into shape until it fits him, Work]
+  - [Leadership, makes him a knight on the spot, Talk]
+  holds: [recruit]
+  rooms: ["Knights' camp", Burned stable]
+  after: He sits up proudly on the box with the shining helmet on his head and a big smile under it.
+  classic: squire without a knight
+- name: Robber stuck in armour
+  concept: A big orc robber in a stolen suit of armour far too small for him, unable to bend an arm or a leg.
+  kind: person
+  skills:
+  - [Smithing, hammers the joints shut and locks the iron gloves together, Work]
+  - [Negotiation, promises to get him out later if he gives himself up now, Talk]
+  holds: [captive]
+  rooms: [Melted armoury, Clawed courtyard]
+  after: He stands stiff in the armour with a sour face, his iron gloves locked together by a big padlock.
+  classic: stuck in a suit of armour
+- name: Dragon's blood
+  concept: A broken lance standing in a block of stone, with glowing red dragon's blood running down it into an upturned helmet.
+  kind: thing
+  skills:
+  - [Alchemy, fills the blood into thick glass bottles, Work]
+  - [Doctor, draws the blood up cleanly and seals it, Work]
+  holds: [material]
+  rooms: [Clawed courtyard, Catapult wall]
+  after: The lance is dry, and the helmet below it is empty.
+  classic: dragon's blood
+- name: Knights' saddles
+  concept: A long wooden rail with four fine leather saddles on it, left by knights who will not need them.
+  kind: thing
+  skills:
+  - [Tailoring, sews the torn straps and ties the saddles up, Work]
+  - [Crafting, oils the stiff leather and packs the saddles, Work]
+  holds: [goods]
+  rooms: [Burned stable, "Knights' camp"]
+  after: The wooden rail is bare.
+- name: Sword in a stone
+  concept: A sword with a golden, jewelled handle, stuck in a block of stone up to the middle of its blade.
+  kind: thing
+  skills:
+  - [Athletics, pulls with both arms until it comes out, Work]
+  - [Spirit, "asks the dead knight's soul for his sword, and the stone lets go", Attack]
+  holds: [valuable item]
+  rooms: [Clawed courtyard, Castle chapel]
+  after: The block of stone has a narrow empty slit in its top.
+- name: Healing saint
+  concept: A small statue of a knight saint on a stone pillar, glowing with a warm light, with white candles at its feet.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and the warm light heals everyone", "Work, then all Rest"]
+  - [Artistry, "sings the old knights' hymn, and the light heals everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Castle chapel, Split stair tower]
+  after: The statue is plain grey stone without its glow, and the candles have burned down to stumps.
+- name: Sooty weapon rack
+  concept: A long wooden weapon rack, black with soot, full of axes, spears and longbows.
+  kind: thing
+  skills:
+  - [Melee, finds everyone the weapon that suits them, Work]
+  - [Ranged, strings the bows anew and gives them out, Work]
+  holds: [next fight easier]
+  rooms: [Melted armoury, Burned gatehouse]
+  after: The black rack is empty except for one broken spear.
+  classic: weapon rack
+- name: Bursting kettle
+  concept: A huge copper kettle on an iron stove, its lid tied down and its sides swollen, steam shooting out of every seam.
+  kind: thing
+  skills:
+  - [Cooking, takes it off the heat and lets the steam out slowly, Work]
+  - [Alchemy, cools it down and opens the lid at the right moment, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Castle kitchen, Kobold bunk room]
+  after: The lid is off, the stove is cold, and no steam comes out of the kettle.
+- name: Kobold with a claw file
+  concept: A kobold sitting in front of a big red drake and filing its claws as sharp as knives.
+  kind: person
+  skills:
+  - [Leadership, orders him like the lord of the castle to file them round, Talk]
+  - [Negotiation, pays him two coins to file them round, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Castle kitchen, Melted armoury]
+  after: The drake stares sadly at its round, blunt claws, and the kobold holds up his file with pride.
+- name: Frightened warhorse
+  concept: A grey warhorse with a burned saddle cloth and wild eyes, rearing up and kicking.
+  kind: animal
+  skills:
+  - [Animal Handling, takes its reins and calms it with a low voice, Talk]
+  - [Doctor, cools the burn on its back with ointment, Work]
+  holds: ["danger: one injury"]
+  rooms: [Burned stable, "Knights' camp"]
+  after: It stands still on all four legs with its head low and its eyes calm.
+- name: Fallen roof beams
+  concept: A high heap of charred roof beams and broken tiles, lying right across the way.
+  kind: thing
+  skills:
+  - [Crafting, saws the beams through and rolls them aside, Work]
+  - [Magic, lifts the beams aside with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Burned gatehouse, Split stair tower, Castle kitchen]
+  after: The beams lie in two heaps, with a clear path between them.

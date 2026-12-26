@@ -1,0 +1,185 @@
+location: The dream temple
+enemy: Cultists
+land: Otherworld
+rooms:
+- name: Door in the clouds
+  concept: A single tall stone doorway standing all alone among towering pink clouds.
+  ground: Firm pink cloud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stairs to nowhere
+  concept: White staircases climbing out of the clouds in all directions and ending in empty air.
+  ground: A broad marble landing
+  cover: outdoors
+  holds: [fight, curio]
+  classic: stairs that lead nowhere
+- name: Giant candles
+  concept: A row of burning candles as high as towers, with wax running down them like frozen waterfalls.
+  ground: Smooth warm wax
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wall of closed eyes
+  concept: A high curved stone wall with dozens of huge closed eyes in it, each with long lashes.
+  ground: Pale pink stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of beds
+  concept: An endless hall with rows of white beds, floating one above another up to its roof.
+  ground: A soft white carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Twisted corridor
+  concept: A long corridor that turns like a screw further back, with lamps and pictures on its walls, floor and ceiling.
+  ground: A flat red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Star pool
+  concept: A dark round hall with a still pool full of shining stars, though there are none above it.
+  ground: Smooth black stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of floating doors
+  concept: A violet hall with doors of every colour floating in the air, light shining through their cracks.
+  ground: Polished violet stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Cloud garden
+  concept: A garden of giant white flowers on curling stems, growing out of pink clouds between broken columns.
+  ground: Soft silver grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Room of bottled dreams
+  concept: A tall round room with shelves full of glass jars, a small glowing dream floating in each.
+  ground: Dark blue tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Great eye hall
+  concept: A huge round hall whose whole back wall is one giant golden eye, half open.
+  ground: Polished pink marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Sleeping god
+  concept: A stone god as big as a mountain, asleep on a bed of pink clouds between two rows of columns.
+  ground: Broad white marble
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Money tree
+  concept: A small tree in a white pot, with gold coins growing on it instead of leaves.
+  kind: thing
+  skills:
+  - [Nature, knows when they are ripe and picks them all, Work]
+  - [Athletics, shakes it until all the coins fall down, Work]
+  holds: [gold]
+  rooms: [Cloud garden, Door in the clouds]
+  after: The branches of the tree are bare.
+- name: Box in a candle
+  concept: A thick candle, higher than a person, with a small locked box stuck halfway into its wax.
+  kind: thing
+  skills:
+  - [Magic, melts the wax around it with a small flame, Attack]
+  - [Artistry, carves the box out of the wax like a sculptor, Work]
+  holds: [loot box]
+  rooms: [Giant candles, Twisted corridor]
+  after: The candle has an empty hole in its side.
+- name: Enchanted sleeper
+  concept: A handsome elf man in a fine white shirt, fast asleep on a stone bed under a veil of pink mist.
+  kind: person
+  skills:
+  - [Cooking, fries bacon beside him until the smell wakes him, Work]
+  - [Magic, breaks the sleeping spell, Attack]
+  holds: [recruit]
+  rooms: [Hall of beds, Wall of closed eyes]
+  after: He sits on the edge of the bed, stretching both arms and smiling.
+  classic: enchanted sleeper
+- name: Dream thief
+  concept: A dragonkin woman in a dark blue robe, stuffing small glowing dreams into a big white pillowcase.
+  kind: person
+  skills:
+  - [Tailoring, pulls the pillowcase over her legs and sews it shut around her, Work]
+  - [Intimidation, roars at her to climb into her own pillowcase, Angry]
+  holds: [captive]
+  rooms: [Room of bottled dreams, Hall of beds]
+  after: She sits there grumpily with roped hands, tied up in the pillowcase to her waist.
+- name: Fallen star
+  concept: A glowing golden star as big as a cart wheel, stuck in a heap of broken marble.
+  kind: thing
+  skills:
+  - [Smithing, breaks it into pieces with hammer and tongs, Work]
+  - [Mining, chips it out of the marble piece by piece, Work]
+  holds: [material]
+  rooms: [Star pool, Stairs to nowhere]
+  after: Only the heap of broken marble is left, with a little gold dust on it.
+- name: Cloud spinning wheel
+  concept: A wooden spinning wheel with a ball of pink cloud on it, and a fat spool of shining pink yarn.
+  kind: thing
+  skills:
+  - [Tailoring, spins the last of the cloud and takes all the yarn, Work]
+  - [Crafting, "oils the wheel, so that it spins the rest by itself", Work]
+  holds: [goods]
+  rooms: [Hall of floating doors, Cloud garden]
+  after: The spinning wheel stands empty, without any cloud or yarn.
+- name: Hand with a crystal ball
+  concept: A big stone hand rising from the ground, its fingers closed around a shining crystal ball.
+  kind: thing
+  skills:
+  - [Roguery, tickles it with a feather until it opens, Work]
+  - [Doctor, presses the spot on the wrist that makes every hand open, Work]
+  holds: [valuable item]
+  rooms: [Wall of closed eyes, Star pool]
+  after: The stone hand is open and empty.
+- name: Cloud bed
+  concept: A wide bed made of soft pink cloud, with white pillows on it.
+  kind: thing
+  skills:
+  - [Artistry, plays soft music while everyone takes a nap, "Work, then all Rest"]
+  - [Alchemy, "drips lavender oil on the pillows, and everyone sleeps deeply", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Hall of beds, Cloud garden]
+  after: The bed is rumpled, with the dents of several sleepers in it.
+- name: Pot of black coffee
+  concept: A big coffee pot steaming on a small iron stove, with a row of little cups.
+  kind: thing
+  skills:
+  - [Cooking, brews it so strong that everyone is wide awake, Work]
+  - [Survival, "makes it as black as on a night watch, and nobody will nod off", Work]
+  holds: [next fight easier]
+  rooms: [Twisted corridor, Room of bottled dreams]
+  after: The coffee pot lies on its side, and all the cups are empty.
+- name: Little thundercloud
+  concept: A dark thundercloud as big as a cow, sitting on the ground with small lightning crackling around it.
+  kind: thing
+  skills:
+  - [Nature, lets it rain itself out, Attack]
+  - [Ranged, "shoots an arrow with a wire through it, and the lightning runs off into the ground", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Door in the clouds, Stairs to nowhere, Cloud garden]
+  after: The cloud is white and fluffy, with no lightning left.
+- name: Floating eye
+  concept: A giant eye with long feelers reaching down to the ground, staring without a blink.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes its eyelid until it falls shut, Work]
+  - [Alchemy, drips a sleeping potion on it until its eyelid falls shut, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Wall of closed eyes, Room of bottled dreams]
+  after: Its big eyelid is closed, and it is fast asleep.
+  classic: floating eye
+- name: Nightmare horse
+  concept: A black horse with red eyes and a mane of purple fire, stamping its hoof.
+  kind: animal
+  skills:
+  - [Animal Handling, lays a hand on its nose until the fire goes out, Work]
+  - [Spirit, turns the bad dream into a good one with a blessing, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Star pool, Hall of floating doors, Giant candles]
+  after: It stands there calmly, its mane soft and white.
+- name: Wall of giant pillows
+  concept: A wall of giant white pillows, piled up twice as high as a person and blocking the way.
+  kind: thing
+  skills:
+  - [Melee, "cuts a way through, with feathers flying", Attack]
+  - [Athletics, pulls the pillows in the middle out, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Hall of floating doors, Giant candles, Door in the clouds]
+  after: There is a wide gap in the middle of the wall, with white feathers around it.

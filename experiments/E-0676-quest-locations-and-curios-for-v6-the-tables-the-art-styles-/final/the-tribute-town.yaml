@@ -1,0 +1,186 @@
+location: The tribute town
+enemy: Dragons
+land: Settlement
+rooms:
+- name: Welcome gate
+  concept: A small town gate hung with red flags, a big wooden dragon painted in gold above it to please the dragon.
+  ground: A swept dirt road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Scorched roof street
+  concept: A hill town street of timber houses with burned and patched roofs, a water barrel beside every door.
+  ground: Flat worn cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fire bucket square
+  concept: A little square around a well, with hundreds of red fire buckets hanging in rows on the house walls.
+  ground: Wet paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Goldsmiths' lane
+  concept: A narrow lane of open workshops with small glowing ovens, golden cups and golden plates in every window.
+  ground: Narrow clean cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tribute counting room
+  concept: A panelled room with long tables, brass scales and shelves full of fat money bags up to the ceiling.
+  ground: Dark waxed floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Town hall
+  concept: A high hall with rows of benches, a mayor's tall chair, and a hole burned through its painted ceiling.
+  ground: Old oak floorboards
+  cover: half covered
+  holds: [fight, curio]
+  classic: town hall
+- name: Cattle pens
+  concept: Rows of empty wooden pens for the dragon's cattle, decorated with flower garlands and heaps of fresh hay.
+  ground: Straw and dry mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Roofless tavern
+  concept: A cosy tavern that has lost its roof and upper floor, with its bar and tables under the open sky.
+  ground: Scrubbed tavern boards
+  cover: half covered
+  holds: [fight, curio]
+- name: Straw soldier field
+  concept: A field below the town wall with long rows of straw soldiers in old helmets, set up to fool the dragon.
+  ground: Mown yellow stubble
+  cover: outdoors
+  holds: [fight, curio]
+- name: Festival dragon yard
+  concept: A carpenter's yard with a huge wooden parade dragon on wheels, half painted red and gold.
+  ground: Sawdust and shavings
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gold square
+  concept: The main square of the town, with gold heaped up as high as a house under a scorched clock tower.
+  ground: Broad flat paving
+  cover: outdoors
+  holds: [fight, boss]
+- name: Dragon's landing hill
+  concept: A bare hilltop with a giant stone table for the dragon's meals, in a ring of tall burning torches.
+  ground: Burned black grass
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Tax chest
+  concept: A big red chest with golden nails, a slot for coins in its lid and three heavy padlocks.
+  kind: thing
+  skills:
+  - [Roguery, picks the three padlocks, Work]
+  - [Smithing, knocks the three padlocks off with a hammer, Work]
+  holds: [gold]
+  rooms: [Tribute counting room, Town hall]
+  after: The lid stands open, and the chest is empty.
+  classic: tax chest
+- name: Tribute scales
+  concept: A tall pair of brass scales, a small locked box in one pan, with an alarm bell that rings if it moves.
+  kind: thing
+  skills:
+  - [Alchemy, "swaps the box for a bag of sand, weighed to the grain", Work]
+  - [Cooking, "swaps the box for a bag of flour, weighed with a cook's hand", Work]
+  holds: [loot box]
+  rooms: [Tribute counting room, "Goldsmiths' lane"]
+  after: A small cloth bag lies in the pan where the box was, and the scales are level.
+- name: Princess with a sword
+  concept: A princess in a pink gown, a big gift ribbon around her waist, sitting on a crate with a sword on her knees.
+  kind: person
+  skills:
+  - [Leadership, asks her to fight the dragon instead of waiting for it, Talk]
+  - [Melee, "fights a practice bout with her, and she is very good", Attack]
+  holds: [recruit]
+  rooms: [Town hall, Festival dragon yard]
+  after: She sits on the crate with a wild grin, the ribbon torn off and the sword over her shoulder.
+  classic: princess who wants to fight
+- name: Dragon's tax collector
+  concept: A stern woman in a black coat and golden glasses, writing in a thick book beside a money sack as high as her chest.
+  kind: person
+  skills:
+  - [Lore, finds so many mistakes in her book that she gives herself up, Talk]
+  - [Intimidation, roars at her until she climbs into the sack, Angry]
+  holds: [captive]
+  rooms: [Scorched roof street, Tribute counting room]
+  after: She stands in her own money sack, tied tightly around her chest, her wrists roped in front of her and her glasses crooked.
+  classic: tax collector
+- name: Heap of dragon dung
+  concept: A steaming heap of dragon dung, as high as a person, with yellow crystals glittering in it and a shovel beside it.
+  kind: thing
+  skills:
+  - [Nature, knows good dung and digs out the crystals without the mess, Work]
+  - [Alchemy, washes the precious crystals out, Work]
+  holds: [material]
+  rooms: [Cattle pens, Straw soldier field]
+  after: The heap is dull brown and dug over, without a single crystal, the shovel stuck in its side.
+- name: Silk dragon banners
+  concept: A long wooden rack hung with red silk banners with golden dragons on them, made to greet the dragon.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the dragons and rolls up the silk, Work]
+  - [Artistry, "paints the dragons over as fine roosters, which sell better", Work]
+  holds: [goods]
+  rooms: [Festival dragon yard, Welcome gate]
+  after: The wooden rack is empty.
+- name: Golden dragon with bells
+  concept: A small golden dragon with ruby eyes on a round table, a ring of little silver bells tied around it.
+  kind: thing
+  skills:
+  - [Roguery, lifts it out so gently that no bell rings, Work]
+  - [Magic, holds every bell still with a spell and takes it, Attack]
+  holds: [valuable item]
+  rooms: ["Goldsmiths' lane", Town hall]
+  after: Only the ring of little silver bells is left on the round table.
+- name: Pot of burn ointment
+  concept: A big clay pot of green burn ointment on a stool, with a basket of clean bandages beside it.
+  kind: thing
+  skills:
+  - [Doctor, "treats everyone's burns and wounds with it", "Work, then all Rest"]
+  - [Nature, stirs in cooling leaves and gives everyone some, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Roofless tavern, Fire bucket square]
+  after: The pot is scraped clean, and the basket is empty.
+- name: Practice dragon
+  concept: A dragon made of straw and old sacks on a wooden frame, with red rings painted on its throat, belly and wing.
+  kind: thing
+  skills:
+  - [Melee, shows everyone where and how to strike a dragon, Attack]
+  - [Ranged, shows everyone where a dragon can be hit, Attack]
+  holds: [next fight easier]
+  rooms: [Straw soldier field, Festival dragon yard]
+  after: The straw is bursting out of all three red rings.
+- name: Burning hay wagon
+  concept: A wagon loaded high with hay, burning with tall flames and throwing sparks.
+  kind: thing
+  skills:
+  - [Survival, smothers the fire with wet blankets and earth, Work]
+  - [Magic, puts the fire out with a heavy fall of snow, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Cattle pens, Fire bucket square]
+  after: The hay on the wagon is black, wet and cold, and nothing burns any more.
+- name: Three loud geese
+  concept: Three fat white geese with red ribbons around their necks, honking so loudly that every drake will hear.
+  kind: animal
+  skills:
+  - [Animal Handling, "knows that geese sleep in the dark, and covers their heads", Work]
+  - [Tailoring, "sews each of them a little hood, and they think it is night", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Cattle pens, Roofless tavern]
+  after: The three geese sit in a row and sleep, each with a little cloth hood over its head.
+- name: Giant mousetrap
+  concept: A wooden mousetrap as big as a bed, its iron bar pulled back, set for thieves with a big lump of gold as bait.
+  kind: thing
+  skills:
+  - [Crafting, sets it off with a long beam, Work]
+  - [Ranged, "hits the bait with a well-aimed stone, and it snaps shut", Attack]
+  holds: ["danger: one injury"]
+  rooms: ["Goldsmiths' lane", Roofless tavern]
+  after: The iron bar of the trap has snapped shut, with the lump of gold still under it.
+- name: Orc barrier guard
+  concept: A broad orc in a town guard's red coat, standing with folded arms in front of a striped pole across the way.
+  kind: person
+  skills:
+  - [Negotiation, agrees on a small toll with him, Talk]
+  - [Leadership, tells him that the squad has come to free his town, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Welcome gate, Scorched roof street, Straw soldier field]
+  after: He stands beside the raised pole and salutes, and the way is open.

@@ -1,0 +1,187 @@
+location: The Abyss
+enemy: Demons
+land: Otherworld
+rooms:
+- name: Edge of the Abyss
+  concept: A bottomless black chasm that stretches to the horizon, with thick red fog boiling up out of it.
+  ground: A broad cliff edge
+  cover: outdoors
+  holds: [fight, curio]
+  classic: bottomless chasm
+- name: Floating rocks
+  concept: Dozens of dark rocks floating at all heights in red fog, tied to each other with rusty chains.
+  ground: A flat rock top
+  cover: outdoors
+  holds: [fight, curio]
+  classic: floating rocks
+- name: Floating street
+  concept: A torn-off piece of a burned city, a street with five black houses, hanging alone in red fog.
+  ground: Old cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken bridge
+  concept: A great stone bridge whose middle has broken out, the pieces still floating where they broke off.
+  ground: A wide stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant chain
+  concept: A chain with links as big as houses, running from the black rock up into the red fog.
+  ground: Rough dark rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hanging church
+  concept: A burned church hanging upside down in the red fog, its bell tower pointing into the depths.
+  ground: A flat stone ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Half a ballroom
+  concept: One half of a palace ballroom, cut off as if with a knife, its open side full of red fog.
+  ground: Scorched parquet
+  cover: half covered
+  holds: [fight, curio]
+- name: Black grass meadow
+  concept: A small floating meadow of tall black grass and red flowers that glow like lamps.
+  ground: Short black grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Winged demons' cliff
+  concept: A high black cliff full of round cave holes with red light in them, and iron perches in front.
+  ground: A long rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Imps' scrap market
+  concept: A crooked market built of doors, boats and bed frames from burned cities, lit by many small lanterns.
+  ground: Patched wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Demon lord's castle
+  concept: A black castle cut out of one giant floating rock, its towers bent like claws around a red gate.
+  ground: Smooth black stone
+  cover: outdoors
+  holds: [fight, boss]
+- name: Mouth of the Abyss
+  concept: A cliff with an enormous open mouth in it, its teeth as high as towers and fire roaring deep inside.
+  ground: Hot black rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Arm-wrestling demon
+  concept: A huge red demon with one elbow on a stone table and a heap of gold beside it, waiting for somebody to arm-wrestle.
+  kind: person
+  skills:
+  - [Athletics, beats him at arm-wrestling, Work]
+  - [Roguery, tickles him with a feather under the table and wins, Work]
+  holds: [gold]
+  rooms: ["Imps' scrap market", Half a ballroom]
+  after: He sits at the bare table and rubs his sore arm with a crooked grin.
+- name: Giant stone hand
+  concept: A giant stone hand standing upright, as high as a person, its fingers closed around a small locked box.
+  kind: thing
+  skills:
+  - [Crafting, forces the fingers open with wedges, Work]
+  - [Magic, opens the fingers with a spell, Attack]
+  holds: [loot box]
+  rooms: [Floating rocks, Floating street]
+  after: The stone fingers are spread wide, and the palm is empty.
+- name: Fallen knight
+  concept: A wolfkin woman in dented armour, sitting on a broken piece of castle wall and playing cards against herself.
+  kind: person
+  skills:
+  - [Leadership, tells her that a brave company needs her to fight its way home, Talk]
+  - [Negotiation, offers her good pay and better players, Talk]
+  holds: [recruit]
+  rooms: [Floating street, Broken bridge]
+  after: She sits on the wall with a big smile, her helmet under her arm and a winning hand of cards held up high.
+- name: Fishing warlock
+  concept: A woman in a dark robe with black veins on her arms, sitting on a crate and fishing for lost treasure with a long rod.
+  kind: person
+  skills:
+  - [Survival, throws her own line around her with one good cast, Work]
+  - [Intimidation, roars at her until she drops the rod and gives up, Angry]
+  holds: [captive]
+  rooms: [Edge of the Abyss, Broken bridge]
+  after: She sits on the crate and sulks, wound up tightly in her own fishing line, her wrists tied to the rod.
+- name: Giant demon horn
+  concept: The broken horn of a giant demon stuck upright in a rock, twice as high as a person and glowing dark red.
+  kind: thing
+  skills:
+  - [Mining, cuts it off with hammer and chisel, Work]
+  - [Melee, chops it off with one great blow, Attack]
+  holds: [material]
+  rooms: [Edge of the Abyss, Giant chain]
+  after: Only a short stump of the horn is left in the rock.
+  classic: demon horn
+- name: Imp junk dealer
+  concept: A little imp in a ragged waistcoat beside a handcart piled high with pots, boots, lamps and clocks from burned cities.
+  kind: person
+  skills:
+  - [Negotiation, trades the whole load for one shiny brass button, Talk]
+  - [Tailoring, sews a shiny brass button on its waistcoat and is paid with the whole load, Work]
+  holds: [goods]
+  rooms: ["Imps' scrap market", Floating street]
+  after: The imp stands proudly beside its empty handcart, a shiny brass button on its waistcoat.
+- name: Fallen chandelier
+  concept: A chandelier from a burned palace, standing crooked on its bent brass arms, hung with sparkling red jewels.
+  kind: thing
+  skills:
+  - [Artistry, takes the jewels off one by one without a scratch, Work]
+  - [Smithing, nips the jewels off with pincers, Work]
+  holds: [valuable item]
+  rooms: [Half a ballroom, Hanging church]
+  after: The bent brass arms are bare, without a single jewel.
+- name: Torn feather bed
+  concept: A big four-poster bed from a burned house, white feathers coming out of a tear in its mattress.
+  kind: thing
+  skills:
+  - [Tailoring, sews the mattress up and sends everyone to bed, "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and sends them all to bed", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Black grass meadow, Floating street]
+  after: The pillows are flat, and the blankets lie rumpled all over the bed.
+- name: Talking skull
+  concept: A horned skull on a stone post with blue flames in its eyes, chattering without a pause.
+  kind: person
+  skills:
+  - [Lore, "asks it the right questions about the demons' weak spots", Talk]
+  - [Spirit, "promises it peace, and it tells all it knows about the demons", Talk]
+  holds: [next fight easier]
+  rooms: [Giant chain, "Winged demons' cliff"]
+  after: The skull is silent, its jaw shut and the blue flames gone.
+  classic: talking skull
+- name: Howling church organ
+  concept: A broken church organ, twice as high as a person, blowing hot red steam out of all its pipes.
+  kind: thing
+  skills:
+  - [Tailoring, stuffs a roll of cloth into every pipe, Work]
+  - [Alchemy, fills every pipe with a foam that turns hard, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hanging church, Half a ballroom]
+  after: Every pipe is stuffed shut, and not a breath of steam comes out.
+- name: Whispering demon lady
+  concept: A beautiful demon woman with horns, bat wings and a red gown on a black sofa, whispering into a big shell to call her lord.
+  kind: person
+  skills:
+  - [Artistry, "draws her portrait, and she sits quite still for it", Work]
+  - [Negotiation, pays her so many compliments that she forgets the shell, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: ["Winged demons' cliff", Hanging church, Black grass meadow]
+  after: She sits on the sofa with a flattered smile, one hand in her hair, and the shell lies upside down beside her.
+- name: Black nightmare horse
+  concept: A huge black horse with a burning mane and glowing red eyes, rearing up on its hind legs.
+  kind: animal
+  skills:
+  - [Animal Handling, calms it with soft words and a slow hand, Talk]
+  - [Nature, holds out a bunch of fresh green grass, Work]
+  holds: ["danger: one injury"]
+  rooms: [Black grass meadow, Giant chain, "Winged demons' cliff"]
+  after: It stands quietly with its head down, its eyes dark and its black mane smooth, without any flames.
+  classic: nightmare black horse
+- name: Stuck demon
+  concept: A huge round demon stuck fast in a narrow stone gateway, his belly on this side, waving his arms.
+  kind: person
+  skills:
+  - [Cooking, rubs him with butter until he slips out, Work]
+  - [Athletics, pulls him out with one mighty jerk, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Broken bridge, "Imps' scrap market", Floating rocks]
+  after: The gateway is free, and he sits beside it, rubbing his belly.

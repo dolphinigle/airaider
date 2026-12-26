@@ -1,0 +1,186 @@
+location: The hunting woods
+enemy: Beasts
+land: Wilderness
+rooms:
+- name: Wide animal trail
+  concept: A broad trail trodden flat by great herds, running between white birches and high walls of green fern.
+  ground: Trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Storm clearing
+  concept: An open clearing where dozens of white birch trunks lie across each other like dropped sticks.
+  ground: Short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fern hollow
+  concept: A round hollow where the ferns grow twice as high as a person, under a thin roof of bright birch leaves.
+  ground: Soft green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Claw-marked trees
+  concept: A grove of thick old trunks, their bark torn off in long stripes by the claws of giant bears.
+  ground: Earth and bark chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boars' mud hole
+  concept: A wide dip full of churned brown mud, with torn-up roots and overturned stones all around it.
+  ground: A dry earth bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blueberry hillside
+  concept: An open hillside covered with blueberry bushes, round grey boulders and a few single birches.
+  ground: Short dry grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Mossy gully
+  concept: A narrow gully between two high walls of mossy rock, with birch roots hanging down over them.
+  ground: Flat stony earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside a hollow tree
+  concept: The round, dark inside of a giant dead tree, with shelves of mushrooms on its walls and light falling through the knotholes.
+  ground: Soft brown wood dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Trappers' camp
+  concept: A forest camp of grey canvas tents, with animal skins stretched on wooden frames and iron traps on a long pole.
+  ground: Trampled grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hunter's lodge
+  concept: A long log room with a big stone fireplace, antlers above it, furs on the walls and a row of snowshoes.
+  ground: Broad pine floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: hunter's lodge
+- name: Old oak clearing
+  concept: A round clearing in the white birches, with one enormous old oak in it, its trunk as wide as a house.
+  ground: Flat grass and acorns
+  cover: outdoors
+  holds: [fight, boss]
+- name: Giant root den
+  concept: The torn-up roots of a fallen giant tree, standing as high as a tower, with a huge dark den under them.
+  ground: Hard trampled earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Straw target boar
+  concept: A straw boar on a wooden stand, stuck full of arrows, with a fat purse hanging from its tusk as the prize.
+  kind: thing
+  skills:
+  - [Ranged, hits the red spot between its eyes and wins the purse, Attack]
+  - [Roguery, cuts the purse off while nobody is looking, Work]
+  holds: [gold]
+  rooms: [Storm clearing, "Trappers' camp"]
+  after: The straw boar stands there with a bare tusk, and the purse is gone.
+- name: Boar on a box
+  concept: A huge brown boar fast asleep, its heavy head resting on a small iron box like on a pillow.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its belly until it rolls its head aside, Work]
+  - [Athletics, lifts its heavy head gently and pulls the box out, Work]
+  holds: [loot box]
+  rooms: ["Boars' mud hole", Fern hollow]
+  after: It snores on with its head on the bare ground, and the box is gone.
+- name: Hurt forest ranger
+  concept: An elf woman in a green ranger's cloak, sitting against a mossy log with one boot off and a badly swollen ankle.
+  kind: person
+  skills:
+  - [Doctor, "sets the ankle right and splints it, so that she can walk", Work]
+  - [Survival, splints the ankle with two straight birch sticks, Work]
+  holds: [recruit]
+  rooms: [Wide animal trail, Mossy gully]
+  after: She sits there smiling, her ankle neatly splinted, her bow over her shoulder and her bag packed.
+  classic: forest ranger
+- name: Big-game hunter
+  concept: A vain man with a big moustache and a checkered hunting jacket, polishing a silver cup beside a tall post hung with horns.
+  kind: person
+  skills:
+  - [Negotiation, "bets him that he cannot get out of a well-tied rope, and he loses", Talk]
+  - [Intimidation, "roars behind him like a bear, and he clings to the post in fear", Angry]
+  holds: [captive]
+  rooms: ["Hunter's lodge", "Trappers' camp"]
+  after: He stands roped to his own post from his shoulders to his knees, his hands bound and his moustache drooping.
+  classic: big-game hunter; tied to a post
+- name: Silver antlers
+  concept: A pair of huge antlers, shining like silver, stuck deep in a broken birch trunk.
+  kind: thing
+  skills:
+  - [Crafting, loosens them with a wedge and a mallet, Work]
+  - [Athletics, braces both feet against the trunk and pulls them out, Work]
+  holds: [material]
+  rooms: [Claw-marked trees, Storm clearing]
+  after: The broken trunk stands there with two deep holes in it, and the antlers are gone.
+- name: Mushroom log
+  concept: A thick fallen birch trunk with rows of fat brown mushrooms on it, and a few red ones with white spots.
+  kind: thing
+  skills:
+  - [Cooking, cuts off the tasty ones and packs them up, Work]
+  - [Nature, knows which ones are poisonous and picks the others, Work]
+  holds: [goods]
+  rooms: [Fern hollow, Claw-marked trees]
+  after: Only the red mushrooms with white spots are left on the trunk.
+- name: Deer with golden collar
+  concept: A snow-white doe with a golden collar full of jewels, standing with pricked ears, ready to run.
+  kind: animal
+  skills:
+  - [Artistry, "plays a soft flute until she comes close, and opens the collar", Work]
+  - [Spirit, "prays so quietly that she comes close, and opens the collar", Work]
+  holds: [valuable item]
+  rooms: [Blueberry hillside, Fern hollow]
+  after: She stands there calmly with her head lowered and her neck bare.
+- name: Buckets of birch sap
+  concept: A thick birch trunk with three wooden taps in its bark and a full bucket of clear sap under each one.
+  kind: thing
+  skills:
+  - [Nature, "knows that fresh birch sap gives new strength, and hands it round", "Work, then all Rest"]
+  - [Alchemy, boils the sap down to a strong healing syrup for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Wide animal trail, Claw-marked trees]
+  after: The taps are dry, and the three buckets are empty.
+- name: Leaf cloaks
+  concept: A wooden rack hung with hunters' cloaks that are covered all over with green leaves and fern.
+  kind: thing
+  skills:
+  - [Tailoring, "fits a cloak on everyone, so that the beasts see them too late", Work]
+  - [Survival, "dresses everyone and rubs them with moss, so that no beast smells them", Work]
+  holds: [next fight easier]
+  rooms: ["Hunter's lodge", Inside a hollow tree]
+  after: The rack is bare, with a few green leaves under it.
+- name: Giant skunk
+  concept: A skunk as big as a pony, with its back turned and its striped tail raised high.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes its back until it curls up and dozes off, Work]
+  - [Magic, puts it to sleep with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Blueberry hillside, Inside a hollow tree]
+  after: It lies curled up asleep, with its tail over its nose.
+- name: Screaming jay
+  concept: A blue jay as big as an eagle on a tree stump, its beak wide open, warning the whole forest.
+  kind: animal
+  skills:
+  - [Ranged, throws a fir cone right into its open beak, Attack]
+  - [Roguery, creeps up and stuffs a fir cone into its beak, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Storm clearing, Mossy gully]
+  after: It sits on the stump in silence, with a fat fir cone stuck in its beak.
+- name: Bear trap
+  concept: An iron bear trap as wide as a cart wheel, its rusty jaws standing wide open between a few birch leaves.
+  kind: thing
+  skills:
+  - [Melee, "hits the plate in the middle with a long pole, and it snaps shut", Attack]
+  - [Survival, springs the trap with a long stick, Work]
+  holds: ["danger: one injury"]
+  rooms: [Wide animal trail, Fern hollow]
+  after: The rusty jaws of the trap are snapped shut.
+  classic: bear trap
+- name: Pile of fallen birches
+  concept: Five thick birch trunks fallen on top of each other, higher than a person, their tangled branches blocking the way.
+  kind: thing
+  skills:
+  - [Melee, chops a way through with an axe, Attack]
+  - [Crafting, saws through the trunks and rolls the pieces aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Mossy gully, "Boars' mud hole", Wide animal trail]
+  after: The trunks are cut through, with a gap in the middle wide enough to walk through.

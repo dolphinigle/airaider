@@ -1,0 +1,465 @@
+{
+ "location": "The great clock",
+ "enemy": "Constructs",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Giant clock face",
+   "concept": "A white clock face as wide as a mountain, standing in a sea of stars, with black hands as long as bridges.",
+   "ground": "A broad silver ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Island of gears",
+   "concept": "Golden gears as big as village squares, floating flat in the starry dark, one above the other like stairs.",
+   "ground": "A flat golden gear",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside the clockwork",
+   "concept": "A narrow passage through the works of a clock, with hundreds of brass wheels of every size turning close together behind it.",
+   "ground": "Smooth brass plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "inside a clock"
+  },
+  {
+   "name": "Pendulum gorge",
+   "concept": "A dark gorge between two brass walls, with a golden pendulum as big as a house swinging slowly through it.",
+   "ground": "A wide brass ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of springs",
+   "concept": "A low blue-lit hall with a row of steel springs, each coiled up like a snail shell and as high as a barn.",
+   "ground": "Blue steel plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Clock keeper's room",
+   "concept": "A tiny warm room squeezed in between big wheels, with a narrow bed, a small stove and shelves full of oil cans.",
+   "ground": "A patched old carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cuckoo's wooden house",
+   "concept": "The inside of a giant cuckoo clock, all carved leaves and painted flowers, with high wooden double doors at its back.",
+   "ground": "Honey-coloured boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Time-stopped tea room",
+   "concept": "An elegant tea room where time has stopped, with falling cups, splashing tea and flower petals hanging still in the air.",
+   "ground": "Pale flowered carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "time-stopped room"
+  },
+  {
+   "name": "Hall of giant hourglasses",
+   "concept": "A high quiet hall with a row of hourglasses as big as towers, their sand pink, blue and gold.",
+   "ground": "Fine white sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden star dial",
+   "concept": "A long terrace before a huge dark blue disc, with golden stars, suns and comets moving slowly across it.",
+   "ground": "Dark blue enamel tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Midnight bell",
+   "concept": "A bell as big as a hill, hanging under a roof of black beams, with two iron hammers like tree trunks beside it.",
+   "ground": "Heavy dark planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great golden wheel",
+   "concept": "The very middle of the clock, a round hall where one gigantic golden wheel turns in blinding light behind silver pillars.",
+   "ground": "Mirror-bright gold",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Cracked clock weight",
+   "concept": "A thick brass clock weight as tall as a person, standing on the ground, with gold coins shining out of a long crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "drives a pickaxe into the crack and splits it open",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours acid into the crack until it falls open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Pendulum gorge",
+    "Inside the clockwork"
+   ],
+   "after": "The brass weight is split wide open, hollow and empty."
+  },
+  {
+   "name": "Giant clock cat",
+   "concept": "A striped cat as big as a cow, curled around a small locked box, with one yellow eye open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "swings a watch to and fro until its eye falls shut",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "warms a big bowl of milk with honey, and it falls asleep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Clock keeper's room",
+    "Pendulum gorge"
+   ],
+   "after": "It is fast asleep with its chin on its paws, and the box is gone."
+  },
+  {
+   "name": "Forgotten guard",
+   "concept": "A handsome man in an old-fashioned guard's uniform, standing stiffly at his post, cobwebs hanging from his hat to his spear.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him, like an officer, that his watch is over at last",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him a new post, with pay and with evenings off",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "plays the trumpet call for the changing of the guard",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Giant clock face",
+    "Golden star dial"
+   ],
+   "after": "He leans on his spear and laughs with relief, his hat pushed back and the cobwebs torn."
+  },
+  {
+   "name": "Stern clock keeper",
+   "concept": "A stern man with a pointed grey beard in a black tailcoat, sitting on a high-backed chair and comparing two pocket watches.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "asks him for the exact time, and ties him up while he works it out",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "growls in his ear that his time is up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Clock keeper's room",
+    "Inside the clockwork"
+   ],
+   "after": "He sits tied to the chair with thick rope, his hands behind its back, looking sourly at the watches in his lap.",
+   "classic": "tied to a chair"
+  },
+  {
+   "name": "Fallen silver moon",
+   "concept": "A round silver moon with a sleeping face, as tall as a person, held upright by its broken iron arm.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the silver off in thin plates",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the silver with a strong acid and gathers it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Golden star dial",
+    "Island of gears"
+   ],
+   "after": "Only a round frame of black iron is left, without any silver."
+  },
+  {
+   "name": "Stand of pocket watches",
+   "concept": "A wooden stand like a small bare tree, with dozens of gold and silver pocket watches hanging from it on chains.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a cloth with a pocket for every watch",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "takes them down so softly that not one of them rings",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Clock keeper's room",
+    "Time-stopped tea room"
+   ],
+   "after": "The wooden stand is bare."
+  },
+  {
+   "name": "Stopped cuckoo clock",
+   "concept": "A tall carved cuckoo clock on its own foot, stopped, its wooden cuckoo stuck outside with a golden egg in its beak.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls like a real cuckoo until it opens its beak to answer",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "frees the jammed wheel, and the cuckoo opens its beak to call",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cuckoo's wooden house",
+    "Hall of giant hourglasses"
+   ],
+   "after": "The wooden cuckoo leans out with its beak wide open, and the golden egg is gone.",
+   "classic": "stopped clock"
+  },
+  {
+   "name": "Backwards clock",
+   "concept": "A round blue clock on a silver post, its hands running backwards, with dead flowers blooming again around its foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "turns time back to before everyone was hurt",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "lets each wound run backwards until it is closed",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Time-stopped tea room",
+    "Golden star dial"
+   ],
+   "after": "Its hands hang down, and the flowers around its foot are dry and brown."
+  },
+  {
+   "name": "Snail and hare lever",
+   "concept": "A tall iron lever on a brass box, a snail painted at one end and a hare at the other, pushed to the hare.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows that this slows down every machine in the clock, and sets it to the snail",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "oils the rusty lever and pushes it over to the snail",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Hall of springs",
+    "Inside the clockwork"
+   ],
+   "after": "The lever is pushed all the way over to the snail."
+  },
+  {
+   "name": "Overwound spring",
+   "concept": "A coil of blue steel as tall as a person, wound far too tight in an iron frame, trembling, its frame already cracking.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "heats the steel until it is soft and gives way",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds the crank fast and lets the spring out slowly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Hall of springs",
+    "Island of gears"
+   ],
+   "after": "The coil hangs wide and loose in its cracked frame."
+  },
+  {
+   "name": "Nearly empty hourglass",
+   "concept": "An hourglass twice as high as a person, its last red sand running out, with small alarm bells all over its brass frame.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "turns it upside down with a long pole and a rope",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the red sand run back up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hall of giant hourglasses",
+    "Time-stopped tea room"
+   ],
+   "after": "The top of the hourglass is full of red sand again, and the bells are still."
+  },
+  {
+   "name": "Clockwork spider",
+   "concept": "A brass spider as big as a table, with eight sharp legs, red glass eyes and a ticking key in its back.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "drives the evil spirit out of it with holy light",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "hits the key in its back, and the whole spider falls over",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Cuckoo's wooden house",
+    "Hall of springs"
+   ],
+   "after": "It lies on its back with its legs folded over its belly, and its eyes are dark.",
+   "classic": "clockwork spider"
+  },
+  {
+   "name": "Fallen clock hand",
+   "concept": "A black iron clock hand as big as a tree trunk, with a pointed tip, fallen right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "breaks it in the middle with a great hammer",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "splits it in the middle with iron wedges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Giant clock face",
+    "Island of gears",
+    "Pendulum gorge"
+   ],
+   "after": "The clock hand lies there in two pieces, with a gap between them wide enough to walk through."
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+location: The burning forest
+enemy: Demons
+land: Wilderness
+rooms:
+- name: Edge of the fire
+  concept: The edge of a green forest where the last living trees stand beside burning ones, with smoke rolling over the ferns.
+  ground: Singed short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Burned forest
+  concept: Countless bare black tree trunks standing close together in thin white smoke, with embers glowing in their cracks.
+  ground: Soft grey ash
+  cover: outdoors
+  holds: [fight, curio]
+  classic: burned forest
+- name: Charcoal burners' clearing
+  concept: A round clearing with three smoking earth mounds as high as houses and a row of small turf huts.
+  ground: Black coal dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dry stream bed
+  concept: The bed of a dried-up stream between high banks, with burning roots hanging out of the earth.
+  ground: Flat cracked mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tunnel of burning trees
+  concept: A narrow road under burning branches that meet overhead and make a long glowing tunnel.
+  ground: Packed black earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Burning watchtower
+  concept: A wooden watchtower on four long legs, its top burning like a giant torch above the smoking treetops.
+  ground: Trampled cinders
+  cover: outdoors
+  holds: [fight, curio]
+- name: Forester's house
+  concept: A stone cottage with its roof burnt away, smoke in its windows and a scorched vegetable garden around it.
+  ground: Bare scorched earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow giant oak
+  concept: The inside of a giant oak burnt hollow like a chimney, with glowing walls and a round patch of light high above.
+  ground: Smooth charred wood
+  cover: half covered
+  holds: [fight, curio]
+- name: Imps' stump village
+  concept: A clearing full of huge black stumps made into crooked little houses, with round glowing windows and smoking chimneys.
+  ground: Swept grey ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bare hilltop
+  concept: A bare hilltop high above miles of burning forest, with pillars of black smoke all the way to the horizon.
+  ground: Warm flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ring of burning oaks
+  concept: A wide black clearing inside a ring of enormous old oaks, each one burning from its roots to its crown.
+  ground: Bare black earth
+  cover: outdoors
+  holds: [fight, boss]
+- name: Gate in the oak
+  concept: A dead oak as big as a castle, split down the middle, with a red gate to the demons' world glowing in the split.
+  ground: Hot cracked earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Burnt merchant's wagon
+  concept: A burnt-out merchant's wagon without wheels, with a thick lump of melted gold coins stuck to its black floor.
+  kind: thing
+  skills:
+  - [Smithing, cuts the lump of gold free with hammer and chisel, Work]
+  - [Mining, breaks the gold off the boards with a pickaxe, Work]
+  holds: [gold]
+  rooms: [Tunnel of burning trees, Dry stream bed]
+  after: The black wagon is empty, with a clean bare patch where the gold was.
+- name: Burning stump
+  concept: A hollow tree stump full of flames, with a small iron box standing in the middle of them.
+  kind: thing
+  skills:
+  - [Survival, smothers the flames with ash and lifts the box out, Work]
+  - [Magic, puts the flames out with a cold spell and takes the box, Attack]
+  holds: [loot box]
+  rooms: [Burned forest, "Imps' stump village"]
+  after: The stump is black and cold, and its hollow is empty.
+- name: Sad forester
+  concept: An elf woman in a sooty forester's coat, kneeling sadly beside the last green sapling in a ring of stones.
+  kind: person
+  skills:
+  - [Nature, shows her that the roots are alive and the forest will grow again, Talk]
+  - [Leadership, promises her to hunt down those who lit the fire, Talk]
+  holds: [recruit]
+  rooms: ["Forester's house", Edge of the fire]
+  after: She kneels beside the green sapling with a brave smile, her axe over her shoulder.
+- name: Grinning arsonist
+  concept: A grinning red-haired man with a burning torch in his hand, sitting on the edge of a wheelbarrow full of straw.
+  kind: person
+  skills:
+  - [Ranged, "shoots the torch out of his hand, and he gives himself up", Attack]
+  - [Intimidation, roars at him until he drops the torch and gives himself up, Angry]
+  holds: [captive]
+  rooms: [Edge of the fire, Burning watchtower, "Charcoal burners' clearing"]
+  after: He sits in the wheelbarrow with a sour face, his hands and feet roped together, the burnt-out torch on the ground.
+  classic: arsonist
+- name: Phoenix
+  concept: A proud phoenix with burning red and gold wings on a broken black tree trunk, its long tail feathers glowing.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its neck until it drops a feather in thanks, Work]
+  - [Artistry, "sings a duet with it, and it gives a feather as a present", Work]
+  holds: [material]
+  rooms: [Bare hilltop, Hollow giant oak]
+  after: It sits on the trunk with folded wings and closed eyes, and one of its long tail feathers is gone.
+  classic: phoenix
+- name: Charcoal mound
+  concept: A round mound of earth as high as a person, with smoke holes, and fresh black charcoal showing in its open side.
+  kind: thing
+  skills:
+  - [Crafting, opens the mound and fills the charcoal into sacks, Work]
+  - [Mining, digs the charcoal out with a shovel, Work]
+  holds: [goods]
+  rooms: ["Charcoal burners' clearing", "Forester's house"]
+  after: The mound is broken open and empty, and no smoke comes out of it.
+- name: Burning forest shrine
+  concept: A little wooden shrine on a post, all in flames, with a silver figure of a saint inside.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and the flames go out", Work]
+  - [Survival, smothers the flames with wet moss, Work]
+  holds: [valuable item]
+  rooms: [Edge of the fire, Dry stream bed, Burned forest]
+  after: The flames are out, and the little black shrine is empty.
+- name: Tree of baked apples
+  concept: A small scorched apple tree still full of apples, all of them baked brown and steaming.
+  kind: thing
+  skills:
+  - [Cooking, pours honey over the baked apples and serves everyone, "Work, then all Rest"]
+  - [Survival, knocks them down with a stick and shares them out, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Forester's house", Burned forest]
+  after: The tree is bare, and a heap of apple cores lies at its foot.
+- name: Fire pump cart
+  concept: A village fire cart with a hand pump, a big water tank and a long hose full of holes.
+  kind: thing
+  skills:
+  - [Tailoring, "sews up the hose and soaks everyone's clothes, so that demon fire cannot burn them", Work]
+  - [Crafting, "patches the hose with leather and soaks everyone's clothes against demon fire", Work]
+  holds: [next fight easier]
+  rooms: [Burning watchtower, Edge of the fire]
+  after: The tank is empty, and the wet hose hangs limp over the cart.
+- name: Leaning burning tree
+  concept: A burning tree trunk, twice as high as a person, leaning so far over that it will fall at the next step.
+  kind: thing
+  skills:
+  - [Melee, fells it to the other side with two blows of an axe, Attack]
+  - [Athletics, throws a rope around it and pulls it down to the other side, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Tunnel of burning trees, Dry stream bed]
+  after: The trunk lies on the ground beside its stump, black and smoking, with no flames left.
+- name: Imp with bellows
+  concept: A small red imp sitting beside a fire and pumping it up with big bellows, so that the flames grow higher and higher.
+  kind: person
+  skills:
+  - [Roguery, creeps up and cuts a hole into the bellows, Walk]
+  - [Intimidation, roars at it until it drops the bellows, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: ["Imps' stump village", Hollow giant oak]
+  after: The imp sits there sulking with folded arms, the bellows lie flat, and the fire is only a few embers.
+- name: Bear with burnt paws
+  concept: A huge brown bear with smoking paws, standing on its hind legs and roaring with pain.
+  kind: animal
+  skills:
+  - [Doctor, puts ointment on its paws and bandages them, Work]
+  - [Animal Handling, calms it with a low voice and wraps its paws in wet cloth, Work]
+  holds: ["danger: one injury"]
+  rooms: [Bare hilltop, Dry stream bed, Hollow giant oak]
+  after: It sits there quietly and looks at its paws, each one wrapped in clean white cloth.
+- name: Wall of fire
+  concept: A roaring wall of flames between two black tree trunks, blocking the way.
+  kind: thing
+  skills:
+  - [Nature, calls down a heavy rain, Attack]
+  - [Alchemy, throws a powder on it that smothers the flames, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Tunnel of burning trees, Burning watchtower, Burned forest]
+  after: The two black trunks stand alone, with only a strip of grey ash between them.
+  classic: wall of fire

@@ -1,0 +1,186 @@
+location: The city of gears
+enemy: Constructs
+land: Ruins
+rooms:
+- name: Broken brass gate
+  concept: A broken city gate shaped like half a giant gear, with bent brass towers and weeds behind it.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of turning gears
+  concept: A street of crooked brass houses with their fronts torn open, showing big gears still turning inside them.
+  ground: Dented brass plates
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ruined glass arcade
+  concept: A long shopping arcade with a high broken glass roof, dusty shop windows and fallen iron lamps.
+  ground: Patterned dusty tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Spring and screw shop
+  concept: A tiny, narrow shop whose walls are nothing but small drawers up to the ceiling, springs and screws spilling out of them.
+  ground: Creaking wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Enchanted forge
+  concept: A dark smithy where blue flames burn in the hearth and three heavy hammers beat red-hot iron by themselves.
+  ground: Soot-black stone
+  cover: indoors
+  holds: [fight, curio]
+  classic: enchanted forge
+- name: Copper leaf park
+  concept: A small park of metal trees with green copper leaves, around a dry fountain of brass swans.
+  ground: Raked grey gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Canal of folding bridges
+  concept: A dry stone canal with a row of brass bridges folded up over it like fans.
+  ground: A broad stone quay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fallen clock tower
+  concept: A square where a tall clock tower has fallen across the houses, its cracked white face leaning against a wall.
+  ground: Swept square cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inventor's loft
+  concept: A messy loft under slanted windows, with a half-built flying machine hanging from the beams and drawings pinned everywhere.
+  ground: Paint-stained floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall under the streets
+  concept: A low, wide hall below the city, with gears turning slowly behind rows of fat pillars and thin light falling through gratings.
+  ground: Oily grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Roofless gear palace
+  concept: A palace hall of brass columns with no roof left, only a dome of great golden rings turning against the open sky.
+  ground: Red and brass tiles
+  cover: half covered
+  holds: [fight, boss]
+- name: Great city engine
+  concept: A dark round hall with an engine as high as a cathedral, all boilers, chimneys and pumping brass arms, in clouds of steam.
+  ground: Heavy brass floor plates
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Gambling machine
+  concept: A tall brass gambling machine with three painted wheels, one long arm, and a glass belly full of gold coins.
+  kind: thing
+  skills:
+  - [Roguery, "pulls the arm with a trick, so that three suns come up", Work]
+  - [Melee, "thumps it in just the right place, and three suns come up", Attack]
+  holds: [gold]
+  rooms: [Ruined glass arcade, Street of turning gears]
+  after: Three golden suns stand in a row on its wheels, and its glass belly is empty.
+- name: Metal postman
+  concept: A rusty metal postman in a painted blue cap and coat, clutching a small locked box with both hands.
+  kind: thing
+  skills:
+  - [Artistry, "signs for the box in the handwriting of its owner, and it lets go", Work]
+  - [Crafting, "loosens the screws of its fingers one after the other", Work]
+  holds: [loot box]
+  rooms: [Street of turning gears, Broken brass gate]
+  after: It stands there with both hands open and empty.
+- name: Man at a crank
+  concept: A muscular orc man, dripping with sweat, leaning tiredly on a brass crank as tall as himself.
+  kind: person
+  skills:
+  - [Negotiation, "offers him good pay, for nobody has ever paid him here", Talk]
+  - [Leadership, "tells him that strength like his is wasted on a crank", Talk]
+  holds: [recruit]
+  rooms: [Hall under the streets, Canal of folding bridges]
+  after: He stands beside the machine with a huge grin, its broken-off crank over his shoulder.
+- name: Mad inventor
+  concept: A woman with wild red hair standing on end and a burnt white coat, laughing over a smoking little machine on a stand.
+  kind: person
+  skills:
+  - [Lore, "asks her how it works, and she explains it while the irons snap shut", Talk]
+  - [Intimidation, "shouts even louder than she laughs, until she gives up", Angry]
+  holds: [captive]
+  rooms: ["Inventor's loft", Enchanted forge]
+  after: She sits beside the dead little machine with an offended face, her wrists in irons and a big iron ball chained to her ankle.
+  classic: mad inventor; ball and chain
+- name: Clockwork parts
+  concept: An open iron-bound crate as high as a person's waist, heaped with shining gears, springs and screws.
+  kind: thing
+  skills:
+  - [Smithing, "picks out the parts that are made of the best steel", Work]
+  - [Alchemy, "washes off the rust in an oil bath and takes the best parts", Work]
+  holds: [material]
+  rooms: [Spring and screw shop, "Inventor's loft"]
+  after: Only a few rusty screws are left at the bottom of the crate.
+  classic: clockwork parts
+- name: Bread machine
+  concept: A tall brass oven with a moving belt in front, golden loaves of bread riding out of its glowing mouth.
+  kind: thing
+  skills:
+  - [Cooking, "takes each loaf out at the right moment and packs it up", Work]
+  - [Crafting, "mends the slipping belt, so that all the bread comes out", Work]
+  holds: [goods]
+  rooms: [Ruined glass arcade, Street of turning gears]
+  after: The belt stands still and bare, and the oven is dark.
+- name: Dancing metal lady
+  concept: A shining metal lady on a round base, turning slowly on one toe, with a real diamond necklace around her neck.
+  kind: thing
+  skills:
+  - [Artistry, "dances with her and opens the clasp at the last turn", Work]
+  - [Athletics, "catches her in the middle of a turn and takes the necklace off", Work]
+  holds: [valuable item]
+  rooms: [Copper leaf park, Ruined glass arcade]
+  after: She stands still on her base in a deep bow, and her neck is bare.
+- name: Doctor machine
+  concept: A padded chair with six thin brass arms around it, holding bandages, spoons and little bottles, and a white lamp on top.
+  kind: thing
+  skills:
+  - [Doctor, "sets its dials right, and it bandages one after the other", "Work, then all Rest"]
+  - [Spirit, "fills its lamp with healing light and lets it shine on everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Inventor's loft", Copper leaf park]
+  after: Its brass arms hang down with empty hands, and the lamp is dark.
+- name: Barrel of magnets
+  concept: An open barrel full of big red horseshoe magnets, with spoons, nails and a frying pan sticking to its sides.
+  kind: thing
+  skills:
+  - [Mining, "knows magnet stone, and picks out the strongest for everyone", Work]
+  - [Ranged, "shows everyone how to throw them into a machine's gears", Work]
+  holds: [next fight easier]
+  rooms: [Enchanted forge, Spring and screw shop]
+  after: The barrel is empty, and the spoons and nails have fallen to the ground around it.
+- name: Ticking bomb
+  concept: A round black bomb as high as a person's waist on a small iron stand, with a ticking clock and many coloured wires.
+  kind: thing
+  skills:
+  - [Tailoring, "follows every thread with a fingertip and snips the right one", Work]
+  - [Roguery, "has seen such bombs before, and snips the right wire", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Fallen clock tower, Hall under the streets]
+  after: One wire hangs down in two pieces, and the hands of the clock stand still.
+  classic: ticking bomb
+- name: Watching street lamp
+  concept: A brass street lamp, twice as high as a person, with one big red glass eye that looks down at everyone below.
+  kind: thing
+  skills:
+  - [Ranged, "throws a pot of black paint right into its eye", Attack]
+  - [Magic, "turns the glass black with a spell", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Broken brass gate, Copper leaf park]
+  after: Its glass eye is pitch black, and its head hangs down.
+- name: Iron-eating beast
+  concept: A scaly brown beast as big as a boar, chewing on a bent sword and looking hungrily at the squad's armour.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches the soft spot under its chin until it rolls over", Work]
+  - [Intimidation, "growls louder and louder until it rolls over and gives up", Angry]
+  holds: ["danger: one injury"]
+  rooms: [Fallen clock tower, Canal of folding bridges]
+  after: It lies on its back with its paws in the air and its tongue out, the bent sword beside it.
+- name: Gate of grinding gears
+  concept: Two giant gears turning against each other between two brass posts, filling the whole way with their teeth.
+  kind: thing
+  skills:
+  - [Nature, "makes a thick root grow between their teeth", Attack]
+  - [Survival, "wedges a thick tree root between their teeth", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Canal of folding bridges, Broken brass gate, Hall under the streets]
+  after: The gears stand still with a thick root stuck between them, and there is room to walk through below it.

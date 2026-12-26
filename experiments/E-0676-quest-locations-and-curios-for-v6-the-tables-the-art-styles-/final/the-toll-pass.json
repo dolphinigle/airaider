@@ -1,0 +1,459 @@
+{
+ "location": "The toll pass",
+ "enemy": "Bandits",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Boulder road",
+   "concept": "A stony road climbing between grey boulders as big as houses, with a few crooked pines and white peaks behind.",
+   "ground": "Flat gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "First log gate",
+   "concept": "A gap between two cliffs, closed by a gate of sharpened logs with a lantern and a red flag on top.",
+   "ground": "Hard-packed stony earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Toll office",
+   "concept": "A low log room with a long counter, big brass scales, and shelves crammed with seized hats, umbrellas and birdcages.",
+   "ground": "Muddy floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cliff path",
+   "concept": "A path cut into a sheer cliff, with a rope for a railing and a deep blue valley far below.",
+   "ground": "Smooth bare rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "cliff path"
+  },
+  {
+   "name": "Waterfall bend",
+   "concept": "A round bend in the road where a high white waterfall drops past the dark cliff into a green pool.",
+   "ground": "Wet flat stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gorge bridge",
+   "concept": "A deep misty gorge with a long rope bridge swaying across it, seen from the broad rock at its side.",
+   "ground": "A broad rock landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mule cave",
+   "concept": "A wide low cave used as a stable, with wooden stalls, heaps of hay and pack saddles on pegs.",
+   "ground": "Earth and trodden straw",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ledge camp",
+   "concept": "A cliff with robbers' tents on ledges one above the other, joined by long ladders and washing lines.",
+   "ground": "A flat stone terrace",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rolling-stone ledge",
+   "concept": "A high ledge with a row of round boulders on its edge, long wooden levers stuck under each of them.",
+   "ground": "Dusty flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windy lookout",
+   "concept": "The snowy top of the pass, with a wooden lookout tower and torn red flags, and mountains on every side.",
+   "ground": "Hard trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great toll gate",
+   "concept": "An enormous double gate made of whole tree trunks, between two towers of rock hung with the shields of robbed knights.",
+   "ground": "Wide worn paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Robbers' rock hall",
+   "concept": "A high hall cut out of the mountain, with a roaring fireplace, long tables and hills of seized trunks and saddles.",
+   "ground": "Smooth stone and furs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Toll keeper",
+   "concept": "A broad orc woman in a stolen officer's hat, sitting on a full money chest and holding out her open hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "reads her the old law that toll keepers must pay toll too",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "talks her into lending all of it out at high interest",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Toll office",
+    "First log gate"
+   ],
+   "after": "She sits on the edge of the open, empty chest and scratches her head.",
+   "classic": "toll keeper"
+  },
+  {
+   "name": "Mule on a box",
+   "concept": "A stubborn grey mule sitting on its hind legs on top of a small iron box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "pushes it down, for a mule always does the opposite",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "shouts in its ear until it jumps up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Mule cave",
+    "Boulder road"
+   ],
+   "after": "It stands on all four legs with an offended face, and the box is gone."
+  },
+  {
+   "name": "Robbed knight",
+   "concept": "A cold wolfkin man standing in a wooden barrel with rope straps, for the robbers have left him nothing but his helmet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews him a warm red coat",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "hands him a red coat and a place in the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Boulder road",
+    "Waterfall bend"
+   ],
+   "after": "He stands beside the empty barrel in a warm red coat, the helmet under his arm, and beams."
+  },
+  {
+   "name": "Highwaywoman",
+   "concept": "An elf woman in a black half-mask and a long coat, sitting on a heavy wooden ox yoke and counting stolen rings.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "catches her with a rope loop, as hunters do",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to drop the rings and kneel down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Mule cave",
+    "Ledge camp"
+   ],
+   "after": "She kneels there annoyed, her neck and both wrists locked in the ox yoke, the rings on the ground.",
+   "classic": "highwayman; wooden yoke"
+  },
+  {
+   "name": "Giant eagle's nest",
+   "concept": "A huge nest of branches on a flat rock, with three golden eagle feathers in it, each as long as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs into the nest and pulls the feathers out",
+     "Work"
+    ],
+    [
+     "Nature",
+     "watches the sky until the eagle is far away, and takes the feathers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Windy lookout",
+    "Rolling-stone ledge"
+   ],
+   "after": "The nest is empty except for a little white down."
+  },
+  {
+   "name": "Heap of stolen boots",
+   "concept": "A heap of travellers' boots and shoes as high as a person, fine riding boots among them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the pairs and stitches up the torn ones",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "puts new soles on the good ones and ties them in pairs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Toll office",
+    "Mule cave"
+   ],
+   "after": "Only three odd old boots with holes in them are left."
+  },
+  {
+   "name": "Sword in a rock",
+   "concept": "A fine silver sword with a blue jewel, stuck deep in a mossy rock, with a dented knight's helmet beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "plants both feet on the rock and pulls it out",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the dead knight for his sword, and the rock lets it go",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Waterfall bend",
+    "Windy lookout"
+   ],
+   "after": "The rock has only a narrow empty slit in it, with the helmet still beside it."
+  },
+  {
+   "name": "Pot of melted cheese",
+   "concept": "A big pot of melted yellow cheese over a small fire, with a basket of bread and long forks beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "stirs in wine and garlic and calls everyone to eat",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "toasts the bread over the fire and warms everyone up",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Ledge camp",
+    "Windy lookout"
+   ],
+   "after": "The pot is scraped clean, the basket is empty, and the fire is out."
+  },
+  {
+   "name": "Robbers' telescope",
+   "concept": "A long brass telescope on three wooden legs, pointing up at the sky.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "turns it down and finds every robber who lies in wait",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "turns it down and draws a map of all the hiding places",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Windy lookout",
+    "Rolling-stone ledge"
+   ],
+   "after": "The telescope points steeply down, at the road below."
+  },
+  {
+   "name": "Boulder on a wedge",
+   "concept": "A round boulder, higher than a person, at the top of a short wooden ramp, held back by one cracked wedge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks blocks from the cliff and wedges them in front of it",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a stop of heavy blocks in front of it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Rolling-stone ledge",
+    "Cliff path"
+   ],
+   "after": "Three heavy stone blocks hold the boulder fast on its ramp."
+  },
+  {
+   "name": "Signal fire",
+   "concept": "A tall stack of burning logs in an iron basket on a post, with thick black smoke rising to warn the robbers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls a rain shower down on it",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "throws a powder on it that chokes the flames",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Windy lookout",
+    "Ledge camp"
+   ],
+   "after": "The logs in the basket are black and wet, without any flame or smoke."
+  },
+  {
+   "name": "Black knight",
+   "concept": "A big man in black armour, leaning on a huge sword planted in the ground, who is paid to let nobody by.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats him in a fair duel",
+     "Attack"
+    ],
+    [
+     "Negotiation",
+     "offers him twice his pay for doing nothing",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Gorge bridge",
+    "First log gate"
+   ],
+   "after": "He kneels politely with his visor up, and his sword lies on the ground in front of him."
+  },
+  {
+   "name": "Rockslide",
+   "concept": "A high pile of fallen rocks, broken pines and a crushed cart, lying right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks up the big rocks and clears a path",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts the rocks aside with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Cliff path",
+    "Gorge bridge",
+    "Boulder road"
+   ],
+   "after": "A clear path leads through the middle, between two low piles of rock.",
+   "classic": "rockslide"
+  }
+ ]
+}

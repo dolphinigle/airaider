@@ -1,0 +1,459 @@
+{
+ "location": "The sky pirates' port",
+ "enemy": "Bandits",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Landing rock",
+   "concept": "A small green island floating in the clouds, with a wooden arch and a rope bridge leading off to distant docks.",
+   "ground": "Short wind-blown grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cloud docks",
+   "concept": "Long wooden docks floating on white clouds, with patched airships tied up under round striped balloons.",
+   "ground": "Broad grey planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "airship or cloud dock"
+  },
+  {
+   "name": "Balloon yard",
+   "concept": "A wide yard of huge half-filled balloons in red, yellow and blue, swelling up like hills between coils of rope.",
+   "ground": "Stretched canvas on boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Balloon houses",
+   "concept": "A lane of small crooked wooden houses, each hanging in the air under its own balloon and tied down with ropes.",
+   "ground": "A wide plank street",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windmill platform",
+   "concept": "A wooden platform above the clouds with a row of tall windmills, their patched sails turning in the wind.",
+   "ground": "Bolted wooden boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cloud tavern",
+   "concept": "A round tavern with big windows full of clouds, a bar made from a ship's wing and propellers turning on the ceiling.",
+   "ground": "Round-laid floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sail loft",
+   "concept": "A high bright loft where enormous coloured sails hang from the beams, above long sewing tables and baskets of thread.",
+   "ground": "Smooth pale boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cargo cranes",
+   "concept": "Three tall wooden cranes at the edge of a dock, with nets full of crates hanging over the open clouds.",
+   "ground": "Thick cargo planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Engine room",
+   "concept": "A hot narrow engine room with round brass boilers, glowing fire doors, turning gears and copper pipes everywhere.",
+   "ground": "Riveted iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Airship deck",
+   "concept": "The open deck of an airship below its giant patched balloon, with ropes on both sides and clouds sailing past.",
+   "ground": "Scrubbed ship's deck",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "airship deck"
+  },
+  {
+   "name": "Skull rock",
+   "concept": "A giant floating rock shaped like a skull, with airships flying out of its eyes and lamps between its teeth.",
+   "ground": "A wide stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sky captain's bridge",
+   "concept": "The steering hall of a great airship under a dome of glass, with a huge golden wheel and star maps.",
+   "ground": "Dark blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Purse on a balloon",
+   "concept": "A small red balloon tied to an iron post, a basket heaped with gold coins floating under it out of reach.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots a hole into the balloon",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "pulls it down by its rope, hand over hand, until it bursts",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Balloon yard",
+    "Balloon houses"
+   ],
+   "after": "The balloon lies burst and flat at the foot of the post, beside the empty basket."
+  },
+  {
+   "name": "Box with wings",
+   "concept": "A small iron box with two fluttering white wings, floating at the end of a string that is tied to a post.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds a ribbon around the wings and cuts the string",
+     "Work"
+    ],
+    [
+     "Magic",
+     "breaks the flying spell and takes the box down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Cargo cranes",
+    "Cloud docks"
+   ],
+   "after": "Only the post is left, with a cut string and two white feathers at its foot."
+  },
+  {
+   "name": "Crashed pilot",
+   "concept": "A catfolk man in goggles and a leather jacket, sitting sadly beside his small flying machine with its bent propeller.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "carves a new propeller and fits it",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "hammers the propeller straight again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Landing rock",
+    "Windmill platform"
+   ],
+   "after": "He stands beside his machine with its straight propeller, both thumbs up and a big grin on his face."
+  },
+  {
+   "name": "Mutineer",
+   "concept": "A vain man with a curled moustache at the foot of a short mast, trying on a captain's hat that is far too big.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "asks him to pose at the mast for his portrait, and ties him to it",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "barks at him to stand to attention at the mast, and ties him to it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Airship deck",
+    "Sail loft"
+   ],
+   "after": "He stands tied to the mast with rope from his shoulders to his knees, the big hat down over one angry eye.",
+   "classic": "mutineer"
+  },
+  {
+   "name": "Star in a net",
+   "concept": "A small shining star caught in a fishing net, which hangs smoking on a wooden frame.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "cools the star with cold salts and puts it into a jar",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calms the star with a blessing until it cools down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Cloud docks",
+    "Airship deck"
+   ],
+   "after": "The net hangs on its frame with a big burnt hole in it, and the light is gone."
+  },
+  {
+   "name": "Rack of flying fish",
+   "concept": "A wooden drying rack with rows of silver fish hung up by their tails, their long wings spread out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "salts the best ones and packs them in a box",
+     "Work"
+    ],
+    [
+     "Survival",
+     "ties the dry ones in bundles for the road",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Balloon houses",
+    "Cloud tavern"
+   ],
+   "after": "The rack is bare except for one small silver wing."
+  },
+  {
+   "name": "Flying carpet",
+   "concept": "A blue and gold carpet floating at waist height, pulling hard at the ropes that tie it to four short posts.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads out the words woven into its edge and it rolls itself up",
+     "Work"
+    ],
+    [
+     "Magic",
+     "ends its flight with a counter spell and rolls it up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sail loft",
+    "Cargo cranes"
+   ],
+   "after": "The four short posts stand alone with loose ropes, and the carpet is gone."
+  },
+  {
+   "name": "Sailors' hammocks",
+   "concept": "Three hammocks one above the other in a wooden frame, one of them torn, with pillows and striped blankets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stitches up the torn hammock, and everyone has a nap",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "treats everyone's wounds and sends them all to bed",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Sail loft",
+    "Cloud tavern"
+   ],
+   "after": "The three hammocks hang empty and crumpled, the pillows and blankets on the ground."
+  },
+  {
+   "name": "Pirates' cannon",
+   "concept": "A big bronze cannon on a wooden carriage with wheels, its mouth turned to the left, a heap of cannonballs beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pushes it all the way around and fires at the pirates",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers its wheels around with an iron bar and fires at the pirates",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Airship deck",
+    "Landing rock"
+   ],
+   "after": "The cannon points the other way, to the right, with a little smoke at its mouth and no cannonballs left.",
+   "classic": "cannon to turn round"
+  },
+  {
+   "name": "Caged thundercloud",
+   "concept": "A small black thundercloud in a tall iron cage, throwing lightning out between the bars.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calms the storm in it with a mild breeze",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "plants an iron rod that leads all the lightning into the ground",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Engine room",
+    "Windmill platform"
+   ],
+   "after": "The cloud in the cage is small, white and fluffy, without any lightning."
+  },
+  {
+   "name": "Harbour mistress",
+   "concept": "A stern elf woman in a blue coat on a high wooden chair, lifting a big brass horn to call the guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays the harbour fee and praises the tidy docks",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "shows her a forged ship's pass",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Cloud docks",
+    "Cargo cranes"
+   ],
+   "after": "She smiles from her high chair and waves everyone on, the brass horn hanging from its arm."
+  },
+  {
+   "name": "Runaway propeller",
+   "concept": "A big wooden propeller on an iron stand, whirling so wildly that the whole stand is hopping.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "rams a thick beam between its blades",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "jams its axle with a thick beam from behind",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Engine room",
+    "Balloon yard"
+   ],
+   "after": "The propeller stands still, with a thick beam stuck between its blades."
+  },
+  {
+   "name": "Raised gangway",
+   "concept": "A long wooden gangway pulled up on end between two posts, held by two tight ropes and a rusted winch.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through both ropes, so that it falls down",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "hammers the rusted winch loose and lets it down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Cloud docks",
+    "Landing rock",
+    "Airship deck"
+   ],
+   "after": "The gangway lies flat on the ground between its two posts, and everyone can walk over it."
+  }
+ ]
+}

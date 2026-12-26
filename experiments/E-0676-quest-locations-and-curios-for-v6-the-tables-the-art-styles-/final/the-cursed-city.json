@@ -1,0 +1,459 @@
+{
+ "location": "The cursed city",
+ "enemy": "Demons",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Split city gate",
+   "concept": "A huge black city gate split down the middle from top to bottom, with crooked towers leaning behind it.",
+   "ground": "Split paving slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of fire cracks",
+   "concept": "A wide street of leaning black houses, its cobbles split by long cracks with fire glowing in them.",
+   "ground": "Black cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burnt market hall",
+   "concept": "A long market hall with black arches and a broken roof, its stalls burnt down to their frames.",
+   "ground": "Sooty floor tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Square of stone people",
+   "concept": "A round square full of townsfolk who were turned to grey stone while they were running away.",
+   "ground": "Cracked grey slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Three crooked towers",
+   "concept": "A small square under three thin black towers that lean against each other so as not to fall.",
+   "ground": "Black round paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burning canal",
+   "concept": "A city canal with oil burning on its black water, and arched stone bridges further back.",
+   "ground": "A broad stone quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunken houses",
+   "concept": "A part of the city that has sunk into a glowing pit, so that only roofs and chimneys look out.",
+   "ground": "Flat street paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old lecture hall",
+   "concept": "A half-round lecture hall with steep stone benches, a cracked slate wall and the skeleton of a winged demon hanging above.",
+   "ground": "Dusty blue marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken treasury",
+   "concept": "A stone vault with burst iron doors, toppled shelves and great empty chests, lit by a glowing crack in its wall.",
+   "ground": "Worn stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black thorn garden",
+   "concept": "A palace garden overgrown with black thorn trees as high as houses, the tips of their thorns glowing red.",
+   "ground": "Dry black earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of broken kings",
+   "concept": "A vast hall without a roof, lined with giant stone kings who have all lost their heads.",
+   "ground": "Smooth black marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Palace above the fire",
+   "concept": "A black palace with seven crooked towers, standing on one thin rock in the middle of a great pit of fire.",
+   "ground": "Wide palace paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Cursed coins",
+   "concept": "A heap of gold coins on a small stone table, burning with cold green flames.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "prays over the coins until the curse breaks",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "washes the curse off with salt and vinegar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Broken treasury",
+    "Burnt market hall"
+   ],
+   "after": "The stone table is bare, and the green flames are gone.",
+   "classic": "cursed coins"
+  },
+  {
+   "name": "Thief turned to stone",
+   "concept": "A thief who was turned to grey stone while running, a small iron box under his arm.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the box free with a small hammer",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the box out from under his arm with one hard blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Square of stone people",
+    "Street of fire cracks"
+   ],
+   "after": "The stone thief still runs, but there is nothing under his arm."
+  },
+  {
+   "name": "Scholar at a tablet",
+   "concept": "A catfolk man with round glasses and rolled-up sleeves, sitting before a stone tablet with old signs and scratching his head.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "reads the last line for him",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "asks him to come along as the company's own scholar",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Old lecture hall",
+    "Split city gate"
+   ],
+   "after": "He sits beside the tablet and beams, holding his full notebook high in the air."
+  },
+  {
+   "name": "Looter with a sack",
+   "concept": "An elf woman in dusty leathers, kneeling at an old wooden signpost and stuffing silver candlesticks into a fat sack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "shoots a candlestick out of her hand, and she gives up",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars at her to let the sack go",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Street of fire cracks",
+    "Burnt market hall"
+   ],
+   "after": "She stands tied to the signpost with a rope wound around her many times, with a sour face, the sack lying at her feet.",
+   "classic": "looter; tied to a post"
+  },
+  {
+   "name": "Lamp of black fire",
+   "concept": "A tall crooked street lamp with a flame in it that is as black as ink.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "catches the black flame in a jar",
+     "Work"
+    ],
+    [
+     "Magic",
+     "draws the black flame out with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Burning canal",
+    "Three crooked towers"
+   ],
+   "after": "The street lamp is empty, and its glass is clear."
+  },
+  {
+   "name": "Perfume stall",
+   "concept": "A small scorched market stall with rows of coloured glass perfume bottles on it, not one of them broken.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "wraps every bottle in soft cloth",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "picks out the finest painted bottles and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Burnt market hall",
+    "Split city gate"
+   ],
+   "after": "The stall is empty except for a few plain corks."
+  },
+  {
+   "name": "Cursed throne",
+   "concept": "A black throne with stone hands on its arms, wide open to grab, and a golden crown lying on its red seat.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "hooks the crown with a bent wire, and the stone hands grab only air",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "snatches the crown so fast that the stone hands grab only air",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Broken treasury",
+    "Three crooked towers"
+   ],
+   "after": "The stone hands are clenched into empty fists, and the crown is gone from the seat.",
+   "classic": "cursed throne"
+  },
+  {
+   "name": "Burnt pharmacy cupboard",
+   "concept": "A tall scorched cupboard with dozens of small drawers, full of dried herbs, salves and bandages.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "salves and bandages everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "finds the healing herbs and brews a strong tea for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Old lecture hall",
+    "Street of fire cracks"
+   ],
+   "after": "All the little drawers hang open and empty."
+  },
+  {
+   "name": "Sooty church bell",
+   "concept": "A big church bell, black with soot, hanging in a strong wooden frame.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses it, and the soot falls off as it rings, a sound that demons cannot bear",
+     "Work"
+    ],
+    [
+     "Survival",
+     "scrubs it clean with sand and rings it, for demons cannot bear the sound",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Sunken houses",
+    "Split city gate"
+   ],
+   "after": "The bell shines like gold, without a speck of soot."
+  },
+  {
+   "name": "Fire-spitting fountain",
+   "concept": "A round stone fountain with three demon heads that spit fire instead of water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls the old spring back up from the ground",
+     "Work"
+    ],
+    [
+     "Magic",
+     "turns the fire back into water",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Square of stone people",
+    "Black thorn garden"
+   ],
+   "after": "The three stone heads spit clear, cold water."
+  },
+  {
+   "name": "Demon duke at breakfast",
+   "concept": "A proud horned demon in a fine black coat at a small breakfast table, reaching for a silver bell to call his guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "fries him an omelette so good that he forgets the bell",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "apologises so politely for disturbing him that he goes on eating",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Three crooked towers",
+    "Black thorn garden",
+    "Burning canal"
+   ],
+   "after": "He eats with his eyes closed and a napkin under his chin, and the bell stands far away from him."
+  },
+  {
+   "name": "Stone guard",
+   "concept": "A stone guard twice as high as a person, his heavy axe lifted over everybody who passes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "says the old greeting of the city guards",
+     "Talk"
+    ],
+    [
+     "Crafting",
+     "knocks the pin out of his stone knee, and he sinks down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Split city gate",
+    "Broken treasury"
+   ],
+   "after": "He kneels on one knee, with his head bowed and his axe on the ground."
+  },
+  {
+   "name": "Stone face gate",
+   "concept": "A stone gateway filled by one giant demon face, its mouth, the only door, shut tight.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "holds up a lamp and tells it to say aah",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "tells it such a good joke that it has to laugh",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Sunken houses",
+    "Burning canal",
+    "Black thorn garden"
+   ],
+   "after": "The mouth stands wide open, and the way leads straight through it."
+  }
+ ]
+}

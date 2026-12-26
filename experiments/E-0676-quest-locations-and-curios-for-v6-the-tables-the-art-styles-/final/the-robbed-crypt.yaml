@@ -1,0 +1,184 @@
+location: The robbed crypt
+enemy: Bandits
+land: Sanctum
+rooms:
+- name: Dug-up graveyard
+  concept: An old graveyard with leaning gravestones, high heaps of fresh earth and a wooden crane over a dark pit.
+  ground: Trampled dark earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hole in the crypt
+  concept: A stone vault with a big jagged hole in its ceiling, daylight falling in on long ladders and broken blocks.
+  ground: Old dusty flagstones
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of stone coffins
+  concept: A wide vaulted hall with rows of stone coffins carved like sleeping lords and ladies, their lids pushed aside.
+  ground: Smooth grey slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Narrow coffin passage
+  concept: A narrow passage with old wooden coffins on stone shelves up to its ceiling, and robbers' lamps hung between them.
+  ground: Narrow worn stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Robbers' chapel camp
+  concept: A small underground chapel where the robbers sleep, with straw mats, washing lines and cooking pots around the altar.
+  ground: Cracked chapel tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Painted tomb
+  concept: A square tomb with bright old wall paintings of dancers, horses and a feast, under a blue ceiling with golden stars.
+  ground: Pale stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Robbers' tunnel
+  concept: A rough tunnel dug through bare earth, propped up with beams, with an old brick wall broken through at the back.
+  ground: Packed clay and boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Urn room
+  concept: A tall round room whose walls are full of small square niches, a clay urn standing in each.
+  ground: Round mosaic floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Stone knights' hall
+  concept: A long dark hall with two rows of giant stone knights, leaning on their swords, their heads lost in the shadows.
+  ground: Wide black flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Sack chamber
+  concept: A low chamber piled with fat sacks of loot, golden candlesticks, silver plates and crosses sticking out of them.
+  ground: Swept bare stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Robbers' gold hall
+  concept: A huge pillared hall with a mountain of grave gold in the light of a hundred lamps, below a broken stone angel.
+  ground: Broad stone paving
+  cover: indoors
+  holds: [fight, boss]
+- name: Old king's tomb
+  concept: A high round dome of golden mosaic, with an enormous stone king sitting on his throne above an open coffin.
+  ground: Polished red marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Trapped chest
+  concept: A stone chest, its lid a little open over shining gold, with a row of poisoned darts looking out of small holes.
+  kind: thing
+  skills:
+  - [Survival, lifts the lid with a long stick from the side, Work]
+  - [Roguery, sets off the darts with a bent wire and opens the lid, Work]
+  holds: [gold]
+  rooms: [Painted tomb, Sack chamber]
+  after: The lid is open, the chest is empty, and the spent darts lie on the ground in front of it.
+  classic: trapped chest
+- name: Box on a hoist
+  concept: Three tall poles tied together at the top, with a small locked box hanging high up from their jammed pulley.
+  kind: thing
+  skills:
+  - [Crafting, frees the jammed pulley and lets the box down, Work]
+  - [Ranged, shoots through the rope and catches the box, Attack]
+  holds: [loot box]
+  rooms: [Hole in the crypt, Dug-up graveyard]
+  after: The three poles stand there with only a loose end of rope hanging from the pulley.
+- name: Knight who overslept
+  concept: An elf woman in old silver armour, sitting up in an open stone coffin, yawning, cobwebs in her long hair.
+  kind: person
+  skills:
+  - [Lore, tells her gently that three hundred years have passed, Talk]
+  - [Cooking, brings her a very big and very late breakfast, Work]
+  holds: [recruit]
+  rooms: [Hall of stone coffins, "Stone knights' hall"]
+  after: She sits on the edge of the stone coffin, wide awake and smiling, her sword across her knees.
+- name: Grave robber
+  concept: A wolfkin woman with a shovel on her back, kneeling beside a huge open sack and stuffing silver candlesticks into it.
+  kind: person
+  skills:
+  - [Artistry, plays a risen corpse so well that she hides in her own sack, Work]
+  - [Intimidation, howls like the dead until she hides in her own sack, Angry]
+  holds: [captive]
+  rooms: [Dug-up graveyard, Sack chamber]
+  after: She sits in the sack, which is tied tightly around her neck, only her furious face and her ears looking out.
+  classic: grave robber; in a sack to the neck
+- name: Eternal flame
+  concept: A stone bowl on a tall pillar, with a clear blue flame in it that has burned for a thousand years.
+  kind: thing
+  skills:
+  - [Spirit, "asks the flame for its blessing, and it moves into a lamp", Work]
+  - [Alchemy, catches the flame in a glass bottle, Work]
+  holds: [material]
+  rooms: [Painted tomb, Urn room]
+  after: The stone bowl on the pillar is dark and empty.
+- name: Robbers' wheelbarrow
+  concept: A wheelbarrow loaded with good pickaxes, shovels, lamps, crowbars and coils of rope.
+  kind: thing
+  skills:
+  - [Mining, knows good tools and picks out the best, Work]
+  - [Smithing, "mends the bent ones, so that all of them can be sold", Work]
+  holds: [goods]
+  rooms: ["Robbers' tunnel", Dug-up graveyard]
+  after: The wheelbarrow is empty except for one broken shovel.
+- name: Crowned skull
+  concept: An old skull on a stone pillar, wearing a golden crown full of rubies, its empty eyes glowing red.
+  kind: thing
+  skills:
+  - [Spirit, says a prayer for the dead king until his eyes go dark, Work]
+  - [Roguery, "lifts the crown off so lightly that the dead king never notices", Work]
+  holds: [valuable item]
+  rooms: [Urn room, "Stone knights' hall"]
+  after: The skull sits on its pillar with a bare head and dark eyes.
+- name: Healing spring
+  concept: A small white marble fountain with a stone dove on top, clear water shining softly in its basin.
+  kind: thing
+  skills:
+  - [Doctor, washes everyone's wounds with the holy water, "Work, then all Rest"]
+  - [Nature, wakes the old spring again so that everyone can drink, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Robbers' chapel camp", Hall of stone coffins]
+  after: The basin is dry, and the shine is gone from the marble.
+- name: Robbers' ladder
+  concept: A tall double ladder standing on its own, the only way for more robbers to climb down.
+  kind: thing
+  skills:
+  - [Crafting, takes out the pegs so that it falls to pieces, Work]
+  - [Melee, chops its legs off with an axe, Attack]
+  holds: [next fight easier]
+  rooms: [Hole in the crypt, "Robbers' tunnel", "Robbers' chapel camp"]
+  after: The ladder lies on the ground in a heap of broken legs and rungs.
+- name: Coffin full of gas
+  concept: A stone coffin with a broken lid, thick yellow gas pouring out of the crack.
+  kind: thing
+  skills:
+  - [Alchemy, throws in a powder that turns the gas into harmless dust, Work]
+  - [Magic, sweeps the gas away with a cold wind, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Narrow coffin passage, Hall of stone coffins]
+  after: The air around the coffin is clear, and only a little yellow dust lies on its broken lid.
+- name: Robbed ghost lady
+  concept: The pale blue ghost of a noble lady, pointing at her empty jewel box and screaming for the thieves to be caught.
+  kind: person
+  skills:
+  - [Leadership, swears on the company's honour that her jewels will come back, Talk]
+  - [Spirit, calms her with a prayer for the dead, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Narrow coffin passage, Painted tomb]
+  after: She stands there silent and dignified, her hands folded over the closed jewel box.
+- name: Statue with an axe
+  concept: A stone knight on a low base, a real iron axe lifted high in his jointed arms, ready to fall on the next visitor.
+  kind: thing
+  skills:
+  - [Mining, breaks the stone hands off with a pickaxe, Work]
+  - [Melee, knocks the axe out of his hands from the side, Attack]
+  holds: ["danger: one injury"]
+  rooms: ["Stone knights' hall", Narrow coffin passage]
+  after: The stone knight has no hands any more, and the axe lies on the ground in front of him.
+- name: Round stone door
+  concept: A round stone slab, higher than a person, standing like a wheel between two pillars and covered with old signs.
+  kind: thing
+  skills:
+  - [Lore, reads the signs and presses the right one, Work]
+  - [Athletics, puts a shoulder to the stone and rolls it aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: ["Robbers' tunnel", Urn room, Narrow coffin passage]
+  after: The round stone has rolled aside, and the way between the two pillars is open.

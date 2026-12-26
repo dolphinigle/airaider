@@ -1,0 +1,186 @@
+location: The serpent cove
+enemy: Dragons
+land: Waterside
+rooms:
+- name: Cliff stairs
+  concept: A high grey cliff above a beach, with crooked wooden stairs climbing up it from side to side.
+  ground: Firm wet sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ship graveyard
+  concept: A shallow bay full of broken ships, leaning against each other with torn sails.
+  ground: A flat sandbank
+  cover: outdoors
+  holds: [fight, curio]
+  classic: ship graveyard
+- name: Whale bone beach
+  concept: A long beach where the ribs of dead whales stand up like the arches of a church.
+  ground: Small round pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bitten lighthouse
+  concept: A white lighthouse with its top bitten off, standing on a rock with the broken stones around it.
+  ground: Flat bare rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wreckers' huts
+  concept: A row of crooked huts built out of ship's cabins, doors and masts, with nets and lanterns between them.
+  ground: Planks laid on sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Upturned ship
+  concept: The inside of a big ship lying upside down on the beach, its curved ribs like a roof and holes in its sides.
+  ground: Dry sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Tide pools
+  concept: Wide steps of rock with dozens of round, clear pools, full of red starfish and green seaweed.
+  ground: Flat wet rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sea cave mouth
+  concept: The mouth of an enormous sea cave, its edges worn smooth by the serpent, with dark waves rolling in.
+  ground: A flat stone landing
+  cover: half covered
+  holds: [fight, curio]
+- name: Barnacle tunnel
+  concept: A low round tunnel, its walls thick with barnacles, mussels and dripping seaweed.
+  ground: Wet ribbed sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Tilted captain's cabin
+  concept: The cabin of a wrecked captain, with a wide window at the back, crooked bookshelves and sea charts on the walls.
+  ground: Old ship's planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Blue sea grotto
+  concept: A wide cave with a lake of glowing blue water, and a whole sunken ship lying clearly on its bottom.
+  ground: A pale rock shore
+  cover: indoors
+  holds: [fight, boss]
+- name: Serpent's bed
+  concept: A deep sea cave with an enormous ring of masts, anchors and wooden figureheads, piled up by the sleeping serpent.
+  ground: Smooth wet stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Sunken chest
+  concept: An old sea chest, crusted shut with barnacles and seaweed, with gold coins shining through a crack.
+  kind: thing
+  skills:
+  - [Mining, knocks the hard crust off with a small pickaxe, Work]
+  - [Smithing, breaks the rusty hinges open with a chisel, Work]
+  holds: [gold]
+  rooms: [Tide pools, Barnacle tunnel]
+  after: The lid stands open, and only a red starfish is left in the chest.
+  classic: sunken chest
+- name: Giant clam with a box
+  concept: A giant clam as big as a cart, open just a little, with a small iron box inside where a pearl should be.
+  kind: thing
+  skills:
+  - [Athletics, forces the shell open with both arms and takes the box, Work]
+  - [Cooking, "lights a fire under it, and it opens like any mussel", Work]
+  holds: [loot box]
+  rooms: [Tide pools, Sea cave mouth]
+  after: The clam is wide open, and there is nothing in it.
+- name: Stranded sailor
+  concept: A catfolk woman in torn, wet sailor's clothes, sitting on an empty crate and shivering.
+  kind: person
+  skills:
+  - [Tailoring, sews her a warm coat out of sailcloth, Work]
+  - [Leadership, welcomes her to the crew and gives her a coat of sailcloth, Talk]
+  holds: [recruit]
+  rooms: [Whale bone beach, Upturned ship]
+  after: She sits on the crate in a warm coat of white sailcloth and salutes with a big grin.
+  classic: stranded sailor
+- name: Wrecker with a false lamp
+  concept: An orc woman in a stolen captain's coat, sitting on a big anchor, with a lamp that lures ships onto the rocks.
+  kind: person
+  skills:
+  - [Roguery, "creeps up and ties her to the anchor with sailor's knots", Walk]
+  - [Intimidation, roars at her until she puts out the lamp and gives up, Angry]
+  holds: [captive]
+  rooms: [Bitten lighthouse, "Wreckers' huts"]
+  after: She sits on the anchor in a bad mood, her arms roped to its crossbar and the dark lamp at her feet.
+- name: Giant serpent tooth
+  concept: A curved white tooth as long as a person, stuck in a broken piece of a ship's side.
+  kind: thing
+  skills:
+  - [Doctor, works it loose the way one pulls a bad tooth, Work]
+  - [Crafting, saws the wood away around it, Work]
+  holds: [material]
+  rooms: [Ship graveyard, Bitten lighthouse]
+  after: The broken piece of the ship has a big hole in it, and the tooth is gone.
+  classic: giant tooth
+- name: Lobster baskets
+  concept: A stack of round wicker baskets with big blue lobsters looking out between the twigs.
+  kind: thing
+  skills:
+  - [Cooking, boils the lobsters and packs them in salt, Work]
+  - [Survival, packs the lobsters in wet seaweed so that they stay fresh, Work]
+  holds: [goods]
+  rooms: ["Wreckers' huts", Cliff stairs]
+  after: The baskets stand open and empty.
+- name: Crab in a golden jug
+  concept: A hermit crab as big as a dog, living in a golden jug set with jewels instead of a shell.
+  kind: animal
+  skills:
+  - [Animal Handling, coaxes it out of the jug and into a little barrel, Work]
+  - [Crafting, builds it a better house out of a little barrel, Work]
+  holds: [valuable item]
+  rooms: [Whale bone beach, "Tilted captain's cabin"]
+  after: The crab looks happily out of a little wooden barrel, and the golden jug is gone.
+- name: Rack of healing seaweed
+  concept: A wooden rack hung with broad, dark green leaves of healing seaweed.
+  kind: thing
+  skills:
+  - [Doctor, "wraps everyone's wounds in the cool leaves", "Work, then all Rest"]
+  - [Nature, crushes the leaves into a healing paste for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Wreckers' huts", Upturned ship]
+  after: The rack is bare except for a few short green ends.
+- name: Rusty ship's cannon
+  concept: An old ship's cannon on a wooden carriage, red with rust, with seaweed hanging out of its mouth.
+  kind: thing
+  skills:
+  - [Smithing, scrapes off the rust and makes it ready for the serpent, Work]
+  - [Alchemy, dissolves the rust and mixes fresh powder for it, Work]
+  holds: [next fight easier]
+  rooms: [Cliff stairs, Bitten lighthouse]
+  after: The cannon is black, clean and shining, with a fresh fuse in it.
+- name: Ghost fire lantern
+  concept: A big ship's lantern on a broken post, with green ghost fire lashing out of it on all sides.
+  kind: thing
+  skills:
+  - [Spirit, sends the drowned souls in the fire home, Attack]
+  - [Magic, drowns the fire in a spell of sea water, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Upturned ship, "Tilted captain's cabin"]
+  after: The lantern stands dark and still on its post.
+- name: Screaming parrot
+  concept: A red parrot on a broken piece of mast, screaming with its beak wide open to warn the serpent.
+  kind: animal
+  skills:
+  - [Animal Handling, answers it softly in its own language until it calms down, Talk]
+  - [Artistry, sings it a slow sea song until it is quiet, Work]
+  holds: ["danger: next fight harder"]
+  rooms: ["Tilted captain's cabin", Ship graveyard]
+  after: It sits there silently with its head sunk into its feathers and its eyes half closed.
+- name: Octopus with four swords
+  concept: A big purple octopus sitting on a barrel, waving a rusty sword in each of four arms.
+  kind: animal
+  skills:
+  - [Melee, fights it with one blade and knocks all four swords away, Attack]
+  - [Ranged, shoots the swords out of its arms one by one, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Barnacle tunnel, Sea cave mouth]
+  after: It hugs the barrel with all its arms, and the four swords lie on the ground.
+- name: Broken ship's side
+  concept: The wooden side of a broken ship, as high as a wall, standing across the way.
+  kind: thing
+  skills:
+  - [Melee, hacks a way through with an axe, Attack]
+  - [Mining, breaks the planks out with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Ship graveyard, Whale bone beach, Sea cave mouth]
+  after: There is a hole in the middle of the planks, big enough to walk through.

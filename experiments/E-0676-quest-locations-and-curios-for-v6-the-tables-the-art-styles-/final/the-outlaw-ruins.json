@@ -1,0 +1,459 @@
+{
+ "location": "The outlaw ruins",
+ "enemy": "Bandits",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Broken town arch",
+   "concept": "Half of an old stone town arch by the sea, the missing half replaced by ship's planks and a patched sail.",
+   "ground": "Cracked paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sailcloth street",
+   "concept": "A street of half-fallen houses, their holes patched with planks and their roofs replaced by grey and red sails.",
+   "ground": "Uneven old cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dry harbour",
+   "concept": "An old harbour without water, with fishing boats lying tilted on the cracked mud below the harbour wall.",
+   "ground": "A long stone quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Half a house",
+   "concept": "A tall house whose whole front has fallen off, showing its wallpapered rooms on three floors like a doll's house.",
+   "ground": "Dusty paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pawn shop",
+   "concept": "A crammed little shop with stolen lamps, fiddles, helmets and fur coats up to the ceiling behind a barred counter.",
+   "ground": "Creaking old floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "pawn shop"
+  },
+  {
+   "name": "Church without a roof",
+   "concept": "A small stone church open to the sky, with outlaws' hammocks and washing hung between its broken arches.",
+   "ground": "Worn stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of cellars",
+   "concept": "A sunken lane lined with low cellar doors, smoke rising from the little chimney pipes above each of them.",
+   "ground": "Damp trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Brandy cellar",
+   "concept": "A brick cellar with bent copper pipes along its ceiling, heaps of plums in wooden tubs and arches full of dusty bottles.",
+   "ground": "Sticky brick floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken lighthouse",
+   "concept": "The thick white stump of a lighthouse on the rocks, its top fallen into the waves beside it.",
+   "ground": "Flat grey sea rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flooded market hall",
+   "concept": "A long iron market hall with a broken glass roof, its back half under green sea water with stalls sticking out.",
+   "ground": "Dry raised tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Outlaws' town hall",
+   "concept": "A grand old council hall with a huge hole in its back wall towards the sea, and a chandelier made of anchors.",
+   "ground": "Scratched marble tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Drowned church towers",
+   "concept": "A broad terrace above the drowned part of the town, where church towers and red roofs rise out of the sea.",
+   "ground": "Wide weathered flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stove full of coins",
+   "concept": "A fat black iron stove with its door tied shut, so full that gold coins stick out of its pipe.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "takes the iron door off its hinges",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "rips the door open and shakes the stove empty",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Half a house",
+    "Row of cellars"
+   ],
+   "after": "The iron door hangs open, and there is nothing in the stove but grey ash."
+  },
+  {
+   "name": "Box in a piano",
+   "concept": "An old upright piano with missing keys, its front cracked, a small locked box stuck between its strings.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays the silent keys to find the box and opens the front",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unscrews the front and takes the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Pawn shop",
+    "Half a house"
+   ],
+   "after": "The front of the piano stands open, and there are only loose strings inside."
+  },
+  {
+   "name": "Deserter",
+   "concept": "A tired woman in a ragged army coat with its badges torn off, sitting on an old drum with her head down.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "gives her the company's red badge and her honour back",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "mends her coat and sews the company's red badge on it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Church without a roof",
+    "Broken lighthouse"
+   ],
+   "after": "She stands straight in front of the drum and salutes with a smile, a new red badge on her coat.",
+   "classic": "deserter"
+  },
+  {
+   "name": "Forger",
+   "concept": "A neat woman with ink on her fingers, sitting on a chair at a small desk and painting a false royal letter.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "shows her a mistake in the king's title, and she gives up in shame",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "creeps up and ties her to her chair",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Row of cellars",
+    "Pawn shop"
+   ],
+   "after": "She sits tied to her chair with rope and pouts, one of her own red stamps printed on her forehead."
+  },
+  {
+   "name": "Lighthouse lens",
+   "concept": "A huge round lens of thick cut glass in a rusty brass frame, as high as a person, throwing small rainbows.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the hard salt away until the glass comes loose",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the rust with hot oil and lifts the glass out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Broken lighthouse",
+    "Pawn shop"
+   ],
+   "after": "The brass frame stands there empty, without any glass."
+  },
+  {
+   "name": "Cart of stolen clocks",
+   "concept": "A handcart piled high with ticking clocks, cuckoo clocks, table clocks and a tall grandfather clock.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the great clockmakers and picks out the good ones",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "packs each clock in wool so that nobody hears it tick",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Pawn shop",
+    "Flooded market hall"
+   ],
+   "after": "The cart is empty except for one broken cuckoo clock with its bird hanging out.",
+   "classic": "clocks"
+  },
+  {
+   "name": "Stolen paintings",
+   "concept": "A stack of paintings in golden frames leaning on an easel, a proud duchess in front.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "sees that only the duchess is real and takes her out of her frame",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "cuts the duchess out of her frame and rolls her up, as art thieves do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Church without a roof",
+    "Brandy cellar"
+   ],
+   "after": "The golden frame in front is empty, and the other pictures still lean behind it.",
+   "classic": "stolen paintings"
+  },
+  {
+   "name": "Fish on a grill",
+   "concept": "Six fat fish over glowing coals, on a grill made from an old window grate on four stones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "turns them with lemon and salt and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "seasons them with healing sea herbs and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dry harbour",
+    "Flooded market hall"
+   ],
+   "after": "Only fish bones are left on the grill, over cold grey coals."
+  },
+  {
+   "name": "Rack of fishing nets",
+   "concept": "A wooden drying rack hung with strong brown fishing nets, round lead weights along their edges.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "shows everyone how to catch a man with a net",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "teaches everyone to throw a net from ten steps away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Dry harbour",
+    "Broken lighthouse"
+   ],
+   "after": "The rack is bare, with one lead weight lying under it."
+  },
+  {
+   "name": "Shaking brandy still",
+   "concept": "A round copper still on a hot fire, shaking and glowing red, with steam shooting out of every seam.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "puts out the fire and lets the steam off in the right order",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools it down with a frost spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Brandy cellar",
+    "Row of cellars"
+   ],
+   "after": "The still stands quiet and dull brown over a dead fire, without any steam."
+  },
+  {
+   "name": "Barking guard dog",
+   "concept": "A huge black dog barking with all its might in front of a kennel made from half a rowing boat.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "gives it the right hand signs for quiet and lie down",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "growls back at it until it gives up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Sailcloth street",
+    "Broken town arch"
+   ],
+   "after": "It lies in front of its kennel with its mouth shut and its head on its paws."
+  },
+  {
+   "name": "Cupboard with a fist",
+   "concept": "A tall cupboard with its doors flung open, a big wooden fist on an iron spring shooting out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops through the iron spring",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "unscrews the spring from the side",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Half a house",
+    "Brandy cellar"
+   ],
+   "after": "The wooden fist lies on the ground in front of the open, empty cupboard."
+  },
+  {
+   "name": "Boat across the street",
+   "concept": "A big old fishing boat that a storm has thrown ashore, lying on its side and blocking the whole way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops a way through the hull with an axe",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "breaks through the rotten hull with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Sailcloth street",
+    "Broken town arch",
+    "Dry harbour"
+   ],
+   "after": "There is a hole as big as a door right through the hull of the boat."
+  }
+ ]
+}

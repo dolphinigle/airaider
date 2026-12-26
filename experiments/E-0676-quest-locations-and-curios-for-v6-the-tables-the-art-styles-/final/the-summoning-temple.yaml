@@ -1,0 +1,187 @@
+location: The summoning temple
+enemy: Demons
+land: Sanctum
+rooms:
+- name: Burnt temple front
+  concept: A great temple black with soot, its columns cracked and purple light glowing in its open doors.
+  ground: Sooty stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted court
+  concept: A square temple court with magic circles of every size painted all over its walls, the purple paint still dripping.
+  ground: Pale stone paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Purple grass garden
+  concept: A walled temple garden of burnt black trees, where the grass has turned bright purple.
+  ground: Short purple grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black candle hall
+  concept: A long hall with wide steps along its walls, covered with thousands of burning black candles.
+  ground: Wax-spotted marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Broken side chapel
+  concept: A small white chapel with half its roof gone and a melted window of coloured glass.
+  ground: Cracked white tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Robing room
+  concept: A narrow room with tall cupboards of purple robes and a row of horned masks on wooden heads.
+  ground: Worn purple carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Warlocks' workroom
+  concept: A crowded workroom with shelves of jars, bones and bottles, and chalk drawings all over its walls.
+  ground: Stained wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Burnt scroll room
+  concept: A high narrow room whose walls are full of round holes for scrolls, half of them burnt.
+  ground: Ash-grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Warlocks' bedroom
+  concept: A long bedroom where every bed stands in its own painted magic circle, with candles around it.
+  ground: Swept floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Summoning circle
+  concept: A round dark room with a great magic circle glowing on a raised stone disc at its back.
+  ground: Black stone tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: summoning circle
+- name: Portal chamber
+  concept: A tall chamber with a round stone gate as high as a house, filled with swirling purple light.
+  ground: Polished dark stone
+  cover: indoors
+  holds: [fight, boss]
+  classic: portal chamber
+- name: Purple hole
+  concept: The great main hall of the temple, with a wide glowing purple hole torn in its floor and broken columns floating above it.
+  ground: Cracked marble slabs
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Wax mound with coins
+  concept: A mound of melted black candle wax, as high as a person, with gold coins stuck all over it.
+  kind: thing
+  skills:
+  - [Crafting, digs the coins out with a small knife, Work]
+  - [Smithing, loosens the coins with a hot iron, Work]
+  holds: [gold]
+  rooms: [Black candle hall, Broken side chapel]
+  after: The black wax is full of small round dents, without a single coin.
+- name: Imp on a box
+  concept: A fat little imp with folded arms, sitting on a small locked box and guarding it.
+  kind: person
+  skills:
+  - [Athletics, "shows it a headstand, and it has to try one too", Work]
+  - [Roguery, bets that it cannot stand on its head, Talk]
+  holds: [loot box]
+  rooms: ["Warlocks' workroom", Summoning circle]
+  after: The imp stands on its head and grins with pride, and the box is gone.
+- name: Three-armed warlock
+  concept: An elf man in a purple robe, quarrelling with the red clawed third arm that grows from his shoulder and pulls his ear.
+  kind: person
+  skills:
+  - [Negotiation, settles the quarrel between him and the arm, Talk]
+  - [Spirit, "drives the evil out of the arm, so that it obeys him", Attack]
+  - [Leadership, drills the arm like a new recruit until it obeys him, Talk]
+  holds: [recruit]
+  rooms: ["Warlocks' bedroom", Purple grass garden]
+  after: He smiles with relief and shakes hands with his own red arm.
+  classic: warlock
+- name: Summoner with chalk
+  concept: A wolfkin man in a purple robe and a tall pointed hat, kneeling and drawing a magic circle around himself with chalk.
+  kind: person
+  skills:
+  - [Lore, "tells him that his circle is wrong, and grabs him while he checks it", Talk]
+  - [Roguery, creeps up behind him and pulls his hat down over his eyes, Walk]
+  holds: [captive]
+  rooms: [Summoning circle, Black candle hall]
+  after: He kneels in the smudged circle, his hands roped behind him and his tall hat pulled down to his sour mouth.
+- name: Hourglass of purple sand
+  concept: An hourglass as tall as a person in an iron frame, full of glowing purple sand.
+  kind: thing
+  skills:
+  - [Alchemy, drains the sand into a jar through a thin pipe, Work]
+  - [Mining, chips a small hole into the glass and lets the sand run into a jar, Work]
+  holds: [material]
+  rooms: ["Warlocks' workroom", Burnt scroll room]
+  after: Both halves of the hourglass are empty and dark.
+- name: Rail of purple robes
+  concept: A long wooden clothes rail with a dozen purple silk robes on it, each with a demon's sign on the back.
+  kind: thing
+  skills:
+  - [Tailoring, "picks the signs off, so that it is good plain silk", Work]
+  - [Nature, packs the silk robes up with lavender against moths, Work]
+  holds: [goods]
+  rooms: [Robing room, "Warlocks' bedroom"]
+  after: Only empty wooden hangers are left on the rail.
+- name: Burning golden book
+  concept: A thick book with golden covers on a stone reading stand, wrapped in purple flames that do not burn it.
+  kind: thing
+  skills:
+  - [Magic, puts the purple flames out with a counter spell, Attack]
+  - [Survival, smothers the flames with a wet blanket, Work]
+  holds: [valuable item]
+  rooms: [Burnt scroll room, Robing room]
+  after: The stone reading stand is empty, and the flames are gone.
+- name: White angel statue
+  concept: A white marble angel with one broken wing, holding out a bowl of softly glowing water.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and everyone drinks from the bowl", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the water and binds them", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Broken side chapel, Painted court]
+  after: The angel's bowl is empty, and the glow is gone.
+- name: Half-painted magic circle
+  concept: A tall stone slab with a half-finished magic circle on it, pots of paint and brushes at its foot.
+  kind: thing
+  skills:
+  - [Artistry, "paints a sun into the middle, and every demon it calls arrives weak", Work]
+  - [Lore, "adds the sign of the sun, which makes every demon weak", Work]
+  holds: [next fight easier]
+  rooms: [Burnt temple front, Burnt scroll room, Painted court]
+  after: A big yellow sun is painted in the middle of the circle.
+- name: Lightning ball
+  concept: A purple glass ball on an iron pillar, shooting small bolts of lightning in all directions.
+  kind: thing
+  skills:
+  - [Smithing, leads the lightning into the ground with an iron chain until the ball is empty, Work]
+  - [Magic, draws all the lightning out with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Warlocks' workroom", Burnt temple front, Robing room]
+  after: The glass ball is dark and quiet.
+- name: Half-summoned demon
+  concept: A horned demon stuck up to his belly in a low stone ring full of purple light, pulling himself out.
+  kind: person
+  skills:
+  - [Melee, knocks him back down with one blow, Attack]
+  - [Athletics, pushes him back down by his horns, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Purple grass garden, Summoning circle, Painted court]
+  after: The low stone ring is empty and dark.
+- name: Dancing dagger
+  concept: A curved dagger dancing in the air above a small wooden altar, its point turning towards everybody who comes near.
+  kind: thing
+  skills:
+  - [Melee, "strikes it down, and it sticks fast in the wood", Attack]
+  - [Ranged, "hits it with a shot, and it drops and sticks fast in the wood", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Black candle hall, Broken side chapel]
+  after: The dagger sticks in the top of the altar up to its handle.
+- name: Magic barrier
+  concept: A shimmering wall of purple light between two carved stone posts, blocking the way.
+  kind: thing
+  skills:
+  - [Magic, breaks the barrier with a counter spell, Attack]
+  - [Mining, knocks the glowing signs off the posts with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Burnt temple front, Painted court, Purple grass garden]
+  after: The two stone posts stand alone, with nothing between them.
+  classic: magic barrier

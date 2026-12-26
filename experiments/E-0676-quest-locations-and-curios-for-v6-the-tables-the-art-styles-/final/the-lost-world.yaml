@@ -1,0 +1,188 @@
+location: The lost world
+enemy: Beasts
+land: Otherworld
+rooms:
+- name: Valley ledge
+  concept: A broad ledge above a hot green valley, with giant ferns down below and three smoking volcanoes behind.
+  ground: Warm flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant fern forest
+  concept: A forest of ferns as high as houses, with thick scaly trunks, their leaves closing overhead like a green roof.
+  ground: Soft damp earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Steaming pools
+  concept: A white slope of round hot pools, one above another, blue, green and orange, with steam rising from them.
+  ground: Pale smooth stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant footprints
+  concept: A wide mud plain with a line of three-toed footprints across it, each as big as a pond.
+  ground: A dry mud bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tar pits
+  concept: Black, shining pits of bubbling tar, with the ribs and tusks of huge beasts sticking out of them.
+  ground: Hard dark earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fossil cave
+  concept: A pale cave with giant shells, fish and the bones of long-necked beasts set in its stone wall.
+  ground: Chalky white stone
+  cover: indoors
+  holds: [fight, curio]
+  classic: fossil cave
+- name: Crashed balloon camp
+  concept: A jungle camp under a huge red and white balloon that hangs torn in the trees like a tent.
+  ground: Trampled leaves
+  cover: half covered
+  holds: [fight, curio]
+- name: Black lava field
+  concept: A field of black, twisted lava with glowing red cracks in it and a slow stream of fire further back.
+  ground: Flat cooled lava
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant flower meadow
+  concept: A meadow of red and violet flowers as high as houses, with broad leaves like roofs under them.
+  ground: Thick green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow giant log
+  concept: The inside of a fallen giant tree, round and long like a tunnel, with light falling through holes in its bark.
+  ground: Flat rotten wood
+  cover: indoors
+  holds: [fight, curio]
+- name: King lizard's clearing
+  concept: A clearing of trampled ferns and snapped trees, with a heap of giant skulls in front of a cliff.
+  ground: Hard trampled mud
+  cover: outdoors
+  holds: [fight, boss]
+- name: Volcano crater
+  concept: The inside of a huge volcano crater, with a lake of glowing lava behind and black cliffs all around.
+  ground: Black volcanic rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Crashed balloon basket
+  concept: A big wicker balloon basket, tied up in torn striped cloth and ropes, with a sack of gold coins inside.
+  kind: thing
+  skills:
+  - [Tailoring, cuts away the tangled cloth and lifts the sack out, Work]
+  - [Crafting, undoes all the ropes and lifts the sack out, Work]
+  holds: [gold]
+  rooms: [Crashed balloon camp, Giant fern forest]
+  after: The basket stands there empty, with the cloth and ropes folded over its edge.
+- name: Box in tar
+  concept: A shining black lump of hard tar as high as a person's waist, with half a small iron box sticking out.
+  kind: thing
+  skills:
+  - [Alchemy, softens the tar with strong spirits and pulls the box out, Work]
+  - [Magic, freezes the tar until it cracks and lets go of the box, Attack]
+  holds: [loot box]
+  rooms: [Tar pits, Black lava field]
+  after: There is a square hole in the lump of tar, and the box is gone.
+- name: Woman up a tree
+  concept: A catfolk woman in explorer's clothes, clinging to the top of a short palm trunk and not daring to climb down.
+  kind: person
+  skills:
+  - [Athletics, climbs up and carries her down, Work]
+  - [Leadership, talks her down step by step, Talk]
+  - [Negotiation, "promises never to tell anybody, and she dares to climb down", Talk]
+  holds: [recruit]
+  rooms: [Giant fern forest, Crashed balloon camp]
+  after: She leans against the foot of the palm trunk with a sheepish grin, her bag over her shoulder.
+  classic: person up a tree
+- name: Lizard worshipper
+  concept: A dragonkin man in a crown of feathers and a green robe, kneeling before a small clay lizard with his hands raised.
+  kind: person
+  skills:
+  - [Nature, makes vines grow up around him while he prays, Attack]
+  - [Artistry, speaks in the voice of the great lizard and orders him to hold still, Work]
+  holds: [captive]
+  rooms: [Fossil cave, Valley ledge]
+  after: He kneels there with bound wrists, wrapped in green vines up to his chin, his crown crooked.
+  classic: wrapped in vines
+- name: Giant tooth
+  concept: A curved white tooth as tall as a person, standing upright, stuck in a giant gnawed bone.
+  kind: thing
+  skills:
+  - [Mining, chips the bone away around the tooth, Work]
+  - [Smithing, pulls the tooth out with a pair of great tongs, Work]
+  holds: [material]
+  rooms: [Giant footprints, Tar pits]
+  after: The giant gnawed bone lies there with a deep hole in it.
+  classic: giant tooth
+- name: Giant bananas
+  concept: A broken banana tree as high as a person, with a bunch of bananas on it, each as long as an arm.
+  kind: thing
+  skills:
+  - [Melee, chops the whole bunch off with one stroke, Attack]
+  - [Ranged, "shoots through the stalk, and the bunch falls down", Attack]
+  holds: [goods]
+  rooms: [Giant fern forest, Giant flower meadow]
+  after: The broken tree has only a bare stalk left.
+- name: Dragonfly in amber
+  concept: A lump of golden amber as high as a person's waist, with a giant blue dragonfly inside, on top of a grey rock.
+  kind: thing
+  skills:
+  - [Crafting, saws the amber off the rock and wraps it in cloth, Work]
+  - [Lore, finds the old crack under it and lifts it off in one piece, Work]
+  holds: [valuable item]
+  rooms: [Fossil cave, Hollow giant log]
+  after: Only the grey rock is left, with a thin golden ring on its top.
+  classic: amber with something inside
+- name: Giant aloe plant
+  concept: A plant with thick green leaves as long as a person, cool clear jelly dripping from a broken one.
+  kind: thing
+  skills:
+  - [Doctor, "spreads the cool jelly on everyone's burns and wounds", "Work, then all Rest"]
+  - [Alchemy, stirs the jelly into a healing ointment for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Giant flower meadow, Steaming pools]
+  after: Only the short stumps of the leaves are left.
+- name: Pile of horn plates
+  concept: A pile of thick horn plates from the back of a giant lizard, each as big as a shield.
+  kind: thing
+  skills:
+  - [Smithing, rivets a handle on each and makes a shield for everyone, Work]
+  - [Tailoring, sews straps on them and makes a shield for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Black lava field, Crashed balloon camp]
+  after: Only one small broken plate is left.
+- name: Small geyser
+  concept: A cone of yellow stone as high as a person's chest, shaking and hissing with steam, about to burst.
+  kind: thing
+  skills:
+  - [Mining, "knocks a small hole in its foot, so that the steam comes out slowly", Work]
+  - [Magic, cools the water inside with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Steaming pools, Black lava field]
+  after: The cone stands still, and only a thin thread of steam comes out of it.
+- name: Giant leg of meat
+  concept: A giant raw leg of meat on a flat rock, with fresh bites in it and a smell that calls every hunter.
+  kind: thing
+  skills:
+  - [Cooking, "cuts it up, salts it and packs it away", Work]
+  - [Survival, wraps it in wet leaves and buries it deep, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Giant footprints, Valley ledge]
+  after: The flat rock is bare and clean.
+- name: Club-tailed dinosaur
+  concept: A dinosaur covered with thick bony plates, as high as a person, swinging its tail like a hammer.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches it between its plates, where it cannot reach", Work]
+  - [Crafting, builds a long scratching stick and scratches its back, Work]
+  holds: ["danger: one injury"]
+  rooms: [Giant flower meadow, Hollow giant log, Giant footprints]
+  after: It lies on its belly with its eyes closed and its tail flat on the ground.
+- name: Closed dinosaur skull
+  concept: The skull of a giant dinosaur, twice as high as a person, lying across the way with its jaws shut tight.
+  kind: thing
+  skills:
+  - [Athletics, pushes the jaws apart and props them up with a log, Work]
+  - [Spirit, "asks the dead giant to let them through, and props its jaws open", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Valley ledge, Tar pits, Fossil cave]
+  after: The jaws stand wide open, propped up with a log, and the way leads straight through.

@@ -1,0 +1,186 @@
+location: The turret fort
+enemy: Constructs
+land: Stronghold
+rooms:
+- name: Field of craters
+  concept: A brown field full of round craters, burnt tree stumps and smashed wagons, with a low iron fort on the horizon.
+  ground: Dry torn-up earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Spiked ditch
+  concept: A deep ditch full of long iron stakes, with the sloping grey iron wall of the fort rising behind it.
+  ground: A flat bank of clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Iron fort gate
+  concept: A squat iron gate between two round turrets, each with three cannons sticking out like the spines of a hedgehog.
+  ground: Black iron plates
+  cover: outdoors
+  holds: [fight, curio]
+- name: Target yard
+  concept: A square yard with a long row of painted wooden soldiers, all full of holes, in front of a sandbag wall.
+  ground: Beaten sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Iron wall top
+  concept: The broad top of the fort wall, with a row of iron domes, short chimneys and red flags, and a wide empty plain behind.
+  ground: Riveted grey iron
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cannon gallery
+  concept: A long curved gallery with a row of black cannons on rails, each looking out through its own bright slit in the wall.
+  ground: Oiled iron plates
+  cover: indoors
+  holds: [fight, curio]
+- name: Cannonball store
+  concept: A low vault with black cannonballs stacked up to its roof, and a slanted chute where more of them wait to roll.
+  ground: Dented stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Powder cellar
+  concept: A cool dark cellar of powder barrels behind copper rails, lit only by small lamps behind thick glass.
+  ground: Swept wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of empty armour
+  concept: A long, cold hall with two rows of polished suits of armour on stands, one above the other, all facing the middle.
+  ground: Polished steel tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Unused barracks
+  concept: A grey room with two rows of iron beds, perfectly made and covered with thick dust, for soldiers who never came.
+  ground: Dusty grey boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant cannon dome
+  concept: A round steel dome with one gigantic cannon, as long as a ship, pointing out through a slit of bright sky.
+  ground: A round steel platform
+  cover: indoors
+  holds: [fight, boss]
+- name: Fort command room
+  concept: A dark round room with an empty iron throne before a wall of brass speaking tubes, red lamps and small glass windows.
+  ground: Black rubber mats
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Cannon full of gold
+  concept: An old bronze cannon on two wheels, stuffed so full of gold coins that they stick out of its mouth.
+  kind: thing
+  skills:
+  - [Athletics, "lifts its back end until all the coins slide out", Work]
+  - [Alchemy, "fires it with one tiny pinch of powder, and it rains gold", Work]
+  holds: [gold]
+  rooms: [Cannon gallery, Target yard]
+  after: The mouth of the cannon is black and empty, and one last coin lies below it.
+- name: Pile of cannonballs
+  concept: A neat pile of black cannonballs as high as a person's chest, with a small locked box stuck deep in its middle.
+  kind: thing
+  skills:
+  - [Mining, "takes the balls away in the right order, as with loose rock", Work]
+  - [Magic, "lifts the upper balls with a spell and lets the box slide out", Attack]
+  holds: [loot box]
+  rooms: [Cannonball store, Iron wall top]
+  after: The pile has a deep hole in its middle, and the box is gone.
+- name: Knight behind a shield
+  concept: An elf woman in battered armour, crouching behind a big round shield full of dents and holes, her eyes shut tight.
+  kind: person
+  skills:
+  - [Leadership, "tells her that she does not have to face the cannons alone any more", Talk]
+  - [Artistry, "sings a bold marching song until she joins in", Work]
+  holds: [recruit]
+  rooms: [Field of craters, Spiked ditch]
+  after: She stands tall with a fearless laugh, the battered shield on her arm and her sword raised.
+- name: Vain fort commander
+  concept: A proud dragonkin woman in a splendid suit of plate armour, sitting on a stool and admiring herself in a hand mirror.
+  kind: person
+  skills:
+  - [Negotiation, "praises her armour, and asks to see how all of it locks", Talk]
+  - [Intimidation, "roars at her to lock herself up in her own armour", Angry]
+  holds: [captive]
+  rooms: [Hall of empty armour, Unused barracks]
+  after: She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious.
+  classic: stuck in a suit of armour
+- name: Jar of lightning
+  concept: A glass jar as high as a person with a copper lid, full of flickering blue lightning.
+  kind: thing
+  skills:
+  - [Nature, "calls the lightning down into a copper bottle, as if out of a storm cloud", Attack]
+  - [Magic, "draws the lightning into a small flask with a spell", Attack]
+  holds: [material]
+  rooms: [Cannon gallery, Hall of empty armour]
+  after: The big jar is dark and clear, with nothing in it.
+- name: Uniform sewing machine
+  concept: An iron sewing machine as big as a table with four thin arms, a high pile of new blue coats on it.
+  kind: thing
+  skills:
+  - [Tailoring, "sews the last buttons on and folds the coats", Work]
+  - [Crafting, "frees its jammed needle and lets it finish the coats", Work]
+  holds: [goods]
+  rooms: [Unused barracks, Hall of empty armour]
+  after: Its four arms stand still over a bare table.
+- name: Old war horse
+  concept: A grey war horse in battered armour, a silver mask with a ruby on its face, its ears back and its teeth bared.
+  kind: animal
+  skills:
+  - [Animal Handling, "talks to it softly and slips the mask off", Talk]
+  - [Doctor, "takes the mask off and puts ointment on the sore skin under it", Work]
+  holds: [valuable item]
+  rooms: [Field of craters, Target yard]
+  after: It stands calmly with a bare face and soft eyes, its ears pricked up.
+- name: Soldiers' medicine chest
+  concept: A white wooden chest on four legs, its lid open, full of bandages, splints and jars of ointment.
+  kind: thing
+  skills:
+  - [Doctor, "cleans, stitches and bandages everyone's wounds", "Work, then all Rest"]
+  - [Survival, "splints and bandages everyone, as soldiers do in the field", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Unused barracks, Target yard]
+  after: The chest is empty except for one short end of bandage hanging over its edge.
+- name: Box of bombs
+  concept: An open wooden box full of straw and round black bombs as big as apples, each with a short fuse.
+  kind: thing
+  skills:
+  - [Alchemy, "fills them with fresh powder and gives three to everyone", Work]
+  - [Roguery, "cuts the fuses short for quick throwing and gives three to everyone", Work]
+  holds: [next fight easier]
+  rooms: [Powder cellar, Cannonball store]
+  after: There is nothing but straw left in the box.
+  classic: box of bombs
+- name: Turning cannon
+  concept: A short cannon on an iron stand that turns by itself, its barrel swinging around and its fuse already burning.
+  kind: thing
+  skills:
+  - [Smithing, "knocks the bolt out of its stand, and the barrel drops", Work]
+  - [Melee, "beats the barrel down with a great hammer", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Iron wall top, Iron fort gate]
+  after: The barrel hangs straight down with its mouth to the ground, and its fuse has gone out.
+- name: Armour with alarm bell
+  concept: An empty suit of armour with red light in its helmet, holding the rope of a big alarm bell in a wooden frame.
+  kind: thing
+  skills:
+  - [Spirit, "drives the spirit out of the armour with holy light", Attack]
+  - [Melee, "knocks the armour to pieces before it can ring", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Iron fort gate, Iron wall top]
+  after: The armour lies in a heap of loose pieces under the silent bell.
+  classic: alarm bell
+- name: Giant crossbow
+  concept: A crossbow as big as a cart on a wooden stand, loaded with a bolt like a spear, a thin tripwire on its trigger.
+  kind: thing
+  skills:
+  - [Tailoring, "snips the thick bowstring with big scissors, and the bolt drops out", Work]
+  - [Ranged, "cuts the bowstring with one well-aimed shot, and the bolt drops out", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Target yard, Powder cellar]
+  after: Its cut string hangs down on both sides, and the long bolt lies on the ground in front of it.
+  classic: giant crossbow
+- name: Spiked turnstile
+  concept: An iron turnstile twice as high as a person between two posts, its many spiked arms closing the whole way.
+  kind: thing
+  skills:
+  - [Cooking, "greases its rusty joints with lard until the arms fold back", Work]
+  - [Lore, "knows how such forts are built, and finds the bolt that folds the arms back", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Iron fort gate, Spiked ditch, Powder cellar]
+  after: All the spiked arms are folded up against one post, and the way beside them is free.

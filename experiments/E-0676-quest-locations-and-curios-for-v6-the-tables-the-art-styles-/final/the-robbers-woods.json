@@ -1,0 +1,459 @@
+{
+ "location": "The robbers' woods",
+ "enemy": "Bandits",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Muddy cart road",
+   "concept": "A muddy cart road with deep wheel ruts, bending away between huge old oaks.",
+   "ground": "Trampled mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Robbed coach",
+   "concept": "A bend in the forest road where a fine blue coach lies on its side in the ferns, its trunks broken open.",
+   "ground": "Mud and trodden ferns",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ambush gully",
+   "concept": "A narrow gully between steep walls of earth and roots, with fallen trunks lying across it high above.",
+   "ground": "Flat leafy earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forest stream",
+   "concept": "A clear stream running between ferns and mossy stones, with one huge fallen oak as a bridge further back.",
+   "ground": "A flat mossy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shooting glade",
+   "concept": "A long sunny clearing with a row of round straw targets, all of them full of arrows.",
+   "ground": "Short trodden grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow oak",
+   "concept": "One enormous hollow oak, as wide as a house, with a doorway in its trunk and small lit windows above.",
+   "ground": "Bare earth and acorns",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tree houses",
+   "concept": "A group of wooden huts high up in the oaks, joined by rope bridges, with long ladders down to the ground.",
+   "ground": "Packed forest earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tree houses"
+  },
+  {
+   "name": "Treetop platform",
+   "concept": "A broad wooden platform high in the crowns of the oaks, with thick branches and swaying rope bridges behind it.",
+   "ground": "Wide rough planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Robbers' camp",
+   "concept": "A round clearing with patched tents, log benches and a big fire pit, stolen flags hanging from the trees.",
+   "ground": "Bare trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Root cellar",
+   "concept": "A low earth cellar under a giant oak, its thick roots holding up the roof, stolen barrels and furniture along the walls.",
+   "ground": "Packed brown earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lantern oak",
+   "concept": "An ancient oak with hundreds of stolen lanterns in its branches, above a long feast table and a throne cut from a stump.",
+   "ground": "Swept forest earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Robber chief's tree hall",
+   "concept": "A round wooden hall built around the trunk of a living oak, with stolen chandeliers, carpets and tall golden mirrors.",
+   "ground": "Broad polished floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Treasure chest",
+   "concept": "A big iron-bound treasure chest with a heavy lock, its lid so full that gold coins shine through the gap.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the heavy lock with two bent wires",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the lock off with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Robbed coach",
+    "Root cellar"
+   ],
+   "after": "The lid stands wide open, and the chest is empty.",
+   "classic": "treasure chest"
+  },
+  {
+   "name": "Box in a birdhouse",
+   "concept": "A big wooden birdhouse on a tall pole, with the corner of a small iron box sticking out of its round hole.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "climbs a ladder and unscrews the little roof",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "climbs up the pole and tears the little roof off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Hollow oak",
+    "Forest stream"
+   ],
+   "after": "The birdhouse has no roof any more, and the box is gone from it."
+  },
+  {
+   "name": "Noble outlaw",
+   "concept": "A handsome elf man in a nobleman's torn green jacket, sitting alone on a log with a longbow across his knees.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that the company needs an honest archer",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings him the song that the poor sing about him",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Forest stream",
+    "Shooting glade"
+   ],
+   "after": "He stands at the log with a bright smile, his hand on his heart and the bow over his shoulder.",
+   "classic": "noble outlaw with a bow"
+  },
+  {
+   "name": "Poacher",
+   "concept": "A sly man in a hat of rabbit fur, sitting on the bench of the robbers' wooden stocks and tying stolen pheasants together.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks him to show how the stocks work, and shuts them",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he puts his own feet into the stocks",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Robbers' camp",
+    "Hollow oak"
+   ],
+   "after": "He sits on the bench with a sour face, his ankles and wrists locked in the stocks, the pheasants beside him.",
+   "classic": "poacher; stocks"
+  },
+  {
+   "name": "Screaming mandrake",
+   "concept": "A fat root with an angry screaming face, sticking halfway out of a mound of earth, with green leaves for hair.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "loosens the earth and strokes its leaves until it comes out quietly",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "stops everyone's ears with wax and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Forest stream",
+    "Ambush gully"
+   ],
+   "after": "There is only an empty hole in the mound, with a few green leaves beside it."
+  },
+  {
+   "name": "Meat smoker",
+   "concept": "A tall wooden rack of hams, sausages and trout, hanging in the smoke of a small smouldering fire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes what is ready and packs it in cloth",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps the smoked meat in leaves so that it keeps",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Robbers' camp",
+    "Tree houses"
+   ],
+   "after": "The rack is bare, and the fire under it has gone out."
+  },
+  {
+   "name": "Straw king",
+   "concept": "A straw dummy of the king on a post, full of arrows, with a real golden crown sewn to its head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the crown off its head",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "undoes the stitches that hold the crown",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Shooting glade",
+    "Robbers' camp"
+   ],
+   "after": "The straw king stands there without his crown, a few straws sticking up from his bare head."
+  },
+  {
+   "name": "Blackberry bush",
+   "concept": "A round bush as high as a person, heavy with fat ripe blackberries.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the berries and healing leaves for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "cooks the berries into hot sweet porridge for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Muddy cart road",
+    "Ambush gully"
+   ],
+   "after": "The bush has only its green leaves left, without a single berry."
+  },
+  {
+   "name": "Barrel of arrows",
+   "concept": "An open barrel packed full of long arrows with goose feathers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "picks out the straight ones and fills everyone's quiver",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "gives the arrows new steel points and shares them out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Treetop platform",
+    "Shooting glade",
+    "Root cellar"
+   ],
+   "after": "The barrel is empty except for two broken arrows."
+  },
+  {
+   "name": "Swinging log trap",
+   "concept": "A heavy log full of iron spikes, pulled back high in a tall wooden frame and held by one thin rope.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "sets the trap off from the side with a long stick",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts the log down with one stroke from the side",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Ambush gully",
+    "Muddy cart road"
+   ],
+   "after": "The log lies on the ground under its frame, with the torn ropes on top of it."
+  },
+  {
+   "name": "Bells on a string",
+   "concept": "A thin string stretched between two posts at knee height, hung with dozens of small bells and tin cups.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "stuffs every bell with wool and snips the string",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "holds the bells still and cuts them down one by one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tree houses",
+    "Treetop platform"
+   ],
+   "after": "The two posts stand alone, and the bells lie in a silent heap between them."
+  },
+  {
+   "name": "Dancing bear",
+   "concept": "A big brown bear with a small red hat and a tight collar, chained to a post and growling with its claws raised.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "plays a merry tune until it starts to dance",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "loosens its tight collar with slow and careful hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Tree houses",
+    "Hollow oak"
+   ],
+   "after": "It sits beside its post with a friendly face and claps its paws together."
+  },
+  {
+   "name": "Wall of sharp stakes",
+   "concept": "A high wall of logs with sharpened ends, all pointing outwards, set into the ground right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the logs out of the ground with a pickaxe",
+     "Work"
+    ],
+    [
+     "Magic",
+     "throws the logs aside with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Muddy cart road",
+    "Robbed coach"
+   ],
+   "after": "The logs lie in two heaps, with a wide clear path between them."
+  }
+ ]
+}

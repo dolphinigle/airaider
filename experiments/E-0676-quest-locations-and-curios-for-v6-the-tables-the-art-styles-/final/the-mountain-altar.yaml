@@ -1,0 +1,185 @@
+location: The mountain altar
+enemy: Cultists
+land: Mountains
+rooms:
+- name: Cliff path
+  concept: A broad path cut into a steep cliff, with red flags on poles along its edge and a deep valley beyond.
+  ground: Flat hewn rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Pilgrims' shelter"
+  concept: A shallow cave under an overhanging rock, with rough benches, rows of worn boots and a heap of walking sticks.
+  ground: Dry trampled earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Mountain gate
+  concept: "A snowy cliff with a huge doorway cut into it, between two stone rams' heads as big as houses."
+  ground: Swept snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Candle hall
+  concept: A long straight hall cut into the mountain, its walls full of small niches with a burning candle in each.
+  ground: Polished dark stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Endless stairs
+  concept: A steep straight staircase cut up through the rock, with a candle at both ends of every step.
+  ground: A flat stone landing
+  cover: indoors
+  holds: [fight, curio]
+- name: Sleeping niches
+  concept: A long cave wall with three rows of sleeping niches cut into it, each with a red curtain.
+  ground: Worn grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Meltwater cave
+  concept: A round cave where melting snow falls through a hole in the roof into a clear blue basin.
+  ground: Damp flat rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Unfinished giant
+  concept: A high cave with a giant stone god, only half carved out of the rock, with ladders and ropes around him.
+  ground: Rock under stone dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Rock windows
+  concept: A wide hall with a row of tall arches cut through the mountainside, open to the snowy peaks outside.
+  ground: Smooth pale stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Rope bridge gorge
+  concept: A deep gorge between two bare peaks, with a long rope bridge crossing it further back.
+  ground: A broad snowy ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of the horned god
+  concept: An enormous cave with a seated stone god with horns, a great fire burning in each of his open hands.
+  ground: Black polished stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Altar on the peak
+  concept: A bare, flat mountain top with wide steps up to a great stone altar, and four tall fire bowls around it.
+  ground: Bare flat rock
+  cover: outdoors
+  holds: [fight, boss]
+  classic: altar room
+curios:
+- name: Gold on a pillar
+  concept: A stone pillar twice as high as a person, with a bowl full of gold coins on its top.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and empties the bowl, Work]
+  - [Ranged, shoots at the bowl until it tips over and the coins rain down, Attack]
+  holds: [gold]
+  rooms: [Candle hall, Rope bridge gorge]
+  after: The bowl on top of the pillar is tipped over and empty.
+- name: Eagle on a box
+  concept: A big brown eagle sitting on a nest of branches, with a small iron box under it like an egg.
+  kind: animal
+  skills:
+  - [Animal Handling, lifts it up gently and takes the box out, Work]
+  - [Nature, "calls like another eagle, so that it stands up and looks around", Work]
+  holds: [loot box]
+  rooms: [Cliff path, Rock windows]
+  after: It sits on its nest with a puzzled look, and the box is gone.
+- name: Woman on an altar
+  concept: A big orc woman tied with ropes to a small stone altar, looking bored, her feet hanging over its end.
+  kind: person
+  skills:
+  - [Survival, cuts the ropes with a hunting knife, Work]
+  - [Melee, cuts the ropes with one clean blow, Attack]
+  holds: [recruit]
+  rooms: [Candle hall, Unfinished giant]
+  after: She sits on the altar and stretches her strong arms with a grin, the cut ropes around her.
+  classic: person tied to an altar
+- name: Cult champion
+  concept: A huge bare-chested dragonkin man with seals of red wax on his skin, admiring his own muscles.
+  kind: person
+  skills:
+  - [Melee, beats him in a fair fist fight, Attack]
+  - [Negotiation, "bets that he cannot break iron shackles, and he puts them on to try", Talk]
+  holds: [captive]
+  rooms: [Mountain gate, Sleeping niches]
+  after: He sits on the ground and sulks, his wrists in iron shackles and a heavy iron ball chained to his ankle.
+- name: Red crystals
+  concept: "A grey rock as high as a person's chest, with long red crystals growing out of it."
+  kind: thing
+  skills:
+  - [Mining, breaks the crystals off with a pickaxe, Work]
+  - [Smithing, taps the crystals off whole with a small hammer, Work]
+  holds: [material]
+  rooms: [Meltwater cave, Unfinished giant]
+  after: Only the grey rock is left, with flat pale marks where the crystals were.
+- name: Supply sledge
+  concept: A wooden sledge loaded high with flour sacks, cheeses and smoked hams.
+  kind: thing
+  skills:
+  - [Crafting, "builds carrying frames, so that everyone can take a load", Work]
+  - [Cooking, picks out the best of the food and packs it, Work]
+  holds: [goods]
+  rooms: [Mountain gate, "Pilgrims' shelter"]
+  after: The sledge stands there empty.
+- name: Silver wind harp
+  concept: A silver harp on an iron stand, its strings playing by themselves in the wind.
+  kind: thing
+  skills:
+  - [Artistry, "loosens the strings one by one, so that none of them breaks on the way", Work]
+  - [Crafting, unscrews it from its stand, Work]
+  holds: [valuable item]
+  rooms: [Rope bridge gorge, Rock windows, Cliff path]
+  after: The iron stand is empty.
+- name: Jar of foot ointment
+  concept: A big clay jar of thick green ointment with a wooden spoon in it, beside a heap of worn-out boots.
+  kind: thing
+  skills:
+  - [Doctor, "rubs it on everyone's wounds and sore feet", "Work, then all Rest"]
+  - [Alchemy, warms it and stirs in healing oil for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Pilgrims' shelter", Sleeping niches]
+  after: The jar is scraped clean, with the spoon lying across its top.
+- name: Signal flag stand
+  concept: A tall wooden stand full of red and black flags, with which the guards talk from peak to peak.
+  kind: thing
+  skills:
+  - [Lore, knows the flag signals and tells the guards to go home, Work]
+  - [Ranged, signals to the guards that the enemy is on the next peak, Work]
+  holds: [next fight easier]
+  rooms: [Rock windows, Cliff path]
+  after: A single white flag flies from the stand, and the others lie on the ground.
+- name: Swarm of bats
+  concept: Hundreds of black bats with red eyes, covering a horned stone statue from top to bottom.
+  kind: animal
+  skills:
+  - [Animal Handling, lures them away with a jar of moths, Work]
+  - [Nature, drives them out with the smoke of burning herbs, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Endless stairs, Candle hall]
+  after: The horned statue stands there bare, without a single bat.
+- name: Alarm gong
+  concept: A bronze gong as tall as a person in a wooden frame, its heavy hammer swinging on a rope in the wind.
+  kind: thing
+  skills:
+  - [Tailoring, sews the hammer into a thick padded cover, Work]
+  - [Survival, wraps the hammer in fur and ties it up, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Cliff path, Mountain gate, Rope bridge gorge]
+  after: The hammer hangs still, wrapped into a thick soft bundle.
+  classic: alarm gong
+- name: Fire demon
+  concept: A small horned demon made of flames, sitting in an iron fire bowl and stretching out its claws.
+  kind: person
+  skills:
+  - [Magic, freezes it with an ice spell, Attack]
+  - [Spirit, sends it back to where it came from, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Sleeping niches, Unfinished giant, Candle hall]
+  after: The fire bowl holds only cold black coals and a thin thread of smoke.
+- name: Rockfall
+  concept: A high heap of fallen rocks with broken beams sticking out of it, blocking the way.
+  kind: thing
+  skills:
+  - [Mining, digs a way through with a pickaxe, Work]
+  - [Athletics, rolls the rocks in the middle aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Endless stairs, Meltwater cave, "Pilgrims' shelter"]
+  after: A clear path leads through the middle of the heap.

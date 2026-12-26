@@ -1,0 +1,463 @@
+{
+ "location": "The black iron keep",
+ "enemy": "Demons",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Spiked iron wall",
+   "concept": "The outer wall of a fortress, built of black iron plates and set with spikes as long as trees.",
+   "ground": "Scorched bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moat of spikes",
+   "concept": "A deep moat full of iron spikes, with a long chain bridge hanging across it further back.",
+   "ground": "A flat gravel bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forge yard",
+   "concept": "A wide yard around a forge as high as a house, with giant bellows and three smoking chimneys.",
+   "ground": "Black cinders",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cage yard",
+   "concept": "A narrow yard between high iron walls, with dozens of empty cages hanging on long chains.",
+   "ground": "Rusty iron plates",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "War beast stables",
+   "concept": "A long stable with iron stalls as big as barns, and huge spiked saddles hanging on the posts.",
+   "ground": "Straw on stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Demon barracks",
+   "concept": "A hall of iron beds stacked five high, giant ones at the bottom and tiny ones at the top.",
+   "ground": "Stained stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black armoury",
+   "concept": "A long dark hall with horned black armour in rows and racks of giant axes up to the ceiling.",
+   "ground": "Dark grey slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Officers' dining room",
+   "concept": "A dark red dining room with a long iron table, high-backed chairs and paintings of burning cities.",
+   "ground": "Dark red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Torturer's cellar",
+   "concept": "A dungeon with a rack, a spiked wheel and tongs on its wall, and one cosy corner with flowered curtains.",
+   "ground": "Worn dungeon stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iron battlements",
+   "concept": "The top of a high iron wall with spikes like teeth, and a wide view over burnt black land.",
+   "ground": "A studded iron walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "War hall",
+   "concept": "A dark hall with a map table as big as a ship and hundreds of captured flags hanging on chains.",
+   "ground": "Black slate",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great furnace",
+   "concept": "A round tower hall around a furnace shaped like a roaring demon's head, as high as the tower itself.",
+   "ground": "Warm iron floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Imp paymaster",
+   "concept": "An imp with thick glasses at a small iron desk, stacking up gold coins for the soldiers' pay.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "demands ten months of unpaid wages",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "collects the pay for the soldiers, like a real officer",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Demon barracks",
+    "Officers' dining room"
+   ],
+   "after": "The imp sits at the bare desk and scratches its head over a long list."
+  },
+  {
+   "name": "Spiked iron cupboard",
+   "concept": "An iron cupboard shaped like a demon, its door half open, a small box lying between the long spikes inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "reaches in between the spikes and draws the box out",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "blocks the door with a beam and hooks the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Torturer's cellar",
+    "Black armoury"
+   ],
+   "after": "The door of the cupboard stands wide open, and there is nothing between the spikes."
+  },
+  {
+   "name": "Gladiator in a cage",
+   "concept": "A huge orc in a gladiator's leather harness, squeezed into a round standing iron cage, much too small for him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock",
+     "Work"
+    ],
+    [
+     "Melee",
+     "strikes the lock off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Cage yard",
+    "Torturer's cellar"
+   ],
+   "after": "The cage door hangs open, and he stands in front of it, stretching his back with a happy grin.",
+   "classic": "prisoner in a cage"
+  },
+  {
+   "name": "Torturer off duty",
+   "concept": "A big man in a leather apron, his black hood pushed up, sitting in an armchair and knitting a pink sock.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "helps him wind his wool, around his own wrists",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at him to hold out his hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Torturer's cellar",
+    "Demon barracks"
+   ],
+   "after": "He sits in the armchair with a sour face, pink wool wound around his wrists, an iron ball chained to his foot.",
+   "classic": "torturer off duty; ball and chain"
+  },
+  {
+   "name": "Basket of blue coals",
+   "concept": "An iron basket on three legs, full of black coals that burn with bright blue flames.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "seals the burning coals in a clay jar",
+     "Work"
+    ],
+    [
+     "Survival",
+     "carries the coals off in a pot of ash, so that they never go out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Iron battlements",
+    "Forge yard"
+   ],
+   "after": "The iron basket is empty and cold."
+  },
+  {
+   "name": "Heap of captured armour",
+   "concept": "A high heap of dented helmets, breastplates and shields taken from the knights of many lands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers the dents out of the best pieces",
+     "Work"
+    ],
+    [
+     "Melee",
+     "tests the pieces with a sword and takes those that hold",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Forge yard",
+    "Moat of spikes",
+    "Black armoury"
+   ],
+   "after": "Only one squashed helmet is left."
+  },
+  {
+   "name": "Gold chess set",
+   "concept": "An iron chess table whose pieces of gold and ruby move all by themselves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "wins the game in three moves, and the pieces stand still",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "cheats until the ghostly player gives up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Officers' dining room",
+    "Black armoury"
+   ],
+   "after": "The iron chess table is bare, without a single piece."
+  },
+  {
+   "name": "Army surgeon's table",
+   "concept": "A folding table with clean bandages, needles, thread and far too many saws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "leaves the saws alone and binds everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "stitches everyone's cuts with small, neat stitches",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Demon barracks",
+    "War beast stables"
+   ],
+   "after": "Only the saws are left on the table."
+  },
+  {
+   "name": "Field forge",
+   "concept": "A small forge on wheels with glowing coals, an anvil and a grindstone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "sharpens everyone's weapons",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "grinds all blades sharp and tightens every handle",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "War beast stables",
+    "Spiked iron wall",
+    "Forge yard"
+   ],
+   "after": "The coals are grey and cold, and the hammer lies on the anvil.",
+   "classic": "field forge with an anvil"
+  },
+  {
+   "name": "Crossbow trap",
+   "concept": "An iron rack with twelve loaded crossbows and one thin wire stretched in front of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the wire from far away, and the bolts fly past everyone",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "snaps the wire from far away with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Black armoury",
+    "Iron battlements",
+    "Spiked iron wall"
+   ],
+   "after": "All twelve crossbows are empty, and the thin wire hangs down in two pieces."
+  },
+  {
+   "name": "Great war drum",
+   "concept": "A war drum as high as a person in an iron stand, its two bone sticks beating by themselves to wake the fortress.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "strikes a hole in the skin",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "jumps right through the skin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Iron battlements",
+    "Officers' dining room",
+    "Cage yard"
+   ],
+   "after": "The drum has a big ragged hole in its skin, and the bone sticks lie still."
+  },
+  {
+   "name": "Armoured war boar",
+   "concept": "A black boar as big as a cart, in spiked iron armour, scraping the ground with its hoof.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it behind the ears until it lies down",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "cooks it a whole bucket of turnip mash",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "War beast stables",
+    "Moat of spikes"
+   ],
+   "after": "It lies on its side in its armour and snores happily."
+  },
+  {
+   "name": "Chained gate",
+   "concept": "A black iron gate between two spiked posts, wrapped in thick chains with three big padlocks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through the chains",
+     "Work"
+    ],
+    [
+     "Magic",
+     "springs all three padlocks open with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Spiked iron wall",
+    "Moat of spikes",
+    "Cage yard"
+   ],
+   "after": "Both wings of the gate stand wide open, with the chains hanging down from them.",
+   "classic": "chained gate"
+  }
+ ]
+}

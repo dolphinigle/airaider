@@ -1,0 +1,185 @@
+location: The outlaw fort
+enemy: Bandits
+land: Stronghold
+rooms:
+- name: Road below the crag
+  concept: A dusty road at the foot of a steep crag, with a square old keep patched with logs high on top.
+  ground: Flat dusty road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Patched gatehouse
+  concept: An old stone gatehouse with one round tower left, the other rebuilt from crooked logs, wagon doors and shields.
+  ground: Rutted hard earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wagon yard
+  concept: A wide fort yard with rows of stolen wagons, painted caravans and a golden coach, all with their shafts up.
+  ground: Trodden earth and straw
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wheel shed
+  concept: A long open shed with hundreds of wagon wheels of every size hanging on its log walls, above workbenches.
+  ground: Earth and wood chips
+  cover: half covered
+  holds: [fight, curio]
+- name: Fort smithy
+  concept: A black stone smithy with a big glowing forge, giant bellows, and heaps of horseshoes and broken swords.
+  ground: Sooty stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Training yard
+  concept: A square yard with a log wall behind it, straw dummies in stolen helmets, climbing ropes and balance beams.
+  ground: Raked dry sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fort kitchen
+  concept: A sooty vaulted kitchen with a hearth as wide as a wagon, stolen silver pots and sides of beef on hooks.
+  ground: Greasy stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Outlaws' bunk hall
+  concept: A long stone hall with crooked bunks stacked four high, patched blankets, playing cards and boots everywhere along the walls.
+  ground: Bare worn boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Old dungeon
+  concept: A dark round dungeon with barred cells all around it, and one beam of light from a grate high above.
+  ground: Cold damp flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Log wall top
+  concept: The broad walk on top of the fort wall, its broken stones patched with pointed logs, above a wide valley.
+  ground: Thick plank walkway
+  cover: outdoors
+  holds: [fight, curio]
+- name: Outlaws' great hall
+  concept: A high old hall with half its roof replaced by painted wagon covers, long feast tables and dozens of stolen banners.
+  ground: Broad cracked flagstones
+  cover: half covered
+  holds: [fight, boss]
+- name: Keep roof
+  concept: The wide flat roof of the keep, with broken battlements, a giant catapult and mountains all around.
+  ground: Flat old stone
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Clay savings pig
+  concept: A fat pink clay pig, as big as a real one, with a slot in its back and gold coins sticking out of it.
+  kind: thing
+  skills:
+  - [Melee, smashes it with one blow, Attack]
+  - [Mining, cracks it open with a small pickaxe, Work]
+  holds: [gold]
+  rooms: ["Outlaws' bunk hall", Fort kitchen]
+  after: Only the four feet and a heap of pink pieces are left.
+- name: Box in a vice
+  concept: A small iron box clamped in a big iron vice on a workbench, with broken chisels and saws all around it.
+  kind: thing
+  skills:
+  - [Athletics, turns back the jammed handle by sheer strength, Work]
+  - [Alchemy, drips rust remover on the jammed screw and opens it, Work]
+  holds: [loot box]
+  rooms: [Wheel shed, Fort smithy]
+  after: The vice on the bench is wide open and empty.
+- name: Chained blacksmith
+  concept: A big handsome man in a leather apron, standing at an anvil with a heavy chain from his ankle to its foot.
+  kind: person
+  skills:
+  - [Smithing, cuts the chain on his own anvil, Work]
+  - [Melee, breaks the chain with one mighty blow, Attack]
+  holds: [recruit]
+  rooms: [Fort smithy, Old dungeon]
+  after: He stands at the anvil with a broad smile and his hammer on his shoulder, the broken chain on the ground.
+- name: Gang boss
+  concept: A huge orc man in a stolen fur coat and gold chains, lounging against a big wagon wheel on a stand and picking his teeth.
+  kind: person
+  skills:
+  - [Leadership, tells him so calmly that his gang has run away that he gives up, Talk]
+  - [Intimidation, roars at him until his knees shake, Angry]
+  holds: [captive]
+  rooms: [Wagon yard, Training yard]
+  after: He stands tied to the wagon wheel with his arms and legs spread, his fur coat crooked and his face grumpy.
+  classic: gang boss; tied to a wagon wheel
+- name: Dragon skull
+  concept: A huge white dragon skull on a wooden post, with long shining teeth like daggers.
+  kind: thing
+  skills:
+  - [Doctor, "pulls the teeth one by one, like a dentist", Work]
+  - [Smithing, knocks the teeth out with hammer and chisel, Work]
+  holds: [material]
+  rooms: [Patched gatehouse, Log wall top]
+  after: The skull grins from its post without a single tooth.
+- name: Overturned wagon
+  concept: A merchant's wagon lying on its side with one wheel in the air, sacks of flour, apples and cheeses spilling out.
+  kind: thing
+  skills:
+  - [Cooking, sorts out the food that is still good, Work]
+  - [Survival, packs what will keep on the road into sacks, Work]
+  holds: [goods]
+  rooms: [Road below the crag, Wagon yard]
+  after: The wagon lies on its side, empty, with a few squashed apples in front of it.
+  classic: overturned wagon
+- name: Outlaw at chess
+  concept: An old outlaw with a long grey beard, sitting at a small table with a chess set of real gold and silver.
+  kind: person
+  skills:
+  - [Lore, beats him with a famous old opening, Work]
+  - [Roguery, moves two pieces whenever he blinks, Work]
+  holds: [valuable item]
+  rooms: ["Outlaws' bunk hall", Log wall top]
+  after: He sits at the empty table with both hands in his hair and stares at the place where the board was.
+- name: Bread oven
+  concept: A round clay oven on a stone base, with a fire below and six golden loaves in its open mouth.
+  kind: thing
+  skills:
+  - [Cooking, takes the loaves out just in time and butters them for everyone, "Work, then all Rest"]
+  - [Nature, fills the hot bread with healing herbs for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Fort kitchen, Wagon yard]
+  after: The mouth of the oven is dark and empty, with a few crumbs on its edge.
+- name: Weapon rack
+  concept: A long wooden rack full of swords, axes and spears, all of them stolen and a little rusty.
+  kind: thing
+  skills:
+  - [Spirit, blesses the best weapons and hands them out, Work]
+  - [Crafting, fits new handles to the best weapons and hands them out, Work]
+  holds: [next fight easier]
+  rooms: [Training yard, Patched gatehouse]
+  after: The rack is empty except for one bent sword.
+  classic: weapon rack
+- name: Burning hay wagon
+  concept: A wagon loaded high with hay, blazing from end to end, with sparks flying in every direction.
+  kind: thing
+  skills:
+  - [Nature, calls a heavy rain shower down on it, Attack]
+  - [Magic, puts the flames out with a wave of cold, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Wagon yard, Road below the crag]
+  after: The hay on the wagon is black, wet and flat, without one flame.
+- name: Guard geese
+  concept: Three big white geese with stretched necks and open beaks, honking the alarm from a low nest of straw.
+  kind: animal
+  skills:
+  - [Animal Handling, holds a dark cloth over them until they think that it is night, Work]
+  - [Artistry, plays a slow lullaby until they all fall asleep, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Patched gatehouse, Fort kitchen]
+  after: The three geese sleep side by side in the straw with their heads under their wings.
+- name: Angry stolen bull
+  concept: A huge black bull with steam at its nose, scraping the ground, tied to a post by a rope that is about to snap.
+  kind: animal
+  skills:
+  - [Animal Handling, covers its eyes with a cloth and talks to it quietly, Work]
+  - [Tailoring, sews a quick hood and throws it over its eyes, Work]
+  holds: ["danger: one injury"]
+  rooms: [Training yard, Wheel shed]
+  after: It stands calmly at its post with a soft cloth over its eyes.
+- name: Barred log gate
+  concept: A double gate of whole logs between two thick posts, closed with a beam as heavy as a tree.
+  kind: thing
+  skills:
+  - [Athletics, lifts the beam out with one mighty heave, Work]
+  - [Magic, makes the beam float out of its hooks, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Road below the crag, Patched gatehouse, Old dungeon]
+  after: Both halves of the gate stand wide open, and the beam lies on the ground.

@@ -1,0 +1,461 @@
+{
+ "location": "The possessed town",
+ "enemy": "Demons",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Road to the town",
+   "concept": "A country road with bales of hay floating over the fields, and a small burning town behind them.",
+   "ground": "Packed dirt road",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gate with red signs",
+   "concept": "A stone town gate covered from top to bottom with dripping red signs, thick smoke behind it.",
+   "ground": "Rough cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of red doors",
+   "concept": "A narrow street of crooked timbered houses with a big red sign painted on every door.",
+   "ground": "Worn cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Floating market",
+   "concept": "A market square where stalls, baskets and cabbages hang in the air at all heights.",
+   "ground": "Flat paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Upside-down tavern",
+   "concept": "A tavern where the tables, the chairs and even the burning candles stand on the ceiling.",
+   "ground": "Bare floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Possessed bakery",
+   "concept": "A bakery with a roaring oven like a wide open mouth, and loaves of bread floating under the beams.",
+   "ground": "Floury stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Washing green",
+   "concept": "A green behind the houses where white sheets and shirts dance in the air above their washing lines.",
+   "ground": "Short trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burning street",
+   "concept": "A row of tall houses with flames in every window and sparks flying over the roofs.",
+   "ground": "Sooty flat cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flying church tower",
+   "concept": "A small white church whose bell tower has torn itself loose and floats high above the roof.",
+   "ground": "Raked gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Haunted bedroom",
+   "concept": "A big bedroom with its bed floating under the ceiling, all its drawers open and red signs on the wallpaper.",
+   "ground": "A striped carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bewitched town hall",
+   "concept": "A high council hall with one enormous red sign on its back wall and long benches circling in the air.",
+   "ground": "Scratched oak boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Whirlwind of houses",
+   "concept": "A giant red whirlwind standing where the town square was, with whole houses turning around in it.",
+   "ground": "Broken paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Hopping clothes dummy",
+   "concept": "A tailor's dummy in a rich merchant's coat, hopping about on its one wooden leg, gold coins falling out of its pockets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "pins it down and turns its pockets out",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "pins its wooden foot down with an arrow and turns its pockets out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Street of red doors",
+    "Washing green"
+   ],
+   "after": "The dummy stands still, and both its pockets hang out, empty."
+  },
+  {
+   "name": "Flying box",
+   "concept": "A small locked box floating in the air like a balloon, tied to a hitching post by a long rope.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "winds the rope in like a fishing line and unties the box",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "climbs up the rope and pulls the box down by sheer weight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Road to the town",
+    "Floating market"
+   ],
+   "after": "The rope hangs limp from the hitching post, and the box is gone."
+  },
+  {
+   "name": "Possessed blacksmith",
+   "concept": "A strong woman in a leather apron, floating a little above her chair, with glowing red eyes and her hair standing on end.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "drives the demon out of her with holy light",
+     "Attack"
+    ],
+    [
+     "Doctor",
+     "gives her salt water, and she burps the demon out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Upside-down tavern",
+    "Haunted bedroom"
+   ],
+   "after": "She sits on the chair with clear eyes and wild hair, laughing and rolling up her sleeves.",
+   "classic": "possessed person"
+  },
+  {
+   "name": "Painter of red signs",
+   "concept": "A woman in a dark hooded dress with a bucket of red paint, painting a demon's sign on a standing wooden board.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and pulls a flour sack over her from below",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she holds still and is put into a flour sack",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Street of red doors",
+    "Flying church tower"
+   ],
+   "after": "She stands in a flour sack tied up at her neck, only her sour face looking out, with red paint on her nose.",
+   "classic": "in a sack to the neck"
+  },
+  {
+   "name": "Churn of ghost slime",
+   "concept": "A wooden butter churn, as high as a person's waist, overflowing with glowing green ghost slime.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "skims the slime off like cream",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "draws the slime off into jars",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Possessed bakery",
+    "Upside-down tavern"
+   ],
+   "after": "The churn is empty and clean, and the green glow is gone."
+  },
+  {
+   "name": "Wild beer barrel",
+   "concept": "A full beer barrel hopping and kicking like a wild horse, with empty jugs beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "rides it until it is tired and fills the jugs",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "drives in a tap and lets the wild beer out into the jugs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Floating market",
+    "Upside-down tavern"
+   ],
+   "after": "The barrel stands still with an open tap, and the jugs are gone."
+  },
+  {
+   "name": "Haunted tea table",
+   "concept": "A small round table with a silver teapot and silver cups floating above it, pouring tea by themselves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "turns the cups over, which tells every ghost that tea time is over",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sends the ghost that is pouring to its rest",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Haunted bedroom",
+    "Street of red doors"
+   ],
+   "after": "The little table stands still, bare except for a few tea stains."
+  },
+  {
+   "name": "Self-stirring soup pot",
+   "concept": "A big pot of vegetable soup over a small fire, its wooden spoon stirring all by itself.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "seasons the soup and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "adds fresh healing herbs and serves everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Possessed bakery",
+    "Washing green"
+   ],
+   "after": "The pot is empty, and the spoon lies still in it."
+  },
+  {
+   "name": "Exorcist's bag",
+   "concept": "An open black leather bag full of little bells, pouches of salt, candles and a thick old book.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads up in the book what demons hate, and gives everyone salt and bells",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "blesses the salt and gives everyone a pouch to throw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Flying church tower",
+    "Gate with red signs"
+   ],
+   "after": "The bag stands open and empty, with a little white salt around it."
+  },
+  {
+   "name": "Ghost throwing furniture",
+   "concept": "A grinning blue ghost with chairs, pots and plates flying in a circle around it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders it like a sergeant to tidy up at once",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "claps loudly until it bows and puts everything down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Haunted bedroom",
+    "Burning street",
+    "Upside-down tavern"
+   ],
+   "after": "The chairs and pots stand in one neat stack, and the ghost sits on top with folded hands.",
+   "classic": "poltergeist's furniture"
+  },
+  {
+   "name": "Red-eyed rooster",
+   "concept": "A black rooster with glowing red eyes on a fence post, crowing to wake every demon in town.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "covers its eyes until it believes that it is night",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "shows it a soup pot and growls, and it understands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Road to the town",
+    "Washing green"
+   ],
+   "after": "It sits silently on the fence post with its head under its wing."
+  },
+  {
+   "name": "Exploding wardrobe",
+   "concept": "A big wooden wardrobe with a red sign on its doors that glows brighter and brighter, about to explode.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "washes the sign off with vinegar",
+     "Work"
+    ],
+    [
+     "Magic",
+     "wipes the sign away with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Burning street",
+    "Haunted bedroom",
+    "Street of red doors"
+   ],
+   "after": "The wardrobe stands there quietly, with only a pale red smear where the sign was.",
+   "classic": "exploding rune"
+  },
+  {
+   "name": "Snapping gate",
+   "concept": "A wooden double gate between two posts, its two halves slamming open and shut like jaws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "wedges both halves open with thick beams",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "nails both halves fast to thick beams",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Gate with red signs",
+    "Street of red doors",
+    "Burning street"
+   ],
+   "after": "Both halves of the gate stand wide open, each held fast by a thick beam."
+  }
+ ]
+}

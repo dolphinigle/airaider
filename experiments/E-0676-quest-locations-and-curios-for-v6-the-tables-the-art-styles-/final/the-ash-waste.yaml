@@ -1,0 +1,185 @@
+location: The ash waste
+enemy: Demons
+land: Wastes
+rooms:
+- name: Ash dunes
+  concept: High grey dunes under softly falling ash, with the tips of dead trees sticking out of them.
+  ground: Firm grey ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Glowing cracks
+  concept: A flat grey plain split by long cracks that glow orange, with thin smoke rising from them.
+  ground: Hard dry clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant ribs
+  concept: The ribs of a dead giant sticking out of the ash like two rows of bent white towers.
+  ground: Packed pale ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stranded ship
+  concept: An old sailing ship lying on its side in a dried-up river, half full of ash.
+  ground: Flat dry river mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rock breaking yard
+  concept: A wide yard with high heaps of broken grey rock and a long row of iron posts with empty chains.
+  ground: Crushed grey gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Captives' camp
+  concept: Rows of patched grey tents with washing lines between them, behind a low fence of iron spikes.
+  ground: Trampled dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Overseers' tower
+  concept: A black iron watchtower on a mound of ash, with a long ladder and a signal horn as big as a boat.
+  ground: Swept hard earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Quarry pit
+  concept: A deep round pit cut into steps, with wooden cranes and ladders, and a red glow at its bottom.
+  ground: A flat rock edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ore shed
+  concept: A long open shed with mountains of dark ore that glows red inside, and a row of iron carts.
+  ground: Black ore dust
+  cover: half covered
+  holds: [fight, curio]
+- name: Jailers' hut
+  concept: A long low hut of rusty iron sheets, with bunks, a card table and hundreds of keys on its walls.
+  ground: Dirty floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Fighting pit
+  concept: A round arena dug into the ash, with a wall of iron spikes and steep stone benches around it.
+  ground: Raked black sand
+  cover: outdoors
+  holds: [fight, boss]
+- name: Unfinished demon statue
+  concept: A stone statue of a demon lord as high as a mountain, only half finished and covered with scaffolding and ropes.
+  ground: Flat stone slabs
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Skull with gold teeth
+  concept: The giant horned skull of a demon, as high as a person, with a full row of solid gold teeth.
+  kind: thing
+  skills:
+  - [Doctor, "pulls the gold teeth, like any dentist", Work]
+  - [Mining, knocks the gold teeth out with hammer and chisel, Work]
+  holds: [gold]
+  rooms: [Ash dunes, Giant ribs]
+  after: The skull grins without a single tooth.
+- name: Hyena with a box
+  concept: A big grey hyena grinning from ear to ear, a small locked box held tight between its teeth.
+  kind: animal
+  skills:
+  - [Animal Handling, "throws a stick for it, and it drops the box and runs to fetch", Work]
+  - [Intimidation, roars at it until it drops the box, Angry]
+  holds: [loot box]
+  rooms: [Ash dunes, Stranded ship]
+  after: The hyena sits there with its tongue hanging out, and there is no box in its mouth.
+- name: Rebel leader
+  concept: A strong orc woman in torn clothes and a red headband, sitting on a heap of rocks, her wrists chained but her fists clenched.
+  kind: person
+  skills:
+  - [Smithing, cuts the chain with hammer and chisel, Work]
+  - [Leadership, "tells her that all the captives are waiting for her, and she tears the chain in two", Talk]
+  holds: [recruit]
+  rooms: [Rock breaking yard, "Captives' camp"]
+  after: She sits high on the heap of rocks with one fist raised, the broken chain hanging from her wrists.
+  classic: rebel leader
+- name: Cruel jailer
+  concept: A broad dragonkin man with a whip and keys on his belt, sitting on a crate of shackles and eating a whole roast chicken.
+  kind: person
+  skills:
+  - [Negotiation, "bets that he cannot get out of his own shackles, and he puts them on", Talk]
+  - [Roguery, creeps up and snaps his own shackles shut on him, Walk]
+  holds: [captive]
+  rooms: ["Jailers' hut", "Captives' camp"]
+  after: He sits on the crate with a sour face, shackled hand and foot, and cannot reach his chicken any more.
+  classic: cruel jailer; shackled hand and foot
+- name: Fire cactus
+  concept: A grey cactus as tall as a person, with three big flowers that glow like red coals.
+  kind: thing
+  skills:
+  - [Nature, "cuts the flowers at the right place, so that they keep glowing", Work]
+  - [Alchemy, cuts the flowers off and seals them in glass jars, Work]
+  holds: [material]
+  rooms: [Glowing cracks, Giant ribs]
+  after: The cactus stands there without flowers, with three small cut stubs.
+- name: Handcart of tools
+  concept: A handcart full of pickaxes, shovels and big hammers, half of them with broken handles.
+  kind: thing
+  skills:
+  - [Crafting, puts new handles on the broken ones, Work]
+  - [Mining, tests the iron with a knock and takes the good ones, Work]
+  holds: [goods]
+  rooms: [Rock breaking yard, Quarry pit, Ore shed]
+  after: The handcart is empty except for a few broken handles.
+  classic: tools
+- name: Broken sedan chair
+  concept: A demon lord's black sedan chair with one broken carrying pole, its curtains woven of real gold thread.
+  kind: thing
+  skills:
+  - [Tailoring, takes the gold curtains off and folds them, Work]
+  - [Crafting, unscrews the rods and slides the gold curtains off, Work]
+  holds: [valuable item]
+  rooms: [Stranded ship, Glowing cracks]
+  after: The black chair stands there with bare, empty windows.
+- name: Water cart
+  concept: A big water barrel on two wheels, with a tap and a tin cup on a chain.
+  kind: thing
+  skills:
+  - [Survival, "gives everyone small sips, as desert folk do", "Work, then all Rest"]
+  - [Cooking, mixes the water with salt and honey for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Captives' camp", "Jailers' hut", Quarry pit]
+  after: The barrel is empty, and one last drop hangs from the open tap.
+- name: Old catapult
+  concept: An old wooden catapult with its throwing arm down and a heap of big rocks beside it.
+  kind: thing
+  skills:
+  - [Ranged, "aims well and sends the rocks into the demons' camp", Work]
+  - [Mining, "picks the heaviest rocks and sends them into the demons' camp", Work]
+  holds: [next fight easier]
+  rooms: ["Overseers' tower", Quarry pit, Ash dunes]
+  after: The arm of the catapult stands straight up, and the heap of rocks is gone.
+- name: Whirl of hot ash
+  concept: A spinning tower of hot grey ash and sparks, twice as high as a person.
+  kind: thing
+  skills:
+  - [Nature, turns the wind against it until it falls apart, Attack]
+  - [Magic, stops it with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Glowing cracks, Giant ribs, Ash dunes]
+  after: Only a still, round heap of grey ash is left.
+- name: Burning signal basket
+  concept: An iron basket of fire on a tall pole, sending up thick red smoke that calls the demons from far away.
+  kind: thing
+  skills:
+  - [Survival, smothers the fire with a shovel of ash, Work]
+  - [Athletics, climbs the pole and smothers the fire with ash, Work]
+  holds: ["danger: next fight harder"]
+  rooms: ["Overseers' tower", Ore shed]
+  after: The basket on the pole is full of grey ash, without any fire or smoke.
+- name: Fire lizard
+  concept: A grey lizard as big as a horse, its jaws wide open to spit fire and its throat glowing red.
+  kind: animal
+  skills:
+  - [Roguery, creeps up behind it and ties its jaws shut, Walk]
+  - [Survival, throws a rope loop around its jaws and pulls it tight, Work]
+  holds: ["danger: one injury"]
+  rooms: [Stranded ship, Ore shed]
+  after: It sits there with its jaws tied shut with rope, a little smoke coming out of its nose.
+- name: Fence of iron spikes
+  concept: A fence of crossed iron spikes, higher than a person, standing right across the way.
+  kind: thing
+  skills:
+  - [Smithing, cuts the spikes apart at their joints, Work]
+  - [Melee, knocks a gap into it with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Rock breaking yard, "Overseers' tower", "Captives' camp"]
+  after: There is a wide gap in the middle of the fence, with the broken spikes on both sides.

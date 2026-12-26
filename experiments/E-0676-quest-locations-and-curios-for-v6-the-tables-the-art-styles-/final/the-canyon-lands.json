@@ -1,0 +1,458 @@
+{
+ "location": "The canyon lands",
+ "enemy": "Beasts",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Canyon gate",
+   "concept": "Two red cliffs standing like the posts of a giant gate, with the first bend of a canyon between them.",
+   "ground": "Dry cracked earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Deep red canyon",
+   "concept": "The bottom of a deep canyon with striped red and orange walls, and only a thin strip of sky above.",
+   "ground": "Fine red sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "canyon"
+  },
+  {
+   "name": "Dry riverbed",
+   "concept": "A wide dry riverbed full of round white stones, with grey dead trees washed up against its banks.",
+   "ground": "Flat cracked mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rock arch",
+   "concept": "A huge natural arch of red rock, as high as a castle, with the open desert behind it.",
+   "ground": "Smooth red rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cliff houses",
+   "concept": "A row of old mud-brick houses with small square windows, built under a giant overhanging cliff.",
+   "ground": "Dusty clay floor",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Twisting gap",
+   "concept": "A gap so narrow that its smooth, wavy orange walls nearly touch overhead, glowing in the light from above.",
+   "ground": "Soft orange sand",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Vulture tree",
+   "concept": "A round open basin with one huge dead tree in it, white with droppings, and old bones around its roots.",
+   "ground": "Pale dusty earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old mine tunnel",
+   "concept": "A dark mine tunnel held up by wooden beams, with rusty rails and a tipped-over ore cart.",
+   "ground": "Trampled gravel",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round sand cave",
+   "concept": "A round cave worn as smooth as a bowl, with a single beam of sunlight falling through its roof.",
+   "ground": "Rippled yellow sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Canyon rim",
+   "concept": "A high ledge at the edge of the canyon lands, looking out over a maze of red gorges.",
+   "ground": "Flat bare rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blind canyon",
+   "concept": "A round dead end between sheer red walls, with dark dens all along the bottom and great bones before them.",
+   "ground": "Trampled red earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Lion rock",
+   "concept": "A mountain of red rock shaped by the wind like a sitting lion, with a black cave between its front paws.",
+   "ground": "Hard flat sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone face with coins",
+   "concept": "A big round face carved in red rock, its open mouth full of gold coins that travellers threw in for luck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "fishes the coins out with a bent wire",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a long wooden scoop and ladles the coins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Canyon gate",
+    "Cliff houses"
+   ],
+   "after": "The mouth of the stone face is dark and empty."
+  },
+  {
+   "name": "Stone trail marker",
+   "concept": "A tower of flat stones as high as a person, marking the trail, with a small iron box showing in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the old signs and knows which stone to take out first",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "knocks the box out of the tower with one hard shot",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Deep red canyon",
+    "Canyon rim"
+   ],
+   "after": "The tower of stones still stands, with a square hole where the box was."
+  },
+  {
+   "name": "Woman under fallen rocks",
+   "concept": "A dragonkin woman in a miner's helmet, stuck up to her waist in a heap of red rocks, more angry than hurt.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "digs her out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts the rocks off her with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Old mine tunnel",
+    "Dry riverbed"
+   ],
+   "after": "She sits on top of the heap, dusty and laughing, her pickaxe over her shoulder."
+  },
+  {
+   "name": "False guide",
+   "concept": "A smiling catfolk man in a guide's blue scarf, sitting against a boulder and drawing false maps to sell.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "makes him put on a safety chain first, like everybody in the group",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he admits that he has never been here before",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Canyon gate",
+    "Rock arch"
+   ],
+   "after": "He sits chained to the boulder by his waist and both wrists, his false maps out of reach and his smile gone.",
+   "classic": "false guide; chained to a boulder"
+  },
+  {
+   "name": "Stone tree trunk",
+   "concept": "A thick tree trunk that has turned to stone, red, yellow and violet crystals shining in its broken end.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the crystals out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts the crystals out with a hammer and a fine chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dry riverbed",
+    "Round sand cave"
+   ],
+   "after": "The broken end of the trunk is a dull grey hollow."
+  },
+  {
+   "name": "Stubborn pack mule",
+   "concept": "A grey mule sitting on its bottom and refusing to move, with big bundles of cloth and pans on its back.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its ears until it lets itself be unloaded",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the whole load off its back at once",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Deep red canyon",
+    "Twisting gap"
+   ],
+   "after": "It sits there with a bare back, looking very pleased with itself."
+  },
+  {
+   "name": "Sword in a skull",
+   "concept": "The skull of a horned beast, as big as a cart, with a jewelled sword stuck in its forehead up to the hilt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "sets a foot on the skull and pulls the sword out",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "gives the beast's ghost its peace, and the skull lets go of the sword",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Vulture tree",
+    "Round sand cave"
+   ],
+   "after": "There is only a narrow slit in the forehead of the skull, and the sword is gone."
+  },
+  {
+   "name": "Barrel cactus",
+   "concept": "A round green cactus as high as a person's chest and as fat as a barrel, with pink flowers on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "cuts it open, and everyone drinks the cool water in it",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "scoops out the cool flesh and lays it on burns and wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Canyon rim",
+    "Vulture tree"
+   ],
+   "after": "The cactus is cut open at the top and quite hollow inside."
+  },
+  {
+   "name": "Keg of black powder",
+   "concept": "An open keg of black mining powder, with a box of empty paper tubes and fuses beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes bangers for everyone, for beasts fear loud noise",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the powder into bangers for everyone to throw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Old mine tunnel",
+    "Rock arch"
+   ],
+   "after": "The keg is empty, and so is the box beside it."
+  },
+  {
+   "name": "Rattlesnake rocks",
+   "concept": "A heap of flat red stones with a dozen rattlesnakes lying all over it, their tails raised.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Survival",
+     "beats the ground with a stick until they slip away, as snakes hate shaking",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls up a cold wind, and they crawl away under the ground",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Dry riverbed",
+    "Canyon rim"
+   ],
+   "after": "The heap of stones is bare, without a single snake."
+  },
+  {
+   "name": "Vulture caller",
+   "concept": "A dark-haired elf woman in a cloak of black feathers, sitting on a rock and blowing a bone pipe to call the vultures.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays her a little more than the vultures do",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "drives the greedy vulture spirit out of her with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Vulture tree",
+    "Deep red canyon"
+   ],
+   "after": "She sits on the rock with a small smile, and the bone pipe lies in her lap."
+  },
+  {
+   "name": "Giant scorpion",
+   "concept": "A red scorpion as big as a horse, its claws open and its dripping sting raised over its back.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "throws a leather bag over its sting and laces it tight",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up from behind and pulls a leather bag over its sting",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Round sand cave",
+    "Cliff houses"
+   ],
+   "after": "A thick leather bag is tied over its sting, and its claws hang down.",
+   "classic": "giant scorpion"
+  },
+  {
+   "name": "Rockslide",
+   "concept": "A high heap of fallen red boulders between two pillars of rock, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks up the boulders and digs a path",
+     "Work"
+    ],
+    [
+     "Magic",
+     "blasts a path through with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Twisting gap",
+    "Rock arch",
+    "Deep red canyon"
+   ],
+   "after": "The boulders lie in two heaps, with a clear path between them."
+  }
+ ]
+}

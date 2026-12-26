@@ -1,0 +1,185 @@
+location: The golden dragon temple
+enemy: Dragons
+land: Sanctum
+rooms:
+- name: Pilgrims' stairs
+  concept: The foot of a wide red stairway up the side of a volcano, with a small golden dragon on every post.
+  ground: A swept stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red dragon gate
+  concept: A tall red wooden gate with a curved roof and two golden dragons on top, standing alone on a black slope.
+  ground: Flat black gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone lantern garden
+  concept: A quiet garden of small twisted pines, mossy stone lanterns and round grey rocks.
+  ground: Raked white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lava fall
+  concept: A bright fall of glowing lava pouring down a high black cliff into a deep crack, with a small red shrine beside it.
+  ground: A black stone terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Monks' sleeping hall
+  concept: A long, bare wooden hall with paper walls and neat rows of rolled-up beds.
+  ground: Clean straw mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Gold leaf workshop
+  concept: A monks' workshop for gold leaf, with low benches, small hammers and thin sheets of gold hanging on lines.
+  ground: Bare polished planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of small dragons
+  concept: A long hall of red pillars, its walls covered to the roof with thousands of tiny golden dragons.
+  ground: Polished red wood
+  cover: indoors
+  holds: [fight, curio]
+- name: White steam pools
+  concept: White stone terraces with steaming blue pools, stepping down the side of the volcano.
+  ground: Flat white stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Candle cave
+  concept: A round cave of black rock with hundreds of candles on its ledges and red silk ribbons hanging from its roof.
+  ground: Smooth black rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Great bell pavilion
+  concept: An open pavilion of dark carved wood with a bronze bell as big as a hut, high above the clouds.
+  ground: Dark wide planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Crater altar
+  concept: A round stone altar with giant golden horns, on the rim of a glowing volcano crater.
+  ground: Dark carved stone slabs
+  cover: outdoors
+  holds: [fight, boss]
+- name: Golden dragon hall
+  concept: A huge red and gold hall around a golden dragon statue as big as a house, with bowls of fire beside it.
+  ground: Mirror-black stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: High offering bowl
+  concept: A bronze bowl full of gold coins, hanging by three chains in an iron frame, higher than a person can reach.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and unhooks one of the chains, Work]
+  - [Ranged, shoots one of the chains off its hook, Attack]
+  holds: [gold]
+  rooms: [Hall of small dragons, "Pilgrims' stairs"]
+  after: The bowl hangs crooked by two chains, and it is empty.
+  classic: offering bowl
+- name: Puzzle pillar
+  concept: A stone pillar with three turning rings, each with parts of a carved dragon, and a small box behind bars above them.
+  kind: thing
+  skills:
+  - [Lore, "knows the temple's story and turns the rings the right way", Work]
+  - [Artistry, "sees which carved lines belong together, and turns the rings", Work]
+  holds: [loot box]
+  rooms: [Candle cave, Gold leaf workshop]
+  after: The three rings show one whole dragon, the bars are open and the box is gone.
+- name: Man tied to a post
+  concept: A strong farmer tied to a wooden post and covered in flowers, as a gift for the dragon.
+  kind: person
+  skills:
+  - [Melee, cuts the ropes with one clean stroke, Attack]
+  - [Survival, works the tight knots loose, Work]
+  holds: [recruit]
+  rooms: [Lava fall, Great bell pavilion]
+  after: He stands free in front of the post with a huge grin, the ropes at his feet and a flower wreath crooked on his head.
+- name: Thieving priestess
+  concept: A dragonkin priestess in red and gold silk, kneeling beside a stone post and hiding stolen coins in her sleeve.
+  kind: person
+  skills:
+  - [Leadership, reminds her of her vows until she gives herself up, Talk]
+  - [Intimidation, roars at her until all the coins fall out of her sleeve, Angry]
+  holds: [captive]
+  rooms: [Hall of small dragons, Candle cave]
+  after: She kneels chained to the stone post by an iron collar, her wrists in irons and the coins on the ground before her.
+  classic: iron collar and chain
+- name: Tree with golden leaves
+  concept: A small old tree in a big stone pot, its leaves thin and shiny like beaten gold.
+  kind: thing
+  skills:
+  - [Nature, picks the ripe leaves without hurting the tree, Work]
+  - [Tailoring, snips every leaf off with fine scissors into a cloth, Work]
+  holds: [material]
+  rooms: [Stone lantern garden, White steam pools]
+  after: The small tree stands in its pot with bare branches.
+- name: Pyramid of fruit
+  concept: A pyramid of oranges, melons and grapes on a low red table, as high as a person's chest.
+  kind: thing
+  skills:
+  - [Cooking, boils the fruit down to jam and fills it into jars, Work]
+  - [Survival, cuts the fruit into strips and dries them for the road, Work]
+  holds: [goods]
+  rooms: ["Pilgrims' stairs", Hall of small dragons]
+  after: The low red table is empty except for some orange peel.
+- name: Fire-breathing mask
+  concept: A golden dragon mask on a wooden stand, blowing small flames out of its nose.
+  kind: thing
+  skills:
+  - [Spirit, lets the fire spirit in the mask go free, Attack]
+  - [Magic, puts out its fire with a cold spell, Attack]
+  holds: [valuable item]
+  rooms: [Gold leaf workshop, Candle cave]
+  after: The wooden stand is bare, with a scorch mark on it.
+- name: Giant teapot
+  concept: An iron teapot as big as a barrel, steaming on a low brick stove, with a row of small cups in front of it.
+  kind: thing
+  skills:
+  - [Doctor, "brews a healing tea and binds everyone's wounds while it cools", "Work, then all Rest"]
+  - [Nature, throws in fresh mountain herbs and pours everyone a cup, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [White steam pools, "Monks' sleeping hall"]
+  after: The stove is cold, the teapot has its lid off, and all the small cups are empty.
+- name: Golden prayer wheel
+  concept: A golden prayer wheel as tall as a person, standing still in a red wooden frame.
+  kind: thing
+  skills:
+  - [Spirit, "turns it with a prayer that blesses everyone's weapons", Work]
+  - [Athletics, "turns it a hundred times, until its blessing wakes", Work]
+  holds: [next fight easier]
+  rooms: [Great bell pavilion, Stone lantern garden]
+  after: The wheel is turning by itself and shines with a warm golden light.
+- name: Flame-spitting dragon
+  concept: A bronze dragon statue on a stone base, spitting a long flame out of its open mouth.
+  kind: thing
+  skills:
+  - [Lore, "knows which tooth to press, and its jaws close", Work]
+  - [Smithing, hammers its jaws shut from the side, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Red dragon gate, Lava fall]
+  after: The bronze jaws are shut tight, with a little thin smoke coming out of the nose.
+  classic: flame-spitting statue
+- name: Temple drummer
+  concept: A muscular dragonkin man beating a drum as tall as himself, to wake the dragon.
+  kind: person
+  skills:
+  - [Artistry, "drums along, slower and slower, until he stops too", Work]
+  - [Negotiation, praises his drumming so much that he takes a break, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Great bell pavilion, Red dragon gate]
+  after: He leans on the silent drum with a smile and wipes his forehead, his sticks lying on the ground.
+- name: Tile-breaking monk
+  concept: A dragonkin woman in a red monk's robe behind a tall stack of stone tiles, her hand raised, challenging every visitor to a fight.
+  kind: person
+  skills:
+  - [Athletics, "breaks the whole stack with one blow, and she gives up the fight", Work]
+  - [Mining, knows where stone is weak and splits the stack with one tap, Work]
+  holds: ["danger: one injury"]
+  rooms: ["Monks' sleeping hall", Stone lantern garden]
+  after: She bows low with her hands together, and all the tiles in the stack are broken in two.
+- name: Door with a claw lock
+  concept: A red double door in a stone frame, locked, with a keyhole shaped like a dragon's claw.
+  kind: thing
+  skills:
+  - [Crafting, carves a claw that fits the keyhole, Work]
+  - [Smithing, hammers a piece of iron into a claw that fits, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Red dragon gate, Gold leaf workshop, "Pilgrims' stairs"]
+  after: Both doors stand wide open, with a claw sticking in the keyhole.

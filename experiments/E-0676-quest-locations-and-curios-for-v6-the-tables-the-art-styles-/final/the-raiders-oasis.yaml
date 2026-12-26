@@ -1,0 +1,186 @@
+location: The raiders' oasis
+enemy: Bandits
+land: Wastes
+rooms:
+- name: Skull post dunes
+  concept: High yellow dunes with a row of tall posts leading through them, a camel skull and a red rag on each.
+  ground: Firm flat sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thorn camel yard
+  concept: A round yard fenced with dry thorn branches, with long feeding troughs and bright camel saddles on wooden rails.
+  ground: Trampled sand and hay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Palm grove
+  concept: A thick grove of tall date palms with crossing trunks, ropes and baskets hanging from their crowns.
+  ground: Sand and dry palm leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Oasis pool
+  concept: A clear blue pool under leaning palms, with reeds, flat stones and a few colourful tents on its far side.
+  ground: A flat sandy bank
+  cover: outdoors
+  holds: [fight, curio]
+  classic: oasis pool
+- name: Striped tents
+  concept: A camp lane between big red and white striped tents, with their flaps tied open and brass lamps on poles.
+  ground: Sand and woven mats
+  cover: outdoors
+  holds: [fight, curio]
+- name: Mud hut lane
+  concept: A narrow shady lane between round mud huts, with crooked ladders, small dark doorways and tall clay jars.
+  ground: Smooth dried mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Clay oven kitchen
+  concept: A smoky round mud house with three glowing clay ovens, hanging pans and strings of red peppers.
+  ground: Swept clay floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Loot hill
+  concept: An open place where the loot of a hundred caravans is piled up like a hill, chests, statues, vases and birdcages.
+  ground: Hard bare sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cloth-roofed market
+  concept: A thieves' market under huge sheets of orange and blue cloth, with stalls of stolen lamps, shoes and swords.
+  ground: Sandy paving stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Red rock cleft
+  concept: A narrow winding cleft between smooth red rock walls, where the spring of the oasis runs out of the stone.
+  ground: Flat red rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Raider chief's tent
+  concept: An enormous silk tent on golden poles, with hundreds of small lamps and a throne made of piled-up cushions.
+  ground: Layers of rich carpets
+  cover: indoors
+  holds: [fight, boss]
+- name: Half-buried lion
+  concept: A giant stone lion with a king's head, half buried in the sand, with raiders' tents and flags between its paws.
+  ground: Wind-swept flat sand
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Saddle full of coins
+  concept: A richly stitched camel saddle on a wooden stand, so stuffed with gold coins that its seams are splitting.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the seams and shakes the coins out, Work]
+  - [Crafting, takes the saddle apart and empties the padding, Work]
+  holds: [gold]
+  rooms: [Thorn camel yard, Cloth-roofed market]
+  after: The saddle hangs flat over its stand, with its seams open and nothing inside.
+- name: Box in a cactus
+  concept: A green cactus taller than a person, with a small iron box stuck between its spiny arms.
+  kind: thing
+  skills:
+  - [Ranged, shoots the box out of its arms, Attack]
+  - [Nature, knows where to hold it and lifts the box out, Work]
+  holds: [loot box]
+  rooms: [Skull post dunes, Red rock cleft]
+  after: The cactus stands there with its arms up, and the box is gone.
+- name: Woman buried in sand
+  concept: A catfolk woman buried up to her neck in a high heap of sand, with flat ears and a very annoyed face.
+  kind: person
+  skills:
+  - [Mining, digs her out with a shovel, Work]
+  - [Athletics, pulls her out with both arms, Work]
+  holds: [recruit]
+  rooms: [Skull post dunes, Palm grove]
+  after: She stands laughing on the flattened heap in dusty travelling clothes, and shakes the sand out of her hair.
+- name: Buyer of stolen goods
+  concept: A dragonkin man in a big turban and silk robe, sitting on a red carpet and weighing stolen jewels on a small scale.
+  kind: person
+  skills:
+  - [Negotiation, asks how soft the carpet is until he lies down to show it, Talk]
+  - [Intimidation, roars at him to lie down on his carpet and be rolled up, Angry]
+  holds: [captive]
+  rooms: [Cloth-roofed market, Loot hill]
+  after: He lies rolled up in the red carpet with a rope around it, only his turban, his cross face and his slippers looking out.
+  classic: rolled in a carpet
+- name: Giant snake skin
+  concept: The shed skin of a giant snake, with scales like gold coins, draped in loops over a flat rock.
+  kind: thing
+  skills:
+  - [Tailoring, cuts it into long strips and rolls them up, Work]
+  - [Alchemy, "rubs it with oil, so that it can be folded without breaking", Work]
+  holds: [material]
+  rooms: [Red rock cleft, Skull post dunes]
+  after: The rock is bare except for a few loose golden scales.
+- name: Loaded camel
+  concept: A kneeling camel under a mountain of bundles, pots and rolled cloth, so big that only its head and feet can be seen.
+  kind: animal
+  skills:
+  - [Animal Handling, hums in its ear and keeps it still while everything is unloaded, Work]
+  - [Survival, knows the desert knots and unties the whole load, Work]
+  holds: [goods]
+  rooms: [Thorn camel yard, Oasis pool]
+  after: It kneels there with a bare hump and a happy face, without a single bundle.
+  classic: loaded camel or mule
+- name: Hooded falcon
+  concept: A hunting falcon on a wooden perch, wearing a small golden hood with a big ruby on it.
+  kind: animal
+  skills:
+  - [Animal Handling, "whistles it onto a glove and back, and slips the hood off", Work]
+  - [Artistry, calls like another falcon until it holds its head still, Work]
+  holds: [valuable item]
+  rooms: [Striped tents, Palm grove]
+  after: It sits on its perch and blinks in the light, and the golden hood is gone.
+- name: Mint tea table
+  concept: A low brass table with a tall steaming silver teapot, small coloured glasses and a plate of honey cakes.
+  kind: thing
+  skills:
+  - [Cooking, brews fresh sweet mint tea for everyone, "Work, then all Rest"]
+  - [Doctor, adds healing herbs to the tea and dresses everyone's wounds, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Clay oven kitchen, Oasis pool]
+  after: The glasses are empty, the plate has only crumbs on it, and no steam comes from the pot.
+- name: Raiders' war drum
+  concept: A war drum as high as a person's chest, painted with red horses, on a wooden stand with two big sticks.
+  kind: thing
+  skills:
+  - [Artistry, plays a battle song on it that makes everyone brave, Work]
+  - [Melee, beats it so hard that everyone burns to fight, Attack]
+  holds: [next fight easier]
+  rooms: [Loot hill, Striped tents]
+  after: The skin of the drum has burst, and the two sticks lie broken in front of it.
+- name: Whirling sand
+  concept: A roaring whirlwind of sand and stones, twice as high as a person, with two angry eyes in it.
+  kind: thing
+  skills:
+  - [Magic, stops the wind with a counter spell, Attack]
+  - [Spirit, drives the angry spirit out of the sand, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Skull post dunes, Mud hut lane]
+  after: Only a quiet, pointed heap of sand and stones is left.
+- name: Sleeping guard
+  concept: A wolfkin woman in raider's clothes, asleep on a stool with her back against a big bronze gong in a wooden frame.
+  kind: person
+  skills:
+  - [Roguery, creeps up and lifts the gong down onto a cushion, Walk]
+  - [Smithing, opens the hooks of the gong without a sound and lays it down, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Loot hill, Mud hut lane]
+  after: She sleeps on against the empty frame, and the gong lies on a cushion beside her.
+  classic: sleeping guard
+- name: Giant scorpion
+  concept: A black scorpion as big as a dog with its sting raised, in front of an empty clay jar lying on its side.
+  kind: animal
+  skills:
+  - [Survival, pushes it into the jar with a long forked stick, Work]
+  - [Cooking, lures it into the jar with a piece of raw meat, Work]
+  holds: ["danger: one injury"]
+  rooms: [Clay oven kitchen, Red rock cleft]
+  after: The clay jar stands upright with a flat stone on top, the tip of a black sting sticking out under it.
+- name: Thorn fence
+  concept: A high, thick fence of dry thorn branches, piled up right across the way.
+  kind: thing
+  skills:
+  - [Melee, hacks a way through with a long blade, Attack]
+  - [Ranged, burns a gap into it with a fire arrow, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Mud hut lane, Palm grove, Thorn camel yard]
+  after: There is a wide gap in the middle of the fence, big enough to walk through.

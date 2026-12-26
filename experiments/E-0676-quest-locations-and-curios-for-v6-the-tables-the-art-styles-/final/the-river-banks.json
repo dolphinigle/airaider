@@ -1,0 +1,460 @@
+{
+ "location": "The river banks",
+ "enemy": "Beasts",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Fishermen's huts",
+   "concept": "A row of small wooden huts on stilts at the edge of a wide river, with nets drying between them.",
+   "ground": "Hard dried mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "River ford",
+   "concept": "A wide river running shallow over flat stones, with a line of tall wooden posts marking the way across.",
+   "ground": "A flat pebble bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "river ford"
+  },
+  {
+   "name": "Clay bank",
+   "concept": "A high bank of smooth red clay beside the water, with hundreds of round swallow holes in it.",
+   "ground": "Firm wet clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rapids",
+   "concept": "White water rushing between black boulders, with a whole tree trunk jammed across them.",
+   "ground": "A broad flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Reed path",
+   "concept": "A path of planks between two walls of green reeds that are twice as high as a person.",
+   "ground": "Wide wooden planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Beaver dam",
+   "concept": "A dam of logs and mud right across the river, as high as a house, with a calm lake behind it.",
+   "ground": "A low grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "beaver dam"
+  },
+  {
+   "name": "Beavers' lodge",
+   "concept": "The inside of a giant beavers' lodge, a round dome of woven branches and mud with a dark water hole at the back.",
+   "ground": "Dry mud and wood chips",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gnawed trees",
+   "concept": "A river bank full of pointed stumps, with a few tall trees still standing on trunks gnawed as thin as a waist.",
+   "ground": "Yellow wood chips",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Behind the waterfall",
+   "concept": "A long, cool cave behind a waterfall, its open side one bright green curtain of falling water.",
+   "ground": "Wet flat rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Drowned trees",
+   "concept": "A flooded wood where old trees stand on high bare roots in still brown water.",
+   "ground": "A pale sandbank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Salmon falls",
+   "concept": "A wide waterfall coming down in low steps, with boulders full of claw marks where the giant bears fish.",
+   "ground": "A broad slab of rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Snake tree",
+   "concept": "A huge dead tree on a river island, with the pale shed skins of giant snakes hanging from all its branches.",
+   "ground": "Flat river sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Gold washing trough",
+   "concept": "A long sloping wooden trough on legs for washing river sand, with gold nuggets shining between its ribs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "washes out the last sand and picks up the gold",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "binds even the finest gold dust with quicksilver",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "River ford",
+    "Clay bank"
+   ],
+   "after": "The trough is wet and bare, with only a little grey sand in it."
+  },
+  {
+   "name": "Heron on a box",
+   "concept": "A grey heron as tall as a person, standing on one leg on a small iron box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "dances like a heron until it dances along and steps off",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "lifts it off gently and sets it down again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Reed path",
+    "Drowned trees"
+   ],
+   "after": "It stands on one leg on the bare ground, and the box is gone."
+  },
+  {
+   "name": "Soaked knight",
+   "concept": "An orc man in heavy armour, sitting shivering on a driftwood log and pouring water out of his boot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers him good pay and a pair of dry socks",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "offers him a place in a company that uses bridges",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "River ford",
+    "Rapids"
+   ],
+   "after": "He sits on the log with both boots on and a big tusked grin, his sword over his shoulder."
+  },
+  {
+   "name": "Fish poacher",
+   "concept": "A wolfkin woman in high waxed boots, kneeling on a heap of net and counting stolen fish into a basket.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers to buy all her fish, and ropes her hands while she counts the money",
+     "Talk"
+    ],
+    [
+     "Ranged",
+     "throws the net over her from far away and pulls it tight",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Fishermen's huts",
+    "Reed path"
+   ],
+   "after": "She sits wrapped tightly in her own net beside the basket, her roped hands sticking out and her ears flat."
+  },
+  {
+   "name": "Shed snake skin",
+   "concept": "The blue, shimmering skin that a giant snake has shed, hanging in long folds over a driftwood trunk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "takes it down and rolls it up without a tear",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows which oil keeps it from cracking, and rolls it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Drowned trees",
+    "Behind the waterfall"
+   ],
+   "after": "The driftwood trunk is bare."
+  },
+  {
+   "name": "Baskets of salmon",
+   "concept": "Three big baskets full of fresh silver salmon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cleans the fish and packs them in salt",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps the fish in wet reeds so that they stay fresh",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Fishermen's huts",
+    "Beaver dam"
+   ],
+   "after": "The three baskets are empty, with a few silver scales in them.",
+   "classic": "fish catch"
+  },
+  {
+   "name": "Otter with a pearl",
+   "concept": "A brown otter as big as a person, sitting up and turning a pearl as big as an apple in its paws.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "juggles with pebbles until it wants to swap",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "swaps the pearl for a pebble with a quick hand",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Rapids",
+    "Behind the waterfall"
+   ],
+   "after": "It sits there turning a round grey pebble in its paws, just as happy."
+  },
+  {
+   "name": "Trough of healing mud",
+   "concept": "A long wooden trough full of warm, steaming grey mud, with a row of white towels over its edge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "packs the healing mud on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "mixes river herbs into the mud and lets everyone bathe",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Clay bank",
+    "Fishermen's huts"
+   ],
+   "after": "The trough is empty, and the towels are brown with mud."
+  },
+  {
+   "name": "Rack of fish spears",
+   "concept": "A wooden rack with six long fish spears in it, their three points red with rust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "grinds the points sharp and gives everyone a spear",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shows everyone how to throw them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Fishermen's huts",
+    "River ford"
+   ],
+   "after": "The rack is empty."
+  },
+  {
+   "name": "Angry geese",
+   "concept": "Three big grey geese close together, their necks stretched out and their wings spread, hissing.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "herds them together with a long stick, as goose keepers do",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "hisses back louder and flaps harder than all three",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Clay bank",
+    "Drowned trees"
+   ],
+   "after": "The three geese sit close together in a row, with their beaks under their wings."
+  },
+  {
+   "name": "Giant beaver",
+   "concept": "A beaver as big as a cow, beating its flat tail on a hollow log to call the others.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Crafting",
+     "saws it a willow branch of just the right size",
+     "Work"
+    ],
+    [
+     "Nature",
+     "brings it a branch of fresh willow, the wood that beavers love best",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Beavers' lodge",
+    "Gnawed trees",
+    "Beaver dam"
+   ],
+   "after": "It gnaws quietly on a thick willow branch, its tail flat on the ground."
+  },
+  {
+   "name": "Giant frog",
+   "concept": "A green frog as big as a cart, its long red tongue hanging far out, ready to snap.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Athletics",
+     "catches its tongue and ties a knot in it",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "ties its tongue into a knot that never comes undone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Reed path",
+    "Beavers' lodge"
+   ],
+   "after": "It sits there puzzled, with a big knot in its tongue.",
+   "classic": "giant frog"
+  },
+  {
+   "name": "Ferry with a hole",
+   "concept": "A flat wooden ferry boat standing on two beams, with a hole in its side as big as a door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "cuts new planks and nails them over the hole",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "forges long nails and closes the hole with planks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Gnawed trees",
+    "Beaver dam",
+    "Rapids"
+   ],
+   "after": "The hole is closed with new planks and thick iron nails."
+  }
+ ]
+}

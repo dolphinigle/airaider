@@ -1,0 +1,466 @@
+{
+ "location": "The boiling lake",
+ "enemy": "Demons",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Yellow shore",
+   "concept": "A wide bare shore of bright yellow sulphur along a steaming red lake.",
+   "ground": "Hard yellow crust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Geyser field",
+   "concept": "A field of round stone mouths shooting white columns of hot water high into the air.",
+   "ground": "White stone crust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "geysers"
+  },
+  {
+   "name": "Horn rocks",
+   "concept": "Tall curved rocks like giant horns rising out of the red water, with steam drifting between them.",
+   "ground": "Black pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Huts on stilts",
+   "concept": "An abandoned fishing village of wooden huts on stilts over the red lake, its ladders and boats crusted yellow.",
+   "ground": "A wide plank pier",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steaming terraces",
+   "concept": "Dozens of round white pools, one above the other up a hillside, each of them steaming.",
+   "ground": "Smooth white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mud pools",
+   "concept": "Grey mud pools bubbling and popping between dead, twisted trees.",
+   "ground": "Dry grey clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Demon bath house",
+   "concept": "The front of a grand red bath house with smoking chimneys and two stone demons holding stone towels beside its doors.",
+   "ground": "Red paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bath changing room",
+   "concept": "A long wooden changing room with rows of coat hooks, benches, lockers and sandals made for hooves.",
+   "ground": "Damp floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boiler cellar",
+   "concept": "A low, hot cellar full of giant copper boilers, crooked pipes and glowing stove doors.",
+   "ground": "Sooty bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steam cave",
+   "concept": "A dim cave thick with white steam, with stone benches cut into its dripping walls.",
+   "ground": "Wet rounded stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great demon bath",
+   "concept": "A huge domed bath hall around a boiling red pool, with stone demons spouting hot water from the walls.",
+   "ground": "Red and white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Boiling whirlpool",
+   "concept": "A giant whirlpool of boiling red water in the lake, ringed by black rocks like claws.",
+   "ground": "A flat black rock point",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Boiling wishing basin",
+   "concept": "A round stone basin of boiling water with gold coins shining at its bottom.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fishes the coins out with a long skimming ladle",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fishes the coins out with a net on a long stick",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Demon bath house",
+    "Steaming terraces"
+   ],
+   "after": "The water still boils, and the bottom of the basin is bare."
+  },
+  {
+   "name": "Crab with a box",
+   "concept": "A giant red crab as high as a person's waist, holding a small locked box tightly in its big claw.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles it under its shell until it lets go",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that it throws up both claws",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Yellow shore",
+    "Horn rocks"
+   ],
+   "after": "The crab sits there with both claws open and empty, looking puzzled."
+  },
+  {
+   "name": "Chained man",
+   "concept": "A handsome man with a wreath of flowers on his head, chained to a tall rock as a gift for the demons, and very bored.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the chains with a chisel",
+     "Work"
+    ],
+    [
+     "Melee",
+     "strikes the chains in two",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Horn rocks",
+    "Huts on stilts"
+   ],
+   "after": "He stands in front of the rock with the open chains behind him, smiling and rubbing his wrists.",
+   "classic": "person chained to a rock"
+  },
+  {
+   "name": "Bath house thief",
+   "concept": "A catfolk woman in dark clothes, kneeling at a heap of bathers' coats and pulling a purse out of a pocket.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and wraps her in bath towels from behind",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she holds still and is wrapped up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Bath changing room",
+    "Boiler cellar"
+   ],
+   "after": "She kneels beside the coats, bound and wrapped in white towels like a mummy, only her annoyed face, ears and tail looking out."
+  },
+  {
+   "name": "Sulphur crystals",
+   "concept": "A rock overgrown with big, bright yellow crystals, thin yellow smoke rising from them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "picks out the purest crystals and seals them in jars",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the crystals off with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Geyser field",
+    "Mud pools"
+   ],
+   "after": "The rock is grey and bare, with only a few yellow crumbs on it.",
+   "classic": "sulphur crystals"
+  },
+  {
+   "name": "Trap of boiled fish",
+   "concept": "A big wicker fish trap just pulled out of the lake, packed with fish that are already boiled and steaming.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "salts the fish and packs them up in leaves",
+     "Work"
+    ],
+    [
+     "Survival",
+     "smokes them quickly over a fire, so that they keep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Huts on stilts",
+    "Yellow shore"
+   ],
+   "after": "The fish trap stands open and empty, with a few fish bones in it."
+  },
+  {
+   "name": "Bathing demon's coat",
+   "concept": "A demon lord's red velvet coat with big jewelled gold buttons, left on a wooden clothes stand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "snips the buttons off with small scissors",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "cuts the buttons off with a thin blade",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bath changing room",
+    "Steam cave"
+   ],
+   "after": "The red coat hangs open on its stand, without a single button."
+  },
+  {
+   "name": "Tub of healing mud",
+   "concept": "A stone tub full of thick, warm, steaming grey mud, with a big brush and a stack of clean towels beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "spreads the warm mud on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Lore",
+     "knows the old mud cure and paints everyone with it",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Mud pools",
+    "Steaming terraces"
+   ],
+   "after": "The stone tub is scraped empty, and the towels lie in a muddy heap."
+  },
+  {
+   "name": "Bubbling tar barrel",
+   "concept": "An open barrel of hot, bubbling black tar with a row of empty clay jars in front of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "makes the tar extra sticky and fills jars to throw at the demons' feet",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "fills the jars and ties them up for throwing, so that demons stick fast",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Boiler cellar",
+    "Huts on stilts"
+   ],
+   "after": "The barrel is empty, with black drips down its side, and the jars are gone.",
+   "classic": "bubbling tar barrel"
+  },
+  {
+   "name": "Bursting boiler",
+   "concept": "A fat copper boiler on four feet, rattling and glowing red, with steam shooting out of its seams.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "turns the stuck valve open with a big wrench",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the stuck valve open",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Boiler cellar",
+    "Bath changing room",
+    "Demon bath house"
+   ],
+   "after": "The boiler stands quiet and dull, its valve open, without any steam."
+  },
+  {
+   "name": "Horned guard goose",
+   "concept": "A big red goose with two small horns, its neck stretched out and its beak wide open, honking the alarm.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds its beak shut and strokes its neck until it is calm",
+     "Work"
+    ],
+    [
+     "Magic",
+     "takes its voice away with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Mud pools",
+    "Geyser field",
+    "Steaming terraces"
+   ],
+   "after": "It sits there silently with its beak shut and its feathers puffed up, deeply offended."
+  },
+  {
+   "name": "Rough bath attendant",
+   "concept": "A huge demon with a boar's head and a towel over his shoulder, cracking his knuckles beside a stone massage bench.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "shows him how to knead a back without breaking it",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "bears the whole massage without one sound, and he is impressed",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Steam cave",
+    "Bath changing room"
+   ],
+   "after": "He sits on the stone bench with a happy grin and his big hands folded in his lap."
+  },
+  {
+   "name": "Bath ticket seller",
+   "concept": "A stern demon woman with horns and glasses at a small ticket desk, a locked iron turnstile beside her blocking the way.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "talks her into a cheap group ticket",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "introduces the squad as the bath inspectors",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "paints tickets that look quite real",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Demon bath house",
+    "Steaming terraces",
+    "Geyser field"
+   ],
+   "after": "She waves the squad on with a polite smile, and the turnstile stands open."
+  }
+ ]
+}

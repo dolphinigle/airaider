@@ -1,0 +1,465 @@
+{
+ "location": "The great dam",
+ "enemy": "Constructs",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Foot of the dam",
+   "concept": "A green river bank below a dam wall as high as a cliff, with thin jets of water shooting out of its stones.",
+   "ground": "Short river grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish stairs",
+   "concept": "A long stair of stone basins beside the dam, with water running down from step to step so that fish can climb.",
+   "ground": "Flat wet stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Three-wheel watermill",
+   "concept": "An old stone watermill against the side of the dam, with three wooden wheels turning one above the other.",
+   "ground": "Packed mill yard earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "watermill"
+  },
+  {
+   "name": "Road on the dam",
+   "concept": "A straight stone road along the top of the dam, with iron lamps on its wall and the wide blue lake behind it.",
+   "ground": "Broad paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lake landing",
+   "concept": "A timber landing on the lake, with a small crane, moored flat barges and wooded hills behind.",
+   "ground": "Sun-bleached planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sluice gates",
+   "concept": "A row of huge iron sluice gates in stone frames under a long roof, with white water foaming through below them.",
+   "ground": "A wet stone walkway",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pump hall",
+   "concept": "A long bright hall of white tiles, with a row of brass pumps as big as elephants under tall arched windows.",
+   "ground": "Clean checkered tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dam boiler room",
+   "concept": "A low brick cellar with three round black boilers, their little fire doors glowing red, and heaps of coal beside them.",
+   "ground": "Coal-dusted bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "boiler room"
+  },
+  {
+   "name": "Tunnel in the dam",
+   "concept": "A narrow arched tunnel deep inside the dam, with water trickling down its mossy walls and small lamps in iron cages.",
+   "ground": "Damp grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Workers' break room",
+   "concept": "A plain little room with a long table and a row of lockers, and one thick round window looking out under the lake.",
+   "ground": "Scuffed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant wheel shaft",
+   "concept": "A stone shaft as high as a church, with one gigantic iron water wheel turning in it under a roaring waterfall.",
+   "ground": "A wide wet stone platform",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Dam control hall",
+   "concept": "A round hall with a wall of brass wheels, levers and dials on both sides of a huge window behind the waterfall.",
+   "ground": "Shining brass-edged tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Brass pay clerk",
+   "concept": "A brass clerk with a painted moustache behind a small desk, its hands spread over trays of gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "frees the tired soul in the brass from its duty",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "signs the names of a hundred workers in its pay book",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Workers' break room",
+    "Pump hall"
+   ],
+   "after": "It sits behind the desk with its hands in its lap, and all the trays are empty."
+  },
+  {
+   "name": "Fish trap",
+   "concept": "A round wicker fish trap on wooden legs, with a small locked box inside among snapping river crabs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "opens the lid and pulls the box out with a hooked stick",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "opens the lid and lifts the box out with long pincers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Fish stairs",
+    "Lake landing"
+   ],
+   "after": "The lid of the trap is open, and only the crabs are left inside."
+  },
+  {
+   "name": "Stuck diver",
+   "concept": "A broad-shouldered man in a heavy diving suit, sitting on a crate and pulling with both hands at his round brass helmet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "loosens the rusted screws at his neck",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds him down with one foot and pulls the helmet off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Lake landing",
+    "Sluice gates"
+   ],
+   "after": "He sits on the crate with a red, laughing face and wild hair, the brass helmet in his lap."
+  },
+  {
+   "name": "Saboteur",
+   "concept": "A big orc man with a sooty face, sitting on a wheelbarrow and fixing a long fuse to a small powder barrel.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "points out that he is standing below the dam himself",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells him about the villages down the river until he is ashamed",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "growls at him to lie down in his own wheelbarrow",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Foot of the dam",
+    "Tunnel in the dam"
+   ],
+   "after": "He lies folded up in the wheelbarrow, roped hand and foot, with a sour face, and the barrel beside him has no fuse.",
+   "classic": "saboteur"
+  },
+  {
+   "name": "Giant river mussel",
+   "concept": "A dark blue mussel as high as a person's waist, open just a crack, with a shining pearl as big as a fist inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "sprinkles it with cool lake water until it opens by itself",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "loosens the strong muscle with a thin knife and takes the pearl out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Fish stairs",
+    "Foot of the dam"
+   ],
+   "after": "The mussel stands wide open, white inside, and the pearl is gone."
+  },
+  {
+   "name": "Stack of flour sacks",
+   "concept": "A high stack of plump white flour sacks on a wooden pallet, a few of them torn at the seams.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "feels which flour is dry and takes only the good sacks",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews up the torn sacks so that nothing runs out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Three-wheel watermill",
+    "Lake landing"
+   ],
+   "after": "The wooden pallet is empty and white with flour dust."
+  },
+  {
+   "name": "Silver model dam",
+   "concept": "A model of the dam in shining silver, under a glass dome on a small round table.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "lifts the glass and takes the silver out without a sound",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts the glass with a spell and lets the silver float out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Workers' break room",
+    "Pump hall"
+   ],
+   "after": "The glass dome stands on the table with nothing under it."
+  },
+  {
+   "name": "Pan of trout",
+   "concept": "A big iron pan with six fat trout on a small round stove, half fried.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fries the trout in butter and herbs for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "turns the fish until they are done and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Three-wheel watermill",
+    "Workers' break room"
+   ],
+   "after": "The stove is cold, and only fish bones are left in the pan."
+  },
+  {
+   "name": "Rubber boots and gloves",
+   "concept": "A wooden rack with a row of thick black rubber boots below and long rubber gloves above.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "takes the big gloves in, so that they fit everyone",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that a machine's lightning cannot pass them, and gives them to everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Pump hall",
+    "Tunnel in the dam"
+   ],
+   "after": "The wooden rack is empty."
+  },
+  {
+   "name": "Leaking gas pipe",
+   "concept": "A thick iron pipe coming out of the ground and bending back into it, green gas hissing out of a crack at its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "binds the crack with cloth and resin that turns as hard as stone",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "hammers a tight iron band around the crack",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Dam boiler room",
+    "Tunnel in the dam"
+   ],
+   "after": "A thick, tight band closes the crack, and the air around the pipe is clear.",
+   "classic": "leaking gas pipe"
+  },
+  {
+   "name": "Steam whistle",
+   "concept": "A brass steam whistle on a small round boiler, as high as a person, hot coals under it and the first steam puffing out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots a hole in the boiler, and the water puts the fire out",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "knocks the hot coals out from under it with one sweep",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dam boiler room",
+    "Road on the dam"
+   ],
+   "after": "The fire under the boiler is out, and no steam comes from the whistle."
+  },
+  {
+   "name": "Angry giant beaver",
+   "concept": "A beaver as big as a bear, sitting on a gnawed wooden beam and baring its long orange teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a fresh willow branch and speaks to it quietly",
+     "Talk"
+    ],
+    [
+     "Nature",
+     "cuts it a fresh willow branch, the wood that beavers like best",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Foot of the dam",
+    "Sluice gates"
+   ],
+   "after": "It sits on the beam, happily gnawing at a fresh green branch in its paws."
+  },
+  {
+   "name": "Broken lift",
+   "concept": "An open iron lift cage hanging crooked between its four posts, stuck out of reach with a jammed chain.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knows such lifts from the mines, and frees the chain",
+     "Work"
+    ],
+    [
+     "Magic",
+     "pulls the cage straight and down with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Road on the dam",
+    "Sluice gates",
+    "Pump hall"
+   ],
+   "after": "The cage stands level on the ground between its posts, with its door open.",
+   "classic": "broken lift"
+  }
+ ]
+}

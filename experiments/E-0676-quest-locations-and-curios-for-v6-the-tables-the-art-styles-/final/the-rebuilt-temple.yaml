@@ -1,0 +1,185 @@
+location: The rebuilt temple
+enemy: Cultists
+land: Ruins
+rooms:
+- name: Fallen columns
+  concept: Huge broken columns lying in the long grass like felled trees, with thick ivy on them.
+  ground: A dry dirt road
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Builders' camp"
+  concept: Rows of patched tents around cooking fires, with tools, buckets and red flags between them.
+  ground: Trampled earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Stonecutters' yard"
+  concept: A yard full of square white stone blocks, with two tall wooden cranes standing over them.
+  ground: Stone chips and dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lime kiln
+  concept: A round stone oven as high as a house, with white smoke at its top and a red glow in its mouth.
+  ground: Chalky white earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Temple front
+  concept: A wide temple front of old grey columns and new red ones, all wrapped in wooden scaffolding.
+  ground: Old marble paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Carpenters' shed"
+  concept: A long open shed with saw benches, heaps of planks, and two huge doors that are only half finished.
+  ground: Earth under wood shavings
+  cover: half covered
+  holds: [fight, curio]
+- name: Tree hall
+  concept: A temple hall without a roof, with old trees growing between its columns and pulleys hanging from their branches.
+  ground: Mossy marble slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: High scaffold
+  concept: The top of a tall scaffold, with ropes, beams and ladders around it, and treetops far below.
+  ground: Broad new planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Goddess wall
+  concept: A tall hall with a wall picture of a kind goddess, one half of it already painted over with a red horned god.
+  ground: A worn mosaic floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Digging pit
+  concept: A deep square pit with ladders and wooden props, the walls of an even older temple showing in its sides.
+  ground: Packed yellow clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bronze foundry
+  concept: A dark hall with a giant bronze hand, still glowing red, in a deep brick pit between roaring furnaces.
+  ground: Sooty bricks
+  cover: indoors
+  holds: [fight, boss]
+- name: Unfinished dome
+  concept: A vast round hall under the bare wooden ribs of a dome, with a giant red god in scaffolding at its back.
+  ground: New red marble
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Wage chest
+  concept: "An iron-bound chest with three big padlocks, standing on a low builder's cart."
+  kind: thing
+  skills:
+  - [Smithing, knocks the three locks off with a hammer, Work]
+  - [Roguery, picks the three locks one after the other, Work]
+  holds: [gold]
+  rooms: ["Builders' camp", "Carpenters' shed"]
+  after: The lid is open, the locks hang loose, and the chest is empty.
+- name: Box in mortar
+  concept: A big block of hard grey mortar, with one half of a small locked box sticking out of it.
+  kind: thing
+  skills:
+  - [Mining, chops the box out with a pickaxe, Work]
+  - [Alchemy, softens the mortar with strong vinegar and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Lime kiln, "Stonecutters' yard", Digging pit]
+  after: The block has a square, empty hole in it.
+- name: Unpaid stonemason
+  concept: A strong woman in dusty work clothes, sitting on a marble block and turning her empty purse upside down.
+  kind: person
+  skills:
+  - [Negotiation, pays her first wages into the purse at once, Talk]
+  - [Leadership, tells her that in this company everybody gets a fair share, Talk]
+  holds: [recruit]
+  rooms: ["Stonecutters' yard", Temple front]
+  after: She sits on the block with a big smile, a stone hammer over her shoulder.
+- name: False prophet
+  concept: An orc man in a white robe, standing in a wheelbarrow and holding up a turnip as a holy relic.
+  kind: person
+  skills:
+  - [Spirit, "lets a real holy light shine, and he falls to his knees", Attack]
+  - [Intimidation, roars at him to get down on his knees, Angry]
+  holds: [captive]
+  rooms: ["Builders' camp", Temple front]
+  after: He sits in the wheelbarrow with a sour face, his wrists roped and more rope wound from his shoulders to his knees.
+  classic: false prophet
+- name: Giant bronze head
+  concept: The huge bronze head of an old god, lying on one ear, its curly beard shining like gold.
+  kind: thing
+  skills:
+  - [Smithing, cuts the shining beard off with hammer and chisel, Work]
+  - [Melee, chops the shining beard off, Attack]
+  holds: [material]
+  rooms: [Fallen columns, Digging pit]
+  after: The head lies there with a smooth, bare chin.
+- name: Timber stack
+  concept: "A neat stack of long, smooth beams, as high as a person's chest."
+  kind: thing
+  skills:
+  - [Crafting, saws the beams into planks and ties them into bundles, Work]
+  - [Survival, "ties the beams together, so that they can be dragged through the woods", Work]
+  holds: [goods]
+  rooms: ["Carpenters' shed", Lime kiln]
+  after: Only one short, crooked beam is left on two blocks of wood.
+  classic: timber stack
+- name: Golden roof bird
+  concept: A golden bird with spread wings, made for the temple roof and tied to a wooden stand with many ropes.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the tangled knots with patient fingers, Work]
+  - [Athletics, pulls it out from under the ropes and carries it off, Work]
+  holds: [valuable item]
+  rooms: [High scaffold, Temple front]
+  after: The wooden stand is empty, with loose ropes hanging from it.
+- name: Goddess with a jug
+  concept: A mossy stone goddess holding a jug over a dry basin.
+  kind: thing
+  skills:
+  - [Spirit, "prays to her, and healing water flows again", "Work, then all Rest"]
+  - [Mining, "clears the stones out of the pipe, and healing water flows again", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Tree hall, Goddess wall]
+  after: Clear, shining water runs from her jug into the basin.
+- name: Model of the temple
+  concept: A table with a wooden model of the finished temple on it, its roof closed.
+  kind: thing
+  skills:
+  - [Crafting, takes it apart and shows everyone the hidden ways in, Work]
+  - [Lore, opens it and explains where the guards must be standing, Work]
+  holds: [next fight easier]
+  rooms: ["Carpenters' shed", High scaffold]
+  after: Its roof is lifted off, and all its little rooms and secret doors can be seen.
+- name: Shaky scaffold
+  concept: A wooden scaffold twice as high as a person, loaded with stones, with one of its legs cracked.
+  kind: thing
+  skills:
+  - [Crafting, nails a thick new leg to it, Work]
+  - [Athletics, holds it up on one shoulder until a new leg is in place, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Stonecutters' yard", Temple front, Goddess wall]
+  after: The scaffold stands straight on a thick new leg.
+- name: Forewoman with a whistle
+  concept: A strict catfolk woman sitting on a crate, a building plan under her arm and a whistle at her lips.
+  kind: person
+  skills:
+  - [Artistry, whistles the tune for the end of work before she can, Work]
+  - [Leadership, "gives everyone the day off, in the voice of a master builder", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [High scaffold, "Builders' camp", Lime kiln]
+  after: She leans back on her crate with her feet stretched out, and the whistle hangs from her neck.
+- name: Statue with a hammer
+  concept: A stone statue with glowing red eyes, its big stone hammer raised over its head.
+  kind: thing
+  skills:
+  - [Magic, breaks the spell that moves it, Attack]
+  - [Ranged, shoots out its glowing eyes, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Goddess wall, Digging pit, Tree hall]
+  after: Its eyes are dark, and the hammer rests on the ground.
+- name: Hungry stone face
+  concept: A giant stone face with its lips pressed together, blocking the way, with an empty stone bowl in front of it.
+  kind: thing
+  skills:
+  - [Cooking, "fills the bowl with hot stew, and the face opens its mouth to eat", Work]
+  - [Nature, "fills the bowl with ripe figs, and the face opens its mouth to eat", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Fallen columns, Tree hall, Temple front]
+  after: Its mouth is wide open like a doorway, and the way leads through it.
+  classic: stone face that must be fed

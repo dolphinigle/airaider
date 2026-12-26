@@ -1,0 +1,460 @@
+{
+ "location": "The bear temple",
+ "enemy": "Beasts",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Paw-print road",
+   "concept": "A paved road between giant mossy firs, every stone of its border carved with the print of a bear's paw.",
+   "ground": "Mossy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bear gate",
+   "concept": "A stone gateway held up by two carved bears standing on their hind legs, hung with ivy.",
+   "ground": "Flat stones and fir needles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Overgrown temple",
+   "concept": "The front of an old stone temple half swallowed by the forest, with trees growing out of its roof and steps.",
+   "ground": "Mossy stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "overgrown temple"
+  },
+  {
+   "name": "Roofless pillar hall",
+   "concept": "A long hall without a roof, its thick mossy pillars standing in deep green ferns.",
+   "ground": "Cracked temple tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Honey store",
+   "concept": "A small golden-lit room with stone shelves full of clay honey jars and round yellow cakes of wax.",
+   "ground": "Sticky brown stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Winter sleeping hall",
+   "concept": "A dim, round hall with deep stone hollows full of furs along its wall, where the priests sleep through the winter.",
+   "ground": "Thick dry leaves",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Offering grove",
+   "concept": "A ring of old trees with ribbons, bells, bones and little wooden bears hanging from all their branches.",
+   "ground": "Soft forest grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green pool court",
+   "concept": "A square stone courtyard around a still green pool full of water lilies, with ferns growing from its walls.",
+   "ground": "Wet stone tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Corridor of carvings",
+   "concept": "A long, narrow corridor, its wall one endless stone carving of people and bears dancing together.",
+   "ground": "Smooth worn stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Root chamber",
+   "concept": "A stone chamber where the roots of a giant tree have burst through the roof and wrapped around an altar.",
+   "ground": "Worn flat flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall inside the bear",
+   "concept": "A tall hall inside the giant stone bear, with ribs of stone and warm light falling in through its open mouth.",
+   "ground": "Polished brown stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great stone bear",
+   "concept": "A sitting stone bear as tall as a tower, green with moss, with the forest growing up to its shoulders.",
+   "ground": "A round stone terrace",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone paw with gold",
+   "concept": "A giant stone paw broken off a statue, gold coins lying in its palm behind a tangle of long thorns.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "makes the thorns draw back",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "reaches in with thickly padded gloves",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Paw-print road",
+    "Overgrown temple"
+   ],
+   "after": "The thorns are pushed apart, and the stone palm is empty."
+  },
+  {
+   "name": "Offering tree",
+   "concept": "A small dead tree hung with ribbons, little bells and gifts, one of them a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through its string, and the box falls",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "cuts it down without making a single bell ring",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Offering grove",
+    "Bear gate"
+   ],
+   "after": "The ribbons and bells still hang in the tree, and the box is gone."
+  },
+  {
+   "name": "Man covered in honey",
+   "concept": "An elf man tied up in a big stone bowl, honey running down his hair and shirt, left as a snack for the bears.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "cuts his ropes with one clean stroke",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "cuts him loose with a hunting knife",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Overgrown temple",
+    "Green pool court"
+   ],
+   "after": "He stands in the bowl free and laughing, and licks the honey off his fingers."
+  },
+  {
+   "name": "Beast master",
+   "concept": "A tall woman in a cloak of bear fur, sitting beside a heavy wooden yoke for her beasts and plaiting a whip.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "asks if she could carry what her beasts carry, and she has to prove it",
+     "Talk"
+    ],
+    [
+     "Athletics",
+     "sneaks up and lifts the yoke onto her neck",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Winter sleeping hall",
+    "Roofless pillar hall"
+   ],
+   "after": "She kneels with the yoke across her own neck, her wrists roped to both its ends, scowling.",
+   "classic": "beast master"
+  },
+  {
+   "name": "Bear skeleton",
+   "concept": "The skeleton of a huge bear sitting upright against a mossy rock, with long claws of pure silver.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "takes the silver claws off with pincers",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the soul of the bear for its claws, and they come loose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Corridor of carvings",
+    "Root chamber"
+   ],
+   "after": "The skeleton sits there with bare paws, without a single claw."
+  },
+  {
+   "name": "Giant jar of mead",
+   "concept": "A clay jar as tall as a person, painted with bears and full of golden mead, with a row of empty jugs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes it, spices it and fills the jugs",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "clears the mead with a pinch of powder and fills the jugs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Honey store",
+    "Winter sleeping hall"
+   ],
+   "after": "The jar is empty, with a last golden drop on its rim, and the jugs are gone."
+  },
+  {
+   "name": "Statue with a bowl",
+   "concept": "A mossy stone statue of a priestess, holding a golden bowl tightly in both hands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "says the old words of thanks, and her hands open",
+     "Work"
+    ],
+    [
+     "Mining",
+     "taps on her stone fingers until they open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Green pool court",
+    "Corridor of carvings"
+   ],
+   "after": "Her stone hands are open and empty."
+  },
+  {
+   "name": "Bear-head fountain",
+   "concept": "A stone pillar with a bear's head, warm clear water running from its mouth into a round bowl.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the water, and it closes everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "washes everyone's wounds in the warm water and binds them",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Green pool court",
+    "Roofless pillar hall"
+   ],
+   "after": "The bear's mouth is dry, and the bowl below it is empty."
+  },
+  {
+   "name": "Pot of bear paint",
+   "concept": "A stone pot of red war paint with brushes in it, beside a wooden head painted with the face of a bear.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints a bear's face on everyone, and the beasts respect it",
+     "Work"
+    ],
+    [
+     "Lore",
+     "paints everyone with the old signs that give a bear's strength",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Bear gate",
+    "Winter sleeping hall"
+   ],
+   "after": "The pot is empty, and the brushes lie beside the wooden head."
+  },
+  {
+   "name": "Beehive in a stump",
+   "concept": "A hollow tree stump with a golden beehive in it, and hundreds of angry bees crawling all over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "puffs cool smoke over them, as beekeepers do, until they all go in",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes it cool and dark around the hive, and they go to sleep",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Offering grove",
+    "Paw-print road",
+    "Honey store"
+   ],
+   "after": "The hive is quiet, with not one bee outside.",
+   "classic": "beehive"
+  },
+  {
+   "name": "Drum with ghost paws",
+   "concept": "A big fur-covered drum on a stand, beaten by two pale blue ghostly bear paws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "sends the ghost of the bear to its rest",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "drums along to the end of the song, and the ghost is content",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Roofless pillar hall",
+    "Corridor of carvings"
+   ],
+   "after": "The drum stands there in silence, and the ghostly paws are gone."
+  },
+  {
+   "name": "Bear-man guard",
+   "concept": "A huge man with the head and fur of a brown bear, sitting on a stone block with a club across his knees, growling.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "greets him politely and asks for leave to pass",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "growls back deeper than he does",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Root chamber",
+    "Bear gate"
+   ],
+   "after": "He bows his furry head, and the club lies on the ground."
+  },
+  {
+   "name": "Giant sleeping bear",
+   "concept": "A brown bear as big as a haystack, fast asleep between two broken pillars and filling the whole gap.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its side until it rolls over",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "lures it aside in its sleep with a warm honey cake",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Bear gate",
+    "Overgrown temple",
+    "Roofless pillar hall"
+   ],
+   "after": "It snores on against one of the pillars, with a wide gap beside it.",
+   "classic": "huge sleeping beast in the way"
+  }
+ ]
+}

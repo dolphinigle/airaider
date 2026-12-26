@@ -1,0 +1,185 @@
+location: The melted city
+enemy: Dragons
+land: Ruins
+rooms:
+- name: Sagging gate towers
+  concept: Two high gate towers of a city, melted and leaning against each other like old candles.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dripping street
+  concept: A street of tall houses, their stone fronts run down in long drips over doors and windows.
+  ground: Smooth grey cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sagging bridge
+  concept: A stone bridge that hangs down in its middle like a rope, over a dry river bed.
+  ground: A paved river bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wilted lamp square
+  concept: A small round square where all the iron street lamps are bent down like wilted flowers.
+  ground: Round paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Melted church
+  concept: A church with thin, crooked pillars and half a roof, its coloured windows run down the walls in bright stripes.
+  ground: Cracked church tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Avenue of melted heroes
+  concept: A wide avenue with bronze heroes and horses on high stone bases, all melted out of shape.
+  ground: Wide flat stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ash park
+  concept: A city park under deep grey ash, with black bare trees and the backs of iron benches looking out.
+  ground: Smooth grey ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken bank
+  concept: The hall of a rich bank, with bent iron counters and a huge round vault door hanging from one hinge.
+  ground: Dusty marble
+  cover: indoors
+  holds: [fight, curio]
+- name: City sewer
+  concept: A long brick sewer under the city, long dry, with melted stone hanging from its roof like icicles.
+  ground: A dry brick walkway
+  cover: indoors
+  holds: [fight, curio]
+- name: Row of open houses
+  concept: A row of narrow houses that have lost their front walls, so that every room and staircase can be seen.
+  ground: Rough bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bent tower square
+  concept: A big square where the highest tower of the city has bent right over, until its top touches the ground.
+  ground: Black glassy stone
+  cover: outdoors
+  holds: [fight, boss]
+- name: Melted throne hall
+  concept: A roofless palace hall with sunken golden domes around it, its golden throne melted and run down the steps.
+  ground: Cracked red marble
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Locked safe
+  concept: An iron safe as high as a person's chest, melted at one corner, its thick door still locked.
+  kind: thing
+  skills:
+  - [Roguery, listens to the lock and turns the wheel until it clicks, Work]
+  - [Smithing, cuts through the hinges with a chisel, Work]
+  holds: [gold]
+  rooms: [Broken bank, Row of open houses]
+  after: The thick door hangs open, and the safe is empty.
+  classic: locked safe
+- name: Fireplace without a house
+  concept: A brick fireplace with its chimney, standing all alone, a small iron box looking out behind a loose brick.
+  kind: thing
+  skills:
+  - [Crafting, takes the bricks around the box out one by one, Work]
+  - [Lore, "knows that people hid their savings there, and finds the right brick", Work]
+  holds: [loot box]
+  rooms: [Row of open houses, Ash park]
+  after: There is a dark empty hole in the chimney, with the loose brick lying below it.
+- name: Man under rubble
+  concept: A dusty man in a builder's apron, stuck under a heap of stones up to his waist, his chin in his hand.
+  kind: person
+  skills:
+  - [Athletics, lifts the heaviest stones off him, Work]
+  - [Mining, digs him out with a shovel, Work]
+  holds: [recruit]
+  rooms: [Dripping street, Melted church]
+  after: He sits on top of the heap of stones, laughing and showing off his strong arms.
+  classic: person under rubble
+- name: Looter with a wheelbarrow
+  concept: A wolfkin woman bending over a wheelbarrow and filling it with half-melted silver candlesticks.
+  kind: person
+  skills:
+  - [Leadership, arrests her in the name of the city, Talk]
+  - [Roguery, creeps up and tips her into her own wheelbarrow, Walk]
+  holds: [captive]
+  rooms: [Broken bank, Melted church]
+  after: She sits in her own wheelbarrow and sulks, her wrists and ankles roped, the candlesticks in a heap beside it.
+- name: Fire flower bush
+  concept: A black bush growing out of a heap of ash, its flowers made of small orange flames.
+  kind: thing
+  skills:
+  - [Nature, cuts the flowers so carefully that they go on burning, Work]
+  - [Alchemy, picks the flowers with tongs and seals them in jars, Work]
+  holds: [material]
+  rooms: [Ash park, Sagging bridge]
+  after: The black bush stands in the ash without a single flower.
+- name: Cart of roasted nuts
+  concept: A handcart full of burst sacks of nuts, roasted golden brown by the dragon's fire.
+  kind: thing
+  skills:
+  - [Cooking, "tastes the nuts, salts them and packs the good ones", Work]
+  - [Tailoring, sews the burst sacks up again, Work]
+  holds: [goods]
+  rooms: [Wilted lamp square, Dripping street]
+  after: The handcart is empty except for a few nutshells.
+- name: Ghost jeweller
+  concept: The pale blue ghost of a woman behind a small counter, guarding a diamond necklace on a velvet stand.
+  kind: person
+  skills:
+  - [Negotiation, haggles until she sells it for a single coin, Talk]
+  - [Lore, "pays with an old coin from her own time, and she is delighted", Work]
+  holds: [valuable item]
+  rooms: [Dripping street, Broken bank]
+  after: She smiles at one coin on the counter in front of her, and the velvet stand is empty.
+- name: Half-melted fountain
+  concept: A small stone fountain, half melted, with clear cold water still running into its round basin.
+  kind: thing
+  skills:
+  - [Doctor, "washes and cools everyone's burns and wounds", "Work, then all Rest"]
+  - [Spirit, "blesses the water, so that it closes every wound", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Wilted lamp square, Avenue of melted heroes]
+  after: The basin is empty, and only one last drop hangs from the spout.
+- name: Old fire engine
+  concept: A red fire engine on four wheels, with a water tank, a bent pump handle and a long hose.
+  kind: thing
+  skills:
+  - [Crafting, "mends the pump and fills the tank, against the dragons' fire", Work]
+  - [Smithing, hammers the pump handle straight and fills the tank, Work]
+  holds: [next fight easier]
+  rooms: [Wilted lamp square, Sagging gate towers]
+  after: The pump handle is straight, the red paint shines, and water drips from the end of the hose.
+- name: Kobold on a powder barrel
+  concept: A kobold sitting on a barrel of black powder and playing with a burning match.
+  kind: person
+  skills:
+  - [Negotiation, asks him to think about what he is sitting on, Talk]
+  - [Ranged, shoots the burning match out of his fingers, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [City sewer, Row of open houses]
+  after: He sits very still on the barrel with wide eyes, and the match lies dead on the ground.
+- name: Drake with a stuck foot
+  concept: A brown drake as big as a horse, one foot stuck in a lump of melted stone, roaring for the other drakes.
+  kind: animal
+  skills:
+  - [Mining, chips the stone off its foot with a small pickaxe, Work]
+  - [Animal Handling, calms it and helps it to pull the foot out, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Ash park, Sagging bridge]
+  after: It lies there quietly and licks its free foot, the broken lump of stone beside it.
+- name: Living statue
+  concept: A half-melted bronze statue of a warrior on a stone base, swinging its big fist at everyone who passes.
+  kind: thing
+  skills:
+  - [Melee, strikes its arm down and beats it until it stands still, Attack]
+  - [Spirit, drives the angry spirit out of the bronze, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Avenue of melted heroes, Melted church]
+  after: The bronze warrior stands stiff on its base, its arm hanging down and its eyes dark.
+  classic: living statue
+- name: Melted archway
+  concept: A stone archway closed by a thick curtain of melted stone, run down like wax.
+  kind: thing
+  skills:
+  - [Mining, breaks a way through with a pickaxe, Work]
+  - [Magic, makes the stone soft again and pushes it apart, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Sagging gate towers, City sewer, Sagging bridge]
+  after: There is a big hole in the middle of the stone curtain, and the way through the arch is open.

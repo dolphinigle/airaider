@@ -1,0 +1,460 @@
+{
+ "location": "The hoard cavern",
+ "enemy": "Dragons",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Scorched cave mouth",
+   "concept": "A huge cave mouth of black, melted rock, with burned shields and broken spears piled up at its sides.",
+   "ground": "Flat scorched rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel of empty armour",
+   "concept": "A long tunnel with hundreds of empty suits of armour leaning against both walls.",
+   "ground": "Smooth grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kobold sorting cave",
+   "concept": "A low cave full of the kobolds' little shelves and baskets, with stolen cups, spoons and candlesticks sorted by size.",
+   "ground": "Swept stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of statues",
+   "concept": "A wide cave where stolen statues of kings and heroes stand in rows, in marble, bronze and gold.",
+   "ground": "Old marble slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hall of statues"
+  },
+  {
+   "name": "Golden stream",
+   "concept": "An underground stream so full of gold coins that its water shines yellow.",
+   "ground": "A flat stone bank",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Heap of thrones",
+   "concept": "A round cave with the thrones of twenty kings thrown on one heap up to its roof.",
+   "ground": "Bare brown rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Purple crystal crack",
+   "concept": "A narrow, very high crack in the rock, its walls covered with purple crystals.",
+   "ground": "Flat dark rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon's bath",
+   "concept": "A cave with a steaming round pool with a golden rim, and scrubbing brushes as big as brooms beside it.",
+   "ground": "Wet stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stolen paintings cave",
+   "concept": "A cave with huge paintings in golden frames leaning against its walls, one in front of the other.",
+   "ground": "Many old carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Melted gold cave",
+   "concept": "A cave whose walls are covered with melted gold that has run down and set in thick drips.",
+   "ground": "Smooth golden floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave of crowns",
+   "concept": "A high round cave with ledges cut into its walls all the way up, and crowns standing on every ledge.",
+   "ground": "Polished black rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Dragon's hoard",
+   "concept": "A vast cavern with hills of gold coins, and in their middle a hollow shaped like a sleeping dragon.",
+   "ground": "Flat trampled coins",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "dragon's hoard"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Kobold coin counter",
+   "concept": "A kobold with round glasses at a little table, stacking gold coins and writing in a thick book.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "shows him a mistake in his book, and he starts all over",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "sneaks up and sweeps the coins into a sack",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Kobold sorting cave",
+    "Heap of thrones"
+   ],
+   "after": "He bends over his book with his nose on the page, and the stacks of coins are gone."
+  },
+  {
+   "name": "Stone king with a box",
+   "concept": "A stone statue of a king, holding a small iron box tightly in both hands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the stone fingers off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "carves the box free with a fine chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Hall of statues",
+    "Stolen paintings cave"
+   ],
+   "after": "The stone king holds out two hands without fingers, and the box is gone."
+  },
+  {
+   "name": "Man turned to gold",
+   "concept": "A wolfkin warrior turned into solid gold, with only one hand still alive and waving for help.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "washes the gold off him with a strong potion",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "breaks the curse with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hall of statues",
+    "Melted gold cave"
+   ],
+   "after": "He stands there alive and laughing, with thin flakes of gold around his feet."
+  },
+  {
+   "name": "Thief with three crowns",
+   "concept": "An elf man in dark clothes, kneeling with three crowns on his head and filling his own boots with gold coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers him a golden chain, and he holds out both hands for it",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he drops everything and gives up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Golden stream",
+    "Heap of thrones"
+   ],
+   "after": "He kneels there barefoot and sour, a thick golden chain wound around his chest and wrists, the crowns still on his head.",
+   "classic": "thief in the act"
+  },
+  {
+   "name": "Broken magic swords",
+   "concept": "A barrel full of broken swords, their blades still glowing blue.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the glowing steel off the handles",
+     "Work"
+    ],
+    [
+     "Magic",
+     "calls the glowing pieces out of the barrel with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Tunnel of empty armour",
+    "Kobold sorting cave"
+   ],
+   "after": "Only the plain handles are left in the barrel, and the blue glow is gone."
+  },
+  {
+   "name": "Kings' cloaks",
+   "concept": "A long wooden clothes rack with the cloaks of many kings, in red and blue velvet with white fur.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the burn holes and folds the cloaks up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the kings by their colours and takes the costliest cloaks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Stolen paintings cave",
+    "Dragon's bath"
+   ],
+   "after": "The clothes rack is empty."
+  },
+  {
+   "name": "Crown on a skull",
+   "concept": "A king's skull on a stone pillar, with glowing green eyes and a golden crown full of jewels.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "gives the dead king his peace at last",
+     "Attack"
+    ],
+    [
+     "Negotiation",
+     "talks him into giving up the heavy crown after all these years",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Tunnel of empty armour",
+    "Purple crystal crack"
+   ],
+   "after": "The skull sits on its pillar without the crown, its eyes dark.",
+   "classic": "crown on a skull"
+  },
+  {
+   "name": "King's medicine cabinet",
+   "concept": "A white cabinet with golden doors standing open, full of little crystal bottles and rolls of bandage.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "dresses everyone's wounds with a king's bandages",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "finds the healing potions that are still good",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dragon's bath",
+    "Kobold sorting cave"
+   ],
+   "after": "The golden doors stand open, and only empty crystal bottles are left inside."
+  },
+  {
+   "name": "Dragon's dinner bowl",
+   "concept": "A golden bowl as big as a bathtub, piled high with raw steaks for the dragon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "covers the meat with peppercorns, to give the dragon a bellyache",
+     "Work"
+    ],
+    [
+     "Nature",
+     "covers the meat with poppy seeds, to make the dragon sleepy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Scorched cave mouth",
+    "Dragon's bath"
+   ],
+   "after": "The steaks are covered with a thick layer of little black seeds."
+  },
+  {
+   "name": "Dancing swords",
+   "concept": "Five enchanted swords whirling around in a ring on their points, like dancers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks them down one after the other",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "breaks the spell that makes them dance",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Melted gold cave",
+    "Golden stream"
+   ],
+   "after": "The five swords lie still in a heap on the ground."
+  },
+  {
+   "name": "Shouting harp",
+   "concept": "A golden harp with the head of a woman, shouting for the dragon at the top of her voice.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays such a lovely tune on her that she falls silent",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "strings her with soft new silk, and she is happy at last",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Stolen paintings cave",
+    "Heap of thrones"
+   ],
+   "after": "She smiles with her eyes and her mouth closed, and her strings are still."
+  },
+  {
+   "name": "Chest that bites",
+   "concept": "A treasure chest with its lid wide open, long sharp teeth along its edge and a thick red tongue hanging out.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Roguery",
+     "throws in a coin and buckles it shut when it snaps",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "strokes its lid until it closes its mouth, and buckles it shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Golden stream",
+    "Purple crystal crack"
+   ],
+   "after": "Two leather belts hold the lid shut, with the tip of the tongue hanging out.",
+   "classic": "mimic (a chest that bites)"
+  },
+  {
+   "name": "Golden barred gate",
+   "concept": "A locked gate of thick golden bars between two stone posts, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "bends the bars apart, for gold is soft",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "heats the bars and bends them apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Scorched cave mouth",
+    "Tunnel of empty armour",
+    "Purple crystal crack"
+   ],
+   "after": "The golden bars are bent wide apart in the middle, and the way through is open."
+  }
+ ]
+}

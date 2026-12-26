@@ -1,0 +1,459 @@
+{
+ "location": "The dragon's peak",
+ "enemy": "Dragons",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Snowy pass",
+   "concept": "A narrow pass between two steep snowy slopes, with old stone waymarkers leaning in the wind.",
+   "ground": "Trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "snowy pass"
+  },
+  {
+   "name": "Clawed cliff",
+   "concept": "A high wall of black rock with claw marks in it as long as ships.",
+   "ground": "A broad black ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Climbers' graves",
+   "concept": "A row of low stone graves on a mountain slope, each with an ice axe and a faded little flag.",
+   "ground": "Frosty gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Climbers' hut",
+   "concept": "The inside of a small stone hut with bunk beds, an iron stove and a hole burned through its roof.",
+   "ground": "Rough floorboards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cloud gorge",
+   "concept": "A deep gorge filled with white clouds, with a swaying rope bridge across it further back.",
+   "ground": "A flat rock ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Melted ice cave",
+   "concept": "A round cave of smooth blue ice, melted into the mountain by a dragon's fire.",
+   "ground": "Smooth wet ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wind-bent pines",
+   "concept": "A slope of small burned black pines, all bent to one side by the wind.",
+   "ground": "Ash and thin snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black mountain lake",
+   "concept": "A small round lake of black water under steep, dark cliffs.",
+   "ground": "Flat grey pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steaming rocks",
+   "concept": "A field of tall black rock chimneys with white steam rising from their tops.",
+   "ground": "Warm black gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kobold cliff doors",
+   "concept": "A rock wall with dozens of small round wooden doors in it, joined by ladders and narrow planks.",
+   "ground": "Swept flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon's lookout",
+   "concept": "A huge horn of black rock reaching out over a sea of clouds, its top worn smooth where the dragon sits.",
+   "ground": "Bare clawed rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Dragon's roost",
+   "concept": "The flat top of the mountain, ringed by black rocks like teeth, with a giant bed of burned trees and bones.",
+   "ground": "Scorched flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Gold in the rock",
+   "concept": "A black rock split open by a dragon's claws, with a thick vein of gold shining in the crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the gold out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "strikes the gold loose with a heavy hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Clawed cliff",
+    "Cloud gorge"
+   ],
+   "after": "The crack in the rock is wide, dark and empty."
+  },
+  {
+   "name": "Stone tower with a box",
+   "concept": "A tower of flat stones as high as a person, with a small iron box stuck between the stones in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows how climbers build such towers, and finds the loose stone",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "props up the stones and draws the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Climbers' graves",
+    "Snowy pass"
+   ],
+   "after": "The stone tower still stands, with an empty gap in its middle."
+  },
+  {
+   "name": "Hungry climber",
+   "concept": "A strong orc woman in thick furs, sitting on her backpack and staring sadly into an empty cooking pot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "cooks her a big pot of hot porridge",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay and three meals a day",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Climbers' hut",
+    "Cloud gorge"
+   ],
+   "after": "She stands there with her backpack on, a big smile and both fists raised, the pot tied to her belt."
+  },
+  {
+   "name": "Thieving mountain guide",
+   "concept": "An elf woman in a fine fur vest, sitting on a pile of stolen backpacks with a long rope over her shoulder.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her until she holds still to be tied",
+     "Angry"
+    ],
+    [
+     "Survival",
+     "throws a loop of rope over her, as hunters do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Climbers' graves",
+    "Climbers' hut"
+   ],
+   "after": "She sits on the backpacks with a sour face, wound up in her own long rope from her shoulders to her knees, her hands tied."
+  },
+  {
+   "name": "Glowing fire rock",
+   "concept": "A round black rock broken in two, with orange crystals glowing inside it like embers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the hot crystals out with long tongs",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "cools the crystals with salts and picks them out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Steaming rocks",
+    "Melted ice cave"
+   ],
+   "after": "Both halves of the rock are hollow and dark, with no glow left."
+  },
+  {
+   "name": "Climbers' sledge",
+   "concept": "A long wooden sledge with one broken runner, loaded high with ropes, lamps and blankets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "builds carrying frames and ties the load onto them",
+     "Work"
+    ],
+    [
+     "Survival",
+     "picks out the best things and rolls them into bundles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Snowy pass",
+    "Climbers' hut"
+   ],
+   "after": "The sledge with the broken runner is empty."
+  },
+  {
+   "name": "Sleeping dragon",
+   "concept": "A grey dragon as big as a cart, asleep with its chin on its front claws and a ruby ring on one of them.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and slips the ring off its claw",
+     "Walk"
+    ],
+    [
+     "Artistry",
+     "hums a lullaby while pulling the ring off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Steaming rocks",
+    "Melted ice cave"
+   ],
+   "after": "It sleeps on with a smile, and the ring is gone from its claw.",
+   "classic": "sleeping dragon"
+  },
+  {
+   "name": "Warm fur tent",
+   "concept": "A small round tent of thick hides, with a pile of soft furs inside and a burning lamp in its entrance.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the furs into warm sleeping bags for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "rubs everyone's frozen hands warm and binds their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Wind-bent pines",
+    "Black mountain lake"
+   ],
+   "after": "The lamp has gone out, and the furs lie rumpled in the entrance of the tent."
+  },
+  {
+   "name": "Dragon-slaying lance",
+   "concept": "A long silver lance with a faded red flag, standing upright in a heap of stones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "pulls it out and shows everyone how to fight a dragon with it",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "wakes the holy light in its point and takes it along",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Climbers' graves",
+    "Black mountain lake"
+   ],
+   "after": "Only the heap of stones is left, with the faded flag lying on it.",
+   "classic": "dragon-slaying lance"
+  },
+  {
+   "name": "Poison smoke rock",
+   "concept": "A low black rock with a crack in its top, thick yellow smoke pouring out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "hammers a heavy stone tightly into the crack",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "heaves a heavy stone onto the crack",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Steaming rocks",
+    "Kobold cliff doors"
+   ],
+   "after": "A heavy stone sits tightly on the crack, and no smoke comes out."
+  },
+  {
+   "name": "Beacon keeper",
+   "concept": "A dragonkin woman with a burning torch, standing beside an iron basket of dry wood on a pole, ready to call the dragon.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "convinces her that nobody should wake the dragon for so little",
+     "Talk"
+    ],
+    [
+     "Magic",
+     "blows out her torch with an icy wind",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Kobold cliff doors",
+    "Clawed cliff"
+   ],
+   "after": "She stands with folded arms beside the unlit basket, and the dead torch lies at her feet."
+  },
+  {
+   "name": "Angry mountain ram",
+   "concept": "A big white ram with huge curled horns, its head lowered and one hoof scraping the ground.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it between the horns until it grunts happily",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars louder than any ram until it gives in",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Wind-bent pines",
+    "Black mountain lake"
+   ],
+   "after": "It has lain down with its legs folded under it, calmly chewing."
+  },
+  {
+   "name": "Great boulder",
+   "concept": "A round boulder twice as high as a person, stuck between two rocks and blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits it in two with hammer and wedges",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cracks it in two with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Snowy pass",
+    "Cloud gorge",
+    "Clawed cliff"
+   ],
+   "after": "The boulder lies split in two halves, with a wide gap between them.",
+   "classic": "great boulder"
+  }
+ ]
+}

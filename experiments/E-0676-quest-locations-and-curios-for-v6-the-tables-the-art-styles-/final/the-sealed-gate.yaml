@@ -1,0 +1,186 @@
+location: The sealed gate
+enemy: Constructs
+land: Mountains
+rooms:
+- name: Road of stone guards
+  concept: A snowy mountain road between two rows of stone guards as high as houses, with snow on their helmets.
+  ground: Trodden snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Explorers' snow camp
+  concept: A ring of half-buried tents, crates and skis in the shelter of a grey cliff.
+  ground: Flat packed snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chained pass
+  concept: A narrow pass between two sheer rock walls, with rusty chains as thick as trees stretched across it high above.
+  ground: Frozen gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fallen stone guard
+  concept: A giant stone guard lying broken on its side in the snow, its bearded head as big as a hut.
+  ground: Snow over flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great sealed door
+  concept: A round door of stone and metal, as tall as a castle, set into a snowy cliff and covered with rings and bolts.
+  ground: Swept stone terrace
+  cover: outdoors
+  holds: [fight, curio]
+  classic: great sealed stone door
+- name: Machine ice cave
+  concept: A cave of clear blue ice, with huge iron arms, wheels and claws frozen deep inside its walls.
+  ground: Smooth grey ice
+  cover: indoors
+  holds: [fight, curio]
+  classic: ice cave
+- name: Hall of empty niches
+  concept: A long, dark stone hall with a row of tall niches in its wall, each with the dusty outline of a guard that has left.
+  ground: Dusty stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Dripping pipe hall
+  concept: A low hall whose walls and roof are thick copper pipes, warm enough to melt the last ice on them.
+  ground: Wet stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Iron bridge shaft
+  concept: A square shaft without a bottom, with an iron bridge hanging across it on long chains, cold light falling from above.
+  ground: A broad stone landing
+  cover: indoors
+  holds: [fight, curio]
+- name: Bronze map room
+  concept: A small round room with a huge bronze map of the mountains on its wall, tiny lamps glowing on its peaks.
+  ground: Polished dark stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Great lock hall
+  concept: The inner side of the giant round door, with bolts as thick as trees and a lock of gears as big as houses.
+  ground: Heavy iron plates
+  cover: indoors
+  holds: [fight, boss]
+- name: Hall of blue lamps
+  concept: An endless black hall with one sleeping machine as high as a tower at its end, covered with hundreds of small blue lamps.
+  ground: Shining black stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Stubborn pack goat
+  concept: A shaggy white mountain goat with lowered horns, two fat purses on its back with gold coins peeping out.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches it between the horns until it lets the purses be untied", Work]
+  - [Athletics, "holds it by the horns and unties the purses", Work]
+  holds: [gold]
+  rooms: [Road of stone guards, Chained pass]
+  after: It stands there chewing with its eyes half closed, and there is nothing on its back.
+- name: Frozen sledge
+  concept: A wooden sledge covered in snow, with a small locked box tied onto it by ropes stiff with ice.
+  kind: thing
+  skills:
+  - [Melee, "chops through the frozen ropes with an axe", Attack]
+  - [Survival, "holds a torch to the ropes until they can be pulled off", Work]
+  holds: [loot box]
+  rooms: ["Explorers' snow camp", Chained pass]
+  after: The ropes hang loose over the empty sledge.
+- name: Explorer in the ice
+  concept: A dragonkin man in a thick fur coat, frozen inside a clear block of ice, with only one waving hand sticking out.
+  kind: person
+  skills:
+  - [Magic, "melts the ice with a gentle flame", Attack]
+  - [Cooking, "pours one kettle of boiling soup after another over the ice", Work]
+  holds: [recruit]
+  rooms: [Machine ice cave, Chained pass]
+  after: He stands in a puddle with a few bits of ice around his boots, dripping wet, laughing and waving with both hands.
+  classic: person frozen in ice
+- name: Climber with a chisel
+  concept: An elf man in climbing gear, a coil of rope over his shoulder, kneeling at a carved stone block and chiselling out its silver stars.
+  kind: person
+  skills:
+  - [Tailoring, "sneaks up and winds him into his own rope, like thread on a bobbin", Walk]
+  - [Leadership, "tells him so calmly that he is surrounded that he believes it", Talk]
+  holds: [captive]
+  rooms: [Fallen stone guard, Great sealed door]
+  after: He sits beside the stone block, arms and all wound into his own rope from his shoulders to his knees, looking at the sky with a sour face.
+- name: Iron from the sky
+  concept: A black lump of iron fallen from the sky, as high as a person's waist, with glowing blue veins, lying on cracked stones.
+  kind: thing
+  skills:
+  - [Mining, "breaks the blue veins out with a pickaxe", Work]
+  - [Smithing, "heats the lump and cuts the blue veins out", Work]
+  holds: [material]
+  rooms: [Fallen stone guard, Road of stone guards]
+  after: The black lump is full of holes, and nothing on it glows any more.
+- name: Snow hut of food
+  concept: A small round snow hut with an open front, packed with frozen hams, fish and big cheeses.
+  kind: thing
+  skills:
+  - [Cooking, "chops the frozen food apart and takes the best pieces", Work]
+  - [Tailoring, "sews thick sacks that keep the food frozen on the way", Work]
+  holds: [goods]
+  rooms: ["Explorers' snow camp", Road of stone guards]
+  after: The snow hut is empty except for a few fish bones.
+- name: Sword in a stone
+  concept: A long silver sword with rubies in its handle, stuck halfway into a block of grey stone.
+  kind: thing
+  skills:
+  - [Athletics, "plants both feet on the stone and pulls the sword out", Work]
+  - [Spirit, "swears an oath to use it well, and the stone lets it go", Work]
+  holds: [valuable item]
+  rooms: [Great sealed door, Hall of empty niches]
+  after: The block of stone stands alone, with a narrow slit in its top.
+- name: Climbers' tent
+  concept: A small orange tent with its flap open, thick sleeping bags inside and a burning lantern in front.
+  kind: thing
+  skills:
+  - [Doctor, "rubs everyone's frozen feet warm and binds their wounds", "Work, then all Rest"]
+  - [Artistry, "plays cheerful songs in the tent until everyone is warm and rested", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Explorers' snow camp", Machine ice cave]
+  after: The tent has sunk in, the lantern has gone out, and the sleeping bags lie rumpled in front of it.
+- name: Opened iron guard
+  concept: A broken iron guard sitting on a stone block, its chest open like a cupboard, full of gears and wires.
+  kind: thing
+  skills:
+  - [Lore, "studies its works and marks for everyone where to hit", Work]
+  - [Crafting, "finds the one gear that everything hangs on, and marks it", Work]
+  holds: [next fight easier]
+  rooms: [Hall of empty niches, Dripping pipe hall, Iron bridge shaft]
+  after: A thick circle of red chalk is drawn around one gear in its open chest.
+- name: Giant snowball
+  concept: A snowball twice as high as a person, full of sharp rocks, held back by one thin wooden stick.
+  kind: thing
+  skills:
+  - [Mining, "breaks it up from the side with a pickaxe", Work]
+  - [Alchemy, "throws salt on it until it falls apart", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Road of stone guards, Chained pass]
+  after: Only a low heap of wet snow and rocks is left behind the thin stick.
+- name: Thawing iron guard
+  concept: An iron guard with a horn in its fist, the last ice dripping off its armour, its eyes just beginning to glow red.
+  kind: thing
+  skills:
+  - [Nature, "calls an icy wind that freezes it stiff again", Attack]
+  - [Survival, "packs it in wet snow until it freezes stiff again", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Machine ice cave, Dripping pipe hall]
+  after: It is stuck in a thick coat of ice up to its helmet, and its eyes are dark.
+- name: Stone hammer guard
+  concept: A stone guard holding a huge hammer high above a square stone plate, ready to strike whoever steps on it.
+  kind: thing
+  skills:
+  - [Ranged, "throws a heavy stone onto the plate, and the hammer comes down", Attack]
+  - [Roguery, "taps the plate with one toe and jumps back in time", Work]
+  holds: ["danger: one injury"]
+  rooms: [Hall of empty niches, Bronze map room]
+  after: The hammer has come down and lies on the cracked plate, and the stone guard leans on it.
+- name: Gate with four levers
+  concept: A thick stone gate, shut between two posts, with a machine of four big iron levers built onto its side.
+  kind: thing
+  skills:
+  - [Lore, "reads the old signs and pulls the levers in the right order", Work]
+  - [Roguery, "listens to the bolts inside while moving one lever after the other", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Iron bridge shaft, Bronze map room, Dripping pipe hall]
+  after: All four levers point down, and the gate stands wide open between its posts.
+  classic: lever machine

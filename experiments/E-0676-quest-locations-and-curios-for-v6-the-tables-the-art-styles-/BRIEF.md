@@ -10,6 +10,8 @@ A squad of mercs goes to one place on a quest. The quest is a line of at most si
 
 ## Plan first
 
+**See what is there already:** `python3 across.py names` lists the rooms and curios of all finished places of the other enemies. Do not write a twin of one of them; where your classic is a common thing, give it another form. When your files are written, `python3 across.py pairs 100` shows the nearest sentences: mend your own row where it has a twin.
+
 Plan all ten places side by side before you write a file. Think of each place as a real place of this enemy: who lives, works and suffers there, what they own, what a visitor meets first and last. Then share out the ideas so that the ten recruits, ten captives, ten traps, ten barriers and so on are ten different situations, and no two rooms of the ten places would give the same picture. A common thing (a chest, a cage, a campfire) may come back as a clearly different one.
 
 **Sense comes before variety.** A plain thing that belongs there beats an odd one. The player must understand it at one look.
@@ -48,6 +50,8 @@ Use at least 17 of them in every place, none more than three times. Over your te
 | `Angry` | a roar or threat, to a person or animal |
 | `Walk` | sneaking up on a person or animal |
 | `"Work, then all Rest"` | a thing that heals the squad |
+
+A person or animal may hold `heals the squad` too (a hermit who heals, a unicorn): then with `Talk` or `Work`, and the after shows them content. The merc who acts may be a man or a woman: never "he" or "she" for the merc.
 
 Negotiation and Leadership only on a person. Intimidation on a person or animal. Animal Handling only on an animal. Nobody talks to a box; a thing that can answer (a talking door, a ghost) is a `person`.
 

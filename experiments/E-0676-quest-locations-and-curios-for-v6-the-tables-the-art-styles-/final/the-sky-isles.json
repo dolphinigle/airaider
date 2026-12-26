@@ -1,0 +1,459 @@
+{
+ "location": "The sky isles",
+ "enemy": "Dragons",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Green floating island",
+   "concept": "A round green island floating in the sky, a waterfall pouring over its edge into the clouds.",
+   "ground": "Short windy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "floating island"
+  },
+  {
+   "name": "Great chain bridge",
+   "concept": "Iron chains as thick as trees, holding a long plank bridge from one floating island to the next.",
+   "ground": "A bare cliff top",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White windmills",
+   "concept": "A row of white windmills with patched sails along the edge of an island, clouds drifting between them.",
+   "ground": "Dry golden grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hanging root cave",
+   "concept": "A cave on the underside of an island, with long roots hanging down and open sky at the back.",
+   "ground": "Firm dark earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Balloon harbour",
+   "concept": "Wooden landing towers high above the clouds, with striped balloons tied to them by long ropes.",
+   "ground": "Broad harbour planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sheep terraces",
+   "concept": "Small sloping islands, one above the other, with stone walls, wooden gates and round shepherds' huts on them.",
+   "ground": "Closely cropped grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cloud meadow",
+   "concept": "A meadow where thick white clouds lie between slim birch trees like deep snow.",
+   "ground": "Dewy flat grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wind watch tower",
+   "concept": "A round tower room open to the sky on all sides, full of turning brass wind wheels and long silk flags.",
+   "ground": "Blue painted boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Split island",
+   "concept": "An island broken in two, with rocks floating in the gap and tree roots stretched from side to side.",
+   "ground": "Cracked dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Falling river isle",
+   "concept": "A pool below a river that falls out of the sky from a higher island, with a rainbow in its spray.",
+   "ground": "Flat wet stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burned landing peaks",
+   "concept": "Black burned peaks floating in a row in grey smoke, their tops flattened by landing dragons.",
+   "ground": "Scorched black rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Claw island",
+   "concept": "The highest island of all, with five curved black peaks standing around it like the claws of a giant hand.",
+   "ground": "Flat clawed stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden weathercock",
+   "concept": "A golden rooster turning in the wind on top of a wooden pole, twice as high as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots it off the pole",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs up and pulls it off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "White windmills",
+    "Balloon harbour"
+   ],
+   "after": "The wooden pole is bare."
+  },
+  {
+   "name": "Shaggy giant sheep",
+   "concept": "A giant sheep with wool down to the ground, and a small iron box caught deep in it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "shears off all its wool with big scissors",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "holds it so calmly that it can be shorn without a kick",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Sheep terraces",
+    "Cloud meadow"
+   ],
+   "after": "It stands there freshly shorn and offended, and the box is gone."
+  },
+  {
+   "name": "Woman in a pillory",
+   "concept": "An angry wolfkin woman in leather armour, locked in a wooden pillory by her neck and both wrists.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the lock off with a hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Great chain bridge",
+    "Sheep terraces"
+   ],
+   "after": "She leans on the open, empty pillory with a fierce grin, rubbing one wrist.",
+   "classic": "pillory"
+  },
+  {
+   "name": "Fake dragon slayer",
+   "concept": "A handsome man in shiny tin armour with a wooden sword, posing with one foot on a painted wooden dragon head.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "puts him in front for the attack on the dragon, and he gives up",
+     "Talk"
+    ],
+    [
+     "Melee",
+     "breaks his wooden sword with one blow, and he gives up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Green floating island",
+    "Balloon harbour"
+   ],
+   "after": "He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the broken sword beside him.",
+   "classic": "fake hero"
+  },
+  {
+   "name": "Giant white feather",
+   "concept": "A white feather twice as high as a person, standing upright in a small heap of stones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "splits the light, strong feather off its shaft in long strips",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "cuts it into the finest feathers for arrows",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Split island",
+    "Green floating island"
+   ],
+   "after": "Only the bare white shaft of the feather still stands in the stones."
+  },
+  {
+   "name": "Crashed balloon",
+   "concept": "A big wicker basket with the torn red and yellow silk of a balloon hanging over it, tangled in ropes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts out the good silk and folds it",
+     "Work"
+    ],
+    [
+     "Survival",
+     "unties the ropes and rolls everything up in the silk",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Balloon harbour",
+    "Split island"
+   ],
+   "after": "The wicker basket stands there bare, without silk or ropes."
+  },
+  {
+   "name": "Winged shoes",
+   "concept": "A pair of golden shoes with white wings, chained to a wooden post, fluttering and kicking at everyone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps up and catches them in the air",
+     "Work"
+    ],
+    [
+     "Magic",
+     "calms them with a binding spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Wind watch tower",
+    "White windmills"
+   ],
+   "after": "The chain hangs loose from the post, and the shoes are gone.",
+   "classic": "winged shoes"
+  },
+  {
+   "name": "Cloud bed",
+   "concept": "A small thick cloud tied down to four wooden pegs like a tent, with a pillow and a blanket on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "binds everyone's wounds and tucks them in",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "tells a long bedtime story until everyone has slept well",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Cloud meadow",
+    "Wind watch tower"
+   ],
+   "after": "The cloud is thin and flat between its four pegs, with the blanket rumpled on it."
+  },
+  {
+   "name": "Giant sky crossbow",
+   "concept": "A giant crossbow on a heavy wooden stand, its string hanging loose and its nose pointing at the ground.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "puts in a new string and makes it ready for dragons",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the old machine and sets its wheels right for dragons",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Wind watch tower",
+    "Split island"
+   ],
+   "after": "It points steeply up at the sky, its string tight and a long bolt in its place."
+  },
+  {
+   "name": "Storm cloud in a cage",
+   "concept": "A small black cloud in an iron cage, shooting lightning out between the bars.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "lets it rain until its anger is gone",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "calms the storm spirit in the cloud",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Hanging root cave",
+    "White windmills"
+   ],
+   "after": "The cloud in the cage is small, white and soft, without any lightning."
+  },
+  {
+   "name": "Howling stone",
+   "concept": "A tall standing stone full of round holes, howling in the wind so loudly that every dragon will hear it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "stops the holes with clay like those of a flute, until it is silent",
+     "Work"
+    ],
+    [
+     "Mining",
+     "digs up clay and plugs every hole with it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Cloud meadow",
+    "Falling river isle"
+   ],
+   "after": "All the holes are plugged with brown clay, and the stone is silent."
+  },
+  {
+   "name": "Spinning winch",
+   "concept": "A big iron winch with its crank spinning wildly and its loose chain whipping around.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "jams an iron bar between its wheels",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "leaps in and rams an iron bar between its wheels",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Great chain bridge",
+    "Hanging root cave"
+   ],
+   "after": "An iron bar sticks between the wheels, the crank stands still and the chain hangs down."
+  },
+  {
+   "name": "Whirlwind gate",
+   "concept": "A roaring whirlwind between two tall standing stones, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "tells the wind to lie down",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "spins a second wind against it until both are gone",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Falling river isle",
+    "Green floating island",
+    "Great chain bridge"
+   ],
+   "after": "The two stones stand alone, with only a few leaves on the ground between them."
+  }
+ ]
+}

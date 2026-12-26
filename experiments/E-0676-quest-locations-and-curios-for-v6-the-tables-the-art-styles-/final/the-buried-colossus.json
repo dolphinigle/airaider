@@ -1,0 +1,459 @@
+{
+ "location": "The buried colossus",
+ "enemy": "Constructs",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Treasure hunters' tents",
+   "concept": "A camp of striped tents, ropes and ladders in the sand, in front of a bronze foot as high as a house.",
+   "ground": "Trampled yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bronze knee",
+   "concept": "High golden dunes with one giant bronze knee sticking out of them like a hill, a long ladder leaning on it.",
+   "ground": "Firm smooth sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trench along the giant",
+   "concept": "A deep trench held open by planks, along a wall of green bronze plates with one small riveted door in it.",
+   "ground": "Hard sandy clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hip joint room",
+   "concept": "A dark round room almost filled by one shining bronze ball as big as a house, resting in its socket.",
+   "ground": "Greasy bronze plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Belly furnace",
+   "concept": "A round, sooty room inside the giant, with a furnace door like a huge open mouth and old coal piled beside it.",
+   "ground": "Blackened iron floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant's tool room",
+   "concept": "A narrow room with a curved bronze wall, hung with spanners as long as boats and hammers as big as barrels.",
+   "ground": "Scratched metal floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rib hall",
+   "concept": "A high hall between curved bronze ribs, with thin sunbeams and streams of sand falling in through rusty holes.",
+   "ground": "Bronze under thin sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Arm tunnel",
+   "concept": "A long round tunnel inside the giant's arm, with copper cables as thick as tree trunks running along its walls.",
+   "ground": "A flat metal walkway",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bronze shoulder",
+   "concept": "The top of the giant's broad shoulder, high above the desert, with his neck rising behind it like a tower.",
+   "ground": "Warm flat bronze",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ear room",
+   "concept": "A small round room with one wall shaped like a giant funnel, opening through the giant's ear to the bright desert.",
+   "ground": "Worn red carpet",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Heart machine hall",
+   "concept": "A vast round hall in the giant's chest, with a heart of bronze and glowing red glass hanging in it on chains.",
+   "ground": "Broad polished bronze",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Room behind the eyes",
+   "concept": "A wide room in the giant's head, with two enormous round windows, his eyes, looking out over the desert between walls of levers.",
+   "ground": "Dark red metal tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Giant gold tooth",
+   "concept": "A giant bronze jaw as high as a person's chest, standing in the sand, with one huge tooth of solid gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "pulls the tooth with big tongs, as any dentist would",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the tooth out with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Trench along the giant",
+    "Bronze shoulder"
+   ],
+   "after": "There is a big gap in the row of bronze teeth where the golden one was."
+  },
+  {
+   "name": "Vulture on a box",
+   "concept": "A big bald vulture sitting with spread wings on a small locked box, on top of a flat rock.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "slips a falconer's hood over its head, and it sits still",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews a leather hood and slips it over its head, and it sits still",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Treasure hunters' tents",
+    "Bronze knee"
+   ],
+   "after": "It sits quietly on the bare rock with a leather hood over its head, and the box is gone."
+  },
+  {
+   "name": "Inventor with broken machine",
+   "concept": "A catfolk woman with goggles on her head, kneeling in despair before a two-legged riding machine that has lost one leg.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "fits the leg back on and tightens the screws",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "cheers her on until she finds the mistake herself",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Treasure hunters' tents",
+    "Hip joint room"
+   ],
+   "after": "The machine stands on both legs, and she sits in its saddle with both arms in the air.",
+   "classic": "inventor with a broken machine"
+  },
+  {
+   "name": "Giant bolt thief",
+   "concept": "A muscular wolfkin man squatting beside a stack of bronze nuts as big as horse collars, tying them together with rope.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "cracks both fists in front of his nose until he gives up",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "drops one of the heavy nuts over his head like a collar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Hip joint room",
+    "Giant's tool room"
+   ],
+   "after": "He kneels beside the stack with roped hands, drooping ears and one of the heavy bronze nuts around his neck.",
+   "classic": "roped hands"
+  },
+  {
+   "name": "Giant's red eye",
+   "concept": "A giant eye of glowing red crystal in a round bronze ring, as high as a person, standing on its edge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the crystal out in big pieces",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cracks the crystal with a ray of cold",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Trench along the giant",
+    "Rib hall"
+   ],
+   "after": "Only the empty bronze ring stands there."
+  },
+  {
+   "name": "Blocks of salt",
+   "concept": "A high stack of white salt blocks, tied up with rope beside an old camel saddle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes them and takes the purest salt",
+     "Work"
+    ],
+    [
+     "Mining",
+     "splits the heavy blocks into pieces that can be carried",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Treasure hunters' tents",
+    "Bronze knee"
+   ],
+   "after": "Only the old saddle and a few white crumbs are left."
+  },
+  {
+   "name": "Dead captain",
+   "concept": "A skeleton in a faded uniform, sitting in a high leather chair, with a jewelled golden helmet on its skull.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "asks for the helmet with a short prayer, and the dead man bows his head",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "lifts the helmet off with two fingers, without moving a bone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Ear room",
+    "Giant's tool room"
+   ],
+   "after": "The skeleton sits in its chair with a bare skull, and the golden helmet is gone."
+  },
+  {
+   "name": "Old water tank",
+   "concept": "A round copper tank on four legs, cloudy water dripping from its tap, with tin cups hanging around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "cleans the water with a powder, and everyone drinks",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "clears the water with crushed tree seeds, and everyone drinks",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Belly furnace",
+    "Rib hall"
+   ],
+   "after": "The tap is open and dry, and the tin cups lie empty under it."
+  },
+  {
+   "name": "Red button",
+   "concept": "A big, brightly glowing red button on top of a thick bronze post.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the old signs, learns that it slows the giant's guards, and presses it",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hits it with one fist before anybody can argue, and the guards nearby slow down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Belly furnace",
+    "Arm tunnel"
+   ],
+   "after": "The button is pressed flat into the post, and its glow has gone out.",
+   "classic": "red button"
+  },
+  {
+   "name": "Burning mirror",
+   "concept": "A round bronze mirror taller than a person on an iron stand, throwing the sunlight forward in one white, burning beam.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots out the pin that holds the mirror up, and it tips over",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "runs around it and tips it over from behind",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Bronze knee",
+    "Bronze shoulder"
+   ],
+   "after": "The mirror hangs in its stand with its face to the ground, and the beam is gone."
+  },
+  {
+   "name": "Voice in a pipe",
+   "concept": "A brass speaking tube on a post, a red lamp shining beside its funnel, and a suspicious voice calling out of it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "answers in the deep voice of a guard that all is well",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "talks about the heat for so long that the voice gets bored",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Arm tunnel",
+    "Ear room"
+   ],
+   "after": "The lid of the funnel is shut, and the red lamp is dark."
+  },
+  {
+   "name": "Giant scorpion",
+   "concept": "A yellow scorpion as big as a cow, with open pincers and a dripping sting raised high over its back.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds its tail behind the sting and presses a cork onto the point",
+     "Work"
+    ],
+    [
+     "Survival",
+     "pins its tail with a forked stick and presses a cork onto the point",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hip joint room",
+    "Rib hall",
+    "Trench along the giant"
+   ],
+   "after": "It sits there sulking with its pincers shut, a fat cork stuck on its sting."
+  },
+  {
+   "name": "Giant bronze hand",
+   "concept": "A giant bronze hand standing across the way, its fingers dug into the ground like the bars of a fence.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the pins out of two finger joints, and the fingers fall off",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks two of the fingers off with a great hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Arm tunnel",
+    "Bronze shoulder",
+    "Trench along the giant"
+   ],
+   "after": "Two of the fingers lie on the ground, and the gap between the others is wide enough to walk through."
+  }
+ ]
+}

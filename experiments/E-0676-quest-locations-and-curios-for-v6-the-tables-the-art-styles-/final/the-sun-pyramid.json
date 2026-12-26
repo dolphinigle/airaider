@@ -1,0 +1,465 @@
+{
+ "location": "The sun pyramid",
+ "enemy": "Cultists",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Road of stone lions",
+   "concept": "A straight desert road between two rows of crouching stone lions, half buried in the sand.",
+   "ground": "Sand-swept paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mud-brick village",
+   "concept": "Low square mud-brick huts with striped awnings, the first steps of a huge pyramid rising behind them.",
+   "ground": "Dry packed earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pyramid stairs",
+   "concept": "The foot of a steep stair that climbs the pyramid between giant carved snake heads.",
+   "ground": "Broad yellow paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pyramid terrace",
+   "concept": "A long ledge high up on the pyramid, with bronze fire bowls along it and the desert far below.",
+   "ground": "Smooth sandstone blocks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted passage",
+   "concept": "A narrow, high passage with rows of painted people along its walls, carrying gifts to the sun.",
+   "ground": "Swept sandstone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mummy makers' room",
+   "concept": "A low white room with stone tables, shelves of painted jars, and strips of linen hanging from wooden bars.",
+   "ground": "Scrubbed stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mirror room",
+   "concept": "A dark room where big round bronze mirrors throw one bright sunbeam from wall to wall.",
+   "ground": "Dark stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sand hall",
+   "concept": "A hall of thick pillars, with sand pouring in thin streams through its cracked roof onto high dunes.",
+   "ground": "Flat drifted sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sun boat room",
+   "concept": "A long room with a golden wooden boat on stone blocks, its oars raised like wings.",
+   "ground": "Painted blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sacrifice well",
+   "concept": "A round hall with a huge dark well at its back, stone snakes around its rim and sunlight falling into it.",
+   "ground": "Red stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "sacrifice well"
+  },
+  {
+   "name": "Idol chamber",
+   "concept": "A high chamber with a giant golden sun god on a throne, lit by rows of oil lamps at his feet.",
+   "ground": "Polished red stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "idol chamber"
+  },
+  {
+   "name": "Top of the pyramid",
+   "concept": "The flat top of the pyramid, with a stone altar in front of an enormous golden sun disc.",
+   "ground": "Sun-bleached stone blocks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Sphinx on her gold",
+   "concept": "A sphinx with a woman's face and a lion's body, lying on a heap of gold coins with a clever smile.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows the answer to her riddle",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "trades her a brand-new riddle for the gold",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Road of stone lions",
+    "Sand hall"
+   ],
+   "after": "She lies there thinking hard, one paw at her chin, and the gold is gone."
+  },
+  {
+   "name": "Crocodile mummy",
+   "concept": "A dried crocodile in old bandages on a wooden stand, with a small locked box between its jaws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls its jaws apart",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "wedges its jaws open with a piece of wood",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Mummy makers' room",
+    "Sun boat room"
+   ],
+   "after": "Its jaws stand wide open, and the box is gone."
+  },
+  {
+   "name": "Happy sacrifice",
+   "concept": "A wolfkin man covered in flower garlands, smiling dreamily on a painted chair with a golden cup in his hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives him bitter drops against the drink that made him so happy",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him plainly what he has been chosen for",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Pyramid terrace",
+    "Sacrifice well"
+   ],
+   "after": "He sits there wide awake with both fists raised, the garlands torn off and the cup thrown away."
+  },
+  {
+   "name": "Fake mummy",
+   "concept": "An elf man badly wrapped in bandages, standing stiff like a mummy, with a sack of stolen gold cups behind his back.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "feels his pulse, and mummies have none",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars in his ear so suddenly that he jumps and drops the sack",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Painted passage",
+    "Mummy makers' room"
+   ],
+   "after": "He stands there sourly, his neck and wrists locked in a wooden yoke and his bandages hanging down.",
+   "classic": "wooden yoke"
+  },
+  {
+   "name": "Blue paint powder",
+   "concept": "A small stone table with a bowl full of shining blue powder, ground from gemstones for the wall paintings.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "knows the rare colour and fills every grain into a jar",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "sieves out the dust and seals it in a jar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Painted passage",
+    "Sun boat room"
+   ],
+   "after": "The bowl is empty, with a thin blue dust on the table."
+  },
+  {
+   "name": "Spice jars",
+   "concept": "Three tall clay jars in a wooden stand, heaped with red, yellow and brown spices.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes them and fills the best into bags",
+     "Work"
+    ],
+    [
+     "Nature",
+     "smells which are still fresh and fills them into bags",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Mud-brick village",
+    "Sand hall"
+   ],
+   "after": "The three jars are empty."
+  },
+  {
+   "name": "Small golden idol",
+   "concept": "A small golden idol on a stone column, standing on a plate that will spring up when it is lifted.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "swaps it for a stone in one quick move",
+     "Work"
+    ],
+    [
+     "Mining",
+     "cuts a stone of exactly the same weight and swaps them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Mirror room",
+    "Sacrifice well"
+   ],
+   "after": "A plain grey stone stands on the column in its place.",
+   "classic": "golden idol on a stone"
+  },
+  {
+   "name": "Table of bandages",
+   "concept": "A stone table with rolls of white linen and jars of healing oil, made ready for the next mummy.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the linen into good bandages for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "cleans everyone's wounds with the oil and bandages them",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Mummy makers' room",
+    "Mud-brick village"
+   ],
+   "after": "The table is bare except for a few empty jars."
+  },
+  {
+   "name": "Old stone tablet",
+   "concept": "A stone tablet as tall as a person, covered with old writing and carved pictures of falling warriors.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads aloud how the temple guards can be beaten",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calls the ghost of its writer, who reads it to everyone",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Pyramid stairs",
+    "Painted passage"
+   ],
+   "after": "The old writing on the tablet glows bright gold.",
+   "classic": "stone tablet with old writing"
+  },
+  {
+   "name": "Jar of beetles",
+   "concept": "A big clay jar with hundreds of shiny black beetles crawling out of it and down its sides.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "herds them back in with two small brooms",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "pours honey into the jar, and they all crawl back to it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Mud-brick village",
+    "Road of stone lions"
+   ],
+   "after": "The jar is closed with a tight lid, and not one beetle is left outside."
+  },
+  {
+   "name": "Signal mirror",
+   "concept": "A round bronze mirror on a wooden stand, flashing sunlight to call the guards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints it black all over",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rubs soot and fat all over it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Pyramid terrace",
+    "Pyramid stairs"
+   ],
+   "after": "The mirror is black all over and flashes no more."
+  },
+  {
+   "name": "Swinging blade",
+   "concept": "A huge curved blade swinging from a heavy wooden frame, driven by a toothed wheel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the toothed wheel off with a hammer",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the pin out, and the toothed wheel falls off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Mirror room",
+    "Sun boat room"
+   ],
+   "after": "The blade hangs straight down and still, and the toothed wheel lies on the ground."
+  },
+  {
+   "name": "Great stone ball",
+   "concept": "A round stone ball, higher than a person, that has rolled right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits it with iron wedges",
+     "Work"
+    ],
+    [
+     "Melee",
+     "splits it with a great hammer",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "splits it with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Road of stone lions",
+    "Pyramid stairs",
+    "Sand hall"
+   ],
+   "after": "The ball lies there in two halves, with a clear path between them."
+  }
+ ]
+}

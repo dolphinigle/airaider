@@ -1,0 +1,462 @@
+{
+ "location": "The toymakers' town",
+ "enemy": "Constructs",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Toy castle gate",
+   "concept": "A town gate painted like a toy castle in red and yellow, with a wooden soldier as high as a tower on each side.",
+   "ground": "Smooth coloured cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of wind-up houses",
+   "concept": "A street of bright narrow workshops, each with a big golden wind-up key in its wall and a tin bird on its roof.",
+   "ground": "Clean round cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Toy railway square",
+   "concept": "A little square with a toy railway running around it, its red engine as big as a pony beside a tiny painted station.",
+   "ground": "Flat paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Toy shop",
+   "concept": "A cosy shop with shelves up to the ceiling, crammed with dolls, drums, wooden animals and stuffed bears.",
+   "ground": "Shining floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "toy shop"
+  },
+  {
+   "name": "Clockmaker's shop",
+   "concept": "A narrow, dim shop whose walls are covered with hundreds of small clocks, all with swinging golden pendulums.",
+   "ground": "A long green carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "clockmaker's shop"
+  },
+  {
+   "name": "Little puppet theatre",
+   "concept": "A small round theatre with a puppet stage under a red and gold curtain, and wooden puppets hanging along the walls.",
+   "ground": "Red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Carousel square",
+   "concept": "A wide square with a big carousel of painted wooden horses, swans and dragons under a striped roof.",
+   "ground": "Pale sandy gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Paint yard",
+   "concept": "A walled yard with tubs of bright paint as big as ponds, and rows of wooden toys drying on racks.",
+   "ground": "Paint-splashed stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Doll workshop",
+   "concept": "A quiet white attic with rows of unpainted doll heads on shelves, and wooden arms and legs hanging from the beams.",
+   "ground": "Scrubbed white boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kite hill",
+   "concept": "A round green hill above the red roofs of the town, with a dozen huge bright kites flying from posts.",
+   "ground": "Short windy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great toy machine",
+   "concept": "A high factory hall with one giant colourful machine of slides, wheels and belts, wooden toys lined up along all of them.",
+   "ground": "Yellow painted boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant's playroom",
+   "concept": "A room so big that its building blocks, balls and wooden toys are as high as houses, with stars painted on its walls.",
+   "ground": "A soft blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "giant's playroom of huge toys"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Giant piggy bank",
+   "concept": "A pink china pig as big as a real one, painted with flowers, with gold coins sticking out of the slot in its back.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes it with one blow",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "throws a stone right through its belly, and it falls apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Toy shop",
+    "Carousel square"
+   ],
+   "after": "Only its four pink feet stand there, in a heap of broken china."
+  },
+  {
+   "name": "Dog with a box",
+   "concept": "A big fluffy white dog lying on its belly, with a small locked box between its paws, as if it were a bone.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "plays with it with a wooden bone until it lets go of the box",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "carves it a wooden bone, which it likes much better",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Paint yard",
+    "Street of wind-up houses"
+   ],
+   "after": "It lies there with a wooden bone between its paws, and the box is gone."
+  },
+  {
+   "name": "Tangled puppeteer",
+   "concept": "A dragonkin woman in a colourful waistcoat, hopelessly tangled in the strings of a wooden knight puppet as big as herself.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the strings knot by knot",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "moves the puppet in a slow dance until the strings come free",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Little puppet theatre",
+    "Carousel square"
+   ],
+   "after": "She stands free and laughing with all the strings in her hand, and the wooden knight bows beside her."
+  },
+  {
+   "name": "Thief with a doll",
+   "concept": "A burly catfolk man in a black mask, sitting on a sack of stolen toys and secretly combing a doll's hair.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "promises to tell nobody about the doll if he gives himself up",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "scolds him like a strict teacher until he hangs his head",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Toy shop",
+    "Doll workshop"
+   ],
+   "after": "He sits on the sack with a sour face, tied up like a present with wide pink ribbon, his wrists too, and a big bow on his chest."
+  },
+  {
+   "name": "Unicorn hair rocking horse",
+   "concept": "A white rocking horse as big as a pony, with a long mane and tail of real, shimmering unicorn hair.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the hair and braids it, so that not one thread is lost",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "shaves it off with a razor, as quick as a barber",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Paint yard",
+    "Carousel square"
+   ],
+   "after": "The rocking horse is completely bald, with a bare neck and no tail."
+  },
+  {
+   "name": "Cart of toys",
+   "concept": "A small red handcart piled high with wind-up mice, tin soldiers, spinning tops and dolls, some of them scratched.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends the broken springs right, so that every toy can be sold",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints the scratched ones anew, so that every toy can be sold",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Toy railway square",
+    "Toy castle gate"
+   ],
+   "after": "The red handcart is empty.",
+   "classic": "toys"
+  },
+  {
+   "name": "Golden dolls' house",
+   "concept": "A dolls' house as high as a person, open at the front, its little rooms full of furniture of real gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "takes the little things out with nimble fingers",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the little things float out one after the other",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Doll workshop",
+    "Toy shop"
+   ],
+   "after": "All the little rooms are bare, and one tiny golden chair lies on the doorstep."
+  },
+  {
+   "name": "Giant stuffed bear",
+   "concept": "A brown stuffed bear as big as a cart, sitting there with open arms and a round, soft belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "binds everyone's wounds and lays them down on its soft belly",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "makes camp on its warm belly, and everyone sleeps well",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Little puppet theatre",
+    "Kite hill"
+   ],
+   "after": "Its belly is pressed flat, with the hollows of many sleepers in it."
+  },
+  {
+   "name": "Sleeping toy soldiers",
+   "concept": "Three wooden soldiers as big as people, sitting in a row on a bench, golden keys turning slowly in their backs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows how the toymakers built them, and turns the keys backwards",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calls the restless little spirits out of the wood",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Toy castle gate",
+    "Clockmaker's shop"
+   ],
+   "after": "They hang forward on the bench with drooping arms, and their keys stand still."
+  },
+  {
+   "name": "Spinning top with blades",
+   "concept": "A painted metal top as tall as a person, humming and spinning on its point, with a ring of sharp blades around its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "sends a hard gust of wind against it, and it falls over",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "throws a rope around its tip and pulls it over",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Kite hill",
+    "Street of wind-up houses"
+   ],
+   "after": "It lies still on its side."
+  },
+  {
+   "name": "Monkey with cymbals",
+   "concept": "A wind-up toy monkey as big as a person on a little drum, holding two brass cymbals wide apart, ready to crash them together.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "pours hot toffee over the cymbals, and at the next beat they stick",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "brushes the cymbals with brown glue, and at the next beat they stick",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Clockmaker's shop",
+    "Little puppet theatre",
+    "Toy railway square"
+   ],
+   "after": "Its cymbals are stuck together with a thick brown goo, and it looks at them in surprise."
+  },
+  {
+   "name": "Jack-in-the-box",
+   "concept": "A painted box as high as a person's waist, a grinning clown leaning out on a spring, a boxing glove on each hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pushes the clown down, shuts the lid and rolls a stone onto it",
+     "Work"
+    ],
+    [
+     "Mining",
+     "drops a heavy stone on the clown, and the lid falls shut under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Clockmaker's shop",
+    "Doll workshop",
+    "Street of wind-up houses"
+   ],
+   "after": "The lid is shut tight, with a heavy stone on top of it.",
+   "classic": "jack-in-the-box"
+  },
+  {
+   "name": "Wall of toy blocks",
+   "concept": "A wall of coloured wooden building blocks as big as barrels, piled up right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the blocks out of the middle one by one",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the middle out of it with a great swing",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Toy castle gate",
+    "Kite hill",
+    "Toy railway square"
+   ],
+   "after": "There is a gap in the middle of the wall, wide enough to walk through, with some blocks lying beside it."
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+location: The smugglers' caves
+enemy: Bandits
+land: Caves
+rooms:
+- name: Secret tavern cellar
+  concept: A brick tavern cellar where the front of a giant false barrel stands open like a door, with a dark tunnel behind it.
+  ground: Old swept bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Crate tunnel
+  concept: A long straight tunnel in the rock, stacked on both sides up to the roof with wooden crates.
+  ground: Flat trodden sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Dripping cave
+  concept: A high dark cave full of dripping stone pillars, some as thick as towers, with shallow pools between them.
+  ground: Smooth wet stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Smugglers' bunks
+  concept: A low cave fitted with rows of bunks made from crates, striped blankets, drying socks and a small iron stove.
+  ground: Old ship's planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Spice store
+  concept: A dry round cave with open sacks of red, yellow and orange spices heaped up along its walls, under hanging lamps.
+  ground: Sand dusted with spice
+  cover: indoors
+  holds: [fight, curio]
+- name: Rope shaft
+  concept: The bottom of a tall round shaft open to the sky, with ropes, pulleys and baskets hanging down its walls.
+  ground: Flat grey rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Barrel cave
+  concept: A wide cave where hundreds of barrels lie stacked in pyramids, with a lantern on the top of each.
+  ground: Packed earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Blue grotto
+  concept: A cave with a still pool that shines bright blue from below and throws waves of light over the roof.
+  ground: A pale sandbank
+  cover: indoors
+  holds: [fight, curio]
+- name: Sea cave mouth
+  concept: A wide low cave mouth hung with seaweed, with the bright sea and white breakers outside.
+  ground: Flat wet rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Secret landing place
+  concept: A big sea cave with wooden landing stages, rowing boats on dark green water and a small loading crane.
+  ground: Broad wet planks
+  cover: indoors
+  holds: [fight, curio]
+  classic: sea cave with a landing place
+- name: Hidden ship cave
+  concept: A gigantic sea cave with a whole black sailing ship moored inside, its masts nearly touching the roof, lanterns along its side.
+  ground: A long stone quay
+  cover: indoors
+  holds: [fight, boss]
+- name: Smuggler chief's parlour
+  concept: A cave made into a rich parlour, with crystal lamps, silk sofas and a big round window looking out over the sea.
+  ground: Thick foreign carpets
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Cheese full of coins
+  concept: A yellow cheese as big as a cartwheel, standing on a wooden block, gold coins shining in its holes.
+  kind: thing
+  skills:
+  - [Cooking, cuts out the middle with a cheese wire, Work]
+  - [Melee, chops the middle out with an axe, Attack]
+  holds: [gold]
+  rooms: [Secret tavern cellar, Spice store]
+  after: The cheese has one big hole right through the middle, and not one coin in it.
+- name: Lobster with a box
+  concept: A huge blue lobster in a big wicker trap, holding a small iron box tightly in its claws.
+  kind: animal
+  skills:
+  - [Survival, "opens the trap and pulls the box out with a hook, as fishermen do", Work]
+  - [Animal Handling, "grips it behind the claws, so that it lets go", Work]
+  holds: [loot box]
+  rooms: [Sea cave mouth, Blue grotto]
+  after: It sits in the open trap with empty claws and looks insulted.
+- name: Tied customs officer
+  concept: A dragonkin woman in a smart blue officer's coat, tied to a wooden post with thick rope, and very angry about it.
+  kind: person
+  skills:
+  - [Roguery, knows the smugglers' knots and opens them all, Work]
+  - [Tailoring, cuts through the ropes with big scissors, Work]
+  holds: [recruit]
+  rooms: [Rope shaft, Dripping cave]
+  after: She stands free at the post, rolling up her sleeves with a grim smile, the ropes at her feet.
+- name: Smuggler
+  concept: A catfolk man in a striped shirt, standing beside a big open barrel and stuffing straw and bottles into it.
+  kind: person
+  skills:
+  - [Leadership, orders him into the barrel in the voice of a customs captain, Talk]
+  - [Athletics, picks him up and drops him into the barrel, Work]
+  holds: [captive]
+  rooms: [Barrel cave, Secret tavern cellar]
+  after: He is stuck in the barrel, only his grumpy head and his roped hands looking out over the edge, straw in his hair.
+  classic: smuggler; in a barrel with the head out
+- name: Red coral
+  concept: A branching tree of bright red coral, as high as a person, growing on a wet black rock.
+  kind: thing
+  skills:
+  - [Nature, breaks off the ripe branches so that it can grow again, Work]
+  - [Crafting, saws the branches off and packs them in wet cloth, Work]
+  holds: [material]
+  rooms: [Blue grotto, Dripping cave]
+  after: Only short red stumps are left on the black rock.
+- name: Smugglers' crates
+  concept: A stack of crates half hidden under a fishing net, one of them open and full of silk and coffee.
+  kind: thing
+  skills:
+  - [Lore, reads the secret chalk marks and takes the best crates, Work]
+  - [Crafting, opens the crates and packs the goods into light bags, Work]
+  holds: [goods]
+  rooms: [Secret landing place, Crate tunnel]
+  after: The fishing net lies over a few open crates with nothing but straw in them.
+  classic: smuggler's crates
+- name: Golden lion painted grey
+  concept: A small lion statue on a wooden pallet, painted grey like stone, but bright gold shines where the paint has flaked off.
+  kind: thing
+  skills:
+  - [Artistry, sees through the bad paint and washes it off, Work]
+  - [Tailoring, wraps it in thick cloth and ties it up to be carried, Work]
+  holds: [valuable item]
+  rooms: [Crate tunnel, Spice store]
+  after: The pallet is empty except for a few flakes of grey paint.
+- name: Crate of medicine
+  concept: An open crate packed with straw, brown medicine bottles and rolled bandages.
+  kind: thing
+  skills:
+  - [Doctor, treats everyone's wounds with the right medicine, "Work, then all Rest"]
+  - [Alchemy, mixes the best bottles into a healing drink for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Crate tunnel, "Smugglers' bunks"]
+  after: There is only straw in the crate, with a few empty bottles on top.
+- name: Barrel of cutlasses
+  concept: An open barrel full of the smugglers' curved swords, handles up, ready to be grabbed.
+  kind: thing
+  skills:
+  - [Smithing, bends every blade so that nobody can fight with it, Work]
+  - [Magic, bends every blade with a spell, Attack]
+  holds: [next fight easier]
+  rooms: ["Smugglers' bunks", Secret landing place]
+  after: All the swords in the barrel are bent like fish hooks.
+- name: Candle on powder kegs
+  concept: A stack of black powder kegs with a burning candle on top, almost burned down to the powder.
+  kind: thing
+  skills:
+  - [Ranged, shoots the flame off the candle, Attack]
+  - [Magic, blows the flame out with a puff of cold wind, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Barrel cave, Rope shaft]
+  after: The candle on the kegs is out, with only a cold black wick.
+- name: Lookout with toothache
+  concept: A miserable man with a swollen cheek tied up in a cloth, a big shell horn in his hands to call the others.
+  kind: person
+  skills:
+  - [Doctor, pulls the bad tooth out, Work]
+  - [Spirit, takes the pain away with a blessing, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Sea cave mouth, Rope shaft]
+  after: He smiles from ear to ear without the cloth, and the shell horn lies forgotten on the ground.
+- name: Octopus in a barrel
+  concept: A barrel with its lid pushed aside, two angry yellow eyes looking over its edge and long red arms reaching out.
+  kind: animal
+  skills:
+  - [Cooking, throws it salted herrings until it is full, Work]
+  - [Intimidation, roars at it until it hides, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Secret landing place, Sea cave mouth]
+  after: It has pulled the lid shut over itself, and only the tip of one arm looks out.
+- name: Rusty iron gate
+  concept: A high iron gate between two stone posts, rusted shut and covered with seaweed and shells.
+  kind: thing
+  skills:
+  - [Smithing, hammers the rust off the hinges and oils them, Work]
+  - [Mining, levers the gate open with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Dripping cave, Blue grotto, Sea cave mouth]
+  after: The gate stands wide open between its posts, with a heap of rust and shells on the ground.

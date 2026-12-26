@@ -1,0 +1,187 @@
+location: The king's zoo
+enemy: Beasts
+land: Stronghold
+rooms:
+- name: Golden zoo gate
+  concept: A tall gate of rusty gilded bars between two stone elephants, with a dry flower bed in front of each.
+  ground: White gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Monkey rock
+  concept: A man-made rock as high as a house, with ropes, swings and little stone castles, behind a dry moat.
+  ground: Worn paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of broken cages
+  concept: A long avenue of iron cages under old plane trees, their bars bent outwards from the inside.
+  ground: Sandy gravel
+  cover: outdoors
+  holds: [fight, curio]
+  classic: menagerie with cages
+- name: Giant aviary
+  concept: A dome of iron and broken glass as high as a church, with whole trees and dry fountains inside it.
+  ground: Mossy round tiles
+  cover: half covered
+  holds: [fight, curio]
+  classic: aviary
+- name: Elephant house
+  concept: A grand hall of painted arches, blue and gold, with a row of stalls as high as house fronts.
+  ground: Straw on marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Snake house
+  concept: A hot dim corridor with rows of big glass tanks in its wall, most of them broken, under green lamps.
+  ground: Damp black tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hippo bath
+  concept: A round green pond between white marble columns, with wide marble steps going down into the water.
+  ground: Smooth white marble
+  cover: outdoors
+  holds: [fight, curio]
+- name: Animal kitchen
+  concept: A tiled kitchen with a chopping table as long as a cart, buckets, big hooks and mountains of old cabbages.
+  ground: Wet grey tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: King's viewing pavilion
+  concept: An open pavilion with a golden roof, a red velvet armchair and a view over the whole overgrown zoo.
+  ground: Faded red carpet
+  cover: half covered
+  holds: [fight, curio]
+- name: Unicorn stable
+  concept: A small white marble stable with silver mangers, tall windows and a golden horn over every stall.
+  ground: Clean straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Great beast cage
+  concept: A single round cage as high as a cathedral, its thick golden bars burst apart in the middle.
+  ground: Scratched stone slabs
+  cover: outdoors
+  holds: [fight, boss]
+- name: Lion pit
+  concept: The bottom of a deep round pit with smooth walls, a den behind broken bars, and a royal balcony high above.
+  ground: Raked yellow sand
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Roaring brass lion
+  concept: A brass lion on a painted box with a coin slot, which roars for every coin, gold shining behind the box's little door.
+  kind: thing
+  skills:
+  - [Melee, knocks the little door open with one blow, Attack]
+  - [Roguery, picks the lock of the little door, Work]
+  holds: [gold]
+  rooms: [Golden zoo gate, "King's viewing pavilion"]
+  after: The little door in the front of the box hangs open, and the box is empty.
+- name: Hippo with a box
+  concept: A fat grey hippo with its mouth wide open, a small iron box stuck between its big teeth.
+  kind: animal
+  skills:
+  - [Doctor, "wiggles the box loose gently, like a bad tooth", Work]
+  - [Smithing, pulls the box out with long tongs, Work]
+  holds: [loot box]
+  rooms: [Hippo bath, Elephant house]
+  after: It lies there with its mouth shut and a blissful smile.
+- name: Lion tamer without lions
+  concept: A wolfkin woman in a red coat with gold buttons, sitting sadly on a lion's round stool, an empty hoop in her hand.
+  kind: person
+  skills:
+  - [Leadership, tells her that a battle is the greatest show of all, Talk]
+  - [Intimidation, "roars like a lion, and she wants to work again at once", Angry]
+  holds: [recruit]
+  rooms: [Monkey rock, Row of broken cages]
+  after: She stands on the stool with a beaming smile, the hoop held high.
+- name: Monster feeder
+  concept: A strong woman in a stained apron, sitting beside an open cage and stirring a bucket of old meat.
+  kind: person
+  skills:
+  - [Cooking, "puts a fresh pie in the cage, and she goes in after it", Work]
+  - [Athletics, lifts her into the cage and shuts the door, Work]
+  holds: [captive]
+  rooms: [Animal kitchen, Row of broken cages]
+  after: She sits in the locked cage with roped hands and a sour face, and the bucket stands outside.
+  classic: monster feeder; cage
+- name: Crystal tortoise
+  concept: A giant tortoise as high as a person's chest, with bright blue crystals growing all over its shell.
+  kind: animal
+  skills:
+  - [Mining, "taps the crystals off, which tickles it nicely", Work]
+  - [Animal Handling, scrubs its shell with a brush until the crystals come off, Work]
+  holds: [material]
+  rooms: [Snake house, Unicorn stable]
+  after: Its shell is smooth and clean, and it smiles with its eyes closed.
+- name: Souvenir stall
+  concept: A little striped stall full of cloth lions, painted fans and paper crowns for the visitors.
+  kind: thing
+  skills:
+  - [Tailoring, sews up the torn cloth lions and packs everything, Work]
+  - [Artistry, paints the faded fans fresh and packs everything, Work]
+  holds: [goods]
+  rooms: [Golden zoo gate, Giant aviary]
+  after: The shelves of the stall are bare.
+- name: Monkey with a crown
+  concept: A brown monkey sitting on a wooden post, wearing a king's golden crown and making a very royal face.
+  kind: animal
+  skills:
+  - [Artistry, "throws a hat on the ground, and it copies that with the crown", Work]
+  - [Ranged, knocks the crown off its head with an apple, Attack]
+  holds: [valuable item]
+  rooms: [Monkey rock, "King's viewing pavilion"]
+  after: It sits on the post bareheaded and scratches its head.
+- name: Zoo fruit cart
+  concept: A green handcart piled high with melons, bananas and grapes for the animals of the zoo.
+  kind: thing
+  skills:
+  - [Cooking, cuts up a big fruit salad for everyone, "Work, then all Rest"]
+  - [Nature, picks out the ripest fruit for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Unicorn stable, Giant aviary]
+  after: The handcart is empty except for melon rinds and banana skins.
+- name: Cabinet of sleeping darts
+  concept: A white cabinet with open doors, full of little feathered darts and bottles of sleeping medicine.
+  kind: thing
+  skills:
+  - [Doctor, knows the right dose for every beast and dips darts for everyone, Work]
+  - [Alchemy, makes the medicine stronger and dips darts for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Animal kitchen, Elephant house, Unicorn stable]
+  after: The shelves of the cabinet are empty except for two empty bottles.
+- name: Giant porcupine
+  concept: A porcupine as big as an ox, with all its long quills standing on end, ready to fly.
+  kind: animal
+  skills:
+  - [Alchemy, has enough bottle corks for every single quill, Work]
+  - [Crafting, cuts little corks and sticks one on every quill, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Row of broken cages, Snake house]
+  after: It looks around puzzled, with a cork on the tip of every quill.
+- name: Elephant and a mouse
+  concept: An elephant in a golden blanket, trumpeting in terror at a tiny mouse in front of its feet.
+  kind: animal
+  skills:
+  - [Roguery, creeps up and catches the mouse under a hat, Walk]
+  - [Magic, lifts the mouse up and floats it away, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Elephant house, Giant aviary]
+  after: It stands there calmly with its trunk hanging down, and the mouse is gone.
+- name: Chained ape
+  concept: A huge black ape chained to an iron post by a collar that is far too tight, beating its chest in anger.
+  kind: animal
+  skills:
+  - [Smithing, cuts the tight collar open with pincers, Work]
+  - [Spirit, calms its angry soul and opens the collar, Work]
+  holds: ["danger: one injury"]
+  rooms: [Row of broken cages, Giant aviary, Monkey rock]
+  after: It sits there calmly and rubs its neck, the open collar lying beside it.
+  classic: chained beast
+- name: Strict ticket seller
+  concept: A strict man in a royal uniform, sitting in a small booth behind a striped barrier and demanding tickets.
+  kind: person
+  skills:
+  - [Negotiation, talks him into a big discount for groups, Talk]
+  - [Lore, "knows the old law that entry is free on the king's birthday", Talk]
+  - [Leadership, "inspects his uniform like the king's own officer", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Golden zoo gate, "King's viewing pavilion", Hippo bath]
+  after: He salutes from his booth, and the barrier points straight up.

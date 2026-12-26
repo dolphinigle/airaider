@@ -1,0 +1,187 @@
+location: The wizard's tower
+enemy: Constructs
+land: Sanctum
+rooms:
+- name: Wizard's crooked garden
+  concept: A garden of odd plants under glass bells, below a tall, thin, crooked tower with dozens of little balconies.
+  ground: Soft clover grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue tower door
+  concept: The foot of a round tower, with a small blue door full of painted stars between two stone owls as big as horses.
+  ground: Round paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of pointed hats
+  concept: A narrow entrance hall with hundreds of pointed hats, cloaks and crooked staffs hanging on its walls up to the ceiling.
+  ground: A worn striped carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of moving stairs
+  concept: A round hall as high as the tower, with a dozen stone stairs swinging slowly through the air from door to door.
+  ground: Blue and white tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: hall of moving stairs
+- name: Potion kitchen
+  concept: A warm round kitchen, its walls covered with glass pipes, copper kettles and bubbling flasks in every colour.
+  ground: Stained clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Wizard's study
+  concept: A cosy, cluttered study with a huge desk, stacks of old books, a globe, a stuffed crocodile and green candles.
+  ground: A thick red carpet
+  cover: indoors
+  holds: [fight, curio]
+  classic: wizard's study
+- name: Library of flying books
+  concept: A deep round library where open books flap through the air like birds between curved shelves without end.
+  ground: Dark polished wood
+  cover: indoors
+  holds: [fight, curio]
+- name: Upside-down parlour
+  concept: A pretty parlour turned upside down, with its carpet, armchairs, tea table and burning fireplace all up on the ceiling.
+  ground: Bare white plaster
+  cover: indoors
+  holds: [fight, curio]
+- name: Workshop of strange inventions
+  concept: A long attic full of half-built machines, such as wings, a walking bathtub, a glass fish and a chair with six legs.
+  ground: Scorched floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Telescope balcony
+  concept: A wide round balcony high above the clouds, with a brass telescope as long as a ship's mast on a stand.
+  ground: White stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lightning room
+  concept: A dark, high room with a giant copper coil reaching up through the roof, blue lightning jumping between it and the walls.
+  ground: Black glass tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Star dome
+  concept: The top of the tower under a great glass dome, with golden planets as big as carriages turning slowly around a shining sun.
+  ground: Midnight blue marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Gold-making machine
+  concept: A small brass furnace with twisted glass pipes, grey lead bars on one side and a bowl of golden lumps on the other.
+  kind: thing
+  skills:
+  - [Alchemy, "turns the last lead into gold before the furnace goes out", Work]
+  - [Smithing, "cools the melted gold and breaks it out of the furnace", Work]
+  holds: [gold]
+  rooms: [Workshop of strange inventions, Potion kitchen]
+  after: The furnace is dark and cold, and the bowl is empty.
+- name: Box in a bubble
+  concept: A big shining soap bubble resting on an iron stand, with a small locked box floating inside it.
+  kind: thing
+  skills:
+  - [Ranged, "pops the bubble with one arrow and catches the box", Attack]
+  - [Artistry, "sings a note so high that the bubble bursts", Work]
+  holds: [loot box]
+  rooms: [Upside-down parlour, Library of flying books]
+  after: Only the iron stand is left, with a few drops of soap on it.
+- name: Man in a mirror
+  concept: A tall golden mirror on two feet, with a wolfkin man in travelling clothes inside it, knocking on the glass.
+  kind: person
+  skills:
+  - [Magic, "opens the glass like a door with a spell", Attack]
+  - [Lore, "reads the words on the frame backwards, and the glass opens", Talk]
+  holds: [recruit]
+  rooms: [Hall of pointed hats, "Wizard's study"]
+  after: He stands in front of the empty mirror, stretching both arms with a big toothy smile.
+  classic: person in a crystal ball or mirror
+- name: Burglar in a birdcage
+  concept: An elf woman in tight black clothes, kneeling in the open door of a giant golden birdcage and picking the jewels off its bars.
+  kind: person
+  skills:
+  - [Roguery, "sneaks up, pushes her in and turns the key", Walk]
+  - [Intimidation, "roars so suddenly that she jumps into the cage", Angry]
+  holds: [captive]
+  rooms: ["Wizard's study", Telescope balcony]
+  after: She sits sulking on the perch behind the locked cage door, her wrists roped together.
+- name: Floating rock
+  concept: A glowing blue rock as big as a barrel, floating in the air at the end of a chain on an iron stand.
+  kind: thing
+  skills:
+  - [Mining, "taps it with a small hammer until it breaks into pieces that fit into sacks", Work]
+  - [Crafting, "winds the chain in and nails the rock into a heavy crate", Work]
+  holds: [material]
+  rooms: ["Wizard's crooked garden", Telescope balcony]
+  after: The chain hangs down from its iron stand with nothing on it.
+- name: Shelf of potions
+  concept: A crooked shelf on two carved feet, full of round, square and twisted potion bottles in every colour.
+  kind: thing
+  skills:
+  - [Doctor, "smells every bottle and leaves only the poison behind", Work]
+  - [Tailoring, "wraps every good bottle in soft cloth, so that none breaks", Work]
+  holds: [goods]
+  rooms: [Potion kitchen, Workshop of strange inventions]
+  after: The shelf is bare except for one black bottle shaped like a skull.
+- name: Grumpy wizard's hat
+  concept: A tall pointed blue hat with a big sapphire on a wooden hat stand, its folds making a grumpy old face.
+  kind: person
+  skills:
+  - [Negotiation, "promises it a much cleverer head to sit on, and it comes along", Talk]
+  - [Tailoring, "mends its torn brim, and it comes along gladly", Work]
+  holds: [valuable item]
+  rooms: [Hall of pointed hats, Upside-down parlour]
+  after: The wooden hat stand is bare.
+  classic: wizard's hat
+- name: Tea machine
+  concept: A round brass machine with five long spouts over five flowered cups, steam rising from its little chimney.
+  kind: thing
+  skills:
+  - [Cooking, "brews strong sweet tea with cream for everyone", "Work, then all Rest"]
+  - [Nature, "puts the right healing leaves in and serves everyone a cup", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Upside-down parlour, "Wizard's crooked garden"]
+  after: The five cups are empty, and the little chimney no longer steams.
+- name: Glowing spell book
+  concept: A thick spell book lying open on a tall reading stand, golden signs floating up from its pages.
+  kind: thing
+  skills:
+  - [Magic, "casts its shield spell over everyone", Attack]
+  - [Spirit, "reads its blessing over everyone", Work]
+  holds: [next fight easier]
+  rooms: [Library of flying books, "Wizard's study"]
+  after: The pages of the book are white and blank, and nothing glows.
+- name: Boiling potion
+  concept: A fat glass kettle on three legs over a hot flame, purple potion foaming up in it and cracks running through the glass.
+  kind: thing
+  skills:
+  - [Cooking, "turns the flame down and stirs, as with milk that boils over", Work]
+  - [Survival, "smothers the flame with sand", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Potion kitchen, Workshop of strange inventions]
+  after: The flame is out, and the potion lies flat and still in the cracked kettle.
+- name: Wizard's parrot
+  concept: A big blue parrot in a tiny pointed hat, sitting on its perch with raised feathers and screaming for its master.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches the back of its neck until it falls asleep", Work]
+  - [Artistry, "hums a lullaby until it falls asleep", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Blue tower door, Telescope balcony]
+  after: It sleeps on its perch with its head under one wing and its hat over its eyes.
+- name: Angry flying broom
+  concept: A broom standing in the air above a tin bucket, its bristles spread like claws, ready to beat anyone who comes near.
+  kind: thing
+  skills:
+  - [Athletics, "jumps on and rides it until it is worn out", Work]
+  - [Melee, "fences with it until it gives up", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Hall of moving stairs, Hall of pointed hats]
+  after: The broom stands quietly in the bucket with drooping bristles.
+  classic: flying broom
+- name: Riddle door
+  concept: A round wooden door in a stone frame, with a big bronze face on it that asks everyone a riddle and stays shut.
+  kind: person
+  skills:
+  - [Lore, "knows the riddle and gives the right answer", Talk]
+  - [Leadership, "orders it to open in the voice of its master", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Blue tower door, Hall of moving stairs, Library of flying books]
+  after: The door stands wide open in its frame, and the bronze face looks surprised.

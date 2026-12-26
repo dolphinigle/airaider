@@ -1,0 +1,459 @@
+{
+ "location": "The sunken machines",
+ "enemy": "Constructs",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Swamp plank road",
+   "concept": "A crooked road of old planks winding away between green pools and reeds, with rusty pipes sticking out of the water.",
+   "ground": "A broad plank platform",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunken crane",
+   "concept": "A giant iron crane standing crooked in a green pond, with long beards of moss hanging from its arm.",
+   "ground": "Short wet grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Engine with a tree",
+   "concept": "A rusty engine as big as a house, stuck in the mud, with a whole oak tree growing out through its roof.",
+   "ground": "Packed dark mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of iron legs",
+   "concept": "A misty marsh where the long iron legs of fallen walking machines stick up everywhere like dead trees.",
+   "ground": "Flat peat",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scrap hunters' camp",
+   "concept": "Patched tents and hammocks between two rusty wheels as high as houses, with heaps of sorted scrap around them.",
+   "ground": "Trampled dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant rusty pipe",
+   "concept": "The inside of a huge round pipe, brown with rust, with ferns and thin green light coming in through its holes.",
+   "ground": "Dry rusty plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water lily tank",
+   "concept": "A round iron tank as wide as a village pond, open to the sky and full of pink water lilies.",
+   "ground": "A broad mossy iron edge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen chimneys",
+   "concept": "Three enormous iron chimneys lying across each other in the reeds, with big bird nests on top of them.",
+   "ground": "Flattened dry reeds",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Overgrown driver's cabin",
+   "concept": "A low iron cabin full of levers and dials, with ivy all over them and a row of cracked windows to the swamp.",
+   "ground": "Mossy iron floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flooded engine hall",
+   "concept": "A long dark hall where rusty engines stand up to their middles in still green water, below a row of round windows.",
+   "ground": "A wide iron walkway",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of pistons",
+   "concept": "The huge hollow inside of a machine, with a row of pistons as thick as towers and sunbeams falling through its torn roof.",
+   "ground": "Wide riveted iron plates",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Giant bucket wheel",
+   "concept": "A digging wheel as high as a castle, with a ring of toothed iron buckets, half sunk in a black lake.",
+   "ground": "A flat gravel shore",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Rusty safe",
+   "concept": "A rusty iron safe as high as a person's chest, with gold coins shining through a crack in its door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "pours acid on the rusty hinges until they crumble",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the rusty hinges off with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Sunken crane",
+    "Flooded engine hall"
+   ],
+   "after": "The door leans against the side of the safe, and the safe is empty."
+  },
+  {
+   "name": "Crane claw",
+   "concept": "A rusty crane claw as high as a person, standing on the ground, with a small locked box held tight between its iron fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "bends the iron fingers apart and pulls the box out",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the rusty pin out of the claw, so that it falls open",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Sunken crane",
+    "Field of iron legs"
+   ],
+   "after": "The iron fingers are spread wide open, and the box is gone."
+  },
+  {
+   "name": "Trapped scrap collector",
+   "concept": "A wolfkin woman in patched work clothes, sitting on the ground, one boot caught between the teeth of two rusty gears.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "smears lard into her boot until her foot slips out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the gears apart with a pickaxe so that she can pull her foot out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Engine with a tree",
+    "Giant rusty pipe"
+   ],
+   "after": "She sits beside the gears and laughs, wiggling her bare toes, with her empty boot still stuck between them."
+  },
+  {
+   "name": "Copper pipe thief",
+   "concept": "A catfolk woman with a scarf over her nose, kneeling beside a broken wagon wheel and stuffing copper pipes into a sack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind her and ties her to the wheel",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to put the sack down and her hands up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Scrap hunters' camp",
+    "Fallen chimneys"
+   ],
+   "after": "She sits with her back against the wagon wheel, both wrists roped to its spokes, her ears flat and her face sour.",
+   "classic": "tied to a wagon wheel"
+  },
+  {
+   "name": "Glowing moss",
+   "concept": "A rusty gear as tall as a person, standing upright, covered in thick moss that glows bright orange.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "peels the moss off together with its roots, so that it stays alive",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "scrapes it into jars of swamp water, so that it goes on glowing",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Giant rusty pipe",
+    "Water lily tank"
+   ],
+   "after": "The gear is bare brown rust, without a speck of moss."
+  },
+  {
+   "name": "Spool of copper wire",
+   "concept": "A wooden spool as high as a person's chest, standing on the ground, wound full with shining copper wire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the wire onto small bobbins, like thread",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts the wire into lengths with pincers and rolls them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Scrap hunters' camp",
+    "Flooded engine hall"
+   ],
+   "after": "The wooden spool is bare, with one short end of wire hanging from it."
+  },
+  {
+   "name": "Drowned engineer",
+   "concept": "The pale ghost of a man in a dripping work coat, sitting on a toolbox and clutching a golden pocket watch.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "lights a blessed candle that shows him the way to his rest",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "promises to tell everyone who built all this, and he gives his watch in thanks",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Overgrown driver's cabin",
+    "Flooded engine hall"
+   ],
+   "after": "He sits on the toolbox with a peaceful smile, his open hands empty."
+  },
+  {
+   "name": "Warm mud bath",
+   "concept": "An old boiler cut open like a bathtub, on four iron feet, full of warm, steaming brown mud.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "packs everyone's sore arms and legs in the warm mud",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "stirs in healing swamp herbs and lets everyone bathe",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Scrap hunters' camp",
+    "Water lily tank"
+   ],
+   "after": "The tub is empty and no longer steams, with muddy handprints all over its edge."
+  },
+  {
+   "name": "Barrel of oil",
+   "concept": "An open rusty barrel full of thick black oil, with a crate of empty bottles beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "fills a bottle for everyone, to pour under the machines' feet",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that too much oil chokes these machines, and fills a bottle for everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Engine with a tree",
+    "Overgrown driver's cabin"
+   ],
+   "after": "The barrel lies on its side, empty, beside the empty crate.",
+   "classic": "barrel of oil"
+  },
+  {
+   "name": "Rusted steam valve",
+   "concept": "A round boiler on three legs, bulging and spraying steam from every seam, with a red valve wheel rusted tight on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "turns the wheel with both arms until the steam is let out",
+     "Work"
+    ],
+    [
+     "Magic",
+     "turns the wheel with a spell from a safe distance",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Engine with a tree",
+    "Flooded engine hall"
+   ],
+   "after": "The boiler stands quiet, with its red wheel turned and not a breath of steam.",
+   "classic": "rusted valve"
+  },
+  {
+   "name": "Croaking giant frog",
+   "concept": "A green frog as big as a pig on top of a rusty drum, its throat blown up, croaking loudly enough to wake every machine.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its throat until it falls silent and closes its eyes",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "croaks along with it, slower and slower, until it falls asleep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Swamp plank road",
+    "Water lily tank"
+   ],
+   "after": "It sleeps on the rusty drum, with a flat throat and closed eyes."
+  },
+  {
+   "name": "Iron crab",
+   "concept": "A rusty iron crab as big as a cow, with one red eye and two snapping claws as long as swords.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "turns it over with one hard blow under its shell",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "turns it over with a long pole, as one does with real crabs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Swamp plank road",
+    "Field of iron legs"
+   ],
+   "after": "It lies on its back with its legs in the air, its red eye dark and its claws still."
+  },
+  {
+   "name": "Broken bridge machine",
+   "concept": "An iron drawbridge standing straight up between two rusty posts, its chain and crank jammed with roots, so that nobody can cross.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "cleans out the gears and winds the bridge down",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the jammed chain in two, and the bridge falls down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Swamp plank road",
+    "Fallen chimneys",
+    "Sunken crane"
+   ],
+   "after": "The bridge lies flat on the ground between its two posts, and the way across is open.",
+   "classic": "broken bridge machine"
+  }
+ ]
+}

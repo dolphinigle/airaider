@@ -1,0 +1,185 @@
+location: The giant bird's nest
+enemy: Beasts
+land: Mountains
+rooms:
+- name: Narrow cliff path
+  concept: A narrow path along a sheer grey cliff, with old ropes for a handrail and a sea of clouds far below.
+  ground: Bare flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crushed mountain hut
+  concept: A small stone hut for climbers, its slate roof torn open by the claws of something enormous.
+  ground: Flat grey gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Feather snowfield
+  concept: A white snowfield between two peaks, with fallen feathers as long as boats standing upright in it like sails.
+  ground: Hard flat snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rock needles
+  concept: A field of thin grey rock needles as high as towers, their tips white with bird droppings.
+  ground: Grey broken slate
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bird's dinner ledge
+  concept: A broad ledge below the peak, heaped with the bleached bones of oxen and the wrecks of two farm carts.
+  ground: Smooth rock slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cave with windows
+  concept: A cave right through the mountain top, with big round holes in its wall that look out over far white peaks.
+  ground: Wind-polished stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Climbers' camp
+  concept: A row of small red tents tied fast under a huge overhanging rock, with coils of rope and long ladders.
+  ground: Dry flat stone
+  cover: half covered
+  holds: [fight, curio]
+- name: High flower meadow
+  concept: A small green meadow full of blue mountain flowers, between sharp white peaks.
+  ground: Short mountain grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Foot of the nest
+  concept: A wall of whole tree trunks, woven into each other like twigs, rising up the peak as high as a fortress.
+  ground: Broken twigs and gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tunnel through the nest
+  concept: A low dark tunnel between the huge woven trunks of the nest, with thin stripes of daylight falling in.
+  ground: Flat packed bark
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant bird's nest
+  concept: The inside of a vast round nest of whole tree trunks, lined with feathers as long as boats, open to the sky.
+  ground: Packed moss and down
+  cover: outdoors
+  holds: [fight, boss]
+  classic: giant bird's nest
+- name: Great bird's perch
+  concept: The very top of the mountain, with a huge dead tree on it, polished smooth by giant claws, high above the clouds.
+  ground: Broad bare rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Stolen tax chest
+  concept: An iron-bound chest with a golden crown on its lid and deep claw marks, gold coins shining through a crack.
+  kind: thing
+  skills:
+  - [Smithing, breaks the lid off its hinges with hammer and chisel, Work]
+  - [Melee, breaks the lid open with one blow, Attack]
+  holds: [gold]
+  rooms: ["Bird's dinner ledge", Tunnel through the nest]
+  after: The broken lid hangs down at one side, and the chest is empty.
+- name: Box on a rock
+  concept: A thin needle of rock, twice as high as a person, with a small iron box lying on its very tip.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and brings the box down, Work]
+  - [Ranged, knocks the box down with a well-aimed shot, Attack]
+  holds: [loot box]
+  rooms: [Rock needles, Narrow cliff path]
+  after: The needle of rock stands there with a bare tip.
+- name: Lost explorer
+  concept: A man in a thick climbing coat, sitting on his rucksack and frowning at a map that he holds upside down.
+  kind: person
+  skills:
+  - [Lore, turns his map the right way up and shows him where he is, Talk]
+  - [Negotiation, "hires him to draw maps, as long as somebody else reads them", Talk]
+  holds: [recruit]
+  rooms: [Crushed mountain hut, "Climbers' camp"]
+  after: He sits on his rucksack with a wide smile, the map rolled up under his arm.
+  classic: lost explorer
+- name: Feather thief
+  concept: An elf woman in a grey climbing suit, kneeling at a tall carrying basket and stuffing it with giant feathers.
+  kind: person
+  skills:
+  - [Athletics, picks her up and sets her down in her own basket, Work]
+  - [Intimidation, roars at her until she hides in the basket herself, Angry]
+  holds: [captive]
+  rooms: [Foot of the nest, Feather snowfield]
+  after: She sits in the basket up to her shoulders, feathers in her hair, her roped hands hanging out over its edge.
+- name: Giant bird's feather
+  concept: A blue feather twice as high as a person, standing upright with its thick quill stuck in a cracked rock.
+  kind: thing
+  skills:
+  - [Mining, widens the crack with a pickaxe until the quill comes free, Work]
+  - [Magic, splits the crack open with a spell and floats the feather out, Attack]
+  holds: [material]
+  rooms: [Feather snowfield, Foot of the nest]
+  after: Only the rock is left, with a wide crack in its top.
+  classic: feather of a giant bird
+- name: Carried-off wagon
+  concept: A merchant's wagon without wheels, claw marks on its sides, still piled high with flour sacks, hams and jars.
+  kind: thing
+  skills:
+  - [Cooking, picks out all the food that is still good and packs it up, Work]
+  - [Survival, picks out the food that keeps on a long road, Work]
+  holds: [goods]
+  rooms: ["Bird's dinner ledge", High flower meadow]
+  after: The wagon is empty except for one burst sack of flour.
+- name: Heap of shiny things
+  concept: A waist-high heap of tin pots, spoons and broken mirrors, with one golden goblet full of rubies shining among them.
+  kind: thing
+  skills:
+  - [Lore, "knows a king's goblet at a glance and digs it out", Work]
+  - [Alchemy, finds the only real gold with a drop of acid, Work]
+  holds: [valuable item]
+  rooms: [Tunnel through the nest, Cave with windows]
+  after: Only tin pots, spoons and broken mirrors are left in the heap.
+- name: Heap of down feathers
+  concept: A heap of soft white down feathers, as high as a person and as wide as a big bed.
+  kind: thing
+  skills:
+  - [Tailoring, makes it into a warm feather bed for everyone, "Work, then all Rest"]
+  - [Survival, lets everyone burrow in until they are warm and rested, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Tunnel through the nest, Crushed mountain hut]
+  after: The heap is pressed flat, with a hollow in it for every sleeper.
+- name: Giant crossbow
+  concept: An old crossbow as big as a cart, on a wooden stand and pointing up at the sky, its thick string snapped.
+  kind: thing
+  skills:
+  - [Crafting, "puts on a new string, ready for the giant bird", Work]
+  - [Ranged, "strings it, loads it and sets its sights on the sky", Work]
+  holds: [next fight easier]
+  rooms: ["Climbers' camp", Feather snowfield]
+  after: A thick new string is drawn tight, and a long bolt lies ready, pointing at the sky.
+- name: Lightning bird
+  concept: A dark blue bird as big as a horse, sitting with all its feathers on end and lightning crackling over them.
+  kind: animal
+  skills:
+  - [Spirit, calms the storm spirit that rages in it, Attack]
+  - [Nature, sends the storm out of its feathers and up into the clouds, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Rock needles, Narrow cliff path]
+  after: It sits there with smooth feathers and closed eyes, without a single spark.
+- name: Whistling marmot
+  concept: A marmot as big as a dog, standing on a flat rock on its hind legs and whistling the alarm.
+  kind: animal
+  skills:
+  - [Roguery, creeps up and ties a scarf around its snout, Walk]
+  - [Animal Handling, holds it gently and ties a scarf around its snout, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [High flower meadow, Cave with windows]
+  after: It sits on the rock with a red scarf tied around its snout, deeply offended.
+- name: Angry mountain goat
+  concept: A shaggy white mountain goat as big as an ox, its huge curled horns lowered to charge.
+  kind: animal
+  skills:
+  - [Athletics, takes it by the horns and pushes until it gives up, Work]
+  - [Intimidation, stares it down until it loses its courage, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Narrow cliff path, High flower meadow, Rock needles]
+  after: It has lain down with its legs folded under it, chewing calmly.
+- name: Broken mountain lift
+  concept: A big lift basket on the ground below a tall wooden beam with a wheel, its rope torn and its crank broken.
+  kind: thing
+  skills:
+  - [Crafting, mends the crank and puts on a new rope, Work]
+  - [Smithing, forges the crank together and puts on a new rope, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Foot of the nest, Crushed mountain hut, "Climbers' camp"]
+  after: The basket hangs ready on a thick new rope, and the crank is whole again.

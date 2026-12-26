@@ -1,0 +1,187 @@
+location: The pirate cove
+enemy: Bandits
+land: Waterside
+rooms:
+- name: Cove stairs
+  concept: A zigzag of wooden stairs coming down a high white cliff to the beach, with rope lifts beside it.
+  ground: Firm yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shipwreck beach
+  concept: A wide beach with the bare ribs of wrecked ships standing in the shallow water like giant skeletons.
+  ground: Flat wet sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Net yard
+  concept: A yard behind the beach where brown fishing nets hang between old masts like huge curtains, with coloured glass floats.
+  ground: Sand and broken shells
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hull village
+  concept: A crooked street of houses made from ship hulls turned upside down, with round windows and crooked stovepipes.
+  ground: A boardwalk of old planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Figurehead square
+  concept: A small village square ringed by dozens of old painted figureheads, mermaids, lions and ladies, set up on posts.
+  ground: Trodden sand and planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tavern in a ship
+  concept: A rowdy tavern in the belly of an old ship, its ribs for roof beams, with hanging lamps and a long bar.
+  ground: Sticky dark planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Pirate shipyard
+  concept: A half-built pirate ship on a wooden slipway, still only bare ribs, with ladders, scaffolding and stacks of planks.
+  ground: Sand and wood shavings
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pirate pier
+  concept: A long crooked pier in a blue bay, with pirate ships under black sails lying at anchor behind it.
+  ground: Wide salty planks
+  cover: outdoors
+  holds: [fight, curio]
+  classic: pier
+- name: Ship's galley
+  concept: A cramped ship's kitchen with a black iron stove, swinging copper pots, and strings of onions along the beams.
+  ground: Scrubbed ship's planks
+  cover: indoors
+  holds: [fight, curio]
+  classic: ship's galley
+- name: Gun deck
+  concept: A long low deck inside a ship, with a row of cannons on wheels, each at an open hatch over the sea.
+  ground: Tarred oak planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Flagship deck
+  concept: The deck of the largest pirate ship, with three great masts, black sails and a high golden stern with lit windows.
+  ground: Broad polished deck
+  cover: outdoors
+  holds: [fight, boss]
+- name: Captain's cabin
+  concept: A splendid cabin with a whole wall of stern windows over the sea, a golden globe, sea maps and heaps of treasure.
+  ground: Red carpet on planks
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Pirate's sea chest
+  concept: A black sea chest with a grinning brass skull on its lid, green jewels for eyes and a heavy chain around it.
+  kind: thing
+  skills:
+  - [Lore, "knows the old pirate trick and presses both green eyes", Work]
+  - [Melee, smashes the chain with one heavy blow, Attack]
+  holds: [gold]
+  rooms: [Gun deck, Shipwreck beach]
+  after: The lid with the skull stands open, the chain lies on the ground, and the chest is empty.
+  classic: pirate's sea chest
+- name: Buried box
+  concept: A heap of fresh sand with a red cross of two boards on top, the corner of a small box sticking out of its side.
+  kind: thing
+  skills:
+  - [Mining, digs the box out with a shovel, Work]
+  - [Athletics, digs like a dog with both hands and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Shipwreck beach, Cove stairs]
+  after: The heap is dug open with an empty hole in it, and the red cross lies beside it.
+- name: Ship's cook
+  concept: A big friendly orc man in an apron, sitting on a stool behind a mountain of potatoes and peeling them with a sigh.
+  kind: person
+  skills:
+  - [Leadership, tells him that he is a fighter and no potato peeler, Talk]
+  - [Negotiation, offers him good pay and no potatoes ever again, Talk]
+  holds: [recruit]
+  rooms: ["Ship's galley", Tavern in a ship]
+  after: He stands behind the potatoes with a huge grin, an iron frying pan on his shoulder and his apron thrown off.
+- name: Pirate on an anchor
+  concept: A dragonkin woman with an eyepatch and a red headscarf, sitting on a big iron anchor and drinking rum from the bottle.
+  kind: person
+  skills:
+  - [Roguery, creeps up and chains her to the anchor before she looks up, Walk]
+  - [Intimidation, roars at her until she drops the bottle and holds out her hands, Angry]
+  holds: [captive]
+  rooms: [Pirate pier, Pirate shipyard]
+  after: She sits on the anchor and sulks, a heavy chain around her waist and the anchor, her wrists in irons.
+  classic: chained to an anchor
+- name: Kraken's arm
+  concept: The huge cut-off arm of a kraken, violet with pale suckers, lying over two wooden trestles and dripping black ink.
+  kind: thing
+  skills:
+  - [Alchemy, "drains the ink into bottles, then cuts up the rest", Work]
+  - [Tailoring, "skins it like fine leather, then rolls everything up", Work]
+  holds: [material]
+  rooms: [Pirate pier, Net yard]
+  after: The two trestles stand there empty, with black drops of ink on them.
+- name: Rum barrels
+  concept: A pyramid of six small rum barrels on a low wooden sledge, with a tin cup on a chain.
+  kind: thing
+  skills:
+  - [Cooking, tastes every barrel and fills the best rum into bottles, Work]
+  - [Crafting, puts handles on the barrels so that two can carry one, Work]
+  holds: [goods]
+  rooms: [Tavern in a ship, Pirate pier]
+  after: The sledge is empty except for the tin cup on its chain.
+- name: Giant clam
+  concept: A giant clam as wide as a cart, open just a little, with a white pearl as big as a fist shining inside.
+  kind: thing
+  skills:
+  - [Nature, "washes it with fresh sea water, so that it opens wide", Work]
+  - [Magic, holds its shell open with a spell, Attack]
+  holds: [valuable item]
+  rooms: [Shipwreck beach, Cove stairs]
+  after: The clam stands wide open, its pink inside bare and the pearl gone.
+- name: Crate of oranges
+  concept: A big open crate heaped with bright oranges and lemons.
+  kind: thing
+  skills:
+  - [Doctor, "gives everyone two, the best cure for tired sailors", "Work, then all Rest"]
+  - [Survival, presses fresh juice for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Ship's galley", Gun deck]
+  after: The crate is empty, with a heap of orange and lemon peel beside it.
+- name: Parrot with a secret
+  concept: A big red and blue parrot on a wooden perch, covering its beak with one wing as if it must not talk.
+  kind: animal
+  skills:
+  - [Animal Handling, feeds it nuts until it tells what the pirates are planning, Work]
+  - [Artistry, imitates the captain's voice until it repeats all his orders, Work]
+  holds: [next fight easier]
+  rooms: [Figurehead square, Tavern in a ship]
+  after: It chatters away with its beak wide open and both wings spread.
+  classic: parrot who knows a secret
+- name: Snapping crabs
+  concept: A crowd of big red crabs with raised claws, climbing over each other around a tall wicker basket.
+  kind: animal
+  skills:
+  - [Cooking, lures them into the basket with fish heads, Work]
+  - [Survival, sweeps them into the basket with a broad plank, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Net yard, Cove stairs]
+  after: The basket is tied shut, with a few red claws sticking out between the twigs.
+- name: Loud drunk pirate
+  concept: A broad pirate with a red beard sitting on a barrel, bawling a song so loudly that the whole cove will wake up.
+  kind: person
+  skills:
+  - [Artistry, sings along more and more softly until he nods off, Work]
+  - [Doctor, puts a few sleeping drops in his mug, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Hull village, Figurehead square]
+  after: He sleeps sitting on the barrel, his beard on his chest and the empty mug in his lap.
+- name: Knife thrower
+  concept: A bold woman in a pirate's waistcoat juggling five knives beside a round painted target, looking for somebody to stand in front of it.
+  kind: person
+  skills:
+  - [Ranged, takes the knives and puts all five into the middle, Attack]
+  - [Melee, knocks each knife out of the air and into the target, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Figurehead square, Hull village]
+  after: All five knives stick in the middle of the target, and she claps her empty hands.
+- name: Whale bone gate
+  concept: A gate of thick planks between two standing whale jaws, closed with a chain and a padlock as big as a head.
+  kind: thing
+  skills:
+  - [Smithing, files through the padlock, Work]
+  - [Athletics, climbs over the top and pushes it open from inside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Hull village, Pirate shipyard, Cove stairs]
+  after: The gate stands wide open between the whale jaws, the chain hanging down.

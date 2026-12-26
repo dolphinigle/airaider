@@ -1,0 +1,459 @@
+{
+ "location": "The glass desert",
+ "enemy": "Dragons",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "High yellow dunes",
+   "concept": "High yellow sand dunes with the first smooth pieces of green glass shining between them.",
+   "ground": "Firm rippled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "dunes"
+  },
+  {
+   "name": "Green glass waves",
+   "concept": "Huge waves of smooth green glass, standing still like a frozen stormy sea.",
+   "ground": "Smooth green glass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass needles",
+   "concept": "A forest of thin, sharp glass needles, as high as towers, standing close together.",
+   "ground": "Sand and glass dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Caravan in the glass",
+   "concept": "A low hill of clear glass with a whole caravan locked inside it, wagons, barrels and all.",
+   "ground": "Flat clear glass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glassblowers' camp",
+   "concept": "A camp of patched tents and round clay ovens, with racks of coloured bottles between them.",
+   "ground": "Trampled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green glass cave",
+   "concept": "A cave under a great curl of glass, with the light falling green through its roof.",
+   "ground": "Fine white sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Deep glass crack",
+   "concept": "A deep crack through the desert, its walls striped with green glass and yellow sand.",
+   "ground": "A broad glass ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mirror cliff",
+   "concept": "A high cliff of black glass, so smooth that the whole desert is mirrored in it.",
+   "ground": "Flat hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunken pillars",
+   "concept": "The tops of old carved pillars and a stone lion's head, sticking out of a plain of green glass.",
+   "ground": "Sandy green glass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palm pond",
+   "concept": "A small blue pond with a few palms, their trunks covered with drops of glass on one side.",
+   "ground": "Damp yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glowing crater",
+   "concept": "A huge round crater with rings of black glass, its middle still glowing red.",
+   "ground": "Rough black glass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Dragon's glass nest",
+   "concept": "A ring of giant glass spikes, all curved inwards like the petals of a flower, around a smooth hollow.",
+   "ground": "Polished clear glass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Coins in glass",
+   "concept": "A round lump of clear green glass, as high as a person's waist, with hundreds of gold coins inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes it with a heavy hammer",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "breaks it open with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Caravan in the glass",
+    "Green glass waves"
+   ],
+   "after": "Only a heap of broken green glass is left, without a single coin."
+  },
+  {
+   "name": "Vulture on a box",
+   "concept": "A big, grumpy vulture on a flat rock, sitting on a small iron box as if it were a cushion.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its bald head until it lets the box be pulled out",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "fries it a sausage and takes the box while it eats",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "High yellow dunes",
+    "Caravan in the glass"
+   ],
+   "after": "It sits on the bare rock with its eyes half closed, and the box is gone."
+  },
+  {
+   "name": "Thirsty traveller",
+   "concept": "An elf woman in white desert clothes, sitting on her pack with dry lips and an empty water bag in her lap.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives her water with a little salt, sip by sip",
+     "Work"
+    ],
+    [
+     "Survival",
+     "finds water under the sand and fills her bag",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "High yellow dunes",
+    "Mirror cliff"
+   ],
+   "after": "She sits up straight on her pack, laughing, and holds up a full water bag."
+  },
+  {
+   "name": "Man in a sand hole",
+   "concept": "A catfolk man standing up to his waist in a heap of sand, burying a sack of stolen silver.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "shovels the sand back in, until only his head looks out",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at him to stand still while he is buried",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "High yellow dunes",
+    "Sunken pillars"
+   ],
+   "after": "Only his sour face and his roped hands look out of the heap of sand.",
+   "classic": "buried in sand to the neck"
+  },
+  {
+   "name": "Silver mirror shards",
+   "concept": "A tall slab of silver glass as bright as a mirror, cracked into long shining shards, standing in the sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "loosens the shards one by one and files their edges",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "takes the shards out with thick gloves and wraps them in cloth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Mirror cliff",
+    "Green glass cave"
+   ],
+   "after": "Only a low, jagged edge of the slab is left in the sand.",
+   "classic": "mirror shards"
+  },
+  {
+   "name": "Shelf of glassware",
+   "concept": "A wooden shelf on four feet, full of red, blue and green glass bottles, bowls and lamps.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the glassblowers' marks and packs the finest pieces",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "tests the bottles and packs those that no potion can crack",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Glassblowers' camp",
+    "Green glass cave"
+   ],
+   "after": "The shelf is empty except for one cracked green bowl.",
+   "classic": "glassware"
+  },
+  {
+   "name": "Diamond hourglass",
+   "concept": "A golden hourglass as tall as a person, with small diamonds running through it instead of sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "cuts a small round hole in the lower glass",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a small hole in the lower glass, and the diamonds pour out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sunken pillars",
+    "Green glass cave"
+   ],
+   "after": "Both halves of the hourglass are empty, with a small hole in the lower one."
+  },
+  {
+   "name": "Water cactus",
+   "concept": "A fat round cactus as high as a person, its smooth green skin tight with water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "cuts it open at the side, and everyone drinks",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "draws off the healing juice and cools everyone's burns with it",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Palm pond",
+    "Deep glass crack"
+   ],
+   "after": "The cactus is wrinkled and dry, with a clean cut in its side."
+  },
+  {
+   "name": "Fireproof cloaks",
+   "concept": "A wooden stand hung with thick silver cloaks, which the glassblowers wear at their hot ovens.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "makes the cloaks fit everyone, against the dragons' fire",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "soaks the cloaks in salts against the dragons' fire",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Glassblowers' camp",
+    "Palm pond"
+   ],
+   "after": "The wooden stand is bare."
+  },
+  {
+   "name": "Burning glass",
+   "concept": "A round, clear piece of glass as tall as a person, standing between two rocks and throwing out a white-hot ray of sunlight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints it over with thick black paint",
+     "Work"
+    ],
+    [
+     "Magic",
+     "covers it with black soot by a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Mirror cliff",
+    "Green glass waves"
+   ],
+   "after": "The round glass is black all over, and no light comes through it."
+  },
+  {
+   "name": "Scout with a mirror",
+   "concept": "A dragonkin man in a sand-coloured cloak, flashing sunlight to the dragon with a round mirror.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders him in his captain's voice to put the mirror down",
+     "Talk"
+    ],
+    [
+     "Ranged",
+     "shoots the mirror out of his hands",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Deep glass crack",
+    "Sunken pillars"
+   ],
+   "after": "He stands there puzzled with empty hands, and the mirror lies face down at his feet."
+  },
+  {
+   "name": "Giant black scorpion",
+   "concept": "A black scorpion as big as a dog, its claws open and its sting raised high.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Crafting",
+     "carves a big cork and sticks it on the sting",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "grabs its tail and pushes a cork onto the sting",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Glass needles",
+    "Palm pond"
+   ],
+   "after": "It sits there confused, with a big cork on the point of its sting."
+  },
+  {
+   "name": "Row of glass spikes",
+   "concept": "A row of sharp glass spikes, higher than a person, standing close together across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes the middle spikes with a hammer",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "sings a note so high that the middle spikes shatter",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Glass needles",
+    "Deep glass crack",
+    "Green glass waves"
+   ],
+   "after": "The middle spikes are broken off at the ground, and there is a wide gap between the others."
+  }
+ ]
+}

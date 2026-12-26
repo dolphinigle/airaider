@@ -1,0 +1,187 @@
+location: The farmstead
+enemy: Beasts
+land: Settlement
+rooms:
+- name: Smashed farm gate
+  concept: The entrance of a lonely farm, its wooden fences smashed to pieces and its gate thrown into the ditch.
+  ground: A dry dirt track
+  cover: outdoors
+  holds: [fight, curio]
+- name: Farmyard
+  concept: A square yard between a thatched farmhouse and low sheds, with a stone well and a tipped-over hay cart.
+  ground: Packed brown dirt
+  cover: outdoors
+  holds: [fight, curio]
+  classic: farmyard
+- name: Vegetable garden
+  concept: A walled garden with trampled rows of cabbages, broken bean poles and pumpkins with bites taken out of them.
+  ground: Flat dug earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pigsties
+  concept: A row of low stone pigsties with their doors torn off and their feeding troughs overturned.
+  ground: Dry straw and mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Empty sheepfold
+  concept: A round fold of dry stone walls on a green hill, its wooden gate broken and tufts of wool on every stone.
+  ground: Short grazed grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cornfield
+  concept: A field of yellow corn twice as high as a person, with a broad lane broken through it by something heavy.
+  ground: Flattened corn stalks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Farm windmill
+  concept: A white windmill on a low hill, with two of its four sails torn to rags and claw marks up its door.
+  ground: Dusty yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Farmhouse kitchen
+  concept: A low kitchen with dark beams, a big green tiled stove, a broken window and plates in pieces along the wall.
+  ground: Red clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Milk room
+  concept: A cool white room with a small high window, copper milk cans and stone shelves full of butter tubs.
+  ground: Clean pale stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Potato cellar
+  concept: A low dark cellar with an arched roof and wooden bins full of potatoes, turnips and onions.
+  ground: Hard black earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Torn-open barn
+  concept: The inside of a big timber barn, one whole side ripped open to the fields, with hay hanging from its lofts.
+  ground: Hay-strewn boards
+  cover: half covered
+  holds: [fight, boss]
+  classic: barn
+- name: Straw mountain
+  concept: A harvested field with a mountain of straw as high as a church, and a huge dark den dug into it.
+  ground: Flat yellow stubble
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Butter churn with gold
+  concept: A tall wooden butter churn, the farmer's hiding place, with gold coins shining through the gaps between its boards.
+  kind: thing
+  skills:
+  - [Melee, smashes it with one blow, Attack]
+  - [Smithing, "knocks its iron hoops off, and it falls apart", Work]
+  holds: [gold]
+  rooms: [Potato cellar, Milk room]
+  after: The churn has fallen apart into loose boards and iron hoops, without a single coin.
+- name: Chicken coop
+  concept: A wooden chicken coop on legs with four hens sitting in its straw, one of them on a small iron box.
+  kind: thing
+  skills:
+  - [Roguery, slides the box out so gently that the hen never notices, Work]
+  - [Nature, "holds out fresh clover, and they all move over", Work]
+  holds: [loot box]
+  rooms: [Farmyard, Vegetable garden]
+  after: The four hens sit side by side in the straw, and the box is gone.
+  classic: chicken coop
+- name: Farmhand with pot helmet
+  concept: A strong man in farm clothes with a cooking pot on his head, standing guard with a pitchfork like a knight.
+  kind: person
+  skills:
+  - [Smithing, hammers his pot into a real helmet, Work]
+  - [Leadership, takes him into the company and hands him a real helmet, Talk]
+  holds: [recruit]
+  rooms: [Smashed farm gate, Farmyard]
+  after: He stands there with a huge grin and a shining real helmet, the pitchfork over his shoulder.
+  classic: farmhand who dreams of glory
+- name: Farm looter
+  concept: An orc woman loading a wheelbarrow with the farmer's pans, candlesticks and wall clock.
+  kind: person
+  skills:
+  - [Negotiation, offers to push the loot for her if she sits on top of it, Talk]
+  - [Intimidation, roars so loudly that she falls backwards into the wheelbarrow, Angry]
+  holds: [captive]
+  rooms: [Farmhouse kitchen, Potato cellar]
+  after: She lies in the wheelbarrow on top of the loot, glaring, her wrists and ankles roped.
+- name: Fence with boar bristles
+  concept: A broken piece of fence with a giant boar's bristles stuck in its boards, black and shining like iron needles.
+  kind: thing
+  skills:
+  - [Tailoring, "pulls them out one by one, for they make the finest needles", Work]
+  - [Survival, plucks them out and ties them into bundles, Work]
+  holds: [material]
+  rooms: [Smashed farm gate, Empty sheepfold]
+  after: The broken piece of fence is bare, with many small holes in its boards.
+- name: Unshorn sheep
+  concept: A sheep so thick with white wool that it looks like a ball as high as a person, with only its face showing.
+  kind: animal
+  skills:
+  - [Tailoring, shears off all the wool in one piece, Work]
+  - [Animal Handling, holds it quietly between the knees and shears it, Work]
+  holds: [goods]
+  rooms: [Empty sheepfold, Farm windmill]
+  after: It stands there thin, bare and very surprised.
+  classic: sheep
+- name: Fallen golden weathercock
+  concept: A rooster of solid gold on a bent iron pole, still fixed to a broken piece of roof.
+  kind: thing
+  skills:
+  - [Melee, knocks it off its rusty pole with one blow, Attack]
+  - [Lore, knows how the old roofers fixed them and turns it off its pole, Work]
+  holds: [valuable item]
+  rooms: [Farm windmill, Vegetable garden]
+  after: Only the bent iron pole is left on the piece of roof.
+- name: Abandoned breakfast
+  concept: A farm table laid for breakfast, with pancakes, butter, honey and a jug of milk, all left untouched.
+  kind: thing
+  skills:
+  - [Cooking, warms up the pancakes and serves everyone, "Work, then all Rest"]
+  - [Doctor, "makes everyone sit down and eat, and binds their wounds", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Farmhouse kitchen, Milk room]
+  after: The plates are empty, and the jug lies on its side.
+- name: Scarecrow without a face
+  concept: A big scarecrow on a pole, with a straw hat, wide arms and a blank white sack for a head.
+  kind: thing
+  skills:
+  - [Artistry, paints it a face that frightens every beast, Work]
+  - [Tailoring, sews it a face of red cloth and long teeth, Work]
+  holds: [next fight easier]
+  rooms: [Vegetable garden, Cornfield]
+  after: It has a terrible face now, with red eyes and long teeth, that any beast would run from.
+- name: Burning haystack
+  concept: A round haystack higher than a person, with flames and thick smoke coming out of its side.
+  kind: thing
+  skills:
+  - [Magic, puts the fire out with a wave of water, Attack]
+  - [Nature, calls down a heavy shower of rain, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Cornfield, Empty sheepfold]
+  after: The haystack is wet, with a black hole in its side and no more smoke.
+- name: Goat at the bell
+  concept: A brown goat chewing on the rope of a farm bell that hangs on a post, the bell ringing at every bite.
+  kind: animal
+  skills:
+  - [Crafting, unscrews the clapper from the bell, Work]
+  - [Roguery, creeps up and unhooks the clapper from the bell, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Farmyard, Pigsties]
+  after: The goat chews on, and the bell hangs silent, with no clapper in it.
+- name: Giant rooster
+  concept: A red rooster taller than a person, its wings spread and the spurs on its feet as long as knives.
+  kind: animal
+  skills:
+  - [Artistry, crows so much better that it gives up, Work]
+  - [Intimidation, struts and roars until it feels very small, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Pigsties, Cornfield]
+  after: It sits on the ground with a drooping comb and its head pulled in.
+- name: Bull in the gateway
+  concept: A huge black bull standing between two wooden gateposts and filling the whole way through.
+  kind: animal
+  skills:
+  - [Animal Handling, takes it by the ring in its nose and leads it aside, Work]
+  - [Athletics, puts a shoulder against it and pushes it out of the way, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Smashed farm gate, Pigsties, Farm windmill]
+  after: The bull stands beside the gateposts, and the way between them is free.

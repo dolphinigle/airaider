@@ -1,0 +1,187 @@
+location: The volcano
+enemy: Demons
+land: Mountains
+rooms:
+- name: Foot of the volcano
+  concept: The foot of a steep black volcano with a red glow at its top and a road climbing it in zigzags.
+  ground: Packed black ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Buried mountain village
+  concept: A mountain village buried in hard black lava, with only its roofs, chimneys and church tower sticking out.
+  ground: Smooth hard lava
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black column cliff
+  concept: A cliff made of tall six-sided black columns, standing close together like the pipes of an organ.
+  ground: Flat six-sided stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lava river
+  concept: A broad, slow river of glowing lava between black banks, with a long iron bridge crossing it further back.
+  ground: A wide black rock bank
+  cover: outdoors
+  holds: [fight, curio]
+  classic: lava river
+- name: Bridge gatehouse
+  concept: Two squat towers of black iron at the head of a bridge, with thick chains, cogwheels and red flags.
+  ground: Thick iron plates
+  cover: outdoors
+  holds: [fight, curio]
+- name: Old lava tunnel
+  concept: A smooth round tunnel that lava once melted through the mountain, with a red glow at its far end.
+  ground: Smooth grey rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Black glass cliff
+  concept: A shining cliff of black volcanic glass cut into sharp steps, with ladders and baskets on ropes.
+  ground: Dull black gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lavafall
+  concept: A roaring fall of bright lava pouring down a high cliff into a glowing pool.
+  ground: A broad rock shelf
+  cover: outdoors
+  holds: [fight, curio]
+- name: Winged demons' nests
+  concept: Huge nests of burnt branches and iron bars on the ledges of a steep peak high above the clouds.
+  ground: Bare windy rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crater rim
+  concept: The rim of the crater high up in the sky, with a row of horned black statues standing along it.
+  ground: Flat grey gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Volcano crater
+  concept: The inside of the crater, a bubbling lake of lava with steep black walls all around it.
+  ground: A wide black rock shelf
+  cover: outdoors
+  holds: [fight, boss]
+  classic: volcano crater
+- name: Fire lord's hall
+  concept: A hall of black iron hanging on giant chains above glowing lava, with a high throne of burning coals.
+  ground: Polished iron plates
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Bowl of red-hot coins
+  concept: A stone offering bowl on a short pillar, full of gold coins that glow red-hot.
+  kind: thing
+  skills:
+  - [Smithing, lifts the coins out with long tongs, Work]
+  - [Magic, cools the coins with a frost spell, Attack]
+  holds: [gold]
+  rooms: [Crater rim, Buried mountain village]
+  after: The bowl is empty, with a last thin thread of smoke rising from it.
+- name: Box stuck in lava
+  concept: A lump of hard black lava as high as a person's chest, with the corner of an iron box sticking out of it.
+  kind: thing
+  skills:
+  - [Mining, breaks the box out with a pickaxe, Work]
+  - [Melee, cracks the lump open with a hammer, Attack]
+  holds: [loot box]
+  rooms: [Old lava tunnel, Buried mountain village]
+  after: The lump of lava has a deep square hole in it, and the box is gone.
+- name: Monster hunter
+  concept: A wolfkin man in leathers hung with claws and teeth, sitting on a rock with his giant crossbow broken in two.
+  kind: person
+  skills:
+  - [Crafting, puts the crossbow together again, Work]
+  - [Ranged, knows every kind of crossbow and puts it together again, Work]
+  holds: [recruit]
+  rooms: ["Winged demons' nests", Foot of the volcano]
+  after: He sits on the rock with a wide grin and hugs his giant crossbow, which is whole again.
+  classic: monster hunter
+- name: Fire worshipper
+  concept: A dragonkin woman in a red robe with flame patterns, kneeling in prayer before a boulder painted with flames.
+  kind: person
+  skills:
+  - [Artistry, "hides behind the boulder and speaks as the voice of the mountain, and she surrenders", Work]
+  - [Intimidation, roars at her until she gives herself up, Angry]
+  holds: [captive]
+  rooms: [Crater rim, Foot of the volcano]
+  after: She sits against the painted boulder with a sour face, a thick chain around her and the rock, her hands in irons.
+  classic: chained to a boulder
+- name: Glowing lava stone
+  concept: A round black lava stone as high as a person's waist, cracked open, with a core that glows bright orange.
+  kind: thing
+  skills:
+  - [Mining, chips the glowing core out of the crust, Work]
+  - [Alchemy, cools the core with oil and lifts it out, Work]
+  holds: [material]
+  rooms: [Lavafall, Lava river]
+  after: Only the dark, hollow crust of the stone is left.
+  classic: lava stone
+- name: Glass knife bench
+  concept: A rough workbench with a row of shining black glass knives on it, all without handles.
+  kind: thing
+  skills:
+  - [Crafting, fits wooden handles and packs the knives up, Work]
+  - [Artistry, carves fine handles for them and packs the knives up, Work]
+  holds: [goods]
+  rooms: [Black glass cliff, Black column cliff]
+  after: The bench is bare except for a few black splinters.
+- name: Salamander with a ruby
+  concept: A fat red salamander as big as a dog, sleeping curled around a ruby as big as a fist.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes its belly until it takes a warm stone instead, Work]
+  - [Roguery, creeps up and swaps the ruby for a warm stone, Walk]
+  holds: [valuable item]
+  rooms: [Old lava tunnel, Lavafall]
+  after: It sleeps on with a smile, curled around a plain grey stone.
+- name: Guards' hot stone grill
+  concept: A flat hot stone on two blocks, with sausages sizzling on it and a basket of eggs beside it.
+  kind: thing
+  skills:
+  - [Cooking, fries sausages and eggs for everyone, "Work, then all Rest"]
+  - [Survival, "cooks everyone a meal on the hot stone, as mountain folk do", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Bridge gatehouse, Lava river]
+  after: The stone is empty, and the basket is full of broken eggshells.
+- name: Rack of fireproof cloaks
+  concept: An iron rack hung with thick silver-grey cloaks, the kind that the bridge guards wear against the heat.
+  kind: thing
+  skills:
+  - [Tailoring, "shortens the cloaks to fit everyone, so that demon fire cannot burn them", Work]
+  - [Alchemy, rubs the cloaks with fireproof salve and hands them out, Work]
+  holds: [next fight easier]
+  rooms: [Bridge gatehouse, Foot of the volcano]
+  after: The iron rack is bare.
+- name: Spitting lava cone
+  concept: A cone of black rock, as high as a person, spitting glowing drops of lava out of its top.
+  kind: thing
+  skills:
+  - [Athletics, heaves a big rock onto the opening, Work]
+  - [Magic, drops a big rock onto the opening with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Lava river, Crater rim, Lavafall]
+  after: A big rock sits firmly on top of the cone, and nothing comes out any more.
+- name: Winged lookout
+  concept: A tired demon woman with bat wings and light armour, sitting on a rock and watching the road through a long telescope.
+  kind: person
+  skills:
+  - [Negotiation, pays her a coin to see nothing, Talk]
+  - [Doctor, looks at her tired red eyes and tells her to rest them, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: ["Winged demons' nests", Black column cliff]
+  after: She sits on the rock with her eyes closed and her wings folded, the telescope shut in her lap.
+- name: Lava snake
+  concept: A snake of glowing lava as thick as a tree, rising out of a cracked rock with its jaws wide open.
+  kind: animal
+  skills:
+  - [Magic, freezes it with an ice spell, Attack]
+  - [Nature, calls down a cold rain on it, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Lavafall, Old lava tunnel, "Winged demons' nests"]
+  after: It has turned to dull grey stone, its jaws still open, and a little steam rises from it.
+- name: Hot rockfall
+  concept: A high heap of fallen black rocks with a red glow in its cracks, blocking the way.
+  kind: thing
+  skills:
+  - [Mining, clears a path with pickaxe and shovel, Work]
+  - [Melee, smashes a path through it with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Black column cliff, Black glass cliff, Bridge gatehouse]
+  after: A clear path leads through the middle of the heap, and the red glow is gone.

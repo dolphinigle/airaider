@@ -1,0 +1,460 @@
+{
+ "location": "The thieves' quarter",
+ "enemy": "Bandits",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Canal bridge",
+   "concept": "A dirty green canal between tall leaning houses, with a crooked stone bridge and a few moored boats.",
+   "ground": "A paved canal bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Back alley",
+   "concept": "A dark, narrow alley between high brick walls, with rubbish bins, iron ladders and one dim lamp over a crooked back door.",
+   "ground": "Greasy old cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "back alley"
+  },
+  {
+   "name": "Slum yard",
+   "concept": "A muddy yard walled in by shacks made of old doors and boards, stacked three high, with washing lines across.",
+   "ground": "Trodden mud and planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "slum"
+  },
+  {
+   "name": "Night market",
+   "concept": "A covered passage lined with small stalls under hooded red lamps, selling keys, daggers, wigs and watches.",
+   "ground": "Smooth dark paving",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gambling cellar",
+   "concept": "A low smoky cellar with green card tables, a big painted number wheel and three trapdoors along the back wall.",
+   "ground": "Worn dark floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead-end court",
+   "concept": "A small court closed in by blank brick walls, where one piece of the wall stands open as a secret door.",
+   "ground": "Damp square cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old sewer",
+   "concept": "A big round brick sewer with a slow green stream along its back and dark side pipes with broken grates.",
+   "ground": "A broad brick walkway",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Thieves' roofs",
+   "concept": "A flat roof high above the city, among crooked chimneys, skylights and ropes stretched from house to house.",
+   "ground": "Flat grey roof slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Thieves' school",
+   "concept": "A bare classroom whose walls are covered with dozens of doors, locks and windows, for thieves to practise on.",
+   "ground": "Chalk-marked floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Thieves' den",
+   "concept": "A warm brick cellar with worn sofas, shelves of stolen silver, and coats and purses on a hundred hooks.",
+   "ground": "Overlapping stolen rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "thieves' den"
+  },
+  {
+   "name": "Thieves' court",
+   "concept": "A vast vault under the city, with balconies of scrap wood on every side and a throne built from stolen chairs.",
+   "ground": "Wide old flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Broken bank vault",
+   "concept": "A round steel bank vault with hundreds of small drawers torn open, and a giant round door hanging from one hinge.",
+   "ground": "Shining steel plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Cup game player",
+   "concept": "A smiling woman in a top hat behind a small table with three upturned cups and a heap of gold coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "steals the ball from under her cup, so that she must lose",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "talks her into playing for everything at once",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Night market",
+    "Gambling cellar"
+   ],
+   "after": "The three cups lie on their sides, the coins are gone, and she stares at them with an open mouth."
+  },
+  {
+   "name": "Box in a lamp",
+   "concept": "An unlit iron street lamp, twice as high as a person, with a small box hidden behind its dirty glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs up the post and takes the box out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "reaches up with long tongs and breaks the rusty catch",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Canal bridge",
+    "Back alley"
+   ],
+   "after": "The little glass door of the lamp hangs open, and the box is gone."
+  },
+  {
+   "name": "Arm wrestler",
+   "concept": "A strong orc woman sitting at a small round table, her elbow on it and her open hand up, waiting for a challenger.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "beats her fairly after a long fight",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells her that her arms are wasted on small bets",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Gambling cellar",
+    "Slum yard"
+   ],
+   "after": "She stands behind the table and laughs, a travel bag in one hand and the other fist raised."
+  },
+  {
+   "name": "Pickpocket",
+   "concept": "A catfolk woman in a patched cloak, sitting on a crate and going through a heap of stolen purses.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "hides a snare in an open purse and catches her hand in it",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she drops everything and puts her hands up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Night market",
+    "Thieves' roofs"
+   ],
+   "after": "She sits on the crate and sulks, an iron ball chained to her ankle and her wrists in irons, the purses on the ground.",
+   "classic": "pickpocket"
+  },
+  {
+   "name": "Stuffed unicorn",
+   "concept": "A dusty stuffed unicorn on a wooden stand, stolen from a museum, its long silver horn still shining with magic.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the stitches around the horn and lifts it out",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows how a unicorn's horn grows, and turns it out like a screw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Thieves' den",
+    "Thieves' school"
+   ],
+   "after": "The unicorn stands there without its horn, a tuft of straw sticking out of its forehead."
+  },
+  {
+   "name": "Stolen pie cart",
+   "concept": "A baker's handcart full of golden pies, with one wheel off and a stone under its axle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the fresh pies and packs them in cloth",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "turns the loose boards into boxes and packs the pies",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Night market",
+    "Slum yard"
+   ],
+   "after": "The cart leans on its stone with nothing on it but crumbs."
+  },
+  {
+   "name": "Locked safe",
+   "concept": "A black iron safe as high as a person's chest, with a brass dial, a big handle and scratches all over its door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "listens to the clicks and turns the dial",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "drips acid into the lock until it gives way",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Thieves' den",
+    "Dead-end court"
+   ],
+   "after": "The thick door stands wide open, and the red velvet shelves inside are empty.",
+   "classic": "locked safe"
+  },
+  {
+   "name": "Miracle cure cart",
+   "concept": "A painted cart like a small stage, with rows of coloured bottles and a big wooden tooth on its roof.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "finds the clean bandages behind the bottles and treats everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "finds the three bottles that really work and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Slum yard",
+    "Canal bridge"
+   ],
+   "after": "The shelves of the cart are nearly bare, with a few empty bottles lying on them."
+  },
+  {
+   "name": "Trunk of disguises",
+   "concept": "An open trunk overflowing with false beards, wigs, hats, eyepatches and ragged cloaks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints and dresses everyone up as thieves",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "fits a ragged cloak and a hood to everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Thieves' school",
+    "Thieves' roofs"
+   ],
+   "after": "The trunk is empty except for one false moustache on its edge."
+  },
+  {
+   "name": "Poison kettle",
+   "concept": "A black kettle on three legs over a small fire, bubbling over with green poison and thick green smoke.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "puts out the fire with a wet cloth over the nose, and shuts the lid",
+     "Work"
+    ],
+    [
+     "Magic",
+     "smothers the fire with a spell and slams the lid shut",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Old sewer",
+    "Thieves' den"
+   ],
+   "after": "The lid is on the kettle, the fire is out, and there is no smoke."
+  },
+  {
+   "name": "False blind beggar",
+   "concept": "A ragged man with a begging bowl, peeping over his dark glasses with sharp eyes, a whistle already between his lips.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays him to be really blind for an hour",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "offers to heal his eyes with a prayer in front of everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Back alley",
+    "Canal bridge"
+   ],
+   "after": "He sits with his dark glasses pushed up tight and looks the other way, the whistle lying in his bowl."
+  },
+  {
+   "name": "Canal crocodile",
+   "concept": "A fat green crocodile with its jaws wide open, an old boot hanging from one of its teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its throat until it closes its mouth and dozes",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "stares it down and roars until it lies flat",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Old sewer",
+    "Canal bridge"
+   ],
+   "after": "It lies flat on its belly with its jaws and eyes shut, and the boot lies in front of its nose."
+  },
+  {
+   "name": "Door with a peephole",
+   "concept": "A heavy door in its own frame, bolted, with two suspicious eyes looking out of a narrow slot and waiting for the password.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "gives the thieves' secret knock",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "pushes a silver coin through the slot",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Back alley",
+    "Dead-end court",
+    "Old sewer"
+   ],
+   "after": "The door stands wide open, and a skinny doorman beside it waves everyone through."
+  }
+ ]
+}

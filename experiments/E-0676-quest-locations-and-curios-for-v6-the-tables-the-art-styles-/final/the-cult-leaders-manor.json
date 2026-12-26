@@ -1,0 +1,460 @@
+{
+ "location": "The cult leader's manor",
+ "enemy": "Cultists",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Manor drive",
+   "concept": "A long straight drive between two rows of old lime trees and white statues.",
+   "ground": "Raked white gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hedge animal garden",
+   "concept": "A garden of dark green hedges cut into giant lions, swans, bears and elephants.",
+   "ground": "A clipped lawn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "topiary garden"
+  },
+  {
+   "name": "Lily pond",
+   "concept": "A round pond full of water lilies, with a small white pavilion on its far bank.",
+   "ground": "Pale garden paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Manor front",
+   "concept": "The front of a white country house with tall columns, wide steps and rows of high windows.",
+   "ground": "Fine yellow gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palm house",
+   "concept": "A high glass house full of palms and orchids, with a winding iron staircase between them.",
+   "ground": "Green and white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Entrance hall",
+   "concept": "A white marble hall with two curved staircases that meet under a giant crystal chandelier.",
+   "ground": "Polished white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue salon",
+   "concept": "A pale blue salon with golden sofas, tall mirrors and a painted piano.",
+   "ground": "A soft blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Candlelit dining room",
+   "concept": "A dark panelled dining room with a very long table, laid with silver and red candles for thirty guests.",
+   "ground": "A thick red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Secret library door",
+   "concept": "A library with one tall bookcase swung open like a door, and a candlelit stone passage behind it.",
+   "ground": "Polished wooden parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "secret passage behind a bookcase"
+  },
+  {
+   "name": "Leader's dressing room",
+   "concept": "A dressing room with two giant open wardrobes, one full of fine suits and the other full of red robes.",
+   "ground": "A cream carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Leader's ballroom",
+   "concept": "A grand golden ballroom where every painting and every statue shows the same handsome bearded man.",
+   "ground": "Shining golden parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Secret altar room",
+   "concept": "A round room of black marble without windows, with heavy red curtains, tall red candles and a golden altar.",
+   "ground": "Polished black marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Bust with a locked door",
+   "concept": "A big bronze bust of a bearded man on a column, a gold coin stuck in the little locked door in its chest.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock with a bent wire",
+     "Work"
+    ],
+    [
+     "Mining",
+     "drills through the lock, as through hard rock",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Leader's dressing room",
+    "Secret library door"
+   ],
+   "after": "The little door in its chest stands open, and the space behind it is empty."
+  },
+  {
+   "name": "Grandfather clock",
+   "concept": "A tall wooden clock, with a small locked box behind the glass where its pendulum should hang.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "takes the glass door off its hinges",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "files a key for the little door",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Entrance hall",
+    "Blue salon"
+   ],
+   "after": "The glass door is off, and the case behind it is empty."
+  },
+  {
+   "name": "Tired gardener",
+   "concept": "A catfolk man with huge hedge shears, sitting worn out on a heap of cut leaves.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "helps him with the last hedge, and he asks to come along",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that there is more to life than hedges",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hedge animal garden",
+    "Manor drive"
+   ],
+   "after": "He sits there laughing, a travel bag on his back and the shears stuck in the heap of leaves."
+  },
+  {
+   "name": "Rich noble",
+   "concept": "A man in velvet and gold rings in a gilded armchair, signing a big cheque for the cult with a feather pen.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "talks him into signing a confession instead",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to stay in his seat",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Blue salon",
+    "Candlelit dining room"
+   ],
+   "after": "He sits tied to the armchair with rope, his wrists bound with his own silk scarf and his wig crooked.",
+   "classic": "rich noble who pays the enemy; tied to a chair"
+  },
+  {
+   "name": "Dragon scale screen",
+   "concept": "A folding screen as tall as a person, covered all over with shining green dragon scales.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the scales off with pliers",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "scrapes the scales off, as from a big fish",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Leader's dressing room",
+    "Blue salon"
+   ],
+   "after": "Only the bare cloth of the screen is left in its wooden frame."
+  },
+  {
+   "name": "Silver cabinet",
+   "concept": "A glass cabinet full of silver plates, jugs and candlesticks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "packs the real silver into a crate with straw",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the marks of real silver and packs it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Candlelit dining room",
+    "Entrance hall"
+   ],
+   "after": "The cabinet stands open, with one bent tin spoon left in it."
+  },
+  {
+   "name": "Bored chess player",
+   "concept": "A lady in a red gown at a small chess table, her ruby necklace beside the board as the prize.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows her favourite trick from an old book and beats her",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "leads the pieces like a real army and beats her",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Secret library door",
+    "Lily pond"
+   ],
+   "after": "She claps her hands with a smile, her king lying on the board and the necklace gone."
+  },
+  {
+   "name": "Tea trolley",
+   "concept": "A silver trolley with a steaming teapot, cups and plates of little cakes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "warms the cakes and serves everyone tea",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "brews a strengthening tea for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Palm house",
+    "Lily pond"
+   ],
+   "after": "Only empty cups and crumbs are left on the trolley."
+  },
+  {
+   "name": "Talking parrot",
+   "concept": "A big red parrot on a golden perch, a tiny cult hood on its head and its beak wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its neck until it tells all the passwords",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "copies the leader's voice, and it repeats all his secrets",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Palm house",
+    "Entrance hall"
+   ],
+   "after": "It sleeps on its perch, tired out from talking."
+  },
+  {
+   "name": "Poisoned wine",
+   "concept": "A small golden table with a crystal jug of dark wine, the roses in a vase beside it black and dead.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "knows the poison by its smell and pours the wine away",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "tests a drop, finds the poison and pours the wine away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Candlelit dining room",
+    "Blue salon",
+    "Lily pond"
+   ],
+   "after": "The crystal jug lies on its side on the table, empty.",
+   "classic": "poisoned wine"
+  },
+  {
+   "name": "Shouting portrait",
+   "concept": "A big painting of a bearded man on an easel, leaning out of his frame and shouting for the guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "paints his mouth shut with one stroke",
+     "Work"
+    ],
+    [
+     "Magic",
+     "turns him back into a plain painting",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Secret library door",
+    "Leader's dressing room"
+   ],
+   "after": "He is only a painting again, with his lips tightly closed."
+  },
+  {
+   "name": "Meat-eating plant",
+   "concept": "A huge plant in a painted pot, as high as a person, with a red mouth full of teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews its mouth shut with strong thread",
+     "Work"
+    ],
+    [
+     "Nature",
+     "strokes the one leaf that makes it close and sleep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Palm house",
+    "Manor front"
+   ],
+   "after": "Its mouth is shut tight, and its head hangs down."
+  },
+  {
+   "name": "Hedge bear",
+   "concept": "A giant bear cut out of a thick green hedge, standing right across the way with its arms spread.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "hacks a way right through its belly",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "speaks a spell, and its leaves and branches part",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Manor drive",
+    "Manor front",
+    "Hedge animal garden"
+   ],
+   "after": "There is a round archway through the middle of its belly, big enough to walk through."
+  }
+ ]
+}

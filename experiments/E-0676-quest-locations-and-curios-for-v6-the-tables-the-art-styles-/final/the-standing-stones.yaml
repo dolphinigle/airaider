@@ -1,0 +1,187 @@
+location: The standing stones
+enemy: Cultists
+land: Wilderness
+rooms:
+- name: Heather path
+  concept: A wide sandy path through purple heather, with a line of small white stones along it that fades into the mist.
+  ground: Packed pale sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone avenue
+  concept: Two long rows of man-high standing stones, leading across the heath like a street.
+  ground: Short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Peat field
+  concept: Black steps cut into a long bank of wet peat, with neat stacks of drying peat and a few old spades.
+  ground: Flat black peat
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sheepfold
+  concept: A ring of low dry stone walls around a small stone hut with grass growing on its roof.
+  ground: Cropped grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Birch bog
+  concept: A still black pond with dead white birches standing in it, and small lanterns hanging from their branches.
+  ground: A firm mossy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red tent camp
+  concept: A circle of round red tents with smoke rising from their tops, and strings of bone charms between them.
+  ground: Trampled grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Priests' tent"
+  concept: The inside of a big round red tent, with carved wooden poles, heaps of cushions, and candles on low tables.
+  ground: Woven straw mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Burial mound
+  concept: A round grassy hill with a low stone doorway in its side, a burning torch to the left and right of it.
+  ground: Bare trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Mound chamber
+  concept: A low round room of stacked stone slabs, with spirals carved into them and old skulls in small niches.
+  ground: Packed dark earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Hill of poles
+  concept: A low hill covered with tall crooked poles, each hung with red ribbons, goat skulls and little bells.
+  ground: Trodden heather
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great carved stone
+  concept: "One single stone as high as a tower, an old god's face carved into it, with hundreds of burning candles at its foot."
+  ground: Flat bare rock
+  cover: outdoors
+  holds: [fight, boss]
+- name: Great stone circle
+  concept: A huge ring of old standing stones with heavy slabs across their tops, and a black altar stone at its far side.
+  ground: Short grey grass
+  cover: outdoors
+  holds: [fight, boss]
+  classic: stone circle
+curios:
+- name: Coin stump
+  concept: "A dead tree stump as high as a person's chest, with hundreds of gold coins hammered into its cracks as offerings."
+  kind: thing
+  skills:
+  - [Smithing, pulls the coins out with pliers, Work]
+  - [Crafting, levers the coins out with a thin chisel, Work]
+  holds: [gold]
+  rooms: [Heather path, Birch bog]
+  after: The stump is full of empty slits, without a single coin.
+- name: Box under a slab
+  concept: A flat stone slab lying on two upright stones like a low table, with a small locked box squeezed under it.
+  kind: thing
+  skills:
+  - [Athletics, lifts the slab and pulls the box out, Work]
+  - [Mining, digs the earth away under the box until it comes loose, Work]
+  holds: [loot box]
+  rooms: [Stone avenue, Hill of poles, Burial mound]
+  after: The slab lies on its two stones, with nothing but a dark gap under it.
+- name: Cultist who wants out
+  concept: A nervous man in a red robe, sitting on a packed suitcase and biting his nails.
+  kind: person
+  skills:
+  - [Leadership, "tells him that he may simply leave, and that they will go with him", Talk]
+  - [Negotiation, offers him a job with better pay and no chanting, Talk]
+  holds: [recruit]
+  rooms: [Red tent camp, Heather path]
+  after: He sits on the suitcase in a plain shirt and laughs, the red robe thrown on the ground.
+  classic: cultist who wants out
+- name: Sign painter
+  concept: A wolfkin woman in a red hooded robe, painting red signs on a waist-high stone with a thick brush.
+  kind: person
+  skills:
+  - [Roguery, "creeps up behind her, pulls her hood over her face and ties it", Walk]
+  - [Intimidation, roars so loudly that she hides in her own hood and gives up, Angry]
+  holds: [captive]
+  rooms: [Stone avenue, Peat field]
+  after: She kneels beside the stone, her wrists roped together and her own hood tied down over her face.
+  classic: hood over the head
+- name: Glowing moss
+  concept: "A boulder as high as a person's waist, covered with thick moss that shines like silver."
+  kind: thing
+  skills:
+  - [Nature, "peels the moss off in one piece, so that it stays alive", Work]
+  - [Alchemy, scrapes the moss into jars before its glow can fade, Work]
+  holds: [material]
+  rooms: [Birch bog, Peat field]
+  after: The boulder is bare grey stone.
+- name: Black sheep
+  concept: A fat black sheep with a huge, thick fleece, tied to a wooden peg.
+  kind: animal
+  skills:
+  - [Tailoring, shears it and rolls the wool into bundles, Work]
+  - [Animal Handling, holds it gently between the knees and shears it, Work]
+  holds: [goods]
+  rooms: [Sheepfold, Red tent camp]
+  after: It stands at its peg thin and shorn, looking surprised.
+- name: Magic staff
+  concept: A wooden staff with a red crystal on its top, stuck deep in a heap of stones, with red sparks around it.
+  kind: thing
+  skills:
+  - [Magic, "speaks a spell, and the stones let go of it", Attack]
+  - [Lore, "reads the words carved on it aloud, and it comes free", Work]
+  holds: [valuable item]
+  rooms: [Hill of poles, Burial mound]
+  after: Only the heap of stones is left, with a smoking hole in its top.
+  classic: magic staff stuck in the ground
+- name: Blueberry bush
+  concept: A wide, low bush full of fat, ripe blueberries.
+  kind: thing
+  skills:
+  - [Doctor, "knows that they stop bleeding, and gives everyone two handfuls", "Work, then all Rest"]
+  - [Survival, picks the ripe ones and shares them with everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Heather path, Sheepfold]
+  after: The bush has only green leaves left.
+- name: Pot of war paint
+  concept: A big clay pot of thick red war paint on three feet, with brushes sticking out of it.
+  kind: thing
+  skills:
+  - [Artistry, "paints everyone's face so fiercely that the enemy will be afraid", Work]
+  - [Lore, paints the old signs of strength on everyone, Work]
+  holds: [next fight easier]
+  rooms: [Red tent camp, "Priests' tent"]
+  after: The pot is scraped clean, with the brushes lying across its top.
+- name: Crackling stone
+  concept: A person-high standing stone with a glowing red sign on it, and red lightning crackling all around it.
+  kind: thing
+  skills:
+  - [Mining, knocks the glowing sign off with a pickaxe, Work]
+  - [Magic, draws the lightning out of it until the sign is gone, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Stone avenue, Hill of poles, Mound chamber]
+  after: The stone is plain and grey, and the lightning is gone.
+- name: Skull among candles
+  concept: A horned skull on a flat stone in a ring of black candles, their smoke taking the shape of a demon.
+  kind: thing
+  skills:
+  - [Spirit, "sends the dead man's soul to its rest, and all the candles go out", Attack]
+  - [Ranged, shoots the candles out one after the other, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: ["Priests' tent", Mound chamber]
+  after: All the candles are out, and the skull lies on its stone without any smoke around it.
+  classic: ring of candles round a skull
+- name: Painted bull
+  concept: A huge black bull with red signs painted on its sides, its head lowered and one hoof scraping the ground.
+  kind: animal
+  skills:
+  - [Animal Handling, calms it with a low voice and a scratch behind the ears, Work]
+  - [Melee, takes it by the horns and wrestles it down, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Sheepfold, Peat field]
+  after: It lies on the ground and chews calmly.
+- name: Wall of fire
+  concept: Two stone posts with a high wall of burning brushwood between them.
+  kind: thing
+  skills:
+  - [Nature, calls down a shower of rain, Attack]
+  - [Alchemy, throws in a powder that smothers the flames, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Burial mound, Stone avenue, Red tent camp]
+  after: Only a little black ash lies between the two posts, and the way is free.
