@@ -2,7 +2,7 @@
 
 **Start every art task with [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting).**
 
-**How a table and its prompts are written, concept first: [tables.md](tables.md).**
+**How a table and its prompts are written, concept first: [tables.md](tables.md).** **No full draw without the full art concept table, seen by the designer** (pt 2832); its [gate](tables.md#before-anything-is-drawn) comes first in every drawing script.
 
 Read [the four principles in §2](#before-changing-or-testing-a-style) before working on prompts or images. Then use the relevant page below (pt 1801).
 

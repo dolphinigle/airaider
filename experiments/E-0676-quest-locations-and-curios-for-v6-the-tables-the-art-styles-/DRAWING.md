@@ -1,5 +1,8 @@
 # Drawing the quest locations: how to go on
 
+> **STOPPED (point 2832). NOTHING IS DRAWN until the full art concept table is there.** It needs an art concept for all 4,320 rooms and 4,680 curios; about 1,750 were written, for the first set only, and they are drafts. Then a fresh reader, then the designer's yes, then the prompts, then the drawing. All pictures made before are thrown away. `draw.sh` refuses until `art-table.json` is complete (`tools/art-gate.mjs`). Where this page says otherwise, this box counts.
+
+
 For whoever draws the rooms and curios of the 360 quest locations. Everything here has been done at least once; the settled looks are in [README.md](README.md) (rounds 10 to 13), the general art rules in [art.md](../../docs/design/art.md) and [place-art.md](../../docs/design/place-art.md).
 
 **The order the designer gave (2026-12-26):** first two rooms (one of them the boss's) and three curios for each location, on the Codex subscription; "write instructions for when we later have tokens to do everything". So there are two jobs: **A, the first set** (running), and **B, everything** (later, on the designer's word).
