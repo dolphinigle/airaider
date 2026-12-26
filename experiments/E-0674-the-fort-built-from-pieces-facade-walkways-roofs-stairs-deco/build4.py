@@ -4,8 +4,8 @@ import json, os; import build as B, build3 as B3, roofs as RF
 s, c, g, m, f, b = 'smithy', 'cookhouse', 'gate', 'mage-s-study', 'farm', 'brewhouse-below'; N = 5
 ROWS = {3: [m, s, c, m, s], 2: [c, m, s, c, m], 1: [s, c, m, s, c], 0: [f, m, g, s, f], -1: [b]*5, -2: [b]*5, -3: [b]*5}
 STAIRX = {0: [1.0, 4.0], 1: [2.0], 2: [3.0], -1: [3.0], -2: [2.0], -3: [1.0]}   # steep stairs stand before the wall between two rooms
-SHAPES = [['One long hall', [[2, 1], [2, 1], [2, 1], [2, 1], [2, 1]]], ['Tower in the middle', [[2, 0], [2, 1], [4, 2], [2, 2], [2, 1]]], ['Steps down to the right', [[4, 2], [3, 2], [2, 1], [1, 1], [1, 0]]], ['Low in the middle', [[3, 1], [1, 2], [1, 2], [1, 1], [2, 0]]], ['Two and three', [[2, 0], [2, 1], [1, 1], [1, 2], [1, 2]]], ['A small start', [[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]]]]
-DECOR = [[0, 0, .12, .6], [7, 0, 1.9, .55], [1, 0, 3.12, .6], [4, 0, 4.88, .6], [6, 1, .1, .6], [3, 1, 1.12, .55], [5, 1, 2.9, .6], [0, 1, 4.88, .6], [4, 2, 1.12, .6], [6, 2, 3.88, .6], [7, -1, 1.12, .55], [3, -1, 2.12, .5]]
+SHAPES = [['One long hall', [[2, 1], [2, 1], [2, 1], [2, 1], [2, 1]]], ['Tower in the middle', [[2, 0], [2, 1], [4, 2], [2, 2], [2, 1]]], ['Steps down to the right', [[4, 2], [3, 2], [2, 1], [1, 1], [1, 0]]], ['Low in the middle', [[3, 1], [1, 2], [1, 2], [1, 1], [2, 0]]], ['Two and three', [[2, 0], [2, 1], [1, 1], [1, 2], [1, 2]]], ['A tower at the end', [[4, 1], [2, 1], [2, 2], [2, 1], [2, 1]]], ['Two towers', [[3, 1], [2, 1], [2, 1], [3, 1], [1, 0]]], ['A small start', [[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]]]]
+DECOR = [[0, 0, .11, .6], [7, 0, 2.9, .55], [6, 0, 4.87, .6], [1, 1, 3.12, .6], [6, 2, 2.12, .6], [3, -1, 1.12, .55], [7, -1, 4.12, .5]]   # few, clear of the stairs; the knight, the bear and the scarecrow (2, 4, 5) do not match the newer pieces
 if __name__ == '__main__':
     B3.ROWS = ROWS; B3.HALF = .16; B3.STAIRS = [[k, x, 0] for k, v in STAIRX.items() for x in v]; C = B3.cells(); GRID = {f'{x},{y}': r for y, R in ROWS.items() for x, r in enumerate(R)}
     h = open(B.H + '/page4.html').read()
