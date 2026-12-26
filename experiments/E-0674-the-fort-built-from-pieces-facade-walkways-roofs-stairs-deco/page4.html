@@ -117,7 +117,7 @@ function stairsNow(fs){const o=[];for(const f of fs){if(!fs.includes(f+1))contin
 const spots2=RS=>{const F=RS.filter(r=>r.k==='flat');return F.length>1?[F[0],F[F.length-1]].map(r=>[(r.c+r.m/2)*W,r.f]):F.length&&F[0].m>1?[.5,F[0].m-.5].map(d=>[(F[0].c+d)*W,F[0].f]):[]};   // the banner hangs on two bays only
 // the blue banner hangs on two walls of the highest hall: on its inner walls, or beside a narrow tower where no lower roof crowds it
 function cloths(){const RS=roofs();if(!RS.length)return[];const hi=Math.max(...RS.map(r=>r.f)),g=RS.find(r=>r.f===hi);if(!hi||g.k!=='crown')return[];const free=x=>top_(x===g.c?x-1:x)<hi-1;return(g.m===1?[g.c,g.c+1].filter(free):g.m===2?[g.c+1]:[g.c+1,g.c+g.m-1]).map(x=>[x,hi])}
-function banners(){}   // no painted flags: the company's own flag comes here (FT-142): on the bare rods of the walls of cloths(), on the roofs' poles, and beside the gate
+function banners(){}   // no painted flags: the company's own flag comes here (FT-143): on the bare rods of the walls of cloths(), on the roofs' poles, and beside the gate
 function outside(){let a=N,b=-1;for(let c=0;c<N;c++)if(has(c,0)){a=Math.min(a,c);b=Math.max(b,c)}if(b<0)return;const L=a*W,R=(b+1)*W,p=(n,x,s,fl)=>piece('yard',n,x,22,{s,flip:fl});
  p('pal-wide',L-560,1);p('pal-wide',L-1300,1,1);p('bush',L-1700,1.15);p('fence',L-2560,1);p(tier>0?'pal-gate':'pal-wide',R+560,1,1);p('pal-wide',R+1300,1);p('woodpile',R+470,1.05);p('bush',R+2360,1.2,1);p('fence',R+2760,1);
  [[2,L-470],[0,L-900],[4,L-1350],[6,L-2050],[1,R+900],[3,R+1330],[5,R+1800]].forEach(([n,x])=>p('yard-'+n,x,.95));if(tier>0)p('cart',L-2600,1.05)}

@@ -67,7 +67,7 @@ def outer(t):
         x = E.OX+n*E.OS; d.rectangle((x+10, 0, x+280, 941), fill=u[2]); d.rectangle((x+10, 0, x+38, 941), fill=u[4]); d.rectangle((x+254, 0, x+280, 941), fill=u[1])
         for y in (40, 690): d.rectangle((x, y, x+290, y+150), fill=u[4]); d.rectangle((x+30, y+26, x+260, y+124), fill=u[1])
     save(t, f't{t}-out', im, again(c)+f'Draw the corner post of this fort five times, each alone, side by side: {c["outer"]}. Each is one single beam cut from one great tree: one broad flat face from its left edge to its right edge, with one bevel at each side and one wide carved joint block across it at the top and one near the bottom. All five are the same post; only this differs, from left to right: '+num(xs)+' Every beam is as wide as in the plan and its sides are straight. They run off the top and the bottom of the picture.', f'look-t{t}-u', WALL)
-def unflag(t, ids):   # a finished picture again with bare flagpoles for the company's own flag (FT-142): the picture itself is the plan
+def unflag(t, ids):   # a finished picture again with bare flagpoles for the company's own flag (FT-143): the picture itself is the plan
     import shutil; os.makedirs(f'{H}/raw/pics/old35', exist_ok=True)
     for i in ids:
         q = f'{H}/raw/pics/t{t}-{i}.png'; k = f'{H}/raw/pics/old35/t{t}-{i}.png'

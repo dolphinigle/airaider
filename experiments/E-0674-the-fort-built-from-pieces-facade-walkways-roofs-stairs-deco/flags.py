@@ -1,4 +1,4 @@
-"""Where the company's flag flies (FT-142): python3 flags.py -> raw/kit/flags.json {piece: [[x, y of the pole's tip, x of the pole], ...] or [[x0, x1, y of the rod]]}, in the piece's own units (kit3.json)."""
+"""Where the company's flag flies (FT-143): python3 flags.py -> raw/kit/flags.json {piece: [[x, y of the pole's tip, x of the pole], ...] or [[x0, x1, y of the rod]]}, in the piece's own units (kit3.json)."""
 import json, numpy as np; from PIL import Image
 K = json.load(open('raw/kit/kit3.json')); POLES = {'t1-crown-2b': 1, 't1-crown-5': 2, 't1-slope-3': 1, 't1-vale-2b': 1}; F = {}
 for n, want in POLES.items():
