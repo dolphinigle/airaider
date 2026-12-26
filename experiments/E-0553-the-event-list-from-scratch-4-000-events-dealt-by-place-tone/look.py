@@ -1,6 +1,7 @@
 """Haiku looks at N random pictures of the bulk run, one call a picture: arms and hands person by person, the event. python3 look.py SEED N [STORY ..] -> raw/look/SEED.json and the flagged ones"""
 import json, os, random, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
+from final_pic import final
 seed, n = int(sys.argv[1]), int(sys.argv[2]); B = '/mnt/work/airaider-events/'; os.makedirs('raw/look', exist_ok=True); W = os.path.abspath('raw/look')
 seen = {i for f in os.listdir(W) if f.endswith('.json') for i in json.load(open(f'{W}/{f}'))}
 L = [i for i, v in json.load(open('table/art/drawn.json')).items() if v == 'run' and i not in seen]; L = random.Random(seed).sample(L, min(n, len(L)))
@@ -8,10 +9,10 @@ if sys.argv[3:]: L = sys.argv[3:]  # these stories instead
 CHILD = '''Read the picture %s. Is there a child in it, in front or behind? Judge by the body, not by a smooth or pretty anime face, which every grown woman here has: a child is clearly shorter than the grown-ups standing at the same distance, with a large head on a small body, narrow shoulders and no grown-up figure. Somebody who is sitting, kneeling, bending, far away or half hidden is not a child for that reason. Answer first CHILD or NO CHILD, then who and where in at most 25 words.'''  # never ask Haiku for an age (point 2193); tested: 8 of 8 on two pictures with a child, 0 of 20 false alarms
 def ask(q): return subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout.strip()
 def child(i):
-    o = ask(CHILD % f'{B}pics/{i}.png'); return i, 'no' if re.match(r'\W*NO CHILD', o) else o or 'no answer'
+    o = ask(CHILD % final(i)); return i, 'no' if re.match(r'\W*NO CHILD', o) else o or 'no answer'
 def look(i):
     t = open(f'{B}prompts/{i}.txt').read(); ev = re.search(r'The event: (.*)', t)[1]
-    q = f'''Read the picture {B}pics/{i}.png. It illustrates this game event: {ev}
+    q = f'''Read the picture {final(i)}. It illustrates this game event: {ev}
 Go through the people in it one by one, first the main ones, then those behind. For each, trace every arm from the shoulder and every hand you can see, and count them; a hand that belongs to nobody counts as a fault too.
 A hidden or cropped arm or hand is no fault, and neither is a tail, a low neckline or a bare midriff. Report only what a player would notice as wrong.
 Answer with one JSON object only, short: {{"people": [{{"who": "a few words", "arms": 2, "hands": 2, "legs_ok": true}}], "stray_or_extra_limbs": "none, or what and where", "contradicts_the_event": "no, or what in one sentence (something merely not shown is no fault)", "text_or_letters": "none, or what", "other_fault": "none, or what"}}'''

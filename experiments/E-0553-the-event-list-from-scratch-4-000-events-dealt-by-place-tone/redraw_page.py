@@ -1,6 +1,7 @@
 """Old and new side by side, tap to enlarge. python3 redraw_page.py OUTDIR ID .."""
 import base64, html, io, json, re, sys
 from PIL import Image
+from final_pic import final
 import os
 out, L = sys.argv[1], sys.argv[2:]; os.makedirs(out, exist_ok=True); B = '/mnt/work/airaider-events/'; h = html.escape
 def d(p): m = Image.open(p).convert('RGB'); b = io.BytesIO(); m.save(b, 'WEBP', quality=88); return 'data:image/webp;base64,'+base64.b64encode(b.getvalue()).decode()
@@ -10,7 +11,7 @@ for f, k in (('v1', 'real_mistake'), ('v3', 'verdict')):
         a = json.loads(l)
         if a[k] in (True, 'wrong') and a['id'] in L: why[a['id']] = a['why']
 def sec(a):  # "ID" = new and old; or "ID=Label:path,Label:path" with paths under /mnt/work/airaider-events
-    i, _, c = a.partition('='); c = [x.split(':') for x in c.split(',')] if c else [('New, 2.6 Sunburst High', f'redraw/{i}.png'), ('Old', f'pics/{i}.png')]
+    i, _, c = a.partition('='); c = [x.split(':') for x in c.split(',')] if c else [('New, 2.6 Sunburst High', f'redraw/{i}.png'), ('Old', final(i)[len('/mnt/work/airaider/airaider-events/'):])]
     t = open(f'{B}prompts/{i}.txt').read(); m = re.search(r'The event: "(.*?)"\.?\s*(.*)', t)
     return f'<section><h2>{h(m[1])}</h2><p>{h(m[2])}</p><div class="g">' + ''.join(f'<figure><figcaption>{h(n)}</figcaption><button><img src="{d(B+p)}" alt="{h(n)}"></button></figure>' for n, p in c) + '</div></section>'
 open(out+'/index.html', 'w').write('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Event redraw demo</title><meta name="claude:search" content="Fantasy event illustrations drawn again, each new picture beside the old one with the drawing mistake it had. Tap a picture to see it large."><style>

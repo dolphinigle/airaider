@@ -2,6 +2,7 @@
 import collections, html, json, os, re, statistics as S, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
+from final_pic import final
 out = sys.argv[1]; os.makedirs(out + '/img', exist_ok=True); h = html.escape; B = '/mnt/work/airaider-events/'
 V = collections.defaultdict(list)
 for l in open('raw/deform/v3.jsonl'): a = json.loads(l); V[a['id']].append(a)
@@ -15,7 +16,7 @@ def row(i, v):
     return dict(id=i, votes=sum(a.get('verdict') == 'wrong' for a in v), of=len(v), score=round(S.mean((a.get('how_obvious_to_a_player') or 0) if a in y else 0 for a in v), 1), why=b['why'], box=box if ok else None, title=re.search(r'The event: "(.*?)"', open(f'{B}prompts/{i}.txt').read())[1] if os.path.exists(f'{B}prompts/{i}.txt') else i)
 L = sorted(filter(None, (row(i, v) for i, v in V.items())), key=lambda r: (-r['votes'], -r['score']))
 def pic(r):
-    im = Image.open(f'{B}pics/{r["id"]}.png').convert('RGB'); s = im.copy(); s.thumbnail((1200, 800)); s.save(f'{out}/img/{r["id"]}.webp', quality=80)
+    im = Image.open(final(r["id"])).convert('RGB'); s = im.copy(); s.thumbnail((1200, 800)); s.save(f'{out}/img/{r["id"]}.webp', quality=80)
     if r['box']:
         x, y, w, k = r['box']; W, H = im.size; c = max(w*W, k*H, 260)*1.5; cx, cy = (x+w/2)*W, (y+k/2)*H; c = min(c, W, H); l, t = min(max(cx-c/2, 0), W-c), min(max(cy-c/2, 0), H-c)
         im.crop(tuple(map(int, (l, t, l+c, t+c)))).resize((480, 480), Image.LANCZOS).save(f'{out}/img/{r["id"]}-z.webp', quality=82)

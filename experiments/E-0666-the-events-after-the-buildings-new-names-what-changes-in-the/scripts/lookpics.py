@@ -1,5 +1,5 @@
 from pics import *
-import base64,io,random,subprocess,tempfile
+import base64,io,os,random,subprocess,tempfile
 from PIL import Image
 V={x['id']:(x['v'],x['why'],b) for b in J for x in json.load(open(f"{S}/read/p1/{b.replace(' ','-')}.json"))}
 PIC='/mnt/work/airaider/airaider-events/pics/'
@@ -11,7 +11,7 @@ SHORT={'Port':'an underground dock on a river below the fort: a quay, a ship, wa
 def one(ks):
     con=[]
     for k in ks:
-        im=Image.open(PIC+k+'.png').convert('RGB'); im.thumbnail((800,800)); f=io.BytesIO(); im.save(f,'JPEG',quality=85); v=V[k]; b=v[2]
+        im=Image.open(max((p for p in (PIC+k+'.png',PIC+k+'.webp') if os.path.exists(p)),key=os.path.getmtime)).convert('RGB'); im.thumbnail((800,800)); f=io.BytesIO(); im.save(f,'JPEG',quality=85); v=V[k]; b=v[2]
         con+=[{'type':'text','text':f"{k}. Building: {V6[b][0]}, later {V6[b][1]}. New idea: {SHORT.get(b) or RD.EXTRA.get(b,'')+' '+idn.get(b,b)}\nStory: {T[k][1]['text'] if k in T else ''}\n"+(f"Doubt: {v[1]}" if v[1] else '')},{'type':'image','source':{'type':'base64','media_type':'image/jpeg','data':base64.b64encode(f.getvalue()).decode()}}]
     env={k:v for k,v in os.environ.items() if k!='ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
     try: p=subprocess.run(['nice','-n','19','claude','-p','--model','haiku','--system-prompt',SY,'--input-format','stream-json','--output-format','stream-json','--verbose','--tools','','--no-session-persistence','--setting-sources','','--strict-mcp-config','--disable-slash-commands'],input=json.dumps({'type':'user','message':{'role':'user','content':con}})+'\n',capture_output=True,text=True,timeout=110,env=env,cwd=tempfile.gettempdir())

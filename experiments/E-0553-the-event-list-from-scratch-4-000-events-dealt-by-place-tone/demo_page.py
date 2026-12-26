@@ -1,6 +1,7 @@
 """N random pictures of the bulk run on the event art page, what was there before folded below (run once a round; it adds to OUTDIR/index.html). python3 demo_page.py OUTDIR SEED N, or OUTDIR SEED cats = two of every category"""
 import collections, glob, html, json, random, re, sys
 from PIL import Image
+from final_pic import final
 import art_lean as A
 out, seed, cats = sys.argv[1], int(sys.argv[2]), sys.argv[3] == 'cats'; h = html.escape; B = '/mnt/work/airaider-events/'
 s = open(out + '/index.html').read(); E = {e['id']: e for e in A.everything()}; R = random.Random(seed)
@@ -9,7 +10,7 @@ C = collections.defaultdict(list); [C[E[i.rsplit('-', 1)[0]].get('cat') or 'Our 
 C = {c: R.sample(C[c], 2) for c in sorted(C, key=lambda c: -len(C[c]))} if cats else {'': R.sample(new, int(sys.argv[3]))}; L = [i for v in C.values() for i in v]
 plan = {x['id']: x['plan'] for x in json.load(open('table/art/draw.json'))}; P = {i: next(r for r in A.load(f'{A.D}{plan[i]}.jsonl') if r['id'] == i) for i in L}
 def fig(i):
-    im = Image.open(f'{B}pics/{i}.png').convert('RGB'); im.thumbnail((1200, 800)); im.save(f'{out}/img/run-{i}.webp', quality=82)
+    im = Image.open(final(i)).convert('RGB'); im.thumbnail((1200, 800)); im.save(f'{out}/img/run-{i}.webp', quality=82)
     e = E[i.rsplit('-', 1)[0]]; c = (e.get('cards') or [e])[int(i.rsplit('-', 1)[1]) - 1]; N = P[i]['names'] or {}; f = lambda t: h(re.sub(r'\{([AB])\}', lambda m: N.get(m[1]) or m[0], str(t)))
     facts = f'<p class="soft"><b>When:</b> {f(e.get("needs") or e.get("row") or "Our fame reaches a new step")}</p>' + (f'<p class="soft"><b>Effect:</b> {f(e["effect"])}</p>' if e.get('effect') else '')
     prompt = ''.join(f'<p>{h(x)}</p>' for x in open(f'{B}prompts/{i}.txt').read().strip().split('\n\n')).replace('\n', '<br>')

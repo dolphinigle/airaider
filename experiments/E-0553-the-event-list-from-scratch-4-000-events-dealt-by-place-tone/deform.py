@@ -3,6 +3,7 @@ python3 deform.py RUN WORKERS PER_CALL [ID ..] -> raw/deform/RUN.jsonl"""
 import base64, io, json, os, random, re, subprocess, sys, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
+from final_pic import found, final
 P = '/mnt/work/airaider-events/'; run, W, K = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); OUT = f'raw/deform/{run}.jsonl'
 ids = sys.argv[4:] or sorted(json.load(open('table/art/drawn.json')))
 SYS = 'You check finished game illustrations for obvious drawing mistakes. You look closely, person by person, and answer only with the JSON lines asked for.'
@@ -23,7 +24,7 @@ Answer with one JSON line per picture, in order, nothing else: {"n": 1, "hands":
 V = os.environ.get('V', 'a'); Q = Q if V == 'a' else QH
 env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
 CMD = ['nice', '-n', '19', 'claude', '-p', '--model', 'haiku', '--system-prompt', SYS, '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands']
-def path(i): return next(p for p in ((f'{P}faulty/{i}.png', f'{P}pics/{i}.png') if run.startswith(('pilot', 'verify-pilot')) else (f'{P}{os.environ.get("PICS", "pics")}/{i}.png',)) if os.path.exists(p))
+def path(i): return next(final(i, d) for d in ((f'{P}faulty/', f'{P}pics/') if run.startswith(('pilot', 'verify-pilot')) else (f'{P}{os.environ.get("PICS", "pics")}/',)) if found(i, d))
 def pic(i, box=None):
     m = Image.open(path(i)).convert('RGB'); b = io.BytesIO()
     if box: m = m.crop(tuple(int(v*s) for v, s in zip(box, m.size*2))); m = m.resize((round(m.width*1.5), round(m.height*1.5)), Image.LANCZOS)

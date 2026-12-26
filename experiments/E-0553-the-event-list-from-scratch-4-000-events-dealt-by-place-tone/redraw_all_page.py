@@ -1,13 +1,14 @@
 """Every redraw beside its old picture, with a mark for 'wrong again'. python3 redraw_all_page.py OUTDIR"""
 import base64, html, io, json, os, re, sys
 from PIL import Image
+from final_pic import final
 out = sys.argv[1]; os.makedirs(out, exist_ok=True); B = '/mnt/work/airaider-events/'; h = html.escape
 L = json.load(open('table/art/redo-api.json')); fixed = [i for i in L if os.path.exists(f'{B}redraw/prompts/{i}.txt')]; L = fixed + [i for i in L if i not in fixed]; W = {}
 for f, k in (('v1', 'real_mistake'), ('v3', 'verdict')):
     for a in map(json.loads, open(f'raw/deform/{f}.jsonl')):
         if a[k] in (True, 'wrong'): W[a['id']] = a['why']
 def d(p): m = Image.open(p).convert('RGB'); m.thumbnail((1200, 800)); b = io.BytesIO(); m.save(b, 'WEBP', quality=82); return 'data:image/webp;base64,'+base64.b64encode(b.getvalue()).decode()
-S = [dict(n=f'{i}-{k}', d=d(f'{B}{p}/{i}.png')) for i in L for k, p in (('new', 'redraw'), ('old', 'pics'))]; J = [S[j:j+45] for j in range(0, len(S), 45)]
+S = [dict(n=f'{i}-{k}', d=d(final(i, f'{B}{p}/'))) for i in L for k, p in (('new', 'redraw'), ('old', 'pics'))]; J = [S[j:j+45] for j in range(0, len(S), 45)]
 for j, x in enumerate(J): json.dump(x, open(f'{out}/pics-{j}.json', 'w'), separators=(',', ':'))
 def sec(i):
     t = open(f'{B}prompts/{i}.txt').read(); m = re.search(r'The event: "(.*?)"\.?\s*(.*)', t); q = re.search(r'\. (.*?) (?:Everyday people in|Very attractive people|Attractive people in)', open(f'{B}redraw/prompts/{i}.txt').read().split('The people:')[1]) if i in fixed else None
