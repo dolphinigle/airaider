@@ -4,7 +4,7 @@ title: "The production building screens on paper: concept art for v6"
 date: 2026-12-26
 status: running
 type: lab
-question: "Which paper layout suits the production buildings' screen, for a farm with 12 tiles and for a smithy with 36?"
+question: "Which paper layout suits the production buildings' screen, for a farm with 12 tiles?"
 verdict:
 decisions: [D-1103]
 commit:
@@ -22,4 +22,4 @@ What the screen shows is settled (E-0642, points 2174 to 2210): the crew, the su
 
 ## Result
 
-Being drawn.
+**Round 1 is on the page:** https://claude.ai/artifact/CMWHd7V4Efbg74k4gDsgqP (slug `5bf172fc-92b4-4766-8a69-9e338ad790a2`; `pick.json` says what is shown, `page.py` builds `raw/page/`). Two tries of each layout, about 2 to 3 minutes a picture on Codex. The small numbers are still being copied out blind from enlarged crops. The designer: "just do farm", so no smithy until a layout is picked. Waits for the pick.
