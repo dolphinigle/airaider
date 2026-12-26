@@ -19,8 +19,8 @@ The cloth colours are final (`docs/design/ui-language.md`, "A faction's colour, 
 | Catfolk Bazaar | `#704063` violet | an ornate golden key, upright | |
 | Elven Woods | `#b2d67e` light green | one deep green leaf, its tip up to the right | the first leaf faded on this cloth: clearly darker |
 | Dragon Throne | `#2c2828` black | a closed brown chest with golden bands, an orange glow in its keyhole | |
-| Orc Horde | `#1e4a2c` dark green | **a new idea**, not the tusk ("ugly", and too like the wolfkin's fang) | below |
+| Orc Horde | `#1e4a2c` dark green | **a new idea**, three to choose from ("the orc one is ugly"; the tusk "might be ok too") | below |
 
-**The orcs:** warbands that raid and roam under one Warchief; a war camp always on the move; black iron, red war paint, war drums, oxen and horns, tribute. Four ideas (Claude's, not judged): an orc's skull from the front with two great tusks and a stripe of red war paint; a big war drum with a red hand print and two bone sticks; a bull's skull with wide horns and red war stripes; a black iron war helmet with horns and tusks. The designer picks from pictures of a few ideas; the prompt is `prompts/orc-1.txt`.
+**The orcs (point 2713): three to choose from, side by side,** on the dark green cloth: 1. a boar's head from the side, one white tusk; 2. a skull on a spike; 3. the tusk we have, or a pair of them (E-0670 has a pair drawn), made handsomer. **As plain as the leaf, the key and the fang: one object, two or three flat inks, almost no lines inside.** Refused as "too busy compared to the rest of the icons": a painted orc skull with tusks, a war drum, a bull's skull, a horned helmet (`raw/pics/orc-1.png`); refused in words: a red hand print ("looks like dark brotherhood from skyrim").
 
 **Before drawing:** size, why and price to the designer (points 2671, 2673); the orc ideas and the lantern first, then the rest. **When done:** `where.json` ("Factions / NAME", "Faction marks / NAME"), and tell the session in folder 5: it sets them on the pennants and wagons.
