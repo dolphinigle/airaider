@@ -40,6 +40,8 @@ Read this before designing or filling ANY content table (places, curios, units, 
 | Odd, to be interesting | bookbinders stitch a thrall into a harness | "interesting should instead means its RELATED to who they are and MAKES SENSE" (pt 1735) | an idea from who the person is |
 | A required special feature | a landmark on every place | "like forests dont have it?" (pt 2663) | nothing: if a place has one, its concept says so |
 
+**No children in any table, animals' young included** (D-1103 point 2690): no "guard their young", no cubs, no toddlers in a crowd. Leave the thought out; do not hint at it.
+
 ## The chain
 
 | | 1. Concept | 2. Details | 3. Picture | 4. Prompt |
