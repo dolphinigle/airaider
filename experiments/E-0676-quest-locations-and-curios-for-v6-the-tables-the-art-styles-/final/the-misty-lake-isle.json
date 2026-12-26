@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Palm house",
-   "concept": "A high glass house on white iron pillars, filled with pale ferns and drooping palms.",
+   "name": "Night flower house",
+   "concept": "A high glass house with its panes painted black, full of pale white flowers that only open in the dark.",
    "ground": "Black and white tiles",
    "cover": "indoors",
    "holds": [
@@ -95,8 +95,8 @@
    ]
   },
   {
-   "name": "Covered parlour",
-   "concept": "A silent grey parlour where all the furniture, the piano and even the chandelier are covered with white sheets.",
+   "name": "Parlour of turned mirrors",
+   "concept": "A silent grey parlour with a dozen tall golden mirrors, every one of them turned to face the wall.",
    "ground": "Dusty floorboards",
    "cover": "indoors",
    "holds": [
@@ -204,18 +204,18 @@
    "classic": "runaway bride"
   },
   {
-   "name": "Sleeping ferryman",
-   "concept": "A wolfkin man in the black coat of the vampires' ferry, asleep on a coil of rope with a long oar in his arms.",
+   "name": "Ferryman with long oar",
+   "concept": "A wolfkin man in the black coat of the vampires' ferry, sitting on a coil of rope and painting a white skull on his long oar.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and ties him to his oar before he wakes",
+     "creeps up and ties him to his oar from behind",
      "Walk"
     ],
     [
      "Athletics",
-     "holds him down and ties him to his oar",
+     "takes the oar from him, lays it over his shoulders and ties him to it",
      "Work"
     ]
    ],
@@ -226,7 +226,7 @@
     "Black jetty",
     "Boathouse"
    ],
-   "after": "He sits on the coil of rope, wide awake and sour, the oar across his shoulders and both wrists tied to it."
+   "after": "He sits on the coil of rope and growls, the oar across his shoulders and both wrists tied to it."
   },
   {
    "name": "Giant silver pike",
@@ -254,18 +254,18 @@
    "after": "Only the long white bones of the pike lie across the trestles."
   },
   {
-   "name": "Washed-up tea chests",
-   "concept": "A stack of four tea chests with seaweed on them, one broken open and full of dry tea.",
+   "name": "Bundles of roof reeds",
+   "concept": "Thick bundles of dry golden reeds leaning around a wooden post like a small tent, cut for the roofs of the village.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "opens the chests and packs the dry tea into bags",
+     "ties them into tight rolls, as roofers like to buy them",
      "Work"
     ],
     [
-     "Lore",
-     "reads the marks and takes the finest kinds",
+     "Survival",
+     "picks the dry ones and loads them onto a carrying frame",
      "Work"
     ]
    ],
@@ -276,7 +276,7 @@
     "Reed shore",
     "Boathouse"
    ],
-   "after": "All four chests are open and empty."
+   "after": "The wooden post stands alone, with a few broken reeds at its foot."
   },
   {
    "name": "Swan with a necklace",
@@ -323,25 +323,25 @@
     "heals the squad"
    ],
    "rooms": [
-    "Covered parlour",
-    "Palm house"
+    "Parlour of turned mirrors",
+    "Night flower house"
    ],
    "after": "The stove has gone out, the kettle is empty, and the cushion of the armchair is flat.",
    "classic": "armchair by a stove"
   },
   {
-   "name": "Dark signal lamp",
-   "concept": "A big ship's lamp on a thick post, with dirty glass and a curved mirror inside, unlit.",
+   "name": "Rack of broken oars",
+   "concept": "A wooden rack full of old oars, all of them broken, with long sharp splinters at their ends.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "cleans the glass and lights it, for vampires hate bright light",
+     "cuts them into long pointed stakes for everyone, which vampires fear",
      "Work"
     ],
     [
      "Smithing",
-     "hammers the bent mirror straight and lights the lamp",
+     "puts iron bands around them and grinds them into long stakes against vampires",
      "Work"
     ]
    ],
@@ -350,9 +350,10 @@
    ],
    "rooms": [
     "Black jetty",
+    "Boathouse",
     "Pale manor front"
    ],
-   "after": "The lamp shines as bright and white as a little sun."
+   "after": "The rack is empty."
   },
   {
    "name": "Swarm of bats",
@@ -400,9 +401,9 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Covered parlour",
+    "Parlour of turned mirrors",
     "Pale manor front",
-    "Palm house"
+    "Night flower house"
    ],
    "after": "She stands there quietly with a small smile, drying her eyes with a handkerchief."
   },

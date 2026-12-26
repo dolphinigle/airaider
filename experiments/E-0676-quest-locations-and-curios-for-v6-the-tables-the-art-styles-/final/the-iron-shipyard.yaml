@@ -119,24 +119,24 @@ curios:
   holds: [goods]
   rooms: [Red sail loft, Ship drawing hall]
   after: Only two lanterns with broken glass still hang on the rack.
-- name: Ship's cat with pearls
-  concept: A fat ginger cat lying on a coil of thick rope, a collar of big white pearls around its neck.
-  kind: animal
-  skills:
-  - [Animal Handling, tickles it under the chin until the collar can be opened, Work]
-  - [Tailoring, "snips the thread and catches every pearl, while the cat plays with the end", Work]
-  holds: [valuable item]
-  rooms: [Red warship harbour, Red sail loft]
-  after: The cat lies on its rope and purrs with closed eyes, its neck bare.
-- name: Shipbuilders' breakfast
-  concept: A big iron ship's plate lying on bricks over glowing coals, with a dozen eggs and fat red fish frying on it.
+- name: Golden launch bottle
+  concept: A bottle of pure gold on a wooden stand, tied with red ribbons, ready to be smashed against the next new ship.
   kind: thing
   skills:
-  - [Cooking, "turns the fish, salts the eggs and serves everyone", "Work, then all Rest"]
-  - [Doctor, "bandages everyone while the eggs fry, and then makes everyone eat", "Work, then all Rest"]
+  - [Tailoring, ties the red ribbons around a plain green bottle and swaps the two, Work]
+  - [Roguery, swaps it for a plain green bottle in one quick move, Work]
+  holds: [valuable item]
+  rooms: [Red warship harbour, Red sail loft]
+  after: A plain green bottle with red ribbons stands in its place.
+- name: Steam box full of buns
+  concept: A long wooden steam box for bending planks, its lid open, full of fat white buns that the shipbuilders are cooking in it.
+  kind: thing
+  skills:
+  - [Cooking, fills the buns with meat and hands everyone two, "Work, then all Rest"]
+  - [Doctor, "warms everyone's stiff backs in the steam and shares out the buns", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Plank bending shed, Timber pond]
-  after: The iron plate is empty and shining with grease, and the coals under it are grey.
+  after: The long steam box is empty, with only a last thin wisp of steam.
 - name: Sailors' sack of storm
   concept: A huge leather sack tied with three knots, swelling and shaking, with small blue lightning crackling out of its seams.
   kind: thing
@@ -156,15 +156,15 @@ curios:
   rooms: [Tar quay, Anchor forge]
   after: A heap of sand covers the coals and the puddle, and a rag is stuffed into the crack of the barrel.
   classic: barrel of oil
-- name: Gull with bell rope
-  concept: A big grey gull sitting on a post with a ship's bell, the rope of the bell in its beak.
+- name: Drake with a whistle
+  concept: A fat little red drake with a brass steam whistle on its nose, about to blow it for the whole shipyard.
   kind: animal
   skills:
-  - [Animal Handling, "holds up a fresh fish, and it drops the rope", Work]
-  - [Ranged, throws a small fish so exactly that the gull catches it and lets go of the rope, Work]
+  - [Animal Handling, scratches its belly until it has forgotten everything, Work]
+  - [Ranged, "throws it one sausage after another, right into its mouth", Work]
   holds: ["danger: next fight harder"]
   rooms: [Timber pond, Red paint yard]
-  after: The gull sits on the post with a fish tail sticking out of its beak, and the rope hangs down loose.
+  after: The drake lies on its back with its eyes closed, the whistle silent on its nose.
 - name: Wild ship's saw
   concept: A tall wooden frame with a saw blade as long as a man, racing up and down by itself with nobody near it.
   kind: thing

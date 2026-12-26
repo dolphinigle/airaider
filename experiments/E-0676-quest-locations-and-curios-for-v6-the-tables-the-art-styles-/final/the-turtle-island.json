@@ -37,7 +37,7 @@
   },
   {
    "name": "Star fishers' village",
-   "concept": "A row of round houses made of giant snail shells, with lit windows and long nets for falling stars on poles.",
+   "concept": "A row of round palm-leaf huts on low stilts, with lit windows and long nets for falling stars on poles.",
    "ground": "Trodden silver sand",
    "cover": "outdoors",
    "holds": [
@@ -129,17 +129,17 @@
  "curios": [
   {
    "name": "Tub of star gold",
-   "concept": "A wooden tub full of gold coins, still red-hot and smoking, for falling stars turn into gold in it.",
+   "concept": "A wooden tub of steaming water, full of star-shaped lumps of gold, for that is what fallen stars turn into.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "lifts the hot coins out with long tongs",
+     "lifts the hot stars out with long tongs",
      "Work"
     ],
     [
      "Magic",
-     "cools the coins with a frost spell",
+     "cools the hot stars with a frost spell",
      "Attack"
     ]
    ],
@@ -380,18 +380,18 @@
    "after": "A cold grey lump of stone hangs on the chain at the foot of the post."
   },
   {
-   "name": "Star rooster",
-   "concept": "A rooster made of white starlight on a fence post, taking a deep breath to wake the whole island.",
+   "name": "Tooting hermit crab",
+   "concept": "A hermit crab as big as a pig, living in a brass ship's horn that toots loudly at its every step.",
    "kind": "animal",
    "skills": [
     [
      "Tailoring",
-     "sews a little hood and slips it over its head, and it thinks that it is night",
+     "stuffs the horn with soft cloth",
      "Work"
     ],
     [
      "Roguery",
-     "sneaks up and drops a little bag over its head",
+     "sneaks up from behind and stuffs a cloth into the horn",
      "Walk"
     ]
    ],
@@ -402,7 +402,7 @@
     "Shell plate fields",
     "Moon palm grove"
    ],
-   "after": "It sleeps on its post with a little cloth hood over its head."
+   "after": "The crab looks out surprised from its horn, which is stuffed with cloth."
   },
   {
    "name": "Swordfish in a palm",

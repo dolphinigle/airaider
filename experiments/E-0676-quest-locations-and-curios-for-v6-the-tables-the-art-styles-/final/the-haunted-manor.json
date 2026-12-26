@@ -153,18 +153,18 @@
    "after": "The armchair stands there with its stuffing hanging out, and not one coin is left in it."
   },
   {
-   "name": "Stuffed bear with a box",
-   "concept": "A moth-eaten stuffed bear standing upright on a wooden base, a small locked box held tight between its paws.",
+   "name": "Haunted umbrella stand",
+   "concept": "A tall umbrella stand full of black umbrellas that open and snap shut by themselves, a small locked box in the middle of them.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "loosens the screws in its shoulders, and the arms swing open",
+     "ties the umbrellas shut with string",
      "Work"
     ],
     [
      "Athletics",
-     "bends its stiff arms apart",
+     "holds them all shut with one arm and pulls the box out",
      "Work"
     ]
    ],
@@ -175,7 +175,7 @@
     "Portrait gallery",
     "Dusty attic"
    ],
-   "after": "The bear stands there with its arms wide open, and the box is gone."
+   "after": "All the umbrellas are shut and quiet, and the box is gone."
   },
   {
    "name": "Watchman under a sheet",
@@ -205,18 +205,18 @@
   },
   {
    "name": "Ghost caller",
-   "concept": "A proud woman in black lace, kneeling at a low table with a black tablecloth and calling pale mist out of a crystal ball.",
+   "concept": "A proud woman in black lace with a very long pearl necklace, kneeling at a low table and calling pale mist out of a crystal ball.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "sneaks up behind her and rolls her up in the tablecloth",
+     "sneaks up behind her and winds her long pearls around her wrists",
      "Walk"
     ],
     [
-     "Intimidation",
-     "roars until she lets go of the ball, and wraps her in the tablecloth",
-     "Angry"
+     "Spirit",
+     "asks the ghost in the mist for help, and it ties her up with her own pearls",
+     "Attack"
     ]
    ],
    "holds": [
@@ -226,7 +226,7 @@
     "Old music room",
     "Portrait gallery"
    ],
-   "after": "She kneels at the bare table with an offended face, her wrists roped and her own black tablecloth wrapped tightly around her."
+   "after": "She kneels at the table with an offended face, her arms and wrists wound up tightly in her own long pearl necklace."
   },
   {
    "name": "Ghost orchid",
@@ -305,18 +305,18 @@
    "classic": "music box"
   },
   {
-   "name": "Sagging green sofa",
-   "concept": "A long green sofa with a sagging seat, a heap of fat cushions and a folded blanket.",
+   "name": "Stool with ghostly hands",
+   "concept": "A round piano stool with two see-through hands floating above it, ready to rub tired shoulders.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "mends the burst cushions, so that everyone can lie down softly",
+     "Spirit",
+     "thanks the kind ghost, and the hands rub everyone's pain away",
      "Work, then all Rest"
     ],
     [
      "Doctor",
-     "lets everyone lie down and binds their wounds",
+     "shows the hands where it hurts, and they treat everyone",
      "Work, then all Rest"
     ]
    ],
@@ -327,7 +327,7 @@
     "Dust sheet parlour",
     "Old music room"
    ],
-   "after": "The cushions lie squashed all over the sofa, and the blanket hangs down from it."
+   "after": "The two see-through hands rest folded on the seat of the stool."
   },
   {
    "name": "Great-grandmother's ghost",

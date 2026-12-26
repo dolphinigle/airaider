@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Intimidation, roars at him to put down the tray and the goose, Angry]
-  - [Negotiation, "offers to buy the whole goose, and ties him when he hands it over", Talk]
+  - [Negotiation, "speaks for the goose and demands every single feather back, until he gives up", Talk]
   holds: [captive]
   rooms: ["Pilgrims' inn street", Stair between the walls, Gull terrace]
   after: He stands with his neck and both wrists locked in a wooden yoke, the half-bald goose sitting proudly at his feet.
@@ -130,15 +130,15 @@ curios:
   rooms: [Abbey treasure room, Crypt of thick pillars]
   after: The golden wings are spread wide, the lid is open and the chest is empty.
   classic: treasure chest
-- name: Giant omelette
-  concept: A copper pan as wide as a cartwheel on an iron stand over glowing coals, with a thick golden omelette in it.
+- name: Bowl of egg punch
+  concept: A big copper bowl of foaming yellow egg punch on a low stove, with a whisk as long as an arm standing in it.
   kind: thing
   skills:
-  - [Cooking, turns it at the right moment and serves everyone, "Work, then all Rest"]
-  - [Nature, strews fresh healing herbs over it and shares it out, "Work, then all Rest"]
+  - [Cooking, "beats it until it foams again and fills everyone's cup", "Work, then all Rest"]
+  - [Nature, stirs in honey and healing roots for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Egg kitchen, "Pilgrims' inn street"]
-  after: The big pan is scraped clean, and the coals under it are grey.
+  after: The copper bowl is empty, with a little yellow foam on its edge.
 - name: Saint in a silver shell
   concept: A giant silver shell standing open on a pedestal, with the bones of a saint kneeling in it in a torn old robe.
   kind: thing
@@ -158,24 +158,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Gull terrace, Sand road at low tide]
   after: The pole stands straight, and the fire burns quietly in its basket.
-- name: Angel in a window
-  concept: A tall church window standing in its own stone frame, the glass angel in it lifting a trumpet to its lips.
+- name: Stand of glowing halos
+  concept: A golden stand hung with glowing halos, ready for the abbey's guards, who fight twice as hard under them.
   kind: thing
   skills:
-  - [Artistry, paints the trumpet over with a white flower, Work]
-  - [Magic, turns the glass trumpet into a white flower, Attack]
+  - [Artistry, paints them over with thick grey paint, Work]
+  - [Magic, puts out their light with a spell, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Starry chapel, "Monks' dining hall"]
-  after: The glass angel holds a white flower to its nose, and the trumpet is gone.
+  after: The halos hang on the stand, as dull and grey as old plates.
 - name: Lobster in a font
   concept: A giant blue lobster sitting in a marble baptism font, snapping its claws over the edge.
   kind: animal
   skills:
-  - [Animal Handling, "strokes its head until it holds still, and ties its claws", Work]
-  - [Survival, "throws a loop of string around each claw, as fishermen do", Work]
+  - [Animal Handling, "strokes its head until it holds still, and slips a woollen mitten over each claw", Work]
+  - [Tailoring, "sews two mittens out of a monk's blanket and pulls them over its claws", Work]
   holds: ["danger: one injury"]
   rooms: [Crypt of thick pillars, Starry chapel]
-  after: It sits in the font with both claws tied shut with string, blowing cross little bubbles.
+  after: It sits in the font with a thick woollen mitten on each claw, blowing cross little bubbles.
 - name: Boat stuck in a gate
   concept: A fishing boat that the last high tide has pushed into a stone gateway, stuck fast from side to side.
   kind: thing

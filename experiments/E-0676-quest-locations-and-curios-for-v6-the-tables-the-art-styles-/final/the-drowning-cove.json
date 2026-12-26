@@ -55,8 +55,8 @@
    ]
   },
   {
-   "name": "Whale bones",
-   "concept": "The giant ribs of a whale standing in the sand like a row of arches, with little bells hanging from them.",
+   "name": "Row of ship's bells",
+   "concept": "A wide sandbank beside the sea with a row of driftwood frames on it, an old green ship's bell hanging in each.",
    "ground": "Pale hard sand",
    "cover": "outdoors",
    "holds": [
@@ -66,7 +66,7 @@
   },
   {
    "name": "Black boathouse",
-   "concept": "A long wooden boathouse with black boats on high racks, a white eye painted on each of them.",
+   "concept": "A long wooden boathouse where black boats stand upright on their ends like a row of hooded monks, a white eye painted on each.",
    "ground": "Tarred boards",
    "cover": "indoors",
    "holds": [
@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Blue sea cave",
-   "concept": "A wide sea cave with bright blue water that lights up its rough roof from below.",
+   "name": "Cave of fish masks",
+   "concept": "A wide sea cave with hundreds of painted wooden fish masks on its rough walls, above a channel of dark water.",
    "ground": "A smooth stone quay",
    "cover": "indoors",
    "holds": [
@@ -229,18 +229,18 @@
    "classic": "chained to an anchor"
   },
   {
-   "name": "Giant snail shell",
-   "concept": "The empty shell of a giant sea snail, as high as a person, shining inside in all the colours of the rainbow.",
+   "name": "Heap of glowing sea glass",
+   "concept": "A waist-high heap of green glass lumps, ground smooth by the sea, with a small cold light in each of them.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "chips the shining layer off with a small pickaxe",
+     "shovels the glass into a sack",
      "Work"
     ],
     [
-     "Smithing",
-     "cuts the shining layer out in thin plates",
+     "Alchemy",
+     "knows which lumps will keep their light, and takes only those",
      "Work"
     ]
    ],
@@ -248,10 +248,10 @@
     "material"
    ],
    "rooms": [
-    "Blue sea cave",
+    "Cave of fish masks",
     "Seaweed cave"
    ],
-   "after": "The shell is dull and grey inside, with all its shine gone."
+   "after": "Only a few dull green splinters are left."
   },
   {
    "name": "Salt basin",
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Blue sea cave",
+    "Cave of fish masks",
     "Seaweed cave"
    ],
    "after": "The stone fish head is bare, and the crown is gone."
@@ -324,7 +324,7 @@
    ],
    "rooms": [
     "Black beach",
-    "Whale bones"
+    "Row of ship's bells"
    ],
    "after": "Only the bare sticks stand around the cold ashes."
   },
@@ -354,8 +354,8 @@
    "after": "The wooden frame is bare."
   },
   {
-   "name": "Foul well",
-   "concept": "A round stone well, full to the edge with bubbling green slime that gives off yellow fumes.",
+   "name": "Foul water pump",
+   "concept": "A rusty hand pump over a stone trough full of bubbling black water, with stinking yellow fumes rising from it.",
    "kind": "thing",
    "skills": [
     [
@@ -374,9 +374,9 @@
    ],
    "rooms": [
     "Cliff steps",
-    "Whale bones"
+    "Row of ship's bells"
    ],
-   "after": "The water in the well is clear and still, and the fumes are gone.",
+   "after": "The water in the trough is clear and still, and the fumes are gone.",
    "classic": "foul well"
   },
   {
@@ -405,18 +405,18 @@
    "after": "He sleeps with his head and arms on the drum."
   },
   {
-   "name": "Giant crab",
-   "concept": "A crab as big as a cow, with both claws raised and wide open.",
+   "name": "Giant puffer fish",
+   "concept": "A puffer fish as big as a cow, stranded and blown up as round as a ball, with all its long spines standing out.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "calms it with slow hands and ties its claws",
+     "strokes its nose until it lets the air out",
      "Work"
     ],
     [
-     "Survival",
-     "throws a loop of rope over each claw and pulls tight",
+     "Nature",
+     "pours cool sea water over it, and it lets the air out",
      "Work"
     ]
    ],
@@ -424,11 +424,11 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Whale bones",
+    "Row of ship's bells",
     "Seaweed cave",
     "Tide pools"
    ],
-   "after": "It sits there quietly, both claws tied shut with rope."
+   "after": "It lies there flat and wrinkled like an empty bag, its spines folded down, and smiles shyly."
   },
   {
    "name": "Wall of ship chains",
@@ -452,7 +452,7 @@
    "rooms": [
     "Black boathouse",
     "Drowned statues",
-    "Blue sea cave"
+    "Cave of fish masks"
    ],
    "after": "The chains lie on the ground in pieces, and the way between the two posts is free."
   }

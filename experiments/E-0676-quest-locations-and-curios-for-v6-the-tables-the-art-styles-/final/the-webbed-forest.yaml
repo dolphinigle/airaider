@@ -22,10 +22,10 @@ rooms:
   ground: A flat mossy bank
   cover: outdoors
   holds: [fight, curio]
-- name: Low branch tunnel
-  concept: A long low tunnel of bent hazel branches, woven shut with grey silk on both sides and overhead.
+- name: Field of wrapped bushes
+  concept: A wide clearing full of round bushes, each wrapped up in white silk, like a flock of giant sheep.
   ground: Trodden dark earth
-  cover: half covered
+  cover: outdoors
   holds: [fight, curio]
 - name: Webbed log huts
   concept: Three woodcutters' log huts wrapped in white webs from their chimneys down to their doors.
@@ -119,7 +119,7 @@ curios:
   - [Cooking, roasts them and packs them into bags, Work]
   - [Nature, sorts out the wormy ones and packs up the rest, Work]
   holds: [goods]
-  rooms: [Low branch tunnel, Webbed log huts]
+  rooms: [Field of wrapped bushes, Webbed log huts]
   after: The handcart is empty except for a few prickly shells.
 - name: Spider with gold rings
   concept: A fat, fluffy spider sitting on a mossy rock, with a golden ring on each of its eight legs.
@@ -155,7 +155,7 @@ curios:
   - [Roguery, creeps up from behind and ties its jaws shut with silk, Walk]
   - [Tailoring, throws a loop of thread round its jaws and pulls it tight, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Low branch tunnel, Silk bridge gully]
+  rooms: [Field of wrapped bushes, Silk bridge gully]
   after: Its jaws are tied shut with white silk and a neat bow.
 - name: Spider at signal threads
   concept: A grey spider in a small web between two posts, its feet on long tight threads that call all the others.
@@ -182,6 +182,6 @@ curios:
   - [Magic, freezes the webs until they break like glass, Attack]
   - [Smithing, cuts through the webs with a red-hot iron, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Silk-covered path, Low branch tunnel, Silk bridge gully]
+  rooms: [Silk-covered path, Field of wrapped bushes, Silk bridge gully]
   after: The gate stands wide open, with a few rags of web on its posts.
   classic: wall of web

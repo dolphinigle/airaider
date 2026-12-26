@@ -56,7 +56,7 @@
   },
   {
    "name": "Plague hospital",
-   "concept": "A long bare hall with two rows of narrow beds behind grey curtains, and small high windows.",
+   "concept": "A tall bare hall where the narrow sickbeds hang in the air on ropes, high out of the reach of the rats.",
    "ground": "Scrubbed stone slabs",
    "cover": "indoors",
    "holds": [
@@ -203,18 +203,18 @@
   },
   {
    "name": "Ring thief in a wheelbarrow",
-   "concept": "A wolfkin man asleep on his back in a wheelbarrow, with dead people's rings on all his fingers.",
+   "concept": "A wolfkin man sitting in a wheelbarrow, breathing on the dead people's rings on all his fingers and polishing them.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and ties him into the wheelbarrow before he wakes",
+     "creeps up and ties him into the wheelbarrow from behind",
      "Walk"
     ],
     [
-     "Intimidation",
-     "wakes him with a roar, and he lies still to be tied",
-     "Angry"
+     "Lore",
+     "tells him what happens to people who wear the rings of the plague dead, and he lies down faint",
+     "Talk"
     ]
    ],
    "holds": [
@@ -224,7 +224,7 @@
     "Deep back courtyard",
     "Green canal"
    ],
-   "after": "He lies in the wheelbarrow wide awake and cross, his hands tied and a washing line wound around him and the barrow.",
+   "after": "He lies in the wheelbarrow and glares, his hands tied and a washing line wound around him and the barrow.",
    "classic": "tied up in a wheelbarrow"
   },
   {
@@ -382,8 +382,8 @@
    "classic": "plague cart"
   },
   {
-   "name": "Ghost night watchman",
-   "concept": "A see-through watchman with a lantern, raising a big wooden rattle to warn the city of sick strangers.",
+   "name": "Ghost painting red crosses",
+   "concept": "A see-through man with a bucket and brush, painting a red cross on a standing door to set the whole city against the squad.",
    "kind": "person",
    "skills": [
     [
@@ -393,7 +393,7 @@
     ],
     [
      "Artistry",
-     "sings the watchman's song that all is well before he can start",
+     "takes his arm and turns the cross into a red flower with him",
      "Work"
     ]
    ],
@@ -404,7 +404,7 @@
     "City wall walk",
     "Chained town gate"
    ],
-   "after": "He stands at ease with his lantern, the rattle hanging from his belt."
+   "after": "There is a big red flower on the door, and he leans on his brush and nods."
   },
   {
    "name": "Giant plague rat",

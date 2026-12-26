@@ -3,7 +3,7 @@ enemy: Soldiers
 land: Mountains
 rooms:
 - name: Snowy border pass
-  concept: A narrow white pass between two dark peaks, with tall red and white snow poles leading up into the clouds.
+  concept: A narrow white pass between two dark peaks, with tall red and white snow poles leading up out of sight.
   ground: Hard trodden snow
   cover: outdoors
   holds: [fight, curio]
@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Intimidation, roars at her to hold still while she is roped up, Angry]
-  - [Survival, "throws a loop of rope over her, as trappers do", Work]
+  - [Survival, "lights a fire for her cold foot, and ropes her up while she warms it", Work]
   holds: [captive]
   rooms: [Snowy border pass, Snow fence slope, Foot of the wall]
   after: She sits on her sledge with a sour face, roped from her shoulders to her knees, her hands tied, one foot still without its boot.
@@ -148,15 +148,15 @@ curios:
   rooms: [Snowy wall top, Cannonball lift]
   after: The barrel is empty and stands in a puddle of melted ice.
   classic: barrel of arrows
-- name: Icy fir tree
-  concept: A dark fir tree twice as high as a person, its branches bent down by long, sharp icicles that are about to fall.
+- name: Snow-loaded shelter
+  concept: A little open guards' shelter on four thin posts, its roof bent under a mountain of snow that is about to come down.
   kind: thing
   skills:
-  - [Ranged, shoots the icicles down from a safe distance, Attack]
-  - [Nature, calls a warm wind that shakes them all down at once, Attack]
+  - [Ranged, "shoots at the snow from far away, and it all slides down at once", Attack]
+  - [Nature, calls a warm wind that brings it all down at once, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Snowy border pass, Snow fence slope, Foot of the wall]
-  after: The fir tree stands there straight and green, with broken ice all around its foot.
+  after: The roof is bare and straight, with a big heap of snow beside the shelter.
 - name: Howling guard dog
   concept: A big white sledge dog sitting on the roof of its little hut, its nose in the air, howling for the whole wall to hear.
   kind: animal

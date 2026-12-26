@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Black candle hall",
-   "concept": "A long hall with wide steps along its walls, covered with thousands of burning black candles.",
+   "name": "Black wax hall",
+   "concept": "A long hall whose walls have vanished under centuries of melted black candle wax, hanging down in folds like heavy curtains.",
    "ground": "Wax-spotted marble",
    "cover": "indoors",
    "holds": [
@@ -75,7 +75,7 @@
   },
   {
    "name": "Burnt scroll room",
-   "concept": "A high narrow room whose walls are full of round holes for scrolls, half of them burnt.",
+   "concept": "A high narrow room with giant scrolls hanging down from the roof like curtains, their edges burnt and purple signs glowing on them.",
    "ground": "Ash-grey stone",
    "cover": "indoors",
    "holds": [
@@ -147,7 +147,7 @@
     "gold"
    ],
    "rooms": [
-    "Black candle hall",
+    "Black wax hall",
     "Broken side chapel"
    ],
    "after": "The black wax is full of small round dents, without a single coin."
@@ -229,7 +229,7 @@
    ],
    "rooms": [
     "Summoning circle",
-    "Black candle hall"
+    "Black wax hall"
    ],
    "after": "He kneels in the smudged circle, his hands roped behind him and his tall hat pulled down to his sour mouth."
   },
@@ -259,18 +259,18 @@
    "after": "Both halves of the hourglass are empty and dark."
   },
   {
-   "name": "Rail of purple robes",
-   "concept": "A long wooden clothes rail with a dozen purple silk robes on it, each with a demon's sign on the back.",
+   "name": "Crate of magic chalk",
+   "concept": "An open crate of coloured chalk, every stick as thick as an arm, for drawing large magic circles.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "picks the signs off, so that it is good plain silk",
+     "Artistry",
+     "tries them out and takes the ones with the strongest colours",
      "Work"
     ],
     [
      "Nature",
-     "packs the silk robes up with lavender against moths",
+     "packs them in dry moss, so that none of them breaks",
      "Work"
     ]
    ],
@@ -281,7 +281,7 @@
     "Warlocks' bedroom",
     "Painted court"
    ],
-   "after": "Only empty wooden hangers are left on the rail."
+   "after": "The crate is empty, its boards covered with coloured dust."
   },
   {
    "name": "Burning golden book",
@@ -359,18 +359,18 @@
    "after": "A big yellow sun is painted in the middle of the circle."
   },
   {
-   "name": "Lightning ball",
-   "concept": "A purple glass ball on an iron pillar, shooting small bolts of lightning in all directions.",
+   "name": "Shelf of bursting flasks",
+   "concept": "A low shelf full of the warlocks' failed potions, foaming in every colour and bursting one after another with a bang.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "leads the lightning into the ground with an iron chain until the ball is empty",
+     "Alchemy",
+     "drops a pinch of chalk into every flask",
      "Work"
     ],
     [
      "Magic",
-     "draws all the lightning out with a spell",
+     "freezes all the flasks with a cold spell",
      "Attack"
     ]
    ],
@@ -382,7 +382,7 @@
     "Burnt temple front",
     "Robing room"
    ],
-   "after": "The glass ball is dark and quiet."
+   "after": "The flasks that are left stand there in a row, clear and quiet."
   },
   {
    "name": "Half-summoned demon",
@@ -430,7 +430,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Black candle hall",
+    "Black wax hall",
     "Broken side chapel"
    ],
    "after": "The dagger sticks in the top of the altar up to its handle."

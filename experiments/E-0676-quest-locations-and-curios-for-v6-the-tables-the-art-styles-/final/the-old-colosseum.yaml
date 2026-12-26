@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Highest stone seats, Broken outer arches]
   after: The grill is bare over cold ashes.
-- name: Trident in a marble lion
-  concept: A lying marble lion with a golden trident stuck deep in its back.
+- name: Emperor's golden thumb
+  concept: The big marble hand of an emperor on a stone block, its thumb of solid gold pointing down.
   kind: thing
   skills:
-  - [Athletics, pulls it out with one mighty heave, Work]
-  - [Spirit, "prays to the old god of the arena, and the stone lets go", Work]
+  - [Athletics, twists the thumb out like a cork, Work]
+  - [Mining, knocks the thumb off with one careful blow, Work]
   holds: [valuable item]
   rooms: [Emperors in orc helmets, Old sea battle pool]
-  after: The marble lion has three small holes in its back, and the trident is gone.
+  after: The marble hand has only four fingers left.
 - name: Fighter's corner
   concept: A stool with a bucket of clean water, a big sponge and a stack of white towels, for fighters between two rounds.
   kind: thing

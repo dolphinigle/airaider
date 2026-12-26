@@ -110,15 +110,15 @@ curios:
   holds: [material]
   rooms: ["Mermaids' hairdressing grotto", Cave behind the waterfall]
   after: The rack is bare except for a few short blue-green hairs.
-- name: Stand of sun hats
-  concept: A wooden stand like a little tree, hung with a dozen wide straw sun hats, each with a ribbon of shells.
+- name: Table of sun cream
+  concept: A white table with rows of blue pots of sun cream, for mermaids burn easily on the rocks.
   kind: thing
   skills:
-  - [Survival, "knows which ones keep off sun and rain, and stacks them up", Work]
-  - [Tailoring, mends the brims and stacks the hats into each other, Work]
+  - [Survival, "knows what it is worth in the desert, and packs every pot", Work]
+  - [Alchemy, smells which pots are still fresh and packs those, Work]
   holds: [goods]
   rooms: [Pearl sorting hut, Smooth white rocks]
-  after: The wooden stand is bare.
+  after: The white table is empty except for one open pot, scraped clean.
 - name: Yawning giant clam
   concept: A sleepy giant clam with blue lips, as wide as a cart, yawning with a pearl as big as a head on its tongue.
   kind: animal

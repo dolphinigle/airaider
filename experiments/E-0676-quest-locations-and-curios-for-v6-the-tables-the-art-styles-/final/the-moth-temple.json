@@ -64,8 +64,8 @@
    ]
   },
   {
-   "name": "Corridor of small candles",
-   "concept": "A long, almost black corridor, with hundreds of tiny candles in small hollows along its wall.",
+   "name": "Corridor of silver dust",
+   "concept": "A long, almost black corridor with moth dust glittering thick on its walls, and one single bright lamp far behind.",
    "ground": "Black polished stone",
    "cover": "indoors",
    "holds": [
@@ -177,19 +177,19 @@
    "classic": "wrapped in spider silk"
   },
   {
-   "name": "Moth-eaten cloak",
-   "concept": "A rich red cloak on a wooden stand, eaten full of holes, with gold coins shining in its lining.",
+   "name": "Gold under moths",
+   "concept": "A wide stone bowl of gold coins on a thick foot, almost hidden under hundreds of sleeping white moths.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "unpicks the hem and lets the coins roll out",
+     "Nature",
+     "lures the moths away with the scent of a night flower",
      "Work"
     ],
     [
-     "Roguery",
-     "feels along the seams and finds every single coin",
-     "Work"
+     "Magic",
+     "makes a small light that they all fly after",
+     "Attack"
     ]
    ],
    "holds": [
@@ -199,7 +199,7 @@
     "Hall of eaten tapestries",
     "Wool loft"
    ],
-   "after": "The cloak hangs in rags on its stand, its lining open and empty."
+   "after": "The stone bowl is empty, with one last moth sitting on its edge."
   },
   {
    "name": "Square cocoon",
@@ -247,7 +247,7 @@
    ],
    "rooms": [
     "Hall of painted wings",
-    "Corridor of small candles"
+    "Corridor of silver dust"
    ],
    "after": "The tall stone vase is empty."
   },
@@ -449,7 +449,7 @@
    ],
    "rooms": [
     "Moth temple front",
-    "Corridor of small candles",
+    "Corridor of silver dust",
     "Hall of eaten tapestries"
    ],
    "after": "All four torches burn, and the round door has rolled aside.",

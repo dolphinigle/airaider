@@ -18,7 +18,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Cannonball yard
-  concept: A sunny yard with neat pyramids of black cannonballs, each of them as high as a house.
+  concept: A wide yard with neat pyramids of black cannonballs, each of them as high as a house.
   ground: White gravel
   cover: outdoors
   holds: [fight, curio]
@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: ["Officers' club", Vaulted gun deck]
   after: The lid stands open with its seven locks hanging down, and the chest is empty.
-- name: Cat in model castle
-  concept: A model castle on a table, as high as a person, with a fat grey cat asleep in its courtyard on a small locked box.
-  kind: animal
+- name: Bundle of captured flags
+  concept: A thick bundle of the enemy's flags on their poles, tied up with rope, a small locked box rolled up in the cloth.
+  kind: thing
   skills:
-  - [Animal Handling, "tickles its chin until it rolls over, off the box", Work]
-  - [Nature, "holds out a bunch of catnip, and it gets up at once", Work]
+  - [Tailoring, unpicks the knots and unrolls the cloth without a tear, Work]
+  - [Crafting, takes the poles apart and lifts the box out, Work]
   holds: [loot box]
   rooms: ["Officers' club", Fencing hall]
-  after: The cat sits in the castle courtyard and licks its paw, and the box is gone.
+  after: The flags hang loose on their poles, and the box is gone.
 - name: Soldier on one leg
   concept: A wolfkin woman in a blue coat, standing on one leg on a stool with a cannonball on her head, punished for laughing on parade.
   kind: person
@@ -102,15 +102,15 @@ curios:
   rooms: ["Officers' club", Fencing hall, Hall of model castles]
   after: He sits tied to the golden chair with his own golden cords, his hands behind it, his moustache drooping and his face sour.
   classic: enemy officer
-- name: Basin of liquid silver
-  concept: A stone basin on a thick foot, full of shining liquid silver, with an iron cannonball floating on it.
+- name: Frost cannonball
+  concept: An enemy mage's cannonball stuck in a broken wooden wheel, so cold that thick blue ice has grown over all the spokes.
   kind: thing
   skills:
-  - [Alchemy, fills the liquid silver into thick glass bottles, Work]
-  - [Magic, rolls it up into hard little balls with a spell, Attack]
+  - [Alchemy, "packs the ball in salt and felt, so that it can be carried", Work]
+  - [Magic, lifts the ball out with a spell, Attack]
   holds: [material]
   rooms: [Cannon repair hall, Hall of model castles]
-  after: The basin is dry, and the iron cannonball lies at its bottom.
+  after: The broken wheel stands there wet and dripping, with a round hole where the ball was.
 - name: Barrel of boot polish
   concept: An open barrel of shiny black boot polish, with a brush standing in it and a stack of empty tins beside it.
   kind: thing

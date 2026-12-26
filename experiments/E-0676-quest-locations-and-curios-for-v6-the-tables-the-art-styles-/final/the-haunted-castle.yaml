@@ -49,7 +49,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Great chandelier hall
-  concept: A round dance hall under one gigantic chandelier, as wide as a house and full of blue candles.
+  concept: A round dance hall where one gigantic chandelier full of blue candles, as wide as a house, hangs down almost to the ground.
   ground: Shining dark parquet
   cover: indoors
   holds: [fight, curio]
@@ -94,14 +94,14 @@ curios:
   rooms: ["Minstrels' room", Great chandelier hall]
   after: He sits on the edge of his stool with a wide grin, keeping four knives in the air.
 - name: Silver spoon thief
-  concept: A dragonkin woman in a stolen apron, sitting on an old wooden neck board and stuffing silver spoons into her sleeves.
+  concept: A dragonkin woman in a stolen apron, sitting on a laundry basket of clean white aprons and stuffing silver spoons into her sleeves.
   kind: person
   skills:
-  - [Roguery, creeps up and claps the board shut around her neck and wrists, Walk]
-  - [Intimidation, roars at her to put her own neck into the board, Angry]
+  - [Tailoring, knots the aprons together and winds them around her, Work]
+  - [Magic, makes the aprons fly up and tie themselves around her, Attack]
   holds: [captive]
   rooms: ["Servants' hall", Great roasting kitchen]
-  after: She sits there sulking, her neck and both wrists locked in the wooden board and the spoons in her lap.
+  after: She sulks on the basket, tied up in a long string of white aprons from her shoulders to her knees, the spoons on the ground.
 - name: Unicorn hair tapestry
   concept: A small tapestry on a standing wooden frame, its white unicorn woven out of real, shining unicorn hair.
   kind: thing

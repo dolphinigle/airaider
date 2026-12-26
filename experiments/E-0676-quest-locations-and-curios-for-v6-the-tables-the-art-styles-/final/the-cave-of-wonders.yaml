@@ -48,8 +48,8 @@ rooms:
   ground: A broad stone ledge
   cover: indoors
   holds: [fight, curio]
-- name: Sunbeam palm pool
-  concept: A small blue pool with three palm trees under a hole in the cave roof, a bright beam of sunlight falling on it.
+- name: Cave palm pool
+  concept: A small blue pool with three palm trees under a hole in the cave roof, a bright beam of light falling on it.
   ground: White sand
   cover: half covered
   holds: [fight, curio]
@@ -100,17 +100,17 @@ curios:
   - [Negotiation, "bets that her arms cannot reach round the trunk, and chains her wrists together", Talk]
   - [Roguery, creeps up behind the tree and chains her wrists together around it, Walk]
   holds: [captive]
-  rooms: [Jewel orchard, Sunbeam palm pool]
+  rooms: [Jewel orchard, Cave palm pool]
   after: She sits hugging the trunk with both arms, her wrists chained together around it, and glares at the emeralds.
-- name: Fan of gems
-  concept: A cluster of long blue and gold gem crystals as tall as a person, growing out of a rock like an open fan.
+- name: Cactus of green gems
+  concept: A desert cactus as tall as a person that has grown out of a rock as one cluster of green gems, with spines like glass.
   kind: thing
   skills:
-  - [Mining, taps the crystals off one by one with hammer and chisel, Work]
-  - [Smithing, cuts through the crystals with a fine steel saw, Work]
+  - [Mining, taps the arms of the cactus off with hammer and chisel, Work]
+  - [Smithing, cuts through the arms with a fine steel saw, Work]
   holds: [material]
   rooms: [Silver vine tunnel, White stone bridge gorge]
-  after: Only short broken stumps of crystal are left on the rock.
+  after: Only a short green stump is left on the rock.
   classic: gem cluster
 - name: Bottomless bag
   concept: A small open leather bag, with a ladder, a rolled tent, a ham and an umbrella sticking out of it, far more than could fit.
@@ -129,7 +129,7 @@ curios:
   - [Ranged, "shoots through the stem, and the pear falls into waiting hands", Attack]
   - [Nature, bends the branch down gently and twists the pear off, Work]
   holds: [valuable item]
-  rooms: [Liquid silver lake, Sunbeam palm pool]
+  rooms: [Liquid silver lake, Cave palm pool]
   after: The silver tree stands there with only its leaves, and the pear is gone from its top.
 - name: Cushions with magic fans
   concept: A heap of silk cushions between two golden stands, whose big feather fans wave by themselves, a bowl of grapes beside it.
@@ -138,7 +138,7 @@ curios:
   - [Cooking, "makes everyone a cold drink from the grapes, and they rest in the cool air", "Work, then all Rest"]
   - [Artistry, "claps a slow, soft beat for the fans, and everyone dozes off", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Forty thieves' camp", Sunbeam palm pool]
+  rooms: ["Forty thieves' camp", Cave palm pool]
   after: The cushions are pressed flat, the fans hang still and the bowl is empty.
 - name: Barrel-sized diamond
   concept: A cut diamond as big as a barrel on a turning stone stand, dull and dark because no light falls on it.

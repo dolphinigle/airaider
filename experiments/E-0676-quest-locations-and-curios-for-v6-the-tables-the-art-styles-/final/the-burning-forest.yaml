@@ -13,9 +13,9 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: burned forest
-- name: Charcoal burners' clearing
-  concept: A round clearing with three smoking earth mounds as high as houses and a row of small turf huts.
-  ground: Black coal dust
+- name: Fire fighters' clearing
+  concept: A round clearing with an empty pond, scorched ladders and hundreds of leather buckets with their bottoms burnt out.
+  ground: Grey trampled ash
   cover: outdoors
   holds: [fight, curio]
 - name: Dry stream bed
@@ -80,7 +80,7 @@ curios:
   - [Survival, smothers the flames with ash and lifts the box out, Work]
   - [Magic, puts the flames out with a cold spell and takes the box, Attack]
   holds: [loot box]
-  rooms: [Burned forest, "Charcoal burners' clearing"]
+  rooms: [Burned forest, "Fire fighters' clearing"]
   after: The stump is black and cold, and its hollow is empty.
 - name: Sad forester
   concept: An elf woman in a sooty forester's coat, kneeling sadly beside the last green sapling in a ring of stones.
@@ -92,14 +92,14 @@ curios:
   rooms: ["Forester's house", Edge of the fire]
   after: She kneels beside the green sapling with a brave smile, her axe over her shoulder.
 - name: Grinning arsonist
-  concept: A grinning red-haired man with a burning torch in his hand, sitting on the edge of a wheelbarrow full of straw.
+  concept: A grinning red-haired man with a burning torch in his hand, sitting on the edge of a forester's big water tub.
   kind: person
   skills:
-  - [Ranged, "shoots the torch out of his hand, and he gives himself up", Attack]
-  - [Intimidation, roars at him until he drops the torch and gives himself up, Angry]
+  - [Ranged, "shoots the torch out of his hand, and he falls backwards into the tub", Attack]
+  - [Athletics, pushes him backwards into the tub with one shove, Work]
   holds: [captive]
-  rooms: [Edge of the fire, Burning watchtower, "Charcoal burners' clearing"]
-  after: He sits in the wheelbarrow with a sour face, his hands and feet roped together, the burnt-out torch on the ground.
+  rooms: [Edge of the fire, Burning watchtower, "Fire fighters' clearing"]
+  after: He sits in the tub, dripping wet and sour, his hands roped together and the burnt-out torch on the ground.
   classic: arsonist
 - name: Phoenix
   concept: A proud phoenix with burning red and gold wings on a broken black tree trunk, its long tail feathers glowing.
@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Forester's house", Burned forest]
   after: The tree is bare, and a heap of apple cores lies at its foot.
-- name: Fire pump cart
-  concept: A village fire cart with a hand pump, a big water tank and a long hose full of holes.
+- name: Stand of fire brooms
+  concept: A wooden stand with a row of long birch brooms, with which foresters beat out fires.
   kind: thing
   skills:
-  - [Tailoring, "sews up the hose and soaks everyone's clothes, so that demon fire cannot burn them", Work]
-  - [Crafting, "patches the hose with leather and soaks everyone's clothes against demon fire", Work]
+  - [Tailoring, "ties wet cloth round every broom, to beat out burning demons", Work]
+  - [Crafting, "binds fresh wet twigs to every broom, to beat out burning demons", Work]
   holds: [next fight easier]
-  rooms: [Burning watchtower, Edge of the fire]
-  after: The tank is empty, and the wet hose hangs limp over the cart.
+  rooms: ["Forester's house", Burning watchtower, Edge of the fire]
+  after: The wooden stand is empty.
 - name: Leaning burning tree
   concept: A burning tree trunk, twice as high as a person, leaning so far over that it will fall at the next step.
   kind: thing

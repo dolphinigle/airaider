@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Floating anvil rocks",
-   "concept": "Black rocks shaped like giant anvils, floating in a burning orange sky and tied together with thick chains.",
+   "concept": "Black rocks shaped like giant anvils, floating in a burning orange sky, their flat tops still glowing from the hammer.",
    "ground": "Flat black rock",
    "cover": "outdoors",
    "holds": [
@@ -203,18 +203,18 @@
    "after": "The iron basket is empty, with a few black burnt spots on its bars."
   },
   {
-   "name": "Box under a hammer",
-   "concept": "A small iron box on an anvil, under a heavy steel hammer in a tall frame, which goes up and down by itself.",
+   "name": "Flying tongs with a box",
+   "concept": "A pair of big iron tongs hovering over an anvil, holding a small iron box tightly and not letting anybody have it.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "claps along to find the beat, pulls the box out in time and stops the hammer",
+     "whistles the smith's evening tune, and the tongs let go",
      "Work"
     ],
     [
      "Ranged",
-     "shoots the lever at the top, and the hammer stops",
+     "hits the rivet of the tongs, and they spring open",
      "Attack"
     ]
    ],
@@ -222,10 +222,10 @@
     "loot box"
    ],
    "rooms": [
-    "Forge of flying tools",
+    "Floating anvil rocks",
     "Giant grindstones"
    ],
-   "after": "The hammer lies still on the bare anvil, and the box is gone."
+   "after": "The tongs lie open on the anvil, and the box is gone."
   },
   {
    "name": "Splinter of the sun",
@@ -405,18 +405,18 @@
    "after": "The brass dog lies with its chin on its paws, its eyes a soft gold and a little smoke at its nose."
   },
   {
-   "name": "Kicking fire horse",
-   "concept": "A black horse with a mane of flames, tied to an iron post, kicking out wildly with one hoof that has lost its shoe.",
-   "kind": "animal",
+   "name": "Kicking anvil",
+   "concept": "An old black anvil that has grown four short iron legs with hooves, kicking at everybody after a thousand years of hammer blows.",
+   "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "catches the hoof and nails on a new shoe",
+     "files all the old dents out of it, and it holds still",
      "Work"
     ],
     [
-     "Animal Handling",
-     "calms it with a low voice and fits its old shoe back on",
+     "Crafting",
+     "rubs its sore top with oil and a soft cloth, and it holds still",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Giant bellows",
     "Chain bridge ledge"
    ],
-   "after": "The horse stands quietly on four shining shoes, its burning mane as small and calm as candle flames."
+   "after": "It stands still with its hooves together, its top as shiny as a mirror."
   },
   {
    "name": "Fence of sunbeams",

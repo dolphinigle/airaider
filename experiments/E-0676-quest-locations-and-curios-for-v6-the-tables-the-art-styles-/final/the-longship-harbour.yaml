@@ -33,9 +33,9 @@ rooms:
   ground: Worn floorboards
   cover: indoors
   holds: [fight, curio]
-- name: Dragon head workshop
-  concept: A carver's workshop with rows of wooden dragon heads, some as big as a cart, half of them painted and half still bare.
-  ground: Boards with wood shavings
+- name: Ship's nail smithy
+  concept: A small dark smithy with a glowing forge, and buckets and barrels of iron ship's nails stacked up to its roof.
+  ground: Black trodden earth
   cover: indoors
   holds: [fight, curio]
 - name: Long black pier
@@ -119,16 +119,15 @@ curios:
   holds: [goods]
   rooms: ["Ropemakers' shed", Grass-roofed boathouse]
   after: The two trestles stand there with nothing on them.
-- name: Lizard in amber
-  concept: A lump of clear golden amber as big as a barrel, a little winged lizard inside it, grown fast to a black rock.
+- name: Bathtub on golden feet
+  concept: A bathtub on four heavy lion feet of pure gold, stolen from a bishop and now full of wet fishing nets.
   kind: thing
   skills:
-  - [Mining, splits the amber off the rock with one careful blow, Work]
-  - [Crafting, saws the amber off the rock with a fine saw, Work]
+  - [Smithing, knocks the golden feet off and pushes bricks under the tub, Work]
+  - [Crafting, saws the golden feet off and sets the tub on bricks, Work]
   holds: [valuable item]
-  rooms: [Dragon head workshop, "Raiders' loot shed"]
-  after: Only the black rock is left, with a clean flat top.
-  classic: amber with something inside
+  rooms: ["Ship's nail smithy", "Raiders' loot shed"]
+  after: The bathtub with the fishing nets stands on four bricks.
 - name: Salmon smoking barrel
   concept: A tall barrel with a little chimney and an open door, golden sides of salmon hanging in the smoke inside.
   kind: thing
@@ -145,17 +144,17 @@ curios:
   - [Artistry, dresses everyone up and teaches them to walk like raiders, Work]
   - [Lore, "dresses everyone up and teaches them the raiders' greeting", Work]
   holds: [next fight easier]
-  rooms: [Dragon head workshop, "Raiders' loot shed"]
+  rooms: ["Ship's nail smithy", "Raiders' loot shed"]
   after: The stand is bare, without a helmet or a beard.
-- name: Boat on rolling logs
-  concept: A heavy boat on round logs, held back by one small wooden wedge that is already splitting.
-  kind: thing
+- name: Walrus with toothache
+  concept: A huge walrus with a swollen cheek, roaring and beating everything around it with its flippers.
+  kind: animal
   skills:
-  - [Crafting, hammers in four new wedges, Work]
-  - [Athletics, holds the boat back with one shoulder and kicks new wedges under it, Work]
+  - [Doctor, pulls the bad tooth out with one quick tug, Work]
+  - [Animal Handling, calms it with a soft voice and pulls the bad tooth, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Longship beach, Shipyard]
-  after: Four big new wedges hold the boat fast from both sides.
+  after: The walrus lies there smiling, a bad tooth on the ground in front of it.
 - name: Net mender with whistle
   concept: An old woman mending a big fishing net on a stool, a bone whistle between her teeth and one eye on every stranger.
   kind: person

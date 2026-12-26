@@ -203,17 +203,17 @@
   },
   {
    "name": "Proud mammoth rider",
-   "concept": "A proud wolfkin man in a rider's red leather coat, polishing a huge mammoth saddle on a wooden stand.",
+   "concept": "A proud wolfkin man in a rider's red leather coat, sitting on a round stone and oiling the lock of his mammoth's heavy foot chain.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up, tips him over the saddle and ties him on",
+     "creeps up and snaps the chain shut around his ankles",
      "Walk"
     ],
     [
      "Negotiation",
-     "asks him how riders tie themselves on, and pulls the last knot tight",
+     "asks him how the chain is locked, and he proudly shows it on his own ankles",
      "Talk"
     ]
    ],
@@ -224,8 +224,7 @@
     "Mammoth combing stands",
     "Huts on runners"
    ],
-   "after": "He lies belly down over his own saddle, his wrists and ankles roped to the stand and his face as red as his coat.",
-   "classic": "tied over a saddle or barrel"
+   "after": "He sits on the stone with the heavy chain locked around his ankles, his wrists roped and his face as red as his coat."
   },
   {
    "name": "Curled mammoth tusk",

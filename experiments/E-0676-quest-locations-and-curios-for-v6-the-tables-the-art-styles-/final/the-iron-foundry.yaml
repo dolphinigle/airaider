@@ -12,8 +12,8 @@ rooms:
   ground: Coal dust on rock
   cover: indoors
   holds: [fight, curio]
-- name: Ore cart tunnel
-  concept: A straight low tunnel with lamps on its beams, and a row of tipped iron carts on a side track.
+- name: Ore bridge cave
+  concept: A high cave crossed by a tall wooden bridge for ore carts, which stands on a forest of crooked posts.
   ground: Flat gravel
   cover: indoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Magic, warms the wax until the coins slide out, Attack]
   - [Artistry, lifts the coins out with a modelling knife, Work]
   holds: [gold]
-  rooms: [Ore cart tunnel, Hall of giant moulds]
+  rooms: [Ore bridge cave, Hall of giant moulds]
   after: The wax golem's chest is full of round empty holes.
 - name: Box under a hammer
   concept: A small iron box on an anvil, under a huge raised hammer in a wooden frame that could fall at any moment.
@@ -173,7 +173,7 @@ curios:
   - [Athletics, arm-wrestles it down, Work]
   - [Melee, strikes it over with one hard blow, Attack]
   holds: ["danger: one injury"]
-  rooms: [Ore cart tunnel, Wax golem room]
+  rooms: [Ore bridge cave, Wax golem room]
   after: The arm lies flat on its back with its fingers limp and open.
 - name: Red-hot iron gate
   concept: A heavy iron gate between two stone posts, glowing red with heat from top to bottom.
@@ -182,5 +182,5 @@ curios:
   - [Nature, "calls a cold wind through the caves until the iron is black, and pushes the gate open", Attack]
   - [Alchemy, "pours a freezing mixture over it, and pushes the gate open", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Black coal cave, Ore cart tunnel, Ledge of iron pots]
+  rooms: [Black coal cave, Ore bridge cave, Ledge of iron pots]
   after: The gate is black and cold, and both its wings stand wide open.

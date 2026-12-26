@@ -4,7 +4,7 @@ land: Stronghold
 rooms:
 - name: Asylum gate
   concept: A high grey wall with iron spikes and a tall iron gate, the dark roofs of the asylum behind it.
-  ground: Wet gravel
+  ground: Grey gravel
   cover: outdoors
   holds: [fight, curio]
 - name: Exercise yard
@@ -24,7 +24,7 @@ rooms:
   holds: [fight, curio]
   classic: hospital ward
 - name: Corridor of cells
-  concept: A long, narrow stone corridor of iron cell doors with small hatches, a dim lamp above each one.
+  concept: A long, narrow stone corridor of iron cell doors, each one bulging outwards as if something soft were pushing from inside.
   ground: Cold grey flagstones
   cover: indoors
   holds: [fight, curio]
@@ -39,7 +39,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Steam laundry
-  concept: A warm brick room with three big copper boilers and long lines of white sheets hung up to dry.
+  concept: A warm brick room with big copper boilers and long lines of white jackets, their sleeves all three times too long.
   ground: Damp red bricks
   cover: indoors
   holds: [fight, curio]
@@ -64,15 +64,15 @@ rooms:
   cover: half covered
   holds: [fight, boss]
 curios:
-- name: Lumpy mattress
-  concept: An iron bed with a fat, lumpy mattress, gold coins peeping out of a torn seam.
+- name: Patients' patchwork monster
+  concept: A monster with eight arms, sewn by the patients out of old blankets, with two dozen gold coins for eyes.
   kind: thing
   skills:
-  - [Tailoring, opens the seam and shakes all the coins out, Work]
-  - [Melee, slashes the mattress open from end to end, Attack]
+  - [Tailoring, unpicks the golden eyes one by one, Work]
+  - [Melee, cuts the golden eyes off with quick strokes, Attack]
   holds: [gold]
   rooms: [Corridor of cells, Big padded room]
-  after: The mattress lies flat on the bed, wide open, with nothing in it but straw.
+  after: The patchwork monster sits there with loose threads where its eyes were.
 - name: Box in a wheelchair
   concept: An old wheelchair with a small locked box in it, strapped in tightly with three leather belts like a patient.
   kind: thing
@@ -93,24 +93,24 @@ curios:
   after: He sits up straight on the stool with a proud smile and holds the sword up high.
   classic: stranger who lost all memory
 - name: Quack doctor
-  concept: A smug man in a doctor's coat, sitting on a crate and filling medicine bottles from a bucket of dirty water.
+  concept: A smug man in a doctor's coat, sitting on a crate and painting himself a seventh doctor's diploma.
   kind: person
   skills:
   - [Doctor, "declares that he is very ill, and straps him into a straitjacket", Work]
   - [Intimidation, roars at him until he puts the straitjacket on himself, Angry]
   holds: [captive]
   rooms: [Asylum gate, Asylum entrance hall]
-  after: He sits on the crate in a tight white straitjacket, his arms strapped around him and a big sulk on his face.
+  after: He sits on the crate in a tight white straitjacket, his arms strapped around him, sulking, his diplomas scattered on the ground.
   classic: quack doctor; straitjacket
-- name: Nightmare in a jar
-  concept: A big glass jar on an iron stand, with a small black nightmare of smoke, eyes and teeth whirling around in it.
+- name: Pot of purple paint
+  concept: A big open pot of glowing purple paint on a stool, with a round eye that opens and shuts in it.
   kind: thing
   skills:
-  - [Spirit, calms it with a prayer and draws it into a flask, Work]
-  - [Alchemy, draws it off into small bottles through a glass pipe, Work]
+  - [Spirit, "blesses the paint until the eye falls asleep, and fills it into a flask", Work]
+  - [Alchemy, stirs salt into the paint and bottles it, Work]
   holds: [material]
   rooms: ["Director's office", Corridor of cells]
-  after: The jar stands open on its stand, clear and empty.
+  after: The pot is empty, with a purple ring around its inside.
 - name: Laundry cart
   concept: A wicker laundry cart piled high with clean white sheets and folded nightshirts.
   kind: thing
@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Patients' painting room", Big padded room]
   after: She points proudly at the blackboard, where every monster now has a red cross on its weak spot.
-- name: Lightning machine
-  concept: A machine of copper coils and glass balls, taller than a person, with blue lightning jumping out of it on all sides.
+- name: Wild laundry press
+  concept: A laundry press with two iron rollers and a big crank, spinning madly by itself and whipping wet bed sheets around.
   kind: thing
   skills:
-  - [Crafting, pulls out the right wire, Work]
-  - [Magic, sends the lightning into the ground with a spell, Attack]
+  - [Athletics, catches the crank and holds it until the rollers stop, Work]
+  - [Magic, breaks the spell that turns it, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Director's office", Bath hall]
-  after: The machine stands there dark and still, without a single spark.
+  rooms: [Steam laundry, "Director's office", Bath hall]
+  after: The rollers stand still, with one wet bed sheet hanging limp between them.
 - name: Night nurse with a whistle
   concept: A stern nurse with three eyes, sitting on a chair with a silver whistle between her lips, ready to call the monsters.
   kind: person

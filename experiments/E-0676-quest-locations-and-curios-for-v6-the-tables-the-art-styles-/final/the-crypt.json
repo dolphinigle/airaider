@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Root vault",
-   "concept": "The oldest vault of all, with rough, squat pillars and thick tree roots that have broken in through the roof.",
+   "name": "Vault of kneeling giants",
+   "concept": "The oldest vault of all, low and dark, its thick pillars carved as kneeling giants who carry the roof on their backs.",
    "ground": "Bare dark earth",
    "cover": "indoors",
    "holds": [
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Sleeping stone knights",
-    "Root vault"
+    "Vault of kneeling giants"
    ],
    "after": "The stone knight's head rests on a soft red cushion, and the box is gone."
   },
@@ -400,7 +400,7 @@
    ],
    "rooms": [
     "Coffin chamber",
-    "Root vault"
+    "Vault of kneeling giants"
    ],
    "after": "The stone lid is shut tight, with no fingers in sight.",
    "classic": "sarcophagus"
@@ -417,7 +417,7 @@
     ],
     [
      "Mining",
-     "chips the sharp splinter out of its paw",
+     "chips the old moss and dirt off its itching back with a small pick",
      "Work"
     ]
    ],
@@ -432,19 +432,19 @@
    "after": "It lies there with its head on its paws and its eyes shut."
   },
   {
-   "name": "Gate with seven candles",
-   "concept": "A black iron gate between two posts, with no keyhole at all and seven unlit candles along its top.",
+   "name": "Fallen church bell",
+   "concept": "A bronze church bell, twice as high as a person, that has crashed down between two pillars and closed the way.",
    "kind": "thing",
    "skills": [
     [
-     "Survival",
-     "lights all seven candles with a torch",
+     "Artistry",
+     "strikes the one note on it that makes it crack open",
      "Work"
     ],
     [
-     "Ranged",
-     "lights the candles with fire arrows, one after the other",
-     "Attack"
+     "Mining",
+     "finds a crack in the bronze and splits it with iron wedges",
+     "Work"
     ]
    ],
    "holds": [
@@ -453,9 +453,9 @@
    "rooms": [
     "Tall dark chapel",
     "Passage of old banners",
-    "Root vault"
+    "Vault of kneeling giants"
    ],
-   "after": "All seven candles are burning, and the gate stands wide open."
+   "after": "The bell has burst into two halves, with a gap between them wide enough to walk through."
   }
  ]
 }

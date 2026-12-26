@@ -78,7 +78,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up and snaps his own shackles shut on him, Walk]
-  - [Artistry, "plays the voice of the holy fire, which orders him to put them on", Work]
+  - [Artistry, prays beside him so beautifully that he does not notice the shackles closing, Work]
   holds: [captive]
   rooms: [Claw altar room, Room of dead fires]
   after: He kneels there with open eyes and a stony face, shackled hand and foot with his own iron shackles.
@@ -138,7 +138,7 @@ curios:
   rooms: [Raked ash garden, Room of dead fires]
   after: The phoenix sits on its perch with folded wings and dry, bright eyes, and looks very pleased.
   classic: phoenix
-- name: Eternal flame
+- name: Dancing dragon flame
   concept: A white-golden flame in the shape of a small dancing dragon, burning without any wood on a bare black stone block.
   kind: thing
   skills:

@@ -38,7 +38,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Beehive meadow
-  concept: A sunny meadow with rows of beehives painted in bright colours, like a tiny town.
+  concept: A green meadow with rows of beehives painted in bright colours, like a tiny town.
   ground: Mown meadow grass
   cover: outdoors
   holds: [fight, curio]
@@ -110,16 +110,15 @@ curios:
   rooms: [Street of burst houses, Vineyard hill]
   after: The little tree has only green leaves left, and its glow is gone.
   classic: magic fruit tree
-- name: Fruit crates
-  concept: A high stack of wooden crates full of apples, pears and plums, brown juice dripping from the lowest one.
+- name: Shelf of pear bottles
+  concept: A wooden shelf with a row of clear brandy bottles, a whole big pear grown inside each of them.
   kind: thing
   skills:
-  - [Athletics, lifts the good crates off and carries them away, Work]
-  - [Cooking, sorts the good fruit from the rotten and packs it up, Work]
+  - [Cooking, tastes a drop from each and corks the best ones again, Work]
+  - [Nature, "knows how the pears got in there, and takes the finest", Work]
   holds: [goods]
   rooms: [Fruit loft, Jam kitchen, Fruit market square]
-  after: Only the lowest crate is left, full of brown fruit.
-  classic: fruit crates
+  after: The shelf is empty except for one pear without a bottle.
 - name: Proud prize pear
   concept: A pear as tall as a person with a proud face and a winner's ribbon, hugging a silver cup.
   kind: person
@@ -156,15 +155,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Tavern with a tree, Lane of rotting fruit]
   after: The barrel is slim and quiet, with a little cider running out of its open tap.
-- name: Shouting apple tree
-  concept: An apple tree with a face in its trunk, its mouth wide open, shouting for the other trees.
+- name: Dryad planting guards
+  concept: A woman of vines with grapes for hair at a big flower box, out of which little wooden fists with clubs are growing.
   kind: person
   skills:
-  - [Leadership, "orders it to be quiet like a captain, and it obeys", Talk]
-  - [Intimidation, shouts back even louder than the tree, Angry]
+  - [Leadership, talks her into growing something peaceful instead, Talk]
+  - [Intimidation, growls that every wooden guard will end as firewood, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Apple tree gate, Beehive meadow]
-  after: It presses its lips together and looks at the ground, ashamed.
+  after: She stands with folded arms beside the box, in which only daisies grow.
 - name: Drunk boar
   concept: A wild boar that has eaten too many rotten plums, swaying on its legs, with red eyes and lowered tusks.
   kind: animal

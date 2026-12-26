@@ -25,7 +25,7 @@
   },
   {
    "name": "Black stream",
-   "concept": "A stream of dark water winding between mossy rocks and bare roots, with a log bridge further back.",
+   "concept": "A stream of dark water winding between mossy rocks, with a small black bridge further back, iron bats sitting along its railing.",
    "ground": "A flat mossy bank",
    "cover": "outdoors",
    "holds": [
@@ -205,18 +205,18 @@
   },
   {
    "name": "Vampires' huntress",
-   "concept": "A proud elf woman in the red coat of the vampires' hunt, sitting on a crate and mending a big net.",
+   "concept": "A proud elf woman in the red coat of the vampires' hunt, sitting on a crate and polishing a round hunting horn as big as a wheel.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up behind her and pulls the net over her",
+     "creeps up and pulls the big horn down over her shoulders",
      "Walk"
     ],
     [
-     "Intimidation",
-     "roars at her until she gives up, and ties her into her net",
-     "Angry"
+     "Artistry",
+     "asks to hear her play, and pulls the horn down over her when she draws breath",
+     "Work"
     ]
    ],
    "holds": [
@@ -226,7 +226,7 @@
     "Hunting towers",
     "Hunters' weapon room"
    ],
-   "after": "She sits on the crate with a sour face, her wrists roped together and her own net wrapped tightly around her."
+   "after": "She sits on the crate with a sour face, the brass horn jammed tightly around her arms and her wrists roped together."
   },
   {
    "name": "Bleeding pine",
@@ -432,18 +432,18 @@
    "classic": "chained werewolf"
   },
   {
-   "name": "Fallen black pine",
-   "concept": "A huge fallen pine with thick branches and torn-up roots, lying right across the way.",
+   "name": "Coach stuck in mud",
+   "concept": "The vampires' tall black hunting coach without its horses, sunk up to the axles in a heap of mud right across the way.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "chops a way through with an axe",
-     "Attack"
+     "Crafting",
+     "pushes branches under the wheels and rolls it aside",
+     "Work"
     ],
     [
-     "Crafting",
-     "saws a piece out of the trunk and rolls it aside",
+     "Athletics",
+     "heaves it out of the mud and pushes it aside",
      "Work"
     ]
    ],
@@ -455,7 +455,7 @@
     "Wolf rocks",
     "Lodge yard"
    ],
-   "after": "The trunk is cut in two, with a gap in the middle wide enough to walk through."
+   "after": "The coach stands turned to the side on its muddy wheels, and there is plenty of room to walk past."
   }
  ]
 }

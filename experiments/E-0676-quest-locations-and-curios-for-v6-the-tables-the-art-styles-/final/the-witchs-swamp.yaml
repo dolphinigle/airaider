@@ -65,7 +65,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Drowned tax collector
-  concept: "A zombie in a wide official's hat, sunk in the mud up to his belt, holding a fat money bag high above his head."
+  concept: "A zombie in a wide official's hat, sunk in a heap of mud up to his belt, holding a fat money bag above his head."
   kind: person
   skills:
   - [Negotiation, explains to him that the squad has paid far too much tax, Talk]
@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, "hums a lullaby until the hand falls asleep, and slips the ring off", Work]
-  - [Spirit, "says a prayer for her, and the hand opens and lets the ring go", Attack]
+  - [Spirit, "says a prayer for her, and the hand opens and lets the ring go", Work]
   holds: [valuable item]
   rooms: [Low willow tunnel, "Peat diggers' pit"]
   after: "The hand rests softly on the mound, with no ring on its finger."
@@ -159,7 +159,7 @@ curios:
   rooms: [Low willow tunnel, Green glowing pools, Sunken boat creek]
   after: Six small flat toads sit on the log and look relieved.
 - name: Drowned bagpiper
-  concept: "A zombie hung with waterweed, standing in a heap of mud and blowing up his bagpipes to wake the others."
+  concept: "A zombie hung with waterweed, standing there with fat round cheeks and blowing up his bagpipes to wake the others."
   kind: person
   skills:
   - [Ranged, shoots a hole in the bag, Attack]

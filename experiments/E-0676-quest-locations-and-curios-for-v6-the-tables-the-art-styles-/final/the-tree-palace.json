@@ -177,19 +177,19 @@
    "after": "The bowl is full of smooth golden sap with nothing in it."
   },
   {
-   "name": "Mossy palace guard",
-   "concept": "An elf man in silver armour who has stood guard so long that moss covers his shoulders and a bird's nest his helmet.",
+   "name": "Duellist with many gloves",
+   "concept": "An elf man in a white duelling shirt beside a big heap of gloves, for he has challenged the whole court, and nobody will fight him any more.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "gives him the order he has waited years for: at ease",
+     "tells him that real enemies never say no",
      "Talk"
     ],
     [
-     "Negotiation",
-     "offers him a job in which he may move",
-     "Talk"
+     "Melee",
+     "takes a glove and crosses swords with him until both of them laugh",
+     "Attack"
     ]
    ],
    "holds": [
@@ -199,7 +199,7 @@
     "Living palace gate",
     "Moss courtyard"
    ],
-   "after": "He stretches both arms with a happy yawn, the moss shaken off and the bird's nest set down beside him."
+   "after": "He stands there beaming, his thin sword over his shoulder and one glove stuck in his belt."
   },
   {
    "name": "Traitor with secret plans",
@@ -430,19 +430,19 @@
    "after": "It lies on the moss cushion with its head on its paws."
   },
   {
-   "name": "Steward and muddy boots",
-   "concept": "A stern elf man in green silk, barring the way with one arm and pointing down at the squad's muddy boots with the other.",
-   "kind": "person",
+   "name": "Harp between two trees",
+   "concept": "Dozens of tight silver strings stretched between two silver trees like a giant harp, so close together that nobody can pass.",
+   "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "sews soft socks over everyone's boots",
+     "Artistry",
+     "plays the greeting of the elves on them, and they let go of one tree",
      "Work"
     ],
     [
-     "Negotiation",
-     "promises him that everybody will walk on tiptoe",
-     "Talk"
+     "Tailoring",
+     "finds the end of the string and winds them all up like a thread",
+     "Work"
     ]
    ],
    "holds": [
@@ -451,9 +451,9 @@
    "rooms": [
     "Moss courtyard",
     "Long branch hall",
-    "Leaf dress room"
+    "Avenue of silver trees"
    ],
-   "after": "He has stepped aside with a small bow, and one hand shows the way."
+   "after": "The strings lie in a shining coil at the foot of one tree, and the way between the two trees is free."
   }
  ]
 }

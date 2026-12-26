@@ -170,11 +170,11 @@ curios:
   concept: A scaly brown beast as big as a boar, chewing on a bent sword and looking hungrily at the squad's armour.
   kind: animal
   skills:
-  - [Animal Handling, "scratches the soft spot under its chin until it rolls over", Work]
-  - [Intimidation, "growls louder and louder until it rolls over and gives up", Angry]
+  - [Animal Handling, "holds out an old iron kettle, far tastier than any armour", Work]
+  - [Smithing, cuts it a juicy lump off an iron bar, Work]
   holds: ["danger: one injury"]
   rooms: [Fallen clock tower, Canal of folding bridges]
-  after: It lies on its back with its paws in the air and its tongue out, the bent sword beside it.
+  after: It sits on its thick tail and happily chews a lump of old iron, the bent sword beside it.
 - name: Gate of grinding gears
   concept: Two giant gears turning against each other between two brass posts, filling the whole way with their teeth.
   kind: thing

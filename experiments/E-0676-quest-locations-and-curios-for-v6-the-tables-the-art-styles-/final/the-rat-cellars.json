@@ -201,7 +201,7 @@
    "after": "He sits on the crate with a wide grin, his foot free and the rat trap open beside him."
   },
   {
-   "name": "Escaped convict",
+   "name": "Convict in a cupboard",
    "concept": "A man in striped prison clothes, eating a stolen sausage in an open cupboard with two round rat holes in its door.",
    "kind": "person",
    "skills": [
@@ -303,18 +303,18 @@
    "after": "It sits on the cushion with a bare neck and a sulky face."
   },
   {
-   "name": "Keg of old brandy",
-   "concept": "A small oak keg on a wooden stand, with a brass tap and a row of little cups in front.",
+   "name": "Supper under a glass bell",
+   "concept": "A small table with a huge glass bell over bread, sausages and apples, the only supper that the rats cannot reach.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "cleans everyone's wounds with it, and everyone gets a sip",
+     "binds everyone's wounds and makes them eat something good",
      "Work, then all Rest"
     ],
     [
      "Survival",
-     "warms everyone up with a hot brandy punch",
+     "shares everything out fairly, down to the last apple",
      "Work, then all Rest"
     ]
    ],
@@ -325,7 +325,7 @@
     "Chewed barrel cellar",
     "Cellar stairs"
    ],
-   "after": "The cups stand upside down, and the last drop hangs from the open tap."
+   "after": "Only crumbs and one apple core are left under the glass bell."
   },
   {
    "name": "Six hungry cats",
@@ -405,19 +405,19 @@
    "after": "The pots and pans stand in three low, quiet stacks."
   },
   {
-   "name": "Rat in a barrel",
-   "concept": "An upright barrel with its lid lifted a little, and the red eyes, yellow teeth and claws of a giant rat looking out.",
+   "name": "Rat in a saucepan helmet",
+   "concept": "A rat as tall as a person's chest with a saucepan on its head, on its hind legs, stabbing about with a long roasting fork.",
    "kind": "animal",
    "skills": [
     [
-     "Crafting",
-     "presses the lid down and nails an iron band over it",
-     "Work"
+     "Melee",
+     "bangs on the saucepan with the flat of a blade until its ears ring",
+     "Attack"
     ],
     [
-     "Smithing",
-     "hammers an iron band across the lid",
-     "Work"
+     "Ranged",
+     "hits the saucepan with a stone, and it rings like a bell",
+     "Attack"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Old sewer",
     "Cheese cellar"
    ],
-   "after": "The lid is shut, with a thick iron band nailed across it."
+   "after": "It sits there dizzily with the saucepan down over its eyes, and the fork lies on the ground."
   },
   {
    "name": "Iron cellar grate",

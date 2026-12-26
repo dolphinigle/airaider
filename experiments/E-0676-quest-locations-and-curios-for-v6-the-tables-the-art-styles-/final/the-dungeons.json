@@ -4,8 +4,8 @@
  "land": "Caves",
  "rooms": [
   {
-   "name": "Crossing of passages",
-   "concept": "A low round vault where five dark brick passages meet, with a small torch burning beside each opening.",
+   "name": "Arrivals hall",
+   "concept": "A low brick vault with a writing desk as tall as a pulpit, a fat chained book on it, and long benches with iron rings.",
    "ground": "Damp stone slabs",
    "cover": "indoors",
    "holds": [
@@ -55,8 +55,8 @@
    ]
   },
   {
-   "name": "Prisoners' belongings",
-   "concept": "A dusty storeroom with tall shelves of prisoners' shoes, hats, lutes and bundles, each with a little tag on a string.",
+   "name": "Ball and chain store",
+   "concept": "A dusty storeroom with hundreds of iron balls on chains, lined up on long shelves by size like loaves of bread.",
    "ground": "Dry dusty boards",
    "cover": "indoors",
    "holds": [
@@ -66,7 +66,7 @@
   },
   {
    "name": "Rope workshop",
-   "concept": "A very long vault where prisoners make rope, with ropes stretched from end to end over wooden frames.",
+   "concept": "A very long vault where prisoners' cranks twist hundreds of thin cords together into one rope as thick as a tree trunk.",
    "ground": "Floor covered with straw",
    "cover": "indoors",
    "holds": [
@@ -147,7 +147,7 @@
     "gold"
    ],
    "rooms": [
-    "Prisoners' belongings",
+    "Ball and chain store",
     "Scratched cell"
    ],
    "after": "The wooden leg stands there open at the top, with nothing in it."
@@ -199,7 +199,7 @@
    "rooms": [
     "Coal cellar",
     "Key room",
-    "Crossing of passages"
+    "Arrivals hall"
    ],
    "after": "She sits on the block with a broad grin and a packed travel bag on her knees.",
    "classic": "executioner who quit"
@@ -252,7 +252,7 @@
    ],
    "rooms": [
     "Key room",
-    "Prisoners' belongings"
+    "Ball and chain store"
    ],
    "after": "The wooden stand is empty, with a few loose rivets at its foot."
   },
@@ -301,7 +301,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Prisoners' belongings",
+    "Ball and chain store",
     "Standing cells"
    ],
    "after": "The leeches sit huddled together at the top of the jar, and the ring is gone."
@@ -357,18 +357,18 @@
    "after": "He stands there beaming with his spoon held high, beside a round tunnel right through the rubble."
   },
   {
-   "name": "Leaking acid barrel",
-   "concept": "A lead barrel on a wooden stand, with green acid dripping and smoking from a crack in its side.",
+   "name": "Slamming cell door",
+   "concept": "A heavy iron cell door in its own frame, flying open and slamming shut by itself, so hard that stones and rust fly.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "stirs a paste that hardens in acid, and closes the crack",
+     "Crafting",
+     "pushes a thick wooden wedge under it",
      "Work"
     ],
     [
-     "Crafting",
-     "presses a lump of soft lead into the crack",
+     "Spirit",
+     "sends the angry prisoner's ghost to its rest and puts a wedge under the door",
      "Work"
     ]
    ],
@@ -376,10 +376,10 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Prisoners' belongings",
-    "Crossing of passages"
+    "Ball and chain store",
+    "Arrivals hall"
    ],
-   "after": "The crack is closed with a thick grey lump, and nothing drips or smokes any more."
+   "after": "The door stands open, with a thick wooden wedge under it."
   },
   {
    "name": "Prisoner with tin bowls",
@@ -451,7 +451,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Crossing of passages",
+    "Arrivals hall",
     "Rope workshop",
     "Row of cells"
    ],

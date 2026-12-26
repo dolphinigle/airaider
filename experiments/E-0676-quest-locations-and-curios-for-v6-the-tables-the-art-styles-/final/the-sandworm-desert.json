@@ -154,13 +154,13 @@
    "classic": "person in quicksand"
   },
   {
-   "name": "Robber in cool sand",
-   "concept": "A lazy robber lying under a big straw hat, covered up to his belly with cool sand, a sack of loot beside him.",
+   "name": "Robber under a cactus",
+   "concept": "A robber lying in wait, dug into the sand up to his chest, with a small cactus tied on his head as a disguise.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and quietly heaps the rest of the sand over him",
+     "creeps up from behind and quietly heaps the rest of the sand over him",
      "Walk"
     ],
     [
@@ -176,7 +176,7 @@
     "Sunken tent camp",
     "Stone beetle porch"
    ],
-   "after": "Only his sour face under the straw hat looks out of a hard heap of sand, the sack still beside him.",
+   "after": "Only his sour face under the crooked cactus looks out of a hard heap of sand.",
    "classic": "buried in sand to the neck"
   },
   {

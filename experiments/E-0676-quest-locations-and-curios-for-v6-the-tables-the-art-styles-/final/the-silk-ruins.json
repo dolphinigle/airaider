@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Dancers' wall",
-   "concept": "A sunny court in front of a high wall of coloured little stones, which show a long row of dancers.",
+   "name": "Court of marble dancers",
+   "concept": "A court ringed by white marble dancers, with long purple silk ribbons tied from hand to hand between them.",
    "ground": "Dusty clay tiles",
    "cover": "outdoors",
    "holds": [
@@ -94,8 +94,8 @@
    ]
   },
   {
-   "name": "Jar cellar",
-   "concept": "A long vaulted cellar with rows of clay jars taller than a person, and thin sunbeams falling through holes in its roof.",
+   "name": "Giant reel cellar",
+   "concept": "A long vaulted cellar with silk thread wound on wooden reels as big as wagon wheels, one row behind another.",
    "ground": "Hard bare earth",
    "cover": "indoors",
    "holds": [
@@ -196,7 +196,7 @@
    ],
    "rooms": [
     "Roofless dance hall",
-    "Dancers' wall"
+    "Court of marble dancers"
    ],
    "after": "He stands on both feet with a big smile and clear eyes, the broken collar in his raised hand.",
    "classic": "dancer"
@@ -248,7 +248,7 @@
    ],
    "rooms": [
     "Silk moth orchard",
-    "Dancers' wall"
+    "Court of marble dancers"
    ],
    "after": "The little tree is bare, with a few torn threads on its branches."
   },
@@ -372,8 +372,8 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Jar cellar",
-    "Dancers' wall"
+    "Giant reel cellar",
+    "Court of marble dancers"
    ],
    "after": "The jar is closed with a wooden lid, and a heavy stone lies on top."
   },
@@ -403,7 +403,7 @@
    ],
    "rooms": [
     "Blindfolded statues",
-    "Jar cellar"
+    "Giant reel cellar"
    ],
    "after": "The glass is full of cracks and dark, and the hand is gone.",
    "classic": "cursed mirror"
@@ -434,13 +434,13 @@
    "after": "He sleeps deeply on the couch with his mouth open and one arm hanging down."
   },
   {
-   "name": "Arch with a magic seal",
-   "concept": "A stone archway closed by a big round seal of purple light with turning magic signs.",
+   "name": "Silk ribbons with a seal",
+   "concept": "A stone archway closed by broad purple silk ribbons, a seal of glowing purple wax as big as a plate where they cross.",
    "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "reads the signs and touches them in the right order",
+     "Tailoring",
+     "finds the one thread that holds the seal, and snips it",
      "Work"
     ],
     [
@@ -455,9 +455,9 @@
    "rooms": [
     "Blindfolded statues",
     "Staircase of lamps",
-    "Jar cellar"
+    "Giant reel cellar"
    ],
-   "after": "The archway is open, and the light and the signs are gone.",
+   "after": "The ribbons hang down on both sides of the archway, and the seal lies on the ground, dark and broken.",
    "classic": "magic seal"
   }
  ]

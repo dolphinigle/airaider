@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: [Lamp oil cellar, Lifeboat shed]
   after: The barrel is empty, with a little salt and one fish tail on its edge.
-- name: Ship in a giant bottle
-  concept: A glass bottle as long as a person, lying on a wooden stand, with a silver model ship inside.
+- name: Golden weather house
+  concept: A little golden house on a pole, a silver lady in one door for sunshine and a silver man in the other for storms.
   kind: thing
   skills:
-  - [Crafting, folds the masts down with a long wire and draws the ship out, Work]
-  - [Magic, makes the ship a little smaller and lets it sail out through the neck, Attack]
+  - [Crafting, unscrews the little house from its pole, Work]
+  - [Magic, lifts the little house off its pole with a spell, Attack]
   holds: [valuable item]
   rooms: ["Keeper's cottage", Lighthouse stairs]
-  after: The giant bottle lies on its stand with nothing in it.
+  after: The pole stands there bare.
 - name: Sea rescue chest
   concept: A big white chest with a red lifebelt on its lid, standing open, full of wool blankets, bandages and a brandy bottle.
   kind: thing

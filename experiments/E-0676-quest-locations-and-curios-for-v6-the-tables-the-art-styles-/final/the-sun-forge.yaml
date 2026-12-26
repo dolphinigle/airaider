@@ -3,7 +3,7 @@ enemy: Dragon Throne
 land: Otherworld
 rooms:
 - name: Floating anvil rocks
-  concept: Black rocks shaped like giant anvils, floating in a burning orange sky and tied together with thick chains.
+  concept: Black rocks shaped like giant anvils, floating in a burning orange sky, their flat tops still glowing from the hammer.
   ground: Flat black rock
   cover: outdoors
   holds: [fight, curio]
@@ -92,15 +92,15 @@ curios:
   holds: [gold]
   rooms: [Forge of flying tools, Giant bellows]
   after: The iron basket is empty, with a few black burnt spots on its bars.
-- name: Box under a hammer
-  concept: A small iron box on an anvil, under a heavy steel hammer in a tall frame, which goes up and down by itself.
+- name: Flying tongs with a box
+  concept: A pair of big iron tongs hovering over an anvil, holding a small iron box tightly and not letting anybody have it.
   kind: thing
   skills:
-  - [Artistry, "claps along to find the beat, pulls the box out in time and stops the hammer", Work]
-  - [Ranged, "shoots the lever at the top, and the hammer stops", Attack]
+  - [Artistry, "whistles the smith's evening tune, and the tongs let go", Work]
+  - [Ranged, "hits the rivet of the tongs, and they spring open", Attack]
   holds: [loot box]
-  rooms: [Forge of flying tools, Giant grindstones]
-  after: The hammer lies still on the bare anvil, and the box is gone.
+  rooms: [Floating anvil rocks, Giant grindstones]
+  after: The tongs lie open on the anvil, and the box is gone.
 - name: Splinter of the sun
   concept: A long, sharp splinter of the sun, glowing white-hot, stuck deep in a black block of iron.
   kind: thing
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Chain bridge ledge, Ore ship landing]
   after: The brass dog lies with its chin on its paws, its eyes a soft gold and a little smoke at its nose.
-- name: Kicking fire horse
-  concept: A black horse with a mane of flames, tied to an iron post, kicking out wildly with one hoof that has lost its shoe.
-  kind: animal
+- name: Kicking anvil
+  concept: An old black anvil that has grown four short iron legs with hooves, kicking at everybody after a thousand years of hammer blows.
+  kind: thing
   skills:
-  - [Smithing, catches the hoof and nails on a new shoe, Work]
-  - [Animal Handling, calms it with a low voice and fits its old shoe back on, Work]
+  - [Smithing, "files all the old dents out of it, and it holds still", Work]
+  - [Crafting, "rubs its sore top with oil and a soft cloth, and it holds still", Work]
   holds: ["danger: one injury"]
   rooms: [Giant bellows, Chain bridge ledge]
-  after: The horse stands quietly on four shining shoes, its burning mane as small and calm as candle flames.
+  after: It stands still with its hooves together, its top as shiny as a mirror.
 - name: Fence of sunbeams
   concept: Two tall brass posts set with round lenses, with five white-hot beams of sunlight burning between them like the bars of a gate.
   kind: thing

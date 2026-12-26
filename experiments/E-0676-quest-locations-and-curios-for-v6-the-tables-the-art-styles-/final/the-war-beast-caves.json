@@ -76,7 +76,7 @@
   },
   {
    "name": "Beast washing cave",
-   "concept": "A bright cave with a waterfall splashing into a wide pool, with brushes as big as boats leaning beside it.",
+   "concept": "A bright cave with a waterfall splashing into a wide pool, and high wooden stands with ladders and soap tubs on both sides.",
    "ground": "Wet smooth rock",
    "cover": "indoors",
    "holds": [
@@ -203,8 +203,8 @@
    "classic": "monster feeder"
   },
   {
-   "name": "Lazy beast keeper",
-   "concept": "An orc woman in a keeper's leather vest, napping in the straw of an open iron cage with a whip on her belly.",
+   "name": "Beast keeper eating ham",
+   "concept": "An orc woman in a keeper's leather vest, sitting in the straw of an open iron cage and eating the beasts' big ham herself.",
    "kind": "person",
    "skills": [
     [
@@ -214,7 +214,7 @@
     ],
     [
      "Smithing",
-     "hammers the door shut while she naps, then shackles her hands through the bars",
+     "hammers the door shut while she chews, then shackles her hands through the bars",
      "Work"
     ]
    ],
@@ -229,18 +229,18 @@
    "classic": "cage"
   },
   {
-   "name": "Horn stuck in a boulder",
-   "concept": "The broken-off horn of a giant beast, black and shining, as long as a person, stuck deep in a boulder.",
+   "name": "Half-filed beast horn",
+   "concept": "A giant beast's black horn, as long as a person, clamped upright in an iron frame, a big file still stuck in its blunted tip.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "chips the stone away around it",
+     "knocks the clamps open with a pickaxe",
      "Work"
     ],
     [
      "Athletics",
-     "twists it to and fro and pulls it out",
+     "twists the horn to and fro and pulls it out of the frame",
      "Work"
     ]
    ],
@@ -251,7 +251,7 @@
     "Clawed tunnel",
     "Trampled training cave"
    ],
-   "after": "The boulder has a deep round hole, and the horn is gone.",
+   "after": "The iron frame stands empty, with black shavings and the big file beside it.",
    "classic": "beast's horn"
   },
   {

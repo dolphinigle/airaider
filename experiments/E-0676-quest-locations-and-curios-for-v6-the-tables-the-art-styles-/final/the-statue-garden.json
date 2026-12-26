@@ -76,10 +76,10 @@
    ]
   },
   {
-   "name": "Purple flower tunnel",
-   "concept": "A long tunnel of rusty iron arches, with thousands of purple flowers hanging down from them.",
-   "ground": "Fallen purple petals",
-   "cover": "half covered",
+   "name": "Stone dog walk",
+   "concept": "A long garden walk with a row of mossy stone dogs along it, from tiny lapdogs up to a hound as high as a house.",
+   "ground": "Fine mossy gravel",
+   "cover": "outdoors",
    "holds": [
     "fight",
     "curio"
@@ -249,7 +249,7 @@
     "material"
    ],
    "rooms": [
-    "Purple flower tunnel",
+    "Stone dog walk",
     "Shell grotto"
    ],
    "after": "The bush has only green leaves and cut stems left."
@@ -306,19 +306,19 @@
    "classic": "statue with gem eyes"
   },
   {
-   "name": "Shy unicorn",
-   "concept": "A white unicorn drinking from a stone bowl, its silver horn glowing with a soft warm light.",
-   "kind": "animal",
+   "name": "Flower bed with a pillow",
+   "concept": "A raised stone flower bed of soft white camomile, clipped by the gardener into a real bed with a pillow.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "speaks to it softly until it touches everyone's wounds with its horn",
-     "Talk"
+     "Doctor",
+     "lays everyone down in the camomile, which soothes every wound",
+     "Work, then all Rest"
     ],
     [
-     "Spirit",
-     "kneels down before it, and the light of its horn closes everyone's wounds",
-     "Talk"
+     "Survival",
+     "lets everyone sleep for an hour in the soft flowers",
+     "Work, then all Rest"
     ]
    ],
    "holds": [
@@ -326,9 +326,9 @@
    ],
    "rooms": [
     "Long green pool",
-    "Purple flower tunnel"
+    "Stone dog walk"
    ],
-   "after": "It lies beside the stone bowl with folded legs and half-closed eyes, and its horn no longer glows."
+   "after": "The white flowers are pressed flat in the shape of a sleeper."
   },
   {
    "name": "Garden map",
@@ -407,18 +407,18 @@
    "after": "It sits on the vase without a sound, its beak shut and its head tilted."
   },
   {
-   "name": "Marble fencer",
-   "concept": "A marble swordswoman on a round base, stabbing with a real steel sword at everyone who passes.",
+   "name": "Marble discus thrower",
+   "concept": "A living marble athlete on a round base, turning on his heel with a heavy stone discus, about to throw it at anybody.",
    "kind": "person",
    "skills": [
     [
-     "Melee",
-     "knocks the sword out of her hand in a fair duel",
-     "Attack"
+     "Athletics",
+     "catches the discus and brings it back to him with a bow",
+     "Work"
     ],
     [
      "Negotiation",
-     "gives up the duel and names her the winner",
+     "declares him the winner of the games",
      "Talk"
     ]
    ],
@@ -429,7 +429,7 @@
     "Stone audience",
     "Fountain court"
    ],
-   "after": "She stands on her base, bowing politely, and the sword lies in front of her."
+   "after": "He stands proudly on his base with the discus under one arm and waves to an audience."
   },
   {
    "name": "Overgrown gate",
@@ -452,7 +452,7 @@
    ],
    "rooms": [
     "Round garden door",
-    "Purple flower tunnel",
+    "Stone dog walk",
     "Stone face maze"
    ],
    "after": "The ivy hangs down in loose rags, and both wings of the gate stand open."

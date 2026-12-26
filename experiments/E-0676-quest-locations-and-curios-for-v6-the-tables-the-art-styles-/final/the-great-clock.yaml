@@ -83,16 +83,16 @@ curios:
   holds: [loot box]
   rooms: ["Clock keeper's room", Pendulum gorge]
   after: It is fast asleep with its chin on its paws, and the box is gone.
-- name: Forgotten guard
-  concept: A handsome man in an old-fashioned guard's uniform, standing stiffly at his post, cobwebs hanging from his hat to his spear.
+- name: Man dressed as cuckoo
+  concept: A strong man in a homemade cuckoo costume, sitting hoarse and tired on a stool, for he shouts every hour since the wooden cuckoo broke.
   kind: person
   skills:
-  - [Leadership, "tells him, like an officer, that his watch is over at last", Talk]
-  - [Negotiation, "offers him a new post, with pay and with evenings off", Talk]
-  - [Artistry, "plays the trumpet call for the changing of the guard", Work]
+  - [Negotiation, "offers him good pay, and nights without a single cuckoo call", Talk]
+  - [Leadership, tells him that the hours will pass without him, Talk]
+  - [Artistry, "calls the next twelve hours for him, so that he can leave", Work]
   holds: [recruit]
   rooms: [Giant clock face, Golden star dial]
-  after: He leans on his spear and laughs with relief, his hat pushed back and the cobwebs torn.
+  after: He stands there laughing in shirt and trousers, the feather costume in a heap beside the stool.
 - name: Stern clock keeper
   concept: A stern man with a pointed grey beard in a black tailcoat, sitting on a high-backed chair and comparing two pocket watches.
   kind: person

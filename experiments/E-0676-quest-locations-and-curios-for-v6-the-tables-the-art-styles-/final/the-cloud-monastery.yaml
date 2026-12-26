@@ -18,8 +18,8 @@ rooms:
   ground: A broad rock ledge
   cover: outdoors
   holds: [fight, curio]
-- name: Balance post yard
-  concept: A bare white yard with rows of wooden posts of every height, on which the monks practise standing still.
+- name: Sundial yard
+  concept: A bare white yard with a giant stone sundial at its far side, rows of small white stools before it and only sky behind.
   ground: Raked white sand
   cover: outdoors
   holds: [fight, curio]
@@ -34,8 +34,8 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: scriptorium
-- name: Wall of sleeping cells
-  concept: A high curved wall with small round sleeping cells in it like a honeycomb, with a straw mat in each and ladders between them.
+- name: Hall of hanging beds
+  concept: A high white hall where dozens of narrow monks' beds hang from the roof on long ropes, each at another height.
   ground: Woven straw matting
   cover: indoors
   holds: [fight, curio]
@@ -81,7 +81,7 @@ curios:
   - [Tailoring, undoes the knots one by one with a bone needle, Work]
   - [Spirit, "says the right prayer for every knot, and it falls open", Work]
   holds: [loot box]
-  rooms: [Wall of sleeping cells, Cave of stone abbots]
+  rooms: [Hall of hanging beds, Cave of stone abbots]
   after: A heap of loose cords lies on the stand, and the box is gone.
 - name: Wandering monk
   concept: A strong monk in a straw hat, sitting on his bundle with a long staff and looking sadly through the holes in his worn sandals.
@@ -119,7 +119,7 @@ curios:
   - [Athletics, pulls them down one by one and squeezes them flat into a sack, Work]
   - [Survival, reels them in like fish and ties them down with good knots, Work]
   holds: [goods]
-  rooms: [Wall of sleeping cells, Monastery winch house]
+  rooms: [Hall of hanging beds, Monastery winch house]
   after: The loose ends of the ropes lie around the heavy stone, and nothing floats above it.
 - name: Crane with a scroll case
   concept: A tall bronze crane on one leg, holding a golden scroll case set with jewels in its beak.
@@ -138,7 +138,7 @@ curios:
   - [Doctor, "lets everyone soak in it, then dries and binds their wounds", "Work, then all Rest"]
   - [Alchemy, drops healing oils into the cloud and lets everyone soak in it, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Chimney kitchen, Wall of sleeping cells]
+  rooms: [Chimney kitchen, Hall of hanging beds]
   after: The stone tub is empty and wet, and the towels lie used in a heap beside it.
 - name: White prayer bell
   concept: A white bell in a wooden frame with kneeling angels around its rim, for at its sound every angel must kneel.
@@ -147,7 +147,7 @@ curios:
   - [Lore, "knows how often it has to ring, and pulls the rope", Work]
   - [Melee, hits it so hard with a hammer that it rings for an hour, Attack]
   holds: [next fight easier]
-  rooms: [Balance post yard, Stairs out of the clouds]
+  rooms: [Sundial yard, Stairs out of the clouds]
   after: The bell hangs tilted in full swing, with a golden glow around its rim.
 - name: Sharp paper birds
   concept: A writing desk with a swarm of folded paper birds whirling up from it, the edges of their wings as sharp as knives.
@@ -156,7 +156,7 @@ curios:
   - [Magic, ends the spell that lets them fly, Attack]
   - [Artistry, folds a big paper hawk that scares them down, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Scriptorium, Wall of sleeping cells]
+  rooms: [Scriptorium, Hall of hanging beds]
   after: The paper birds lie on the desk in a flat, quiet heap.
 - name: Floating abbess
   concept: An abbess in white robes, floating cross-legged above a cushion with her eyes closed and humming to call the angels.
@@ -165,7 +165,7 @@ curios:
   - [Intimidation, roars so loudly that she drops onto her cushion, Angry]
   - [Roguery, creeps up and tickles her nose with a feather until she sneezes and drops, Walk]
   holds: ["danger: next fight harder"]
-  rooms: [Balance post yard, Cave of stone abbots]
+  rooms: [Sundial yard, Cave of stone abbots]
   after: She sits on the cushion with folded arms and a red face, and hums no more.
 - name: Monk on a post
   concept: A lean monk standing on one leg on a chest-high post, hitting everybody who comes near with a long bamboo stick.
@@ -174,14 +174,14 @@ curios:
   - [Athletics, stands on one leg for longer than he can, Work]
   - [Ranged, shoots the stick out of his hands, Attack]
   holds: ["danger: one injury"]
-  rooms: [Balance post yard, Thin stone bridge]
+  rooms: [Sundial yard, Thin stone bridge]
   after: He stands on the ground in front of the post and bows low, the stick lying at his feet.
-- name: Row of blank-eyed monks
-  concept: Four monks with halos and blank glowing eyes, standing arm in arm across the way like a wall.
-  kind: person
+- name: Gate of prayer wheels
+  concept: A white gate between two posts with seven golden prayer wheels on it, which opens only when all of them turn at once.
+  kind: thing
   skills:
-  - [Leadership, "orders them to step aside, for they obey every order", Talk]
-  - [Artistry, "strikes up a marching hymn, and they fall into line", Work]
+  - [Nature, calls a wind that turns all seven together, Work]
+  - [Spirit, "says the prayer that is written on them, and they begin to turn", Work]
   holds: ["danger: the quest ends"]
   rooms: [Stairs out of the clouds, Thin stone bridge, Cabbage terraces]
-  after: The four monks stand in two pairs, with a wide gap between them.
+  after: All seven golden wheels are turning, and the white gate stands wide open.

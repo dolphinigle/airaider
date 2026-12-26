@@ -28,8 +28,8 @@ rooms:
   ground: Polished black stone
   cover: indoors
   holds: [fight, curio]
-- name: Starry ceiling room
-  concept: A wide, low room with a deep blue ceiling full of golden stars, held up by slim painted pillars.
+- name: Room of false doors
+  concept: A wide, low room with a long row of painted stone doors along its wall, not one of which can open.
   ground: Blue glazed tiles
   cover: indoors
   holds: [fight, curio]
@@ -49,7 +49,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Sand-filled stairway
-  concept: A grand stairway half drowned in sand, with sunlight falling on it through a hole high above.
+  concept: A grand stairway half drowned in sand, with light falling on it through a hole high above.
   ground: Smooth drifted sand
   cover: half covered
   holds: [fight, curio]
@@ -98,7 +98,7 @@ curios:
   - [Tailoring, "asks to be shown how to wrap a mummy, and practises on him", Work]
   - [Intimidation, "roars at him to sit still, and wraps him up", Angry]
   holds: [captive]
-  rooms: [Cat mummy room, Starry ceiling room]
+  rooms: [Cat mummy room, Room of false doors]
   after: He sits on the stool wrapped in his own bandages from his neck to his toes, only his sour face looking out.
   classic: wrapped in bandages like a mummy
 - name: Mummy jars
@@ -118,7 +118,7 @@ curios:
   - [Tailoring, mends the straps and ties the sandals together in pairs, Work]
   - [Smithing, fixes the loose golden buckles and packs them all up, Work]
   holds: [goods]
-  rooms: [Starry ceiling room, Royal furniture room]
+  rooms: [Room of false doors, Royal furniture room]
   after: The long rack is empty except for one old sandal.
 - name: Sleepy mummy
   concept: A yawning mummy sitting up in its painted coffin, hugging a golden mask like a pillow.
@@ -127,7 +127,7 @@ curios:
   - [Artistry, hums a lullaby that is as old as the mummy, Work]
   - [Cooking, gives it a cup of hot milk with honey, Work]
   holds: [valuable item]
-  rooms: [Starry ceiling room, Tunnel of giant coffins]
+  rooms: [Room of false doors, Tunnel of giant coffins]
   after: It sits in the coffin fast asleep, its chin on its chest and its arms empty.
   classic: mummy's coffin
 - name: Pharaoh's ointments

@@ -46,7 +46,7 @@
   },
   {
    "name": "Roof garden",
-   "concept": "A small green garden between two chimneys, with bean poles, sunflowers and tomatoes growing in old bath tubs.",
+   "concept": "A small green garden between two chimneys, with bean poles and sunflowers, and tomatoes growing in broken chimney pots.",
    "ground": "Planks and spilled earth",
    "cover": "outdoors",
    "holds": [
@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Pigeon attic",
-   "concept": "A long dusty attic with hundreds of little wooden pigeon holes in its walls and a big open roof hatch.",
+   "name": "Weathercock attic",
+   "concept": "A long dusty attic full of old weathercocks taken down from the city's roofs, golden roosters, ships, fish and dragons.",
    "ground": "Straw on old boards",
    "cover": "half covered",
    "holds": [
@@ -376,7 +376,7 @@
    "rooms": [
     "Glass market roof",
     "Washing line roof",
-    "Pigeon attic"
+    "Weathercock attic"
    ],
    "after": "Thick patches cover all the cracks, and not a drop comes out of the tank."
   },
@@ -401,7 +401,7 @@
    ],
    "rooms": [
     "Attic window roof",
-    "Pigeon attic",
+    "Weathercock attic",
     "Gap over the street"
    ],
    "after": "It lies on its back on the wall and purrs, with one paw in the air.",

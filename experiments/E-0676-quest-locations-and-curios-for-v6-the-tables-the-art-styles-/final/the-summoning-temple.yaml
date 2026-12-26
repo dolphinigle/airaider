@@ -17,8 +17,8 @@ rooms:
   ground: Short purple grass
   cover: outdoors
   holds: [fight, curio]
-- name: Black candle hall
-  concept: A long hall with wide steps along its walls, covered with thousands of burning black candles.
+- name: Black wax hall
+  concept: A long hall whose walls have vanished under centuries of melted black candle wax, hanging down in folds like heavy curtains.
   ground: Wax-spotted marble
   cover: indoors
   holds: [fight, curio]
@@ -38,7 +38,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Burnt scroll room
-  concept: A high narrow room whose walls are full of round holes for scrolls, half of them burnt.
+  concept: A high narrow room with giant scrolls hanging down from the roof like curtains, their edges burnt and purple signs glowing on them.
   ground: Ash-grey stone
   cover: indoors
   holds: [fight, curio]
@@ -72,7 +72,7 @@ curios:
   - [Crafting, digs the coins out with a small knife, Work]
   - [Smithing, loosens the coins with a hot iron, Work]
   holds: [gold]
-  rooms: [Black candle hall, Broken side chapel]
+  rooms: [Black wax hall, Broken side chapel]
   after: The black wax is full of small round dents, without a single coin.
 - name: Imp on a box
   concept: A fat little imp with folded arms, sitting on a small locked box and guarding it.
@@ -101,7 +101,7 @@ curios:
   - [Lore, "tells him that his circle is wrong, and grabs him while he checks it", Talk]
   - [Roguery, creeps up behind him and pulls his hat down over his eyes, Walk]
   holds: [captive]
-  rooms: [Summoning circle, Black candle hall]
+  rooms: [Summoning circle, Black wax hall]
   after: He kneels in the smudged circle, his hands roped behind him and his tall hat pulled down to his sour mouth.
 - name: Hourglass of purple sand
   concept: An hourglass as tall as a person in an iron frame, full of glowing purple sand.
@@ -112,15 +112,15 @@ curios:
   holds: [material]
   rooms: ["Warlocks' workroom", Burnt scroll room]
   after: Both halves of the hourglass are empty and dark.
-- name: Rail of purple robes
-  concept: A long wooden clothes rail with a dozen purple silk robes on it, each with a demon's sign on the back.
+- name: Crate of magic chalk
+  concept: An open crate of coloured chalk, every stick as thick as an arm, for drawing large magic circles.
   kind: thing
   skills:
-  - [Tailoring, "picks the signs off, so that it is good plain silk", Work]
-  - [Nature, packs the silk robes up with lavender against moths, Work]
+  - [Artistry, tries them out and takes the ones with the strongest colours, Work]
+  - [Nature, "packs them in dry moss, so that none of them breaks", Work]
   holds: [goods]
   rooms: ["Warlocks' bedroom", Painted court]
-  after: Only empty wooden hangers are left on the rail.
+  after: The crate is empty, its boards covered with coloured dust.
 - name: Burning golden book
   concept: A thick book with golden covers on a stone reading stand, wrapped in purple flames that do not burn it.
   kind: thing
@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Burnt temple front, Burnt scroll room]
   after: A big yellow sun is painted in the middle of the circle.
-- name: Lightning ball
-  concept: A purple glass ball on an iron pillar, shooting small bolts of lightning in all directions.
+- name: Shelf of bursting flasks
+  concept: A low shelf full of the warlocks' failed potions, foaming in every colour and bursting one after another with a bang.
   kind: thing
   skills:
-  - [Smithing, leads the lightning into the ground with an iron chain until the ball is empty, Work]
-  - [Magic, draws all the lightning out with a spell, Attack]
+  - [Alchemy, drops a pinch of chalk into every flask, Work]
+  - [Magic, freezes all the flasks with a cold spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: ["Warlocks' workroom", Burnt temple front, Robing room]
-  after: The glass ball is dark and quiet.
+  after: The flasks that are left stand there in a row, clear and quiet.
 - name: Half-summoned demon
   concept: A horned demon stuck up to his belly in a low stone ring full of purple light, pulling himself out.
   kind: person
@@ -173,7 +173,7 @@ curios:
   - [Melee, "strikes it down, and it sticks fast in the wood", Attack]
   - [Ranged, "hits it with a shot, and it drops and sticks fast in the wood", Attack]
   holds: ["danger: one injury"]
-  rooms: [Black candle hall, Broken side chapel]
+  rooms: [Black wax hall, Broken side chapel]
   after: The dagger sticks in the top of the altar up to its handle.
 - name: Magic barrier
   concept: A shimmering wall of purple light between two carved stone posts, blocking the way.

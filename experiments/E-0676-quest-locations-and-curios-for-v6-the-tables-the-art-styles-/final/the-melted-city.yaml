@@ -38,7 +38,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Broken bank
-  concept: The hall of a rich bank, with bent iron counters and a huge round vault door hanging from one hinge.
+  concept: The hall of a rich bank, where a flood of melted gold and silver has run over the counters and set hard.
   ground: Dusty marble
   cover: indoors
   holds: [fight, curio]
@@ -47,8 +47,8 @@ rooms:
   ground: A dry brick walkway
   cover: indoors
   holds: [fight, curio]
-- name: Row of open houses
-  concept: A row of narrow houses that have lost their front walls, so that every room and staircase can be seen.
+- name: Street of flat houses
+  concept: A street of small houses that have sunk down into low round lumps like fallen cakes, their doors and windows squeezed flat.
   ground: Rough bare earth
   cover: outdoors
   holds: [fight, curio]
@@ -70,7 +70,7 @@ curios:
   - [Roguery, listens to the lock and turns the wheel until it clicks, Work]
   - [Smithing, cuts through the hinges with a chisel, Work]
   holds: [gold]
-  rooms: [Broken bank, Row of open houses]
+  rooms: [Broken bank, Street of flat houses]
   after: The thick door hangs open, and the safe is empty.
   classic: locked safe
 - name: Fireplace without a house
@@ -80,7 +80,7 @@ curios:
   - [Crafting, "knocks the loose brick out with a chisel, and takes the box", Work]
   - [Lore, "knows that people hid their savings there, and finds the right brick", Work]
   holds: [loot box]
-  rooms: [Row of open houses, Ash park]
+  rooms: [Street of flat houses, Ash park]
   after: There is a dark empty hole in the chimney, with the loose brick lying below it.
 - name: Man under rubble
   concept: A dusty man in a builder's apron, stuck under a heap of stones up to his waist, his chin in his hand.
@@ -92,15 +92,15 @@ curios:
   rooms: [Dripping street, Melted church]
   after: He sits on top of the heap of stones, laughing and showing off his strong arms.
   classic: person under rubble
-- name: Looter with a wheelbarrow
-  concept: A wolfkin woman bending over a wheelbarrow and filling it with half-melted silver candlesticks.
+- name: Looter with silver lump
+  concept: A wolfkin woman pulling with all her strength at one big lump of silver candlesticks that have melted together.
   kind: person
   skills:
   - [Leadership, arrests her in the name of the city, Talk]
-  - [Roguery, creeps up and tips her into her own wheelbarrow, Walk]
+  - [Roguery, creeps up and chains her wrists to the lump that she will not let go, Walk]
   holds: [captive]
   rooms: [Broken bank, Melted church]
-  after: She sits in her own wheelbarrow and sulks, her wrists and ankles roped, the candlesticks in a heap beside it.
+  after: She sits beside the lump of silver and sulks, both her wrists chained to one of its candlesticks.
 - name: Fire flower bush
   concept: A black bush growing out of a heap of ash, its flowers made of small orange flames.
   kind: thing
@@ -153,7 +153,7 @@ curios:
   - [Negotiation, asks him to think about what he is sitting on, Talk]
   - [Ranged, shoots the burning match out of his fingers, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [City sewer, Row of open houses]
+  rooms: [City sewer, Street of flat houses]
   after: He sits very still on the barrel with wide eyes, and the match lies dead on the ground.
 - name: Drake with a stuck foot
   concept: A brown drake as big as a horse, one foot stuck in a lump of melted stone, roaring for the other drakes.

@@ -95,8 +95,8 @@
    ]
   },
   {
-   "name": "Sunbeam cave",
-   "concept": "A high cave with a hole in its roof, one broad sunbeam falling on a wall of painted yellow horses.",
+   "name": "Cave of yellow horses",
+   "concept": "A high cave with a hole in its roof, one broad beam of light falling on a wall of painted yellow horses.",
    "ground": "Thin grass on rock",
    "cover": "half covered",
    "holds": [
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "River of blue fish",
-    "Sunbeam cave"
+    "Cave of yellow horses"
    ],
    "after": "The clay bison has a deep hole in its belly, and the box is gone."
   },
@@ -247,7 +247,7 @@
    ],
    "rooms": [
     "River of blue fish",
-    "Sunbeam cave"
+    "Cave of yellow horses"
    ],
    "after": "Only a low lump with a white crust is left of it."
   },
@@ -272,7 +272,7 @@
    ],
    "rooms": [
     "Hide tent cave",
-    "Sunbeam cave"
+    "Cave of yellow horses"
    ],
    "after": "The three baskets are empty, with a few broken shells in front of them."
   },
@@ -412,12 +412,12 @@
    "skills": [
     [
      "Tailoring",
-     "rolls it a thick ball of wool to play with",
+     "stuffs an old hide like a bison, and it pounces on that instead",
      "Work"
     ],
     [
      "Animal Handling",
-     "wiggles a ball of wool on a string until it wants to play",
+     "drags an old stuffed hide past it on a string, and it pounces",
      "Work"
     ]
    ],
@@ -426,9 +426,9 @@
    ],
    "rooms": [
     "Cave of bear skulls",
-    "Sunbeam cave"
+    "Cave of yellow horses"
    ],
-   "after": "It lies on its back and hugs a ball of wool with all four paws."
+   "after": "It sits there puzzled, its two long teeth stuck deep in an old stuffed bison hide."
   },
   {
    "name": "Fence of mammoth bones",

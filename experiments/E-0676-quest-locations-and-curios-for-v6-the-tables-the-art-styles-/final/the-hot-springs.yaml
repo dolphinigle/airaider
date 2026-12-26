@@ -93,15 +93,15 @@ curios:
   rooms: [Cold plunge pond, Steaming gully, Warm stream valley]
   after: He sits on the rock with a huge grin, wrapped up to the chin in a thick warm coat.
   classic: barbarian far from home
-- name: Shieldmaiden with long braid
-  concept: A shieldmaiden in a leather breastplate, sitting on a wooden bench and combing out hair that reaches down to the ground.
+- name: Shieldmaiden with a jumper
+  concept: A shieldmaiden in a leather breastplate, pulling her huge woollen jumper out of a tub of steaming hot water.
   kind: person
   skills:
-  - [Roguery, creeps up behind her and knots her hair to the bench, Walk]
-  - [Artistry, "offers to braid it nicely, and braids it to the bench", Work]
+  - [Roguery, creeps up and pulls the shrinking jumper down over her head and arms, Walk]
+  - [Lore, "tells her how fast hot wool shrinks, and she quickly pulls it on and is stuck", Talk]
   holds: [captive]
   rooms: [Rest house, Blue hot spring]
-  after: She sits on the bench with roped wrists and a furious face, her long braid knotted fast around its leg.
+  after: She stands in the jumper, which has shrunk tightly around her, her arms inside and its sleeves knotted in front of her, fuming.
 - name: Ever-warm stone
   concept: A stone that glows orange like an ember, lying in a heap of snow with green grass and flowers growing around it.
   kind: thing
@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Axe cloakroom, Bathhouse]
   after: She smiles kindly and holds out a stack of clean towels.
-- name: Snow wrestler
-  concept: A giant bare-chested man, steaming in the cold and slapping his arms, who throws every visitor into the snow.
+- name: Bather with birch twigs
+  concept: A steaming, red-faced man in a towel, swinging a thick bundle of birch twigs, with which he whips everybody for their health.
   kind: person
   skills:
-  - [Melee, throws him into the snow first, Attack]
-  - [Intimidation, charges at him with such a roar that he slips and sits down in the snow, Angry]
+  - [Doctor, "explains that his own back needs it most, and shows him how gently it is done", Work]
+  - [Melee, takes the twigs from him and gives his own back a good beating with them, Attack]
   holds: ["danger: one injury"]
-  rooms: [Cold plunge pond, Warm stream valley]
-  after: He sits in a heap of snow up to his belly, laughing, with both thumbs up.
+  rooms: [Row of sweat huts, Cold plunge pond, Warm stream valley]
+  after: He sits there as red as a crab with a blissful smile, the birch twigs in his lap.
 - name: Swollen door
   concept: A thick wooden door in its frame, swollen by years of steam until it bulges and sticks fast.
   kind: thing

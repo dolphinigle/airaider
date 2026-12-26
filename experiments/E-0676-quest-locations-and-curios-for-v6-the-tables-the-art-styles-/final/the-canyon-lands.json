@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Cliff houses",
-   "concept": "A row of old mud-brick houses with small square windows, built under a giant overhanging cliff.",
+   "name": "Old sheep shelter",
+   "concept": "A wide hollow under a giant overhanging cliff, with broken stone sheep pens and tufts of wool on every thorn bush.",
    "ground": "Dusty clay floor",
    "cover": "half covered",
    "holds": [
@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Old mine tunnel",
-   "concept": "A dark mine tunnel held up by wooden beams, with rusty rails and a tipped-over ore cart.",
+   "name": "Clawed mine tunnel",
+   "concept": "A dark mine tunnel torn far too wide by giant claws, its wooden beams snapped like matches.",
    "ground": "Trampled gravel",
    "cover": "indoors",
    "holds": [
@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Stone face with coins",
-   "concept": "A big round face carved in red rock, its open mouth full of gold coins that travellers threw in for luck.",
+   "name": "Cactus in a rich coat",
+   "concept": "A tall cactus wearing the fine coat and hat of a traveller who ran from the snakes, gold coins shining in every pocket.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "fishes the coins out with a bent wire",
+     "picks all the pockets without touching a single spine",
      "Work"
     ],
     [
      "Crafting",
-     "builds a long wooden scoop and ladles the coins out",
+     "turns the pockets out with two long sticks",
      "Work"
     ]
    ],
@@ -147,9 +147,9 @@
    ],
    "rooms": [
     "Canyon gate",
-    "Cliff houses"
+    "Old sheep shelter"
    ],
-   "after": "The mouth of the stone face is dark and empty."
+   "after": "The cactus still wears the coat, with all its pockets hanging out empty."
   },
   {
    "name": "Stone trail marker",
@@ -177,29 +177,29 @@
    "after": "The tower of stones still stands, with a square hole where the box was."
   },
   {
-   "name": "Woman under fallen rocks",
-   "concept": "A dragonkin woman in a miner's helmet, stuck up to her waist in a heap of red rocks, more angry than hurt.",
+   "name": "Woman arguing with echo",
+   "concept": "A dragonkin woman in a miner's helmet, shouting angrily through her hands, because the echo always has the last word.",
    "kind": "person",
    "skills": [
     [
-     "Mining",
-     "digs her out with a pickaxe",
-     "Work"
+     "Lore",
+     "tells her kindly that she has been quarrelling with her own echo",
+     "Talk"
     ],
     [
-     "Magic",
-     "lifts the rocks off her with a spell",
-     "Attack"
+     "Negotiation",
+     "offers her good pay, and comrades who say something new",
+     "Talk"
     ]
    ],
    "holds": [
     "recruit"
    ],
    "rooms": [
-    "Old mine tunnel",
+    "Clawed mine tunnel",
     "Deep red canyon"
    ],
-   "after": "She sits on top of the heap, dusty and laughing, her pickaxe over her shoulder."
+   "after": "She stands there laughing at herself, her pickaxe over her shoulder and a travel bag on her back."
   },
   {
    "name": "False guide",
@@ -228,18 +228,18 @@
    "classic": "false guide; chained to a boulder"
   },
   {
-   "name": "Stone tree trunk",
-   "concept": "A thick tree trunk that has turned to stone, red, yellow and violet crystals shining in its broken end.",
+   "name": "Heap of singing sand",
+   "concept": "A pointed heap of violet sand, as high as a person's chest, humming softly like a distant choir.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "breaks the crystals out with a pickaxe",
+     "shovels it into sacks before the wind can take it",
      "Work"
     ],
     [
-     "Smithing",
-     "cuts the crystals out with a hammer and a fine chisel",
+     "Artistry",
+     "hums the same note, and the sand runs into the sack by itself",
      "Work"
     ]
    ],
@@ -250,7 +250,7 @@
     "Dry riverbed",
     "Round sand cave"
    ],
-   "after": "The broken end of the trunk is a dull grey hollow."
+   "after": "Only a low ring of plain yellow sand is left, and it is quiet."
   },
   {
    "name": "Stubborn pack mule",
@@ -347,7 +347,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Old mine tunnel",
+    "Clawed mine tunnel",
     "Rock arch"
    ],
    "after": "The keg is empty, and so is the box beside it."
@@ -378,18 +378,18 @@
    "after": "The heap of stones is bare, without a single snake."
   },
   {
-   "name": "Vulture caller",
-   "concept": "A dark-haired elf woman in a cloak of black feathers, sitting on a rock and blowing a bone pipe to call the vultures.",
+   "name": "Coyote whisperer",
+   "concept": "A dark-haired elf woman in a cloak of black feathers, whispering into a coyote's ear which way the squad has gone.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "pays her a little more than the vultures do",
+     "pays her a little more than the beasts do",
      "Talk"
     ],
     [
      "Artistry",
-     "shows her a merry tune on the pipe that no vulture can stand",
+     "howls such a funny song that the coyote rolls over",
      "Work"
     ]
    ],
@@ -400,7 +400,7 @@
     "Vulture tree",
     "Deep red canyon"
    ],
-   "after": "She sits on the rock with a small smile, and the bone pipe lies in her lap."
+   "after": "The coyote lies on its back, and she scratches its belly with a small smile."
   },
   {
    "name": "Giant scorpion",
@@ -423,25 +423,25 @@
    ],
    "rooms": [
     "Round sand cave",
-    "Cliff houses"
+    "Old sheep shelter"
    ],
    "after": "A thick leather bag is tied over its sting, and its claws hang down.",
    "classic": "giant scorpion"
   },
   {
-   "name": "Rockslide",
-   "concept": "A high heap of fallen red boulders between two pillars of rock, blocking the way.",
-   "kind": "thing",
+   "name": "Armadillo in the gap",
+   "concept": "A giant armadillo rolled up into an armoured ball, stuck fast between two red rocks and plugging the gap.",
+   "kind": "animal",
    "skills": [
     [
-     "Mining",
-     "breaks up the boulders and digs a path",
+     "Animal Handling",
+     "strokes its plates until it uncurls and trots out",
      "Work"
     ],
     [
-     "Magic",
-     "blasts a path through with a spell",
-     "Attack"
+     "Athletics",
+     "rolls it out of the gap like a barrel, and it uncurls",
+     "Work"
     ]
    ],
    "holds": [
@@ -452,7 +452,7 @@
     "Rock arch",
     "Deep red canyon"
    ],
-   "after": "The boulders lie in two heaps, with a clear path between them."
+   "after": "The gap between the rocks is free, and the armadillo stands beside it on short legs, sniffing."
   }
  ]
 }

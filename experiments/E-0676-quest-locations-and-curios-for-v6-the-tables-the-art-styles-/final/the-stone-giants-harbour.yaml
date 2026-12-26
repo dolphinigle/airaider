@@ -28,8 +28,8 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: warehouse
-- name: "Harbour master's office"
-  concept: A panelled room with sea charts, hundreds of pigeonholes, model ships and one big round window over the water.
+- name: Harbour master's office
+  concept: A panelled room with a wall of brass speaking pipes, racks of little signal flags and one big round window over the water.
   ground: Blue patterned carpet
   cover: indoors
   holds: [fight, curio]
@@ -43,8 +43,8 @@ rooms:
   ground: Sandy stone floor
   cover: indoors
   holds: [fight, curio]
-- name: Anchor yard
-  concept: A yard full of rusty anchors, leaning against each other in rows, some of them as high as a house.
+- name: Buoy yard
+  concept: A yard full of giant painted buoys, red, white and striped, standing in rows like fat chess pieces.
   ground: Rust-red gravel
   cover: outdoors
   holds: [fight, curio]
@@ -127,7 +127,7 @@ curios:
   - [Smithing, cuts the chain and rolls the ring away, Work]
   - [Magic, turns the chain brittle with frost until it breaks, Attack]
   holds: [valuable item]
-  rooms: [Stone foot quay, Anchor yard]
+  rooms: [Stone foot quay, Buoy yard]
   after: The stone post stands alone, with a piece of broken chain hanging from it.
 - name: Sailmaker with a needle
   concept: A wolfkin woman with a huge needle, sitting under a heap of torn sail, who also stitches up hurt sailors.
@@ -154,7 +154,7 @@ curios:
   - [Leadership, shouts like a foreman that it is time to rest, Talk]
   - [Spirit, tells the spirit inside it that its work is done, Talk]
   holds: ["danger: everyone is hurt"]
-  rooms: [Crane quay, Anchor yard]
+  rooms: [Crane quay, Buoy yard]
   after: It sits on its stack of crates with its hands in its lap.
 - name: Loud fish seller
   concept: A woman in a wet apron behind a tub of herring, her hands around her mouth, shouting that there are strangers here.
@@ -174,12 +174,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Stone foot quay, Cave under the heel]
   after: It sits up straight with a fish balanced on its nose, clapping its flippers.
-- name: Fallen stone finger
-  concept: A broken-off finger of the stone giant, as thick as a person is tall, stuck fast between two stone posts.
+- name: Giant coil of rope
+  concept: A coil of rope as thick as a leg, wound up twice as high as a person and jammed between two mooring posts.
   kind: thing
   skills:
-  - [Mining, splits it with wedges and rolls the halves apart, Work]
-  - [Melee, breaks it in two with a great hammer, Attack]
+  - [Athletics, leans against it until it tips out from between the posts, Work]
+  - [Crafting, levers it out from between the posts with a long beam, Work]
   holds: ["danger: the quest ends"]
   rooms: [Path above the harbour, Crane quay, Stone belt walk]
-  after: The finger lies broken in two halves, with a wide gap between them.
+  after: The coil leans against the outside of one post, and the way between the two posts is free.

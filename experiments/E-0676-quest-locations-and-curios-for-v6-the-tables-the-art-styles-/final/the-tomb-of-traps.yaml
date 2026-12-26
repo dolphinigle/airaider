@@ -102,24 +102,24 @@ curios:
   holds: [captive]
   rooms: [Trap machine room, "Unlucky robbers' hall"]
   after: The cage has dropped over her, and she sits in it with a sour face, her wrists tied to its bars.
-- name: Jar of dart poison
-  concept: A tall glass jar of glowing green poison in an iron stand, with thin pipes running out of its lid.
+- name: Trap wheel on rubies
+  concept: A stone wheel as high as a person in a low frame, turning without a sound on an axle of big red rubies.
   kind: thing
   skills:
-  - [Alchemy, draws the poison off into small bottles and seals them, Work]
-  - [Doctor, "fills it into small bottles without spilling a drop, for in small doses it is medicine", Work]
+  - [Smithing, knocks out the pin and takes the rubies off the axle, Work]
+  - [Crafting, stops the wheel with a wedge and picks the rubies out, Work]
   holds: [material]
-  rooms: [Trap machine room, Room of sooty mouths]
-  after: The tall jar is empty, with one green drop at the end of a pipe.
-- name: King's honey pots
-  concept: A standing stone shelf with five fat clay honey pots for the dead king, golden honey dripping over their edges.
+  rooms: [Boulder passage, Room of sooty mouths]
+  after: The stone wheel hangs crooked and still, without a single ruby.
+- name: Unlucky robbers' packs
+  concept: Five good backpacks in a neat row on a stone bench, left by robbers who only wanted to look round the corner.
   kind: thing
   skills:
-  - [Cooking, "tastes it, finds it as good as new and seals the pots for the road", Work]
-  - [Lore, "knows that honey never goes bad, and packs up all five pots", Work]
+  - [Survival, sorts out everything that is still of use and packs it together, Work]
+  - [Tailoring, mends the arrow holes and packs the good things into the best ones, Work]
   holds: [goods]
   rooms: ["Unlucky robbers' hall", Falling sand room]
-  after: The stone shelf is empty, with a few golden drops on its edge.
+  after: The stone bench is bare except for one mouldy loaf.
 - name: Arm with gold bracelets
   concept: A stone coffin with its lid a little open, and a bony arm full of golden bracelets hanging out.
   kind: thing

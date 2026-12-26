@@ -74,15 +74,14 @@ curios:
   after: He sits on the edge of the well, dusty and laughing, his arms stretched out to the sky.
   classic: person in a pit or well
 - name: Water seller
-  concept: A sly man with gold rings on all his fingers, standing beside a donkey with water jars and holding out one tiny cup.
+  concept: A sly man with gold rings on all his fingers, standing beside a water jar as high as his chest and holding out one tiny cup.
   kind: person
   skills:
-  - [Intimidation, roars at him until he gives up, Angry]
-  - [Roguery, creeps up and pulls his turban down over his eyes, Walk]
+  - [Intimidation, roars at him until he climbs into his own jar, Angry]
+  - [Roguery, "creeps up, takes him by the belt and drops him into the jar", Walk]
   holds: [captive]
   rooms: [Camel posts, The only well]
-  after: He sits backwards on the donkey with a sour face, his hands bound and his feet roped together under its belly.
-  classic: sitting backwards on a donkey
+  after: He is stuck in his own water jar, only his sour face and his roped hands looking out, the tiny cup on his head like a hat.
 - name: Beetle and gold ball
   concept: A shiny black beetle as big as a dog, pushing a ball made of gold coins with its back legs.
   kind: animal
@@ -155,7 +154,7 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Camel posts, Low mud gate]
   after: They kneel side by side with thin cheeks and half-closed eyes, chewing peacefully.
-- name: Sleeping guard
+- name: Guard with toe string
   concept: A guard snoring on a rope bed, with a string from his big toe to an alarm bell on a post.
   kind: person
   skills:
@@ -166,14 +165,14 @@ curios:
   after: He snores on, and the string hangs down loosely from the bell.
   classic: sleeping guard
 - name: Guard dog
-  concept: A sand-coloured dog as big as a pony, chained to a stone post and showing all its teeth.
+  concept: A huge sand-coloured guard dog under a little striped sunshade of its own, showing all its teeth.
   kind: animal
   skills:
-  - [Animal Handling, speaks to it softly until it lets its neck be scratched, Talk]
-  - [Intimidation, growls back and stares it down, Angry]
+  - [Animal Handling, "holds out a flat hand and asks for its paw in a calm, firm voice", Talk]
+  - [Intimidation, "orders it to sit in its master's roaring voice", Angry]
   holds: ["danger: one injury"]
   rooms: [Low mud gate, The only well]
-  after: It lies on its back beside the post, with all four paws in the air.
+  after: It sits politely under its sunshade and holds up one front paw.
   classic: guard dog
 - name: Palm wood door
   concept: A heavy palm-wood door in its mud-brick frame, with a wooden lock as long as an arm.

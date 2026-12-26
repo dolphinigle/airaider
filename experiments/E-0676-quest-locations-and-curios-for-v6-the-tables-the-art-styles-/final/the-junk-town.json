@@ -177,18 +177,18 @@
    "after": "The claw hangs over nothing, and the box is gone from the glass cabinet."
   },
   {
-   "name": "Knight in a barrel",
-   "concept": "A handsome human man in a knight's helmet, wearing only a barrel on two leather straps, for he has gambled away everything else.",
+   "name": "Knight with left boots",
+   "concept": "A handsome knight with one bare foot, sitting before a big heap of old boots, and every single one of them is a left boot.",
    "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "sews him a shirt and trousers from old curtains",
+     "cuts one of the boots open and sews it into a right one",
      "Work"
     ],
     [
      "Negotiation",
-     "hires him, with a new suit of clothes as his first pay",
+     "swaps ten left boots with a goblin for one right boot",
      "Talk"
     ]
    ],
@@ -199,7 +199,7 @@
     "Bathtub fountain",
     "Tower of carts"
    ],
-   "after": "He stands beside the empty barrel in a patchwork shirt and trousers, saluting with a big smile."
+   "after": "He stands there with a boot on each foot and a big grin, his helmet under his arm."
   },
   {
    "name": "Crooked merchant",
@@ -224,7 +224,7 @@
     "Ship's bow gate",
     "Street of old doors"
    ],
-   "after": "She stands beside the bare booth, rolled up to her chin in the striped curtain and tied with its cord, looking insulted.",
+   "after": "She stands beside the bare booth, tied up in the striped curtain like a parcel, half a melon on her head like a helmet.",
    "classic": "crooked merchant; wrapped in own curtain or flag"
   },
   {

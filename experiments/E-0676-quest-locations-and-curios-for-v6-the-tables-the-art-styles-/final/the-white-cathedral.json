@@ -94,9 +94,9 @@
    ]
   },
   {
-   "name": "Cathedral roof beams",
-   "concept": "The huge dark space under the cathedral roof, a forest of old beams with thin rays of light between them.",
-   "ground": "Dusty wide planks",
+   "name": "Saint washing room",
+   "concept": "A white-tiled hall where marble saints stand in big wooden tubs of foam, with ladders and scrubbing brushes leaning beside them.",
+   "ground": "Wet white tiles",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -153,19 +153,19 @@
    "classic": "donation box"
   },
   {
-   "name": "Sleeping bishop",
-   "concept": "A bishop in white and gold, snoring in an armchair with his feet up on a small locked box.",
-   "kind": "person",
+   "name": "Praying hands with a box",
+   "concept": "Two white marble hands pressed together in prayer, as high as a person, with a small locked box between their palms.",
+   "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "sews a cushion of the same height and puts it under his feet instead",
+     "Crafting",
+     "drives wedges between the palms until the box slips out",
      "Work"
     ],
     [
      "Roguery",
-     "creeps up and swaps the box for a cushion",
-     "Walk"
+     "rubs the box with candle wax and slides it out",
+     "Work"
     ]
    ],
    "holds": [
@@ -175,7 +175,7 @@
     "Bishop's secret parlour",
     "Row of confession boxes"
    ],
-   "after": "He snores on in the armchair with his feet up on a soft cushion."
+   "after": "The marble hands are still praying, with nothing but a narrow gap between them."
   },
   {
    "name": "Orc with a tiny brush",
@@ -248,7 +248,7 @@
     "material"
    ],
    "rooms": [
-    "Cathedral roof beams",
+    "Saint washing room",
     "Choir practice room"
    ],
    "after": "Only the two beams are left, with a few silver splinters on them."
@@ -299,7 +299,7 @@
    ],
    "rooms": [
     "Choir practice room",
-    "Cathedral roof beams"
+    "Saint washing room"
    ],
    "after": "The marble pillar is bare, and the bright light is gone."
   },

@@ -29,7 +29,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Royal wardrobe
-  concept: A long, high room with rails of velvet gowns and fur cloaks, and shelves of red shoes up to its ceiling.
+  concept: A long, high room with a row of wooden kings, each wearing another of the King's robes, from his nightgown to his fur cloak.
   ground: Thick cream carpet
   cover: indoors
   holds: [fight, curio]
@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: ["King's breakfast room", "Guards' ready room"]
   after: He sleeps on with a smile, his cheek on the bare table.
-- name: Stone lion with box
-  concept: A white stone lion sitting upright, one heavy paw resting on a small iron box.
+- name: Leaf horse with a box
+  concept: A green bush clipped into a prancing horse, higher than a person, the corner of a small box shining in its leafy belly.
   kind: thing
   skills:
-  - [Magic, "brings the lion to life for a moment, and it gives its paw", Attack]
-  - [Athletics, tips the heavy lion back and kicks the box out, Work]
+  - [Nature, "parts the branches without breaking one, and takes the box out", Work]
+  - [Athletics, reaches in up to the shoulder and pulls the box out, Work]
   holds: [loot box]
   rooms: [White courtyard, Castle moat, Blue carpet stairs]
-  after: The lion's paw rests on the bare ground, and the box is gone.
+  after: The leaf horse has a dark hole in its belly, and the box is gone.
 - name: Princess with straw knight
   concept: A princess in a blue ball gown and a knight's helmet, beating a straw knight with a fire poker.
   kind: person

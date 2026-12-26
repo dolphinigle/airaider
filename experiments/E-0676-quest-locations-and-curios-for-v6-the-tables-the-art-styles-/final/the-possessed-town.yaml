@@ -12,8 +12,8 @@ rooms:
   ground: Rough cobbles
   cover: outdoors
   holds: [fight, curio]
-- name: Street of red doors
-  concept: A narrow street of crooked timbered houses with a big red sign painted on every door.
+- name: Street of wandering doors
+  concept: A narrow street of crooked timbered houses whose front doors have wandered up the walls, some of them already on the roofs.
   ground: Worn cobblestones
   cover: outdoors
   holds: [fight, curio]
@@ -28,7 +28,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Possessed bakery
-  concept: A bakery with a roaring oven like a wide open mouth, and loaves of bread floating under the beams.
+  concept: A bakery with loaves of bread floating under its beams, and a mountain of dough swelling up out of its trough.
   ground: Floury stone tiles
   cover: indoors
   holds: [fight, curio]
@@ -38,7 +38,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Burning street
-  concept: A row of tall houses with flames in every window and sparks flying over the roofs.
+  concept: A row of tall houses with purple flames pouring down out of every window like waterfalls.
   ground: Sooty flat cobbles
   cover: outdoors
   holds: [fight, curio]
@@ -70,7 +70,7 @@ curios:
   - [Tailoring, pins it down and turns its pockets out, Work]
   - [Ranged, pins its wooden foot down with an arrow and turns its pockets out, Attack]
   holds: [gold]
-  rooms: [Street of red doors, Washing green]
+  rooms: [Street of wandering doors, Washing green]
   after: The dummy stands still, and both its pockets hang out, empty.
 - name: Flying box
   concept: A small locked box floating in the air like a balloon, tied to a hitching post by a long rope.
@@ -91,15 +91,15 @@ curios:
   rooms: [Upside-down tavern, Haunted bedroom]
   after: She sits on the chair with clear eyes and wild hair, laughing and rolling up her sleeves.
   classic: possessed person
-- name: Painter of red signs
-  concept: A woman in a dark hooded dress with a bucket of red paint, painting a demon's sign on a standing wooden board.
+- name: Horseshoe thief
+  concept: A woman in a dark hooded dress, secretly gathering the horseshoes that keep demons out of the houses into a big flour sack.
   kind: person
   skills:
-  - [Roguery, creeps up and pulls a flour sack over her from below, Walk]
-  - [Intimidation, roars at her until she holds still and is put into a flour sack, Angry]
+  - [Roguery, creeps up and pulls the flour sack over her from below, Walk]
+  - [Intimidation, roars at her until she climbs into the flour sack herself, Angry]
   holds: [captive]
-  rooms: [Street of red doors, Flying church tower]
-  after: She stands in a flour sack tied up at her neck, only her sour face looking out, with red paint on her nose.
+  rooms: [Street of wandering doors, Flying church tower]
+  after: She stands in the flour sack, tied up at her neck, only her sour face looking out, white with flour, the horseshoes on the ground.
   classic: in a sack to the neck
 - name: Churn of ghost slime
   concept: A wooden butter churn, as high as a person's waist, overflowing with glowing green ghost slime.
@@ -114,7 +114,7 @@ curios:
   concept: A full beer barrel hopping and kicking like a wild horse, with empty jugs beside it.
   kind: thing
   skills:
-  - [Athletics, rides it until it is tired and fills the jugs, Work]
+  - [Athletics, "holds it down with both arms until it is tired, and fills the jugs", Work]
   - [Crafting, drives in a tap and lets the wild beer out into the jugs, Work]
   holds: [goods]
   rooms: [Floating market, Upside-down tavern]
@@ -126,7 +126,7 @@ curios:
   - [Lore, "turns the cups over, which tells every ghost that tea time is over", Work]
   - [Spirit, sends the ghost that is pouring to its rest, Attack]
   holds: [valuable item]
-  rooms: [Haunted bedroom, Street of red doors]
+  rooms: [Haunted bedroom, Street of wandering doors]
   after: The little table stands still, bare except for a few tea stains.
 - name: Self-stirring soup pot
   concept: A big pot of vegetable soup over a small fire, its wooden spoon stirring all by itself.
@@ -182,5 +182,5 @@ curios:
   - [Crafting, wedges both halves open with thick beams, Work]
   - [Smithing, nails both halves fast to thick beams, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Gate with red signs, Street of red doors, Burning street]
+  rooms: [Gate with red signs, Street of wandering doors, Burning street]
   after: Both halves of the gate stand wide open, each held fast by a thick beam.

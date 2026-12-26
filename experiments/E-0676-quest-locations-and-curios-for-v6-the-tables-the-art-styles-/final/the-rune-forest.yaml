@@ -38,7 +38,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Rune-caller's hut
-  concept: A small round log hut with hundreds of carved sticks hanging from its roof, bunches of herbs and a low stone hearth.
+  concept: A small round log hut with hundreds of carved sticks hanging from its roof, a raven's perch and a low stone hearth.
   ground: Woven reed mats
   cover: indoors
   holds: [fight, curio]
@@ -156,7 +156,7 @@ curios:
   rooms: [Wall of carved firs, Mossy boulder slope, Road between rune boulders]
   after: There is only a pale fresh cut on the stump where the rune was, and nothing burns.
   classic: exploding rune
-- name: Talking tree
+- name: Shouting old fir
   concept: The broken trunk of an old fir with a cross face in its bark, its mouth wide open to shout for the rune-callers.
   kind: person
   skills:

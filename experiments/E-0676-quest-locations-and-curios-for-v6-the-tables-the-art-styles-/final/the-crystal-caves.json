@@ -224,7 +224,7 @@
     "Purple hollow",
     "Crystal cutters' workshop"
    ],
-   "after": "She sits there holding her sore belly, her hands in irons and a heavy iron ball chained to her foot."
+   "after": "She sits there holding her sore belly, her hands in irons and the empty bowl on her head like a hat."
   },
   {
    "name": "Gem cluster",
@@ -380,19 +380,19 @@
    "after": "She stands there silently, her lips closed and her hands folded."
   },
   {
-   "name": "Waking crystal angel",
-   "concept": "A life-size angel of clear crystal on a low block, a light glowing in its chest and one eye already open.",
+   "name": "Ringing crystal cups",
+   "concept": "A crystal jug on a tall stand, dripping into a ring of crystal cups, which ring so brightly that every angel hears it.",
    "kind": "thing",
    "skills": [
     [
-     "Spirit",
-     "draws the waking light out of it",
-     "Attack"
+     "Alchemy",
+     "stirs a powder into the jug, and the water turns to jelly",
+     "Work"
     ],
     [
-     "Alchemy",
-     "pours a potion over it that turns the crystal grey and dull",
-     "Work"
+     "Magic",
+     "freezes the last drop at the spout",
+     "Attack"
     ]
    ],
    "holds": [
@@ -402,7 +402,7 @@
     "Shining cave mouth",
     "Turquoise crystal lake"
    ],
-   "after": "The crystal angel stands grey and dull on its block, both eyes closed."
+   "after": "One thick drop hangs still at the spout of the jug, and the cups are silent."
   },
   {
    "name": "Stone with crystal teeth",

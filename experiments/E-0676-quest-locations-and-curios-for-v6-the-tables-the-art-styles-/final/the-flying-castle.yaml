@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Roguery, "creeps up and winds a rope around her, wings and all", Walk]
-  - [Survival, "throws a loop over her, as hunters do, and winds her up", Work]
+  - [Survival, "stretches a line to dry her wings on, and winds it around her", Work]
   holds: [captive]
   rooms: ["World's edge waterfall", Cells of light]
   after: She sits on the stool, roped from her shoulders to her knees over her folded wings, wet hair hanging in her angry face.
@@ -120,16 +120,15 @@ curios:
   holds: [goods]
   rooms: [Hall of nest beds, "Angels' armoury"]
   after: The clothes rack is empty, with only bare hangers on it.
-- name: Winged sword in glass
-  concept: A tall glass case on a marble base, with a white glowing sword in it that has golden wings for a hilt.
+- name: Golden wing armour
+  concept: A wooden stand with two great wings of golden plates, made to be buckled over an angel's own wings.
   kind: thing
   skills:
-  - [Spirit, "swears to use the sword for good, and the case opens by itself", Work]
-  - [Lore, finds the magic word in the writing on the base, Work]
+  - [Smithing, opens the rivets and folds the plates together, Work]
+  - [Lore, knows the right order of the twelve buckles and takes it apart, Work]
   holds: [valuable item]
   rooms: ["Angels' armoury", Great window room]
-  after: The glass case stands open and empty on its base.
-  classic: magic sword in a case
+  after: The wooden stand is bare.
 - name: Strict angel nurse
   concept: An angel nurse with rolled-up sleeves beside a table of bandages, her arms folded, for she does not treat sinners.
   kind: person
@@ -167,14 +166,14 @@ curios:
   rooms: [Great window room, Golden portcullis gate]
   after: Its wings are folded, its light is out and its huge eye is shut.
 - name: Kicking winged horse
-  concept: A white horse with big wings, kicking out with its hind legs because a loose horseshoe hurts it.
+  concept: A white horse, its big wings strapped down with a tight belt, kicking out with its hind legs because it wants to fly.
   kind: animal
   skills:
-  - [Animal Handling, calms it with a low voice and pulls the loose shoe off, Work]
-  - [Smithing, takes off the loose shoe and files the hoof smooth, Work]
+  - [Animal Handling, calms it with a low voice and opens the belt, Work]
+  - [Tailoring, "cuts the belt through with big scissors, always beside its legs", Work]
   holds: ["danger: one injury"]
   rooms: [Sky stables, Floating island]
-  after: It stands calmly on all four hooves with folded wings, the old horseshoe lying on the ground.
+  after: It stands calmly on all four hooves with its wings spread wide, the belt on the ground.
 - name: Floating rocks in a gate
   concept: Five big grey rocks floating in a white stone gateway and bumping into each other, so that nobody can get through.
   kind: thing

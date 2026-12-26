@@ -155,18 +155,18 @@
    "classic": "jack-o'-lantern"
   },
   {
-   "name": "Box in a mill",
-   "concept": "A big stone hand mill for corn, a small locked box jammed tight between its two round millstones.",
+   "name": "Scarecrow with box head",
+   "concept": "A ragged scarecrow on a pole whose head is a small locked box, with a painted face and an old straw hat on top.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "lifts the upper millstone off with both arms",
+     "wrenches the box off the pole with both arms",
      "Work"
     ],
     [
      "Smithing",
-     "levers the upper millstone off with an iron bar",
+     "pulls the long nails that hold the box on the pole",
      "Work"
     ]
    ],
@@ -177,7 +177,7 @@
     "Slatted corn barn",
     "Dark farmhouse porch"
    ],
-   "after": "The upper millstone leans against the mill, and the box is gone."
+   "after": "The scarecrow stands there without a head, its old straw hat on the top of the bare pole."
   },
   {
    "name": "Unpaid reaper",
@@ -409,12 +409,12 @@
   },
   {
    "name": "Walking scarecrow",
-   "concept": "A scarecrow that has climbed down from its post, with burning eyes and a rusty sickle in each straw hand.",
+   "concept": "A scarecrow standing in front of its empty post, with burning eyes and a rusty sickle in each straw hand.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "breaks the spell that moves it",
+     "breaks the spell that moves it and lifts it back onto its post",
      "Attack"
     ],
     [

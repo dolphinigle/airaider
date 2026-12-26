@@ -74,8 +74,8 @@
    ]
   },
   {
-   "name": "Red bowl room",
-   "concept": "A round dark room with rows of clay bowls full of red paint, bones on strings and a glowing fire hole.",
+   "name": "Rattle room",
+   "concept": "A round dark room with hundreds of gourd rattles and bone flutes hanging from its roof, above a glowing fire hole.",
    "ground": "Red-stained clay",
    "cover": "indoors",
    "holds": [
@@ -220,7 +220,7 @@
     "captive"
    ],
    "rooms": [
-    "Red bowl room",
+    "Rattle room",
     "Arcade of tusks"
    ],
    "after": "She kneels with the yoke across her shoulders and her wrists roped to its ends, a little drum dangling from each side.",
@@ -252,18 +252,18 @@
    "after": "The black drum stands open and hollow, without its skin."
   },
   {
-   "name": "Shelf of hand drums",
-   "concept": "A wooden shelf full of small hand drums painted with suns and boars, made for the pilgrims to buy.",
+   "name": "Basket of earmuffs",
+   "concept": "A big basket full of thick woollen earmuffs, for pilgrims who would like to hear something tomorrow.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "tries them all and takes those with a good sound",
+     "Tailoring",
+     "mends the torn ones and ties them all together",
      "Work"
     ],
     [
-     "Lore",
-     "knows the painted signs, and takes the lucky ones that sell best",
+     "Survival",
+     "knows that they are worth even more in the snow, and packs them all",
      "Work"
     ]
    ],
@@ -274,7 +274,7 @@
     "Arcade of tusks",
     "Great hide temple front"
    ],
-   "after": "The shelf is empty."
+   "after": "The basket is empty except for one single ear of wool."
   },
   {
    "name": "Wild golden drumsticks",
@@ -322,7 +322,7 @@
    ],
    "rooms": [
     "Sheepskin quiet room",
-    "Red bowl room"
+    "Rattle room"
    ],
    "after": "The drum is silent, and the blue blankets and pillows on it are crumpled."
   },
@@ -372,7 +372,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Red bowl room",
+    "Rattle room",
     "Gorge of stone ears"
    ],
    "after": "The altar is clean black stone, and no more lightning jumps between its horns.",

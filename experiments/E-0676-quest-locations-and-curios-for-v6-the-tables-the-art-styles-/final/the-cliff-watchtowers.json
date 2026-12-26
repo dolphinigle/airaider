@@ -36,7 +36,7 @@
   },
   {
    "name": "Round guards' room",
-   "concept": "A round tower room with beds curved along its wall, a small iron stove and helmets on hooks.",
+   "concept": "A round tower room with one long curved table, snowshoes, sledges and coils of climbing rope hanging all around its wall.",
    "ground": "Thick old floorboards",
    "cover": "indoors",
    "holds": [
@@ -66,7 +66,7 @@
   },
   {
    "name": "Stone thrower terrace",
-   "concept": "A walled terrace with a row of huge old stone-throwing machines, their long arms pointing out over the valley.",
+   "concept": "A walled terrace with a row of huge old stone-throwing machines, grass on their wheels and a big bird's nest in every sling.",
    "ground": "Cracked square paving",
    "cover": "outdoors",
    "holds": [
@@ -254,18 +254,18 @@
    "after": "The gargoyle's chest is dark and hollow."
   },
   {
-   "name": "Rack of guards' coats",
-   "concept": "A long wooden rack hung with thick blue winter coats with fur collars.",
+   "name": "Stack of board games",
+   "concept": "A wooden bench with a high stack of board games, all carved by bored guards on their long night watches.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "mends the moth holes and sews the loose buttons on again",
+     "sews a little bag for the pieces of every game",
      "Work"
     ],
     [
-     "Survival",
-     "beats the moths out of the fur and rolls the coats up tightly",
+     "Lore",
+     "knows the rules of them all and takes the good ones",
      "Work"
     ]
    ],
@@ -276,7 +276,7 @@
     "Round guards' room",
     "Covered bridge"
    ],
-   "after": "The rack is empty except for one moth-eaten glove."
+   "after": "The wooden bench is empty except for one lost die."
   },
   {
    "name": "General with real medals",
@@ -329,18 +329,18 @@
    "after": "The kettle is empty over grey ashes, and the mugs lie around it."
   },
   {
-   "name": "Guards' grindstone",
-   "concept": "A big round grindstone in a wooden frame, with a foot pedal and a bucket of water beside it.",
+   "name": "Crate of wing chains",
+   "concept": "An open crate of thin iron chains with a weight at each end, made to be thrown around a gargoyle's wings.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "grinds everyone's weapons so sharp that they cut stone",
+     "mends the rusty links and gives everyone a chain",
      "Work"
     ],
     [
-     "Melee",
-     "grinds a stone-breaking edge on every blade",
+     "Ranged",
+     "teaches everyone to throw them around a pair of stone wings",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Arrow store",
     "First watchtower"
    ],
-   "after": "The grindstone is worn down to the size of a plate."
+   "after": "The crate is empty."
   },
   {
    "name": "Tiny gargoyles",

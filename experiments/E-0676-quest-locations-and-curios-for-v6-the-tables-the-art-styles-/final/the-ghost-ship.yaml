@@ -83,15 +83,15 @@ curios:
   holds: [loot box]
   rooms: [Rotten cargo hold, Black gangway]
   after: The chain lies there in loose loops, and the box is gone.
-- name: Scrubbing sailor
-  concept: A tired man with tattooed arms on his knees, scrubbing the planks day and night because the ghosts told him to.
+- name: Stowaway on wrong ship
+  concept: A wolfkin man peeping with wide eyes out of a coil of thick rope as high as his chest, for he has hidden on the wrong ship.
   kind: person
   skills:
-  - [Leadership, "orders him to stop, for his watch is over", Talk]
-  - [Negotiation, offers him a job with good pay and no scrubbing, Talk]
+  - [Leadership, "tells him that the squad is alive, and will take him along", Talk]
+  - [Negotiation, offers him good pay and a crew that still breathes, Talk]
   holds: [recruit]
-  rooms: [Seaweed deck, "Ship doctor's cabin"]
-  after: He kneels upright with a wide grin and salutes, the brush thrown into the bucket.
+  rooms: [Seaweed deck, Rotten cargo hold, "Ship doctor's cabin"]
+  after: He sits on top of the coil of rope with a relieved grin, his travel bag over his shoulder.
 - name: Looter in a captain's coat
   concept: A catfolk woman in a dead captain's hat and coat, sitting against the stump of a mast with golden watches all along her arm.
   kind: person

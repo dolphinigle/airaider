@@ -45,7 +45,7 @@
   },
   {
    "name": "Giant stairs",
-   "concept": "The foot of a black stair whose every step is twice as high as a person, climbing up into mist.",
+   "concept": "The foot of a black stair whose every step is twice as high as a person, climbing up and out of sight.",
    "ground": "Flat black stone",
    "cover": "outdoors",
    "holds": [
@@ -177,19 +177,19 @@
    "after": "The tower still stands, with a square hole in its middle where the box was."
   },
   {
-   "name": "Chained dragonkin woman",
-   "concept": "A dragonkin woman in a white dress and a crown of flowers, chained to a black stone as an offering, and very cross about it.",
+   "name": "Woman afraid to sleep",
+   "concept": "A dragonkin woman in explorer's clothes, sitting on her pack and propping her eyes open with matches, because the ruins whisper in her dreams.",
    "kind": "person",
    "skills": [
     [
-     "Smithing",
-     "opens her chains with a hammer and chisel",
+     "Doctor",
+     "gives her drops for a short, deep sleep without any dreams",
      "Work"
     ],
     [
-     "Roguery",
-     "picks the locks of her chains",
-     "Work"
+     "Leadership",
+     "lets her sleep for an hour and keeps watch over her",
+     "Talk"
     ]
    ],
    "holds": [
@@ -199,7 +199,7 @@
     "Edge of the crack",
     "Giant stairs"
    ],
-   "after": "She stands in front of the stone with a wild grin, her flower crown torn off and the loose chain wound around her fist."
+   "after": "She stands there stretching both arms and laughing with bright eyes, the matches on the ground."
   },
   {
    "name": "Priest with a big hood",
@@ -228,18 +228,18 @@
    "classic": "hood over the head"
   },
   {
-   "name": "Opal shell",
-   "concept": "A giant coiled sea shell turned to stone, as high as a person, shining inside in all the colours of the rainbow.",
+   "name": "Octopus dripping oil",
+   "concept": "A black stone octopus as high as a person, thick oil in all the colours of the rainbow dripping from its eight arms.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "breaks the shining layers out with a chisel",
+     "Alchemy",
+     "draws the oil off into bottles and stops the holes with wax",
      "Work"
     ],
     [
      "Crafting",
-     "saws the shining part out in thin plates",
+     "hangs a jar under every arm and waits until the last drop",
      "Work"
     ]
    ],
@@ -250,21 +250,21 @@
     "Sunken black bath",
     "Giant stairs"
    ],
-   "after": "Only the dull grey outside of the shell is left."
+   "after": "The black stone octopus is dry and dull, without one drop of oil."
   },
   {
-   "name": "Explorers' handcart",
-   "concept": "A handcart loaded with folded tents, blankets, ropes and lamps.",
+   "name": "Stack of camp chairs",
+   "concept": "A high stack of folded canvas chairs on a wooden pallet, far too many since half of the explorers ran away.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "mends the tents and blankets, so that they can be sold",
+     "mends the torn canvas and ties the chairs into bundles",
      "Work"
     ],
     [
      "Survival",
-     "packs up everything that is of use in the wild",
+     "picks out the light ones and straps them onto carrying frames",
      "Work"
     ]
    ],
@@ -275,7 +275,7 @@
     "Explorers' camp",
     "Tilted black gate"
    ],
-   "after": "The handcart is empty, its two handles resting on the ground."
+   "after": "The pallet is empty except for one chair with a broken leg."
   },
   {
    "name": "Cursed idol",
@@ -354,18 +354,18 @@
    "after": "The crate is empty, with one short end of fuse in it."
   },
   {
-   "name": "Glowing rune stone",
-   "concept": "A cracked black stone, taller than a person, covered with red signs that glow brighter and brighter, about to burst.",
+   "name": "Giant cave crickets",
+   "concept": "A fallen stone head covered with blind white cave crickets as big as cats, kicking in all directions with their long legs.",
    "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "knows that the biggest sign feeds all the others, and chips it away",
+     "Nature",
+     "drives them off with the smoke of green twigs",
      "Work"
     ],
     [
      "Ranged",
-     "shoots the biggest sign to pieces",
+     "shoots a whistling arrow past them, and the noise makes them all hop away",
      "Attack"
     ]
    ],
@@ -376,7 +376,7 @@
     "Rune hall",
     "Octopus statues"
    ],
-   "after": "The biggest sign is broken, and all the others are dark."
+   "after": "The stone head lies there bare, without a single cricket."
   },
   {
    "name": "Bewitched explorer",

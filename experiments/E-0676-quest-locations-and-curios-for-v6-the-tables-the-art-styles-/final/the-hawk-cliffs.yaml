@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Roguery, "sneaks up and ties a cloth over her eyes, as she does with her hawks", Walk]
-  - [Negotiation, orders a hood in her own size and asks her to try it on, Talk]
+  - [Negotiation, "orders a blindfold for a very big hawk, and asks her to try it on", Talk]
   holds: [captive]
   rooms: ["Hood maker's hut", Wall of hawk nests]
   after: She sits on the stool, blindfolded and gagged with cloth, her hands tied and the tiny hoods in her lap.
@@ -114,7 +114,7 @@ curios:
   after: Only the two posts and the bench are left, without a roof.
   classic: feather of a giant bird
 - name: Cart of game birds
-  concept: A handcart heaped with fat pheasants, ducks and hares that the hawks have brought home.
+  concept: A handcart heaped with fat pheasants, ducks and partridges that the hawks have brought home.
   kind: thing
   skills:
   - [Cooking, plucks the birds and packs them with herbs, Work]
@@ -159,11 +159,11 @@ curios:
   rooms: [Hawk training ledge, Plank gallery]
   after: The three hawks sit quietly side by side, their wings folded and their beaks shut.
 - name: Man with a whistle
-  concept: A wolfkin man with a thick hawk glove, sitting on a barrel, a bone whistle at his lips to call all the hawks.
+  concept: A wolfkin man with a hawk glove, sitting on a barrel and watching the sky, a bone whistle in his hand to call the hawks.
   kind: person
   skills:
   - [Magic, turns the whistle into a carrot, Attack]
-  - [Roguery, sneaks up and swaps the whistle for a carrot, Walk]
+  - [Roguery, sneaks up and swaps the whistle for a carrot while he watches the sky, Walk]
   holds: ["danger: next fight harder"]
   rooms: [Streamer arch, Cliff path of perches]
   after: He sits on the barrel and stares at the carrot in his hand.

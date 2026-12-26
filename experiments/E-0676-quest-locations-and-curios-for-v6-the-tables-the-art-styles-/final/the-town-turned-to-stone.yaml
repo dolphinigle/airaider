@@ -96,7 +96,7 @@ curios:
   concept: A wolfkin woman in a merchant's fur coat, sitting on the step of a wooden pillory and tying a price tag to a stone dog.
   kind: person
   skills:
-  - [Negotiation, "asks to buy the pillory too, if she will only show how it works", Talk]
+  - [Negotiation, haggles with her so long that she lays her tired head in the pillory herself, Talk]
   - [Intimidation, roars at her until she puts her own head in it, Angry]
   holds: [captive]
   rooms: [Stone market square, Stone wedding]
@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Stone market square, Stone washing street]
   after: The stone seller smiles behind a completely empty stall.
-- name: Stone bride's ring
-  concept: A bride of grey stone, holding out her hand with a real diamond ring on its finger.
+- name: Stone priest with rings
+  concept: A stone priest holding out a real red velvet cushion with two golden wedding rings on it, tied on with a ribbon.
   kind: thing
   skills:
-  - [Tailoring, winds a silk thread around the stone finger and slides the ring off over it, Work]
-  - [Spirit, "promises the sleeping bride to break the curse, and the ring comes loose", Work]
+  - [Tailoring, snips the ribbon and takes the two rings, Work]
+  - [Spirit, "speaks the wedding blessing to its end, and the ribbon comes loose", Work]
   holds: [valuable item]
   rooms: [Stone wedding, Stone fountain park]
-  after: The stone bride holds out her hand, and there is no ring on it.
+  after: The stone priest holds out an empty cushion.
 - name: Last green tree
   concept: A small green tree full of golden pears, growing out of a heap of broken grey stone, the only living thing in town.
   kind: thing

@@ -24,10 +24,10 @@
    ]
   },
   {
-   "name": "Chewed market hall",
-   "concept": "An open market hall whose great roof beams have been chewed as thin as twigs, daylight falling through everywhere.",
+   "name": "Clay-covered market",
+   "concept": "A market square whose stalls, barrels and wagons have been covered with red clay, so that only their shapes are left.",
    "ground": "Worn stone slabs",
-   "cover": "half covered",
+   "cover": "outdoors",
    "holds": [
     "fight",
     "curio"
@@ -35,7 +35,7 @@
   },
   {
    "name": "Potters' yard",
-   "concept": "A walled yard with round brick kilns and long stone shelves full of painted pots.",
+   "concept": "A walled yard with old brick kilns, where red termite mounds have grown into crooked copies of the painted pots beside them.",
    "ground": "Baked yellow clay",
    "cover": "outdoors",
    "holds": [
@@ -94,8 +94,8 @@
    ]
   },
   {
-   "name": "Mosaic court",
-   "concept": "A sunken court with a wall-high mosaic of a golden sun and blue birds, red clay creeping over its edges.",
+   "name": "Court of clay pipes",
+   "concept": "A sunken court where red clay pipes as thick as barrels run over the walls from house to house.",
    "ground": "Small coloured stones",
    "cover": "outdoors",
    "holds": [
@@ -146,7 +146,7 @@
    ],
    "rooms": [
     "Termite aqueduct",
-    "Mosaic court"
+    "Court of clay pipes"
    ],
    "after": "She stands beside the stone lion with a big smile, dusty, the sketchbook under her arm.",
    "classic": "person under rubble"
@@ -171,7 +171,7 @@
     "captive"
    ],
    "rooms": [
-    "Mosaic court",
+    "Court of clay pipes",
     "Street of clay towers"
    ],
    "after": "He sits against the stone head, roped tightly from his shoulders to his knees, the ruby back in the crown.",
@@ -197,7 +197,7 @@
     "gold"
    ],
    "rooms": [
-    "Chewed market hall",
+    "Clay-covered market",
     "Chewed townhouse"
    ],
    "after": "A flap in his wooden belly hangs open, and he is hollow and empty."
@@ -222,7 +222,7 @@
     "loot box"
    ],
    "rooms": [
-    "Chewed market hall",
+    "Clay-covered market",
     "Termites' mushroom cellar"
    ],
    "after": "Only a heap of broken pots is left, and the iron box is gone.",
@@ -274,7 +274,7 @@
    ],
    "rooms": [
     "Potters' yard",
-    "Mosaic court"
+    "Court of clay pipes"
    ],
    "after": "The stone block is bare except for two cracked tiles."
   },
@@ -373,7 +373,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Chewed market hall",
+    "Clay-covered market",
     "Clay-tower gate"
    ],
    "after": "The bronze bell stands safely on the ground under its thin wooden frame."

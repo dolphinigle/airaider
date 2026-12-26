@@ -43,15 +43,15 @@ rooms:
   ground: A flat salt shore
   cover: indoors
   holds: [fight, curio]
-- name: Pink crystal cave
-  concept: A round cave lined with pink salt crystals as big as people, glowing in the light of one lamp.
+- name: Salt lamp cave
+  concept: A round cave with hundreds of carved lamps of pink salt on its ledges, each glowing softly from a candle inside.
   ground: Flat pink salt
   cover: indoors
   holds: [fight, curio]
 - name: Salt mountain hall
-  concept: A high round hall with a mountain of loose salt in it, and daylight falling through a hole in the roof.
+  concept: A high round hall with a mountain of loose salt in it, and plank paths leading up in zigzags to its white top.
   ground: Trodden white salt
-  cover: half covered
+  cover: indoors
   holds: [fight, curio]
 - name: Great salt church
   concept: An underground church that thralls have carved out of pure salt, with salt saints, salt stairs and glittering salt chandeliers.
@@ -100,7 +100,7 @@ curios:
   - [Alchemy, melts the salt away around the box with a hot mixture, Work]
   - [Crafting, saws the box free crystal by crystal, Work]
   holds: [loot box]
-  rooms: [Green salt lake, White stair shaft, Pink crystal cave]
+  rooms: [Green salt lake, White stair shaft, Salt lamp cave]
   after: There is a square hole in the middle of the crystals, and the box is gone.
 - name: Blue star salt
   concept: A white boulder with star-shaped blue crystals growing out of it, each as big as a hand.
@@ -109,7 +109,7 @@ curios:
   - [Smithing, knocks the stars off with a fine chisel, Work]
   - [Magic, makes the boulder hum with a spell until the stars drop off, Attack]
   holds: [material]
-  rooms: [Pink crystal cave, Green salt lake]
+  rooms: [Salt lamp cave, Green salt lake]
   after: The boulder is bare and white, with small holes where the stars were.
 - name: Trough of salted hams
   concept: A long wooden trough on four legs, full of white salt, with big hams sticking out of it.
@@ -129,15 +129,15 @@ curios:
   holds: [valuable item]
   rooms: [Homesick carvings, Salt pillar hall]
   after: The statue's neck is as thin as a carrot, and the golden chain is gone.
-- name: Potatoes in hot salt
-  concept: A wide iron pan of hot salt on a low stove, with potatoes baking in it.
+- name: Warm bench of salt
+  concept: A bench cut from one block of pink salt, warm and glowing from the little lamps that burn inside it.
   kind: thing
   skills:
-  - [Cooking, digs out the soft ones and serves them to everyone with butter, "Work, then all Rest"]
-  - [Survival, tests them with a knife and shares them out when they are done, "Work, then all Rest"]
+  - [Doctor, "warms everyone's sore backs on it and binds their wounds", "Work, then all Rest"]
+  - [Survival, lets everyone lie down and breathe the good salt air, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Salt boiling hall, Pickaxe room]
-  after: Only cold salt and a few potato skins are left in the pan.
+  after: The little lamps have burned out, and the bench of salt is dark and cold.
 - name: Thralls' forewoman
   concept: A strong, grey-haired orc woman sitting on an upturned mine cart with a pickaxe on her knees, tired of taking orders.
   kind: person

@@ -231,18 +231,18 @@
    "classic": "scout up to the knees in mud"
   },
   {
-   "name": "Black river oak",
-   "concept": "A piece of an ancient oak trunk, pulled out of the river after a thousand years, as black as coal, lying on two trestles.",
+   "name": "Magic cannon shell",
+   "concept": "An enemy mage's cannon shell stuck upright in a crate of sand, purple fire swirling behind its thick glass.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "saws the black wood into planks",
+     "unscrews the lid and pours the fire into a jar",
      "Work"
     ],
     [
      "Mining",
-     "splits it with iron wedges, as miners split rock",
+     "works the glass out without a spark, as miners handle powder",
      "Work"
     ]
    ],
@@ -254,21 +254,21 @@
     "Rope and anchor shed",
     "Sandbagged mill"
    ],
-   "after": "The two trestles are empty, with a few black splinters under them."
+   "after": "The shell in the crate is open, dark and empty."
   },
   {
-   "name": "Boat full of onions",
-   "concept": "A small rowing boat resting on two wooden blocks, filled to the edge with yellow onions.",
+   "name": "Jar of pickled eggs",
+   "concept": "A glass jar as high as a person's chest, full of white pickled eggs, from the counter of the ferry inn.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "braids the onions into long strings",
+     "Cooking",
+     "fills them into small jars with fresh vinegar",
      "Work"
     ],
     [
-     "Cooking",
-     "takes out the soft ones and packs up the rest",
+     "Survival",
+     "packs them in salt and wet cloth, so that they last for weeks",
      "Work"
     ]
    ],
@@ -280,7 +280,7 @@
     "Row of fishing rods",
     "Ferry inn"
    ],
-   "after": "The boat is empty, with only a few dry onion skins in it."
+   "after": "The big glass jar holds only cloudy vinegar."
   },
   {
    "name": "Stone river king",
@@ -438,18 +438,18 @@
    "after": "It chews calmly with its head up, and the flag is gone from its horn."
   },
   {
-   "name": "Boat on broken wagon",
-   "concept": "A long wagon with a heavy bridge boat on it, stuck right across the way with one wheel broken off.",
+   "name": "Wall of wet uniforms",
+   "concept": "Hundreds of heavy, dripping uniform coats, hanging close together on ropes between two posts across the whole way.",
    "kind": "thing",
    "skills": [
     [
-     "Crafting",
-     "puts on a new wheel and turns the wagon to the side",
+     "Tailoring",
+     "unpegs the coats in the middle and folds them up",
      "Work"
     ],
     [
-     "Athletics",
-     "lifts the wagon by its broken end and turns it to the side",
+     "Nature",
+     "calls a warm wind that dries the coats, and the middle ones blow down",
      "Work"
     ]
    ],
@@ -461,7 +461,7 @@
     "Basket wall",
     "Blown-up bridge"
    ],
-   "after": "The wagon stands lengthwise with the boat still on it, and the way beside it is free."
+   "after": "The middle of the ropes is empty, and there is a wide gap between the coats on both sides."
   }
  ]
 }

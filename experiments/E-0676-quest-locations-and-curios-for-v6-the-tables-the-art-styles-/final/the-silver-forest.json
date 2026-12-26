@@ -54,10 +54,10 @@
    ]
   },
   {
-   "name": "Low silver tunnel",
-   "concept": "A long low tunnel of bent white branches, grown together so thickly that only small spots of light come through.",
+   "name": "Grove of swings",
+   "concept": "Tall white trees with a long row of white wooden swings hanging from their branches on golden ropes.",
    "ground": "Trodden silver leaves",
-   "cover": "half covered",
+   "cover": "outdoors",
    "holds": [
     "fight",
     "curio"
@@ -221,24 +221,24 @@
    ],
    "rooms": [
     "Owl hole trees",
-    "Low silver tunnel"
+    "Grove of swings"
    ],
    "after": "She sits on the ground with a sour face, her roped hands tied to the neck of her own fat sack.",
    "classic": "roped hands"
   },
   {
-   "name": "Unicorn hair on a branch",
-   "concept": "A crooked white branch sticking up out of a mossy stump, with long shining strands of unicorn hair caught in its twigs.",
+   "name": "Nest of unicorn hair",
+   "concept": "A crooked white branch in a mossy stump, with a round bird's nest on it, woven from long shining strands of unicorn hair.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "winds the hair onto a spool without breaking a single one",
+     "weaves the birds a new nest of straw and takes the old one",
      "Work"
     ],
     [
      "Artistry",
-     "picks off every hair, for they make the finest violin bows",
+     "pulls out every hair for violin bows, and puts straw in its place",
      "Work"
     ]
    ],
@@ -249,7 +249,7 @@
     "Mirror pond",
     "Silver brook"
    ],
-   "after": "The twigs of the branch are bare, without a single hair.",
+   "after": "A plain nest of yellow straw sits on the white branch.",
    "classic": "unicorn hair on a branch"
   },
   {
@@ -380,18 +380,18 @@
    "after": "The bush stands there white and whole, without a single flame."
   },
   {
-   "name": "Owl with a halo",
-   "concept": "A big white owl with a golden halo, sitting on a marble post with its beak open to call the angels.",
+   "name": "Drumming winged hare",
+   "concept": "A white hare with little wings on a marble stump, drumming loudly with one hind foot to warn the angels.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "scratches its neck until it forgets what it wanted",
+     "scratches it behind the ears until the foot stops",
      "Work"
     ],
     [
      "Artistry",
-     "hoots to it like another owl that all is well",
+     "plays along more and more slowly until it falls asleep",
      "Work"
     ]
    ],
@@ -400,10 +400,10 @@
    ],
    "rooms": [
     "Owl hole trees",
-    "Low silver tunnel",
+    "Grove of swings",
     "Kneeling angels' clearing"
    ],
-   "after": "Its beak is shut, and it has turned its head all the way round to look the other way."
+   "after": "The hare lies flat on the stump with its ears down, sleepy and content."
   },
   {
    "name": "Angry unicorn",
@@ -451,7 +451,7 @@
    ],
    "rooms": [
     "White tree road",
-    "Low silver tunnel",
+    "Grove of swings",
     "Hollow of broken angels"
    ],
    "after": "The two marble wings stand wide open, and the stone bolt lies on the ground."

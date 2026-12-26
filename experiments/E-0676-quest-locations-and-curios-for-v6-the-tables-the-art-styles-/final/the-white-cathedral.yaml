@@ -47,9 +47,9 @@ rooms:
   ground: Swept white stone
   cover: indoors
   holds: [fight, curio]
-- name: Cathedral roof beams
-  concept: The huge dark space under the cathedral roof, a forest of old beams with thin rays of light between them.
-  ground: Dusty wide planks
+- name: Saint washing room
+  concept: A white-tiled hall where marble saints stand in big wooden tubs of foam, with ladders and scrubbing brushes leaning beside them.
+  ground: Wet white tiles
   cover: indoors
   holds: [fight, curio]
 - name: Great white church
@@ -74,15 +74,15 @@ curios:
   rooms: [White front steps, Tall window aisle]
   after: The angel holds out the open box with nothing in it.
   classic: donation box
-- name: Sleeping bishop
-  concept: A bishop in white and gold, snoring in an armchair with his feet up on a small locked box.
-  kind: person
+- name: Praying hands with a box
+  concept: Two white marble hands pressed together in prayer, as high as a person, with a small locked box between their palms.
+  kind: thing
   skills:
-  - [Tailoring, sews a cushion of the same height and puts it under his feet instead, Work]
-  - [Roguery, creeps up and swaps the box for a cushion, Walk]
+  - [Crafting, drives wedges between the palms until the box slips out, Work]
+  - [Roguery, rubs the box with candle wax and slides it out, Work]
   holds: [loot box]
   rooms: ["Bishop's secret parlour", Row of confession boxes]
-  after: He snores on in the armchair with his feet up on a soft cushion.
+  after: The marble hands are still praying, with nothing but a narrow gap between them.
 - name: Orc with a tiny brush
   concept: A huge orc man in a white novice's robe, on his knees beside a bucket, scrubbing the floor with a tiny brush.
   kind: person
@@ -109,7 +109,7 @@ curios:
   - [Smithing, cuts the bell into pieces along its crack, Work]
   - [Mining, splits it with wedges and a heavy hammer, Work]
   holds: [material]
-  rooms: [Cathedral roof beams, Choir practice room]
+  rooms: [Saint washing room, Choir practice room]
   after: Only the two beams are left, with a few silver splinters on them.
 - name: Mountain of white robes
   concept: A long ironing table that bends under a mountain of clean white robes and sheets.
@@ -127,7 +127,7 @@ curios:
   - [Magic, dims its light with a spell and takes it down, Attack]
   - [Crafting, unscrews it with both eyes shut, Work]
   holds: [valuable item]
-  rooms: [Choir practice room, Cathedral roof beams]
+  rooms: [Choir practice room, Saint washing room]
   after: The marble pillar is bare, and the bright light is gone.
 - name: Holy water font
   concept: A round marble font full of clear, softly shining water, held up by three carved white lions.

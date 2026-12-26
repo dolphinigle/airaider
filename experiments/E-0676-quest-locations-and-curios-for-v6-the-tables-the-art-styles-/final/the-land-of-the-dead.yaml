@@ -12,13 +12,13 @@ rooms:
   ground: Pale trodden dust
   cover: outdoors
   holds: [fight, curio]
-- name: Ferry landing
-  concept: A stone landing at a wide, silent black river, with a long black boat and a lamp on its bow.
+- name: River of stone faces
+  concept: A wide, silent black river with a row of huge round stepping stones across it, each carved with a sleeping face.
   ground: Flat grey stone slabs
   cover: outdoors
   holds: [fight, curio]
-- name: Waiting hall
-  concept: A white pillared hall open to a black sky, with row after row of empty marble benches.
+- name: Ticket hall
+  concept: A white pillared hall open to a black sky, with a long row of little ticket windows, a pale lamp glowing in each.
   ground: Polished white marble
   cover: half covered
   holds: [fight, curio]
@@ -52,9 +52,9 @@ rooms:
   ground: Dry dark earth
   cover: indoors
   holds: [fight, curio]
-- name: Gate of heaven
-  concept: A white and golden gate as high as a mountain among white clouds, warm light shining through the gap between its doors.
-  ground: Firm white cloud
+- name: Last stairs to heaven
+  concept: A long pale stair climbing from a dark hill up into the black sky, to two shining golden doors as high as mountains.
+  ground: Pale smooth stone
   cover: outdoors
   holds: [fight, boss]
   classic: gate of heaven
@@ -71,7 +71,7 @@ curios:
   - [Negotiation, explains to him that nobody pays with gold where he is going, Talk]
   - [Spirit, "shows him the light that waits for him, and he lets go", Attack]
   holds: [gold]
-  rooms: [Ferry landing, Lantern road]
+  rooms: [River of stone faces, Lantern road]
   after: He floats a little above the ground beside his empty chest, light and smiling.
 - name: Ghost slime with a box
   concept: A big lump of see-through blue slime with a gloomy face, a small locked box floating inside it.
@@ -90,7 +90,7 @@ curios:
   - [Doctor, feels her pulse and tells everyone that she is alive, Work]
   - [Lore, finds the mistake with her name in the list of the dead, Work]
   holds: [recruit]
-  rooms: [Waiting hall, Hall of names]
+  rooms: [Ticket hall, Hall of names]
   after: She sits there laughing with her arms wide open, the torn ticket at her feet.
 - name: Soul catcher
   concept: An elf woman in a dark veil kneeling beside a heap of lantern strings, stuffing small pale lights into glass jars.
@@ -117,7 +117,7 @@ curios:
   - [Tailoring, ties everything up in the cloth and leaves a flower as thanks, Work]
   - [Survival, packs what the living need more and leaves a flower as thanks, Work]
   holds: [goods]
-  rooms: [Ferry landing, Hill of left things]
+  rooms: [River of stone faces, Hill of left things]
   after: The boat is empty except for one white flower.
 - name: Golden apple tree
   concept: A small white tree full of long thorns, with one golden apple in the middle of them.
@@ -135,7 +135,7 @@ curios:
   - [Lore, "knows that only one sip is safe, and gives everyone one", "Work, then all Rest"]
   - [Alchemy, "thins the water, so that everyone can drink and forget only the pain", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Moon pool, Waiting hall]
+  rooms: [Moon pool, Ticket hall]
   after: The fountain is dry.
 - name: Soul in a jar
   concept: A tall glass jar with a lead seal, a little see-through knight inside it knocking on the glass.
@@ -164,7 +164,7 @@ curios:
   - [Athletics, climbs up and stuffs the trumpet with armfuls of flowers, Work]
   - [Nature, makes white flowers grow in the trumpet until it is full, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Lantern road, Waiting hall, White flower meadow]
+  rooms: [Lantern road, Ticket hall, White flower meadow]
   after: The trumpet is stuffed full of white flowers, and the angel looks surprised.
 - name: Angry ghost
   concept: A see-through warrior with torn chains on his wrists, beating his fists on a big stone and roaring.
@@ -176,12 +176,12 @@ curios:
   rooms: [Hill of left things, Bridge of light]
   after: He sits on the stone with his chin in his hands, tired and calm.
   classic: angry ghost
-- name: Three-headed ghost dog
-  concept: A giant see-through dog with three heads, sitting in a stone gateway and growling with all three mouths.
-  kind: animal
+- name: Gate of names
+  concept: A closed white stone gate between two posts, covered with hundreds of carved names, with one empty line at the bottom.
+  kind: thing
   skills:
-  - [Animal Handling, scratches all three heads in turn until it rolls over and sleeps, Work]
-  - [Cooking, "bakes three honey cakes, one for every head, and it falls asleep", Work]
+  - [Lore, "reads out the oldest name, which nobody has spoken for a thousand years", Work]
+  - [Crafting, carves the name of the company into the empty line, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Bridge of light, Ferry landing, Hall of names]
-  after: It lies asleep beside the open gateway, its three heads side by side.
+  rooms: [Hall of names, Bridge of light, White flower meadow]
+  after: The white gate stands wide open, and all the names on it glow softly.

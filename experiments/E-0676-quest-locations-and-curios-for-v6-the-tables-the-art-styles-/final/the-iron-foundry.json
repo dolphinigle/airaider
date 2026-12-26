@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Ore cart tunnel",
-   "concept": "A straight low tunnel with lamps on its beams, and a row of tipped iron carts on a side track.",
+   "name": "Ore bridge cave",
+   "concept": "A high cave crossed by a tall wooden bridge for ore carts, which stands on a forest of crooked posts.",
    "ground": "Flat gravel",
    "cover": "indoors",
    "holds": [
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Ore cart tunnel",
+    "Ore bridge cave",
     "Hall of giant moulds"
    ],
    "after": "The wax golem's chest is full of round empty holes."
@@ -424,7 +424,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Ore cart tunnel",
+    "Ore bridge cave",
     "Wax golem room"
    ],
    "after": "The arm lies flat on its back with its fingers limp and open."
@@ -450,7 +450,7 @@
    ],
    "rooms": [
     "Black coal cave",
-    "Ore cart tunnel",
+    "Ore bridge cave",
     "Ledge of iron pots"
    ],
    "after": "The gate is black and cold, and both its wings stand wide open."

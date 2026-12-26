@@ -43,8 +43,8 @@ rooms:
   ground: Old oak boards
   cover: indoors
   holds: [fight, curio]
-- name: Sandbag street
-  concept: A street with walls of sandbags along all its houses, and a little plank bridge to every front door.
+- name: Street of slime heaps
+  concept: A street of timbered houses where the slime has been shovelled into high wobbling heaps before every door, like coloured snow.
   ground: Dry cobbles
   cover: outdoors
   holds: [fight, curio]
@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Umbrella lane, Market on barrels]
   after: He stands smiling beside his empty barrow, under his last open umbrella.
-- name: Mayor's statue
-  concept: A bronze statue of a fat mayor with a real golden chain around his neck, pink slime dripping from his hat.
-  kind: thing
+- name: Slime with a pearl necklace
+  concept: A vain pink slime as big as a pumpkin on a wooden stool, a lady's long pearl necklace wound three times around it.
+  kind: animal
   skills:
-  - [Ranged, "shoots the clasp of the chain open, and it falls", Attack]
-  - [Roguery, opens the clasp of the chain with a bent wire, Work]
+  - [Nature, "offers it a string of red berries, which it likes far better", Work]
+  - [Roguery, swaps the pearls for a string of red berries behind its back, Work]
   holds: [valuable item]
-  rooms: [Three fish fountain, Sandbag street]
-  after: The bronze mayor has a bare neck, and slime still drips from his hat.
+  rooms: [Three fish fountain, Street of slime heaps]
+  after: The slime wears a string of red berries and looks very pleased.
 - name: Feather bed on cart
   concept: A thick feather bed with pillows and blankets on a long handcart, saved from a slimy house.
   kind: thing
@@ -136,7 +136,7 @@ curios:
   - [Doctor, bandages everyone and lets them sleep in turns, "Work, then all Rest"]
   - [Magic, "dries and warms the bed with a spell, and everyone sleeps", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Sandbag street, Lower town gate]
+  rooms: [Street of slime heaps, Lower town gate]
   after: The pillows are flat, and the blankets hang down over the side of the cart.
 - name: Giant cork
   concept: A thick upright drain pipe with slimes squeezing out of it, and a cork as big as a barrel lying beside it.
@@ -155,7 +155,7 @@ curios:
   - [Survival, catches the hose with a rope loop and ties a knot in it, Work]
   - [Athletics, jumps on the hose and ties a knot in it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Sandbag street, Slimy high street]
+  rooms: [Street of slime heaps, Slimy high street]
   after: The hose hangs down from the cart with a thick knot in it, and nothing sprays out.
 - name: Lady feeding slimes
   concept: A kind lady in a feathered hat, sitting on a bench and throwing cake crumbs to a crowd of hungry slimes.

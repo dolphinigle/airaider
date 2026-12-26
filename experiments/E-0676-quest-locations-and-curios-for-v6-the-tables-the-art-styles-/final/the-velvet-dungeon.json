@@ -45,7 +45,7 @@
   },
   {
    "name": "Deep pit cell",
-   "concept": "The bottom of a deep round pit of bare wet stone, with scratches all over its walls and a small grate far above.",
+   "concept": "The bottom of a deep round pit of bare wet stone, with a velvet bell rope hanging down from above, just out of reach.",
    "ground": "Old straw on stone",
    "cover": "indoors",
    "holds": [
@@ -56,7 +56,7 @@
   },
   {
    "name": "Collar smithy",
-   "concept": "A hot, dark smithy with a glowing forge, two anvils and hundreds of silver collars hanging from the beams.",
+   "concept": "A hot, dark smithy with a glowing forge, and silver collars laid out on velvet cushions like in a jeweller's shop.",
    "ground": "Black packed ash",
    "cover": "indoors",
    "holds": [
@@ -152,18 +152,18 @@
    "after": "The lid is thrown open, the chains lie on the ground, and the chest is empty."
   },
   {
-   "name": "White cat on a box",
-   "concept": "A huge, fluffy white cat with a purple bow, lying on a small locked box and looking down its nose.",
-   "kind": "animal",
+   "name": "Knotted velvet curtain",
+   "concept": "A purple velvet curtain on a golden stand, tied into one enormous knot with a small locked box in the middle of it.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "tickles its chin until it rolls over, and gives it a ball of wool",
+     "Tailoring",
+     "undoes the knot without a single tear",
      "Work"
     ],
     [
-     "Tailoring",
-     "rolls a ball of wool past it, and it jumps after it",
+     "Athletics",
+     "pulls the knot open with both hands and one foot",
      "Work"
     ]
    ],
@@ -174,7 +174,7 @@
     "Bookcase stairs",
     "Guards' parlour"
    ],
-   "after": "The cat lies on its back with a ball of purple wool between its paws, and the box is gone."
+   "after": "The curtain hangs straight down again, full of creases, and the box is gone."
   },
   {
    "name": "Man in an iron mask",
@@ -354,18 +354,18 @@
    "after": "The board is bare, with a hundred empty hooks."
   },
   {
-   "name": "Lightning pillar",
-   "concept": "A silver pillar twice as high as a person with a ball on its top, throwing purple lightning in all directions.",
+   "name": "Slapping gloves",
+   "concept": "A tall glove stand with a dozen purple velvet gloves, alive by magic and slapping everybody who comes near.",
    "kind": "thing",
    "skills": [
     [
-     "Ranged",
-     "shoots the ball off its top",
-     "Attack"
+     "Tailoring",
+     "sews them together in pairs, finger to finger",
+     "Work"
     ],
     [
-     "Mining",
-     "knocks the ball down with a pickaxe tied to a long wooden pole",
+     "Survival",
+     "catches them in snares and ties them together in pairs",
      "Work"
     ]
    ],
@@ -376,7 +376,7 @@
     "Chain hall",
     "Broken wall cave"
    ],
-   "after": "The pillar is dark, and its silver ball lies in two halves at its foot."
+   "after": "The gloves hang limp from the stand, fastened together in pairs."
   },
   {
    "name": "Living chains",

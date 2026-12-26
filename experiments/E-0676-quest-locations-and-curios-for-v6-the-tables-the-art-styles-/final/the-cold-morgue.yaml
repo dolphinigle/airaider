@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Funeral flower cellar, Farewell chapel]
   after: "The cushions are flat and rumpled, with a few boot prints on the white silk."
-- name: Twitching bodies
-  concept: "Three covered bodies side by side on a wide trolley with loose leather straps, their grey feet beginning to twitch."
+- name: Sleeping zombies
+  concept: "Three zombies fast asleep under white sheets on a wide trolley, their grey feet sticking out and its leather straps hanging loose."
   kind: thing
   skills:
   - [Spirit, "blesses them, so that they sleep on, and buckles the straps", Work]
   - [Athletics, pulls the straps so tight that nobody can get up, Work]
   holds: [next fight easier]
   rooms: [Body slide cellar, Wall of body drawers]
-  after: "The straps are buckled tightly over the white sheets, and all six feet are still."
+  after: "The straps are buckled tightly over the white sheets, and the three zombies sleep on."
 - name: Crawling hands
   concept: "A laundry basket with its lid propped open by a stick, full of grey hands crawling out on their fingers."
   kind: thing

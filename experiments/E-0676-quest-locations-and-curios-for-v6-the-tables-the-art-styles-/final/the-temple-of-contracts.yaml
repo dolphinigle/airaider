@@ -58,8 +58,8 @@ rooms:
   ground: A long red carpet
   cover: indoors
   holds: [fight, boss]
-- name: Altar of golden scales
-  concept: A vast golden temple hall with a pair of giant scales on its altar, high as a tower, under walls covered with contracts.
+- name: Altar of the handshake
+  concept: A vast golden temple hall with two giant golden hands shaking on a deal above its altar, under walls covered with contracts.
   ground: Gleaming black marble
   cover: indoors
   holds: [fight, boss]
@@ -148,7 +148,7 @@ curios:
   holds: [heals the squad]
   rooms: [Room of magnifying glasses, Hall of brass seals]
   after: The candles on the iron stand are tall and white and burn with big bright flames.
-- name: Magic seal
+- name: Angry wax seal
   concept: A round seal of glowing red wax, as high as a person, in an iron ring on a stand, shooting out red lightning.
   kind: thing
   skills:

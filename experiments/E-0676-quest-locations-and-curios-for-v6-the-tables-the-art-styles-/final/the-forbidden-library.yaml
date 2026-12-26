@@ -138,7 +138,7 @@ curios:
   holds: [heals the squad]
   rooms: [Green lamp reading room, Upside-down study, Paper garden]
   after: The lamp is out, the pillows are flat, and the blankets lie in a heap.
-- name: Monster book
+- name: Snarling monster book
   concept: A big book about monsters with green scales on its cover and teeth along its edges, snarling on a low stone stand.
   kind: animal
   skills:
@@ -168,20 +168,20 @@ curios:
   after: The black book lies shut on its stand, without a hand and without a sound.
   classic: cursed book
 - name: Angry librarian
-  concept: A grey woman with four eyes at a high desk, a finger on her lips and an iron ruler raised against anybody noisy.
+  concept: A grey woman with four eyes at a high desk, a finger on her lips and a heavy dictionary lifted to throw at anybody noisy.
   kind: person
   skills:
   - [Negotiation, pays the fine for a book that is ninety years late, Talk]
   - [Roguery, tiptoes up without the smallest sound and hands back a lost book, Walk]
   holds: ["danger: one injury"]
   rooms: [Library entrance hall, Green lamp reading room]
-  after: She nods with a thin smile, her hands folded on the desk and the ruler put away.
-- name: Door with a face
-  concept: A heavy oak door in its own frame, with a big living wooden face on it that asks everybody a riddle.
-  kind: person
+  after: She nods with a thin smile, her hands folded on the closed dictionary.
+- name: Secret bookshelf door
+  concept: A tall bookshelf standing between two pillars and closing the way, full of dusty books, only one red book without any dust.
+  kind: thing
   skills:
-  - [Lore, solves the riddle, Talk]
-  - [Artistry, tells it a story that it has never heard before, Talk]
+  - [Lore, "knows that nobody ever wrote such a book, and pulls it out", Work]
+  - [Survival, "sees which book is touched every day, and pulls it out", Work]
   holds: ["danger: the quest ends"]
   rooms: [Library entrance hall, Crossing stairs, Bookshelf cliffs]
-  after: The door stands wide open, and the wooden face on it smiles.
+  after: The bookshelf has swung wide open like a door, with the red book sticking halfway out.

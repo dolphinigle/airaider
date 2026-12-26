@@ -18,7 +18,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Waterfall ledge
-  concept: A round hollow in the cliff, where a thin white waterfall drops into a pool ringed with blue flowers.
+  concept: A round hollow in the cliff with a thin white waterfall, its rock covered with hearts and names that suitors have scratched in.
   ground: Flat wet rock
   cover: outdoors
   holds: [fight, curio]
@@ -38,7 +38,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Winding stair hall
-  concept: The inside of a tall hollow tower, with a stone stair winding up its wall past narrow windows.
+  concept: The inside of a tall hollow tower, with a stone stair winding up its wall and a beaten suitor's helmet hanging over every step.
   ground: Worn stone slabs
   cover: indoors
   holds: [fight, curio]
@@ -93,14 +93,14 @@ curios:
   after: She laughs and shakes her short golden hair, and the cut-off braid lies in a heap beside her.
   classic: long-haired prisoner of a tower
 - name: Strict governess
-  concept: A stern woman in a high-necked black dress on a chair, knitting an endless red scarf, with the tower keys at her belt.
+  concept: A stern woman in a high-necked black dress, sitting very straight on a chair with three books on her head, the tower keys at her belt.
   kind: person
   skills:
-  - [Roguery, creeps up behind the chair and winds the scarf around her, Walk]
-  - [Tailoring, "asks her to hold the wool for a moment, and winds it around her", Talk]
+  - [Roguery, "creeps up and ties her hands behind the chair, for she cannot turn her head", Walk]
+  - [Leadership, "asks if a true lady can do it with her hands tied, and she proves it", Talk]
   holds: [captive]
   rooms: [Round sewing room, Tower cellar, Winding stair hall]
-  after: She sits stiff and sour on her chair, her wrists roped together and the red scarf wound around her up to her chin.
+  after: She sits stiff and sour on her chair, her hands roped behind it, and the three books are still on her head.
 - name: Tooth in a shield
   concept: A knight's scorched iron shield leaning on a rock, with a dragon's tooth as long as an arm stuck through it.
   kind: thing

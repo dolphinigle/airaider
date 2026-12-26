@@ -75,15 +75,15 @@ curios:
   holds: [gold]
   rooms: [Dwarf counting house, Cold forge hall]
   after: The stamp is all the way up, and the tray under it is empty.
-- name: Stone dwarf's box
-  concept: A sitting stone dwarf as high as a person, with both stone hands folded over a small locked box in his lap.
+- name: Stone block with bolts
+  concept: A square stone block as high as a person's chest, a small locked box in its hollow middle behind seven thick stone bolts.
   kind: thing
   skills:
-  - [Lore, "reads the old signs on his belt and presses the buckle, and the hands open", Work]
-  - [Mining, "drives wedges between the stone hands until they spring apart", Work]
+  - [Lore, knows in which order dwarves pull their bolts, Work]
+  - [Mining, chisels the bolts out one after the other, Work]
   holds: [loot box]
   rooms: [Dwarf city gate, Dwarf counting house]
-  after: His stone hands stand open to both sides, and his lap is empty.
+  after: The seven bolts are pulled out, and the hollow behind them is empty.
 - name: Smith without a forge
   concept: A strong orc woman in a smith's leather apron, sitting sadly on a cold anvil with her hammer in her lap.
   kind: person
@@ -98,8 +98,8 @@ curios:
   concept: A sly woman with a miner's lamp on her head, sitting in an iron mine cart on a heap of stolen silver plates.
   kind: person
   skills:
-  - [Intimidation, "bangs on the cart and roars until she puts her hands up", Angry]
-  - [Athletics, "rolls the cart to and fro until she is far too dizzy to run", Work]
+  - [Mining, "wedges a rock under the wheels, and she cannot roll away", Work]
+  - [Athletics, rolls the cart to and fro until she is far too dizzy to run, Work]
   holds: [captive]
   rooms: [Mine lift shaft, Glittering gem tunnel]
   after: She sits in the cart with crooked hair and a sour face, her roped wrists tied to its front edge and her ankles roped too.
@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Cold forge hall, Lever and gear room]
   after: The stone rack is empty.
-- name: Fire-spitting statue
-  concept: A bronze dragon head on a block of stone, as high as a person, with flames shooting out of its open mouth.
+- name: Mug-throwing beer machine
+  concept: A brass tavern machine of the dwarfs that fills stone mugs with beer and hurls them in all directions.
   kind: thing
   skills:
-  - [Magic, "puts the fire out in its throat with a cold spell", Attack]
-  - [Ranged, "throws a sack of wet sand deep into its throat", Attack]
+  - [Magic, "stops all its wheels with a spell, one mug between them", Attack]
+  - [Ranged, "throws a stone mug back, right between its wheels", Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Dwarf city gate, Lever and gear room]
-  after: Its mouth is black and cold, with one thin thread of smoke coming out.
+  rooms: [Old dwarf tavern, Dwarf city gate, Lever and gear room]
+  after: The machine stands still, with a stone mug stuck between its wheels.
 - name: Dwarf guard's ghost
   concept: The pale blue ghost of a broad dwarf guard with a long beard, holding a big war horn just below his lips.
   kind: person

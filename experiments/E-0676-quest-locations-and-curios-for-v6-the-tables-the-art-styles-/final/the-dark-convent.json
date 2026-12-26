@@ -97,7 +97,7 @@
   },
   {
    "name": "Bell tower",
-   "concept": "The inside of a square bell tower, with thick ropes hanging down from the dark and broken beams along the walls.",
+   "concept": "The inside of a square bell tower, with dozens of long black cloaks hanging upside down from its beams like sleeping bats.",
    "ground": "Dusty stone slabs",
    "cover": "indoors",
    "holds": [
@@ -128,18 +128,18 @@
  ],
  "curios": [
   {
-   "name": "Offering box",
-   "concept": "A wooden offering box like a little church on a post, so full that gold coins stick out of the slot in its roof.",
+   "name": "Golden prayer beads",
+   "concept": "A black wooden frame hung with a long string of prayer beads, each bead a ball of gold as big as an apple.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "opens the little church door with a bent wire",
+     "cuts the string and catches every bead without a sound",
      "Work"
     ],
     [
      "Crafting",
-     "unscrews the roof and lifts it off",
+     "opens the clasp and lets the beads roll off",
      "Work"
     ]
    ],
@@ -150,7 +150,7 @@
     "Convent wall",
     "Black cloister"
    ],
-   "after": "The little church stands open and empty on its post."
+   "after": "Only the bare string hangs over the black frame."
   },
   {
    "name": "Fallen bell",
@@ -179,17 +179,17 @@
   },
   {
    "name": "Kind nun",
-   "concept": "A smiling nun with a healer's bag on her knees, sitting in a tall iron cage for helping the wrong people.",
+   "concept": "A smiling nun with a healer's bag on her knees, sitting with both ankles locked in wooden stocks for helping the wrong people.",
    "kind": "person",
    "skills": [
     [
      "Smithing",
-     "cuts through the bolt, so that the door swings open",
+     "cuts through the bolt of the stocks",
      "Work"
     ],
     [
      "Roguery",
-     "picks the lock of the cage",
+     "picks the lock of the stocks",
      "Work"
     ]
    ],
@@ -200,7 +200,7 @@
     "Locked cells",
     "Nuns' dining hall"
    ],
-   "after": "She stands in the open door of the cage with her bag over her shoulder and her sleeves rolled up.",
+   "after": "She stands behind the open stocks with her bag over her shoulder and her sleeves rolled up.",
    "classic": "kind nun"
   },
   {

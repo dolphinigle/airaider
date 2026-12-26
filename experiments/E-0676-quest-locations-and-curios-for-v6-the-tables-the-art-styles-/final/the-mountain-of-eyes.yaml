@@ -28,12 +28,12 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Empty eye cave
-  concept: A smooth, perfectly round cave where a giant eye once was, with one great round opening to the clouds.
+  concept: A smooth, perfectly round cave where a giant eye once was, with one great round opening to the sky.
   ground: Smooth pale stone
   cover: half covered
   holds: [fight, curio]
-- name: Basket lift station
-  concept: A wooden shed on a cliff edge, with big wheels, thick ropes and baskets that hang over the deep valley.
+- name: Blindfold hut
+  concept: An open wooden hut beside the path, with rows of black blindfolds on hooks and a guide rope leading on along the cliff.
   ground: Thick wooden planks
   cover: half covered
   holds: [fight, curio]
@@ -73,24 +73,24 @@ curios:
   holds: [gold]
   rooms: [Crooked mountain path, Observatory stairs]
   after: The little box under the telescope hangs open and empty.
-- name: Box on a rock needle
-  concept: A thin, crooked rock, twice as high as a person, with a small locked box balanced on its tip.
+- name: Box under an eyelid
+  concept: A round boulder as high as a person's chest with one closed eyelid, the corner of a small box peeping out between its lashes.
   kind: thing
   skills:
-  - [Athletics, climbs up and brings the box down, Work]
-  - [Magic, makes the box float down with a spell, Attack]
+  - [Athletics, heaves the heavy eyelid up with both hands, Work]
+  - [Doctor, "puts drops on the lid, and the eye blinks the box out", Work]
   holds: [loot box]
   rooms: [Wall of little eyes, Empty eye cave]
-  after: The thin rock stands there with nothing on its tip.
-- name: Climber with a broken leg
-  concept: A catfolk man in a thick climber's coat with a rope over his shoulder, sitting on the ground and holding his broken leg.
+  after: The boulder's big grey eye is open and a little wet, and the box is gone.
+- name: Man in staring contest
+  concept: A catfolk man in a thick climber's coat, sitting before a boulder with one big open eye, both staring hard, for whoever blinks first has lost.
   kind: person
   skills:
-  - [Doctor, sets the leg and binds it to a splint, Work]
-  - [Crafting, "builds a strong splint out of his ice axe, and binds it on", Work]
+  - [Cooking, cuts an onion in front of the big eye until it blinks, Work]
+  - [Nature, blows a handful of pollen at the big eye until it blinks, Work]
   holds: [recruit]
   rooms: [Sleeping cliff eye, Wall of little eyes]
-  after: He sits there with his leg in a splint, a big smile and both thumbs up.
+  after: The big eye is shut and watering, and he stands beside the boulder with both arms in the air.
 - name: Mad astronomer
   concept: A wild-haired woman in a starry robe and a very long scarf, sitting in a swivel chair and signalling to monsters with a purple lamp.
   kind: person
@@ -118,25 +118,24 @@ curios:
   holds: [goods]
   rooms: ["Lens grinder's workshop", Observatory stairs]
   after: The rack is empty except for one bent spyglass with a cracked lens.
-- name: Star map puzzle
-  concept: A round bronze table with turning rings of silver stars, and a big blue diamond locked under glass in its middle.
+- name: Mountain's golden monocle
+  concept: A monocle with a thick golden rim, as big as a cartwheel, on an iron stand, made for the eye of the mountain.
   kind: thing
   skills:
-  - [Lore, knows the old star maps and turns every star to its place, Work]
-  - [Survival, has found the way by the stars so often that the puzzle is easy, Work]
+  - [Crafting, unscrews the clamps of the stand and lifts it out, Work]
+  - [Smithing, bends the golden rim open and takes it off the glass, Work]
   holds: [valuable item]
   rooms: [Star map hall, Observatory stairs]
-  after: The silver stars stand in one line, the glass is open and the diamond is gone.
-  classic: star map puzzle
-- name: Mountain rescue sledge
-  concept: A wooden rescue sledge packed with thick blankets, rolls of bandage and a small round barrel of brandy.
+  after: The big round glass stands there without its golden rim.
+- name: Basket of warm blindfolds
+  concept: A big basket of thick velvet blindfolds filled with hot cherry stones, made for eyes that have seen too much.
   kind: thing
   skills:
-  - [Doctor, bandages everyone and lets them rest under the blankets, "Work, then all Rest"]
-  - [Survival, wraps everyone up warmly and passes the brandy round, "Work, then all Rest"]
+  - [Doctor, "lays them on everyone's tired eyes and sore spots", "Work, then all Rest"]
+  - [Tailoring, "ties one around every sore head, back and knee", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Huts without windows, Basket lift station]
-  after: The blankets lie crumpled on the sledge, and the little barrel is empty.
+  rooms: [Huts without windows, Blindfold hut]
+  after: The blindfolds lie cold and flat in a heap beside the basket.
 - name: Crate of mirrors
   concept: An open crate with straw and small round telescope mirrors in it, all shining brightly.
   kind: thing
@@ -144,7 +143,7 @@ curios:
   - [Smithing, "rivets a mirror to every shield, to dazzle the monsters' many eyes", Work]
   - [Crafting, "straps a mirror to everyone's arm, to dazzle the monsters' many eyes", Work]
   holds: [next fight easier]
-  rooms: [Basket lift station, "Lens grinder's workshop"]
+  rooms: [Blindfold hut, "Lens grinder's workshop"]
   after: There is nothing left in the crate but straw.
 - name: Evil eye
   concept: A stone pillar with a huge red living eye on top, shooting a thin, burning red ray.
@@ -156,15 +155,15 @@ curios:
   rooms: [Lake of tears, Empty eye cave]
   after: The eye is squeezed shut with one big tear under it, and the ray is gone.
   classic: evil eye
-- name: Prophet with a long horn
-  concept: A thin man with three eyes, sitting behind a wooden mountain horn as long as a cart and taking a deep breath to blow it.
+- name: Prophet at a stone eye
+  concept: A thin man with three eyes, kneeling at a big closed stone eye and knocking on its lid to wake it.
   kind: person
   skills:
   - [Negotiation, asks about his visions and listens to every single one, Talk]
   - [Spirit, chases the voices out of his head with holy light, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Huts without windows, Sleeping cliff eye, Crooked mountain path]
-  after: He sits there smiling with his hands in his lap, his back turned to the silent horn.
+  after: He sits there smiling with his hands in his lap, his back turned to the closed stone eye.
 - name: Loose boulder
   concept: A round boulder, twice as high as a person, kept from rolling by one small, cracked wooden wedge.
   kind: thing
@@ -172,7 +171,7 @@ curios:
   - [Mining, levers big stones under it with an iron bar, Work]
   - [Athletics, leans against the boulder and kicks big stones under it, Work]
   holds: ["danger: one injury"]
-  rooms: [Crooked mountain path, Wall of little eyes, Basket lift station]
+  rooms: [Crooked mountain path, Wall of little eyes, Blindfold hut]
   after: Four big stones are jammed under the boulder, and it stands firmly.
 - name: Gate with an eye
   concept: A closed stone gate with a big living eye above its two doors, red, sore and in a very bad mood.

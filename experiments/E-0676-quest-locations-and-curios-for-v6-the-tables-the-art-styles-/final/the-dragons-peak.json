@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Cloud gorge",
-   "concept": "A deep gorge filled with white clouds, with a swaying rope bridge across it further back.",
+   "name": "Scorched snowfield",
+   "concept": "A steep white snowfield with long black stripes burned across it by dragon fire, right down to the bare rock.",
    "ground": "A flat rock ledge",
    "cover": "outdoors",
    "holds": [
@@ -147,23 +147,23 @@
    ],
    "rooms": [
     "Clawed cliff",
-    "Cloud gorge"
+    "Scorched snowfield"
    ],
    "after": "The crack in the rock is wide, dark and empty."
   },
   {
-   "name": "Stone tower with a box",
-   "concept": "A tower of flat stones as high as a person, with a small iron box stuck between the stones in its middle.",
+   "name": "Ball of bent armour",
+   "concept": "A suit of armour that a dragon has chewed into a round lump, the corner of a small box looking out between the plates.",
    "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "knows how climbers build such towers, and finds the loose stone",
+     "Crafting",
+     "takes the bent plates off one after another",
      "Work"
     ],
     [
-     "Crafting",
-     "props up the stones and draws the box out",
+     "Smithing",
+     "bends the plates apart with big pliers",
      "Work"
     ]
    ],
@@ -174,7 +174,7 @@
     "Climbers' graves",
     "Snowy pass"
    ],
-   "after": "The stone tower still stands, with an empty gap in its middle."
+   "after": "The lump of iron is bent open like a peeled orange, and there is nothing inside."
   },
   {
    "name": "Hungry climber",
@@ -197,24 +197,24 @@
    ],
    "rooms": [
     "Climbers' hut",
-    "Cloud gorge"
+    "Scorched snowfield"
    ],
    "after": "She stands there with her backpack on, a big smile and both fists raised, the pot tied to her belt."
   },
   {
    "name": "Thieving mountain guide",
-   "concept": "An elf woman in a fine fur vest, sitting on a pile of stolen backpacks with a long rope over her shoulder.",
+   "concept": "An elf woman in a fine fur vest, sitting on a pile of stolen backpacks and trying on the best one.",
    "kind": "person",
    "skills": [
     [
-     "Intimidation",
-     "roars at her until she holds still to be tied",
-     "Angry"
+     "Athletics",
+     "straps all the backpacks onto her at once, and she cannot get up",
+     "Work"
     ],
     [
-     "Survival",
-     "throws a loop of rope over her, as hunters do",
-     "Work"
+     "Leadership",
+     "tells her that a guide carries the luggage, and out of habit she obeys",
+     "Talk"
     ]
    ],
    "holds": [
@@ -224,21 +224,21 @@
     "Climbers' graves",
     "Climbers' hut"
    ],
-   "after": "She sits on the backpacks with a sour face, wound up in her own long rope from her shoulders to her knees, her hands tied."
+   "after": "She sits there under six heavy backpacks, strapped to her front and her back, her wrists roped and her face sour."
   },
   {
-   "name": "Glowing fire rock",
-   "concept": "A round black rock broken in two, with orange crystals glowing inside it like embers.",
+   "name": "Pine with glowing cones",
+   "concept": "A small burned black pine, higher than a person, its cones still glowing like embers years after the dragon's fire.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "pulls the hot crystals out with long tongs",
+     "picks the hot cones with long tongs",
      "Work"
     ],
     [
      "Alchemy",
-     "cools the crystals with salts and picks them out",
+     "cools the cones with salts and picks them",
      "Work"
     ]
    ],
@@ -249,7 +249,7 @@
     "Steaming rocks",
     "Melted ice cave"
    ],
-   "after": "Both halves of the rock are hollow and dark, with no glow left."
+   "after": "The little pine is black and bare, without a single cone."
   },
   {
    "name": "Climbers' sledge",
@@ -303,18 +303,18 @@
    "classic": "sleeping dragon"
   },
   {
-   "name": "Warm fur tent",
-   "concept": "A small round tent of thick hides, with a pile of soft furs inside and a burning lamp in its entrance.",
+   "name": "Goulash in a hay box",
+   "concept": "An open wooden box stuffed with hay, with a covered pot of hot goulash sitting snugly in the middle of it.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "sews the furs into warm sleeping bags for everyone",
+     "Cooking",
+     "stirs in fresh herbs and fills everyone's bowl twice",
      "Work, then all Rest"
     ],
     [
      "Doctor",
-     "rubs everyone's frozen hands warm and binds their wounds",
+     "binds everyone's wounds while they eat something hot",
      "Work, then all Rest"
     ]
    ],
@@ -325,7 +325,7 @@
     "Wind-bent pines",
     "Black mountain lake"
    ],
-   "after": "The lamp has gone out, and the furs lie rumpled in the entrance of the tent."
+   "after": "The pot sits empty in the hay, scraped clean."
   },
   {
    "name": "Dragon-slaying lance",
@@ -449,7 +449,7 @@
    ],
    "rooms": [
     "Snowy pass",
-    "Cloud gorge",
+    "Scorched snowfield",
     "Clawed cliff"
    ],
    "after": "The boulder lies split in two halves, with a wide gap between them.",

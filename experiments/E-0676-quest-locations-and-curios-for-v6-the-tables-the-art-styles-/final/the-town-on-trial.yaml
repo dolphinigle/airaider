@@ -23,9 +23,9 @@ rooms:
   ground: Swept brick floor
   cover: half covered
   holds: [fight, curio]
-- name: Town washhouse
-  concept: A long open shed over two stone washing basins, with a stream running through and wet sheets on lines.
-  ground: Wet stone slabs
+- name: Wall of iron ears
+  concept: A covered passage with a long wall of iron letterboxes shaped like big ears, for notes that tell on the neighbours.
+  ground: Worn stone slabs
   cover: half covered
   holds: [fight, curio]
 - name: Hat maker's shop
@@ -98,10 +98,10 @@ curios:
   kind: person
   skills:
   - [Leadership, "holds court over him on the spot, and finds him guilty", Talk]
-  - [Intimidation, roars "Guilty!" at him louder than he ever did himself, Angry]
+  - [Lore, "reads him the law against bribes, and he has to find himself guilty", Talk]
   holds: [captive]
   rooms: [Court corridor, Betting tavern]
-  after: He sits tied to his chair with a red bell rope, his wrists bound and his wig back to front over his eyes.
+  after: He sits in his high chair with a sour face, his hands tied with a red bell rope and his wig back to front over his eyes.
   classic: corrupt judge
 - name: Stake that will not burn
   concept: A smooth red wooden stake, standing tall and unburnt in a high heap of grey ashes.
@@ -146,7 +146,7 @@ curios:
   - [Leadership, calls on her to lead her neighbours against the inquisitors, Talk]
   - [Artistry, "sings the town's old song of freedom until she joins in", Work]
   holds: [next fight easier]
-  rooms: [Town washhouse, Betting tavern]
+  rooms: [Wall of iron ears, Betting tavern]
   after: She stands on the barrel with a cooking pot on her head and the rolling pin held high, ready for battle.
 - name: Trough of hot coals
   concept: A long iron trough of glowing coals right across the way, over which the accused must walk barefoot.
@@ -182,5 +182,5 @@ curios:
   - [Magic, makes the brooms sweep themselves and everything else aside, Attack]
   - [Melee, hacks and kicks a way through, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Street of spy holes, Poster gate, Town washhouse]
+  rooms: [Street of spy holes, Poster gate, Wall of iron ears]
   after: The heap is parted in two, with a clean path between.

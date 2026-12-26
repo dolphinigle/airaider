@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: [Red boathouses, Frozen boat hall, Wooden shore church]
   after: The rack is empty except for one single broken skate.
-- name: Guard with a frozen tongue
-  concept: A merman guard in a fur collar, kneeling with wide eyes, his tongue frozen fast to a big silver goblet.
+- name: Merman playing with pearls
+  concept: An old merman in a fur collar, sitting at a low table of ice and rolling three big pearls across it like marbles.
   kind: person
   skills:
-  - [Doctor, loosens his tongue with a little warm water and takes the goblet away, Work]
-  - [Cooking, pours hot tea over the goblet until it lets go of him, Work]
+  - [Ranged, beats him at his own game and wins all three pearls, Work]
+  - [Roguery, swaps the pearls for three little balls of ice, Work]
   holds: [valuable item]
   rooms: ["Merfolk's ice huts", End of the glacier]
-  after: He kneels there with both hands over his mouth, very thankful, and the goblet is gone.
+  after: He rolls three little balls of ice across the table, quite content.
 - name: Campfire in a kettle
   concept: A crackling campfire inside a big old whaling kettle on three legs, with log seats and thick furs around it.
   kind: thing
@@ -174,13 +174,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: [End of the glacier, "Merfolk's ice huts"]
   after: It rests its chin on the ice and squints at the big cork on the tip of its horn.
-- name: Wall of ice
-  concept: A wall of blue ice twice as high as a person, right across the way, with a whole rowing boat frozen inside it.
+- name: Boat in an ice wall
+  concept: A wall of blue ice right across the way, twice as high as a person, a rowing boat frozen upright into its middle like a door.
   kind: thing
   skills:
-  - [Mining, hacks a way through with a pickaxe, Work]
-  - [Magic, melts a way through with a stream of fire, Attack]
+  - [Mining, chips the ice away all around the boat and pulls it out, Work]
+  - [Magic, "melts the ice around the boat with a stream of fire, and it slides out", Attack]
   holds: ["danger: the quest ends"]
   rooms: [Path below the snowy cliffs, End of the glacier, Under the frozen bay]
-  after: There is a round tunnel through the middle of the wall, big enough to walk through.
+  after: The boat lies in front of the wall, and where it stood there is a hole as big as a door.
   classic: wall of ice

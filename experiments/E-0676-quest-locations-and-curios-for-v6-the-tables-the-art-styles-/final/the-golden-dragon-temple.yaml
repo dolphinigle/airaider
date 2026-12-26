@@ -37,18 +37,18 @@ rooms:
   ground: Polished red wood
   cover: indoors
   holds: [fight, curio]
-- name: White steam pools
-  concept: White stone terraces with steaming blue pools, stepping down the side of the volcano.
+- name: Dragon kite terrace
+  concept: A wide terrace on the side of the volcano, with red and gold dragon kites as long as ships resting on wooden racks.
   ground: Flat white stone
   cover: outdoors
   holds: [fight, curio]
-- name: Candle cave
-  concept: A round cave of black rock with hundreds of candles on its ledges and red silk ribbons hanging from its roof.
+- name: Red ribbon cave
+  concept: A round cave of black rock, its roof hidden by thousands of red silk ribbons with golden knots, one big golden lamp behind them.
   ground: Smooth black rock
   cover: indoors
   holds: [fight, curio]
-- name: Great bell pavilion
-  concept: An open pavilion of dark carved wood with a bronze bell as big as a hut, high above the clouds.
+- name: Great gong pavilion
+  concept: An open pavilion of dark carved wood, high above the clouds, with a golden gong as high as a house, hammered into a dragon's face.
   ground: Dark wide planks
   cover: half covered
   holds: [fight, curio]
@@ -80,17 +80,17 @@ curios:
   - [Lore, "knows the temple's story and turns the rings the right way", Work]
   - [Artistry, "sees which carved lines belong together, and turns the rings", Work]
   holds: [loot box]
-  rooms: [Candle cave, Gold leaf workshop]
+  rooms: [Red ribbon cave, Gold leaf workshop]
   after: The three rings show one whole dragon, the bars are open and the box is gone.
-- name: Man tied to a post
-  concept: A strong farmer tied to a wooden post and covered in flowers, as a gift for the dragon.
+- name: Half-shaven novice
+  concept: A strong man in a novice's orange robe, with one half of his head shaved and long hair on the other, who has changed his mind.
   kind: person
   skills:
-  - [Melee, cuts the ropes with one clean stroke, Attack]
-  - [Survival, works the tight knots loose, Work]
+  - [Leadership, "tells him that he may simply leave, and that a place in the company is free", Talk]
+  - [Negotiation, offers him good pay in a company where everybody keeps their hair, Talk]
   holds: [recruit]
-  rooms: [Lava fall, Great bell pavilion]
-  after: He stands free in front of the post with a huge grin, the ropes at his feet and a flower wreath crooked on his head.
+  rooms: [Lava fall, Great gong pavilion]
+  after: He stands there in plain farm clothes with a huge grin under his half head of hair, the orange robe on the ground.
 - name: Thieving priestess
   concept: A dragonkin priestess in red and gold silk, kneeling beside a stone post and hiding stolen coins in her sleeve.
   kind: person
@@ -98,7 +98,7 @@ curios:
   - [Leadership, reminds her of her vows until she gives herself up, Talk]
   - [Intimidation, roars at her until all the coins fall out of her sleeve, Angry]
   holds: [captive]
-  rooms: [Hall of small dragons, Candle cave]
+  rooms: [Hall of small dragons, Red ribbon cave]
   after: She kneels chained to the stone post by an iron collar, her wrists in irons and the coins on the ground before her.
   classic: iron collar and chain
 - name: Tree with golden leaves
@@ -108,7 +108,7 @@ curios:
   - [Nature, picks the ripe leaves without hurting the tree, Work]
   - [Tailoring, snips every leaf off with fine scissors into a cloth, Work]
   holds: [material]
-  rooms: [Stone lantern garden, White steam pools]
+  rooms: [Stone lantern garden, Dragon kite terrace]
   after: The small tree stands in its pot with bare branches.
 - name: Pyramid of fruit
   concept: A pyramid of oranges, melons and grapes on a low red table, as high as a person's chest.
@@ -126,7 +126,7 @@ curios:
   - [Spirit, lets the fire spirit in the mask go free, Attack]
   - [Magic, puts out its fire with a cold spell, Attack]
   holds: [valuable item]
-  rooms: [Gold leaf workshop, Candle cave]
+  rooms: [Gold leaf workshop, Red ribbon cave]
   after: The wooden stand is bare, with a scorch mark on it.
 - name: Giant teapot
   concept: An iron teapot as big as a barrel, steaming on a low brick stove, with a row of small cups in front of it.
@@ -135,7 +135,7 @@ curios:
   - [Doctor, "brews a healing tea and binds everyone's wounds while it cools", "Work, then all Rest"]
   - [Nature, throws in fresh mountain herbs and pours everyone a cup, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [White steam pools, "Monks' sleeping hall"]
+  rooms: [Dragon kite terrace, Monks' sleeping hall]
   after: The stove is cold, the teapot has its lid off, and all the small cups are empty.
 - name: Golden prayer wheel
   concept: A golden prayer wheel as tall as a person, standing still in a red wooden frame.
@@ -144,7 +144,7 @@ curios:
   - [Spirit, "turns it with a prayer that blesses everyone's weapons", Work]
   - [Athletics, "turns it a hundred times, until its blessing wakes", Work]
   holds: [next fight easier]
-  rooms: [Great bell pavilion, Stone lantern garden]
+  rooms: [Great gong pavilion, Stone lantern garden]
   after: The wheel is turning by itself and shines with a warm golden light.
 - name: Flame-spitting dragon
   concept: A bronze dragon statue on a stone base, spitting a long flame out of its open mouth.
@@ -163,7 +163,7 @@ curios:
   - [Artistry, "drums along, slower and slower, until he stops too", Work]
   - [Negotiation, praises his drumming so much that he takes a break, Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Great bell pavilion, Red dragon gate]
+  rooms: [Great gong pavilion, Red dragon gate]
   after: He leans on the silent drum with a smile and wipes his forehead, his sticks lying on the ground.
 - name: Tile-breaking monk
   concept: A dragonkin woman in a red monk's robe behind a tall stack of stone tiles, her hand raised, challenging every visitor to a fight.

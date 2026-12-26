@@ -111,16 +111,15 @@ curios:
   holds: [material]
   rooms: [Cloister stables, Halberd crypt]
   after: The wooden saddle stand is bare.
-- name: Cart of fresh bread
-  concept: A baker's cart with three shelves full of big round loaves, so fresh that they still steam.
+- name: Rack of gingerbread soldiers
+  concept: A baker's rack with rows of gingerbread soldiers, standing at attention in perfectly straight lines.
   kind: thing
   skills:
-  - [Cooking, wraps the loaves in cloth so that they stay soft, Work]
-  - [Survival, "slices them and dries them over the fire, so that they last for weeks", Work]
+  - [Cooking, "packs them between layers of paper, so that none of them breaks", Work]
+  - [Survival, "wraps them in waxed cloth, so that they stay crisp for weeks", Work]
   holds: [goods]
   rooms: ["Monks' bakery", Round hospital room, Cabbage garden]
-  after: The shelves of the cart are empty except for a few crumbs.
-  classic: fresh bread
+  after: The rack is empty except for one soldier without a head.
 - name: Shaving chalice
   concept: A golden chalice with rubies standing on a washstand, full of white shaving foam, with a shaving brush in it.
   kind: thing

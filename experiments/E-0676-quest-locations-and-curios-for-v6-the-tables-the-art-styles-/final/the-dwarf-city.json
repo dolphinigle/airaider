@@ -154,18 +154,18 @@
    "after": "The stamp is all the way up, and the tray under it is empty."
   },
   {
-   "name": "Stone dwarf's box",
-   "concept": "A sitting stone dwarf as high as a person, with both stone hands folded over a small locked box in his lap.",
+   "name": "Stone block with bolts",
+   "concept": "A square stone block as high as a person's chest, a small locked box in its hollow middle behind seven thick stone bolts.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "reads the old signs on his belt and presses the buckle, and the hands open",
+     "knows in which order dwarves pull their bolts",
      "Work"
     ],
     [
      "Mining",
-     "drives wedges between the stone hands until they spring apart",
+     "chisels the bolts out one after the other",
      "Work"
     ]
    ],
@@ -176,7 +176,7 @@
     "Dwarf city gate",
     "Dwarf counting house"
    ],
-   "after": "His stone hands stand open to both sides, and his lap is empty."
+   "after": "The seven bolts are pulled out, and the hollow behind them is empty."
   },
   {
    "name": "Smith without a forge",
@@ -210,9 +210,9 @@
    "kind": "person",
    "skills": [
     [
-     "Intimidation",
-     "bangs on the cart and roars until she puts her hands up",
-     "Angry"
+     "Mining",
+     "wedges a rock under the wheels, and she cannot roll away",
+     "Work"
     ],
     [
      "Athletics",
@@ -355,18 +355,18 @@
    "after": "The stone rack is empty."
   },
   {
-   "name": "Fire-spitting statue",
-   "concept": "A bronze dragon head on a block of stone, as high as a person, with flames shooting out of its open mouth.",
+   "name": "Mug-throwing beer machine",
+   "concept": "A brass tavern machine of the dwarfs that fills stone mugs with beer and hurls them in all directions.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "puts the fire out in its throat with a cold spell",
+     "stops all its wheels with a spell, one mug between them",
      "Attack"
     ],
     [
      "Ranged",
-     "throws a sack of wet sand deep into its throat",
+     "throws a stone mug back, right between its wheels",
      "Attack"
     ]
    ],
@@ -374,10 +374,11 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
+    "Old dwarf tavern",
     "Dwarf city gate",
     "Lever and gear room"
    ],
-   "after": "Its mouth is black and cold, with one thin thread of smoke coming out."
+   "after": "The machine stands still, with a stone mug stuck between its wheels."
   },
   {
    "name": "Dwarf guard's ghost",

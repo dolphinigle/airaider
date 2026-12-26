@@ -254,18 +254,18 @@
    "after": "The boulder has a deep round hollow with the pattern of the snail in it, and the shell is gone."
   },
   {
-   "name": "Stack of tea chests",
-   "concept": "A stack of wooden tea chests with painted mountains on them, one lid open and dark tea leaves spilling out.",
+   "name": "Yak butter in skins",
+   "concept": "A wooden stand with a pile of round leather bags, each sewn tightly around a lump of yellow yak butter.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "brews a sip of each tea and packs them all",
+     "cuts one open, finds it fresh and packs up all the others",
      "Work"
     ],
     [
      "Nature",
-     "knows by the smell that the leaves are good and takes them all",
+     "packs them in clean snow, so that they stay hard and fresh",
      "Work"
     ]
    ],
@@ -276,8 +276,7 @@
     "Bale store",
     "Sooty tea kitchen"
    ],
-   "after": "Only one chest is left, open and empty except for a few leaves.",
-   "classic": "tea chests"
+   "after": "The wooden stand is empty, its boards shining with grease."
   },
   {
    "name": "White lead yak",
@@ -380,18 +379,18 @@
    "after": "A small bright fire burns in the stone ring, without any smoke."
   },
   {
-   "name": "Smoke signaller",
-   "concept": "A catfolk woman kneeling at a small fire with a blanket in her hands, sending round puffs of smoke up to the guards.",
+   "name": "Merchant offering a reward",
+   "concept": "A rich catfolk woman in red silk, standing on a wool bale and holding up a fat purse for the guard who catches the squad.",
    "kind": "person",
    "skills": [
     [
      "Intimidation",
-     "roars at her to put the fire out",
+     "growls at her to put the purse away",
      "Angry"
     ],
     [
      "Leadership",
-     "tells her that her shift is over and that she has earned a rest",
+     "offers her the squad as guards for her own caravan",
      "Talk"
     ]
    ],
@@ -402,22 +401,22 @@
     "Road of painted stones",
     "Ledge of frozen waterfalls"
    ],
-   "after": "She sits beside the dead fire, wrapped in her blanket, and no more smoke goes up."
+   "after": "She sits on the bale, and the purse is back on her belt."
   },
   {
-   "name": "Yak tangled in ropes",
-   "concept": "A big black yak caught in ropes and a torn tent, stamping and swinging its long horns at everybody.",
+   "name": "Yak under a carpet",
+   "concept": "A big black yak with a blue carpet fallen over its head and horns, stamping and butting blindly in all directions.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "calms it with a low voice and pulls the ropes off",
-     "Talk"
+     "calms it with a low voice and pulls the carpet off its head",
+     "Work"
     ],
     [
-     "Melee",
-     "cuts the ropes with two quick strokes, and it calms down",
-     "Attack"
+     "Tailoring",
+     "unhooks the fringe from its horns, and the carpet slides back",
+     "Work"
     ]
    ],
    "holds": [
@@ -428,7 +427,7 @@
     "Yak stable",
     "Rest stop gate"
    ],
-   "after": "It stands there chewing peacefully, with the loose ropes and the tent cloth around its hooves."
+   "after": "It stands there chewing calmly, with the blue carpet over its back like a fine saddle cloth."
   },
   {
    "name": "Toll keeper at a barrier",

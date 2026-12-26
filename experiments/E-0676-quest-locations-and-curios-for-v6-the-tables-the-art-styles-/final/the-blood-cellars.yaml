@@ -38,8 +38,8 @@ rooms:
   ground: Old cobblestones
   cover: indoors
   holds: [fight, curio]
-- name: Light shaft
-  concept: The bottom of a deep round brick shaft with ferns on its walls and an iron grate far above.
+- name: Barrel lift shaft
+  concept: The bottom of a square brick shaft, with a wine barrel hanging on a rope from a crane in the street far above.
   ground: Dry round paving stones
   cover: half covered
   holds: [fight, curio]
@@ -108,7 +108,7 @@ curios:
   - [Nature, "cuts them close to the root, so that they stay fresh", Work]
   - [Alchemy, picks them with tongs and seals them in jars, Work]
   holds: [material]
-  rooms: [Flooded cellar, Light shaft]
+  rooms: [Flooded cellar, Barrel lift shaft]
   after: Only the rotten crates are left, with pale little stumps on them.
 - name: Big wine barrel
   concept: A fat oak wine barrel lying on a wooden stand, with a brass tap and a row of empty jugs in front.
@@ -130,15 +130,15 @@ curios:
   rooms: [Coffin racks, Buried street]
   after: He sleeps on with a smile, and the ring is gone from his folded hands.
   classic: vampire asleep in a coffin
-- name: Blood doctor's cart
-  concept: A white cabinet on wheels with open doors, full of bandages, splints and brown medicine bottles.
+- name: Blood givers' table
+  concept: A soft chair beside a small table with a jug of red juice and a plate of biscuits, for people who have just given blood.
   kind: thing
   skills:
-  - [Doctor, cleans and bandages everyone's wounds, "Work, then all Rest"]
-  - [Alchemy, mixes a strengthening drink from the bottles for everyone, "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and makes them eat and drink", "Work, then all Rest"]
+  - [Cooking, butters the biscuits and pours juice for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blood kitchen, Coffin racks]
-  after: The shelves of the cabinet are empty except for a few empty bottles.
+  after: The jug and the plate are empty, and crumbs lie on the soft chair.
 - name: Pot of blood soup
   concept: A silver pot of blood-red soup on a small stove, with a stack of fine bowls ready for the vampires' dinner.
   kind: thing
@@ -155,7 +155,7 @@ curios:
   - [Animal Handling, lures them away with a trail of bacon, Work]
   - [Artistry, plays a flute until they all follow the tune away, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Cellar steps, Light shaft]
+  rooms: [Cellar steps, Barrel lift shaft]
   after: Only the gnawed cheese is left, without a single rat.
 - name: Alarm bell guard
   concept: A tired woman with a collar and bite marks on her neck, sitting beside an alarm bell with its rope in her hand.

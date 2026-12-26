@@ -360,18 +360,18 @@
    "classic": "notice board with wanted posters"
   },
   {
-   "name": "Leaning stack of bells",
-   "concept": "Five bronze church bells stacked on top of each other, leaning so far that they will crash down at the next step.",
+   "name": "Runaway printing press",
+   "concept": "A big iron printing press, clattering away by itself and flinging lead letters in all directions.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "winds the stack straight with ropes and ties it to iron stakes",
+     "jams an iron bar into its wheel",
      "Work"
     ],
     [
      "Athletics",
-     "pushes the stack straight and ropes the bells together",
+     "holds the wheel still and pushes an iron bar into it",
      "Work"
     ]
    ],
@@ -379,10 +379,11 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
+    "Poster printing shop",
     "Yard of taken bells",
     "Canal checkpoint"
    ],
-   "after": "The bells stand straight on top of each other, tied together with thick ropes."
+   "after": "The press stands still, with an iron bar stuck through its wheel."
   },
   {
    "name": "Frightened mayor",

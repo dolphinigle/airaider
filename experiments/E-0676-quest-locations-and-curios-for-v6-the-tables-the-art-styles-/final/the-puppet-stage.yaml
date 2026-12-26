@@ -84,15 +84,15 @@ curios:
   holds: [loot box]
   rooms: [Crowded backstage, Painted castle stage]
   after: "The three cups lie on their sides on the table, and the box is gone."
-- name: Back end of a horse
-  concept: "A tall woman with folded arms standing in the back half of a brown horse costume, whose front half has run away."
+- name: Actress in seven costumes
+  concept: A tall woman wearing a crown, a pirate's coat, one fairy wing and one dragon's claw, for she knows every part and is never called.
   kind: person
   skills:
-  - [Tailoring, "cuts her out of the costume, for its buttons are stuck", Work]
-  - [Negotiation, offers her a better part with better pay, Talk]
+  - [Leadership, "calls out her name at last, and gives her a part in the company", Talk]
+  - [Negotiation, "offers her the leading part, and real pay", Talk]
   holds: [recruit]
   rooms: [Flat wooden forest, Under the stage]
-  after: "She stands there in shirt and trousers with a wide grin, the empty horse costume at her feet."
+  after: She stands there in shirt and trousers and takes a deep bow with a wide smile, the bits of costume at her feet.
 - name: Puppet master
   concept: "A thin man with a waxed moustache and a purple tailcoat on a stool, a wooden puppet cross with threads of light in his hands."
   kind: person

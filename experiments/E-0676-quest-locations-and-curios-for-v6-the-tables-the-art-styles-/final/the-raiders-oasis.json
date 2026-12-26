@@ -95,8 +95,8 @@
    ]
   },
   {
-   "name": "Red rock cleft",
-   "concept": "A narrow winding cleft between smooth red rock walls, where the spring of the oasis runs out of the stone.",
+   "name": "Camel head spring",
+   "concept": "A red rock wall with a row of old stone camel heads, the spring of the oasis running from their mouths into a trough.",
    "ground": "Flat red rock",
    "cover": "outdoors",
    "holds": [
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Skull post dunes",
-    "Red rock cleft"
+    "Camel head spring"
    ],
    "after": "The cactus stands there with its arms up, and the box is gone."
   },
@@ -247,7 +247,7 @@
     "material"
    ],
    "rooms": [
-    "Red rock cleft",
+    "Camel head spring",
     "Skull post dunes"
    ],
    "after": "The rock is bare except for a few loose golden scales."
@@ -329,19 +329,19 @@
    "after": "The glasses are empty, the plate has only crumbs on it, and no steam comes from the pot."
   },
   {
-   "name": "Raiders' war drum",
-   "concept": "A war drum as high as a person's chest, painted with red horses, on a wooden stand with two big sticks.",
+   "name": "Lion skin on a stand",
+   "concept": "The shaggy skin of a desert lion on a wooden stand, its jaws wide open, for every camel and raider here fears lions.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "plays a battle song on it that makes everyone brave",
+     "Tailoring",
+     "sews it into a lion costume that frightens the raiders and their camels",
      "Work"
     ],
     [
-     "Melee",
-     "beats it so hard that everyone burns to fight",
-     "Attack"
+     "Artistry",
+     "slips into it and practises the roar and walk of a real lion",
+     "Work"
     ]
    ],
    "holds": [
@@ -351,35 +351,36 @@
     "Loot hill",
     "Striped tents"
    ],
-   "after": "The skin of the drum has burst, and the two sticks lie broken in front of it."
+   "after": "The wooden stand is bare."
   },
   {
-   "name": "Whirling sand",
-   "concept": "A roaring whirlwind of sand and stones, twice as high as a person, with two angry eyes in it.",
+   "name": "Angry stone sun",
+   "concept": "A stolen stone sun with an angry face on a thick foot, so hot that it burns everyone who passes.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "stops the wind with a counter spell",
+     "cools the hot stone down with a spell",
      "Attack"
     ],
     [
      "Spirit",
-     "drives the angry spirit out of the sand",
-     "Attack"
+     "begs the sun spirit's pardon for the thieves, until its anger goes out",
+     "Work"
     ]
    ],
    "holds": [
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Skull post dunes",
-    "Mud hut lane"
+    "Loot hill",
+    "Mud hut lane",
+    "Skull post dunes"
    ],
-   "after": "Only a quiet, pointed heap of sand and stones is left."
+   "after": "The stone sun is grey and cool, and its face has closed its eyes."
   },
   {
-   "name": "Sleeping guard",
+   "name": "Guard asleep against gong",
    "concept": "A wolfkin woman in raider's clothes, asleep on a stool with her back against a big bronze gong in a wooden frame.",
    "kind": "person",
    "skills": [
@@ -425,24 +426,24 @@
    ],
    "rooms": [
     "Clay oven kitchen",
-    "Red rock cleft"
+    "Camel head spring"
    ],
    "after": "The clay jar stands upright with a flat stone on top, the tip of a black sting sticking out under it."
   },
   {
-   "name": "Thorn fence",
-   "concept": "A high, thick fence of dry thorn branches, piled up right across the way.",
-   "kind": "thing",
+   "name": "Gate with a cobra bolt",
+   "concept": "A wooden gate between two palm trunks, held shut by a live cobra that is wound through both its handles and hisses.",
+   "kind": "animal",
    "skills": [
     [
-     "Melee",
-     "hacks a way through with a long blade",
-     "Attack"
+     "Animal Handling",
+     "lifts the cobra out behind its head and puts it into a basket",
+     "Work"
     ],
     [
-     "Ranged",
-     "burns a gap into it with a fire arrow",
-     "Attack"
+     "Artistry",
+     "plays the flute until the cobra dances out of the handles into a basket",
+     "Work"
     ]
    ],
    "holds": [
@@ -451,9 +452,9 @@
    "rooms": [
     "Mud hut lane",
     "Palm grove",
-    "Red rock cleft"
+    "Camel head spring"
    ],
-   "after": "There is a wide gap in the middle of the fence, big enough to walk through."
+   "after": "The gate stands wide open, and the cobra sits in a basket beside it, swaying gently."
   }
  ]
 }

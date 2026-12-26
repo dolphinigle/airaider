@@ -281,18 +281,18 @@
    "classic": "rum barrels"
   },
   {
-   "name": "Yellow songbird",
-   "concept": "A yellow songbird in a silver cage shaped like a little ship, on a tall stand, refusing to sing for the wrong people.",
-   "kind": "animal",
+   "name": "Cake with a golden couple",
+   "concept": "A tall white wedding cake on a table, with two little dancers of pure gold on its top.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "holds out a finger until it hops on",
+     "Cooking",
+     "sets two fried prawns in cream in their place",
      "Work"
     ],
     [
-     "Artistry",
-     "whistles its favourite tune, and it flies out onto the merc's shoulder",
+     "Roguery",
+     "swaps them for two fried prawns in one quick move",
      "Work"
     ]
    ],
@@ -300,11 +300,10 @@
     "valuable item"
    ],
    "rooms": [
-    "Map maker's shop",
-    "Lighthouse ship"
+    "Wedding boat",
+    "Map maker's shop"
    ],
-   "after": "The little door of the silver cage stands open, and there is only a yellow feather inside.",
-   "classic": "caged songbird"
+   "after": "Two pink prawns dance on top of the cake in their place."
   },
   {
    "name": "Cook with prawns",
@@ -327,7 +326,8 @@
    ],
    "rooms": [
     "Wedding boat",
-    "Smoky fish raft"
+    "Smoky fish raft",
+    "Lighthouse ship"
    ],
    "after": "She stands behind the empty pan with her hands on her hips, looking very pleased."
   },

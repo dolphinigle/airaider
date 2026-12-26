@@ -37,8 +37,8 @@ rooms:
   ground: Greasy stone tiles
   cover: indoors
   holds: [fight, curio]
-- name: Outlaws' bunk hall
-  concept: A long stone hall with crooked bunks stacked four high, patched blankets, playing cards and boots everywhere along the walls.
+- name: Hall of stolen beds
+  concept: A long stone hall with a row of stolen beds, no two alike, from a golden four-poster to a bathtub full of pillows.
   ground: Bare worn boards
   cover: indoors
   holds: [fight, curio]
@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Clay savings pig
-  concept: A fat pink clay pig, as big as a real one, with a slot in its back and gold coins sticking out of it.
+- name: Boss's share of gold
+  concept: A round table with ten single gold coins for the outlaws, and a huge heap of gold for the boss under an iron cage.
   kind: thing
   skills:
-  - [Melee, smashes it with one blow, Attack]
-  - [Mining, cracks it open with a small pickaxe, Work]
+  - [Melee, smashes the cage open with one blow, Attack]
+  - [Mining, levers the cage off the table with a pickaxe, Work]
   holds: [gold]
-  rooms: ["Outlaws' bunk hall", Fort kitchen]
-  after: Only the four feet and a heap of pink pieces are left.
+  rooms: [Hall of stolen beds, Fort kitchen]
+  after: The iron cage lies bent beside the table, and the table is bare.
 - name: Box in a vice
   concept: A small iron box clamped in a big iron vice on a workbench, with broken chisels and saws all around it.
   kind: thing
@@ -119,15 +119,15 @@ curios:
   rooms: [Road below the crag, Wagon yard]
   after: The wagon lies on its side, empty, with a few squashed apples in front of it.
   classic: overturned wagon
-- name: Outlaw at chess
-  concept: An old outlaw with a long grey beard, sitting at a small table with a chess set of real gold and silver.
+- name: Outlaw with a golden lute
+  concept: An old outlaw with a long grey beard, plucking a golden lute so badly that he has stuffed wool into his own ears.
   kind: person
   skills:
-  - [Lore, beats him with a famous old opening, Work]
-  - [Roguery, moves two pieces whenever he blinks, Work]
+  - [Artistry, "plays it once as it should sound, and he gives it away in tears", Work]
+  - [Negotiation, persuades him that two wooden spoons would suit him far better, Talk]
   holds: [valuable item]
-  rooms: ["Outlaws' bunk hall", Log wall top]
-  after: He sits at the empty table with both hands in his hair and stares at the place where the board was.
+  rooms: [Hall of stolen beds, Log wall top]
+  after: He beats time with two wooden spoons and grins, and the lute is gone.
 - name: Bread oven
   concept: A round clay oven on a stone base, with a fire below and six golden loaves in its open mouth.
   kind: thing
@@ -174,12 +174,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Training yard, Wheel shed]
   after: It stands calmly at its post with a soft cloth over its eyes.
-- name: Barred log gate
-  concept: A double gate of whole logs between two thick posts, closed with a beam as heavy as a tree.
+- name: Stolen town gate
+  concept: A fine white town gate with a golden lion on it, stolen and set up between two rough logs, its big lock shut.
   kind: thing
   skills:
-  - [Athletics, lifts the beam out with one mighty heave, Work]
-  - [Magic, makes the beam float out of its hooks, Attack]
+  - [Roguery, picks the big lock with a bent nail, Work]
+  - [Smithing, files a key for the big lock out of an old iron spoon, Work]
   holds: ["danger: the quest ends"]
   rooms: [Road below the crag, Patched gatehouse, Old dungeon]
-  after: Both halves of the gate stand wide open, and the beam lies on the ground.
+  after: Both wings of the white gate stand wide open between the two rough logs.

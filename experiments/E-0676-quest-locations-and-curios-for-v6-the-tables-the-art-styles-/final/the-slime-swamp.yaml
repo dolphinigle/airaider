@@ -64,15 +64,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Frogs on a chest
-  concept: An old open chest full of gold coins, with a heap of fat green frogs sitting on top of them.
-  kind: animal
+- name: Rich merchant's hat
+  concept: A tall silk hat stuck in a mound of deep mud, full of the gold that a merchant hid in it before he ran.
+  kind: thing
   skills:
-  - [Animal Handling, lures the frogs away with a jar of flies, Work]
-  - [Artistry, plays a hopping tune on a pipe until they all hop after it, Work]
+  - [Mining, digs the mud away with a shovel until the hat comes out, Work]
+  - [Survival, lays branches over the mud and fetches the hat, Work]
   holds: [gold]
   rooms: [Sunken wagon road, Fallen tree bridge]
-  after: The chest stands open and empty, without a single frog or coin.
+  after: Only the mound of mud is left, with a round hole where the hat was.
 - name: Slime under a box
   concept: A small pink slime with big eyes, carrying a locked iron box on its back like a snail's shell.
   kind: animal
@@ -112,15 +112,15 @@ curios:
   rooms: ["Frog hunters' hut", "Herb woman's hut"]
   after: The jar stands open and empty, with a few green drops running down its glass.
   classic: jar of slime
-- name: Boat full of cranberries
-  concept: A flat wooden boat pulled up on land, filled to the edge with bright red cranberries.
+- name: Boxes of snails
+  concept: A stack of flat wooden boxes full of fat brown snails, which are very slowly moving out.
   kind: thing
   skills:
-  - [Nature, picks out the bad berries and fills the good ones into baskets, Work]
-  - [Tailoring, sews sacks out of old blankets and fills them, Work]
+  - [Cooking, "picks out the fat ones, for which fine cooks pay well", Work]
+  - [Nature, lures them all into a sack with fresh green leaves, Work]
   holds: [goods]
   rooms: ["Frog hunters' hut", Fallen tree bridge]
-  after: The boat is empty except for a few squashed berries.
+  after: The flat boxes are empty, with shiny trails all over them.
 - name: King from the bog
   concept: A long-dead king, brown and dry as leather, sitting upright on a block of peat with a thick golden ring around his neck.
   kind: thing
@@ -130,15 +130,15 @@ curios:
   holds: [valuable item]
   rooms: [Slime-filled stumps, Slow slime fall]
   after: He sits on his block of peat as before, with a bare neck.
-- name: Friendly herb woman
-  concept: A friendly elf woman in a cloak of reeds, stirring a pot of green healing soup over a small fire.
-  kind: person
+- name: Armchair full of herbs
+  concept: A deep wicker armchair stuffed with fresh healing herbs, with a footstool in front of it and a blanket over its back.
+  kind: thing
   skills:
-  - [Negotiation, trades a bag of salt for soup and bandages for everyone, Talk]
-  - [Lore, "knows the old names of all her herbs, and she gladly shares her soup", Talk]
+  - [Nature, stuffs in fresh leaves and lets everyone sit in it for a while, "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds in the chair, one after the other", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Herb woman's hut", "Frog hunters' hut"]
-  after: She smiles beside her empty pot, with a stack of used bowls in front of her.
+  after: The herbs in the chair are pressed flat, and the blanket lies on the footstool.
 - name: Rack of stilts
   concept: A wooden rack with a row of long stilts with leather straps, as the swamp people use them.
   kind: thing

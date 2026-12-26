@@ -44,9 +44,9 @@
    ]
   },
   {
-   "name": "Frozen waterfall turn",
-   "concept": "A bend of the stair below a frozen waterfall, which hangs over the rock like a giant blue curtain.",
-   "ground": "Rough grey ice",
+   "name": "Avalanche turn",
+   "concept": "A bend of the stair buried under an avalanche, with broken pines and the golden roof of a guardhouse sticking out of the snow.",
+   "ground": "Hard packed snow",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -74,9 +74,9 @@
    ]
   },
   {
-   "name": "Basket lift ledge",
-   "concept": "A cliff edge with a big wooden crane, a treadwheel and baskets on ropes going down into the mist.",
-   "ground": "Snowy wooden planks",
+   "name": "Stonemasons' ledge",
+   "concept": "A wide ledge where the stair is mended, with new steps stacked up like loaves of bread and a half-carved stone dragon.",
+   "ground": "Flat snowy rock",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -177,18 +177,18 @@
    "after": "He lies strapped to his own sledge like a piece of luggage, his wrists tied on top of the blankets, and growls."
   },
   {
-   "name": "Pay bucket in ice",
-   "concept": "A block of clear ice as high as a person's chest, with the guards' pay bucket full of gold coins frozen inside it.",
+   "name": "Golden milestone",
+   "concept": "A red milestone as high as a person's chest, for the thousandth step, with a thick dragon's head of pure gold on it.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "finds the crack in the ice and splits it with a pickaxe",
+     "levers the golden head off with a pickaxe",
      "Work"
     ],
     [
      "Magic",
-     "cuts it in two with a thin hot beam",
+     "loosens the golden head with a thin hot beam",
      "Attack"
     ]
    ],
@@ -196,10 +196,10 @@
     "gold"
    ],
    "rooms": [
-    "Frozen waterfall turn",
-    "Basket lift ledge"
+    "Avalanche turn",
+    "Stonemasons' ledge"
    ],
-   "after": "The block of ice is split in two, with an empty bucket-shaped hole in the middle."
+   "after": "The milestone has only a pale, round mark where the gold was."
   },
   {
    "name": "Loaded carrying frame",
@@ -247,7 +247,7 @@
    ],
    "rooms": [
     "Broken stairs",
-    "Frozen waterfall turn"
+    "Avalanche turn"
    ],
    "after": "Only short silver stalks stick out of the snow on the boulder."
   },
@@ -277,18 +277,18 @@
    "after": "The rack is bare, except for one single left glove."
   },
   {
-   "name": "Yak with golden bell",
-   "concept": "A shaggy brown yak chewing hay beside a wooden trough, a big golden bell on a red collar around its neck.",
-   "kind": "animal",
+   "name": "Parcel with a golden vase",
+   "concept": "A parcel as high as a person, wrapped in red cloth with a hundred knots, a golden vase looking out at its top.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "scratches it under the collar until it lifts its chin",
+     "Tailoring",
+     "loosens only the top knots and lifts the vase out",
      "Work"
     ],
     [
-     "Smithing",
-     "holds the clapper still and opens the buckle with small pliers",
+     "Roguery",
+     "slips the vase out at the top without touching one knot",
      "Work"
     ]
    ],
@@ -299,7 +299,7 @@
     "Porters' ledge",
     "Foot of the stairs"
    ],
-   "after": "The yak chews on, with a bare ring of flattened fur where the collar was."
+   "after": "The red parcel has sunk in, still tied with its hundred knots."
   },
   {
    "name": "Campfire in a shield",
@@ -373,7 +373,7 @@
    ],
    "rooms": [
     "Spiral stair shaft",
-    "Basket lift ledge"
+    "Stonemasons' ledge"
    ],
    "after": "The barrels stand upright side by side, and not one of them can roll any more."
   },
@@ -404,29 +404,30 @@
    "classic": "alarm gong"
   },
   {
-   "name": "Stair champion",
-   "concept": "A dragonkin woman with bare, muscular arms and a wooden practice sword, who lets nobody by without a duel.",
+   "name": "Porter with a ladder",
+   "concept": "A strong dragonkin woman with a very long ladder on her shoulder, who turns round at every sound and sweeps everybody off their feet.",
    "kind": "person",
    "skills": [
     [
-     "Melee",
-     "beats her in a short, fair duel",
-     "Attack"
+     "Athletics",
+     "ducks, catches the end of the ladder and stands it upright with her",
+     "Work"
     ],
     [
-     "Athletics",
-     "races her to the next turn and back, and wins",
-     "Work"
+     "Leadership",
+     "tells her in one clear order to stand still and put it upright",
+     "Talk"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
+    "Porters' ledge",
     "Banner landing",
     "Spiral stair shaft"
    ],
-   "after": "She sits on the ground out of breath, grinning, and holds up her thumb, the wooden sword across her knees."
+   "after": "She stands still with a sheepish smile, the ladder upright beside her."
   },
   {
    "name": "Guard at red door",

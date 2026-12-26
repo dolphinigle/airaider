@@ -165,14 +165,14 @@ curios:
   rooms: [Muddy village road, Slimy duck pond, Burst graves]
   after: "The gate stands straight and still, its hinges shining with oil."
 - name: Zombie in the well
-  concept: "An old stone well with green fumes, a dripping zombie climbing out of it and grabbing for the nearest leg."
+  concept: "An old stone well covered in green slime, a dripping zombie climbing out of it and grabbing for the nearest leg."
   kind: person
   skills:
   - [Melee, knocks him back down with one blow, Attack]
   - [Spirit, "gives him peace with a holy light, and he sinks back down", Attack]
   holds: ["danger: one injury"]
   rooms: [Slimy duck pond, Rotten water mill]
-  after: "The well is quiet, with only two muddy hand prints on its edge."
+  after: "The well is quiet, with only two muddy hand prints on its slimy edge."
   classic: foul well
 - name: Wagon on its side
   concept: "A big farm wagon lying on its side right across the way, with barrels, chairs and a stove spilled out of it."
@@ -182,5 +182,5 @@ curios:
   - [Magic, sets it back on its wheels with a spell, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Muddy village road, Slimy duck pond, Rotten water mill]
-  after: "The wagon stands on its wheels again, turned to the side, with a free path beside it."
+  after: "The wagon stands loaded on its wheels again, turned to the side, with a free path beside it."
   classic: overturned wagon

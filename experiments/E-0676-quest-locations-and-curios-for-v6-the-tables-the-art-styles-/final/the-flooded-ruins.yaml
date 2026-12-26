@@ -18,8 +18,8 @@ rooms:
   cover: half covered
   holds: [fight, curio]
   classic: flooded hall
-- name: Three leaning towers
-  concept: Three round towers leaning against each other, with red and orange jelly bulging from their windows.
+- name: Jelly bell tower
+  concept: The top of a church tower looking out of the green slime, its bell hanging inside a ball of yellow jelly.
   ground: Flat fallen stones
   cover: outdoors
   holds: [fight, curio]
@@ -83,15 +83,15 @@ curios:
   rooms: [Green window corridor, Sunken theatre]
   after: The block stands on the plate, the bars are down and the little shrine is empty.
   classic: stone block to push
-- name: Archer on a column
-  concept: A catfolk woman with a bow on her back, crouching on top of a broken column because she hates wet feet.
+- name: Archer in two buckets
+  concept: A catfolk woman with a bow on her back, standing with each foot in a wooden bucket, because she hates wet feet.
   kind: person
   skills:
-  - [Crafting, "builds her a ladder, so that she can climb down", Work]
-  - [Leadership, "promises her dry roads, and she takes heart and jumps", Talk]
+  - [Tailoring, sews her a pair of high boots out of waxed leather, Work]
+  - [Leadership, "hands her a pair of the company's high boots and promises her dry roads", Talk]
   holds: [recruit]
   rooms: [Jelly-capped columns, Dripping aqueduct]
-  after: She stands in front of the column, dry and smiling, her bow on her back and a travel bag in her hand.
+  after: She stands beside the two empty buckets in high new boots, beaming, a travel bag in her hand.
 - name: Temple looter
   concept: A sly elf man hammering together a diving barrel with a round glass window, stolen temple silver at his feet.
   kind: person
@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Camp on the roof, Drowned city gate]
   after: The handcart is empty except for one squashed green cube.
-- name: Jelly lady with sword
-  concept: A beautiful lady of clear green jelly in a white gown, rising from a stone basin and holding up a shining sword.
-  kind: person
+- name: Jelly drinking wine
+  concept: A clear green jelly as high as a person's chest, drinking from a golden goblet, the red wine swirling around in its belly.
+  kind: animal
   skills:
-  - [Lore, "answers her riddle, as the heroes in the old tales did", Talk]
-  - [Melee, shows her such fine swordplay that she gives the sword away, Work]
+  - [Cooking, "mixes it a better drink in a clay mug, and it swaps", Work]
+  - [Artistry, sings a drinking song and swaps cups with it in the last verse, Work]
   holds: [valuable item]
   rooms: [Flooded temple hall, Sunken stone god]
-  after: She stands in her basin and bows her head with a smile, her hands empty.
+  after: The jelly drinks happily from a clay mug.
 - name: Healing snake
   concept: A white temple snake wound around a marble bowl of clear, softly glowing healing water on a short pillar.
   kind: animal
@@ -154,7 +154,7 @@ curios:
   - [Smithing, joins the blocks with hot iron clamps, Work]
   - [Mining, "drives iron clamps into the blocks, as in a mine", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Drowned city gate, Three leaning towers]
+  rooms: [Drowned city gate, Jelly bell tower]
   after: Thick iron clamps hold all the blocks together, and the arch stands firm.
 - name: Jelly double
   concept: A soldier made of clear blue jelly, who copies every move of the squad to use it in the next fight.
@@ -172,7 +172,7 @@ curios:
   - [Melee, chops both jelly arms off, Attack]
   - [Ranged, shoots both jelly arms to pieces, Attack]
   holds: ["danger: one injury"]
-  rooms: [Three leaning towers, Sunken stone god]
+  rooms: [Jelly bell tower, Sunken stone god]
   after: The marble hero stands there without arms, bits of red jelly around his feet.
 - name: Giant jelly cube
   concept: A clear green cube of jelly, twice as high as a person, filling the way between two columns, an old helmet floating in it.
@@ -181,6 +181,6 @@ curios:
   - [Cooking, cuts it into slices like a pudding, Work]
   - [Nature, calls an icy wind until it freezes and breaks apart, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Jelly-capped columns, Green window corridor, Three leaning towers]
+  rooms: [Jelly-capped columns, Green window corridor, Jelly bell tower]
   after: The cube lies in pieces at the foot of both columns, with a clear path between them.
   classic: jelly cube that fills the way

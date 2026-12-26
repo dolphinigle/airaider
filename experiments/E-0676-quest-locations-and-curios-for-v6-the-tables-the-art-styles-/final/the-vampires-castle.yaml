@@ -8,7 +8,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Castle drawbridge
-  concept: A black castle gate shaped like an open mouth with fangs, behind a deep gorge with its drawbridge down.
+  concept: A castle gate shaped like a tall black coffin, behind a deep gorge with its drawbridge down.
   ground: A broad stone landing
   cover: outdoors
   holds: [fight, curio]
@@ -23,17 +23,17 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Castle kitchen
-  concept: A big vaulted kitchen with rows of copper pans, three cold ovens and a chopping table as long as a ship.
+  concept: A big vaulted kitchen with cold ovens thick with cobwebs, and hundreds of polished crystal glasses hanging upside down from its beams.
   ground: Worn yellow tiles
   cover: indoors
   holds: [fight, curio]
 - name: Spiral stair tower
-  concept: The bottom of a round tower with a wide stone stair winding up its wall, candles on every step.
+  concept: The bottom of a round tower with a wide stone stair winding up its wall, dark portraits of the Count's family climbing beside it.
   ground: Round stone floor
   cover: indoors
   holds: [fight, curio]
 - name: Bat tower
-  concept: A high round tower room full of wooden perches and beams for hundreds of bats, with open arches to the wind.
+  concept: A high round tower room where hundreds of tiny black coffins hang from the beams, one for every bat.
   ground: Whitewashed boards
   cover: half covered
   holds: [fight, curio]
@@ -112,15 +112,15 @@ curios:
   rooms: [Fireside drawing room, Organ room]
   after: The fine clothes lie flat and empty in the armchair, with the stake on top of them.
   classic: vampire dust
-- name: Full larder
-  concept: A tall open larder cupboard full of hams, cheeses, jars and loaves for the living servants.
+- name: Barrel of beetroots
+  concept: An open barrel full of dark red beetroots, which the cook serves the Count on days without blood.
   kind: thing
   skills:
-  - [Cooking, packs up what is fresh and leaves what is not, Work]
-  - [Survival, picks out what will keep on a long road, Work]
+  - [Cooking, "taps them all and takes the firm, sweet ones", Work]
+  - [Survival, "cuts off the leaves and packs them in sand, so that they keep for months", Work]
   holds: [goods]
   rooms: [Castle kitchen, Castle guard room]
-  after: The larder is empty, with one green old cheese left at the bottom.
+  after: The barrel is empty, its inside stained dark red.
 - name: Vain painted countess
   concept: A living portrait on an easel, a vampire countess who admires herself, with a real pearl necklace hanging out of the frame.
   kind: person
@@ -155,7 +155,7 @@ curios:
   - [Ranged, throws a stone that sticks fast in its mouth, Attack]
   - [Mining, hammers a stone into its mouth from the side, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Castle drawbridge, Spiral stair tower]
+  rooms: [Castle drawbridge, Spiral stair tower, Cliff road]
   after: A big stone is stuck in its mouth, and no dart can come out.
 - name: Bat with a letter
   concept: A bat as big as a goose on a wooden perch, a sealed letter tied to its leg, ready to fly for help.
@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Spiral stair tower, Bat tower]
   after: The blade hangs still at one side, tied to the frame with thick rope.
-- name: Lowered portcullis
-  concept: A heavy iron portcullis with sharp points, closed between two short towers of black stone.
+- name: Fence of organ pipes
+  concept: A row of tall silver organ pipes standing close together across the way like a fence, a little keyboard in front of them.
   kind: thing
   skills:
-  - [Athletics, lifts it up and wedges it with a stone, Work]
-  - [Magic, lifts it with a spell until it locks, Attack]
+  - [Artistry, "plays the right tune on the keyboard, and the two middle pipes spring out", Work]
+  - [Crafting, unscrews the two middle pipes and lifts them out, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Cliff road, Castle drawbridge, Black courtyard]
-  after: The portcullis is all the way up, and the way between the two towers is open.
+  rooms: [Organ room, Red carpet corridor, Castle drawbridge]
+  after: The two middle pipes lie on the ground, and there is a gap wide enough to walk through.

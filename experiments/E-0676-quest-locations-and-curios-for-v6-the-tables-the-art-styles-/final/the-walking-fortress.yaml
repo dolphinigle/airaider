@@ -38,8 +38,8 @@ rooms:
   ground: Thick wooden planks
   cover: indoors
   holds: [fight, curio]
-- name: Glowing rune corridor
-  concept: A low, narrow corridor whose walls are carved all over with lines of glowing blue runes.
+- name: Stone vein corridor
+  concept: A low, narrow corridor with stone pipes as thick as barrels along its walls, red light pulsing through them like blood.
   ground: Smooth black stone
   cover: indoors
   holds: [fight, curio]
@@ -108,7 +108,7 @@ curios:
   - [Mining, breaks the teeth off along the cracks, Work]
   - [Magic, makes it ring until it falls into clean pieces, Attack]
   holds: [material]
-  rooms: [Stone knee joint, Glowing rune corridor]
+  rooms: [Stone knee joint, Stone vein corridor]
   after: The short iron axle stands there without a wheel.
 - name: Rocking butter churn
   concept: A big butter churn swinging in a wooden frame, worked by the steps of the fortress and full of fresh yellow butter.
@@ -126,7 +126,7 @@ curios:
   - [Roguery, reaches between the turning rings at the right moment, Work]
   - [Smithing, unscrews the rings one by one and puts them back, Work]
   holds: [valuable item]
-  rooms: [Tied-down dining room, Glowing rune corridor]
+  rooms: [Tied-down dining room, Stone vein corridor]
   after: The three brass rings turn on their stand with nothing in the middle.
 - name: Urn of ginger tea
   concept: A steaming copper urn with a tap, cups on hooks around it and a basket of ginger roots, for everybody who feels seasick.

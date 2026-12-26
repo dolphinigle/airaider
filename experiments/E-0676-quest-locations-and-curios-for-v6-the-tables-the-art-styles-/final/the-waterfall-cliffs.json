@@ -179,19 +179,19 @@
    "after": "The wheel stands free in its frame, with nothing between its spokes."
   },
   {
-   "name": "Half-deaf hermit",
-   "concept": "A strong, bearded wolfkin man shouting a cheerful welcome through his hands, for years beside the waterfalls have made him half deaf.",
+   "name": "Nervous barrel rider",
+   "concept": "A strong, bearded wolfkin man, sitting on the padded barrel in which he wants to ride down a waterfall, and biting his nails.",
    "kind": "person",
    "skills": [
     [
-     "Doctor",
-     "washes his ears out with warm oil, and he can hear again",
-     "Work"
+     "Leadership",
+     "tells him that the company is dangerous enough for anybody",
+     "Talk"
     ],
     [
-     "Leadership",
-     "waves him along with big, clear signs, and he understands",
-     "Work"
+     "Negotiation",
+     "offers him good pay for being brave on dry land",
+     "Talk"
     ]
    ],
    "holds": [
@@ -202,7 +202,7 @@
     "Cliff of many waterfalls",
     "Green moss tunnel"
    ],
-   "after": "He stands there beaming with a travel bag on his back and both thumbs up."
+   "after": "He stands there with a huge grin, a travel bag on his back and one foot on the barrel."
   },
   {
    "name": "Rival with a flag",
@@ -216,7 +216,7 @@
     ],
     [
      "Artistry",
-     "offers to paint her as a heroine, and ties her up while she poses",
+     "sings a song in praise of her, and ties her up while she bows to all sides",
      "Work"
     ]
    ],
@@ -306,18 +306,18 @@
    "after": "She sits there humming and pulls a plain wooden comb through her smooth hair."
   },
   {
-   "name": "Stone of healing moss",
-   "concept": "A round stone as high as a person's waist, under a thick cushion of silver-green moss, which stops bleeding and cools every wound.",
+   "name": "Back-rubbing water wheel",
+   "concept": "A small wooden water wheel with soft sponges tied to its paddles, turning in a trough and scrubbing tired backs.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "presses the cool moss onto everyone's wounds and bandages it",
+     "washes everyone's backs and wounds and bandages them",
      "Work, then all Rest"
     ],
     [
-     "Nature",
-     "knows this moss and ties it onto everyone's wounds with long grass",
+     "Crafting",
+     "sets the wheel to turn slowly and lets everyone lean against it",
      "Work, then all Rest"
     ]
    ],
@@ -328,7 +328,7 @@
     "Row of water wheels",
     "Cliff of many waterfalls"
    ],
-   "after": "The stone is bare and grey, with only a few green threads left on it."
+   "after": "The small wheel stands still, its sponges dripping."
   },
   {
    "name": "Bamboo water cannon",
@@ -406,19 +406,19 @@
    "after": "She holds up the red kite with a big white sun painted on it, and smiles."
   },
   {
-   "name": "Horse of white foam",
-   "concept": "A wild horse made of foaming white water, rearing up and striking out with its hooves.",
+   "name": "Giant blue dragonfly",
+   "concept": "A blue dragonfly as long as a person on a wet rock, its wings whirring and its sharp jaws snapping.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "strokes its wet neck and talks to it softly",
-     "Work"
+     "moves so slowly that it takes everyone for branches",
+     "Walk"
     ],
     [
-     "Magic",
-     "calms the water it is made of with a spell",
-     "Attack"
+     "Nature",
+     "calls a short shower, for a dragonfly sits still in the rain",
+     "Work"
     ]
    ],
    "holds": [
@@ -428,7 +428,7 @@
     "Upward waterfall",
     "Row of water wheels"
    ],
-   "after": "It stands still on all four legs, made of clear, smooth blue water."
+   "after": "It sits quite still on its rock, its four clear wings spread out flat."
   },
   {
    "name": "Fallen jungle tree",

@@ -81,7 +81,7 @@ curios:
   holds: [loot box]
   rooms: [Iceberg harbour, Walkway between icebergs]
   after: The cod lies on the sledge with its mouth wide open and empty.
-- name: Stranded sailor
+- name: Sailor with white flag
   concept: A catfolk woman in a sailor's striped shirt, sitting on her upturned rowing boat and holding up an oar with a white flag.
   kind: person
   skills:
@@ -130,15 +130,15 @@ curios:
   holds: [valuable item]
   rooms: [Iceberg tunnel, Lookout iceberg]
   after: The block of ice has only a deep narrow hole in it.
-- name: Heap of sledge dogs
-  concept: Five fluffy sledge dogs lying asleep on top of one another in one big warm heap.
-  kind: animal
+- name: Sleeping bag for ten
+  concept: A sleeping bag of thick white fur, wide enough for ten people, its opening held up by an oar.
+  kind: thing
   skills:
-  - [Animal Handling, "gets the dogs to make room, and everyone sleeps warmly between them", Work]
-  - [Survival, "beds everyone down among the dogs, as hunters do in a storm", Work]
+  - [Survival, "gets everyone in, close together, as hunters do in a storm", "Work, then all Rest"]
+  - [Doctor, "rubs everyone's frozen toes warm and puts them all to bed", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Whale rib hall, "Seal hunters' camp"]
-  after: They lie there in their heap, tongues out and tails wagging.
+  after: The big sleeping bag lies there rumpled, the oar beside it.
 - name: Torn whale net
   concept: A net of rope as thick as an arm, hung over a driftwood rack, with three big holes in it.
   kind: thing

@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Mirror hall",
-   "concept": "A long narrow hall with tall golden mirrors on its walls, and crystal lamps repeated in them without end.",
+   "name": "Hall of music boxes",
+   "concept": "A long narrow hall with a row of open music boxes as big as wardrobes, a pair of porcelain dancers standing in each.",
    "ground": "Shining light parquet",
    "cover": "indoors",
    "holds": [
@@ -300,7 +300,7 @@
    ],
    "rooms": [
     "Little concert hall",
-    "Mirror hall"
+    "Hall of music boxes"
    ],
    "after": "The three chairs are empty, and the blue light is gone.",
    "classic": "musical instruments"
@@ -375,7 +375,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Mirror hall",
+    "Hall of music boxes",
     "Red palace stairs"
    ],
    "after": "The top of the cake is cut off flat, and there is no fuse and no spark on it."
@@ -400,7 +400,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Mirror hall",
+    "Hall of music boxes",
     "White flower terrace"
    ],
    "after": "She smiles contentedly, both hands on her open black fan."

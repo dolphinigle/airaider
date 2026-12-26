@@ -153,18 +153,18 @@
    "after": "She writes on with a content smile, and the hand behind her back is empty."
   },
   {
-   "name": "Tank of blind fish",
-   "concept": "A tall glass tank of dark water full of pale, blind fish, with a small locked box on its bottom.",
+   "name": "Armchair full of needles",
+   "concept": "A black velvet armchair with hundreds of thin steel needles standing up from its seat, a small locked box in the middle of them.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "lures the biting fish to one side with crumbs and grabs the box",
+     "Tailoring",
+     "pulls the needles out one by one, as if out of a pincushion",
      "Work"
     ],
     [
-     "Survival",
-     "fishes the box out with a hook and line",
+     "Smithing",
+     "snips the needles off with pliers",
      "Work"
     ]
    ],
@@ -175,11 +175,11 @@
     "Black velvet salon",
     "Poison shop"
    ],
-   "after": "The pale fish swim over an empty spot on the bottom of the tank."
+   "after": "The seat of the armchair is smooth and soft, and the box is gone."
   },
   {
    "name": "Dark elf with sunhat",
-   "concept": "A dark elf woman on a packed suitcase, in a huge straw hat, dreaming over a little picture of the sun.",
+   "concept": "A dark elf woman in a deck chair, in a huge straw hat, dreaming over a little picture of the sun.",
    "kind": "person",
    "skills": [
     [
@@ -200,7 +200,7 @@
     "Road of purple lamps",
     "Street of silver doors"
    ],
-   "after": "She sits on the suitcase beaming, her hat pushed back and the little picture pressed to her heart."
+   "after": "She sits up in the deck chair beaming, her hat pushed back and the little picture pressed to her heart."
   },
   {
    "name": "Dark elf painting nails",

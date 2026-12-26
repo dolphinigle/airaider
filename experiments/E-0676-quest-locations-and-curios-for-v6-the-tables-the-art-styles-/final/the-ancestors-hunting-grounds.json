@@ -4,8 +4,8 @@
  "land": "Otherworld",
  "rooms": [
   {
-   "name": "Tusk gate",
-   "concept": "Two giant tusks crossed over a path like a gate, the full moon hanging between their points in a night sky.",
+   "name": "Painted hide gate",
+   "concept": "A giant buffalo hide stretched between two poles under a night sky, painted with white hunters, the path leading through a slit in it.",
    "ground": "Flattened golden grass",
    "cover": "outdoors",
    "holds": [
@@ -54,9 +54,9 @@
    ]
   },
   {
-   "name": "Spear meadow",
-   "concept": "A meadow with hundreds of old spears stuck upright in the ground, white flowers winding up their shafts.",
-   "ground": "Low flowery grass",
+   "name": "Sleeping buffalo hills",
+   "concept": "Low round hills shaped like sleeping buffalo, with shaggy brown grass for fur and pale rocks for horns.",
+   "ground": "Low brown grass",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -146,7 +146,7 @@
    ],
    "rooms": [
     "Horn tree",
-    "Tusk gate"
+    "Painted hide gate"
    ],
    "after": "The wide horns of the skull are plain grey horn."
   },
@@ -170,7 +170,7 @@
     "loot box"
    ],
    "rooms": [
-    "Spear meadow",
+    "Sleeping buffalo hills",
     "Golden grass plain"
    ],
    "after": "The log has a dozen little holes in it, and the box is gone."
@@ -202,7 +202,7 @@
   },
   {
    "name": "Elegant big-game hunter",
-   "concept": "An elf lady in a white hunting coat and a feathered hat, sitting on a saddle on a wooden stand, admiring two glowing antlers.",
+   "concept": "An elf lady in a white hunting coat and a feathered hat, sitting on a folding stool between two glowing antlers as tall as herself.",
    "kind": "person",
    "skills": [
     [
@@ -221,10 +221,10 @@
    ],
    "rooms": [
     "Ancestors' tents",
-    "Tusk gate"
+    "Painted hide gate"
    ],
-   "after": "She lies belly down over the saddle and scowls, her hands and feet roped to the stand, her hat on the ground.",
-   "classic": "big-game hunter; tied over a saddle or barrel"
+   "after": "She sits there and scowls, each of her wrists roped to one of the antlers, her feathered hat hanging on the highest tip.",
+   "classic": "big-game hunter"
   },
   {
    "name": "Bear made of stars",
@@ -347,7 +347,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Spear meadow",
+    "Sleeping buffalo hills",
     "Ancestors' tents"
    ],
    "after": "He sits up straight on the stone, beaming, with one fist on his heart.",
@@ -374,7 +374,7 @@
    ],
    "rooms": [
     "Glowing herd trail",
-    "Spear meadow"
+    "Sleeping buffalo hills"
    ],
    "after": "Only the green stem of the thistle stands there, without any heads."
   },
@@ -426,7 +426,7 @@
    "rooms": [
     "Glowing herd trail",
     "River of stars",
-    "Tusk gate"
+    "Painted hide gate"
    ],
    "after": "It lies peacefully on its folded legs, its trunk curled up."
   },
@@ -452,7 +452,7 @@
    "rooms": [
     "Golden grass plain",
     "Moonlit water hole",
-    "Tusk gate"
+    "Painted hide gate"
    ],
    "after": "A clear, wide path leads through the middle of the grass."
   }

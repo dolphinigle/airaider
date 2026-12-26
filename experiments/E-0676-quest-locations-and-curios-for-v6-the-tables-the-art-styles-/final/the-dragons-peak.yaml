@@ -23,8 +23,8 @@ rooms:
   ground: Rough floorboards
   cover: half covered
   holds: [fight, curio]
-- name: Cloud gorge
-  concept: A deep gorge filled with white clouds, with a swaying rope bridge across it further back.
+- name: Scorched snowfield
+  concept: A steep white snowfield with long black stripes burned across it by dragon fire, right down to the bare rock.
   ground: A flat rock ledge
   cover: outdoors
   holds: [fight, curio]
@@ -71,17 +71,17 @@ curios:
   - [Mining, digs the gold out with a pickaxe, Work]
   - [Melee, strikes the gold loose with a heavy hammer, Attack]
   holds: [gold]
-  rooms: [Clawed cliff, Cloud gorge]
+  rooms: [Clawed cliff, Scorched snowfield]
   after: The crack in the rock is wide, dark and empty.
-- name: Stone tower with a box
-  concept: A tower of flat stones as high as a person, with a small iron box stuck between the stones in its middle.
+- name: Ball of bent armour
+  concept: A suit of armour that a dragon has chewed into a round lump, the corner of a small box looking out between the plates.
   kind: thing
   skills:
-  - [Lore, "knows how climbers build such towers, and finds the loose stone", Work]
-  - [Crafting, props up the stones and draws the box out, Work]
+  - [Crafting, takes the bent plates off one after another, Work]
+  - [Smithing, bends the plates apart with big pliers, Work]
   holds: [loot box]
   rooms: ["Climbers' graves", Snowy pass]
-  after: The stone tower still stands, with an empty gap in its middle.
+  after: The lump of iron is bent open like a peeled orange, and there is nothing inside.
 - name: Hungry climber
   concept: A strong orc woman in thick furs, sitting on her backpack and staring sadly into an empty cooking pot.
   kind: person
@@ -89,26 +89,26 @@ curios:
   - [Cooking, cooks her a big pot of hot porridge, Work]
   - [Negotiation, offers her good pay and three meals a day, Talk]
   holds: [recruit]
-  rooms: ["Climbers' hut", Cloud gorge]
+  rooms: ["Climbers' hut", Scorched snowfield]
   after: She stands there with her backpack on, a big smile and both fists raised, the pot tied to her belt.
 - name: Thieving mountain guide
-  concept: An elf woman in a fine fur vest, sitting on a pile of stolen backpacks with a long rope over her shoulder.
+  concept: An elf woman in a fine fur vest, sitting on a pile of stolen backpacks and trying on the best one.
   kind: person
   skills:
-  - [Intimidation, roars at her until she holds still to be tied, Angry]
-  - [Survival, "throws a loop of rope over her, as hunters do", Work]
+  - [Athletics, "straps all the backpacks onto her at once, and she cannot get up", Work]
+  - [Leadership, "tells her that a guide carries the luggage, and out of habit she obeys", Talk]
   holds: [captive]
   rooms: ["Climbers' graves", "Climbers' hut"]
-  after: She sits on the backpacks with a sour face, wound up in her own long rope from her shoulders to her knees, her hands tied.
-- name: Glowing fire rock
-  concept: A round black rock broken in two, with orange crystals glowing inside it like embers.
+  after: She sits there under six heavy backpacks, strapped to her front and her back, her wrists roped and her face sour.
+- name: Pine with glowing cones
+  concept: A small burned black pine, higher than a person, its cones still glowing like embers years after the dragon's fire.
   kind: thing
   skills:
-  - [Smithing, pulls the hot crystals out with long tongs, Work]
-  - [Alchemy, cools the crystals with salts and picks them out, Work]
+  - [Smithing, picks the hot cones with long tongs, Work]
+  - [Alchemy, cools the cones with salts and picks them, Work]
   holds: [material]
   rooms: [Steaming rocks, Melted ice cave]
-  after: Both halves of the rock are hollow and dark, with no glow left.
+  after: The little pine is black and bare, without a single cone.
 - name: Climbers' sledge
   concept: A long wooden sledge with one broken runner, loaded high with ropes, lamps and blankets.
   kind: thing
@@ -128,15 +128,15 @@ curios:
   rooms: [Steaming rocks, Melted ice cave]
   after: It sleeps on with a smile, and the ring is gone from its claw.
   classic: sleeping dragon
-- name: Warm fur tent
-  concept: A small round tent of thick hides, with a pile of soft furs inside and a burning lamp in its entrance.
+- name: Goulash in a hay box
+  concept: An open wooden box stuffed with hay, with a covered pot of hot goulash sitting snugly in the middle of it.
   kind: thing
   skills:
-  - [Tailoring, sews the furs into warm sleeping bags for everyone, "Work, then all Rest"]
-  - [Doctor, "rubs everyone's frozen hands warm and binds their wounds", "Work, then all Rest"]
+  - [Cooking, "stirs in fresh herbs and fills everyone's bowl twice", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds while they eat something hot", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Wind-bent pines, Black mountain lake]
-  after: The lamp has gone out, and the furs lie rumpled in the entrance of the tent.
+  after: The pot sits empty in the hay, scraped clean.
 - name: Dragon-slaying lance
   concept: A long silver lance with a faded red flag, standing upright in a heap of stones.
   kind: thing
@@ -181,6 +181,6 @@ curios:
   - [Mining, splits it in two with hammer and wedges, Work]
   - [Magic, cracks it in two with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Snowy pass, Cloud gorge, Clawed cliff]
+  rooms: [Snowy pass, Scorched snowfield, Clawed cliff]
   after: The boulder lies split in two halves, with a wide gap between them.
   classic: great boulder

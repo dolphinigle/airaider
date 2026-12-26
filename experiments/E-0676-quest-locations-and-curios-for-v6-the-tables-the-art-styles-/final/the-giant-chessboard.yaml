@@ -94,14 +94,14 @@ curios:
   after: She stands on the round base with the wooden horse's head under her arm, laughing, her hair a mess.
   classic: knight who lost a bet
 - name: Bribed referee
-  concept: An orc woman in a checkered coat with a whistle, sitting on a high stool and counting the coins she got from both sides.
+  concept: An orc woman in a checkered coat with a whistle, sitting on the edge of a hollow chess tower and counting the coins from both sides.
   kind: person
   skills:
-  - [Intimidation, roars at her until she holds still and is wrapped in a flag, Angry]
-  - [Roguery, creeps up and wraps her in a big checkered flag, Walk]
+  - [Intimidation, roars so suddenly that she falls backwards into the tower, Angry]
+  - [Roguery, creeps up and tips her backwards into the tower, Walk]
   holds: [captive]
   rooms: [Black and white camp, Giant chess clock]
-  after: She sits on the stool, tied up from her shoulders to her knees in a checkered flag, her own whistle stuck in her mouth.
+  after: She is stuck in the chess tower up to her chest, her hands roped together and her own whistle in her mouth.
 - name: Fallen ivory crown
   concept: The broken tip of a chess king's crown, as high as a person, made of ivory that shines like the moon.
   kind: thing

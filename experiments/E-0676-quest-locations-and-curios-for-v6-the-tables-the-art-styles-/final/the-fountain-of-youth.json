@@ -279,18 +279,18 @@
    "after": "The vase is empty except for one broken stick."
   },
   {
-   "name": "Chained golden cup",
-   "concept": "A golden drinking cup standing on a marble post, fastened to it with a thick silver chain.",
+   "name": "King's golden wheelchair",
+   "concept": "A wheelchair covered with plates of pure gold, left behind by an old king who suddenly ran off on his own two legs.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts through the chain with a chisel",
+     "lifts the golden plates off with a flat chisel",
      "Work"
     ],
     [
-     "Roguery",
-     "opens the tiny lock of the chain with a bent wire",
+     "Crafting",
+     "unscrews the golden plates one by one",
      "Work"
     ]
    ],
@@ -301,7 +301,7 @@
     "Stair of round pools",
     "Curved white colonnade"
    ],
-   "after": "The marble post is bare, with the silver chain hanging down from it."
+   "after": "The wheelchair is plain brown wood, without any gold."
   },
   {
    "name": "Flower-shaped fountain",

@@ -174,12 +174,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Saddle wrestling ring, Round tent camp]
   after: He sits on the ground laughing, and holds up one thumb.
-- name: Wall of giant thistles
-  concept: A thicket of purple thistles, twice as high as a person, between two old stone posts, with thorns like daggers.
+- name: Tent in the way
+  concept: A big round felt tent, pitched right across the way between two stone posts, its door flaps laced tightly shut.
   kind: thing
   skills:
-  - [Nature, "cuts the stalks low, below the thorns, and rolls the thicket aside", Work]
-  - [Magic, mows it down with a blade of wind, Attack]
+  - [Tailoring, unpicks the lacing of the front door and the back door, Work]
+  - [Survival, knows these nomad knots and opens both doors, Work]
   holds: ["danger: the quest ends"]
   rooms: [Tall grass trail, Steppe river bend]
-  after: The two stone posts stand alone, with only cut stalks between them.
+  after: The flaps are tied back at the front and at the back, and the way leads straight through the tent.

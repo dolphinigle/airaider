@@ -202,19 +202,19 @@
    "classic": "person up a tree"
   },
   {
-   "name": "Dragons' jailer",
-   "concept": "A dragonkin man with green scales sitting on a tree stump, oiling heavy iron shackles for the dragons' next prisoner.",
+   "name": "Dragon's claw polisher",
+   "concept": "A dragonkin man with green scales in a servant's apron, sitting on a tree stump and filing a huge shed dragon claw smooth.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and snaps the shackles shut around his wrists",
+     "creeps up and snaps the shackles shut before he looks up",
      "Walk"
     ],
     [
-     "Intimidation",
-     "roars at him until he puts them on himself",
-     "Angry"
+     "Smithing",
+     "shackles him with two quick hammer blows while he files",
+     "Work"
     ]
    ],
    "holds": [
@@ -224,7 +224,7 @@
     "Kobold huts",
     "Hollow tree hall"
    ],
-   "after": "He sits on the stump with a sour face, his wrists and ankles locked in his own iron shackles.",
+   "after": "He sits on the stump with a sour face, shackled hand and foot, with white filing dust all over his nose.",
    "classic": "shackled hand and foot"
   },
   {
@@ -304,18 +304,18 @@
    "after": "It sits on the stump and hugs a giant nut, and the diamond is gone."
   },
   {
-   "name": "Healing berry bush",
-   "concept": "A round bush as high as a person, heavy with fat blue berries that shine softly.",
+   "name": "Eggshell of berry punch",
+   "concept": "Half of an old dragon's eggshell, as big as a bathtub, full of dark red berry punch, with a wooden ladle in it.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "picks the ripe healing berries and shares them out",
+     "stirs in healing leaves and fills everyone's cup",
      "Work, then all Rest"
     ],
     [
      "Cooking",
-     "boils the berries into a hot, sweet juice for everyone",
+     "sweetens it with honey and fills everyone's cup",
      "Work, then all Rest"
     ]
    ],
@@ -326,7 +326,7 @@
     "Giant root arch",
     "Fern hollow"
    ],
-   "after": "The bush has only its green leaves left, without a single berry."
+   "after": "The eggshell is empty, with a dark red ring around its inside."
   },
   {
    "name": "Tub of fireproof clay",

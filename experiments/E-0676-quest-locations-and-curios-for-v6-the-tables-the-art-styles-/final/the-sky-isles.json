@@ -45,9 +45,9 @@
    ]
   },
   {
-   "name": "Balloon harbour",
-   "concept": "Wooden landing towers high above the clouds, with striped balloons tied to them by long ropes.",
-   "ground": "Broad harbour planks",
+   "name": "Cloud catchers' jetties",
+   "concept": "Long wooden jetties above the clouds, with huge nets hung up on poles and white cloud fluff caught in them like wool.",
+   "ground": "Broad wooden planks",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -67,7 +67,7 @@
   {
    "name": "Cloud meadow",
    "concept": "A meadow where thick white clouds lie between slim birch trees like deep snow.",
-   "ground": "Dewy flat grass",
+   "ground": "Soft flat grass",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Golden weathercock",
-   "concept": "A golden rooster turning in the wind on top of a wooden pole, twice as high as a person.",
+   "name": "Balloon bags full of gold",
+   "concept": "A wooden rail with six balloon sandbags hanging from it, but gold dust, not sand, is trickling out of one.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots it off the pole",
+     "shoots through the strings, so that the bags drop",
      "Attack"
     ],
     [
      "Athletics",
-     "climbs up and pulls it off",
+     "lifts the heavy bags off one by one",
      "Work"
     ]
    ],
@@ -147,9 +147,9 @@
    ],
    "rooms": [
     "White windmills",
-    "Balloon harbour"
+    "Cloud catchers' jetties"
    ],
-   "after": "The wooden pole is bare."
+   "after": "The wooden rail is bare, with six bits of string hanging from it."
   },
   {
    "name": "Shaggy giant sheep",
@@ -223,24 +223,24 @@
    ],
    "rooms": [
     "Green floating island",
-    "Balloon harbour"
+    "Cloud catchers' jetties"
    ],
    "after": "He sits roped to his wooden dragon head, his wrists tied and his lip pushed out, the wooden sword beside him.",
    "classic": "fake hero"
   },
   {
-   "name": "Giant white feather",
-   "concept": "A white feather twice as high as a person, standing upright in a small heap of stones.",
+   "name": "Half a giant eggshell",
+   "concept": "Half the eggshell of a giant bird, as high as a person, sky blue, as light as paper and as hard as steel.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "splits the light, strong feather off its shaft in long strips",
+     "saws the shell into curved plates",
      "Work"
     ],
     [
-     "Ranged",
-     "cuts it into the finest feathers for arrows",
+     "Smithing",
+     "cuts the shell up with big metal shears",
      "Work"
     ]
    ],
@@ -251,7 +251,7 @@
     "Split island",
     "Green floating island"
    ],
-   "after": "Only the bare white shaft of the feather still stands in the stones."
+   "after": "Only a ring of small blue splinters is left on the ground."
   },
   {
    "name": "Crashed balloon",
@@ -273,7 +273,7 @@
     "goods"
    ],
    "rooms": [
-    "Balloon harbour",
+    "Cloud catchers' jetties",
     "Split island"
    ],
    "after": "The wicker basket stands there bare, without silk or ropes."
@@ -305,18 +305,18 @@
    "classic": "winged shoes"
   },
   {
-   "name": "Cloud bed",
-   "concept": "A small thick cloud tied down to four wooden pegs like a tent, with a pillow and a blanket on it.",
+   "name": "Balloon pilots' burner",
+   "concept": "A brass balloon burner with a warm yellow flame, stools with sheepskins around it and buns toasting on sticks.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "binds everyone's wounds and tucks them in",
+     "warms everyone's stiff hands and binds their wounds",
      "Work, then all Rest"
     ],
     [
      "Artistry",
-     "tells a long bedtime story until everyone has slept well",
+     "plays cheerful songs while everyone eats and gets warm",
      "Work, then all Rest"
     ]
    ],
@@ -324,24 +324,24 @@
     "heals the squad"
    ],
    "rooms": [
-    "Cloud meadow",
+    "Cloud catchers' jetties",
     "Wind watch tower"
    ],
-   "after": "The cloud is thin and flat between its four pegs, with the blanket rumpled on it."
+   "after": "The burner is cold, and the sticks are bare."
   },
   {
-   "name": "Giant sky crossbow",
-   "concept": "A giant crossbow on a heavy wooden stand, its string hanging loose and its nose pointing at the ground.",
+   "name": "Stack of balloon sandbags",
+   "concept": "A knee-high stack of small sandbags, which keep the balloons from flying away.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "puts in a new string and makes it ready for dragons",
+     "cuts the seams a little, so that each bag bursts in a dragon's face",
      "Work"
     ],
     [
      "Lore",
-     "knows the old machine, winds its string tight and aims it at the sky",
+     "knows that dragons cannot bear sand in their eyes, and gives everyone a bag to throw",
      "Work"
     ]
    ],
@@ -349,24 +349,25 @@
     "next fight easier"
    ],
    "rooms": [
+    "Cloud catchers' jetties",
     "Wind watch tower",
     "Split island"
    ],
-   "after": "It points steeply up at the sky, its string tight and a long bolt in its place."
+   "after": "The stack is gone, and only a little spilled sand is left."
   },
   {
-   "name": "Storm cloud in a cage",
-   "concept": "A small black cloud in an iron cage, shooting lightning out between the bars.",
+   "name": "Tossing sky rock",
+   "concept": "A rock as big as a cow, floating at knee height on one long root, tossing about in the wind and knocking everybody over.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "lets it rain until its anger is gone",
+     "makes new roots grow that pull it down",
      "Attack"
     ],
     [
      "Spirit",
-     "calms the storm spirit in the cloud",
+     "calms the sky spirit that lifts it",
      "Attack"
     ]
    ],
@@ -377,7 +378,7 @@
     "Hanging root cave",
     "White windmills"
    ],
-   "after": "The cloud in the cage is small, white and soft, without any lightning."
+   "after": "The rock lies still on the ground among its roots."
   },
   {
    "name": "Howling stone",
@@ -405,18 +406,18 @@
    "after": "All the holes are plugged with brown clay, and the stone is silent."
   },
   {
-   "name": "Spinning winch",
-   "concept": "A big iron winch with its crank spinning wildly and its loose chain whipping around.",
+   "name": "Boulder on a chain",
+   "concept": "A grey boulder as big as a cow, floating on a long chain like a balloon, which the wind tosses into everybody.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "jams an iron bar between its wheels",
+     "Athletics",
+     "hauls it down hand over hand and hooks the chain up short",
      "Work"
     ],
     [
-     "Athletics",
-     "leaps in and rams an iron bar between its wheels",
+     "Smithing",
+     "shortens the chain with hammer and tongs, link by link",
      "Work"
     ]
    ],
@@ -427,7 +428,7 @@
     "Great chain bridge",
     "Hanging root cave"
    ],
-   "after": "An iron bar sticks between the wheels, the crank stands still and the chain hangs down."
+   "after": "It floats quietly just above its iron peg on a very short chain."
   },
   {
    "name": "Whirlwind gate",

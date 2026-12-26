@@ -3,8 +3,8 @@ location: "The ancestors' hunting grounds"
 enemy: Tribesmen
 land: Otherworld
 rooms:
-- name: Tusk gate
-  concept: Two giant tusks crossed over a path like a gate, the full moon hanging between their points in a night sky.
+- name: Painted hide gate
+  concept: A giant buffalo hide stretched between two poles under a night sky, painted with white hunters, the path leading through a slit in it.
   ground: Flattened golden grass
   cover: outdoors
   holds: [fight, curio]
@@ -28,9 +28,9 @@ rooms:
   ground: Firm dry mud
   cover: outdoors
   holds: [fight, curio]
-- name: Spear meadow
-  concept: A meadow with hundreds of old spears stuck upright in the ground, white flowers winding up their shafts.
-  ground: Low flowery grass
+- name: Sleeping buffalo hills
+  concept: Low round hills shaped like sleeping buffalo, with shaggy brown grass for fur and pale rocks for horns.
+  ground: Low brown grass
   cover: outdoors
   holds: [fight, curio]
 - name: Horn tree
@@ -71,7 +71,7 @@ curios:
   - [Smithing, peels the gold off with pincers, Work]
   - [Mining, chips the gold off with a small pickaxe, Work]
   holds: [gold]
-  rooms: [Horn tree, Tusk gate]
+  rooms: [Horn tree, Painted hide gate]
   after: The wide horns of the skull are plain grey horn.
 - name: Box under glowing arrows
   concept: A small box pinned to a standing log by a dozen arrows made of blue light.
@@ -80,7 +80,7 @@ curios:
   - [Magic, puts the glowing arrows out with a spell, Attack]
   - [Ranged, "knows how arrows sit, and turns each one out of the wood", Work]
   holds: [loot box]
-  rooms: [Spear meadow, Golden grass plain]
+  rooms: [Sleeping buffalo hills, Golden grass plain]
   after: The log has a dozen little holes in it, and the box is gone.
 - name: Huntress with a bow
   concept: A dragonkin huntress on a rock, frowning at a heap of arrows, for they fly right through the ghost animals here.
@@ -92,15 +92,15 @@ curios:
   rooms: [Moonlit water hole, Golden grass plain]
   after: She sits on the rock with a wide grin, her bow over her shoulder and all her arrows back in the quiver.
 - name: Elegant big-game hunter
-  concept: An elf lady in a white hunting coat and a feathered hat, sitting on a saddle on a wooden stand, admiring two glowing antlers.
+  concept: An elf lady in a white hunting coat and a feathered hat, sitting on a folding stool between two glowing antlers as tall as herself.
   kind: person
   skills:
   - [Intimidation, roars like a lion right behind her, Angry]
   - [Ranged, "shoots the hat off her head, and she gives up", Attack]
   holds: [captive]
-  rooms: ["Ancestors' tents", Tusk gate]
-  after: She lies belly down over the saddle and scowls, her hands and feet roped to the stand, her hat on the ground.
-  classic: big-game hunter; tied over a saddle or barrel
+  rooms: [Ancestors' tents, Painted hide gate]
+  after: She sits there and scowls, each of her wrists roped to one of the antlers, her feathered hat hanging on the highest tip.
+  classic: big-game hunter
 - name: Bear made of stars
   concept: A big dark blue bear lying on its belly, hundreds of little white stars shining in its fur.
   kind: animal
@@ -145,7 +145,7 @@ curios:
   - [Melee, "fights a round with him, and he shows everyone his best blow", Attack]
   - [Lore, "knows his story by heart, and he gladly blesses everyone's weapons", Talk]
   holds: [next fight easier]
-  rooms: [Spear meadow, "Ancestors' tents"]
+  rooms: [Sleeping buffalo hills, Ancestors' tents]
   after: He sits up straight on the stone, beaming, with one fist on his heart.
   classic: ghost of a hero
 - name: Star thistle
@@ -155,7 +155,7 @@ curios:
   - [Nature, "cuts its heads off at the right spot, and they go out", Work]
   - [Ranged, shoots its heads off from far away, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Glowing herd trail, Spear meadow]
+  rooms: [Glowing herd trail, Sleeping buffalo hills]
   after: Only the green stem of the thistle stands there, without any heads.
 - name: Listening ghost scout
   concept: The pale ghost of a scout lying with one ear on the ground, a hand raised to warn his friends of footsteps.
@@ -173,7 +173,7 @@ curios:
   - [Spirit, calms it with a soft holy light, Attack]
   - [Animal Handling, talks to it softly with open hands, Talk]
   holds: ["danger: one injury"]
-  rooms: [Glowing herd trail, River of stars, Tusk gate]
+  rooms: [Glowing herd trail, River of stars, Painted hide gate]
   after: It lies peacefully on its folded legs, its trunk curled up.
 - name: Wall of golden grass
   concept: Golden grass twice as high as a person, its stalks plaited together like a giant mat right across the way.
@@ -182,5 +182,5 @@ curios:
   - [Melee, mows a path with long strokes of the sword, Attack]
   - [Athletics, tramples a path through it step by step, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Golden grass plain, Moonlit water hole, Tusk gate]
+  rooms: [Golden grass plain, Moonlit water hole, Painted hide gate]
   after: A clear, wide path leads through the middle of the grass.

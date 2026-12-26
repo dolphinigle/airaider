@@ -354,18 +354,18 @@
    "classic": "cannon to turn round"
   },
   {
-   "name": "Electric eel on a post",
-   "concept": "A long blue eel wound around an iron lamp post, with lightning crackling from its skin in all directions.",
+   "name": "Octopus throwing cannonballs",
+   "concept": "A red octopus sitting on a heap of cannonballs and hurling them around with all its arms.",
    "kind": "animal",
    "skills": [
     [
-     "Magic",
-     "draws all its lightning out with a spell",
-     "Attack"
+     "Animal Handling",
+     "gives it a closed jar to open, the game that every octopus loves",
+     "Work"
     ],
     [
      "Lore",
-     "knows that lightning runs along iron, and hooks a chain from the post to the ground",
+     "knows how clever and curious an octopus is, and holds out a closed jar",
      "Work"
     ]
    ],
@@ -376,7 +376,7 @@
     "Fort water cistern",
     "Shark pool"
    ],
-   "after": "The eel hangs over the post, limp and tired, without a single spark."
+   "after": "The octopus sits on its heap and turns a closed jar round and round with all its arms."
   },
   {
    "name": "Merman with a spyglass",

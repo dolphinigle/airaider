@@ -44,10 +44,10 @@
    ]
   },
   {
-   "name": "Low branch tunnel",
-   "concept": "A long low tunnel of bent hazel branches, woven shut with grey silk on both sides and overhead.",
+   "name": "Field of wrapped bushes",
+   "concept": "A wide clearing full of round bushes, each wrapped up in white silk, like a flock of giant sheep.",
    "ground": "Trodden dark earth",
-   "cover": "half covered",
+   "cover": "outdoors",
    "holds": [
     "fight",
     "curio"
@@ -274,7 +274,7 @@
     "goods"
    ],
    "rooms": [
-    "Low branch tunnel",
+    "Field of wrapped bushes",
     "Webbed log huts"
    ],
    "after": "The handcart is empty except for a few prickly shells."
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Low branch tunnel",
+    "Field of wrapped bushes",
     "Silk bridge gully"
    ],
    "after": "Its jaws are tied shut with white silk and a neat bow."
@@ -450,7 +450,7 @@
    ],
    "rooms": [
     "Silk-covered path",
-    "Low branch tunnel",
+    "Field of wrapped bushes",
     "Silk bridge gully"
    ],
    "after": "The gate stands wide open, with a few rags of web on its posts.",

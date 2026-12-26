@@ -13,12 +13,12 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: quarry
-- name: Thrall tents
-  concept: "Rows and rows of identical grey tents, standing in perfectly straight lines on the bare sand."
+- name: Thralls' hat wall
+  concept: A long mud-brick wall with hundreds of pegs, the same grey sun hat and tin cup hanging on every one.
   ground: Raked bare sand
   cover: outdoors
   holds: [fight, curio]
-- name: "Stonecutters' yard"
+- name: Yard of sawn blocks
   concept: "A yard of half-cut stone blocks as high as houses, with long saws in them and sun sails stretched above."
   ground: Stone dust and chips
   cover: half covered
@@ -65,15 +65,15 @@ rooms:
   holds: [fight, boss]
   classic: face carved in a cliff
 curios:
-- name: Boulder with a gold vein
-  concept: "A yellow boulder as high as a person's chest, with a thick vein of pure gold running through it."
+- name: Stone eye with gold
+  concept: A giant stone eyeball as high as a person's chest, made for the great face, its round iris a thick plate of pure gold.
   kind: thing
   skills:
-  - [Mining, splits the boulder along the vein and picks out the gold, Work]
-  - [Magic, cracks the boulder open with a spell and lifts the gold out, Attack]
+  - [Mining, levers the gold plate out with a pickaxe, Work]
+  - [Magic, loosens the gold plate with a spell, Attack]
   holds: [gold]
   rooms: [Stepped quarry, Road of stone heads]
-  after: "The boulder is split in two halves, with an empty groove where the gold was."
+  after: The stone eyeball has only a round, empty hole in its middle.
 - name: Nose with a box
   concept: "A giant stone nose, taller than a person, standing on the ground, with a small iron box stuck high up in one nostril."
   kind: thing
@@ -81,7 +81,7 @@ curios:
   - [Doctor, "pulls the box out with long tongs, as if it were a pea", Work]
   - [Crafting, hooks the box with a bent wire and pulls it out, Work]
   holds: [loot box]
-  rooms: ["Stonecutters' yard", Stepped quarry]
+  rooms: [Yard of sawn blocks, Stepped quarry]
   after: The giant nose stands there with two empty nostrils.
 - name: Spellbound stone carver
   concept: "A strong dragonkin man with blank purple eyes, hammering on and on at a stone block that he has worn down to a stump."
@@ -91,37 +91,36 @@ curios:
   - [Leadership, "tells him that his work is done, and the spell lets him go", Talk]
   - [Spirit, clears his mind with a holy light, Attack]
   holds: [recruit]
-  rooms: ["Stonecutters' yard", "Sculptor's workshop"]
+  rooms: [Yard of sawn blocks, "Sculptor's workshop"]
   after: "He leans on the stump, laughing with clear eyes, his hammer over his shoulder."
-- name: Cruel jailer
-  concept: "A bald, strong man in black leather, sitting on a heap of iron balls and chains and eating the thralls' lunch."
+- name: Jailer lifting iron balls
+  concept: A bald, strong man in black leather, lifting two of the thralls' iron balls like weights and counting loudly.
   kind: person
   skills:
   - [Smithing, closes his own irons on him with two quick hammer blows, Work]
   - [Intimidation, roars at him until he puts on his own irons, Angry]
   holds: [captive]
-  rooms: [Thrall tents, Tool cave]
-  after: "He sits on the heap with a sour face, his wrists in irons and one of his own iron balls chained to his ankle."
+  rooms: ["Thralls' hat wall", Tool cave]
+  after: He sits on the ground with a sour face, his wrists in irons and one of his own iron balls chained to his ankle.
   classic: cruel jailer; ball and chain
-- name: Opal tree trunk
-  concept: "A broken tree trunk that has turned to stone long ago, its inside shining with opal in all colours."
+- name: Saw with diamond teeth
+  concept: A long stonecutter's saw standing in a wooden frame, a little clear diamond glittering on every one of its teeth.
   kind: thing
   skills:
-  - [Mining, breaks the opal out of the trunk piece by piece, Work]
-  - [Crafting, saws the trunk into slices and takes the opal out, Work]
+  - [Mining, knocks the diamonds out of the teeth with a small chisel, Work]
+  - [Crafting, takes the saw apart and pulls the diamonds out with pliers, Work]
   holds: [material]
   rooms: [Road of stone heads, Field of failed noses]
-  after: Only a hollow grey shell of stone is left of the trunk.
-- name: Cart of tools
-  concept: "A handcart full of good hammers, chisels, saws and shovels."
+  after: The saw stands in its frame with bare, blunt teeth.
+- name: Rack of feather dusters
+  concept: A wooden rack full of feather dusters with very long handles, for keeping the nose of the giant stone face clean.
   kind: thing
   skills:
-  - [Smithing, picks out the good steel and grinds the edges sharp, Work]
-  - [Mining, "knows good tools, and ties the best ones into bundles", Work]
+  - [Tailoring, ties the loose feathers on again and bundles the dusters, Work]
+  - [Crafting, "takes the long handles off, so that they are easy to carry", Work]
   holds: [goods]
-  rooms: [Cliff scaffolds, "Stonecutters' yard"]
-  after: The handcart is empty except for one broken shovel.
-  classic: tools
+  rooms: [Cliff scaffolds, Yard of sawn blocks]
+  after: The rack is bare except for one grey feather.
 - name: Golden model head
   concept: "A shining golden head of the master with a crooked nose, held on a sculptor's stand by an iron strap and a lock."
   kind: thing
@@ -131,42 +130,42 @@ curios:
   holds: [valuable item]
   rooms: ["Sculptor's workshop", "Overseers' terrace"]
   after: "The sculptor's stand is empty, and the open iron strap hangs from it."
-- name: Water wagon
-  concept: "A small wagon with a big barrel of fresh water, a wooden cup on a string and wet cloths over its side."
+- name: Melons in cold water
+  concept: A stone trough of cold water with six big watermelons floating in it, one of them already cut open.
   kind: thing
   skills:
-  - [Survival, lets everyone drink slowly and cools their heads with wet cloths, "Work, then all Rest"]
-  - [Cooking, "mixes the water with lemon, salt and honey for everyone", "Work, then all Rest"]
+  - [Survival, "cuts them up, and everyone eats and cools down in the shade", "Work, then all Rest"]
+  - [Cooking, salts the slices a little and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Rock cistern, Thrall tents]
-  after: "The tap of the barrel is open, and only one last drop hangs from it."
-- name: Brass telescope
-  concept: "A long brass telescope on three wooden legs, pointed at the guards of the quarry."
+  rooms: [Rock cistern, "Thralls' hat wall"]
+  after: Only green rinds float in the stone trough.
+- name: Basket of ear plugs
+  concept: A big basket full of ear plugs of wool and wax, which the stonecutters wear against the noise of the hammers.
   kind: thing
   skills:
-  - [Ranged, "studies through it where every guard stands, and picks the best targets", Work]
-  - [Lore, "reads the guards' signals through it and learns their plans", Work]
+  - [Lore, "knows that enchanters rule by their voices, and gives everyone a pair", Work]
+  - [Alchemy, "warms the wax, so that the plugs fit every ear and no spell gets in", Work]
   holds: [next fight easier]
-  rooms: ["Overseers' terrace", Cliff scaffolds]
-  after: "The telescope points at the ground, with a leather cap over its glass."
-- name: Hanging stone block
-  concept: "A wooden crane with a huge stone block hanging high on it, its rope worn down to a few threads."
+  rooms: [Yard of sawn blocks, Cliff scaffolds, "Overseers' terrace"]
+  after: The basket is empty.
+- name: Stone block on crane
+  concept: A wooden crane with a huge stone block hanging high on it, its rope worn down to a few threads.
   kind: thing
   skills:
   - [Tailoring, mends the rope with a thick needle and lets the block down, Work]
   - [Athletics, takes the weight on a second rope and lets the block down, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Cliff scaffolds, "Stonecutters' yard"]
-  after: "The stone block rests safely on the ground under the crane, and its rope hangs slack."
-- name: Giant scorpion
-  concept: "A black scorpion as big as a dog on a flat stone, its claws open and its sting raised high."
+  rooms: [Cliff scaffolds, Yard of sawn blocks]
+  after: The stone block rests safely on the ground under the crane, and its rope hangs slack.
+- name: Baboon with a hammer
+  concept: "A big grey baboon on a stone block, baring its long teeth and beating a stolen stonecutter's hammer on everything near it."
   kind: animal
   skills:
-  - [Animal Handling, keeps it busy with a stick and claps a basket over it, Work]
-  - [Melee, knocks it on its back with a staff and claps a basket over it, Attack]
+  - [Animal Handling, "holds out a ripe fig, and it lets go of the hammer", Talk]
+  - [Melee, knocks the hammer out of its hand, Attack]
   holds: ["danger: one injury"]
   rooms: [Tool cave, Field of failed noses, Rock cistern]
-  after: "A big basket is turned over the scorpion with a stone on top, and only the tip of its tail looks out."
+  after: It sits on the block with its empty hands in its lap, and the hammer lies on the ground.
 - name: Vain architect
   concept: "An annoyed elf man in a purple coat at a table with a drawing of the giant face, lifting a bell to call the guards."
   kind: person

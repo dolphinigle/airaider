@@ -65,7 +65,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Exiled noble
+- name: Penniless noble
   concept: A handsome dragonkin man in red velvet, sitting with an empty face on a pile of packed trunks, his golden chain broken.
   kind: person
   skills:
@@ -94,15 +94,15 @@ curios:
   holds: [gold]
   rooms: [Council chamber, Palace hothouse]
   after: He kneels there with his chin in his hands, looking at the one single coin that is left to him.
-- name: Hollow portrait
-  concept: A dragonkin lady's portrait on a golden easel, its thick frame a little open like a door, a small locked box showing behind it.
+- name: Robe with a heavy sleeve
+  concept: A red silk robe on a golden stand, one of its long sleeves hanging straight down with a small locked box in it.
   kind: thing
   skills:
-  - [Artistry, "sees that one painted ring is a button, and presses it", Work]
-  - [Roguery, finds the hidden lock and opens it with a hairpin, Work]
+  - [Roguery, slides the box out of the sleeve like a card player, Work]
+  - [Tailoring, opens the seam of the sleeve and sews it up again, Work]
   holds: [loot box]
   rooms: [Gallery of dragon lords, Golden coin bedroom]
-  after: The portrait stands wide open on its easel like a door, with an empty little cupboard behind it.
+  after: Both sleeves of the silk robe hang loose and light.
 - name: Basket of golden scales
   concept: A tall basket full of shed golden dragonkin scales, with a broom and a long-handled brush leaning on it.
   kind: thing
@@ -121,7 +121,7 @@ curios:
   holds: [goods]
   rooms: [Tower-high palace gate, Council chamber]
   after: Only a small doormat and the golden cord are left on the ground.
-- name: Cursed throne
+- name: Dead lord's golden throne
   concept: A golden throne in purple smoke, a crowned skeleton still sitting on it with a ruby as big as an apple in its hands.
   kind: thing
   skills:
@@ -140,15 +140,15 @@ curios:
   holds: [heals the squad]
   rooms: [Palace hothouse, Palace balcony]
   after: She rolls up her price list with a content little nod, and the bandages and bottles on her table are used up.
-- name: Hoardlord's parrot
-  concept: A big red parrot with a tiny golden crown, sitting on a golden perch and shouting orders in the Hoardlord's voice.
-  kind: animal
+- name: Parade Hoardlord on wheels
+  concept: A life-size wooden Hoardlord in a golden robe on wheels, used to practise parades, for every guard must bow to it.
+  kind: thing
   skills:
-  - [Animal Handling, teaches it a new order with a handful of nuts, Work]
-  - [Artistry, "says the new order in the Hoardlord's voice until it repeats it", Work]
+  - [Artistry, paints its face so well and lifts its arm so grandly that every guard will bow low, Work]
+  - [Crafting, "fits a string to its arm, so that it waves the guards out of the way", Work]
   holds: [next fight easier]
   rooms: [Palace balcony, "Dragons' landing court"]
-  after: The parrot stands tall on its perch with one wing stretched out, shouting that all guards must go home.
+  after: The wooden Hoardlord stands there with one arm raised, as if he were giving an order.
 - name: Spoiled lap drake
   concept: A fat old purple drake no bigger than a dog on a velvet cushion, spitting showers of sparks at everybody who comes near.
   kind: animal

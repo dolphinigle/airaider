@@ -37,8 +37,8 @@ rooms:
   ground: Smooth cold stone
   cover: indoors
   holds: [fight, curio]
-- name: Frosted organ loft
-  concept: A high wooden balcony in front of a wall of organ pipes, all of them glittering with frost.
+- name: Frosted choir balcony
+  concept: A high wooden balcony with two rows of carved singers' seats, an open song book frozen stiff on every one.
   ground: Broad oak boards
   cover: indoors
   holds: [fight, curio]
@@ -48,7 +48,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Golden robe room
-  concept: A narrow room with tall open cupboards full of golden robes, silver crosses and tall hats.
+  concept: A narrow room with a row of golden robes frozen so stiff that they stand up by themselves, like monks without heads.
   ground: Polished red tiles
   cover: indoors
   holds: [fight, curio]
@@ -80,17 +80,17 @@ curios:
   - [Artistry, plays the lowest note so loudly that the box pops out, Work]
   - [Smithing, bends the top of the pipe open with pincers, Work]
   holds: [loot box]
-  rooms: [Frosted organ loft, Golden robe room]
+  rooms: [Frosted choir balcony, Golden robe room]
   after: The biggest pipe is open at the top, and the box is gone.
-- name: Kneeling lady knight
-  concept: An orc woman in silver armour kneeling on a prayer bench, frost in her hair, on a watch that nobody has ended.
+- name: Lady with snow knight
+  concept: An orc woman in silver armour, kneeling beside a knight that she has built out of snow, because she is the last of her company.
   kind: person
   skills:
-  - [Leadership, takes over her watch and thanks her like a captain, Talk]
-  - [Cooking, "brings her a mug of hot spiced wine, and she gets up at last", Work]
+  - [Leadership, tells her that the company has comrades who do not melt, Talk]
+  - [Cooking, "brings her a mug of hot spiced wine, and she tells the squad everything", Work]
   holds: [recruit]
-  rooms: [Frost cloister, "Abbots' crypt"]
-  after: She stands behind the bench, stretching both arms and laughing, and the frost is gone.
+  rooms: [Frost cloister, Frozen fish pond, Frosted abbey gate]
+  after: She stands beside the snow knight with a travel bag on her back, and shakes his twig hand goodbye with a smile.
 - name: Priest with a fake ghost
   concept: A sly man in a hooded priest's robe, holding a bed sheet with painted eyes on a stick to frighten people out of their coins.
   kind: person
@@ -108,7 +108,7 @@ curios:
   - [Mining, splits the ice with a pickaxe and catches the flame in a lamp, Work]
   - [Melee, "splits the ice with one blow, and the flame goes into a lamp", Attack]
   holds: [material]
-  rooms: [Frozen fish pond, "Abbots' crypt"]
+  rooms: [Frozen fish pond, "Abbots' crypt", White library]
   after: The block is split in two, with a dark hollow in its middle.
 - name: Frozen wool blankets
   concept: A wooden bench stacked with thick wool blankets, frozen as stiff as boards.
@@ -135,7 +135,7 @@ curios:
   - [Negotiation, "asks her kindly for help, and she cares for everyone", Talk]
   - [Doctor, "works at her side, and together they bandage everyone", Work]
   holds: [heals the squad]
-  rooms: [Cold warming room, Frozen wash hall]
+  rooms: [Cold warming room, Frozen wash hall, "Abbot's study"]
   after: She smiles contentedly, and her tray is empty.
   classic: kind ghost nurse
 - name: Sack of holy salt
@@ -155,7 +155,7 @@ curios:
   - [Artistry, fits the splinters into the frame until the picture is whole, Work]
   - [Magic, orders every splinter back to its place with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Frosted organ loft, Frost cloister]
+  rooms: [Frosted choir balcony, Frost cloister]
   after: The round window is whole again, and shows an angel in bright glass.
 - name: Monk with a ghost inside
   concept: A living monk on a stool with glowing white eyes, calling to the dead in three voices at once.
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: ["Abbot's study", Frozen fish pond, White library]
   after: He sits on the stool with tired brown eyes and rubs his head.
-- name: Strict ghost teacher
-  concept: A see-through old monk behind a high desk, slapping a long ruler into his hand and waiting for a wrong answer.
+- name: Ghost monk on skates
+  concept: A see-through fat monk on ice skates, wobbling with wild arms, who cannot stop and runs into everybody.
   kind: person
   skills:
-  - [Lore, answers all his questions correctly, Talk]
-  - [Roguery, answers with the help of a note hidden in a sleeve, Talk]
+  - [Athletics, catches him and pushes a chair into his hands, Work]
+  - [Crafting, puts runners under a wooden chair for him to hold on to, Work]
   holds: ["danger: one injury"]
-  rooms: [White library, "Abbot's study"]
-  after: He nods with a satisfied face, the ruler lying on the desk.
+  rooms: [Frozen fish pond, Frosted abbey gate, Frozen wash hall]
+  after: He stands firmly on his skates, holding on to a wooden chair, and beams.
 - name: Singing gate
   concept: A golden gate between two pillars, covered with little angel faces that sing one line again and again, waiting for the next.
   kind: thing

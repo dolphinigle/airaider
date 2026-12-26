@@ -305,18 +305,18 @@
    "after": "Both halves of the hourglass are empty, with a small hole in the lower one."
   },
   {
-   "name": "Water cactus",
-   "concept": "A fat round cactus as high as a person, its smooth green skin tight with water.",
+   "name": "Glass bathtub",
+   "concept": "A bathtub of thick green glass, full of cool water in which pink water lilies float.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "cuts it open at the side, and everyone drinks",
+     "lets everyone cool down slowly, feet first",
      "Work, then all Rest"
     ],
     [
      "Nature",
-     "draws off the healing juice and cools everyone's burns with it",
+     "lays the cool lily leaves on everyone's burns",
      "Work, then all Rest"
     ]
    ],
@@ -327,21 +327,21 @@
     "Palm pond",
     "Deep glass crack"
    ],
-   "after": "The cactus is wrinkled and dry, with a clean cut in its side."
+   "after": "The glass bathtub is empty except for a few pink petals."
   },
   {
-   "name": "Fireproof cloaks",
-   "concept": "A wooden stand hung with thick silver cloaks, which the glassblowers wear at their hot ovens.",
+   "name": "Glass goat",
+   "concept": "A life-size goat of thick brown glass, made by the glassblowers and hard enough to break a dragon's teeth.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "makes the cloaks fit everyone, against the dragons' fire",
+     "sews it a coat of old goatskins as bait for the dragon",
      "Work"
     ],
     [
-     "Alchemy",
-     "soaks the cloaks in salts against the dragons' fire",
+     "Artistry",
+     "glues old goatskins on it and paints its face, until every dragon wants to bite it",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Glassblowers' camp",
     "Palm pond"
    ],
-   "after": "The wooden stand is bare."
+   "after": "The goat wears a shaggy brown coat and looks quite real."
   },
   {
-   "name": "Burning glass",
-   "concept": "A round, clear piece of glass as tall as a person, standing between two rocks and throwing out a white-hot ray of sunlight.",
+   "name": "Swelling glass bubble",
+   "concept": "A glowing bubble of hot glass, as big as a cow, on a long blowpipe between two iron forks, still growing and about to burst.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "paints it over with thick black paint",
+     "sucks the air back through the pipe, as glass artists do",
      "Work"
     ],
     [
      "Magic",
-     "covers it with black soot by a spell",
+     "draws the hot air out of it with a spell",
      "Attack"
     ]
    ],
@@ -374,10 +374,11 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
+    "Glassblowers' camp",
     "Mirror cliff",
     "Glass needles"
    ],
-   "after": "The round glass is black all over, and no light comes through it."
+   "after": "Only a small, cold lump of green glass sits on the end of the pipe."
   },
   {
    "name": "Scout with a mirror",
@@ -405,19 +406,19 @@
    "after": "He stands there puzzled with empty hands, and the mirror lies face down at his feet."
   },
   {
-   "name": "Giant black scorpion",
-   "concept": "A black scorpion as big as a dog, its claws open and its sting raised high.",
+   "name": "Frilled lizard",
+   "concept": "A sand-coloured lizard as big as a dog, its mouth wide open and a huge red frill spread around its neck.",
    "kind": "animal",
    "skills": [
     [
-     "Crafting",
-     "carves a big cork and sticks it on the sting",
-     "Work"
+     "Intimidation",
+     "spreads a cloak even wider and hisses back, until it gives in",
+     "Angry"
     ],
     [
-     "Athletics",
-     "grabs its tail and pushes a cork onto the sting",
-     "Work"
+     "Animal Handling",
+     "crouches down small and quiet until it folds its frill",
+     "Talk"
     ]
    ],
    "holds": [
@@ -427,7 +428,7 @@
     "Glass needles",
     "Palm pond"
    ],
-   "after": "It sits there confused, with a big cork on the point of its sting."
+   "after": "It lies flat on its belly, its frill folded down like a closed umbrella."
   },
   {
    "name": "Row of glass spikes",

@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Square of stone balls, Street of burning roofs]
   after: The cracked beehive lies there quietly, without a single bee.
-- name: Herald with a horn
-  concept: A man in a herald's colourful coat, standing on a box with a speaking horn and a long scroll, calling every soldier to the attack.
+- name: Officer with new medals
+  concept: A proud officer on a box, holding up a tray of shiny medals, one for each soldier who fights the squad bravely.
   kind: person
   skills:
-  - [Lore, points out three mistakes in his text, Talk]
-  - [Negotiation, asks for one small change to his fine words, Talk]
+  - [Lore, shows him that all the medals belong to a war he has lost, Talk]
+  - [Negotiation, asks him who is going to pay for all this gold, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Battered city gate, Street of burning roofs, Square of stone balls]
-  after: He sits on the box with his tongue between his teeth and rewrites the scroll, the horn on the ground beside him.
+  after: He sits on the box, red in the face, the tray turned over on his knees.
 - name: Stamping siege engine
   concept: A crossbow as big as a horse, on four iron legs, without a bolt, stamping its feet like an angry bull.
   kind: thing

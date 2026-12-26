@@ -43,8 +43,8 @@ rooms:
   ground: A round mosaic floor
   cover: indoors
   holds: [fight, curio]
-- name: Root vault
-  concept: The oldest vault of all, with rough, squat pillars and thick tree roots that have broken in through the roof.
+- name: Vault of kneeling giants
+  concept: The oldest vault of all, low and dark, its thick pillars carved as kneeling giants who carry the roof on their backs.
   ground: Bare dark earth
   cover: indoors
   holds: [fight, curio]
@@ -80,7 +80,7 @@ curios:
   - [Tailoring, sews a cushion of just the same height and swaps the two, Work]
   - [Athletics, lifts the stone head and pushes a cushion under it, Work]
   holds: [loot box]
-  rooms: [Sleeping stone knights, Root vault]
+  rooms: [Sleeping stone knights, Vault of kneeling giants]
   after: The stone knight's head rests on a soft red cushion, and the box is gone.
 - name: Priest with hiccups
   concept: A strong dragonkin man in a white robe with a holy book, who gets the hiccups in the middle of every prayer.
@@ -163,7 +163,7 @@ curios:
   - [Athletics, jumps onto the lid and sits there until it shuts, Work]
   - [Mining, levers the lid back with a pickaxe until it falls shut, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Coffin chamber, Root vault]
+  rooms: [Coffin chamber, Vault of kneeling giants]
   after: The stone lid is shut tight, with no fingers in sight.
   classic: sarcophagus
 - name: Angry tomb lion
@@ -171,16 +171,16 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, scratches its stone mane until it purrs like a millstone, Work]
-  - [Mining, chips the sharp splinter out of its paw, Work]
+  - [Mining, chips the old moss and dirt off its itching back with a small pick, Work]
   holds: ["danger: one injury"]
   rooms: [Chapel on the rock, Sleeping stone knights, Passage of old banners]
   after: It lies there with its head on its paws and its eyes shut.
-- name: Gate with seven candles
-  concept: A black iron gate between two posts, with no keyhole at all and seven unlit candles along its top.
+- name: Fallen church bell
+  concept: A bronze church bell, twice as high as a person, that has crashed down between two pillars and closed the way.
   kind: thing
   skills:
-  - [Survival, lights all seven candles with a torch, Work]
-  - [Ranged, "lights the candles with fire arrows, one after the other", Attack]
+  - [Artistry, strikes the one note on it that makes it crack open, Work]
+  - [Mining, finds a crack in the bronze and splits it with iron wedges, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Tall dark chapel, Passage of old banners, Root vault]
-  after: All seven candles are burning, and the gate stands wide open.
+  rooms: [Tall dark chapel, Passage of old banners, Vault of kneeling giants]
+  after: The bell has burst into two halves, with a gap between them wide enough to walk through.

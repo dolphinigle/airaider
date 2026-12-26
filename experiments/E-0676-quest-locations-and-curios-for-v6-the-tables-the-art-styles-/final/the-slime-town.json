@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Sandbag street",
-   "concept": "A street with walls of sandbags along all its houses, and a little plank bridge to every front door.",
+   "name": "Street of slime heaps",
+   "concept": "A street of timbered houses where the slime has been shovelled into high wobbling heaps before every door, like coloured snow.",
    "ground": "Dry cobbles",
    "cover": "outdoors",
    "holds": [
@@ -279,18 +279,18 @@
    "after": "He stands smiling beside his empty barrow, under his last open umbrella."
   },
   {
-   "name": "Mayor's statue",
-   "concept": "A bronze statue of a fat mayor with a real golden chain around his neck, pink slime dripping from his hat.",
-   "kind": "thing",
+   "name": "Slime with a pearl necklace",
+   "concept": "A vain pink slime as big as a pumpkin on a wooden stool, a lady's long pearl necklace wound three times around it.",
+   "kind": "animal",
    "skills": [
     [
-     "Ranged",
-     "shoots the clasp of the chain open, and it falls",
-     "Attack"
+     "Nature",
+     "offers it a string of red berries, which it likes far better",
+     "Work"
     ],
     [
      "Roguery",
-     "opens the clasp of the chain with a bent wire",
+     "swaps the pearls for a string of red berries behind its back",
      "Work"
     ]
    ],
@@ -299,9 +299,9 @@
    ],
    "rooms": [
     "Three fish fountain",
-    "Sandbag street"
+    "Street of slime heaps"
    ],
-   "after": "The bronze mayor has a bare neck, and slime still drips from his hat."
+   "after": "The slime wears a string of red berries and looks very pleased."
   },
   {
    "name": "Feather bed on cart",
@@ -323,7 +323,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Sandbag street",
+    "Street of slime heaps",
     "Lower town gate"
    ],
    "after": "The pillows are flat, and the blankets hang down over the side of the cart."
@@ -374,7 +374,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Sandbag street",
+    "Street of slime heaps",
     "Slimy high street"
    ],
    "after": "The hose hangs down from the cart with a thick knot in it, and nothing sprays out."

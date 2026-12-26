@@ -45,9 +45,9 @@
    ]
   },
   {
-   "name": "Oak of shields",
-   "concept": "One huge old oak standing all alone, with a hundred painted shields hanging in its branches.",
-   "ground": "Flat bare earth",
+   "name": "Graves of the war horses",
+   "concept": "A row of long grassy mounds on a green hill, a stone horse's head looking up out of each of them.",
+   "ground": "Short green grass",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -95,8 +95,8 @@
    ]
   },
   {
-   "name": "Helmet crypt",
-   "concept": "A low, dark vault below the chapel, with candles burning in hundreds of upturned helmets along its walls.",
+   "name": "Iron glove crypt",
+   "concept": "A low, dark vault below the chapel, with hundreds of iron gloves standing upright on its shelves, a burning candle held in each.",
    "ground": "Cold grey slabs",
    "cover": "indoors",
    "holds": [
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Oak of shields",
+    "Graves of the war horses",
     "Cold sword forge",
     "Road of stone knights"
    ],
@@ -214,7 +214,7 @@
     ],
     [
      "Negotiation",
-     "asks if the pillory is for sale too, and he shows how well it fits",
+     "asks for the sword at the very back, and shuts the pillory when he reaches through",
      "Talk"
     ]
    ],
@@ -225,22 +225,22 @@
     "Pilgrims' resting place",
     "Gate of crossed swords"
    ],
-   "after": "He stands locked in the pillory by his neck and both wrists, with a price tag hanging from one pointed ear.",
+   "after": "He stands locked in the pillory by his neck and both wrists, with a very sour face, his swords in a heap at his feet.",
    "classic": "pillory"
   },
   {
    "name": "Giant's sword point",
-   "concept": "The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel full of tiny stars.",
+   "concept": "The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel patterned like running water.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts the starry steel into bars",
+     "cuts the patterned steel into bars",
      "Work"
     ],
     [
      "Mining",
-     "breaks the starry steel off with a pickaxe",
+     "breaks the patterned steel off with a pickaxe",
      "Work"
     ]
    ],
@@ -254,18 +254,18 @@
    "after": "Only a jagged, knee-high stump of dark steel is left in the mound."
   },
   {
-   "name": "Rack of chapel cheeses",
-   "concept": "A wooden rack with rows of round white cheeses in green herbs, made by the monks of the chapel.",
+   "name": "Rack of leather gloves",
+   "concept": "A wooden rack hung with strong new leather gloves, which the monks sell to everyone who wants to pull out the sword.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "taps the cheeses and wraps up the ripe ones",
+     "Tailoring",
+     "sews up the loose seams and ties the gloves together in pairs",
      "Work"
     ],
     [
      "Survival",
-     "packs them in cool wet leaves for the road",
+     "picks out the thickest ones, good for every kind of hard work",
      "Work"
     ]
    ],
@@ -276,7 +276,7 @@
     "Pilgrims' resting place",
     "White hill chapel"
    ],
-   "after": "The rack is bare, with a few green herbs left on its boards."
+   "after": "The rack is bare except for one glove without a thumb."
   },
   {
    "name": "Sword in the stone",
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Oak of shields",
+    "Graves of the war horses",
     "White hill chapel",
     "Gate of crossed swords"
    ],
@@ -353,8 +353,8 @@
    ],
    "rooms": [
     "Gate of crossed swords",
-    "Oak of shields",
-    "Helmet crypt"
+    "Graves of the war horses",
+    "Iron glove crypt"
    ],
    "after": "The handprints in the stone are dark and grey."
   },
@@ -430,7 +430,7 @@
    ],
    "rooms": [
     "Knights' graveyard",
-    "Helmet crypt"
+    "Iron glove crypt"
    ],
    "after": "He sits with his back against the gravestone, smiling, and his sword lies on the ground beside him.",
    "classic": "one who guards a grave"
@@ -457,7 +457,7 @@
    "rooms": [
     "Gate of crossed swords",
     "Road of stone knights",
-    "Helmet crypt"
+    "Iron glove crypt"
    ],
    "after": "He kneels with his sword raised straight up in a salute, and the way is free."
   }

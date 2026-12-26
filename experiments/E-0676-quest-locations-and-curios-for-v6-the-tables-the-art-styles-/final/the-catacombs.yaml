@@ -28,9 +28,9 @@ rooms:
   ground: Swept red bricks
   cover: indoors
   holds: [fight, curio]
-- name: Mushroom tunnel
-  concept: A long tunnel with beds of white mushrooms in neat rows, between low walls of stacked thigh bones.
-  ground: Dark garden soil
+- name: Tunnel of empty robes
+  concept: A long tunnel with a niche at every step, an old brown monk's robe hanging empty in each.
+  ground: Worn brown bricks
   cover: indoors
   holds: [fight, curio]
 - name: Fallen street
@@ -39,7 +39,7 @@ rooms:
   cover: half covered
   holds: [fight, curio]
 - name: Old stone quarry
-  concept: A wide, low quarry under the city, its roof held up by thick pillars of rough yellow stone.
+  concept: A ragged old quarry under the city, with cut yellow blocks left stacked like giant stairs up to its roof.
   ground: Pale stone dust
   cover: indoors
   holds: [fight, curio]
@@ -118,7 +118,7 @@ curios:
   - [Cooking, picks the tasty ones and strings them up to dry, Work]
   - [Nature, cuts the ripe ones and packs them in moss, Work]
   holds: [goods]
-  rooms: [Shelf grave tunnel, Mushroom tunnel]
+  rooms: [Shelf grave tunnel, Tunnel of empty robes]
   after: Only dark earth with little white stumps is left in the coffin.
 - name: Jewelled skeleton
   concept: The skeleton of a very rich lady on a stone chair, covered from head to foot with golden lace, pearls and rubies.
@@ -154,7 +154,7 @@ curios:
   - [Tailoring, undoes the knot with two knitting needles, Work]
   - [Animal Handling, calms them one by one and pulls tail after tail free, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Stairs below the city, Mushroom tunnel]
+  rooms: [Stairs below the city, Tunnel of empty robes]
   after: The rats sit side by side with free tails, quietly cleaning their whiskers.
   classic: rats
 - name: Shouting skulls
@@ -182,5 +182,5 @@ curios:
   - [Mining, digs a path through the middle and piles the bones up on both sides, Work]
   - [Artistry, "stacks the skulls into two pretty walls, as the old monks did", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Crossing of five tunnels, Mushroom tunnel, Catacomb spring]
+  rooms: [Crossing of five tunnels, Tunnel of empty robes, Catacomb spring]
   after: The skulls stand in two neat walls with a clear path between them.

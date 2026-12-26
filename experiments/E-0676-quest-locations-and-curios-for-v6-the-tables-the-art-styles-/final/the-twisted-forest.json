@@ -76,7 +76,7 @@
   },
   {
    "name": "Cave under the roots",
-   "concept": "A low brown cave below an enormous tree, with roots as thick as pillars holding up its roof.",
+   "concept": "A low brown cave below an enormous tree, its purple roots hanging down from the roof in curls like corkscrews.",
    "ground": "Dry trampled earth",
    "cover": "indoors",
    "holds": [
@@ -279,18 +279,18 @@
    "after": "The sledge is empty, with a few purple chips lying on it."
   },
   {
-   "name": "Root hand with a ring",
-   "concept": "A root growing out of the ground like a giant hand, with a golden ruby ring on one of its fingers.",
+   "name": "Knotted little tree",
+   "concept": "A small tree that has tied its own trunk in a knot, with a golden bracelet caught tightly inside it.",
    "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "oils the finger and slips the ring off before the hand can close",
+     "Tailoring",
+     "loosens the knot like a tangled thread and pulls the bracelet out",
      "Work"
     ],
     [
-     "Spirit",
-     "blesses the root, so that it holds still, and takes the ring off",
+     "Roguery",
+     "rubs the bracelet with soft soap and slips it out of the knot",
      "Work"
     ]
    ],
@@ -302,21 +302,21 @@
     "Prophets' camp",
     "Bog of floating lights"
    ],
-   "after": "The hand stands there with bare fingers, and the ring is gone."
+   "after": "The little tree stands there with an empty knot."
   },
   {
-   "name": "Hollow log bath",
-   "concept": "A huge hollow log lying on two stumps, full of steaming clear water, with dry towels hung over its edge.",
+   "name": "Pancakes on a saw",
+   "concept": "A woodcutter's broad saw blade lying over a small fire on two stones, with crisp potato pancakes frying on it.",
    "kind": "thing",
    "skills": [
     [
-     "Survival",
-     "drops in more hot stones from the fire and lets everyone bathe",
+     "Cooking",
+     "turns the pancakes just in time and serves everyone",
      "Work, then all Rest"
     ],
     [
-     "Nature",
-     "throws in healing leaves and lets everyone bathe",
+     "Survival",
+     "keeps the fire low, so that nothing burns and everyone eats their fill",
      "Work, then all Rest"
     ]
    ],
@@ -327,7 +327,7 @@
     "Twisted log cabin",
     "Lost woodcutters' camp"
    ],
-   "after": "The log is half empty and no longer steams, and wet towels hang over its edge."
+   "after": "The saw blade is bare and shiny with fat, and the fire under it is out."
   },
   {
    "name": "Stump full of axes",
@@ -408,18 +408,18 @@
    "classic": "monster's eye"
   },
   {
-   "name": "Two-headed bear",
-   "concept": "A huge bear with two heads and purple fur, sitting upright and growling with both its mouths.",
+   "name": "Snake with two heads",
+   "concept": "A thick purple snake with a hissing head at each end of its body, the two heads snapping in different directions.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "scratches both heads behind the ears at the same time",
+     "turns the two heads towards each other, and they fall in love",
      "Work"
     ],
     [
      "Artistry",
-     "hums a lullaby, first for one head and then for the other",
+     "plays a love song until the two heads look into each other's eyes",
      "Work"
     ]
    ],
@@ -430,7 +430,7 @@
     "Cave under the roots",
     "Twisted log cabin"
    ],
-   "after": "It lies there fast asleep, with one head resting on top of the other."
+   "after": "It lies in a ring, and its two heads rub noses with closed eyes."
   },
   {
    "name": "Trees tied in a knot",

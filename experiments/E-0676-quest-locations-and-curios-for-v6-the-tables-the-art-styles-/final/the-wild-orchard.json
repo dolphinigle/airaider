@@ -75,7 +75,7 @@
   },
   {
    "name": "Beehive meadow",
-   "concept": "A sunny meadow with rows of beehives painted in bright colours, like a tiny town.",
+   "concept": "A green meadow with rows of beehives painted in bright colours, like a tiny town.",
    "ground": "Mown meadow grass",
    "cover": "outdoors",
    "holds": [
@@ -253,18 +253,18 @@
    "classic": "magic fruit tree"
   },
   {
-   "name": "Fruit crates",
-   "concept": "A high stack of wooden crates full of apples, pears and plums, brown juice dripping from the lowest one.",
+   "name": "Shelf of pear bottles",
+   "concept": "A wooden shelf with a row of clear brandy bottles, a whole big pear grown inside each of them.",
    "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "lifts the good crates off and carries them away",
+     "Cooking",
+     "tastes a drop from each and corks the best ones again",
      "Work"
     ],
     [
-     "Cooking",
-     "sorts the good fruit from the rotten and packs it up",
+     "Nature",
+     "knows how the pears got in there, and takes the finest",
      "Work"
     ]
    ],
@@ -276,8 +276,7 @@
     "Jam kitchen",
     "Fruit market square"
    ],
-   "after": "Only the lowest crate is left, full of brown fruit.",
-   "classic": "fruit crates"
+   "after": "The shelf is empty except for one pear without a bottle."
   },
   {
    "name": "Proud prize pear",
@@ -380,18 +379,18 @@
    "after": "The barrel is slim and quiet, with a little cider running out of its open tap."
   },
   {
-   "name": "Shouting apple tree",
-   "concept": "An apple tree with a face in its trunk, its mouth wide open, shouting for the other trees.",
+   "name": "Dryad planting guards",
+   "concept": "A woman of vines with grapes for hair at a big flower box, out of which little wooden fists with clubs are growing.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "orders it to be quiet like a captain, and it obeys",
+     "talks her into growing something peaceful instead",
      "Talk"
     ],
     [
      "Intimidation",
-     "shouts back even louder than the tree",
+     "growls that every wooden guard will end as firewood",
      "Angry"
     ]
    ],
@@ -402,7 +401,7 @@
     "Apple tree gate",
     "Beehive meadow"
    ],
-   "after": "It presses its lips together and looks at the ground, ashamed."
+   "after": "She stands with folded arms beside the box, in which only daisies grow."
   },
   {
    "name": "Drunk boar",

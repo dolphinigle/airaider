@@ -35,8 +35,8 @@
    "classic": "bat cave"
   },
   {
-   "name": "Dark pool",
-   "concept": "A black, perfectly still pool under a low roof of pale dripstones, which are mirrored in the water.",
+   "name": "Wolves' drinking pool",
+   "concept": "A wide, low cave with a shallow pool, hundreds of old paw prints dried hard into its clay banks.",
    "ground": "A flat stone shore",
    "cover": "indoors",
    "holds": [
@@ -55,8 +55,8 @@
    ]
   },
   {
-   "name": "Dripstone hall",
-   "concept": "A wide hall where thick pillars of white dripstone stand close together like the trunks of a forest.",
+   "name": "Rubbing pillars",
+   "concept": "A wide hall of thick white dripstone pillars, all brown and furry halfway up where wolves have rubbed their backs.",
    "ground": "Smooth pale stone",
    "cover": "indoors",
    "holds": [
@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Cave of painted wolves",
-   "concept": "A smooth pale cave wall covered from end to end with ancient red paintings of running wolves and tiny hunters.",
+   "name": "Stolen washing cave",
+   "concept": "A smooth pale cave with a huge nest of shirts, trousers and bedsheets that the wolves have pulled off washing lines.",
    "ground": "Fine white sand",
    "cover": "indoors",
    "holds": [
@@ -128,30 +128,30 @@
  ],
  "curios": [
   {
-   "name": "Boulder with gold veins",
-   "concept": "A grey boulder as high as a person, with thick veins of shining gold running through it.",
+   "name": "Heap of gnawed sheep collars",
+   "concept": "A waist-high heap of gnawed collars from the duke's own sheep, a little golden bell on every one of them.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "breaks the gold out with a pickaxe",
+     "Smithing",
+     "pinches the bells off with pliers",
      "Work"
     ],
     [
-     "Melee",
-     "breaks the gold out with the blows of a great hammer",
-     "Attack"
+     "Crafting",
+     "cuts through the straps and collects the bells",
+     "Work"
     ]
    ],
    "holds": [
     "gold"
    ],
    "rooms": [
-    "Dripstone hall",
-    "Dark pool",
+    "Rubbing pillars",
+    "Wolves' drinking pool",
     "Bat cave"
    ],
-   "after": "The boulder is full of deep grooves, without a speck of gold."
+   "after": "Only a heap of gnawed collars is left, without a single bell."
   },
   {
    "name": "Dead adventurer's pack",
@@ -206,17 +206,17 @@
   },
   {
    "name": "Wolf trainer",
-   "concept": "A broad orc man in a studded leather coat, sitting on a bench and oiling a heavy iron wolf collar with a chain.",
+   "concept": "A broad orc man in a studded leather coat, sitting on a bench and lacing up the thick padded sleeve that his wolves may bite.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and snaps the collar shut around his neck",
+     "creeps up, pulls the sleeve over both his hands and laces it shut",
      "Walk"
     ],
     [
      "Intimidation",
-     "growls like the leader of the pack until he puts it on himself",
+     "growls like the leader of the pack until he puts both his hands into the sleeve",
      "Angry"
     ]
    ],
@@ -227,7 +227,7 @@
     "Wolf trainer's camp",
     "Den mouth"
    ],
-   "after": "He sulks on the bench with the wolf collar around his own neck, chained to the bench, his wrists roped."
+   "after": "He sulks on the bench, both his arms laced up to the elbows in the one padded sleeve, like in a muff."
   },
   {
    "name": "White wolf pelt",
@@ -250,7 +250,7 @@
    ],
    "rooms": [
     "Wolf trainer's camp",
-    "Cave of painted wolves"
+    "Stolen washing cave"
    ],
    "after": "The wooden frame is empty, with a few cut cords hanging from it.",
    "classic": "beast pelt"
@@ -276,7 +276,7 @@
    ],
    "rooms": [
     "Bat cave",
-    "Dripstone hall"
+    "Rubbing pillars"
    ],
    "after": "Only the shovel is left, standing in a last small heap."
   },
@@ -376,7 +376,7 @@
    ],
    "rooms": [
     "Wall of dens",
-    "Cave of painted wolves"
+    "Stolen washing cave"
    ],
    "after": "The heap of fur and straw lies still, without a single flea."
   },
@@ -401,7 +401,7 @@
    ],
    "rooms": [
     "Howling rock",
-    "Dark pool"
+    "Wolves' drinking pool"
    ],
    "after": "It sits on the rock with its mouth shut and its head tilted to one side.",
    "classic": "howling wolf"
@@ -427,29 +427,24 @@
    ],
    "rooms": [
     "Root cave",
-    "Dripstone hall",
+    "Rubbing pillars",
     "Bone tunnel"
    ],
    "after": "It lies there and licks its paw, and the thorn is gone."
   },
   {
-   "name": "Wall of stakes",
-   "concept": "A wall of sharpened tree trunks, tied together by villagers to keep the wolves in, blocking the way.",
-   "kind": "thing",
+   "name": "Wolves tugging at a hide",
+   "concept": "Two big grey wolves with a long cow hide stretched between them right across the way, both pulling, both growling, neither letting go.",
+   "kind": "animal",
    "skills": [
     [
      "Melee",
-     "chops a way through with an axe",
+     "cuts the hide through in the middle with one stroke",
      "Attack"
     ],
     [
-     "Magic",
-     "blasts a way through with a spell",
-     "Attack"
-    ],
-    [
-     "Crafting",
-     "saws through the trunks in the middle",
+     "Tailoring",
+     "snips the hide through in the middle with big scissors",
      "Work"
     ]
    ],
@@ -458,10 +453,10 @@
    ],
    "rooms": [
     "Den mouth",
-    "Dark pool",
+    "Wolves' drinking pool",
     "Bone tunnel"
    ],
-   "after": "There is a wide gap in the middle of the wall, with splinters on both sides."
+   "after": "The two wolves lie left and right, each chewing its own half of the hide, and the way between them is free."
   }
  ]
 }

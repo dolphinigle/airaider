@@ -75,7 +75,7 @@
   },
   {
    "name": "Broken bank",
-   "concept": "The hall of a rich bank, with bent iron counters and a huge round vault door hanging from one hinge.",
+   "concept": "The hall of a rich bank, where a flood of melted gold and silver has run over the counters and set hard.",
    "ground": "Dusty marble",
    "cover": "indoors",
    "holds": [
@@ -94,8 +94,8 @@
    ]
   },
   {
-   "name": "Row of open houses",
-   "concept": "A row of narrow houses that have lost their front walls, so that every room and staircase can be seen.",
+   "name": "Street of flat houses",
+   "concept": "A street of small houses that have sunk down into low round lumps like fallen cakes, their doors and windows squeezed flat.",
    "ground": "Rough bare earth",
    "cover": "outdoors",
    "holds": [
@@ -146,7 +146,7 @@
    ],
    "rooms": [
     "Broken bank",
-    "Row of open houses"
+    "Street of flat houses"
    ],
    "after": "The thick door hangs open, and the safe is empty.",
    "classic": "locked safe"
@@ -171,7 +171,7 @@
     "loot box"
    ],
    "rooms": [
-    "Row of open houses",
+    "Street of flat houses",
     "Ash park"
    ],
    "after": "There is a dark empty hole in the chimney, with the loose brick lying below it."
@@ -203,8 +203,8 @@
    "classic": "person under rubble"
   },
   {
-   "name": "Looter with a wheelbarrow",
-   "concept": "A wolfkin woman bending over a wheelbarrow and filling it with half-melted silver candlesticks.",
+   "name": "Looter with silver lump",
+   "concept": "A wolfkin woman pulling with all her strength at one big lump of silver candlesticks that have melted together.",
    "kind": "person",
    "skills": [
     [
@@ -214,7 +214,7 @@
     ],
     [
      "Roguery",
-     "creeps up and tips her into her own wheelbarrow",
+     "creeps up and chains her wrists to the lump that she will not let go",
      "Walk"
     ]
    ],
@@ -225,7 +225,7 @@
     "Broken bank",
     "Melted church"
    ],
-   "after": "She sits in her own wheelbarrow and sulks, her wrists and ankles roped, the candlesticks in a heap beside it."
+   "after": "She sits beside the lump of silver and sulks, both her wrists chained to one of its candlesticks."
   },
   {
    "name": "Fire flower bush",
@@ -373,7 +373,7 @@
    ],
    "rooms": [
     "City sewer",
-    "Row of open houses"
+    "Street of flat houses"
    ],
    "after": "He sits very still on the barrel with wide eyes, and the match lies dead on the ground."
   },

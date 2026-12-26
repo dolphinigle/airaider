@@ -37,8 +37,8 @@ rooms:
   ground: Soft white sheepskins
   cover: indoors
   holds: [fight, curio]
-- name: Red bowl room
-  concept: A round dark room with rows of clay bowls full of red paint, bones on strings and a glowing fire hole.
+- name: Rattle room
+  concept: A round dark room with hundreds of gourd rattles and bone flutes hanging from its roof, above a glowing fire hole.
   ground: Red-stained clay
   cover: indoors
   holds: [fight, curio]
@@ -97,7 +97,7 @@ curios:
   - [Roguery, creeps up and lays the yoke on her from behind, Walk]
   - [Spirit, "takes the power out of her signs with holy light, and she gives up", Attack]
   holds: [captive]
-  rooms: [Red bowl room, Arcade of tusks]
+  rooms: [Rattle room, Arcade of tusks]
   after: She kneels with the yoke across her shoulders and her wrists roped to its ends, a little drum dangling from each side.
   classic: wooden yoke
 - name: Dragon-skin drum
@@ -109,15 +109,15 @@ curios:
   holds: [material]
   rooms: [Room of giant horns, Sheepskin quiet room]
   after: The black drum stands open and hollow, without its skin.
-- name: Shelf of hand drums
-  concept: A wooden shelf full of small hand drums painted with suns and boars, made for the pilgrims to buy.
+- name: Basket of earmuffs
+  concept: A big basket full of thick woollen earmuffs, for pilgrims who would like to hear something tomorrow.
   kind: thing
   skills:
-  - [Artistry, tries them all and takes those with a good sound, Work]
-  - [Lore, "knows the painted signs, and takes the lucky ones that sell best", Work]
+  - [Tailoring, mends the torn ones and ties them all together, Work]
+  - [Survival, "knows that they are worth even more in the snow, and packs them all", Work]
   holds: [goods]
   rooms: [Arcade of tusks, Great hide temple front]
-  after: The shelf is empty.
+  after: The basket is empty except for one single ear of wool.
 - name: Wild golden drumsticks
   concept: Two golden drumsticks beating a small red drum all by themselves, so fast that they are hard to see.
   kind: thing
@@ -134,7 +134,7 @@ curios:
   - [Artistry, strokes it in a slow beat while everyone rests on it, "Work, then all Rest"]
   - [Doctor, lays everyone down on it and binds their wounds, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Sheepskin quiet room, Red bowl room]
+  rooms: [Sheepskin quiet room, Rattle room]
   after: The drum is silent, and the blue blankets and pillows on it are crumpled.
 - name: Ring of red stones
   concept: Seven waist-high red stones standing in a small circle, glowing signs on them and red light in the middle.
@@ -153,7 +153,7 @@ curios:
   - [Spirit, "breaks the altar's curse with holy light", Attack]
   - [Alchemy, "washes the blood off with strong lye, and the lightning dies", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Red bowl room, Gorge of stone ears]
+  rooms: [Rattle room, Gorge of stone ears]
   after: The altar is clean black stone, and no more lightning jumps between its horns.
   classic: blood altar
 - name: Drum that calls

@@ -24,7 +24,7 @@ rooms:
   holds: [fight, curio]
   classic: rose garden
 - name: Old coach house
-  concept: A dim brick coach house with a row of grand black coaches, grey with dust and missing their wheels.
+  concept: A dim brick coach house with grand old sleighs hanging from its beams on ropes, shaped like dragons, bears and fishes.
   ground: Oil-stained stone slabs
   cover: indoors
   holds: [fight, curio]
@@ -73,15 +73,15 @@ curios:
   holds: [gold]
   rooms: [Old coach house, Street of ruined mansions]
   after: The coach is bare grey wood, without a speck of gold.
-- name: Stopped grandfather clock
-  concept: A tall old clock that has stopped just before twelve, with a small locked box behind the glass of its case.
+- name: Bony butler with a tray
+  concept: The skeleton of a butler in a black tailcoat, standing as straight as ever, a small locked box on his silver tray.
   kind: thing
   skills:
-  - [Crafting, "mends the works, and at twelve the case springs open", Work]
-  - [Lore, "knows such clocks, and turns the hands to twelve to open the case", Work]
+  - [Lore, "rings the little dinner bell, as one did, and he lets go of the tray", Work]
+  - [Crafting, loosens his finger bones one by one, Work]
   holds: [loot box]
   rooms: [Burnt dining room, Scratched portrait gallery]
-  after: The hands show twelve, the glass door stands open and the box is gone.
+  after: The bony butler stands there with one empty hand held out.
 - name: Last of the family
   concept: A handsome elf man in a worn velvet coat full of holes, sitting on a suitcase with the family sword on his knees.
   kind: person
@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Ruined library, Scratched portrait gallery]
   after: Every face with fangs has a thick circle of white chalk around it.
-- name: Leaning column
-  concept: A cracked marble column, twice as high as a person, leaning so far that it will fall at the next step.
+- name: Wild rocking horse
+  concept: A big painted rocking horse, rocking so wildly by itself that it knocks everybody down with its wooden hooves.
   kind: thing
   skills:
-  - [Mining, "props it up with beams, as in a mine", Work]
-  - [Athletics, pushes it back and sets two beams against it, Work]
+  - [Crafting, pushes a wooden wedge under each runner, Work]
+  - [Athletics, holds it by the neck and kicks a wedge under each runner, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Roofless staircase hall, Broken avenue gate]
-  after: The column stands straight, held by two strong beams.
+  rooms: [Broken attic, Broken avenue gate, Street of ruined mansions]
+  after: The rocking horse stands still, with a wedge under each of its runners.
 - name: Shouting front door
   concept: A front door standing in its frame without a house, its bronze knocker, an angry man's face, shouting for the masters.
   kind: person
@@ -174,7 +174,7 @@ curios:
   - [Cooking, throws it a well-roasted leg of mutton, Work]
   holds: ["danger: one injury"]
   rooms: [Burnt dining room, Ruined library, Old coach house]
-  after: It lies on its back on the bench, fast asleep, with its paws in the air.
+  after: It lies stretched out along the bench with closed eyes, one front paw hanging down.
 - name: Fallen balcony
   concept: A stone balcony that has crashed down, lying across the way in big blocks with its bent iron railing on top.
   kind: thing

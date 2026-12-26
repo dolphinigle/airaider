@@ -75,32 +75,32 @@ curios:
   rooms: [Broad branch road, Bridge between branches]
   after: He stands beside the post with open eyes and a proud grin, both thumbs up.
 - name: Songbird catcher
-  concept: An elf man in a green hat, crouching with a whistle under a big wicker birdcage that hangs from a bent pole as a trap.
+  concept: An elf man in a green hat, kneeling at a cut branch and painting it with glue to catch songbirds.
   kind: person
   skills:
-  - [Ranged, "shoots through the cord, and the cage drops over his own head", Attack]
-  - [Intimidation, "roars so loudly that he jumps up, right into his own cage", Angry]
+  - [Ranged, "shoots the glue pot over, and he slips and sticks fast to the branch", Attack]
+  - [Artistry, "whistles like a golden songbird, and in his hurry he sits down on his own glue", Work]
   holds: [captive]
   rooms: [Green leaf tunnel, White blossom branches]
-  after: He kneels under the bare pole with a sour face, his wrists roped together and the birdcage over his head.
-- name: Leaf full of coins
-  concept: A giant curled leaf on a thick stalk, bent low under the gold coins that pilgrims have thrown into it.
+  after: He sits stuck to his own branch with roped hands, white feathers glued all over him, looking like a very cross hen.
+- name: Peach with a golden stone
+  concept: A giant half-eaten peach, as high as a person's chest, its stone a big lump of pure gold.
   kind: thing
   skills:
-  - [Nature, "strokes the stalk until the leaf uncurls and pours the coins out", Work]
-  - [Athletics, bends the stalk down and shakes the coins out, Work]
+  - [Nature, finds the spot where a ripe stone comes loose by itself, Work]
+  - [Athletics, braces both feet against the peach and pulls the stone out, Work]
   holds: [gold]
   rooms: [Broad branch road, Pool in the fork]
-  after: The leaf stands straight up on its stalk, flat and empty.
-- name: Bird on a box
-  concept: A fat blue bird as big as a goose, brooding on a small locked box in a nest of straw.
-  kind: animal
+  after: The half-eaten peach has only a wet, empty hollow in its middle.
+- name: Sewn-up leaf
+  concept: A giant green leaf on a thick twig, sewn up into a bag with grass thread, the corner of a small box sticking out.
+  kind: thing
   skills:
-  - [Animal Handling, strokes her feathers and lifts her while the box is pulled out, Work]
-  - [Roguery, slips the box out from under her so softly that she notices nothing, Walk]
+  - [Tailoring, unpicks the grass thread, Work]
+  - [Roguery, works the box out through the gap at the top, Work]
   holds: [loot box]
   rooms: [Hanging round houses, White blossom branches]
-  after: She sits flat in the straw with a puzzled look, and the box is gone.
+  after: The leaf hangs open and slack on its twig, and the box is gone.
 - name: Giant drop of amber
   concept: A drop of golden amber as tall as a person, hardened on a stump of bark, with a warm light inside it.
   kind: thing

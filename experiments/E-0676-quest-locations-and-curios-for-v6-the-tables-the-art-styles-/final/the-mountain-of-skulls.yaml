@@ -23,8 +23,8 @@ rooms:
   ground: Rough grey planks
   cover: outdoors
   holds: [fight, curio]
-- name: Helmet lamp hall
-  concept: A dark round hall where hundreds of beaten warriors' helmets hang from the roof, a candle burning inside each.
+- name: Hall of cut beards
+  concept: A dark round hall where the plaits and beards of hundreds of beaten warriors hang from the roof, red firelight between them.
   ground: Polished black stone
   cover: indoors
   holds: [fight, curio]
@@ -92,15 +92,15 @@ curios:
   holds: [recruit]
   rooms: [Slope of loose skulls, Foot of skull mountain]
   after: She stands on the heap of skulls with the half skull in her hand, laughing.
-- name: Gold tooth thief
-  concept: A wolfkin woman in a leather coat, sitting on a rock with pincers and pulling a gold tooth out of a skull.
+- name: Horned helmet thief
+  concept: A wolfkin woman in a leather coat, sitting on a rock and trying on a dead chief's horned helmet, five more beside her.
   kind: person
   skills:
-  - [Doctor, "says that her own tooth looks bad, and she shuts her eyes and holds still", Work]
-  - [Intimidation, "roars like an angry dead man, and she drops the pincers", Angry]
+  - [Smithing, "offers to make the helmet fit, and jams it down over her eyes", Work]
+  - [Intimidation, "roars like an angry dead chief, and she sits there stiff with fright", Angry]
   holds: [captive]
   rooms: [Skull washing cave, Slope of loose skulls]
-  after: She sits there with a sour face, her hands and feet locked in shackles on one short chain, the skull in her lap.
+  after: She sits there with a sour mouth, the helmet down over her eyes, her hands and feet locked in shackles on one short chain.
   classic: shackled hand and foot
 - name: Bone tree with red fruits
   concept: A small white tree made of bones, with shining red fruits like glass hanging from its bony fingers.
@@ -127,7 +127,7 @@ curios:
   - [Athletics, climbs up the horn and brings the crown down, Work]
   - [Ranged, shoots the crown off the tip of the horn and catches it, Attack]
   holds: [valuable item]
-  rooms: [Terrace of broken weapons, Helmet lamp hall]
+  rooms: [Terrace of broken weapons, Hall of cut beards]
   after: Both horns of the ox skull are bare.
   classic: crown on a skull
 - name: Herb garden in a skull
@@ -146,7 +146,7 @@ curios:
   - [Artistry, "sings of his old victories, and he tells how to beat his orcs", Work]
   - [Negotiation, "promises him revenge, and he tells how to beat his orcs", Talk]
   holds: [next fight easier]
-  rooms: [Tunnel of glowing eyes, Helmet lamp hall]
+  rooms: [Tunnel of glowing eyes, Hall of cut beards]
   after: The skull is silent and grins contentedly, its mouth shut.
   classic: talking skull
 - name: Crying beast skull
@@ -158,12 +158,12 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Tunnel of glowing eyes, Jawbone arch]
   after: Its eye holes are dry, with two green stripes below them.
-- name: Shaman with a bone warrior
-  concept: An orc man with a red painted face, kneeling and putting together a giant warrior out of bones.
+- name: Shaman reading bones
+  concept: An orc man with a red painted face, bending over a heap of thrown bones in which he reads what the squad will do next.
   kind: person
   skills:
-  - [Doctor, "shows him that the legs are where the arms should be, and he starts again", Talk]
-  - [Lore, "tells him that he has used the bones of an ox, and he takes it all apart", Talk]
+  - [Doctor, explains which of the bones are only from his lunch, Talk]
+  - [Lore, tells him that he is reading them upside down, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Shamans' horn ledge", Skull washing cave]
   after: He sits before a muddled heap of bones and scratches his head.

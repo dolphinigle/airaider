@@ -30,7 +30,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Sea picture court
-  concept: A sunny open court whose high back wall is one great coloured stone picture of ships, waves and dolphins.
+  concept: An open court whose high back wall is one great coloured stone picture of ships, waves and dolphins.
   ground: Small worn stone tiles
   cover: outdoors
   holds: [fight, curio]
@@ -149,15 +149,15 @@ curios:
   holds: [next fight easier]
   rooms: [Carpet roll store, Headless statue corridor]
   after: The twelve knives hang there blunt and full of notches.
-- name: Cushions full of scorpions
-  concept: A waist-high heap of silk cushions with a dozen black scorpions crawling all over it, their tails raised.
+- name: Steaming stone lid
+  concept: A round stone lid full of holes on a low well, scalding steam shooting out of every hole.
   kind: thing
   skills:
-  - [Survival, smokes them out with a burning bundle of herbs, Work]
-  - [Alchemy, "sprinkles a strong oil on the silk, and they all flee from the smell", Work]
+  - [Survival, plugs every hole with wet clay, Work]
+  - [Alchemy, plugs every hole with clay and a powder that hardens it at once, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Carpet roll store, Fig tree hall]
-  after: The heap of cushions lies there clean and soft, without one scorpion.
+  rooms: ["Lamp sellers' steam room", Carpet roll store, Fig tree hall]
+  after: Every hole is closed with a lump of clay, and there is no more steam.
 - name: Shouting carpet seller
   concept: A catfolk man in a gold waistcoat, a rug over his arm and his mouth wide open, shouting so loudly that every guard will come.
   kind: person
@@ -176,12 +176,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Headless statue corridor, Cracked blue dome, Broken water bridge]
   after: It stands there as a tight, quiet roll, with a cord tied around it.
-- name: Fallen marble dolphin
-  concept: A giant marble dolphin, fallen from its fountain, lying right across the way and higher than a person.
+- name: Curtain of hot lamps
+  concept: Hundreds of burning brass lamps hanging on long chains between two columns, so close and so hot that nobody can get through.
   kind: thing
   skills:
-  - [Mining, breaks it in two with a pickaxe, Work]
-  - [Crafting, "saws it through the middle and rolls one half aside", Work]
+  - [Crafting, finds the rope that holds all the chains and pulls them up, Work]
+  - [Athletics, "throws the chains up over the beam, one after the other", Work]
   holds: ["danger: the quest ends"]
   rooms: [Sea picture court, Broken water bridge, Cracked blue dome]
-  after: The dolphin lies there in two halves, with a gap between them wide enough to walk through.
+  after: The lamps hang high up under the beam between the two columns, and the way below them is free.

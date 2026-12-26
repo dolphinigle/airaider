@@ -54,8 +54,8 @@
    ]
   },
   {
-   "name": "Twisted trees",
-   "concept": "Giant tree trunks squeezed so hard by vines that they are twisted like screws.",
+   "name": "Squeezed trees",
+   "concept": "Giant tree trunks squeezed so hard by vines that they bulge like strings of sausages.",
    "ground": "Damp dead leaves",
    "cover": "outdoors",
    "holds": [
@@ -104,8 +104,8 @@
    ]
   },
   {
-   "name": "Pulled-down giant tree",
-   "concept": "The biggest tree of the jungle lying on its side, its torn-up roots standing like a castle wall.",
+   "name": "Cracked jungle fort",
+   "concept": "An old stone fort in the grip of vines as thick as towers, its walls cracked open like a nut.",
    "ground": "Bare torn-up earth",
    "cover": "outdoors",
    "holds": [
@@ -170,7 +170,7 @@
     "loot box"
    ],
    "rooms": [
-    "Twisted trees",
+    "Squeezed trees",
     "Strangled stone god"
    ],
    "after": "The vines hang open like an empty hand, and the box is gone."
@@ -229,18 +229,18 @@
    "classic": "tied to a post"
   },
   {
-   "name": "Ironwood log",
-   "concept": "A thick black log that shines like iron, with a broken saw and two blunt axes stuck in it.",
+   "name": "Beating vine knot",
+   "concept": "A knot of thick green vines as big as a barrel, beating slowly like a heart.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "splits it with iron wedges and a heavy hammer",
+     "Nature",
+     "strokes the knot until it stops, and cuts out its green heart",
      "Work"
     ],
     [
      "Smithing",
-     "cuts it up with a saw made for iron",
+     "snips the vines with big shears and takes out the green heart",
      "Work"
     ]
    ],
@@ -249,9 +249,9 @@
    ],
    "rooms": [
     "Vine cutters' camp",
-    "Twisted trees"
+    "Squeezed trees"
    ],
-   "after": "Only the broken saw and the two blunt axes are left, lying between a few black splinters."
+   "after": "The knot of vines is brown, slack and still."
   },
   {
    "name": "Cocoa tree",
@@ -349,7 +349,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Twisted trees",
+    "Squeezed trees",
     "Bent watchtower"
    ],
    "after": "The ant hill stands empty, with only a few pieces of leaf on it."
@@ -426,7 +426,7 @@
    ],
    "rooms": [
     "Vine tunnel",
-    "Twisted trees",
+    "Squeezed trees",
     "Bent watchtower"
    ],
    "after": "The tree stands straight again, with the empty rope loop dangling from its top.",

@@ -29,7 +29,7 @@ rooms:
   holds: [fight, curio]
   classic: pawn shop
 - name: Church without a roof
-  concept: A small stone church open to the sky, with outlaws' hammocks and washing hung between its broken arches.
+  concept: A small stone church open to the sky, with three fishing boats resting on its benches and nets hung between its broken arches.
   ground: Worn stone slabs
   cover: half covered
   holds: [fight, curio]
@@ -92,15 +92,15 @@ curios:
   rooms: [Church without a roof, Broken lighthouse]
   after: She stands straight in front of the drum and salutes with a smile, a new red badge on her coat.
   classic: deserter
-- name: Forger
-  concept: A neat woman with ink on her fingers, sitting on a chair at a small desk and painting a false royal letter.
+- name: Royal letter forger
+  concept: A neat woman with ink on her fingers, sitting at a small desk and hanging a red ribbon and a seal on a false royal letter.
   kind: person
   skills:
-  - [Lore, "shows her a mistake in the king's title, and she gives up in shame", Talk]
-  - [Roguery, creeps up and ties her to her chair, Walk]
+  - [Artistry, copies her own signature so perfectly that she gives up in awe, Work]
+  - [Roguery, creeps up and ties her hands with her own red ribbon, Walk]
   holds: [captive]
   rooms: [Row of cellars, Pawn shop]
-  after: She sits tied to her chair with rope and pouts, one of her own red stamps printed on her forehead.
+  after: She sits at her desk and pouts, her hands tied with red ribbon and one of her own seals stamped on her forehead.
 - name: Lighthouse lens
   concept: A huge round lens of thick cut glass in a rusty brass frame, as high as a person, throwing small rainbows.
   kind: thing
@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Dry harbour, Flooded market hall]
   after: Only fish bones are left on the grill, over cold grey coals.
-- name: Rack of fishing nets
-  concept: A wooden drying rack hung with strong brown fishing nets, round lead weights along their edges.
+- name: Barrel of fish glue
+  concept: An open barrel of thick brown fish glue with a wide brush in it, once used by the town's boat builders.
   kind: thing
   skills:
-  - [Survival, shows everyone how to catch a man with a net, Work]
-  - [Ranged, teaches everyone to throw a net from ten steps away, Work]
+  - [Survival, "fills it into little pots, to throw under the boots of the outlaws", Work]
+  - [Alchemy, "makes it so strong that any boot sticks fast, and fills a pot for everyone", Work]
   holds: [next fight easier]
   rooms: [Dry harbour, Broken lighthouse]
-  after: The rack is bare, with one lead weight lying under it.
+  after: The barrel is empty, with the brush stuck fast to its bottom.
 - name: Shaking brandy still
   concept: A round copper still on a hot fire, shaking and glowing red, with steam shooting out of every seam.
   kind: thing
@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Half a house, Brandy cellar]
   after: The wooden fist lies on the ground in front of the open, empty cupboard.
-- name: Boat across the street
-  concept: A big old fishing boat that a storm has thrown ashore, lying on its side and blocking the whole way.
+- name: Wall of sailcloth
+  concept: "A huge patched sail, stretched tight between two ship's masts and closing the whole street."
   kind: thing
   skills:
-  - [Melee, chops a way through the hull with an axe, Attack]
-  - [Mining, breaks through the rotten hull with a pickaxe, Work]
+  - [Tailoring, unpicks the long seam in its middle, Work]
+  - [Melee, slits it open from top to bottom with one stroke, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Sailcloth street, Broken town arch]
-  after: There is a hole as big as a door right through the hull of the boat.
+  after: The sail hangs open in the middle like the door of a tent, wide enough to walk through.

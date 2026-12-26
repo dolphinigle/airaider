@@ -229,18 +229,18 @@
    "after": "He kneels there grumbling, his fur coat on back to front and its long sleeves knotted behind him like a straitjacket."
   },
   {
-   "name": "Frost crystal",
-   "concept": "A cluster of pale blue crystals as high as a person, growing out of a rock and glowing with cold.",
+   "name": "Lamp post with frost roses",
+   "concept": "A black iron lamp post, thickly overgrown with pale blue crystals of frost, shaped like big roses and glowing with cold.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "breaks the crystals off at the root",
+     "breaks the crystal roses off one by one",
      "Work"
     ],
     [
      "Crafting",
-     "saws them off one by one and wraps them in cloth",
+     "saws the crystal roses off and wraps them in cloth",
      "Work"
     ]
    ],
@@ -251,7 +251,7 @@
     "Ice bridge",
     "Frozen waterfall hall"
    ],
-   "after": "Only short grey stumps are left on the rock, and the glow is gone.",
+   "after": "The black lamp post is bare, without a single frost rose.",
    "classic": "frost crystal"
   },
   {
@@ -407,18 +407,18 @@
    "after": "A thick grey cloth covers the whole mirror."
   },
   {
-   "name": "White bear guard",
-   "concept": "A huge white bear with red eyes and frost in its fur, standing on its hind legs with its jaws wide open.",
+   "name": "Giant ermine",
+   "concept": "A snow-white ermine as long as a person, its back arched and its black-tipped tail on end, hissing with needle-sharp teeth.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "feeds it fish out of the hand until it is full and sleepy",
+     "rolls it one raw egg after another until it is full",
      "Work"
     ],
     [
      "Cooking",
-     "fries it a big pan of fish",
+     "fries it a big pan of eggs",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Giant ice stairway",
     "Palace front"
    ],
-   "after": "It lies asleep on its full belly, with a few fish bones in front of its nose."
+   "after": "It lies curled up like a thick fur collar, fast asleep, with a few eggshells in front of its nose."
   },
   {
    "name": "Frozen gate",

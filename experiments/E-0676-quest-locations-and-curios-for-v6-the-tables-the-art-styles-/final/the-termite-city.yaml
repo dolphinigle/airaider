@@ -12,13 +12,13 @@ rooms:
   ground: Dusty old cobblestones
   cover: outdoors
   holds: [fight, curio]
-- name: Chewed market hall
-  concept: An open market hall whose great roof beams have been chewed as thin as twigs, daylight falling through everywhere.
+- name: Clay-covered market
+  concept: A market square whose stalls, barrels and wagons have been covered with red clay, so that only their shapes are left.
   ground: Worn stone slabs
-  cover: half covered
+  cover: outdoors
   holds: [fight, curio]
 - name: Potters' yard
-  concept: A walled yard with round brick kilns and long stone shelves full of painted pots.
+  concept: A walled yard with old brick kilns, where red termite mounds have grown into crooked copies of the painted pots beside them.
   ground: Baked yellow clay
   cover: outdoors
   holds: [fight, curio]
@@ -47,8 +47,8 @@ rooms:
   ground: Hard red clay
   cover: indoors
   holds: [fight, curio]
-- name: Mosaic court
-  concept: A sunken court with a wall-high mosaic of a golden sun and blue birds, red clay creeping over its edges.
+- name: Court of clay pipes
+  concept: A sunken court where red clay pipes as thick as barrels run over the walls from house to house.
   ground: Small coloured stones
   cover: outdoors
   holds: [fight, curio]
@@ -70,7 +70,7 @@ curios:
   - [Mining, levers the lion up with an iron bar, Work]
   - [Athletics, lifts the lion just long enough, Work]
   holds: [recruit]
-  rooms: [Termite aqueduct, Mosaic court]
+  rooms: [Termite aqueduct, Court of clay pipes]
   after: She stands beside the stone lion with a big smile, dusty, the sketchbook under her arm.
   classic: person under rubble
 - name: Jewel thief with an eyeglass
@@ -80,7 +80,7 @@ curios:
   - [Survival, catches him with a lasso and winds the rest of the rope round him, Work]
   - [Intimidation, roars at him to put the ruby back and hold still, Angry]
   holds: [captive]
-  rooms: [Mosaic court, Street of clay towers]
+  rooms: [Court of clay pipes, Street of clay towers]
   after: He sits against the stone head, roped tightly from his shoulders to his knees, the ruby back in the crown.
   classic: jewel thief; rope from shoulders to knees
 - name: Wooden merchant
@@ -90,7 +90,7 @@ curios:
   - [Lore, "knows where rich merchants hid their gold, and finds the flap in his belly", Work]
   - [Crafting, saws a neat flap into his belly, Work]
   holds: [gold]
-  rooms: [Chewed market hall, Chewed townhouse]
+  rooms: [Clay-covered market, Chewed townhouse]
   after: A flap in his wooden belly hangs open, and he is hollow and empty.
 - name: Stack of clay pots
   concept: A high stack of painted clay pots, the corner of a small iron box showing in a cracked one.
@@ -99,7 +99,7 @@ curios:
   - [Melee, smashes pot after pot with a club, Attack]
   - [Ranged, shoots the pots to pieces from a safe distance, Attack]
   holds: [loot box]
-  rooms: [Chewed market hall, "Termites' mushroom cellar"]
+  rooms: [Clay-covered market, Termites' mushroom cellar]
   after: Only a heap of broken pots is left, and the iron box is gone.
   classic: clay pots to smash
 - name: Black ironwood post
@@ -118,7 +118,7 @@ curios:
   - [Artistry, picks out the most beautiful ones, Work]
   - [Tailoring, "wraps every tile in soft cloth, so that none of them breaks", Work]
   holds: [goods]
-  rooms: ["Potters' yard", Mosaic court]
+  rooms: [Potters' yard, Court of clay pipes]
   after: The stone block is bare except for two cracked tiles.
 - name: Golden face in clay
   concept: A lump of red termite clay on a marble pillar, with half of a golden face looking out of it.
@@ -154,7 +154,7 @@ curios:
   - [Magic, lets the bell float gently down to the ground, Attack]
   - [Athletics, lets the bell down slowly on a thick rope, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Chewed market hall, Clay-tower gate]
+  rooms: [Clay-covered market, Clay-tower gate]
   after: The bronze bell stands safely on the ground under its thin wooden frame.
 - name: Drumming termite
   concept: A pale termite as big as a pig, banging its huge head on a hollow beam to raise the alarm.

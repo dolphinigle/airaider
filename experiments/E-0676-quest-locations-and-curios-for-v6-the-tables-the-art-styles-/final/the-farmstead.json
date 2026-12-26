@@ -206,17 +206,17 @@
   },
   {
    "name": "Farm looter",
-   "concept": "An orc woman loading a wheelbarrow with the farmer's pans, candlesticks and wall clock.",
+   "concept": "An orc woman tying the farmer's pans, candlesticks and wall clock into a tablecloth, a big horse collar leaning beside her.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "offers to push the loot for her if she sits on top of it",
+     "tells her that the horse collar is the finest necklace on the farm, and she puts it on",
      "Talk"
     ],
     [
      "Intimidation",
-     "roars so loudly that she falls backwards into the wheelbarrow",
+     "roars so loudly that she holds quite still for the horse collar",
      "Angry"
     ]
    ],
@@ -227,7 +227,7 @@
     "Farmhouse kitchen",
     "Potato cellar"
    ],
-   "after": "She lies in the wheelbarrow on top of the loot, glaring, her wrists and ankles roped."
+   "after": "She sits beside her bundle and glares, the horse collar jammed down over her arms and her wrists roped together."
   },
   {
    "name": "Fence with boar bristles",

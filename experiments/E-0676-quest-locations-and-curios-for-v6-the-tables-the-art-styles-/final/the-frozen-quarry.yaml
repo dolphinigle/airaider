@@ -64,7 +64,7 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Rebel leader
+- name: Rebel with a plan
   concept: A wolfkin man in a torn fur coat, kneeling at a low stone block and planning a rebellion on it with pebbles.
   kind: person
   skills:
@@ -79,7 +79,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up behind her and throws a loop of rope over her, Walk]
-  - [Athletics, runs around her with a long rope until she is wound up like a spool, Work]
+  - [Athletics, holds her fast with one arm and winds the rope around her with the other, Work]
   holds: [captive]
   rooms: ["Overseers' warm cabin", Stone saw shed]
   after: She sits there furious, wound up in rope from her shoulders to her knees, her hands tied, her feet still in the tub.

@@ -39,8 +39,8 @@ rooms:
   ground: Flat black rock
   cover: outdoors
   holds: [fight, curio]
-- name: Inside a broken ship
-  concept: The belly of a wrecked ship, its curved ribs like a long hall, with daylight falling through the holes in its planks.
+- name: Room on its side
+  concept: The inside of a ship that lies on its side, with a door in the ceiling, and tables and hammocks sticking out of the wall.
   ground: Sandy old planks
   cover: indoors
   holds: [fight, curio]
@@ -94,11 +94,11 @@ curios:
   after: She sits on the keg with a sound wooden leg stretched out, a wide grin and her hat in the air.
   classic: pirate
 - name: Wreck looter
-  concept: An elf woman with a drowned man's gold watches on her arms, kneeling beside an upright iron anchor and counting stolen rings.
+  concept: An elf woman in wet trousers, kneeling beside an upright iron anchor and going through a drowned passenger's suitcase.
   kind: person
   skills:
-  - [Negotiation, "bets that she cannot lift the anchor, and chains her to it while she tries", Talk]
-  - [Intimidation, roars at her to drop the rings and put her arms around the anchor, Angry]
+  - [Negotiation, "gives her the anchor as her share of the wreck, and chains her wrists around it at once", Talk]
+  - [Intimidation, roars at her to leave the suitcase and put her arms around the anchor, Angry]
   holds: [captive]
   rooms: [Field of anchors, Ship in the cliff]
   after: She kneels there hugging the anchor, her wrists chained together around it, and pouts.
@@ -112,15 +112,15 @@ curios:
   holds: [material]
   rooms: [Grey beach, Ship in the cliff]
   after: The snails sit on a clean grey rock, and the purple dye is gone.
-- name: Mast full of mussels
-  concept: The stump of a mast standing in the sand, covered from top to bottom with fat blue mussels.
+- name: Crate of ship's pulleys
+  concept: An open crate half sunk in the sand, full of good wooden pulleys with brass hooks.
   kind: thing
   skills:
-  - [Cooking, "picks the ones that are tightly shut, for only those are good", Work]
-  - [Athletics, climbs up and scrapes them all into a sack, Work]
+  - [Crafting, tries every wheel and packs the ones that still turn, Work]
+  - [Smithing, scrapes the green off the brass hooks and packs them up, Work]
   holds: [goods]
   rooms: [Grey beach, Field of anchors]
-  after: The mast stands there bare, with a few broken shells at its foot.
+  after: The crate is empty except for wet sand.
 - name: Skeleton parrot
   concept: The skeleton of a parrot sitting on an upright oar, with three red feathers left and a big diamond in its beak.
   kind: animal
@@ -156,7 +156,7 @@ curios:
   - [Cooking, "pours boiling water over them, and they go limp", Work]
   - [Spirit, sends the little souls of the fish back to the sea, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Washed-up cargo, Inside a broken ship]
+  rooms: [Washed-up cargo, Room on its side]
   after: The fish bones lie still in the barrel with closed mouths.
 - name: Skeleton digging up friends
   concept: A skeleton sailor with a shovel, digging his crew out of a heap of sand, two bony arms already waving beside him.
@@ -174,7 +174,7 @@ curios:
   - [Animal Handling, feeds it fish on a long stick until it is full, Work]
   - [Ranged, shoots at the claws until it pulls them in, Attack]
   holds: ["danger: one injury"]
-  rooms: [Ship in the cliff, Inside a broken ship]
+  rooms: [Ship in the cliff, Room on its side]
   after: Its claws are pulled in, and the skull looks out of two dark, empty eyes.
 - name: Wall of driftwood
   concept: A wall of beams, broken planks and tangled ropes, twice as high as a person, piled up across the way by the storms.

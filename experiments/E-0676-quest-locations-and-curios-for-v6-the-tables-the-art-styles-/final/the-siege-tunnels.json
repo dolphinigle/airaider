@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Air shaft",
-   "concept": "The bottom of a deep square shaft, with long ladders on its walls, a canvas air pipe and a small patch of daylight far above.",
+   "name": "Bucket chain shaft",
+   "concept": "The bottom of a square shaft, where an endless chain of buckets full of earth goes up towards a small patch of light.",
    "ground": "Dry packed earth",
    "cover": "indoors",
    "holds": [
@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Diggers' sleeping holes",
-   "concept": "A high clay wall dug out into three rows of sleeping holes, like shelves, with blankets, candles and muddy boots.",
+   "name": "Wheelbarrow beds",
+   "concept": "A low clay cave with two rows of wheelbarrows made up as beds, each with a blanket, a pillow and a pair of muddy boots.",
    "ground": "Flattened clay",
    "cover": "indoors",
    "holds": [
@@ -45,7 +45,7 @@
   },
   {
    "name": "Caved-in tunnel",
-   "concept": "A wide tunnel where the roof has come down, with snapped beams sticking out of a slope of earth and stones.",
+   "concept": "A wide tunnel where a castle tower has broken through the roof, its battlements and flagpole sticking out of a slope of earth.",
    "ground": "Dusty bare clay",
    "cover": "indoors",
    "holds": [
@@ -171,8 +171,8 @@
     "loot box"
    ],
    "rooms": [
-    "Diggers' sleeping holes",
-    "Air shaft"
+    "Wheelbarrow beds",
+    "Bucket chain shaft"
    ],
    "after": "One place in the row of lunch boxes is empty."
   },
@@ -248,7 +248,7 @@
     "material"
    ],
    "rooms": [
-    "Air shaft",
+    "Bucket chain shaft",
     "Tunnel mouth",
     "Listening room"
    ],
@@ -276,7 +276,7 @@
    "rooms": [
     "Tunnel mouth",
     "Timbered tunnel",
-    "Air shaft"
+    "Bucket chain shaft"
    ],
    "after": "The long rack is bare."
   },
@@ -300,7 +300,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Diggers' sleeping holes",
+    "Wheelbarrow beds",
     "Broken castle larder"
    ],
    "after": "Only a ring of old wax is left on top of the barrel."
@@ -325,7 +325,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Air shaft",
+    "Bucket chain shaft",
     "Timbered tunnel"
    ],
    "after": "The bellows lie flat in their frame, and no air comes out of the pipe."
@@ -357,18 +357,18 @@
    "after": "The barrel is burnt black and empty, with one last thin thread of smoke."
   },
   {
-   "name": "Burning powder barrel",
-   "concept": "A big powder barrel with a burning fuse on its lid, the sparks already very close to the hole.",
+   "name": "Burning fuse on reel",
+   "concept": "A big wooden reel of fuse beside a small powder keg, its end already burning and only a hand's width long.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "snips the fuse off with scissors",
+     "snips the burning end off with scissors",
      "Work"
     ],
     [
      "Melee",
-     "cuts the fuse off with one quick stroke",
+     "cuts the burning end off with one quick stroke",
      "Attack"
     ]
    ],
@@ -379,7 +379,7 @@
     "Gunpowder cave",
     "Broken castle larder"
    ],
-   "after": "Only a short dead end of the fuse is left on the lid.",
+   "after": "The reel and the keg stand there, the fuse between them cut and dead.",
    "classic": "gunpowder barrel with a burning fuse"
   },
   {
@@ -433,18 +433,18 @@
    "after": "All six shovels stand still, with an iron bolt stuck between the cogs."
   },
   {
-   "name": "Earth slide with cart",
-   "concept": "A steep heap of fallen earth and broken beams filling the whole way, the back of a hand cart sticking out of it.",
-   "kind": "thing",
+   "name": "Stubborn pit pony",
+   "concept": "A shaggy brown pony harnessed to a cart full of earth, standing right across the way and refusing to take one step.",
+   "kind": "animal",
    "skills": [
     [
-     "Mining",
-     "digs a way through and holds it up with beams",
+     "Animal Handling",
+     "scratches its ears, gives it a carrot and leads it aside",
      "Work"
     ],
     [
-     "Crafting",
-     "builds a safe passage through it out of new beams",
+     "Cooking",
+     "lures it aside with the sweetest carrots out of the soup pot",
      "Work"
     ]
    ],
@@ -456,8 +456,7 @@
     "Tunnel under the moat",
     "Gunpowder cave"
    ],
-   "after": "An opening framed with beams leads right through the heap, beside the stuck hand cart.",
-   "classic": "cave-in with a hand cart"
+   "after": "The pony and its cart stand at the side of the way, the pony munching a carrot, and the way is free."
   }
  ]
 }

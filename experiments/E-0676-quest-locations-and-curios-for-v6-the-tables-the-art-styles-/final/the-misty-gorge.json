@@ -229,18 +229,18 @@
    "after": "The dragon's mouth hangs wide open, and the box is gone."
   },
   {
-   "name": "Rock with dragon scales",
-   "concept": "A pointed rock with shining green scales stuck all over it, where a river dragon has scratched its back.",
+   "name": "River dragon's whiskers",
+   "concept": "A wet wooden post with the long blue whiskers of a river dragon wound around it, as thick as ropes and shining like silk.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "levers the scales off with the tip of a pickaxe",
+     "Tailoring",
+     "winds the whiskers up into a neat ball",
      "Work"
     ],
     [
-     "Tailoring",
-     "picks the scales off and sews them into a cloth",
+     "Athletics",
+     "runs around the post until the last whisker is off",
      "Work"
     ]
    ],
@@ -251,7 +251,7 @@
     "River god's cave",
     "Chain bridge narrows"
    ],
-   "after": "Only deep scratches are left on the bare rock."
+   "after": "The wet wooden post is bare."
   },
   {
    "name": "Crate of porcelain",

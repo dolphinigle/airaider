@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Glowing rune corridor",
-   "concept": "A low, narrow corridor whose walls are carved all over with lines of glowing blue runes.",
+   "name": "Stone vein corridor",
+   "concept": "A low, narrow corridor with stone pipes as thick as barrels along its walls, red light pulsing through them like blood.",
    "ground": "Smooth black stone",
    "cover": "indoors",
    "holds": [
@@ -248,7 +248,7 @@
    ],
    "rooms": [
     "Stone knee joint",
-    "Glowing rune corridor"
+    "Stone vein corridor"
    ],
    "after": "The short iron axle stands there without a wheel."
   },
@@ -298,7 +298,7 @@
    ],
    "rooms": [
     "Tied-down dining room",
-    "Glowing rune corridor"
+    "Stone vein corridor"
    ],
    "after": "The three brass rings turn on their stand with nothing in the middle."
   },

@@ -14,8 +14,8 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
   classic: gate of heaven
-- name: Rainbow bridge
-  concept: A broad bridge made of rainbow light, arching from one bank of clouds to the next.
+- name: Unfinished rainbow
+  concept: A broad rainbow that stops halfway over the clouds, with ladders, scaffolding and seven giant paint pots at its end.
   ground: A flat cloud bank
   cover: outdoors
   holds: [fight, curio]
@@ -138,7 +138,7 @@ curios:
   - [Cooking, brews a hot tea with the water and gives everyone a cup, "Work, then all Rest"]
   - [Doctor, "washes everyone's wounds with the water, and they close", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Angels' dining terrace", Rainbow bridge]
+  rooms: [Angels' dining terrace, Unfinished rainbow]
   after: The golden fountain is dry, with the walking sticks and spectacles still on its edge.
 - name: Lonely defence lawyer
   concept: A thin man in a dusty black gown behind a desk of law books, waiting for the first client of his life.
@@ -183,5 +183,5 @@ curios:
   - [Negotiation, "convinces him that the judges have sent for the squad, and he puts out his sword", Talk]
   - [Alchemy, "puts the sword out with a flask of foam, and he gives way", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Rainbow bridge, Thunder cellar, Hole in the clouds]
+  rooms: [Unfinished rainbow, Thunder cellar, Hole in the clouds]
   after: He bows beside one of the posts, his sword only smoking, and the way between them is free.

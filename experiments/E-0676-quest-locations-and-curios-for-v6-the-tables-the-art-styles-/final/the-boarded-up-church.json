@@ -55,8 +55,8 @@
    ]
   },
   {
-   "name": "Priests' dressing room",
-   "concept": "A narrow panelled room with tall open cupboards of white and golden robes, and one barred window.",
+   "name": "Survivors' weapon room",
+   "concept": "A narrow panelled room full of weapons made from church things: sharpened candlesticks, shields cut from doors and clubs from chair legs.",
    "ground": "Creaking oak boards",
    "cover": "indoors",
    "holds": [
@@ -301,7 +301,7 @@
    ],
    "rooms": [
     "Church of piled benches",
-    "Priests' dressing room"
+    "Blocked crypt stairs"
    ],
    "after": "He goes on blessing everyone with a broom in his hand."
   },
@@ -377,7 +377,8 @@
    ],
    "rooms": [
     "Barricaded church porch",
-    "Blocked crypt stairs"
+    "Blocked crypt stairs",
+    "Survivors' weapon room"
    ],
    "after": "The bench lies on the ground under its frame, and the ropes hang loose."
   },
@@ -402,8 +403,7 @@
    ],
    "rooms": [
     "Church of piled benches",
-    "Coloured light chapel",
-    "Priests' dressing room"
+    "Coloured light chapel"
    ],
    "after": "He sits at the organ with closed eyes and his hands in his lap, listening to the silence."
   },
@@ -457,7 +457,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Priests' dressing room",
+    "Survivors' weapon room",
     "Bell tower foot",
     "Church roof walk"
    ],

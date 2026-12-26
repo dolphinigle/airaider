@@ -46,7 +46,7 @@
   },
   {
    "name": "Ruined castle kitchen",
-   "concept": "A high kitchen with three fireplaces as big as gates, daylight falling down through the broken chimneys.",
+   "concept": "A round kitchen built under one single giant chimney, its walls black with soot, daylight falling down from far above.",
    "ground": "Sooty flagstones",
    "cover": "indoors",
    "holds": [
@@ -56,7 +56,7 @@
   },
   {
    "name": "Old training ground",
-   "concept": "A walled yard with rotten straw dummies, broken lances and a small wooden stand with torn flags.",
+   "concept": "A walled yard with a small wooden practice castle in it, its towers leaning and stuck full of old arrows.",
    "ground": "Trodden sand",
    "cover": "outdoors",
    "holds": [
@@ -76,7 +76,7 @@
   },
   {
    "name": "Knights' bedroom",
-   "concept": "A long room with a row of broken beds, and a faded shield on the wall above each one.",
+   "concept": "A long room with a row of broken beds, an old suit of armour tucked up under the blanket in every one.",
    "ground": "Worn oak boards",
    "cover": "indoors",
    "holds": [
@@ -116,8 +116,8 @@
    ]
   },
   {
-   "name": "Throne in the oak",
-   "concept": "A throne room without a back wall, where a mighty oak has grown up under the throne and lifted it high.",
+   "name": "Throne at the edge",
+   "concept": "A throne room broken off in the middle, its stone throne at the very edge and the long royal carpet hanging down over the drop.",
    "ground": "Wide marble floor",
    "cover": "half covered",
    "holds": [
@@ -255,19 +255,19 @@
    "after": "The block of wall has a deep, dark hole in it, and the claw is gone."
   },
   {
-   "name": "Apple tree in a wagon",
-   "concept": "An apple tree that has grown right through an old wagon, full of ripe red apples.",
+   "name": "Tree stump full of walnuts",
+   "concept": "A hollow tree stump filled to its edge with walnuts, the winter store of some very busy squirrels.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "picks the ripe ones and packs them in straw",
+     "picks out the good ones and leaves the squirrels their share",
      "Work"
     ],
     [
-     "Ranged",
-     "brings the highest apples down, one shot after the other",
-     "Attack"
+     "Survival",
+     "fills them into sacks and leaves a handful for the squirrels",
+     "Work"
     ]
    ],
    "holds": [
@@ -277,7 +277,7 @@
     "Castle hill",
     "Ivy courtyard"
    ],
-   "after": "The tree still grows out of the wagon, without a single apple."
+   "after": "Only a small handful of walnuts is left in the stump."
   },
   {
    "name": "Ghost of a hero",

@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Ranger in a snare
-  concept: An elf woman in ranger's green, hanging upside down by one foot from a bent young tree, her arms folded and her face annoyed.
+- name: Ranger with dug-up traps
+  concept: An elf woman in ranger's green, sitting worn out beside a man-high heap of iron traps that she has dug up all alone.
   kind: person
   skills:
-  - [Athletics, "climbs the tree, cuts the rope and lets her down gently", Work]
-  - [Melee, cuts the rope with one blow and catches her, Attack]
+  - [Leadership, tells her that a whole company clears a forest faster than one woman, Talk]
+  - [Smithing, helps her to hammer the last traps to pieces, Work]
   holds: [recruit]
   rooms: [Snare thicket, Birches with nets]
-  after: She stands beside the straight young tree with a wide smile, the cut rope over her shoulder.
+  after: She sits on top of the heap of traps, laughing, her bow over her shoulder and a travel bag on her back.
   classic: forest ranger
 - name: Trapper with bird whistles
   concept: A catfolk man in trapper's leathers, sitting on a tree stump and trying out a row of wooden bird whistles.
@@ -110,15 +110,15 @@ curios:
   holds: [material]
   rooms: [Snare thicket, Birches with nets]
   after: The old stump is bare, with a few green leaves at its foot.
-- name: Netted pedlar's cart
-  concept: A pedlar's handcart full of pans, lamps, brushes and ribbons, with a big net thrown over it.
+- name: Barrel of bird seed
+  concept: An open barrel full of sunflower seeds and yellow corn, bait for a hundred bird traps.
   kind: thing
   skills:
-  - [Tailoring, "unpicks the net knot by knot, so that nothing falls out and breaks", Work]
-  - [Survival, cuts the net away and ties the goods into bundles for the road, Work]
+  - [Nature, sorts out the seeds that will still grow and fills them into bags, Work]
+  - [Survival, "fills it into sacks of waxed cloth, so that it stays dry", Work]
   holds: [goods]
   rooms: [Tree of caught things, Funnel of fences]
-  after: The handcart stands empty, with the cut net hanging from its side.
+  after: The barrel is empty except for a few husks.
 - name: Hound with a slipper
   concept: A big spotted hound lying down and chewing on a lady's slipper covered with diamonds.
   kind: animal

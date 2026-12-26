@@ -55,7 +55,7 @@
   },
   {
    "name": "Goat cave",
-   "concept": "A low, wide cave with hay racks, wooden stalls and rows of little bells on hooks.",
+   "concept": "A low, wide cave with narrow goat paths cut in zigzags up its walls, and a little heap of hay on every ledge.",
    "ground": "Straw on bare rock",
    "cover": "half covered",
    "holds": [
@@ -95,7 +95,7 @@
   },
   {
    "name": "Windy flag platform",
-   "concept": "A high wooden platform with a forest of torn flags on crooked poles, and nothing but clouds behind it.",
+   "concept": "A high wooden platform with a forest of torn flags on crooked poles, and nothing but sky behind it.",
    "ground": "Wide snowy planks",
    "cover": "outdoors",
    "holds": [
@@ -411,13 +411,13 @@
    "skills": [
     [
      "Animal Handling",
-     "throws it a ball of wool until it wants to play",
+     "pushes a frozen fish over to it, slowly, without looking into its eyes",
      "Work"
     ],
     [
-     "Magic",
-     "lets a spot of light dance on the ground, and it chases it until it is tired",
-     "Attack"
+     "Cooking",
+     "thaws a frozen fish over a torch until it smells good, and throws it over",
+     "Work"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Goat cave",
     "Windy flag platform"
    ],
-   "after": "It lies on its back like a house cat, playing with its own tail."
+   "after": "It lies there with its long, thick tail around it and a big fish between its front paws."
   },
   {
    "name": "Broken bathtub lift",

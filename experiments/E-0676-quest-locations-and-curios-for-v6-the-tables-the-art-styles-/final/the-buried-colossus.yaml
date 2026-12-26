@@ -32,7 +32,7 @@ rooms:
   ground: Scratched metal floor
   cover: indoors
   holds: [fight, curio]
-- name: Rib hall
+- name: Bronze rib hall
   concept: A high hall between curved bronze ribs, with thin sunbeams and streams of sand falling in through rusty holes.
   ground: Bronze under thin sand
   cover: indoors
@@ -72,15 +72,15 @@ curios:
   holds: [gold]
   rooms: [Trench along the giant, Bronze shoulder]
   after: There is a big gap in the row of bronze teeth where the golden one was.
-- name: Vulture on a box
-  concept: A big bald vulture sitting with spread wings on a small locked box, on top of a flat rock.
-  kind: animal
+- name: Giant's oil can
+  concept: The bronze giant's oil can, as high as a person, with a small locked box stuck deep in its wide funnel.
+  kind: thing
   skills:
-  - [Animal Handling, "slips a falconer's hood over its head, and it sits still", Work]
-  - [Tailoring, "sews a leather hood and slips it over its head, and it sits still", Work]
+  - [Tailoring, fishes the box out with a loop of strong thread, Work]
+  - [Crafting, "unscrews the bottom of the funnel, and the box drops out", Work]
   holds: [loot box]
   rooms: ["Treasure hunters' tents", Bronze knee]
-  after: It sits quietly on the bare rock with a leather hood over its head, and the box is gone.
+  after: The wide funnel of the oil can is empty.
 - name: Inventor with broken machine
   concept: A catfolk woman with goggles on her head, kneeling in despair before a two-legged riding machine that has lost one leg.
   kind: person
@@ -108,7 +108,7 @@ curios:
   - [Mining, "breaks the crystal out in big pieces", Work]
   - [Magic, "cracks the crystal with a ray of cold", Attack]
   holds: [material]
-  rooms: [Trench along the giant, Rib hall]
+  rooms: [Trench along the giant, Bronze rib hall]
   after: Only the empty bronze ring stands there.
 - name: Blocks of salt
   concept: A high stack of white salt blocks, tied up with rope beside an old camel saddle.
@@ -135,7 +135,7 @@ curios:
   - [Alchemy, "cleans the water with a powder, and everyone drinks", "Work, then all Rest"]
   - [Nature, "clears the water with crushed tree seeds, and everyone drinks", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Belly furnace, Rib hall]
+  rooms: [Belly furnace, Bronze rib hall]
   after: The tap is open and dry, and the tin cups lie empty under it.
 - name: Red button
   concept: A big, brightly glowing red button on top of a thick bronze post.
@@ -172,7 +172,7 @@ curios:
   - [Survival, "throws a loop of rope into the brushes, and they wind themselves tight", Work]
   - [Ranged, "shoots an arrow with a rope on it into the brushes, and they wind themselves tight", Attack]
   holds: ["danger: one injury"]
-  rooms: [Hip joint room, Rib hall, "Giant's tool room"]
+  rooms: [Hip joint room, Bronze rib hall, "Giant's tool room"]
   after: It stands still, a thick rope wound tightly around all three brushes.
 - name: Giant bronze hand
   concept: A giant bronze hand standing across the way, its fingers set on the ground like the bars of a fence.

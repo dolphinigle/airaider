@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Pink crystal cave",
-   "concept": "A round cave lined with pink salt crystals as big as people, glowing in the light of one lamp.",
+   "name": "Salt lamp cave",
+   "concept": "A round cave with hundreds of carved lamps of pink salt on its ledges, each glowing softly from a candle inside.",
    "ground": "Flat pink salt",
    "cover": "indoors",
    "holds": [
@@ -96,9 +96,9 @@
   },
   {
    "name": "Salt mountain hall",
-   "concept": "A high round hall with a mountain of loose salt in it, and daylight falling through a hole in the roof.",
+   "concept": "A high round hall with a mountain of loose salt in it, and plank paths leading up in zigzags to its white top.",
    "ground": "Trodden white salt",
-   "cover": "half covered",
+   "cover": "indoors",
    "holds": [
     "fight",
     "curio"
@@ -225,7 +225,7 @@
    "rooms": [
     "Green salt lake",
     "White stair shaft",
-    "Pink crystal cave"
+    "Salt lamp cave"
    ],
    "after": "There is a square hole in the middle of the crystals, and the box is gone."
   },
@@ -249,7 +249,7 @@
     "material"
    ],
    "rooms": [
-    "Pink crystal cave",
+    "Salt lamp cave",
     "Green salt lake"
    ],
    "after": "The boulder is bare and white, with small holes where the stars were."
@@ -305,18 +305,18 @@
    "after": "The statue's neck is as thin as a carrot, and the golden chain is gone."
   },
   {
-   "name": "Potatoes in hot salt",
-   "concept": "A wide iron pan of hot salt on a low stove, with potatoes baking in it.",
+   "name": "Warm bench of salt",
+   "concept": "A bench cut from one block of pink salt, warm and glowing from the little lamps that burn inside it.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "digs out the soft ones and serves them to everyone with butter",
+     "Doctor",
+     "warms everyone's sore backs on it and binds their wounds",
      "Work, then all Rest"
     ],
     [
      "Survival",
-     "tests them with a knife and shares them out when they are done",
+     "lets everyone lie down and breathe the good salt air",
      "Work, then all Rest"
     ]
    ],
@@ -327,7 +327,7 @@
     "Salt boiling hall",
     "Pickaxe room"
    ],
-   "after": "Only cold salt and a few potato skins are left in the pan."
+   "after": "The little lamps have burned out, and the bench of salt is dark and cold."
   },
   {
    "name": "Thralls' forewoman",

@@ -153,18 +153,18 @@
    "after": "He sits at the bare table and rubs his sore arm with a crooked grin."
   },
   {
-   "name": "Giant stone hand",
-   "concept": "A giant stone hand standing upright, as high as a person, its fingers closed around a small locked box.",
+   "name": "Saint with a box head",
+   "concept": "A stone saint from a burned church, without a head, a small locked box standing on his neck instead.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "forces the fingers open with wedges",
+     "loosens the mortar and lifts the box off",
      "Work"
     ],
     [
      "Magic",
-     "opens the fingers with a spell",
+     "lifts the box off with a spell",
      "Attack"
     ]
    ],
@@ -175,11 +175,11 @@
     "Floating rocks",
     "Floating street"
    ],
-   "after": "The stone fingers are spread wide, and the palm is empty."
+   "after": "The stone saint stands there with nothing at all on his neck."
   },
   {
    "name": "Lost knight",
-   "concept": "A wolfkin woman in dented armour, sitting on a broken piece of castle wall and playing cards against herself.",
+   "concept": "A wolfkin woman in dented armour, sitting on a broken piece of castle wall, into which she has scratched every one of her hundred days here.",
    "kind": "person",
    "skills": [
     [
@@ -189,7 +189,7 @@
     ],
     [
      "Negotiation",
-     "offers her good pay and better players",
+     "offers her good pay and better company",
      "Talk"
     ]
    ],
@@ -200,7 +200,7 @@
     "Floating street",
     "Broken bridge"
    ],
-   "after": "She sits on the wall with a big smile, her helmet under her arm and a winning hand of cards held up high."
+   "after": "She sits on the wall with a big smile, her helmet under her arm and a travel bag on her back."
   },
   {
    "name": "Fishing warlock",
@@ -279,7 +279,7 @@
    "after": "The imp stands proudly beside its empty handcart, a shiny brass button on its waistcoat."
   },
   {
-   "name": "Fallen chandelier",
+   "name": "Palace chandelier",
    "concept": "A chandelier from a burned palace, standing crooked on its bent brass arms, hung with sparkling red jewels.",
    "kind": "thing",
    "skills": [
@@ -433,18 +433,18 @@
    "classic": "nightmare black horse"
   },
   {
-   "name": "Stuck demon",
-   "concept": "A huge round demon stuck fast in a narrow stone gateway, his belly on this side, waving his arms.",
-   "kind": "person",
+   "name": "Tail across the way",
+   "concept": "A red demon's tail as thick as a tree trunk, lying over two black rocks across the way, its owner asleep somewhere far below.",
+   "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "rubs him with butter until he slips out",
+     "rubs hot mustard on it, and it is pulled away",
      "Work"
     ],
     [
-     "Athletics",
-     "pulls him out with one mighty jerk",
+     "Roguery",
+     "tickles its tip with a feather until it is pulled away",
      "Work"
     ]
    ],
@@ -456,7 +456,7 @@
     "Imps' scrap market",
     "Floating rocks"
    ],
-   "after": "The gateway is free, and he sits beside it, rubbing his belly."
+   "after": "The two black rocks stand alone, with a few red scales on the ground between them."
   }
  ]
 }

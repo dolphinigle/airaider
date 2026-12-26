@@ -7,8 +7,8 @@ rooms:
   ground: Wet white slabs
   cover: outdoors
   holds: [fight, curio]
-- name: Stairs in the surf
-  concept: The foot of an enormous white stairway that rises straight out of the sea, with foam washing over its side walls.
+- name: White cliff stairs
+  concept: The foot of a zigzag stair cut into a high white sea cliff, a giant stone fish holding up every landing.
   ground: A broad white landing
   cover: outdoors
   holds: [fight, curio]
@@ -32,8 +32,8 @@ rooms:
   ground: Pale speckled stone
   cover: half covered
   holds: [fight, curio]
-- name: Storm jar room
-  concept: A small round room with shelves up to the roof, full of glass jars with a tiny flashing storm in each.
+- name: Wind sack room
+  concept: A small round room with shelves up to the roof, full of knotted leather sacks, each one bulging with a captured wind.
   ground: Dark blue tiles
   cover: indoors
   holds: [fight, curio]
@@ -80,7 +80,7 @@ curios:
   - [Ranged, knocks the box down with one well-aimed stone, Attack]
   - [Athletics, climbs up its back fins and brings the box down, Work]
   holds: [loot box]
-  rooms: [Tide pool court, Stairs in the surf]
+  rooms: [Tide pool court, White cliff stairs]
   after: The dolphin still leaps out of its wave, with nothing on its nose.
 - name: Woman with rain cloud
   concept: A soaking wet wolfkin woman with a small grey cloud raining on her alone, because she once called the sea god a big fish.
@@ -108,7 +108,7 @@ curios:
   - [Smithing, cuts the blue fingers off with hammer and chisel, Work]
   - [Crafting, saws the blue fingers off one by one, Work]
   holds: [material]
-  rooms: [Stairs in the surf, Terrace of wind heads]
+  rooms: [White cliff stairs, Terrace of wind heads]
   after: Only the thick palm stands there, with five smooth cuts where the fingers were.
 - name: Table of offered fish
   concept: A white stone table with a neat row of big silver fish on seaweed, brought for the sea god this morning.
@@ -119,16 +119,15 @@ curios:
   holds: [goods]
   rooms: [Hall of thank-you oars, Glass float cave]
   after: The white table is empty except for one fish head on a leaf.
-- name: Magic trident
-  concept: A golden trident stuck deep in a block of white stone, with blue lightning jumping between its three points.
-  kind: thing
+- name: Golden starfish
+  concept: A living starfish of shining gold, clinging with all five arms to the top of a white column.
+  kind: animal
   skills:
-  - [Spirit, "swears to use it well, and the sea god lets it go", Work]
-  - [Athletics, waits for a pause between two flashes and pulls it out, Work]
+  - [Animal Handling, tickles it under one arm until it lets go, Work]
+  - [Athletics, "pulls it off, one strong arm after the other", Work]
   holds: [valuable item]
-  rooms: [Storm jar room, Silver scale corridor]
-  after: The white block stands there with one deep hole in its top and no lightning.
-  classic: magic trident
+  rooms: [Wind sack room, Silver scale corridor]
+  after: The white column stands there bare, with five wet marks on its top.
 - name: Shipwreck blankets
   concept: A wooden bench with a high stack of thick, dry blankets and a steaming copper can, kept ready for shipwrecked sailors.
   kind: thing
@@ -154,7 +153,7 @@ curios:
   - [Nature, sends it back to sleep with the word that turns the tide, Attack]
   - [Spirit, "orders it to lie down in the sea god's name", Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Silver scale corridor, Stairs in the surf]
+  rooms: [Silver scale corridor, White cliff stairs]
   after: Only a wet heap of shells and green seaweed is left.
 - name: Witch with stormy hair
   concept: A sea witch on a stool, combing her long black hair, which turns into dark clouds and lightning with every stroke.
@@ -163,7 +162,7 @@ curios:
   - [Tailoring, plaits her hair so tightly that no storm can get out, Work]
   - [Negotiation, "trades her a pretty ribbon for calm weather, and she ties her hair up", Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Storm jar room, Terrace of wind heads]
+  rooms: [Wind sack room, Terrace of wind heads]
   after: She sits smiling with her hair in one thick, neat plait with a ribbon, and there is not a cloud around her.
 - name: Giant sea anemone
   concept: A fat red sea anemone in a low stone basin, as high as a person, swinging a hundred long stinging arms.

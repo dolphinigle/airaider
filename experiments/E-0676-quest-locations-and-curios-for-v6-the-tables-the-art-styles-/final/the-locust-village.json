@@ -405,7 +405,7 @@
   },
   {
    "name": "Moving scarecrow",
-   "concept": "A scarecrow whose coat is bulging with live locusts, its straw arm swinging a rusty sickle.",
+   "concept": "A scarecrow whose coat is bulging with live locusts, its straw arms swinging a rusty pitchfork.",
    "kind": "thing",
    "skills": [
     [
@@ -426,7 +426,7 @@
     "Eaten cornfield",
     "Torn net garden"
    ],
-   "after": "The scarecrow hangs limp and thin on its pole, the sickle on the ground.",
+   "after": "The scarecrow hangs limp and thin on its pole, the pitchfork on the ground.",
    "classic": "scarecrow that moves"
   },
   {

@@ -95,7 +95,7 @@ curios:
   concept: A catfolk woman in a long buttoned coat, trying to look innocent, with silver fish tails sticking out of it everywhere.
   kind: person
   skills:
-  - [Cooking, "fries fish in butter, and she follows the smell right into a net", Work]
+  - [Cooking, "whips a bowl of sweet cream, and she follows the smell right into a net", Work]
   - [Intimidation, "barks like a huge dog, and she jumps right into a net", Angry]
   holds: [captive]
   rooms: [Inside a smokehouse, Willow fish fence]
@@ -121,7 +121,7 @@ curios:
   after: The rack is empty except for a few fish tails.
   classic: fish catch
 - name: Boastful angler
-  concept: A wolfkin woman with a golden fish hook on her hat, showing with wide arms how big her last fish was.
+  concept: "A wolfkin woman showing with wide arms how big her last fish was, on her hat a golden hook, the prize for a bigger one."
   kind: person
   skills:
   - [Artistry, acts out a fight with a far bigger fish and wins the hook, Work]

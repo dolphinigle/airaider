@@ -45,9 +45,9 @@
    ]
   },
   {
-   "name": "Town washhouse",
-   "concept": "A long open shed over two stone washing basins, with a stream running through and wet sheets on lines.",
-   "ground": "Wet stone slabs",
+   "name": "Wall of iron ears",
+   "concept": "A covered passage with a long wall of iron letterboxes shaped like big ears, for notes that tell on the neighbours.",
+   "ground": "Worn stone slabs",
    "cover": "half covered",
    "holds": [
     "fight",
@@ -214,9 +214,9 @@
      "Talk"
     ],
     [
-     "Intimidation",
-     "roars \"Guilty!\" at him louder than he ever did himself",
-     "Angry"
+     "Lore",
+     "reads him the law against bribes, and he has to find himself guilty",
+     "Talk"
     ]
    ],
    "holds": [
@@ -226,7 +226,7 @@
     "Court corridor",
     "Betting tavern"
    ],
-   "after": "He sits tied to his chair with a red bell rope, his wrists bound and his wig back to front over his eyes.",
+   "after": "He sits in his high chair with a sour face, his hands tied with a red bell rope and his wig back to front over his eyes.",
    "classic": "corrupt judge"
   },
   {
@@ -349,7 +349,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Town washhouse",
+    "Wall of iron ears",
     "Betting tavern"
    ],
    "after": "She stands on the barrel with a cooking pot on her head and the rolling pin held high, ready for battle."
@@ -452,7 +452,7 @@
    "rooms": [
     "Street of spy holes",
     "Poster gate",
-    "Town washhouse"
+    "Wall of iron ears"
    ],
    "after": "The heap is parted in two, with a clean path between."
   }

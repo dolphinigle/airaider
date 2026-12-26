@@ -303,19 +303,19 @@
    "after": "Only the three bronze legs stand there, without bowl or steam."
   },
   {
-   "name": "White temple cow",
-   "concept": "A gentle white cow with flowers around its neck, standing beside an empty wooden pail.",
-   "kind": "animal",
+   "name": "Caged spring",
+   "concept": "A small clear spring bubbling in a stone basin, with an iron cage locked over it so that nobody drinks for free.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "milks it, and everyone drinks fresh warm milk",
-     "Work"
+     "Smithing",
+     "breaks the lock of the cage, and everyone drinks and washes their wounds",
+     "Work, then all Rest"
     ],
     [
-     "Doctor",
-     "milks it and gives everyone warm milk with healing herbs",
-     "Work"
+     "Roguery",
+     "opens the lock with a bent wire, and everyone drinks and washes their wounds",
+     "Work, then all Rest"
     ]
    ],
    "holds": [
@@ -325,7 +325,7 @@
     "Olive tree steps",
     "White dove court"
    ],
-   "after": "It stands there content with half-closed eyes, a last drop of milk in the pail."
+   "after": "The cage stands wide open, and the stone basin is nearly empty."
   },
   {
    "name": "Cage winch",

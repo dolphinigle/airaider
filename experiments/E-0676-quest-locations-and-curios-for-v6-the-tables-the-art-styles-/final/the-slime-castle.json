@@ -36,7 +36,7 @@
   },
   {
    "name": "Larder of hanging hams",
-   "concept": "A cool vaulted larder with rows of hams and sausages hanging from its beams, green jelly squeezing in under the roof.",
+   "concept": "A dark, narrow larder where every ham on its beams hangs in a fat ball of glowing green jelly, like a row of lamps.",
    "ground": "Cold stone slabs",
    "cover": "indoors",
    "holds": [
@@ -278,18 +278,18 @@
    "after": "Only flat hay and a few white feathers are left on the cart."
   },
   {
-   "name": "Slime with a crown",
-   "concept": "A small green slime on a velvet footstool, wearing a king's golden crown that is far too big for it.",
+   "name": "Slime on a sceptre",
+   "concept": "A king's golden sceptre standing upright in a velvet footstool, a small green slime stuck on its top like a toffee apple.",
    "kind": "animal",
    "skills": [
     [
      "Artistry",
-     "folds and paints it a small red crown of paper",
+     "plays such a jolly tune that the slime dances off the sceptre",
      "Work"
     ],
     [
      "Tailoring",
-     "sews it a small red crown of felt",
+     "winds the slime off with a warm soft cloth",
      "Work"
     ]
    ],
@@ -300,7 +300,7 @@
     "Soggy royal bedroom",
     "Slimy castle wall"
    ],
-   "after": "It proudly wears a small red crown that fits, and the golden one is gone."
+   "after": "The small green slime sits on the footstool, and the sceptre is gone."
   },
   {
    "name": "Warm healing slime",

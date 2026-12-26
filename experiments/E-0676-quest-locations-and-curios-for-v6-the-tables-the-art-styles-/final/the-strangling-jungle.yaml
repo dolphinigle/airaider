@@ -27,8 +27,8 @@ rooms:
   ground: Short wet grass
   cover: outdoors
   holds: [fight, curio]
-- name: Twisted trees
-  concept: Giant tree trunks squeezed so hard by vines that they are twisted like screws.
+- name: Squeezed trees
+  concept: Giant tree trunks squeezed so hard by vines that they bulge like strings of sausages.
   ground: Damp dead leaves
   cover: outdoors
   holds: [fight, curio]
@@ -52,8 +52,8 @@ rooms:
   ground: Flat wet rock
   cover: outdoors
   holds: [fight, curio]
-- name: Pulled-down giant tree
-  concept: The biggest tree of the jungle lying on its side, its torn-up roots standing like a castle wall.
+- name: Cracked jungle fort
+  concept: An old stone fort in the grip of vines as thick as towers, its walls cracked open like a nut.
   ground: Bare torn-up earth
   cover: outdoors
   holds: [fight, boss]
@@ -79,7 +79,7 @@ curios:
   - [Nature, "cuts the one root that feeds it, and the vines go limp", Work]
   - [Ranged, shoots through the knot that holds the fist together, Attack]
   holds: [loot box]
-  rooms: [Twisted trees, Strangled stone god]
+  rooms: [Squeezed trees, Strangled stone god]
   after: The vines hang open like an empty hand, and the box is gone.
 - name: Man wrapped in vines
   concept: A big orc in woodcutter's clothes, standing wrapped in green vines from his boots up to his chin, very annoyed.
@@ -101,15 +101,15 @@ curios:
   rooms: ["Vine cutters' camp", Jungle edge]
   after: She stands tied to the post with thick rope, her hands behind it, and sulks under the saws.
   classic: tied to a post
-- name: Ironwood log
-  concept: A thick black log that shines like iron, with a broken saw and two blunt axes stuck in it.
+- name: Beating vine knot
+  concept: A knot of thick green vines as big as a barrel, beating slowly like a heart.
   kind: thing
   skills:
-  - [Mining, splits it with iron wedges and a heavy hammer, Work]
-  - [Smithing, cuts it up with a saw made for iron, Work]
+  - [Nature, "strokes the knot until it stops, and cuts out its green heart", Work]
+  - [Smithing, snips the vines with big shears and takes out the green heart, Work]
   holds: [material]
-  rooms: ["Vine cutters' camp", Twisted trees]
-  after: Only the broken saw and the two blunt axes are left, lying between a few black splinters.
+  rooms: ["Vine cutters' camp", Squeezed trees]
+  after: The knot of vines is brown, slack and still.
 - name: Cocoa tree
   concept: A small tree with fat red and yellow cocoa pods growing straight out of its trunk.
   kind: thing
@@ -145,7 +145,7 @@ curios:
   - [Animal Handling, leads the ants to the plants ahead with a trail of honey, Work]
   - [Cooking, boils a sweet syrup and pours a trail of it to the plants ahead, Work]
   holds: [next fight easier]
-  rooms: [Twisted trees, Bent watchtower]
+  rooms: [Squeezed trees, Bent watchtower]
   after: The ant hill stands empty, with only a few pieces of leaf on it.
 - name: Monkeys with coconuts
   concept: A short bent palm with five monkeys in it, each holding up a coconut to throw.
@@ -172,7 +172,7 @@ curios:
   - [Crafting, cuts the peg from the side and lets the tree snap up, Work]
   - [Survival, "springs it with a long stick, as trappers do", Work]
   holds: ["danger: one injury"]
-  rooms: [Vine tunnel, Twisted trees, Bent watchtower]
+  rooms: [Vine tunnel, Squeezed trees, Bent watchtower]
   after: The tree stands straight again, with the empty rope loop dangling from its top.
   classic: rope snare
 - name: Wall of vines

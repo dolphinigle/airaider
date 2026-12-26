@@ -81,15 +81,15 @@ curios:
   holds: [loot box]
   rooms: [Crystal spikes, Bent cactus field]
   after: The box is gone, while the swords, pots and horseshoes still stick to the rock.
-- name: Cultist who wants out
-  concept: An elf woman in a purple cult robe, sitting on a packed suitcase and rubbing at the eye painted on her forehead.
+- name: Cultist with painted eye
+  concept: An elf woman in a purple cult robe, kneeling at a bucket of water and scrubbing in vain at the eye painted on her forehead.
   kind: person
   skills:
   - [Alchemy, mixes a lotion that takes the paint off, Work]
   - [Cooking, takes the paint off with a little butter, Work]
   holds: [recruit]
   rooms: ["Pilgrims' tent camp", "Cult's dining tent"]
-  after: She sits on her suitcase with a clean forehead and a bright smile, her purple hood thrown back.
+  after: She kneels beside the bucket with a clean forehead and a bright smile, her purple hood thrown back.
   classic: cultist who wants out
 - name: Star stone thief
   concept: A sly orc in a dusty coat, kneeling at a big open sack and filling it with glowing purple stones.
@@ -157,15 +157,15 @@ curios:
   rooms: [Burnt tunnel, Crater edge]
   after: The crystals are dull and grey like slate, and the rays are gone.
   classic: dark crystal
-- name: Cult drummer
-  concept: A strong woman in a purple robe, sitting at a drum taller than herself and beating it to call the monsters.
+- name: Woman mixing monster feed
+  concept: A strong woman in a purple robe, stirring glowing star dust into a trough of feed that makes the monsters twice as strong.
   kind: person
   skills:
   - [Leadership, "announces a lunch break, and she is only too glad", Talk]
-  - [Intimidation, roars louder than the drum until she drops the sticks, Angry]
+  - [Intimidation, roars at her until she tips the trough over, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Melted village, "Cult's dining tent", "Diggers' scaffold"]
-  after: She leans back against the silent drum, and the sticks lie on the ground.
+  after: She sits on the upturned trough with her arms folded, the feed spilled and dull.
 - name: Eight-legged camel
   concept: A purple camel with eight legs and a mouth full of long, sharp teeth, snapping at everyone who comes near.
   kind: animal

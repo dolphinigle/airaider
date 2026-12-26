@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Golden goose",
-   "concept": "A golden goose sitting proudly on a straw nest, heavy golden eggs shining out from under her.",
+   "name": "Donkey that sneezes gold",
+   "concept": "A grey donkey chained to a post for witchcraft, sniffling, with a heap of gold coins below its nose.",
    "kind": "animal",
    "skills": [
     [
      "Cooking",
-     "puts a bowl of warm corn in front of her and takes the eggs while she eats",
+     "holds pepper under its nose until it has sneezed a whole sackful",
      "Work"
     ],
     [
-     "Artistry",
-     "dances like a handsome gander until she forgets her eggs",
+     "Animal Handling",
+     "tickles its nose with a straw until it has sneezed a whole sackful",
      "Work"
     ]
    ],
@@ -149,21 +149,21 @@
     "Cage hall",
     "Long mess hall"
    ],
-   "after": "She sits on the bare straw and looks around in surprise."
+   "after": "The donkey stands there with a handkerchief tied around its nose, and there is no more gold."
   },
   {
-   "name": "Shooting prize",
-   "concept": "A small locked box on top of a tall, greased pole, the prize for the witch hunters' best shot.",
+   "name": "Straw witch with a box",
+   "concept": "A straw witch riding a broom on top of a high post, full of arrows, with a small locked box tied behind her.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the box down with one arrow",
+     "shoots through the string, and the box falls down",
      "Attack"
     ],
     [
      "Athletics",
-     "climbs up the slippery pole and brings the box down",
+     "climbs up and brings the box down",
      "Work"
     ]
    ],
@@ -171,10 +171,10 @@
     "loot box"
    ],
    "rooms": [
-    "Practice yard",
+    "Cross-shaped roof",
     "Dark brick front"
    ],
-   "after": "The top of the greased pole is bare."
+   "after": "The straw witch rides on alone, with a cut string hanging from her broom."
   },
   {
    "name": "Unpaid bounty hunter",
@@ -254,18 +254,18 @@
    "after": "The chain lies slack around the iron weight, with a few broom twigs beside it."
   },
   {
-   "name": "Crate of iron traps",
-   "concept": "An open crate full of big iron traps, every one of them set, with its teeth wide apart.",
+   "name": "Crate of crystal balls",
+   "concept": "An open crate with a dozen crystal balls in straw, taken from fortune tellers who did not see it coming.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "springs them one by one with a stick and packs them up",
+     "rolls every ball in hay and cloth, so that none of them cracks",
      "Work"
     ],
     [
-     "Smithing",
-     "loosens their springs, folds them up and packs them",
+     "Magic",
+     "finds out which ones really work and packs those",
      "Work"
     ]
    ],
@@ -276,7 +276,7 @@
     "Practice yard",
     "Prison wagon shed"
    ],
-   "after": "The crate is empty."
+   "after": "The crate is empty except for straw and one cracked ball."
   },
   {
    "name": "Magic lamp in chains",

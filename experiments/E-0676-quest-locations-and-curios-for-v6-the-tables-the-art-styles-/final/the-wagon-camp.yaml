@@ -3,7 +3,7 @@ enemy: Greenskins
 land: Wastes
 rooms:
 - name: Plain of wheel tracks
-  concept: A flat yellow plain with deep wheel tracks running to the horizon, and horned skulls on poles beside them.
+  concept: A flat yellow plain with deep wheel tracks running to the horizon, and broken barrels and gnawed bones thrown away beside them.
   ground: Cracked dry earth
   cover: outdoors
   holds: [fight, curio]
@@ -110,16 +110,15 @@ curios:
   holds: [material]
   rooms: [Lone thorn tree, Beast pens]
   after: The wooden frame is empty, with a few cut cords hanging from it.
-- name: Merchant's cart
-  concept: A small painted cart with folding shelves on its side, hung with brooms, kettles, belts and rolls of ribbon.
+- name: Barrel of brass buttons
+  concept: An open barrel full of shining brass buttons, cut off the coats of everybody whom the goblins have robbed.
   kind: thing
   skills:
-  - [Lore, "knows what sells in which town, and packs the best", Work]
-  - [Survival, packs it all into bundles that can be carried, Work]
+  - [Tailoring, sorts them into sets and fills them into little bags, Work]
+  - [Smithing, picks out the ones of real brass and leaves the painted ones, Work]
   holds: [goods]
   rooms: [Robbed caravan camp, Plain of wheel tracks]
-  after: The painted cart stands there with bare shelves and one broken broom.
-  classic: merchant's cart
+  after: The barrel is empty except for one wooden button.
 - name: Golden chair on wheels
   concept: A golden palace chair with red velvet, nailed onto a dirty handcart as a goblin's driving seat.
   kind: thing

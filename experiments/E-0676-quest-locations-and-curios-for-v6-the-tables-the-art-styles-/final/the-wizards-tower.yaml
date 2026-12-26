@@ -34,14 +34,14 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: wizard's study
-- name: Library of flying books
-  concept: A deep round library where open books flap through the air like birds between curved shelves without end.
+- name: Library of turning shelves
+  concept: A deep round library whose tall bookshelves turn slowly like merry-go-rounds, one ring inside the other.
   ground: Dark polished wood
   cover: indoors
   holds: [fight, curio]
-- name: Upside-down parlour
-  concept: A pretty parlour turned upside down, with its carpet, armchairs, tea table and burning fireplace all up on the ceiling.
-  ground: Bare white plaster
+- name: Parlour of coloured fires
+  concept: A pretty round parlour with five fireplaces side by side, burning blue, green, pink, violet and white, an armchair before each.
+  ground: A soft flowered carpet
   cover: indoors
   holds: [fight, curio]
 - name: Workshop of strange inventions
@@ -60,7 +60,7 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 - name: Star dome
-  concept: The top of the tower under a great glass dome, with golden planets as big as carriages turning slowly around a shining sun.
+  concept: The top of the tower under a great glass dome, with a giant brass machine that holds up hundreds of glowing stars on thin arms.
   ground: Midnight blue marble
   cover: indoors
   holds: [fight, boss]
@@ -81,7 +81,7 @@ curios:
   - [Ranged, "pops the bubble with one arrow and catches the box", Attack]
   - [Artistry, "sings a note so high that the bubble bursts", Work]
   holds: [loot box]
-  rooms: [Upside-down parlour, Library of flying books]
+  rooms: [Parlour of coloured fires, Library of turning shelves]
   after: Only the iron stand is left, with a few drops of soap on it.
 - name: Man in a mirror
   concept: A tall golden mirror on two feet, with a wolfkin man in travelling clothes inside it, knocking on the glass.
@@ -127,7 +127,7 @@ curios:
   - [Negotiation, "promises it a much cleverer head to sit on, and it comes along", Talk]
   - [Tailoring, "mends its torn brim, and it comes along gladly", Work]
   holds: [valuable item]
-  rooms: ["Wizard's study", Upside-down parlour]
+  rooms: [Wizard's study, Parlour of coloured fires]
   after: The wooden hat stand is bare.
   classic: wizard's hat
 - name: Tea machine
@@ -137,7 +137,7 @@ curios:
   - [Cooking, "brews strong sweet tea with cream for everyone", "Work, then all Rest"]
   - [Nature, "puts the right healing leaves in and serves everyone a cup", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Upside-down parlour, "Wizard's crooked garden"]
+  rooms: [Parlour of coloured fires, Wizard's crooked garden]
   after: The five cups are empty, and the little chimney no longer steams.
 - name: Glowing spell book
   concept: A thick spell book lying open on a tall reading stand, golden signs floating up from its pages.
@@ -146,7 +146,7 @@ curios:
   - [Magic, "casts its shield spell over everyone", Attack]
   - [Spirit, "reads its blessing over everyone", Work]
   holds: [next fight easier]
-  rooms: [Library of flying books, "Wizard's study"]
+  rooms: [Library of turning shelves, Wizard's study]
   after: The pages of the book are white and blank, and nothing glows.
 - name: Boiling potion
   concept: A fat glass kettle on three legs over a hot flame, purple potion foaming up in it and cracks running through the glass.
@@ -183,5 +183,5 @@ curios:
   - [Lore, "knows the riddle and gives the right answer", Talk]
   - [Leadership, "orders it to open in the voice of its master", Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Blue tower door, Hall of moving stairs, Library of flying books]
+  rooms: [Blue tower door, Hall of moving stairs, Library of turning shelves]
   after: The door stands wide open in its frame, and the bronze face looks surprised.

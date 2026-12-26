@@ -2,9 +2,9 @@ location: The sunken machines
 enemy: Constructs
 land: Wilderness
 rooms:
-- name: Swamp plank road
-  concept: A crooked road of old planks winding away between green pools and reeds, with rusty pipes sticking out of the water.
-  ground: A broad plank platform
+- name: Iron plate road
+  concept: A crooked road of riveted iron plates laid over a green swamp, with rusty pipes sticking out of the water.
+  ground: A broad rusty iron plate
   cover: outdoors
   holds: [fight, curio]
 - name: Sunken crane
@@ -18,7 +18,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Field of iron legs
-  concept: A misty marsh where the long iron legs of fallen walking machines stick up everywhere like dead trees.
+  concept: A wide marsh where the long iron legs of fallen walking machines stick up everywhere like dead trees.
   ground: Flat peat
   cover: outdoors
   holds: [fight, curio]
@@ -53,7 +53,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Hall of pistons
-  concept: The huge hollow inside of a machine, with a row of pistons as thick as towers and sunbeams falling through its torn roof.
+  concept: The huge hollow inside of a machine, with a row of pistons as thick as towers and light falling through its torn roof.
   ground: Wide riveted iron plates
   cover: half covered
   holds: [fight, boss]
@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Rusty safe
-  concept: A rusty iron safe as high as a person's chest, with gold coins shining through a crack in its door.
+- name: Pump with a golden gear
+  concept: A rusty iron pump as high as a person, with one big gear in it still shining, for it is gold and never rusts.
   kind: thing
   skills:
-  - [Alchemy, "pours acid on the rusty hinges until they crumble", Work]
-  - [Smithing, "knocks the rusty hinges off with hammer and chisel", Work]
+  - [Alchemy, dissolves the rust until the golden gear comes loose, Work]
+  - [Smithing, knocks out the axle and takes the golden gear off, Work]
   holds: [gold]
   rooms: [Sunken crane, Flooded engine hall]
-  after: The door leans against the side of the safe, and the safe is empty.
+  after: There is a round gap in the rusty pump where the golden gear was.
 - name: Crane claw
   concept: A rusty crane claw as high as a person, standing on the ground, with a small locked box held tight between its iron fingers.
   kind: thing
@@ -127,24 +127,24 @@ curios:
   holds: [valuable item]
   rooms: ["Overgrown driver's cabin", Flooded engine hall]
   after: He sits on the toolbox with a peaceful smile, his open hands empty.
-- name: Warm mud bath
-  concept: An old boiler cut open like a bathtub, on four iron feet, full of warm, steaming brown mud.
+- name: Warm old engine
+  concept: A round old engine that still hums all by itself, with cushions and blankets laid over its warm iron back.
   kind: thing
   skills:
-  - [Doctor, "packs everyone's sore arms and legs in the warm mud", "Work, then all Rest"]
-  - [Nature, "stirs in healing swamp herbs and lets everyone bathe", "Work, then all Rest"]
+  - [Doctor, "warms everyone's sore backs on it and binds their wounds", "Work, then all Rest"]
+  - [Smithing, "turns it up a little, so that everyone gets warm right through", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Scrap hunters' camp", Water lily tank]
-  after: The tub is empty and no longer steams, with muddy handprints all over its edge.
-- name: Barrel of oil
-  concept: An open rusty barrel full of thick black oil, with a crate of empty bottles beside it.
+  after: The engine has stopped humming, and the blankets hang down from it.
+- name: Dripping oil barrel
+  concept: A rusty oil barrel lying on an iron stand, thick black oil dripping from its tap, with a row of tin jugs hanging below.
   kind: thing
   skills:
-  - [Roguery, "fills a bottle for everyone, to pour under the machines' feet", Work]
-  - [Lore, "knows that too much oil chokes these machines, and fills a bottle for everyone", Work]
+  - [Roguery, "fills a jug for everyone, to pour under the machines' feet", Work]
+  - [Lore, "knows that too much oil chokes these machines, and fills a jug for everyone", Work]
   holds: [next fight easier]
   rooms: [Engine with a tree, "Overgrown driver's cabin"]
-  after: The barrel lies on its side, empty, beside the empty crate.
+  after: The jugs are gone, and the open tap drips no more.
   classic: barrel of oil
 - name: Rusted steam valve
   concept: A round boiler on three legs, bulging and spraying steam from every seam, with a red valve wheel rusted tight on top.
@@ -163,7 +163,7 @@ curios:
   - [Animal Handling, "strokes its throat until it falls silent and closes its eyes", Work]
   - [Artistry, "croaks along with it, slower and slower, until it falls asleep", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Swamp plank road, Water lily tank]
+  rooms: [Iron plate road, Water lily tank]
   after: It sleeps on the rusty drum, with a flat throat and closed eyes.
 - name: Iron crab
   concept: A rusty iron crab as big as a cow, with one red eye and two snapping claws as long as swords.
@@ -172,7 +172,7 @@ curios:
   - [Melee, "turns it over with one hard blow under its shell", Attack]
   - [Survival, "turns it over with a long pole, as one does with real crabs", Work]
   holds: ["danger: one injury"]
-  rooms: [Swamp plank road, Field of iron legs]
+  rooms: [Iron plate road, Field of iron legs]
   after: It lies on its back with its legs in the air, its red eye dark and its claws still.
 - name: Broken bridge machine
   concept: An iron drawbridge standing straight up between two rusty posts, its chain and crank jammed with roots, so that nobody can cross.
@@ -181,6 +181,6 @@ curios:
   - [Crafting, "cleans out the gears and winds the bridge down", Work]
   - [Ranged, "shoots the jammed chain in two, and the bridge falls down", Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Swamp plank road, Fallen chimneys, Sunken crane]
+  rooms: [Iron plate road, Fallen chimneys, Sunken crane]
   after: The bridge lies flat on the ground between its two posts, and the way across is open.
   classic: broken bridge machine

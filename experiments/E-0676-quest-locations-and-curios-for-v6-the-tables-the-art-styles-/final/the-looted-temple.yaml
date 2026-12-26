@@ -17,8 +17,8 @@ rooms:
   ground: Sooty marble tiles
   cover: indoors
   holds: [fight, curio]
-- name: Hammock chapel
-  concept: A small round chapel with dozens of dirty hammocks strung between its pillars, under a dome painted with golden stars.
+- name: Swing chapel
+  concept: A small round chapel under a dome painted with golden stars, with three big swings made of church doors hanging on bell ropes.
   ground: Blue floor tiles
   cover: indoors
   holds: [fight, curio]
@@ -33,7 +33,7 @@ rooms:
   cover: half covered
   holds: [fight, curio]
 - name: Empty treasure room
-  concept: A round stone room with rows of empty niches and bare stands, and a hole smashed through its thick iron door.
+  concept: A round stone room with rows of empty niches, and a hole in its thick iron door in the exact shape of a running orc.
   ground: Dusty stone tiles
   cover: indoors
   holds: [fight, curio]
@@ -79,7 +79,7 @@ curios:
   - [Athletics, lifts the table and kicks a log under it in place of the box, Work]
   - [Crafting, cuts a log to the right length and swaps it for the box, Work]
   holds: [loot box]
-  rooms: [Torn book room, Hammock chapel]
+  rooms: [Torn book room, Swing chapel]
   after: The marble table stands level on a short wooden log, and the box is gone.
 - name: Dishwashing priest
   concept: A handsome catfolk priest with rolled-up sleeves at a washtub, disgusted, behind a mountain of the orcs' dirty dishes.
@@ -90,16 +90,16 @@ curios:
   holds: [recruit]
   rooms: [Muddy holy pool, Trampled temple garden]
   after: He stands beside the washtub with a wide smile and his holy staff in his hand, the wet apron thrown over the dishes.
-- name: Looter on a barrel
-  concept: A dragonkin man with a bulging sack, sitting astride a barrel and scratching the gold off a picture frame.
+- name: Looter among prayer flags
+  concept: A dragonkin man with a bulging sack, sitting in a heap of torn-down prayer flags and scratching the gold off a picture frame.
   kind: person
   skills:
-  - [Roguery, sneaks up and throws a rope around him and the barrel, Walk]
-  - [Intimidation, roars at him to drop the knife and the frame, Angry]
+  - [Roguery, sneaks up and winds the long string of flags around him, Walk]
+  - [Intimidation, roars at him to drop the knife and hold still, Angry]
   holds: [captive]
   rooms: [Empty treasure room, Corridor of moustaches]
-  after: He hangs belly down over the barrel with his wrists and ankles roped together under it, looking very annoyed.
-  classic: looter; tied over a saddle or barrel
+  after: He sits wrapped in the long string of colourful prayer flags from his shoulders to his knees, his hands tied and his face sour.
+  classic: looter
 - name: Silver firewood
   concept: A stack of firewood with shining silver bark beside a chopping block, all that is left of the temple's holy tree.
   kind: thing
@@ -116,9 +116,9 @@ curios:
   - [Tailoring, "brushes them, mends the seams and ties them together", Work]
   - [Athletics, carries off the whole swaying tower without dropping one, Work]
   holds: [goods]
-  rooms: [Hammock chapel, Littered temple stairs]
+  rooms: [Swing chapel, Littered temple stairs]
   after: Only one flat, dirty cushion is left on the ground.
-- name: Cursed idol
+- name: Idol with three toads
   concept: A small golden idol with glowing green eyes on a stone block, with three fat toads in goblin hats sitting before it.
   kind: thing
   skills:
@@ -154,7 +154,7 @@ curios:
   - [Cooking, "puts the lid on calmly, for water would make it worse", Work]
   - [Smithing, carries a hot iron lid over with long tongs and shuts it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Hall of cooking fires, Hammock chapel]
+  rooms: [Hall of cooking fires, Swing chapel]
   after: A heavy lid sits tight on the pan, with a thin thread of smoke rising from it.
 - name: Goblin choir
   concept: Three goblins in white choir robes on a bench, their mouths wide open, singing a war song far too loudly.
@@ -163,7 +163,7 @@ curios:
   - [Artistry, "conducts them, softer and softer, until they sing themselves to sleep", Work]
   - [Leadership, "makes them practise the same line a hundred times, until they nod off", Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Corridor of moustaches, Hammock chapel]
+  rooms: [Corridor of moustaches, Swing chapel]
   after: The three sit on the bench with their eyes shut and their heads on each other's shoulders, asleep.
 - name: Orc with incense burner
   concept: A laughing orc woman in a torn priest's robe, swinging a heavy smoking incense burner on a chain around her head.

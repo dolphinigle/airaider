@@ -2,8 +2,8 @@ location: The sky pirates' port
 enemy: Bandits
 land: Otherworld
 rooms:
-- name: Landing rock
-  concept: A small green island floating in the clouds, with a wooden arch and a rope bridge leading off to distant docks.
+- name: Airship gatehouse
+  concept: A small green island floating in the clouds, with half a crashed airship nailed onto it as a gatehouse, lamps in its round windows.
   ground: Short wind-blown grass
   cover: outdoors
   holds: [fight, curio]
@@ -23,8 +23,8 @@ rooms:
   ground: A wide plank street
   cover: outdoors
   holds: [fight, curio]
-- name: Windmill platform
-  concept: A wooden platform above the clouds with a row of tall windmills, their patched sails turning in the wind.
+- name: Propeller yard
+  concept: A wooden platform above the clouds, crowded with stacks of wooden airship propellers, some of them as high as towers.
   ground: Bolted wooden boards
   cover: outdoors
   holds: [fight, curio]
@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: [Balloon yard, Balloon houses]
   after: The balloon lies burst and flat at the foot of the post, beside the empty basket.
-- name: Box with wings
-  concept: A small iron box with two fluttering white wings, floating at the end of a string that is tied to a post.
+- name: Box on a parachute
+  concept: A small iron box hanging from a striped parachute, which has caught on a tall iron hook, too high to reach.
   kind: thing
   skills:
-  - [Tailoring, winds a ribbon around the wings and cuts the string, Work]
-  - [Magic, breaks the flying spell and takes the box down, Attack]
+  - [Tailoring, "unpicks the cloth from below, and the box comes down thread by thread", Work]
+  - [Magic, blows the parachute off the hook with a spell, Attack]
   holds: [loot box]
   rooms: [Cargo cranes, Cloud docks]
-  after: Only the post is left, with a cut string and two white feathers at its foot.
+  after: Only a torn strip of striped cloth hangs from the tall iron hook.
 - name: Crashed pilot
   concept: A catfolk man in goggles and a leather jacket, sitting sadly beside his small flying machine with its bent propeller.
   kind: person
@@ -90,13 +90,13 @@ curios:
   - [Crafting, carves a new propeller and fits it, Work]
   - [Smithing, hammers the propeller straight again, Work]
   holds: [recruit]
-  rooms: [Landing rock, Windmill platform]
+  rooms: [Airship gatehouse, Propeller yard]
   after: He stands beside his machine with its straight propeller, both thumbs up and a big grin on his face.
 - name: Mutineer
   concept: A vain man with a curled moustache at the foot of a short mast, trying on a captain's hat that is far too big.
   kind: person
   skills:
-  - [Artistry, "asks him to pose at the mast for his portrait, and ties him to it", Work]
+  - [Artistry, "plays the whole cheering crew, and ties him to the mast while he salutes", Work]
   - [Leadership, "barks at him to stand to attention at the mast, and ties him to it", Talk]
   holds: [captive]
   rooms: [Airship deck, Sail loft]
@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Balloon houses, Cloud tavern]
   after: The rack is bare except for one small silver wing.
-- name: Flying carpet
-  concept: A blue and gold carpet floating at waist height, pulling hard at the ropes that tie it to four short posts.
+- name: Golden parachute
+  concept: A wooden stand with a parachute woven of real gold thread, beautiful, and far too heavy to save anybody.
   kind: thing
   skills:
-  - [Lore, reads out the words woven into its edge and it rolls itself up, Work]
-  - [Magic, ends its flight with a counter spell and rolls it up, Attack]
+  - [Tailoring, unpicks the seams and rolls up the golden cloth, Work]
+  - [Athletics, folds it up and heaves it onto both shoulders, Work]
   holds: [valuable item]
   rooms: [Sail loft, Cargo cranes]
-  after: The four short posts stand alone with loose ropes, and the carpet is gone.
+  after: The wooden stand is bare.
 - name: Sailors' hammocks
   concept: Three hammocks one above the other in a wooden frame, one of them torn, with pillows and striped blankets.
   kind: thing
@@ -145,7 +145,7 @@ curios:
   - [Athletics, pushes it all the way around and fires at the pirates, Work]
   - [Mining, levers its wheels around with an iron bar and fires at the pirates, Work]
   holds: [next fight easier]
-  rooms: [Airship deck, Landing rock]
+  rooms: [Airship deck, Airship gatehouse]
   after: The cannon points the other way, to the right, with a little smoke at its mouth and no cannonballs left.
   classic: cannon to turn round
 - name: Caged thundercloud
@@ -155,7 +155,7 @@ curios:
   - [Nature, calms the storm in it with a mild breeze, Attack]
   - [Smithing, leads all the lightning into the ground with an iron rod, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Engine room, Windmill platform]
+  rooms: [Engine room, Propeller yard]
   after: The cloud in the cage is small, white and fluffy, without any lightning.
 - name: Harbour mistress
   concept: A stern elf woman in a blue coat on a high wooden chair, lifting a big brass horn to call the guards.
@@ -182,5 +182,5 @@ curios:
   - [Ranged, "shoots through both ropes, so that it falls down", Attack]
   - [Smithing, hammers the rusted winch loose and lets it down, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Cloud docks, Landing rock, Airship deck]
+  rooms: [Cloud docks, Airship gatehouse, Airship deck]
   after: The gangway lies flat on the ground between its two posts, and everyone can walk over it.

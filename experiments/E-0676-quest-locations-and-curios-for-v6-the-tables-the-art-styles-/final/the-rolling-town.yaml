@@ -83,17 +83,17 @@ curios:
   rooms: [Bathtub turnip garden, Between the giant wheels]
   after: The three pigs lie side by side and munch turnips, and the box is gone.
   classic: pigs
-- name: Tired postman
-  concept: An elf man in a dusty postman's coat, rubbing his sore feet, for this town always rolls on before he can deliver his letters.
+- name: Man in his own bed
+  concept: An elf man in a nightshirt, sitting up confused in his own bed, which the rolling town has scooped up in the night.
   kind: person
   skills:
-  - [Doctor, rubs an ointment on his sore feet, Work]
-  - [Negotiation, "offers him a horse, so that no address can roll away from him again", Talk]
+  - [Leadership, tells him that the company will be his home from now on, Talk]
+  - [Negotiation, "offers him good pay, and a bed that stays where it is", Talk]
   holds: [recruit]
   rooms: [Lowered iron ramp, Rattling iron street]
-  after: He stands up straight with a big smile, his old boots hung over his shoulder and his letter bag on his back.
+  after: He stands beside the bed in nightshirt and boots, laughing, a bundle over his shoulder.
 - name: Slave-catcher with a net
-  concept: An orc woman in black iron with a net over her shoulder, leaning on a big spare wagon wheel and picking her teeth.
+  concept: An orc woman in black iron with a net over her shoulder, leaning on a big spare wagon wheel and cracking nuts.
   kind: person
   skills:
   - [Artistry, "plays the helpless runaway, and ties her up when she comes close", Work]

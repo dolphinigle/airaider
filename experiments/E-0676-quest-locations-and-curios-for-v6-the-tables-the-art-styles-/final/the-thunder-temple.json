@@ -64,8 +64,8 @@
    ]
   },
   {
-   "name": "Drum hall",
-   "concept": "A wide hall with a row of drums as high as houses, their hides painted with red lightning.",
+   "name": "Hall of thunder balls",
+   "concept": "A wide hall with a wooden track zigzagging down its wall, on which iron balls as big as wagons roll to make thunder.",
    "ground": "Springy pine boards",
    "cover": "indoors",
    "holds": [
@@ -227,18 +227,18 @@
    "classic": "wooden yoke"
   },
   {
-   "name": "Lightning in a bottle",
-   "concept": "A fat green bottle as high as a person's waist in a wooden rack, a small bolt of lightning racing round in it.",
+   "name": "Crate of bottled lightning",
+   "concept": "A wooden crate full of straw and a dozen small green bottles, a tiny bolt of lightning flickering in every one.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "seals the loose cork with thick wax and takes the bottle",
+     "seals all the loose corks with wax and takes the bottles",
      "Work"
     ],
     [
      "Athletics",
-     "presses the jumping cork down and carries the bottle off",
+     "snatches the bottles out quickly between two flashes",
      "Work"
     ]
    ],
@@ -249,7 +249,7 @@
     "Rain court",
     "Copper passage"
    ],
-   "after": "The wooden rack is empty.",
+   "after": "There is nothing but straw left in the crate.",
    "classic": "lightning in a bottle"
   },
   {
@@ -297,7 +297,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Drum hall",
+    "Hall of thunder balls",
     "Temple front"
    ],
    "after": "The stone block is bare, with a dent where the hammer lay.",
@@ -349,7 +349,7 @@
    ],
    "rooms": [
     "Dragon post gate",
-    "Drum hall"
+    "Hall of thunder balls"
    ],
    "after": "The dragon's mouth of the horn glows gold, and its eyes are lit.",
    "classic": "war horn"

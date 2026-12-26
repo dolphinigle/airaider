@@ -179,7 +179,7 @@
   },
   {
    "name": "Paladin with a shovel",
-   "concept": "A dusty dragonkin woman in a paladin's armour, sitting on a heap of earth with a shovel and blistered hands, tired of burying zombies.",
+   "concept": "A dusty dragonkin woman in a paladin's armour, leaning on a shovel and holding her aching back, tired of always burying the same zombies.",
    "kind": "person",
    "skills": [
     [
@@ -189,7 +189,7 @@
     ],
     [
      "Doctor",
-     "bandages her blistered hands, and she wants to go with such friends",
+     "rubs her sore back with ointment, and she wants to go with such friends",
      "Work"
     ]
    ],
@@ -200,7 +200,7 @@
     "Long open pit",
     "Field of wooden stakes"
    ],
-   "after": "She stands on the heap of earth with a brave smile, the shovel over her shoulder."
+   "after": "She stands up straight with a brave smile, the shovel over her shoulder."
   },
   {
    "name": "Thief with pliers",
@@ -363,7 +363,7 @@
    "skills": [
     [
      "Smithing",
-     "bends a spare hoop around him and rivets it shut",
+     "rivets him a broad belt of thick leather",
      "Work"
     ],
     [
@@ -379,7 +379,7 @@
     "White lime hills",
     "Black pyres"
    ],
-   "after": "A broad new belt holds his belly tight, and he snores peacefully."
+   "after": "A broad new leather belt holds his belly tight, and he snores peacefully."
   },
   {
    "name": "Zombie with plague cart",

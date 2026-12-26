@@ -37,13 +37,13 @@ rooms:
   ground: Pale rippled stone
   cover: indoors
   holds: [fight, curio]
-- name: Tree in the sunbeam
-  concept: A dark round cave with one bright sunbeam falling through its roof onto a small crooked pine on a green mound.
+- name: Floating stones cave
+  concept: A dark round cave where a dozen mossy boulders float in the air, with ferns hanging down from them like beards.
   ground: Dry sandy earth
   cover: indoors
   holds: [fight, curio]
-- name: Crystal cave
-  concept: A cave of clear crystals as thick as tree trunks, crossing each other like fallen beams, with prayer ribbons tied around them.
+- name: Prayer crystal cave
+  concept: A low round cave with one ring of clear crystals standing up like giant candles, a red prayer ribbon tied around each.
   ground: Flat grey rock
   cover: indoors
   holds: [fight, curio]
@@ -64,15 +64,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Knight with donkey ears
-  concept: An unhappy knight with long grey donkey ears, sitting on a stone and holding his helmet, which no longer fits.
+- name: Knight in a tub
+  concept: A knight in full armour sitting in a wooden tub of holy water, rust running down his chest, waiting to become invulnerable.
   kind: person
   skills:
-  - [Leadership, tells him that a brave man is welcome with any ears, Talk]
-  - [Negotiation, offers him good pay and a bigger helmet, Talk]
+  - [Leadership, "tells him that nobody is invulnerable, and that this is what comrades are for", Talk]
+  - [Smithing, rubs the rust off and rivets one more steel plate over his heart, Work]
   holds: [recruit]
   rooms: [Three springs, Ferny cave mouth, "Pilgrims' warm pool"]
-  after: He stands there with a grin, his donkey ears straight up and his helmet under his arm.
+  after: He stands beside the tub and laughs, water running out of every joint of his armour, his helmet under his arm.
 - name: Cake thief
   concept: A catfolk man with full cheeks, sitting among offering bowls and eating the rice cakes meant for the spirits.
   kind: person
@@ -107,7 +107,7 @@ curios:
   - [Alchemy, ladles the moonlight carefully into bottles, Work]
   - [Spirit, calls the little moon up out of the water into a glass, Work]
   holds: [material]
-  rooms: [Tree in the sunbeam, White curtain cave]
+  rooms: [Floating stones cave, White curtain cave]
   after: The bowl is full of plain dark water, and the little moon is gone.
   classic: moon water bowl
 - name: Potter's wheel
@@ -126,7 +126,7 @@ curios:
   - [Mining, chips the white stone off with a small chisel, Work]
   - [Alchemy, dissolves the white stone with strong vinegar, Work]
   holds: [valuable item]
-  rooms: [Tree in the sunbeam, White curtain cave]
+  rooms: [Floating stones cave, White curtain cave]
   after: The stone stand is empty, with a few white crumbs at its foot.
 - name: Holy spring basin
   concept: A round mossy stone basin with a spring bubbling up in the middle of it, its clear water full of golden light.
@@ -138,14 +138,14 @@ curios:
   rooms: ["Pilgrims' warm pool", Mossy water stairs]
   after: The water in the basin lies flat and plain, without a bubble or a light.
   classic: holy spring in a basin
-- name: Ghost light in a jar
-  concept: A big glass jar, its lid tied down with wire, and a pale blue light with a tiny face knocking against the glass.
+- name: Glowing clay jar
+  concept: A closed clay jar with little star-shaped holes, its lid tied down with wire, the blue beams of a caught ghost light shining out.
   kind: thing
   skills:
   - [Smithing, "cuts the wire, and the thankful light flies ahead to dazzle the enemies", Work]
   - [Lore, "knows the promise that makes a freed light help, and opens the jar", Work]
   holds: [next fight easier]
-  rooms: [Crystal cave, Green moss cave]
+  rooms: [Prayer crystal cave, Green moss cave]
   after: The jar stands open and dark, its lid and the wire beside it.
   classic: ghost light in a jar
 - name: Shivering crystal
@@ -173,7 +173,7 @@ curios:
   - [Nature, pours cool spring water over its sore skin, Work]
   - [Ranged, throws dripping wet moss onto its sore back from a safe distance, Attack]
   holds: ["danger: one injury"]
-  rooms: [Crystal cave, Mossy water stairs]
+  rooms: [Prayer crystal cave, Mossy water stairs]
   after: It lies there wet and shining, its mouth closed in a broad, happy smile.
 - name: Dripstone bars
   concept: A row of thick white dripstones between two rocks, grown together from top to bottom like the bars of a cage.
@@ -182,5 +182,5 @@ curios:
   - [Mining, breaks the middle bars out with a pickaxe, Work]
   - [Melee, smashes the middle bars with heavy blows, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Tree in the sunbeam, "Potter's cave", Mossy water stairs]
+  rooms: [Floating stones cave, "Potter's cave", Mossy water stairs]
   after: The middle bars are broken off, with a gap between the others that is wide enough to walk through.

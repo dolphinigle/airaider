@@ -12,8 +12,8 @@ rooms:
   ground: Smooth packed sand
   cover: outdoors
   holds: [fight, curio]
-- name: Sunken lane
-  concept: A sunken lane between steep banks of roots, moss and ferns, the treetops closed above it like a green roof.
+- name: Chestnut grove
+  concept: Fat old chestnut trees with their low branches propped up on blue painted posts, and heaps of prickly chestnuts between them.
   ground: Soft brown leaves
   cover: outdoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Athletics, pulls him out by both arms, Work]
   - [Cooking, butters the edge of the log until he slips out, Work]
   holds: [gold]
-  rooms: [Sunken lane, "King's oak", Royal riding path]
+  rooms: [Chestnut grove, "King's oak", Royal riding path]
   after: He sits on the log in his torn velvet, red-faced and relieved, and the purse is gone.
 - name: Box in the stocks
   concept: A small iron box under arrest in the royal foot stocks, its handle clamped between the boards.
@@ -83,15 +83,15 @@ curios:
   rooms: [Stag gate, Boar pens]
   after: The boards of the stocks are open, and the box is gone.
   classic: stocks
-- name: Falconer with empty glove
-  concept: A wolfkin woman in a royal falconer's green coat, sitting on a log and looking sadly at her big, empty leather glove.
+- name: Huntress who never shoots
+  concept: A wolfkin woman in a royal hunter's green coat, sitting on her packed bag, a big stag resting its head in her lap.
   kind: person
   skills:
-  - [Nature, "whistles the call of a wild falcon, and hers comes back", Work]
-  - [Survival, "swings a piece of meat on a string, and her falcon comes back", Work]
+  - [Leadership, tells her that the company only shoots at those who shoot first, Talk]
+  - [Negotiation, "offers her good pay, for which no deer has to die", Talk]
   holds: [recruit]
-  rooms: [Falcon house, Deer meadow]
-  after: She sits there laughing, with a brown falcon on her glove and a travel bag on her back.
+  rooms: [Deer meadow, Royal picnic glade, Falcon house]
+  after: She stands there laughing, her bow and bag on her back, and gives the stag a last pat.
 - name: Poacher
   concept: A sly catfolk man in a ragged green hood, sitting against a tree stump and plucking one of the King's pheasants.
   kind: person
@@ -99,7 +99,7 @@ curios:
   - [Roguery, creeps up behind the stump and ropes his arms around it, Walk]
   - [Intimidation, roars at him like an angry gamekeeper until he gives up, Angry]
   holds: [captive]
-  rooms: [Sunken lane, Forest brook]
+  rooms: [Chestnut grove, Forest brook]
   after: He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.
   classic: poacher
 - name: Horn in a stump
@@ -156,7 +156,7 @@ curios:
   - [Animal Handling, "screams like a hawk, and they all dive into their holes", Work]
   - [Ranged, "shoots a chestnut out of a paw, and they all dive into their holes", Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Sunken lane, Royal riding path, Stag gate]
+  rooms: [Chestnut grove, Royal riding path, Stag gate]
   after: Not one squirrel can be seen, only a few red tails sticking out of the holes in the tree.
 - name: Picnic lady
   concept: An elegant lady on a folding chair with a plate of cake, lifting a golden bell to call the guards.

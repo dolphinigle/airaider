@@ -55,8 +55,8 @@
    ]
   },
   {
-   "name": "Starry ceiling room",
-   "concept": "A wide, low room with a deep blue ceiling full of golden stars, held up by slim painted pillars.",
+   "name": "Room of false doors",
+   "concept": "A wide, low room with a long row of painted stone doors along its wall, not one of which can open.",
    "ground": "Blue glazed tiles",
    "cover": "indoors",
    "holds": [
@@ -96,7 +96,7 @@
   },
   {
    "name": "Sand-filled stairway",
-   "concept": "A grand stairway half drowned in sand, with sunlight falling on it through a hole high above.",
+   "concept": "A grand stairway half drowned in sand, with light falling on it through a hole high above.",
    "ground": "Smooth drifted sand",
    "cover": "half covered",
    "holds": [
@@ -222,7 +222,7 @@
    ],
    "rooms": [
     "Cat mummy room",
-    "Starry ceiling room"
+    "Room of false doors"
    ],
    "after": "He sits on the stool wrapped in his own bandages from his neck to his toes, only his sour face looking out.",
    "classic": "wrapped in bandages like a mummy"
@@ -273,7 +273,7 @@
     "goods"
    ],
    "rooms": [
-    "Starry ceiling room",
+    "Room of false doors",
     "Royal furniture room"
    ],
    "after": "The long rack is empty except for one old sandal."
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Starry ceiling room",
+    "Room of false doors",
     "Tunnel of giant coffins"
    ],
    "after": "It sits in the coffin fast asleep, its chin on its chest and its arms empty.",

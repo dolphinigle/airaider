@@ -148,15 +148,15 @@ curios:
   rooms: [Armour-hung trees, Axe heap yard]
   after: The stone is worn hollow in the middle, and the bucket is empty.
   classic: whetstone
-- name: Runaway grindstone
-  concept: A big grindstone in a wooden frame, spinning wildly on a long belt and spraying white sparks in all directions.
+- name: Shooting axe chute
+  concept: A steep wooden chute on legs, with new axes sliding down it and flying out of its end one after another.
   kind: thing
   skills:
-  - [Crafting, cuts the belt with one quick stroke, Work]
-  - [Ranged, shoots the belt through, Attack]
+  - [Crafting, nails a thick board across its end, Work]
+  - [Ranged, throws a shield so exactly that it jams in the end of the chute, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Ore basket terrace, "Handle makers' shed"]
-  after: The grindstone stands still, with the torn belt lying beside it.
+  after: The end of the chute is blocked, and the axes are piled up safely behind it.
 - name: Orc with axe basket
   concept: A sweating orc man with a huge basket of axes on his back, resting on a stone before he takes them to the guards.
   kind: person

@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Trench of stone soldiers",
-   "concept": "A deep dug-out trench with wooden ladders, and row after row of life-size stone soldiers standing in its wall.",
+   "name": "Dug-out crown",
+   "concept": "A deep hole in the sand with the points of a giant stone crown sticking out of it, ladders and a wooden crane around it.",
    "ground": "Swept dry clay",
    "cover": "outdoors",
    "holds": [
@@ -151,18 +151,18 @@
    "after": "The stone finger is bare, with a pale stripe where the ring was."
   },
   {
-   "name": "Box in a stone ear",
-   "concept": "A giant stone ear standing upright on its edge, with a small locked box stuck deep inside it.",
+   "name": "Stone full of holes",
+   "concept": "A tall stone that the wind has worn as full of holes as a cheese, a small locked box stuck deep in one of them.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "draws the box out with long tongs, as any ear doctor would",
+     "draws the box out with long tongs, like a splinter",
      "Work"
     ],
     [
      "Mining",
-     "widens the ear with a chisel until the box falls out",
+     "widens the hole with a chisel until the box comes out",
      "Work"
     ]
    ],
@@ -173,7 +173,7 @@
     "Field of heads",
     "Hollow head"
    ],
-   "after": "The stone ear is empty and clean."
+   "after": "All the holes of the stone are empty, and a little sand trickles out of one."
   },
   {
    "name": "Explorer on a nose",
@@ -273,7 +273,7 @@
    ],
    "rooms": [
     "Two stone legs",
-    "Trench of stone soldiers"
+    "Dug-out crown"
    ],
    "after": "The cart stands empty in the sand, with one cracked melon beside it."
   },
@@ -404,19 +404,19 @@
    "after": "His eyes are shut again, and his mouth hangs a little open, as if he snored."
   },
   {
-   "name": "Stamping stone foot",
-   "concept": "A giant stone foot, broken off above the ankle, lifting its toes and stamping at everybody who passes.",
+   "name": "Flicking stone hand",
+   "concept": "A giant stone hand standing on its wrist, one finger bent back behind the thumb to flick away whoever walks past.",
    "kind": "thing",
    "skills": [
     [
-     "Doctor",
-     "presses the right spot at the ankle, and the foot falls asleep",
+     "Survival",
+     "throws a rope around finger and thumb and pulls it tight",
      "Work"
     ],
     [
-     "Melee",
-     "hits its big toe so hard that it never dares to move again",
-     "Attack"
+     "Athletics",
+     "holds the finger down with both arms and ties it to the thumb",
+     "Work"
     ]
    ],
    "holds": [
@@ -426,7 +426,7 @@
     "Stone hands",
     "Row of sitting kings"
    ],
-   "after": "The stone foot stands flat and still on the ground."
+   "after": "The finger is tied fast to the thumb with thick rope, and it cannot flick any more."
   },
   {
    "name": "Boulder with stone fingers",
@@ -449,7 +449,7 @@
    ],
    "rooms": [
     "Hollow head",
-    "Trench of stone soldiers",
+    "Dug-out crown",
     "Row of sitting kings"
    ],
    "after": "The boulder has rolled aside, the stone fingers lie in pieces, and the way is open.",

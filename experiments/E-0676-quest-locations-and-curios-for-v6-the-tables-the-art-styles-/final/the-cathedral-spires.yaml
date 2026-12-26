@@ -4,7 +4,7 @@ land: Sanctum
 rooms:
 - name: Devils' doorway
   concept: A deep pointed church doorway, with rows of little stone saints and devils climbing up its arches.
-  ground: Rain-dark paving
+  ground: Dark worn paving
   cover: outdoors
   holds: [fight, curio]
 - name: Dark church
@@ -128,24 +128,24 @@ curios:
   holds: [valuable item]
   rooms: [Star chapel, Great church clock]
   after: Only the golden and the silver cup are left on the stone altar.
-- name: Altar in golden light
-  concept: A small white altar with a kneeling bench, standing in a beam of warm golden light.
+- name: Lamp of coloured glass
+  concept: A tall church lamp with panes of red, blue and green glass, each colour of its light good for another pain.
   kind: thing
   skills:
-  - [Spirit, "says a prayer, and the light closes everyone's wounds", "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds in the warm light, where they heal at once", "Work, then all Rest"]
+  - [Spirit, "says a prayer, and the coloured light closes everyone's wounds", "Work, then all Rest"]
+  - [Doctor, sits everyone in the right colour and binds their wounds, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Star chapel, Coloured window wall]
-  after: The altar stands in plain grey shade, and the beam of light is gone.
-- name: Storm saint's banner
-  concept: A tall blue church banner on a standing pole, with a golden bolt of lightning on it that crackles softly.
+  after: The tall lamp has gone out, and its glass is dark.
+- name: Pot of wild ivy
+  concept: A big clay pot of wild ivy, already cracked all over by its strong roots, which can split any stone.
   kind: thing
   skills:
-  - [Tailoring, "cuts it into armbands for everyone, for gargoyles fear lightning", Work]
-  - [Nature, "wakes the storm in it, and everyone ties a strip of it to a weapon", Work]
+  - [Tailoring, braids the shoots into nets to throw over gargoyles, Work]
+  - [Nature, "wakes the ivy with a word, and it creeps ahead to tie up the gargoyles", Work]
   holds: [next fight easier]
   rooms: ["Devils' doorway", Flying arches]
-  after: The pole stands bare, with only a few blue threads at its top.
+  after: Only the cracked pot full of earth is left.
 - name: Glowing incense burner
   concept: A silver incense burner as big as a barrel, hanging in an iron frame, red-hot coals and sparks bursting out of its holes.
   kind: thing

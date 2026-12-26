@@ -7,8 +7,8 @@ rooms:
   ground: Dry red pine needles
   cover: outdoors
   holds: [fight, curio]
-- name: Red rock gully
-  concept: A narrow gully between two walls of red rock, with pine roots hanging down over its edges like ropes.
+- name: Fire lane
+  concept: A wide bare lane cut straight through the red pines, with water barrels and long brooms for beating out sparks along it.
   ground: Flat sandy earth
   cover: outdoors
   holds: [fight, curio]
@@ -145,7 +145,7 @@ curios:
   - [Artistry, "paints everyone's face and armour black, so that they can hardly be seen in the smoke", Work]
   - [Survival, "rubs everyone with soot, so that no guard can see or smell them", Work]
   holds: [next fight easier]
-  rooms: ["Charcoal burners' huts", Red rock gully]
+  rooms: ["Charcoal burners' huts", Fire lane]
   after: The barrel is empty, and the brush lies on the ground in a black smudge.
 - name: Bursting charcoal mound
   concept: A small charcoal mound, a little higher than a person, swelling up with red cracks and sparks all over its turf.
@@ -172,7 +172,7 @@ curios:
   - [Animal Handling, "cools its itching back with a bucket of water, and it lies down with a happy grunt", Work]
   - [Intimidation, bellows like an even bigger boar until its glow goes out and it lies down, Angry]
   holds: ["danger: one injury"]
-  rooms: ["Resin tappers' grove", Red rock gully]
+  rooms: ["Resin tappers' grove", Fire lane]
   after: The boar lies peacefully on its belly, its bristles black and cool.
 - name: Wall of burning logs
   concept: A high stack of red logs right across the way, burning from end to end with roaring flames.
@@ -182,6 +182,6 @@ curios:
   - [Ranged, "shoots out the wedge that holds the stack, and the logs roll apart and burn out", Attack]
   - [Survival, smothers the flames with earth and drags the logs apart with a hook, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Log slide, Red rock gully, Crossroads shrine]
+  rooms: [Log slide, Fire lane, Crossroads shrine]
   after: The black, burnt-out logs have fallen apart in the middle, and there is a wide gap to walk through.
   classic: wall of fire

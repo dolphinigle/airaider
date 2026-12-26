@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Sunken lane",
-   "concept": "A sunken lane between steep banks of roots, moss and ferns, the treetops closed above it like a green roof.",
+   "name": "Chestnut grove",
+   "concept": "Fat old chestnut trees with their low branches propped up on blue painted posts, and heaps of prickly chestnuts between them.",
    "ground": "Soft brown leaves",
    "cover": "outdoors",
    "holds": [
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Sunken lane",
+    "Chestnut grove",
     "King's oak",
     "Royal riding path"
    ],
@@ -179,29 +179,30 @@
    "classic": "stocks"
   },
   {
-   "name": "Falconer with empty glove",
-   "concept": "A wolfkin woman in a royal falconer's green coat, sitting on a log and looking sadly at her big, empty leather glove.",
+   "name": "Huntress who never shoots",
+   "concept": "A wolfkin woman in a royal hunter's green coat, sitting on her packed bag, a big stag resting its head in her lap.",
    "kind": "person",
    "skills": [
     [
-     "Nature",
-     "whistles the call of a wild falcon, and hers comes back",
-     "Work"
+     "Leadership",
+     "tells her that the company only shoots at those who shoot first",
+     "Talk"
     ],
     [
-     "Survival",
-     "swings a piece of meat on a string, and her falcon comes back",
-     "Work"
+     "Negotiation",
+     "offers her good pay, for which no deer has to die",
+     "Talk"
     ]
    ],
    "holds": [
     "recruit"
    ],
    "rooms": [
-    "Falcon house",
-    "Deer meadow"
+    "Deer meadow",
+    "Royal picnic glade",
+    "Falcon house"
    ],
-   "after": "She sits there laughing, with a brown falcon on her glove and a travel bag on her back."
+   "after": "She stands there laughing, her bow and bag on her back, and gives the stag a last pat."
   },
   {
    "name": "Poacher",
@@ -223,7 +224,7 @@
     "captive"
    ],
    "rooms": [
-    "Sunken lane",
+    "Chestnut grove",
     "Forest brook"
    ],
    "after": "He sits there with feathers in his hair and a sour face, both arms roped backwards around the stump.",
@@ -376,7 +377,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Sunken lane",
+    "Chestnut grove",
     "Royal riding path",
     "Stag gate"
    ],

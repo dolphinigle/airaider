@@ -55,9 +55,9 @@
    ]
   },
   {
-   "name": "Mushroom tunnel",
-   "concept": "A long tunnel with beds of white mushrooms in neat rows, between low walls of stacked thigh bones.",
-   "ground": "Dark garden soil",
+   "name": "Tunnel of empty robes",
+   "concept": "A long tunnel with a niche at every step, an old brown monk's robe hanging empty in each.",
+   "ground": "Worn brown bricks",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -76,7 +76,7 @@
   },
   {
    "name": "Old stone quarry",
-   "concept": "A wide, low quarry under the city, its roof held up by thick pillars of rough yellow stone.",
+   "concept": "A ragged old quarry under the city, with cut yellow blocks left stacked like giant stairs up to its roof.",
    "ground": "Pale stone dust",
    "cover": "indoors",
    "holds": [
@@ -274,7 +274,7 @@
    ],
    "rooms": [
     "Shelf grave tunnel",
-    "Mushroom tunnel"
+    "Tunnel of empty robes"
    ],
    "after": "Only dark earth with little white stumps is left in the coffin."
   },
@@ -374,7 +374,7 @@
    ],
    "rooms": [
     "Stairs below the city",
-    "Mushroom tunnel"
+    "Tunnel of empty robes"
    ],
    "after": "The rats sit side by side with free tails, quietly cleaning their whiskers.",
    "classic": "rats"
@@ -450,7 +450,7 @@
    ],
    "rooms": [
     "Crossing of five tunnels",
-    "Mushroom tunnel",
+    "Tunnel of empty robes",
     "Catacomb spring"
    ],
    "after": "The skulls stand in two neat walls with a clear path between them."

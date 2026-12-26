@@ -74,8 +74,8 @@
    ]
   },
   {
-   "name": "Frosted organ loft",
-   "concept": "A high wooden balcony in front of a wall of organ pipes, all of them glittering with frost.",
+   "name": "Frosted choir balcony",
+   "concept": "A high wooden balcony with two rows of carved singers' seats, an open song book frozen stiff on every one.",
    "ground": "Broad oak boards",
    "cover": "indoors",
    "holds": [
@@ -95,7 +95,7 @@
   },
   {
    "name": "Golden robe room",
-   "concept": "A narrow room with tall open cupboards full of golden robes, silver crosses and tall hats.",
+   "concept": "A narrow room with a row of golden robes frozen so stiff that they stand up by themselves, like monks without heads.",
    "ground": "Polished red tiles",
    "cover": "indoors",
    "holds": [
@@ -171,24 +171,24 @@
     "loot box"
    ],
    "rooms": [
-    "Frosted organ loft",
+    "Frosted choir balcony",
     "Golden robe room"
    ],
    "after": "The biggest pipe is open at the top, and the box is gone."
   },
   {
-   "name": "Kneeling lady knight",
-   "concept": "An orc woman in silver armour kneeling on a prayer bench, frost in her hair, on a watch that nobody has ended.",
+   "name": "Lady with snow knight",
+   "concept": "An orc woman in silver armour, kneeling beside a knight that she has built out of snow, because she is the last of her company.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "takes over her watch and thanks her like a captain",
+     "tells her that the company has comrades who do not melt",
      "Talk"
     ],
     [
      "Cooking",
-     "brings her a mug of hot spiced wine, and she gets up at last",
+     "brings her a mug of hot spiced wine, and she tells the squad everything",
      "Work"
     ]
    ],
@@ -197,9 +197,10 @@
    ],
    "rooms": [
     "Frost cloister",
-    "Abbots' crypt"
+    "Frozen fish pond",
+    "Frosted abbey gate"
    ],
-   "after": "She stands behind the bench, stretching both arms and laughing, and the frost is gone."
+   "after": "She stands beside the snow knight with a travel bag on her back, and shakes his twig hand goodbye with a smile."
   },
   {
    "name": "Priest with a fake ghost",
@@ -248,7 +249,8 @@
    ],
    "rooms": [
     "Frozen fish pond",
-    "Abbots' crypt"
+    "Abbots' crypt",
+    "White library"
    ],
    "after": "The block is split in two, with a dark hollow in its middle."
   },
@@ -323,7 +325,8 @@
    ],
    "rooms": [
     "Cold warming room",
-    "Frozen wash hall"
+    "Frozen wash hall",
+    "Abbot's study"
    ],
    "after": "She smiles contentedly, and her tray is empty.",
    "classic": "kind ghost nurse"
@@ -374,7 +377,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Frosted organ loft",
+    "Frosted choir balcony",
     "Frost cloister"
    ],
    "after": "The round window is whole again, and shows an angel in bright glass."
@@ -406,29 +409,30 @@
    "after": "He sits on the stool with tired brown eyes and rubs his head."
   },
   {
-   "name": "Strict ghost teacher",
-   "concept": "A see-through old monk behind a high desk, slapping a long ruler into his hand and waiting for a wrong answer.",
+   "name": "Ghost monk on skates",
+   "concept": "A see-through fat monk on ice skates, wobbling with wild arms, who cannot stop and runs into everybody.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "answers all his questions correctly",
-     "Talk"
+     "Athletics",
+     "catches him and pushes a chair into his hands",
+     "Work"
     ],
     [
-     "Roguery",
-     "answers with the help of a note hidden in a sleeve",
-     "Talk"
+     "Crafting",
+     "puts runners under a wooden chair for him to hold on to",
+     "Work"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
-    "White library",
-    "Abbot's study"
+    "Frozen fish pond",
+    "Frosted abbey gate",
+    "Frozen wash hall"
    ],
-   "after": "He nods with a satisfied face, the ruler lying on the desk."
+   "after": "He stands firmly on his skates, holding on to a wooden chair, and beams."
   },
   {
    "name": "Singing gate",

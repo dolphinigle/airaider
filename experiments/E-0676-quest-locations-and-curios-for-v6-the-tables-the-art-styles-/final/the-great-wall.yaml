@@ -101,15 +101,15 @@ curios:
   holds: [loot box]
   rooms: [Endless wall top, Ridge of clay beacons]
   after: The rocket stands on its frame with a loose red cord around it, and the box is gone.
-- name: Imperial red stone
-  concept: A grey boulder split open, its inside full of bright red crystals, which only the Empress may use for her ink.
+- name: Glass from beacon fires
+  concept: A big lump of old bricks, melted by a thousand years of beacon fires into glass that shines like a peacock's neck.
   kind: thing
   skills:
-  - [Mining, breaks the crystals off with a pickaxe, Work]
-  - [Alchemy, loosens the crystals with a few drops of acid, Work]
+  - [Mining, breaks the shining glass off with a pickaxe, Work]
+  - [Alchemy, loosens the glass from the bricks with a few drops of acid, Work]
   holds: [material]
   rooms: [Crumbled stretch, Dry hill path]
-  after: The boulder is hollow and grey, with only a little red dust inside.
+  after: Only a lump of black, crumbling bricks is left.
 - name: Giant jar of cabbage
   concept: A brown clay jar as tall as a person, full of pickled cabbage, with a heavy round stone on its lid.
   kind: thing
@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Stairs inside the wall, Rocket store, Watchtower guardroom]
   after: The mask is open, and a woman looks out with an embarrassed smile, her sword on the ground.
-- name: Fallen tower roof
-  concept: The curved tiled roof of a watchtower, fallen down in one piece and lying right across the way.
+- name: Wall in the wrong place
+  concept: A fresh brick wall, built right across the road by mistake, with wet mortar and a forgotten trowel on top.
   kind: thing
   skills:
-  - [Crafting, saws a doorway through it, Work]
-  - [Melee, chops a doorway through it, Attack]
+  - [Mining, takes the loose bricks out of the middle, Work]
+  - [Melee, knocks out the middle before the mortar is dry, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Arched wall gate, Crumbled stretch, "Wall builders' camp"]
-  after: A doorway goes right through the middle of the fallen roof.
+  after: There is a wide gap in the middle of the wall, with a heap of bricks on each side.

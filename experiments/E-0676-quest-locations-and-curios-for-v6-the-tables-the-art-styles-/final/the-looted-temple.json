@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Hammock chapel",
-   "concept": "A small round chapel with dozens of dirty hammocks strung between its pillars, under a dome painted with golden stars.",
+   "name": "Swing chapel",
+   "concept": "A small round chapel under a dome painted with golden stars, with three big swings made of church doors hanging on bell ropes.",
    "ground": "Blue floor tiles",
    "cover": "indoors",
    "holds": [
@@ -65,7 +65,7 @@
   },
   {
    "name": "Empty treasure room",
-   "concept": "A round stone room with rows of empty niches and bare stands, and a hole smashed through its thick iron door.",
+   "concept": "A round stone room with rows of empty niches, and a hole in its thick iron door in the exact shape of a running orc.",
    "ground": "Dusty stone tiles",
    "cover": "indoors",
    "holds": [
@@ -171,7 +171,7 @@
    ],
    "rooms": [
     "Torn book room",
-    "Hammock chapel"
+    "Swing chapel"
    ],
    "after": "The marble table stands level on a short wooden log, and the box is gone."
   },
@@ -201,18 +201,18 @@
    "after": "He stands beside the washtub with a wide smile and his holy staff in his hand, the wet apron thrown over the dishes."
   },
   {
-   "name": "Looter on a barrel",
-   "concept": "A dragonkin man with a bulging sack, sitting astride a barrel and scratching the gold off a picture frame.",
+   "name": "Looter among prayer flags",
+   "concept": "A dragonkin man with a bulging sack, sitting in a heap of torn-down prayer flags and scratching the gold off a picture frame.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "sneaks up and throws a rope around him and the barrel",
+     "sneaks up and winds the long string of flags around him",
      "Walk"
     ],
     [
      "Intimidation",
-     "roars at him to drop the knife and the frame",
+     "roars at him to drop the knife and hold still",
      "Angry"
     ]
    ],
@@ -223,8 +223,8 @@
     "Empty treasure room",
     "Corridor of moustaches"
    ],
-   "after": "He hangs belly down over the barrel with his wrists and ankles roped together under it, looking very annoyed.",
-   "classic": "looter; tied over a saddle or barrel"
+   "after": "He sits wrapped in the long string of colourful prayer flags from his shoulders to his knees, his hands tied and his face sour.",
+   "classic": "looter"
   },
   {
    "name": "Silver firewood",
@@ -271,13 +271,13 @@
     "goods"
    ],
    "rooms": [
-    "Hammock chapel",
+    "Swing chapel",
     "Littered temple stairs"
    ],
    "after": "Only one flat, dirty cushion is left on the ground."
   },
   {
-   "name": "Cursed idol",
+   "name": "Idol with three toads",
    "concept": "A small golden idol with glowing green eyes on a stone block, with three fat toads in goblin hats sitting before it.",
    "kind": "thing",
    "skills": [
@@ -374,7 +374,7 @@
    ],
    "rooms": [
     "Hall of cooking fires",
-    "Hammock chapel"
+    "Swing chapel"
    ],
    "after": "A heavy lid sits tight on the pan, with a thin thread of smoke rising from it."
   },
@@ -399,7 +399,7 @@
    ],
    "rooms": [
     "Corridor of moustaches",
-    "Hammock chapel"
+    "Swing chapel"
    ],
    "after": "The three sit on the bench with their eyes shut and their heads on each other's shoulders, asleep."
   },

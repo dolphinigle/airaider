@@ -128,15 +128,15 @@ curios:
   holds: [valuable item]
   rooms: ["Architects' hall", Floor in the clouds]
   after: She sleeps on over the table with a smile, hugging a soft cushion.
-- name: Builders' sunshade
-  concept: A patched canvas sunshade on four poles, with straw mats and a big jug of cool water under it.
+- name: Builders' big fan
+  concept: A huge fan of palm leaves on a wooden stand, turned by a crank, with straw mats in front of it.
   kind: thing
   skills:
-  - [Doctor, "wraps everyone's burns and wounds in cool wet cloths", "Work, then all Rest"]
-  - [Alchemy, "stirs salt and lemon into the water, which brings back strength", "Work, then all Rest"]
+  - [Athletics, "turns the crank, and everyone lies down in the cool wind", "Work, then all Rest"]
+  - [Alchemy, drips cooling mint oil on the leaves and lets the fan blow over everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Brickyard, Crane terrace]
-  after: The jug lies empty on its side, and the straw mats under the sunshade are rumpled.
+  after: The fan stands still, and the straw mats in front of it are rumpled.
 - name: Crane with a brick net
   concept: A small wooden crane with a net full of bricks on its long rope, all ready to be dropped on the guards' heads.
   kind: thing

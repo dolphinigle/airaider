@@ -17,8 +17,8 @@ rooms:
   ground: A flat grassy bank
   cover: outdoors
   holds: [fight, curio]
-- name: Water lily bay
-  concept: A still bay full of white water lilies, with a little blue bathing hut on stilts in the middle.
+- name: Jousting boat bay
+  concept: A still bay with two long boats, one red and one blue, each with a high platform at its end for knights jousting on water.
   ground: Flat shore rocks
   cover: outdoors
   holds: [fight, curio]
@@ -54,7 +54,7 @@ rooms:
   holds: [fight, curio]
   classic: castle chapel
 - name: Sword in the lake
-  concept: A terrace on the open lake, with a pale hand rising out of the misty water and holding up a shining sword.
+  concept: A terrace on the open lake, with a pale hand rising out of the water and holding up a shining sword.
   ground: Broad pale stone slabs
   cover: outdoors
   holds: [fight, boss]
@@ -71,7 +71,7 @@ curios:
   - [Cooking, trades him a bucket of good bread bait for the gold, Work]
   - [Negotiation, talks him into swapping his bucket for one full of bread bait, Talk]
   holds: [gold]
-  rooms: [Blue boat landing, Water lily bay, Shore of tall reeds]
+  rooms: [Blue boat landing, Jousting boat bay, Shore of tall reeds]
   after: He fishes on happily, with a bucket of bread balls beside him.
 - name: Stone couple with box
   concept: A stone knight and his lady on a stone bench, holding a small iron box together on their knees.
@@ -89,7 +89,7 @@ curios:
   - [Magic, lifts the last piece of the spell, Attack]
   - [Tailoring, "sews him a shirt of nettles, which breaks swan spells", Work]
   holds: [recruit]
-  rooms: [Water lily bay, Island castle yard, Shore of tall reeds]
+  rooms: [Jousting boat bay, Island castle yard, Shore of tall reeds]
   after: He sits laughing on the rock and looks at his two good hands, with white feathers all around him.
 - name: Royal swan counter
   concept: A stiff man in white velvet and a hat like a swan, with a spyglass and a long list, counting the King's swans.
@@ -119,16 +119,15 @@ curios:
   holds: [goods]
   rooms: [Royal barge house, Blue boat landing]
   after: The handcart is empty except for a few white feathers.
-- name: Sword in water case
-  concept: A tall glass case full of clear lake water, with a shining silver sword floating upright in it.
-  kind: thing
+- name: Goldfish with a ring
+  concept: A big round glass bowl on a golden stand, a fat royal goldfish swimming in it with a ruby ring around its tail.
+  kind: animal
   skills:
-  - [Roguery, opens the three small locks one by one, Work]
-  - [Smithing, unscrews the iron lid and lifts the sword out, Work]
+  - [Animal Handling, feeds it crumbs until the ring can be slipped off, Work]
+  - [Roguery, slips the ring off with a bent wire while it looks the other way, Work]
   holds: [valuable item]
   rooms: [Room below the lake, Blue lake chapel]
-  after: The lid of the case is open, and nothing but water is in it.
-  classic: magic sword in a case
+  after: The goldfish swims around with a bare tail.
 - name: Doctor with leeches
   concept: A cheerful dragonkin woman in a court doctor's velvet robe, behind a small table with bandages and a jar of fat leeches.
   kind: person

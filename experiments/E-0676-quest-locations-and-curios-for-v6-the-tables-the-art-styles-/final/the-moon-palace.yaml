@@ -171,7 +171,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "turns the pointer to today's date, and the rings stop", Work]
-  - [Smithing, jams an iron rod between the rings, Work]
+  - [Smithing, tightens the big brake screw on its stand, Work]
   holds: ["danger: one injury"]
   rooms: [Elixir kitchen, Round jade gate, Corridor of moon windows]
   after: The bronze rings stand still.

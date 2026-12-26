@@ -153,7 +153,7 @@
    "classic": "barbarian far from home"
   },
   {
-   "name": "False prophet",
+   "name": "False voice of a totem",
    "concept": "A man in a cloak of chicken feathers, crouching behind a small totem and speaking through a tube into its hollow mouth.",
    "kind": "person",
    "skills": [
@@ -179,18 +179,18 @@
    "classic": "false prophet"
   },
   {
-   "name": "Anthill of gold",
-   "concept": "An anthill as high as a person, busy with big red ants, with gold nuggets that they have dug up shining all over it.",
+   "name": "Tumbleweed full of coins",
+   "concept": "A ball of tumbleweed as high as a person, which has rolled through a traders' camp and is full of gold coins and hats.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "lures the ants away with a trail of syrup, then picks up the gold",
+     "Nature",
+     "knows where such a plant breaks, and pulls it apart",
      "Work"
     ],
     [
-     "Mining",
-     "rakes the nuggets down with a long pickaxe",
+     "Athletics",
+     "lifts it up and shakes it until every coin has fallen out",
      "Work"
     ]
    ],
@@ -202,7 +202,7 @@
     "Bison skull ring",
     "Totem pole field"
    ],
-   "after": "The anthill is plain brown earth, with a few ants on it and no gold."
+   "after": "The tumbleweed is a flat heap of dry twigs, without a single coin."
   },
   {
    "name": "Box in a burrow",

@@ -13,7 +13,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Under the log stands
-  concept: The dark slanting space below a huge log stand, with sunlight in stripes and hills of nutshells and bones.
+  concept: The dark slanting space below a huge log stand, with light falling in stripes on hills of nutshells and bones.
   ground: Littered dry sand
   cover: half covered
   holds: [fight, curio]
@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Boar mud bath, Flag-lined race road]
   after: It lies on its side with half-closed eyes, its wreath slipped over one ear.
-- name: Pile of crashed carts
-  concept: Five smashed racing carts wedged into each other between two posts, wheels and poles sticking out on all sides.
+- name: Giant track roller
+  concept: A stone roller twice as high as a person, with a long wooden shaft, made to flatten the race track and left right across it.
   kind: thing
   skills:
-  - [Crafting, takes the carts apart piece by piece, Work]
-  - [Mining, levers the wreckage apart with an iron bar, Work]
+  - [Athletics, takes hold of the shaft and pulls it round, Work]
+  - [Mining, sets an iron bar under it and levers it round, Work]
   holds: ["danger: the quest ends"]
   rooms: [Hay bale bend, Under the log stands]
-  after: The broken carts lie in two neat heaps, with a clear way between them.
+  after: The roller stands turned lengthwise, and there is plenty of room to walk past it.

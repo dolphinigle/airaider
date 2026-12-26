@@ -12,8 +12,8 @@ rooms:
   ground: Flat mossy ground
   cover: outdoors
   holds: [fight, curio]
-- name: Toadstool clearing
-  concept: A round clearing ringed by red toadstools with white dots, some of them taller than a person.
+- name: Flying practice glade
+  concept: A long glade with broken broomsticks sticking in the tree trunks all around it, and heaps of straw for soft landings.
   ground: Short soft grass
   cover: outdoors
   holds: [fight, curio]
@@ -71,17 +71,17 @@ curios:
   - [Animal Handling, tickles its chin until it lets the coins be pulled out from under it, Work]
   - [Athletics, "lifts out the heavy cat, empties the cauldron and puts it back", Work]
   holds: [gold]
-  rooms: [Ducking pond, "Witch's kitchen", Toadstool clearing]
+  rooms: [Ducking pond, "Witch's kitchen", Flying practice glade]
   after: The cat sits in the empty cauldron and looks offended.
-- name: Pumpkin with a box
-  concept: A giant orange pumpkin with a carved, grinning face, and a small locked box stuck behind its teeth.
+- name: Giant broom with a box
+  concept: A giant broom standing in a wooden frame with its twigs up, a small locked box stuck deep in the middle of them.
   kind: thing
   skills:
-  - [Melee, knocks all its teeth out with one blow, Attack]
-  - [Artistry, carves its mouth wider until the box fits through, Work]
+  - [Crafting, unties the twigs and pulls them out one by one, Work]
+  - [Melee, chops the twigs off with an axe until the box falls out, Attack]
   holds: [loot box]
   rooms: ["Witch's kitchen", Crooked huts]
-  after: The pumpkin grins with a wide, toothless mouth, and the box is gone.
+  after: The broomstick stands bare in its frame above a heap of twigs, and the box is gone.
 - name: Woman at the stake
   concept: A wolfkin woman in a herb seller's green dress, tied to a wooden stake on a heap of firewood that is not burning yet.
   kind: person
@@ -109,7 +109,7 @@ curios:
   - [Nature, "cuts each flower just when it blinks, so that it stays fresh", Work]
   - [Alchemy, sprinkles sleeping drops on them and cuts the closed flowers off, Work]
   holds: [material]
-  rooms: [Charm wood, Toadstool clearing]
+  rooms: [Charm wood, Flying practice glade]
   after: Only the dark thorny bush is left, without a single eye.
 - name: Rack of dried herbs
   concept: A wooden rack hung with thick bunches of dried herbs, garlic and red peppers.
@@ -136,7 +136,7 @@ curios:
   - [Cooking, warms the gingerbread over a fire and gives everyone a big piece, "Work, then all Rest"]
   - [Survival, "tries a crumb first, finds it safe and shares the house out", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Toadstool clearing, Crooked huts]
+  rooms: [Flying practice glade, Crooked huts]
   after: Only one gingerbread wall is still standing, among a heap of crumbs.
 - name: Bubbling green pot
   concept: A black pot of bubbling green brew over a small fire, with a rack of little empty bottles beside it.
@@ -148,14 +148,14 @@ curios:
   rooms: ["Witch's kitchen", Crooked huts]
   after: The fire is out, and the pot and the rack are empty.
 - name: Witch's curse on a pole
-  concept: A horse's skull on a tall pole with black rags, its eyes glowing green and green smoke pouring from its mouth.
+  concept: A tall pole wound with crow feathers and chicken feet, a green glowing bag on its top spraying stinging sparks.
   kind: thing
   skills:
   - [Spirit, breaks the curse with a holy light, Attack]
   - [Magic, breaks the curse with a counter spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Ducking pond, Pumpkin garden]
-  after: The skull on the pole is dull and white, without any glow or smoke.
+  after: The bag on the pole hangs down empty and grey, without a single spark.
   classic: witch's curse on a pole
 - name: Shouting preacher
   concept: A priest in a white robe, standing on a tree stump and shouting a fiery sermon to call the witch hunters together.
@@ -176,12 +176,12 @@ curios:
   rooms: ["Witch's kitchen", "Broom maker's tree"]
   after: She sits there smiling, with the needle put away and the doll on her knee.
   classic: witch
-- name: Knotted trees
-  concept: Two crooked trees, their branches knotted together with red thread into a thick wall across the path.
+- name: Curtain of horseshoes
+  concept: Thousands of old horseshoes, hooked into each other between two trees like a heavy iron curtain, to keep witches out.
   kind: thing
   skills:
-  - [Nature, "bends the branches apart one by one, the way they grew", Work]
-  - [Magic, undoes all the knots at once with a spell, Attack]
+  - [Smithing, "bends the horseshoes in the middle open with pincers, one after the other", Work]
+  - [Magic, pulls them out of each other in the middle with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Horseshoe trees, Toadstool clearing, Ducking pond]
-  after: The branches stand wide apart like an open gate, with loose red threads hanging from them.
+  rooms: [Horseshoe trees, Flying practice glade, Ducking pond]
+  after: There is a wide gap in the middle, with a heap of horseshoes on each side.

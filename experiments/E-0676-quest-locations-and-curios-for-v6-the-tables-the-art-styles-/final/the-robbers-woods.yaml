@@ -93,25 +93,25 @@ curios:
   rooms: [Forest stream, Shooting glade]
   after: He stands at the log with a bright smile, his hand on his heart and the bow over his shoulder.
   classic: noble outlaw with a bow
-- name: Poacher
-  concept: A sly man in a hat of rabbit fur, sitting on the bench of the robbers' wooden stocks and tying stolen pheasants together.
+- name: Hare poacher
+  concept: A sly man in a hat of rabbit fur, sitting on the bench of the robbers' wooden stocks and tying stolen hares together.
   kind: person
   skills:
-  - [Negotiation, "asks him to show how the stocks work, and shuts them", Talk]
+  - [Negotiation, settles with him on one day in the stocks instead of a year in the dungeon, Talk]
   - [Intimidation, roars at him until he puts his own feet into the stocks, Angry]
   holds: [captive]
   rooms: ["Robbers' camp", Hollow oak]
-  after: He sits on the bench with a sour face, his ankles and wrists locked in the stocks, the pheasants beside him.
+  after: He sits on the bench with a sour face, his ankles and wrists locked in the stocks, the hares beside him.
   classic: poacher; stocks
-- name: Screaming mandrake
-  concept: A fat root with an angry screaming face, sticking halfway out of a mound of earth, with green leaves for hair.
+- name: Giant truffle
+  concept: A black truffle as big as a barrel, half dug out of the earth, with a smell that makes the whole forest dizzy.
   kind: thing
   skills:
-  - [Nature, loosens the earth and strokes its leaves until it comes out quietly, Work]
-  - [Doctor, stops everyone's ears with wax and pulls it out, Work]
+  - [Nature, loosens the earth and lifts it out without a scratch, Work]
+  - [Cooking, "cuts it into slices and packs them in rice, so that they keep", Work]
   holds: [material]
   rooms: [Forest stream, Ambush gully]
-  after: There is only an empty hole in the mound, with a few green leaves beside it.
+  after: There is only an empty hole in the earth, with a few black crumbs beside it.
 - name: Meat smoker
   concept: A tall wooden rack of hams, sausages and trout, hanging in the smoke of a small smouldering fire.
   kind: thing
@@ -148,24 +148,24 @@ curios:
   holds: [next fight easier]
   rooms: [Treetop platform, Shooting glade, Root cellar]
   after: The barrel is empty except for two broken arrows.
-- name: Swinging log trap
-  concept: A heavy log full of iron spikes, pulled back high in a tall wooden frame and held by one thin rope.
+- name: Leaves full of traps
+  concept: A knee-high heap of autumn leaves right across the path, the iron teeth of a dozen foot traps peeping out of it.
   kind: thing
   skills:
-  - [Survival, sets the trap off from the side with a long stick, Work]
-  - [Melee, cuts the log down with one stroke from the side, Attack]
+  - [Survival, springs every trap from the side with a long stick, Work]
+  - [Melee, beats the heap with a long pole until the last trap has snapped, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Ambush gully, Muddy cart road]
-  after: The log lies on the ground under its frame, with the torn ropes on top of it.
-- name: Frame of bells
-  concept: A rough wooden frame as high as a person, hung with dozens of small bells and tin cups that jingle at every step.
+  after: The leaves are swept aside, and a dozen foot traps lie there, snapped shut.
+- name: Robbers' red lantern
+  concept: A tall post with a big lantern of red glass, whose light tells all the robbers that travellers are coming.
   kind: thing
   skills:
-  - [Tailoring, stuffs every bell with wool and snips them all off, Work]
-  - [Roguery, holds the bells still and cuts them down one by one, Work]
+  - [Tailoring, "puts a cover of green cloth over it, which tells them to stay at home", Work]
+  - [Roguery, "knows the robbers' signs and paints the glass green, which tells them to stay at home", Work]
   holds: ["danger: next fight harder"]
   rooms: [Tree houses, Treetop platform]
-  after: The frame stands bare, and the bells lie in a silent heap under it.
+  after: The lantern shines green.
 - name: Dancing bear
   concept: A big brown bear with a small red hat and a tight collar, chained to a post and growling with its claws raised.
   kind: animal

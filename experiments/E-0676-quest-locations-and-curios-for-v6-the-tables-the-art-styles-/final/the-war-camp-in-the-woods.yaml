@@ -63,15 +63,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Goblin taking bets
-  concept: A small goblin in a tall hat behind a barrel, with a bowl of gold coins and two painted fists on a board.
+- name: Orc in love
+  concept: A big blushing orc at a barrel full of crumpled paper, a purse of gold ready for anybody who writes his love letter.
   kind: person
   skills:
-  - [Lore, "knows how orcs fight, and bets on the right one three times", Talk]
-  - [Negotiation, talks him into one last bet that he can only lose, Talk]
+  - [Lore, knows an old poem that would melt a stone, Work]
+  - [Negotiation, asks what he feels for her and finds the right words, Talk]
   holds: [gold]
   rooms: [Fighting ring, Rows of hide tents]
-  after: He scratches his head under his tall hat, and his bowl is empty.
+  after: He hugs the finished letter with a red face, and the purse is gone.
 - name: Box on a stump
   concept: A small iron box chained to a tree stump, with three broken axes sticking in the wood around it.
   kind: thing
@@ -91,14 +91,14 @@ curios:
   rooms: [Road of broken trees, Muddy washing stream]
   after: He sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground.
 - name: Camp cook
-  concept: A strong orc woman in a stained apron, leaning on a thick wooden post and licking her big wooden spoon.
+  concept: A strong orc woman in a stained apron, leaning on a thick wooden post and plucking a chicken in a cloud of white feathers.
   kind: person
   skills:
-  - [Cooking, "gives her a sauce so good that she shuts her eyes, and ties her to the post", Work]
-  - [Intimidation, roars at her to drop the spoon and stand still, Angry]
+  - [Cooking, "asks for her secret recipe, and ties her to the post while she shuts her eyes to remember it", Talk]
+  - [Intimidation, roars at her to drop the chicken and stand still, Angry]
   holds: [captive]
   rooms: [Camp kitchen, Rows of hide tents]
-  after: She stands roped to the post from her shoulders to her knees, her wrists bound, looking sourly at the spoon on the ground.
+  after: She stands roped to the post from her shoulders to her knees, her wrists bound, with a sour face and feathers in her hair.
   classic: enemy cook; tied to a post
 - name: Giant boar's head
   concept: The head of a giant boar on a thick stake, with shining white tusks as long as swords.
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: ["Orcs' sleeping tent", Rows of hide tents]
   after: He sits on the barrel with his mouth shut and his hands in his lap.
-- name: Ham in a snare
-  concept: A juicy ham lying in a loop of rope, which is tied to the tip of a tree bent down to the ground.
+- name: Overstretched hide
+  concept: A wet hide laced so tightly into a frame of bent poles that the whole frame is creaking and about to snap apart.
   kind: thing
   skills:
-  - [Survival, knows such snares and springs it with a long stick, Work]
-  - [Ranged, shoots the peg that holds the tree down, Attack]
+  - [Tailoring, loosens the laces one after the other, Work]
+  - [Ranged, cuts the tightest lace with one shot from far away, Attack]
   holds: ["danger: one injury"]
-  rooms: [Road of broken trees, Hide drying yard]
-  after: The tree stands straight, with the ham swinging high up in the closed loop.
+  rooms: [Hide drying yard, Road of broken trees, Muddy washing stream]
+  after: The hide hangs loosely in its frame like a blanket, and the poles are straight again.
 - name: Gatekeeper with a shield
   concept: A big orc woman sitting in front of a closed log gate, holding out a dented iron shield that every visitor must hit.
   kind: person

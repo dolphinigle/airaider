@@ -64,15 +64,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: "Lucky giant's toe"
-  concept: A giant's broken-off stone toe, as high as a person, its cracks stuffed with gold coins that travellers left for luck.
+- name: Tub of gold paint
+  concept: A wooden tub full of thick paint made of real gold, with brushes as long as spears, for the giants' runes.
   kind: thing
   skills:
-  - [Mining, prises the coins out with the tip of a pickaxe, Work]
-  - [Smithing, pulls the coins out one by one with pincers, Work]
+  - [Smithing, boils the paint down until a lump of gold is left, Work]
+  - [Alchemy, "adds a few drops, and all the gold sinks to the bottom", Work]
   holds: [gold]
   rooms: [Valley of round hills, Stone arm path]
-  after: The cracks of the stone toe are empty, without a single coin.
+  after: The tub holds only thin brown water, with the long brushes standing in it.
 - name: Fox with a box
   concept: A red fox sitting on a mossy tree stump, holding a small locked box by its handle in its mouth.
   kind: animal
@@ -92,14 +92,14 @@ curios:
   rooms: [Hut in stone hand, Under the stone knee]
   after: She sits there beaming, both drumsticks raised high and a travel bag on her back.
 - name: Rune painter
-  concept: An elf woman in a leather apron full of paint, kneeling at a boulder and painting a glowing red rune on it to wake it.
+  concept: An elf woman in a leather apron full of paint, kneeling at a boulder and painting a glowing red rune on it, a giant's old belt beside her.
   kind: person
   skills:
-  - [Roguery, creeps up and ties her hands with her own measuring tape, Walk]
-  - [Survival, "catches her with a rope loop, then ties her with her own measuring tape", Work]
+  - [Roguery, "creeps up and buckles her to the boulder with the giant's belt", Walk]
+  - [Tailoring, "punches a new hole in the giant's belt and buckles her to the boulder", Work]
   holds: [captive]
   rooms: [Stone arm path, "Rune painters' camp"]
-  after: She kneels at the boulder with a sour, red-spotted face, her arms and wrists tied up in her own measuring tape.
+  after: She sits buckled to the boulder with the giant's belt, arms and all, her wrists tied and her sour face spotted with red paint.
 - name: "Lump of giant's earwax"
   concept: A lump of giant's earwax, as high as a person's chest, honey yellow and shining like amber.
   kind: thing
@@ -127,16 +127,15 @@ curios:
   holds: [valuable item]
   rooms: [Nose waterfall, "Rune painters' camp"]
   after: The boulder has a narrow empty slot, and its runes are dark.
-- name: Herb woman
-  concept: A broad-shouldered orc woman with daisies in her hair, sitting between bunches of herbs and stirring a pot of green ointment.
-  kind: person
+- name: Stone with a giant's breath
+  concept: A mossy stone as high as a person with a round hole in it, a sleeping giant's warm breath coming out like steam.
+  kind: thing
   skills:
-  - [Nature, "brings her the one herb she is missing, and she treats everyone", Work]
-  - [Doctor, "helps her to rub the ointment on everyone's wounds", Work]
+  - [Nature, "hangs healing herbs in the hole, and everyone breathes in deeply", "Work, then all Rest"]
+  - [Doctor, warms everyone at the hole and binds their wounds, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Hut in stone hand, Nose waterfall]
-  after: She sits there with a proud smile and green hands, the pot beside her scraped empty.
-  classic: herb woman
+  after: The mossy stone stands there quietly, with only a last thin wisp of mist at its hole.
 - name: Rack of felt slippers
   concept: A wooden rack full of thick grey felt slippers, worn in this valley so that nobody wakes the giants.
   kind: thing

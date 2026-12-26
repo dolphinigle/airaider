@@ -34,8 +34,8 @@ rooms:
   ground: Damp square cobbles
   cover: outdoors
   holds: [fight, curio]
-- name: Old sewer
-  concept: A big round brick sewer with a slow green stream along its back and dark side pipes with broken grates.
+- name: Sewer harbour
+  concept: A big round brick sewer with a slow green stream along its back, where thieves' flat boats lie tied up below a row of lamps.
   ground: A broad brick walkway
   cover: indoors
   holds: [fight, curio]
@@ -66,15 +66,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Cup game player
-  concept: A smiling woman in a top hat behind a small table with three upturned cups and a heap of gold coins.
-  kind: person
+- name: Stolen golden mayor
+  concept: The golden statue of the town's mayor, stolen and hidden under a sheet that is too short, so that its golden shoes show.
+  kind: thing
   skills:
-  - [Roguery, "steals the ball from under her cup, so that she must lose", Work]
-  - [Negotiation, talks her into playing for everything at once, Talk]
+  - [Athletics, carries the whole mayor off over the shoulder, Work]
+  - [Mining, breaks the mayor up into handy lumps with a pickaxe, Work]
   holds: [gold]
   rooms: [Night market, Gambling cellar]
-  after: The three cups lie on their sides, the coins are gone, and she stares at them with an open mouth.
+  after: Only the crumpled sheet is left, in a small heap on the ground.
 - name: Box in a lamp
   concept: An unlit iron street lamp, twice as high as a person, with a small box hidden behind its dirty glass.
   kind: thing
@@ -84,24 +84,24 @@ curios:
   holds: [loot box]
   rooms: [Canal bridge, Back alley]
   after: The little glass door of the lamp hangs open, and the box is gone.
-- name: Arm wrestler
-  concept: A strong orc woman sitting at a small round table, her elbow on it and her open hand up, waiting for a challenger.
+- name: Honest finder
+  concept: A strong orc woman, sitting on a crate and holding up a purse that she has found, patiently waiting for its owner.
   kind: person
   skills:
-  - [Athletics, beats her fairly after a long fight, Work]
-  - [Leadership, tells her that her arms are wasted on small bets, Talk]
+  - [Leadership, tells her that the company needs one honest person to look after its purse, Talk]
+  - [Intimidation, "roars at the ten thieves who all call it theirs, and wins her friendship", Angry]
   holds: [recruit]
   rooms: [Gambling cellar, Slum yard]
-  after: She stands behind the table and laughs, a travel bag in one hand and the other fist raised.
+  after: She stands there laughing with a travel bag on her back and the company's own purse at her belt.
 - name: Pickpocket
-  concept: A catfolk woman in a patched cloak, sitting on a crate and going through a heap of stolen purses.
+  concept: A catfolk woman in a patched cloak, practising on a dressed-up dummy hung with little bells, one careful hand in its pocket.
   kind: person
   skills:
-  - [Survival, hides a snare in an open purse and catches her hand in it, Work]
-  - [Intimidation, roars at her until she drops everything and puts her hands up, Angry]
+  - [Survival, hides a snare in the pocket of the dummy and catches her hand in it, Work]
+  - [Artistry, "plays the dummy, and suddenly holds her hand tight in the pocket", Work]
   holds: [captive]
-  rooms: [Night market, "Thieves' roofs"]
-  after: She sits on the crate and sulks, an iron ball chained to her ankle and her wrists in irons, the purses on the ground.
+  rooms: ["Thieves' school", "Thieves' roofs", Night market]
+  after: She stands tied arm in arm to the dummy, her wrists roped together, with a sour face among all the little bells.
   classic: pickpocket
 - name: Stuffed unicorn
   concept: A dusty stuffed unicorn on a wooden stand, stolen from a museum, its long silver horn still shining with magic.
@@ -121,7 +121,7 @@ curios:
   holds: [goods]
   rooms: [Night market, Slum yard]
   after: The cart leans on its stone with nothing on it but crumbs.
-- name: Locked safe
+- name: Scratched black safe
   concept: A black iron safe as high as a person's chest, with a brass dial, a big handle and scratches all over its door.
   kind: thing
   skills:
@@ -149,15 +149,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Thieves' school", "Thieves' roofs"]
   after: The trunk is empty except for one false moustache on its edge.
-- name: Poison kettle
-  concept: A black kettle on three legs over a small fire, bubbling over with green poison and thick green smoke.
-  kind: thing
+- name: Ball of fighting cats
+  concept: Seven thin alley cats fighting over one fish head in a wild ball of claws and tails, scratching everybody around them.
+  kind: animal
   skills:
-  - [Doctor, "puts out the fire with a wet cloth over the nose, and shuts the lid", Work]
-  - [Magic, smothers the fire with a spell and slams the lid shut, Attack]
+  - [Animal Handling, throws each cat a sardine of its own, Work]
+  - [Cooking, "fries seven little sardines, one for each", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Old sewer, "Thieves' den"]
-  after: The lid is on the kettle, the fire is out, and there is no smoke.
+  rooms: [Sewer harbour, "Thieves' den"]
+  after: The seven cats sit side by side, each eating its own sardine.
 - name: False blind beggar
   concept: A ragged man with a begging bowl, peeping over his dark glasses with sharp eyes, a whistle already between his lips.
   kind: person
@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Back alley, Canal bridge]
   after: He sits with his dark glasses pushed up tight and looks the other way, the whistle lying in his bowl.
-- name: Canal crocodile
-  concept: A fat green crocodile with its jaws wide open, an old boot hanging from one of its teeth.
-  kind: animal
+- name: Angry debt collector
+  concept: A huge orc man in a tight waistcoat with a thick book of debts, cracking his knuckles, sure that the squad owes him money.
+  kind: person
   skills:
-  - [Animal Handling, strokes its throat until it closes its mouth and dozes, Work]
-  - [Intimidation, stares it down and roars until it lies flat, Angry]
+  - [Lore, checks the sums in his book and finds that he has the wrong names, Work]
+  - [Melee, "beats him in a short fist fight, and he looks at the names again", Attack]
   holds: ["danger: one injury"]
-  rooms: [Old sewer, Canal bridge]
-  after: It lies flat on its belly with its jaws and eyes shut, and the boot lies in front of its nose.
+  rooms: [Canal bridge, Slum yard, Dead-end court]
+  after: He lifts his small hat with an embarrassed smile, the book shut under his arm.
 - name: Door with a peephole
   concept: A heavy door in its own frame, bolted, with two suspicious eyes looking out of a narrow slot and waiting for the password.
   kind: person
@@ -183,5 +183,5 @@ curios:
   - [Roguery, gives the thieves' secret knock, Work]
   - [Negotiation, pushes a silver coin through the slot, Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Back alley, Dead-end court, Old sewer]
+  rooms: [Back alley, Dead-end court, Sewer harbour]
   after: The door stands wide open, and a skinny doorman beside it waves everyone through.

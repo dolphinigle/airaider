@@ -48,8 +48,8 @@ rooms:
   ground: A broad grassy ledge
   cover: outdoors
   holds: [fight, curio]
-- name: Pass of coloured flags
-  concept: A bare pass between two snowy peaks, with a tall heap of stones and long strings of coloured flags.
+- name: Pass of stone men
+  concept: A bare pass between two snowy peaks, with dozens of stone piles dressed up in striped woollen hats and scarves.
   ground: Flat grey gravel
   cover: outdoors
   holds: [fight, curio]
@@ -64,15 +64,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Lifting stone
-  concept: A round boulder with an iron handle, gold coins sticking out from under it, the prize for whoever can lift it.
+- name: Bride's gold blanket
+  concept: A bride's striped blanket on a wooden stand, with gold coins hanging all along its edges like a fringe.
   kind: thing
   skills:
-  - [Athletics, lifts it with both arms and a loud roar, Work]
-  - [Mining, levers it up with a pickaxe, Work]
+  - [Athletics, shakes the blanket so hard that all the coins fly off, Work]
+  - [Crafting, bends the little wire loops open and takes the coins off, Work]
   holds: [gold]
   rooms: [Goat pens, Round stone huts]
-  after: The boulder lies a little to one side, and not one coin is left.
+  after: The striped blanket hangs there without a single coin.
 - name: Wooden goat with box
   concept: A painted wooden goat on a wide stand, a small box squeezed in between its two curled horns.
   kind: thing
@@ -89,18 +89,17 @@ curios:
   - [Artistry, teaches him his first good tune, Work]
   - [Leadership, tells him that the company needs somebody this loud, Talk]
   holds: [recruit]
-  rooms: [Mountain terraces, Pass of coloured flags]
+  rooms: [Mountain terraces, Pass of stone men]
   after: He sits up beaming among the old boots, the horn over his shoulder.
 - name: Goat thief in disguise
-  concept: A wolfkin man with a white sheepskin over his head and back, crouching beside a patient grey donkey.
+  concept: A wolfkin man with a white sheepskin over his head and his back, squatting in the grass and chewing hay like a sheep.
   kind: person
   skills:
   - [Cooking, "roasts a leg of mutton, and he drops the disguise and comes to eat", Work]
   - [Intimidation, roars at him until he puts his hands up, Angry]
   holds: [captive]
   rooms: [Goat pens, "Herders' path"]
-  after: He sits backwards on the donkey with roped hands and a sour face, the sheepskin around his neck.
-  classic: sitting backwards on a donkey
+  after: He sits there with a sour face, his hands and feet tied together like a sheep's before the shearing, hay in his mouth.
 - name: Bush of yeti hair
   concept: A thorn bush full of long tufts of silver-white yeti hair, where something very big has scratched its back.
   kind: thing
@@ -108,7 +107,7 @@ curios:
   - [Tailoring, picks the hair off and winds it up like yarn, Work]
   - [Survival, cuts off the hairy twigs and shakes them out, Work]
   holds: [material]
-  rooms: [Pass of coloured flags, Grass rope bridge]
+  rooms: [Pass of stone men, Grass rope bridge]
   after: The thorn bush is bare, with many of its twigs cut short.
 - name: Cart on cheese wheels
   concept: A small wooden cart that has two big round yellow cheeses in place of wheels.
@@ -139,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Goat pens, Round stone huts]
   after: The hay in the tub is cold and pressed flat, and no steam rises from it.
-- name: Spinning grandmother
-  concept: A merry old woman on a stool, spinning wool, who knows every secret of every warrior in the village.
-  kind: person
+- name: Basket of wool slings
+  concept: A basket full of braided wool slings and round stones, which the herders use against wolves.
+  kind: thing
   skills:
-  - [Tailoring, "spins with her, while she tells what each warrior is afraid of", Work]
-  - [Negotiation, trades the latest gossip for all that she knows about the warriors, Talk]
+  - [Ranged, shows everyone how to hit a warrior from far away with a sling, Work]
+  - [Nature, picks the roundest river stones and shows how herders swing a sling, Work]
   holds: [next fight easier]
   rooms: ["Weavers' round house", Round stone huts, Wool dyeing place]
-  after: She leans forward on the stool and laughs, one hand beside her mouth as if telling a secret.
-- name: Thunder ram
-  concept: A dark grey ram with lightning crackling between its great curled horns.
+  after: The basket is empty.
+- name: Goat on loose stones
+  concept: A big black goat on top of a heap of loose stones, kicking them down at everybody with its hind legs.
   kind: animal
   skills:
-  - [Magic, draws the lightning out of its horns with a spell, Attack]
-  - [Nature, "sends the lightning back up to the clouds, where it belongs", Attack]
+  - [Magic, sends it to sleep with a spell, Attack]
+  - [Animal Handling, scratches it behind the horns until it lies down and dozes off, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Pass of coloured flags, Mountain terraces]
-  after: It stands there chewing grass, and nothing crackles between its horns.
+  rooms: [Pass of stone men, Mountain terraces]
+  after: It sleeps on top of the heap, and not one stone moves.
 - name: Whistling herder
   concept: A woman in a striped poncho on a rock, two fingers in her mouth, whistling the alarm across to the next mountain.
   kind: person

@@ -83,15 +83,15 @@ curios:
   holds: [loot box]
   rooms: [Terrace of stone bells, Temple under the trees]
   after: It sits on the pillar with both cheeks full, holding a mango, and the box is gone.
-- name: Explorer on loose tile
-  concept: A sweating elf man in explorer's clothes, standing stiffly on a sunken stone tile and not daring to lift his foot since yesterday.
+- name: Explorer full of darts
+  concept: A sweating elf man in explorer's clothes, sitting with his arms over his head, thirty little darts stuck in his hat and his backpack.
   kind: person
   skills:
-  - [Athletics, rolls a heavy stone onto the tile the moment he jumps off, Work]
-  - [Crafting, builds a small lever that sets a heavy stone on the tile as he steps off, Work]
+  - [Doctor, "finds no dart in him but one, and pulls it out of his seat", Work]
+  - [Leadership, tells him that somebody with so much luck belongs in the company, Talk]
   holds: [recruit]
   rooms: [Wall of small holes, Jade mask room]
-  after: A heavy stone lies on the tile, and he stretches his stiff legs beside it with a happy laugh.
+  after: He stands there laughing and holds up his hat, which is full of little holes.
 - name: False snake god
   concept: A bare-chested man in a huge painted snake mask with a long red cloth tongue, sitting behind a bowl of offerings and hissing.
   kind: person
@@ -166,22 +166,22 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Snake mouth door, Terrace of stone bells]
   after: She has lowered the flute and smiles a little, and the python sleeps around her shoulders.
-- name: Spike pit under leaves
-  concept: A low ring of old stones around a pit, badly hidden under palm leaves, with the points of wooden spikes looking through.
+- name: Pit under a mat
+  concept: "A low ring of old stones around a pit, covered with a thin straw mat, a lost explorer's hat lying in its sagging middle."
   kind: thing
   skills:
-  - [Crafting, pulls the leaves away and builds a small bridge of poles over it, Work]
-  - [Survival, finds the edge with a stick and lays tied poles across, Work]
+  - [Crafting, pulls the mat away and builds a small bridge of poles over the pit, Work]
+  - [Survival, "feels the edge with a stick, rolls the mat up and lays tied poles across", Work]
   holds: ["danger: one injury"]
   rooms: [Road between the roots, Temple under the trees]
-  after: The leaves are gone, and a firm bridge of tied poles lies over the pit.
+  after: The mat lies rolled up beside the pit, and a firm bridge of tied poles leads over it.
   classic: pit under leaves
-- name: Shut snake jaws
-  concept: A gateway shaped like a giant stone snake's head, its jaws shut tight and its fangs locked together.
-  kind: thing
+- name: Curtain of snakes
+  concept: A stone gateway with dozens of long green snakes hanging down in it, side by side like a curtain.
+  kind: animal
   skills:
-  - [Spirit, "calls the old snake spirit, and it opens its mouth", Attack]
-  - [Magic, forces the stone jaws apart with a spell, Attack]
+  - [Animal Handling, "lifts them gently aside with a long stick, one after the other", Work]
+  - [Artistry, "plays a snake charmer's tune, and they sway aside", Work]
   holds: ["danger: the quest ends"]
   rooms: [Wall of small holes, Tower with four faces, Road between the roots]
-  after: The jaws stand wide open, and the way leads straight through the mouth.
+  after: The snakes hang peacefully at the left and right of the gateway, and the way through the middle is free.

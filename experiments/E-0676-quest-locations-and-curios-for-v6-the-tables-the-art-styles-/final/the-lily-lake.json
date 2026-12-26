@@ -105,10 +105,10 @@
    ]
   },
   {
-   "name": "Reed palace",
-   "concept": "A tall hall woven out of living reeds, open to the lake, with a high throne of green leaves.",
-   "ground": "Smooth woven reeds",
-   "cover": "half covered",
+   "name": "Burst summer palace",
+   "concept": "A white summer palace standing in the lake, green stems bursting out of all its windows and one giant lily leaf for a roof.",
+   "ground": "A white marble terrace",
+   "cover": "outdoors",
    "holds": [
     "fight",
     "boss"
@@ -204,17 +204,17 @@
   },
   {
    "name": "Boat-sinking druid",
-   "concept": "A wild orc woman with flowers in her hair, kneeling on a big lily leaf and drilling a hole into a small boat.",
+   "concept": "A wild orc woman with flowers in her hair, kneeling behind a small boat that lies on its side, and drilling a second hole in its bottom.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and rolls her up in the lily leaf",
+     "sneaks up to the boat, grabs her hands through the two holes and ties them",
      "Walk"
     ],
     [
      "Leadership",
-     "tells her like a captain that she is under arrest",
+     "orders her like a captain to put both hands through her holes",
      "Talk"
     ]
    ],
@@ -225,7 +225,7 @@
     "Old bathing pier",
     "Druids' reed huts"
    ],
-   "after": "She lies rolled up in the lily leaf with reeds tied around it, only her sour face and her feet looking out."
+   "after": "She kneels behind the boat, her sour face above its edge and her hands sticking out through her own two holes, roped together."
   },
   {
    "name": "Glass reeds",

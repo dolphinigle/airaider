@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Water lily bay",
-   "concept": "A still bay full of white water lilies, with a little blue bathing hut on stilts in the middle.",
+   "name": "Jousting boat bay",
+   "concept": "A still bay with two long boats, one red and one blue, each with a high platform at its end for knights jousting on water.",
    "ground": "Flat shore rocks",
    "cover": "outdoors",
    "holds": [
@@ -106,7 +106,7 @@
   },
   {
    "name": "Sword in the lake",
-   "concept": "A terrace on the open lake, with a pale hand rising out of the misty water and holding up a shining sword.",
+   "concept": "A terrace on the open lake, with a pale hand rising out of the water and holding up a shining sword.",
    "ground": "Broad pale stone slabs",
    "cover": "outdoors",
    "holds": [
@@ -147,7 +147,7 @@
    ],
    "rooms": [
     "Blue boat landing",
-    "Water lily bay",
+    "Jousting boat bay",
     "Shore of tall reeds"
    ],
    "after": "He fishes on happily, with a bucket of bread balls beside him."
@@ -197,7 +197,7 @@
     "recruit"
    ],
    "rooms": [
-    "Water lily bay",
+    "Jousting boat bay",
     "Island castle yard",
     "Shore of tall reeds"
    ],
@@ -282,18 +282,18 @@
    "after": "The handcart is empty except for a few white feathers."
   },
   {
-   "name": "Sword in water case",
-   "concept": "A tall glass case full of clear lake water, with a shining silver sword floating upright in it.",
-   "kind": "thing",
+   "name": "Goldfish with a ring",
+   "concept": "A big round glass bowl on a golden stand, a fat royal goldfish swimming in it with a ruby ring around its tail.",
+   "kind": "animal",
    "skills": [
     [
-     "Roguery",
-     "opens the three small locks one by one",
+     "Animal Handling",
+     "feeds it crumbs until the ring can be slipped off",
      "Work"
     ],
     [
-     "Smithing",
-     "unscrews the iron lid and lifts the sword out",
+     "Roguery",
+     "slips the ring off with a bent wire while it looks the other way",
      "Work"
     ]
    ],
@@ -304,8 +304,7 @@
     "Room below the lake",
     "Blue lake chapel"
    ],
-   "after": "The lid of the case is open, and nothing but water is in it.",
-   "classic": "magic sword in a case"
+   "after": "The goldfish swims around with a bare tail."
   },
   {
    "name": "Doctor with leeches",

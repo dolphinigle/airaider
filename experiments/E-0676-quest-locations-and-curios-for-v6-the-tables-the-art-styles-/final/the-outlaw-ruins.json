@@ -56,7 +56,7 @@
   },
   {
    "name": "Church without a roof",
-   "concept": "A small stone church open to the sky, with outlaws' hammocks and washing hung between its broken arches.",
+   "concept": "A small stone church open to the sky, with three fishing boats resting on its benches and nets hung between its broken arches.",
    "ground": "Worn stone slabs",
    "cover": "half covered",
    "holds": [
@@ -203,18 +203,18 @@
    "classic": "deserter"
   },
   {
-   "name": "Forger",
-   "concept": "A neat woman with ink on her fingers, sitting on a chair at a small desk and painting a false royal letter.",
+   "name": "Royal letter forger",
+   "concept": "A neat woman with ink on her fingers, sitting at a small desk and hanging a red ribbon and a seal on a false royal letter.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "shows her a mistake in the king's title, and she gives up in shame",
-     "Talk"
+     "Artistry",
+     "copies her own signature so perfectly that she gives up in awe",
+     "Work"
     ],
     [
      "Roguery",
-     "creeps up and ties her to her chair",
+     "creeps up and ties her hands with her own red ribbon",
      "Walk"
     ]
    ],
@@ -225,7 +225,7 @@
     "Row of cellars",
     "Pawn shop"
    ],
-   "after": "She sits tied to her chair with rope and pouts, one of her own red stamps printed on her forehead."
+   "after": "She sits at her desk and pouts, her hands tied with red ribbon and one of her own seals stamped on her forehead."
   },
   {
    "name": "Lighthouse lens",
@@ -330,18 +330,18 @@
    "after": "Only fish bones are left on the grill, over cold grey coals."
   },
   {
-   "name": "Rack of fishing nets",
-   "concept": "A wooden drying rack hung with strong brown fishing nets, round lead weights along their edges.",
+   "name": "Barrel of fish glue",
+   "concept": "An open barrel of thick brown fish glue with a wide brush in it, once used by the town's boat builders.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "shows everyone how to catch a man with a net",
+     "fills it into little pots, to throw under the boots of the outlaws",
      "Work"
     ],
     [
-     "Ranged",
-     "teaches everyone to throw a net from ten steps away",
+     "Alchemy",
+     "makes it so strong that any boot sticks fast, and fills a pot for everyone",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Dry harbour",
     "Broken lighthouse"
    ],
-   "after": "The rack is bare, with one lead weight lying under it."
+   "after": "The barrel is empty, with the brush stuck fast to its bottom."
   },
   {
    "name": "Shaking brandy still",
@@ -430,19 +430,19 @@
    "after": "The wooden fist lies on the ground in front of the open, empty cupboard."
   },
   {
-   "name": "Boat across the street",
-   "concept": "A big old fishing boat that a storm has thrown ashore, lying on its side and blocking the whole way.",
+   "name": "Wall of sailcloth",
+   "concept": "A huge patched sail, stretched tight between two ship's masts and closing the whole street.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "chops a way through the hull with an axe",
-     "Attack"
+     "Tailoring",
+     "unpicks the long seam in its middle",
+     "Work"
     ],
     [
-     "Mining",
-     "breaks through the rotten hull with a pickaxe",
-     "Work"
+     "Melee",
+     "slits it open from top to bottom with one stroke",
+     "Attack"
     ]
    ],
    "holds": [
@@ -452,7 +452,7 @@
     "Sailcloth street",
     "Broken town arch"
    ],
-   "after": "There is a hole as big as a door right through the hull of the boat."
+   "after": "The sail hangs open in the middle like the door of a tent, wide enough to walk through."
   }
  ]
 }

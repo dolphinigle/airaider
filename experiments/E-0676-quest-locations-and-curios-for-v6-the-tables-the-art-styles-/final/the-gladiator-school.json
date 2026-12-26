@@ -86,7 +86,7 @@
   },
   {
    "name": "Avenue of champions",
-   "concept": "A ruined avenue with a long row of marble champions, most of them without arms or noses.",
+   "concept": "A ruined avenue of tall stone columns, each with a famous champion's helmet on top, as big as a hut and carved in marble.",
    "ground": "Grassy paving stones",
    "cover": "outdoors",
    "holds": [
@@ -179,18 +179,18 @@
    "classic": "arena boss; ball and chain"
   },
   {
-   "name": "Stone money chest",
-   "concept": "A stone chest with a lid as thick as a wall, and gold coins shining in the narrow gap under it.",
+   "name": "Champion's golden dumb-bell",
+   "concept": "A dumb-bell on two stone rests, its two balls of solid gold as big as pumpkins, which nobody has lifted since the last champion.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "heaves the lid off, and it breaks on the ground",
+     "lifts it onto the shoulder with a great roar",
      "Work"
     ],
     [
      "Mining",
-     "splits the lid with a pickaxe",
+     "levers it up with a pickaxe and rolls it away",
      "Work"
     ]
    ],
@@ -201,7 +201,7 @@
     "Avenue of champions",
     "Fighters' small cells"
    ],
-   "after": "The lid lies on the ground in two pieces, and the chest is empty."
+   "after": "Only the two stone rests are left, each with a deep dent."
   },
   {
    "name": "Old arena lion",

@@ -95,7 +95,7 @@
   },
   {
    "name": "Giant washing square",
-   "concept": "A sunny square between grey houses, with white sheets as big as sails on lines high above.",
+   "concept": "A square between grey houses, with white sheets as big as sails on lines high above.",
    "ground": "Smooth flagstones",
    "cover": "outdoors",
    "holds": [
@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Golem stacking coins",
-   "concept": "A clay golem at a stone table, building hundreds of gold coins into one perfectly straight tower.",
+   "name": "Golem planting coins",
+   "concept": "A clay golem kneeling at a stone trough of earth, planting gold coins like cabbages in dead straight rows.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "gives it the order to clear the table, and it pours the coins into a sack",
+     "gives it the order to harvest, and it hands over all the gold",
      "Talk"
     ],
     [
      "Roguery",
-     "takes the coins from behind while it looks for the next one",
+     "digs the coins up behind its back while it plants the next ones",
      "Walk"
     ]
    ],
@@ -148,22 +148,22 @@
     "Golems' parlour",
     "Stone bread bakery"
    ],
-   "after": "It sits at the bare table with its hands neatly folded."
+   "after": "It kneels at the trough with its hands folded, and the earth is full of small empty holes."
   },
   {
-   "name": "Box in giant letterbox",
-   "concept": "A stone letterbox on a post, twice as high as a person, with a small iron box stuck in its slot.",
+   "name": "Golem's stone sandwich",
+   "concept": "A golem's lunch on a stone stool, two thick slices of stone bread with a small locked box between them instead of ham.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "climbs up the post and pulls the box out",
+     "heaves up the upper slice and pulls the box out",
      "Work"
     ],
     [
-     "Ranged",
-     "knocks the box out with a well-aimed stone",
-     "Attack"
+     "Mining",
+     "levers the slices apart with a pickaxe",
+     "Work"
     ]
    ],
    "holds": [
@@ -173,7 +173,7 @@
     "Gate of flower pots",
     "Street of giant doors"
    ],
-   "after": "The slot of the giant letterbox is empty."
+   "after": "The two slices of stone bread lie on top of each other, with nothing between them."
   },
   {
    "name": "Woman on giant chair",
@@ -202,17 +202,17 @@
   },
   {
    "name": "Rune-binder at rest",
-   "concept": "A wolfkin woman in a thick work coat and boots, resting on her back over a cushioned barrel, with slices of cucumber on her eyes.",
+   "concept": "A wolfkin woman in a thick work coat, resting in the open hand of a broken golem like in an armchair, slices of cucumber on her eyes.",
    "kind": "person",
    "skills": [
     [
-     "Roguery",
-     "creeps up, rolls her over and ties her to the barrel",
-     "Walk"
+     "Lore",
+     "reads the rune on its thumb aloud, and the stone hand closes",
+     "Talk"
     ],
     [
-     "Artistry",
-     "speaks like one of her servants and asks her to turn over, please",
+     "Smithing",
+     "knocks the pin out of its wrist, and the stone fingers snap shut",
      "Work"
     ]
    ],
@@ -223,8 +223,7 @@
     "Giant bench green",
     "Giant washing square"
    ],
-   "after": "She hangs over the barrel like a sack of flour, wrists and ankles roped to it, furious, one slice of cucumber on her nose.",
-   "classic": "tied over a saddle or barrel"
+   "after": "The stone hand is closed around her like a fist, only her furious face and her roped hands looking out, one slice of cucumber on her nose."
   },
   {
    "name": "Crystal sunflower",

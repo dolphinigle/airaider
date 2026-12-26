@@ -4,7 +4,7 @@ enemy: Tribesmen
 land: Wastes
 rooms:
 - name: Red canyon road
-  concept: A deep canyon with a sandy floor winding between sheer red walls, the first small windows high above.
+  concept: A deep red canyon with a sandy floor, and ropes with baskets stretched from window to window high above it.
   ground: Flat red sand
   cover: outdoors
   holds: [fight, curio]
@@ -65,15 +65,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Lizard on gold coins
-  concept: A fat orange desert lizard, fast asleep in a wide clay bowl full of gold coins.
+- name: Turkey with gold chains
+  concept: A fat turkey with a dozen thick gold chains around its neck, as proud as a chief.
   kind: animal
   skills:
-  - [Animal Handling, "lifts it out like a cat, empties the bowl and lays it back", Work]
-  - [Roguery, creeps up and takes the coins out from under it, Walk]
+  - [Animal Handling, scratches its neck and lifts the chains off one by one, Work]
+  - [Roguery, "bows to it like another turkey, and slips the chains off when it bows back", Walk]
   holds: [gold]
   rooms: [White painted room, Canyon corn field, "Potters' ledge"]
-  after: It sleeps on in the bowl, without one coin under it.
+  after: The turkey stands there and looks down at its bare neck.
 - name: Balanced rock
   concept: A big red boulder balanced on a narrow stone, with a small box wedged in between the two.
   kind: thing
@@ -173,10 +173,10 @@ curios:
   kind: animal
   skills:
   - [Artistry, "plays a dance faster and faster, until it has danced itself tired", Work]
-  - [Intimidation, stamps and roars until it rolls up in fright, Angry]
+  - [Intimidation, stamps and roars until it ducks down in fright, Angry]
   holds: ["danger: one injury"]
   rooms: [Clay corn towers, "Potters' ledge"]
-  after: It lies on its back with all its legs curled up, quite still.
+  after: It lies flat on its belly, all its eight legs stretched out, and does not get up again.
 - name: Platform without a ladder
   concept: A wooden platform on four high posts, the only way up to the next ledge, with its ladder pulled up on top.
   kind: thing

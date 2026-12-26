@@ -94,8 +94,8 @@
    ]
   },
   {
-   "name": "Sunbeam palm pool",
-   "concept": "A small blue pool with three palm trees under a hole in the cave roof, a bright beam of sunlight falling on it.",
+   "name": "Cave palm pool",
+   "concept": "A small blue pool with three palm trees under a hole in the cave roof, a bright beam of light falling on it.",
    "ground": "White sand",
    "cover": "half covered",
    "holds": [
@@ -223,23 +223,23 @@
    ],
    "rooms": [
     "Jewel orchard",
-    "Sunbeam palm pool"
+    "Cave palm pool"
    ],
    "after": "She sits hugging the trunk with both arms, her wrists chained together around it, and glares at the emeralds."
   },
   {
-   "name": "Fan of gems",
-   "concept": "A cluster of long blue and gold gem crystals as tall as a person, growing out of a rock like an open fan.",
+   "name": "Cactus of green gems",
+   "concept": "A desert cactus as tall as a person that has grown out of a rock as one cluster of green gems, with spines like glass.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "taps the crystals off one by one with hammer and chisel",
+     "taps the arms of the cactus off with hammer and chisel",
      "Work"
     ],
     [
      "Smithing",
-     "cuts through the crystals with a fine steel saw",
+     "cuts through the arms with a fine steel saw",
      "Work"
     ]
    ],
@@ -250,7 +250,7 @@
     "Silver vine tunnel",
     "White stone bridge gorge"
    ],
-   "after": "Only short broken stumps of crystal are left on the rock.",
+   "after": "Only a short green stump is left on the rock.",
    "classic": "gem cluster"
   },
   {
@@ -300,7 +300,7 @@
    ],
    "rooms": [
     "Liquid silver lake",
-    "Sunbeam palm pool"
+    "Cave palm pool"
    ],
    "after": "The silver tree stands there with only its leaves, and the pear is gone from its top."
   },
@@ -325,7 +325,7 @@
    ],
    "rooms": [
     "Forty thieves' camp",
-    "Sunbeam palm pool"
+    "Cave palm pool"
    ],
    "after": "The cushions are pressed flat, the fans hang still and the bowl is empty."
   },

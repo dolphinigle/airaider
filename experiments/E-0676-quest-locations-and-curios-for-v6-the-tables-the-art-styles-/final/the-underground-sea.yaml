@@ -33,8 +33,8 @@ rooms:
   ground: Trodden black gravel
   cover: indoors
   holds: [fight, curio]
-- name: White dripstone curtains
-  concept: A high wall of wet white dripstone, hanging down in deep folds like the curtains of a theatre.
+- name: Net wall
+  concept: A high wall of black rock hung with fishing nets from top to bottom, hundreds of glass floats glowing in them.
   ground: Smooth pale rock
   cover: indoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Mining, chips the coins out with a hammer and chisel, Work]
   - [Alchemy, "pours strong vinegar over it, and the stone lets go of the coins", Work]
   holds: [gold]
-  rooms: [White dripstone curtains, Stone shell gallery]
+  rooms: [Net wall, Stone shell gallery]
   after: The dripstone is full of little round holes, without a single coin.
 - name: Penguin on a box
   concept: A big snow-white cave penguin sitting on a small locked box and looking very proud of its find.
@@ -82,15 +82,15 @@ curios:
   holds: [loot box]
   rooms: [Black sand shore, Island of daylight]
   after: It sits very contentedly on a smooth, round white stone, and the box is gone.
-- name: Castaway with stone friends
-  concept: An elf woman in rags with wild hair, telling a joke to three round stones with painted faces.
+- name: Castaway with returned letters
+  concept: An elf woman in rags with wild hair, sitting in a heap of bottles with her own letters in them, for the current brings them all back.
   kind: person
   skills:
-  - [Leadership, tells her that a whole company of real people is waiting for her, Talk]
-  - [Artistry, "plays one of the stones and asks her, in its voice, to come along", Work]
+  - [Leadership, tells her that the squad has come to answer her letters in person, Talk]
+  - [Cooking, cooks her the first hot meal in years, Work]
   holds: [recruit]
   rooms: [Island of daylight, Ship under dripstone]
-  after: She stands there laughing with a packed bundle on her back and one painted stone under her arm.
+  after: She stands laughing beside the heap of bottles with a packed bundle on her back.
 - name: Lying cave guide
   concept: A smiling woman with a lantern and a rope over her shoulder, in front of a heap of lost travellers' hats and boots.
   kind: person
@@ -108,7 +108,7 @@ curios:
   - [Crafting, lines a box with soft moss and packs them without a scratch, Work]
   - [Smithing, loosens the ones that have grown together with fine pincers, Work]
   holds: [material]
-  rooms: [White dripstone curtains, Glowing fish bay]
+  rooms: [Net wall, Glowing fish bay]
   after: The stone basin holds only clear water, and the pearls are gone.
 - name: Fish-skin raincoats
   concept: A wooden stand with four shining raincoats of silver fish skin and tall boots to match.
@@ -154,7 +154,7 @@ curios:
   - [Athletics, heaves a flat stone slab onto the basin, Work]
   - [Magic, lifts a flat stone slab onto the basin with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Glowing fish bay, White dripstone curtains]
+  rooms: [Glowing fish bay, Net wall]
   after: A flat stone slab lies on the basin like a lid, with a few pointed noses stuck in the gap.
 - name: Merwoman with a signal light
   concept: A merwoman with green hair on a rock, opening and closing a big shell over a glowing jar to send signals across the sea.
@@ -174,13 +174,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Black sand shore, Stone shell gallery]
   after: Both its claws are closed around a thick log, and it will not let go.
-- name: Ferryman who wants a coin
-  concept: A broad merman ferryman standing in the way beside his flat boat, a pole in one fist and his empty hand held out.
+- name: Ferryman who wants a shell
+  concept: A broad merman ferryman in the way before his flat boat, holding out his hand, his shell necklace with one gap in it.
   kind: person
   skills:
-  - [Negotiation, haggles him down to one coin for the whole squad, Talk]
-  - [Roguery, gives him a painted button instead of a coin, Work]
+  - [Nature, finds him the prettiest shell on the whole shore, Work]
+  - [Crafting, carves him a fine white shell out of a piece of dripstone, Work]
   holds: ["danger: the quest ends"]
   rooms: [Lantern landing, Black sand shore, Glowing fish bay]
-  after: He holds something small and round up to his eye with a smile, and points to his boat with his pole.
+  after: He wears a full necklace with a new white shell in the middle, and points to his boat with a smile.
   classic: ferryman who wants a coin

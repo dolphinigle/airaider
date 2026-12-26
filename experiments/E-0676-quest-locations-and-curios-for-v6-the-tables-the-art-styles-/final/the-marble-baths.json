@@ -36,7 +36,7 @@
   },
   {
    "name": "Hot spring",
-   "concept": "A natural pool of steaming purple water between round black rocks, with deep snow and bent pines all around it.",
+   "concept": "A natural pool of steaming purple water, with marble steps leading down into it and a row of marble benches deep in snow.",
    "ground": "Warm bare rock",
    "cover": "outdoors",
    "holds": [
@@ -47,7 +47,7 @@
   },
   {
    "name": "Steam room",
-   "concept": "A low green-tiled room with stone benches rising in steps, and thick white steam over a bed of glowing stones.",
+   "concept": "A round green-tiled room with a ring of brass fish heads puffing white steam from its wall, and one huge warm stone table.",
    "ground": "Wet green tiles",
    "cover": "indoors",
    "holds": [
@@ -57,7 +57,7 @@
   },
   {
    "name": "Boiler cellar",
-   "concept": "A dark brick cellar with three copper boilers as big as houses, a tangle of pipes and heaps of coal.",
+   "concept": "A dark brick cellar with one copper boiler as big as a house, shaped like a fat teapot, and heaps of coal beside it.",
    "ground": "Sooty bricks",
    "cover": "indoors",
    "holds": [
@@ -356,18 +356,18 @@
    "after": "The barrel and the buckets are empty, with only a few bubbles left."
   },
   {
-   "name": "Boiler about to burst",
-   "concept": "A round copper boiler on iron feet, bulging and shaking, with hot steam hissing out of every seam.",
+   "name": "Basket of cracking stones",
+   "concept": "An iron basket of red-hot bath stones, cracking and shooting sharp hot splinters to all sides.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "knocks the stuck valve loose and lets the steam off",
+     "closes the air flap under the basket and lets the stones cool slowly",
      "Work"
     ],
     [
      "Magic",
-     "cools it down with an ice spell",
+     "cools them down with a gentle spell",
      "Attack"
     ]
    ],
@@ -378,7 +378,7 @@
     "Towel laundry",
     "Steam room"
    ],
-   "after": "It stands there still and cool, and no steam comes out of it."
+   "after": "The stones lie in the basket, grey, cold and quiet."
   },
   {
    "name": "Grabbing towels",
@@ -411,18 +411,18 @@
    "after": "The towels hang there limp and neat, and the threads of light are gone."
   },
   {
-   "name": "Singing enchantress",
-   "concept": "A red-haired woman in purple velvet on a marble stool, singing loudly with one hand raised, purple light streaming from her mouth.",
+   "name": "Enchantress with perfume",
+   "concept": "A red-haired woman in purple velvet on a marble stool, squeezing a big perfume bottle whose scent calls all her thralls.",
    "kind": "person",
    "skills": [
     [
      "Cooking",
-     "gives her a homemade toffee that glues her teeth together",
+     "offers her homemade toffee, and she puts the bottle down to eat",
      "Work"
     ],
     [
      "Negotiation",
-     "says that her voice sounds a little sore, and offers her a toffee for it",
+     "trades her a box of toffee for a promise to stop",
      "Talk"
     ]
    ],
@@ -433,7 +433,7 @@
     "Steam room",
     "Perfume store"
    ],
-   "after": "She sits there silently with bulging cheeks, chewing on a big sticky toffee."
+   "after": "She sits there with bulging cheeks, a box of toffee in her lap, and the bottle stands closed beside her."
   },
   {
    "name": "Bronze wheel door",

@@ -12,13 +12,13 @@ rooms:
   ground: Short grass
   cover: outdoors
   holds: [fight, curio]
-- name: Fern hollow
-  concept: A round hollow where the ferns grow twice as high as a person, under a thin roof of bright birch leaves.
+- name: Wild rose hollow
+  concept: A round hollow with a tangled wall of wild roses all around it, and dozens of rabbit holes in its banks.
   ground: Soft green moss
   cover: outdoors
   holds: [fight, curio]
-- name: Claw-marked trees
-  concept: A grove of thick old trunks, their bark torn off in long stripes by the claws of giant bears.
+- name: Wild honey trees
+  concept: A grove of thick old birches with split trunks, golden honeycombs as big as doors bulging out of every crack.
   ground: Earth and bark chips
   cover: outdoors
   holds: [fight, curio]
@@ -37,8 +37,8 @@ rooms:
   ground: Flat stony earth
   cover: outdoors
   holds: [fight, curio]
-- name: Inside a hollow tree
-  concept: The round, dark inside of a giant dead tree, with shelves of mushrooms on its walls and light falling through the knotholes.
+- name: Squirrels' nut store
+  concept: The round, dark inside of a giant dead tree, filled halfway up its walls with the acorns and nuts of a hundred squirrels.
   ground: Soft brown wood dust
   cover: indoors
   holds: [fight, curio]
@@ -48,13 +48,13 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Hunter's lodge
-  concept: A long log room with a big stone fireplace, antlers above it, furs on the walls and a row of snowshoes.
+  concept: A low log room with bunk beds, snowshoes and fishing rods under its roof, and a stuffed bear that holds everybody's hats.
   ground: Broad pine floorboards
   cover: indoors
   holds: [fight, curio]
   classic: hunter's lodge
 - name: Old oak clearing
-  concept: A round clearing in the white birches, with one enormous old oak in it, its trunk as wide as a house.
+  concept: A round clearing with one enormous old oak in it, a bear's bed of broken branches as big as a cart in every fork.
   ground: Flat grass and acorns
   cover: outdoors
   holds: [fight, boss]
@@ -64,15 +64,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Straw target boar
-  concept: A straw boar on a wooden stand, stuck full of arrows, with a fat purse hanging from its tusk as the prize.
+- name: Prince's golden arrows
+  concept: A thick broken birch trunk stuck full of golden arrows, for a rich prince has missed the same deer all day.
   kind: thing
   skills:
-  - [Ranged, hits the red spot between its eyes and wins the purse, Attack]
-  - [Roguery, cuts the purse off while nobody is looking, Work]
+  - [Ranged, knows how to turn an arrow so that it comes out, Work]
+  - [Athletics, pulls them out with both hands, Work]
   holds: [gold]
   rooms: [Storm clearing, "Trappers' camp"]
-  after: The straw boar stands there with a bare tusk, and the purse is gone.
+  after: The birch trunk is full of small holes, without a single arrow.
 - name: Boar on a box
   concept: A huge brown boar fast asleep, its heavy head resting on a small iron box like on a pillow.
   kind: animal
@@ -80,7 +80,7 @@ curios:
   - [Animal Handling, scratches its belly until it rolls its head aside, Work]
   - [Athletics, lifts its heavy head gently and pulls the box out, Work]
   holds: [loot box]
-  rooms: ["Boars' mud hole", Fern hollow]
+  rooms: ["Boars' mud hole", Wild rose hollow]
   after: It snores on with its head on the bare ground, and the box is gone.
 - name: Hurt forest ranger
   concept: An elf woman in a green ranger's cloak, sitting against a mossy log with one boot off and a badly swollen ankle.
@@ -96,7 +96,7 @@ curios:
   concept: A vain man with a big moustache and a checkered hunting jacket, polishing a silver cup beside a tall post hung with horns.
   kind: person
   skills:
-  - [Negotiation, "bets him that he cannot get out of a well-tied rope, and he loses", Talk]
+  - [Negotiation, "asks him to play the stag in his best hunting story, and ties him to the post", Talk]
   - [Intimidation, "roars behind him like a bear, and he clings to the post in fear", Angry]
   holds: [captive]
   rooms: ["Hunter's lodge", "Trappers' camp"]
@@ -109,7 +109,7 @@ curios:
   - [Crafting, loosens them with a wedge and a mallet, Work]
   - [Athletics, braces both feet against the trunk and pulls them out, Work]
   holds: [material]
-  rooms: [Claw-marked trees, Storm clearing]
+  rooms: [Wild honey trees, Storm clearing]
   after: The broken trunk stands there with two deep holes in it, and the antlers are gone.
 - name: Mushroom log
   concept: A thick fallen birch trunk with rows of fat brown mushrooms on it, and a few red ones with white spots.
@@ -118,7 +118,7 @@ curios:
   - [Cooking, cuts off the tasty ones and packs them up, Work]
   - [Nature, knows which ones are poisonous and picks the others, Work]
   holds: [goods]
-  rooms: [Fern hollow, Claw-marked trees]
+  rooms: [Wild rose hollow, Wild honey trees]
   after: Only the red mushrooms with white spots are left on the trunk.
 - name: Deer with golden collar
   concept: A snow-white doe with a golden collar full of jewels, standing with pricked ears, ready to run.
@@ -127,7 +127,7 @@ curios:
   - [Artistry, "plays a soft flute until she comes close, and opens the collar", Work]
   - [Spirit, "prays so quietly that she comes close, and opens the collar", Work]
   holds: [valuable item]
-  rooms: [Blueberry hillside, Fern hollow]
+  rooms: [Blueberry hillside, Wild rose hollow]
   after: She stands there calmly with her head lowered and her neck bare.
 - name: Buckets of birch sap
   concept: A thick birch trunk with three wooden taps in its bark and a full bucket of clear sap under each one.
@@ -136,7 +136,7 @@ curios:
   - [Nature, "knows that fresh birch sap gives new strength, and hands it round", "Work, then all Rest"]
   - [Alchemy, boils the sap down to a strong healing syrup for everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Wide animal trail, Claw-marked trees]
+  rooms: [Wide animal trail, Wild honey trees]
   after: The taps are dry, and the three buckets are empty.
 - name: Leaf cloaks
   concept: A wooden rack hung with hunters' cloaks that are covered all over with green leaves and fern.
@@ -145,7 +145,7 @@ curios:
   - [Tailoring, "fits a cloak on everyone, so that the beasts see them too late", Work]
   - [Survival, "dresses everyone and rubs them with moss, so that no beast smells them", Work]
   holds: [next fight easier]
-  rooms: ["Hunter's lodge", Inside a hollow tree]
+  rooms: ["Hunter's lodge", "Squirrels' nut store"]
   after: The rack is bare, with a few green leaves under it.
 - name: Giant skunk
   concept: A skunk as big as a pony, with its back turned and its striped tail raised high.
@@ -154,7 +154,7 @@ curios:
   - [Animal Handling, strokes its back until it curls up and dozes off, Work]
   - [Magic, puts it to sleep with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Blueberry hillside, Inside a hollow tree]
+  rooms: [Blueberry hillside, "Squirrels' nut store"]
   after: It lies curled up asleep, with its tail over its nose.
 - name: Screaming jay
   concept: A blue jay as big as an eagle on a tree stump, its beak wide open, warning the whole forest.
@@ -172,15 +172,15 @@ curios:
   - [Melee, "hits the plate in the middle with a long pole, and it snaps shut", Attack]
   - [Survival, springs the trap with a long stick, Work]
   holds: ["danger: one injury"]
-  rooms: [Wide animal trail, Fern hollow]
+  rooms: [Wide animal trail, Wild rose hollow]
   after: The rusty jaws of the trap are snapped shut.
   classic: bear trap
-- name: Pile of fallen birches
-  concept: Five thick birch trunks fallen on top of each other, higher than a person, their tangled branches blocking the way.
+- name: Giant molehill
+  concept: A fresh brown molehill, twice as high as a person, pushed up between two birch trunks and blocking the way.
   kind: thing
   skills:
-  - [Melee, chops a way through with an axe, Attack]
-  - [Crafting, saws through the trunks and rolls the pieces aside, Work]
+  - [Mining, digs a path through it with a shovel, Work]
+  - [Nature, calls a heavy shower that washes a path through it, Work]
   holds: ["danger: the quest ends"]
   rooms: [Mossy gully, "Boars' mud hole", Wide animal trail]
-  after: The trunks are cut through, with a gap in the middle wide enough to walk through.
+  after: A clear path leads through the middle of the brown earth.

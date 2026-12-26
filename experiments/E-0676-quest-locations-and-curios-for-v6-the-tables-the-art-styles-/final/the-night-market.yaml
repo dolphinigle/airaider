@@ -176,7 +176,7 @@ curios:
   - [Cooking, throws it a freshly fried fish, Work]
   holds: ["danger: one injury"]
   rooms: ["Sellers' cart park", Potion shop, "Lantern maker's tent"]
-  after: It lies on its back at the foot of the post, purring, with all four paws in the air.
+  after: It sits at the foot of the post with half-closed eyes and washes its face with one paw.
 - name: Collapsed silk tent
   concept: A big striped tent that has fallen down right across the way, a high tangle of silk, ropes and broken poles.
   kind: thing

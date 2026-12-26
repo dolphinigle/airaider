@@ -106,7 +106,7 @@
   },
   {
    "name": "Volcano crater",
-   "concept": "The inside of the crater, a bubbling lake of lava with steep black walls all around it.",
+   "concept": "The inside of the crater, a bubbling lake of lava with the demons' black iron balconies all around its steep walls.",
    "ground": "A wide black rock shelf",
    "cover": "outdoors",
    "holds": [
@@ -281,19 +281,19 @@
    "after": "The bench is bare except for a few black splinters."
   },
   {
-   "name": "Salamander with a ruby",
-   "concept": "A fat red salamander as big as a dog, sleeping curled around a ruby as big as a fist.",
-   "kind": "animal",
+   "name": "Whistling golden kettle",
+   "concept": "A golden kettle on a small round lava vent, boiling and whistling without end.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "strokes its belly until it takes a warm stone instead",
+     "Cooking",
+     "takes it off with two thick cloths and pours it out",
      "Work"
     ],
     [
      "Roguery",
-     "creeps up and swaps the ruby for a warm stone",
-     "Walk"
+     "hooks it off the fire with a long bent wire",
+     "Work"
     ]
    ],
    "holds": [
@@ -303,7 +303,7 @@
     "Old lava tunnel",
     "Lavafall"
    ],
-   "after": "It sleeps on with a smile, curled around a plain grey stone."
+   "after": "The small lava vent glows on alone, without kettle and without steam."
   },
   {
    "name": "Guards' hot stone grill",
@@ -382,18 +382,18 @@
    "after": "A big rock sits firmly on top of the cone, and nothing comes out any more."
   },
   {
-   "name": "Winged lookout",
-   "concept": "A tired demon woman with bat wings and light armour, sitting on a rock and watching the road through a long telescope.",
+   "name": "Demon heating swords",
+   "concept": "A tired demon woman with bat wings, holding a bundle of the guards' swords in a bowl of lava until they glow.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "pays her a coin to see nothing",
+     "pays her a coin for a long break",
      "Talk"
     ],
     [
      "Doctor",
-     "looks at her tired red eyes and tells her to rest them",
+     "looks at her burnt fingers and tells her to rest them",
      "Talk"
     ]
    ],
@@ -404,7 +404,7 @@
     "Winged demons' nests",
     "Black column cliff"
    ],
-   "after": "She sits on the rock with her eyes closed and her wings folded, the telescope shut in her lap."
+   "after": "She sits there with her wings folded, and the swords lie beside her, grey and cold."
   },
   {
    "name": "Lava snake",

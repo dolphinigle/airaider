@@ -2,8 +2,8 @@ location: The serpent cove
 enemy: Dragons
 land: Waterside
 rooms:
-- name: Cliff stairs
-  concept: A high grey cliff above a beach, with crooked wooden stairs climbing up it from side to side.
+- name: Serpent's track
+  concept: A gap between two high grey cliffs, with one smooth, deep groove as wide as a road winding through the sand to the sea.
   ground: Firm wet sand
   cover: outdoors
   holds: [fight, curio]
@@ -24,7 +24,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Wreckers' huts
-  concept: A row of crooked huts built out of ship's cabins, doors and masts, with nets and lanterns between them.
+  concept: A row of narrow huts on the beach, each one a rowing boat set upright on its end, with a crooked door cut into it.
   ground: Planks laid on sand
   cover: outdoors
   holds: [fight, curio]
@@ -33,8 +33,8 @@ rooms:
   ground: Dry sand
   cover: half covered
   holds: [fight, curio]
-- name: Tide pools
-  concept: Wide steps of rock with dozens of round, clear pools, full of red starfish and green seaweed.
+- name: Shed scale rocks
+  concept: Wide steps of rock beside the sea, with blue-green serpent scales as big as shields lying all over them.
   ground: Flat wet rock
   cover: outdoors
   holds: [fight, curio]
@@ -49,7 +49,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Tilted captain's cabin
-  concept: The cabin of a wrecked captain, with a wide window at the back, crooked bookshelves and sea charts on the walls.
+  concept: The cabin of a wrecked captain, tilted so far that its bed, books and sea charts have all slid into one corner.
   ground: Old ship's planks
   cover: indoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Mining, knocks the hard crust off with a small pickaxe, Work]
   - [Smithing, breaks the rusty hinges open with a chisel, Work]
   holds: [gold]
-  rooms: [Tide pools, Barnacle tunnel]
+  rooms: [Shed scale rocks, Barnacle tunnel]
   after: The lid stands open, and only a red starfish is left in the chest.
   classic: sunken chest
 - name: Giant clam with a box
@@ -81,7 +81,7 @@ curios:
   - [Athletics, forces the shell open with both arms and takes the box, Work]
   - [Cooking, "lights a fire under it, and it opens like any mussel", Work]
   holds: [loot box]
-  rooms: [Tide pools, Sea cave mouth]
+  rooms: [Shed scale rocks, Sea cave mouth]
   after: The clam is wide open, and there is nothing in it.
 - name: Stranded sailor
   concept: A catfolk woman in torn, wet sailor's clothes, sitting on an empty crate and shivering.
@@ -94,14 +94,14 @@ curios:
   after: She sits on the crate in a warm coat of white sailcloth and salutes with a big grin.
   classic: stranded sailor
 - name: Wrecker with a false lamp
-  concept: An orc woman in a stolen captain's coat, sitting on a big anchor, with a lamp that lures ships onto the rocks.
+  concept: An orc woman in a stolen captain's coat, sitting under a small boat propped up on an oar, with a lamp that lures ships onto the rocks.
   kind: person
   skills:
-  - [Roguery, "creeps up and ties her to the anchor with sailor's knots", Walk]
-  - [Intimidation, roars at her until she puts out the lamp and gives up, Angry]
+  - [Athletics, "kicks the oar away, and the boat claps down over her", Work]
+  - [Intimidation, roars so loudly that she kicks the oar away herself in her fright, Angry]
   holds: [captive]
   rooms: [Bitten lighthouse, "Wreckers' huts"]
-  after: She sits on the anchor in a bad mood, her arms roped to its crossbar and the dark lamp at her feet.
+  after: The boat has clapped down over her like a shell, only her sour face and her roped hands looking out, the lamp dark.
 - name: Giant serpent tooth
   concept: A curved white tooth as long as a person, stuck in a broken piece of a ship's side.
   kind: thing
@@ -119,7 +119,7 @@ curios:
   - [Cooking, boils the lobsters and packs them in salt, Work]
   - [Survival, packs the lobsters in wet seaweed so that they stay fresh, Work]
   holds: [goods]
-  rooms: ["Wreckers' huts", Cliff stairs]
+  rooms: ["Wreckers' huts", "Serpent's track"]
   after: The baskets stand open and empty.
 - name: Crab in a golden jug
   concept: A hermit crab as big as a dog, living in a golden jug set with jewels instead of a shell.
@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Wreckers' huts", Upturned ship]
   after: The rack is bare except for a few short green ends.
-- name: Rusty ship's cannon
-  concept: An old ship's cannon on a wooden carriage, red with rust, with seaweed hanging out of its mouth.
+- name: Broken ship's mast
+  concept: A broken ship's mast lying on two wooden trestles, its splintered end as sharp as a giant needle.
   kind: thing
   skills:
-  - [Smithing, scrapes off the rust and makes it ready for the serpent, Work]
-  - [Alchemy, dissolves the rust and mixes fresh powder for it, Work]
+  - [Smithing, saws it into long spears against the serpent and gives them iron points, Work]
+  - [Crafting, "splits it into long, sharp spears against the serpent", Work]
   holds: [next fight easier]
-  rooms: [Cliff stairs, Bitten lighthouse]
-  after: The cannon is black, clean and shining, with a fresh fuse in it.
+  rooms: [Ship graveyard, "Wreckers' huts", "Serpent's track"]
+  after: The two trestles stand there empty, with a heap of wood chips between them.
 - name: Ghost fire lantern
   concept: A big ship's lantern on a broken post, with green ghost fire lashing out of it on all sides.
   kind: thing
@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Barnacle tunnel, Sea cave mouth]
   after: It hugs the barrel with all its arms, and the four swords lie on the ground.
-- name: Broken ship's side
-  concept: The wooden side of a broken ship, as high as a wall, standing across the way.
-  kind: thing
+- name: Sea snail in the gap
+  concept: A sea snail with a striped shell twice as high as a person, stuck fast between two rocks and plugging the gap.
+  kind: animal
   skills:
-  - [Melee, hacks a way through with an axe, Attack]
-  - [Mining, breaks the planks out with a pickaxe, Work]
+  - [Animal Handling, "holds out some seaweed and leads it aside, step by step", Work]
+  - [Cooking, makes it a big salad of fresh seaweed beside the rocks, Work]
   holds: ["danger: the quest ends"]
   rooms: [Whale bone beach, Sea cave mouth]
-  after: There is a hole in the middle of the planks, big enough to walk through.
+  after: The gap between the rocks is free, and the snail sits beside it with both feelers out, munching seaweed.

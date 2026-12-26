@@ -75,15 +75,15 @@ curios:
   rooms: [Worm-tracked dunes, Swallowed mud village]
   after: She stands on firm sand beside the wet patch, muddy up to her waist and laughing, the sunshade over her shoulder.
   classic: person in quicksand
-- name: Robber in cool sand
-  concept: A lazy robber lying under a big straw hat, covered up to his belly with cool sand, a sack of loot beside him.
+- name: Robber under a cactus
+  concept: A robber lying in wait, dug into the sand up to his chest, with a small cactus tied on his head as a disguise.
   kind: person
   skills:
-  - [Roguery, creeps up and quietly heaps the rest of the sand over him, Walk]
+  - [Roguery, creeps up from behind and quietly heaps the rest of the sand over him, Walk]
   - [Magic, makes the sand rise around him and turn as hard as stone, Attack]
   holds: [captive]
   rooms: [Sunken tent camp, Stone beetle porch]
-  after: Only his sour face under the straw hat looks out of a hard heap of sand, the sack still beside him.
+  after: Only his sour face under the crooked cactus looks out of a hard heap of sand.
   classic: buried in sand to the neck
 - name: Worm's spat-out ball
   concept: A chest-high ball of sand, bones and gold coins, pressed together and spat out by a sandworm.

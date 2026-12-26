@@ -18,8 +18,8 @@ rooms:
   cover: indoors
   holds: [fight, curio]
   classic: bat cave
-- name: Dark pool
-  concept: A black, perfectly still pool under a low roof of pale dripstones, which are mirrored in the water.
+- name: Wolves' drinking pool
+  concept: A wide, low cave with a shallow pool, hundreds of old paw prints dried hard into its clay banks.
   ground: A flat stone shore
   cover: indoors
   holds: [fight, curio]
@@ -28,8 +28,8 @@ rooms:
   ground: Bare brown earth
   cover: indoors
   holds: [fight, curio]
-- name: Dripstone hall
-  concept: A wide hall where thick pillars of white dripstone stand close together like the trunks of a forest.
+- name: Rubbing pillars
+  concept: A wide hall of thick white dripstone pillars, all brown and furry halfway up where wolves have rubbed their backs.
   ground: Smooth pale stone
   cover: indoors
   holds: [fight, curio]
@@ -43,8 +43,8 @@ rooms:
   ground: Straw over sand
   cover: indoors
   holds: [fight, curio]
-- name: Cave of painted wolves
-  concept: A smooth pale cave wall covered from end to end with ancient red paintings of running wolves and tiny hunters.
+- name: Stolen washing cave
+  concept: A smooth pale cave with a huge nest of shirts, trousers and bedsheets that the wolves have pulled off washing lines.
   ground: Fine white sand
   cover: indoors
   holds: [fight, curio]
@@ -65,15 +65,15 @@ rooms:
   holds: [fight, boss]
   classic: beast's den
 curios:
-- name: Boulder with gold veins
-  concept: A grey boulder as high as a person, with thick veins of shining gold running through it.
+- name: Heap of gnawed sheep collars
+  concept: A waist-high heap of gnawed collars from the duke's own sheep, a little golden bell on every one of them.
   kind: thing
   skills:
-  - [Mining, breaks the gold out with a pickaxe, Work]
-  - [Melee, breaks the gold out with the blows of a great hammer, Attack]
+  - [Smithing, pinches the bells off with pliers, Work]
+  - [Crafting, cuts through the straps and collects the bells, Work]
   holds: [gold]
-  rooms: [Dripstone hall, Dark pool, Bat cave]
-  after: The boulder is full of deep grooves, without a speck of gold.
+  rooms: [Rubbing pillars, "Wolves' drinking pool", Bat cave]
+  after: Only a heap of gnawed collars is left, without a single bell.
 - name: Dead adventurer's pack
   concept: A mouldy backpack leaning against a rock, a rusty helmet on top and the corner of a small box sticking out.
   kind: thing
@@ -94,14 +94,14 @@ curios:
   rooms: [Howling rock, Wall of dens]
   after: She sits on the rock with a big grin, a travel bag over her shoulder and the bone in her belt.
 - name: Wolf trainer
-  concept: A broad orc man in a studded leather coat, sitting on a bench and oiling a heavy iron wolf collar with a chain.
+  concept: A broad orc man in a studded leather coat, sitting on a bench and lacing up the thick padded sleeve that his wolves may bite.
   kind: person
   skills:
-  - [Roguery, creeps up and snaps the collar shut around his neck, Walk]
-  - [Intimidation, growls like the leader of the pack until he puts it on himself, Angry]
+  - [Roguery, "creeps up, pulls the sleeve over both his hands and laces it shut", Walk]
+  - [Intimidation, growls like the leader of the pack until he puts both his hands into the sleeve, Angry]
   holds: [captive]
   rooms: ["Wolf trainer's camp", Den mouth]
-  after: He sulks on the bench with the wolf collar around his own neck, chained to the bench, his wrists roped.
+  after: He sulks on the bench, both his arms laced up to the elbows in the one padded sleeve, like in a muff.
 - name: White wolf pelt
   concept: The snow-white pelt of a giant wolf, stretched on a wooden frame higher than a person.
   kind: thing
@@ -109,7 +109,7 @@ curios:
   - [Tailoring, cuts the cords and rolls the pelt up without a crease, Work]
   - [Survival, "scrapes it clean, salts it and rolls it up", Work]
   holds: [material]
-  rooms: ["Wolf trainer's camp", Cave of painted wolves]
+  rooms: ["Wolf trainer's camp", Stolen washing cave]
   after: The wooden frame is empty, with a few cut cords hanging from it.
   classic: beast pelt
 - name: Heap of bat dung
@@ -119,7 +119,7 @@ curios:
   - [Nature, "fills the sacks, for farmers pay well for the best dung", Work]
   - [Mining, shovels it all into the sacks in no time, Work]
   holds: [goods]
-  rooms: [Bat cave, Dripstone hall]
+  rooms: [Bat cave, Rubbing pillars]
   after: Only the shovel is left, standing in a last small heap.
 - name: Wolf with a sceptre
   concept: A shaggy grey wolf lying on its belly, happily gnawing on a king's golden sceptre as if it were a bone.
@@ -155,7 +155,7 @@ curios:
   - [Alchemy, dusts it with a powder that no flea can stand, Work]
   - [Survival, smokes the fleas out with bitter herbs, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Wall of dens, Cave of painted wolves]
+  rooms: [Wall of dens, Stolen washing cave]
   after: The heap of fur and straw lies still, without a single flea.
 - name: Howling wolf
   concept: A black wolf sitting on a high rock with its nose in the air, howling to call the whole pack.
@@ -164,7 +164,7 @@ curios:
   - [Artistry, howls back so well that it stops to listen, Work]
   - [Magic, takes its voice away with a spell, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Howling rock, Dark pool]
+  rooms: [Howling rock, "Wolves' drinking pool"]
   after: It sits on the rock with its mouth shut and its head tilted to one side.
   classic: howling wolf
 - name: Wolf with a thorn
@@ -174,15 +174,14 @@ curios:
   - [Doctor, pulls the thorn out and cleans the paw, Work]
   - [Animal Handling, "calms it, holds its muzzle and pulls the thorn out", Work]
   holds: ["danger: one injury"]
-  rooms: [Root cave, Dripstone hall, Bone tunnel]
+  rooms: [Root cave, Rubbing pillars, Bone tunnel]
   after: It lies there and licks its paw, and the thorn is gone.
-- name: Wall of stakes
-  concept: A wall of sharpened tree trunks, tied together by villagers to keep the wolves in, blocking the way.
-  kind: thing
+- name: Wolves tugging at a hide
+  concept: Two big grey wolves with a long cow hide stretched between them right across the way, both pulling, both growling, neither letting go.
+  kind: animal
   skills:
-  - [Melee, chops a way through with an axe, Attack]
-  - [Magic, blasts a way through with a spell, Attack]
-  - [Crafting, saws through the trunks in the middle, Work]
+  - [Melee, cuts the hide through in the middle with one stroke, Attack]
+  - [Tailoring, snips the hide through in the middle with big scissors, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Den mouth, Dark pool, Bone tunnel]
-  after: There is a wide gap in the middle of the wall, with splinters on both sides.
+  rooms: [Den mouth, "Wolves' drinking pool", Bone tunnel]
+  after: The two wolves lie left and right, each chewing its own half of the hide, and the way between them is free.

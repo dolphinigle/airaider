@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Light shaft",
-   "concept": "The bottom of a deep round brick shaft with ferns on its walls and an iron grate far above.",
+   "name": "Barrel lift shaft",
+   "concept": "The bottom of a square brick shaft, with a wine barrel hanging on a rope from a crane in the street far above.",
    "ground": "Dry round paving stones",
    "cover": "half covered",
    "holds": [
@@ -248,7 +248,7 @@
    ],
    "rooms": [
     "Flooded cellar",
-    "Light shaft"
+    "Barrel lift shaft"
    ],
    "after": "Only the rotten crates are left, with pale little stumps on them."
   },
@@ -305,18 +305,18 @@
    "classic": "vampire asleep in a coffin"
   },
   {
-   "name": "Blood doctor's cart",
-   "concept": "A white cabinet on wheels with open doors, full of bandages, splints and brown medicine bottles.",
+   "name": "Blood givers' table",
+   "concept": "A soft chair beside a small table with a jug of red juice and a plate of biscuits, for people who have just given blood.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "cleans and bandages everyone's wounds",
+     "binds everyone's wounds and makes them eat and drink",
      "Work, then all Rest"
     ],
     [
-     "Alchemy",
-     "mixes a strengthening drink from the bottles for everyone",
+     "Cooking",
+     "butters the biscuits and pours juice for everyone",
      "Work, then all Rest"
     ]
    ],
@@ -327,7 +327,7 @@
     "Blood kitchen",
     "Coffin racks"
    ],
-   "after": "The shelves of the cabinet are empty except for a few empty bottles."
+   "after": "The jug and the plate are empty, and crumbs lie on the soft chair."
   },
   {
    "name": "Pot of blood soup",
@@ -375,7 +375,7 @@
    ],
    "rooms": [
     "Cellar steps",
-    "Light shaft"
+    "Barrel lift shaft"
    ],
    "after": "Only the gnawed cheese is left, without a single rat."
   },

@@ -45,8 +45,8 @@
    "classic": "hospital ward"
   },
   {
-   "name": "Cellar of glowing jars",
-   "concept": "A dark vaulted cellar with shelves up to its roof, full of jars glowing green, yellow and pink.",
+   "name": "Cellar of giant hands",
+   "concept": "A dark vaulted cellar with a row of tall glass tanks, a giant stone hand in green light in each.",
    "ground": "Damp stone slabs",
    "cover": "indoors",
    "holds": [
@@ -105,8 +105,8 @@
    ]
   },
   {
-   "name": "Great operating hall",
-   "concept": "A round hall with an operating table for a giant in its middle, a ring of bright lamps above and rows of empty seats.",
+   "name": "Hall of the unfinished giant",
+   "concept": "A high round hall with a stone giant half put together in an iron frame, his head still waiting on the hook of a crane.",
    "ground": "Clean white tiles",
    "cover": "indoors",
    "holds": [
@@ -221,7 +221,7 @@
     "captive"
    ],
    "rooms": [
-    "Cellar of glowing jars",
+    "Cellar of giant hands",
     "Doctor's messy bedroom"
    ],
    "after": "He stands beside the three-armed dummy in a tight white straitjacket, with an offended face.",
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Cellar of glowing jars",
+    "Cellar of giant hands",
     "Doctor's messy bedroom"
    ],
    "after": "The glass eyes stare out of the cabinet, with one empty hollow in the middle row."

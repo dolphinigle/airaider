@@ -3,7 +3,7 @@ enemy: Elven Woods
 land: Mountains
 rooms:
 - name: Crack in the mountain
-  concept: A narrow gap between two high snowy cliffs, opening onto a sunny green valley far behind.
+  concept: A narrow gap between two high snowy cliffs, opening onto a green valley far behind.
   ground: Flat pale rock
   cover: outdoors
   holds: [fight, curio]
@@ -35,7 +35,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Open reading porch
-  concept: A long open porch with thin white columns and low bookshelves, high above the misty valley.
+  concept: A long open porch with thin white columns and low bookshelves, high above the green valley.
   ground: Polished pale wood
   cover: half covered
   holds: [fight, curio]
@@ -140,15 +140,15 @@ curios:
   rooms: [Blue flower meadow, Slim white bridge]
   after: He sits there smiling with closed eyes, and all his little jars are empty.
   classic: healer hermit
-- name: "Wardens' alarm horn"
-  concept: A white horn as long as a boat on a silver stand, with which the wardens call for help.
+- name: Frame of bow strings
+  concept: A wooden frame like a harp, with the wardens' new silver bow strings stretched on it.
   kind: thing
   skills:
-  - [Tailoring, "stuffs it with rags, so that the wardens cannot call for help", Work]
-  - [Athletics, "rams a rolled blanket into it, so that the wardens cannot call for help", Work]
+  - [Tailoring, "cuts every string half through with fine scissors, so that it snaps at the first shot", Work]
+  - [Athletics, pulls so hard at every string that it will never shoot straight again, Work]
   holds: [next fight easier]
-  rooms: [Street of white houses, Open reading porch]
-  after: A thick plug of cloth is stuck in the wide mouth of the horn.
+  rooms: ["Harp maker's workshop", Street of white houses, Open reading porch]
+  after: All the strings hang from the frame, slack and curly.
 - name: Arch of icicles
   concept: A white stone arch hung with cracking icicles as long as spears, ready to come down on whoever walks through.
   kind: thing
@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Crack in the mountain, Slim white bridge]
   after: The arch is bare, with a heap of broken ice at its feet.
-- name: Sage with water mirror
-  concept: An elf woman in a silver robe bending over a bowl of water, in which she can see the squad coming.
+- name: Elf woman spinning fog
+  concept: An elf woman in a silver robe at a white spinning wheel, spinning thick fog to hide the wardens in it.
   kind: person
   skills:
-  - [Lore, "solves her riddle, and she lets the picture in the water go out", Talk]
-  - [Spirit, breaks her spell on the water with a holy light, Attack]
+  - [Lore, "solves her riddle, and she lets the wheel stand still", Talk]
+  - [Spirit, breaks the spell on her wheel with a holy light, Attack]
   holds: ["danger: next fight harder"]
   rooms: ["Harp maker's workshop", "Guests' bedroom", Street of white houses]
-  after: She stands upright with folded hands and a thin smile, and the water in the bowl is dark.
+  after: She sits with folded hands and a thin smile, the wheel stands still, and the fog is gone.
 - name: Angry elf poet
   concept: An elf man in blue velvet beside a tall reading desk, throwing heavy inkpots at everybody who does not clap for his poem.
   kind: person

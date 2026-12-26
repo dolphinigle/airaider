@@ -64,7 +64,7 @@
    ]
   },
   {
-   "name": "Rib hall",
+   "name": "Bronze rib hall",
    "concept": "A high hall between curved bronze ribs, with thin sunbeams and streams of sand falling in through rusty holes.",
    "ground": "Bronze under thin sand",
    "cover": "indoors",
@@ -151,18 +151,18 @@
    "after": "There is a big gap in the row of bronze teeth where the golden one was."
   },
   {
-   "name": "Vulture on a box",
-   "concept": "A big bald vulture sitting with spread wings on a small locked box, on top of a flat rock.",
-   "kind": "animal",
+   "name": "Giant's oil can",
+   "concept": "The bronze giant's oil can, as high as a person, with a small locked box stuck deep in its wide funnel.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "slips a falconer's hood over its head, and it sits still",
+     "Tailoring",
+     "fishes the box out with a loop of strong thread",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews a leather hood and slips it over its head, and it sits still",
+     "Crafting",
+     "unscrews the bottom of the funnel, and the box drops out",
      "Work"
     ]
    ],
@@ -173,7 +173,7 @@
     "Treasure hunters' tents",
     "Bronze knee"
    ],
-   "after": "It sits quietly on the bare rock with a leather hood over its head, and the box is gone."
+   "after": "The wide funnel of the oil can is empty."
   },
   {
    "name": "Inventor with broken machine",
@@ -248,7 +248,7 @@
    ],
    "rooms": [
     "Trench along the giant",
-    "Rib hall"
+    "Bronze rib hall"
    ],
    "after": "Only the empty bronze ring stands there."
   },
@@ -323,7 +323,7 @@
    ],
    "rooms": [
     "Belly furnace",
-    "Rib hall"
+    "Bronze rib hall"
    ],
    "after": "The tap is open and dry, and the tin cups lie empty under it."
   },
@@ -424,7 +424,7 @@
    ],
    "rooms": [
     "Hip joint room",
-    "Rib hall",
+    "Bronze rib hall",
     "Giant's tool room"
    ],
    "after": "It stands still, a thick rope wound tightly around all three brushes."

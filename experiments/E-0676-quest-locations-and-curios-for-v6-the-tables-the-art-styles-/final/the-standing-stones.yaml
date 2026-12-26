@@ -13,7 +13,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Peat field
-  concept: Black steps cut into a long bank of wet peat, with neat stacks of drying peat and a few old spades.
+  concept: A flat black field where blocks of peat are stacked up to dry in round towers, like a village of dark beehives.
   ground: Flat black peat
   cover: outdoors
   holds: [fight, curio]
@@ -23,7 +23,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Birch bog
-  concept: A still black pond with dead white birches standing in it, and small lanterns hanging from their branches.
+  concept: A still black pond with dead white birches standing in it, and a row of flat stones leading out to a small black altar.
   ground: A firm mossy bank
   cover: outdoors
   holds: [fight, curio]
@@ -32,8 +32,8 @@ rooms:
   ground: Trampled grass
   cover: outdoors
   holds: [fight, curio]
-- name: "Priests' tent"
-  concept: The inside of a big round red tent, with carved wooden poles, heaps of cushions, and candles on low tables.
+- name: Priests' tent
+  concept: The inside of a big round red tent, with rows of hooded red robes on stands and carved goat masks above them.
   ground: Woven straw mats
   cover: indoors
   holds: [fight, curio]
@@ -64,15 +64,15 @@ rooms:
   holds: [fight, boss]
   classic: stone circle
 curios:
-- name: Coin stump
-  concept: "A dead tree stump as high as a person's chest, with hundreds of gold coins hammered into its cracks as offerings."
+- name: Barrel of bog butter
+  concept: An ancient oak barrel of yellow butter, dug up out of the bog, with the old priests' gold coins hidden all through it.
   kind: thing
   skills:
-  - [Smithing, pulls the coins out with pliers, Work]
-  - [Crafting, levers the coins out with a thin chisel, Work]
+  - [Cooking, cuts the butter into neat slices and picks out every coin, Work]
+  - [Smithing, cuts the butter up with a hot iron and picks out every coin, Work]
   holds: [gold]
   rooms: [Heather path, Birch bog]
-  after: The stump is full of empty slits, without a single coin.
+  after: The barrel is full of butter slices, without a single coin between them.
 - name: Box under a slab
   concept: A flat stone slab lying on two upright stones like a low table, with a small locked box squeezed under it.
   kind: thing
@@ -102,24 +102,24 @@ curios:
   rooms: [Stone avenue, Peat field]
   after: She kneels beside the stone, her wrists roped together and her own hood tied down over her face.
   classic: hood over the head
-- name: Glowing moss
-  concept: "A boulder as high as a person's waist, covered with thick moss that shines like silver."
+- name: Peat with swamp lights
+  concept: A waist-high stack of black peat bricks, small blue swamp lights dancing over it like candle flames.
   kind: thing
   skills:
-  - [Nature, "peels the moss off in one piece, so that it stays alive", Work]
-  - [Alchemy, scrapes the moss into jars before its glow can fade, Work]
+  - [Nature, lures the lights into a jar with a piece of rotten wood, Work]
+  - [Alchemy, catches the lights in a bottle of lamp oil, Work]
   holds: [material]
-  rooms: [Birch bog, Peat field]
-  after: The boulder is bare grey stone.
-- name: Black sheep
-  concept: A fat black sheep with a huge, thick fleece, tied to a wooden peg.
-  kind: animal
+  rooms: [Birch bog, Heather path]
+  after: The stack of peat is dark, without a single light on it.
+- name: Cart of heather brooms
+  concept: A small handcart stuffed full of new brooms, all made of purple heather.
+  kind: thing
   skills:
-  - [Tailoring, shears it and rolls the wool into bundles, Work]
-  - [Animal Handling, holds it gently between the knees and shears it, Work]
+  - [Crafting, ties the loose twigs tight and bundles the brooms up, Work]
+  - [Survival, picks out the driest and strongest ones and bundles them up, Work]
   holds: [goods]
   rooms: [Sheepfold, Red tent camp]
-  after: It stands at its peg thin and shorn, looking surprised.
+  after: The handcart is empty except for a few purple flowers.
 - name: Magic staff
   concept: A wooden staff with a red crystal on its top, stuck deep in a heap of stones, with red sparks around it.
   kind: thing
@@ -130,33 +130,33 @@ curios:
   rooms: [Hill of poles, Burial mound]
   after: Only the heap of stones is left, with a smoking hole in its top.
   classic: magic staff stuck in the ground
-- name: Blueberry bush
-  concept: A wide, low bush full of fat, ripe blueberries.
-  kind: thing
+- name: Shepherdess with wool fat
+  concept: A strong red-haired shepherdess on a stool, with a tub of golden wool fat that softens sore hands and heals every scratch.
+  kind: person
   skills:
-  - [Doctor, "knows that they stop bleeding, and gives everyone two handfuls", "Work, then all Rest"]
-  - [Survival, picks the ripe ones and shares them with everyone, "Work, then all Rest"]
+  - [Doctor, "helps her to rub it into everyone's wounds", Work]
+  - [Negotiation, trades her the news of the world for a treatment for everyone, Talk]
   holds: [heals the squad]
   rooms: [Heather path, Sheepfold]
-  after: The bush has only green leaves left.
-- name: Pot of war paint
-  concept: A big clay pot of thick red war paint on three feet, with brushes sticking out of it.
+  after: She sits on her stool with shining hands and a satisfied smile, the tub beside her empty.
+- name: Crate of cult candles
+  concept: An open crate full of thick black candles, without which the cultists cannot cast a single spell.
   kind: thing
   skills:
-  - [Artistry, "paints everyone's face so fiercely that the enemy will be afraid", Work]
-  - [Lore, paints the old signs of strength on everyone, Work]
+  - [Cooking, melts them all down over a fire into one useless lump, Work]
+  - [Alchemy, "pours a sharp brew over them, and they run together into one lump", Work]
   holds: [next fight easier]
   rooms: [Red tent camp, "Priests' tent"]
-  after: The pot is scraped clean, with the brushes lying across its top.
-- name: Crackling stone
-  concept: A person-high standing stone with a glowing red sign on it, and red lightning crackling all around it.
+  after: One big lump of black wax fills the bottom of the crate.
+- name: Stamping stones
+  concept: Two short, fat standing stones that hop up and down by magic, so hard that everybody is thrown off their feet.
   kind: thing
   skills:
-  - [Mining, knocks the glowing sign off with a pickaxe, Work]
-  - [Magic, draws the lightning out of it until the sign is gone, Attack]
+  - [Mining, "digs a hole under each, and they sink in and stay there", Work]
+  - [Magic, "breaks the spell on them, and they drop deep into the ground", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Hill of poles, Mound chamber]
-  after: The stone is plain and grey, and the lightning is gone.
+  after: The two stones stand still side by side, sunk halfway into the ground.
 - name: Skull among candles
   concept: A horned skull on a flat stone in a ring of black candles, their smoke taking the shape of a demon.
   kind: thing
@@ -167,21 +167,21 @@ curios:
   rooms: ["Priests' tent", Mound chamber]
   after: All the candles are out, and the skull lies on its stone without any smoke around it.
   classic: ring of candles round a skull
-- name: Painted bull
-  concept: A huge black bull with red signs painted on its sides, its head lowered and one hoof scraping the ground.
-  kind: animal
-  skills:
-  - [Animal Handling, calms it with a low voice and a scratch behind the ears, Work]
-  - [Melee, takes it by the horns and wrestles it down, Attack]
-  holds: ["danger: one injury"]
-  rooms: [Sheepfold, Peat field]
-  after: It lies on the ground and chews calmly.
-- name: Wall of fire
-  concept: Two stone posts with a high wall of burning brushwood between them.
+- name: Angry wicker man
+  concept: A man woven out of willow rods, twice as high as a person, swinging his thick woven arms at everybody who comes near.
   kind: thing
   skills:
-  - [Nature, calls down a shower of rain, Attack]
-  - [Alchemy, throws in a powder that smothers the flames, Work]
+  - [Melee, "chops through his thin wicker legs, and he falls apart", Attack]
+  - [Crafting, pulls out the one rod that holds the whole weave together, Work]
+  holds: ["danger: one injury"]
+  rooms: [Sheepfold, Peat field]
+  after: Only a heap of loose willow rods is left, with his woven head on top.
+- name: Bonfire stack
+  concept: "A stack of logs and brushwood, twice as high as a person, built right across the way for tonight's great fire."
+  kind: thing
+  skills:
+  - [Athletics, throws the logs in the middle to the left and right, Work]
+  - [Magic, blows the middle of the stack aside with a gust of wind, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Burial mound, Stone avenue, Red tent camp]
-  after: Only a little black ash lies between the two posts, and the way is free.
+  after: The wood lies in two heaps, with a wide path between them.

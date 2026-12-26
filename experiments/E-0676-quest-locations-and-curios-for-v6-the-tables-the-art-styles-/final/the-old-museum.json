@@ -56,7 +56,7 @@
   },
   {
    "name": "Armour gallery",
-   "concept": "A long red gallery with suits of armour in two rows, some of them sitting on wooden horses.",
+   "concept": "A long red gallery with suits of armour lined up by size, from one fit for a cat to one fit for a giant.",
    "ground": "Worn red carpet",
    "cover": "indoors",
    "holds": [
@@ -86,8 +86,8 @@
    ]
   },
   {
-   "name": "Museum cellar",
-   "concept": "A low cellar packed with wooden crates, rolled carpets and statues wrapped in white sheets.",
+   "name": "Cellar of bad copies",
+   "concept": "A low cellar full of failed copies of famous statues, kings with three ears and lions with silly grins.",
    "ground": "Damp old bricks",
    "cover": "indoors",
    "holds": [
@@ -248,7 +248,7 @@
    ],
    "rooms": [
     "Room of strange things",
-    "Museum cellar"
+    "Cellar of bad copies"
    ],
    "after": "The jar is empty except for a little cloudy water."
   },
@@ -273,7 +273,7 @@
    ],
    "rooms": [
     "Temple in a hall",
-    "Museum cellar"
+    "Cellar of bad copies"
    ],
    "after": "The shelf is empty except for one broken handle.",
    "classic": "pottery"
@@ -305,18 +305,18 @@
    "classic": "magic sword in a case"
   },
   {
-   "name": "Healing crystal",
-   "concept": "A tall pink crystal in a golden stand, giving off a soft warm light like a fire in a hearth.",
+   "name": "Ancient honey pot",
+   "concept": "A glass case with an ancient clay pot full of honey, as golden and sweet as three thousand years ago.",
    "kind": "thing",
    "skills": [
     [
-     "Magic",
-     "draws the light out of the crystal and into everyone's wounds",
+     "Doctor",
+     "spreads the honey on everyone's wounds, which soon close",
      "Work, then all Rest"
     ],
     [
-     "Lore",
-     "knows the old word that wakes it, and its light closes everyone's wounds",
+     "Cooking",
+     "spreads the honey on bread for everyone",
      "Work, then all Rest"
     ]
    ],
@@ -324,10 +324,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Planet room",
-    "Temple in a hall"
+    "Temple in a hall",
+    "Planet room"
    ],
-   "after": "The crystal stands clear and colourless in its golden stand, without any light."
+   "after": "The glass case stands open, and the old pot is scraped clean."
   },
   {
    "name": "Gargoyle cut in half",
@@ -380,7 +380,7 @@
    "after": "All the butterflies sit in the glass case with folded wings, and the hole in it is closed with a board."
   },
   {
-   "name": "Giant music box",
+   "name": "Dancing music box",
    "concept": "A golden music box as big as a chest, its lid open and a little dancer turning in it, its tune waking the statues.",
    "kind": "thing",
    "skills": [
@@ -426,7 +426,7 @@
    ],
    "rooms": [
     "Temple in a hall",
-    "Museum cellar"
+    "Cellar of bad copies"
    ],
    "after": "The painted coffin is shut, with a long bandage tied around it in a neat bow."
   },

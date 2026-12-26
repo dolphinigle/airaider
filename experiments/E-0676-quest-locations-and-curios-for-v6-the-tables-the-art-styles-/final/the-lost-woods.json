@@ -56,7 +56,7 @@
   },
   {
    "name": "Mist-filled hollow",
-   "concept": "A wide hollow full of thick white mist, with only the tops of a few old signposts sticking out of it.",
+   "concept": "A wide hollow full of thick white mist, with dozens of travellers' ropes tied to the trees at its edge and leading down into it.",
    "ground": "A flat mossy bank",
    "cover": "outdoors",
    "holds": [
@@ -214,7 +214,7 @@
     ],
     [
      "Negotiation",
-     "offers him a purse, and ties his hands when he holds them out",
+     "asks how much the wardens would pay for a false guide, until he gives up",
      "Talk"
     ]
    ],
@@ -431,19 +431,19 @@
    "after": "It sits with folded wings, its head turned all the way round to the back."
   },
   {
-   "name": "Trees with folded arms",
-   "concept": "Five slim trees on big root feet, shoulder to shoulder across the path, their branches crossed like folded arms.",
-   "kind": "person",
+   "name": "Rolled-up path",
+   "concept": "The forest path itself, rolled up like a thick carpet with grass and flowers on it, lying across the gap between two trees.",
+   "kind": "thing",
    "skills": [
     [
-     "Leadership",
-     "gives them marching orders, two to the left and three to the right",
-     "Talk"
+     "Athletics",
+     "gives it one mighty push, and it rolls out",
+     "Work"
     ],
     [
-     "Intimidation",
-     "shows them an axe and growls",
-     "Angry"
+     "Nature",
+     "tickles the little roots that hold it together, and it rolls out",
+     "Work"
     ]
    ],
    "holds": [
@@ -454,7 +454,7 @@
     "Rows of equal trees",
     "Ring of arrow stones"
    ],
-   "after": "They stand in two groups, left and right, with a wide open path between them."
+   "after": "The path lies rolled out between the two trees, straight and flat, with flowers along both sides."
   }
  ]
 }

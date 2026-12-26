@@ -42,8 +42,8 @@ rooms:
   ground: Damp old boards
   cover: indoors
   holds: [fight, curio]
-- name: Drowned river village
-  concept: The straw roofs and the crooked church tower of a flooded village, standing out of the wide brown river.
+- name: Roofless river village
+  concept: A riverside village with all its roofs, doors and fences gone, taken away to build the rafts.
   ground: A flat grassy bank
   cover: outdoors
   holds: [fight, curio]
@@ -79,7 +79,7 @@ curios:
   - [Melee, splits the log with one blow of an axe, Attack]
   - [Mining, splits the log with iron wedges, Work]
   holds: [loot box]
-  rooms: [Chained rafts, Drowned river village]
+  rooms: [Chained rafts, Roofless river village]
   after: The log is split from end to end, and the box is gone.
 - name: River guide at the oar
   concept: A strong, tanned human woman roped to a steering oar in its wooden stand, for only she knows this river.
@@ -181,6 +181,6 @@ curios:
   - [Crafting, cuts new logs to size and fits them into the hole, Work]
   - [Survival, fells three thin trees and binds them in with bark rope, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Drowned river village, Muddy raft landing, "Raft builders' beach"]
+  rooms: [Roofless river village, Muddy raft landing, "Raft builders' beach"]
   after: The hole is closed with three fresh pale logs, and a long pole lies on the raft.
   classic: raft to mend

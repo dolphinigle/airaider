@@ -91,7 +91,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, "asks to see one of the keys work, and he locks himself in shackles to show it", Talk]
-  - [Intimidation, roars at him to drop the keys and hold out his hands and feet, Angry]
+  - [Leadership, "barks at him like the prison master, and he steps into the shackles", Talk]
   holds: [captive]
   rooms: [Wall of cell doors, Mud cells]
   after: He stands there shackled hand and foot with a sour face, his keys all around him, and none of them fits.

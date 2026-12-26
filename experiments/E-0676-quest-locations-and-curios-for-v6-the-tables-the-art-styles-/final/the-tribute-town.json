@@ -34,9 +34,9 @@
    ]
   },
   {
-   "name": "Goldsmiths' lane",
-   "concept": "A narrow lane of open workshops with small glowing ovens, golden cups and golden plates in every window.",
-   "ground": "Narrow clean cobbles",
+   "name": "Tribute wagon yard",
+   "concept": "A walled yard with a row of wagons heaped with golden plates, bells and candlesticks, ready to be driven up to the dragon.",
+   "ground": "Clean swept cobbles",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -173,7 +173,7 @@
    ],
    "rooms": [
     "Tribute counting room",
-    "Goldsmiths' lane"
+    "Tribute wagon yard"
    ],
    "after": "A small cloth bag lies in the pan where the box was, and the scales are level."
   },
@@ -299,7 +299,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Goldsmiths' lane",
+    "Tribute wagon yard",
     "Town hall"
    ],
    "after": "Only the ring of little silver bells is left on the round table."
@@ -355,19 +355,19 @@
    "after": "The straw is bursting out of all three red rings."
   },
   {
-   "name": "Burning hay wagon",
-   "concept": "A wagon loaded high with hay, burning with tall flames and throwing sparks.",
-   "kind": "thing",
+   "name": "Frightened tribute cows",
+   "concept": "Three fat cows with flower wreaths, meant for the dragon, tied to one post and kicking out in panic on all sides.",
+   "kind": "animal",
    "skills": [
     [
-     "Survival",
-     "smothers the fire with wet blankets and earth",
-     "Work"
+     "Magic",
+     "calms them with a soft spell",
+     "Attack"
     ],
     [
-     "Magic",
-     "puts the fire out with a heavy fall of snow",
-     "Attack"
+     "Survival",
+     "covers their eyes with cloth and strokes them until they are calm",
+     "Work"
     ]
    ],
    "holds": [
@@ -377,22 +377,22 @@
     "Cattle pens",
     "Fire bucket square"
    ],
-   "after": "The hay on the wagon is black, wet and cold, and nothing burns any more."
+   "after": "The three cows lie side by side, chewing, their wreaths over their eyes."
   },
   {
-   "name": "Three loud geese",
-   "concept": "Three fat white geese with red ribbons around their necks, honking so loudly that every drake will hear.",
-   "kind": "animal",
+   "name": "One-man welcome band",
+   "concept": "A sweating man with a drum on his back, cymbals on his knees and a trumpet at his lips, ready to welcome the drakes loudly.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "knows that geese sleep in the dark, and covers their heads",
+     "Artistry",
+     "takes the lead and plays only the long, long pause",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews each of them a little hood, and they think it is night",
-     "Work"
+     "Negotiation",
+     "tells him that the drakes come only tomorrow",
+     "Talk"
     ]
    ],
    "holds": [
@@ -402,7 +402,7 @@
     "Cattle pens",
     "Roofless tavern"
    ],
-   "after": "The three geese sit in a row and sleep, each with a little cloth hood over its head."
+   "after": "He sits on his drum and wipes his forehead, the trumpet in his lap."
   },
   {
    "name": "Giant mousetrap",
@@ -424,24 +424,24 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Goldsmiths' lane",
+    "Tribute wagon yard",
     "Roofless tavern"
    ],
    "after": "The iron bar of the trap has snapped shut, with the lump of gold still under it."
   },
   {
-   "name": "Orc barrier guard",
-   "concept": "A broad orc in a town guard's red coat, standing with folded arms in front of a striped pole across the way.",
+   "name": "Worried mayoress",
+   "concept": "A small round woman with a heavy golden chain, standing in the open town gate with spread arms, for no stranger may annoy the dragon.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "agrees on a small toll with him",
+     "promises her that nobody will wake the dragon by singing",
      "Talk"
     ],
     [
      "Leadership",
-     "tells him that the squad has come to free his town",
+     "tells her plainly that the squad has come to end the tribute",
      "Talk"
     ]
    ],
@@ -451,9 +451,9 @@
    "rooms": [
     "Welcome gate",
     "Scorched roof street",
-    "Straw soldier field"
+    "Tribute wagon yard"
    ],
-   "after": "He stands beside the raised pole and salutes, and the way is open."
+   "after": "She stands beside the gate, waving a white handkerchief, and the way through it is free."
   }
  ]
 }

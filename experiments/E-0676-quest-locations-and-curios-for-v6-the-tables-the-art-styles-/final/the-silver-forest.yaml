@@ -27,10 +27,10 @@ rooms:
   ground: Soft white moss
   cover: outdoors
   holds: [fight, curio]
-- name: Low silver tunnel
-  concept: A long low tunnel of bent white branches, grown together so thickly that only small spots of light come through.
+- name: Grove of swings
+  concept: Tall white trees with a long row of white wooden swings hanging from their branches on golden ropes.
   ground: Trodden silver leaves
-  cover: half covered
+  cover: outdoors
   holds: [fight, curio]
 - name: Mirror pond
   concept: A round pond as smooth as a mirror, with the white trees around it standing upside down in the water.
@@ -97,18 +97,18 @@ curios:
   - [Roguery, creeps up from behind and pulls a rope tight around her wrists, Walk]
   - [Intimidation, roars at her to drop the leaves and hold out her hands, Angry]
   holds: [captive]
-  rooms: [Owl hole trees, Low silver tunnel]
+  rooms: [Owl hole trees, Grove of swings]
   after: She sits on the ground with a sour face, her roped hands tied to the neck of her own fat sack.
   classic: roped hands
-- name: Unicorn hair on a branch
-  concept: A crooked white branch sticking up out of a mossy stump, with long shining strands of unicorn hair caught in its twigs.
+- name: Nest of unicorn hair
+  concept: A crooked white branch in a mossy stump, with a round bird's nest on it, woven from long shining strands of unicorn hair.
   kind: thing
   skills:
-  - [Tailoring, winds the hair onto a spool without breaking a single one, Work]
-  - [Artistry, "picks off every hair, for they make the finest violin bows", Work]
+  - [Tailoring, weaves the birds a new nest of straw and takes the old one, Work]
+  - [Artistry, "pulls out every hair for violin bows, and puts straw in its place", Work]
   holds: [material]
   rooms: [Mirror pond, Silver brook]
-  after: The twigs of the branch are bare, without a single hair.
+  after: A plain nest of yellow straw sits on the white branch.
   classic: unicorn hair on a branch
 - name: Rack of white bark
   concept: A wooden rack with thick rolls of thin white bark, as fine as paper, laid out to dry.
@@ -157,15 +157,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [White root cliff, Owl hole trees]
   after: The bush stands there white and whole, without a single flame.
-- name: Owl with a halo
-  concept: A big white owl with a golden halo, sitting on a marble post with its beak open to call the angels.
+- name: Drumming winged hare
+  concept: A white hare with little wings on a marble stump, drumming loudly with one hind foot to warn the angels.
   kind: animal
   skills:
-  - [Animal Handling, scratches its neck until it forgets what it wanted, Work]
-  - [Artistry, hoots to it like another owl that all is well, Work]
+  - [Animal Handling, scratches it behind the ears until the foot stops, Work]
+  - [Artistry, plays along more and more slowly until it falls asleep, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Owl hole trees, Low silver tunnel, "Kneeling angels' clearing"]
-  after: Its beak is shut, and it has turned its head all the way round to look the other way.
+  rooms: [Owl hole trees, Grove of swings, "Kneeling angels' clearing"]
+  after: The hare lies flat on the stump with its ears down, sleepy and content.
 - name: Angry unicorn
   concept: A snow-white unicorn stamping its hoof, its head down and its long sharp horn pointed at the squad.
   kind: animal
@@ -182,5 +182,5 @@ curios:
   - [Athletics, lifts the heavy stone bolt out and pushes the wings apart, Work]
   - [Melee, knocks the stone bolt out with a hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [White tree road, Low silver tunnel, Hollow of broken angels]
+  rooms: [White tree road, Grove of swings, Hollow of broken angels]
   after: The two marble wings stand wide open, and the stone bolt lies on the ground.

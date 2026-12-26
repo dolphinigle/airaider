@@ -74,16 +74,16 @@ curios:
   holds: [gold]
   rooms: [Fish bone hill, Giant mouth]
   after: The belly of the tuna is cut open and flat, and there is no gold left.
-- name: Shark skull with a box
-  concept: The skull of a giant shark, as high as a person, with a small locked box stuck fast between its teeth.
+- name: Box on a giant's fork
+  concept: A giant's iron fork stuck upright, swallowed together with the giant's supper, a small iron box still stuck on one of its prongs.
   kind: thing
   skills:
-  - [Melee, breaks the jaws open with one blow, Attack]
-  - [Survival, props the jaws open with a pole and pulls the box out, Work]
+  - [Melee, knocks the box off with one hard blow, Attack]
+  - [Survival, rubs the prong with fish fat and slides the box off, Work]
   holds: [loot box]
   rooms: [Fish bone hill, Acid pool cave]
-  after: The jaws hang wide open, and the box is gone.
-- name: Stranded sailor
+  after: The giant's fork stands there with nothing on its prongs.
+- name: Sailor with long beard
   concept: A strong man in a ragged sailor's shirt, with a beard down to his belt, sitting on a barrel and fishing in a bucket.
   kind: person
   skills:
@@ -93,15 +93,15 @@ curios:
   rooms: [Driftwood village, Pool of lost ships]
   after: He sits on the barrel with a big grin and a sea bag over his shoulder, the fishing rod thrown away.
   classic: stranded sailor
-- name: Monster feeder
-  concept: A catfolk man in a slimy red robe, sitting on a ship's anchor and tossing fish from a bucket to feed his beloved monster.
+- name: Priest who feeds monster
+  concept: A catfolk man in a slimy red robe, sitting beside a swallowed wooden mermaid and tossing fish from a bucket to his beloved monster.
   kind: person
   skills:
   - [Intimidation, roars at him until he drops the fish and holds out his hands, Angry]
-  - [Roguery, sneaks up and chains him to the anchor from behind, Walk]
+  - [Roguery, sneaks up and ties him to the mermaid from behind, Walk]
   holds: [captive]
   rooms: [Rib hall, Throat tunnel]
-  after: He sits chained to the anchor by his wrists and ankles, with a sour face and a fish in his lap.
+  after: He sits roped to the wooden mermaid by his chest and his wrists, cheek to cheek, with a sour face and a fish in his lap.
 - name: Giant loose tooth
   concept: A yellow tooth as tall as a person, standing crooked in a lump of pink gum.
   kind: thing
@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Swallowed windmill, Pool of lost ships]
   after: The wagon is empty, and slime still drips from its striped roof.
-- name: Turtle with a ruby
-  concept: A giant old turtle with a ruby as big as a fist set in gold in the middle of its shell.
+- name: Octopus with a golden leg
+  concept: A fat orange octopus wrapped tightly around a captain's false leg of solid gold, which stands upright in a heap of fish bones.
   kind: animal
   skills:
-  - [Animal Handling, feeds it seaweed and lifts the ruby out while it chews, Work]
-  - [Smithing, bends the gold open with small pincers and takes the ruby out, Work]
+  - [Animal Handling, strokes its head until all eight arms let go, Work]
+  - [Smithing, loosens the screw at the knee and draws the leg out of its arms, Work]
   holds: [valuable item]
   rooms: [Pool of lost ships, Swallowed windmill]
-  after: It looks round at its own back, where only a small round hollow is left.
+  after: The fat orange octopus sits alone on the heap of fish bones, all its arms empty.
 - name: Ship's cooking stove
   concept: A black iron ship's stove with a big pot of fish soup bubbling on it, and a stack of tin bowls.
   kind: thing

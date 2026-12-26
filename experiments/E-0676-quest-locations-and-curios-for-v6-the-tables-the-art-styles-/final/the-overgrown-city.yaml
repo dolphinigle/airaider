@@ -8,7 +8,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Street of green houses
-  concept: A wide street of roofless stone houses, with a tall tree growing up out of each one.
+  concept: A wide street where ivy has covered the houses so thickly that they look like a row of round green hills with chimneys.
   ground: Cobbles and short grass
   cover: outdoors
   holds: [fight, curio]
@@ -32,8 +32,8 @@ rooms:
   ground: Soft deep moss
   cover: half covered
   holds: [fight, curio]
-- name: House with a tree
-  concept: A dining room with its table still set, and a thick tree trunk growing up through floor and ceiling.
+- name: Flowering dining room
+  concept: A dining room with its table still set, daisies and ferns growing out of every plate, cup and soup bowl.
   ground: Warped floorboards
   cover: indoors
   holds: [fight, curio]
@@ -47,9 +47,9 @@ rooms:
   ground: Flowery meadow grass
   cover: outdoors
   holds: [fight, curio]
-- name: Overgrown aqueduct
-  concept: A row of stone arches as high as towers, with vines hanging down from it like a green waterfall.
-  ground: Short dry grass
+- name: Flower bridge
+  concept: A long stone bridge lined with little houses, wrapped in so many yellow flowers that it hangs over the river like a garland.
+  ground: A flat grassy bank
   cover: outdoors
   holds: [fight, curio]
 - name: Flowering palace hall
@@ -57,9 +57,9 @@ rooms:
   ground: Marble under fallen petals
   cover: half covered
   holds: [fight, boss]
-- name: Tree on the temple
-  concept: A giant tree standing on top of a stone temple, its roots wrapped around it like fingers.
-  ground: Broken temple paving
+- name: Ivy cathedral
+  concept: A cathedral whose stones have crumbled away inside their ivy, so that only the green leaves still stand, towers and all.
+  ground: Broken stone paving
   cover: outdoors
   holds: [fight, boss]
 curios:
@@ -79,17 +79,17 @@ curios:
   - [Mining, digs the box out with a short shovel, Work]
   - [Nature, lifts the daisies out by their roots and takes the box, Work]
   holds: [loot box]
-  rooms: [House with a tree, Rooftop meadow]
+  rooms: [Flowering dining room, Rooftop meadow]
   after: There is a square hole in the middle of the daisies, and the box is gone.
 - name: Treasure hunter
-  concept: A dragonkin woman with a rope and a shovel on her back, sitting on a broken column, her treasure map upside down.
+  concept: A dragonkin woman with a rope and a shovel on her back, sitting on a broken column, a fat snail eating the last corner of her map.
   kind: person
   skills:
-  - [Lore, turns the map around and shows her where she is, Work]
-  - [Negotiation, offers her a fair share of every treasure, Talk]
+  - [Lore, knows how the old city was built and draws her a new map, Work]
+  - [Negotiation, offers her a new map and a fair share of every treasure, Talk]
   holds: [recruit]
   rooms: [Root stairway, Mossy library]
-  after: She sits there grinning, the map rolled up under her arm and the shovel over her shoulder.
+  after: She sits there grinning, a new map rolled up under her arm and the shovel over her shoulder.
   classic: treasure hunter
 - name: Statue head thief
   concept: A wolfkin woman bending deep into a big wicker basket, hiding the marble heads of statues in it.
@@ -98,7 +98,7 @@ curios:
   - [Roguery, "sneaks up, tips her in and shuts the lid", Walk]
   - [Intimidation, "roars behind her, and she jumps into the basket to hide", Angry]
   holds: [captive]
-  rooms: [Overgrown market hall, House with a tree]
+  rooms: [Overgrown market hall, Flowering dining room]
   after: The lid of the basket is tied down with thick rope, and her two angry eyes look out from under it.
   classic: in a basket with the lid tied
 - name: Silver birch
@@ -127,7 +127,7 @@ curios:
   - [Animal Handling, calms it with a low voice and lifts the chandelier off, Work]
   - [Crafting, takes the chandelier apart piece by piece, Work]
   holds: [valuable item]
-  rooms: [Square of mossy kings, Overgrown aqueduct]
+  rooms: [Square of mossy kings, Flower bridge]
   after: It stands there at ease, its head high and its antlers bare.
 - name: Grapes on a street lamp
   concept: An old iron street lamp wrapped in a vine, with heavy blue grapes hanging down all around it.
@@ -145,7 +145,7 @@ curios:
   - [Animal Handling, unties them and leads them to the plants ahead, Work]
   - [Survival, cuts their ropes and drives them at the plants ahead, Work]
   holds: [next fight easier]
-  rooms: [Overgrown aqueduct, Ivy city gate]
+  rooms: [Flower bridge, Ivy city gate]
   after: The post stands alone with three loose ropes, and the goats are gone.
 - name: Vine slingshot
   concept: A thick living vine stretched back between two stumps, loaded with a heap of paving stones and about to let go.
@@ -163,7 +163,7 @@ curios:
   - [Negotiation, promises her that not one tree will be cut down, Talk]
   - [Spirit, "blesses the trees of the city, and she is touched", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Tree theatre, Overgrown aqueduct]
+  rooms: [Tree theatre, Flower bridge]
   after: She sits there smiling, with the white dandelion whole in her lap.
 - name: Statue moved by ivy
   concept: A stone knight with living ivy wound around his arms, which swings his stone sword as if he were a puppet.

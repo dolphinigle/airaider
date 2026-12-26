@@ -2,8 +2,8 @@ location: The dungeons
 enemy: Inquisitors
 land: Caves
 rooms:
-- name: Crossing of passages
-  concept: A low round vault where five dark brick passages meet, with a small torch burning beside each opening.
+- name: Arrivals hall
+  concept: A low brick vault with a writing desk as tall as a pulpit, a fat chained book on it, and long benches with iron rings.
   ground: Damp stone slabs
   cover: indoors
   holds: [fight, curio]
@@ -28,13 +28,13 @@ rooms:
   ground: Cold stone tiles
   cover: indoors
   holds: [fight, curio]
-- name: Prisoners' belongings
-  concept: A dusty storeroom with tall shelves of prisoners' shoes, hats, lutes and bundles, each with a little tag on a string.
+- name: Ball and chain store
+  concept: A dusty storeroom with hundreds of iron balls on chains, lined up on long shelves by size like loaves of bread.
   ground: Dry dusty boards
   cover: indoors
   holds: [fight, curio]
 - name: Rope workshop
-  concept: A very long vault where prisoners make rope, with ropes stretched from end to end over wooden frames.
+  concept: A very long vault where prisoners' cranks twist hundreds of thin cords together into one rope as thick as a tree trunk.
   ground: Floor covered with straw
   cover: indoors
   holds: [fight, curio]
@@ -72,7 +72,7 @@ curios:
   - [Tailoring, unpicks the tight leather lacing at the top, Work]
   - [Roguery, "knows how prisoners hide their money, and finds the way in", Work]
   holds: [gold]
-  rooms: ["Prisoners' belongings", Scratched cell]
+  rooms: [Ball and chain store, Scratched cell]
   after: The wooden leg stands there open at the top, with nothing in it.
 - name: Box on the rack
   concept: A little locked box strapped to a big wooden stretching rack, as if somebody had tried to make it talk.
@@ -90,7 +90,7 @@ curios:
   - [Leadership, tells her that such strong arms can also protect people, Talk]
   - [Negotiation, offers her honest work for better pay, Talk]
   holds: [recruit]
-  rooms: [Coal cellar, Key room, Crossing of passages]
+  rooms: [Coal cellar, Key room, Arrivals hall]
   after: She sits on the block with a broad grin and a packed travel bag on her knees.
   classic: executioner who quit
 - name: False prisoner
@@ -110,7 +110,7 @@ curios:
   - [Smithing, knocks out the rivets and takes the blue iron down, Work]
   - [Alchemy, eats the rivets away with a drop of acid, Work]
   holds: [material]
-  rooms: [Key room, "Prisoners' belongings"]
+  rooms: [Key room, Ball and chain store]
   after: The wooden stand is empty, with a few loose rivets at its foot.
 - name: Rope wheel
   concept: A big wooden wheel for twisting rope, with thick coils of new rope stacked on its frame.
@@ -128,7 +128,7 @@ curios:
   - [Doctor, "knows how to handle leeches, and picks the ring out from between them", Work]
   - [Nature, "knows that leeches flee from salt, and takes the ring out", Work]
   holds: [valuable item]
-  rooms: ["Prisoners' belongings", Standing cells]
+  rooms: [Ball and chain store, Standing cells]
   after: The leeches sit huddled together at the top of the jar, and the ring is gone.
 - name: Chicken over the coals
   concept: A fat chicken roasting on two branding irons over an iron basket of glowing coals.
@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Scratched cell, Standing cells]
   after: He stands there beaming with his spoon held high, beside a round tunnel right through the rubble.
-- name: Leaking acid barrel
-  concept: A lead barrel on a wooden stand, with green acid dripping and smoking from a crack in its side.
+- name: Slamming cell door
+  concept: A heavy iron cell door in its own frame, flying open and slamming shut by itself, so hard that stones and rust fly.
   kind: thing
   skills:
-  - [Alchemy, "stirs a paste that hardens in acid, and closes the crack", Work]
-  - [Crafting, presses a lump of soft lead into the crack, Work]
+  - [Crafting, pushes a thick wooden wedge under it, Work]
+  - [Spirit, "sends the angry prisoner's ghost to its rest and puts a wedge under the door", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Prisoners' belongings", Crossing of passages]
-  after: The crack is closed with a thick grey lump, and nothing drips or smokes any more.
+  rooms: [Ball and chain store, Arrivals hall]
+  after: The door stands open, with a thick wooden wedge under it.
 - name: Prisoner with tin bowls
   concept: A hungry prisoner sitting on a crate, banging two tin bowls together so loudly that all the guards will come.
   kind: person
@@ -182,5 +182,5 @@ curios:
   - [Roguery, "picks the big lock, and all nine bolts slide back", Work]
   - [Melee, knocks the big lock off with one heavy blow, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Crossing of passages, Rope workshop, Row of cells]
+  rooms: [Arrivals hall, Rope workshop, Row of cells]
   after: The door stands wide open, with the big lock lying on the ground.

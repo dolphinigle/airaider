@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Wall of prayer wheels, "Flag makers' hut"]
   after: The wooden stand is bare.
-- name: Cracked flag mast
-  concept: A tall wooden flag mast in a heap of stones, with a deep crack near its foot, leaning over and about to fall.
+- name: Frozen prayer flags
+  concept: A wooden frame full of prayer flags, frozen as hard as iron and beating around in the wind like knives.
   kind: thing
   skills:
-  - [Crafting, pulls it straight with ropes and nails iron bands around the crack, Work]
-  - [Smithing, props it up and hammers iron bands around the crack, Work]
+  - [Smithing, thaws them with a pan of glowing coals, Work]
+  - [Survival, thaws them with warm water from the tea kettle, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Windy flag pass, First prayer flags]
-  after: The mast stands straight, with three iron bands tight around the crack.
+  after: The flags hang down soft and wet, with water dripping from them.
 - name: Snow eagle
   concept: A great white eagle made of snow and light, spreading its wings on a rock to fly up and warn the shrine.
   kind: animal

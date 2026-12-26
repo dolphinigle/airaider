@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Ferry landing",
-   "concept": "A stone landing at a wide, silent black river, with a long black boat and a lamp on its bow.",
+   "name": "River of stone faces",
+   "concept": "A wide, silent black river with a row of huge round stepping stones across it, each carved with a sleeping face.",
    "ground": "Flat grey stone slabs",
    "cover": "outdoors",
    "holds": [
@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Waiting hall",
-   "concept": "A white pillared hall open to a black sky, with row after row of empty marble benches.",
+   "name": "Ticket hall",
+   "concept": "A white pillared hall open to a black sky, with a long row of little ticket windows, a pale lamp glowing in each.",
    "ground": "Polished white marble",
    "cover": "half covered",
    "holds": [
@@ -104,9 +104,9 @@
    ]
   },
   {
-   "name": "Gate of heaven",
-   "concept": "A white and golden gate as high as a mountain among white clouds, warm light shining through the gap between its doors.",
-   "ground": "Firm white cloud",
+   "name": "Last stairs to heaven",
+   "concept": "A long pale stair climbing from a dark hill up into the black sky, to two shining golden doors as high as mountains.",
+   "ground": "Pale smooth stone",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Ferry landing",
+    "River of stone faces",
     "Lantern road"
    ],
    "after": "He floats a little above the ground beside his empty chest, light and smiling."
@@ -197,7 +197,7 @@
     "recruit"
    ],
    "rooms": [
-    "Waiting hall",
+    "Ticket hall",
     "Hall of names"
    ],
    "after": "She sits there laughing with her arms wide open, the torn ticket at her feet."
@@ -272,7 +272,7 @@
     "goods"
    ],
    "rooms": [
-    "Ferry landing",
+    "River of stone faces",
     "Hill of left things"
    ],
    "after": "The boat is empty except for one white flower."
@@ -323,7 +323,7 @@
    ],
    "rooms": [
     "Moon pool",
-    "Waiting hall"
+    "Ticket hall"
    ],
    "after": "The fountain is dry."
   },
@@ -400,7 +400,7 @@
    ],
    "rooms": [
     "Lantern road",
-    "Waiting hall",
+    "Ticket hall",
     "White flower meadow"
    ],
    "after": "The trumpet is stuffed full of white flowers, and the angel looks surprised."
@@ -432,18 +432,18 @@
    "classic": "angry ghost"
   },
   {
-   "name": "Three-headed ghost dog",
-   "concept": "A giant see-through dog with three heads, sitting in a stone gateway and growling with all three mouths.",
-   "kind": "animal",
+   "name": "Gate of names",
+   "concept": "A closed white stone gate between two posts, covered with hundreds of carved names, with one empty line at the bottom.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "scratches all three heads in turn until it rolls over and sleeps",
+     "Lore",
+     "reads out the oldest name, which nobody has spoken for a thousand years",
      "Work"
     ],
     [
-     "Cooking",
-     "bakes three honey cakes, one for every head, and it falls asleep",
+     "Crafting",
+     "carves the name of the company into the empty line",
      "Work"
     ]
    ],
@@ -451,11 +451,11 @@
     "danger: the quest ends"
    ],
    "rooms": [
+    "Hall of names",
     "Bridge of light",
-    "Ferry landing",
-    "Hall of names"
+    "White flower meadow"
    ],
-   "after": "It lies asleep beside the open gateway, its three heads side by side."
+   "after": "The white gate stands wide open, and all the names on it glow softly."
   }
  ]
 }

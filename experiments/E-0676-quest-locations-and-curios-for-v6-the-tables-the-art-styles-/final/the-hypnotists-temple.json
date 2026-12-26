@@ -84,8 +84,8 @@
    ]
   },
   {
-   "name": "Raked sand garden",
-   "concept": "A walled garden of white sand raked into great spirals, with a few smooth black boulders.",
+   "name": "Spiral hedge garden",
+   "concept": "A walled garden where low green hedges grow in great round spirals, side by side like snail shells.",
    "ground": "A flat stone path",
    "cover": "outdoors",
    "holds": [
@@ -195,7 +195,7 @@
     "recruit"
    ],
    "rooms": [
-    "Raked sand garden",
+    "Spiral hedge garden",
     "Sleepers' hall"
    ],
    "after": "He sits in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair."
@@ -246,24 +246,24 @@
     "material"
    ],
    "rooms": [
-    "Raked sand garden",
+    "Spiral hedge garden",
     "Spiral hill path"
    ],
    "after": "Only the dull stone middle of the shell is left, without any glow."
   },
   {
-   "name": "Rack of spiral candles",
-   "concept": "A wooden frame with rows of twisted purple candles hanging from it by their wicks.",
+   "name": "Stack of spiral pyjamas",
+   "concept": "A wooden bench with a high stack of fresh pyjamas, all with purple spirals, for visitors who will soon be asleep.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "snips the wicks and ties the candles into bundles",
+     "folds them small and ties them into bundles",
      "Work"
     ],
     [
      "Nature",
-     "smells which ones are real beeswax and takes those",
+     "packs them in dried lavender, so that no moth gets in",
      "Work"
     ]
    ],
@@ -274,7 +274,7 @@
     "Pilgrims' porch",
     "Sleepers' hall"
    ],
-   "after": "The wooden frame is empty, with a few drops of purple wax on it."
+   "after": "The wooden bench is bare except for one nightcap."
   },
   {
    "name": "Crystal ball",
@@ -353,8 +353,8 @@
    "after": "The heavy brass weight sits at the very top of the rod, and it leans to one side, almost still."
   },
   {
-   "name": "Swinging blade",
-   "concept": "A wooden frame twice as high as a person, with a huge curved blade swinging in it from side to side.",
+   "name": "Razor-sharp pendulum",
+   "concept": "A wooden frame twice as high as a person, with a golden pendulum swinging in it, its round edge as sharp as a razor.",
    "kind": "thing",
    "skills": [
     [
@@ -375,7 +375,7 @@
     "Spiral corridor",
     "Little pendulum hall"
    ],
-   "after": "The blade is tied to one post of its frame with thick rope and hangs still.",
+   "after": "The pendulum is tied to one post of its frame with thick rope and hangs still.",
    "classic": "swinging blade"
   },
   {
@@ -399,7 +399,7 @@
    ],
    "rooms": [
     "Spiral hill path",
-    "Raked sand garden"
+    "Spiral hedge garden"
    ],
    "after": "It stands there with a raised head and clear brown eyes, chewing a bunch of grass."
   },

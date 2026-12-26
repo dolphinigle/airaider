@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Hall of standing chandeliers, Wrong-way portrait corridor]
   after: Only a bent curtain rod with a few rings on it is left.
-- name: Bat with a diamond crown
-  concept: A bat as tall as a person standing asleep on its feet, its wings folded around it and a small diamond crown on its head.
-  kind: animal
+- name: Necklace that falls upwards
+  concept: A black velvet bust with a diamond necklace that stands straight up in the air, pulling towards the ceiling.
+  kind: thing
   skills:
-  - [Roguery, creeps up and lifts the crown off its head, Walk]
-  - [Animal Handling, "strokes its ears until the crown slides off, and it sleeps on", Work]
+  - [Roguery, opens the clasp and catches the necklace before it flies off, Work]
+  - [Tailoring, "sews little lead weights to it, until it hangs down as it should", Work]
   holds: [valuable item]
   rooms: [Garden overhead, Upside-down chapel]
-  after: The bat sleeps on with a bare, fluffy head.
+  after: The black velvet bust is bare.
 - name: Upside-down cake
   concept: A big cherry cake standing on its head on a cake stand, its cream and candles squashed underneath.
   kind: thing

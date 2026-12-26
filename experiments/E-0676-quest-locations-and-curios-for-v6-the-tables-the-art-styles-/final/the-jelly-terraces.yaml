@@ -7,8 +7,8 @@ rooms:
   ground: Flat white stone
   cover: outdoors
   holds: [fight, curio]
-- name: Dyers' drying ground
-  concept: A windy ledge with long lines of freshly dyed cloth in every colour, and snowy peaks behind them.
+- name: Dyers' splashed hut
+  concept: A crooked wooden hut splashed with every colour from its roof to its doorstep, with long stirring poles leaning on it.
   ground: Short mountain grass
   cover: outdoors
   holds: [fight, curio]
@@ -82,15 +82,15 @@ curios:
   holds: [loot box]
   rooms: [White stone trees, White stone curtain]
   after: The white stump has a deep square hole where the box was.
-- name: Blue elf
-  concept: A handsome elf man, bright blue from head to toe after falling into a dye pool, sulking on a rock.
+- name: Elf as clothes line
+  concept: A handsome elf man standing with both arms stretched out, hung all over with wet cloths, because the dyers have run out of washing line.
   kind: person
   skills:
-  - [Leadership, tells him that a blue warrior frightens every enemy, Talk]
-  - [Negotiation, "offers him good pay, whatever his colour", Talk]
+  - [Leadership, tells him that he is a swordsman and no clothes line, Talk]
+  - [Tailoring, twists a new washing line for the dyers and takes the cloths off him, Work]
   holds: [recruit]
-  rooms: ["Dyers' drying ground", "Bathers' pavilion"]
-  after: He sits up proudly on the rock, still bright blue, grinning and showing off his muscles.
+  rooms: ["Dyers' splashed hut", "Bathers' pavilion"]
+  after: He stands there laughing and rolling his shoulders, a red cloth around his neck, and the other cloths lie in a pile beside him.
 - name: Fake medicine seller
   concept: A loud man in a top hat and a long scarf, sitting on a trunk and filling coloured jelly into medicine bottles.
   kind: person
@@ -101,15 +101,15 @@ curios:
   rooms: [Foot of the terraces, "Bathers' pavilion"]
   after: He sits on his trunk with a red face, his hands roped together and his own scarf tied over his mouth.
   classic: snake-oil seller
-- name: Bowl of stone pearls
-  concept: A white stone stump with a hollow top like a bowl, full of round, shimmering stone pearls as big as plums.
+- name: Stone lace towel
+  concept: A bather's lace towel on a wooden stand, turned by the dripping water into fine, shining white stone.
   kind: thing
   skills:
-  - [Mining, taps them loose one by one with a small hammer, Work]
-  - [Lore, knows the true stone pearls by their shimmer and takes only those, Work]
+  - [Mining, taps the stone lace off in pieces with a small hammer, Work]
+  - [Lore, "knows where such stone breaks, and takes it off in big pieces", Work]
   holds: [material]
   rooms: [Blue jelly cavern, Cave behind pink jelly]
-  after: The stone bowl is empty except for two dull grey pebbles.
+  after: The wooden stand is bare, with a little white dust on it.
 - name: Rack of dye pots
   concept: A wooden rack with rows of open clay pots, each full of another bright dye, and splashes of colour all over it.
   kind: thing
@@ -117,18 +117,18 @@ curios:
   - [Tailoring, tests each dye on a scrap of cloth and ties the pots shut, Work]
   - [Artistry, sorts the colours as painters do and ties the pots shut, Work]
   holds: [goods]
-  rooms: ["Dyers' drying ground", Striped gorge]
+  rooms: ["Dyers' splashed hut", Striped gorge]
   after: The rack is empty, with only coloured rings where the pots stood.
   classic: dyes
-- name: Jelly woman with comb
-  concept: A beautiful woman of clear violet jelly in a white silk dress, combing her dripping hair with a golden comb.
+- name: Jelly woman with a ring
+  concept: A beautiful woman of clear violet jelly, looking crossly at a diamond ring that has sunk deep into her soft finger.
   kind: person
   skills:
-  - [Tailoring, "braids her hair with silk ribbons, so that she needs no comb", Work]
-  - [Artistry, "puts her hair up with ribbons, as if for a ball", Work]
+  - [Tailoring, winds a silk thread around her finger and draws the ring off, Work]
+  - [Cooking, "cools her hand with ice until it sets, and slips the ring off", Work]
   holds: [valuable item]
   rooms: [Cave behind pink jelly, Steaming yellow spring]
-  after: She touches her fine new hair full of ribbons and smiles, and the comb is gone.
+  after: She wiggles her free fingers and smiles, and the ring is gone.
 - name: Kettle of healing jelly
   concept: A wide iron kettle of warm, softly glowing blue jelly over coals, with a wooden spoon and clean bandages beside it.
   kind: thing
@@ -182,5 +182,5 @@ curios:
   - [Crafting, takes the frames apart and stacks them on both sides, Work]
   - [Magic, pulls the tangle apart with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: ["Dyers' drying ground", Striped gorge, White stone curtain]
+  rooms: ["Dyers' splashed hut", Striped gorge, White stone curtain]
   after: The frames and the wet cloth lie in two heaps, with a clear path between them.

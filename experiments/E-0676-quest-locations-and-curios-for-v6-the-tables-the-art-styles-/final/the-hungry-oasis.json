@@ -35,7 +35,7 @@
   },
   {
    "name": "Sticky dew field",
-   "concept": "A wide field of red stalks with sticky drops that sparkle in the sun like glass beads.",
+   "concept": "A wide field of red stalks with sticky drops on them, as big and clear as glass beads.",
    "ground": "Cracked dry clay",
    "cover": "outdoors",
    "holds": [
@@ -95,7 +95,7 @@
   },
   {
    "name": "Blue oasis pool",
-   "concept": "A clear blue pool with palms and bright flowers around it, much too pretty to be safe.",
+   "concept": "A clear blue pool with palms around it, every coconut on them grinning with small, sharp teeth.",
    "ground": "Fine white sand",
    "cover": "outdoors",
    "holds": [
@@ -329,18 +329,18 @@
    "classic": "healing potions"
   },
   {
-   "name": "Tub of plant food",
-   "concept": "A wooden tub full of raw meat and big bones, with a long feeding fork stuck in it.",
+   "name": "Giant watering can",
+   "concept": "A copper watering can as high as a person, with a very long spout, from which the keepers water the plants.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "peppers it hotly and feeds it to the plants ahead, which burn their mouths",
+     "stirs a whole sack of salt into the water, and the plants ahead go limp",
      "Work"
     ],
     [
-     "Survival",
-     "lays it out as bait, so that the plants ahead look the wrong way",
+     "Alchemy",
+     "mixes a weed killer into the water, and the plants ahead go limp",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Plant keepers' huts",
     "Blue oasis pool"
    ],
-   "after": "The tub is empty, with only the long fork standing in it."
+   "after": "The can lies on its side, empty, with a last drop at its spout."
   },
   {
    "name": "Spitting cobra plant",

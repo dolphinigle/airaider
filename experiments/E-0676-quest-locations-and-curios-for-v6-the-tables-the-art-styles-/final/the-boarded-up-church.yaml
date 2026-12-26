@@ -28,8 +28,8 @@ rooms:
   ground: Blue and white tiles
   cover: indoors
   holds: [fight, curio]
-- name: "Priests' dressing room"
-  concept: "A narrow panelled room with tall open cupboards of white and golden robes, and one barred window."
+- name: "Survivors' weapon room"
+  concept: "A narrow panelled room full of weapons made from church things: sharpened candlesticks, shields cut from doors and clubs from chair legs."
   ground: Creaking oak boards
   cover: indoors
   holds: [fight, curio]
@@ -128,7 +128,7 @@ curios:
   - [Lore, "gives the right old answers, is allowed to carry the staff and hands him a broom", Talk]
   - [Roguery, swaps the staff for a broom while he blesses with closed eyes, Work]
   holds: [valuable item]
-  rooms: [Church of piled benches, "Priests' dressing room"]
+  rooms: [Church of piled benches, Blocked crypt stairs]
   after: He goes on blessing everyone with a broom in his hand.
 - name: Soup in the font
   concept: "A stone church font full of steaming vegetable soup, with a ladle in it and wooden bowls around its foot."
@@ -156,7 +156,7 @@ curios:
   - [Crafting, lets the bench down slowly on its ropes, Work]
   - [Ranged, shoots the ropes through before anyone comes near it, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Barricaded church porch, Blocked crypt stairs]
+  rooms: [Barricaded church porch, Blocked crypt stairs, "Survivors' weapon room"]
   after: "The bench lies on the ground under its frame, and the ropes hang loose."
 - name: Zombie organist
   concept: "A zombie in a black tailcoat at a small pipe organ, both hands raised to play something very loud."
@@ -165,7 +165,7 @@ curios:
   - [Artistry, gives him a sheet of music that has nothing but pauses, Work]
   - [Tailoring, "stuffs all the pipes with wool, and he enjoys the silence", Work]
   holds: ["danger: next fight harder"]
-  rooms: [Church of piled benches, Coloured light chapel, "Priests' dressing room"]
+  rooms: [Church of piled benches, Coloured light chapel]
   after: "He sits at the organ with closed eyes and his hands in his lap, listening to the silence."
 - name: Zombie crusader
   concept: "A zombie knight in rusty armour with a long sword, sitting up in his open stone coffin."
@@ -184,5 +184,5 @@ curios:
   - [Athletics, tears the planks off with both hands, Work]
   - [Melee, smashes the planks with a hammer, Attack]
   holds: ["danger: the quest ends"]
-  rooms: ["Priests' dressing room", Bell tower foot, Church roof walk]
+  rooms: ["Survivors' weapon room", Bell tower foot, Church roof walk]
   after: "The door stands wide open, with the broken planks on the ground."

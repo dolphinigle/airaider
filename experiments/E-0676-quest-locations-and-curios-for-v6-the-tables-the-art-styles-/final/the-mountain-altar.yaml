@@ -2,8 +2,8 @@ location: The mountain altar
 enemy: Cultists
 land: Mountains
 rooms:
-- name: Cliff path
-  concept: A broad path cut into a steep cliff, with red flags on poles along its edge and a deep valley beyond.
+- name: Red footprint road
+  concept: A steep bare mountainside with two lines of giant red footprints painted on the rock, leading up towards the peak.
   ground: Flat hewn rock
   cover: outdoors
   holds: [fight, curio]
@@ -23,7 +23,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Endless stairs
-  concept: A steep straight staircase cut up through the rock, with a candle at both ends of every step.
+  concept: A steep straight staircase going up through the rock like a chimney, with one tiny square of light at its top.
   ground: A flat stone landing
   cover: indoors
   holds: [fight, curio]
@@ -37,9 +37,9 @@ rooms:
   ground: Damp flat rock
   cover: indoors
   holds: [fight, curio]
-- name: Unfinished giant
-  concept: A high cave with a giant stone god, only half carved out of the rock, with ladders and ropes around him.
-  ground: Rock under stone dust
+- name: Horn cave
+  concept: A high round cave with a ring of giant ram's horns for blowing, each as long as a boat and resting on a wooden stand.
+  ground: Smooth grey rock
   cover: indoors
   holds: [fight, curio]
 - name: Rock windows
@@ -47,8 +47,8 @@ rooms:
   ground: Smooth pale stone
   cover: half covered
   holds: [fight, curio]
-- name: Rope bridge gorge
-  concept: A deep gorge between two bare peaks, with a long rope bridge crossing it further back.
+- name: Slope of broken gods
+  concept: A snowy slope with the heads, hands and feet of older stone gods, all thrown down from the peak.
   ground: A broad snowy ledge
   cover: outdoors
   holds: [fight, curio]
@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Gold on a pillar
-  concept: A stone pillar twice as high as a person, with a bowl full of gold coins on its top.
+- name: Candle on a golden dish
+  concept: A fat burning red candle, as high as a person's chest, standing on a wide, heavy dish of solid gold.
   kind: thing
   skills:
-  - [Athletics, climbs up and empties the bowl, Work]
-  - [Ranged, shoots at the bowl until it tips over and the coins rain down, Attack]
+  - [Athletics, lifts the candle down onto a flat stone and takes the dish, Work]
+  - [Smithing, "warms the dish until the wax lets go, and pulls it out", Work]
   holds: [gold]
-  rooms: [Candle hall, Rope bridge gorge]
-  after: The bowl on top of the pillar is tipped over and empty.
+  rooms: [Rock windows, Slope of broken gods]
+  after: The red candle burns on a flat stone, and the golden dish is gone.
 - name: Eagle on a box
   concept: A big brown eagle sitting on a nest of branches, with a small iron box under it like an egg.
   kind: animal
@@ -79,7 +79,7 @@ curios:
   - [Animal Handling, lifts it up gently and takes the box out, Work]
   - [Nature, "calls like another eagle, so that it stands up and looks around", Work]
   holds: [loot box]
-  rooms: [Cliff path, Rock windows]
+  rooms: [Red footprint road, Rock windows]
   after: It sits on its nest with a puzzled look, and the box is gone.
 - name: Woman on an altar
   concept: A big orc woman tied with ropes to a small stone altar, looking bored, her feet hanging over its end.
@@ -88,7 +88,7 @@ curios:
   - [Survival, cuts the ropes with a hunting knife, Work]
   - [Melee, cuts the ropes with one clean blow, Attack]
   holds: [recruit]
-  rooms: [Candle hall, Unfinished giant]
+  rooms: [Candle hall, Horn cave]
   after: She sits on the altar and stretches her strong arms with a grin, the cut ropes around her.
   classic: person tied to an altar
 - name: Cult champion
@@ -99,43 +99,43 @@ curios:
   - [Negotiation, "bets that he cannot break iron shackles, and he puts them on to try", Talk]
   holds: [captive]
   rooms: [Mountain gate, Sleeping niches]
-  after: He sits on the ground and sulks, his wrists in iron shackles and a heavy iron ball chained to his ankle.
-- name: Red crystals
-  concept: "A grey rock as high as a person's chest, with long red crystals growing out of it."
+  after: He sits on the ground and sulks, his arms around his own knees and his wrists shackled together in front of them.
+- name: Heap of red snow
+  concept: A waist-high heap of snow as red as wine, with burning candles stuck in it, and it does not melt.
   kind: thing
   skills:
-  - [Mining, breaks the crystals off with a pickaxe, Work]
-  - [Smithing, taps the crystals off whole with a small hammer, Work]
+  - [Mining, cuts the snow out in blocks with a flat pickaxe, Work]
+  - [Alchemy, "packs the snow into jars with salt, so that it stays cold", Work]
   holds: [material]
-  rooms: [Meltwater cave, Unfinished giant]
-  after: Only the grey rock is left, with flat pale marks where the crystals were.
-- name: Supply sledge
-  concept: A wooden sledge loaded high with flour sacks, cheeses and smoked hams.
+  rooms: [Meltwater cave, Horn cave]
+  after: Only a few candles stand on the ground in a small red puddle.
+- name: Rack of knee pads
+  concept: A wooden rack with rows of thick leather knee pads, for pilgrims who climb the endless stairs on their knees.
   kind: thing
   skills:
-  - [Crafting, "builds carrying frames, so that everyone can take a load", Work]
-  - [Cooking, picks out the best of the food and packs it, Work]
+  - [Crafting, mends the broken buckles and ties them together in pairs, Work]
+  - [Tailoring, stuffs them with fresh wool and ties them together in pairs, Work]
   holds: [goods]
   rooms: [Mountain gate, "Pilgrims' shelter"]
-  after: The sledge stands there empty.
-- name: Silver wind harp
-  concept: A silver harp on an iron stand, its strings playing by themselves in the wind.
+  after: The rack is bare except for one pad with a hole in it.
+- name: Goat with golden horns
+  concept: A life-size stone mountain goat with horns of real gold, worn shiny by the pilgrims' hands.
   kind: thing
   skills:
-  - [Artistry, "loosens the strings one by one, so that none of them breaks on the way", Work]
-  - [Crafting, unscrews it from its stand, Work]
+  - [Artistry, carves it two new horns of wood and swaps them, Work]
+  - [Crafting, unscrews the horns and puts two bent branches in their place, Work]
   holds: [valuable item]
-  rooms: [Rope bridge gorge, Rock windows, Cliff path]
-  after: The iron stand is empty.
-- name: Jar of foot ointment
-  concept: A big clay jar of thick green ointment with a wooden spoon in it, beside a heap of worn-out boots.
+  rooms: [Slope of broken gods, Rock windows, Red footprint road]
+  after: The stone goat wears two crooked wooden horns.
+- name: Basket of warm socks
+  concept: A big basket full of thick woollen socks, each with a hot stone steaming in its toe.
   kind: thing
   skills:
-  - [Doctor, "rubs it on everyone's wounds and sore feet", "Work, then all Rest"]
-  - [Alchemy, warms it and stirs in healing oil for everyone, "Work, then all Rest"]
+  - [Doctor, "lays them on everyone's sore backs and binds their wounds", "Work, then all Rest"]
+  - [Alchemy, "drips healing oil on the hot stones, and everyone breathes the steam", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Pilgrims' shelter", Sleeping niches]
-  after: The jar is scraped clean, with the spoon lying across its top.
+  rooms: ["Pilgrims' shelter", Sleeping niches, Meltwater cave]
+  after: Nothing steams any more, and the socks hang limp over the edge of the basket.
 - name: Signal flag stand
   concept: A tall wooden stand full of red flags and one white one, with which the guards talk from peak to peak.
   kind: thing
@@ -143,17 +143,17 @@ curios:
   - [Lore, knows the flag signals and tells the guards to go home, Work]
   - [Ranged, "shoots down all the red flags, and the guards believe that the fight is over", Attack]
   holds: [next fight easier]
-  rooms: [Rock windows, Cliff path]
+  rooms: [Rock windows, Red footprint road]
   after: A single white flag flies from the stand, and the others lie on the ground.
-- name: Swarm of bats
-  concept: Hundreds of black bats with red eyes, covering a horned stone statue from top to bottom.
+- name: Four sacred rams
+  concept: Four black rams with red-painted horns side by side, their heads lowered to charge at everybody together.
   kind: animal
   skills:
-  - [Animal Handling, lures them away with a jar of moths, Work]
-  - [Nature, drives them out with the smoke of burning herbs, Work]
+  - [Animal Handling, "rattles a bucket of salt, as every shepherd does", Work]
+  - [Nature, holds out a big bundle of sweet mountain herbs, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Endless stairs, Candle hall]
-  after: The horned statue stands there bare, without a single bat.
+  after: The four rams stand with their heads up, chewing peacefully.
 - name: Alarm gong
   concept: A bronze gong as tall as a person in a wooden frame, its heavy hammer swinging on a rope in the wind.
   kind: thing
@@ -161,24 +161,24 @@ curios:
   - [Tailoring, sews the hammer into a thick padded cover, Work]
   - [Survival, wraps the hammer in fur and ties it up, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Cliff path, Mountain gate, Rope bridge gorge]
+  rooms: [Red footprint road, Mountain gate, Slope of broken gods]
   after: The hammer hangs still, wrapped into a thick soft bundle.
   classic: alarm gong
-- name: Fire demon
-  concept: A small horned demon made of flames, sitting in an iron fire bowl and stretching out its claws.
+- name: Sleepwalking cultist
+  concept: An elf woman in a red nightgown, walking in her sleep and swinging a heavy iron candlestick at everything in her way.
   kind: person
   skills:
-  - [Magic, freezes it with an ice spell, Attack]
-  - [Spirit, sends it back to where it came from, Attack]
+  - [Roguery, takes the candlestick softly out of her hand and helps her sit down, Walk]
+  - [Spirit, blesses her with a peaceful dream, Talk]
   holds: ["danger: one injury"]
-  rooms: [Sleeping niches, Unfinished giant, Candle hall]
-  after: The fire bowl holds only cold black coals and a thin thread of smoke.
-- name: Rockfall
-  concept: A high heap of fallen rocks with broken beams sticking out of it, blocking the way.
+  rooms: [Sleeping niches, Candle hall, Endless stairs]
+  after: She sits on the ground fast asleep, smiling, with the candlestick beside her.
+- name: Wall of candle wax
+  concept: Thousands of melted candles that have run together into one thick white wall of wax between two iron candle stands.
   kind: thing
   skills:
-  - [Mining, digs a way through with a pickaxe, Work]
-  - [Athletics, rolls the rocks in the middle aside, Work]
+  - [Mining, breaks a way through the wax with a pickaxe, Work]
+  - [Magic, melts a way through with a stream of fire, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Endless stairs, Meltwater cave, "Pilgrims' shelter"]
-  after: A clear path leads through the middle of the heap.
+  rooms: [Endless stairs, Candle hall, Sleeping niches]
+  after: There is a big hole in the middle of the wax, high enough to walk through.

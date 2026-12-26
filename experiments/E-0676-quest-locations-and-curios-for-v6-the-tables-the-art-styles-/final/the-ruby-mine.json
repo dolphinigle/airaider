@@ -14,8 +14,8 @@
    ]
   },
   {
-   "name": "Rim of the pit",
-   "concept": "The edge of an enormous stepped pit in the desert, with ladders leading down from terrace to terrace into the haze.",
+   "name": "Edge of the ruby pit",
+   "concept": "The edge of an enormous stepped pit in the desert, with ladders leading down from terrace to terrace, deeper and deeper.",
    "ground": "Bare red rock",
    "cover": "outdoors",
    "holds": [
@@ -97,7 +97,7 @@
   },
   {
    "name": "Old pillar cave",
-   "concept": "A low, wide cave with thick crooked pillars of rock left standing, and a single beam of sun falling through a hole.",
+   "concept": "A low, wide cave with thick crooked pillars of rock left standing, a ring of iron lamps around each.",
    "ground": "Fine red dust",
    "cover": "indoors",
    "holds": [
@@ -198,25 +198,25 @@
     "gold"
    ],
    "rooms": [
-    "Rim of the pit",
+    "Edge of the ruby pit",
     "Gem sorting tent"
    ],
    "after": "He gazes lovingly at a lump of red bottle glass through his eyeglass, and his stacks of coins are gone."
   },
   {
-   "name": "Jackal with a box",
-   "concept": "A thin yellow jackal lying in front of its hole in a heap of sand, a small iron box held in its mouth.",
+   "name": "Ostrich with a box",
+   "concept": "An ostrich with its head stuck in a heap of sand, quite sure that nobody can see the small box between its feet.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "plays with it until it would rather have a stick",
+     "strokes its back so that it keeps still, and takes the box",
      "Work"
     ],
     [
      "Ranged",
-     "throws a stick right past its nose, and it drops the box to catch it",
-     "Work"
+     "pulls the box out with an arrow on a string",
+     "Attack"
     ]
    ],
    "holds": [
@@ -224,9 +224,9 @@
    ],
    "rooms": [
     "Red dune road",
-    "Rim of the pit"
+    "Edge of the ruby pit"
    ],
-   "after": "The jackal lies there chewing on a big stick, and the box is gone."
+   "after": "The ostrich still has its head in the sand, and the box is gone."
   },
   {
    "name": "Vein of red iron",
@@ -351,24 +351,24 @@
     "next fight easier"
    ],
    "rooms": [
-    "Rim of the pit",
+    "Edge of the ruby pit",
     "Walkway wall"
    ],
    "after": "The mirror is tilted low, and a blinding beam of light shoots out of it across the ground."
   },
   {
-   "name": "Swelling cactus",
-   "concept": "A round cactus as high as a person, swollen tight and creaking, all its long spines sticking straight out.",
+   "name": "Burst sack of dust",
+   "concept": "A sack of ruby dust as high as a person, torn along its side, with clouds of sharp red dust blowing out.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "sews a thick canvas coat around it before it bursts",
+     "sews up the tear with big stitches",
      "Work"
     ],
     [
-     "Nature",
-     "knows that it calms down in the shade, and wraps it in canvas",
+     "Survival",
+     "closes the tear with long thorns and string",
      "Work"
     ]
    ],
@@ -379,7 +379,7 @@
     "Red dune road",
     "Red awning terrace"
    ],
-   "after": "The cactus is wrapped in thick canvas, with only its top looking out and a few spines stuck in the cloth."
+   "after": "The tear is closed from top to bottom, and no more dust comes out."
   },
   {
    "name": "Meerkats on watch",
@@ -401,7 +401,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Rim of the pit",
+    "Edge of the ruby pit",
     "Ruby washing troughs"
    ],
    "after": "The five meerkats lie on the stone in a row, bellies up, dozing in the warmth."

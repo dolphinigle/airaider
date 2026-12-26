@@ -119,16 +119,15 @@ curios:
   holds: [goods]
   rooms: ["Grass cutters' camp", Fallen pagoda]
   after: The sledge is empty except for some loose straw.
-- name: Singing sword
-  concept: A silver sword stuck in a mossy stone, its blade trembling as it sings a sad old song.
+- name: Nodding golden monk
+  concept: A small golden monk on a stone block, nodding day and night, so that everyone who looks at him has to nod as well.
   kind: thing
   skills:
-  - [Artistry, "sings the second voice, and the sword slides out by itself", Work]
-  - [Spirit, "comforts the soul in the sword, and it lets itself be drawn", Work]
+  - [Artistry, "hums a tune with the wrong beat, until the little head stands still", Work]
+  - [Spirit, breaks the spell with a prayer and lifts him down, Work]
   holds: [valuable item]
   rooms: [Hollow pagoda, Iron pagoda]
-  after: The mossy stone stands there in silence, with only a narrow slit in its top.
-  classic: singing sword
+  after: The stone block is empty.
 - name: Wild peach tree
   concept: A small crooked tree growing out of a heap of old bricks, full of fat pink peaches.
   kind: thing

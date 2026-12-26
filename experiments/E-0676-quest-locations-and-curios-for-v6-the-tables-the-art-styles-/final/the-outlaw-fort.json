@@ -74,8 +74,8 @@
    ]
   },
   {
-   "name": "Outlaws' bunk hall",
-   "concept": "A long stone hall with crooked bunks stacked four high, patched blankets, playing cards and boots everywhere along the walls.",
+   "name": "Hall of stolen beds",
+   "concept": "A long stone hall with a row of stolen beds, no two alike, from a golden four-poster to a bathtub full of pillows.",
    "ground": "Bare worn boards",
    "cover": "indoors",
    "holds": [
@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Clay savings pig",
-   "concept": "A fat pink clay pig, as big as a real one, with a slot in its back and gold coins sticking out of it.",
+   "name": "Boss's share of gold",
+   "concept": "A round table with ten single gold coins for the outlaws, and a huge heap of gold for the boss under an iron cage.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "smashes it with one blow",
+     "smashes the cage open with one blow",
      "Attack"
     ],
     [
      "Mining",
-     "cracks it open with a small pickaxe",
+     "levers the cage off the table with a pickaxe",
      "Work"
     ]
    ],
@@ -145,10 +145,10 @@
     "gold"
    ],
    "rooms": [
-    "Outlaws' bunk hall",
+    "Hall of stolen beds",
     "Fort kitchen"
    ],
-   "after": "Only the four feet and a heap of pink pieces are left."
+   "after": "The iron cage lies bent beside the table, and the table is bare."
   },
   {
    "name": "Box in a vice",
@@ -278,29 +278,29 @@
    "classic": "overturned wagon"
   },
   {
-   "name": "Outlaw at chess",
-   "concept": "An old outlaw with a long grey beard, sitting at a small table with a chess set of real gold and silver.",
+   "name": "Outlaw with a golden lute",
+   "concept": "An old outlaw with a long grey beard, plucking a golden lute so badly that he has stuffed wool into his own ears.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "beats him with a famous old opening",
+     "Artistry",
+     "plays it once as it should sound, and he gives it away in tears",
      "Work"
     ],
     [
-     "Roguery",
-     "moves two pieces whenever he blinks",
-     "Work"
+     "Negotiation",
+     "persuades him that two wooden spoons would suit him far better",
+     "Talk"
     ]
    ],
    "holds": [
     "valuable item"
    ],
    "rooms": [
-    "Outlaws' bunk hall",
+    "Hall of stolen beds",
     "Log wall top"
    ],
-   "after": "He sits at the empty table with both hands in his hair and stares at the place where the board was."
+   "after": "He beats time with two wooden spoons and grins, and the lute is gone."
   },
   {
    "name": "Bread oven",
@@ -429,19 +429,19 @@
    "after": "It stands calmly at its post with a soft cloth over its eyes."
   },
   {
-   "name": "Barred log gate",
-   "concept": "A double gate of whole logs between two thick posts, closed with a beam as heavy as a tree.",
+   "name": "Stolen town gate",
+   "concept": "A fine white town gate with a golden lion on it, stolen and set up between two rough logs, its big lock shut.",
    "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "lifts the beam out with one mighty heave",
+     "Roguery",
+     "picks the big lock with a bent nail",
      "Work"
     ],
     [
-     "Magic",
-     "makes the beam float out of its hooks",
-     "Attack"
+     "Smithing",
+     "files a key for the big lock out of an old iron spoon",
+     "Work"
     ]
    ],
    "holds": [
@@ -452,7 +452,7 @@
     "Patched gatehouse",
     "Old dungeon"
    ],
-   "after": "Both halves of the gate stand wide open, and the beam lies on the ground."
+   "after": "Both wings of the white gate stand wide open between the two rough logs."
   }
  ]
 }

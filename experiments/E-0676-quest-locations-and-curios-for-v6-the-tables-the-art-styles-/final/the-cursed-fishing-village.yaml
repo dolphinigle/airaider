@@ -34,12 +34,12 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Fishermen's tavern
-  concept: A low dark tavern with ship's lanterns, round tables and the skull of a huge fish over the bar.
+  concept: A low dark tavern where all the chairs stand in rows, facing one big round window with the black sea behind it.
   ground: Sandy floorboards
   cover: indoors
   holds: [fight, curio]
-- name: Drowned street
-  concept: A village street under sea water up to the door handles, with boats tied to the balconies.
+- name: Street into the sea
+  concept: A village street that runs straight down into black water, only the roofs and chimneys of its last houses looking out.
   ground: A raised plank walkway
   cover: outdoors
   holds: [fight, curio]
@@ -120,15 +120,15 @@ curios:
   holds: [goods]
   rooms: [Fish market, "Fishermen's tavern"]
   after: The rack is empty except for one last eel head.
-- name: Snapping oyster
-  concept: A giant oyster as high as a person's chest, snapping its shell open and shut over a big black pearl.
+- name: Fish priest's golden hat
+  concept: A tall golden hat in the shape of a gaping fish, still dripping, on a wooden stand like a head.
   kind: thing
   skills:
-  - [Athletics, holds the shell open with both arms and grabs the pearl, Work]
-  - [Mining, jams an iron bar into the shell and takes the pearl out, Work]
+  - [Roguery, "puts a real cod's head in its place, so that nobody notices", Work]
+  - [Athletics, pulls the heavy hat off the stand with both arms, Work]
   holds: [valuable item]
-  rooms: [Slimy piers, Drowned street]
-  after: The oyster stands wide open, and there is no pearl in it.
+  rooms: [Slimy piers, Street into the sea]
+  after: The wooden stand is bare except for a few fish scales.
 - name: Stove with dry jumpers
   concept: A small warm iron stove, with a wooden rack of thick dry woollen jumpers and socks around it.
   kind: thing
@@ -163,7 +163,7 @@ curios:
   - [Intimidation, roars at him until he drops the shell, Angry]
   - [Magic, makes the shell so heavy with a spell that he drops it, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Drowned street, "Fish god's church", Net-hung lane]
+  rooms: [Street into the sea, Fish god's church, Net-hung lane]
   after: He sits there with empty hands and looks down at the shell, which lies on the ground.
 - name: Thing in the water barrel
   concept: A water barrel with its lid pushed up a little, six yellow eyes and a hooked tentacle looking out from under it.
@@ -182,5 +182,5 @@ curios:
   - [Tailoring, finds the main threads and unravels the nets, Work]
   - [Melee, cuts a way through, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Fish arch road, Drowned street]
+  rooms: [Fish arch road, Street into the sea]
   after: There is a wide gap in the middle, and the rest of the nets hangs in rags from the two posts.

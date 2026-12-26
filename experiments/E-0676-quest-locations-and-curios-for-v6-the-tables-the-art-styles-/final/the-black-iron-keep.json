@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Imp paymaster",
-   "concept": "An imp with thick glasses at a small iron desk, stacking up gold coins for the soldiers' pay.",
+   "name": "Demon hiring soldiers",
+   "concept": "A fat demon sergeant with a big drum for a table, offering a heap of gold to anybody who joins the army.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "demands ten months of unpaid wages",
+     "haggles until he pays for a whole company in advance",
      "Talk"
     ],
     [
      "Leadership",
-     "collects the pay for the soldiers, like a real officer",
+     "promises him a hundred soldiers and takes their pay along",
      "Talk"
     ]
    ],
@@ -148,7 +148,7 @@
     "Demon barracks",
     "Officers' dining room"
    ],
-   "after": "The imp sits at the bare desk and scratches its head over a long list."
+   "after": "He sits at the bare drum and waits for his hundred soldiers."
   },
   {
    "name": "Spiked iron cupboard",
@@ -380,18 +380,18 @@
    "after": "All twelve crossbows are empty, and the thin wire hangs down in two pieces."
   },
   {
-   "name": "Great war drum",
-   "concept": "A war drum as high as a person in an iron stand, its two bone sticks beating by themselves to wake the fortress.",
+   "name": "Pot of rage stew",
+   "concept": "A big black pot of bubbling red stew with horns sticking out, which makes the demons twice as wild.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "strikes a hole in the skin",
-     "Attack"
+     "Cooking",
+     "stirs in honey and camomile until it is as mild as milk",
+     "Work"
     ],
     [
-     "Athletics",
-     "jumps right through the skin",
+     "Nature",
+     "throws in a handful of herbs that make everyone sleepy and kind",
      "Work"
     ]
    ],
@@ -403,21 +403,21 @@
     "Officers' dining room",
     "Cage yard"
    ],
-   "after": "The drum has a big ragged hole in its skin, and the bone sticks lie still."
+   "after": "The stew in the pot is pale green and still, with a few little flowers on top."
   },
   {
-   "name": "Armoured war boar",
-   "concept": "A black boar as big as a cart, in spiked iron armour, scraping the ground with its hoof.",
+   "name": "Spiked war snail",
+   "concept": "A grey snail as big as a cart with long iron spikes all over its shell, charging at the squad very, very slowly.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "scratches it behind the ears until it lies down",
+     "tickles its feelers until it pulls them in",
      "Work"
     ],
     [
      "Cooking",
-     "cooks it a whole bucket of turnip mash",
+     "boils it a bucket of soft cabbage, and it goes to sleep after its meal",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "War beast stables",
     "Moat of spikes"
    ],
-   "after": "It lies on its side in its armour and snores happily."
+   "after": "It has drawn back into its spiked shell, and a deep snoring comes out."
   },
   {
    "name": "Chained gate",

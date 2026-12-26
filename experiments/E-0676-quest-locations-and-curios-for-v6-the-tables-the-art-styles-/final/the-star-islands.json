@@ -14,8 +14,8 @@
    ]
   },
   {
-   "name": "Island chain",
-   "concept": "A row of small floating islands behind a rock edge, tied together by iron chains with links as big as houses.",
+   "name": "Tentacle-bound islands",
+   "concept": "A row of small floating islands behind a rock edge, held together by one giant stone tentacle that winds through them all.",
    "ground": "A flat rock edge",
    "cover": "outdoors",
    "holds": [
@@ -56,9 +56,9 @@
    ]
   },
   {
-   "name": "Moon ground",
-   "concept": "A plain of pale grey dust and round craters, with a giant planet with rings hanging low behind it.",
-   "ground": "Fine grey dust",
+   "name": "Ring of ice",
+   "concept": "A wide road of blue ice blocks, curving away among the stars around a giant striped planet.",
+   "ground": "Flat dusty blue ice",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -148,7 +148,7 @@
    ],
    "rooms": [
     "Field of stars",
-    "Island chain"
+    "Tentacle-bound islands"
    ],
    "after": "The stone stands there alone, with nothing floating around it."
   },
@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Moon ground",
+    "Ring of ice",
     "Landing rock"
    ],
    "after": "There is a deep hole in the ice, and the box is gone."
@@ -184,7 +184,7 @@
    "skills": [
     [
      "Lore",
-     "tells her gently that her war was over three hundred years ago",
+     "knows her old king's last order from the books: go home",
      "Talk"
     ],
     [
@@ -229,7 +229,7 @@
    ],
    "rooms": [
     "Bones of a star whale",
-    "Island chain"
+    "Tentacle-bound islands"
    ],
    "after": "She sits rolled up in her own cloak with a rope around it, her roped hands and her cross face looking out."
   },
@@ -253,7 +253,7 @@
     "material"
    ],
    "rooms": [
-    "Moon ground",
+    "Ring of ice",
     "Field of stars"
    ],
    "after": "Only a low heap of dull grey dust is left."
@@ -309,18 +309,18 @@
    "after": "The door of the cage stands open, and it is dark and empty."
   },
   {
-   "name": "Bowl of moon water",
-   "concept": "A wide stone bowl on a short pillar, full of silver water that shines like the moon.",
+   "name": "Sleepy little moon",
+   "concept": "A moon no bigger than a haystack, sitting on the ground with a sleepy face, as warm and soft as a pillow.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "washes everyone's wounds with it, and they close",
+     "lets everyone lean against it and binds their wounds",
      "Work, then all Rest"
     ],
     [
      "Spirit",
-     "blesses the water and lets everyone drink",
+     "asks it for its blessing, and its light closes everyone's wounds",
      "Work, then all Rest"
     ]
    ],
@@ -331,7 +331,7 @@
     "Blue crystal island",
     "Waterfall to the stars"
    ],
-   "after": "The stone bowl is dry and grey, and nothing shines."
+   "after": "The little moon has closed its eyes and glows only faintly."
   },
   {
    "name": "Star fire forge",
@@ -404,24 +404,24 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Moon ground",
+    "Ring of ice",
     "Bones of a star whale"
    ],
    "after": "It lies there quietly with its chin on its paws and its tongue hanging out."
   },
   {
-   "name": "Door with a claw",
-   "concept": "A red door standing in its own frame, half open, with a giant green claw reaching through it.",
+   "name": "Little black hole",
+   "concept": "A round black hole as big as a shield, floating above a stone pillar, a boot and a lantern circling around it.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "hits the claw until it pulls back, and bolts the door",
-     "Attack"
+     "Athletics",
+     "heaves a round stone into it, and it is stopped up",
+     "Work"
     ],
     [
-     "Athletics",
-     "pushes against the door until the claw is gone, and bolts it",
+     "Mining",
+     "rolls a round stone up with an iron bar, and it is stopped up",
      "Work"
     ]
    ],
@@ -432,7 +432,7 @@
     "Floating doors",
     "Piece of a castle"
    ],
-   "after": "The red door is shut, with a thick iron bolt across it."
+   "after": "A round grey stone sits tight in the hole, and the boot and the lantern lie at the foot of the pillar."
   },
   {
    "name": "Broken portal stone",
@@ -455,7 +455,7 @@
    ],
    "rooms": [
     "Landing rock",
-    "Island chain",
+    "Tentacle-bound islands",
     "Blue crystal island"
    ],
    "after": "The stone ring is whole again, and full of bright blue light.",

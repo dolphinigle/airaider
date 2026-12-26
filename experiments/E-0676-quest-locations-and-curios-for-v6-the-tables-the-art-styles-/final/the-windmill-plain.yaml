@@ -22,10 +22,10 @@ rooms:
   ground: Bare hard earth
   cover: outdoors
   holds: [fight, curio]
-- name: Threshing floor
-  concept: A wide round threshing floor of flat stones in the open field, with golden hills of straw around it.
+- name: Threshing barn
+  concept: An open barn as high as a church, with golden sheaves piled up to its roof and a long rack of threshing flails.
   ground: Smooth round paving
-  cover: outdoors
+  cover: half covered
   holds: [fight, curio]
 - name: Stone grain huts
   concept: A row of small stone grain huts on legs like mushrooms, too high for any mouse, with little ladders.
@@ -80,7 +80,7 @@ curios:
   - [Athletics, lifts the upper stone just high enough, Work]
   - [Crafting, raises the upper stone with a lever, Work]
   holds: [loot box]
-  rooms: [Fallen windmill, Threshing floor, "Miller's yard"]
+  rooms: [Fallen windmill, Threshing barn, "Miller's yard"]
   after: The two millstones lie flat on each other, with nothing between them.
 - name: Windmill fighter
   concept: A tall lady knight in dented armour sitting on the ground with a bent lance, glaring at the windmills that beat her.
@@ -92,14 +92,14 @@ curios:
   rooms: [Yellow grass road, Row of windmills, Fallen windmill]
   after: She sits up straight with shining eyes and salutes with her bent lance.
 - name: Fake giant slayer
-  concept: A handsome dragonkin man in shiny golden armour, leaning on a tall wagon wheel, one boot on a giant's head made of straw.
+  concept: A handsome dragonkin man in shiny golden armour, leaning on a tall wagon wheel and showing off a giant's tooth that is plainly made of cheese.
   kind: person
   skills:
   - [Intimidation, "roars like a real giant, and he begs to be arrested", Angry]
   - [Lore, "asks him what giants eat, and he does not know", Talk]
   holds: [captive]
-  rooms: [Yellow grass road, Threshing floor, Row of windmills]
-  after: He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the straw head in front of him.
+  rooms: [Yellow grass road, Threshing barn, Row of windmills]
+  after: He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the cheese tooth on the ground.
   classic: fake hero; tied to a wagon wheel
 - name: Starry millstone
   concept: An old millstone standing upright in a wooden frame, black as the night, with glowing blue stars in it.
@@ -117,7 +117,7 @@ curios:
   - [Cooking, sniffs at the sacks and picks out the good grain, Work]
   - [Athletics, "carries them off, one on each shoulder", Work]
   holds: [goods]
-  rooms: [Stone grain huts, Threshing floor]
+  rooms: [Stone grain huts, Threshing barn]
   after: The cart is empty, with a few golden grains on its boards.
   classic: grain sacks
 - name: Cat in golden boots
@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Millstone room, Stone grain huts]
   after: The sack lies there flat and empty in white dust, and the bellows are gone.
-- name: Wild threshing machine
-  concept: A wooden threshing machine with a big crank wheel, whirling a dozen heavy flails in all directions.
+- name: Lantern in flour dust
+  concept: A burning lantern on a post in the middle of a thick cloud of flour, one spark away from a huge bang.
   kind: thing
   skills:
-  - [Crafting, throws a beam into its cogwheels, Work]
-  - [Ranged, shoots its leather belt in two, Attack]
+  - [Ranged, puts the flame out with one wet ball of dough, Attack]
+  - [Roguery, slips in without a breath and pinches the flame out, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Threshing floor, Fallen windmill, Stone grain huts]
-  after: The machine stands still, and all its flails hang straight down.
+  rooms: [Flour loft, "Miller's yard", Stone grain huts]
+  after: The lantern is out, and the flour lies around the post like snow.
 - name: Haystack with halberds
   concept: A round haystack with halberds and soldiers' boots sticking out on all sides, for an ambush is waiting in it.
   kind: thing

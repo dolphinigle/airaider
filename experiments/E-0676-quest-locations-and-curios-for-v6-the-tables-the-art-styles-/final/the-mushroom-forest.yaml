@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: [Goblin brewery, Village on the caps]
   after: The hollow stalk is empty, and the last drop hangs from the open tap.
-- name: Toadstool in golden cup
-  concept: A knee-high red toadstool growing in a huge golden cup, which a goblin uses as a flower pot.
+- name: Swing on pearl necklaces
+  concept: A goblins' swing between two thick mushroom stalks, its wooden seat hanging on two long strings of real pearls.
   kind: thing
   skills:
-  - [Nature, repots it with all its roots into a wooden bucket, Work]
-  - [Survival, lifts it out with its ball of earth and sets it in a bucket, Work]
+  - [Tailoring, knots two ropes to the seat and takes the pearls, Work]
+  - [Survival, twists two ropes out of mushroom fibres and swaps them for the pearls, Work]
   holds: [valuable item]
   rooms: [Hollow stalk house, Snail shell lane]
-  after: The red toadstool stands in an old wooden bucket, and the golden cup is gone.
+  after: The swing hangs on two plain ropes.
 - name: White milk mushroom
   concept: A fat white mushroom as high as a person, with sweet healing milk dripping from its cap into a wooden bowl.
   kind: thing
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Giant mushroom forest, Mushroom shelf cliff, Edge of the mushrooms]
   after: It stands there silently, its mouth shut tight and its eyes looking to the side.
-- name: Boxing mushroom man
-  concept: A thick mushroom with arms, legs and a grim face, standing there like a boxer with both fists raised.
-  kind: person
+- name: Springy mushroom
+  concept: A flat red mushroom as wide as a cart and as tight as a drum, throwing a lost boot high into the air.
+  kind: thing
   skills:
-  - [Melee, beats him in a fair boxing match, Attack]
-  - [Leadership, cheers him on until he knocks himself out with a wild swing, Talk]
+  - [Melee, "cuts a slit into the cap, and all the air hisses out", Attack]
+  - [Ranged, "shoots one small hole into the cap, and all the air hisses out", Attack]
   holds: ["danger: one injury"]
   rooms: [Goblin brewery, Field of puffballs]
-  after: He sits on the ground with a swollen eye and a happy grin, one thumb up.
+  after: Its cap hangs down soft and wrinkled like an old hat, with the lost boot lying on it.
 - name: Wall of mushrooms
   concept: A row of thick mushrooms grown together into one solid wall, twice as high as a person.
   kind: thing

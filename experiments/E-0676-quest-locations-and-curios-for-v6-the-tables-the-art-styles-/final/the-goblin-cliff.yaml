@@ -28,7 +28,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Goat cave
-  concept: A low, wide cave with hay racks, wooden stalls and rows of little bells on hooks.
+  concept: A low, wide cave with narrow goat paths cut in zigzags up its walls, and a little heap of hay on every ledge.
   ground: Straw on bare rock
   cover: half covered
   holds: [fight, curio]
@@ -48,7 +48,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Windy flag platform
-  concept: A high wooden platform with a forest of torn flags on crooked poles, and nothing but clouds behind it.
+  concept: A high wooden platform with a forest of torn flags on crooked poles, and nothing but sky behind it.
   ground: Wide snowy planks
   cover: outdoors
   holds: [fight, curio]
@@ -169,11 +169,11 @@ curios:
   concept: A white snow leopard with grey spots, crouching over a chewed goblin hat and showing its teeth.
   kind: animal
   skills:
-  - [Animal Handling, throws it a ball of wool until it wants to play, Work]
-  - [Magic, "lets a spot of light dance on the ground, and it chases it until it is tired", Attack]
+  - [Animal Handling, "pushes a frozen fish over to it, slowly, without looking into its eyes", Work]
+  - [Cooking, "thaws a frozen fish over a torch until it smells good, and throws it over", Work]
   holds: ["danger: one injury"]
   rooms: [Goat cave, Windy flag platform]
-  after: It lies on its back like a house cat, playing with its own tail.
+  after: It lies there with its long, thick tail around it and a big fish between its front paws.
 - name: Broken bathtub lift
   concept: A bathtub used as a lift, hanging crookedly by one last rope under a tall wooden frame, its other three ropes torn.
   kind: thing

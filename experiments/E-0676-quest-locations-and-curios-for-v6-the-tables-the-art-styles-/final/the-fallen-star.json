@@ -176,8 +176,8 @@
    "after": "The box is gone, while the swords, pots and horseshoes still stick to the rock."
   },
   {
-   "name": "Cultist who wants out",
-   "concept": "An elf woman in a purple cult robe, sitting on a packed suitcase and rubbing at the eye painted on her forehead.",
+   "name": "Cultist with painted eye",
+   "concept": "An elf woman in a purple cult robe, kneeling at a bucket of water and scrubbing in vain at the eye painted on her forehead.",
    "kind": "person",
    "skills": [
     [
@@ -198,7 +198,7 @@
     "Pilgrims' tent camp",
     "Cult's dining tent"
    ],
-   "after": "She sits on her suitcase with a clean forehead and a bright smile, her purple hood thrown back.",
+   "after": "She kneels beside the bucket with a clean forehead and a bright smile, her purple hood thrown back.",
    "classic": "cultist who wants out"
   },
   {
@@ -381,8 +381,8 @@
    "classic": "dark crystal"
   },
   {
-   "name": "Cult drummer",
-   "concept": "A strong woman in a purple robe, sitting at a drum taller than herself and beating it to call the monsters.",
+   "name": "Woman mixing monster feed",
+   "concept": "A strong woman in a purple robe, stirring glowing star dust into a trough of feed that makes the monsters twice as strong.",
    "kind": "person",
    "skills": [
     [
@@ -392,7 +392,7 @@
     ],
     [
      "Intimidation",
-     "roars louder than the drum until she drops the sticks",
+     "roars at her until she tips the trough over",
      "Angry"
     ]
    ],
@@ -404,7 +404,7 @@
     "Cult's dining tent",
     "Diggers' scaffold"
    ],
-   "after": "She leans back against the silent drum, and the sticks lie on the ground."
+   "after": "She sits on the upturned trough with her arms folded, the feed spilled and dull."
   },
   {
    "name": "Eight-legged camel",

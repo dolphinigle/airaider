@@ -90,8 +90,8 @@ curios:
   holds: [recruit]
   rooms: [Misty lane, Little bell church]
   after: He sits up on his pack with wet eyes and a smile, the letter tucked into his coat over his heart.
-- name: Crooked fortune teller
-  concept: A sly woman in bright shawls with a crystal ball on her knees and stolen rings on her fingers, beside a big wicker basket.
+- name: Tea leaf reader
+  concept: A sly woman in bright shawls beside a big wicker basket, stolen rings on all her fingers, reading the future out of a teacup.
   kind: person
   skills:
   - [Artistry, acts out such a terrible fortune for her that she hides in the basket, Work]
@@ -100,15 +100,15 @@ curios:
   rooms: [Painted wagon camp, Misty duck pond]
   after: Only her angry face looks out of the basket, over her roped hands, with the lid tied down on top of her head.
   classic: crooked fortune teller; in a basket with the lid tied
-- name: Barrel of moonlight
-  concept: A rain barrel filled to the edge with water that glows as white as the moon.
+- name: Hive of ghost bees
+  concept: A round straw beehive with see-through white bees on it, thick blue honey that glows running out at the bottom.
   kind: thing
   skills:
-  - [Alchemy, filters the light out of the water into a jar, Work]
-  - [Magic, draws the light out into a glass with a spell, Attack]
+  - [Alchemy, draws the glowing honey off into bottles, Work]
+  - [Cooking, scrapes the honey into jars with a wooden spoon, Work]
   holds: [material]
   rooms: [Cottage gardens, Street of clean steps]
-  after: The barrel is full of plain dark water.
+  after: The straw hive is dry, and the see-through bees sit on it quietly.
 - name: Rack of fresh bread
   concept: A wooden rack full of warm, steaming loaves, which nobody living has baked.
   kind: thing
@@ -174,12 +174,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Hay meadow, Misty lane]
   after: He leans on his scythe with his hat pushed back and rests.
-- name: Sweeping ghost
-  concept: A see-through woman with a broom in the middle of a garden gate, letting nobody through with dirty boots.
-  kind: person
+- name: Ghost cow
+  concept: A huge see-through cow with a bell, standing right across the lane between two gateposts and waiting to be milked.
+  kind: animal
   skills:
-  - [Tailoring, "sews clean cloth slippers to go over everyone's boots", Work]
-  - [Negotiation, praises her steps as the cleanest in the land, Talk]
+  - [Animal Handling, "milks her, as nobody has done for a hundred years", Work]
+  - [Artistry, "sings the old evening call, and she trots aside", Work]
   holds: ["danger: the quest ends"]
   rooms: [Street of clean steps, Little bell church, Misty lane]
-  after: She stands beside the open gate, the broom on her shoulder, and waves everyone through.
+  after: The way between the gateposts is free, and the cow lies beside it, chewing with closed eyes.

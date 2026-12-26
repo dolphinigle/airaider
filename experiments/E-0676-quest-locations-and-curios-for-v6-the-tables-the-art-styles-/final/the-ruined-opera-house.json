@@ -35,7 +35,7 @@
   },
   {
    "name": "Torn velvet rows",
-   "concept": "Hundreds of torn red velvet seats in curved rows under an open roof, with slim birch trees growing between them.",
+   "concept": "Hundreds of torn red velvet seats in curved rows under an open roof, with big plaster angels fallen from the ceiling lying across them.",
    "ground": "The broad middle aisle",
    "cover": "half covered",
    "holds": [
@@ -308,18 +308,18 @@
    "after": "The glass bell stands on its column, dark, empty and silent."
   },
   {
-   "name": "Bale of red velvet",
-   "concept": "A thick roll of new red velvet for a curtain, standing upright and as tall as a person.",
+   "name": "Tower of throat sweets",
+   "concept": "A small table with a high tower of little round tins of throat sweets, a singing devil painted on every lid.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "cuts the good velvet into pieces and folds them up",
+     "Doctor",
+     "knows that they really help a sore throat, and packs them all",
      "Work"
     ],
     [
-     "Crafting",
-     "rolls it onto two poles so that it can be carried",
+     "Alchemy",
+     "tastes one, finds it as strong as ever and packs up the rest",
      "Work"
     ]
    ],
@@ -330,7 +330,7 @@
     "Forest of painted scenery",
     "Hall of old costumes"
    ],
-   "after": "Only the long bare wooden roller is left, with some red fluff on it."
+   "after": "The small table is empty except for one open tin."
   },
   {
    "name": "Lady with opera glasses",

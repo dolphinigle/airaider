@@ -17,8 +17,8 @@ rooms:
   ground: Flat stony sand
   cover: outdoors
   holds: [fight, curio]
-- name: Trench of stone soldiers
-  concept: A deep dug-out trench with wooden ladders, and row after row of life-size stone soldiers standing in its wall.
+- name: Dug-out crown
+  concept: A deep hole in the sand with the points of a giant stone crown sticking out of it, ladders and a wooden crane around it.
   ground: Swept dry clay
   cover: outdoors
   holds: [fight, curio]
@@ -72,15 +72,15 @@ curios:
   holds: [gold]
   rooms: [Stone hands, Field of heads]
   after: The stone finger is bare, with a pale stripe where the ring was.
-- name: Box in a stone ear
-  concept: A giant stone ear standing upright on its edge, with a small locked box stuck deep inside it.
+- name: Stone full of holes
+  concept: A tall stone that the wind has worn as full of holes as a cheese, a small locked box stuck deep in one of them.
   kind: thing
   skills:
-  - [Doctor, "draws the box out with long tongs, as any ear doctor would", Work]
-  - [Mining, widens the ear with a chisel until the box falls out, Work]
+  - [Doctor, "draws the box out with long tongs, like a splinter", Work]
+  - [Mining, widens the hole with a chisel until the box comes out, Work]
   holds: [loot box]
   rooms: [Field of heads, Hollow head]
-  after: The stone ear is empty and clean.
+  after: All the holes of the stone are empty, and a little sand trickles out of one.
 - name: Explorer on a nose
   concept: An elf man in dusty explorer's clothes, sitting on a big broken stone nose and shaking his compass in despair.
   kind: person
@@ -117,7 +117,7 @@ curios:
   - [Cooking, sniffs at every melon and takes the sweet ones, Work]
   - [Nature, knocks on every melon and takes the ripe ones, Work]
   holds: [goods]
-  rooms: [Two stone legs, Trench of stone soldiers]
+  rooms: [Two stone legs, Dug-out crown]
   after: The cart stands empty in the sand, with one cracked melon beside it.
 - name: Dead camel's saddle
   concept: The white skeleton of a kneeling camel, still wearing a red saddle full of shining rubies.
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Two stone legs, "Kings' quarry"]
   after: His eyes are shut again, and his mouth hangs a little open, as if he snored.
-- name: Stamping stone foot
-  concept: A giant stone foot, broken off above the ankle, lifting its toes and stamping at everybody who passes.
+- name: Flicking stone hand
+  concept: A giant stone hand standing on its wrist, one finger bent back behind the thumb to flick away whoever walks past.
   kind: thing
   skills:
-  - [Doctor, "presses the right spot at the ankle, and the foot falls asleep", Work]
-  - [Melee, hits its big toe so hard that it never dares to move again, Attack]
+  - [Survival, throws a rope around finger and thumb and pulls it tight, Work]
+  - [Athletics, holds the finger down with both arms and ties it to the thumb, Work]
   holds: ["danger: one injury"]
   rooms: [Stone hands, Row of sitting kings]
-  after: The stone foot stands flat and still on the ground.
+  after: The finger is tied fast to the thumb with thick rope, and it cannot flick any more.
 - name: Boulder with stone fingers
   concept: A round boulder, twice as high as a person, blocking the way, with the broken stone fingers of a giant king still holding it.
   kind: thing
@@ -181,6 +181,6 @@ curios:
   - [Crafting, knocks the fingers off and rolls it aside with a long beam, Work]
   - [Athletics, pulls the fingers off and rolls it aside with both shoulders, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Hollow head, Trench of stone soldiers, Row of sitting kings]
+  rooms: [Hollow head, Dug-out crown, Row of sitting kings]
   after: The boulder has rolled aside, the stone fingers lie in pieces, and the way is open.
   classic: great boulder

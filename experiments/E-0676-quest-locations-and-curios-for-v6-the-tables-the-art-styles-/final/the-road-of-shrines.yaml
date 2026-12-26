@@ -92,15 +92,15 @@ curios:
   rooms: [Cage bend, Slope of little bells]
   after: The cage hangs open and empty, and he stands beside it, bowing deeply with a big smile.
   classic: prisoner in a cage
-- name: False stone saint
-  concept: A catfolk woman painted white like a statue, with a halo of bent wire, standing on a stone block with a bowl for coins.
+- name: Seller of forgiveness
+  concept: A catfolk woman in a white church coat, sitting on an iron money box and selling stamped letters that forgive every sin.
   kind: person
   skills:
-  - [Lore, "knows all the saints by name, and tells her that she is none of them", Talk]
-  - [Negotiation, "offers the statue a gold coin, and ties its hands when it reaches out for it", Talk]
+  - [Lore, reads one of her letters aloud until even she is ashamed of the nonsense, Talk]
+  - [Negotiation, "buys forgiveness for tying somebody up, and then ties her up", Talk]
   holds: [captive]
   rooms: [Spring shrine, "Saints' arch"]
-  after: She sits on the block with a crooked halo and a sulky face, her wrists roped and a big goat bell around her neck.
+  after: She sits on the iron money box with a sulky face, chained to it by her ankle, her wrists in irons and her letters torn.
 - name: Saint with a blue flower
   concept: A weathered stone saint with a glowing blue flower growing out of its open hands.
   kind: thing
@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Cage bend, Chapel bridge, Slope of little bells]
   after: All eight arms of the signpost point the same way.
-- name: Crackling iron saint
-  concept: An iron saint with a raised sword, blue lightning jumping all over it.
+- name: Overheated candle shrine
+  concept: An iron shrine like a little house, glowing red from the thousand candles in it, flames and hot wax bursting out of its windows.
   kind: thing
   skills:
-  - [Magic, draws all the lightning out of it, Attack]
-  - [Smithing, leads the lightning into the ground with an iron chain, Work]
+  - [Magic, blows out all the candles with one cold gust, Attack]
+  - [Smithing, "shuts its air holes, and the candles go out", Work]
   holds: ["danger: everyone is hurt"]
   rooms: ["Penitents' stairs", Slope of little bells]
-  after: The iron saint stands there dull and quiet, without a single spark.
+  after: The shrine is dark and cool, with thick wax hanging out of its windows.
 - name: Guard with a giant horn
   concept: A mountain guard sitting with puffed cheeks behind a wooden horn as long as a cart, a bowl of dumplings beside him.
   kind: person

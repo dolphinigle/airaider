@@ -35,8 +35,8 @@
    "classic": "flooded hall"
   },
   {
-   "name": "Three leaning towers",
-   "concept": "Three round towers leaning against each other, with red and orange jelly bulging from their windows.",
+   "name": "Jelly bell tower",
+   "concept": "The top of a church tower looking out of the green slime, its bell hanging inside a ball of yellow jelly.",
    "ground": "Flat fallen stones",
    "cover": "outdoors",
    "holds": [
@@ -178,18 +178,18 @@
    "classic": "stone block to push"
   },
   {
-   "name": "Archer on a column",
-   "concept": "A catfolk woman with a bow on her back, crouching on top of a broken column because she hates wet feet.",
+   "name": "Archer in two buckets",
+   "concept": "A catfolk woman with a bow on her back, standing with each foot in a wooden bucket, because she hates wet feet.",
    "kind": "person",
    "skills": [
     [
-     "Crafting",
-     "builds her a ladder, so that she can climb down",
+     "Tailoring",
+     "sews her a pair of high boots out of waxed leather",
      "Work"
     ],
     [
      "Leadership",
-     "promises her dry roads, and she takes heart and jumps",
+     "hands her a pair of the company's high boots and promises her dry roads",
      "Talk"
     ]
    ],
@@ -200,7 +200,7 @@
     "Jelly-capped columns",
     "Dripping aqueduct"
    ],
-   "after": "She stands in front of the column, dry and smiling, her bow on her back and a travel bag in her hand."
+   "after": "She stands beside the two empty buckets in high new boots, beaming, a travel bag in her hand."
   },
   {
    "name": "Temple looter",
@@ -279,18 +279,18 @@
    "after": "The handcart is empty except for one squashed green cube."
   },
   {
-   "name": "Jelly lady with sword",
-   "concept": "A beautiful lady of clear green jelly in a white gown, rising from a stone basin and holding up a shining sword.",
-   "kind": "person",
+   "name": "Jelly drinking wine",
+   "concept": "A clear green jelly as high as a person's chest, drinking from a golden goblet, the red wine swirling around in its belly.",
+   "kind": "animal",
    "skills": [
     [
-     "Lore",
-     "answers her riddle, as the heroes in the old tales did",
-     "Talk"
+     "Cooking",
+     "mixes it a better drink in a clay mug, and it swaps",
+     "Work"
     ],
     [
-     "Melee",
-     "shows her such fine swordplay that she gives the sword away",
+     "Artistry",
+     "sings a drinking song and swaps cups with it in the last verse",
      "Work"
     ]
    ],
@@ -301,7 +301,7 @@
     "Flooded temple hall",
     "Sunken stone god"
    ],
-   "after": "She stands in her basin and bows her head with a smile, her hands empty."
+   "after": "The jelly drinks happily from a clay mug."
   },
   {
    "name": "Healing snake",
@@ -374,7 +374,7 @@
    ],
    "rooms": [
     "Drowned city gate",
-    "Three leaning towers"
+    "Jelly bell tower"
    ],
    "after": "Thick iron clamps hold all the blocks together, and the arch stands firm."
   },
@@ -423,7 +423,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Three leaning towers",
+    "Jelly bell tower",
     "Sunken stone god"
    ],
    "after": "The marble hero stands there without arms, bits of red jelly around his feet."
@@ -450,7 +450,7 @@
    "rooms": [
     "Jelly-capped columns",
     "Green window corridor",
-    "Three leaning towers"
+    "Jelly bell tower"
    ],
    "after": "The cube lies in pieces at the foot of both columns, with a clear path between them.",
    "classic": "jelly cube that fills the way"

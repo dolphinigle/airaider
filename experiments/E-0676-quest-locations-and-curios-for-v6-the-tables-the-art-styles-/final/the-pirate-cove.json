@@ -14,8 +14,8 @@
    ]
   },
   {
-   "name": "Shipwreck beach",
-   "concept": "A wide beach with the bare ribs of wrecked ships standing in the shallow water like giant skeletons.",
+   "name": "Ship-scraping beach",
+   "concept": "A wide beach with a pirate ship pulled over on its side by ropes, its belly half scraped clean and half green with weed.",
    "ground": "Flat wet sand",
    "cover": "outdoors",
    "holds": [
@@ -44,8 +44,8 @@
    ]
   },
   {
-   "name": "Figurehead square",
-   "concept": "A small village square ringed by dozens of old painted figureheads, mermaids, lions and ladies, set up on posts.",
+   "name": "Rum fountain square",
+   "concept": "A small village square around a fountain built of old rum barrels, piled up as high as a house.",
    "ground": "Trodden sand and planks",
    "cover": "outdoors",
    "holds": [
@@ -65,7 +65,7 @@
   },
   {
    "name": "Pirate shipyard",
-   "concept": "A half-built pirate ship on a wooden slipway, still only bare ribs, with ladders, scaffolding and stacks of planks.",
+   "concept": "A wooden slipway with a pirate ship nailed together from the pieces of three stolen ones, a red, a white and a blue.",
    "ground": "Sand and wood shavings",
    "cover": "outdoors",
    "holds": [
@@ -148,7 +148,7 @@
    ],
    "rooms": [
     "Gun deck",
-    "Shipwreck beach"
+    "Ship-scraping beach"
    ],
    "after": "The lid with the skull stands open, the chain lies on the ground, and the chest is empty.",
    "classic": "pirate's sea chest"
@@ -173,7 +173,7 @@
     "loot box"
    ],
    "rooms": [
-    "Shipwreck beach",
+    "Ship-scraping beach",
     "Cove stairs"
    ],
    "after": "The heap is dug open with an empty hole in it, and the red cross lies beside it."
@@ -230,19 +230,19 @@
    "classic": "chained to an anchor"
   },
   {
-   "name": "Kraken's arm",
-   "concept": "The huge cut-off arm of a kraken, violet with pale suckers, lying over two wooden trestles and dripping black ink.",
+   "name": "Ghost ship's wheel",
+   "concept": "The steering wheel of a ghost ship on a wooden post, glowing pale green and turning to and fro by itself.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "drains the ink into bottles, then cuts up the rest",
+     "Spirit",
+     "sends the last helmsman to rest, and the wheel stands still and comes off",
      "Work"
     ],
     [
-     "Tailoring",
-     "skins it like fine leather, then rolls everything up",
-     "Work"
+     "Magic",
+     "stops the wheel with a spell and lifts it off",
+     "Attack"
     ]
    ],
    "holds": [
@@ -252,7 +252,7 @@
     "Pirate pier",
     "Net yard"
    ],
-   "after": "The two trestles stand there empty, with black drops of ink on them."
+   "after": "Only the wooden post is left, without a wheel."
   },
   {
    "name": "Rum barrels",
@@ -280,29 +280,29 @@
    "after": "The sledge is empty except for the tin cup on its chain."
   },
   {
-   "name": "Giant clam",
-   "concept": "A giant clam as wide as a cart, open just a little, with a white pearl as big as a fist shining inside.",
+   "name": "Shark with golden teeth",
+   "concept": "A stuffed shark on a wooden stand, grinning from ear to ear with a full set of golden teeth.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "washes it with fresh sea water, so that it opens wide",
+     "Crafting",
+     "unscrews the golden teeth one after the other",
      "Work"
     ],
     [
-     "Magic",
-     "holds its shell open with a spell",
-     "Attack"
+     "Doctor",
+     "pulls the golden teeth as neatly as a dentist",
+     "Work"
     ]
    ],
    "holds": [
     "valuable item"
    ],
    "rooms": [
-    "Shipwreck beach",
+    "Ship-scraping beach",
     "Cove stairs"
    ],
-   "after": "The clam stands wide open, its pink inside bare and the pearl gone."
+   "after": "The stuffed shark grins on without a single tooth."
   },
   {
    "name": "Crate of oranges",
@@ -349,7 +349,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Figurehead square",
+    "Rum fountain square",
     "Tavern in a ship"
    ],
    "after": "It chatters away with its beak wide open and both wings spread.",
@@ -381,19 +381,19 @@
    "after": "The basket is tied shut, with a few red claws sticking out between the twigs."
   },
   {
-   "name": "Loud drunk pirate",
-   "concept": "A broad pirate with a red beard sitting on a barrel, bawling a song so loudly that the whole cove will wake up.",
+   "name": "Pirate hiring sailors",
+   "concept": "A broad pirate with a red beard at a small table, with a list and a fat purse, hiring more men for the fight.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "sings along more and more softly until he nods off",
+     "sings of drowned pirates until nobody wants to sign",
      "Work"
     ],
     [
      "Doctor",
-     "puts a few sleeping drops in his mug",
-     "Work"
+     "warns him loudly of the itching sickness in his crew",
+     "Talk"
     ]
    ],
    "holds": [
@@ -401,34 +401,34 @@
    ],
    "rooms": [
     "Hull village",
-    "Figurehead square"
+    "Rum fountain square"
    ],
-   "after": "He sleeps sitting on the barrel, his beard on his chest and the empty mug in his lap."
+   "after": "He sits alone behind his empty list, his chin on his fists and the purse shut."
   },
   {
-   "name": "Knife thrower",
-   "concept": "A bold woman in a pirate's waistcoat juggling five knives beside a round painted target, looking for somebody to stand in front of it.",
+   "name": "Slapping figurehead",
+   "concept": "A ship's figurehead on a wooden block, a carved lady with faded paint, slapping everybody who stares at her.",
    "kind": "person",
    "skills": [
     [
-     "Ranged",
-     "takes the knives and puts all five into the middle",
-     "Attack"
+     "Tailoring",
+     "sews her a fine shawl out of an old silk flag",
+     "Work"
     ],
     [
-     "Melee",
-     "knocks each knife out of the air and into the target",
-     "Attack"
+     "Negotiation",
+     "begs her pardon for all rude sailors and gives her a silk shawl",
+     "Talk"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
-    "Figurehead square",
+    "Rum fountain square",
     "Hull village"
    ],
-   "after": "All five knives stick in the middle of the target, and she claps her empty hands."
+   "after": "She stands there with folded arms, a silk shawl around her shoulders and a satisfied smile."
   },
   {
    "name": "Whale bone gate",

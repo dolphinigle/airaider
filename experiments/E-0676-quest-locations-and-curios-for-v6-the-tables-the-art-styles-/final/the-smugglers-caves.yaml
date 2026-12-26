@@ -37,12 +37,12 @@ rooms:
   ground: Packed earth
   cover: indoors
   holds: [fight, curio]
-- name: Blue grotto
-  concept: A cave with a still pool that shines bright blue from below and throws waves of light over the roof.
+- name: Low-tide boat cave
+  concept: A low cave where the tide has gone out, with small black boats lying tilted on the sand and seaweed on their ropes.
   ground: A pale sandbank
   cover: indoors
   holds: [fight, curio]
-- name: Sea cave mouth
+- name: Seaweed cave mouth
   concept: A wide low cave mouth hung with seaweed, with the bright sea and white breakers outside.
   ground: Flat wet rock
   cover: half covered
@@ -80,7 +80,7 @@ curios:
   - [Survival, "opens the trap and pulls the box out with a hook, as fishermen do", Work]
   - [Animal Handling, "grips it behind the claws, so that it lets go", Work]
   holds: [loot box]
-  rooms: [Sea cave mouth, Blue grotto]
+  rooms: [Seaweed cave mouth, Low-tide boat cave]
   after: It sits in the open trap with empty claws and looks insulted.
 - name: Tied customs officer
   concept: A dragonkin woman in a smart blue officer's coat, tied to a wooden post with thick rope, and very angry about it.
@@ -108,7 +108,7 @@ curios:
   - [Nature, breaks off the ripe branches so that it can grow again, Work]
   - [Crafting, saws the branches off and packs them in wet cloth, Work]
   holds: [material]
-  rooms: [Blue grotto, Dripping cave]
+  rooms: [Low-tide boat cave, Dripping cave]
   after: Only short red stumps are left on the black rock.
 - name: Smugglers' crates
   concept: A stack of crates half hidden under a fishing net, one of them open and full of silk and coffee.
@@ -163,23 +163,23 @@ curios:
   - [Doctor, pulls the bad tooth out, Work]
   - [Spirit, takes the pain away with a blessing, Attack]
   holds: ["danger: next fight harder"]
-  rooms: [Sea cave mouth, Rope shaft]
+  rooms: [Seaweed cave mouth, Rope shaft]
   after: He smiles from ear to ear without the cloth, and the shell horn lies forgotten on the ground.
-- name: Octopus in a barrel
-  concept: A barrel with its lid pushed aside, two angry yellow eyes looking over its edge and long red arms reaching out.
+- name: Stingray in a boat
+  concept: A big flat stingray in a small rowing boat full of water, its long tail with the sting whipping over the edge.
   kind: animal
   skills:
-  - [Cooking, throws it salted herrings until it is full, Work]
-  - [Intimidation, roars at it until it hides, Angry]
+  - [Cooking, feeds it opened mussels until it is full, Work]
+  - [Animal Handling, strokes its smooth wings until it lies still, Work]
   holds: ["danger: one injury"]
-  rooms: [Secret landing place, Sea cave mouth]
-  after: It has pulled the lid shut over itself, and only the tip of one arm looks out.
-- name: Rusty iron gate
-  concept: A high iron gate between two stone posts, rusted shut and covered with seaweed and shells.
+  rooms: [Secret landing place, Seaweed cave mouth]
+  after: It lies in the boat with closed eyes, its tail curled up beside it.
+- name: Rock made of cloth
+  concept: A big grey rock filling the gap between two others, only painted cloth on a wooden frame, with a patch sewn on it.
   kind: thing
   skills:
-  - [Smithing, hammers the rust off the hinges and oils them, Work]
-  - [Mining, levers the gate open with a pickaxe, Work]
+  - [Tailoring, finds the seam in the cloth and unpicks it from top to bottom, Work]
+  - [Lore, "knows this old smugglers' trick and pulls the cloth down", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Dripping cave, Blue grotto, Sea cave mouth]
-  after: The gate stands wide open between its posts, with a heap of rust and shells on the ground.
+  rooms: [Dripping cave, Low-tide boat cave, Seaweed cave mouth]
+  after: The painted cloth lies on the ground, and the way leads right through the empty wooden frame.

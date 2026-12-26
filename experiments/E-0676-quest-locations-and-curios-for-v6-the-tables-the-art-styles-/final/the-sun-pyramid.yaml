@@ -120,16 +120,15 @@ curios:
   holds: [goods]
   rooms: [Mud-brick village, Sand hall]
   after: The three jars are empty.
-- name: Small golden idol
-  concept: A small golden idol on a stone column, standing on a plate that will spring up when it is lifted.
+- name: Hot golden sun disc
+  concept: A round disc of gold on a wooden pole, hot from the sun all day and glowing like an oven plate.
   kind: thing
   skills:
-  - [Roguery, swaps it for a stone in one quick move, Work]
-  - [Mining, cuts a stone of exactly the same weight and swaps them, Work]
+  - [Survival, throws a wet blanket over it and lifts it down, Work]
+  - [Smithing, takes hold of it with tongs and lifts it down, Work]
   holds: [valuable item]
   rooms: [Mirror room, Sacrifice well]
-  after: A plain grey stone stands on the column in its place.
-  classic: golden idol on a stone
+  after: The wooden pole stands there bare.
 - name: Table of bandages
   concept: A stone table with rolls of white linen and jars of healing oil, made ready for the next mummy.
   kind: thing
@@ -167,22 +166,21 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Pyramid terrace, Pyramid stairs]
   after: The mirror is black all over and flashes no more.
-- name: Swinging blade
-  concept: A huge curved blade swinging from a heavy wooden frame, driven by a toothed wheel.
+- name: Sneezing stone king
+  concept: A sitting stone king whose nose is full of sand, sneezing so hard that sand and stones fly at everybody.
   kind: thing
   skills:
-  - [Smithing, knocks the toothed wheel off with a hammer, Work]
-  - [Ranged, "shoots the pin out, and the toothed wheel falls off", Attack]
+  - [Mining, digs the sand out of his nose with a small shovel, Work]
+  - [Tailoring, ties a cloth to a pole and cleans his nose with it, Work]
   holds: ["danger: one injury"]
-  rooms: [Mirror room, Sun boat room]
-  after: The blade hangs straight down and still, and the toothed wheel lies on the ground.
-- name: Great stone ball
-  concept: A round stone ball, higher than a person, that has rolled right across the way.
+  rooms: [Mirror room, Painted passage, Sand hall]
+  after: He sits upright with a clean nose, his hands on his knees and a wide, happy smile, a heap of sand at his feet.
+- name: Door with a sand sack
+  concept: A heavy stone slab closing the way between two posts, a rope running from it over a wheel to a half-empty sand sack.
   kind: thing
   skills:
-  - [Mining, splits it with iron wedges, Work]
-  - [Melee, splits it with a great hammer, Attack]
-  - [Magic, splits it with a spell, Attack]
+  - [Mining, shovels the sack full of sand until it is heavier than the slab, Work]
+  - [Crafting, ties two big stones to the sack until it is heavier than the slab, Work]
   holds: ["danger: the quest ends"]
   rooms: [Road of stone lions, Pyramid stairs, Sand hall]
-  after: The ball lies there in two halves, with a clear path between them.
+  after: The heavy sack has sunk to the ground, and the slab hangs high up between its posts.

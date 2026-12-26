@@ -177,18 +177,18 @@
    "after": "It lies there chewing happily on a big bone, and the box is gone."
   },
   {
-   "name": "Man stuck in a mound",
-   "concept": "A small grassy mound with a narrow stone opening, and a broad-shouldered man in explorer's clothes stuck in it up to his chest.",
+   "name": "Hired mourner",
+   "concept": "A broad-shouldered man in black mourning clothes, hired to weep at the graves, kneeling with half an onion held to his dry eyes.",
    "kind": "person",
    "skills": [
     [
-     "Cooking",
-     "rubs the stones with butter until he slips out",
+     "Artistry",
+     "plays him such a funny scene that he laughs until the tears come",
      "Work"
     ],
     [
-     "Leadership",
-     "calms him down, makes him breathe out and calls for one big pull",
+     "Negotiation",
+     "offers him good pay for work at which he may laugh",
      "Talk"
     ]
    ],
@@ -199,10 +199,10 @@
     "Field of mounds",
     "Tree on a tomb"
    ],
-   "after": "He sits in front of the empty opening, dirty and laughing, with both arms in the air."
+   "after": "He sits there laughing with wet cheeks, his black coat open and the onion thrown away."
   },
   {
-   "name": "Grave robber",
+   "name": "Cauldron scraper",
    "concept": "A dragonkin man with a candle on his hat, bending over a huge bronze cauldron and scraping the silver off its rim.",
    "kind": "person",
    "skills": [
@@ -329,18 +329,18 @@
    "after": "Only crumbs, an empty jug and a licked-out honey pot are left on the stone."
   },
   {
-   "name": "Crackling oak stump",
-   "concept": "An oak stump split by lightning, as high as a person, with blue sparks still running up and down its black wood.",
+   "name": "Bronze sun on wheels",
+   "concept": "A bronze sun as big as a wagon wheel on a small bronze cart, green and dull with age.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "leads the lightning into everyone's weapons, for skeletons fear it",
+     "fills it with real sunlight, which no skeleton can bear",
      "Attack"
     ],
     [
      "Smithing",
-     "holds every weapon in the sparks with long tongs until it crackles",
+     "polishes it until it shines like the real sun, which no skeleton can bear",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Path of carved posts",
     "Ship of stones"
    ],
-   "after": "The stump is black and cold, without a single spark."
+   "after": "The bronze sun shines as bright and golden as the real one."
   },
   {
    "name": "Blue ghost flames",

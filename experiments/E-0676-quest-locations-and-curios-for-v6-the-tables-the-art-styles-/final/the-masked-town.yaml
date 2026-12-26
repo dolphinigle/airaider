@@ -20,7 +20,7 @@ rooms:
   classic: market square
 - name: Costume lane
   concept: A narrow lane between tall houses, with washing lines full of bright costumes and feather cloaks high above it.
-  ground: Worn wet cobbles
+  ground: Worn grey cobbles
   cover: outdoors
   holds: [fight, curio]
 - name: "Painter's studio"
@@ -35,7 +35,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Little theatre
-  concept: A small theatre stage with a red curtain, a painted sun and moon, and gold lamps along its sides.
+  concept: A small round theatre where a white mask has been set on every empty chair, all of them looking at the stage.
   ground: Smooth stage boards
   cover: indoors
   holds: [fight, curio]
@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: [Market square, Masked tavern]
   after: The painted mouth is empty.
-- name: Masked postman
-  concept: A postman in a smiling paper mask, holding out a small locked box and a receipt to be signed.
+- name: Two masked ladies
+  concept: Two ladies in the same smiling mask, each holding out a small locked box, but one of the boxes is only painted wood.
   kind: person
   skills:
-  - [Artistry, puts on a mask and plays the man whom the box is for, Work]
-  - [Negotiation, pays the postage and a good tip, Talk]
+  - [Artistry, "sees which box is only painted, and takes the other", Work]
+  - [Negotiation, "asks each what the other would say, and takes the right one", Talk]
   holds: [loot box]
   rooms: [Street of silent doors, Costume lane]
-  after: He holds only the signed receipt and lifts his hat.
+  after: The two ladies curtsy, and only the painted wooden box is left.
 - name: Woman with a stuck mask
   concept: An elf woman pulling with both hands at a painted mask that is stuck to her face.
   kind: person
@@ -97,7 +97,7 @@ curios:
   kind: person
   skills:
   - [Nature, "asks her what her flowers are called, and she does not know one", Talk]
-  - [Intimidation, roars at her to take off the mask, Angry]
+  - [Roguery, "creeps up and turns her mask back to front, so that she sees nothing", Walk]
   holds: [captive]
   rooms: [Masked fountain, Market square]
   after: She kneels beside her basket, blindfolded and gagged with cloth, her wrists roped and her mask on the ground.

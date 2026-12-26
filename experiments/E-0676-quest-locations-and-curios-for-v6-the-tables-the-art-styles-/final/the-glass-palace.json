@@ -45,7 +45,7 @@
   },
   {
    "name": "Rainbow staircase",
-   "concept": "A high bright hall with two curving stairs of clear glass, every step in a different colour.",
+   "concept": "A high bright hall with one clear glass stair winding upwards like a ribbon, every step in a different colour.",
    "ground": "Milky white glass",
    "cover": "indoors",
    "holds": [
@@ -407,18 +407,18 @@
    "after": "The tower of glasses stands safely on the ground, and she wipes her forehead with a smile."
   },
   {
-   "name": "Fairy duellist",
-   "concept": "A fairy lady in a red coat with dragonfly wings, a thin glass sword raised in greeting, who demands a duel.",
+   "name": "Fairy with glass marbles",
+   "concept": "A laughing fairy man in a red coat, kneeling behind a heap of glass marbles that he rolls under everybody's feet.",
    "kind": "person",
    "skills": [
     [
-     "Melee",
-     "beats her in a fair duel",
-     "Attack"
+     "Artistry",
+     "slips and stumbles so funnily that he laughs himself tired",
+     "Work"
     ],
     [
      "Negotiation",
-     "admits with a deep bow that nobody could ever beat her",
+     "plays one game of marbles with him and lets him win",
      "Talk"
     ]
    ],
@@ -429,7 +429,7 @@
     "Butterfly gate",
     "Glass apple trees"
    ],
-   "after": "She bows with a pleased smile, one hand on her heart and her sword back in its sheath."
+   "after": "He sits there wiping tears of laughter from his eyes, all his marbles in a glass bowl in front of him."
   },
   {
    "name": "Invisible glass wall",

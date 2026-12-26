@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Fern hollow",
-   "concept": "A round hollow where the ferns grow twice as high as a person, under a thin roof of bright birch leaves.",
+   "name": "Wild rose hollow",
+   "concept": "A round hollow with a tangled wall of wild roses all around it, and dozens of rabbit holes in its banks.",
    "ground": "Soft green moss",
    "cover": "outdoors",
    "holds": [
@@ -34,8 +34,8 @@
    ]
   },
   {
-   "name": "Claw-marked trees",
-   "concept": "A grove of thick old trunks, their bark torn off in long stripes by the claws of giant bears.",
+   "name": "Wild honey trees",
+   "concept": "A grove of thick old birches with split trunks, golden honeycombs as big as doors bulging out of every crack.",
    "ground": "Earth and bark chips",
    "cover": "outdoors",
    "holds": [
@@ -74,8 +74,8 @@
    ]
   },
   {
-   "name": "Inside a hollow tree",
-   "concept": "The round, dark inside of a giant dead tree, with shelves of mushrooms on its walls and light falling through the knotholes.",
+   "name": "Squirrels' nut store",
+   "concept": "The round, dark inside of a giant dead tree, filled halfway up its walls with the acorns and nuts of a hundred squirrels.",
    "ground": "Soft brown wood dust",
    "cover": "indoors",
    "holds": [
@@ -95,7 +95,7 @@
   },
   {
    "name": "Hunter's lodge",
-   "concept": "A long log room with a big stone fireplace, antlers above it, furs on the walls and a row of snowshoes.",
+   "concept": "A low log room with bunk beds, snowshoes and fishing rods under its roof, and a stuffed bear that holds everybody's hats.",
    "ground": "Broad pine floorboards",
    "cover": "indoors",
    "holds": [
@@ -106,7 +106,7 @@
   },
   {
    "name": "Old oak clearing",
-   "concept": "A round clearing in the white birches, with one enormous old oak in it, its trunk as wide as a house.",
+   "concept": "A round clearing with one enormous old oak in it, a bear's bed of broken branches as big as a cart in every fork.",
    "ground": "Flat grass and acorns",
    "cover": "outdoors",
    "holds": [
@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Straw target boar",
-   "concept": "A straw boar on a wooden stand, stuck full of arrows, with a fat purse hanging from its tusk as the prize.",
+   "name": "Prince's golden arrows",
+   "concept": "A thick broken birch trunk stuck full of golden arrows, for a rich prince has missed the same deer all day.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "hits the red spot between its eyes and wins the purse",
-     "Attack"
+     "knows how to turn an arrow so that it comes out",
+     "Work"
     ],
     [
-     "Roguery",
-     "cuts the purse off while nobody is looking",
+     "Athletics",
+     "pulls them out with both hands",
      "Work"
     ]
    ],
@@ -149,7 +149,7 @@
     "Storm clearing",
     "Trappers' camp"
    ],
-   "after": "The straw boar stands there with a bare tusk, and the purse is gone."
+   "after": "The birch trunk is full of small holes, without a single arrow."
   },
   {
    "name": "Boar on a box",
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Boars' mud hole",
-    "Fern hollow"
+    "Wild rose hollow"
    ],
    "after": "It snores on with its head on the bare ground, and the box is gone."
   },
@@ -209,7 +209,7 @@
    "skills": [
     [
      "Negotiation",
-     "bets him that he cannot get out of a well-tied rope, and he loses",
+     "asks him to play the stag in his best hunting story, and ties him to the post",
      "Talk"
     ],
     [
@@ -248,7 +248,7 @@
     "material"
    ],
    "rooms": [
-    "Claw-marked trees",
+    "Wild honey trees",
     "Storm clearing"
    ],
    "after": "The broken trunk stands there with two deep holes in it, and the antlers are gone."
@@ -273,8 +273,8 @@
     "goods"
    ],
    "rooms": [
-    "Fern hollow",
-    "Claw-marked trees"
+    "Wild rose hollow",
+    "Wild honey trees"
    ],
    "after": "Only the red mushrooms with white spots are left on the trunk."
   },
@@ -299,7 +299,7 @@
    ],
    "rooms": [
     "Blueberry hillside",
-    "Fern hollow"
+    "Wild rose hollow"
    ],
    "after": "She stands there calmly with her head lowered and her neck bare."
   },
@@ -324,7 +324,7 @@
    ],
    "rooms": [
     "Wide animal trail",
-    "Claw-marked trees"
+    "Wild honey trees"
    ],
    "after": "The taps are dry, and the three buckets are empty."
   },
@@ -349,7 +349,7 @@
    ],
    "rooms": [
     "Hunter's lodge",
-    "Inside a hollow tree"
+    "Squirrels' nut store"
    ],
    "after": "The rack is bare, with a few green leaves under it."
   },
@@ -374,7 +374,7 @@
    ],
    "rooms": [
     "Blueberry hillside",
-    "Inside a hollow tree"
+    "Squirrels' nut store"
    ],
    "after": "It lies curled up asleep, with its tail over its nose."
   },
@@ -424,24 +424,24 @@
    ],
    "rooms": [
     "Wide animal trail",
-    "Fern hollow"
+    "Wild rose hollow"
    ],
    "after": "The rusty jaws of the trap are snapped shut.",
    "classic": "bear trap"
   },
   {
-   "name": "Pile of fallen birches",
-   "concept": "Five thick birch trunks fallen on top of each other, higher than a person, their tangled branches blocking the way.",
+   "name": "Giant molehill",
+   "concept": "A fresh brown molehill, twice as high as a person, pushed up between two birch trunks and blocking the way.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "chops a way through with an axe",
-     "Attack"
+     "Mining",
+     "digs a path through it with a shovel",
+     "Work"
     ],
     [
-     "Crafting",
-     "saws through the trunks and rolls the pieces aside",
+     "Nature",
+     "calls a heavy shower that washes a path through it",
      "Work"
     ]
    ],
@@ -453,7 +453,7 @@
     "Boars' mud hole",
     "Wide animal trail"
    ],
-   "after": "The trunks are cut through, with a gap in the middle wide enough to walk through."
+   "after": "A clear path leads through the middle of the brown earth."
   }
  ]
 }

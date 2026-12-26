@@ -64,15 +64,15 @@ rooms:
   holds: [fight, boss]
   classic: tower top
 curios:
-- name: Tired wood carrier
-  concept: A strong dragonkin woman sitting on a low stone, bent under an enormous load of firewood that is strapped to her back.
+- name: Weary chimney sweep
+  concept: A strong dragonkin woman, black with soot from her horns to her tail, sitting with a worn-out brush, for an eternal fire makes eternal soot.
   kind: person
   skills:
-  - [Doctor, takes the load off her and rubs her aching back, Work]
-  - [Negotiation, offers her better pay for carrying a sword instead, Talk]
+  - [Negotiation, "offers her better pay, and fires that go out in the morning", Talk]
+  - [Leadership, promises her work that is finished now and then, Talk]
   holds: [recruit]
   rooms: [Bare beacon hill, Walls of firewood, Winding wall stairs]
-  after: She stands upright and stretches with a big smile, the load of firewood on the ground beside her.
+  after: She stands there with a clean face and a big smile, the brush over her shoulder.
 - name: Sleeping tower guard
   concept: A big orc woman in a long thick cloak, asleep on a stool with her chin on her chest and her spear in her arm.
   kind: person
@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: ["Guards' round room", Winding wall stairs]
   after: The stool stands there with the two bare needles and one short thread of wool.
-- name: Endless mead horn
-  concept: A silver drinking horn on a wooden stand, golden mead pouring out of it without end into a stone bowl below.
+- name: Golden candle snuffer
+  concept: A golden candle snuffer as long as a spear, held on a stand by two iron hooks, made to put out the eternal flame.
   kind: thing
   skills:
-  - [Athletics, "drinks faster than it pours, until it is empty for once", Work]
-  - [Lore, "says the old word for enough, and the horn obeys", Work]
+  - [Smithing, files through the two iron hooks, Work]
+  - [Lore, "says the old password of the tower guards, and the hooks open", Work]
   holds: [valuable item]
   rooms: [Room of old helmets, Passage in the wall]
-  after: The wooden stand is empty, over a stone bowl full of still mead.
+  after: The stand is empty, its two iron hooks open.
 - name: Eternal flame
   concept: A big blue flame in a stone bowl on a short pillar, burning without any wood and giving off a soft, kind light.
   kind: thing

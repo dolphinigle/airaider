@@ -34,9 +34,9 @@
    ]
   },
   {
-   "name": "Stranded ship",
-   "concept": "An old sailing ship lying on its side in a dried-up river, half full of ash.",
-   "ground": "Flat dry river mud",
+   "name": "Dead giant's helmet",
+   "concept": "The rusty iron helmet of a dead giant, as big as a house, lying in the ash with a stovepipe sticking out of it.",
+   "ground": "Flat grey ash",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -74,9 +74,9 @@
    ]
   },
   {
-   "name": "Quarry pit",
-   "concept": "A deep round pit cut into steps, with wooden cranes and ladders, and a red glow at its bottom.",
-   "ground": "A flat rock edge",
+   "name": "Ash sieves",
+   "concept": "A long row of wooden sieves as big as carts, standing on high legs, a neat pointed heap of fine ash under each.",
+   "ground": "Swept grey ash",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Skull with gold teeth",
-   "concept": "The giant horned skull of a demon, as high as a person, with a full row of solid gold teeth.",
+   "name": "Slag heap with gold drops",
+   "concept": "A heap of black slag as high as a person, with drops of pure gold in it like raisins in a cake.",
    "kind": "thing",
    "skills": [
     [
-     "Doctor",
-     "pulls the gold teeth, like any dentist",
+     "Mining",
+     "breaks the slag up and picks out the gold",
      "Work"
     ],
     [
-     "Mining",
-     "knocks the gold teeth out with hammer and chisel",
+     "Alchemy",
+     "crumbles the slag with acid until only the gold is left",
      "Work"
     ]
    ],
@@ -148,7 +148,7 @@
     "Ash dunes",
     "Giant ribs"
    ],
-   "after": "The skull grins without a single tooth."
+   "after": "Only a low heap of crumbled black slag is left, without one drop of gold."
   },
   {
    "name": "Hyena with a box",
@@ -171,7 +171,7 @@
    ],
    "rooms": [
     "Ash dunes",
-    "Stranded ship",
+    "Dead giant's helmet",
     "Jailers' hut"
    ],
    "after": "The hyena sits there with its tongue hanging out, and there is no box in its mouth."
@@ -209,7 +209,7 @@
    "skills": [
     [
      "Negotiation",
-     "bets that he cannot get out of his own shackles, and he puts them on",
+     "haggles with him until he puts the shackles on for a second chicken",
      "Talk"
     ],
     [
@@ -274,7 +274,7 @@
    ],
    "rooms": [
     "Rock breaking yard",
-    "Quarry pit",
+    "Ash sieves",
     "Ore shed"
    ],
    "after": "The handcart is empty except for a few broken handles.",
@@ -300,7 +300,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Stranded ship",
+    "Dead giant's helmet",
     "Glowing cracks"
    ],
    "after": "The black chair stands there with bare, empty windows."
@@ -326,7 +326,7 @@
    ],
    "rooms": [
     "Captives' camp",
-    "Quarry pit"
+    "Ash sieves"
    ],
    "after": "The barrel is empty, and one last drop hangs from the open tap."
   },
@@ -351,7 +351,7 @@
    ],
    "rooms": [
     "Overseers' tower",
-    "Quarry pit",
+    "Ash sieves",
     "Ash dunes"
    ],
    "after": "The arm of the catapult stands straight up, and the heap of rocks is gone."
@@ -427,7 +427,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Stranded ship",
+    "Dead giant's helmet",
     "Ore shed"
    ],
    "after": "It sits there with its jaws tied shut with rope, a little smoke coming out of its nose."

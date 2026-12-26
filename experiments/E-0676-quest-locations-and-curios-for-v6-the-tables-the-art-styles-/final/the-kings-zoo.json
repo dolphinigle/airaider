@@ -254,18 +254,18 @@
    "after": "Its shell is smooth and clean, and it smiles with its eyes closed."
   },
   {
-   "name": "Souvenir stall",
-   "concept": "A little striped stall full of cloth lions, painted fans and paper crowns for the visitors.",
+   "name": "Tub of peacock feathers",
+   "concept": "A tall golden tub full of long peacock feathers, picked up one by one from the floor of the aviary.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "sews up the torn cloth lions and packs everything",
+     "binds them into fine fans for rich ladies",
      "Work"
     ],
     [
      "Artistry",
-     "paints the faded fans fresh and packs everything",
+     "sorts them by colour and ties them into big bunches",
      "Work"
     ]
    ],
@@ -276,7 +276,7 @@
     "Golden zoo gate",
     "Giant aviary"
    ],
-   "after": "The shelves of the stall are bare."
+   "after": "The golden tub is empty except for one short feather."
   },
   {
    "name": "Monkey with a crown",
@@ -304,29 +304,29 @@
    "after": "It sits on the post bareheaded and scratches its head."
   },
   {
-   "name": "Dusty unicorn",
-   "concept": "A white unicorn with a dusty coat, its long mane full of knots and burrs and its silver horn only faintly glowing.",
-   "kind": "animal",
+   "name": "Elephant's birthday cake",
+   "concept": "A cake as wide as a cartwheel on a low table, made of bread, bananas and honey for the elephant's birthday.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "brushes it until it shines, and it touches everyone's wounds with its horn",
-     "Work"
+     "Cooking",
+     "cuts it into big pieces and serves everyone",
+     "Work, then all Rest"
     ],
     [
      "Nature",
-     "picks every burr out of its mane, and it touches everyone's wounds with its horn",
-     "Work"
+     "adds a layer of healing berries and shares it with everyone",
+     "Work, then all Rest"
     ]
    ],
    "holds": [
     "heals the squad"
    ],
    "rooms": [
-    "Unicorn stable",
-    "Giant aviary"
+    "Animal kitchen",
+    "Elephant house"
    ],
-   "after": "It stands there clean and white with a smooth, shining mane, its eyes half closed and its horn glowing brightly."
+   "after": "Only crumbs and banana skins are left on the low table."
   },
   {
    "name": "Cabinet of sleeping darts",
@@ -432,35 +432,30 @@
    "classic": "chained beast"
   },
   {
-   "name": "Strict ticket seller",
-   "concept": "A strict man in a royal uniform, sitting in a small booth behind a striped barrier and demanding tickets.",
-   "kind": "person",
+   "name": "Python after lunch",
+   "concept": "An enormous spotted python lying across the way between two posts, a thick bulge in its middle, too full to move.",
+   "kind": "animal",
    "skills": [
     [
-     "Negotiation",
-     "talks him into a big discount for groups",
-     "Talk"
+     "Doctor",
+     "gives it a spoonful of stomach drops, and it crawls aside",
+     "Work"
     ],
     [
-     "Lore",
-     "knows the old law that entry is free on the king's birthday",
-     "Talk"
-    ],
-    [
-     "Leadership",
-     "inspects his uniform like the king's own officer",
-     "Talk"
+     "Animal Handling",
+     "rubs its belly until it burps and crawls aside",
+     "Work"
     ]
    ],
    "holds": [
     "danger: the quest ends"
    ],
    "rooms": [
-    "Golden zoo gate",
     "King's viewing pavilion",
-    "Hippo bath"
+    "Hippo bath",
+    "Row of broken cages"
    ],
-   "after": "He salutes from his booth, and the barrier points straight up."
+   "after": "It lies in a neat coil beside one post, fast asleep, and the way between the posts is free."
   }
  ]
 }

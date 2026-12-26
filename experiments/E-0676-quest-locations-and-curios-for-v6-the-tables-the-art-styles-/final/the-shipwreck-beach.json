@@ -76,8 +76,8 @@
    ]
   },
   {
-   "name": "Inside a broken ship",
-   "concept": "The belly of a wrecked ship, its curved ribs like a long hall, with daylight falling through the holes in its planks.",
+   "name": "Room on its side",
+   "concept": "The inside of a ship that lies on its side, with a door in the ceiling, and tables and hammocks sticking out of the wall.",
    "ground": "Sandy old planks",
    "cover": "indoors",
    "holds": [
@@ -205,17 +205,17 @@
   },
   {
    "name": "Wreck looter",
-   "concept": "An elf woman with a drowned man's gold watches on her arms, kneeling beside an upright iron anchor and counting stolen rings.",
+   "concept": "An elf woman in wet trousers, kneeling beside an upright iron anchor and going through a drowned passenger's suitcase.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "bets that she cannot lift the anchor, and chains her to it while she tries",
+     "gives her the anchor as her share of the wreck, and chains her wrists around it at once",
      "Talk"
     ],
     [
      "Intimidation",
-     "roars at her to drop the rings and put her arms around the anchor",
+     "roars at her to leave the suitcase and put her arms around the anchor",
      "Angry"
     ]
    ],
@@ -255,18 +255,18 @@
    "after": "The snails sit on a clean grey rock, and the purple dye is gone."
   },
   {
-   "name": "Mast full of mussels",
-   "concept": "The stump of a mast standing in the sand, covered from top to bottom with fat blue mussels.",
+   "name": "Crate of ship's pulleys",
+   "concept": "An open crate half sunk in the sand, full of good wooden pulleys with brass hooks.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "picks the ones that are tightly shut, for only those are good",
+     "Crafting",
+     "tries every wheel and packs the ones that still turn",
      "Work"
     ],
     [
-     "Athletics",
-     "climbs up and scrapes them all into a sack",
+     "Smithing",
+     "scrapes the green off the brass hooks and packs them up",
      "Work"
     ]
    ],
@@ -277,7 +277,7 @@
     "Grey beach",
     "Field of anchors"
    ],
-   "after": "The mast stands there bare, with a few broken shells at its foot."
+   "after": "The crate is empty except for wet sand."
   },
   {
    "name": "Skeleton parrot",
@@ -376,7 +376,7 @@
    ],
    "rooms": [
     "Washed-up cargo",
-    "Inside a broken ship"
+    "Room on its side"
    ],
    "after": "The fish bones lie still in the barrel with closed mouths."
   },
@@ -426,7 +426,7 @@
    ],
    "rooms": [
     "Ship in the cliff",
-    "Inside a broken ship"
+    "Room on its side"
    ],
    "after": "Its claws are pulled in, and the skull looks out of two dark, empty eyes."
   },

@@ -65,8 +65,8 @@
    ]
   },
   {
-   "name": "Prince's dressing room",
-   "concept": "A bright room with tall mirrors, hundreds of silk coats in every colour and a whole wall of hats with feathers.",
+   "name": "Prince's hat room",
+   "concept": "A bright room with nothing but the Prince's hats on golden stands, shaped like ships, shells, palm trees and pineapples.",
    "ground": "Pale blue carpet",
    "cover": "indoors",
    "holds": [
@@ -300,7 +300,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Prince's dressing room",
+    "Prince's hat room",
     "Hall of islands"
    ],
    "after": "The globe stands there with its blue seas empty, without a single ship."
@@ -402,7 +402,7 @@
    "rooms": [
     "Court of twelve fountains",
     "Sea breeze pavilion",
-    "Prince's dressing room"
+    "Prince's hat room"
    ],
    "after": "He writes busily on his scroll with the tip of his tongue between his closed lips."
   },

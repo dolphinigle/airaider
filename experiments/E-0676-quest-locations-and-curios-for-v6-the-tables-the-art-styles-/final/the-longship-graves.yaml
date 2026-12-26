@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Upturned ship house, Row of planted oars]
   after: She sits happily beside the scraped-out pot, both hands on her belly.
-- name: Ghost of a hero
-  concept: A see-through giant of a warrior in a winged helmet, sitting on a stone with his chin on his axe, bored to death.
+- name: Bored ghost hero
+  concept: A see-through giant in a winged helmet at a small ghostly table, playing a board game against himself and bored to death.
   kind: person
   skills:
   - [Leadership, asks him to come along to one last battle, Talk]
   - [Lore, "tells all his old deeds, until he wants to do one more", Talk]
   holds: [next fight easier]
   rooms: [Hill of dragon heads, Burnt funeral ship]
-  after: He sits up straight and shines bright blue, his axe lifted high.
+  after: He stands at the table and shines bright blue, his axe lifted high.
   classic: ghost of a hero
 - name: Rowing ghost boat
   concept: A small half-buried boat with six long oars that beat wildly through the air, as if a crew were rowing it.

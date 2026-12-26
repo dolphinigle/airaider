@@ -48,8 +48,8 @@ rooms:
   ground: Cool flat bricks
   cover: indoors
   holds: [fight, curio]
-- name: Sunflower court
-  concept: A walled garden full of sunflowers as high as houses, all turned towards the golden dome.
+- name: Mirror flower court
+  concept: A walled garden planted with tall golden poles, each with a round mirror like a flower, all turned towards the golden dome.
   ground: Dry yellow earth
   cover: outdoors
   holds: [fight, curio]
@@ -91,7 +91,7 @@ curios:
   holds: [recruit]
   rooms: [Striped corridor, Hall of pillars]
   after: Her eyes are clear and brown again, and she grins, the broken halo and two dead candles at her feet.
-- name: Fake priest
+- name: Fake priest with sausage
   concept: A big orc in a priest's robe that is far too small for him, roasting a sausage over a stand of holy candles.
   kind: person
   skills:
@@ -108,7 +108,7 @@ curios:
   - [Alchemy, fills it into dark bottles before it fades, Work]
   - [Cooking, "ladles it into jars, as one does with honey", Work]
   holds: [material]
-  rooms: [Cellar of sunlight jars, Sunflower court]
+  rooms: [Cellar of sunlight jars, Mirror flower court]
   after: The marble basin is empty and dull, with no light left in it.
 - name: Cloth with a golden sun
   concept: A wooden sewing frame as high as a person, with a white silk cloth and a half-finished golden sun on it.
@@ -155,7 +155,7 @@ curios:
   - [Animal Handling, coos to them until they all settle down to sleep, Talk]
   - [Intimidation, roars so loudly that they all hide their heads, Angry]
   holds: ["danger: everyone is hurt"]
-  rooms: [Sunbathing roof, Sunflower court]
+  rooms: [Sunbathing roof, Mirror flower court]
   after: The doves sit around the bird bath in a quiet row, their heads under their wings.
 - name: Priestess with a dove
   concept: A priestess in white and gold, holding up a white dove with a letter to the angels tied to its leg.

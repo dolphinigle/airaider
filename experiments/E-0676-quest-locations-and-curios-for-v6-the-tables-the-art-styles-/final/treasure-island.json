@@ -46,7 +46,7 @@
   },
   {
    "name": "Captains' graves",
-   "concept": "A low dune with a long row of wooden crosses, each one wearing the hat of a dead pirate captain.",
+   "concept": "A low dune with a long row of graves, an old ship's steering wheel standing on each one as its gravestone.",
    "ground": "Dry wind-blown sand",
    "cover": "outdoors",
    "holds": [
@@ -204,18 +204,18 @@
    "after": "She stands on the heap with a big grin and her shovel over her shoulder."
   },
   {
-   "name": "Sunbathing pirate",
-   "concept": "A big orc pirate with golden earrings, lying asleep on a heap of warm sand with his hat over his face.",
+   "name": "Pirate with a sieve",
+   "concept": "A big orc pirate with golden earrings, kneeling and shaking the whole beach through a kitchen sieve, a high heap of sand behind him.",
    "kind": "person",
    "skills": [
     [
      "Mining",
-     "shovels sand over him while he snores, then ties his hands",
+     "shovels the whole heap down on him in one go, then ties his hands",
      "Work"
     ],
     [
      "Roguery",
-     "creeps up, ties his hands and covers him with sand",
+     "creeps around the heap and pushes it over on him, then ties his hands",
      "Walk"
     ]
    ],
@@ -226,7 +226,7 @@
     "One-palm island",
     "Diggers' sail camp"
    ],
-   "after": "Only his furious head and his roped hands look out of the heap of sand, and his hat sits crooked.",
+   "after": "Only his furious head and his roped hands look out of the heap of sand, the sieve on his head like a helmet.",
    "classic": "pirate; buried in sand to the neck"
   },
   {

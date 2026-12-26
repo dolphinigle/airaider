@@ -139,15 +139,15 @@ curios:
   rooms: [Fern ledge, Cave of foolish wishes]
   after: The little well is dark and dry, with only the ribbons moving on its roof.
   classic: wishing well
-- name: Stand of lucky charms
-  concept: A wooden stand hung with horseshoes, four-leaf clovers and lucky coins on strings.
+- name: Letter box for wishes
+  concept: A red letter box on a post for wishes to the fairy of the well, with paper and a pencil on a string.
   kind: thing
   skills:
-  - [Tailoring, "sews a lucky charm into everyone's clothes", Work]
-  - [Spirit, blesses the charms and hangs one around every neck, Work]
+  - [Lore, "knows the old words that no wish fairy can refuse, and writes them down", Work]
+  - [Artistry, draws such a lovely picture of an easy fight that the fairy grants it, Work]
   holds: [next fight easier]
   rooms: [Wall of wish letters, Ledge of crutches]
-  after: The wooden stand is bare.
+  after: Soft golden light shines out of the slot of the letter box.
 - name: Coin-spitting fountain
   concept: A fountain in the shape of a fat stone fish that spits out coins instead of water, as hard as sling stones.
   kind: thing
@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Dark lower stairs, First stairs down, Fern ledge]
   after: He smiles with a thick scarf around his neck and a finger on his lips.
-- name: Whirling well crank
-  concept: A wooden well winch with an iron crank, whirling around by itself so fast that it would break an arm.
-  kind: thing
+- name: Woman throwing coins
+  concept: A stout woman with a sack of heavy coins, throwing them over her shoulder with all her strength and never looking behind her.
+  kind: person
   skills:
-  - [Melee, rams an iron bar into the wheel with one strong thrust, Attack]
-  - [Smithing, jams an iron bar into the wheel at the right moment, Work]
+  - [Negotiation, tells her that one coin is enough for one wish, Talk]
+  - [Ranged, "throws the next coin for her, far down into the middle of the well", Work]
   holds: ["danger: one injury"]
-  rooms: [Rim of the giant well, Giant bucket landing]
-  after: The winch stands still, with an iron bar stuck in its wheel.
+  rooms: [Rim of the giant well, Giant bucket landing, Fern ledge]
+  after: She sits on her sack with folded hands and closed eyes, wishing with all her heart.
 - name: Giant stone coin
   concept: A round stone coin twice as high as a person, stuck upright between two posts so that nobody can get past.
   kind: thing

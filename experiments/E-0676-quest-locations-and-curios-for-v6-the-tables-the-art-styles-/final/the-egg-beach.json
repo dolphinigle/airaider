@@ -380,13 +380,13 @@
    "after": "Only the wet heap of seaweed is left, without a single flea."
   },
   {
-   "name": "Egg watcher",
-   "concept": "A pale man with two long insect feelers on his forehead, sitting on a stool with a big rattle to wake the eggs.",
+   "name": "Man sitting on egg",
+   "concept": "A pale man with two long insect feelers on his forehead, sitting on a giant egg like a hen, and the egg is already cracking.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "promises him that nobody will touch a single egg",
+     "persuades him that the egg needs fresh cool air",
      "Talk"
     ],
     [
@@ -402,7 +402,7 @@
     "Glowing egg cave",
     "Field of eggs"
    ],
-   "after": "He sits there with a relieved smile, the rattle lying in his lap."
+   "after": "He stands beside the egg and stretches his back, and the egg is cold and still."
   },
   {
    "name": "Crab in a boat",

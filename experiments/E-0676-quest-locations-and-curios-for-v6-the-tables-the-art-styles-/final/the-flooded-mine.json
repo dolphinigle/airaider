@@ -55,9 +55,9 @@
    ]
   },
   {
-   "name": "Boat tunnel",
-   "concept": "A straight brick tunnel with black water along it like a canal, and a row of small rowing boats tied to its wall.",
-   "ground": "A wet stone bank",
+   "name": "Pump tunnel",
+   "concept": "A straight brick tunnel with a long row of rusty hand pumps, black water running off in a wooden channel below them.",
+   "ground": "Wet worn bricks",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -178,18 +178,18 @@
    "after": "He sits eating on an old barrel, and the iron box is gone."
   },
   {
-   "name": "Woman in a well",
-   "concept": "A round stone well with a broken winch, a soaking wet catfolk woman holding on to its edge with both hands.",
+   "name": "Woman on a well winch",
+   "concept": "A round stone well, full to the brim, a soaking wet catfolk woman clinging to the winch above it with arms and legs.",
    "kind": "person",
    "skills": [
     [
      "Athletics",
-     "grabs her by both arms and pulls her out",
+     "lifts her off the winch and sets her down on dry ground",
      "Work"
     ],
     [
      "Survival",
-     "lets down a rope with loops in it for her feet",
+     "lays a plank across the well, and she steps down onto it",
      "Work"
     ]
    ],
@@ -200,7 +200,7 @@
     "Ladder shaft",
     "Flooded hall"
    ],
-   "after": "She sits on the edge of the well, laughing and pouring the water out of her boot.",
+   "after": "She stands beside the well, laughing and pouring the water out of her boot.",
    "classic": "person in a pit or well"
   },
   {
@@ -209,14 +209,9 @@
    "kind": "person",
    "skills": [
     [
-     "Roguery",
-     "sneaks up and snaps the irons shut before he looks up",
-     "Walk"
-    ],
-    [
-     "Intimidation",
-     "roars at him to put the irons on himself",
-     "Angry"
+     "Spirit",
+     "calls the ghosts of all his miners, and he begs to be put in irons",
+     "Attack"
     ],
     [
      "Leadership",
@@ -231,7 +226,7 @@
     "Silver vein cave",
     "Mine yard"
    ],
-   "after": "He sits on the keg with a sour face, his wrists in irons and a heavy iron ball chained to his ankle."
+   "after": "He sits on the keg with a sour face, his wrists in irons and a ghost's dented miner's helmet jammed down to his eyebrows."
   },
   {
    "name": "Crystal mine cart",
@@ -378,7 +373,7 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Boat tunnel",
+    "Pump tunnel",
     "Great water wheel"
    ],
    "after": "Two thick beams press against the planks, and not one drop comes through."
@@ -454,7 +449,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Boat tunnel",
+    "Pump tunnel",
     "Collapsed tunnel",
     "Rail tunnel"
    ],

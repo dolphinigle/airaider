@@ -14,7 +14,7 @@
    ]
   },
   {
-   "name": "Glacier crevasse",
+   "name": "Bottom of the crevasse",
    "concept": "The bottom of a crack in the glacier, so deep and narrow that its blue walls leave only a thin strip of sky.",
    "ground": "Packed snow",
    "cover": "half covered",
@@ -147,7 +147,7 @@
     "gold"
    ],
    "rooms": [
-    "Glacier crevasse",
+    "Bottom of the crevasse",
     "Wavy ice cave"
    ],
    "after": "The burst sack lies there wet and empty, in a puddle with a few bits of ice."
@@ -204,18 +204,18 @@
    "classic": "person frozen in ice"
   },
   {
-   "name": "Looter with a sledge",
-   "concept": "A slim elf man in white furs, tying a heap of old helmets and silver cups onto his long sledge.",
+   "name": "Looter in sleeping bag",
+   "concept": "A slim elf man in white furs, sitting in a thick fur sleeping bag and counting stolen silver cups.",
    "kind": "person",
    "skills": [
     [
      "Intimidation",
-     "roars at him to lie down on the sledge, and ties him on",
+     "roars like a snow bear, and he hides in his sleeping bag and is laced in",
      "Angry"
     ],
     [
      "Roguery",
-     "sneaks up, trips him onto the sledge and pulls the ropes tight",
+     "sneaks up from behind and pulls all the laces tight",
      "Walk"
     ]
    ],
@@ -226,7 +226,7 @@
     "Ice shaft",
     "Forest under the ice"
    ],
-   "after": "He lies on top of his loot, tied to his own sledge like a parcel, with roped hands and a sour face."
+   "after": "He sits laced up to his chin in his own sleeping bag like a caterpillar, his roped hands sticking out at the top, looking sour."
   },
   {
    "name": "Frost crystal",
@@ -255,18 +255,18 @@
    "classic": "frost crystal"
   },
   {
-   "name": "Stack of brown cheeses",
-   "concept": "A wooden shelf stand full of big square brown cheeses, each with a white cap of frost.",
+   "name": "Row of frozen geese",
+   "concept": "A dozen frozen geese standing in a straight row on a board, as stiff as soldiers.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "tries a slice of each and packs the good ones",
+     "picks out the fat ones and packs them in snow",
      "Work"
     ],
     [
-     "Lore",
-     "reads the cheesemakers' marks and takes the finest ones",
+     "Tailoring",
+     "sews thick sacks that keep them frozen on the way",
      "Work"
     ]
    ],
@@ -277,22 +277,22 @@
     "Raiders' ice larder",
     "Raiders' ice camp"
    ],
-   "after": "The shelves of the stand are empty except for a few brown crumbs."
+   "after": "The board is empty except for a few white feathers."
   },
   {
-   "name": "Owl in a helmet",
-   "concept": "A white snow owl sitting in an upturned silver helmet, which it uses as its nest, on a low rock.",
-   "kind": "animal",
+   "name": "Raider knitting with gold",
+   "concept": "A big bearded raider sitting on a block of ice and knitting a sock out of real gold thread, his tongue between his teeth.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "lifts it gently out of the helmet into a nest of wool",
+     "Tailoring",
+     "shows him that gold thread scratches, and gives him soft wool for it",
      "Work"
     ],
     [
-     "Tailoring",
-     "knits it a softer nest of wool, and it moves house at once",
-     "Work"
+     "Negotiation",
+     "trades him a big ball of warm wool for the gold thread",
+     "Talk"
     ]
    ],
    "holds": [
@@ -302,7 +302,7 @@
     "Glacier mouth",
     "Forest under the ice"
    ],
-   "after": "It sits on the rock with half-closed eyes in a soft nest of wool, and the helmet is gone."
+   "after": "He knits happily on at a sock of soft grey wool."
   },
   {
    "name": "Little snow house",
@@ -324,24 +324,24 @@
     "heals the squad"
    ],
    "rooms": [
-    "Glacier crevasse",
+    "Bottom of the crevasse",
     "Frost needle cave"
    ],
    "after": "The lamp inside has burned out, and the furs are pressed flat."
   },
   {
-   "name": "Raiders' sword barrel",
-   "concept": "An open barrel full of the raiders' swords, their handles sticking out of it on all sides.",
+   "name": "Bundle of narwhal tusks",
+   "concept": "Six long twisted narwhal tusks, tied together and standing upright on a small sledge, as sharp as spears.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "fills it up with thin soup, which freezes solid at once",
+     "Survival",
+     "winds leather around them for a good grip, as ice hunters do",
      "Work"
     ],
     [
-     "Survival",
-     "pours meltwater over the swords, and they freeze together",
+     "Crafting",
+     "fits a wooden handle to each, and everyone has a spear",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Ice shaft",
     "Raiders' ice camp"
    ],
-   "after": "The barrel is one solid block of ice, with the sword handles frozen fast in it."
+   "after": "The small sledge stands there empty."
   },
   {
    "name": "Cracking ice pillar",
@@ -449,7 +449,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Glacier crevasse",
+    "Bottom of the crevasse",
     "Forest under the ice",
     "Raiders' ice larder"
    ],

@@ -33,8 +33,8 @@ rooms:
   ground: Wet red tiles
   cover: indoors
   holds: [fight, curio]
-- name: Prince's dressing room
-  concept: A bright room with tall mirrors, hundreds of silk coats in every colour and a whole wall of hats with feathers.
+- name: Prince's hat room
+  concept: A bright room with nothing but the Prince's hats on golden stands, shaped like ships, shells, palm trees and pineapples.
   ground: Pale blue carpet
   cover: indoors
   holds: [fight, curio]
@@ -129,7 +129,7 @@ curios:
   - [Smithing, bends the tiny silver claws open that hold the ships, Work]
   - [Crafting, unscrews the ruby ships one by one, Work]
   holds: [valuable item]
-  rooms: ["Prince's dressing room", Hall of islands]
+  rooms: [Prince's hat room, Hall of islands]
   after: The globe stands there with its blue seas empty, without a single ship.
 - name: Fountain of fruit juice
   concept: A small silver fountain with three bowls, one above the other, running with cold red fruit juice, slices of orange around its edge.
@@ -165,7 +165,7 @@ curios:
   - [Negotiation, "orders a longer poem from him, to be finished in silence", Talk]
   - [Intimidation, growls that the next verse had better be a quiet one, Angry]
   holds: ["danger: next fight harder"]
-  rooms: [Court of twelve fountains, Sea breeze pavilion, "Prince's dressing room"]
+  rooms: [Court of twelve fountains, Sea breeze pavilion, Prince's hat room]
   after: He writes busily on his scroll with the tip of his tongue between his closed lips.
 - name: Goldfish with teeth
   concept: A marble basin on a foot, full of fat goldfish with far too many teeth, jumping up and snapping at every passing hand.

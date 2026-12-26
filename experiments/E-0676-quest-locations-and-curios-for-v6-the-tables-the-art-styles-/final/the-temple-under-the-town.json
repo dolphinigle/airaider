@@ -4,7 +4,7 @@
  "land": "Caves",
  "rooms": [
   {
-   "name": "Potato cellar",
+   "name": "Cellar with a hole",
    "concept": "An ordinary house cellar with potato crates and jam jars, and candlelight shining through a hole in its back wall.",
    "ground": "Swept old bricks",
    "cover": "indoors",
@@ -128,18 +128,18 @@
  ],
  "curios": [
   {
-   "name": "Cult treasurer",
-   "concept": "A thin man in a red robe at a small desk, counting the members' gold into neat piles.",
+   "name": "Cult's cake seller",
+   "concept": "A friendly grey-haired man in a red robe behind a table of cakes with little horns, a bowl full of gold beside him.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "asks for an unhappy member's money back, with interest",
+     "complains about a hair in the cake until he hands over the bowl",
      "Talk"
     ],
     [
      "Intimidation",
-     "bangs on the desk and roars for the gold",
+     "roars for the money of everyone with a stomach ache",
      "Angry"
     ]
    ],
@@ -151,7 +151,7 @@
     "Robe room",
     "Candle store"
    ],
-   "after": "He sits at the bare desk with his head in his hands."
+   "after": "He sits behind his cakes with his head in his hands, and the bowl is empty."
   },
   {
    "name": "Knitting lady",
@@ -173,7 +173,7 @@
     "loot box"
    ],
    "rooms": [
-    "Potato cellar",
+    "Cellar with a hole",
     "Joined cellars"
    ],
    "after": "She knits on with a smile, her feet up on a soft cushion."
@@ -199,7 +199,7 @@
    ],
    "rooms": [
     "Joined cellars",
-    "Potato cellar"
+    "Cellar with a hole"
    ],
    "after": "She grins, the frying pan over her shoulder and a travel bag on her back."
   },
@@ -281,19 +281,19 @@
    "classic": "candles"
   },
   {
-   "name": "Dagger under glass",
-   "concept": "A golden dagger with rubies on a red cushion, under a glass cover on a small stone column.",
+   "name": "Golden dagger in a cheese",
+   "concept": "The cult's golden sacrifice dagger, stuck in a half-eaten round cheese on a small table.",
    "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "lifts the glass without a sound and puts it back",
+     "Cooking",
+     "puts a proper cheese knife in its place",
      "Work"
     ],
     [
-     "Magic",
-     "draws the dagger right through the glass",
-     "Attack"
+     "Roguery",
+     "swaps it for a kitchen knife, so that nobody notices",
+     "Work"
     ]
    ],
    "holds": [
@@ -303,21 +303,21 @@
     "Secret meeting room",
     "Old town crypt"
    ],
-   "after": "There is only the red cushion left under the glass."
+   "after": "A plain kitchen knife sticks in the cheese in its place."
   },
   {
-   "name": "Full larder shelf",
-   "concept": "A wooden shelf on four feet, full of ham, cheese, bread and jars of jam.",
+   "name": "Bowl of potato salad",
+   "concept": "A small table with a huge bowl of potato salad, plates and forks, brought along for the cult's evening meeting.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "makes thick sandwiches for everyone",
+     "Survival",
+     "shares it out fairly and lets everyone rest a while",
      "Work, then all Rest"
     ],
     [
-     "Survival",
-     "shares out what gives the most strength",
+     "Doctor",
+     "binds everyone's wounds and makes them eat two helpings",
      "Work, then all Rest"
     ]
    ],
@@ -325,10 +325,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Potato cellar",
+    "Cellar with a hole",
     "Joined cellars"
    ],
-   "after": "The shelf is empty except for crumbs and a few licked-out jars."
+   "after": "The huge bowl is empty, with a stack of used plates beside it."
   },
   {
    "name": "Basket of red robes",
@@ -356,18 +356,18 @@
    "after": "The laundry basket is empty."
   },
   {
-   "name": "Kettle of boiling wax",
-   "concept": "A big iron kettle of boiling red wax, hanging crooked over a fire from a chain that is about to break.",
+   "name": "Idol with six knives",
+   "concept": "A red stone idol as tall as a person, whirling a curved knife around itself in each of its six arms.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "lifts it down with two long iron hooks",
+     "throws an iron chain around its arms and hammers it shut",
      "Work"
     ],
     [
      "Athletics",
-     "lifts it down with thick rags and strong arms",
+     "jumps in from behind and pulls an iron chain tight around all its arms",
      "Work"
     ]
    ],
@@ -378,7 +378,7 @@
     "Candle store",
     "Barred arches"
    ],
-   "after": "The kettle stands safely on the ground, and the wax in it is hard and smooth."
+   "after": "An iron chain holds all six arms tight against its body."
   },
   {
    "name": "Blood altar",
@@ -433,30 +433,30 @@
    "after": "She waves everybody through, and the iron stands cold in the bucket of water."
   },
   {
-   "name": "Door with two eyes",
-   "concept": "An iron door in its stone frame, two suspicious eyes looking out through a small open hatch.",
-   "kind": "person",
+   "name": "Stove in the archway",
+   "concept": "A black iron kitchen stove as high as a person, which the cultists have pushed into a brick archway to hide the way.",
+   "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "whispers the password, overheard upstairs",
-     "Talk"
+     "Athletics",
+     "pushes it out of the archway with one shoulder",
+     "Work"
     ],
     [
-     "Leadership",
-     "scolds the guard in the voice of a high priest who is late",
-     "Talk"
+     "Crafting",
+     "rolls it out of the archway on three broomsticks",
+     "Work"
     ]
    ],
    "holds": [
     "danger: the quest ends"
    ],
    "rooms": [
-    "Secret stairs",
-    "Sewer canal",
-    "Joined cellars"
+    "Cellar with a hole",
+    "Joined cellars",
+    "Secret stairs"
    ],
-   "after": "The door stands wide open."
+   "after": "The stove stands beside the archway, and the way through is free."
   }
  ]
 }

@@ -127,19 +127,19 @@
  ],
  "curios": [
   {
-   "name": "Woman with a stuck arm",
-   "concept": "An annoyed elf woman in travelling clothes, her arm stuck up to the elbow in the open mouth of a stone fox.",
+   "name": "Woman paid with leaves",
+   "concept": "An elf woman in travelling clothes, sitting on a stone and shaking dry leaves out of her purse, for a fox has paid her with false coins.",
    "kind": "person",
    "skills": [
     [
-     "Cooking",
-     "rubs her arm with butter, and it slips out",
-     "Work"
+     "Negotiation",
+     "offers her good pay in real coins, and lets her bite on one",
+     "Talk"
     ],
     [
-     "Mining",
-     "chips the inside of the stone mouth a little wider",
-     "Work"
+     "Leadership",
+     "tells her that everybody has been fooled by a fox once",
+     "Talk"
     ]
    ],
    "holds": [
@@ -149,7 +149,7 @@
     "Slope of stone foxes",
     "Foot of the mossy stair"
    ],
-   "after": "She stands beside the stone fox, laughing and holding up her free arm."
+   "after": "She stands there laughing, a travel bag on her back and the dry leaves scattered around her feet."
   },
   {
    "name": "Fox mask priestess",

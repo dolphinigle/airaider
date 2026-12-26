@@ -65,8 +65,8 @@
    ]
   },
   {
-   "name": "Star pool",
-   "concept": "A dark round hall with a still pool full of shining stars, though there are none above it.",
+   "name": "Hall of counted sheep",
+   "concept": "A dark round hall with hundreds of white sheep painted on its wall, all jumping over the same little fence.",
    "ground": "Smooth black stone",
    "cover": "indoors",
    "holds": [
@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Hall of floating doors",
-   "concept": "A violet hall with doors of every colour floating in the air, light shining through their cracks.",
+   "name": "Hall of giant keyholes",
+   "concept": "A violet hall whose walls are full of keyholes as big as gates, light in another colour shining through each.",
    "ground": "Polished violet stone",
    "cover": "indoors",
    "holds": [
@@ -95,8 +95,8 @@
    ]
   },
   {
-   "name": "Room of bottled dreams",
-   "concept": "A tall round room with shelves full of glass jars, a small glowing dream floating in each.",
+   "name": "Room of caged dreams",
+   "concept": "A tall round room full of silver birdcages, a small glowing dream floating in each like a pink cloud.",
    "ground": "Dark blue tiles",
    "cover": "indoors",
    "holds": [
@@ -222,24 +222,24 @@
     "captive"
    ],
    "rooms": [
-    "Room of bottled dreams",
+    "Room of caged dreams",
     "Hall of beds"
    ],
    "after": "She sits there grumpily with roped hands, tied up in the pillowcase to her waist."
   },
   {
-   "name": "Fallen star",
-   "concept": "A glowing golden star as big as a cart wheel, stuck in a heap of broken marble.",
+   "name": "Melting clock",
+   "concept": "A big silver clock as soft as warm cheese, hanging over a broken marble column and dripping slowly.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "breaks it into pieces with hammer and tongs",
+     "cuts the soft silver up with big shears",
      "Work"
     ],
     [
      "Mining",
-     "chips it out of the marble piece by piece",
+     "scrapes the soft silver off with a flat shovel",
      "Work"
     ]
    ],
@@ -247,10 +247,10 @@
     "material"
    ],
    "rooms": [
-    "Star pool",
+    "Hall of counted sheep",
     "Stairs to nowhere"
    ],
-   "after": "Only the heap of broken marble is left, with a little gold dust on it."
+   "after": "Only the two hands of the clock lie on the broken column."
   },
   {
    "name": "Cloud spinning wheel",
@@ -272,24 +272,24 @@
     "goods"
    ],
    "rooms": [
-    "Hall of floating doors",
+    "Hall of giant keyholes",
     "Cloud garden"
    ],
    "after": "The spinning wheel stands empty, without any cloud or yarn."
   },
   {
-   "name": "Hand with a crystal ball",
-   "concept": "A big stone hand rising from the ground, its fingers closed around a shining crystal ball.",
+   "name": "Jumping golden sheep",
+   "concept": "A little golden sheep jumping back and forth over a small white fence, and everyone who counts along falls asleep.",
    "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "tickles it with a feather until it opens",
+     "Athletics",
+     "catches it with both hands in the middle of its jump",
      "Work"
     ],
     [
-     "Doctor",
-     "presses the spot on the wrist that makes every hand open",
+     "Roguery",
+     "looks away, counts nothing and snatches it out of the air",
      "Work"
     ]
    ],
@@ -298,9 +298,9 @@
    ],
    "rooms": [
     "Wall of closed eyes",
-    "Star pool"
+    "Hall of counted sheep"
    ],
-   "after": "The stone hand is open and empty."
+   "after": "The small white fence stands there alone."
   },
   {
    "name": "Cloud bed",
@@ -323,23 +323,23 @@
    ],
    "rooms": [
     "Wall of closed eyes",
-    "Star pool"
+    "Hall of counted sheep"
    ],
    "after": "The bed is rumpled, with the dents of several sleepers in it."
   },
   {
-   "name": "Pot of black coffee",
-   "concept": "A big coffee pot steaming on a small iron stove, with a row of little cups.",
+   "name": "Torn dream catcher",
+   "concept": "A dream catcher as big as a wagon wheel on a wooden stand, its web torn open in the middle.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "brews it so strong that everyone is wide awake",
+     "Lore",
+     "knows the old pattern and knots it, and it catches the spells of the cultists",
      "Work"
     ],
     [
      "Survival",
-     "makes it as black as on a night watch, and nobody will nod off",
+     "mends the web with snare knots, and it catches the spells of the cultists",
      "Work"
     ]
    ],
@@ -348,24 +348,24 @@
    ],
    "rooms": [
     "Twisted corridor",
-    "Room of bottled dreams"
+    "Room of caged dreams"
    ],
-   "after": "The coffee pot lies on its side, and all the cups are empty."
+   "after": "The web is whole again and shines softly like the moon."
   },
   {
-   "name": "Little thundercloud",
-   "concept": "A dark thundercloud as big as a cow, sitting on the ground with small lightning crackling around it.",
+   "name": "Winged slippers",
+   "concept": "A dozen slippers with little wings, whirling around a tall bedpost and kicking everybody who comes near.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "lets it rain itself out",
-     "Attack"
+     "Ranged",
+     "throws a net over all of them and ties them to the bedpost",
+     "Work"
     ],
     [
-     "Ranged",
-     "shoots an arrow with a wire through it, and the lightning runs off into the ground",
-     "Attack"
+     "Crafting",
+     "catches one after another and ties it to the bedpost",
+     "Work"
     ]
    ],
    "holds": [
@@ -376,7 +376,7 @@
     "Stairs to nowhere",
     "Cloud garden"
    ],
-   "after": "The cloud is white and fluffy, with no lightning left."
+   "after": "All the slippers hang tied to the bedpost, their wings folded."
   },
   {
    "name": "Floating eye",
@@ -399,36 +399,36 @@
    ],
    "rooms": [
     "Wall of closed eyes",
-    "Room of bottled dreams"
+    "Room of caged dreams"
    ],
    "after": "Its big eyelid is closed, and it is fast asleep.",
    "classic": "floating eye"
   },
   {
-   "name": "Nightmare horse",
-   "concept": "A black horse with red eyes and a mane of purple fire, stamping its hoof.",
+   "name": "Monster under a bed",
+   "concept": "A small white bed with two long furry arms and two glowing eyes reaching out from under it for the next ankle.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "lays a hand on its nose until the fire goes out",
+     "tickles its furry paws until it giggles and grows sleepy",
      "Work"
     ],
     [
      "Spirit",
-     "turns the bad dream into a good one with a blessing",
-     "Attack"
+     "says a good-night prayer with it, as nobody has ever done",
+     "Work"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
-    "Star pool",
-    "Hall of floating doors",
+    "Hall of counted sheep",
+    "Hall of giant keyholes",
     "Giant candles"
    ],
-   "after": "It stands there calmly, its mane soft and white."
+   "after": "Only two furry paws lie quietly under the edge of the bed, and somebody snores softly."
   },
   {
    "name": "Wall of giant pillows",
@@ -450,7 +450,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Hall of floating doors",
+    "Hall of giant keyholes",
     "Giant candles",
     "Door in the clouds"
    ],

@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Winged horse stable",
-   "concept": "A high bright stable with stalls of white wood, golden feeding troughs and huge white feathers in the hay.",
+   "name": "Heroes' stable",
+   "concept": "A high bright stable whose stall doors are giant painted shields, with eight golden horseshoes hanging above the biggest one.",
    "ground": "Clean pale straw",
    "cover": "half covered",
    "holds": [
@@ -148,7 +148,7 @@
    ],
    "rooms": [
     "Golden leaf grove",
-    "Winged horse stable"
+    "Heroes' stable"
    ],
    "after": "It lies there grinning in its sleep, its back smooth and pink."
   },
@@ -178,7 +178,7 @@
    "after": "He snores on in his armchair, his boots resting on a fat red cushion."
   },
   {
-   "name": "Old champion",
+   "name": "Yawning champion",
    "concept": "A strong grey-haired woman with an eyepatch and a golden belt, yawning on a bench after three hundred years of feasting.",
    "kind": "person",
    "skills": [
@@ -424,24 +424,24 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Winged horse stable",
+    "Heroes' stable",
     "Golden leaf grove"
    ],
    "after": "It stands still on all eight legs, with eight good horseshoes, and blows softly through its nose."
   },
   {
    "name": "Winged gatekeeper",
-   "concept": "A tall woman with white wings before a golden gate in its frame, who lets only dead heroes in.",
+   "concept": "A tall woman with white wings before a golden gate in its frame, who lets in only heroes about whom songs are sung.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "acts out a hero's death so well that she wipes away a tear",
+     "sings a song about the squad with twenty verses",
      "Work"
     ],
     [
-     "Doctor",
-     "declares the whole squad dead, and signs it",
+     "Lore",
+     "recites an old song and puts the names of the squad into it",
      "Talk"
     ]
    ],

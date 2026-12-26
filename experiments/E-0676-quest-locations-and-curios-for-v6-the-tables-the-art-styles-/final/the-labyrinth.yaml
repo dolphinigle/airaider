@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Oak tree square, Flooded maze corner]
   after: He sits on the block with tears of joy in his eyes and both hands pressed over his mouth.
-- name: Basilisk
-  concept: A big rooster with a snake's tail and glowing yellow eyes, sitting on a broken column with three mice turned to stone.
-  kind: animal
+- name: Harpy on a column
+  concept: "A harpy, a wild-haired woman with brown wings and eagle's claws, crouching on a broken column and scratching at everybody's face."
+  kind: person
   skills:
-  - [Animal Handling, "slips a falcon's hood over its head from behind", Work]
-  - [Tailoring, sews a small leather hood and throws it over its head, Work]
+  - [Tailoring, combs all the twigs and knots out of her feathers, Work]
+  - [Negotiation, admires her wings until she blushes, Talk]
   holds: ["danger: one injury"]
   rooms: [Oak tree square, Flooded maze corner]
-  after: It sits quietly on the column with a small leather hood over its eyes.
+  after: She sits on the column with her claws folded and smooths her shining feathers with a flattered smile.
 - name: Minotaur in an archway
   concept: A huge man with a bull's head, standing with folded arms in a narrow stone archway and filling it completely.
   kind: person

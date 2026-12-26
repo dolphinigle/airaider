@@ -7,8 +7,8 @@ rooms:
   ground: Bare grey rock
   cover: outdoors
   holds: [fight, curio]
-- name: Island chain
-  concept: A row of small floating islands behind a rock edge, tied together by iron chains with links as big as houses.
+- name: Tentacle-bound islands
+  concept: A row of small floating islands behind a rock edge, held together by one giant stone tentacle that winds through them all.
   ground: A flat rock edge
   cover: outdoors
   holds: [fight, curio]
@@ -29,9 +29,9 @@ rooms:
   ground: Old courtyard cobbles
   cover: outdoors
   holds: [fight, curio]
-- name: Moon ground
-  concept: A plain of pale grey dust and round craters, with a giant planet with rings hanging low behind it.
-  ground: Fine grey dust
+- name: Ring of ice
+  concept: A wide road of blue ice blocks, curving away among the stars around a giant striped planet.
+  ground: Flat dusty blue ice
   cover: outdoors
   holds: [fight, curio]
 - name: Waterfall to the stars
@@ -72,7 +72,7 @@ curios:
   - [Tailoring, knots a net out of thread and catches all the coins, Work]
   - [Athletics, jumps up and plucks them out of the air, Work]
   holds: [gold]
-  rooms: [Field of stars, Island chain]
+  rooms: [Field of stars, Tentacle-bound islands]
   after: The stone stands there alone, with nothing floating around it.
 - name: Fallen comet
   concept: A round lump of blue ice with a long frozen tail of icicles, and a small locked box frozen inside it.
@@ -81,13 +81,13 @@ curios:
   - [Mining, hacks the box out of the ice with a pickaxe, Work]
   - [Magic, melts a hole down to the box with a small flame, Attack]
   holds: [loot box]
-  rooms: [Moon ground, Landing rock]
+  rooms: [Ring of ice, Landing rock]
   after: There is a deep hole in the ice, and the box is gone.
 - name: Knight from another age
   concept: A woman in golden armour from another age, sitting on a stone with star dust on her shoulders, still waiting for her king's orders.
   kind: person
   skills:
-  - [Lore, tells her gently that her war was over three hundred years ago, Talk]
+  - [Lore, "knows her old king's last order from the books: go home", Talk]
   - [Leadership, gives her the first new orders in three hundred years, Talk]
   - [Negotiation, "offers her a new contract, for the old king pays no more", Talk]
   holds: [recruit]
@@ -101,7 +101,7 @@ curios:
   - [Roguery, sneaks up and pulls the cloak tight around her from behind, Walk]
   - [Intimidation, "roars at her until she hides in her cloak, then ties it up", Angry]
   holds: [captive]
-  rooms: [Bones of a star whale, Island chain]
+  rooms: [Bones of a star whale, Tentacle-bound islands]
   after: She sits rolled up in her own cloak with a rope around it, her roped hands and her cross face looking out.
 - name: Heap of star dust
   concept: A heap of silver star dust, as high as a person's waist, glittering and twinkling.
@@ -110,7 +110,7 @@ curios:
   - [Cooking, sieves it like flour and fills it into bags, Work]
   - [Alchemy, washes out the grey dirt and fills the silver into jars, Work]
   holds: [material]
-  rooms: [Moon ground, Field of stars]
+  rooms: [Ring of ice, Field of stars]
   after: Only a low heap of dull grey dust is left.
 - name: Star fruit tree
   concept: A small crooked tree on a lump of rock, full of glowing yellow fruits shaped like stars.
@@ -130,15 +130,15 @@ curios:
   holds: [valuable item]
   rooms: [Floating doors, Blue crystal island]
   after: The door of the cage stands open, and it is dark and empty.
-- name: Bowl of moon water
-  concept: A wide stone bowl on a short pillar, full of silver water that shines like the moon.
+- name: Sleepy little moon
+  concept: A moon no bigger than a haystack, sitting on the ground with a sleepy face, as warm and soft as a pillow.
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds with it, and they close", "Work, then all Rest"]
-  - [Spirit, blesses the water and lets everyone drink, "Work, then all Rest"]
+  - [Doctor, lets everyone lean against it and binds their wounds, "Work, then all Rest"]
+  - [Spirit, "asks it for its blessing, and its light closes everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blue crystal island, Waterfall to the stars]
-  after: The stone bowl is dry and grey, and nothing shines.
+  after: The little moon has closed its eyes and glows only faintly.
 - name: Star fire forge
   concept: An anvil beside a stone bowl of white star fire, with a hammer and tongs leaning against it.
   kind: thing
@@ -164,17 +164,17 @@ curios:
   - [Animal Handling, throws a stick for it until it is tired and happy, Work]
   - [Artistry, howls along in harmony until it is content, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Moon ground, Bones of a star whale]
+  rooms: [Ring of ice, Bones of a star whale]
   after: It lies there quietly with its chin on its paws and its tongue hanging out.
-- name: Door with a claw
-  concept: A red door standing in its own frame, half open, with a giant green claw reaching through it.
+- name: Little black hole
+  concept: A round black hole as big as a shield, floating above a stone pillar, a boot and a lantern circling around it.
   kind: thing
   skills:
-  - [Melee, "hits the claw until it pulls back, and bolts the door", Attack]
-  - [Athletics, "pushes against the door until the claw is gone, and bolts it", Work]
+  - [Athletics, "heaves a round stone into it, and it is stopped up", Work]
+  - [Mining, "rolls a round stone up with an iron bar, and it is stopped up", Work]
   holds: ["danger: one injury"]
   rooms: [Floating doors, Piece of a castle]
-  after: The red door is shut, with a thick iron bolt across it.
+  after: A round grey stone sits tight in the hole, and the boot and the lantern lie at the foot of the pillar.
 - name: Broken portal stone
   concept: A tall stone ring for travelling between the islands, dark, with three pieces broken out of it and lying at its foot.
   kind: thing
@@ -182,6 +182,6 @@ curios:
   - [Crafting, fits the three pieces back in, Work]
   - [Lore, "reads the signs on the pieces, puts them in and says the word", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Landing rock, Island chain, Blue crystal island]
+  rooms: [Landing rock, Tentacle-bound islands, Blue crystal island]
   after: The stone ring is whole again, and full of bright blue light.
   classic: portal stone

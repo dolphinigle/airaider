@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Crack in the mountain",
-   "concept": "A narrow gap between two high snowy cliffs, opening onto a sunny green valley far behind.",
+   "concept": "A narrow gap between two high snowy cliffs, opening onto a green valley far behind.",
    "ground": "Flat pale rock",
    "cover": "outdoors",
    "holds": [
@@ -67,7 +67,7 @@
   },
   {
    "name": "Open reading porch",
-   "concept": "A long open porch with thin white columns and low bookshelves, high above the misty valley.",
+   "concept": "A long open porch with thin white columns and low bookshelves, high above the green valley.",
    "ground": "Polished pale wood",
    "cover": "half covered",
    "holds": [
@@ -332,18 +332,18 @@
    "classic": "healer hermit"
   },
   {
-   "name": "Wardens' alarm horn",
-   "concept": "A white horn as long as a boat on a silver stand, with which the wardens call for help.",
+   "name": "Frame of bow strings",
+   "concept": "A wooden frame like a harp, with the wardens' new silver bow strings stretched on it.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "stuffs it with rags, so that the wardens cannot call for help",
+     "cuts every string half through with fine scissors, so that it snaps at the first shot",
      "Work"
     ],
     [
      "Athletics",
-     "rams a rolled blanket into it, so that the wardens cannot call for help",
+     "pulls so hard at every string that it will never shoot straight again",
      "Work"
     ]
    ],
@@ -351,10 +351,11 @@
     "next fight easier"
    ],
    "rooms": [
+    "Harp maker's workshop",
     "Street of white houses",
     "Open reading porch"
    ],
-   "after": "A thick plug of cloth is stuck in the wide mouth of the horn."
+   "after": "All the strings hang from the frame, slack and curly."
   },
   {
    "name": "Arch of icicles",
@@ -382,18 +383,18 @@
    "after": "The arch is bare, with a heap of broken ice at its feet."
   },
   {
-   "name": "Sage with water mirror",
-   "concept": "An elf woman in a silver robe bending over a bowl of water, in which she can see the squad coming.",
+   "name": "Elf woman spinning fog",
+   "concept": "An elf woman in a silver robe at a white spinning wheel, spinning thick fog to hide the wardens in it.",
    "kind": "person",
    "skills": [
     [
      "Lore",
-     "solves her riddle, and she lets the picture in the water go out",
+     "solves her riddle, and she lets the wheel stand still",
      "Talk"
     ],
     [
      "Spirit",
-     "breaks her spell on the water with a holy light",
+     "breaks the spell on her wheel with a holy light",
      "Attack"
     ]
    ],
@@ -405,7 +406,7 @@
     "Guests' bedroom",
     "Street of white houses"
    ],
-   "after": "She stands upright with folded hands and a thin smile, and the water in the bowl is dark."
+   "after": "She sits with folded hands and a thin smile, the wheel stands still, and the fog is gone."
   },
   {
    "name": "Angry elf poet",

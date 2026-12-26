@@ -15,8 +15,8 @@
    "classic": "old stone bridge seen from the bank"
   },
   {
-   "name": "Giant footprints",
-   "concept": "A bank of grey mud with footprints as long as rowing boats, and willows bent aside behind them.",
+   "name": "Ogres' stepping stones",
+   "concept": "A bank of grey mud beside a line of boulders as big as wagons, thrown into the river as stepping stones for ogres.",
    "ground": "Firm grey mud",
    "cover": "outdoors",
    "holds": [
@@ -56,7 +56,7 @@
   },
   {
    "name": "Road on the bridge",
-   "concept": "The broad mossy road on top of the bridge, with broken wagons along its low stone walls and river mist beyond.",
+   "concept": "The broad mossy road on top of the bridge, with broken wagons along its low stone walls and the wide river beyond.",
    "ground": "Worn mossy paving stones",
    "cover": "outdoors",
    "holds": [
@@ -128,18 +128,18 @@
  ],
  "curios": [
   {
-   "name": "Ogre's purse",
-   "concept": "A leather purse as high as a person, tied shut with a ship's rope, with gold coins shining through its seams.",
+   "name": "Ogre's golden buckle",
+   "concept": "An ogre's belt, as wide as a door, hanging over a broken tree trunk, its buckle of pure gold as big as a cartwheel.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "unpicks the seam at the bottom, and the gold pours out",
+     "unpicks the seam that holds the buckle",
      "Work"
     ],
     [
      "Roguery",
-     "slits it open at the bottom, as every pickpocket learns",
+     "cuts through the leather, as any purse thief learns",
      "Work"
     ]
    ],
@@ -150,7 +150,7 @@
     "Ogre bedroom",
     "Road on the bridge"
    ],
-   "after": "The purse has sunk together, slack and empty."
+   "after": "The belt hangs over the trunk without its buckle."
   },
   {
    "name": "Box in giant ribs",
@@ -323,7 +323,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Giant footprints",
+    "Ogres' stepping stones",
     "Ogre washing place"
    ],
    "after": "The pan stands empty and wiped clean with bread."
@@ -398,7 +398,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Giant footprints",
+    "Ogres' stepping stones",
     "Inside the bridge pillar"
    ],
    "after": "He blows his red, running nose into a cloth as big as a tablecloth, his eyes full of tears."

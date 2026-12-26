@@ -166,14 +166,14 @@ curios:
   rooms: [Peeled orchard, Pond of drowned locusts]
   after: It goes on fiddling with shiny, slippery legs, and looks puzzled that there is no sound.
 - name: Moving scarecrow
-  concept: A scarecrow whose coat is bulging with live locusts, its straw arm swinging a rusty sickle.
+  concept: A scarecrow whose coat is bulging with live locusts, its straw arms swinging a rusty pitchfork.
   kind: thing
   skills:
   - [Ranged, "shoots the straw hand off, and the swarm leaves its coat in fright", Attack]
   - [Magic, "makes a loud bang, and the swarm leaves its coat in fright", Attack]
   holds: ["danger: one injury"]
   rooms: [Eaten cornfield, Torn net garden]
-  after: The scarecrow hangs limp and thin on its pole, the sickle on the ground.
+  after: The scarecrow hangs limp and thin on its pole, the pitchfork on the ground.
   classic: scarecrow that moves
 - name: Drift of dead locusts
   concept: A drift of dead locusts, higher than a person, blocking the way between two stone gateposts.

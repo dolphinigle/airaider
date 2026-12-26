@@ -128,15 +128,15 @@ curios:
   rooms: [White tent street, Chapels on wheels]
   after: The basket is still full of plain brown books, but the golden one is gone.
   classic: books
-- name: Knights' foot bath
-  concept: A wide wooden tub of warm water with a ring of stools and white towels around it, for tired marching feet.
+- name: Crate of sinful cakes
+  concept: An open crate of cream cakes and chocolates, taken away from the soldiers because they are far too sinful.
   kind: thing
   skills:
-  - [Doctor, "treats everyone's blisters and wounds while their feet get warm", "Work, then all Rest"]
-  - [Nature, strews healing herbs into the water and lets everyone bathe their feet, "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and orders them to eat two each", "Work, then all Rest"]
+  - [Cooking, warms a jug of milk to go with them and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Prayer tent, White tent street, Camp well]
-  after: The water is grey and cold, and the wet towels lie in a heap.
+  after: The crate is empty except for crumpled paper and a little cream.
 - name: Priest with holy water
   concept: An old priest with a white beard, dipping a brush into a bowl of holy water to bless anybody's weapon.
   kind: person

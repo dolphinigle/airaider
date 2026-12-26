@@ -12,18 +12,18 @@ rooms:
   ground: Planks over clay
   cover: indoors
   holds: [fight, curio]
-- name: Air shaft
-  concept: The bottom of a deep square shaft, with long ladders on its walls, a canvas air pipe and a small patch of daylight far above.
+- name: Bucket chain shaft
+  concept: The bottom of a square shaft, where an endless chain of buckets full of earth goes up towards a small patch of light.
   ground: Dry packed earth
   cover: indoors
   holds: [fight, curio]
-- name: Diggers' sleeping holes
-  concept: A high clay wall dug out into three rows of sleeping holes, like shelves, with blankets, candles and muddy boots.
+- name: Wheelbarrow beds
+  concept: A low clay cave with two rows of wheelbarrows made up as beds, each with a blanket, a pillow and a pair of muddy boots.
   ground: Flattened clay
   cover: indoors
   holds: [fight, curio]
 - name: Caved-in tunnel
-  concept: A wide tunnel where the roof has come down, with snapped beams sticking out of a slope of earth and stones.
+  concept: A wide tunnel where a castle tower has broken through the roof, its battlements and flagpole sticking out of a slope of earth.
   ground: Dusty bare clay
   cover: indoors
   holds: [fight, curio]
@@ -80,7 +80,7 @@ curios:
   - [Cooking, sniffs at each one and finds the one that does not smell of sausage, Work]
   - [Roguery, weighs each one in the hand and picks the one worth stealing, Work]
   holds: [loot box]
-  rooms: ["Diggers' sleeping holes", Air shaft]
+  rooms: [Wheelbarrow beds, Bucket chain shaft]
   after: One place in the row of lunch boxes is empty.
 - name: Embarrassed engineer
   concept: An elf woman in an engineer's leather coat, sitting on a crate and blushing over a plan, for her tunnel runs in a circle.
@@ -108,7 +108,7 @@ curios:
   - [Mining, cuts it into even pieces with a sharp spade, Work]
   - [Alchemy, "packs it in wet cloths, so that it keeps its glow", Work]
   holds: [material]
-  rooms: [Air shaft, Tunnel mouth, Listening room]
+  rooms: [Bucket chain shaft, Tunnel mouth, Listening room]
   after: The wooden sledge is empty except for a few blue smears.
 - name: Rack of new shovels
   concept: A long wooden rack with a row of new shovels and pickaxes on it, none of them used yet.
@@ -117,7 +117,7 @@ curios:
   - [Smithing, "knocks on each blade, finds it good and packs them all up", Work]
   - [Survival, ties them all into bundles for the road, Work]
   holds: [goods]
-  rooms: [Tunnel mouth, Timbered tunnel, Air shaft]
+  rooms: [Tunnel mouth, Timbered tunnel, Bucket chain shaft]
   after: The long rack is bare.
 - name: Golden candlestick
   concept: A tall candlestick of pure gold with five arms, standing on a barrel as the diggers' lamp, dripping with cheap wax.
@@ -126,7 +126,7 @@ curios:
   - [Artistry, "sees that it is a master's work, and scrapes the wax off", Work]
   - [Smithing, "tells real gold by its sound, and melts the wax off", Work]
   holds: [valuable item]
-  rooms: ["Diggers' sleeping holes", Broken castle larder]
+  rooms: [Wheelbarrow beds, Broken castle larder]
   after: Only a ring of old wax is left on top of the barrel.
 - name: Fresh air bellows
   concept: Giant leather bellows in a wooden frame, as long as a cart, blowing fresh air out of a wide pipe.
@@ -135,7 +135,7 @@ curios:
   - [Athletics, pumps until everyone has had enough good fresh air, "Work, then all Rest"]
   - [Doctor, lets everyone breathe deeply at the pipe and cleans their wounds, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Air shaft, Timbered tunnel]
+  rooms: [Bucket chain shaft, Timbered tunnel]
   after: The bellows lie flat in their frame, and no air comes out of the pipe.
 - name: Barrel of stinking feathers
   concept: A barrel with holes in its sides, stuffed with chicken feathers and yellow sulphur, and a small pair of bellows leaning on it.
@@ -146,15 +146,15 @@ curios:
   holds: [next fight easier]
   rooms: [Tunnel through the graves, Caved-in tunnel, Tunnel mouth]
   after: The barrel is burnt black and empty, with one last thin thread of smoke.
-- name: Burning powder barrel
-  concept: A big powder barrel with a burning fuse on its lid, the sparks already very close to the hole.
+- name: Burning fuse on reel
+  concept: A big wooden reel of fuse beside a small powder keg, its end already burning and only a hand's width long.
   kind: thing
   skills:
-  - [Tailoring, snips the fuse off with scissors, Work]
-  - [Melee, cuts the fuse off with one quick stroke, Attack]
+  - [Tailoring, snips the burning end off with scissors, Work]
+  - [Melee, cuts the burning end off with one quick stroke, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Gunpowder cave, Broken castle larder]
-  after: Only a short dead end of the fuse is left on the lid.
+  after: The reel and the keg stand there, the fuse between them cut and dead.
   classic: gunpowder barrel with a burning fuse
 - name: Guard at listening drum
   concept: A wolfkin woman in a blue coat, kneeling with one big ear on a drum to hear who is walking in the tunnels.
@@ -174,13 +174,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Caved-in tunnel, Tunnel under the moat]
   after: All six shovels stand still, with an iron bolt stuck between the cogs.
-- name: Earth slide with cart
-  concept: A steep heap of fallen earth and broken beams filling the whole way, the back of a hand cart sticking out of it.
-  kind: thing
+- name: Stubborn pit pony
+  concept: A shaggy brown pony harnessed to a cart full of earth, standing right across the way and refusing to take one step.
+  kind: animal
   skills:
-  - [Mining, digs a way through and holds it up with beams, Work]
-  - [Crafting, builds a safe passage through it out of new beams, Work]
+  - [Animal Handling, "scratches its ears, gives it a carrot and leads it aside", Work]
+  - [Cooking, lures it aside with the sweetest carrots out of the soup pot, Work]
   holds: ["danger: the quest ends"]
   rooms: [Tunnel through the graves, Tunnel under the moat, Gunpowder cave]
-  after: An opening framed with beams leads right through the heap, beside the stuck hand cart.
-  classic: cave-in with a hand cart
+  after: The pony and its cart stand at the side of the way, the pony munching a carrot, and the way is free.

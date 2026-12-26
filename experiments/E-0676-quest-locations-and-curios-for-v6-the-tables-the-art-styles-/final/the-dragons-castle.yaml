@@ -38,10 +38,10 @@ rooms:
   ground: Dark stone slabs
   cover: indoors
   holds: [fight, curio]
-- name: Split stair tower
-  concept: A round tower split open from top to bottom, its winding stairs ending in the open sky.
+- name: Clawed tower room
+  concept: A round tower room with five long slits torn through its thick wall by one blow of a dragon's claw.
   ground: Broken round tiles
-  cover: half covered
+  cover: indoors
   holds: [fight, curio]
 - name: Castle chapel
   concept: A small high chapel with stone knights along its walls and one tall coloured window still whole.
@@ -80,7 +80,7 @@ curios:
   - [Athletics, "heaves one side up until it bends, and pulls the box out", Work]
   - [Smithing, bends the iron arms up and pulls the box out, Work]
   holds: [loot box]
-  rooms: [Castle chapel, Split stair tower]
+  rooms: [Castle chapel, Clawed tower room]
   after: One side of the chandelier is bent up, and there is nothing under it.
 - name: Squire without a knight
   concept: An elf man in a squire's red tunic, sitting on a wooden box and sadly hugging a knight's big helmet.
@@ -121,24 +121,24 @@ curios:
   holds: [goods]
   rooms: [Burned stable, "Knights' camp"]
   after: The wooden rail is bare.
-- name: Sword in a stone
-  concept: A sword with a golden, jewelled handle, stuck in a block of stone up to the middle of its blade.
+- name: Boots with golden spurs
+  concept: A pair of burnt iron boots standing there without their knight, still smoking a little, with golden spurs on their heels.
   kind: thing
   skills:
-  - [Athletics, pulls with both arms until it comes out, Work]
-  - [Spirit, "asks the dead knight's soul for his sword, and the stone lets go", Attack]
+  - [Spirit, says a prayer for the knight and takes the spurs off with respect, Work]
+  - [Tailoring, snips the leather straps without touching the hot iron, Work]
   holds: [valuable item]
   rooms: [Clawed courtyard, Castle chapel]
-  after: The block of stone has a narrow empty slit in its top.
-- name: Healing saint
-  concept: A small statue of a knight saint on a stone pillar, glowing with a warm light, with white candles at its feet.
+  after: The two burnt boots stand there without their spurs.
+- name: Dragon-toasted lunch
+  concept: A knights' lunch table, burnt black at one end, with cheese that the dragon's breath has melted over warm bread.
   kind: thing
   skills:
-  - [Spirit, "says a prayer, and the warm light heals everyone", "Work, then all Rest"]
-  - [Artistry, "sings the old knights' hymn, and the light heals everyone", "Work, then all Rest"]
+  - [Cooking, scrapes off the burnt bits and serves everyone, "Work, then all Rest"]
+  - [Artistry, "sings the knights' old table songs until everyone has eaten and rested", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Castle chapel, Split stair tower]
-  after: The statue is plain grey stone without its glow, and the candles have burned down to stumps.
+  rooms: ["Knights' camp", Castle kitchen]
+  after: Only crumbs and strings of cheese are left on the half-burnt table.
 - name: Sooty weapon rack
   concept: A long wooden weapon rack, black with soot, full of axes, spears and longbows.
   kind: thing
@@ -149,15 +149,15 @@ curios:
   rooms: [Melted armoury, Burned gatehouse]
   after: The black rack is empty except for one broken spear.
   classic: weapon rack
-- name: Bursting kettle
-  concept: A huge copper kettle on an iron stove, its lid tied down and its sides swollen, steam shooting out of every seam.
+- name: Bursting bread oven
+  concept: A round brick oven with far too much dough in it, swelling out of the door and cracking the hot bricks apart.
   kind: thing
   skills:
-  - [Cooking, takes it off the heat and lets the steam out slowly, Work]
-  - [Alchemy, cools it down and opens the lid at the right moment, Work]
+  - [Cooking, pricks the dough with a long fork until all the air is out, Work]
+  - [Alchemy, throws in a powder that stops the yeast, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Castle kitchen, Kobold bunk room]
-  after: The lid is off, the stove is cold, and no steam comes out of the kettle.
+  after: The dough hangs out of the oven door, flat and tired, and the bricks are still.
 - name: Kobold with a claw file
   concept: A kobold sitting in front of a big red drake and filing its claws as sharp as knives.
   kind: person
@@ -183,5 +183,5 @@ curios:
   - [Crafting, saws the beams through and rolls them aside, Work]
   - [Magic, lifts the beams aside with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Burned gatehouse, Split stair tower, Castle kitchen]
+  rooms: [Burned gatehouse, Clawed tower room, Castle kitchen]
   after: The beams lie in two heaps, with a clear path between them.

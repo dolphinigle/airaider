@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Canyon of black books, Red wax room]
   after: One drawer hangs open and empty.
-- name: Whirl of forms
-  concept: A whirlwind of sharp-edged white paper forms, twice as high as a person, spinning on the spot.
+- name: Spurting ink barrel
+  concept: A big barrel of black ink with a hole in its side, spraying stinging ink into everybody's eyes.
   kind: thing
   skills:
-  - [Nature, "tells the wind to lie down, and the paper settles", Attack]
-  - [Magic, calls all the forms onto one pile, Attack]
+  - [Magic, makes a wooden peg fly right into the hole, Attack]
+  - [Melee, hammers a wooden peg into the hole with one blow, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Paper snow court, Endless queue hall]
-  after: The forms lie in one neat pile, as high as a person's knee.
+  rooms: [Ink pool, Paper snow court, Endless queue hall]
+  after: A wooden peg sits tight in the hole, and no more ink comes out.
 - name: Writer of sins
   concept: A sharp-nosed woman at a small desk, writing all the squad's sins on an endless roll of paper for the knights to read.
   kind: person
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Canyon of black books, Ink pool, Endless writing room]
   after: She wipes a tear from her eye, and everything on the long roll is crossed out.
-- name: Giant stamping machine
-  concept: An iron stamping machine taller than a person, banging its heavy stamp down again and again.
+- name: Wax-spitting brass head
+  concept: A big brass head on a pillar with a wide open mouth, spitting boiling red wax for the seals at everything that passes.
   kind: thing
   skills:
-  - [Crafting, waits for the right moment and pushes an iron bar between the wheels, Work]
-  - [Smithing, bends an iron bar and wedges it fast between the wheels, Work]
+  - [Crafting, hammers a thick wooden plug into its mouth, Work]
+  - [Smithing, drives a plug into its mouth and fixes it with two iron nails, Work]
   holds: ["danger: one injury"]
   rooms: [Red wax room, Weighing room]
-  after: The heavy stamp hangs still at the top, held there by an iron bar between the wheels.
+  after: Its mouth is firmly plugged, with one last red drop of wax hanging on its chin.
 - name: Clerk with too many forms
   concept: A pale clerk at a desk full of towering piles of forms, with a closed white barrier beside him.
   kind: person

@@ -84,8 +84,8 @@
    ]
   },
   {
-   "name": "Drowned river village",
-   "concept": "The straw roofs and the crooked church tower of a flooded village, standing out of the wide brown river.",
+   "name": "Roofless river village",
+   "concept": "A riverside village with all its roofs, doors and fences gone, taken away to build the rafts.",
    "ground": "A flat grassy bank",
    "cover": "outdoors",
    "holds": [
@@ -171,7 +171,7 @@
    ],
    "rooms": [
     "Chained rafts",
-    "Drowned river village"
+    "Roofless river village"
    ],
    "after": "The log is split from end to end, and the box is gone."
   },
@@ -449,7 +449,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Drowned river village",
+    "Roofless river village",
     "Muddy raft landing",
     "Raft builders' beach"
    ],

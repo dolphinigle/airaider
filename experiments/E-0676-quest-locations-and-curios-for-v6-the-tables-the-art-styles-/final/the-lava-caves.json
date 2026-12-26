@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Smoking cave mouth",
-   "concept": "A wide cave mouth in a black cliff, with pointed rocks along its top like teeth and red smoke rolling out.",
+   "concept": "A wide cave mouth in a black cliff, burning all around its edge like a hoop of fire, with red smoke rolling out.",
    "ground": "Rough black rock",
    "cover": "half covered",
    "holds": [
@@ -44,8 +44,8 @@
    ]
   },
   {
-   "name": "Red crystal cave",
-   "concept": "A small round cave whose walls glitter with thousands of deep red crystals.",
+   "name": "Cave of small flames",
+   "concept": "A small round cave with hundreds of little blue flames burning straight out of the cracks in its walls.",
    "ground": "Smooth dark stone",
    "cover": "indoors",
    "holds": [
@@ -54,8 +54,8 @@
    ]
   },
   {
-   "name": "Old mine tunnel",
-   "concept": "A narrow tunnel held up by thick wooden props, with rusty rails along its wall and lanterns on nails.",
+   "name": "Melted mine tunnel",
+   "concept": "A narrow tunnel held up by charred black props, its iron rails bent by the heat into waves and loops.",
    "ground": "Packed rubble",
    "cover": "indoors",
    "holds": [
@@ -146,7 +146,7 @@
     "gold"
    ],
    "rooms": [
-    "Old mine tunnel",
+    "Melted mine tunnel",
     "Lava stream cave"
    ],
    "after": "The boulder has a deep, dark, empty crack where the gold was.",
@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Old mine tunnel",
+    "Melted mine tunnel",
     "Endless stair"
    ],
    "after": "The cart still lies upside down, with nothing sticking out from under it."
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Red crystal cave",
+    "Cave of small flames",
     "Chain cave"
    ],
    "after": "Only a thin black slot is left in the rock."
@@ -324,7 +324,7 @@
    ],
    "rooms": [
     "Smoking cave mouth",
-    "Red crystal cave"
+    "Cave of small flames"
    ],
    "after": "The rock is bare and grey, without any moss."
   },
@@ -399,25 +399,25 @@
    ],
    "rooms": [
     "Deep stairwell",
-    "Red crystal cave",
+    "Cave of small flames",
     "Lava stream cave"
    ],
    "after": "The obelisk stands dark and silent, without one glowing sign.",
    "classic": "black obelisk"
   },
   {
-   "name": "Living chains",
-   "concept": "An iron post with four long chains whipping around it like snakes, each with a hook at its end.",
+   "name": "Burning wheel",
+   "concept": "A big wooden wheel on an iron post, wrapped in flames and spinning by itself, sparks and burning splinters flying off it.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "beats the chains down and ties them in a knot",
+     "stops it with one hard blow, and the flames fly off it",
      "Attack"
     ],
     [
      "Magic",
-     "makes the chains knot themselves together with a spell",
+     "blows its flames out with a cold wind, and it stops",
      "Attack"
     ]
    ],
@@ -428,21 +428,21 @@
     "Fire worm tunnels",
     "Deep stairwell"
    ],
-   "after": "The four chains hang still, in one big knot around the post."
+   "after": "The wheel stands still on its post, black and smoking."
   },
   {
-   "name": "Blocked stone doorway",
-   "concept": "A huge square stone block standing in a carved stone doorway and filling it completely.",
+   "name": "Door with a stone block",
+   "concept": "A shut stone door in its frame, a big square stone block standing beside it, and a square stone plate where the block belongs.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "pushes it out of the way with all strength",
+     "pushes the block onto the plate with all strength",
      "Work"
     ],
     [
      "Crafting",
-     "rolls it out of the way on round logs",
+     "rolls the block onto the plate on round logs",
      "Work"
     ]
    ],
@@ -452,9 +452,9 @@
    "rooms": [
     "Smoking cave mouth",
     "Deep stairwell",
-    "Old mine tunnel"
+    "Melted mine tunnel"
    ],
-   "after": "The doorway is open, and the block stands beside it.",
+   "after": "The block stands on the plate, and the stone door is wide open.",
    "classic": "stone block to push"
   }
  ]

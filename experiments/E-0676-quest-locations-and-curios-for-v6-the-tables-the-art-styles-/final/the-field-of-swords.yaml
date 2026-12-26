@@ -23,9 +23,9 @@ rooms:
   ground: Mown green grass
   cover: outdoors
   holds: [fight, curio]
-- name: Oak of shields
-  concept: One huge old oak standing all alone, with a hundred painted shields hanging in its branches.
-  ground: Flat bare earth
+- name: Graves of the war horses
+  concept: A row of long grassy mounds on a green hill, a stone horse's head looking up out of each of them.
+  ground: Short green grass
   cover: outdoors
   holds: [fight, curio]
 - name: Pond of swords
@@ -48,8 +48,8 @@ rooms:
   ground: White stone tiles
   cover: indoors
   holds: [fight, curio]
-- name: Helmet crypt
-  concept: A low, dark vault below the chapel, with candles burning in hundreds of upturned helmets along its walls.
+- name: Iron glove crypt
+  concept: A low, dark vault below the chapel, with hundreds of iron gloves standing upright on its shelves, a burning candle held in each.
   ground: Cold grey slabs
   cover: indoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Smithing, heats the blade until it slides out of the lid, Work]
   - [Melee, knocks the sword out with one heavy blow, Attack]
   holds: [gold]
-  rooms: [Oak of shields, Cold sword forge, Road of stone knights]
+  rooms: [Graves of the war horses, Cold sword forge, Road of stone knights]
   after: The lid is open with a long slit in it, and the chest is empty.
 - name: Cross with a door
   concept: A thick stone cross with a small barred iron door in its foot, a little box behind the bars.
@@ -96,29 +96,29 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up and shuts the pillory over his neck and hands, Walk]
-  - [Negotiation, "asks if the pillory is for sale too, and he shows how well it fits", Talk]
+  - [Negotiation, "asks for the sword at the very back, and shuts the pillory when he reaches through", Talk]
   holds: [captive]
   rooms: ["Pilgrims' resting place", Gate of crossed swords]
-  after: He stands locked in the pillory by his neck and both wrists, with a price tag hanging from one pointed ear.
+  after: He stands locked in the pillory by his neck and both wrists, with a very sour face, his swords in a heap at his feet.
   classic: pillory
 - name: Giant's sword point
-  concept: The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel full of tiny stars.
+  concept: The broken-off point of a giant's sword, higher than a person, stuck in a mound of earth, its dark steel patterned like running water.
   kind: thing
   skills:
-  - [Smithing, cuts the starry steel into bars, Work]
-  - [Mining, breaks the starry steel off with a pickaxe, Work]
+  - [Smithing, cuts the patterned steel into bars, Work]
+  - [Mining, breaks the patterned steel off with a pickaxe, Work]
   holds: [material]
   rooms: [Pond of swords, Road of stone knights]
   after: Only a jagged, knee-high stump of dark steel is left in the mound.
-- name: Rack of chapel cheeses
-  concept: A wooden rack with rows of round white cheeses in green herbs, made by the monks of the chapel.
+- name: Rack of leather gloves
+  concept: A wooden rack hung with strong new leather gloves, which the monks sell to everyone who wants to pull out the sword.
   kind: thing
   skills:
-  - [Cooking, taps the cheeses and wraps up the ripe ones, Work]
-  - [Survival, packs them in cool wet leaves for the road, Work]
+  - [Tailoring, sews up the loose seams and ties the gloves together in pairs, Work]
+  - [Survival, "picks out the thickest ones, good for every kind of hard work", Work]
   holds: [goods]
   rooms: ["Pilgrims' resting place", White hill chapel]
-  after: The rack is bare, with a few green herbs left on its boards.
+  after: The rack is bare except for one glove without a thumb.
 - name: Sword in the stone
   concept: A shining sword stuck in a white stone up to its hilt, with dozens of torn gloves lying around it.
   kind: thing
@@ -126,7 +126,7 @@ curios:
   - [Lore, reads the worn words on the stone and turns the sword instead of pulling, Work]
   - [Athletics, pulls and pulls until it gives, Work]
   holds: [valuable item]
-  rooms: [Oak of shields, White hill chapel, Gate of crossed swords]
+  rooms: [Graves of the war horses, White hill chapel, Gate of crossed swords]
   after: Only a narrow empty slot is left in the stone, with the torn gloves around it.
   classic: sword in the stone
 - name: Blessing stone lady
@@ -146,7 +146,7 @@ curios:
   - [Spirit, "lays everyone's hands in the prints and speaks the oath, and their courage grows", Work]
   - [Lore, knows the old oath by heart and lets everyone swear it on the stone, Work]
   holds: [next fight easier]
-  rooms: [Gate of crossed swords, Oak of shields, Helmet crypt]
+  rooms: [Gate of crossed swords, Graves of the war horses, Iron glove crypt]
   after: The handprints in the stone are dark and grey.
 - name: Banner full of lightning
   concept: An old war banner of thin iron on a tall pole in a heap of stones, lightning jumping from it to all sides.
@@ -173,7 +173,7 @@ curios:
   - [Spirit, lets the soul of his friend speak to him once more, Work]
   - [Lore, reads the gravestone and greets his friend by name, Talk]
   holds: ["danger: one injury"]
-  rooms: ["Knights' graveyard", Helmet crypt]
+  rooms: [Knights' graveyard, Iron glove crypt]
   after: He sits with his back against the gravestone, smiling, and his sword lies on the ground beside him.
   classic: one who guards a grave
 - name: Kneeling stone knight
@@ -183,5 +183,5 @@ curios:
   - [Leadership, "salutes him like a captain, and he salutes back with his sword", Talk]
   - [Artistry, "plays the old knights' march, and he raises his sword to it", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Gate of crossed swords, Road of stone knights, Helmet crypt]
+  rooms: [Gate of crossed swords, Road of stone knights, Iron glove crypt]
   after: He kneels with his sword raised straight up in a salute, and the way is free.

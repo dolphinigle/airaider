@@ -91,15 +91,15 @@ curios:
   holds: [recruit]
   rooms: [Field of hide frames, "Healer's herb hut"]
   after: He sits on the log and breathes in deeply with a smile, the headdress lying on the ground.
-- name: Snoring woman chief
-  concept: A strong dragonkin woman in a cloak of bear fur, snoring on a carved wooden chair after a big dinner.
+- name: Greedy woman chief
+  concept: A strong dragonkin woman in a cloak of bear fur, sitting on a carved wooden chair and gnawing at a whole roast goose.
   kind: person
   skills:
-  - [Roguery, creeps up and ties her to the chair before she wakes, Walk]
-  - [Artistry, hums a lullaby while tying her to the chair, Work]
+  - [Roguery, creeps up and ties her to the chair while she gnaws, Walk]
+  - [Artistry, "sings a song about her great deeds, and ties her up while she listens with closed eyes", Work]
   holds: [captive]
   rooms: [Inside a longhouse, Council elm]
-  after: She sits wide awake and outraged, her arms and legs roped to the carved chair, her fur cloak over one eye.
+  after: She sits there outraged, her arms and legs roped to the carved chair, her fur cloak over one eye.
   classic: tied to a chair
 - name: Lump of red copper
   concept: A lump of pure red copper as big as a cow, green at its edges, just as it came out of the ground.

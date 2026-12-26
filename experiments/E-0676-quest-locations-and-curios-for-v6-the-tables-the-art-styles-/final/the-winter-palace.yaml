@@ -111,16 +111,15 @@ curios:
   holds: [material]
   rooms: [Hall of dragon robes, "Court ladies' warm room"]
   after: The golden vase is empty, with a little soot on its edge.
-- name: Paper and ink cart
-  concept: A handcart loaded with bundles of white paper, brushes and big jars of black ink.
+- name: Tower of hand warmers
+  concept: A lacquered table with a tower of little round brass hand warmers, lent to students who freeze in their exam cells.
   kind: thing
   skills:
-  - [Survival, wraps it all in oiled cloth against the snow, Work]
-  - [Alchemy, tests the ink and takes the jars that frost has not spoiled, Work]
+  - [Survival, shakes out the ashes and packs them all up, Work]
+  - [Smithing, hammers the dents out of the lids and packs them up, Work]
   holds: [goods]
   rooms: [Exam cells, Great red gate]
-  after: The handcart is empty except for a few black ink spots.
-  classic: paper and ink
+  after: The lacquered table is empty except for a little grey ash.
 - name: Robe with living dragon
   concept: A yellow silk robe on a stand, its embroidered golden dragon crawling over the cloth and snapping.
   kind: thing

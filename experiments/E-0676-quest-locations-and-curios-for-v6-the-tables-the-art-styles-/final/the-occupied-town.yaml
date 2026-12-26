@@ -148,15 +148,15 @@ curios:
   rooms: [Poster printing shop, Guarded town gate, Street of sandbags]
   after: Every poster on the board shows the same captain with a huge black moustache.
   classic: notice board with wanted posters
-- name: Leaning stack of bells
-  concept: Five bronze church bells stacked on top of each other, leaning so far that they will crash down at the next step.
+- name: Runaway printing press
+  concept: A big iron printing press, clattering away by itself and flinging lead letters in all directions.
   kind: thing
   skills:
-  - [Crafting, winds the stack straight with ropes and ties it to iron stakes, Work]
-  - [Athletics, pushes the stack straight and ropes the bells together, Work]
+  - [Crafting, jams an iron bar into its wheel, Work]
+  - [Athletics, holds the wheel still and pushes an iron bar into it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Yard of taken bells, Canal checkpoint]
-  after: The bells stand straight on top of each other, tied together with thick ropes.
+  rooms: [Poster printing shop, Yard of taken bells, Canal checkpoint]
+  after: The press stands still, with an iron bar stuck through its wheel.
 - name: Frightened mayor
   concept: A pale wolfkin woman with a mayor's golden chain, sitting at a small desk and holding up a hand bell to call the soldiers.
   kind: person

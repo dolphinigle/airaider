@@ -74,15 +74,15 @@ curios:
   holds: [gold]
   rooms: [Great burial mound, Under the mound tree]
   after: It sits on top of the heap, which is nothing but brown earth.
-- name: Cage of bones
-  concept: A cage of big curved bones, tied together with cords, with a small box inside.
+- name: Bundle of painted hide
+  concept: A fat bundle of painted buffalo hide, laced up tightly with cords, the corner of a small box sticking out between them.
   kind: thing
   skills:
-  - [Tailoring, undoes the cords and takes two bones out, Work]
-  - [Melee, breaks two of the bones out with one blow, Attack]
+  - [Tailoring, undoes the knots of all the cords, Work]
+  - [Melee, cuts through all the cords with one blow, Attack]
   holds: [loot box]
   rooms: [Room of painted bones, White spiral passage]
-  after: Two bones are missing from the front of the cage, and it is empty.
+  after: The painted hide lies open like a blanket, and there is nothing in it.
 - name: Drummer who cannot stop
   concept: A dead tired man beating a big war drum, for if he stops, his ancestors will wake up angry.
   kind: person

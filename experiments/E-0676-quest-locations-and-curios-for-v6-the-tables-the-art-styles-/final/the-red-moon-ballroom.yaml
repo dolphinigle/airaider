@@ -17,8 +17,8 @@ rooms:
   ground: Soft grey carpet
   cover: indoors
   holds: [fight, curio]
-- name: Mirror hall
-  concept: A long narrow hall with tall golden mirrors on its walls, and crystal lamps repeated in them without end.
+- name: Hall of music boxes
+  concept: A long narrow hall with a row of open music boxes as big as wardrobes, a pair of porcelain dancers standing in each.
   ground: Shining light parquet
   cover: indoors
   holds: [fight, curio]
@@ -128,7 +128,7 @@ curios:
   - [Artistry, plays along and brings the endless tune to its end, Work]
   - [Spirit, sends the ghosts of the musicians to their rest, Attack]
   holds: [valuable item]
-  rooms: [Little concert hall, Mirror hall]
+  rooms: [Little concert hall, Hall of music boxes]
   after: The three chairs are empty, and the blue light is gone.
   classic: musical instruments
 - name: Cold buffet table
@@ -156,7 +156,7 @@ curios:
   - [Cooking, cuts off the top layer with the fuse in it, Work]
   - [Melee, slices off the top and the fuse with one stroke, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Mirror hall, Red palace stairs]
+  rooms: [Hall of music boxes, Red palace stairs]
   after: The top of the cake is cut off flat, and there is no fuse and no spark on it.
 - name: Vampire dance partner
   concept: A pale countess in a black gown with fangs, a black fan in one hand, holding out the other and expecting a dance.
@@ -165,7 +165,7 @@ curios:
   - [Artistry, dances with her so well that she is content, Work]
   - [Negotiation, turns her down with so many compliments that she is flattered, Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Mirror hall, White flower terrace]
+  rooms: [Hall of music boxes, White flower terrace]
   after: She smiles contentedly, both hands on her open black fan.
 - name: Clockwork dancer
   concept: A metal dancer as tall as a person, on one toe, with a skirt of sharp blades and a big key in her back.

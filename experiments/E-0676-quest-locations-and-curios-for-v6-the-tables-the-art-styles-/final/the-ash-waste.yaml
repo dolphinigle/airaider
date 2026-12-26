@@ -17,9 +17,9 @@ rooms:
   ground: Packed pale ash
   cover: outdoors
   holds: [fight, curio]
-- name: Stranded ship
-  concept: An old sailing ship lying on its side in a dried-up river, half full of ash.
-  ground: Flat dry river mud
+- name: Dead giant's helmet
+  concept: The rusty iron helmet of a dead giant, as big as a house, lying in the ash with a stovepipe sticking out of it.
+  ground: Flat grey ash
   cover: outdoors
   holds: [fight, curio]
 - name: Rock breaking yard
@@ -37,9 +37,9 @@ rooms:
   ground: Swept hard earth
   cover: outdoors
   holds: [fight, curio]
-- name: Quarry pit
-  concept: A deep round pit cut into steps, with wooden cranes and ladders, and a red glow at its bottom.
-  ground: A flat rock edge
+- name: Ash sieves
+  concept: A long row of wooden sieves as big as carts, standing on high legs, a neat pointed heap of fine ash under each.
+  ground: Swept grey ash
   cover: outdoors
   holds: [fight, curio]
 - name: Ore shed
@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Skull with gold teeth
-  concept: The giant horned skull of a demon, as high as a person, with a full row of solid gold teeth.
+- name: Slag heap with gold drops
+  concept: A heap of black slag as high as a person, with drops of pure gold in it like raisins in a cake.
   kind: thing
   skills:
-  - [Doctor, "pulls the gold teeth, like any dentist", Work]
-  - [Mining, knocks the gold teeth out with hammer and chisel, Work]
+  - [Mining, breaks the slag up and picks out the gold, Work]
+  - [Alchemy, crumbles the slag with acid until only the gold is left, Work]
   holds: [gold]
   rooms: [Ash dunes, Giant ribs]
-  after: The skull grins without a single tooth.
+  after: Only a low heap of crumbled black slag is left, without one drop of gold.
 - name: Hyena with a box
   concept: A big grey hyena grinning from ear to ear, a small locked box held tight between its teeth.
   kind: animal
@@ -79,7 +79,7 @@ curios:
   - [Animal Handling, "throws a stick for it, and it drops the box and runs to fetch", Work]
   - [Intimidation, roars at it until it drops the box, Angry]
   holds: [loot box]
-  rooms: [Ash dunes, Stranded ship, "Jailers' hut"]
+  rooms: [Ash dunes, "Dead giant's helmet", "Jailers' hut"]
   after: The hyena sits there with its tongue hanging out, and there is no box in its mouth.
 - name: Rebel leader
   concept: A strong orc woman in torn clothes and a red headband, sitting on a heap of rocks, her wrists chained but her fists clenched.
@@ -95,7 +95,7 @@ curios:
   concept: A broad dragonkin man with a whip and keys on his belt, sitting on a crate of shackles and eating a whole roast chicken.
   kind: person
   skills:
-  - [Negotiation, "bets that he cannot get out of his own shackles, and he puts them on", Talk]
+  - [Negotiation, haggles with him until he puts the shackles on for a second chicken, Talk]
   - [Roguery, creeps up and snaps his own shackles shut on him, Walk]
   holds: [captive]
   rooms: ["Jailers' hut", "Captives' camp"]
@@ -117,7 +117,7 @@ curios:
   - [Crafting, puts new handles on the broken ones, Work]
   - [Mining, tests the iron with a knock and takes the good ones, Work]
   holds: [goods]
-  rooms: [Rock breaking yard, Quarry pit, Ore shed]
+  rooms: [Rock breaking yard, Ash sieves, Ore shed]
   after: The handcart is empty except for a few broken handles.
   classic: tools
 - name: Broken sedan chair
@@ -127,7 +127,7 @@ curios:
   - [Tailoring, takes the gold curtains off and folds them, Work]
   - [Crafting, unscrews the rods and slides the gold curtains off, Work]
   holds: [valuable item]
-  rooms: [Stranded ship, Glowing cracks]
+  rooms: ["Dead giant's helmet", Glowing cracks]
   after: The black chair stands there with bare, empty windows.
 - name: Water cart
   concept: A big water barrel on two wheels, with a tap and a tin cup on a chain.
@@ -136,7 +136,7 @@ curios:
   - [Survival, "gives everyone small sips, as desert folk do", "Work, then all Rest"]
   - [Cooking, mixes the water with salt and honey for everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Captives' camp", Quarry pit]
+  rooms: ["Captives' camp", Ash sieves]
   after: The barrel is empty, and one last drop hangs from the open tap.
 - name: Old catapult
   concept: An old wooden catapult with its throwing arm down and a heap of big rocks beside it.
@@ -145,7 +145,7 @@ curios:
   - [Ranged, "aims well and sends the rocks into the demons' camp", Work]
   - [Mining, "picks the heaviest rocks and sends them into the demons' camp", Work]
   holds: [next fight easier]
-  rooms: ["Overseers' tower", Quarry pit, Ash dunes]
+  rooms: ["Overseers' tower", Ash sieves, Ash dunes]
   after: The arm of the catapult stands straight up, and the heap of rocks is gone.
 - name: Whirl of hot ash
   concept: A spinning tower of hot grey ash and sparks, twice as high as a person.
@@ -172,7 +172,7 @@ curios:
   - [Roguery, creeps up behind it and ties its jaws shut, Walk]
   - [Survival, throws a rope loop around its jaws and pulls it tight, Work]
   holds: ["danger: one injury"]
-  rooms: [Stranded ship, Ore shed]
+  rooms: ["Dead giant's helmet", Ore shed]
   after: It sits there with its jaws tied shut with rope, a little smoke coming out of its nose.
 - name: Fence of iron spikes
   concept: A fence of crossed iron spikes, higher than a person, standing right across the way.

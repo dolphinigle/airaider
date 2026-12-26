@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Snowy border pass",
-   "concept": "A narrow white pass between two dark peaks, with tall red and white snow poles leading up into the clouds.",
+   "concept": "A narrow white pass between two dark peaks, with tall red and white snow poles leading up out of sight.",
    "ground": "Hard trodden snow",
    "cover": "outdoors",
    "holds": [
@@ -215,7 +215,7 @@
     ],
     [
      "Survival",
-     "throws a loop of rope over her, as trappers do",
+     "lights a fire for her cold foot, and ropes her up while she warms it",
      "Work"
     ]
    ],
@@ -359,18 +359,18 @@
    "classic": "barrel of arrows"
   },
   {
-   "name": "Icy fir tree",
-   "concept": "A dark fir tree twice as high as a person, its branches bent down by long, sharp icicles that are about to fall.",
+   "name": "Snow-loaded shelter",
+   "concept": "A little open guards' shelter on four thin posts, its roof bent under a mountain of snow that is about to come down.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the icicles down from a safe distance",
+     "shoots at the snow from far away, and it all slides down at once",
      "Attack"
     ],
     [
      "Nature",
-     "calls a warm wind that shakes them all down at once",
+     "calls a warm wind that brings it all down at once",
      "Attack"
     ]
    ],
@@ -382,7 +382,7 @@
     "Snow fence slope",
     "Foot of the wall"
    ],
-   "after": "The fir tree stands there straight and green, with broken ice all around its foot."
+   "after": "The roof is bare and straight, with a big heap of snow beside the shelter."
   },
   {
    "name": "Howling guard dog",

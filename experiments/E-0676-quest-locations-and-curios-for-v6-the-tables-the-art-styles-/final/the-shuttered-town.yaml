@@ -38,7 +38,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Chimney roofs
-  concept: A flat roof among a sea of steep red roofs and smoking chimneys, with plank bridges between them.
+  concept: A flat roof among steep red roofs, every chimney plugged with an iron grate and a fat bundle of garlic to keep out bats.
   ground: Flat roof tiles
   cover: outdoors
   holds: [fight, curio]
@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: [Crooked lane, "Townsfolk's shelter"]
   after: It lies in front of the empty rack, happily chewing on one sausage.
-- name: Magpie with a ring
-  concept: A magpie on a wooden signpost, holding a golden ring with a big diamond in its beak.
-  kind: animal
+- name: Cloak on an iron spike
+  concept: A vampire's black silk cloak with a ruby clasp, caught on a tall iron spike and flapping like a huge bat.
+  kind: thing
   skills:
-  - [Artistry, "whistles so well that it sings along, and the ring falls", Work]
-  - [Roguery, sneaks up and swaps the ring for a shiny button, Walk]
+  - [Tailoring, snips the clasp off between two flaps, Work]
+  - [Roguery, opens the clasp with a bent wire, Work]
   holds: [valuable item]
   rooms: [Chimney roofs, Chained graveyard]
-  after: It sits on the signpost with an empty beak, looking offended.
+  after: The cloak hangs limp on its spike without a clasp.
 - name: Barber's chair
   concept: A big red barber's chair with a small table of hot towels, bandages, needles and thread beside it.
   kind: thing
@@ -147,15 +147,15 @@ curios:
   rooms: [Garlic town gate, Boarded-up tavern]
   after: The barrel is empty, with a few garlic skins lying around it.
   classic: stakes and garlic
-- name: Kettle of boiling tar
-  concept: A big iron kettle on three legs over a roaring fire, black tar bubbling and spitting out over its edge.
-  kind: thing
+- name: Window of flying flowerpots
+  concept: A shuttered window in a leftover piece of house wall, two frightened hands throwing flowerpots out of it at everybody.
+  kind: person
   skills:
-  - [Survival, smothers the fire with wet sand, Work]
-  - [Magic, puts the fire out with a cold spell, Attack]
+  - [Artistry, "sings the old song of the town, which no vampire knows", Work]
+  - [Magic, "makes a ball of warm sunlight, which no vampire could", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Chimney roofs, Garlic town gate]
-  after: The fire is out, and the tar in the kettle is flat, hard and still.
+  after: The shutters stand open, and the two hands wave a white handkerchief.
 - name: Town crier
   concept: A round man in a red coat and three-cornered hat, standing on a box and ringing a hand bell to announce the squad.
   kind: person

@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Stone traveller's hat",
-   "concept": "A stone statue of a traveller holding out a real leather hat, full of gold coins that people gave for a safe journey.",
+   "name": "Half a golden lion",
+   "concept": "The front half of a golden lion on a stone base, cut off as smooth as cheese, because its gate closed too soon.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "chips one stone finger off, so that the hat tips over",
+     "breaks the gold up into lumps with a pickaxe",
      "Work"
     ],
     [
      "Athletics",
-     "climbs up and shakes the hat out",
+     "heaves the half lion off its base and rolls it away",
      "Work"
     ]
    ],
@@ -149,7 +149,7 @@
     "Path of little gates",
     "Field of broken gates"
    ],
-   "after": "The hat hangs down from the stone traveller's hand, limp and empty."
+   "after": "Only the stone base is left, with the prints of two paws on it."
   },
   {
    "name": "Kangaroo with a box",

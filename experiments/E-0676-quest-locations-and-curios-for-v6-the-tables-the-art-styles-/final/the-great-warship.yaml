@@ -102,7 +102,7 @@ curios:
   - [Intimidation, roars at her until she drops the cake and holds out her hands, Angry]
   holds: [captive]
   rooms: [Swinging table deck, "Officers' corridor"]
-  after: She sits beside the ruined cake with cream on her nose, her wrists in irons and a cannonball chained to her ankle.
+  after: She sits beside the ruined cake with cream on her nose, her wrists in irons that are chained to the leg of the little table.
 - name: Blue mast fire
   concept: The broken top of a mast stuck in a heap of rope, with blue flames dancing on it that burn nothing.
   kind: thing
@@ -158,15 +158,15 @@ curios:
   rooms: [Main deck, Fire pot store]
   after: The barrel stands there quietly, and the end of its fuse is black and dead.
   classic: gunpowder barrel with a burning fuse
-- name: Lookout with a telescope
-  concept: A catfolk man on a tall stool, peering through a long telescope with a whistle between his teeth, ready to give the alarm.
+- name: Fencing teacher
+  concept: An elegant catfolk man with a thin moustache and a wooden sword, practising a deadly new trick to teach to the whole crew.
   kind: person
   skills:
-  - [Artistry, secretly paints an empty sea on the glass of his telescope, Work]
-  - [Lore, tells him one old sea story after another until he forgets to look, Talk]
+  - [Lore, "shows him that his new trick is a hundred years old, and how to stop it", Talk]
+  - [Melee, stops his trick three times with a mop handle, Work]
   holds: ["danger: next fight harder"]
   rooms: [Rope forest, Orange tree deck]
-  after: He leans back on his stool with a contented smile, the whistle hanging on its string around his neck.
+  after: He sits on the ground, the wooden sword across his knees, thinking hard.
 - name: Shark in a barrel
   concept: A big open water barrel with the head of a grey shark sticking out of it, snapping at everyone who comes near.
   kind: animal

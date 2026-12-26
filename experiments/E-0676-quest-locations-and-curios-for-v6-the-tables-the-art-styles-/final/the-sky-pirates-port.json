@@ -4,8 +4,8 @@
  "land": "Otherworld",
  "rooms": [
   {
-   "name": "Landing rock",
-   "concept": "A small green island floating in the clouds, with a wooden arch and a rope bridge leading off to distant docks.",
+   "name": "Airship gatehouse",
+   "concept": "A small green island floating in the clouds, with half a crashed airship nailed onto it as a gatehouse, lamps in its round windows.",
    "ground": "Short wind-blown grass",
    "cover": "outdoors",
    "holds": [
@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Windmill platform",
-   "concept": "A wooden platform above the clouds with a row of tall windmills, their patched sails turning in the wind.",
+   "name": "Propeller yard",
+   "concept": "A wooden platform above the clouds, crowded with stacks of wooden airship propellers, some of them as high as towers.",
    "ground": "Bolted wooden boards",
    "cover": "outdoors",
    "holds": [
@@ -153,18 +153,18 @@
    "after": "The balloon lies burst and flat at the foot of the post, beside the empty basket."
   },
   {
-   "name": "Box with wings",
-   "concept": "A small iron box with two fluttering white wings, floating at the end of a string that is tied to a post.",
+   "name": "Box on a parachute",
+   "concept": "A small iron box hanging from a striped parachute, which has caught on a tall iron hook, too high to reach.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "winds a ribbon around the wings and cuts the string",
+     "unpicks the cloth from below, and the box comes down thread by thread",
      "Work"
     ],
     [
      "Magic",
-     "breaks the flying spell and takes the box down",
+     "blows the parachute off the hook with a spell",
      "Attack"
     ]
    ],
@@ -175,7 +175,7 @@
     "Cargo cranes",
     "Cloud docks"
    ],
-   "after": "Only the post is left, with a cut string and two white feathers at its foot."
+   "after": "Only a torn strip of striped cloth hangs from the tall iron hook."
   },
   {
    "name": "Crashed pilot",
@@ -197,8 +197,8 @@
     "recruit"
    ],
    "rooms": [
-    "Landing rock",
-    "Windmill platform"
+    "Airship gatehouse",
+    "Propeller yard"
    ],
    "after": "He stands beside his machine with its straight propeller, both thumbs up and a big grin on his face."
   },
@@ -209,7 +209,7 @@
    "skills": [
     [
      "Artistry",
-     "asks him to pose at the mast for his portrait, and ties him to it",
+     "plays the whole cheering crew, and ties him to the mast while he salutes",
      "Work"
     ],
     [
@@ -279,19 +279,19 @@
    "after": "The rack is bare except for one small silver wing."
   },
   {
-   "name": "Flying carpet",
-   "concept": "A blue and gold carpet floating at waist height, pulling hard at the ropes that tie it to four short posts.",
+   "name": "Golden parachute",
+   "concept": "A wooden stand with a parachute woven of real gold thread, beautiful, and far too heavy to save anybody.",
    "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "reads out the words woven into its edge and it rolls itself up",
+     "Tailoring",
+     "unpicks the seams and rolls up the golden cloth",
      "Work"
     ],
     [
-     "Magic",
-     "ends its flight with a counter spell and rolls it up",
-     "Attack"
+     "Athletics",
+     "folds it up and heaves it onto both shoulders",
+     "Work"
     ]
    ],
    "holds": [
@@ -301,7 +301,7 @@
     "Sail loft",
     "Cargo cranes"
    ],
-   "after": "The four short posts stand alone with loose ropes, and the carpet is gone."
+   "after": "The wooden stand is bare."
   },
   {
    "name": "Sailors' hammocks",
@@ -349,7 +349,7 @@
    ],
    "rooms": [
     "Airship deck",
-    "Landing rock"
+    "Airship gatehouse"
    ],
    "after": "The cannon points the other way, to the right, with a little smoke at its mouth and no cannonballs left.",
    "classic": "cannon to turn round"
@@ -375,7 +375,7 @@
    ],
    "rooms": [
     "Engine room",
-    "Windmill platform"
+    "Propeller yard"
    ],
    "after": "The cloud in the cage is small, white and fluffy, without any lightning."
   },
@@ -450,7 +450,7 @@
    ],
    "rooms": [
     "Cloud docks",
-    "Landing rock",
+    "Airship gatehouse",
     "Airship deck"
    ],
    "after": "The gangway lies flat on the ground between its two posts, and everyone can walk over it."

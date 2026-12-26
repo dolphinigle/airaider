@@ -15,7 +15,7 @@
   },
   {
    "name": "Grass roof lane",
-   "concept": "A lane of low houses whose grass roofs reach almost down to the ground, blue smoke rising from every one.",
+   "concept": "A lane of low timber houses with thick grass on their roofs, a ladder and a scythe leaning on each one for mowing it.",
    "ground": "Planks laid on earth",
    "cover": "outdoors",
    "holds": [
@@ -280,19 +280,19 @@
    "after": "The big basket is empty, with one lost sock on its edge."
   },
   {
-   "name": "Golden weather vane",
-   "concept": "A new weather vane shaped like a dragon, covered with gold, on an iron pin in a wooden block.",
+   "name": "Muddy golden boot scraper",
+   "concept": "A heavy boot scraper on a block of stone, so thick with mud that only one corner shows that it is pure gold.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "takes out the bolt and lifts the dragon off the pin",
+     "unscrews it from the stone",
      "Work"
     ],
     [
-     "Ranged",
-     "shoots at its wing so hard that it spins off the pin",
-     "Attack"
+     "Smithing",
+     "breaks the two rusty bolts with two blows",
+     "Work"
     ]
    ],
    "holds": [
@@ -302,7 +302,7 @@
     "Hall steps",
     "Axe smithy"
    ],
-   "after": "The bare iron pin stands in its wooden block."
+   "after": "The block of stone has two empty holes and a heap of dry mud on it."
   },
   {
    "name": "Feast table",

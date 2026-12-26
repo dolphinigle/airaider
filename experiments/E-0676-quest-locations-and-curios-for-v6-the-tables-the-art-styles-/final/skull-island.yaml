@@ -112,15 +112,15 @@ curios:
   holds: [material]
   rooms: [Path of warning signs, Dark fern gully]
   after: The cuts in the bark are dry, and the three cups are empty.
-- name: Rack of smoked shark
-  concept: A rack of driftwood poles hung with long strips of brown smoked shark, over a heap of cold ash.
+- name: Rack of wave boards
+  concept: A driftwood rack with five long painted boards for riding the waves, one of them with a huge bite taken out of it.
   kind: thing
   skills:
-  - [Cooking, tastes the strips and packs the best ones with pepper, Work]
-  - [Survival, "wraps the strips in leaves, so that they keep for weeks", Work]
+  - [Crafting, sands the whole boards smooth and ties them into a bundle, Work]
+  - [Artistry, "paints the faded suns on them fresh, so that they sell well", Work]
   holds: [goods]
   rooms: ["Reef hunters' camp", Beach below the skull]
-  after: The rack is bare over its cold ash.
+  after: Only the bitten board is left in the rack.
 - name: Stone ape's golden banana
   concept: A mossy stone ape as big as a person, hugging a banana of solid gold tightly to its chest.
   kind: thing

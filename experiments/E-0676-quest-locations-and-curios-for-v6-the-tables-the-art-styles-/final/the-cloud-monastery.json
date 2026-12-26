@@ -35,8 +35,8 @@
    ]
   },
   {
-   "name": "Balance post yard",
-   "concept": "A bare white yard with rows of wooden posts of every height, on which the monks practise standing still.",
+   "name": "Sundial yard",
+   "concept": "A bare white yard with a giant stone sundial at its far side, rows of small white stools before it and only sky behind.",
    "ground": "Raked white sand",
    "cover": "outdoors",
    "holds": [
@@ -66,8 +66,8 @@
    "classic": "scriptorium"
   },
   {
-   "name": "Wall of sleeping cells",
-   "concept": "A high curved wall with small round sleeping cells in it like a honeycomb, with a straw mat in each and ladders between them.",
+   "name": "Hall of hanging beds",
+   "concept": "A high white hall where dozens of narrow monks' beds hang from the roof on long ropes, each at another height.",
    "ground": "Woven straw matting",
    "cover": "indoors",
    "holds": [
@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Wall of sleeping cells",
+    "Hall of hanging beds",
     "Cave of stone abbots"
    ],
    "after": "A heap of loose cords lies on the stand, and the box is gone."
@@ -275,7 +275,7 @@
     "goods"
    ],
    "rooms": [
-    "Wall of sleeping cells",
+    "Hall of hanging beds",
     "Monastery winch house"
    ],
    "after": "The loose ends of the ropes lie around the heavy stone, and nothing floats above it."
@@ -327,7 +327,7 @@
    ],
    "rooms": [
     "Chimney kitchen",
-    "Wall of sleeping cells"
+    "Hall of hanging beds"
    ],
    "after": "The stone tub is empty and wet, and the towels lie used in a heap beside it."
   },
@@ -351,7 +351,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Balance post yard",
+    "Sundial yard",
     "Stairs out of the clouds"
    ],
    "after": "The bell hangs tilted in full swing, with a golden glow around its rim."
@@ -377,7 +377,7 @@
    ],
    "rooms": [
     "Scriptorium",
-    "Wall of sleeping cells"
+    "Hall of hanging beds"
    ],
    "after": "The paper birds lie on the desk in a flat, quiet heap."
   },
@@ -401,7 +401,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Balance post yard",
+    "Sundial yard",
     "Cave of stone abbots"
    ],
    "after": "She sits on the cushion with folded arms and a red face, and hums no more."
@@ -426,24 +426,24 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Balance post yard",
+    "Sundial yard",
     "Thin stone bridge"
    ],
    "after": "He stands on the ground in front of the post and bows low, the stick lying at his feet."
   },
   {
-   "name": "Row of blank-eyed monks",
-   "concept": "Four monks with halos and blank glowing eyes, standing arm in arm across the way like a wall.",
-   "kind": "person",
+   "name": "Gate of prayer wheels",
+   "concept": "A white gate between two posts with seven golden prayer wheels on it, which opens only when all of them turn at once.",
+   "kind": "thing",
    "skills": [
     [
-     "Leadership",
-     "orders them to step aside, for they obey every order",
-     "Talk"
+     "Nature",
+     "calls a wind that turns all seven together",
+     "Work"
     ],
     [
-     "Artistry",
-     "strikes up a marching hymn, and they fall into line",
+     "Spirit",
+     "says the prayer that is written on them, and they begin to turn",
      "Work"
     ]
    ],
@@ -455,7 +455,7 @@
     "Thin stone bridge",
     "Cabbage terraces"
    ],
-   "after": "The four monks stand in two pairs, with a wide gap between them."
+   "after": "All seven golden wheels are turning, and the white gate stands wide open."
   }
  ]
 }

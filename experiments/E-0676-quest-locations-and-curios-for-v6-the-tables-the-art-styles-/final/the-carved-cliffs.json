@@ -202,7 +202,7 @@
    "after": "She sits on the rock laughing, a travel bag on her shoulder and the bird's nest safely beside her."
   },
   {
-   "name": "Treasure hunter",
+   "name": "Treasure hunter with whip",
    "concept": "A dashing man in a wide hat and leather jacket, a whip on his belt, kneeling and filling his bag with golden cups.",
    "kind": "person",
    "skills": [
@@ -303,19 +303,19 @@
    "after": "The stone bull has nothing in its nose but two empty holes."
   },
   {
-   "name": "White mountain goat",
-   "concept": "A shaggy white mountain goat standing on a flat rock beside a wooden pail full of fresh milk.",
-   "kind": "animal",
+   "name": "Stone monster's lap",
+   "concept": "A fat stone monster sitting with crossed legs, its broad lap lined with blankets and pillows by tired stonecutters.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "thanks it with a good scratch, and shares out the milk",
-     "Work"
+     "Doctor",
+     "binds everyone's wounds and lets them rest in the lap",
+     "Work, then all Rest"
     ],
     [
-     "Doctor",
-     "warms the milk with honey for everyone and binds their wounds",
-     "Work"
+     "Artistry",
+     "tells the old tale of the kind monster until everyone has slept",
+     "Work, then all Rest"
     ]
    ],
    "holds": [
@@ -325,21 +325,21 @@
     "Rope bridges",
     "Vine curtain"
    ],
-   "after": "It chews happily on its rock, and the pail is empty."
+   "after": "The blankets in the stone lap are rumpled, and the pillows are pressed flat."
   },
   {
-   "name": "Great mountain horn",
-   "concept": "A wooden mountain horn as long as two people, resting on a forked stand.",
+   "name": "Basket of iron wedges",
+   "concept": "A big basket full of iron wedges, with which the old carvers split the cliffs.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "plays a note so deep that all the stone monsters get cracks",
+     "knows where a statue breaks most easily, and shows everyone where to drive them in",
      "Work"
     ],
     [
      "Athletics",
-     "blows it with full lungs until all the stone monsters get cracks",
+     "shows everyone how to drive a wedge into a stone monster with one blow",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Gorge mouth",
     "Rope bridges"
    ],
-   "after": "The horn is split open along its whole length."
+   "after": "The basket is empty."
   },
   {
    "name": "Acid-spitting toad",

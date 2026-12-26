@@ -44,10 +44,10 @@
    ]
   },
   {
-   "name": "Threshing floor",
-   "concept": "A wide round threshing floor of flat stones in the open field, with golden hills of straw around it.",
+   "name": "Threshing barn",
+   "concept": "An open barn as high as a church, with golden sheaves piled up to its roof and a long rack of threshing flails.",
    "ground": "Smooth round paving",
-   "cover": "outdoors",
+   "cover": "half covered",
    "holds": [
     "fight",
     "curio"
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Fallen windmill",
-    "Threshing floor",
+    "Threshing barn",
     "Miller's yard"
    ],
    "after": "The two millstones lie flat on each other, with nothing between them."
@@ -205,7 +205,7 @@
   },
   {
    "name": "Fake giant slayer",
-   "concept": "A handsome dragonkin man in shiny golden armour, leaning on a tall wagon wheel, one boot on a giant's head made of straw.",
+   "concept": "A handsome dragonkin man in shiny golden armour, leaning on a tall wagon wheel and showing off a giant's tooth that is plainly made of cheese.",
    "kind": "person",
    "skills": [
     [
@@ -224,10 +224,10 @@
    ],
    "rooms": [
     "Yellow grass road",
-    "Threshing floor",
+    "Threshing barn",
     "Row of windmills"
    ],
-   "after": "He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the straw head in front of him.",
+   "after": "He stands with spread arms, roped to the wagon wheel by both wrists, pouting at the cheese tooth on the ground.",
    "classic": "fake hero; tied to a wagon wheel"
   },
   {
@@ -276,7 +276,7 @@
    ],
    "rooms": [
     "Stone grain huts",
-    "Threshing floor"
+    "Threshing barn"
    ],
    "after": "The cart is empty, with a few golden grains on its boards.",
    "classic": "grain sacks"
@@ -358,30 +358,30 @@
    "after": "The sack lies there flat and empty in white dust, and the bellows are gone."
   },
   {
-   "name": "Wild threshing machine",
-   "concept": "A wooden threshing machine with a big crank wheel, whirling a dozen heavy flails in all directions.",
+   "name": "Lantern in flour dust",
+   "concept": "A burning lantern on a post in the middle of a thick cloud of flour, one spark away from a huge bang.",
    "kind": "thing",
    "skills": [
     [
-     "Crafting",
-     "throws a beam into its cogwheels",
-     "Work"
+     "Ranged",
+     "puts the flame out with one wet ball of dough",
+     "Attack"
     ],
     [
-     "Ranged",
-     "shoots its leather belt in two",
-     "Attack"
+     "Roguery",
+     "slips in without a breath and pinches the flame out",
+     "Work"
     ]
    ],
    "holds": [
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Threshing floor",
-    "Fallen windmill",
+    "Flour loft",
+    "Miller's yard",
     "Stone grain huts"
    ],
-   "after": "The machine stands still, and all its flails hang straight down."
+   "after": "The lantern is out, and the flour lies around the post like snow."
   },
   {
    "name": "Haystack with halberds",

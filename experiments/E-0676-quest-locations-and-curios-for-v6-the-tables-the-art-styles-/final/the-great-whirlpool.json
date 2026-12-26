@@ -4,9 +4,9 @@
  "land": "Waterside",
  "rooms": [
   {
-   "name": "Black cliff stairs",
-   "concept": "A steep stair cut into a wet black cliff, leading down to a black sea far below.",
-   "ground": "A broad wet landing",
+   "name": "Leaning pine shore",
+   "concept": "A black rocky shore where every pine, fence post and hut leans towards the giant whirlpool out at sea.",
+   "ground": "Broad wet black rock",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -151,18 +151,18 @@
    "after": "The mouth of the cannon is black and empty."
   },
   {
-   "name": "Crab with a box",
-   "concept": "A red crab as big as a dog, carrying a small locked box on its back like a shell.",
-   "kind": "animal",
+   "name": "Diving bell with a box",
+   "concept": "A small bronze diving bell with a round window, a small locked box lying on the bench inside.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "shows it a nice old bucket, and it moves house",
+     "Crafting",
+     "loosens the rusty screws of its hatch",
      "Work"
     ],
     [
-     "Crafting",
-     "makes it a better house out of an old bucket",
+     "Athletics",
+     "turns the rusty wheel on its hatch by force",
      "Work"
     ]
    ],
@@ -173,7 +173,7 @@
     "Coral garden",
     "Bare sea bed"
    ],
-   "after": "It sits there proudly with an old bucket on its back, and the box is gone."
+   "after": "The hatch of the diving bell stands open, and the bench inside is empty."
   },
   {
    "name": "Kraken hunter",
@@ -196,13 +196,13 @@
    ],
    "rooms": [
     "Edge of the whirlpool",
-    "Black cliff stairs"
+    "Leaning pine shore"
    ],
    "after": "He sits up on the crate with a wide grin and holds his harpoon high."
   },
   {
-   "name": "Ring thief",
-   "concept": "A dragonkin woman in a long leather coat, leaning on a broken mast and counting gold rings that she has stolen from drowned sailors.",
+   "name": "Shoe buckle thief",
+   "concept": "A dragonkin woman in a long leather coat, leaning on a broken mast and polishing golden shoe buckles that she has stolen from drowned sailors.",
    "kind": "person",
    "skills": [
     [
@@ -223,7 +223,7 @@
     "Wreckers' beach",
     "Edge of the whirlpool"
    ],
-   "after": "She stands tied to the mast with thick rope, her wrists bound and her face sour, the gold rings at her feet.",
+   "after": "She stands tied to the mast with thick rope, her wrists bound and her face sour, the golden buckles at her feet.",
    "classic": "tied to a mast"
   },
   {
@@ -253,18 +253,18 @@
    "classic": "kraken ink"
   },
   {
-   "name": "Rack of rum barrels",
-   "concept": "Four small rum barrels lying on a wooden rack, with loose iron hoops and golden drops running down.",
+   "name": "Crate of accordions",
+   "concept": "An open crate with a dozen sailors' accordions in wet straw, wheezing softly with every gust of wind.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "tastes them all and takes the good ones",
+     "Artistry",
+     "tries them all and takes the ones that are in tune",
      "Work"
     ],
     [
-     "Smithing",
-     "hammers the hoops tight, so that the barrels can be rolled away",
+     "Crafting",
+     "mends the wet bellows and packs them up",
      "Work"
     ]
    ],
@@ -275,21 +275,21 @@
     "Broken ship's hold",
     "Blue water cave"
    ],
-   "after": "The rack is empty, with a few wet golden drops on it."
+   "after": "The crate is empty except for wet straw."
   },
   {
-   "name": "Message in a bottle",
-   "concept": "A green glass bottle, as high as a person's knee, stuck in a heap of sand with an old treasure map rolled up inside.",
+   "name": "Golden spinning top",
+   "concept": "A golden top, as high as a knee, spinning on a flat stone since the whirlpool set it going, and never stopping.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "draws the cork and teases the map out with a bent wire",
+     "throws a cloth over it and catches it",
      "Work"
     ],
     [
-     "Tailoring",
-     "draws the cork and fishes the map out with needle and thread",
+     "Survival",
+     "pours wet sand around it, until it stands still",
      "Work"
     ]
    ],
@@ -300,22 +300,21 @@
     "Bare sea bed",
     "Coral garden"
    ],
-   "after": "The bottle stands in its heap of sand, open and empty.",
-   "classic": "message in a bottle"
+   "after": "The flat stone is bare, with a small round hole worn into it."
   },
   {
-   "name": "Sailors' hammocks",
-   "concept": "A strong wooden frame with three hammocks, one above the other, full of dry blankets and pillows.",
+   "name": "Rock of healing starfish",
+   "concept": "A waist-high rock covered with fat blue starfish, which cling to a wound until it has closed.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "binds everyone's wounds and sends them all to bed",
+     "lays a starfish on every wound until it has closed",
      "Work, then all Rest"
     ],
     [
-     "Artistry",
-     "sings a slow sea song until everyone has slept well",
+     "Nature",
+     "wets them with sea water, so that they cling to everyone's wounds",
      "Work, then all Rest"
     ]
    ],
@@ -323,10 +322,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Broken ship's hold",
-    "Blue water cave"
+    "Blue water cave",
+    "Bare sea bed"
    ],
-   "after": "The hammocks hang there empty, with crumpled blankets and flat pillows."
+   "after": "The rock is bare and wet, with only a few pale stars left where they sat."
   },
   {
    "name": "Rack of harpoons",
@@ -348,7 +347,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Black cliff stairs",
+    "Leaning pine shore",
     "Hanging shipwreck"
    ],
    "after": "The rack is empty, with brown rust marks where the harpoons stood."
@@ -380,18 +379,18 @@
    "after": "Only a heap of wet planks is left."
   },
   {
-   "name": "Singing sea woman",
-   "concept": "A beautiful woman with tentacles for hair and a dress of seaweed, sitting on a rock and singing loudly to wake the kraken.",
+   "name": "Kraken's cook",
+   "concept": "A beautiful woman with tentacles for hair and a kitchen apron, writing the squad on tonight's menu board for the kraken.",
    "kind": "person",
    "skills": [
     [
-     "Artistry",
-     "plays along, softer and softer, until the song is over",
+     "Cooking",
+     "gives her the recipe for a much better dish, a seaweed pie",
      "Work"
     ],
     [
      "Negotiation",
-     "begs her to save her wonderful voice for tonight",
+     "swears that mercenaries taste of old boots",
      "Talk"
     ]
    ],
@@ -402,7 +401,7 @@
     "Drowned temple front",
     "Coral garden"
    ],
-   "after": "She sits on the rock with her mouth closed, smiling and combing one of her tentacles."
+   "after": "She smiles beside the menu board, which is wiped clean."
   },
   {
    "name": "Kraken's tentacle",
@@ -450,7 +449,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Black cliff stairs",
+    "Leaning pine shore",
     "Wreckers' beach",
     "Ledge in the water wall"
    ],

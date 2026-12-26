@@ -353,19 +353,19 @@
    "after": "The crate is empty except for one pair that has snapped shut."
   },
   {
-   "name": "Bulging cabbage barrel",
-   "concept": "A barrel of old cabbage with a bulging lid, hissing green steam at every crack and about to burst.",
-   "kind": "thing",
+   "name": "Cook throwing cabbages",
+   "concept": "A furious prison cook beside a heap of cabbages, throwing them at everybody, because somebody has complained about the soup.",
+   "kind": "person",
    "skills": [
     [
-     "Cooking",
-     "lets the gas out slowly and takes the lid off",
-     "Work"
+     "Doctor",
+     "declares that this is the healthiest soup in the land",
+     "Talk"
     ],
     [
-     "Ranged",
-     "shoots off the peg of the lid from a safe distance",
-     "Attack"
+     "Survival",
+     "has eaten far worse on the road, and asks for a second bowl",
+     "Talk"
     ]
    ],
    "holds": [
@@ -375,7 +375,7 @@
     "Cabbage kitchen",
     "Guards' messy room"
    ],
-   "after": "The lid is off, the steam is gone, and the cabbage has sunk down in the barrel."
+   "after": "The cook sits on the heap of cabbages and beams, holding out a full bowl of soup."
   },
   {
    "name": "Wire with bells",
@@ -410,13 +410,13 @@
    "skills": [
     [
      "Animal Handling",
-     "scratches its back with a broom until it drops down",
+     "holds out a big cabbage until it takes it on its tusks",
      "Work"
     ],
     [
-     "Magic",
-     "makes it heavy and sleepy with a spell",
-     "Attack"
+     "Survival",
+     "knows what boars love best, and sticks a big cabbage on its tusks",
+     "Work"
     ]
    ],
    "holds": [
@@ -426,7 +426,7 @@
     "Yard of iron posts",
     "Grey outer wall"
    ],
-   "after": "It lies on its side at the post with its eyes closed, grunting happily."
+   "after": "It lies at its post and happily chews the big green cabbage that is stuck on its tusks."
   },
   {
    "name": "Corrupt guard",

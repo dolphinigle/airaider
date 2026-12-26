@@ -67,7 +67,7 @@
   },
   {
    "name": "Frozen lodge front",
-   "concept": "A long log lodge sunk in ice up to its windowsills, with icicles hanging from its roof down to the ground.",
+   "concept": "A long log lodge half swallowed by a glacier, thick blue ice pushing in at one end and out through its windows.",
    "ground": "Scratched clear ice",
    "cover": "outdoors",
    "holds": [
@@ -97,7 +97,7 @@
   },
   {
    "name": "Blue ice tunnel",
-   "concept": "A round tunnel dug through clear blue ice, with lamps, ropes and shovels frozen deep inside its walls.",
+   "concept": "A round tunnel dug through clear blue ice, held up by skis and sledge boards, with a rope along its wall.",
    "ground": "Smooth hard ice",
    "cover": "indoors",
    "holds": [
@@ -305,18 +305,18 @@
    "after": "She leans back with a peaceful smile, the map rolled up in front of her and the compass gone."
   },
   {
-   "name": "Snowed-in campfire",
-   "concept": "A ring of stones with snow-covered logs in it, and a kettle hanging over them from an iron stand.",
+   "name": "Explorers' samovar",
+   "concept": "A fat brass samovar on a sledge, still steaming, with tea glasses and a big bowl of sugar around it.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "lights it and boils snow and dried meat into a hot soup",
+     "brews strong tea with plenty of sugar for everyone",
      "Work, then all Rest"
     ],
     [
-     "Magic",
-     "sets the frozen logs on fire with a spell, and everyone gets warm",
+     "Doctor",
+     "warms everyone's frozen fingers on it and binds their wounds",
      "Work, then all Rest"
     ]
    ],
@@ -327,8 +327,7 @@
     "Abandoned camp",
     "Blue ice towers"
    ],
-   "after": "The logs are grey ash with a last red glow, and the kettle is empty.",
-   "classic": "campfire"
+   "after": "The samovar is cold, and the sugar bowl beside it is empty."
   },
   {
    "name": "Dinner triangle",
@@ -381,18 +380,18 @@
    "after": "They lie curled up in front of the sledge with their tails over their noses."
   },
   {
-   "name": "Captain with a name list",
-   "concept": "A see-through captain in a fur coat, reading out a long list and calling up one ghost with every name.",
+   "name": "Captain giving a speech",
+   "concept": "A see-through captain in a fur coat on a supply crate, giving such a stirring speech that every ghost wants to march again.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "reports to him that the whole crew is there",
+     "thanks him in the name of the crew and gives everyone the evening off",
      "Talk"
     ],
     [
      "Artistry",
-     "answers to every name in a different voice",
+     "claps and cheers so long that he never gets to the end",
      "Work"
     ]
    ],
@@ -404,7 +403,7 @@
     "Explorers' map room",
     "Frozen lodge front"
    ],
-   "after": "He nods with a satisfied face, the list rolled up under his arm."
+   "after": "He stands on the crate and bows with a happy smile, one hand on his heart."
   },
   {
    "name": "Snowman with claws",

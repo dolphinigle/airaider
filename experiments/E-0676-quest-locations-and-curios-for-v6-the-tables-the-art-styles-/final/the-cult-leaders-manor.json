@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Palm house",
-   "concept": "A high glass house full of palms and orchids, with a winding iron staircase between them.",
+   "name": "Orchid house",
+   "concept": "A round glass house with a small white marble temple in it, orchids of every colour hanging down all around.",
    "ground": "Green and white tiles",
    "cover": "indoors",
    "holds": [
@@ -56,7 +56,7 @@
   },
   {
    "name": "Entrance hall",
-   "concept": "A white marble hall with two curved staircases that meet under a giant crystal chandelier.",
+   "concept": "A white marble hall with a high marble fountain that pours out red wine, under a giant crystal chandelier.",
    "ground": "Polished white marble",
    "cover": "indoors",
    "holds": [
@@ -76,7 +76,7 @@
   },
   {
    "name": "Candlelit dining room",
-   "concept": "A dark panelled dining room with a very long table, laid with silver and red candles for thirty guests.",
+   "concept": "A dark panelled dining room with a very long table and red candles, a folded red robe waiting on every chair.",
    "ground": "A thick red carpet",
    "cover": "indoors",
    "holds": [
@@ -280,18 +280,18 @@
    "after": "The cabinet stands open, with one bent tin spoon left in it."
   },
   {
-   "name": "Bored chess player",
-   "concept": "A lady in a red gown at a small chess table, her ruby necklace beside the board as the prize.",
-   "kind": "person",
+   "name": "Leader's golden wig",
+   "concept": "A curly wig of real gold thread on a wooden head, much thicker than the cult leader's own hair.",
+   "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "knows her favourite trick from an old book and beats her",
+     "Tailoring",
+     "sews a wig of yellow wool in no time and swaps the two",
      "Work"
     ],
     [
-     "Leadership",
-     "leads the pieces like a real army and beats her",
+     "Roguery",
+     "puts a wig of yellow wool in its place in one quick move",
      "Work"
     ]
    ],
@@ -299,25 +299,25 @@
     "valuable item"
    ],
    "rooms": [
-    "Secret library door",
+    "Hedge animal garden",
     "Lily pond",
-    "Hedge animal garden"
+    "Leader's dressing room"
    ],
-   "after": "She claps her hands with a smile, her king lying on the board and the necklace gone."
+   "after": "A wig of yellow wool sits on the wooden head in its place."
   },
   {
-   "name": "Tea trolley",
-   "concept": "A silver trolley with a steaming teapot, cups and plates of little cakes.",
+   "name": "Leader's pudding",
+   "concept": "A tall, trembling red pudding on a silver dish, shaped like the cult leader himself, with a cherry for a nose.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "warms the cakes and serves everyone tea",
+     "pours cream over it and gives everyone a big slice",
      "Work, then all Rest"
     ],
     [
      "Doctor",
-     "brews a strengthening tea for everyone",
+     "stirs strengthening drops into the cream and makes everyone eat",
      "Work, then all Rest"
     ]
    ],
@@ -325,10 +325,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Palm house",
+    "Orchid house",
     "Lily pond"
    ],
-   "after": "Only empty cups and crumbs are left on the trolley."
+   "after": "Only the two feet of the pudding are left on the silver dish."
   },
   {
    "name": "Talking parrot",
@@ -350,7 +350,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Palm house",
+    "Orchid house",
     "Entrance hall"
    ],
    "after": "It sleeps on its perch, tired out from talking."
@@ -427,7 +427,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Palm house",
+    "Orchid house",
     "Manor front"
    ],
    "after": "Its mouth is shut tight, and its head hangs down."

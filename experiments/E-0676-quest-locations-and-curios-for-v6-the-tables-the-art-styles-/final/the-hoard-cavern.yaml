@@ -102,15 +102,15 @@ curios:
   rooms: [Golden stream, Heap of thrones]
   after: He kneels there barefoot and sour, a thick golden chain wound around his chest and wrists, the crowns still on his head.
   classic: thief in the act
-- name: Broken magic swords
-  concept: A barrel full of broken swords, their blades still glowing blue.
+- name: Dragon's handkerchief
+  concept: The dragon's handkerchief, as big as a sail, drying on a wooden frame and smoking a little, for its red cloth cannot burn.
   kind: thing
   skills:
-  - [Smithing, knocks the glowing steel off the handles, Work]
-  - [Magic, calls the glowing pieces out of the barrel with a spell, Attack]
+  - [Tailoring, takes it down and folds it into a neat parcel, Work]
+  - [Athletics, pulls it down and rolls it up like a carpet, Work]
   holds: [material]
   rooms: [Tunnel of empty armour, Kobold sorting cave]
-  after: Only the plain handles are left in the barrel, and the blue glow is gone.
+  after: The wooden frame is bare.
 - name: Kings' cloaks
   concept: A long wooden clothes rack with the cloaks of many kings, in red and blue velvet with white fur.
   kind: thing
@@ -130,15 +130,15 @@ curios:
   rooms: [Tunnel of empty armour, Purple crystal crack]
   after: The skull sits on its pillar without the crown, its eyes dark.
   classic: crown on a skull
-- name: King's medicine cabinet
-  concept: A white cabinet with golden doors standing open, full of little crystal bottles and rolls of bandage.
+- name: Throne with hot water bottles
+  concept: A wide velvet throne heaped with fat hot water bottles and a fur cloak, where tired kobolds take their naps.
   kind: thing
   skills:
-  - [Doctor, "dresses everyone's wounds with a king's bandages", "Work, then all Rest"]
-  - [Alchemy, finds the healing potions that are still good, "Work, then all Rest"]
+  - [Doctor, "puts a hot bottle on everyone's sore spots and binds their wounds", "Work, then all Rest"]
+  - [Alchemy, fills the bottles again with hot healing water for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Dragon's bath", Kobold sorting cave]
-  after: The golden doors stand open, and only empty crystal bottles are left inside.
+  after: The bottles lie flat and cold on the rumpled velvet of the throne.
 - name: Dragon's dinner bowl
   concept: A golden bowl as big as a bathtub, piled high with raw steaks for the dragon.
   kind: thing

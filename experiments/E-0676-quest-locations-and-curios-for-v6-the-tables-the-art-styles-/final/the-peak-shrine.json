@@ -355,18 +355,18 @@
    "after": "The wooden stand is bare."
   },
   {
-   "name": "Cracked flag mast",
-   "concept": "A tall wooden flag mast in a heap of stones, with a deep crack near its foot, leaning over and about to fall.",
+   "name": "Frozen prayer flags",
+   "concept": "A wooden frame full of prayer flags, frozen as hard as iron and beating around in the wind like knives.",
    "kind": "thing",
    "skills": [
     [
-     "Crafting",
-     "pulls it straight with ropes and nails iron bands around the crack",
+     "Smithing",
+     "thaws them with a pan of glowing coals",
      "Work"
     ],
     [
-     "Smithing",
-     "props it up and hammers iron bands around the crack",
+     "Survival",
+     "thaws them with warm water from the tea kettle",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Windy flag pass",
     "First prayer flags"
    ],
-   "after": "The mast stands straight, with three iron bands tight around the crack."
+   "after": "The flags hang down soft and wet, with water dripping from them."
   },
   {
    "name": "Snow eagle",

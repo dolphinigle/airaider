@@ -24,7 +24,7 @@ rooms:
   holds: [fight, curio]
   classic: rooftops
 - name: Roof garden
-  concept: A small green garden between two chimneys, with bean poles, sunflowers and tomatoes growing in old bath tubs.
+  concept: A small green garden between two chimneys, with bean poles and sunflowers, and tomatoes growing in broken chimney pots.
   ground: Planks and spilled earth
   cover: outdoors
   holds: [fight, curio]
@@ -38,8 +38,8 @@ rooms:
   ground: Green copper plates
   cover: outdoors
   holds: [fight, curio]
-- name: Pigeon attic
-  concept: A long dusty attic with hundreds of little wooden pigeon holes in its walls and a big open roof hatch.
+- name: Weathercock attic
+  concept: A long dusty attic full of old weathercocks taken down from the city's roofs, golden roosters, ships, fish and dragons.
   ground: Straw on old boards
   cover: half covered
   holds: [fight, curio]
@@ -155,7 +155,7 @@ curios:
   - [Alchemy, seals the cracks with patches of hot pitch, Work]
   - [Smithing, rivets iron patches over the cracks, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Glass market roof, Washing line roof, Pigeon attic]
+  rooms: [Glass market roof, Washing line roof, Weathercock attic]
   after: Thick patches cover all the cracks, and not a drop comes out of the tank.
 - name: Black cat
   concept: A black cat with yellow eyes on a low brick wall, its back arched, about to bring bad luck to everybody.
@@ -164,7 +164,7 @@ curios:
   - [Animal Handling, "holds out a hand, waits, and scratches it under the chin", Work]
   - [Lore, "knows that a black cat brings luck to its friends, and greets it politely", Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Attic window roof, Pigeon attic, Gap over the street]
+  rooms: [Attic window roof, Weathercock attic, Gap over the street]
   after: It lies on its back on the wall and purrs, with one paw in the air.
   classic: black cat
 - name: Grabbing washing

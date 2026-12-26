@@ -28,9 +28,9 @@ rooms:
   ground: A broad plank landing
   cover: indoors
   holds: [fight, curio]
-- name: Boat tunnel
-  concept: A straight brick tunnel with black water along it like a canal, and a row of small rowing boats tied to its wall.
-  ground: A wet stone bank
+- name: Pump tunnel
+  concept: A straight brick tunnel with a long row of rusty hand pumps, black water running off in a wooden channel below them.
+  ground: Wet worn bricks
   cover: indoors
   holds: [fight, curio]
 - name: Flooded hall
@@ -83,26 +83,25 @@ curios:
   holds: [loot box]
   rooms: [Rail tunnel, Hanging clothes room]
   after: He sits eating on an old barrel, and the iron box is gone.
-- name: Woman in a well
-  concept: A round stone well with a broken winch, a soaking wet catfolk woman holding on to its edge with both hands.
+- name: Woman on a well winch
+  concept: A round stone well, full to the brim, a soaking wet catfolk woman clinging to the winch above it with arms and legs.
   kind: person
   skills:
-  - [Athletics, grabs her by both arms and pulls her out, Work]
-  - [Survival, lets down a rope with loops in it for her feet, Work]
+  - [Athletics, lifts her off the winch and sets her down on dry ground, Work]
+  - [Survival, "lays a plank across the well, and she steps down onto it", Work]
   holds: [recruit]
   rooms: [Ladder shaft, Flooded hall]
-  after: She sits on the edge of the well, laughing and pouring the water out of her boot.
+  after: She stands beside the well, laughing and pouring the water out of her boot.
   classic: person in a pit or well
 - name: Greedy mine boss
   concept: A big orc man in a fine waistcoat, sitting on a keg and writing down how long the ghosts have worked for him.
   kind: person
   skills:
-  - [Roguery, sneaks up and snaps the irons shut before he looks up, Walk]
-  - [Intimidation, roars at him to put the irons on himself, Angry]
+  - [Spirit, "calls the ghosts of all his miners, and he begs to be put in irons", Attack]
   - [Leadership, "plays the king's inspector and orders him into irons", Talk]
   holds: [captive]
   rooms: [Silver vein cave, Mine yard]
-  after: He sits on the keg with a sour face, his wrists in irons and a heavy iron ball chained to his ankle.
+  after: He sits on the keg with a sour face, his wrists in irons and a ghost's dented miner's helmet jammed down to his eyebrows.
 - name: Crystal mine cart
   concept: A rusty mine cart overgrown from its wheels to its rim with long turquoise crystals.
   kind: thing
@@ -155,7 +154,7 @@ curios:
   - [Mining, "props it up with beams, as miners do", Work]
   - [Crafting, nails new boards and two beams across it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Boat tunnel, Great water wheel]
+  rooms: [Pump tunnel, Great water wheel]
   after: Two thick beams press against the planks, and not one drop comes through.
 - name: Ghost canary
   concept: A see-through yellow canary in a cage on a tall post, its beak wide open to sing the alarm.
@@ -182,6 +181,6 @@ curios:
   - [Mining, breaks up the rocks and loads them onto the cart, Work]
   - [Magic, lifts the rocks onto the cart with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Boat tunnel, Collapsed tunnel, Rail tunnel]
+  rooms: [Pump tunnel, Collapsed tunnel, Rail tunnel]
   after: A path leads through the middle of the rocks, and the hand cart is full of stones.
   classic: cave-in with a hand cart

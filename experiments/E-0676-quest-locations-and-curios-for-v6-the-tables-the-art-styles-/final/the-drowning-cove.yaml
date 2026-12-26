@@ -28,13 +28,13 @@ rooms:
   ground: Broad grey planks
   cover: outdoors
   holds: [fight, curio]
-- name: Whale bones
-  concept: The giant ribs of a whale standing in the sand like a row of arches, with little bells hanging from them.
+- name: Row of ship's bells
+  concept: A wide sandbank beside the sea with a row of driftwood frames on it, an old green ship's bell hanging in each.
   ground: Pale hard sand
   cover: outdoors
   holds: [fight, curio]
 - name: Black boathouse
-  concept: A long wooden boathouse with black boats on high racks, a white eye painted on each of them.
+  concept: A long wooden boathouse where black boats stand upright on their ends like a row of hooded monks, a white eye painted on each.
   ground: Tarred boards
   cover: indoors
   holds: [fight, curio]
@@ -43,8 +43,8 @@ rooms:
   ground: Damp grey sand
   cover: indoors
   holds: [fight, curio]
-- name: Blue sea cave
-  concept: A wide sea cave with bright blue water that lights up its rough roof from below.
+- name: Cave of fish masks
+  concept: A wide sea cave with hundreds of painted wooden fish masks on its rough walls, above a channel of dark water.
   ground: A smooth stone quay
   cover: indoors
   holds: [fight, curio]
@@ -102,15 +102,15 @@ curios:
   rooms: [Split ship, Stilt huts]
   after: She sits on the anchor with a sour face, her wrists in irons and a heavy chain holding her to it.
   classic: chained to an anchor
-- name: Giant snail shell
-  concept: The empty shell of a giant sea snail, as high as a person, shining inside in all the colours of the rainbow.
+- name: Heap of glowing sea glass
+  concept: A waist-high heap of green glass lumps, ground smooth by the sea, with a small cold light in each of them.
   kind: thing
   skills:
-  - [Mining, chips the shining layer off with a small pickaxe, Work]
-  - [Smithing, cuts the shining layer out in thin plates, Work]
+  - [Mining, shovels the glass into a sack, Work]
+  - [Alchemy, "knows which lumps will keep their light, and takes only those", Work]
   holds: [material]
-  rooms: [Blue sea cave, Seaweed cave]
-  after: The shell is dull and grey inside, with all its shine gone.
+  rooms: [Cave of fish masks, Seaweed cave]
+  after: Only a few dull green splinters are left.
 - name: Salt basin
   concept: A wide stone basin on a thick foot, heaped with white sea salt.
   kind: thing
@@ -127,7 +127,7 @@ curios:
   - [Athletics, twists the crown loose with both hands, Work]
   - [Crafting, scrapes the shells off with a chisel and lifts the crown, Work]
   holds: [valuable item]
-  rooms: [Blue sea cave, Seaweed cave]
+  rooms: [Cave of fish masks, Seaweed cave]
   after: The stone fish head is bare, and the crown is gone.
 - name: Fish on sticks
   concept: A small driftwood fire with six fat fish roasting on sticks around it.
@@ -136,7 +136,7 @@ curios:
   - [Cooking, "salts them, turns them and serves everyone", "Work, then all Rest"]
   - [Survival, roasts them until they are done and shares them out, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Black beach, Whale bones]
+  rooms: [Black beach, "Row of ship's bells"]
   after: Only the bare sticks stand around the cold ashes.
 - name: Drying nets
   concept: A wooden frame with big fishing nets hanging over it to dry.
@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Black boathouse, Stilt huts]
   after: The wooden frame is bare.
-- name: Foul well
-  concept: A round stone well, full to the edge with bubbling green slime that gives off yellow fumes.
+- name: Foul water pump
+  concept: A rusty hand pump over a stone trough full of bubbling black water, with stinking yellow fumes rising from it.
   kind: thing
   skills:
   - [Doctor, "cleans the water with lime and charcoal, as in times of plague", Work]
   - [Spirit, blesses the water until it is pure, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Cliff steps, Whale bones]
-  after: The water in the well is clear and still, and the fumes are gone.
+  rooms: [Cliff steps, "Row of ship's bells"]
+  after: The water in the trough is clear and still, and the fumes are gone.
   classic: foul well
 - name: Sea drummer
   concept: A tattooed man kneeling at a big drum with both hands raised, ready to call something out of the sea.
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Drowned statues, Split ship]
   after: He sleeps with his head and arms on the drum.
-- name: Giant crab
-  concept: A crab as big as a cow, with both claws raised and wide open.
+- name: Giant puffer fish
+  concept: A puffer fish as big as a cow, stranded and blown up as round as a ball, with all its long spines standing out.
   kind: animal
   skills:
-  - [Animal Handling, calms it with slow hands and ties its claws, Work]
-  - [Survival, throws a loop of rope over each claw and pulls tight, Work]
+  - [Animal Handling, strokes its nose until it lets the air out, Work]
+  - [Nature, "pours cool sea water over it, and it lets the air out", Work]
   holds: ["danger: one injury"]
-  rooms: [Whale bones, Seaweed cave, Tide pools]
-  after: It sits there quietly, both claws tied shut with rope.
+  rooms: ["Row of ship's bells", Seaweed cave, Tide pools]
+  after: It lies there flat and wrinkled like an empty bag, its spines folded down, and smiles shyly.
 - name: Wall of ship chains
   concept: A wall of thick, rusty ship chains, stretched one above another between two stone posts.
   kind: thing
@@ -182,5 +182,5 @@ curios:
   - [Smithing, cuts the chains with hammer and chisel, Work]
   - [Magic, lets the rust eat right through them with a spell, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Black boathouse, Drowned statues, Blue sea cave]
+  rooms: [Black boathouse, Drowned statues, Cave of fish masks]
   after: The chains lie on the ground in pieces, and the way between the two posts is free.

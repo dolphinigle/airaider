@@ -86,7 +86,7 @@
   },
   {
    "name": "Inn bedroom floor",
-   "concept": "A long upstairs corridor with a row of small wooden doors, each with its big bolt on the outside.",
+   "concept": "A long upstairs corridor with a row of small wooden doors, each with three big bolts on the outside and a dinner bell beside it.",
    "ground": "A long striped carpet",
    "cover": "indoors",
    "holds": [
@@ -225,7 +225,7 @@
     "Camel stable",
     "Inn roof"
    ],
-   "after": "He lies belly down over the saddle, awake and grumpy, his wrists and ankles roped to the rack.",
+   "after": "He lies over the saddle like a sack of flour, awake and grumpy, his wrists and ankles roped to the rack.",
    "classic": "bandit asleep; tied over a saddle or barrel"
   },
   {
@@ -279,18 +279,18 @@
    "after": "Only two worn, moth-eaten carpets are left on the floor."
   },
   {
-   "name": "Cobra in a basket",
-   "concept": "A black cobra rising out of a round basket, with a golden ring set with jewels around its neck.",
-   "kind": "animal",
+   "name": "Covered silver mirror",
+   "concept": "A tall silver mirror with a thick blanket sewn around it, for no guest shall notice whom it does not show.",
+   "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "plays the flute until it sways and the ring can be lifted off",
+     "Tailoring",
+     "unpicks the seam and sews the blanket up again around the empty frame",
      "Work"
     ],
     [
-     "Animal Handling",
-     "holds it behind the head and takes the ring off",
+     "Crafting",
+     "takes the silver out at the back and leaves the blanket on the frame",
      "Work"
     ]
    ],
@@ -302,7 +302,7 @@
     "Caravan courtyard",
     "Steam bath"
    ],
-   "after": "It looks out over the edge of the basket with sleepy eyes, and the golden ring is gone."
+   "after": "The blanket hangs limp around an empty frame."
   },
   {
    "name": "Potted date palm",
@@ -355,8 +355,8 @@
    "after": "The mortar is empty and dusted with red, and the bags are gone."
   },
   {
-   "name": "Poisoned wine",
-   "concept": "A small round table with a jug and six cups of wine, thin green smoke curling up from them.",
+   "name": "Poisoned welcome drinks",
+   "concept": "A brass tray on a folding stand, with six cups of red wine in a neat ring and three dead flies beside them.",
    "kind": "thing",
    "skills": [
     [
@@ -377,7 +377,7 @@
     "Desert taproom",
     "Inn bedroom floor"
    ],
-   "after": "The jug and all six cups are turned upside down on the table, and the smoke is gone.",
+   "after": "All six cups are turned upside down on the tray.",
    "classic": "poisoned wine"
   },
   {

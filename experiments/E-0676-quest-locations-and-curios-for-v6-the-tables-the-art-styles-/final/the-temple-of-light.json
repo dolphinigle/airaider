@@ -95,8 +95,8 @@
    ]
   },
   {
-   "name": "Sunflower court",
-   "concept": "A walled garden full of sunflowers as high as houses, all turned towards the golden dome.",
+   "name": "Mirror flower court",
+   "concept": "A walled garden planted with tall golden poles, each with a round mirror like a flower, all turned towards the golden dome.",
    "ground": "Dry yellow earth",
    "cover": "outdoors",
    "holds": [
@@ -203,7 +203,7 @@
    "after": "Her eyes are clear and brown again, and she grins, the broken halo and two dead candles at her feet."
   },
   {
-   "name": "Fake priest",
+   "name": "Fake priest with sausage",
    "concept": "A big orc in a priest's robe that is far too small for him, roasting a sausage over a stand of holy candles.",
    "kind": "person",
    "skills": [
@@ -249,7 +249,7 @@
    ],
    "rooms": [
     "Cellar of sunlight jars",
-    "Sunflower court"
+    "Mirror flower court"
    ],
    "after": "The marble basin is empty and dull, with no light left in it."
   },
@@ -376,7 +376,7 @@
    ],
    "rooms": [
     "Sunbathing roof",
-    "Sunflower court"
+    "Mirror flower court"
    ],
    "after": "The doves sit around the bird bath in a quiet row, their heads under their wings."
   },

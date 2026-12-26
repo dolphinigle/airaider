@@ -7,8 +7,8 @@ rooms:
   ground: Dry torn-up earth
   cover: outdoors
   holds: [fight, curio]
-- name: Spiked ditch
-  concept: A deep ditch full of long iron stakes, with the sloping grey iron wall of the fort rising behind it.
+- name: Ditch of iron jaws
+  concept: A deep ditch full of iron traps as big as wagons, their toothed jaws wide open, below a sloping grey iron wall.
   ground: A flat bank of clay
   cover: outdoors
   holds: [fight, curio]
@@ -28,7 +28,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Cannon gallery
-  concept: A long curved gallery with a row of black cannons on rails, each looking out through its own bright slit in the wall.
+  concept: A long curved gallery where brass arms reach out of the wall, each holding a cannonball ready over the open back of a cannon.
   ground: Oiled iron plates
   cover: indoors
   holds: [fight, curio]
@@ -63,15 +63,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Cannon full of gold
-  concept: An old bronze cannon on two wheels, stuffed so full of gold coins that they stick out of its mouth.
+- name: Cannon shell full of gold
+  concept: A brass cannon shell as tall as a person, standing upright without its tip, filled to the rim with the soldiers' gold pay.
   kind: thing
   skills:
-  - [Athletics, "lifts its back end until all the coins slide out", Work]
-  - [Alchemy, "fires it with one tiny pinch of powder, and it rains gold", Work]
+  - [Athletics, tips it over and rolls it until all the coins are out, Work]
+  - [Alchemy, "lights one tiny pinch of powder in its bottom, and it rains gold", Work]
   holds: [gold]
   rooms: [Cannonball store, Target yard]
-  after: The mouth of the cannon is black and empty, and one last coin lies below it.
+  after: The brass shell lies on its side, black and empty inside.
 - name: Pile of cannonballs
   concept: A neat pile of black cannonballs as high as a person's chest, with a small locked box stuck deep in its middle.
   kind: thing
@@ -88,7 +88,7 @@ curios:
   - [Leadership, "tells her that she does not have to face the cannons alone any more", Talk]
   - [Artistry, "sings a bold marching song until she joins in", Work]
   holds: [recruit]
-  rooms: [Field of craters, Spiked ditch]
+  rooms: [Field of craters, Ditch of iron jaws]
   after: She stands tall with a fearless laugh, the battered shield on her arm and her sword raised.
 - name: Vain fort commander
   concept: A proud dragonkin woman in a splendid suit of plate armour, sitting on a stool and admiring herself in a hand mirror.
@@ -100,15 +100,15 @@ curios:
   rooms: [Hall of empty armour, Unused barracks]
   after: She sits stiff as a board in her armour, a padlock on every joint and her wrists chained together, her face furious.
   classic: stuck in a suit of armour
-- name: Jar of lightning
-  concept: A glass jar as high as a person with a copper lid, full of flickering blue lightning.
+- name: Armour with copper ivy
+  concept: An empty suit of armour on a stand, completely overgrown with magic ivy whose leaves are real shining copper.
   kind: thing
   skills:
-  - [Nature, "calls the lightning down into a copper bottle, as if out of a storm cloud", Attack]
-  - [Magic, "draws the lightning into a small flask with a spell", Attack]
+  - [Nature, "strokes the ivy until it lets go, and winds it up", Work]
+  - [Magic, makes the ivy let go with a spell, Attack]
   holds: [material]
-  rooms: [Cannon gallery, Hall of empty armour]
-  after: The big jar is dark and clear, with nothing in it.
+  rooms: [Cannon gallery, Unused barracks]
+  after: The suit of armour stands there bare, without a single leaf.
 - name: Uniform sewing machine
   concept: An iron sewing machine as big as a table with four thin arms, a high pile of new blue coats on it.
   kind: thing
@@ -127,15 +127,15 @@ curios:
   holds: [valuable item]
   rooms: [Field of craters, Target yard]
   after: It stands calmly with a bare face and soft eyes, its ears pricked up.
-- name: Soldiers' medicine chest
-  concept: A white wooden chest on four legs, its lid open, full of bandages, splints and jars of ointment.
+- name: Perfectly made bed
+  concept: A soldier's bed, made so perfectly that nobody has ever dared to lie in it, its blanket as flat as a table.
   kind: thing
   skills:
-  - [Doctor, "cleans, stitches and bandages everyone's wounds", "Work, then all Rest"]
-  - [Survival, "splints and bandages everyone, as soldiers do in the field", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and orders them all to bed", "Work, then all Rest"]
+  - [Survival, shows everyone how a soldier falls asleep at once anywhere, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Unused barracks, Target yard]
-  after: The chest is empty except for one short end of bandage hanging over its edge.
+  after: The bed is thoroughly rumpled for the very first time.
 - name: Box of bombs
   concept: An open wooden box full of straw and round black bombs as big as apples, each with a short fuse.
   kind: thing
@@ -146,15 +146,15 @@ curios:
   rooms: [Powder cellar, Cannonball store]
   after: There is nothing but straw left in the box.
   classic: box of bombs
-- name: Turning cannon
-  concept: A short cannon on an iron stand that turns by itself, its barrel swinging around and its fuse already burning.
+- name: Wild rivet machine
+  concept: An iron machine with a long snout for building towers, spitting red-hot rivets in all directions by itself.
   kind: thing
   skills:
-  - [Smithing, "knocks the bolt out of its stand, and the barrel drops", Work]
-  - [Melee, "beats the barrel down with a great hammer", Attack]
+  - [Smithing, "knocks the bolt out of its neck, and the snout drops", Work]
+  - [Melee, beats its snout down with a great hammer, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Iron wall top, Iron fort gate]
-  after: The barrel hangs straight down with its mouth to the ground, and its fuse has gone out.
+  after: The snout hangs straight down, with one last cold rivet stuck in it.
 - name: Armour with alarm bell
   concept: An empty suit of armour with red light in its helmet, holding the rope of a big alarm bell in a wooden frame.
   kind: thing
@@ -182,5 +182,5 @@ curios:
   - [Cooking, "greases its rusty joints with lard until the arms fold back", Work]
   - [Lore, "knows how such forts are built, and finds the bolt that folds the arms back", Work]
   holds: ["danger: the quest ends"]
-  rooms: [Iron fort gate, Spiked ditch, Powder cellar]
+  rooms: [Iron fort gate, Ditch of iron jaws, Powder cellar]
   after: All the spiked arms are folded up against one post, and the way beside them is free.

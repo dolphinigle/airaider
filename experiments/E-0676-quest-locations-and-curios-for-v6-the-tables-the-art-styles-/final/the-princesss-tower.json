@@ -35,7 +35,7 @@
   },
   {
    "name": "Waterfall ledge",
-   "concept": "A round hollow in the cliff, where a thin white waterfall drops into a pool ringed with blue flowers.",
+   "concept": "A round hollow in the cliff with a thin white waterfall, its rock covered with hearts and names that suitors have scratched in.",
    "ground": "Flat wet rock",
    "cover": "outdoors",
    "holds": [
@@ -75,7 +75,7 @@
   },
   {
    "name": "Winding stair hall",
-   "concept": "The inside of a tall hollow tower, with a stone stair winding up its wall past narrow windows.",
+   "concept": "The inside of a tall hollow tower, with a stone stair winding up its wall and a beaten suitor's helmet hanging over every step.",
    "ground": "Worn stone slabs",
    "cover": "indoors",
    "holds": [
@@ -204,17 +204,17 @@
   },
   {
    "name": "Strict governess",
-   "concept": "A stern woman in a high-necked black dress on a chair, knitting an endless red scarf, with the tower keys at her belt.",
+   "concept": "A stern woman in a high-necked black dress, sitting very straight on a chair with three books on her head, the tower keys at her belt.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up behind the chair and winds the scarf around her",
+     "creeps up and ties her hands behind the chair, for she cannot turn her head",
      "Walk"
     ],
     [
-     "Tailoring",
-     "asks her to hold the wool for a moment, and winds it around her",
+     "Leadership",
+     "asks if a true lady can do it with her hands tied, and she proves it",
      "Talk"
     ]
    ],
@@ -226,7 +226,7 @@
     "Tower cellar",
     "Winding stair hall"
    ],
-   "after": "She sits stiff and sour on her chair, her wrists roped together and the red scarf wound around her up to her chin."
+   "after": "She sits stiff and sour on her chair, her hands roped behind it, and the three books are still on her head."
   },
   {
    "name": "Tooth in a shield",

@@ -37,7 +37,7 @@
   {
    "name": "Costume lane",
    "concept": "A narrow lane between tall houses, with washing lines full of bright costumes and feather cloaks high above it.",
-   "ground": "Worn wet cobbles",
+   "ground": "Worn grey cobbles",
    "cover": "outdoors",
    "holds": [
     "fight",
@@ -67,7 +67,7 @@
   },
   {
    "name": "Little theatre",
-   "concept": "A small theatre stage with a red curtain, a painted sun and moon, and gold lamps along its sides.",
+   "concept": "A small round theatre where a white mask has been set on every empty chair, all of them looking at the stage.",
    "ground": "Smooth stage boards",
    "cover": "indoors",
    "holds": [
@@ -153,18 +153,18 @@
    "after": "The painted mouth is empty."
   },
   {
-   "name": "Masked postman",
-   "concept": "A postman in a smiling paper mask, holding out a small locked box and a receipt to be signed.",
+   "name": "Two masked ladies",
+   "concept": "Two ladies in the same smiling mask, each holding out a small locked box, but one of the boxes is only painted wood.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "puts on a mask and plays the man whom the box is for",
+     "sees which box is only painted, and takes the other",
      "Work"
     ],
     [
      "Negotiation",
-     "pays the postage and a good tip",
+     "asks each what the other would say, and takes the right one",
      "Talk"
     ]
    ],
@@ -175,7 +175,7 @@
     "Street of silent doors",
     "Costume lane"
    ],
-   "after": "He holds only the signed receipt and lifts his hat."
+   "after": "The two ladies curtsy, and only the painted wooden box is left."
   },
   {
    "name": "Woman with a stuck mask",
@@ -213,9 +213,9 @@
      "Talk"
     ],
     [
-     "Intimidation",
-     "roars at her to take off the mask",
-     "Angry"
+     "Roguery",
+     "creeps up and turns her mask back to front, so that she sees nothing",
+     "Walk"
     ]
    ],
    "holds": [

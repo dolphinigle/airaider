@@ -63,15 +63,15 @@ rooms:
   cover: half covered
   holds: [fight, boss]
 curios:
-- name: Wage chest
-  concept: "An iron-bound chest with three big padlocks, standing on a low builder's cart."
+- name: Golden column top
+  concept: The carved top of a new column, standing on the ground, all its curled leaves beaten out of pure gold.
   kind: thing
   skills:
-  - [Smithing, knocks the three locks off with a hammer, Work]
-  - [Roguery, picks the three locks one after the other, Work]
+  - [Smithing, bends the golden leaves off with pliers, Work]
+  - [Roguery, peels the golden leaves off so quietly that no builder looks up, Work]
   holds: [gold]
   rooms: ["Builders' camp", "Carpenters' shed"]
-  after: The lid is open, the locks hang loose, and the chest is empty.
+  after: Only the bare stone of the column top is left, without a single leaf.
 - name: Box in mortar
   concept: A big block of hard grey mortar, with one half of a small locked box sticking out of it.
   kind: thing
@@ -90,15 +90,15 @@ curios:
   holds: [recruit]
   rooms: ["Stonecutters' yard", Temple front]
   after: She sits on the block with a big smile, a stone hammer over her shoulder.
-- name: False prophet
-  concept: An orc man in a white robe, standing in a wheelbarrow and holding up a turnip as a holy relic.
+- name: Prophet with a turnip
+  concept: An orc man in a white robe, standing on an upturned bucket and holding up a turnip as a holy relic.
   kind: person
   skills:
   - [Spirit, "lets a real holy light shine, and he falls to his knees", Attack]
-  - [Intimidation, roars at him to get down on his knees, Angry]
+  - [Cooking, "tells everybody three good recipes for his holy turnip, until he gives up in shame", Talk]
   holds: [captive]
   rooms: ["Builders' camp", Temple front]
-  after: He sits in the wheelbarrow with a sour face, his wrists roped and more rope wound from his shoulders to his knees.
+  after: He sits on the bucket with a sour face, his wrists roped together and the turnip on a string around his neck.
   classic: false prophet
 - name: Giant bronze head
   concept: The huge bronze head of an old god, lying on one ear, its curly beard shining like gold.
@@ -109,16 +109,15 @@ curios:
   holds: [material]
   rooms: [Fallen columns, Digging pit]
   after: The head lies there with a smooth, bare chin.
-- name: Timber stack
-  concept: "A neat stack of long, smooth beams, as high as a person's chest."
+- name: Crate of window glass
+  concept: An open upright crate with big panes of red, blue and yellow glass in straw, for the new windows of the temple.
   kind: thing
   skills:
-  - [Crafting, saws the beams into planks and ties them into bundles, Work]
-  - [Survival, "ties the beams together, so that they can be dragged through the woods", Work]
+  - [Survival, "packs every pane in straw and moss, so that none of them breaks", Work]
+  - [Artistry, holds them up to the light and picks the finest colours, Work]
   holds: [goods]
   rooms: ["Builders' camp", Lime kiln]
-  after: Only one short, crooked beam is left on two blocks of wood.
-  classic: timber stack
+  after: The crate is empty except for straw.
 - name: Golden roof bird
   concept: A golden bird with spread wings, made for the temple roof and tied to a wooden stand with many ropes.
   kind: thing
@@ -146,15 +145,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Carpenters' shed", High scaffold]
   after: Its roof is lifted off, and all its little rooms and secret doors can be seen.
-- name: Shaky scaffold
-  concept: A wooden scaffold twice as high as a person, loaded with stones, with one of its legs cracked.
+- name: Tub of boiling lime
+  concept: A wide tub of fresh white lime, boiling over by itself and spitting burning drops on all sides.
   kind: thing
   skills:
-  - [Crafting, nails a thick new leg to it, Work]
-  - [Athletics, holds it up on one shoulder until a new leg is in place, Work]
+  - [Alchemy, pours in a sour brew that calms the lime at once, Work]
+  - [Survival, shovels wet sand on it until nothing spits any more, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Stonecutters' yard", Goddess wall]
-  after: The scaffold stands straight on a thick new leg.
+  rooms: ["Stonecutters' yard", Lime kiln, Goddess wall]
+  after: The lime in the tub is flat, hard and quiet.
 - name: Forewoman with a whistle
   concept: A strict catfolk woman sitting on a crate, a building plan under her arm and a whistle at her lips.
   kind: person
@@ -164,15 +163,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [High scaffold, "Builders' camp", Lime kiln]
   after: She leans back on her crate with her feet stretched out, and the whistle hangs from her neck.
-- name: Statue with a hammer
-  concept: A stone statue with glowing red eyes, its big stone hammer raised over its head.
-  kind: thing
+- name: Stonecutter with hiccups
+  concept: A dusty stonecutter at a marble block with loud hiccups, whose heavy mallet flies out of his hand every time.
+  kind: person
   skills:
-  - [Magic, breaks the spell that moves it, Attack]
-  - [Ranged, shoots out its glowing eyes, Attack]
+  - [Doctor, cures the hiccups with ten slow sips of water, Work]
+  - [Intimidation, creeps up and frightens the hiccups out of him with one roar, Angry]
   holds: ["danger: one injury"]
-  rooms: [Goddess wall, Digging pit, Tree hall]
-  after: Its eyes are dark, and the hammer rests on the ground.
+  rooms: ["Stonecutters' yard", Digging pit, Tree hall]
+  after: He sits on his marble block, breathing calmly, with the mallet safe in his lap.
 - name: Hungry stone face
   concept: A giant stone face with its lips pressed together, blocking the way, with an empty stone bowl in front of it.
   kind: thing

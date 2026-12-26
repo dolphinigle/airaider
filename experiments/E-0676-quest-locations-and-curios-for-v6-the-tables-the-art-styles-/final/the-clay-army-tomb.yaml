@@ -75,14 +75,14 @@ curios:
   rooms: [Clay head workshop, Clay horse stable]
   after: She sits on the edge of the stand, laughing and stretching out her legs.
 - name: Clay head forger
-  concept: A sly dragonkin man kneeling at a tub of wet clay, making false heads so that he can steal the real ones.
+  concept: A sly dragonkin man sitting under a hollow clay body that hangs from a small wooden crane, and painting a false head for it.
   kind: person
   skills:
-  - [Alchemy, "stirs a powder into the tub, and the clay sets hard around his hands", Work]
-  - [Intimidation, roars at him to keep his hands in the clay until it is hard, Angry]
+  - [Ranged, "shoots through the rope, and the clay body drops over him", Attack]
+  - [Alchemy, "drips acid on the rope, and the clay body drops over him", Work]
   holds: [captive]
   rooms: [Clay head workshop, Kiln cave]
-  after: He kneels at the tub with a sour face, a rope around his arms and both hands stuck in the hard clay.
+  after: He is stuck in the hollow clay body, his own sour face on top instead of a clay one, his roped hands sticking out in front.
 - name: Cracked clay horse
   concept: A painted clay war horse with a crack in its round belly, gold coins trickling out of it.
   kind: thing

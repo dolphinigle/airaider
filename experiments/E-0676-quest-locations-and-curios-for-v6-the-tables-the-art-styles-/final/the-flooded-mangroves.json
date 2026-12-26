@@ -153,18 +153,18 @@
    "after": "It grins just as broadly with bare pink gums, without a single gold tooth."
   },
   {
-   "name": "Box in a wooden drum",
-   "concept": "A drum made of a hollow log on two feet, with a small box inside that can be seen through its narrow slit.",
+   "name": "Basket without a lid",
+   "concept": "A round basket of palm leaves, as high as a person's chest, woven shut all around, with a small box showing through its gaps.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "drums so wildly that the plug at its end jumps out",
+     "Tailoring",
+     "finds the end of the last strip and unweaves a hole",
      "Work"
     ],
     [
      "Crafting",
-     "works the wooden plug out of its end",
+     "bends the strips apart and lifts the box out",
      "Work"
     ]
    ],
@@ -173,9 +173,9 @@
    ],
    "rooms": [
     "Huts on the roots",
-    "Palm weavers' platform"
+    "Vegetable rafts"
    ],
-   "after": "The round plug lies beside the log, its end is open, and there is no box inside."
+   "after": "There is a hole in the side of the basket, and nothing in it."
   },
   {
    "name": "Orc in a crab trap",

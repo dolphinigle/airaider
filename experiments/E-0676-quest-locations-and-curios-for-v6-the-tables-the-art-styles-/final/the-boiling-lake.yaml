@@ -43,9 +43,9 @@ rooms:
   ground: Damp floorboards
   cover: indoors
   holds: [fight, curio]
-- name: Boiler cellar
-  concept: A low, hot cellar full of giant copper boilers, crooked pipes and glowing stove doors.
-  ground: Sooty bricks
+- name: Soap cellar
+  concept: A low, warm cellar with blocks of red soap stacked up like bricks to its roof, and big copper soap kettles between them.
+  ground: Worn red bricks
   cover: indoors
   holds: [fight, curio]
 - name: Steam cave
@@ -99,7 +99,7 @@ curios:
   - [Roguery, creeps up and wraps her in bath towels from behind, Walk]
   - [Intimidation, roars at her until she holds still and is wrapped up, Angry]
   holds: [captive]
-  rooms: [Bath changing room, Boiler cellar]
+  rooms: [Bath changing room, Soap cellar]
   after: She kneels beside the coats, bound and wrapped in white towels like a mummy, only her annoyed face, ears and tail looking out.
 - name: Sulphur crystals
   concept: A rock overgrown with big, bright yellow crystals, thin yellow smoke rising from them.
@@ -145,18 +145,18 @@ curios:
   - [Alchemy, "makes the tar extra sticky and fills jars to throw at the demons' feet", Work]
   - [Crafting, "fills the jars and ties them up for throwing, so that demons stick fast", Work]
   holds: [next fight easier]
-  rooms: [Boiler cellar, Huts on stilts]
+  rooms: [Soap cellar, Huts on stilts]
   after: The barrel is empty, with black drips down its side, and the jars are gone.
   classic: bubbling tar barrel
-- name: Bursting boiler
-  concept: A fat copper boiler on four feet, rattling and glowing red, with steam shooting out of its seams.
+- name: Boiling shower
+  concept: A tall copper shower on its own iron foot, boiling water shooting out of its wide head on all sides.
   kind: thing
   skills:
-  - [Smithing, turns the stuck valve open with a big wrench, Work]
-  - [Ranged, shoots the stuck valve open, Attack]
+  - [Smithing, turns the stuck tap off with a big wrench, Work]
+  - [Ranged, shoots the handle of the tap round until it is shut, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Bath changing room, Demon bath house]
-  after: The boiler stands quiet and dull, its valve open, without any steam.
+  after: The shower is shut, with one last drop hanging from its head.
 - name: Horned guard goose
   concept: A big red goose with two small horns, its neck stretched out and its beak wide open, honking the alarm.
   kind: animal

@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Street of red doors",
-   "concept": "A narrow street of crooked timbered houses with a big red sign painted on every door.",
+   "name": "Street of wandering doors",
+   "concept": "A narrow street of crooked timbered houses whose front doors have wandered up the walls, some of them already on the roofs.",
    "ground": "Worn cobblestones",
    "cover": "outdoors",
    "holds": [
@@ -55,7 +55,7 @@
   },
   {
    "name": "Possessed bakery",
-   "concept": "A bakery with a roaring oven like a wide open mouth, and loaves of bread floating under the beams.",
+   "concept": "A bakery with loaves of bread floating under its beams, and a mountain of dough swelling up out of its trough.",
    "ground": "Floury stone tiles",
    "cover": "indoors",
    "holds": [
@@ -75,7 +75,7 @@
   },
   {
    "name": "Burning street",
-   "concept": "A row of tall houses with flames in every window and sparks flying over the roofs.",
+   "concept": "A row of tall houses with purple flames pouring down out of every window like waterfalls.",
    "ground": "Sooty flat cobbles",
    "cover": "outdoors",
    "holds": [
@@ -145,7 +145,7 @@
     "gold"
    ],
    "rooms": [
-    "Street of red doors",
+    "Street of wandering doors",
     "Washing green"
    ],
    "after": "The dummy stands still, and both its pockets hang out, empty."
@@ -202,18 +202,18 @@
    "classic": "possessed person"
   },
   {
-   "name": "Painter of red signs",
-   "concept": "A woman in a dark hooded dress with a bucket of red paint, painting a demon's sign on a standing wooden board.",
+   "name": "Horseshoe thief",
+   "concept": "A woman in a dark hooded dress, secretly gathering the horseshoes that keep demons out of the houses into a big flour sack.",
    "kind": "person",
    "skills": [
     [
      "Roguery",
-     "creeps up and pulls a flour sack over her from below",
+     "creeps up and pulls the flour sack over her from below",
      "Walk"
     ],
     [
      "Intimidation",
-     "roars at her until she holds still and is put into a flour sack",
+     "roars at her until she climbs into the flour sack herself",
      "Angry"
     ]
    ],
@@ -221,10 +221,10 @@
     "captive"
    ],
    "rooms": [
-    "Street of red doors",
+    "Street of wandering doors",
     "Flying church tower"
    ],
-   "after": "She stands in a flour sack tied up at her neck, only her sour face looking out, with red paint on her nose.",
+   "after": "She stands in the flour sack, tied up at her neck, only her sour face looking out, white with flour, the horseshoes on the ground.",
    "classic": "in a sack to the neck"
   },
   {
@@ -259,7 +259,7 @@
    "skills": [
     [
      "Athletics",
-     "rides it until it is tired and fills the jugs",
+     "holds it down with both arms until it is tired, and fills the jugs",
      "Work"
     ],
     [
@@ -298,7 +298,7 @@
    ],
    "rooms": [
     "Haunted bedroom",
-    "Street of red doors"
+    "Street of wandering doors"
    ],
    "after": "The little table stands still, bare except for a few tea stains."
   },
@@ -451,7 +451,7 @@
    ],
    "rooms": [
     "Gate with red signs",
-    "Street of red doors",
+    "Street of wandering doors",
     "Burning street"
    ],
    "after": "Both halves of the gate stand wide open, each held fast by a thick beam."

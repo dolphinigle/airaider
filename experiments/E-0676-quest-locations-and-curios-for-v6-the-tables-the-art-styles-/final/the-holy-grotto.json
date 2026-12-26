@@ -74,8 +74,8 @@
    ]
   },
   {
-   "name": "Tree in the sunbeam",
-   "concept": "A dark round cave with one bright sunbeam falling through its roof onto a small crooked pine on a green mound.",
+   "name": "Floating stones cave",
+   "concept": "A dark round cave where a dozen mossy boulders float in the air, with ferns hanging down from them like beards.",
    "ground": "Dry sandy earth",
    "cover": "indoors",
    "holds": [
@@ -84,8 +84,8 @@
    ]
   },
   {
-   "name": "Crystal cave",
-   "concept": "A cave of clear crystals as thick as tree trunks, crossing each other like fallen beams, with prayer ribbons tied around them.",
+   "name": "Prayer crystal cave",
+   "concept": "A low round cave with one ring of clear crystals standing up like giant candles, a red prayer ribbon tied around each.",
    "ground": "Flat grey rock",
    "cover": "indoors",
    "holds": [
@@ -127,19 +127,19 @@
  ],
  "curios": [
   {
-   "name": "Knight with donkey ears",
-   "concept": "An unhappy knight with long grey donkey ears, sitting on a stone and holding his helmet, which no longer fits.",
+   "name": "Knight in a tub",
+   "concept": "A knight in full armour sitting in a wooden tub of holy water, rust running down his chest, waiting to become invulnerable.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "tells him that a brave man is welcome with any ears",
+     "tells him that nobody is invulnerable, and that this is what comrades are for",
      "Talk"
     ],
     [
-     "Negotiation",
-     "offers him good pay and a bigger helmet",
-     "Talk"
+     "Smithing",
+     "rubs the rust off and rivets one more steel plate over his heart",
+     "Work"
     ]
    ],
    "holds": [
@@ -150,7 +150,7 @@
     "Ferny cave mouth",
     "Pilgrims' warm pool"
    ],
-   "after": "He stands there with a grin, his donkey ears straight up and his helmet under his arm."
+   "after": "He stands beside the tub and laughs, water running out of every joint of his armour, his helmet under his arm."
   },
   {
    "name": "Cake thief",
@@ -247,7 +247,7 @@
     "material"
    ],
    "rooms": [
-    "Tree in the sunbeam",
+    "Floating stones cave",
     "White curtain cave"
    ],
    "after": "The bowl is full of plain dark water, and the little moon is gone.",
@@ -298,7 +298,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Tree in the sunbeam",
+    "Floating stones cave",
     "White curtain cave"
    ],
    "after": "The stone stand is empty, with a few white crumbs at its foot."
@@ -330,8 +330,8 @@
    "classic": "holy spring in a basin"
   },
   {
-   "name": "Ghost light in a jar",
-   "concept": "A big glass jar, its lid tied down with wire, and a pale blue light with a tiny face knocking against the glass.",
+   "name": "Glowing clay jar",
+   "concept": "A closed clay jar with little star-shaped holes, its lid tied down with wire, the blue beams of a caught ghost light shining out.",
    "kind": "thing",
    "skills": [
     [
@@ -349,7 +349,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Crystal cave",
+    "Prayer crystal cave",
     "Green moss cave"
    ],
    "after": "The jar stands open and dark, its lid and the wire beside it.",
@@ -425,7 +425,7 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Crystal cave",
+    "Prayer crystal cave",
     "Mossy water stairs"
    ],
    "after": "It lies there wet and shining, its mouth closed in a broad, happy smile."
@@ -450,7 +450,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Tree in the sunbeam",
+    "Floating stones cave",
     "Potter's cave",
     "Mossy water stairs"
    ],

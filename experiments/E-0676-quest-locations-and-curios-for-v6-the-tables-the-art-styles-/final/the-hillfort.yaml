@@ -84,21 +84,21 @@ curios:
   rooms: [Wall walkway, Below the green hill]
   after: The horn rests on its stand, and its wide mouth is empty.
   classic: war horn
-- name: Woman under a log
-  concept: A strong orc woman holding up one end of a heavy log on her shoulders, forgotten there by the builders.
+- name: Banned log thrower
+  concept: A strong orc woman, sitting sulkily on a long throwing log, for her last throw went through the chief's roof.
   kind: person
   skills:
-  - [Crafting, sets a thick post under the log, Work]
-  - [Athletics, lifts the log off her and onto a thick post, Work]
+  - [Athletics, "throws the log against her, and loses gladly", Work]
+  - [Leadership, tells her that enemies have roofs too, Talk]
   holds: [recruit]
   rooms: [Bear totem gate, Lane between the walls]
-  after: The end of the log rests on a thick post, and she stands beside it, laughing and stretching her arms.
+  after: She stands there laughing with the long log on her shoulder and one fist raised.
 - name: Spy with a yoke
   concept: A woman dressed as a water carrier, sitting beside her wooden yoke and secretly drawing the walls in a little book.
   kind: person
   skills:
   - [Intimidation, roars at her until she drops the book, Angry]
-  - [Negotiation, "offers to buy her drawings, and seizes her when she holds out her hand", Talk]
+  - [Negotiation, "promises that nobody will feed her to the chief's boars if she gives herself up", Talk]
   holds: [captive]
   rooms: [Below the green hill, Thatched round houses]
   after: She kneels with the yoke across her shoulders, both wrists roped to its ends, and glares at the little book on the ground.

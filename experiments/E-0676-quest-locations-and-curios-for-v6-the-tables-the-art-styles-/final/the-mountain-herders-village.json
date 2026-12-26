@@ -94,8 +94,8 @@
    ]
   },
   {
-   "name": "Pass of coloured flags",
-   "concept": "A bare pass between two snowy peaks, with a tall heap of stones and long strings of coloured flags.",
+   "name": "Pass of stone men",
+   "concept": "A bare pass between two snowy peaks, with dozens of stone piles dressed up in striped woollen hats and scarves.",
    "ground": "Flat grey gravel",
    "cover": "outdoors",
    "holds": [
@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Lifting stone",
-   "concept": "A round boulder with an iron handle, gold coins sticking out from under it, the prize for whoever can lift it.",
+   "name": "Bride's gold blanket",
+   "concept": "A bride's striped blanket on a wooden stand, with gold coins hanging all along its edges like a fringe.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "lifts it with both arms and a loud roar",
+     "shakes the blanket so hard that all the coins fly off",
      "Work"
     ],
     [
-     "Mining",
-     "levers it up with a pickaxe",
+     "Crafting",
+     "bends the little wire loops open and takes the coins off",
      "Work"
     ]
    ],
@@ -148,7 +148,7 @@
     "Goat pens",
     "Round stone huts"
    ],
-   "after": "The boulder lies a little to one side, and not one coin is left."
+   "after": "The striped blanket hangs there without a single coin."
   },
   {
    "name": "Wooden goat with box",
@@ -196,13 +196,13 @@
    ],
    "rooms": [
     "Mountain terraces",
-    "Pass of coloured flags"
+    "Pass of stone men"
    ],
    "after": "He sits up beaming among the old boots, the horn over his shoulder."
   },
   {
    "name": "Goat thief in disguise",
-   "concept": "A wolfkin man with a white sheepskin over his head and back, crouching beside a patient grey donkey.",
+   "concept": "A wolfkin man with a white sheepskin over his head and his back, squatting in the grass and chewing hay like a sheep.",
    "kind": "person",
    "skills": [
     [
@@ -223,8 +223,7 @@
     "Goat pens",
     "Herders' path"
    ],
-   "after": "He sits backwards on the donkey with roped hands and a sour face, the sheepskin around his neck.",
-   "classic": "sitting backwards on a donkey"
+   "after": "He sits there with a sour face, his hands and feet tied together like a sheep's before the shearing, hay in his mouth."
   },
   {
    "name": "Bush of yeti hair",
@@ -246,7 +245,7 @@
     "material"
    ],
    "rooms": [
-    "Pass of coloured flags",
+    "Pass of stone men",
     "Grass rope bridge"
    ],
    "after": "The thorn bush is bare, with many of its twigs cut short."
@@ -329,19 +328,19 @@
    "after": "The hay in the tub is cold and pressed flat, and no steam rises from it."
   },
   {
-   "name": "Spinning grandmother",
-   "concept": "A merry old woman on a stool, spinning wool, who knows every secret of every warrior in the village.",
-   "kind": "person",
+   "name": "Basket of wool slings",
+   "concept": "A basket full of braided wool slings and round stones, which the herders use against wolves.",
+   "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "spins with her, while she tells what each warrior is afraid of",
+     "Ranged",
+     "shows everyone how to hit a warrior from far away with a sling",
      "Work"
     ],
     [
-     "Negotiation",
-     "trades the latest gossip for all that she knows about the warriors",
-     "Talk"
+     "Nature",
+     "picks the roundest river stones and shows how herders swing a sling",
+     "Work"
     ]
    ],
    "holds": [
@@ -352,32 +351,32 @@
     "Round stone huts",
     "Wool dyeing place"
    ],
-   "after": "She leans forward on the stool and laughs, one hand beside her mouth as if telling a secret."
+   "after": "The basket is empty."
   },
   {
-   "name": "Thunder ram",
-   "concept": "A dark grey ram with lightning crackling between its great curled horns.",
+   "name": "Goat on loose stones",
+   "concept": "A big black goat on top of a heap of loose stones, kicking them down at everybody with its hind legs.",
    "kind": "animal",
    "skills": [
     [
      "Magic",
-     "draws the lightning out of its horns with a spell",
+     "sends it to sleep with a spell",
      "Attack"
     ],
     [
-     "Nature",
-     "sends the lightning back up to the clouds, where it belongs",
-     "Attack"
+     "Animal Handling",
+     "scratches it behind the horns until it lies down and dozes off",
+     "Work"
     ]
    ],
    "holds": [
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Pass of coloured flags",
+    "Pass of stone men",
     "Mountain terraces"
    ],
-   "after": "It stands there chewing grass, and nothing crackles between its horns."
+   "after": "It sleeps on top of the heap, and not one stone moves."
   },
   {
    "name": "Whistling herder",

@@ -153,7 +153,7 @@
    "after": "She stands in front of the shelf with her helmet under her arm and tears the paper label in two, laughing."
   },
   {
-   "name": "Cat burglar",
+   "name": "Burglar in a chest",
    "concept": "A grey-furred catfolk woman with a climbing hook on her belt, kneeling inside a big open chest, gold up to her elbows.",
    "kind": "person",
    "skills": [
@@ -431,24 +431,19 @@
    "after": "The dragon stands still with its jaws shut and its head hanging, and the key lies on the ground."
   },
   {
-   "name": "Giant padlock",
-   "concept": "A round bronze vault door in a heavy stone frame, held shut by a padlock as big as a cow.",
-   "kind": "thing",
+   "name": "Grumpy giant padlock",
+   "concept": "A round bronze vault door, held shut by a golden padlock as big as a person, with a grumpy living face around its keyhole mouth.",
+   "kind": "person",
    "skills": [
     [
      "Roguery",
-     "picks it with a crowbar and a broomstick, for it is just a very big lock",
+     "tickles its keyhole with a feather until it bursts out laughing",
      "Work"
     ],
     [
-     "Mining",
-     "drills into the lock with a long rock drill until the bolt breaks",
-     "Work"
-    ],
-    [
-     "Magic",
-     "turns the bolts inside it with a spell",
-     "Attack"
+     "Intimidation",
+     "asks it loudly whether it has ever met a hacksaw",
+     "Angry"
     ]
    ],
    "holds": [
@@ -458,7 +453,7 @@
     "Unfinished vault",
     "Strongbox corridor"
    ],
-   "after": "The giant padlock hangs open, and the round door stands wide open.",
+   "after": "The padlock hangs wide open, looking very surprised, and the round door stands open behind it.",
    "classic": "giant padlock"
   }
  ]

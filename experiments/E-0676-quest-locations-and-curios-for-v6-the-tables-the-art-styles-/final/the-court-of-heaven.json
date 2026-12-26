@@ -26,8 +26,8 @@
    "classic": "gate of heaven"
   },
   {
-   "name": "Rainbow bridge",
-   "concept": "A broad bridge made of rainbow light, arching from one bank of clouds to the next.",
+   "name": "Unfinished rainbow",
+   "concept": "A broad rainbow that stops halfway over the clouds, with ladders, scaffolding and seven giant paint pots at its end.",
    "ground": "A flat cloud bank",
    "cover": "outdoors",
    "holds": [
@@ -326,7 +326,7 @@
    ],
    "rooms": [
     "Angels' dining terrace",
-    "Rainbow bridge"
+    "Unfinished rainbow"
    ],
    "after": "The golden fountain is dry, with the walking sticks and spectacles still on its edge."
   },
@@ -450,7 +450,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Rainbow bridge",
+    "Unfinished rainbow",
     "Thunder cellar",
     "Hole in the clouds"
    ],

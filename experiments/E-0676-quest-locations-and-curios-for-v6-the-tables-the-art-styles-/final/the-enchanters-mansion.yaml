@@ -29,8 +29,8 @@ rooms:
   ground: Dark blue tiles
   cover: indoors
   holds: [fight, curio]
-- name: Copper kitchen
-  concept: "A big vaulted kitchen with walls of shining copper pots, a stove as long as a wagon and white cakes as high as towers."
+- name: Silver tray kitchen
+  concept: A big vaulted kitchen with purple fire in its stoves, and a hundred identical silver trays laid out in dead straight lines.
   ground: Scrubbed red flagstones
   cover: indoors
   holds: [fight, curio]
@@ -90,11 +90,11 @@ curios:
   - [Tailoring, sews new badges on her coat, Work]
   - [Leadership, "gives her an officer's badges and a place in the company", Talk]
   holds: [recruit]
-  rooms: [Mansion drive, "Servants' attic", Copper kitchen]
+  rooms: [Mansion drive, Servants' attic, Silver tray kitchen]
   after: "She sits up as proud as a queen on the stool, shining badges on her coat and the boots kicked over."
   classic: exiled noble
-- name: Wicked queen
-  concept: "A cold, beautiful queen in black and gold on a stool, admiring herself in a hand mirror, a basket of poisoned apples at her feet."
+- name: Queen with a mirror
+  concept: A cold, beautiful queen in black and gold on a stool, asking her hand mirror who is the fairest of all.
   kind: person
   skills:
   - [Tailoring, measures her for a new gown and ties her hands with the tape, Work]
@@ -103,15 +103,15 @@ curios:
   rooms: [Dressing room, Hall of mirrors]
   after: She sits there with a measuring tape wound tightly around her wrists and her crown slipped down over her eyes.
   classic: wicked queen
-- name: Fallen chandelier
-  concept: "A crystal chandelier as high as a person that has crashed down, its purple crystals still glowing."
+- name: Humming tuning fork
+  concept: A silver tuning fork as tall as a person, stuck in a wooden block and humming by itself, purple ripples running up its prongs.
   kind: thing
   skills:
-  - [Smithing, snips the crystals off their brass hooks, Work]
-  - [Magic, makes the crystals float down into a bag, Attack]
+  - [Smithing, "grips it with tongs until it falls silent, and pulls it out", Work]
+  - [Magic, silences it with a spell and lifts it out, Attack]
   holds: [material]
   rooms: [Purple staircase hall, Hall of mirrors]
-  after: "Only the bent brass arms are left, without any crystals."
+  after: Only the wooden block is left, with a deep hole in it.
 - name: Locked wardrobe
   concept: "A tall purple wardrobe with a big golden lock, a silk sleeve and the hem of a fur coat caught in its doors."
   kind: thing
@@ -147,7 +147,7 @@ curios:
   - [Crafting, "crosses the wires, so that the guards run to the wrong rooms", Work]
   - [Tailoring, "knots all the wires together, so that no bell can ring", Work]
   holds: [next fight easier]
-  rooms: [Copper kitchen, "Servants' attic"]
+  rooms: [Silver tray kitchen, Servants' attic]
   after: "The wires are tangled into one big knot, and the bells hang crooked."
 - name: Staring portrait
   concept: "A painting of a haughty enchantress on an easel, burning purple rays shooting out of her painted eyes."
@@ -158,30 +158,30 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Gallery of crowns, Purple library]
   after: "A thick black stripe of paint covers her eyes, and the rays are gone."
-- name: Empty suit of armour
-  concept: "A suit of black armour with nobody in it, purple light in its helmet, stepping off its stand with a raised axe."
+- name: Snapping fox fur
+  concept: A dress stand with a red fox fur around its shoulders, whose head has come alive and snaps at every throat.
   kind: thing
   skills:
-  - [Melee, knocks it to pieces, Attack]
-  - [Magic, tears the purple light out of it with a counter spell, Attack]
+  - [Melee, "hits it hard on the nose, and the spell flies out of it", Attack]
+  - [Magic, breaks the spell that makes it live, Attack]
   holds: ["danger: one injury"]
-  rooms: [Gallery of crowns, Purple staircase hall]
-  after: "It is a heap of black armour plates in front of the stand, with the dark helmet on top."
-- name: Talking mirror
-  concept: "A tall standing mirror with a man's green face in its glass, its mouth wide open to shout for the enchanters."
+  rooms: [Dressing room, Gallery of crowns]
+  after: The fur hangs limp around the dress stand, its mouth shut and its glass eyes dull.
+- name: Lady with ear trumpet
+  concept: An old enchantress in purple silk in an armchair, a huge brass ear trumpet at her ear, listening for strangers.
   kind: person
   skills:
-  - [Negotiation, tells it that it is the fairest mirror of them all, Talk]
-  - [Alchemy, rubs it with the finest silver polish until it sighs happily, Work]
+  - [Negotiation, pays her so many compliments that she forgets to listen, Talk]
+  - [Alchemy, gives her ear drops that make the whole world quiet, Work]
   holds: ["danger: next fight harder"]
   rooms: ["Enchanters' card room", Purple library]
-  after: "The face in the glass smiles with closed eyes and red cheeks, and says nothing."
-- name: Guards with crossed spears
-  concept: "Two stone guards standing side by side, their long stone spears crossed to bar the way between them."
-  kind: thing
+  after: She leans back smiling with closed eyes, the ear trumpet in her lap.
+- name: Footmen at the door
+  concept: Two tall blank-eyed footmen in purple tailcoats and silver collars, leaning with their backs against a double door to keep it shut.
+  kind: person
   skills:
-  - [Mining, breaks the spears to pieces with a pickaxe, Work]
-  - [Athletics, tears the spears out of their hands and smashes them on the ground, Work]
+  - [Leadership, "orders them to open, in the voice of the lady of the house", Talk]
+  - [Intimidation, roars at them like an angry count until they jump to open, Angry]
   holds: ["danger: the quest ends"]
   rooms: [Mansion drive, Purple staircase hall, Gallery of crowns]
-  after: "The two guards stand there with empty hands, and their spears lie in pieces on the ground."
+  after: They stand to the left and right with a deep bow, and the double door is wide open.

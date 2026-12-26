@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Green awning camp, Stone log gully]
   after: The barrel is empty, with one last drop at its bottom and the earth below it dark and wet.
-- name: Angry stone squirrel
-  concept: A living squirrel of grey stone, as big as a dog, throwing stone acorns from a high heap in all directions.
-  kind: animal
+- name: Coughing stone tree
+  concept: An old stone tree with a face, coughing out clouds of sharp stone dust.
+  kind: person
   skills:
-  - [Magic, sends it to sleep with a spell, Attack]
-  - [Artistry, hums a soft song until it falls asleep, Work]
+  - [Doctor, gives it a bucket of cough syrup, Work]
+  - [Nature, "gives it water, the first in ten thousand years", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Drifts of stone leaves, Rainbow logs, Crystal-lined log]
-  after: It sleeps curled up on its heap of stone acorns with its tail over its nose.
+  after: The stone tree smiles with closed eyes, and no dust comes out of its mouth.
 - name: Warden with ringing stones
   concept: An elf man in leaf-green leather behind a frame of hanging stone bars, two hammers raised to ring the alarm.
   kind: person

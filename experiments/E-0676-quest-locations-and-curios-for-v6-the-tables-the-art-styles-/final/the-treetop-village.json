@@ -379,18 +379,18 @@
    "after": "The tree is bare, and the spiky fruits lie burst open around it."
   },
   {
-   "name": "Lookout with toe cord",
-   "concept": "An elf man in green dozing in a high chair, a cord tied from his big toe to an alarm bell on a post.",
+   "name": "Elf with string telephone",
+   "concept": "An elf man in green, speaking into a wooden cup on a long tight string that runs to a post and on to the guards.",
    "kind": "person",
    "skills": [
     [
-     "Artistry",
-     "hums a lullaby while untying the cord",
-     "Work"
+     "Intimidation",
+     "roars at him to cut the string at once",
+     "Angry"
     ],
     [
      "Survival",
-     "creeps up as quietly as a hunter and unties the cord",
+     "creeps up as quietly as a hunter and cuts the string",
      "Walk"
     ]
    ],
@@ -401,7 +401,7 @@
     "Lookout above the leaves",
     "Long rope bridge"
    ],
-   "after": "He sleeps on with a smile, his toe free and the cord lying on the ground."
+   "after": "The cut string hangs down from the post, and the silent cup lies in his lap."
   },
   {
    "name": "Elf duellist",

@@ -204,7 +204,7 @@
   },
   {
    "name": "Boot thief",
-   "concept": "A big orc man sitting on an army saddle on a wooden stand, pulling on the fur boots of a dead soldier.",
+   "concept": "A big orc man sitting on an army saddle on a wooden stand and pulling on the fur boots of a dead soldier.",
    "kind": "person",
    "skills": [
     [
@@ -225,7 +225,7 @@
     "Field of siege machines",
     "Black mountain fort"
    ],
-   "after": "He hangs belly down over the saddle with only one boot on, his wrists and ankles roped to the stand, very grumpy.",
+   "after": "He hangs over the saddle like wet washing with only one boot on, his wrists and ankles roped to the stand, very grumpy.",
    "classic": "tied over a saddle or barrel"
   },
   {
@@ -279,19 +279,19 @@
    "after": "The kettle lies there empty, with a few green splinters of ice beside it."
   },
   {
-   "name": "Golden army eagle",
-   "concept": "A tall army pole stuck in a lump of ice, with a golden eagle with spread wings on its top.",
+   "name": "Frozen trumpeter",
+   "concept": "A frozen skeleton soldier still blowing a golden trumpet, an icicle as long as an arm hanging from its end.",
    "kind": "thing",
    "skills": [
     [
-     "Ranged",
-     "shoots the pin out, and the eagle drops down",
+     "Magic",
+     "thaws its stiff fingers with a warm spell",
      "Attack"
     ],
     [
-     "Magic",
-     "lifts the eagle off its pole with a spell",
-     "Attack"
+     "Artistry",
+     "whistles the end of the old signal, and it lets the trumpet go",
+     "Work"
     ]
    ],
    "holds": [
@@ -301,7 +301,7 @@
     "Shield ridge",
     "Black mountain fort"
    ],
-   "after": "The pole stands in its lump of ice with a bare wooden tip."
+   "after": "The skeleton stands at attention with empty hands."
   },
   {
    "name": "Bonfire with a sword",

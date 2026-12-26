@@ -8,8 +8,8 @@ rooms:
   ground: Cracked dry earth
   cover: outdoors
   holds: [fight, curio]
-- name: Scarecrow field
-  concept: A withered cornfield full of scarecrows, all wearing the same good black hat and pointing the same way.
+- name: Golden corn patch
+  concept: A dead brown plain with one fenced square of golden corn in the middle of it, growing as high as a house.
   ground: Dry flattened corn
   cover: outdoors
   holds: [fight, curio]
@@ -102,7 +102,7 @@ curios:
   - [Ranged, "shoots through the rope from far off, out of reach of the trap", Attack]
   - [Survival, "knows such traps, props up the noose with a stick and takes the purse", Work]
   holds: [gold]
-  rooms: ["Hangman's cottage", Graveyard of hats, Scarecrow field]
+  rooms: ["Hangman's cottage", Graveyard of hats, Golden corn patch]
   after: The rope hangs from the small gallows, and nothing hangs on it any more.
 - name: Cart with three wheels
   concept: A broken cart whose fourth corner rests on a small locked box, with a new wheel lying in its bed.
@@ -129,7 +129,7 @@ curios:
   - [Cooking, tastes a kernel and fills the sacks with the sweetest cobs, Work]
   - [Nature, shakes the weevils out and fills the sacks with the sound cobs, Work]
   holds: [goods]
-  rooms: [Scarecrow field, Dusty inn yard]
+  rooms: [Golden corn patch, Dusty inn yard]
   after: The little store is empty, and a few loose yellow kernels lie under it.
 - name: Devil's golden fiddle
   concept: A golden fiddle on a stand, playing all by itself and daring everybody to play better.
@@ -165,7 +165,7 @@ curios:
   - [Ranged, jams its gears with one well-placed shot, Attack]
   - [Nature, tells the wind to lie down, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Scarecrow field, Bridge over a dry river]
+  rooms: [Golden corn patch, Bridge over a dry river]
   after: The wind wheel stands still, with half of its blades missing.
 - name: Rattlesnake in a boot
   concept: A rattlesnake rising out of an old boot, its mouth wide open and its tail rattling.

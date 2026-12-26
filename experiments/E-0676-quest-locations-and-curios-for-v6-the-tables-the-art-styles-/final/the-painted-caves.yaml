@@ -49,8 +49,8 @@ rooms:
   ground: Old trodden clay
   cover: indoors
   holds: [fight, curio]
-- name: Sunbeam cave
-  concept: A high cave with a hole in its roof, one broad sunbeam falling on a wall of painted yellow horses.
+- name: Cave of yellow horses
+  concept: A high cave with a hole in its roof, one broad beam of light falling on a wall of painted yellow horses.
   ground: Thin grass on rock
   cover: half covered
   holds: [fight, curio]
@@ -81,7 +81,7 @@ curios:
   - [Crafting, cuts the clay open with a wire, Work]
   - [Athletics, digs both arms into the clay and pulls the box out, Work]
   holds: [loot box]
-  rooms: [River of blue fish, Sunbeam cave]
+  rooms: [River of blue fish, Cave of yellow horses]
   after: The clay bison has a deep hole in its belly, and the box is gone.
 - name: Painter without a wall
   concept: An elf woman with paint on her arms and nose, sitting sadly on an upturned pot, for every wall here is full.
@@ -108,7 +108,7 @@ curios:
   - [Mining, splits long pieces off with a pickaxe, Work]
   - [Crafting, "knocks sharp blades off it with a deer horn, as the tribe does", Work]
   holds: [material]
-  rooms: [River of blue fish, Sunbeam cave]
+  rooms: [River of blue fish, Cave of yellow horses]
   after: Only a low lump with a white crust is left of it.
 - name: Baskets of hazelnuts
   concept: "Three tall reed baskets heaped with hazelnuts, the tribe's food for the winter."
@@ -117,7 +117,7 @@ curios:
   - [Cooking, roasts them on hot stones and packs them into bags, Work]
   - [Survival, throws out the bad ones and packs up the rest, Work]
   holds: [goods]
-  rooms: [Hide tent cave, Sunbeam cave]
+  rooms: [Hide tent cave, Cave of yellow horses]
   after: The three baskets are empty, with a few broken shells in front of them.
 - name: Bull with ruby eye
   concept: A standing rock with a red bull painted on it, its eye a ruby as big as a fist.
@@ -170,11 +170,11 @@ curios:
   concept: A big sandy cat with two teeth as long as daggers, crouching low and ready to jump.
   kind: animal
   skills:
-  - [Tailoring, rolls it a thick ball of wool to play with, Work]
-  - [Animal Handling, wiggles a ball of wool on a string until it wants to play, Work]
+  - [Tailoring, "stuffs an old hide like a bison, and it pounces on that instead", Work]
+  - [Animal Handling, "drags an old stuffed hide past it on a string, and it pounces", Work]
   holds: ["danger: one injury"]
-  rooms: [Cave of bear skulls, Sunbeam cave]
-  after: It lies on its back and hugs a ball of wool with all four paws.
+  rooms: [Cave of bear skulls, Cave of yellow horses]
+  after: It sits there puzzled, its two long teeth stuck deep in an old stuffed bison hide.
 - name: Fence of mammoth bones
   concept: A high fence of mammoth bones and tusks, tied together between two rocks and blocking the way.
   kind: thing

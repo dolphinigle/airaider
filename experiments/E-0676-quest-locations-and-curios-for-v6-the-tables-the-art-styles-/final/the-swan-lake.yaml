@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Shell stage, White lake stairs, Birch path to the lake]
   after: He has put his stick under his arm and looks impatiently at his golden pocket watch.
-- name: Bear in a dancing skirt
-  concept: A huge brown bear in a white dancing skirt, its arms wide open for a partner whom it will squeeze far too hard.
-  kind: animal
+- name: High-kicking dancer
+  concept: A fairy dancer in a white skirt, practising high kicks with closed eyes, without a thought for whoever walks by.
+  kind: person
   skills:
-  - [Artistry, dances one step out of its reach until it is tired, Work]
-  - [Animal Handling, "bows to it, and talks it down onto its belly with a calm voice", Talk]
+  - [Artistry, "counts the beat for her, slower and slower, until the exercise is over", Work]
+  - [Athletics, "kicks even higher, and she stops to stare", Work]
   holds: ["danger: one injury"]
   rooms: ["Dancers' practice hall", Pavilion by the lake, Shore of swan nests]
-  after: It lies flat on its belly in its white skirt, tired and happy.
+  after: She stands on both feet with one hand on her heart, smiling and out of breath.
 - name: Row of marble dancers
   concept: Five marble dancers in a row across the way, holding hands so tightly that nobody can get between them.
   kind: thing

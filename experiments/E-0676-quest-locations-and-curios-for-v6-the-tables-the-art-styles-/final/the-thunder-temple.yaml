@@ -32,8 +32,8 @@ rooms:
   ground: Worn wet stone
   cover: half covered
   holds: [fight, curio]
-- name: Drum hall
-  concept: A wide hall with a row of drums as high as houses, their hides painted with red lightning.
+- name: Hall of thunder balls
+  concept: A wide hall with a wooden track zigzagging down its wall, on which iron balls as big as wagons roll to make thunder.
   ground: Springy pine boards
   cover: indoors
   holds: [fight, curio]
@@ -100,15 +100,15 @@ curios:
   rooms: [Rain court, Temple front]
   after: She sits there furious, the yoke across her shoulders and both her wrists tied to it, the buckets tipped over.
   classic: wooden yoke
-- name: Lightning in a bottle
-  concept: A fat green bottle as high as a person's waist in a wooden rack, a small bolt of lightning racing round in it.
+- name: Crate of bottled lightning
+  concept: A wooden crate full of straw and a dozen small green bottles, a tiny bolt of lightning flickering in every one.
   kind: thing
   skills:
-  - [Alchemy, seals the loose cork with thick wax and takes the bottle, Work]
-  - [Athletics, presses the jumping cork down and carries the bottle off, Work]
+  - [Alchemy, seals all the loose corks with wax and takes the bottles, Work]
+  - [Athletics, snatches the bottles out quickly between two flashes, Work]
   holds: [material]
   rooms: [Rain court, Copper passage]
-  after: The wooden rack is empty.
+  after: There is nothing but straw left in the crate.
   classic: lightning in a bottle
 - name: Priests' raincoats
   concept: A wooden coat stand hung with oiled leather raincoats and wide hats, still dripping.
@@ -126,7 +126,7 @@ curios:
   - [Spirit, "kneels down with a pure heart, and it is suddenly light", Work]
   - [Lore, reads the tiny writing on the handle and swears its oath, Work]
   holds: [valuable item]
-  rooms: [Drum hall, Temple front]
+  rooms: [Hall of thunder balls, Temple front]
   after: The stone block is bare, with a dent where the hammer lay.
   classic: hammer that only the worthy can lift
 - name: Pilgrims' rain shelter
@@ -145,7 +145,7 @@ curios:
   - [Artistry, plays an old battle song on it that gives everyone courage, Work]
   - [Athletics, "has enough breath to blow it, and everyone feels its strength", Work]
   holds: [next fight easier]
-  rooms: [Dragon post gate, Drum hall]
+  rooms: [Dragon post gate, Hall of thunder balls]
   after: The dragon's mouth of the horn glows gold, and its eyes are lit.
   classic: war horn
 - name: Goat with sparking horns

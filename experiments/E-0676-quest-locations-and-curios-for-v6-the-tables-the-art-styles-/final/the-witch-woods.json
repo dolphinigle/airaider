@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Toadstool clearing",
-   "concept": "A round clearing ringed by red toadstools with white dots, some of them taller than a person.",
+   "name": "Flying practice glade",
+   "concept": "A long glade with broken broomsticks sticking in the tree trunks all around it, and heaps of straw for soft landings.",
    "ground": "Short soft grass",
    "cover": "outdoors",
    "holds": [
@@ -148,24 +148,24 @@
    "rooms": [
     "Ducking pond",
     "Witch's kitchen",
-    "Toadstool clearing"
+    "Flying practice glade"
    ],
    "after": "The cat sits in the empty cauldron and looks offended."
   },
   {
-   "name": "Pumpkin with a box",
-   "concept": "A giant orange pumpkin with a carved, grinning face, and a small locked box stuck behind its teeth.",
+   "name": "Giant broom with a box",
+   "concept": "A giant broom standing in a wooden frame with its twigs up, a small locked box stuck deep in the middle of them.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "knocks all its teeth out with one blow",
-     "Attack"
+     "Crafting",
+     "unties the twigs and pulls them out one by one",
+     "Work"
     ],
     [
-     "Artistry",
-     "carves its mouth wider until the box fits through",
-     "Work"
+     "Melee",
+     "chops the twigs off with an axe until the box falls out",
+     "Attack"
     ]
    ],
    "holds": [
@@ -175,7 +175,7 @@
     "Witch's kitchen",
     "Crooked huts"
    ],
-   "after": "The pumpkin grins with a wide, toothless mouth, and the box is gone."
+   "after": "The broomstick stands bare in its frame above a heap of twigs, and the box is gone."
   },
   {
    "name": "Woman at the stake",
@@ -251,7 +251,7 @@
    ],
    "rooms": [
     "Charm wood",
-    "Toadstool clearing"
+    "Flying practice glade"
    ],
    "after": "Only the dark thorny bush is left, without a single eye."
   },
@@ -325,7 +325,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Toadstool clearing",
+    "Flying practice glade",
     "Crooked huts"
    ],
    "after": "Only one gingerbread wall is still standing, among a heap of crumbs."
@@ -357,7 +357,7 @@
   },
   {
    "name": "Witch's curse on a pole",
-   "concept": "A horse's skull on a tall pole with black rags, its eyes glowing green and green smoke pouring from its mouth.",
+   "concept": "A tall pole wound with crow feathers and chicken feet, a green glowing bag on its top spraying stinging sparks.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +378,7 @@
     "Ducking pond",
     "Pumpkin garden"
    ],
-   "after": "The skull on the pole is dull and white, without any glow or smoke.",
+   "after": "The bag on the pole hangs down empty and grey, without a single spark.",
    "classic": "witch's curse on a pole"
   },
   {
@@ -434,18 +434,18 @@
    "classic": "witch"
   },
   {
-   "name": "Knotted trees",
-   "concept": "Two crooked trees, their branches knotted together with red thread into a thick wall across the path.",
+   "name": "Curtain of horseshoes",
+   "concept": "Thousands of old horseshoes, hooked into each other between two trees like a heavy iron curtain, to keep witches out.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "bends the branches apart one by one, the way they grew",
+     "Smithing",
+     "bends the horseshoes in the middle open with pincers, one after the other",
      "Work"
     ],
     [
      "Magic",
-     "undoes all the knots at once with a spell",
+     "pulls them out of each other in the middle with a spell",
      "Attack"
     ]
    ],
@@ -454,10 +454,10 @@
    ],
    "rooms": [
     "Horseshoe trees",
-    "Toadstool clearing",
+    "Flying practice glade",
     "Ducking pond"
    ],
-   "after": "The branches stand wide apart like an open gate, with loose red threads hanging from them."
+   "after": "There is a wide gap in the middle, with a heap of horseshoes on each side."
   }
  ]
 }

@@ -42,8 +42,8 @@ rooms:
   ground: Plain white tiles
   cover: indoors
   holds: [fight, curio]
-- name: Raked sand garden
-  concept: "A walled garden of white sand raked into great spirals, with a few smooth black boulders."
+- name: Spiral hedge garden
+  concept: A walled garden where low green hedges grow in great round spirals, side by side like snail shells.
   ground: A flat stone path
   cover: outdoors
   holds: [fight, curio]
@@ -88,7 +88,7 @@ curios:
   - [Doctor, wakes him up with a sharp smelling salt, Work]
   - [Cooking, "shows him a roast chicken, and he wakes up with a scream", Work]
   holds: [recruit]
-  rooms: [Raked sand garden, "Sleepers' hall"]
+  rooms: [Spiral hedge garden, Sleepers' hall]
   after: "He sits in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair."
 - name: Hypnotist
   concept: "A woman with silver hair and a black velvet coat on a high-backed chair, smiling and swinging a golden watch on a chain."
@@ -107,17 +107,17 @@ curios:
   - [Mining, breaks the glowing outer rings off with a pickaxe, Work]
   - [Smithing, cuts the glowing rings off with a hammer and chisel, Work]
   holds: [material]
-  rooms: [Raked sand garden, Spiral hill path]
+  rooms: [Spiral hedge garden, Spiral hill path]
   after: "Only the dull stone middle of the shell is left, without any glow."
-- name: Rack of spiral candles
-  concept: A wooden frame with rows of twisted purple candles hanging from it by their wicks.
+- name: Stack of spiral pyjamas
+  concept: A wooden bench with a high stack of fresh pyjamas, all with purple spirals, for visitors who will soon be asleep.
   kind: thing
   skills:
-  - [Tailoring, snips the wicks and ties the candles into bundles, Work]
-  - [Nature, smells which ones are real beeswax and takes those, Work]
+  - [Tailoring, folds them small and ties them into bundles, Work]
+  - [Nature, "packs them in dried lavender, so that no moth gets in", Work]
   holds: [goods]
   rooms: ["Pilgrims' porch", "Sleepers' hall"]
-  after: "The wooden frame is empty, with a few drops of purple wax on it."
+  after: The wooden bench is bare except for one nightcap.
 - name: Crystal ball
   concept: "A crystal ball as big as a pumpkin on a golden stand, with a purple eye inside that stares at everyone."
   kind: thing
@@ -146,15 +146,15 @@ curios:
   holds: [next fight easier]
   rooms: [Little pendulum hall, "Sleepers' hall"]
   after: "The heavy brass weight sits at the very top of the rod, and it leans to one side, almost still."
-- name: Swinging blade
-  concept: "A wooden frame twice as high as a person, with a huge curved blade swinging in it from side to side."
+- name: Razor-sharp pendulum
+  concept: A wooden frame twice as high as a person, with a golden pendulum swinging in it, its round edge as sharp as a razor.
   kind: thing
   skills:
   - [Athletics, "jumps out of its way, catches the shaft and ties it to the post", Work]
   - [Crafting, throws a rope around the shaft and ties it to the post, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Spiral corridor, Little pendulum hall]
-  after: The blade is tied to one post of its frame with thick rope and hangs still.
+  after: The pendulum is tied to one post of its frame with thick rope and hangs still.
   classic: swinging blade
 - name: Spellbound ram
   concept: "A big white ram with purple spirals in its eyes and huge curled horns, its head lowered to charge."
@@ -163,7 +163,7 @@ curios:
   - [Animal Handling, shades its eyes with a hand until the spirals fade, Work]
   - [Intimidation, roars so loudly that it wakes from the spell, Angry]
   holds: ["danger: one injury"]
-  rooms: [Spiral hill path, Raked sand garden]
+  rooms: [Spiral hill path, Spiral hedge garden]
   after: "It stands there with a raised head and clear brown eyes, chewing a bunch of grass."
 - name: Keeper of the hourglass
   concept: "A blank-eyed wolfkin man kneeling before a tall hourglass that has almost run out, a gong and its stick ready in his hands."

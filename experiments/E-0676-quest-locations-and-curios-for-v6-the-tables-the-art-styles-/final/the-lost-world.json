@@ -85,8 +85,8 @@
    ]
   },
   {
-   "name": "Giant flower meadow",
-   "concept": "A meadow of red and violet flowers as high as houses, with broad leaves like roofs under them.",
+   "name": "Giant cone grove",
+   "concept": "A grove of short fat trees with bark like pineapples, their brown cones lying below them as big as wagons.",
    "ground": "Thick green moss",
    "cover": "outdoors",
    "holds": [
@@ -127,18 +127,18 @@
  ],
  "curios": [
   {
-   "name": "Crashed balloon basket",
-   "concept": "A big wicker balloon basket, tied up in torn striped cloth and ropes, with a sack of gold coins inside.",
+   "name": "Golden lizard bones",
+   "concept": "The skeleton of a lizard as tall as a person, turned over the ages not to stone but to pure gold, standing on a rock.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "cuts away the tangled cloth and lifts the sack out",
+     "Mining",
+     "chips the golden feet off the rock",
      "Work"
     ],
     [
      "Crafting",
-     "undoes all the ropes and lifts the sack out",
+     "takes the bones apart one by one and packs them up",
      "Work"
     ]
    ],
@@ -149,21 +149,21 @@
     "Crashed balloon camp",
     "Giant fern forest"
    ],
-   "after": "The basket stands there empty, with the cloth and ropes folded over its edge."
+   "after": "Only the rock is left, with two clawed footprints in it."
   },
   {
-   "name": "Box in tar",
-   "concept": "A shining black lump of hard tar as high as a person's waist, with half a small iron box sticking out.",
+   "name": "Box in a rolled fern",
+   "concept": "A young fern leaf, taller than a person, still rolled up like a snail, with a small iron box caught in its curl.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "softens the tar with strong spirits and pulls the box out",
+     "Nature",
+     "strokes the leaf until it unrolls",
      "Work"
     ],
     [
      "Magic",
-     "freezes the tar until it cracks and lets go of the box",
+     "makes the leaf grow and unroll with a spell",
      "Attack"
     ]
    ],
@@ -174,21 +174,21 @@
     "Tar pits",
     "Black lava field"
    ],
-   "after": "There is a square hole in the lump of tar, and the box is gone."
+   "after": "The fern has unrolled into a tall green leaf, and the box is gone."
   },
   {
    "name": "Woman up a tree",
-   "concept": "A catfolk woman in explorer's clothes, clinging to the top of a short palm trunk and not daring to climb down.",
+   "concept": "A big orc woman in explorer's clothes, sitting in the top of a short palm, because a lizard no bigger than a cat waits at its foot.",
    "kind": "person",
    "skills": [
     [
      "Athletics",
-     "climbs up and carries her down",
+     "climbs up and carries her down past the lizard",
      "Work"
     ],
     [
      "Leadership",
-     "talks her down step by step",
+     "tells her calmly that this lizard only eats leaves",
      "Talk"
     ],
     [
@@ -204,7 +204,7 @@
     "Giant fern forest",
     "Crashed balloon camp"
    ],
-   "after": "She leans against the foot of the palm trunk with a sheepish grin, her bag over her shoulder.",
+   "after": "She leans against the foot of the palm trunk with a sheepish grin, her bag over her shoulder, and the lizard is gone.",
    "classic": "person up a tree"
   },
   {
@@ -280,7 +280,7 @@
    ],
    "rooms": [
     "Giant fern forest",
-    "Giant flower meadow"
+    "Giant cone grove"
    ],
    "after": "The broken tree has only a bare stalk left."
   },
@@ -330,7 +330,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Giant flower meadow",
+    "Giant cone grove",
     "Steaming pools"
    ],
    "after": "Only the short stumps of the leaves are left."
@@ -430,25 +430,25 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Giant flower meadow",
+    "Giant cone grove",
     "Hollow giant log",
     "Giant footprints"
    ],
    "after": "It lies on its belly with its eyes closed and its tail flat on the ground."
   },
   {
-   "name": "Closed dinosaur skull",
-   "concept": "The skull of a giant dinosaur, twice as high as a person, lying across the way with its jaws shut tight.",
-   "kind": "thing",
+   "name": "Neck across the way",
+   "concept": "A huge long-necked dinosaur lying behind two rocks, its neck stretched across the way between them like a fallen tree trunk, chewing.",
+   "kind": "animal",
    "skills": [
     [
-     "Athletics",
-     "pushes the jaws apart and props them up with a log",
+     "Animal Handling",
+     "tickles it under the chin until it lifts its head",
      "Work"
     ],
     [
-     "Spirit",
-     "asks the dead giant to let them through, and props its jaws open",
+     "Nature",
+     "holds up a branch with the freshest leaves, and it lifts its head",
      "Work"
     ]
    ],
@@ -458,9 +458,9 @@
    "rooms": [
     "Valley ledge",
     "Tar pits",
-    "Fossil cave"
+    "Giant fern forest"
    ],
-   "after": "The jaws stand wide open, propped up with a log, and the way leads straight through."
+   "after": "It holds its long neck high up in the air, and the way between the two rocks is free."
   }
  ]
 }

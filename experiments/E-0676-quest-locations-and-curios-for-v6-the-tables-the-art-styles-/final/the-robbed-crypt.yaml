@@ -17,8 +17,8 @@ rooms:
   ground: Smooth grey slabs
   cover: indoors
   holds: [fight, curio]
-- name: Narrow coffin passage
-  concept: A narrow passage with old wooden coffins on stone shelves up to its ceiling, and robbers' lamps hung between them.
+- name: Passage of coffin lids
+  concept: A narrow passage with dozens of painted coffin lids leaning along its walls like doors, and robbers' lamps between them.
   ground: Narrow worn stone
   cover: indoors
   holds: [fight, curio]
@@ -38,12 +38,12 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Urn room
-  concept: A tall round room whose walls are full of small square niches, a clay urn standing in each.
+  concept: A round room where the robbers have searched hundreds of clay urns and stacked them up into crooked towers.
   ground: Round mosaic floor
   cover: indoors
   holds: [fight, curio]
 - name: Stone knights' hall
-  concept: A long dark hall with two rows of giant stone knights, leaning on their swords, their heads lost in the shadows.
+  concept: A long dark hall with two rows of giant stone knights, robbers' ladders leaning on them and their jewelled eyes already gone.
   ground: Wide black flagstones
   cover: indoors
   holds: [fight, curio]
@@ -101,15 +101,15 @@ curios:
   rooms: [Dug-up graveyard, Sack chamber]
   after: She sits in the sack, which is tied tightly around her neck, only her furious face and her ears looking out.
   classic: grave robber; in a sack to the neck
-- name: Eternal flame
-  concept: A stone bowl on a tall pillar, with a clear blue flame in it that has burned for a thousand years.
+- name: Wreath that never withers
+  concept: A funeral wreath on a stone stand, laid there a thousand years ago, its white flowers still fresh and softly glowing.
   kind: thing
   skills:
-  - [Spirit, "asks the flame for its blessing, and it moves into a lamp", Work]
-  - [Alchemy, catches the flame in a glass bottle, Work]
+  - [Nature, takes the flowers off so gently that they stay fresh, Work]
+  - [Alchemy, "lays the flowers in salt, one by one", Work]
   holds: [material]
   rooms: [Painted tomb, Urn room]
-  after: The stone bowl on the pillar is dark and empty.
+  after: Only a ring of bare twigs is left on the stone stand.
 - name: Robbers' wheelbarrow
   concept: A wheelbarrow loaded with good pickaxes, shovels, lamps, crowbars and coils of rope.
   kind: thing
@@ -119,15 +119,15 @@ curios:
   holds: [goods]
   rooms: ["Robbers' tunnel", Dug-up graveyard]
   after: The wheelbarrow is empty except for one broken shovel.
-- name: Crowned skull
-  concept: An old skull on a stone pillar, wearing a golden crown full of rubies, its empty eyes glowing red.
+- name: Stone knight's golden shield
+  concept: A stone knight with a real golden shield on his arm, its edge scratched by robbers who could not get it off.
   kind: thing
   skills:
-  - [Spirit, says a prayer for the dead king until his eyes go dark, Work]
-  - [Roguery, "lifts the crown off so lightly that the dead king never notices", Work]
+  - [Spirit, "asks the dead knight for it with a prayer, and his stone arm opens", Work]
+  - [Smithing, finds the two hidden bolts and files them through, Work]
   holds: [valuable item]
   rooms: [Urn room, "Stone knights' hall"]
-  after: The skull sits on its pillar with a bare head and dark eyes.
+  after: The stone knight holds out an arm without a shield.
 - name: Healing spring
   concept: A small white marble fountain with a stone dove on top, clear water shining softly in its basin.
   kind: thing
@@ -153,7 +153,7 @@ curios:
   - [Alchemy, throws in a powder that turns the gas into harmless dust, Work]
   - [Magic, sweeps the gas away with a cold wind, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Narrow coffin passage, Hall of stone coffins]
+  rooms: [Passage of coffin lids, Hall of stone coffins]
   after: The air around the coffin is clear, and only a little yellow dust lies on its broken lid.
 - name: Robbed ghost lady
   concept: The pale blue ghost of a noble lady, pointing at her empty jewel box and screaming for the thieves to be caught.
@@ -162,17 +162,17 @@ curios:
   - [Leadership, swears on the company's honour that her jewels will come back, Talk]
   - [Spirit, calms her with a prayer for the dead, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Narrow coffin passage, Painted tomb]
+  rooms: [Passage of coffin lids, Painted tomb]
   after: She stands there silent and dignified, her hands folded over the closed jewel box.
-- name: Statue with an axe
-  concept: A stone knight on a low base, a real iron axe lifted high in his jointed arms, ready to fall on the next visitor.
+- name: Tomb with spears
+  concept: A low stone tomb with a row of iron spears shooting up out of its lid and sinking back again.
   kind: thing
   skills:
-  - [Mining, breaks the stone hands off with a pickaxe, Work]
-  - [Melee, knocks the axe out of his hands from the side, Attack]
+  - [Mining, knocks the spears off with a pickaxe as they come up, Work]
+  - [Melee, strikes through all the shafts with one blow, Attack]
   holds: ["danger: one injury"]
-  rooms: ["Stone knights' hall", Narrow coffin passage]
-  after: The stone knight has no hands any more, and the axe lies on the ground in front of him.
+  rooms: [Stone knights' hall, Passage of coffin lids]
+  after: Only short stumps stick out of the lid, and the spear points lie on the ground.
 - name: Round stone door
   concept: A round stone slab, higher than a person, standing like a wheel between two pillars and covered with old signs.
   kind: thing
@@ -180,5 +180,5 @@ curios:
   - [Lore, reads the signs and presses the right one, Work]
   - [Athletics, puts a shoulder to the stone and rolls it aside, Work]
   holds: ["danger: the quest ends"]
-  rooms: ["Robbers' tunnel", Urn room, Narrow coffin passage]
+  rooms: [Robbers' tunnel, Urn room, Passage of coffin lids]
   after: The round stone has rolled aside, and the way between the two pillars is open.

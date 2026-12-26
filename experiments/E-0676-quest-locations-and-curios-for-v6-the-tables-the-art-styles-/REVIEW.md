@@ -24,3 +24,7 @@ Go through **every row**, one by one, and ask:
 Then run `python3 final.py final/<file>.yaml` for every file you changed until it says `WRONG []`. No git, touch no other files; keep files of your own in the folder you are given.
 
 **Report** in at most 25 lines: how many rows you read and changed, each change in one short line (place, row, what was wrong, what it is now), and any doubt that is not yours to settle.
+
+# The last reader: only the rows that are new
+
+The look-alike readers changed about 860 rows after the first fresh reading; nobody has read those yet. `raw/play/changed/<your number>.txt` holds them, place by place, with the names of the place's rooms. Read every one with the questions above, and one more: **is it a sensible, plain thing of this place, or was it only made to be different?** A row that is odd for the sake of being different gets a plainer idea that belongs there. Then mend as above, one row at a time (open the file, replace the exact old text, save at once: others are working in other places), and `final.py` until `WRONG []`.

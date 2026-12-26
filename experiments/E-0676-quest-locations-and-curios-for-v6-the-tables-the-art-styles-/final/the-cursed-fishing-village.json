@@ -66,7 +66,7 @@
   },
   {
    "name": "Fishermen's tavern",
-   "concept": "A low dark tavern with ship's lanterns, round tables and the skull of a huge fish over the bar.",
+   "concept": "A low dark tavern where all the chairs stand in rows, facing one big round window with the black sea behind it.",
    "ground": "Sandy floorboards",
    "cover": "indoors",
    "holds": [
@@ -75,8 +75,8 @@
    ]
   },
   {
-   "name": "Drowned street",
-   "concept": "A village street under sea water up to the door handles, with boats tied to the balconies.",
+   "name": "Street into the sea",
+   "concept": "A village street that runs straight down into black water, only the roofs and chimneys of its last houses looking out.",
    "ground": "A raised plank walkway",
    "cover": "outdoors",
    "holds": [
@@ -279,18 +279,18 @@
    "after": "The rack is empty except for one last eel head."
   },
   {
-   "name": "Snapping oyster",
-   "concept": "A giant oyster as high as a person's chest, snapping its shell open and shut over a big black pearl.",
+   "name": "Fish priest's golden hat",
+   "concept": "A tall golden hat in the shape of a gaping fish, still dripping, on a wooden stand like a head.",
    "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "holds the shell open with both arms and grabs the pearl",
+     "Roguery",
+     "puts a real cod's head in its place, so that nobody notices",
      "Work"
     ],
     [
-     "Mining",
-     "jams an iron bar into the shell and takes the pearl out",
+     "Athletics",
+     "pulls the heavy hat off the stand with both arms",
      "Work"
     ]
    ],
@@ -299,9 +299,9 @@
    ],
    "rooms": [
     "Slimy piers",
-    "Drowned street"
+    "Street into the sea"
    ],
-   "after": "The oyster stands wide open, and there is no pearl in it."
+   "after": "The wooden stand is bare except for a few fish scales."
   },
   {
    "name": "Stove with dry jumpers",
@@ -398,7 +398,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Drowned street",
+    "Street into the sea",
     "Fish god's church",
     "Net-hung lane"
    ],
@@ -452,7 +452,7 @@
    ],
    "rooms": [
     "Fish arch road",
-    "Drowned street"
+    "Street into the sea"
    ],
    "after": "There is a wide gap in the middle, and the rest of the nets hangs in rags from the two posts."
   }

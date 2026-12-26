@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Helmet lamp hall",
-   "concept": "A dark round hall where hundreds of beaten warriors' helmets hang from the roof, a candle burning inside each.",
+   "name": "Hall of cut beards",
+   "concept": "A dark round hall where the plaits and beards of hundreds of beaten warriors hang from the roof, red firelight between them.",
    "ground": "Polished black stone",
    "cover": "indoors",
    "holds": [
@@ -203,18 +203,18 @@
    "after": "She stands on the heap of skulls with the half skull in her hand, laughing."
   },
   {
-   "name": "Gold tooth thief",
-   "concept": "A wolfkin woman in a leather coat, sitting on a rock with pincers and pulling a gold tooth out of a skull.",
+   "name": "Horned helmet thief",
+   "concept": "A wolfkin woman in a leather coat, sitting on a rock and trying on a dead chief's horned helmet, five more beside her.",
    "kind": "person",
    "skills": [
     [
-     "Doctor",
-     "says that her own tooth looks bad, and she shuts her eyes and holds still",
+     "Smithing",
+     "offers to make the helmet fit, and jams it down over her eyes",
      "Work"
     ],
     [
      "Intimidation",
-     "roars like an angry dead man, and she drops the pincers",
+     "roars like an angry dead chief, and she sits there stiff with fright",
      "Angry"
     ]
    ],
@@ -225,7 +225,7 @@
     "Skull washing cave",
     "Slope of loose skulls"
    ],
-   "after": "She sits there with a sour face, her hands and feet locked in shackles on one short chain, the skull in her lap.",
+   "after": "She sits there with a sour mouth, the helmet down over her eyes, her hands and feet locked in shackles on one short chain.",
    "classic": "shackled hand and foot"
   },
   {
@@ -299,7 +299,7 @@
    ],
    "rooms": [
     "Terrace of broken weapons",
-    "Helmet lamp hall"
+    "Hall of cut beards"
    ],
    "after": "Both horns of the ox skull are bare.",
    "classic": "crown on a skull"
@@ -350,7 +350,7 @@
    ],
    "rooms": [
     "Tunnel of glowing eyes",
-    "Helmet lamp hall"
+    "Hall of cut beards"
    ],
    "after": "The skull is silent and grins contentedly, its mouth shut.",
    "classic": "talking skull"
@@ -381,18 +381,18 @@
    "after": "Its eye holes are dry, with two green stripes below them."
   },
   {
-   "name": "Shaman with a bone warrior",
-   "concept": "An orc man with a red painted face, kneeling and putting together a giant warrior out of bones.",
+   "name": "Shaman reading bones",
+   "concept": "An orc man with a red painted face, bending over a heap of thrown bones in which he reads what the squad will do next.",
    "kind": "person",
    "skills": [
     [
      "Doctor",
-     "shows him that the legs are where the arms should be, and he starts again",
+     "explains which of the bones are only from his lunch",
      "Talk"
     ],
     [
      "Lore",
-     "tells him that he has used the bones of an ox, and he takes it all apart",
+     "tells him that he is reading them upside down",
      "Talk"
     ]
    ],

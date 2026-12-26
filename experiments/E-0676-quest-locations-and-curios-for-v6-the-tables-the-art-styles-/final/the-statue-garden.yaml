@@ -39,10 +39,10 @@ rooms:
   ground: A smooth pebble floor
   cover: indoors
   holds: [fight, curio]
-- name: Purple flower tunnel
-  concept: A long tunnel of rusty iron arches, with thousands of purple flowers hanging down from them.
-  ground: Fallen purple petals
-  cover: half covered
+- name: Stone dog walk
+  concept: A long garden walk with a row of mossy stone dogs along it, from tiny lapdogs up to a hound as high as a house.
+  ground: Fine mossy gravel
+  cover: outdoors
   holds: [fight, curio]
 - name: Gardener's yard
   concept: A yard with a low brick shed, high stacks of clay flowerpots and a row of statues waiting for new heads.
@@ -110,7 +110,7 @@ curios:
   - [Artistry, "takes the flowers off with a sculptor's finest chisel", Work]
   - [Smithing, cuts the hard stems with strong pincers, Work]
   holds: [material]
-  rooms: [Purple flower tunnel, Shell grotto]
+  rooms: [Stone dog walk, Shell grotto]
   after: The bush has only green leaves and cut stems left.
 - name: Rack of lavender
   concept: A tall wooden rack hung with fat bundles of purple lavender, drying in the air.
@@ -131,15 +131,15 @@ curios:
   rooms: [Long green pool, Old lemon house]
   after: The stone cat has two dark holes where its eyes were.
   classic: statue with gem eyes
-- name: Shy unicorn
-  concept: A white unicorn drinking from a stone bowl, its silver horn glowing with a soft warm light.
-  kind: animal
+- name: Flower bed with a pillow
+  concept: A raised stone flower bed of soft white camomile, clipped by the gardener into a real bed with a pillow.
+  kind: thing
   skills:
-  - [Animal Handling, "speaks to it softly until it touches everyone's wounds with its horn", Talk]
-  - [Spirit, "kneels down before it, and the light of its horn closes everyone's wounds", Talk]
+  - [Doctor, "lays everyone down in the camomile, which soothes every wound", "Work, then all Rest"]
+  - [Survival, lets everyone sleep for an hour in the soft flowers, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Long green pool, Purple flower tunnel]
-  after: It lies beside the stone bowl with folded legs and half-closed eyes, and its horn no longer glows.
+  rooms: [Long green pool, Stone dog walk]
+  after: The white flowers are pressed flat in the shape of a sleeper.
 - name: Garden map
   concept: A big painted map of the maze on two wooden posts, with a little picture of every statue on it.
   kind: thing
@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Lawn of statues, Stone audience, Fountain court]
   after: It sits on the vase without a sound, its beak shut and its head tilted.
-- name: Marble fencer
-  concept: A marble swordswoman on a round base, stabbing with a real steel sword at everyone who passes.
+- name: Marble discus thrower
+  concept: A living marble athlete on a round base, turning on his heel with a heavy stone discus, about to throw it at anybody.
   kind: person
   skills:
-  - [Melee, knocks the sword out of her hand in a fair duel, Attack]
-  - [Negotiation, gives up the duel and names her the winner, Talk]
+  - [Athletics, catches the discus and brings it back to him with a bow, Work]
+  - [Negotiation, declares him the winner of the games, Talk]
   holds: ["danger: one injury"]
   rooms: [Stone audience, Fountain court]
-  after: She stands on her base, bowing politely, and the sword lies in front of her.
+  after: He stands proudly on his base with the discus under one arm and waves to an audience.
 - name: Overgrown gate
   concept: A tall iron garden gate between two stone posts, sewn shut by ivy as thick as an arm.
   kind: thing
@@ -183,5 +183,5 @@ curios:
   - [Nature, makes the ivy wither and let go of the gate, Attack]
   - [Melee, hacks the ivy off and kicks the gate open, Attack]
   holds: ["danger: the quest ends"]
-  rooms: [Round garden door, Purple flower tunnel, Stone face maze]
+  rooms: [Round garden door, Stone dog walk, Stone face maze]
   after: The ivy hangs down in loose rags, and both wings of the gate stand open.

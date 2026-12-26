@@ -66,24 +66,24 @@ rooms:
   holds: [fight, boss]
   classic: giant's playroom of huge toys
 curios:
-- name: Giant piggy bank
-  concept: A pink china pig as big as a real one, painted with flowers, with gold coins sticking out of the slot in its back.
+- name: Marble run with gold balls
+  concept: A wooden marble run, higher than a person, with heavy balls of solid gold rolling down its zigzag rails.
   kind: thing
   skills:
-  - [Melee, "smashes it with one blow", Attack]
-  - [Ranged, "throws a stone right through its belly, and it falls apart", Attack]
+  - [Melee, "knocks the lowest rail away, and the gold rolls into a sack", Attack]
+  - [Ranged, "knocks the lowest rail loose with a stone, and the gold rolls out", Attack]
   holds: [gold]
   rooms: [Toy shop, Carousel square]
-  after: Only its four pink feet stand there, in a heap of broken china.
-- name: Dog with a box
-  concept: A big fluffy white dog lying on its belly, with a small locked box between its paws, as if it were a bone.
-  kind: animal
+  after: The rails are empty, and the lowest one hangs loose.
+- name: Toy train with a box
+  concept: A little wooden toy train running round and round on a high round table, a small locked box on its last wagon.
+  kind: thing
   skills:
-  - [Animal Handling, "plays with it with a wooden bone until it lets go of the box", Work]
-  - [Crafting, "carves it a wooden bone, which it likes much better", Work]
+  - [Crafting, "pulls the key out of its clockwork, and it stops", Work]
+  - [Ranged, "throws a pebble onto the rails, and it stops", Work]
   holds: [loot box]
   rooms: [Paint yard, Street of wind-up houses]
-  after: It lies there with a wooden bone between its paws, and the box is gone.
+  after: The little train stands still on its rails, and its last wagon is empty.
 - name: Tangled puppeteer
   concept: A dragonkin woman in a colourful waistcoat, hopelessly tangled in the strings of a wooden knight puppet as big as herself.
   kind: person

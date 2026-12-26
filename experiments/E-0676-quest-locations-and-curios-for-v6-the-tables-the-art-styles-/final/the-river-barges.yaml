@@ -44,7 +44,7 @@ rooms:
   cover: indoors
   holds: [fight, curio]
 - name: Floating garden
-  concept: "A barge made into a garden, with a white summer house, lemon trees in tubs and a railing above the water."
+  concept: A barge made into a garden, with a white summer house, clipped purple rose bushes and a tiny pond with a bridge.
   ground: A small mown lawn
   cover: outdoors
   holds: [fight, curio]
@@ -64,15 +64,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Crab on a gold chest
-  concept: "A huge red river crab sitting on top of a small open chest full of gold coins, its claws raised."
-  kind: animal
+- name: Golden prize oar
+  concept: An oar of pure gold standing upright in a purple stand, the prize for the best rower, who has never been told about it.
+  kind: thing
   skills:
-  - [Animal Handling, scratches its shell with a long stick until it folds its claws, Work]
-  - [Cooking, "shows it a cooking pot, and it gives up the gold at once", Work]
+  - [Athletics, heaves the oar out of its stand and carries it off on one shoulder, Work]
+  - [Tailoring, wraps the oar in silk and carries it out like any other roll, Work]
   holds: [gold]
   rooms: [River landing, Silk hold]
-  after: The crab sits in the empty chest with its claws tucked in.
+  after: Only the purple stand is left, with nothing in it.
 - name: Pelican with a box
   concept: "A huge white pelican standing on a wooden post, with a small iron box stuck in the pouch of its beak."
   kind: animal
@@ -129,16 +129,15 @@ curios:
   holds: [valuable item]
   rooms: [Silk cabin, Floating garden, Steering deck]
   after: "The cage door is open, and the perch inside is empty."
-- name: Soft bed
-  concept: "A big soft bed with four golden posts, purple silk curtains and a mountain of white pillows."
+- name: Basin of silk cushions
+  concept: A round marble basin without any water, filled to the edge with silk cushions in purple, blue and gold.
   kind: thing
   skills:
-  - [Tailoring, shakes up the pillows and tucks everyone in, "Work, then all Rest"]
-  - [Doctor, puts the wounded to bed and sees to every scratch, "Work, then all Rest"]
+  - [Tailoring, shakes up the cushions and lets everyone sink in, "Work, then all Rest"]
+  - [Doctor, lets everyone lie down in it and sees to every scratch, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Silk cabin, Floating garden]
-  after: "The bed is rumpled and empty, with pillows and feathers everywhere on it."
-  classic: soft bed
+  after: The cushions in the basin are squashed flat, and some hang over its edge.
 - name: Speaking trumpet
   concept: "A brass speaking trumpet as long as a person on a wooden stand, through which the master gives the thralls their orders."
   kind: thing
@@ -162,7 +161,7 @@ curios:
   kind: animal
   skills:
   - [Survival, "throws a rope around its jaws and ties them shut, as hunters do", Work]
-  - [Athletics, "jumps on its back, presses its jaws together and ties them", Work]
+  - [Athletics, claps its jaws together with both arms and ties them shut, Work]
   holds: ["danger: one injury"]
   rooms: [Floating garden, Barge bow]
   after: "It lies on its cushion with its jaws tied shut with a big bow of rope, and looks insulted."
@@ -175,12 +174,12 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Steering deck, Barge bow]
   after: "The lamp is dark, with a round hole in its glass."
-- name: Raised gangplank
-  concept: "A broad wooden gangplank pulled up steeply on ropes between two tall posts, so that nobody can walk over it."
+- name: Stranded paddle wheel
+  concept: An old wooden paddle wheel from a barge, twice as high as a person, wedged between two tall posts and blocking the way.
   kind: thing
   skills:
-  - [Ranged, shoots through both ropes, Attack]
-  - [Melee, chops through both ropes, Attack]
+  - [Melee, chops the lower paddles out with an axe, Attack]
+  - [Crafting, unscrews the lower paddles and takes them out, Work]
   holds: ["danger: the quest ends"]
   rooms: [River landing, Towpath, Rowing deck]
-  after: "The gangplank lies flat between its posts, with the cut ropes beside it."
+  after: The lower paddles lie beside it, and the way leads right through the middle of the wheel.

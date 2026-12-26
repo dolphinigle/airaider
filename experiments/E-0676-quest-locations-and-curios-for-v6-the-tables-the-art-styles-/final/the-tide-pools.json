@@ -45,8 +45,8 @@
    ]
   },
   {
-   "name": "Seaweed curtains",
-   "concept": "High leaning rocks, with green and red seaweed hanging down from them like long curtains.",
+   "name": "Long-haired rocks",
+   "concept": "A row of tall round rocks with long green and red seaweed growing on their tops and hanging down like hair.",
    "ground": "Firm rippled sand",
    "cover": "outdoors",
    "holds": [
@@ -203,7 +203,7 @@
   },
   {
    "name": "Slime poacher",
-   "concept": "A wolfkin man in high boots with a big fishing net, kneeling beside a bucket with three sad little slimes in it.",
+   "concept": "A sunburnt man in a straw hat with a big fishing net, kneeling beside a bucket with three sad little slimes in it.",
    "kind": "person",
    "skills": [
     [
@@ -298,7 +298,7 @@
    ],
    "rooms": [
     "Cave of glowing pools",
-    "Seaweed curtains"
+    "Long-haired rocks"
    ],
    "after": "The small slime sits in the clam and giggles, and the pearl is gone.",
    "classic": "giant clam with a pearl"
@@ -410,13 +410,13 @@
    "kind": "animal",
    "skills": [
     [
-     "Melee",
-     "beats it in a fair boxing match",
-     "Attack"
+     "Animal Handling",
+     "lets it punch a soft sea sponge with each fist until they stick fast",
+     "Work"
     ],
     [
-     "Smithing",
-     "holds up an iron plate until it has punched itself tired",
+     "Tailoring",
+     "ties a soft sea sponge around each of its fists",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Blowing rocks",
     "Cave of glowing pools"
    ],
-   "after": "It sits on the ground with its fists down and its long feelers drooping."
+   "after": "It looks in surprise at the two big yellow sponges on its fists."
   },
   {
    "name": "Stranded jellyfish",
@@ -450,7 +450,7 @@
    ],
    "rooms": [
     "Blowing rocks",
-    "Seaweed curtains",
+    "Long-haired rocks",
     "Mussel rocks"
    ],
    "after": "The two wet rocks stand alone, with a free way between them."

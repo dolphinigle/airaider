@@ -82,15 +82,15 @@ curios:
   holds: [loot box]
   rooms: [Sunny sleeping hall, Hall of milk bowls]
   after: The cat sleeps on, curled up on a thick soft cushion, and the box is gone.
-- name: Man turned half to stone
-  concept: An elf man in traveller's clothes, turned to stone up to his waist by a wrong answer, still thinking, his chin in his hand.
+- name: Man with wool ball
+  concept: An elf man in traveller's clothes, winding up a ball of wool as high as himself for the sphinx, because his answer was wrong.
   kind: person
   skills:
-  - [Lore, "whispers the right answer to him, and the stone breaks off", Talk]
-  - [Spirit, "breaks the curse with a holy light, and the stone falls off", Attack]
+  - [Lore, "whispers the right answer to him, and he is free", Talk]
+  - [Tailoring, "winds up the last of the wool with him, twice as fast", Work]
   holds: [recruit]
   rooms: [Hall of wrong answers, Three doors in the chest]
-  after: He stands among broken pieces of stone, stretching one leg in the air and laughing.
+  after: He sits on top of the giant ball of wool, laughing and swinging his legs.
 - name: Holy sand seller
   concept: A sly catfolk woman in a false priestess's robe, sitting on a high heap of sand and selling it by the spoon as holy.
   kind: person

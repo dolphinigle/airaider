@@ -130,16 +130,15 @@ curios:
   holds: [valuable item]
   rooms: [Chocolate cave, Ice cream mountains]
   after: There is only a deep hole in the pudding where the spoon stood.
-- name: Gingerbread honey barrel
-  concept: A barrel built of gingerbread, with golden healing honey running out of a hole in its side.
+- name: Marshmallow bed
+  concept: A bed made of one giant white marshmallow, with a waffle for a headboard and a blanket of thin pink marzipan.
   kind: thing
   skills:
-  - [Cooking, spreads the honey on gingerbread for everyone, "Work, then all Rest"]
-  - [Survival, "puts the honey on everyone's cuts and scrapes", "Work, then all Rest"]
+  - [Cooking, lets everyone eat as much of the bed as they can and sleep on the rest, "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and lets them nibble themselves to sleep", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Waffle bridge, Valley of sweets]
-  after: The barrel is empty, with big bites taken out of its edge.
-  classic: barrel of healing honey
+  after: The bed is half eaten, with a deep hollow in the middle.
 - name: Giant salt shaker
   concept: A silver salt shaker as tall as a person, the only salt in the whole land of sweets.
   kind: thing

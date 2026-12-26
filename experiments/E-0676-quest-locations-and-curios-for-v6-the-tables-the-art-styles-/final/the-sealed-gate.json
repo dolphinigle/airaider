@@ -14,8 +14,8 @@
    ]
   },
   {
-   "name": "Explorers' snow camp",
-   "concept": "A ring of half-buried tents, crates and skis in the shelter of a grey cliff.",
+   "name": "Explorers' dig",
+   "concept": "A big square hole dug out of deep snow, with ladders, lanterns on poles and the top of a giant stone helmet in it.",
    "ground": "Flat packed snow",
    "cover": "outdoors",
    "holds": [
@@ -172,7 +172,7 @@
     "loot box"
    ],
    "rooms": [
-    "Explorers' snow camp",
+    "Explorers' dig",
     "Chained pass"
    ],
    "after": "The ropes hang loose over the empty sledge."
@@ -254,18 +254,18 @@
    "after": "The black lump is full of holes, and nothing on it glows any more."
   },
   {
-   "name": "Snow hut of food",
-   "concept": "A small round snow hut with an open front, packed with frozen hams, fish and big cheeses.",
+   "name": "Crate of dented tins",
+   "concept": "An open crate of food tins, all dented and scratched by explorers who forgot to bring an opener.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "chops the frozen food apart and packs it up",
+     "opens one with a knife, tastes it and packs up the rest",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews thick sacks that keep the food frozen on the way",
+     "Smithing",
+     "hammers the dents out and packs the tins tightly",
      "Work"
     ]
    ],
@@ -273,24 +273,24 @@
     "goods"
    ],
    "rooms": [
-    "Explorers' snow camp",
+    "Explorers' dig",
     "Road of stone guards"
    ],
-   "after": "The snow hut is empty except for a few fish bones."
+   "after": "The crate is empty except for one tin with tooth marks in it."
   },
   {
-   "name": "Sword in a stone",
-   "concept": "A long silver sword with rubies in its handle, stuck halfway into a block of grey stone.",
+   "name": "Golden doorbell",
+   "concept": "A golden bell on a stone post, with a little golden hammer on a chain, as if anybody would open.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "plants both feet on the stone and pulls the sword out",
+     "wrenches the bell off its hook with both hands",
      "Work"
     ],
     [
-     "Spirit",
-     "swears an oath to use it well, and the stone lets it go",
+     "Crafting",
+     "stuffs it with cloth, so that it does not ring, and unscrews it",
      "Work"
     ]
    ],
@@ -301,7 +301,7 @@
     "Great sealed door",
     "Hall of empty niches"
    ],
-   "after": "The block of stone stands alone, with a narrow slit in its top."
+   "after": "The stone post stands there with a bare iron hook."
   },
   {
    "name": "Climbers' tent",
@@ -323,7 +323,7 @@
     "heals the squad"
    ],
    "rooms": [
-    "Explorers' snow camp",
+    "Explorers' dig",
     "Machine ice cave"
    ],
    "after": "The tent has sunk in, the lantern has gone out, and the sleeping bags lie rumpled in front of it."

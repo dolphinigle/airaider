@@ -37,8 +37,8 @@ rooms:
   ground: Flat street paving
   cover: outdoors
   holds: [fight, curio]
-- name: Old lecture hall
-  concept: A half-round lecture hall with steep stone benches, a cracked slate wall and the skeleton of a winged demon hanging above.
+- name: Stone tablet library
+  concept: A tall library with no books, only stone tablets as high as doors standing in rows, red signs glowing on a few.
   ground: Dusty blue marble
   cover: indoors
   holds: [fight, curio]
@@ -89,13 +89,13 @@ curios:
   - [Lore, reads the last line for him, Work]
   - [Leadership, "asks him to come along as the company's own scholar", Talk]
   holds: [recruit]
-  rooms: [Old lecture hall, Split city gate]
+  rooms: [Stone tablet library, Split city gate]
   after: He sits beside the tablet and beams, holding his full notebook high in the air.
 - name: Looter with a sack
-  concept: An elf woman in dusty leathers, kneeling at an old wooden signpost and stuffing silver candlesticks into a fat sack.
+  concept: An elf woman in dusty leathers, kneeling at an old wooden signpost and stuffing golden door handles into a fat sack.
   kind: person
   skills:
-  - [Ranged, "shoots a candlestick out of her hand, and she gives up", Attack]
+  - [Ranged, "shoots a door handle out of her hand, and she gives up", Attack]
   - [Intimidation, roars at her to let the sack go, Angry]
   holds: [captive]
   rooms: [Street of fire cracks, Square of stone people]
@@ -136,17 +136,17 @@ curios:
   - [Doctor, "salves and bandages everyone's wounds", "Work, then all Rest"]
   - [Nature, finds the healing herbs and brews a strong tea for everyone, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Old lecture hall, Street of fire cracks]
+  rooms: [Stone tablet library, Street of fire cracks]
   after: All the little drawers hang open and empty.
-- name: Sooty church bell
-  concept: A big church bell, black with soot, hanging in a strong wooden frame.
+- name: Ice seller's cart
+  concept: An ice seller's cart in the middle of the heat, big blocks of ice dripping under thick straw.
   kind: thing
   skills:
-  - [Spirit, "blesses it, and the soot falls off as it rings, a sound that demons cannot bear", Work]
-  - [Survival, "scrubs it clean with sand and rings it, for demons cannot bear the sound", Work]
+  - [Survival, "wraps a piece in cloth for everyone, against the heat of the demons", Work]
+  - [Spirit, blesses the ice and gives everyone a holy piece to throw at demons, Work]
   holds: [next fight easier]
   rooms: [Sunken houses, Split city gate]
-  after: The bell shines like gold, without a speck of soot.
+  after: The cart is empty except for some wet straw.
 - name: Fire-spitting fountain
   concept: A round stone fountain with three demon heads that spit fire instead of water.
   kind: thing

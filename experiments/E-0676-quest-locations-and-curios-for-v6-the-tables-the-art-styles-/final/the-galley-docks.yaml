@@ -94,15 +94,15 @@ curios:
   holds: [gold]
   rooms: [Long galley quay, Harbour chain towers]
   after: The cap lies beside the post, and the post is hollow and empty.
-- name: Mermaid with a box
-  concept: A painted wooden mermaid from the front of a ship, standing on a block and hugging a small locked box.
+- name: Heap of wood shavings
+  concept: A heap of curly wood shavings, as high as a person, the corner of a small locked box sticking out near the bottom.
   kind: thing
   skills:
-  - [Crafting, takes out the pegs that hold her arms, Work]
-  - [Artistry, finds the seams under the paint and opens her arms, Work]
+  - [Crafting, pushes the shavings away with a wide board, Work]
+  - [Athletics, digs through the shavings with both arms, Work]
   holds: [loot box]
   rooms: ["Oar maker's shed", Dry dock]
-  after: Her wooden arms stand open, and the box is gone.
+  after: The wood shavings are spread out flat, and the box is gone.
 - name: Jewel starfish
   concept: A dried giant starfish with knobs like red and blue jewels, stuck fast to an old upright anchor.
   kind: thing

@@ -2,9 +2,9 @@ location: The great whirlpool
 enemy: Eldritch
 land: Waterside
 rooms:
-- name: Black cliff stairs
-  concept: A steep stair cut into a wet black cliff, leading down to a black sea far below.
-  ground: A broad wet landing
+- name: Leaning pine shore
+  concept: A black rocky shore where every pine, fence post and hut leans towards the giant whirlpool out at sea.
+  ground: Broad wet black rock
   cover: outdoors
   holds: [fight, curio]
 - name: Wreckers' beach
@@ -72,15 +72,15 @@ curios:
   holds: [gold]
   rooms: ["Broken ship's hold", "Wreckers' beach"]
   after: The mouth of the cannon is black and empty.
-- name: Crab with a box
-  concept: A red crab as big as a dog, carrying a small locked box on its back like a shell.
-  kind: animal
+- name: Diving bell with a box
+  concept: A small bronze diving bell with a round window, a small locked box lying on the bench inside.
+  kind: thing
   skills:
-  - [Animal Handling, "shows it a nice old bucket, and it moves house", Work]
-  - [Crafting, makes it a better house out of an old bucket, Work]
+  - [Crafting, loosens the rusty screws of its hatch, Work]
+  - [Athletics, turns the rusty wheel on its hatch by force, Work]
   holds: [loot box]
   rooms: [Coral garden, Bare sea bed]
-  after: It sits there proudly with an old bucket on its back, and the box is gone.
+  after: The hatch of the diving bell stands open, and the bench inside is empty.
 - name: Kraken hunter
   concept: A big orc with a wooden leg and a harpoon across his knees, sitting on a crate and looking gloomy.
   kind: person
@@ -88,17 +88,17 @@ curios:
   - [Leadership, promises him that the company hunts even bigger monsters, Talk]
   - [Negotiation, offers him a good price for every monster he spears, Talk]
   holds: [recruit]
-  rooms: [Edge of the whirlpool, Black cliff stairs]
+  rooms: [Edge of the whirlpool, Leaning pine shore]
   after: He sits up on the crate with a wide grin and holds his harpoon high.
-- name: Ring thief
-  concept: A dragonkin woman in a long leather coat, leaning on a broken mast and counting gold rings that she has stolen from drowned sailors.
+- name: Shoe buckle thief
+  concept: A dragonkin woman in a long leather coat, leaning on a broken mast and polishing golden shoe buckles that she has stolen from drowned sailors.
   kind: person
   skills:
   - [Ranged, "pins her coat to the mast with an arrow, then ties her up", Attack]
   - [Intimidation, "roars at her until she puts her hands up, then ties her to the mast", Angry]
   holds: [captive]
   rooms: ["Wreckers' beach", Edge of the whirlpool]
-  after: She stands tied to the mast with thick rope, her wrists bound and her face sour, the gold rings at her feet.
+  after: She stands tied to the mast with thick rope, her wrists bound and her face sour, the golden buckles at her feet.
   classic: tied to a mast
 - name: Kraken ink
   concept: A dead kraken no longer than a rowing boat, lying over a rock, with thick black ink dripping from it into a wooden tub.
@@ -110,34 +110,33 @@ curios:
   rooms: [Bare sea bed, "Wreckers' beach"]
   after: The kraken lies over the rock pale and flat, and the tub is empty.
   classic: kraken ink
-- name: Rack of rum barrels
-  concept: Four small rum barrels lying on a wooden rack, with loose iron hoops and golden drops running down.
+- name: Crate of accordions
+  concept: An open crate with a dozen sailors' accordions in wet straw, wheezing softly with every gust of wind.
   kind: thing
   skills:
-  - [Cooking, tastes them all and takes the good ones, Work]
-  - [Smithing, "hammers the hoops tight, so that the barrels can be rolled away", Work]
+  - [Artistry, tries them all and takes the ones that are in tune, Work]
+  - [Crafting, mends the wet bellows and packs them up, Work]
   holds: [goods]
   rooms: ["Broken ship's hold", Blue water cave]
-  after: The rack is empty, with a few wet golden drops on it.
-- name: Message in a bottle
-  concept: A green glass bottle, as high as a person's knee, stuck in a heap of sand with an old treasure map rolled up inside.
+  after: The crate is empty except for wet straw.
+- name: Golden spinning top
+  concept: A golden top, as high as a knee, spinning on a flat stone since the whirlpool set it going, and never stopping.
   kind: thing
   skills:
-  - [Roguery, draws the cork and teases the map out with a bent wire, Work]
-  - [Tailoring, draws the cork and fishes the map out with needle and thread, Work]
+  - [Roguery, throws a cloth over it and catches it, Work]
+  - [Survival, "pours wet sand around it, until it stands still", Work]
   holds: [valuable item]
   rooms: [Bare sea bed, Coral garden]
-  after: The bottle stands in its heap of sand, open and empty.
-  classic: message in a bottle
-- name: Sailors' hammocks
-  concept: A strong wooden frame with three hammocks, one above the other, full of dry blankets and pillows.
+  after: The flat stone is bare, with a small round hole worn into it.
+- name: Rock of healing starfish
+  concept: A waist-high rock covered with fat blue starfish, which cling to a wound until it has closed.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and sends them all to bed", "Work, then all Rest"]
-  - [Artistry, sings a slow sea song until everyone has slept well, "Work, then all Rest"]
+  - [Doctor, lays a starfish on every wound until it has closed, "Work, then all Rest"]
+  - [Nature, "wets them with sea water, so that they cling to everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: ["Broken ship's hold", Blue water cave]
-  after: The hammocks hang there empty, with crumpled blankets and flat pillows.
+  rooms: [Blue water cave, Bare sea bed]
+  after: The rock is bare and wet, with only a few pale stars left where they sat.
 - name: Rack of harpoons
   concept: A wooden rack with six long iron harpoons in it, all of them brown with rust.
   kind: thing
@@ -145,7 +144,7 @@ curios:
   - [Smithing, files the points sharp and gives everyone a harpoon, Work]
   - [Ranged, shares them out and shows everyone how to throw one, Work]
   holds: [next fight easier]
-  rooms: [Black cliff stairs, Hanging shipwreck]
+  rooms: [Leaning pine shore, Hanging shipwreck]
   after: The rack is empty, with brown rust marks where the harpoons stood.
 - name: Small waterspout
   concept: A spinning column of sea water, twice as high as a person, whirling broken planks and nails around.
@@ -156,15 +155,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Ledge in the water wall, Edge of the whirlpool, Drowned temple front]
   after: Only a heap of wet planks is left.
-- name: Singing sea woman
-  concept: A beautiful woman with tentacles for hair and a dress of seaweed, sitting on a rock and singing loudly to wake the kraken.
+- name: Kraken's cook
+  concept: A beautiful woman with tentacles for hair and a kitchen apron, writing the squad on tonight's menu board for the kraken.
   kind: person
   skills:
-  - [Artistry, "plays along, softer and softer, until the song is over", Work]
-  - [Negotiation, begs her to save her wonderful voice for tonight, Talk]
+  - [Cooking, "gives her the recipe for a much better dish, a seaweed pie", Work]
+  - [Negotiation, swears that mercenaries taste of old boots, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Drowned temple front, Coral garden]
-  after: She sits on the rock with her mouth closed, smiling and combing one of her tentacles.
+  after: She smiles beside the menu board, which is wiped clean.
 - name: Kraken's tentacle
   concept: A thick violet tentacle coming out of a heap of rocks, holding a rusty anchor up high, ready to strike.
   kind: animal
@@ -182,5 +181,5 @@ curios:
   - [Melee, chops a hole through the planks with an axe, Attack]
   - [Mining, breaks the planks out with a pickaxe, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Black cliff stairs, "Wreckers' beach", Ledge in the water wall]
+  rooms: [Leaning pine shore, "Wreckers' beach", Ledge in the water wall]
   after: There is a big hole in the middle of the ship, and the way leads straight through.

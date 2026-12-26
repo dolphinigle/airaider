@@ -14,8 +14,8 @@
    ]
   },
   {
-   "name": "Red rock gully",
-   "concept": "A narrow gully between two walls of red rock, with pine roots hanging down over its edges like ropes.",
+   "name": "Fire lane",
+   "concept": "A wide bare lane cut straight through the red pines, with water barrels and long brooms for beating out sparks along it.",
    "ground": "Flat sandy earth",
    "cover": "outdoors",
    "holds": [
@@ -350,7 +350,7 @@
    ],
    "rooms": [
     "Charcoal burners' huts",
-    "Red rock gully"
+    "Fire lane"
    ],
    "after": "The barrel is empty, and the brush lies on the ground in a black smudge."
   },
@@ -425,7 +425,7 @@
    ],
    "rooms": [
     "Resin tappers' grove",
-    "Red rock gully"
+    "Fire lane"
    ],
    "after": "The boar lies peacefully on its belly, its bristles black and cool."
   },
@@ -455,7 +455,7 @@
    ],
    "rooms": [
     "Log slide",
-    "Red rock gully",
+    "Fire lane",
     "Crossroads shrine"
    ],
    "after": "The black, burnt-out logs have fallen apart in the middle, and there is a wide gap to walk through.",

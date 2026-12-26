@@ -25,7 +25,7 @@
   },
   {
    "name": "Toll office",
-   "concept": "A low log room with a long counter, big brass scales, and shelves crammed with seized hats, umbrellas and birdcages.",
+   "concept": "A low log room with a long counter, big brass scales, and shelves crammed with seized hats and umbrellas.",
    "ground": "Muddy floorboards",
    "cover": "indoors",
    "holds": [
@@ -56,7 +56,7 @@
   },
   {
    "name": "Gorge bridge",
-   "concept": "A deep misty gorge with a long rope bridge swaying across it, seen from the broad rock at its side.",
+   "concept": "A deep gorge with a long rope bridge swaying across it, seen from the broad rock at its side.",
    "ground": "A broad rock landing",
    "cover": "outdoors",
    "holds": [
@@ -279,18 +279,23 @@
    "after": "Only three odd old boots with holes in them are left."
   },
   {
-   "name": "Sword in a rock",
-   "concept": "A fine silver sword with a blue jewel, stuck deep in a mossy rock, with a dented knight's helmet beside it.",
+   "name": "Golden coach wheel",
+   "concept": "A big coach wheel with spokes of real gold, leaning against a milestone, all that the robbers have left of a duke's coach.",
    "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "plants both feet on the rock and pulls it out",
+     "Roguery",
+     "smears it with mud, so that it looks like any old wheel, and rolls it away",
      "Work"
     ],
     [
-     "Spirit",
-     "asks the dead knight for his sword, and the rock lets it go",
+     "Melee",
+     "knocks it to pieces with a few heavy blows and packs up the gold",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "takes it apart into rim and spokes, which are easy to carry",
      "Work"
     ]
    ],
@@ -301,7 +306,7 @@
     "Waterfall bend",
     "Windy lookout"
    ],
-   "after": "The rock has only a narrow empty slit in it, with the helmet still beside it."
+   "after": "Only the old milestone is left."
   },
   {
    "name": "Pot of melted cheese",
@@ -329,18 +334,18 @@
    "after": "The pot is scraped clean, the basket is empty, and the fire is out."
   },
   {
-   "name": "Robbers' telescope",
-   "concept": "A long brass telescope on three wooden legs, pointing up at the sky.",
+   "name": "Rack of climbing ropes",
+   "concept": "A wooden rack hung with the robbers' climbing ropes and iron hooks.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "turns it down and finds every robber who lies in wait",
+     "shows everyone how to throw the hooks up and climb above the next robbers",
      "Work"
     ],
     [
-     "Artistry",
-     "turns it down and draws a map of all the hiding places",
+     "Smithing",
+     "hammers the bent hooks straight, so that all can climb above the next robbers",
      "Work"
     ]
    ],
@@ -349,9 +354,10 @@
    ],
    "rooms": [
     "Windy lookout",
-    "Rolling-stone ledge"
+    "Rolling-stone ledge",
+    "Cliff path"
    ],
-   "after": "The telescope points steeply down, at the road below."
+   "after": "The rack is bare."
   },
   {
    "name": "Boulder on a wedge",
@@ -379,18 +385,18 @@
    "after": "Three heavy stone blocks hold the boulder fast on its ramp."
   },
   {
-   "name": "Signal fire",
-   "concept": "A tall stack of burning logs in an iron basket on a post, with thick black smoke rising to warn the robbers.",
-   "kind": "thing",
+   "name": "Yodelling robber",
+   "concept": "A robber woman in a red neckerchief on a flat rock, her hands around her mouth, yodelling from peak to peak that travellers are coming.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "calls a rain shower down on it",
-     "Attack"
+     "Doctor",
+     "says that her throat looks terrible and orders a week of silence",
+     "Talk"
     ],
     [
-     "Alchemy",
-     "throws a powder on it that chokes the flames",
+     "Artistry",
+     "yodels back so much better that she never wants to yodel again",
      "Work"
     ]
    ],
@@ -401,21 +407,21 @@
     "Windy lookout",
     "Ledge camp"
    ],
-   "after": "The logs in the basket are black and wet, without any flame or smoke."
+   "after": "She sits on the rock without a sound, her neckerchief pulled up over her mouth."
   },
   {
-   "name": "Black knight",
-   "concept": "A big man in black armour, leaning on a huge sword planted in the ground, who is paid to let nobody by.",
+   "name": "Traveller-shaking bandit",
+   "concept": "A huge orc woman rolling up her sleeves, who turns every traveller upside down and shakes until the money falls out.",
    "kind": "person",
    "skills": [
     [
-     "Melee",
-     "beats him in a fair duel",
-     "Attack"
+     "Athletics",
+     "stands so firmly that she cannot lift anybody a finger high",
+     "Work"
     ],
     [
      "Negotiation",
-     "offers him twice his pay for doing nothing",
+     "turns all pockets inside out and shows her that others were faster",
      "Talk"
     ]
    ],
@@ -426,7 +432,7 @@
     "Gorge bridge",
     "First log gate"
    ],
-   "after": "He kneels politely with his visor up, and his sword lies on the ground in front of him."
+   "after": "She has sat down on a stone with her chin in her hands, very disappointed."
   },
   {
    "name": "Rockslide",

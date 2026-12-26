@@ -203,8 +203,8 @@
    "after": "He sits on the crate with a red, laughing face and wild hair, the brass helmet in his lap."
   },
   {
-   "name": "Saboteur",
-   "concept": "A big orc man with a sooty face, sitting on a wheelbarrow and fixing a long fuse to a small powder barrel.",
+   "name": "Saboteur with a fuse",
+   "concept": "A big orc man with a sooty face, sitting on a small powder barrel with a huge coil of fuse on his knees.",
    "kind": "person",
    "skills": [
     [
@@ -216,11 +216,6 @@
      "Leadership",
      "tells him about the villages down the river until he is ashamed",
      "Talk"
-    ],
-    [
-     "Intimidation",
-     "growls at him to lie down in his own wheelbarrow",
-     "Angry"
     ]
    ],
    "holds": [
@@ -230,22 +225,22 @@
     "Foot of the dam",
     "Tunnel in the dam"
    ],
-   "after": "He lies folded up in the wheelbarrow, roped hand and foot, with a sour face, and the barrel beside him has no fuse.",
+   "after": "He sits on the barrel with a sour face, wound up in his own fuse from his chest to his knees, his hands bound.",
    "classic": "saboteur"
   },
   {
-   "name": "Giant river mussel",
-   "concept": "A dark blue mussel as high as a person's waist, open just a crack, with a shining pearl as big as a fist inside.",
+   "name": "Rainbow boiler stone",
+   "concept": "A curved slab of stone as high as a person, knocked out of an old boiler, with shining stripes in every colour of the rainbow.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "sprinkles it with cool lake water until it opens by itself",
+     "Mining",
+     "splits the slab into its thin shining layers",
      "Work"
     ],
     [
-     "Doctor",
-     "loosens the strong muscle with a thin knife and takes the pearl out",
+     "Alchemy",
+     "knows the rare salts by their colours and scrapes them off",
      "Work"
     ]
    ],
@@ -256,21 +251,21 @@
     "Fish stairs",
     "Foot of the dam"
    ],
-   "after": "The mussel stands wide open, white inside, and the pearl is gone."
+   "after": "Only a thin grey slab is left, without any colour."
   },
   {
-   "name": "Stack of flour sacks",
-   "concept": "A high stack of plump white flour sacks on a wooden pallet, a few of them torn at the seams.",
+   "name": "Rack of brass taps",
+   "concept": "A wooden rack hung with shining brass water taps in every size, from a thumb to an arm.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "sifts the damp lumps out of the flour, so that every sack can be used",
+     "Smithing",
+     "turns every tap and takes the ones that do not drip",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews up the torn sacks so that nothing runs out",
+     "Lore",
+     "knows what a plumber pays for each kind, and packs the best",
      "Work"
     ]
    ],
@@ -281,7 +276,7 @@
     "Three-wheel watermill",
     "Lake landing"
    ],
-   "after": "The wooden pallet is empty and white with flour dust."
+   "after": "The rack is bare except for one bent tap."
   },
   {
    "name": "Silver model dam",
@@ -435,19 +430,19 @@
    "after": "It sits on the beam with short, neat teeth and a contented smile."
   },
   {
-   "name": "Broken lift",
-   "concept": "An open iron lift cage hanging crooked between its four posts, stuck out of reach with a jammed chain.",
+   "name": "Workers' turnstile",
+   "concept": "An iron turnstile between two posts, joined to a big brass time clock, which lets through only those with a stamped worker's card.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "knows such lifts from the mines, and frees the chain",
+     "Roguery",
+     "feeds the clock a playing card with a few holes in it",
      "Work"
     ],
     [
-     "Magic",
-     "pulls the cage straight and down with a spell",
-     "Attack"
+     "Artistry",
+     "draws a worker's card so well that the clock stamps it",
+     "Work"
     ]
    ],
    "holds": [
@@ -458,8 +453,7 @@
     "Sluice gates",
     "Pump hall"
    ],
-   "after": "The cage stands level on the ground between its posts, with its door open.",
-   "classic": "broken lift"
+   "after": "The green lamp on the clock is lit, and the arms of the turnstile are folded down."
   }
  ]
 }

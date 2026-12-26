@@ -2,8 +2,8 @@ location: The giant bird's nest
 enemy: Beasts
 land: Mountains
 rooms:
-- name: Narrow cliff path
-  concept: A narrow path along a sheer grey cliff, with old ropes for a handrail and a sea of clouds far below.
+- name: Road of dropped trees
+  concept: A steep mountain road littered with whole tree trunks that the giant bird has dropped on the way to its nest.
   ground: Bare flat rock
   cover: outdoors
   holds: [fight, curio]
@@ -37,8 +37,8 @@ rooms:
   ground: Dry flat stone
   cover: half covered
   holds: [fight, curio]
-- name: High flower meadow
-  concept: A small green meadow full of blue mountain flowers, between sharp white peaks.
+- name: Giant eggshell slope
+  concept: A steep green slope below white peaks, with broken blue eggshells as big as boats lying all over it.
   ground: Short mountain grass
   cover: outdoors
   holds: [fight, curio]
@@ -80,9 +80,9 @@ curios:
   - [Athletics, climbs up and brings the box down, Work]
   - [Ranged, knocks the box down with a well-aimed shot, Attack]
   holds: [loot box]
-  rooms: ["Bird's dinner ledge", Narrow cliff path]
+  rooms: ["Bird's dinner ledge", Road of dropped trees]
   after: The needle of rock stands there with a bare tip.
-- name: Lost explorer
+- name: Explorer with a map
   concept: A man in a thick climbing coat, sitting on his rucksack and frowning at a map that he holds upside down.
   kind: person
   skills:
@@ -118,7 +118,7 @@ curios:
   - [Cooking, picks out all the food that is still good and packs it up, Work]
   - [Survival, picks out the food that keeps on a long road, Work]
   holds: [goods]
-  rooms: [Foot of the nest, High flower meadow]
+  rooms: [Foot of the nest, Giant eggshell slope]
   after: The wagon is empty except for one burst sack of flour.
 - name: Heap of shiny things
   concept: A waist-high heap of tin pots, spoons and broken mirrors, with one golden goblet full of rubies shining among them.
@@ -138,7 +138,7 @@ curios:
   holds: [heals the squad]
   rooms: [Tunnel through the nest, Crushed mountain hut]
   after: The heap is pressed flat, with a hollow in it for every sleeper.
-- name: Giant crossbow
+- name: Broken sky crossbow
   concept: An old crossbow as big as a cart, on a wooden stand and pointing up at the sky, its thick string snapped.
   kind: thing
   skills:
@@ -154,7 +154,7 @@ curios:
   - [Spirit, calms the storm spirit that rages in it, Attack]
   - [Nature, sends the storm out of its feathers and up into the clouds, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Rock needles, Narrow cliff path]
+  rooms: [Rock needles, Road of dropped trees]
   after: It sits there with smooth feathers and closed eyes, without a single spark.
 - name: Whistling marmot
   concept: A marmot as big as a dog, standing on a flat rock on its hind legs and whistling the alarm.
@@ -163,23 +163,23 @@ curios:
   - [Roguery, creeps up and ties a scarf around its snout, Walk]
   - [Animal Handling, holds it gently and ties a scarf around its snout, Work]
   holds: ["danger: next fight harder"]
-  rooms: [High flower meadow, Cave with windows]
+  rooms: [Giant eggshell slope, Cave with windows]
   after: It sits on the rock with a red scarf tied around its snout, deeply offended.
-- name: Angry mountain goat
-  concept: A shaggy white mountain goat as big as an ox, its huge curled horns lowered to charge.
+- name: "Giant bird's flea"
+  concept: "A brown flea as big as a dog, fallen out of the giant bird's feathers, its sharp trunk out and its legs bent to jump."
   kind: animal
   skills:
-  - [Athletics, takes it by the horns and pushes until it gives up, Work]
-  - [Intimidation, stares it down until it loses its courage, Angry]
+  - [Athletics, hops around with it until it is worn out, Work]
+  - [Alchemy, "blows a cloud of flea powder over it, and its legs give way", Work]
   holds: ["danger: one injury"]
-  rooms: [Narrow cliff path, High flower meadow, Rock needles]
-  after: It has lain down with its legs folded under it, chewing calmly.
-- name: Broken mountain lift
-  concept: A big lift basket on the ground below a tall wooden beam with a wheel, its rope torn and its crank broken.
+  rooms: [Road of dropped trees, Giant eggshell slope, Rock needles]
+  after: It lies flat on its belly with all six legs stretched out, quite worn out.
+- name: Giant empty eggshell
+  concept: The empty shell of a giant egg, twice as high as a person, jammed between two rocks so that nobody can pass.
   kind: thing
   skills:
-  - [Crafting, mends the crank and puts on a new rope, Work]
-  - [Smithing, forges the crank together and puts on a new rope, Work]
+  - [Melee, smashes a way through it with a hammer, Attack]
+  - [Cooking, "taps it open in just the right place, like a breakfast egg", Work]
   holds: ["danger: the quest ends"]
   rooms: [Foot of the nest, Crushed mountain hut, "Climbers' camp"]
-  after: The basket hangs ready on a thick new rope, and the crank is whole again.
+  after: A hole as big as a door leads right through the shell, with a few white pieces in front of it.

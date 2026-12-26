@@ -75,9 +75,9 @@
    ]
   },
   {
-   "name": "Plundered treasure room",
-   "concept": "A low vaulted strongroom with open iron cupboards, empty glass cases and torn velvet.",
-   "ground": "Cold stone slabs",
+   "name": "Horn casting room",
+   "concept": "A low vaulted strongroom with a glowing furnace, heaps of golden church cups to melt and a row of new golden horns.",
+   "ground": "Sooty stone slabs",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -96,7 +96,7 @@
   },
   {
    "name": "Cathedral roof",
-   "concept": "A flat walk between steep lead roofs and great stone arches, with winged stone beasts along its edge.",
+   "concept": "A broad flat roof between two towers, with the cut-off heads of all the stone saints stacked up in heaps like cannonballs.",
    "ground": "Flat grey lead",
    "cover": "outdoors",
    "holds": [
@@ -247,7 +247,7 @@
     "material"
    ],
    "rooms": [
-    "Plundered treasure room",
+    "Horn casting room",
     "Row of headless saints"
    ],
    "after": "The wooden frame is empty, with a few bent strips of lead in it."
@@ -297,7 +297,7 @@
     "valuable item"
    ],
    "rooms": [
-    "Plundered treasure room",
+    "Horn casting room",
     "Barred side chapels"
    ],
    "after": "The wooden stand is bare."
@@ -353,18 +353,18 @@
    "after": "She has a new, kind face, and her stone sword shines."
   },
   {
-   "name": "Evil eye",
-   "concept": "A giant red eye in an iron claw on a stand, glowing hotter and hotter as it stares.",
+   "name": "Burning glass eye",
+   "concept": "A round church window in an iron stand, its red glass made into a giant eye that throws a burning red ray.",
    "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots it right in the middle",
+     "shoots an arrow right through the middle of it",
      "Attack"
     ],
     [
      "Magic",
-     "throws its own glare back at it",
+     "throws its own ray back at it",
      "Attack"
     ]
    ],
@@ -375,22 +375,22 @@
     "Bell loft",
     "Cathedral roof"
    ],
-   "after": "The eye is grey and dark, with a big crack across it.",
+   "after": "The glass eye is dark, with a big round hole in its middle.",
    "classic": "evil eye"
   },
   {
-   "name": "Sleeping incense",
-   "concept": "A big golden incense burner on three feet, pink smoke pouring out of it over two sleeping pigeons.",
+   "name": "Saint with sleepy smoke",
+   "concept": "A headless stone saint holding out a golden bowl of glowing incense, thick pink smoke pouring over its edge that makes everybody yawn.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "throws salt on the embers and shuts the lid, as with burning fat",
+     "throws salt on the embers and covers the bowl, as with burning fat",
      "Work"
     ],
     [
      "Survival",
-     "ties on a wet cloth and shuts the lid",
+     "ties a wet cloth over the nose and covers the bowl",
      "Work"
     ]
    ],
@@ -401,7 +401,7 @@
     "Carved choir",
     "Great nave"
    ],
-   "after": "The lid is shut, the smoke is gone, and the two pigeons are awake.",
+   "after": "The saint holds out a covered bowl, and the smoke is gone.",
    "classic": "sleeping incense"
   },
   {

@@ -91,15 +91,15 @@ curios:
   rooms: [Burned clearing, Under the nests]
   after: He stands at the foot of the trunk with a proud smile, his chest out and his hands on his hips.
   classic: person up a tree
-- name: Dragons' jailer
-  concept: A dragonkin man with green scales sitting on a tree stump, oiling heavy iron shackles for the dragons' next prisoner.
+- name: Dragon's claw polisher
+  concept: A dragonkin man with green scales in a servant's apron, sitting on a tree stump and filing a huge shed dragon claw smooth.
   kind: person
   skills:
-  - [Roguery, creeps up and snaps the shackles shut around his wrists, Walk]
-  - [Intimidation, roars at him until he puts them on himself, Angry]
+  - [Roguery, creeps up and snaps the shackles shut before he looks up, Walk]
+  - [Smithing, shackles him with two quick hammer blows while he files, Work]
   holds: [captive]
   rooms: [Kobold huts, Hollow tree hall]
-  after: He sits on the stump with a sour face, his wrists and ankles locked in his own iron shackles.
+  after: He sits on the stump with a sour face, shackled hand and foot, with white filing dust all over his nose.
   classic: shackled hand and foot
 - name: Shed dragon skin
   concept: The shed skin of a dragon, hanging over a broken tree trunk, with shining green scales.
@@ -129,15 +129,15 @@ curios:
   holds: [valuable item]
   rooms: [Branch road, Fern hollow]
   after: It sits on the stump and hugs a giant nut, and the diamond is gone.
-- name: Healing berry bush
-  concept: A round bush as high as a person, heavy with fat blue berries that shine softly.
+- name: Eggshell of berry punch
+  concept: Half of an old dragon's eggshell, as big as a bathtub, full of dark red berry punch, with a wooden ladle in it.
   kind: thing
   skills:
-  - [Nature, picks the ripe healing berries and shares them out, "Work, then all Rest"]
-  - [Cooking, "boils the berries into a hot, sweet juice for everyone", "Work, then all Rest"]
+  - [Nature, "stirs in healing leaves and fills everyone's cup", "Work, then all Rest"]
+  - [Cooking, "sweetens it with honey and fills everyone's cup", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Giant root arch, Fern hollow]
-  after: The bush has only its green leaves left, without a single berry.
+  after: The eggshell is empty, with a dark red ring around its inside.
 - name: Tub of fireproof clay
   concept: A wooden tub of wet grey clay with a brush in it, and beside it a shield, burned black except where clay covers it.
   kind: thing

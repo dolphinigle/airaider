@@ -178,19 +178,19 @@
    "classic": "war horn"
   },
   {
-   "name": "Woman under a log",
-   "concept": "A strong orc woman holding up one end of a heavy log on her shoulders, forgotten there by the builders.",
+   "name": "Banned log thrower",
+   "concept": "A strong orc woman, sitting sulkily on a long throwing log, for her last throw went through the chief's roof.",
    "kind": "person",
    "skills": [
     [
-     "Crafting",
-     "sets a thick post under the log",
+     "Athletics",
+     "throws the log against her, and loses gladly",
      "Work"
     ],
     [
-     "Athletics",
-     "lifts the log off her and onto a thick post",
-     "Work"
+     "Leadership",
+     "tells her that enemies have roofs too",
+     "Talk"
     ]
    ],
    "holds": [
@@ -200,7 +200,7 @@
     "Bear totem gate",
     "Lane between the walls"
    ],
-   "after": "The end of the log rests on a thick post, and she stands beside it, laughing and stretching her arms."
+   "after": "She stands there laughing with the long log on her shoulder and one fist raised."
   },
   {
    "name": "Spy with a yoke",
@@ -214,7 +214,7 @@
     ],
     [
      "Negotiation",
-     "offers to buy her drawings, and seizes her when she holds out her hand",
+     "promises that nobody will feed her to the chief's boars if she gives herself up",
      "Talk"
     ]
    ],
