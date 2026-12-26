@@ -357,18 +357,18 @@
    "after": "She sits up very straight with her stick raised, ready to scold the whole family, and the huge knight hides behind her chair."
   },
   {
-   "name": "Haunted stove",
-   "concept": "A black iron stove, blue ghost fire roaring out of all its little doors right across the path.",
+   "name": "Galloping dining chairs",
+   "concept": "Six old dining chairs, galloping to and fro right across the path like wild horses and ramming everybody with their hard legs.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "shuts its flaps in the right order, as every cook can, and the fire dies",
+     "Survival",
+     "catches one after another with a lasso and ties them together",
      "Work"
     ],
     [
-     "Smithing",
-     "hammers its bent doors shut, so that the fire gets no air",
+     "Athletics",
+     "holds one after another until it stops kicking, and ties them together",
      "Work"
     ]
    ],
@@ -379,11 +379,11 @@
     "Cold manor kitchen",
     "Old music room"
    ],
-   "after": "The stove is cold and dark, with all its little doors shut."
+   "after": "The six chairs stand quite still in a row, tied together with rope."
   },
   {
    "name": "Spirit board",
-   "concept": "A small round table painted with a ring of letters, a glass sliding over them by itself and calling the ghosts.",
+   "concept": "A small round table with painted letters, a glass sliding over them by itself, two angry ghosts already rising out of the table top.",
    "kind": "thing",
    "skills": [
     [
@@ -405,7 +405,7 @@
     "Rotten summerhouse",
     "Cold manor kitchen"
    ],
-   "after": "The glass lies on its side in the middle of the table and does not move.",
+   "after": "The glass lies on its side in the middle of the table and does not move, and the ghosts are gone.",
    "classic": "spirit board"
   },
   {
@@ -435,19 +435,19 @@
    "classic": "haunted painting"
   },
   {
-   "name": "Wall of giant nettles",
-   "concept": "A wall of giant stinging nettles, twice as high as a person, growing right across the way.",
-   "kind": "thing",
+   "name": "Ghost butler at the gate",
+   "concept": "A stiff see-through butler before a closed iron garden gate that fills the whole way, holding out a silver tray for a visiting card.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "knows how to grip them so that they do not sting, and pulls them out",
-     "Work"
+     "Intimidation",
+     "roars that the masters of the house will hear about this, and he opens at once",
+     "Angry"
     ],
     [
-     "Melee",
-     "mows them down with wide strokes",
-     "Attack"
+     "Leadership",
+     "announces the squad so grandly that he does not dare to ask for a card",
+     "Talk"
     ]
    ],
    "holds": [
@@ -458,7 +458,7 @@
     "Wild garden",
     "Family graveyard"
    ],
-   "after": "A path is open in the middle, with cut nettles in heaps and tall ones still standing on both sides."
+   "after": "The gate stands wide open, and he bows beside it with his silver tray under his arm."
   }
  ]
 }

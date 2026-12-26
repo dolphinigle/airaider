@@ -355,18 +355,18 @@
    "after": "The beast lies flat on its belly with both paws over its eyes, and white mice sit all over its armour."
   },
   {
-   "name": "Cage of razor bats",
-   "concept": "An iron cage with its door torn open, big grey bats with wings like razors streaming out of it right across the way.",
-   "kind": "thing",
+   "name": "Itchy war beast",
+   "concept": "A shaggy war beast as big as a cart, rolling on its itching back on the path, its hooves kicking everybody who goes by.",
+   "kind": "animal",
    "skills": [
     [
      "Magic",
-     "makes it as bright as noon until they fall asleep, and chains the door",
+     "puts it to sleep with a spell",
      "Attack"
     ],
     [
      "Cooking",
-     "feeds them sweet fruit until they fall asleep, and chains the door",
+     "rubs its back with warm goose fat until it falls asleep",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Dung cave",
     "Pit ledge"
    ],
-   "after": "The bats hang asleep in rows in the cage, and its door is closed with a thick chain."
+   "after": "The war beast sleeps on its side with a blissful face, its hooves quite still."
   },
   {
    "name": "Keeper at the gate lever",

@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Tied-down dining room, Cargo hatch room]
   after: The trolley stands still, its knives and its wheels tied fast with rope.
-- name: Seasick guard
-  concept: A big orc guard with a green face, sitting bent over a bucket and blowing into a big horn to call for help.
+- name: Golem with an iron fist
+  concept: "An orc guard bolting an iron fist as big as a barrel onto a stone golem's arm, its thick fingers already closing."
   kind: person
   skills:
-  - [Doctor, presses the right spot on his wrist until he feels better, Work]
-  - [Alchemy, mixes him a powder for his stomach, Work]
+  - [Smithing, "pulls the bolts out again with big pliers", Work]
+  - [Alchemy, "drips acid on the bolts until they break", Work]
   holds: ["danger: next fight harder"]
   rooms: [Between the stone legs, Throwing arm deck]
-  after: He leans on the upside-down bucket with rosy cheeks, breathing deeply and smiling, and the horn lies on the ground.
+  after: "The iron fist lies on the ground, the golem looks at its bare arm, and the orc guard scratches his head."
 - name: Kicking stone leg
   concept: A stone leg in an iron frame, twice as high as a person, kicking right across the way again and again.
   kind: thing

@@ -328,18 +328,18 @@
    "after": "Only the saws are left on the table."
   },
   {
-   "name": "Field forge",
-   "concept": "A small forge on wheels with glowing coals, an anvil, and a grindstone where a sword shines white and razor-sharp, sparks flying from its edge.",
+   "name": "Holy sword on anvil",
+   "concept": "A field forge and an anvil with a half-finished sword on it, white holy light streaming from its blade, two demons cowering before it.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "sharpens everyone's weapons",
+     "strikes the last blow, and the finished sword blazes up",
      "Work"
     ],
     [
      "Crafting",
-     "grinds all blades sharp and tightens every handle",
+     "fits the missing handle, and the finished sword blazes up",
      "Work"
     ]
    ],
@@ -350,23 +350,23 @@
     "War beast stables",
     "Spiked iron wall"
    ],
-   "after": "The coals are grey and cold, the grindstone stands still, and the sword is gone.",
+   "after": "The finished sword stands in the anvil, as bright as the sun, and only two pairs of smoking boots are left of the demons.",
    "classic": "field forge with an anvil"
   },
   {
-   "name": "Crossbow trap",
-   "concept": "An iron rack of twelve crossbows that load and shoot by themselves, a thick hail of bolts flying right across the way.",
-   "kind": "thing",
+   "name": "Clumsy demon recruits",
+   "concept": "Three horned recruits in iron helmets too big for them, turning about on the path and knocking everybody down with their long pikes.",
+   "kind": "person",
    "skills": [
     [
-     "Ranged",
-     "shoots through the cord that pulls all twelve triggers",
-     "Attack"
+     "Leadership",
+     "orders them to lay down their pikes",
+     "Talk"
     ],
     [
-     "Magic",
-     "snaps the cord that pulls all twelve triggers with a spell",
-     "Attack"
+     "Intimidation",
+     "roars \"Attention!\" like their sergeant",
+     "Angry"
     ]
    ],
    "holds": [
@@ -377,7 +377,7 @@
     "Iron battlements",
     "Spiked iron wall"
    ],
-   "after": "All twelve crossbows are empty and still, and their cord hangs down in two pieces."
+   "after": "The three recruits stand stiffly in a row, their long pikes on the ground."
   },
   {
    "name": "Pot of rage stew",

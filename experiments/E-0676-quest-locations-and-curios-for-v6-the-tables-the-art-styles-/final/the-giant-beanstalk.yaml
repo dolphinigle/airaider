@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: ["Giant's doorstep", "Giant's table top"]
   after: The two bells stand there silent, and the little hammer between them is gone.
-- name: Giant mouse
-  concept: A grey mouse as big as a cow on the path, snapping at everyone who passes with its long yellow teeth.
-  kind: animal
+- name: Curling bean tendril
+  concept: "A green bean tendril as thick as an arm, shooting out of the ground and lifting everybody who passes up by the foot."
+  kind: thing
   skills:
-  - [Animal Handling, calms it with a low voice and slow hands, Talk]
-  - [Artistry, meows like a giant cat until it makes itself very small, Work]
+  - [Nature, leads its tip gently to a tall bean pole, Work]
+  - [Crafting, drives in a tall bean pole for it to climb, Work]
   holds: ["danger: one injury"]
   rooms: [Inside a bean pod, Hollow stalk, Leaf stairs]
-  after: It sits there making itself very small, its paws folded and its teeth hidden.
+  after: It has wound itself tightly around a tall bean pole and holds still.
 - name: High garden gate
   concept: A closed wooden garden gate between two posts, twice as high as a person, with its latch at the very top.
   kind: thing

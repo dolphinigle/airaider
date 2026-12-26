@@ -433,19 +433,19 @@
    "after": "It has turned to dull grey stone, curled up on its rock with its jaws still open, and a little steam rises from it."
   },
   {
-   "name": "Hot rockfall",
-   "concept": "A high heap of fallen black rocks with a red glow in its cracks, blocking the way.",
-   "kind": "thing",
+   "name": "Fat lava toad",
+   "concept": "A toad of black lava rock as big as a haystack, red fire glowing in its cracks, sitting between two rocks and filling the gap.",
+   "kind": "animal",
    "skills": [
     [
-     "Mining",
-     "clears a path with pickaxe and shovel",
+     "Animal Handling",
+     "lures it aside with a shovel full of glowing coals",
      "Work"
     ],
     [
-     "Melee",
-     "smashes a path through it with a great hammer",
-     "Attack"
+     "Cooking",
+     "roasts it a heap of red peppers and lures it aside",
+     "Work"
     ]
    ],
    "holds": [
@@ -456,7 +456,7 @@
     "Black glass cliff",
     "Bridge gatehouse"
    ],
-   "after": "A clear path leads through the middle of the heap, and the red glow is gone."
+   "after": "The toad sits beside one of the rocks, chewing with closed eyes, and the way between them is free."
   }
  ]
 }

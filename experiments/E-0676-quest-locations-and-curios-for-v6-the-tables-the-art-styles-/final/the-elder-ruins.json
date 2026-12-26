@@ -329,18 +329,18 @@
    "after": "The candles have burnt down, and the flowers hang their heads."
   },
   {
-   "name": "Horror under a pillar",
-   "concept": "A big horror, all eyes and feelers, squashed flat under a fallen black pillar, dizzy stars around its head, helpless.",
-   "kind": "animal",
+   "name": "Pillar over a horror",
+   "concept": "A tall black pillar, leaning far over and held up only by one small stone, a horror all eyes and feelers asleep right under it.",
+   "kind": "thing",
    "skills": [
     [
      "Mining",
-     "levers a second pillar down on top of the first",
+     "knocks the small stone out with a pickaxe",
      "Work"
     ],
     [
      "Alchemy",
-     "drips a sleeping potion on its feelers and rolls a second pillar onto it",
+     "eats the small stone away with a drop of acid",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Explorers' camp",
     "Hall of leaning pillars"
    ],
-   "after": "It lies still under two black pillars, all its eyes shut and its feelers limp."
+   "after": "The black pillar lies flat on the ground, and only a few limp feelers stick out from under it."
   },
   {
    "name": "Giant cave crickets",

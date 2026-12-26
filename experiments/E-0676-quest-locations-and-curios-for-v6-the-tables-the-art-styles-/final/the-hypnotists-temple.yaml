@@ -156,24 +156,24 @@ curios:
   rooms: [Spiral corridor, Little pendulum hall]
   after: The pendulum is tied to one post of its frame with thick rope and hangs still.
   classic: swinging blade
-- name: Spellbound ram
-  concept: A big white ram with purple spirals in its eyes, standing on the path and ramming its huge curled horns at everyone who passes.
-  kind: animal
-  skills:
-  - [Animal Handling, shades its eyes with a hand until the spirals fade, Work]
-  - [Intimidation, roars so loudly that it wakes from the spell, Angry]
-  holds: ["danger: one injury"]
-  rooms: [Spiral hill path, Spiral hedge garden]
-  after: "It stands there with a raised head and clear brown eyes, chewing a bunch of grass."
-- name: Keeper of the hourglass
-  concept: "A blank-eyed wolfkin man kneeling before a tall hourglass that has almost run out, a gong and its stick ready in his hands."
+- name: Man who plays windmill
+  concept: "A big man with purple spirals in his eyes, whirling both arms like a windmill and hitting everybody who passes."
   kind: person
   skills:
-  - [Roguery, "quietly lays the hourglass on its side, and he goes on waiting", Work]
-  - [Leadership, "says like the next guard that his watch is over, and he lays the hourglass down", Talk]
+  - [Intimidation, roars so loudly that he wakes up, Angry]
+  - [Doctor, wakes him with smelling salts, Work]
+  holds: ["danger: one injury"]
+  rooms: [Spiral hill path, Spiral hedge garden]
+  after: "He stands still and looks at his own two hands in surprise, his eyes clear and brown."
+- name: Man at a spiral wheel
+  concept: "A blank-eyed wolfkin man cranking a big spiral wheel, its purple light falling on a guard whose muscles are already bursting out of his sleeves."
+  kind: person
+  skills:
+  - [Roguery, "quietly pulls the crank out of the wheel", Work]
+  - [Leadership, "says like the next guard that his shift is over, and he takes the crank off", Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Guards' coffee room", Wavy room]
-  after: "The hourglass lies on its side, and he kneels before it and waits, the gong in his lap."
+  after: "The wheel stands still and dark without its crank, and the guard looks down at his thin arms in torn sleeves."
 - name: Round spiral door
   concept: "A round stone door carved with a spiral, as high as two people, standing shut in a heavy stone frame."
   kind: thing

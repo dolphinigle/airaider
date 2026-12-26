@@ -379,7 +379,7 @@
   },
   {
    "name": "Saint with sleepy smoke",
-   "concept": "A headless stone saint holding out a golden bowl of incense, thick pink smoke pouring right across the way, three cats fast asleep in it.",
+   "concept": "A headless stone saint holding out a bowl of incense, thick pink smoke pouring right across the way, two treasure hunters fast asleep in it.",
    "kind": "thing",
    "skills": [
     [
@@ -400,22 +400,22 @@
     "Carved choir",
     "Great nave"
    ],
-   "after": "The saint holds out a covered bowl, the smoke is gone, and the three cats sit there wide awake.",
+   "after": "The saint holds out a covered bowl, the smoke is gone, and the two treasure hunters sit there and rub their eyes.",
    "classic": "sleeping incense"
   },
   {
-   "name": "Claw in a confession box",
-   "concept": "A wooden confession box, a long red demon's arm shooting out from behind its curtain and clawing at everybody who goes by.",
+   "name": "Kicking church bench",
+   "concept": "A long carved church bench, bucking like a wild horse and kicking its wooden feet at everybody who passes.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "drives the demon out with holy light",
+     "drives the demon out of it with holy light",
      "Attack"
     ],
     [
      "Melee",
-     "hits the claw so hard that the demon runs away",
+     "knocks the demon out of it with one hard blow",
      "Attack"
     ]
    ],
@@ -426,7 +426,7 @@
     "Barred side chapels",
     "Great nave"
    ],
-   "after": "The curtain is open, and the box is empty."
+   "after": "The bench stands quite still on its four carved feet."
   },
   {
    "name": "Fallen chandelier",

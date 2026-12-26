@@ -404,19 +404,19 @@
    "after": "She hides an embarrassed smile behind her hand, and the arrows beside her are plain wood again."
   },
   {
-   "name": "White palace wolf",
-   "concept": "A white wolf with a silver collar, leaping up from a big moss cushion and snapping its teeth at whoever walks by.",
-   "kind": "animal",
+   "name": "Bow bush",
+   "concept": "A bush grown out of living bows, shooting one long thorn after another at everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "turns away and yawns, until it feels safe and lies down too",
+     "Nature",
+     "wets its strings with a little rain until they go slack",
      "Work"
     ],
     [
-     "Intimidation",
-     "growls back even deeper until it gives in",
-     "Angry"
+     "Tailoring",
+     "snips through its strings with big scissors",
+     "Work"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Living palace gate",
     "Leaf dress room"
    ],
-   "after": "It lies on the moss cushion with its head on its paws."
+   "after": "All its bowstrings hang down loose."
   },
   {
    "name": "Harp between two trees",

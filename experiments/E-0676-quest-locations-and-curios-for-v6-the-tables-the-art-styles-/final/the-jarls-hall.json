@@ -331,19 +331,19 @@
    "classic": "feast table"
   },
   {
-   "name": "Three snoring axemen",
-   "concept": "Three of the Jarl's axemen snoring in a row against a big barrel, mugs in their hands and their long beards on their bellies.",
+   "name": "Valkyrie with bright spear",
+   "concept": "A valkyrie with white wings and a silver helmet, golden light streaming from her raised spear onto a shield, which shines like the sun.",
    "kind": "person",
    "skills": [
     [
-     "Tailoring",
-     "creeps up and braids their three beards together into one thick knot",
-     "Walk"
+     "Alchemy",
+     "mixes her the old mead of heroes, and she blesses everyone's shields",
+     "Work"
     ],
     [
-     "Alchemy",
-     "sticks their three beards together with warm pine tar",
-     "Work"
+     "Lore",
+     "greets her by the names of the old heroes, and she blesses everyone's shields",
+     "Talk"
     ]
    ],
    "holds": [
@@ -353,7 +353,7 @@
     "Log wall gate",
     "Shieldmaidens' quarters"
    ],
-   "after": "All three snore on, their beards tied together in one thick knot."
+   "after": "She smiles with folded wings, a mead horn in her hand, and the light has gone from her spear."
   },
   {
    "name": "Feast brawl",
@@ -381,18 +381,18 @@
    "after": "All four sit in a row on the bench, arm in arm, with black eyes and happy faces."
   },
   {
-   "name": "Goat on a grass roof",
-   "concept": "A white goat standing on the grass roof of a little turf hut, bleating so loudly that every guard will hear it.",
-   "kind": "animal",
+   "name": "Raider in a bear skin",
+   "concept": "A wild raider pulling a bear skin over his head, both his arms already turned into huge bear paws with long claws.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "scratches it between the horns until it lies down",
+     "Tailoring",
+     "rips the seam open from top to bottom, and the skin falls off him",
      "Work"
     ],
     [
-     "Nature",
-     "gives it a bunch of the sweetest herbs from the hillside",
+     "Survival",
+     "shakes a bag of fleas into the fur, and he tears it off himself",
      "Work"
     ]
    ],
@@ -403,7 +403,7 @@
     "Log wall gate",
     "Meeting ring"
    ],
-   "after": "It lies on the roof with closed eyes, chewing quietly."
+   "after": "The bear skin lies on the ground, and he stands beside it in his long underwear and scratches himself."
   },
   {
    "name": "Arm-wrestling champion",

@@ -381,19 +381,19 @@
    "after": "Every hole is closed with a lump of clay, and there is no more steam."
   },
   {
-   "name": "Shouting carpet seller",
-   "concept": "A catfolk man in a gold waistcoat, shouting for the guards through a big brass speaking horn and pointing at the squad.",
+   "name": "Guards in a carpet",
+   "concept": "A catfolk man in a gold waistcoat unrolling a big carpet, out of which two guards with drawn sabres are already tumbling.",
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "tells him that the king wants to buy a rug in secret",
-     "Talk"
+     "Athletics",
+     "rolls the carpet up again in one go, guards and all, and ties it",
+     "Work"
     ],
     [
-     "Cooking",
-     "gives him a toffee so sticky that he cannot open his mouth",
-     "Work"
+     "Negotiation",
+     "buys the carpet just as it was, rolled up and tied",
+     "Talk"
     ]
    ],
    "holds": [
@@ -403,7 +403,7 @@
     "Broken water bridge",
     "Fallen bath gate"
    ],
-   "after": "He stands there with his mouth closed and a blissful smile, the brass horn on the ground at his feet."
+   "after": "The carpet is rolled up tight and tied with rope, four boots stick out at its end, and the seller bows beside it."
   },
   {
    "name": "Attacking carpet",

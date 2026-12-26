@@ -175,12 +175,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Courtyard of gutters, Town laundry]
   after: The lid sits flat and tight on its stone drain, held by four iron spikes.
-- name: Stubborn donkey cart
-  concept: A grey donkey with a wide cart right across the way, refusing to put one hoof into the slime.
-  kind: animal
+- name: Giant slime bubble
+  concept: "A huge green bubble of slime, twice as high as a person, blown up tight between two street lamps and closing the whole way."
+  kind: thing
   skills:
-  - [Crafting, makes it four small boots out of old leather, Work]
-  - [Animal Handling, calms it and pulls four old boots over its hooves, Work]
+  - [Crafting, "ties a nail to a long pole and pricks it", Work]
+  - [Ranged, "shoots it, and it bursts", Attack]
   holds: ["danger: the quest ends"]
   rooms: [Slimy high street, Lower town gate, Umbrella lane]
-  after: The donkey stands proudly in four small boots, its cart pulled to one side, and the way is free.
+  after: "The two street lamps stand alone with green drops running down them, and the way between them is free."

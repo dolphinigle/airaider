@@ -331,18 +331,18 @@
    "after": "Only short green stalks are left in the garden bed."
   },
   {
-   "name": "Cart of holy salt",
-   "concept": "A handcart with three open sacks of white holy salt, a golden sun on each sack.",
+   "name": "Holy salt cart",
+   "concept": "A handcart full of holy salt with a crank at its side, throwing a white shower over two zombies, who crumble like dry biscuits.",
    "kind": "thing",
    "skills": [
     [
      "Spirit",
-     "says a blessing and rubs the salt on everyone's weapons",
+     "blesses the salt and turns the crank until the last grain has flown",
      "Work"
     ],
     [
      "Ranged",
-     "fills little bags for everyone to throw at the zombies",
+     "aims the shower well and turns the crank until the last grain has flown",
      "Work"
     ]
    ],
@@ -353,7 +353,7 @@
     "Long open pit",
     "Lime burners' ovens"
    ],
-   "after": "The three sacks lie flat and empty on the cart.",
+   "after": "The cart is empty, and before it only two old hats lie on a white heap.",
    "classic": "sack of holy salt"
   },
   {
@@ -383,7 +383,7 @@
   },
   {
    "name": "Zombie with plague cart",
-   "concept": "A zombie in a black hood with a loaded plague cart, ringing a handbell to call all the dead.",
+   "concept": "A zombie in a black hood ringing a handbell beside his plague cart, on which two dead men are already sitting up.",
    "kind": "person",
    "skills": [
     [
@@ -404,12 +404,12 @@
     "Row of yellow flags",
     "White lime hills"
    ],
-   "after": "He sits on the edge of the cart with his feet up, the silent bell beside him.",
+   "after": "He sits on the edge of the cart with his feet up, the silent bell beside him, and the two dead men lie still.",
    "classic": "plague cart"
   },
   {
    "name": "Zombie pit digger",
-   "concept": "A big zombie on a heap of earth, swinging his pickaxe right across the way at everyone who passes.",
+   "concept": "A big zombie in a mound of earth up to his hips, slinging heavy stones at everybody who passes with his shovel.",
    "kind": "person",
    "skills": [
     [
@@ -431,22 +431,22 @@
     "Bone pit",
     "Ghouls' tunnel"
    ],
-   "after": "He sits on the heap of earth with a lunch tin on his knees, the pickaxe put aside."
+   "after": "He sits on the heap of earth with a lunch tin on his knees, the shovel put aside."
   },
   {
-   "name": "Tangled carts",
-   "concept": "Four plague carts piled up right across the way, their wheels and shafts stuck in each other.",
+   "name": "Fence of zombie arms",
+   "concept": "Dozens of long grey zombie arms growing out of the ground, higher than a person, their hands clasped tightly into one fence across the way.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "smashes the wheels, and the pile falls apart",
-     "Attack"
+     "Roguery",
+     "tickles their palms with a feather until they all let go",
+     "Work"
     ],
     [
-     "Magic",
-     "lifts the carts out of each other with a spell",
-     "Attack"
+     "Cooking",
+     "rubs the hands with butter until they slip apart",
+     "Work"
     ]
    ],
    "holds": [
@@ -457,7 +457,7 @@
     "Black pyres",
     "Bone pit"
    ],
-   "after": "The carts lie in two heaps, with a wide free path between them."
+   "after": "The grey arms hang down limply to both sides, and there is a wide way between them."
   }
  ]
 }

@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Hop loft, Low tavern]
   after: The bottles stand still in the crate, each with a cork held down by wire.
-- name: Freezing night watchman
-  concept: A thin watchman, shivering from head to foot in the snow, a lantern in one hand and the alarm horn already at his blue lips.
+- name: Old woman knitting iron shirts
+  concept: "A thin old woman in the snow, knitting thick shirts out of steel wire for two bare-chested raiders, who are already pulling theirs on."
   kind: person
   skills:
-  - [Tailoring, knits him a thick scarf in no time, Work]
-  - [Leadership, gives him a scarf and the rest of the night off, Talk]
+  - [Tailoring, "finds the loose end and pulls until every shirt has come undone", Work]
+  - [Magic, "makes all the stitches jump off the needles with a spell", Attack]
   holds: ["danger: next fight harder"]
   rooms: [Barrel yard, Street of barrels]
-  after: He stands there happily in a thick woollen scarf, and the horn hangs forgotten on his back.
+  after: "The shirts are one big tangle of steel wire, and the two raiders stand there bare-chested and shivering."
 - name: Tipsy axe thrower
   concept: A drunk, laughing shieldmaiden, a mug in one hand, hurling axe after axe right across the path at a wooden target.
   kind: person

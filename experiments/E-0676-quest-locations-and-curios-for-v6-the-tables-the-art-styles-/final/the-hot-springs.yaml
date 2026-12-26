@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Great sauna, Bathhouse]
   after: The stove is black and quiet, with its door shut and no steam.
-- name: Angry bath keeper
-  concept: A stern woman with a big bunch of keys, pointing at everybody's muddy boots and shouting for the guards with all her might.
+- name: Bath keeper with axes
+  concept: "A stern woman with a bunch of keys, handing their axes back to two huge dripping raiders in towels, who glare at the squad."
   kind: person
   skills:
-  - [Leadership, orders everyone to take their boots off at once, Talk]
-  - [Negotiation, pays the full price for everyone and a good tip, Talk]
+  - [Leadership, "reminds her that nobody may carry an axe in a bathhouse", Talk]
+  - [Negotiation, "pays her well to keep the axes locked up until evening", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Axe cloakroom, Bathhouse]
-  after: She smiles kindly and holds out a stack of clean towels.
+  after: "She stands there with both axes under her arm, and the two raiders sit on the ground in their towels and sulk."
 - name: Bather with birch twigs
   concept: A steaming, red-faced man in a towel in the middle of the path, whipping everybody who passes with a thick bundle of birch twigs.
   kind: person

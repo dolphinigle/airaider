@@ -329,18 +329,18 @@
    "after": "The tent has sunk in, the lantern has gone out, and the sleeping bags lie rumpled in front of it."
   },
   {
-   "name": "Iron guard in a snare",
-   "concept": "An iron guard with angry red eyes, hanging head down by one foot from a chain on a wooden tripod, swinging its axe in vain.",
+   "name": "Guards' power crystal",
+   "concept": "A big blue crystal in an iron stand, lightning running from it through two thick cables into the chests of two iron guards.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "reads the word of power on its back, and its eyes go out",
+     "reads out the word on the stand that puts the crystal out",
      "Work"
     ],
     [
      "Crafting",
-     "opens the flap in its back and takes out the spring",
+     "wedges the cables together, and the crystal bursts",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Dripping pipe hall",
     "Iron bridge shaft"
    ],
-   "after": "The iron guard hangs still from its chain with dangling arms and dark eyes, its axe on the ground."
+   "after": "The crystal is black and cracked, and the two iron guards beside it have sunk down with dark eyes."
   },
   {
    "name": "Giant snowball",

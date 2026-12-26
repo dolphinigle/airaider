@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Oak tree square, "Lost travellers' camp"]
   after: The stove is cold, with only an empty plate and a clean pan on it.
-- name: Golem without his horns
-  concept: A stone golem guard with a bull's head, sitting dizzily before a cracked wall that he has charged, both his horns broken off.
+- name: Red cloth and golem
+  concept: A red bullfighter's cloth on a stone pillar, a bull-headed golem ramming its cracked head against it again and again.
   kind: thing
   skills:
-  - [Melee, knocks him out with one more blow on the head, Attack]
-  - [Ranged, knocks him out with a heavy stone from a sling, Attack]
+  - [Melee, waves the cloth in front of the pillar and jumps aside at the last moment, Work]
+  - [Ranged, makes the cloth flutter with one shot after the other, Attack]
   holds: [next fight easier]
   rooms: [Horned maze gate, Wall of bull dancers]
-  after: He lies flat on his back before the cracked wall, and his eyes have gone dark.
+  after: The red cloth hangs quietly on the pillar, and at its foot lies a heap of rubble with two horns.
 - name: Rolling spike drum
   concept: A stone drum full of iron spikes, rolling back and forth between two low stone rails right across the way.
   kind: thing

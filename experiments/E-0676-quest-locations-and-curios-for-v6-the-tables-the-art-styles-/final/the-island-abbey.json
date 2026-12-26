@@ -408,18 +408,18 @@
    "after": "The halos hang there as grey as old plates, and the swords and shields under them are dull and rusty."
   },
   {
-   "name": "Lobster in a font",
-   "concept": "A blue lobster as big as a horse in a marble baptism font, its long claws snapping shut right across the path.",
-   "kind": "animal",
+   "name": "Monk with candle snuffer",
+   "concept": "A sleepy monk with half-closed eyes, clapping a heavy brass candle snuffer on a long pole over the head of everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "strokes its head until it holds still, and slips a woollen mitten over each claw",
+     "Doctor",
+     "wakes him with smelling salts",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews two mittens out of a monk's blanket and pulls them over its claws",
+     "Alchemy",
+     "mixes him a strong waking drink",
      "Work"
     ]
    ],
@@ -430,7 +430,7 @@
     "Crypt of thick pillars",
     "Starry chapel"
    ],
-   "after": "It sits in the font with a thick woollen mitten on each claw, blowing cross little bubbles."
+   "after": "He is wide awake, and his snuffer sits on a tall candle beside him."
   },
   {
    "name": "Boat stuck in a gate",

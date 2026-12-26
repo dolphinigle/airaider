@@ -92,7 +92,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r1",
+   "words": "A bright open shed where clay golems are painted. Its back wall of rough boards is splashed all over with blue, green, red and yellow. Big wooden tubs of shining glaze stand along it, with long brushes, ladders and shelves of painted clay hands and heads, and between the posts one looks out on red clay hills.",
+   "light": "bright daylight falling in from the open side, warm shade under the roof"
   },
   {
    "name": "Great wheel crane",
@@ -406,18 +409,18 @@
    "after": "He sits beside the fallen ladder and rubs his bent head, the stamp in pieces and the clay warrior's eyes dark."
   },
   {
-   "name": "Clay guard dog",
-   "concept": "A big guard dog of soft wet clay with glowing eyes, biting with a mouth full of long clay teeth at everybody who passes.",
-   "kind": "animal",
+   "name": "Clay man without head",
+   "concept": "A big clay man without a head, running in circles on the path and knocking over everybody who passes.",
+   "kind": "person",
    "skills": [
     [
      "Artistry",
-     "quickly models it a friendly face without teeth",
+     "models him a head with two good eyes",
      "Work"
     ],
     [
-     "Animal Handling",
-     "makes it sit and open its mouth, then presses its soft teeth flat",
+     "Crafting",
+     "puts a spare clay head on his neck",
      "Work"
     ]
    ],
@@ -428,7 +431,7 @@
     "Field of clay men",
     "Clay diggers' huts"
    ],
-   "after": "It sits there and smiles, without a single tooth."
+   "after": "He stands still with a new clay head on his neck and looks around, very pleased."
   },
   {
    "name": "Giant clay head",

@@ -329,18 +329,18 @@
    "classic": "travelling doctor's wagon"
   },
   {
-   "name": "Ghost guard in a coffin",
-   "concept": "A huge ghost guard in armour, fast asleep in an open coffin, his halberd leaning on it and the lid beside it.",
-   "kind": "person",
+   "name": "Plague doctor's coat",
+   "concept": "A plague doctor's long black coat and beaked mask on a stand, two armed ghost guards shrinking back from it in terror.",
+   "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "lays the lid on the coffin and nails it down",
+     "works its arms with two wires, until the ghosts run away screaming",
      "Work"
     ],
     [
-     "Smithing",
-     "lays the lid on the coffin and closes it with iron bands",
+     "Tailoring",
+     "slips under the coat and chases the ghosts until they run away screaming",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Bird mask room",
     "Dead market square"
    ],
-   "after": "The coffin is nailed shut with thick iron bands around it, and a loud snoring makes its lid tremble."
+   "after": "The coat and the mask stand there alone, and two halberds and two helmets lie before them."
   },
   {
    "name": "Plague cart",
@@ -407,18 +407,18 @@
    "after": "There is a big red flower on the door, no ghost comes out of it, and he leans on his brush and nods."
   },
   {
-   "name": "Giant plague rat",
-   "concept": "A grey rat as big as a dog, leaping down from a heap of flour sacks at everybody who passes, its long yellow teeth first.",
-   "kind": "animal",
+   "name": "Ghost rat catcher",
+   "concept": "A see-through rat catcher, clapping his big iron-rimmed net over the head of everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "lures it with cheese and lowers a basket over it while it eats",
-     "Work"
+     "Survival",
+     "shows him the track of a real ghost rat",
+     "Talk"
     ],
     [
-     "Athletics",
-     "jumps up and claps a basket over it",
+     "Nature",
+     "calls a ghost rat out of its hole for him",
      "Work"
     ]
    ],
@@ -430,7 +430,7 @@
     "Green canal",
     "Deep back courtyard"
    ],
-   "after": "It sits caught under a big iron basket on top of the sacks and looks out crossly."
+   "after": "He kneels there beaming, a fat ghost rat wriggling in his net."
   },
   {
    "name": "Red cross fence",

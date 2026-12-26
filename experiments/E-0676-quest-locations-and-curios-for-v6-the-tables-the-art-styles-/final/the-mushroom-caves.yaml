@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Druids' moss beds", Mushroom drying cave]
   after: The three mushrooms are pressed flat in the middle, and the blanket lies crumpled over them.
-- name: Pot of mushroom strength
-  concept: Three mushroom warriors drinking from a cauldron of glowing red brew, two of them already swollen with enormous muscles.
-  kind: thing
+- name: Snails on a mushroom warrior
+  concept: Two giant snails, peacefully eating a mushroom warrior, who beats at them in vain with bare fists, half of his cap already gone.
+  kind: animal
   skills:
-  - [Smithing, "knocks out the pins that hold it, and it tips over", Work]
-  - [Melee, tips it over with one hard kick, Attack]
+  - [Cooking, "sprinkles herbs over the warrior, and the snails eat him up to the last bite", Work]
+  - [Melee, "knocks him flat with a shield, and the snails eat him up to the last bite", Attack]
   holds: [next fight easier]
   rooms: [Mushroom drying cave, Spore mist tunnel, "Druids' moss beds"]
-  after: The cauldron lies on its side, empty, and three tiny mushrooms sit sadly in front of it.
+  after: The two snails sleep side by side with fat bellies, and only a club and a few crumbs of mushroom lie there.
 - name: Popping poison mushrooms
   concept: A rotten log covered with red mushrooms, popping one after another and shooting burning green powder right across the path.
   kind: thing

@@ -331,17 +331,17 @@
   },
   {
    "name": "Pirates' cannon",
-   "concept": "A big bronze cannon on a wooden carriage with wheels, its mouth turned to the left, a heap of cannonballs beside it.",
+   "concept": "A big bronze cannon on wheels, turned on the pirates' own red guard balloon, which is tied down right before its mouth.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "pushes it all the way around and fires at the pirates",
+     "pushes it round the last little bit and fires",
      "Work"
     ],
     [
      "Mining",
-     "levers its wheels around with an iron bar and fires at the pirates",
+     "levers its wheels round the last little bit with an iron bar and fires",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Airship deck",
     "Airship gatehouse"
    ],
-   "after": "The cannon points the other way, to the right, with a little smoke at its mouth and no cannonballs left.",
+   "after": "The cannon smokes, and the guard balloon lies before it as a limp red rag with a hole in it.",
    "classic": "cannon to turn round"
   },
   {
@@ -381,19 +381,19 @@
    "after": "The cloud in the cage is small, white and fluffy, without any lightning."
   },
   {
-   "name": "Harbour mistress",
-   "concept": "A stern elf woman in a blue coat on a high wooden chair, lifting a big brass horn to call the guards.",
+   "name": "Balloon full of pirates",
+   "concept": "An elf woman in a blue coat pulling a small balloon down on a rope, two pirates with cutlasses already climbing out of its basket.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "pays the harbour fee and praises the tidy docks",
+     "pays her twice the harbour fee to let go of the rope",
      "Talk"
     ],
     [
      "Roguery",
-     "shows her a forged ship's pass",
-     "Work"
+     "creeps up and cuts the rope",
+     "Walk"
     ]
    ],
    "holds": [
@@ -403,11 +403,11 @@
     "Cloud docks",
     "Cargo cranes"
    ],
-   "after": "She smiles from her high chair and waves everyone on, the brass horn hanging from its arm."
+   "after": "The balloon and its pirates are gone, only a bit of rope lies at her feet, and she waves up at the sky."
   },
   {
    "name": "Gremlin in an engine",
-   "concept": "A skinny old imp with goggles and huge round ears, sitting in an open brass engine and throwing screws in all directions.",
+   "concept": "A skinny old imp with goggles and huge round ears, sitting in an open brass engine and hurling big screws at everybody who passes.",
    "kind": "person",
    "skills": [
     [

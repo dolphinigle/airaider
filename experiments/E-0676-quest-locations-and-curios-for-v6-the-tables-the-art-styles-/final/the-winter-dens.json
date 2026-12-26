@@ -330,19 +330,19 @@
    "classic": "soft bed"
   },
   {
-   "name": "Four snoring warriors",
-   "concept": "Four huge wolfkin warriors snoring side by side under one long blanket, their axes leaning in a row at their feet.",
-   "kind": "person",
+   "name": "Basket of fleas",
+   "concept": "A big basket of fleas, tipped over onto two wolfkin warriors, who scratch themselves like mad, their axes thrown away.",
+   "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "sews the blanket shut around all four of them",
+     "Roguery",
+     "shakes the last fleas out of the basket down their collars",
      "Work"
     ],
     [
-     "Roguery",
-     "pins the blanket shut around all four and takes the axes, without one sound",
-     "Walk"
+     "Tailoring",
+     "shakes the last fleas out of the basket into their fur coats",
+     "Work"
     ]
    ],
    "holds": [
@@ -352,21 +352,21 @@
     "Warm stove cave",
     "Weavers' cave"
    ],
-   "after": "The four snore on, wrapped up to their chins in the blanket like one big sausage, and their axes are gone."
+   "after": "The basket is empty, and the two warriors roll on the ground, scratching with hands and feet."
   },
   {
-   "name": "Smoking clay oven",
-   "concept": "A round clay oven full of cracks, black smoke and red-hot coals shooting out of every one, right across the way.",
+   "name": "Wild loom",
+   "concept": "A wild weaving loom, one half on each side of the path, its iron-tipped shuttles flying to and fro and hitting everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
-     "Crafting",
-     "closes the cracks with fresh clay",
+     "Tailoring",
+     "throws the right lever, as every weaver knows",
      "Work"
     ],
     [
      "Magic",
-     "closes the cracks with a spell",
+     "stops all the shuttles in the air with a spell",
      "Attack"
     ]
    ],
@@ -377,22 +377,22 @@
     "Winter coat cave",
     "Village of round doors"
    ],
-   "after": "The oven has no more cracks, and a small clean fire burns behind its door."
+   "after": "The loom stands still, and all its shuttles lie in a neat row at its foot."
   },
   {
-   "name": "Sleepwalker with pans",
-   "concept": "A wolfkin woman in a long nightshirt, standing with closed eyes and an iron pan in each hand, about to bang them together.",
+   "name": "Woman opening a bear's den",
+   "concept": "A yawning wolfkin woman in a nightshirt pulling the straw out of a snowy den, a huge hungry bear already pushing its head out.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "tells her in a calm voice that it is bedtime, and hands her a pillow",
+     "tells her in a calm voice that it is still the middle of the night",
      "Talk"
     ],
     [
-     "Doctor",
-     "knows not to wake her, and swaps the pans for a pillow",
-     "Work"
+     "Lore",
+     "shows her by the stars that spring is two months away",
+     "Talk"
     ]
    ],
    "holds": [
@@ -402,7 +402,7 @@
     "Warm stove cave",
     "Wall of winters"
    ],
-   "after": "She stands there asleep and smiling, her arms around a big pillow."
+   "after": "The den is stuffed shut with straw again, and she leans against it with closed eyes."
   },
   {
    "name": "Woken warrior",

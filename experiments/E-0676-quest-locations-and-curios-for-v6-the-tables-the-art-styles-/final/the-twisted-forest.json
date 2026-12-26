@@ -355,18 +355,18 @@
    "after": "Only the stump of the monster stands there, and its trunk lies beside it with its eyes shut."
   },
   {
-   "name": "Swollen puffball",
-   "concept": "A round purple mushroom as big as a cart, bursting open and blowing clouds of poisonous yellow dust over the whole path.",
+   "name": "Whirling upside-down tree",
+   "concept": "A dead tree standing on its head and spinning like a top, its long roots whipping everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "calls down a heavy shower, for wet dust cannot fly",
+     "makes resin run out of its bark until it sticks fast",
      "Attack"
     ],
     [
      "Alchemy",
-     "soaks it with a potion that turns the dust into mud",
+     "pours a glue on the ground that holds it fast",
      "Work"
     ]
    ],
@@ -376,9 +376,9 @@
    "rooms": [
     "Giant fern valley",
     "Bog of floating lights",
-    "Upside-down trees"
+    "Twisted log cabin"
    ],
-   "after": "The mushroom has sunk down wet and wrinkled, and no dust comes out of it."
+   "after": "The tree stands still on its head, stuck in a yellow lump, its roots hanging limp."
   },
   {
    "name": "Eye in a stump",

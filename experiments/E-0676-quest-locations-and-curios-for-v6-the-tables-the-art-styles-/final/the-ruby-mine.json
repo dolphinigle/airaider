@@ -382,18 +382,18 @@
    "after": "The tear is closed from top to bottom, and no more dust comes out."
   },
   {
-   "name": "Meerkats on watch",
-   "concept": "Five meerkats standing upright on a big stone, all staring the same way, ready to whistle the alarm.",
+   "name": "Meerkats digging out a guard",
+   "concept": "Three meerkats digging a buried guard out of a heap of red earth, who already glares at the squad and swings his sword.",
    "kind": "animal",
    "skills": [
     [
      "Artistry",
-     "whistles their own all-clear tune, and they lie down",
+     "whistles like an eagle in the sky, and they are gone in a flash",
      "Work"
     ],
     [
      "Nature",
-     "knows their calls and tells them that no eagle is near",
+     "calls to them in their own language that an eagle is coming",
      "Talk"
     ]
    ],
@@ -404,21 +404,21 @@
     "Edge of the ruby pit",
     "Ruby washing troughs"
    ],
-   "after": "The five meerkats lie on the stone in a row, bellies up, dozing in the warmth."
+   "after": "The meerkats are gone, and the guard sticks in the heap up to his neck and grumbles."
   },
   {
-   "name": "Viper in ore bucket",
-   "concept": "A thick yellow viper shooting up out of a tall iron ore bucket and biting right across the path at everyone.",
-   "kind": "animal",
+   "name": "Ruby miner with sieve",
+   "concept": "A dusty ruby miner, shaking a sieve as big as a cartwheel so wildly that it knocks over everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Survival",
-     "pushes it down with a forked stick and puts a lid on",
+     "Mining",
+     "picks the only ruby out of the gravel at one glance",
      "Work"
     ],
     [
-     "Athletics",
-     "claps a lid on the bucket faster than it can bite",
+     "Alchemy",
+     "strews a powder on the gravel that makes rubies glow",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Gem sorting tent",
     "Rope lift shaft"
    ],
-   "after": "A wooden lid lies on the bucket with a heavy stone on top, and nothing can get out."
+   "after": "He holds up one small ruby and beams, the empty sieve beside him."
   },
   {
    "name": "Heap of ore carts",

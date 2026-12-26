@@ -332,18 +332,18 @@
    "after": "Only clean bones lie on the irons, over cold grey ashes."
   },
   {
-   "name": "Jailer stuck in bars",
-   "concept": "An angry inquisitors' knight, his head and one arm stuck fast between the bars of a cell door, his sword and keys out of reach.",
-   "kind": "person",
+   "name": "Cage over two jailers",
+   "concept": "An iron cage hanging on a chain from a wooden beam, right above two inquisitors' knights who sit playing cards.",
+   "kind": "thing",
    "skills": [
     [
      "Mining",
-     "hammers the bars tight around him with a pickaxe",
+     "knocks the pin out of its winch with a pickaxe",
      "Work"
     ],
     [
      "Magic",
-     "bends the bars tight around him with a spell",
+     "snaps the chain with a spell",
      "Attack"
     ]
    ],
@@ -355,7 +355,7 @@
     "Standing cells",
     "Scratched cell"
    ],
-   "after": "The iron bars are bent around him like the hoops of a barrel, and only his cross face looks out."
+   "after": "The cage has come down, and the two knights sulk behind its bars, their cards all over the ground."
   },
   {
    "name": "Slamming cell door",

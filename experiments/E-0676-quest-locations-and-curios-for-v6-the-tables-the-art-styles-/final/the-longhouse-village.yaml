@@ -137,24 +137,24 @@ curios:
   holds: [heals the squad]
   rooms: [Sugar maple grove, "Healer's herb hut"]
   after: Only crumbs and a few golden drops of syrup are left on the stump.
-- name: Warrior in a hammock
-  concept: A big warrior of the tribe snoring in a hammock between two painted posts, his war axe on his belly.
-  kind: person
-  skills:
-  - [Lore, "knows a knot that only gets tighter, and ties the hammock shut with it", Work]
-  - [Survival, laces the hammock shut around him like a snare, Work]
-  holds: [next fight easier]
-  rooms: [Council elm, Street of longhouses]
-  after: The hammock is laced shut around him like a sausage, with only his angry face looking out.
-- name: Masks blowing ash
-  concept: Three grinning wooden masks on a post, blowing thick jets of hot ash and sparks out of their round mouths right across the path.
+- name: Syrup over war axes
+  concept: A big barrel of maple syrup, leaking in thick golden streams over the tribe's heap of war axes, which already stick together.
   kind: thing
   skills:
-  - [Crafting, stops their mouths with wet clay, Work]
-  - [Magic, makes wet clay fly up into their mouths, Attack]
+  - [Lore, "knows that beaten syrup turns as hard as stone, and stirs it over the axes", Work]
+  - [Survival, "bores more holes in the barrel, until all the axes are covered", Work]
+  holds: [next fight easier]
+  rooms: [Council elm, Street of longhouses]
+  after: The barrel is empty, and the axes are stuck fast in one big lump of hard, golden sugar.
+- name: Masked club dancers
+  concept: Three men in grinning wooden masks, dancing wildly on the path and swinging heavy clubs at everybody who goes by.
+  kind: person
+  skills:
+  - [Spirit, drives the angry spirits out of the masks, Attack]
+  - [Athletics, ducks under the clubs and pulls the masks off their faces, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Painted tree trail, Street of longhouses]
-  after: The three round mouths are full of clay, and no ash comes out.
+  after: The three men sit there in surprise, their masks and clubs on the ground before them.
 - name: Dancer on a drum
   concept: A woman in war paint stamping on a drum as wide as a table, both arms waving to call the warriors home.
   kind: person

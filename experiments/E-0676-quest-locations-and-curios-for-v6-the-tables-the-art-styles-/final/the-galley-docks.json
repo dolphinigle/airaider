@@ -331,19 +331,19 @@
    "after": "Only empty black shells are left in the pot, over cold ashes."
   },
   {
-   "name": "Drunk slaver guards",
-   "concept": "Three slaver guards asleep in a heap around an empty rum barrel, their swords lying on the ground.",
-   "kind": "person",
+   "name": "Anchor over a guard boat",
+   "concept": "A huge iron anchor hanging from a small crane on one frayed rope, right above the slavers' black guard boat.",
+   "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "throws a fishing net over them and sews it shut all around",
+     "unpicks the last strands of the rope",
      "Work"
     ],
     [
      "Melee",
-     "kicks the swords into the water and pins a fishing net down over them",
-     "Work"
+     "chops through the rope with one blow",
+     "Attack"
     ]
    ],
    "holds": [
@@ -353,7 +353,7 @@
     "Galley rowing deck",
     "Chain hills"
    ],
-   "after": "They snore on under a big fishing net that is closed all around, and the swords are gone."
+   "after": "The anchor sits in the middle of the black boat, which has broken in two."
   },
   {
    "name": "Wild ship's winch",

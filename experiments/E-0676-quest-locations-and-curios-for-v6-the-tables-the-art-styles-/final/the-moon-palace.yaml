@@ -157,15 +157,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [White crater plain, Green jade road, Silver crater lake]
   after: The white rocks lie in a ring around the foot of the post.
-- name: Bored moon lady
-  concept: A beautiful pale lady in floating white silk on a round stool, so bored that she lifts her silver bell to call the guards.
+- name: Moon lady waking a statue
+  concept: "A beautiful pale lady in floating white silk pouring moonlight from a silver jug over a stone warrior, whose sword arm is already alive."
   kind: person
   skills:
-  - [Artistry, plays her the first new song in a hundred years, Work]
-  - [Negotiation, tells her all the gossip from the earth, Talk]
+  - [Artistry, "plays her the first new song in a hundred years, and she puts the jug down", Work]
+  - [Negotiation, "tells her all the gossip from the earth, and she forgets her jug", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Moon silk weaving room, Golden flower wood]
-  after: She laughs behind her long sleeve, and the bell lies forgotten on the ground.
+  after: "She laughs behind her long sleeve, the jug lies empty on the ground, and the warrior is plain grey stone."
 - name: Whirling star globe
   concept: A star globe higher than a person, its sharp bronze rings spinning so wide that they slice right across the path.
   kind: thing

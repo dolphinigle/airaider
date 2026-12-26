@@ -143,14 +143,14 @@ curios:
   rooms: [Plank bending shed, Timber pond]
   after: The long steam box is empty, with only a last thin wisp of steam.
 - name: Sailors' sack of storm
-  concept: Three spears standing in a leather sack full of storm clouds, blue lightning already crackling along their points.
+  concept: A big leather sack of storm on a stand, wind and lightning shooting from its mouth and blowing two throne guards off their feet.
   kind: thing
   skills:
-  - [Nature, "opens the sack wide, and the lightning fills every weapon", Work]
-  - [Spirit, asks the storm spirit in the sack to ride on every weapon, Work]
+  - [Nature, "unties the sack all the way, and the whole storm falls on the guards", Work]
+  - [Spirit, asks the storm spirit in the sack to blow with all its might, Work]
   holds: [next fight easier]
   rooms: [Red warship harbour, Tar quay]
-  after: The sack lies flat and empty on the ground, and the spears are gone.
+  after: The sack hangs down flat and empty, and the two guards lie in a heap, their red capes over their heads.
 - name: Leaking oil barrel
   concept: A cracked barrel of oil in a basket of glowing coals, burning oil squirting out of all its cracks right across the path.
   kind: thing

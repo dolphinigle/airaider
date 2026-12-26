@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Bubble chimneys, Tunnel of air]
   after: All its cups are empty, and its wide leaves are crumpled.
-- name: War turtle on its back
-  concept: "The merfolk's giant war turtle in spiked armour, fallen on its back, its legs waving in the air and its soft belly in plain reach."
+- name: Clam biting tridents
+  concept: A giant clam that has snapped shut on the merfolk's tridents and is crunching them like breadsticks, three handles already broken off.
   kind: animal
   skills:
-  - [Animal Handling, "tickles its belly until it falls asleep, and takes its armour off", Work]
-  - [Cooking, "feeds it jellyfish until it falls asleep, and takes its armour off", Work]
+  - [Animal Handling, "tickles its lip, and it bites and bites until nothing is left", Work]
+  - [Cooking, "sprinkles pepper on its tongue, and it bites and bites until nothing is left", Work]
   holds: [next fight easier]
   rooms: [Bubble chimneys, Sunken ship inn]
-  after: It lies on its back fast asleep with a full, bare belly, its spiked armour in a heap beside it.
+  after: The clam is shut and smiles, and before it lies only a heap of splinters and bent prongs.
 - name: Pearl-spitting oyster
   concept: A giant oyster as high as a person's chest, spitting hard white pearls in all directions like a sling.
   kind: thing
@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [White sea floor, Avenue of pearl lamps]
   after: The oyster is shut and tied up tightly with thick rope.
-- name: Merwoman with a lamp fish
-  concept: A merwoman on watch with an ugly lamp fish on a leash like a dog, its lamp glowing red because it smells strangers.
+- name: Merwoman blowing bubbles
+  concept: "A merwoman blowing giant bubbles through a golden ring, an armed shark man inside each of the two, the first one already bursting."
   kind: person
   skills:
-  - [Negotiation, says that this is the prettiest fish in the whole sea, Talk]
-  - [Leadership, introduces the squad as the new night watch, Talk]
+  - [Negotiation, "tells her how much prettier the tiny bubbles are", Talk]
+  - [Leadership, "orders her in a commander's voice to practise with small ones first", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Coral tower street, Avenue of pearl lamps]
-  after: She smiles proudly and pats her fish, whose lamp glows a calm, soft green.
+  after: "She blows a row of tiny empty bubbles and smiles proudly, and there is no shark man to be seen."
 - name: Giant crab with a tower
   concept: A giant red crab with a small coral tower on its back, standing on the path and snapping both claws at everyone who passes.
   kind: animal

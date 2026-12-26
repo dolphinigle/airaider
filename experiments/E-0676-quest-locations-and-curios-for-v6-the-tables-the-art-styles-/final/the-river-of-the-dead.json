@@ -329,19 +329,19 @@
    "after": "Only one small golden spark is left in the iron basket."
   },
   {
-   "name": "Skeletons in a net",
-   "concept": "Two skeleton soldiers hopelessly caught in a big fishing net, their arms and legs sticking out on all sides, their swords lying out of reach.",
-   "kind": "person",
+   "name": "Hungry black hippo",
+   "concept": "A black hippo roped to a post, crunching a skeleton guard's shield like a biscuit, the skeleton running away without his spear.",
+   "kind": "animal",
    "skills": [
     [
-     "Tailoring",
-     "sews the net shut with thick thread",
+     "Survival",
+     "throws it a juicy melon, unties it and lets it run after the skeletons",
      "Work"
     ],
     [
-     "Survival",
-     "pulls the net tight and knots it, as fishermen do",
-     "Work"
+     "Melee",
+     "cuts the rope with one blow and lets it run after the skeletons",
+     "Attack"
     ]
    ],
    "holds": [
@@ -351,7 +351,7 @@
     "Ferrymen's huts",
     "Boat builder's cave"
    ],
-   "after": "The net is one tight bundle, only two sulking skulls look out of it, and the swords are gone."
+   "after": "The hippo stands free with its mouth wide open, only splinters of the shield and the spear before it."
   },
   {
    "name": "Brawl for the first boat",
@@ -432,7 +432,7 @@
   },
   {
    "name": "Ferryman who wants a coin",
-   "concept": "A tall hooded ferryman barring the way with a long oar, one bony hand held out for a coin.",
+   "concept": "A tall hooded ferryman between two stone posts, his long oar barring the way between them, one bony hand held out for a coin.",
    "kind": "person",
    "skills": [
     [

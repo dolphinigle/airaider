@@ -383,18 +383,18 @@
    "after": "Two strong beams under his chest hold him up, and nothing falls any more."
   },
   {
-   "name": "Royal herald",
-   "concept": "A herald in a blue and gold tabard with an endless scroll, taking a deep breath to announce the squad to the whole castle.",
+   "name": "Squire lifting a knight",
+   "concept": "A sweating squire hauling a fallen knight in huge armour back to his feet, the knight already half up with his sword drawn.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "tells him the squad's full title, and he has to write down all forty names",
+     "Leadership",
+     "tells the squire that his break has just begun",
      "Talk"
     ],
     [
-     "Leadership",
-     "orders him to announce the squad tomorrow, and in writing",
+     "Lore",
+     "proves to them from the old rules that a true knight gets up by himself",
      "Talk"
     ]
    ],
@@ -406,7 +406,7 @@
     "Castle battlements",
     "Blue carpet stairs"
    ],
-   "after": "He sits on the ground with his lips closed and writes busily on his endless scroll."
+   "after": "The knight lies on his back like a beetle, and the squire sits on a crate beside him and eats a sandwich."
   },
   {
    "name": "Poisoned rose",

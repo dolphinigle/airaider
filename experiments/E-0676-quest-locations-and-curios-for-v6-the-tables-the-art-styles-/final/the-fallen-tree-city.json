@@ -380,7 +380,7 @@
   },
   {
    "name": "Ghost of the tree",
-   "concept": "The pale green ghost of a woman with leaves for hair, crying so loudly that every warden in the woods will come.",
+   "concept": "The pale green ghost of a woman with leaves for hair, crying, two angry warriors of roots already rising out of her puddle of tears.",
    "kind": "person",
    "skills": [
     [
@@ -401,22 +401,22 @@
     "Broken giant stump",
     "Mossy trunk top"
    ],
-   "after": "She kneels there smiling, her hands held around one small green shoot."
+   "after": "She kneels there smiling, her hands held around one small green shoot, and the root warriors are gone."
   },
   {
-   "name": "Giant stag beetle",
-   "concept": "A black stag beetle as big as a bull on the path, snapping its great antler jaws shut on whoever walks by.",
-   "kind": "animal",
+   "name": "Whirling giant seed",
+   "concept": "A maple seed as big as a cart, whirling on its tip across the path and hitting everybody who passes with its long wing.",
+   "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "hits it between the jaws with the flat of a blade until it gives up",
-     "Attack"
+     "Nature",
+     "lets it take root with a quiet word",
+     "Work"
     ],
     [
-     "Intimidation",
-     "stamps and roars until it backs down",
-     "Angry"
+     "Mining",
+     "digs a hole where it dances, and it drops in",
+     "Work"
     ]
    ],
    "holds": [
@@ -426,7 +426,7 @@
     "Woodworm tunnel",
     "Broken giant stump"
    ],
-   "after": "It crouches flat on the ground with its jaws shut and its feelers hanging down."
+   "after": "It stands stuck in the ground up to its middle, its wing quite still."
   },
   {
    "name": "Door with wooden owl",

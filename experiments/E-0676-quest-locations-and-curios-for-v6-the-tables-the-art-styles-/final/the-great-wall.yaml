@@ -166,15 +166,15 @@ curios:
   rooms: [Dry hill path, Endless wall top, Ridge of clay beacons]
   after: The oven is cold and wet, and no smoke comes out of the chimney.
   classic: signal fire
-- name: Armour with blinking eyes
-  concept: A suit of red armour standing on the path, two real eyes blinking behind its iron mask, its sword chopping at everyone who passes.
+- name: Wild noodle maker
+  concept: "A cheerful catfolk cook, whirling a rope of noodle dough as thick as a leg and knocking over everybody who passes."
   kind: person
   skills:
-  - [Intimidation, roars right into the iron mask, Angry]
-  - [Roguery, "creeps up from behind, takes the sword away and lifts the mask", Walk]
+  - [Cooking, cuts the dough into fine noodles with a quick knife, Work]
+  - [Negotiation, orders a big bowl of very thin noodles, Talk]
   holds: ["danger: one injury"]
-  rooms: [Stairs inside the wall, Rocket store, Watchtower guardroom]
-  after: The mask is open, and a woman looks out with an embarrassed smile, her sword on the ground.
+  rooms: ["Guards' kitchen yard", Stairs inside the wall, Rocket store]
+  after: "The cook bows proudly beside a big heap of fine, thin noodles."
 - name: Wall in the wrong place
   concept: A fresh brick wall, built right across the road by mistake, with wet mortar and a forgotten trowel on top.
   kind: thing

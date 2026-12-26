@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Funeral flower cellar, Farewell chapel]
   after: "The cushions are flat and rumpled, with a few boot prints on the white silk."
-- name: Sleeping zombies
-  concept: "Three zombies snoring side by side on a wide trolley, two of them already strapped down tight with leather belts, the third still free."
+- name: Organ that brings sleep
+  concept: A small funeral organ, golden light and soft notes streaming from its pipes, two zombies before it yawning and lying down in their coffins.
   kind: thing
   skills:
-  - [Spirit, "blesses them, so that they sleep on, and buckles the last strap", Work]
-  - [Athletics, "pulls all the straps so tight that nobody can get up", Work]
+  - [Spirit, plays the last hymn on it to the very end, Work]
+  - [Athletics, "treads its stiff bellows, until every pipe sings", Work]
   holds: [next fight easier]
-  rooms: [Body slide cellar, Wall of body drawers]
-  after: "All three zombies are strapped down tightly to the trolley and sleep on."
+  rooms: [Long morgue hall, Farewell chapel]
+  after: The organ is silent, and the two zombies lie in their coffins with closed eyes and folded hands.
 - name: "Basket of grey hands"
   concept: "A laundry basket, its lid propped open by a stick, grey clawed hands leaping out of it in a stream right across the way."
   kind: thing
@@ -166,8 +166,8 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Morgue office, Long morgue hall]
   after: "He reads on without a sound, one finger on his lips, and the dead man lies flat again."
-- name: Zombie coffin maker
-  concept: "A big zombie carpenter in front of an open coffin, swinging his heavy hammer right across the way at everybody who passes."
+- name: Eager zombie undertaker
+  concept: "A beaming zombie undertaker, grabbing everybody who passes and squeezing them into an open coffin to see whether it fits."
   kind: person
   skills:
   - [Crafting, "shows him that one board is crooked, and he has to start again", Talk]

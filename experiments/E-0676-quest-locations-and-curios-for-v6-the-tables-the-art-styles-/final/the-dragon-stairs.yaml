@@ -146,15 +146,15 @@ curios:
   holds: [next fight easier]
   rooms: [First guardhouse, Banner landing]
   after: The cannon smokes, and the guardhouse is only a heap of red boards.
-- name: Rolling beer barrels
-  concept: Big beer barrels rolling down one after another from a broken stack and crashing right across the path.
+- name: Writhing stone dragon
+  concept: A long, thin stone dragon, once a stair rail, writhing to and fro over the path like a snake and crushing everybody who goes by.
   kind: thing
   skills:
-  - [Athletics, catches the barrels and stands them up one by one, Work]
-  - [Survival, stops them with a rope and stands them up one by one, Work]
+  - [Lore, reads the old command on its collar aloud, Work]
+  - [Magic, turns it back into still stone with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Spiral stair shaft, "Stonemasons' ledge"]
-  after: The barrels stand upright side by side, and not one of them can roll any more.
+  after: The long stone dragon lies straight and still beside the path.
 - name: Dragon with a gong
   concept: A stone dragon holding a big bronze gong in its teeth, with a heavy striker pulled back on a thin cord across the way.
   kind: thing

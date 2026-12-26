@@ -138,14 +138,14 @@ curios:
   rooms: [Possessed bakery, Washing green]
   after: The pot is empty, and the spoon lies still in it.
 - name: Exorcist's bag
-  concept: An open black leather bag full of glowing bottles of holy water, silver bells, white candles and a thick old prayer book.
+  concept: An open black leather bag full of glowing holy water bottles and silver bells, a red demon shrinking back from it with smoking fingers.
   kind: thing
   skills:
-  - [Lore, "reads up in the book what demons hate, and gives everyone holy water and bells", Work]
+  - [Lore, "reads up in the bag's old book what demons hate, and gives everyone bottles and bells", Work]
   - [Spirit, blesses the holy water once more and gives everyone a bottle to throw, Work]
   holds: [next fight easier]
   rooms: [Flying church tower, Gate with red signs]
-  after: The bag stands open and empty, with only a burnt-down white candle beside it.
+  after: The bag stands open and empty, and the demon is gone, with only a smoking hoof print left before it.
 - name: Ghost throwing furniture
   concept: A grinning blue ghost in the middle of the path, hurling chairs, pots and plates at everybody who goes by.
   kind: person

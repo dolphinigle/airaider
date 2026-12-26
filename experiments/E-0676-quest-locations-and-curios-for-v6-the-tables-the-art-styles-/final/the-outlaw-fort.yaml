@@ -137,15 +137,15 @@ curios:
   holds: [heals the squad]
   rooms: [Fort kitchen, Wagon yard]
   after: The mouth of the oven is dark and empty, with a few crumbs on its edge.
-- name: Guard asleep at weapons
-  concept: A fat outlaw guard fast asleep against a weapon rack full of the gang's swords, axes and spears, a bottle in his lap.
-  kind: person
+- name: Weapons over a tar barrel
+  concept: A rack of the outlaws' swords and axes, hanging by one frayed rope from a wooden frame, right above an open barrel of black tar.
+  kind: thing
   skills:
-  - [Roguery, creeps up and loosens every blade from its handle, Walk]
-  - [Crafting, saws through every handle without a sound, Work]
+  - [Roguery, "unties the rope without a sound, and everything sinks into the tar", Work]
+  - [Crafting, "saws through the beam of the frame, and everything sinks into the tar", Work]
   holds: [next fight easier]
   rooms: [Training yard, Patched gatehouse]
-  after: The guard snores on, and every weapon in the rack behind him is broken in two.
+  after: The rope hangs down empty, and only a few sticky black handles look out of the tar barrel.
   classic: weapon rack
 - name: Burning hay wagon
   concept: A wagon loaded high with hay, blazing from end to end, with sparks flying in every direction.
@@ -156,24 +156,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Wagon yard, Road below the crag]
   after: The hay on the wagon is black, wet and flat, without one flame.
-- name: Guard geese
-  concept: Three big white geese with stretched necks and open beaks, honking the alarm from a low nest of straw.
-  kind: animal
+- name: Half invisible bandit
+  concept: "A grinning bandit with a big axe pulling on a magic cloak, one whole half of him already invisible."
+  kind: person
   skills:
-  - [Animal Handling, holds a dark cloth over them until they think that it is night, Work]
-  - [Artistry, plays a slow lullaby until they all fall asleep, Work]
+  - [Cooking, "empties a sack of flour over him", Work]
+  - [Ranged, "throws a bag of flour right at him", Attack]
   holds: ["danger: next fight harder"]
   rooms: [Patched gatehouse, Fort kitchen]
-  after: The three geese sleep side by side in the straw with their heads under their wings.
-- name: Angry stolen bull
-  concept: A huge black bull with a torn rope around its neck, charging to and fro on the path with lowered horns.
-  kind: animal
+  after: "He stands there coughing, white with flour from head to foot and easy to see, and the cloak lies on the ground."
+- name: Horseshoe thrower
+  concept: "A grinning outlaw woman, throwing horseshoe after horseshoe at an iron post and hitting everybody who passes instead."
+  kind: person
   skills:
-  - [Animal Handling, covers its eyes with a cloth and talks to it quietly, Work]
-  - [Tailoring, sews a quick hood and throws it over its eyes, Work]
+  - [Ranged, "throws them all over the post, one after the other", Work]
+  - [Athletics, shows her how to stand and swing, Work]
   holds: ["danger: one injury"]
   rooms: [Training yard, Wheel shed]
-  after: It stands there calmly with a soft cloth over its eyes.
+  after: "All the horseshoes hang on the post, and she claps her hands."
 - name: Stolen town gate
   concept: A fine white town gate with a golden lion on it, stolen and set up between two rough logs, its big lock shut.
   kind: thing

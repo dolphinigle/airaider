@@ -157,15 +157,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Passage in the wall, Winding wall stairs]
   after: The lantern is dark, and the moths sit on it quietly with folded grey wings.
-- name: Shouting flame
-  concept: A blue flame with an angry face, standing in an iron basket, its mouth wide open to shout the alarm up the tower.
+- name: Flame with two warriors
+  concept: "A big blue flame with an angry face in an iron basket, two smaller flames with burning spears already jumping out of it."
   kind: person
   skills:
   - [Artistry, sings a lullaby until it burns low and falls asleep, Work]
   - [Intimidation, roars even louder until it shrinks and shuts its eyes, Angry]
   holds: ["danger: next fight harder"]
   rooms: [Low tower door, Firewood hoist]
-  after: The flame is small and low in its basket, its eyes and mouth closed.
+  after: "The flame is small and low in its basket, its eyes and mouth closed, and the two smaller flames are gone."
 - name: Blue fire hound
   concept: A big hound made of blue flames on the path, snapping with burning teeth at whoever comes along.
   kind: animal

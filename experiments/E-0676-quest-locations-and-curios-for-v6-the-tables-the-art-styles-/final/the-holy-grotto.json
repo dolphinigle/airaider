@@ -330,18 +330,18 @@
    "classic": "holy spring in a basin"
   },
   {
-   "name": "Ghost knight in jar",
-   "concept": "A big glass jar with its lid wired shut, in it a little ghost knight of blue light, shaking its sword at a mossy mask.",
+   "name": "White light in jar",
+   "concept": "A big glass jar, its lid wired shut, a blazing ball of white ghost light in it, two masked spirits shrinking back with covered eyes.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts the wire, and the thankful ghost will fight along",
+     "cuts the wire, and the light comes out",
      "Work"
     ],
     [
      "Lore",
-     "says the promise that makes a freed ghost help, and opens the jar",
+     "says the old promise that frees a ghost light, and the lid springs open",
      "Work"
     ]
    ],
@@ -352,22 +352,22 @@
     "Prayer crystal cave",
     "Green moss cave"
    ],
-   "after": "The jar stands open, and the ghost knight stands on its lid, as tall as a person now, its shining sword held high.",
+   "after": "The jar is open, the white light blazes above it like a small sun, and two mossy masks lie before it.",
    "classic": "ghost light in a jar"
   },
   {
-   "name": "Shivering crystal",
-   "concept": "A clear, cracked crystal as tall as a person, shaking and humming, sharp splinters bursting out of it right across the path.",
+   "name": "Slapping hands of water",
+   "concept": "Two giant hands made of water, rising out of a stone basin and slapping down on the path again and again with all their might.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "sings one deep note until the crystal swings along and calms down",
+     "claps along, softer and softer, until they rest",
      "Work"
     ],
     [
      "Magic",
-     "holds it together with a spell until it is still",
+     "calms the water with a spell",
      "Attack"
     ]
    ],
@@ -378,7 +378,7 @@
     "Green moss cave",
     "White curtain cave"
    ],
-   "after": "The crystal stands perfectly still and shines with a soft, steady light."
+   "after": "The two hands of water rest folded on the edge of the basin."
   },
   {
    "name": "Echo stone",
@@ -406,19 +406,19 @@
    "after": "A thick cloth is tied tightly over the stone mouth, and it is silent."
   },
   {
-   "name": "Hissing white salamander",
-   "concept": "A white salamander as long as a person on the path, its skin dry and cracked, whipping with its tail at whoever comes along.",
-   "kind": "animal",
+   "name": "Knocking stone",
+   "concept": "A round grey stone floating in the air, banging again and again on the forehead of everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "pours cool spring water over its sore skin",
+     "Spirit",
+     "offers a cup of holy water to the spirit inside it",
      "Work"
     ],
     [
-     "Ranged",
-     "throws dripping wet moss onto its sore back from a safe distance",
-     "Attack"
+     "Cooking",
+     "offers a cup of sweet rice soup to the spirit inside it",
+     "Work"
     ]
    ],
    "holds": [
@@ -428,7 +428,7 @@
     "Prayer crystal cave",
     "Mossy water stairs"
    ],
-   "after": "It lies there wet and shining, its mouth closed in a broad, happy smile."
+   "after": "The stone lies on the ground and does not move, a small empty cup in front of it."
   },
   {
    "name": "Dripstone bars",

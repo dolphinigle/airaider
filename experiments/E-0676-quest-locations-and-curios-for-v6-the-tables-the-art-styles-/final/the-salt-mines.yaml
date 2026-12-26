@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [White stair shaft, Salt pillar hall]
   after: She stands on an upturned mine cart, shouting and laughing, a torn piece of the slavers' flag in her raised fist.
-- name: Wild salt mill
-  concept: A big wooden salt mill whose crank spins by itself, shooting sharp lumps of salt in a thick stream right across the path.
+- name: Breaking mine props
+  concept: A wooden mine frame over the path, its beams breaking, heavy blocks of salt crashing down from it on everybody below.
   kind: thing
   skills:
-  - [Athletics, "grabs the crank, holds it still and pushes an iron bar through it", Work]
-  - [Smithing, jams its gears with an iron bar, Work]
+  - [Crafting, wedges two new beams under it, Work]
+  - [Athletics, holds it up with both shoulders and pushes two new beams under it, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Salt mountain hall, Salt boiling hall]
-  after: The mill stands still, with an iron bar stuck through it.
+  after: The frame stands firm on two new beams, and not one block falls any more.
 - name: Overseer's high chair
   concept: An overseer sitting on a chair with legs as long as a person, a silver whistle already at his lips.
   kind: person

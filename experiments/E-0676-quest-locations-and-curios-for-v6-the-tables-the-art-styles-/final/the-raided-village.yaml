@@ -158,15 +158,15 @@ curios:
   rooms: [Boarded-up church, Street of kicked-in doors]
   after: He stands dripping wet beside the barrel with two smoking black sticks in his hands.
   classic: arsonist
-- name: Goblin saddling a pig
-  concept: A big brown pig and a goblin messenger beside it, pulling its saddle tight to go and fetch more raiders.
+- name: Pig in armour
+  concept: "A goblin hammering the last iron plate onto a huge war pig, which already wears a spiked helmet and scrapes the ground."
   kind: animal
   skills:
   - [Animal Handling, strokes its belly until it lies down and falls asleep, Work]
   - [Nature, "feeds it herbs that make pigs sleepy, and it lies down", Work]
   holds: ["danger: next fight harder"]
   rooms: [Red apple orchard, Burning barns]
-  after: The pig lies fast asleep with its saddle on, and the goblin sits beside it with his head in his hands.
+  after: "The pig lies fast asleep among its iron plates, and the goblin sits beside it with his head in his hands."
 - name: Ogre in a henhouse
   concept: An angry ogre stuck in a small wooden henhouse, his long arms bursting out of its walls and his fists swinging right across the path.
   kind: person

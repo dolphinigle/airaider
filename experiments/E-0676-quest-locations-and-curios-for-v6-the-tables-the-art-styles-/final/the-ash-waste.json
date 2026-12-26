@@ -91,7 +91,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r4",
+   "words": "A long open shed of black timber and rusty iron, with mountains of dark ore whose cracks glow red from inside. A row of heavy iron carts full of it stands on rails along the back, shovels and picks lean against the posts, and behind them lies a grey waste with smoking hills.",
+   "light": "grey, dim daylight, with a deep red glow from the ore"
   },
   {
    "name": "Jailers' hut",
@@ -408,19 +411,19 @@
    "after": "The basket on the pole is full of grey ash, without any fire or smoke."
   },
   {
-   "name": "Fire lizard",
-   "concept": "A grey lizard as big as a horse, standing on the path and lashing its long burning tongue at whoever walks by.",
-   "kind": "animal",
+   "name": "Racing wheelbarrow",
+   "concept": "An iron wheelbarrow full of glowing slag, racing to and fro on the path by itself and ramming everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Roguery",
-     "creeps up behind it and ties its jaws shut",
-     "Walk"
+     "Athletics",
+     "runs after it and tips it over",
+     "Work"
     ],
     [
-     "Survival",
-     "throws a rope loop around its jaws and pulls it tight",
-     "Work"
+     "Melee",
+     "knocks it over with one mighty kick",
+     "Attack"
     ]
    ],
    "holds": [
@@ -430,7 +433,15 @@
     "Dead giant's helmet",
     "Ore shed"
    ],
-   "after": "It sits there with its jaws tied shut with rope, a little smoke coming out of its nose."
+   "after": "It lies on its side in a heap of grey slag, its wheel in the air.",
+   "picture": "t16-w4",
+   "words": {
+    "title": "An iron wheelbarrow of glowing slag, a little lower than a grown person's chest.",
+    "slant": "The heroes come along a road from the left, and it races to and fro right on that road. Draw it slantwise, in three-quarter view, its wheel and front pointing to the lower left, towards the heroes.",
+    "before": "A heavy, dented iron wheelbarrow, heaped with glowing red and orange slag, racing along by itself with nobody holding it: its front wheel throws sparks, its handles are up in the air behind it, white streaks of speed trail after it, and glowing lumps fly off its load.",
+    "after": "The same wheelbarrow, lying on its side with its wheel in the air, in a heap of cold grey slag."
+   },
+   "height": null
   },
   {
    "name": "Fence of iron spikes",

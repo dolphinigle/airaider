@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Rock cistern, "Thralls' hat wall"]
   after: Only green rinds float in the stone trough.
-- name: Guard in wet plaster
-  concept: "A cursing guard in armour, fallen into a sculptor's tub of plaster, already stiff and white up to his chest, his spear out of reach."
-  kind: person
+- name: Spears in wet plaster
+  concept: The overseer guards' whips and spears, standing in a tub of wet white plaster that is already turning hard around the first ones.
+  kind: thing
   skills:
-  - [Artistry, covers the rest of him in plaster and smooths him into a fine statue, Work]
-  - [Alchemy, "stirs in a powder and pours it over him, and it sets at once", Work]
+  - [Artistry, "pours in more plaster and smooths it over everything, as sculptors do", Work]
+  - [Alchemy, "stirs in a powder, and the plaster sets at once", Work]
   holds: [next fight easier]
   rooms: [Yard of sawn blocks, Cliff scaffolds, "Overseers' terrace"]
-  after: He stands in the tub as a hard white plaster statue, and only his cross eyes still move.
+  after: The tub is one hard white block, only the tips of the spears sticking out of it.
 - name: Stone block on crane
   concept: A wooden crane beside the path, its huge stone block swinging right across the way on a long rope and knocking down everyone who passes.
   kind: thing
@@ -157,24 +157,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Cliff scaffolds, Yard of sawn blocks]
   after: The stone block rests safely on the ground under the crane, and its rope hangs slack.
-- name: Baboon with a hammer
-  concept: "A big grey baboon on the path, baring its long teeth and swinging a stonecutter's hammer at everyone who passes."
-  kind: animal
-  skills:
-  - [Animal Handling, "holds out a ripe fig, and it lets go of the hammer", Talk]
-  - [Melee, knocks the hammer out of its hand, Attack]
-  holds: ["danger: one injury"]
-  rooms: [Tool cave, Field of failed noses, Rock cistern]
-  after: It sits there with its empty hands in its lap, and the hammer lies on the ground.
-- name: Vain architect
-  concept: "An annoyed elf man in a purple coat at a table with a drawing of the giant face, lifting a bell to call the guards."
+- name: Nose polisher
+  concept: "A blank-eyed thrall woman, grabbing everybody who passes by the nose and scrubbing it with a rough piece of sandstone."
   kind: person
   skills:
-  - [Negotiation, "asks him whether the nose should not be much bigger, and he has to try it at once", Talk]
+  - [Artistry, gives her an unfinished stone nose to polish, Work]
+  - [Roguery, slips a stone nose into her hand, Work]
+  holds: ["danger: one injury"]
+  rooms: [Tool cave, Field of failed noses, Rock cistern]
+  after: She sits there and contentedly polishes a big stone nose.
+- name: Vain architect
+  concept: "An annoyed elf man in a purple coat chiselling a guard out of a stone block, whose head and spear arm are already alive."
+  kind: person
+  skills:
+  - [Negotiation, "asks him whether the nose should not be much bigger, and he stops to think", Talk]
   - [Lore, "shows him that one ear is too big, and he starts to measure again", Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Overseers' terrace", "Sculptor's workshop"]
-  after: "He bends over his plan and draws busily, the bell forgotten on the ground beside him."
+  after: "He measures the guard's nose with a folding ruler, his chisel on the ground, and the guard is stiff grey stone."
 - name: Fallen stone ear
   concept: "A giant stone ear twice as high as a person, fallen from the great face and standing right across the way."
   kind: thing

@@ -329,19 +329,19 @@
    "after": "Only empty coconut halves with straws in them are left on the bar."
   },
   {
-   "name": "Sharkman in a beach chair",
-   "concept": "A huge sharkman guard asleep in a beach chair on a heap of white sand, cucumber slices on his eyes and his trident beside him.",
-   "kind": "person",
+   "name": "Bent palm with coconuts",
+   "concept": "A springy palm, bent down to the ground by a rope and loaded with coconuts, aimed at the mermen's small guardhouse of shells.",
+   "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "drips a sleeping potion into his mouth and buries him in the sand",
+     "Survival",
+     "cuts the rope with a hunting knife",
      "Work"
     ],
     [
-     "Survival",
-     "buries him in the sand up to his neck, so gently that he sleeps on",
-     "Work"
+     "Ranged",
+     "aims it a little better and shoots through the rope",
+     "Attack"
     ]
    ],
    "holds": [
@@ -349,9 +349,10 @@
    ],
    "rooms": [
     "Pearl beds",
+    "White palm beach",
     "Pearl sorting hut"
    ],
-   "after": "Only his snoring head with the cucumber slices looks out of a big heap of sand, and his trident lies broken beside it."
+   "after": "The palm stands up straight, and the guardhouse is a heap of broken shells with coconuts on top."
   },
   {
    "name": "Singing siren",

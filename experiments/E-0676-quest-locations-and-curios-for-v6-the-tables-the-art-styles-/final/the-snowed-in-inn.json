@@ -331,18 +331,18 @@
    "classic": "campfire"
   },
   {
-   "name": "Zombies stuck in snow",
-   "concept": "Three zombies stuck up to their necks in a snowdrift, gnashing their teeth, their axes and clubs lying out of reach.",
+   "name": "Snowman with a broom",
+   "concept": "A big living snowman with a carrot nose, whacking a zombie over the head with his broom, a second zombie already flat.",
    "kind": "person",
    "skills": [
     [
      "Magic",
-     "packs the snow as hard as stone around them with a cold spell",
+     "blows new life into him, and he glides ahead to sweep up the other zombies",
      "Attack"
     ],
     [
      "Athletics",
-     "rolls big snowballs onto them and stamps everything down hard",
+     "rolls him two big arm muscles of snow, and he glides ahead to the other zombies",
      "Work"
     ]
    ],
@@ -354,21 +354,21 @@
     "Ski room",
     "Tunnel in the snow"
    ],
-   "after": "The snow is packed hard around them right up to their noses, and only three cross pairs of eyes look out."
+   "after": "The snowman stands on two flat zombies, his broom over his shoulder, and grins with all his coal teeth."
   },
   {
-   "name": "Bulging wardrobe",
-   "concept": "A big painted wardrobe bursting open, a dozen long grey zombie arms shooting out across the way, scratching and pinching everyone.",
-   "kind": "thing",
+   "name": "Zombies on skis",
+   "concept": "Three zombies on skis, hopelessly tangled on the path, hitting out wildly with their long ski poles at everyone who comes by.",
+   "kind": "person",
    "skills": [
     [
      "Athletics",
-     "throws the doors shut with one shoulder and nails a board across",
+     "pulls the skis out from under them with one jerk",
      "Work"
     ],
     [
      "Crafting",
-     "nails a board across the doors before the zombies get out",
+     "ties all their skis together, and they fall over",
      "Work"
     ]
    ],
@@ -376,10 +376,10 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Guests' corridor",
-    "Snowy attic"
+    "Snowy attic",
+    "Ski room"
    ],
-   "after": "The doors are shut, with a thick board nailed across them and not one arm to be seen."
+   "after": "The three lie in one big knot, their skis pointing up and their poles broken."
   },
   {
    "name": "Zombie receptionist",

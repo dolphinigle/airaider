@@ -380,18 +380,18 @@
    "after": "The axle turns slowly and quietly, black and shining with clean oil."
   },
   {
-   "name": "Orc at a speaking pipe",
-   "concept": "An orc woman bending down to the funnel of a tall brass speaking pipe, about to warn the whole rolling town.",
+   "name": "War wagon with blades",
+   "concept": "An orc woman screwing blades as long as swords onto the wheels of a small war wagon, one wheel already full of them.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "offers her a share of the loot for her silence",
+     "buys every single blade from her for a share of the loot",
      "Talk"
     ],
     [
-     "Cooking",
-     "gives her a toffee so sticky that she cannot open her mouth",
+     "Smithing",
+     "unscrews the blades again as fast as she can fetch new ones",
      "Work"
     ]
    ],
@@ -402,21 +402,21 @@
     "Rattling iron street",
     "Bathtub turnip garden"
    ],
-   "after": "She leans against the pipe and smiles, her mouth shut tight and one finger on her lips."
+   "after": "The wheels of the wagon are bare, no blade is to be seen, and she sits on the wagon and shrugs."
   },
   {
-   "name": "Kicking draft beast",
-   "concept": "A woolly beast as big as a cart in a wooden yoke, kicking out with both hind legs at everyone who passes.",
-   "kind": "animal",
+   "name": "Snatching cogwheels",
+   "concept": "Two big cogwheels turning fast in an iron frame, catching everybody who passes by the sleeve and pulling them in.",
+   "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "brings it the sweet grass that it has been longing for",
+     "Tailoring",
+     "feeds them the thickest old coat",
      "Work"
     ],
     [
-     "Animal Handling",
-     "comes to it from the front with grass and calm words",
+     "Roguery",
+     "tosses a thick old coat between them from behind",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Drivers' deck",
     "Lowered iron ramp"
    ],
-   "after": "It stands still in its yoke and chews a big bundle of green grass."
+   "after": "The wheels stand still, a thick old coat jammed between their teeth."
   },
   {
    "name": "Gate without a crank",

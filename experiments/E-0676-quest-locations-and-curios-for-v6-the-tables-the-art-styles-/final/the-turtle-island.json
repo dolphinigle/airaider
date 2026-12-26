@@ -430,18 +430,18 @@
    "after": "It floats quietly beside the palm, and there is only a narrow slit in the trunk."
   },
   {
-   "name": "Wall of star seaweed",
-   "concept": "A thick wall of dark seaweed, twice as high as a person, growing across the way with little stars caught in it.",
+   "name": "Stuck star",
+   "concept": "A fallen golden star, twice as high as a person, stuck fast with its points between two palm trunks and filling the whole gap.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "cuts a path through it with a long blade",
-     "Attack"
+     "Athletics",
+     "gives it one mighty push, and it flies off",
+     "Work"
     ],
     [
-     "Nature",
-     "asks the seaweed to lean aside",
+     "Artistry",
+     "sings it the evening song, and it floats back up to the sky",
      "Work"
     ]
    ],
@@ -453,7 +453,7 @@
     "Shell chime wood",
     "Moon palm grove"
    ],
-   "after": "There is an open path through the middle of the seaweed."
+   "after": "The two palms stand alone with only a little golden glitter between them."
   }
  ]
 }

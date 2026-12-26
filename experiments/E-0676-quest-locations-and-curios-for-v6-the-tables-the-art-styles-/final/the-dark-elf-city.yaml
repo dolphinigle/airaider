@@ -140,14 +140,14 @@ curios:
   rooms: [Poison shop, Caged poison garden]
   after: The doors stand open, and all the little bottles are empty.
 - name: Basin of blade poison
-  concept: A black stone basin full of green poison, with notches around its edge for dipping blades.
+  concept: A black basin of glowing green poison, a dripping dagger on its edge, and beside it a straw guard melting away around one small cut.
   kind: thing
   skills:
   - [Melee, shows everyone how to coat a blade with it, Work]
   - [Ranged, "dips the points of everyone's arrows and bolts", Work]
   holds: [next fight easier]
   rooms: ["Assassins' training hall", Caged poison garden]
-  after: The basin is empty, with a dry green ring inside it.
+  after: The basin is empty with a dry green ring inside it, and of the straw guard only a boot and a green puddle are left.
   classic: poison for blades
 - name: Giant perfume bottle
   concept: A glass perfume bottle as tall as a person, pink poison mist hissing out around its loose stopper right across the way.
@@ -158,24 +158,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Street of silver doors, Dark elf night market]
   after: The stopper sits tight, and the air around the bottle is clear.
-- name: Lady with alarm bells
-  concept: A dark elf lady on a velvet couch, one finger on a silver thread that runs to a rack of alarm bells.
+- name: Lady with shadow warriors
+  concept: "A dark elf lady making shadow figures with her hands before a lamp, two black shadow warriors with daggers already standing up beside her."
   kind: person
   skills:
-  - [Negotiation, whispers the newest gossip about her worst enemy to her, Talk]
-  - [Lore, knows an old scandal in her family and promises to keep it quiet, Talk]
+  - [Spirit, "lights a holy light so bright that no shadow is left", Attack]
+  - [Negotiation, "whispers the newest gossip to her, and she lets her hands sink", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Needle bridge, Hanging towers]
-  after: She leans forward with a wicked smile and a finger on her lips, and the silver thread hangs loose.
-- name: Spider on a cushion
-  concept: A hairy black spider as big as a dog on a velvet cushion, lunging at whoever walks by with its front legs and dripping fangs.
-  kind: animal
+  after: "The two shadow warriors are gone, and she sits beside the lamp with her hands in her lap."
+- name: Shadow without an owner
+  concept: "A black shadow without a body, standing upright on the path and strangling everybody who passes with its long thin hands."
+  kind: thing
   skills:
-  - [Animal Handling, rolls a ball of wool to it until it wants to play, Work]
-  - [Magic, makes a ball of wool dance in front of it, Attack]
+  - [Magic, makes a ball of light so bright that the shadow shrinks, Attack]
+  - [Lore, reads an old verse against shadows until it shrinks, Work]
   holds: ["danger: one injury"]
   rooms: [Black city gate, Hanging towers]
-  after: It sits on its cushion and happily winds up a ball of purple wool.
+  after: "Only a small grey shadow is left, no bigger than a cat, sitting quietly on the ground."
 - name: Iron web gate
   concept: A gate of black iron forged like a giant spider web, locked between its two posts.
   kind: thing

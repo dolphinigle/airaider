@@ -157,14 +157,14 @@ curios:
   rooms: [Road of bare trees, Pond of drowned locusts]
   after: The cart stands there chewed and bare, without a single locust.
 - name: Fiddling grasshopper
-  concept: A green grasshopper as tall as a person, rubbing its long legs like a fiddle to call the swarm.
+  concept: "A green grasshopper as tall as a person fiddling on its own long legs, a thick cloud of locusts already whirling around it."
   kind: animal
   skills:
   - [Cooking, smears its legs with butter, Work]
   - [Alchemy, paints its legs with slippery oil, Work]
   holds: ["danger: next fight harder"]
   rooms: [Peeled orchard, Pond of drowned locusts]
-  after: It goes on fiddling with shiny, slippery legs, and looks puzzled that there is no sound.
+  after: "It goes on fiddling with shiny, slippery legs and looks puzzled, for there is no sound, and the locusts are gone."
 - name: Moving scarecrow
   concept: "A scarecrow whose coat is bulging with live locusts, its straw arms swinging a rusty pitchfork right across the way."
   kind: thing

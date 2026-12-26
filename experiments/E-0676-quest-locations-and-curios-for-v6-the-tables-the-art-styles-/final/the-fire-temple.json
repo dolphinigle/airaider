@@ -355,18 +355,18 @@
    "classic": "eternal flame"
   },
   {
-   "name": "Bowl of fire snakes",
-   "concept": "A stone bowl on a thick foot, three long snakes made of fire shooting out of it right across the path.",
-   "kind": "thing",
+   "name": "Writhing fire snakes",
+   "concept": "Three snakes of living fire, as long as boats, writhing right across the path and burning everybody who goes by.",
+   "kind": "animal",
    "skills": [
     [
      "Alchemy",
-     "throws in a powder that smothers every flame",
+     "throws a powder over them that smothers every flame",
      "Work"
     ],
     [
      "Magic",
-     "drowns the snakes in a ball of water",
+     "drowns them in a great ball of water",
      "Attack"
     ]
    ],
@@ -378,22 +378,22 @@
     "Priests' warm beds",
     "Hall of small flames"
    ],
-   "after": "The stone bowl is full of black, dead coals, and the snakes are gone."
+   "after": "Only three long, winding lines of black ash are left, without a spark."
   },
   {
-   "name": "Woman reading the smoke",
-   "concept": "A human woman with grey-painted eyelids, bending over a smoking copper bowl in which she sees the squad coming, a little bell in her hand.",
+   "name": "Woman giving fire to drink",
+   "concept": "A human woman with grey-painted eyelids holding a cup of liquid fire to a guard's lips, long flames already shooting out of his mouth.",
    "kind": "person",
    "skills": [
     [
      "Lore",
-     "explains to her that the picture in the smoke means something quite different",
+     "tells her that this cup is meant for dragons only, and she pours it out",
      "Talk"
     ],
     [
-     "Negotiation",
-     "buys a better future from her, in which nobody rings a bell",
-     "Talk"
+     "Ranged",
+     "shoots the cup out of her hand",
+     "Attack"
     ]
    ],
    "holds": [
@@ -403,7 +403,7 @@
     "Smoke tower",
     "Claw altar room"
    ],
-   "after": "She leans back with a mysterious smile, the bell upside down beside the bowl and the smoke gone."
+   "after": "The cup lies on the ground, its fire gone out, and the guard coughs up one last little cloud of smoke."
   },
   {
    "name": "Statue with burning swords",

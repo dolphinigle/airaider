@@ -455,18 +455,18 @@
    "words": null
   },
   {
-   "name": "Boiling potion",
-   "concept": "A fat glass kettle on three legs over a hot flame, purple potion boiling over and pouring in a smoking stream right across the way.",
+   "name": "Duelling spell books",
+   "concept": "Two spell books on two stands, one on each side of the path, hurling magic bolts at each other and everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "turns the flame down and stirs, as with milk that boils over",
+     "Lore",
+     "reads the closing word of each book aloud",
      "Work"
     ],
     [
-     "Survival",
-     "smothers the flame with sand",
+     "Roguery",
+     "sneaks up from behind and claps both shut",
      "Work"
     ]
    ],
@@ -477,8 +477,7 @@
     "Potion kitchen",
     "Workshop of strange inventions"
    ],
-   "after": "The flame is out, the potion lies still in the cracked kettle, and the way is dry.",
-   "words": null
+   "after": "Both books lie shut on their stands, a last wisp of smoke between their pages."
   },
   {
    "name": "Wizard's parrot",

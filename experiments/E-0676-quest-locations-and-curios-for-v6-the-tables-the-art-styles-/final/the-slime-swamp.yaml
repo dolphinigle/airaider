@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Frog hunters' hut", "Slime collector's camp", Field of giant bubbles]
   after: The angel stands upright with dark, folded hands, and the slimes are gone.
-- name: Burst gas bubble
-  concept: A big slime bubble on an old stump, burst open, thick yellow poison gas pouring out of it right across the path.
-  kind: thing
+- name: Hopping fat slimes
+  concept: Four green slimes as big as barrels, bouncing to and fro over the path like balls and landing on everybody who goes by.
+  kind: animal
   skills:
-  - [Ranged, "shoots a hole in its back, and the gas blows out the other way", Attack]
-  - [Magic, blows the gas high into the air with a spell, Attack]
+  - [Artistry, plays slower and slower until they fall asleep, Work]
+  - [Magic, puts all four to sleep with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Slow slime fall, Slime-filled stumps]
-  after: Only a few green rags of slime hang from the stump, and the gas is gone.
+  after: The four slimes lie in a row, as flat as pancakes, fast asleep.
 - name: Ghost with a lantern
   concept: The pale ghost of a boatman, swinging a green lantern that calls every slime in the swamp.
   kind: person

@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Organ room, Castle guard room]
   after: All three coffins are closed, each lid held shut by a row of thick iron nails.
-- name: Stone bat with darts
-  concept: A stone bat on a pedestal, as tall as a person, spitting a stream of sharp darts out of its mouth right across the path.
-  kind: thing
+- name: Axe-swinging suits of armour
+  concept: Two empty suits of black armour, one on each side of the path, chopping their long axes down across it by turns.
+  kind: person
   skills:
-  - [Ranged, throws a stone that sticks fast in its mouth, Attack]
-  - [Mining, hammers a stone into its mouth from the side, Work]
+  - [Leadership, "calls \"At ease!\" like the lord of the castle", Talk]
+  - [Magic, lets all their joints rust tight with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Castle drawbridge, Spiral stair tower, Cliff road]
-  after: A big stone is stuck in its mouth, and no dart can come out.
+  after: The two suits of armour stand straight and still, their axes held upright.
 - name: Bat with a letter
   concept: A bat as big as a goose on a wooden perch, a sealed letter tied to its leg, ready to fly for help.
   kind: animal

@@ -383,17 +383,17 @@
   },
   {
    "name": "False blind beggar",
-   "concept": "A ragged man with a begging bowl, peeping over his dark glasses with sharp eyes, a whistle already between his lips.",
+   "concept": "A ragged man with dark glasses holding his long coat open, its lining full of shining knives, two grinning thieves already helping themselves.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "pays him to be really blind for an hour",
+     "buys the whole coat from him, knives and all, and he buttons it up",
      "Talk"
     ],
     [
-     "Spirit",
-     "offers to heal his eyes with a prayer in front of everyone",
+     "Tailoring",
+     "sews the coat shut up to his chin in no time",
      "Work"
     ]
    ],
@@ -404,7 +404,7 @@
     "Back alley",
     "Canal bridge"
    ],
-   "after": "He sits with his dark glasses pushed up tight and looks the other way, the whistle lying in his bowl."
+   "after": "His coat is closed up to his chin, and the two thieves stand there with empty hands."
   },
   {
    "name": "Angry debt collector",

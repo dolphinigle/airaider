@@ -355,19 +355,19 @@
    "after": "The salt shaker lies there empty, and the slime is only a wrinkled little raisin."
   },
   {
-   "name": "Bursting lemonade bottle",
-   "concept": "A giant lemonade bottle on its side, shooting a roaring jet of lemonade and hard sugar lumps right across the path.",
+   "name": "Rolling peppermint wheels",
+   "concept": "Three striped peppermint wheels as high as people, rolling to and fro on the path and running everybody over.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "knocks a hole in its bottom, and it runs dry at the back",
+     "Cooking",
+     "pours hot caramel before them until they stick fast",
      "Work"
     ],
     [
-     "Ranged",
-     "shoots a hole in its bottom from far away, and it runs dry at the back",
-     "Attack"
+     "Alchemy",
+     "pours out a syrup that hardens at once",
+     "Work"
     ]
    ],
    "holds": [
@@ -377,7 +377,7 @@
     "Waffle bridge",
     "Giant sweet shop"
    ],
-   "after": "The bottle lies there empty and still, without one bubble in it."
+   "after": "The three peppermint wheels stand still, stuck fast in a yellow lump of caramel."
   },
   {
    "name": "Gingerbread trumpeter",

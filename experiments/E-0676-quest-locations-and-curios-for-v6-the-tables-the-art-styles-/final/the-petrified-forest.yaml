@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Striped hills, Rainbow logs]
   after: The stone is empty, with a heap of broken eggshells beside it.
-- name: Warden in a hammock
-  concept: An elf warden, red as a lobster from the sun, snoring in a hammock between two poles, his bow and arrows dropped on the ground.
-  kind: person
+- name: Crystal burning glass
+  concept: A big round crystal on a stand, its hot sunbeam falling on a stack of the elf wardens' bows and arrows, which begins to burn.
+  kind: thing
   skills:
-  - [Survival, "ties the hammock shut with a hunter's knot and takes the bow", Work]
-  - [Doctor, "drips a sleeping potion into his open mouth, ties him in and takes the bow", Work]
+  - [Survival, turns the crystal until the beam is as thin and hot as can be, Work]
+  - [Doctor, "wipes the crystal as clean as a pair of spectacles, and the beam burns twice as hot", Work]
   holds: [next fight easier]
   rooms: [Green awning camp, Stone log gully]
-  after: The hammock is tied shut around him like a sausage, only his red, snoring nose looks out, and his bow and arrows are gone.
-- name: Coughing stone tree
-  concept: An old stone tree with a face, coughing thick clouds of sharp stone splinters right across the way.
-  kind: person
+  after: The crystal stands there dull and sooty, and of the bows and arrows only a heap of ashes is left.
+- name: Giant woodpecker
+  concept: A woodpecker as big as a person, hammering at a stone tree so wildly that sharp chips of stone fly right across the way.
+  kind: animal
   skills:
-  - [Doctor, gives it a bucket of cough syrup, Work]
-  - [Nature, "gives it water, the first in ten thousand years", Work]
+  - [Nature, lays a rotten log full of fat beetles at its feet, Work]
+  - [Animal Handling, lures it over to a rotten log full of fat beetles, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Drifts of stone leaves, Rainbow logs, Crystal-lined log]
-  after: The stone tree smiles with closed eyes, and nothing comes out of its mouth.
+  after: The woodpecker sits on a rotten log and swallows one fat beetle after the other.
 - name: Warden with ringing stones
   concept: An elf man in leaf-green leather behind a frame of hanging stone bars, two hammers raised to ring the alarm.
   kind: person

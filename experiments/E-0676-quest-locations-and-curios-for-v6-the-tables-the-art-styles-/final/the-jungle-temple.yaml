@@ -158,14 +158,14 @@ curios:
   after: All five blowpipes are plugged with dirty cloth, and his cheeks look fuller than ever.
   classic: poison dart statue
 - name: Snake charmer
-  concept: A woman in green silk with a live python around her shoulders, playing a flute to wake every snake in the temple.
+  concept: "A woman in green silk playing a flute, two giant cobras with spread hoods already rising out of the baskets beside her."
   kind: person
   skills:
   - [Negotiation, promises her that nobody will hurt her snakes, Talk]
   - [Artistry, claps a wrong beat until she loses the tune, Work]
   holds: ["danger: next fight harder"]
   rooms: [Snake mouth door, Terrace of stone bells]
-  after: She has lowered the flute and smiles a little, and the python sleeps around her shoulders.
+  after: "She has lowered the flute and smiles a little, and the two cobras sleep, rolled up in their baskets."
 - name: Crocodile in a pit
   concept: A pit in the path under a torn straw mat, a crocodile shooting up out of it and snapping at whoever walks by.
   kind: thing

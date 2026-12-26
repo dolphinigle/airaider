@@ -406,18 +406,18 @@
    "after": "He kneels at the smooth mound with his jug upside down and empty, and no fingers are left."
   },
   {
-   "name": "Skeleton shieldmaiden",
-   "concept": "A skeleton in rusty mail, with a long grey braid and a round shield, swinging her axe at everybody who comes along the path.",
+   "name": "Whirling round shield",
+   "concept": "A round painted shield with a sharp iron rim, spinning on its edge like a top and cutting at everybody who passes.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "knocks her to pieces with one good blow",
+     "knocks it flat with one blow",
      "Attack"
     ],
     [
-     "Spirit",
-     "lets her soul go home, and the bones fall apart",
+     "Ranged",
+     "hits it right in the middle with an arrow, and it falls over",
      "Attack"
     ]
    ],
@@ -429,7 +429,7 @@
     "Sea chest chamber",
     "Row of planted oars"
    ],
-   "after": "Only a heap of bones is left, with the shield lying on top."
+   "after": "The shield lies flat on the ground and does not move any more."
   },
   {
    "name": "Grave door slab",

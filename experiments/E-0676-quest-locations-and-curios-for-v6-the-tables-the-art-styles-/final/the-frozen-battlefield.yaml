@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Snow trench, "General's tent"]
   after: He sits on the drum with his helmet in his lap and a little white flag in his hand, and the snow is smooth.
-- name: Skeleton war horse
-  concept: The skeleton of a war horse in rusty horse armour, standing across the path and kicking its iron shoes at whoever walks by.
-  kind: animal
+- name: Ram without soldiers
+  concept: "An old battering ram on wheels, its iron ram's head swinging out at everybody who passes, without a soldier near it."
+  kind: thing
   skills:
-  - [Animal Handling, catches its bridle and speaks to it softly, Talk]
-  - [Smithing, pulls the crooked nail out of its horseshoe, Work]
+  - [Melee, chops through its ropes with two blows, Attack]
+  - [Ranged, shoots through its ropes, Attack]
   holds: ["danger: one injury"]
   rooms: [Arrow wood, River of wagons]
-  after: It stands calmly on all four legs with its head lowered.
+  after: "The heavy beam lies on the ground between the wheels, its iron head in the snow."
 - name: Fallen siege tower
   concept: A huge wooden siege tower, fallen on its side and closing the whole way like a wall, its big wheels in the air.
   kind: thing

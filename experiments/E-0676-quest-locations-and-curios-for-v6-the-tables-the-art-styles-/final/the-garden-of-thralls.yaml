@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Avenue of pedestals, Purple rose beds]
   after: The fountain runs with clear water, the crystal is gone, and both guards sit on its edge with dark, open collars, yawning.
-- name: Hedge hedgehog
-  concept: A hedge clipped into a giant hedgehog, shooting long green thorns from its bristling back right across the way.
+- name: Wild croquet mallets
+  concept: Six croquet mallets swinging by themselves over the path, whacking heavy wooden balls at everybody who goes by.
   kind: thing
   skills:
-  - [Nature, "clips off the thorns in the right order, as a gardener would", Work]
-  - [Magic, burns off all the thorns with one quick flame, Attack]
+  - [Athletics, catches one after another and puts it in the rack, Work]
+  - [Magic, sends them all flying back into their rack, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Hedge dancer lawn, Lantern hedge maze]
-  after: "It is a round, smooth green hedgehog without a single thorn."
+  after: All six mallets stand still in their wooden rack, the balls in a row below them.
 - name: Razor peacock
   concept: A purple peacock as tall as a person, standing on the path and slashing at everyone who passes with its tail of steel blades.
   kind: animal

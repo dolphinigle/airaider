@@ -149,15 +149,15 @@ curios:
   holds: [next fight easier]
   rooms: [Towel laundry, Boiler cellar]
   after: The jug of the marble nymph is empty, and the golden glow is gone.
-- name: Basket of cracking stones
-  concept: An iron basket of red-hot bath stones, cracking and shooting sharp hot splinters to all sides.
+- name: Sliding bathtubs
+  concept: Three marble bathtubs full of hot water, sliding wildly to and fro over the path and ramming everybody.
   kind: thing
   skills:
-  - [Smithing, closes the air flap under the basket and lets the stones cool slowly, Work]
-  - [Magic, cools them down with a gentle spell, Attack]
+  - [Athletics, tips over one after the other, Work]
+  - [Magic, tips all three over with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Towel laundry, Steam room]
-  after: The stones lie in the basket, grey, cold and quiet.
+  after: The three marble bathtubs lie upside down and still, with water all around them.
 - name: Whipping towels
   concept: A wooden towel stand whose wet towels, alive with purple threads of light, whip out right across the way at everyone who passes.
   kind: thing
@@ -169,14 +169,14 @@ curios:
   rooms: [Cold pool, Changing hall]
   after: "The towels hang there limp and neat, and the threads of light are gone."
 - name: Enchantress with perfume
-  concept: A red-haired woman in purple velvet on a marble stool, squeezing a big perfume bottle whose scent calls all her thralls.
+  concept: "A red-haired woman in purple velvet spraying perfume over two sleepy thralls, whose eyes already glow purple and who lift their spears."
   kind: person
   skills:
   - [Cooking, "offers her homemade toffee, and she puts the bottle down to eat", Work]
   - [Negotiation, trades her a box of toffee for a promise to stop, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Steam room, Perfume store]
-  after: She sits there with bulging cheeks, a box of toffee in her lap, and the bottle stands closed beside her.
+  after: "She sits there with bulging cheeks, a box of toffee in her lap and the bottle closed beside her, and the two thralls sleep."
 - name: Bronze wheel door
   concept: "A heavy round-topped bronze door in a marble frame, locked with three big wheels like a boiler."
   kind: thing

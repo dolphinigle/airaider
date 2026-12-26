@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Bell tower, "Nuns' dining hall"]
   after: The font is dry and its shine is gone, and only the burnt glove lies on its edge.
-- name: Black candles
-  concept: A tall iron stand with nine black candles, long purple flames shooting out of them right across the path.
-  kind: thing
+- name: Nuns' pillow fight
+  concept: Three pale vampire nuns in a wild pillow fight on the path, swinging pillows full of stones and hitting everybody who goes by.
+  kind: person
   skills:
-  - [Ranged, shoots the burning wicks off one after the other, Attack]
-  - [Magic, blows them all out with a gust of wind, Attack]
+  - [Intimidation, "roars \"Bedtime!\" like the abbess", Angry]
+  - [Magic, puts all three to sleep with a spell, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Nuns' writing room", Coffin dormitory]
-  after: All nine candles are out, and the way in front of them is clear.
+  rooms: [Black cloister, Coffin dormitory]
+  after: The three nuns lie in a row, their heads on their pillows, their eyes shut.
 - name: Vampire abbess
   concept: A pale abbess with fangs, reading loudly from a black book, a dead knight already climbing out of a coffin beside her.
   kind: person

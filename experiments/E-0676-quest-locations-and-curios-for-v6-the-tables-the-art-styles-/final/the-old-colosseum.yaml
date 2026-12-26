@@ -139,14 +139,14 @@ curios:
   rooms: [Spiked fighting pit, Cage cellar]
   after: The bucket is empty, and the used towels lie over the stool.
 - name: Keg of strength potion
-  concept: A small keg on a stand with a flexed arm painted on it, red steam curling from its tap, and an iron cup.
+  concept: A small iron-bound keg on a stand, glowing red potion dripping from its tap, and beside it a thick iron bar tied into a knot.
   kind: thing
   skills:
   - [Alchemy, thins it to the right strength and gives everyone a cup, Work]
   - [Lore, "knows how much is good for whom, and fills the cup for each", Work]
   holds: [next fight easier]
   rooms: [Ramp to the sand, Grill stalls in arches]
-  after: The tap hangs open over the empty cup, and the red steam is gone.
+  after: The keg is dark and empty with its tap hanging open, and the knotted iron bar still lies beside it.
   classic: potion of strength
 - name: Net-throwing machine
   concept: A wooden machine with two long arms, flinging one net full of iron hooks after another right across the way.

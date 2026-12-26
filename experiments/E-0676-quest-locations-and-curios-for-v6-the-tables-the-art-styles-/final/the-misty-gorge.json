@@ -329,18 +329,18 @@
    "after": "She kneels there with a contented smile, her hands folded on the closed case."
   },
   {
-   "name": "Guards in a net",
-   "concept": "Three palace guards helplessly tangled up in a big fishing net, their arms, legs and halberds sticking out of it.",
-   "kind": "person",
+   "name": "Guards on a net",
+   "concept": "A big fishing net spread flat between four bent bamboo poles, two palace guards sitting right in the middle of it, eating noodles.",
+   "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots the edge of the net fast to the ground",
+     "shoots the peg away, and the poles spring up with the net",
      "Attack"
     ],
     [
      "Smithing",
-     "nails the edge of the net down with iron pegs",
+     "knocks the iron pin out, and the poles spring up with the net",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Dragon boat shed",
     "Bird fishers' bank"
    ],
-   "after": "The three sit in the net back to back with sour faces, its edge pinned to the ground and their halberds gone."
+   "after": "The poles stand upright, and the two guards hang between them in the net, noodles all over their heads."
   },
   {
    "name": "Wild red sail",
@@ -380,19 +380,19 @@
    "after": "The sail is wound tightly around the mast and does not move."
   },
   {
-   "name": "Court painter",
-   "concept": "A court lady at a small easel, painting wanted posters with the faces of the squad, a high stack of finished ones beside her.",
+   "name": "Guard with a strength charm",
+   "concept": "A court lady sticking a glowing red paper charm on a thin guard's back, who is already lifting a huge boulder with one hand.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "helps her with a few strokes, until every face has turned into a fat duck",
+     "turns the signs on the charm into a fat duck with a few strokes",
      "Work"
     ],
     [
-     "Negotiation",
-     "orders pictures of a fat duck from her instead, for good money",
-     "Talk"
+     "Roguery",
+     "creeps up and swaps the charm for a picture of a fat duck",
+     "Walk"
     ]
    ],
    "holds": [
@@ -402,7 +402,7 @@
     "Houses on the cliff",
     "Boat haulers' path"
    ],
-   "after": "She smiles proudly beside her easel, and every poster shows nothing but a fat duck."
+   "after": "The boulder lies on the ground, and the thin guard leans on it, panting, with a picture of a fat duck on his back."
   },
   {
    "name": "Dragon with a fishhook",
@@ -432,7 +432,7 @@
   },
   {
    "name": "Ferrywoman wants a coin",
-   "concept": "A broad orc ferrywoman standing before her bamboo raft with her pole held crosswise, one empty hand held out for a coin.",
+   "concept": "A broad orc ferrywoman before her big bamboo raft, set up on its edge right across the way, one hand held out for a coin.",
    "kind": "person",
    "skills": [
     [
@@ -454,7 +454,7 @@
     "Bird fishers' bank",
     "Chain bridge narrows"
    ],
-   "after": "She holds the pole upright and waves the squad past with a friendly grin.",
+   "after": "The raft lies flat on the ground, and she waves the squad across it with a friendly grin.",
    "classic": "ferryman who wants a coin"
   }
  ]

@@ -329,17 +329,17 @@
   },
   {
    "name": "Cannon on a turntable",
-   "concept": "A heavy black cannon on a round iron track, turned with its back to the merfolk and its mouth to the empty sea.",
+   "concept": "A heavy black cannon on a round iron track, already turned halfway, its mouth almost pointing at the merfolk's guard tower of pink coral.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "pushes it all the way round on its track, against the merfolk",
+     "pushes it round the last bit of its track and fires",
      "Work"
     ],
     [
      "Ranged",
-     "turns it round and aims it exactly at the merfolk's stairs",
+     "turns it round the last bit, takes careful aim and fires",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Round cannon gallery",
     "Flooded sea gate"
    ],
-   "after": "The cannon has been turned right round on its track and points the other way, ready with a fresh fuse.",
+   "after": "The cannon points straight ahead and smokes, and the guard tower is a heap of broken pink coral.",
    "classic": "cannon to turn round"
   },
   {
@@ -379,18 +379,18 @@
    "after": "The octopus sits on its heap and turns a closed jar round and round with all its arms."
   },
   {
-   "name": "Merman with a spyglass",
-   "concept": "A merman lookout staring through a long brass spyglass on a stand, with an alarm horn ready on his belt.",
+   "name": "Crab with iron claws",
+   "concept": "A merman smith screwing long iron blades onto the claws of a giant crab, which already snaps them like two huge scissors.",
    "kind": "person",
    "skills": [
     [
-     "Artistry",
-     "paints a calm, empty sea and sticks it on the end of the glass",
+     "Smithing",
+     "loosens the screws again as fast as he can turn them",
      "Work"
     ],
     [
      "Roguery",
-     "creeps up and sticks a postcard of the sea on the end of the glass",
+     "creeps up and steals all his screws",
      "Walk"
     ]
    ],
@@ -401,7 +401,7 @@
     "Fort roof",
     "Spiral cannon ramp"
    ],
-   "after": "He looks very contentedly at a small picture of a calm sea, which is stuck to the end of his spyglass."
+   "after": "The iron blades lie on the ground, the crab has plain claws, and the merman scratches his head."
   },
   {
    "name": "Fencer with a swordfish",

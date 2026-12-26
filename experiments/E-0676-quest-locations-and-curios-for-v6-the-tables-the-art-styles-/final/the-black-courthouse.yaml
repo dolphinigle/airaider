@@ -149,15 +149,15 @@ curios:
   holds: [next fight easier]
   rooms: [Hall of the broken clock, "Lawyers' wooden booths"]
   after: They hug the stone post from both sides, all four hands locked together, and sulk.
-- name: Cabinet of burning files
-  concept: A tall iron filing cabinet, its drawers flying open, a stream of burning files and red sparks shooting out right across the way.
+- name: Punching filing cabinet
+  concept: A tall iron filing cabinet, its long heavy drawers shooting out and back again by turns and ramming everybody who goes by.
   kind: thing
   skills:
-  - [Nature, "lets a short, heavy rain fall on it", Attack]
-  - [Magic, covers it with a thick cap of snow, Attack]
+  - [Crafting, turns the little key that locks all the drawers, Work]
+  - [Athletics, leans against all the drawers and turns the key, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Black courthouse front, Stone hammer square]
-  after: The drawers of the iron cabinet hang open, full of wet black ashes, with a thin thread of smoke above them.
+  after: All the drawers of the cabinet are shut, a little key in its lock.
 - name: Devil lawyer
   concept: A thin red devil in a black gown, a long list of charges in his hand, blowing a silver whistle with puffed cheeks.
   kind: person
@@ -177,7 +177,7 @@ curios:
   rooms: ["Judges' wig room", Stone hammer square, Hall of the accused]
   after: She stands still without her blindfold, the sword lowered, and looks rather embarrassed.
 - name: Fallen stone hammer
-  concept: A judge's hammer of black stone, as long as a wagon, lying right across the way.
+  concept: "A judge's hammer of black stone, as long as a wagon and higher than a person, lying right across the way."
   kind: thing
   skills:
   - [Mining, finds the crack in its handle and splits it in two, Work]

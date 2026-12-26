@@ -149,15 +149,15 @@ curios:
   holds: [next fight easier]
   rooms: [Cannon terrace, Golden guard room]
   after: She smiles with wet cheeks in a plain travelling cloak, a bag on her back, her golden armour in a heap beside her.
-- name: Boiling lion fountain
-  concept: A marble lion on a stone block, spitting a thick jet of boiling water and steam right across the way.
-  kind: thing
+- name: Servants with giant fans
+  concept: Two palace servants on the path, swinging palm-leaf fans as big as sails and sweeping everybody who goes by off their feet.
+  kind: person
   skills:
-  - [Smithing, turns the stuck valve behind its ear with a wrench, Work]
-  - [Alchemy, throws a cooling powder into its mouth, Work]
+  - [Negotiation, tells them that the prince has gone to bathe, Talk]
+  - [Leadership, gives them the rest of the day off, Talk]
   holds: ["danger: everyone is hurt"]
   rooms: [Stair of running water, Blue tile gate]
-  after: One thin stream of clear, cold water runs from the lion's mouth, without any steam.
+  after: The two servants sit on the ground and rest, their giant fans lying beside them.
 - name: Loud court poet
   concept: A man in a purple cloak with a feather pen and a long scroll, loudly reciting a poem about the squad breaking into the palace.
   kind: person

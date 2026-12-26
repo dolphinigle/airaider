@@ -407,18 +407,18 @@
    "after": "She sits on the upturned trough with her arms folded, the feed spilled and dull, and the monster beside her is as small as a cat."
   },
   {
-   "name": "Eight-legged camel",
-   "concept": "A purple camel with eight legs on the path, shooting out its long neck and biting at everybody who passes with long, sharp teeth.",
-   "kind": "animal",
+   "name": "Slapping cactus",
+   "concept": "A purple cactus on the path with round flat leaves like paddles, slapping its long prickles into everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Survival",
-     "gives it the sign that desert people teach their camels, and it kneels down",
+     "Tailoring",
+     "sews a thick cover for every leaf",
      "Work"
     ],
     [
-     "Animal Handling",
-     "scratches its neck and clicks softly, until it kneels down",
+     "Survival",
+     "wraps every leaf in a piece of old blanket",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Bent cactus field",
     "Glass dunes"
    ],
-   "after": "It kneels on the ground with all eight legs folded under it, chewing calmly, its mouth shut."
+   "after": "Every leaf is wrapped in thick cloth and hangs down quietly."
   },
   {
    "name": "Bone gate",

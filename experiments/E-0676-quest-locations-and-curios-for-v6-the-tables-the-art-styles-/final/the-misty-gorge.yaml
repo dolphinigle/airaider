@@ -137,15 +137,15 @@ curios:
   holds: [heals the squad]
   rooms: [Kitchen boat, Houses on the cliff]
   after: She kneels there with a contented smile, her hands folded on the closed case.
-- name: Guards in a net
-  concept: Three palace guards helplessly tangled up in a big fishing net, their arms, legs and halberds sticking out of it.
-  kind: person
+- name: Guards on a net
+  concept: A big fishing net spread flat between four bent bamboo poles, two palace guards sitting right in the middle of it, eating noodles.
+  kind: thing
   skills:
-  - [Ranged, shoots the edge of the net fast to the ground, Attack]
-  - [Smithing, nails the edge of the net down with iron pegs, Work]
+  - [Ranged, "shoots the peg away, and the poles spring up with the net", Attack]
+  - [Smithing, "knocks the iron pin out, and the poles spring up with the net", Work]
   holds: [next fight easier]
   rooms: [Dragon boat shed, "Bird fishers' bank"]
-  after: The three sit in the net back to back with sour faces, its edge pinned to the ground and their halberds gone.
+  after: The poles stand upright, and the two guards hang between them in the net, noodles all over their heads.
 - name: Wild red sail
   concept: A ribbed red sail on a short mast, whirling in the storm and beating its heavy wooden pole right across the path.
   kind: thing
@@ -155,15 +155,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Cliff of hanging coffins, Rope ferry landing, Chain bridge narrows]
   after: The sail is wound tightly around the mast and does not move.
-- name: Court painter
-  concept: A court lady at a small easel, painting wanted posters with the faces of the squad, a high stack of finished ones beside her.
+- name: Guard with a strength charm
+  concept: "A court lady sticking a glowing red paper charm on a thin guard's back, who is already lifting a huge boulder with one hand."
   kind: person
   skills:
-  - [Artistry, "helps her with a few strokes, until every face has turned into a fat duck", Work]
-  - [Negotiation, "orders pictures of a fat duck from her instead, for good money", Talk]
+  - [Artistry, "turns the signs on the charm into a fat duck with a few strokes", Work]
+  - [Roguery, "creeps up and swaps the charm for a picture of a fat duck", Walk]
   holds: ["danger: next fight harder"]
   rooms: [Houses on the cliff, "Boat haulers' path"]
-  after: She smiles proudly beside her easel, and every poster shows nothing but a fat duck.
+  after: "The boulder lies on the ground, and the thin guard leans on it, panting, with a picture of a fat duck on his back."
 - name: Dragon with a fishhook
   concept: A small green river dragon on the path, a big fishhook stuck in its lip, thrashing about and biting everyone who passes.
   kind: animal
@@ -174,12 +174,12 @@ curios:
   rooms: ["River god's cave", "Boat haulers' path", Dragon boat shed]
   after: It lies there peacefully with its chin on the ground, and the hook is gone.
 - name: Ferrywoman wants a coin
-  concept: A broad orc ferrywoman standing before her bamboo raft with her pole held crosswise, one empty hand held out for a coin.
+  concept: "A broad orc ferrywoman before her big bamboo raft, set up on its edge right across the way, one hand held out for a coin."
   kind: person
   skills:
   - [Roguery, pays her with a coin on a thread, Work]
   - [Leadership, "hires her as the company's own ferrywoman for the day", Talk]
   holds: ["danger: the quest ends"]
   rooms: [Rope ferry landing, "Bird fishers' bank", Chain bridge narrows]
-  after: She holds the pole upright and waves the squad past with a friendly grin.
+  after: "The raft lies flat on the ground, and she waves the squad across it with a friendly grin."
   classic: ferryman who wants a coin

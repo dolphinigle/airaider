@@ -406,18 +406,18 @@
    "after": "He sits with folded arms beside the wet black ashes, the soaked blanket lying on them."
   },
   {
-   "name": "Boxing bear totem",
-   "concept": "A living totem carved like a standing bear on the path, boxing with two heavy wooden paws at whoever comes along.",
+   "name": "Drumsticks without a drummer",
+   "concept": "Two enchanted drumsticks as long as arms, flying above a burst drum and drumming on the head of everybody who passes.",
    "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "chops both wooden paws off",
-     "Attack"
+     "Tailoring",
+     "sews a new skin onto their burst drum",
+     "Work"
     ],
     [
      "Crafting",
-     "ducks and pulls the pegs out of its shoulders",
+     "stretches a new hide over their burst drum",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Totem carvers' yard",
     "Fallen old totems"
    ],
-   "after": "The wooden bear stands still with a puzzled face, both its paws lying at its feet."
+   "after": "The two drumsticks lie quietly on their drum, which has a fine new skin."
   },
   {
    "name": "Row of stubborn totems",

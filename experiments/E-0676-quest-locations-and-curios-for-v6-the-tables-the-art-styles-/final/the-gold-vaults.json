@@ -381,18 +381,18 @@
    "after": "The keyhole is plugged with grey clay, and the air around the chest is clear."
   },
   {
-   "name": "Vault clerk with bell",
-   "concept": "A strict elf woman in round glasses at a high writing desk, one finger already on the button of an alarm bell.",
+   "name": "Clerk feeding a guard statue",
+   "concept": "A strict elf woman in round glasses dropping gold coins into the slot of a golden guard statue, which already lifts its huge axe.",
    "kind": "person",
    "skills": [
     [
-     "Lore",
-     "fills in the visitors' form without a single mistake",
-     "Talk"
+     "Cooking",
+     "stops the slot up with a lump of sticky honey cake",
+     "Work"
     ],
     [
-     "Cooking",
-     "puts a warm honey cake on her desk, for her break starts right now",
+     "Crafting",
+     "stops the slot up with a lump of brown wax",
      "Work"
     ]
    ],
@@ -403,7 +403,7 @@
     "Waiting hall",
     "Contract archive"
    ],
-   "after": "She stamps a paper with a deeply satisfied smile, the bell pushed aside."
+   "after": "A brown lump fills the slot, the statue stands stiff with its axe on the ground, and she looks at the coin in her hand."
   },
   {
    "name": "Clockwork guard dragon",

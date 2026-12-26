@@ -407,19 +407,19 @@
    "after": "He stands on his stilts with a friendly smile, bowing low, and the rattle is stuck in his belt."
   },
   {
-   "name": "Hissing guard lynx",
-   "concept": "A big lynx with a red collar, leaping out on its long chain right across the path and slashing with all its claws.",
-   "kind": "animal",
+   "name": "Boaster with a hammer",
+   "concept": "A boastful orc man at a strength game with a bell, swinging his wooden hammer so far back that it hits everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "speaks softly to it and scratches it behind the ears",
-     "Talk"
+     "Athletics",
+     "rings the bell with one easy blow",
+     "Work"
     ],
     [
-     "Cooking",
-     "throws it a freshly fried fish",
-     "Work"
+     "Melee",
+     "rings the bell with the bare fist",
+     "Attack"
     ]
    ],
    "holds": [
@@ -430,7 +430,7 @@
     "Potion shop",
     "Lantern maker's tent"
    ],
-   "after": "It sits at the foot of the post with half-closed eyes and washes its face with one paw."
+   "after": "He stares at the bell with his mouth open, the hammer on the ground beside him."
   },
   {
    "name": "Collapsed silk tent",

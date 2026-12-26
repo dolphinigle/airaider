@@ -146,15 +146,15 @@ curios:
   holds: [next fight easier]
   rooms: [Gorge mouth, Rope bridges]
   after: The block and the stone warrior in it lie on the ground in two clean halves.
-- name: Acid-spitting toad
-  concept: A stone toad as big as a cow, a jet of green acid spraying out of its wide mouth right across the way.
+- name: Clashing stone rams
+  concept: Two stone rams, one on each side of the path, charging and crashing their heads together in the middle again and again.
   kind: thing
   skills:
-  - [Mining, digs up the pipe behind it and hammers it flat, Work]
-  - [Alchemy, throws in white powder that turns the acid into chalk, Work]
+  - [Mining, drives stone wedges in front of their hooves, Work]
+  - [Crafting, jams stone wedges in front of their hooves, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Beasts in the river, Vine curtain]
-  after: The toad's mouth is dry, with only a green stain on its lips.
+  after: The two rams stand still, one on each side, with stone wedges in front of their hooves.
 - name: Turning stone heads
   concept: Three stone heads stacked on each other like a pillar, turning after the squad with red glowing eyes and shouting for the guards.
   kind: thing
@@ -164,15 +164,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Laughing cliff face, Crack of claws, Gorge mouth]
   after: All three heads look backwards, their mouths are shut, and their eyes have gone dark.
-- name: Snake around an idol
-  concept: A huge green snake wound around a stone idol, striking out over the path with bare fangs at everybody who goes by.
-  kind: animal
+- name: Nodding stone idol
+  concept: "A sitting stone idol, its giant loose head swinging down again and again and butting everybody who passes."
+  kind: thing
   skills:
-  - [Nature, "breathes cold mist over it, for cold makes snakes sleepy", Attack]
-  - [Animal Handling, strokes its back slowly until it lays its head down, Work]
+  - [Ranged, throws a wooden wedge under its chin just as the head goes up, Attack]
+  - [Crafting, pushes a wooden wedge under its chin, Work]
   holds: ["danger: one injury"]
   rooms: [Vine curtain, Monster pillar hall]
-  after: It lies asleep in a neat coil around the foot of the idol.
+  after: "Its head stands upright and still, a thick wooden wedge under its chin."
 - name: Door with four animals
   concept: "A shut stone door in its frame, a riddle carved above it, with four handles: a fish, a lion, an owl and a snake."
   kind: thing

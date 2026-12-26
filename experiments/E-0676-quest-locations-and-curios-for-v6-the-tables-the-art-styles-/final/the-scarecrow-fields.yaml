@@ -148,23 +148,23 @@ curios:
   rooms: [Low corn tunnel, Flattened corn circle, Field of empty graves]
   after: "The scarecrow angel hangs on its pole as plain straw, and its light has gone out."
 - name: Wild threshing drum
-  concept: "A wooden drum with iron teeth on a cart, spinning wildly by itself and throwing sharp splinters in all directions."
+  concept: A wooden drum with iron teeth on a cart, spinning wildly by itself and throwing sharp splinters in all directions.
   kind: thing
   skills:
   - [Crafting, waits for the right moment and cuts its driving belt, Work]
   - [Ranged, shoots right through its driving belt, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Slatted corn barn, Flattened corn circle]
-  after: "The drum stands still, with its torn belt hanging down."
+  after: The drum stands still, with its torn belt hanging down.
 - name: Crow on a scarecrow
-  concept: "A big black crow with red eyes on a scarecrow's hat, its beak wide open, screaming for the zombies."
+  concept: "A big black crow with red eyes screaming on a scarecrow's hat, a zombie already pushing his head and arms out of the field below."
   kind: animal
   skills:
   - [Animal Handling, "holds out a whole corn cob, and it bites much too hard", Work]
   - [Ranged, throws a corn cob right into its open beak, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Dead cornfield, Field of empty graves]
-  after: It sits there in silence with a corn cob stuck in its beak.
+  after: "It sits there in silence with a corn cob stuck in its beak, and the field below is smooth."
   classic: crow that screams
 - name: Walking scarecrow
   concept: "A scarecrow with burning eyes in front of its empty post, slashing right across the way with a rusty sickle in each straw hand."

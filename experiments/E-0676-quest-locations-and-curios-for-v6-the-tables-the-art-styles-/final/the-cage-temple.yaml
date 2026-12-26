@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Court of caged gods, White temple roof]
   after: The chains lie at her feet, and her white stone face is smiling.
-- name: Listening guard
-  concept: A blind wolfkin guard with pricked ears, sitting on a stool with one hand on an alarm bell and listening to every step.
+- name: Guard letting out a lion
+  concept: "A wolfkin guard opening a golden cage, out of which a huge white lion is already pushing its roaring head and one paw."
   kind: person
   skills:
-  - [Artistry, "coos like a dove, and he thinks that nobody is there", Work]
-  - [Magic, swallows every sound with a spell, Attack]
+  - [Melee, "kicks the cage door shut and breaks the key off in the lock", Attack]
+  - [Intimidation, "roars so loudly that he slams the door and breaks the key off in fright", Angry]
   holds: ["danger: next fight harder"]
   rooms: ["Slavers' painted bedroom", "Oracle's cave", Caged temple front]
-  after: He leans back with drooping ears and a smile, both hands behind his head.
+  after: "The cage is shut tight with the lion inside, half a key sticks in the lock, and the guard looks at the other half."
 - name: Falling cage
   concept: A heavy iron cage crashing down from a high wooden frame right onto the path, dust and stone chips flying up.
   kind: thing

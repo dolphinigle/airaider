@@ -157,24 +157,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Old dwarf tavern, Dwarf city gate, Lever and gear room]
   after: The machine stands still, with a stone mug stuck between its wheels.
-- name: Dwarf guard's ghost
-  concept: The pale blue ghost of a broad dwarf guard with a long beard, holding a big war horn just below his lips.
+- name: Ghost putting on armour
+  concept: "The pale blue ghost of a dwarf guard slipping into a huge empty suit of armour, whose iron fists already close around an axe."
   kind: person
   skills:
   - [Spirit, "kneels down and prays with him for the dead of his city", Work]
   - [Lore, "greets him with the old password of the dwarf guards", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Dwarf city gate, Chasm of bridges, Old dwarf tavern]
-  after: He stands at ease with a friendly smile and a hand on his heart, and the horn hangs at his belt.
-- name: Giant mole
-  concept: "A black mole as big as a bear, sticking out of a mound of earth and slashing right across the way with claws like shovels."
-  kind: animal
+  after: "The armour lies empty on the ground, and the ghost stands beside it with a friendly smile and a hand on his heart."
+- name: Hopping rock drill
+  concept: "A dwarf-built steam drill on three iron legs, hopping about on the path and hammering its point down on everybody's toes."
+  kind: thing
   skills:
-  - [Animal Handling, "taps on the ground like another mole, and it digs away to look for it", Work]
-  - [Nature, "pushes garlic into the mound, for moles cannot stand the smell", Work]
+  - [Smithing, shuts its steam tap with a pair of tongs, Work]
+  - [Ranged, shoots through its steam hose, Attack]
   holds: ["danger: one injury"]
   rooms: [Mushroom terraces, Glittering gem tunnel]
-  after: Only the mound of earth is left, and its hole is closed.
+  after: "It stands still with bent legs, a last little cloud of steam above it."
 - name: Giant padlock
   concept: A double iron gate between two stone posts, held shut by one padlock as big as a person.
   kind: thing

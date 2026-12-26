@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Cat mummy room, Hall of animal gods]
   after: It lies curled up with closed eyes and purrs, and the coffin beside it is shut.
-- name: Skeleton camel
-  concept: The skeleton of a camel with a rotten saddle, standing on the path and biting at whoever walks by with its long neck.
-  kind: animal
+- name: Whirling bronze scales
+  concept: "Tall bronze scales, their two heavy pans whirling round and round and knocking over everybody who passes."
+  kind: thing
   skills:
-  - [Nature, "holds out a fresh thorn branch, and it kneels down to chew", Work]
-  - [Survival, "takes its halter and makes it kneel, as caravan guides do", Work]
+  - [Lore, "lays a feather on one pan, as in the old pictures", Work]
+  - [Roguery, flicks a feather into one pan as it flies past, Work]
   holds: ["danger: one injury"]
   rooms: [Door in the red cliff, Court of flower pillars, Sand-filled stairway]
-  after: It kneels peacefully on the ground with its long neck down.
+  after: "The two pans hang still and level, a white feather in one of them."
 - name: Golden door with a knot
   concept: A golden double door in its own frame, the handles tied together with thick rope in one enormous knot.
   kind: thing

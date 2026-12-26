@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Giants' warehouse", Stone belt walk]
   after: She sits on the neatly folded sail with a satisfied smile, biting off the last thread, and her basket is empty.
-- name: Golem on a crane
-  concept: A stone golem guard in a docker's cap, hanging helplessly by his belt from the hook of a small crane, his hammer on the ground.
+- name: Hammers in acid
+  concept: An open vat of fuming green acid with the golem guards' big stone hammers in it, already full of holes like old cheese.
   kind: thing
   skills:
-  - [Alchemy, lets acid drip on his belt until it snaps, Work]
-  - [Crafting, winds him up to the very top and lets go of the crank, Work]
+  - [Alchemy, stirs in a powder that makes the acid twice as strong, Work]
+  - [Crafting, levers the hammers down to the very bottom with a beam, Work]
   holds: [next fight easier]
   rooms: ["Giants' warehouse", Inside the stone leg]
-  after: The hook of the crane is empty, and under it lies a heap of broken stones with a docker's cap on top.
+  after: The vat has stopped fuming, and only a few bare wooden handles stick out of it.
 - name: Crate-throwing golem
   concept: A big stone golem beside a high stack of crates, hurling one heavy crate after the other right across the way.
   kind: person
@@ -156,24 +156,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Crane quay, Buoy yard]
   after: It sits on its stack of crates with its hands in its lap.
-- name: Loud fish seller
-  concept: A woman in a wet apron behind a tub of herring, her hands around her mouth, shouting that there are strangers here.
+- name: Woman throwing herrings
+  concept: "A woman in a wet apron throwing herrings at a sleeping stone golem, which is already opening one glowing eye."
   kind: person
   skills:
-  - [Cooking, fries her a herring so good that she can only chew, Work]
-  - [Doctor, gives her a big sticky honey sweet for her sore throat, Work]
+  - [Cooking, "fries her a herring so good that she throws no more of them", Work]
+  - [Intimidation, "growls at her to let sleeping golems lie", Angry]
   holds: ["danger: next fight harder"]
   rooms: [Path above the harbour, Tavern between the toes]
-  after: She chews with full cheeks and closed eyes, and says nothing at all.
-- name: Bad-tempered sea lion
-  concept: A huge sea lion with a bucket of fish in the middle of the way, biting with all its teeth at everybody who passes.
-  kind: animal
+  after: "The golem sleeps on with one herring on its head, and she sits quietly beside her tub."
+- name: Ticklish stone toe
+  concept: "A giant stone toe, as high as a person, kicking at everybody who passes because a red crab is tickling it."
+  kind: thing
   skills:
-  - [Animal Handling, teaches it a trick with one of its own fish, Work]
-  - [Artistry, juggles with fish until it wants to play too, Work]
+  - [Ranged, knocks the crab off with a blunt arrow, Attack]
+  - [Melee, flicks the crab off with the flat of a blade, Attack]
   holds: ["danger: one injury"]
   rooms: [Stone foot quay, Cave under the heel]
-  after: It sits up straight with a fish balanced on its nose, clapping its flippers.
+  after: "The toe stands quite still, and the crab is gone."
 - name: Giant coil of rope
   concept: A coil of rope as thick as a leg, wound up twice as high as a person and jammed between two mooring posts.
   kind: thing

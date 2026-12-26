@@ -406,19 +406,19 @@
    "after": "He stands there pouting with his book shut, and the ground around his feet is dark and still."
   },
   {
-   "name": "Skeleton executioner",
-   "concept": "A skeleton in a red hood beside its chopping block, swinging its great axe in wide circles across the path.",
+   "name": "Widow with an umbrella",
+   "concept": "A skeleton widow in a black veil, hitting everybody who passes over the head with her black umbrella.",
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "reads out a royal pardon for everybody",
+     "Spirit",
+     "says a prayer with her for her husband",
      "Talk"
     ],
     [
-     "Smithing",
-     "shows it that the axe is far too blunt for work today",
-     "Work"
+     "Negotiation",
+     "offers her deep sympathy and a clean handkerchief",
+     "Talk"
     ]
    ],
    "holds": [
@@ -428,11 +428,11 @@
     "Veiled lady square",
     "Terraces of the rich"
    ],
-   "after": "It sits on its chopping block with its chin in its hands, the axe lying at its feet."
+   "after": "She sits on a small stone, the umbrella closed, and dabs her eye holes with a handkerchief."
   },
   {
    "name": "Skeleton gatekeeper",
-   "concept": "A skeleton gatekeeper in an old blue uniform, shaking its head behind a lowered pole, for only the dead may pass.",
+   "concept": "A skeleton gatekeeper in an old blue uniform before a closed iron gate full of skulls, shaking its head, for only the dead may pass.",
    "kind": "person",
    "skills": [
     [
@@ -454,7 +454,7 @@
     "Lane of stone drawers",
     "Yard of angels"
    ],
-   "after": "The pole is up, and the gatekeeper waves everyone through."
+   "after": "The gate stands wide open, and the gatekeeper waves everyone through."
   }
  ]
 }

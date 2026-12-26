@@ -170,15 +170,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Roofless pillar hall, Corridor of carvings]
   after: The drum stands there in silence, and the ghostly paws are gone.
-- name: Bear-man guard
-  concept: A huge man with the head and fur of a brown bear standing on the path, swinging his club at everyone who passes.
-  kind: person
+- name: Clapping stone paws
+  concept: "Two giant stone bear's paws, one on each side of the path, clapping together with a crash on everybody who walks between them."
+  kind: thing
   skills:
-  - [Negotiation, greets him politely and asks for leave to pass, Talk]
-  - [Intimidation, growls back deeper than he does, Angry]
+  - [Crafting, pushes a thick wooden wedge under each paw, Work]
+  - [Melee, drives a wedge under each paw with two hard blows, Attack]
   holds: ["danger: one injury"]
   rooms: [Root chamber, Bear gate]
-  after: He bows his furry head, and the club lies on the ground.
+  after: "The paws stand wide open and quite still, a thick wooden wedge under each."
 - name: Giant sleeping bear
   concept: A brown bear as big as a haystack, fast asleep between two broken pillars and filling the whole gap.
   kind: animal

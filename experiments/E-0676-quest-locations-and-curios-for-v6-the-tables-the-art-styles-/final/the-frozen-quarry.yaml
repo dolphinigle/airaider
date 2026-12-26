@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Frozen pit lake, Ice slide]
   after: The round door is open on empty benches and wet towels, and the stove is cold.
-- name: Guard frozen fast
-  concept: A huge slaver guard in iron armour, both legs frozen fast in a block of ice, his sword fallen out of his reach.
-  kind: person
+- name: Powder under a watchtower
+  concept: A small black watchtower of the slavers on a stone block, six red powder tubes stuck into the block, their fuses tied together.
+  kind: thing
   skills:
-  - [Nature, lets the ice grow up to his belt and takes the sword away, Work]
-  - [Athletics, "empties a big water barrel over his legs, which freezes at once, and takes the sword away", Work]
+  - [Nature, sends a flash of lightning into the fuses, Attack]
+  - [Mining, "knows how quarrymen do it, lights the fuses and takes cover", Work]
   holds: [next fight easier]
   rooms: [Sawn ice gorge, Frozen pit lake]
-  after: He stands in ice up to his belt with crossed arms and a sulky face, and the sword is gone.
+  after: Smoke rises from a heap of rubble, and the roof of the watchtower sits crookedly on top of it.
 - name: Exploding stone block
   concept: A big stone block, its powder tubes exploding one after another, sharp stone splinters flying right across the path.
   kind: thing
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Lane of stone blocks, Ice slide]
   after: He sits beside the silent bell with his tongue out and a grateful smile.
-- name: Angry musk ox
-  concept: A huge shaggy musk ox in a sledge harness, standing on the path and ramming its horns at everyone who walks by.
-  kind: animal
+- name: Grabbing stone tongs
+  concept: "Giant iron tongs on a three-legged wooden frame, snapping shut on everybody who passes and lifting them off the ground."
+  kind: thing
   skills:
-  - [Animal Handling, talks to it softly and takes the heavy harness off, Talk]
-  - [Tailoring, cuts through the straps that rub its shoulders sore, Work]
+  - [Survival, swings a block of stone into them on a rope, Work]
+  - [Athletics, heaves a block of stone between them, Work]
   holds: ["danger: one injury"]
   rooms: [Ice slide, Snowy stepped pit]
-  after: It stands there calmly and chews, with the harness on the ground.
+  after: "The tongs hang still, closed tightly around a block of stone."
 - name: Fallen crane
   concept: A wooden crane that has fallen across the way, a high tangle of beams, hooks and ropes.
   kind: thing

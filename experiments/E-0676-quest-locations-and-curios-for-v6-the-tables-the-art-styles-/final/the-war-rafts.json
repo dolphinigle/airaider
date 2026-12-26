@@ -405,19 +405,19 @@
    "after": "She sits against the winch and wipes her face, the rope hangs down loose, and the raft with the raiders is gone."
   },
   {
-   "name": "Seasick war boar",
-   "concept": "A big black war boar with a green snout, reeling about on the path and kicking out at everyone who passes.",
-   "kind": "animal",
+   "name": "Busy tar painter",
+   "concept": "An orc woman with a long brush, slapping boiling hot tar on everything and everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "holds its head still and strokes it until it lies down",
+     "Artistry",
+     "draws her a fine pattern on a log to paint",
      "Work"
     ],
     [
-     "Alchemy",
-     "gives it a few drops for its upset stomach",
-     "Work"
+     "Negotiation",
+     "points out a log that she has forgotten",
+     "Talk"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Tent raft",
     "Dark below the deck"
    ],
-   "after": "It lies there quietly with its chin on the ground and its eyes closed."
+   "after": "She paints a thick log black and does not look up any more."
   },
   {
    "name": "Tipped-up raft",

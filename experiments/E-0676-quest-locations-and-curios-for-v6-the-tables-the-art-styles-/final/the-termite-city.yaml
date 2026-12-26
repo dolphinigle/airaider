@@ -147,33 +147,33 @@ curios:
   holds: [next fight easier]
   rooms: [Street of clay towers, Termite aqueduct]
   after: "It sits there with a round, full belly and licks its nose, and not one termite is left."
-- name: "Wildly swinging bell"
-  concept: "A huge bronze bell in a high, half-chewed wooden frame, swinging wildly right across the way and knocking everyone over."
+- name: Crumbling clay tower
+  concept: A tall tower of red termite clay, chewed hollow and full of cracks, heavy lumps breaking off its top and crashing down on everybody below.
   kind: thing
   skills:
-  - [Magic, "stops the bell in the air with a spell and lets it float to the ground", Attack]
-  - [Athletics, "catches its rope and lets it down slowly", Work]
+  - [Smithing, hammers a wide iron band around its top, Work]
+  - [Crafting, screws a wide iron band tight around its top, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Clay-covered market, Clay-tower gate]
-  after: "The bronze bell stands still on the ground under its chewed wooden frame."
-- name: Drumming termite
-  concept: A pale termite as big as a pig, banging its huge head on a hollow beam to raise the alarm.
+  after: The clay tower stands firm, a wide iron band around its top, and nothing falls any more.
+- name: Termite at a clay mound
+  concept: "A pale termite as big as a pig biting a clay mound open, two soldier termites with giant jaws already pushing out through the hole."
   kind: animal
   skills:
-  - [Tailoring, ties a fat pillow to its forehead, Work]
-  - [Roguery, sneaks up and slips a fat pillow in front of its head, Walk]
+  - [Tailoring, "stuffs a fat pillow into the hole and sews a cloth over it", Work]
+  - [Roguery, "sneaks up and stops the hole up with a fat pillow", Walk]
   holds: ["danger: next fight harder"]
   rooms: ["Termites' mushroom cellar", Chewed townhouse]
-  after: It bangs its head on a fat pillow, without making a sound.
-- name: Giant earwig
-  concept: "A brown earwig as long as a boat, lying around a broken column, the big pincers at its tail snapping right across the way."
+  after: "A fat pillow stops up the hole in the clay mound, and the pale termite chews on its corner."
+- name: Termites with a beam
+  concept: "Four termites as big as dogs, running along with a long beam on their backs and ramming everybody who passes."
   kind: animal
   skills:
-  - [Smithing, bends an iron ring around the pincers, Work]
-  - [Roguery, creeps up from behind and slips an iron ring over the pincers, Walk]
+  - [Cooking, pours sweet syrup over the beam, Work]
+  - [Nature, rubs the beam with sweet tree sap, Work]
   holds: ["danger: one injury"]
   rooms: [Eaten library, Termite aqueduct]
-  after: An iron ring holds the pincers shut, and the earwig looks round at it in surprise.
+  after: They sit around the beam and quietly gnaw at it.
 - name: Arch full of clay
   concept: A stone street arch, walled up to its top with hard red termite clay.
   kind: thing

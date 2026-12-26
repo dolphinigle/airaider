@@ -356,18 +356,18 @@
    "after": "The platform is one heap of bamboo poles, with two dizzy heads and four boots looking out of it."
   },
   {
-   "name": "Burst water pipe",
-   "concept": "A thick bamboo water pipe on wooden legs, burst open in the middle, a roaring jet of water and stones shooting right across the way.",
+   "name": "Slamming bamboo tube",
+   "concept": "A bamboo tube as thick as a tree, filling with water and slamming down on the path again and again like a hammer.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "sews a tight sleeve of sailcloth around the crack",
+     "ties it down with strong straps of sailcloth",
      "Work"
     ],
     [
      "Athletics",
-     "presses the crack shut with both arms and ties sailcloth around it",
+     "holds it down with both arms and ties it to its posts",
      "Work"
     ]
    ],
@@ -378,7 +378,7 @@
     "Bird nest cave",
     "Pirates' lookout hut"
    ],
-   "after": "A tight sleeve of sailcloth is tied around the pipe, with one last drop hanging from it."
+   "after": "The bamboo tube lies still between its posts, tied down tight with straps of sailcloth."
   },
   {
    "name": "Signal kite flyer",
@@ -406,18 +406,18 @@
    "after": "She holds up the red kite with a big white sun painted on it, and smiles."
   },
   {
-   "name": "Giant blue dragonfly",
-   "concept": "A blue dragonfly as long as a person, darting to and fro across the path and snapping its sharp jaws at whoever walks by.",
-   "kind": "animal",
+   "name": "Pirate on a vine",
+   "concept": "A yelling pirate on a vine, swinging to and fro from a bent tree and unable to stop, his boots hitting everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "moves so slowly that it takes everyone for branches",
-     "Walk"
+     "Nature",
+     "makes the vine grow until his boots touch the ground",
+     "Work"
     ],
     [
-     "Nature",
-     "calls a short shower, for a dragonfly sits still in the rain",
+     "Athletics",
+     "catches him by his boots and sets him down",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Upward waterfall",
     "Row of water wheels"
    ],
-   "after": "It sits quite still on a wet rock beside the path, its four clear wings spread out flat."
+   "after": "He stands on the ground and hugs the tree with both arms, quite dizzy."
   },
   {
    "name": "Fallen jungle tree",

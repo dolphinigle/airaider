@@ -355,18 +355,18 @@
    "classic": "stone tablet with old writing"
   },
   {
-   "name": "Jar of beetles",
-   "concept": "A big clay jar with a wide stream of biting black beetles pouring out of it right across the way.",
+   "name": "Beetle with stone ball",
+   "concept": "A black beetle as big as a cow, rolling a huge stone ball to and fro across the path and over everybody.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "herds them back in with two small brooms",
+     "scratches it under its wing cases until it sits down",
      "Work"
     ],
     [
      "Cooking",
-     "pours honey into the jar, and they all crawl back to it",
+     "puts a honey cake before it, and it stops to eat",
      "Work"
     ]
    ],
@@ -377,11 +377,11 @@
     "Mud-brick village",
     "Road of stone lions"
    ],
-   "after": "The jar is closed with a tight lid, and not one beetle is left outside."
+   "after": "The beetle sits there quietly with folded legs, the big stone ball still beside it."
   },
   {
-   "name": "Signal mirror",
-   "concept": "A round bronze mirror on a wooden stand, flashing sunlight to call the guards.",
+   "name": "Mirror waking a stone cobra",
+   "concept": "A round bronze mirror throwing a bright sunbeam onto a big stone cobra, whose head and hood are already alive and golden.",
    "kind": "thing",
    "skills": [
     [
@@ -402,11 +402,11 @@
     "Pyramid terrace",
     "Pyramid stairs"
    ],
-   "after": "The mirror is black all over and flashes no more."
+   "after": "The mirror is black all over, and the cobra is plain grey stone."
   },
   {
    "name": "Sneezing stone king",
-   "concept": "A sitting stone king whose nose is full of sand, sneezing so hard that sand and stones fly right across the way.",
+   "concept": "A sitting stone king with his nose full of sand, sneezing so hard that his long sceptre bangs down on everybody who passes.",
    "kind": "thing",
    "skills": [
     [
@@ -428,7 +428,7 @@
     "Painted passage",
     "Sand hall"
    ],
-   "after": "He sits upright with a clean nose, his hands on his knees and a wide, happy smile, a heap of sand at his feet."
+   "after": "He sits upright with a clean nose and a wide, happy smile, his sceptre beside him, a heap of sand at his feet."
   },
   {
    "name": "Door with a sand sack",

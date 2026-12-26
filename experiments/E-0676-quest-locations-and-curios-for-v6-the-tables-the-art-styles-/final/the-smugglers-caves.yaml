@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Crate tunnel, "Smugglers' bunks"]
   after: There is only straw in the crate, with a few empty bottles on top.
-- name: Barrel of cutlasses
-  concept: An open barrel full of the smugglers' curved swords, handles up, ready to be grabbed.
-  kind: thing
+- name: Kicking smugglers' donkey
+  concept: A grey pack donkey on a chain, kicking a big smuggler so hard that his cutlass and one boot fly through the air.
+  kind: animal
   skills:
-  - [Smithing, bends every blade so that nobody can fight with it, Work]
-  - [Magic, bends every blade with a spell, Attack]
+  - [Smithing, "cuts through the chain, and it trots ahead to kick the others", Work]
+  - [Magic, "snaps the chain with a spell, and it trots ahead to kick the others", Attack]
   holds: [next fight easier]
   rooms: ["Smugglers' bunks", Secret landing place]
-  after: All the swords in the barrel are bent like fish hooks.
-- name: Fire-spitting powder keg
-  concept: A cracked powder keg on a stack of kegs, a hissing jet of fire and sparks shooting out of it right across the path.
+  after: The donkey stands free with pricked ears, and the smuggler lies flat behind it, a hoof print on his trousers.
+- name: Torn net of bottles
+  concept: A wooden hoist with a torn net full of stolen bottles, which rain down and smash to sharp splinters over the whole path.
   kind: thing
   skills:
-  - [Ranged, throws a wet sandbag right onto the crack, Attack]
-  - [Magic, freezes the keg with a cold spell, Attack]
+  - [Ranged, "shoots the brake of the hoist loose, and the net comes down", Attack]
+  - [Magic, lets the net float gently to the ground, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Crate tunnel, Rope shaft]
-  after: The cracked keg sits on the stack wet and black, without one spark.
+  after: The net lies on the ground beside the hoist, and not one bottle falls any more.
 - name: Lookout with toothache
   concept: A miserable man with a swollen cheek tied up in a cloth, a big shell horn in his hands to call the others.
   kind: person
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Seaweed cave mouth, Rope shaft]
   after: He smiles from ear to ear without the cloth, and the shell horn lies forgotten on the ground.
-- name: Stingray in a boat
-  concept: A big flat stingray in a small rowing boat full of water, whipping its long tail with the sting right across the path.
-  kind: animal
+- name: Barrel with two legs
+  concept: "A barrel with a smuggler hidden inside, running blindly on his two bare legs and knocking over everybody who passes."
+  kind: person
   skills:
-  - [Cooking, feeds it opened mussels until it is full, Work]
-  - [Animal Handling, strokes its smooth wings until it lies still, Work]
+  - [Intimidation, roars at him to stop, Angry]
+  - [Negotiation, promises him that nobody here is a customs officer, Talk]
   holds: ["danger: one injury"]
   rooms: [Secret landing place, Seaweed cave mouth]
-  after: It lies in the boat with closed eyes, its tail curled up beside it.
+  after: "The barrel stands still, and two frightened eyes look out under its lid."
 - name: Rock made of cloth
   concept: A big grey rock filling the gap between two others, only painted cloth on a wooden frame, with a patch sewn on it.
   kind: thing

@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Dice hall, Golden bar]
   after: The wheel stands still, and its last ball lies quietly on the zero.
-- name: Lady of the house
-  concept: A red-skinned devil lady with golden horns and a red gown, her hand just coming down on a golden bell to call her guards.
+- name: Lady with a guard lift
+  concept: "A red-skinned devil lady in a red gown pulling a golden lever, two guards with axes already rising out of the floor on a lift."
   kind: person
   skills:
-  - [Artistry, "turns three elegant dance steps with her, away from the bell", Work]
-  - [Leadership, "complains like a very important guest, until she apologizes", Talk]
+  - [Artistry, "turns three elegant dance steps with her, and she pushes the lever back in passing", Work]
+  - [Leadership, "complains like a very important guest, until she sends the guards down again", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Golden bar, Gambling house front, Loan office]
-  after: She stands beside the bell with a hand on her heart and makes a deep bow.
+  after: "The round lift is down and closed, and she stands beside her lever and makes a deep bow."
 - name: Brass card dealer
   concept: A card dealer made of brass behind a small table, flinging sharp steel cards out of its sleeves at everybody who passes.
   kind: thing

@@ -83,7 +83,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r13",
+   "words": "The deck of a very long, very narrow boat where ropes are made. Dozens of fresh yellow ropes are stretched side by side from one end of it to the other, over wooden frames and turning wheels, with great coils and bundles of raw fibre piled between them. Behind it lie other house boats with bright cloth roofs, and a green coast with palms.",
+   "light": "bright, warm daylight, reflections from the water"
   },
   {
    "name": "Lighthouse ship",
@@ -332,18 +335,18 @@
    "after": "She stands behind the empty pan with her hands on her hips, looking very pleased."
   },
   {
-   "name": "Boat of sleeping sailors",
-   "concept": "Four enemy sailors with cutlasses snoring in a small boat, which is tied to a thick mooring post by one thin rope.",
-   "kind": "thing",
+   "name": "Pelican full of swords",
+   "concept": "An enormous pelican gulping down the enemy sailors' cutlasses out of a barrel, four handles already sticking out of its beak.",
+   "kind": "animal",
    "skills": [
     [
-     "Melee",
-     "chops through the rope, and the boat drifts far out to sea with all four",
-     "Attack"
+     "Survival",
+     "throws a fish on top, and it gulps down all the rest",
+     "Work"
     ],
     [
-     "Survival",
-     "undoes the sailors' knot, and the boat drifts far out to sea with all four",
+     "Cooking",
+     "pours fish sauce over the cutlasses, and it gulps down all the rest",
      "Work"
     ]
    ],
@@ -354,21 +357,21 @@
     "Floating town gate",
     "Rope makers' boat"
    ],
-   "after": "The post stands there alone, with a loose end of rope at its foot, and the boat with the sailors is gone."
+   "after": "The pelican sits beside the empty barrel with a fat, bumpy pouch and burps."
   },
   {
-   "name": "Pufferfish soup",
-   "concept": "A pot of pufferfish soup boiling over on a small stove, hot green poison steam blowing out of it right across the way.",
-   "kind": "thing",
+   "name": "Fish-slapping boat women",
+   "concept": "Two angry boat women on the path, swinging fish as long as oars and slapping each other and everybody around them.",
+   "kind": "person",
    "skills": [
     [
-     "Cooking",
-     "knows which fish nobody may cook, and tips it all out",
-     "Work"
+     "Negotiation",
+     "swears that both their fish are the biggest",
+     "Talk"
     ],
     [
      "Doctor",
-     "smells the poison and tips it all out",
+     "cools their red cheeks with wet cloths until they make peace",
      "Work"
     ]
    ],
@@ -376,10 +379,10 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Barrel tavern",
-    "Smoky fish raft"
+    "Boat market",
+    "Barrel tavern"
    ],
-   "after": "The pot stands upside down on the cold stove."
+   "after": "The two women sit side by side and laugh, their big fish on the ground."
   },
   {
    "name": "Sea lion with horns",
@@ -455,7 +458,14 @@
     "Rope makers' boat",
     "Lighthouse ship"
    ],
-   "after": "The gate stands wide open, with its chain and padlock on the ground."
+   "after": "The gate stands wide open, with its chain and padlock on the ground.",
+   "picture": "t16-w13",
+   "words": {
+    "title": "A gate made of oars, one and a half times as high as a grown person.",
+    "before": "A high gate of long wooden oars with red and white painted blades, crossed over each other and nailed together, between two thick wooden posts. A heavy rusty chain with a great brass padlock holds it shut in its middle.",
+    "after": "The same gate, its two wings of crossed oars swung wide open, with an empty way between the two posts. The rusty chain and the broken padlock lie on the ground."
+   },
+   "height": null
   }
  ]
 }

@@ -356,18 +356,18 @@
    "classic": "training dummy"
   },
   {
-   "name": "Shouting monk",
-   "concept": "A huge bare-chested monk sitting on the path, whose thundering shout hurls dust and stones at the squad and cracks the big jar beside him.",
+   "name": "Monk chopping stone slabs",
+   "concept": "A huge bare-chested monk on the path, chopping stone slabs with his bare hands so hard that the pieces hit everybody who goes by.",
    "kind": "person",
    "skills": [
     [
      "Cooking",
-     "stops his mouth with a big hot dumpling",
+     "brings him a bowl of hot noodle soup",
      "Work"
     ],
     [
      "Doctor",
-     "gives him honey drops for his poor throat",
+     "bandages his sore hands and gives him a bowl of strong broth",
      "Work"
     ]
    ],
@@ -379,7 +379,7 @@
     "Monks' waterfall",
     "Wall of fist holes"
    ],
-   "after": "He sits there in silence beside the cracked jar, chewing happily with full cheeks."
+   "after": "He sits there smiling beside his broken slabs, a steaming bowl in his hands."
   },
   {
    "name": "Sleeping gong monk",

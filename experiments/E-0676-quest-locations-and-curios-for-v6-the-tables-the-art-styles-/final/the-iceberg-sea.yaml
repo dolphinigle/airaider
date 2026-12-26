@@ -139,33 +139,33 @@ curios:
   holds: [heals the squad]
   rooms: [Whale rib hall, "Seal hunters' camp"]
   after: The big sleeping bag lies there rumpled, the oar beside it.
-- name: Raiders in a net
-  concept: Two of the Jarl's raiders caught in their own whale net, wriggling helplessly, their axes out of reach beside it.
-  kind: person
-  skills:
-  - [Tailoring, sews the net up tightly around them with thick cord, Work]
-  - [Alchemy, "pours boiled fish glue over the knots, so that the net stays shut", Work]
-  holds: [next fight easier]
-  rooms: [Whale rib hall, Lookout iceberg]
-  after: The two raiders sit back to back in the tight net without moving, sulking, and their axes are gone.
-- name: Burning oil kettle
-  concept: A black iron kettle of burning whale oil on three legs, boiling over and spitting a rain of fire over the whole path.
+- name: Harpoon gun and sledge
+  concept: A whalers' big harpoon gun on a stand, loaded with an iron harpoon, aimed at the raiders' war sledge with its red sail.
   kind: thing
   skills:
-  - [Cooking, "throws the lid shut, as with any burning pan", Work]
-  - [Ranged, knocks the lid shut with one good shot, Attack]
+  - [Alchemy, stuffs in three times as much powder and fires, Work]
+  - [Ranged, aims at the middle of the sledge and fires, Attack]
+  holds: [next fight easier]
+  rooms: [Whale rib hall, Lookout iceberg]
+  after: The harpoon gun smokes, and the war sledge lies there broken in two, a big hole in its red sail.
+- name: Sliding penguins
+  concept: Fat penguins shooting down a slope of ice on their bellies, one after another, and bowling over everybody on the path below.
+  kind: animal
+  skills:
+  - [Cooking, "sets out a bucket of herring in cream, and they all gather around it", Work]
+  - [Ranged, throws a bucket of fish far up onto the ice, Work]
   holds: ["danger: everyone is hurt"]
   rooms: ["Seal hunters' camp", Hide boat shore]
-  after: The lid of the kettle is shut tight, with only a thin thread of smoke coming out.
+  after: The penguins stand on top of the ice around a bucket of fish, eating.
 - name: Walrus caller
-  concept: An old man with a white beard down to his belt, kneeling and blowing a long bone flute to call the war walruses.
+  concept: "An old man with a long white beard blowing a bone flute, a war walrus in armour already breaking up through the ice before him."
   kind: person
   skills:
   - [Artistry, whistles the tune that sends the walruses home again, Work]
   - [Spirit, asks the spirits of the sea to keep the beasts away, Work]
   holds: ["danger: next fight harder"]
   rooms: [Walrus island, Lookout iceberg]
-  after: He kneels there with the flute in his lap and a hand behind his ear, hearing nothing.
+  after: "He kneels there with the flute in his lap and a hand behind his ear, and the hole in the ice is empty."
 - name: Roaring elephant seal
   concept: A giant elephant seal with a nose like a short trunk, rearing up on the path and slamming down on everybody who passes.
   kind: animal

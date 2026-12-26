@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Dunes full of holes", "White sea pillars"]
   after: "The cannon is smoking, and only a black heap of broken eggshells lies before it."
-- name: Giant sand fleas
-  concept: "A heap of rotten seaweed, sand fleas as big as frogs leaping out of it in a cloud right across the way and biting everyone."
-  kind: thing
+- name: Digging ant lion
+  concept: An ant lion as big as a cow, half buried in sand, hurling heap after heap of stones over the path with its flat head.
+  kind: animal
   skills:
-  - [Nature, calls a cold wave that washes the fleas away, Attack]
-  - [Survival, smokes the fleas out with a smouldering torch, Work]
+  - [Cooking, lays a big smoked ham before it, Work]
+  - [Survival, throws it a big smoked ham from far away, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Quiet egg bay, Egg-crusted wreck]
-  after: Only the wet heap of seaweed is left, without a single flea.
+  after: The ant lion sits still in the sand and chews on a big smoked ham.
 - name: Man sitting on egg
   concept: "A pale man with insect feelers sitting on a giant egg like a hen, while a huge clawed leg already breaks out of its shell."
   kind: person

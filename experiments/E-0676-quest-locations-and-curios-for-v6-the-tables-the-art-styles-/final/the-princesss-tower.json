@@ -359,19 +359,19 @@
    "after": "It stands there free and blows a happy little flame, one claw on the shredded shield, its chain and muzzle in pieces."
   },
   {
-   "name": "Suitor's giant bouquet",
-   "concept": "A suitor's bouquet in a golden vase, higher than a person, its big red roses shooting their thorns like arrows right across the way.",
-   "kind": "thing",
+   "name": "Charging suitors",
+   "concept": "Two suitors in shining armour, charging at each other on foot with long lances right across the path and ramming everybody in between.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "calms the roses until they close their petals",
-     "Work"
+     "Negotiation",
+     "tells them that the princess likes neither of them",
+     "Talk"
     ],
     [
-     "Magic",
-     "puts the roses to sleep with a spell",
-     "Attack"
+     "Leadership",
+     "declares the tournament over",
+     "Talk"
     ]
    ],
    "holds": [
@@ -379,10 +379,9 @@
    ],
    "rooms": [
     "Suitors' path",
-    "Roofed gorge bridge",
-    "Hair washing room"
+    "Roofed gorge bridge"
    ],
-   "after": "The roses hang their heads as if asleep, their petals closed, and not one thorn flies any more."
+   "after": "The two suitors shake hands sadly, their long lances on the ground."
   },
   {
    "name": "Singing suitor",
@@ -442,7 +441,7 @@
   },
   {
    "name": "Black knight",
-   "concept": "A giant knight in black armour with a tiny pink ribbon on his helmet, holding a shield as wide as a door across the way.",
+   "concept": "A giant knight in black armour with a tiny pink ribbon on his helmet, filling the gap between two pillars with his door-wide shield.",
    "kind": "person",
    "skills": [
     [

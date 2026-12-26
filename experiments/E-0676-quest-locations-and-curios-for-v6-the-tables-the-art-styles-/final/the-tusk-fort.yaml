@@ -145,15 +145,15 @@ curios:
   holds: [next fight easier]
   rooms: [Gate of ribs, Behind the tusk points]
   after: The idol's eyes are hidden behind a thick blindfold, and the axes around it are grey and full of rust.
-- name: Kettle of frost
-  concept: A black kettle on three legs without any fire, a storm of blue frost and sharp ice blowing out of it right across the way.
+- name: Stamping mammoth legs
+  concept: Four stuffed mammoth legs without a mammoth, stamping about on the path by themselves and trampling everybody who goes by.
   kind: thing
   skills:
-  - [Survival, throws in glowing coals until the frost is gone, Work]
-  - [Magic, breaks the frost with a burst of fire, Attack]
+  - [Survival, catches them with a rope and ties them together, Work]
+  - [Athletics, throws one after another over and ties them together, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Ditch of antlers, Tusk store]
-  after: The kettle is full of plain clear water, and its sides are dripping wet.
+  after: The four big legs lie on the ground in one bundle, tied together with rope.
 - name: Witch with waking bones
   concept: A wolfkin man in a bone witch's feathered cloak, kneeling before a heap of bones that is rising as a warrior with a raised axe.
   kind: person

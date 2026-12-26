@@ -158,24 +158,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Chestnut grove, Royal riding path, Stag gate]
   after: Not one squirrel can be seen, only a few red tails sticking out of the holes in the tree.
-- name: Picnic lady
-  concept: An elegant lady on a folding chair with a plate of cake, lifting a golden bell to call the guards.
+- name: Lady with hunting dogs
+  concept: "An elegant lady on a folding chair, untying the leashes of three huge hunting dogs, which are already pulling forward with bared teeth."
   kind: person
   skills:
-  - [Negotiation, praises her hat until she forgets the bell, Talk]
+  - [Negotiation, "praises her dogs so much that she keeps them beside her to show them off", Talk]
   - [Leadership, "introduces the squad as the King's new hunters", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Royal picnic glade, Forest brook]
-  after: She eats her cake with a gracious smile, and the bell lies at her feet.
-- name: Proud white stag
-  concept: A big white stag with a blue royal ribbon around its neck, standing on the path and slashing its huge antlers at whoever walks by.
-  kind: animal
+  after: "The three dogs lie tied to her folding chair, and she eats a piece of cake with a gracious smile."
+- name: Lord playing ball
+  concept: "An elegant lord in white stockings, whacking heavy wooden balls with a long mallet into the shins of everybody who passes."
+  kind: person
   skills:
-  - [Animal Handling, "bows low, as its keepers do, and it bows back", Talk]
-  - [Lore, "greets it with its full royal title, and it bows", Talk]
+  - [Lore, "reads him the rules, by which he lost long ago", Talk]
+  - [Athletics, beats him with one single stroke, Work]
   holds: ["danger: one injury"]
   rooms: [Deer meadow, Stag gate, "King's oak"]
-  after: It bows politely, with one front leg bent and its eyes closed.
+  after: "He leans on his mallet with a sour face, the balls in a neat row at his feet."
 - name: Antler gate
   concept: A high gate between two stone posts, made of hundreds of antlers locked tightly into one another.
   kind: thing

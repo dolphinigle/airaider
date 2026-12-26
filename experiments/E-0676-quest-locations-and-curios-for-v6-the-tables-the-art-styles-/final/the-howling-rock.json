@@ -329,12 +329,12 @@
   },
   {
    "name": "Branch of shield charms",
-   "concept": "A forked branch in a heap of stones, hung with little bone shields on red neck cords, all glowing with a warm golden light.",
+   "concept": "A forked branch hung with little bone shields, a dome of golden light around it, on which three enemy arrows have just broken.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "picks out the charms that help against bone witches",
+     "picks out the strongest charms and hangs one around every neck",
      "Work"
     ],
     [
@@ -350,7 +350,7 @@
     "Shelf of offerings",
     "Bone witches' hut"
    ],
-   "after": "The forked branch stands there bare."
+   "after": "The forked branch stands there bare without any light, the three broken arrows at its foot."
   },
   {
    "name": "Cursed pole",

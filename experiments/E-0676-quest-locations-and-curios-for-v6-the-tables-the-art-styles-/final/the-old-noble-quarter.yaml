@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Broken avenue gate, Street of ruined mansions]
   after: The bronze face has its eyes shut and bites quietly on its own ring.
-- name: Black panther
-  concept: A black panther with red eyes and a jewelled collar, leaping down from a torn velvet bench at everybody who passes, claws out.
-  kind: animal
+- name: Wild violinist
+  concept: "A pale vampire lady, playing the violin so wildly that her long bow stabs everybody who passes."
+  kind: person
   skills:
-  - [Animal Handling, scratches it behind the ears until it purrs, Work]
-  - [Cooking, throws it a well-roasted leg of mutton, Work]
+  - [Ranged, shoots through the strings of the violin, Attack]
+  - [Artistry, plays faster and faster with her until all the strings snap, Work]
   holds: ["danger: one injury"]
   rooms: [Burnt dining room, Ruined library, Old coach house]
-  after: It lies stretched out along the bench with closed eyes, one front paw hanging down.
+  after: "All the strings of her violin have snapped, and she looks at it with sad eyes."
 - name: Fallen balcony
   concept: A stone balcony that has crashed down, lying across the way in big blocks with its bent iron railing on top.
   kind: thing

@@ -139,15 +139,15 @@ curios:
   rooms: [Tea house terrace, "Flag makers' hut"]
   after: The cups are empty, the quilt is thrown back, and the coals under the table are grey.
   classic: tea house table
-- name: Sleeping snow lion
-  concept: A white snow lion with a blue mane and a temple guard's golden collar, snoring on its back with all four paws in the air.
+- name: Snow lion in ropes
+  concept: A white snow lion with a blue mane, tied to a post with prayer flag ropes, a spirit wolf of ice flat under its paw.
   kind: animal
   skills:
-  - [Tailoring, ties its four paws together with a long white scarf, Work]
-  - [Artistry, sings it into an even deeper sleep and ties its four paws together, Work]
+  - [Tailoring, "snips through the ropes with big scissors, and it bounds off after the other spirits", Work]
+  - [Artistry, "sings the old song of the snow lions, and it tears the ropes and bounds off", Work]
   holds: [next fight easier]
   rooms: [Wall of prayer wheels, "Flag makers' hut"]
-  after: It snores on, its four paws tied together with a white scarf in a big neat bow.
+  after: The snow lion stands free and proud with torn ropes around its neck, only splinters of ice under its paw.
 - name: Frozen prayer flags
   concept: A wooden frame full of prayer flags frozen as hard as iron, the storm whipping them like knives right across the path.
   kind: thing

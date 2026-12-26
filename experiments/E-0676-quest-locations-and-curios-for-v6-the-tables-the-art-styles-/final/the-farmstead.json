@@ -331,18 +331,18 @@
    "after": "The plates are empty, and the jug lies on its side."
   },
   {
-   "name": "Chained giant sheepdog",
-   "concept": "A shaggy sheepdog as big as a pony on a chain, a torn-off wolf's tail in its mouth, wagging happily at the squad.",
-   "kind": "animal",
+   "name": "Scarecrow and two boars",
+   "concept": "A tall scarecrow with a grinning pumpkin head and spread arms, two giant boars shrinking back from it with wide eyes.",
+   "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "cuts through the chain with pincers, and it runs ahead to hunt",
+     "puts glowing coals into its head, until its eyes blaze like fire",
      "Work"
     ],
     [
      "Survival",
-     "gives it a bone and unhooks the chain, and it joins the hunt",
+     "lights a torch in its head, until its eyes blaze like fire",
      "Work"
     ]
    ],
@@ -353,21 +353,21 @@
     "Vegetable garden",
     "Cornfield"
    ],
-   "after": "It stands there free beside its broken chain, its chest out and its teeth bared at the beasts ahead."
+   "after": "Fire blazes in the eyes of the pumpkin head, and both boars lie flat before it with their trotters over their eyes."
   },
   {
-   "name": "Burning haystack",
-   "concept": "A blazing haystack, higher than a person, burning straw and sparks flying out of it right across the path.",
-   "kind": "thing",
+   "name": "Horse with a harrow",
+   "concept": "A frightened plough horse, galloping wildly round on the path, the iron harrow full of teeth behind it sweeping over everybody who goes by.",
+   "kind": "animal",
    "skills": [
     [
-     "Magic",
-     "puts the fire out with a wave of water",
+     "Nature",
+     "makes sweet clover grow, and it stops to eat",
      "Attack"
     ],
     [
-     "Nature",
-     "calls down a heavy shower of rain",
+     "Magic",
+     "slows it down with a spell until it stands still in the clover",
      "Attack"
     ]
    ],
@@ -378,7 +378,7 @@
     "Cornfield",
     "Empty sheepfold"
    ],
-   "after": "The haystack is wet, with a black hole in its side and no more smoke."
+   "after": "The horse stands still in fresh green clover and eats, the harrow flat behind it."
   },
   {
    "name": "Tower of loud animals",

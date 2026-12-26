@@ -355,18 +355,18 @@
    "classic": "talking tree"
   },
   {
-   "name": "Shooting ice star",
-   "concept": "A star of blue ice on a grey rock, shooting its long, sharp spikes one after another right across the way.",
+   "name": "Wild signpost",
+   "concept": "A wooden signpost with ten long arms, spinning like a top and beating everybody who goes by with them.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "melts it with a fire spell",
+     "stops it with a spell and turns all its arms one way",
      "Attack"
     ],
     [
-     "Smithing",
-     "knocks the spikes off with a hammer before they reach anybody",
+     "Crafting",
+     "nails all its arms tight, pointing one way",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Leaning tree gate",
     "Split giant tree"
    ],
-   "after": "Only a wet grey rock is left, with a few small bits of ice around it."
+   "after": "The signpost stands still, all its ten arms pointing the same way."
   },
   {
    "name": "Hooting warden",
@@ -433,7 +433,7 @@
   },
   {
    "name": "Rolled-up path",
-   "concept": "The forest path itself, rolled up like a thick carpet with grass and flowers on it, lying across the gap between two trees.",
+   "concept": "The forest path itself, rolled up like a carpet, higher than a person, with grass and flowers on it, closing the gap between two trees.",
    "kind": "thing",
    "skills": [
     [

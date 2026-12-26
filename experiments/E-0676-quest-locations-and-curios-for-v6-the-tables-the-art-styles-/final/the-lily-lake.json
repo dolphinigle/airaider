@@ -380,7 +380,7 @@
   },
   {
    "name": "Alraune with a flute",
-   "concept": "A beautiful woman growing out of a big pink water lily, playing a reed flute to call the plants of the lake.",
+   "concept": "A beautiful woman growing out of a big pink water lily, playing a flute, two giant buds beside her already opening toothed mouths.",
    "kind": "person",
    "skills": [
     [
@@ -402,21 +402,21 @@
     "Glowing lily bay",
     "Druids' reed huts"
    ],
-   "after": "She smiles with her chin on one hand, and the flute lies in her lap."
+   "after": "She smiles with her chin on one hand, the flute lies in her lap, and the two buds are closed."
   },
   {
-   "name": "Giant heron",
-   "concept": "A grey heron taller than a person on the path, stabbing at everyone who passes with a beak like a spear.",
-   "kind": "animal",
+   "name": "Beating bulrushes",
+   "concept": "A clump of giant bulrushes, their thick brown heads as heavy as clubs, beating down on everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Intimidation",
-     "spreads both arms and screeches like a much bigger bird",
-     "Angry"
+     "Tailoring",
+     "ties them into a bundle with a strong ribbon",
+     "Work"
     ],
     [
-     "Nature",
-     "stands as still as a reed until it loses interest",
+     "Survival",
+     "throws a rope around them and pulls it tight",
      "Work"
     ]
    ],
@@ -424,10 +424,11 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Reed tunnel",
-    "Stone frog shore"
+    "Old bathing pier",
+    "Stone frog shore",
+    "Reed tunnel"
    ],
-   "after": "It stands quietly on one leg, its long beak tucked into its feathers."
+   "after": "The bulrushes stand still, tied together into one neat bundle."
   },
   {
    "name": "Raft across the way",

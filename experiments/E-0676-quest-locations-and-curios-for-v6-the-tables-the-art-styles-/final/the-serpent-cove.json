@@ -356,18 +356,18 @@
    "after": "Its jaws are chained tight around its own tail, and it lies there limp with crossed eyes."
   },
   {
-   "name": "Haunted ship's cannon",
-   "concept": "A small old ship's cannon on a broken carriage, green ghost fire roaring out of its mouth right across the way.",
-   "kind": "thing",
+   "name": "Ghosts with hooked rope",
+   "concept": "Two drowned ghost sailors, one on each side of the path, swinging a long tarred rope full of iron fish hooks right across the way.",
+   "kind": "person",
    "skills": [
     [
      "Spirit",
-     "sends the drowned souls in the fire home",
+     "sends both drowned souls home",
      "Attack"
     ],
     [
      "Magic",
-     "drowns the fire in a spell of sea water",
+     "blows both ghosts far out to sea with a spell",
      "Attack"
     ]
    ],
@@ -378,22 +378,22 @@
     "Upturned ship",
     "Tilted captain's cabin"
    ],
-   "after": "The small cannon stands dark and still, with a few drops of water falling from its mouth."
+   "after": "The long rope lies in a heap on the ground, and both ghosts are gone."
   },
   {
-   "name": "Screaming parrot",
-   "concept": "A red parrot on a broken piece of mast, screaming with its beak wide open to warn the serpent.",
+   "name": "Serpent in a steel skin",
+   "concept": "A sea serpent slipping out of its old green skin, its new one, already free down to its middle, shining like steel armour.",
    "kind": "animal",
    "skills": [
     [
-     "Animal Handling",
-     "answers it softly in its own language until it calms down",
-     "Talk"
+     "Tailoring",
+     "pulls the old skin back up and sews it shut at the neck",
+     "Work"
     ],
     [
-     "Artistry",
-     "sings it a slow sea song until it is quiet",
-     "Work"
+     "Roguery",
+     "sneaks up, pulls the old skin back up and ties it at the neck",
+     "Walk"
     ]
    ],
    "holds": [
@@ -403,7 +403,7 @@
     "Tilted captain's cabin",
     "Ship graveyard"
    ],
-   "after": "It sits there silently with its head sunk into its feathers and its eyes half closed."
+   "after": "The serpent is back in its old green skin up to the neck, tied up like a sack, and looks puzzled."
   },
   {
    "name": "Octopus with four swords",

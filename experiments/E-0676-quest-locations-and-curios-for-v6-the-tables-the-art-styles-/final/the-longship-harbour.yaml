@@ -147,7 +147,7 @@ curios:
   rooms: ["Ship's nail smithy", "Raiders' loot shed"]
   after: She lifts both hands in blessing, golden light around them, and the shell lies empty at her feet.
 - name: Walrus with toothache
-  concept: A huge walrus with a swollen cheek on the path, bellowing with pain and hurling stones at everybody with its flippers.
+  concept: A huge walrus with a swollen cheek on the path, bellowing with pain and hitting everybody around with its thrashing flippers and tusks.
   kind: animal
   skills:
   - [Doctor, pulls the bad tooth out with one quick tug, Work]
@@ -155,15 +155,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Longship beach, Shipyard]
   after: The walrus lies there smiling, a bad tooth on the ground in front of it.
-- name: Net mender with whistle
-  concept: An old woman with a big fishing net on her knees, pointing at the squad and blowing a bone whistle to call the raiders.
+- name: Net full of raiders
+  concept: "An old woman hauling in a big fishing net, two dripping raiders with axes already climbing out of its opening."
   kind: person
   skills:
-  - [Tailoring, helps her mend the last holes in the net, Work]
-  - [Artistry, "sings the old fishermen's songs with her, and nobody can sing and whistle", Work]
+  - [Tailoring, "sews the opening of the net shut in no time", Work]
+  - [Athletics, "pulls the rope tight and knots the net shut", Work]
   holds: ["danger: next fight harder"]
   rooms: ["Ropemakers' shed", Fish drying racks]
-  after: She sits there smiling over the finished net, and the whistle hangs from her neck.
+  after: "The net is shut tight like a sack, the two raiders sit inside and grumble, and the old woman laughs at them."
 - name: Biting dragon head
   concept: The wooden dragon head of a longship, alive on its long neck, lunging out over the path and snapping its teeth at everybody who passes.
   kind: thing

@@ -328,18 +328,18 @@
    "after": "She sits on the bench, tired and content, with the empty bucket beside her."
   },
   {
-   "name": "Pot of glowing war paint",
-   "concept": "A clay pot as big as a barrel, a roaring warrior painted on its side, full of red war paint that glows like fire.",
+   "name": "Pot of war paint",
+   "concept": "A big pot of glowing red war paint, and beside it a fat hen with so terrible a painted face that a wolfkin runs away.",
    "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "paints such terrible faces on everyone that enemies lose heart",
+     "paints an even more terrible face on everyone",
      "Work"
     ],
     [
      "Spirit",
-     "paints holy signs on everyone against the curses of bone witches",
+     "paints the holy signs of war on everyone",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Ring of great drums",
     "Axe-throwing lane"
    ],
-   "after": "The big pot is dark and scraped empty.",
+   "after": "The pot is scraped empty and dark, and the painted hen sits on its edge.",
    "classic": "war paint pot"
   },
   {
@@ -405,18 +405,18 @@
    "classic": "bard who sings of battle"
   },
   {
-   "name": "Bison with ribbons",
-   "concept": "A furious bison with coloured ribbons on its horns, bucking in the middle of the way and kicking out with both hind legs.",
-   "kind": "animal",
+   "name": "Kicking sleeper",
+   "concept": "A huge wolfkin man, snoring in a hammock between two posts and kicking out in his dreams at everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "scratches it behind the ears until it sighs and lies down",
-     "Work"
+     "Magic",
+     "gives him a quieter dream with a spell",
+     "Attack"
     ],
     [
-     "Nature",
-     "drives off the flies that bite it with a smoking bundle of herbs, and it lies down",
+     "Cooking",
+     "holds a warm honey cake under his nose",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Path of tribe flags",
     "Swap market"
    ],
-   "after": "It lies on the ground and chews peacefully, its eyes half closed."
+   "after": "He sleeps quietly with a smile, both legs in the hammock."
   },
   {
    "name": "Antler gate guard",

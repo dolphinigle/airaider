@@ -101,7 +101,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r2",
+   "words": "A wide, steaming waterfall drops over dark, mossy rock between giant ferns into a round pool as green as glass. Thick roots and hanging creepers frame it, big red and orange flowers grow in the wet cracks, and white steam drifts over the water.",
+   "light": "soft green daylight under the trees, bright where it strikes the falling water"
   },
   {
    "name": "Cracked jungle fort",
@@ -330,18 +333,18 @@
    "after": "The split tubes lie empty on the rack, over cold ashes."
   },
   {
-   "name": "Knotted vine monster",
-   "concept": "A helpless vine monster that has tied all its long arms into one hopeless knot and tumbles about in it.",
+   "name": "Weed killer pump",
+   "concept": "A brass spray pump with a dead leaf painted on its tank, its yellow mist falling on a vine monster, which is already withering.",
    "kind": "thing",
    "skills": [
     [
      "Tailoring",
-     "pulls the knot tight with three quick turns",
+     "sews up the hole in its leather hose, and the mist shoots out thick and strong",
      "Work"
     ],
     [
      "Athletics",
-     "runs around it with its longest arm until nothing moves",
+     "works the stiff handle as fast as it will go",
      "Work"
     ]
    ],
@@ -352,7 +355,7 @@
     "Squeezed trees",
     "Bent watchtower"
    ],
-   "after": "It is one tight, round ball of vines with two sulking eyes, and cannot move at all."
+   "after": "The pump only drips, and of the vine monster only a heap of dry brown leaves is left."
   },
   {
    "name": "Monkeys with coconuts",

@@ -380,19 +380,19 @@
    "after": "The red hill stands quiet, without a single ant on it."
   },
   {
-   "name": "Lookout on a mast",
-   "concept": "A goblin in a barrel on top of a short ship's mast on wheels, looking out over the camp with a long spyglass.",
+   "name": "Goblin waking an orc",
+   "concept": "A goblin poking a snoring orc three times his size with a long stick, the orc already opening one red eye and gripping his axe.",
    "kind": "person",
    "skills": [
     [
-     "Athletics",
-     "shakes the mast until he is dizzy and drops the spyglass",
-     "Work"
+     "Ranged",
+     "shoots the stick to pieces",
+     "Attack"
     ],
     [
-     "Ranged",
-     "shoots the spyglass out of his hands",
-     "Attack"
+     "Athletics",
+     "grabs the stick and breaks it over one knee",
+     "Work"
     ]
    ],
    "holds": [
@@ -402,7 +402,7 @@
     "Wagon roof walk",
     "Ring of spiked wagons"
    ],
-   "after": "He clings to the mast with his eyes shut tight, and the spyglass lies broken on the ground."
+   "after": "The orc snores on, and the goblin looks at the short bit of stick in his hand."
   },
   {
    "name": "Chained horn beast",

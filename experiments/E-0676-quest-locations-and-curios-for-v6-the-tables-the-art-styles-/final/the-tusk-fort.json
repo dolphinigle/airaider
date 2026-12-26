@@ -352,19 +352,19 @@
    "after": "The idol's eyes are hidden behind a thick blindfold, and the axes around it are grey and full of rust."
   },
   {
-   "name": "Kettle of frost",
-   "concept": "A black kettle on three legs without any fire, a storm of blue frost and sharp ice blowing out of it right across the way.",
+   "name": "Stamping mammoth legs",
+   "concept": "Four stuffed mammoth legs without a mammoth, stamping about on the path by themselves and trampling everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
      "Survival",
-     "throws in glowing coals until the frost is gone",
+     "catches them with a rope and ties them together",
      "Work"
     ],
     [
-     "Magic",
-     "breaks the frost with a burst of fire",
-     "Attack"
+     "Athletics",
+     "throws one after another over and ties them together",
+     "Work"
     ]
    ],
    "holds": [
@@ -374,7 +374,7 @@
     "Ditch of antlers",
     "Tusk store"
    ],
-   "after": "The kettle is full of plain clear water, and its sides are dripping wet."
+   "after": "The four big legs lie on the ground in one bundle, tied together with rope."
   },
   {
    "name": "Witch with waking bones",

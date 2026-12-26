@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: [Room of old coaches, Lane of stoves]
   after: The sofa sags in the middle, its cushions flat and its blankets crumpled.
-- name: Giant magnet
-  concept: A giant red magnet on a stand, covered with goblin swords and helmets, a goblin guard stuck to it by his breastplate, kicking his legs.
-  kind: person
+- name: Bathtub catapult
+  concept: A catapult made of an old bathtub, loaded with pots and pans, aimed at a goblin guard hut made of old doors.
+  kind: thing
   skills:
-  - [Crafting, bends the swords around him with a long lever, Work]
-  - [Melee, "hammers the swords flat around him, one after the other", Attack]
+  - [Crafting, tightens its bedsprings and lets everything fly, Work]
+  - [Melee, cuts the rope that holds it with one blow, Attack]
   holds: [next fight easier]
   rooms: [Valley of junk, Tin workshop]
-  after: The goblin hangs quietly on the magnet with an annoyed face, all the swords bent around him like a cage.
-- name: Fork-throwing machine
-  concept: A crooked machine of bedsprings on a wooden stand, shooting rows of forks and knives right across the path.
+  after: The bathtub stands straight up, and the hut is only a heap of doors, from which a dizzy goblin looks out.
+- name: Punching machine
+  concept: A crooked machine of bedsprings, six boxing gloves shooting out of it on long springs and punching everybody on the path.
   kind: thing
   skills:
   - [Ranged, cuts the main spring with a shot from far away, Attack]
-  - [Athletics, dives under the flying forks and pulls out the main spring, Work]
+  - [Athletics, dives under the gloves and pulls out the main spring, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Lane of stoves, Valley of junk]
-  after: The bedsprings hang out limp, and all the forks and knives lie in a heap in front.
+  after: All six boxing gloves hang down limp on their long springs.
 - name: Goblin with alarm machine
   concept: A goblin turning the crank of a crooked alarm machine, its big wheel of bells and tin trumpets already shaking and blaring.
   kind: person

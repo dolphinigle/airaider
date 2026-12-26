@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Goat pens, Round stone huts]
   after: The hay in the tub is cold and pressed flat, and no steam rises from it.
-- name: Warrior tangled in wool
-  concept: A snarling masked warrior tangled up to his chest in red wool, a goat running around him with the yarn in its mouth.
-  kind: person
+- name: Spitting llama
+  concept: A big white llama tied to a post, spitting a masked warrior right in the eyes, who stumbles about blindly without his spear.
+  kind: animal
   skills:
-  - [Ranged, "throws apples ahead of the goat, and it runs around him twenty times more", Work]
-  - [Nature, "waves sweet mountain herbs, and the goat runs around him twenty times more", Work]
+  - [Ranged, "shoots through the rope, and it trots ahead to spit at the others", Attack]
+  - [Nature, "feeds it bitter herbs, unties it, and it trots ahead to spit at the others", Work]
   holds: [next fight easier]
   rooms: ["Weavers' round house", Round stone huts, Wool dyeing place]
-  after: He is wound up from his feet to his nose like a giant ball of red yarn, and the goat lies beside him, chewing.
+  after: The llama stands free with its nose held high, and the warrior sits before it with his mask washed off.
 - name: Cyclops shepherd
   concept: An angry giant in a sheepskin, with one big eye in his forehead, sweeping a shepherd's crook as long as a mast across the path.
   kind: person
@@ -157,24 +157,24 @@ curios:
   rooms: [Pass of stone men, Mountain terraces]
   after: He sits there snoring, his one big eye shut and the crook across his knees.
   classic: cyclops
-- name: Whistling herder
-  concept: A woman in a striped poncho on a rock, two fingers in her mouth, whistling the alarm across to the next mountain.
+- name: Goat with iron horns
+  concept: "A woman in a striped poncho fastening long iron points on the horns of a giant goat, which already lowers its head and snorts."
   kind: person
   skills:
-  - [Artistry, "whistles after her that all is well, as the herders do", Work]
-  - [Negotiation, tells her that the squad has come to buy blankets, Talk]
+  - [Negotiation, "tells her that the squad has come to buy blankets, and she takes the points off", Talk]
+  - [Athletics, "holds the goat by its horns and pulls both points off", Work]
   holds: ["danger: next fight harder"]
   rooms: [Blanket ledge, Grass rope bridge, Mountain terraces]
-  after: She sits on the rock with her hands folded in her lap, smiling.
-- name: Yeti with burrs
-  concept: A huge white yeti, its shaggy fur full of prickly burrs, roaring on the path and hitting out with both fists at whoever comes along.
-  kind: animal
+  after: "The iron points lie on the ground, and the giant goat stands beside the woman and chews her poncho."
+- name: Blanket tossers
+  concept: "Three laughing women with a striped blanket, catching everybody who passes in it and flinging them high into the air."
+  kind: person
   skills:
-  - [Animal Handling, calms it with a low voice and picks the burrs out one by one, Work]
-  - [Alchemy, throws an oil over it that makes the burrs slide out, Work]
+  - [Negotiation, talks them into tossing a straw doll instead, Talk]
+  - [Tailoring, sews them a fat straw doll to toss instead, Work]
   holds: ["danger: one injury"]
   rooms: [Cheese cave, Wool dyeing place]
-  after: It sits there with a contented smile, its white fur smooth and clean.
+  after: They toss a fat straw doll into the air and laugh.
 - name: Goat in a gate
   concept: A huge long-haired goat standing stubbornly in a narrow gate between two stone posts, its horns as wide as the gate.
   kind: animal

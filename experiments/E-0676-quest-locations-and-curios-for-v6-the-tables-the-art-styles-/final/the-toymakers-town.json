@@ -330,18 +330,18 @@
    "after": "Its belly is pressed flat, with the hollows of many sleepers in it."
   },
   {
-   "name": "Sleeping toy soldiers",
-   "concept": "Three big wooden toy soldiers snoring in a row on a bench, their guns on the ground, golden wind-up keys sticking out of their backs.",
+   "name": "Toy cannon and soldiers",
+   "concept": "A painted toy cannon on wheels, loaded with a big wooden ball, pointing at four wooden toy soldiers with guns in a row.",
    "kind": "thing",
    "skills": [
     [
      "Lore",
-     "knows how the toymakers built them, and draws the keys out without waking them",
+     "knows how the toymakers built it, and pulls the right little string",
      "Work"
     ],
     [
-     "Spirit",
-     "calls the restless little spirits out of the wood, and the keys drop out",
+     "Ranged",
+     "takes aim at the first soldier and pulls the string",
      "Attack"
     ]
    ],
@@ -352,7 +352,7 @@
     "Toy castle gate",
     "Clockmaker's shop"
    ],
-   "after": "They hang limp over the bench with drooping arms, and there are no keys in their backs."
+   "after": "The toy cannon smokes, and the four toy soldiers lie in one heap of wooden arms, legs and hats."
   },
   {
    "name": "Spinning top with blades",

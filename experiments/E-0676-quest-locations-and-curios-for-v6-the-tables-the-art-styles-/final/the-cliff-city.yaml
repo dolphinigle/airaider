@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [City under the rock, White painted room]
   after: She sits on the bench with her hands in her lap, tired and pleased with her work, the bandages used up.
-- name: Eagle on a rope
-  concept: A giant eagle tied to a post by one leg, tearing a wooden warrior's mask of the tribe to pieces in a rage.
-  kind: animal
+- name: Lightning bird totem
+  concept: A wooden totem of a bird with spread wings, blue lightning streaming from its beak into the points of the tribe's four spears.
+  kind: thing
   skills:
-  - [Ranged, "shoots through the rope, and it will join the next battle", Attack]
-  - [Melee, "cuts the rope with one blow, and it will join the next battle", Attack]
+  - [Ranged, shoots its beak off, Attack]
+  - [Melee, chops its beak off with one blow, Attack]
   holds: [next fight easier]
   rooms: [Eagle poles, Cliff of ladders, Canyon corn field]
-  after: It sits free on top of the post with its wings spread wide, the cut rope below it and half a mask in its claws.
+  after: The bird has lost its beak, no lightning is left, and the four spears are burnt black.
 - name: Stinking well
   concept: A square well under a little roof on posts, spurting a thick gush of stinking, steaming green water right across the path.
   kind: thing
@@ -168,15 +168,15 @@ curios:
   rooms: [Stair cleft, Clay corn towers]
   after: The bell hangs still in its frame, its clapper wrapped thickly in white wool, and the lizard has gone.
   classic: tripwire with bells
-- name: Giant tarantula
-  concept: A hairy black and orange spider as big as a pony on the path, stabbing with its two front legs at whoever comes along.
-  kind: animal
+- name: Woman with humming board
+  concept: "A smiling orc woman, whirling a wooden board on a long cord until it hums, and hitting everybody who passes with it."
+  kind: person
   skills:
-  - [Artistry, "plays a dance faster and faster, until it has danced itself tired", Work]
-  - [Intimidation, stamps and roars until it ducks down in fright, Angry]
+  - [Artistry, hums the same song with her until she needs no board, Work]
+  - [Leadership, thanks her for the music and gives her the evening off, Talk]
   holds: ["danger: one injury"]
   rooms: [Clay corn towers, "Potters' ledge"]
-  after: It lies flat on its belly, all its eight legs stretched out, and does not get up again.
+  after: "She sits on the ground and hums to herself, the board lying in her lap."
 - name: Wall without a ladder
   concept: A high wall of red clay right across the way, its only door high up under the top, with the ladder pulled up beside it.
   kind: thing

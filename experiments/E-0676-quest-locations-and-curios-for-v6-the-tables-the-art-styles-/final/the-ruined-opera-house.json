@@ -359,18 +359,18 @@
    "after": "The skeleton sits there with its bony hand in the air, and the golden opera glasses are gone."
   },
   {
-   "name": "Guard in the trapdoor",
-   "concept": "A low wooden stage with an armoured devil guard stuck in its trapdoor up to his chest, his sword lying out of reach.",
-   "kind": "thing",
+   "name": "Singer who breaks swords",
+   "concept": "A mighty opera singer in a horned helmet, singing so loudly that a devil guard's sword and armour crack to pieces before her.",
+   "kind": "person",
    "skills": [
     [
-     "Ranged",
-     "shoots through the rope of the trapdoor, and it slams shut",
-     "Attack"
+     "Artistry",
+     "sings along with her, and together they reach the very highest note",
+     "Work"
     ],
     [
      "Crafting",
-     "turns the crank of the trapdoor until it is shut",
+     "holds a big brass horn before her mouth, and her note is twice as loud",
      "Work"
     ]
    ],
@@ -381,7 +381,7 @@
     "Star's dressing room",
     "Forest of painted scenery"
    ],
-   "after": "The trapdoor is shut tight, and only the tips of his two horns stick out through the boards."
+   "after": "She bows with a hand on her heart, and the devil guard sits before her in his underwear among the splinters."
   },
   {
    "name": "Runaway storm machine",
@@ -409,19 +409,19 @@
    "after": "The brass funnel droops, and a single drop falls out of it."
   },
   {
-   "name": "Booing old ghosts",
-   "concept": "Two pale old gentlemen's ghosts with top hats in a golden theatre box, pointing at the squad and blowing whistles for the guards.",
+   "name": "Devil with a paint box",
+   "concept": "A thin devil painting a monster's face onto a guard, whose painted fangs and claws have already become long, sharp and real.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "recites a poem so badly that they have the time of their lives",
+     "wipes the monster off with a wet sponge and a few quick strokes",
      "Work"
     ],
     [
-     "Negotiation",
-     "agrees with them that everything was better in the old days",
-     "Talk"
+     "Cooking",
+     "rubs all the paint off with a lump of lard",
+     "Work"
     ]
    ],
    "holds": [
@@ -432,7 +432,7 @@
     "Torn velvet rows",
     "Mirror foyer"
    ],
-   "after": "The two ghosts sit contentedly side by side in their golden box and clap without a sound."
+   "after": "The guard has a plain clean face and no claws, and the devil looks into his empty paint box."
   },
   {
    "name": "Iron stage curtain",

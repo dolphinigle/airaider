@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Ogres' stepping stones", Ogre washing place]
   after: The pan stands empty and wiped clean with bread.
-- name: Sleeping ogre guard
-  concept: A huge ogre guard in rusty armour, fast asleep on his back with his mouth wide open, his club lying loose beside him.
-  kind: person
+- name: Billy goat and ogre
+  concept: A giant billy goat with a wreath on its horns, tied to a post, butting an ogre guard so hard that his club flies away.
+  kind: animal
   skills:
-  - [Artistry, hums him a soft lullaby while the others tie him up, Work]
-  - [Alchemy, pours sleeping drops into his open mouth and ties him up, Work]
+  - [Animal Handling, unties it and points it at the other ogres, Work]
+  - [Artistry, "beats a drum like thunder, and it tears its rope and storms on", Work]
   holds: [next fight easier]
   rooms: [Ogre bedroom, Inside the bridge pillar]
-  after: He sleeps on, tied up from his neck to his feet with thick ship's ropes, and his club is gone.
+  after: The billy goat stands free with one hoof on the flat ogre, chewing on its wreath.
 - name: Rotten fish heap
   concept: A stinking heap of rotten fish as high as a person, a thick cloud of biting flies pouring out of it right across the path.
   kind: thing
@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Tree trunk fish traps, Heap of broken boats]
   after: Only a low heap of black ashes is left, without a single fly.
-- name: Sniffing ogre
-  concept: A tall ogre with an enormous nose held high in the air, sniffing loudly, for he smells people.
+- name: Ogre with a spiked club
+  concept: "A tall ogre hammering iron spikes as long as arms into his club, which is as thick as a tree, half of them already in."
   kind: person
   skills:
   - [Nature, "throws a bundle of flowering hay in front of him, and he only sneezes", Work]
-  - [Cooking, chops a heap of raw onions right under his nose, Work]
+  - [Cooking, "chops a heap of raw onions right under his nose", Work]
   holds: ["danger: next fight harder"]
   rooms: ["Ogres' stepping stones", Inside the bridge pillar]
-  after: He blows his red, running nose into a cloth as big as a tablecloth, his eyes full of tears.
+  after: "He blows his red nose into a cloth as big as a tablecloth, his eyes full of tears, and all the spikes lie bent around his club."
 - name: Snapping turtle
   concept: A river turtle as big as a cart, its long neck shot out over the path, biting a thick oar in two.
   kind: animal

@@ -353,18 +353,18 @@
    "after": "The bull stands proudly on the flat zombie, a bit of cut rope around its neck, its horns lowered for the next one."
   },
   {
-   "name": "Smoking dung heap",
-   "concept": "A dung heap as high as a person, swollen with gas, long blue flames shooting out of its cracks right across the way.",
-   "kind": "thing",
+   "name": "Threshing zombies",
+   "concept": "Two zombie farmers threshing the bare path with heavy wooden flails, blow after blow, and hitting everybody who goes by.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "loosens it with a fork, so that the gas gets out slowly",
-     "Work"
+     "Leadership",
+     "calls out that work is over for today",
+     "Talk"
     ],
     [
-     "Mining",
-     "digs air holes deep into its sides",
+     "Artistry",
+     "rings the evening bell on an old cup",
      "Work"
     ]
    ],
@@ -375,7 +375,7 @@
     "Dead farmyard",
     "Wheelmaker's yard"
    ],
-   "after": "The dung heap has sunk down and lies there cold, without a single flame."
+   "after": "The two zombies sit side by side and rest, their flails on their knees."
   },
   {
    "name": "Squeaking gate",

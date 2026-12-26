@@ -61,7 +61,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r8",
+   "words": "The high wall of a grey castle, rising straight out of a deep blue lake, with round towers and long blue banners with golden lions. In its middle is a great arched water gate for boats: the lake flows right through it, and the water covers the lower half of its iron grating. Water lilies float along the foot of the wall.",
+   "light": "clear, calm daylight, bright ripples from the water playing on the wall"
   },
   {
    "name": "Island castle yard",
@@ -355,7 +358,14 @@
     "Room below the lake"
    ],
    "after": "She smiles with her hands folded, and only a last golden glimmer lies on the water of her basin.",
-   "classic": "lady of the lake"
+   "classic": "lady of the lake",
+   "picture": "t16-w8",
+   "words": {
+    "title": "A woman of water in a stone basin, a little higher than a grown person.",
+    "before": "A round basin of old grey stone, as high as a knee. A beautiful grown woman made of clear, flowing blue water rises from it from the hips up, in a gown of falling water, with long hair like a waterfall and a small silver crown. She holds out both open hands, and bright golden light streams from them.",
+    "after": "The same woman of water in the same basin, smiling with her hands folded and her head a little bowed. The golden light is gone from her hands, and only a last faint golden glimmer lies on the water of the basin."
+   },
+   "height": null
   },
   {
    "name": "Mage with a storm",

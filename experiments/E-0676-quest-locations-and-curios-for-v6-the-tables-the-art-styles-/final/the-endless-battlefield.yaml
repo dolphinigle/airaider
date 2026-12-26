@@ -149,15 +149,15 @@ curios:
   rooms: [Forest of siege towers, Edge of the smoke]
   after: The arm of the catapult stands straight up, its basket is empty, and the straw soldier has disappeared under a hill of mud.
   classic: catapult
-- name: Restless cannon
-  concept: An old red-hot cannon firing by itself without a pause, flames and burning iron bursting out of its mouth right across the path.
+- name: Rain of arrows
+  concept: A rain of arrows, pouring down over the whole path without end, a handcart in the middle stuck as full of them as a hedgehog.
   kind: thing
   skills:
-  - [Smithing, hammers an iron plug deep into its mouth, Work]
-  - [Mining, rams its mouth full of stones and wet clay, Work]
+  - [Crafting, builds a strong roof of planks over the way, Work]
+  - [Mining, "props up a strong roof of planks over the way, as in a mine", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Warship in the mud, Endless trench]
-  after: The mouth of the cannon is stopped up tightly, and it stands there cold and silent.
+  after: A strong roof of planks stands over the cart and the path, stuck full of arrows.
 - name: Sleeping drummer
   concept: An orc man in a faded blue coat, sitting on a crate with his eyes shut, drumming for the attack in his sleep.
   kind: person

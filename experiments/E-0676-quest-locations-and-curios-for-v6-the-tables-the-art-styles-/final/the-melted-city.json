@@ -329,17 +329,17 @@
   },
   {
    "name": "Old fire engine",
-   "concept": "A red fire engine on four wheels, with a water tank, a bent pump handle and a long hose.",
+   "concept": "An old red fire engine on four wheels, its hose spraying a red drake, whose fire goes out in a cloud of steam.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "mends the pump and fills the tank, against the dragons' fire",
+     "mends the pump, and the water shoots out with full force",
      "Work"
     ],
     [
      "Smithing",
-     "hammers the pump handle straight and fills the tank",
+     "hammers the pump handle straight, and the water shoots out with full force",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Wilted lamp square",
     "Sagging gate towers"
    ],
-   "after": "The pump handle is straight, the red paint shines, and water drips from the end of the hose."
+   "after": "The hose only drips, and the drake sits before the fire engine soaked and shivering, a wisp of smoke at its nose."
   },
   {
    "name": "Kobold on a powder barrel",

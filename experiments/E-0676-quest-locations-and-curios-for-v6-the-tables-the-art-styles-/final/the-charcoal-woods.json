@@ -330,18 +330,18 @@
    "after": "The tub is scraped clean, and the linen strips are gone."
   },
   {
-   "name": "Guard stuck by horns",
-   "concept": "A dragonkin guard in heavy gilded armour, his horns stuck fast in a pine trunk, pulling in vain, his halberd on the ground.",
-   "kind": "person",
+   "name": "Fire dragon and halberds",
+   "concept": "A golden dragon's head on a stone block, breathing red fire over the guards' four halberds, whose blades glow brighter and brighter.",
+   "kind": "thing",
    "skills": [
     [
      "Artistry",
-     "paints his eyelids shut with resin, ropes his hands and takes the halberd",
+     "plugs its mouth and nose with a lump of clay, as sculptors do",
      "Work"
     ],
     [
      "Survival",
-     "throws a rope around him and the trunk and takes the halberd",
+     "stuffs its mouth and nose with wet clay, as one puts out a kiln",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Charcoal burners' huts",
     "Fire lane"
    ],
-   "after": "He is still stuck, now with his hands roped around the trunk, and the halberd is gone."
+   "after": "The dragon's mouth is stopped up with clay, a little smoke in its ears, and the four halberds are black and cracked."
   },
   {
    "name": "Bursting charcoal mound",
@@ -380,18 +380,18 @@
    "after": "The mound is round and dark again, its cracks closed with fresh turf, with one thin thread of smoke at its top."
   },
   {
-   "name": "Forest fire warden",
-   "concept": "A stern human woman in a red helmet, holding the rope of a fire bell on a post and sniffing suspiciously.",
+   "name": "Woman stoking a drake",
+   "concept": "A stern human woman in a red helmet, shovelling glowing coals into the mouth of a red drake, whose belly already shines like an oven.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "pays her the full forest fire fee and asks for a receipt",
+     "buys the whole basket of coals from her",
      "Talk"
     ],
     [
      "Leadership",
-     "gives her the company's word of honour that nobody will light a fire",
+     "orders her in a captain's voice to save the coals for winter",
      "Talk"
     ]
    ],
@@ -402,22 +402,22 @@
     "Red pine path",
     "Logging camp"
    ],
-   "after": "She writes in her little book with a satisfied nod, and the bell rope is tied up on its post."
+   "after": "She leans on her shovel beside the closed coal basket, and the drake sleeps with a cold, dull belly."
   },
   {
-   "name": "Boar with glowing bristles",
-   "concept": "A big black boar with bristles like glowing wire, standing on the path and charging at everyone who comes along.",
-   "kind": "animal",
+   "name": "Furious log splitter",
+   "concept": "A furious orc woman at a chopping block, splitting logs so hard that the halves fly into everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "cools its itching back with a bucket of water, and it lies down with a happy grunt",
-     "Work"
+     "Spirit",
+     "calms her with a quiet blessing",
+     "Talk"
     ],
     [
-     "Intimidation",
-     "bellows like an even bigger boar until its glow goes out and it lies down",
-     "Angry"
+     "Melee",
+     "splits the rest of the logs for her in a few blows",
+     "Work"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Resin tappers' grove",
     "Fire lane"
    ],
-   "after": "The boar lies peacefully on its belly, its bristles black and cool."
+   "after": "She sits on her chopping block and wipes her forehead, the split logs neatly stacked beside her."
   },
   {
    "name": "Wall of burning logs",

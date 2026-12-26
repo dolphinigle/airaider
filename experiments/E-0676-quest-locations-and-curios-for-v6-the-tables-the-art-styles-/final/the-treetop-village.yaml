@@ -137,15 +137,15 @@ curios:
   holds: [heals the squad]
   rooms: [Treetop market, Round tree houses]
   after: The pillows are pressed flat, and the blankets hang over the edge of the nest.
-- name: Barrel of elf arrows
-  concept: An open barrel full of the wardens' white-feathered arrows, their points glowing bright green with poison.
-  kind: thing
+- name: Geese at the arrows
+  concept: Two half-plucked geese, angrily pulling their own white feathers back out of a barrel of the elf wardens' arrows, half of them already bare.
+  kind: animal
   skills:
-  - [Roguery, cuts off all the feathers and wipes the poison away, Work]
-  - [Alchemy, pours in a brew that eats the glue and the poison, Work]
+  - [Roguery, "tips the arrows out in front of them, quietly, so that they reach every one", Work]
+  - [Alchemy, "pours in a brew that eats the glue, and the feathers come out by themselves", Work]
   holds: [next fight easier]
   rooms: ["Bow maker's house", Owl post room]
-  after: The barrel is full of bare, dull arrows without any glow, and their white feathers lie in a heap beside it.
+  after: The geese sit there proudly in all their feathers, beside a heap of bare, useless arrows.
   classic: barrel of arrows
 - name: Tree of giant chestnuts
   concept: A chestnut tree leaning over the path, spiky fruits as big as pumpkins crashing down from it right across the way.

@@ -137,15 +137,15 @@ curios:
   holds: [heals the squad]
   rooms: [Row of yellow flags, Black pyres, "Lime burners' ovens"]
   after: Only short green stalks are left in the garden bed.
-- name: Cart of holy salt
-  concept: "A handcart with three open sacks of white holy salt, a golden sun on each sack."
+- name: Holy salt cart
+  concept: A handcart full of holy salt with a crank at its side, throwing a white shower over two zombies, who crumble like dry biscuits.
   kind: thing
   skills:
-  - [Spirit, "says a blessing and rubs the salt on everyone's weapons", Work]
-  - [Ranged, fills little bags for everyone to throw at the zombies, Work]
+  - [Spirit, blesses the salt and turns the crank until the last grain has flown, Work]
+  - [Ranged, aims the shower well and turns the crank until the last grain has flown, Work]
   holds: [next fight easier]
   rooms: [Long open pit, "Lime burners' ovens"]
-  after: The three sacks lie flat and empty on the cart.
+  after: The cart is empty, and before it only two old hats lie on a white heap.
   classic: sack of holy salt
 - name: "Leaking plague giant"
   concept: "An enormous snoring zombie, his swollen belly held in by iron hoops, green gas shooting out of its burst seam right across the way."
@@ -157,30 +157,30 @@ curios:
   rooms: [White lime hills, Black pyres]
   after: "A broad new leather belt holds his belly tight, and he snores peacefully."
 - name: Zombie with plague cart
-  concept: "A zombie in a black hood with a loaded plague cart, ringing a handbell to call all the dead."
+  concept: "A zombie in a black hood ringing a handbell beside his plague cart, on which two dead men are already sitting up."
   kind: person
   skills:
   - [Leadership, "tells him, like a foreman, that he can go home for today", Talk]
   - [Roguery, "stuffs the bell with a rag, and he gives up", Work]
   holds: ["danger: next fight harder"]
   rooms: [Row of yellow flags, White lime hills]
-  after: "He sits on the edge of the cart with his feet up, the silent bell beside him."
+  after: "He sits on the edge of the cart with his feet up, the silent bell beside him, and the two dead men lie still."
   classic: plague cart
 - name: Zombie pit digger
-  concept: "A big zombie on a heap of earth, swinging his pickaxe right across the way at everyone who passes."
+  concept: "A big zombie in a mound of earth up to his hips, slinging heavy stones at everybody who passes with his shovel."
   kind: person
   skills:
   - [Mining, "tells him, digger to digger, that it is time for a break", Talk]
   - [Cooking, packs him a lunch tin of raw liver, Work]
   holds: ["danger: one injury"]
   rooms: [Long open pit, Bone pit, "Ghouls' tunnel"]
-  after: "He sits on the heap of earth with a lunch tin on his knees, the pickaxe put aside."
-- name: Tangled carts
-  concept: "Four plague carts piled up right across the way, their wheels and shafts stuck in each other."
+  after: "He sits on the heap of earth with a lunch tin on his knees, the shovel put aside."
+- name: Fence of zombie arms
+  concept: "Dozens of long grey zombie arms growing out of the ground, higher than a person, their hands clasped tightly into one fence across the way."
   kind: thing
   skills:
-  - [Melee, "smashes the wheels, and the pile falls apart", Attack]
-  - [Magic, lifts the carts out of each other with a spell, Attack]
+  - [Roguery, "tickles their palms with a feather until they all let go", Work]
+  - [Cooking, "rubs the hands with butter until they slip apart", Work]
   holds: ["danger: the quest ends"]
   rooms: [White lime hills, Black pyres, Bone pit]
-  after: "The carts lie in two heaps, with a wide free path between them."
+  after: "The grey arms hang down limply to both sides, and there is a wide way between them."

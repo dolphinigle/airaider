@@ -149,24 +149,24 @@ curios:
   holds: [next fight easier]
   rooms: [Broken gatehouse, "Knights' bedroom"]
   after: The table is bare, and the two skeletons sit there without arms or swords, looking glum.
-- name: Old siege bomb
-  concept: An old iron siege bomb, as high as a waist, fire and red-hot splinters shooting out of its cracks right across the way.
-  kind: thing
-  skills:
-  - [Alchemy, pours in a powder that kills the fire, Work]
-  - [Magic, freezes it with a spell, Attack]
-  holds: ["danger: everyone is hurt"]
-  rooms: [Castle hill, Old training ground]
-  after: The iron ball is grey and cold, without any glow or smoke.
-- name: Skeleton asking for a password
-  concept: A skeleton guard in rusty chain mail, holding up a lantern and an alarm rattle, and waiting for the password.
+- name: Kicking skeleton dancers
+  concept: Four skeletons dancing arm in arm to and fro over the path, kicking everyone who comes along with their high-flying bony legs.
   kind: person
   skills:
-  - [Leadership, relieves him of his watch after three hundred years, Talk]
-  - [Negotiation, chats with him until he says the password himself, Talk]
+  - [Artistry, "plays their dance faster and faster, until they fly to pieces", Work]
+  - [Magic, blows all their bones apart with a gust of wind, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Castle hill, Old training ground]
+  after: Only a heap of white bones is left, with four grinning skulls on top.
+- name: Skeleton squire
+  concept: "A skeleton squire buckling thick black armour onto a skeleton knight twice his size, who already holds a burning sword."
+  kind: person
+  skills:
+  - [Leadership, "relieves them both of their service after three hundred years", Talk]
+  - [Crafting, "pulls one single pin out, and all the armour falls off", Work]
   holds: ["danger: next fight harder"]
   rooms: ["Knights' bedroom", Tower top]
-  after: He stands aside and salutes, with the lantern and the rattle at his feet.
+  after: "The armour lies on the ground in pieces, the knight is only a thin bare skeleton, his sword gone out, and the squire salutes."
 - name: Grabbing ivy
   concept: A broken column wrapped in dark ivy, whose long shoots slash a rusty dagger to and fro across the path.
   kind: thing

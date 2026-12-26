@@ -155,24 +155,24 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: ["Builders' tent town", Hall of arches]
   after: They stand side by side among the bricks, shaking hands and laughing.
-- name: Foreman with a horn
-  concept: A foreman with a halo and blank glowing eyes, a slate in one hand, blowing a horn because he has counted strangers.
+- name: Foreman handing out a halo
+  concept: "A foreman with a halo and blank glowing eyes putting a second halo on a worker, whose eyes already glow and who lifts his hammer."
   kind: person
   skills:
-  - [Leadership, "marches the squad past him in step, like any gang of workers", Talk]
-  - [Crafting, lays a row of bricks so well that he takes everyone for builders, Work]
+  - [Spirit, "puts the light of the halo out with a prayer, and it falls off", Work]
+  - [Leadership, "orders him like a master builder to hand out helmets instead", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Hall of arches, Brickyard]
-  after: He nods contentedly at his slate, and the horn hangs at his belt.
-- name: Overloaded elephant
-  concept: An angry grey elephant with stone blocks piled high on its back, sweeping its long tusks from side to side across the whole path.
-  kind: animal
+  after: "The worker scratches his head with clear eyes, the second halo lies on the ground, and the foreman looks at his slate."
+- name: Dizzy builder on stilts
+  concept: "A dizzy builder on high wooden stilts, reeling to and fro on the path and stamping on everybody's feet."
+  kind: person
   skills:
-  - [Animal Handling, speaks softly to it and unties the ropes, Work]
-  - [Doctor, takes off the load and rubs ointment on its sore back, Work]
+  - [Spirit, steadies him with a holy light, Attack]
+  - [Doctor, cures his dizziness with smelling salts, Work]
   holds: ["danger: one injury"]
   rooms: [Road of white blocks, "Builders' tent town"]
-  after: It stands calmly with a bare back and its trunk hanging down, the stone blocks in a heap beside it.
+  after: He sits on a stone block with the stilts beside him and smiles in relief.
 - name: Broken lift
   concept: A broken wooden lift between two tall posts, its big platform hanging down on edge from one chain and closing the way like a wall.
   kind: thing

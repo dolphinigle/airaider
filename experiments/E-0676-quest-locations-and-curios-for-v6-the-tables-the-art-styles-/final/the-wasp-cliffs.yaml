@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Swallowed mountain hut, "Wasp keepers' hut"]
   after: "The kettle is empty, the fire is out, and used bowls lie among dry onion skins."
-- name: "Wasps on sticky paper"
-  concept: "A high wooden frame with a strip of yellow sticky paper, four giant wasps glued to it by their wings and buzzing helplessly."
-  kind: thing
+- name: Wasp-eating bird
+  concept: A fat green bird as big as a cow, tied by one leg, a giant wasp wriggling in its long beak.
+  kind: animal
   skills:
-  - [Tailoring, "rolls the paper up around the wasps and sews it shut", Work]
-  - [Survival, "rolls the wasps up in the paper with a long stick", Work]
+  - [Tailoring, "snips the rope with big scissors, and it flies ahead to eat the others", Work]
+  - [Survival, "undoes the hunters' knot, and it flies ahead to eat the others", Work]
   holds: [next fight easier]
   rooms: ["Wasp keepers' hut", "Climbers' ladders"]
-  after: "The sticky paper is rolled up tightly around the wasps, with only a few feelers looking out."
+  after: The bird stands free on its post, licking its beak, and only two yellow striped wings lie below it.
 - name: Wasps in a guard box
   concept: "A narrow wooden guard's box stuffed with a grey paper nest, wasps as big as cats shooting out of its door right across the way."
   kind: thing

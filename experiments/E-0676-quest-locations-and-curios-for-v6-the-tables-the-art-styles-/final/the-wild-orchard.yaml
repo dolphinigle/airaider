@@ -146,15 +146,15 @@ curios:
   holds: [next fight easier]
   rooms: [Vineyard hill, Runaway orchard]
   after: It lies still on its back, its roots fast to the broken fence and all its pears on the ground.
-- name: Swollen cider barrel
-  concept: A fat cider barrel swollen up like a balloon, corks and hard jets of foam shooting out of it right across the path.
+- name: Boxing apple trees
+  concept: Two apple trees with angry faces, one on each side of the path, boxing with thick branches and hitting everybody who walks between them.
   kind: thing
   skills:
-  - [Smithing, hammers the stuck tap open and lets the pressure out, Work]
-  - [Athletics, turns the stuck tap open with both hands, Work]
+  - [Nature, strokes their bark until they calm down, Work]
+  - [Artistry, sings of spring until they both go soft, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Tavern with a tree, Lane of rotting fruit]
-  after: The barrel is slim and quiet, with a little cider running out of its open tap.
+  after: The two trees smile at each other and hold each other by the twigs.
 - name: Dryad planting guards
   concept: A woman of vines with grapes for hair, watering wooden guards with clubs, who are already growing waist-high out of a big flower box.
   kind: person

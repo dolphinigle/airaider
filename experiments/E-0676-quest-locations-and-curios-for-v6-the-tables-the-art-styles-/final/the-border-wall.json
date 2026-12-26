@@ -333,19 +333,19 @@
    "after": "The mouth of the cannon is full of cold ashes, and the tea kettle is empty."
   },
   {
-   "name": "Barrel of fire arrows",
-   "concept": "An open barrel full of arrows whose points all burn with bright magic flames, melting the snow around it.",
+   "name": "Arrows in ice",
+   "concept": "An open barrel of the soldiers' blue-feathered arrows, frozen fast in water that is already ice up to the middle.",
    "kind": "thing",
    "skills": [
     [
-     "Smithing",
-     "sharpens the burning points and gives everyone a bundle",
+     "Survival",
+     "fills it up with water, which freezes at once",
      "Work"
     ],
     [
-     "Survival",
-     "wraps the arrows in wet hides and gives everyone a bundle",
-     "Work"
+     "Nature",
+     "breathes an icy wind over it, until it is ice to the very top",
+     "Attack"
     ]
    ],
    "holds": [
@@ -355,7 +355,7 @@
     "Snowy wall top",
     "Cannonball lift"
    ],
-   "after": "The barrel is empty and dark, in a puddle of melted snow.",
+   "after": "The barrel has burst, and all the arrows are stuck in one big lump of ice, only a few blue feathers looking out.",
    "classic": "barrel of arrows"
   },
   {
@@ -385,18 +385,18 @@
    "after": "The roof is bare and straight, with a big heap of snow beside the shelter."
   },
   {
-   "name": "Howling guard dog",
-   "concept": "A big white sledge dog sitting on the roof of its little hut, its nose in the air, howling for the whole wall to hear.",
+   "name": "Dog thawing a guard",
+   "concept": "A big white sledge dog licking the ice off a grim frozen guard, who already glares at the squad and draws his sword.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "howls along with it until it is content",
+     "whistles it over and rubs its belly until it has forgotten the guard",
      "Work"
     ],
     [
      "Cooking",
-     "fries it a fat sausage",
+     "fries a sausage that it likes much better than ice",
      "Work"
     ]
    ],
@@ -408,7 +408,7 @@
     "Snowy wall top",
     "Snow fence slope"
    ],
-   "after": "It lies on the roof of its hut, quiet and happy, its chin on its paws."
+   "after": "The dog lies on its back, happy and full, and the guard stands beside it, still stuck in his ice and grumbling."
   },
   {
    "name": "Cannon on a ramp",

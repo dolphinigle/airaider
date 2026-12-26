@@ -355,18 +355,18 @@
    "after": "The harp is still, and the two flower warriors lie fast asleep with closed petals, their clubs broken."
   },
   {
-   "name": "Sneezing giant flower",
-   "concept": "A giant red flower with a face and a dripping nose, sneezing clouds of burning pollen right across the path.",
-   "kind": "person",
+   "name": "Nodding giant flower",
+   "concept": "A giant red flower with a sleepy face, nodding off again and again, its head as heavy as a cart crashing down on the path.",
+   "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "gives it nose drops and a bed sheet for a handkerchief",
+     "splints its stalk with a pole and bandages",
      "Work"
     ],
     [
      "Tailoring",
-     "sews it a handkerchief as big as a sheet",
+     "ties its stalk to a pole with strong bands of cloth",
      "Work"
     ]
    ],
@@ -378,7 +378,7 @@
     "Petal ramp",
     "Wilted corner"
    ],
-   "after": "It smiles with a dry nose, a huge white handkerchief tucked between its leaves.",
+   "after": "The flower smiles with its head held high, its stalk tied to a thick pole with white bands.",
    "classic": "giant flower"
   },
   {

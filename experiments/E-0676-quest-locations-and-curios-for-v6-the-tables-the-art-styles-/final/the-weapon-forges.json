@@ -329,18 +329,18 @@
    "after": "The forge is cold and grey, with only a few crumbs in it."
   },
   {
-   "name": "Great whetstone",
-   "concept": "A grey whetstone as long as a bed on a sturdy wooden stand, a bucket of water beside it.",
-   "kind": "thing",
+   "name": "Orc at a whetstone",
+   "concept": "An orc guard at a great whetstone, who has ground his war axe down to a toothpick, a heap of axes still waiting beside him.",
+   "kind": "person",
    "skills": [
     [
-     "Melee",
-     "sharpens everyone's weapons on it",
-     "Work"
+     "Leadership",
+     "orders him to sharpen all the other axes just as well",
+     "Talk"
     ],
     [
      "Mining",
-     "knows stones, and sharpens every blade on the finest side",
+     "swaps in the roughest stone, and he grinds all the other axes away too",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Armour-hung trees",
     "Axe heap yard"
    ],
-   "after": "The stone is worn hollow in the middle, and the bucket is empty.",
+   "after": "He sits there very proudly before a neat row of iron toothpicks, and not one axe is left.",
    "classic": "whetstone"
   },
   {

@@ -354,19 +354,19 @@
    "classic": "talking cat"
   },
   {
-   "name": "Poison-spitting stone cobra",
-   "concept": "A stone cobra with a wide hood, twice as high as a person, spraying green poison out of its mouth right across the path.",
-   "kind": "thing",
+   "name": "Stone cats at play",
+   "concept": "Two stone cats as big as horses, one on each side of the path, batting a heavy stone ball to and fro right across it.",
+   "kind": "animal",
    "skills": [
     [
-     "Smithing",
-     "finds the bronze tap behind its hood and turns it shut",
+     "Animal Handling",
+     "scratches both behind the ears until they sit down",
      "Work"
     ],
     [
-     "Alchemy",
-     "throws in a powder that turns the poison hard and blocks the mouth",
-     "Work"
+     "Magic",
+     "turns both back into still stone with a spell",
+     "Attack"
     ]
    ],
    "holds": [
@@ -376,7 +376,7 @@
     "Three doors in the chest",
     "Hall of wrong answers"
    ],
-   "after": "The stone mouth is dry, with one last green drop hanging from a tooth."
+   "after": "The two stone cats sit quite still, the heavy ball between them."
   },
   {
    "name": "Cats at an alarm bell",

@@ -330,7 +330,7 @@
   },
   {
    "name": "Rack of holy maces",
-   "concept": "A wooden rack of heavy silver maces shaped like little churches, holy white light streaming out of every one.",
+   "concept": "A rack of heavy silver maces, holy white light streaming from every one, and a skeleton guard fallen to pieces before it.",
    "kind": "thing",
    "skills": [
     [
@@ -351,7 +351,7 @@
     "Passage of old banners",
     "Dome of hanging swords"
    ],
-   "after": "The wooden rack is empty."
+   "after": "The wooden rack is empty, with the heap of bones still lying before it."
   },
   {
    "name": "Black funeral lilies",
@@ -406,18 +406,18 @@
    "classic": "sarcophagus"
   },
   {
-   "name": "Angry tomb lion",
-   "concept": "A living stone lion standing on the path with bared teeth, striking out with its heavy paw at whoever walks by.",
-   "kind": "animal",
+   "name": "Skeleton with flying skull",
+   "concept": "A headless skeleton on the path, hurling its own laughing skull at everybody who passes, again and again.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "scratches its stone mane until it purrs like a millstone",
+     "Doctor",
+     "catches the skull and fixes it on the neck with a bandage",
      "Work"
     ],
     [
-     "Mining",
-     "chips the old moss and dirt off its itching back with a small pick",
+     "Athletics",
+     "catches the skull in flight and sets it back on the neck",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Sleeping stone knights",
     "Passage of old banners"
    ],
-   "after": "It lies there with its head on its paws and its eyes shut."
+   "after": "The skull sits on its neck again, and the skeleton feels it with both hands, quite surprised."
   },
   {
    "name": "Fallen church bell",

@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Silent prayer hall, Walkway of bells]
   after: The bowl is silent and its light is gone.
-- name: Guard without its head
-  concept: A red wooden temple guard with a painted snarl, sitting on a stool half repaired, its own head and one arm lying in its lap.
+- name: Bell log and guard
+  concept: A thick log in a wooden frame, for striking the great bell, pulled far back on a rope and aimed at a wooden temple guard.
   kind: thing
   skills:
-  - [Smithing, nails the head and the arm fast where they lie, Work]
-  - [Alchemy, boils a strong glue and sticks the head and the arm fast where they lie, Work]
+  - [Smithing, "knocks the pin out of the rope's hook, and the log swings", Work]
+  - [Athletics, pulls it back one step further and lets go, Work]
   holds: [next fight easier]
-  rooms: [Bell foundry, Temple kitchen]
-  after: The headless guard sits there for good, its head and its arm fast in its lap, the painted face looking very cross.
+  rooms: [Yard of cracked bells, Temple kitchen, Walkway of bells]
+  after: The log hangs still, and the wooden temple guard before it is only a heap of red splinters.
 - name: Wild bell
   concept: A heavy green bell swinging wildly by itself in a thick wooden frame, hurling rings of blue thunder right across the path.
   kind: thing

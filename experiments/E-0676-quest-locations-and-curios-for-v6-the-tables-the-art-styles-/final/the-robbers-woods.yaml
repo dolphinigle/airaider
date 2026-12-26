@@ -149,7 +149,7 @@ curios:
   rooms: [Shooting glade, Ambush gully, "Robbers' camp"]
   after: He hangs there wound up in rope like a ham, and his bow lies broken in two below him.
 - name: Leaves full of traps
-  concept: A knee-high heap of autumn leaves right across the path, the iron teeth of a dozen foot traps peeping out of it.
+  concept: A dozen iron foot traps in autumn leaves right across the path, their sharp teeth snapping shut one after another.
   kind: thing
   skills:
   - [Survival, springs every trap from the side with a long stick, Work]
@@ -166,17 +166,17 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Tree houses, Treetop platform]
   after: She sits yawning on the barrel, wrapped up in her coat, the lantern dark at her feet.
-- name: Dancing bear
-  concept: A big brown bear with a small red hat and a tight collar, standing on the path and striking its claws at everybody who passes.
-  kind: animal
+- name: Crook from hollow oak
+  concept: "A hollow oak trunk, a long shepherd's crook darting out of its knothole and pulling everybody who passes down by the ankle."
+  kind: thing
   skills:
-  - [Artistry, plays a merry tune until it starts to dance, Work]
-  - [Animal Handling, loosens its tight collar with slow and careful hands, Work]
+  - [Mining, wedges a big stone into the knothole, Work]
+  - [Athletics, pulls the crook away and pushes a big stone into the hole, Work]
   holds: ["danger: one injury"]
   rooms: [Tree houses, Hollow oak]
-  after: It sits there with a friendly face, its collar loose, and claps its paws together.
+  after: "A big stone fills the knothole, and the crook lies on the ground."
 - name: Staff fighter on log
-  concept: A huge laughing man with a long wooden staff, standing in the middle of a narrow log bridge and letting nobody pass.
+  concept: "A huge laughing man standing with his legs apart on a narrow log bridge between two posts, his long staff barring the way."
   kind: person
   skills:
   - [Melee, "beats him in a friendly fight with staffs, and he falls off the log", Attack]

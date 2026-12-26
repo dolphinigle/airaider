@@ -332,18 +332,18 @@
    "after": "The bluebell hangs there empty, with one last drop at its edge."
   },
   {
-   "name": "Fairy asleep in a tulip",
-   "concept": "A fairy knight in golden armour, fast asleep in a giant open tulip, snoring, one arm hanging out and his spear fallen to the ground.",
-   "kind": "person",
+   "name": "Bumblebee on a thread",
+   "concept": "A bumblebee as big as a pony, tied to a toadstool with golden thread, a fairy guard's torn coat stuck on its sting.",
+   "kind": "animal",
    "skills": [
     [
      "Crafting",
-     "breaks the spear and ties the petals shut around him with a rope",
+     "files through the golden thread, and it buzzes off after the fairies",
      "Work"
     ],
     [
      "Tailoring",
-     "breaks the spear and sews the petals shut around him",
+     "snips the golden thread with scissors, and it buzzes off after the fairies",
      "Work"
     ]
    ],
@@ -354,7 +354,7 @@
     "Thorn maze",
     "Rose garden"
    ],
-   "after": "The tulip is shut tight around him, only his sleeping face looks out at the top, and his spear lies broken below."
+   "after": "The bumblebee stands on top of the toadstool with humming wings, free and eager, the cut thread below it."
   },
   {
    "name": "Frightened giant butterfly",
@@ -382,18 +382,18 @@
    "after": "It sits quietly beside the post with folded wings, the rope lying on the ground."
   },
   {
-   "name": "Fairy croquet player",
-   "concept": "A cross fairy lady in a huge flowered hat, a croquet hammer in one hand, blowing a silver whistle to call the guards.",
+   "name": "Fairy with a giant hedgehog",
+   "concept": "A cross fairy lady in a huge flowered hat, tapping a hedgehog with her wand, which has already grown as big as a bear.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "begs her for a lesson and praises every stroke",
+     "begs her for a lesson in croquet, for which she needs a small hedgehog",
      "Talk"
     ],
     [
      "Leadership",
-     "declares her the winner and leads three loud cheers for her",
+     "declares her the winner of the croquet match and leads three loud cheers for her",
      "Talk"
     ]
    ],
@@ -404,21 +404,21 @@
     "Tea party lawn",
     "Rose garden"
    ],
-   "after": "She beams with joy and hugs her hammer, one foot on a red ball, and the whistle hangs around her neck."
+   "after": "She beams with joy with a croquet hammer in her hand, and the hedgehog lies at her feet, as small and round as a ball."
   },
   {
-   "name": "Giant robin",
-   "concept": "A robin as big as an ox with a bright red breast, stabbing its sharp beak down on the path at whoever walks by.",
-   "kind": "animal",
+   "name": "Giant garden rake",
+   "concept": "A rake as long as a boat lying across the path, its handle flying up and smacking everybody who passes in the face.",
+   "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "digs up a fat worm for it",
+     "Athletics",
+     "catches the handle and stamps the teeth into the earth",
      "Work"
     ],
     [
-     "Artistry",
-     "whistles a robin's song until it listens",
+     "Mining",
+     "digs its teeth deep into the earth",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Grass forest",
     "Strawberry patch"
    ],
-   "after": "It sits puffed up like a ball with its beak closed and its head tilted."
+   "after": "The rake lies flat and still, its teeth stuck deep in the earth."
   },
   {
    "name": "Walking wall of thorns",

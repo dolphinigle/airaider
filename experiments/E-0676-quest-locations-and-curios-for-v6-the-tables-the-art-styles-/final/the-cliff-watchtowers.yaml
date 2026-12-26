@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Round guards' room", Stone thrower terrace]
   after: The kettle is empty over grey ashes, and the mugs lie around it.
-- name: Loaded catapult
-  concept: A big wooden catapult, pulled back and loaded with a boulder, aimed at two stone gargoyles asleep on a piece of wall.
-  kind: thing
+- name: Iron-beaked woodpecker
+  concept: A big woodpecker with an iron beak, hammering on the head of a sleeping stone gargoyle, cracks already running down to its feet.
+  kind: animal
   skills:
-  - [Smithing, "oils its rusty hook, and the boulder flies", Work]
-  - [Ranged, takes careful aim and lets the boulder fly, Work]
+  - [Smithing, sharpens its iron beak with a file, Work]
+  - [Nature, "gives the woodpeckers' knocking call, and it hammers twice as hard", Work]
   holds: [next fight easier]
   rooms: [Cliff wall top, First watchtower]
-  after: The arm of the catapult stands up straight, and the two gargoyles are a heap of rubble under the boulder.
+  after: The gargoyle is only a heap of rubble, and the woodpecker sits on top with its head held high.
 - name: Tiny gargoyles
   concept: A broken pillar crowded with stone gargoyles no bigger than cats, all pelting everybody who goes by with broken roof tiles.
   kind: animal

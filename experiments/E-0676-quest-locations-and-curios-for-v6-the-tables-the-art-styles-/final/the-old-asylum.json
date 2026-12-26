@@ -42,7 +42,10 @@
     "fight",
     "curio"
    ],
-   "classic": "hospital ward"
+   "classic": "hospital ward",
+   "picture": "t16-r11",
+   "words": "A long white hospital room with two rows of iron beds with grey blankets, one row along each wall. Paint peels from the walls, white curtains hang torn, and thin purple tentacles creep in through the broken panes of the tall windows and curl around the nearest bed posts.",
+   "light": "pale, cold light from the tall windows, the far end of the room in shadow"
   },
   {
    "name": "Corridor of cells",
@@ -330,18 +333,18 @@
    "after": "The teapot is empty, the cups are used, and only crumbs are left on the plate."
   },
   {
-   "name": "Sleeping monster guard",
-   "concept": "A huge monster guard with four tentacles for arms, a club in each, fast asleep on his chair beside an empty bottle of sleeping medicine.",
+   "name": "Patient in a straitjacket",
+   "concept": "A giant orc woman in a straitjacket, one bare foot on a flattened monster guard with four tentacles, nodding at the buckles on her back.",
    "kind": "person",
    "skills": [
     [
      "Tailoring",
-     "takes his clubs and ties his tentacles together behind the chair in a double bow",
-     "Walk"
+     "unpicks the seams of the jacket, and she storms off after the other guards",
+     "Work"
     ],
     [
-     "Artistry",
-     "sings him into an even deeper sleep, takes his clubs and ties his tentacles into a bow",
+     "Doctor",
+     "declares her cured and opens the buckles, and she storms off after the other guards",
      "Work"
     ]
    ],
@@ -352,7 +355,7 @@
     "Patients' painting room",
     "Big padded room"
    ],
-   "after": "He snores on in his chair, all four tentacles tied behind it in a big bow, and his clubs are gone."
+   "after": "She stands there with both huge arms free and raised, the straitjacket in rags beside the flat monster guard."
   },
   {
    "name": "Wild laundry press",
@@ -380,8 +383,8 @@
    "after": "The rollers stand still, with one wet bed sheet hanging limp between them."
   },
   {
-   "name": "Night nurse with a whistle",
-   "concept": "A stern nurse with three eyes, sitting on a chair with a silver whistle between her lips, ready to call the monsters.",
+   "name": "Night nurse with a spoon",
+   "concept": "A stern nurse with three eyes feeding green medicine to a monster in a nightshirt, which is already growing four new tentacles.",
    "kind": "person",
    "skills": [
     [
@@ -403,7 +406,14 @@
     "Big padded room",
     "Hospital ward"
    ],
-   "after": "She leans back with a happy sigh, her shoes kicked off and the whistle hanging around her neck."
+   "after": "She leans back on a chair with a happy sigh, her shoes kicked off, and the monster snores beside her, small and without any tentacles.",
+   "picture": "t16-w11",
+   "words": {
+    "title": "A nurse and a monster, a little higher than a grown person.",
+    "before": "A stern grown woman of about forty in an old-fashioned white nurse's cap and a long grey nurse's dress with an apron, with a third eye on her forehead. She stands and pushes a big spoon of glowing green medicine into the mouth of a fat purple monster in a striped nightshirt, whose four new tentacles burst out of the back of its shirt, with green sparks.",
+    "after": "The same nurse, leaning back on a wooden chair with a happy sigh, a bunch of flowers in her lap and her shoes kicked off. Beside her on the ground snores the same monster in its striped nightshirt, now small and round, without any tentacles."
+   },
+   "height": null
   },
   {
    "name": "Chair with iron arms",

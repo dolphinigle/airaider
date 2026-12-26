@@ -328,18 +328,18 @@
    "after": "The basin is dry, and the shine is gone from the marble."
   },
   {
-   "name": "Angel blessing a sword",
-   "concept": "A white marble angel with spread wings, golden light streaming from her open hands onto a great sword, which shines like the sun.",
-   "kind": "thing",
+   "name": "Skeleton king and robber",
+   "concept": "A skeleton king with a golden crown, sitting up in his stone coffin and holding a frightened grave robber up by the collar.",
+   "kind": "person",
    "skills": [
     [
      "Spirit",
-     "kneels down with a prayer, and the light flows into everyone's weapons",
-     "Work"
+     "swears to bring back all that was stolen, and he sets out to hunt the robbers",
+     "Talk"
     ],
     [
      "Artistry",
-     "sings an old hymn, and the light flows into everyone's weapons",
+     "plays his old royal march, and he rises to hunt the other robbers too",
      "Work"
     ]
    ],
@@ -351,21 +351,21 @@
     "Robbers' tunnel",
     "Robbers' chapel camp"
    ],
-   "after": "The marble angel stands there with folded hands, her light gone out, and the sword before her is plain grey stone."
+   "after": "He stands upright beside his coffin, his sceptre raised like a club, the robber's hat on top of his crown."
   },
   {
-   "name": "Coffin full of gas",
-   "concept": "A stone coffin with a broken lid, thick yellow gas pouring out of the crack and right across the path.",
+   "name": "Slamming coffin lids",
+   "concept": "Three stone coffins standing open across the path, their heavy lids clapping up and down and hitting everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "throws in a powder that turns the gas into harmless dust",
+     "Smithing",
+     "drives a long iron nail through each lid",
      "Work"
     ],
     [
      "Magic",
-     "sweeps the gas away with a cold wind",
+     "seals each lid with a spell",
      "Attack"
     ]
    ],
@@ -373,10 +373,10 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Passage of coffin lids",
-    "Hall of stone coffins"
+    "Robbers' tunnel",
+    "Painted tomb"
    ],
-   "after": "The air around the coffin is clear, and only a little yellow dust lies on its broken lid."
+   "after": "All three coffins are shut tight, and not one lid moves."
   },
   {
    "name": "Robbed ghost lady",
@@ -429,18 +429,18 @@
    "after": "Only short stumps stick out of the lid, and the spear points lie on the ground."
   },
   {
-   "name": "Round stone door",
-   "concept": "A round stone slab, higher than a person, standing like a wheel between two pillars and covered with old signs.",
+   "name": "Stuck stone coffin",
+   "concept": "A huge stone coffin with a carved king on its lid, which the robbers have got stuck upright between two pillars, filling the whole gap.",
    "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "reads the signs and presses the right one",
+     "Crafting",
+     "levers it loose with a long beam and pushes it aside",
      "Work"
     ],
     [
      "Athletics",
-     "puts a shoulder to the stone and rolls it aside",
+     "puts a shoulder to it and walks it aside, corner by corner",
      "Work"
     ]
    ],
@@ -452,7 +452,7 @@
     "Urn room",
     "Passage of coffin lids"
    ],
-   "after": "The round stone has rolled aside, and the way between the two pillars is open."
+   "after": "The stone coffin stands beside one of the pillars, and the way between them is open."
   }
  ]
 }

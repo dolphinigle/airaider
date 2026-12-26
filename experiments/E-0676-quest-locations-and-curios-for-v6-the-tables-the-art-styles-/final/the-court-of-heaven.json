@@ -382,19 +382,19 @@
    "after": "The golden hammer lies on its block and does not move."
   },
   {
-   "name": "Angel at the alarm bell",
-   "concept": "A stern angel woman with a long list of the squad's sins in one hand, the other already pulling the rope of an alarm bell.",
+   "name": "Angel handing out lightning",
+   "concept": "A stern angel woman at a golden basket full of lightning, handing one crackling bolt each to two grim angel guards.",
    "kind": "person",
    "skills": [
     [
-     "Roguery",
-     "creeps up and snips off the bell rope and all but the first line of the list",
-     "Walk"
+     "Spirit",
+     "calls the lightning back into the sky with a prayer",
+     "Work"
     ],
     [
      "Lore",
-     "proves to her that all but one of the sins are out of date, and she tears them off and lets go of the rope",
-     "Talk"
+     "speaks the old word that puts heaven's lightning out",
+     "Work"
     ]
    ],
    "holds": [
@@ -404,7 +404,7 @@
     "Gate of heaven",
     "Angels' dining terrace"
    ],
-   "after": "She holds one tiny scrap of paper in her hand and scratches her head, and the bell hangs still."
+   "after": "The basket is empty, and the two guards look at the burnt black sticks in their hands."
   },
   {
    "name": "Sword without a hand",
@@ -433,7 +433,7 @@
   },
   {
    "name": "Angel with burning sword",
-   "concept": "A tall angel with a burning sword held upright, standing in the way between two white posts.",
+   "concept": "A tall angel between two white posts, holding a burning sword whose flames reach like a wall from one post to the other.",
    "kind": "person",
    "skills": [
     [

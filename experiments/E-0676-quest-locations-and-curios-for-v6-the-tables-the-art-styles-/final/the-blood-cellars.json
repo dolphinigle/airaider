@@ -330,18 +330,18 @@
    "after": "The jug and the plate are empty, and crumbs lie on the soft chair."
   },
   {
-   "name": "Drunk vampire guard",
-   "concept": "A vampire guard in armour lying drunk under the open tap of a wine barrel, hiccuping, his sword and helmet beside him.",
-   "kind": "person",
+   "name": "Kettle of garlic soup",
+   "concept": "A big kettle of boiling garlic soup, and two armoured vampires reeling from its steam with crossed eyes, their capes pressed to their noses.",
+   "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "mixes the strongest brandy into his wine",
+     "throws in a whole sack of garlic more",
      "Work"
     ],
     [
      "Alchemy",
-     "mixes a sleeping powder into his wine",
+     "adds a powder that makes the steam twice as thick",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Blood kitchen",
     "Great wine cellar"
    ],
-   "after": "He lies snoring under the dripping tap, his helmet full of wine beside him."
+   "after": "The kettle steams wildly, and the two vampires lie on their backs in a faint, their capes over their faces."
   },
   {
-   "name": "Swarm of rats",
-   "concept": "A stream of big black rats with red eyes, pouring out of a huge old cheese right across the path, leaping and biting.",
+   "name": "Barrel rolled by rats",
+   "concept": "A huge wine barrel thundering to and fro right across the way, a dozen fat rats running on top of it like circus acrobats.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "lures them away with a trail of bacon",
+     "lures the rats down with a trail of bacon",
      "Work"
     ],
     [
      "Artistry",
-     "plays a flute until they all follow the tune away",
+     "plays a flute until all the rats follow the tune away",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Cellar steps",
     "Barrel lift shaft"
    ],
-   "after": "Only the gnawed cheese is left, without a single rat."
+   "after": "The huge barrel lies still, without a single rat."
   },
   {
    "name": "Alarm bell guard",

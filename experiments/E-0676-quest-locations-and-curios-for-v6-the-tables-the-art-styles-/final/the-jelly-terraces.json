@@ -405,19 +405,19 @@
    "after": "She stands on the rock in silence, with a finger on her lips, and the slimes are gone."
   },
   {
-   "name": "Bear in a bath",
-   "concept": "A huge wet brown bear in a stone tub of yellow jelly, striking out over the path with both paws at everyone.",
-   "kind": "animal",
+   "name": "Dyer with long paddle",
+   "concept": "A sweating dyer stirring a tub of blue dye so wildly that her paddle, as long as an oar, hits everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "scrubs its back with a long brush until it purrs",
+     "Alchemy",
+     "thins the dye with a powder, so that it stirs easily",
      "Work"
     ],
     [
-     "Intimidation",
-     "roars even louder, until it sinks down in the tub",
-     "Angry"
+     "Artistry",
+     "looks at the blue and tells her that it is perfect",
+     "Talk"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Steaming yellow spring",
     "Frozen jelly pools"
    ],
-   "after": "It lies deep in its tub with its mouth shut, only its head and paws looking out."
+   "after": "She leans on her paddle, which stands still in the tub, and wipes her forehead."
   },
   {
    "name": "Fallen drying frames",

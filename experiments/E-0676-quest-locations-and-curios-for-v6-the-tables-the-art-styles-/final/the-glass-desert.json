@@ -406,19 +406,19 @@
    "after": "He stands there puzzled with empty hands, and the mirror lies face down at his feet."
   },
   {
-   "name": "Frilled lizard",
-   "concept": "A sand-coloured lizard as big as a dog, its huge red frill spread, snapping at the legs of everybody who passes.",
-   "kind": "animal",
+   "name": "Glass tumbleweed",
+   "concept": "A round tumbleweed of long glass thorns, as high as a person, rolling to and fro on the path and pricking everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Intimidation",
-     "spreads a cloak even wider and hisses back, until it gives in",
-     "Angry"
+     "Tailoring",
+     "throws a thick blanket over it and sews it up tight",
+     "Work"
     ],
     [
-     "Animal Handling",
-     "crouches down small and quiet until it folds its frill",
-     "Talk"
+     "Survival",
+     "throws a tent cloth over it and ties it down",
+     "Work"
     ]
    ],
    "holds": [
@@ -428,7 +428,7 @@
     "Glass needles",
     "Palm pond"
    ],
-   "after": "It lies flat on its belly, its frill folded down like a closed umbrella."
+   "after": "It lies still, tied up tightly in a thick cloth."
   },
   {
    "name": "Row of glass spikes",

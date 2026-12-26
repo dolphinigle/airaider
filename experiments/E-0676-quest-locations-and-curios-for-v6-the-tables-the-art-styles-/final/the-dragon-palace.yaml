@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Golden coin bedroom, Dragon-mouth kitchen]
   after: The drake lies on its cushion with half-closed eyes, blowing one small white ring of smoke.
-- name: Chamberlain with a staff
-  concept: A stiff human man in gold-trimmed black, shouting loudly for the palace guards and knocking a long staff on the ground.
+- name: Guards behind a curtain
+  concept: "A stiff human man in gold-trimmed black pulling open a red curtain on a golden stand, three armed guards already stepping out."
   kind: person
   skills:
-  - [Lore, tells him that guests of the ninth rank are never announced, Talk]
-  - [Intimidation, growls into his ear that there will be no announcement today, Angry]
+  - [Lore, "tells him that guests of the ninth rank are never met by guards", Talk]
+  - [Intimidation, "growls into his ear to shut that curtain at once", Angry]
   holds: ["danger: next fight harder"]
   rooms: [Tower-high palace gate, Black rock road]
-  after: He bows deeply with the staff held behind his back and his lips closed.
+  after: "The red curtain is closed, with only the tips of the guards' boots under it, and he bows deeply in front of it."
 - name: Short-sighted barber
   concept: An orc woman in a barber's apron beside an empty chair, squinting hard and snapping with giant scissors at everything that moves.
   kind: person

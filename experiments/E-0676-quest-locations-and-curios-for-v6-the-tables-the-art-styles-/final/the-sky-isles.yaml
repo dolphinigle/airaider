@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Cloud catchers' jetties", Wind watch tower]
   after: The burner is cold, and the sticks are bare.
-- name: Wyvern under a net
-  concept: A green wyvern asleep on the ground, a cloud catcher's huge heavy net spread out right over it on four thin poles.
+- name: Wyvern on a windmill
+  concept: A small white windmill that has caught a green wyvern by the tail and whirls it round and round, its eyes quite dizzy.
   kind: animal
   skills:
-  - [Crafting, "saws through the poles, and the net comes down", Work]
-  - [Lore, "knows which one of the ropes holds the whole net, and pulls it", Work]
+  - [Crafting, "greases the axle, and the windmill spins twice as fast", Work]
+  - [Lore, "knows the old millers' rhyme that calls the wind, and the windmill spins twice as fast", Work]
   holds: [next fight easier]
-  rooms: [Wind watch tower, Split island, Cloud meadow]
-  after: The wyvern lies wrapped up in the heavy net like a fish, and only its angry snout looks out.
+  rooms: [Cloud meadow, Wind watch tower, White windmills]
+  after: The windmill stands still, and the wyvern lies at its foot in a heap with crossed eyes.
 - name: Tossing sky rock
   concept: A rock as big as a cow on one long root, floating at knee height and swinging wildly to and fro right across the way.
   kind: thing

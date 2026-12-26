@@ -176,12 +176,12 @@ curios:
   rooms: [Yard of broken masks, Little theatre]
   after: The mask hangs still on its stand, with a friendly face and a closed mouth.
   classic: cursed mask
-- name: Guard at the barrier
-  concept: A big masked guard beside a striped barrier pole, shaking his head and pointing at his mask.
+- name: Guard at the mask gate
+  concept: "A big masked guard before a high closed gate covered with painted masks, shaking his head and pointing at his own mask."
   kind: person
   skills:
   - [Tailoring, sews a cloth mask for everyone, Work]
   - [Smithing, hammers a mask for everyone out of pot lids, Work]
   holds: ["danger: the quest ends"]
   rooms: [Mask gate, Costume lane, Street of silent doors]
-  after: The barrier pole is up, and he salutes beside it.
+  after: "The gate stands wide open, and he salutes beside it."

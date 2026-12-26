@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Street of golden doors, Ball court, Golden jaguar stairs]
   after: The chillies lie in the bowl wet and black, and the flames and the smoke are gone.
-- name: Guard with a trumpet
-  concept: A palace guard in a jaguar skin, lifting a golden trumpet as long as himself to wake the whole city.
+- name: Warrior turning to gold
+  concept: "A priestess pouring liquid gold over a snarling jaguar warrior, who has already turned into hard, shining gold armour up to his chest."
   kind: person
   skills:
-  - [Ranged, shoots a ripe mango right into its wide mouth, Attack]
-  - [Roguery, creeps up and pushes a ripe mango into its wide mouth, Walk]
+  - [Ranged, "shoots the jug to pieces in her hands", Attack]
+  - [Roguery, "creeps up and swaps the gold for yellow paint", Walk]
   holds: ["danger: next fight harder"]
   rooms: [Golden snake bridge, Old jungle road]
-  after: He stares sadly at his long trumpet, which is stopped up with a squashed yellow mango.
+  after: "The jug lies on the ground, the gold runs off the warrior like cheap paint, and he looks down at himself in surprise."
 - name: Champion ball player
   concept: A tall orc woman in leather pads standing on the path, hurling a heavy rubber ball at whoever comes along.
   kind: person

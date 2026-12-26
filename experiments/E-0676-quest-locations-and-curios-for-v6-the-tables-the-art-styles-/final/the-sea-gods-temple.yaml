@@ -138,14 +138,14 @@ curios:
   rooms: [Dolphin landing, Hall of thank-you oars]
   after: The bench is empty except for the open copper can and one forgotten woollen sock.
 - name: Crate of storm jars
-  concept: An open wooden crate with six glass jars packed in straw, a tiny black storm flashing in each of them.
+  concept: An open crate of glass jars with tiny black storms, one jar already broken, its whirlwind tossing an enemy sailor upside down through the air.
   kind: thing
   skills:
   - [Nature, "knows the winds, and gives everyone the right storm to throw", Work]
-  - [Magic, wakes the storms up and floats a jar to everyone, Attack]
+  - [Magic, floats a jar to everyone with a spell, Attack]
   holds: [next fight easier]
   rooms: [Shell horn gallery, Silver scale corridor]
-  after: The crate is empty, with six round hollows in the straw.
+  after: The crate is empty except for its straw, and the enemy sailor sits dizzily beside the broken glass.
 - name: Wave on dry land
   concept: A green wave, higher than a person, breaking on dry land again and again, full of sharp shells, right across the way.
   kind: thing

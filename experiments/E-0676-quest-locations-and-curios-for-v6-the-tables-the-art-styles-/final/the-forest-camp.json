@@ -358,19 +358,19 @@
    "classic": "enemy uniforms to wear"
   },
   {
-   "name": "Foaming laundry kettle",
-   "concept": "A huge copper laundry kettle over a roaring fire, boiling over, a flood of hot white foam pouring from it right across the path.",
-   "kind": "thing",
+   "name": "Careless tree fellers",
+   "concept": "Two soldiers with axes, felling pines without looking up, one tree after another crashing down on everybody who goes by.",
+   "kind": "person",
    "skills": [
     [
-     "Alchemy",
-     "stirs in vinegar until all the foam falls in",
+     "Smithing",
+     "takes their blunt axes away to sharpen them",
      "Work"
     ],
     [
-     "Magic",
-     "cools the water down with a cold spell, and the foam falls in",
-     "Attack"
+     "Leadership",
+     "orders them to lay down their axes and take a rest",
+     "Talk"
     ]
    ],
    "holds": [
@@ -380,7 +380,7 @@
     "Shirt-drying pines",
     "Row of toilet huts"
    ],
-   "after": "The foam is gone, and one wet shirt hangs over the edge of the kettle."
+   "after": "The two soldiers sit on a felled trunk and rest, without their axes."
   },
   {
    "name": "Bugler on a stump",
@@ -441,7 +441,7 @@
   },
   {
    "name": "Drill sergeant",
-   "concept": "A huge dragonkin woman in a blue coat with a whistle around her neck, blocking the way with her hands on her hips.",
+   "concept": "A huge dragonkin woman in a blue coat, her hands on her hips, before a closed wooden camp gate that fills the whole way.",
    "kind": "person",
    "skills": [
     [
@@ -468,7 +468,7 @@
     "Obstacle course",
     "Uniform tent"
    ],
-   "after": "She salutes with a straight back and points the way with her other hand."
+   "after": "She salutes with a straight back beside the wide open gate."
   }
  ]
 }

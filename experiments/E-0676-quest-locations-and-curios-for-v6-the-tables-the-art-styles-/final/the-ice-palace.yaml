@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Winter bedroom, Frozen kitchen]
   after: The water is cold and grey, and the wet towels lie in a heap against the tub.
-- name: Fire bowl
-  concept: A wide iron bowl on three legs with a bright fire in it, and a bundle of unlit torches leaning on it.
+- name: Sunbeam in the ice
+  concept: A block of clear ice with a real sunbeam frozen inside, and before it a vampire guard covering his eyes, his cape already smoking.
   kind: thing
   skills:
-  - [Survival, "lights a torch for everyone, for vampires fear fire", Work]
-  - [Spirit, blesses the fire and lights a holy torch for everyone, Work]
+  - [Survival, "melts the ice with a small fire, until the sunbeam comes out", Work]
+  - [Spirit, "says a morning prayer, and the sunbeam breaks out of the ice", Work]
   holds: [next fight easier]
   rooms: [Palace front, Hall of frozen banners, Ice statue gallery]
-  after: Only embers are left in the bowl, and the torches are gone.
+  after: The ice is open, bright sunlight streams out of it, and only an empty cape and two smoking boots lie there.
 - name: Freezing wind head
   concept: A giant head carved out of ice, with puffed cheeks, blowing a storm of snow and sharp ice right across the path.
   kind: thing
@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Winter bedroom, Ice statue gallery, Hall of frozen banners]
   after: A thick grey cloth covers the whole mirror.
-- name: Giant ermine
-  concept: A snow-white ermine as long as a person, darting to and fro on the path and biting at every leg with needle-sharp teeth.
-  kind: animal
+- name: Ice cuckoo clock
+  concept: "A tall clock of ice, its frozen cuckoo as big as an eagle shooting out on a spring and pecking everybody who passes."
+  kind: thing
   skills:
-  - [Animal Handling, rolls it one raw egg after another until it is full, Work]
-  - [Cooking, fries it a big pan of eggs, Work]
+  - [Lore, "knows clocks, and sets the hands to just after the hour", Work]
+  - [Crafting, turns the hands on to just after the hour, Work]
   holds: ["danger: one injury"]
   rooms: [Giant ice stairway, Palace front]
-  after: It lies curled up like a thick fur collar, fast asleep, with a few eggshells in front of its nose.
+  after: "Its little doors are shut, and its hands stand just after twelve."
 - name: Frozen gate
   concept: A silver double gate between two posts of ice, frozen shut under a thick sheet of ice.
   kind: thing

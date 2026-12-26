@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Row of broken gates, Toppled lantern terrace]
   after: It stands there folded up and fast asleep, its big eye shut and its tongue rolled in.
-- name: Crow man with a staff
-  concept: A proud spirit with black wings and a crow's head on the path, striking with a heavy wooden staff at whoever comes along.
-  kind: person
+- name: Tea kettle with paws
+  concept: "An iron tea kettle with a badger's paws and tail, hopping about on the path and spitting boiling tea at everybody who passes."
+  kind: thing
   skills:
-  - [Melee, beats him in a fair fight with sticks, Attack]
-  - [Negotiation, apologises politely for walking over his hill, Talk]
+  - [Ranged, throws a cork right into its spout, Attack]
+  - [Nature, cools it down with a bucket of spring water and corks its spout, Work]
   holds: ["danger: one injury"]
   rooms: [Toppled lantern terrace, Slope of stone foxes]
-  after: He bows deeply with folded wings, the staff lying on the ground in front of him.
+  after: It squats there with its paws folded and a cork in its spout.
 - name: Fallen stone gate
   concept: A fallen stone gate, its broken pillars and its thick beam lying crosswise over each other and blocking the way.
   kind: thing

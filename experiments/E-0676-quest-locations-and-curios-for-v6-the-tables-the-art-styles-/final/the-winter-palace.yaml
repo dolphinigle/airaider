@@ -138,24 +138,24 @@ curios:
   holds: [heals the squad]
   rooms: ["Court ladies' warm room", Water clock tower]
   after: The fire is out, and the quilts lie in an untidy heap.
-- name: Frozen palace guards
-  concept: Four palace guards with raised swords, frozen up to their chests in one long block of ice, glaring at the squad.
-  kind: person
-  skills:
-  - [Roguery, "takes the swords out of their stiff hands, and pulls their helmets over their eyes", Work]
-  - [Artistry, "polishes the ice, plays with their helmets and takes their swords for the show", Work]
-  holds: [next fight easier]
-  rooms: [Wide snowy courtyard, Red plum garden, Five white bridges]
-  after: The four still stand in the ice, their helmets pulled down over their eyes and their swords gone.
-- name: Fan that blows snow
-  concept: A fan of white feathers as tall as a person on a stand, waving by itself and blowing sharp ice splinters right across the path.
+- name: Swords frozen in ice
+  concept: A big block of ice with the palace guards' swords frozen inside, one guard with a boot against it, tugging at a handle in vain.
   kind: thing
   skills:
-  - [Nature, "turns the wind around, so that it blows the fan shut", Attack]
-  - [Ranged, "shoots its golden hinge loose, and it falls shut", Attack]
+  - [Roguery, "taps the ice at exactly the right spot, and it bursts with all the blades", Work]
+  - [Artistry, sings the one high note that bursts the ice and all the blades, Work]
+  holds: [next fight easier]
+  rooms: [Wide snowy courtyard, Red plum garden, Five white bridges]
+  after: The ice has burst, and the guard sits among splinters and little pieces of blades, one bare handle in his hands.
+- name: Careless snow shovellers
+  concept: Three palace servants shovelling snow like mad, heavy shovelfuls full of ice lumps flying at everybody on the path.
+  kind: person
+  skills:
+  - [Cooking, holds out warm plum cakes to all who take a rest, Work]
+  - [Intimidation, roars like the strict master of the court, Angry]
   holds: ["danger: everyone is hurt"]
   rooms: [Five white bridges, Wide snowy courtyard, Red plum garden]
-  after: The fan is folded shut on its stand and does not move.
+  after: The three servants sit still on their heap of snow, their shovels stuck in it.
 - name: Paper bird sorceress
   concept: A court sorceress kneeling on a cushion, folding letters into paper birds that flutter off to warn the guards.
   kind: person
@@ -174,12 +174,12 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Great red gate, Five white bridges]
   after: It sits there still and proud, its paw resting on the ball.
-- name: Guard wanting a letter
-  concept: A palace guard in golden armour, barring the way with his halberd and politely holding out a hand for a letter of invitation.
-  kind: person
+- name: Painted tiger screen
+  concept: "A folding screen right across the way, twice as high as a person, its painted tiger growling and striking out of the picture."
+  kind: thing
   skills:
-  - [Lore, writes him an invitation in perfect court language, Work]
-  - [Leadership, "dictates him the invitation, like somebody who is used to it", Talk]
+  - [Artistry, "paints the tiger a ball of wool, and folds the screen while it plays", Work]
+  - [Crafting, "folds the screen shut from the far end, hinge by hinge", Work]
   holds: ["danger: the quest ends"]
   rooms: [Great red gate, Wide snowy courtyard, Painted lake walkway]
-  after: He bows with a letter in his hand, his halberd upright beside him.
+  after: "The screen stands folded up at the side of the way, and only the tip of a striped tail sticks out."

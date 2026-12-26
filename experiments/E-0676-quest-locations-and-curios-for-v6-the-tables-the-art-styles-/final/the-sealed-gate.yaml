@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Explorers' dig", Machine ice cave]
   after: The tent has sunk in, the lantern has gone out, and the sleeping bags lie rumpled in front of it.
-- name: "Iron guard in a snare"
-  concept: "An iron guard with angry red eyes, hanging head down by one foot from a chain on a wooden tripod, swinging its axe in vain."
+- name: Guards' power crystal
+  concept: A big blue crystal in an iron stand, lightning running from it through two thick cables into the chests of two iron guards.
   kind: thing
   skills:
-  - [Lore, "reads the word of power on its back, and its eyes go out", Work]
-  - [Crafting, "opens the flap in its back and takes out the spring", Work]
+  - [Lore, reads out the word on the stand that puts the crystal out, Work]
+  - [Crafting, "wedges the cables together, and the crystal bursts", Work]
   holds: [next fight easier]
   rooms: [Hall of empty niches, Dripping pipe hall, Iron bridge shaft]
-  after: "The iron guard hangs still from its chain with dangling arms and dark eyes, its axe on the ground."
+  after: The crystal is black and cracked, and the two iron guards beside it have sunk down with dark eyes.
 - name: Giant snowball
   concept: "A snowball twice as high as a person, full of sharp rocks, rolling right across the way and throwing stones to all sides."
   kind: thing

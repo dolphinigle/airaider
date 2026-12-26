@@ -411,24 +411,19 @@
    "after": "She holds up a wet, dead match and shrugs, and the little cannon stays silent."
   },
   {
-   "name": "Insulted duellist",
-   "concept": "A hot-blooded catfolk man in an officer's coat on the path, thrusting his thin sword at whoever comes along, his white glove thrown down.",
+   "name": "Singing cannon cleaner",
+   "concept": "A singing gunner, pushing a very long brush in and out of a cannon, its back end hitting everybody who passes.",
    "kind": "person",
    "skills": [
     [
-     "Melee",
-     "beats him with three quick strokes",
-     "Attack"
-    ],
-    [
      "Negotiation",
-     "says sorry so politely that his honour is saved",
+     "talks her into a short rest",
      "Talk"
     ],
     [
-     "Ranged",
-     "shoots the feather off his hat, and he bows to such a master",
-     "Attack"
+     "Doctor",
+     "puts a plaster on her blisters and orders a rest",
+     "Work"
     ]
    ],
    "holds": [
@@ -439,7 +434,7 @@
     "Zigzag gateway",
     "Sharp fort corner"
    ],
-   "after": "He bows deeply with his hat in his hand and his sword in its sheath."
+   "after": "She sits on the cannon with the brush across her knees and swings her legs."
   },
   {
    "name": "Row of chained cannons",

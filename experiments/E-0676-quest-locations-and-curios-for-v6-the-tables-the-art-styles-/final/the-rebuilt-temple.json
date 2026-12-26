@@ -352,18 +352,18 @@
    "after": "The idol lies on its face beside its base, broken in three pieces, and nothing glows any more."
   },
   {
-   "name": "Tub of boiling lime",
-   "concept": "A wide tub of fresh white lime, boiling over by itself and spitting burning drops right across the way.",
+   "name": "Falling scaffold boards",
+   "concept": "A crooked builders' scaffold over the path, loose boards, bricks and buckets of mortar crashing down from it on everybody below.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "pours in a sour brew that calms the lime at once",
+     "Crafting",
+     "ties every board tight with strong rope",
      "Work"
     ],
     [
-     "Survival",
-     "shovels wet sand on it until nothing spits any more",
+     "Athletics",
+     "climbs up and ties every board tight with rope",
      "Work"
     ]
    ],
@@ -372,19 +372,19 @@
    ],
    "rooms": [
     "Stonecutters' yard",
-    "Lime kiln",
+    "Temple front",
     "Goddess wall"
    ],
-   "after": "The lime in the tub is flat, hard and quiet."
+   "after": "The scaffold stands straight, every board tied tight with rope, and nothing falls."
   },
   {
-   "name": "Forewoman with a whistle",
-   "concept": "A strict catfolk woman sitting on a crate, a building plan under her arm and a whistle at her lips.",
+   "name": "Crane with a demon's head",
+   "concept": "A strict catfolk woman at a small crane, lowering a stone head onto a big stone demon, whose clawed hands are already moving.",
    "kind": "person",
    "skills": [
     [
      "Artistry",
-     "whistles the tune for the end of work before she can",
+     "whistles the tune for the end of work, and she lets go of the rope",
      "Work"
     ],
     [
@@ -401,7 +401,7 @@
     "Builders' camp",
     "Lime kiln"
    ],
-   "after": "She leans back on her crate with her feet stretched out, and the whistle hangs from her neck."
+   "after": "She sits on a crate with her feet stretched out, the stone head lies on the ground, and the demon stands stiff without it."
   },
   {
    "name": "Stonecutter with hiccups",

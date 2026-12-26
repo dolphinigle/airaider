@@ -354,18 +354,18 @@
    "after": "His tongue still sticks to the ice, his hands are tied to the cart, and his axe lies broken on the ground."
   },
   {
-   "name": "Fire-spitting fountain",
-   "concept": "A round stone fountain with three demon heads, each spitting a long jet of fire right across the way.",
+   "name": "Cloud raining fire",
+   "concept": "A low blood-red cloud, no higher than a street lamp, raining burning coals down over the whole path.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "calls the old spring back up from the ground",
-     "Work"
+     "brings cool sea air into it, and it rains water",
+     "Attack"
     ],
     [
      "Magic",
-     "turns the fire back into water",
+     "turns its fire into water",
      "Attack"
     ]
    ],
@@ -376,22 +376,22 @@
     "Square of stone people",
     "Black thorn garden"
    ],
-   "after": "The three stone heads spit clear, cold water."
+   "after": "The cloud is small and white, and only a little clear water drips from it."
   },
   {
-   "name": "Demon duke at breakfast",
-   "concept": "A proud horned demon in a fine black coat at a small breakfast table, reaching for a silver bell to call his guards.",
+   "name": "Demon duke making a knight",
+   "concept": "A proud horned demon in a black coat tapping an imp with his sword, the imp already growing into a huge black-armoured knight.",
    "kind": "person",
    "skills": [
     [
-     "Cooking",
-     "fries him an omelette so good that he forgets the bell",
-     "Work"
+     "Negotiation",
+     "works out for him that a knight costs ten times the wages of an imp",
+     "Talk"
     ],
     [
-     "Negotiation",
-     "apologises so politely for disturbing him that he goes on eating",
-     "Talk"
+     "Magic",
+     "shrinks the knight back into an imp with a spell",
+     "Attack"
     ]
    ],
    "holds": [
@@ -402,22 +402,22 @@
     "Black thorn garden",
     "Burning canal"
    ],
-   "after": "He eats with his eyes closed and a napkin under his chin, and the bell stands far away from him."
+   "after": "A tiny imp sits on the ground in a helmet much too big for him, and the duke has put his sword away."
   },
   {
-   "name": "Stone guard",
-   "concept": "A stone guard twice as high as a person, chopping his heavy axe down across the path at everybody who passes.",
-   "kind": "person",
+   "name": "Whirling weathercock",
+   "concept": "An iron weathercock with burning eyes on a broken chimney, whirling round and hacking its beak into everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Lore",
-     "says the old greeting of the city guards",
-     "Talk"
+     "Smithing",
+     "bends its axle with a hammer until it sticks",
+     "Work"
     ],
     [
-     "Crafting",
-     "knocks the pin out of his stone knee, and he sinks down",
-     "Work"
+     "Nature",
+     "calls a steady wind that holds it in one direction",
+     "Attack"
     ]
    ],
    "holds": [
@@ -425,9 +425,10 @@
    ],
    "rooms": [
     "Split city gate",
+    "Three crooked towers",
     "Broken treasury"
    ],
-   "after": "He kneels on one knee, with his head bowed and his axe on the ground."
+   "after": "It stands still on its chimney and points away from the path."
   },
   {
    "name": "Stone face gate",

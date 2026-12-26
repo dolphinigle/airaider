@@ -354,18 +354,18 @@
    "classic": "glowing mushroom"
   },
   {
-   "name": "Basin of needle fish",
-   "concept": "A big stone basin, a swarm of thin silver fish with noses like needles shooting out of it at everyone on the path.",
+   "name": "Row of snapping clams",
+   "concept": "Five giant clams lying across the path, their sharp shells snapping at the legs of everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "heaves a flat stone slab onto the basin",
+     "jumps from one to the next and jams a piece of driftwood into each",
      "Work"
     ],
     [
      "Magic",
-     "lifts a flat stone slab onto the basin with a spell",
+     "makes a piece of driftwood fly into every shell",
      "Attack"
     ]
    ],
@@ -376,7 +376,7 @@
     "Glowing fish bay",
     "Net wall"
    ],
-   "after": "A flat stone slab lies on the basin like a lid, with a few pointed noses stuck in the gap."
+   "after": "All five shells stand wide open, a thick piece of driftwood jammed in each."
   },
   {
    "name": "Merwoman calling a kraken",
@@ -404,19 +404,19 @@
    "after": "She sits on her rock and shrugs, the dark jar in her lap and no tentacle to be seen."
   },
   {
-   "name": "Blind white lobster",
-   "concept": "A white lobster as big as a cow, without any eyes, standing on the path and snapping its huge claws at everyone who passes.",
-   "kind": "animal",
+   "name": "Fisher with a net",
+   "concept": "A proud merman on a rock, throwing his net over everybody who passes and hauling them in like fat fish.",
+   "kind": "person",
    "skills": [
     [
-     "Melee",
-     "catches its claws with a thick log, and they snap shut on it",
-     "Attack"
+     "Negotiation",
+     "talks him into throwing it on the other side of the rock",
+     "Talk"
     ],
     [
      "Survival",
-     "holds a thick log out on a rope, for it snaps at whatever touches it",
-     "Work"
+     "shows him where the real fish are",
+     "Talk"
     ]
    ],
    "holds": [
@@ -426,7 +426,7 @@
     "Black sand shore",
     "Stone shell gallery"
    ],
-   "after": "Both its claws are closed around a thick log, and it will not let go."
+   "after": "He holds up a net full of shining fish and laughs."
   },
   {
    "name": "Ferryman who wants a shell",

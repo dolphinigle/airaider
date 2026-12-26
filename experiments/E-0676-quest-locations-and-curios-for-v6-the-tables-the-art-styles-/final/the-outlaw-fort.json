@@ -328,18 +328,18 @@
    "after": "The mouth of the oven is dark and empty, with a few crumbs on its edge."
   },
   {
-   "name": "Guard asleep at weapons",
-   "concept": "A fat outlaw guard fast asleep against a weapon rack full of the gang's swords, axes and spears, a bottle in his lap.",
-   "kind": "person",
+   "name": "Weapons over a tar barrel",
+   "concept": "A rack of the outlaws' swords and axes, hanging by one frayed rope from a wooden frame, right above an open barrel of black tar.",
+   "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "creeps up and loosens every blade from its handle",
-     "Walk"
+     "unties the rope without a sound, and everything sinks into the tar",
+     "Work"
     ],
     [
      "Crafting",
-     "saws through every handle without a sound",
+     "saws through the beam of the frame, and everything sinks into the tar",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Training yard",
     "Patched gatehouse"
    ],
-   "after": "The guard snores on, and every weapon in the rack behind him is broken in two.",
+   "after": "The rope hangs down empty, and only a few sticky black handles look out of the tar barrel.",
    "classic": "weapon rack"
   },
   {
@@ -379,19 +379,19 @@
    "after": "The hay on the wagon is black, wet and flat, without one flame."
   },
   {
-   "name": "Guard geese",
-   "concept": "Three big white geese with stretched necks and open beaks, honking the alarm from a low nest of straw.",
-   "kind": "animal",
+   "name": "Half invisible bandit",
+   "concept": "A grinning bandit with a big axe pulling on a magic cloak, one whole half of him already invisible.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "holds a dark cloth over them until they think that it is night",
+     "Cooking",
+     "empties a sack of flour over him",
      "Work"
     ],
     [
-     "Artistry",
-     "plays a slow lullaby until they all fall asleep",
-     "Work"
+     "Ranged",
+     "throws a bag of flour right at him",
+     "Attack"
     ]
    ],
    "holds": [
@@ -401,21 +401,21 @@
     "Patched gatehouse",
     "Fort kitchen"
    ],
-   "after": "The three geese sleep side by side in the straw with their heads under their wings."
+   "after": "He stands there coughing, white with flour from head to foot and easy to see, and the cloak lies on the ground."
   },
   {
-   "name": "Angry stolen bull",
-   "concept": "A huge black bull with a torn rope around its neck, charging to and fro on the path with lowered horns.",
-   "kind": "animal",
+   "name": "Horseshoe thrower",
+   "concept": "A grinning outlaw woman, throwing horseshoe after horseshoe at an iron post and hitting everybody who passes instead.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "covers its eyes with a cloth and talks to it quietly",
+     "Ranged",
+     "throws them all over the post, one after the other",
      "Work"
     ],
     [
-     "Tailoring",
-     "sews a quick hood and throws it over its eyes",
+     "Athletics",
+     "shows her how to stand and swing",
      "Work"
     ]
    ],
@@ -426,7 +426,7 @@
     "Training yard",
     "Wheel shed"
    ],
-   "after": "It stands there calmly with a soft cloth over its eyes."
+   "after": "All the horseshoes hang on the post, and she claps her hands."
   },
   {
    "name": "Stolen town gate",

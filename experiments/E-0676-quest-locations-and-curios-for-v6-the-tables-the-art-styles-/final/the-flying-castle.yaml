@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: ["Angels' armoury", Wall above the clouds]
   after: The golden cannon is smoking, and the war chariot before it is only a black, broken heap with one wheel.
-- name: Thunder barrel
-  concept: A fat barrel in which the angels keep their thunder, its lid jumping and thick lightning shooting out of its cracks right across the path.
-  kind: thing
+- name: Bowling angels
+  concept: Two laughing angels, rolling heavy black thunder balls right across the path, sparks flying and everybody falling over like skittles.
+  kind: person
   skills:
-  - [Crafting, hammers the hoops tight and nails the lid down, Work]
-  - [Nature, covers it with cool wet grass until the thunder falls asleep, Work]
+  - [Leadership, declares the game over and both of them winners, Talk]
+  - [Artistry, "plays a hymn, and they stop at once to sing along", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Wall above the clouds, White landing pier]
-  after: The barrel stands there still and dark, its lid shut tight.
+  after: The two angels sit side by side on their black balls and smile.
 - name: Wheel with an eye
   concept: A great golden wheel with white wings and one huge eye in its middle, searching for intruders with a beam of light.
   kind: person

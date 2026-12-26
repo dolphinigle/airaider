@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Cage bend, Chapel bridge, Slope of little bells]
   after: He lies on his back in the bell with his legs tied together, only his iron boots sticking out.
-- name: Overheated candle shrine
-  concept: An iron shrine like a little house, glowing red from its thousand candles, flames and hot wax shooting out of it right across the path.
-  kind: thing
+- name: Staggering procession
+  concept: Three pilgrims staggering to and fro on the path under a far too heavy iron saint, ramming and trampling everybody.
+  kind: person
   skills:
-  - [Magic, blows out all the candles with one cold gust, Attack]
-  - [Smithing, "shuts its air holes, and the candles go out", Work]
+  - [Leadership, "counts to three, and they all put it down together", Talk]
+  - [Athletics, takes the saint from their shoulders and sets it down, Work]
   holds: ["danger: everyone is hurt"]
   rooms: ["Penitents' stairs", Slope of little bells]
-  after: The shrine is dark and cool, with thick wax hanging out of its windows.
+  after: The iron saint stands straight on the ground, the three pilgrims resting at its feet.
 - name: Guard with a giant horn
   concept: A mountain guard with puffed red cheeks, his lips already on a wooden alarm horn as long as a cart.
   kind: person
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Chapel bridge, "Penitents' stairs"]
   after: He sits there and shrugs, with a thick woollen sock stuck in the end of his horn.
-- name: Giant raven
-  concept: A black raven as big as a person on a broken iron cage, hacking with its long sharp beak right across the path.
-  kind: animal
+- name: Preacher with heavy book
+  concept: "A red-faced preacher on a stone, thumping a huge book down on the head of everybody who passes."
+  kind: person
   skills:
-  - [Ranged, "sends an arrow close past its beak, and it flies away", Attack]
-  - [Animal Handling, "throws a shiny button far away, and it flies after it", Work]
+  - [Lore, shows him the page that forbids hitting, Talk]
+  - [Leadership, asks him to read to the squad instead, Talk]
   holds: ["danger: one injury"]
   rooms: [Cage bend, Skull shrine]
-  after: The broken cage stands there bare, with a few black feathers on it.
+  after: He sits on the stone and reads peacefully in the open book.
 - name: Fallen stone saint
   concept: A giant stone saint that has fallen over and lies on its side across the whole road.
   kind: thing

@@ -409,18 +409,18 @@
    "after": "The two bells stand there silent, and the little hammer between them is gone."
   },
   {
-   "name": "Giant mouse",
-   "concept": "A grey mouse as big as a cow on the path, snapping at everyone who passes with its long yellow teeth.",
-   "kind": "animal",
+   "name": "Curling bean tendril",
+   "concept": "A green bean tendril as thick as an arm, shooting out of the ground and lifting everybody who passes up by the foot.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "calms it with a low voice and slow hands",
-     "Talk"
+     "Nature",
+     "leads its tip gently to a tall bean pole",
+     "Work"
     ],
     [
-     "Artistry",
-     "meows like a giant cat until it makes itself very small",
+     "Crafting",
+     "drives in a tall bean pole for it to climb",
      "Work"
     ]
    ],
@@ -432,7 +432,7 @@
     "Hollow stalk",
     "Leaf stairs"
    ],
-   "after": "It sits there making itself very small, its paws folded and its teeth hidden."
+   "after": "It has wound itself tightly around a tall bean pole and holds still."
   },
   {
    "name": "High garden gate",

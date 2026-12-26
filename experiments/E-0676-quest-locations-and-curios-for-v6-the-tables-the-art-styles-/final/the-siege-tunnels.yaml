@@ -156,15 +156,15 @@ curios:
   rooms: [Gunpowder cave, Broken castle larder]
   after: The reel and the keg stand there, the fuse between them cut and dead.
   classic: gunpowder barrel with a burning fuse
-- name: Guard at listening drum
-  concept: A wolfkin woman in a blue coat, kneeling with one big ear on a drum to hear who is walking in the tunnels.
+- name: Soldier loading a cannon
+  concept: "A wolfkin woman in a blue coat pushing an iron ball into a fat cannon, a whole heap of them ready beside her."
   kind: person
   skills:
-  - [Roguery, creeps up and stuffs candle wax into her ears, Walk]
-  - [Magic, takes away every sound around her with a spell, Attack]
+  - [Roguery, "creeps up and smears the ball with glue", Walk]
+  - [Magic, "makes the ball swell with a spell until it sticks fast", Attack]
   holds: ["danger: next fight harder"]
   rooms: [Listening room, Tunnel through the graves]
-  after: She kneels there and shakes the drum beside her ear, and hears nothing at all.
+  after: "The ball sticks fast, halfway out of the barrel, and she pulls and pulls in vain."
 - name: Wild digging machine
   concept: An iron digging machine as high as a person, rolling to and fro on the path with six sharp shovels whirling at its front.
   kind: thing

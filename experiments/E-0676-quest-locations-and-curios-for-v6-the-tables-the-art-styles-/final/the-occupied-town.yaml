@@ -148,24 +148,24 @@ curios:
   rooms: [Poster printing shop, Guarded town gate, Street of sandbags]
   after: He hangs on the board, pasted over with wanted posters from his neck to his boots, and only his cross eyes move.
   classic: notice board with wanted posters
-- name: Runaway printing press
-  concept: A big iron printing press clattering away by itself, spitting a hail of sharp lead letters right across the path.
-  kind: thing
-  skills:
-  - [Crafting, jams an iron bar into its wheel, Work]
-  - [Athletics, holds the wheel still and pushes an iron bar into it, Work]
-  holds: ["danger: everyone is hurt"]
-  rooms: [Poster printing shop, Yard of taken bells]
-  after: The press stands still, with an iron bar stuck through its wheel.
-- name: Frightened mayor
-  concept: A pale wolfkin woman with a mayor's golden chain, sitting at a small desk and holding up a hand bell to call the soldiers.
+- name: Blind marching patrol
+  concept: Four soldiers with helmets over their eyes, marching to and fro on the path in step and trampling everybody down.
   kind: person
   skills:
-  - [Leadership, reminds her whose town this is, Talk]
-  - [Negotiation, promises her that the soldiers will be gone by tomorrow, Talk]
+  - [Leadership, "calls \"Halt!\" louder than any sergeant", Talk]
+  - [Artistry, beats a drum slower and slower until they stand, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Street of sandbags, Yard of taken bells]
+  after: The four soldiers stand quite still in a row, their helmets still over their eyes.
+- name: Frightened mayor
+  concept: "A pale wolfkin mayor with a golden chain holding open a weapon cupboard for two grim enemy soldiers, who already lift sharp halberds."
+  kind: person
+  skills:
+  - [Leadership, "reminds her whose town and whose weapons these are", Talk]
+  - [Negotiation, "promises her that the soldiers will be gone by tomorrow", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Dance hall barracks, Letter-reading office, Secret cellar]
-  after: She sits up straight with a finger on her lips, and the bell stands on the desk.
+  after: "She stands with folded arms in front of the locked cupboard, and the two soldiers stand there with empty hands."
 - name: Slamming barrier
   concept: A striped barrier pole on a post with a broken hinge, crashing up and down with a heavy iron weight on its end.
   kind: thing

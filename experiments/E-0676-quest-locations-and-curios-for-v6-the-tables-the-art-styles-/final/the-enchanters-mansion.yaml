@@ -167,15 +167,15 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Dressing room, Gallery of crowns]
   after: The fur hangs limp around the dress stand, its mouth shut and its glass eyes dull.
-- name: Lady with ear trumpet
-  concept: An old enchantress in purple silk in an armchair, a huge brass ear trumpet at her ear, listening for strangers.
+- name: Lady putting on a collar
+  concept: "An old enchantress in purple silk closing a silver collar around a big armed knight's neck, one of his eyes already glowing purple."
   kind: person
   skills:
-  - [Negotiation, pays her so many compliments that she forgets to listen, Talk]
-  - [Alchemy, gives her ear drops that make the whole world quiet, Work]
+  - [Negotiation, "tells her how terribly he snores, and she takes it off again", Talk]
+  - [Alchemy, "drips a little acid on the lock, and the collar falls off", Work]
   holds: ["danger: next fight harder"]
   rooms: ["Enchanters' card room", Purple library]
-  after: She leans back smiling with closed eyes, the ear trumpet in her lap.
+  after: "The collar lies open on the ground, the knight rubs his neck and his clear eyes, and she looks the other way."
 - name: Footmen at the door
   concept: Two tall blank-eyed footmen in purple tailcoats and silver collars, leaning with their backs against a double door to keep it shut.
   kind: person

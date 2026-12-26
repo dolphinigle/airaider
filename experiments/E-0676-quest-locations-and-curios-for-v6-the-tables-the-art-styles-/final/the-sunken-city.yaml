@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Street of rain, Coral flower beds]
   after: It sits there content, with folded arms, the used towels in a heap and the bottles empty.
-- name: Guard caught in clams
-  concept: A sharkman guard in bronze armour, one foot and one hand caught fast in two giant clams, his trident out of reach on the ground.
-  kind: person
+- name: Hot bronze stove
+  concept: A big bronze stove, glowing red with heat, and two merman guards limp and wrinkled before it like dried herrings.
+  kind: thing
   skills:
-  - [Smithing, "bends his trident around both clams, so that they stay shut", Work]
-  - [Crafting, wedges both clams shut with his own bent trident, Work]
+  - [Smithing, pumps its bellows until both of them dry up and drop, Work]
+  - [Crafting, opens all its doors wide until both of them dry up and drop, Work]
   holds: [next fight easier]
   rooms: ["Sea king's stairs", Edge of the great bubble]
-  after: He sits there sulking, stuck in the two shut clams, with his trident bent around them like a ribbon.
+  after: The stove roars with all its doors open, and the two merman guards lie flat on their backs with their tongues out.
 - name: Cracked sea pipe
   concept: A thick marble water pipe on two blocks, the sea shooting out of a long crack right across the way, hard enough to break bones.
   kind: thing

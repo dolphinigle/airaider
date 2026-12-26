@@ -129,17 +129,17 @@
  "curios": [
   {
    "name": "Scary clown",
-   "concept": "A clown with a white face and far too many pointed teeth, lifting a big brass horn to call the others.",
+   "concept": "A clown with a white face and far too many pointed teeth, pulling one clown with an axe after another out of a small box.",
    "kind": "person",
    "skills": [
     [
      "Intimidation",
-     "pulls a face that is even scarier than his",
+     "pulls a face so scary that the others jump back into the box",
      "Angry"
     ],
     [
      "Negotiation",
-     "asks him for his best joke and laughs at it heartily",
+     "asks him for his best joke, and he sits down on the box to tell it",
      "Talk"
     ]
    ],
@@ -151,7 +151,7 @@
     "Inside a circus wagon",
     "Wax museum"
    ],
-   "after": "He smiles shyly with his mouth shut, and the horn stands at his feet.",
+   "after": "He sits on the closed box, all alone, and smiles shyly with his mouth shut.",
    "classic": "scary clown"
   },
   {
@@ -359,18 +359,18 @@
    "after": "The net sags low in the middle, and the crumpled blankets hang over its edge."
   },
   {
-   "name": "Guard on a knife wheel",
-   "concept": "A devil guard strapped to a knife thrower's big painted wheel, knives all around him, green in the face, his sword on the ground.",
-   "kind": "thing",
+   "name": "Boxing hare",
+   "concept": "A circus hare as tall as a person, in red boxing gloves and on a chain, a devil guard knocked flat before it.",
+   "kind": "animal",
    "skills": [
     [
      "Melee",
-     "gives the wheel one mighty blow, and it spins until he faints",
+     "cuts the chain with one blow, and it hops off to box the others",
      "Attack"
     ],
     [
      "Magic",
-     "spins the wheel faster and faster with a spell until he faints",
+     "melts the chain with a spell, and it hops off to box the others",
      "Attack"
     ]
    ],
@@ -381,22 +381,22 @@
     "Black circus wagons",
     "Fairground"
    ],
-   "after": "He hangs upside down on the wheel, fast asleep with his tongue out."
+   "after": "The hare stands free with one foot on the flat guard, both gloves raised like a champion."
   },
   {
-   "name": "Poison balloons",
-   "concept": "A bunch of fat green balloons tied to a post, bursting one after the other and blowing green poison smoke right across the way.",
-   "kind": "thing",
+   "name": "Clowns with giant hammers",
+   "concept": "Three clowns with painted grins, running about on the path and swinging giant wooden hammers at everybody who goes by.",
+   "kind": "person",
    "skills": [
     [
-     "Nature",
-     "calls a gust of wind that tears them off and carries them far away",
-     "Attack"
+     "Artistry",
+     "claps and bows, as at the end of a show",
+     "Work"
     ],
     [
-     "Ranged",
-     "shoots through the strings from far off, and they fly away",
-     "Attack"
+     "Leadership",
+     "calls like a ringmaster that the show is over",
+     "Talk"
     ]
    ],
    "holds": [
@@ -407,7 +407,7 @@
     "Lane of prize stalls",
     "Black circus wagons"
    ],
-   "after": "Only a few torn strings hang from the post, and the air is clear."
+   "after": "The three clowns bow in a row, their giant hammers on the ground behind them."
   },
   {
    "name": "Circus ostrich",

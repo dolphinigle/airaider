@@ -157,15 +157,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Hanging church, Half a ballroom]
   after: Every pipe is stuffed shut, and not a breath of steam comes out.
-- name: Demon lady with a horn
-  concept: A beautiful demon woman with horns, bat wings and a red gown on a black sofa, blowing the alarm on a giant shell.
+- name: Demon lady with a hound
+  concept: "A beautiful demon woman in a red gown taking the muzzles off a three-headed hound, two of its mouths already snarling and spitting sparks."
   kind: person
   skills:
-  - [Artistry, "draws her portrait, and she sits quite still for it", Work]
-  - [Negotiation, pays her so many compliments that she forgets the shell, Talk]
+  - [Artistry, "draws her portrait with a tame lapdog, and she puts the muzzles back on for it", Work]
+  - [Negotiation, "pays her so many compliments that she muzzles the hound to hear them better", Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Winged demons' cliff", Hanging church, Black grass meadow]
-  after: She sits on the sofa with a flattered smile, one hand in her hair, and the shell lies upside down beside her.
+  after: "All three heads of the hound wear their muzzles again, and she sits beside it with a flattered smile, one hand in her hair."
 - name: Black nightmare horse
   concept: A huge black horse with a burning mane and glowing red eyes, standing on the path and striking out with its burning front hooves.
   kind: animal
@@ -177,7 +177,7 @@ curios:
   after: It stands quietly with its head down, its eyes dark and its black mane smooth, without any flames.
   classic: nightmare black horse
 - name: Tail across the way
-  concept: "A red demon's tail as thick as a tree trunk, lying over two black rocks across the way, its owner asleep somewhere far below."
+  concept: "A red demon's tail, thicker than a person is tall, lying like a wall between two black rocks, its owner asleep somewhere far below."
   kind: thing
   skills:
   - [Cooking, "rubs hot mustard on it, and it is pulled away", Work]

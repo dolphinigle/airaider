@@ -138,34 +138,34 @@ curios:
   holds: [heals the squad]
   rooms: [Steam bath, Caravan courtyard]
   after: The palm has no dates left, and a heap of date stones lies in the pot.
-- name: "Vampire hunter's trunk"
-  concept: A vampire hunter's open trunk, neatly packed with wooden stakes, silver crosses, garlic and shining bottles of holy water.
+- name: Vampire hunter's trunk
+  concept: An open trunk packed with wooden stakes, garlic and shining silver crosses, a vampire shrinking back from it with his cape before his eyes.
   kind: thing
   skills:
   - [Cooking, "crushes the garlic, rubs it on the stakes and shares everything out", Work]
-  - [Alchemy, "tests the holy water, fills it up and shares everything out", Work]
+  - [Alchemy, "wipes the crosses with silver polish until they blaze, and shares everything out", Work]
   holds: [next fight easier]
   rooms: [Desert taproom, Inn roof]
-  after: The trunk is empty except for one clove of garlic.
-- name: Poisoned welcome drinks
-  concept: Six cups of red wine on a brass tray, foaming over with poison, thick green fumes rolling out of them right across the path.
-  kind: thing
-  skills:
-  - [Doctor, smells the poison and pours it all away, Work]
-  - [Alchemy, "tests the wine with a drop, finds the poison and pours it away", Work]
-  holds: ["danger: everyone is hurt"]
-  rooms: [Desert taproom, Inn bedroom floor]
-  after: All six cups are turned upside down on the tray, and the green fumes are gone.
-  classic: poisoned wine
-- name: Innkeeper with a gong
-  concept: A smiling innkeeper with red eyes and fangs, lifting a stick to call the vampires to dinner with a big gong.
+  after: The trunk is empty except for one clove of garlic, and only the vampire's hat lies before it.
+- name: Waiter with poisoned wine
+  concept: A pale waiter with fangs, hurling cups of smoking green poisoned wine from his tray at everyone who goes by.
   kind: person
   skills:
-  - [Negotiation, books his best rooms and pays for a week, Talk]
-  - [Intimidation, roars at him to put the stick down, Angry]
+  - [Doctor, presses a cloth with sleeping drops to his nose, Work]
+  - [Alchemy, drips a sleeping potion into a cup and hands it back to him, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Desert taproom, Inn bedroom floor]
+  after: The waiter sits there fast asleep, the empty tray on his knees.
+  classic: poisoned wine
+- name: Innkeeper waking his guests
+  concept: "A smiling innkeeper with red eyes and fangs, knocking on three upright coffins, the first lid already opening and a pale clawed hand coming out."
+  kind: person
+  skills:
+  - [Negotiation, "pays him well to let his guests sleep until next week", Talk]
+  - [Intimidation, "growls at him to let sleeping vampires lie", Angry]
   holds: ["danger: next fight harder"]
   rooms: [Desert inn gate, Desert taproom]
-  after: He bows low beside the silent gong, and the stick lies on the ground.
+  after: "All three coffins are shut, and he stands bowing before them with a finger on his lips."
 - name: Spiked bed
   concept: A bed standing right across the path, its heavy wooden roof full of iron spikes crashing down on it again and again.
   kind: thing

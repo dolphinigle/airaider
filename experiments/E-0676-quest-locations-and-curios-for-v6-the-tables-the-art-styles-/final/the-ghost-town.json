@@ -332,18 +332,18 @@
    "after": "The bucket is wet and empty, with a last drop hanging from the spout."
   },
   {
-   "name": "Barrel of holy water",
-   "concept": "An open barrel with a white cross on it, full of holy water that glows like moonlight, a dozen small bottles hanging from its edge.",
+   "name": "Holy water tank",
+   "concept": "A water tank with a white cross, brimful of glowing holy water, tilting on one cracked leg right above a ghost guard on a chair.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "dips everyone's blades in it, as in a smith's tub, until they glow",
+     "knocks the cracked leg away with a hammer",
      "Work"
     ],
     [
      "Lore",
-     "says the right blessing over it and fills a bottle for everyone to throw at ghosts",
+     "knows which nail holds everything together, and pulls it out",
      "Work"
     ]
    ],
@@ -354,7 +354,7 @@
     "Old horse stable",
     "Sand-filled shop"
    ],
-   "after": "The barrel is dark and empty, and no bottle hangs from its edge."
+   "after": "The tank lies on its side in a shining puddle, and of the ghost guard only his hat is left on the chair."
   },
   {
    "name": "Ghosts in a duel",
@@ -383,7 +383,7 @@
   },
   {
    "name": "Haunted piano",
-   "concept": "An old upright piano with two candles on it, its keys playing by themselves and calling all the ghosts to the bar.",
+   "concept": "An old upright piano playing by itself, two ghosts with revolver belts and burning eyes already climbing out of its open lid.",
    "kind": "thing",
    "skills": [
     [
@@ -404,32 +404,33 @@
     "Gambling saloon",
     "Sandy bedroom floor"
    ],
-   "after": "The lid is shut over the keys, and the candles are out."
+   "after": "The lid is shut over the keys, and the ghosts and the music are gone."
   },
   {
-   "name": "Ghost sheriff",
-   "concept": "An angry see-through sheriff with a star on his chest, swinging a heavy club at everybody who passes.",
-   "kind": "person",
+   "name": "Wild saloon doors",
+   "concept": "Two swinging saloon doors between their posts, flapping wildly by themselves and smacking everybody who walks through.",
+   "kind": "thing",
    "skills": [
     [
-     "Leadership",
-     "reports to him that the squad are his new helpers",
-     "Talk"
+     "Spirit",
+     "sends off the ghost who keeps going in and out",
+     "Attack"
     ],
     [
-     "Lore",
-     "reads him the law, which forbids him to hit without proof",
-     "Talk"
+     "Crafting",
+     "wedges both of them open",
+     "Work"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
-    "Sheriff's office",
-    "Empty town bank"
+    "Gambling saloon",
+    "Empty town bank",
+    "Sheriff's office"
    ],
-   "after": "He tips his hat with a friendly nod, the club back in his belt."
+   "after": "Both doors stand wide open and quite still."
   },
   {
    "name": "Wall of tumbleweed",

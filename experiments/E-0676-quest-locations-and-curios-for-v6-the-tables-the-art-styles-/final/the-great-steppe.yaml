@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Steppe river bend, Saddle wrestling ring]
   after: The can is empty except for the stones, and the fire is out.
-- name: Three sleeping guards
-  concept: Three orc guards with very long plaits asleep in a heap around an empty milk bag, their axes lying in the grass.
+- name: Stone warrior climbing out
+  concept: An ancient stone warrior who has come alive, still stuck in the ground up to his knees, crushing an orc's axe in his fist.
   kind: person
   skills:
-  - [Roguery, ties their long plaits together without waking them, Work]
-  - [Magic, knots their long plaits together with a spell, Attack]
+  - [Magic, "lifts him out of the ground with a spell, and he marches against the orcs", Attack]
+  - [Athletics, "pulls him out by both arms, and he marches against the orcs", Work]
   holds: [next fight easier]
-  rooms: [Row of stone warriors, Burned grassland]
-  after: They sleep on, all three tied together by one huge knot in their plaits, and their axes are gone.
+  rooms: [Row of stone warriors, Tall grass trail, Burned grassland]
+  after: He stands beside the hole on his two stone feet, his curved sword raised, the crushed axe before him.
 - name: Tent about to fly
   concept: A small round felt tent, tossed about by a whirlwind, its iron pegs and poles whipping around on their ropes at everyone who passes.
   kind: thing
@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: ["Felt makers' meadow", Boar rope pens]
   after: The tent stands firmly on the ground, with thick new ropes and big pegs all around it.
-- name: Braying donkey
-  concept: A grey donkey with its mouth wide open, braying at the strangers so loudly that the whole camp will come.
+- name: Giant eagle under a hood
+  concept: "An orc woman pulling the leather hood off a giant eagle, which already spreads its wings and opens its sharp hooked beak."
   kind: animal
   skills:
-  - [Animal Handling, scratches it behind the ears and gives it a handful of oats, Work]
-  - [Cooking, gives it a biscuit so hard that it has to chew for an hour, Work]
+  - [Animal Handling, "slips the hood back over its eyes with a calm hand", Work]
+  - [Cooking, "fills its beak with fried meat and slips the hood back on", Work]
   holds: ["danger: next fight harder"]
   rooms: [Tall grass trail, Round tent camp]
-  after: It stands there with half-closed eyes and chews, and its mouth stays shut.
+  after: "The eagle sits there asleep with folded wings and the hood over its eyes, and the orc woman stands beside it with empty hands."
 - name: Steppe wrestler
   concept: A giant bare-chested orc man shining with oil, standing on the path, grabbing everyone who passes and squeezing them in a crushing hug.
   kind: person

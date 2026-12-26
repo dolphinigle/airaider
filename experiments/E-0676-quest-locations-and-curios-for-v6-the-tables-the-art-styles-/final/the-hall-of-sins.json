@@ -355,18 +355,18 @@
    "after": "The heap of forms is twice as high, and only the tip of his white glove sticks out of it."
   },
   {
-   "name": "Spurting ink barrel",
-   "concept": "A big barrel with a hole in its side, a thick jet of stinging, steaming black ink shooting out of it right across the path.",
+   "name": "Slamming giant stamp",
+   "concept": "An iron stamp as big as a table in a frame over the path, slamming down on everybody who walks under it, red ink splashing.",
    "kind": "thing",
    "skills": [
     [
-     "Magic",
-     "makes a wooden peg fly right into the hole",
+     "Melee",
+     "knocks a thick wedge into the frame with one blow",
      "Attack"
     ],
     [
-     "Melee",
-     "hammers a wooden peg into the hole with one blow",
+     "Magic",
+     "makes a thick wedge fly into the frame",
      "Attack"
     ]
    ],
@@ -378,7 +378,7 @@
     "Paper snow court",
     "Endless queue hall"
    ],
-   "after": "A wooden peg sits tight in the hole, and no more ink comes out."
+   "after": "The stamp is stuck high up in its frame, held by a thick wooden wedge."
   },
   {
    "name": "Shouting writer of sins",
@@ -433,17 +433,17 @@
   },
   {
    "name": "Clerk with too many forms",
-   "concept": "A pale clerk at a desk full of towering piles of forms, with a closed white barrier beside him.",
+   "concept": "A pale clerk at a desk in the middle of a high wall of piled-up forms, which closes the way from side to side.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "shares the forms out among the squad, and soon they are all filled in",
+     "shares the forms out among the squad, and soon they are all filled in and put away",
      "Talk"
     ],
     [
      "Intimidation",
-     "roars that nobody will fill in a single form",
+     "roars that nobody will fill in a single form, and he quickly pushes them aside",
      "Angry"
     ]
    ],
@@ -455,7 +455,7 @@
     "Endless queue hall",
     "Paper snow court"
    ],
-   "after": "The barrier stands open, and he waves the squad through with his stamp.",
+   "after": "The forms stand in neat stacks at both sides, and he waves the squad through between them with his stamp.",
    "classic": "clerk with too many forms"
   }
  ]

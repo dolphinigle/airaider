@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Trees like wolves, Road of black stripes]
   after: The stump stands there alone, with one small plain shadow.
-- name: Owl with lamp eyes
-  concept: A big grey owl on a wooden post, its round eyes shining like two lamps to show everybody where the squad is.
-  kind: animal
+- name: Woman with a moon mirror
+  concept: "A wolfkin woman turning a round mirror, its moonbeam falling on a thin guard, one half of whom is already a huge werewolf."
+  kind: person
   skills:
-  - [Tailoring, sews it a woollen cap and pulls it down over its eyes, Work]
-  - [Animal Handling, strokes its feathers until it lets a cap be pulled over its eyes, Work]
+  - [Ranged, "throws a big ball of mud at the mirror", Attack]
+  - [Cooking, "throws a pot of thick brown gravy over the mirror", Work]
   holds: ["danger: next fight harder"]
   rooms: [Ledge over the fog, Moon-facing flowers]
-  after: It sits on its post in the dark, a woollen cap pulled down over both its eyes.
+  after: "The mirror is brown and dull all over, and the thin guard sits there in half a pair of trousers."
 - name: Werewolf in torn suit
   concept: A huge werewolf in the rags of a fine suit, chained between two stone posts, slashing with his long claws at everybody who goes by.
   kind: person

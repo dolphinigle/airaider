@@ -356,19 +356,19 @@
    "after": "The stone guard is put together all wrong, with its arms where its legs should be and its head upside down."
   },
   {
-   "name": "Poison butterflies",
-   "concept": "A broken glass case on legs, bright purple butterflies pouring out of it and shaking glowing poison dust right across the way.",
-   "kind": "animal",
+   "name": "Wrestling marble heroes",
+   "concept": "Two marble heroes locked in a furious wrestling match, rolling to and fro right across the path and crushing everything under them.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "lures them back in with sugar water and closes the hole",
-     "Work"
+     "Negotiation",
+     "declares that both have won",
+     "Talk"
     ],
     [
-     "Nature",
-     "puts a fresh flower into the case, waits until all of them sit on it and closes the hole",
-     "Work"
+     "Intimidation",
+     "roars at them like a referee",
+     "Angry"
     ]
    ],
    "holds": [
@@ -378,7 +378,7 @@
     "Room of strange things",
     "Planet room"
    ],
-   "after": "All the butterflies sit in the glass case with folded wings, and the hole in it is closed with a board."
+   "after": "The two marble heroes stand side by side and shake hands."
   },
   {
    "name": "Dancing music box",

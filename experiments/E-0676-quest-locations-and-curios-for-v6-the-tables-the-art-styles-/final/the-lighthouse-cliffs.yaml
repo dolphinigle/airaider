@@ -146,15 +146,15 @@ curios:
   holds: [next fight easier]
   rooms: [Windy cliff top, Great fog horn]
   after: The kite lies burnt over the two gargoyles, which are grey and cracked all over, their eyes dark.
-- name: Rock of jellyfish
-  concept: A low rock covered with glowing blue jellyfish, their long stinging threads whipping in the wind right across the way.
-  kind: thing
+- name: Jumping fat gargoyles
+  concept: A tall rock from which fat stone gargoyles jump down on the path, one after another, bottoms first, smashing the ground to pieces.
+  kind: animal
   skills:
-  - [Doctor, "washes them off with vinegar, which takes away their sting", Work]
-  - [Nature, calls one big wave that carries them back out, Attack]
+  - [Intimidation, roars at them until none dares to move, Angry]
+  - [Magic, turns them all into still stone with a spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Wreck rocks, Sea arch]
-  after: The rock is wet and bare, without a single jellyfish.
+  after: The fat gargoyles sit in a row on top of the rock and do not move.
 - name: Green signal fire
   concept: A tall iron basket full of green signal flames, and beside it a stone gargoyle whose eyes light up in the same green.
   kind: thing
@@ -165,15 +165,15 @@ curios:
   rooms: [Old lighthouse, Windy cliff top]
   after: The iron basket is black and cold with one thin thread of smoke, and the gargoyle beside it is plain dark stone.
   classic: signal fire
-- name: Giant gull
-  concept: A white gull as big as a horse, hacking with its sharp beak at everybody who goes by, a torn hat under its foot.
-  kind: animal
+- name: Eager lifesaver
+  concept: "A broad sailor woman, throwing a heavy cork lifebelt on a rope over everybody who passes and pulling them off their feet."
+  kind: person
   skills:
-  - [Cooking, "throws it a whole big fish, fried in butter", Work]
-  - [Animal Handling, "tosses it a whole big fish, as one does with gulls", Work]
+  - [Negotiation, explains to her that nobody is drowning here, Talk]
+  - [Leadership, praises her and declares that everybody is saved, Talk]
   holds: ["danger: one injury"]
   rooms: [Seabird cliff, Old lighthouse]
-  after: It sits there with its beak shut and a fish tail sticking out of it, very pleased.
+  after: She sits on a coil of rope with the lifebelt in her lap and nods contentedly.
 - name: Walrus in the gateway
   concept: A huge walrus with long tusks, lying in a gateway between two stone posts and filling it completely.
   kind: animal

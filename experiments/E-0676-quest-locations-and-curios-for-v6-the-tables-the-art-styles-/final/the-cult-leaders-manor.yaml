@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Candlelit dining room, Lily pond]
   after: Only the two feet of the pudding are left on the silver dish.
-- name: Drunk cult guards
-  concept: Three drunk cult guards in red robes, snoring arm in arm against a big wine barrel, their swords in a heap beside them.
+- name: Butler with silver tray
+  concept: A grim old butler with rolled-up sleeves and a badly dented silver tray, one foot on a cult guard whom he has just knocked flat.
   kind: person
   skills:
-  - [Survival, ties their sleeves together with hunting knots and takes the swords, Work]
-  - [Artistry, "hums a lullaby while knotting their sleeves together, and takes the swords", Work]
+  - [Leadership, "promises him a better post, and he goes to knock down the other guards too", Talk]
+  - [Survival, "shows him how to stalk like a hunter, and he goes to knock down the others too", Talk]
   holds: [next fight easier]
   rooms: [Orchid house, Entrance hall, Lily pond]
-  after: The three snore on with their sleeves knotted together, and their swords are gone.
+  after: He bows with a thin smile, his tray bent in two, and two cult guards lie flat in a heap behind him.
 - name: Poisoned wine
   concept: A small golden table with a crystal jug of poisoned wine boiling over, its thick green fumes pouring right across the way.
   kind: thing

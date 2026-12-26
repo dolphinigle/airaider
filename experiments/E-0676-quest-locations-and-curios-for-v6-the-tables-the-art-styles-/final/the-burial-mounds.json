@@ -405,19 +405,19 @@
    "classic": "bones that get up again"
   },
   {
-   "name": "Skeleton bear",
-   "concept": "The skeleton of a giant bear with moss on its bones, standing on the path and swinging its long claws at whoever walks by.",
-   "kind": "animal",
+   "name": "Toppling standing stone",
+   "concept": "A grey standing stone, higher than a person, tipping over onto everybody who passes and standing up again by itself.",
+   "kind": "thing",
    "skills": [
     [
      "Survival",
-     "lies down and plays dead until it loses interest",
+     "packs heavy stones around its foot, so that it stands firm",
      "Work"
     ],
     [
-     "Animal Handling",
-     "calms it with a low voice and a piece of honeycomb",
-     "Talk"
+     "Mining",
+     "digs its foot deeper into the earth and packs stones around it",
+     "Work"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Drowned ship pond",
     "Robbed mound"
    ],
-   "after": "It lies curled up like a heap of mossy bones, its skull on its paws."
+   "after": "It stands upright and quite still, its foot packed round with heavy stones."
   },
   {
    "name": "Shield wall",

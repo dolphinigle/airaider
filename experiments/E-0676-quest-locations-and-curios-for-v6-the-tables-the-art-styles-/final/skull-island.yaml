@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Beach below the skull, Log drum clearing]
   after: Only bare grey stones are left, with empty leaves and fish bones on them.
-- name: Hunter in his own snare
-  concept: A big reef hunter hanging upside down by one foot from a bent palm, caught in his own ape snare, his harpoon out of reach.
-  kind: person
+- name: Monkeys with coconuts
+  concept: Two grinning monkeys at the reef hunters' harpoon rack, busily sticking a coconut on every sharp point.
+  kind: animal
   skills:
-  - [Tailoring, winds a long strip of sailcloth around him from his shoulders to his knees, Work]
-  - [Survival, "ties the snare fast, so that it holds until tomorrow, and wraps him up in sailcloth", Work]
+  - [Tailoring, "hands them strong bast cord, and they tie every coconut fast", Work]
+  - [Survival, "brings them a whole heap of coconuts, enough for every point", Work]
   holds: [next fight easier]
   rooms: [Dark fern gully, Ship in the jungle]
-  after: He still hangs there upside down, wrapped up in sailcloth like a big caterpillar, his harpoon broken in two.
+  after: The two monkeys clap their hands, and every single harpoon in the rack has a coconut on its point.
 - name: Bursting fire pots
   concept: A big basket of clay fire pots, bursting one after another and throwing burning oil right across the way.
   kind: thing

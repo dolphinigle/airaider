@@ -358,19 +358,19 @@
    "after": "The octopus sits free on top of the anchor with a guard's cap on its head, a heap of knotted spears beside it."
   },
   {
-   "name": "Swinging crane",
-   "concept": "A wooden harbour crane, a net full of heavy stones swinging from it wildly to and fro right across the path.",
-   "kind": "thing",
+   "name": "Convicts on one chain",
+   "concept": "Four convicts on one long chain, all running different ways across the path, the tight chain sweeping everybody off their feet.",
+   "kind": "person",
    "skills": [
     [
-     "Athletics",
-     "catches the rope and lets the stones down",
-     "Work"
+     "Leadership",
+     "counts \"Left, right!\" until they march in step and stop",
+     "Talk"
     ],
     [
-     "Ranged",
-     "shoots through the rope, and the stones drop to the ground",
-     "Attack"
+     "Intimidation",
+     "roars \"Halt!\" like the chief guard",
+     "Angry"
     ]
    ],
    "holds": [
@@ -380,22 +380,22 @@
     "Prison wall",
     "Ferry landing"
    ],
-   "after": "The crane stands still, with its net of stones lying on the ground."
+   "after": "The four convicts stand in a neat row, their long chain lying on the ground."
   },
   {
-   "name": "Barking seal",
-   "concept": "A fat grey seal with a guard's cap on its head, barking the alarm from a flat rock.",
-   "kind": "animal",
+   "name": "Jailer freeing a giant",
+   "concept": "An inquisitor unlocking the last chain of a furious giant prisoner, who already swings the iron ball on his free arm.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "teaches it to balance a ball",
-     "Work"
+     "Roguery",
+     "creeps up and pulls the key out of the lock",
+     "Walk"
     ],
     [
-     "Artistry",
-     "juggles with three balls until it wants to play too",
-     "Work"
+     "Magic",
+     "melts the lock shut with a spell, and the key with it",
+     "Attack"
     ]
    ],
    "holds": [
@@ -405,7 +405,7 @@
     "Prison wall",
     "Tide cells"
    ],
-   "after": "It sits on the rock in silence, proudly balancing a red ball on its nose."
+   "after": "The chain holds fast, the giant sits beside it and sulks, and the inquisitor stands there without a key."
   },
   {
    "name": "Prison cook with dumplings",

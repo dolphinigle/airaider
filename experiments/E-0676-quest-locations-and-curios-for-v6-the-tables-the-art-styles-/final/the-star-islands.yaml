@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Blue crystal island, Waterfall to the stars]
   after: The little moon has closed its eyes and glows only faintly.
-- name: Star fire swords
-  concept: A stone bowl of white star fire with three swords stuck in it, their blades glowing as bright as the sun.
-  kind: thing
+- name: Star lion and tentacle
+  concept: A lion made of bright starlight, one paw held fast by a black tentacle that grows out of a rock, biting it furiously.
+  kind: animal
   skills:
-  - [Smithing, "hardens everyone's blades in the star fire and takes the three swords along", Work]
-  - [Melee, "draws every weapon through the star fire until it glows, and takes the three swords along", Work]
+  - [Smithing, pulls the tentacle off its paw with red-hot tongs, Work]
+  - [Melee, cuts the tentacle through with one blow, Attack]
   holds: [next fight easier]
   rooms: [Piece of a castle, Hollow rock]
-  after: The fire has gone out, and there are only grey ashes in the bowl.
+  after: The lion of starlight stands free and roars, and the black tentacle hangs limp over its rock.
 - name: Star jellyfish
   concept: Six glowing pink jellyfish floating out from a crooked rock over the path, their long threads stinging and sparking right across the way.
   kind: animal
@@ -157,15 +157,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Hollow rock, Waterfall to the stars, Field of stars]
   after: The crooked rock stands there alone, and the jellyfish are gone.
-- name: Howling star hound
-  concept: A big hound with fur like the night sky, full of little stars, sitting and howling to call the other monsters.
+- name: Digging star hound
+  concept: "A big hound with fur like the starry night sky, digging a deep hole, out of which a monster's long feelers are already creeping."
   kind: animal
   skills:
-  - [Animal Handling, throws a stick for it until it is tired and happy, Work]
-  - [Artistry, howls along in harmony until it is content, Work]
+  - [Animal Handling, "throws a stick, and teaches it to fill in its holes", Work]
+  - [Survival, "pulls it away and fills in the hole with both arms", Work]
   holds: ["danger: next fight harder"]
   rooms: [Ring of ice, Bones of a star whale]
-  after: It lies there quietly with its chin on its paws and its tongue hanging out.
+  after: "The hole is filled in, and the hound lies on it with its chin on its paws and its tongue hanging out."
 - name: Little black hole
   concept: A round black hole above a stone pillar, dragging everybody who passes towards it, a boot and a lantern already whirling around it.
   kind: thing

@@ -405,18 +405,18 @@
    "classic": "beating heart in a box"
   },
   {
-   "name": "Giant leech",
-   "concept": "A fat black leech as big as a horse, throwing itself across the path at everybody who passes, its round mouth full of teeth.",
-   "kind": "animal",
+   "name": "Slapping tongue",
+   "concept": "A fat pink tongue as long as a boat, rearing up out of the ground and slapping down on everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Magic",
-     "drives it back with a burst of fire",
-     "Attack"
+     "Cooking",
+     "strews a handful of hot pepper on it",
+     "Work"
     ],
     [
-     "Doctor",
-     "knows leeches, and dabs it with vinegar",
+     "Alchemy",
+     "pours a very bitter medicine on it",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Winding gut",
     "Rib hall"
    ],
-   "after": "It lies there rolled up into a tight black ball."
+   "after": "It lies there rolled up like a carpet, its tip tucked in."
   },
   {
    "name": "Closed throat",

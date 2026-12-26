@@ -409,19 +409,19 @@
    "after": "He looks down sadly at the flat, empty bagpipes in his arms, and the hands are gone."
   },
   {
-   "name": "Bog man with axe",
-   "concept": "A leathery brown zombie sunk in a mound of peat up to his hips, swinging his bronze axe right across the way.",
-   "kind": "person",
+   "name": "Sticky sundew",
+   "concept": "A giant red sundew, its long sticky arms curling around everybody who passes and squeezing them tight.",
+   "kind": "thing",
    "skills": [
     [
-     "Melee",
-     "knocks the axe out of his hand and pushes him back down",
-     "Attack"
+     "Cooking",
+     "throws it a whole roast ham",
+     "Work"
     ],
     [
-     "Lore",
-     "speaks the old burial words that send him back to sleep",
-     "Talk"
+     "Survival",
+     "tosses it a ham from the provisions",
+     "Work"
     ]
    ],
    "holds": [
@@ -431,7 +431,7 @@
     "Peat diggers' pit",
     "Sunken boat creek"
    ],
-   "after": "He has sunk down to his chin with closed eyes, and the axe lies beside him."
+   "after": "All its arms are curled tightly around a big ham."
   },
   {
    "name": "Five-headed hydra",

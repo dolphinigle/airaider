@@ -406,29 +406,30 @@
    "after": "He sits on the smooth heap of sand with the shovel across his knees, and his crew is gone."
   },
   {
-   "name": "Crab in a giant skull",
-   "concept": "A huge red crab in a giant's skull, shooting its long claws out through both eyes and snapping across the path at whoever walks by.",
-   "kind": "animal",
+   "name": "Upside-down skeleton",
+   "concept": "A skeleton pirate stuck head first in a heap of sand, kicking wildly with both heavy boots at everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "feeds it fish on a long stick until it is full",
+     "Mining",
+     "digs him out with a shovel",
      "Work"
     ],
     [
-     "Ranged",
-     "shoots at the claws until it pulls them in",
-     "Attack"
+     "Athletics",
+     "catches both boots and pulls him out",
+     "Work"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
+    "Grey beach",
     "Ship in the cliff",
     "Room on its side"
    ],
-   "after": "Its claws are pulled in, and the skull looks out of two dark, empty eyes."
+   "after": "He sits beside the hole and pours the sand out of his boots."
   },
   {
    "name": "Wall of driftwood",

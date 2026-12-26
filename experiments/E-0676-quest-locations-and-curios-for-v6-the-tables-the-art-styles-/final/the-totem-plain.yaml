@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Painted red rocks, Bison skull ring]
   after: He sits with folded arms beside the wet black ashes, the soaked blanket lying on them.
-- name: Boxing bear totem
-  concept: A living totem carved like a standing bear on the path, boxing with two heavy wooden paws at whoever comes along.
+- name: Drumsticks without a drummer
+  concept: "Two enchanted drumsticks as long as arms, flying above a burst drum and drumming on the head of everybody who passes."
   kind: thing
   skills:
-  - [Melee, chops both wooden paws off, Attack]
-  - [Crafting, ducks and pulls the pegs out of its shoulders, Work]
+  - [Tailoring, sews a new skin onto their burst drum, Work]
+  - [Crafting, stretches a new hide over their burst drum, Work]
   holds: ["danger: one injury"]
   rooms: ["Totem carvers' yard", Fallen old totems]
-  after: The wooden bear stands still with a puzzled face, both its paws lying at its feet.
+  after: "The two drumsticks lie quietly on their drum, which has a fine new skin."
 - name: Row of stubborn totems
   concept: Four living totems with grumpy painted faces, standing shoulder to shoulder across the way like a wall.
   kind: person

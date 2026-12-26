@@ -333,17 +333,17 @@
   },
   {
    "name": "Sack of holy salt",
-   "concept": "An open sack of holy salt with a silver cross on it, the salt glowing as white as moonlight, a wooden scoop in it.",
+   "concept": "An open sack with a silver cross on it, shining holy salt pouring out, and an armed ghost monk dissolving where the salt touches him.",
    "kind": "thing",
    "skills": [
     [
      "Cooking",
-     "rubs it on everyone's weapons like on a ham, for it burns ghosts",
+     "rubs the salt on everyone's weapons like on a ham",
      "Work"
     ],
     [
      "Alchemy",
-     "grinds it fine and puts it into little bags to throw at ghosts",
+     "grinds it fine and gives everyone little bags to throw at ghosts",
      "Work"
     ]
    ],
@@ -354,7 +354,7 @@
     "Golden robe room",
     "Frosted abbey gate"
    ],
-   "after": "The sack lies flat and empty, with the scoop on top.",
+   "after": "The sack lies flat and empty, and only the ghost monk's hood is left beside it.",
    "classic": "sack of holy salt"
   },
   {
@@ -384,7 +384,7 @@
   },
   {
    "name": "Monk with a ghost inside",
-   "concept": "A living monk on a stool with glowing white eyes, calling to the dead in three voices at once.",
+   "concept": "A living monk on a stool with glowing white eyes and wide open mouth, two ghosts with scythes already streaming out of it.",
    "kind": "person",
    "skills": [
     [
@@ -406,7 +406,7 @@
     "Frozen fish pond",
     "White library"
    ],
-   "after": "He sits on the stool with tired brown eyes and rubs his head."
+   "after": "He sits on the stool with tired brown eyes and rubs his head, and there is no ghost to be seen."
   },
   {
    "name": "Ghost monk on skates",

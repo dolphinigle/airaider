@@ -158,14 +158,14 @@ curios:
   rooms: [Painted rocks, "Diggers' sail camp"]
   after: The cannon stands there cold and silent, with a coconut stuck fast in its mouth.
 - name: Skull in captain's hat
-  concept: A talking skull in a captain's hat on top of a wooden post, shouting for its dead crew to get up and fight.
+  concept: "A talking skull in a captain's hat shouting from a wooden post, two skeleton pirates with cutlasses already climbing out of the sand below."
   kind: person
   skills:
   - [Spirit, gives the old captain his peace with a holy light, Attack]
   - [Leadership, reports like a first mate that the crew has shore leave today, Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Captains' graves", "Buried ship's cabin"]
-  after: The skull sits silently on its post with its mouth shut and its hat pulled low.
+  after: "The skull sits silently on its post with its mouth shut and its hat pulled low, and the sand below is smooth."
 - name: Jealous digger
   concept: A wild-eyed man standing on the path before his little heap of sand, swinging his shovel at everybody who passes.
   kind: person

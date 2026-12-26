@@ -329,18 +329,18 @@
    "after": "The rock is bare and grey, and the wooden cups lie empty around it."
   },
   {
-   "name": "Sleeping bull demon",
-   "concept": "A huge demon guard with a bull's head and heavy boots, snoring against a rock, his great axe fallen from his hand.",
-   "kind": "person",
+   "name": "Drill in the shields",
+   "concept": "A big mining drill on wheels, its iron point already stuck right through the first of the demons' shields and axes stacked before it.",
+   "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "creeps up and ties his boots together",
-     "Walk"
+     "ties its lever down and jumps aside, and it drills on by itself",
+     "Work"
     ],
     [
      "Tailoring",
-     "sews his boots together with strong thread",
+     "patches its leather steam hose, and it drills on by itself",
      "Work"
     ]
    ],
@@ -348,10 +348,10 @@
     "next fight easier"
    ],
    "rooms": [
-    "Brutes' sleeping cave",
-    "Endless stair"
+    "Melted mine tunnel",
+    "Brutes' sleeping cave"
    ],
-   "after": "He snores on, and his two boots are fastened tightly together."
+   "after": "The drill stands still and smokes, and every shield and axe before it has a hole as big as a head."
   },
   {
    "name": "Tipping lava kettle",
@@ -380,7 +380,7 @@
   },
   {
    "name": "Humming black obelisk",
-   "concept": "A black obelisk twice as high as a person, covered with glowing red signs, humming loudly to call the demons.",
+   "concept": "A black obelisk twice as high as a person, covered with glowing red signs, two clawed demon arms already reaching out of the stone.",
    "kind": "thing",
    "skills": [
     [
@@ -402,7 +402,7 @@
     "Cave of small flames",
     "Lava stream cave"
    ],
-   "after": "The obelisk stands dark and silent, without one glowing sign.",
+   "after": "The obelisk stands dark and smooth, without one glowing sign and without any arms.",
    "classic": "black obelisk"
   },
   {

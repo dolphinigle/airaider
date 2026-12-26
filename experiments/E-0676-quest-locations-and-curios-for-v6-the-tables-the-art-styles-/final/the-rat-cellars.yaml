@@ -156,15 +156,15 @@ curios:
   rooms: [Laundry cellar, Chewed archive]
   after: Only the torn sofa is left, without a single rat.
   classic: rats
-- name: Tower of pots
-  concept: A tower of pots, pans and lids, higher than a person and already tipping over, a sleeping giant rat beside it opening one eye.
-  kind: thing
+- name: Rat at a cage rope
+  concept: "A grey rat gnawing through the rope that holds a cage shut, a red-eyed rat as big as a bull already pushing against the door."
+  kind: animal
   skills:
-  - [Cooking, takes it down pot by pot without a clatter, Work]
-  - [Athletics, holds the whole tower in both arms and sets it down softly, Work]
+  - [Cooking, "lures the grey rat far away with fried bacon and ties on a new rope", Work]
+  - [Athletics, "holds the door shut with one shoulder and ties on a new rope", Work]
   holds: ["danger: next fight harder"]
   rooms: [Oven cellar, Cellar stairs, Chewed barrel cellar]
-  after: The pots and pans stand in three low, quiet stacks, and the giant rat sleeps on.
+  after: "The cage is tied shut with thick new rope, the giant rat sulks inside it, and the grey rat is gone."
 - name: Rat in a saucepan helmet
   concept: A rat as tall as a person's chest with a saucepan on its head, stabbing at everyone who passes with a long roasting fork.
   kind: animal

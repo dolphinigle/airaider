@@ -353,19 +353,19 @@
    "classic": "ghost of a hero"
   },
   {
-   "name": "Star thistle",
-   "concept": "A thistle taller than a person, its round heads shooting volleys of white glowing spikes right across the path.",
-   "kind": "thing",
+   "name": "Stampede of star buffaloes",
+   "concept": "Three buffaloes made of white starlight, thundering to and fro right across the path with lowered horns and trampling everything down.",
+   "kind": "animal",
    "skills": [
     [
      "Nature",
-     "cuts its heads off at the right spot, and they go out",
-     "Work"
+     "makes fresh sweet grass grow, and they stop to graze",
+     "Attack"
     ],
     [
-     "Ranged",
-     "shoots its heads off from far away",
-     "Attack"
+     "Cooking",
+     "spreads out sweet oat cakes, and they stop to eat",
+     "Work"
     ]
    ],
    "holds": [
@@ -375,22 +375,22 @@
     "Glowing herd trail",
     "Sleeping buffalo hills"
    ],
-   "after": "Only the green stem of the thistle stands there, without any heads."
+   "after": "The three shining buffaloes stand there peacefully with lowered heads, eating."
   },
   {
-   "name": "Listening ghost scout",
-   "concept": "The pale ghost of a scout lying with one ear on the ground, a hand raised to warn his friends of footsteps.",
+   "name": "Ghost painting a warrior",
+   "concept": "The pale ghost of an old chief painting glowing war paint on a snarling warrior with an axe, whose arms already swell like tree trunks.",
    "kind": "person",
    "skills": [
     [
-     "Survival",
-     "knocks on the ground like a herd of deer passing by",
+     "Alchemy",
+     "stirs something into the paint that turns it into plain water",
      "Work"
     ],
     [
-     "Leadership",
-     "praises his good ears and gives him the night off",
-     "Talk"
+     "Roguery",
+     "creeps up and swaps the pot of paint for plain water",
+     "Walk"
     ]
    ],
    "holds": [
@@ -401,22 +401,22 @@
     "River of stars",
     "Table rocks"
    ],
-   "after": "He sits there with crossed legs, yawning and stretching his arms."
+   "after": "The warrior stands there wet, with thin arms and no paint, and the ghost looks into his pot of water."
   },
   {
-   "name": "Ghost mammoth",
-   "concept": "The pale blue ghost of a mammoth standing on the path, swinging its long tusks from side to side at whoever comes along.",
-   "kind": "animal",
+   "name": "Ghost with a lasso",
+   "concept": "The pale blue ghost of a hunter, whirling a lasso of light and jerking everybody who passes off their feet.",
+   "kind": "person",
    "skills": [
     [
-     "Spirit",
-     "calms it with a soft holy light",
-     "Attack"
+     "Negotiation",
+     "asks him politely to hunt ghost buffaloes instead",
+     "Talk"
     ],
     [
-     "Animal Handling",
-     "talks to it softly with open hands",
-     "Talk"
+     "Intimidation",
+     "roars like a ghost bear until he drops the lasso",
+     "Angry"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "River of stars",
     "Painted hide gate"
    ],
-   "after": "It lies peacefully on its folded legs, its trunk curled up."
+   "after": "He sits on the ground with a crooked smile, his lasso of light coiled up beside him."
   },
   {
    "name": "Wall of golden grass",

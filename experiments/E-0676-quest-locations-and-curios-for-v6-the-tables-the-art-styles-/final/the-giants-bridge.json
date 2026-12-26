@@ -329,18 +329,18 @@
    "after": "It lies there happily with its tongue out, the tap of its little barrel open and dripping its last drop."
   },
   {
-   "name": "Golem asleep on wall",
-   "concept": "A stone golem guard with a big hammer, asleep on a loose piece of bridge wall, leaning back so far that he almost falls off.",
+   "name": "Golem on a loose arch",
+   "concept": "A stone golem guard standing on a small stone arch, whose middle stone has already slipped out halfway.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "pushes him over backwards with one finger",
+     "kicks the middle stone out",
      "Work"
     ],
     [
      "Crafting",
-     "levers the loose wall up until he slides off backwards",
+     "levers the middle stone out with an iron bar",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Road of lamp giants",
     "Broken bridge wall"
    ],
-   "after": "The piece of bridge wall is empty, and behind it only two big stone feet stick up."
+   "after": "Arch and golem lie there in one heap of stones, only two big stone feet sticking up."
   },
   {
    "name": "Sweeping golem",

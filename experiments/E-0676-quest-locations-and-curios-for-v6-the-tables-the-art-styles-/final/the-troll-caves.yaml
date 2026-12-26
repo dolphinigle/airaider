@@ -149,24 +149,24 @@ curios:
   holds: [next fight easier]
   rooms: [Cave of stone trolls, Cave mouth with giant socks]
   after: The mirror shines brightly, and the whole troll beside it is grey stone, still asleep.
-- name: Burst pepper mill
-  concept: A pepper mill as tall as a person, red clouds of burning hot pepper blasting out of its cracked side right across the way.
-  kind: thing
-  skills:
-  - [Doctor, "wraps the crack in plaster bandages, like a broken leg", Work]
-  - [Crafting, closes the crack with glue and strips of cloth, Work]
-  holds: ["danger: everyone is hurt"]
-  rooms: ["Trolls' kitchen", Milk cave]
-  after: White strips of cloth are wound thickly around the mill, and the air is clear.
-- name: Bored troll with a boulder
-  concept: A big hairy troll yawning with a round boulder under his arm, about to call all the others for a game of skittles.
+- name: Troll hammering a steak
+  concept: A troll woman hammering a tough steak on the path, her barrel-sized hammer swinging wildly from side to side and hitting everybody who goes by.
   kind: person
   skills:
-  - [Athletics, plays one round with him and lets him win, Work]
-  - [Artistry, makes up a song about his greatest throws, Work]
+  - [Cooking, makes the steak soft with butter and hot stones, Work]
+  - [Alchemy, makes the steak soft with a few drops, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Trolls' kitchen", Milk cave]
+  after: The troll woman sits there chewing happily, her big hammer on the ground beside her.
+- name: Troll growing a third head
+  concept: "A big hairy troll with two angry heads and a club, a third one already popping out between them."
+  kind: person
+  skills:
+  - [Magic, "makes the new head shrink away with a spell", Attack]
+  - [Melee, "knocks the new head back in with a big wooden hammer", Attack]
   holds: ["danger: next fight harder"]
   rooms: [Skittles cave, "Trolls' river"]
-  after: He sits on his boulder with a huge, proud grin.
+  after: "The troll has only two heads, which look at each other in surprise, and a small bump between them."
 - name: Trolls' house cat
   concept: A shaggy grey cat as big as an ox, hissing and swiping its long claws over the path at whoever walks by.
   kind: animal
@@ -177,7 +177,7 @@ curios:
   rooms: [Stolen parlour, Skittles cave, Haystack bedroom]
   after: It lies on its side and purrs, a big ball of wool between its paws.
 - name: Troll carrying his bridge
-  concept: A big troll who has lifted his little wooden bridge onto his shoulders, so that nobody can cross.
+  concept: "A big troll standing in the gap between two rocks, holding his whole wooden bridge up in front of him like a wall."
   kind: person
   skills:
   - [Negotiation, tells him that a much fatter traveller is coming right behind them, Talk]

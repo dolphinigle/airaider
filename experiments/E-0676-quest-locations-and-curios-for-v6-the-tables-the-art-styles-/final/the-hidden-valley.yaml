@@ -141,14 +141,14 @@ curios:
   after: He sits there smiling with closed eyes, and all his little jars are empty.
   classic: healer hermit
 - name: Wardens' frost bows
-  concept: A white frame hung with the wardens' long war bows, their silver strings crackling with blue frost magic.
+  concept: A white frame with the wardens' long war bows, their silver strings crackling with blue frost, two strings already snapped and curled up.
   kind: thing
   skills:
   - [Tailoring, snips every string through with fine scissors, Work]
   - [Athletics, pulls every string until it snaps, Work]
   holds: [next fight easier]
   rooms: ["Harp maker's workshop", Street of white houses, Open reading porch]
-  after: The bows hang there dull and grey, their cut strings slack and curly.
+  after: The bows hang there dull and grey, all their strings slack and curly.
 - name: Goats kicking stones
   concept: Three white mountain goats on top of a tall rock, kicking a hail of heavy stones down right across the way.
   kind: animal

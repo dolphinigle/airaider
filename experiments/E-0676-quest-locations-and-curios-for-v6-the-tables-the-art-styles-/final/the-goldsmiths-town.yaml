@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Coal yard, "Lockmaker's smithy"]
   after: The drake sits beside the post without its chain, wide awake, looking eagerly towards the next guards.
-- name: Overheated glass furnace
-  concept: A round clay furnace on short legs, white-hot and full of cracks, spitting melted glass right across the path.
+- name: Pounding hammer mill
+  concept: Three goldsmiths' hammers as big as barrels in a frame over the path, pounding down one after another right across the way.
   kind: thing
   skills:
-  - [Ranged, "shoots the air flap shut, and the fire goes out", Attack]
-  - [Magic, shuts the flap with a gust of icy wind that cools it all down, Attack]
+  - [Ranged, shoots the pin out of the drive wheel, Attack]
+  - [Magic, freezes the drive wheel with an icy spell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Red glass workshop, Coal yard]
-  after: The furnace is dark, its iron air flap shut, with cold drops of glass hanging from its cracks.
+  after: The three big hammers hang still, high up in their frame.
 - name: Golden rooster
   concept: A golden mechanical rooster on a post, its wings spread and its beak wide open to crow for the guards.
   kind: thing

@@ -21,7 +21,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r15",
+   "words": "A ruined street of an old city between two rows of tall white columns, roofed over from end to end with great sheets of purple silk, which are tied from column to column and sag down in broad waves, so that hardly any sky is seen. Long folds of silk hang down beside the columns, climbing roses grow up the stones, and behind them stand the fallen walls of palaces.",
+   "light": "daylight falling through the silk, a soft purple shade with bright gaps of sun"
   },
   {
    "name": "Court of marble dancers",
@@ -275,7 +278,14 @@
     "Silk tent room",
     "Silk-roofed street"
    ],
-   "after": "The rack is empty, and a broken seal lies in front of it."
+   "after": "The rack is empty, and a broken seal lies in front of it.",
+   "picture": "t16-w15",
+   "words": {
+    "title": "A rack with six old wine jars, as high as a grown person's chest.",
+    "before": "A sturdy, dark wooden rack with two shelves, three tall, slim, reddish clay wine jars with two handles on each, dusty and painted with bands of white leaves, every mouth closed with a thick round seal of red wax with a stamped flower.",
+    "after": "The same wooden rack, empty, with one broken red wax seal lying in front of it."
+   },
+   "height": null
   },
   {
    "name": "Lamp holder",
@@ -354,29 +364,30 @@
    "after": "Only a big, round white cocoon is left, two cross eyes looking out of it, and the silkworm sleeps on top."
   },
   {
-   "name": "Jar full of snakes",
-   "concept": "A wide clay jar, a dozen hissing purple snakes darting out of it right across the way and biting at everyone who passes.",
-   "kind": "animal",
+   "name": "Whirling marble dancers",
+   "concept": "Three marble dancers whirling on their toes right across the path, their outstretched stone arms knocking everybody over.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "pushes them gently back with a stick and puts the lid on",
+     "Artistry",
+     "plays slower and slower, until they stand still",
      "Work"
     ],
     [
-     "Nature",
-     "drives them back into the jar with a herb that they hate, and puts the lid on",
-     "Work"
+     "Magic",
+     "turns them back into still stone with a spell",
+     "Attack"
     ]
    ],
    "holds": [
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Giant reel cellar",
-    "Court of marble dancers"
+    "Fallen palace gate",
+    "Roofless dance hall",
+    "Giant reel cellar"
    ],
-   "after": "The jar is closed with a wooden lid, and a heavy stone lies on top."
+   "after": "The three marble dancers stand quite still, their hands folded on their chests."
   },
   {
    "name": "Cursed mirror",

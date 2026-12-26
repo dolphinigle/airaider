@@ -52,6 +52,9 @@ rooms:
   ground: Flat wet rock
   cover: outdoors
   holds: [fight, curio]
+  picture: t16-r2
+  words: "A wide, steaming waterfall drops over dark, mossy rock between giant ferns into a round pool as green as glass. Thick roots and hanging creepers frame it, big red and orange flowers grow in the wet cracks, and white steam drifts over the water."
+  light: "soft green daylight under the trees, bright where it strikes the falling water"
 - name: Cracked jungle fort
   concept: An old stone fort in the grip of vines as thick as towers, its walls cracked open like a nut.
   ground: Bare torn-up earth
@@ -138,15 +141,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Vine cutters' camp", Brown jungle river]
   after: The split tubes lie empty on the rack, over cold ashes.
-- name: Knotted vine monster
-  concept: A helpless vine monster that has tied all its long arms into one hopeless knot and tumbles about in it.
+- name: Weed killer pump
+  concept: A brass spray pump with a dead leaf painted on its tank, its yellow mist falling on a vine monster, which is already withering.
   kind: thing
   skills:
-  - [Tailoring, pulls the knot tight with three quick turns, Work]
-  - [Athletics, runs around it with its longest arm until nothing moves, Work]
+  - [Tailoring, "sews up the hole in its leather hose, and the mist shoots out thick and strong", Work]
+  - [Athletics, works the stiff handle as fast as it will go, Work]
   holds: [next fight easier]
   rooms: [Squeezed trees, Bent watchtower]
-  after: It is one tight, round ball of vines with two sulking eyes, and cannot move at all.
+  after: The pump only drips, and of the vine monster only a heap of dry brown leaves is left.
 - name: Monkeys with coconuts
   concept: A short bent palm with five monkeys in it, hurling a hail of coconuts right across the path.
   kind: animal
@@ -156,6 +159,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Jungle edge, Warm waterfall, Brown jungle river]
   after: The monkeys sit in the palm with empty hands, and the coconuts lie in a heap at its foot.
+  picture: t16-w2
+  words: {title: "A bent palm full of monkeys, twice as high as a grown person.", slant: "The heroes come along a road from the left. The palm stands BEHIND the road, its foot at the upper left of the prop, and its crown leans forward over the road. The coconuts fly from it slantwise right across the road, down to the lower right at the front, small at the back and bigger at the front. The right picture is the same palm in the same place, with the road free.", before: "A short, thick, bent palm with five cheeky brown monkeys in its crown, grinning and hurling coconuts with both hands. A hail of brown coconuts with white streaks of speed fills the way below, and some have burst on the ground, with splashes of milk.", after: "The same palm with the same five monkeys, who sit there with empty hands, clapping happily. All the coconuts lie in one heap at the foot of the palm."}
 - name: Listening flowers
   concept: A bush of pale flowers shaped like ears, all turned towards the squad, with one red flower like a trumpet blaring the alarm.
   kind: thing

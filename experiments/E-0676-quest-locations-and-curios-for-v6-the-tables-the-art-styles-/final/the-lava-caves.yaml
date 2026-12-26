@@ -137,15 +137,15 @@ curios:
   holds: [heals the squad]
   rooms: [Smoking cave mouth, Cave of small flames]
   after: The rock is bare and grey, and the wooden cups lie empty around it.
-- name: Sleeping bull demon
-  concept: A huge demon guard with a bull's head and heavy boots, snoring against a rock, his great axe fallen from his hand.
-  kind: person
+- name: Drill in the shields
+  concept: A big mining drill on wheels, its iron point already stuck right through the first of the demons' shields and axes stacked before it.
+  kind: thing
   skills:
-  - [Roguery, creeps up and ties his boots together, Walk]
-  - [Tailoring, sews his boots together with strong thread, Work]
+  - [Roguery, "ties its lever down and jumps aside, and it drills on by itself", Work]
+  - [Tailoring, "patches its leather steam hose, and it drills on by itself", Work]
   holds: [next fight easier]
-  rooms: ["Brutes' sleeping cave", Endless stair]
-  after: He snores on, and his two boots are fastened tightly together.
+  rooms: [Melted mine tunnel, "Brutes' sleeping cave"]
+  after: The drill stands still and smokes, and every shield and axe before it has a hole as big as a head.
 - name: Tipping lava kettle
   concept: A giant iron kettle in an iron frame, tipped far over, pouring a thick stream of glowing lava right across the way.
   kind: thing
@@ -156,14 +156,14 @@ curios:
   rooms: [Chain cave, Lava stream cave]
   after: The kettle hangs straight in its frame, its brake lever is down, and not a drop runs over.
 - name: Humming black obelisk
-  concept: A black obelisk twice as high as a person, covered with glowing red signs, humming loudly to call the demons.
+  concept: "A black obelisk twice as high as a person, covered with glowing red signs, two clawed demon arms already reaching out of the stone."
   kind: thing
   skills:
   - [Lore, "reads the signs backwards, and they go out one by one", Work]
   - [Artistry, hums the opposite note until it falls silent, Work]
   holds: ["danger: next fight harder"]
   rooms: [Deep stairwell, Cave of small flames, Lava stream cave]
-  after: The obelisk stands dark and silent, without one glowing sign.
+  after: "The obelisk stands dark and smooth, without one glowing sign and without any arms."
   classic: black obelisk
 - name: Burning wheel
   concept: A big burning wooden wheel swinging to and fro across the path on a long iron arm, sparks flying off it.

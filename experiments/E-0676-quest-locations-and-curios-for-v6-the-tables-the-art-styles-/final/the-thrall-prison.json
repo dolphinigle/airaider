@@ -414,18 +414,18 @@
    "classic": "tripwire with bells"
   },
   {
-   "name": "Guard boar",
-   "concept": "A huge black boar in a spiked collar, chained to an iron post and slashing its long tusks at everyone who walks by.",
-   "kind": "animal",
+   "name": "Wild sewing machine",
+   "concept": "A sewing machine as big as a horse, its needle as long as a sword stabbing down on everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "holds out a big cabbage until it takes it on its tusks",
-     "Work"
+     "Ranged",
+     "shoots through its driving belt",
+     "Attack"
     ],
     [
-     "Survival",
-     "knows what boars love best, and sticks a big cabbage on its tusks",
+     "Roguery",
+     "cuts its driving belt from behind",
      "Work"
     ]
    ],
@@ -436,7 +436,7 @@
     "Yard of iron posts",
     "Grey outer wall"
    ],
-   "after": "It lies at its post and happily chews the big green cabbage that is stuck on its tusks."
+   "after": "Its belt hangs down in two pieces, and the needle stands still."
   },
   {
    "name": "Corrupt guard",

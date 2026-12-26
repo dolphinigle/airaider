@@ -171,15 +171,15 @@ curios:
   holds: [next fight easier]
   rooms: [Street of iron towers, Stairs of a hundred devils]
   after: The skull is cracked and dark, and the swords around it are cold and black.
-- name: Pit devil in rolled-up sleeves
-  concept: A huge ugly red devil with goat's legs and rolled-up sleeves in the middle of the way, punching at everybody who passes.
-  kind: person
+- name: Wild revolving door
+  concept: "A revolving door of black iron, spinning like mad in the middle of the way and slamming its horned wings into everybody who passes."
+  kind: thing
   skills:
-  - [Melee, knocks him down with the first punch, Attack]
-  - [Intimidation, "rolls up both sleeves even more slowly, until his knees give way", Angry]
+  - [Athletics, grabs one of its wings and hangs on until it stops, Work]
+  - [Magic, freezes its axle with a spell, Attack]
   holds: ["danger: one injury"]
   rooms: ["Hell's gate", Stairs of a hundred devils, "Servants' lane"]
-  after: He sits on the ground, cross-eyed, and waves a small white handkerchief.
+  after: "The door stands still, one wide opening turned towards the path."
 - name: Gate of iron forks
   concept: A gate made of giant three-pointed iron forks, planted side by side right across the way.
   kind: thing

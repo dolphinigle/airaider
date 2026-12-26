@@ -139,15 +139,15 @@ curios:
   rooms: [Flower market, High garden balcony]
   after: Only stones, skins and bare stalks are left in the golden bowl.
   classic: fruit bowl of the gods
-- name: Angel in a cherry net
-  concept: An angel guard caught head over heels in a big bird net between two cherry trees, shaking his fist, his sword on the ground.
+- name: Vines on angels' armour
+  concept: A stand with the angel guards' golden armour and swords, thick green vines crawling over it and already cracking the first breastplate.
   kind: thing
   skills:
-  - [Tailoring, sews the net shut all around him, Work]
-  - [Survival, pulls the net tight with a good hunting knot, Work]
+  - [Alchemy, "pours strong plant food over the roots, and the vines squeeze everything to bits", Work]
+  - [Survival, "gives the thirsty vines a bucket of water, and they squeeze everything to bits", Work]
   holds: [next fight easier]
   rooms: ["Beekeeper's garden", Flower-hung gate]
-  after: The angel hangs in the net between the trees, tied up as tight as a sausage, with only his angry face showing.
+  after: The vines are in flower, and under them lies only a heap of golden splinters and bent swords.
 - name: Seed-spitting sunflower
   concept: A sunflower twice as high as a person in a big clay pot, spitting a hail of hard seeds right across the path.
   kind: thing

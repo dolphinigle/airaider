@@ -331,7 +331,7 @@
   },
   {
    "name": "Basin of blade poison",
-   "concept": "A black stone basin full of green poison, with notches around its edge for dipping blades.",
+   "concept": "A black basin of glowing green poison, a dripping dagger on its edge, and beside it a straw guard melting away around one small cut.",
    "kind": "thing",
    "skills": [
     [
@@ -352,7 +352,7 @@
     "Assassins' training hall",
     "Caged poison garden"
    ],
-   "after": "The basin is empty, with a dry green ring inside it.",
+   "after": "The basin is empty with a dry green ring inside it, and of the straw guard only a boot and a green puddle are left.",
    "classic": "poison for blades"
   },
   {
@@ -381,18 +381,18 @@
    "after": "The stopper sits tight, and the air around the bottle is clear."
   },
   {
-   "name": "Lady with alarm bells",
-   "concept": "A dark elf lady on a velvet couch, one finger on a silver thread that runs to a rack of alarm bells.",
+   "name": "Lady with shadow warriors",
+   "concept": "A dark elf lady making shadow figures with her hands before a lamp, two black shadow warriors with daggers already standing up beside her.",
    "kind": "person",
    "skills": [
     [
-     "Negotiation",
-     "whispers the newest gossip about her worst enemy to her",
-     "Talk"
+     "Spirit",
+     "lights a holy light so bright that no shadow is left",
+     "Attack"
     ],
     [
-     "Lore",
-     "knows an old scandal in her family and promises to keep it quiet",
+     "Negotiation",
+     "whispers the newest gossip to her, and she lets her hands sink",
      "Talk"
     ]
    ],
@@ -403,22 +403,22 @@
     "Needle bridge",
     "Hanging towers"
    ],
-   "after": "She leans forward with a wicked smile and a finger on her lips, and the silver thread hangs loose."
+   "after": "The two shadow warriors are gone, and she sits beside the lamp with her hands in her lap."
   },
   {
-   "name": "Spider on a cushion",
-   "concept": "A hairy black spider as big as a dog on a velvet cushion, lunging at whoever walks by with its front legs and dripping fangs.",
-   "kind": "animal",
+   "name": "Shadow without an owner",
+   "concept": "A black shadow without a body, standing upright on the path and strangling everybody who passes with its long thin hands.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "rolls a ball of wool to it until it wants to play",
-     "Work"
+     "Magic",
+     "makes a ball of light so bright that the shadow shrinks",
+     "Attack"
     ],
     [
-     "Magic",
-     "makes a ball of wool dance in front of it",
-     "Attack"
+     "Lore",
+     "reads an old verse against shadows until it shrinks",
+     "Work"
     ]
    ],
    "holds": [
@@ -428,7 +428,7 @@
     "Black city gate",
     "Hanging towers"
    ],
-   "after": "It sits on its cushion and happily winds up a ball of purple wool."
+   "after": "Only a small grey shadow is left, no bigger than a cat, sitting quietly on the ground."
   },
   {
    "name": "Iron web gate",

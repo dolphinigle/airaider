@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Explorers' camp", Sunken black bath]
   after: The candles have burnt down, and the flowers hang their heads.
-- name: Horror under a pillar
-  concept: A big horror, all eyes and feelers, squashed flat under a fallen black pillar, dizzy stars around its head, helpless.
-  kind: animal
+- name: Pillar over a horror
+  concept: A tall black pillar, leaning far over and held up only by one small stone, a horror all eyes and feelers asleep right under it.
+  kind: thing
   skills:
-  - [Mining, levers a second pillar down on top of the first, Work]
-  - [Alchemy, drips a sleeping potion on its feelers and rolls a second pillar onto it, Work]
+  - [Mining, knocks the small stone out with a pickaxe, Work]
+  - [Alchemy, eats the small stone away with a drop of acid, Work]
   holds: [next fight easier]
   rooms: ["Explorers' camp", Hall of leaning pillars]
-  after: It lies still under two black pillars, all its eyes shut and its feelers limp.
+  after: The black pillar lies flat on the ground, and only a few limp feelers stick out from under it.
 - name: Giant cave crickets
   concept: A fallen stone head, and a swarm of blind white crickets as big as cats, leaping from it right across the path and kicking everybody.
   kind: thing

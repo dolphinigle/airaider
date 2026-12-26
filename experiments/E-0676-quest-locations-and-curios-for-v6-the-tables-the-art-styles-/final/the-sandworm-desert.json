@@ -355,29 +355,29 @@
    "after": "It lies on its back and sulks, its six legs tied together in one neat bundle."
   },
   {
-   "name": "Fire-spraying beetle",
-   "concept": "A round blue-black beetle as big as a barrel, its rear end raised, spraying a hot jet of fire right across the way.",
+   "name": "Leaping sandworms",
+   "concept": "Three sandworms as thick as tree trunks, bursting up out of the sand and leaping right across the path with open jaws.",
    "kind": "animal",
    "skills": [
     [
-     "Melee",
-     "claps a big clay jar over its rear end",
+     "Ranged",
+     "shoots a rattling arrow far away, and they follow the noise",
      "Attack"
     ],
     [
-     "Ranged",
-     "throws a big clay jar over its rear end from far away",
-     "Attack"
+     "Artistry",
+     "beats a drum far out in the sand, and they follow the sound",
+     "Work"
     ]
    ],
    "holds": [
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Rocks full of holes",
-    "Swallowed mud village"
+    "Worm-tracked dunes",
+    "Rocks full of holes"
    ],
-   "after": "A big clay jar sits tightly on its rear end, and the beetle looks round at it in surprise."
+   "after": "Only three heaps of sand are left, and nothing moves in them."
   },
   {
    "name": "Camel with bells",

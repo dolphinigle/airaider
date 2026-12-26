@@ -381,18 +381,18 @@
    "after": "The fiddle hangs silent on its stand with all its strings broken, and the empty boots lie around it."
   },
   {
-   "name": "Messenger pigeons",
-   "concept": "A little pigeon house on a post with six white pigeons, ready to fly off with red letters on their legs.",
-   "kind": "animal",
+   "name": "Guard under holy light",
+   "concept": "A priest hanging the last glowing cross on a guard, a golden dome of light already closing around him like a shield.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "takes the letters off their legs with calm hands",
+     "Spirit",
+     "says the prayer that lets holy light rest",
      "Work"
     ],
     [
-     "Roguery",
-     "distracts them with crumbs and steals the letters off their legs",
+     "Tailoring",
+     "snips the string, and all the crosses fall off",
      "Work"
     ]
    ],
@@ -403,7 +403,7 @@
     "Cross-shaped roof",
     "Dark brick front"
    ],
-   "after": "The pigeons sit in a row and coo, without any letters on their legs."
+   "after": "All the crosses lie dark on the ground, there is no dome of light, and the priest picks them up again."
   },
   {
    "name": "Huge guard dog",

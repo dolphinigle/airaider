@@ -335,17 +335,17 @@
   },
   {
    "name": "Battering ram",
-   "concept": "A battering ram on four wheels with an iron ram's head, two soldiers snoring under its little roof, their boots sticking out.",
+   "concept": "A battering ram on four wheels, its iron ram's head pulled far back, right before the soldiers' own wooden gate with a blue flag.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "saws through both axles, and the ram comes down over the soldiers",
+     "saws through the rope that holds it back, and it swings",
      "Work"
     ],
     [
      "Smithing",
-     "knocks the pins out, the wheels come off, and the ram comes down over the soldiers",
+     "knocks out the pin that holds it back, and it swings",
      "Work"
     ]
    ],
@@ -354,24 +354,25 @@
    ],
    "rooms": [
     "Siege camp",
+    "Square of stone balls",
     "Battered city gate"
    ],
-   "after": "The ram lies flat on the ground between its four loose wheels, and only the soldiers' wriggling boots stick out.",
+   "after": "The iron ram's head hangs still, and the soldiers' gate is a heap of boards with a blue flag on top.",
    "classic": "battering ram"
   },
   {
-   "name": "Catapulted beehive",
-   "concept": "A straw beehive lying cracked in broken roof tiles, shot there by a catapult, a thick swarm of furious bees pouring right across the path.",
+   "name": "Burning market awning",
+   "concept": "A striped market awning on four posts over the path, all in flames, burning rags and poles raining down on everyone who walks under it.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "lures the bees away with a flowering branch",
-     "Work"
+     "calls down a heavy shower of rain",
+     "Attack"
     ],
     [
      "Survival",
-     "drives the bees out with smoke",
+     "beats the flames out with wet blankets",
      "Work"
     ]
    ],
@@ -382,7 +383,7 @@
     "Square of stone balls",
     "Street of burning roofs"
    ],
-   "after": "The cracked beehive lies there quietly, without a single bee."
+   "after": "Black, wet rags hang quietly from the four posts, without a single flame."
   },
   {
    "name": "Huge wooden horse",

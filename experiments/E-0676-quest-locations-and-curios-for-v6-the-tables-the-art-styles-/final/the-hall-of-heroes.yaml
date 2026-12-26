@@ -28,6 +28,9 @@ rooms:
   ground: Polished golden boards
   cover: indoors
   holds: [fight, curio]
+  picture: t16-r3
+  words: "A corridor of pure shining gold that runs away into the distance without an end: golden walls, golden floor, golden ceiling. All along its walls, row above row above row, hang hundreds of red cloaks, each with a dented steel helmet above it on a golden hook, smaller and smaller until they are lost in the light. Nothing else is in the hall."
+  light: "warm golden light, as if from the walls themselves, fading far away into a bright haze"
 - name: Mead tub court
   concept: A round court around a silver tub of mead as big as a pond, with ladders leaning on its rim.
   ground: Honey-coloured stone
@@ -157,6 +160,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Gate of golden spears, Endless cloak hall]
   after: The stack stands straight, held by three long spears set against it.
+  picture: t16-w3
+  words: {title: "A leaning tower of golden shields, twice as high as a grown person.", slant: "The heroes come along a road from the left. The tower stands BEHIND the road, its foot at the upper left of the prop, and leans forward over the road. Its shields crash down slantwise right across the road, down to the lower right at the front, small at the back and bigger at the front. The right picture is the same tower in the same place, with the road free.", before: "A tall tower of heavy round golden shields, stacked flat one on the other, leaning dangerously. One shield after the other slides off its top: four are falling through the air with white streaks of speed, and three have hit the ground on their edges, with sparks and chips of stone flying.", after: "The same tower of golden shields, now straight and still, held by three long spears that are set against it like props."}
 - name: Gossiping squirrel
   concept: A dog-sized red squirrel on a golden tree stump, pointing at the squad and shrieking through its paws to call every dead hero.
   kind: animal

@@ -158,15 +158,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Last blue pool, Whale herd skeletons]
   after: The whale lies there flat and wrinkled like an empty sack.
-- name: Watchman in a bathtub
-  concept: A merman guard in a wooden bathtub full of water, a helmet on his head and one hand on the rope of an alarm bell.
+- name: Merman watering a guard
+  concept: "A merman with a watering can, sprinkling a guard dried up like a raisin, who already swells into a big warrior with a trident."
   kind: person
   skills:
-  - [Artistry, sings him sad old songs of the sea until he forgets the bell, Work]
-  - [Magic, lets a warm little rain fall into his tub until he forgets the bell, Attack]
+  - [Magic, "makes all the water in the can rise up as steam", Attack]
+  - [Intimidation, "roars so suddenly that he drops the can and all the water runs away", Angry]
   holds: ["danger: next fight harder"]
   rooms: [Yard of water tanks, Fleet on dry land]
-  after: He lies back in the tub with a happy sigh, his eyes closed, and the rope hangs loose.
+  after: "The can is empty, and the guard sits there small, brown and wrinkled like a raisin, his trident far too big for him."
 - name: Sunburnt sharkman
   concept: A huge sharkman burnt as red as a lobster, standing in the path and punching left and right at everyone who passes.
   kind: person

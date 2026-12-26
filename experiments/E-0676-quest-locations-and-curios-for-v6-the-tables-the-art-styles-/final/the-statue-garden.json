@@ -83,7 +83,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r12",
+   "words": "A long walk in an old garden, with a row of mossy stone dogs along it, sitting on stone blocks in order of size, from tiny lapdogs at one end up to a hound as high as a house at the other. Clipped dark hedges stand behind them, with ivy, old urns and tall cypress trees.",
+   "light": "soft daylight, cool green shade under the hedges"
   },
   {
    "name": "Gardener's yard",
@@ -331,19 +334,19 @@
    "after": "The white flowers are pressed flat in the shape of a sleeper."
   },
   {
-   "name": "Sleeping stone dogs",
-   "concept": "Four stone guard dogs asleep in a heap around an iron post, their open collars and chains hanging ready on it.",
-   "kind": "animal",
+   "name": "Angry marble lady",
+   "concept": "A living marble lady, beating a stone gargoyle over the head with her own broken-off arm, cracks running all over it.",
+   "kind": "person",
    "skills": [
     [
-     "Survival",
-     "creeps from dog to dog and closes the collars without a sound",
-     "Work"
+     "Negotiation",
+     "promises her a new arm if she smashes the other gargoyles too",
+     "Talk"
     ],
     [
-     "Animal Handling",
-     "scratches each one behind its stone ears and puts its collar on",
-     "Work"
+     "Leadership",
+     "gives her the command over all the good statues of the garden",
+     "Talk"
     ]
    ],
    "holds": [
@@ -353,21 +356,21 @@
     "Round garden door",
     "Stone face maze"
    ],
-   "after": "The four stone dogs sleep on, each with a thick iron collar on, all of them chained short to the post."
+   "after": "She stands on a heap of rubble with a proud smile, her broken-off arm over her shoulder like a club."
   },
   {
-   "name": "Bursting seed pods",
-   "concept": "A tall green bush with fat red seed pods, bursting with a bang and firing hard black seeds right across the way.",
-   "kind": "thing",
+   "name": "Hopping stone rabbits",
+   "concept": "Four stone rabbits as big as pigs, hopping to and fro right across the path, the ground cracking and stones flying at every jump.",
+   "kind": "animal",
    "skills": [
     [
-     "Nature",
-     "makes all the pods burst at once, while everybody hides behind a statue",
-     "Attack"
+     "Animal Handling",
+     "holds out a carrot until they all sit down",
+     "Work"
     ],
     [
-     "Ranged",
-     "shoots at the pods from far away until the last one has burst",
+     "Magic",
+     "turns them back into still stone with a spell",
      "Attack"
     ]
    ],
@@ -378,11 +381,11 @@
     "Gardener's yard",
     "Old lemon house"
    ],
-   "after": "All the pods on the bush hang open and empty."
+   "after": "The four stone rabbits sit quite still in a row, their paws on their bellies."
   },
   {
    "name": "White peacock",
-   "concept": "A white peacock on top of a stone vase, screaming loudly enough to wake every statue.",
+   "concept": "A white peacock screaming on top of a stone vase, two marble guards beside it already opening their eyes and gripping their swords.",
    "kind": "animal",
    "skills": [
     [
@@ -404,7 +407,7 @@
     "Stone audience",
     "Fountain court"
    ],
-   "after": "It sits on the vase without a sound, its beak shut and its head tilted."
+   "after": "It sits on the vase without a sound, its beak shut, and the two marble guards are plain statues."
   },
   {
    "name": "Marble discus thrower",
@@ -455,7 +458,14 @@
     "Stone dog walk",
     "Stone face maze"
    ],
-   "after": "The ivy hangs down in loose rags, and both wings of the gate stand open."
+   "after": "The ivy hangs down in loose rags, and both wings of the gate stand open.",
+   "picture": "t16-w12",
+   "words": {
+    "title": "An iron garden gate sewn shut by ivy, one and a half times as high as a grown person.",
+    "before": "A tall black iron gate with two wings and pointed bars between two grey stone posts with stone balls on top. Ivy stems as thick as an arm are wound through all its bars from post to post like stitches and hold both wings shut, covered in dark green leaves.",
+    "after": "The same gate between the same two posts, both its wings swung wide open, with an empty way between the posts. The ivy hangs down from the posts in loose, cut rags."
+   },
+   "height": null
   }
  ]
 }

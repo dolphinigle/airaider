@@ -166,15 +166,15 @@ curios:
   rooms: [Frosty hollow, Fallen giant fir]
   after: Its bark face smiles with closed eyes, and its mouth is shut.
   classic: talking tree
-- name: Snarling wolverine
-  concept: A shaggy brown wolverine on the path, leaping over its old bone at everybody who comes along, claws and teeth first.
-  kind: animal
+- name: Hopping log
+  concept: "A thick log with a glowing rune on it, hopping along the path on its end and thumping down on everybody's toes."
+  kind: thing
   skills:
-  - [Intimidation, snarls back twice as loudly, Angry]
-  - [Animal Handling, "shows it with slow, calm movements that nobody wants its bone", Work]
+  - [Roguery, slips up close and scratches the rune away, Work]
+  - [Crafting, planes the rune off with one long stroke, Work]
   holds: ["danger: one injury"]
   rooms: [Frosty hollow, Mossy boulder slope, Elk paddock]
-  after: It sits behind its bone, quiet and small, with its mouth shut.
+  after: "It lies still on its side, only a bare patch where the rune was."
 - name: Gate with rune wheels
   concept: A gate of thick logs between two posts, locked by three wooden wheels with runes around their edges.
   kind: thing

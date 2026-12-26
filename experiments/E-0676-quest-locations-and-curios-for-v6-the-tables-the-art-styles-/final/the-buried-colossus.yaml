@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Bronze knee, Bronze shoulder]
   after: The mirror hangs in its stand with its face to the ground, and the beam is gone.
-- name: Voice in a pipe
-  concept: A brass speaking tube on a post, a red lamp shining beside its funnel, and a suspicious voice calling out of it.
+- name: Mechanic winding up a guard
+  concept: "A grim mechanic in a leather apron turning a big key in the back of a brass guard, whose eyes already glow red."
   kind: person
   skills:
-  - [Artistry, "answers in the deep voice of a guard that all is well", Talk]
-  - [Negotiation, "talks about the heat for so long that the voice gets bored", Talk]
+  - [Roguery, "creeps up and pulls the key out of the guard's back", Walk]
+  - [Negotiation, "buys the key from him for more than he earns in a year", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Arm tunnel, Ear room]
-  after: The lid of the funnel is shut, and the red lamp is dark.
+  after: "The brass guard hangs forward with dark eyes and an empty keyhole in its back, and the mechanic sits idly beside it."
 - name: Scrubbing machine
   concept: "A bronze machine as big as a cow, thrusting three fast spinning wire brushes right across the way at everyone who passes."
   kind: thing

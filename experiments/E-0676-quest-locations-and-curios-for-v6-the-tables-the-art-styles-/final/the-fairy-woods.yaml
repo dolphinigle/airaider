@@ -159,15 +159,15 @@ curios:
   rooms: [Bog of wrong signposts, Sunken lane]
   after: Only a thin thread of smoke rises from the tip of the dead branch.
   classic: bog light that leads astray
-- name: Fairy with a name book
-  concept: A stern fairy man at a high desk with a giant open guest book, one hand already pulling the rope of a silver alarm bell.
+- name: Fairy with acorn soldiers
+  concept: "A stern fairy man sprinkling silver dust on three giant acorns, which already have arms, legs and sharp little spears."
   kind: person
   skills:
-  - [Lore, "knows never to tell a fairy a real name, and gives him one from an old tale", Talk]
-  - [Roguery, "tells him the names of the squad's worst enemies", Talk]
+  - [Lore, "knows the old word that turns fairy magic back", Talk]
+  - [Roguery, "creeps up and swaps his silver dust for flour", Walk]
   holds: ["danger: next fight harder"]
   rooms: [Lantern arch, Fairy ring, Tavern under the roots]
-  after: He leans on the closed book with folded hands and a satisfied smile, and the silver bell hangs still.
+  after: "Three plain little acorns lie at his feet, and he shakes his empty bag upside down."
 - name: Boxing hare
   concept: A brown hare as tall as a person, standing on the path on its hind legs and punching whoever walks by with both front paws.
   kind: animal

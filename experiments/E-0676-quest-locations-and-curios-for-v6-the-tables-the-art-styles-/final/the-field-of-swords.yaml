@@ -182,11 +182,11 @@ curios:
   after: He sits with his back against the gravestone, smiling, and his sword lies on the ground beside him.
   classic: one who guards a grave
 - name: Kneeling stone knight
-  concept: A big living stone knight with glowing eyes, down on one knee, holding his long sword across the way like a barrier.
+  concept: "A big living stone knight kneeling between two tall stones, his long sword held across from one to the other like a barrier."
   kind: person
   skills:
   - [Leadership, "salutes him like a captain, and he salutes back with his sword", Talk]
   - [Artistry, "plays the old knights' march, and he raises his sword to it", Work]
   holds: ["danger: the quest ends"]
   rooms: [Gate of crossed swords, Road of stone knights, Iron glove crypt]
-  after: He kneels with his sword raised straight up in a salute, and the way is free.
+  after: "He kneels beside one of the tall stones with his sword raised straight up in a salute, and the way is free."

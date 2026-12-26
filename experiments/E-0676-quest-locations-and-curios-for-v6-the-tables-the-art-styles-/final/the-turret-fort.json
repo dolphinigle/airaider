@@ -353,18 +353,18 @@
    "classic": "box of bombs"
   },
   {
-   "name": "Wild rivet machine",
-   "concept": "An iron machine with a long snout for building towers, spitting red-hot rivets in all directions by itself.",
+   "name": "Stamping machine",
+   "concept": "An iron machine on two legs with blocks of iron for feet, stamping the path flat, and everybody who walks on it.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "knocks the bolt out of its neck, and the snout drops",
+     "knocks the bolts out of its knees",
      "Work"
     ],
     [
      "Melee",
-     "beats its snout down with a great hammer",
+     "breaks both its knees with a great hammer",
      "Attack"
     ]
    ],
@@ -375,7 +375,7 @@
     "Iron wall top",
     "Iron fort gate"
    ],
-   "after": "The snout hangs straight down, with one last cold rivet stuck in it."
+   "after": "The machine sits on the ground, its two iron feet stretched out before it."
   },
   {
    "name": "Armour with alarm bell",

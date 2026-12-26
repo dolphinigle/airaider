@@ -330,7 +330,7 @@
   },
   {
    "name": "Keg of strength potion",
-   "concept": "A small keg on a stand with a flexed arm painted on it, red steam curling from its tap, and an iron cup.",
+   "concept": "A small iron-bound keg on a stand, glowing red potion dripping from its tap, and beside it a thick iron bar tied into a knot.",
    "kind": "thing",
    "skills": [
     [
@@ -351,7 +351,7 @@
     "Ramp to the sand",
     "Grill stalls in arches"
    ],
-   "after": "The tap hangs open over the empty cup, and the red steam is gone.",
+   "after": "The keg is dark and empty with its tap hanging open, and the knotted iron bar still lies beside it.",
    "classic": "potion of strength"
   },
   {

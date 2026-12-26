@@ -331,7 +331,7 @@
   },
   {
    "name": "Vampire hunter's trunk",
-   "concept": "A vampire hunter's open trunk, neatly packed with wooden stakes, silver crosses, garlic and shining bottles of holy water.",
+   "concept": "An open trunk packed with wooden stakes, garlic and shining silver crosses, a vampire shrinking back from it with his cape before his eyes.",
    "kind": "thing",
    "skills": [
     [
@@ -341,7 +341,7 @@
     ],
     [
      "Alchemy",
-     "tests the holy water, fills it up and shares everything out",
+     "wipes the crosses with silver polish until they blaze, and shares everything out",
      "Work"
     ]
    ],
@@ -352,21 +352,21 @@
     "Desert taproom",
     "Inn roof"
    ],
-   "after": "The trunk is empty except for one clove of garlic."
+   "after": "The trunk is empty except for one clove of garlic, and only the vampire's hat lies before it."
   },
   {
-   "name": "Poisoned welcome drinks",
-   "concept": "Six cups of red wine on a brass tray, foaming over with poison, thick green fumes rolling out of them right across the path.",
-   "kind": "thing",
+   "name": "Waiter with poisoned wine",
+   "concept": "A pale waiter with fangs, hurling cups of smoking green poisoned wine from his tray at everyone who goes by.",
+   "kind": "person",
    "skills": [
     [
      "Doctor",
-     "smells the poison and pours it all away",
+     "presses a cloth with sleeping drops to his nose",
      "Work"
     ],
     [
      "Alchemy",
-     "tests the wine with a drop, finds the poison and pours it away",
+     "drips a sleeping potion into a cup and hands it back to him",
      "Work"
     ]
    ],
@@ -377,22 +377,22 @@
     "Desert taproom",
     "Inn bedroom floor"
    ],
-   "after": "All six cups are turned upside down on the tray, and the green fumes are gone.",
+   "after": "The waiter sits there fast asleep, the empty tray on his knees.",
    "classic": "poisoned wine"
   },
   {
-   "name": "Innkeeper with a gong",
-   "concept": "A smiling innkeeper with red eyes and fangs, lifting a stick to call the vampires to dinner with a big gong.",
+   "name": "Innkeeper waking his guests",
+   "concept": "A smiling innkeeper with red eyes and fangs, knocking on three upright coffins, the first lid already opening and a pale clawed hand coming out.",
    "kind": "person",
    "skills": [
     [
      "Negotiation",
-     "books his best rooms and pays for a week",
+     "pays him well to let his guests sleep until next week",
      "Talk"
     ],
     [
      "Intimidation",
-     "roars at him to put the stick down",
+     "growls at him to let sleeping vampires lie",
      "Angry"
     ]
    ],
@@ -403,7 +403,7 @@
     "Desert inn gate",
     "Desert taproom"
    ],
-   "after": "He bows low beside the silent gong, and the stick lies on the ground."
+   "after": "All three coffins are shut, and he stands bowing before them with a finger on his lips."
   },
   {
    "name": "Spiked bed",

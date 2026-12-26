@@ -381,18 +381,18 @@
    "after": "The barrel of green water stands there with not one mosquito over it."
   },
   {
-   "name": "Pet crocodile",
-   "concept": "A fat crocodile with a silver collar on a purple velvet cushion, lunging and snapping its long jaws at everyone who passes.",
-   "kind": "animal",
+   "name": "Thrall with giant fan",
+   "concept": "A dreamy thrall in a silver collar, waving a feather fan so big that its heavy pole hits everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Survival",
-     "throws a rope around its jaws and ties them shut, as hunters do",
-     "Work"
+     "Leadership",
+     "tells him in a firm voice that it is cool enough now",
+     "Talk"
     ],
     [
-     "Athletics",
-     "claps its jaws together with both arms and ties them shut",
+     "Nature",
+     "calls up a cool breeze, so that nobody needs a fan",
      "Work"
     ]
    ],
@@ -403,7 +403,7 @@
     "Floating garden",
     "Barge bow"
    ],
-   "after": "It lies on its cushion with its jaws tied shut with a big bow of rope, and looks insulted."
+   "after": "He sits there with the fan across his knees and enjoys the cool air."
   },
   {
    "name": "Purple signal lamp",

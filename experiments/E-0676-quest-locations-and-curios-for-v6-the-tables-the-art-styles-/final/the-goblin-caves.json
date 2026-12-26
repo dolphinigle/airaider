@@ -405,18 +405,18 @@
    "after": "He sits on one of the lids and slurps soup out of the other."
   },
   {
-   "name": "Giant badger",
-   "concept": "A badger as big as a bear in a spiked goblin collar, slashing its long claws right across the path, earth flying everywhere.",
-   "kind": "animal",
+   "name": "Goblin on chain ball",
+   "concept": "A tiny goblin clinging to the chain of a huge spiked iron ball, whirling round with it and knocking down everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "speaks softly to it and feeds it out of the hand",
-     "Work"
+     "Melee",
+     "strikes the ball down with a heavy shield",
+     "Attack"
     ],
     [
-     "Nature",
-     "digs up a heap of fat worms for it",
+     "Athletics",
+     "jumps aside again and again until he is too dizzy",
      "Work"
     ]
    ],
@@ -427,7 +427,7 @@
     "Smoke hole cave",
     "Grinning cave mouth"
    ],
-   "after": "It lies on its side with a full round belly, snoring."
+   "after": "He lies flat on his back beside the ball, so dizzy that he cannot get up."
   },
   {
    "name": "Door with many knobs",

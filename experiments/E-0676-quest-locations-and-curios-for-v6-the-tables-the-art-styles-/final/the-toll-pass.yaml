@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Ledge camp, Windy lookout]
   after: The pot is scraped clean, the basket is empty, and the fire is out.
-- name: Chained giant eagle
-  concept: A giant golden eagle chained to the robbers' post, a robber's torn hat in its beak, beating its wings to get free.
+- name: Chained mountain ram
+  concept: A huge mountain ram with curled horns, chained to the robbers' toll post, a kicking robber hanging on one horn by his trousers.
   kind: animal
   skills:
-  - [Ranged, shoots through the chain, Attack]
-  - [Smithing, files the ring on its leg open, Work]
+  - [Ranged, "shoots through the chain, and it charges on at the other robbers", Attack]
+  - [Smithing, "files its chain open, and it charges on at the other robbers", Work]
   holds: [next fight easier]
   rooms: [Windy lookout, Rolling-stone ledge, Cliff path]
-  after: The eagle sits free on top of the post, its wings spread wide, the torn hat and the broken chain below it.
+  after: The ram stands free with lowered horns beside the broken toll post, and only a torn pair of trousers hangs on its horn.
 - name: Rolling boulders
   concept: Round boulders thundering down a short wooden ramp right across the path, one after the other, from a heap at its top.
   kind: thing

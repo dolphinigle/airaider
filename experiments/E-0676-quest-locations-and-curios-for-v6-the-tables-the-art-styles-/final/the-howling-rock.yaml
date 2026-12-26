@@ -137,14 +137,14 @@ curios:
   rooms: ["Inside a pilgrims' den", "Great hunters' graves", Moonlit cleft]
   after: The bed is rumpled, and the five wolves sleep around it, one of them on its back with its paws in the air.
 - name: Branch of shield charms
-  concept: A forked branch in a heap of stones, hung with little bone shields on red neck cords, all glowing with a warm golden light.
+  concept: A forked branch hung with little bone shields, a dome of golden light around it, on which three enemy arrows have just broken.
   kind: thing
   skills:
-  - [Lore, picks out the charms that help against bone witches, Work]
+  - [Lore, picks out the strongest charms and hangs one around every neck, Work]
   - [Spirit, blesses the charms and hangs one around every neck, Work]
   holds: [next fight easier]
   rooms: [Shelf of offerings, "Bone witches' hut"]
-  after: The forked branch stands there bare.
+  after: The forked branch stands there bare without any light, the three broken arrows at its foot.
 - name: Cursed pole
   concept: A crooked black pole with seven raven skulls tied to it, thick purple smoke pouring out of every beak right across the way.
   kind: thing

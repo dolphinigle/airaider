@@ -378,18 +378,18 @@
    "after": "It stands straight and still, with thick wedges between its five floors."
   },
   {
-   "name": "Sorcerer with a compass",
-   "concept": "A court sorcerer kneeling at a big bronze compass, its needle pointing straight at the squad, shouting for the guards and pointing too.",
+   "name": "Sorcerer with bellows",
+   "concept": "A court sorcerer pumping glowing green magic into a palace guard with big bellows, the guard already swollen to twice his size.",
    "kind": "person",
    "skills": [
     [
-     "Mining",
-     "creeps up and slips a lump of magnetic ore under the compass",
-     "Walk"
+     "Ranged",
+     "shoots a hole through the bellows",
+     "Attack"
     ],
     [
      "Magic",
-     "makes the needle dizzy with a spell",
+     "tears the bellows open with a spell",
      "Attack"
     ]
    ],
@@ -401,7 +401,7 @@
     "Stone turtle road",
     "Grass cutters' camp"
    ],
-   "after": "The needle spins round and round, and he scratches his head."
+   "after": "The bellows lie flat with a hole in them, and a small guard sits in armour that is much too big for him."
   },
   {
    "name": "Duelist at her tea",
@@ -432,7 +432,7 @@
   },
   {
    "name": "Turtle across the road",
-   "concept": "A huge living stone turtle with a stone tablet on its back, asleep right across the way.",
+   "concept": "A living stone turtle as big as a hut, with a stone tablet on its back, asleep right across the way.",
    "kind": "animal",
    "skills": [
     [

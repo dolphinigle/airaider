@@ -148,15 +148,15 @@ curios:
   holds: [next fight easier]
   rooms: [Wall of iron ears, Betting tavern]
   after: She stands there proudly in his tall black hat, and he sits at her feet, tied up with her apron strings.
-- name: Trough of hot coals
-  concept: A long iron trough of glowing coals, high flames and red-hot sparks shooting out of it right across the path.
+- name: Bed of hot coals
+  concept: A knee-high bed of red-hot coals lying right across the whole path, flames dancing all over it.
   kind: thing
   skills:
   - [Mining, smothers the coals with wet earth and lays a plank across, Work]
   - [Athletics, "carries water until the coals are out, and lays a plank across", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Firewood yard, Empty market hall]
-  after: The trough is full of grey, cold coals, with a wet plank lying across it.
+  after: The bed is full of grey, cold coals, with a wet plank lying across it.
 - name: Accusing lady
   concept: A fine lady in black lace, pointing at the squad with her mouth wide open to scream, a black cat behind her skirt.
   kind: person

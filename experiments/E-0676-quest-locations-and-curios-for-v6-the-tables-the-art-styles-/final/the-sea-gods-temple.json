@@ -329,7 +329,7 @@
   },
   {
    "name": "Crate of storm jars",
-   "concept": "An open wooden crate with six glass jars packed in straw, a tiny black storm flashing in each of them.",
+   "concept": "An open crate of glass jars with tiny black storms, one jar already broken, its whirlwind tossing an enemy sailor upside down through the air.",
    "kind": "thing",
    "skills": [
     [
@@ -339,7 +339,7 @@
     ],
     [
      "Magic",
-     "wakes the storms up and floats a jar to everyone",
+     "floats a jar to everyone with a spell",
      "Attack"
     ]
    ],
@@ -350,7 +350,7 @@
     "Shell horn gallery",
     "Silver scale corridor"
    ],
-   "after": "The crate is empty, with six round hollows in the straw."
+   "after": "The crate is empty except for its straw, and the enemy sailor sits dizzily beside the broken glass."
   },
   {
    "name": "Wave on dry land",

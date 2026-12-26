@@ -156,24 +156,24 @@ curios:
   rooms: [Sledge shed, Windy flag platform]
   after: The three sit there covered in snow up to their noses, holding up a white handkerchief.
 - name: String of cowbells
-  concept: A red trip wire between two snowy posts, hung with big cowbells that are already swinging and ringing wildly in the wind.
+  concept: "A red trip wire between two posts, hung with wildly ringing cowbells, two goblins with clubs already climbing out of the snow heap behind it."
   kind: thing
   skills:
   - [Roguery, fills the bells with snow without one single ring, Work]
   - [Nature, makes it snow until all the bells are full, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Forest of ladders, Icicle ledge, Carved log wall]
-  after: Every bell on the red wire is stuffed full of snow and hangs still.
+  after: "Every bell on the red wire is stuffed full of snow and hangs still, and the snow heap behind it is smooth."
   classic: tripwire with bells
-- name: Snow leopard
-  concept: A white snow leopard with grey spots, a torn goblin hat in its teeth, striking out with its claws right across the path.
-  kind: animal
+- name: Goblins' boot wheel
+  concept: "A goblin turning the crank of a wooden wheel, its six old boots kicking everybody who passes in the backside."
+  kind: thing
   skills:
-  - [Animal Handling, "pushes a frozen fish over to it, slowly, without looking into its eyes", Work]
-  - [Cooking, "thaws a frozen fish over a torch until it smells good, and throws it over", Work]
+  - [Crafting, pulls the pin out of the crank, Work]
+  - [Ranged, shoots the crank off, Attack]
   holds: ["danger: one injury"]
   rooms: [Goat cave, Windy flag platform]
-  after: It lies there with its long, thick tail around it and a big fish between its front paws.
+  after: "The wheel stands still, and the goblin holds the broken crank in his hand."
 - name: Broken bathtub lift
   concept: A huge bathtub used as a lift, crashed down on its side between the two posts of its frame and closing the whole way.
   kind: thing

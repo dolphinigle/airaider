@@ -330,18 +330,18 @@
    "after": "She sits on the bench with her hands in her lap, tired and pleased with her work, the bandages used up."
   },
   {
-   "name": "Eagle on a rope",
-   "concept": "A giant eagle tied to a post by one leg, tearing a wooden warrior's mask of the tribe to pieces in a rage.",
-   "kind": "animal",
+   "name": "Lightning bird totem",
+   "concept": "A wooden totem of a bird with spread wings, blue lightning streaming from its beak into the points of the tribe's four spears.",
+   "kind": "thing",
    "skills": [
     [
      "Ranged",
-     "shoots through the rope, and it will join the next battle",
+     "shoots its beak off",
      "Attack"
     ],
     [
      "Melee",
-     "cuts the rope with one blow, and it will join the next battle",
+     "chops its beak off with one blow",
      "Attack"
     ]
    ],
@@ -353,7 +353,7 @@
     "Cliff of ladders",
     "Canyon corn field"
    ],
-   "after": "It sits free on top of the post with its wings spread wide, the cut rope below it and half a mask in its claws."
+   "after": "The bird has lost its beak, no lightning is left, and the four spears are burnt black."
   },
   {
    "name": "Stinking well",
@@ -408,19 +408,19 @@
    "classic": "tripwire with bells"
   },
   {
-   "name": "Giant tarantula",
-   "concept": "A hairy black and orange spider as big as a pony on the path, stabbing with its two front legs at whoever comes along.",
-   "kind": "animal",
+   "name": "Woman with humming board",
+   "concept": "A smiling orc woman, whirling a wooden board on a long cord until it hums, and hitting everybody who passes with it.",
+   "kind": "person",
    "skills": [
     [
      "Artistry",
-     "plays a dance faster and faster, until it has danced itself tired",
+     "hums the same song with her until she needs no board",
      "Work"
     ],
     [
-     "Intimidation",
-     "stamps and roars until it ducks down in fright",
-     "Angry"
+     "Leadership",
+     "thanks her for the music and gives her the evening off",
+     "Talk"
     ]
    ],
    "holds": [
@@ -430,7 +430,7 @@
     "Clay corn towers",
     "Potters' ledge"
    ],
-   "after": "It lies flat on its belly, all its eight legs stretched out, and does not get up again."
+   "after": "She sits on the ground and hums to herself, the board lying in her lap."
   },
   {
    "name": "Wall without a ladder",

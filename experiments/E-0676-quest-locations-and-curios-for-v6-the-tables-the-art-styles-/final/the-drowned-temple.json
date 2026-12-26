@@ -354,18 +354,18 @@
    "after": "The idol's eyes are black and empty, and all six spears are dull and cracked."
   },
   {
-   "name": "Storm in a bowl",
-   "concept": "A marble bowl on a pillar behind the path, a tiny black storm in it hurling hailstones as big as fists at everyone who passes.",
+   "name": "Stabbing tridents",
+   "concept": "Five bronze tridents shooting up out of the ground by turns, right across the path, and stabbing at everybody who walks there.",
    "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "talks the little storm to sleep",
-     "Attack"
+     "Smithing",
+     "hammers an iron band tightly around all five",
+     "Work"
     ],
     [
-     "Alchemy",
-     "pours oil on the waves, as sailors do",
+     "Athletics",
+     "grabs one after another and squeezes an iron band over all five",
      "Work"
     ]
    ],
@@ -376,7 +376,7 @@
     "Fish mosaic passage",
     "Waterfall stairwell"
    ],
-   "after": "The water in the bowl is as smooth and clear as a mirror."
+   "after": "The five tridents stand still in one bundle, an iron band tight around them."
   },
   {
    "name": "Priest calling a water spirit",

@@ -354,18 +354,18 @@
    "after": "It sits there with a round, full belly and licks its nose, and not one termite is left."
   },
   {
-   "name": "Wildly swinging bell",
-   "concept": "A huge bronze bell in a high, half-chewed wooden frame, swinging wildly right across the way and knocking everyone over.",
+   "name": "Crumbling clay tower",
+   "concept": "A tall tower of red termite clay, chewed hollow and full of cracks, heavy lumps breaking off its top and crashing down on everybody below.",
    "kind": "thing",
    "skills": [
     [
-     "Magic",
-     "stops the bell in the air with a spell and lets it float to the ground",
-     "Attack"
+     "Smithing",
+     "hammers a wide iron band around its top",
+     "Work"
     ],
     [
-     "Athletics",
-     "catches its rope and lets it down slowly",
+     "Crafting",
+     "screws a wide iron band tight around its top",
      "Work"
     ]
    ],
@@ -376,21 +376,21 @@
     "Clay-covered market",
     "Clay-tower gate"
    ],
-   "after": "The bronze bell stands still on the ground under its chewed wooden frame."
+   "after": "The clay tower stands firm, a wide iron band around its top, and nothing falls any more."
   },
   {
-   "name": "Drumming termite",
-   "concept": "A pale termite as big as a pig, banging its huge head on a hollow beam to raise the alarm.",
+   "name": "Termite at a clay mound",
+   "concept": "A pale termite as big as a pig biting a clay mound open, two soldier termites with giant jaws already pushing out through the hole.",
    "kind": "animal",
    "skills": [
     [
      "Tailoring",
-     "ties a fat pillow to its forehead",
+     "stuffs a fat pillow into the hole and sews a cloth over it",
      "Work"
     ],
     [
      "Roguery",
-     "sneaks up and slips a fat pillow in front of its head",
+     "sneaks up and stops the hole up with a fat pillow",
      "Walk"
     ]
    ],
@@ -401,22 +401,22 @@
     "Termites' mushroom cellar",
     "Chewed townhouse"
    ],
-   "after": "It bangs its head on a fat pillow, without making a sound."
+   "after": "A fat pillow stops up the hole in the clay mound, and the pale termite chews on its corner."
   },
   {
-   "name": "Giant earwig",
-   "concept": "A brown earwig as long as a boat, lying around a broken column, the big pincers at its tail snapping right across the way.",
+   "name": "Termites with a beam",
+   "concept": "Four termites as big as dogs, running along with a long beam on their backs and ramming everybody who passes.",
    "kind": "animal",
    "skills": [
     [
-     "Smithing",
-     "bends an iron ring around the pincers",
+     "Cooking",
+     "pours sweet syrup over the beam",
      "Work"
     ],
     [
-     "Roguery",
-     "creeps up from behind and slips an iron ring over the pincers",
-     "Walk"
+     "Nature",
+     "rubs the beam with sweet tree sap",
+     "Work"
     ]
    ],
    "holds": [
@@ -426,7 +426,7 @@
     "Eaten library",
     "Termite aqueduct"
    ],
-   "after": "An iron ring holds the pincers shut, and the earwig looks round at it in surprise."
+   "after": "They sit around the beam and quietly gnaw at it."
   },
   {
    "name": "Arch full of clay",

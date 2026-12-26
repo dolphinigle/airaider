@@ -406,18 +406,18 @@
    "after": "He sits on the ground, his sword across his knees, thinking hard, beside the straw dummy, and the two sailors have walked off."
   },
   {
-   "name": "Shark in a barrel",
-   "concept": "A grey shark lunging out of a big open water barrel, its jaws snapping across the path at whoever walks by.",
-   "kind": "animal",
+   "name": "Wild ship's wheel",
+   "concept": "A ship's steering wheel, spinning wildly on its stand, its long handles hitting everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "rubs its nose until it falls asleep, then ties its jaws",
+     "Nature",
+     "calms the waves that tug at the rudder, and ties the wheel fast",
      "Work"
     ],
     [
      "Athletics",
-     "holds its jaws shut and ties them with a rope",
+     "grabs its handles, holds on and ties it fast",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Swinging table deck",
     "Landing raft"
    ],
-   "after": "It rests its chin on the edge of the barrel with closed eyes and a rope around its jaws."
+   "after": "The wheel stands still, tied fast to its stand with a thick rope."
   },
   {
    "name": "Sailor with a mop",

@@ -329,18 +329,18 @@
    "after": "The stove is cold, with only an empty plate and a clean pan on it."
   },
   {
-   "name": "Golem without his horns",
-   "concept": "A stone golem guard with a bull's head, sitting dizzily before a cracked wall that he has charged, both his horns broken off.",
+   "name": "Red cloth and golem",
+   "concept": "A red bullfighter's cloth on a stone pillar, a bull-headed golem ramming its cracked head against it again and again.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "knocks him out with one more blow on the head",
-     "Attack"
+     "waves the cloth in front of the pillar and jumps aside at the last moment",
+     "Work"
     ],
     [
      "Ranged",
-     "knocks him out with a heavy stone from a sling",
+     "makes the cloth flutter with one shot after the other",
      "Attack"
     ]
    ],
@@ -351,7 +351,7 @@
     "Horned maze gate",
     "Wall of bull dancers"
    ],
-   "after": "He lies flat on his back before the cracked wall, and his eyes have gone dark."
+   "after": "The red cloth hangs quietly on the pillar, and at its foot lies a heap of rubble with two horns."
   },
   {
    "name": "Rolling spike drum",

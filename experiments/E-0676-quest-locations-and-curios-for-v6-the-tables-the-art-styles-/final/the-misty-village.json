@@ -91,7 +91,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r16",
+   "words": "A row of tidy little cottage gardens with white picket fences, cabbages in straight rows, bean poles, sunflowers and a scarecrow without a face. Behind them stand low cottages with thatched roofs, the nearest clear, the next pale, the last only grey shapes in the mist.",
+   "light": "pale, soft daylight through the mist, no hard shadows"
   },
   {
    "name": "Painted wagon camp",
@@ -250,7 +253,14 @@
     "Cottage gardens",
     "Street of clean steps"
    ],
-   "after": "The straw hive is dry, and the see-through bees sleep on."
+   "after": "The straw hive is dry, and the see-through bees sleep on.",
+   "picture": "t16-w16",
+   "words": {
+    "title": "A round straw beehive with glowing honey, as high as a grown person's hip.",
+    "before": "A big round beehive of woven golden straw on a low wooden stool. Thick, bright blue honey, glowing and glittering like liquid sapphires, runs out of its door and down its side in long drops and has made a glowing blue puddle on the stool. A few see-through, pale blue ghost bees sleep on top of the hive.",
+    "after": "The same straw beehive on the same stool, dry and clean, without any honey or glow. The see-through bees still sleep on top."
+   },
+   "height": null
   },
   {
    "name": "Rack of fresh bread",
@@ -381,7 +391,7 @@
   },
   {
    "name": "Gossiping ghost",
-   "concept": "A see-through old man leaning over a half door in its frame, calling out to all the neighbours that strangers are here.",
+   "concept": "A see-through old man shouting over a half door in its frame, two ghost neighbours with pitchforks already floating up behind him.",
    "kind": "person",
    "skills": [
     [
@@ -402,7 +412,7 @@
     "Street of clean steps",
     "Misty lane"
    ],
-   "after": "He leans on his half door with his chin in his hand, smiling to himself."
+   "after": "He leans on his half door with his chin in his hand, smiling to himself, and the two neighbours are gone."
   },
   {
    "name": "Ghost mower",

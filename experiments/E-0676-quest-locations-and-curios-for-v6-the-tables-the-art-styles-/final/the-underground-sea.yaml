@@ -147,15 +147,15 @@ curios:
   rooms: [Stairs to the dark sea, Stone shell gallery]
   after: He lies flat on his back and snores, covered all over with blue dust, and the mushroom has stopped glowing.
   classic: glowing mushroom
-- name: Basin of needle fish
-  concept: A big stone basin, a swarm of thin silver fish with noses like needles shooting out of it at everyone on the path.
+- name: Row of snapping clams
+  concept: Five giant clams lying across the path, their sharp shells snapping at the legs of everybody who goes by.
   kind: thing
   skills:
-  - [Athletics, heaves a flat stone slab onto the basin, Work]
-  - [Magic, lifts a flat stone slab onto the basin with a spell, Attack]
+  - [Athletics, jumps from one to the next and jams a piece of driftwood into each, Work]
+  - [Magic, makes a piece of driftwood fly into every shell, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Glowing fish bay, Net wall]
-  after: A flat stone slab lies on the basin like a lid, with a few pointed noses stuck in the gap.
+  after: All five shells stand wide open, a thick piece of driftwood jammed in each.
 - name: Merwoman calling a kraken
   concept: A merwoman with green hair on a rock, waving a glowing jar to call a kraken, its first huge tentacles already rising behind her.
   kind: person
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Lantern landing, Forest of sea pillars]
   after: She sits on her rock and shrugs, the dark jar in her lap and no tentacle to be seen.
-- name: Blind white lobster
-  concept: A white lobster as big as a cow, without any eyes, standing on the path and snapping its huge claws at everyone who passes.
-  kind: animal
+- name: Fisher with a net
+  concept: "A proud merman on a rock, throwing his net over everybody who passes and hauling them in like fat fish."
+  kind: person
   skills:
-  - [Melee, "catches its claws with a thick log, and they snap shut on it", Attack]
-  - [Survival, "holds a thick log out on a rope, for it snaps at whatever touches it", Work]
+  - [Negotiation, talks him into throwing it on the other side of the rock, Talk]
+  - [Survival, shows him where the real fish are, Talk]
   holds: ["danger: one injury"]
   rooms: [Black sand shore, Stone shell gallery]
-  after: Both its claws are closed around a thick log, and it will not let go.
+  after: He holds up a net full of shining fish and laughs.
 - name: Ferryman who wants a shell
   concept: A broad merman ferryman on his flat boat, which lies across the whole way, holding out one hand, his shell necklace with a gap.
   kind: person

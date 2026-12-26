@@ -48,6 +48,9 @@ rooms:
   ground: A smooth stone quay
   cover: indoors
   holds: [fight, curio]
+  picture: t16-r14
+  words: "A wide cave by the sea, its rough dark walls hung with hundreds of painted wooden fish masks, red, blue, green and white, with big round eyes and open mouths. A channel of dark water runs along below them, small oil lamps burn on ledges between the masks, and the mouth of the cave opens far away onto the sea."
+  light: "dim lamp light, warm on the painted masks, and a cold blue shine from the cave's mouth"
 - name: Drowned statues
   concept: A row of tall robed statues standing in the sea up to their waists, their faces washed away.
   ground: An old stone pier
@@ -129,6 +132,8 @@ curios:
   holds: [valuable item]
   rooms: [Cave of fish masks, Seaweed cave]
   after: The stone fish head is bare, and the crown is gone.
+  picture: t16-w14
+  words: {title: "A small stone statue of a fish god, as high as a grown person's chest.", before: "A squat god of dark green stone with a man's body in a stone robe and the head of a fish with big round eyes, sitting cross-legged on a low round stone block. On its head sits a splendid, shining silver crown full of big white pearls, stuck on with grey sea shells all around its rim.", after: "The same stone god on the same block, its fish head bare, with only a few broken bits of shell on it."}
 - name: Fish on sticks
   concept: A small driftwood fire with six fat fish roasting on sticks around it.
   kind: thing

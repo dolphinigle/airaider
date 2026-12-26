@@ -331,18 +331,18 @@
    "after": "Only the empty pot and one tiny splint are left on the table."
   },
   {
-   "name": "Eagle in a cage",
-   "concept": "A proud golden eagle as big as a horse, locked in a cage, bowing to the squad, a torn straw wolfkin warrior under its claws.",
+   "name": "Eagle under a hood",
+   "concept": "A golden eagle as big as a horse, tied to a perch, a leather hood over its eyes, a bent wolfkin axe in its claws.",
    "kind": "animal",
    "skills": [
     [
-     "Nature",
-     "whispers to it like the wind over the peaks, and opens the cage",
+     "Animal Handling",
+     "speaks to it softly, unties it and takes the hood off",
      "Work"
     ],
     [
      "Alchemy",
-     "melts the lock with a few drops of acid",
+     "loosens the glued straps with a few drops of acid and takes the hood off",
      "Work"
     ]
    ],
@@ -353,7 +353,7 @@
     "Wall of hawk nests",
     "Crane ledge"
    ],
-   "after": "The cage stands open, and the eagle sits free on its roof, eager to fight, with the torn straw warrior in its claws."
+   "after": "The eagle sits free on its perch with blazing eyes and spread wings, the hood torn to pieces below it."
   },
   {
    "name": "Three wild hawks",
@@ -406,19 +406,19 @@
    "after": "He sits on the barrel and stares at the carrot in his hand."
   },
   {
-   "name": "Waking hawk bones",
-   "concept": "The standing skeleton of a giant hawk, cold blue light in its eyes, striking down with its huge beak at everybody who goes by.",
-   "kind": "thing",
+   "name": "Man with wooden wings",
+   "concept": "A wolfkin man, flapping his big homemade wooden wings on the path and hitting everybody who passes with them.",
+   "kind": "person",
    "skills": [
     [
-     "Spirit",
-     "sends it back to its rest with a holy light",
-     "Attack"
+     "Negotiation",
+     "talks him into waiting for a better wind",
+     "Talk"
     ],
     [
-     "Melee",
-     "strikes its skull so hard that the light goes out",
-     "Attack"
+     "Nature",
+     "shows him with a blade of grass that there is no wind today",
+     "Talk"
     ]
    ],
    "holds": [
@@ -428,7 +428,7 @@
     "Ladder crack",
     "Streamer arch"
    ],
-   "after": "The skeleton stands still with its head hanging, and its eyes are dark."
+   "after": "He sits on the ground with folded wings and waits for a better wind."
   },
   {
    "name": "Giant nest",

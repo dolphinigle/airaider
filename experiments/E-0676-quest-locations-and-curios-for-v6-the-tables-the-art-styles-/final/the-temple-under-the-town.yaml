@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Cellar with a hole, Joined cellars]
   after: The huge bowl is empty, with a stack of used plates beside it.
-- name: Locked-in guards
-  concept: Three cult guards who have locked themselves in a narrow barred cage, stretching their arms in vain for the key on the ground outside.
-  kind: person
+- name: White sewer crocodile
+  concept: A huge white sewer crocodile on a chain, a cultist's red robe and one sandal hanging out of its teeth.
+  kind: animal
   skills:
-  - [Smithing, "breaks the key off in the lock, so that nobody gets out", Work]
-  - [Lore, "reads them the rules of the cult, by which nobody may leave a post, and takes the key", Talk]
+  - [Smithing, "cuts through the chain with pincers, and it crawls off after the other cultists", Work]
+  - [Lore, "knows its name from the town's old tales, calls it, and it tears itself loose", Talk]
   holds: [next fight easier]
   rooms: [Sewer canal, Joined cellars]
-  after: The three guards sit in the locked cage with long faces, and the key is gone.
+  after: The white crocodile lies there free with its mouth wide open, the chain broken, the red robe in rags before it.
 - name: Idol with six knives
   concept: A red stone idol as tall as a person, whirling a long curved knife in each of its six arms, right across the way.
   kind: thing

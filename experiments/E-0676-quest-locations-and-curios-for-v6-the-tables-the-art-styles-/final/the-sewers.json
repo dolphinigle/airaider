@@ -22,7 +22,10 @@
     "fight",
     "curio"
    ],
-   "classic": "sewer tunnel"
+   "classic": "sewer tunnel",
+   "picture": "t16-r5",
+   "words": "A long, straight sewer tunnel with a high round vault of old bricks, running away into the dark. Green water flows down its middle, behind the walkway, with small brick bridges over it, a row of small gas lamps with blue flames hangs along the far wall, and thick rusty pipes and round drain holes break the bricks.",
+   "light": "dim, cool blue light from the row of lamps, shining on the wet bricks and the water"
   },
   {
    "name": "Meeting of four tunnels",
@@ -427,7 +430,14 @@
     "Blue lamp tunnel"
    ],
    "after": "Only two frightened yellow eyes look out of the white foam in the tub.",
-   "classic": "crocodile or thing in the water barrel"
+   "classic": "crocodile or thing in the water barrel",
+   "picture": "t16-w5",
+   "words": {
+    "title": "A white crocodile in a washtub, a little higher than a grown person.",
+    "before": "A big round wooden washtub full of white soap foam. A huge white crocodile bursts out of it up to its belly, leaning far out to the left, its long jaws wide open and full of sharp teeth, ready to snap, foam and soap bubbles flying everywhere.",
+    "after": "The same washtub with the same white foam, quiet. Only the top of a white crocodile's head with two big, frightened yellow eyes looks out of the foam."
+   },
+   "height": null
   },
   {
    "name": "Wall of old fat",

@@ -384,18 +384,18 @@
    "after": "The boots hang upside down on the rack, without a single scorpion."
   },
   {
-   "name": "Alarm flag guard",
-   "concept": "A sweating elf woman in a blue coat, sitting at the foot of a short flagpole, ready to pull up a red flag.",
+   "name": "Woman sharpening sabres",
+   "concept": "A sweating elf woman in a blue coat at a spinning grindstone, sparks flying, handing a glittering sharp sabre to a grinning soldier.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "gives her the rest of the day off",
+     "gives them both the rest of the day off",
      "Talk"
     ],
     [
      "Doctor",
-     "puts a wet cloth on her neck and tells her to close her eyes",
+     "puts a wet cloth on her neck and orders both of them into the shade",
      "Work"
     ]
    ],
@@ -406,21 +406,21 @@
     "Mud-brick fort gate",
     "Cannon ramp yard"
    ],
-   "after": "She leans on the flagpole with her eyes closed and a smile, the red flag folded up as her pillow."
+   "after": "The grindstone stands still, she sleeps against it with a smile, and the soldier snores beside her on a heap of blunt sabres."
   },
   {
-   "name": "Biting water donkey",
-   "concept": "A grey donkey with two empty water kegs on its back, standing on the path and biting at whoever comes with big yellow teeth.",
-   "kind": "animal",
+   "name": "Swinging well pole",
+   "concept": "A long well pole on a forked post, swinging round in the wind, the heavy stone at its end hitting everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "cuts it a juicy piece of cactus and takes the heavy kegs off",
+     "Athletics",
+     "catches the pole and ties it to a peg",
      "Work"
     ],
     [
-     "Animal Handling",
-     "speaks kindly to it and takes the heavy kegs off",
+     "Survival",
+     "throws a rope over the pole and ties it to a peg",
      "Work"
     ]
    ],
@@ -432,7 +432,7 @@
     "Dead palm yard",
     "Collapsed fort corner"
    ],
-   "after": "It stands there calmly with its ears up, the two kegs on the ground beside it."
+   "after": "The pole is tied to a peg in the ground, and its stone hangs still."
   },
   {
    "name": "Camels across the way",

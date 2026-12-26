@@ -22,6 +22,9 @@ rooms:
   ground: Packed brown earth
   cover: outdoors
   holds: [fight, curio]
+  picture: t16-r10
+  words: "A wide yard with a high wall of brown clay, and in its middle a wooden scale as high as a house, with two great platforms on thick chains, big enough for a horse and cart. Stacks of iron weights, bales and wagon wheels stand along the wall, and striped awnings and flat roofs of a market town look over it."
+  light: "warm, dusty daylight, long soft shadows from the scale"
 - name: Barred arcade
   concept: A long row of stone arches, each one closed with iron bars to make a pen.
   ground: Straw on flagstones
@@ -167,6 +170,8 @@ curios:
   rooms: [Weighing yard, Scrubbing yard]
   after: He sits on his step beside the silent gong, dizzy and smiling, fanning himself with his list, and the hammer lies on the ground.
   classic: auctioneer
+  picture: t16-w10
+  words: {title: "An auctioneer with a gong, a little higher than a grown person.", before: "A thin man of about fifty in a red tailcoat and a curled wig, standing on a small wooden step. He points to the left with one hand and shouts, and with the other he swings a wooden hammer far back, about to strike a big round brass gong that hangs in its own wooden frame beside him.", after: "The same man, sitting on the same step beside the silent gong, dizzy with joy, with a dreamy smile and red cheeks, fanning himself with a paper list. The hammer lies on the ground."}
 - name: Tiger for sale
   concept: A tiger with a price tag on its ear and a thin chain around its neck, slashing its claws across the path at everyone.
   kind: animal

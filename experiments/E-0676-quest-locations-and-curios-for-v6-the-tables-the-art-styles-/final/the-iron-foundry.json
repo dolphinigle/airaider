@@ -355,18 +355,18 @@
    "classic": "field forge with an anvil"
   },
   {
-   "name": "Cracking stone mould",
-   "concept": "A closed stone mould in iron bands, cracked open, a jet of white-hot iron shooting out of the crack right across the way.",
+   "name": "Swinging ladle of iron",
+   "concept": "A big iron ladle in a high frame, swinging to and fro across the path, white-hot iron slopping over its edge at every swing.",
    "kind": "thing",
    "skills": [
     [
      "Magic",
-     "freezes the iron inside with a cold spell",
+     "stops it with a spell and cools the iron",
      "Attack"
     ],
     [
      "Crafting",
-     "opens the tap at the bottom and lets the hot iron run out",
+     "hooks it to its frame and lets the iron cool",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Ledge of iron pots",
     "Steaming quench pool"
    ],
-   "after": "The mould stands dark and quiet, with a little steam and no light in its cracks."
+   "after": "The ladle hangs still in its frame, the iron in it grey and hard."
   },
   {
    "name": "Freshly cast golem",

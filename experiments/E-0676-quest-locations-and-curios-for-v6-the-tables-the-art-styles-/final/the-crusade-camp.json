@@ -407,29 +407,30 @@
    "classic": "war banner"
   },
   {
-   "name": "Crusaders' white lion",
-   "concept": "A white lion in a small crusader's cape, leaping down the path with open jaws and all its claws out.",
-   "kind": "animal",
+   "name": "Snapping camp bed",
+   "concept": "A soldiers' folding bed across the path, snapping shut like a giant clam on everybody who passes, a flattened helmet between its boards.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "rubs its belly until it rolls over and falls asleep",
+     "Smithing",
+     "puts the missing bolt into its hinge",
      "Work"
     ],
     [
-     "Magic",
-     "puts it to sleep with a spell",
-     "Attack"
+     "Tailoring",
+     "ties its frame open with strong straps",
+     "Work"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
+    "White tent street",
     "War horse shade",
     "Shield gate"
    ],
-   "after": "It lies curled up asleep, with the cape pulled over its nose."
+   "after": "The bed stands open and firm on its four legs, the flattened helmet beside it."
   },
   {
    "name": "Broken chapel wagon",

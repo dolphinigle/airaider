@@ -336,18 +336,18 @@
    "after": "Only the short stumps of the leaves are left."
   },
   {
-   "name": "King lizard in tar",
-   "concept": "A huge meat-eating dinosaur stuck in a lump of black tar up to its belly, roaring and waving its tiny arms in vain.",
+   "name": "Three-horned dinosaur",
+   "concept": "A big three-horned dinosaur, one foot caught under a fallen trunk, holding two sharp-toothed lizards away from it with its horns.",
    "kind": "animal",
    "skills": [
     [
-     "Alchemy",
-     "throws in a powder that makes the tar as hard as stone",
+     "Athletics",
+     "heaves the trunk off its foot, and it charges at the two lizards",
      "Work"
     ],
     [
      "Magic",
-     "cools the tar with a spell until it is as hard as stone",
+     "lifts the trunk off its foot with a spell, and it charges at the two lizards",
      "Attack"
     ]
    ],
@@ -355,25 +355,25 @@
     "next fight easier"
    ],
    "rooms": [
-    "Tar pits",
+    "Giant footprints",
     "Black lava field"
    ],
-   "after": "The tar around it is as hard as stone, and it has given up, its chin on the ground."
+   "after": "It stands free and snorts, and the two sharp-toothed lizards lie knocked out in front of its horns."
   },
   {
-   "name": "Small geyser",
-   "concept": "A cone of yellow stone as high as a person's chest, shooting jets of boiling water right across the path.",
-   "kind": "thing",
+   "name": "Swooping flying lizards",
+   "concept": "Three flying lizards with wings like sails, swooping down over the path and snapping at everybody with their long beaks.",
+   "kind": "animal",
    "skills": [
     [
-     "Mining",
-     "knocks a small hole in its foot, so that the steam comes out slowly",
+     "Animal Handling",
+     "lures them down with a bunch of bananas",
      "Work"
     ],
     [
-     "Magic",
-     "cools the water inside with a spell",
-     "Attack"
+     "Cooking",
+     "bakes a sweet heap of bananas for them",
+     "Work"
     ]
    ],
    "holds": [
@@ -383,7 +383,7 @@
     "Steaming pools",
     "Black lava field"
    ],
-   "after": "The cone stands still, and only a thin thread of steam comes out of it."
+   "after": "The three flying lizards sit on the ground with folded wings and eat bananas."
   },
   {
    "name": "Giant leg of meat",
@@ -438,7 +438,7 @@
   },
   {
    "name": "Neck across the way",
-   "concept": "A huge long-necked dinosaur lying behind two rocks, its neck stretched across the way between them like a fallen tree trunk, chewing.",
+   "concept": "A huge long-necked dinosaur lying behind two rocks, its neck, as thick as a person is tall, filling the gap between them.",
    "kind": "animal",
    "skills": [
     [

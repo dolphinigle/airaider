@@ -159,14 +159,14 @@ curios:
   rooms: [Shore of swan nests, Black swan bay, Swan-neck bridge]
   after: The five swans sit in a row on the ground with their heads under their wings.
 - name: Fairy conductor
-  concept: A fairy man in a black tailcoat on a small golden step, raising his stick to call up the fairies' whole orchestra.
+  concept: "A fairy man in a black tailcoat raising his stick on a golden step, two white swans beside him already turning into armed knights."
   kind: person
   skills:
   - [Leadership, tells him that the concert does not begin for another hour, Talk]
   - [Roguery, secretly turns his pocket watch back by an hour, Work]
   holds: ["danger: next fight harder"]
   rooms: [Shell stage, White lake stairs, Birch path to the lake]
-  after: He has put his stick under his arm and looks impatiently at his golden pocket watch.
+  after: "He has put his stick under his arm and looks impatiently at his golden pocket watch, two plain white swans beside him."
 - name: High-kicking dancer
   concept: A fairy dancer in a white skirt on the path, her eyes closed, kicking her long leg at head height into whoever walks by.
   kind: person

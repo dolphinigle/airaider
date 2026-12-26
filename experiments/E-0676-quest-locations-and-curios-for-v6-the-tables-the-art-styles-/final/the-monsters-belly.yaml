@@ -166,15 +166,15 @@ curios:
   rooms: [Rib hall, Windy lung cave]
   after: The heart lies in its open box, small, grey and quiet, and the tentacles around it are asleep.
   classic: beating heart in a box
-- name: Giant leech
-  concept: A fat black leech as big as a horse, throwing itself across the path at everybody who passes, its round mouth full of teeth.
-  kind: animal
+- name: Slapping tongue
+  concept: "A fat pink tongue as long as a boat, rearing up out of the ground and slapping down on everybody who passes."
+  kind: thing
   skills:
-  - [Magic, drives it back with a burst of fire, Attack]
-  - [Doctor, "knows leeches, and dabs it with vinegar", Work]
+  - [Cooking, strews a handful of hot pepper on it, Work]
+  - [Alchemy, pours a very bitter medicine on it, Work]
   holds: ["danger: one injury"]
   rooms: [Windy lung cave, Winding gut, Rib hall]
-  after: It lies there rolled up into a tight black ball.
+  after: "It lies there rolled up like a carpet, its tip tucked in."
 - name: Closed throat
   concept: A thick ring of red muscle between two ribs, pulled shut like the neck of a sack and blocking the way.
   kind: thing

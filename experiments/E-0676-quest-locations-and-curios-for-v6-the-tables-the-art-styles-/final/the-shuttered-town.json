@@ -328,18 +328,18 @@
    "after": "The chair is empty, with used towels over its arm and nothing left on the little table."
   },
   {
-   "name": "Stakes and garlic",
-   "concept": "A barrel full of wooden stakes, with strings of fresh garlic hanging all around it.",
+   "name": "Stakes for a coffin",
+   "concept": "A big crossbow on wheels, loaded with a dozen wooden stakes and hung with garlic, pointing straight at a closed black coffin.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "sharpens the stakes and gives everyone two",
+     "sharpens the stakes and lets them all fly at once",
      "Work"
     ],
     [
      "Cooking",
-     "crushes the garlic and rubs it on stakes for everyone",
+     "rubs the stakes with crushed garlic and lets them all fly at once",
      "Work"
     ]
    ],
@@ -350,7 +350,7 @@
     "Garlic town gate",
     "Boarded-up tavern"
    ],
-   "after": "The barrel is empty, with a few garlic skins lying around it.",
+   "after": "The crossbow is empty, and the coffin is as full of stakes as a hedgehog.",
    "classic": "stakes and garlic"
   },
   {
@@ -379,18 +379,18 @@
    "after": "The shutters stand open, and the two hands wave a white handkerchief."
   },
   {
-   "name": "Town crier",
-   "concept": "A round man in a red coat and three-cornered hat, standing on a box and ringing a hand bell to announce the squad.",
+   "name": "Man pulling out a stake",
+   "concept": "A round man in a red coat pulling the wooden stake out of a skeleton in a coffin, which already turns into a vampire.",
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "tells him that the whole town is safer if he keeps quiet today",
-     "Talk"
+     "Melee",
+     "hammers the stake back in with one blow",
+     "Attack"
     ],
     [
-     "Negotiation",
-     "pays him a coin for every hour of silence",
+     "Leadership",
+     "tells him what he is waking there, and he pushes it back in quickly",
      "Talk"
     ]
    ],
@@ -401,7 +401,7 @@
     "Steep street",
     "Crooked lane"
    ],
-   "after": "He stands on his box with a finger on his lips and the bell tucked tightly under his arm."
+   "after": "The stake is back in its place, only a dusty skeleton lies in the coffin, and the round man wipes his forehead."
   },
   {
    "name": "Frightened baker",

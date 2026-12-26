@@ -31,7 +31,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "t16-r6",
+   "words": "A long green tunnel under huge, very old oak trees whose branches meet high overhead. Thick cushions of bright moss cover every trunk and root, ferns and small white flowers grow between them, and far down the tunnel lies a round bright glade.",
+   "light": "soft, green-gold light through the leaves, with a few clear beams of sun"
   },
   {
    "name": "Little moss shrine",
@@ -355,19 +358,19 @@
    "after": "The stone unicorn still stands there, but its horn is grey, and the golden light is gone."
   },
   {
-   "name": "Crackling rainbow",
-   "concept": "A small, crackling rainbow between two mossy stones, spraying a rain of hot coloured sparks right across the way.",
-   "kind": "thing",
+   "name": "Duelling unicorns",
+   "concept": "Two white unicorns fencing wildly with their long horns on the path and stabbing at everybody around them.",
+   "kind": "animal",
    "skills": [
     [
-     "Magic",
-     "puts it out with a cloud of cold mist",
-     "Attack"
+     "Animal Handling",
+     "steps between them and strokes both their noses",
+     "Work"
     ],
     [
      "Spirit",
-     "gathers its holy light in both hands until it fades",
-     "Work"
+     "calms them both with a soft holy light",
+     "Attack"
     ]
    ],
    "holds": [
@@ -377,7 +380,7 @@
     "Horn-shaped stones",
     "Little moss shrine"
    ],
-   "after": "The two mossy stones stand alone, with no rainbow and no sparks between them."
+   "after": "The two unicorns stand side by side, their heads resting on each other's necks."
   },
   {
    "name": "Centaur warden",
@@ -429,7 +432,14 @@
     "Great oak tunnel",
     "Oak of rusty swords"
    ],
-   "after": "It stands proudly with its head high and its wooden horn pointing at the sky."
+   "after": "It stands proudly with its head high and its wooden horn pointing at the sky.",
+   "picture": "t16-w6",
+   "words": {
+    "title": "A white billy goat with a wooden horn, as high as a grown person's chest.",
+    "before": "A proud white billy goat with a long silky beard and a curled mane like a unicorn's, one long, twisted wooden horn, painted gold, tied to its forehead with a leather strap. It lunges forward to the left like a fencer, front legs stretched, horn pointing straight ahead, with white streaks of speed around the horn.",
+    "after": "The same goat, standing proudly with its chest out, its eyes closed and its head held high, the wooden horn pointing at the sky."
+   },
+   "height": null
   },
   {
    "name": "Gate with spiral lock",

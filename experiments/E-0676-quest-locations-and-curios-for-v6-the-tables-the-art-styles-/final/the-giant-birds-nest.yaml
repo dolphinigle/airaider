@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Tunnel through the nest, Crushed mountain hut]
   after: The heap is pressed flat, with a hollow in it for every sleeper.
-- name: Giant bird in ropes
-  concept: A giant bird hopelessly tangled up in climbers' ropes and a red tent, only its angry head and one wing sticking out.
-  kind: animal
+- name: Cage on a stick
+  concept: A huge wooden cage, its front propped up on one thin stick, and right under it a giant bird busily pecking corn.
+  kind: thing
   skills:
-  - [Crafting, pulls every rope tight and knots them together, Work]
-  - [Ranged, shoots one more rope around its beak and legs, Attack]
+  - [Crafting, ties a string to the stick and pulls it away, Work]
+  - [Ranged, shoots the stick away, Attack]
   holds: [next fight easier]
   rooms: ["Climbers' camp", Feather snowfield]
-  after: It lies there tied up like a parcel, even its beak, with only its eyes still rolling.
+  after: The cage has come down, and the giant bird glares out between its bars.
 - name: Lightning bird
   concept: A dark blue bird as big as a horse, all its feathers on end, lightning shooting out of them right across the path.
   kind: animal

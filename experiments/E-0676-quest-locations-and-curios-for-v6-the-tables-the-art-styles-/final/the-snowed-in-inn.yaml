@@ -139,24 +139,24 @@ curios:
   rooms: [Snowed-in coach yard, Tunnel in the snow]
   after: "Only ashes and one burnt chair leg are left in the ring of stones, beside the rumpled blankets."
   classic: campfire
-- name: "Zombies stuck in snow"
-  concept: "Three zombies stuck up to their necks in a snowdrift, gnashing their teeth, their axes and clubs lying out of reach."
+- name: Snowman with a broom
+  concept: A big living snowman with a carrot nose, whacking a zombie over the head with his broom, a second zombie already flat.
   kind: person
   skills:
-  - [Magic, "packs the snow as hard as stone around them with a cold spell", Attack]
-  - [Athletics, "rolls big snowballs onto them and stamps everything down hard", Work]
+  - [Magic, "blows new life into him, and he glides ahead to sweep up the other zombies", Attack]
+  - [Athletics, "rolls him two big arm muscles of snow, and he glides ahead to the other zombies", Work]
   holds: [next fight easier]
   rooms: [Buried inn front, Ski room, Tunnel in the snow]
-  after: "The snow is packed hard around them right up to their noses, and only three cross pairs of eyes look out."
-- name: Bulging wardrobe
-  concept: "A big painted wardrobe bursting open, a dozen long grey zombie arms shooting out across the way, scratching and pinching everyone."
-  kind: thing
+  after: The snowman stands on two flat zombies, his broom over his shoulder, and grins with all his coal teeth.
+- name: Zombies on skis
+  concept: Three zombies on skis, hopelessly tangled on the path, hitting out wildly with their long ski poles at everyone who comes by.
+  kind: person
   skills:
-  - [Athletics, throws the doors shut with one shoulder and nails a board across, Work]
-  - [Crafting, nails a board across the doors before the zombies get out, Work]
+  - [Athletics, pulls the skis out from under them with one jerk, Work]
+  - [Crafting, "ties all their skis together, and they fall over", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: ["Guests' corridor", Snowy attic]
-  after: "The doors are shut, with a thick board nailed across them and not one arm to be seen."
+  rooms: [Snowy attic, Ski room]
+  after: The three lie in one big knot, their skis pointing up and their poles broken.
 - name: Zombie receptionist
   concept: "A zombie in a neat black suit behind a small desk, his hand above a brass bell, ready to ring for the others."
   kind: person

@@ -139,33 +139,33 @@ curios:
   holds: [heals the squad]
   rooms: [Dry harbour, Flooded market hall]
   after: Only fish bones are left on the grill, over cold grey coals.
-- name: Guard stuck in glue
-  concept: An outlaw guard stuck fast in a spilled barrel of thick brown glue, both boots, one hand and his sword glued to it.
-  kind: person
-  skills:
-  - [Survival, tips the rest of the barrel over him with a long pole, Work]
-  - [Alchemy, throws in a powder that makes the glue as hard as stone, Work]
-  holds: [next fight easier]
-  rooms: [Dry harbour, Broken lighthouse]
-  after: He sits there glued to the barrel from his boots to his hat, stiff as a statue, only his angry eyes moving.
-- name: Shaking brandy still
-  concept: A round copper still shaking on a hot fire, jets of scalding steam shooting out of its burst seams right across the path.
-  kind: thing
-  skills:
-  - [Alchemy, puts out the fire and lets the steam off in the right order, Work]
-  - [Magic, cools it down with a frost spell, Attack]
-  holds: ["danger: everyone is hurt"]
-  rooms: [Brandy cellar, Row of cellars]
-  after: The still stands quiet and dull brown over a dead fire, without any steam.
-- name: Barking guard dog
-  concept: A huge black dog barking with all its might in front of a kennel made from half a rowing boat.
+- name: Gulls on a guard
+  concept: An outlaw guard, some joker's herring tied to his hat, crouching under four big screaming seagulls that peck at it, his sword dropped.
   kind: animal
   skills:
-  - [Animal Handling, gives it the right hand signs for quiet and lie down, Work]
-  - [Intimidation, growls back at it until it gives up, Angry]
+  - [Survival, "throws a handful of fish scraps at him, and the gulls never let him go", Work]
+  - [Cooking, "pours fish sauce over his coat, and the gulls never let him go", Work]
+  holds: [next fight easier]
+  rooms: [Dry harbour, Broken lighthouse]
+  after: The four gulls sit on top of him and stay there, only his boots and one waving hand looking out.
+- name: Knife-throwing outlaws
+  concept: Two outlaws, one on each side of the path, throwing knife after knife at each other's hats and hitting everybody in between.
+  kind: person
+  skills:
+  - [Negotiation, declares it a draw and shakes both their hands, Talk]
+  - [Intimidation, roars that the next knife will be eaten, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Row of cellars, Broken town arch]
+  after: The two outlaws sit there with folded arms, all their knives in a heap before them.
+- name: Outlaw with a giant arm
+  concept: "A thin outlaw drinking from a smoking green bottle, one of his arms already as big as a tree trunk, its fist like a barrel."
+  kind: person
+  skills:
+  - [Ranged, "shoots the bottle to pieces before he can drink the rest", Attack]
+  - [Doctor, "gives him an antidote, and he drops the bottle in fright", Work]
   holds: ["danger: next fight harder"]
   rooms: [Sailcloth street, Broken town arch]
-  after: It lies in front of its kennel with its mouth shut and its head on its paws.
+  after: "The bottle lies broken at his feet, and he looks sadly at his two thin arms."
 - name: Cupboard with a fist
   concept: A tall open cupboard, a big wooden fist on an iron spring punching out of it right across the path, again and again.
   kind: thing

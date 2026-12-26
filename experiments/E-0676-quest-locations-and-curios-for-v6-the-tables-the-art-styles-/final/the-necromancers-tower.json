@@ -356,19 +356,19 @@
    "after": "The orb is dark and cracked, and the three zombies lie around its stand like dropped puppets."
   },
   {
-   "name": "Cracked green lantern",
-   "concept": "An iron lantern as tall as a person, long green ghost flames shooting through its cracked glass right across the way.",
-   "kind": "thing",
+   "name": "Zombie with eight arms",
+   "concept": "A zombie with eight arms in one long shirt, slapping and boxing in all directions and hitting everybody on the path.",
+   "kind": "person",
    "skills": [
     [
-     "Spirit",
-     "sends the souls in it to their rest",
-     "Attack"
+     "Tailoring",
+     "sews all its sleeves together",
+     "Work"
     ],
     [
-     "Ranged",
-     "shoots the burning wick off with one arrow",
-     "Attack"
+     "Athletics",
+     "dives under its arms and knots all its sleeves together",
+     "Work"
     ]
    ],
    "holds": [
@@ -379,21 +379,21 @@
     "Room of dirty spades",
     "Raven loft"
    ],
-   "after": "The lantern is dark and quiet, with a thin crack in its glass."
+   "after": "The zombie sits there sulking, all eight sleeves tied together in front of its chest."
   },
   {
    "name": "Zombie drill sergeant",
-   "concept": "A stiff zombie sergeant in a rusty helmet, a whistle between his teeth, ready to call his troops together.",
+   "concept": "A stiff zombie sergeant in a rusty helmet, sewing two extra arms with swords onto the shoulders of a grinning zombie soldier.",
    "kind": "person",
    "skills": [
     [
      "Leadership",
-     "salutes and reports that all is quiet",
+     "salutes and reports that soldiers are allowed only two arms from today",
      "Talk"
     ],
     [
-     "Artistry",
-     "marches up and down so smartly that he is proud of his army",
+     "Tailoring",
+     "snips the threads as fast as he can sew",
      "Work"
     ]
    ],
@@ -404,22 +404,22 @@
     "Zombie drill yard",
     "Room of dirty spades"
    ],
-   "after": "He salutes with a proud smile, the whistle hanging from a string around his neck."
+   "after": "The two extra arms lie on the ground with their swords, the zombie soldier has only two arms left, and the sergeant salutes."
   },
   {
-   "name": "Stitched bear",
-   "concept": "A huge zombie bear sewn together from brown, black and white bears, roaring over a burst seam and striking its claws right across the way.",
-   "kind": "animal",
+   "name": "Zombie waiter with tray",
+   "concept": "A stiff zombie waiter in a tailcoat, turning round and round and hitting everybody who passes with his heavy silver tray.",
+   "kind": "person",
    "skills": [
     [
-     "Tailoring",
-     "sews the burst seam up with strong thread",
+     "Cooking",
+     "puts a full bowl of soup on the tray",
      "Work"
     ],
     [
-     "Animal Handling",
-     "calms it with a low voice and pins the seam together",
-     "Work"
+     "Leadership",
+     "orders a bowl of soup in a firm voice",
+     "Talk"
     ]
    ],
    "holds": [
@@ -429,7 +429,7 @@
     "Zombies' dining hall",
     "Black winding stairs"
    ],
-   "after": "It sits there peacefully with its paws in its lap, the burst seam closed again."
+   "after": "He stands quite still and carefully balances a full bowl of soup on his tray."
   },
   {
    "name": "Door held by arms",

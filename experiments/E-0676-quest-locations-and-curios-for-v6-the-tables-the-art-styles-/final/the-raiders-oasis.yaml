@@ -156,25 +156,25 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Loot hill, Mud hut lane, Skull post dunes]
   after: The stone sun is grey and cool, and its face has closed its eyes.
-- name: Guard asleep against gong
-  concept: A wolfkin woman in raider's clothes, asleep on a stool that is tipping over backwards, her head almost touching a big bronze gong.
+- name: Sleeping guard with hyenas
+  concept: "A wolfkin woman in raider's clothes asleep on a stool, the leashes of two snarling hyenas just slipping out of her hand."
   kind: person
   skills:
-  - [Roguery, creeps up and lifts the gong down onto a cushion, Walk]
-  - [Smithing, opens the hooks of the gong without a sound and lays it down, Work]
+  - [Roguery, "creeps up and ties both leashes to her stool", Walk]
+  - [Smithing, "quietly closes an iron ring around both leashes and a leg of her stool", Work]
   holds: ["danger: next fight harder"]
   rooms: [Loot hill, Mud hut lane]
-  after: She sleeps on against the empty frame, and the gong lies on a cushion beside her.
+  after: "She sleeps on, and the two hyenas lie fastened to her stool with their chins on their paws."
   classic: sleeping guard
-- name: Giant scorpion
-  concept: A black scorpion as big as a dog, darting out of a fallen clay jar and striking its sting at every leg on the path.
-  kind: animal
+- name: Boastful melon slicer
+  concept: "A boastful raider, throwing melons into the air and slicing them with wild sabre strokes right across the path."
+  kind: person
   skills:
-  - [Survival, pushes it into the jar with a long forked stick, Work]
-  - [Cooking, lures it into the jar with a piece of raw meat, Work]
+  - [Negotiation, buys all his melons and invites him to eat, Talk]
+  - [Leadership, claps loudly and announces the end of the show, Talk]
   holds: ["danger: one injury"]
   rooms: [Clay oven kitchen, Camel head spring]
-  after: The clay jar stands upright with a flat stone on top, the tip of a black sting sticking out under it.
+  after: "He sits there eating a red slice of melon, his sabre stuck in the ground."
 - name: Gate with a cobra bolt
   concept: A wooden gate between two palm trunks, held shut by a live cobra that is wound through both its handles and hisses.
   kind: animal

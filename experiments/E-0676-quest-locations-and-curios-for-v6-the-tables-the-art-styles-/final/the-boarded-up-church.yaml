@@ -159,23 +159,23 @@ curios:
   rooms: [Barricaded church porch, Blocked crypt stairs, "Survivors' weapon room"]
   after: "The bench lies on the ground under its frame, and the ropes hang loose."
 - name: Zombie organist
-  concept: "A zombie in a black tailcoat at a small pipe organ, both hands raised to play something very loud."
+  concept: "A zombie in a black tailcoat playing a small pipe organ with both hands, two dead men already sitting up in the coffins beside him."
   kind: person
   skills:
   - [Artistry, gives him a sheet of music that has nothing but pauses, Work]
   - [Tailoring, "stuffs all the pipes with wool, and he enjoys the silence", Work]
   holds: ["danger: next fight harder"]
   rooms: [Church of piled benches, Coloured light chapel]
-  after: "He sits at the organ with closed eyes and his hands in his lap, listening to the silence."
-- name: Zombie crusader
-  concept: "A zombie knight in rusty armour, sitting up in his open stone coffin and swinging his long sword right across the way."
-  kind: person
+  after: "He sits at the organ with closed eyes and his hands in his lap, listening to the silence, and both coffins are shut."
+- name: Frying pan trap
+  concept: "A homemade trap, a springy pole on a block of wood, smacking a heavy frying pan into the face of everybody who passes."
+  kind: thing
   skills:
-  - [Melee, "beats him in a short duel, and he lies down again", Attack]
-  - [Magic, sends him back to sleep with a spell, Attack]
+  - [Cooking, "unties the pan, for a good pan belongs in a kitchen", Work]
+  - [Ranged, shoots through the string that holds the pan, Attack]
   holds: ["danger: one injury"]
   rooms: [Barricaded church porch, Blocked crypt stairs]
-  after: "He lies in his coffin with closed eyes, his hands folded on his sword."
+  after: "The pole stands up straight and still, and the pan lies on the ground."
 - name: Nailed-up church door
   concept: "A heavy church door in its stone frame, closed with a dozen thick planks nailed across it."
   kind: thing

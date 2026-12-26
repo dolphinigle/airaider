@@ -329,18 +329,18 @@
    "classic": "herb woman"
   },
   {
-   "name": "Caged giant heron",
-   "concept": "A furious white heron, twice as high as a person, locked in a wicker cage, a merman's crushed helmet and broken trident under its feet.",
+   "name": "Heron with a merman",
+   "concept": "A white heron twice as high as a person, tied by one leg, a kicking merman guard hanging from its beak by his belt.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "calms it, opens the cage and points it at the merfolk",
+     "calms it, unties it and points it at the other merfolk",
      "Work"
     ],
     [
      "Smithing",
-     "knocks the lock off the cage and lets it out",
+     "cuts through the iron ring on its leg and lets it loose on the other merfolk",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Crab basket yard",
     "Palm weavers' platform"
    ],
-   "after": "It stands free in front of the open cage with spread wings, a merman's helmet in its beak."
+   "after": "The heron stands free with spread wings, one foot on the flat merman, his helmet in its beak."
   },
   {
    "name": "Burning milk tree",
@@ -379,19 +379,19 @@
    "after": "All its cuts are wrapped in cloth bandages, and nothing drips or smokes any more."
   },
   {
-   "name": "Scolding merwoman",
-   "concept": "A merwoman in an apron beside her soup pot, scolding the squad for its dirty boots so loudly that all the swamp can hear her.",
+   "name": "Merwoman with an electric eel",
+   "concept": "A merwoman in an apron winding an electric eel around a guard's spear, whose tip already crackles with thick blue lightning.",
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "lines up the whole squad and has all the boots wiped clean",
-     "Talk"
+     "Cooking",
+     "chops up a bucket of fish so tasty that the eel lets go of the spear",
+     "Work"
     ],
     [
-     "Cooking",
-     "tastes her soup and praises it, as one cook to another",
-     "Talk"
+     "Roguery",
+     "creeps up and lures the eel into a bucket of fish",
+     "Walk"
     ]
    ],
    "holds": [
@@ -401,7 +401,7 @@
     "Huts on the roots",
     "Crooked plank paths"
    ],
-   "after": "She smiles to herself and stirs her soup, humming quietly."
+   "after": "The eel lies curled up in a bucket of fish, and the guard holds a plain wooden spear."
   },
   {
    "name": "Quicksand sign",

@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: [Roofless tavern, Fire bucket square]
   after: The pot is scraped clean, and the basket is empty.
-- name: Statue of the dragon slayer
-  concept: A stone knight standing on a slain stone dragon, golden light streaming from his raised sword.
+- name: Sheep full of pepper
+  concept: A straw sheep stuffed with red hot peppers, and beside it a greedy drake after its first bite, smoke shooting out of its ears.
   kind: thing
   skills:
-  - [Melee, "lifts everyone's blade to his sword, and the light jumps over", Work]
-  - [Spirit, "prays to the old hero, and his light jumps over to all the weapons", Work]
+  - [Melee, rams the rest of the sheep into its wide-open mouth with a shield, Attack]
+  - [Spirit, blesses the peppers until they burn like holy fire, Work]
   holds: [next fight easier]
   rooms: [Straw soldier field, Festival dragon yard]
-  after: The stone knight has lowered his sword and smiles, and its light is gone.
+  after: Only straw and a few red peppers are left, and the drake lies on its back with its tongue hanging out.
 - name: Frightened tribute cows
   concept: Three fat cows with flower wreaths, tied to one post in the middle of the way, kicking out wildly at everybody who passes.
   kind: animal
@@ -176,11 +176,11 @@ curios:
   rooms: [Tribute wagon yard, Roofless tavern]
   after: The iron bar lies still, and the broken spring lies beside the trap.
 - name: Worried mayoress
-  concept: A small round woman with a heavy golden chain, standing with spread arms between the posts of an open wooden gate, for no stranger may annoy the dragon.
+  concept: "A small round woman with a heavy golden chain, standing with spread arms before a closed wooden gate that fills the whole way."
   kind: person
   skills:
   - [Negotiation, promises her that nobody will wake the dragon by singing, Talk]
   - [Leadership, tells her plainly that the squad has come to end the tribute, Talk]
   holds: ["danger: the quest ends"]
   rooms: [Welcome gate, Scorched roof street, Tribute wagon yard]
-  after: She stands beside the gate, waving a white handkerchief, and the way through it is free.
+  after: "She stands beside the open gate, waving a white handkerchief, and the way through it is free."

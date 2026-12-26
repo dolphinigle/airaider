@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Yard of wooden dummies, Beast lift tunnel]
   after: The four sandbags lie still on the ground beside the path.
-- name: Arena herald
-  concept: An elf man in a feathered hat with a long trumpet at his lips, about to announce the squad to the whole arena.
+- name: Gladiator with iron gloves
+  concept: "An elf man in a feathered hat lacing spiked iron gloves as big as buckets onto a huge gladiator, who already bangs them together."
   kind: person
   skills:
-  - [Cooking, "cuts open a sour lemon before his eyes, and his lips draw together", Work]
-  - [Nature, "offers him an unripe berry, and his lips draw together", Work]
+  - [Tailoring, "quickly ties the laces of both gloves together in one knot", Work]
+  - [Roguery, "creeps up and ties the laces of both gloves together", Walk]
   holds: ["danger: next fight harder"]
   rooms: [Gate of stone fighters, Scratched colonnade]
-  after: He stands there with tightly puckered lips, and the trumpet hangs down at his side.
+  after: "Both iron gloves are tied together, and the huge gladiator tugs at them in vain with a red face."
 - name: Spinning training dummy
   concept: A wooden dummy spinning wildly on its post, two iron balls on long chains whirling from its arms right across the path.
   kind: thing

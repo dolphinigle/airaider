@@ -354,19 +354,19 @@
    "after": "The lamp shines quietly, and the three giant moths lie dizzy on their backs around its foot."
   },
   {
-   "name": "Spitting oil lamp",
-   "concept": "A person-high brass lamp on three legs, boiling over and squirting long jets of burning oil right across the way.",
+   "name": "Falling oil lamps",
+   "concept": "A long wooden frame over the path, burning oil lamps dropping from it one after another and bursting into flames on the ground.",
    "kind": "thing",
    "skills": [
     [
-     "Mining",
-     "smothers the fire with a shovelful of sand",
+     "Tailoring",
+     "ties every lamp tight with strong silk thread",
      "Work"
     ],
     [
-     "Melee",
-     "knocks its heavy lid shut with one blow",
-     "Attack"
+     "Athletics",
+     "climbs up and ties every lamp tight",
+     "Work"
     ]
    ],
    "holds": [
@@ -376,11 +376,11 @@
     "Lamp workshop",
     "Moth temple front"
    ],
-   "after": "The lamp is out and quiet, with only a thin thread of smoke above it."
+   "after": "All the other lamps hang still in the frame, each tied tight with white thread."
   },
   {
    "name": "Woman with moth wings",
-   "concept": "A pale woman with big white moth wings, kneeling with her arms raised and calling the moths with a long hum.",
+   "concept": "A pale woman with big white moth wings, kneeling with raised arms, three moths as big as dogs already flying down to her.",
    "kind": "person",
    "skills": [
     [
@@ -401,7 +401,7 @@
     "Hall of painted wings",
     "Night flower garden"
    ],
-   "after": "She kneels there quietly, with her white wings folded around her like a coat."
+   "after": "She kneels there quietly, with her white wings folded around her like a coat, and the big moths are gone."
   },
   {
    "name": "Bloodsucking moth",

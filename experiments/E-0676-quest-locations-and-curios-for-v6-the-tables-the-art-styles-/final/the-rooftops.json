@@ -330,19 +330,19 @@
    "after": "The tray has only crumbs on it, and the jug is empty."
   },
   {
-   "name": "Gargoyle in the tar",
-   "concept": "A stone gargoyle stuck up to its belly in a big tub of soft black roof tar, beating its wings in vain.",
-   "kind": "animal",
+   "name": "Underpants slingshot",
+   "concept": "A giant slingshot made of two chimney pots and a pair of long red underpants, loaded with a brick, a stone gargoyle asleep before it.",
+   "kind": "thing",
    "skills": [
     [
-     "Nature",
-     "blows an icy wind over tar and wings until all is as hard as stone",
-     "Attack"
+     "Crafting",
+     "pulls it back even further with a rope and lets go",
+     "Work"
     ],
     [
-     "Crafting",
-     "pours a bucket of tar over its wings and lets it dry",
-     "Work"
+     "Ranged",
+     "aims it well and lets go",
+     "Attack"
     ]
    ],
    "holds": [
@@ -352,21 +352,21 @@
     "Roof garden",
     "View over the roofs"
    ],
-   "after": "The gargoyle stands stiff and black in the hard tar, its wings stuck fast to its back."
+   "after": "The red underpants flutter empty between the chimney pots, and the gargoyle is only a heap of rubble with a brick on top."
   },
   {
-   "name": "Cracked water tank",
-   "concept": "A round iron tank of hot water on four legs, jets of boiling water shooting out of its cracks right across the way.",
+   "name": "Sliding roof slates",
+   "concept": "A steep piece of roof beside the path, its loose slates shooting down one after another and shattering on everybody who goes by.",
    "kind": "thing",
    "skills": [
     [
-     "Alchemy",
-     "seals the cracks with patches of hot pitch",
+     "Smithing",
+     "nails all the other slates tight",
      "Work"
     ],
     [
-     "Smithing",
-     "rivets iron patches over the cracks",
+     "Alchemy",
+     "glues all the other slates tight with hot pitch",
      "Work"
     ]
    ],
@@ -378,7 +378,7 @@
     "Washing line roof",
     "Weathercock attic"
    ],
-   "after": "Thick patches cover all the cracks, and not a drop comes out of the tank."
+   "after": "All the other slates sit tight on the roof, and not one of them slides."
   },
   {
    "name": "Black cat",

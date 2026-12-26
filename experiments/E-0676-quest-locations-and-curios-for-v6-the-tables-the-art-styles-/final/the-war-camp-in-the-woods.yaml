@@ -156,15 +156,15 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Fighting ring, Loot tent]
   after: He takes a bow with empty hands, and the last bombs lie wet in the bucket.
-- name: Orc on a barrel
-  concept: A shouting orc man standing on a barrel with both fists in the air, calling the whole camp to war.
+- name: Barrel of orc axes
+  concept: "A shouting orc man on a crate, handing huge axes out of a barrel to two grinning orc warriors."
   kind: person
   skills:
-  - [Leadership, "gives a far better speech, and he sits down to listen", Talk]
-  - [Intimidation, shouts him down, Angry]
+  - [Leadership, "gives a far better speech, for peace and supper, and they put the axes back", Talk]
+  - [Intimidation, "shouts all three down until they put the axes back", Angry]
   holds: ["danger: next fight harder"]
   rooms: ["Orcs' sleeping tent", Rows of hide tents]
-  after: He sits on the barrel with his mouth shut and his hands in his lap.
+  after: "All the axes are back in the barrel, and he sits on its lid with his mouth shut and his hands in his lap."
 - name: Overstretched hide
   concept: A wet hide laced far too tightly into a frame of bent poles, its torn laces lashing like whips right across the path.
   kind: thing

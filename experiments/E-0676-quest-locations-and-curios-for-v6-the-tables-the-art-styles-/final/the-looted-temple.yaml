@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Bucket-headed guardians, Muddy holy pool]
   after: The goddess stands clean and white, shining with golden light from her head to her feet.
-- name: Burning pan of fat
-  concept: A wide iron pan of burning fat on a brick stove, flames and hot spitting fat shooting out of it right across the path.
-  kind: thing
+- name: Goblins on a swing
+  concept: Three laughing goblins on one long swing between two posts, swinging right across the path and kicking everybody with their iron boots.
+  kind: person
   skills:
-  - [Cooking, "puts the lid on calmly, for water would make it worse", Work]
-  - [Smithing, carries a hot iron lid over with long tongs and shuts it, Work]
+  - [Cooking, "holds up a roast chicken, and they jump off and run after it", Work]
+  - [Roguery, "throws a handful of coins far away, and they jump off and run after them", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Hall of cooking fires, Swing chapel]
-  after: A heavy lid sits tight on the pan, with a thin thread of smoke rising from it.
+  rooms: [Hall of cooking fires, Trampled temple garden]
+  after: The long swing hangs quite still, without a single goblin.
 - name: Goblin choir
   concept: Three goblins in white choir robes on a bench, their mouths wide open, singing a war song far too loudly.
   kind: person

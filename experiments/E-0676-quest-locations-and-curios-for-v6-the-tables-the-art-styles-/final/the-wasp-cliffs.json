@@ -330,18 +330,18 @@
    "after": "The kettle is empty, the fire is out, and used bowls lie among dry onion skins."
   },
   {
-   "name": "Wasps on sticky paper",
-   "concept": "A high wooden frame with a strip of yellow sticky paper, four giant wasps glued to it by their wings and buzzing helplessly.",
-   "kind": "thing",
+   "name": "Wasp-eating bird",
+   "concept": "A fat green bird as big as a cow, tied by one leg, a giant wasp wriggling in its long beak.",
+   "kind": "animal",
    "skills": [
     [
      "Tailoring",
-     "rolls the paper up around the wasps and sews it shut",
+     "snips the rope with big scissors, and it flies ahead to eat the others",
      "Work"
     ],
     [
      "Survival",
-     "rolls the wasps up in the paper with a long stick",
+     "undoes the hunters' knot, and it flies ahead to eat the others",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Wasp keepers' hut",
     "Climbers' ladders"
    ],
-   "after": "The sticky paper is rolled up tightly around the wasps, with only a few feelers looking out."
+   "after": "The bird stands free on its post, licking its beak, and only two yellow striped wings lie below it."
   },
   {
    "name": "Wasps in a guard box",

@@ -158,14 +158,14 @@ curios:
   after: She sits on her stone with her eyes closed and hums softly.
   classic: banshee
 - name: Angel with a trumpet
-  concept: A stone angel with puffed-up cheeks, just about to blow the long trumpet that wakes the dead.
+  concept: "A stone angel with puffed-up cheeks blowing a long trumpet, two armed ghosts already rising out of the ground before it."
   kind: thing
   skills:
   - [Athletics, climbs up and stuffs the trumpet with armfuls of flowers, Work]
   - [Nature, makes white flowers grow in the trumpet until it is full, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Lantern road, Ticket hall, White flower meadow]
-  after: The trumpet is stuffed full of white flowers, and the angel looks surprised.
+  after: "The trumpet is stuffed full of white flowers, the angel looks surprised, and the two ghosts are gone."
 - name: Angry ghost
   concept: A roaring see-through warrior before a big stone, lashing out at everybody who passes with the torn chains on his wrists.
   kind: person

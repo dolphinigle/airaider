@@ -334,18 +334,18 @@
    "after": "She sits there content with her hands folded, and the big pot is empty."
   },
   {
-   "name": "Soldier asleep on powder",
-   "concept": "A soldier in a blue coat snoring on a stack of open powder kegs, the canvas roof above him bulging with rainwater.",
-   "kind": "person",
+   "name": "Rain over powder kegs",
+   "concept": "A stack of the soldiers' open powder kegs under a canvas roof that sags with rainwater, the first drops already running in.",
+   "kind": "thing",
    "skills": [
     [
      "Nature",
-     "calls a cloudburst, and the full canvas comes down on him",
+     "calls a cloudburst, and the canvas tears",
      "Attack"
     ],
     [
      "Magic",
-     "tears the canvas open with a spell, and all the water comes down",
+     "tears the canvas open with a spell",
      "Attack"
     ]
    ],
@@ -356,7 +356,7 @@
     "Basket wall",
     "Rutted river meadow"
    ],
-   "after": "He sits there soaked and sneezing, the canvas around his neck, and black water runs out of the kegs.",
+   "after": "The torn canvas hangs down, and black water runs out of all the kegs.",
    "classic": "enemy's supplies to spoil"
   },
   {
@@ -386,19 +386,19 @@
    "after": "The boat is black and wet, and the fire is out."
   },
   {
-   "name": "Guard with a rattle",
-   "concept": "A thin catfolk man in a helmet far too big for him, sitting on a mooring post and clutching a big wooden alarm rattle.",
+   "name": "Smelling salts for a sergeant",
+   "concept": "A thin catfolk soldier holding smelling salts under the nose of a giant orc sergeant on a stretcher, who is already opening one angry eye.",
    "kind": "person",
    "skills": [
     [
-     "Leadership",
-     "tells him to stand at ease, in the calm voice of an officer",
-     "Talk"
+     "Doctor",
+     "swaps the smelling salts for a bottle of sleeping drops",
+     "Work"
     ],
     [
-     "Doctor",
-     "gives him ten calming drops",
-     "Work"
+     "Leadership",
+     "tells the thin soldier how quiet the camp is while this sergeant sleeps",
+     "Talk"
     ]
    ],
    "holds": [
@@ -409,21 +409,21 @@
     "Basket wall",
     "Flagged river ford"
    ],
-   "after": "He sits there with a sleepy smile, and the rattle lies in his lap."
+   "after": "The giant sergeant snores on his stretcher, and the thin soldier sits beside him with a finger on his lips."
   },
   {
-   "name": "Angry water buffalo",
-   "concept": "A huge muddy water buffalo on the path, tossing its wide horns at whoever comes along, a torn army flag caught on one of them.",
-   "kind": "animal",
+   "name": "Soldier fighting mosquitoes",
+   "concept": "A half-dressed soldier in a cloud of mosquitoes, striking at them with a heavy paddle and hitting everybody who passes.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "scratches its wet nose and gently takes the flag off",
+     "Alchemy",
+     "rubs him with an ointment that mosquitoes hate",
      "Work"
     ],
     [
-     "Nature",
-     "offers it a bunch of fresh pondweed and takes the flag off",
+     "Survival",
+     "lights a smoking bundle of herbs beside him",
      "Work"
     ]
    ],
@@ -435,7 +435,7 @@
     "Row of fishing rods",
     "Flagged river ford"
    ],
-   "after": "It chews calmly with its head up, and the flag is gone from its horn."
+   "after": "He sits there without one mosquito, the paddle across his knees, and smiles."
   },
   {
    "name": "Wall of wet uniforms",

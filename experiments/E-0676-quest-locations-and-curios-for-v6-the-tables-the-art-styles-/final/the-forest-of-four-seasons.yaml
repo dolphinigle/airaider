@@ -166,15 +166,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Snowed-in fir wood, Thawing brook]
   after: He sits there with a red nose, the ice flute in pieces at his feet, and his warriors are only three heaps of snow.
-- name: Giant angry turkey
-  concept: A turkey as tall as a person on the path, its head bright red, kicking its sharp claws out at whoever walks by.
-  kind: animal
+- name: Swinging pumpkin
+  concept: "A giant pumpkin on a thick vine, swinging like an iron ball from a bent tree and knocking down everybody who passes."
+  kind: thing
   skills:
-  - [Animal Handling, walks round and round it until it is dizzy and sits down, Work]
-  - [Cooking, "shows it a big roasting pan, and it sits down very politely", Work]
+  - [Melee, chops through the vine with one blow, Attack]
+  - [Ranged, shoots through the vine, Attack]
   holds: ["danger: one injury"]
   rooms: [Red maple road, Autumn mushroom wood, Sunflower clearing]
-  after: It sits flat on the ground with its tail folded and its head pulled in.
+  after: "The pumpkin lies under the tree, burst into two halves."
 - name: Snowdrift in blossom
   concept: A snowdrift twice as high as a person between two blossoming cherry trees, blocking the way.
   kind: thing

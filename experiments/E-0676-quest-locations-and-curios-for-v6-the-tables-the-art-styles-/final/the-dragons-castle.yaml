@@ -139,15 +139,15 @@ curios:
   holds: [heals the squad]
   rooms: ["Knights' camp", Castle kitchen]
   after: Only crumbs and strings of cheese are left on the half-burnt table.
-- name: Kobolds asleep at weapon rack
-  concept: Two kobold guards in dented helmets, snoring back to back against a sooty weapon rack full of their spears.
+- name: Drake snoring fire
+  concept: A small red drake asleep beside the kobolds' weapon rack, snoring flames onto their spears, the first two already on fire.
   kind: thing
   skills:
-  - [Melee, breaks all their spears with one blow and ties them to the rack, Attack]
-  - [Ranged, pins their coats to the rack with arrows and breaks their spears, Attack]
+  - [Melee, "pokes it in the belly with a stick, and it snorts one huge flame", Attack]
+  - [Ranged, "shoots a feather right onto its nose, and it sneezes one huge flame", Attack]
   holds: [next fight easier]
   rooms: [Melted armoury, Burned gatehouse]
-  after: The two kobolds are stuck fast to the empty weapon rack, wide awake, with their broken spears at their feet.
+  after: The drake sleeps on beside a burnt black rack, and of all the spears only a heap of ashes is left.
   classic: weapon rack
 - name: Bursting bread oven
   concept: A round brick oven stuffed with far too much dough, shooting red-hot bricks and burning loaves right across the way.
@@ -167,15 +167,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Castle kitchen, Melted armoury]
   after: The drake stares sadly at its round, blunt claws, and the kobold holds up his file with pride.
-- name: Frightened warhorse
-  concept: A grey warhorse with a burned saddle cloth and wild eyes, rearing up in the middle of the way and kicking everybody who passes.
-  kind: animal
+- name: Kobold with fishing rod
+  concept: "A giggling kobold on a heap of stones, swinging a fishing rod whose big hook pulls everybody who passes off their feet."
+  kind: person
   skills:
-  - [Animal Handling, takes its reins and calms it with a low voice, Talk]
-  - [Doctor, cools the burn on its back with ointment, Work]
+  - [Survival, puts a dried sausage from the provisions on the hook, Work]
+  - [Cooking, puts a freshly fried sausage on the hook, Work]
   holds: ["danger: one injury"]
   rooms: [Burned stable, "Knights' camp"]
-  after: It stands still on all four legs with its head low and its eyes calm.
+  after: The kobold sits there and happily gnaws a thick sausage off its own hook.
 - name: Fallen roof beams
   concept: A high heap of charred roof beams and broken tiles, lying right across the way.
   kind: thing

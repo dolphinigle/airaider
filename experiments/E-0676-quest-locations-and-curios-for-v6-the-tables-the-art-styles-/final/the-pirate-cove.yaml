@@ -27,6 +27,9 @@ rooms:
   ground: Trodden sand and planks
   cover: outdoors
   holds: [fight, curio]
+  picture: t16-r7
+  words: "A small village square in a pirates' cove, with a fountain in its middle built of old rum barrels, piled up as high as a house, brown rum running from barrel to barrel into a round basin. Crooked houses made from ships' planks, with portholes for windows and ragged sails for awnings, stand around it, and palm trees rise behind their roofs."
+  light: "warm, clear daylight, blue shade under the awnings"
 - name: Tavern in a ship
   concept: A rowdy tavern in the belly of an old ship, its ribs for roof beams, with hanging lamps and a long bar.
   ground: Sticky dark planks
@@ -150,6 +153,8 @@ curios:
   rooms: [Rum fountain square, Tavern in a ship]
   after: The two pirates are gone, their cutlasses lie under the perch, and the parrot spreads its wings proudly.
   classic: parrot who knows a secret
+  picture: t16-w7
+  words: {people: "1", title: "A parrot on a perch and two pirates, as high as a grown person.", before: "A red and blue parrot in a tiny black captain's hat, on a tall wooden perch, squawking with its beak wide open and one wing pointing at the ground. In front of the perch two burly, bearded pirate men in striped shirts, puzzled looks on their faces, kneel and lay their curved cutlasses down on the ground.", after: "The same parrot on the same perch, alone, its chest out and both wings proudly spread. The two cutlasses lie on the ground under the perch."}
 - name: Snapping crabs
   concept: A crowd of big red crabs swarming right across the path and snapping at every foot, an empty wicker basket among them.
   kind: animal

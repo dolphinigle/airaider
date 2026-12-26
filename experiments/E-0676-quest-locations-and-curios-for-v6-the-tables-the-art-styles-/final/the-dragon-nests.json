@@ -329,18 +329,18 @@
    "after": "The eggshell is empty, with a dark red ring around its inside."
   },
   {
-   "name": "Drake tangled in ropes",
-   "concept": "A big green drake, hopelessly tangled from head to tail in the ropes of a broken wooden winch, its wings tied to its sides.",
-   "kind": "animal",
+   "name": "Dragon hunters' crossbow",
+   "concept": "A crossbow as big as a cart, loaded with a thick blunt log, pointing straight at a green drake that sleeps in front of it.",
+   "kind": "thing",
    "skills": [
     [
      "Survival",
-     "pulls the ropes tight and ties a last good knot around its snout",
-     "Work"
+     "takes aim as hunters do and lets the log fly",
+     "Attack"
     ],
     [
      "Alchemy",
-     "drips sleeping potion on its nose and ties a last good knot around its snout",
+     "dips the log in sleeping potion and lets it fly",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Kobold huts",
     "Rope lifts"
    ],
-   "after": "It lies there like a parcel, its snout tied shut with a big bow, and sleeps."
+   "after": "The crossbow is empty, and the drake lies on its back under the log, little stars around its head."
   },
   {
    "name": "Drake with a cold",
@@ -429,19 +429,19 @@
    "after": "The tree stands up straight again, with the spikes high in the air and the loose rope hanging down."
   },
   {
-   "name": "Fallen dragon nest",
-   "concept": "A dragon's nest that has fallen from its tree, a wall of broken branches and trunks blocking the way.",
-   "kind": "thing",
+   "name": "Drake stuck between trees",
+   "concept": "A fat green drake stuck fast by its belly between two huge tree trunks, filling the whole gap and paddling with all four legs.",
+   "kind": "animal",
    "skills": [
     [
-     "Melee",
-     "chops a way through",
-     "Attack"
+     "Athletics",
+     "braces both feet and pushes it through from behind",
+     "Work"
     ],
     [
-     "Magic",
-     "burns a way through with a fire spell",
-     "Attack"
+     "Animal Handling",
+     "tickles it until it laughs, breathes out and slips through",
+     "Work"
     ]
    ],
    "holds": [
@@ -452,7 +452,7 @@
     "Shed skin trees",
     "Clawed trunks"
    ],
-   "after": "There is a wide gap in the middle of the fallen nest, big enough to walk through."
+   "after": "The drake sits beside the two trunks and licks its scraped belly, and the gap between them is free."
   }
  ]
 }

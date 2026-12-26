@@ -329,18 +329,18 @@
    "after": "The silver covers lie beside empty plates and a heap of chicken bones."
   },
   {
-   "name": "Guard with a key",
-   "concept": "A huge blank-eyed thrall guard asleep on his feet, the golden key still sticking in the lock of his glowing collar.",
+   "name": "Guard breaking free",
+   "concept": "A huge thrall guard, tearing at the glowing purple collar around his neck with both hands, his own whip broken under his boot.",
    "kind": "person",
    "skills": [
     [
      "Lore",
-     "turns the key the right way round, and the spell breaks",
-     "Work"
+     "says the word that opens such collars, and he joins the squad for the next fight",
+     "Talk"
     ],
     [
      "Crafting",
-     "oils the lock and turns the key, and the spell breaks",
+     "snaps the lock of the collar with pliers, and he joins the squad for the next fight",
      "Work"
     ]
    ],
@@ -351,7 +351,7 @@
     "Guards' parlour",
     "Purple lamp corridor"
    ],
-   "after": "He sits on the ground with clear eyes, rubbing his neck and smiling, the open collar beside him."
+   "after": "He stands there with clear eyes and both fists raised, the collar trampled flat beside the broken whip."
   },
   {
    "name": "Slapping gloves",

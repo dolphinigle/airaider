@@ -356,18 +356,18 @@
    "classic": "drum that calls"
   },
   {
-   "name": "Angry little lights",
-   "concept": "A little wooden spirit house on a post, its roof broken, angry red lights shooting out of it like burning arrows right across the path.",
+   "name": "Slamming tree roots",
+   "concept": "Thick roots rearing up out of the ground like snakes and slamming down on everybody who walks along the path.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "mends the roof, and the lights go home",
+     "pins them down with strong wooden pegs",
      "Work"
     ],
     [
      "Magic",
-     "puts the roof back together with a spell, and the lights calm down",
+     "holds them down with a spell and pegs them to the ground",
      "Attack"
     ]
    ],
@@ -378,7 +378,7 @@
     "Hollow of lights",
     "Stepping stone brook"
    ],
-   "after": "The roof is whole again, and warm golden light shines quietly out of the little windows."
+   "after": "The roots lie flat and still, pinned to the ground with wooden pegs."
   },
   {
    "name": "Singing drunk druid",

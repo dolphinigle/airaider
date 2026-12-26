@@ -380,18 +380,18 @@
    "classic": "spiked log"
   },
   {
-   "name": "Messenger with hurt leg",
-   "concept": "A grim wolfkin warrior with a hurt leg, leaning on a red message stick, shouting for the chief and pointing at the strangers.",
+   "name": "Healed messenger",
+   "concept": "A healer woman laying glowing hands on the bandaged leg of a huge wolfkin messenger, who is already getting up and lifting his axe.",
    "kind": "person",
    "skills": [
     [
      "Doctor",
-     "bandages his leg and orders him to rest",
-     "Work"
+     "tells her that such a leg needs a week of rest and a much bigger bandage",
+     "Talk"
     ],
     [
      "Leadership",
-     "tells him that he has run enough, and ties up his leg",
+     "tells them both that he has run enough, and sends him to bed",
      "Talk"
     ]
    ],
@@ -402,22 +402,22 @@
     "Lane between the walls",
     "Below the green hill"
    ],
-   "after": "He sits on the ground with a relieved face, his leg in a clean bandage and the red stick beside him.",
+   "after": "He lies on the ground with a relieved face and one giant bandage around his leg, the axe under his head, and she covers him up.",
    "classic": "wounded messenger"
   },
   {
-   "name": "War lizard",
-   "concept": "A giant striped lizard with a horn on its nose and a spiked collar on the path, biting at whoever comes along.",
-   "kind": "animal",
+   "name": "Chariot with spinning knives",
+   "concept": "A war chariot propped up on two logs, the long knives on its spinning wheels slashing at everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Magic",
-     "cools it down with a spell of frost, for a cold lizard falls asleep",
+     "Melee",
+     "thrusts a thick pole between the spokes",
      "Attack"
     ],
     [
-     "Survival",
-     "pours cold water over it, for a cold lizard falls asleep",
+     "Roguery",
+     "pushes a pole between the spokes from behind",
      "Work"
     ]
    ],
@@ -429,7 +429,7 @@
     "Ditch of stakes",
     "War boar pens"
    ],
-   "after": "It lies curled up asleep with its nose under its tail."
+   "after": "The wheels stand still, a thick pole stuck between their spokes."
   },
   {
    "name": "Gate with totem arms",

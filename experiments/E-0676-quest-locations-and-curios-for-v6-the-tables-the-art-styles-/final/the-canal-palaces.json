@@ -359,18 +359,18 @@
    "after": "There are only crumbs and one single cherry on the silver stand."
   },
   {
-   "name": "Guard in a sedan chair",
-   "concept": "A golden sedan chair with its door open, a fat devil guard snoring on its silk cushions, his sword leaning outside.",
+   "name": "Lion cannon and boat",
+   "concept": "A fat bronze cannon shaped like a roaring lion, its mouth right in front of the devil guards' golden boat, which rests on two trestles.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "shuts the door and bars it with his own sword",
+     "mends its broken lock and fires",
      "Work"
     ],
     [
      "Melee",
-     "kicks the door shut and rams his own sword through its handles",
+     "strikes its stiff hammer with one hard blow, and it fires",
      "Attack"
     ]
    ],
@@ -381,7 +381,7 @@
     "Dark canal",
     "Narrow back canal"
    ],
-   "after": "The door of the sedan chair is barred with his own sword, and his furious face looks out of the window."
+   "after": "The lion's mouth smokes, and of the golden boat only splinters and one lantern are left."
   },
   {
    "name": "Bursting wine glasses",

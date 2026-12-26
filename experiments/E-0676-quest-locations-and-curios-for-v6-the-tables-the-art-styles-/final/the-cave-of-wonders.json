@@ -330,18 +330,18 @@
    "after": "The cushions are pressed flat, the fans hang still and the bowl is empty."
   },
   {
-   "name": "Cat idol charming swords",
-   "concept": "A golden cat idol with blazing eyes, pouring red magic light over six of the guards' swords, which glow brighter and brighter.",
-   "kind": "thing",
+   "name": "Carpet around a guard",
+   "concept": "A red flying carpet that has wrapped itself tightly around an armed guard, only his cross face and pointed shoes sticking out.",
+   "kind": "person",
    "skills": [
     [
-     "Spirit",
-     "puts out the fire in its eyes with a holy light",
-     "Attack"
+     "Lore",
+     "whispers the word for tighter to it in its old language",
+     "Talk"
     ],
     [
-     "Lore",
-     "reads the spell on its foot backwards, and its eyes go out",
+     "Tailoring",
+     "sews the edge of the carpet shut while it holds him",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Cave of open geodes",
     "White stone bridge gorge"
    ],
-   "after": "The eyes of the idol are dark, and the six swords in the rack are rusty and bent."
+   "after": "The carpet stands there as one thin, tight roll with a pleased wave of its tassels, and only two pointed shoes look out."
   },
   {
    "name": "Whirl of sharp jewels",
@@ -405,18 +405,18 @@
    "after": "He sits quietly on his cushion with wide eyes and folded hands, the horn on the ground in front of him."
   },
   {
-   "name": "Lizard with a ruby back",
-   "concept": "A grey lizard as big as a pony with rubies along its back, lunging and snapping its teeth at everybody who walks past.",
-   "kind": "animal",
+   "name": "Thief in an oil jar",
+   "concept": "A tall clay jar with its lid lifted, a thief's arm reaching out and hitting everybody who passes on the head with a cudgel.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "rubs the soft spot under its chin until its eyes close",
-     "Work"
+     "Melee",
+     "knocks the arm back into the jar and puts a heavy stone on the lid",
+     "Attack"
     ],
     [
-     "Doctor",
-     "pulls a splinter of ruby out of its sore gums",
+     "Roguery",
+     "claps the lid shut from behind and puts a heavy stone on it",
      "Work"
     ]
    ],
@@ -424,11 +424,11 @@
     "danger: one injury"
    ],
    "rooms": [
-    "Liquid silver lake",
+    "Forty thieves' camp",
     "Cave of falling sand",
-    "White stone bridge gorge"
+    "Liquid silver lake"
    ],
-   "after": "It lies with its chin flat on the ground and its eyes half closed, quite content."
+   "after": "The lid is shut, with a heavy stone on top, and nothing moves."
   },
   {
    "name": "Listening stone door",

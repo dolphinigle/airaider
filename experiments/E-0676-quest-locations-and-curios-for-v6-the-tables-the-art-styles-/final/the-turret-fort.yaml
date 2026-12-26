@@ -146,15 +146,15 @@ curios:
   rooms: [Powder cellar, Cannonball store]
   after: "Only four bent iron legs stick out of the black, smoking box."
   classic: box of bombs
-- name: Wild rivet machine
-  concept: An iron machine with a long snout for building towers, spitting red-hot rivets in all directions by itself.
+- name: Stamping machine
+  concept: An iron machine on two legs with blocks of iron for feet, stamping the path flat, and everybody who walks on it.
   kind: thing
   skills:
-  - [Smithing, "knocks the bolt out of its neck, and the snout drops", Work]
-  - [Melee, beats its snout down with a great hammer, Attack]
+  - [Smithing, knocks the bolts out of its knees, Work]
+  - [Melee, breaks both its knees with a great hammer, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Iron wall top, Iron fort gate]
-  after: The snout hangs straight down, with one last cold rivet stuck in it.
+  after: The machine sits on the ground, its two iron feet stretched out before it.
 - name: Armour with alarm bell
   concept: An empty suit of armour with red light in its helmet, holding the rope of a big alarm bell in a wooden frame.
   kind: thing

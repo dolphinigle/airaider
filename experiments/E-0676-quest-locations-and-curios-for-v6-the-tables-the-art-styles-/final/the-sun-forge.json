@@ -330,17 +330,17 @@
   },
   {
    "name": "Star iron whetstone",
-   "concept": "A great round whetstone of black star iron in a wooden frame with a crank, small blue sparks running over it.",
+   "concept": "A great round whetstone of black star iron, blue sparks leaping from it onto a sword that has just cut an anvil in two.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "sharpens everyone's weapons until they cut iron",
+     "sharpens everyone's weapons until they cut iron too",
      "Work"
     ],
     [
      "Survival",
-     "turns the crank and gives every blade and arrow a deadly edge",
+     "turns the crank and gives every blade and arrow the same edge",
      "Work"
     ]
    ],
@@ -351,22 +351,22 @@
     "Gallery of glowing blades",
     "Frosty night side"
    ],
-   "after": "The whetstone is plain dull grey, with deep grooves in its edge, and no more sparks run over it.",
+   "after": "The whetstone is plain dull grey without a spark, and only the two halves of the anvil lie beside it.",
    "classic": "whetstone"
   },
   {
-   "name": "Wild bellows",
-   "concept": "A leather bellows as big as a cow, pumping by itself and blowing a storm of nails and iron splinters right across the path.",
+   "name": "Runaway grindstone",
+   "concept": "A grindstone twice as high as a person, spinning in a shower of sparks and rolling to and fro over everybody on the path.",
    "kind": "thing",
    "skills": [
     [
      "Melee",
-     "stabs a long slit into the leather, and the air rushes out",
+     "knocks it over with one mighty blow from the side",
      "Attack"
     ],
     [
-     "Crafting",
-     "takes out the air valve at the back",
+     "Athletics",
+     "runs beside it and throws it over with one push",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Forge of flying tools",
     "Frosty night side"
    ],
-   "after": "The bellows lie flat on the ground with all their air gone, and not one nail flies any more."
+   "after": "The huge grindstone lies flat on its side and does not turn any more."
   },
   {
    "name": "Brass watchdog",

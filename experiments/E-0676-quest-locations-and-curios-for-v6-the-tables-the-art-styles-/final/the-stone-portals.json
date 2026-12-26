@@ -331,19 +331,19 @@
    "after": "He kneels there with a friendly smile and his palms together, the little jars on his tray empty."
   },
   {
-   "name": "Gate behind the guards",
-   "concept": "A small stone gate that opens right behind the fairy guards' camp, where they sit at dinner, unarmed, with their backs turned.",
-   "kind": "thing",
+   "name": "Giant's hand in a gate",
+   "concept": "A giant's hand reaching out of a small stone gate, holding a kicking fairy guard upside down by one boot.",
+   "kind": "person",
    "skills": [
     [
      "Ranged",
-     "shoots at the guards from behind, and they run for their lives",
+     "shoots the other guards' hats towards it, and it grabs whoever runs after them",
      "Attack"
     ],
     [
      "Survival",
-     "throws a bundle of smoking wet leaves into the middle of the camp",
-     "Work"
+     "shows it by signs where the other guards are hiding",
+     "Talk"
     ]
    ],
    "holds": [
@@ -353,7 +353,7 @@
     "Cave of lost things",
     "Gate carvers' cave"
    ],
-   "after": "The gate shows the same camp without anybody in it, only overturned stools and lost helmets."
+   "after": "The giant's hand holds four sulking fairy guards in one bunch, like flowers."
   },
   {
    "name": "Gate full of arrows",
@@ -407,18 +407,18 @@
    "after": "The gate beside her is dark and empty, and she stands there pouting with folded arms."
   },
   {
-   "name": "Bad-tempered rhinoceros",
-   "concept": "A furious grey rhinoceros, fresh out of one of the gates, standing on the path and thrusting its long horn at whoever walks by.",
-   "kind": "animal",
+   "name": "Stabbing flying key",
+   "concept": "An iron key as long as an arm, flying about on the path and jabbing at everybody who passes to unlock them.",
+   "kind": "thing",
    "skills": [
     [
-     "Athletics",
-     "jumps out of its way again and again, until it is too tired to charge",
+     "Smithing",
+     "holds out a big open padlock, and the key goes in",
      "Work"
     ],
     [
-     "Survival",
-     "knows how badly it sees, and stands like a tree until it forgets everybody",
+     "Roguery",
+     "lures it into a big old padlock",
      "Work"
     ]
    ],
@@ -429,11 +429,11 @@
     "Jungle gate",
     "Waterfall gate"
    ],
-   "after": "It lies on its belly with its legs tucked in and blinks sleepily."
+   "after": "It sticks in a big old padlock on the ground and does not move."
   },
   {
    "name": "Honest guard and lying guard",
-   "concept": "Two fairy knights, one in white and one in black armour, blocking the way and pointing in opposite directions, for one of them always lies.",
+   "concept": "Two fairy knights, one white, one black, filling a narrow gate with their shields side by side and pointing in opposite directions.",
    "kind": "person",
    "skills": [
     [

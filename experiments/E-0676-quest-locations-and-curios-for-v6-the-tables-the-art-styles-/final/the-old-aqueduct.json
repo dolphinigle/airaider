@@ -334,18 +334,18 @@
    "after": "Only crumbs, olive stones and a rind of cheese are left on the barrel."
   },
   {
-   "name": "Drunk knight",
-   "concept": "A huge knight of the King, dead drunk on a bench among a dozen empty wine jugs, his sword stuck in a big cheese.",
+   "name": "Doctor with giant syringe",
+   "concept": "A tiny old village doctor holding up a gigantic syringe, and a huge knight of the King just fainting at the sight of it.",
    "kind": "person",
    "skills": [
     [
-     "Tailoring",
-     "sews his cloak to the bench and takes his sword",
+     "Doctor",
+     "fills the syringe with sleeping potion for her, and she goes to see all the other knights",
      "Work"
     ],
     [
-     "Doctor",
-     "stirs sleeping drops into his last cup and takes his sword",
+     "Tailoring",
+     "lends her the longest needle of all, and she goes to see all the other knights",
      "Work"
     ]
    ],
@@ -357,21 +357,21 @@
     "Grape-treading yard",
     "Washing place"
    ],
-   "after": "He lies snoring on the bench with a jug over his head, and where his sword was there is only a hole in the cheese."
+   "after": "She blows on her syringe with a pleased smile, and two huge knights lie flat before her."
   },
   {
-   "name": "Bubbling grape tub",
-   "concept": "A big wooden tub of crushed grapes, boiling over and shooting jets of scalding purple juice right across the way.",
+   "name": "Hammering waterfall",
+   "concept": "A cracked stone pillar twice as high as a person, water crashing from its top so hard that it smashes the path below.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "calms it with a spoonful of chalk",
+     "closes the crack with a mortar that hardens at once",
      "Work"
     ],
     [
      "Magic",
-     "cools it down with a frost spell",
+     "closes the crack with a spell",
      "Attack"
     ]
    ],
@@ -383,7 +383,7 @@
     "Washing place",
     "Cowshed arch"
    ],
-   "after": "The grapes lie still and dark in the tub, without any foam or steam."
+   "after": "The crack in the pillar is closed, and not one drop comes down."
   },
   {
    "name": "Alarm windmill",

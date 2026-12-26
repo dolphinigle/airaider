@@ -330,18 +330,18 @@
    "after": "The stove is cold, and only fish bones are left in the pan."
   },
   {
-   "name": "Rusty guards in a tub",
-   "concept": "Two iron guards with angry red eyes in a big tub of water, so rusty that one axe arm has already fallen off.",
+   "name": "Water cannon and guards",
+   "concept": "A brass water cannon on wheels, full and dripping, its mouth right in front of two rusty iron guards asleep on their feet.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "calls a warm salty rain, and they rust to pieces",
+     "sends the whole force of the lake through it",
      "Attack"
     ],
     [
      "Lore",
-     "knows how salt feeds rust, and pours a sackful into the tub",
+     "knows which of its three valves opens it, and turns that one",
      "Work"
     ]
    ],
@@ -352,7 +352,7 @@
     "Pump hall",
     "Tunnel in the dam"
    ],
-   "after": "Only two heaps of red rust and two old helmets are left in the tub."
+   "after": "The water cannon drips, and before it lie only two heaps of red rust with two old helmets on top."
   },
   {
    "name": "Leaking gas pipe",
@@ -406,18 +406,18 @@
    "after": "The fire under the boiler is out, and no steam comes from the whistle."
   },
   {
-   "name": "Angry giant beaver",
-   "concept": "A beaver as big as a bear on a gnawed beam, snapping its far too long orange teeth at everyone's legs.",
-   "kind": "animal",
+   "name": "Wild pump handle",
+   "concept": "An iron water pump as high as a person, its long handle beating up and down by itself and hitting everybody who passes.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "strokes its head until it holds still and files its teeth short",
+     "Tailoring",
+     "ties the handle down with a strong strap",
      "Work"
     ],
     [
-     "Doctor",
-     "files its teeth short, for such long ones hurt",
+     "Athletics",
+     "hangs on to the handle and ties it down",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Foot of the dam",
     "Sluice gates"
    ],
-   "after": "It sits on the beam with short, neat teeth and a contented smile."
+   "after": "The handle is tied down fast, and only a few drops fall from the pump."
   },
   {
    "name": "Workers' turnstile",

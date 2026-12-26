@@ -332,18 +332,18 @@
    "after": "The barrel is empty, and the tin plates are licked clean."
   },
   {
-   "name": "Ship's bell",
-   "concept": "A big ship's bell in a wooden frame, humming with golden light, and a ghost sailor cowering before it with both hands over his ears.",
-   "kind": "thing",
+   "name": "Ginger ship's cat",
+   "concept": "A big ginger ship's cat, hissing with its fur on end, two armed ghost sailors clinging to each other in fear of it.",
+   "kind": "animal",
    "skills": [
     [
-     "Smithing",
-     "straightens its bent clapper and rings it with full force",
+     "Animal Handling",
+     "scratches it behind the ears, and it comes along to chase the other ghosts",
      "Work"
     ],
     [
-     "Spirit",
-     "blesses it and rings it with full force",
+     "Cooking",
+     "gives it a fried herring, and it comes along to chase the other ghosts",
      "Work"
     ]
    ],
@@ -354,7 +354,7 @@
     "Bow of the ship",
     "Seaweed deck"
    ],
-   "after": "The bell swings wide in its frame, bright and golden, and the ghost sailor is gone."
+   "after": "The cat sits there with its tail raised high and ready to go, and two cutlasses and two caps lie before it."
   },
   {
    "name": "Loose cannon",
@@ -434,7 +434,7 @@
   },
   {
    "name": "Fallen mast",
-   "concept": "A thick broken mast lying right across the way in a tangle of ropes and torn sail.",
+   "concept": "A broken mast in a tangle of ropes, spars and torn sails, higher than a person, lying right across the way.",
    "kind": "thing",
    "skills": [
     [

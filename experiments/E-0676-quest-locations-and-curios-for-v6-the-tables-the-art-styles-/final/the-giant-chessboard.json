@@ -329,18 +329,18 @@
    "after": "Only an empty plate with black and white crumbs is left on the stone table."
   },
   {
-   "name": "Golems in chess box",
-   "concept": "A big wooden chess box lined with green velvet, its lid wide open, two stone golem guards asleep in it like chess pieces.",
-   "kind": "thing",
+   "name": "Chained white queen",
+   "concept": "A living white stone queen from the chessboard, chained to a stone block, the broken head of a golem guard under her foot.",
+   "kind": "person",
    "skills": [
     [
      "Magic",
-     "slams the lid shut with a spell and locks it",
+     "opens the lock with a spell, and she marches off against the golems",
      "Attack"
     ],
     [
      "Spirit",
-     "lays a holy sleep on them and locks the lid",
+     "wakes her old fighting spirit, and she bursts the chain",
      "Attack"
     ]
    ],
@@ -351,7 +351,7 @@
     "Inside the white tower",
     "Stone bishop's chapel"
    ],
-   "after": "The chess box is shut tight and locked, with one stone foot sticking out from under the lid."
+   "after": "She stands free in front of the block with raised sword and crown held high, the broken chain at her feet."
   },
   {
    "name": "Fighting stone pawns",
@@ -379,18 +379,18 @@
    "after": "The two pawns have turned their backs on each other in silence, with their stones on the ground."
   },
   {
-   "name": "Turning stone horses",
-   "concept": "Four stone horse heads back to back on a round base, their eyes glowing red, whinnying at the squad to wake the guards.",
+   "name": "Pawn hatching a knight",
+   "concept": "A round black stone pawn cracking open like an egg, a much bigger stone knight with a sword already climbing out of it.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "cuts leather blinkers and buckles them on",
+     "puts three iron hoops around the pawn and hammers them tight",
      "Work"
     ],
     [
      "Tailoring",
-     "sews blinkers of thick cloth over their eyes",
+     "laces it shut with three broad leather belts",
      "Work"
     ]
    ],
@@ -401,7 +401,7 @@
     "Row of white pawns",
     "Inside the white tower"
    ],
-   "after": "The four horse heads stand still with their mouths shut, with blinkers over their eyes."
+   "after": "The pawn is held shut by three tight bands, and only the tip of a sword sticks out of the crack."
   },
   {
    "name": "Strict stone bishop",

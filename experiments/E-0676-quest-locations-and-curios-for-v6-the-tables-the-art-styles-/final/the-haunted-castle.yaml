@@ -157,14 +157,14 @@ curios:
   rooms: [Great chandelier hall, "Queen's grey bedroom"]
   after: All the knives and forks lie still on the table between the plates.
 - name: Dead king on his throne
-  concept: A withered see-through king with burning eyes on a carved throne, one hand raised to call his guards.
+  concept: "A withered see-through king with burning eyes on a carved throne, pulling an armed ghost knight up out of the ground on a glowing chain."
   kind: person
   skills:
   - [Lore, greets him with the right old words of the court, Talk]
   - [Leadership, presents the squad to him as his new knights, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Great chandelier hall, "Minstrels' room"]
-  after: He leans back on his throne with half-closed eyes, his hand resting in his lap.
+  after: "He leans back on his throne with half-closed eyes, his hands resting in his lap, and the knight and the chain are gone."
   classic: dead king on his throne
 - name: Headless suit of armour
   concept: A suit of armour with its helmet under one arm, chopping with a great axe at everybody who passes.

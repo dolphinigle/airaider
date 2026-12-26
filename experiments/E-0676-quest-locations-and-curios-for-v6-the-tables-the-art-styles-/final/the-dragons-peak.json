@@ -355,18 +355,18 @@
    "classic": "dragon-slaying lance"
   },
   {
-   "name": "Poison smoke rock",
-   "concept": "A low black rock, split open, thick yellow poison smoke shooting out of the crack right across the way.",
+   "name": "Endless rockslide",
+   "concept": "A steep heap of loose black stones, twice as high as a person, sliding down over the path in one wave after another.",
    "kind": "thing",
    "skills": [
     [
      "Mining",
-     "hammers a heavy stone tightly into the crack",
+     "props it up with thick beams, as in every mine",
      "Work"
     ],
     [
      "Athletics",
-     "heaves a heavy stone onto the crack",
+     "rams a row of thick beams into the ground before it",
      "Work"
     ]
    ],
@@ -377,11 +377,11 @@
     "Steaming rocks",
     "Kobold cliff doors"
    ],
-   "after": "A heavy stone sits tightly on the crack, and no smoke comes out."
+   "after": "A fence of thick beams holds the whole heap back, and not one stone slides any more."
   },
   {
-   "name": "Beacon keeper",
-   "concept": "A dragonkin woman with a burning torch, standing beside an iron basket of dry wood on a pole, ready to call the dragon.",
+   "name": "Breakfast for a dragon",
+   "concept": "A dragonkin woman holding a whole roast ox under the nose of a sleeping red dragon, which is just opening one glowing eye.",
    "kind": "person",
    "skills": [
     [
@@ -391,7 +391,7 @@
     ],
     [
      "Magic",
-     "blows out her torch with an icy wind",
+     "blows the smell away with an icy wind and freezes the roast hard",
      "Attack"
     ]
    ],
@@ -402,22 +402,22 @@
     "Kobold cliff doors",
     "Clawed cliff"
    ],
-   "after": "She stands with folded arms beside the unlit basket, and the dead torch lies at her feet."
+   "after": "The dragon sleeps on with both eyes shut, and she sits beside it on the cold roast with folded arms."
   },
   {
-   "name": "Angry mountain ram",
-   "concept": "A big white ram with huge curled horns in the middle of the way, butting everybody who passes with its lowered head.",
-   "kind": "animal",
+   "name": "Snow whirlwind",
+   "concept": "A whirlwind of snow as high as a person, dancing to and fro on the path and flinging everybody who passes into the air.",
+   "kind": "thing",
    "skills": [
     [
-     "Animal Handling",
-     "scratches it between the horns until it grunts happily",
+     "Nature",
+     "whistles the wind into an open sack and closes it",
      "Work"
     ],
     [
-     "Intimidation",
-     "roars louder than any ram until it gives in",
-     "Angry"
+     "Tailoring",
+     "catches it in a big sack and sews it shut",
+     "Work"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Wind-bent pines",
     "Black mountain lake"
    ],
-   "after": "It has lain down with its legs folded under it, calmly chewing."
+   "after": "A fat round sack stands there, firmly closed and trembling a little."
   },
   {
    "name": "Great boulder",
