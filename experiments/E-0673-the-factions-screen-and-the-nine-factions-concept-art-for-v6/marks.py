@@ -1,18 +1,6 @@
-"""Round 20: the factions' marks in all their colours again (golden lion, black lantern ...): lifted off E-0670's first round emblems, given one dark outline -> raw/marks/mark-<id>.webp (for the cloth) and emblem-<id>.webp (the same on a disc of the final cloth colour). python3 marks.py"""
-import glob, os, numpy as np
-from PIL import Image
-from scipy import ndimage as nd
-D = glob.glob('../E-0670-*')[0] + '/raw/cut/'; os.makedirs('raw/marks', exist_ok=True); INK = np.array([42, 28, 20.])
-K = dict(jarldom=('f-3-0', (158, 199, 220)), kingdom=('f-0-1', (35, 52, 104)), empire=('f-3-1', (175, 51, 40)), isles=('f-0-3', (243, 163, 16)), tribes=('f-1-0', (119, 84, 65)), bazaar=('f-1-1', (112, 64, 99)), woods=('f-1-2', (178, 214, 126)), throne=('f-3-2', (44, 40, 40)), horde=('f-2-0', (30, 74, 44)))
-for k, (f, cloth) in K.items():
-    a = np.asarray(Image.open(D + f + '.webp').convert('RGBA')).astype(float); H, W = a.shape[:2]; yy, xx = np.mgrid[:H, :W]; ys, xs = np.where(a[..., 3] > 200); cx, cy, R = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2, (xs.max() - xs.min()) / 2; d = np.hypot(xx - cx, yy - cy) / R
-    rgb = a[..., :3]; q = rgb[(d > .74) & (d < .86)]; u, n = np.unique((q // 16).astype(int), axis=0, return_counts=True); c = np.median(q[np.abs(q - (u[n.argmax()] * 16 + 8)).max(1) < 24], 0); sm = nd.median_filter(rgb, (3, 3, 1)); like = (np.abs(sm - c).max(2) < (30 if k in ('throne', 'horde') else 40)) & (d < .9)
-    L, m = nd.label(like); A = nd.sum(like, L, range(1, m + 1)); ground = np.isin(L, [i + 1 for i in range(m) if A[i] > (260 if k != 'throne' else 2500)]); mark = (d < .86) & ~ground; mark = nd.binary_opening(mark, iterations=2); L, m = nd.label(mark); A = nd.sum(mark, L, range(1, m + 1)); mark = np.isin(L, [i + 1 for i in range(m) if A[i] > max(220, .01 * A.max())]); ring = nd.maximum(d, L, range(1, m + 1))
-    if k == 'woods': rgb = np.where(mark[..., None], rgb * [.62, .72, .62], rgb) # the leaf darker than its light cloth
-    if k == 'empire': z = nd.gaussian_filter((mark & (rgb[..., 0] - rgb[..., 1] > 55)).astype(float), .6)[..., None]; rgb = rgb * (1 - z) + np.array([246, 120, 62]) * z # the ribs glow, so that they show when small
-    P = 14; mk = np.pad(mark, P); col = np.pad(rgb, ((P, P), (P, P), (0, 0))); out = nd.binary_dilation(mk, iterations=5); al = nd.gaussian_filter(out.astype(float), .8); w = nd.gaussian_filter(nd.binary_erosion(mk, iterations=1).astype(float), .8)[..., None]; px = col * w + INK * (1 - w); o = Image.fromarray(np.concatenate([px, al[..., None] * 255], 2).clip(0, 255).astype('u1')); b = o.getchannel('A').point(lambda v: 255 * (v > 30)).getbbox(); o.crop(b).save(f'raw/marks/mark-{k}.webp', lossless=True)
-    far = (np.abs(sm - c).max(2) < 60) & (d >= .84) & (d < .985); far = nd.binary_opening(far) if k in ('jarldom', 'woods') else far & False; t = nd.gaussian_filter((ground | nd.binary_dilation(far) & ~nd.binary_dilation(mark, iterations=2) & (d < .985)).astype(float), .7)[..., None]; g = (rgb @ [.3, .59, .11]) / max(c @ [.3, .59, .11], 1); g = 1 + (g - 1).clip(-.3, .3) * (.4 if c.mean() < 60 else 1); e = rgb * (1 - t) + np.array(cloth) * g[..., None] * t; Image.fromarray(np.concatenate([e, a[..., 3:]], 2).clip(0, 255).astype('u1')).save(f'raw/marks/emblem-{k}.webp', lossless=True)
-    print(k, 'disc', c.round().tolist(), 'mark %.0f%% of the disc' % (100 * mark.sum() / (d < .86).sum()), 'size', o.crop(b).size)
-s = Image.new('RGB', (9 * 214, 440), '#e8e0cc')
-for i, (k, (_, c)) in enumerate(K.items()): t = Image.new('RGB', (210, 210), c); m = Image.open(f'raw/marks/mark-{k}.webp'); m.thumbnail((180, 180)); t.paste(m, ((210 - m.width) // 2, (210 - m.height) // 2), m); s.paste(t, (i * 214, 0)); e = Image.open(f'raw/marks/emblem-{k}.webp').resize((210, 210), Image.LANCZOS); s.paste(e, (i * 214, 225), e)
-s.save('/tmp/claude-1000/s/918881285458/scratchpad/pens/marks3.png')
+"""The nine factions' accepted marks (point 2714, drawn in E-0670) -> raw/marks/mark-<id>.webp (for the cloth) and emblem-<id>.webp (on its disc). The stand-ins cut by code (point 2707) are in git. python3 marks.py"""
+import glob, json, shutil
+X = glob.glob('../E-0670-*')[0] + '/'; W = json.load(open(X + 'where.json'))
+N = dict(jarldom='Northern Jarldom', kingdom='Western Kingdom', empire='Eastern Empire', isles='Southern Isles', tribes='Wolfkin Tribes', bazaar='Catfolk Bazaar', woods='Elven Woods', throne='Dragon Throne', horde='Orc Horde')
+for k, n in N.items():
+    for a, b in (('mark', 'Faction marks'), ('emblem', 'Factions')): shutil.copy(f'{X}raw/cut/{W[f"{b} / {n}"]}.webp', f'raw/marks/{a}-{k}.webp')

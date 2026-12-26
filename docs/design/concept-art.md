@@ -191,9 +191,9 @@ Final concept pictures of two screens, drawn as the finished game would show the
 
 ### The fort screen (6)
 
-**To be redone (point 2656): its top bar solid and in the paper style, as on the production buildings' screens, and the rest of its interface in our paper style too.**
+**The top bar is the paper one of every screen ("The top bar", below); everything else stays see-through over the painted fort (point 2722):** "make the TOP BAR paper. the rest should remain as before". Accepted (point 2723: "look good."). The pictures are the ones before with only the bar changed (E-0677 `mock/bar.cjs`).
 
-The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked for the final versions, pt 2079). The fort painting fills the screen and runs under a thin interface with no wooden backs, only a dark see-through shade (pt 2074): the top bar carries v5's numbers (the date and the next upcoming event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week; pt 2067); the menus are an icon strip at the left whose hovered button extends with its word (pt 2074); the layer switch alone sits at the fort's top right under the top bar (pt 2074); the goods are RimWorld's see-through column at the right, all the way down, with the weekly change and v5's shortage and out marks, the full list opening over the screen (pts 2067, 2071, 2076, 2077); the units are cards along the bottom from the left edge, in one or two rows, with the quest selector's filters and one sort at the tray's left, the active sort's stat on each card, level and workplace on the face (pts 2071, 2074, 2077). The early game hides what is not yet relevant: menus locked with a padlock and a hover reason, no Terror, Control or captives (pt 2077). How it got there: research into how other games lay this screen out (E-0624 `research-goods.md`, `research-hud.md`; the world gets about 90% of the screen, pt 2065).
+The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked for the final versions, pt 2079). The fort painting fills the screen and runs under a thin interface with no wooden backs, only a dark see-through shade (pt 2074), but for the paper top bar: it carries v5's numbers (the date and the next upcoming event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week; pt 2067); the menus are an icon strip at the left whose hovered button extends with its word (pt 2074); the layer switch alone sits at the fort's top right under the top bar (pt 2074); the goods are RimWorld's see-through column at the right, all the way down, with the weekly change and v5's shortage and out marks, the full list opening over the screen (pts 2067, 2071, 2076, 2077); the units are cards along the bottom from the left edge, in one or two rows, with the quest selector's filters and one sort at the tray's left, the active sort's stat on each card, level and workplace on the face (pts 2071, 2074, 2077). The early game hides what is not yet relevant: menus locked with a padlock and a hover reason, no Terror, Control or captives (pt 2077). How it got there: research into how other games lay this screen out (E-0624 `research-goods.md`, `research-hud.md`; the world gets about 90% of the screen, pt 2065).
 
 | File | Shows |
 |---|---|
@@ -276,7 +276,7 @@ Accepted (D-1103 point 2555). Both pictures are drawn from the working screens, 
 | ![Its upgrades](../img/concept-art/screens/building-3-smithy-upgrades.jpg) `screens/building-3-smithy-upgrades.jpg` | The smithy's upgrades at III (`#smithy-ups-c-3`) |
 
 Of 1920 x 1080:
-- **Top, 60: the game's top bar, on every screen:** "The top bar", below. **No building's sheet shows gold or Prestige.** Sheets are cut straight with a thin printed line, never torn (point 2662).
+- **Top, 48: the game's top bar, on every screen:** "The top bar", below. **No building's sheet shows gold or Prestige.** Sheets are cut straight with a thin printed line, never torn (point 2662).
 - **Left, 1156 wide under the bar: the room's own picture** (E-0648, accepted), free: only the building's name and its tier banner lie on it. In the game the workers' sprites stand in it. The Embassy has its nine factions here.
 - **Bottom: the workers** on a sheet of paper, upright rarity cards of 134 x 182 (17% of the height): face, level, name, work; away or at rest greyed with a sign; then the free place and the price of one more. The card is E-0670's `k1..5.webp` with its middle taken shorter by code, not squashed.
 - **Between: an upright carved strip, 56 wide,** its ornament the building's (wheat and sickle for the farm), **its ground in the tier's colour**, recoloured by code.
@@ -294,16 +294,16 @@ Of 1920 x 1080:
 
 ![The top bar](../img/concept-art/screens/top-bar.jpg)
 
-`screens/top-bar.jpg`, 1920 x 60 each. Code: [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `join7.py` (things cut from the drawing `raw/pics/bar-p.png`, numbers set from its own digits).
+`screens/top-bar.jpg`, 1920 x 48 each (thinner since point 2723). Code: [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `join7.py` (things cut from the drawing `raw/pics/bar-p.png`, numbers set from its own digits).
 
-- **One solid strip of paper, 60 high; big drawn woodcut things, each with its own shape and colour, its number beside it.** Never a row of small even icons with plain numbers: refused twice (points 2664, 2678).
+- **One solid strip of paper, 48 high; big drawn woodcut things, each with its own shape and colour, its number beside it.** Never a row of small even icons with plain numbers: refused twice (points 2664, 2678).
 - **Left to right, thin lines between the groups:** the season's leaf with the week, the next raid (swords, "2 WK" in red) | Prestige tier on a shield, gold, free Prestige with the week's change and the grace weeks (small hourglass) | manpower, Morale | Terror, captives against cells, Control against Defiance | injured, about to leave | settings | End Week.
 - **Under free Prestige a slim bar to the next reward** (point 2711): dark purple what is held since the last one, lighter what this week adds, a small gift at its end.
 - **Control and Defiance:** crossed chains, 12, ">", 9, a fist breaking its rope; when the thralls are not held the sign turns to a red "<". No tug of war (point 2692).
 - **The week's change** stands small after its number, green up, red down; gold has none (it cannot be counted ahead, point 2675). A name and a sentence on hover for every thing.
 - **End Week** is a carved red button that fills the bar's whole height at the right end.
-- **Even gaps** (about 21 px, twice that round a line). **When the bar is so full that they would fall under 9, all numbers go one size down together** (28 to 25 px, the small ones 18 to 16).
-- What the company does not have yet is left out (no Terror, Control or captives before the first thrall).
+- **Even gaps** (about 30 px, twice that round a line). **When the bar is so full that they would fall under 9, all numbers go one size down together** (27 to 25 px, the small ones 17 to 16).
+- What the company does not have yet is left out (no Terror, Control or captives before the first thrall); the few things then stand together at the left, only the settings beside End Week.
 - *Open:* what stands in the leaf's place in winter, spring and summer (the mural was refused, point 2705).
 
 ### The Embassy, with the factions
@@ -320,7 +320,7 @@ Of 1920 x 1080:
 - **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's, with Back.
 - **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
 - **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
-- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). *The marks on these pictures are stand-ins:* the icon maker draws them (points 2709, 2713), then the pictures are saved again.
+- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). The marks are the icon maker's, accepted (point 2714).
 
 ### The other building screens (11), the rooms and the cells
 
