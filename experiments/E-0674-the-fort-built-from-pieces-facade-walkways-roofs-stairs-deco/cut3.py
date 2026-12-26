@@ -49,9 +49,24 @@ def more():
         im = Q.load('stair1'); o = Image.open(f'{O}/stair-1.webp')
         for n in range(3): c = im.crop((40+n*550, 8, 40+n*550+o.width, 8+o.height)); Q.save(c, f'stair-{3+n}', *KIT['stair-1'][2:], K, 94)
     return K
+EXT = 170
+def beams():   # each ceiling beam runs on past its room, over the walls beside it: its own end mirrored, without the braces; the page clips it where the next beam begins
+    K = {}
+    for p in ('', 't2-'):
+        for k in ('brace-a', 'brace-a2', 'brace-a3', 'brace-deep', 'brace-deep2', 'brace-deep3'):
+            f = f'{O}/{p}{k}.webp'
+            if not os.path.exists(f) or p+k not in KIT: continue
+            a = np.asarray(Image.open(f).convert('RGBA'))
+            if a.shape[1] > 1300: a = a[:, EXT:EXT+1280]
+            m = a[..., 3] > 128; low = int(np.flatnonzero(m.mean(1) > .9)[-1])+1; e = a[:, 260:260+EXT].copy(); e[low:] = 0; o = np.zeros((a.shape[0], 1280+2*EXT, 4), 'uint8'); o[:, EXT:-EXT] = a; o[:, :EXT] = e[:, ::-1]; o[:, -EXT:] = a[:, 1280-260-EXT:1280-260][:, ::-1]; o[low:, -EXT:] = 0
+            w = 14; t = np.linspace(0, 1, w)[None, :, None]; Q.save(Image.fromarray(o, 'RGBA'), p+k, EXT, 728, K)
+    return K
+def lamp():   # the lantern wall, seen from the front
+    import cut2 as C; K = {}; im, R = C.strips_('t2-wu-b2'); assert len(R) == 6, R; p, q = R[2]; Q.save(C.lift(im.crop((p+4, 0, q-4, im.height)).resize((240, 941), L).convert('RGBA'), C.UP), 't2-wall-u8', 120, 852, K)
+    im, R = C.strips_('x-up-a2'); assert len(R) == 6, R; p, q = R[4]; g = np.asarray(im)[:, p+4:q-4].astype(int); y = np.flatnonzero((~((g[..., 0] > 170) & (g[..., 2] > 170) & (g[..., 1] < 110))).mean(1) > .98); Q.save(im.crop((p+4, int(y[0]), q-4, int(y[-1])+1)).resize((240, 941), L).convert('RGBA'), 'wall-u4', 120, 852, K); return K
 def walls():
     import cut2 as C; K = {}; im, R = C.strips_('t2-wu-b'); assert len(R) == 6, R
     for n, (p, q) in enumerate(R): Q.save(C.lift(im.crop((p+4, 0, q-4, im.height)).resize((240, 941), L).convert('RGBA'), C.UP), f't2-wall-u{6+n}', 120, 852, K)
     return K
 if __name__ == '__main__':
-    K = {}; [K.update({'winter': winter, 'more': more, 'walls': walls}[a]()) for a in sys.argv[1:] or ('more', 'walls', 'winter')]; f = H+'/raw/kit/kit3.json'; J = json.load(open(f)); J.update(K); json.dump(J, open(f, 'w')); print(len(K), 'pieces', list(K)[:60])
+    K = {}; [K.update({'winter': winter, 'more': more, 'walls': walls, 'beams': beams, 'lamp': lamp}[a]()) for a in sys.argv[1:] or ('more', 'walls', 'winter')]; f = H+'/raw/kit/kit3.json'; J = json.load(open(f)); J.update(K); json.dump(J, open(f, 'w')); print(len(K), 'pieces', list(K)[:60])
