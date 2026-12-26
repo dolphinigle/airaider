@@ -2,10 +2,12 @@
 import sys, os, json, numpy as np; from PIL import Image; from scipy import ndimage as N; from multiprocessing import Pool
 import cut as C, roofs as RF; from magenta_key import key as KEY
 H, O, W = C.H, C.H + '/raw/page/k', 1440; R = np.random.default_rng(5)
+def keepin(raw, r):   # what lies more than 4 pixels from any real magenta is no background, whatever its colour: tier 4's bright blue glass was taken for it
+    v = raw.astype(int); m = N.binary_opening((v[..., 0] > 165) & (v[..., 2] > 165) & (v[..., 1] < 105)); far = ~N.binary_dilation(m, iterations=4) & (r[..., 3] < 255) & (np.minimum(v[..., 0], v[..., 2])-v[..., 1] < 40); r[far, :3] = raw[far]; r[far, 3] = 255; return int(far.sum())
 def load(i):   # the sheet without its magenta, at its plan's size; kept in raw/key, since keying costs ten seconds a picture
     f, c = f'{H}/raw/pics/{i}.png', f'{H}/raw/key/{i}.png'
     if not (os.path.exists(c) and os.path.getmtime(c) > os.path.getmtime(f)):
-        a = np.asarray(Image.open(f).convert('RGB')); v = a.astype(int); m = ~((v[..., 0] > 170) & (v[..., 2] > 170) & (v[..., 1] < 100)); y, x = np.flatnonzero(m.mean(1) > .001), np.flatnonzero(m.mean(0) > .001); p = (slice(max(0, y[0]-40), y[-1]+41), slice(max(0, x[0]-40), x[-1]+41)); q = KEY(a[p]); q = np.asarray(q[0] if isinstance(q, tuple) else q); r = np.zeros((*a.shape[:2], 4), 'uint8'); r[p] = q; r[..., 3][r[..., 3] < 12] = 0; t = f'{c}.{os.getpid()}.tmp'; Image.fromarray(r.astype('uint8'), 'RGBA').save(t, 'PNG', compress_level=1); os.replace(t, c)
+        a = np.asarray(Image.open(f).convert('RGB')); v = a.astype(int); m = ~((v[..., 0] > 170) & (v[..., 2] > 170) & (v[..., 1] < 100)); y, x = np.flatnonzero(m.mean(1) > .001), np.flatnonzero(m.mean(0) > .001); p = (slice(max(0, y[0]-40), y[-1]+41), slice(max(0, x[0]-40), x[-1]+41)); q = KEY(a[p]); q = np.asarray(q[0] if isinstance(q, tuple) else q); r = np.zeros((*a.shape[:2], 4), 'uint8'); r[p] = q; r[..., 3][r[..., 3] < 12] = 0; keepin(a, r); t = f'{c}.{os.getpid()}.tmp'; Image.fromarray(r.astype('uint8'), 'RGBA').save(t, 'PNG', compress_level=1); os.replace(t, c)
     return Image.open(c).convert('RGBA').resize(Image.open(f'{H}/raw/plan/{i}.png').size, Image.LANCZOS)
 def med(im, box=None): a = np.asarray(im.crop(box) if box else im).astype(float); s = a[..., 3] > 200; return np.median(a[s][:, :3], 0)
 def like(im, have, want): a = np.asarray(im).astype(float).copy(); a[..., :3] = np.clip(a[..., :3]*np.clip(want/have, .72, 1.3), 0, 255); return Image.fromarray(a.astype('uint8'), 'RGBA')
