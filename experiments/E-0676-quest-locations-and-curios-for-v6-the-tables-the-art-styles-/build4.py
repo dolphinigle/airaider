@@ -71,13 +71,16 @@ b = PF.section(ds[0], con(ds[0]['location']), pic, S, stills.CAST, pics) + PF.se
 import tables_page as TP
 css += TP.CSS; print('tables', TP.write(H + '/raw/round3/tables.json', L))
 b = S('all', 'All 360 tables', TP.HTML) + b.replace(b[b.index('<section id="changed">'):b.index('<section id="places">')], '')
+for n, f in (('hood-splash', '/mnt/work/airaider/airaider-splash-v6/keyed/westerner-man/intimidation-2.webp'), ('hood-sheet', '/mnt/work/airaider/airaider-splash/pages/fx/cut/westerner-man--intimidation-2.png')):
+    i = Image.open(f).convert('RGBA'); g = Image.new('RGBA', i.size, (214, 220, 218, 255)); g.alpha_composite(i); g = g.convert('RGB'); g.thumbnail((1500, 1500)); g.save(f'{PD}/{n}.webp', quality=88)
+b += S('hood', 'The hooded merc without bells', '<p>His wrist wraps are plain now, in his big picture, his sprites and his text. The sprites are drawn again, three of them with a new pose: arms folded round his axe, his tame crow pulling at his hood, and a very solemn jump.</p>' + pair(pic('hood-splash', 'The hooded merc, his big picture'), pic('hood-sheet', 'The hooded merc, all his sprites')))
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quest locations and curios</title>
 <meta name="claude:search" content="The 360 quest locations of a fantasy game, ten for each of 36 enemies, each with a table of 12 rooms and 13 curios. Pick an enemy and a place, or search. Two places are shown drawn, with sound and motion.">
 <style>{css}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"></head><body>
-<header><div class="w in"><h1>Quest locations and curios</h1><p>All 360 locations, each with 12 rooms and 13 curios. Two of them are drawn.</p><div class="toc"><a href="#all">All 360 tables</a><a href="#caves">The spider caves</a><a href="#fest">The festival village</a><a href="#places">For the events</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#poses">Poses</a><a href="#ask">Where it stands</a></div></div></header>
+<header><div class="w in"><h1>Quest locations and curios</h1><p>All 360 locations, each with 12 rooms and 13 curios. Two of them are drawn.</p><div class="toc"><a href="#all">All 360 tables</a><a href="#caves">The spider caves</a><a href="#fest">The festival village</a><a href="#places">For the events</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#poses">Poses</a><a href="#hood">The hooded merc</a></div></div></header>
 <main>{b}</main><dialog id="big" aria-label="Enlarged picture"><img alt=""></dialog>
 <script>const D=document.getElementById('big'),DI=D.firstChild;document.querySelectorAll('.pb').forEach(p=>p.onclick=()=>{{const i=p.firstChild;DI.src=i.src;DI.alt=i.alt;D.showModal()}});D.onclick=()=>D.close();
 document.querySelectorAll('.stack td').forEach(c=>{{c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}})
