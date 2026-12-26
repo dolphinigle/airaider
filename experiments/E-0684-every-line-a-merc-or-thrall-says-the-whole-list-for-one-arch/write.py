@@ -1,5 +1,5 @@
-"""The writer (E-0684 BRIEF.md): one voice and one gender a call, a group of moments at a time, told what is worn. Local claude CLI, told not to plan (that alone stops Opus thinking); one spare line a moment; resumes; waits out a usage limit.
-python3 write.py run TAG [--top: only what is short, one call a voice] [--model opus] [--group a,b] [--skills "a;b"] [--voices "a;b"] [--lanes 4]   -> raw/TAG/<voice>.jsonl, dropped.jsonl, calls.jsonl
+"""The writer (E-0684 BRIEF.md): one voice and one gender a call, a group of moments at a time, told what is worn. Local claude CLI, Opus thinks first (D-1103; --fast tells it not to plan, which alone stops it: cheaper, a little weaker); one spare line a moment; resumes; waits out a usage limit.
+python3 write.py run TAG [--top: only what is short, one call a voice] [--model opus] [--group a,b] [--skills "a;b"] [--voices "a;b"] [--lanes 4] [--fast]   -> raw/TAG/<voice>.jsonl, dropped.jsonl, calls.jsonl
 python3 write.py prompt VOICE GROUP [--skills "a;b"]    the whole prompt of the first call"""
 import json, os, re, sys, time, random, collections, subprocess, tempfile, threading, hashlib
 from concurrent.futures import ThreadPoolExecutor
@@ -13,7 +13,7 @@ A line is shown in a small speech bubble over the speaker's head, alone, for a f
 What makes a line good, in this order:
 
 1. IT IS THIS PERSON. Start from who they are: what would only somebody like this feel, notice, want, fear or do at this moment? Somebody who knows the kinds can tell who speaks without being told. The way they talk is in every line; their signature words are in about one line in three.
-2. IT MAKES SENSE, every time it is shown. The same line is shown in many different games, whenever its moment comes, so the only facts it rests on are those the moment gives. What the moment calls "not known" stays open: "it", "this", "that one". Everything that is the speaker's own is free: feelings, opinions, habits, wishes, plans for tonight, small things from their life before (family is "my brother", never counted, for another line would count it otherwise; whether they are married or have children is the game's to say, so it is not known; nor is what they look like, for every game draws them anew: big or small, pale or dark, which race, what they wear) or their own corner of the fort, as long as nothing on the screen could prove it wrong.
+2. IT MAKES SENSE, every time it is shown. The same line is shown in many different games, whenever its moment comes, so the only facts it rests on are those the moment gives. What the moment calls "not known" stays open: "it", "this", "that one". Everything that is the speaker's own is free: feelings, opinions, habits, wishes, plans for tonight, small things from their life before (family comes up seldom, in one line in fifty at most, and then as "my brother", never counted, for another line would count it otherwise; whether they are married or have children is the game's to say, so it is not known; nor is what they look like, for every game draws them anew: big or small, pale or dark, which race, what they wear) or their own corner of the fort, as long as nothing on the screen could prove it wrong.
 3. IT IS SPOKEN. Plain everyday words that a real person says aloud, in one or two short sentences, with contractions where this person would use them. Every word means what it says. The bar is the dialogue of Animal Crossing: warm, clear, particular, never written-sounding. When it is funny, it is because this person means it. People do not talk in sayings: a line that sums life up neatly, or would look good carved over a door, is not speech. Say the small, true, particular thing instead. A line is heard alone: it never goes on from one the player has not heard.
 4. THE LINES OF ONE MOMENT ARE DIFFERENT THOUGHTS, never one thought in other words: one feels something, one wants something, one speaks to somebody, one does or plans something small, one notices something, one remembers. They also open differently: a question, an order, a single word, a name for what they see, a half thought.
 
@@ -50,10 +50,11 @@ def voice(v, writer=True, sex=None):
     e = L.VOICES[v]; n = L.called(v, sex)
     return '\n'.join([f"THE KIND OF PERSON: {n}" + ('' if e['gender'] == 'any' else f" (always a {e['gender']})" if e['gender'] in ('man', 'woman') else ' (an elf or a dragonkin, so a very long life)') + '.', f"Who they are: {e['who']}", f"How they talk: {e['talks']}", *([f"Apart from their neighbours: {e['apart']}"] if e['apart'] else []),
         'How they sound at other moments. This is the bar for voice and length; the lines and their ideas are taken, so find others:', *(f'- {k}: {x}' for k, x in e['lines'].items()), *([length(v)] if writer else []), *([DOSE[v]] if writer and v in DOSE else [])] + ([THRALL.replace(' at Prestige and the paper\'s news', ' for good news and bad')] if L.thrall(v) else []))
+FAST = '--fast' in A
 def last(v, xs):
-    """said last, where a writer that does not plan still hears it: the four faults the reader found most in the first twenty voices of the bulk"""
+    """said last, where the writer still hears it: the four faults the reader found most in the first twenty voices of the bulk"""
     n = L.called(v, xs[0] if len(xs) == 1 else None)
-    return f"\n\nIN EVERY LINE: it is the {n} who speaks, with the {n}'s way of talking and the {n}'s own view of what happens; if any good-humoured person could say it, it is not yet theirs. They mean what they say: most lines are a plain feeling, wish, question, offer, order or worry, with no joke in them, and none is built as a set-up and a punchline. What a picture shows, what is on the table and what somebody is doing at that moment is not known, so no line states it. The player understands the line with nothing before it.\n\nWrite the lines straight away. Do not plan, draft or check anything first."
+    return f"\n\nIN EVERY LINE: it is the {n} who speaks, with the {n}'s way of talking and the {n}'s own view of what happens; if any good-humoured person could say it, it is not yet theirs. They mean what they say: most lines are a plain feeling, wish, question, offer, order or worry, with no joke in them, and none is built as a set-up and a punchline. What a picture shows, what is on the table and what somebody is doing at that moment is not known, so no line states it. The player understands the line with nothing before it. It answers this very moment: somebody who hears it could tell which moment it is." + ("\n\nWrite the lines straight away. Do not plan, draft or check anything first." if FAST else '')
 SPARE = int(opt('--spare', 1))  # one line more a moment than the game needs: what the reader fails is replaced from it
 def ask_n(k, had=0): return L.wants(k) + SPARE if not had else L.wants(k) - had + 1  # a key written again gets one to spare
 def worn(rows, v):
@@ -90,25 +91,30 @@ def group_text(v, part, had, again):
             out.append(f"{i}. {tt}: {L.M[g][1][t]}" + (f' (said by the {L.sex(k)})' if both else '') + (' (one line)' if g == 'curio' else f' ({ask_n(k, len(a))} lines)' if len(many) > 1 else '') + (' Already there, so think of something else: ' + ' / '.join(a) if a else '') + (f" The {OTHER[L.sex(k)]}'s set has these, so none of their thoughts or jokes again: " + ' / '.join(twin) if twin else '') + (' Others of the company have used these ideas up here, so think of something only this person would: ' + ' / '.join(u) if again and (u := again.worn(k, v)) else ''))
         out.append(('As many lines as stand after each number' if len(many) > 1 else f"{m} lines for each number") + (', but one for the last' if part[-1].startswith('curio') and len(part) > 1 else '') + '.')
     return '\n'.join(out), head
-def ask(s, u, model, effort='low', think=False):
+EFFORT = opt('--effort', 'low')
+late = lambda: time.time() > float(os.environ.get('STOP_AT', 'inf'))  # STOP_AT=<epoch seconds>: no new call after it
+def ask(s, u, model, effort=EFFORT, think=False):
     env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}; env['CLAUDE_CODE_MAX_OUTPUT_TOKENS'] = '32000'; env['DISABLE_PROMPT_CACHING'] = '1'  # no prompt is used twice
     if not think: env['MAX_THINKING_TOKENS'] = '0'
     for k in range(400):
+        if late() and k: raise SystemExit('stopped: STOP_AT')
         t = time.time(); m = ''
         try:
-            p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', effort, '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
-            j = json.loads(p.stdout)
+            p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', effort, '--system-prompt', s, '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
+            J = [json.loads(l) for l in p.stdout.splitlines() if l.startswith('{')]; j = next((x for x in J if x['type'] == 'result'), None) or {'is_error': 1, 'result': (p.stdout[-200:] + p.stderr[-300:]) or 'no answer'}
+            for x in J:
+                if x['type'] == 'rate_limit_event':
+                    with open(RAW / 'meter.jsonl', 'a') as h: h.write(json.dumps([round(time.time()), {a: b.get('utilization') for a, b in (x['rate_limit_info'].get('unifiedWindows') or {}).items()}, x['rate_limit_info'].get('status')]) + '\n')
             if not j.get('is_error'): return j['result'], j['usage'].get('output_tokens', 0), time.time() - t, j.get('total_cost_usd', 0)
             m = str(j.get('result'))
         except Exception as e: m = str(e)
         lim = re.search(r'limit|overload|quota|\b429\b|\b529\b', m[:500], re.I); print(time.strftime('%H:%M'), 'WAIT' if lim else 'AGAIN', m[:160], flush=True)
         if not lim and k > 3: raise RuntimeError(m[:300])
-        time.sleep(600 if lim else 20)
+        time.sleep((120 if re.search(r'limit reached|usage limit|hit your|resets', m, re.I) else 20 + 40 * random.random()) if lim else 20)
 class Run:
     def __init__(s, tag):
         s.d = RAW / tag; s.d.mkdir(parents=True, exist_ok=True); s.near = Q.Near(); s.jokes = Q.Jokes(); s.rows = collections.defaultdict(list); s.lock = threading.Lock(); s.busy = collections.defaultdict(threading.Lock); s.n = 0
-        for v in L.SPEAK:
-            p = s.d / f'{slug(v)}.jsonl'
+        for v, p in [(v, d / f'{slug(v)}.jsonl') for d in ([RAW / opt('--base')] if '--base' in A else []) + [s.d] for v in L.SPEAK]:  # --base TAG: lines of another run that count as written and are kept clear of, never touched
             if p.exists():
                 for r in map(json.loads, p.read_text().splitlines()): s.rows[v].append(r); s.near.add(r['t'], r['k'], v, True); s.jokes.add(r['t'], r['k'], v)
         s.out = collections.defaultdict(list)
@@ -123,7 +129,7 @@ class Run:
         for p in (com, own):
             if p: b, h = group_text(v, p, rows, s.jokes); body += ('\n\n' if body else '') + b; head.update(h)
         if read_out: body += '\nTurned down before, so you know what to keep away from: ' + ' / '.join(read_out)
-        xs = sorted({L.sex(k) for k in part}); u = voice(v, True, xs[0] if len(xs) == 1 else None) + '\n\n' + '\n\n'.join(who(v, x) for x in xs) + '\n\n' + body + worn(rows, v) + last(v, xs); o, tok, sec, usd = ask(SYSTEM, u, model); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows); lone0 = dict.fromkeys(part, 0) | dict(lone)
+        xs = sorted({L.sex(k) for k in part}); u = voice(v, True, xs[0] if len(xs) == 1 else None) + '\n\n' + '\n\n'.join(who(v, x) for x in xs) + '\n\n' + body + worn(rows, v) + last(v, xs); o, tok, sec, usd = ask(SYSTEM, u, model, think=not FAST); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows); lone0 = dict.fromkeys(part, 0) | dict(lone)
         op = collections.Counter(' '.join(Q.W(r['t'])[:3]) for r in rows); ph = collections.Counter(p for r in rows for p in Q.grams(r['t'], 4) if len(p) == 4)
         for l in o.splitlines():
             l = l.strip()
@@ -144,6 +150,7 @@ class Run:
         print(time.strftime('%H:%M:%S'), v, '/'.join(xs), part[0].split('/')[0], f'{kept} of {raw}, {tok} tokens, {sec:.0f} s', dict(drop), flush=True)
         return [k for k in part if lone[k] < L.wants(k)]
     def job(s, v, part, model):
+        if late(): return
         with s.busy[v]:
             whole = part; c = collections.Counter(r['k'] for r in s.rows[v]); part = [k for k in part if c[k] < L.wants(k)]
             if part and (len(part) >= 8 or part == whole or '--top' in A): s.call(v, part, model)  # a few moments left over wait for --top, where all of a voice's go in one call
@@ -152,7 +159,7 @@ def parts(v, groups, skills=None):
     out = []
     for g in groups:
         if g == 'own':
-            sx = L.genders(v); sk = [x for x in list(L.S['main'][1]) + [y for y in L.S['job'][1] if y not in L.S['main'][1]] if not skills or x in skills]; k = L.own_keys(v, skills); size = 12
+            sx = L.genders(v); sk = [x for x in list(L.S['main'][1]) + [y for y in L.S['job'][1] if y not in L.S['main'][1]] if not skills or x in skills]; k = L.own_keys(v, skills); size = int(opt("--size", 12))
             out += [[x for x in k if x.split('/')[1] in sk[i:i + size] and L.sex(x) == y] for j, i in enumerate(range(0, len(sk), size)) for y in (sx if j % 2 == 0 else sx[::-1])]
         else:
             n = L.GROUPS[g]
