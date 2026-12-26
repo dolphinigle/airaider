@@ -333,6 +333,8 @@ A building opened from the fort (pts 2174-2210): its room in close-up fills the 
 
 What the other buildings add:
 - **Tier:** a numeral on a small hanging banner in its tier's colour, the rarities' six colours: I brown, II green, III blue, IV purple, V gold, VI red (pts 2208, 2643; [ui-language.md](ui-language.md)).
+- **One toggle, the same in every building (pt 2745; Claude's design, to be judged; drawn in the Obedience Classroom, E-0678 `hall.html` `.t3`):** the Tavern's plate. The switch top left, what it gives top right (+70%, or the Morale of a drink), the good's icon in the middle, its name under it. Five states: on (teal rim), off (grey), none left (dashed red, the out of stock mark in place of the strength), for sale (dashed, its price), locked (dashed, a lock). A press on the strength steps it through what the company can supply (+50, +70, +90%). No stock beside it (pt 2664); that is in the hover text. **The farm, the smithy and every production building take it too, in place of their bare icon, switch and strength:** three in a row, 112 px high instead of 66; both sheets have the room (measured: the farm ends at 1014 of 1080, the smithy at 995).
+- **Every need building is the Tavern's screen with its own goods (pt 2745).** The Infirmary alone differs: two groups of places, Doctors and Patients (pt 2746).
 - **Toggles always stand at the top left** (pt 2202; on paper they are on the right sheet over the tiles, pt 2641, E-0675); a building without workers has no tray.
 - **A Morale building** shows its goods as plates; the Dormitory follows the Tavern, with its Rooms on a third tab (pt 2202).
 - **A Prestige building** shows its Prestige as a sum, and its unique bonus with what that is worth (pts 2202, 2203).
