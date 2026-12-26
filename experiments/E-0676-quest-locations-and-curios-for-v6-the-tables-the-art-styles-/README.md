@@ -16,6 +16,8 @@ The designer, verbatim: "your next task is to design locations and curios. pls c
 
 **WHERE IT STANDS:** the proposal is with the designer (point 2654): https://claude.ai/artifact/HKJerZxoKLMWabwHxcFNET (slug `84207c3a-1d56-4dc3-828e-1b8d3cf58ec0`). Everything below is Claude's draft until they accept it. Asked: 8 rooms and 12 curios a place? New names for the 130 newer places, new rooms and curios for all 360? The two styles?
 
+**Ruled since (point 2658):** the riddle names go; all curios anew, in the sprites' style (settled); the quest texts may be written again. **Events tied to a location (E-0553 `table/final/four.jsonl`, trigger `quest_at`):** one a place, 360, four stories each; 1,164 of 1,440 stories name the place, 363 pictures drawn. At the 130 newer places: about 508 stories, 129 pictures. The 360 "last week's quest" news lines have no written text (name and room come from the data). The enemy (80), weather (22) and land (88) events do not care. *Claude's proposal:* the 230 good places keep name and idea, so their events stay, and the rooms' writer reads their stories so the rooms agree; the 130 become new plain places and their events are written again.
+
 ## Setup
 
 - `places.py`: the three samples in the proposed tables (the necropolis; the pass stockade; the red kilns, today "The red potters' row"). `check.py`: each of the 13 gives covered, skills, lengths.
